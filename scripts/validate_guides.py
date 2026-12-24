@@ -294,6 +294,9 @@ def main() -> int:
         metas.append((f, meta))
         faction = meta.get("faction")
         name = meta.get("name")
+        folder = f.relative_to(GUIDES_DIR).parts[0]
+        if faction and faction.lower() != folder:
+            all_errors.append(f"{f}: is a {faction} guide but lies in guides/{folder}/")
         if faction in guides_by_faction and name:
             if name in guides_by_faction[faction]:
                 all_errors.append(f"{f}: duplicate guide #name '{name}' for {faction}")
@@ -358,6 +361,10 @@ def main() -> int:
                 all_errors.append(f"missing fga-auctionmaster Lua file: {fga_lua}")
             elif luac_bin:
                 all_errors.extend(luac_syntax_errors(luac_bin, fga_lua))
+
+        listed = [line for line in fga_toc_lines if line.endswith(".lua")]
+        if listed != ["Data.lua", "Advice.lua", "UI.lua"]:
+            all_errors.append(f"{FGA_TOC}: must load Data.lua, Advice.lua, UI.lua in that order, got {listed}")
 
     if all_errors:
         for err in all_errors:
