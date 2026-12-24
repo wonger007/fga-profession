@@ -271,7 +271,7 @@ step
     .goto Undercity,47.8,73.4,-1
     .goto Thunder Bluff,46.8,33.6,-1
     >>Talk to |cRXP_FRIENDLY_Whuut|r (Orgrimmar), |cRXP_FRIENDLY_Doctor Martin Felben|r (Undercity), or |cRXP_FRIENDLY_Kray|r (Thunder Bluff)
-    *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday.
+    *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday, or on Friday evening in the US.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 82 Peacebloom, 55 Silverleaf, 50 Mageroyal, 54 Earthroot, 60 Briarthorn, 10 Stranglekelp, 40 Firefin Snapper, 155 Empty Vial
     .maxskill alchemy,75 >>Learn Apprentice Alchemy
@@ -501,7 +501,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Aska Mistrunner|r (Thunder Bluff), |cRXP_FRIENDLY_Eunice Burch|r (Undercity), or |cRXP_FRIENDLY_Zamja|r (Orgrimmar)
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
-    *Shopping list (1-225): 55 Raw Brilliant Smallfish (or Slitherskin Mackerel), 55 Raw Longjaw Mud Snapper (or Rainbow Fin Albacore), 53 Raw Bristle Whisker Catfish, 28 Tangy Clam Meat, 55 Raptor Flesh (or Raw Mithril Head Trout)
+    *Shopping list (1-225): 55 Raw Brilliant Smallfish (or Slitherskin Mackerel), 55 Raw Longjaw Mud Snapper (or Rainbow Fin Albacore), 53 Raw Bristle Whisker Catfish, 28 Tangy Clam Meat, 55 Raptor Flesh (or Raw Mithril Head Trout), 83 Hot Spices
     *Shopping list (225-300): 12 Giant Egg, 10 Zesty Clam Meat, 20 Alterac Swiss, 72 Raw Spotted Yellowtail (or Raw Redgill), 18 Raw Nightfin Snapper, 18 Refreshing Spring Water
     .maxskill cooking,75 >>Learn Apprentice Cooking
     .target Aska Mistrunner
@@ -511,7 +511,8 @@ step
 step
     .goto Thunder Bluff,51.0,52.5,-1
     .goto Undercity,62.3,43.1,-1
-    >>Buy |cRXP_LOOT_Recipe: Brilliant Smallfish|r (6325, Sewa Mistrunner / Lizbeth Cromwell), |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r (6328), and |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r (6330, Naal Mistrunner / Ronald Burch)
+    .goto Undercity,81.0,30.0,-1
+    >>Buy |cRXP_LOOT_Recipe: Brilliant Smallfish|r (6325, Sewa Mistrunner in Thunder Bluff), |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r (6328, Naal Mistrunner / Lizbeth Cromwell by the Undercity Fishing trainer), and |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r (6330, Naal Mistrunner / Ronald Burch)
     *Cook 55x Brilliant Smallfish (55 Raw Brilliant Smallfish) — or 55x Slitherskin Mackerel — until Cooking reaches 50
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
     .buy 6328,1 >>Buy Recipe: Longjaw Mud Snapper
