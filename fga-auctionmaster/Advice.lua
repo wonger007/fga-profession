@@ -84,13 +84,15 @@ function Advice.Buy(id, budget)
     local plan = Advice.Plan(id)
     local vendor = Advice.VendorPrice(id)
     local row = { id = id, price = price, listed = listed, age = age }
-    if vendor and price < vendor then
-        row.vendor, row.sellAt, row.buyMax, row.back = true, vendor, vendor - 1, vendor
-        row.count = 1 -- how many are this cheap isn't known, so promise the profit of one
-    elseif plan and plan.safe and price <= plan.buyMax and price >= plan.sellAt * Advice.TOO_CHEAP then
+    -- A vendor only when it pays more than selling on, as Advice.Sell says later.
+    if plan and plan.safe and price <= plan.buyMax and price >= plan.sellAt * Advice.TOO_CHEAP
+            and plan.sellAt * (1 - Advice.CUT) > (vendor or 0) then
         row.sellAt, row.buyMax, row.back = plan.sellAt, plan.buyMax, plan.sellAt * (1 - Advice.CUT)
         row.count = math.min(listed or 1, math.max(1, math.floor(plan.sold * Advice.DAY_SHARE)))
         row.plan = plan
+    elseif vendor and price < vendor then
+        row.vendor, row.sellAt, row.buyMax, row.back = true, vendor, vendor - 1, vendor
+        row.count = 1 -- how many are this cheap isn't known, so promise the profit of one
     else
         return nil
     end
@@ -101,7 +103,7 @@ function Advice.Buy(id, budget)
     return row
 end
 
-local ORDER = { now = 1, sell = 2, vendor = 3, wait = 4 }
+local ORDER = { now = 1, sell = 2, vendor = 3, wait = 4, unknown = 5 }
 
 -- What to do with an item you have: action "now", "sell", "vendor" or "wait", the price to list it
 -- for, and why. bought is your note of buying it ({ price, at }) or nil. Nil without price data.
@@ -111,11 +113,11 @@ function Advice.Sell(id, count, bought)
     local price, _, age = Data.Current(id)
     local row = { id = id, count = count, now = price, age = age, plan = plan, bought = bought }
     if not plan then
-        if not vendor then return nil end
-        if price and price * (1 - Advice.CUT) > vendor then
-            row.action, row.price, row.why = "sell", price, "Rarely sold, so its usual price is unknown. This matches the cheapest listing."
-        else
+        if not price then return nil end
+        if vendor and vendor >= price * (1 - Advice.CUT) then
             row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
+        else
+            row.action, row.price, row.why = "sell", price, "Rarely sold, so its usual price is unknown. This matches the cheapest listing."
         end
     elseif vendor and vendor >= math.max(price or 0, plan.sellAt) * (1 - Advice.CUT) then
         row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
@@ -128,7 +130,10 @@ function Advice.Sell(id, count, bought)
         row.action, row.price, row.why = "sell", price, "At about its usual price: a fair time to sell."
     else
         local held = bought and math.floor((AMT.Now() - bought.at) / 86400) or 0
-        if held >= Advice.HOLD_DAYS then
+        if held >= Advice.HOLD_DAYS and vendor and vendor >= price * (1 - Advice.CUT) then
+            row.action, row.price = "vendor", vendor
+            row.why = string.format("Held for %d days without reaching the sell price, and a vendor now pays more than the going price.", held)
+        elseif held >= Advice.HOLD_DAYS then
             row.action, row.price = "sell", price
             row.why = string.format("Held for %d days without reaching the sell price: take the going price and use the gold elsewhere.", held)
         else
@@ -140,6 +145,12 @@ function Advice.Sell(id, count, bought)
     row.worth = math.floor(row.price * count * (row.action == "vendor" and 1 or 1 - Advice.CUT))
     row.order = ORDER[row.action]
     return row
+end
+
+-- The row of something you noted as bought that has no price now, so that it can still be cleared.
+function Advice.Unpriced(id, count, bought)
+    return { id = id, count = count, bought = bought, action = "unknown", order = ORDER.unknown, worth = 0,
+        why = "No price is known for it right now. Click Sold once it is gone." }
 end
 
 function Advice.SortSell(rows)

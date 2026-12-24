@@ -46,6 +46,7 @@ local ACTIONS = {
     sell = "|cffa0ff60Sell|r",
     vendor = "|cffffff66Vendor it|r",
     wait = "|cffff9933Wait|r",
+    unknown = "|cff888888No price|r",
 }
 
 -- What you bought -----------------------------------------------------------------------------
@@ -60,7 +61,7 @@ end
 local function BagItems()
     local counts = {}
     if not (C_Container and C_Container.GetContainerNumSlots) then return counts end
-    for bag = 0, 5 do
+    for bag = 0, NUM_TOTAL_EQUIPPED_BAG_SLOTS or NUM_BAG_SLOTS or 4 do
         for slot = 1, C_Container.GetContainerNumSlots(bag) or 0 do
             local info = C_Container.GetContainerItemInfo(bag, slot)
             if info and info.itemID and not info.isBound then
@@ -97,7 +98,8 @@ local function Render()
                 f.button:SetEnabled(not bought[row.id])
                 f.button:Show()
             else
-                cells = { Money(row.now), Money(row.price), tostring(row.count), Money(row.worth), ACTIONS[row.action] }
+                cells = { Money(row.now), Money(row.price), tostring(row.count),
+                    Money(row.action ~= "unknown" and row.worth or nil), ACTIONS[row.action] }
                 f.button:SetText("Sold")
                 f.button:SetEnabled(true)
                 if row.bought then f.button:Show() else f.button:Hide() end
@@ -112,11 +114,14 @@ local function Render()
 
     local age = Data.Age()
     status:SetText(age and ("Market data: " .. Ago(age)) or "|cffff5555No market data|r")
-    local text = #rows > 0 and string.format("%d-%d of %d", offset + 1, math.min(#rows, offset + VISIBLE), #rows) or ""
-    if #rows > VISIBLE then text = text .. ", scroll for more" end
-    if tab == "buy" and tooDear > 0 then text = text .. string.format(".  %d cost more than your limit per item", tooDear) end
-    if tab == "sell" and unknown > 0 then text = text .. string.format(".  %d items without price data left out", unknown) end
-    footer:SetText(text)
+    local parts = {}
+    if #rows > 0 then
+        parts[1] = string.format("%d-%d of %d", offset + 1, math.min(#rows, offset + VISIBLE), #rows)
+            .. (#rows > VISIBLE and ", scroll for more" or "")
+    end
+    if tab == "buy" and tooDear > 0 then parts[#parts + 1] = string.format("%d cost more than your limit per item", tooDear) end
+    if tab == "sell" and unknown > 0 then parts[#parts + 1] = string.format("%d items without price data left out", unknown) end
+    footer:SetText(table.concat(parts, ".  "))
     budgetButton:SetText(string.format("Spend up to %d%% per item", db.share))
     if tab == "buy" then budgetButton:Show() else budgetButton:Hide() end
     for key, button in pairs(tabs) do
@@ -130,17 +135,15 @@ local function RefreshSell()
     rows, unknown = {}, 0
     for id, note in pairs(bought) do noted[id] = note end
     for id, count in pairs(counts) do
-        local row = Advice.Sell(id, count, noted[id])
+        local row = Advice.Sell(id, count, noted[id]) or (noted[id] and Advice.Unpriced(id, count, noted[id]))
         if row then rows[#rows + 1] = row else unknown = unknown + 1 end
         noted[id] = nil
     end
     -- Bought but not in the bags: still in the mail, the bank or listed.
     for id, note in pairs(noted) do
-        local row = Advice.Sell(id, note.count, note)
-        if row then
-            row.away = true
-            rows[#rows + 1] = row
-        end
+        local row = Advice.Sell(id, note.count, note) or Advice.Unpriced(id, note.count, note)
+        row.away = true
+        rows[#rows + 1] = row
     end
     Advice.SortSell(rows)
     message = "Nothing in your bags can be sold on the auction house."
@@ -153,7 +156,7 @@ function AMT.Refresh()
     if not ready then
         rows, message, tooDear, unknown = {}, why, 0, 0
         Render()
-        Data.Read(function() AMT.Refresh() end)
+        if Data.NeedsRead() then Data.Read(AMT.Refresh) end
         return
     end
     if tab == "sell" then
@@ -165,7 +168,11 @@ function AMT.Refresh()
     Advice.FindBuys((GetMoney() or 0) * db.share / 100, function(found, dear)
         if tab ~= "buy" then return end
         rows, tooDear = found, dear
-        message = "Nothing is cheap enough to resell safely right now.\nScan the auction house with AuctionMaster and this list updates."
+        if dear > 0 then
+            message = "Nothing worth buying costs less than your limit per item.\nRaise the limit with the Spend up to button."
+        else
+            message = "Nothing is cheap enough to resell safely right now.\nScan the auction house with AuctionMaster and this list updates."
+        end
         Render()
     end)
 end
@@ -178,6 +185,17 @@ local function RefreshSoon()
     C_Timer.After(0.5, function()
         waiting = false
         AMT.Refresh()
+    end)
+end
+
+-- Item names and links arriving on What to buy: only the texts change, so don't search again.
+local rendering = false
+local function RenderSoon()
+    if rendering or not (frame and frame:IsShown()) then return end
+    rendering = true
+    C_Timer.After(0.2, function()
+        rendering = false
+        Render()
     end)
 end
 
@@ -205,7 +223,7 @@ local function Tooltip(self)
         GameTooltip:AddLine(row.why, 1, 0.82, 0, true)
         if row.bought then
             GameTooltip:AddLine(string.format("Bought %s for about %s each; you break even at %s.", Ago(AMT.Now() - row.bought.at),
-                Money(row.bought.price), Money(math.ceil(row.bought.price / (1 - Advice.CUT)))), 1, 1, 1, true)
+                Money(row.bought.price), Money(math.ceil(row.bought.price / (row.action == "vendor" and 1 or 1 - Advice.CUT)))), 1, 1, 1, true)
         end
         if row.away then GameTooltip:AddLine("Not in your bags: check your mail, bank and auctions.", 1, 1, 1, true) end
         if row.slow then GameTooltip:AddLine("It sells slowly, so list only a few at a time.", 1, 0.6, 0.2, true) end
@@ -435,14 +453,16 @@ events:SetScript("OnEvent", function(_, event, name, success)
         if openedHere and frame then frame:Hide() end
         openedHere = false
     -- Not after a failure: the refresh would ask for the same unknown item again, for ever.
-    elseif (event == "GET_ITEM_INFO_RECEIVED" and success) or (event == "BAG_UPDATE_DELAYED" and tab == "sell") then
+    elseif event == "GET_ITEM_INFO_RECEIVED" and success then
+        if tab == "buy" then RenderSoon() else RefreshSoon() end
+    elseif event == "BAG_UPDATE_DELAYED" and tab == "sell" then
         RefreshSoon()
     end
 end)
 
 SLASH_FGAAUCTIONMASTER1 = "/fgam"
 SlashCmdList["FGAAUCTIONMASTER"] = function(text)
-    local command = (text or ""):lower():match("^%s*(%a*)")
+    local command = (text or ""):lower():match("^%s*(%S*)")
     if command == "" then
         FGAAuctionMaster_Toggle()
     elseif command == "buy" or command == "sell" then

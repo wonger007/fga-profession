@@ -2,7 +2,7 @@
 ## Title: FGA AuctionMaster
 ## Notes: What to buy, the most to pay, and when to sell it, from AuctionMaster's prices (/fgam)
 ## Author: wonger007
-## Version: 1.0.0
+## Version: 1.0.1
 ## Category: Auctions
 ## Dependencies: AuctionMaster
 ## SavedVariables: FGAAuctionMasterDB

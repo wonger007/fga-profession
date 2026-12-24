@@ -92,8 +92,9 @@ If WoW flags the addon as **Out of Date** after a client update:
    ## Interface: 11509, 16001
    ## Interface-Classic: 11509
    ```
-   Replace or append the new 5-digit interface number, and bump `## Version:` (e.g., `1.1.1`).
-3. Re-copy `RXPGuides_ForeverProfessions/` into `Interface/AddOns/` (not needed if symlinked) and restart WoW.
+   Replace or append the new 5-digit interface number, and bump `## Version:` (e.g., `1.5.1`).
+3. Do the same in `fga-auctionmaster/fga-auctionmaster.toc`, which has only an `## Interface:` line.
+4. Re-copy both addon folders into `Interface/AddOns/` (not needed if symlinked) and restart WoW.
 
 #### 2. When `RXPGuides` updates
 Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RXPGuides` will **not** overwrite it. If a major `RXPGuides` update renames a guide tag or directive:
@@ -117,4 +118,10 @@ Validates all 40 `.txt` guide files (headers, `#next` chaining, zones/coordinate
 
 ```bash
 python3 scripts/validate_guides.py
+```
+
+Tests of FGA AuctionMaster's advice and window, outside the game with stand-ins for WoW's functions (any Lua from 5.1 on):
+
+```bash
+lua tests/test_fga_auctionmaster.lua
 ```

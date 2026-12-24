@@ -102,6 +102,11 @@ function Data.Ready()
     return true
 end
 
+-- Whether there are texts to read that are still of use.
+function Data.NeedsRead()
+    return source ~= nil and not items and Data.Age() <= Data.MAX_AGE
+end
+
 local PER_FRAME = 1500 -- lines, so that login doesn't stutter
 
 local function Later(fn)
@@ -111,7 +116,7 @@ end
 -- Read the texts a piece at a time, then call done.
 function Data.Read(done)
     if items then done() return end
-    if not source or reading then return end
+    if reading or not Data.NeedsRead() then return end
     reading = true
     local newItems, newLines = {}, {}
     local function pass(text, each, after)
