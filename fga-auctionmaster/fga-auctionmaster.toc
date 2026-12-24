@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: FGA AuctionMaster
+## Notes: What to buy, the most to pay, and when to sell it, from AuctionMaster's prices (/fgam)
+## Author: wonger007
+## Version: 1.0.0
+## Category: Auctions
+## Dependencies: AuctionMaster
+## SavedVariables: FGAAuctionMasterDB
+## AddonCompartmentFunc: FGAAuctionMaster_Toggle
+
+Data.lua
+Advice.lua
+UI.lua

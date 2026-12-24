@@ -1,0 +1,179 @@
+local _, AMT = ...
+
+-- What to buy, the most to pay, and when to sell. The numbers were chosen by replaying the rules
+-- on the 18 days of prices the data held on 2026-12-23.
+AMT.Advice = {}
+local Advice = AMT.Advice
+local Data = AMT.Data
+
+Advice.CUT = 0.05          -- the auction house's share of a sale
+Advice.SELL_SHARE = 0.9    -- sell a little under the usual price: it is reached sooner and more often
+Advice.MIN_PROFIT = 0.15   -- the least profit after the cut, as a share of what you pay
+Advice.TOO_CHEAP = 0.5     -- cheaper than this share of the sell price: more often a falling price than a bargain
+Advice.HIGH = 1.1          -- this far over usual, prices mostly fell within the week
+Advice.MIN_SOLD = 3        -- sales per day
+Advice.MIN_RATE = 30       -- percent of ended listings that sold
+Advice.MIN_DAYS = 10       -- days of prices
+Advice.DAY_SHARE = 0.25    -- buy at most this share of a day's sales, so you can sell it all again
+Advice.HOLD_DAYS = 7       -- how long to wait for the sell price
+
+local function Quantile(sorted, share)
+    return sorted[math.floor(share * (#sorted - 1) + 0.5) + 1]
+end
+
+local function Median(values)
+    local n = #values
+    return (values[math.floor((n + 1) / 2)] + values[math.ceil((n + 1) / 2)]) / 2
+end
+
+local plans = {}
+function Advice.Clear() plans = {} end
+
+-- One item's prices to act on, nil without enough days:
+--   usual     the lower of the last week's and the whole period's median, so a fading price counts as it is now
+--   sellAt    what to list it for; buyMax the most to pay for it
+--   reached   days of known on which the cheapest listing was at sellAt or more
+--   safe      sells often enough, and its price doesn't jump around
+function Advice.Plan(id)
+    if plans[id] ~= nil then return plans[id] or nil end
+    plans[id] = false
+    local item = Data.Get(id)
+    local days, last = Data.Days(id)
+    local all, week = {}, {}
+    for day = 1, last do
+        if days[day] then
+            all[#all + 1] = days[day]
+            if day <= 7 then week[#week + 1] = days[day] end
+        end
+    end
+    if #all < Advice.MIN_DAYS or #week < 4 then return nil end
+    table.sort(all)
+    table.sort(week)
+    local usual = math.min(Median(all), Median(week))
+    local sellAt = math.floor(usual * Advice.SELL_SHARE)
+    if sellAt < 1 then return nil end
+    local reached = 0
+    for _, price in ipairs(all) do
+        if price >= sellAt then reached = reached + 1 end
+    end
+    local plan = {
+        id = id, usual = usual, sellAt = sellAt,
+        buyMax = math.floor(sellAt * (1 - Advice.CUT) / (1 + Advice.MIN_PROFIT)),
+        reached = reached, known = #all, sold = item.sold,
+        sells = item.sold >= Advice.MIN_SOLD and item.rate >= Advice.MIN_RATE,
+        steady = Quantile(all, 0.25) >= 0.6 * sellAt and Quantile(all, 0.75) <= 1.6 * sellAt,
+    }
+    plan.safe = plan.sells and plan.steady
+    plans[id] = plan
+    return plan
+end
+
+-- What a vendor pays for one, once the game has the item's data.
+function Advice.VendorPrice(id)
+    local getInfo = C_Item and C_Item.GetItemInfo or GetItemInfo
+    local cached = not (C_Item and C_Item.IsItemDataCachedByID) or C_Item.IsItemDataCachedByID(id)
+    local price = cached and getInfo and select(11, getInfo(id))
+    return price and price > 0 and price or nil
+end
+
+-- A row of What to buy, or nil. budget is the most to spend on one item, in copper. The second
+-- value is true when only the budget rules it out.
+function Advice.Buy(id, budget)
+    local price, listed, age = Data.Current(id)
+    if not price or price <= 0 then return nil end
+    local plan = Advice.Plan(id)
+    local vendor = Advice.VendorPrice(id)
+    local row = { id = id, price = price, listed = listed, age = age }
+    if vendor and price < vendor then
+        row.vendor, row.sellAt, row.buyMax, row.back = true, vendor, vendor - 1, vendor
+        row.count = 1 -- how many are this cheap isn't known, so promise the profit of one
+    elseif plan and plan.safe and price <= plan.buyMax and price >= plan.sellAt * Advice.TOO_CHEAP then
+        row.sellAt, row.buyMax, row.back = plan.sellAt, plan.buyMax, plan.sellAt * (1 - Advice.CUT)
+        row.count = math.min(listed or 1, math.max(1, math.floor(plan.sold * Advice.DAY_SHARE)))
+        row.plan = plan
+    else
+        return nil
+    end
+    row.count = math.min(row.count, math.floor(budget / price))
+    if row.count < 1 then return nil, true end
+    row.profit = math.floor((row.back - price) * row.count)
+    if row.profit < 1 then return nil end
+    return row
+end
+
+local ORDER = { now = 1, sell = 2, vendor = 3, wait = 4 }
+
+-- What to do with an item you have: action "now", "sell", "vendor" or "wait", the price to list it
+-- for, and why. bought is your note of buying it ({ price, at }) or nil. Nil without price data.
+function Advice.Sell(id, count, bought)
+    local plan = Advice.Plan(id)
+    local vendor = Advice.VendorPrice(id)
+    local price, _, age = Data.Current(id)
+    local row = { id = id, count = count, now = price, age = age, plan = plan, bought = bought }
+    if not plan then
+        if not vendor then return nil end
+        if price and price * (1 - Advice.CUT) > vendor then
+            row.action, row.price, row.why = "sell", price, "Rarely sold, so its usual price is unknown. This matches the cheapest listing."
+        else
+            row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
+        end
+    elseif vendor and vendor >= math.max(price or 0, plan.sellAt) * (1 - Advice.CUT) then
+        row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
+    elseif not price then
+        row.action, row.price, row.why = "sell", math.floor(plan.usual), "None seen listed in the last two days: ask the usual price."
+    elseif price >= plan.usual * Advice.HIGH then
+        row.action, row.price = "now", price
+        row.why = string.format("%.0f%% over its usual price. Prices this high mostly fell within a week.", (price / plan.usual - 1) * 100)
+    elseif price >= plan.sellAt then
+        row.action, row.price, row.why = "sell", price, "At about its usual price: a fair time to sell."
+    else
+        local held = bought and math.floor((AMT.Now() - bought.at) / 86400) or 0
+        if held >= Advice.HOLD_DAYS then
+            row.action, row.price = "sell", price
+            row.why = string.format("Held for %d days without reaching the sell price: take the going price and use the gold elsewhere.", held)
+        else
+            row.action, row.price = "wait", plan.sellAt
+            row.why = string.format("%.0f%% under its usual price. Wait until the cheapest listing is at the price shown.", (1 - price / plan.usual) * 100)
+        end
+    end
+    row.slow = plan and not plan.sells or false
+    row.worth = math.floor(row.price * count * (row.action == "vendor" and 1 or 1 - Advice.CUT))
+    row.order = ORDER[row.action]
+    return row
+end
+
+function Advice.SortSell(rows)
+    table.sort(rows, function(a, b)
+        if a.order ~= b.order then return a.order < b.order end
+        if a.worth ~= b.worth then return a.worth > b.worth end
+        return a.id < b.id
+    end)
+end
+
+local PER_FRAME = 400
+local run = 0
+
+-- Go through the whole auction house a piece at a time; done(rows, tooDear) gets the buys, best
+-- total profit first, and how many your budget left out. A newer call stops an older one.
+function Advice.FindBuys(budget, done)
+    run = run + 1
+    local mine, ids, at, rows, tooDear = run, Data.Ids(), 1, {}, 0
+    local function tick()
+        if mine ~= run then return end
+        for i = at, math.min(#ids, at + PER_FRAME - 1) do
+            local row, dear = Advice.Buy(ids[i], budget)
+            if row then rows[#rows + 1] = row elseif dear then tooDear = tooDear + 1 end
+        end
+        at = at + PER_FRAME
+        if at <= #ids then
+            if C_Timer and C_Timer.After then C_Timer.After(0, tick) else tick() end
+            return
+        end
+        table.sort(rows, function(a, b)
+            if a.profit ~= b.profit then return a.profit > b.profit end
+            return a.id < b.id
+        end)
+        done(rows, tooDear)
+    end
+    tick()
+end

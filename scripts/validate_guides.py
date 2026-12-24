@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate plain-text RestedXP (#forever) guide files and RXPGuides_ForeverProfessions plugin."""
+"""Validate plain-text RestedXP (#forever) guide files, the RXPGuides_ForeverProfessions plugin and the fga-auctionmaster addon."""
 
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
 ADDON_DIR = ROOT / "RXPGuides_ForeverProfessions"
 TOC_FILE = ADDON_DIR / "RXPGuides_ForeverProfessions.toc"
-FGA_DIR = ROOT / "ForeverGoldAssistant"
-FGA_TOC = FGA_DIR / "ForeverGoldAssistant.toc"
+FGA_DIR = ROOT / "fga-auctionmaster"
+FGA_TOC = FGA_DIR / "fga-auctionmaster.toc"
 
 VALID_ZONES = {
     "Mulgore",
@@ -342,18 +342,20 @@ def main() -> int:
                 all_errors.extend(luac_syntax_errors(luac_bin, lua_path))
 
     if not FGA_TOC.is_file():
-        all_errors.append(f"missing ForeverGoldAssistant TOC: {FGA_TOC}")
+        all_errors.append(f"missing fga-auctionmaster TOC: {FGA_TOC}")
     else:
         fga_toc_lines = FGA_TOC.read_text(encoding="utf-8").splitlines()
         if not any(re.match(r"^## Interface:\s*\d+", line) for line in fga_toc_lines):
             all_errors.append(f"{FGA_TOC}: missing valid '## Interface:' line")
-        for lua_name in ("Data.lua", "History.lua", "Core.lua", "UI.lua"):
+        if "## Dependencies: AuctionMaster" not in fga_toc_lines:
+            all_errors.append(f"{FGA_TOC}: missing '## Dependencies: AuctionMaster'")
+        for lua_name in ("Data.lua", "Advice.lua", "UI.lua"):
             if lua_name not in fga_toc_lines:
                 all_errors.append(f"{FGA_TOC}: does not list {lua_name}")
                 continue
             fga_lua = FGA_DIR / lua_name
             if not fga_lua.is_file():
-                all_errors.append(f"missing ForeverGoldAssistant Lua file: {fga_lua}")
+                all_errors.append(f"missing fga-auctionmaster Lua file: {fga_lua}")
             elif luac_bin:
                 all_errors.extend(luac_syntax_errors(luac_bin, fga_lua))
 
@@ -373,7 +375,7 @@ def main() -> int:
     print(
         f"OK: validated {len(files)} guides (Horde: {len(guides_by_faction['Horde'])}, "
         f"Alliance: {len(guides_by_faction['Alliance'])}), RXPGuides_ForeverProfessions and "
-        f"ForeverGoldAssistant. {lua_note}."
+        f"fga-auctionmaster. {lua_note}."
     )
     return 0
 
