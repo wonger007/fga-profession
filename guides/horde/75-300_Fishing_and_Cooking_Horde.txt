@@ -1,5 +1,5 @@
 #forever
-#version 4
+#version 5
 #group Forever Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
@@ -40,7 +40,8 @@ step
     .goto Orgrimmar,57.4,54.0,-1
     >>Talk to |cRXP_FRIENDLY_Aska Mistrunner|r (Thunder Bluff), |cRXP_FRIENDLY_Eunice Burch|r (Undercity), or |cRXP_FRIENDLY_Zamja|r (Orgrimmar)
     .maxskill cooking,75 >>Learn Apprentice Cooking
-    *Live prices: with TradeSkillMaster and Forever Gold Assistant installed, type /fga and open Cooking. The Level up tab shows the cheapest skill-up right now; What to do lists what to cook and sell.
+    *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
+    *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     .target Aska Mistrunner
     .target Eunice Burch
     .target Zamja
