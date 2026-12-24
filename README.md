@@ -2,7 +2,7 @@
 
 Two World of Warcraft: Forever addons that work on their own or together:
 
-- **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from the AuctionMaster addon's prices. Open it with `/fgam`.
+- **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from the AuctionMaster addon's prices. Open it with `/fga`.
 - **Forever Professions** (`RXPGuides_ForeverProfessions/`): RestedXP guides for every profession, Lockpicking, Camping and Library Books, based on [wow-professions.com/forever](https://www.wow-professions.com/forever/). Crafting guides also say when to buy materials.
 
 ## FGA AuctionMaster
@@ -11,7 +11,7 @@ Two World of Warcraft: Forever addons that work on their own or together:
 
 1. Install and enable **AuctionMaster**, **AuctionMaster: Data** and the data addon for your region (for example **AuctionMaster: Data (US)**).
 2. Copy the `fga-auctionmaster/` folder into your WoW `Interface/AddOns/` directory.
-3. Restart WoW, or `/reload` if the folder was already there, and type `/fgam`.
+3. Restart WoW, or `/reload` if the folder was already there, and type `/fga`.
 
 Prices come from AuctionMaster's data addon and from your own AuctionMaster scans, whichever is newer. Keep the data addon up to date: a cheapest listing older than two days is ignored, and data older than two weeks isn't used at all.
 
@@ -26,9 +26,9 @@ The window opens by itself at the auction house (untick **Open at the auction ho
 
 | Command | Does |
 |---|---|
-| `/fgam` | Opens or closes the window |
-| `/fgam buy` | What to buy |
-| `/fgam sell` | When to sell what you have |
+| `/fga` | Opens or closes the window |
+| `/fga buy` | What to buy |
+| `/fga sell` | When to sell what you have |
 
 ## When to buy crafting materials
 

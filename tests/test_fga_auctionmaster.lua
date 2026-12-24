@@ -259,14 +259,14 @@ Test("item names arriving do not restart the search", function()
     assert(searches == 0)
 end)
 
-Test("/fgam with anything unknown prints the commands", function()
+Test("/fga with anything unknown prints the commands", function()
     Login()
     local printed, original = nil, print
     print = function(text) printed = text end
     local ok, problem = pcall(SlashCmdList.FGAAUCTIONMASTER, "?")
     print = original
     assert(ok, problem)
-    assert(printed and printed:find("/fgam buy", 1, true))
+    assert(SLASH_FGAAUCTIONMASTER1 == "/fga" and printed and printed:find("/fga buy", 1, true))
 end)
 
 if failed > 0 then

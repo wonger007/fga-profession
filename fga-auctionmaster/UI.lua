@@ -465,7 +465,7 @@ events:SetScript("OnEvent", function(_, event, name, success)
     end
 end)
 
-SLASH_FGAAUCTIONMASTER1 = "/fgam"
+SLASH_FGAAUCTIONMASTER1 = "/fga"
 SlashCmdList["FGAAUCTIONMASTER"] = function(text)
     local command = (text or ""):lower():match("^%s*(%S*)")
     if command == "" then
@@ -473,6 +473,6 @@ SlashCmdList["FGAAUCTIONMASTER"] = function(text)
     elseif command == "buy" or command == "sell" then
         AMT.Open(command)
     else
-        print(PREFIX .. "/fgam opens the window; /fgam buy: what to buy; /fgam sell: when to sell what you have.")
+        print(PREFIX .. "/fga opens the window; /fga buy: what to buy; /fga sell: when to sell what you have.")
     end
 end
