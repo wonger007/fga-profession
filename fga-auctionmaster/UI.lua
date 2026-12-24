@@ -168,7 +168,9 @@ function AMT.Refresh()
     Advice.FindBuys((GetMoney() or 0) * db.share / 100, function(found, dear)
         if tab ~= "buy" then return end
         rows, tooDear = found, dear
-        if dear > 0 then
+        if dear > 0 and db.share >= SHARES[#SHARES] then
+            message = "Nothing worth buying costs less than the gold you have."
+        elseif dear > 0 then
             message = "Nothing worth buying costs less than your limit per item.\nRaise the limit with the Spend up to button."
         else
             message = "Nothing is cheap enough to resell safely right now.\nScan the auction house with AuctionMaster and this list updates."
@@ -398,7 +400,10 @@ local function AddItemLines(tooltip, id)
     local plan = Advice.Plan(id)
     if not plan then return end
     shown[tooltip] = true
-    if plan.safe then
+    local vendor = Advice.VendorPrice(id)
+    if vendor and vendor >= plan.sellAt * (1 - Advice.CUT) then
+        tooltip:AddLine(string.format("FGA: a vendor pays %s, more than reselling would", Money(vendor)), 1, 0.82, 0)
+    elseif plan.safe then
         tooltip:AddLine(string.format("FGA: pay up to %s, sell at %s", Money(plan.buyMax), Money(plan.sellAt)), 1, 0.82, 0)
     else
         tooltip:AddLine(string.format("FGA: sell at %s. Risky to resell: %s", Money(plan.sellAt),

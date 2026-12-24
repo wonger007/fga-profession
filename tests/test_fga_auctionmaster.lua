@@ -217,6 +217,25 @@ Test("the footer and message name the limit when it leaves everything out", func
     assert(not Shows(".  1 cost"))
 end)
 
+Test("with all your gold as the limit, the message does not say to raise it", function()
+    local addon = Login({ gold = 100 })
+    FGAAuctionMasterDB.share = 100
+    Open(addon)
+    assert(Shows("costs less than the gold you have") and not Shows("Raise the limit"))
+end)
+
+Test("the item tooltip names the vendor when it pays more than reselling", function()
+    local function Lines(vendorPrice)
+        GameTooltip = CreateFrame()
+        Login({ vendor = { [100] = vendorPrice } })
+        GameTooltip.GetItem = function() return "item100", "item:100" end
+        GameTooltip.scripts.OnTooltipSetItem(GameTooltip)
+        return table.concat(GameTooltip.lines, " ")
+    end
+    assert(Lines(900):find("vendor", 1, true) and not Lines(900):find("sell at", 1, true))
+    assert(Lines(10):find("sell at", 1, true))
+end)
+
 Test("only equipped bags are read", function()
     Open(Login(), "sell")
     assert(highestBag == 4, highestBag)

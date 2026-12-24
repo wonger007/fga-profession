@@ -22,7 +22,7 @@ The window opens by itself at the auction house (untick **Open at the auction ho
 - **What to buy:** items cheap enough to resell, with the most to pay, how many to buy, what to sell them at and the expected profit after the auction house's 5% cut. Hover over a row for the steps. Click **Bought** to keep track of a purchase.
 - **When to sell:** what to do with the items in your bags and the ones you marked as bought: sell now, sell, wait or vendor.
 - **Spend up to 25% per item:** how much of your gold to put into one item. Click it to change it.
-- **Item tooltips** add "FGA: pay up to ..., sell at ...". That price is for reselling at a profit. For materials you will use yourself, go by AuctionMaster's own "Vs. usual price" line instead.
+- **Item tooltips** add "FGA: pay up to ..., sell at ...", or say so when a vendor pays more. That price is for reselling at a profit. For materials you will use yourself, go by AuctionMaster's own "Vs. usual price" line instead.
 
 | Command | Does |
 |---|---|
