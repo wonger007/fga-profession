@@ -141,7 +141,7 @@ function Advice.Sell(id, count, bought)
             row.why = string.format("%.0f%% under its usual price. Wait until the cheapest listing is at the price shown.", (1 - price / plan.usual) * 100)
         end
     end
-    row.slow = plan and not plan.sells or false
+    row.slow = row.action ~= "vendor" and plan ~= nil and not plan.sells
     row.worth = math.floor(row.price * count * (row.action == "vendor" and 1 or 1 - Advice.CUT))
     row.order = ORDER[row.action]
     return row

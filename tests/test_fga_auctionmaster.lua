@@ -86,12 +86,12 @@ local function Encode(number)
     return text
 end
 
--- items: { id, price, median, days }, ascending ids; every day's price is the median.
+-- items: { id, price, median, days, sold (per day) }, ascending ids; every day's price is the median.
 local function MarketData(items, age)
     local data, history, last = {}, {}, 0
     for _, item in ipairs(items) do
         data[#data + 1] = table.concat({ Encode(item.id - last), item.price and Encode(item.price) or "",
-            Encode(item.price and 50 or 0), Encode(item.median), Encode(5000), Encode(80), Encode(5000) }, ",")
+            Encode(item.price and 50 or 0), Encode(item.median), Encode((item.sold or 50) * 100), Encode(80), Encode(5000) }, ",")
         local line = { Encode(item.id - last) }
         for _ = 1, item.days or 18 do line[#line + 1] = "0" end
         history[#history + 1] = table.concat(line, ",")
@@ -192,6 +192,14 @@ end)
 Test("held too long: otherwise the going price", function()
     local row = Login({ vendor = { [100] = 10 } }).Advice.Sell(100, 1, { price = 500, at = LONG_AGO })
     assert(row.action == "sell" and row.price == 600)
+end)
+
+Test("a slow seller is called slow, but not when it goes to a vendor", function()
+    local slow = { { id = 100, price = 1000, median = 1000, sold = 1 } }
+    local row = Login({ items = slow }).Advice.Sell(100, 1)
+    assert(row.action == "sell" and row.slow)
+    row = Login({ items = slow, vendor = { [100] = 990 } }).Advice.Sell(100, 1)
+    assert(row.action == "vendor" and not row.slow)
 end)
 
 Test("something bought without a price stays listed, away or in the bags", function()
