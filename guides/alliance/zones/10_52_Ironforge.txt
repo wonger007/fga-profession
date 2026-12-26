@@ -400,7 +400,7 @@ step
     .accept 2398 >>Accept The Lost Dwarves
     .target Prospector Stormpike
     *The Lost Dwarves: keep it, you turn it in when you go to Baelog in Uldaman
-    *The Lost Dwarves: a quest of Uldaman, done there or close by
+    *The Lost Dwarves: done inside Uldaman. Pick it up now, finish it with a group
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -470,7 +470,7 @@ step
     .accept 2200 >>Accept Back to Uldaman
     .target Talvash del Kissel
     *Back to Uldaman: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
-    *Back to Uldaman: needed for quests in Uldaman
+    *Back to Uldaman: done inside Uldaman. Pick it up now, finish it with a group
     .isQuestTurnedIn 2199
 step
     .goto Ironforge,36.38,3.61

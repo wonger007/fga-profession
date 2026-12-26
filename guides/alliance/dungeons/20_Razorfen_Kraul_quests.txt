@@ -54,10 +54,6 @@ step
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
-    .goto The Barrens,62.33,37.62,0
-    >>You already carry |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
-    .complete 1221,4
-step
     .goto The Barrens,62.33,37.62
     >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
     >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)

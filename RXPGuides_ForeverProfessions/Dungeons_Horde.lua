@@ -779,10 +779,6 @@ step
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
-    .goto The Barrens,62.33,37.62,0
-    >>You already carry |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
-    .complete 1221,4
-step
     .goto The Barrens,62.33,37.62
     >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
     >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
@@ -2441,12 +2437,6 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Enter Maraudon with a group|r
-    >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
-    .accept 7066 >>Accept Seed of Life (level 45)
-    .target Zaetar's Spirit
-step
-    .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
     >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
@@ -2486,15 +2476,24 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
+    .complete 7064,1
+    .mob Princess Theradras
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
+    .accept 7066 >>Accept Seed of Life (level 45)
+    .target Zaetar's Spirit
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
     >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     >>Open |cRXP_PICK_Shard of Pure Light|r. Loot |cRXP_LOOT_An'she's Radiance|r (An'she's Radiance)
-    .complete 7064,1
     .complete 7067,1
     .complete 93404,1
     .complete 93404,2
     .complete 96776,1
-    .mob Princess Theradras
 step
     .goto Desolace,23.22,70.33
     >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
@@ -3164,12 +3163,13 @@ step
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
     >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where (The God Hakkar)
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
     .complete 1445,1
     .complete 1446,1
     .complete 3528,1
     .complete 4146,1
+    .use 10465
     .mob Cursed Atal'ai
     .mob Atal'ai Warrior
     .mob Atal'ai Witch Doctor
@@ -3563,6 +3563,16 @@ step
     .accept 97197 >>Accept Fragment of the Firelands
     .target Alaana Stormwalker
 step
+    .goto Badlands,3.33,48.26
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    .accept 3906 >>Accept Disharmony of Flame (level 48)
+    .target Thunderheart
+step
+    .goto Badlands,3.02,47.81
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    .accept 4061 >>Accept The Rise of the Machines (level 52)
+    .target Hierophant Theodora Mulvadania
+step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3441 >>Accept Divine Retribution
@@ -3646,6 +3656,16 @@ step
     .accept 3463 >>Accept Set Them Ablaze!
     .target Squire Maltrake
 step
+    .goto Searing Gorge,33.30,54.48
+    >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
+    .complete 3463,4
+    .use 10515
+step
+    .goto Searing Gorge,35.67,60.68
+    >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
+    .complete 3463,1
+    .use 10515
+step
     .goto Searing Gorge,44.03,60.91
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
     .complete 3463,2
@@ -3654,47 +3674,6 @@ step
     .goto Searing Gorge,50.07,54.74
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
     .complete 3463,3
-    .use 10515
-step
-    .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
-    .accept 4061 >>Accept The Rise of the Machines (level 52)
-    .target Hierophant Theodora Mulvadania
-step
-    .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
-    .accept 3906 >>Accept Disharmony of Flame (level 48)
-    .target Thunderheart
-step
-    .goto Burning Steppes,66.06,21.95
-    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .accept 4136 >>Accept Ribbly Screwspigot (level 48)
-    .target Yuka Screwspigot
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain (level 50)
-    .target Maxwort Uberglint
-step
-    .goto Burning Steppes,62.77,34.99
-    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
-    .complete 4061,1
-    .mob War Reaver
-    .mob Greater Obsidian Elemental
-step
-    .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
-    .complete 3906,1
-    .mob Overmaster Pyron
-step
-    .goto Searing Gorge,35.67,60.68
-    >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,1
-    .use 10515
-step
-    .goto Searing Gorge,33.30,54.48
-    >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,4
     .use 10515
 step
     .goto Searing Gorge,39.17,39.00
@@ -3707,38 +3686,33 @@ step
     .accept 3481 >>Accept Trinkets...
     .turnin 3481 >>Turn in Trinkets...
 step
-    .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
-    .turnin 3906 >>Turn in Disharmony of Flame
-    .accept 3907 >>Accept Disharmony of Fire (level 48)
-    .target Thunderheart
+    .goto Searing Gorge,34.80,85.30
+    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
+    .complete 3906,1
+    .mob Overmaster Pyron
 step
-    .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
-    .turnin 4061 >>Turn in The Rise of the Machines
-    .accept 4062 >>Accept The Rise of the Machines (level 52)
-    .target Hierophant Theodora Mulvadania
+    .goto Burning Steppes,28.96,28.93
+    >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
+    .accept 3801 >>Accept Dark Iron Legacy (level 48)
+    .turnin 3801 >>Turn in Dark Iron Legacy
+    .accept 3802 >>Accept Dark Iron Legacy (level 48)
+    .target Franclorn Forgewright
 step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
-    .accept 7201 >>Accept The Last Element (level 48)
-    .target Shadowmage Vivian Lagrave
+    .goto Burning Steppes,62.77,34.99
+    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
+    .complete 4061,1
+    .mob War Reaver
+    .mob Greater Obsidian Elemental
 step
-    .goto Badlands,3.74,47.43
-    >>Click |cRXP_PICK_WANTED|r
-    .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves (level 48)
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
+    .target Maxwort Uberglint
 step
-    .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 3981 >>Accept Commander Gor'shak (level 48)
-    .target Galamav the Marksman
-step
-    .goto Badlands,25.95,44.87
-    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 4062 >>Turn in The Rise of the Machines
-    .accept 4063 >>Accept The Rise of the Machines (level 52)
-    .target Lotwil Veriatus
+    .goto Burning Steppes,66.06,21.95
+    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
+    .accept 4136 >>Accept Ribbly Screwspigot (level 48)
+    .target Yuka Screwspigot
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
@@ -3759,18 +3733,45 @@ step
     .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
-    .goto Burning Steppes,28.96,28.93
-    >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
-    .accept 3801 >>Accept Dark Iron Legacy (level 48)
-    .turnin 3801 >>Turn in Dark Iron Legacy
-    .accept 3802 >>Accept Dark Iron Legacy (level 48)
-    .target Franclorn Forgewright
+    .goto Badlands,3.33,48.26
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    .turnin 3906 >>Turn in Disharmony of Flame
+    .accept 3907 >>Accept Disharmony of Fire (level 48)
+    .target Thunderheart
+step
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
+    .accept 7201 >>Accept The Last Element (level 48)
+    .target Shadowmage Vivian Lagrave
+step
+    .goto Badlands,3.02,47.81
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    .turnin 4061 >>Turn in The Rise of the Machines
+    .accept 4062 >>Accept The Rise of the Machines (level 52)
+    .target Hierophant Theodora Mulvadania
+step
+    .goto Badlands,3.74,47.43
+    >>Click |cRXP_PICK_WANTED|r
+    .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves (level 48)
+step
+    .goto Badlands,5.96,47.73
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
+    .accept 3981 >>Accept Commander Gor'shak (level 48)
+    .target Galamav the Marksman
+step
+    .goto Badlands,25.95,44.87
+    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
+    .turnin 4062 >>Turn in The Rise of the Machines
+    .accept 4063 >>Accept The Rise of the Machines (level 52)
+    .target Lotwil Veriatus
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
-    .complete 4136,1
-    .mob Ribbly Screwspigot
+    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
+    .complete 4024,1
+    .use 11231
+    .mob Bael'Gar
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -3824,7 +3825,6 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r or do what the quest asks there (What Is Going On?)
-    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Head of Argelmach|r (The Rise of the Machines)
     >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
     >>Kill |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
@@ -3832,10 +3832,10 @@ step
     >>Kill |cRXP_ENEMY_Anvilrage Footman|r (KILL ON SIGHT: Dark Iron Dwarves)
     >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
     >>Kill |cRXP_ENEMY_Hurley Blackbreath|r or |cRXP_ENEMY_Blackbreath Crony|r. Loot |cRXP_LOOT_Lost Thunderbrew Recipe|r (Lost Thunderbrew Recipe)
+    >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
     >>Kill |cRXP_ENEMY_Molten War Golem|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Warbringer Construct|r. Loot |cRXP_LOOT_Essence of the Elements|r (The Last Element)
     >>Kill |cRXP_ENEMY_Magmus|r. Loot |cRXP_LOOT_Fragment of the Firelands|r (Fragment of the Firelands)
     .complete 4001,1
-    .complete 4024,1
     .complete 4063,1
     .complete 4063,2
     .complete 4081,1
@@ -3843,10 +3843,9 @@ step
     .complete 4081,3
     .complete 4123,1
     .complete 4134,1
+    .complete 4136,1
     .complete 7201,1
     .complete 97197,1
-    .use 11231
-    .mob Bael'Gar
     .mob Golem Lord Argelmach
     .mob Warbringer Construct
     .mob Ragereaver Golem
@@ -3856,38 +3855,20 @@ step
     .mob Anvilrage Footman
     .mob Hurley Blackbreath
     .mob Blackbreath Crony
+    .mob Ribbly Screwspigot
     .mob Molten War Golem
     .mob Magmus
     .target Kharan Mighthammer
 step
-    .goto Un'Goro Crater,31.96,49.63,0
+    .goto Badlands,2.90,47.76,0
     >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
     .complete 4201,1
 step
-    .goto Un'Goro Crater,31.96,49.63
-    >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
-    .complete 4201,3
-    .use 11412
-step
-    .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
-    .turnin 97197 >>Turn in Fragment of the Firelands
-    .target Alaana Stormwalker
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 4001 >>Turn in What Is Going On?
-    .accept 4002 >>Accept The Eastern Kingdoms (level 48)
-    .turnin 4002 >>Turn in The Eastern Kingdoms
-    .accept 4003 >>Accept The Royal Rescue (level 48)
-    .target Thrall
-step
-    .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
-    .complete 4201,2
-    .mob Cliff Thunderer
-    .mob Cliff Breaker
-    .mob Cliff Walker
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    .turnin 7201 >>Turn in The Last Element
+    .turnin 4134 >>Turn in Lost Thunderbrew Recipe
+    .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
@@ -3898,20 +3879,33 @@ step
     >>Click |cRXP_PICK_KILL ON SIGHT|r
     .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials (level 50)
 step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .turnin 7201 >>Turn in The Last Element
-    .turnin 4134 >>Turn in Lost Thunderbrew Recipe
-    .target Shadowmage Vivian Lagrave
+    .goto Azshara,50.04,81.70
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    .complete 4201,2
+    .mob Cliff Thunderer
+    .mob Cliff Breaker
+    .mob Cliff Walker
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 4001 >>Turn in What Is Going On?
+    .accept 4002 >>Accept The Eastern Kingdoms (level 48)
+    .turnin 4002 >>Turn in The Eastern Kingdoms
+    .accept 4003 >>Accept The Royal Rescue (level 48)
+    .target Thrall
+step
+    .goto Mulgore,33.35,22.54
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    .turnin 97197 >>Turn in Fragment of the Firelands
+    .target Alaana Stormwalker
+step
+    .goto Un'Goro Crater,31.96,49.63
+    >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
+    .complete 4201,3
+    .use 11412
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    .complete 4082,3
-    .mob Anvilrage Officer
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
     .turnin 4201 >>Turn in The Love Potion
     .target Mistress Nagmara
@@ -3933,10 +3927,13 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Anvilrage Medic|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
     >>Kill |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
     .complete 4082,1
     .complete 4082,2
+    .complete 4082,3
     .mob Anvilrage Medic
     .mob Anvilrage Soldier
+    .mob Anvilrage Officer
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
@@ -3978,10 +3975,6 @@ step
     .turnin 4122 >>Turn in Grark Lorkrub
     .accept 4121 >>Accept Precarious Predicament (level 52)
     .target Grark Lorkrub
-step
-    .goto Burning Steppes,25.73,27.10,0
-    >>You already carry |cRXP_LOOT_Thorium Shackles|r (Precarious Predicament)
-    +Precarious Predicament: part 1 done
 step
     .goto Burning Steppes,25.73,27.10
     >>Prisoner Transport (Precarious Predicament)
@@ -4263,8 +4256,9 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where (The God Hakkar)
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     .complete 3528,1
+    .use 10465
 step
     .goto Winterspring,61.63,38.61
     >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
@@ -5233,8 +5227,9 @@ step
     .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,22.23,63.51,0
-    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where (To Kill With Purpose)
+    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where. You need |cRXP_LOOT_Mortar and Pestle|r for this, which the quest gives you (To Kill With Purpose)
     .complete 6022,1
+    .use 15454
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
@@ -5850,7 +5845,7 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where (Shards of the Felvine)
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
     >>Kill |cRXP_ENEMY_Pusillin|r. Loot |cRXP_LOOT_Book of Incantations|r (Pusillin and the Elder Azj'Tordin)
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     >>Kill |cRXP_ENEMY_Prince Tortheldrin|r (The Madness Within)
@@ -5858,6 +5853,7 @@ step
     .complete 7441,1
     .complete 7461,1
     .complete 7461,2
+    .use 18539
     .mob Pusillin
     .mob Immol'thar
     .mob Prince Tortheldrin

@@ -193,7 +193,7 @@ step
     .accept 4241 >>Accept Marshal Windsor
     .target Marshal Maxwell
     *Marshal Windsor: keep it, you turn it in when you go to Marshal Windsor in Blackrock Depths
-    *Marshal Windsor: needed for quests in Blackrock Depths, Blackrock Spire
+    *Marshal Windsor: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4224
 step
     .goto Burning Steppes,81.00,46.79

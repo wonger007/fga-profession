@@ -165,8 +165,9 @@ step
     .target Sentinel Velene Starstrike
 step
     .goto Ashenvale,49.80,67.21,0
-    >>Get |cRXP_LOOT_Divined Scroll|r. Check the quest log for where (Elemental Bracers)
+    >>Get |cRXP_LOOT_Divined Scroll|r. Check the quest log for where. You need |cRXP_LOOT_Divining Scroll|r for this, which the quest gives you (Elemental Bracers)
     .complete 1016,1
+    .use 5456
 step
     .goto Ashenvale,49.80,67.21
     >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r

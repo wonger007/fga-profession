@@ -5,7 +5,7 @@
 << Alliance
 #name 34-45 Badlands (A)
 #displayname 34-45 Badlands
-#next 43-58 Searing Gorge (A)
+#next 43-52 Searing Gorge (A)
 
 step
     .goto Badlands,37.57,15.26,0

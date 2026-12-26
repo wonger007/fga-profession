@@ -42,12 +42,13 @@ step
     .accept 3845 >>Accept It's a Secret to Everybody
 step
     .goto Un'Goro Crater,49.46,48.48,0
-    >>Get |cRXP_LOOT_Lion-headed Key|r. Check the quest log for where (It's a Secret to Everybody)
-    >>Get |cRXP_LOOT_Curled Map Parchment|r. Check the quest log for where (It's a Secret to Everybody)
-    >>Get |cRXP_LOOT_Large Compass|r. Check the quest log for where (It's a Secret to Everybody)
+    >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Lion-headed Key|r is in it (It's a Secret to Everybody)
+    >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Curled Map Parchment|r is in it (It's a Secret to Everybody)
+    >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Large Compass|r is in it (It's a Secret to Everybody)
     .complete 3845,3
     .complete 3845,2
     .complete 3845,1
+    .use 11107
 step
     .goto Un'Goro Crater,49.46,48.48
     >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)

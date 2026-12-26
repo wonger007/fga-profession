@@ -108,7 +108,6 @@ step
 step
     .goto Tanaris,67.06,23.89
     >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
-    .turnin -2876,1 >>Turn in Ship Schedules if you have it
     .accept 8366 >>Accept Southsea Shakedown
     .target Security Chief Bilgewhizzle
 step
@@ -120,68 +119,60 @@ step
 step
     .goto Tanaris,66.82,22.29
     >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 2781 >>Accept WANTED: Caliph Scorpidsting
     .accept 2875 >>Accept WANTED: Andre Firebeard
+    .accept 2781 >>Accept WANTED: Caliph Scorpidsting
 step
     .goto Tanaris,66.56,22.27
     >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r
     .accept 8365 >>Accept Pirate Hats Ahoy!
     .target Haughty Modiste
 step
-    .goto Tanaris,52.30,26.89
-    >>Talk to |cRXP_FRIENDLY_Jhordy Lapforge|r
-    .accept 97536 >>Accept Gnomish Garbage
-    .turnin 97536 >>Turn in Gnomish Garbage
-    .target Jhordy Lapforge
-step
-    .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
-    .turnin -2864,1 >>Turn in Tran'rek if you have it
-    .accept 2865 >>Accept Scarab Shells
-    .target Tran'rek
-    *Scarab Shells: done inside Zul'Farrak. Pick it up now, finish it with a group
-step
-    .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
-    .accept 992 >>Accept Gadgetzan Water Survey
-    .target Senior Surveyor Fizzledowser
-step
-    .goto Tanaris,39.00,29.00
-    >>Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r. You need |cRXP_LOOT_Untapped Dowsing Widget|r for this, which the quest gives you (Gadgetzan Water Survey)
-    .complete 992,1
-    .use 8584
-step
-    .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
-    .turnin 992 >>Turn in Gadgetzan Water Survey
-    .target Senior Surveyor Fizzledowser
-step
-    .goto Tanaris,51.41,28.75
-    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
-    .accept 3042 >>Accept Troll Temper
-    .target Trenton Lighthammer
-    *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
-step
-    .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
-    .turnin -4450,1 >>Turn in Ledger from Tanaris if you have it
-    .target Krinkle Goodsteel
-    .isOnQuest 4450
+    .goto Tanaris,52.49,28.45
+    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
+    .accept 1707 >>Accept Water Pouch Bounty
+    .target Spigot Operator Luglunket
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .accept 1690 >>Accept Wastewander Justice
     .target Chief Engineer Bilgewhizzle
 step
-    .goto Tanaris,52.49,28.45
-    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
-    .accept 1707 >>Accept Water Pouch Bounty
-    .target Spigot Operator Luglunket
-step
     .goto Tanaris,61.77,38.17
     >>Kill |cRXP_ENEMY_Caliph Scorpidsting|r. Loot |cRXP_LOOT_Caliph Scorpidsting's Head|r (WANTED: Caliph Scorpidsting)
     .complete 2781,1
     .mob Caliph Scorpidsting
+step
+    .goto Tanaris,63.76,31.40
+    >>Kill |cRXP_ENEMY_Wastewander Thief|r (Wastewander Justice)
+    >>Kill |cRXP_ENEMY_Wastewander Bandit|r (Wastewander Justice)
+    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
+    .complete 1690,2
+    .complete 1690,1
+    .complete 1707,1
+    .mob Wastewander Thief
+    .mob Wastewander Bandit
+    .mob Wastewander Rogue
+    .mob Wastewander Shadow Mage
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .turnin 2781 >>Turn in WANTED: Caliph Scorpidsting
+    .turnin 1690 >>Turn in Wastewander Justice
+    .accept 1691 >>Accept More Wastewander Justice
+    .target Chief Engineer Bilgewhizzle
+step
+    .goto Tanaris,58.53,37.45
+    >>Kill |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
+    >>Kill |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
+    .complete 1691,2
+    .complete 1691,3
+    .mob Wastewander Assassin
+    .mob Wastewander Shadow Mage
+step
+    .goto Tanaris,63.71,38.62
+    >>Kill |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
+    .complete 1691,1
+    .mob Wastewander Rogue
 step
     .goto Tanaris,72.17,46.76
     >>Open |cRXP_PICK_Stolen Cargo|r. Loot |cRXP_LOOT_Stoley's Shipment|r (Stoley's Shipment)
@@ -224,8 +215,8 @@ step
 step
     .goto Tanaris,67.06,23.89
     >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
-    .turnin 8366 >>Turn in Southsea Shakedown
     .turnin 2875 >>Turn in WANTED: Andre Firebeard
+    .turnin 8366 >>Turn in Southsea Shakedown
     .target Security Chief Bilgewhizzle
 step
     .goto Tanaris,66.56,22.27
@@ -233,17 +224,18 @@ step
     .turnin 8365 >>Turn in Pirate Hats Ahoy!
     .target Haughty Modiste
 step
-    .goto Tanaris,63.90,31.23
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
-    >>Kill |cRXP_ENEMY_Wastewander Bandit|r (Wastewander Justice)
-    >>Kill |cRXP_ENEMY_Wastewander Thief|r (Wastewander Justice)
-    .complete 1707,1
-    .complete 1690,1
-    .complete 1690,2
-    .mob Wastewander Rogue
-    .mob Wastewander Thief
-    .mob Wastewander Shadow Mage
-    .mob Wastewander Bandit
+    .goto Tanaris,52.30,26.89
+    >>Talk to |cRXP_FRIENDLY_Jhordy Lapforge|r
+    .accept 97536 >>Accept Gnomish Garbage
+    .turnin 97536 >>Turn in Gnomish Garbage
+    .target Jhordy Lapforge
+step
+    .goto Tanaris,51.57,26.76
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    .turnin -2864,1 >>Turn in Tran'rek if you have it
+    .accept 2865 >>Accept Scarab Shells
+    .target Tran'rek
+    *Scarab Shells: done inside Zul'Farrak. Pick it up now, finish it with a group
 step
     .goto Tanaris,52.49,28.45
     >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
@@ -252,163 +244,73 @@ step
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
-    .turnin 2781 >>Turn in WANTED: Caliph Scorpidsting
-    .turnin 1690 >>Turn in Wastewander Justice
-    .accept 1691 >>Accept More Wastewander Justice
-    .target Chief Engineer Bilgewhizzle
-step
-    .goto Tanaris,58.53,37.45
-    >>Kill |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
-    >>Kill |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
-    .complete 1691,2
-    .complete 1691,3
-    .mob Wastewander Assassin
-    .mob Wastewander Shadow Mage
-step
-    .goto Tanaris,60.08,37.03
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
-    .complete 1691,1
-    .mob Wastewander Rogue
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .turnin 1691 >>Turn in More Wastewander Justice
     .target Chief Engineer Bilgewhizzle
 step
-    .goto Tanaris,52.46,28.51,0
+    .goto Tanaris,51.46,28.81
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    .turnin -4450,1 >>Turn in Ledger from Tanaris if you have it
+    .target Krinkle Goodsteel
+    .isOnQuest 4450
+step
+    .goto Tanaris,51.41,28.75
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    .accept 3042 >>Accept Troll Temper
+    .target Trenton Lighthammer
+    *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
+step
+    .goto Tanaris,50.21,27.48
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    .accept 992 >>Accept Gadgetzan Water Survey
+    .target Senior Surveyor Fizzledowser
+step
+    .goto Tanaris,39.00,29.00
+    >>Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r. You need |cRXP_LOOT_Untapped Dowsing Widget|r for this, which the quest gives you (Gadgetzan Water Survey)
+    .complete 992,1
+    .use 8584
+step
+    .goto Tanaris,50.21,27.48
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    .turnin 992 >>Turn in Gadgetzan Water Survey
+    .target Senior Surveyor Fizzledowser
+step
+    .goto Tanaris,50.21,27.48,0
     >>|cRXP_WARN_The next quests are for level 44 and up. If you're lower, do another zone of your level first|r
     .xp 44
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
-    .accept 2768 >>Accept Divino-matic Rod
-    .target Chief Engineer Bilgewhizzle
-    *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
-step
-    .goto Tanaris,51.81,28.66
-    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r
-    .accept 2605 >>Accept The Thirsty Goblin
-    .target Marin Noggenfogger
-step
-    .goto Tanaris,52.82,27.40
-    >>Talk to |cRXP_FRIENDLY_Andi Lynn|r
-    .accept 5863 >>Accept The Dunemaul Compound
-    .target Andi Lynn
-step
-    .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
-    .accept 3362 >>Accept Thistleshrub Valley (level 45)
-    .target Tran'rek
 step
     .goto Tanaris,50.21,27.48
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
     .accept 82 >>Accept Noxious Lair Investigation
     .target Senior Surveyor Fizzledowser
 step
-    .goto Feralas,58.19,57.76
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
-    .complete 3520,1
-    .use 10699
-    .target Screecher Spirit
-step
-    .goto Tanaris,34.79,43.70
-    >>Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
-    .complete 82,1
-    .mob Centipaar Stinger
-    .mob Centipaar Wasp
-    .mob Centipaar Swarmer
-step
-    .goto Tanaris,41.09,52.19
-    >>Kill |cRXP_ENEMY_Dunemaul Brute|r (The Dunemaul Compound)
-    .complete 5863,1
-    .mob Dunemaul Brute
-step
-    .goto Tanaris,41.50,57.81
-    >>Kill |cRXP_ENEMY_Gor'marok the Ravager|r (The Dunemaul Compound)
-    .complete 5863,3
-    .mob Gor'marok the Ravager
-step
-    .goto Tanaris,38.53,54.74
-    >>Kill |cRXP_ENEMY_Dunemaul Enforcer|r (The Dunemaul Compound)
-    .complete 5863,2
-    .mob Dunemaul Enforcer
-step
-    .goto Tanaris,29.65,66.40
-    >>Kill |cRXP_ENEMY_Gnarled Thistleshrub|r (Thistleshrub Valley)
-    >>Kill |cRXP_ENEMY_Thistleshrub Dew Collector|r. Loot |cRXP_LOOT_Laden Dew Gland|r (The Thirsty Goblin)
-    >>Kill |cRXP_ENEMY_Thistleshrub Rootshaper|r (Thistleshrub Valley)
-    .complete 3362,1
-    .complete 2605,1
-    .complete 3362,2
-    .mob Gnarled Thistleshrub
-    .mob Thistleshrub Dew Collector
-    .mob Thistleshrub Rootshaper
-step
-    .goto Tanaris,29.48,60.51
-    >>Talk to |cRXP_FRIENDLY_Tooga|r
-    .accept 97540 >>Accept Oasis
-    .turnin 97540 >>Turn in Oasis
-    .accept 1560 >>Accept Tooga's Quest
-    .target Tooga
-step
-    .goto Tanaris,66.58,25.67
-    >>Talk to |cRXP_FRIENDLY_Torta|r or do what the quest asks there (Tooga's Quest)
-    .complete 1560,1
-    .target Torta
-step
-    .goto Tanaris,66.58,25.67
-    >>Talk to |cRXP_FRIENDLY_Torta|r
-    .turnin 1560 >>Turn in Tooga's Quest
-    .target Torta
-step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
-    .accept 97530 >>Accept Dunemaul Dues
-    .target Security Chief Bilgewhizzle
+    .goto Tanaris,51.57,26.76
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    .accept 3362 >>Accept Thistleshrub Valley (level 45)
+    .target Tran'rek
 step
     .goto Tanaris,52.82,27.40
     >>Talk to |cRXP_FRIENDLY_Andi Lynn|r
-    .turnin 5863 >>Turn in The Dunemaul Compound
+    .accept 5863 >>Accept The Dunemaul Compound
     .target Andi Lynn
 step
     .goto Tanaris,51.81,28.66
     >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r
-    .turnin 2605 >>Turn in The Thirsty Goblin
-    .accept 2606 >>Accept In Good Taste
+    .accept 2605 >>Accept The Thirsty Goblin
     .target Marin Noggenfogger
-step
-    .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
-    .turnin 82 >>Turn in Noxious Lair Investigation
-    .target Alchemist Pestlezugg
-step
-    .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
-    .accept 10 >>Accept The Scrimshank Redemption
-    .target Senior Surveyor Fizzledowser
-step
-    .goto Tanaris,49.85,36.99
-    >>Kill |cRXP_ENEMY_Scorpid Tail Lasher|r, |cRXP_ENEMY_Glasshide Basilisk|r or |cRXP_ENEMY_Roc|r until you get |cRXP_LOOT_OOX-17/TN Distress Beacon|r, then use it to start the quest
-    .mob Scorpid Tail Lasher
-    .mob Glasshide Basilisk
-    .mob Roc
-    .collect 8623,1,351
-    .use 8623
-    .accept 351 >>Accept Find OOX-17/TN!
 step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .accept 3161 >>Accept Gahz'ridian
     .target Marvon Rivetseeker
 step
-    .goto Tanaris,41.04,72.65
-    >>Kill |cRXP_ENEMY_Dunemaul Ogre|r, |cRXP_ENEMY_Dunemaul Brute|r or |cRXP_ENEMY_Dunemaul Warlock|r. Loot |cRXP_LOOT_Brilliantly Polished Bangle|r (Dunemaul Dues)
+    .goto Tanaris,41.50,57.81
+    >>Kill |cRXP_ENEMY_Gor'marok the Ravager|r (The Dunemaul Compound)
+    .complete 5863,3
+    .mob Gor'marok the Ravager
+step
+    .goto Tanaris,40.20,73.30
     >>Open |cRXP_PICK_Gahz'ridian|r. Loot |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
-    .complete 97530,1
     .complete 3161,1
-    .mob Dunemaul Ogre
-    .mob Dunemaul Brute
-    .mob Dunemaul Warlock
 step
     .goto Tanaris,37.63,81.40
     >>Click |cRXP_PICK_Uldum Pedestal|r
@@ -439,6 +341,92 @@ step
     *Return to Ironforge: keep it, you turn it in when you go to Historian Karnik in Ironforge
     .isQuestTurnedIn 2954
 step
+    .goto Tanaris,28.97,67.51
+    >>Kill |cRXP_ENEMY_Thistleshrub Dew Collector|r. Loot |cRXP_LOOT_Laden Dew Gland|r (The Thirsty Goblin)
+    >>Kill |cRXP_ENEMY_Gnarled Thistleshrub|r (Thistleshrub Valley)
+    .complete 2605,1
+    .complete 3362,1
+    .mob Thistleshrub Dew Collector
+    .mob Gnarled Thistleshrub
+step
+    .goto Tanaris,29.40,64.58
+    >>Kill |cRXP_ENEMY_Thistleshrub Rootshaper|r (Thistleshrub Valley)
+    .complete 3362,2
+    .mob Thistleshrub Rootshaper
+step
+    .goto Tanaris,29.48,60.51
+    >>Talk to |cRXP_FRIENDLY_Tooga|r
+    .accept 97540 >>Accept Oasis
+    .turnin 97540 >>Turn in Oasis
+    .accept 1560 >>Accept Tooga's Quest
+    .target Tooga
+step
+    .goto Tanaris,66.58,25.67
+    >>Talk to |cRXP_FRIENDLY_Torta|r or do what the quest asks there (Tooga's Quest)
+    .complete 1560,1
+    .target Torta
+step
+    .goto Tanaris,66.58,25.67
+    >>Talk to |cRXP_FRIENDLY_Torta|r
+    .turnin 1560 >>Turn in Tooga's Quest
+    .target Torta
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
+    .accept 97530 >>Accept Dunemaul Dues
+    .target Security Chief Bilgewhizzle
+step
+    .goto Feralas,58.19,57.76
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
+    .target Screecher Spirit
+step
+    .goto Tanaris,34.79,43.70
+    >>Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
+    .complete 82,1
+    .mob Centipaar Stinger
+    .mob Centipaar Wasp
+    .mob Centipaar Swarmer
+step
+    .goto Tanaris,38.53,54.74
+    >>Kill |cRXP_ENEMY_Dunemaul Enforcer|r (The Dunemaul Compound)
+    .complete 5863,2
+    .mob Dunemaul Enforcer
+step
+    .goto Tanaris,41.09,52.19
+    >>Kill |cRXP_ENEMY_Dunemaul Brute|r, |cRXP_ENEMY_Dunemaul Enforcer|r or |cRXP_ENEMY_Dunemaul Warlock|r. Loot |cRXP_LOOT_Brilliantly Polished Bangle|r (Dunemaul Dues)
+    >>Kill |cRXP_ENEMY_Dunemaul Brute|r (The Dunemaul Compound)
+    .complete 97530,1
+    .complete 5863,1
+    .mob Dunemaul Brute
+    .mob Dunemaul Enforcer
+    .mob Dunemaul Warlock
+step
+    .goto Tanaris,50.89,26.96
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    .turnin 82 >>Turn in Noxious Lair Investigation
+    .target Alchemist Pestlezugg
+step
+    .goto Tanaris,50.21,27.48
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    .accept 10 >>Accept The Scrimshank Redemption
+    .target Senior Surveyor Fizzledowser
+step
+    .goto Tanaris,49.85,36.99
+    >>Kill |cRXP_ENEMY_Scorpid Tail Lasher|r, |cRXP_ENEMY_Glasshide Basilisk|r or |cRXP_ENEMY_Roc|r until you get |cRXP_LOOT_OOX-17/TN Distress Beacon|r, then use it to start the quest
+    .mob Scorpid Tail Lasher
+    .mob Glasshide Basilisk
+    .mob Roc
+    .collect 8623,1,351
+    .use 8623
+    .accept 351 >>Accept Find OOX-17/TN!
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin 3161 >>Turn in Gahz'ridian
+    .target Marvon Rivetseeker
+step
     .goto Tanaris,55.96,71.17
     >>Open |cRXP_PICK_Scrimshank's Surveying Gear|r. Loot |cRXP_LOOT_Scrimshank's Surveying Gear|r (The Scrimshank Redemption)
     .complete 10,1
@@ -454,23 +442,22 @@ step
     *Rescue OOX-17/TN!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
     .complete 648,1
 step
-    .goto Tanaris,52.36,26.91
-    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r
-    .turnin -2941,1 >>Turn in The Borrower if you have it
-    .accept 3022 >>Accept Handle With Care
-    .target Curgle Cranklehop
-    *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
+    .turnin 97530 >>Turn in Dunemaul Dues
+    .target Security Chief Bilgewhizzle
 step
-    .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
-    .turnin 3362 >>Turn in Thistleshrub Valley
-    .target Tran'rek
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .accept 2768 >>Accept Divino-matic Rod
+    .target Chief Engineer Bilgewhizzle
+    *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
 step
-    .goto Tanaris,51.06,26.87
-    >>Talk to |cRXP_FRIENDLY_Sprinkle|r
-    .turnin 2606 >>Turn in In Good Taste
-    .accept 2641 >>Accept Sprinkle's Secret Ingredient
-    .target Sprinkle
+    .goto Tanaris,51.81,28.66
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r
+    .turnin 2605 >>Turn in The Thirsty Goblin
+    .accept 2606 >>Accept In Good Taste
+    .target Marin Noggenfogger
 step
     .goto Tanaris,50.21,27.48
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
@@ -491,15 +478,28 @@ step
     .target Senior Surveyor Fizzledowser
     *Rise of the Silithid: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
 step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3161 >>Turn in Gahz'ridian
-    .target Marvon Rivetseeker
+    .goto Tanaris,51.06,26.87
+    >>Talk to |cRXP_FRIENDLY_Sprinkle|r
+    .turnin 2606 >>Turn in In Good Taste
+    .accept 2641 >>Accept Sprinkle's Secret Ingredient
+    .target Sprinkle
 step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
-    .turnin 97530 >>Turn in Dunemaul Dues
-    .target Security Chief Bilgewhizzle
+    .goto Tanaris,51.57,26.76
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    .turnin 3362 >>Turn in Thistleshrub Valley
+    .target Tran'rek
+step
+    .goto Tanaris,52.36,26.91
+    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r
+    .turnin -2941,1 >>Turn in The Borrower if you have it
+    .accept 3022 >>Accept Handle With Care
+    .target Curgle Cranklehop
+    *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
+step
+    .goto Tanaris,52.82,27.40
+    >>Talk to |cRXP_FRIENDLY_Andi Lynn|r
+    .turnin 5863 >>Turn in The Dunemaul Compound
+    .target Andi Lynn
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -594,26 +594,6 @@ step
     *Only if you have done The Sunken Temple (3445, starts in Feralas)
     .isQuestTurnedIn 3445
 step
-    .goto The Hinterlands,41.01,59.79
-    >>Open |cRXP_PICK_Violet Tragan|r. Loot |cRXP_LOOT_Violet Tragan|r (Sprinkle's Secret Ingredient)
-    .complete 2641,1
-step
-    .goto The Barrens,62.50,38.54
-    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
-    .complete 3444,1
-    .isOnQuest 3444
-step
-    .goto Un'Goro Crater,48.57,33.12
-    >>Kill |cRXP_ENEMY_Tar Beast|r or |cRXP_ENEMY_Tar Creeper|r. Loot |cRXP_LOOT_Super Sticky Tar|r (Super Sticky)
-    .complete 4504,1
-    .mob Tar Beast
-    .mob Tar Creeper
-step
-    .goto Un'Goro Crater,49.46,48.48
-    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Bungle in the Jungle)
-    .complete 4496,2
-    .isOnQuest 4496
-step
     .goto Un'Goro Crater,48.39,82.02
     >>Kill |cRXP_ENEMY_Gorishi Worker|r, |cRXP_ENEMY_Gorishi Reaver|r or |cRXP_ENEMY_Gorishi Tunneler|r. Loot |cRXP_LOOT_Gorishi Scent Gland|r (Bungle in the Jungle)
     .complete 4496,1
@@ -622,27 +602,25 @@ step
     .mob Gorishi Tunneler
     .isOnQuest 4496
 step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3444 >>Turn in The Stone Circle
-    .target Marvon Rivetseeker
+    .goto Un'Goro Crater,49.46,48.48
+    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Bungle in the Jungle)
+    .complete 4496,2
+    .isOnQuest 4496
+step
+    .goto Un'Goro Crater,48.57,33.12
+    >>Kill |cRXP_ENEMY_Tar Beast|r or |cRXP_ENEMY_Tar Creeper|r. Loot |cRXP_LOOT_Super Sticky Tar|r (Super Sticky)
+    .complete 4504,1
+    .mob Tar Beast
+    .mob Tar Creeper
+step
+    .goto The Hinterlands,41.01,59.79
+    >>Open |cRXP_PICK_Violet Tragan|r. Loot |cRXP_LOOT_Violet Tragan|r (Sprinkle's Secret Ingredient)
+    .complete 2641,1
+step
+    .goto The Barrens,62.50,38.54
+    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
+    .complete 3444,1
     .isOnQuest 3444
-step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .accept 3446 >>Accept Into the Depths
-    .target Marvon Rivetseeker
-    *Into the Depths: keep it, you turn it in when you go to Altar of Hakkar in The Temple of Atal'Hakkar
-    *Into the Depths: a quest of The Temple of Atal'Hakkar, done there or close by
-    .isQuestTurnedIn 3444
-step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .accept 3447 >>Accept Secret of the Circle
-    .target Marvon Rivetseeker
-    *Secret of the Circle: keep it, you turn it in when you go to Idol of Hakkar in The Temple of Atal'Hakkar
-    *Secret of the Circle: a quest of The Temple of Atal'Hakkar, done there or close by
-    .isQuestTurnedIn 3444
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
@@ -662,6 +640,28 @@ step
     .use 11833
     .mob Gorishi Hive Queen
     .isOnQuest 4507
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin 3444 >>Turn in The Stone Circle
+    .target Marvon Rivetseeker
+    .isOnQuest 3444
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .accept 3446 >>Accept Into the Depths
+    .target Marvon Rivetseeker
+    *Into the Depths: keep it, you turn it in when you go to Altar of Hakkar in The Temple of Atal'Hakkar
+    *Into the Depths: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
+    .isQuestTurnedIn 3444
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .accept 3447 >>Accept Secret of the Circle
+    .target Marvon Rivetseeker
+    *Secret of the Circle: keep it, you turn it in when you go to Idol of Hakkar in The Temple of Atal'Hakkar
+    *Secret of the Circle: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
+    .isQuestTurnedIn 3444
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
@@ -709,6 +709,7 @@ step
     .accept 5801 >>Accept Fire Plume Forged
     .target Krinkle Goodsteel
     *Fire Plume Forged: keep it, you turn it in when you go to Alchemist Arbington in Western Plaguelands
+    *Fire Plume Forged: also to do elsewhere: Unfinished Skeleton Key from Fire Plume Ridge Lava Lake in Un'Goro Crater (49, 47)
     *Fire Plume Forged: needed for quests in Scholomance
     *Only if you have done Mold Rhymes With... (5538, starts in Western Plaguelands)
     .isQuestTurnedIn 5538

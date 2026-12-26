@@ -138,7 +138,7 @@ step
     .accept 5722 >>Accept Searching for the Lost Satchel
     .target Rahauro
     *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
-    *Searching for the Lost Satchel: needed for quests in Ragefire Chasm
+    *Searching for the Lost Satchel: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
@@ -365,8 +365,9 @@ step
     .isQuestTurnedIn 3782
 step
     .goto Thunder Bluff,71.06,34.19,0
-    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (Morrowgrain Research)
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (Morrowgrain Research)
     .complete 3786,1
+    .use 11020
     .isOnQuest 3786
 step
     .goto Thunder Bluff,71.06,34.19

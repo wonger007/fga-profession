@@ -29,25 +29,6 @@ step
     .mob Frostmaw
     .isOnQuest 1136
 step
-    .goto Alterac Mountains,48.40,57.60
-    >>Click |cRXP_PICK_Manual|r
-    .accept 79948 >>Accept Defensive Magics 101
-step
-    .goto Alterac Mountains,48.40,57.60
-    >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Defensive Magics 101|r (Defensive Magics 101)
-    *Defensive Magics 101: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79948,1
-step
-    .goto Alterac Mountains,57.17,69.51
-    >>Talk to |cRXP_FRIENDLY_Henchman Valik|r
-    .accept 535 >>Accept Valik
-    .target Henchman Valik
-step
-    .goto Alterac Mountains,59.30,69.76
-    >>Kill |cRXP_ENEMY_Drunken Footpad|r. Loot |cRXP_LOOT_Southshore Stout|r (Valik)
-    .complete 535,1
-    .mob Drunken Footpad
-step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .turnin 93680 >>Turn in Key to the City
@@ -64,6 +45,16 @@ step
 step
     .goto Alterac Mountains,57.17,69.51
     >>Talk to |cRXP_FRIENDLY_Henchman Valik|r
+    .accept 535 >>Accept Valik
+    .target Henchman Valik
+step
+    .goto Alterac Mountains,59.30,69.76
+    >>Kill |cRXP_ENEMY_Drunken Footpad|r. Loot |cRXP_LOOT_Southshore Stout|r (Valik)
+    .complete 535,1
+    .mob Drunken Footpad
+step
+    .goto Alterac Mountains,57.17,69.51
+    >>Talk to |cRXP_FRIENDLY_Henchman Valik|r
     .turnin 535 >>Turn in Valik
     .target Henchman Valik
 step
@@ -74,12 +65,6 @@ step
     .collect 213421,1,95534
     .use 213421
     .accept 95534 >>Accept Strahnbrad Mystery
-step
-    .goto Alterac Mountains,60.10,45.58
-    >>Kill |cRXP_ENEMY_Ancient Fire Elemental|r (Strahnbrad Mystery)
-    *Strahnbrad Mystery: keep it, you turn it in when you go to Shara Blazen in Hillsbrad Foothills
-    .complete 95534,1
-    .mob Ancient Fire Elemental
 step
     .goto Alterac Mountains,59.96,43.74
     >>Talk to |cRXP_FRIENDLY_Gol'dir|r
@@ -95,26 +80,20 @@ step
     *Only if you have done Gol'dir (503, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 503
 step
-    .goto Alterac Mountains,39.30,14.31
-    >>Talk to |cRXP_FRIENDLY_Elysa|r
-    .turnin -507,1 >>Turn in Lord Aliden Perenolde if you have it
-    .target Elysa
-    .isOnQuest 507
+    .goto Alterac Mountains,60.10,45.58
+    >>Kill |cRXP_ENEMY_Ancient Fire Elemental|r (Strahnbrad Mystery)
+    *Strahnbrad Mystery: keep it, you turn it in when you go to Shara Blazen in Hillsbrad Foothills
+    .complete 95534,1
+    .mob Ancient Fire Elemental
 step
-    .goto Alterac Mountains,39.30,14.31
-    >>Talk to |cRXP_FRIENDLY_Elysa|r
-    .accept 508 >>Accept Taretha's Gift
-    .target Elysa
-    *Taretha's Gift: keep it, you turn it in when you go to Krusk in Hillsbrad Foothills
-    *Only if you have done Lord Aliden Perenolde (507, starts in Hillsbrad Foothills)
-    .isQuestTurnedIn 507
+    .goto Alterac Mountains,48.40,57.60
+    >>Click |cRXP_PICK_Manual|r
+    .accept 79948 >>Accept Defensive Magics 101
 step
-    .goto Alterac Mountains,32.33,32.78
-    >>Kill |cRXP_ENEMY_Nancy Vishas|r (elite, bring help). Loot |cRXP_LOOT_Vorrel's Wedding Ring|r (Vorrel's Revenge)
-    *Vorrel's Revenge: keep it, you turn it in when you go to Monika Sengutz in Hillsbrad Foothills
-    .complete 1051,1
-    .mob Nancy Vishas
-    .isOnQuest 1051
+    .goto Alterac Mountains,48.40,57.60
+    >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Defensive Magics 101|r (Defensive Magics 101)
+    *Defensive Magics 101: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 79948,1
 step
     .goto Alterac Mountains,35.58,54.42
     >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Star of Xil'yeh|r (The Star, the Hand and the Heart)
@@ -132,3 +111,17 @@ step
     .mob Dalaran Summoner
     .mob Elemental Slave
     .isOnQuest 545
+step
+    .goto Alterac Mountains,39.30,14.31
+    >>Talk to |cRXP_FRIENDLY_Elysa|r
+    .turnin -507,1 >>Turn in Lord Aliden Perenolde if you have it
+    .target Elysa
+    .isOnQuest 507
+step
+    .goto Alterac Mountains,39.30,14.31
+    >>Talk to |cRXP_FRIENDLY_Elysa|r
+    .accept 508 >>Accept Taretha's Gift
+    .target Elysa
+    *Taretha's Gift: keep it, you turn it in when you go to Krusk in Hillsbrad Foothills
+    *Only if you have done Lord Aliden Perenolde (507, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 507

@@ -2790,8 +2790,9 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where (The God Hakkar)
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     .complete 3528,1
+    .use 10465
 step
     .goto Winterspring,61.63,38.61
     >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
@@ -3222,8 +3223,9 @@ step
     .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,22.23,63.51,0
-    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where (To Kill With Purpose)
+    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where. You need |cRXP_LOOT_Mortar and Pestle|r for this, which the quest gives you (To Kill With Purpose)
     .complete 6022,1
+    .use 15454
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r

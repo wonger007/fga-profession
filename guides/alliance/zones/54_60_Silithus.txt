@@ -276,8 +276,9 @@ step
     .target Rutgar Glyphshaper
 step
     .goto Silithus,40.81,88.86,0
-    >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where (Glyph Chasing)
+    >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
     .complete 8309,3
+    .use 20453
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r

@@ -5,7 +5,7 @@
 << Alliance
 #name 39-45 Shen'dralas (A)
 #displayname 39-45 Shen'dralas
-#next 43-58 Searing Gorge (A)
+#next 43-52 Searing Gorge (A)
 
 step
     .goto 2652,43.68,34.74

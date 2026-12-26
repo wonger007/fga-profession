@@ -341,16 +341,9 @@ step
     *Only if you have done Further Instructions (1094, starts in Stonetalon Mountains)
     .isQuestTurnedIn 1094
 step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r or do what the quest asks there (The Glowing Shard)
-    .complete 6981,1
-    .use 10441
-    .target Sputtervalve
-    .isOnQuest 6981
-step
     .goto The Barrens,48.18,32.78
     >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
-    .turnin 6981 >>Turn in The Glowing Shard
+    .turnin -6981,1 >>Turn in The Glowing Shard if you have it
     .target Falla Sagewind
     .isOnQuest 6981
 step
@@ -359,6 +352,7 @@ step
     .accept 3370 >>Accept In Nightmares
     .target Falla Sagewind
     *In Nightmares: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
+    *Only if you have done The Glowing Shard (6981)
     .isQuestTurnedIn 6981
 step
     .goto The Barrens,46.39,73.82

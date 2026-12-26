@@ -969,10 +969,6 @@ step
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
-    .goto The Barrens,62.33,37.62,0
-    >>You already carry |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
-    .complete 1221,4
-step
     .goto The Barrens,62.33,37.62
     >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
     >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
@@ -2527,12 +2523,6 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Enter Maraudon with a group|r
-    >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
-    .accept 7066 >>Accept Seed of Life (level 45)
-    .target Zaetar's Spirit
-step
-    .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
     >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
@@ -2572,13 +2562,22 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
+    .complete 7065,1
+    .mob Princess Theradras
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
+    .accept 7066 >>Accept Seed of Life (level 45)
+    .target Zaetar's Spirit
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
     >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
-    .complete 7065,1
     .complete 7067,1
     .complete 93404,1
     .complete 93404,2
-    .mob Princess Theradras
 step << Paladin
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
@@ -3282,11 +3281,12 @@ step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where (The God Hakkar)
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Haze of Evil)
     .complete 1446,1
     .complete 3528,1
     .complete 4143,1
+    .use 10465
     .mob Jammal'an the Prophet
     .mob Murk Worm
     .mob Saturated Ooze
@@ -4327,8 +4327,9 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where (The God Hakkar)
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     .complete 3528,1
+    .use 10465
 step
     .goto Burning Steppes,85.82,68.95
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
@@ -6084,7 +6085,7 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where (Shards of the Felvine)
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
     >>Kill |cRXP_ENEMY_Pusillin|r. Loot |cRXP_LOOT_Book of Incantations|r (Pusillin and the Elder Azj'Tordin)
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     >>Kill |cRXP_ENEMY_Prince Tortheldrin|r (The Madness Within)
@@ -6092,6 +6093,7 @@ step
     .complete 7441,1
     .complete 7461,1
     .complete 7461,2
+    .use 18539
     .mob Pusillin
     .mob Immol'thar
     .mob Prince Tortheldrin

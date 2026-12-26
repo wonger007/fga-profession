@@ -336,12 +336,12 @@ step
     .accept 2845 >>Accept Wandering Shay (level 44)
     .target Shay Leafrunner
 step
-    .goto Feralas,42.33,21.85
-    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
-    +Wandering Shay: part 2 done
-step
     .goto Feralas,38.25,10.29
     >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
+    +Wandering Shay: part 1 done
+step
+    .goto Feralas,42.33,21.85
+    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
     .complete 2845,1
     .complete 2845,2
 step
@@ -468,8 +468,9 @@ step
     .isQuestTurnedIn 3781
 step
     .goto Feralas,32.45,43.79,0
-    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (The Mystery of Morrowgrain)
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (The Mystery of Morrowgrain)
     .complete 3791,1
+    .use 11020
     .isOnQuest 3791
 step
     .goto Feralas,32.45,43.79

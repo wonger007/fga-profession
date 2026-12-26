@@ -546,4 +546,4 @@ step
     .accept 95772 >>Accept Songblade Search
     .target Dorin Songblade
     *Songblade Search: keep it, you turn it in when you go to Daewyn Songblade in Excavation Site: Wetlands
-    *Songblade Search: needed for quests in Excavation Site: Wetlands
+    *Songblade Search: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group

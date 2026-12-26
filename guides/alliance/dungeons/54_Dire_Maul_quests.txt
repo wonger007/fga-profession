@@ -213,7 +213,7 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where (Shards of the Felvine)
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
     >>Kill |cRXP_ENEMY_Pusillin|r. Loot |cRXP_LOOT_Book of Incantations|r (Pusillin and the Elder Azj'Tordin)
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     >>Kill |cRXP_ENEMY_Prince Tortheldrin|r (The Madness Within)
@@ -221,6 +221,7 @@ step
     .complete 7441,1
     .complete 7461,1
     .complete 7461,2
+    .use 18539
     .mob Pusillin
     .mob Immol'thar
     .mob Prince Tortheldrin

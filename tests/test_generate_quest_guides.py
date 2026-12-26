@@ -165,6 +165,17 @@ class Zones(unittest.TestCase):
         self.assertRegex(out, r"Loot \|cRXP_LOOT_Filled Vial\|r\. You need")
         self.assertNotIn("Shopping List", out)
 
+    def test_a_quest_that_starts_or_ends_in_a_dungeon_is_left_to_its_guide(self):
+        out = zone({10: quest("In", 1, taker=7), 11: quest("Out", 7, taker=1, preQuestSingle=table(10)), 12: quest("Wolves", 1, kill=[3])})
+        self.assertIn(".accept 10", out)
+        self.assertNotIn(".turnin 10", out)
+        self.assertNotIn("Enter The Deadmines", out)
+
+    def test_an_item_in_a_box_the_quest_gives(self):
+        ITEMS[12] = {"name": "Box of Orders", "class": 12, "flags": 4}
+        ITEMS[13] = {"name": "Orders", "class": 12, "itemDrops": table(12)}
+        self.assertIn("Open |cRXP_LOOT_Box of Orders|r", zone({10: quest("Ruse", 1, **wants(13), sourceItemId=12)}))
+
     def test_the_next_quests_escort_is_not_this_ones(self):
         end = {1: "Escort Ringo home", 2: {WESTFALL: table(table(52, 50))}}
         out = zone({

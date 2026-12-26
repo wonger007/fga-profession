@@ -481,7 +481,7 @@ step
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
     *Commander Gor'shak: keep it, you turn it in when you go to Commander Gor'shak in Blackrock Depths
-    *Commander Gor'shak: needed for quests in Blackrock Depths
+    *Commander Gor'shak: done inside Blackrock Depths. Pick it up now, finish it with a group
     *Only if you have done Disharmony of Flame (3906, starts in Badlands)
     .isQuestTurnedIn 3906
 step

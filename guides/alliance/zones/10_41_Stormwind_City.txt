@@ -302,7 +302,7 @@ step
 step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin 373 >>Turn in The Unsent Letter
+    .turnin -373,1 >>Turn in The Unsent Letter if you have it
     .target Baros Alexston
     .isOnQuest 373
 step
@@ -311,6 +311,7 @@ step
     .accept 389 >>Accept Bazil Thredd
     .target Baros Alexston
     *Bazil Thredd: needed for quests in The Stockade
+    *Only if you have done The Unsent Letter (373)
     .isQuestTurnedIn 373
 step
     .goto Stormwind City,62.63,34.11

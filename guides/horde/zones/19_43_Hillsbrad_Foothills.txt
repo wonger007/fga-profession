@@ -404,6 +404,8 @@ step
     .accept 676 >>Accept The Hammer May Fall
     .target Tallow
     *The Hammer May Fall: keep it, you turn it in when you go to Drum Fel in Arathi Highlands
+    *The Hammer May Fall: also to do elsewhere: kill Boulderfist Ogre in Arathi Highlands (36, 45)
+    *The Hammer May Fall: also to do elsewhere: kill Boulderfist Enforcer in Arathi Highlands (32, 45)
 step
     .goto Alterac Mountains,47.68,81.86
     >>Kill |cRXP_ENEMY_Syndicate Thief|r or |cRXP_ENEMY_Syndicate Footpad|r. Loot |cRXP_LOOT_Syndicate Missive|r (Infiltration)
@@ -429,6 +431,9 @@ step
     .accept 503 >>Accept Gol'dir
     .target Krusk
     *Gol'dir: keep it, you turn it in when you go to Gol'dir in Alterac Mountains
+    *Gol'dir: also to do elsewhere: Rusted Iron Key from Jailor Borhuin in Alterac Mountains (61, 43)
+    *Gol'dir: also to do elsewhere: talk to Gol'dir in Alterac Mountains (60, 44)
+    *Gol'dir: also to do elsewhere: Find where Gol'dir is being held in Alterac Mountains (61, 44)
 step
     .goto Hillsbrad Foothills,63.88,19.66
     >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
@@ -570,6 +575,7 @@ step
     .accept 507 >>Accept Lord Aliden Perenolde
     .target Krusk
     *Lord Aliden Perenolde: keep it, you turn it in when you go to Elysa in Alterac Mountains
+    *Lord Aliden Perenolde: also to do elsewhere: kill Lord Aliden Perenolde in Alterac Mountains (39, 15)
     *Only if you have done Blackmoore's Legacy (506, starts in Alterac Mountains)
     .isQuestTurnedIn 506
 step

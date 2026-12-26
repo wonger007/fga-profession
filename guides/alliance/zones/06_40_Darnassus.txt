@@ -193,7 +193,7 @@ step
     .accept 1198 >>Accept In Search of Thaelrid
     .target Dawnwatcher Shaedlass
     *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
-    *In Search of Thaelrid: a quest of Blackfathom Deeps, done there or close by
+    *In Search of Thaelrid: done inside Blackfathom Deeps. Pick it up now, finish it with a group
 step
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r

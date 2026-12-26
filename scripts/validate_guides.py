@@ -169,6 +169,8 @@ def check_audience(path, lines: list[str]) -> list[str]:
         ):
             errors.append(f"{path}: step {idx}: shown to everybody, but only some can do anything there")
         enter = next((m[1] for line in body if (m := re.match(r">>\|cRXP_WARN_Enter (.+) with a group\|r", line))), None)
+        if enter and "zones" in pathlib.Path(path).parts:
+            errors.append(f"{path}: step {idx}: a zone guide enters {enter}")
         if enter and enter == entered:
             errors.append(f"{path}: step {idx}: says to enter {enter} right after a step inside")
         still = any(line.startswith(">>|cRXP_WARN_Still inside ") for line in body)

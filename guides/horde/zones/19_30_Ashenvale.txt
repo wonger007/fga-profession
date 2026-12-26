@@ -77,18 +77,10 @@ step
     .accept 6641 >>Accept Vorsha the Lasher
     .target Muglash
 step
-    .goto Ashenvale,9.57,27.56
-    >>Kill |cRXP_ENEMY_Vorsha the Lasher|r (Vorsha the Lasher)
-    .complete 6641,1
-    .mob Vorsha the Lasher
-step
     .goto Ashenvale,37.42,34.27
     >>Kill |cRXP_ENEMY_Thistlefur Avenger|r (Between a Rock and a Thistlefur)
-    >>Kill |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
     .complete 216,1
-    .complete 216,2
     .mob Thistlefur Avenger
-    .mob Thistlefur Shaman
 step
     .goto Ashenvale,40.86,33.64
     >>Open |cRXP_PICK_Troll Chest|r. Loot |cRXP_LOOT_Troll Charm|r (Troll Charm)
@@ -101,31 +93,55 @@ step
 step
     .goto Ashenvale,38.53,37.32
     >>Escort Ruul from the Thistlefurs. (Freedom to Ruul)
+    >>Kill |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
     .complete 6482,1
+    .complete 216,2
+    .mob Thistlefur Shaman
 step
-    .goto Ashenvale,12.22,34.22
-    >>Talk to |cRXP_FRIENDLY_Warsong Runner|r
-    .turnin 6641 >>Turn in Vorsha the Lasher
-    .target Warsong Runner
-step
-    .goto Ashenvale,11.90,34.54
-    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
-    .turnin 216 >>Turn in Between a Rock and a Thistlefur
-    .target Karang Amakkar
+    .goto Ashenvale,9.57,27.56
+    >>Kill |cRXP_ENEMY_Vorsha the Lasher|r (Vorsha the Lasher)
+    .complete 6641,1
+    .mob Vorsha the Lasher
 step
     .goto Ashenvale,11.65,34.85
     >>Talk to |cRXP_FRIENDLY_Mitsuwa|r
     .turnin 6462 >>Turn in Troll Charm
     .target Mitsuwa
 step
-    .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
-    .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
-    .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
-    .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
-    .accept 6383 >>Accept The Ashenvale Hunt
-    .turnin 6383 >>Turn in The Ashenvale Hunt
-    .target Senani Thunderheart
+    .goto Ashenvale,11.90,34.54
+    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
+    .turnin 216 >>Turn in Between a Rock and a Thistlefur
+    .target Karang Amakkar
+step
+    .goto Ashenvale,12.22,34.22
+    >>Talk to |cRXP_FRIENDLY_Warsong Runner|r
+    .turnin 6641 >>Turn in Vorsha the Lasher
+    .target Warsong Runner
+step
+    .goto Ashenvale,40.46,61.42
+    >>Talk to |cRXP_FRIENDLY_Va'xug Firefure|r
+    .accept 98251 >>Accept Never Coming Back
+    .target Va'xug Firefure
+step
+    .goto Ashenvale,43.13,62.83
+    >>Kill |cRXP_ENEMY_Shadowhorn Stag|r (Never Coming Back)
+    .complete 98251,1
+    .mob Shadowhorn Stag
+step
+    .goto Ashenvale,60.20,72.91
+    >>Open |cRXP_PICK_Ashenvale Moonwell|r. Loot |cRXP_LOOT_Filled Etched Phial|r (The Sacred Flame)
+    *The Sacred Flame: keep it, you turn it in when you go to Zangen Stonehoof in Thunder Bluff
+    .complete 1195,1
+    .isOnQuest 1195
+step
+    .goto Ashenvale,68.34,75.30
+    >>Talk to |cRXP_FRIENDLY_Torek|r
+    .accept 6544 >>Accept Torek's Assault
+    .target Torek
+step
+    .goto Ashenvale,64.65,75.35
+    >>Take Silverwing Outpost. (Torek's Assault)
+    .complete 6544,1
 step
     .goto Ashenvale,71.11,68.12
     >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
@@ -142,20 +158,24 @@ step
     .turnin 6503 >>Turn in Ashenvale Outrunners
     .target Kuray'bin
 step
-    .goto Ashenvale,68.34,75.30
-    >>Talk to |cRXP_FRIENDLY_Torek|r
-    .accept 6544 >>Accept Torek's Assault
-    .target Torek
+    .goto Ashenvale,73.03,62.47
+    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r
+    .turnin 6544 >>Turn in Torek's Assault
+    .target Ertog Ragetusk
 step
-    .goto Ashenvale,64.65,75.35
-    >>Take Silverwing Outpost. (Torek's Assault)
-    .complete 6544,1
+    .goto Ashenvale,73.78,61.46
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
+    .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
+    .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
+    .accept 6383 >>Accept The Ashenvale Hunt
+    .turnin 6383 >>Turn in The Ashenvale Hunt
+    .target Senani Thunderheart
 step
-    .goto Ashenvale,60.20,72.91
-    >>Open |cRXP_PICK_Ashenvale Moonwell|r. Loot |cRXP_LOOT_Filled Etched Phial|r (The Sacred Flame)
-    *The Sacred Flame: keep it, you turn it in when you go to Zangen Stonehoof in Thunder Bluff
-    .complete 1195,1
-    .isOnQuest 1195
+    .goto Ashenvale,45.82,63.31
+    >>Kill |cRXP_ENEMY_Ashenvale Bear|r (Never Coming Back)
+    .complete 98251,2
+    .mob Ashenvale Bear
 step
     .goto Ashenvale,39.76,65.21
     >>Kill |cRXP_ENEMY_Ursangous|r until you get |cRXP_LOOT_Ursangous's Paw|r, then use it to start the quest
@@ -163,21 +183,6 @@ step
     .collect 16303,1,23
     .use 16303
     .accept 23 >>Accept Ursangous's Paw
-step
-    .goto Ashenvale,40.46,61.42
-    >>Talk to |cRXP_FRIENDLY_Va'xug Firefure|r
-    .accept 98251 >>Accept Never Coming Back
-    .target Va'xug Firefure
-step
-    .goto Ashenvale,43.13,62.83
-    >>Kill |cRXP_ENEMY_Shadowhorn Stag|r (Never Coming Back)
-    .complete 98251,1
-    .mob Shadowhorn Stag
-step
-    .goto Ashenvale,41.27,61.95
-    >>Kill |cRXP_ENEMY_Ashenvale Bear|r (Never Coming Back)
-    .complete 98251,2
-    .mob Ashenvale Bear
 step
     .goto Ashenvale,40.46,61.42
     >>Talk to |cRXP_FRIENDLY_Va'xug Firefure|r
@@ -193,11 +198,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Eye of Kilrogg|r
     .turnin 98252 >>Turn in A Void Path
     .target Eye of Kilrogg
-step
-    .goto Ashenvale,73.03,62.47
-    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r
-    .turnin 6544 >>Turn in Torek's Assault
-    .target Ertog Ragetusk
 step
     .goto Ashenvale,73.78,61.46
     >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
@@ -351,8 +351,8 @@ step
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
     .turnin 824 >>Turn in Je'neu of the Earthen Ring
     .turnin -6922,1 >>Turn in Baron Aquanis if you have it
-    .accept 6565 >>Accept Allegiance to the Old Gods
     .accept 6921 >>Accept Amongst the Ruins
+    .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
-    *Allegiance to the Old Gods: done inside Blackfathom Deeps. Pick it up now, finish it with a group
     *Amongst the Ruins: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+    *Allegiance to the Old Gods: done inside Blackfathom Deeps. Pick it up now, finish it with a group

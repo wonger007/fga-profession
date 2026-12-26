@@ -5,7 +5,7 @@
 << Horde
 #name 32-53 Dustwallow Marsh (H)
 #displayname 32-53 Dustwallow Marsh
-#next 43-54 Searing Gorge (H)
+#next 40-53 The Hinterlands (H)
 
 step
     .goto Dustwallow Marsh,31.11,66.14,0
@@ -124,7 +124,6 @@ step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .turnin 1238 >>Turn in The Lost Report
-    .turnin 1202 >>Turn in The Theramore Docks
     .target Nazeer Bloodpike
 step
     .goto Dustwallow Marsh,32.32,22.29
@@ -171,6 +170,7 @@ step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .turnin 1239 >>Turn in The Severed Head
+    .turnin 1202 >>Turn in The Theramore Docks
     .accept 1240 >>Accept The Troll Witchdoctor
     .target Nazeer Bloodpike
 step
@@ -265,12 +265,15 @@ step
     .accept 1170 >>Accept The Brood of Onyxia (level 38)
     .target Draz'Zilb
 step
-    .goto Dustwallow Marsh,36.29,31.41
-    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
-    .turnin 1166 >>Turn in Overlord Mok'Morokk's Concern
-    .turnin 1170 >>Turn in The Brood of Onyxia
-    .accept 1171 >>Accept The Brood of Onyxia (level 38)
-    .target Overlord Mok'Morokk
+    .goto Dustwallow Marsh,37.37,31.39
+    >>Talk to |cRXP_FRIENDLY_Tharg|r
+    .turnin 1168 >>Turn in Army of the Black Dragon
+    .target Tharg
+step
+    .goto Dustwallow Marsh,36.40,30.85
+    >>Talk to |cRXP_FRIENDLY_Krak|r
+    .turnin 98192 >>Turn in Skin Careful, Skin Sharp
+    .target Krak
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
@@ -279,15 +282,12 @@ step
     .target Nazeer Bloodpike
     *Report to Zor: keep it, you turn it in when you go to Zor Lonetree in Orgrimmar
 step
-    .goto Dustwallow Marsh,36.40,30.85
-    >>Talk to |cRXP_FRIENDLY_Krak|r
-    .turnin 98192 >>Turn in Skin Careful, Skin Sharp
-    .target Krak
-step
-    .goto Dustwallow Marsh,37.37,31.39
-    >>Talk to |cRXP_FRIENDLY_Tharg|r
-    .turnin 1168 >>Turn in Army of the Black Dragon
-    .target Tharg
+    .goto Dustwallow Marsh,36.29,31.41
+    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
+    .turnin 1170 >>Turn in The Brood of Onyxia
+    .turnin 1166 >>Turn in Overlord Mok'Morokk's Concern
+    .accept 1171 >>Accept The Brood of Onyxia (level 38)
+    .target Overlord Mok'Morokk
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
@@ -324,29 +324,29 @@ step
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .accept 98205 >>Accept Whelps are the Worst!
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
+    .accept 98205 >>Accept Whelps are the Worst!
     .target Drazzit Dripvalve
 step
-    .goto Dustwallow Marsh,44.40,78.40
-    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
-    .complete 98205,2
-    .complete 98205,1
-    .mob Searing Whelp
-    .mob Searing Hatchling
-step
-    .goto Dustwallow Marsh,45.90,76.97
-    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
-    .complete 98231,1
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
 step
     .goto Dustwallow Marsh,48.38,75.96
     >>Go to |cRXP_PICK_Egg of Onyxia|r and do what the quest asks (The Brood of Onyxia)
     .complete 1172,1
 step
-    .goto Dustwallow Marsh,43.17,76.10
-    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
+    .goto Dustwallow Marsh,45.90,76.97
+    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
+    .complete 98231,1
+step
+    .goto Dustwallow Marsh,44.40,78.40
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    .complete 98205,1
+    .complete 98205,2
+    .mob Searing Hatchling
+    .mob Searing Whelp
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
@@ -401,12 +401,6 @@ step
     *Cortello's Riddle: keep it, you turn it in when you go to Cortello's Treasure in The Hinterlands
     *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
     .isQuestTurnedIn 625
-step
-    .goto Dustwallow Marsh,56.37,87.83
-    >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
-    *Seal of Ascension: keep it, you turn it in when you go to Scarshield Infiltrator in Blackrock Spire
-    .complete 4743,1
-    .isOnQuest 4743
 step
     .goto Dustwallow Marsh,70.43,19.08
     >>Talk to |cRXP_FRIENDLY_Dead Orc|r

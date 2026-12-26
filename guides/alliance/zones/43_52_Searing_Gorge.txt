@@ -3,8 +3,8 @@
 #group Forever Zone Leveling
 #subgroup Level 41-50
 << Alliance
-#name 43-58 Searing Gorge (A)
-#displayname 43-58 Searing Gorge
+#name 43-52 Searing Gorge (A)
+#displayname 43-52 Searing Gorge
 #next 49-60 Burning Steppes (A)
 
 step
@@ -50,6 +50,8 @@ step
     .turnin 4449 >>Turn in Caught!
     .turnin 4451 >>Turn in The Key to Freedom
     .accept 4450 >>Accept Ledger from Tanaris
+    *Ledger from Tanaris: also to do elsewhere: Overdue Package from Damaged Crate in Dustwallow Marsh (54, 56)
+    *Ledger from Tanaris: also to do elsewhere: Goodsteel's Balanced Flameberge from Jarquia in Swamp of Sorrows (94, 60)
 step
     .goto Searing Gorge,65.50,62.19
     >>Open |cRXP_PICK_Goodsteel Ledger|r. Loot |cRXP_LOOT_Goodsteel Ledger|r (Ledger from Tanaris)
@@ -303,20 +305,6 @@ step
     >>Click |cRXP_PICK_Weathered Etching|r
     .accept 81900 >>Accept The Burning Beast
     *The Burning Beast: keep it, you turn it in when you go to Bloodmage Lynnore in Blasted Lands
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
-    .mob Anvilrage Overseer
-    .mob Anvilrage Warden
-    .mob Anvilrage Guardsman
-    .collect 11446,1,4264
-    .use 11446
-    .accept 4264 >>Accept A Crumpled Up Note (level 50)
-    *A Crumpled Up Note: keep it, you turn it in when you go to Marshal Windsor in Blackrock Depths
-    *A Crumpled Up Note: needed for quests in Blackrock Depths, Blackrock Spire
-    *Only if you have done Abandoned Hope (4242)
-    .isQuestTurnedIn 4242
 step
     .goto Searing Gorge,33.30,54.48
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)

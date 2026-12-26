@@ -362,7 +362,7 @@ step
     .accept 2284 >>Accept Necklace Recovery, Take 2
     .target Dran Droffers
     *Necklace Recovery, Take 2: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
-    *Necklace Recovery, Take 2: needed for quests in Uldaman
+    *Necklace Recovery, Take 2: done inside Uldaman. Pick it up now, finish it with a group
     *Only if you have done Necklace Recovery (2283, starts in Orgrimmar)
     .isQuestTurnedIn 2283
 step

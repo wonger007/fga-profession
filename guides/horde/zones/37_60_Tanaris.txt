@@ -109,7 +109,6 @@ step
 step
     .goto Tanaris,67.06,23.89
     >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
-    .turnin -2876,1 >>Turn in Ship Schedules if you have it
     .accept 8366 >>Accept Southsea Shakedown
     .target Security Chief Bilgewhizzle
 step
@@ -191,11 +190,9 @@ step
     .isQuestTurnedIn 379
 step
     .goto Tanaris,52.46,28.51,0
-    >>You already carry |cRXP_LOOT_Field Testing Kit|r (Tanaris Field Sampling)
     >>Get |cRXP_LOOT_Acceptable Scorpid Sample|r. Check the quest log for where (Tanaris Field Sampling)
     >>Get |cRXP_LOOT_Acceptable Hyena Sample|r. Check the quest log for where (Tanaris Field Sampling)
     >>Get |cRXP_LOOT_Acceptable Basilisk Sample|r. Check the quest log for where (Tanaris Field Sampling)
-    .complete 654,4
     .complete 654,3
     .complete 654,2
     .complete 654,1
@@ -692,7 +689,7 @@ step
     .accept 3446 >>Accept Into the Depths
     .target Marvon Rivetseeker
     *Into the Depths: keep it, you turn it in when you go to Altar of Hakkar in The Temple of Atal'Hakkar
-    *Into the Depths: a quest of The Temple of Atal'Hakkar, done there or close by
+    *Into the Depths: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
     .isQuestTurnedIn 3444
 step
     .goto Tanaris,52.71,45.92
@@ -700,7 +697,7 @@ step
     .accept 3447 >>Accept Secret of the Circle
     .target Marvon Rivetseeker
     *Secret of the Circle: keep it, you turn it in when you go to Idol of Hakkar in The Temple of Atal'Hakkar
-    *Secret of the Circle: a quest of The Temple of Atal'Hakkar, done there or close by
+    *Secret of the Circle: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
     .isQuestTurnedIn 3444
 step
     .goto Tanaris,50.89,26.96
@@ -768,6 +765,7 @@ step
     .accept 5802 >>Accept Fire Plume Forged
     .target Krinkle Goodsteel
     *Fire Plume Forged: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
+    *Fire Plume Forged: also to do elsewhere: Unfinished Skeleton Key from Fire Plume Ridge Lava Lake in Un'Goro Crater (49, 47)
     *Fire Plume Forged: needed for quests in Scholomance
     *Only if you have done Mold Rhymes With... (5514, starts in Tirisfal Glades)
     .isQuestTurnedIn 5514
