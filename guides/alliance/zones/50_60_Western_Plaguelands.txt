@@ -249,7 +249,7 @@ step
     .isOnQuest 5154
 step
     .goto Western Plaguelands,48.26,65.77
-    >>Kill |cRXP_ENEMY_Temporal Parasite|r. The quest gives you an item for this (A Matter of Time)
+    >>Kill |cRXP_ENEMY_Temporal Parasite|r. You need |cRXP_LOOT_Temporal Displacer|r for this, which the quest gives you (A Matter of Time)
     .complete 4971,1
     .use 12627
     .mob Temporal Parasite
@@ -281,8 +281,9 @@ step
     *River Ends: keep it, you turn it in when you go to Argent Wayfinder in Eastern Plaguelands
 step
     .goto Eastern Plaguelands,21.54,28.78
-    >>Open |cRXP_PICK_Large Termite Mound|r. Loot |cRXP_LOOT_Plagueland Termites|r (A Plague Upon Thee)
+    >>Open |cRXP_PICK_Large Termite Mound|r. Loot |cRXP_LOOT_Plagueland Termites|r. You need |cRXP_LOOT_Empty Termite Jar|r for this, which the quest gives you (A Plague Upon Thee)
     .complete 5903,1
+    .use 15042
 step
     .goto Western Plaguelands,51.92,28.06
     >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r

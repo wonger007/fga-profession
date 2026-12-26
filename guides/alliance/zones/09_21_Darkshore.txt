@@ -204,8 +204,9 @@ step
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.78,44.03
-    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r (As Water Cascades)
+    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r. You need |cRXP_LOOT_Empty Water Tube|r for this, which the quest gives you (As Water Cascades)
     .complete 4812,1
+    .use 14338
 step
     .goto Darkshore,38.84,43.42
     >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
@@ -242,8 +243,9 @@ step
     .turnin 1002 >>Turn in Buzzbox 323
 step
     .goto Darkshore,50.84,25.63
-    >>Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r (The Cliffspring River)
+    >>Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r. You need |cRXP_LOOT_Empty Sampling Tube|r for this, which the quest gives you (The Cliffspring River)
     .complete 4762,1
+    .use 12350
 step
     .goto Darkshore,44.17,36.29
     >>Talk to |cRXP_FRIENDLY_Asterion|r
@@ -408,8 +410,9 @@ step
     .mob Den Mother
 step
     .goto Darkshore,52.48,33.39
-    >>Open |cRXP_PICK_Xabraxxis' Demon Bag|r. Loot |cRXP_LOOT_Talisman of Corruption|r (The Blackwood Corrupted)
+    >>Open |cRXP_PICK_Xabraxxis' Demon Bag|r. Loot |cRXP_LOOT_Talisman of Corruption|r. You need |cRXP_LOOT_Empty Cleansing Bowl|r for this, which the quest gives you (The Blackwood Corrupted)
     .complete 4763,1
+    .use 12346
 step
     .goto Darkshore,55.58,36.05
     >>Open |cRXP_PICK_Death Cap|r. Loot |cRXP_LOOT_Death Cap|r (Cave Mushrooms)

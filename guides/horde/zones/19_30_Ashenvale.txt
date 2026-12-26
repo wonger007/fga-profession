@@ -338,8 +338,9 @@ step
     .target Gurda Ragescar
 step
     .goto Ashenvale,56.50,63.50
-    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r (King of the Foulweald)
+    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r. You need |cRXP_LOOT_Karang's Banner|r for this, which the quest gives you (King of the Foulweald)
     .complete 6621,1
+    .use 16972
 step
     .goto Ashenvale,11.90,34.54
     >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r

@@ -180,8 +180,9 @@ step
     .mob Entropic Beast
 step
     .goto Felwood,35.17,59.79
-    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
+    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r. You need |cRXP_LOOT_Empty Canteen|r for this, which the quest gives you (Collection of the Corrupt Water)
     .complete 5157,1
+    .use 12922
 step
     .goto Felwood,36.90,66.85
     >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Jadefire Felbind|r (Flute of Xavaric)
@@ -372,8 +373,9 @@ step
     .isOnQuest 87346
 step
     .goto Darnassus,39.18,85.59
-    >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r (Felbound Ancients)
+    >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r. You need |cRXP_LOOT_Eridan's Vial|r for this, which the quest gives you (Felbound Ancients)
     .complete 4441,1
+    .use 11682
 step
     .goto Felwood,54.15,86.83
     >>Talk to |cRXP_FRIENDLY_Arathandris Silversky|r

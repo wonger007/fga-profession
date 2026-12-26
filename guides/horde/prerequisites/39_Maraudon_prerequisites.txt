@@ -149,9 +149,10 @@ step
     .target Cavindra
 step
     .goto Desolace,33.22,65.67
-    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
+    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r. You need |cRXP_LOOT_Coated Cerulean Vial|r for this, which the quest gives you (Vyletongue Corruption)
     +Vyletongue Corruption: part 2 done
     *Vyletongue Corruption: outside the instance, before you go in
+    .use 17693
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)

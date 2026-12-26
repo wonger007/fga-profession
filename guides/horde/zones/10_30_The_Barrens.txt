@@ -1055,8 +1055,9 @@ step
     .mob Bristleback Water Seeker
 step
     .goto The Barrens,47.87,70.86
-    >>Open |cRXP_PICK_Silithid Mound|r. Loot |cRXP_LOOT_Silithid Egg|r (Egg Hunt)
+    >>Open |cRXP_PICK_Silithid Mound|r. Loot |cRXP_LOOT_Silithid Egg|r. You need |cRXP_LOOT_Digging Claw|r for this, which the quest gives you (Egg Hunt)
     .complete 868,1
+    .use 5059
 step
     .goto The Barrens,47.93,77.62
     >>Talk to |cRXP_FRIENDLY_Sulhasa|r
@@ -1352,7 +1353,7 @@ step
     .target Kadrak
 step
     .goto Stonetalon Mountains,29.71,16.91
-    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). The quest gives you an item for this (Horde Presence)
+    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). You need |cRXP_LOOT_Kadrak's Flag|r for this, which the quest gives you (Horde Presence)
     .complete 3514,1
     .use 10622
     .mob Rynthariel the Keymaster

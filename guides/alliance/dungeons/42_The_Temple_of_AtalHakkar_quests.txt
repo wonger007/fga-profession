@@ -108,6 +108,11 @@ step
     .goto The Barrens,62.50,38.54
     >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
     .complete 3444,1
+step << Warlock
+    .goto Stormwind City,39.24,84.96
+    >>Talk to |cRXP_FRIENDLY_Demisette Cloyce|r
+    .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
+    .target Demisette Cloyce
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
@@ -122,6 +127,11 @@ step << Warrior
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 8423 >>Accept Warrior Kinship (level 50) << Warrior
     .target Fallen Hero of the Horde
+step << Warrior
+    .goto Blasted Lands,51.40,38.60
+    >>Kill |cRXP_ENEMY_Helboar|r (Warrior Kinship)
+    .complete 8423,1
+    .mob Helboar
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
@@ -189,6 +199,123 @@ step
     .goto The Hinterlands,57.58,86.79
     >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
     .complete 4787,1
+step << Warlock
+    .goto Felwood,36.90,66.85
+    >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Felcloth|r (An Imp's Request)
+    .complete 8419,1
+    .mob Jadefire Felsworn
+    .mob Jadefire Shadowstalker
+    .mob Jadefire Rogue
+step << Warlock
+    .goto Felwood,41.36,45.02
+    >>Talk to |cRXP_FRIENDLY_Impsy|r
+    .turnin 8419 >>Turn in An Imp's Request << Warlock
+    .accept 8421 >>Accept The Wrong Stuff (level 50) << Warlock
+    .target Impsy
+step << Warlock
+    .goto Felwood,41.74,48.88
+    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
+    .complete 8421,2
+    .mob Tainted Ooze
+step << Warlock
+    .goto Felwood,47.84,26.45
+    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
+    .complete 8421,1
+    .mob Irontree Stomper
+    .mob Irontree Wanderer
+step << Warlock
+    .goto Felwood,41.36,45.02
+    >>Talk to |cRXP_FRIENDLY_Impsy|r
+    .turnin 8421 >>Turn in The Wrong Stuff << Warlock
+    .accept 8422 >>Accept Trolls of a Feather (level 50) << Warlock
+    .target Impsy
+step << Mage
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .accept 8251 >>Accept Magic Dust (level 50) << Mage
+    .target Archmage Xylem
+step << Hunter/Priest
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
+    .turnin 8151 >>Turn in The Hunter's Charm << Hunter
+    .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
+    .accept 8255 >>Accept Of Coursers We Know (level 50) << Priest
+    .target Ogtinc
+step << Rogue
+    .goto Azshara,47.37,29.62
+    >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
+    .complete 8234,1
+    .mob Blackmaw Shaman
+    .mob Timbermaw Shaman
+step << Mage
+    .goto Azshara,58.02,28.18
+    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot |cRXP_LOOT_Glittering Dust|r (Magic Dust)
+    .complete 8251,1
+    .mob Blood Elf Reclaimer
+    .mob Blood Elf Surveyor
+step << Hunter
+    .goto Azshara,48.04,82.53
+    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Perfect Courser Antler|r (Courser Antlers)
+    .complete 8153,1
+    .mob Mosshoof Courser
+step << Priest
+    .goto Azshara,48.04,82.53
+    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
+    .complete 8255,1
+    .mob Mosshoof Courser
+step << Hunter/Priest
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
+    .turnin 8153 >>Turn in Courser Antlers << Hunter
+    .turnin 8255 >>Turn in Of Coursers We Know << Priest
+    .accept 8231 >>Accept Wavethrashing (level 50) << Hunter
+    .accept 8256 >>Accept The Ichor of Undeath (level 50) << Priest
+    .target Ogtinc
+step << Mage/Rogue
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
+    .turnin 8251 >>Turn in Magic Dust << Mage
+    .accept 8235 >>Accept Encoded Fragments (level 50) << Rogue
+    .accept 8252 >>Accept The Siren's Coral (level 50) << Mage
+    .target Archmage Xylem
+step << Priest
+    .goto Azshara,16.57,69.40
+    >>Kill |cRXP_ENEMY_Highborne Apparition|r or |cRXP_ENEMY_Highborne Lichling|r. Loot |cRXP_LOOT_Ichor of Undeath|r (The Ichor of Undeath)
+    .complete 8256,1
+    .mob Highborne Apparition
+    .mob Highborne Lichling
+step << Hunter
+    .goto Azshara,85.54,11.69
+    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
+    .complete 8231,1
+    .mob Young Wavethrasher
+step << Rogue
+    .goto Azshara,69.16,27.22
+    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
+    .complete 8235,1
+    .mob Forest Ooze
+step << Hunter/Priest
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
+    .turnin 8231 >>Turn in Wavethrashing << Hunter
+    .turnin 8256 >>Turn in The Ichor of Undeath << Priest
+    .accept 8232 >>Accept The Green Drake (level 50) << Hunter
+    .accept 8257 >>Accept Blood of Morphaz (level 50) << Priest
+    .target Ogtinc
+step << Mage
+    .goto Azshara,38.12,53.04
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
+    .complete 8252,1
+    .mob Spitelash Siren
+step << Mage/Rogue
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .turnin 8235 >>Turn in Encoded Fragments << Rogue
+    .turnin 8252 >>Turn in The Siren's Coral << Mage
+    .accept 8236 >>Accept The Azure Key (level 50) << Rogue
+    .accept 8253 >>Accept Destroy Morphaz (level 50) << Mage
+    .target Archmage Xylem
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -235,132 +362,6 @@ step
     .turnin 1469 >>Turn in Rhapsody's Tale
     .accept 1475 >>Accept Into The Temple of Atal'Hakkar
     .target Brohann Caskbelly
-step << Warlock
-    .goto Stormwind City,39.24,84.96
-    >>Talk to |cRXP_FRIENDLY_Demisette Cloyce|r
-    .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
-    .target Demisette Cloyce
-step << Rogue
-    .goto Azshara,43.71,21.95
-    >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
-    .complete 8234,1
-    .mob Blackmaw Shaman
-    .mob Timbermaw Shaman
-step << Mage/Rogue
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
-    .accept 8251 >>Accept Magic Dust (level 50) << Mage
-    .accept 8235 >>Accept Encoded Fragments (level 50) << Rogue
-    .target Archmage Xylem
-step << Hunter/Priest
-    .goto Azshara,42.40,42.62
-    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8151 >>Turn in The Hunter's Charm << Hunter
-    .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
-    .accept 8255 >>Accept Of Coursers We Know (level 50) << Priest
-    .target Ogtinc
-step << Hunter
-    .goto Azshara,48.04,82.53
-    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Perfect Courser Antler|r (Courser Antlers)
-    .complete 8153,1
-    .mob Mosshoof Courser
-step << Priest
-    .goto Azshara,48.04,82.53
-    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
-    .complete 8255,1
-    .mob Mosshoof Courser
-step << Hunter/Priest
-    .goto Azshara,42.40,42.62
-    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8153 >>Turn in Courser Antlers << Hunter
-    .turnin 8255 >>Turn in Of Coursers We Know << Priest
-    .accept 8231 >>Accept Wavethrashing (level 50) << Hunter
-    .accept 8256 >>Accept The Ichor of Undeath (level 50) << Priest
-    .target Ogtinc
-step << Mage
-    .goto Azshara,68.10,29.38
-    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r. Loot |cRXP_LOOT_Glittering Dust|r (Magic Dust)
-    .complete 8251,1
-    .mob Blood Elf Arcanist
-step << Rogue
-    .goto Azshara,69.16,27.22
-    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
-    .complete 8235,1
-    .mob Forest Ooze
-step << Hunter
-    .goto Azshara,85.54,11.69
-    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
-    .complete 8231,1
-    .mob Young Wavethrasher
-step << Priest
-    .goto Azshara,16.57,69.40
-    >>Kill |cRXP_ENEMY_Highborne Apparition|r or |cRXP_ENEMY_Highborne Lichling|r. Loot |cRXP_LOOT_Ichor of Undeath|r (The Ichor of Undeath)
-    .complete 8256,1
-    .mob Highborne Apparition
-    .mob Highborne Lichling
-step << Mage/Rogue
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8251 >>Turn in Magic Dust << Mage
-    .turnin 8235 >>Turn in Encoded Fragments << Rogue
-    .accept 8252 >>Accept The Siren's Coral (level 50) << Mage
-    .accept 8236 >>Accept The Azure Key (level 50) << Rogue
-    .target Archmage Xylem
-step << Mage
-    .goto Azshara,38.12,53.04
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
-    .complete 8252,1
-    .mob Spitelash Siren
-step << Hunter/Priest
-    .goto Azshara,42.40,42.62
-    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8231 >>Turn in Wavethrashing << Hunter
-    .turnin 8256 >>Turn in The Ichor of Undeath << Priest
-    .accept 8232 >>Accept The Green Drake (level 50) << Hunter
-    .accept 8257 >>Accept Blood of Morphaz (level 50) << Priest
-    .target Ogtinc
-step << Mage
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8252 >>Turn in The Siren's Coral << Mage
-    .accept 8253 >>Accept Destroy Morphaz (level 50) << Mage
-    .target Archmage Xylem
-step << Warlock
-    .goto Felwood,36.90,66.85
-    >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Felcloth|r (An Imp's Request)
-    .complete 8419,1
-    .mob Jadefire Felsworn
-    .mob Jadefire Shadowstalker
-    .mob Jadefire Rogue
-step << Warlock
-    .goto Felwood,41.36,45.02
-    >>Talk to |cRXP_FRIENDLY_Impsy|r
-    .turnin 8419 >>Turn in An Imp's Request << Warlock
-    .accept 8421 >>Accept The Wrong Stuff (level 50) << Warlock
-    .target Impsy
-step << Warlock
-    .goto Felwood,41.74,48.88
-    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
-    .complete 8421,2
-    .mob Tainted Ooze
-step << Warlock
-    .goto Felwood,47.84,26.45
-    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
-    .complete 8421,1
-    .mob Irontree Stomper
-    .mob Irontree Wanderer
-step << Warlock
-    .goto Felwood,41.36,45.02
-    >>Talk to |cRXP_FRIENDLY_Impsy|r
-    .turnin 8421 >>Turn in The Wrong Stuff << Warlock
-    .accept 8422 >>Accept Trolls of a Feather (level 50) << Warlock
-    .target Impsy
-step << Warrior
-    .goto Blasted Lands,51.40,38.60
-    >>Kill |cRXP_ENEMY_Helboar|r (Warrior Kinship)
-    .complete 8423,1
-    .mob Helboar
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -368,16 +369,16 @@ step << Warrior
     .accept 8424 >>Accept War on the Shadowsworn (level 50) << Warrior
     .target Fallen Hero of the Horde
 step << Warrior
-    .goto Blasted Lands,66.72,31.69
+    .goto Blasted Lands,66.02,31.69
+    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r (War on the Shadowsworn)
     >>Kill |cRXP_ENEMY_Shadowsworn Adept|r (War on the Shadowsworn)
     >>Kill |cRXP_ENEMY_Shadowsworn Thug|r (War on the Shadowsworn)
-    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r (War on the Shadowsworn)
+    .complete 8424,2
     .complete 8424,1
     .complete 8424,3
-    .complete 8424,2
+    .mob Shadowsworn Cultist
     .mob Shadowsworn Adept
     .mob Shadowsworn Thug
-    .mob Shadowsworn Cultist
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r

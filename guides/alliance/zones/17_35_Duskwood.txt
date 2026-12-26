@@ -205,9 +205,8 @@ step
     .target Commander Althea Ebonlocke
 step
     .goto Duskwood,67.34,31.79
-    >>Kill |cRXP_ENEMY_Black Ravager|r. The quest gives you an item for this (Ira's Dagger)
+    >>Kill |cRXP_ENEMY_Black Ravager|r (Ira's Dagger)
     .complete 96137,2
-    .use 281143
     .mob Black Ravager
 step
     .goto Duskwood,28.11,31.46
@@ -254,9 +253,8 @@ step
     .mob Black Widow Hatchling
 step
     .goto Duskwood,49.97,69.14
-    >>Kill |cRXP_ENEMY_Young Black Ravager|r. The quest gives you an item for this (Ira's Dagger)
+    >>Kill |cRXP_ENEMY_Young Black Ravager|r (Ira's Dagger)
     .complete 96137,1
-    .use 281143
     .mob Young Black Ravager
 step
     .goto Duskwood,49.85,77.71
@@ -422,11 +420,10 @@ step
     .accept 79363 >>Accept Silvia's Sword
 step
     .goto Duskwood,21.81,71.94
-    >>Kill |cRXP_ENEMY_Defias Night Blade|r. The quest gives you an item for this (Silvia's Sword)
-    >>Kill |cRXP_ENEMY_Defias Enchanter|r. The quest gives you an item for this (Silvia's Sword)
+    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
+    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
     .complete 79363,1
     .complete 79363,2
-    .use 281145
     .mob Defias Night Blade
     .mob Defias Enchanter
 step
@@ -442,11 +439,10 @@ step
     .accept 96138 >>Accept Merrick's Bow
 step
     .goto Duskwood,36.57,72.44
-    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r. The quest gives you an item for this (Merrick's Bow)
-    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r. The quest gives you an item for this (Merrick's Bow)
+    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
+    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
     .complete 96138,2
     .complete 96138,1
-    .use 281142
     .mob Splinter Fist Taskmaster
     .mob Splinter Fist Warrior
 step
@@ -737,7 +733,7 @@ step
     .isQuestTurnedIn 325
 step
     .goto Duskwood,16.90,33.40
-    >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). The quest gives you an item for this (Morbent Fel)
+    >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). You need |cRXP_LOOT_Morbent's Bane|r for this, which the quest gives you (Morbent Fel)
     .complete 55,1
     .use 7297
     .mob Morbent Fel

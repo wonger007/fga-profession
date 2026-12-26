@@ -101,10 +101,11 @@ step
     >>|cRXP_WARN_Still inside Razorfen Kraul|r
     >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Razorflank's Heart|r (A Vengeful Fate)
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
-    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
     .complete 1102,1
     .complete 1109,1
     .complete 1221,1
+    .use 6684
     .mob Charlga Razorflank
     .mob Kraul Bat
     .mob Greater Kraul Bat

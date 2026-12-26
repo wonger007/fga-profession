@@ -420,9 +420,9 @@ step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
     .turnin 6564 >>Turn in Allegiance to the Old Gods
+    .accept 6565 >>Accept Allegiance to the Old Gods
     .accept 6563 >>Accept The Essence of Aku'Mai
     .accept 6921 >>Accept Amongst the Ruins (level 21)
-    .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
 step
     .goto Ashenvale,13.45,12.56
@@ -859,11 +859,6 @@ step
     .accept 1151 >>Accept Test of Strength
     .target Dorn Plainstalker
 step
-    .goto Thousand Needles,17.10,38.10
-    >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
-    .complete 1151,1
-    .mob Rok'Alim the Pounder
-step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
@@ -871,6 +866,11 @@ step
     .mob Kraul Bat
     .mob Greater Kraul Bat
     .mob Blind Hunter
+step
+    .goto Thousand Needles,17.10,38.10
+    >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
+    .complete 1151,1
+    .mob Rok'Alim the Pounder
 step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
@@ -1663,9 +1663,10 @@ step
     .target Cavindra
 step
     .goto Desolace,33.22,65.67
-    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
+    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r. You need |cRXP_LOOT_Coated Cerulean Vial|r for this, which the quest gives you (Vyletongue Corruption)
     +Vyletongue Corruption: part 2 done
     *Vyletongue Corruption: outside the instance, before you go in
+    .use 17693
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
@@ -2262,16 +2263,16 @@ step
     .accept 97327 >>Accept Blackmaw Pouches (level 55)
     .target Ekkal
 step
-    .goto Azshara,58.46,20.90
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .goto Azshara,57.79,21.17
     >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    .complete 86746,1
-    .complete 86746,3
+    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
     .complete 86746,2
-    .mob Legashi Satyr
-    .mob Legashi Hellcaller
+    .complete 86746,3
+    .complete 86746,1
     .mob Legashi Rogue
+    .mob Legashi Hellcaller
+    .mob Legashi Satyr
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r
@@ -2321,6 +2322,27 @@ step
     .accept 86798 >>Accept Timbermaw Reinforcements
     .target Gatekeeper Rageroar
 step
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    .accept 92066 >>Accept The Twin Bears
+    .target Lorekeeper Nok
+step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+step
+    .goto Azshara,35.80,26.50
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    *Blackmaw Pouches: outside the instance, before you go in. There is more of it inside
+    .complete 97327,1
+    .mob Legashi Slayer
+    .mob Blackmaw Headhunter
+    .mob Legashi Satyr
+step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r
     .accept 92346 >>Accept Beneath Nordrassil
@@ -2365,27 +2387,6 @@ step
     .turnin 86814 >>Turn in Blackmaw Counter-Offensive
     .accept 92065 >>Accept Blackmaw Reclamation
     .target Gatekeeper Rageroar
-step
-    .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
-    .accept 92066 >>Accept The Twin Bears
-    .target Lorekeeper Nok
-step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
-    .mob Legashi Slayer
-    .mob Legashi Satyr
-    .collect 249698,1,92070
-    .use 249698
-    .accept 92070 >>Accept A Lost Memento
-step
-    .goto Azshara,35.80,26.50
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
-    *Blackmaw Pouches: outside the instance, before you go in. There is more of it inside
-    .complete 97327,1
-    .mob Legashi Slayer
-    .mob Blackmaw Headhunter
-    .mob Legashi Satyr
 step
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_You're at Blackmaw Hold. These quests should be in your log:|r
@@ -2777,8 +2778,9 @@ step
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,59.19,32.29
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
+    .use 12284
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -2957,8 +2959,9 @@ step
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,59.19,32.29
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
+    .use 12284
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -3025,8 +3028,9 @@ step
     .target Krinkle Goodsteel
 step
     .goto Un'Goro Crater,48.86,47.01
-    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r (Fire Plume Forged)
+    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r. You need |cRXP_LOOT_Skeleton Key Mold|r for this, which the quest gives you (Fire Plume Forged)
     .complete 5802,1
+    .use 14644
 step << Shaman
     .goto Orgrimmar,38.66,35.92
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
@@ -3198,9 +3202,8 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Kirtonos the Herald|r. The quest gives you an item for this (Kirtonos the Herald)
+    >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
     .complete 5384,1
-    .use 13523
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -3470,12 +3473,21 @@ RXPGuides.RegisterGuide([[
 #displayname Before Dire Maul (from level 54)
 
 step
-    .goto Feralas,76.91,37.35,0
+    .goto Moonglade,51.69,45.10,0
     >>|cRXP_WARN_The quests for Dire Maul, and those before them, open between level 54 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     *Bring Bolt of Runecloth for The Gordok Ogre Suit
     *Bring Rugged Leather for The Gordok Ogre Suit
     *Bring Rune Thread for The Gordok Ogre Suit
     +Start collecting the quests
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .accept 5527 >>Accept A Reliquary of Purity (level 56)
+    .target Rabine Saturna
+step
+    .goto Silithus,63.23,55.35
+    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
+    .complete 5527,1
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
@@ -3488,6 +3500,12 @@ step << Warlock
     .mob Moontouched Owlbeast
     .mob Berserk Owlbeast
     .mob Crazed Owlbeast
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin 5527 >>Turn in A Reliquary of Purity
+    .accept 5526 >>Accept Shards of the Felvine (level 56)
+    .target Rabine Saturna
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
@@ -3606,6 +3624,7 @@ step
     >>|cRXP_WARN_You're at Dire Maul. These quests should be in your log:|r
     *Lethtendris's Web
     *Pusillin and the Elder Azj'Tordin
+    *Shards of the Felvine
     *Elven Legends
     *The Prison's Bindings (Warlock only)
     *Dreadsteed of Xoroth (Warlock only)

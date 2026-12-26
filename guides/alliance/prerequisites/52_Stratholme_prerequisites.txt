@@ -74,9 +74,8 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Kirtonos the Herald|r. The quest gives you an item for this (Kirtonos the Herald)
+    >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
     .complete 5384,1
-    .use 13523
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -178,7 +177,7 @@ step
     .target Egan
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,11.23,21.10
-    >>Kill |cRXP_ENEMY_Terrordale Spirit|r. The quest gives you an item for this (Exorcising Terrordale)
+    >>Kill |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
     .complete 7640,1
     .use 18752
     .mob Terrordale Spirit

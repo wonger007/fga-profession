@@ -154,8 +154,9 @@ step
     .target Iverron
 step
     .goto Teldrassil,59.95,33.05
-    >>Open |cRXP_PICK_Shadowglen Moonwell|r. Loot |cRXP_LOOT_Filled Crystal Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Shadowglen Moonwell|r. Loot |cRXP_LOOT_Filled Crystal Phial|r. You need |cRXP_LOOT_Crystal Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 921,1
+    .use 5185
 step
     .goto Teldrassil,59.06,39.45
     >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
@@ -189,8 +190,9 @@ step
     .complete 2438,1
 step
     .goto Teldrassil,63.38,58.09
-    >>Open |cRXP_PICK_Starbreeze Village Moonwell|r. Loot |cRXP_LOOT_Filled Jade Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Starbreeze Village Moonwell|r. Loot |cRXP_LOOT_Filled Jade Phial|r. You need |cRXP_LOOT_Jade Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 929,1
+    .use 5619
 step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
@@ -297,8 +299,9 @@ step
     .complete 483,3
 step
     .goto Teldrassil,42.41,67.07
-    >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r. You need |cRXP_LOOT_Tourmaline Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 933,1
+    .use 5621
 step
     .goto Teldrassil,43.70,61.22
     >>Open |cRXP_PICK_Chest of the Black Feather|r. Loot |cRXP_LOOT_Black Feather Quill|r (The Relics of Wakening)
@@ -478,7 +481,7 @@ step
     .target Oben Rageclaw
 step
     .goto Teldrassil,45.53,58.58
-    >>Kill |cRXP_ENEMY_Rageclaw|r. The quest gives you an item for this (Druid of the Claw)
+    >>Kill |cRXP_ENEMY_Rageclaw|r. You need |cRXP_LOOT_Voodoo Charm|r for this, which the quest gives you (Druid of the Claw)
     .complete 2561,1
     .use 8149
     .mob Rageclaw
@@ -528,8 +531,9 @@ step
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,38.44,34.06
-    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r. You need |cRXP_LOOT_Amethyst Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 7383,1
+    .use 18152
 step
     .goto Teldrassil,43.86,28.94
     >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot |cRXP_LOOT_Mossy Tumor|r (Tumors)

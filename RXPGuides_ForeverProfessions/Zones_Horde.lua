@@ -4803,8 +4803,9 @@ step
     .mob Bristleback Water Seeker
 step
     .goto The Barrens,47.87,70.86
-    >>Open |cRXP_PICK_Silithid Mound|r. Loot |cRXP_LOOT_Silithid Egg|r (Egg Hunt)
+    >>Open |cRXP_PICK_Silithid Mound|r. Loot |cRXP_LOOT_Silithid Egg|r. You need |cRXP_LOOT_Digging Claw|r for this, which the quest gives you (Egg Hunt)
     .complete 868,1
+    .use 5059
 step
     .goto The Barrens,47.93,77.62
     >>Talk to |cRXP_FRIENDLY_Sulhasa|r
@@ -5100,7 +5101,7 @@ step
     .target Kadrak
 step
     .goto Stonetalon Mountains,29.71,16.91
-    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). The quest gives you an item for this (Horde Presence)
+    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). You need |cRXP_LOOT_Kadrak's Flag|r for this, which the quest gives you (Horde Presence)
     .complete 3514,1
     .use 10622
     .mob Rynthariel the Keymaster
@@ -7036,7 +7037,7 @@ step
     .target Mor'rogal
 step
     .goto Stonetalon Mountains,57.40,89.40
-    >>Kill |cRXP_ENEMY_Goggeroc|r (elite, bring help). The quest gives you an item for this (Earthen Arise)
+    >>Kill |cRXP_ENEMY_Goggeroc|r (elite, bring help). You need |cRXP_LOOT_Enchanted Resonite Crystal|r for this, which the quest gives you (Earthen Arise)
     .complete 6481,1
     .use 16603
     .mob Goggeroc
@@ -7825,8 +7826,9 @@ step
     .target Gurda Ragescar
 step
     .goto Ashenvale,56.50,63.50
-    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r (King of the Foulweald)
+    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r. You need |cRXP_LOOT_Karang's Banner|r for this, which the quest gives you (King of the Foulweald)
     .complete 6621,1
+    .use 16972
 step
     .goto Ashenvale,11.90,34.54
     >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
@@ -8548,8 +8550,9 @@ step
     .target Elu
 step
     .goto Thousand Needles,42.01,31.47
-    >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r (The Sacred Flame)
+    >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r. You need |cRXP_LOOT_Filled Etched Phial|r for this, which the quest gives you (The Sacred Flame)
     .complete 1197,1
+    .use 5868
     .isOnQuest 1197
 step
     .goto Thousand Needles,39.43,33.10
@@ -14625,8 +14628,9 @@ step
     .target Screecher Spirit
 step
     .goto Tanaris,39.00,29.00
-    >>Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r (Gadgetzan Water Survey)
+    >>Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r. You need |cRXP_LOOT_Untapped Dowsing Widget|r for this, which the quest gives you (Gadgetzan Water Survey)
     .complete 992,1
+    .use 8584
 step
     .goto Tanaris,50.21,27.48
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
@@ -15466,7 +15470,7 @@ step
     .target Nascent Pylon Protector
 step
     .goto 2652,48.00,55.26
-    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. The quest gives you an item for this (Tempered Expectations)
+    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. You need |cRXP_LOOT_Phantasmal Blade|r for this, which the quest gives you (Tempered Expectations)
     .complete 96060,1
     .use 271992
     .mob Blind Screecher
@@ -15870,10 +15874,9 @@ step
     *Jammal'an the Prophet: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
 step
     .goto The Hinterlands,33.82,72.97
-    >>Kill |cRXP_ENEMY_Shadra|r (elite, bring help). Loot |cRXP_LOOT_Shadra's Venom|r. You need |cRXP_LOOT_Gadrin's Parchment|r for this, which the quest gives you (Summoning Shadra)
+    >>Kill |cRXP_ENEMY_Shadra|r (elite, bring help). Loot |cRXP_LOOT_Shadra's Venom|r (Summoning Shadra)
     *Summoning Shadra: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
     .complete 2937,1
-    .use 9323
     .mob Shadra
     .isOnQuest 2937
 step
@@ -15989,9 +15992,10 @@ step
 step
     .goto Feralas,75.36,33.85
     >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
-    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r (Gordunni Cobalt)
+    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r. You need |cRXP_LOOT_Orwin's Shovel|r for this, which the quest gives you (Gordunni Cobalt)
     .complete 2975,1
     .complete 2987,1
+    .use 9466
     .mob Gordunni Ogre
 step
     .goto Feralas,76.22,29.81
@@ -17441,10 +17445,9 @@ step
     .isOnQuest 3568
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
-    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
@@ -17604,7 +17607,7 @@ step
     *Return to Rageroar: needed for quests in Blackmaw Hold
 step
     .goto Azshara,57.12,19.33
-    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. The quest gives you an item for this (Transmuted Tincture)
+    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
     .complete 86812,1
     .use 235509
     .mob Thunderhead Skystormer
@@ -17935,12 +17938,14 @@ step
     .mob Overlord Ror
 step
     .goto Felwood,32.32,66.56
-    >>Open |cRXP_PICK_Corrupted Moonwell Spell Focus|r. Loot |cRXP_LOOT_Filled Flasket|r (Well of Corruption)
+    >>Open |cRXP_PICK_Corrupted Moonwell Spell Focus|r. Loot |cRXP_LOOT_Filled Flasket|r. You need |cRXP_LOOT_Hardened Flasket|r for this, which the quest gives you (Well of Corruption)
     .complete 4505,1
+    .use 12566
 step
     .goto Felwood,35.17,59.79
-    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
+    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r. You need |cRXP_LOOT_Empty Canteen|r for this, which the quest gives you (Collection of the Corrupt Water)
     .complete 5157,1
+    .use 12922
 step
     .goto Felwood,34.21,52.34
     >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
@@ -18570,8 +18575,9 @@ step
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,48.69,85.32
-    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r (Alien Ecology)
+    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r. You need |cRXP_LOOT_Unused Scraping Vial|r for this, which the quest gives you (Alien Ecology)
     .complete 3883,1
+    .use 11132
 step
     .goto Un'Goro Crater,38.45,66.06
     >>Open |cRXP_PICK_Research Equipment|r. Loot |cRXP_LOOT_Research Equipment|r (Expedition Salvation)
@@ -18662,7 +18668,7 @@ step
     .use 12472
 step
     .goto Un'Goro Crater,49.41,49.33
-    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). The quest gives you an item for this (It's Dangerous to Go Alone)
+    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). You need |cRXP_LOOT_Silver Totem of Aquementas|r for this, which the quest gives you (It's Dangerous to Go Alone)
     +It's Dangerous to Go Alone: part 1 done
     .use 11522
     .mob Blazerunner
@@ -18846,8 +18852,9 @@ step
     *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,81.01,28.20
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
+    .use 12284
 step
     .goto Burning Steppes,80.01,45.38
     >>Talk to |cRXP_FRIENDLY_Sha'ni Proudtusk|r
@@ -19340,7 +19347,7 @@ step
     .isQuestTurnedIn 5233
 step
     .goto Western Plaguelands,48.26,65.77
-    >>Kill |cRXP_ENEMY_Temporal Parasite|r. The quest gives you an item for this (A Matter of Time)
+    >>Kill |cRXP_ENEMY_Temporal Parasite|r. You need |cRXP_LOOT_Temporal Displacer|r for this, which the quest gives you (A Matter of Time)
     .complete 4971,1
     .use 12627
     .mob Temporal Parasite
@@ -20972,6 +20979,7 @@ step
     .turnin -1123,1 >>Turn in Rabine Saturna if you have it
     .accept 5527 >>Accept A Reliquary of Purity (level 56)
     .target Rabine Saturna
+    *A Reliquary of Purity: needed for quests in Dire Maul
 step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
@@ -21025,15 +21033,7 @@ step
     .turnin 5527 >>Turn in A Reliquary of Purity
     .accept 5526 >>Accept Shards of the Felvine (level 56)
     .target Rabine Saturna
-step
-    .goto Moonglade,51.69,45.10,0
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where (Shards of the Felvine)
-    .complete 5526,1
-step
-    .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
-    .turnin 5526 >>Turn in Shards of the Felvine
-    .target Rabine Saturna
+    *Shards of the Felvine: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Moonglade,56.21,30.64
     >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
@@ -22778,8 +22778,9 @@ step
     .mob Hive'Zora Hive Sister
 step
     .goto Silithus,37.27,62.50
-    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r (Glyph Chasing)
+    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
     .complete 8309,2
+    .use 20453
 step
     .goto Silithus,40.86,42.22
     >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
@@ -22796,8 +22797,9 @@ step
     .mob Hive'Ashi Stinger
 step
     .goto Silithus,50.87,26.76
-    >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r (Glyph Chasing)
+    >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
     .complete 8309,1
+    .use 20453
 step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r

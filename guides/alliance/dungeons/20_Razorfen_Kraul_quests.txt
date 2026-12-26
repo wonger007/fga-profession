@@ -103,10 +103,11 @@ step
     >>|cRXP_WARN_Still inside Razorfen Kraul|r
     >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Razorflank's Medallion|r (The Crone of the Kraul)
     >>Kill |cRXP_ENEMY_Overlord Ramtusk|r, |cRXP_ENEMY_Charlga Razorflank|r or |cRXP_ENEMY_Aggem Thorncurse|r. Loot |cRXP_LOOT_Treshala's Pendant|r (Mortality Wanes)
-    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
     .complete 1101,1
     .complete 1142,1
     .complete 1221,1
+    .use 6684
     .mob Charlga Razorflank
     .mob Overlord Ramtusk
     .mob Aggem Thorncurse

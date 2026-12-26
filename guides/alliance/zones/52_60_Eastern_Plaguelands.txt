@@ -251,8 +251,9 @@ step
     .isQuestTurnedIn 98109
 step
     .goto Feralas,58.94,35.97
-    >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r (Fragments of the Past)
+    >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r. You need |cRXP_LOOT_Empty Water Vial|r for this, which the quest gives you (Fragments of the Past)
     .complete 5247,3
+    .use 16974
     .isOnQuest 5247
 step
     .goto Eastern Plaguelands,5.16,35.57

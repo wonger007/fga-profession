@@ -66,8 +66,9 @@ step
     .target Elu
 step
     .goto Thousand Needles,42.01,31.47
-    >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r (The Sacred Flame)
+    >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r. You need |cRXP_LOOT_Filled Etched Phial|r for this, which the quest gives you (The Sacred Flame)
     .complete 1197,1
+    .use 5868
     .isOnQuest 1197
 step
     .goto Thousand Needles,39.43,33.10

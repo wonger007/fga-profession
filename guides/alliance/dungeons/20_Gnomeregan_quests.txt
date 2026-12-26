@@ -74,14 +74,6 @@ step
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
-    >>Kill |cRXP_ENEMY_Dark Iron Agent|r until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
-    .mob Dark Iron Agent
-    .collect 9326,1,2945
-    .use 9326
-    .accept 2945 >>Accept Grime-Encrusted Ring (level 28)
-step
-    .goto Dun Morogh,24.30,39.80
-    >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Talk to |cRXP_FRIENDLY_Kernobee|r
     .accept 2904 >>Accept A Fine Mess (level 24)
     .target Kernobee
@@ -90,6 +82,14 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Kernobee Rescue (A Fine Mess)
     .complete 2904,1
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Kill |cRXP_ENEMY_Dark Iron Agent|r until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
+    .mob Dark Iron Agent
+    .collect 9326,1,2945
+    .use 9326
+    .accept 2945 >>Accept Grime-Encrusted Ring (level 28)
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -146,15 +146,15 @@ step
     .turnin 2924 >>Turn in Essential Artificials
     .target Klockmort Spannerspan
 step
-    .goto Ironforge,68.75,48.97
-    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
-    .turnin 2929 >>Turn in The Grand Betrayal
-    .target High Tinker Mekkatorque
-step
     .goto Ironforge,69.83,48.10
     >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
     .turnin 2930 >>Turn in Data Rescue
     .target Master Mechanic Castpipe
+step
+    .goto Ironforge,68.75,48.97
+    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
+    .turnin 2929 >>Turn in The Grand Betrayal
+    .target High Tinker Mekkatorque
 step
     .goto Ironforge,69.55,50.33
     >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r

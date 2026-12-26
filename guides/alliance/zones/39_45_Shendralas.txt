@@ -273,7 +273,7 @@ step
     .target Nascent Pylon Protector
 step
     .goto 2652,48.00,55.26
-    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. The quest gives you an item for this (Tempered Expectations)
+    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. You need |cRXP_LOOT_Phantasmal Blade|r for this, which the quest gives you (Tempered Expectations)
     .complete 96060,1
     .use 271992
     .mob Blind Screecher

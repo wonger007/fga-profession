@@ -156,6 +156,15 @@ class Zones(unittest.TestCase):
         out = zone({90000: quest("Clear Out", 1, objectivesText=table("Slay 5 wolves."))})
         self.assertRegex(out, r"accept 90000(.*\n)*.*quest log asks.*Clear Out(.*\n)*.*turnin 90000")
 
+    def test_names_the_tool_only_for_the_objective_that_needs_it(self):
+        ITEMS[9] = {"name": "Empty Vial", "class": 12, "flags": 64}
+        ITEMS[10] = {"name": "Filled Vial", "class": 12, "objectDrops": table(1)}
+        ITEMS[11] = {"name": "Shopping List", "class": 12, "flags": 64}
+        out = zone({10: quest("Mix", 1, **wants(2, 10), sourceItemId=9), 11: quest("Shop", 1, **wants(2), sourceItemId=11)})
+        self.assertEqual(out.count("You need |cRXP_LOOT_Empty Vial|r"), 1, out)
+        self.assertRegex(out, r"Loot \|cRXP_LOOT_Filled Vial\|r\. You need")
+        self.assertNotIn("Shopping List", out)
+
     def test_the_next_quests_escort_is_not_this_ones(self):
         end = {1: "Escort Ringo home", 2: {WESTFALL: table(table(52, 50))}}
         out = zone({
@@ -272,10 +281,10 @@ class Zones(unittest.TestCase):
         self.assertEqual(out.count("LOOT_Heart|r"), 2, out)
 
     def test_what_the_quest_before_gave_is_carried(self):
-        ITEMS[6] = {"name": "Box", "class": 12, "questRewards": table(10)}
+        ITEMS[8] = {"name": "Box", "class": 12, "questRewards": table(10)}
         ITEMS[7] = {"name": "Heart", "class": 12}
         out = zone({
-            10: quest("Treasure", 1), 11: quest("Secrets", 1, **wants(6), preQuestSingle=table(10)),
+            10: quest("Treasure", 1), 11: quest("Secrets", 1, **wants(8), preQuestSingle=table(10)),
             12: quest("Relic", 1, **wants(2), sourceItemId=7),
         })
         self.assertIn("You already carry |cRXP_LOOT_Box|r", out)

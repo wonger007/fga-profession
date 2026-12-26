@@ -5,7 +5,7 @@
 << Alliance
 #name 51-60 Winterspring (A)
 #displayname 51-60 Winterspring
-#next 54-60 Moonglade (A)
+#next 52-60 Eastern Plaguelands (A)
 
 step
     .goto Winterspring,61.92,38.30,0
@@ -129,8 +129,9 @@ step
     .target Jaron Stoneshaper
 step
     .goto Winterspring,55.14,42.98
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_First Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_First Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     .complete 5245,1
+    .use 12891
 step
     .goto Winterspring,56.14,44.36
     >>Talk to |cRXP_FRIENDLY_Remorseful Highborne|r
@@ -206,8 +207,9 @@ step
     .mob Winterfall Pathfinder
 step
     .goto Winterspring,53.31,43.44
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Third Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Third Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     .complete 5245,3
+    .use 12891
 step
     .goto Winterspring,61.32,36.90
     >>Talk to |cRXP_FRIENDLY_Nami|r
@@ -325,13 +327,15 @@ step
     .isOnQuest 5087
 step
     .goto Winterspring,50.88,41.71
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Second Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Second Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     .complete 5245,2
+    .use 12891
 step
     .goto Winterspring,52.42,41.50
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Fourth Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Fourth Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     *Troubled Spirits of Kel'Theril: keep it, you turn it in when you go to Aurora Skycaller in Eastern Plaguelands
     .complete 5245,4
+    .use 12891
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r

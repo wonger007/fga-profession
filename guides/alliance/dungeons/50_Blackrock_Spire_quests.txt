@@ -91,9 +91,10 @@ step
 step
     .goto Burning Steppes,91.86,38.48
     >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4182,1
     .complete 4726,1
+    .use 12284
     .mob Black Broodling
 step
     .goto Burning Steppes,85.82,68.95

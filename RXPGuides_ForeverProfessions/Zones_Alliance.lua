@@ -162,8 +162,9 @@ step
     .target Iverron
 step
     .goto Teldrassil,59.95,33.05
-    >>Open |cRXP_PICK_Shadowglen Moonwell|r. Loot |cRXP_LOOT_Filled Crystal Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Shadowglen Moonwell|r. Loot |cRXP_LOOT_Filled Crystal Phial|r. You need |cRXP_LOOT_Crystal Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 921,1
+    .use 5185
 step
     .goto Teldrassil,59.06,39.45
     >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
@@ -197,8 +198,9 @@ step
     .complete 2438,1
 step
     .goto Teldrassil,63.38,58.09
-    >>Open |cRXP_PICK_Starbreeze Village Moonwell|r. Loot |cRXP_LOOT_Filled Jade Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Starbreeze Village Moonwell|r. Loot |cRXP_LOOT_Filled Jade Phial|r. You need |cRXP_LOOT_Jade Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 929,1
+    .use 5619
 step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
@@ -305,8 +307,9 @@ step
     .complete 483,3
 step
     .goto Teldrassil,42.41,67.07
-    >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r. You need |cRXP_LOOT_Tourmaline Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 933,1
+    .use 5621
 step
     .goto Teldrassil,43.70,61.22
     >>Open |cRXP_PICK_Chest of the Black Feather|r. Loot |cRXP_LOOT_Black Feather Quill|r (The Relics of Wakening)
@@ -486,7 +489,7 @@ step
     .target Oben Rageclaw
 step
     .goto Teldrassil,45.53,58.58
-    >>Kill |cRXP_ENEMY_Rageclaw|r. The quest gives you an item for this (Druid of the Claw)
+    >>Kill |cRXP_ENEMY_Rageclaw|r. You need |cRXP_LOOT_Voodoo Charm|r for this, which the quest gives you (Druid of the Claw)
     .complete 2561,1
     .use 8149
     .mob Rageclaw
@@ -536,8 +539,9 @@ step
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,38.44,34.06
-    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r (Crown of the Earth)
+    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r. You need |cRXP_LOOT_Amethyst Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete 7383,1
+    .use 18152
 step
     .goto Teldrassil,43.86,28.94
     >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot |cRXP_LOOT_Mossy Tumor|r (Tumors)
@@ -3720,8 +3724,9 @@ step
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.78,44.03
-    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r (As Water Cascades)
+    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r. You need |cRXP_LOOT_Empty Water Tube|r for this, which the quest gives you (As Water Cascades)
     .complete 4812,1
+    .use 14338
 step
     .goto Darkshore,38.84,43.42
     >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
@@ -3758,8 +3763,9 @@ step
     .turnin 1002 >>Turn in Buzzbox 323
 step
     .goto Darkshore,50.84,25.63
-    >>Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r (The Cliffspring River)
+    >>Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r. You need |cRXP_LOOT_Empty Sampling Tube|r for this, which the quest gives you (The Cliffspring River)
     .complete 4762,1
+    .use 12350
 step
     .goto Darkshore,44.17,36.29
     >>Talk to |cRXP_FRIENDLY_Asterion|r
@@ -3924,8 +3930,9 @@ step
     .mob Den Mother
 step
     .goto Darkshore,52.48,33.39
-    >>Open |cRXP_PICK_Xabraxxis' Demon Bag|r. Loot |cRXP_LOOT_Talisman of Corruption|r (The Blackwood Corrupted)
+    >>Open |cRXP_PICK_Xabraxxis' Demon Bag|r. Loot |cRXP_LOOT_Talisman of Corruption|r. You need |cRXP_LOOT_Empty Cleansing Bowl|r for this, which the quest gives you (The Blackwood Corrupted)
     .complete 4763,1
+    .use 12346
 step
     .goto Darkshore,55.58,36.05
     >>Open |cRXP_PICK_Death Cap|r. Loot |cRXP_LOOT_Death Cap|r (Cave Mushrooms)
@@ -4383,8 +4390,9 @@ step
     .target Farmer Furlbrow
 step
     .goto Westfall,56.62,18.69
-    >>Open |cRXP_PICK_Jansen Stead Water Well|r. Loot |cRXP_LOOT_Jansen Stead Water Sample|r (Testing the Wells)
+    >>Open |cRXP_PICK_Jansen Stead Water Well|r. Loot |cRXP_LOOT_Jansen Stead Water Sample|r. You need |cRXP_LOOT_Well Water Sample Kit|r for this, which the quest gives you (Testing the Wells)
     .complete 92742,1
+    .use 254545
 step
     .goto Westfall,49.33,19.28
     >>Open |cRXP_PICK_Furlbrow's Wardrobe|r. Loot |cRXP_LOOT_Furlbrow's Pocket Watch|r (The Forgotten Heirloom)
@@ -4426,8 +4434,9 @@ step
     .mob Murloc Warrior
 step
     .goto Westfall,46.08,38.14
-    >>Open |cRXP_PICK_Molsen Farm Water Well|r. Loot |cRXP_LOOT_Molsen Farm Water Sample|r (Testing the Wells)
+    >>Open |cRXP_PICK_Molsen Farm Water Well|r. Loot |cRXP_LOOT_Molsen Farm Water Sample|r. You need |cRXP_LOOT_Well Water Sample Kit|r for this, which the quest gives you (Testing the Wells)
     .complete 92742,2
+    .use 254545
 step
     .goto Westfall,47.73,43.36
     >>Kill |cRXP_ENEMY_Defias Trapper|r (The People's Militia)
@@ -8344,9 +8353,8 @@ step
     .target Commander Althea Ebonlocke
 step
     .goto Duskwood,67.34,31.79
-    >>Kill |cRXP_ENEMY_Black Ravager|r. The quest gives you an item for this (Ira's Dagger)
+    >>Kill |cRXP_ENEMY_Black Ravager|r (Ira's Dagger)
     .complete 96137,2
-    .use 281143
     .mob Black Ravager
 step
     .goto Duskwood,28.11,31.46
@@ -8393,9 +8401,8 @@ step
     .mob Black Widow Hatchling
 step
     .goto Duskwood,49.97,69.14
-    >>Kill |cRXP_ENEMY_Young Black Ravager|r. The quest gives you an item for this (Ira's Dagger)
+    >>Kill |cRXP_ENEMY_Young Black Ravager|r (Ira's Dagger)
     .complete 96137,1
-    .use 281143
     .mob Young Black Ravager
 step
     .goto Duskwood,49.85,77.71
@@ -8561,11 +8568,10 @@ step
     .accept 79363 >>Accept Silvia's Sword
 step
     .goto Duskwood,21.81,71.94
-    >>Kill |cRXP_ENEMY_Defias Night Blade|r. The quest gives you an item for this (Silvia's Sword)
-    >>Kill |cRXP_ENEMY_Defias Enchanter|r. The quest gives you an item for this (Silvia's Sword)
+    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
+    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
     .complete 79363,1
     .complete 79363,2
-    .use 281145
     .mob Defias Night Blade
     .mob Defias Enchanter
 step
@@ -8581,11 +8587,10 @@ step
     .accept 96138 >>Accept Merrick's Bow
 step
     .goto Duskwood,36.57,72.44
-    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r. The quest gives you an item for this (Merrick's Bow)
-    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r. The quest gives you an item for this (Merrick's Bow)
+    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
+    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
     .complete 96138,2
     .complete 96138,1
-    .use 281142
     .mob Splinter Fist Taskmaster
     .mob Splinter Fist Warrior
 step
@@ -8876,7 +8881,7 @@ step
     .isQuestTurnedIn 325
 step
     .goto Duskwood,16.90,33.40
-    >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). The quest gives you an item for this (Morbent Fel)
+    >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). You need |cRXP_LOOT_Morbent's Bane|r for this, which the quest gives you (Morbent Fel)
     .complete 55,1
     .use 7297
     .mob Morbent Fel
@@ -9712,11 +9717,10 @@ step
     .target Krolg
 step
     .goto Ashenvale,54.76,77.69
-    >>Kill |cRXP_ENEMY_Bloodtooth Guard|r. The quest gives you an item for this (Raene's Cleansing)
-    >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r. You need |cRXP_LOOT_Dartol's Rod of Transformation|r for this, which the quest gives you (Raene's Cleansing)
+    >>Kill |cRXP_ENEMY_Bloodtooth Guard|r (Raene's Cleansing)
+    >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
     .complete 1045,1
     .complete 1045,2
-    .use 5462
     .mob Bloodtooth Guard
     .mob Ran Bloodtooth
 step
@@ -13167,8 +13171,9 @@ step
     .complete 207,3
 step
     .goto Stranglethorn Vale,19.84,22.52
-    >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r (The Curse of the Tides)
+    >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r. You need |cRXP_LOOT_Catelyn's Blade|r for this, which the quest gives you (The Curse of the Tides)
     .complete 611,1
+    .use 4027
     .mob Gazban
     .isOnQuest 611
 step
@@ -15705,14 +15710,13 @@ step
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
     >>Kill |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
     >>Kill |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
-    >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r. The quest gives you an item for this (Abominable Magics)
+    >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r (Abominable Magics)
     >>Kill |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
     .complete 94961,1
     .complete 94877,1
     .complete 95643,1
     .complete 95642,1
     .complete 95643,2
-    .use 269990
     .mob Twilight Shadowmancer
     .mob Twilight Neophyte
     .mob Twilight Raider
@@ -16839,8 +16843,9 @@ step
     .target Senior Surveyor Fizzledowser
 step
     .goto Tanaris,39.00,29.00
-    >>Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r (Gadgetzan Water Survey)
+    >>Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r. You need |cRXP_LOOT_Untapped Dowsing Widget|r for this, which the quest gives you (Gadgetzan Water Survey)
     .complete 992,1
+    .use 8584
 step
     .goto Tanaris,50.21,27.48
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
@@ -17735,7 +17740,7 @@ step
     .target Nascent Pylon Protector
 step
     .goto 2652,48.00,55.26
-    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. The quest gives you an item for this (Tempered Expectations)
+    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. You need |cRXP_LOOT_Phantasmal Blade|r for this, which the quest gives you (Tempered Expectations)
     .complete 96060,1
     .use 271992
     .mob Blind Screecher
@@ -18196,8 +18201,9 @@ step
     .isOnQuest 3909
 step
     .goto Feralas,38.83,13.17
-    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r (The Stave of Equinex)
+    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r. You need |cRXP_LOOT_Troyas' Stave|r for this, which the quest gives you (The Stave of Equinex)
     .complete 2879,1
+    .use 9263
     .isOnQuest 2879
 step
     .goto Feralas,38.83,13.17
@@ -19577,8 +19583,9 @@ step
     *The Legashi Threat: needed for quests in Blackmaw Hold
 step
     .goto Azshara,39.56,50.25
-    >>Open |cRXP_PICK_Rune of Jin'yael|r. Loot |cRXP_LOOT_Rubbing: Rune of Jin'yael|r (Arcane Runes)
+    >>Open |cRXP_PICK_Rune of Jin'yael|r. Loot |cRXP_LOOT_Rubbing: Rune of Jin'yael|r. You need |cRXP_LOOT_Drawing Kit|r for this, which the quest gives you (Arcane Runes)
     .complete 3449,2
+    .use 10445
     .isOnQuest 3449
 step
     .goto Azshara,40.97,50.55
@@ -19613,10 +19620,9 @@ step
     .accept 90813 >>Accept Pay Dirt! (level 50)
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
-    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
@@ -19627,8 +19633,9 @@ step
     .complete 90813,1
 step
     .goto Azshara,42.38,64.15
-    >>Open |cRXP_PICK_Rune of Sael'hai|r. Loot |cRXP_LOOT_Rubbing: Rune of Sael'hai|r (Arcane Runes)
+    >>Open |cRXP_PICK_Rune of Sael'hai|r. Loot |cRXP_LOOT_Rubbing: Rune of Sael'hai|r. You need |cRXP_LOOT_Drawing Kit|r for this, which the quest gives you (Arcane Runes)
     .complete 3449,4
+    .use 10445
     .isOnQuest 3449
 step
     .goto Azshara,50.56,42.70
@@ -19796,7 +19803,7 @@ step
     *Missing Blackmaw Scouts: needed for quests in Blackmaw Hold
 step
     .goto Azshara,57.12,19.33
-    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. The quest gives you an item for this (Transmuted Tincture)
+    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
     .complete 86812,1
     .use 235509
     .mob Thunderhead Skystormer
@@ -19901,8 +19908,9 @@ step
     .target Berdun Cliffbrew
 step
     .goto Azshara,36.91,53.17
-    >>Open |cRXP_PICK_Rune of Beth'Amara|r. Loot |cRXP_LOOT_Rubbing: Rune of Beth'Amara|r (Arcane Runes)
+    >>Open |cRXP_PICK_Rune of Beth'Amara|r. Loot |cRXP_LOOT_Rubbing: Rune of Beth'Amara|r. You need |cRXP_LOOT_Drawing Kit|r for this, which the quest gives you (Arcane Runes)
     .complete 3449,1
+    .use 10445
     .isOnQuest 3449
 step
     .goto Azshara,38.12,53.04
@@ -19913,8 +19921,9 @@ step
     .mob Spitelash Myrmidon
 step
     .goto Azshara,39.36,55.48
-    >>Open |cRXP_PICK_Rune of Markri|r. Loot |cRXP_LOOT_Rubbing: Rune of Markri|r (Arcane Runes)
+    >>Open |cRXP_PICK_Rune of Markri|r. Loot |cRXP_LOOT_Rubbing: Rune of Markri|r. You need |cRXP_LOOT_Drawing Kit|r for this, which the quest gives you (Arcane Runes)
     .complete 3449,3
+    .use 10445
     .isOnQuest 3449
 step
     .goto Azshara,36.30,56.39
@@ -20310,8 +20319,9 @@ step
     .mob Entropic Beast
 step
     .goto Felwood,35.17,59.79
-    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
+    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r. You need |cRXP_LOOT_Empty Canteen|r for this, which the quest gives you (Collection of the Corrupt Water)
     .complete 5157,1
+    .use 12922
 step
     .goto Felwood,36.90,66.85
     >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Jadefire Felbind|r (Flute of Xavaric)
@@ -20502,8 +20512,9 @@ step
     .isOnQuest 87346
 step
     .goto Darnassus,39.18,85.59
-    >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r (Felbound Ancients)
+    >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r. You need |cRXP_LOOT_Eridan's Vial|r for this, which the quest gives you (Felbound Ancients)
     .complete 4441,1
+    .use 11682
 step
     .goto Felwood,54.15,86.83
     >>Talk to |cRXP_FRIENDLY_Arathandris Silversky|r
@@ -20895,8 +20906,9 @@ step
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,48.69,85.32
-    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r (Alien Ecology)
+    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r. You need |cRXP_LOOT_Unused Scraping Vial|r for this, which the quest gives you (Alien Ecology)
     .complete 3883,1
+    .use 11132
 step
     .goto Un'Goro Crater,38.45,66.06
     >>Open |cRXP_PICK_Research Equipment|r. Loot |cRXP_LOOT_Research Equipment|r (Expedition Salvation)
@@ -20996,7 +21008,7 @@ step
     .isOnQuest 4502
 step
     .goto Un'Goro Crater,49.41,49.33
-    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). The quest gives you an item for this (It's Dangerous to Go Alone)
+    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). You need |cRXP_LOOT_Silver Totem of Aquementas|r for this, which the quest gives you (It's Dangerous to Go Alone)
     >>Open |cRXP_PICK_Ornate Chest|r. Loot |cRXP_LOOT_Golden Flame|r (It's Dangerous to Go Alone)
     .complete 3962,1
     .complete 3962,2
@@ -21212,8 +21224,9 @@ step
     .mob Firegut Brute
 step
     .goto Burning Steppes,81.01,28.20
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
+    .use 12284
 step
     .goto Burning Steppes,84.90,28.47
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
@@ -21783,7 +21796,7 @@ step
     .isOnQuest 5154
 step
     .goto Western Plaguelands,48.26,65.77
-    >>Kill |cRXP_ENEMY_Temporal Parasite|r. The quest gives you an item for this (A Matter of Time)
+    >>Kill |cRXP_ENEMY_Temporal Parasite|r. You need |cRXP_LOOT_Temporal Displacer|r for this, which the quest gives you (A Matter of Time)
     .complete 4971,1
     .use 12627
     .mob Temporal Parasite
@@ -21815,8 +21828,9 @@ step
     *River Ends: keep it, you turn it in when you go to Argent Wayfinder in Eastern Plaguelands
 step
     .goto Eastern Plaguelands,21.54,28.78
-    >>Open |cRXP_PICK_Large Termite Mound|r. Loot |cRXP_LOOT_Plagueland Termites|r (A Plague Upon Thee)
+    >>Open |cRXP_PICK_Large Termite Mound|r. Loot |cRXP_LOOT_Plagueland Termites|r. You need |cRXP_LOOT_Empty Termite Jar|r for this, which the quest gives you (A Plague Upon Thee)
     .complete 5903,1
+    .use 15042
 step
     .goto Western Plaguelands,51.92,28.06
     >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
@@ -22248,7 +22262,7 @@ RXPGuides.RegisterGuide([[
 << Alliance
 #name 51-60 Winterspring (A)
 #displayname 51-60 Winterspring
-#next 54-60 Moonglade (A)
+#next 52-60 Eastern Plaguelands (A)
 
 step
     .goto Winterspring,61.92,38.30,0
@@ -22372,8 +22386,9 @@ step
     .target Jaron Stoneshaper
 step
     .goto Winterspring,55.14,42.98
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_First Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_First Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     .complete 5245,1
+    .use 12891
 step
     .goto Winterspring,56.14,44.36
     >>Talk to |cRXP_FRIENDLY_Remorseful Highborne|r
@@ -22449,8 +22464,9 @@ step
     .mob Winterfall Pathfinder
 step
     .goto Winterspring,53.31,43.44
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Third Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Third Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     .complete 5245,3
+    .use 12891
 step
     .goto Winterspring,61.32,36.90
     >>Talk to |cRXP_FRIENDLY_Nami|r
@@ -22568,13 +22584,15 @@ step
     .isOnQuest 5087
 step
     .goto Winterspring,50.88,41.71
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Second Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Second Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     .complete 5245,2
+    .use 12891
 step
     .goto Winterspring,52.42,41.50
-    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Fourth Relic Fragment|r (Troubled Spirits of Kel'Theril)
+    >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Fourth Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     *Troubled Spirits of Kel'Theril: keep it, you turn it in when you go to Aurora Skycaller in Eastern Plaguelands
     .complete 5245,4
+    .use 12891
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
@@ -23109,8 +23127,9 @@ step
     .isQuestTurnedIn 98109
 step
     .goto Feralas,58.94,35.97
-    >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r (Fragments of the Past)
+    >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r. You need |cRXP_LOOT_Empty Water Vial|r for this, which the quest gives you (Fragments of the Past)
     .complete 5247,3
+    .use 16974
     .isOnQuest 5247
 step
     .goto Eastern Plaguelands,5.16,35.57
@@ -23563,6 +23582,7 @@ step
     .turnin -6762,1 >>Turn in Rabine Saturna if you have it
     .accept 5527 >>Accept A Reliquary of Purity (level 56)
     .target Rabine Saturna
+    *A Reliquary of Purity: needed for quests in Dire Maul
 step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
@@ -23616,15 +23636,7 @@ step
     .turnin 5527 >>Turn in A Reliquary of Purity
     .accept 5526 >>Accept Shards of the Felvine (level 56)
     .target Rabine Saturna
-step
-    .goto Moonglade,51.69,45.10,0
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where (Shards of the Felvine)
-    .complete 5526,1
-step
-    .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
-    .turnin 5526 >>Turn in Shards of the Felvine
-    .target Rabine Saturna
+    *Shards of the Felvine: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Moonglade,56.21,30.64
     >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
@@ -25461,8 +25473,9 @@ step
     .mob Hive'Zora Hive Sister
 step
     .goto Silithus,37.27,62.50
-    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r (Glyph Chasing)
+    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
     .complete 8309,2
+    .use 20453
 step
     .goto Silithus,40.86,42.22
     >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
@@ -25479,8 +25492,9 @@ step
     .mob Hive'Ashi Stinger
 step
     .goto Silithus,50.87,26.76
-    >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r (Glyph Chasing)
+    >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
     .complete 8309,1
+    .use 20453
 step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r

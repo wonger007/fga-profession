@@ -127,14 +127,13 @@ step
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
     >>Kill |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
     >>Kill |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
-    >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r. The quest gives you an item for this (Abominable Magics)
+    >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r (Abominable Magics)
     >>Kill |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
     .complete 94961,1
     .complete 94877,1
     .complete 95643,1
     .complete 95642,1
     .complete 95643,2
-    .use 269990
     .mob Twilight Shadowmancer
     .mob Twilight Neophyte
     .mob Twilight Raider

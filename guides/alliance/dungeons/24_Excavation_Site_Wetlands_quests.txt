@@ -17,36 +17,26 @@ step
     .accept 484 >>Accept Young Crocolisk Skins
     .target James Halloran
 step
-    .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
-    .accept 95647 >>Accept Lost in the Thicket Things
-    .target Caitlin Grassman
-step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
-step
-    .goto Wetlands,63.79,63.21
-    >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
-    .complete 276,2
-    .mob Mosshide Mongrel
 step
     .goto Wetlands,62.55,69.85
     >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
     .complete 276,1
     .mob Mosshide Gnoll
 step
+    .goto Wetlands,63.79,63.21
+    >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
+    .complete 276,2
+    .mob Mosshide Mongrel
+step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .turnin 276 >>Turn in Tramping Paws
     .accept 277 >>Accept Fire Taboo
     .target Rethiel the Greenwarden
-step
-    .goto Wetlands,52.20,36.23
-    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
-    .complete 484,1
-    .mob Young Wetlands Crocolisk
 step
     .goto Wetlands,43.06,32.88
     >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
@@ -55,11 +45,10 @@ step
     .mob Mosshide Trapper
     .mob Mosshide Brute
 step
-    .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
-    .turnin 484 >>Turn in Young Crocolisk Skins
-    .accept 98815 >>Accept Highland Hides
-    .target James Halloran
+    .goto Wetlands,52.20,36.23
+    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
+    .complete 484,1
+    .mob Young Wetlands Crocolisk
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -88,6 +77,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .turnin 95646 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .turnin 484 >>Turn in Young Crocolisk Skins
+    .accept 98815 >>Accept Highland Hides
+    .target James Halloran
+step
+    .goto Wetlands,11.88,58.82
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    .accept 95647 >>Accept Lost in the Thicket Things
+    .target Caitlin Grassman
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r

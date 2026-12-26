@@ -136,7 +136,7 @@ step
     .target Mor'rogal
 step
     .goto Stonetalon Mountains,57.40,89.40
-    >>Kill |cRXP_ENEMY_Goggeroc|r (elite, bring help). The quest gives you an item for this (Earthen Arise)
+    >>Kill |cRXP_ENEMY_Goggeroc|r (elite, bring help). You need |cRXP_LOOT_Enchanted Resonite Crystal|r for this, which the quest gives you (Earthen Arise)
     .complete 6481,1
     .use 16603
     .mob Goggeroc

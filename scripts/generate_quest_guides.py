@@ -134,6 +134,9 @@ ALSO_AFTER = {93567: 93551}
 # Quests that other quest lists put after another one: done in that order where both are in a guide.
 BETTER_AFTER = {5041: 871, 7816: 7815, 3903: 33}
 USABLE = 64  # the flag of items with a use
+READABLE = re.compile(r"\b(Notes?|Parchment|Letter|Journal|List|Instructions)\b")
+# Given with a quest but not needed for its objectives, and objectives that need nothing.
+NO_TOOLS = {"Dartol's Rod of Transformation", "Crate With Holes", "Golden Flame", "Snufflenose Owner's Manual"}
 # What a new quest asks for that the data lists no objectives for.
 UNLISTED = re.compile(r"\b(kill|slay|destroy|collect)\b", re.I)
 FIRST_NEW_QUEST = 26000
@@ -142,6 +145,8 @@ HIDDEN = re.compile(r"DNT|\bCredit\b|Bunny|Invisible|\[PH\]|TEST|UNUSED|Trigger\
 # NPCs the data marks for one faction although they stand on neutral ground and serve both: Loren Ravenlock, Mount Hyjal.
 BOTH_FACTIONS = {268044}
 # Objectives that take a step inside a dungeon the data doesn't know: quest -> (dungeon, where, what to do).
+# Done inside a dungeon, which only the quest's text says.
+FILED_ELSEWHERE = {5526: 2557}
 INSIDE_FIRST = {
     4866: (1583, "Mother Smolderweb", "Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts"),
 }
@@ -348,6 +353,8 @@ class World:
         for dungeon, keys in KEY_QUESTS.items():
             if q in keys:
                 return dungeon
+        if q in FILED_ELSEWHERE:
+            return FILED_ELSEWHERE[q]
         for goal in self.goals(q):
             areas = {a for _, a, _, _ in goal["points"]}
             if areas and not areas & ZONES.keys():
@@ -530,6 +537,8 @@ class World:
         areas = {p[1] for row in placed for p in row["points"]}
         if sort > 0 and home not in DUNGEONS and len(areas) == 1 and areas <= DUNGEONS.keys():
             home = min(areas)  # filed elsewhere, but all that is known of it is in one dungeon
+        elif q in FILED_ELSEWHERE:
+            home = FILED_ELSEWHERE[q]
         elif sort <= 0:  # a class quest: where its other parts are done
             ends = {g[2] for g in self.givers(q, "finishedBy")}
             home = next((a for a in (areas, ends) if len(a) == 1 and a <= DUNGEONS.keys()), {0}).copy().pop()
@@ -556,12 +565,17 @@ class World:
     def text(self, q: int) -> str:
         return " ".join(t for t in (self.quests[q].get("objectivesText") or {}).values() if isinstance(t, str))
 
-    def tool(self, q: int) -> str:
-        """The name of the item the quest gives to use on something, as opposed to a letter or a list."""
+    def tool(self, q: int, goal: dict) -> str:
+        """The name of the item the quest gives to use for this objective, as opposed to something to read or deliver."""
         item = self.items.get(self.quests[q].get("sourceItemId"), {})
         name = clean(item.get("name") or "")
-        used = name and re.search(rf"\b(use|using)\b[^.]*{re.escape(name)}", clean(self.text(q)), re.I)
-        return name if used or item.get("flags") == USABLE else ""
+        if not name or name in NO_TOOLS or READABLE.search(name) or goal["item"] in NO_TOOLS:
+            return ""
+        used = re.search(rf"\b(use|using)\b[^.]*{re.escape(name)}", clean(self.text(q)), re.I)
+        if not used and not (item.get("flags") or 0) & USABLE:
+            return ""
+        same = [g["item"] for g in self.goals(q) if g["verb"] != "have" and (g["item"] or "").split()[-1:] == name.split()[-1:]]
+        return name if not same or goal["item"] in same else ""  # an empty vial is for the filled vial
 
     def _rewarders(self, q: int, item: dict) -> list[int]:
         """Who hands the item out for another quest, when nothing else is known to give it."""
@@ -1360,22 +1374,32 @@ class Guide:
     def _portal_last(self, order: list[int], again) -> list[int]:
         """The caves before the portal come after all else that is done before going in, so nobody clears them twice,
         unless that makes the route clearly longer."""
-        after_caves = {j for j in self.before_door for i in self.before_portal if _reaches(self.after, i, j)}
         caves = sorted(self.before_portal)
-        for group in [caves, *([i] for i in caves)] if caves else ():  # all of them, or else each that can
-            rules = [set(rest) for rest in self.after]
+        others = self.before_door - self.before_portal.keys()
+        if not caves:
+            return order
+        after_caves = {j for j in others for i in caves if _reaches(self.after, i, j)}
+        ends = [i for i in caves if not any(_reaches(self.after, i, j) for j in others)]  # those that lead nowhere
+        rules = [set(rest) for rest in self.after]
+        best = (self._cave_visits(order), length(order, self.nodes)), order, rules
+        limit = best[0][1] * PORTAL_LAST
+        for group, rest in [(caves, others - after_caves), (ends, others), *(([i], others - after_caves) for i in caves)]:
+            self.after = [set(later) for later in best[2]] if len(group) == 1 else [set(later) for later in rules]
             for i in group:
-                for j in self.before_door - self.before_portal.keys() - after_caves:
+                for j in rest:
                     if self.nodes[j].place and not _reaches(self.after, i, j):
                         self.after[j].add(i)
             late = again()
-            if length(late, self.nodes) <= length(order, self.nodes) * PORTAL_LAST:
-                order = late
-                if group is caves:
-                    break
-            else:
-                self.after = rules
-        return order
+            score = self._cave_visits(late), length(late, self.nodes)
+            if score[1] <= limit and score < best[0]:
+                best = score, late, self.after
+        self.after = best[2]
+        return best[1]
+
+    def _cave_visits(self, order: list[int]) -> int:
+        """How often a route goes back into the caves before the portal, ahead of the first time inside."""
+        near = [i in self.before_portal for i in order if self.nodes[i].place and (i in self.before_door or i in self.before_portal)]
+        return sum(now and not before for before, now in zip([False, *near], near))
 
     def _inside(self, node: Node) -> bool:
         if node.kind == "D":
@@ -1848,25 +1872,23 @@ class Writer:
             title = self.name(q)
             elite = self.elite(names) if goal["verb"] in ("kill", "loot") and not n.dungeon else ""
             verb = goal["verb"]
+            tool = self.w.tool(q, goal) if verb in ("kill", "loot", "open") else ""
+            need = f". You need |cRXP_LOOT_{tool}|r for this, which the quest gives you" if tool else ""
             if verb == "kill" and names:
-                text = f"Kill {coloured(names, 'ENEMY')}{elite}"
-                if self.w.quests[q].get("sourceItemId"):
-                    text += ". The quest gives you an item for this"
+                text = f"Kill {coloured(names, 'ENEMY')}{elite}{need}"
                 mobs += names
-            elif verb == "loot" and names and q in USE_ON and self.w.tool(q):
-                text = f"Use |cRXP_LOOT_{self.w.tool(q)}|r on {coloured(names, 'ENEMY')}{elite} to get |cRXP_LOOT_{item}|r"
+            elif verb == "loot" and names and q in USE_ON and tool:
+                text = f"Use |cRXP_LOOT_{tool}|r on {coloured(names, 'ENEMY')}{elite} to get |cRXP_LOOT_{item}|r"
                 targets += names
             elif verb == "loot" and names:
-                text = f"Kill {coloured(names, 'ENEMY')}{elite}. Loot |cRXP_LOOT_{item}|r"
-                if self.w.tool(q):
-                    text += f". You need |cRXP_LOOT_{self.w.tool(q)}|r for this, which the quest gives you"
+                text = f"Kill {coloured(names, 'ENEMY')}{elite}. Loot |cRXP_LOOT_{item}|r{need}"
                 mobs += names
             elif verb == "talk" and names:
                 again = {g[1] for g in self.w.givers(q, "startedBy")} & set(names)
                 text = f"Talk to {coloured(names, 'FRIENDLY')}{' again' if again else ' or do what the quest asks there'}"
                 targets += names
             elif verb == "open" and names:
-                text = f"Open {coloured(names, 'PICK')}. Loot |cRXP_LOOT_{item}|r"
+                text = f"Open {coloured(names, 'PICK')}. Loot |cRXP_LOOT_{item}|r{need}"
             elif verb == "ask" and names:
                 text = f"Get |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}. You may have to buy it or do something for it"
                 targets += names
@@ -1894,7 +1916,7 @@ class Writer:
             if title not in told.setdefault(text, []):
                 told[text].append(title)
             source = self.w.quests[q].get("sourceItemId")
-            if source and verb in ("use", "extra", "event", "cast", "kill", "talk") or (verb == "loot" and self.w.tool(q)):
+            if source and verb in ("use", "extra", "event", "cast", "talk") or tool:
                 use.append(source)
             if verb == "note":
                 extra.append("+Done, going there now")

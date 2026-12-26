@@ -428,8 +428,9 @@ step
     .isOnQuest 3909
 step
     .goto Feralas,38.83,13.17
-    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r (The Stave of Equinex)
+    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r. You need |cRXP_LOOT_Troyas' Stave|r for this, which the quest gives you (The Stave of Equinex)
     .complete 2879,1
+    .use 9263
     .isOnQuest 2879
 step
     .goto Feralas,38.83,13.17

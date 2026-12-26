@@ -69,9 +69,10 @@ step
 step
     .goto Feralas,75.36,33.85
     >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
-    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r (Gordunni Cobalt)
+    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r. You need |cRXP_LOOT_Orwin's Shovel|r for this, which the quest gives you (Gordunni Cobalt)
     .complete 2975,1
     .complete 2987,1
+    .use 9466
     .mob Gordunni Ogre
 step
     .goto Feralas,76.22,29.81

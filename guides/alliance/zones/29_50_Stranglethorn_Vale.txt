@@ -648,8 +648,9 @@ step
     .complete 207,3
 step
     .goto Stranglethorn Vale,19.84,22.52
-    >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r (The Curse of the Tides)
+    >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r. You need |cRXP_LOOT_Catelyn's Blade|r for this, which the quest gives you (The Curse of the Tides)
     .complete 611,1
+    .use 4027
     .mob Gazban
     .isOnQuest 611
 step
