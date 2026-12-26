@@ -159,13 +159,62 @@ step
     .accept 3601 >>Accept Kim'jael Indeed!
     .target Kim'jael
 step
-    .goto Azshara,56.39,28.85
-    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r (Betrayed)
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin 86804 >>Turn in An Unlikely Source
+    .accept 86925 >>Accept Toil and Trouble
+step
+    .goto Azshara,58.46,20.90
+    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
+    .complete 86746,1
+    .mob Legashi Satyr
+step
+    .goto Azshara,64.22,17.72
+    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
+    .complete 86925,1
+    .mob Legashi Hellraiser
+    .mob Legashi Soulstealer
+    .mob Legashi Blackguard
+step
+    .goto Azshara,66.58,14.58
+    >>Talk to |cRXP_FRIENDLY_Graal|r
+    .accept 86796 >>Accept Later, Satyr
+    .target Graal
+step
+    .goto Azshara,62.67,17.89
+    >>Help Graal break out of Legashi Stronghold (Later, Satyr)
+    .complete 86796,1
+step
+    .goto Azshara,58.35,20.75
+    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .complete 86746,3
+    .mob Legashi Hellcaller
+step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin 86925 >>Turn in Toil and Trouble
+    .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
+step
+    .goto Azshara,57.79,21.17
+    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    .complete 86746,2
+    .mob Legashi Rogue
+step
+    .goto Azshara,59.62,22.75
+    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
+    .complete 86926,1
+step
+    .goto Azshara,61.45,25.10
+    >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
+    .complete 86926,2
+step
+    .goto Azshara,58.02,28.18
     >>Kill |cRXP_ENEMY_Blood Elf Surveyor|r (Betrayed)
+    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r (Betrayed)
     *Betrayed has more parts after this
     +Done here
-    .mob Blood Elf Reclaimer
     .mob Blood Elf Surveyor
+    .mob Blood Elf Reclaimer
 step
     .goto Azshara,59.53,31.47
     >>Find Magus Rimtori's camp (Betrayed)
@@ -191,55 +240,6 @@ step
     .complete 3601,4
     .complete 91497,2
     .mob Magister Hawkhelm
-step
-    .goto Azshara,57.70,21.02
-    >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86804 >>Turn in An Unlikely Source
-    .accept 86925 >>Accept Toil and Trouble
-step
-    .goto Azshara,58.35,20.75
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
-    .complete 86746,3
-    .mob Legashi Hellcaller
-step
-    .goto Azshara,64.22,17.72
-    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
-    .complete 86925,1
-    .mob Legashi Hellraiser
-    .mob Legashi Soulstealer
-    .mob Legashi Blackguard
-step
-    .goto Azshara,66.58,14.58
-    >>Talk to |cRXP_FRIENDLY_Graal|r
-    .accept 86796 >>Accept Later, Satyr
-    .target Graal
-step
-    .goto Azshara,62.67,17.89
-    >>Help Graal break out of Legashi Stronghold (Later, Satyr)
-    .complete 86796,1
-step
-    .goto Azshara,58.46,20.90
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    .complete 86746,1
-    .mob Legashi Satyr
-step
-    .goto Azshara,57.70,21.02
-    >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86925 >>Turn in Toil and Trouble
-    .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
-step
-    .goto Azshara,59.62,22.75
-    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
-    .complete 86926,1
-step
-    .goto Azshara,61.45,25.10
-    >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
-    .complete 86926,2
-step
-    .goto Azshara,57.79,21.17
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    .complete 86746,2
-    .mob Legashi Rogue
 step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
@@ -279,7 +279,7 @@ step
     *Missing Blackmaw Scouts: needed for quests in Blackmaw Hold
 step
     .goto Azshara,57.12,19.33
-    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r (Transmuted Tincture)
+    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. The quest gives you an item for this (Transmuted Tincture)
     .complete 86812,1
     .use 235509
     .mob Thunderhead Skystormer
@@ -454,7 +454,7 @@ step
     .collect 249698,1,92070
     .use 249698
     .accept 92070 >>Accept A Lost Memento
-    *A Lost Memento: needed for quests in Blackmaw Hold
+    *A Lost Memento: a quest of Blackmaw Hold, done there or close by
 step
     .goto Azshara,35.80,26.40
     >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r. Loot |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
@@ -535,7 +535,7 @@ step
     .xp 57
 step
     .goto Azshara,60.82,66.35
-    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r again (The Demon Hunter)
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r or do what the quest asks there (The Demon Hunter)
     .complete 2744,1
     .target Loramus Thalipedes
     .isOnQuest 2744
@@ -650,7 +650,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Ekkal|r
     .accept 97327 >>Accept Blackmaw Pouches
     .target Ekkal
-    *Blackmaw Pouches: needed for quests in Blackmaw Hold
+    *Blackmaw Pouches: a quest of Blackmaw Hold, done there or close by
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r

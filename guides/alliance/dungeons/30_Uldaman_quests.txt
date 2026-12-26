@@ -7,10 +7,39 @@
 #displayname Uldaman (from level 30)
 
 step
-    .goto Badlands,51.22,76.78,0
+    .goto Dustwallow Marsh,46.06,57.09,0
     >>|cRXP_WARN_The quests for Uldaman open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Silver Bar for Lore for a Price
     +Start collecting the quests
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .accept 1954 >>Accept The Infernal Orb << Mage
+    .target Tabetha
+step << Mage
+    .goto Desolace,80.47,77.84
+    >>Kill |cRXP_ENEMY_Burning Blade Summoner|r. Loot |cRXP_LOOT_Infernal Orb|r (The Infernal Orb)
+    .complete 1954,1
+    .mob Burning Blade Summoner
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1954 >>Turn in The Infernal Orb << Mage
+    .accept 1955 >>Accept The Exorcism << Mage
+    .target Tabetha
+step << Mage
+    .goto Dustwallow Marsh,45.79,56.97
+    >>Kill |cRXP_ENEMY_Demon of the Orb|r (elite, bring help) (The Exorcism)
+    >>Kill the Demon of the Orb (The Exorcism)
+    .complete 1955,1
+    .complete 1955,2
+    .mob Demon of the Orb
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1955 >>Turn in The Exorcism << Mage
+    .accept 1956 >>Accept Power in Uldaman << Mage
+    .target Tabetha
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
@@ -113,6 +142,16 @@ step
     .accept 726 >>Accept Passing Word of a Threat
     .target Advisor Belgrum
 step
+    .goto Ironforge,74.19,9.39
+    >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
+    .accept 1360 >>Accept Reclaimed Treasures
+    .target Krom Stoutarm
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .accept 2398 >>Accept The Lost Dwarves
+    .target Prospector Stormpike
+step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
     .turnin 726 >>Turn in Passing Word of a Threat
@@ -144,35 +183,10 @@ step
     >>Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
     .complete 762,1
     .mob Ambassador Infernus
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .accept 1954 >>Accept The Infernal Orb << Mage
-    .target Tabetha
-step << Mage
-    .goto Desolace,80.47,77.84
-    >>Kill |cRXP_ENEMY_Burning Blade Summoner|r. Loot |cRXP_LOOT_Infernal Orb|r (The Infernal Orb)
-    .complete 1954,1
-    .mob Burning Blade Summoner
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1954 >>Turn in The Infernal Orb << Mage
-    .accept 1955 >>Accept The Exorcism << Mage
-    .target Tabetha
-step << Mage
-    .goto Dustwallow Marsh,45.79,56.97
-    >>Kill |cRXP_ENEMY_Demon of the Orb|r (elite, bring help) (The Exorcism)
-    >>Kill the Demon of the Orb (The Exorcism)
-    .complete 1955,1
-    .complete 1955,2
-    .mob Demon of the Orb
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1955 >>Turn in The Exorcism << Mage
-    .accept 1956 >>Accept Power in Uldaman << Mage
-    .target Tabetha
+step
+    .goto Badlands,35.56,23.51
+    >>Open |cRXP_PICK_Krom Stoutarm's Chest|r. Loot |cRXP_LOOT_Krom Stoutarm's Treasure|r (Reclaimed Treasures)
+    .complete 1360,1
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
@@ -192,22 +206,28 @@ step
 step
     .goto Ironforge,74.19,9.39
     >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
-    .accept 1360 >>Accept Reclaimed Treasures
+    .turnin 1360 >>Turn in Reclaimed Treasures
     .target Krom Stoutarm
-step
-    .goto Ironforge,74.64,11.74
-    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .accept 2398 >>Accept The Lost Dwarves
-    .target Prospector Stormpike
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
     .turnin 762 >>Turn in An Ambassador of Evil
     .accept 1139 >>Accept The Lost Tablets of Will
     .target Advisor Belgrum
+step << Mage
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Enter Uldaman with a group|r
+    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
+    .complete 1956,1
+    .mob Obsidian Sentinel
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    .complete 17,1
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
     >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
     .turnin 2200 >>Turn in Back to Uldaman
     .accept 2201 >>Accept Find the Gems
@@ -227,22 +247,11 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     >>Open |cRXP_PICK_Tablet of Will|r. Loot |cRXP_LOOT_Tablet of Will|r (The Lost Tablets of Will)
-    .complete 17,1
-    .complete 1139,1
-step << Mage
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
-    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
-    .complete 1956,1
-    .mob Obsidian Sentinel
-step
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
     >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems)
     >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems)
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems)
+    .complete 1139,1
     .complete 2201,1
     .complete 2201,2
     .complete 2201,3
@@ -285,10 +294,6 @@ step
     >>Open |cRXP_PICK_Carved Stone Urn|r. Loot |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
     .complete 704,1
 step
-    .goto Badlands,35.56,23.51
-    >>Open |cRXP_PICK_Krom Stoutarm's Chest|r. Loot |cRXP_LOOT_Krom Stoutarm's Treasure|r (Reclaimed Treasures)
-    .complete 1360,1
-step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
     .turnin 2418 >>Turn in Power Stones
@@ -308,11 +313,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
     .turnin 1139 >>Turn in The Lost Tablets of Will
     .target Advisor Belgrum
-step
-    .goto Ironforge,74.19,9.39
-    >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
-    .turnin 1360 >>Turn in Reclaimed Treasures
-    .target Krom Stoutarm
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r

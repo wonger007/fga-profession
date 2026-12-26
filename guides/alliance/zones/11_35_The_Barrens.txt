@@ -5,7 +5,7 @@
 << Alliance
 #name 11-35 The Barrens (A)
 #displayname 11-35 The Barrens
-#next 30-48 Desolace (A)
+#next 32-57 Swamp of Sorrows (A)
 
 step
     .goto The Barrens,56.52,7.45,0
@@ -49,8 +49,8 @@ step
 step
     .goto The Barrens,62.68,36.23
     >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin 895 >>Turn in WANTED: Baron Longshore
     .turnin 887 >>Turn in Southsea Freebooters
+    .turnin 895 >>Turn in WANTED: Baron Longshore
     .accept 890 >>Accept The Missing Shipment
     .target Gazlowe
 step
@@ -75,14 +75,6 @@ step
     .turnin 892 >>Turn in The Missing Shipment
     .accept 888 >>Accept Stolen Booty
     .target Gazlowe
-step
-    .goto The Barrens,63.58,49.25
-    >>Open |cRXP_PICK_Fragile - Do Not Drop|r. Loot |cRXP_LOOT_Telescopic Lens|r (Stolen Booty)
-    .complete 888,2
-step
-    .goto The Barrens,62.63,49.63
-    >>Open |cRXP_PICK_Drizzlik's Emporium|r. Loot |cRXP_LOOT_Shipment of Boots|r (Stolen Booty)
-    .complete 888,1
 step
     .goto The Barrens,52.40,11.65
     >>Click |cRXP_PICK_Control Console|r
@@ -112,6 +104,14 @@ step
     .turnin 901 >>Turn in Samophlange
     .accept 902 >>Accept Samophlange
 step
+    .goto The Barrens,62.63,49.63
+    >>Open |cRXP_PICK_Drizzlik's Emporium|r. Loot |cRXP_LOOT_Shipment of Boots|r (Stolen Booty)
+    .complete 888,1
+step
+    .goto The Barrens,63.58,49.25
+    >>Open |cRXP_PICK_Fragile - Do Not Drop|r. Loot |cRXP_LOOT_Telescopic Lens|r (Stolen Booty)
+    .complete 888,2
+step
     .goto The Barrens,62.68,36.23
     >>Talk to |cRXP_FRIENDLY_Gazlowe|r
     .turnin 888 >>Turn in Stolen Booty
@@ -130,7 +130,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
     .accept 959 >>Accept Trouble at the Docks
     .target Crane Operator Bigglefuzz
-    *Trouble at the Docks: needed for quests in Wailing Caverns
+    *Trouble at the Docks: a quest of Wailing Caverns, done there or close by
 step
     .goto The Barrens,63.35,38.45
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
@@ -154,35 +154,14 @@ step
     .turnin 865 >>Turn in Raptor Horns
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
-    *Smart Drinks: needed for quests in Wailing Caverns
+    *Smart Drinks: a quest of Wailing Caverns, done there or close by
 step
-    .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .accept 1486 >>Accept Deviate Hides
-    .target Nalpak
-    *Deviate Hides: needed for quests in Wailing Caverns
-step
-    .goto The Barrens,47.41,33.39
-    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
-    .complete 1486,1
-    .mob Deviate Creeper
-    .mob Deviate Slayer
-    .mob Deviate Lurker
-step
-    .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .turnin 1486 >>Turn in Deviate Hides
-    .target Nalpak
-step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
-step
-    .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
-    .complete 1491,1
-    .mob Devouring Ectoplasm
+    .goto The Barrens,61.06,3.95
+    >>Kill |cRXP_ENEMY_Venture Co. Enforcer|r, |cRXP_ENEMY_Venture Co. Overseer|r or |cRXP_ENEMY_Boss Copperplug|r. Loot |cRXP_LOOT_Cats Eye Emerald|r (Miner's Fortune)
+    .complete 896,1
+    .mob Venture Co. Enforcer
+    .mob Venture Co. Overseer
+    .mob Boss Copperplug
 step
     .goto The Barrens,56.52,7.45
     >>Talk to |cRXP_FRIENDLY_Wizzlecrank's Shredder|r
@@ -204,12 +183,33 @@ step
     >>Escort Wizzlecrank out of the Venture Co. drill site (The Escape)
     .complete 863,1
 step
-    .goto The Barrens,61.06,3.95
-    >>Kill |cRXP_ENEMY_Venture Co. Enforcer|r, |cRXP_ENEMY_Venture Co. Overseer|r or |cRXP_ENEMY_Boss Copperplug|r. Loot |cRXP_LOOT_Cats Eye Emerald|r (Miner's Fortune)
-    .complete 896,1
-    .mob Venture Co. Enforcer
-    .mob Venture Co. Overseer
-    .mob Boss Copperplug
+    .goto The Barrens,48.25,32.24
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    .complete 1491,1
+    .mob Devouring Ectoplasm
+step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    .complete 959,1
+    .mob Mad Magglish
+step
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .accept 1486 >>Accept Deviate Hides
+    .target Nalpak
+    *Deviate Hides: a quest of Wailing Caverns, done there or close by
+step
+    .goto The Barrens,47.41,33.39
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    .complete 1486,1
+    .mob Deviate Creeper
+    .mob Deviate Slayer
+    .mob Deviate Lurker
+step
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .turnin 1486 >>Turn in Deviate Hides
+    .target Nalpak
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
@@ -407,20 +407,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
-    *A Host of Evil: needed for quests in Razorfen Downs
-step
-    .goto The Barrens,47.30,89.89
-    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
-    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
-    .complete 6626,1
-    .complete 6626,3
-    .mob Razorfen Battleguard
-    .mob Death's Head Cultist
+    *A Host of Evil: a quest of Razorfen Downs, done there or close by
 step
     .goto The Barrens,47.05,91.74
     >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
     .complete 6626,2
     .mob Razorfen Thornweaver
+step
+    .goto The Barrens,47.30,89.79
+    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
+    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
+    .complete 6626,3
+    .complete 6626,1
+    .mob Death's Head Cultist
+    .mob Razorfen Battleguard
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r

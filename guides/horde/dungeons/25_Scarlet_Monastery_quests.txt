@@ -7,39 +7,23 @@
 #displayname Scarlet Monastery (from level 25)
 
 step
-    .goto Undercity,48.82,69.28,0
+    .goto Silverpine Forest,47.12,70.99,0
     >>|cRXP_WARN_The quests for Scarlet Monastery open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 1048 >>Accept Into The Scarlet Monastery
+    .target Varimathras
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 1109 >>Accept Going, Going, Guano!
     .target Master Apothecary Faranell
-step << Rogue
-    .goto Silverpine Forest,47.12,70.99
-    >>Click |cRXP_PICK_Dead Drop|r
-    .accept 78261 >>Accept The Horn of Xelthos << Rogue
-step << Rogue
-    .goto Silverpine Forest,44.80,67.80
-    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
-    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    +The Horn of Xelthos: part 2 done
-step << Mage
-    .goto Thunder Bluff,25.70,14.19
-    >>Talk to |cRXP_FRIENDLY_Ursyn Ghull|r
-    .accept 1947 >>Accept Journey to the Marsh << Mage
-    .target Ursyn Ghull
-step << Orc/Skyborne/Tauren/Troll
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
-    .target Sage Truthseeker
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1947 >>Turn in Journey to the Marsh << Mage
-    .accept 1949 >>Accept Hidden Secrets << Mage
-    .target Tabetha
 step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
@@ -59,11 +43,6 @@ step
     .accept 1151 >>Accept Test of Strength
     .target Dorn Plainstalker
 step
-    .goto Thousand Needles,17.10,38.10
-    >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
-    .complete 1151,1
-    .mob Rok'Alim the Pounder
-step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
@@ -72,28 +51,31 @@ step
     .mob Greater Kraul Bat
     .mob Blind Hunter
 step
+    .goto Thousand Needles,17.10,38.10
+    >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
+    .complete 1151,1
+    .mob Rok'Alim the Pounder
+step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
     .turnin 1151 >>Turn in Test of Strength
     .accept 1152 >>Accept Test of Lore
     .target Dorn Plainstalker
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker
 step << Mage
-    .goto Thousand Needles,78.29,75.70
-    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
-    .turnin 1949 >>Turn in Hidden Secrets << Mage
-    .accept 1950 >>Accept Get the Scoop << Mage
-    .target Magus Tirth
-step << Mage
-    .goto Thousand Needles,79.61,75.63
-    >>Talk to |cRXP_FRIENDLY_"Plucky" Johnson|r or do what the quest asks there (Get the Scoop)
-    .complete 1950,1
-    .target "Plucky" Johnson
-step << Mage
-    .goto Thousand Needles,78.29,75.70
-    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
-    .turnin 1950 >>Turn in Get the Scoop << Mage
-    .accept 1951 >>Accept Rituals of Power << Mage
-    .target Magus Tirth
+    .goto Thunder Bluff,25.70,14.19
+    >>Talk to |cRXP_FRIENDLY_Ursyn Ghull|r
+    .accept 1947 >>Accept Journey to the Marsh << Mage
+    .target Ursyn Ghull
+step << Rogue
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    +The Horn of Xelthos: part 1 done
+    .target Veenix
 step
     .goto Stonetalon Mountains,78.80,45.69
     >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r
@@ -121,12 +103,35 @@ step
     .turnin 6627 >>Turn in Test of Lore
     .accept 1159 >>Accept Test of Lore
     .target Braug Dimspirit
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1947 >>Turn in Journey to the Marsh << Mage
+    .accept 1949 >>Accept Hidden Secrets << Mage
+    .target Tabetha
+step << Mage
+    .goto Thousand Needles,78.29,75.70
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    .turnin 1949 >>Turn in Hidden Secrets << Mage
+    .accept 1950 >>Accept Get the Scoop << Mage
+    .target Magus Tirth
+step << Mage
+    .goto Thousand Needles,79.61,75.63
+    >>Talk to |cRXP_FRIENDLY_"Plucky" Johnson|r or do what the quest asks there (Get the Scoop)
+    .complete 1950,1
+    .target "Plucky" Johnson
+step << Mage
+    .goto Thousand Needles,78.29,75.70
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    .turnin 1950 >>Turn in Get the Scoop << Mage
+    .accept 1951 >>Accept Rituals of Power << Mage
+    .target Magus Tirth
 step << Rogue
-    .goto Stonetalon Mountains,58.22,51.74
-    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
     .complete 78261,1
     .complete 78261,2
-    .target Veenix
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
@@ -134,11 +139,6 @@ step << Rogue
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .accept 1048 >>Accept Into The Scarlet Monastery
-    .target Varimathras
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -151,6 +151,21 @@ step
     .turnin 1159 >>Turn in Test of Lore
     .accept 1160 >>Accept Test of Lore
     .target Parqual Fintallas
+step << Rogue
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
+    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
+    .complete 78676,1
+step << Mage
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
+    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
+    .complete 1951,1
+step << Orc/Skyborne/Tauren/Troll
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
+    >>Open |cRXP_PICK_Compendium of the Fallen|r. Loot |cRXP_LOOT_Compendium of the Fallen|r (Compendium of the Fallen)
+    .complete 1049,1
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
@@ -164,39 +179,18 @@ step
     >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Herod|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (Into The Scarlet Monastery)
+    >>Kill |cRXP_ENEMY_Houndmaster Loksey|r, |cRXP_ENEMY_Herod|r or |cRXP_ENEMY_Scarlet Commander Mograine|r. Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
+    >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
     .complete 1048,1
     .complete 1048,2
     .complete 1048,3
     .complete 1048,4
+    .complete 1113,1
+    .complete 1160,1
     .mob High Inquisitor Whitemane
     .mob Scarlet Commander Mograine
     .mob Herod
     .mob Houndmaster Loksey
-step << Orc/Skyborne/Tauren/Troll
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Still inside Scarlet Monastery|r
-    >>Open |cRXP_PICK_Compendium of the Fallen|r. Loot |cRXP_LOOT_Compendium of the Fallen|r (Compendium of the Fallen)
-    .complete 1049,1
-step
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Still inside Scarlet Monastery|r
-    >>Kill |cRXP_ENEMY_Houndmaster Loksey|r, |cRXP_ENEMY_Herod|r or |cRXP_ENEMY_Scarlet Commander Mograine|r. Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
-    >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
-    .complete 1113,1
-    .complete 1160,1
-    .mob Houndmaster Loksey
-    .mob Herod
-    .mob Scarlet Commander Mograine
-step << Mage
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Still inside Scarlet Monastery|r
-    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
-    .complete 1951,1
-step << Rogue
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Still inside Scarlet Monastery|r
-    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
-    .complete 78676,1
 step
     .goto Undercity,57.80,65.42
     >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
@@ -226,13 +220,13 @@ step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .turnin 78676 >>Turn in The Eye of Bhossca << Rogue
-step << Orc/Skyborne/Tauren/Troll
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .turnin 1049 >>Turn in Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
-    .target Sage Truthseeker
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin 1951 >>Turn in Rituals of Power << Mage
     .target Tabetha
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin 1049 >>Turn in Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker

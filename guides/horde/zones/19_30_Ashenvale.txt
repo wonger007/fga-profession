@@ -5,7 +5,7 @@
 << Horde
 #name 19-30 Ashenvale (H)
 #displayname 19-30 Ashenvale
-#next 30-48 Desolace (H)
+#next 29-50 Stranglethorn Vale (H)
 
 step
     .goto Ashenvale,74.98,70.06,0
@@ -31,7 +31,7 @@ step
     .turnin -6562,1 >>Turn in Trouble in the Deeps if you have it
     .accept 6563 >>Accept The Essence of Aku'Mai
     .target Je'neu Sancrea
-    *The Essence of Aku'Mai: needed for quests in Blackfathom Deeps
+    *The Essence of Aku'Mai: a quest of Blackfathom Deeps, done there or close by
 step
     .goto Ashenvale,9.57,27.56
     >>Kill |cRXP_ENEMY_Vorsha the Lasher|r (Vorsha the Lasher)
@@ -63,8 +63,8 @@ step
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
-    .turnin 6564 >>Turn in Allegiance to the Old Gods
     .turnin 6563 >>Turn in The Essence of Aku'Mai
+    .turnin 6564 >>Turn in Allegiance to the Old Gods
     .target Je'neu Sancrea
 step
     .goto Ashenvale,11.69,34.91
@@ -102,16 +102,28 @@ step
 step
     .goto Ashenvale,73.78,61.46
     >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
-    .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
+    .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
     .accept 6383 >>Accept The Ashenvale Hunt
     .turnin 6383 >>Turn in The Ashenvale Hunt
     .target Senani Thunderheart
 step
-    .goto Ashenvale,71.40,67.63,0
+    .goto Ashenvale,73.67,60.00,0
     >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
+step
+    .goto Ashenvale,73.67,60.00
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
+    .accept 25 >>Accept Stonetalon Standstill
+    .target Mastok Wrilehiss
+step
+    .goto Ashenvale,74.98,70.06
+    >>Kill |cRXP_ENEMY_Sharptalon|r until you get |cRXP_LOOT_Sharptalon's Claw|r, then use it to start the quest
+    .mob Sharptalon
+    .collect 16305,1,2
+    .use 16305
+    .accept 2 >>Accept Sharptalon's Claw
 step
     .goto Ashenvale,71.40,67.63
     >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
@@ -123,38 +135,38 @@ step
     .accept 6503 >>Accept Ashenvale Outrunners
     .target Kuray'bin
 step
-    .goto Ashenvale,73.06,61.48
-    >>Talk to |cRXP_FRIENDLY_Pixel|r
-    .accept 6441 >>Accept Satyr Horns
-    .target Pixel
+    .goto Ashenvale,70.01,71.16
+    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
+    .accept 6504 >>Accept The Lost Pages
+    .target Gurda Ragescar
 step
-    .goto Ashenvale,73.06,61.48
-    >>Get |cRXP_LOOT_Warsong Saw Blades|r from |cRXP_FRIENDLY_Pixel|r. You may have to do something for it (Warsong Supplies)
-    .complete 6571,1
-    .target Pixel
+    .goto Ashenvale,70.01,71.16,0
+    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 3|r. Check the quest log for where (The Lost Pages)
+    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 2|r. Check the quest log for where (The Lost Pages)
+    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 1|r. Check the quest log for where (The Lost Pages)
+    .complete 6504,3
+    .complete 6504,2
+    .complete 6504,1
 step
-    .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
-    .accept 25 >>Accept Stonetalon Standstill
-    .target Mastok Wrilehiss
+    .goto Ashenvale,70.01,71.16
+    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
+    .turnin 6504 >>Turn in The Lost Pages
+    .target Gurda Ragescar
 step
-    .goto Ashenvale,66.85,57.14
-    >>Open |cRXP_PICK_Warsong Oil|r. Loot |cRXP_LOOT_Warsong Oil|r (Warsong Supplies)
-    .complete 6571,3
+    .goto Ashenvale,68.34,75.30
+    >>Talk to |cRXP_FRIENDLY_Torek|r
+    .accept 6544 >>Accept Torek's Assault
+    .target Torek
 step
-    .goto Ashenvale,67.31,54.63
-    >>Kill |cRXP_ENEMY_Felmusk Felsworn|r, |cRXP_ENEMY_Felmusk Shadowstalker|r or |cRXP_ENEMY_Felmusk Satyr|r. Loot |cRXP_LOOT_Satyr Horns|r (Satyr Horns)
-    .complete 6441,1
-    .mob Felmusk Felsworn
-    .mob Felmusk Shadowstalker
-    .mob Felmusk Satyr
+    .goto Ashenvale,64.65,75.35
+    >>Take Silverwing Outpost. (Torek's Assault)
+    .complete 6544,1
 step
-    .goto Ashenvale,57.50,56.05
-    >>Kill |cRXP_ENEMY_Shadumbra|r until you get |cRXP_LOOT_Shadumbra's Head|r, then use it to start the quest
-    .mob Shadumbra
-    .collect 16304,1,24
-    .use 16304
-    .accept 24 >>Accept Shadumbra's Head
+    .goto Ashenvale,60.20,72.91
+    >>Open |cRXP_PICK_Ashenvale Moonwell|r. Loot |cRXP_LOOT_Filled Etched Phial|r (The Sacred Flame)
+    *The Sacred Flame: keep it, you turn it in when you go to Zangen Stonehoof in Thunder Bluff
+    .complete 1195,1
+    .isOnQuest 1195
 step
     .goto Ashenvale,49.80,71.10
     >>Kill |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
@@ -221,65 +233,36 @@ step
     .accept 6621 >>Accept King of the Foulweald
     .target Karang Amakkar
 step
-    .goto Ashenvale,11.65,34.85
-    >>Talk to |cRXP_FRIENDLY_Mitsuwa|r
-    .turnin 6462 >>Turn in Troll Charm
-    .target Mitsuwa
+    .goto Ashenvale,56.50,63.50
+    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r (King of the Foulweald)
+    .complete 6621,1
 step
-    .goto Stranglethorn Vale,26.43,73.30
-    >>Open |cRXP_PICK_Warsong Axe Shipment|r. Loot |cRXP_LOOT_Warsong Axe Shipment|r (Warsong Supplies)
-    .complete 6571,2
+    .goto Ashenvale,57.50,56.05
+    >>Kill |cRXP_ENEMY_Shadumbra|r until you get |cRXP_LOOT_Shadumbra's Head|r, then use it to start the quest
+    .mob Shadumbra
+    .collect 16304,1,24
+    .use 16304
+    .accept 24 >>Accept Shadumbra's Head
 step
-    .goto Ashenvale,68.34,75.30
-    >>Talk to |cRXP_FRIENDLY_Torek|r
-    .accept 6544 >>Accept Torek's Assault
-    .target Torek
+    .goto Ashenvale,66.85,57.14
+    >>Open |cRXP_PICK_Warsong Oil|r. Loot |cRXP_LOOT_Warsong Oil|r (Warsong Supplies)
+    .complete 6571,3
 step
-    .goto Ashenvale,64.65,75.35
-    >>Take Silverwing Outpost. (Torek's Assault)
-    .complete 6544,1
+    .goto Ashenvale,73.06,61.48
+    >>Talk to |cRXP_FRIENDLY_Pixel|r
+    .accept 6441 >>Accept Satyr Horns
+    .target Pixel
 step
-    .goto Ashenvale,70.01,71.16
-    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
-    .accept 6504 >>Accept The Lost Pages
-    .target Gurda Ragescar
-step
-    .goto Ashenvale,70.01,71.16,0
-    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 3|r. Check the quest log for where (The Lost Pages)
-    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 2|r. Check the quest log for where (The Lost Pages)
-    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 1|r. Check the quest log for where (The Lost Pages)
-    .complete 6504,3
-    .complete 6504,2
-    .complete 6504,1
-step
-    .goto Ashenvale,70.01,71.16
-    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
-    .turnin 6504 >>Turn in The Lost Pages
-    .target Gurda Ragescar
-step
-    .goto Ashenvale,73.64,70.79
-    >>Kill |cRXP_ENEMY_Ashenvale Outrunner|r (Ashenvale Outrunners)
-    .complete 6503,1
-    .mob Ashenvale Outrunner
-step
-    .goto Ashenvale,75.57,74.37
-    >>Open |cRXP_PICK_The Legacy of the Aspects|r. Loot |cRXP_LOOT_Legacy of the Aspects|r (Test of Lore)
-    *Test of Lore: keep it, you turn it in when you go to Braug Dimspirit in Stonetalon Mountains
-    .complete 1154,1
-    .isOnQuest 1154
-step
-    .goto Ashenvale,74.98,70.06
-    >>Kill |cRXP_ENEMY_Sharptalon|r until you get |cRXP_LOOT_Sharptalon's Claw|r, then use it to start the quest
-    .mob Sharptalon
-    .collect 16305,1,2
-    .use 16305
-    .accept 2 >>Accept Sharptalon's Claw
+    .goto Ashenvale,73.06,61.48
+    >>Get |cRXP_LOOT_Warsong Saw Blades|r from |cRXP_FRIENDLY_Pixel|r. You may have to buy it or do something for it (Warsong Supplies)
+    .complete 6571,1
+    .target Pixel
 step
     .goto Ashenvale,73.78,61.46
     >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
     .turnin 24 >>Turn in Shadumbra's Head
-    .turnin 2 >>Turn in Sharptalon's Claw
     .turnin 23 >>Turn in Ursangous's Paw
+    .turnin 2 >>Turn in Sharptalon's Claw
     .accept 247 >>Accept The Hunt Completed
     .turnin 247 >>Turn in The Hunt Completed
     .target Senani Thunderheart
@@ -296,40 +279,22 @@ step
     .accept 824 >>Accept Je'neu of the Earthen Ring
     .target Mastok Wrilehiss
 step
-    .goto Ashenvale,73.06,61.48
-    >>Talk to |cRXP_FRIENDLY_Pixel|r
-    .turnin 6441 >>Turn in Satyr Horns
-    .target Pixel
-step
-    .goto Ashenvale,73.03,62.47
-    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r
-    .turnin 6544 >>Turn in Torek's Assault
-    .target Ertog Ragetusk
-step
-    .goto Ashenvale,71.40,67.63
-    >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
-    .turnin 6571 >>Turn in Warsong Supplies
-    .target Locke Okarr
-step
-    .goto Ashenvale,71.11,68.12
-    >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
-    .turnin 6503 >>Turn in Ashenvale Outrunners
-    .target Kuray'bin
-step
-    .goto Ashenvale,60.20,72.91
-    >>Open |cRXP_PICK_Ashenvale Moonwell|r. Loot |cRXP_LOOT_Filled Etched Phial|r (The Sacred Flame)
-    *The Sacred Flame: keep it, you turn it in when you go to Zangen Stonehoof in Thunder Bluff
-    .complete 1195,1
-    .isOnQuest 1195
-step
-    .goto Ashenvale,56.50,63.50
-    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r (King of the Foulweald)
-    .complete 6621,1
+    .goto Ashenvale,79.29,47.35
+    >>Kill |cRXP_ENEMY_Bleakheart Shadowstalker|r, |cRXP_ENEMY_Xavian Felsworn|r or |cRXP_ENEMY_Xavian Rogue|r. Loot |cRXP_LOOT_Satyr Horns|r (Satyr Horns)
+    .complete 6441,1
+    .mob Bleakheart Shadowstalker
+    .mob Xavian Felsworn
+    .mob Xavian Rogue
 step
     .goto Ashenvale,11.90,34.54
     >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
     .turnin 6621 >>Turn in King of the Foulweald
     .target Karang Amakkar
+step
+    .goto Ashenvale,11.65,34.85
+    >>Talk to |cRXP_FRIENDLY_Mitsuwa|r
+    .turnin 6462 >>Turn in Troll Charm
+    .target Mitsuwa
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
@@ -340,3 +305,38 @@ step
     .target Je'neu Sancrea
     *Allegiance to the Old Gods: done inside Blackfathom Deeps. Pick it up now, finish it with a group
     *Amongst the Ruins: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+step
+    .goto Stranglethorn Vale,26.43,73.30
+    >>Open |cRXP_PICK_Warsong Axe Shipment|r. Loot |cRXP_LOOT_Warsong Axe Shipment|r (Warsong Supplies)
+    .complete 6571,2
+step
+    .goto Ashenvale,75.57,74.37
+    >>Open |cRXP_PICK_The Legacy of the Aspects|r. Loot |cRXP_LOOT_Legacy of the Aspects|r (Test of Lore)
+    *Test of Lore: keep it, you turn it in when you go to Braug Dimspirit in Stonetalon Mountains
+    .complete 1154,1
+    .isOnQuest 1154
+step
+    .goto Ashenvale,73.64,70.79
+    >>Kill |cRXP_ENEMY_Ashenvale Outrunner|r (Ashenvale Outrunners)
+    .complete 6503,1
+    .mob Ashenvale Outrunner
+step
+    .goto Ashenvale,71.11,68.12
+    >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
+    .turnin 6503 >>Turn in Ashenvale Outrunners
+    .target Kuray'bin
+step
+    .goto Ashenvale,71.40,67.63
+    >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
+    .turnin 6571 >>Turn in Warsong Supplies
+    .target Locke Okarr
+step
+    .goto Ashenvale,73.03,62.47
+    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r
+    .turnin 6544 >>Turn in Torek's Assault
+    .target Ertog Ragetusk
+step
+    .goto Ashenvale,73.06,61.48
+    >>Talk to |cRXP_FRIENDLY_Pixel|r
+    .turnin 6441 >>Turn in Satyr Horns
+    .target Pixel

@@ -13,6 +13,7 @@ step
     *No Honor Among Thieves: level 37, from Tokal in Stranglethorn Vale
     *Summoning the Princess: level 47, from Theldurin the Lost in Badlands
     *Eagle's Fist: from Carved Figurine in Loch Modan
+    *Hints of a New Plague?: from Phin Odelic in Hillsbrad Foothills
     *Malin's Request: from Archmage Malin in Stormwind City
     *Sunken Treasure: from Fleet Master Seahorn in Stranglethorn Vale
     +On my way
@@ -47,12 +48,6 @@ step
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
     *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 79949,1
-step
-    .goto Arathi Highlands,60.18,53.85
-    >>Talk to |cRXP_FRIENDLY_Quae|r
-    .turnin -659,1 >>Turn in Hints of a New Plague? if you have it
-    .target Quae
-    .isOnQuest 659
 step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
@@ -117,6 +112,25 @@ step
     .accept 691 >>Accept Worth Its Weight in Gold
     .target Apprentice Kryten
 step
+    .goto Arathi Highlands,60.18,53.85
+    >>Talk to |cRXP_FRIENDLY_Quae|r
+    .turnin -659,1 >>Turn in Hints of a New Plague? if you have it
+    .target Quae
+    .isOnQuest 659
+step
+    .goto Arathi Highlands,60.18,53.85
+    >>Talk to |cRXP_FRIENDLY_Quae|r
+    .accept 658 >>Accept Hints of a New Plague?
+    .target Quae
+    *Only if you have done Hints of a New Plague? (659, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 659
+step
+    .goto Arathi Highlands,52.47,61.53
+    >>Kill |cRXP_ENEMY_Forsaken Courier|r. Loot |cRXP_LOOT_Sealed Folder|r (Hints of a New Plague?)
+    .complete 658,1
+    .mob Forsaken Courier
+    .isOnQuest 658
+step
     .goto Arathi Highlands,68.29,80.06
     >>Kill |cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Shadow Hunter|r or |cRXP_ENEMY_Zalas Witherbark|r. Loot |cRXP_LOOT_Witherbark Tusk|r (Worth Its Weight in Gold)
     .complete 691,1
@@ -134,7 +148,7 @@ step
 step
     .goto Arathi Highlands,60.18,53.85
     >>Talk to |cRXP_FRIENDLY_Quae|r
-    .turnin -658,1 >>Turn in Hints of a New Plague? if you have it
+    .turnin 658 >>Turn in Hints of a New Plague?
     .target Quae
     .isOnQuest 658
 step
@@ -142,7 +156,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Quae|r
     .accept 657 >>Accept Hints of a New Plague?
     .target Quae
-    *Only if you have done Hints of a New Plague? (658, starts in Arathi Highlands)
     .isQuestTurnedIn 658
 step
     .goto Arathi Highlands,60.24,53.92
@@ -389,14 +402,32 @@ step
     .complete 667,1
     .isOnQuest 667
 step
+    .goto Arathi Highlands,23.39,85.09
+    >>Open |cRXP_PICK_Maiden's Folly Log|r. Loot |cRXP_LOOT_Maiden's Folly Log|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Maiden's Folly Charts|r. Loot |cRXP_LOOT_Maiden's Folly Charts|r (Deep Sea Salvage)
+    .complete 662,2
+    .complete 662,1
+step
+    .goto Arathi Highlands,20.65,85.00
+    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
+    >>Open |cRXP_PICK_Spirit of Silverpine Log|r. Loot |cRXP_LOOT_Spirit of Silverpine Log|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Spirit of Silverpine Charts|r. Loot |cRXP_LOOT_Spirit of Silverpine Charts|r (Deep Sea Salvage)
+    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
+    .complete 664,2
+    .complete 662,4
+    .complete 662,3
+    .complete 664,1
+    .mob Daggerspine Sorceress
+    .mob Daggerspine Raider
+step
     .goto Arathi Highlands,23.00,88.00
     >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
-    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
-    >>Open |cRXP_PICK_Maiden's Folly Log|r. Loot |cRXP_LOOT_Maiden's Folly Log|r (Deep Sea Salvage)
     .complete 666,1
-    .complete 664,1
-    .complete 662,2
-    .mob Daggerspine Raider
+step
+    .goto Arathi Highlands,32.80,81.48
+    >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
+    .turnin 662 >>Turn in Deep Sea Salvage
+    .target First Mate Nilzlix
 step
     .goto Arathi Highlands,33.86,80.45
     >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
@@ -458,16 +489,7 @@ step
 step
     .goto Arathi Highlands,21.35,84.00
     >>Open |cRXP_PICK_Sealed Barrel|r. Loot |cRXP_LOOT_Smuggler's Spice Blend|r (A Quick Grocery Run)
-    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
-    >>Open |cRXP_PICK_Spirit of Silverpine Log|r. Loot |cRXP_LOOT_Spirit of Silverpine Log|r (Deep Sea Salvage)
-    >>Open |cRXP_PICK_Spirit of Silverpine Charts|r. Loot |cRXP_LOOT_Spirit of Silverpine Charts|r (Deep Sea Salvage)
-    >>Open |cRXP_PICK_Maiden's Folly Charts|r. Loot |cRXP_LOOT_Maiden's Folly Charts|r (Deep Sea Salvage)
     .complete 79677,2
-    .complete 664,2
-    .complete 662,4
-    .complete 662,3
-    .complete 662,1
-    .mob Daggerspine Sorceress
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
@@ -481,11 +503,6 @@ step
     .accept 669 >>Accept Sunken Treasure
     .target Shakes O'Breen
     *Sunken Treasure: keep it, you turn it in when you go to Fleet Master Seahorn in Stranglethorn Vale
-step
-    .goto Arathi Highlands,32.80,81.48
-    >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
-    .turnin 662 >>Turn in Deep Sea Salvage
-    .target First Mate Nilzlix
 step
     .goto Arathi Highlands,34.00,80.80
     >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r

@@ -21,19 +21,6 @@ step
 step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .turnin -357,1 >>Turn in The Lich's Identity if you have it
-    .target Bethor Iceshard
-    .isOnQuest 357
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .accept 366 >>Accept Return the Book
-    .target Bethor Iceshard
-    *Only if you have done The Lich's Identity (357, starts in Undercity)
-    .isQuestTurnedIn 357
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
     .turnin -444,1 >>Turn in Rot Hide Origins if you have it
     .target Bethor Iceshard
     .isOnQuest 444
@@ -45,6 +32,19 @@ step
     *Thule Ravenclaw: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
     *Only if you have done Rot Hide Origins (444, starts in Silverpine Forest)
     .isQuestTurnedIn 444
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -357,1 >>Turn in The Lich's Identity if you have it
+    .target Bethor Iceshard
+    .isOnQuest 357
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .accept 366 >>Accept Return the Book
+    .target Bethor Iceshard
+    *Only if you have done The Lich's Identity (357, starts in Undercity)
+    .isQuestTurnedIn 357
 step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
@@ -90,7 +90,7 @@ step
     *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r again (Prompt Potion Runner)
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r or do what the quest asks there (Prompt Potion Runner)
     .complete 97891,1
     .use 279020
     .target Doctor Martin Felben
@@ -126,18 +126,23 @@ step
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -451,1 >>Turn in A Recipe For Death if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 451
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 97292 >>Accept Unending Torment
     .target Master Apothecary Faranell
-    *Unending Torment: needed for quests in Ruins of Lordaeron
+    *Unending Torment: a quest of Ruins of Lordaeron, done there or close by
     *Only if you have done Unending Torment (97291, starts in Undercity)
     .isQuestTurnedIn 97291
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -451,1 >>Turn in A Recipe For Death if you have it
     .turnin -97288,1 >>Turn in Unending Torment if you have it
     .target Master Apothecary Faranell
-    .isOnQuest 451,97288
+    .isOnQuest 97288
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -200,10 +205,10 @@ step
 step
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 79094 >>Accept The Lessons of Ta'zo
     .accept 78150 >>Accept Friend of the Library
     .turnin 78150 >>Turn in Friend of the Library
     .accept 79091 >>Accept Archmage Antonidas: The Unabridged Autobiography
-    .accept 79094 >>Accept The Lessons of Ta'zo
     .target Owen Thadd
 step
     .goto Undercity,73.40,33.00,0
@@ -276,10 +281,10 @@ step
 step
     .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .turnin -550,1 >>Turn in Battle of Hillsbrad if you have it
     .turnin -6522,1 >>Turn in An Unholy Alliance if you have it
+    .turnin -550,1 >>Turn in Battle of Hillsbrad if you have it
     .target Varimathras
-    .isOnQuest 550,6522
+    .isOnQuest 6522,550
 step
     .goto Undercity,56.25,92.20,0
     >>|cRXP_WARN_The next quests are for level 36 and up. If you're lower, do another zone of your level first|r
@@ -350,7 +355,7 @@ step
     .accept 2861 >>Accept Tabetha's Task
     .target Anastasia Hartwell
     *Tabetha's Task: keep it, you turn it in when you go to Tabetha in Dustwallow Marsh
-    *Tabetha's Task: needed for quests in Zul'Farrak
+    *Tabetha's Task: a quest of Zul'Farrak, done there or close by
 step
     .goto Undercity,73.06,32.85
     >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
@@ -380,9 +385,8 @@ step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
     .turnin -3542,1 >>Turn in Delivery to Andron Gant if you have it
-    .accept 91734 >>Accept Remote Contact
     .target Andron Gant
-    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
+    .isOnQuest 3542
 step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
@@ -391,6 +395,12 @@ step
     *Andron's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
     *Only if you have done Delivery to Andron Gant (3542, starts in Azshara)
     .isQuestTurnedIn 3542
+step
+    .goto Undercity,54.81,76.33
+    >>Talk to |cRXP_FRIENDLY_Andron Gant|r
+    .accept 91734 >>Accept Remote Contact
+    .target Andron Gant
+    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
 step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
@@ -473,7 +483,7 @@ step
     .accept 4133 >>Accept Vivian Lagrave
     .target Apothecary Zinge
     *Vivian Lagrave: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
-    *Vivian Lagrave: needed for quests in Blackrock Depths
+    *Vivian Lagrave: a quest of Blackrock Depths, done there or close by
 step
     .goto Undercity,58.05,91.79
     >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r
@@ -515,7 +525,7 @@ step
     .target Harbinger Balthazad
     *The New Frontier: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
     *Camp Mojache: keep it, you turn it in when you go to Talo Thornhoof in Feralas
-    *Camp Mojache: needed for quests in Dire Maul
+    *Camp Mojache: a quest of Dire Maul, done there or close by
 step
     .goto Undercity,54.70,38.76
     >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
@@ -545,7 +555,7 @@ step
     .accept 4769 >>Accept Vivian Lagrave and the Darkstone Tablet
     .target Apothecary Zinge
     *Vivian Lagrave and the Darkstone Tablet: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
-    *Vivian Lagrave and the Darkstone Tablet: needed for quests in Blackrock Spire
+    *Vivian Lagrave and the Darkstone Tablet: a quest of Blackrock Spire, done there or close by
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -581,8 +591,8 @@ step
 step
     .goto Tirisfal Glades,83.13,68.94
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
-    .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
     .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
+    .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
     .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .target High Executor Derrington
 step

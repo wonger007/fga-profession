@@ -27,6 +27,17 @@ step
     .turnin 2933 >>Turn in Venom Bottles
     .accept 2934 >>Accept Undamaged Venom Sac
     .target Apothecary Lydon
+step
+    .goto The Hinterlands,34.76,68.27
+    >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
+    .complete 2934,1
+    .mob Witherbark Broodguard
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .turnin 2934 >>Turn in Undamaged Venom Sac
+    .accept 2935 >>Accept Consult Master Gadrin
+    .target Apothecary Lydon
 step << Mage
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
@@ -43,17 +54,6 @@ step << Mage
     .complete 82084,1
     .mob Savage Owlbeast
     .mob Primitive Owlbeast
-step
-    .goto The Hinterlands,34.76,68.27
-    >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
-    .complete 2934,1
-    .mob Witherbark Broodguard
-step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 2934 >>Turn in Undamaged Venom Sac
-    .accept 2935 >>Accept Consult Master Gadrin
-    .target Apothecary Lydon
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -115,6 +115,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r
     .accept 2865 >>Accept Scarab Shells
     .target Tran'rek
+step << Mage
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
+    >>Open |cRXP_PICK_Shallow Grave|r. Loot |cRXP_LOOT_Farraki Papyrus|r (A Lesson in Literacy)
+    .complete 82084,3
+step << Rogue
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
+    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
+    .complete 80411,1
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
@@ -126,6 +136,7 @@ step
     >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot |cRXP_LOOT_Troll Temper|r (Troll Temper)
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    >>Kill |cRXP_ENEMY_Witch Doctor Zum'rah|r. Loot |cRXP_LOOT_Zum'rah's Head|r (Zum'rah's Head)
     .complete 2768,1
     .complete 2770,1
     .complete 2846,1
@@ -134,6 +145,7 @@ step
     .complete 3042,1
     .complete 3527,1
     .complete 3527,2
+    .complete 96775,1
     .mob Sergeant Bly
     .mob Gahz'rilla
     .mob Hydromancer Velratha
@@ -143,21 +155,6 @@ step
     .mob Sandfury Witch Doctor
     .mob Theka the Martyr
     .mob Theka the Martyr Shapeshift
-step << Rogue
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Still inside Zul'Farrak|r
-    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
-    .complete 80411,1
-step << Mage
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Still inside Zul'Farrak|r
-    >>Open |cRXP_PICK_Shallow Grave|r. Loot |cRXP_LOOT_Farraki Papyrus|r (A Lesson in Literacy)
-    .complete 82084,3
-step
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Still inside Zul'Farrak|r
-    >>Kill |cRXP_ENEMY_Witch Doctor Zum'rah|r. Loot |cRXP_LOOT_Zum'rah's Head|r (Zum'rah's Head)
-    .complete 96775,1
     .mob Witch Doctor Zum'rah
 step
     .goto Tanaris,51.57,26.76
@@ -199,13 +196,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
     .turnin 96775 >>Turn in Zum'rah's Head
     .target Mazu'kon
-step << Rogue
-    .goto Alterac Mountains,84.45,80.32
-    >>Talk to |cRXP_FRIENDLY_Fahrad|r
-    .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
-    .target Fahrad
 step << Mage
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
     .turnin 82084 >>Turn in A Lesson in Literacy << Mage
     .target Owen Thadd
+step << Rogue
+    .goto Alterac Mountains,84.45,80.32
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r
+    .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
+    .target Fahrad

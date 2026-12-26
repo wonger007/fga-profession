@@ -13,23 +13,6 @@ step
     *Dwarven Justice: from Curator Thorius in Ironforge
     +On my way
 step
-    .goto Searing Gorge,73.52,82.31
-    >>Kill |cRXP_ENEMY_Margol the Rager|r until you get |cRXP_LOOT_Margol's Horn|r, then use it to start the quest
-    .mob Margol the Rager
-    .collect 10000,1,3181
-    .use 10000
-    .accept 3181 >>Accept The Horn of the Beast
-    *The Horn of the Beast: keep it, you turn it in when you go to Mountaineer Pebblebitty in Loch Modan
-step
-    .goto Searing Gorge,65.59,62.17
-    >>Click |cRXP_PICK_Wooden Outhouse|r
-    .accept 4449 >>Accept Caught!
-step
-    .goto Searing Gorge,63.92,60.99
-    >>Talk to |cRXP_FRIENDLY_Dorius Stonetender|r
-    .accept 3367 >>Accept Suntara Stones
-    .target Dorius Stonetender
-step
     .goto Searing Gorge,37.65,26.47
     >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
     .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass
@@ -53,10 +36,6 @@ step
     .target Velarok Windblade
     *The Flawless Flame: needed for quests in Blackrock Depths
 step
-    .goto Searing Gorge,40.12,41.51
-    >>Open |cRXP_PICK_Solid Chest|r. Loot |cRXP_LOOT_Silk Cloth|r (Caught!)
-    +Caught!: part 2 done
-step
     .goto Searing Gorge,37.80,49.30
     >>Click |cRXP_PICK_Book|r
     .accept 81955 >>Accept A Mind of Metal
@@ -76,15 +55,15 @@ step
     .accept 4451 >>Accept The Key to Freedom
 step
     .goto Searing Gorge,40.01,48.33
-    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
     >>Kill |cRXP_ENEMY_Dark Iron Steamsmith|r. Loot |cRXP_LOOT_Smithing Tuyere|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
     >>Kill |cRXP_ENEMY_Dark Iron Taskmaster|r (JOB OPPORTUNITY: Culling the Competition)
-    .complete 7729,2
+    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
     .complete 7728,1
     .complete 7729,1
-    .mob Dark Iron Slaver
+    .complete 7729,2
     .mob Dark Iron Steamsmith
     .mob Dark Iron Taskmaster
+    .mob Dark Iron Slaver
 step
     .goto Searing Gorge,52.24,50.37
     >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
@@ -100,6 +79,15 @@ step
     .complete 7728,2
     .mob Dark Iron Lookout
 step
+    .goto Searing Gorge,65.59,62.17
+    >>Click |cRXP_PICK_Wooden Outhouse|r
+    .turnin 4451 >>Turn in The Key to Freedom
+    .accept 4449 >>Accept Caught!
+step
+    .goto Searing Gorge,63.14,61.34,0
+    >>Bring |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
+    +Caught!: part 2 done
+step
     .goto Searing Gorge,63.14,61.34
     >>Kill |cRXP_ENEMY_Dark Iron Geologist|r (Caught!)
     .complete 4449,1
@@ -109,18 +97,30 @@ step
     .goto Searing Gorge,65.59,62.17
     >>Click |cRXP_PICK_Wooden Outhouse|r
     .turnin 4449 >>Turn in Caught!
-    .turnin 4451 >>Turn in The Key to Freedom
     .accept 4450 >>Accept Ledger from Tanaris
 step
     .goto Searing Gorge,65.50,62.19
     >>Open |cRXP_PICK_Goodsteel Ledger|r. Loot |cRXP_LOOT_Goodsteel Ledger|r (Ledger from Tanaris)
     .complete 4450,1
 step
-    .goto Searing Gorge,68.28,45.59
+    .goto Searing Gorge,73.52,82.31
+    >>Kill |cRXP_ENEMY_Margol the Rager|r until you get |cRXP_LOOT_Margol's Horn|r, then use it to start the quest
+    .mob Margol the Rager
+    .collect 10000,1,3181
+    .use 10000
+    .accept 3181 >>Accept The Horn of the Beast
+    *The Horn of the Beast: keep it, you turn it in when you go to Mountaineer Pebblebitty in Loch Modan
+step
+    .goto Searing Gorge,62.43,71.03
     >>Kill |cRXP_ENEMY_Glassweb Spider|r. Loot |cRXP_LOOT_Solid Crystal Leg Shaft|r (Ledger from Tanaris)
     *Ledger from Tanaris: keep it, you turn it in when you go to Krinkle Goodsteel in Tanaris
     .complete 4450,2
     .mob Glassweb Spider
+step
+    .goto Searing Gorge,63.92,60.99
+    >>Talk to |cRXP_FRIENDLY_Dorius Stonetender|r
+    .accept 3367 >>Accept Suntara Stones
+    .target Dorius Stonetender
 step
     .goto Searing Gorge,74.47,19.44
     >>Dorius Escort (Suntara Stones)
@@ -134,8 +134,8 @@ step
 step
     .goto Searing Gorge,38.97,27.51
     >>Talk to |cRXP_FRIENDLY_Taskmaster Scrange|r
-    .turnin 7728 >>Turn in STOLEN: Smithing Tuyere and Lookout's Spyglass
     .turnin 7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
+    .turnin 7728 >>Turn in STOLEN: Smithing Tuyere and Lookout's Spyglass
     .target Taskmaster Scrange
 step
     .goto Searing Gorge,39.06,38.99
@@ -174,9 +174,9 @@ step
 step
     .goto Searing Gorge,38.58,27.81
     >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
-    .accept 7727 >>Accept Incendosaurs? Whateverosaur is More Like It
     .accept 7723 >>Accept Curse These Fat Fingers
     .accept 7724 >>Accept Fiery Menace!
+    .accept 7727 >>Accept Incendosaurs? Whateverosaur is More Like It
     .target Hansel Heavyhands
 step
     .goto Searing Gorge,48.46,26.48
@@ -223,11 +223,11 @@ step
     .isOnQuest 3372
 step
     .goto Searing Gorge,26.08,26.13
-    >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Prayer to Elune|r (Prayer to Elune)
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
+    >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Prayer to Elune|r (Prayer to Elune)
     *Prayer to Elune: keep it, you turn it in when you go to Astarii Starseeker in Darnassus
-    .complete 3378,1
     .complete 3452,1
+    .complete 3378,1
     .mob Twilight Fire Guard
     .mob Twilight Geomancer
     .mob Twilight Dark Shaman
@@ -273,20 +273,20 @@ step
     .target Squire Maltrake
     *Set Them Ablaze!: needed for quests in Blackrock Depths
 step
-    .goto Searing Gorge,33.30,54.48
+    .goto Searing Gorge,43.26,44.02
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
+    .complete 7723,1
+    .mob Heavy War Golem
+step
+    .goto Searing Gorge,50.07,54.74
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,4
+    .complete 3463,3
     .use 10515
 step
-    .goto Searing Gorge,35.67,60.68
+    .goto Searing Gorge,44.03,60.91
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,1
+    .complete 3463,2
     .use 10515
-step
-    .goto Searing Gorge,27.91,66.88
-    >>Kill |cRXP_ENEMY_Searing Lava Spider|r (Fiery Menace!)
-    .complete 7724,1
-    .mob Searing Lava Spider
 step
     .goto Searing Gorge,34.80,85.30
     >>Kill |cRXP_ENEMY_Overmaster Pyron|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
@@ -299,20 +299,20 @@ step
     *Only if you have done Abandoned Hope (4242)
     .isQuestTurnedIn 4242
 step
-    .goto Searing Gorge,44.03,60.91
+    .goto Searing Gorge,27.91,66.88
+    >>Kill |cRXP_ENEMY_Searing Lava Spider|r (Fiery Menace!)
+    .complete 7724,1
+    .mob Searing Lava Spider
+step
+    .goto Searing Gorge,35.67,60.68
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,2
+    .complete 3463,1
     .use 10515
 step
-    .goto Searing Gorge,50.07,54.74
+    .goto Searing Gorge,33.30,54.48
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,3
+    .complete 3463,4
     .use 10515
-step
-    .goto Searing Gorge,43.26,44.02
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
-    .complete 7723,1
-    .mob Heavy War Golem
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
@@ -339,9 +339,9 @@ step
 step
     .goto Searing Gorge,38.58,27.81
     >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
+    .turnin 7723 >>Turn in Curse These Fat Fingers
     .turnin 7727 >>Turn in Incendosaurs? Whateverosaur is More Like It
     .turnin 7724 >>Turn in Fiery Menace!
-    .turnin 7723 >>Turn in Curse These Fat Fingers
     .target Hansel Heavyhands
 step
     .goto Searing Gorge,37.74,26.56

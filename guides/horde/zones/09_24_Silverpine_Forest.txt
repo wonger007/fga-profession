@@ -13,17 +13,11 @@ step
     *A Husband's Revenge: level 17, from Raleigh Andrean in Undercity
     *Thule Ravenclaw: from Bethor Iceshard in Undercity
     +On my way
-step << Undead
-    .goto Silverpine Forest,43.42,41.68
-    >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r
-    .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
-    .accept 6321 >>Accept Supplying the Sepulcher << Undead
-    .target Deathguard Podrig
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .accept 428 >>Accept Lost Deathstalkers
     .accept 437 >>Accept The Dead Fields
+    .accept 428 >>Accept Lost Deathstalkers
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.98,40.93
@@ -119,18 +113,11 @@ step
     .turnin 477 >>Turn in Border Crossings
     .accept 478 >>Accept Maps and Runes
 step << Undead
-    .goto Silverpine Forest,45.62,42.60
-    >>Talk to |cRXP_FRIENDLY_Karos Razok|r
-    .turnin 6321 >>Turn in Supplying the Sepulcher << Undead
-    .accept 6323 >>Accept Ride to the Undercity << Undead
-    .target Karos Razok
-    *Ride to the Undercity: keep it, you turn it in when you go to Gordon Wendham in Undercity
-step
-    .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .turnin 478 >>Turn in Maps and Runes
-    .accept 481 >>Accept Dalar's Analysis
-    .target Shadow Priest Allister
+    .goto Silverpine Forest,43.42,41.68
+    >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r
+    .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
+    .accept 6321 >>Accept Supplying the Sepulcher << Undead
+    .target Deathguard Podrig
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
@@ -138,11 +125,24 @@ step
     .accept 91921 >>Accept Return to Quinn (Again)
     .target Apothecary Renferrel
 step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    .turnin 478 >>Turn in Maps and Runes
+    .accept 481 >>Accept Dalar's Analysis
+    .target Shadow Priest Allister
+step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .turnin 422 >>Turn in Arugal's Folly
     .accept 423 >>Accept Arugal's Folly
     .target Dalar Dawnweaver
+step << Undead
+    .goto Silverpine Forest,45.62,42.60
+    >>Talk to |cRXP_FRIENDLY_Karos Razok|r
+    .turnin 6321 >>Turn in Supplying the Sepulcher << Undead
+    .accept 6323 >>Accept Ride to the Undercity << Undead
+    .target Karos Razok
+    *Ride to the Undercity: keep it, you turn it in when you go to Gordon Wendham in Undercity
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r
@@ -200,35 +200,10 @@ step
     .accept 479 >>Accept Ambermill Investigations
     .target Shadow Priest Allister
 step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .turnin -446,1 >>Turn in Thule Ravenclaw if you have it
-    .target Apothecary Renferrel
-    .isOnQuest 446
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .accept 448 >>Accept Report to Hadrec
-    .target Apothecary Renferrel
-    *Only if you have done Thule Ravenclaw (446, starts in Undercity)
-    .isQuestTurnedIn 446
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .accept 1359 >>Accept Zinge's Delivery
-    .target Apothecary Renferrel
-    *Zinge's Delivery: keep it, you turn it in when you go to Apothecary Zinge in Undercity
-step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .accept 438 >>Accept The Decrepit Ferry
     .target High Executor Hadrec
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .turnin 448 >>Turn in Report to Hadrec
-    .target High Executor Hadrec
-    .isOnQuest 448
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
@@ -298,10 +273,6 @@ step
     .accept 452 >>Accept Pyrewood Ambush
     .target Deathstalker Faerleia
 step
-    .goto Silverpine Forest,42.98,73.18
-    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
-    .complete 450,1
-step
     .goto Silverpine Forest,46.50,74.03
     >>Kill |cRXP_ENEMY_Councilman Smithers|r, |cRXP_ENEMY_Councilman Thatcher|r or |cRXP_ENEMY_Councilman Hendricks|r (elite, bring help) (Pyrewood Ambush)
     >>Kill |cRXP_ENEMY_Pyrewood Sentry|r, |cRXP_ENEMY_Pyrewood Watcher|r or |cRXP_ENEMY_Pyrewood Elder|r (elite, bring help). Loot |cRXP_LOOT_Pyrewood Shackle|r (Arugal's Folly)
@@ -317,10 +288,25 @@ step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .turnin 443 >>Turn in Rot Hide Ichor
-    .turnin 450 >>Turn in A Recipe For Death
+    .turnin -446,1 >>Turn in Thule Ravenclaw if you have it
     .accept 444 >>Accept Rot Hide Origins
+    .accept 1359 >>Accept Zinge's Delivery
     .target Apothecary Renferrel
     *Rot Hide Origins: keep it, you turn it in when you go to Bethor Iceshard in Undercity
+    *Zinge's Delivery: keep it, you turn it in when you go to Apothecary Zinge in Undercity
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .accept 448 >>Accept Report to Hadrec
+    .target Apothecary Renferrel
+    *Only if you have done Thule Ravenclaw (446, starts in Undercity)
+    .isQuestTurnedIn 446
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    .turnin 448 >>Turn in Report to Hadrec
+    .target High Executor Hadrec
+    .isOnQuest 448
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
@@ -337,6 +323,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Deathstalker Faerleia|r
     .turnin 452 >>Turn in Pyrewood Ambush
     .target Deathstalker Faerleia
+step
+    .goto Silverpine Forest,42.98,73.18
+    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
+    .complete 450,1
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
@@ -362,15 +352,46 @@ step
     .accept 95981 >>Accept Watching the Roads
     .target Shadow Priest Allister
 step
-    .goto Silverpine Forest,67.87,24.85
-    >>Click |cRXP_PICK_Shallow Grave|r
-    .accept 461 >>Accept The Hidden Niche
+    .goto Silverpine Forest,43.40,41.20
+    >>Click |cRXP_PICK_Arcane Secrets|r
+    .accept 79096 >>Accept Ataeric: On Arcane Curiosities
 step
-    .goto Silverpine Forest,65.36,24.81
-    >>Click |cRXP_PICK_Dusty Shelf|r
-    .turnin 461 >>Turn in The Hidden Niche
-    .accept 491 >>Accept Wand to Bethor
-    *Wand to Bethor: keep it, you turn it in when you go to Bethor Iceshard in Undercity
+    .goto Silverpine Forest,43.40,41.20
+    >>Open |cRXP_PICK_Arcane Secrets|r. Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (Ataeric: On Arcane Curiosities)
+    *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 79096,1
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .turnin 450 >>Turn in A Recipe For Death
+    .accept 451 >>Accept A Recipe For Death
+    .target Apothecary Renferrel
+    *A Recipe For Death: needed for quests in Ruins of Lordaeron
+step
+    .goto Silverpine Forest,45.05,84.86
+    >>Kill |cRXP_ENEMY_Valdred Moray|r. Loot |cRXP_LOOT_Valdred's Hands|r (A Husband's Revenge)
+    *A Husband's Revenge: keep it, you turn it in when you go to Raleigh Andrean in Undercity
+    .complete 530,1
+    .mob Valdred Moray
+    .isOnQuest 530
+step
+    .goto Silverpine Forest,45.96,85.77
+    >>Kill |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
+    >>Kill |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
+    .complete 98299,2
+    .complete 98299,1
+    .mob Sickly Refugee
+    .mob Haggard Refugee
+step
+    .goto Silverpine Forest,61.92,77.05
+    >>Kill |cRXP_ENEMY_Dalaran Watcher|r (Watching the Roads)
+    .complete 95981,1
+    .mob Dalaran Watcher
+step
+    .goto Silverpine Forest,64.56,75.45
+    >>Kill |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
+    .complete 95981,2
+    .mob Dalaran Wizard
 step
     .goto Silverpine Forest,63.50,63.20
     >>Click |cRXP_PICK_Dalaran Digest|r
@@ -381,45 +402,34 @@ step
     *The Dalaran Digest: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete 78127,1
 step
-    .goto Silverpine Forest,64.56,75.45
-    >>Kill |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
-    .complete 95981,2
-    .mob Dalaran Wizard
+    .goto Silverpine Forest,72.00,36.80
+    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
+    .complete 451,1
+    .mob Lake Skulker
+    .mob Elder Lake Skulker
 step
-    .goto Silverpine Forest,61.92,77.05
-    >>Kill |cRXP_ENEMY_Dalaran Watcher|r (Watching the Roads)
-    .complete 95981,1
-    .mob Dalaran Watcher
+    .goto Silverpine Forest,78.50,31.08
+    >>Kill |cRXP_ENEMY_Vile Fin Tidecaller|r or |cRXP_ENEMY_Vile Fin Shorecreeper|r. Loot |cRXP_LOOT_Hardened Tumor|r (A Recipe For Death)
+    .complete 451,3
+    .mob Vile Fin Tidecaller
+    .mob Vile Fin Shorecreeper
 step
-    .goto Silverpine Forest,46.08,85.63
-    >>Kill |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
-    >>Kill |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
-    .complete 98299,1
-    .complete 98299,2
-    .mob Haggard Refugee
-    .mob Sickly Refugee
+    .goto Silverpine Forest,76.96,24.73
+    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
+    *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
+    .complete 451,2
+    .mob Lake Creeper
+    .mob Elder Lake Creeper
 step
-    .goto Silverpine Forest,45.05,84.86
-    >>Kill |cRXP_ENEMY_Valdred Moray|r. Loot |cRXP_LOOT_Valdred's Hands|r (A Husband's Revenge)
-    *A Husband's Revenge: keep it, you turn it in when you go to Raleigh Andrean in Undercity
-    .complete 530,1
-    .mob Valdred Moray
-    .isOnQuest 530
+    .goto Silverpine Forest,67.87,24.85
+    >>Click |cRXP_PICK_Shallow Grave|r
+    .accept 461 >>Accept The Hidden Niche
 step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .accept 451 >>Accept A Recipe For Death
-    .target Apothecary Renferrel
-    *A Recipe For Death: needed for quests in Ruins of Lordaeron
-step
-    .goto Silverpine Forest,43.40,41.20
-    >>Click |cRXP_PICK_Arcane Secrets|r
-    .accept 79096 >>Accept Ataeric: On Arcane Curiosities
-step
-    .goto Silverpine Forest,43.40,41.20
-    >>Open |cRXP_PICK_Arcane Secrets|r. Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (Ataeric: On Arcane Curiosities)
-    *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79096,1
+    .goto Silverpine Forest,65.36,24.81
+    >>Click |cRXP_PICK_Dusty Shelf|r
+    .turnin 461 >>Turn in The Hidden Niche
+    .accept 491 >>Accept Wand to Bethor
+    *Wand to Bethor: keep it, you turn it in when you go to Bethor Iceshard in Undercity
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
@@ -443,21 +453,21 @@ step
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .accept 1098 >>Accept Deathstalkers in Shadowfang
-    .target High Executor Hadrec
-    *Deathstalkers in Shadowfang: keep it, you turn it in when you go to Deathstalker Vincent in Shadowfang Keep
-    *Deathstalkers in Shadowfang: needed for quests in Shadowfang Keep
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .accept 442 >>Accept Assault on Fenris Isle
     .target High Executor Hadrec
     .isQuestTurnedIn 448
 step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    .accept 1098 >>Accept Deathstalkers in Shadowfang
+    .target High Executor Hadrec
+    *Deathstalkers in Shadowfang: keep it, you turn it in when you go to Deathstalker Vincent in Shadowfang Keep
+    *Deathstalkers in Shadowfang: a quest of Shadowfang Keep, done there or close by
+step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .accept 516 >>Accept Beren's Peril
     .accept 480 >>Accept The Weaver
+    .accept 516 >>Accept Beren's Peril
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,65.71,23.67
@@ -465,25 +475,6 @@ step
     .complete 442,1
     .mob Thule Ravenclaw
     .isOnQuest 442
-step
-    .goto Silverpine Forest,76.96,24.73
-    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
-    .complete 451,2
-    .mob Lake Creeper
-    .mob Elder Lake Creeper
-step
-    .goto Silverpine Forest,78.50,31.08
-    >>Kill |cRXP_ENEMY_Vile Fin Tidecaller|r or |cRXP_ENEMY_Vile Fin Shorecreeper|r. Loot |cRXP_LOOT_Hardened Tumor|r (A Recipe For Death)
-    .complete 451,3
-    .mob Vile Fin Tidecaller
-    .mob Vile Fin Shorecreeper
-step
-    .goto Silverpine Forest,72.00,36.80
-    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
-    *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
-    .complete 451,1
-    .mob Lake Skulker
-    .mob Elder Lake Skulker
 step
     .goto Silverpine Forest,63.40,64.27
     >>Kill |cRXP_ENEMY_Archmage Ataeric|r. Loot |cRXP_LOOT_Ataeric's Staff|r (The Weaver)

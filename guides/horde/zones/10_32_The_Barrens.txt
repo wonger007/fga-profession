@@ -5,7 +5,7 @@
 << Horde
 #name 10-32 The Barrens (H)
 #displayname 10-32 The Barrens
-#next 30-48 Desolace (H)
+#next 32-60 Dustwallow Marsh (H)
 
 step
     .goto The Barrens,62.34,20.07,0
@@ -52,22 +52,22 @@ step
     .turnin -860,1 >>Turn in Sergra Darkthorn if you have it
     .accept 844 >>Accept Plainstrider Menace
     .target Sergra Darkthorn
+step
+    .goto The Barrens,51.93,30.32
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r
+    .accept 869 >>Accept Raptor Thieves
+    .target Gazrog
+step
+    .goto The Barrens,52.76,28.20
+    >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
+    .complete 844,1
+    .mob Greater Plainstrider
 step << Orc/Troll
     .goto The Barrens,52.62,29.84
     >>Talk to |cRXP_FRIENDLY_Zargh|r
     .turnin -6386,1 >>Turn in Return to the Crossroads if you have it << Orc/Troll
     .accept 6365 >>Accept Meats to Orgrimmar << Orc/Troll
     .target Zargh
-step
-    .goto The Barrens,52.76,28.20
-    >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
-    .complete 844,1
-    .mob Greater Plainstrider
-step
-    .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r
-    .accept 869 >>Accept Raptor Thieves
-    .target Gazrog
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -449,7 +449,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
-    *Deviate Hides: needed for quests in Wailing Caverns
+    *Deviate Hides: a quest of Wailing Caverns, done there or close by
 step
     .goto The Barrens,47.41,33.39
     >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
@@ -558,7 +558,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
     .accept 959 >>Accept Trouble at the Docks
     .target Crane Operator Bigglefuzz
-    *Trouble at the Docks: needed for quests in Wailing Caverns
+    *Trouble at the Docks: a quest of Wailing Caverns, done there or close by
 step
     .goto The Barrens,62.59,37.47
     >>Click |cRXP_PICK_WANTED|r
@@ -601,20 +601,10 @@ step
     .complete 962,1
     .isOnQuest 962
 step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
-step
     .goto The Barrens,45.34,28.41
     >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
     .accept 851 >>Accept Verog the Dervish
     .target Regthar Deathgate
-step
-    .goto The Barrens,39.16,12.17
-    >>Kill |cRXP_ENEMY_Serena Bloodfeather|r. Loot |cRXP_LOOT_Serena's Head|r (Serena Bloodfeather)
-    .complete 876,1
-    .mob Serena Bloodfeather
 step
     .goto The Barrens,43.77,12.17
     >>Talk to |cRXP_FRIENDLY_Vrang Wildgore|r
@@ -633,19 +623,6 @@ step
     .turnin 6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
     .accept 6543 >>Accept The Warsong Reports
-    .target Kadrak
-step
-    .goto The Barrens,48.12,5.42,0
-    >>Get |cRXP_LOOT_Warsong Outrider Update|r. Check the quest log for where (The Warsong Reports)
-    >>Get |cRXP_LOOT_Warsong Runner Update|r. Check the quest log for where (The Warsong Reports)
-    >>Get |cRXP_LOOT_Warsong Scout Update|r. Check the quest log for where (The Warsong Reports)
-    .complete 6543,3
-    .complete 6543,2
-    .complete 6543,1
-step
-    .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
-    .turnin 6543 >>Turn in The Warsong Reports
     .target Kadrak
 step
     .goto The Barrens,61.06,3.95
@@ -686,13 +663,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Gazrog|r
     .accept 3281 >>Accept Stolen Silver
     .target Gazrog
-step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
-    .turnin 876 >>Turn in Serena Bloodfeather
-    .accept 1060 >>Accept Letter to Jin'Zil
-    .target Darsok Swiftdagger
-    *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
 step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r
@@ -747,11 +717,6 @@ step
     +The Guns of Northwatch: part 1 done
     .mob Captain Fairmount
 step
-    .goto The Barrens,61.96,54.96
-    >>Talk to |cRXP_FRIENDLY_Gilthares Firebough|r
-    .accept 898 >>Accept Free From the Hold
-    .target Gilthares Firebough
-step
     .goto The Barrens,63.18,56.64
     >>Kill |cRXP_ENEMY_Cannoneer Smythe|r (The Guns of Northwatch)
     .complete 891,1
@@ -760,46 +725,27 @@ step
     .complete 891,4
     .mob Cannoneer Smythe
 step
-    .goto The Barrens,65.32,39.24
-    >>Kill |cRXP_ENEMY_Bruuz|r (elite, bring help). Loot |cRXP_LOOT_Bruuz's Dorsal Fin|r (WANTED: Bruuz)
-    .complete 92706,1
-    .mob Bruuz
+    .goto The Barrens,61.96,54.96
+    >>Talk to |cRXP_FRIENDLY_Gilthares Firebough|r
+    .accept 898 >>Accept Free From the Hold
+    .target Gilthares Firebough
 step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
-    .turnin 896 >>Turn in Miner's Fortune
-    .target Wharfmaster Dizzywig
+    .goto The Barrens,62.27,39.09
+    >>Escort Gilthares Firebough back to Ratchet (Free From the Hold)
+    .complete 898,1
 step
-    .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
-    .turnin 959 >>Turn in Trouble at the Docks
-    .target Crane Operator Bigglefuzz
-step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
-    .turnin 863 >>Turn in The Escape
-    .target Sputtervalve
+    .goto The Barrens,62.29,39.03
+    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r
+    .turnin 898 >>Turn in Free From the Hold
+    .turnin 891 >>Turn in The Guns of Northwatch
+    .target Captain Thalo'thas Brightsun
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 865 >>Turn in Raptor Horns
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
-    *Smart Drinks: needed for quests in Wailing Caverns
-step
-    .goto The Barrens,62.70,36.30
-    >>Click |cRXP_PICK_Goblin Tome|r
-    .accept 79097 >>Accept Baxtan: On Destructive Magics
-step
-    .goto The Barrens,62.70,36.30
-    >>Open |cRXP_PICK_Goblin Tome|r. Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Baxtan: On Destructive Magics)
-    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79097,1
-step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin 92706 >>Turn in WANTED: Bruuz
-    .target Gazlowe
+    *Smart Drinks: a quest of Wailing Caverns, done there or close by
 step
     .goto The Barrens,61.72,33.07
     >>Kill |cRXP_ENEMY_Savannah Matriarch|r or |cRXP_ENEMY_Savannah Patriarch|r. Loot |cRXP_LOOT_Savannah Lion Hide|r (Bruised Pride and Lion Hides)
@@ -829,6 +775,11 @@ step
     .turnin 851 >>Turn in Verog the Dervish
     .accept 852 >>Accept Hezrul Bloodmark
     .target Regthar Deathgate
+step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    .complete 959,1
+    .mob Mad Magglish
 step
     .goto The Barrens,46.04,41.14
     >>Kill |cRXP_ENEMY_Hezrul Bloodmark|r. Loot |cRXP_LOOT_Hezrul's Head|r (Hezrul Bloodmark)
@@ -887,6 +838,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Walton|r
     .turnin 95508 >>Turn in Unwelcome Guests
     .target Walton
+step
+    .goto The Barrens,39.16,12.17
+    >>Kill |cRXP_ENEMY_Serena Bloodfeather|r. Loot |cRXP_LOOT_Serena's Head|r (Serena Bloodfeather)
+    .complete 876,1
+    .mob Serena Bloodfeather
 step
     .goto The Barrens,35.19,27.76
     >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
@@ -949,25 +905,56 @@ step
     .complete 95774,1
     .mob Razormane Raider
 step
-    .goto The Barrens,62.27,39.09
-    >>Escort Gilthares Firebough back to Ratchet (Free From the Hold)
-    .complete 898,1
-step
-    .goto The Barrens,62.29,39.03
-    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r
-    .turnin 891 >>Turn in The Guns of Northwatch
-    .turnin 898 >>Turn in Free From the Hold
-    .target Captain Thalo'thas Brightsun
-step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 1491 >>Turn in Smart Drinks
     .target Mebok Mizzyrix
 step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .turnin 896 >>Turn in Miner's Fortune
+    .target Wharfmaster Dizzywig
+step
+    .goto The Barrens,65.32,39.24
+    >>Kill |cRXP_ENEMY_Bruuz|r (elite, bring help). Loot |cRXP_LOOT_Bruuz's Dorsal Fin|r (WANTED: Bruuz)
+    .complete 92706,1
+    .mob Bruuz
+step
+    .goto The Barrens,63.09,37.61
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    .turnin 959 >>Turn in Trouble at the Docks
+    .target Crane Operator Bigglefuzz
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin 863 >>Turn in The Escape
+    .target Sputtervalve
+step
+    .goto The Barrens,62.70,36.30
+    >>Click |cRXP_PICK_Goblin Tome|r
+    .accept 79097 >>Accept Baxtan: On Destructive Magics
+step
+    .goto The Barrens,62.70,36.30
+    >>Open |cRXP_PICK_Goblin Tome|r. Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Baxtan: On Destructive Magics)
+    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 79097,1
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 92706 >>Turn in WANTED: Bruuz
+    .target Gazlowe
+step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r
     .turnin 95774 >>Turn in Her Name Is Olgra
     .target Mankrik
+step
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    .turnin 876 >>Turn in Serena Bloodfeather
+    .accept 1060 >>Accept Letter to Jin'Zil
+    .target Darsok Swiftdagger
+    *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
 step
     .goto The Barrens,51.93,30.32
     >>Talk to |cRXP_FRIENDLY_Gazrog|r
@@ -1034,6 +1021,13 @@ step
     .accept 5052 >>Accept Blood Shards of Agamaggan
     .target Mangletooth
 step
+    .goto The Barrens,51.33,55.16
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
+    .complete 5052,1
+    .mob Bristleback Thornweaver
+    .mob Bristleback Hunter
+    .mob Bristleback Geomancer
+step
     .goto The Barrens,47.87,70.86
     >>Open |cRXP_PICK_Silithid Mound|r. Loot |cRXP_LOOT_Silithid Egg|r (Egg Hunt)
     .complete 868,1
@@ -1070,11 +1064,9 @@ step
     >>Kill |cRXP_ENEMY_Bael'dun Foreman|r (Gann's Reclamation)
     >>Kill |cRXP_ENEMY_Bael'dun Excavator|r (Gann's Reclamation)
     >>Kill |cRXP_ENEMY_Prospector Khazgorm|r. Loot |cRXP_LOOT_Khazgorm's Journal|r (Gann's Reclamation)
-    >>Open |cRXP_PICK_Copper Vein|r or |cRXP_PICK_Tin Vein|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
     .complete 843,1
     .complete 843,2
     .complete 843,3
-    .complete 5052,1
     .mob Bael'dun Foreman
     .mob Bael'dun Excavator
     .mob Prospector Khazgorm
@@ -1094,15 +1086,15 @@ step
     .accept 79007 >>Accept ... and that note you found
     *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in Westfall
 step
-    .goto The Barrens,44.62,59.27
-    >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r
-    .turnin 97250 >>Turn in Wrongly Blamed, Justly Corrected
-    .target Grunt Logmar
-step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
     .turnin 5052 >>Turn in Blood Shards of Agamaggan
     .target Mangletooth
+step
+    .goto The Barrens,44.62,59.27
+    >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r
+    .turnin 97250 >>Turn in Wrongly Blamed, Justly Corrected
+    .target Grunt Logmar
 step
     .goto The Barrens,51.07,29.63
     >>Talk to |cRXP_FRIENDLY_Korran|r
@@ -1327,16 +1319,6 @@ step
     .accept 3514 >>Accept Horde Presence
     .target Kadrak
 step
-    .goto Stonetalon Mountains,29.71,16.91
-    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help) (Horde Presence)
-    .complete 3514,1
-    .use 10622
-    .mob Rynthariel the Keymaster
-step
-    .goto Stonetalon Mountains,53.35,72.63
-    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
-    .complete 1069,1
-step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
     .accept 1153 >>Accept A New Ore Sample
@@ -1360,7 +1342,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
-    *A Host of Evil: needed for quests in Razorfen Downs
+    *A Host of Evil: a quest of Razorfen Downs, done there or close by
 step
     .goto The Barrens,47.05,91.74
     >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
@@ -1404,9 +1386,35 @@ step
     .turnin 1153 >>Turn in A New Ore Sample
     .target Tatternack Steelforge
 step
+    .goto Stonetalon Mountains,53.35,72.63
+    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
+    .complete 1069,1
+step
+    .goto Stonetalon Mountains,29.71,16.91
+    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). The quest gives you an item for this (Horde Presence)
+    .complete 3514,1
+    .use 10622
+    .mob Rynthariel the Keymaster
+step
+    .goto Ashenvale,12.22,34.22
+    >>Get |cRXP_LOOT_Warsong Runner Update|r from |cRXP_FRIENDLY_Warsong Runner|r. You may have to buy it or do something for it (The Warsong Reports)
+    .complete 6543,2
+    .target Warsong Runner
+step
+    .goto Ashenvale,81.83,53.51
+    >>Get |cRXP_LOOT_Warsong Outrider Update|r from |cRXP_FRIENDLY_Warsong Outrider|r. You may have to buy it or do something for it (The Warsong Reports)
+    .complete 6543,3
+    .target Warsong Outrider
+step
+    .goto Ashenvale,71.05,68.36
+    >>Get |cRXP_LOOT_Warsong Scout Update|r from |cRXP_FRIENDLY_Warsong Scout|r. You may have to buy it or do something for it (The Warsong Reports)
+    .complete 6543,1
+    .target Warsong Scout
+step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r
     .turnin 3514 >>Turn in Horde Presence
+    .turnin 6543 >>Turn in The Warsong Reports
     .target Kadrak
 step
     .goto The Barrens,45.34,28.41

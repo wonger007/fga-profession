@@ -9,6 +9,7 @@
 step
     .goto Stranglethorn Vale,26.95,77.21,0
     >>|cRXP_WARN_The quests for The Drowned City open between level 32 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
+    *Bring Jungle Remedy for Bad Medicine
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,26.95,77.21
@@ -23,19 +24,16 @@ step
     .accept 204 >>Accept Bad Medicine
     .target Sergeant Yohwa
 step
+    .goto Stranglethorn Vale,44.10,9.54,0
+    >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    .complete 204,1
+step
     .goto Stranglethorn Vale,44.10,9.54
     >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
     >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
     .complete 204,2
     .complete 203,1
     .mob Kurzen Jungle Fighter
-step
-    .goto Stranglethorn Vale,46.94,7.29
-    >>Kill |cRXP_ENEMY_Kurzen Headshrinker|r, |cRXP_ENEMY_Kurzen Witch Doctor|r or |cRXP_ENEMY_Kurzen Medicine Man|r. Loot |cRXP_LOOT_Jungle Remedy|r (Bad Medicine)
-    .complete 204,1
-    .mob Kurzen Headshrinker
-    .mob Kurzen Witch Doctor
-    .mob Kurzen Medicine Man
 step
     .goto Stranglethorn Vale,38.02,3.33
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r

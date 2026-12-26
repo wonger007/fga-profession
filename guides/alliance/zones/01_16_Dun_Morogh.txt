@@ -5,7 +5,7 @@
 << Alliance
 #name 01-16 Dun Morogh (A)
 #displayname 1-16 Dun Morogh
-#next 12-26 Redridge Mountains (A)
+#next 10-22 Loch Modan (A)
 
 step
     .goto Dun Morogh,29.71,71.25,0
@@ -13,25 +13,20 @@ step
     *Fishin' Time: level 9, from Gilbert Gray in Stormwind City
     +On my way
 step
-    .goto Dun Morogh,30.19,45.53
-    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
-    .accept 310 >>Accept Bitter Rivals
-    .target Marleth Barleybrew
+    .goto Dun Morogh,29.93,71.20
+    >>Talk to |cRXP_FRIENDLY_Sten Stoutarm|r
+    .accept 179 >>Accept Dwarven Outfitters
+    .target Sten Stoutarm
 step
     .goto Dun Morogh,28.55,67.64
     >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
     .accept 3361 >>Accept A Refugee's Quandary
     .target Felix Whindlebolt
 step
-    .goto Dun Morogh,29.93,71.20
-    >>Talk to |cRXP_FRIENDLY_Sten Stoutarm|r
-    .accept 179 >>Accept Dwarven Outfitters
-    .target Sten Stoutarm
-step
-    .goto Dun Morogh,25.08,75.71
-    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .accept 182 >>Accept The Troll Cave
-    .target Grelin Whitebeard
+    .goto Dun Morogh,22.60,71.43
+    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
+    .accept 183 >>Accept The Boar Hunter
+    .target Talin Keeneye
 step
     .goto Dun Morogh,20.88,76.07
     >>Open |cRXP_PICK_Felix's Box|r. Loot |cRXP_LOOT_Felix's Box|r (A Refugee's Quandary)
@@ -40,6 +35,11 @@ step
     .goto Dun Morogh,22.78,80.00
     >>Open |cRXP_PICK_Felix's Chest|r. Loot |cRXP_LOOT_Felix's Chest|r (A Refugee's Quandary)
     .complete 3361,2
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .accept 182 >>Accept The Troll Cave
+    .target Grelin Whitebeard
 step
     .goto Dun Morogh,26.33,79.28
     >>Open |cRXP_PICK_Felix's Bucket of Bolts|r. Loot |cRXP_LOOT_Felix's Bucket of Bolts|r (A Refugee's Quandary)
@@ -71,11 +71,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
     .turnin 3361 >>Turn in A Refugee's Quandary
     .target Felix Whindlebolt
-step
-    .goto Dun Morogh,22.60,71.43
-    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
-    .accept 183 >>Accept The Boar Hunter
-    .target Talin Keeneye
 step
     .goto Dun Morogh,21.92,70.12
     >>Kill |cRXP_ENEMY_Small Crag Boar|r (The Boar Hunter)
@@ -133,19 +128,10 @@ step
     .accept 2160 >>Accept Supplies to Tannok
     .target Hands Springsprocket
 step
-    .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
-    .turnin 420 >>Turn in Senir's Observations
-    .target Senir Whitebeard
-step
-    .goto Dun Morogh,47.22,52.19
-    >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r
-    .turnin 2160 >>Turn in Supplies to Tannok
-    .target Tannok Frosthammer
-step
-    .goto Dun Morogh,47.72,52.70
-    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
-    .turnin 310 >>Turn in Bitter Rivals
+    .goto Dun Morogh,30.19,45.53
+    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
+    .accept 310 >>Accept Bitter Rivals
+    .target Marleth Barleybrew
 step
     .goto Dun Morogh,49.43,48.41
     >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
@@ -161,6 +147,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
     .accept 400 >>Accept Tools for Steelgrill
     .target Tharek Blackstone
+step
+    .goto Dun Morogh,47.22,52.19
+    >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r
+    .turnin 2160 >>Turn in Supplies to Tannok
+    .target Tannok Frosthammer
+step
+    .goto Dun Morogh,47.72,52.70
+    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
+    .turnin 310 >>Turn in Bitter Rivals
+step
+    .goto Dun Morogh,46.73,53.83
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    .turnin 420 >>Turn in Senir's Observations
+    .target Senir Whitebeard
 step
     .goto Dun Morogh,47.38,61.23
     >>Kill |cRXP_ENEMY_Crag Boar|r or |cRXP_ENEMY_Large Crag Boar|r. Loot |cRXP_LOOT_Chunk of Boar Meat|r (Stocking Jetsteam)
@@ -658,7 +658,7 @@ step
     .turnin -2923,1 >>Turn in Tinkmaster Overspark if you have it
     .accept 2922 >>Accept Save Techbot's Brain!
     .target Tinkmaster Overspark
-    *Save Techbot's Brain!: needed for quests in Gnomeregan
+    *Save Techbot's Brain!: a quest of Gnomeregan, done there or close by
 step
     .goto Dun Morogh,49.62,48.61
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r

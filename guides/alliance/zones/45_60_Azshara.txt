@@ -32,6 +32,11 @@ step
     .accept 89001 >>Accept Home on the Range
     .target Berdun Cliffbrew
 step
+    .goto Azshara,17.28,68.55
+    >>Kill |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    .complete 5535,2
+    .mob Highborne Lichling
+step
     .goto Azshara,19.24,60.89
     >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
     .complete 5536,3
@@ -74,12 +79,9 @@ step
     .mob Haldarr Trickster
     .mob Haldarr Satyr
 step
-    .goto Azshara,17.28,68.55
-    >>Kill |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    .goto Azshara,17.27,70.71
     >>Kill |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
-    .complete 5535,2
     .complete 5535,1
-    .mob Highborne Lichling
     .mob Highborne Apparition
 step
     .goto Azshara,12.60,77.36
@@ -120,10 +122,22 @@ step
     .accept 88821 >>Accept Making Contact
     .target Commander Truesong
 step
+    .goto Azshara,36.30,56.39
+    >>Kill |cRXP_ENEMY_Lord Sarthiss|r. Loot |cRXP_LOOT_Lord Sarthiss' Head|r (Preserving Eldarath)
+    .complete 88809,2
+    .mob Lord Sarthiss
+step
     .goto Azshara,36.91,53.17
     >>Open |cRXP_PICK_Rune of Beth'Amara|r. Loot |cRXP_LOOT_Rubbing: Rune of Beth'Amara|r (Arcane Runes)
     .complete 3449,1
     .isOnQuest 3449
+step
+    .goto Azshara,38.12,53.04
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Serpent Guard|r or |cRXP_ENEMY_Spitelash Myrmidon|r. Loot |cRXP_LOOT_Eldarath Relic|r (Preserving Eldarath)
+    .complete 88809,1
+    .mob Spitelash Siren
+    .mob Spitelash Serpent Guard
+    .mob Spitelash Myrmidon
 step
     .goto Azshara,39.36,55.48
     >>Open |cRXP_PICK_Rune of Markri|r. Loot |cRXP_LOOT_Rubbing: Rune of Markri|r (Arcane Runes)
@@ -162,26 +176,64 @@ step
     .turnin 86804 >>Turn in An Unlikely Source
     .accept 86925 >>Accept Toil and Trouble
 step
-    .goto Azshara,57.79,21.17
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .goto Azshara,58.46,20.90
     >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    .complete 86746,2
-    .complete 86746,3
     .complete 86746,1
-    .mob Legashi Rogue
-    .mob Legashi Hellcaller
     .mob Legashi Satyr
 step
+    .goto Azshara,64.22,17.72
+    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
+    .complete 86925,1
+    .mob Legashi Hellraiser
+    .mob Legashi Soulstealer
+    .mob Legashi Blackguard
+step
+    .goto Azshara,66.58,14.58
+    >>Talk to |cRXP_FRIENDLY_Graal|r
+    .accept 86796 >>Accept Later, Satyr
+    .target Graal
+step
+    .goto Azshara,62.67,17.89
+    >>Help Graal break out of Legashi Stronghold (Later, Satyr)
+    .complete 86796,1
+step
+    .goto Azshara,58.35,20.75
+    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .complete 86746,3
+    .mob Legashi Hellcaller
+step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin 86925 >>Turn in Toil and Trouble
+    .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
+step
+    .goto Azshara,57.79,21.17
+    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    .complete 86746,2
+    .mob Legashi Rogue
+step
+    .goto Azshara,59.62,22.75
+    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
+    .complete 86926,1
+step
+    .goto Azshara,61.45,25.10
+    >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
+    .complete 86926,2
+step
     .goto Azshara,57.90,29.10
-    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (Kim'jael Indeed!)
-    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Compass|r (Kim'jael Indeed!)
     >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Scope|r (Kim'jael Indeed!)
+    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Compass|r (Kim'jael Indeed!)
+    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (Kim'jael Indeed!)
     >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (Kim'jael Indeed!)
-    .complete 3601,3
-    .complete 3601,1
     .complete 3601,2
+    .complete 3601,1
+    .complete 3601,3
     .complete 3601,4
+step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
+    .accept 86927 >>Accept Running Firewater
 step
     .goto Azshara,53.45,21.82
     >>Talk to |cRXP_FRIENDLY_Kim'jael|r
@@ -241,6 +293,12 @@ step
     .target Ekkal
     *Report to Rageroar: needed for quests in Blackmaw Hold
 step
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    .turnin 86927 >>Turn in Running Firewater
+    .accept 86812 >>Accept Transmuted Tincture
+    .target Elder Bramblesnap
+step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
     .turnin 86752 >>Turn in Report to Rageroar
@@ -253,8 +311,16 @@ step
     .turnin 5534 >>Turn in Kim'jael's "Missing" Equipment
     .target Kim'jael
 step
+    .goto Azshara,57.12,19.33
+    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. The quest gives you an item for this (Transmuted Tincture)
+    .complete 86812,1
+    .use 235509
+    .mob Thunderhead Skystormer
+    .mob Mosshoof Courser
+step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
+    .turnin 86796 >>Turn in Later, Satyr
     .turnin 86791 >>Turn in Missing Blackmaw Scouts
     .accept 86777 >>Accept Master Feardred
     .accept 86792 >>Accept Thinning Their Forces
@@ -262,95 +328,29 @@ step
     *Master Feardred: needed for quests in Blackmaw Hold
     *Thinning Their Forces: needed for quests in Blackmaw Hold
 step
-    .goto Azshara,65.88,17.55
-    >>Kill |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
-    .complete 86792,3
-    .mob Legashi Blackguard
-step
-    .goto Azshara,66.58,14.58
-    >>Talk to |cRXP_FRIENDLY_Graal|r
-    .accept 86796 >>Accept Later, Satyr
-    .target Graal
-step
-    .goto Azshara,64.46,17.68
-    >>Kill |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
-    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
+    .goto Azshara,64.22,17.72
     >>Kill |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
-    .complete 86792,2
-    .complete 86925,1
+    >>Kill |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
+    >>Kill |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
     .complete 86792,1
-    .mob Legashi Soulstealer
+    .complete 86792,2
+    .complete 86792,3
     .mob Legashi Hellraiser
+    .mob Legashi Soulstealer
     .mob Legashi Blackguard
 step
-    .goto Azshara,62.67,17.89
-    >>Help Graal break out of Legashi Stronghold (Later, Satyr)
-    .complete 86796,1
-step
-    .goto Azshara,57.70,21.02
-    >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86925 >>Turn in Toil and Trouble
-    .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
-step
-    .goto Azshara,59.62,22.75
-    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
-    .complete 86926,1
-step
-    .goto Azshara,61.45,25.10
-    >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
+    .goto Azshara,61.72,25.42
     >>Kill |cRXP_ENEMY_Master Feardred|r. Loot |cRXP_LOOT_Feardred's Amulet|r (Master Feardred)
-    .complete 86926,2
     .complete 86777,1
     .mob Master Feardred
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86777 >>Turn in Master Feardred
     .turnin 86792 >>Turn in Thinning Their Forces
-    .turnin 86796 >>Turn in Later, Satyr
+    .turnin 86777 >>Turn in Master Feardred
     .accept 86797 >>Accept Return to Rageroar
     .target Korsa
     *Return to Rageroar: needed for quests in Blackmaw Hold
-step
-    .goto Azshara,57.70,21.02
-    >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
-    .accept 86927 >>Accept Running Firewater
-step
-    .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
-    .turnin 86927 >>Turn in Running Firewater
-    .accept 86812 >>Accept Transmuted Tincture
-    .target Elder Bramblesnap
-step
-    .goto Azshara,51.23,26.37
-    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r (Transmuted Tincture)
-    .complete 86812,1
-    .use 235509
-    .mob Thunderhead Skystormer
-    .mob Mosshoof Courser
-step
-    .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
-    .turnin 86812 >>Turn in Transmuted Tincture
-    .accept 86813 >>Accept Potential Panacea
-    .target Elder Bramblesnap
-step
-    .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
-    .turnin 86797 >>Turn in Return to Rageroar
-    .target Gatekeeper Rageroar
-step
-    .goto Azshara,45.27,22.34
-    >>Talk to |cRXP_FRIENDLY_Furze|r or do what the quest asks there (Potential Panacea)
-    .complete 86813,1
-    .use 235510
-    .target Furze
-step
-    .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
-    .turnin 86813 >>Turn in Potential Panacea
-    .target Elder Bramblesnap
 step
     .goto Azshara,68.10,29.38
     >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
@@ -380,15 +380,6 @@ step
     .isQuestTurnedIn 3449
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
-    .mob Cliff Thunderer
-    .mob Cliff Breaker
-    .mob Cliff Walker
-    .collect 243203,1,90813
-    .use 243203
-    .accept 90813 >>Accept Pay Dirt!
-step
-    .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
@@ -396,6 +387,15 @@ step
     .mob Cliff Breaker
     .mob Cliff Walker
     .isOnQuest 4201
+step
+    .goto Azshara,50.04,81.70
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
+    .mob Cliff Thunderer
+    .mob Cliff Breaker
+    .mob Cliff Walker
+    .collect 243203,1,90813
+    .use 243203
+    .accept 90813 >>Accept Pay Dirt!
 step
     .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
@@ -409,17 +409,27 @@ step
     .turnin 89037 >>Turn in Murloc Thieves
     .target Saria Fairmoon
 step
-    .goto Azshara,38.12,53.04
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Serpent Guard|r or |cRXP_ENEMY_Spitelash Myrmidon|r. Loot |cRXP_LOOT_Eldarath Relic|r (Preserving Eldarath)
-    .complete 88809,1
-    .mob Spitelash Siren
-    .mob Spitelash Serpent Guard
-    .mob Spitelash Myrmidon
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    .turnin 86812 >>Turn in Transmuted Tincture
+    .accept 86813 >>Accept Potential Panacea
+    .target Elder Bramblesnap
 step
-    .goto Azshara,36.30,56.39
-    >>Kill |cRXP_ENEMY_Lord Sarthiss|r. Loot |cRXP_LOOT_Lord Sarthiss' Head|r (Preserving Eldarath)
-    .complete 88809,2
-    .mob Lord Sarthiss
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .turnin 86797 >>Turn in Return to Rageroar
+    .target Gatekeeper Rageroar
+step
+    .goto Azshara,45.27,22.34
+    >>Talk to |cRXP_FRIENDLY_Furze|r or do what the quest asks there (Potential Panacea)
+    .complete 86813,1
+    .use 235510
+    .target Furze
+step
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    .turnin 86813 >>Turn in Potential Panacea
+    .target Elder Bramblesnap
 step
     .goto Azshara,12.60,77.36
     >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
@@ -445,6 +455,21 @@ step
     *Beneath Nordrassil: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
     *Beneath Nordrassil: needed for quests in Blackmaw Hold
 step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+    *A Lost Memento: a quest of Blackmaw Hold, done there or close by
+step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r. Loot |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    .complete 92070,1
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+step
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 92069 >>Accept Claws That Rend, Tusks that Gore
@@ -456,22 +481,15 @@ step
     .accept 89038 >>Accept A Monumental Task
     .target Saria Fairmoon
 step
+    .goto Azshara,71.20,89.47
+    >>Open |cRXP_PICK_Mark of the Queen|r. Loot |cRXP_LOOT_Mark of the Queen|r (A Monumental Task)
+    .complete 89038,1
+step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
     .accept 91877 >>Accept Demon Hunter's Hunter
     .target Loramus Thalipedes
     *Demon Hunter's Hunter: keep it, you turn it in when you go to Maerion Thaelemaches in Mount Hyjal
-step
-    .goto Azshara,71.20,89.47
-    >>Open |cRXP_PICK_Mark of the Queen|r. Loot |cRXP_LOOT_Mark of the Queen|r (A Monumental Task)
-    .complete 89038,1
-step
-    .goto Azshara,66.75,18.80
-    >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
-    .complete 86814,1
-    .use 235518
-    .target Prince Halanox
-    .isOnQuest 86814
 step
     .goto Azshara,50.56,42.70
     >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
@@ -496,35 +514,27 @@ step
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
-    .turnin 89470 >>Turn in Ill Tidings
     .turnin 88813 >>Turn in The Head of the Serpent
+    .turnin 89470 >>Turn in Ill Tidings
     .target Commander Truesong
 step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
-    .mob Legashi Slayer
-    .mob Legashi Satyr
-    .collect 249698,1,92070
-    .use 249698
-    .accept 92070 >>Accept A Lost Memento
-    *A Lost Memento: needed for quests in Blackmaw Hold
+    .goto Azshara,66.75,18.80
+    >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
+    .complete 86814,1
+    .use 235518
+    .target Prince Halanox
+    .isOnQuest 86814
 step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r. Loot |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
-    .complete 92070,1
-    .mob Legashi Slayer
-    .mob Legashi Satyr
+    .goto Azshara,43.17,18.09
+    >>Talk to |cRXP_FRIENDLY_Unele|r
+    .turnin 92070 >>Turn in A Lost Memento
+    .target Unele
 step
     .goto Azshara,41.31,20.10
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
     .accept 92066 >>Accept The Twin Bears
     .target Lorekeeper Nok
     *The Twin Bears: done inside Blackmaw Hold. Pick it up now, finish it with a group
-step
-    .goto Azshara,43.17,18.09
-    >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
-    .target Unele
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
@@ -554,7 +564,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Ekkal|r
     .accept 97327 >>Accept Blackmaw Pouches
     .target Ekkal
-    *Blackmaw Pouches: needed for quests in Blackmaw Hold
+    *Blackmaw Pouches: a quest of Blackmaw Hold, done there or close by
 step
     .goto Azshara,35.80,26.40
     >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
@@ -569,7 +579,7 @@ step
     .target Ekkal
 step
     .goto Azshara,60.82,66.35
-    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r again (The Demon Hunter)
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r or do what the quest asks there (The Demon Hunter)
     .complete 2744,1
     .target Loramus Thalipedes
     .isOnQuest 2744

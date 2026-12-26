@@ -5,7 +5,7 @@
 << Horde
 #name 10-50 Thunder Bluff (H)
 #displayname 10-50 Thunder Bluff
-#next 48-59 Felwood (H)
+#next 49-60 Burning Steppes (H)
 
 step
     .goto Thunder Bluff,27.20,24.40,0
@@ -106,12 +106,12 @@ step
     .goto Thunder Bluff,70.14,29.52
     >>Talk to |cRXP_FRIENDLY_Rahauro|r
     .turnin -5724,1 >>Turn in Returning the Lost Satchel if you have it
-    .accept 5723 >>Accept Testing an Enemy's Strength
     .accept 5722 >>Accept Searching for the Lost Satchel
+    .accept 5723 >>Accept Testing an Enemy's Strength
     .target Rahauro
     *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
-    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
     *Searching for the Lost Satchel: needed for quests in Ragefire Chasm
+    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
@@ -134,15 +134,15 @@ step
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
-    .target Apothecary Zamah
-    .isOnQuest 853
-step
-    .goto Thunder Bluff,22.81,20.89
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
     .turnin 1064 >>Turn in Forsaken Aid
     .target Apothecary Zamah
     .isOnQuest 1064
+step
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
+    .target Apothecary Zamah
+    .isOnQuest 853
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
@@ -201,18 +201,23 @@ step
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .turnin -6561,1 >>Turn in Blackfathom Villainy if you have it
     .turnin -95664,1 >>Turn in Elder Knowledge if you have it
     .target Bashana Runetotem
-    .isOnQuest 6561,95664
+    .isOnQuest 95664
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
     .accept 98823 >>Accept Earthen Echo
     .target Bashana Runetotem
-    *Earthen Echo: needed for quests in Excavation Site: Wetlands
+    *Earthen Echo: a quest of Excavation Site: Wetlands, done there or close by
     *Only if you have done Elder Knowledge (95664)
     .isQuestTurnedIn 95664
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin -6561,1 >>Turn in Blackfathom Villainy if you have it
+    .target Bashana Runetotem
+    .isOnQuest 6561
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
@@ -253,10 +258,9 @@ step
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
     .turnin -2967,1 >>Turn in Return to Thunder Bluff if you have it
     .target Nara Wildmane
-    .isOnQuest 92346,2967
+    .isOnQuest 2967
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
@@ -264,6 +268,12 @@ step
     .target Nara Wildmane
     *Only if you have done Return to Thunder Bluff (2967, starts in Tanaris)
     .isQuestTurnedIn 2967
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
+    .target Nara Wildmane
+    .isOnQuest 92346
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
@@ -292,13 +302,24 @@ step
     >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
     .accept 3762 >>Accept Assisting Arch Druid Runetotem
     .target Innkeeper Pala
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker
+    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin 2968 >>Turn in A Future Task
+    .target Sage Truthseeker
+    .isOnQuest 2968
 step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .turnin -2280,1 >>Turn in The Platinum Discs if you have it
-    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
     .target Sage Truthseeker
-    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    .isOnQuest 2280
 step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
@@ -306,12 +327,6 @@ step
     .target Sage Truthseeker
     *Only if you have done The Platinum Discs (2280)
     .isQuestTurnedIn 2280
-step
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .turnin 2968 >>Turn in A Future Task
-    .target Sage Truthseeker
-    .isOnQuest 2968
 step
     .goto Thunder Bluff,46.62,33.17
     >>Talk to |cRXP_FRIENDLY_Bena Winterhoof|r

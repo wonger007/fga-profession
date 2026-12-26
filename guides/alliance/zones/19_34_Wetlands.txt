@@ -5,7 +5,7 @@
 << Alliance
 #name 19-34 Wetlands (A)
 #displayname 19-34 Wetlands
-#next 34-45 Badlands (A)
+#next 28-44 Arathi Highlands (A)
 
 step
     .goto Wetlands,50.05,18.17,0
@@ -706,7 +706,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
-    *Horrors in the Highland: needed for quests in Excavation Site: Wetlands
+    *Horrors in the Highland: a quest of Excavation Site: Wetlands, done there or close by
 step
     .goto Wetlands,49.80,18.26
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r

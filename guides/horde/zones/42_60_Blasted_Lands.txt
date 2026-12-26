@@ -43,18 +43,18 @@ step
 step
     .goto Blasted Lands,46.60,20.60
     >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (A Boar's Vitality)
-    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (The Basilisk's Bite, A Boar's Vitality)
+    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (A Boar's Vitality, The Basilisk's Bite)
     .complete 2583,2
-    .complete 2601,1
     .complete 2583,3
+    .complete 2601,1
     .mob Scorpok Stinger
     .mob Deatheye
 step
     .goto Blasted Lands,50.22,36.86
-    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Vulture's Vigor, Snickerfang Jowls)
+    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls, Vulture's Vigor)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (The Decisive Striker, Snickerfang Jowls, A Boar's Vitality)
-    .complete 2603,2
     .complete 2581,1
+    .complete 2603,2
     .complete 2585,3
     .complete 2581,2
     .complete 2583,1
@@ -73,9 +73,9 @@ step
 step
     .goto Blasted Lands,50.55,14.20
     >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
-    .turnin 2585 >>Turn in The Decisive Striker
-    .turnin 2581 >>Turn in Snickerfang Jowls
     .turnin 2583 >>Turn in A Boar's Vitality
+    .turnin 2581 >>Turn in Snickerfang Jowls
+    .turnin 2585 >>Turn in The Decisive Striker
     .target Bloodmage Drazial
 step
     .goto Blasted Lands,50.64,14.30
@@ -101,11 +101,66 @@ step
     *Only if you have done The Burning Beast (81900, starts in Searing Gorge)
     .isQuestTurnedIn 81900
 step
-    .goto Blasted Lands,66.69,29.24
-    >>Kill |cRXP_ENEMY_Archmage Allistarj|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Allistarj|r (Uniting the Shattered Amulet)
-    .complete 3627,1
-    .mob Archmage Allistarj
+    .goto Blasted Lands,43.38,10.64
+    >>Go to |cRXP_PICK_Servant of Grol|r and do what the quest asks (The Stones That Bind Us)
+    .complete 2681,2
+    .target Servant of Grol
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,42.98,12.91
+    >>Kill |cRXP_ENEMY_Dreadmaul Ogre|r, |cRXP_ENEMY_Dreadmaul Ogre Mage|r or |cRXP_ENEMY_Dreadmaul Brute|r until you get |cRXP_LOOT_Carved Stone Trinket|r, then use it to start the quest
+    .mob Dreadmaul Ogre
+    .mob Dreadmaul Ogre Mage
+    .mob Dreadmaul Brute
+    .collect 280390,1,87451
+    .use 280390
+    .accept 87451 >>Accept Memories of Rockard
+    *Memories of Rockard: keep it, you turn it in when you go to Dispatch Commander Ruag in Swamp of Sorrows
+step
+    .goto Blasted Lands,42.57,13.01
+    >>Kill |cRXP_ENEMY_Grol the Destroyer|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Grol|r (Uniting the Shattered Amulet)
+    .complete 3627,2
+    .mob Grol the Destroyer
     .isOnQuest 3627
+step
+    .goto Blasted Lands,40.75,29.97
+    >>Kill |cRXP_ENEMY_Lady Sevine|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Sevine|r (Uniting the Shattered Amulet)
+    .complete 3627,3
+    .mob Lady Sevine
+    .isOnQuest 3627
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin -93684,1 >>Turn in The Found One if you have it
+    .accept 3501 >>Accept Everything Counts In Large Amounts
+    .target Kum'isha the Collector
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .accept 93685 >>Accept To Serve Kum'isha
+    .target Kum'isha the Collector
+    *Only if you have done The Found One (93684, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 93684
+step
+    .goto Blasted Lands,54.09,52.49
+    >>Go to |cRXP_PICK_Servant of Razelikh|r and do what the quest asks (The Stones That Bind Us)
+    .complete 2681,1
+    .target Servant of Razelikh
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,63.33,40.83
+    >>Go to |cRXP_PICK_Servant of Allistarj|r and do what the quest asks (The Stones That Bind Us)
+    .complete 2681,3
+    .target Servant of Allistarj
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,66.02,31.69
+    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r, |cRXP_ENEMY_Shadowsworn Thug|r or |cRXP_ENEMY_Shadowsworn Adept|r. Loot |cRXP_LOOT_Infernal Chain Link|r (Chains That Bind)
+    .complete 81917,1
+    .mob Shadowsworn Cultist
+    .mob Shadowsworn Thug
+    .mob Shadowsworn Adept
+    .isOnQuest 81917
 step
     .goto Blasted Lands,68.80,31.07
     >>Talk to |cRXP_FRIENDLY_Spirit of Kirith|r
@@ -121,95 +176,11 @@ step
     *Only if you have done Kirith (2721, starts in Swamp of Sorrows)
     .isQuestTurnedIn 2721
 step
-    .goto Blasted Lands,66.02,31.69
-    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r, |cRXP_ENEMY_Shadowsworn Thug|r or |cRXP_ENEMY_Shadowsworn Adept|r. Loot |cRXP_LOOT_Infernal Chain Link|r (Chains That Bind)
-    .complete 81917,1
-    .mob Shadowsworn Cultist
-    .mob Shadowsworn Thug
-    .mob Shadowsworn Adept
-    .isOnQuest 81917
-step
-    .goto Blasted Lands,63.33,40.83
-    >>Go to |cRXP_PICK_Servant of Allistarj|r and do what the quest asks (The Stones That Bind Us)
-    .complete 2681,3
-    .target Servant of Allistarj
-    .isOnQuest 2681
-step
-    .goto Blasted Lands,54.09,52.49
-    >>Go to |cRXP_PICK_Servant of Razelikh|r and do what the quest asks (The Stones That Bind Us)
-    .complete 2681,1
-    .target Servant of Razelikh
-    .isOnQuest 2681
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin -93684,1 >>Turn in The Found One if you have it
-    .accept 3501 >>Accept Everything Counts In Large Amounts
-    .target Kum'isha the Collector
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .accept 93685 >>Accept To Serve Kum'isha
-    .target Kum'isha the Collector
-    *Only if you have done The Found One (93684, starts in Swamp of Sorrows)
-    .isQuestTurnedIn 93684
-step
-    .goto Blasted Lands,40.75,29.97
-    >>Kill |cRXP_ENEMY_Lady Sevine|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Sevine|r (Uniting the Shattered Amulet)
-    .complete 3627,3
-    .mob Lady Sevine
+    .goto Blasted Lands,66.69,29.24
+    >>Kill |cRXP_ENEMY_Archmage Allistarj|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Allistarj|r (Uniting the Shattered Amulet)
+    .complete 3627,1
+    .mob Archmage Allistarj
     .isOnQuest 3627
-step
-    .goto Blasted Lands,39.00,31.99
-    >>Kill |cRXP_ENEMY_Vek'zol|r (elite, bring help). Loot |cRXP_LOOT_Heart of Vek'zol|r (Vek'zol)
-    *Vek'zol: keep it, you turn it in when you go to Zevrost in Orgrimmar
-    .complete 91548,1
-    .mob Vek'zol
-    .isOnQuest 91548
-step
-    .goto Blasted Lands,38.24,33.88
-    >>Go to |cRXP_PICK_Servant of Sevine|r and do what the quest asks (The Stones That Bind Us)
-    .complete 2681,4
-    .target Servant of Sevine
-    .isOnQuest 2681
-step
-    .goto Blasted Lands,46.67,20.94
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Flawless Draenethyst Sphere|r (To Serve Kum'isha)
-    .complete 93685,1
-    .mob Scorpok Stinger
-    .mob Black Slayer
-    .mob Deatheye
-    .isOnQuest 93685
-step
-    .goto Blasted Lands,46.67,20.94
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Imperfect Draenethyst Fragment|r (Everything Counts In Large Amounts)
-    .complete 3501,1
-    .mob Scorpok Stinger
-    .mob Black Slayer
-    .mob Deatheye
-step
-    .goto Blasted Lands,42.57,13.01
-    >>Kill |cRXP_ENEMY_Grol the Destroyer|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Grol|r (Uniting the Shattered Amulet)
-    .complete 3627,2
-    .mob Grol the Destroyer
-    .isOnQuest 3627
-step
-    .goto Blasted Lands,42.98,12.91
-    >>Kill |cRXP_ENEMY_Dreadmaul Ogre|r, |cRXP_ENEMY_Dreadmaul Ogre Mage|r or |cRXP_ENEMY_Dreadmaul Brute|r until you get |cRXP_LOOT_Carved Stone Trinket|r, then use it to start the quest
-    .mob Dreadmaul Ogre
-    .mob Dreadmaul Ogre Mage
-    .mob Dreadmaul Brute
-    .collect 280390,1,87451
-    .use 280390
-    .accept 87451 >>Accept Memories of Rockard
-    *Memories of Rockard: keep it, you turn it in when you go to Dispatch Commander Ruag in Swamp of Sorrows
-step
-    .goto Blasted Lands,43.38,10.64
-    >>Go to |cRXP_PICK_Servant of Grol|r and do what the quest asks (The Stones That Bind Us)
-    *The Stones That Bind Us: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
-    .complete 2681,2
-    .target Servant of Grol
-    .isOnQuest 2681
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -235,16 +206,51 @@ step
     .target Bloodmage Lynnore
     .isQuestTurnedIn 81917
 step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 3501 >>Turn in Everything Counts In Large Amounts
-    .target Kum'isha the Collector
+    .goto Blasted Lands,46.67,20.94
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Flawless Draenethyst Sphere|r (To Serve Kum'isha)
+    .complete 93685,1
+    .mob Scorpok Stinger
+    .mob Black Slayer
+    .mob Deatheye
+    .isOnQuest 93685
+step
+    .goto Blasted Lands,46.67,20.94
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Imperfect Draenethyst Fragment|r (Everything Counts In Large Amounts)
+    .complete 3501,1
+    .mob Scorpok Stinger
+    .mob Black Slayer
+    .mob Deatheye
+step
+    .goto Blasted Lands,39.00,31.99
+    >>Kill |cRXP_ENEMY_Vek'zol|r (elite, bring help). Loot |cRXP_LOOT_Heart of Vek'zol|r (Vek'zol)
+    *Vek'zol: keep it, you turn it in when you go to Zevrost in Orgrimmar
+    .complete 91548,1
+    .mob Vek'zol
+    .isOnQuest 91548
+step
+    .goto Blasted Lands,38.24,33.88
+    >>Go to |cRXP_PICK_Servant of Sevine|r and do what the quest asks (The Stones That Bind Us)
+    *The Stones That Bind Us: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
+    .complete 2681,4
+    .target Servant of Sevine
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,46.85,34.87
+    >>Kill |cRXP_ENEMY_Calefactus the Unleashed|r (elite, bring help). Loot |cRXP_LOOT_Fel Lifeblood|r (Brought to Heel)
+    .complete 81919,1
+    .mob Calefactus the Unleashed
+    .isOnQuest 81919
 step
     .goto Blasted Lands,51.98,35.65
     >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
     .turnin 93685 >>Turn in To Serve Kum'isha
     .target Kum'isha the Collector
     .isOnQuest 93685
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin 3501 >>Turn in Everything Counts In Large Amounts
+    .target Kum'isha the Collector
 step
     .goto Blasted Lands,51.98,35.65
     >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
@@ -262,12 +268,6 @@ step
     .turnin 93572 >>Turn in To Serve The Draenei
     .target Kum'isha the Collector
     .isOnQuest 93572
-step
-    .goto Blasted Lands,46.85,34.87
-    >>Kill |cRXP_ENEMY_Calefactus the Unleashed|r (elite, bring help). Loot |cRXP_LOOT_Fel Lifeblood|r (Brought to Heel)
-    .complete 81919,1
-    .mob Calefactus the Unleashed
-    .isOnQuest 81919
 step
     .goto Blasted Lands,47.64,29.83
     >>Kill |cRXP_ENEMY_Razelikh the Defiler|r (elite, bring help). Loot |cRXP_LOOT_Severed Horn of the Defiler|r (You Are Rakh'likh, Demon)

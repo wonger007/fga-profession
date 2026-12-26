@@ -141,7 +141,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
     .accept 94974 >>Accept Key Ingredients
     .target Kreza Darkthorn
-    *Key Ingredients: needed for quests in Krol'dok Stronghold
+    *Key Ingredients: a quest of Krol'dok Stronghold, done there or close by
     *Only if you have done Krol'dok Moulding (94973)
     .isQuestTurnedIn 94973
 step
@@ -188,24 +188,6 @@ step
     .accept 95955 >>Accept Stick 'Em
     .target Tan'jani
 step
-    .goto 2548,47.31,51.41
-    >>Talk to |cRXP_FRIENDLY_Fuzzle|r
-    .accept 94961 >>Accept Biting the Hand
-    .target Fuzzle
-step
-    .goto 2548,47.93,47.97
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
-    .complete 94961,1
-    .mob Twilight Shadowmancer
-    .mob Twilight Neophyte
-    .mob Twilight Raider
-step
-    .goto 2548,47.31,51.41
-    >>Talk to |cRXP_FRIENDLY_Fuzzle|r
-    .turnin 94961 >>Turn in Biting the Hand
-    .accept 94963 >>Accept Biting the Hand
-    .target Fuzzle
-step
     .goto 2548,47.53,68.55
     >>Go to |cRXP_PICK_Freshwater Crocolisk|r and do what the quest asks (Stick 'Em)
     .complete 95955,1
@@ -249,13 +231,10 @@ step
     .complete 93788,1
     .mob Turner's Mill Lumberjack
 step
-    .goto 2548,41.62,47.73
-    >>Help Fuzzle escape Sunnyglade. (Biting the Hand)
-    .complete 94963,1
-step
-    .goto 2548,41.59,47.73
-    >>Click |cRXP_PICK_Fuzzle's Treasure|r
-    .turnin 94963 >>Turn in Biting the Hand
+    .goto 2548,47.31,51.41
+    >>Talk to |cRXP_FRIENDLY_Fuzzle|r
+    .accept 94961 >>Accept Biting the Hand
+    .target Fuzzle
 step
     .goto 2548,59.92,45.97
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
@@ -362,17 +341,19 @@ step
     .target Gorg
 step
     .goto 2548,47.93,47.97
+    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
     >>Kill |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
     >>Kill |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
+    .complete 94961,1
     .complete 94672,1
     .complete 94672,3
     .complete 94672,2
     .complete 94680,1
-    .mob Twilight Raider
-    .mob Twilight Neophyte
     .mob Twilight Shadowmancer
+    .mob Twilight Neophyte
+    .mob Twilight Raider
 step
     .goto 2548,58.13,45.32
     >>Talk to |cRXP_FRIENDLY_Tan'jani|r
@@ -388,7 +369,7 @@ step
     *Digging for Answers: needed for quests in Krol'dok Stronghold
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r again (Digging for Answers)
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
     .complete 94727,1
     .target Clubtoe
 step
@@ -427,11 +408,19 @@ step
     .target Clubtoe
     *Twilight No More!: needed for quests in Krol'dok Stronghold
 step
-    .goto 2548,46.92,49.90
-    >>Open |cRXP_PICK_Tremayne Family Blacksmithing Techniques|r. Loot |cRXP_LOOT_Tremayne Family Blacksmithing Techniques|r (Armory of Sunnyglade)
-    *Armory of Sunnyglade: keep it, you turn it in when you go to Mirelle Tremayne in Undercity
-    .complete 97884,1
-    .isOnQuest 97884
+    .goto 2548,47.31,51.41
+    >>Talk to |cRXP_FRIENDLY_Fuzzle|r
+    .turnin 94961 >>Turn in Biting the Hand
+    .accept 94963 >>Accept Biting the Hand
+    .target Fuzzle
+step
+    .goto 2548,41.62,47.73
+    >>Help Fuzzle escape Sunnyglade. (Biting the Hand)
+    .complete 94963,1
+step
+    .goto 2548,41.59,47.73
+    >>Click |cRXP_PICK_Fuzzle's Treasure|r
+    .turnin 94963 >>Turn in Biting the Hand
 step
     .goto 2548,44.85,51.20
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
@@ -439,6 +428,12 @@ step
     .complete 95427,1
     .complete 95427,2
     .mob Chogg'Zac
+step
+    .goto 2548,46.92,49.90
+    >>Open |cRXP_PICK_Tremayne Family Blacksmithing Techniques|r. Loot |cRXP_LOOT_Tremayne Family Blacksmithing Techniques|r (Armory of Sunnyglade)
+    *Armory of Sunnyglade: keep it, you turn it in when you go to Mirelle Tremayne in Undercity
+    .complete 97884,1
+    .isOnQuest 97884
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r
@@ -495,15 +490,15 @@ step
     .target Clugfist
     *Unworthy Champion: needed for quests in Krol'dok Stronghold
 step
-    .goto 2548,73.39,24.72
-    >>Talk to |cRXP_FRIENDLY_Jom-jom|r
-    .accept 94556 >>Accept Jom-jom's Escape
-    .target Jom-jom
-step
     .goto 2548,73.86,26.67
     >>Kill |cRXP_ENEMY_Klunk|r. Loot |cRXP_LOOT_Skullbasher|r (Unworthy Champion)
     .complete 95425,1
     .mob Klunk
+step
+    .goto 2548,73.39,24.72
+    >>Talk to |cRXP_FRIENDLY_Jom-jom|r
+    .accept 94556 >>Accept Jom-jom's Escape
+    .target Jom-jom
 step
     .goto 2548,64.57,14.84
     >>Help Jom-Jom reach Bolder'ok (Jom-jom's Escape)
@@ -511,8 +506,8 @@ step
 step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r
-    .turnin 95425 >>Turn in Unworthy Champion
     .turnin 94556 >>Turn in Jom-jom's Escape
+    .turnin 95425 >>Turn in Unworthy Champion
     .accept 94668 >>Accept Bloodmaster's Ring
     .accept 95428 >>Accept Clugfist's Decree
     .target Clugfist

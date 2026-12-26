@@ -192,7 +192,7 @@ step
     .accept 1198 >>Accept In Search of Thaelrid
     .target Dawnwatcher Shaedlass
     *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
-    *In Search of Thaelrid: needed for quests in Blackfathom Deeps
+    *In Search of Thaelrid: a quest of Blackfathom Deeps, done there or close by
 step
     .goto Darnassus,61.77,39.18
     >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
@@ -218,7 +218,7 @@ step
     .accept 2925 >>Accept Klockmort's Essentials
     .target Mathiel
     *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
-    *Klockmort's Essentials: needed for quests in Gnomeregan
+    *Klockmort's Essentials: a quest of Gnomeregan, done there or close by
 step
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
@@ -253,6 +253,6 @@ step
 step << NightElf
     .goto Teldrassil,56.26,92.44
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
-    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
+    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
     .target Nessa Shadowsong

@@ -73,7 +73,7 @@ step
     .target Tran'gul
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r again (Digging for Answers)
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
     .complete 94727,1
     .target Clubtoe
 step

@@ -45,6 +45,11 @@ step
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Kernobee Rescue (A Fine Mess)
+    .complete 2904,1
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Kill |cRXP_ENEMY_Dark Iron Agent|r until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
     .mob Dark Iron Agent
     .collect 9326,1,2945
@@ -62,11 +67,9 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Open |cRXP_PICK_Thermaplugg's Safe|r. Loot |cRXP_LOOT_Rig Blueprints|r (Rig Wars)
     >>Kill |cRXP_ENEMY_Mekgineer Thermaplugg|r. Loot |cRXP_LOOT_Thermaplugg's Safe Combination|r (Rig Wars)
-    >>Kernobee Rescue (A Fine Mess)
     >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Grime-Encrusted Object|r (The Sparklematic 5200!)
     .complete 2841,1
     .complete 2841,2
-    .complete 2904,1
     .complete 2951,1
     .mob Mekgineer Thermaplugg
     .mob Caverndeep Burrower

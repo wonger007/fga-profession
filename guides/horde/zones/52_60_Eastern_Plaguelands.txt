@@ -451,7 +451,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .accept 5463 >>Accept Menethil's Gift
     .target Leonid Barthalomew the Revered
-    *Menethil's Gift: needed for quests in Scholomance, Stratholme
+    *Menethil's Gift: a quest of Stratholme, done there or close by
     *Only if you have done The Dying, Ras Frostwhisper (5462, starts in Western Plaguelands)
     .isQuestTurnedIn 5462
 step

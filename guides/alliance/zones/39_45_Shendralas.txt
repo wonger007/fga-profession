@@ -256,7 +256,7 @@ step
     .mob Decrepit Pylon Protector
 step
     .goto 2652,46.46,53.72
-    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r (Tempered Expectations)
+    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. The quest gives you an item for this (Tempered Expectations)
     .complete 96060,1
     .use 271992
     .mob Blind Screecher

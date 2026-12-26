@@ -162,8 +162,7 @@ class Zones(unittest.TestCase):
             10: quest("Testing", 1, **wants(4)), 11: quest("Brew", 1, **wants(5)),
             12: quest("Given", 1, **wants(4), sourceItemId=4),
         })
-        self.assertNotIn(".goto Azshara", out)
-        self.assertIn("Get |cRXP_LOOT_Kit|r. Check the quest log for where", out)
+        self.assertIn("Get |cRXP_LOOT_Kit|r from |cRXP_FRIENDLY_Kit Vendor|r", out)
         self.assertIn("Bring |cRXP_LOOT_Potion|r", out)
         self.assertIn("You already carry |cRXP_LOOT_Kit|r", out)
 
@@ -172,6 +171,38 @@ class Zones(unittest.TestCase):
             10: quest("Tubes", 2, **wants(1)), 11: quest("Wolves", 1, kill=[3]), 12: quest("Boars", 2, kill=[4]),
         })
         self.assertLess(out.rindex("Far Giver"), out.index("Near Giver"), out)
+
+    def test_escorts_start_at_once(self):
+        road = {1: "Escort Farmer to the road", 2: {WESTFALL: table(table(60, 50))}}
+        out = zone({
+            10: quest("Escort", 1, taker=2, triggerEnd=road), 11: quest("Wolves", 1, kill=[3]),
+            12: quest("Boars", 2, kill=[4]),
+        })
+        steps = out.split("\nstep")
+        start = next(i for i, step in enumerate(steps) if ".accept 10 " in step)
+        self.assertIn(".complete 10,1", steps[start + 1], out)
+
+    def test_leaves_out_reputation_and_unfinished_quests(self):
+        w = world({
+            10: quest("Friends", 1, objectives={4: table(table(92, 3000))}), 11: quest("Praise <NYI> <TXT>", 1),
+            12: quest("Field of Honor: Week 1", 1), 13: quest("Fine", 1),
+        })
+        self.assertEqual(w.usable, {13})
+
+    def test_quests_for_one_class_do_not_shape_the_route(self):
+        spots = {1: (0, 0), 2: (50, 0), 3: (60, 0), 4: (0, 40), 5: (61, 40)}
+        nodes = [gen.Node("D", places=[(WESTFALL, x, y, ("npc", [str(k)], None))]) for k, (x, y) in spots.items()]
+        after = [set() for _ in nodes]
+        everyone = gen.solve(nodes[:3], after[:3])
+        order = gen.solve(nodes, after, narrow={3, 4})
+        self.assertEqual(sorted(order), [0, 1, 2, 3, 4])
+        self.assertEqual([i for i in order if i < 3], everyone)
+
+    def test_starting_zones_begin_at_the_lowest_quest(self):
+        out = zone({
+            10: quest("Later", 2, requiredLevel=1, questLevel=6), 11: quest("First", 1, requiredLevel=1, questLevel=1),
+        })
+        self.assertLess(out.index(".accept 11 "), out.index(".accept 10 "))
 
     def test_same_mobs_in_one_go(self):
         out = zone({10: quest("Wolves", 1, kill=[3]), 11: quest("More Wolves", 1, kill=[26])})

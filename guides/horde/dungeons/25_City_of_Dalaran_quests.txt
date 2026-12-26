@@ -65,7 +65,7 @@ step
     .target Doctor Martin Felben
 step
     .goto Silverpine Forest,68.62,45.13
-    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r again (Blood in the Streets)
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r or do what the quest asks there (Blood in the Streets)
     .complete 92434,1
     .use 279469
     .target Image of Archmage Modera

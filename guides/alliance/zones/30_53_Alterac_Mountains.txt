@@ -217,10 +217,10 @@ step
 step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
-    .accept 96773 >>Accept The Coldbringer's Eye
     .accept 96770 >>Accept The Witch Doctor's Head
     .accept 96772 >>Accept The Dragon's Journal
+    .accept 96773 >>Accept The Coldbringer's Eye
     .target Archmage Lan'dalock
-    *The Coldbringer's Eye: done inside Razorfen Downs. Pick it up now, finish it with a group
     *The Witch Doctor's Head: done inside Zul'Farrak. Pick it up now, finish it with a group
     *The Dragon's Journal: done inside Alcaz Prison. Pick it up now, finish it with a group
+    *The Coldbringer's Eye: done inside Razorfen Downs. Pick it up now, finish it with a group

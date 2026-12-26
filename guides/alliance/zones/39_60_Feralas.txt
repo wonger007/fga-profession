@@ -65,10 +65,9 @@ step
 step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
-    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
     .turnin -1100,1 >>Turn in Lonebrow's Journal if you have it
     .target Falfindel Waywarder
-    .isOnQuest 1059,1100
+    .isOnQuest 1100
 step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
@@ -77,6 +76,12 @@ step
     *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
     *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
     .isQuestTurnedIn 1100
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
+    .target Falfindel Waywarder
+    .isOnQuest 1059
 step
     .goto Feralas,89.42,45.99
     >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
@@ -124,6 +129,12 @@ step
     .accept 2821 >>Accept The Mark of Quality
     .target Pratt McGrubben
 step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    .accept 2939 >>Accept In Search of Knowledge
+    .target Troyas Moonbreeze
+    *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
+step
     .goto Feralas,31.83,45.61
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
     .accept 2982 >>Accept The High Wilderness
@@ -162,18 +173,23 @@ step
     .complete 2982,3
     .mob Gordunni Brute
 step
-    .goto Feralas,53.35,55.70
-    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
-    .turnin 2766 >>Turn in Find OOX-22/FE!
-    .accept 2767 >>Accept Rescue OOX-22/FE!
-    .target Homing Robot OOX-22/FE
-step
     .goto Feralas,52.69,57.24
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
     .complete 2821,1
     .mob Feral Scar Yeti
     .mob Enraged Feral Scar
     .mob Hulking Feral Scar
+step
+    .goto Feralas,53.35,55.70
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
+    .turnin 2766 >>Turn in Find OOX-22/FE!
+    .accept 2767 >>Accept Rescue OOX-22/FE!
+    .target Homing Robot OOX-22/FE
+step
+    .goto Feralas,45.63,43.39
+    >>Escort OOX-22/FE to the dock along the Forgotten Coast (Rescue OOX-22/FE!)
+    *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
+    .complete 2767,1
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
@@ -192,11 +208,6 @@ step
     .turnin 4130 >>Turn in Psychometric Reading
     .accept 4131 >>Accept The Woodpaw Gnolls
     .target Ginro Hearthkindle
-step
-    .goto Feralas,45.63,43.39
-    >>Escort OOX-22/FE to the dock along the Forgotten Coast (Rescue OOX-22/FE!)
-    *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 2767,1
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
@@ -301,15 +312,16 @@ step
     .turnin 2982 >>Turn in The High Wilderness
     .target Angelas Moonbreeze
 step
-    .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
-    .accept 2939 >>Accept In Search of Knowledge
-    .target Troyas Moonbreeze
-    *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
-step
-    .goto Feralas,31.78,45.50,0
+    .goto Feralas,31.83,45.61,0
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
+step
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple
+    .target Angelas Moonbreeze
+    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
+    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
@@ -368,15 +380,16 @@ step
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7003 >>Accept Zapped Giants
     .accept 7721 >>Accept Fuel for the Zapping
+    .accept 7003 >>Accept Zapped Giants
     .target Zorbin Fandazzle
 step
-    .goto Feralas,42.10,38.61
-    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
-    .complete 7721,1
-    .mob Sea Elemental
-    .mob Sea Spray
+    .goto Feralas,54.05,32.51
+    >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
+    .complete 7733,1
+    .mob Rage Scar Yeti
+    .mob Elder Rage Scar
+    .mob Ferocious Rage Scar
 step
     .goto Feralas,42.39,22.00
     >>Talk to |cRXP_FRIENDLY_Rockbiter|r
@@ -396,9 +409,9 @@ step
     .accept 2845 >>Accept Wandering Shay
     .target Shay Leafrunner
 step
-    .goto Feralas,38.25,10.29
-    >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
-    +Wandering Shay: part 1 done
+    .goto Feralas,42.33,21.85
+    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
+    +Wandering Shay: part 2 done
 step
     .goto Feralas,38.83,13.17
     >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r (The Stave of Equinex)
@@ -415,13 +428,13 @@ step
     .accept 2942 >>Accept The Morrow Stone
     .isQuestTurnedIn 2879
 step
-    .goto Feralas,42.33,21.85,0
+    .goto Feralas,38.25,10.29,0
     >>Get |cRXP_LOOT_A Sparkling Stone|r. Check the quest log for where (The Morrow Stone)
     .complete 2942,1
     .isOnQuest 2942
 step
-    .goto Feralas,42.33,21.85
-    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
+    .goto Feralas,38.25,10.29
+    >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
     .complete 2845,1
     .complete 2845,2
 step
@@ -430,25 +443,17 @@ step
     .turnin 2845 >>Turn in Wandering Shay
     .target Rockbiter
 step
-    .goto Feralas,54.05,32.51
-    >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
-    .complete 7733,1
-    .mob Rage Scar Yeti
-    .mob Elder Rage Scar
-    .mob Ferocious Rage Scar
+    .goto Feralas,42.10,38.61
+    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
+    .complete 7721,1
+    .mob Sea Elemental
+    .mob Sea Spray
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
     .turnin 7721 >>Turn in Fuel for the Zapping
     .turnin 7003 >>Turn in Zapped Giants
     .target Zorbin Fandazzle
-step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple
-    .target Angelas Moonbreeze
-    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
-    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
@@ -479,13 +484,6 @@ step
     *Elven Legends: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Feralas,45.12,25.57
-    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to do something for it (The Videre Elixir)
-    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
-    .complete 3909,1
-    .target Gregan Brewspewer
-    .isOnQuest 3909
-step
-    .goto Feralas,45.12,25.57
     >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
     .turnin -4142,1 >>Turn in A Visit to Gregan if you have it
     .target Gregan Brewspewer
@@ -500,19 +498,12 @@ step
     *Only if you have done A Visit to Gregan (4142, starts in Un'Goro Crater)
     .isQuestTurnedIn 4142
 step
-    .goto Feralas,62.99,30.93
-    >>Kill |cRXP_ENEMY_Mushgog|r until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
-    .mob Mushgog
-    .collect 277558,1,99234
-    .use 277558
-    .accept 99234 >>Accept Brawl at the Maul
-step
-    .goto Feralas,63.03,29.45
-    >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
-    .mob The Razza
-    .collect 277556,1,97270
-    .use 277556
-    .accept 97270 >>Accept Brawl at the Maul
+    .goto Feralas,45.12,25.57
+    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
+    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    .complete 3909,1
+    .target Gregan Brewspewer
+    .isOnQuest 3909
 step
     .goto Feralas,62.80,28.58
     >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
@@ -521,26 +512,40 @@ step
     .use 277557
     .accept 99233 >>Accept Brawl at the Maul
 step
+    .goto Feralas,63.03,29.45
+    >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
+    .mob The Razza
+    .collect 277556,1,97270
+    .use 277556
+    .accept 97270 >>Accept Brawl at the Maul
+step
+    .goto Feralas,62.99,30.93
+    >>Kill |cRXP_ENEMY_Mushgog|r until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
+    .mob Mushgog
+    .collect 277558,1,99234
+    .use 277558
+    .accept 99234 >>Accept Brawl at the Maul
+step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
+    .turnin 99234 >>Turn in Brawl at the Maul
     .turnin 97270 >>Turn in Brawl at the Maul
     .turnin 99233 >>Turn in Brawl at the Maul
-    .turnin 99234 >>Turn in Brawl at the Maul
     .accept 97271 >>Accept Maul or Nothing!
     .target Griniblix the Spectator
 step
-    .goto Feralas,62.80,28.58
-    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help). Loot |cRXP_LOOT_Skarr's Broken Gauntlet|r (Maul or Nothing!)
-    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help). Loot |cRXP_LOOT_Razza's Heart|r (Maul or Nothing!)
-    .complete 97271,3
-    .complete 97271,2
-    .mob Skarr the Unbreakable
-    .mob The Razza
-step
     .goto Feralas,62.99,30.93
     >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help). Loot |cRXP_LOOT_Mushgog's Crown of Thorns|r (Maul or Nothing!)
+    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help). Loot |cRXP_LOOT_Razza's Heart|r (Maul or Nothing!)
     .complete 97271,1
+    .complete 97271,2
     .mob Mushgog
+    .mob The Razza
+step
+    .goto Feralas,62.80,28.58
+    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help). Loot |cRXP_LOOT_Skarr's Broken Gauntlet|r (Maul or Nothing!)
+    .complete 97271,3
+    .mob Skarr the Unbreakable
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r

@@ -45,6 +45,12 @@ step
     .turnin 6564 >>Turn in Allegiance to the Old Gods
     .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
+step << Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete 1740,1
+    .mob Twilight Acolyte
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
@@ -59,12 +65,6 @@ step
     .collect 16782,1,6922
     .use 16782
     .accept 6922 >>Accept Baron Aquanis
-step << Warlock
-    .goto Ashenvale,14.50,14.20
-    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
-    .complete 1740,1
-    .mob Twilight Acolyte
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r

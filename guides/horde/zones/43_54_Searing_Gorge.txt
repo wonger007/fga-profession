@@ -36,6 +36,11 @@ step
     .target Velarok Windblade
     *The Flawless Flame: needed for quests in Blackrock Depths
 step
+    .goto Searing Gorge,32.63,55.52
+    >>Kill |cRXP_ENEMY_Dark Iron Lookout|r. Loot |cRXP_LOOT_Lookout's Spyglass|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
+    .complete 7728,2
+    .mob Dark Iron Lookout
+step
     .goto Searing Gorge,37.80,49.30
     >>Click |cRXP_PICK_Book|r
     .accept 81955 >>Accept A Mind of Metal
@@ -65,36 +70,29 @@ step
     .mob Dark Iron Taskmaster
     .mob Dark Iron Slaver
 step
+    .goto Searing Gorge,52.24,50.37
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    .complete 3442,2
+    .complete 3442,1
+    .mob Heavy War Golem
+    .mob Magma Elemental
+    .mob Blazing Elemental
+step
     .goto Searing Gorge,65.59,62.17
     >>Click |cRXP_PICK_Wooden Outhouse|r
     .turnin 4451 >>Turn in The Key to Freedom
     .accept 4449 >>Accept Caught!
 step
+    .goto Searing Gorge,63.14,61.34,0
+    >>Bring |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
+    +Caught!: part 2 done
+step
     .goto Searing Gorge,63.14,61.34
     >>Kill |cRXP_ENEMY_Dark Iron Geologist|r (Caught!)
-    +Caught!: part 1 done
-    .mob Dark Iron Geologist
-step
-    .goto Searing Gorge,52.24,50.37
-    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
-    .complete 3442,1
-    .complete 3442,2
-    .mob Magma Elemental
-    .mob Blazing Elemental
-    .mob Heavy War Golem
-step
-    .goto Searing Gorge,39.06,38.99
-    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3442 >>Turn in The Flawless Flame
-    .accept 3443 >>Accept Forging the Shaft
-    .target Velarok Windblade
-    *Forging the Shaft: needed for quests in Blackrock Depths
-step
-    .goto Searing Gorge,40.12,41.51
-    >>Open |cRXP_PICK_Solid Chest|r. Loot |cRXP_LOOT_Silk Cloth|r (Caught!)
     .complete 4449,1
     .complete 4449,2
+    .mob Dark Iron Geologist
 step
     .goto Searing Gorge,65.59,62.17
     >>Click |cRXP_PICK_Wooden Outhouse|r
@@ -105,29 +103,31 @@ step
     >>Open |cRXP_PICK_Goodsteel Ledger|r. Loot |cRXP_LOOT_Goodsteel Ledger|r (Ledger from Tanaris)
     .complete 4450,1
 step
-    .goto Searing Gorge,62.43,71.03
+    .goto Searing Gorge,68.28,45.59
     >>Kill |cRXP_ENEMY_Glassweb Spider|r. Loot |cRXP_LOOT_Solid Crystal Leg Shaft|r (Ledger from Tanaris)
     *Ledger from Tanaris: keep it, you turn it in when you go to Krinkle Goodsteel in Tanaris
     .complete 4450,2
     .mob Glassweb Spider
 step
-    .goto Searing Gorge,32.63,55.52
-    >>Kill |cRXP_ENEMY_Dark Iron Lookout|r. Loot |cRXP_LOOT_Lookout's Spyglass|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
-    .complete 7728,2
-    .mob Dark Iron Lookout
-step
-    .goto Searing Gorge,40.01,48.33
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
-    .complete 3443,1
-    .mob Slave Worker
-    .mob Dark Iron Slaver
-    .mob Dark Iron Taskmaster
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
+    .turnin 3442 >>Turn in The Flawless Flame
+    .accept 3443 >>Accept Forging the Shaft
+    .target Velarok Windblade
+    *Forging the Shaft: needed for quests in Blackrock Depths
 step
     .goto Searing Gorge,38.97,27.51
     >>Talk to |cRXP_FRIENDLY_Taskmaster Scrange|r
     .turnin 7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
     .turnin 7728 >>Turn in STOLEN: Smithing Tuyere and Lookout's Spyglass
     .target Taskmaster Scrange
+step
+    .goto Searing Gorge,41.65,30.55
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Slaver|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    .complete 3443,1
+    .mob Slave Worker
+    .mob Dark Iron Taskmaster
+    .mob Dark Iron Slaver
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -144,10 +144,21 @@ step
     .target Velarok Windblade
     *The Flame's Casing: needed for quests in Blackrock Depths
 step
-    .goto Searing Gorge,38.80,28.51
-    >>Talk to |cRXP_FRIENDLY_Master Smith Burninate|r
-    .accept 7722 >>Accept What the Flux?
-    .target Master Smith Burninate
+    .goto Searing Gorge,17.87,38.07
+    >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
+    .complete 3452,1
+    .mob Twilight Fire Guard
+    .mob Twilight Geomancer
+    .mob Twilight Dark Shaman
+step
+    .goto Searing Gorge,14.55,36.39
+    >>Click |cRXP_PICK_Weathered Etching|r
+    .accept 81900 >>Accept The Burning Beast
+    *The Burning Beast: keep it, you turn it in when you go to Bloodmage Lynnore in Blasted Lands
+step
+    .goto Searing Gorge,37.65,26.47
+    >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
+    .accept 7701 >>Accept WANTED: Overseer Maltorius
 step
     .goto Searing Gorge,38.58,27.81
     >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
@@ -156,21 +167,17 @@ step
     .accept 7727 >>Accept Incendosaurs? Whateverosaur is More Like It
     .target Hansel Heavyhands
 step
-    .goto Searing Gorge,37.65,26.47
-    >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
-    .accept 7701 >>Accept WANTED: Overseer Maltorius
+    .goto Searing Gorge,38.80,28.51
+    >>Talk to |cRXP_FRIENDLY_Master Smith Burninate|r
+    .accept 7722 >>Accept What the Flux?
+    .target Master Smith Burninate
 step
-    .goto Searing Gorge,14.55,36.39
-    >>Click |cRXP_PICK_Weathered Etching|r
-    .accept 81900 >>Accept The Burning Beast
-    *The Burning Beast: keep it, you turn it in when you go to Bloodmage Lynnore in Blasted Lands
-step
-    .goto Searing Gorge,17.87,38.07
-    >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
-    .complete 3452,1
-    .mob Twilight Fire Guard
-    .mob Twilight Geomancer
-    .mob Twilight Dark Shaman
+    .goto Searing Gorge,40.45,35.74
+    >>Open |cRXP_PICK_Secret Plans: Fiery Flux|r. Loot |cRXP_LOOT_Secret Plans: Fiery Flux|r (What the Flux?)
+    >>Kill |cRXP_ENEMY_Overseer Maltorius|r (elite, bring help). Loot |cRXP_LOOT_Head of Overseer Maltorius|r (WANTED: Overseer Maltorius)
+    .complete 7722,1
+    .complete 7701,1
+    .mob Overseer Maltorius
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -207,13 +214,6 @@ step
     .accept 3463 >>Accept Set Them Ablaze!
     .target Squire Maltrake
     *Set Them Ablaze!: needed for quests in Blackrock Depths
-step
-    .goto Searing Gorge,40.45,35.74
-    >>Open |cRXP_PICK_Secret Plans: Fiery Flux|r. Loot |cRXP_LOOT_Secret Plans: Fiery Flux|r (What the Flux?)
-    >>Kill |cRXP_ENEMY_Overseer Maltorius|r (elite, bring help). Loot |cRXP_LOOT_Head of Overseer Maltorius|r (WANTED: Overseer Maltorius)
-    .complete 7722,1
-    .complete 7701,1
-    .mob Overseer Maltorius
 step
     .goto Searing Gorge,43.26,44.02
     >>Kill |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
@@ -261,7 +261,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
     .accept 7201 >>Accept The Last Element
     .target Shadowmage Vivian Lagrave
-    *The Last Element: needed for quests in Blackrock Depths
+    *The Last Element: a quest of Blackrock Depths, done there or close by
     .isQuestTurnedIn 3906
 step
     .goto Searing Gorge,48.46,26.48
@@ -276,9 +276,9 @@ step
 step
     .goto Searing Gorge,38.58,27.81
     >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
+    .turnin 7724 >>Turn in Fiery Menace!
     .turnin 7727 >>Turn in Incendosaurs? Whateverosaur is More Like It
     .turnin 7723 >>Turn in Curse These Fat Fingers
-    .turnin 7724 >>Turn in Fiery Menace!
     .target Hansel Heavyhands
 step
     .goto Searing Gorge,38.80,28.51

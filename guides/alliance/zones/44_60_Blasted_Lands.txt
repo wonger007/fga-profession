@@ -215,7 +215,7 @@ step
     .accept 4128 >>Accept Ragnar Thunderbrew
     .target Enohar Thunderbrew
     *Ragnar Thunderbrew: keep it, you turn it in when you go to Ragnar Thunderbrew in Dun Morogh
-    *Ragnar Thunderbrew: needed for quests in Blackrock Depths
+    *Ragnar Thunderbrew: a quest of Blackrock Depths, done there or close by
 step
     .goto Blasted Lands,50.64,14.30
     >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r

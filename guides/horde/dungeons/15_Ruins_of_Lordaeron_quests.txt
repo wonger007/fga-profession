@@ -183,7 +183,7 @@ step
     .target Ezekiel Graves
 step
     .goto Undercity,65.19,49.84
-    >>Buy |cRXP_LOOT_Toxic Skullcap|r from |cRXP_FRIENDLY_Tawny Grisette|r (Unending Torment)
+    >>Get |cRXP_LOOT_Toxic Skullcap|r from |cRXP_FRIENDLY_Tawny Grisette|r. You may have to buy it or do something for it (Unending Torment)
     .complete 97291,1
     .target Tawny Grisette
 step

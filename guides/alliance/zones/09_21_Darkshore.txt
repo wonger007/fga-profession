@@ -104,15 +104,20 @@ step
     .accept 956 >>Accept Bashal'Aran
     .target Asterion
 step
-    .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
-    .accept 984 >>Accept How Big a Threat?
-    .target Terenthis
+    .goto Darkshore,47.28,37.68
+    >>Kill |cRXP_ENEMY_Deth'ryll Satyr|r. Loot |cRXP_LOOT_Ancient Moonstone Seal|r (Bashal'Aran)
+    .complete 956,1
+    .mob Deth'ryll Satyr
 step
-    .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
-    .accept 2118 >>Accept Plagued Lands
-    .target Tharnariun Treetender
+    .goto Darkshore,44.17,36.29
+    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    .turnin 956 >>Turn in Bashal'Aran
+    .accept 957 >>Accept Bashal'Aran
+    .target Asterion
+step
+    .goto Darkshore,41.96,28.62
+    >>Click |cRXP_PICK_Buzzbox 411|r
+    .accept 1002 >>Accept Buzzbox 323
 step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
@@ -122,25 +127,41 @@ step
     .goto Darkshore,37.22,44.22
     >>Click |cRXP_PICK_WANTED: Murkdeep!|r
     .accept 98025 >>Accept WANTED: Jai'vhanel
-step << NightElf
-    .goto Darkshore,36.77,44.28
-    >>Talk to |cRXP_FRIENDLY_Laird|r
-    .turnin -6342,1 >>Turn in Flight to Auberdine if you have it << NightElf
-    .target Laird
-    .isOnQuest 6342
-step << NightElf
-    .goto Darkshore,36.77,44.28
-    >>Talk to |cRXP_FRIENDLY_Laird|r
-    .accept 6343 >>Accept Return to Nessa << NightElf
-    .target Laird
-    *Return to Nessa: keep it, you turn it in when you go to Nessa Shadowsong in Teldrassil
-    *Only if you have done Flight to Auberdine (6342, starts in Teldrassil)
-    .isQuestTurnedIn 6342
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .accept 3524 >>Accept Washed Ashore
     .target Gwennyth Bly'Leggonde
+step
+    .goto Darkshore,39.37,43.48
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    .accept 984 >>Accept How Big a Threat?
+    .target Terenthis
+step
+    .goto Darkshore,47.24,48.68
+    >>Locate the large, red crystal on Darkshore's eastern mountain range (The Red Crystal)
+    >>Go to |cRXP_PICK_Mysterious Red Crystal|r and do what the quest asks (The Red Crystal)
+    .complete 4811,1
+    .complete 4811,2
+step
+    .goto Darkshore,44.59,55.68
+    >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
+    .complete 1002,1
+    .mob Moonstalker Runt
+step
+    .goto Darkshore,44.64,58.61
+    >>Kill |cRXP_ENEMY_Jai'vhanel|r. Loot |cRXP_LOOT_Feather of Jai'vhanel|r (WANTED: Jai'vhanel)
+    .complete 98025,1
+    .mob Jai'vhanel
+step
+    .goto Darkshore,42.37,61.82
+    >>Go to |cRXP_PICK_Ancient Flame|r and do what the quest asks (Bashal'Aran)
+    .complete 957,1
+    .use 5338
+step
+    .goto Darkshore,39.86,53.89
+    >>Find a corrupt furbolg camp (How Big a Threat?)
+    .complete 984,1
 step
     .goto Darkshore,36.37,50.92
     >>Open |cRXP_PICK_Beached Sea Creature|r. Loot |cRXP_LOOT_Sea Creature Bones|r (Washed Ashore)
@@ -174,45 +195,36 @@ step
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4681 >>Turn in Washed Ashore
     .target Gwennyth Bly'Leggonde
+step << NightElf
+    .goto Darkshore,36.77,44.28
+    >>Talk to |cRXP_FRIENDLY_Laird|r
+    .turnin -6342,1 >>Turn in Flight to Auberdine if you have it << NightElf
+    .target Laird
+    .isOnQuest 6342
+step << NightElf
+    .goto Darkshore,36.77,44.28
+    >>Talk to |cRXP_FRIENDLY_Laird|r
+    .accept 6343 >>Accept Return to Nessa << NightElf
+    .target Laird
+    *Return to Nessa: keep it, you turn it in when you go to Nessa Shadowsong in Teldrassil
+    *Only if you have done Flight to Auberdine (6342, starts in Teldrassil)
+    .isQuestTurnedIn 6342
 step
-    .goto Darkshore,39.86,53.89
-    >>Find a corrupt furbolg camp (How Big a Threat?)
-    .complete 984,1
+    .goto Darkshore,37.70,43.41
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    .turnin 4811 >>Turn in The Red Crystal
+    .turnin 98025 >>Turn in WANTED: Jai'vhanel
+    .accept 4812 >>Accept As Water Cascades
+    .target Sentinel Glynda Nal'Shea
 step
-    .goto Darkshore,37.09,62.18
-    >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4722 >>Accept Beached Sea Turtle
+    .goto Darkshore,37.78,44.03
+    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r (As Water Cascades)
+    .complete 4812,1
 step
-    .goto Darkshore,36.01,70.88
-    >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4728 >>Accept Beached Sea Creature
-step
-    .goto Darkshore,38.66,72.84
-    >>Kill |cRXP_ENEMY_Rabid Thistle Bear|r (Plagued Lands)
-    .complete 2118,1
-    .use 7586
-    .mob Rabid Thistle Bear
-step
-    .goto Darkshore,45.94,90.29
-    >>Talk to |cRXP_FRIENDLY_Sentinel Aynasha|r
-    .accept 5713 >>Accept One Shot. One Kill.
-    .target Sentinel Aynasha
-step
-    .goto Darkshore,45.87,90.42
-    >>Protect Aynasha (One Shot. One Kill.)
-    *One Shot. One Kill.: keep it, you turn it in when you go to Sentinel Onaeya in Ashenvale
-    .complete 5713,1
-step
-    .goto Darkshore,44.64,58.61
-    >>Kill |cRXP_ENEMY_Jai'vhanel|r. Loot |cRXP_LOOT_Feather of Jai'vhanel|r (WANTED: Jai'vhanel)
-    .complete 98025,1
-    .mob Jai'vhanel
-step
-    .goto Darkshore,47.32,48.68
-    >>Go to |cRXP_PICK_Mysterious Red Crystal|r and do what the quest asks (The Red Crystal)
-    >>Locate the large, red crystal on Darkshore's eastern mountain range (The Red Crystal)
-    .complete 4811,1
-    .complete 4811,2
+    .goto Darkshore,38.84,43.42
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    .accept 2118 >>Accept Plagued Lands
+    .target Tharnariun Treetender
 step
     .goto Darkshore,39.37,43.48
     >>Talk to |cRXP_FRIENDLY_Terenthis|r
@@ -231,10 +243,6 @@ step
     >>Click |cRXP_PICK_Beached Sea Creature|r
     .accept 4723 >>Accept Beached Sea Creature
 step
-    .goto Darkshore,41.96,28.62
-    >>Click |cRXP_PICK_Buzzbox 411|r
-    .accept 1002 >>Accept Buzzbox 323
-step
     .goto Darkshore,44.19,20.60
     >>Click |cRXP_PICK_Beached Sea Turtle|r
     .accept 4725 >>Accept Beached Sea Turtle
@@ -243,31 +251,55 @@ step
     >>Click |cRXP_PICK_Beached Sea Turtle|r
     .accept 4727 >>Accept Beached Sea Turtle
 step
+    .goto Darkshore,51.29,24.57
+    >>Click |cRXP_PICK_Buzzbox 323|r
+    .turnin 1002 >>Turn in Buzzbox 323
+step
     .goto Darkshore,50.84,25.63
     >>Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r (The Cliffspring River)
     .complete 4762,1
 step
-    .goto Darkshore,47.28,37.68
-    >>Kill |cRXP_ENEMY_Deth'ryll Satyr|r. Loot |cRXP_LOOT_Ancient Moonstone Seal|r (Bashal'Aran)
-    .complete 956,1
-    .mob Deth'ryll Satyr
-step
     .goto Darkshore,44.17,36.29
     >>Talk to |cRXP_FRIENDLY_Asterion|r
-    .turnin 956 >>Turn in Bashal'Aran
-    .accept 957 >>Accept Bashal'Aran
+    .turnin 957 >>Turn in Bashal'Aran
     .target Asterion
 step
-    .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
-    .turnin 4811 >>Turn in The Red Crystal
-    .turnin 98025 >>Turn in WANTED: Jai'vhanel
-    .accept 4812 >>Accept As Water Cascades
-    .target Sentinel Glynda Nal'Shea
+    .goto Darkshore,47.32,48.68
+    >>Click |cRXP_PICK_Mysterious Red Crystal|r
+    .turnin 4812 >>Turn in As Water Cascades
+    .accept 4813 >>Accept The Fragments Within
 step
-    .goto Darkshore,37.78,44.03
-    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r (As Water Cascades)
-    .complete 4812,1
+    .goto Darkshore,45.94,90.29
+    >>Talk to |cRXP_FRIENDLY_Sentinel Aynasha|r
+    .accept 5713 >>Accept One Shot. One Kill.
+    .target Sentinel Aynasha
+step
+    .goto Darkshore,45.87,90.42
+    >>Protect Aynasha (One Shot. One Kill.)
+    *One Shot. One Kill.: keep it, you turn it in when you go to Sentinel Onaeya in Ashenvale
+    .complete 5713,1
+step
+    .goto Darkshore,38.66,72.84
+    >>Go to |cRXP_PICK_Rabid Thistle Bear|r and do what the quest asks (Plagued Lands)
+    .complete 2118,1
+    .use 7586
+    .target Rabid Thistle Bear
+step
+    .goto Darkshore,36.01,70.88
+    >>Click |cRXP_PICK_Beached Sea Creature|r
+    .accept 4728 >>Accept Beached Sea Creature
+step
+    .goto Darkshore,37.09,62.18
+    >>Click |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4722 >>Accept Beached Sea Turtle
+step
+    .goto Darkshore,39.94,54.61
+    >>Kill |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
+    >>Kill |cRXP_ENEMY_Blackwood Pathfinder|r (How Big a Threat?)
+    .complete 985,2
+    .complete 985,1
+    .mob Blackwood Windtalker
+    .mob Blackwood Pathfinder
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
@@ -278,65 +310,29 @@ step
     .turnin 4727 >>Turn in Beached Sea Turtle
     .target Gwennyth Bly'Leggonde
 step
-    .goto Darkshore,39.66,54.35
-    >>Kill |cRXP_ENEMY_Blackwood Pathfinder|r (How Big a Threat?)
-    >>Kill |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
-    .complete 985,1
-    .complete 985,2
-    .mob Blackwood Pathfinder
-    .mob Blackwood Windtalker
-step
-    .goto Darkshore,42.37,61.82
-    >>Go to |cRXP_PICK_Ancient Flame|r and do what the quest asks (Bashal'Aran)
-    .complete 957,1
-    .use 5338
-step
-    .goto Darkshore,44.59,55.68
-    >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
-    .complete 1002,1
-    .mob Moonstalker Runt
-step
-    .goto Darkshore,47.32,48.68
-    >>Click |cRXP_PICK_Mysterious Red Crystal|r
-    .turnin 4812 >>Turn in As Water Cascades
-    .accept 4813 >>Accept The Fragments Within
-step
-    .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
-    .turnin 985 >>Turn in How Big a Threat?
-    .target Terenthis
+    .goto Darkshore,37.70,43.41
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    .turnin 4813 >>Turn in The Fragments Within
+    .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,38.84,43.42
     >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
     .turnin 2118 >>Turn in Plagued Lands
     .target Tharnariun Treetender
 step
-    .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
-    .turnin 4813 >>Turn in The Fragments Within
-    .target Sentinel Glynda Nal'Shea
+    .goto Darkshore,39.37,43.48
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    .turnin 985 >>Turn in How Big a Threat?
+    .target Terenthis
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
     .turnin 4762 >>Turn in The Cliffspring River
     .target Thundris Windweaver
 step
-    .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
-    .turnin 957 >>Turn in Bashal'Aran
-    .target Asterion
-step
-    .goto Darkshore,51.29,24.57
-    >>Click |cRXP_PICK_Buzzbox 323|r
-    .turnin 1002 >>Turn in Buzzbox 323
-step
-    .goto Darkshore,51.29,24.57,0
+    .goto Darkshore,37.40,40.13,0
     >>|cRXP_WARN_The next quests are for level 13 and up. If you're lower, do another zone of your level first|r
     .xp 13
-step
-    .goto Darkshore,51.29,24.57
-    >>Click |cRXP_PICK_Buzzbox 323|r
-    .accept 1003 >>Accept Buzzbox 525
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
@@ -361,16 +357,6 @@ step
     >>Click |cRXP_PICK_WANTED: Murkdeep!|r
     .accept 4740 >>Accept WANTED: Murkdeep!
 step
-    .goto Darkshore,35.74,43.71
-    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r
-    .accept 963 >>Accept For Love Eternal
-    .target Cerellean Whiteclaw
-step
-    .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
-    .accept 1138 >>Accept Fruit of the Sea
-    .target Gubber Blump
-step
     .goto Darkshore,38.66,72.84
     >>Kill |cRXP_ENEMY_Rabid Thistle Bear|r (Cleansing of the Infected)
     .complete 2138,1
@@ -385,10 +371,15 @@ step
     >>Click |cRXP_PICK_Beached Sea Creature|r
     .accept 4730 >>Accept Beached Sea Creature
 step
-    .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
-    .turnin 4730 >>Turn in Beached Sea Creature
-    .target Gwennyth Bly'Leggonde
+    .goto Darkshore,36.10,44.93
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
+    .accept 1138 >>Accept Fruit of the Sea
+    .target Gubber Blump
+step
+    .goto Darkshore,35.74,43.71
+    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r
+    .accept 963 >>Accept For Love Eternal
+    .target Cerellean Whiteclaw
 step
     .goto Darkshore,37.32,43.64
     >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r
@@ -444,10 +435,15 @@ step
     .target Balthule Shadowstrike
     *The Tower of Althalaxx: keep it, you turn it in when you go to Delgren the Purifier in Ashenvale
 step
-    .goto Darkshore,46.14,20.60
-    >>Kill |cRXP_ENEMY_Reef Crawler|r. Loot |cRXP_LOOT_Fine Crab Chunks|r (Fruit of the Sea)
+    .goto Darkshore,54.03,18.94
+    >>Kill |cRXP_ENEMY_Encrusted Tide Crawler|r or |cRXP_ENEMY_Reef Crawler|r. Loot |cRXP_LOOT_Fine Crab Chunks|r (Fruit of the Sea)
     .complete 1138,1
+    .mob Encrusted Tide Crawler
     .mob Reef Crawler
+step
+    .goto Darkshore,51.29,24.57
+    >>Click |cRXP_PICK_Buzzbox 323|r
+    .accept 1003 >>Accept Buzzbox 525
 step
     .goto Darkshore,39.63,27.46
     >>Open |cRXP_PICK_Mist Veil's Lockbox|r. Loot |cRXP_LOOT_Mist Veil's Lockbox|r (Deep Ocean, Vast Sea)
@@ -540,6 +536,11 @@ step
     .turnin 950 >>Turn in Return to Onu
     .target Onu
 step
+    .goto Darkshore,36.62,45.59
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    .turnin 4730 >>Turn in Beached Sea Creature
+    .target Gwennyth Bly'Leggonde
+step
     .goto Darkshore,36.10,44.93
     >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
     .turnin 1138 >>Turn in Fruit of the Sea
@@ -573,23 +574,43 @@ step
     .accept 986 >>Accept A Lost Master
     .target Terenthis
 step
-    .goto Darkshore,31.67,83.68
-    >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4731 >>Accept Beached Sea Turtle
+    .goto Darkshore,43.55,76.29
+    >>Talk to |cRXP_FRIENDLY_Onu|r
+    .accept 951 >>Accept Mathystra Relics
+    .target Onu
 step
-    .goto Darkshore,31.23,85.60
-    >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4732 >>Accept Beached Sea Turtle
+    .goto Darkshore,43.75,76.50
+    >>Talk to |cRXP_FRIENDLY_Arbal|r
+    .accept 98013 >>Accept Swelling Forces
+    .target Arbal
 step
-    .goto Darkshore,31.26,87.44
-    >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4733 >>Accept Beached Sea Creature
+    .goto Darkshore,44.40,76.43
+    >>Talk to |cRXP_FRIENDLY_Kerlonian Evershade|r
+    .accept 5321 >>Accept The Sleeper Has Awakened
+    .target Kerlonian Evershade
+step
+    .goto Darkshore,42.00,90.50
+    >>Escort Kerlonian Evershade on the road south to his bag (The Sleeper Has Awakened)
+    *The Sleeper Has Awakened: keep it, you turn it in when you go to Liladris Moonriver in Ashenvale
+    .complete 5321,1
 step
     .goto Darkshore,36.59,91.50
     >>Kill |cRXP_ENEMY_Moonstalker Matriarch|r or |cRXP_ENEMY_Moonstalker Sire|r. Loot |cRXP_LOOT_Fine Moonstalker Pelt|r (A Lost Master)
     .complete 986,1
     .mob Moonstalker Matriarch
     .mob Moonstalker Sire
+step
+    .goto Darkshore,31.26,87.44
+    >>Click |cRXP_PICK_Beached Sea Creature|r
+    .accept 4733 >>Accept Beached Sea Creature
+step
+    .goto Darkshore,31.23,85.60
+    >>Click |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4732 >>Accept Beached Sea Turtle
+step
+    .goto Darkshore,31.67,83.68
+    >>Click |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4731 >>Accept Beached Sea Turtle
 step
     .goto Darkshore,35.73,83.70
     >>Talk to |cRXP_FRIENDLY_Prospector Remtravel|r
@@ -600,16 +621,6 @@ step
     .goto Darkshore,35.67,84.03
     >>Escort Prospector Remtravel (The Absent Minded Prospector)
     .complete 731,1
-step
-    .goto Darkshore,43.75,76.50
-    >>Talk to |cRXP_FRIENDLY_Arbal|r
-    .accept 98013 >>Accept Swelling Forces
-    .target Arbal
-step
-    .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
-    .accept 951 >>Accept Mathystra Relics
-    .target Onu
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
@@ -697,20 +708,10 @@ step
     .turnin 98013 >>Turn in Swelling Forces
     .target Arbal
 step
-    .goto Darkshore,44.40,76.43
-    >>Talk to |cRXP_FRIENDLY_Kerlonian Evershade|r
-    .accept 5321 >>Accept The Sleeper Has Awakened
-    .target Kerlonian Evershade
-step
     .goto Darkshore,45.01,85.30
     >>Talk to |cRXP_FRIENDLY_Volcor|r
     .turnin 993 >>Turn in A Lost Master
     .target Volcor
-step
-    .goto Darkshore,42.00,90.50
-    >>Escort Kerlonian Evershade on the road south to his bag (The Sleeper Has Awakened)
-    *The Sleeper Has Awakened: keep it, you turn it in when you go to Liladris Moonriver in Ashenvale
-    .complete 5321,1
 step
     .goto Darkshore,38.13,81.22
     >>Kill |cRXP_ENEMY_Giant Foreststrider|r. Loot |cRXP_LOOT_Top of Gelkak's Key|r (Gyromast's Retrieval)

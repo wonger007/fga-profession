@@ -22,7 +22,7 @@ step
     .target Archmage Lan'dalock
 step
     .goto Dustwallow Marsh,66.21,45.08
-    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r again (Our Man in Theramore)
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r or do what the quest asks there (Our Man in Theramore)
     .complete 95194,1
     .target Sully McCleary
 step

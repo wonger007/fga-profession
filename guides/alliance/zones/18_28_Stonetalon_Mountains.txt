@@ -60,10 +60,27 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin -1077,1 >>Turn in Special Delivery for Gaxim if you have it
     .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
     .target Gaxim Rustfizzle
-    .isOnQuest 1077,1074
+    .isOnQuest 1074
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1085 >>Turn in On Guard in Stonetalon
+    .target Gaxim Rustfizzle
+    .isOnQuest 1085
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1071 >>Accept A Gnome's Respite
+    .target Gaxim Rustfizzle
+    .isQuestTurnedIn 1085
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin -1077,1 >>Turn in Special Delivery for Gaxim if you have it
+    .target Gaxim Rustfizzle
+    .isOnQuest 1077
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -81,22 +98,10 @@ step
     .isQuestTurnedIn 1077
     .isQuestTurnedIn 1074
 step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin 1085 >>Turn in On Guard in Stonetalon
-    .target Gaxim Rustfizzle
-    .isOnQuest 1085
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .accept 1071 >>Accept A Gnome's Respite
-    .target Gaxim Rustfizzle
-    .isQuestTurnedIn 1085
-step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
     .turnin 1092 >>Turn in Gerenzo's Orders
+    .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
 step
@@ -150,6 +155,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
     .accept 1072 >>Accept An Old Colleague
     .target Gaxim Rustfizzle
+    *An Old Colleague: keep it, you turn it in when you go to Lomac Gearstrip in Ironforge
     .isQuestTurnedIn 1071
 step
     .goto Stonetalon Mountains,59.52,67.15
@@ -224,6 +230,11 @@ step
     .accept 1057 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
 step
+    .goto Stonetalon Mountains,35.79,5.74
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
+    .turnin 86574 >>Turn in Stonetalon Supply Run
+    .target Innkeeper Faralia
+step
     .goto Stonetalon Mountains,30.80,61.32
     >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
     .complete 1057,2
@@ -257,40 +268,17 @@ step
     .complete 1057,3
     .mob Bloodfury Slayer
 step
-    .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1096 >>Turn in Gerenzo Wrenchwhistle
-    .target Ziz Fizziks
-    .isOnQuest 1096
-step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
     .turnin 1083 >>Turn in Enraged Spirits
     .target Kaela Shadowspear
     .isOnQuest 1083
 step
-    .goto Ironforge,72.08,51.88
-    >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
-    .turnin 1072 >>Turn in An Old Colleague
-    .target Lomac Gearstrip
-    .isOnQuest 1072
-step
-    .goto Ironforge,72.08,51.88
-    >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
-    .accept 1073 >>Accept Ineptitude + Chemicals = Fun
-    .target Lomac Gearstrip
-    .isQuestTurnedIn 1072
-step
-    .goto Stonetalon Mountains,28.38,12.29
-    >>Open |cRXP_PICK_Alliance Chest|r. Loot |cRXP_LOOT_Minor Mana Potion|r (Ineptitude + Chemicals = Fun)
-    *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Lomac Gearstrip in Ironforge
-    .complete 1073,1
-    .isOnQuest 1073
-step
-    .goto Stonetalon Mountains,35.79,5.74
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
-    .turnin 86574 >>Turn in Stonetalon Supply Run
-    .target Innkeeper Faralia
+    .goto Stonetalon Mountains,58.99,62.60
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    .turnin 1096 >>Turn in Gerenzo Wrenchwhistle
+    .target Ziz Fizziks
+    .isOnQuest 1096
 step
     .goto Stonetalon Mountains,37.10,8.10
     >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
@@ -336,7 +324,7 @@ step
     .accept 2931 >>Accept Castpipe's Task
     .target Gaxim Rustfizzle
     *Castpipe's Task: keep it, you turn it in when you go to Master Mechanic Castpipe in Ironforge
-    *Castpipe's Task: needed for quests in Gnomeregan
+    *Castpipe's Task: a quest of Gnomeregan, done there or close by
 step
     .goto Stonetalon Mountains,32.80,63.45
     >>Kill |cRXP_ENEMY_Charred Ancient|r or |cRXP_ENEMY_Blackened Ancient|r. Loot |cRXP_LOOT_Corroded Shrapnel|r (Wounded Ancients)

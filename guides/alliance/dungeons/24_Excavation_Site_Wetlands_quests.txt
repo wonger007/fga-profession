@@ -95,7 +95,7 @@ step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Kill |cRXP_ENEMY_Highland Horror|r. Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
-    >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r again (Lost in the Thicket Things)
+    >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r or do what the quest asks there (Lost in the Thicket Things)
     .complete 95646,1
     .complete 95647,1
     .mob Highland Horror

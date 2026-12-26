@@ -77,10 +77,13 @@ step
     .target Clerk Lendry
     .isOnQuest 1302
 step
-    .goto Dustwallow Marsh,59.92,40.90
-    >>Sentry Point explored (The Missing Diplomat)
-    .complete 1265,1
-    .isOnQuest 1265
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
+    .turnin -1132,1 >>Turn in Fiora Longears if you have it
+    .accept 1135 >>Accept Highperch Venom
+    .accept 1133 >>Accept Journey to Astranaar
+    .target Fiora Longears
+    *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
@@ -118,13 +121,10 @@ step
     .turnin 1203 >>Turn in Jarl Needs a Blade
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,66.46,45.15
-    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
-    .turnin -1132,1 >>Turn in Fiora Longears if you have it
-    .accept 1135 >>Accept Highperch Venom
-    .accept 1133 >>Accept Journey to Astranaar
-    .target Fiora Longears
-    *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
+    .goto Dustwallow Marsh,59.92,40.90
+    >>Sentry Point explored (The Missing Diplomat)
+    .complete 1265,1
+    .isOnQuest 1265
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
@@ -195,17 +195,17 @@ step
     .target Private Hendel
     .isOnQuest 1324
 step
-    .goto Dustwallow Marsh,46.88,17.52
-    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
-    .accept 1222 >>Accept Stinky's Escape
-    .target "Stinky" Ignatz
-step
     .goto Dustwallow Marsh,57.80,11.60
     >>Kill |cRXP_ENEMY_Mirefin Warrior|r, |cRXP_ENEMY_Mirefin Murloc|r or |cRXP_ENEMY_Mirefin Muckdweller|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
     .complete 1177,1
     .mob Mirefin Warrior
     .mob Mirefin Murloc
     .mob Mirefin Muckdweller
+step
+    .goto Dustwallow Marsh,46.88,17.52
+    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
+    .accept 1222 >>Accept Stinky's Escape
+    .target "Stinky" Ignatz
 step
     .goto Dustwallow Marsh,48.87,24.58
     >>Help Stinky find Bogbean Leaves (Stinky's Escape)
@@ -276,26 +276,26 @@ step
     .accept 98233 >>Accept Sword in the Slime
     .target Guard Jameson
 step
-    .goto Dustwallow Marsh,51.81,54.62
-    >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
-    .complete 98233,1
-    .mob Corrosive Swamp Ooze
-step
     .goto Dustwallow Marsh,36.09,54.31
     >>Talk to |cRXP_FRIENDLY_Balos Jacken|r
     .turnin 1286 >>Turn in The Deserters
     .accept 1287 >>Accept The Deserters
     .target Balos Jacken
 step
-    .goto Dustwallow Marsh,65.50,45.39
-    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
-    .turnin 98233 >>Turn in Sword in the Slime
-    .target Guard Jameson
+    .goto Dustwallow Marsh,51.81,54.62
+    >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
+    .complete 98233,1
+    .mob Corrosive Swamp Ooze
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .turnin 1287 >>Turn in The Deserters
     .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .turnin 98233 >>Turn in Sword in the Slime
+    .target Guard Jameson
 step
     .goto Dustwallow Marsh,46.06,57.09,0
     >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
@@ -319,21 +319,21 @@ step
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
     .target Drazzit Dripvalve
 step
-    .goto Dustwallow Marsh,44.40,78.80
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
-    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
-    .complete 98205,1
-    .complete 98205,2
-    .mob Searing Hatchling
-    .mob Searing Whelp
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
 step
     .goto Dustwallow Marsh,45.90,76.97
     >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
     .complete 98231,1
 step
-    .goto Dustwallow Marsh,43.17,76.10
-    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
+    .goto Dustwallow Marsh,44.80,79.00
+    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    .complete 98205,2
+    .complete 98205,1
+    .mob Searing Whelp
+    .mob Searing Hatchling
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
@@ -386,7 +386,7 @@ step
     .target Fiora Longears
 step
     .goto Dustwallow Marsh,66.21,45.08
-    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r again (Our Man in Theramore)
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r or do what the quest asks there (Our Man in Theramore)
     .complete 95194,1
     .target Sully McCleary
     .isOnQuest 95194
@@ -462,7 +462,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .accept 96381 >>Accept A Bit of Wet Work
     .target Sully McCleary
-    *A Bit of Wet Work: needed for quests in Alcaz Prison
+    *A Bit of Wet Work: a quest of Alcaz Prison, done there or close by
     .isQuestTurnedIn 95198
 step
     .goto Dustwallow Marsh,63.45,42.33

@@ -33,8 +33,8 @@ step
 step
     .goto Dustwallow Marsh,36.42,31.88
     >>Talk to |cRXP_FRIENDLY_Krog|r
-    .turnin 1251 >>Turn in The Black Shield
     .turnin 1268 >>Turn in Suspicious Hoofprints
+    .turnin 1251 >>Turn in The Black Shield
     .turnin 1269 >>Turn in Lieutenant Paval Reethe
     .accept 1321 >>Accept The Black Shield
     .target Krog
@@ -53,6 +53,11 @@ step
     >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
     .accept 1270 >>Accept Stinky's Escape
     .target "Stinky" Ignatz
+step
+    .goto Dustwallow Marsh,48.87,24.58
+    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
+    *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
+    .complete 1270,1
 step
     .goto Dustwallow Marsh,57.40,20.20
     >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
@@ -89,15 +94,18 @@ step
     .accept 1206 >>Accept Jarl Needs Eyes
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,40.96,36.69
-    >>Talk to |cRXP_FRIENDLY_Ogron|r
-    .accept 1273 >>Accept Questioning Reethe
-    .target Ogron
+    .goto Dustwallow Marsh,36.53,30.79
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    .turnin 1321 >>Turn in The Black Shield
+    .accept 1322 >>Accept The Black Shield
+    .target Do'gol
 step
-    .goto Dustwallow Marsh,35.15,38.26
-    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
-    .turnin 1177 >>Turn in Hungry!
-    .target Mudcrush Durtfeet
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .turnin 1238 >>Turn in The Lost Report
+    .turnin 1201 >>Turn in Theramore Spies
+    .accept 1202 >>Accept The Theramore Docks
+    .target Nazeer Bloodpike
 step
     .goto Dustwallow Marsh,32.32,22.29
     >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
@@ -106,23 +114,15 @@ step
     .mob Darkmist Spider
     .mob Darkmist Lurker
 step
-    .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1201 >>Turn in Theramore Spies
-    .turnin 1238 >>Turn in The Lost Report
-    .accept 1202 >>Accept The Theramore Docks
-    .target Nazeer Bloodpike
+    .goto Dustwallow Marsh,35.15,38.26
+    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
+    .turnin 1177 >>Turn in Hungry!
+    .target Mudcrush Durtfeet
 step
-    .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
-    .turnin 1321 >>Turn in The Black Shield
-    .accept 1322 >>Accept The Black Shield
-    .target Do'gol
-step
-    .goto Dustwallow Marsh,48.87,24.58
-    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
-    *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
-    .complete 1270,1
+    .goto Dustwallow Marsh,40.96,36.69
+    >>Talk to |cRXP_FRIENDLY_Ogron|r
+    .accept 1273 >>Accept Questioning Reethe
+    .target Ogron
 step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
@@ -299,8 +299,8 @@ step
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .accept 98205 >>Accept Whelps are the Worst!
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
+    .accept 98205 >>Accept Whelps are the Worst!
     .target Drazzit Dripvalve
 step
     .goto Dustwallow Marsh,43.17,76.10
@@ -395,7 +395,7 @@ step
     .accept 95483 >>Accept Thrall Needs to Know
     .target Dead Orc
     *Thrall Needs to Know: keep it, you turn it in when you go to Thrall in Orgrimmar
-    *Thrall Needs to Know: needed for quests in Alcaz Prison
+    *Thrall Needs to Know: a quest of Alcaz Prison, done there or close by
     *Only if you have done Bad News for Folkar (96369)
     .isQuestTurnedIn 96369
 step

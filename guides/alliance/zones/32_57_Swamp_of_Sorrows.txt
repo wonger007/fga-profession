@@ -247,8 +247,8 @@ step
     .isQuestTurnedIn 624
 step
     .goto Swamp of Sorrows,13.67,71.72
-    >>Kill |cRXP_ENEMY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
-    .mob Itharius
+    >>Talk to |cRXP_FRIENDLY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
+    .target Itharius
     .collect 10589,1,3374
     .use 10589
     .accept 3374 >>Accept The Essence of Eranikus

@@ -71,7 +71,7 @@ step
     .accept 4283 >>Accept FIFTY! YEP!
     .accept 4286 >>Accept The Good Stuff
     .target Oralius
-    *The Good Stuff: needed for quests in Blackrock Depths
+    *The Good Stuff: a quest of Blackrock Depths, done there or close by
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -303,7 +303,7 @@ step
     .target Mayara Brightwing
     *Delivery to Ridgewell: keep it, you turn it in when you go to Count Remington Ridgewell in Stormwind City
     *Doomrigger's Clasp: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Delivery to Ridgewell: needed for quests in Blackrock Spire
+    *Delivery to Ridgewell: a quest of Blackrock Spire, done there or close by
 step
     .goto Burning Steppes,85.41,70.06
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
