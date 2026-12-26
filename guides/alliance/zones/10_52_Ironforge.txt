@@ -174,15 +174,22 @@ step
     .turnin 2927 >>Turn in The Day After
     .target Ozzie Togglevolt
 step
-    .goto Ironforge,72.73,94.01,0
+    .goto Ironforge,39.04,88.05,0
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Ironforge,72.73,94.01
-    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
-    .accept 1179 >>Accept The Brassbolts Brothers (level 28)
-    .target Pilot Longbeard
-    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
+    .goto Ironforge,39.04,88.05
+    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
+    .turnin -689,1 >>Turn in A King's Tribute if you have it
+    .target Grand Mason Marblesten
+    .isOnQuest 689
+step
+    .goto Ironforge,39.04,88.05
+    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
+    .accept 700 >>Accept A King's Tribute
+    .target Grand Mason Marblesten
+    *Only if you have done A King's Tribute (689, starts in Ironforge)
+    .isQuestTurnedIn 689
 step
     .goto Ironforge,63.50,67.30
     >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
@@ -197,30 +204,11 @@ step
     *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
     .isQuestTurnedIn 637
 step
-    .goto Ironforge,69.83,48.10
-    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .accept 2930 >>Accept Data Rescue
-    .target Master Mechanic Castpipe
-    *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
-step
-    .goto Ironforge,67.92,46.10
-    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
-    .accept 2924 >>Accept Essential Artificials
-    .target Klockmort Spannerspan
-    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -98313,1 >>Turn in For Further Study if you have it
-    .target Historian Karnik
-    .isOnQuest 98313
-step
-    .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
-    .turnin -98824,1 >>Turn in Prehistoric Prism if you have it
-    .target High Explorer Magellas
-    .isOnQuest 98824
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin 700 >>Turn in A King's Tribute
+    .target King Magni Bronzebeard
+    .isOnQuest 700
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
@@ -240,53 +228,46 @@ step
     .target Grand Mason Marblesten
     .isOnQuest 686
 step
-    .goto Ironforge,39.04,88.05
-    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
-    .turnin -689,1 >>Turn in A King's Tribute if you have it
-    .target Grand Mason Marblesten
-    .isOnQuest 689
+    .goto Ironforge,72.73,94.01
+    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
+    .accept 1179 >>Accept The Brassbolts Brothers (level 28)
+    .target Pilot Longbeard
+    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
 step
-    .goto Ironforge,39.04,88.05
-    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
-    .accept 700 >>Accept A King's Tribute
-    .target Grand Mason Marblesten
-    *Only if you have done A King's Tribute (689, starts in Ironforge)
-    .isQuestTurnedIn 689
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .accept 2930 >>Accept Data Rescue
+    .target Master Mechanic Castpipe
+    *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
 step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 700 >>Turn in A King's Tribute
-    .target King Magni Bronzebeard
-    .isOnQuest 700
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
+    .accept 2924 >>Accept Essential Artificials
+    .target Klockmort Spannerspan
+    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
 step
-    .goto Ironforge,39.09,56.20,0
+    .goto Ironforge,69.93,18.55
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    .turnin -98824,1 >>Turn in Prehistoric Prism if you have it
+    .target High Explorer Magellas
+    .isOnQuest 98824
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -98313,1 >>Turn in For Further Study if you have it
+    .target Historian Karnik
+    .isOnQuest 98313
+step
+    .goto Ironforge,74.64,11.74,0
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
-step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin -98300,1 >>Turn in Word to Ironforge if you have it
-    .target King Magni Bronzebeard
-    .isOnQuest 98300
-step
-    .goto Ironforge,68.75,48.97
-    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
-    .accept 2929 >>Accept The Grand Betrayal
-    .target High Tinker Mekkatorque
-    *The Grand Betrayal: done inside Gnomeregan. Pick it up now, finish it with a group
-step
-    .goto Ironforge,69.95,21.26
-    >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
-    .accept 1453 >>Accept Reclaimers' Business in Desolace
-    .target Roetten Stonehammer
-    *Reclaimers' Business in Desolace: keep it, you turn it in when you go to Kreldig Ungor in Desolace
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin -514,1 >>Turn in Letter to Stormpike if you have it
-    .accept 707 >>Accept Ironband Wants You!
     .target Prospector Stormpike
-    *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
+    .isOnQuest 514
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
@@ -295,6 +276,30 @@ step
     *Further Mysteries: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     *Only if you have done Letter to Stormpike (514, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 514
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .accept 707 >>Accept Ironband Wants You!
+    .target Prospector Stormpike
+    *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
+step
+    .goto Ironforge,69.95,21.26
+    >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
+    .accept 1453 >>Accept Reclaimers' Business in Desolace
+    .target Roetten Stonehammer
+    *Reclaimers' Business in Desolace: keep it, you turn it in when you go to Kreldig Ungor in Desolace
+step
+    .goto Ironforge,68.75,48.97
+    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
+    .accept 2929 >>Accept The Grand Betrayal
+    .target High Tinker Mekkatorque
+    *The Grand Betrayal: done inside Gnomeregan. Pick it up now, finish it with a group
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -98300,1 >>Turn in Word to Ironforge if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 98300
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
@@ -382,10 +387,19 @@ step
 step
     .goto Ironforge,69.95,21.26
     >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
-    .turnin -1457,1 >>Turn in The Karnitol Shipwreck if you have it
     .turnin -1467,1 >>Turn in Reagents for Reclaimers Inc. if you have it
+    .turnin -1457,1 >>Turn in The Karnitol Shipwreck if you have it
     .target Roetten Stonehammer
-    .isOnQuest 1457,1467
+    .isOnQuest 1467,1457
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .turnin -2240,1 >>Turn in The Hidden Chamber if you have it
+    .turnin -554,1 >>Turn in Stormpike's Deciphering if you have it
+    .accept 2398 >>Accept The Lost Dwarves
+    .target Prospector Stormpike
+    *The Lost Dwarves: keep it, you turn it in when you go to Baelog in Uldaman
+    *The Lost Dwarves: done inside Uldaman. Pick it up now, finish it with a group
 step
     .goto Ironforge,74.97,12.48
     >>Talk to |cRXP_FRIENDLY_Librarian Mae Paledust|r
@@ -393,20 +407,12 @@ step
     .target Librarian Mae Paledust
     *Mythology of the Titans: done inside Scarlet Monastery. Pick it up now, finish it with a group
 step
-    .goto Ironforge,74.64,11.74
-    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .turnin -554,1 >>Turn in Stormpike's Deciphering if you have it
-    .turnin -2240,1 >>Turn in The Hidden Chamber if you have it
-    .accept 2398 >>Accept The Lost Dwarves
-    .target Prospector Stormpike
-    *The Lost Dwarves: keep it, you turn it in when you go to Baelog in Uldaman
-    *The Lost Dwarves: done inside Uldaman. Pick it up now, finish it with a group
-step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
     .target Historian Karnik
-    .isOnQuest 724
+    .isOnQuest 95799,724
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -415,12 +421,6 @@ step
     *Passing Word of a Threat: needed for quests in Uldaman
     *Only if you have done Prospect of Faith (724, starts in Badlands)
     .isQuestTurnedIn 724
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
-    .target Historian Karnik
-    .isOnQuest 95799
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
@@ -461,17 +461,17 @@ step
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin -2204,1 >>Turn in Restoring the Necklace if you have it
-    .target Talvash del Kissel
-    .isOnQuest 2204
-step
-    .goto Ironforge,36.38,3.61
-    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .accept 2200 >>Accept Back to Uldaman
     .target Talvash del Kissel
     *Back to Uldaman: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
     *Back to Uldaman: done inside Uldaman. Pick it up now, finish it with a group
     .isQuestTurnedIn 2199
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
+    .turnin -2204,1 >>Turn in Restoring the Necklace if you have it
+    .target Talvash del Kissel
+    .isOnQuest 2204
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
@@ -555,6 +555,12 @@ step
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -2977,1 >>Turn in Return to Ironforge if you have it
+    .target Historian Karnik
+    .isOnQuest 2977
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
     .turnin 2963 >>Turn in Portents of Uldum
     .target Historian Karnik
     .isOnQuest 2963
@@ -568,16 +574,15 @@ step
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -2977,1 >>Turn in Return to Ironforge if you have it
-    .accept 3448 >>Accept Passing the Burden
-    .target Historian Karnik
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
     .accept 2964 >>Accept A Future Task
     .target Historian Karnik
     *Only if you have done Return to Ironforge (2977, starts in Tanaris)
     .isQuestTurnedIn 2977
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .accept 3448 >>Accept Passing the Burden
+    .target Historian Karnik
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
@@ -617,10 +622,10 @@ step
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
     .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
+    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
     .target King Magni Bronzebeard
-    .isOnQuest 4363,4361
+    .isOnQuest 4361,4363
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r

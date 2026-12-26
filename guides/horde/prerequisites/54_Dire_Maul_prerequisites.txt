@@ -13,15 +13,6 @@ step
     *Bring Rugged Leather for The Gordok Ogre Suit
     *Bring Rune Thread for The Gordok Ogre Suit
     +Start collecting the quests
-step
-    .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
-    .accept 5527 >>Accept A Reliquary of Purity (level 56)
-    .target Rabine Saturna
-step
-    .goto Silithus,63.23,55.35
-    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
-    .complete 5527,1
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
@@ -37,9 +28,12 @@ step << Warlock
 step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
-    .turnin 5527 >>Turn in A Reliquary of Purity
-    .accept 5526 >>Accept Shards of the Felvine (level 56)
+    .accept 5527 >>Accept A Reliquary of Purity (level 56)
     .target Rabine Saturna
+step
+    .goto Silithus,63.23,55.35
+    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
+    .complete 5527,1
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
@@ -80,6 +74,12 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
     .accept 7581 >>Accept The Prison's Bindings (level 60) << Warlock
     .target Daio the Decrepit
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin 5527 >>Turn in A Reliquary of Purity
+    .accept 5526 >>Accept Shards of the Felvine (level 56)
+    .target Rabine Saturna
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r

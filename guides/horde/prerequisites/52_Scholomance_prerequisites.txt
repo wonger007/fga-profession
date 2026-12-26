@@ -112,6 +112,26 @@ step
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
+step << Shaman
+    .goto Orgrimmar,38.66,35.92
+    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
+    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
+    .target Sagorne Creststrider
+step << Shaman
+    .goto Tanaris,51.46,28.81,0
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    .complete 7667,1
+step
+    .goto Tanaris,51.46,28.81
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    .turnin 5514 >>Turn in Mold Rhymes With...
+    .accept 5802 >>Accept Fire Plume Forged (level 55)
+    .target Krinkle Goodsteel
+step
+    .goto Un'Goro Crater,48.86,47.01
+    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r. You need |cRXP_LOOT_Skeleton Key Mold|r for this, which the quest gives you (Fire Plume Forged)
+    .complete 5802,1
+    .use 14644
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -147,26 +167,6 @@ step
     .turnin 4735 >>Turn in Egg Collection
     .accept 5522 >>Accept Leonid Barthalomew (level 57)
     .target Tinkee Steamboil
-step
-    .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
-    .turnin 5514 >>Turn in Mold Rhymes With...
-    .accept 5802 >>Accept Fire Plume Forged (level 55)
-    .target Krinkle Goodsteel
-step
-    .goto Un'Goro Crater,48.86,47.01
-    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r. You need |cRXP_LOOT_Skeleton Key Mold|r for this, which the quest gives you (Fire Plume Forged)
-    .complete 5802,1
-    .use 14644
-step << Shaman
-    .goto Orgrimmar,38.66,35.92
-    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
-    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
-    .target Sagorne Creststrider
-step << Shaman
-    .goto Felwood,35.93,44.42,0
-    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
-    .complete 7667,1
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
@@ -189,19 +189,12 @@ step << Warlock
     >>Get |cRXP_LOOT_Xorothian Stardust|r from |cRXP_FRIENDLY_Ur'dan|r. You may have to buy it or do something for it (Xorothian Stardust)
     .complete 7625,1
     .target Ur'dan
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .turnin 5522 >>Turn in Leonid Barthalomew
-    .accept 5531 >>Accept Betina Bigglezink (level 57)
-    .target Leonid Barthalomew the Revered
-step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .turnin 5531 >>Turn in Betina Bigglezink
-    .accept 5529 >>Accept Plagued Hatchlings (level 55)
-    .accept 4771 >>Accept Dawn's Gambit (level 57)
-    .target Betina Bigglezink
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7625 >>Turn in Xorothian Stardust << Warlock
+    .accept 7629 >>Accept Imp Delivery (level 60) << Warlock
+    .target Gorzeeki Wildeyes
 step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
@@ -237,12 +230,19 @@ step << Paladin/Priest/Rogue
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
     .target Loren Ravenlock
-step << Warlock
-    .goto Burning Steppes,12.44,31.63
-    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
-    .turnin 7625 >>Turn in Xorothian Stardust << Warlock
-    .accept 7629 >>Accept Imp Delivery (level 60) << Warlock
-    .target Gorzeeki Wildeyes
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin 5522 >>Turn in Leonid Barthalomew
+    .accept 5531 >>Accept Betina Bigglezink (level 57)
+    .target Leonid Barthalomew the Revered
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .turnin 5531 >>Turn in Betina Bigglezink
+    .accept 5529 >>Accept Plagued Hatchlings (level 55)
+    .accept 4771 >>Accept Dawn's Gambit (level 57)
+    .target Betina Bigglezink
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r

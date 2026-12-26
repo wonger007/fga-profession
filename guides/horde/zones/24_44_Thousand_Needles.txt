@@ -45,21 +45,6 @@ step
     >>Click |cRXP_PICK_Wanted Poster - Arnak Grimtotem|r
     .accept 5147 >>Accept WANTED: Arnak Grimtotem (level 25)
 step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
-    .accept 4821 >>Accept Alien Egg
-    .target Hagar Lightninghoof
-step
-    .goto Thousand Needles,37.63,56.13
-    >>Open |cRXP_PICK_Alien Egg|r. Loot |cRXP_LOOT_Alien Egg|r (Alien Egg)
-    .complete 4821,1
-step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
-    .turnin 4821 >>Turn in Alien Egg
-    .accept 4865 >>Accept Serpent Wild
-    .target Hagar Lightninghoof
-step
     .goto Thousand Needles,44.93,48.92
     >>Talk to |cRXP_FRIENDLY_Elu|r
     .accept 4767 >>Accept Wind Rider (level 25)
@@ -97,6 +82,52 @@ step
     >>Escort Lakota Windsong from the Darkcloud Pinnacle. (Free at Last)
     .complete 4904,1
 step
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    .accept 4821 >>Accept Alien Egg
+    .target Hagar Lightninghoof
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    .turnin 4542 >>Turn in Message to Freewind Post
+    .accept 4841 >>Accept Pacify the Centaur
+    .target Cliffwatcher Longhorn
+step
+    .goto Thousand Needles,37.63,56.13
+    >>Open |cRXP_PICK_Alien Egg|r. Loot |cRXP_LOOT_Alien Egg|r (Alien Egg)
+    .complete 4821,1
+step
+    .goto Thousand Needles,42.85,39.14
+    >>Kill |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
+    >>Kill |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
+    >>Kill |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
+    .complete 4841,3
+    .complete 4841,1
+    .complete 4841,2
+    .mob Galak Windchaser
+    .mob Galak Scout
+    .mob Galak Wrangler
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    .turnin 4841 >>Turn in Pacify the Centaur
+    .accept 5064 >>Accept Grimtotem Spying
+    .target Cliffwatcher Longhorn
+step
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    .turnin 4821 >>Turn in Alien Egg
+    .accept 4865 >>Accept Serpent Wild
+    .target Hagar Lightninghoof
+step
+    .goto Thousand Needles,33.76,39.99
+    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
+    .complete 5064,2
+step
+    .goto Thousand Needles,18.02,41.68
+    >>Open |cRXP_PICK_Highperch Wyvern Egg|r. Loot |cRXP_LOOT_Highperch Wyvern Egg|r (Wind Rider)
+    .complete 4767,1
+step
     .goto Thousand Needles,17.89,40.57
     >>Talk to |cRXP_FRIENDLY_Pao'ka Swiftmountain|r
     .accept 4770 >>Accept Homeward Bound (level 25)
@@ -105,10 +136,6 @@ step
     .goto Thousand Needles,15.15,32.65
     >>Escort Pao'ka from Highperch (Homeward Bound)
     .complete 4770,1
-step
-    .goto Thousand Needles,12.19,36.13
-    >>Open |cRXP_PICK_Highperch Wyvern Egg|r. Loot |cRXP_LOOT_Highperch Wyvern Egg|r (Wind Rider)
-    .complete 4767,1
 step
     .goto Thousand Needles,21.25,32.06
     >>Talk to |cRXP_FRIENDLY_Kanati Greycloud|r
@@ -128,42 +155,10 @@ step
 step
     .goto Thousand Needles,21.54,32.35
     >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
-    .turnin 4865 >>Turn in Serpent Wild
     .turnin 4770 >>Turn in Homeward Bound
+    .turnin 4865 >>Turn in Serpent Wild
     .accept 5062 >>Accept Sacred Fire
     .target Motega Firemane
-step
-    .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 4542 >>Turn in Message to Freewind Post
-    .accept 4841 >>Accept Pacify the Centaur
-    .target Cliffwatcher Longhorn
-step
-    .goto Thousand Needles,44.93,48.92
-    >>Talk to |cRXP_FRIENDLY_Elu|r
-    .turnin 4767 >>Turn in Wind Rider
-    .target Elu
-step
-    .goto Thousand Needles,42.85,39.14
-    >>Kill |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
-    >>Kill |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
-    >>Kill |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
-    .complete 4841,3
-    .complete 4841,1
-    .complete 4841,2
-    .mob Galak Windchaser
-    .mob Galak Scout
-    .mob Galak Wrangler
-step
-    .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 4841 >>Turn in Pacify the Centaur
-    .accept 5064 >>Accept Grimtotem Spying
-    .target Cliffwatcher Longhorn
-step
-    .goto Thousand Needles,33.76,39.99
-    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
-    .complete 5064,2
 step
     .goto Thousand Needles,31.79,32.58
     >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #1|r (Grimtotem Spying)
@@ -176,6 +171,11 @@ step
     .goto Thousand Needles,39.34,41.53
     >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
     .complete 5064,3
+step
+    .goto Thousand Needles,44.93,48.92
+    >>Talk to |cRXP_FRIENDLY_Elu|r
+    .turnin 4767 >>Turn in Wind Rider
+    .target Elu
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
@@ -217,6 +217,13 @@ step
     .mob Stormheart
     .isOnQuest 97985
 step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 5762 >>Accept Hemet Nesingwary (level 28)
+    .accept 1110 >>Accept Rocket Car Parts (level 28)
+    .target Kravel Koalbeard
+    *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
+step
     .goto Thousand Needles,78.06,77.13
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .accept 1104 >>Accept Salt Flat Venom (level 28)
@@ -254,34 +261,27 @@ step
     .mob Sparkleshell Tortoise
     .mob Saltstone Basilisk
 step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 5762 >>Accept Hemet Nesingwary (level 28)
-    .accept 1110 >>Accept Rocket Car Parts (level 28)
-    .target Kravel Koalbeard
-    *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
-step
-    .goto Thousand Needles,77.95,89.18
-    >>Kill |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
-    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
-    .complete 1175,3
-    .complete 1175,2
-    .mob Saltstone Gazer
-    .mob Saltstone Crystalhide
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .turnin 1176 >>Turn in Load Lightening
+    .target Pozzik
 step
     .goto Thousand Needles,79.34,86.64
     >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
     .complete 1110,1
+    .complete 1175,2
+    .mob Saltstone Crystalhide
+step
+    .goto Thousand Needles,77.95,89.18
+    >>Kill |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
+    .complete 1175,3
+    .mob Saltstone Gazer
 step
     .goto Thousand Needles,81.63,77.95
     >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
     .turnin 1175 >>Turn in A Bump in the Road
     .target Trackmaster Zherin
-step
-    .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .turnin 1176 >>Turn in Load Lightening
-    .target Pozzik
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
@@ -444,6 +444,13 @@ step
     .isOnQuest 1147
 step
     .goto Thousand Needles,71.74,83.32
+    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Intact Silithid Carapace|r (Parts of the Swarm)
+    .complete 1148,3
+    .mob Silithid Hive Drone
+    .mob Silithid Invader
+    .mob Silithid Searcher
+step
+    .goto Thousand Needles,71.74,83.32
     >>Kill |cRXP_ENEMY_Silithid Searcher|r (The Swarm Grows)
     .complete 1147,1
     .mob Silithid Searcher
@@ -452,11 +459,9 @@ step
     .goto Thousand Needles,71.74,83.32
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Silithid Heart|r (Parts of the Swarm)
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Silithid Talon|r (Parts of the Swarm)
-    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Intact Silithid Carapace|r (Parts of the Swarm)
     *Parts of the Swarm: keep it, you turn it in when you go to Korran in The Barrens
     .complete 1148,1
     .complete 1148,2
-    .complete 1148,3
     .mob Silithid Hive Drone
     .mob Silithid Invader
     .mob Silithid Searcher
@@ -467,36 +472,12 @@ step
     .target Moktar Krin
     .isOnQuest 1147
 step
-    .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .turnin -1183,1 >>Turn in Goblin Sponsorship if you have it
-    .accept 1178 >>Accept Goblin Sponsorship
-    .target Pozzik
-    *Goblin Sponsorship: keep it, you turn it in when you go to Gazlowe in The Barrens
-step
-    .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .accept 1186 >>Accept The Eighteenth Pilot
-    .target Pozzik
-    *Only if you have done Goblin Sponsorship (1183, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 1183
-step
-    .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
-    .turnin 1186 >>Turn in The Eighteenth Pilot
-    .target Razzeric
-    .isOnQuest 1186
-step
-    .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .accept 1107 >>Accept Encrusted Tail Fins
-    .target Wizzle Brassbolts
-step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .turnin -1112,1 >>Turn in Parts for Kravel if you have it
+    .accept 1111 >>Accept Wharfmaster Dizzywig
     .target Kravel Koalbeard
-    .isOnQuest 1112
+    *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -519,20 +500,70 @@ step
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 1111 >>Accept Wharfmaster Dizzywig
-    .target Kravel Koalbeard
-    *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
-step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .accept 1115 >>Accept The Rumormonger
     .target Kravel Koalbeard
     *The Rumormonger: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
     .isQuestTurnedIn 1114
 step
-    .goto Thousand Needles,77.79,77.27,0
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .accept 1107 >>Accept Encrusted Tail Fins
+    .target Wizzle Brassbolts
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .turnin -1183,1 >>Turn in Goblin Sponsorship if you have it
+    .accept 1178 >>Accept Goblin Sponsorship
+    .target Pozzik
+    *Goblin Sponsorship: keep it, you turn it in when you go to Gazlowe in The Barrens
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .accept 1186 >>Accept The Eighteenth Pilot
+    .target Pozzik
+    *Only if you have done Goblin Sponsorship (1183, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1183
+step
+    .goto Thousand Needles,80.33,76.09
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    .turnin 1186 >>Turn in The Eighteenth Pilot
+    .target Razzeric
+    .isOnQuest 1186
+step
+    .goto Thousand Needles,80.33,76.09,0
     >>|cRXP_WARN_The next quests are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
+step
+    .goto Thousand Needles,80.33,76.09
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    .turnin -1189,1 >>Turn in Safety First if you have it
+    .target Razzeric
+    .isOnQuest 1189
+step
+    .goto Thousand Needles,80.33,76.09
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    .accept 1187 >>Accept Razzeric's Tweaking
+    .target Razzeric
+    .isQuestTurnedIn 1186
+step
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    .turnin -1137,1 >>Turn in News for Fizzle if you have it
+    .target Fizzle Brassbolts
+    .isOnQuest 1137
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
+    .target Kravel Koalbeard
+    .isOnQuest 1119
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1120 >>Accept Get the Gnomes Drunk
+    .target Kravel Koalbeard
+    *Only if you have done Zanzil's Mixture and a Fool's Stout (1119, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1119
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -548,65 +579,11 @@ step
     *Only if you have done Rumors for Kravel (1117, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1117
 step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
-    .target Kravel Koalbeard
-    .isOnQuest 1119
-step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 1120 >>Accept Get the Gnomes Drunk
-    .target Kravel Koalbeard
-    *Only if you have done Zanzil's Mixture and a Fool's Stout (1119, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 1119
-step
-    .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
-    .turnin -1137,1 >>Turn in News for Fizzle if you have it
-    .target Fizzle Brassbolts
-    .isOnQuest 1137
-step
-    .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .accept 1190 >>Accept Keeping Pace
-    .target Pozzik
-    *Only if you have done News for Fizzle (1137, starts in Badlands)
-    .isQuestTurnedIn 1137
-step
-    .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
-    .turnin -1189,1 >>Turn in Safety First if you have it
-    .target Razzeric
-    .isOnQuest 1189
-step
-    .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
-    .accept 1187 >>Accept Razzeric's Tweaking
-    .target Razzeric
-    .isQuestTurnedIn 1186
-step
-    .goto Thousand Needles,79.90,76.74
-    >>Talk to |cRXP_FRIENDLY_Goblin Pit Boss|r
-    .turnin -1121,1 >>Turn in Get the Goblins Drunk if you have it
-    .target Goblin Pit Boss
-    .isOnQuest 1121
-step
     .goto Thousand Needles,77.56,76.94
     >>Talk to |cRXP_FRIENDLY_Gnome Pit Boss|r
     .turnin 1120 >>Turn in Get the Gnomes Drunk
     .target Gnome Pit Boss
     .isOnQuest 1120
-step
-    .goto Thousand Needles,77.21,77.39
-    >>Click |cRXP_PICK_Rizzle's Unguarded Plans|r
-    .turnin 1190 >>Turn in Keeping Pace
-    .isOnQuest 1190
-step
-    .goto Thousand Needles,77.21,77.39
-    >>Click |cRXP_PICK_Rizzle's Unguarded Plans|r
-    .accept 1194 >>Accept Rizzle's Schematics
-    .isQuestTurnedIn 1190
 step
     .goto Thousand Needles,45.34,49.18
     >>Click |cRXP_PICK_Lost Shipping Crate|r
@@ -625,23 +602,12 @@ step
     .mob Saltscale Forager
     .mob Saltscale Hunter
 step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 1122 >>Accept Report Back to Fizzlebub
-    .target Kravel Koalbeard
-    *Report Back to Fizzlebub: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
-    .isQuestTurnedIn 1120
-step
-    .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .turnin 1107 >>Turn in Encrusted Tail Fins
-    .target Wizzle Brassbolts
-step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .turnin 1194 >>Turn in Rizzle's Schematics
+    .accept 1190 >>Accept Keeping Pace
     .target Pozzik
-    .isOnQuest 1194
+    *Only if you have done News for Fizzle (1137, starts in Badlands)
+    .isQuestTurnedIn 1137
 step
     .goto Thousand Needles,80.33,76.09
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
@@ -655,3 +621,37 @@ step
     .target Razzeric
     *Safety First: keep it, you turn it in when you go to Shreev in Tanaris
     .isQuestTurnedIn 1187
+step
+    .goto Thousand Needles,79.90,76.74
+    >>Talk to |cRXP_FRIENDLY_Goblin Pit Boss|r
+    .turnin -1121,1 >>Turn in Get the Goblins Drunk if you have it
+    .target Goblin Pit Boss
+    .isOnQuest 1121
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1122 >>Accept Report Back to Fizzlebub
+    .target Kravel Koalbeard
+    *Report Back to Fizzlebub: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
+    .isQuestTurnedIn 1120
+step
+    .goto Thousand Needles,77.21,77.39
+    >>Click |cRXP_PICK_Rizzle's Unguarded Plans|r
+    .turnin 1190 >>Turn in Keeping Pace
+    .isOnQuest 1190
+step
+    .goto Thousand Needles,77.21,77.39
+    >>Click |cRXP_PICK_Rizzle's Unguarded Plans|r
+    .accept 1194 >>Accept Rizzle's Schematics
+    .isQuestTurnedIn 1190
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .turnin 1107 >>Turn in Encrusted Tail Fins
+    .target Wizzle Brassbolts
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .turnin 1194 >>Turn in Rizzle's Schematics
+    .target Pozzik
+    .isOnQuest 1194

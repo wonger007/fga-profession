@@ -63,27 +63,9 @@ step
     .complete 4450,2
     .mob Glassweb Spider
 step
-    .goto Searing Gorge,38.80,28.51,0
+    .goto Searing Gorge,39.06,38.99,0
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
-step
-    .goto Searing Gorge,38.80,28.51
-    >>Talk to |cRXP_FRIENDLY_Master Smith Burninate|r
-    .accept 7722 >>Accept What the Flux?
-    .target Master Smith Burninate
-step
-    .goto Searing Gorge,38.58,27.81
-    >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
-    .accept 7723 >>Accept Curse These Fat Fingers
-    .accept 7724 >>Accept Fiery Menace!
-    .accept 7727 >>Accept Incendosaurs? Whateverosaur is More Like It
-    .target Hansel Heavyhands
-step
-    .goto Searing Gorge,37.65,26.47
-    >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
-    .accept 7701 >>Accept WANTED: Overseer Maltorius
-    .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass
-    .accept 7729 >>Accept JOB OPPORTUNITY: Culling the Competition
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -103,24 +85,42 @@ step
     .target Velarok Windblade
     *The Flawless Flame: needed for quests in Blackrock Depths
 step
-    .goto Searing Gorge,43.26,44.02
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
-    .complete 7723,1
-    .mob Heavy War Golem
+    .goto Searing Gorge,38.80,28.51
+    >>Talk to |cRXP_FRIENDLY_Master Smith Burninate|r
+    .accept 7722 >>Accept What the Flux?
+    .target Master Smith Burninate
 step
-    .goto Searing Gorge,52.24,50.37
-    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
-    .complete 3442,1
-    .complete 3442,2
-    .mob Magma Elemental
-    .mob Blazing Elemental
-    .mob Heavy War Golem
+    .goto Searing Gorge,38.58,27.81
+    >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
+    .accept 7723 >>Accept Curse These Fat Fingers
+    .accept 7724 >>Accept Fiery Menace!
+    .accept 7727 >>Accept Incendosaurs? Whateverosaur is More Like It
+    .target Hansel Heavyhands
+step
+    .goto Searing Gorge,37.65,26.47
+    >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
+    .accept 7701 >>Accept WANTED: Overseer Maltorius
+    .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass
+    .accept 7729 >>Accept JOB OPPORTUNITY: Culling the Competition
 step
     .goto Searing Gorge,48.46,26.48
     >>Kill |cRXP_ENEMY_Incendosaur|r (Incendosaurs? Whateverosaur is More Like It)
     .complete 7727,1
     .mob Incendosaur
+step
+    .goto Searing Gorge,52.24,50.37
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    .complete 3442,2
+    .complete 3442,1
+    .mob Heavy War Golem
+    .mob Magma Elemental
+    .mob Blazing Elemental
+step
+    .goto Searing Gorge,43.26,44.02
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
+    .complete 7723,1
+    .mob Heavy War Golem
 step
     .goto Searing Gorge,40.77,35.89
     >>Kill |cRXP_ENEMY_Overseer Maltorius|r (elite, bring help). Loot |cRXP_LOOT_Head of Overseer Maltorius|r (WANTED: Overseer Maltorius)
@@ -138,13 +138,13 @@ step
 step
     .goto Searing Gorge,40.01,48.33
     >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
     >>Kill |cRXP_ENEMY_Dark Iron Steamsmith|r. Loot |cRXP_LOOT_Smithing Tuyere|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
     >>Kill |cRXP_ENEMY_Dark Iron Taskmaster|r (JOB OPPORTUNITY: Culling the Competition)
-    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
     .complete 3443,1
+    .complete 7729,2
     .complete 7728,1
     .complete 7729,1
-    .complete 7729,2
     .mob Slave Worker
     .mob Dark Iron Slaver
     .mob Dark Iron Taskmaster
@@ -181,8 +181,8 @@ step
 step
     .goto Searing Gorge,38.97,27.51
     >>Talk to |cRXP_FRIENDLY_Taskmaster Scrange|r
-    .turnin 7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
     .turnin 7728 >>Turn in STOLEN: Smithing Tuyere and Lookout's Spyglass
+    .turnin 7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
     .target Taskmaster Scrange
 step
     .goto Searing Gorge,38.58,27.81

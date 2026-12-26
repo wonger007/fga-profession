@@ -95,7 +95,7 @@ CRAFTED = 64  # item flag
 SOURCES = ("npcDrops", "objectDrops", "vendors")
 RANDOM = 15  # an object with this many kinds of loot is a chest found anywhere
 FRIENDLY_TO_ALL, YELLOW = 35, {7, 189}  # NPC factions: helpers and quest props; wild animals
-OFF_CONTINENT = 6000  # yards a trip to another continent counts as
+OFF_CONTINENT = 9000  # yards a trip to another continent counts as
 PLENTY = 10  # spots before a dungeon's portal that are enough to do an objective there
 AT_THE_DOOR = 200  # yards: what a player ready to go in still walks past
 BY_THE_DOOR = 1000  # yards: caves and camps that belong to a dungeon
@@ -591,7 +591,11 @@ class World:
         used = re.search(rf"\b(use|using)\b[^.]*{re.escape(name)}", clean(self.text(q)), re.I)
         if not used and not (item.get("flags") or 0) & USABLE:
             return ""
-        same = [g["item"] for g in self.goals(q) if g["verb"] != "have" and (g["item"] or "").split()[-1:] == name.split()[-1:]]
+        words = lambda text: set(re.findall(r"[\w']{4,}", text.lower())) - {"empty", "filled", "full", "from", "with"}
+        same = [
+            g["item"] for g in self.goals(q)
+            if g["verb"] != "have" and g["item"] and g["item"] not in NO_TOOLS and words(g["item"]) & words(name)
+        ]
         return name if not same or goal["item"] in same else ""  # an empty vial is for the filled vial
 
     def _rewarders(self, q: int, item: dict) -> list[int]:
@@ -982,7 +986,7 @@ def fit_in(order: list[int], placed: list[int], nodes: list[Node], after: list[s
     return [placed[k] for k in order]
 
 
-def route(nodes: list[Node], after: list[set[int]], start: Node | None = None, tries: int = 5) -> list[int]:
+def route(nodes: list[Node], after: list[set[int]], start: Node | None = None, tries: int = 12) -> list[int]:
     """`solve` for stops that all have a place and count for everybody."""
     n = len(nodes)
     need = [0] * n
@@ -1250,7 +1254,7 @@ class Guide:
         for q in sorted(self.arriving):
             for alternatives in w.prereqs(q):
                 for p in alternatives:
-                    rule(index["O", p] or index["T", p], index["O", q])
+                    rule(index["O", p], index["O", q])  # who brings it has turned in the ones before it
         for q in sorted(self.quests):
             rule(index["A", q], index["D", q] + index["T", q])
             rule(index["D", q], index["T", q])
@@ -2055,13 +2059,18 @@ def zone_plan(w: World) -> dict[int, dict]:
             grown = False
             for q in sorted(whole):
                 for alternatives in w.prereqs(q):
-                    if any(p in whole for p in alternatives):
+                    mine = set(w.tags(q))
+                    if any(p in whole and (not w.tags(p) or mine and mine <= set(w.tags(p))) for p in alternatives):
                         continue
-                    for p in alternatives:
-                        if p in w.usable and not w.dungeon_of[p] and not w._all_inside(p, "startedBy") and in_zone(w, p, zone):
+                    known = [
+                        p for p in alternatives
+                        if p in w.usable and not w.dungeon_of[p] and not w._all_inside(p, "startedBy") and in_zone(w, p, zone)
+                    ]
+                    for_all = [p for p in known if not w.tags(p) or mine and mine <= set(w.tags(p))]
+                    for p in for_all[:1] or known:  # one that all can take, or else each class its own
+                        if p not in whole:
                             whole.add(p)
                             grown = True
-                            break
         if len(whole) >= 5:
             plans[zone] = {"quests": whole}
     return plans

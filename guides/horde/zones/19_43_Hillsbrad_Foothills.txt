@@ -22,7 +22,6 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin -493,1 >>Turn in Journey to Hillsbrad Foothills if you have it
     .turnin -1065,1 >>Turn in Journey to Tarren Mill if you have it
     .accept 496 >>Accept Elixir of Suffering
     .accept 501 >>Accept Elixir of Pain (level 21)
@@ -34,6 +33,12 @@ step
     .target Apothecary Lydon
     *Only if you have done Journey to Tarren Mill (1065, starts in Thunder Bluff)
     .isQuestTurnedIn 1065
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .turnin -493,1 >>Turn in Journey to Hillsbrad Foothills if you have it
+    .target Apothecary Lydon
+    .isOnQuest 493
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
@@ -50,25 +55,10 @@ step
     .accept 498 >>Accept The Rescue
     .target Krusk
 step
-    .goto Hillsbrad Foothills,79.79,39.65
-    >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
-    >>Kill |cRXP_ENEMY_Syndicate Rogue|r (WANTED: Syndicate Personnel)
-    >>Kill |cRXP_ENEMY_Syndicate Watchman|r (WANTED: Syndicate Personnel)
-    .complete 498,2
-    .complete 549,1
-    .complete 549,2
-    .mob Syndicate Rogue
-    .mob Syndicate Watchman
-step
-    .goto Hillsbrad Foothills,79.71,43.17
-    >>Kill |cRXP_ENEMY_Syndicate Shadow Mage|r. Loot |cRXP_LOOT_Vial of Innocent Blood|r (Blood of Innocents)
-    .complete 1066,1
-    .mob Syndicate Shadow Mage
-    .isOnQuest 1066
-step
-    .goto Hillsbrad Foothills,75.33,41.50
-    >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
-    .complete 498,1
+    .goto Hillsbrad Foothills,53.42,39.28
+    >>Kill |cRXP_ENEMY_Starving Mountain Lion|r. Loot |cRXP_LOOT_Mountain Lion Blood|r (Elixir of Pain)
+    .complete 501,1
+    .mob Starving Mountain Lion
 step
     .goto Hillsbrad Foothills,65.01,51.83
     >>Kill |cRXP_ENEMY_Giant Moss Creeper|r or |cRXP_ENEMY_Elder Moss Creeper|r. Loot |cRXP_LOOT_Creeper Ichor|r (Elixir of Suffering)
@@ -76,43 +66,32 @@ step
     .mob Giant Moss Creeper
     .mob Elder Moss Creeper
 step
-    .goto Hillsbrad Foothills,53.42,39.28
-    >>Kill |cRXP_ENEMY_Starving Mountain Lion|r. Loot |cRXP_LOOT_Mountain Lion Blood|r (Elixir of Pain)
-    .complete 501,1
-    .mob Starving Mountain Lion
+    .goto Hillsbrad Foothills,79.71,43.17
+    >>Kill |cRXP_ENEMY_Syndicate Watchman|r (WANTED: Syndicate Personnel)
+    >>Kill |cRXP_ENEMY_Syndicate Rogue|r (WANTED: Syndicate Personnel)
+    .complete 549,2
+    .complete 549,1
+    .mob Syndicate Watchman
+    .mob Syndicate Rogue
 step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 501 >>Turn in Elixir of Pain
-    .accept 502 >>Accept Elixir of Pain (level 21)
-    .target Apothecary Lydon
+    .goto Hillsbrad Foothills,79.71,43.17
+    >>Kill |cRXP_ENEMY_Syndicate Shadow Mage|r. Loot |cRXP_LOOT_Vial of Innocent Blood|r (Blood of Innocents)
+    .complete 1066,1
+    .mob Syndicate Shadow Mage
+    .isOnQuest 1066
 step
-    .goto Hillsbrad Foothills,33.22,34.76
-    >>Kill |cRXP_ENEMY_Farmer Ray|r (Battle of Hillsbrad)
-    .complete 527,3
-    .mob Farmer Ray
+    .goto Hillsbrad Foothills,79.79,39.65
+    >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
+    .complete 498,2
 step
-    .goto Hillsbrad Foothills,32.66,35.32
-    >>Talk to |cRXP_FRIENDLY_Stanley|r
-    .turnin 502 >>Turn in Elixir of Pain
-    .target Stanley
+    .goto Hillsbrad Foothills,75.33,41.50
+    >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
+    .complete 498,1
 step
-    .goto Hillsbrad Foothills,33.88,42.42
-    >>Kill |cRXP_ENEMY_Hillsbrad Farmer|r (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Hillsbrad Farmhand|r (Battle of Hillsbrad)
-    .complete 527,1
-    .complete 527,2
-    .mob Hillsbrad Farmer
-    .mob Hillsbrad Farmhand
-step
-    .goto Hillsbrad Foothills,36.40,39.40
-    >>Kill |cRXP_ENEMY_Farmer Getz|r (Battle of Hillsbrad)
-    .complete 527,4
-    .mob Farmer Getz
-step
-    .goto Hillsbrad Foothills,45.37,40.34
-    >>Kill |cRXP_ENEMY_Vicious Gray Bear|r. Loot |cRXP_LOOT_Gray Bear Tongue|r (Elixir of Suffering)
+    .goto Hillsbrad Foothills,64.35,33.97
+    >>Kill |cRXP_ENEMY_Gray Bear|r or |cRXP_ENEMY_Vicious Gray Bear|r. Loot |cRXP_LOOT_Gray Bear Tongue|r (Elixir of Suffering)
     .complete 496,1
+    .mob Gray Bear
     .mob Vicious Gray Bear
 step
     .goto Hillsbrad Foothills,63.24,20.66
@@ -120,15 +99,11 @@ step
     .turnin 498 >>Turn in The Rescue
     .target Krusk
 step
-    .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
-    .turnin 527 >>Turn in Battle of Hillsbrad
-    .turnin 549 >>Turn in WANTED: Syndicate Personnel
-    .target High Executor Darthalia
-step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .turnin 501 >>Turn in Elixir of Pain
     .turnin 496 >>Turn in Elixir of Suffering
+    .accept 502 >>Accept Elixir of Pain (level 21)
     .accept 499 >>Accept Elixir of Suffering
     .target Apothecary Lydon
 step
@@ -150,28 +125,57 @@ step
     .turnin 499 >>Turn in Elixir of Suffering
     .target Umpi
 step
-    .goto Hillsbrad Foothills,61.44,19.06,0
+    .goto Hillsbrad Foothills,36.40,39.40
+    >>Kill |cRXP_ENEMY_Farmer Getz|r (Battle of Hillsbrad)
+    >>Kill |cRXP_ENEMY_Hillsbrad Farmhand|r (Battle of Hillsbrad)
+    .complete 527,4
+    .complete 527,2
+    .mob Farmer Getz
+    .mob Hillsbrad Farmhand
+step
+    .goto Hillsbrad Foothills,33.88,42.42
+    >>Kill |cRXP_ENEMY_Hillsbrad Farmer|r (Battle of Hillsbrad)
+    .complete 527,1
+    .mob Hillsbrad Farmer
+step
+    .goto Hillsbrad Foothills,32.66,35.32
+    >>Talk to |cRXP_FRIENDLY_Stanley|r
+    .turnin 502 >>Turn in Elixir of Pain
+    .target Stanley
+step
+    .goto Hillsbrad Foothills,33.22,34.76
+    >>Kill |cRXP_ENEMY_Farmer Ray|r (Battle of Hillsbrad)
+    .complete 527,3
+    .mob Farmer Ray
+step
+    .goto Hillsbrad Foothills,62.33,20.45
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    .turnin 549 >>Turn in WANTED: Syndicate Personnel
+    .turnin 527 >>Turn in Battle of Hillsbrad
+    .target High Executor Darthalia
+step
+    .goto Hillsbrad Foothills,62.33,20.45,0
     >>|cRXP_WARN_The next quests are for level 22 and up. If you're lower, do another zone of your level first|r
     .xp 22
 step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .accept 509 >>Accept Elixir of Agony (level 24)
-    .target Apothecary Lydon
+    .goto Hillsbrad Foothills,62.33,20.45
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    .accept 528 >>Accept Battle of Hillsbrad
+    .target High Executor Darthalia
+step
+    .goto Hillsbrad Foothills,62.51,19.73
+    >>Click |cRXP_PICK_Dangerous!|r
+    .accept 567 >>Accept Dangerous!
 step
     .goto Hillsbrad Foothills,62.11,19.70
     >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r
     .accept 546 >>Accept Souvenirs of Death
     .target Deathguard Samsa
 step
-    .goto Hillsbrad Foothills,62.51,19.73
-    >>Click |cRXP_PICK_Dangerous!|r
-    .accept 567 >>Accept Dangerous!
-step
-    .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
-    .accept 528 >>Accept Battle of Hillsbrad
-    .target High Executor Darthalia
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .accept 509 >>Accept Elixir of Agony (level 24)
+    .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,32.62,39.79
     >>Kill |cRXP_ENEMY_Citizen Wilkes|r (Dangerous!)
@@ -198,8 +202,8 @@ step
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
-    .turnin 528 >>Turn in Battle of Hillsbrad
     .turnin 567 >>Turn in Dangerous!
+    .turnin 528 >>Turn in Battle of Hillsbrad
     .accept 529 >>Accept Battle of Hillsbrad
     .accept 98094 >>Accept Scout Support
     .target High Executor Darthalia
@@ -258,11 +262,6 @@ step
     .accept 513 >>Accept Elixir of Agony (level 24)
     .target Apothecary Lydon
 step
-    .goto Alterac Mountains,38.58,95.09
-    >>Do what the quest log asks here (Valuable Vantages)
-    .complete 98095,1
-    .use 279395
-step
     .goto Hillsbrad Foothills,30.19,42.16
     >>Kill |cRXP_ENEMY_Hillsbrad Councilman|r (Battle of Hillsbrad)
     >>Go to |cRXP_PICK_Hillsbrad Proclamation|r and do what the quest asks (Battle of Hillsbrad)
@@ -281,18 +280,13 @@ step
     .accept 539 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
 step
-    .goto Hillsbrad Foothills,64.00,53.82
-    >>Talk to |cRXP_FRIENDLY_Deathstalker Masoj|r
-    .turnin 98095 >>Turn in Valuable Vantages
-    .target Deathstalker Masoj
-step
-    .goto Hillsbrad Foothills,31.21,56.01
-    >>Kill |cRXP_ENEMY_Foreman Bonds|r (Battle of Hillsbrad)
+    .goto Hillsbrad Foothills,29.67,54.99
     >>Kill |cRXP_ENEMY_Hillsbrad Miner|r (Battle of Hillsbrad)
-    .complete 539,1
+    >>Kill |cRXP_ENEMY_Foreman Bonds|r (Battle of Hillsbrad)
     .complete 539,2
-    .mob Foreman Bonds
+    .complete 539,1
     .mob Hillsbrad Miner
+    .mob Foreman Bonds
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
@@ -314,9 +308,14 @@ step
     .accept 515 >>Accept Elixir of Agony
     .target Master Apothecary Faranell
 step
-    .goto Hillsbrad Foothills,43.36,68.20,0
+    .goto Alterac Mountains,38.58,95.09,0
     >>Bring |cRXP_LOOT_Strong Troll's Blood Potion|r: from the auction house, a vendor or a profession (Elixir of Agony)
     .complete 515,1
+step
+    .goto Alterac Mountains,38.58,95.09
+    >>Do what the quest log asks here (Valuable Vantages)
+    .complete 98095,1
+    .use 279395
 step
     .goto Hillsbrad Foothills,43.36,68.20
     >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot |cRXP_LOOT_Torn Fin Eye|r (Elixir of Agony)
@@ -341,25 +340,31 @@ step
     .accept 547 >>Accept Humbert's Sword
     .target Deathguard Humbert
 step
-    .goto Hillsbrad Foothills,70.68,78.60
-    >>Kill |cRXP_ENEMY_Dun Garok Rifleman|r (elite, bring help) (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r, |cRXP_ENEMY_Dun Garok Rifleman|r or |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help). Loot |cRXP_LOOT_Humbert's Sword|r (Humbert's Sword)
-    >>Open |cRXP_PICK_Keg of Shindigger Stout|r. Loot |cRXP_LOOT_Keg of Shindigger Stout|r (Elixir of Agony)
-    >>Kill |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help) (Battle of Hillsbrad)
-    .complete 541,2
-    .complete 541,1
-    .complete 547,1
-    .complete 517,1
-    .complete 541,3
-    .mob Dun Garok Rifleman
-    .mob Dun Garok Mountaineer
-    .mob Dun Garok Priest
-step
     .goto Hillsbrad Foothills,72.53,79.65
     >>Kill |cRXP_ENEMY_Captain Ironhill|r (elite, bring help) (Battle of Hillsbrad)
+    >>Kill |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help) (Battle of Hillsbrad)
+    >>Open |cRXP_PICK_Keg of Shindigger Stout|r. Loot |cRXP_LOOT_Keg of Shindigger Stout|r (Elixir of Agony)
+    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r, |cRXP_ENEMY_Dun Garok Rifleman|r or |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help). Loot |cRXP_LOOT_Humbert's Sword|r (Humbert's Sword)
+    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
     .complete 541,4
+    .complete 541,3
+    .complete 517,1
+    .complete 547,1
+    .complete 541,1
     .mob Captain Ironhill
+    .mob Dun Garok Priest
+    .mob Dun Garok Mountaineer
+    .mob Dun Garok Rifleman
+step
+    .goto Hillsbrad Foothills,70.68,78.60
+    >>Kill |cRXP_ENEMY_Dun Garok Rifleman|r (elite, bring help) (Battle of Hillsbrad)
+    .complete 541,2
+    .mob Dun Garok Rifleman
+step
+    .goto Hillsbrad Foothills,64.00,53.82
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Masoj|r
+    .turnin 98095 >>Turn in Valuable Vantages
+    .target Deathstalker Masoj
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
@@ -389,8 +394,8 @@ step
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
-    .accept 533 >>Accept Infiltration
     .accept 1361 >>Accept Regthar Deathgate
+    .accept 533 >>Accept Infiltration
     .target Krusk
     *Regthar Deathgate: keep it, you turn it in when you go to Regthar Deathgate in The Barrens
 step
@@ -419,6 +424,26 @@ step
     .mob Cave Yeti
     .mob Ferocious Yeti
 step
+    .goto Hillsbrad Foothills,61.50,20.93
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
+    .accept 556 >>Accept Stone Tokens
+    .target Keeper Bel'varil
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    .turnin -96984,1 >>Turn in Heart of Disruption if you have it
+    .accept 544 >>Accept Prison Break In
+    .target Magus Wordeen Voidglare
+    *Prison Break In: needed for quests in City of Dalaran
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    .accept 97287 >>Accept Shrewd Negotiations
+    .target Magus Wordeen Voidglare
+    *Shrewd Negotiations: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
+    *Only if you have done Heart of Disruption (96984, starts in Silverpine Forest)
+    .isQuestTurnedIn 96984
+step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 96986 >>Accept The Grave Knight
@@ -441,25 +466,31 @@ step
     .accept 553 >>Accept Helcular's Revenge
     .target Novice Thaivand
 step
-    .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
-    .turnin -96984,1 >>Turn in Heart of Disruption if you have it
-    .accept 544 >>Accept Prison Break In
-    .target Magus Wordeen Voidglare
-    *Prison Break In: needed for quests in City of Dalaran
+    .goto Alterac Mountains,37.55,66.24
+    >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
+    .complete 553,3
+    .use 3710
 step
-    .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
-    .accept 97287 >>Accept Shrewd Negotiations
-    .target Magus Wordeen Voidglare
-    *Shrewd Negotiations: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
-    *Only if you have done Heart of Disruption (96984, starts in Silverpine Forest)
-    .isQuestTurnedIn 96984
+    .goto Alterac Mountains,20.16,84.28
+    >>Kill |cRXP_ENEMY_Ricter|r. Loot |cRXP_LOOT_Bloodstone Marble|r (Prison Break In)
+    >>Kill |cRXP_ENEMY_Alina|r. Loot |cRXP_LOOT_Bloodstone Shard|r (Prison Break In)
+    >>Kill |cRXP_ENEMY_Dermot|r. Loot |cRXP_LOOT_Bloodstone Wedge|r (Prison Break In)
+    .complete 544,2
+    .complete 544,3
+    .complete 544,1
+    .mob Ricter
+    .mob Alina
+    .mob Dermot
 step
-    .goto Hillsbrad Foothills,61.50,20.93
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
-    .accept 556 >>Accept Stone Tokens
-    .target Keeper Bel'varil
+    .goto Alterac Mountains,16.58,89.03
+    >>Kill |cRXP_ENEMY_Kegan Darkmar|r. Loot |cRXP_LOOT_Bloodstone Oval|r (Prison Break In)
+    .complete 544,4
+    .mob Kegan Darkmar
+step
+    .goto Hillsbrad Foothills,26.98,31.50
+    >>Kill |cRXP_ENEMY_Dalaran Theurgist|r. Loot |cRXP_LOOT_Worn Stone Token|r (Stone Tokens)
+    .complete 556,1
+    .mob Dalaran Theurgist
 step
     .goto Hillsbrad Foothills,44.05,26.55
     >>Go to |cRXP_PICK_Flame of Veraz|r and do what the quest asks (Helcular's Revenge)
@@ -468,31 +499,9 @@ step
     .complete 553,1
     .use 3710
 step
-    .goto Hillsbrad Foothills,26.98,31.50
-    >>Kill |cRXP_ENEMY_Dalaran Theurgist|r. Loot |cRXP_LOOT_Worn Stone Token|r (Stone Tokens)
-    .complete 556,1
-    .mob Dalaran Theurgist
-step
-    .goto Alterac Mountains,16.58,89.03
-    >>Kill |cRXP_ENEMY_Kegan Darkmar|r. Loot |cRXP_LOOT_Bloodstone Oval|r (Prison Break In)
-    .complete 544,4
-    .mob Kegan Darkmar
-step
-    .goto Alterac Mountains,19.91,85.97
-    >>Kill |cRXP_ENEMY_Dermot|r. Loot |cRXP_LOOT_Bloodstone Wedge|r (Prison Break In)
-    >>Kill |cRXP_ENEMY_Alina|r. Loot |cRXP_LOOT_Bloodstone Shard|r (Prison Break In)
-    >>Kill |cRXP_ENEMY_Ricter|r. Loot |cRXP_LOOT_Bloodstone Marble|r (Prison Break In)
-    .complete 544,1
-    .complete 544,3
-    .complete 544,2
-    .mob Dermot
-    .mob Alina
-    .mob Ricter
-step
-    .goto Alterac Mountains,37.55,66.24
-    >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
-    .complete 553,3
-    .use 3710
+    .goto Hillsbrad Foothills,52.75,53.37
+    >>Click |cRXP_PICK_Helcular's Grave|r
+    .turnin 553 >>Turn in Helcular's Revenge
 step
     .goto Hillsbrad Foothills,61.50,20.93
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
@@ -519,56 +528,12 @@ step
     .accept 518 >>Accept The Crown of Will
     .target Melisara
 step
-    .goto Hillsbrad Foothills,52.75,53.37
-    >>Click |cRXP_PICK_Helcular's Grave|r
-    .turnin 553 >>Turn in Helcular's Revenge
-step
-    .goto Alterac Mountains,23.31,54.14
-    >>Kill |cRXP_ENEMY_Elemental Slave|r. Loot |cRXP_LOOT_Bracers of Earth Binding|r (Bracers of Binding)
-    .complete 557,1
-    .mob Elemental Slave
-step
-    .goto Alterac Mountains,43.11,46.89
-    >>Kill |cRXP_ENEMY_Crushridge Mauler|r (elite, bring help) (The Crown of Will)
-    .complete 518,1
-    .mob Crushridge Mauler
-step
-    .goto Hillsbrad Foothills,62.63,20.65
-    >>Talk to |cRXP_FRIENDLY_Melisara|r
-    .turnin 518 >>Turn in The Crown of Will
-    .accept 519 >>Accept The Crown of Will
-    .target Melisara
-step
-    .goto Hillsbrad Foothills,61.50,20.93
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
-    .turnin 557 >>Turn in Bracers of Binding
-    .target Keeper Bel'varil
-step
-    .goto Alterac Mountains,39.57,52.89
-    >>Kill |cRXP_ENEMY_Targ|r (elite, bring help). Loot |cRXP_LOOT_Targ's Head|r (The Crown of Will)
-    .complete 519,1
-    .mob Targ
-step
-    .goto Alterac Mountains,38.65,46.75
-    >>Kill |cRXP_ENEMY_Muckrake|r (elite, bring help). Loot |cRXP_LOOT_Muckrake's Head|r (The Crown of Will)
-    .complete 519,2
-    .mob Muckrake
-step
-    .goto Alterac Mountains,39.50,41.82
-    >>Kill |cRXP_ENEMY_Glommus|r (elite, bring help). Loot |cRXP_LOOT_Glommus's Head|r (The Crown of Will)
-    .complete 519,3
-    .mob Glommus
-step
-    .goto Alterac Mountains,56.28,26.70
-    >>Kill |cRXP_ENEMY_Baron Vardus|r. Loot |cRXP_LOOT_Head of Baron Vardus|r (WANTED: Baron Vardus)
-    .complete 566,1
-    .mob Baron Vardus
-step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
+    .turnin -508,1 >>Turn in Taretha's Gift if you have it
     .turnin -506,1 >>Turn in Blackmoore's Legacy if you have it
     .target Krusk
-    .isOnQuest 506
+    .isOnQuest 508,506
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
@@ -579,16 +544,30 @@ step
     *Only if you have done Blackmoore's Legacy (506, starts in Alterac Mountains)
     .isQuestTurnedIn 506
 step
-    .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
-    .turnin -508,1 >>Turn in Taretha's Gift if you have it
-    .target Krusk
-    .isOnQuest 508
+    .goto Alterac Mountains,56.28,26.70
+    >>Kill |cRXP_ENEMY_Baron Vardus|r. Loot |cRXP_LOOT_Head of Baron Vardus|r (WANTED: Baron Vardus)
+    .complete 566,1
+    .mob Baron Vardus
+step
+    .goto Alterac Mountains,43.11,46.89
+    >>Kill |cRXP_ENEMY_Crushridge Mauler|r (elite, bring help) (The Crown of Will)
+    .complete 518,1
+    .mob Crushridge Mauler
+step
+    .goto Alterac Mountains,23.31,54.14
+    >>Kill |cRXP_ENEMY_Elemental Slave|r. Loot |cRXP_LOOT_Bracers of Earth Binding|r (Bracers of Binding)
+    .complete 557,1
+    .mob Elemental Slave
+step
+    .goto Hillsbrad Foothills,61.50,20.93
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
+    .turnin 557 >>Turn in Bracers of Binding
+    .target Keeper Bel'varil
 step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
-    .turnin 519 >>Turn in The Crown of Will
-    .accept 520 >>Accept The Crown of Will
+    .turnin 518 >>Turn in The Crown of Will
+    .accept 519 >>Accept The Crown of Will
     .target Melisara
 step
     .goto Hillsbrad Foothills,62.33,20.45
@@ -621,11 +600,32 @@ step
     *Only if you have done Undamaged Venom Sac (2934, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 2934
 step
+    .goto Alterac Mountains,39.57,52.89
+    >>Kill |cRXP_ENEMY_Targ|r (elite, bring help). Loot |cRXP_LOOT_Targ's Head|r (The Crown of Will)
+    .complete 519,1
+    .mob Targ
+step
+    .goto Alterac Mountains,38.65,46.75
+    >>Kill |cRXP_ENEMY_Muckrake|r (elite, bring help). Loot |cRXP_LOOT_Muckrake's Head|r (The Crown of Will)
+    .complete 519,2
+    .mob Muckrake
+step
+    .goto Alterac Mountains,39.50,41.82
+    >>Kill |cRXP_ENEMY_Glommus|r (elite, bring help). Loot |cRXP_LOOT_Glommus's Head|r (The Crown of Will)
+    .complete 519,3
+    .mob Glommus
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
+    .turnin 519 >>Turn in The Crown of Will
+    .accept 520 >>Accept The Crown of Will
+    .target Melisara
+step
     .goto Alterac Mountains,35.68,54.25
-    >>Kill |cRXP_ENEMY_Mug'thol|r (elite, bring help). Loot |cRXP_LOOT_Mug'thol's Head|r (The Crown of Will)
     >>Kill |cRXP_ENEMY_Mug'thol|r (elite, bring help). Loot |cRXP_LOOT_Crown of Will|r (The Crown of Will)
-    .complete 520,1
+    >>Kill |cRXP_ENEMY_Mug'thol|r (elite, bring help). Loot |cRXP_LOOT_Mug'thol's Head|r (The Crown of Will)
     .complete 520,2
+    .complete 520,1
     .mob Mug'thol
 step
     .goto Hillsbrad Foothills,62.63,20.65

@@ -10,16 +10,16 @@ step
     .goto Ironforge,50.83,5.62,0
     >>|cRXP_WARN_The quests for Blackfathom Deeps, and those before them, open between level 18 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
     +Start collecting the quests
-step << Warlock
-    .goto The Barrens,49.31,57.21
-    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
-    .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
-    .target Doan Karhan
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
     .accept 971 >>Accept Knowledge in the Deeps
     .target Gerrig Bonegrip
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
+    .target Doan Karhan
 step
     .goto Darnassus,55.24,23.99
     >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r

@@ -60,22 +60,10 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin 1085 >>Turn in On Guard in Stonetalon
-    .target Gaxim Rustfizzle
-    .isOnQuest 1085
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .accept 1071 >>Accept A Gnome's Respite
-    .target Gaxim Rustfizzle
-    .isQuestTurnedIn 1085
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
     .turnin -1077,1 >>Turn in Special Delivery for Gaxim if you have it
+    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
     .target Gaxim Rustfizzle
-    .isOnQuest 1074,1077
+    .isOnQuest 1077,1074
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -93,28 +81,29 @@ step
     .isQuestTurnedIn 1077
     .isQuestTurnedIn 1074
 step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1085 >>Turn in On Guard in Stonetalon
+    .target Gaxim Rustfizzle
+    .isOnQuest 1085
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1071 >>Accept A Gnome's Respite
+    .target Gaxim Rustfizzle
+    .isQuestTurnedIn 1085
+step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1092 >>Turn in Gerenzo's Orders
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
+    .turnin 1092 >>Turn in Gerenzo's Orders
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
 step
-    .goto Stonetalon Mountains,65.58,51.65
-    >>Kill |cRXP_ENEMY_Venture Co. Operator|r. Loot |cRXP_LOOT_Super Reaper 6000 Blueprints|r (Super Reaper 6000)
-    .complete 1093,1
-    .mob Venture Co. Operator
-step
-    .goto Stonetalon Mountains,66.09,51.33
-    >>Open |cRXP_PICK_Venture Co. Engineering Plans|r. Loot |cRXP_LOOT_Venture Co. Engineering Plans|r (Covert Ops - Alpha)
-    .complete 1079,1
-    .isOnQuest 1079
-step
-    .goto Stonetalon Mountains,66.84,51.26
-    >>Kill |cRXP_ENEMY_Venture Co. Logger|r (A Gnome's Respite)
-    .complete 1071,1
-    .mob Venture Co. Logger
-    .isOnQuest 1071
+    .goto Stonetalon Mountains,74.46,59.30
+    >>Open |cRXP_PICK_Venture Co. Documents|r. Loot |cRXP_LOOT_Venture Co. Letters|r (Covert Ops - Beta)
+    .complete 1080,1
+    .isOnQuest 1080
 step
     .goto Stonetalon Mountains,68.11,55.31
     >>Kill |cRXP_ENEMY_Venture Co. Deforester|r (A Gnome's Respite)
@@ -122,10 +111,21 @@ step
     .mob Venture Co. Deforester
     .isOnQuest 1071
 step
-    .goto Stonetalon Mountains,74.46,59.30
-    >>Open |cRXP_PICK_Venture Co. Documents|r. Loot |cRXP_LOOT_Venture Co. Letters|r (Covert Ops - Beta)
-    .complete 1080,1
-    .isOnQuest 1080
+    .goto Stonetalon Mountains,66.84,51.26
+    >>Kill |cRXP_ENEMY_Venture Co. Logger|r (A Gnome's Respite)
+    .complete 1071,1
+    .mob Venture Co. Logger
+    .isOnQuest 1071
+step
+    .goto Stonetalon Mountains,66.09,51.33
+    >>Open |cRXP_PICK_Venture Co. Engineering Plans|r. Loot |cRXP_LOOT_Venture Co. Engineering Plans|r (Covert Ops - Alpha)
+    .complete 1079,1
+    .isOnQuest 1079
+step
+    .goto Stonetalon Mountains,65.58,51.65
+    >>Kill |cRXP_ENEMY_Venture Co. Operator|r. Loot |cRXP_LOOT_Super Reaper 6000 Blueprints|r (Super Reaper 6000)
+    .complete 1093,1
+    .mob Venture Co. Operator
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
@@ -133,6 +133,12 @@ step
     .accept 1094 >>Accept Further Instructions
     .target Ziz Fizziks
     *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1079 >>Turn in Covert Ops - Alpha
+    .target Gaxim Rustfizzle
+    .isOnQuest 1079
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -153,12 +159,6 @@ step
     .target Gaxim Rustfizzle
     *A Scroll from Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
     .isQuestTurnedIn 1071
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin 1079 >>Turn in Covert Ops - Alpha
-    .target Gaxim Rustfizzle
-    .isOnQuest 1079
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -212,23 +212,11 @@ step
     .accept 86574 >>Accept Stonetalon Supply Run
     .target Night Elf Courier
 step
-    .goto Stonetalon Mountains,53.03,39.69
-    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Stonetalon Supply Bundle|r (Stonetalon Supply Run)
-    .complete 86574,1
-    .mob Pridewing Skyhunter
-    .mob Pridewing Wyvern
-    .mob Pridewing Consort
-step
     .goto Stonetalon Mountains,37.10,8.10
     >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
     .turnin -1056,1 >>Turn in Journey to Stonetalon Peak if you have it
     .accept 1057 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
-step
-    .goto Stonetalon Mountains,35.79,5.74
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
-    .turnin 86574 >>Turn in Stonetalon Supply Run
-    .target Innkeeper Faralia
 step
     .goto Stonetalon Mountains,30.80,61.32
     >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
@@ -275,12 +263,24 @@ step
     .target Ziz Fizziks
     .isOnQuest 1096
 step
+    .goto Stonetalon Mountains,53.03,39.69
+    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Stonetalon Supply Bundle|r (Stonetalon Supply Run)
+    .complete 86574,1
+    .mob Pridewing Skyhunter
+    .mob Pridewing Wyvern
+    .mob Pridewing Consort
+step
     .goto Stonetalon Mountains,37.10,8.10
     >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
     .turnin 1057 >>Turn in Reclaiming the Charred Vale
     .accept 1059 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
     *Reclaiming the Charred Vale: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
+step
+    .goto Stonetalon Mountains,35.79,5.74
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
+    .turnin 86574 >>Turn in Stonetalon Supply Run
+    .target Innkeeper Faralia
 step
     .goto Stonetalon Mountains,40.75,52.57
     >>Click |cRXP_PICK_Pocket Litter|r

@@ -7,107 +7,9 @@
 #displayname Before The Temple of Atal'Hakkar (from level 42)
 
 step
-    .goto Tanaris,66.99,22.36,0
+    .goto Stormwind City,69.45,40.40,0
     >>|cRXP_WARN_The quests for The Temple of Atal'Hakkar, and those before them, open between level 42 and 50. This guide picks them all up before you go in, so at level 50 one trip does the most|r
     +Start collecting the quests
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .accept 3520 >>Accept Screecher Spirits
-    .target Yeh'kinya
-step << Druid
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .accept 9052 >>Accept Bloodpetal Poison (level 50) << Druid
-    .target Torwa Pathfinder
-step << Druid
-    .goto Un'Goro Crater,48.33,81.52
-    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
-    .complete 9052,1
-    .mob Gorishi Wasp
-    .mob Gorishi Stinger
-step
-    .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r
-    .accept 4141 >>Accept Muigin and Larion (level 47)
-    .target Muigin
-step << Druid
-    .goto Un'Goro Crater,61.93,23.73
-    >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
-    .complete 9052,2
-step
-    .goto Un'Goro Crater,65.54,27.82
-    >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Thresher|r. Loot |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
-    .complete 4141,1
-    .mob Bloodpetal Lasher
-    .mob Bloodpetal Thresher
-step << Druid
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 9052 >>Turn in Bloodpetal Poison << Druid
-    .accept 9051 >>Accept Toxic Test (level 50) << Druid
-    .target Torwa Pathfinder
-step << Druid
-    .goto Un'Goro Crater,57.26,23.68
-    >>Go to |cRXP_PICK_Devilsaur|r and do what the quest asks (Toxic Test)
-    .complete 9051,1
-    .use 22432
-    .target Devilsaur
-step
-    .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r
-    .turnin 4141 >>Turn in Muigin and Larion
-    .accept 4142 >>Accept A Visit to Gregan (level 47)
-    .target Muigin
-step
-    .goto Feralas,45.12,25.57
-    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
-    .turnin 4142 >>Turn in A Visit to Gregan
-    .accept 4143 >>Accept Haze of Evil (level 47)
-    .target Gregan Brewspewer
-step
-    .goto Feralas,43.97,36.36
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
-    .complete 3520,1
-    .use 10699
-    .target Screecher Spirit
-step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple (level 46)
-    .target Angelas Moonbreeze
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin 3520 >>Turn in Screecher Spirits
-    .accept 3527 >>Accept The Prophecy of Mosh'aru
-    .target Yeh'kinya
-step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3445 >>Turn in The Sunken Temple
-    .accept 3444 >>Accept The Stone Circle (level 46)
-    .target Marvon Rivetseeker
-step
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
-    >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
-    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
-    .complete 3527,1
-    .complete 3527,2
-    .mob Theka the Martyr
-    .mob Theka the Martyr Shapeshift
-    .mob Hydromancer Velratha
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
-    .accept 4787 >>Accept The Ancient Egg
-    .target Yeh'kinya
-step
-    .goto The Barrens,62.50,38.54
-    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
-    .complete 3444,1
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
@@ -128,78 +30,6 @@ step
     .turnin 1448 >>Turn in In Search of The Temple
     .accept 1449 >>Accept To The Hinterlands
     .target Brohann Caskbelly
-step
-    .goto The Hinterlands,57.58,86.79
-    >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
-    .complete 4787,1
-step
-    .goto The Hinterlands,33.75,75.21
-    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
-    .accept 1446 >>Accept Jammal'an the Prophet
-    .target Atal'ai Exile
-step
-    .goto The Hinterlands,11.81,46.76
-    >>Talk to |cRXP_FRIENDLY_Falstad Wildhammer|r
-    .turnin 1449 >>Turn in To The Hinterlands
-    .accept 1450 >>Accept Gryphon Master Talonaxe
-    .target Falstad Wildhammer
-step
-    .goto The Hinterlands,9.75,44.47
-    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 1450 >>Turn in Gryphon Master Talonaxe
-    .accept 1451 >>Accept Rhapsody Shindigger
-    .target Gryphon Master Talonaxe
-step
-    .goto The Hinterlands,26.94,48.59
-    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1451 >>Turn in Rhapsody Shindigger
-    .accept 1452 >>Accept Rhapsody's Kalimdor Kocktail
-    .target Rhapsody Shindigger
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin 4787 >>Turn in The Ancient Egg
-    .accept 3528 >>Accept The God Hakkar
-    .target Yeh'kinya
-step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3444 >>Turn in The Stone Circle
-    .accept 3446 >>Accept Into the Depths (level 46)
-    .accept 3447 >>Accept Secret of the Circle (level 46)
-    .target Marvon Rivetseeker
-step
-    .goto Tanaris,47.47,46.70
-    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,1
-    .mob Fire Roc
-step << Druid
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 9051 >>Turn in Toxic Test << Druid
-    .accept 9053 >>Accept A Better Ingredient (level 50) << Druid
-    .target Torwa Pathfinder
-step
-    .goto Feralas,69.78,60.97
-    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,2
-    .mob Grizzled Ironfur Bear
-step
-    .goto Feralas,57.79,57.94
-    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,3
-    .mob Groddoc Ape
-step
-    .goto The Hinterlands,26.94,48.59
-    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1452 >>Turn in Rhapsody's Kalimdor Kocktail
-    .accept 1469 >>Accept Rhapsody's Tale
-    .target Rhapsody Shindigger
-step << Rogue
-    .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
-    .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
-    .target Lord Jorach Ravenholdt
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
@@ -224,28 +54,184 @@ step << Dwarf Paladin/Human Paladin
     .turnin 8416 >>Turn in Inert Scourgestones << Dwarf Paladin/Human Paladin
     .accept 8418 >>Accept Forging the Mightstone (level 50) << Human Paladin/Dwarf Paladin
     .target Commander Ashlam Valorfist
-step << Hunter
-    .goto Stormwind City,67.59,35.78
-    >>Talk to |cRXP_FRIENDLY_Ulfir Ironbeard|r
-    .accept 8151 >>Accept The Hunter's Charm (level 50) << Hunter
-    .target Ulfir Ironbeard
-step
-    .goto Stormwind City,69.45,40.40
-    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .turnin 1469 >>Turn in Rhapsody's Tale
-    .accept 1475 >>Accept Into The Temple of Atal'Hakkar
-    .target Brohann Caskbelly
-step << Warlock
-    .goto Stormwind City,39.24,84.96
-    >>Talk to |cRXP_FRIENDLY_Demisette Cloyce|r
-    .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
-    .target Demisette Cloyce
 step << Rogue
-    .goto Azshara,47.37,29.62
-    >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
-    .complete 8234,1
-    .mob Blackmaw Shaman
-    .mob Timbermaw Shaman
+    .goto Alterac Mountains,86.02,78.88
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
+    .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
+    .target Lord Jorach Ravenholdt
+step
+    .goto The Hinterlands,11.81,46.76
+    >>Talk to |cRXP_FRIENDLY_Falstad Wildhammer|r
+    .turnin 1449 >>Turn in To The Hinterlands
+    .accept 1450 >>Accept Gryphon Master Talonaxe
+    .target Falstad Wildhammer
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 1450 >>Turn in Gryphon Master Talonaxe
+    .accept 1451 >>Accept Rhapsody Shindigger
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,26.94,48.59
+    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
+    .turnin 1451 >>Turn in Rhapsody Shindigger
+    .accept 1452 >>Accept Rhapsody's Kalimdor Kocktail
+    .target Rhapsody Shindigger
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+step
+    .goto Un'Goro Crater,42.94,9.64
+    >>Talk to |cRXP_FRIENDLY_Muigin|r
+    .accept 4141 >>Accept Muigin and Larion (level 47)
+    .target Muigin
+step
+    .goto Un'Goro Crater,65.54,27.82
+    >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Thresher|r. Loot |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
+    .complete 4141,1
+    .mob Bloodpetal Lasher
+    .mob Bloodpetal Thresher
+step
+    .goto Un'Goro Crater,42.94,9.64
+    >>Talk to |cRXP_FRIENDLY_Muigin|r
+    .turnin 4141 >>Turn in Muigin and Larion
+    .accept 4142 >>Accept A Visit to Gregan (level 47)
+    .target Muigin
+step
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple (level 46)
+    .target Angelas Moonbreeze
+step
+    .goto Feralas,43.97,36.36
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
+    .target Screecher Spirit
+step
+    .goto Feralas,45.12,25.57
+    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
+    .turnin 4142 >>Turn in A Visit to Gregan
+    .accept 4143 >>Accept Haze of Evil (level 47)
+    .target Gregan Brewspewer
+step
+    .goto Feralas,49.49,31.33
+    >>Kill |cRXP_ENEMY_Ironfur Patriarch|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Groddoc Thunderer|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,2
+    .complete 1452,3
+    .mob Ironfur Patriarch
+    .mob Groddoc Thunderer
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3520 >>Turn in Screecher Spirits
+    .accept 3527 >>Accept The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin 3445 >>Turn in The Sunken Temple
+    .accept 3444 >>Accept The Stone Circle (level 46)
+    .target Marvon Rivetseeker
+step
+    .goto Tanaris,44.38,40.05
+    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,1
+    .mob Fire Roc
+step << Druid
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .accept 9052 >>Accept Bloodpetal Poison (level 50) << Druid
+    .target Torwa Pathfinder
+step << Druid
+    .goto Un'Goro Crater,48.33,81.52
+    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
+    .complete 9052,1
+    .mob Gorishi Wasp
+    .mob Gorishi Stinger
+step << Druid
+    .goto Un'Goro Crater,44.59,73.76
+    >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
+    .complete 9052,2
+step << Druid
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 9052 >>Turn in Bloodpetal Poison << Druid
+    .accept 9051 >>Accept Toxic Test (level 50) << Druid
+    .target Torwa Pathfinder
+step << Druid
+    .goto Un'Goro Crater,57.29,61.75
+    >>Go to |cRXP_PICK_Ironhide Devilsaur|r and do what the quest asks (Toxic Test)
+    .complete 9051,1
+    .use 22432
+    .target Ironhide Devilsaur
+step << Druid
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 9051 >>Turn in Toxic Test << Druid
+    .accept 9053 >>Accept A Better Ingredient (level 50) << Druid
+    .target Torwa Pathfinder
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
+    >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    .complete 3527,1
+    .complete 3527,2
+    .mob Theka the Martyr
+    .mob Theka the Martyr Shapeshift
+    .mob Hydromancer Velratha
+step
+    .goto The Barrens,62.50,38.54
+    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
+    .complete 3444,1
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .accept 4787 >>Accept The Ancient Egg
+    .target Yeh'kinya
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin 3444 >>Turn in The Stone Circle
+    .accept 3446 >>Accept Into the Depths (level 46)
+    .accept 3447 >>Accept Secret of the Circle (level 46)
+    .target Marvon Rivetseeker
+step
+    .goto The Hinterlands,26.94,48.59
+    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
+    .turnin 1452 >>Turn in Rhapsody's Kalimdor Kocktail
+    .accept 1469 >>Accept Rhapsody's Tale
+    .target Rhapsody Shindigger
+step
+    .goto The Hinterlands,33.75,75.21
+    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
+    .accept 1446 >>Accept Jammal'an the Prophet
+    .target Atal'ai Exile
+step
+    .goto The Hinterlands,57.58,86.79
+    >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
+    .complete 4787,1
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 4787 >>Turn in The Ancient Egg
+    .accept 3528 >>Accept The God Hakkar
+    .target Yeh'kinya
+step << Hunter
+    .goto Darnassus,42.21,7.27
+    >>Talk to |cRXP_FRIENDLY_Dorion|r
+    .accept 8151 >>Accept The Hunter's Charm (level 50) << Hunter
+    .target Dorion
+step << Mage
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .accept 8251 >>Accept Magic Dust (level 50) << Mage
+    .target Archmage Xylem
 step << Hunter/Priest
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
@@ -253,13 +239,18 @@ step << Hunter/Priest
     .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
     .accept 8255 >>Accept Of Coursers We Know (level 50) << Priest
     .target Ogtinc
-step << Mage/Rogue
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
-    .accept 8251 >>Accept Magic Dust (level 50) << Mage
-    .accept 8235 >>Accept Encoded Fragments (level 50) << Rogue
-    .target Archmage Xylem
+step << Rogue
+    .goto Azshara,47.37,29.62
+    >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
+    .complete 8234,1
+    .mob Blackmaw Shaman
+    .mob Timbermaw Shaman
+step << Mage
+    .goto Azshara,58.02,28.18
+    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot |cRXP_LOOT_Glittering Dust|r (Magic Dust)
+    .complete 8251,1
+    .mob Blood Elf Reclaimer
+    .mob Blood Elf Surveyor
 step << Hunter
     .goto Azshara,48.04,82.53
     >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Perfect Courser Antler|r (Courser Antlers)
@@ -278,40 +269,30 @@ step << Hunter/Priest
     .accept 8231 >>Accept Wavethrashing (level 50) << Hunter
     .accept 8256 >>Accept The Ichor of Undeath (level 50) << Priest
     .target Ogtinc
-step << Mage
-    .goto Azshara,68.10,29.38
-    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r. Loot |cRXP_LOOT_Glittering Dust|r (Magic Dust)
-    .complete 8251,1
-    .mob Blood Elf Arcanist
-step << Rogue
-    .goto Azshara,69.16,27.22
-    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
-    .complete 8235,1
-    .mob Forest Ooze
-step << Hunter
-    .goto Azshara,85.54,11.69
-    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
-    .complete 8231,1
-    .mob Young Wavethrasher
+step << Mage/Rogue
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
+    .turnin 8251 >>Turn in Magic Dust << Mage
+    .accept 8235 >>Accept Encoded Fragments (level 50) << Rogue
+    .accept 8252 >>Accept The Siren's Coral (level 50) << Mage
+    .target Archmage Xylem
 step << Priest
     .goto Azshara,16.57,69.40
     >>Kill |cRXP_ENEMY_Highborne Apparition|r or |cRXP_ENEMY_Highborne Lichling|r. Loot |cRXP_LOOT_Ichor of Undeath|r (The Ichor of Undeath)
     .complete 8256,1
     .mob Highborne Apparition
     .mob Highborne Lichling
-step << Mage/Rogue
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8251 >>Turn in Magic Dust << Mage
-    .turnin 8235 >>Turn in Encoded Fragments << Rogue
-    .accept 8252 >>Accept The Siren's Coral (level 50) << Mage
-    .accept 8236 >>Accept The Azure Key (level 50) << Rogue
-    .target Archmage Xylem
-step << Mage
-    .goto Azshara,38.12,53.04
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
-    .complete 8252,1
-    .mob Spitelash Siren
+step << Hunter
+    .goto Azshara,85.54,11.69
+    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
+    .complete 8231,1
+    .mob Young Wavethrasher
+step << Rogue
+    .goto Azshara,69.16,27.22
+    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
+    .complete 8235,1
+    .mob Forest Ooze
 step << Hunter/Priest
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
@@ -321,11 +302,29 @@ step << Hunter/Priest
     .accept 8257 >>Accept Blood of Morphaz (level 50) << Priest
     .target Ogtinc
 step << Mage
+    .goto Azshara,38.12,53.04
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
+    .complete 8252,1
+    .mob Spitelash Siren
+step << Mage/Rogue
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .turnin 8235 >>Turn in Encoded Fragments << Rogue
     .turnin 8252 >>Turn in The Siren's Coral << Mage
+    .accept 8236 >>Accept The Azure Key (level 50) << Rogue
     .accept 8253 >>Accept Destroy Morphaz (level 50) << Mage
     .target Archmage Xylem
+step << Warlock
+    .goto Stormwind City,39.24,84.96
+    >>Talk to |cRXP_FRIENDLY_Demisette Cloyce|r
+    .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
+    .target Demisette Cloyce
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .turnin 1469 >>Turn in Rhapsody's Tale
+    .accept 1475 >>Accept Into The Temple of Atal'Hakkar
+    .target Brohann Caskbelly
 step << Warlock
     .goto Felwood,36.90,66.85
     >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Felcloth|r (An Imp's Request)

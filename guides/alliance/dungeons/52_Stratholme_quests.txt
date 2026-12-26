@@ -10,6 +10,13 @@ step
     .goto Stranglethorn Vale,28.52,75.86,0
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
+    .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
+    .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step
     .goto Stranglethorn Vale,28.52,75.86
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
@@ -210,6 +217,12 @@ step << Paladin
     >>Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
     .complete 84319,1
     .mob Stitched Horror
+step << Dwarf Paladin/Human Paladin
+    .goto Eastern Plaguelands,11.23,21.10
+    >>Kill |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
+    .complete 7640,1
+    .use 18752
+    .mob Terrordale Spirit
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -222,25 +235,6 @@ step
     .turnin 5846 >>Turn in Of Love and Family
     .accept 5848 >>Accept Of Love and Family
     .target Artist Renfray
-step
-    .goto Eastern Plaguelands,11.36,26.60
-    >>Talk to |cRXP_FRIENDLY_Egan|r
-    .turnin 5281 >>Turn in The Restless Souls
-    .accept 5282 >>Accept The Restless Souls (level 55)
-    .target Egan
-step << Dwarf Paladin/Human Paladin
-    .goto Eastern Plaguelands,11.23,21.10
-    >>Kill |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
-    .complete 7640,1
-    .use 18752
-    .mob Terrordale Spirit
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
-    .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
-    .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
-    .target Loren Ravenlock
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
@@ -267,6 +261,12 @@ step << Paladin
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
     .target Orthas
+step
+    .goto Eastern Plaguelands,11.36,26.60
+    >>Talk to |cRXP_FRIENDLY_Egan|r
+    .turnin 5281 >>Turn in The Restless Souls
+    .accept 5282 >>Accept The Restless Souls (level 55)
+    .target Egan
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -435,13 +435,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5263 >>Turn in Above and Beyond
     .target Duke Nicholas Zverenhoff
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest
-    .turnin 98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
-    .turnin 99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
-    .target Loren Ravenlock
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r
@@ -452,3 +445,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
     .turnin 83934 >>Turn in Show Me the Money!
     .target Pix Xizzix
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest
+    .turnin 98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
+    .turnin 99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
+    .target Loren Ravenlock

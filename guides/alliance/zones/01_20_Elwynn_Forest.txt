@@ -216,18 +216,18 @@ step
     .target Innkeeper Farley
 step
     .goto Elwynn Forest,39.85,81.06
-    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot |cRXP_LOOT_Lost Book|r (Book Return)
     >>Kill |cRXP_ENEMY_Nimsy|r (elite, bring help). Loot |cRXP_LOOT_Picture Book: Fun with Elementals|r (Book Return)
-    .complete 91775,2
+    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot |cRXP_LOOT_Lost Book|r (Book Return)
     .complete 91775,1
+    .complete 91775,2
+    .mob Nimsy
     .mob Kobold Tunneler
     .mob Kobold Miner
-    .mob Nimsy
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
-    .turnin 54 >>Turn in Report to Goldshire
     .turnin 91775 >>Turn in Book Return
+    .turnin 54 >>Turn in Report to Goldshire
     .target Marshal Dughan
 step
     .goto Elwynn Forest,42.11,65.93,0
@@ -244,11 +244,6 @@ step
     .accept 99127 >>Accept A Net Disaster
     .target Jason Mathers
 step
-    .goto Elwynn Forest,47.61,62.32
-    >>Talk to |cRXP_FRIENDLY_Lee Brown|r
-    .accept 99143 >>Accept Bottles and Baubles
-    .target Lee Brown
-step
     .goto Elwynn Forest,48.56,63.77
     >>Open |cRXP_PICK_Fishing Trap|r. Loot |cRXP_LOOT_Half-Eaten Fish|r (A Net Disaster)
     .complete 99127,1
@@ -259,6 +254,11 @@ step
     .accept 99128 >>Accept Slimy Menace
     .target Jason Mathers
 step
+    .goto Elwynn Forest,47.61,62.32
+    >>Talk to |cRXP_FRIENDLY_Lee Brown|r
+    .accept 99143 >>Accept Bottles and Baubles
+    .target Lee Brown
+step
     .goto Elwynn Forest,53.97,66.36
     >>Kill |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
     >>Kill |cRXP_ENEMY_Murloc|r (Slimy Menace)
@@ -268,11 +268,6 @@ step
     .complete 99143,1
     .mob Murloc Streamrunner
     .mob Murloc
-step
-    .goto Elwynn Forest,47.61,62.32
-    >>Talk to |cRXP_FRIENDLY_Lee Brown|r
-    .turnin 99143 >>Turn in Bottles and Baubles
-    .target Lee Brown
 step
     .goto Elwynn Forest,47.46,62.18
     >>Talk to |cRXP_FRIENDLY_Jason Mathers|r
@@ -292,11 +287,6 @@ step
     .accept 99130 >>Accept An Enticing Offer
     .target Remy "Two Times"
 step
-    .goto Elwynn Forest,34.49,84.25
-    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
-    .accept 85 >>Accept Lost Necklace (level 5)
-    .target "Auntie" Bernice Stonefield
-step
     .goto Elwynn Forest,39.85,81.06
     >>Kill |cRXP_ENEMY_Kobold Tunneler|r, |cRXP_ENEMY_Kobold Miner|r or |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Large Candle|r (Kobold Candles)
     >>Kill |cRXP_ENEMY_Kobold Tunneler|r, |cRXP_ENEMY_Kobold Miner|r or |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Gold Dust|r (Gold Dust Exchange)
@@ -308,20 +298,14 @@ step
     .mob Kobold Miner
     .mob Goldtooth
 step
-    .goto Elwynn Forest,43.13,85.72
-    >>Talk to |cRXP_FRIENDLY_Billy Maclure|r
-    .turnin 85 >>Turn in Lost Necklace
-    .accept 86 >>Accept Pie for Billy (level 5)
-    .target Billy Maclure
+    .goto Elwynn Forest,41.47,87.17
+    >>Open |cRXP_PICK_Overgrown Duskweed|r. Loot |cRXP_LOOT_Duskweed Petal|r (An Enticing Offer)
+    .complete 99130,2
 step
     .goto Elwynn Forest,43.15,89.62
     >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
     .accept 106 >>Accept Young Lovers (level 5)
     .target Maybell Maclure
-step
-    .goto Elwynn Forest,41.47,87.17
-    >>Open |cRXP_PICK_Overgrown Duskweed|r. Loot |cRXP_LOOT_Duskweed Petal|r (An Enticing Offer)
-    .complete 99130,2
 step
     .goto Elwynn Forest,35.34,87.78
     >>Kill |cRXP_ENEMY_Stonetusk Boar|r or |cRXP_ENEMY_Young Forest Bear|r. Loot |cRXP_LOOT_Vial of Animal Blood|r (An Enticing Offer)
@@ -335,11 +319,28 @@ step
     .accept 111 >>Accept Speak with Gramma (level 5)
     .target Tommy Joe Stonefield
 step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
+    .accept 85 >>Accept Lost Necklace (level 5)
+    .target "Auntie" Bernice Stonefield
+step
     .goto Elwynn Forest,34.94,83.86
     >>Talk to |cRXP_FRIENDLY_Gramma Stonefield|r
     .turnin 111 >>Turn in Speak with Gramma
     .accept 107 >>Accept Note to William (level 5)
     .target Gramma Stonefield
+step
+    .goto Elwynn Forest,43.13,85.72
+    >>Talk to |cRXP_FRIENDLY_Billy Maclure|r
+    .turnin 85 >>Turn in Lost Necklace
+    .accept 86 >>Accept Pie for Billy (level 5)
+    .target Billy Maclure
+step
+    .goto Elwynn Forest,44.50,83.76
+    >>Kill |cRXP_ENEMY_Rockhide Boar|r or |cRXP_ENEMY_Stonetusk Boar|r. Loot |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
+    .complete 86,1
+    .mob Rockhide Boar
+    .mob Stonetusk Boar
 step
     .goto Elwynn Forest,42.14,67.26
     >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
@@ -356,8 +357,8 @@ step
 step
     .goto Elwynn Forest,43.32,65.70
     >>Talk to |cRXP_FRIENDLY_William Pestle|r
-    .turnin 60 >>Turn in Kobold Candles
     .turnin 107 >>Turn in Note to William
+    .turnin 60 >>Turn in Kobold Candles
     .accept 61 >>Accept Shipment to Stormwind
     .accept 112 >>Accept Collecting Kelp (level 5)
     .target William Pestle
@@ -367,16 +368,16 @@ step
     .turnin 99131 >>Turn in Baited for Success
     .target Jason Mathers
 step
+    .goto Elwynn Forest,47.61,62.32
+    >>Talk to |cRXP_FRIENDLY_Lee Brown|r
+    .turnin 99143 >>Turn in Bottles and Baubles
+    .target Lee Brown
+step
     .goto Elwynn Forest,53.97,66.36
     >>Kill |cRXP_ENEMY_Murloc|r or |cRXP_ENEMY_Murloc Streamrunner|r. Loot |cRXP_LOOT_Crystal Kelp Frond|r (Collecting Kelp)
     .complete 112,1
     .mob Murloc
     .mob Murloc Streamrunner
-step
-    .goto Elwynn Forest,57.17,76.38
-    >>Kill |cRXP_ENEMY_Rockhide Boar|r. Loot |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
-    .complete 86,1
-    .mob Rockhide Boar
 step
     .goto Elwynn Forest,62.04,55.31
     >>Kill |cRXP_ENEMY_Geosculptor Yip|r (elite, bring help). Loot |cRXP_LOOT_Geomancy for Curious Young Wizards|r (Rare Books)
@@ -451,11 +452,11 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
-    .turnin 123 >>Turn in The Collector
     .turnin 40 >>Turn in A Fishy Peril
+    .turnin 123 >>Turn in The Collector
     .accept 76 >>Accept The Jasperlode Mine
-    .accept 147 >>Accept Manhunt (level 7)
     .accept 35 >>Accept Further Concerns (level 7)
+    .accept 147 >>Accept Manhunt (level 7)
     .target Marshal Dughan
 step
     .goto Elwynn Forest,63.20,72.60
@@ -492,8 +493,8 @@ step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .turnin 35 >>Turn in Further Concerns
-    .accept 52 >>Accept Protect the Frontier (level 7)
     .accept 37 >>Accept Find the Lost Guards (level 7)
+    .accept 52 >>Accept Protect the Frontier (level 7)
     .target Guard Thomas
 step
     .goto Elwynn Forest,72.66,60.34
@@ -582,8 +583,8 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
-    .turnin 39 >>Turn in Deliver Thomas' Report
     .turnin 76 >>Turn in The Jasperlode Mine
+    .turnin 39 >>Turn in Deliver Thomas' Report
     .turnin 147 >>Turn in Manhunt
     .accept 59 >>Accept Cloth and Leather Armor (level 7)
     .accept 239 >>Accept Westbrook Garrison Needs Help!
@@ -594,15 +595,15 @@ step
     .turnin 88 >>Turn in Princess Must Die!
     .target Ma Stonefield
 step
-    .goto Elwynn Forest,24.55,74.69
-    >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 176 >>Accept WANTED: "Hogger"
-step
     .goto Elwynn Forest,24.23,74.45
     >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r
     .turnin 239 >>Turn in Westbrook Garrison Needs Help!
     .accept 11 >>Accept Riverpaw Gnoll Bounty
     .target Deputy Rainer
+step
+    .goto Elwynn Forest,24.57,78.23
+    >>Click |cRXP_PICK_Wanted Poster|r
+    .accept 176 >>Accept WANTED: "Hogger"
 step
     .goto Elwynn Forest,25.80,85.20
     >>Kill |cRXP_ENEMY_Young Forest Bear|r (Protect the Frontier)
@@ -685,8 +686,8 @@ step
 step
     .goto Elwynn Forest,79.46,68.79
     >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r
-    .turnin 59 >>Turn in Cloth and Leather Armor
     .turnin 83 >>Turn in Red Linen Goods
+    .turnin 59 >>Turn in Cloth and Leather Armor
     .target Sara Timberlain
 step
     .goto Elwynn Forest,81.38,66.11

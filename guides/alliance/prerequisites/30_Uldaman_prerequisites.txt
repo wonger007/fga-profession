@@ -138,10 +138,9 @@ step
     .accept 2200 >>Accept Back to Uldaman (level 37)
     .target Talvash del Kissel
 step
-    .goto Badlands,49.77,46.24
-    >>Kill |cRXP_ENEMY_Crag Coyote|r or |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
+    .goto Badlands,56.66,60.97
+    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
     .complete 2500,2
-    .mob Crag Coyote
     .mob Feral Crag Coyote
 step
     .goto Badlands,50.28,59.96
@@ -219,11 +218,11 @@ step
     .complete 709,1
 step
     .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     *Power Stones: outside the instance, before you go in. There is more of it inside
-    .complete 2418,2
     .complete 2418,1
+    .complete 2418,2
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian

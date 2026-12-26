@@ -50,13 +50,6 @@ step
     .target Tinkee Steamboil
     *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
 step
-    .goto Burning Steppes,66.06,21.95
-    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .turnin -4324,1 >>Turn in Yuka Screwspigot if you have it
-    .accept 4136 >>Accept Ribbly Screwspigot
-    .target Yuka Screwspigot
-    *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r
     .accept 3823 >>Accept Extinguish the Firegut
@@ -157,17 +150,6 @@ step
     .complete 3701,1
     .isOnQuest 3701
 step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
-    .complete 4224,1
-    .target Ragged John
-    .isOnQuest 4224
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .turnin 4296 >>Turn in Tablet of the Seven
-    .target Maxwort Uberglint
-step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4726 >>Turn in Broodling Essence
@@ -176,11 +158,23 @@ step
     *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
     *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
 step
-    .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .turnin 3824 >>Turn in Gor'tesh the Brute Lord
-    .accept 3825 >>Accept Ogre Head On A Stick = Party
-    .target Oralius
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .turnin 4296 >>Turn in Tablet of the Seven
+    .target Maxwort Uberglint
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
+    .complete 4224,1
+    .target Ragged John
+    .isOnQuest 4224
+step
+    .goto Burning Steppes,66.06,21.95
+    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
+    .turnin -4324,1 >>Turn in Yuka Screwspigot if you have it
+    .accept 4136 >>Accept Ribbly Screwspigot
+    .target Yuka Screwspigot
+    *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -195,6 +189,12 @@ step
     *Marshal Windsor: keep it, you turn it in when you go to Marshal Windsor in Blackrock Depths
     *Marshal Windsor: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4224
+step
+    .goto Burning Steppes,84.56,68.68
+    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    .turnin 3824 >>Turn in Gor'tesh the Brute Lord
+    .accept 3825 >>Accept Ogre Head On A Stick = Party
+    .target Oralius
 step
     .goto Burning Steppes,81.00,46.79
     >>Go to |cRXP_PICK_Soft Dirt Mound|r and do what the quest asks (Ogre Head On A Stick = Party)
@@ -278,15 +278,9 @@ step
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .turnin 4286 >>Turn in The Good Stuff
     .turnin 4283 >>Turn in FIFTY! YEP!
+    .turnin 4286 >>Turn in The Good Stuff
     .target Oralius
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -4322,1 >>Turn in Jail Break! if you have it
-    .target Marshal Maxwell
-    .isOnQuest 4322
 step
     .goto Burning Steppes,85.41,70.06
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
@@ -295,15 +289,52 @@ step
     .target Jalinda Sprig
     *Incendius!: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,85.82,68.95,0
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin -4322,1 >>Turn in Jail Break! if you have it
+    .target Marshal Maxwell
+    .isOnQuest 4322
+step
+    .goto Burning Steppes,84.74,69.02,0
     >>|cRXP_WARN_The next quests are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
-    .goto Burning Steppes,85.82,68.95
-    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .accept 4701 >>Accept Put Her Down
-    .target Helendis Riverhorn
-    *Put Her Down: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin -5002,1 >>Turn in Message to Maxwell if you have it
+    .target Marshal Maxwell
+    .isOnQuest 5002
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .accept 5081 >>Accept Maxwell's Mission
+    .target Marshal Maxwell
+    *Maxwell's Mission: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Only if you have done Message to Maxwell (5002)
+    .isQuestTurnedIn 5002
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .accept 6402 >>Accept Stormwind Rendezvous
+    .target Marshal Maxwell
+    *Stormwind Rendezvous: keep it, you turn it in when you go to Reginald Windsor in Stormwind City
+    *Stormwind Rendezvous: needed for quests in Blackrock Spire
+    *Only if you have done Jail Break! (4322)
+    .isQuestTurnedIn 4322
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin -5089,1 >>Turn in General Drakkisath's Command if you have it
+    .target Marshal Maxwell
+    .isOnQuest 5089
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .accept 5102 >>Accept General Drakkisath's Demise
+    .target Marshal Maxwell
+    *General Drakkisath's Demise: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Only if you have done General Drakkisath's Command (5089)
+    .isQuestTurnedIn 5089
 step
     .goto Burning Steppes,84.84,69.12
     >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
@@ -320,50 +351,19 @@ step
     *Delivery to Ridgewell: a quest of Blackrock Spire, done there or close by
     .isQuestTurnedIn 4764
 step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -5089,1 >>Turn in General Drakkisath's Command if you have it
-    .target Marshal Maxwell
-    .isOnQuest 5089
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 5102 >>Accept General Drakkisath's Demise
-    .target Marshal Maxwell
-    *General Drakkisath's Demise: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Only if you have done General Drakkisath's Command (5089)
-    .isQuestTurnedIn 5089
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 6402 >>Accept Stormwind Rendezvous
-    .target Marshal Maxwell
-    *Stormwind Rendezvous: keep it, you turn it in when you go to Reginald Windsor in Stormwind City
-    *Stormwind Rendezvous: needed for quests in Blackrock Spire
-    *Only if you have done Jail Break! (4322)
-    .isQuestTurnedIn 4322
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -5002,1 >>Turn in Message to Maxwell if you have it
-    .target Marshal Maxwell
-    .isOnQuest 5002
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 5081 >>Accept Maxwell's Mission
-    .target Marshal Maxwell
-    *Maxwell's Mission: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Only if you have done Message to Maxwell (5002)
-    .isQuestTurnedIn 5002
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .accept 4701 >>Accept Put Her Down
+    .target Helendis Riverhorn
+    *Put Her Down: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
     .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .accept 4729 >>Accept Kibler's Exotic Pets
     .target Kibler
-    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
     *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r

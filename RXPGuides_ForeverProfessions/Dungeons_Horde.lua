@@ -974,14 +974,14 @@ step << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
-    .goto Ashenvale,11.84,34.47,0
+    .goto Silverpine Forest,44.80,67.80,0
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
     .complete 95036,1
 step << Undead Paladin
-    .goto Ashenvale,11.84,34.47
-    >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Ulric Frostveil|r. You may have to buy it or do something for it (A Moon-Kissed Blade)
-    .complete 95036,4
-    .target Ulric Frostveil
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
+    .complete 95036,3
 step << Undead Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
@@ -989,10 +989,10 @@ step << Undead Paladin
     .complete 95036,2
     .mob Goblin Woodcarver
 step << Undead Paladin
-    .goto Silverpine Forest,44.80,67.80
-    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
-    >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
-    .complete 95036,3
+    .goto Ashenvale,11.84,34.47
+    >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Ulric Frostveil|r. You may have to buy it or do something for it (A Moon-Kissed Blade)
+    .complete 95036,4
+    .target Ulric Frostveil
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
@@ -1352,6 +1352,11 @@ step
     .accept 1151 >>Accept Test of Strength
     .target Dorn Plainstalker
 step
+    .goto Thousand Needles,17.10,38.10
+    >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
+    .complete 1151,1
+    .mob Rok'Alim the Pounder
+step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
@@ -1359,11 +1364,6 @@ step
     .mob Kraul Bat
     .mob Greater Kraul Bat
     .mob Blind Hunter
-step
-    .goto Thousand Needles,17.10,38.10
-    >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
-    .complete 1151,1
-    .mob Rok'Alim the Pounder
 step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
@@ -2759,36 +2759,35 @@ RXPGuides.RegisterGuide([[
 #displayname The Temple of Atal'Hakkar (from level 42)
 
 step
-    .goto Feralas,74.42,43.36,0
+    .goto Tanaris,66.99,22.36,0
     >>|cRXP_WARN_The quests for The Temple of Atal'Hakkar, and those before them, open between level 42 and 50. This guide picks them all up before you go in, so at level 50 one trip does the most|r
     +Start collecting the quests
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+step << Hunter
+    .goto Thunder Bluff,57.30,89.79
+    >>Talk to |cRXP_FRIENDLY_Holt Thunderhorn|r
+    .accept 8151 >>Accept The Hunter's Charm (level 50) << Hunter
+    .target Holt Thunderhorn
+step << Shaman
+    .goto Thunder Bluff,21.99,18.80
+    >>Talk to |cRXP_FRIENDLY_Beram Skychaser|r
+    .accept 8410 >>Accept Elemental Mastery (level 50) << Shaman
+    .target Beram Skychaser
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
     .accept 3380 >>Accept The Sunken Temple (level 46)
     .target Witch Doctor Uzer'i
 step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .accept 3520 >>Accept Screecher Spirits
-    .target Yeh'kinya
-step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3380 >>Turn in The Sunken Temple
-    .accept 3444 >>Accept The Stone Circle (level 46)
-    .target Marvon Rivetseeker
-step << Druid
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .accept 9052 >>Accept Bloodpetal Poison (level 50) << Druid
-    .target Torwa Pathfinder
-step << Druid
-    .goto Un'Goro Crater,48.33,81.52
-    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
-    .complete 9052,1
-    .mob Gorishi Wasp
-    .mob Gorishi Stinger
+    .goto Feralas,58.19,57.76
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
+    .target Screecher Spirit
 step
     .goto Un'Goro Crater,45.54,8.72
     >>Talk to |cRXP_FRIENDLY_Larion|r
@@ -2805,7 +2804,18 @@ step
     .complete 4145,3
     .mob Bloodpetal Flayer
 step << Druid
-    .goto Un'Goro Crater,61.93,23.73
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .accept 9052 >>Accept Bloodpetal Poison (level 50) << Druid
+    .target Torwa Pathfinder
+step << Druid
+    .goto Un'Goro Crater,48.33,81.52
+    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
+    .complete 9052,1
+    .mob Gorishi Wasp
+    .mob Gorishi Stinger
+step << Druid
+    .goto Un'Goro Crater,44.59,73.76
     >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
     .complete 9052,2
 step << Druid
@@ -2835,21 +2845,49 @@ step
     .accept 4147 >>Accept Marvon's Workshop (level 47)
     .target Larion
 step
-    .goto Feralas,58.19,57.76
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
-    .complete 3520,1
-    .use 10699
-    .target Screecher Spirit
-step << Hunter
-    .goto Thunder Bluff,57.30,89.79
-    >>Talk to |cRXP_FRIENDLY_Holt Thunderhorn|r
-    .accept 8151 >>Accept The Hunter's Charm (level 50) << Hunter
-    .target Holt Thunderhorn
-step << Shaman
-    .goto Thunder Bluff,21.99,18.80
-    >>Talk to |cRXP_FRIENDLY_Beram Skychaser|r
-    .accept 8410 >>Accept Elemental Mastery (level 50) << Shaman
-    .target Beram Skychaser
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3520 >>Turn in Screecher Spirits
+    .accept 3527 >>Accept The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin 3380 >>Turn in The Sunken Temple
+    .accept 3444 >>Accept The Stone Circle (level 46)
+    .target Marvon Rivetseeker
+step << Druid
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 9051 >>Turn in Toxic Test << Druid
+    .accept 9053 >>Accept A Better Ingredient (level 50) << Druid
+    .target Torwa Pathfinder
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
+    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    .complete 3527,2
+    .complete 3527,1
+    .mob Hydromancer Velratha
+    .mob Theka the Martyr
+    .mob Theka the Martyr Shapeshift
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .accept 4787 >>Accept The Ancient Egg
+    .target Yeh'kinya
+step
+    .goto The Barrens,62.45,38.73
+    >>Talk to |cRXP_FRIENDLY_Liv Rizzlefix|r
+    .turnin 4147 >>Turn in Marvon's Workshop
+    .accept 4146 >>Accept Zapper Fuel (level 47)
+    .target Liv Rizzlefix
+step
+    .goto The Barrens,62.50,38.54
+    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
+    .complete 3444,1
 step << Mage
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
@@ -2877,6 +2915,11 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Zevrost|r
     .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
     .target Zevrost
+step << Shaman
+    .goto Ashenvale,49.80,71.10
+    >>Kill |cRXP_ENEMY_Befouled Water Elemental|r. Loot |cRXP_LOOT_Elemental Water|r (Elemental Mastery)
+    .complete 8410,4
+    .mob Befouled Water Elemental
 step << Warlock
     .goto Felwood,36.90,66.85
     >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Felcloth|r (An Imp's Request)
@@ -2913,57 +2956,6 @@ step << Warlock
     .turnin 8421 >>Turn in The Wrong Stuff << Warlock
     .accept 8422 >>Accept Trolls of a Feather (level 50) << Warlock
     .target Impsy
-step
-    .goto The Barrens,62.45,38.73
-    >>Talk to |cRXP_FRIENDLY_Liv Rizzlefix|r
-    .turnin 4147 >>Turn in Marvon's Workshop
-    .accept 4146 >>Accept Zapper Fuel (level 47)
-    .target Liv Rizzlefix
-step
-    .goto The Barrens,62.50,38.54
-    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
-    .complete 3444,1
-step << Shaman
-    .goto Thousand Needles,35.83,35.63
-    >>Kill |cRXP_ENEMY_Boiling Elemental|r or |cRXP_ENEMY_Scalding Elemental|r. Loot |cRXP_LOOT_Elemental Water|r (Elemental Mastery)
-    .complete 8410,4
-    .mob Boiling Elemental
-    .mob Scalding Elemental
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin 3520 >>Turn in Screecher Spirits
-    .accept 3527 >>Accept The Prophecy of Mosh'aru
-    .target Yeh'kinya
-step
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
-    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
-    >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
-    .complete 3527,2
-    .complete 3527,1
-    .mob Hydromancer Velratha
-    .mob Theka the Martyr
-    .mob Theka the Martyr Shapeshift
-step << Druid
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 9051 >>Turn in Toxic Test << Druid
-    .accept 9053 >>Accept A Better Ingredient (level 50) << Druid
-    .target Torwa Pathfinder
-step
-    .goto Tanaris,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3444 >>Turn in The Stone Circle
-    .accept 3446 >>Accept Into the Depths (level 46)
-    .accept 3447 >>Accept Secret of the Circle (level 46)
-    .target Marvon Rivetseeker
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
-    .accept 4787 >>Accept The Ancient Egg
-    .target Yeh'kinya
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -3030,6 +3022,13 @@ step << Rogue
     >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
     .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
     .target Lord Jorach Ravenholdt
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin 3444 >>Turn in The Stone Circle
+    .accept 3446 >>Accept Into the Depths (level 46)
+    .accept 3447 >>Accept Secret of the Circle (level 46)
+    .target Marvon Rivetseeker
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -3138,6 +3137,12 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
+    >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
+    .complete 1446,1
+    .mob Jammal'an the Prophet
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Shade of Eranikus|r until you get |cRXP_LOOT_Essence of Eranikus|r, then use it to start the quest
     .mob Shade of Eranikus
     .collect 10454,1,3373
@@ -3162,18 +3167,15 @@ step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
-    >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
     >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
     .complete 1445,1
-    .complete 1446,1
     .complete 3528,1
     .complete 4146,1
     .use 10465
     .mob Cursed Atal'ai
     .mob Atal'ai Warrior
     .mob Atal'ai Witch Doctor
-    .mob Jammal'an the Prophet
     .mob Murk Worm
     .mob Saturated Ooze
     .mob Deep Lurker
@@ -4212,32 +4214,6 @@ step
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
 step
-    .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 4724 >>Accept The Pack Mistress (level 55)
-    .target Galamav the Marksman
-step
-    .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
-    .accept 4981 >>Accept Operative Bijou (level 55)
-    .target Lexlort
-step
-    .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 4903 >>Accept Warlord's Command (level 55)
-    .target Warlord Goretooth
-step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4768 >>Accept The Darkstone Tablet (level 57)
-    .target Shadowmage Vivian Lagrave
-step
-    .goto Burning Steppes,65.89,21.92
-    >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why (level 55)
-    .target Kibler
-step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4726 >>Accept Broodling Essence
@@ -4276,13 +4252,6 @@ step
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
-    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
-    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
-    .target Loren Ravenlock
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -4294,17 +4263,50 @@ step
     .accept 5065 >>Accept The Lost Tablets of Mosh'aru
     .target Prospector Ironboot
 step
-    .goto Eastern Plaguelands,63.43,7.84
-    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    .goto Eastern Plaguelands,63.76,10.22
     >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    .complete 5065,1
+    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     .complete 5065,2
+    .complete 5065,1
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
     .turnin 5065 >>Turn in The Lost Tablets of Mosh'aru
     .accept 4788 >>Accept The Final Tablets
     .target Prospector Ironboot
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
+    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
+    .target Loren Ravenlock
+step
+    .goto Badlands,5.96,47.73
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
+    .accept 4724 >>Accept The Pack Mistress (level 55)
+    .target Galamav the Marksman
+step
+    .goto Badlands,5.88,47.63
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    .accept 4981 >>Accept Operative Bijou (level 55)
+    .target Lexlort
+step
+    .goto Badlands,5.81,47.52
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    .accept 4903 >>Accept Warlord's Command (level 55)
+    .target Warlord Goretooth
+step
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    .accept 4768 >>Accept The Darkstone Tablet (level 57)
+    .target Shadowmage Vivian Lagrave
+step
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why (level 55)
+    .target Kibler
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -4319,6 +4321,12 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
+    >>Talk to |cRXP_FRIENDLY_Awbee|r
+    .accept 5160 >>Accept The Matron Protectorate (level 57)
+    .target Awbee
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .accept 4742 >>Accept Seal of Ascension (level 57)
     .target Scarshield Infiltrator
@@ -4341,12 +4349,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
     .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
     .target Pip Quickwit
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Awbee|r
-    .accept 5160 >>Accept The Matron Protectorate (level 57)
-    .target Awbee
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -4481,8 +4483,8 @@ step
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .turnin 4729 >>Turn in Kibler's Exotic Pets
     .turnin 4862 >>Turn in En-Ay-Es-Tee-Why
+    .turnin 4729 >>Turn in Kibler's Exotic Pets
     .target Kibler
 step
     .goto Badlands,5.96,47.73
@@ -4506,9 +4508,18 @@ step
     .turnin 4768 >>Turn in The Darkstone Tablet
     .target Shadowmage Vivian Lagrave
 step
-    .goto Dustwallow Marsh,56.37,87.83
-    >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
-    .complete 4743,1
+    .goto Winterspring,60.99,38.78
+    >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r
+    .turnin 5047 >>Turn in Pip Quickwit, At Your Service!
+    .target Malyfous Darkhammer
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .turnin 5160 >>Turn in The Matron Protectorate
+    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
+    .turnin 5161 >>Turn in Wrath of the Blue Flight
+    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
+    .target Haleh
 step
     .goto Orgrimmar,34.28,39.35
     >>Talk to |cRXP_FRIENDLY_Eitrigg|r or do what the quest asks there (Eitrigg's Wisdom)
@@ -4521,18 +4532,9 @@ step
     .accept 4974 >>Accept For The Horde! (level 55)
     .target Thrall
 step
-    .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .turnin 5160 >>Turn in The Matron Protectorate
-    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
-    .turnin 5161 >>Turn in Wrath of the Blue Flight
-    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
-    .target Haleh
-step
-    .goto Winterspring,60.99,38.78
-    >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r
-    .turnin 5047 >>Turn in Pip Quickwit, At Your Service!
-    .target Malyfous Darkhammer
+    .goto Dustwallow Marsh,56.37,87.83
+    >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
+    .complete 4743,1
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
@@ -4548,6 +4550,14 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
+    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight)
+    .complete 5166,2
+    .mob Chromatic Whelp
+    .mob Chromatic Dragonspawn
+    .mob Chromatic Elite Guard
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .turnin 4743 >>Turn in Seal of Ascension
     .target Scarshield Infiltrator
@@ -4557,11 +4567,10 @@ step
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
     >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Head of Rend Blackhand|r (For The Horde!)
     >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Chromatic Carapace|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
-    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
+    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot |cRXP_LOOT_Brilliant Chromatic Scale|r (Legplates of the Chromatic Defier)
     .complete 4735,1
     .complete 4974,1
     .complete 5166,1
-    .complete 5166,2
     .complete 5167,1
     .complete 5167,2
     .use 12287
@@ -4634,8 +4643,8 @@ step
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
-    .turnin 5166 >>Turn in Breastplate of the Chromatic Flight
     .turnin 5167 >>Turn in Legplates of the Chromatic Defier
+    .turnin 5166 >>Turn in Breastplate of the Chromatic Flight
     .target Jeziba
 step
     .goto Dustwallow Marsh,56.66,87.72
@@ -4831,6 +4840,26 @@ step
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
+step << Shaman
+    .goto Orgrimmar,38.66,35.92
+    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
+    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
+    .target Sagorne Creststrider
+step << Shaman
+    .goto Tanaris,51.46,28.81,0
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    .complete 7667,1
+step
+    .goto Tanaris,51.46,28.81
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    .turnin 5514 >>Turn in Mold Rhymes With...
+    .accept 5802 >>Accept Fire Plume Forged (level 55)
+    .target Krinkle Goodsteel
+step
+    .goto Un'Goro Crater,48.86,47.01
+    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r. You need |cRXP_LOOT_Skeleton Key Mold|r for this, which the quest gives you (Fire Plume Forged)
+    .complete 5802,1
+    .use 14644
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -4866,26 +4895,6 @@ step
     .turnin 4735 >>Turn in Egg Collection
     .accept 5522 >>Accept Leonid Barthalomew (level 57)
     .target Tinkee Steamboil
-step
-    .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
-    .turnin 5514 >>Turn in Mold Rhymes With...
-    .accept 5802 >>Accept Fire Plume Forged (level 55)
-    .target Krinkle Goodsteel
-step
-    .goto Un'Goro Crater,48.86,47.01
-    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r. You need |cRXP_LOOT_Skeleton Key Mold|r for this, which the quest gives you (Fire Plume Forged)
-    .complete 5802,1
-    .use 14644
-step << Shaman
-    .goto Orgrimmar,38.66,35.92
-    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
-    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
-    .target Sagorne Creststrider
-step << Shaman
-    .goto Felwood,35.93,44.42,0
-    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
-    .complete 7667,1
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
@@ -4970,22 +4979,22 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
     >>Kill |cRXP_ENEMY_Vectus|r. You need |cRXP_LOOT_Dawn's Gambit|r for this, which the quest gives you (Dawn's Gambit)
     >>Place Dawn's Gambit (Dawn's Gambit)
     >>Open |cRXP_PICK_The Deed to Brill|r. Loot |cRXP_LOOT_The Deed to Brill|r (Barov Family Fortune)
     >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
-    >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
     >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    .complete 5341,4
     .complete 4771,1
     .complete 4771,2
     .complete 5341,1
     .complete 5341,2
     .complete 5341,3
-    .complete 5341,4
     .complete 5382,1
     .complete 5382,2
     .complete 5382,3
@@ -5141,11 +5150,6 @@ step
     .goto Stranglethorn Vale,28.52,75.86,0
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
-step
-    .goto Stranglethorn Vale,28.52,75.86
-    >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
-    .accept 83934 >>Accept Show Me the Money! (level 55)
-    .target Pix Xizzix
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
@@ -5153,6 +5157,11 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
     .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
     .target Loren Ravenlock
+step
+    .goto Stranglethorn Vale,28.52,75.86
+    >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
+    .accept 83934 >>Accept Show Me the Money! (level 55)
+    .target Pix Xizzix
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
@@ -5166,8 +5175,8 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
+    >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     .complete 5382,1
     .complete 5382,2
@@ -5222,7 +5231,6 @@ step
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
     .accept 6022 >>Accept To Kill With Purpose (level 54)
     .target Nathanos Blightcaller
 step
@@ -5234,6 +5242,7 @@ step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
     .turnin 6022 >>Turn in To Kill With Purpose
+    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
     .accept 6133 >>Accept The Ranger Lord's Behest (level 54)
     .target Nathanos Blightcaller
 step
@@ -5313,8 +5322,8 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5543 >>Turn in Blood Tinged Skies
     .turnin 5542 >>Turn in Demon Dogs
+    .turnin 5543 >>Turn in Blood Tinged Skies
     .turnin 5544 >>Turn in Carrion Grubbage
     .accept 5742 >>Accept Redemption
     .target Tirion Fordring
@@ -5412,15 +5421,10 @@ step << Paladin
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
     .target Orthas
 step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .accept 5251 >>Accept The Archivist (level 55)
-    .target Duke Nicholas Zverenhoff
-step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5212 >>Accept The Flesh Does Not Lie (level 55)
-    .target Betina Bigglezink
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    .accept 5214 >>Accept The Great Ezra Grimm (level 55)
+    .target Smokey LaRue
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
@@ -5429,16 +5433,21 @@ step
     .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
 step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .accept 5214 >>Accept The Great Ezra Grimm (level 55)
-    .target Smokey LaRue
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .accept 5212 >>Accept The Flesh Does Not Lie (level 55)
+    .target Betina Bigglezink
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .accept 5251 >>Accept The Archivist (level 55)
+    .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
-    .complete 5214,1
-    .mob Ezra Grimm
+    >>Kill |cRXP_ENEMY_Ramstein the Gorger|r. Loot |cRXP_LOOT_Head of Ramstein the Gorger|r (Ramstein)
+    .complete 6163,1
+    .mob Ramstein the Gorger
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -5467,27 +5476,27 @@ step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
+    >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
     >>Kill |cRXP_ENEMY_Archivist Galford|r (The Archivist)
     >>Go to |cRXP_PICK_Scarlet Archive|r and do what the quest asks (The Archivist)
     >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
     >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
-    >>Kill |cRXP_ENEMY_Ramstein the Gorger|r. Loot |cRXP_LOOT_Head of Ramstein the Gorger|r (Ramstein)
     >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
     .complete 5212,1
+    .complete 5214,1
     .complete 5243,1
     .complete 5251,1
     .complete 5251,2
     .complete 5282,1
     .complete 5848,1
-    .complete 6163,1
     .complete 83934,1
     .use 13289
     .mob Ravaged Cadaver
     .mob Mangled Cadaver
     .mob Plague Ghoul
+    .mob Ezra Grimm
     .mob Archivist Galford
-    .mob Ramstein the Gorger
     .target Restless Soul
 step << Paladin
     .goto Eastern Plaguelands,26.52,10.36
@@ -5554,10 +5563,15 @@ step << Paladin
     .turnin 84330 >>Turn in A Wee Bit O' Necromancy << Paladin
     .target Rotting Dwarf Corpse
 step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .turnin 5251 >>Turn in The Archivist
-    .target Duke Nicholas Zverenhoff
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    .turnin 5214 >>Turn in The Great Ezra Grimm
+    .target Smokey LaRue
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin 5243 >>Turn in Houses of the Holy
+    .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
@@ -5565,39 +5579,34 @@ step
     .accept 5213 >>Accept The Active Agent (level 55)
     .target Betina Bigglezink
 step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .turnin 5243 >>Turn in Houses of the Holy
-    .target Leonid Barthalomew the Revered
-step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .turnin 5214 >>Turn in The Great Ezra Grimm
-    .target Smokey LaRue
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .turnin 5251 >>Turn in The Archivist
+    .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
-    .complete 5213,1
-step
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r until you get |cRXP_LOOT_Head of Balnazzar|r, then use it to start the quest
     .mob Grand Crusader Dathrohan
     .collect 13250,1,5262
     .use 13250
     .accept 5262 >>Accept The Truth Comes Crashing Down (level 55)
 step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .turnin 5262 >>Turn in The Truth Comes Crashing Down
-    .accept 5263 >>Accept Above and Beyond (level 55)
-    .target Duke Nicholas Zverenhoff
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
+    .complete 5213,1
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
     .turnin 5213 >>Turn in The Active Agent
     .target Betina Bigglezink
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .turnin 5262 >>Turn in The Truth Comes Crashing Down
+    .accept 5263 >>Accept Above and Beyond (level 55)
+    .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -5614,6 +5623,11 @@ step << Paladin
     >>Talk to |cRXP_FRIENDLY_Ott|r
     .turnin 97179 >>Turn in Collection of Goods << Paladin
     .target Ott
+step
+    .goto Stranglethorn Vale,28.52,75.86
+    >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
+    .turnin 83934 >>Turn in Show Me the Money!
+    .target Pix Xizzix
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
@@ -5621,11 +5635,6 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .turnin 98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
     .turnin 99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
     .target Loren Ravenlock
-step
-    .goto Stranglethorn Vale,28.52,75.86
-    >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
-    .turnin 83934 >>Turn in Show Me the Money!
-    .target Pix Xizzix
 ]])
 
 -- Source: guides/horde/dungeons/54_Dire_Maul_quests.txt
@@ -5645,15 +5654,6 @@ step
     *Bring Rugged Leather for The Gordok Ogre Suit
     *Bring Rune Thread for The Gordok Ogre Suit
     +Start collecting the quests
-step
-    .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
-    .accept 5527 >>Accept A Reliquary of Purity (level 56)
-    .target Rabine Saturna
-step
-    .goto Silithus,63.23,55.35
-    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
-    .complete 5527,1
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
@@ -5669,9 +5669,12 @@ step << Warlock
 step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
-    .turnin 5527 >>Turn in A Reliquary of Purity
-    .accept 5526 >>Accept Shards of the Felvine (level 56)
+    .accept 5527 >>Accept A Reliquary of Purity (level 56)
     .target Rabine Saturna
+step
+    .goto Silithus,63.23,55.35
+    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
+    .complete 5527,1
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
@@ -5712,6 +5715,12 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
     .accept 7581 >>Accept The Prison's Bindings (level 60) << Warlock
     .target Daio the Decrepit
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin 5527 >>Turn in A Reliquary of Purity
+    .accept 5526 >>Accept Shards of the Felvine (level 56)
+    .target Rabine Saturna
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
@@ -6075,16 +6084,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
     .turnin 7441 >>Turn in Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
-step << Warlock
-    .goto Blasted Lands,34.13,50.14
-    >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
-    .turnin 7581 >>Turn in The Prison's Bindings << Warlock
-    .target Daio the Decrepit
 step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
     .turnin 5526 >>Turn in Shards of the Felvine
     .target Rabine Saturna
+step << Warlock
+    .goto Blasted Lands,34.13,50.14
+    >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
+    .turnin 7581 >>Turn in The Prison's Bindings << Warlock
+    .target Daio the Decrepit
 ]])
 
 -- Source: guides/horde/dungeons/55_The_Shapers_Terrace_quests.txt

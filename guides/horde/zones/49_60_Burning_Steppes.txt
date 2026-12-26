@@ -49,17 +49,34 @@ step
     .target Tinkee Steamboil
     *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
 step
+    .goto Burning Steppes,59.19,32.29
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
+    .complete 4726,1
+    .use 12284
+step
+    .goto Burning Steppes,54.12,40.76
+    >>Open |cRXP_PICK_Tablet of the Seven|r. Loot |cRXP_LOOT_Tablet Transcript|r (Tablet of the Seven)
+    .complete 4296,1
+step
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .turnin 4296 >>Turn in Tablet of the Seven
+    .target Maxwort Uberglint
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4726 >>Turn in Broodling Essence
+    .accept 4808 >>Accept Felnok Steelspring (level 50)
+    .target Tinkee Steamboil
+    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
+    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
+step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
     .turnin -4324,1 >>Turn in Yuka Screwspigot if you have it
     .accept 4136 >>Accept Ribbly Screwspigot
     .target Yuka Screwspigot
     *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,81.01,28.20
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
-    .complete 4726,1
-    .use 12284
 step
     .goto Burning Steppes,80.01,45.38
     >>Talk to |cRXP_FRIENDLY_Sha'ni Proudtusk|r
@@ -81,61 +98,9 @@ step
     .mob Krom'Grul
     .isOnQuest 3822
 step
-    .goto Burning Steppes,54.12,40.76
-    >>Open |cRXP_PICK_Tablet of the Seven|r. Loot |cRXP_LOOT_Tablet Transcript|r (Tablet of the Seven)
-    .complete 4296,1
-step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .turnin 4726 >>Turn in Broodling Essence
-    .accept 4808 >>Accept Felnok Steelspring (level 50)
-    .target Tinkee Steamboil
-    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
-    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .turnin 4296 >>Turn in Tablet of the Seven
-    .target Maxwort Uberglint
-step
-    .goto Burning Steppes,65.15,23.91,0
+    .goto Burning Steppes,95.09,31.56,0
     >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
-    .target Maxwort Uberglint
-    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,40.20,34.24
-    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
-    .turnin -4122,1 >>Turn in Grark Lorkrub if you have it
-    .target Grark Lorkrub
-    .isOnQuest 4122
-step
-    .goto Burning Steppes,40.20,34.24
-    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
-    .accept 4121 >>Accept Precarious Predicament
-    .target Grark Lorkrub
-    *Precarious Predicament: needed for quests in Blackrock Depths
-    *Only if you have done Grark Lorkrub (4122, starts in Badlands)
-    .isQuestTurnedIn 4122
-step
-    .goto Burning Steppes,25.73,27.10
-    >>Prisoner Transport (Precarious Predicament)
-    *Precarious Predicament: keep it, you turn it in when you go to Lexlort in Badlands
-    .complete 4121,1
-    .complete 4121,2
-    .isOnQuest 4121
-step
-    .goto Burning Steppes,62.77,34.99
-    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
-    *The Rise of the Machines: keep it, you turn it in when you go to Hierophant Theodora Mulvadania in Badlands
-    .complete 4061,1
-    .mob War Reaver
-    .mob Greater Obsidian Elemental
-    .isOnQuest 4061
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
@@ -173,17 +138,78 @@ step
     *A Taste of Flame: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4022
 step
-    .goto Burning Steppes,65.89,21.92,0
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .accept 4123 >>Accept The Heart of the Mountain
+    .target Maxwort Uberglint
+    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
+step
+    .goto Burning Steppes,62.77,34.99
+    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
+    *The Rise of the Machines: keep it, you turn it in when you go to Hierophant Theodora Mulvadania in Badlands
+    .complete 4061,1
+    .mob War Reaver
+    .mob Greater Obsidian Elemental
+    .isOnQuest 4061
+step
+    .goto Burning Steppes,40.20,34.24
+    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
+    .turnin -4122,1 >>Turn in Grark Lorkrub if you have it
+    .target Grark Lorkrub
+    .isOnQuest 4122
+step
+    .goto Burning Steppes,40.20,34.24
+    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
+    .accept 4121 >>Accept Precarious Predicament
+    .target Grark Lorkrub
+    *Precarious Predicament: needed for quests in Blackrock Depths
+    *Only if you have done Grark Lorkrub (4122, starts in Badlands)
+    .isQuestTurnedIn 4122
+step
+    .goto Burning Steppes,25.73,27.10
+    >>Prisoner Transport (Precarious Predicament)
+    *Precarious Predicament: keep it, you turn it in when you go to Lexlort in Badlands
+    .complete 4121,1
+    .complete 4121,2
+    .isOnQuest 4121
+step
+    .goto Burning Steppes,26.40,24.45,0
     >>|cRXP_WARN_The next quests are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
-    .goto Burning Steppes,65.89,21.92
-    >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
-    .target Kibler
-    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .goto Burning Steppes,26.40,24.45
+    >>Click |cRXP_PICK_Book|r
+    .accept 84396 >>Accept Magma or Lava?
+step
+    .goto Burning Steppes,26.40,24.45
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
+    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete 84396,1
+step
+    .goto Burning Steppes,53.00,24.40
+    >>Talk to |cRXP_FRIENDLY_Red Bag|r
+    .turnin -84146,1 >>Turn in Red Bag Blues if you have it
+    .target Red Bag
+    .isOnQuest 84146
+step
+    .goto Burning Steppes,53.00,24.40
+    >>Talk to |cRXP_FRIENDLY_Red Bag|r
+    .accept 84211 >>Accept Poacher's Den (level 58)
+    .target Red Bag
+    *Only if you have done Red Bag Blues (84146, starts in Winterspring)
+    .isQuestTurnedIn 84146
+step
+    .goto Burning Steppes,52.82,24.77
+    >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
+    *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
+    .complete 84211,2
+    .isOnQuest 84211
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    .accept 4866 >>Accept Mother's Milk
+    .target Ragged John
+    *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -215,36 +241,10 @@ step
     *Leonid Barthalomew: needed for quests in Scholomance
     .isQuestTurnedIn 4735
 step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r
-    .accept 4866 >>Accept Mother's Milk
-    .target Ragged John
-    *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,53.00,24.40
-    >>Talk to |cRXP_FRIENDLY_Red Bag|r
-    .turnin -84146,1 >>Turn in Red Bag Blues if you have it
-    .target Red Bag
-    .isOnQuest 84146
-step
-    .goto Burning Steppes,53.00,24.40
-    >>Talk to |cRXP_FRIENDLY_Red Bag|r
-    .accept 84211 >>Accept Poacher's Den (level 58)
-    .target Red Bag
-    *Only if you have done Red Bag Blues (84146, starts in Winterspring)
-    .isQuestTurnedIn 84146
-step
-    .goto Burning Steppes,52.82,24.77
-    >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
-    *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
-    .complete 84211,2
-    .isOnQuest 84211
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Click |cRXP_PICK_Book|r
-    .accept 84396 >>Accept Magma or Lava?
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
-    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84396,1
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .accept 4729 >>Accept Kibler's Exotic Pets
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .target Kibler
+    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group

@@ -113,10 +113,9 @@ step << Undead
 step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .turnin -491,1 >>Turn in Wand to Bethor if you have it
     .turnin -444,1 >>Turn in Rot Hide Origins if you have it
     .target Bethor Iceshard
-    .isOnQuest 491,444
+    .isOnQuest 444
 step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
@@ -125,6 +124,12 @@ step
     *Thule Ravenclaw: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
     *Only if you have done Rot Hide Origins (444, starts in Silverpine Forest)
     .isQuestTurnedIn 444
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -491,1 >>Turn in Wand to Bethor if you have it
+    .target Bethor Iceshard
+    .isOnQuest 491
 step
     .goto Undercity,73.40,33.00,0
     >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
@@ -435,8 +440,9 @@ step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
     .turnin -3542,1 >>Turn in Delivery to Andron Gant if you have it
+    .accept 91734 >>Accept Remote Contact
     .target Andron Gant
-    .isOnQuest 3542
+    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
 step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
@@ -445,12 +451,6 @@ step
     *Andron's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
     *Only if you have done Delivery to Andron Gant (3542, starts in Azshara)
     .isQuestTurnedIn 3542
-step
-    .goto Undercity,54.81,76.33
-    >>Talk to |cRXP_FRIENDLY_Andron Gant|r
-    .accept 91734 >>Accept Remote Contact
-    .target Andron Gant
-    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
 step
     .goto Undercity,67.74,37.89
     >>Talk to |cRXP_FRIENDLY_Innkeeper Norman|r
@@ -506,24 +506,15 @@ step
     .target Master Apothecary Faranell
     .isOnQuest 2938
 step
-    .goto Undercity,54.70,38.76,0
+    .goto Undercity,58.05,91.79,0
     >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
     .xp 54
 step
-    .goto Undercity,54.70,38.76
-    >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
-    .accept 97000 >>Accept Grain of Memory
-    .target Abigail Sawyer
-    *Grain of Memory: keep it, you turn it in when you go to Old Wardrobe in Mount Hyjal
-step
-    .goto Undercity,63.90,44.08
-    >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
-    .accept 7492 >>Accept Camp Mojache
-    .accept 1004 >>Accept The New Frontier
-    .target Harbinger Balthazad
-    *Camp Mojache: keep it, you turn it in when you go to Talo Thornhoof in Feralas
-    *The New Frontier: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
-    *Camp Mojache: a quest of Dire Maul, done there or close by
+    .goto Undercity,58.05,91.79
+    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r
+    .accept 5961 >>Accept The Champion of the Banshee Queen
+    .target Lady Sylvanas Windrunner
+    *The Champion of the Banshee Queen: keep it, you turn it in when you go to Nathanos Blightcaller in Eastern Plaguelands
 step
     .goto Tirisfal Glades,83.13,68.94
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
@@ -532,40 +523,24 @@ step
     .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .target High Executor Derrington
 step
-    .goto Undercity,58.05,91.79
-    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r
-    .accept 5961 >>Accept The Champion of the Banshee Queen
-    .target Lady Sylvanas Windrunner
-    *The Champion of the Banshee Queen: keep it, you turn it in when you go to Nathanos Blightcaller in Eastern Plaguelands
+    .goto Undercity,63.90,44.08
+    >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
+    .accept 1004 >>Accept The New Frontier
+    .accept 7492 >>Accept Camp Mojache
+    .target Harbinger Balthazad
+    *The New Frontier: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
+    *Camp Mojache: keep it, you turn it in when you go to Talo Thornhoof in Feralas
+    *Camp Mojache: a quest of Dire Maul, done there or close by
 step
-    .goto Undercity,56.25,92.20,0
+    .goto Undercity,54.70,38.76
+    >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
+    .accept 97000 >>Accept Grain of Memory
+    .target Abigail Sawyer
+    *Grain of Memory: keep it, you turn it in when you go to Old Wardrobe in Mount Hyjal
+step
+    .goto Undercity,54.70,38.76,0
     >>|cRXP_WARN_The next quests are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .turnin -6144,1 >>Turn in The Call to Command if you have it
-    .target Varimathras
-    .isOnQuest 6144
-step
-    .goto Undercity,47.45,73.35
-    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .accept 97049 >>Accept Essence of Seeping Slimes
-    .target Chemist Fuely
-    *Essence of Seeping Slimes: done inside The Shaper's Terrace. Pick it up now, finish it with a group
-step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .accept 95926 >>Accept The Dark Crystal
-    .target Master Apothecary Faranell
-    *The Dark Crystal: done inside The Shaper's Terrace. Pick it up now, finish it with a group
-step
-    .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
-    .accept 4769 >>Accept Vivian Lagrave and the Darkstone Tablet
-    .target Apothecary Zinge
-    *Vivian Lagrave and the Darkstone Tablet: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
-    *Vivian Lagrave and the Darkstone Tablet: a quest of Blackrock Spire, done there or close by
 step
     .goto Undercity,54.70,38.76
     >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
@@ -597,3 +572,28 @@ step
     .turnin 97007 >>Turn in Wood Remains
     .target Abigail Sawyer
     .isOnQuest 97007
+step
+    .goto Undercity,50.14,67.97
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    .accept 4769 >>Accept Vivian Lagrave and the Darkstone Tablet
+    .target Apothecary Zinge
+    *Vivian Lagrave and the Darkstone Tablet: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
+    *Vivian Lagrave and the Darkstone Tablet: a quest of Blackrock Spire, done there or close by
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 95926 >>Accept The Dark Crystal
+    .target Master Apothecary Faranell
+    *The Dark Crystal: done inside The Shaper's Terrace. Pick it up now, finish it with a group
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .accept 97049 >>Accept Essence of Seeping Slimes
+    .target Chemist Fuely
+    *Essence of Seeping Slimes: done inside The Shaper's Terrace. Pick it up now, finish it with a group
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .turnin -6144,1 >>Turn in The Call to Command if you have it
+    .target Varimathras
+    .isOnQuest 6144

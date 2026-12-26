@@ -43,22 +43,6 @@ step
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 2 done
 step
-    .goto 2652,50.57,59.54
-    >>Kill |cRXP_ENEMY_Prowler|r until you get |cRXP_LOOT_Partially Digested Collar|r, then use it to start the quest
-    .mob Prowler
-    .collect 259461,1,93568
-    .use 259461
-    .accept 93568 >>Accept Partially Digested Collar
-step
-    .goto 2652,47.46,65.63,0
-    >>You already carry |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
-    .complete 93568,1
-step
-    .goto 2652,47.46,65.63
-    >>Talk to |cRXP_FRIENDLY_Liranne|r
-    .turnin 93568 >>Turn in Partially Digested Collar
-    .target Liranne
-step
     .goto 2652,47.38,77.31
     >>Temple pylon found (Strange Pylons)
     .complete 92914,1
@@ -92,15 +76,56 @@ step
     >>Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
     +Powering the Pylons: part 1 done
 step
+    .goto 2652,57.32,59.15
+    >>Kill |cRXP_ENEMY_Prowler|r until you get |cRXP_LOOT_Partially Digested Collar|r, then use it to start the quest
+    .mob Prowler
+    .collect 259461,1,93568
+    .use 259461
+    .accept 93568 >>Accept Partially Digested Collar
+step
+    .goto 2652,72.73,31.17,0
+    >>You already carry |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
+    .complete 93568,1
+step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
     .turnin 93574 >>Turn in Corpsefeeder's Carapace
+    .turnin -93604,1 >>Turn in Agamaggan's Blood if you have it
     .target Kog'thug the Brave
+step
+    .goto 2652,72.73,31.17
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
+    .accept 93606 >>Accept Not on Squealing Terms
+    .target Kog'thug the Brave
+    *Only if you have done Agamaggan's Blood (93604, starts in Shen'dralas)
+    .isQuestTurnedIn 93604
+step
+    .goto 2652,73.62,23.07,0
+    >>Get |cRXP_LOOT_Benevolent Bouquet|r. Check the quest log for where (Not on Squealing Terms)
+    .complete 93606,1
+    .isOnQuest 93606
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 3 done
     .use 271882
+step
+    .goto 2652,58.15,14.78
+    >>Talk to |cRXP_FRIENDLY_Quolga the Wise|r
+    .turnin 93606 >>Turn in Not on Squealing Terms
+    .target Quolga the Wise
+    .isOnQuest 93606
+step
+    .goto 2652,58.15,14.78
+    >>Use |cRXP_LOOT_Forlorn Necklace|r from the quest before to start the next one
+    .use 260247
+    .accept 93609 >>Accept Forlorn Necklace
+    .isQuestTurnedIn 93606
+step
+    .goto 2652,43.68,34.74,0
+    >>You already carry |cRXP_LOOT_Forlorn Necklace|r (Forlorn Necklace)
+    .complete 93609,1
+    .isOnQuest 93609
 step
     .goto 2652,43.68,34.74
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
@@ -133,10 +158,6 @@ step
     .turnin 93394 >>Turn in Meeting the Magister
     .target Magister Kirandis
 step
-    .goto 2652,42.00,79.02,0
-    >>|cRXP_WARN_The next quests are for level 46 and up. If you're lower, do another zone of your level first|r
-    .xp 46
-step
     .goto 2652,42.00,79.02
     >>Talk to |cRXP_FRIENDLY_Vindael|r
     .accept 93450 >>Accept Phantasmal Problems
@@ -156,6 +177,12 @@ step
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
     .accept 99257 >>Accept A Heart of Crystal
     .target Historian Biraxas
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    .turnin 93609 >>Turn in Forlorn Necklace
+    .target Mithera
+    .isOnQuest 93609
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
@@ -214,45 +241,15 @@ step
     .target Kog'thug the Brave
     .isOnQuest 93601
 step
-    .goto 2652,72.73,31.17
-    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
-    .turnin -93604,1 >>Turn in Agamaggan's Blood if you have it
-    .target Kog'thug the Brave
-    .isOnQuest 93604
-step
-    .goto 2652,72.73,31.17
-    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
-    .accept 93606 >>Accept Not on Squealing Terms
-    .target Kog'thug the Brave
-    *Only if you have done Agamaggan's Blood (93604, starts in Shen'dralas)
-    .isQuestTurnedIn 93604
-step
-    .goto 2652,58.15,14.78,0
-    >>Get |cRXP_LOOT_Benevolent Bouquet|r. Check the quest log for where (Not on Squealing Terms)
-    .complete 93606,1
-    .isOnQuest 93606
-step
-    .goto 2652,58.15,14.78
-    >>Talk to |cRXP_FRIENDLY_Quolga the Wise|r
-    .turnin 93606 >>Turn in Not on Squealing Terms
-    .target Quolga the Wise
-    .isOnQuest 93606
-step
-    .goto 2652,58.15,14.78
-    >>Use |cRXP_LOOT_Forlorn Necklace|r from the quest before to start the next one
-    .use 260247
-    .accept 93609 >>Accept Forlorn Necklace
-    .isQuestTurnedIn 93606
-step
-    .goto 2652,43.33,32.88,0
-    >>You already carry |cRXP_LOOT_Forlorn Necklace|r (Forlorn Necklace)
-    .complete 93609,1
-    .isOnQuest 93609
-step
-    .goto 2652,43.33,32.88
+    .goto 2652,72.56,23.04
     >>Kill |cRXP_ENEMY_Decrepit Pylon Protector|r. Loot |cRXP_LOOT_Depleted Crystal Heart|r (A Heart of Crystal)
     .complete 99257,1
     .mob Decrepit Pylon Protector
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    .turnin 93362 >>Turn in What They've Done to My Peonies
+    .target Mithera
 step
     .goto 2652,46.00,78.22
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
@@ -280,16 +277,10 @@ step
     .mob Bear
     .mob Prowler
 step
-    .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
-    .turnin 93362 >>Turn in What They've Done to My Peonies
-    .target Mithera
-step
-    .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
-    .turnin 93609 >>Turn in Forlorn Necklace
-    .target Mithera
-    .isOnQuest 93609
+    .goto 2652,47.46,65.63
+    >>Talk to |cRXP_FRIENDLY_Liranne|r
+    .turnin 93568 >>Turn in Partially Digested Collar
+    .target Liranne
 step
     .goto 2652,46.00,78.22
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r

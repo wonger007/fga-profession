@@ -1035,20 +1035,6 @@ step
     .turnin 92008 >>Turn in Premiere Parts
     .accept 92009 >>Accept Crate Expectations
     .target Nami
-step << Dwarf/Gnome/Human/Skyborne
-    .goto Redridge Mountains,30.32,56.28
-    >>Tobin's spot on Lake Everstill visited (Wake Memories)
-    .complete 93510,1
-    .use 274795
-step << Dwarf/Gnome/Human/Skyborne
-    .goto Redridge Mountains,30.44,56.98
-    >>Click |cRXP_PICK_Weathered Anchor|r
-    .turnin 93510 >>Turn in Wake Memories << Human/Dwarf/Gnome/Skyborne
-step << Dwarf/Gnome/Human/Skyborne
-    .goto Redridge Mountains,30.46,56.97
-    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
-    .accept 93551 >>Accept Praise << Human/Dwarf/Gnome/Skyborne
-    .target Veteran of the Third War
 step << NightElf
     .goto Thousand Needles,31.93,24.11
     >>Tobin's spot visited (Lifted by Legacy)
@@ -1062,6 +1048,20 @@ step << NightElf
     .goto Thousand Needles,31.91,24.48
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .accept 92102 >>Accept Praise << NightElf
+    .target Veteran of the Third War
+step << Dwarf/Gnome/Human/Skyborne
+    .goto Redridge Mountains,30.32,56.28
+    >>Tobin's spot on Lake Everstill visited (Wake Memories)
+    .complete 93510,1
+    .use 274795
+step << Dwarf/Gnome/Human/Skyborne
+    .goto Redridge Mountains,30.44,56.98
+    >>Click |cRXP_PICK_Weathered Anchor|r
+    .turnin 93510 >>Turn in Wake Memories << Human/Dwarf/Gnome/Skyborne
+step << Dwarf/Gnome/Human/Skyborne
+    .goto Redridge Mountains,30.46,56.97
+    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
+    .accept 93551 >>Accept Praise << Human/Dwarf/Gnome/Skyborne
     .target Veteran of the Third War
 step << NightElf
     .goto 2482,27.50,50.90

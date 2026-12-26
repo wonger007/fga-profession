@@ -52,8 +52,8 @@ step
 step
     .goto Alterac Mountains,58.32,67.92
     >>Click |cRXP_PICK_Syndicate Documents|r
-    .accept 510 >>Accept Foreboding Plans
     .accept 511 >>Accept Encrypted Letter
+    .accept 510 >>Accept Foreboding Plans
     *Encrypted Letter: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
 step
     .goto Alterac Mountains,61.33,43.96
@@ -140,18 +140,18 @@ step
     .target Marshal Redpath
     .isQuestTurnedIn 500
 step
-    .goto Alterac Mountains,60.26,43.98
-    >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
-    +Dark Council: part 1 done
-    .mob Argus Shadow Mage
-    .isOnQuest 537
-step
     .goto Alterac Mountains,51.10,40.31
     >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
     .complete 540,1
     .mob Crushridge Ogre
     .mob Crushridge Brute
     .isOnQuest 540
+step
+    .goto Alterac Mountains,56.11,27.30
+    >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
+    +Dark Council: part 1 done
+    .mob Argus Shadow Mage
+    .isOnQuest 537
 step
     .goto Alterac Mountains,56.28,26.70
     >>Kill |cRXP_ENEMY_Baron Vardus|r. Loot |cRXP_LOOT_Head of Baron Vardus|r (Baron's Demise)

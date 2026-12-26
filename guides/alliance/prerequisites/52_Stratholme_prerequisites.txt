@@ -10,6 +10,13 @@ step
     .goto Stranglethorn Vale,28.52,75.86,0
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
+    .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
+    .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step
     .goto Stranglethorn Vale,28.52,75.86
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
@@ -196,13 +203,6 @@ step
     .turnin 5845 >>Turn in Of Lost Honor
     .accept 5846 >>Accept Of Love and Family
     .target Tirion Fordring
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
-    .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
-    .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
-    .target Loren Ravenlock
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r

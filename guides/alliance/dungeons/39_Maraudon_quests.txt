@@ -252,11 +252,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
     .turnin 7070 >>Turn in Shadowshard Fragments
     .target Archmage Tervosh
-step
-    .goto 2652,69.66,71.78
-    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
-    .turnin 93404 >>Turn in Rot and Regret
-    .target Woodwyrd
 step << Paladin
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
@@ -279,3 +274,8 @@ step << Paladin
     >>Talk to |cRXP_FRIENDLY_Gregory|r
     .turnin 81790 >>Turn in Materials of Significance << Paladin
     .target Gregory
+step
+    .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    .turnin 93404 >>Turn in Rot and Regret
+    .target Woodwyrd

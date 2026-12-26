@@ -70,28 +70,80 @@ step
     *Only if you have done Martek the Exiled (1106, starts in Thousand Needles)
     .isQuestTurnedIn 1106
 step
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
+    .accept 719 >>Accept A Dwarf and His Tools
+    .target Prospector Ryedol
+step
     .goto Badlands,53.80,43.30
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
     .accept 718 >>Accept Mirages
     .target Sigrun Ironhew
-step
-    .goto Badlands,66.60,22.00
-    >>Open |cRXP_PICK_Excavation Supply Crate|r. Loot |cRXP_LOOT_Supply Crate|r (Mirages)
-    .complete 718,1
-step
-    .goto Badlands,54.63,12.87
-    >>Talk to |cRXP_FRIENDLY_Dorgaron|r
-    .accept 97617 >>Accept Safety Checks
-    .target Dorgaron
 step
     .goto Badlands,53.03,33.94
     >>Click |cRXP_PICK_Crumpled Map|r
     .accept 720 >>Accept A Sign of Hope
     *A Sign of Hope: needed for quests in Uldaman
 step
-    .goto Badlands,53.08,34.47
-    >>Open |cRXP_PICK_Explorers' League Supplies|r. Loot |cRXP_LOOT_Explorers' League Mining Helmet|r (Safety Checks)
-    .complete 97617,2
+    .goto Badlands,53.33,32.70
+    >>Kill |cRXP_ENEMY_Shadowforge Tunneler|r or |cRXP_ENEMY_Shadowforge Darkweaver|r. Loot |cRXP_LOOT_Ryedol's Lucky Pick|r (A Dwarf and His Tools)
+    .complete 719,1
+    .mob Shadowforge Tunneler
+    .mob Shadowforge Darkweaver
+step
+    .goto Badlands,54.63,12.87
+    >>Talk to |cRXP_FRIENDLY_Dorgaron|r
+    .accept 97617 >>Accept Safety Checks
+    .target Dorgaron
+step
+    .goto Badlands,66.60,22.00
+    >>Open |cRXP_PICK_Excavation Supply Crate|r. Loot |cRXP_LOOT_Supply Crate|r (Mirages)
+    .complete 718,1
+step
+    .goto Badlands,50.93,67.70
+    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Indurium Flake|r (Indurium)
+    .complete 1108,1
+    .mob Stonevault Bonesnapper
+    .mob Stonevault Shaman
+    .isOnQuest 1108
+step
+    .goto Badlands,50.93,67.70
+    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Unstudied Artifact|r (Safety Checks)
+    .complete 97617,1
+    .mob Stonevault Bonesnapper
+    .mob Stonevault Shaman
+step
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .turnin -687,1 >>Turn in Theldurin the Lost if you have it
+    .target Theldurin the Lost
+    .isOnQuest 687
+step
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .accept 692 >>Accept The Lost Fragments
+    .target Theldurin the Lost
+    *Only if you have done Theldurin the Lost (687, starts in Ironforge)
+    .isQuestTurnedIn 687
+step
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .turnin -737,1 >>Turn in Forbidden Knowledge if you have it
+    .accept 709 >>Accept Solution to Doom
+    .target Theldurin the Lost
+    *Solution to Doom: a quest of Uldaman, done there or close by
+step
+    .goto Badlands,49.24,68.34
+    >>Open |cRXP_PICK_Pristine Mattock|r. Loot |cRXP_LOOT_Pristine Mattock|r (Safety Checks)
+    .complete 97617,3
+step
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
+    .turnin 720 >>Turn in A Sign of Hope
+    .turnin 719 >>Turn in A Dwarf and His Tools
+    .accept 721 >>Accept A Sign of Hope
+    .target Prospector Ryedol
+    *A Sign of Hope: needed for quests in Uldaman
 step
     .goto Badlands,53.80,43.30
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
@@ -99,18 +151,51 @@ step
     .accept 733 >>Accept Scrounging
     .target Sigrun Ironhew
 step
-    .goto Badlands,53.42,43.39
-    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .turnin 720 >>Turn in A Sign of Hope
-    .accept 719 >>Accept A Dwarf and His Tools
-    .accept 721 >>Accept A Sign of Hope
-    .target Prospector Ryedol
-    *A Sign of Hope: needed for quests in Uldaman
+    .goto Badlands,53.08,34.47
+    >>Open |cRXP_PICK_Explorers' League Supplies|r. Loot |cRXP_LOOT_Explorers' League Mining Helmet|r (Safety Checks)
+    .complete 97617,2
+step
+    .goto Badlands,54.63,12.87
+    >>Talk to |cRXP_FRIENDLY_Dorgaron|r
+    .turnin 97617 >>Turn in Safety Checks
+    .target Dorgaron
+step
+    .goto Badlands,47.40,10.80
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
+    .mob Shadowforge Digger
+    .mob Shadowforge Surveyor
+    .mob Shadowforge Ruffian
+    .collect 7666,1,2198
+    .use 7666
+    .accept 2198 >>Accept The Shattered Necklace (level 37)
+    *The Shattered Necklace: keep it, you turn it in when you go to Talvash del Kissel in Ironforge
+    *The Shattered Necklace: needed for quests in Uldaman
+step
+    .goto Badlands,37.90,10.59
+    >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
+    .turnin 721 >>Turn in A Sign of Hope
+    .accept 722 >>Accept Amulet of Secrets
+    .target Hammertoe Grez
+    *Amulet of Secrets: needed for quests in Uldaman
+step
+    .goto Badlands,38.99,19.73
+    >>Kill |cRXP_ENEMY_Magregan Deepshadow|r (elite, bring help). Loot |cRXP_LOOT_Hammertoe's Amulet|r (Amulet of Secrets)
+    >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
+    .complete 722,1
+    .complete 709,1
+    .mob Magregan Deepshadow
+step
+    .goto Badlands,37.90,10.59
+    >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
+    .turnin 722 >>Turn in Amulet of Secrets
+    .accept 723 >>Accept Prospect of Faith
+    .target Hammertoe Grez
+    *Prospect of Faith: needed for quests in Uldaman
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .accept 710 >>Accept Study of the Elements: Rock
     .accept 713 >>Accept Coolant Heads Prevail
+    .accept 710 >>Accept Study of the Elements: Rock
     .target Lotwil Veriatus
 step
     .goto Badlands,25.95,44.87,0
@@ -194,141 +279,12 @@ step
     .accept 78830 >>Accept Terror of the Desert Skies
     .target Hemet Nesingwary
 step
-    .goto Badlands,21.74,68.17
-    >>Kill |cRXP_ENEMY_Gharrik|r. Loot |cRXP_LOOT_Crimson Trophy Quill|r (Terror of the Desert Skies)
-    *Terror of the Desert Skies: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
-    .complete 78830,1
-    .mob Gharrik
-step
-    .goto Badlands,42.92,82.01
-    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Large Stone Slab|r (Study of the Elements: Rock)
-    .complete 711,1
-    .mob Rock Elemental
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin -687,1 >>Turn in Theldurin the Lost if you have it
-    .accept 709 >>Accept Solution to Doom
-    .target Theldurin the Lost
-    *Solution to Doom: a quest of Uldaman, done there or close by
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .accept 692 >>Accept The Lost Fragments
-    .target Theldurin the Lost
-    *Only if you have done Theldurin the Lost (687, starts in Ironforge)
-    .isQuestTurnedIn 687
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin -737,1 >>Turn in Forbidden Knowledge if you have it
-    .target Theldurin the Lost
-    .isOnQuest 737
-step
-    .goto Badlands,50.93,67.70
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Indurium Flake|r (Indurium)
-    .complete 1108,1
-    .mob Stonevault Bonesnapper
-    .mob Stonevault Shaman
-    .isOnQuest 1108
-step
-    .goto Badlands,50.93,67.70
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Unstudied Artifact|r (Safety Checks)
-    >>Open |cRXP_PICK_Pristine Mattock|r. Loot |cRXP_LOOT_Pristine Mattock|r (Safety Checks)
-    .complete 97617,1
-    .complete 97617,3
-    .mob Stonevault Bonesnapper
-    .mob Stonevault Shaman
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 703 >>Turn in Barbecued Buzzard Wings
-    .turnin 705 >>Turn in Pearl Diving
-    .target Rigglefuzz
-step
-    .goto Badlands,42.22,52.69
-    >>Talk to |cRXP_FRIENDLY_Martek the Exiled|r
-    .turnin 1108 >>Turn in Indurium
-    .target Martek the Exiled
-    .isOnQuest 1108
-step
-    .goto Badlands,42.22,52.69
-    >>Talk to |cRXP_FRIENDLY_Martek the Exiled|r
-    .accept 1137 >>Accept News for Fizzle
-    .target Martek the Exiled
-    *News for Fizzle: keep it, you turn it in when you go to Fizzle Brassbolts in Thousand Needles
-    .isQuestTurnedIn 1108
-step
-    .goto Badlands,25.95,44.87
-    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 711 >>Turn in Study of the Elements: Rock
-    .target Lotwil Veriatus
-step
-    .goto Badlands,42.32,30.12
-    >>Kill |cRXP_ENEMY_Shadowforge Warrior|r or |cRXP_ENEMY_Shadowforge Chanter|r. Loot |cRXP_LOOT_Ryedol's Lucky Pick|r (A Dwarf and His Tools)
-    .complete 719,1
-    .mob Shadowforge Warrior
-    .mob Shadowforge Chanter
-step
-    .goto Badlands,39.34,18.82
-    >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
-    .complete 709,1
-step
-    .goto Badlands,37.90,10.59
-    >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
-    .turnin 721 >>Turn in A Sign of Hope
-    .accept 722 >>Accept Amulet of Secrets
-    .target Hammertoe Grez
-    *Amulet of Secrets: needed for quests in Uldaman
-step
-    .goto Badlands,38.99,19.73
-    >>Kill |cRXP_ENEMY_Magregan Deepshadow|r (elite, bring help). Loot |cRXP_LOOT_Hammertoe's Amulet|r (Amulet of Secrets)
-    .complete 722,1
-    .mob Magregan Deepshadow
-step
-    .goto Badlands,37.90,10.59
-    >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
-    .turnin 722 >>Turn in Amulet of Secrets
-    .accept 723 >>Accept Prospect of Faith
-    .target Hammertoe Grez
-    *Prospect of Faith: needed for quests in Uldaman
-step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-    .collect 7666,1,2198
-    .use 7666
-    .accept 2198 >>Accept The Shattered Necklace (level 37)
-    *The Shattered Necklace: keep it, you turn it in when you go to Talvash del Kissel in Ironforge
-    *The Shattered Necklace: needed for quests in Uldaman
-step
-    .goto Badlands,54.63,12.87
-    >>Talk to |cRXP_FRIENDLY_Dorgaron|r
-    .turnin 97617 >>Turn in Safety Checks
-    .target Dorgaron
-step
-    .goto Badlands,53.80,43.30
-    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
-    .turnin 733 >>Turn in Scrounging
-    .target Sigrun Ironhew
-step
-    .goto Badlands,53.42,43.39
-    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .turnin 719 >>Turn in A Dwarf and His Tools
-    .turnin 723 >>Turn in Prospect of Faith
-    .accept 724 >>Accept Prospect of Faith
-    .target Prospector Ryedol
-    *Prospect of Faith: keep it, you turn it in when you go to Historian Karnik in Ironforge
-    *Prospect of Faith: needed for quests in Uldaman
-step
     .goto Badlands,53.87,83.91
-    >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Torn Scroll Fragment|r (The Lost Fragments)
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Crumpled Scroll Fragment|r (The Lost Fragments)
+    >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Torn Scroll Fragment|r (The Lost Fragments)
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Singed Scroll Fragment|r (The Lost Fragments)
-    .complete 692,1
     .complete 692,2
+    .complete 692,1
     .complete 692,3
     .mob Enraged Rock Elemental
     .isOnQuest 692
@@ -346,26 +302,88 @@ step
     .target Theldurin the Lost
     *To Ironforge for Yagyin's Digest: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
 step
-    .goto Badlands,61.94,54.26,0
+    .goto Badlands,42.92,82.01
+    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Large Stone Slab|r (Study of the Elements: Rock)
+    .complete 711,1
+    .mob Rock Elemental
+step
+    .goto Badlands,21.74,68.17
+    >>Kill |cRXP_ENEMY_Gharrik|r. Loot |cRXP_LOOT_Crimson Trophy Quill|r (Terror of the Desert Skies)
+    *Terror of the Desert Skies: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
+    .complete 78830,1
+    .mob Gharrik
+step
+    .goto Badlands,25.95,44.87
+    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
+    .turnin 711 >>Turn in Study of the Elements: Rock
+    .target Lotwil Veriatus
+step
+    .goto Badlands,42.22,52.69
+    >>Talk to |cRXP_FRIENDLY_Martek the Exiled|r
+    .turnin 1108 >>Turn in Indurium
+    .target Martek the Exiled
+    .isOnQuest 1108
+step
+    .goto Badlands,42.22,52.69
+    >>Talk to |cRXP_FRIENDLY_Martek the Exiled|r
+    .accept 1137 >>Accept News for Fizzle
+    .target Martek the Exiled
+    *News for Fizzle: keep it, you turn it in when you go to Fizzle Brassbolts in Thousand Needles
+    .isQuestTurnedIn 1108
+step
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .turnin 703 >>Turn in Barbecued Buzzard Wings
+    .turnin 705 >>Turn in Pearl Diving
+    .target Rigglefuzz
+step
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
+    .turnin 723 >>Turn in Prospect of Faith
+    .accept 724 >>Accept Prospect of Faith
+    .target Prospector Ryedol
+    *Prospect of Faith: keep it, you turn it in when you go to Historian Karnik in Ironforge
+    *Prospect of Faith: needed for quests in Uldaman
+step
+    .goto Badlands,53.80,43.30
+    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
+    .turnin 733 >>Turn in Scrounging
+    .target Sigrun Ironhew
+step
+    .goto Badlands,53.80,43.30,0
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
     .xp 39
-step
-    .goto Badlands,61.94,54.26
-    >>Talk to |cRXP_FRIENDLY_Garek|r
-    .accept 732 >>Accept Tremors of the Earth (level 40)
-    .target Garek
 step
     .goto Badlands,53.80,43.30
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
     .accept 706 >>Accept Fiery Blaze Enchantments (level 40)
     .target Sigrun Ironhew
 step
-    .goto Badlands,42.10,28.88
-    >>Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
-    *An Ambassador of Evil: keep it, you turn it in when you go to Advisor Belgrum in Ironforge
-    .complete 762,1
-    .mob Ambassador Infernus
-    .isOnQuest 762
+    .goto Badlands,61.94,54.26
+    >>Talk to |cRXP_FRIENDLY_Garek|r
+    .accept 732 >>Accept Tremors of the Earth (level 40)
+    .target Garek
+step
+    .goto Badlands,50.89,62.40
+    >>Click |cRXP_PICK_Battered Dwarven Skeleton|r
+    .turnin -738,1 >>Turn in Find Agmond if you have it
+    .isOnQuest 738
+step
+    .goto Badlands,50.89,62.40
+    >>Click |cRXP_PICK_Battered Dwarven Skeleton|r
+    .accept 739 >>Accept Murdaloc
+    *Murdaloc: needed for quests in Uldaman
+    *Only if you have done Find Agmond (738, starts in Loch Modan)
+    .isQuestTurnedIn 738
+step
+    .goto Badlands,50.93,67.70
+    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
+    >>Kill |cRXP_ENEMY_Murdaloc|r (Murdaloc)
+    .complete 739,2
+    .complete 739,1
+    .mob Stonevault Bonesnapper
+    .mob Murdaloc
+    .isOnQuest 739
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
@@ -401,6 +419,7 @@ step
 step
     .goto Badlands,25.82,44.24
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
+    .turnin 734 >>Turn in This Is Going to Be Hard
     .accept 716 >>Accept Stone Is Better than Cloth
     .target Lucien Tosselwrench
 step
@@ -411,7 +430,6 @@ step
     .goto Badlands,25.82,44.24
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
     .turnin 716 >>Turn in Stone Is Better than Cloth
-    .turnin 734 >>Turn in This Is Going to Be Hard
     .accept 777 >>Accept This Is Going to Be Hard
     .target Lucien Tosselwrench
 step
@@ -431,27 +449,6 @@ step
     .turnin 778 >>Turn in This Is Going to Be Hard
     .target Lotwil Veriatus
 step
-    .goto Badlands,50.89,62.40
-    >>Click |cRXP_PICK_Battered Dwarven Skeleton|r
-    .turnin -738,1 >>Turn in Find Agmond if you have it
-    .isOnQuest 738
-step
-    .goto Badlands,50.89,62.40
-    >>Click |cRXP_PICK_Battered Dwarven Skeleton|r
-    .accept 739 >>Accept Murdaloc
-    *Murdaloc: needed for quests in Uldaman
-    *Only if you have done Find Agmond (738, starts in Loch Modan)
-    .isQuestTurnedIn 738
-step
-    .goto Badlands,49.63,66.31
-    >>Kill |cRXP_ENEMY_Murdaloc|r (Murdaloc)
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
-    .complete 739,1
-    .complete 739,2
-    .mob Murdaloc
-    .mob Stonevault Bonesnapper
-    .isOnQuest 739
-step
     .goto Badlands,61.94,54.26
     >>Talk to |cRXP_FRIENDLY_Garek|r
     .turnin 732 >>Turn in Tremors of the Earth
@@ -470,16 +467,6 @@ step
     .mob Scalding Whelp
     .mob Hematus
     .mob Blacklash
-step
-    .goto Badlands,61.94,54.26
-    >>Talk to |cRXP_FRIENDLY_Garek|r
-    .turnin 717 >>Turn in Tremors of the Earth
-    .target Garek
-step
-    .goto Badlands,53.80,43.30
-    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
-    .turnin 706 >>Turn in Fiery Blaze Enchantments
-    .target Sigrun Ironhew
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
@@ -516,3 +503,20 @@ step
     *Reclaimed Treasures: keep it, you turn it in when you go to Krom Stoutarm in Ironforge
     .complete 1360,1
     .isOnQuest 1360
+step
+    .goto Badlands,42.10,28.88
+    >>Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
+    *An Ambassador of Evil: keep it, you turn it in when you go to Advisor Belgrum in Ironforge
+    .complete 762,1
+    .mob Ambassador Infernus
+    .isOnQuest 762
+step
+    .goto Badlands,53.80,43.30
+    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
+    .turnin 706 >>Turn in Fiery Blaze Enchantments
+    .target Sigrun Ironhew
+step
+    .goto Badlands,61.94,54.26
+    >>Talk to |cRXP_FRIENDLY_Garek|r
+    .turnin 717 >>Turn in Tremors of the Earth
+    .target Garek

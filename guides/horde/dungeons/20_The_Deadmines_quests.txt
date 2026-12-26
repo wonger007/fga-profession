@@ -79,14 +79,14 @@ step << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
-    .goto Ashenvale,11.84,34.47,0
+    .goto Silverpine Forest,44.80,67.80,0
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
     .complete 95036,1
 step << Undead Paladin
-    .goto Ashenvale,11.84,34.47
-    >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Ulric Frostveil|r. You may have to buy it or do something for it (A Moon-Kissed Blade)
-    .complete 95036,4
-    .target Ulric Frostveil
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
+    .complete 95036,3
 step << Undead Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
@@ -94,10 +94,10 @@ step << Undead Paladin
     .complete 95036,2
     .mob Goblin Woodcarver
 step << Undead Paladin
-    .goto Silverpine Forest,44.80,67.80
-    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
-    >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
-    .complete 95036,3
+    .goto Ashenvale,11.84,34.47
+    >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Ulric Frostveil|r. You may have to buy it or do something for it (A Moon-Kissed Blade)
+    .complete 95036,4
+    .target Ulric Frostveil
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r

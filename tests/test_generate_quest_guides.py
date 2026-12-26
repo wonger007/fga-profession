@@ -171,6 +171,22 @@ class Zones(unittest.TestCase):
         self.assertNotIn(".turnin 10", out)
         self.assertNotIn("Enter The Deadmines", out)
 
+    def test_a_tool_shares_a_word_with_what_it_is_for(self):
+        ITEMS[14] = {"name": "Empty Water Vial", "class": 12, "flags": 64}
+        ITEMS[15] = {"name": "Vial of Dire Water", "class": 12, "objectDrops": table(1)}
+        ITEMS[16] = {"name": "Crystal Restore", "class": 12}
+        out = zone({10: quest("Fragments", 1, **wants(16, 15), sourceItemId=14)})
+        self.assertRegex(out, r"Vial of Dire Water\|r\. You need \|cRXP_LOOT_Empty Water Vial")
+        self.assertEqual(out.count("You need"), 1, out)
+
+    def test_each_class_gets_its_own_way_to_a_shared_quest(self):
+        quests = {i: quest(f"Wolves {i}", 1, kill=[3]) for i in range(20, 25)}
+        quests |= {
+            10: quest("Shared", 1, kill=[3], preQuestSingle=table(11, 12)),
+            11: quest("Most", 1, kill=[3], requiredClasses=1503 - 256), 12: quest("Warlocks", 1, kill=[3], requiredClasses=256),
+        }
+        self.assertLessEqual({10, 11, 12}, gen.zone_plan(world(quests))[WESTFALL]["quests"])
+
     def test_an_item_in_a_box_the_quest_gives(self):
         ITEMS[12] = {"name": "Box of Orders", "class": 12, "flags": 4}
         ITEMS[13] = {"name": "Orders", "class": 12, "itemDrops": table(12)}

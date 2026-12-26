@@ -26,11 +26,11 @@ step
 step
     .goto Mulgore,48.93,81.10
     >>Open |cRXP_PICK_Water Pitcher|r. Loot |cRXP_LOOT_Water Pitcher|r (A Humble Task)
-    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Feather|r (The Hunt Begins)
     >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Meat|r (The Hunt Begins)
+    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Feather|r (The Hunt Begins)
     .complete 753,1
-    .complete 747,2
     .complete 747,1
+    .complete 747,2
     .mob Plainstrider
 step
     .goto Mulgore,44.47,77.50
@@ -68,15 +68,12 @@ step
     .accept 780 >>Accept The Battleboars
     .target Grull Hawkwind
 step
-    .goto Mulgore,56.61,88.70
-    >>Click |cRXP_PICK_Ritual Fire|r
-    .turnin 95805 >>Turn in Grace of An'she and Mu'sha
-step
-    .goto Mulgore,59.80,82.20
-    >>Open |cRXP_PICK_Dirt-stained Map|r until you get |cRXP_LOOT_Dirt-stained Map|r, then use it to start the quest
-    .collect 4851,1,781
-    .use 4851
-    .accept 781 >>Accept Attack on Camp Narache
+    .goto Mulgore,51.49,79.36
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
+    .complete 780,1
+    .complete 780,2
+    .mob Battleboar
 step
     .goto Mulgore,58.40,80.88
     >>Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
@@ -84,12 +81,15 @@ step
     .mob Bristleback Quilboar
     .mob Bristleback Shaman
 step
-    .goto Mulgore,51.49,79.36
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
-    .complete 780,2
-    .complete 780,1
-    .mob Battleboar
+    .goto Mulgore,59.80,82.20
+    >>Open |cRXP_PICK_Dirt-stained Map|r until you get |cRXP_LOOT_Dirt-stained Map|r, then use it to start the quest
+    .collect 4851,1,781
+    .use 4851
+    .accept 781 >>Accept Attack on Camp Narache
+step
+    .goto Mulgore,56.61,88.70
+    >>Click |cRXP_PICK_Ritual Fire|r
+    .turnin 95805 >>Turn in Grace of An'she and Mu'sha
 step
     .goto Mulgore,44.47,77.50
     >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
@@ -281,8 +281,8 @@ step
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
-    .accept 746 >>Accept Dwarven Digging (level 6)
     .accept 745 >>Accept Sharing the Land
+    .accept 746 >>Accept Dwarven Digging (level 6)
     .target Baine Bloodhoof
 step
     .goto Mulgore,46.68,63.83
@@ -295,49 +295,6 @@ step
     .accept 743 >>Accept Dangers of the Windfury
     .target Ruul Eagletalon
 step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .accept 749 >>Accept The Ravaged Caravan
-    .target Morin Cloudstalker
-step
-    .goto Mulgore,61.73,71.98
-    >>Kill |cRXP_ENEMY_Windfury Harpy|r or |cRXP_ENEMY_Windfury Wind Witch|r. Loot |cRXP_LOOT_Windfury Talon|r (Dangers of the Windfury)
-    .complete 743,1
-    .mob Windfury Harpy
-    .mob Windfury Wind Witch
-step
-    .goto Mulgore,57.62,63.18
-    >>Talk to |cRXP_FRIENDLY_Malah Longwind|r
-    .turnin 99079 >>Turn in Longwalker Malah
-    .accept 99081 >>Accept Grim Tidings
-    .target Malah Longwind
-step
-    .goto Mulgore,51.06,44.92
-    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Flatland Cougar Femur|r (Mazzranache)
-    .complete 766,2
-    .mob Flatland Cougar
-step
-    .goto Mulgore,51.87,53.37
-    >>Click |cRXP_PICK_Sealed Supply Crate|r
-    .turnin 749 >>Turn in The Ravaged Caravan
-    .accept 751 >>Accept The Ravaged Caravan
-step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin 751 >>Turn in The Ravaged Caravan
-    .target Morin Cloudstalker
-step
-    .goto Mulgore,46.68,63.83
-    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r
-    .turnin 99081 >>Turn in Grim Tidings
-    .accept 99101 >>Accept Our Ancient Enemy
-    .target Brave Wildrunner
-step
-    .goto Mulgore,46.54,64.94
-    >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
-    .turnin 743 >>Turn in Dangers of the Windfury
-    .target Ruul Eagletalon
-step
     .goto Mulgore,39.99,69.50
     >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Heart|r (Mazzranache)
     >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Swoop Gizzard|r (Mazzranache)
@@ -347,6 +304,11 @@ step
     .mob Chakuyak
     .mob Wiry Swoop
 step
+    .goto Mulgore,38.91,66.14
+    >>Kill |cRXP_ENEMY_Adult Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Scale|r (Mazzranache)
+    .complete 766,3
+    .mob Adult Plainstrider
+step
     .goto Mulgore,36.21,65.50
     >>Kill |cRXP_ENEMY_Palemane Tanner|r (Sharing the Land)
     .complete 745,1
@@ -354,16 +316,10 @@ step
 step
     .goto Mulgore,34.06,64.19
     >>Kill |cRXP_ENEMY_Palemane Skinner|r (Sharing the Land)
-    .complete 745,2
-    .mob Palemane Skinner
-step
-    .goto Mulgore,33.10,54.80
-    >>Open |cRXP_PICK_Forge|r. Loot |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
-    .complete 746,1
-step
-    .goto Mulgore,32.82,64.51
     >>Kill |cRXP_ENEMY_Palemane Poacher|r (Sharing the Land)
+    .complete 745,2
     .complete 745,3
+    .mob Palemane Skinner
     .mob Palemane Poacher
 step
     .goto Mulgore,33.12,65.92
@@ -375,10 +331,14 @@ step
     >>Escort Perith Stormhoof out of Palemane Rock (The Longwalkers)
     .complete 98430,1
 step
-    .goto Mulgore,38.91,66.14
-    >>Kill |cRXP_ENEMY_Adult Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Scale|r (Mazzranache)
-    .complete 766,3
-    .mob Adult Plainstrider
+    .goto Mulgore,33.10,54.80
+    >>Open |cRXP_PICK_Forge|r. Loot |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
+    .complete 746,1
+step
+    .goto Mulgore,37.57,49.02
+    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Flatland Cougar Femur|r (Mazzranache)
+    .complete 766,2
+    .mob Flatland Cougar
 step << Tauren
     .goto Mulgore,44.17,51.11
     >>Cleanse the Thunderhorn Water Well (Thunderhorn Cleansing)
@@ -394,11 +354,49 @@ step
     >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
     .turnin 766 >>Turn in Mazzranache
     .target Maur Raincaller
+step
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .accept 749 >>Accept The Ravaged Caravan
+    .target Morin Cloudstalker
+step
+    .goto Mulgore,51.87,53.37
+    >>Click |cRXP_PICK_Sealed Supply Crate|r
+    .turnin 749 >>Turn in The Ravaged Caravan
+    .accept 751 >>Accept The Ravaged Caravan
+step
+    .goto Mulgore,57.62,63.18
+    >>Talk to |cRXP_FRIENDLY_Malah Longwind|r
+    .turnin 99079 >>Turn in Longwalker Malah
+    .accept 99081 >>Accept Grim Tidings
+    .target Malah Longwind
+step
+    .goto Mulgore,61.73,71.98
+    >>Kill |cRXP_ENEMY_Windfury Harpy|r or |cRXP_ENEMY_Windfury Wind Witch|r. Loot |cRXP_LOOT_Windfury Talon|r (Dangers of the Windfury)
+    .complete 743,1
+    .mob Windfury Harpy
+    .mob Windfury Wind Witch
+step
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin 751 >>Turn in The Ravaged Caravan
+    .target Morin Cloudstalker
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
     .turnin 758 >>Turn in Thunderhorn Cleansing << Tauren
     .target Mull Thunderhorn
+step
+    .goto Mulgore,46.54,64.94
+    >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
+    .turnin 743 >>Turn in Dangers of the Windfury
+    .target Ruul Eagletalon
+step
+    .goto Mulgore,46.68,63.83
+    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r
+    .turnin 99081 >>Turn in Grim Tidings
+    .accept 99101 >>Accept Our Ancient Enemy
+    .target Brave Wildrunner
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
@@ -438,13 +436,18 @@ step << Tauren
     .mob Prairie Wolf Alpha
 step
     .goto Mulgore,62.92,60.80
-    >>Kill |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
     >>Kill |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
+    >>Kill |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
     .complete 99080,1
     .complete 99080,2
     .complete 99080,3
-    .mob Galak Outrunner
     .mob Galak Centaur
+    .mob Galak Outrunner
+step
+    .goto Mulgore,61.19,49.32
+    >>Kill |cRXP_ENEMY_Supervisor Fizsprocket|r. Loot |cRXP_LOOT_Fizsprocket's Clipboard|r (Supervisor Fizsprocket)
+    .complete 765,1
+    .mob Supervisor Fizsprocket
 step
     .goto Mulgore,61.19,49.32
     >>Kill |cRXP_ENEMY_Supervisor Fizsprocket|r until you get |cRXP_LOOT_Mulgore Expansion Plans|r, then use it to start the quest
@@ -453,14 +456,11 @@ step
     .use 281031
     .accept 98424 >>Accept Fizsprocket's Notes
 step
-    .goto Mulgore,61.19,49.32
-    >>Kill |cRXP_ENEMY_Supervisor Fizsprocket|r. Loot |cRXP_LOOT_Fizsprocket's Clipboard|r (Supervisor Fizsprocket)
+    .goto Mulgore,61.67,47.31
     >>Open |cRXP_PICK_Barrens Operations Best Practices|r. Loot |cRXP_LOOT_Barrens Operations Best Practices|r (Fizsprocket's Notes)
     >>Kill |cRXP_ENEMY_Venture Co. Worker|r (The Venture Co.)
-    .complete 765,1
     .complete 98424,2
     .complete 764,1
-    .mob Supervisor Fizsprocket
     .mob Venture Co. Worker
 step
     .goto Mulgore,59.31,47.14
@@ -486,10 +486,10 @@ step << Tauren
     .accept 760 >>Accept Wildmane Cleansing << Tauren
     .target Mull Thunderhorn
 step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin 98430 >>Turn in The Longwalkers
-    .target Cairne Bloodhoof
+    .goto Mulgore,34.31,43.29
+    >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
+    .accept 773 >>Accept Rite of Wisdom
+    .target Seer Wiserunner
 step
     .goto Thunder Bluff,37.75,59.57
     >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
@@ -503,18 +503,18 @@ step
     .use 4854
     .accept 770 >>Accept The Demon Scarred Cloak
 step
-    .goto Mulgore,32.37,32.22
-    >>Kill |cRXP_ENEMY_Windfury Sorceress|r. Loot |cRXP_LOOT_Azure Feather|r (Preparation for Ceremony)
+    .goto Mulgore,32.83,33.63
     >>Kill |cRXP_ENEMY_Windfury Matriarch|r. Loot |cRXP_LOOT_Bronze Feather|r (Preparation for Ceremony)
-    .complete 744,1
+    >>Kill |cRXP_ENEMY_Windfury Sorceress|r. Loot |cRXP_LOOT_Azure Feather|r (Preparation for Ceremony)
     .complete 744,2
-    .mob Windfury Sorceress
+    .complete 744,1
     .mob Windfury Matriarch
+    .mob Windfury Sorceress
 step
-    .goto Mulgore,34.31,43.29
-    >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
-    .accept 773 >>Accept Rite of Wisdom
-    .target Seer Wiserunner
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin 98430 >>Turn in The Longwalkers
+    .target Cairne Bloodhoof
 step << Tauren
     .goto Mulgore,42.70,24.98
     >>Cleanse the Wildmane Well (Wildmane Cleansing)
@@ -526,16 +526,16 @@ step
     .accept 833 >>Accept A Sacred Burial
     .target Lorekeeper Raintotem
 step
-    .goto Mulgore,57.96,30.92
-    >>Kill |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
-    .complete 833,1
-    .mob Bristleback Interloper
-step
     .goto Mulgore,58.31,30.70
     >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
     .turnin 773 >>Turn in Rite of Wisdom
     .accept 775 >>Accept Journey into Thunder Bluff
     .target Ancestral Spirit
+step
+    .goto Mulgore,57.96,30.92
+    >>Kill |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
+    .complete 833,1
+    .mob Bristleback Interloper
 step
     .goto Mulgore,56.98,34.55
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Raintotem|r
@@ -585,6 +585,16 @@ step
     .accept 776 >>Accept Rites of the Earthmother
     .target Cairne Bloodhoof
 step
+    .goto Mulgore,51.08,33.13
+    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
+    .complete 861,1
+    .mob Flatland Prowler
+step
+    .goto Mulgore,51.25,24.82
+    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
+    .complete 776,1
+    .mob Arra'chea
+step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .turnin -1489,1 >>Turn in Hamuul Runetotem if you have it
@@ -596,15 +606,20 @@ step << Tauren
     .turnin 98435 >>Turn in Thunderhorn's Report << Tauren
     .target Arch Druid Hamuul Runetotem
 step
-    .goto Mulgore,51.25,24.82
-    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
-    .complete 776,1
-    .mob Arra'chea
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin 776 >>Turn in Rites of the Earthmother
+    .target Cairne Bloodhoof
 step
-    .goto Mulgore,46.72,24.00
-    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
-    .complete 861,1
-    .mob Flatland Prowler
+    .goto Thunder Bluff,61.54,80.92
+    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
+    .turnin 861 >>Turn in The Hunter's Way
+    .target Melor Stonehoof
+step
+    .goto Thunder Bluff,37.75,59.57
+    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
+    .turnin 744 >>Turn in Preparation for Ceremony
+    .target Eyahn Eagletalon
 step
     .goto Mulgore,33.35,22.54
     >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
@@ -617,18 +632,3 @@ step << Skyborne
     .accept 95350 >>Accept Welcome to Azeroth << Skyborne
     .target Alaana Stormwalker
     *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar
-step
-    .goto Thunder Bluff,37.75,59.57
-    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
-    .turnin 744 >>Turn in Preparation for Ceremony
-    .target Eyahn Eagletalon
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin 776 >>Turn in Rites of the Earthmother
-    .target Cairne Bloodhoof
-step
-    .goto Thunder Bluff,61.54,80.92
-    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
-    .turnin 861 >>Turn in The Hunter's Way
-    .target Melor Stonehoof

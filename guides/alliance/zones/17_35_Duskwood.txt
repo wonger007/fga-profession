@@ -194,8 +194,8 @@ step
 step
     .goto Duskwood,75.34,48.75
     >>Talk to |cRXP_FRIENDLY_Elaine Carevin|r
-    .accept 164 >>Accept Deliveries to Sven
     .accept 165 >>Accept The Hermit
+    .accept 164 >>Accept Deliveries to Sven
     .target Elaine Carevin
 step
     .goto Duskwood,73.54,46.82
@@ -223,14 +223,14 @@ step
     .mob Bone Chewer
 step
     .goto Duskwood,22.39,43.04
-    >>Kill |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
     >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
-    .complete 57,1
+    >>Kill |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
     .complete 101,3
-    .mob Skeletal Fiend
+    .complete 57,1
     .mob Skeletal Warder
     .mob Skeletal Raider
     .mob Skeletal Healer
+    .mob Skeletal Fiend
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
@@ -275,8 +275,8 @@ step
 step
     .goto Duskwood,75.79,45.32
     >>Talk to |cRXP_FRIENDLY_Madame Eva|r
-    .turnin 101 >>Turn in The Totem of Infliction
     .turnin 148 >>Turn in Supplies from Darkshire
+    .turnin 101 >>Turn in The Totem of Infliction
     .accept 149 >>Accept Ghost Hair Thread
     .target Madame Eva
 step
@@ -389,6 +389,40 @@ step
     .accept 134 >>Accept Ogre Thieves
     .target Abercrombie
 step
+    .goto Duskwood,30.73,61.91
+    >>Kill |cRXP_ENEMY_Lost Watcher|r until you get |cRXP_LOOT_Merrick's Bow|r, then use it to start the quest
+    .mob Lost Watcher
+    .collect 281142,1,96138
+    .use 281142
+    .accept 96138 >>Accept Merrick's Bow
+step
+    .goto Duskwood,36.57,72.44
+    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
+    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
+    .complete 96138,2
+    .complete 96138,1
+    .mob Splinter Fist Taskmaster
+    .mob Splinter Fist Warrior
+step
+    .goto Duskwood,33.42,76.35
+    >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
+    .complete 134,1
+step
+    .goto Duskwood,21.52,67.75
+    >>Kill |cRXP_ENEMY_Lost Defender|r until you get |cRXP_LOOT_Silvia's Sword|r, then use it to start the quest
+    .mob Lost Defender
+    .collect 281145,1,79363
+    .use 281145
+    .accept 79363 >>Accept Silvia's Sword
+step
+    .goto Duskwood,21.81,71.94
+    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
+    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
+    .complete 79363,1
+    .complete 79363,2
+    .mob Defias Night Blade
+    .mob Defias Enchanter
+step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
     .accept 323 >>Accept Proving Your Worth
@@ -412,40 +446,6 @@ step
     .target Sven Yorgen
     *Seeking Wisdom: keep it, you turn it in when you go to Bishop Farthing in Stormwind City
 step
-    .goto Duskwood,21.52,67.75
-    >>Kill |cRXP_ENEMY_Lost Defender|r until you get |cRXP_LOOT_Silvia's Sword|r, then use it to start the quest
-    .mob Lost Defender
-    .collect 281145,1,79363
-    .use 281145
-    .accept 79363 >>Accept Silvia's Sword
-step
-    .goto Duskwood,21.81,71.94
-    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
-    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
-    .complete 79363,1
-    .complete 79363,2
-    .mob Defias Night Blade
-    .mob Defias Enchanter
-step
-    .goto Duskwood,33.42,76.35
-    >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
-    .complete 134,1
-step
-    .goto Duskwood,41.61,68.88
-    >>Kill |cRXP_ENEMY_Lost Watcher|r until you get |cRXP_LOOT_Merrick's Bow|r, then use it to start the quest
-    .mob Lost Watcher
-    .collect 281142,1,96138
-    .use 281142
-    .accept 96138 >>Accept Merrick's Bow
-step
-    .goto Duskwood,36.57,72.44
-    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
-    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
-    .complete 96138,2
-    .complete 96138,1
-    .mob Splinter Fist Taskmaster
-    .mob Splinter Fist Warrior
-step
     .goto Duskwood,28.11,31.46
     >>Talk to |cRXP_FRIENDLY_Abercrombie|r
     .turnin 134 >>Turn in Ogre Thieves
@@ -457,6 +457,19 @@ step
     .turnin 160 >>Turn in Note to the Mayor
     .accept 251 >>Accept Translate Abercrombie's Note
     .target Lord Ello Ebonlocke
+step
+    .goto Duskwood,72.54,46.87
+    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
+    .turnin -1041,1 >>Turn in The Caravan Road if you have it
+    .target Clerk Daltry
+    .isOnQuest 1041
+step
+    .goto Duskwood,72.54,46.87
+    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
+    .accept 1042 >>Accept The Carevin Family (level 25)
+    .target Clerk Daltry
+    *Only if you have done The Caravan Road (1041, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1041
 step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
@@ -472,24 +485,11 @@ step
     *Only if you have done The Legend of Stalvan (68, starts in Westfall)
     .isQuestTurnedIn 68
 step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .turnin -1041,1 >>Turn in The Caravan Road if you have it
-    .target Clerk Daltry
-    .isOnQuest 1041
-step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .accept 1042 >>Accept The Carevin Family (level 25)
-    .target Clerk Daltry
-    *Only if you have done The Caravan Road (1041, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 1041
-step
     .goto Duskwood,72.62,47.62
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 251 >>Turn in Translate Abercrombie's Note
-    .turnin 79363 >>Turn in Silvia's Sword
     .turnin 96138 >>Turn in Merrick's Bow
+    .turnin 79363 >>Turn in Silvia's Sword
+    .turnin 251 >>Turn in Translate Abercrombie's Note
     .accept 401 >>Accept Wait for Sirra to Finish
     .turnin 401 >>Turn in Wait for Sirra to Finish
     .accept 252 >>Accept Translation to Ello
@@ -612,25 +612,25 @@ step
     .accept 253 >>Accept Bride of the Embalmer
     .target Lord Ello Ebonlocke
 step
-    .goto Duskwood,63.98,49.83
-    >>Kill |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
-    .complete 221,1
-    .mob Nightbane Dark Runner
-step
-    .goto Duskwood,38.00,80.00
-    >>Kill |cRXP_ENEMY_Zzarc' Vul|r. Loot |cRXP_LOOT_Ogre's Monocle|r (Look to the Stars)
-    .complete 181,1
-    .mob Zzarc' Vul
+    .goto Duskwood,28.82,30.91
+    >>Kill |cRXP_ENEMY_Eliza|r (elite, bring help). Loot |cRXP_LOOT_The Embalmer's Heart|r (Bride of the Embalmer)
+    .complete 253,1
+    .mob Eliza
 step
     .goto Duskwood,23.71,34.07
     >>Kill |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
     .complete 58,1
     .mob Plague Spreader
 step
-    .goto Duskwood,28.82,30.91
-    >>Kill |cRXP_ENEMY_Eliza|r (elite, bring help). Loot |cRXP_LOOT_The Embalmer's Heart|r (Bride of the Embalmer)
-    .complete 253,1
-    .mob Eliza
+    .goto Duskwood,38.00,80.00
+    >>Kill |cRXP_ENEMY_Zzarc' Vul|r. Loot |cRXP_LOOT_Ogre's Monocle|r (Look to the Stars)
+    .complete 181,1
+    .mob Zzarc' Vul
+step
+    .goto Duskwood,63.98,49.83
+    >>Kill |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
+    .complete 221,1
+    .mob Nightbane Dark Runner
 step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
