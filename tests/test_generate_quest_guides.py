@@ -152,6 +152,19 @@ class Zones(unittest.TestCase):
         out = zone({10: low, 11: quest("Three", 1, kill=[3]) | {"requiredLevel": 3, "questLevel": 3}})
         self.assertLess(out.index(".xp 3"), out.index(".accept 11"), out)
 
+    def test_a_new_quest_without_listed_objectives_still_asks_for_them(self):
+        out = zone({90000: quest("Clear Out", 1, objectivesText=table("Slay 5 wolves."))})
+        self.assertRegex(out, r"accept 90000(.*\n)*.*quest log asks.*Clear Out(.*\n)*.*turnin 90000")
+
+    def test_the_next_quests_escort_is_not_this_ones(self):
+        end = {1: "Escort Ringo home", 2: {WESTFALL: table(table(52, 50))}}
+        out = zone({
+            10: quest("Lost", 2, taker=1, triggerEnd=end, nextQuestInChain=11),
+            11: quest("Home", 1, taker=2, triggerEnd=end, preQuestSingle=table(10)),
+        })
+        self.assertNotIn(".complete 10,1", out)
+        self.assertIn(".complete 11,1", out)
+
     def test_items_come_from_the_quests_own_zone(self):
         out = zone({10: quest("Tubes", 1, **wants(1)), 11: quest("Hearts", 1, **wants(2))})
         self.assertNotIn(".goto Teldrassil", out)

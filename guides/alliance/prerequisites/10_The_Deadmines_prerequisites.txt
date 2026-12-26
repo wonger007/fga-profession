@@ -9,6 +9,7 @@
 step
     .goto Westfall,52.48,52.97,0
     >>|cRXP_WARN_The quests for The Deadmines, and those before them, open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
+    *Bring Rough Dynamite for A Dynamite Plan
     +Start collecting the quests
 step
     .goto Westfall,52.48,52.97
@@ -252,19 +253,6 @@ step << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
     .isOnQuest 1654
 step
-    .goto Westfall,42.19,76.83
-    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
-    *Red Silk Bandanas: outside the instance, before you go in. There is more of it inside
-    .complete 214,1
-    .mob Defias Digger
-    .mob Defias Worker
-    .mob Defias Watchman
-step
-    .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
-    .turnin 214 >>Turn in Red Silk Bandanas
-    .target Scout Riell
-step
     .goto Westfall,42.22,82.61
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
     >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
@@ -276,6 +264,14 @@ step
     .mob Undead Dynamiter
     .mob Undead Excavator
 step
+    .goto Westfall,42.19,76.83
+    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
+    *Red Silk Bandanas: outside the instance, before you go in. There is more of it inside
+    .complete 214,1
+    .mob Defias Digger
+    .mob Defias Worker
+    .mob Defias Watchman
+step
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_You're at The Deadmines. These quests should be in your log:|r
     *Destruction in Deadmines
@@ -284,4 +280,5 @@ step
     *The Test of Righteousness (Human Paladin/Dwarf Paladin only)
     *Oh Brother...: done already, turn it in when you go to Wilder Thistlenettle in Stormwind City
     *Collecting Memories: done already, turn it in when you go to Wilder Thistlenettle in Stormwind City
+    *Red Silk Bandanas: done already, turn it in when you go to Scout Riell in Westfall
     +Ready to go in

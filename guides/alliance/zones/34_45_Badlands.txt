@@ -460,11 +460,12 @@ step
 step
     .goto Badlands,80.42,53.59
     >>Kill |cRXP_ENEMY_Scorched Guardian|r or |cRXP_ENEMY_Scalding Whelp|r (elite, bring help). Loot |cRXP_LOOT_Black Drake's Heart|r (Fiery Blaze Enchantments)
-    >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r (Tremors of the Earth)
-    >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r (Tremors of the Earth)
+    >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
+    >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
     .complete 706,1
     .complete 717,2
     .complete 717,1
+    .use 4640
     .mob Scorched Guardian
     .mob Scalding Whelp
     .mob Hematus

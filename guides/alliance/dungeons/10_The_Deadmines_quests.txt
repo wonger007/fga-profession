@@ -275,8 +275,9 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Still inside The Deadmines|r
-    >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (The Test of Righteousness)
+    >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r. You need |cRXP_LOOT_Jordan's Weapon Notes|r for this, which the quest gives you (The Test of Righteousness)
     .complete 1654,1
+    .use 6996
     .mob Goblin Woodcarver
     .isOnQuest 1654
 step

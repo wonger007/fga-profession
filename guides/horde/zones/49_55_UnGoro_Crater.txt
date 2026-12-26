@@ -247,12 +247,6 @@ step
     .accept 3881 >>Accept Expedition Salvation
     .target Williden Marshal
 step
-    .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
-    .turnin 3961 >>Turn in Linken's Adventure
-    .target Linken
-    .isOnQuest 3961
-step
     .goto Un'Goro Crater,45.54,8.72
     >>Talk to |cRXP_FRIENDLY_Larion|r
     .turnin 4148 >>Turn in Bloodpetal Zapper
@@ -309,44 +303,45 @@ step
     .turnin 4321 >>Turn in Making Sense of It
     .target J.D. Collie
 step
-    .goto Un'Goro Crater,43.95,7.14
-    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r
-    .turnin 3881 >>Turn in Expedition Salvation
-    .target Williden Marshal
+    .goto Un'Goro Crater,43.50,7.42
+    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
+    .turnin 3882 >>Turn in Roll the Bones
+    .target Spark Nilminer
 step
     .goto Un'Goro Crater,43.89,7.24
     >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
     .turnin 3883 >>Turn in Alien Ecology
     .target Hol'anyee Marshal
 step
-    .goto Un'Goro Crater,43.50,7.42
-    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
-    .turnin 3882 >>Turn in Roll the Bones
-    .target Spark Nilminer
+    .goto Un'Goro Crater,43.95,7.14
+    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r
+    .turnin 3881 >>Turn in Expedition Salvation
+    .target Williden Marshal
 step
-    .goto Un'Goro Crater,43.53,8.44,0
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .turnin 3961 >>Turn in Linken's Adventure
+    .target Linken
+    .isOnQuest 3961
+step
+    .goto Un'Goro Crater,44.66,8.10,0
     >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
-step
-    .goto Un'Goro Crater,43.53,8.44
-    >>Click |cRXP_PICK_Beware of Pterrordax|r
-    .accept 4501 >>Accept Beware of Pterrordax
-step
-    .goto Un'Goro Crater,43.62,8.50
-    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
-    .accept 4492 >>Accept Lost!
-    .target Spraggle Frock
-step
-    .goto Un'Goro Crater,43.71,8.29
-    >>Escort Ringo to Spraggle Frock at Marshal's Refuge (Lost!)
-    .complete 4492,1
-    .use 15722
 step
     .goto Un'Goro Crater,44.66,8.10
     >>Talk to |cRXP_FRIENDLY_Linken|r
     .accept 3962 >>Accept It's Dangerous to Go Alone
     .target Linken
     .isQuestTurnedIn 3961
+step
+    .goto Un'Goro Crater,43.62,8.50
+    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
+    .accept 4492 >>Accept Lost!
+    .target Spraggle Frock
+step
+    .goto Un'Goro Crater,43.53,8.44
+    >>Click |cRXP_PICK_Beware of Pterrordax|r
+    .accept 4501 >>Accept Beware of Pterrordax
 step
     .goto Un'Goro Crater,29.60,42.20
     >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r or |cRXP_ENEMY_Elder Diemetradon|r until you get |cRXP_LOOT_Crystal Infused Scale|r, then use it to start the quest
@@ -422,8 +417,9 @@ step
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,79.65,49.83
-    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r (The Bait for Lar'korwi)
+    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r. You need |cRXP_LOOT_Torwa's Pouch|r for this, which the quest gives you (The Bait for Lar'korwi)
     .complete 4292,1
+    .use 11568
     .mob Lar'korwi
 step
     .goto Un'Goro Crater,68.34,12.24
@@ -444,9 +440,10 @@ step
     *The New Springs: keep it, you turn it in when you go to Donova Snowden in Winterspring
 step
     .goto Un'Goro Crater,54.30,62.88
-    >>Kill |cRXP_ENEMY_Primal Ooze|r or |cRXP_ENEMY_Gargantuan Ooze|r. Loot |cRXP_LOOT_Merged Ooze Sample|r (Melding of Influences)
+    >>Kill |cRXP_ENEMY_Primal Ooze|r or |cRXP_ENEMY_Gargantuan Ooze|r. Loot |cRXP_LOOT_Merged Ooze Sample|r. You need |cRXP_LOOT_Encased Corrupt Ooze|r for this, which the quest gives you (Melding of Influences)
     *Melding of Influences: keep it, you turn it in when you go to Chemist Fuely in Undercity
     .complete 4642,1
+    .use 12288
     .mob Primal Ooze
     .mob Gargantuan Ooze
     .isOnQuest 4642

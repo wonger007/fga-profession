@@ -318,8 +318,9 @@ step
     .target Pratt McGrubben
 step
     .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r (Zapped Giants)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r. You need |cRXP_LOOT_Zorbin's Ultra-Shrinker|r for this, which the quest gives you (Zapped Giants)
     .complete 7003,1
+    .use 18904
     .mob Land Walker
     .mob Cliff Giant
     .mob Zapped Cliff Giant

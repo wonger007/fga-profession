@@ -545,10 +545,11 @@ step
     .target Neza Bloodsnout
 step
     .goto 2548,59.41,53.89
-    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r (King of the Wild Plains)
+    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
     >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
     .complete 96105,1
     .complete 95261,1
+    .use 271779
     .mob Ombassa
     .mob Wildplains Huntress
     .mob Wildplains Patriarch
@@ -756,8 +757,9 @@ step
     .target Neza Bloodsnout
 step
     .goto 2548,74.42,72.63
-    >>Kill |cRXP_ENEMY_Monstrous Threshadon|r. Loot |cRXP_LOOT_Sea Monster's Head|r (The Monster Surfaces)
+    >>Kill |cRXP_ENEMY_Monstrous Threshadon|r. Loot |cRXP_LOOT_Sea Monster's Head|r. You need |cRXP_LOOT_Big Ball o' Bait|r for this, which the quest gives you (The Monster Surfaces)
     .complete 95267,1
+    .use 268647
     .mob Monstrous Threshadon
 step
     .goto 2548,77.10,52.90

@@ -343,8 +343,9 @@ step
     .target Geologist Larksbane
 step
     .goto Silithus,48.77,58.14
-    >>Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r (The Calling)
+    >>Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r. You need |cRXP_LOOT_Glyphs of Calling|r for this, which the quest gives you (The Calling)
     .complete 8315,1
+    .use 20464
     .mob Emissary Roman'khan
 step
     .goto Silithus,49.67,37.46

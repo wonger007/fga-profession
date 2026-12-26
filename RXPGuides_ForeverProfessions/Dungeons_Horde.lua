@@ -1879,13 +1879,40 @@ step
     .accept 2202 >>Accept Uldaman Reagent Run (level 36)
     .target Jarkal Mossmeld
 step
+    .goto Badlands,34.19,18.63
+    >>Open |cRXP_PICK_Garrett Family Chest|r. Loot |cRXP_LOOT_Garrett Family Treasure|r (Reclaimed Treasures)
+    *Reclaimed Treasures: outside the instance, before you go in
+    .complete 2342,1
+step
+    .goto Badlands,37.57,15.26
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
+    *Solution to Doom: outside the instance, before you go in
+    *Uldaman Reagent Run: outside the instance, before you go in. There is more of it inside
+    .complete 2202,1
+    .complete 709,1
+step
     .goto Badlands,47.40,10.80
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Shattered Necklace|r (Necklace Recovery)
-    *Necklace Recovery: outside the instance, before you go in. There is more of it inside
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
+    *Necklace Recovery, Power Stones: outside the instance, before you go in. There is more of it inside
     .complete 2283,1
+    .complete 2418,1
+    .complete 2418,2
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
+step
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .turnin 2418 >>Turn in Power Stones
+    .target Rigglefuzz
+step
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .turnin 709 >>Turn in Solution to Doom
+    .target Theldurin the Lost
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
@@ -1893,28 +1920,10 @@ step
     .accept 2284 >>Accept Necklace Recovery, Take 2 (level 37)
     .target Dran Droffers
 step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
-    *Power Stones: outside the instance, before you go in. There is more of it inside
-    .complete 2418,1
-    .complete 2418,2
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-step
-    .goto Badlands,39.34,18.82
-    >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
-    *Solution to Doom: outside the instance, before you go in
-    *Uldaman Reagent Run: outside the instance, before you go in. There is more of it inside
-    .complete 709,1
-    .complete 2202,1
-step
-    .goto Badlands,34.19,18.63
-    >>Open |cRXP_PICK_Garrett Family Chest|r. Loot |cRXP_LOOT_Garrett Family Treasure|r (Reclaimed Treasures)
-    *Reclaimed Treasures: outside the instance, before you go in
-    .complete 2342,1
+    .goto Undercity,62.32,48.61
+    >>Talk to |cRXP_FRIENDLY_Patrick Garrett|r
+    .turnin 2342 >>Turn in Reclaimed Treasures
+    .target Patrick Garrett
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
@@ -1973,11 +1982,6 @@ step
     .turnin 2339 >>Turn in Find the Gems and Power Source
     .accept 2340 >>Accept Deliver the Gems (level 37)
     .target Jarkal Mossmeld
-step
-    .goto Undercity,62.32,48.61
-    >>Talk to |cRXP_FRIENDLY_Patrick Garrett|r
-    .turnin 2342 >>Turn in Reclaimed Treasures
-    .target Patrick Garrett
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
@@ -1999,16 +2003,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2341 >>Turn in Necklace Recovery, Take 3
     .target Jarkal Mossmeld
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 2418 >>Turn in Power Stones
-    .target Rigglefuzz
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin 709 >>Turn in Solution to Doom
-    .target Theldurin the Lost
 ]])
 
 -- Source: guides/horde/dungeons/38_Kroldok_Stronghold_quests.txt
@@ -3828,7 +3822,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r or do what the quest asks there (What Is Going On?)
-    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r (A Taste of Flame)
+    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Head of Argelmach|r (The Rise of the Machines)
     >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
     >>Kill |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
@@ -3849,6 +3843,7 @@ step
     .complete 4134,1
     .complete 7201,1
     .complete 97197,1
+    .use 11231
     .mob Bael'Gar
     .mob Golem Lord Argelmach
     .mob Warbringer Construct
@@ -3885,8 +3880,9 @@ step
     .target Thrall
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
     .complete 4201,2
+    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
@@ -4358,7 +4354,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Halycon|r (The Pack Mistress)
-    >>Kill |cRXP_ENEMY_Bloodaxe Worg Pup|r. Loot |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
+    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
     >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Gemstone of Spirestone|r (Seal of Ascension)
     >>Kill |cRXP_ENEMY_War Master Voone|r. Loot |cRXP_LOOT_Gemstone of Smolderthorn|r (Seal of Ascension)
@@ -4371,15 +4367,16 @@ step
     .complete 4742,2
     .complete 4742,3
     .complete 4742,4
+    .use 12262
     .use 12286
     .mob Halycon
-    .mob Bloodaxe Worg Pup
     .mob Highlord Omokk
     .mob War Master Voone
     .mob Overlord Wyrmthalak
     .mob Scarshield Grunt
     .mob Scarshield Sentry
     .mob Scarshield Acolyte
+    .target Bloodaxe Worg Pup
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -5008,8 +5005,9 @@ step << Warlock
 step << Shaman
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
-    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r (The Darkreaver Menace)
+    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r. You need |cRXP_LOOT_Divination Scryer|r for this, which the quest gives you (The Darkreaver Menace)
     .complete 7668,1
+    .use 18746
     .mob Death Knight Darkreaver
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
@@ -5100,8 +5098,9 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r (The Lich, Ras Frostwhisper)
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r. You need |cRXP_LOOT_Soulbound Keepsake|r for this, which the quest gives you (The Lich, Ras Frostwhisper)
     .complete 5466,1
+    .use 13752
     .mob Ras Frostwhisper
 step
     .goto Western Plaguelands,70.57,74.11

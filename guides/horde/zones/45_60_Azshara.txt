@@ -92,8 +92,9 @@ step
     .target Kurll
 step
     .goto Azshara,18.43,56.45
-    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r (Gettin' Buzzed)
+    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
     .complete 91608,1
+    .use 238501
     .mob Honey Wasp
 step
     .goto Azshara,21.82,52.10
@@ -309,9 +310,10 @@ step
     .isOnQuest 3568
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
+    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
@@ -371,8 +373,9 @@ step
     .target Archmage Xylem
 step
     .goto Azshara,40.54,79.87
-    >>Kill |cRXP_ENEMY_Celegosa|r (elite, bring help). Loot |cRXP_LOOT_Tear of Mennar|r (Ley of the Land)
+    >>Kill |cRXP_ENEMY_Celegosa|r (elite, bring help). Loot |cRXP_LOOT_Tear of Mennar|r. You need |cRXP_LOOT_Mana-Siphoning Wand|r for this, which the quest gives you (Ley of the Land)
     .complete 91685,1
+    .use 247238
     .mob Celegosa
 step
     .goto Azshara,22.46,51.89

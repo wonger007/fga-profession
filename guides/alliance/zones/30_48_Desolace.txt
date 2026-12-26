@@ -270,9 +270,10 @@ step
 step
     .goto Desolace,63.86,88.83
     >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
-    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r (Ghost-o-plasm Round Up)
+    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
     .complete 261,1
     .complete 6134,1
+    .use 15848
     .mob Undead Ravager
     .mob Centaur Spectre
 step
@@ -397,8 +398,9 @@ step
     .isQuestTurnedIn 1455
 step
     .goto Desolace,28.24,6.67
-    >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r (Book of the Ancients)
+    >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r. You need |cRXP_LOOT_Gem of the Serpent|r for this, which the quest gives you (Book of the Ancients)
     .complete 6027,1
+    .use 15766
     .mob Lord Kragaru
 step
     .goto Desolace,29.16,11.34

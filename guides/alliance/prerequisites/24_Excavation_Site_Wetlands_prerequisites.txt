@@ -84,16 +84,12 @@ step
     .complete 95646,1
     .mob Highland Horror
 step
-    .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .turnin 95646 >>Turn in Horrors in the Highland
-    .target Rethiel the Greenwarden
-step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_You're at Excavation Site: Wetlands. These quests should be in your log:|r
     *Highland Hides
     *Lost in the Thicket Things
     *Songblade Search
+    *Horrors in the Highland: done already, turn it in when you go to Rethiel the Greenwarden in Wetlands
     *You get these inside: Fallen in the Fen, Heartwoven, Lost Relic Carry
     *These open after a visit: Prehistoric Prism
     +Ready to go in

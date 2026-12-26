@@ -40,6 +40,18 @@ step
     .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
 step
+    .goto The Barrens,48.40,95.40
+    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
+    *An Unholy Alliance: outside the instance, before you go in
+    .complete 6521,1
+    .mob Ambassador Malcin
+step
+    .goto The Barrens,47.05,91.74
+    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    *A Host of Evil: outside the instance, before you go in
+    .complete 6626,2
+    .mob Razorfen Thornweaver
+step
     .goto The Barrens,47.30,89.89
     >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
     >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
@@ -49,22 +61,10 @@ step
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
 step
-    .goto The Barrens,47.05,91.74
-    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
-    *A Host of Evil: outside the instance, before you go in
-    .complete 6626,2
-    .mob Razorfen Thornweaver
-step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .turnin 6626 >>Turn in A Host of Evil
     .target Myriam Moonsinger
-step
-    .goto The Barrens,48.40,95.40
-    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
-    *An Unholy Alliance: outside the instance, before you go in
-    .complete 6521,1
-    .mob Ambassador Malcin
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_You're at Razorfen Downs. These quests should be in your log:|r

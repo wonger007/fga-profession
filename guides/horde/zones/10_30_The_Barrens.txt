@@ -423,8 +423,9 @@ step
     .mob Razormane Defender
 step
     .goto The Barrens,55.86,17.19
-    >>Kill |cRXP_ENEMY_Echeyakee|r. Loot |cRXP_LOOT_Echeyakee's Hide|r (Echeyakee)
+    >>Kill |cRXP_ENEMY_Echeyakee|r. Loot |cRXP_LOOT_Echeyakee's Hide|r. You need |cRXP_LOOT_Horn of Echeyakee|r for this, which the quest gives you (Echeyakee)
     .complete 881,1
+    .use 10327
     .mob Echeyakee
 step
     .goto The Barrens,54.20,15.08

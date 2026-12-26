@@ -190,10 +190,11 @@ step
     .complete 836,1
 step
     .goto The Hinterlands,80.40,58.23
-    >>Kill |cRXP_ENEMY_Gammerita|r (elite, bring help). Loot |cRXP_LOOT_Snapshot of Gammerita|r (The Super Snapper FX)
+    >>Use |cRXP_LOOT_Super Snapper FX|r on |cRXP_ENEMY_Gammerita|r (elite, bring help) to get |cRXP_LOOT_Snapshot of Gammerita|r (The Super Snapper FX)
     *The Super Snapper FX: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
     .complete 2944,1
-    .mob Gammerita
+    .use 9328
+    .target Gammerita
     .isOnQuest 2944
 step
     .goto The Hinterlands,57.58,86.79

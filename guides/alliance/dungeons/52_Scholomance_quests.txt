@@ -500,8 +500,9 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r (The Lich, Ras Frostwhisper)
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r. You need |cRXP_LOOT_Soulbound Keepsake|r for this, which the quest gives you (The Lich, Ras Frostwhisper)
     .complete 5466,1
+    .use 13752
     .mob Ras Frostwhisper
 step
     .goto Western Plaguelands,70.57,74.11

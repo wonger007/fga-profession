@@ -105,8 +105,9 @@ step
     .target Loh'atu
 step
     .goto Azshara,18.43,56.45
-    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r (Gettin' Buzzed)
+    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
     .complete 89013,1
+    .use 238501
     .mob Honey Wasp
 step
     .goto Azshara,12.60,77.36
@@ -171,9 +172,10 @@ step
     .accept 90813 >>Accept Pay Dirt! (level 50)
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
+    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
@@ -439,10 +441,18 @@ step
     .accept 92345 >>Accept Beneath Nordrassil
     .accept 88809 >>Accept Preserving Eldarath
     .accept 88812 >>Accept Reclaiming Ravencrest
-    .turnin 88812 >>Turn in Reclaiming Ravencrest
     .target Commander Truesong
     *Beneath Nordrassil: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
     *Beneath Nordrassil: needed for quests in Blackmaw Hold
+step
+    .goto Azshara,11.81,78.36,0
+    >>Do what the quest log asks (Reclaiming Ravencrest)
+    +Reclaiming Ravencrest: done
+step
+    .goto Azshara,11.81,78.36
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    .turnin 88812 >>Turn in Reclaiming Ravencrest
+    .target Commander Truesong
 step
     .goto Azshara,12.60,77.36
     >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r

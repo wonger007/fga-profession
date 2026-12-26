@@ -278,7 +278,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r or do what the quest asks there (What Is Going On?)
-    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r (A Taste of Flame)
+    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Head of Argelmach|r (The Rise of the Machines)
     >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
     >>Kill |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
@@ -299,6 +299,7 @@ step
     .complete 4134,1
     .complete 7201,1
     .complete 97197,1
+    .use 11231
     .mob Bael'Gar
     .mob Golem Lord Argelmach
     .mob Warbringer Construct
@@ -335,8 +336,9 @@ step
     .target Thrall
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
     .complete 4201,2
+    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker

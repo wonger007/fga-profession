@@ -9713,7 +9713,7 @@ step
 step
     .goto Ashenvale,54.76,77.69
     >>Kill |cRXP_ENEMY_Bloodtooth Guard|r. The quest gives you an item for this (Raene's Cleansing)
-    >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
+    >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r. You need |cRXP_LOOT_Dartol's Rod of Transformation|r for this, which the quest gives you (Raene's Cleansing)
     .complete 1045,1
     .complete 1045,2
     .use 5462
@@ -10297,9 +10297,17 @@ step
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
-    .turnin 98293 >>Turn in Forced Disarmament
     .accept 98221 >>Accept From the Ashes
+    .target Captain Stoutfist
+step
+    .goto Wetlands,9.86,57.49,0
+    >>Do what the quest log asks (From the Ashes)
+    +From the Ashes: done
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
     .turnin 98221 >>Turn in From the Ashes
+    .turnin 98293 >>Turn in Forced Disarmament
     .target Captain Stoutfist
 step
     .goto Wetlands,9.86,57.49
@@ -10610,8 +10618,9 @@ step
     .isQuestTurnedIn 95810
 step
     .goto Wetlands,34.36,50.06
-    >>Kill |cRXP_ENEMY_Goaz Warder|r (elite, bring help). Loot |cRXP_LOOT_Titanic Keystone|r (Understanding Our Present)
+    >>Kill |cRXP_ENEMY_Goaz Warder|r (elite, bring help). Loot |cRXP_LOOT_Titanic Keystone|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Understanding Our Present)
     .complete 98216,1
+    .use 279996
     .mob Goaz Warder
 step
     .goto Wetlands,9.86,57.49
@@ -10662,8 +10671,9 @@ step
     .target Ashlan Stonesmirk
 step
     .goto Wetlands,50.44,17.19
-    >>Kill |cRXP_ENEMY_Modr|r (elite, bring help). Loot |cRXP_LOOT_Heart of Modr|r (Gleaning Our Future)
+    >>Kill |cRXP_ENEMY_Modr|r (elite, bring help). Loot |cRXP_LOOT_Heart of Modr|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete 98310,2
+    .use 280394
     .mob Modr
 step
     .goto Arathi Highlands,48.79,88.05
@@ -10671,8 +10681,9 @@ step
     .complete 633,1
 step
     .goto Wetlands,60.21,23.57
-    >>Kill |cRXP_ENEMY_Neru|r (elite, bring help). Loot |cRXP_LOOT_Heart of Neru|r (Gleaning Our Future)
+    >>Kill |cRXP_ENEMY_Neru|r (elite, bring help). Loot |cRXP_LOOT_Heart of Neru|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete 98310,4
+    .use 280394
     .mob Neru
 step
     .goto Wetlands,61.89,26.05
@@ -10684,15 +10695,17 @@ step
 step
     .goto Wetlands,76.08,45.44
     >>Kill |cRXP_ENEMY_Subdued Dragonspawn|r (elite, bring help) (Stopping the Cycle)
-    >>Kill |cRXP_ENEMY_Ados|r (elite, bring help). Loot |cRXP_LOOT_Heart of Ados|r (Gleaning Our Future)
+    >>Kill |cRXP_ENEMY_Ados|r (elite, bring help). Loot |cRXP_LOOT_Heart of Ados|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete 98297,1
     .complete 98310,1
+    .use 280394
     .mob Subdued Dragonspawn
     .mob Ados
 step
     .goto Wetlands,65.96,71.43
-    >>Kill |cRXP_ENEMY_Golm|r (elite, bring help). Loot |cRXP_LOOT_Heart of Golm|r (Gleaning Our Future)
+    >>Kill |cRXP_ENEMY_Golm|r (elite, bring help). Loot |cRXP_LOOT_Heart of Golm|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete 98310,3
+    .use 280394
     .mob Golm
 step
     .goto Wetlands,53.51,54.67
@@ -11209,17 +11222,6 @@ step
     .accept 1282 >>Accept They Call Him Smiling Jim
     .target Guard Byron
 step
-    .goto Dustwallow Marsh,67.88,48.24
-    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r
-    .turnin -1302,1 >>Turn in James Hyal if you have it
-    .target Clerk Lendry
-    .isOnQuest 1302
-step
-    .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
-    .turnin 1282 >>Turn in They Call Him Smiling Jim
-    .target Captain Garran Vimes
-step
     .goto Dustwallow Marsh,68.02,48.71
     >>Talk to |cRXP_FRIENDLY_Commander Samaul|r
     .turnin -1264,1 >>Turn in The Missing Diplomat if you have it
@@ -11232,6 +11234,17 @@ step
     .target Commander Samaul
     *Only if you have done The Missing Diplomat (1264, starts in Wetlands)
     .isQuestTurnedIn 1264
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1282 >>Turn in They Call Him Smiling Jim
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,67.88,48.24
+    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r
+    .turnin -1302,1 >>Turn in James Hyal if you have it
+    .target Clerk Lendry
+    .isOnQuest 1302
 step
     .goto Dustwallow Marsh,59.92,40.90
     >>Sentry Point explored (The Missing Diplomat)
@@ -11500,21 +11513,21 @@ step
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
     .target Drazzit Dripvalve
 step
-    .goto Dustwallow Marsh,43.17,76.10
-    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
+    .goto Dustwallow Marsh,44.40,78.80
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    .complete 98205,1
+    .complete 98205,2
+    .mob Searing Hatchling
+    .mob Searing Whelp
 step
     .goto Dustwallow Marsh,45.90,76.97
     >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
     .complete 98231,1
 step
-    .goto Dustwallow Marsh,44.80,79.00
-    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
-    .complete 98205,2
-    .complete 98205,1
-    .mob Searing Whelp
-    .mob Searing Hatchling
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
@@ -11631,14 +11644,8 @@ step
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .accept 96381 >>Accept A Bit of Wet Work
     .target Sully McCleary
-    *A Bit of Wet Work: a quest of Alcaz Prison, done there or close by
+    *A Bit of Wet Work: done inside Alcaz Prison. Pick it up now, finish it with a group
     .isQuestTurnedIn 95198
-step
-    .goto Dustwallow Marsh,63.45,42.33
-    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
-    .turnin 96381 >>Turn in A Bit of Wet Work
-    .target Sully McCleary
-    .isOnQuest 96381
 ]])
 
 -- Source: guides/alliance/zones/28_44_Arathi_Highlands.txt
@@ -11653,7 +11660,7 @@ RXPGuides.RegisterGuide([[
 #next 40-51 The Hinterlands (A)
 
 step
-    .goto Arathi Highlands,62.50,33.73,0
+    .goto Arathi Highlands,32.27,28.30,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *No Honor Among Thieves: level 37, from Tokal in Stranglethorn Vale
     *Summoning the Princess: level 47, from Theldurin the Lost in Badlands
@@ -11707,16 +11714,6 @@ step
     .accept 681 >>Accept Northfold Manor
     .target Captain Nials
 step
-    .goto Arathi Highlands,30.97,29.79
-    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
-    .complete 681,1
-    .mob Syndicate Highwayman
-step
-    .goto Arathi Highlands,32.47,26.75
-    >>Kill |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
-    .complete 681,2
-    .mob Syndicate Mercenary
-step
     .goto Arathi Highlands,46.65,47.01
     >>Talk to |cRXP_FRIENDLY_Skuerto|r
     .turnin -690,1 >>Turn in Malin's Request if you have it
@@ -11727,6 +11724,29 @@ step
     >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
     .accept 691 >>Accept Worth Its Weight in Gold
     .target Apprentice Kryten
+step
+    .goto Arathi Highlands,30.97,29.79
+    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
+    .complete 681,1
+    .mob Syndicate Highwayman
+step
+    .goto Arathi Highlands,32.27,28.30
+    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
+    .mob Syndicate Highwayman
+    .mob Syndicate Mercenary
+    .mob Syndicate Pathstalker
+    .collect 4614,1,635
+    .use 4614
+    .accept 635 >>Accept Crystal in the Mountains
+step
+    .goto Arathi Highlands,32.47,26.75
+    >>Kill |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
+    .complete 681,2
+    .mob Syndicate Mercenary
+step
+    .goto Arathi Highlands,62.50,33.73
+    >>Click |cRXP_PICK_Shards of Myzrael|r
+    .turnin 635 >>Turn in Crystal in the Mountains
 step
     .goto Arathi Highlands,60.18,53.85
     >>Talk to |cRXP_FRIENDLY_Quae|r
@@ -11809,11 +11829,6 @@ step
     .target Captain Nials
     *The Riverglades Report: keep it, you turn it in when you go to Demar Brant in Riverglades
 step
-    .goto Arathi Highlands,46.04,47.76
-    >>Click |cRXP_PICK_Wanted Board|r
-    .accept 685 >>Accept WANTED: Otto and Falconcrest
-    .accept 684 >>Accept WANTED: Marez Cowl
-step
     .goto Arathi Highlands,46.65,47.01
     >>Talk to |cRXP_FRIENDLY_Skuerto|r
     .accept 693 >>Accept Wand over Fist
@@ -11867,19 +11882,20 @@ step
     .isQuestTurnedIn 660
 step
     .goto Arathi Highlands,62.62,34.06
-    >>Kill |cRXP_ENEMY_Myzrael|r (elite, bring help). Loot |cRXP_LOOT_Eldritch Shackles|r (Summoning the Princess)
+    >>Kill |cRXP_ENEMY_Myzrael|r (elite, bring help). Loot |cRXP_LOOT_Eldritch Shackles|r. You need |cRXP_LOOT_Scroll of Myzrael|r for this, which the quest gives you (Summoning the Princess)
     .complete 656,1
+    .use 4472
     .mob Myzrael
     .isOnQuest 656
 step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin 656 >>Turn in Summoning the Princess
-    .isOnQuest 656
+    .accept 642 >>Accept The Princess Trapped
 step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
-    .accept 642 >>Accept The Princess Trapped
+    .turnin 656 >>Turn in Summoning the Princess
+    .isOnQuest 656
 step
     .goto Arathi Highlands,81.82,35.85
     >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
@@ -11897,20 +11913,20 @@ step
     >>Open |cRXP_PICK_Stone of East Binding|r. Loot |cRXP_LOOT_Cresting Key|r (Stones of Binding)
     .complete 651,2
 step
+    .goto Arathi Highlands,52.04,50.73
+    >>Open |cRXP_PICK_Stone of Outer Binding|r. Loot |cRXP_LOOT_Thundering Key|r (Stones of Binding)
+    .complete 651,3
+step
     .goto Arathi Highlands,46.65,47.01
     >>Talk to |cRXP_FRIENDLY_Skuerto|r
     .turnin 693 >>Turn in Wand over Fist
     .accept 694 >>Accept Trelane's Defenses
     .target Skuerto
 step
-    .goto Hillsbrad Foothills,87.30,41.70
-    >>Kill |cRXP_ENEMY_Wild Gryphon|r. Loot |cRXP_LOOT_Hybrid Haunch|r (A Quick Grocery Run)
-    .complete 79677,1
-    .mob Wild Gryphon
-step
-    .goto Arathi Highlands,25.46,30.11
-    >>Open |cRXP_PICK_Stone of West Binding|r. Loot |cRXP_LOOT_Burning Key|r (Stones of Binding)
-    .complete 651,1
+    .goto Arathi Highlands,46.04,47.76
+    >>Click |cRXP_PICK_Wanted Board|r
+    .accept 684 >>Accept WANTED: Marez Cowl
+    .accept 685 >>Accept WANTED: Otto and Falconcrest
 step
     .goto Arathi Highlands,27.00,57.20
     >>Talk to |cRXP_FRIENDLY_Groundskeeper Lomar|r
@@ -11924,41 +11940,8 @@ step
 step
     .goto Arathi Highlands,29.62,62.97
     >>Kill |cRXP_ENEMY_Marez Cowl|r (elite, bring help). Loot |cRXP_LOOT_Marez's Head|r (WANTED: Marez Cowl)
-    >>Kill |cRXP_ENEMY_Syndicate Prowler|r (elite, bring help) (Ground to Keep)
-    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Stromgarde Badge|r (Stromgarde Badges)
-    >>Kill |cRXP_ENEMY_Syndicate Conjuror|r (elite, bring help) (Ground to Keep)
     .complete 684,1
-    .complete 92867,3
-    .complete 682,1
-    .complete 92867,2
     .mob Marez Cowl
-    .mob Syndicate Prowler
-    .mob Syndicate Conjuror
-    .mob Syndicate Magus
-step
-    .goto Arathi Highlands,26.22,65.55
-    >>Kill |cRXP_ENEMY_Otto|r (elite, bring help). Loot |cRXP_LOOT_Otto's Head|r (WANTED: Otto and Falconcrest)
-    >>Kill |cRXP_ENEMY_Lord Falconcrest|r (elite, bring help). Loot |cRXP_LOOT_Falconcrest's Head|r (WANTED: Otto and Falconcrest)
-    >>Kill |cRXP_ENEMY_Witherbark Berserker|r (elite, bring help) (Ground to Keep)
-    .complete 685,1
-    .complete 685,2
-    .complete 92867,4
-    .mob Otto
-    .mob Lord Falconcrest
-    .mob Witherbark Berserker
-step
-    .goto Arathi Highlands,21.59,66.70
-    >>Kill |cRXP_ENEMY_Boulderfist Mauler|r (elite, bring help) (Ground to Keep)
-    >>Kill |cRXP_ENEMY_Boulderfist Shaman|r (elite, bring help). Loot |cRXP_LOOT_Azure Agate|r (Trelane's Defenses)
-    .complete 92867,1
-    .complete 694,1
-    .mob Boulderfist Mauler
-    .mob Boulderfist Shaman
-step
-    .goto Arathi Highlands,14.97,67.70
-    >>Pouch of Tomb Dust thrown into the sea behind Stromgarde (Dutiful Steps)
-    .complete 92872,1
-    .use 278543
 step
     .goto Arathi Highlands,31.78,82.68
     >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
@@ -11967,9 +11950,9 @@ step
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin 663 >>Turn in Land Ho!
     .turnin -670,1 >>Turn in Sunken Treasure if you have it
     .target Shakes O'Breen
-    .isOnQuest 670
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
@@ -11983,16 +11966,10 @@ step
     .complete 667,1
     .isOnQuest 667
 step
-    .goto Arathi Highlands,32.28,81.38
-    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 667 >>Turn in Death From Below
-    .target Shakes O'Breen
-    .isOnQuest 667
-step
-    .goto Arathi Highlands,32.28,81.38
-    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 663 >>Turn in Land Ho!
-    .target Shakes O'Breen
+    .goto Arathi Highlands,32.80,81.48
+    >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
+    .accept 662 >>Accept Deep Sea Salvage (level 35)
+    .target First Mate Nilzlix
 step
     .goto Arathi Highlands,34.00,80.80
     >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
@@ -12014,39 +11991,39 @@ step
     .accept 666 >>Accept Sunken Treasure (level 35)
     .target Doctor Draxlegauge
 step
-    .goto Arathi Highlands,32.80,81.48
-    >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
-    .accept 662 >>Accept Deep Sea Salvage (level 35)
-    .target First Mate Nilzlix
+    .goto Arathi Highlands,23.39,85.09
+    >>Open |cRXP_PICK_Maiden's Folly Log|r. Loot |cRXP_LOOT_Maiden's Folly Log|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Maiden's Folly Charts|r. Loot |cRXP_LOOT_Maiden's Folly Charts|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Sealed Barrel|r. Loot |cRXP_LOOT_Smuggler's Spice Blend|r (A Quick Grocery Run)
+    .complete 662,2
+    .complete 662,1
+    .complete 79677,2
+step
+    .goto Arathi Highlands,20.65,85.00
+    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
+    >>Open |cRXP_PICK_Spirit of Silverpine Log|r. Loot |cRXP_LOOT_Spirit of Silverpine Log|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Spirit of Silverpine Charts|r. Loot |cRXP_LOOT_Spirit of Silverpine Charts|r (Deep Sea Salvage)
+    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
+    .complete 664,2
+    .complete 662,4
+    .complete 662,3
+    .complete 664,1
+    .mob Daggerspine Sorceress
+    .mob Daggerspine Raider
 step
     .goto Arathi Highlands,23.00,88.00
     >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
-    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
     .complete 666,1
-    .complete 664,1
-    .mob Daggerspine Raider
-step
-    .goto Arathi Highlands,20.46,85.61
-    >>Open |cRXP_PICK_Spirit of Silverpine Charts|r. Loot |cRXP_LOOT_Spirit of Silverpine Charts|r (Deep Sea Salvage)
-    >>Open |cRXP_PICK_Spirit of Silverpine Log|r. Loot |cRXP_LOOT_Spirit of Silverpine Log|r (Deep Sea Salvage)
-    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
-    >>Open |cRXP_PICK_Sealed Barrel|r. Loot |cRXP_LOOT_Smuggler's Spice Blend|r (A Quick Grocery Run)
-    .complete 662,3
-    .complete 662,4
-    .complete 664,2
-    .complete 79677,2
-    .mob Daggerspine Sorceress
-step
-    .goto Arathi Highlands,23.05,84.51
-    >>Open |cRXP_PICK_Maiden's Folly Charts|r. Loot |cRXP_LOOT_Maiden's Folly Charts|r (Deep Sea Salvage)
-    >>Open |cRXP_PICK_Maiden's Folly Log|r. Loot |cRXP_LOOT_Maiden's Folly Log|r (Deep Sea Salvage)
-    .complete 662,1
-    .complete 662,2
 step
     .goto Arathi Highlands,32.80,81.48
     >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
     .turnin 662 >>Turn in Deep Sea Salvage
     .target First Mate Nilzlix
+step
+    .goto Arathi Highlands,34.00,80.80
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    .turnin 664 >>Turn in Drowned Sorrows
+    .target Captain Steelgut
 step
     .goto Arathi Highlands,33.86,80.45
     >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
@@ -12056,26 +12033,46 @@ step
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin 667 >>Turn in Death From Below
+    .target Shakes O'Breen
+    .isOnQuest 667
+step
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
     .turnin 668 >>Turn in Sunken Treasure
     .accept 669 >>Accept Sunken Treasure (level 35)
     .target Shakes O'Breen
     *Sunken Treasure: keep it, you turn it in when you go to Fleet Master Seahorn in Stranglethorn Vale
 step
-    .goto Arathi Highlands,34.00,80.80
-    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
-    .turnin 664 >>Turn in Drowned Sorrows
-    .target Captain Steelgut
+    .goto Arathi Highlands,19.97,67.51
+    >>Kill |cRXP_ENEMY_Boulderfist Shaman|r (elite, bring help). Loot |cRXP_LOOT_Azure Agate|r (Trelane's Defenses)
+    >>Kill |cRXP_ENEMY_Boulderfist Mauler|r (elite, bring help) (Ground to Keep)
+    .complete 694,1
+    .complete 92867,1
+    .mob Boulderfist Shaman
+    .mob Boulderfist Mauler
 step
-    .goto Arathi Highlands,57.68,74.65
-    >>Talk to |cRXP_FRIENDLY_Skonk|r
-    .turnin 79677 >>Turn in A Quick Grocery Run
-    .accept 79678 >>Accept Taste Testing
-    .turnin 79678 >>Turn in Taste Testing
-    .target Skonk
+    .goto Arathi Highlands,24.04,65.18
+    >>Kill |cRXP_ENEMY_Witherbark Berserker|r (elite, bring help) (Ground to Keep)
+    >>Kill |cRXP_ENEMY_Lord Falconcrest|r (elite, bring help). Loot |cRXP_LOOT_Falconcrest's Head|r (WANTED: Otto and Falconcrest)
+    >>Kill |cRXP_ENEMY_Otto|r (elite, bring help). Loot |cRXP_LOOT_Otto's Head|r (WANTED: Otto and Falconcrest)
+    .complete 92867,4
+    .complete 685,2
+    .complete 685,1
+    .mob Witherbark Berserker
+    .mob Lord Falconcrest
+    .mob Otto
 step
-    .goto Arathi Highlands,52.04,50.73
-    >>Open |cRXP_PICK_Stone of Outer Binding|r. Loot |cRXP_LOOT_Thundering Key|r (Stones of Binding)
-    .complete 651,3
+    .goto Arathi Highlands,28.33,63.36
+    >>Kill |cRXP_ENEMY_Syndicate Prowler|r (elite, bring help) (Ground to Keep)
+    >>Kill |cRXP_ENEMY_Syndicate Conjuror|r (elite, bring help) (Ground to Keep)
+    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Stromgarde Badge|r (Stromgarde Badges)
+    .complete 92867,3
+    .complete 92867,2
+    .complete 682,1
+    .mob Syndicate Prowler
+    .mob Syndicate Conjuror
+    .mob Syndicate Magus
 step
     .goto Arathi Highlands,46.20,47.75
     >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
@@ -12089,27 +12086,19 @@ step
     .accept 696 >>Accept Attack on the Tower
     .target Skuerto
 step
-    .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
-    .turnin 682 >>Turn in Stromgarde Badges
-    .turnin 684 >>Turn in WANTED: Marez Cowl
-    .turnin 685 >>Turn in WANTED: Otto and Falconcrest
-    .target Captain Nials
+    .goto Hillsbrad Foothills,87.30,41.70
+    >>Kill |cRXP_ENEMY_Wild Gryphon|r. Loot |cRXP_LOOT_Hybrid Haunch|r (A Quick Grocery Run)
+    .complete 79677,1
+    .mob Wild Gryphon
 step
-    .goto Arathi Highlands,36.23,57.38
-    >>Click |cRXP_PICK_Stone of Inner Binding|r
-    .turnin 651 >>Turn in Stones of Binding
-    .accept 652 >>Accept Breaking the Keystone
+    .goto Arathi Highlands,25.46,30.11
+    >>Open |cRXP_PICK_Stone of West Binding|r. Loot |cRXP_LOOT_Burning Key|r (Stones of Binding)
+    .complete 651,1
 step
-    .goto Arathi Highlands,28.98,59.68
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
-    .turnin 92872 >>Turn in Dutiful Steps
-    .target Caretaker Alaric
-step
-    .goto Arathi Highlands,27.00,57.20
-    >>Talk to |cRXP_FRIENDLY_Groundskeeper Lomar|r
-    .turnin 92867 >>Turn in Ground to Keep
-    .target Groundskeeper Lomar
+    .goto Arathi Highlands,14.97,67.70
+    >>Pouch of Tomb Dust thrown into the sea behind Stromgarde (Dutiful Steps)
+    .complete 92872,1
+    .use 278543
 step
     .goto Arathi Highlands,18.03,67.87
     >>Open |cRXP_PICK_Trelane's Lockbox|r. Loot |cRXP_LOOT_Trelane's Ember Agate|r (Attack on the Tower)
@@ -12119,14 +12108,27 @@ step
     .complete 696,1
     .complete 696,2
 step
-    .goto Swamp of Sorrows,58.08,26.76
-    >>Kill |cRXP_ENEMY_Lost One Hunter|r, |cRXP_ENEMY_Lost One Muckdweller|r or |cRXP_ENEMY_Lost One Fisherman|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
-    .mob Lost One Hunter
-    .mob Lost One Muckdweller
-    .mob Lost One Fisherman
-    .collect 4614,1,635
-    .use 4614
-    .accept 635 >>Accept Crystal in the Mountains
+    .goto Arathi Highlands,27.00,57.20
+    >>Talk to |cRXP_FRIENDLY_Groundskeeper Lomar|r
+    .turnin 92867 >>Turn in Ground to Keep
+    .target Groundskeeper Lomar
+step
+    .goto Arathi Highlands,28.98,59.68
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
+    .turnin 92872 >>Turn in Dutiful Steps
+    .target Caretaker Alaric
+step
+    .goto Arathi Highlands,36.23,57.38
+    >>Click |cRXP_PICK_Stone of Inner Binding|r
+    .turnin 651 >>Turn in Stones of Binding
+    .accept 652 >>Accept Breaking the Keystone
+step
+    .goto Arathi Highlands,57.68,74.65
+    >>Talk to |cRXP_FRIENDLY_Skonk|r
+    .turnin 79677 >>Turn in A Quick Grocery Run
+    .accept 79678 >>Accept Taste Testing
+    .turnin 79678 >>Turn in Taste Testing
+    .target Skonk
 step
     .goto Arathi Highlands,93.83,71.43
     >>Go to |cRXP_PICK_Illari Duskfeather|r and do what the quest asks (No Honor Among Thieves)
@@ -12144,16 +12146,19 @@ step
     .complete 652,1
     .mob Fozruk
 step
-    .goto Arathi Highlands,62.50,33.73
-    >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin 635 >>Turn in Crystal in the Mountains
-step
     .goto Arathi Highlands,46.65,47.01
     >>Talk to |cRXP_FRIENDLY_Skuerto|r
     .turnin 696 >>Turn in Attack on the Tower
     .accept 697 >>Accept Malin's Request
     .target Skuerto
     *Malin's Request: keep it, you turn it in when you go to Archmage Malin in Stormwind City
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    .turnin 685 >>Turn in WANTED: Otto and Falconcrest
+    .turnin 682 >>Turn in Stromgarde Badges
+    .turnin 684 >>Turn in WANTED: Marez Cowl
+    .target Captain Nials
 step
     .goto Arathi Highlands,36.08,58.09
     >>Click |cRXP_PICK_Keystone|r
@@ -14167,9 +14172,10 @@ step
 step
     .goto Desolace,63.86,88.83
     >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
-    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r (Ghost-o-plasm Round Up)
+    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
     .complete 261,1
     .complete 6134,1
+    .use 15848
     .mob Undead Ravager
     .mob Centaur Spectre
 step
@@ -14294,8 +14300,9 @@ step
     .isQuestTurnedIn 1455
 step
     .goto Desolace,28.24,6.67
-    >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r (Book of the Ancients)
+    >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r. You need |cRXP_LOOT_Gem of the Serpent|r for this, which the quest gives you (Book of the Ancients)
     .complete 6027,1
+    .use 15766
     .mob Lord Kragaru
 step
     .goto Desolace,29.16,11.34
@@ -14805,18 +14812,21 @@ step
     .target Watcher Biggs
 step
     .goto Stranglethorn Vale,45.15,19.54
-    >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r (My Little Friends)
+    >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,1
+    .use 213565
     .mob Arbor Tarantula
 step
     .goto Desolace,50.99,58.18
-    >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r (My Little Friends)
+    >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,3
+    .use 213565
     .mob Flesh Picker
 step
     .goto Arathi Highlands,61.17,55.34
-    >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r (My Little Friends)
+    >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,2
+    .use 213565
     .mob Hay Weevil
 step
     .goto Swamp of Sorrows,83.51,13.78
@@ -15506,11 +15516,12 @@ step
 step
     .goto Badlands,80.42,53.59
     >>Kill |cRXP_ENEMY_Scorched Guardian|r or |cRXP_ENEMY_Scalding Whelp|r (elite, bring help). Loot |cRXP_LOOT_Black Drake's Heart|r (Fiery Blaze Enchantments)
-    >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r (Tremors of the Earth)
-    >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r (Tremors of the Earth)
+    >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
+    >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
     .complete 706,1
     .complete 717,2
     .complete 717,1
+    .use 4640
     .mob Scorched Guardian
     .mob Scalding Whelp
     .mob Hematus
@@ -16140,10 +16151,11 @@ step
     .target Watcher Cornelius
 step
     .goto 2548,59.41,53.89
-    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r (King of the Wild Plains)
+    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
     >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
     .complete 95986,1
     .complete 95261,1
+    .use 271779
     .mob Ombassa
     .mob Wildplains Huntress
     .mob Wildplains Patriarch
@@ -16300,8 +16312,9 @@ step
     .target Gray Dawnbright
 step
     .goto 2548,74.42,72.63
-    >>Kill |cRXP_ENEMY_Monstrous Threshadon|r. Loot |cRXP_LOOT_Sea Monster's Head|r (The Monster Surfaces)
+    >>Kill |cRXP_ENEMY_Monstrous Threshadon|r. Loot |cRXP_LOOT_Sea Monster's Head|r. You need |cRXP_LOOT_Big Ball o' Bait|r for this, which the quest gives you (The Monster Surfaces)
     .complete 95267,1
+    .use 268647
     .mob Monstrous Threshadon
 step
     .goto 2548,79.95,52.49
@@ -17335,8 +17348,9 @@ step
     .isQuestTurnedIn 4496
 step
     .goto Un'Goro Crater,43.85,81.39
-    >>Kill |cRXP_ENEMY_Gorishi Hive Queen|r. Loot |cRXP_LOOT_Gorishi Queen Brain|r (Pawn Captures Queen)
+    >>Kill |cRXP_ENEMY_Gorishi Hive Queen|r. Loot |cRXP_LOOT_Gorishi Queen Brain|r. You need |cRXP_LOOT_Gorishi Queen Lure|r for this, which the quest gives you (Pawn Captures Queen)
     .complete 4507,1
+    .use 11833
     .mob Gorishi Hive Queen
     .isOnQuest 4507
 step
@@ -18072,8 +18086,9 @@ step
     .target Pratt McGrubben
 step
     .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r (Zapped Giants)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r. You need |cRXP_LOOT_Zorbin's Ultra-Shrinker|r for this, which the quest gives you (Zapped Giants)
     .complete 7003,1
+    .use 18904
     .mob Land Walker
     .mob Cliff Giant
     .mob Zapped Cliff Giant
@@ -18514,10 +18529,11 @@ step
     .complete 836,1
 step
     .goto The Hinterlands,80.40,58.23
-    >>Kill |cRXP_ENEMY_Gammerita|r (elite, bring help). Loot |cRXP_LOOT_Snapshot of Gammerita|r (The Super Snapper FX)
+    >>Use |cRXP_LOOT_Super Snapper FX|r on |cRXP_ENEMY_Gammerita|r (elite, bring help) to get |cRXP_LOOT_Snapshot of Gammerita|r (The Super Snapper FX)
     *The Super Snapper FX: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
     .complete 2944,1
-    .mob Gammerita
+    .use 9328
+    .target Gammerita
     .isOnQuest 2944
 step
     .goto The Hinterlands,57.58,86.79
@@ -19530,8 +19546,9 @@ step
     .target Loh'atu
 step
     .goto Azshara,18.43,56.45
-    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r (Gettin' Buzzed)
+    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
     .complete 89013,1
+    .use 238501
     .mob Honey Wasp
 step
     .goto Azshara,12.60,77.36
@@ -19596,9 +19613,10 @@ step
     .accept 90813 >>Accept Pay Dirt! (level 50)
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
+    .use 11412
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
@@ -19864,10 +19882,18 @@ step
     .accept 92345 >>Accept Beneath Nordrassil
     .accept 88809 >>Accept Preserving Eldarath
     .accept 88812 >>Accept Reclaiming Ravencrest
-    .turnin 88812 >>Turn in Reclaiming Ravencrest
     .target Commander Truesong
     *Beneath Nordrassil: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
     *Beneath Nordrassil: needed for quests in Blackmaw Hold
+step
+    .goto Azshara,11.81,78.36,0
+    >>Do what the quest log asks (Reclaiming Ravencrest)
+    +Reclaiming Ravencrest: done
+step
+    .goto Azshara,11.81,78.36
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    .turnin 88812 >>Turn in Reclaiming Ravencrest
+    .target Commander Truesong
 step
     .goto Azshara,12.60,77.36
     >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
@@ -20628,6 +20654,16 @@ step
     .accept 4290 >>Accept The Fare of Lar'korwi
     .target Torwa Pathfinder
 step
+    .goto Un'Goro Crater,68.74,56.71
+    >>Open |cRXP_PICK_Fresh Threshadon Carcass|r. Loot |cRXP_LOOT_Piece of Threshadon Carcass|r (The Fare of Lar'korwi)
+    .complete 4290,1
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 4290 >>Turn in The Fare of Lar'korwi
+    .accept 4291 >>Accept The Scent of Lar'korwi
+    .target Torwa Pathfinder
+step
     .goto Un'Goro Crater,63.02,68.60
     >>Click |cRXP_PICK_A Wrecked Raft|r
     .accept 3844 >>Accept It's a Secret to Everybody
@@ -20656,20 +20692,10 @@ step
     .accept 4243 >>Accept Chasing A-Me 01
     .target Karna Remtravel
 step
-    .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
-    .turnin 3845 >>Turn in It's a Secret to Everybody
-    .turnin -3914,1 >>Turn in Linken's Sword if you have it
-    .accept 3908 >>Accept It's a Secret to Everybody
-    .target Linken
-    *It's a Secret to Everybody: keep it, you turn it in when you go to Donova Snowden in Winterspring
-step
-    .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
-    .accept 3941 >>Accept A Gnome's Assistance
-    .target Linken
-    *Only if you have done Linken's Sword (3914, starts in Tanaris)
-    .isQuestTurnedIn 3914
+    .goto Un'Goro Crater,44.23,11.59
+    >>Talk to |cRXP_FRIENDLY_Shizzle|r
+    .accept 4503 >>Accept Shizzle's Flyer
+    .target Shizzle
 step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r
@@ -20685,10 +20711,31 @@ step
     *Only if you have done Haze of Evil (4143, starts in Feralas)
     .isQuestTurnedIn 4143
 step
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .turnin -3914,1 >>Turn in Linken's Sword if you have it
+    .turnin 3845 >>Turn in It's a Secret to Everybody
+    .accept 3908 >>Accept It's a Secret to Everybody
+    .target Linken
+    *It's a Secret to Everybody: keep it, you turn it in when you go to Donova Snowden in Winterspring
+step
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .accept 3941 >>Accept A Gnome's Assistance
+    .target Linken
+    *Only if you have done Linken's Sword (3914, starts in Tanaris)
+    .isQuestTurnedIn 3914
+step
+    .goto Un'Goro Crater,43.50,7.42
+    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
+    .accept 3882 >>Accept Roll the Bones
+    .target Spark Nilminer
+step
     .goto Un'Goro Crater,41.92,2.70
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
-    .accept 4284 >>Accept Crystals of Power
+    .turnin -4005,1 >>Turn in Aquementas if you have it
     .target J.D. Collie
+    .isOnQuest 4005
 step
     .goto Un'Goro Crater,41.92,2.70
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
@@ -20705,26 +20752,14 @@ step
 step
     .goto Un'Goro Crater,41.92,2.70
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
-    .turnin -4005,1 >>Turn in Aquementas if you have it
-    .target J.D. Collie
-    .isOnQuest 4005
-step
-    .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
     .accept 3961 >>Accept Linken's Adventure
     .target J.D. Collie
     .isQuestTurnedIn 4005
 step
-    .goto Un'Goro Crater,43.50,7.42
-    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
-    .accept 3882 >>Accept Roll the Bones
-    .target Spark Nilminer
-step
-    .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
-    .turnin 3961 >>Turn in Linken's Adventure
-    .target Linken
-    .isOnQuest 3961
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .accept 4284 >>Accept Crystals of Power
+    .target J.D. Collie
 step
     .goto Un'Goro Crater,61.93,23.73
     >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodpetal Sprout|r (Bloodpetal Sprouts)
@@ -20760,15 +20795,49 @@ step
     >>Protect A-Me 01 until you reach Karna Remtravel (Chasing A-Me 01)
     .complete 4245,1
 step
+    .goto Un'Goro Crater,38.95,38.59
+    >>Kill |cRXP_ENEMY_Glutinous Ooze|r. Loot |cRXP_LOOT_Filled Pure Sample Jar|r (A Little Slime Goes a Long Way)
+    *A Little Slime Goes a Long Way: keep it, you turn it in when you go to Laris Geardawdle in Ironforge
+    .complete 4513,1
+    .mob Glutinous Ooze
+    .isOnQuest 4513
+step
+    .goto Un'Goro Crater,38.00,45.60
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
+    .complete 4503,2
+    .mob Frenzied Pterrordax
+step
+    .goto Un'Goro Crater,48.93,65.03
+    >>Kill |cRXP_ENEMY_Diemetradon|r. Loot |cRXP_LOOT_Webbed Diemetradon Scale|r (Shizzle's Flyer)
+    .complete 4503,1
+    .mob Diemetradon
+step
+    .goto Un'Goro Crater,66.00,62.00
+    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
+    .complete 4291,1
+    .mob Lar'korwi Mate
+step
+    .goto Un'Goro Crater,71.80,63.40
+    >>Open |cRXP_PICK_Red Power Crystal|r. Loot |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Green Power Crystal|r. Loot |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Blue Power Crystal|r. Loot |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
+    .complete 4284,1
+    .complete 4284,2
+    .complete 4284,3
+    .complete 4284,4
+step
+    .goto Un'Goro Crater,62.66,38.64
+    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r, |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Flayer|r. Loot |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
+    .complete 4141,1
+    .mob Bloodpetal Thresher
+    .mob Bloodpetal Lasher
+    .mob Bloodpetal Flayer
+step
     .goto Un'Goro Crater,46.38,13.44
     >>Talk to |cRXP_FRIENDLY_Karna Remtravel|r
     .turnin 4245 >>Turn in Chasing A-Me 01
     .target Karna Remtravel
-step
-    .goto Un'Goro Crater,44.23,11.59
-    >>Talk to |cRXP_FRIENDLY_Shizzle|r
-    .accept 4503 >>Accept Shizzle's Flyer
-    .target Shizzle
 step
     .goto Un'Goro Crater,43.89,7.24
     >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
@@ -20781,48 +20850,13 @@ step
     .accept 3881 >>Accept Expedition Salvation
     .target Williden Marshal
 step
-    .goto Un'Goro Crater,62.66,38.64
-    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r, |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Flayer|r. Loot |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
-    .complete 4141,1
-    .mob Bloodpetal Thresher
-    .mob Bloodpetal Lasher
-    .mob Bloodpetal Flayer
-step
-    .goto Un'Goro Crater,68.74,56.71
-    >>Open |cRXP_PICK_Fresh Threshadon Carcass|r. Loot |cRXP_LOOT_Piece of Threshadon Carcass|r (The Fare of Lar'korwi)
-    .complete 4290,1
-step
-    .goto Un'Goro Crater,71.80,63.40
-    >>Open |cRXP_PICK_Blue Power Crystal|r. Loot |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Red Power Crystal|r. Loot |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Green Power Crystal|r. Loot |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
-    .complete 4284,4
-    .complete 4284,1
-    .complete 4284,2
-    .complete 4284,3
-step
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 4290 >>Turn in The Fare of Lar'korwi
-    .accept 4291 >>Accept The Scent of Lar'korwi
-    .target Torwa Pathfinder
-step
-    .goto Un'Goro Crater,48.69,85.32
-    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r (Alien Ecology)
-    .complete 3883,1
-step
-    .goto Un'Goro Crater,38.00,45.60
-    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
-    .complete 4503,2
-    .mob Frenzied Pterrordax
-step
-    .goto Un'Goro Crater,38.95,38.59
-    >>Kill |cRXP_ENEMY_Glutinous Ooze|r. Loot |cRXP_LOOT_Filled Pure Sample Jar|r (A Little Slime Goes a Long Way)
-    *A Little Slime Goes a Long Way: keep it, you turn it in when you go to Laris Geardawdle in Ironforge
-    .complete 4513,1
-    .mob Glutinous Ooze
-    .isOnQuest 4513
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .turnin 4284 >>Turn in Crystals of Power
+    .accept 4285 >>Accept The Northern Pylon
+    .accept 4287 >>Accept The Eastern Pylon
+    .accept 4288 >>Accept The Western Pylon
+    .target J.D. Collie
 step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r
@@ -20838,13 +20872,10 @@ step
     *A Visit to Gregan: keep it, you turn it in when you go to Gregan Brewspewer in Feralas
     *A Visit to Gregan: needed for quests in The Temple of Atal'Hakkar
 step
-    .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
-    .turnin 4284 >>Turn in Crystals of Power
-    .accept 4285 >>Accept The Northern Pylon
-    .accept 4287 >>Accept The Eastern Pylon
-    .accept 4288 >>Accept The Western Pylon
-    .target J.D. Collie
+    .goto Un'Goro Crater,44.23,11.59
+    >>Talk to |cRXP_FRIENDLY_Shizzle|r
+    .turnin 4503 >>Turn in Shizzle's Flyer
+    .target Shizzle
 step
     .goto Un'Goro Crater,56.52,12.54
     >>Go to |cRXP_PICK_Northern Crystal Pylon|r and do what the quest asks (The Northern Pylon)
@@ -20858,20 +20889,14 @@ step
     >>Go to |cRXP_PICK_Eastern Crystal Pylon|r and do what the quest asks (The Eastern Pylon)
     .complete 4287,1
 step
-    .goto Un'Goro Crater,66.00,62.00
-    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
-    .complete 4291,1
-    .mob Lar'korwi Mate
-step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .turnin 4291 >>Turn in The Scent of Lar'korwi
     .target Torwa Pathfinder
 step
-    .goto Un'Goro Crater,48.93,65.03
-    >>Kill |cRXP_ENEMY_Diemetradon|r. Loot |cRXP_LOOT_Webbed Diemetradon Scale|r (Shizzle's Flyer)
-    .complete 4503,1
-    .mob Diemetradon
+    .goto Un'Goro Crater,48.69,85.32
+    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r (Alien Ecology)
+    .complete 3883,1
 step
     .goto Un'Goro Crater,38.45,66.06
     >>Open |cRXP_PICK_Research Equipment|r. Loot |cRXP_LOOT_Research Equipment|r (Expedition Salvation)
@@ -20885,10 +20910,19 @@ step
     >>Go to |cRXP_PICK_Western Crystal Pylon|r and do what the quest asks (The Western Pylon)
     .complete 4288,1
 step
-    .goto Un'Goro Crater,44.23,11.59
-    >>Talk to |cRXP_FRIENDLY_Shizzle|r
-    .turnin 4503 >>Turn in Shizzle's Flyer
-    .target Shizzle
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .turnin 4285 >>Turn in The Northern Pylon
+    .turnin 4287 >>Turn in The Eastern Pylon
+    .turnin 4288 >>Turn in The Western Pylon
+    .accept 4321 >>Accept Making Sense of It
+    .turnin 4321 >>Turn in Making Sense of It
+    .target J.D. Collie
+step
+    .goto Un'Goro Crater,43.50,7.42
+    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
+    .turnin 3882 >>Turn in Roll the Bones
+    .target Spark Nilminer
 step
     .goto Un'Goro Crater,43.89,7.24
     >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
@@ -20900,43 +20934,30 @@ step
     .turnin 3881 >>Turn in Expedition Salvation
     .target Williden Marshal
 step
-    .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
-    .turnin 4285 >>Turn in The Northern Pylon
-    .turnin 4288 >>Turn in The Western Pylon
-    .turnin 4287 >>Turn in The Eastern Pylon
-    .accept 4321 >>Accept Making Sense of It
-    .turnin 4321 >>Turn in Making Sense of It
-    .target J.D. Collie
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .turnin 3961 >>Turn in Linken's Adventure
+    .target Linken
+    .isOnQuest 3961
 step
-    .goto Un'Goro Crater,43.50,7.42
-    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
-    .turnin 3882 >>Turn in Roll the Bones
-    .target Spark Nilminer
-step
-    .goto Un'Goro Crater,43.53,8.44,0
+    .goto Un'Goro Crater,44.66,8.10,0
     >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
-step
-    .goto Un'Goro Crater,43.53,8.44
-    >>Click |cRXP_PICK_Beware of Pterrordax|r
-    .accept 4501 >>Accept Beware of Pterrordax
-step
-    .goto Un'Goro Crater,43.62,8.50
-    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
-    .accept 4492 >>Accept Lost!
-    .target Spraggle Frock
-step
-    .goto Un'Goro Crater,43.71,8.29
-    >>Escort Ringo to Spraggle Frock at Marshal's Refuge (Lost!)
-    .complete 4492,1
-    .use 15722
 step
     .goto Un'Goro Crater,44.66,8.10
     >>Talk to |cRXP_FRIENDLY_Linken|r
     .accept 3962 >>Accept It's Dangerous to Go Alone
     .target Linken
     .isQuestTurnedIn 3961
+step
+    .goto Un'Goro Crater,43.62,8.50
+    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
+    .accept 4492 >>Accept Lost!
+    .target Spraggle Frock
+step
+    .goto Un'Goro Crater,43.53,8.44
+    >>Click |cRXP_PICK_Beware of Pterrordax|r
+    .accept 4501 >>Accept Beware of Pterrordax
 step
     .goto Un'Goro Crater,29.60,42.20
     >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r or |cRXP_ENEMY_Elder Diemetradon|r until you get |cRXP_LOOT_Crystal Infused Scale|r, then use it to start the quest
@@ -20966,13 +20987,6 @@ step
     .use 12472
 step
     .goto Un'Goro Crater,49.41,49.33
-    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). The quest gives you an item for this (It's Dangerous to Go Alone)
-    +It's Dangerous to Go Alone: part 1 done
-    .use 11522
-    .mob Blazerunner
-    .isOnQuest 3962
-step
-    .goto Un'Goro Crater,49.41,49.33
     >>Kill |cRXP_ENEMY_Living Blaze|r, |cRXP_ENEMY_Scorching Elemental|r or |cRXP_ENEMY_Blazerunner|r (elite, bring help). Loot |cRXP_LOOT_Un'Goro Ash|r (Volcanic Activity)
     *Volcanic Activity: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
     .complete 4502,1
@@ -20981,18 +20995,21 @@ step
     .mob Blazerunner
     .isOnQuest 4502
 step
-    .goto Un'Goro Crater,50.28,49.97
+    .goto Un'Goro Crater,49.41,49.33
+    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). The quest gives you an item for this (It's Dangerous to Go Alone)
     >>Open |cRXP_PICK_Ornate Chest|r. Loot |cRXP_LOOT_Golden Flame|r (It's Dangerous to Go Alone)
     .complete 3962,1
     .complete 3962,2
+    .use 11522
+    .mob Blazerunner
     .isOnQuest 3962
 step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .turnin 87494 >>Turn in Microcrystal Contamination
-    .accept 87492 >>Accept Uncanny Crystal
     .accept 4289 >>Accept The Apes of Un'Goro
     .accept 4292 >>Accept The Bait for Lar'korwi
+    .accept 87492 >>Accept Uncanny Crystal
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,66.26,75.15
@@ -21012,14 +21029,14 @@ step
     .mob Pterrordax
 step
     .goto Un'Goro Crater,67.05,15.27
-    >>Kill |cRXP_ENEMY_Un'Goro Gorilla|r. Loot |cRXP_LOOT_Un'Goro Gorilla Pelt|r (The Apes of Un'Goro)
     >>Kill |cRXP_ENEMY_Un'Goro Stomper|r. Loot |cRXP_LOOT_Un'Goro Stomper Pelt|r (The Apes of Un'Goro)
+    >>Kill |cRXP_ENEMY_Un'Goro Gorilla|r. Loot |cRXP_LOOT_Un'Goro Gorilla Pelt|r (The Apes of Un'Goro)
     >>Kill |cRXP_ENEMY_Un'Goro Thunderer|r. Loot |cRXP_LOOT_Un'Goro Thunderer Pelt|r (The Apes of Un'Goro)
-    .complete 4289,1
     .complete 4289,2
+    .complete 4289,1
     .complete 4289,3
-    .mob Un'Goro Gorilla
     .mob Un'Goro Stomper
+    .mob Un'Goro Gorilla
     .mob Un'Goro Thunderer
 step
     .goto Un'Goro Crater,71.64,75.96
@@ -21034,8 +21051,9 @@ step
     .mob U'cha
 step
     .goto Un'Goro Crater,79.65,49.83
-    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r (The Bait for Lar'korwi)
+    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r. You need |cRXP_LOOT_Torwa's Pouch|r for this, which the quest gives you (The Bait for Lar'korwi)
     .complete 4292,1
+    .use 11568
     .mob Lar'korwi
 step
     .goto Un'Goro Crater,71.64,75.96
@@ -23697,6 +23715,14 @@ step
     .goto 2482,20.16,77.99
     >>Talk to |cRXP_FRIENDLY_Fennar Mossmane|r
     .accept 93828 >>Accept Herbs of the Hollow
+    .target Fennar Mossmane
+step
+    .goto 2482,20.16,77.99,0
+    >>Do what the quest log asks (Herbs of the Hollow)
+    +Herbs of the Hollow: done
+step
+    .goto 2482,20.16,77.99
+    >>Talk to |cRXP_FRIENDLY_Fennar Mossmane|r
     .turnin 93828 >>Turn in Herbs of the Hollow
     .accept 93830 >>Accept Water of Hyjal
     .target Fennar Mossmane
@@ -23812,6 +23838,14 @@ step
     .turnin 96262 >>Turn in Prickly Pinecones
     .turnin 95380 >>Turn in A Prolific Source
     .accept 95316 >>Accept The Experimental Method
+    .target Curious Crow
+step
+    .goto 2482,48.26,85.72,0
+    >>Do what the quest log asks (The Experimental Method)
+    +The Experimental Method: done
+step
+    .goto 2482,48.26,85.72
+    >>Talk to |cRXP_FRIENDLY_Curious Crow|r
     .turnin 95316 >>Turn in The Experimental Method
     .accept 91881 >>Accept The Western Post
     .target Curious Crow
@@ -24173,6 +24207,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r or do what the quest asks there (Meet the Elders)
     .complete 91697,1
     .target Elder Pinespeaker
+step
+    .goto 2482,21.77,78.98,0
+    >>Do what the quest log asks (Mystic Mix)
+    +Mystic Mix: done
 step
     .goto 2482,21.77,78.98
     >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r
@@ -24801,6 +24839,11 @@ step
     .target Tiala Whitemane
     .isQuestTurnedIn 90647
 step
+    .goto 2482,68.85,50.60,0
+    >>Do what the quest log asks (Paying Back the Pact)
+    +Paying Back the Pact: done
+    .isOnQuest 92169
+step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
     .turnin 92169 >>Turn in Paying Back the Pact
@@ -25017,8 +25060,9 @@ step
     .target Sefira Everbright
 step
     .goto 2482,25.80,56.63
-    >>Kill |cRXP_ENEMY_Scourge Reanimator|r. Loot |cRXP_LOOT_Reanimator's Amulet|r (Final Death)
+    >>Kill |cRXP_ENEMY_Scourge Reanimator|r. Loot |cRXP_LOOT_Reanimator's Amulet|r. You need |cRXP_LOOT_Survivor's Torch|r for this, which the quest gives you (Final Death)
     .complete 92591,1
+    .use 274411
     .mob Scourge Reanimator
 step
     .goto 2482,15.67,54.66
@@ -25468,8 +25512,9 @@ step
     .target Geologist Larksbane
 step
     .goto Silithus,48.77,58.14
-    >>Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r (The Calling)
+    >>Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r. You need |cRXP_LOOT_Glyphs of Calling|r for this, which the quest gives you (The Calling)
     .complete 8315,1
+    .use 20464
     .mob Emissary Roman'khan
 step
     .goto Silithus,49.67,37.46

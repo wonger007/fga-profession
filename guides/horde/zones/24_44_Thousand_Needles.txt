@@ -334,8 +334,9 @@ step
     .target Wizlo Bearingshiner
 step
     .goto Thousand Needles,22.76,24.62
-    >>Kill |cRXP_ENEMY_Enraged Panther|r (elite, bring help). Loot |cRXP_LOOT_Hypercapacitor Gizmo|r (Hypercapacitor Gizmo)
+    >>Kill |cRXP_ENEMY_Enraged Panther|r (elite, bring help). Loot |cRXP_LOOT_Hypercapacitor Gizmo|r. You need |cRXP_LOOT_Panther Cage Key|r for this, which the quest gives you (Hypercapacitor Gizmo)
     .complete 5151,1
+    .use 12942
     .mob Enraged Panther
 step
     .goto Thousand Needles,17.79,19.79
@@ -365,7 +366,7 @@ step
     *Test of Lore: needed for quests in Scarlet Monastery
 step
     .goto Thousand Needles,38.09,35.38
-    >>Kill |cRXP_ENEMY_Arikara|r (elite, bring help). Loot |cRXP_LOOT_Arikara Serpent Skin|r (Arikara)
+    >>Kill |cRXP_ENEMY_Arikara|r (elite, bring help). Loot |cRXP_LOOT_Arikara Serpent Skin|r. You need |cRXP_LOOT_Incendia Powder|r for this, which the quest gives you (Arikara)
     >>Go to |cRXP_PICK_Sacred Fire of Life|r and do what the quest asks (Arikara)
     .complete 5088,1
     .complete 5088,2

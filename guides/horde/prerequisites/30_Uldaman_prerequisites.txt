@@ -60,11 +60,6 @@ step
     .complete 2258,1
     .mob Giant Buzzard
 step
-    .goto Badlands,42.92,82.01
-    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
-    .complete 2258,3
-    .mob Rock Elemental
-step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
     .accept 709 >>Accept Solution to Doom
@@ -80,40 +75,17 @@ step
     .accept 2418 >>Accept Power Stones
     .target Rigglefuzz
 step
+    .goto Badlands,15.07,37.57
+    >>Kill |cRXP_ENEMY_Lesser Rock Elemental|r or |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
+    .complete 2258,3
+    .mob Lesser Rock Elemental
+    .mob Rock Elemental
+step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2258 >>Turn in Badlands Reagent Run
     .accept 2202 >>Accept Uldaman Reagent Run (level 36)
     .target Jarkal Mossmeld
-step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
-    *Power Stones: outside the instance, before you go in. There is more of it inside
-    .complete 2418,1
-    .complete 2418,2
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 2418 >>Turn in Power Stones
-    .target Rigglefuzz
-step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Shattered Necklace|r (Necklace Recovery)
-    *Necklace Recovery: outside the instance, before you go in. There is more of it inside
-    .complete 2283,1
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin 2283 >>Turn in Necklace Recovery
-    .accept 2284 >>Accept Necklace Recovery, Take 2 (level 37)
-    .target Dran Droffers
 step
     .goto Badlands,34.19,18.63
     >>Open |cRXP_PICK_Garrett Family Chest|r. Loot |cRXP_LOOT_Garrett Family Treasure|r (Reclaimed Treasures)
@@ -128,6 +100,24 @@ step
     .complete 2202,1
     .complete 709,1
 step
+    .goto Badlands,47.40,10.80
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Shattered Necklace|r (Necklace Recovery)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
+    *Necklace Recovery, Power Stones: outside the instance, before you go in. There is more of it inside
+    .complete 2283,1
+    .complete 2418,1
+    .complete 2418,2
+    .mob Shadowforge Digger
+    .mob Shadowforge Surveyor
+    .mob Shadowforge Ruffian
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin 2283 >>Turn in Necklace Recovery
+    .accept 2284 >>Accept Necklace Recovery, Take 2 (level 37)
+    .target Dran Droffers
+step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_You're at Uldaman. These quests should be in your log:|r
     *Necklace Recovery, Take 2
@@ -135,6 +125,7 @@ step
     *Solution to Doom: done already, turn it in when you go to Theldurin the Lost in Badlands
     *Uldaman Reagent Run: done already, turn it in when you go to Jarkal Mossmeld in Badlands
     *Reclaimed Treasures: done already, turn it in when you go to Patrick Garrett in Undercity
+    *Power Stones: done already, turn it in when you go to Rigglefuzz in Badlands
     *You get these inside: Translating the Journal, The Platinum Discs
     *These open after a visit: Translating the Journal (next part), Find the Gems and Power Source, Deliver the Gems, Necklace Recovery, Take 3
     +Ready to go in

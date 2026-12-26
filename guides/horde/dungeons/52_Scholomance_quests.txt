@@ -283,8 +283,9 @@ step << Warlock
 step << Shaman
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
-    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r (The Darkreaver Menace)
+    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r. You need |cRXP_LOOT_Divination Scryer|r for this, which the quest gives you (The Darkreaver Menace)
     .complete 7668,1
+    .use 18746
     .mob Death Knight Darkreaver
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
@@ -375,8 +376,9 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r (The Lich, Ras Frostwhisper)
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r. You need |cRXP_LOOT_Soulbound Keepsake|r for this, which the quest gives you (The Lich, Ras Frostwhisper)
     .complete 5466,1
+    .use 13752
     .mob Ras Frostwhisper
 step
     .goto Western Plaguelands,70.57,74.11

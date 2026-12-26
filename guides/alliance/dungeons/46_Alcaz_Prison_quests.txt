@@ -54,7 +54,6 @@ step
     .turnin 95198 >>Turn in The Return of the King?
     .accept 95262 >>Accept The Secret Prison (level 48)
     .accept 96381 >>Accept A Bit of Wet Work (level 48)
-    .turnin 96381 >>Turn in A Bit of Wet Work
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,75.27,14.09
@@ -93,13 +92,16 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Do what the quest log asks here (A Bit of Wet Work)
     >>Kill |cRXP_ENEMY_Blazeroar|r. Loot |cRXP_LOOT_Zarla's Journal|r (The Dragon's Journal)
+    +A Bit of Wet Work: done
     .complete 96772,1
     .mob Blazeroar
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95263 >>Turn in Somber News
+    .turnin 96381 >>Turn in A Bit of Wet Work
     .target Sully McCleary
 step
     .goto Westfall,43.37,67.83

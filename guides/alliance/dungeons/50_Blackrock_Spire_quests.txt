@@ -341,7 +341,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Halycon|r (Put Her Down)
-    >>Kill |cRXP_ENEMY_Bloodaxe Worg Pup|r. Loot |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
+    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
     >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Gemstone of Spirestone|r (Seal of Ascension)
     >>Kill |cRXP_ENEMY_War Master Voone|r. Loot |cRXP_LOOT_Gemstone of Smolderthorn|r (Seal of Ascension)
@@ -354,15 +354,16 @@ step
     .complete 4742,2
     .complete 4742,3
     .complete 4742,4
+    .use 12262
     .use 12286
     .mob Halycon
-    .mob Bloodaxe Worg Pup
     .mob Highlord Omokk
     .mob War Master Voone
     .mob Overlord Wyrmthalak
     .mob Scarshield Grunt
     .mob Scarshield Sentry
     .mob Scarshield Acolyte
+    .target Bloodaxe Worg Pup
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r

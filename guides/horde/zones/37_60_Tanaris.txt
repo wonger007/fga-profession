@@ -715,8 +715,9 @@ step
     .isQuestTurnedIn 4496
 step
     .goto Un'Goro Crater,43.85,81.39
-    >>Kill |cRXP_ENEMY_Gorishi Hive Queen|r. Loot |cRXP_LOOT_Gorishi Queen Brain|r (Pawn Captures Queen)
+    >>Kill |cRXP_ENEMY_Gorishi Hive Queen|r. Loot |cRXP_LOOT_Gorishi Queen Brain|r. You need |cRXP_LOOT_Gorishi Queen Lure|r for this, which the quest gives you (Pawn Captures Queen)
     .complete 4507,1
+    .use 11833
     .mob Gorishi Hive Queen
     .isOnQuest 4507
 step

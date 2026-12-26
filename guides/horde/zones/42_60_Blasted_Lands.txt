@@ -135,9 +135,10 @@ step
     .isOnQuest 3627
 step
     .goto Blasted Lands,39.00,31.99
-    >>Kill |cRXP_ENEMY_Vek'zol|r (elite, bring help). Loot |cRXP_LOOT_Heart of Vek'zol|r (Vek'zol)
+    >>Kill |cRXP_ENEMY_Vek'zol|r (elite, bring help). Loot |cRXP_LOOT_Heart of Vek'zol|r. You need |cRXP_LOOT_Sin'dorei Tome of Summoning|r for this, which the quest gives you (Vek'zol)
     *Vek'zol: keep it, you turn it in when you go to Zevrost in Orgrimmar
     .complete 91548,1
+    .use 246778
     .mob Vek'zol
     .isOnQuest 91548
 step

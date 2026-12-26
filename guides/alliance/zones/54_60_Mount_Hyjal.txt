@@ -71,6 +71,14 @@ step
     .goto 2482,20.16,77.99
     >>Talk to |cRXP_FRIENDLY_Fennar Mossmane|r
     .accept 93828 >>Accept Herbs of the Hollow
+    .target Fennar Mossmane
+step
+    .goto 2482,20.16,77.99,0
+    >>Do what the quest log asks (Herbs of the Hollow)
+    +Herbs of the Hollow: done
+step
+    .goto 2482,20.16,77.99
+    >>Talk to |cRXP_FRIENDLY_Fennar Mossmane|r
     .turnin 93828 >>Turn in Herbs of the Hollow
     .accept 93830 >>Accept Water of Hyjal
     .target Fennar Mossmane
@@ -186,6 +194,14 @@ step
     .turnin 96262 >>Turn in Prickly Pinecones
     .turnin 95380 >>Turn in A Prolific Source
     .accept 95316 >>Accept The Experimental Method
+    .target Curious Crow
+step
+    .goto 2482,48.26,85.72,0
+    >>Do what the quest log asks (The Experimental Method)
+    +The Experimental Method: done
+step
+    .goto 2482,48.26,85.72
+    >>Talk to |cRXP_FRIENDLY_Curious Crow|r
     .turnin 95316 >>Turn in The Experimental Method
     .accept 91881 >>Accept The Western Post
     .target Curious Crow
@@ -547,6 +563,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r or do what the quest asks there (Meet the Elders)
     .complete 91697,1
     .target Elder Pinespeaker
+step
+    .goto 2482,21.77,78.98,0
+    >>Do what the quest log asks (Mystic Mix)
+    +Mystic Mix: done
 step
     .goto 2482,21.77,78.98
     >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r
@@ -1175,6 +1195,11 @@ step
     .target Tiala Whitemane
     .isQuestTurnedIn 90647
 step
+    .goto 2482,68.85,50.60,0
+    >>Do what the quest log asks (Paying Back the Pact)
+    +Paying Back the Pact: done
+    .isOnQuest 92169
+step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
     .turnin 92169 >>Turn in Paying Back the Pact
@@ -1391,8 +1416,9 @@ step
     .target Sefira Everbright
 step
     .goto 2482,25.80,56.63
-    >>Kill |cRXP_ENEMY_Scourge Reanimator|r. Loot |cRXP_LOOT_Reanimator's Amulet|r (Final Death)
+    >>Kill |cRXP_ENEMY_Scourge Reanimator|r. Loot |cRXP_LOOT_Reanimator's Amulet|r. You need |cRXP_LOOT_Survivor's Torch|r for this, which the quest gives you (Final Death)
     .complete 92591,1
+    .use 274411
     .mob Scourge Reanimator
 step
     .goto 2482,15.67,54.66
