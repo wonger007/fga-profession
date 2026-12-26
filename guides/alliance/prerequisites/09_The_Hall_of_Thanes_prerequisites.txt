@@ -1,0 +1,44 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 1-10
+<< Alliance
+#name 09 The Hall of Thanes prerequisites (A)
+#displayname Before The Hall of Thanes (from level 9)
+
+step
+    .goto Dun Morogh,77.36,61.31,0
+    >>|cRXP_WARN_The quests for The Hall of Thanes open between level 9 and 10. This guide picks them all up before you go in, so at level 10 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Dun Morogh,77.36,61.31
+    >>Kill |cRXP_ENEMY_Dark Iron Spy|r or |cRXP_ENEMY_Captain Beld|r until you get |cRXP_LOOT_Dark Iron Map|r, then use it to start the quest
+    .mob Dark Iron Spy
+    .mob Captain Beld
+    .collect 274268,1,96391
+    .use 274268
+    .accept 96391 >>Accept Underground Map
+step
+    .goto Dun Morogh,64.87,58.47
+    >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
+    .turnin 96391 >>Turn in Underground Map
+    .accept 96393 >>Accept Old Ironforge Incursion
+    .target Earthseer Farsen
+step
+    .goto Ironforge,33.01,48.23
+    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
+    .accept 96394 >>Accept The Restless Dead
+    .target Afadra Dunwall
+step
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .accept 96403 >>Accept Important Heirlooms
+    .target Thom Filch
+step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_You're at The Hall of Thanes. These quests should be in your log:|r
+    *The Restless Dead
+    *Important Heirlooms
+    *Old Ironforge Incursion
+    *You get these inside: An Ancient Grudge
+    +Ready to go in

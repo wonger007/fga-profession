@@ -1,0 +1,90 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 11-20
+<< Alliance
+#name 20 Razorfen Kraul prerequisites (A)
+#displayname Before Razorfen Kraul (from level 20)
+
+step
+    .goto The Barrens,62.37,37.62,0
+    >>|cRXP_WARN_The quests for Razorfen Kraul open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
+    +Start collecting the quests
+step << Warrior
+    .goto Redridge Mountains,21.49,44.72
+    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r
+    .accept 1699 >>Accept The Rethban Gauntlet << Warrior
+    .target Yorus Barleybrew
+step << Warrior
+    .goto Redridge Mountains,14.05,24.71
+    >>Enter the Rethban Caverns (The Rethban Gauntlet)
+    .complete 1699,1
+step << Warrior
+    .goto Redridge Mountains,21.49,44.72
+    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r
+    .turnin 1699 >>Turn in The Rethban Gauntlet << Warrior
+    .accept 1702 >>Accept The Shieldsmith << Warrior
+    .target Yorus Barleybrew
+step << Warrior
+    .goto Stormwind City,64.62,37.23
+    >>Talk to |cRXP_FRIENDLY_Furen Longbeard|r
+    .turnin 1702 >>Turn in The Shieldsmith << Warrior
+    .accept 1701 >>Accept Fire Hardened Mail << Warrior
+    .target Furen Longbeard
+step << Shaman
+    .goto Ironforge,47.10,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .accept 94789 >>Accept Call of Air << Shaman
+    .target Eldrun Stormbreaker
+step << Warrior
+    .goto Wetlands,49.26,60.37
+    >>Kill |cRXP_ENEMY_Leech Stalker|r or |cRXP_ENEMY_Cave Stalker|r. Loot |cRXP_LOOT_Scorched Spider Fang|r (Fire Hardened Mail)
+    .complete 1701,1
+    .mob Leech Stalker
+    .mob Cave Stalker
+step << Shaman
+    .goto Arathi Highlands,59.84,27.57
+    >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
+    .turnin 94789 >>Turn in Call of Air << Shaman
+    .accept 96264 >>Accept Elemental Aid << Shaman
+    .target Veyric Thunderhame
+step << Warrior
+    .goto Stonetalon Mountains,32.84,72.68
+    >>Kill |cRXP_ENEMY_Fledgling Chimaera|r. Loot |cRXP_LOOT_Charred Horn|r (Fire Hardened Mail)
+    >>Kill |cRXP_ENEMY_Chimaera Matriarch|r. Loot |cRXP_LOOT_Galvanized Horn|r (Fire Hardened Mail)
+    .complete 1701,2
+    .complete 1701,3
+    .mob Fledgling Chimaera
+    .mob Chimaera Matriarch
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1221 >>Accept Blueleaf Tubers
+    .target Mebok Mizzyrix
+step
+    .goto The Barrens,62.33,37.62
+    >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
+    .complete 1221,3
+    .complete 1221,2
+step
+    .goto Thousand Needles,31.30,28.10
+    >>Open |cRXP_PICK_Henrig Lonebrow's Journal|r until you get |cRXP_LOOT_Henrig Lonebrow's Journal|r, then use it to start the quest
+    .collect 5791,1,1100
+    .use 5791
+    .accept 1100 >>Accept Lonebrow's Journal
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin 1100 >>Turn in Lonebrow's Journal
+    .accept 1101 >>Accept The Crone of the Kraul
+    .target Falfindel Waywarder
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_You're at Razorfen Kraul. These quests should be in your log:|r
+    *Blueleaf Tubers
+    *The Crone of the Kraul
+    *Fire Hardened Mail (Warrior only)
+    *Elemental Aid (Shaman only)
+    *You get these inside: Mortality Wanes, Willix the Importer
+    +Ready to go in

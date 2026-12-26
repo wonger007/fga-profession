@@ -1,0 +1,63 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 1-10
+<< Horde
+#name 09 Ragefire Chasm prerequisites (H)
+#displayname Before Ragefire Chasm (from level 9)
+
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 5725 >>Accept The Power to Destroy...
+    .target Varimathras
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .accept 5722 >>Accept Searching for the Lost Satchel
+    .accept 5723 >>Accept Testing an Enemy's Strength
+    .target Rahauro
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 5726 >>Accept Hidden Enemies
+    .target Thrall
+step
+    .goto Durotar,53.08,9.40
+    >>Kill |cRXP_ENEMY_Burning Blade Fanatic|r or |cRXP_ENEMY_Burning Blade Apprentice|r. Loot |cRXP_LOOT_Lieutenant's Insignia|r (Hidden Enemies)
+    .complete 5726,1
+    .mob Burning Blade Fanatic
+    .mob Burning Blade Apprentice
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5726 >>Turn in Hidden Enemies
+    .accept 5727 >>Accept Hidden Enemies
+    .target Thrall
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 5761 >>Accept Slaying the Beast
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
+    .complete 5727,1
+    .use 14544
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5727 >>Turn in Hidden Enemies
+    .accept 5728 >>Accept Hidden Enemies
+    .target Thrall
+step
+    .goto Orgrimmar,52.60,49.00
+    >>|cRXP_WARN_You're at Ragefire Chasm. These quests should be in your log:|r
+    *Testing an Enemy's Strength
+    *Searching for the Lost Satchel
+    *The Power to Destroy...
+    *Hidden Enemies
+    *Slaying the Beast
+    *You get these inside: Returning the Lost Satchel
+    +Ready to go in

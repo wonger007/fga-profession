@@ -1,0 +1,219 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 31-40
+<< Horde
+#name 38 Krol'dok Stronghold prerequisites (H)
+#displayname Before Krol'dok Stronghold (from level 38)
+
+step
+    .goto 2548,59.39,45.63,0
+    >>|cRXP_WARN_The quests for Krol'dok Stronghold open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
+    *Bring Thick Leather for Key Ingredients
+    *Bring Iron Bar for Key Ingredients
+    +Start collecting the quests
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .accept 93786 >>Accept A Message in Blood
+    .accept 93787 >>Accept Food for the Taking
+    .target Krom'rosh
+step
+    .goto 2548,45.89,80.66
+    >>Kill |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
+    >>Open |cRXP_PICK_Feed Satchel|r. Loot |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
+    .complete 93786,1
+    .complete 93787,1
+    .mob Meadowsbrook Farmhand
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .turnin 93786 >>Turn in A Message in Blood
+    .turnin 93787 >>Turn in Food for the Taking
+    .accept 94483 >>Accept Show Them How It's Done
+    .target Krom'rosh
+step
+    .goto 2548,47.84,66.53
+    >>Kill |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
+    >>Kill |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
+    .complete 94483,1
+    .complete 94483,2
+    .mob Farholde Priest
+    .mob Farholde Scout
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .turnin 94483 >>Turn in Show Them How It's Done
+    .target Krom'rosh
+step
+    .goto 2548,59.51,43.96
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    .accept 94672 >>Accept Encroaching Twilight
+    .accept 94680 >>Accept Twilight Missives
+    .target Tran'gul
+step
+    .goto 2548,47.93,47.97
+    >>Kill |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    >>Kill |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
+    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
+    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
+    .complete 94672,1
+    .complete 94672,3
+    .complete 94672,2
+    .complete 94680,1
+    .mob Twilight Raider
+    .mob Twilight Neophyte
+    .mob Twilight Shadowmancer
+step
+    .goto 2548,59.51,43.96
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    .turnin 94672 >>Turn in Encroaching Twilight
+    .turnin 94680 >>Turn in Twilight Missives
+    .accept 94727 >>Accept Digging for Answers
+    .target Tran'gul
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
+    .complete 94727,1
+    .target Clubtoe
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    .turnin 94727 >>Turn in Digging for Answers
+    .accept 95417 >>Accept The Purple Ones
+    .accept 95602 >>Accept Sickening Lights
+    .target Clubtoe
+step
+    .goto 2548,47.95,48.02
+    >>Talk to |cRXP_FRIENDLY_Twilight Brute|r
+    .turnin 95417 >>Turn in The Purple Ones
+    .accept 95601 >>Accept The Purple Ones
+    .target Twilight Brute
+step
+    .goto 2548,47.19,49.20
+    >>Kill |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
+    >>Kill |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
+    >>Kill |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
+    .complete 95602,1
+    .complete 95601,2
+    .complete 95601,1
+    .mob Twilight Ritual Circle
+    .mob Twilight Ritualist
+    .mob Empowered Brute
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    .turnin 95602 >>Turn in Sickening Lights
+    .turnin 95601 >>Turn in The Purple Ones
+    .accept 95427 >>Accept Twilight No More!
+    .target Clubtoe
+step
+    .goto 2548,44.85,51.20
+    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
+    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Twilight No More!)
+    .complete 95427,1
+    .complete 95427,2
+    .mob Chogg'Zac
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    .turnin 95427 >>Turn in Twilight No More!
+    .accept 95418 >>Accept Spread the Word
+    .target Clubtoe
+step
+    .goto 2548,59.51,43.96
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    .turnin 95418 >>Turn in Spread the Word
+    .accept 95420 >>Accept Land of Giants
+    .target Tran'gul
+step
+    .goto 2548,64.50,14.69
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    .turnin 95420 >>Turn in Land of Giants
+    .accept 95424 >>Accept Might Makes Right
+    .accept 95425 >>Accept Unworthy Champion
+    .target Clugfist
+step
+    .goto 2548,75.38,27.41
+    >>Kill |cRXP_ENEMY_Twilight Firecaller|r (Might Makes Right)
+    >>Kill |cRXP_ENEMY_Twilight Mauler|r (Might Makes Right)
+    >>Kill |cRXP_ENEMY_Klunk|r. Loot |cRXP_LOOT_Skullbasher|r (Unworthy Champion)
+    .complete 95424,2
+    .complete 95424,1
+    .complete 95425,1
+    .mob Twilight Firecaller
+    .mob Twilight Mauler
+    .mob Klunk
+step
+    .goto 2548,64.50,14.69
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    .turnin 95424 >>Turn in Might Makes Right
+    .turnin 95425 >>Turn in Unworthy Champion
+    .accept 95428 >>Accept Clugfist's Decree
+    .target Clugfist
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .turnin 95428 >>Turn in Clugfist's Decree
+    .accept 94744 >>Accept The Wayward Warrior
+    .target Krom'rosh
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
+    .turnin 94744 >>Turn in The Wayward Warrior
+    .accept 94745 >>Accept Carving a Path
+    .accept 94748 >>Accept Break Their Chains
+    .target Da'grosh
+step
+    .goto 2548,29.53,43.40
+    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks (Break Their Chains)
+    .complete 94745,1
+    .complete 94745,3
+    .complete 94745,2
+    .complete 94748,1
+    .mob Twilight Fanatic
+    .mob Twilight Champion
+    .mob Twilight Corrupter
+    .target Rog'mar Scout
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
+    .turnin 94745 >>Turn in Carving a Path
+    .turnin 94748 >>Turn in Break Their Chains
+    .accept 94768 >>Accept Bring Me His Head
+    .target Da'grosh
+step
+    .goto 2548,25.95,44.24
+    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    .complete 94768,1
+    .mob Overlord Kilgar
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
+    .turnin 94768 >>Turn in Bring Me His Head
+    .accept 94975 >>Accept A Token of Vengeance
+    .accept 95278 >>Accept It Is Time, Brother...
+    .target Da'grosh
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .turnin 95278 >>Turn in It Is Time, Brother...
+    .accept 94968 >>Accept Eye of Mugg
+    .target Krom'rosh
+step
+    .goto 2548,59.51,43.96
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    .accept 94972 >>Accept Tome of Twilight
+    .target Tran'gul
+step
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_You're at Krol'dok Stronghold. These quests should be in your log:|r
+    *A Token of Vengeance
+    *Tome of Twilight
+    *Eye of Mugg
+    *You get these inside: Krol'dok Moulding
+    *These open after a visit: Key Ingredients
+    +Ready to go in

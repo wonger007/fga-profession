@@ -87,9 +87,9 @@ def zone(quests):
     return text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
 
 
-def dungeon(quests):
+def dungeon(quests, to_the_door=False):
     w = world(quests)
-    return text(*gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES)))
+    return text(*gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES), to_the_door))
 
 
 class Parser(unittest.TestCase):
@@ -318,6 +318,22 @@ class Dungeons(unittest.TestCase):
         self.assertIn("*Bandanas: outside the instance, before you go in. There is more of it inside", out)
         self.assertLess(out.index(".complete 11,1"), out.index("Enter The Deadmines"), out)
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_prerequisites_stop_at_the_door(self):
+        out = dungeon({
+            10: quest("First Step", 1, kill=[3]), 11: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(10)),
+            12: quest("Rescue", 7, taker=1, kill=[6]), 13: quest("Again", 1, kill=[6], preQuestSingle=table(11)),
+        }, to_the_door=True)
+        self.assertNotIn("Enter The Deadmines", out)
+        self.assertLess(out.index(".turnin 10"), out.index(".accept 11"), out)
+        for number in (".turnin 11", ".complete 11,1", ".accept 12", ".accept 13"):
+            self.assertNotIn(number, out)
+        door = out[out.index("You're at The Deadmines"):]
+        self.assertIn("*Boss Hunt\n*You get these inside: Rescue\n*These open after a visit: Again\n+Ready", door)
+
+    def test_no_prerequisites_guide_when_all_quests_start_inside(self):
+        w = world({12: quest("Rescue", 7, kill=[6])})
+        self.assertFalse(gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES), True)[0].ready)
 
     def test_leaves_out_quests_that_never_go_there(self):
         elsewhere = quest("Elves", 1, kill=[27], zoneOrSort=DEADMINES)

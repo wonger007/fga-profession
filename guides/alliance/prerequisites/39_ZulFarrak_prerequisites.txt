@@ -1,0 +1,141 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 31-40
+<< Alliance
+#name 39 Zul'Farrak prerequisites (A)
+#displayname Before Zul'Farrak (from level 39)
+
+step
+    .goto The Hinterlands,9.75,44.47,0
+    >>|cRXP_WARN_The quests for Zul'Farrak open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .accept 2988 >>Accept Witherbark Cages
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,23.13,58.82
+    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,2
+    .complete 2988,1
+step
+    .goto The Hinterlands,31.99,57.31
+    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,3
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 2988 >>Turn in Witherbark Cages
+    .accept 2989 >>Accept The Altar of Zul
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,48.98,68.66
+    >>Search the Altar of Zul (The Altar of Zul)
+    .complete 2989,1
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 2989 >>Turn in The Altar of Zul
+    .accept 2990 >>Accept Thadius Grimshade
+    .target Gryphon Master Talonaxe
+step << Rogue
+    .goto Alterac Mountains,84.45,80.32
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r
+    .accept 80526 >>Accept Fool Me Twice << Rogue
+    .turnin 80526 >>Turn in Fool Me Twice << Rogue
+    .accept 80411 >>Accept The Talisman of Kazdor << Rogue
+    .target Fahrad
+step
+    .goto Alterac Mountains,15.30,73.93
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    .accept 96770 >>Accept The Witch Doctor's Head
+    .target Archmage Lan'dalock
+step
+    .goto Ironforge,27.25,8.30
+    >>Talk to |cRXP_FRIENDLY_Bink|r
+    .accept 2861 >>Accept Tabetha's Task
+    .target Bink
+step << Mage
+    .goto Stormwind City,48.94,86.54
+    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
+    .accept 82084 >>Accept A Lesson in Literacy << Mage
+    .target Garion Wendell
+step
+    .goto Blasted Lands,66.90,19.47
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
+    .turnin 2990 >>Turn in Thadius Grimshade
+    .accept 2991 >>Accept Nekrum's Medallion
+    .target Thadius Grimshade
+step << Mage
+    .goto The Hinterlands,53.60,49.20
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
+    .complete 82084,1
+    .mob Savage Owlbeast
+    .mob Primitive Owlbeast
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+step << Mage
+    .goto Feralas,75.90,61.59
+    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
+    .complete 82084,2
+    .mob Zukk'ash Worker
+    .mob Zukk'ash Tunneler
+    .mob Zukk'ash Wasp
+step
+    .goto Feralas,58.19,57.76
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
+    .target Screecher Spirit
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 2861 >>Turn in Tabetha's Task
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .accept 2770 >>Accept Gahz'rilla
+    .target Wizzle Brassbolts
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3520 >>Turn in Screecher Spirits
+    .accept 3527 >>Accept The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .accept 2768 >>Accept Divino-matic Rod
+    .target Chief Engineer Bilgewhizzle
+step
+    .goto Tanaris,51.41,28.75
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    .accept 3042 >>Accept Troll Temper
+    .target Trenton Lighthammer
+step
+    .goto Tanaris,51.57,26.76
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    .accept 2865 >>Accept Scarab Shells
+    .target Tran'rek
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_You're at Zul'Farrak. These quests should be in your log:|r
+    *Scarab Shells
+    *Troll Temper
+    *Tiara of the Deep
+    *The Witch Doctor's Head
+    *Divino-matic Rod
+    *Nekrum's Medallion
+    *The Prophecy of Mosh'aru
+    *Gahz'rilla
+    *A Lesson in Literacy (Mage only)
+    *The Talisman of Kazdor (Rogue only)
+    +Ready to go in

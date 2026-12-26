@@ -1,0 +1,111 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 31-40
+<< Alliance
+#name 37 Krol'dok Stronghold prerequisites (A)
+#displayname Before Krol'dok Stronghold (from level 37)
+
+step
+    .goto Alterac Mountains,17.80,65.95,0
+    >>|cRXP_WARN_The quests for Krol'dok Stronghold open between level 37 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
+    *Bring Thick Leather for Key Ingredients
+    *Bring Iron Bar for Key Ingredients
+    +Start collecting the quests
+step
+    .goto Alterac Mountains,17.80,65.95
+    >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r
+    .accept 96771 >>Accept Vengeance of the Highborne
+    .target Ranath Nightstride
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94879 >>Accept Scraps of Knowledge
+    .accept 94881 >>Accept Curious Trinkets
+    .target Ashe Amberhall
+step
+    .goto 2548,46.12,49.44
+    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
+    >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    .complete 94881,1
+    .complete 94879,1
+    .mob Twilight Neophyte
+    .mob Twilight Shadowmancer
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin 94879 >>Turn in Scraps of Knowledge
+    .turnin 94881 >>Turn in Curious Trinkets
+    .accept 94907 >>Accept A Small Favor
+    .target Ashe Amberhall
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94886 >>Accept The Western Front
+    .target Demar Brant
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94886 >>Turn in The Western Front
+    .accept 94888 >>Accept No Soldier Left Behind
+    .accept 94889 >>Accept Carving a Path
+    .target Sergeant Riftan
+step
+    .goto 2548,28.58,44.24
+    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
+    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    .complete 94889,3
+    .complete 94889,2
+    .complete 94888,1
+    .complete 94889,1
+    .mob Twilight Champion
+    .mob Twilight Corrupter
+    .mob Twilight Fanatic
+    .target Twilight Enforcer
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94888 >>Turn in No Soldier Left Behind
+    .turnin 94889 >>Turn in Carving a Path
+    .accept 94890 >>Accept Bring Me His Head
+    .target Sergeant Riftan
+step
+    .goto 2548,26.61,47.77
+    >>Go to |cRXP_PICK_Twilight Thrall|r and do what the quest asks (A Small Favor)
+    .complete 94907,1
+    .use 268646
+    .target Twilight Thrall
+step
+    .goto 2548,25.95,44.24
+    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    .complete 94890,1
+    .mob Overlord Kilgar
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94890 >>Turn in Bring Me His Head
+    .accept 94983 >>Accept Twilight Mementos
+    .target Sergeant Riftan
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94982 >>Accept Eye of Mugg
+    .target Demar Brant
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin 94907 >>Turn in A Small Favor
+    .accept 94984 >>Accept Tome of Twilight
+    .target Ashe Amberhall
+step
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_You're at Krol'dok Stronghold. These quests should be in your log:|r
+    *Twilight Mementos
+    *Tome of Twilight
+    *Eye of Mugg
+    *Vengeance of the Highborne
+    *You get these inside: Krol'dok Moulding
+    *These open after a visit: Key Ingredients, Lingering Essence, Curios of Curiosity
+    +Ready to go in

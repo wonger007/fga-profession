@@ -1,0 +1,260 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 51-60
+<< Horde
+#name 52 Scholomance prerequisites (H)
+#displayname Before Scholomance (from level 52)
+
+step
+    .goto Tirisfal Glades,83.13,68.94,0
+    >>|cRXP_WARN_The quests for Scholomance open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .accept 5096 >>Accept Scarlet Diversions
+    .target High Executor Derrington
+step
+    .goto Western Plaguelands,40.71,52.73
+    >>Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
+    .complete 5096,1
+    .use 12807
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .turnin 5096 >>Turn in Scarlet Diversions
+    .accept 5098 >>Accept All Along the Watchtowers
+    .target High Executor Derrington
+step
+    .goto Western Plaguelands,42.33,66.24
+    >>Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,2
+    .use 12815
+    .target Andorhal Tower Two
+step
+    .goto Western Plaguelands,44.30,63.25
+    >>Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,3
+    .use 12815
+    .target Andorhal Tower Three
+step
+    .goto Western Plaguelands,46.62,71.05
+    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,4
+    .use 12815
+    .target Andorhal Tower Four
+step
+    .goto Western Plaguelands,40.05,71.60
+    >>Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,1
+    .use 12815
+    .target Andorhal Tower One
+step
+    .goto Tirisfal Glades,83.06,71.60
+    >>Talk to |cRXP_FRIENDLY_Alexi Barov|r
+    .accept 5341 >>Accept Barov Family Fortune
+    .target Alexi Barov
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .turnin 5098 >>Turn in All Along the Watchtowers
+    .accept 838 >>Accept Scholomance
+    .target High Executor Derrington
+step
+    .goto Tirisfal Glades,83.28,69.23
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    .turnin 838 >>Turn in Scholomance
+    .accept 964 >>Accept Skeletal Fragments
+    .target Apothecary Dithers
+step
+    .goto Western Plaguelands,37.36,56.33
+    >>Kill |cRXP_ENEMY_Skeletal Flayer|r or |cRXP_ENEMY_Skeletal Sorcerer|r. Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
+    .complete 964,1
+    .mob Skeletal Flayer
+    .mob Skeletal Sorcerer
+step
+    .goto Tirisfal Glades,83.28,69.23
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    .turnin 964 >>Turn in Skeletal Fragments
+    .accept 5514 >>Accept Mold Rhymes With...
+    .target Apothecary Dithers
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 4726 >>Accept Broodling Essence
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,59.19,32.29
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    .complete 4726,1
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4726 >>Turn in Broodling Essence
+    .accept 4808 >>Accept Felnok Steelspring
+    .target Tinkee Steamboil
+step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    .turnin 4808 >>Turn in Felnok Steelspring
+    .accept 4809 >>Accept Chillwind Horns
+    .target Felnok Steelspring
+step
+    .goto Winterspring,66.52,51.22
+    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    .complete 4809,1
+    .mob Chillwind Chimaera
+step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    .turnin 4809 >>Turn in Chillwind Horns
+    .accept 4810 >>Accept Return to Tinkee
+    .target Felnok Steelspring
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4810 >>Turn in Return to Tinkee
+    .accept 4734 >>Accept Egg Freezing
+    .target Tinkee Steamboil
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
+    .complete 4734,1
+    .use 12286
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4734 >>Turn in Egg Freezing
+    .accept 4735 >>Accept Egg Collection
+    .target Tinkee Steamboil
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
+    .complete 4735,1
+    .use 12287
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .accept 7623 >>Accept Lord Banehollow << Warlock
+    .target Gorzeeki Wildeyes
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4735 >>Turn in Egg Collection
+    .accept 5522 >>Accept Leonid Barthalomew
+    .target Tinkee Steamboil
+step
+    .goto Tanaris,51.46,28.81
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    .turnin 5514 >>Turn in Mold Rhymes With...
+    .accept 5802 >>Accept Fire Plume Forged
+    .target Krinkle Goodsteel
+step
+    .goto Un'Goro Crater,48.86,47.01
+    >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r (Fire Plume Forged)
+    .complete 5802,1
+step << Shaman
+    .goto Orgrimmar,38.66,35.92
+    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
+    .accept 7667 >>Accept Material Assistance << Shaman
+    .target Sagorne Creststrider
+step << Shaman
+    .goto Felwood,35.93,44.42,0
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    .complete 7667,1
+step << Warlock
+    .goto Felwood,35.93,44.42
+    >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
+    .turnin 7623 >>Turn in Lord Banehollow << Warlock
+    .accept 7624 >>Accept Ulathek the Traitor << Warlock
+    .target Lord Banehollow
+step << Warlock
+    .goto Felwood,40.76,48.42
+    >>Kill |cRXP_ENEMY_Ulathek|r. Loot |cRXP_LOOT_The Traitor's Heart|r (Ulathek the Traitor)
+    .complete 7624,1
+    .mob Ulathek
+step << Warlock
+    .goto Felwood,35.93,44.42
+    >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
+    .turnin 7624 >>Turn in Ulathek the Traitor << Warlock
+    .accept 7625 >>Accept Xorothian Stardust << Warlock
+    .target Lord Banehollow
+step << Warlock
+    .goto Felwood,36.18,44.46
+    >>Get |cRXP_LOOT_Xorothian Stardust|r from |cRXP_FRIENDLY_Ur'dan|r. You may have to buy it or do something for it (Xorothian Stardust)
+    .complete 7625,1
+    .target Ur'dan
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin 5522 >>Turn in Leonid Barthalomew
+    .accept 5531 >>Accept Betina Bigglezink
+    .target Leonid Barthalomew the Revered
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .turnin 5531 >>Turn in Betina Bigglezink
+    .accept 5529 >>Accept Plagued Hatchlings
+    .accept 4771 >>Accept Dawn's Gambit
+    .target Betina Bigglezink
+step
+    .goto Tirisfal Glades,83.28,69.23
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    .turnin 5802 >>Turn in Fire Plume Forged
+    .accept 5804 >>Accept Araj's Scarab
+    .target Apothecary Dithers
+step
+    .goto Western Plaguelands,45.27,69.21
+    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
+    .complete 5804,1
+step << Shaman
+    .goto Western Plaguelands,44.60,68.54
+    >>Kill |cRXP_ENEMY_Fallen Hero|r, |cRXP_ENEMY_Skeletal Warlord|r or |cRXP_ENEMY_Flesh Golem|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (Material Assistance)
+    .complete 7667,2
+    .mob Fallen Hero
+    .mob Skeletal Warlord
+    .mob Flesh Golem
+step
+    .goto Tirisfal Glades,83.28,69.23
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    .turnin 5804 >>Turn in Araj's Scarab
+    .accept 5511 >>Accept The Key to Scholomance
+    .turnin 5511 >>Turn in The Key to Scholomance
+    .target Apothecary Dithers
+step << Shaman
+    .goto Orgrimmar,38.66,35.92
+    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
+    .turnin 7667 >>Turn in Material Assistance << Shaman
+    .accept 7668 >>Accept The Darkreaver Menace << Shaman
+    .target Sagorne Creststrider
+step << Paladin/Priest/Rogue
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99039 >>Accept The Path of Frost << Paladin/Rogue/Priest
+    .target Loren Ravenlock
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7625 >>Turn in Xorothian Stardust << Warlock
+    .accept 7629 >>Accept Imp Delivery << Warlock
+    .target Gorzeeki Wildeyes
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
+    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
+    .target Eva Sarkhoff
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_You're at Scholomance. These quests should be in your log:|r
+    *Plagued Hatchlings
+    *Dawn's Gambit
+    *Barov Family Fortune
+    *Doctor Theolen Krastinov, the Butcher
+    *The Darkreaver Menace (Shaman only)
+    *Imp Delivery (Warlock only)
+    *The Path of Frost (Paladin/Rogue/Priest only)
+    *These open after a visit: Kirtonos the Herald, The Lich, Ras Frostwhisper, Krastinov's Bag of Horrors
+    +Ready to go in

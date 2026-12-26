@@ -1,0 +1,83 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 11-20
+<< Alliance
+#name 20 Gnomeregan prerequisites (A)
+#displayname Before Gnomeregan (from level 20)
+
+step
+    .goto Stormwind City,51.05,48.39,0
+    >>|cRXP_WARN_The quests for Gnomeregan open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Stormwind City,51.05,48.39
+    >>Talk to |cRXP_FRIENDLY_Brother Sarno|r
+    .accept 2923 >>Accept Tinkmaster Overspark
+    .target Brother Sarno
+step
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
+    .accept 2928 >>Accept Gyrodrillmatic Excavationators
+    .target Shoni the Shilent
+step
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .accept 2924 >>Accept Essential Artificials
+    .target Klockmort Spannerspan
+step
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .accept 2930 >>Accept Data Rescue
+    .target Master Mechanic Castpipe
+step
+    .goto Ironforge,68.75,48.97
+    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
+    .accept 2929 >>Accept The Grand Betrayal
+    .target High Tinker Mekkatorque
+step
+    .goto Ironforge,69.55,50.33
+    >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r
+    .turnin 2923 >>Turn in Tinkmaster Overspark
+    .accept 2922 >>Accept Save Techbot's Brain!
+    .target Tinkmaster Overspark
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After
+    .target Gnoarn
+step
+    .goto Dun Morogh,45.89,49.39
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    .turnin 2927 >>Turn in The Day After
+    .accept 2926 >>Accept Gnogaine
+    .target Ozzie Togglevolt
+step
+    .goto Dun Morogh,19.78,31.93
+    >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
+    *Save Techbot's Brain!: outside the instance, before you go in
+    .complete 2922,1
+    .mob Techbot
+step
+    .goto Dun Morogh,20.90,36.02
+    >>Kill |cRXP_ENEMY_Irradiated Invader|r (elite, bring help). Loot |cRXP_LOOT_Full Leaden Collection Phial|r (Gnogaine)
+    *Gnogaine: outside the instance, before you go in. There is more of it inside
+    .complete 2926,1
+    .mob Irradiated Invader
+step
+    .goto Dun Morogh,45.89,49.39
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    .turnin 2926 >>Turn in Gnogaine
+    .accept 2962 >>Accept The Only Cure is More Green Glow
+    .target Ozzie Togglevolt
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_You're at Gnomeregan. These quests should be in your log:|r
+    *Save Techbot's Brain!
+    *Essential Artificials
+    *Gyrodrillmatic Excavationators
+    *Data Rescue
+    *The Only Cure is More Green Glow
+    *The Grand Betrayal
+    *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
+    +Ready to go in

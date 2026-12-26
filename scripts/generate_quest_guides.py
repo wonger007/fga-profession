@@ -990,8 +990,11 @@ def relocate(order: list[int], nodes: list[Node], fixed=frozenset()) -> bool:
 
 
 class Guide:
-    def __init__(self, world: World, quests: set[int], home: int, dungeon: int = 0):
+    def __init__(self, world: World, quests: set[int], home: int, dungeon: int = 0, to_the_door: bool = False):
         self.w, self.home, self.dungeon = world, home, dungeon
+        self.to_the_door = to_the_door  # only what can be done before the first visit
+        self.ready: set[int] = set()  # the dungeon's quests in the log at the door
+        self.partial: set[int] = set()  # quests with objectives left for later
         self.outside: dict[int, list[list[int]]] = {}  # quest -> prerequisites done in other guides
         self.carry: set[int] = set()  # accepted here, turned in when the player gets to where it ends
         self.brought: set[int] = set()  # accepted elsewhere, on the way here
@@ -1186,7 +1189,10 @@ class Guide:
                     rule(index["O", crumb], index["A", q])
         self._share_camps()
         self._break_circles()
-        if self.dungeon:
+        if self.to_the_door:
+            kept = self._stop_at_the_door()
+            index = collections.defaultdict(list, {key: [kept[i] for i in found if i in kept] for key, found in index.items()})
+        elif self.dungeon:
             self._one_run()
             self._break_circles()
         else:
@@ -1204,6 +1210,46 @@ class Guide:
                 break
             order = solve(self.nodes, self.after, narrow, escorts, start)
         return order
+
+    def _stop_at_the_door(self) -> dict[int, int]:
+        """Keep picking up the dungeon's quests, their objectives elsewhere, and all that takes, and end at the door.
+        Returns the new number of every stop that is kept."""
+        late = {i for i, node in enumerate(self.nodes) if self._inside(node)}
+        order = self._topological()
+        for i in order:
+            if i in late:
+                late |= self.after[i]
+        keys = KEY_QUESTS.get(self.dungeon, ())
+        wanted = set()
+        for i, node in enumerate(self.nodes):
+            if i in late:
+                continue
+            if self.w.dungeon_of.get(node.quest) == self.dungeon and (
+                node.kind == "A" or node.kind == "D" and (node.places or node.goal["verb"] == "bring")
+            ):
+                wanted.add(i)
+            if node.kind == "T" and node.quest in keys:
+                wanted.add(i)  # the key opens the door
+        for i in reversed(order):
+            if self.after[i] & wanted:
+                wanted.add(i)
+        turned_in = {self.nodes[i].quest for i in wanted if self.nodes[i].kind in "TO"}
+        self.ready = {
+            self.nodes[i].quest for i in wanted
+            if self.nodes[i].kind == "A" and self.w.dungeon_of.get(self.nodes[i].quest) == self.dungeon
+        } - turned_in
+        self.partial = {node.quest for i, node in enumerate(self.nodes) if node.kind == "D" and i not in wanted}
+        kept = {i: k for k, i in enumerate(sorted(wanted))}
+        door = len(kept)
+        self.after = [{kept[j] for j in self.after[i] if j in kept} | {door} for i in kept] + [set()]
+        self.nodes = [self.nodes[i] for i in kept] + [Node("L", places=[self._entrance(self.dungeon, ())])]
+        self.before_portal = {kept[i]: both for i, both in self.before_portal.items() if i in kept}
+        return kept
+
+    def _inside(self, node: Node) -> bool:
+        if node.kind == "D":
+            return node.dungeon == self.dungeon
+        return bool(node.places) and all(len(p[3]) > 3 and p[3][3] == self.dungeon for p in node.places)
 
     def _clear_the_area(self, escorts: list[tuple[int, int]]) -> bool:
         """An escort that leads away starts once the rest around its start is picked up and done, so nobody walks back.
@@ -1288,12 +1334,7 @@ class Guide:
     def _one_run(self) -> None:
         """Do everything a run needs before entering, and everything inside before leaving again, so there are only as
         many runs as the quests force."""
-        def inside(node: Node) -> bool:
-            if node.kind == "D":
-                return node.dungeon == self.dungeon
-            return bool(node.places) and all(len(p[3]) > 3 and p[3][3] == self.dungeon for p in node.places)
-
-        within = [inside(node) for node in self.nodes]
+        within = [self._inside(node) for node in self.nodes]
         # Twice the runs that must be over before this stop can be done, plus one when it is inside. A stop without a
         # place, such as an item to bring, is wherever the player is.
         state = [int(inside) for inside in within]
@@ -1479,7 +1520,10 @@ class Writer:
         while i < len(self.nodes):
             node = self.nodes[i]
             if node.kind == "L":
-                self.level_check(node, i)
+                if node.places:
+                    self.at_the_door(node)
+                else:
+                    self.level_check(node, i)
                 i += 1
             elif node.kind == "D":
                 j = i + 1
@@ -1527,6 +1571,26 @@ class Writer:
             if node.at:
                 return node.at
         return None
+
+    def at_the_door(self, node: Node) -> None:
+        """What to have in the log now, and what comes later."""
+        g, name = self.g, DUNGEONS[self.g.dungeon][0]
+        inside, later = [], []
+        for q in sorted(g.quests - g.ready, key=lambda q: (self.w.level(q), q)):
+            if self.w.dungeon_of.get(q) == g.dungeon and not any(n.quest == q and n.kind in "TO" for n in self.nodes):
+                starts = self.w.givers(q, "startedBy")
+                (inside if starts and all(s[3] is None for s in starts) else later).append(q)
+        lines = [f".goto {coords(node.at)}", f">>|cRXP_WARN_You're at {name}. These quests should be in your log:|r"]
+        ready = sorted(g.ready, key=lambda q: (bool(self.tags(q)), self.w.level(q), q))
+        lines += dict.fromkeys(f"*{self.name(q)}{self.only(q)}" for q in ready)
+        if inside:
+            lines.append("*You get these inside: " + ", ".join(dict.fromkeys(self.name(q) + self.only(q) for q in inside)))
+        if later:
+            lines.append("*These open after a visit: " + ", ".join(dict.fromkeys(self.name(q) + self.only(q) for q in later)))
+        self.steps.append(["step", *lines, "+Ready to go in"])
+
+    def only(self, q: int) -> str:
+        return f" ({'/'.join(self.tags(q))} only)" if self.tags(q) else ""
 
     def level_check(self, node: Node, i: int) -> None:
         at = self.next_spot(i)
@@ -1680,6 +1744,8 @@ class Writer:
                 use.append(source)
             if verb == "note":
                 extra.append("+Done, going there now")
+            elif goal["mixed"] and q in self.g.partial:
+                extra.append(f"+{title}: part {goal['index']} done")
             elif not goal["mixed"]:
                 done.append((q, goal["index"]))
             elif self.last_part_of(q) is n:  # log order isn't certain across kinds of objective: tick them off together
@@ -1913,9 +1979,9 @@ def audiences(w: World, quests: set[int], dungeon: int) -> dict[int, tuple[str, 
     return out
 
 
-def dungeon_guide(w: World, dungeon: int, quests: set[int]) -> tuple[Guide, list[int]]:
+def dungeon_guide(w: World, dungeon: int, quests: set[int], to_the_door: bool = False) -> tuple[Guide, list[int]]:
     spot = w.entrances[dungeon][4][1][1]
-    guide = Guide(w, quests, spot, dungeon)
+    guide = Guide(w, quests, spot, dungeon, to_the_door)
     guide.audience = audiences(w, guide.quests, dungeon)
     return guide, guide.build()
 
@@ -1934,7 +2000,7 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     """What level the dungeon's own quests need, so nobody runs it before all of them are open."""
     own = [q for q in guide.quests if w.dungeon_of.get(q) == guide.dungeon]
     levels = sorted(max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8) for q in own)
-    spots = [guide.nodes[i] for i in order if guide.nodes[i].at]
+    spots = [guide.nodes[i] for i in order if guide.nodes[i].at and guide.nodes[i].quest]
     first = next((n.at for n in [n for n in spots if not guide.tags(n.quest)] + spots), None)
     bring = [
         f"*Bring {clean(goal['item'])} for {clean(w.quests[q]['name'])}"
@@ -1990,8 +2056,11 @@ def make(job):
         lines = header(faction, name, "Forever Zone Leveling", subgroup(low), display, nxt)
         first = lead_step(w, guide)
     else:
-        guide, order = dungeon_guide(w, area, quests)
-        lines = header(faction, name, "Forever Dungeon Quests", subgroup(low), display)
+        guide, order = dungeon_guide(w, area, quests, kind == "prerequisite")
+        if guide.to_the_door and not guide.ready:
+            return None  # all of its quests start inside
+        group = "Forever Dungeon Prerequisites" if guide.to_the_door else "Forever Dungeon Quests"
+        lines = header(faction, name, group, subgroup(low), display)
         first = unlock_step(w, guide, order)
     steps = Writer(guide, order).write()
     if first:
@@ -2001,7 +2070,7 @@ def make(job):
         lines.append(step[0])
         lines += ["    " + line for line in step[1:]]
     stats = {
-        "quests": len(guide.quests), "steps": len(steps), "yards": round(length(order, guide.nodes)),
+        "quests": len({n.quest for n in guide.nodes if n.quest}), "steps": len(steps), "yards": round(length(order, guide.nodes)),
         "conditional": len(guide.outside),
         "left out": ", ".join(
             f"{q} {w.quests[q]['name']} ({'other choice' if w.exclusive(q) & guide.quests else 'no known place'})"
@@ -2091,12 +2160,14 @@ def main() -> int:
             low = min(max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8) for q in own)
             name = f"{low:02d} {title} quests ({letter})"
             jobs.append((faction, "dungeon", dungeon, quests, name, f"{title} (from level {low})", None, low))
+            name = f"{low:02d} {title} prerequisites ({letter})"
+            jobs.append((faction, "prerequisite", dungeon, quests, name, f"Before {title} (from level {low})", None, low))
     if args.only:
         jobs = [j for j in jobs if args.only.lower() in j[4].lower()]
 
     written = set()
     with concurrent.futures.ProcessPoolExecutor(max_workers=2) as pool:
-        for faction, kind, name, low, text, stats in pool.map(make, jobs):
+        for faction, kind, name, low, text, stats in filter(None, pool.map(make, jobs)):
             folder = GUIDES_DIR / faction.lower() / f"{kind}s"
             folder.mkdir(parents=True, exist_ok=True)
             path = folder / f"{slug(name[:-4])}.txt"
@@ -2105,7 +2176,7 @@ def main() -> int:
             print(f"{path.relative_to(ROOT)}: " + ", ".join(f"{k}: {v}" for k, v in stats.items()))
     if not args.only:
         for faction in ("horde", "alliance"):
-            for kind in ("zones", "dungeons"):
+            for kind in ("zones", "dungeons", "prerequisites"):
                 for path in (GUIDES_DIR / faction / kind).glob("*.txt"):
                     if path not in written:
                         path.unlink()

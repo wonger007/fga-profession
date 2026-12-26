@@ -1,0 +1,44 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 11-20
+<< Horde
+#name 15 Shadowfang Keep prerequisites (H)
+#displayname Before Shadowfang Keep (from level 15)
+
+step
+    .goto Undercity,53.74,54.46,0
+    >>|cRXP_WARN_The quests for Shadowfang Keep open between level 15 and 19. This guide picks them all up before you go in, so at level 19 one trip does the most|r
+    +Start collecting the quests
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step << Rogue
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    +The Horn of Xelthos: part 1 done
+    .target Veenix
+step
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    .accept 1013 >>Accept The Book of Ur
+    .target Keeper Bel'dugur
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    .accept 1014 >>Accept Arugal Must Die
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    .accept 1098 >>Accept Deathstalkers in Shadowfang
+    .target High Executor Hadrec
+step
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_You're at Shadowfang Keep. These quests should be in your log:|r
+    *Deathstalkers in Shadowfang
+    *The Book of Ur
+    *Arugal Must Die
+    *The Horn of Xelthos (Rogue only)
+    +Ready to go in

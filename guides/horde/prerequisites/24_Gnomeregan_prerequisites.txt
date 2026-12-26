@@ -1,0 +1,44 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 21-30
+<< Horde
+#name 24 Gnomeregan prerequisites (H)
+#displayname Before Gnomeregan (from level 24)
+
+step
+    .goto Orgrimmar,75.99,25.41,0
+    >>|cRXP_WARN_The quests for Gnomeregan open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .accept 2841 >>Accept Rig Wars
+    .target Nogg
+step
+    .goto Orgrimmar,75.49,25.36
+    >>Talk to |cRXP_FRIENDLY_Sovik|r
+    .accept 2842 >>Accept Chief Engineer Scooty
+    .target Sovik
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    .turnin 2842 >>Turn in Chief Engineer Scooty
+    .accept 2843 >>Accept Gnomer-gooooone!
+    .target Scooty
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r again (Gnomer-gooooone!)
+    .complete 2843,1
+    .target Scooty
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    .turnin 2843 >>Turn in Gnomer-gooooone!
+    .target Scooty
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_You're at Gnomeregan. These quests should be in your log:|r
+    *Rig Wars
+    *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
+    +Ready to go in

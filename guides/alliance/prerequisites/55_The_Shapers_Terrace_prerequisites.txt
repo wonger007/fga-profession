@@ -1,0 +1,20 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 51-60
+<< Alliance
+#name 55 The Shaper's Terrace prerequisites (A)
+#displayname Before The Shaper's Terrace (from level 55)
+
+step
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .accept 95924 >>Accept Panic at the Digsite
+    .accept 95925 >>Accept Mapping the Way Forward
+    .target Curator Thorius
+step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_You're at The Shaper's Terrace. These quests should be in your log:|r
+    *Panic at the Digsite
+    *Mapping the Way Forward
+    +Ready to go in

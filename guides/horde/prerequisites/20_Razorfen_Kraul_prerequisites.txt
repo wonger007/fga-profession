@@ -1,0 +1,92 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 11-20
+<< Horde
+#name 20 Razorfen Kraul prerequisites (H)
+#displayname Before Razorfen Kraul (from level 20)
+
+step
+    .goto Undercity,48.82,69.28,0
+    >>|cRXP_WARN_The quests for Razorfen Kraul open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 1109 >>Accept Going, Going, Guano!
+    .target Master Apothecary Faranell
+step
+    .goto Thunder Bluff,35.97,59.92
+    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
+    .accept 1102 >>Accept A Vengeful Fate
+    .target Auld Stonespire
+step << Warrior
+    .goto The Barrens,44.67,59.42
+    >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r
+    .accept 1824 >>Accept Trial at the Field of Giants << Warrior
+    .target Ruga Ragetotem
+step << Warrior
+    .goto The Barrens,43.74,71.06
+    >>Kill |cRXP_ENEMY_Silithid Grub|r, |cRXP_ENEMY_Silithid Swarmer|r or |cRXP_ENEMY_Silithid Creeper|r. Loot |cRXP_LOOT_Twitching Antenna|r (Trial at the Field of Giants)
+    .complete 1824,1
+    .mob Silithid Grub
+    .mob Silithid Swarmer
+    .mob Silithid Creeper
+step << Warrior
+    .goto The Barrens,44.67,59.42
+    >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r
+    .turnin 1824 >>Turn in Trial at the Field of Giants << Warrior
+    .target Ruga Ragetotem
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1221 >>Accept Blueleaf Tubers
+    .target Mebok Mizzyrix
+step
+    .goto The Barrens,62.33,37.62
+    >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
+    .complete 1221,3
+    .complete 1221,2
+step << Warrior
+    .goto The Barrens,57.23,30.34
+    >>Talk to |cRXP_FRIENDLY_Thun'grim Firegaze|r
+    .accept 1838 >>Accept Brutal Armor << Warrior
+    .target Thun'grim Firegaze
+step << Warrior
+    .goto Orgrimmar,37.96,37.73,0
+    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
+    .complete 1838,3
+step << Shaman
+    .goto Orgrimmar,37.96,37.73
+    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
+    .accept 1531 >>Accept Call of Air << Shaman
+    .target Searn Firewarder
+step << Warrior
+    .goto Stonetalon Mountains,73.30,60.53
+    >>Kill |cRXP_ENEMY_Windshear Digger|r, |cRXP_ENEMY_Windshear Overlord|r or |cRXP_ENEMY_Windshear Geomancer|r. Loot |cRXP_LOOT_Smoky Iron Ingot|r (Brutal Armor)
+    .complete 1838,1
+    .mob Windshear Digger
+    .mob Windshear Overlord
+    .mob Windshear Geomancer
+step << Warrior
+    .goto Hillsbrad Foothills,29.67,54.99
+    >>Kill |cRXP_ENEMY_Hillsbrad Miner|r. Loot |cRXP_LOOT_Powdered Azurite|r (Brutal Armor)
+    .complete 1838,2
+    .mob Hillsbrad Miner
+step << Shaman
+    .goto Thousand Needles,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 1531 >>Turn in Call of Air << Shaman
+    .accept 79360 >>Accept Elemental Aid << Shaman
+    .target Prate Cloudseer
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_You're at Razorfen Kraul. These quests should be in your log:|r
+    *Blueleaf Tubers
+    *Going, Going, Guano!
+    *A Vengeful Fate
+    *Brutal Armor (Warrior only)
+    *Elemental Aid (Shaman only)
+    *You get these inside: Willix the Importer
+    +Ready to go in

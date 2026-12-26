@@ -1,0 +1,85 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 21-30
+<< Horde
+#name 25 City of Dalaran prerequisites (H)
+#displayname Before City of Dalaran (from level 25)
+
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
+    .accept 96986 >>Accept The Grave Knight
+    .target Melisara
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    .accept 544 >>Accept Prison Break In
+    .accept 93680 >>Accept Key to the City
+    .target Magus Wordeen Voidglare
+step
+    .goto Alterac Mountains,20.34,86.40
+    >>Kill |cRXP_ENEMY_Alina|r. Loot |cRXP_LOOT_Bloodstone Shard|r (Prison Break In)
+    >>Kill |cRXP_ENEMY_Dermot|r. Loot |cRXP_LOOT_Bloodstone Wedge|r (Prison Break In)
+    .complete 544,3
+    .complete 544,1
+    .mob Alina
+    .mob Dermot
+step
+    .goto Alterac Mountains,16.58,89.03
+    >>Kill |cRXP_ENEMY_Kegan Darkmar|r. Loot |cRXP_LOOT_Bloodstone Oval|r (Prison Break In)
+    >>Open |cRXP_PICK_Warden's Footlocker|r. Loot |cRXP_LOOT_Grimy Key|r (Key to the City)
+    .complete 544,4
+    .complete 93680,1
+    .mob Kegan Darkmar
+step
+    .goto Alterac Mountains,20.16,84.28
+    >>Kill |cRXP_ENEMY_Ricter|r. Loot |cRXP_LOOT_Bloodstone Marble|r (Prison Break In)
+    .complete 544,2
+    .mob Ricter
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    .turnin 544 >>Turn in Prison Break In
+    .turnin 93680 >>Turn in Key to the City
+    .accept 545 >>Accept Dalaran Patrols
+    .target Magus Wordeen Voidglare
+step
+    .goto Alterac Mountains,25.10,57.50
+    >>Kill |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
+    >>Kill |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
+    .complete 545,1
+    .complete 545,2
+    .mob Dalaran Summoner
+    .mob Elemental Slave
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    .turnin 545 >>Turn in Dalaran Patrols
+    .accept 92434 >>Accept Blood in the Streets
+    .target Magus Wordeen Voidglare
+step
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    .accept 96988 >>Accept Source of Power
+    .target Doctor Martin Felben
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r or do what the quest asks there (Blood in the Streets)
+    .complete 92434,1
+    .use 279469
+    .target Image of Archmage Modera
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .turnin 92434 >>Turn in Blood in the Streets
+    .accept 96984 >>Accept Heart of Disruption
+    .target Image of Archmage Modera
+step
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_You're at City of Dalaran. These quests should be in your log:|r
+    *Heart of Disruption
+    *The Grave Knight
+    *Source of Power
+    *You get these inside: Opportunistic Education
+    +Ready to go in

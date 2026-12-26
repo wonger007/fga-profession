@@ -90,7 +90,7 @@ VALID_SKILLS = {
 }
 
 # Folders of generated questing guides, whose quests must run accept -> objectives -> turn in.
-ROUTED = ("zones", "dungeons")
+ROUTED = ("zones", "dungeons", "prerequisites")
 
 ARGUMENTS = {
     ".accept": r"\d+ >>.+",

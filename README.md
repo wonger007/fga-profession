@@ -62,13 +62,16 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
      Zones_Alliance.lua
      Dungeons_Horde.lua
      Dungeons_Alliance.lua
+     Prerequisites_Horde.lua
+     Prerequisites_Alliance.lua
    ```
-3. Restart WoW (or run `/reload` if the folder already existed), ensure **RestedXP Guides - Forever Professions** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
+3. Restart WoW (or run `/reload` if the folder already existed), ensure **RestedXP Guides - Forever Professions** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests**, **Forever Dungeon Prerequisites** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
 
 ### Zone leveling and dungeon quests
 
 - **Forever Zone Leveling** has one guide for each zone and capital where your faction has at least five quests. It picks up quests together, does objectives that are close together in one go, and turns in together. Higher-level quests wait behind a level check instead of sending you out too early.
 - **Forever Dungeon Quests** has one guide per dungeon with all its quests and every quest you must do first, wherever it starts. It collects everything before you go in, so you only go back when a quest is unlocked by finishing another one. In the zone guides, a note marks each quest that a dungeon needs.
+- **Forever Dungeon Prerequisites** has one guide per dungeon that gets you ready and stops at the door: every quest you can pick up beforehand is in your log, and objectives outside the instance are done. Its last step lists the quests you should have, the ones you get inside and the ones that open after a visit. Dungeons whose quests all start inside have none (The Hall of Thanes for the Horde, Ruins of Lordaeron for the Alliance).
 
 A zone guide stays in its zone where it can: its first step lists quests to bring from elsewhere, and quests that end elsewhere say who takes them. You turn those in when you get there. Steps for quests you didn't pick up skip themselves.
 
@@ -128,7 +131,7 @@ Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RX
 4. Copy the updated `RXPGuides_ForeverProfessions/` folder to `Interface/AddOns/` (or `/reload` if symlinked).
 
 #### 4. When quest data changes
-The files in `guides/*/zones/` and `guides/*/dungeons/` are generated: don't edit them by hand. Quest facts (IDs, places, prerequisites) come from [QuestieDB](https://github.com/Questie/QuestieDB), which is read as text and not copied into this repository.
+The files in `guides/*/zones/`, `guides/*/dungeons/` and `guides/*/prerequisites/` are generated: don't edit them by hand. Quest facts (IDs, places, prerequisites) come from [QuestieDB](https://github.com/Questie/QuestieDB), which is read as text and not copied into this repository.
 1. Get or update a QuestieDB checkout outside this repository.
 2. Raise `VERSION` in `scripts/generate_quest_guides.py`, which becomes `#version` in every generated guide.
 3. Generate (about a minute), then rebuild and validate:

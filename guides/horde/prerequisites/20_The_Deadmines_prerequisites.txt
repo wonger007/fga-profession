@@ -1,0 +1,95 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 11-20
+<< Horde
+#name 20 The Deadmines prerequisites (H)
+#displayname Before The Deadmines (from level 20)
+
+step << Undead Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
+    .accept 91858 >>Accept Diplomatic Incident << Undead Paladin
+    .target Danitha Morr
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
+    .turnin 91858 >>Turn in Diplomatic Incident << Undead Paladin
+    .accept 91859 >>Accept A Curious Pair << Undead Paladin
+    .target Trevan Rol
+step << Undead Paladin
+    .goto Silverpine Forest,45.81,41.88
+    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r
+    .turnin 91859 >>Turn in A Curious Pair << Undead Paladin
+    .accept 91860 >>Accept A Grim Fate << Undead Paladin
+    .target Deathguard Baldren
+step << Undead Paladin
+    .goto Silverpine Forest,65.02,34.10
+    >>Go to |cRXP_PICK_Charred Remains|r and do what the quest asks (A Grim Fate)
+    .complete 91860,1
+step << Undead Paladin
+    .goto Silverpine Forest,65.02,34.10
+    >>Click |cRXP_PICK_Charred Remains|r
+    .turnin 91860 >>Turn in A Grim Fate << Undead Paladin
+    .accept 91861 >>Accept Into Fenris Keep << Undead Paladin
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    .turnin 91861 >>Turn in Into Fenris Keep << Undead Paladin
+    .accept 91862 >>Accept Lumina Windsinger << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.71,24.03
+    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Bruiser|r. Loot |cRXP_LOOT_Fenris Isle Key|r (Lumina Windsinger)
+    .complete 91862,1
+    .mob Raging Rot Hide
+    .mob Rot Hide Savage
+    .mob Rot Hide Bruiser
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    .turnin 91862 >>Turn in Lumina Windsinger << Undead Paladin
+    .accept 96204 >>Accept The Windshaper's Wrath << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.70,29.70
+    >>Escort Lumina Windsinger to safety (The Windshaper's Wrath)
+    +The Windshaper's Wrath: part 2 done
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Windshaper's Wrath)
+    .complete 96204,1
+    .complete 96204,2
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    .turnin 96204 >>Turn in The Windshaper's Wrath << Undead Paladin
+    .accept 95034 >>Accept The Debt << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Debt)
+    .complete 95034,1
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    .turnin 95034 >>Turn in The Debt << Undead Paladin
+    .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
+    .complete 95036,3
+step << Undead Paladin
+    .goto Ashenvale,11.84,34.47
+    >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Ulric Frostveil|r. You may have to buy it or do something for it (A Moon-Kissed Blade)
+    .complete 95036,4
+    .target Ulric Frostveil
+step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_You're at The Deadmines. These quests should be in your log:|r
+    *A Moon-Kissed Blade (Undead Paladin only)
+    +Ready to go in

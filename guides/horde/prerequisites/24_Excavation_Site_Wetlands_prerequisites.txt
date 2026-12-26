@@ -1,0 +1,32 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 21-30
+<< Horde
+#name 24 Excavation Site: Wetlands prerequisites (H)
+#displayname Before Excavation Site: Wetlands (from level 24)
+
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
+    .accept 95697 >>Accept Changing Tastes
+    .target Borstan
+step
+    .goto Arathi Highlands,74.54,35.64
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    .accept 95663 >>Accept Dragonmaw Rumors
+    .target Zaruk
+step
+    .goto Wetlands,51.48,59.30
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
+    .turnin 95663 >>Turn in Dragonmaw Rumors
+    .accept 95682 >>Accept Open the Maw
+    .target Deathstalker Agent
+step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_You're at Excavation Site: Wetlands. These quests should be in your log:|r
+    *Open the Maw
+    *Changing Tastes
+    *You get these inside: Elder Knowledge
+    *These open after a visit: Earthen Echo
+    +Ready to go in

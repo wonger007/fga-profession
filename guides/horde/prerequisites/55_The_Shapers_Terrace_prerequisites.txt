@@ -1,0 +1,30 @@
+#forever
+#version 1
+#group Forever Dungeon Prerequisites
+#subgroup Level 51-60
+<< Horde
+#name 55 The Shaper's Terrace prerequisites (H)
+#displayname Before The Shaper's Terrace (from level 55)
+
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 95926 >>Accept The Dark Crystal
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .accept 97049 >>Accept Essence of Seeping Slimes
+    .target Chemist Fuely
+step
+    .goto Mulgore,34.97,22.08
+    >>Talk to |cRXP_FRIENDLY_Mayena Earthseeker|r
+    .accept 95928 >>Accept Crystalline Elements
+    .target Mayena Earthseeker
+step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_You're at The Shaper's Terrace. These quests should be in your log:|r
+    *The Dark Crystal
+    *Crystalline Elements
+    *Essence of Seeping Slimes
+    +Ready to go in
