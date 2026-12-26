@@ -92,6 +92,15 @@ VALID_SKILLS = {
 # Folders of generated questing guides, whose quests must run accept -> objectives -> turn in.
 ROUTED = ("zones", "dungeons")
 
+ARGUMENTS = {
+    ".accept": r"\d+ >>.+",
+    ".complete": r"\d+,[1-9]\d*",
+    ".turnin": r"(\d+|-\d+,1) >>.+",
+    ".xp": r"[1-9]\d?",
+    ".isOnQuest": r"\d+(,\d+)*",
+    ".isQuestTurnedIn": r"\d+(,\d+)*",
+}
+
 AUTOCOMPLETE_CMDS = (
     ".skill ",
     ".maxskill ",
@@ -143,6 +152,9 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
         lines = [line.strip() for line in step.splitlines()]
         brought = {int(q) for line in lines if line.startswith(".isOnQuest ") for q in re.findall(r"\d+", line)}
         for line in lines:
+            for command, form in ARGUMENTS.items():
+                if line.startswith(command + " ") and not re.fullmatch(form, line[len(command) + 1 :]):
+                    errors.append(f"{path}: step {idx}: malformed {line!r}")
             match = re.match(r"\.(accept|complete|turnin) (\d+)", line)
             if not match:
                 continue
