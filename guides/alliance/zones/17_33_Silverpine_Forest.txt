@@ -1,0 +1,103 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-20
+<< Alliance
+#name 17-33 Silverpine Forest (A)
+#displayname 17-33 Silverpine Forest
+#next 30-53 Alterac Mountains (A)
+
+step
+    .goto Silverpine Forest,63.50,63.20,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *An Alarming Request: from Emissary Jacques in Hillsbrad Foothills
+    +On my way
+step
+    .goto Silverpine Forest,43.40,41.20
+    >>Click |cRXP_PICK_Arcane Secrets|r
+    .accept 79096 >>Accept Ataeric: On Arcane Curiosities
+step
+    .goto Silverpine Forest,43.40,41.20
+    >>Open |cRXP_PICK_Arcane Secrets|r. Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (Ataeric: On Arcane Curiosities)
+    *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79096,1
+step
+    .goto Silverpine Forest,58.66,71.29
+    >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r until you get |cRXP_LOOT_Note Scrap|r, then use it to start the quest
+    .mob Ravenclaw Guardian
+    .mob Ravenclaw Drudger
+    .collect 271343,1,95884
+    .use 271343
+    .accept 95884 >>Accept The Offering Stone
+step
+    .goto Silverpine Forest,58.66,71.29
+    >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Note Scrap|r (The Offering Stone)
+    .complete 95884,1
+    .mob Ravenclaw Guardian
+    .mob Ravenclaw Drudger
+step
+    .goto Silverpine Forest,58.12,69.77
+    >>Click |cRXP_PICK_Offering Stone|r
+    .turnin 95884 >>Turn in The Offering Stone
+    .accept 95883 >>Accept The Tortured Soul
+step
+    .goto Silverpine Forest,58.66,71.29
+    >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Tortured Soul|r (The Tortured Soul)
+    .complete 95883,1
+    .mob Ravenclaw Guardian
+    .mob Ravenclaw Drudger
+step
+    .goto Silverpine Forest,58.12,69.77
+    >>Click |cRXP_PICK_Offering Stone|r
+    .turnin 95883 >>Turn in The Tortured Soul
+    .accept 95885 >>Accept The Offering of Blood
+step
+    .goto Silverpine Forest,58.12,69.77
+    >>Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
+    >>Kill |cRXP_ENEMY_Tortured Soul|r (The Offering of Blood)
+    .complete 95885,1
+    .complete 95885,2
+    .use 210713
+    .mob Tortured Soul
+step
+    .goto Silverpine Forest,58.12,69.77
+    >>Click |cRXP_PICK_Offering Stone|r
+    .turnin 95885 >>Turn in The Offering of Blood
+step
+    .goto Silverpine Forest,63.50,63.20
+    >>Click |cRXP_PICK_Dalaran Digest|r
+    .accept 78127 >>Accept The Dalaran Digest
+step
+    .goto Silverpine Forest,63.50,63.20
+    >>Open |cRXP_PICK_Dalaran Digest|r. Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (The Dalaran Digest)
+    *The Dalaran Digest: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78127,1
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .turnin -92432,1 >>Turn in An Alarming Request if you have it
+    .target Image of Archmage Modera
+    .isOnQuest 92432
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .accept 92457 >>Accept Starving Arcane
+    .target Image of Archmage Modera
+    *Starving Arcane: done inside City of Dalaran. Pick it up now, finish it with a group
+    *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 92432
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .accept 92458 >>Accept Heart of Disruption
+    .target Image of Archmage Modera
+    *Heart of Disruption: done inside City of Dalaran. Pick it up now, finish it with a group
+    *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 92432
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .accept 92459 >>Accept Friend of the Kirin Tor
+    .target Image of Archmage Modera
+    *Friend of the Kirin Tor: keep it, you turn it in when you go to Archmage Celindra in Alterac Mountains
+    .isQuestTurnedIn 92458

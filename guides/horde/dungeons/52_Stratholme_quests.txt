@@ -36,21 +36,14 @@ step
     .accept 6022 >>Accept To Kill With Purpose
     .target Nathanos Blightcaller
 step
-    .goto Eastern Plaguelands,5.16,35.57
-    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .accept 5542 >>Accept Demon Dogs
-    .accept 5543 >>Accept Blood Tinged Skies
-    .accept 5544 >>Accept Carrion Grubbage
-    .target Tirion Fordring
+    .goto Tirisfal Glades,22.09,44.66,0
+    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where (To Kill With Purpose)
+    .complete 6022,1
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
     .accept 97178 >>Accept Ott of Tarren Mill << Paladin
     .target Danitha Morr
-step
-    .goto Western Plaguelands,70.22,73.71,0
-    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where (To Kill With Purpose)
-    .complete 6022,1
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -59,9 +52,9 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
     >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
-    >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     .complete 5382,1
     .complete 5382,2
     .complete 5382,3
@@ -102,11 +95,6 @@ step
     .accept 5461 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
 step
-    .goto Eastern Plaguelands,13.19,67.12
-    >>Kill |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
-    .complete 5542,1
-    .mob Plaguehound Runt
-step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
     .turnin 6022 >>Turn in To Kill With Purpose
@@ -114,66 +102,76 @@ step
     .accept 6133 >>Accept The Ranger Lord's Behest
     .target Nathanos Blightcaller
 step
-    .goto Eastern Plaguelands,24.71,57.47
-    >>Kill |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
-    .complete 5543,1
-    .mob Plaguebat
-step
-    .goto Eastern Plaguelands,43.46,51.71
-    >>Kill |cRXP_ENEMY_Noxious Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,1
-    .mob Noxious Plaguebat
-step
-    .goto Eastern Plaguelands,48.06,49.08
-    >>Kill |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
-    .complete 5542,2
-    .mob Plaguehound
-step
-    .goto Eastern Plaguelands,50.97,45.73
-    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
-    .complete 5544,1
-    .mob Carrion Grub
-step
-    .goto Eastern Plaguelands,44.45,28.28
-    >>Kill |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
-    .complete 5542,3
-    .mob Frenzied Plaguehound
-step
-    .goto Eastern Plaguelands,44.66,18.62
-    >>Kill |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,2
-    .mob Monstrous Plaguebat
-step
-    .goto Eastern Plaguelands,46.74,13.01
-    >>Kill |cRXP_ENEMY_Pathstrider|r (The Ranger Lord's Behest)
-    >>Kill |cRXP_ENEMY_Woodsman|r (The Ranger Lord's Behest)
-    >>Kill |cRXP_ENEMY_Ranger|r (The Ranger Lord's Behest)
-    >>Open |cRXP_PICK_Quel'Thalas Registry|r. Loot |cRXP_LOOT_Quel'Thalas Registry|r (The Ranger Lord's Behest)
-    .complete 6133,1
-    .complete 6133,2
-    .complete 6133,3
-    .complete 6133,4
-    .mob Pathstrider
-    .mob Woodsman
-    .mob Ranger
-step << Paladin
-    .goto Eastern Plaguelands,26.11,11.30
-    >>Talk to |cRXP_FRIENDLY_Anthion Harmon|r
-    .accept 97413 >>Accept Anthion's Parting Words << Paladin
-    .target Anthion Harmon
-    *Only if you have done The Challenge (9015)
-    .isQuestTurnedIn 9015
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .accept 5542 >>Accept Demon Dogs
+    .accept 5543 >>Accept Blood Tinged Skies
+    .accept 5544 >>Accept Carrion Grubbage
+    .target Tirion Fordring
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r
     .turnin 5281 >>Turn in The Restless Souls
     .accept 5282 >>Accept The Restless Souls
     .target Egan
+step << Paladin
+    .goto Eastern Plaguelands,27.47,23.15
+    >>Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
+    .complete 84319,1
+    .mob Stitched Horror
+step
+    .goto Eastern Plaguelands,45.27,12.70
+    >>Open |cRXP_PICK_Quel'Thalas Registry|r. Loot |cRXP_LOOT_Quel'Thalas Registry|r (The Ranger Lord's Behest)
+    >>Kill |cRXP_ENEMY_Ranger|r (The Ranger Lord's Behest)
+    >>Kill |cRXP_ENEMY_Woodsman|r (The Ranger Lord's Behest)
+    >>Kill |cRXP_ENEMY_Pathstrider|r (The Ranger Lord's Behest)
+    .complete 6133,1
+    .complete 6133,2
+    .complete 6133,3
+    .complete 6133,4
+    .mob Ranger
+    .mob Woodsman
+    .mob Pathstrider
+step
+    .goto Eastern Plaguelands,44.66,18.62
+    >>Kill |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,2
+    .mob Monstrous Plaguebat
+step
+    .goto Eastern Plaguelands,44.45,28.28
+    >>Kill |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
+    .complete 5542,3
+    .mob Frenzied Plaguehound
+step
+    .goto Eastern Plaguelands,50.97,45.73
+    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
+    .complete 5544,1
+    .mob Carrion Grub
+step
+    .goto Eastern Plaguelands,48.06,49.08
+    >>Kill |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
+    .complete 5542,2
+    .mob Plaguehound
+step
+    .goto Eastern Plaguelands,43.46,51.71
+    >>Kill |cRXP_ENEMY_Noxious Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,1
+    .mob Noxious Plaguebat
+step
+    .goto Eastern Plaguelands,24.71,57.47
+    >>Kill |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
+    .complete 5543,1
+    .mob Plaguebat
+step
+    .goto Eastern Plaguelands,17.81,56.01
+    >>Kill |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
+    .complete 5542,1
+    .mob Plaguehound Runt
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5542 >>Turn in Demon Dogs
     .turnin 5543 >>Turn in Blood Tinged Skies
+    .turnin 5542 >>Turn in Demon Dogs
     .turnin 5544 >>Turn in Carrion Grubbage
     .accept 5742 >>Accept Redemption
     .target Tirion Fordring
@@ -202,30 +200,38 @@ step
     .complete 5781,1
     .mob Mercutio Filthgorger
 step
-    .goto Eastern Plaguelands,26.08,59.03
-    >>Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
-    .complete 6135,1
-    .mob Duskwing
-step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .turnin 5781 >>Turn in Of Forgotten Memories
     .accept 5845 >>Accept Of Lost Honor
     .target Tirion Fordring
 step
-    .goto Eastern Plaguelands,62.53,26.81
-    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
-    .complete 5845,1
-step
     .goto Eastern Plaguelands,47.69,24.87
     >>Kill |cRXP_ENEMY_Borelgore|r (elite, bring help) (The Corpulent One)
     .complete 6136,1
     .mob Borelgore
+step
+    .goto Eastern Plaguelands,62.53,26.81
+    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
+    .complete 5845,1
 step << Paladin
-    .goto Eastern Plaguelands,27.47,23.15
-    >>Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
-    .complete 84319,1
-    .mob Stitched Horror
+    .goto Eastern Plaguelands,53.44,58.53
+    >>Talk to |cRXP_FRIENDLY_Orthas|r
+    .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
+    .accept 84330 >>Accept A Wee Bit O' Necromancy << Paladin
+    .target Orthas
+step
+    .goto Eastern Plaguelands,26.08,59.03
+    >>Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
+    .complete 6135,1
+    .mob Duskwing
+step
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin 6135 >>Turn in Duskwing, Oh How I Hate Thee...
+    .turnin 6136 >>Turn in The Corpulent One
+    .accept 6163 >>Accept Ramstein
+    .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -254,28 +260,24 @@ step
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
     .accept 5462 >>Accept The Dying, Ras Frostwhisper
     .target Magistrate Marduke
-step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin 6135 >>Turn in Duskwing, Oh How I Hate Thee...
-    .turnin 6136 >>Turn in The Corpulent One
-    .accept 6163 >>Accept Ramstein
-    .target Nathanos Blightcaller
 step << Paladin
-    .goto Eastern Plaguelands,25.63,66.91
-    >>Open |cRXP_PICK_Arthas' Tears|r. Loot |cRXP_LOOT_Arthas' Tears|r (Collection of Goods)
+    .goto Eastern Plaguelands,71.63,50.09,0
+    >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
     .complete 97179,2
-step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
-    >>Talk to |cRXP_FRIENDLY_Orthas|r
-    .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
-    .accept 84330 >>Accept A Wee Bit O' Necromancy << Paladin
-    .target Orthas
 step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .accept 5214 >>Accept The Great Ezra Grimm
-    .target Smokey LaRue
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .accept 5251 >>Accept The Archivist
+    .target Duke Nicholas Zverenhoff
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .accept 5212 >>Accept The Flesh Does Not Lie
+    .target Betina Bigglezink
+step << Paladin
+    .goto Eastern Plaguelands,71.89,48.29,0
+    >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
+    .complete 97179,3
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
@@ -284,56 +286,18 @@ step
     .accept 5463 >>Accept Menethil's Gift
     .target Leonid Barthalomew the Revered
 step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5212 >>Accept The Flesh Does Not Lie
-    .target Betina Bigglezink
-step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .accept 5251 >>Accept The Archivist
-    .target Duke Nicholas Zverenhoff
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    .accept 5214 >>Accept The Great Ezra Grimm
+    .target Smokey LaRue
 step << Paladin
-    .goto Searing Gorge,34.80,85.30,0
-    >>Get |cRXP_LOOT_Runecloth|r. Check the quest log for where (Collection of Goods)
-    .complete 97179,3
-step << Paladin
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Kill |cRXP_ENEMY_The Beast|r. Loot |cRXP_LOOT_Lightforge Spaulders|r (Anthion's Parting Words)
-    .complete 97413,3
-    .mob The Beast
-    .isOnQuest 97413
-step
-    .goto Stranglethorn Vale,28.52,75.86
-    >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
-    .accept 83934 >>Accept Show Me the Money!
-    .target Pix Xizzix
-step << Paladin
-    .goto Orgrimmar,34.96,38.26,0
-    >>Get |cRXP_LOOT_Arcanite Bar|r. Check the quest log for where (Collection of Goods)
+    .goto 2482,68.50,47.75,0
+    >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     .complete 97179,4
-step << Paladin
-    .goto Orgrimmar,34.96,38.26
-    >>Talk to |cRXP_FRIENDLY_Mokvar|r
-    .accept 97411 >>Accept An Earnest Proposition << Paladin
-    .target Mokvar
-step << Paladin
-    .goto Orgrimmar,34.96,38.26
-    >>Talk to |cRXP_FRIENDLY_Mokvar|r
-    .accept 97412 >>Accept Just Compensation << Paladin
-    .target Mokvar
-    *Only if you have done Return to Mokvar (8978, starts in Tanaris)
-    .isQuestTurnedIn 8978
-step << Paladin
-    .goto Silithus,62.88,24.07
-    >>Kill |cRXP_ENEMY_Stonelash Scorpid|r or |cRXP_ENEMY_Sand Skitterer|r. Loot |cRXP_LOOT_Silithus Venom Sample|r (An Earnest Proposition)
-    .complete 97411,1
-    .mob Stonelash Scorpid
-    .mob Sand Skitterer
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99004 >>Accept The Weight of the World << Hunter/Mage/Druid
     .accept 98979 >>Accept The Weight of the World << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step << Paladin/Priest/Rogue
@@ -345,19 +309,19 @@ step << Shaman/Warlock/Warrior
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .accept 98981 >>Accept The Weight of the World << Warrior/Shaman/Warlock
     .target Loren Ravenlock
-step << Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75,0
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
-    .complete 98981,1
 step << Druid/Hunter/Mage
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 99004 >>Accept The Weight of the World << Hunter/Mage/Druid
-    .target Loren Ravenlock
-step << Druid/Hunter/Mage
-    .goto Eastern Plaguelands,26.52,10.36,0
+    .goto Stranglethorn Vale,28.52,75.86,0
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
     .complete 99004,1
+step
+    .goto Stranglethorn Vale,28.52,75.86
+    >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
+    .accept 83934 >>Accept Show Me the Money!
+    .target Pix Xizzix
+step << Shaman/Warlock/Warrior
+    .goto Eastern Plaguelands,26.52,10.36,0
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
+    .complete 98981,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -390,7 +354,7 @@ step
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
     >>Kill |cRXP_ENEMY_Archivist Galford|r (The Archivist)
     >>Go to |cRXP_PICK_Scarlet Archive|r and do what the quest asks (The Archivist)
-    >>Talk to |cRXP_FRIENDLY_Restless Soul|r or do what the quest asks there (The Restless Souls)
+    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
     >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Kill |cRXP_ENEMY_Ramstein the Gorger|r. Loot |cRXP_LOOT_Head of Ramstein the Gorger|r (Ramstein)
     >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
@@ -410,59 +374,43 @@ step
     .mob Ezra Grimm
     .mob Archivist Galford
     .mob Ramstein the Gorger
-    .target Restless Soul
 step << Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Maleki the Pallid|r. Loot |cRXP_LOOT_Necrotic Runestone|r (A Wee Bit O' Necromancy)
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
-    >>Kill |cRXP_ENEMY_Rockwing Gargoyle|r, |cRXP_ENEMY_Rockwing Screecher|r or |cRXP_ENEMY_Risen Warrior|r. Loot |cRXP_LOOT_Lightforge Bracers|r (An Earnest Proposition)
     .complete 84330,1
     .complete 97179,1
-    .complete 97411,2
     .mob Maleki the Pallid
-    .mob Rockwing Gargoyle
-    .mob Rockwing Screecher
-    .mob Risen Warrior
-step << Paladin
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Still inside Stratholme|r
-    >>Kill |cRXP_ENEMY_Rockwing Gargoyle|r, |cRXP_ENEMY_Rockwing Screecher|r or |cRXP_ENEMY_Crimson Guardsman|r. Loot |cRXP_LOOT_Lightforge Belt|r (Just Compensation)
-    >>Kill |cRXP_ENEMY_Timmy the Cruel|r. Loot |cRXP_LOOT_Lightforge Gauntlets|r (Just Compensation)
-    .complete 97412,1
-    .complete 97412,2
-    .mob Rockwing Gargoyle
-    .mob Rockwing Screecher
-    .mob Crimson Guardsman
-    .mob Timmy the Cruel
-    .isOnQuest 97412
-step << Paladin
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Still inside Stratholme|r
-    >>Kill |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Lightforge Boots|r (Anthion's Parting Words)
-    >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Lightforge Legplates|r (Anthion's Parting Words)
-    .complete 97413,1
-    .complete 97413,2
-    .mob Balnazzar
-    .mob Baron Rivendare
-    .isOnQuest 97413
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
+    .complete 98979,2
     .complete 98979,3
+    .mob Grand Crusader Dathrohan
+    .mob Balnazzar
     .mob Baron Rivendare
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
+    .complete 98981,2
     .complete 98981,3
+    .mob Grand Crusader Dathrohan
+    .mob Balnazzar
     .mob Baron Rivendare
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
+    .complete 99004,2
     .complete 99004,3
+    .mob Grand Crusader Dathrohan
+    .mob Balnazzar
     .mob Baron Rivendare
 step
     .goto Eastern Plaguelands,11.36,26.60
@@ -496,6 +444,11 @@ step
     .accept 5213 >>Accept The Active Agent
     .target Betina Bigglezink
 step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin 5243 >>Turn in Houses of the Holy
+    .target Leonid Barthalomew the Revered
+step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
     .turnin 5214 >>Turn in The Great Ezra Grimm
@@ -514,16 +467,6 @@ step
     >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
     .complete 5213,1
 step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .turnin 5243 >>Turn in Houses of the Holy
-    .target Leonid Barthalomew the Revered
-step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .turnin 5213 >>Turn in The Active Agent
-    .target Betina Bigglezink
-step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5262 >>Turn in The Truth Comes Crashing Down
@@ -536,59 +479,29 @@ step
     .complete 5263,1
     .mob Baron Rivendare
 step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .turnin 5213 >>Turn in The Active Agent
+    .target Betina Bigglezink
+step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5263 >>Turn in Above and Beyond
     .target Duke Nicholas Zverenhoff
-step << Paladin/Priest/Rogue
-    .goto Eastern Plaguelands,76.71,73.11
-    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
-    .complete 98979,2
-    .mob Grand Crusader Dathrohan
-    .mob Balnazzar
-step << Shaman/Warlock/Warrior
-    .goto Eastern Plaguelands,76.71,73.11
-    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
-    .complete 98981,2
-    .mob Grand Crusader Dathrohan
-    .mob Balnazzar
-step << Druid/Hunter/Mage
-    .goto Eastern Plaguelands,76.71,73.11
-    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
-    .complete 99004,2
-    .mob Grand Crusader Dathrohan
-    .mob Balnazzar
 step << Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
     .turnin 97179 >>Turn in Collection of Goods << Paladin
     .target Ott
-step << Paladin
-    .goto Orgrimmar,34.96,38.26
-    >>Talk to |cRXP_FRIENDLY_Mokvar|r
-    .turnin 97411 >>Turn in An Earnest Proposition << Paladin
-    .target Mokvar
-step << Paladin
-    .goto Orgrimmar,34.96,38.26
-    >>Talk to |cRXP_FRIENDLY_Mokvar|r
-    .turnin 97412 >>Turn in Just Compensation << Paladin
-    .target Mokvar
-    .isOnQuest 97412
-step << Paladin
-    .goto Orgrimmar,34.96,38.26
-    >>Talk to |cRXP_FRIENDLY_Mokvar|r
-    .turnin 97413 >>Turn in Anthion's Parting Words << Paladin
-    .target Mokvar
-    .isOnQuest 97413
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
+    .turnin 98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest
+    .turnin 99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step
     .goto Stranglethorn Vale,28.52,75.86
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
     .turnin 83934 >>Turn in Show Me the Money!
     .target Pix Xizzix
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest
-    .turnin 98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
-    .turnin 99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
-    .target Loren Ravenlock

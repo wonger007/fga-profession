@@ -8,7 +8,7 @@
 
 step
     .goto Orgrimmar,75.99,25.41,0
-    >>|cRXP_WARN_The quests for Gnomeregan open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    >>|cRXP_WARN_The quests for Gnomeregan open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     +Start collecting the quests
 step
     .goto Orgrimmar,75.99,25.41
@@ -20,6 +20,22 @@ step
     >>Talk to |cRXP_FRIENDLY_Sovik|r
     .accept 2842 >>Accept Chief Engineer Scooty
     .target Sovik
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    .turnin 2842 >>Turn in Chief Engineer Scooty
+    .accept 2843 >>Accept Gnomer-gooooone!
+    .target Scooty
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r again (Gnomer-gooooone!)
+    .complete 2843,1
+    .target Scooty
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    .turnin 2843 >>Turn in Gnomer-gooooone!
+    .target Scooty
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
@@ -47,20 +63,18 @@ step
     >>Open |cRXP_PICK_Thermaplugg's Safe|r. Loot |cRXP_LOOT_Rig Blueprints|r (Rig Wars)
     >>Kill |cRXP_ENEMY_Mekgineer Thermaplugg|r. Loot |cRXP_LOOT_Thermaplugg's Safe Combination|r (Rig Wars)
     >>Kernobee Rescue (A Fine Mess)
+    >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Grime-Encrusted Object|r (The Sparklematic 5200!)
     .complete 2841,1
     .complete 2841,2
     .complete 2904,1
-    .mob Mekgineer Thermaplugg
-step
-    .goto Dun Morogh,20.90,36.02
-    >>Kill |cRXP_ENEMY_Irradiated Invader|r, |cRXP_ENEMY_Caverndeep Looter|r or |cRXP_ENEMY_Caverndeep Pillager|r (elite, bring help). Loot |cRXP_LOOT_Grime-Encrusted Object|r (The Sparklematic 5200!)
     .complete 2951,1
-    .mob Irradiated Invader
-    .mob Caverndeep Looter
-    .mob Caverndeep Pillager
+    .mob Mekgineer Thermaplugg
+    .mob Caverndeep Burrower
+    .mob Caverndeep Ambusher
+    .mob Caverndeep Invader
 step
     .goto Dun Morogh,24.30,39.80
-    >>|cRXP_WARN_Enter Gnomeregan with a group|r
+    >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .turnin 2951 >>Turn in The Sparklematic 5200!
     .accept 2952 >>Accept The Sparklematic 5200!
@@ -68,18 +82,6 @@ step
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r
-    .turnin 2842 >>Turn in Chief Engineer Scooty
-    .accept 2843 >>Accept Gnomer-gooooone!
-    .target Scooty
-step
-    .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r again (Gnomer-gooooone!)
-    .complete 2843,1
-    .target Scooty
-step
-    .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
-    .turnin 2843 >>Turn in Gnomer-gooooone!
     .turnin 2904 >>Turn in A Fine Mess
     .target Scooty
 step

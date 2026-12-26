@@ -5,7 +5,7 @@
 << Alliance
 #name 28-47 Thousand Needles (A)
 #displayname 28-47 Thousand Needles
-#next 45-60 Azshara (A)
+#next 49-55 Un'Goro Crater (A)
 
 step
     .goto Thousand Needles,31.30,28.10,0
@@ -60,15 +60,8 @@ step
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .turnin -1183,1 >>Turn in Goblin Sponsorship if you have it
     .accept 1176 >>Accept Load Lightening
     .target Pozzik
-step
-    .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
-    .turnin -1189,1 >>Turn in Safety First if you have it
-    .target Razzeric
-    .isOnQuest 1189
 step
     .goto Thousand Needles,81.63,77.95
     >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
@@ -98,32 +91,28 @@ step
     .target Quentin
     .isOnQuest 3841
 step
-    .goto Thousand Needles,79.34,86.64
-    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
-    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
-    .complete 1110,1
-    .complete 1175,2
-    .mob Saltstone Crystalhide
-step
     .goto Thousand Needles,77.95,89.18
     >>Kill |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
+    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
     .complete 1175,3
+    .complete 1175,2
     .mob Saltstone Gazer
+    .mob Saltstone Crystalhide
 step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .turnin 1110 >>Turn in Rocket Car Parts
-    .target Kravel Koalbeard
+    .goto Thousand Needles,79.34,86.64
+    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    .complete 1110,1
 step
-    .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
-    .turnin 1104 >>Turn in Salt Flat Venom
-    .target Fizzle Brassbolts
+    .goto Thousand Needles,81.63,77.95
+    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
+    .turnin 1175 >>Turn in A Bump in the Road
+    .target Trackmaster Zherin
 step
-    .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .turnin 1105 >>Turn in Hardened Shells
-    .target Wizzle Brassbolts
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .turnin -1183,1 >>Turn in Goblin Sponsorship if you have it
+    .turnin 1176 >>Turn in Load Lightening
+    .target Pozzik
 step
     .goto Thousand Needles,79.90,76.74
     >>Talk to |cRXP_FRIENDLY_Goblin Pit Boss|r
@@ -131,15 +120,20 @@ step
     .target Goblin Pit Boss
     .isOnQuest 1121
 step
-    .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .turnin 1176 >>Turn in Load Lightening
-    .target Pozzik
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .turnin 1105 >>Turn in Hardened Shells
+    .target Wizzle Brassbolts
 step
-    .goto Thousand Needles,81.63,77.95
-    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
-    .turnin 1175 >>Turn in A Bump in the Road
-    .target Trackmaster Zherin
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    .turnin 1104 >>Turn in Salt Flat Venom
+    .target Fizzle Brassbolts
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .turnin 1110 >>Turn in Rocket Car Parts
+    .target Kravel Koalbeard
 step
     .goto Thousand Needles,34.40,40.10,0
     >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
@@ -148,7 +142,6 @@ step
     .goto Thousand Needles,34.40,40.10
     >>Click |cRXP_PICK_Scrolls|r
     .accept 79947 >>Accept Geomancy: The Stone-Cold Truth
-    *Geomancy: The Stone-Cold Truth: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto Thousand Needles,34.40,40.10
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Geomancy: The Stone-Cold Truth|r (Geomancy: The Stone-Cold Truth)
@@ -220,6 +213,12 @@ step
     .accept 1187 >>Accept Razzeric's Tweaking
     .target Razzeric
     .isQuestTurnedIn 1186
+step
+    .goto Thousand Needles,80.33,76.09
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    .turnin -1189,1 >>Turn in Safety First if you have it
+    .target Razzeric
+    .isOnQuest 1189
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r

@@ -45,53 +45,12 @@ step
 step
     .goto Blasted Lands,46.60,20.60
     >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (The Decisive Striker)
-    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (A Boar's Vitality, The Basilisk's Bite)
+    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (The Basilisk's Bite, A Boar's Vitality)
     .complete 2585,1
-    .complete 2583,3
     .complete 2601,1
+    .complete 2583,3
     .mob Scorpok Stinger
     .mob Deatheye
-step
-    .goto Blasted Lands,50.22,36.86
-    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls, Vulture's Vigor)
-    >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls, A Boar's Vitality, The Decisive Striker)
-    .complete 2581,1
-    .complete 2603,2
-    .complete 2581,2
-    .complete 2583,1
-    .complete 2585,3
-    .mob Snickerfang Hyena
-    .mob Ravage
-    .mob Helboar
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin -93684,1 >>Turn in The Found One if you have it
-    .target Kum'isha the Collector
-    .isOnQuest 93684
-step
-    .goto Blasted Lands,55.40,32.20
-    >>Click |cRXP_PICK_Book|r
-    .accept 81956 >>Accept Conjurer's Codex
-    *Conjurer's Codex: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-step
-    .goto Blasted Lands,55.40,32.20
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Conjurer's Codex|r (Conjurer's Codex)
-    *Conjurer's Codex: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81956,1
-step
-    .goto Blasted Lands,50.64,14.30
-    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
-    .turnin 2601 >>Turn in The Basilisk's Bite
-    .turnin 2603 >>Turn in Vulture's Vigor
-    .target Bloodmage Lynnore
-step
-    .goto Blasted Lands,50.55,14.20
-    >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
-    .turnin 2581 >>Turn in Snickerfang Jowls
-    .turnin 2583 >>Turn in A Boar's Vitality
-    .turnin 2585 >>Turn in The Decisive Striker
-    .target Bloodmage Drazial
 step
     .goto Blasted Lands,66.07,19.40
     >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
@@ -144,29 +103,49 @@ step
     .target Spirit of Kirith
     .isOnQuest 2721
 step
-    .goto Blasted Lands,66.07,19.40,0
+    .goto Blasted Lands,55.40,32.20
+    >>Click |cRXP_PICK_Book|r
+    .accept 81956 >>Accept Conjurer's Codex
+step
+    .goto Blasted Lands,55.40,32.20
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Conjurer's Codex|r (Conjurer's Codex)
+    *Conjurer's Codex: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 81956,1
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin -93684,1 >>Turn in The Found One if you have it
+    .target Kum'isha the Collector
+    .isOnQuest 93684
+step
+    .goto Blasted Lands,51.40,38.60
+    >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls, A Boar's Vitality, The Decisive Striker)
+    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls, Vulture's Vigor)
+    .complete 2581,2
+    .complete 2583,1
+    .complete 2585,3
+    .complete 2581,1
+    .complete 2603,2
+    .mob Helboar
+    .mob Snickerfang Hyena
+    .mob Ravage
+step
+    .goto Blasted Lands,50.64,14.30
+    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
+    .turnin 2601 >>Turn in The Basilisk's Bite
+    .turnin 2603 >>Turn in Vulture's Vigor
+    .target Bloodmage Lynnore
+step
+    .goto Blasted Lands,50.55,14.20
+    >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
+    .turnin 2585 >>Turn in The Decisive Striker
+    .turnin 2581 >>Turn in Snickerfang Jowls
+    .turnin 2583 >>Turn in A Boar's Vitality
+    .target Bloodmage Drazial
+step
+    .goto Blasted Lands,50.64,14.30,0
     >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
     .xp 49
-step
-    .goto Blasted Lands,66.07,19.40
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
-    .accept 96798 >>Accept Into the Darkness
-    .target Lieutenant Connar
-    *Into the Darkness: needed for quests in City of Dalaran
-    *Only if you have done The Orphan (96797, starts in Alterac Mountains)
-    .isQuestTurnedIn 96797
-step
-    .goto Blasted Lands,63.63,20.63
-    >>Talk to |cRXP_FRIENDLY_Enohar Thunderbrew|r
-    .accept 4128 >>Accept Ragnar Thunderbrew
-    .target Enohar Thunderbrew
-    *Ragnar Thunderbrew: keep it, you turn it in when you go to Ragnar Thunderbrew in Dun Morogh
-    *Ragnar Thunderbrew: needed for quests in Blackrock Depths
-step
-    .goto Blasted Lands,63.51,17.01
-    >>Talk to |cRXP_FRIENDLY_Bernie Heisten|r
-    .accept 87295 >>Accept Deflective Surface
-    .target Bernie Heisten
 step
     .goto Blasted Lands,50.64,14.30
     >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
@@ -175,31 +154,18 @@ step
     *Only if you have done The Burning Beast (81900, starts in Searing Gorge)
     .isQuestTurnedIn 81900
 step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .accept 3501 >>Accept Everything Counts In Large Amounts
-    .target Kum'isha the Collector
+    .goto Blasted Lands,63.51,17.01
+    >>Talk to |cRXP_FRIENDLY_Bernie Heisten|r
+    .accept 87295 >>Accept Deflective Surface
+    .target Bernie Heisten
 step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .accept 93685 >>Accept To Serve Kum'isha
-    .target Kum'isha the Collector
-    *Only if you have done The Found One (93684, starts in Swamp of Sorrows)
-    .isQuestTurnedIn 93684
-step
-    .goto Blasted Lands,61.14,30.38
-    >>Kill |cRXP_ENEMY_Redstone Basilisk|r or |cRXP_ENEMY_Redstone Crystalhide|r. Loot |cRXP_LOOT_Redstone Basilisk Scale|r (Deflective Surface)
-    .complete 87295,1
-    .mob Redstone Basilisk
-    .mob Redstone Crystalhide
-step
-    .goto Blasted Lands,66.02,31.69
-    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r, |cRXP_ENEMY_Shadowsworn Thug|r or |cRXP_ENEMY_Shadowsworn Adept|r. Loot |cRXP_LOOT_Infernal Chain Link|r (Chains That Bind)
-    .complete 81917,1
-    .mob Shadowsworn Cultist
-    .mob Shadowsworn Thug
-    .mob Shadowsworn Adept
-    .isOnQuest 81917
+    .goto Blasted Lands,66.07,19.40
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    .accept 96798 >>Accept Into the Darkness
+    .target Lieutenant Connar
+    *Into the Darkness: needed for quests in City of Dalaran
+    *Only if you have done The Orphan (96797, starts in Alterac Mountains)
+    .isQuestTurnedIn 96797
 step
     .goto Blasted Lands,66.73,31.67
     >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
@@ -213,6 +179,27 @@ step
     .target Sergeant Danneth
     *Escaping the Shadows: needed for quests in City of Dalaran
     .isQuestTurnedIn 96798
+step
+    .goto Blasted Lands,66.02,31.69
+    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r, |cRXP_ENEMY_Shadowsworn Thug|r or |cRXP_ENEMY_Shadowsworn Adept|r. Loot |cRXP_LOOT_Infernal Chain Link|r (Chains That Bind)
+    .complete 81917,1
+    .mob Shadowsworn Cultist
+    .mob Shadowsworn Thug
+    .mob Shadowsworn Adept
+    .isOnQuest 81917
+step
+    .goto Blasted Lands,61.14,30.38
+    >>Kill |cRXP_ENEMY_Redstone Basilisk|r or |cRXP_ENEMY_Redstone Crystalhide|r. Loot |cRXP_LOOT_Redstone Basilisk Scale|r (Deflective Surface)
+    .complete 87295,1
+    .mob Redstone Basilisk
+    .mob Redstone Crystalhide
+step
+    .goto Blasted Lands,63.63,20.63
+    >>Talk to |cRXP_FRIENDLY_Enohar Thunderbrew|r
+    .accept 4128 >>Accept Ragnar Thunderbrew
+    .target Enohar Thunderbrew
+    *Ragnar Thunderbrew: keep it, you turn it in when you go to Ragnar Thunderbrew in Dun Morogh
+    *Ragnar Thunderbrew: needed for quests in Blackrock Depths
 step
     .goto Blasted Lands,66.07,19.40
     >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
@@ -258,12 +245,29 @@ step
     .target Bloodmage Lynnore
     .isQuestTurnedIn 81917
 step
-    .goto Blasted Lands,46.80,19.60
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Imperfect Draenethyst Fragment|r (Everything Counts In Large Amounts)
-    .complete 3501,1
-    .mob Scorpok Stinger
-    .mob Black Slayer
-    .mob Deatheye
+    .goto Blasted Lands,46.85,34.87
+    >>Kill |cRXP_ENEMY_Calefactus the Unleashed|r (elite, bring help). Loot |cRXP_LOOT_Fel Lifeblood|r (Brought to Heel)
+    .complete 81919,1
+    .mob Calefactus the Unleashed
+    .isOnQuest 81919
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .accept 3501 >>Accept Everything Counts In Large Amounts
+    .target Kum'isha the Collector
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .accept 93685 >>Accept To Serve Kum'isha
+    .target Kum'isha the Collector
+    *Only if you have done The Found One (93684, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 93684
+step
+    .goto Blasted Lands,50.64,14.30
+    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
+    .turnin 81919 >>Turn in Brought to Heel
+    .target Bloodmage Lynnore
+    .isOnQuest 81919
 step
     .goto Blasted Lands,46.80,19.60
     >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Flawless Draenethyst Sphere|r (To Serve Kum'isha)
@@ -273,17 +277,12 @@ step
     .mob Deatheye
     .isOnQuest 93685
 step
-    .goto Blasted Lands,46.85,34.87
-    >>Kill |cRXP_ENEMY_Calefactus the Unleashed|r (elite, bring help). Loot |cRXP_LOOT_Fel Lifeblood|r (Brought to Heel)
-    .complete 81919,1
-    .mob Calefactus the Unleashed
-    .isOnQuest 81919
-step
-    .goto Blasted Lands,45.76,37.49
-    >>Open |cRXP_PICK_Gromsblood|r. Loot |cRXP_LOOT_Gromsblood|r (The Love Potion)
-    *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
-    .complete 4201,1
-    .isOnQuest 4201
+    .goto Blasted Lands,46.80,19.60
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Imperfect Draenethyst Fragment|r (Everything Counts In Large Amounts)
+    .complete 3501,1
+    .mob Scorpok Stinger
+    .mob Black Slayer
+    .mob Deatheye
 step
     .goto Blasted Lands,51.98,35.65
     >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
@@ -313,52 +312,23 @@ step
     .target Kum'isha the Collector
     .isOnQuest 93572
 step
-    .goto Blasted Lands,50.64,14.30
-    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
-    .turnin 81919 >>Turn in Brought to Heel
-    .target Bloodmage Lynnore
-    .isOnQuest 81919
-step
-    .goto Blasted Lands,43.38,10.64,0
+    .goto Blasted Lands,67.57,19.29,0
     >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
     .xp 54
 step
-    .goto Blasted Lands,43.38,10.64
-    >>Talk to |cRXP_FRIENDLY_Servant of Grol|r or do what the quest asks there (The Stones That Bind Us)
-    .complete 2681,2
-    .target Servant of Grol
-    .isOnQuest 2681
+    .goto Blasted Lands,67.57,19.29
+    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r
+    .accept 2783 >>Accept Petty Squabbles
+    .accept 91882 >>Accept The Grand Alliance
+    .target Ambassador Ardalan
+    *Petty Squabbles: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
+    *The Grand Alliance: keep it, you turn it in when you go to Sefira Everbright in Mount Hyjal
 step
-    .goto Blasted Lands,42.57,13.01
-    >>Kill |cRXP_ENEMY_Grol the Destroyer|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Grol|r (Uniting the Shattered Amulet)
-    .complete 3627,2
-    .mob Grol the Destroyer
+    .goto Blasted Lands,66.69,29.24
+    >>Kill |cRXP_ENEMY_Archmage Allistarj|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Allistarj|r (Uniting the Shattered Amulet)
+    .complete 3627,1
+    .mob Archmage Allistarj
     .isOnQuest 3627
-step
-    .goto Blasted Lands,40.75,29.97
-    >>Kill |cRXP_ENEMY_Lady Sevine|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Sevine|r (Uniting the Shattered Amulet)
-    .complete 3627,3
-    .mob Lady Sevine
-    .isOnQuest 3627
-step
-    .goto Blasted Lands,40.99,40.09
-    >>Talk to |cRXP_FRIENDLY_Servant of Sevine|r or do what the quest asks there (The Stones That Bind Us)
-    .complete 2681,4
-    .target Servant of Sevine
-    .isOnQuest 2681
-step
-    .goto Blasted Lands,54.09,52.49
-    >>Talk to |cRXP_FRIENDLY_Servant of Razelikh|r or do what the quest asks there (The Stones That Bind Us)
-    .complete 2681,1
-    .target Servant of Razelikh
-    .isOnQuest 2681
-step
-    .goto Blasted Lands,63.33,40.83
-    >>Talk to |cRXP_FRIENDLY_Servant of Allistarj|r or do what the quest asks there (The Stones That Bind Us)
-    *The Stones That Bind Us: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
-    .complete 2681,3
-    .target Servant of Allistarj
-    .isOnQuest 2681
 step
     .goto Blasted Lands,68.80,31.07
     >>Talk to |cRXP_FRIENDLY_Spirit of Kirith|r
@@ -368,19 +338,38 @@ step
     *Only if you have done Kirith (2721, starts in Swamp of Sorrows)
     .isQuestTurnedIn 2721
 step
-    .goto Blasted Lands,66.69,29.24
-    >>Kill |cRXP_ENEMY_Archmage Allistarj|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Allistarj|r (Uniting the Shattered Amulet)
-    .complete 3627,1
-    .mob Archmage Allistarj
+    .goto Blasted Lands,63.33,40.83
+    >>Go to |cRXP_PICK_Servant of Allistarj|r and do what the quest asks (The Stones That Bind Us)
+    .complete 2681,3
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,54.09,52.49
+    >>Go to |cRXP_PICK_Servant of Razelikh|r and do what the quest asks (The Stones That Bind Us)
+    .complete 2681,1
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,40.99,40.09
+    >>Go to |cRXP_PICK_Servant of Sevine|r and do what the quest asks (The Stones That Bind Us)
+    .complete 2681,4
+    .isOnQuest 2681
+step
+    .goto Blasted Lands,40.75,29.97
+    >>Kill |cRXP_ENEMY_Lady Sevine|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Sevine|r (Uniting the Shattered Amulet)
+    .complete 3627,3
+    .mob Lady Sevine
     .isOnQuest 3627
 step
-    .goto Blasted Lands,67.57,19.29
-    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r
-    .accept 2783 >>Accept Petty Squabbles
-    .accept 91882 >>Accept The Grand Alliance
-    .target Ambassador Ardalan
-    *Petty Squabbles: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
-    *The Grand Alliance: keep it, you turn it in when you go to Sefira Everbright in Mount Hyjal
+    .goto Blasted Lands,42.57,13.01
+    >>Kill |cRXP_ENEMY_Grol the Destroyer|r (elite, bring help). Loot |cRXP_LOOT_Amulet of Grol|r (Uniting the Shattered Amulet)
+    .complete 3627,2
+    .mob Grol the Destroyer
+    .isOnQuest 3627
+step
+    .goto Blasted Lands,43.38,10.64
+    >>Go to |cRXP_PICK_Servant of Grol|r and do what the quest asks (The Stones That Bind Us)
+    *The Stones That Bind Us: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
+    .complete 2681,2
+    .isOnQuest 2681
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -392,7 +381,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 3628 >>Accept You Are Rakh'likh, Demon
     .target Fallen Hero of the Horde
-    *You Are Rakh'likh, Demon: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
     .isQuestTurnedIn 3627
 step
     .goto Blasted Lands,47.64,29.83

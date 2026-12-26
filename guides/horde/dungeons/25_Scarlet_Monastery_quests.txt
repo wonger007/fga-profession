@@ -8,18 +8,13 @@
 
 step
     .goto Undercity,48.82,69.28,0
-    >>|cRXP_WARN_The quests for Scarlet Monastery open between level 25 and 33. This guide picks them all up before you go in, so at level 33 one trip does the most|r
+    >>|cRXP_WARN_The quests for Scarlet Monastery open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 1109 >>Accept Going, Going, Guano!
     .target Master Apothecary Faranell
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .accept 1048 >>Accept Into The Scarlet Monastery
-    .target Varimathras
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
@@ -140,6 +135,11 @@ step << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
 step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 1048 >>Accept Into The Scarlet Monastery
+    .target Varimathras
+step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .turnin 1109 >>Turn in Going, Going, Guano!
@@ -151,11 +151,14 @@ step
     .turnin 1159 >>Turn in Test of Lore
     .accept 1160 >>Accept Test of Lore
     .target Parqual Fintallas
-step << Mage
+step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
-    .complete 1951,1
+    >>Kill |cRXP_ENEMY_Houndmaster Loksey|r, |cRXP_ENEMY_Herod|r or |cRXP_ENEMY_Scarlet Commander Mograine|r. Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
+    .complete 1113,1
+    .mob Houndmaster Loksey
+    .mob Herod
+    .mob Scarlet Commander Mograine
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
@@ -187,18 +190,16 @@ step
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
     .complete 1160,1
+step << Mage
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
+    .complete 1951,1
 step << Rogue
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
     .complete 78676,1
-step
-    .goto Tirisfal Glades,83.81,32.53
-    >>Kill |cRXP_ENEMY_Scarlet Scout|r, |cRXP_ENEMY_Scarlet Magician|r or |cRXP_ENEMY_Scarlet Preserver|r (elite, bring help). Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
-    .complete 1113,1
-    .mob Scarlet Scout
-    .mob Scarlet Magician
-    .mob Scarlet Preserver
 step
     .goto Undercity,57.80,65.42
     >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r

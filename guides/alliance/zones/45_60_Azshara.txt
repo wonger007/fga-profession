@@ -32,63 +32,53 @@ step
     .accept 89001 >>Accept Home on the Range
     .target Berdun Cliffbrew
 step
-    .goto Azshara,17.28,68.55
+    .goto Azshara,17.27,70.71
+    >>Kill |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
     >>Kill |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    .complete 5535,1
     .complete 5535,2
+    .mob Highborne Apparition
     .mob Highborne Lichling
 step
-    .goto Azshara,19.24,60.89
-    >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
-    .complete 5536,3
-    .mob Haldarr Felsworn
-step
-    .goto Azshara,21.78,55.20
-    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
-    .complete 89001,1
-    .mob Mosshoof Runner
-step << Hunter/Priest
-    .goto Azshara,42.40,42.62
-    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin -8254,1 >>Turn in Cenarion Aid if you have it << Priest
-    .turnin -8151,1 >>Turn in The Hunter's Charm if you have it << Hunter
-    .target Ogtinc
-    .isOnQuest 8254,8151
-step
-    .goto Azshara,31.67,53.74
-    >>Kill |cRXP_ENEMY_Spitelash Screamer|r (Slay the Spitelash)
-    >>Kill |cRXP_ENEMY_Spitelash Warrior|r (Slay the Spitelash)
-    .complete 88807,2
-    .complete 88807,1
-    .mob Spitelash Screamer
-    .mob Spitelash Warrior
-step
-    .goto Azshara,20.70,62.00
-    >>Click |cRXP_PICK_Book|r
-    .accept 81952 >>Accept Everyday Etiquette
-    *Everyday Etiquette: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-step
-    .goto Azshara,20.70,62.00
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Everyday Etiquette|r (Everyday Etiquette)
-    *Everyday Etiquette: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81952,1
+    .goto Azshara,19.76,62.16
+    >>Kill |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
+    >>Kill |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
+    .complete 5536,1
+    .complete 5536,2
+    .mob Haldarr Satyr
+    .mob Haldarr Trickster
 step
     .goto Azshara,20.62,61.91
     >>Talk to |cRXP_FRIENDLY_Sentinel Keldara Sunblade|r
     .accept 88857 >>Accept Saving a Sentinel
     .target Sentinel Keldara Sunblade
 step
-    .goto Azshara,20.27,62.23
-    >>Kill |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
-    >>Kill |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
-    .complete 5536,2
-    .complete 5536,1
-    .mob Haldarr Trickster
-    .mob Haldarr Satyr
+    .goto Azshara,20.70,62.00
+    >>Click |cRXP_PICK_Book|r
+    .accept 81952 >>Accept Everyday Etiquette
 step
-    .goto Azshara,17.27,70.71
-    >>Kill |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
-    .complete 5535,1
-    .mob Highborne Apparition
+    .goto Azshara,20.70,62.00
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Everyday Etiquette|r (Everyday Etiquette)
+    *Everyday Etiquette: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 81952,1
+step
+    .goto Azshara,27.42,56.16
+    >>Kill |cRXP_ENEMY_Spitelash Warrior|r (Slay the Spitelash)
+    >>Kill |cRXP_ENEMY_Spitelash Screamer|r (Slay the Spitelash)
+    .complete 88807,1
+    .complete 88807,2
+    .mob Spitelash Warrior
+    .mob Spitelash Screamer
+step
+    .goto Azshara,21.78,55.20
+    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
+    .complete 89001,1
+    .mob Mosshoof Runner
+step
+    .goto Azshara,19.24,60.89
+    >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
+    .complete 5536,3
+    .mob Haldarr Felsworn
 step
     .goto Azshara,12.60,77.36
     >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
@@ -114,8 +104,8 @@ step
 step
     .goto Azshara,11.37,78.17
     >>Talk to |cRXP_FRIENDLY_Loh'atu|r
-    .turnin 5536 >>Turn in A Land Filled with Hatred
     .turnin 5535 >>Turn in Spiritual Unrest
+    .turnin 5536 >>Turn in A Land Filled with Hatred
     .target Loh'atu
 step
     .goto Azshara,11.81,78.36,0
@@ -133,21 +123,12 @@ step
     .complete 3449,1
     .isOnQuest 3449
 step
-    .goto Azshara,39.36,55.48
-    >>Open |cRXP_PICK_Rune of Markri|r. Loot |cRXP_LOOT_Rubbing: Rune of Markri|r (Arcane Runes)
-    .complete 3449,3
-    .isOnQuest 3449
-step
-    .goto Azshara,39.56,50.25
-    >>Open |cRXP_PICK_Rune of Jin'yael|r. Loot |cRXP_LOOT_Rubbing: Rune of Jin'yael|r (Arcane Runes)
-    .complete 3449,2
-    .isOnQuest 3449
-step
-    .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
-    .accept 86746 >>Accept The Legashi Threat
-    .target Ekkal
-    *The Legashi Threat: needed for quests in Blackmaw Hold
+    .goto Azshara,37.63,51.93
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Serpent Guard|r or |cRXP_ENEMY_Spitelash Myrmidon|r. Loot |cRXP_LOOT_Eldarath Relic|r (Preserving Eldarath)
+    .complete 88809,1
+    .mob Spitelash Siren
+    .mob Spitelash Serpent Guard
+    .mob Spitelash Myrmidon
 step
     .goto Azshara,50.56,42.70
     >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
@@ -155,37 +136,33 @@ step
     .accept 88917 >>Accept Slithering Looters
     .target Saria Fairmoon
 step
-    .goto Azshara,53.45,21.82
-    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .accept 3601 >>Accept Kim'jael Indeed!
-    .target Kim'jael
+    .goto Azshara,40.97,50.55
+    >>Open |cRXP_PICK_Sesspira's Hoard|r. Loot |cRXP_LOOT_Staff of Archmage Selwyn|r (Slithering Looters)
+    .complete 88917,1
 step
-    .goto Azshara,57.79,21.17
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    .complete 86746,2
-    .complete 86746,3
-    .complete 86746,1
-    .mob Legashi Rogue
-    .mob Legashi Hellcaller
-    .mob Legashi Satyr
+    .goto Azshara,50.56,42.70
+    >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
+    .turnin 88917 >>Turn in Slithering Looters
+    .accept 88884 >>Accept Highborne Tablets
+    .target Saria Fairmoon
 step
-    .goto Azshara,57.90,29.10
-    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Compass|r (Kim'jael Indeed!)
-    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Scope|r (Kim'jael Indeed!)
-    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (Kim'jael Indeed!)
-    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (Kim'jael Indeed!)
-    .complete 3601,1
-    .complete 3601,2
-    .complete 3601,3
-    .complete 3601,4
+    .goto Azshara,49.16,49.57
+    >>Open |cRXP_PICK_Highborne Tablet|r. Loot |cRXP_LOOT_Tablet of Creation|r (Highborne Tablets)
+    .complete 88884,1
 step
-    .goto Azshara,53.45,21.82
-    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .turnin 3601 >>Turn in Kim'jael Indeed!
-    .accept 5534 >>Accept Kim'jael's "Missing" Equipment
-    .target Kim'jael
+    .goto Azshara,48.86,55.28
+    >>Open |cRXP_PICK_Highborne Tablet|r. Loot |cRXP_LOOT_Tablet of Manipulation|r (Highborne Tablets)
+    .complete 88884,2
+step
+    .goto Azshara,49.95,63.81
+    >>Open |cRXP_PICK_Highborne Tablet|r. Loot |cRXP_LOOT_Tablet of Power|r (Highborne Tablets)
+    .complete 88884,3
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .accept 86746 >>Accept The Legashi Threat
+    .target Ekkal
+    *The Legashi Threat: needed for quests in Blackmaw Hold
 step
     .goto Azshara,45.27,22.34
     >>Talk to |cRXP_FRIENDLY_Furze|r
@@ -198,56 +175,20 @@ step
     .accept 86804 >>Accept An Unlikely Source
     .target Elder Bramblesnap
 step
-    .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
-    .turnin 86746 >>Turn in The Legashi Threat
-    .accept 86752 >>Accept Report to Rageroar
-    .target Ekkal
-    *Report to Rageroar: needed for quests in Blackmaw Hold
-step
-    .goto Azshara,40.97,50.55
-    >>Open |cRXP_PICK_Sesspira's Hoard|r. Loot |cRXP_LOOT_Staff of Archmage Selwyn|r (Slithering Looters)
-    .complete 88917,1
-step
-    .goto Azshara,50.56,42.70
-    >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
-    .turnin 88917 >>Turn in Slithering Looters
-    .accept 88884 >>Accept Highborne Tablets
-    .target Saria Fairmoon
-step
-    .goto Azshara,47.67,47.21
-    >>Kill |cRXP_ENEMY_Spitelash Myrmidon|r or |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Some Rune|r (Kim'jael's "Missing" Equipment)
-    .complete 5534,1
-    .mob Spitelash Myrmidon
-    .mob Spitelash Siren
-step
-    .goto Azshara,42.38,64.15
-    >>Open |cRXP_PICK_Rune of Sael'hai|r. Loot |cRXP_LOOT_Rubbing: Rune of Sael'hai|r (Arcane Runes)
-    .complete 3449,4
-    .isOnQuest 3449
-step
-    .goto Azshara,49.95,63.81
-    >>Open |cRXP_PICK_Highborne Tablet|r. Loot |cRXP_LOOT_Tablet of Power|r (Highborne Tablets)
-    .complete 88884,3
-step
-    .goto Azshara,48.86,55.28
-    >>Open |cRXP_PICK_Highborne Tablet|r. Loot |cRXP_LOOT_Tablet of Manipulation|r (Highborne Tablets)
-    .complete 88884,2
-step
-    .goto Azshara,49.16,49.57
-    >>Open |cRXP_PICK_Highborne Tablet|r. Loot |cRXP_LOOT_Tablet of Creation|r (Highborne Tablets)
-    .complete 88884,1
-step
-    .goto Azshara,50.56,42.70
-    >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
-    .turnin 88884 >>Turn in Highborne Tablets
-    .accept 89037 >>Accept Murloc Thieves
-    .target Saria Fairmoon
+    .goto Azshara,53.45,21.82
+    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
+    .accept 3601 >>Accept Kim'jael Indeed!
+    .target Kim'jael
 step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
     .turnin 86804 >>Turn in An Unlikely Source
     .accept 86925 >>Accept Toil and Trouble
+step
+    .goto Azshara,58.35,20.75
+    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .complete 86746,3
+    .mob Legashi Hellcaller
 step
     .goto Azshara,64.46,17.68
     >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
@@ -265,10 +206,20 @@ step
     >>Help Graal break out of Legashi Stronghold (Later, Satyr)
     .complete 86796,1
 step
+    .goto Azshara,58.46,20.90
+    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
+    .complete 86746,1
+    .mob Legashi Satyr
+step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
     .turnin 86925 >>Turn in Toil and Trouble
     .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
+step
+    .goto Azshara,57.79,21.17
+    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    .complete 86746,2
+    .mob Legashi Rogue
 step
     .goto Azshara,59.62,22.75
     >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
@@ -278,6 +229,16 @@ step
     >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
     .complete 86926,2
 step
+    .goto Azshara,57.90,29.10
+    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (Kim'jael Indeed!)
+    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Compass|r (Kim'jael Indeed!)
+    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Scope|r (Kim'jael Indeed!)
+    >>Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (Kim'jael Indeed!)
+    .complete 3601,4
+    .complete 3601,1
+    .complete 3601,2
+    .complete 3601,3
+step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
     .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
@@ -285,8 +246,34 @@ step
 step
     .goto Azshara,53.45,21.82
     >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .turnin 5534 >>Turn in Kim'jael's "Missing" Equipment
+    .turnin 3601 >>Turn in Kim'jael Indeed!
+    .accept 5534 >>Accept Kim'jael's "Missing" Equipment
     .target Kim'jael
+step
+    .goto Azshara,50.56,42.70
+    >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
+    .turnin 88884 >>Turn in Highborne Tablets
+    .accept 89037 >>Accept Murloc Thieves
+    .target Saria Fairmoon
+step
+    .goto Azshara,47.67,47.21
+    >>Kill |cRXP_ENEMY_Spitelash Myrmidon|r or |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Some Rune|r (Kim'jael's "Missing" Equipment)
+    .complete 5534,1
+    .mob Spitelash Myrmidon
+    .mob Spitelash Siren
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .turnin 86746 >>Turn in The Legashi Threat
+    .accept 86752 >>Accept Report to Rageroar
+    .target Ekkal
+    *Report to Rageroar: needed for quests in Blackmaw Hold
+step
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    .turnin 86927 >>Turn in Running Firewater
+    .accept 86812 >>Accept Transmuted Tincture
+    .target Elder Bramblesnap
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
@@ -294,12 +281,6 @@ step
     .accept 86791 >>Accept Missing Blackmaw Scouts
     .target Gatekeeper Rageroar
     *Missing Blackmaw Scouts: needed for quests in Blackmaw Hold
-step
-    .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
-    .turnin 86927 >>Turn in Running Firewater
-    .accept 86812 >>Accept Transmuted Tincture
-    .target Elder Bramblesnap
 step
     .goto Azshara,57.12,19.33
     >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r (Transmuted Tincture)
@@ -342,53 +323,10 @@ step
     .target Korsa
     *Return to Rageroar: needed for quests in Blackmaw Hold
 step
-    .goto Azshara,68.10,29.38
-    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
-    *A Taste of Home: keep it, you turn it in when you go to Arille Azuregaze in Alterac Mountains
-    .complete 96609,1
-    .mob Blood Elf Arcanist
-    .mob Lieutenant Suncrest
-    .mob Ranger Lydrea
-    .isOnQuest 96609
-step
-    .goto Azshara,89.12,31.74
-    >>Kill |cRXP_ENEMY_Razorgill|r. Loot |cRXP_LOOT_Memory Crystal|r (Murloc Thieves)
-    .complete 89037,1
-    .mob Razorgill
-step
-    .goto Azshara,77.81,91.40
-    >>Talk to |cRXP_FRIENDLY_Pilot Xiggs Fuselighter|r
-    .turnin 3449 >>Turn in Arcane Runes
-    .target Pilot Xiggs Fuselighter
-    .isOnQuest 3449
-step
-    .goto Azshara,77.81,91.40
-    >>Talk to |cRXP_FRIENDLY_Pilot Xiggs Fuselighter|r
-    .accept 3461 >>Accept Return to Tymor
-    .target Pilot Xiggs Fuselighter
-    *Return to Tymor: keep it, you turn it in when you go to Tymor in Ironforge
-    .isQuestTurnedIn 3449
-step
-    .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
-    .mob Cliff Thunderer
-    .mob Cliff Breaker
-    .mob Cliff Walker
-    .collect 243203,1,90813
-    .use 243203
-    .accept 90813 >>Accept Pay Dirt!
-step
-    .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
-    .complete 90813,1
-    .mob Cliff Thunderer
-    .mob Cliff Breaker
-    .mob Cliff Walker
-step
-    .goto Azshara,50.56,42.70
-    >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
-    .turnin 89037 >>Turn in Murloc Thieves
-    .target Saria Fairmoon
+    .goto Azshara,53.45,21.82
+    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
+    .turnin 5534 >>Turn in Kim'jael's "Missing" Equipment
+    .target Kim'jael
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
@@ -412,12 +350,77 @@ step
     .turnin 86813 >>Turn in Potential Panacea
     .target Elder Bramblesnap
 step
-    .goto Azshara,37.63,51.93
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Serpent Guard|r or |cRXP_ENEMY_Spitelash Myrmidon|r. Loot |cRXP_LOOT_Eldarath Relic|r (Preserving Eldarath)
-    .complete 88809,1
-    .mob Spitelash Siren
-    .mob Spitelash Serpent Guard
-    .mob Spitelash Myrmidon
+    .goto Azshara,39.56,50.25
+    >>Open |cRXP_PICK_Rune of Jin'yael|r. Loot |cRXP_LOOT_Rubbing: Rune of Jin'yael|r (Arcane Runes)
+    .complete 3449,2
+    .isOnQuest 3449
+step
+    .goto Azshara,39.36,55.48
+    >>Open |cRXP_PICK_Rune of Markri|r. Loot |cRXP_LOOT_Rubbing: Rune of Markri|r (Arcane Runes)
+    .complete 3449,3
+    .isOnQuest 3449
+step
+    .goto Azshara,42.38,64.15
+    >>Open |cRXP_PICK_Rune of Sael'hai|r. Loot |cRXP_LOOT_Rubbing: Rune of Sael'hai|r (Arcane Runes)
+    .complete 3449,4
+    .isOnQuest 3449
+step
+    .goto Azshara,50.04,81.70
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
+    .complete 4201,2
+    .mob Cliff Thunderer
+    .mob Cliff Breaker
+    .mob Cliff Walker
+    .isOnQuest 4201
+step
+    .goto Azshara,50.04,81.70
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
+    .mob Cliff Thunderer
+    .mob Cliff Breaker
+    .mob Cliff Walker
+    .collect 243203,1,90813
+    .use 243203
+    .accept 90813 >>Accept Pay Dirt!
+step
+    .goto Azshara,50.04,81.70
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
+    .complete 90813,1
+    .mob Cliff Thunderer
+    .mob Cliff Breaker
+    .mob Cliff Walker
+step
+    .goto Azshara,77.81,91.40
+    >>Talk to |cRXP_FRIENDLY_Pilot Xiggs Fuselighter|r
+    .turnin 3449 >>Turn in Arcane Runes
+    .target Pilot Xiggs Fuselighter
+    .isOnQuest 3449
+step
+    .goto Azshara,77.81,91.40
+    >>Talk to |cRXP_FRIENDLY_Pilot Xiggs Fuselighter|r
+    .accept 3461 >>Accept Return to Tymor
+    .target Pilot Xiggs Fuselighter
+    *Return to Tymor: keep it, you turn it in when you go to Tymor in Ironforge
+    .isQuestTurnedIn 3449
+step
+    .goto Azshara,89.12,31.74
+    >>Kill |cRXP_ENEMY_Razorgill|r. Loot |cRXP_LOOT_Memory Crystal|r (Murloc Thieves)
+    .complete 89037,1
+    .mob Razorgill
+step
+    .goto Azshara,68.10,29.38
+    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
+    *A Taste of Home: keep it, you turn it in when you go to Arille Azuregaze in Alterac Mountains
+    .complete 96609,1
+    .mob Blood Elf Arcanist
+    .mob Lieutenant Suncrest
+    .mob Ranger Lydrea
+    .isOnQuest 96609
+step
+    .goto Azshara,50.56,42.70
+    >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
+    .turnin 89037 >>Turn in Murloc Thieves
+    .target Saria Fairmoon
 step
     .goto Azshara,36.30,56.39
     >>Kill |cRXP_ENEMY_Lord Sarthiss|r. Loot |cRXP_LOOT_Lord Sarthiss' Head|r (Preserving Eldarath)
@@ -440,10 +443,10 @@ step
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    .accept 92345 >>Accept Beneath Nordrassil
     .accept 88812 >>Accept Reclaiming Ravencrest
     .turnin 88812 >>Turn in Reclaiming Ravencrest
     .accept 88813 >>Accept The Head of the Serpent
-    .accept 92345 >>Accept Beneath Nordrassil
     .target Commander Truesong
     *Beneath Nordrassil: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
     *Beneath Nordrassil: needed for quests in Blackmaw Hold
@@ -499,16 +502,16 @@ step
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
-    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
-    .target Gatekeeper Rageroar
-    .isOnQuest 86814
-step
-    .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
     .accept 86798 >>Accept Timbermaw Reinforcements
     .target Gatekeeper Rageroar
     *Timbermaw Reinforcements: keep it, you turn it in when you go to Gorn One Eye in Felwood
     *Timbermaw Reinforcements: needed for quests in Blackmaw Hold
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
+    .target Gatekeeper Rageroar
+    .isOnQuest 86814
 step
     .goto Azshara,43.17,18.09
     >>Talk to |cRXP_FRIENDLY_Unele|r
@@ -538,8 +541,8 @@ step
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
-    .turnin 89470 >>Turn in Ill Tidings
     .turnin 88813 >>Turn in The Head of the Serpent
+    .turnin 89470 >>Turn in Ill Tidings
     .target Commander Truesong
 step
     .goto Azshara,42.28,20.13,0
@@ -632,11 +635,11 @@ step
     .isQuestTurnedIn 3509
 step
     .goto Azshara,56.73,44.79
-    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bloodied Head|r (The Name of the Beast)
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Beaten Head|r (The Name of the Beast)
+    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bloodied Head|r (The Name of the Beast)
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bruised Head|r (The Name of the Beast)
-    .complete 3510,2
     .complete 3510,1
+    .complete 3510,2
     .complete 3510,3
     .mob Hetaera
     .isOnQuest 3510

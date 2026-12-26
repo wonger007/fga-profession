@@ -5,7 +5,7 @@
 << Horde
 #name 40-53 The Hinterlands (H)
 #displayname 40-53 The Hinterlands
-#next 50-60 Western Plaguelands (H)
+#next 52-60 Eastern Plaguelands (H)
 
 step
     .goto The Hinterlands,26.71,48.59,0
@@ -76,7 +76,6 @@ step
     .goto The Hinterlands,36.00,72.80
     >>Click |cRXP_PICK_Book|r
     .accept 81954 >>Accept Venomous Journeys
-    *Venomous Journeys: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto The Hinterlands,36.00,72.80
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Venomous Journeys|r (Venomous Journeys)
@@ -233,7 +232,6 @@ step
     .turnin 485 >>Turn in Find OOX-09/HL!
     .accept 836 >>Accept Rescue OOX-09/HL!
     .target Homing Robot OOX-09/HL
-    *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
 step
     .goto The Hinterlands,57.27,41.09
     >>Open |cRXP_PICK_Horde Supply Crate|r. Loot |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
@@ -271,11 +269,11 @@ step
 step
     .goto The Hinterlands,79.14,61.36
     >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
-    >>Talk to |cRXP_FRIENDLY_Saltwater Snapjaw|r or do what the quest asks there (Snapjaws, Mon!)
+    >>Kill |cRXP_ENEMY_Saltwater Snapjaw|r (Snapjaws, Mon!)
     *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
     .complete 836,1
     .complete 7815,1
-    .target Saltwater Snapjaw
+    .mob Saltwater Snapjaw
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
@@ -375,7 +373,6 @@ step
     .turnin 2933 >>Turn in Venom Bottles
     .accept 2934 >>Accept Undamaged Venom Sac
     .target Apothecary Lydon
-    *Undamaged Venom Sac: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
     *Undamaged Venom Sac: needed for quests in Zul'Farrak
 step
     .goto The Hinterlands,14.34,48.07

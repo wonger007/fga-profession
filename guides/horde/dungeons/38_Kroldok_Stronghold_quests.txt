@@ -9,6 +9,8 @@
 step
     .goto 2548,59.39,45.63,0
     >>|cRXP_WARN_The quests for Krol'dok Stronghold open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
+    *Bring Thick Leather for Key Ingredients
+    *Bring Iron Bar for Key Ingredients
     +Start collecting the quests
 step
     .goto 2548,59.39,45.63
@@ -167,7 +169,7 @@ step
     >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
     >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Talk to |cRXP_FRIENDLY_Rog'mar Scout|r or do what the quest asks there (Break Their Chains)
+    >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks (Break Their Chains)
     .complete 94745,1
     .complete 94745,3
     .complete 94745,2
@@ -175,7 +177,6 @@ step
     .mob Twilight Fanatic
     .mob Twilight Champion
     .mob Twilight Corrupter
-    .target Rog'mar Scout
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
@@ -229,11 +230,6 @@ step
     .mob Twilight Warlock
     .mob Twilight Outrider
 step
-    .goto 2548,33.47,37.93
-    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94975 >>Turn in A Token of Vengeance
-    .target Da'grosh
-step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r
     .turnin 94972 >>Turn in Tome of Twilight
@@ -250,14 +246,18 @@ step
     .accept 94974 >>Accept Key Ingredients
     .target Kreza Darkthorn
 step
-    .goto Elwynn Forest,41.20,69.90,0
-    >>Get |cRXP_LOOT_Iron Bar|r. Check the quest log for where (Key Ingredients)
-    .complete 94974,2
-step
-    .goto Elwynn Forest,41.20,69.90
-    >>Buy |cRXP_LOOT_Thick Leather|r from |cRXP_FRIENDLY_Lhara|r (Key Ingredients)
+    .goto 2548,33.47,37.93,0
+    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     .complete 94974,1
-    .target Lhara
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
+    .turnin 94975 >>Turn in A Token of Vengeance
+    .target Da'grosh
+step
+    .goto 2548,59.92,45.97,0
+    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    .complete 94974,2
 step
     .goto 2548,59.92,45.97
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r

@@ -5,7 +5,7 @@
 << Horde
 #name 39-45 Shen'dralas (H)
 #displayname 39-45 Shen'dralas
-#next 43-52 Searing Gorge (H)
+#next 43-54 Searing Gorge (H)
 
 step
     .goto 2652,34.34,24.30
@@ -29,33 +29,16 @@ step
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 1 done
 step
-    .goto 2652,59.30,23.13
-    >>Kill |cRXP_ENEMY_Corpsefeeder|r until you get |cRXP_LOOT_Corpsefeeder's Carapace|r, then use it to start the quest
-    .mob Corpsefeeder
-    .collect 259893,1,93574
-    .use 259893
-    .accept 93574 >>Accept Corpsefeeder's Carapace
-step
-    .goto 2652,59.30,23.13
-    >>Kill |cRXP_ENEMY_Corpsefeeder|r (elite, bring help). Loot |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
-    .complete 93574,1
-    .mob Corpsefeeder
-step
-    .goto 2652,73.62,23.07
-    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
-    +Strange Pylons: part 2 done
-step
-    .goto 2652,72.73,31.17
-    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
-    .turnin 93574 >>Turn in Corpsefeeder's Carapace
-    .target Kog'thug the Brave
-step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
     .accept 93606 >>Accept Not on Squealing Terms
     .target Kog'thug the Brave
     *Only if you have done Agamaggan's Blood (93604, starts in Shen'dralas)
     .isQuestTurnedIn 93604
+step
+    .goto 2652,73.62,23.07
+    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
+    +Strange Pylons: part 2 done
 step
     .goto 2652,58.15,14.78,0
     >>Get |cRXP_LOOT_Benevolent Bouquet|r. Check the quest log for where (Not on Squealing Terms)
@@ -133,6 +116,18 @@ step
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 3 done
     .use 271882
+step
+    .goto 2652,59.30,23.13
+    >>Kill |cRXP_ENEMY_Corpsefeeder|r until you get |cRXP_LOOT_Corpsefeeder's Carapace|r, then use it to start the quest
+    .mob Corpsefeeder
+    .collect 259893,1,93574
+    .use 259893
+    .accept 93574 >>Accept Corpsefeeder's Carapace
+step
+    .goto 2652,59.30,23.13
+    >>Kill |cRXP_ENEMY_Corpsefeeder|r (elite, bring help). Loot |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
+    .complete 93574,1
+    .mob Corpsefeeder
 step
     .goto 2652,43.68,34.74
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
@@ -213,20 +208,24 @@ step
     .target Mithera
     *Word of the Woods: needed for quests in Maraudon, Razorfen Downs
 step
+    .goto 2652,67.67,75.02
+    >>Kill |cRXP_ENEMY_Terrible Tulip|r, |cRXP_ENEMY_Rowdy Rose|r or |cRXP_ENEMY_Malevolent Marigold|r (What They've Done to My Peonies)
+    +What They've Done to My Peonies: part 3 done
+    .mob Terrible Tulip
+    .mob Rowdy Rose
+    .mob Malevolent Marigold
+step
     .goto 2652,65.01,75.26
     >>Kill |cRXP_ENEMY_Rowdy Rose|r (What They've Done to My Peonies)
     +What They've Done to My Peonies: part 1 done
     .mob Rowdy Rose
 step
-    .goto 2652,67.67,75.02
-    >>Kill |cRXP_ENEMY_Terrible Tulip|r, |cRXP_ENEMY_Rowdy Rose|r or |cRXP_ENEMY_Malevolent Marigold|r (What They've Done to My Peonies)
+    .goto 2652,67.50,72.74
     >>Kill |cRXP_ENEMY_Terrible Tulip|r (What They've Done to My Peonies)
     .complete 93362,1
     .complete 93362,2
     .complete 93362,3
     .mob Terrible Tulip
-    .mob Rowdy Rose
-    .mob Malevolent Marigold
 step
     .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
@@ -245,6 +244,7 @@ step
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
+    .turnin 93574 >>Turn in Corpsefeeder's Carapace
     .turnin 93601 >>Turn in Passing the Blame
     .target Kog'thug the Brave
 step

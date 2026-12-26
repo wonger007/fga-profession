@@ -64,7 +64,7 @@ step
     .target Auld Stonespire
 step << Warrior
     .goto Undercity,48.82,69.28,0
-    >>Get |cRXP_LOOT_Iron Bar|r. Check the quest log for where (Brutal Armor)
+    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
     .complete 1838,3
 step
     .goto Undercity,48.82,69.28

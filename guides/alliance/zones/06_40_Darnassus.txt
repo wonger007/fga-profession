@@ -5,7 +5,7 @@
 << Alliance
 #name 06-40 Darnassus (A)
 #displayname 6-40 Darnassus
-#next 39-60 Feralas (A)
+#next 39-45 Shen'dralas (A)
 
 step
     .goto Darnassus,31.24,84.51,0
@@ -32,10 +32,9 @@ step
     .target Sister Aquinne
 step
     .goto Darnassus,41.04,43.55
-    >>Talk to |cRXP_FRIENDLY_Credit|r or do what the quest asks there (Eyes of the Sentinels)
+    >>Go to |cRXP_PICK_Credit|r and do what the quest asks (Eyes of the Sentinels)
     .complete 98067,2
     .use 279378
-    .target Credit
 step
     .goto Darnassus,38.18,21.64
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
@@ -58,9 +57,10 @@ step
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    .turnin -940,1 >>Turn in Teldrassil if you have it
     .turnin -935,1 >>Turn in Crown of the Earth if you have it
     .target Arch Druid Fandral Staghelm
-    .isOnQuest 935
+    .isOnQuest 940,935
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
@@ -68,17 +68,6 @@ step
     .target Arch Druid Fandral Staghelm
     *Only if you have done Crown of the Earth (935, starts in Teldrassil)
     .isQuestTurnedIn 935
-step
-    .goto Darnassus,34.81,9.26
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
-    .turnin -940,1 >>Turn in Teldrassil if you have it
-    .turnin -1015,1 >>Turn in The New Frontier if you have it
-    .turnin -1019,1 >>Turn in The New Frontier if you have it
-    .turnin -3789,1 >>Turn in Assisting Arch Druid Staghelm if you have it
-    .turnin -3790,1 >>Turn in Assisting Arch Druid Staghelm if you have it
-    .turnin -5253,1 >>Turn in The Crystal of Zin-Malor if you have it
-    .target Arch Druid Fandral Staghelm
-    .isOnQuest 940,1015,1019,3789,3790,5253
 step
     .goto Darnassus,66.46,15.35
     >>Kill |cRXP_ENEMY_Credit|r (Eyes of the Sentinels)
@@ -94,16 +83,9 @@ step
 step
     .goto Darnassus,61.77,39.18
     >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
-    .turnin -1044,1 >>Turn in Answered Questions if you have it
     .turnin -1037,1 >>Turn in Velinde Starsong if you have it
     .target Thyn'tel Bladeweaver
-    .isOnQuest 1044,1037
-step << NightElf Warrior
-    .goto Darnassus,59.51,45.38
-    >>Talk to |cRXP_FRIENDLY_Mathiel|r
-    .turnin -1703,1 >>Turn in Mathiel if you have it << NightElf Warrior
-    .target Mathiel
-    .isOnQuest 1703
+    .isOnQuest 1037
 step
     .goto Darnassus,40.35,88.68
     >>Talk to |cRXP_FRIENDLY_Lariia|r
@@ -127,13 +109,6 @@ step
     .turnin -2518,1 >>Turn in Tears of the Moon if you have it
     .turnin 2519 >>Turn in The Temple of the Moon
     .target Priestess A'moora
-step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
-    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
-    .turnin -2972,1 >>Turn in Doling Justice if you have it
-    .target Tyrande Whisperwind
-    .isOnQuest 1081,2972
 step
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
@@ -191,9 +166,19 @@ step
     *Only if you have done Teldrassil (940, starts in Teldrassil)
     .isQuestTurnedIn 940
 step
-    .goto Darnassus,38.69,15.84,0
+    .goto Darnassus,34.81,9.26,0
     >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
+step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    .turnin -1015,1 >>Turn in The New Frontier if you have it
+    .turnin -1019,1 >>Turn in The New Frontier if you have it
+    .turnin -3789,1 >>Turn in Assisting Arch Druid Staghelm if you have it
+    .turnin -3790,1 >>Turn in Assisting Arch Druid Staghelm if you have it
+    .turnin -5253,1 >>Turn in The Crystal of Zin-Malor if you have it
+    .target Arch Druid Fandral Staghelm
+    .isOnQuest 1015,1019,3789,3790,5253
 step << NightElf
     .goto Darnassus,38.69,15.84
     >>Talk to |cRXP_FRIENDLY_Jartsam|r
@@ -225,15 +210,16 @@ step
 step
     .goto Darnassus,61.77,39.18
     >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .turnin -1044,1 >>Turn in Answered Questions if you have it
+    .target Thyn'tel Bladeweaver
+    .isOnQuest 1044
+step
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
     .accept 1038 >>Accept Velinde's Effects
     .target Thyn'tel Bladeweaver
     *Only if you have done Velinde Starsong (1037, starts in Ashenvale)
     .isQuestTurnedIn 1037
-step
-    .goto Darnassus,62.29,83.29
-    >>Open |cRXP_PICK_Velinde's Locker|r. Loot |cRXP_LOOT_Velinde's Journal|r (Velinde's Effects)
-    .complete 1038,1
-    .isOnQuest 1038
 step
     .goto Darnassus,59.51,45.38
     >>Talk to |cRXP_FRIENDLY_Mathiel|r
@@ -241,6 +227,18 @@ step
     .target Mathiel
     *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
     *Klockmort's Essentials: needed for quests in Gnomeregan
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
+    .turnin -2972,1 >>Turn in Doling Justice if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 1081,2972
+step
+    .goto Darnassus,62.29,83.29
+    >>Open |cRXP_PICK_Velinde's Locker|r. Loot |cRXP_LOOT_Velinde's Journal|r (Velinde's Effects)
+    .complete 1038,1
+    .isOnQuest 1038
 step
     .goto Darnassus,61.77,39.18
     >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r

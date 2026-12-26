@@ -5,7 +5,7 @@
 << Alliance
 #name 17-35 Duskwood (A)
 #displayname 17-35 Duskwood
-#next 34-45 Badlands (A)
+#next 32-57 Swamp of Sorrows (A)
 
 step
     .goto Duskwood,18.38,56.37,0
@@ -59,7 +59,6 @@ step
     .goto Duskwood,16.70,28.40
     >>Click |cRXP_PICK_Spellbook|r
     .accept 78147 >>Accept Crimes Against Anatomy
-    *Crimes Against Anatomy: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto Duskwood,16.70,28.40
     >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Crimes Against Anatomy|r (Crimes Against Anatomy)
@@ -185,19 +184,44 @@ step
     .accept 101 >>Accept The Totem of Infliction
     .target Madame Eva
 step
-    .goto Duskwood,75.34,48.75
-    >>Talk to |cRXP_FRIENDLY_Elaine Carevin|r
-    .accept 165 >>Accept The Hermit
-    .accept 164 >>Accept Deliveries to Sven
-    .target Elaine Carevin
+    .goto Duskwood,79.80,48.02
+    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
+    .accept 174 >>Accept Look to the Stars
+    .target Viktori Prism'Antras
 step
-    .goto Duskwood,79.54,71.24
+    .goto Duskwood,77.99,48.33
+    >>Buy |cRXP_LOOT_Bronze Tube|r from |cRXP_FRIENDLY_Herble Baubbletump|r (Look to the Stars)
+    .complete 174,1
+    .target Herble Baubbletump
+step
+    .goto Duskwood,79.80,48.02
+    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
+    .turnin 174 >>Turn in Look to the Stars
+    .accept 175 >>Accept Look to the Stars
+    .target Viktori Prism'Antras
+step
+    .goto Duskwood,81.99,59.09
+    >>Talk to |cRXP_FRIENDLY_Blind Mary|r
+    .turnin 175 >>Turn in Look to the Stars
+    .accept 177 >>Accept Look to the Stars
+    .target Blind Mary
+step
+    .goto Duskwood,80.90,71.96
+    >>Kill |cRXP_ENEMY_Insane Ghoul|r. Loot |cRXP_LOOT_Mary's Looking Glass|r (Look to the Stars)
     >>Kill |cRXP_ENEMY_Skeletal Mage|r (The Night Watch)
     >>Kill |cRXP_ENEMY_Skeletal Warrior|r (The Night Watch)
+    .complete 177,1
     .complete 56,2
     .complete 56,1
+    .mob Insane Ghoul
     .mob Skeletal Mage
     .mob Skeletal Warrior
+step
+    .goto Duskwood,75.34,48.75
+    >>Talk to |cRXP_FRIENDLY_Elaine Carevin|r
+    .accept 164 >>Accept Deliveries to Sven
+    .accept 165 >>Accept The Hermit
+    .target Elaine Carevin
 step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
@@ -218,28 +242,11 @@ step
     .target Abercrombie
 step
     .goto Duskwood,23.22,32.79
-    >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r until you get |cRXP_LOOT_An Old History Book|r, then use it to start the quest
-    .mob Plague Spreader
-    .mob Brain Eater
-    .mob Bone Chewer
-    .collect 2794,1,337
-    .use 2794
-    .accept 337 >>Accept An Old History Book
-    *An Old History Book: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
-step
-    .goto Duskwood,23.22,32.79
     >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r. Loot |cRXP_LOOT_Ghoul Fang|r (The Totem of Infliction)
     .complete 101,1
     .mob Plague Spreader
     .mob Brain Eater
     .mob Bone Chewer
-step
-    .goto Duskwood,16.90,35.00
-    >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
-    .complete 101,3
-    .mob Skeletal Warder
-    .mob Skeletal Raider
-    .mob Skeletal Healer
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
@@ -247,13 +254,18 @@ step
     .accept 95 >>Accept Sven's Revenge
     .target Sven Yorgen
 step
-    .goto Duskwood,15.28,46.38
-    >>Kill |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
+    .goto Duskwood,17.65,47.14
     >>Kill |cRXP_ENEMY_Skeletal Horror|r (The Night Watch)
-    .complete 57,1
+    >>Kill |cRXP_ENEMY_Skeletal Horror|r or |cRXP_ENEMY_Skeletal Fiend|r. Loot |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
     .complete 57,2
-    .mob Skeletal Fiend
+    .complete 101,3
     .mob Skeletal Horror
+    .mob Skeletal Fiend
+step
+    .goto Duskwood,22.39,43.04
+    >>Kill |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
+    .complete 57,1
+    .mob Skeletal Fiend
 step
     .goto Duskwood,21.14,55.62
     >>Open |cRXP_PICK_Memory of Valor|r. Loot |cRXP_LOOT_Raven Hill Tome|r (The Valor Family)
@@ -277,8 +289,8 @@ step
 step
     .goto Duskwood,72.62,47.62
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 96139 >>Turn in The Valor Family
     .turnin 96137 >>Turn in Ira's Dagger
+    .turnin 96139 >>Turn in The Valor Family
     .target Sirra Von'Indi
 step
     .goto Duskwood,73.54,46.82
@@ -295,7 +307,7 @@ step
 step
     .goto Duskwood,79.80,48.02
     >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .accept 174 >>Accept Look to the Stars
+    .turnin 177 >>Turn in Look to the Stars
     .target Viktori Prism'Antras
 step
     .goto Duskwood,81.99,59.09
@@ -315,6 +327,16 @@ step
     .turnin 157 >>Turn in Deliver the Thread
     .accept 158 >>Accept Zombie Juice
     .target Abercrombie
+step
+    .goto Duskwood,23.22,32.79
+    >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r until you get |cRXP_LOOT_An Old History Book|r, then use it to start the quest
+    .mob Plague Spreader
+    .mob Brain Eater
+    .mob Bone Chewer
+    .collect 2794,1,337
+    .use 2794
+    .accept 337 >>Accept An Old History Book
+    *An Old History Book: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
@@ -370,32 +392,9 @@ step
     .turnin 268 >>Turn in Return to Sven
     .target Sven Yorgen
 step
-    .goto Duskwood,7.78,34.07,0
+    .goto Duskwood,28.11,31.46,0
     >>|cRXP_WARN_The next quests are for level 24 and up. If you're lower, do another zone of your level first|r
     .xp 24
-step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .accept 323 >>Accept Proving Your Worth
-    .target Sven Yorgen
-step
-    .goto Duskwood,15.96,34.65
-    >>Kill |cRXP_ENEMY_Skeletal Warder|r (Proving Your Worth)
-    >>Kill |cRXP_ENEMY_Skeletal Raider|r (Proving Your Worth)
-    >>Kill |cRXP_ENEMY_Skeletal Healer|r (Proving Your Worth)
-    .complete 323,3
-    .complete 323,1
-    .complete 323,2
-    .mob Skeletal Warder
-    .mob Skeletal Raider
-    .mob Skeletal Healer
-step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin 323 >>Turn in Proving Your Worth
-    .accept 269 >>Accept Seeking Wisdom
-    .target Sven Yorgen
-    *Seeking Wisdom: keep it, you turn it in when you go to Bishop Farthing in Stormwind City
 step
     .goto Duskwood,28.11,31.46
     >>Talk to |cRXP_FRIENDLY_Abercrombie|r
@@ -409,33 +408,36 @@ step
     .mob Brain Eater
     .mob Bone Chewer
 step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .accept 323 >>Accept Proving Your Worth
+    .target Sven Yorgen
+step
+    .goto Duskwood,16.66,37.75
+    >>Kill |cRXP_ENEMY_Skeletal Healer|r (Proving Your Worth)
+    >>Kill |cRXP_ENEMY_Skeletal Raider|r (Proving Your Worth)
+    >>Kill |cRXP_ENEMY_Skeletal Warder|r (Proving Your Worth)
+    .complete 323,2
+    .complete 323,1
+    .complete 323,3
+    .mob Skeletal Healer
+    .mob Skeletal Raider
+    .mob Skeletal Warder
+step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .turnin 323 >>Turn in Proving Your Worth
+    .accept 269 >>Accept Seeking Wisdom
+    .target Sven Yorgen
+    *Seeking Wisdom: keep it, you turn it in when you go to Bishop Farthing in Stormwind City
+step
     .goto Duskwood,28.11,31.46
     >>Talk to |cRXP_FRIENDLY_Abercrombie|r
     .turnin 133 >>Turn in Ghoulish Effigy
     .accept 134 >>Accept Ogre Thieves
     .target Abercrombie
 step
-    .goto Duskwood,21.52,67.75
-    >>Kill |cRXP_ENEMY_Lost Defender|r until you get |cRXP_LOOT_Silvia's Sword|r, then use it to start the quest
-    .mob Lost Defender
-    .collect 281145,1,79363
-    .use 281145
-    .accept 79363 >>Accept Silvia's Sword
-step
-    .goto Duskwood,21.81,71.94
-    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
-    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
-    .complete 79363,1
-    .complete 79363,2
-    .use 281145
-    .mob Defias Night Blade
-    .mob Defias Enchanter
-step
-    .goto Duskwood,33.42,76.35
-    >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
-    .complete 134,1
-step
-    .goto Duskwood,41.61,68.88
+    .goto Duskwood,30.73,61.91
     >>Kill |cRXP_ENEMY_Lost Watcher|r until you get |cRXP_LOOT_Merrick's Bow|r, then use it to start the quest
     .mob Lost Watcher
     .collect 281142,1,96138
@@ -451,6 +453,26 @@ step
     .mob Splinter Fist Taskmaster
     .mob Splinter Fist Warrior
 step
+    .goto Duskwood,33.42,76.35
+    >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
+    .complete 134,1
+step
+    .goto Duskwood,21.52,67.75
+    >>Kill |cRXP_ENEMY_Lost Defender|r until you get |cRXP_LOOT_Silvia's Sword|r, then use it to start the quest
+    .mob Lost Defender
+    .collect 281145,1,79363
+    .use 281145
+    .accept 79363 >>Accept Silvia's Sword
+step
+    .goto Duskwood,21.47,73.02
+    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
+    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
+    .complete 79363,2
+    .complete 79363,1
+    .use 281145
+    .mob Defias Enchanter
+    .mob Defias Night Blade
+step
     .goto Duskwood,28.11,31.46
     >>Talk to |cRXP_FRIENDLY_Abercrombie|r
     .turnin 134 >>Turn in Ogre Thieves
@@ -463,12 +485,15 @@ step
     .accept 251 >>Accept Translate Abercrombie's Note
     .target Lord Ello Ebonlocke
 step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .accept 1042 >>Accept The Carevin Family
-    .target Clerk Daltry
-    *Only if you have done The Caravan Road (1041, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 1041
+    .goto Duskwood,72.62,47.62
+    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
+    .turnin 96138 >>Turn in Merrick's Bow
+    .turnin 251 >>Turn in Translate Abercrombie's Note
+    .turnin 79363 >>Turn in Silvia's Sword
+    .accept 401 >>Accept Wait for Sirra to Finish
+    .turnin 401 >>Turn in Wait for Sirra to Finish
+    .accept 252 >>Accept Translation to Ello
+    .target Sirra Von'Indi
 step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
@@ -478,15 +503,12 @@ step
     *Only if you have done The Legend of Stalvan (68, starts in Westfall)
     .isQuestTurnedIn 68
 step
-    .goto Duskwood,72.62,47.62
-    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 79363 >>Turn in Silvia's Sword
-    .turnin 96138 >>Turn in Merrick's Bow
-    .turnin 251 >>Turn in Translate Abercrombie's Note
-    .accept 401 >>Accept Wait for Sirra to Finish
-    .turnin 401 >>Turn in Wait for Sirra to Finish
-    .accept 252 >>Accept Translation to Ello
-    .target Sirra Von'Indi
+    .goto Duskwood,72.54,46.87
+    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
+    .accept 1042 >>Accept The Carevin Family
+    .target Clerk Daltry
+    *Only if you have done The Caravan Road (1041, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1041
 step
     .goto Duskwood,73.78,44.49
     >>Talk to |cRXP_FRIENDLY_Tavernkeep Smitts|r
@@ -517,6 +539,40 @@ step
     .target Jonathan Carevin
     .isQuestTurnedIn 1042
 step
+    .goto Duskwood,63.30,70.26
+    >>Kill |cRXP_ENEMY_Nightbane Shadow Weaver|r (Worgen in the Woods)
+    .complete 173,1
+    .mob Nightbane Shadow Weaver
+step
+    .goto Duskwood,73.53,79.14
+    >>Go to |cRXP_PICK_Mound of Dirt|r and do what the quest asks (The Scythe of Elune)
+    .complete 1043,1
+    .isOnQuest 1043
+step
+    .goto Duskwood,79.80,48.02
+    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
+    .accept 181 >>Accept Look to the Stars
+    .target Viktori Prism'Antras
+step
+    .goto Duskwood,75.75,47.57
+    >>Talk to |cRXP_FRIENDLY_Calor|r
+    .turnin 173 >>Turn in Worgen in the Woods
+    .accept 221 >>Accept Worgen in the Woods
+    .target Calor
+step
+    .goto Duskwood,75.32,49.02
+    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
+    .turnin 1043 >>Turn in The Scythe of Elune
+    .target Jonathan Carevin
+    .isOnQuest 1043
+step
+    .goto Duskwood,75.32,49.02
+    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
+    .accept 1044 >>Accept Answered Questions
+    .target Jonathan Carevin
+    *Answered Questions: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
+    .isQuestTurnedIn 1043
+step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .accept 58 >>Accept The Night Watch
@@ -534,6 +590,25 @@ step
     .target Commander Althea Ebonlocke
     .isQuestTurnedIn 79
 step
+    .goto Duskwood,72.54,46.87
+    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
+    .turnin 66 >>Turn in The Legend of Stalvan
+    .accept 67 >>Accept The Legend of Stalvan
+    .target Clerk Daltry
+    *The Legend of Stalvan: keep it, you turn it in when you go to Old Footlocker in Westfall
+step
+    .goto Duskwood,72.54,46.87
+    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
+    .turnin 80 >>Turn in The Legend of Stalvan
+    .target Clerk Daltry
+    .isOnQuest 80
+step
+    .goto Duskwood,72.54,46.87
+    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
+    .accept 97 >>Accept The Legend of Stalvan
+    .target Clerk Daltry
+    .isQuestTurnedIn 80
+step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
     .turnin 252 >>Turn in Translation to Ello
@@ -550,34 +625,10 @@ step
     .complete 58,1
     .mob Plague Spreader
 step
-    .goto Duskwood,63.30,70.26
-    >>Kill |cRXP_ENEMY_Nightbane Shadow Weaver|r (Worgen in the Woods)
-    .complete 173,1
-    .mob Nightbane Shadow Weaver
-step
-    .goto Duskwood,73.53,79.14
-    >>Go to |cRXP_PICK_Mound of Dirt|r and do what the quest asks (The Scythe of Elune)
-    .complete 1043,1
-    .isOnQuest 1043
-step
-    .goto Duskwood,75.32,49.02
-    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
-    .turnin 1043 >>Turn in The Scythe of Elune
-    .target Jonathan Carevin
-    .isOnQuest 1043
-step
-    .goto Duskwood,75.32,49.02
-    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
-    .accept 1044 >>Accept Answered Questions
-    .target Jonathan Carevin
-    *Answered Questions: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
-    .isQuestTurnedIn 1043
-step
-    .goto Duskwood,75.75,47.57
-    >>Talk to |cRXP_FRIENDLY_Calor|r
-    .turnin 173 >>Turn in Worgen in the Woods
-    .accept 221 >>Accept Worgen in the Woods
-    .target Calor
+    .goto Duskwood,38.00,80.00
+    >>Kill |cRXP_ENEMY_Zzarc' Vul|r. Loot |cRXP_LOOT_Ogre's Monocle|r (Look to the Stars)
+    .complete 181,1
+    .mob Zzarc' Vul
 step
     .goto Duskwood,63.98,49.83
     >>Kill |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
@@ -588,25 +639,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
     .turnin 253 >>Turn in Bride of the Embalmer
     .target Lord Ello Ebonlocke
-step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .turnin 80 >>Turn in The Legend of Stalvan
-    .target Clerk Daltry
-    .isOnQuest 80
-step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .accept 97 >>Accept The Legend of Stalvan
-    .target Clerk Daltry
-    .isQuestTurnedIn 80
-step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .turnin 66 >>Turn in The Legend of Stalvan
-    .accept 67 >>Accept The Legend of Stalvan
-    .target Clerk Daltry
-    *The Legend of Stalvan: keep it, you turn it in when you go to Old Footlocker in Westfall
 step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
@@ -624,19 +656,20 @@ step
     .turnin 221 >>Turn in Worgen in the Woods
     .target Calor
 step
+    .goto Duskwood,79.80,48.02
+    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
+    .turnin 181 >>Turn in Look to the Stars
+    .target Viktori Prism'Antras
+step
     .goto Duskwood,78.35,35.95
     >>Open |cRXP_PICK_Tear of Tilloa|r. Loot |cRXP_LOOT_Tear of Tilloa|r (A Noble Brew)
     *A Noble Brew: keep it, you turn it in when you go to Zardeth of the Black Claw in Stormwind City
     .complete 335,1
     .isOnQuest 335
 step
-    .goto The Barrens,47.81,84.93,0
+    .goto Duskwood,74.83,44.22,0
     >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
     .xp 28
-step
-    .goto The Barrens,47.81,84.93
-    >>Open |cRXP_PICK_Box of Assorted Parts|r. Loot |cRXP_LOOT_Bronze Tube|r (Look to the Stars)
-    .complete 174,1
 step
     .goto Duskwood,74.83,44.22
     >>Talk to |cRXP_FRIENDLY_Watcher Backus|r
@@ -649,23 +682,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Calor|r
     .accept 222 >>Accept Worgen in the Woods
     .target Calor
-step
-    .goto Duskwood,79.80,48.02
-    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .turnin 174 >>Turn in Look to the Stars
-    .accept 175 >>Accept Look to the Stars
-    .target Viktori Prism'Antras
-step
-    .goto Duskwood,81.99,59.09
-    >>Talk to |cRXP_FRIENDLY_Blind Mary|r
-    .turnin 175 >>Turn in Look to the Stars
-    .accept 177 >>Accept Look to the Stars
-    .target Blind Mary
-step
-    .goto Duskwood,80.90,71.96
-    >>Kill |cRXP_ENEMY_Insane Ghoul|r. Loot |cRXP_LOOT_Mary's Looking Glass|r (Look to the Stars)
-    .complete 177,1
-    .mob Insane Ghoul
 step
     .goto Duskwood,72.32,70.19
     >>Kill |cRXP_ENEMY_Nightbane Vile Fang|r (Worgen in the Woods)
@@ -726,12 +742,6 @@ step
     .turnin 223 >>Turn in Worgen in the Woods
     .target Jonathan Carevin
 step
-    .goto Duskwood,79.80,48.02
-    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .turnin 177 >>Turn in Look to the Stars
-    .accept 181 >>Accept Look to the Stars
-    .target Viktori Prism'Antras
-step
     .goto Duskwood,17.73,29.08,0
     >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
@@ -769,33 +779,23 @@ step
     .complete 228,1
     .mob Mor'Ladim
 step
-    .goto Duskwood,38.00,80.00
-    >>Kill |cRXP_ENEMY_Zzarc' Vul|r. Loot |cRXP_LOOT_Ogre's Monocle|r (Look to the Stars)
-    .complete 181,1
-    .mob Zzarc' Vul
-step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .turnin 228 >>Turn in Mor'Ladim
     .accept 229 >>Accept The Daughter Who Lived
     .target Commander Althea Ebonlocke
 step
-    .goto Duskwood,75.79,45.32
-    >>Talk to |cRXP_FRIENDLY_Madame Eva|r
-    .turnin 98 >>Turn in The Legend of Stalvan
-    .target Madame Eva
-    .isOnQuest 98
-step
-    .goto Duskwood,79.80,48.02
-    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .turnin 181 >>Turn in Look to the Stars
-    .target Viktori Prism'Antras
-step
     .goto Duskwood,74.02,47.82
     >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r
     .turnin 229 >>Turn in The Daughter Who Lived
     .accept 231 >>Accept A Daughter's Love
     .target Watcher Ladimore
+step
+    .goto Duskwood,75.79,45.32
+    >>Talk to |cRXP_FRIENDLY_Madame Eva|r
+    .turnin 98 >>Turn in The Legend of Stalvan
+    .target Madame Eva
+    .isOnQuest 98
 step
     .goto Duskwood,17.73,29.08
     >>Click |cRXP_PICK_A Weathered Grave|r

@@ -9,17 +9,13 @@
 step
     .goto Badlands,51.22,76.78,0
     >>|cRXP_WARN_The quests for Uldaman open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
+    *Bring Silver Bar for Lore for a Price
     +Start collecting the quests
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
     .accept 709 >>Accept Solution to Doom
     .target Theldurin the Lost
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .accept 2418 >>Accept Power Stones
-    .target Rigglefuzz
 step
     .goto Badlands,53.03,33.94
     >>Click |cRXP_PICK_Crumpled Map|r
@@ -31,15 +27,14 @@ step
     .accept 721 >>Accept A Sign of Hope
     .target Prospector Ryedol
 step
-    .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
-    .accept 738 >>Accept Find Agmond
-    .target Prospector Ironband
-step
-    .goto Loch Modan,37.07,49.38
-    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
-    .accept 2500 >>Accept Badlands Reagent Run
-    .target Ghak Healtouch
+    .goto Badlands,47.40,10.80
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
+    .mob Shadowforge Digger
+    .mob Shadowforge Surveyor
+    .mob Shadowforge Ruffian
+    .collect 7666,1,2198
+    .use 7666
+    .accept 2198 >>Accept The Shattered Necklace
 step
     .goto Badlands,37.90,10.59
     >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
@@ -60,23 +55,15 @@ step
     .accept 723 >>Accept Prospect of Faith
     .target Hammertoe Grez
 step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-    .collect 7666,1,2198
-    .use 7666
-    .accept 2198 >>Accept The Shattered Necklace
+    .goto Loch Modan,37.07,49.38
+    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
+    .accept 2500 >>Accept Badlands Reagent Run
+    .target Ghak Healtouch
 step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
-    .complete 2418,1
-    .complete 2418,2
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    .accept 738 >>Accept Find Agmond
+    .target Prospector Ironband
 step
     .goto Badlands,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
@@ -111,7 +98,7 @@ step
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 2418 >>Turn in Power Stones
+    .accept 2418 >>Accept Power Stones
     .target Rigglefuzz
 step
     .goto Badlands,17.18,60.02
@@ -124,22 +111,6 @@ step
     .complete 2500,3
     .mob Lesser Rock Elemental
     .mob Rock Elemental
-step
-    .goto Ironforge,36.38,3.61
-    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2198 >>Turn in The Shattered Necklace
-    .accept 2199 >>Accept Lore for a Price
-    .target Talvash del Kissel
-step
-    .goto Ironforge,74.19,9.39
-    >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
-    .accept 1360 >>Accept Reclaimed Treasures
-    .target Krom Stoutarm
-step
-    .goto Ironforge,74.64,11.74
-    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .accept 2398 >>Accept The Lost Dwarves
-    .target Prospector Stormpike
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -159,15 +130,25 @@ step
     .accept 762 >>Accept An Ambassador of Evil
     .target Historian Karnik
 step
-    .goto Loch Modan,36.23,23.53
-    >>Open |cRXP_PICK_Battered Chest|r. Loot |cRXP_LOOT_Silver Bar|r (Lore for a Price)
-    .complete 2199,1
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .accept 2398 >>Accept The Lost Dwarves
+    .target Prospector Stormpike
 step
-    .goto Loch Modan,37.07,49.38
-    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
-    .turnin 2500 >>Turn in Badlands Reagent Run
-    .accept 17 >>Accept Uldaman Reagent Run
-    .target Ghak Healtouch
+    .goto Ironforge,74.19,9.39
+    >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
+    .accept 1360 >>Accept Reclaimed Treasures
+    .target Krom Stoutarm
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
+    .turnin 2198 >>Turn in The Shattered Necklace
+    .accept 2199 >>Accept Lore for a Price
+    .target Talvash del Kissel
+step
+    .goto Loch Modan,65.93,65.62,0
+    >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    .complete 2199,1
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
@@ -186,9 +167,13 @@ step
 step
     .goto Badlands,35.52,16.36
     >>Open |cRXP_PICK_Carved Stone Urn|r. Loot |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     .complete 704,1
-    .complete 17,1
+step
+    .goto Loch Modan,37.07,49.38
+    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
+    .turnin 2500 >>Turn in Badlands Reagent Run
+    .accept 17 >>Accept Uldaman Reagent Run
+    .target Ghak Healtouch
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
@@ -236,13 +221,16 @@ step << Mage
     .accept 1956 >>Accept Power in Uldaman << Mage
     .target Tabetha
 step
-    .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
-    .turnin 704 >>Turn in Agmond's Fate
-    .target Prospector Ironband
-step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
+    >>Kill |cRXP_ENEMY_Shadowforge Surveyor|r, |cRXP_ENEMY_Shadowforge Ruffian|r or |cRXP_ENEMY_Shadowforge Digger|r. Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
+    .complete 2418,2
+    .mob Shadowforge Surveyor
+    .mob Shadowforge Ruffian
+    .mob Shadowforge Digger
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
     >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
     .turnin 2200 >>Turn in Back to Uldaman
     .accept 2201 >>Accept Find the Gems
@@ -262,7 +250,9 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     >>Open |cRXP_PICK_Tablet of Will|r. Loot |cRXP_LOOT_Tablet of Will|r (The Lost Tablets of Will)
+    .complete 17,1
     .complete 1139,1
 step << Mage
     .goto Badlands,44.60,12.10
@@ -291,18 +281,35 @@ step
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Restoring the Necklace)
     >>Explore the Hidden Chamber (The Hidden Chamber)
-    >>Talk to |cRXP_FRIENDLY_Lore Keeper of Norgannon|r or do what the quest asks there (The Platinum Discs)
+    >>Go to |cRXP_PICK_Lore Keeper of Norgannon|r and do what the quest asks (The Platinum Discs)
     .complete 2204,1
     .complete 2240,1
     .complete 2278,1
     .mob Archaedas
-    .target Lore Keeper of Norgannon
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .turnin 2278 >>Turn in The Platinum Discs
     .accept 2279 >>Accept The Platinum Discs
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Shadowforge Surveyor|r, |cRXP_ENEMY_Shadowforge Ruffian|r or |cRXP_ENEMY_Shadowforge Digger|r. Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    .complete 2418,1
+    .mob Shadowforge Surveyor
+    .mob Shadowforge Ruffian
+    .mob Shadowforge Digger
+step
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .turnin 2418 >>Turn in Power Stones
+    .target Rigglefuzz
+step
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    .turnin 704 >>Turn in Agmond's Fate
+    .target Prospector Ironband
 step
     .goto Loch Modan,37.07,49.38
     >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r

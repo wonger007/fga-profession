@@ -59,17 +59,23 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
+step << Mage
+    .goto Feralas,75.90,61.59
+    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
+    .complete 82084,2
+    .mob Zukk'ash Worker
+    .mob Zukk'ash Tunneler
+    .mob Zukk'ash Wasp
 step
-    .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .accept 2770 >>Accept Gahz'rilla
-    .target Wizzle Brassbolts
+    .goto Feralas,58.19,57.76
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
 step
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 2861 >>Turn in Tabetha's Task
-    .accept 2846 >>Accept Tiara of the Deep
-    .target Tabetha
+    .goto Mulgore,32.50,20.66
+    >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
+    .accept 96775 >>Accept Zum'rah's Head
+    .target Mazu'kon
 step
     .goto Durotar,55.95,74.72
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
@@ -77,23 +83,16 @@ step
     .accept 2936 >>Accept The Spider God
     .target Master Gadrin
 step
-    .goto Mulgore,32.50,20.66
-    >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
-    .accept 96775 >>Accept Zum'rah's Head
-    .target Mazu'kon
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 2861 >>Turn in Tabetha's Task
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
 step
-    .goto Feralas,58.19,57.76
-    >>Talk to |cRXP_FRIENDLY_Screecher Spirit|r or do what the quest asks there (Screecher Spirits)
-    .complete 3520,1
-    .use 10699
-    .target Screecher Spirit
-step << Mage
-    .goto Feralas,73.62,64.54
-    >>Kill |cRXP_ENEMY_Zukk'ash Tunneler|r, |cRXP_ENEMY_Zukk'ash Stinger|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
-    .complete 82084,2
-    .mob Zukk'ash Tunneler
-    .mob Zukk'ash Stinger
-    .mob Zukk'ash Wasp
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .accept 2770 >>Accept Gahz'rilla
+    .target Wizzle Brassbolts
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r

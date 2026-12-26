@@ -5,7 +5,7 @@
 << Alliance
 #name 09-22 Westfall (A)
 #displayname 9-22 Westfall
-#next 19-34 Wetlands (A)
+#next 17-35 Duskwood (A)
 
 step
     .goto Westfall,56.04,31.23,0
@@ -21,14 +21,30 @@ step
     *The Legend of Stalvan: from Clerk Daltry in Duskwood
     +On my way
 step
-    .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
-    .turnin -92752,1 >>Turn in Explosive Consultation if you have it
-    .accept 92742 >>Accept Testing the Wells
-    .accept 92744 >>Accept Murloc Gills
-    .target Alba Fairmoon
-    *Testing the Wells: needed for quests in The Deadmines
-    *Murloc Gills: needed for quests in The Deadmines
+    .goto Westfall,59.95,19.36
+    >>Talk to |cRXP_FRIENDLY_Farmer Furlbrow|r
+    .turnin -184,1 >>Turn in Furlbrow's Deed if you have it
+    .accept 64 >>Accept The Forgotten Heirloom
+    .target Farmer Furlbrow
+step
+    .goto Westfall,59.92,19.42
+    >>Talk to |cRXP_FRIENDLY_Verna Furlbrow|r
+    .accept 36 >>Accept Westfall Stew
+    .accept 151 >>Accept Poor Old Blanchy
+    .target Verna Furlbrow
+step
+    .goto Westfall,56.42,30.52
+    >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
+    .turnin 36 >>Turn in Westfall Stew
+    .accept 22 >>Accept Goretusk Liver Pie
+    .accept 38 >>Accept Westfall Stew
+    .target Salma Saldean
+step << Human
+    .goto Westfall,57.00,47.17
+    >>Talk to |cRXP_FRIENDLY_Quartermaster Lewis|r
+    .turnin -6285,1 >>Turn in Return to Lewis if you have it << Human
+    .accept 6181 >>Accept A Swift Message << Human
+    .target Quartermaster Lewis
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -44,33 +60,61 @@ step
     .accept 102 >>Accept Patrolling Westfall
     .target Captain Danuvin
 step << Human
-    .goto Westfall,57.00,47.17
-    >>Talk to |cRXP_FRIENDLY_Quartermaster Lewis|r
-    .turnin -6285,1 >>Turn in Return to Lewis if you have it << Human
-    .accept 6181 >>Accept A Swift Message << Human
-    .target Quartermaster Lewis
+    .goto Westfall,56.55,52.64
+    >>Talk to |cRXP_FRIENDLY_Thor|r
+    .turnin 6181 >>Turn in A Swift Message << Human
+    .accept 6281 >>Accept Continue to Stormwind << Human
+    .target Thor
+    *Continue to Stormwind: keep it, you turn it in when you go to Osric Strang in Stormwind City
 step
-    .goto Westfall,59.95,19.36
-    >>Talk to |cRXP_FRIENDLY_Farmer Furlbrow|r
-    .turnin -184,1 >>Turn in Furlbrow's Deed if you have it
-    .accept 64 >>Accept The Forgotten Heirloom
-    .target Farmer Furlbrow
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    .turnin -92752,1 >>Turn in Explosive Consultation if you have it
+    .accept 92744 >>Accept Murloc Gills
+    .accept 92742 >>Accept Testing the Wells
+    .target Alba Fairmoon
+    *Murloc Gills: needed for quests in The Deadmines
+    *Testing the Wells: needed for quests in The Deadmines
 step
-    .goto Westfall,59.92,19.42
-    >>Talk to |cRXP_FRIENDLY_Verna Furlbrow|r
-    .accept 151 >>Accept Poor Old Blanchy
-    .accept 36 >>Accept Westfall Stew
-    .target Verna Furlbrow
+    .goto Westfall,47.73,43.36
+    >>Kill |cRXP_ENEMY_Defias Trapper|r (The People's Militia)
+    .complete 12,1
+    .mob Defias Trapper
+step
+    .goto Westfall,46.08,38.14
+    >>Open |cRXP_PICK_Molsen Farm Water Well|r. Loot |cRXP_LOOT_Molsen Farm Water Sample|r (Testing the Wells)
+    .complete 92742,2
+step
+    .goto Westfall,53.15,30.63
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Okra|r (Westfall Stew)
+    .complete 38,4
+    .mob Harvest Watcher
+    .mob Rusty Harvest Golem
+    .mob Harvest Golem
+step
+    .goto Westfall,34.67,18.42
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Murloc Eye|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
+    .complete 38,2
+    .complete 92744,1
+    .mob Murloc Netter
+    .mob Murloc Minor Oracle
+    .mob Murloc Warrior
+step
+    .goto Westfall,45.49,21.72
+    >>Kill |cRXP_ENEMY_Defias Smuggler|r (The People's Militia)
+    .complete 12,2
+    .mob Defias Smuggler
+step
+    .goto Westfall,49.33,19.28
+    >>Open |cRXP_PICK_Furlbrow's Wardrobe|r. Loot |cRXP_LOOT_Furlbrow's Pocket Watch|r (The Forgotten Heirloom)
+    >>Open |cRXP_PICK_Sack of Oats|r. Loot |cRXP_LOOT_Handful of Oats|r (Poor Old Blanchy)
+    .complete 64,1
+    .complete 151,1
 step
     .goto Westfall,56.62,18.69
     >>Open |cRXP_PICK_Jansen Stead Water Well|r. Loot |cRXP_LOOT_Jansen Stead Water Sample|r (Testing the Wells)
     .complete 92742,1
-step
-    .goto Westfall,51.75,19.19
-    >>Open |cRXP_PICK_Sack of Oats|r. Loot |cRXP_LOOT_Handful of Oats|r (Poor Old Blanchy)
-    >>Open |cRXP_PICK_Furlbrow's Wardrobe|r. Loot |cRXP_LOOT_Furlbrow's Pocket Watch|r (The Forgotten Heirloom)
-    .complete 151,1
-    .complete 64,1
 step
     .goto Westfall,59.92,19.42
     >>Talk to |cRXP_FRIENDLY_Verna Furlbrow|r
@@ -82,40 +126,13 @@ step
     .turnin 64 >>Turn in The Forgotten Heirloom
     .target Farmer Furlbrow
 step
-    .goto Westfall,56.42,30.52
-    >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
-    .turnin 36 >>Turn in Westfall Stew
-    .accept 22 >>Accept Goretusk Liver Pie
-    .accept 38 >>Accept Westfall Stew
-    .target Salma Saldean
-step
-    .goto Westfall,53.15,30.63
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Okra|r (Westfall Stew)
-    .complete 38,4
-    .mob Harvest Watcher
-    .mob Rusty Harvest Golem
-    .mob Harvest Golem
-step
-    .goto Westfall,34.67,18.42
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Murloc Eye|r (Westfall Stew)
-    .complete 92744,1
-    .complete 38,2
-    .mob Murloc Netter
-    .mob Murloc Minor Oracle
-    .mob Murloc Warrior
-step
-    .goto Westfall,46.08,38.14
-    >>Open |cRXP_PICK_Molsen Farm Water Well|r. Loot |cRXP_LOOT_Molsen Farm Water Sample|r (Testing the Wells)
-    .complete 92742,2
-step
-    .goto Westfall,47.73,43.36
-    >>Kill |cRXP_ENEMY_Defias Trapper|r (The People's Militia)
-    >>Kill |cRXP_ENEMY_Defias Smuggler|r (The People's Militia)
-    .complete 12,1
-    .complete 12,2
-    .mob Defias Trapper
-    .mob Defias Smuggler
+    .goto Westfall,55.22,43.72
+    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Snout|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Liver|r (Goretusk Liver Pie)
+    .complete 38,3
+    .complete 22,1
+    .mob Young Goretusk
+    .mob Goretusk
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -131,10 +148,25 @@ step
     .target Alba Fairmoon
     *The State of the Mines: needed for quests in The Deadmines
 step
-    .goto Westfall,30.26,47.55
-    >>Kill |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
-    .complete 92745,2
-    .mob Riverpaw Miner
+    .goto Westfall,60.42,70.85
+    >>Kill |cRXP_ENEMY_Riverpaw Bandit|r, |cRXP_ENEMY_Riverpaw Taskmaster|r or |cRXP_ENEMY_Riverpaw Mystic|r. Loot |cRXP_LOOT_Gnoll Paw|r (Patrolling Westfall)
+    .complete 102,1
+    .mob Riverpaw Bandit
+    .mob Riverpaw Taskmaster
+    .mob Riverpaw Mystic
+step
+    .goto Westfall,44.04,69.24
+    >>Kill |cRXP_ENEMY_Defias Looter|r (The People's Militia)
+    >>Kill |cRXP_ENEMY_Defias Pillager|r (The People's Militia)
+    .complete 13,2
+    .complete 13,1
+    .mob Defias Looter
+    .mob Defias Pillager
+step
+    .goto Westfall,41.51,66.73
+    >>Click |cRXP_PICK_Old Footlocker|r
+    .turnin -67,1 >>Turn in The Legend of Stalvan if you have it
+    .isOnQuest 67
 step
     .goto Westfall,37.54,65.96
     >>Kill |cRXP_ENEMY_Fleshripper|r or |cRXP_ENEMY_Vultros|r. Loot |cRXP_LOOT_Stringy Vulture Meat|r (Westfall Stew)
@@ -142,50 +174,15 @@ step
     .mob Fleshripper
     .mob Vultros
 step
-    .goto Westfall,41.51,66.73
-    >>Click |cRXP_PICK_Old Footlocker|r
-    .turnin -67,1 >>Turn in The Legend of Stalvan if you have it
-    .isOnQuest 67
+    .goto Westfall,30.26,47.55
+    >>Kill |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
+    .complete 92745,2
+    .mob Riverpaw Miner
 step
-    .goto Westfall,43.39,68.83
-    >>Kill |cRXP_ENEMY_Defias Pillager|r (The People's Militia)
-    >>Kill |cRXP_ENEMY_Defias Looter|r (The People's Militia)
-    .complete 13,1
-    .complete 13,2
-    .mob Defias Pillager
-    .mob Defias Looter
-step
-    .goto Westfall,60.42,70.85
-    >>Kill |cRXP_ENEMY_Riverpaw Bandit|r, |cRXP_ENEMY_Riverpaw Taskmaster|r or |cRXP_ENEMY_Riverpaw Mystic|r. Loot |cRXP_LOOT_Gnoll Paw|r (Patrolling Westfall)
-    .complete 102,1
-    .mob Riverpaw Bandit
-    .mob Riverpaw Taskmaster
-    .mob Riverpaw Mystic
-step << Human
-    .goto Westfall,56.55,52.64
-    >>Talk to |cRXP_FRIENDLY_Thor|r
-    .turnin 6181 >>Turn in A Swift Message << Human
-    .accept 6281 >>Accept Continue to Stormwind << Human
-    .target Thor
-    *Continue to Stormwind: keep it, you turn it in when you go to Osric Strang in Stormwind City
-step
-    .goto Westfall,56.42,47.62
-    >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r
-    .turnin 102 >>Turn in Patrolling Westfall
-    .target Captain Danuvin
-step
-    .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin 13 >>Turn in The People's Militia
-    .target Gryan Stoutmantle
-step
-    .goto Westfall,55.22,43.72
-    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Liver|r (Goretusk Liver Pie)
-    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Snout|r (Westfall Stew)
-    .complete 22,1
-    .complete 38,3
-    .mob Young Goretusk
-    .mob Goretusk
+    .goto Westfall,45.32,20.46
+    >>Kill |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
+    .complete 92745,1
+    .mob Kobold Digger
 step
     .goto Westfall,56.42,30.52
     >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
@@ -193,29 +190,35 @@ step
     .turnin 38 >>Turn in Westfall Stew
     .target Salma Saldean
 step
-    .goto Westfall,45.32,20.46
-    >>Kill |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
-    .complete 92745,1
-    .mob Kobold Digger
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .turnin 13 >>Turn in The People's Militia
+    .target Gryan Stoutmantle
+step
+    .goto Westfall,56.42,47.62
+    >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r
+    .turnin 102 >>Turn in Patrolling Westfall
+    .target Captain Danuvin
 step
     .goto Westfall,52.48,52.97
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
     .turnin 92745 >>Turn in The State of the Mines
     .target Alba Fairmoon
 step
-    .goto Westfall,51.53,32.31,0
+    .goto Westfall,52.48,52.97,0
     >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Westfall,51.53,32.31
-    >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r
-    .accept 92909 >>Accept Harvesting the Harvesters
-    .target Ozwin Ironsprocket
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    .accept 92747 >>Accept Moonbrook Espionage
+    .target Alba Fairmoon
+    *Moonbrook Espionage: needed for quests in The Deadmines
 step
-    .goto Westfall,56.04,31.23
-    >>Talk to |cRXP_FRIENDLY_Farmer Saldean|r
-    .accept 9 >>Accept The Killing Fields
-    .target Farmer Saldean
+    .goto Westfall,53.98,52.98
+    >>Talk to |cRXP_FRIENDLY_Scout Galiaan|r
+    .accept 153 >>Accept Red Leather Bandanas
+    .target Scout Galiaan
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -230,16 +233,21 @@ step
     .accept 14 >>Accept The People's Militia
     .target Gryan Stoutmantle
 step
-    .goto Westfall,53.98,52.98
-    >>Talk to |cRXP_FRIENDLY_Scout Galiaan|r
-    .accept 153 >>Accept Red Leather Bandanas
-    .target Scout Galiaan
+    .goto Westfall,56.04,31.23
+    >>Talk to |cRXP_FRIENDLY_Farmer Saldean|r
+    .accept 9 >>Accept The Killing Fields
+    .target Farmer Saldean
 step
-    .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
-    .accept 92747 >>Accept Moonbrook Espionage
-    .target Alba Fairmoon
-    *Moonbrook Espionage: needed for quests in The Deadmines
+    .goto Westfall,51.53,32.31
+    >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r
+    .accept 92909 >>Accept Harvesting the Harvesters
+    .target Ozwin Ironsprocket
+step
+    .goto Westfall,38.14,50.79
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Harvester Gyrostabilizer|r (Harvesting the Harvesters)
+    .complete 92909,2
+    .mob Harvest Watcher
+    .mob Harvest Golem
 step
     .goto Westfall,36.24,54.52
     >>Open |cRXP_PICK_Alexston's Chest|r. Loot |cRXP_LOOT_A Simple Compass|r (Humble Beginnings)
@@ -261,48 +269,44 @@ step
     .turnin 136 >>Turn in Captain Sander's Hidden Treasure
     .accept 138 >>Accept Captain Sander's Hidden Treasure
 step
-    .goto Westfall,38.14,50.79
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Harvester Gyrostabilizer|r (Harvesting the Harvesters)
-    .complete 92909,2
-    .mob Harvest Watcher
-    .mob Harvest Golem
-step
-    .goto Westfall,40.52,47.79
-    >>Click |cRXP_PICK_Broken Barrel|r
-    .turnin 138 >>Turn in Captain Sander's Hidden Treasure
-    .accept 139 >>Accept Captain Sander's Hidden Treasure
-step
-    .goto Westfall,39.14,52.09
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r (The Killing Fields)
-    .complete 9,1
-    .mob Harvest Watcher
-step
-    .goto Westfall,37.41,75.38
-    >>Kill |cRXP_ENEMY_Defias Pathstalker|r (The People's Militia)
-    >>Kill |cRXP_ENEMY_Defias Knuckleduster|r (The People's Militia)
-    .complete 14,2
-    .complete 14,3
+    .goto Westfall,43.39,68.83
+    >>Kill |cRXP_ENEMY_Defias Pillager|r, |cRXP_ENEMY_Defias Looter|r or |cRXP_ENEMY_Defias Pathstalker|r. Loot |cRXP_LOOT_Red Leather Bandana|r (Red Leather Bandanas)
+    .complete 153,1
+    .mob Defias Pillager
+    .mob Defias Looter
     .mob Defias Pathstalker
-    .mob Defias Knuckleduster
 step
     .goto Westfall,30.01,86.02
     >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
     .accept 103 >>Accept Keeper of the Flame
     .target Captain Grayson
 step
+    .goto Westfall,37.23,75.33
+    >>Kill |cRXP_ENEMY_Defias Knuckleduster|r (The People's Militia)
+    >>Kill |cRXP_ENEMY_Defias Pathstalker|r (The People's Militia)
+    .complete 14,3
+    .complete 14,2
+    .mob Defias Knuckleduster
+    .mob Defias Pathstalker
+step
     .goto Westfall,41.01,79.47
     >>Kill |cRXP_ENEMY_Defias Highwayman|r (The People's Militia)
     .complete 14,1
     .mob Defias Highwayman
 step
-    .goto Westfall,43.39,68.83
-    >>Kill |cRXP_ENEMY_Defias Pillager|r, |cRXP_ENEMY_Defias Looter|r or |cRXP_ENEMY_Defias Pathstalker|r. Loot |cRXP_LOOT_Red Leather Bandana|r (Red Leather Bandanas)
+    .goto Westfall,43.42,68.19
     >>Open |cRXP_PICK_Suspicious Crate|r. Loot |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
-    .complete 153,1
     .complete 92747,1
-    .mob Defias Pillager
-    .mob Defias Looter
-    .mob Defias Pathstalker
+step
+    .goto Westfall,39.14,52.09
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r (The Killing Fields)
+    .complete 9,1
+    .mob Harvest Watcher
+step
+    .goto Westfall,40.52,47.79
+    >>Click |cRXP_PICK_Broken Barrel|r
+    .turnin 138 >>Turn in Captain Sander's Hidden Treasure
+    .accept 139 >>Accept Captain Sander's Hidden Treasure
 step
     .goto Westfall,52.48,52.97
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
@@ -329,9 +333,7 @@ step
 step
     .goto Westfall,53.15,30.63
     >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Golem Isospring|r (Harvesting the Harvesters)
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
     .complete 92909,1
-    .complete 103,1
     .mob Harvest Watcher
     .mob Rusty Harvest Golem
     .mob Harvest Golem
@@ -340,6 +342,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r
     .turnin 92909 >>Turn in Harvesting the Harvesters
     .target Ozwin Ironsprocket
+step
+    .goto Westfall,53.15,30.63
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
+    .complete 103,1
+    .mob Harvest Watcher
+    .mob Rusty Harvest Golem
+    .mob Harvest Golem
 step
     .goto Westfall,40.63,17.03
     >>Click |cRXP_PICK_Old Jug|r
@@ -355,40 +364,9 @@ step
     .turnin 103 >>Turn in Keeper of the Flame
     .target Captain Grayson
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,56.33,47.52,0
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
-step
-    .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
-    .accept 104 >>Accept The Coastal Menace
-    .accept 152 >>Accept The Coast Isn't Clear
-    .target Captain Grayson
-step
-    .goto Westfall,29.27,75.95
-    >>Kill |cRXP_ENEMY_Old Murk-Eye|r. Loot |cRXP_LOOT_Scale of Old Murk-Eye|r (The Coastal Menace)
-    .complete 104,1
-    .mob Old Murk-Eye
-step
-    .goto Westfall,26.77,72.12
-    >>Kill |cRXP_ENEMY_Murloc Tidehunter|r (The Coast Isn't Clear)
-    .complete 152,3
-    .mob Murloc Tidehunter
-step
-    .goto Westfall,26.97,55.34
-    >>Kill |cRXP_ENEMY_Murloc Oracle|r (The Coast Isn't Clear)
-    .complete 152,4
-    .mob Murloc Oracle
-step
-    .goto Westfall,28.44,32.85
-    >>Kill |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
-    .complete 152,2
-    .mob Murloc Warrior
-step
-    .goto Westfall,44.47,8.75
-    >>Kill |cRXP_ENEMY_Murloc Coastrunner|r (The Coast Isn't Clear)
-    .complete 152,1
-    .mob Murloc Coastrunner
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -441,6 +419,63 @@ step
     *The Defias Brotherhood: needed for quests in The Deadmines
     .isQuestTurnedIn 142
 step
+    .goto Westfall,41.75,59.40
+    >>Kill |cRXP_ENEMY_Dust Devil|r. Loot |cRXP_LOOT_Dust Devil Debris|r (Devils in Westfall)
+    *Devils in Westfall: keep it, you turn it in when you go to Collin Mauren in Stormwind City
+    .complete 1076,1
+    .mob Dust Devil
+    .isOnQuest 1076
+step
+    .goto Westfall,41.51,66.73
+    >>Click |cRXP_PICK_Old Footlocker|r
+    .accept 68 >>Accept The Legend of Stalvan
+    *The Legend of Stalvan: keep it, you turn it in when you go to Clerk Daltry in Duskwood
+    *Only if you have done The Legend of Stalvan (67, starts in Duskwood)
+    .isQuestTurnedIn 67
+step
+    .goto Westfall,42.55,71.53
+    >>Escort The Defias Traitor to discover where VanCleef is hiding (The Defias Brotherhood)
+    .complete 155,1
+    .isOnQuest 155
+step
+    .goto Westfall,52.70,53.80
+    >>Click |cRXP_PICK_Gnomish Tome|r
+    .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
+step
+    .goto Westfall,52.70,53.80
+    >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)
+    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79093,1
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .turnin 155 >>Turn in The Defias Brotherhood
+    .target Gryan Stoutmantle
+    .isOnQuest 155
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .accept 166 >>Accept The Defias Brotherhood
+    .target Gryan Stoutmantle
+    *The Defias Brotherhood: done inside The Deadmines. Pick it up now, finish it with a group
+    .isQuestTurnedIn 155
+step
+    .goto Westfall,56.67,47.35
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
+    .accept 214 >>Accept Red Silk Bandanas
+    .target Scout Riell
+    *Red Silk Bandanas: needed for quests in The Deadmines
+    .isQuestTurnedIn 155
+step
+    .goto Westfall,45.40,70.40
+    >>Click |cRXP_PICK_Spellbook|r
+    .accept 78142 >>Accept Bewitchments and Glamours
+step
+    .goto Westfall,45.40,70.40
+    >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Bewitchments and Glamours|r (Bewitchments and Glamours)
+    *Bewitchments and Glamours: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78142,1
+step
     .goto Westfall,42.22,82.61
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
     *Oh Brother...: keep it, you turn it in when you go to Wilder Thistlenettle in Stormwind City
@@ -478,70 +513,9 @@ step
 step
     .goto Westfall,30.01,86.02
     >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
-    .turnin 104 >>Turn in The Coastal Menace
-    .turnin 152 >>Turn in The Coast Isn't Clear
+    .accept 104 >>Accept The Coastal Menace
+    .accept 152 >>Accept The Coast Isn't Clear
     .target Captain Grayson
-step
-    .goto Westfall,42.55,71.53
-    >>Escort The Defias Traitor to discover where VanCleef is hiding (The Defias Brotherhood)
-    .complete 155,1
-    .isOnQuest 155
-step
-    .goto Westfall,52.70,53.80
-    >>Click |cRXP_PICK_Gnomish Tome|r
-    .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
-    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-step
-    .goto Westfall,52.70,53.80
-    >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)
-    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 79093,1
-step
-    .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin 155 >>Turn in The Defias Brotherhood
-    .target Gryan Stoutmantle
-    .isOnQuest 155
-step
-    .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .accept 166 >>Accept The Defias Brotherhood
-    .target Gryan Stoutmantle
-    *The Defias Brotherhood: done inside The Deadmines. Pick it up now, finish it with a group
-    .isQuestTurnedIn 155
-step
-    .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
-    .accept 214 >>Accept Red Silk Bandanas
-    .target Scout Riell
-    *Red Silk Bandanas: needed for quests in The Deadmines
-    .isQuestTurnedIn 155
-step
-    .goto Westfall,51.98,49.15
-    >>Explosives placed (Destruction in Deadmines)
-    .complete 92753,1
-    .complete 92753,2
-    .use 254553
-    .isOnQuest 92753
-step
-    .goto Westfall,37.41,50.70
-    >>Click |cRXP_PICK_Burned-Out Remains|r
-    .accept 79008 >>Accept ... and that note you found
-    *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in The Barrens
-step
-    .goto Westfall,41.75,59.40
-    >>Kill |cRXP_ENEMY_Dust Devil|r. Loot |cRXP_LOOT_Dust Devil Debris|r (Devils in Westfall)
-    *Devils in Westfall: keep it, you turn it in when you go to Collin Mauren in Stormwind City
-    .complete 1076,1
-    .mob Dust Devil
-    .isOnQuest 1076
-step
-    .goto Westfall,41.51,66.73
-    >>Click |cRXP_PICK_Old Footlocker|r
-    .accept 68 >>Accept The Legend of Stalvan
-    *The Legend of Stalvan: keep it, you turn it in when you go to Clerk Daltry in Duskwood
-    *Only if you have done The Legend of Stalvan (67, starts in Duskwood)
-    .isQuestTurnedIn 67
 step
     .goto Westfall,42.19,76.83
     >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
@@ -551,18 +525,51 @@ step
     .mob Defias Watchman
     .isOnQuest 214
 step
-    .goto Westfall,45.40,70.40
-    >>Click |cRXP_PICK_Spellbook|r
-    .accept 78142 >>Accept Bewitchments and Glamours
-    *Bewitchments and Glamours: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .goto Westfall,37.41,50.70
+    >>Click |cRXP_PICK_Burned-Out Remains|r
+    .accept 79008 >>Accept ... and that note you found
+    *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in The Barrens
 step
-    .goto Westfall,45.40,70.40
-    >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Bewitchments and Glamours|r (Bewitchments and Glamours)
-    *Bewitchments and Glamours: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 78142,1
+    .goto Westfall,51.98,49.15
+    >>Explosives placed (Destruction in Deadmines)
+    .complete 92753,1
+    .complete 92753,2
+    .use 254553
+    .isOnQuest 92753
 step
     .goto Westfall,56.67,47.35
     >>Talk to |cRXP_FRIENDLY_Scout Riell|r
     .turnin 214 >>Turn in Red Silk Bandanas
     .target Scout Riell
     .isOnQuest 214
+step
+    .goto Westfall,44.47,8.75
+    >>Kill |cRXP_ENEMY_Murloc Coastrunner|r (The Coast Isn't Clear)
+    .complete 152,1
+    .mob Murloc Coastrunner
+step
+    .goto Westfall,28.44,32.85
+    >>Kill |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
+    .complete 152,2
+    .mob Murloc Warrior
+step
+    .goto Westfall,26.97,55.34
+    >>Kill |cRXP_ENEMY_Murloc Oracle|r (The Coast Isn't Clear)
+    .complete 152,4
+    .mob Murloc Oracle
+step
+    .goto Westfall,26.77,72.12
+    >>Kill |cRXP_ENEMY_Murloc Tidehunter|r (The Coast Isn't Clear)
+    .complete 152,3
+    .mob Murloc Tidehunter
+step
+    .goto Westfall,29.27,75.95
+    >>Kill |cRXP_ENEMY_Old Murk-Eye|r. Loot |cRXP_LOOT_Scale of Old Murk-Eye|r (The Coastal Menace)
+    .complete 104,1
+    .mob Old Murk-Eye
+step
+    .goto Westfall,30.01,86.02
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    .turnin 104 >>Turn in The Coastal Menace
+    .turnin 152 >>Turn in The Coast Isn't Clear
+    .target Captain Grayson

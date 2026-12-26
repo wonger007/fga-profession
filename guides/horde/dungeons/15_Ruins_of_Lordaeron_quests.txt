@@ -19,10 +19,17 @@ step
     .mob Moss Stalker
     .mob Krethis Shadowspinner
 step
-    .goto Elwynn Forest,73.55,39.90
-    >>Kill |cRXP_ENEMY_Elmpaw|r (elite, bring help). Loot |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
+    .goto Silverpine Forest,50.41,18.50
+    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
     .complete 447,1
-    .mob Elmpaw
+    .mob Ferocious Grizzled Bear
+    .mob Giant Grizzled Bear
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 447 >>Turn in A Recipe For Death
+    .accept 450 >>Accept A Recipe For Death
+    .target Master Apothecary Faranell
 step
     .goto Tirisfal Glades,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
@@ -57,12 +64,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
     .accept 92422 >>Accept The Wrath of Rath'mael
     .target Deathguard Kristof
-step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin 447 >>Turn in A Recipe For Death
-    .accept 450 >>Accept A Recipe For Death
-    .target Master Apothecary Faranell
 step
     .goto Silverpine Forest,42.98,73.18
     >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
@@ -171,24 +172,24 @@ step
     .accept 97291 >>Accept Unending Torment
     .target Master Apothecary Faranell
 step
-    .goto Undercity,58.08,89.51
-    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
-    .turnin 92421 >>Turn in Light's Justice
-    .target Morbin Lightbane
-step
-    .goto Undercity,75.20,51.18
-    >>Buy |cRXP_LOOT_Essence of Agony|r from |cRXP_FRIENDLY_Ezekiel Graves|r (Unending Torment)
-    .complete 97291,3
-    .target Ezekiel Graves
+    .goto Undercity,54.00,49.33
+    >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
+    .complete 97291,2
 step
     .goto Undercity,65.19,49.84
     >>Buy |cRXP_LOOT_Toxic Skullcap|r from |cRXP_FRIENDLY_Tawny Grisette|r (Unending Torment)
     .complete 97291,1
     .target Tawny Grisette
 step
-    .goto Undercity,54.00,49.33
-    >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
-    .complete 97291,2
+    .goto Undercity,75.20,51.18
+    >>Buy |cRXP_LOOT_Essence of Agony|r from |cRXP_FRIENDLY_Ezekiel Graves|r (Unending Torment)
+    .complete 97291,3
+    .target Ezekiel Graves
+step
+    .goto Undercity,58.08,89.51
+    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
+    .turnin 92421 >>Turn in Light's Justice
+    .target Morbin Lightbane
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r

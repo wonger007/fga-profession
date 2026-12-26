@@ -25,7 +25,6 @@ step
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
-    .turnin -4186,1 >>Turn in The True Masters if you have it
     .turnin -121,1 >>Turn in Messenger to Stormwind if you have it
     .accept 120 >>Accept Messenger to Stormwind
     .target Magistrate Solomon
@@ -42,16 +41,8 @@ step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
     .turnin -144,1 >>Turn in Messenger to Westfall if you have it
-    .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
-    .turnin -4183,1 >>Turn in The True Masters if you have it
     .target Magistrate Solomon
-    .isOnQuest 144,146,4183
-step
-    .goto Redridge Mountains,25.79,46.44
-    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
-    .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
-    .target Dorin Songblade
-    .isOnQuest 95795
+    .isOnQuest 144
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
@@ -74,8 +65,8 @@ step
     .goto Redridge Mountains,10.37,71.26
     >>Talk to |cRXP_FRIENDLY_Guard Parker|r
     .turnin 129 >>Turn in A Free Lunch
-    .accept 130 >>Accept Visit the Herbalist
     .accept 244 >>Accept Encroaching Gnolls
+    .accept 130 >>Accept Visit the Herbalist
     .target Guard Parker
 step
     .goto Redridge Mountains,25.64,60.00
@@ -151,7 +142,7 @@ step
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
-    .accept 124 >>Accept A Baying of Gnolls
+    .accept 122 >>Accept Underbelly Scales
     .target Verner Osgood
     *Only if you have done Return to Verner (119, starts in Elwynn Forest)
     .isQuestTurnedIn 119
@@ -164,7 +155,7 @@ step
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
-    .accept 122 >>Accept Underbelly Scales
+    .accept 124 >>Accept A Baying of Gnolls
     .target Verner Osgood
     *Only if you have done Return to Verner (119, starts in Elwynn Forest)
     .isQuestTurnedIn 119
@@ -263,14 +254,20 @@ step
 step
     .goto Redridge Mountains,22.63,47.38
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
-    .accept 127 >>Accept Selling Fish
     .accept 150 >>Accept Murloc Poachers
+    .accept 127 >>Accept Selling Fish
     .target Dockmaster Baren
 step
     .goto Redridge Mountains,24.63,44.26
     >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r
     .accept 91 >>Accept Solomon's Law
     .target Bailiff Conacher
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
+    .target Magistrate Solomon
+    .isOnQuest 146
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
@@ -287,16 +284,16 @@ step
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
-    .accept 20 >>Accept Blackrock Menace
     .accept 98387 >>Accept Blackrock Blockade
+    .accept 20 >>Accept Blackrock Menace
     .target Marshal Marris
 step
-    .goto Redridge Mountains,61.99,54.10
-    >>Kill |cRXP_ENEMY_Blackrock Sentry|r, |cRXP_ENEMY_Blackrock Shadowcaster|r or |cRXP_ENEMY_Blackrock Scout|r (elite, bring help). Loot |cRXP_LOOT_Battleworn Axe|r (Blackrock Menace)
-    .complete 20,1
-    .mob Blackrock Sentry
-    .mob Blackrock Shadowcaster
-    .mob Blackrock Scout
+    .goto Redridge Mountains,47.81,41.45
+    >>Kill |cRXP_ENEMY_Greater Tarantula|r (Alther's Mill)
+    >>Go to |cRXP_PICK_Tarantula Egg|r and do what the quest asks (Alther's Mill)
+    .complete 98386,1
+    .complete 98386,2
+    .mob Greater Tarantula
 step
     .goto Redridge Mountains,73.96,48.69
     >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r until you get |cRXP_LOOT_Glowing Shadowhide Pendant|r, then use it to start the quest
@@ -307,13 +304,6 @@ step
     .use 1962
     .accept 178 >>Accept Theocritus' Retrieval
     *Theocritus' Retrieval: keep it, you turn it in when you go to Theocritus in Elwynn Forest
-step
-    .goto Redridge Mountains,73.96,48.69
-    >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r. Loot |cRXP_LOOT_Shadowhide Pendant|r (Solomon's Law)
-    .complete 91,1
-    .mob Shadowhide Darkweaver
-    .mob Shadowhide Gnoll
-    .mob Shadowhide Warrior
 step
     .goto Redridge Mountains,79.40,46.83
     >>Click |cRXP_PICK_Old Lion Statue|r
@@ -327,19 +317,26 @@ step
     .complete 98387,2
     .complete 98387,1
 step
+    .goto Redridge Mountains,61.99,54.10
+    >>Kill |cRXP_ENEMY_Blackrock Sentry|r, |cRXP_ENEMY_Blackrock Shadowcaster|r or |cRXP_ENEMY_Blackrock Scout|r (elite, bring help). Loot |cRXP_LOOT_Battleworn Axe|r (Blackrock Menace)
+    .complete 20,1
+    .mob Blackrock Sentry
+    .mob Blackrock Shadowcaster
+    .mob Blackrock Scout
+step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
-    .turnin 98387 >>Turn in Blackrock Blockade
     .turnin 20 >>Turn in Blackrock Menace
+    .turnin 98387 >>Turn in Blackrock Blockade
     .accept 115 >>Accept Shadow Magic
     .target Marshal Marris
 step
-    .goto Redridge Mountains,47.81,41.45
-    >>Kill |cRXP_ENEMY_Greater Tarantula|r (Alther's Mill)
-    >>Go to |cRXP_PICK_Tarantula Egg|r and do what the quest asks (Alther's Mill)
-    .complete 98386,1
-    .complete 98386,2
-    .mob Greater Tarantula
+    .goto Redridge Mountains,73.96,48.69
+    >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r. Loot |cRXP_LOOT_Shadowhide Pendant|r (Solomon's Law)
+    .complete 91,1
+    .mob Shadowhide Darkweaver
+    .mob Shadowhide Gnoll
+    .mob Shadowhide Warrior
 step
     .goto Redridge Mountains,58.16,49.84
     >>Click |cRXP_PICK_An Empty Jar|r
@@ -352,10 +349,10 @@ step
     .mob Blackrock Shadowcaster
 step
     .goto Redridge Mountains,53.42,59.45
-    >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Murloc Fin|r (Murloc Poachers)
     >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Spotted Sunfish|r (Selling Fish)
-    .complete 150,1
+    >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Murloc Fin|r (Murloc Poachers)
     .complete 127,1
+    .complete 150,1
     .mob Murloc Flesheater
     .mob Murloc Minor Tidecaller
     .mob Murloc Tidecaller
@@ -414,7 +411,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
     .accept 347 >>Accept Rethban Ore
     .target Foreman Oslow
-    *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
     *Only if you have done Ink Supplies (345, starts in Elwynn Forest)
     .isQuestTurnedIn 345
 step
@@ -424,15 +420,35 @@ step
     .target Verner Osgood
     .isQuestTurnedIn 124
 step
-    .goto Redridge Mountains,21.66,46.44
-    >>Click |cRXP_PICK_Wanted: Lieutenant Fangore|r
-    .accept 180 >>Accept WANTED: Lieutenant Fangore
+    .goto Redridge Mountains,25.79,46.44
+    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
+    .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
+    .accept 95772 >>Accept Songblade Search
+    .target Dorin Songblade
+    *Songblade Search: keep it, you turn it in when you go to Daewyn Songblade in Excavation Site: Wetlands
+    *Songblade Search: needed for quests in Excavation Site: Wetlands
 step
-    .goto Redridge Mountains,21.17,46.58
-    >>Talk to |cRXP_FRIENDLY_Guard Berton|r
-    .accept 386 >>Accept What Comes Around...
-    .target Guard Berton
-    *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
+    .goto Redridge Mountains,22.56,21.38
+    >>Kill |cRXP_ENEMY_Yowler|r. Loot |cRXP_LOOT_Yowler's Paw|r (Howling in the Hills)
+    .complete 126,1
+    .mob Yowler
+    .isOnQuest 126
+step
+    .goto Redridge Mountains,24.51,11.22
+    >>Kill |cRXP_ENEMY_Blackrock Champion|r (Blackrock Bounty)
+    .complete 128,1
+    .mob Blackrock Champion
+step
+    .goto Redridge Mountains,23.30,12.55
+    >>Talk to |cRXP_FRIENDLY_Corporal Keeshan|r
+    .accept 219 >>Accept Missing In Action
+    .target Corporal Keeshan
+step
+    .goto Redridge Mountains,13.56,17.11
+    >>Open |cRXP_PICK_Tin Vein|r or |cRXP_PICK_Copper Vein|r. Loot |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
+    *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
+    .complete 347,1
+    .isOnQuest 347
 step
     .goto Redridge Mountains,16.77,46.33
     >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
@@ -449,32 +465,20 @@ step
     .turnin 34 >>Turn in An Unwelcome Guest
     .target Martie Jainrose
 step
-    .goto Redridge Mountains,13.56,17.11
-    >>Open |cRXP_PICK_Tin Vein|r or |cRXP_PICK_Copper Vein|r. Loot |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
-    *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
-    .complete 347,1
-    .isOnQuest 347
-step
-    .goto Redridge Mountains,23.30,12.55
-    >>Talk to |cRXP_FRIENDLY_Corporal Keeshan|r
-    .accept 219 >>Accept Missing In Action
-    .target Corporal Keeshan
-step
-    .goto Redridge Mountains,24.51,11.22
-    >>Kill |cRXP_ENEMY_Blackrock Champion|r (Blackrock Bounty)
-    .complete 128,1
-    .mob Blackrock Champion
-step
-    .goto Redridge Mountains,22.56,21.38
-    >>Kill |cRXP_ENEMY_Yowler|r. Loot |cRXP_LOOT_Yowler's Paw|r (Howling in the Hills)
-    .complete 126,1
-    .mob Yowler
-    .isOnQuest 126
-step
     .goto Redridge Mountains,21.39,43.96
     >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
     .turnin 116 >>Turn in Dry Times
     .target Barkeep Daniels
+step
+    .goto Redridge Mountains,21.17,46.58
+    >>Talk to |cRXP_FRIENDLY_Guard Berton|r
+    .accept 386 >>Accept What Comes Around...
+    .target Guard Berton
+    *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
+step
+    .goto Redridge Mountains,21.66,46.44
+    >>Click |cRXP_PICK_Wanted: Lieutenant Fangore|r
+    .accept 180 >>Accept WANTED: Lieutenant Fangore
 step
     .goto Redridge Mountains,24.29,46.18
     >>Click |cRXP_PICK_Wanted: Incinerator Gar'im|r
@@ -516,7 +520,6 @@ step
     .goto Redridge Mountains,79.40,46.83
     >>Click |cRXP_PICK_Old Lion Statue|r
     .accept 249 >>Accept Morganth
-    *Morganth: keep it, you turn it in when you go to Theocritus in Elwynn Forest
     .isQuestTurnedIn 248
 step
     .goto Redridge Mountains,75.02,49.49
@@ -541,16 +544,11 @@ step
     .turnin 19 >>Turn in Tharil'zun
     .target Marshal Marris
 step
-    .goto Redridge Mountains,25.79,46.44
-    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
-    .accept 95772 >>Accept Songblade Search
-    .target Dorin Songblade
-    *Songblade Search: keep it, you turn it in when you go to Daewyn Songblade in Excavation Site: Wetlands
-    *Songblade Search: needed for quests in Excavation Site: Wetlands
-step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
-    .turnin 180 >>Turn in WANTED: Lieutenant Fangore
-    .turnin 169 >>Turn in WANTED: Gath'Ilzogg
+    .turnin -4183,1 >>Turn in The True Masters if you have it
     .turnin 95999 >>Turn in WANTED: Incinerator Gar'im
+    .turnin 169 >>Turn in WANTED: Gath'Ilzogg
+    .turnin 180 >>Turn in WANTED: Lieutenant Fangore
+    .turnin -4186,1 >>Turn in The True Masters if you have it
     .target Magistrate Solomon

@@ -5,7 +5,7 @@
 << Horde
 #name 13-24 Westfall (H)
 #displayname 13-24 Westfall
-#next 19-43 Hillsbrad Foothills (H)
+#next 17-42 Duskwood (H)
 
 step
     .goto Westfall,30.01,86.02,0
@@ -42,11 +42,11 @@ step
     .turnin 138 >>Turn in Captain Sander's Hidden Treasure
     .accept 139 >>Accept Captain Sander's Hidden Treasure
 step
-    .goto Westfall,46.34,33.36
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Foe Reaper 4000|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
+    .goto Westfall,53.15,30.63
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
     .complete 103,1
     .mob Harvest Watcher
-    .mob Foe Reaper 4000
+    .mob Rusty Harvest Golem
     .mob Harvest Golem
 step
     .goto Westfall,40.63,17.03
@@ -76,7 +76,6 @@ step
     .goto Westfall,45.40,70.40
     >>Click |cRXP_PICK_Spellbook|r
     .accept 78142 >>Accept Bewitchments and Glamours
-    *Bewitchments and Glamours: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto Westfall,45.40,70.40
     >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Bewitchments and Glamours|r (Bewitchments and Glamours)
@@ -86,7 +85,6 @@ step
     .goto Westfall,52.70,53.80
     >>Click |cRXP_PICK_Gnomish Tome|r
     .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
-    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto Westfall,52.70,53.80
     >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)

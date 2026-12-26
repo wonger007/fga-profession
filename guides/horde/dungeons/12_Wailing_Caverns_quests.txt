@@ -8,7 +8,7 @@
 
 step
     .goto The Barrens,63.09,37.61,0
-    >>|cRXP_WARN_The quests for Wailing Caverns open between level 11 and 15. This guide picks them all up before you go in, so at level 15 one trip does the most|r
+    >>|cRXP_WARN_The quests for Wailing Caverns open between level 12 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
     +Start collecting the quests
 step
     .goto The Barrens,63.09,37.61
@@ -59,26 +59,26 @@ step
     .accept 880 >>Accept Altered Beings
     .target Tonga Runetotem
 step
-    .goto The Barrens,46.78,39.94
-    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
-    .complete 880,1
-    .mob Oasis Snapjaw
-    .mob Oasis Snapjaw Hatchling
-step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .accept 1487 >>Accept Deviate Eradication
-    .target Ebru
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    .complete 959,1
+    .mob Mad Magglish
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
 step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    .accept 1487 >>Accept Deviate Eradication
+    .target Ebru
+step
+    .goto The Barrens,46.78,39.94
+    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
+    .complete 880,1
+    .mob Oasis Snapjaw
+    .mob Oasis Snapjaw Hatchling
 step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
@@ -86,10 +86,10 @@ step
     .accept 1489 >>Accept Hamuul Runetotem
     .target Tonga Runetotem
 step
-    .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
-    .complete 1491,1
-    .mob Devouring Ectoplasm
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .accept 962 >>Accept Serpentbloom
+    .target Apothecary Zamah
 step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
@@ -103,20 +103,10 @@ step
     .accept 914 >>Accept Leaders of the Fang
     .target Nara Wildmane
 step
-    .goto Thunder Bluff,22.81,20.89
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .accept 962 >>Accept Serpentbloom
-    .target Apothecary Zamah
-step
-    .goto The Barrens,46.00,36.50,0
-    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
-    .complete 914,2
-step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
-    >>Kill |cRXP_ENEMY_Lord Pythas|r. Loot |cRXP_LOOT_Gem of Pythas|r (Leaders of the Fang)
-    .complete 914,3
-    .mob Lord Pythas
+    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
+    .complete 914,2
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Still inside Wailing Caverns|r
@@ -129,24 +119,49 @@ step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Still inside Wailing Caverns|r
     >>Kill |cRXP_ENEMY_Lord Cobrahn|r or |cRXP_ENEMY_Cobrahn Snake Form|r. Loot |cRXP_LOOT_Gem of Cobrahn|r (Leaders of the Fang)
+    >>Kill |cRXP_ENEMY_Lord Pythas|r. Loot |cRXP_LOOT_Gem of Pythas|r (Leaders of the Fang)
     >>Kill |cRXP_ENEMY_Lord Serpentis|r. Loot |cRXP_LOOT_Gem of Serpentis|r (Leaders of the Fang)
+    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    >>Kill |cRXP_ENEMY_Deviate Coiler|r, |cRXP_ENEMY_Deviate Stinglash|r or |cRXP_ENEMY_Deviate Creeper|r. Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r, |cRXP_ENEMY_Evolving Ectoplasm|r or |cRXP_ENEMY_Nightmare Ectoplasm|r. Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
     .complete 914,1
+    .complete 914,3
     .complete 914,4
+    .complete 962,1
+    .complete 1486,1
     .complete 1487,1
     .complete 1487,2
     .complete 1487,3
     .complete 1487,4
+    .complete 1491,1
     .mob Lord Cobrahn
     .mob Cobrahn Snake Form
+    .mob Lord Pythas
     .mob Lord Serpentis
+    .mob Deviate Coiler
+    .mob Deviate Stinglash
+    .mob Deviate Creeper
     .mob Deviate Ravager
     .mob Deviate Viper
     .mob Deviate Shambler
     .mob Deviate Dreadfang
+    .mob Devouring Ectoplasm
+    .mob Evolving Ectoplasm
+    .mob Nightmare Ectoplasm
+step
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .turnin 1486 >>Turn in Deviate Hides
+    .target Nalpak
+step
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    .turnin 1487 >>Turn in Deviate Eradication
+    .target Ebru
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
@@ -168,25 +183,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
     .turnin 6981 >>Turn in The Glowing Shard
     .target Falla Sagewind
-step
-    .goto The Barrens,47.49,32.92
-    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
-    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
-    .complete 962,1
-    .complete 1486,1
-    .mob Deviate Creeper
-    .mob Deviate Slayer
-    .mob Deviate Lurker
-step
-    .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .turnin 1486 >>Turn in Deviate Hides
-    .target Nalpak
-step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .turnin 1487 >>Turn in Deviate Eradication
-    .target Ebru
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r

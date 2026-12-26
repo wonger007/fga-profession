@@ -28,18 +28,11 @@ step
     .goto Burning Steppes,28.96,28.93
     >>Click |cRXP_PICK_Book|r
     .accept 81953 >>Accept Stonewrought Design
-    *Stonewrought Design: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto Burning Steppes,28.96,28.93
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Stonewrought Design|r (Stonewrought Design)
     *Stonewrought Design: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete 81953,1
-step
-    .goto Burning Steppes,40.20,34.24
-    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
-    .turnin -4122,1 >>Turn in Grark Lorkrub if you have it
-    .target Grark Lorkrub
-    .isOnQuest 4122
 step
     .goto Burning Steppes,53.00,24.40
     >>Talk to |cRXP_FRIENDLY_Red Bag|r
@@ -55,7 +48,6 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin -4810,1 >>Turn in Return to Tinkee if you have it
-    .turnin -4907,1 >>Turn in Tinkee Steamboil if you have it
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
     *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
@@ -87,7 +79,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Sha'ni Proudtusk|r
     .accept 3822 >>Accept Krom'Grul
     .target Sha'ni Proudtusk
-    *Krom'Grul: keep it, you turn it in when you go to Thal'trak Proudtusk in Badlands
     *Only if you have done Dreadmaul Rock (3821, starts in Badlands)
     .isQuestTurnedIn 3821
 step
@@ -118,9 +109,14 @@ step
 step
     .goto Burning Steppes,40.20,34.24
     >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
+    .turnin -4122,1 >>Turn in Grark Lorkrub if you have it
+    .target Grark Lorkrub
+    .isOnQuest 4122
+step
+    .goto Burning Steppes,40.20,34.24
+    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
     .accept 4121 >>Accept Precarious Predicament
     .target Grark Lorkrub
-    *Precarious Predicament: keep it, you turn it in when you go to Lexlort in Badlands
     *Precarious Predicament: needed for quests in Blackrock Depths
     *Only if you have done Grark Lorkrub (4122, starts in Badlands)
     .isQuestTurnedIn 4122
@@ -162,11 +158,10 @@ step
     .isQuestTurnedIn 3481
 step
     .goto Burning Steppes,95.09,31.56
-    >>Kill |cRXP_ENEMY_Cyrus Therepentous|r (elite, bring help) (A Taste of Flame)
+    >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
     .complete 4022,1
     .complete 4022,2
-    .mob Cyrus Therepentous
     .mob Frenzied Black Drake
     .isOnQuest 4022
 step
@@ -194,6 +189,12 @@ step
     .target Kibler
     *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
     *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin -4907,1 >>Turn in Tinkee Steamboil if you have it
+    .target Tinkee Steamboil
+    .isOnQuest 4907
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -233,7 +234,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Red Bag|r
     .accept 84211 >>Accept Poacher's Den
     .target Red Bag
-    *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
     *Only if you have done Red Bag Blues (84146, starts in Winterspring)
     .isQuestTurnedIn 84146
 step
@@ -248,7 +248,6 @@ step
     .goto Burning Steppes,26.40,24.45
     >>Click |cRXP_PICK_Book|r
     .accept 84396 >>Accept Magma or Lava?
-    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
 step
     .goto Burning Steppes,26.40,24.45
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)

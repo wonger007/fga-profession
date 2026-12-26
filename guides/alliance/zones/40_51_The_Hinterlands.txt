@@ -5,7 +5,7 @@
 << Alliance
 #name 40-51 The Hinterlands (A)
 #displayname 40-51 The Hinterlands
-#next 49-60 Burning Steppes (A)
+#next 50-60 Western Plaguelands (A)
 
 step
     .goto The Hinterlands,17.60,50.40,0
@@ -68,22 +68,21 @@ step
     .complete 2988,2
     .complete 2988,1
 step
-    .goto The Hinterlands,27.97,57.96
-    >>Kill |cRXP_ENEMY_Witherbark Hideskinner|r, |cRXP_ENEMY_Witherbark Scalper|r or |cRXP_ENEMY_Witherbark Venomblood|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
-    .complete 2880,1
-    .mob Witherbark Hideskinner
-    .mob Witherbark Scalper
-    .mob Witherbark Venomblood
-step
     .goto The Hinterlands,36.00,72.80
     >>Click |cRXP_PICK_Book|r
     .accept 81954 >>Accept Venomous Journeys
-    *Venomous Journeys: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto The Hinterlands,36.00,72.80
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Venomous Journeys|r (Venomous Journeys)
     *Venomous Journeys: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 81954,1
+step
+    .goto The Hinterlands,46.28,66.93
+    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
+    .complete 2880,1
+    .mob Vilebranch Soothsayer
+    .mob Vilebranch Axe Thrower
+    .mob Vilebranch Scalper
 step
     .goto The Hinterlands,31.99,57.31
     >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
@@ -152,7 +151,6 @@ step
     .turnin 485 >>Turn in Find OOX-09/HL!
     .accept 836 >>Accept Rescue OOX-09/HL!
     .target Homing Robot OOX-09/HL
-    *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
 step
     .goto The Hinterlands,57.53,42.78
     >>Kill |cRXP_ENEMY_Green Sludge|r (Skulk Rock Clean-up)

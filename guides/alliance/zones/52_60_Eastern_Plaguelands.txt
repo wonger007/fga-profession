@@ -47,7 +47,7 @@ step
     .isQuestTurnedIn 5210
 step
     .goto Eastern Plaguelands,69.93,53.72,0
-    >>Get |cRXP_LOOT_Thorium Bar|r. Check the quest log for where (That's Asking A Lot)
+    >>Bring |cRXP_LOOT_Thorium Bar|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     .complete 6026,1
 step
     .goto Eastern Plaguelands,69.93,53.72
@@ -56,7 +56,7 @@ step
     .target Caretaker Alen
 step
     .goto Eastern Plaguelands,46.86,55.43,0
-    >>Get |cRXP_LOOT_Golden Rod|r. Check the quest log for where (That's Asking A Lot)
+    >>Bring |cRXP_LOOT_Golden Rod|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     .complete 6026,2
 step
     .goto Eastern Plaguelands,46.86,55.43
@@ -76,7 +76,7 @@ step
     .target Pamela Redpath
 step
     .goto Eastern Plaguelands,44.34,41.18,0
-    >>Get |cRXP_LOOT_Unstable Trigger|r. Check the quest log for where (That's Asking A Lot)
+    >>Bring |cRXP_LOOT_Unstable Trigger|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     .complete 6026,4
 step
     .goto Eastern Plaguelands,44.34,41.18
@@ -106,14 +106,13 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin -5848,1 >>Turn in Of Love and Family if you have it
-    .accept 5543 >>Accept Blood Tinged Skies
-    .accept 5542 >>Accept Demon Dogs
     .accept 5544 >>Accept Carrion Grubbage
+    .accept 5542 >>Accept Demon Dogs
+    .accept 5543 >>Accept Blood Tinged Skies
     .target Tirion Fordring
-    *Blood Tinged Skies: needed for quests in Stratholme
-    *Demon Dogs: needed for quests in Stratholme
     *Carrion Grubbage: needed for quests in Stratholme
+    *Demon Dogs: needed for quests in Stratholme
+    *Blood Tinged Skies: needed for quests in Stratholme
 step
     .goto Eastern Plaguelands,23.07,72.63
     >>Kill |cRXP_ENEMY_Zaeldarr the Outcast|r. Loot |cRXP_LOOT_Zaeldarr's Head|r (Zaeldarr the Outcast)
@@ -138,6 +137,37 @@ step
     .complete 5543,1
     .mob Plaguebat
 step
+    .goto Eastern Plaguelands,69.93,53.72
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
+    .turnin 6021 >>Turn in Zaeldarr the Outcast
+    .target Caretaker Alen
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
+    .accept 5503 >>Accept Argent Dawn Commission
+    .turnin 5503 >>Turn in Argent Dawn Commission
+    .target Duke Nicholas Zverenhoff
+step
+    .goto Eastern Plaguelands,71.70,50.04
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    .turnin 5181 >>Turn in Villains of Darrowshire
+    .target Carlin Redpath
+    .isOnQuest 5181
+step
+    .goto Eastern Plaguelands,71.70,50.04
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    .turnin 5241 >>Turn in Uncle Carlin
+    .accept 5211 >>Accept Defenders of Darrowshire
+    .target Carlin Redpath
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin -5522,1 >>Turn in Leonid Barthalomew if you have it
+    .turnin -5462,1 >>Turn in The Dying, Ras Frostwhisper if you have it
+    .target Leonid Barthalomew the Revered
+    .isOnQuest 5522,5462
+step
     .goto Eastern Plaguelands,70.88,48.21
     >>Talk to |cRXP_FRIENDLY_Argent Medic|r
     .turnin 8152 >>Turn in Rapid Escape
@@ -156,62 +186,42 @@ step
     .accept 6041 >>Accept When Smokey Sings, I Get Violent
     .target Smokey LaRue
 step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5529 >>Accept Plagued Hatchlings
-    .target Betina Bigglezink
-    *Plagued Hatchlings: done inside Scholomance. Pick it up now, finish it with a group
-step
-    .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5181 >>Turn in Villains of Darrowshire
-    .target Carlin Redpath
-    .isOnQuest 5181
-step
-    .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5241 >>Turn in Uncle Carlin
-    .accept 5211 >>Accept Defenders of Darrowshire
-    .target Carlin Redpath
-step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .turnin -5262,1 >>Turn in The Truth Comes Crashing Down if you have it
-    .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
-    .accept 5503 >>Accept Argent Dawn Commission
-    .turnin 5503 >>Turn in Argent Dawn Commission
-    .target Duke Nicholas Zverenhoff
-step
-    .goto Eastern Plaguelands,69.93,53.72
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
-    .turnin 6021 >>Turn in Zaeldarr the Outcast
-    .target Caretaker Alen
-step
     .goto Eastern Plaguelands,51.72,58.32
-    >>Talk to |cRXP_FRIENDLY_Darrowshire Spirit|r or do what the quest asks there (Defenders of Darrowshire)
+    >>Go to |cRXP_PICK_Darrowshire Spirit|r and do what the quest asks (Defenders of Darrowshire)
     .complete 5211,1
-    .target Darrowshire Spirit
-step
-    .goto Eastern Plaguelands,50.97,45.73
-    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
-    .complete 5544,1
-    .mob Carrion Grub
 step
     .goto Eastern Plaguelands,48.06,49.08
     >>Kill |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
     .complete 5542,2
     .mob Plaguehound
 step
-    .goto Eastern Plaguelands,27.40,32.90
+    .goto Eastern Plaguelands,50.97,45.73
+    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
+    .complete 5544,1
+    .mob Carrion Grub
+step
+    .goto Eastern Plaguelands,44.45,28.28
     >>Kill |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
     .complete 5542,3
     .mob Frenzied Plaguehound
 step
+    .goto Eastern Plaguelands,40.52,35.35
+    >>Talk to |cRXP_FRIENDLY_Argent Medic|r
+    .turnin 97986 >>Turn in Argent Arbiter
+    .target Argent Medic
+    .isOnQuest 97986
+step
+    .goto Eastern Plaguelands,40.52,35.35
+    >>Talk to |cRXP_FRIENDLY_Argent Medic|r
+    .accept 98109 >>Accept Bleeding Edge
+    .target Argent Medic
+    .isQuestTurnedIn 97986
+step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5544 >>Turn in Carrion Grubbage
-    .turnin 5542 >>Turn in Demon Dogs
     .turnin 5543 >>Turn in Blood Tinged Skies
+    .turnin 5542 >>Turn in Demon Dogs
+    .turnin 5544 >>Turn in Carrion Grubbage
     .accept 5742 >>Accept Redemption
     .target Tirion Fordring
     *Redemption: needed for quests in Stratholme
@@ -250,71 +260,19 @@ step
     .accept 6164 >>Accept Augustus' Receipt Book
     .target Augustus the Touched
 step
-    .goto Eastern Plaguelands,22.69,29.17
-    >>Talk to |cRXP_FRIENDLY_Scourge Structure|r or do what the quest asks there (When Smokey Sings, I Get Violent)
+    .goto Eastern Plaguelands,14.04,24.22
+    >>Open |cRXP_PICK_Augustus' Receipt Book|r. Loot |cRXP_LOOT_Augustus' Receipt Book|r (Augustus' Receipt Book)
+    .complete 6164,1
+step
+    .goto Eastern Plaguelands,11.36,26.37
+    >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r
+    .turnin 6164 >>Turn in Augustus' Receipt Book
+    .target Augustus the Touched
+step
+    .goto Eastern Plaguelands,24.73,17.85
+    >>Go to |cRXP_PICK_Scourge Structure|r and do what the quest asks (When Smokey Sings, I Get Violent)
     .complete 6041,1
     .use 15736
-    .target Scourge Structure
-step
-    .goto Eastern Plaguelands,40.52,35.35
-    >>Talk to |cRXP_FRIENDLY_Argent Medic|r
-    .turnin 97986 >>Turn in Argent Arbiter
-    .target Argent Medic
-    .isOnQuest 97986
-step
-    .goto Eastern Plaguelands,40.52,35.35
-    >>Talk to |cRXP_FRIENDLY_Argent Medic|r
-    .accept 98109 >>Accept Bleeding Edge
-    .target Argent Medic
-    .isQuestTurnedIn 97986
-step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .turnin 6041 >>Turn in When Smokey Sings, I Get Violent
-    .target Smokey LaRue
-step
-    .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5211 >>Turn in Defenders of Darrowshire
-    .target Carlin Redpath
-step
-    .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5168 >>Turn in Heroes of Darrowshire
-    .target Carlin Redpath
-    .isOnQuest 5168
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .turnin -5462,1 >>Turn in The Dying, Ras Frostwhisper if you have it
-    .turnin -5522,1 >>Turn in Leonid Barthalomew if you have it
-    .target Leonid Barthalomew the Revered
-    .isOnQuest 5462,5522
-step
-    .goto Eastern Plaguelands,62.53,26.81
-    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
-    .complete 5845,1
-step
-    .goto Eastern Plaguelands,63.76,10.22
-    >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    *The Lost Tablets of Mosh'aru: keep it, you turn it in when you go to Prospector Ironboot in Tanaris
-    .complete 5065,2
-    .complete 5065,1
-    .isOnQuest 5065
-step
-    .goto Eastern Plaguelands,50.92,11.48
-    >>Talk to |cRXP_FRIENDLY_Adon|r
-    .turnin 98109 >>Turn in Bleeding Edge
-    .target Adon
-    .isOnQuest 98109
-step
-    .goto Eastern Plaguelands,50.92,11.48
-    >>Talk to |cRXP_FRIENDLY_Adon|r
-    .accept 97987 >>Accept Stormwind's High Order
-    .target Adon
-    *Stormwind's High Order: keep it, you turn it in when you go to Saera Wirraway in Stormwind City
-    .isQuestTurnedIn 98109
 step
     .goto Eastern Plaguelands,46.49,16.03
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
@@ -329,14 +287,52 @@ step
     *Only if you have done Troubled Spirits of Kel'Theril (5245, starts in Winterspring)
     .isQuestTurnedIn 5245
 step
-    .goto Eastern Plaguelands,14.04,24.22
-    >>Open |cRXP_PICK_Augustus' Receipt Book|r. Loot |cRXP_LOOT_Augustus' Receipt Book|r (Augustus' Receipt Book)
-    .complete 6164,1
+    .goto Eastern Plaguelands,50.92,11.48
+    >>Talk to |cRXP_FRIENDLY_Adon|r
+    .turnin 98109 >>Turn in Bleeding Edge
+    .target Adon
+    .isOnQuest 98109
 step
-    .goto Eastern Plaguelands,11.36,26.37
-    >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r
-    .turnin 6164 >>Turn in Augustus' Receipt Book
-    .target Augustus the Touched
+    .goto Eastern Plaguelands,50.92,11.48
+    >>Talk to |cRXP_FRIENDLY_Adon|r
+    .accept 97987 >>Accept Stormwind's High Order
+    .target Adon
+    *Stormwind's High Order: keep it, you turn it in when you go to Saera Wirraway in Stormwind City
+    .isQuestTurnedIn 98109
+step
+    .goto Eastern Plaguelands,63.43,7.84
+    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    *The Lost Tablets of Mosh'aru: keep it, you turn it in when you go to Prospector Ironboot in Tanaris
+    .complete 5065,1
+    .complete 5065,2
+    .isOnQuest 5065
+step
+    .goto Eastern Plaguelands,62.53,26.81
+    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
+    .complete 5845,1
+step
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    .turnin 6041 >>Turn in When Smokey Sings, I Get Violent
+    .target Smokey LaRue
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .accept 5529 >>Accept Plagued Hatchlings
+    .target Betina Bigglezink
+    *Plagued Hatchlings: done inside Scholomance. Pick it up now, finish it with a group
+step
+    .goto Eastern Plaguelands,71.70,50.04
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    .turnin 5211 >>Turn in Defenders of Darrowshire
+    .target Carlin Redpath
+step
+    .goto Eastern Plaguelands,71.70,50.04
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    .turnin 5168 >>Turn in Heroes of Darrowshire
+    .target Carlin Redpath
+    .isOnQuest 5168
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -354,10 +350,9 @@ step
     >>Click |cRXP_PICK_Torn Scroll|r
     .accept 6024 >>Accept Hameya's Plea
 step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Kill |cRXP_ENEMY_Nathanos Blightcaller|r (elite, bring help) (The Eastern Plagues)
-    +The Eastern Plagues: part 4 done
-    .mob Nathanos Blightcaller
+    .goto Eastern Plaguelands,24.28,68.11
+    >>Open |cRXP_PICK_Mangled Human Remains|r. Loot |cRXP_LOOT_SI:7 Insignia (Rutger)|r (The Eastern Plagues)
+    +The Eastern Plagues: part 1 done
     .isOnQuest 6185
 step
     .goto Eastern Plaguelands,22.23,63.51
@@ -367,20 +362,23 @@ step
     .mob Nathanos Blightcaller
     .isOnQuest 6187
 step
-    .goto Eastern Plaguelands,22.49,63.58
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Kill |cRXP_ENEMY_Nathanos Blightcaller|r (elite, bring help) (The Eastern Plagues)
     >>The Blightcaller Uncovered (The Eastern Plagues)
     >>Open |cRXP_PICK_Mangled Human Remains|r. Loot |cRXP_LOOT_SI:7 Insignia (Fredo)|r (The Eastern Plagues)
     >>Open |cRXP_PICK_Mangled Human Remains|r. Loot |cRXP_LOOT_SI:7 Insignia (Turyen)|r (The Eastern Plagues)
-    *The Eastern Plagues has more parts after this
-    *The Eastern Plagues has more parts after this
-    *The Eastern Plagues has more parts after this
-    +Done here
+    *The Eastern Plagues: keep it, you turn it in when you go to Flint Shadowmore in Western Plaguelands
+    .complete 6185,1
+    .complete 6185,2
+    .complete 6185,3
+    .complete 6185,4
+    .complete 6185,5
+    .mob Nathanos Blightcaller
     .isOnQuest 6185
 step
     .goto Eastern Plaguelands,47.30,42.23
     >>Click |cRXP_PICK_Book|r
     .accept 84400 >>Accept The Knight and the Lady
-    *The Knight and the Lady: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
 step
     .goto Eastern Plaguelands,47.30,42.23
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_The Knight and the Lady|r (The Knight and the Lady)
@@ -395,6 +393,7 @@ step
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .turnin -5262,1 >>Turn in The Truth Comes Crashing Down if you have it
     .accept 5251 >>Accept The Archivist
     .target Duke Nicholas Zverenhoff
     *The Archivist: done inside Stratholme. Pick it up now, finish it with a group
@@ -455,25 +454,26 @@ step
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .accept 5463 >>Accept Menethil's Gift
-    .target Leonid Barthalomew the Revered
-    *Menethil's Gift: needed for quests in Scholomance, Stratholme
-    *Only if you have done The Dying, Ras Frostwhisper (5462, starts in Western Plaguelands)
-    .isQuestTurnedIn 5462
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .accept 5243 >>Accept Houses of the Holy
     .target Leonid Barthalomew the Revered
     *Houses of the Holy: done inside Stratholme. Pick it up now, finish it with a group
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .accept 5531 >>Accept Betina Bigglezink
+    .accept 5463 >>Accept Menethil's Gift
     .target Leonid Barthalomew the Revered
-    *Betina Bigglezink: needed for quests in Scholomance
-    *Only if you have done Leonid Barthalomew (5522, starts in Burning Steppes)
-    .isQuestTurnedIn 5522
+    *Menethil's Gift: needed for quests in Scholomance, Stratholme
+    *Only if you have done The Dying, Ras Frostwhisper (5462, starts in Western Plaguelands)
+    .isQuestTurnedIn 5462
+step
+    .goto Eastern Plaguelands,71.86,48.27
+    >>Click |cRXP_PICK_Book|r
+    .accept 84398 >>Accept A Study of the Light
+step
+    .goto Eastern Plaguelands,71.86,48.27
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_A Study of the Light|r (A Study of the Light)
+    *A Study of the Light: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84398,1
 step
     .goto Eastern Plaguelands,61.96,11.11
     >>Kill |cRXP_ENEMY_Infiltrator Hameya|r. Loot |cRXP_LOOT_Hameya's Key|r (Hameya's Plea)
@@ -492,6 +492,15 @@ step
     .target Aurora Skycaller
     .isQuestTurnedIn 5246
 step
+    .goto Eastern Plaguelands,26.43,15.13
+    >>Click |cRXP_PICK_Book|r
+    .accept 84401 >>Accept Scourge: Undead Menace or Misunderstood?
+step
+    .goto Eastern Plaguelands,26.43,15.13
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Scourge: Undead Menace or Misunderstood?|r (Scourge: Undead Menace or Misunderstood?)
+    *Scourge: Undead Menace or Misunderstood?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84401,1
+step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Click |cRXP_PICK_Menethil's Gift|r
@@ -499,21 +508,11 @@ step
     .isOnQuest 5463
 step
     .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Still inside Stratholme|r
+    >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Click |cRXP_PICK_Menethil's Gift|r
     .accept 5464 >>Accept Menethil's Gift
     *Menethil's Gift: needed for quests in Scholomance
     .isQuestTurnedIn 5463
-step
-    .goto Eastern Plaguelands,26.43,15.13
-    >>Click |cRXP_PICK_Book|r
-    .accept 84401 >>Accept Scourge: Undead Menace or Misunderstood?
-    *Scourge: Undead Menace or Misunderstood?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-step
-    .goto Eastern Plaguelands,26.43,15.13
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Scourge: Undead Menace or Misunderstood?|r (Scourge: Undead Menace or Misunderstood?)
-    *Scourge: Undead Menace or Misunderstood?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84401,1
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r
@@ -521,6 +520,12 @@ step
     .accept 5282 >>Accept The Restless Souls
     .target Egan
     *The Restless Souls: done inside Stratholme. Pick it up now, finish it with a group
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin -5848,1 >>Turn in Of Love and Family if you have it
+    .target Tirion Fordring
+    .isOnQuest 5848
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -542,26 +547,14 @@ step
     .target Chromie
     .isQuestTurnedIn 5941
 step
-    .goto Feralas,58.94,35.97,0
-    >>Get |cRXP_LOOT_Crystal Restore|r. Check the quest log for where (Fragments of the Past)
-    .complete 5247,2
-    .isOnQuest 5247
-step
-    .goto Feralas,58.94,35.97
-    >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r (Fragments of the Past)
-    .complete 5247,3
-    .isOnQuest 5247
-step
-    .goto Eastern Plaguelands,33.62,78.46,0
-    >>Get |cRXP_LOOT_Enchanted Thorium Bar|r. Check the quest log for where (Fragments of the Past)
-    .complete 5247,1
-    .isOnQuest 5247
+    .goto Eastern Plaguelands,23.58,73.79
+    >>Click |cRXP_PICK_Mound of Dirt|r
+    .turnin 6024 >>Turn in Hameya's Plea
 step
     .goto Eastern Plaguelands,33.62,78.46
-    >>Talk to |cRXP_FRIENDLY_Joseph Redpath|r or do what the quest asks there (The Battle of Darrowshire)
+    >>Go to |cRXP_PICK_Joseph Redpath|r and do what the quest asks (The Battle of Darrowshire)
     .complete 5721,1
     .use 15209
-    .target Joseph Redpath
     .isOnQuest 5721
 step
     .goto Eastern Plaguelands,31.15,77.98
@@ -581,19 +574,20 @@ step
     .turnin 5942 >>Turn in Hidden Treasures
     .isOnQuest 5942
 step
-    .goto Eastern Plaguelands,23.58,73.79
-    >>Click |cRXP_PICK_Mound of Dirt|r
-    .turnin 6024 >>Turn in Hameya's Plea
+    .goto Feralas,58.94,35.97,0
+    >>Get |cRXP_LOOT_Crystal Restore|r. Check the quest log for where (Fragments of the Past)
+    .complete 5247,2
+    .isOnQuest 5247
 step
-    .goto Eastern Plaguelands,24.28,68.11
-    >>Open |cRXP_PICK_Mangled Human Remains|r. Loot |cRXP_LOOT_SI:7 Insignia (Rutger)|r (The Eastern Plagues)
-    *The Eastern Plagues: keep it, you turn it in when you go to Flint Shadowmore in Western Plaguelands
-    .complete 6185,1
-    .complete 6185,2
-    .complete 6185,3
-    .complete 6185,4
-    .complete 6185,5
-    .isOnQuest 6185
+    .goto Feralas,58.94,35.97
+    >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r (Fragments of the Past)
+    .complete 5247,3
+    .isOnQuest 5247
+step
+    .goto Eastern Plaguelands,46.49,16.03,0
+    >>Bring |cRXP_LOOT_Enchanted Thorium Bar|r: from the auction house, a vendor or a profession (Fragments of the Past)
+    .complete 5247,1
+    .isOnQuest 5247
 step
     .goto Eastern Plaguelands,46.49,16.03
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
@@ -614,16 +608,6 @@ step
     .target Smokey LaRue
     *The Great Ezra Grimm: done inside Stratholme. Pick it up now, finish it with a group
 step
-    .goto Eastern Plaguelands,71.86,48.27
-    >>Click |cRXP_PICK_Book|r
-    .accept 84398 >>Accept A Study of the Light
-    *A Study of the Light: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-step
-    .goto Eastern Plaguelands,71.86,48.27
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_A Study of the Light|r (A Study of the Light)
-    *A Study of the Light: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84398,1
-step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin 5464 >>Turn in Menethil's Gift
@@ -637,6 +621,14 @@ step
     *Soulbound Keepsake: keep it, you turn it in when you go to Magistrate Marduke in Western Plaguelands
     *Soulbound Keepsake: needed for quests in Scholomance
     .isQuestTurnedIn 5464
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .accept 5531 >>Accept Betina Bigglezink
+    .target Leonid Barthalomew the Revered
+    *Betina Bigglezink: needed for quests in Scholomance
+    *Only if you have done Leonid Barthalomew (5522, starts in Burning Steppes)
+    .isQuestTurnedIn 5522
 step
     .goto Eastern Plaguelands,71.96,48.41
     >>Click |cRXP_PICK_The Argent Hold|r

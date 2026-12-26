@@ -46,12 +46,12 @@ step
     .target Magus Wordeen Voidglare
 step
     .goto Alterac Mountains,25.10,57.50
-    >>Talk to |cRXP_FRIENDLY_Dalaran Summoner|r or do what the quest asks there (Dalaran Patrols)
-    >>Talk to |cRXP_FRIENDLY_Elemental Slave|r or do what the quest asks there (Dalaran Patrols)
+    >>Kill |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
+    >>Kill |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
     .complete 545,1
     .complete 545,2
-    .target Dalaran Summoner
-    .target Elemental Slave
+    .mob Dalaran Summoner
+    .mob Elemental Slave
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r

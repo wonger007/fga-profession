@@ -23,7 +23,6 @@ step
 step
     .goto The Barrens,62.68,36.23
     >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
     .accept 887 >>Accept Southsea Freebooters
     .target Gazlowe
 step
@@ -50,8 +49,8 @@ step
 step
     .goto The Barrens,62.68,36.23
     >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin 895 >>Turn in WANTED: Baron Longshore
     .turnin 887 >>Turn in Southsea Freebooters
+    .turnin 895 >>Turn in WANTED: Baron Longshore
     .accept 890 >>Accept The Missing Shipment
     .target Gazlowe
 step
@@ -63,8 +62,8 @@ step
 step
     .goto The Barrens,63.35,38.45
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
-    .turnin -1039,1 >>Turn in The Barrens Port if you have it
     .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
+    .turnin -1039,1 >>Turn in The Barrens Port if you have it
     .turnin 890 >>Turn in The Missing Shipment
     .accept 892 >>Accept The Missing Shipment
     .target Wharfmaster Dizzywig
@@ -272,7 +271,6 @@ step
     .goto The Barrens,62.70,36.30
     >>Click |cRXP_PICK_Goblin Tome|r
     .accept 79097 >>Accept Baxtan: On Destructive Magics
-    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto The Barrens,62.70,36.30
     >>Open |cRXP_PICK_Goblin Tome|r. Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Baxtan: On Destructive Magics)
@@ -303,7 +301,6 @@ step
     .goto The Barrens,49.30,33.04
     >>Click |cRXP_PICK_Scrolls|r
     .accept 78143 >>Accept Secrets of the Dreamers
-    *Secrets of the Dreamers: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto The Barrens,49.30,33.04
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Secrets of the Dreamers|r (Secrets of the Dreamers)
@@ -313,7 +310,6 @@ step
     .goto The Barrens,56.30,8.80
     >>Click |cRXP_PICK_Manual|r
     .accept 78145 >>Accept Arcanic Systems Manual
-    *Arcanic Systems Manual: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto The Barrens,56.30,8.80
     >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Arcanic Systems Manual|r (Arcanic Systems Manual)
@@ -358,6 +354,12 @@ step
     .use 10441
     .target Sputtervalve
     .isOnQuest 6981
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
+    .target Gazlowe
+    .isOnQuest 1178
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r

@@ -8,7 +8,7 @@
 
 step
     .goto Undercity,53.74,54.46,0
-    >>|cRXP_WARN_The quests for Shadowfang Keep open between level 1 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
+    >>|cRXP_WARN_The quests for Shadowfang Keep open between level 15 and 19. This guide picks them all up before you go in, so at level 19 one trip does the most|r
     +Start collecting the quests
 step
     .goto Undercity,53.74,54.46

@@ -18,6 +18,10 @@ import questiedb  # noqa: E402
 WESTFALL, DEADMINES = 40, 1581
 
 
+def wants(*items):
+    return {"objectives": {3: table(*(table(i) for i in items))}}
+
+
 def table(*values):
     return dict(enumerate(values, 1))
 
@@ -37,7 +41,7 @@ def quest(name, giver, taker=None, kill=None, **more):
 
 
 NPCS = {
-    1: npc("Near Giver", WESTFALL, (50, 50), side="A"),
+    1: npc("Near Giver", WESTFALL, (50, 50), side="A") | {"questStarts": table(10)},
     2: npc("Far Giver", WESTFALL, (90, 90), side="A"),
     3: npc("Wolf", WESTFALL, (52, 50)),
     4: npc("Boar", WESTFALL, (88, 90)),
@@ -45,11 +49,20 @@ NPCS = {
     6: npc("Second Boss", DEADMINES, (-1, -1)),
     7: npc("Prisoner", DEADMINES, (-1, -1), side="A"),
     8: npc("Horde Giver", WESTFALL, (50, 51), side="H"),
+    20: npc("Boar in the Wild", WESTFALL, (52, 50), side="AH") | {"factionID": 189},
+    21: npc("Vendor Far Off", 141, (50, 50), side="A"),
+    22: npc("Guard in Orgrimmar", 1637, (50, 50), side="AH"),
 }
+ITEMS = {
+    1: {"name": "Tube", "class": 7, "vendors": table(21)},
+    2: {"name": "Heart", "npcDrops": table(4, 21), "objectDrops": table(1)},
+    3: {"name": "Token", "npcDrops": table(1)},
+}
+OBJECTS = {1: npc("Far Chest", 141, (50, 50))}
 
 
 def world(quests, faction="Alliance"):
-    side = {"quest": quests, "npc": NPCS, "object": {}, "item": {}}
+    side = {"quest": quests, "npc": NPCS, "object": OBJECTS, "item": ITEMS}
     entrance = {2: {}, 4: table(table(WESTFALL, 42.0, 71.0))}
     w = gen.World(
         {faction: side, "parent": {}, "seen": set(quests), "first": {}, "dungeons": {DEADMINES: entrance}}, faction
@@ -106,6 +119,28 @@ class Zones(unittest.TestCase):
     def test_leaves_out_the_other_factions_quests(self):
         self.assertEqual(world({10: quest("Theirs", 8), 11: quest("Ours", 1)}).usable, {11})
 
+    def test_leaves_out_quests_from_the_other_factions_capital(self):
+        self.assertEqual(world({10: quest("Theirs", 22), 11: quest("Ours", 1)}).usable, {11})
+
+    def test_wild_animals_are_killed_and_friends_are_asked(self):
+        out = zone({10: quest("Boars", 1, kill=[20]), 11: quest("Token", 2, **wants(3))})
+        self.assertIn("Kill |cRXP_ENEMY_Boar in the Wild|r", out)
+        self.assertIn("Get |cRXP_LOOT_Token|r from |cRXP_FRIENDLY_Near Giver|r", out)
+
+    def test_items_come_from_the_quests_own_zone(self):
+        out = zone({10: quest("Tubes", 1, **wants(1)), 11: quest("Hearts", 1, **wants(2))})
+        self.assertNotIn(".goto Teldrassil", out)
+        self.assertIn("Kill |cRXP_ENEMY_Boar|r. Loot |cRXP_LOOT_Heart|r", out)
+        self.assertIn("Bring |cRXP_LOOT_Tube|r", out)
+
+    def test_optional_turn_ins_never_hide_a_quest_for_everyone(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        NPCS[10] = npc("Far Bear", 12, (60, 50))
+        out = zone({10: quest("Wolves", 1, kill=[3]), 11: quest("Bears", 9, taker=1, kill=[10])})
+        for step in out.split("\nstep"):
+            if ".accept 10 " in step or ".turnin 10 " in step:
+                self.assertNotIn(".isOnQuest", step)
+
     def test_contradicting_prerequisites_still_give_a_route(self):
         out = zone({10: quest("A", 1, preQuestSingle=table(11)), 11: quest("B", 2, preQuestSingle=table(10))})
         self.assertEqual(len(re.findall(r"\.accept", out)), 2, out)
@@ -141,6 +176,24 @@ class Dungeons(unittest.TestCase):
         NPCS[9] = npc("Digger", WESTFALL, (42.5, 71.5))
         out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig", 7, kill=[9])})
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_items_to_bring_cost_no_extra_run(self):
+        out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Suit", 7, **wants(1), zoneOrSort=DEADMINES)})
+        self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_a_step_for_one_class_does_not_enter_for_everyone(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 7, kill=[5], requiredClasses=2), 11: quest("Other Hunt", 1, kill=[6]),
+        })
+        for step in out.split("\nstep"):
+            if "Second Boss" in step:
+                self.assertIn("Enter The Deadmines", step, out)
+
+    def test_steps_towards_a_class_quest_are_for_that_class(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(11), requiredClasses=2), 11: quest("Step", 2),
+        })
+        self.assertIn(".accept 11 >>Accept Step << Paladin", out)
 
     def test_leaves_out_lead_ins_from_elsewhere(self):
         NPCS[9] = npc("Far Away", 12, (50, 50), side="A")

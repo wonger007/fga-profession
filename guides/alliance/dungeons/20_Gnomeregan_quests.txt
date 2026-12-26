@@ -58,23 +58,16 @@ step
     .complete 2926,1
     .mob Irradiated Invader
 step
-    .goto Dun Morogh,19.78,31.93
-    >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
-    .complete 2922,1
-    .mob Techbot
-step
-    .goto Dun Morogh,21.73,34.04
-    >>Kill |cRXP_ENEMY_Irradiated Invader|r, |cRXP_ENEMY_Caverndeep Invader|r or |cRXP_ENEMY_Techbot|r (elite, bring help). Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
-    .complete 2928,1
-    .mob Irradiated Invader
-    .mob Caverndeep Invader
-    .mob Techbot
-step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
     .turnin 2926 >>Turn in Gnogaine
     .accept 2962 >>Accept The Only Cure is More Green Glow
     .target Ozzie Togglevolt
+step
+    .goto Dun Morogh,19.78,31.93
+    >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
+    .complete 2922,1
+    .mob Techbot
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
@@ -101,32 +94,35 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Kernobee Rescue (A Fine Mess)
     >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
+    >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
     >>Kill |cRXP_ENEMY_Mekgineer Thermaplugg|r (The Grand Betrayal)
     >>Open |cRXP_PICK_Matrix Punchograph 3005-D|r. Loot |cRXP_LOOT_Prismatic Punch Card|r (Data Rescue)
-    >>Kill |cRXP_ENEMY_Irradiated Slime|r, |cRXP_ENEMY_Corrosive Lurker|r or |cRXP_ENEMY_Irradiated Horror|r. Loot |cRXP_LOOT_High Potency Radioactive Fallout|r (The Only Cure is More Green Glow)
+    >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Grime-Encrusted Object|r (The Sparklematic 5200!)
     .complete 2904,1
     .complete 2924,1
+    .complete 2928,1
     .complete 2929,1
     .complete 2930,1
-    .complete 2962,1
-    .mob Mekgineer Thermaplugg
-    .mob Irradiated Slime
-    .mob Corrosive Lurker
-    .mob Irradiated Horror
-step
-    .goto Dun Morogh,20.90,36.02
-    >>Kill |cRXP_ENEMY_Irradiated Invader|r, |cRXP_ENEMY_Caverndeep Looter|r or |cRXP_ENEMY_Caverndeep Pillager|r (elite, bring help). Loot |cRXP_LOOT_Grime-Encrusted Object|r (The Sparklematic 5200!)
     .complete 2951,1
-    .mob Irradiated Invader
-    .mob Caverndeep Looter
-    .mob Caverndeep Pillager
+    .mob Caverndeep Burrower
+    .mob Caverndeep Ambusher
+    .mob Caverndeep Invader
+    .mob Mekgineer Thermaplugg
 step
     .goto Dun Morogh,24.30,39.80
-    >>|cRXP_WARN_Enter Gnomeregan with a group|r
+    >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .turnin 2951 >>Turn in The Sparklematic 5200!
     .accept 2952 >>Accept The Sparklematic 5200!
     .turnin 2952 >>Turn in The Sparklematic 5200!
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Kill |cRXP_ENEMY_Irradiated Slime|r, |cRXP_ENEMY_Corrosive Lurker|r or |cRXP_ENEMY_Irradiated Horror|r. Loot |cRXP_LOOT_High Potency Radioactive Fallout|r (The Only Cure is More Green Glow)
+    .complete 2962,1
+    .mob Irradiated Slime
+    .mob Corrosive Lurker
+    .mob Irradiated Horror
 step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r

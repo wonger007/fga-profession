@@ -253,7 +253,6 @@ step
     .goto Arathi Highlands,73.60,65.20
     >>Click |cRXP_PICK_Scrolls|r
     .accept 79949 >>Accept A Web of Lies: Debunking Myths and Legends
-    *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto Arathi Highlands,73.60,65.20
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
@@ -306,9 +305,8 @@ step
     .accept 635 >>Accept Crystal in the Mountains
 step
     .goto Arathi Highlands,93.83,71.43
-    >>Talk to |cRXP_FRIENDLY_Illari Duskfeather|r or do what the quest asks there (No Honor Among Thieves)
+    >>Go to |cRXP_PICK_Illari Duskfeather|r and do what the quest asks (No Honor Among Thieves)
     .complete 79242,1
-    .target Illari Duskfeather
     .isOnQuest 79242
 step
     .goto Arathi Highlands,94.07,69.44

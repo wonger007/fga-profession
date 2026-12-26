@@ -36,12 +36,6 @@ step
     .accept 1275 >>Accept Researching the Corruption
     .target Gershala Nightwhisper
 step
-    .goto Ashenvale,13.55,12.06
-    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
-    .complete 1275,1
-    .mob Fallenroot Satyr
-    .mob Blackfathom Tide Priestess
-step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
     >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
@@ -54,13 +48,18 @@ step
     >>Open |cRXP_PICK_Pitted Iron Chest|r. Loot |cRXP_LOOT_Lorgalis Manuscript|r (Knowledge in the Deeps)
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
+    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r, |cRXP_ENEMY_Fallenroot Rogue|r or |cRXP_ENEMY_Fallenroot Shadowstalker|r. Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
     .complete 971,1
     .complete 1199,1
     .complete 1200,1
+    .complete 1275,1
     .mob Twilight Acolyte
     .mob Twilight Reaver
     .mob Twilight Aquamancer
     .mob Twilight Lord Kelris
+    .mob Fallenroot Satyr
+    .mob Fallenroot Rogue
+    .mob Fallenroot Shadowstalker
 step << Warlock
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r

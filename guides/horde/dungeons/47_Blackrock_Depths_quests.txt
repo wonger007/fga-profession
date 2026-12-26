@@ -7,9 +7,46 @@
 #displayname Blackrock Depths (from level 47)
 
 step
-    .goto Searing Gorge,39.06,38.99,0
-    >>|cRXP_WARN_The quests for Blackrock Depths open between level 46 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    .goto Mulgore,33.35,22.54,0
+    >>|cRXP_WARN_The quests for Blackrock Depths open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    *Bring Gromsblood for The Love Potion
     +Start collecting the quests
+step
+    .goto Mulgore,33.35,22.54
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    .accept 97197 >>Accept Fragment of the Firelands
+    .target Alaana Stormwalker
+step
+    .goto Badlands,3.02,47.81
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    .accept 4061 >>Accept The Rise of the Machines
+    .target Hierophant Theodora Mulvadania
+step
+    .goto Badlands,3.33,48.26
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    .accept 3906 >>Accept Disharmony of Flame
+    .target Thunderheart
+step
+    .goto Burning Steppes,66.06,21.95
+    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
+    .accept 4136 >>Accept Ribbly Screwspigot
+    .target Yuka Screwspigot
+step
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .accept 4123 >>Accept The Heart of the Mountain
+    .target Maxwort Uberglint
+step
+    .goto Burning Steppes,62.77,34.99
+    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
+    .complete 4061,1
+    .mob War Reaver
+    .mob Greater Obsidian Elemental
+step
+    .goto Searing Gorge,34.80,85.30
+    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
+    .complete 3906,1
+    .mob Overmaster Pyron
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -46,12 +83,12 @@ step
     .accept 3443 >>Accept Forging the Shaft
     .target Velarok Windblade
 step
-    .goto Searing Gorge,40.01,48.33
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    .goto Searing Gorge,41.65,30.55
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Slaver|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
     .complete 3443,1
     .mob Slave Worker
-    .mob Dark Iron Slaver
     .mob Dark Iron Taskmaster
+    .mob Dark Iron Slaver
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -59,7 +96,7 @@ step
     .accept 3452 >>Accept The Flame's Casing
     .target Velarok Windblade
 step
-    .goto Searing Gorge,26.08,26.13
+    .goto Searing Gorge,17.87,38.07
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
     .complete 3452,1
     .mob Twilight Fire Guard
@@ -98,14 +135,9 @@ step
     .accept 3463 >>Accept Set Them Ablaze!
     .target Squire Maltrake
 step
-    .goto Searing Gorge,33.30,54.48
+    .goto Searing Gorge,50.07,54.74
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,4
-    .use 10515
-step
-    .goto Searing Gorge,35.67,60.68
-    >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,1
+    .complete 3463,3
     .use 10515
 step
     .goto Searing Gorge,44.03,60.91
@@ -113,9 +145,14 @@ step
     .complete 3463,2
     .use 10515
 step
-    .goto Searing Gorge,50.07,54.74
+    .goto Searing Gorge,35.67,60.68
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,3
+    .complete 3463,1
+    .use 10515
+step
+    .goto Searing Gorge,33.30,54.48
+    >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
+    .complete 3463,4
     .use 10515
 step
     .goto Searing Gorge,39.17,39.00
@@ -127,42 +164,6 @@ step
     >>Click |cRXP_PICK_Hoard of the Black Dragonflight|r
     .accept 3481 >>Accept Trinkets...
     .turnin 3481 >>Turn in Trinkets...
-step
-    .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
-    .accept 4061 >>Accept The Rise of the Machines
-    .target Hierophant Theodora Mulvadania
-step
-    .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
-    .accept 3906 >>Accept Disharmony of Flame
-    .target Thunderheart
-step
-    .goto Burning Steppes,66.06,21.95
-    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .accept 4136 >>Accept Ribbly Screwspigot
-    .target Yuka Screwspigot
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
-    .target Maxwort Uberglint
-step
-    .goto Burning Steppes,62.77,34.99
-    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
-    .complete 4061,1
-    .mob War Reaver
-    .mob Greater Obsidian Elemental
-step
-    .goto Mulgore,33.35,22.54,0
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
-    .complete 3906,1
-    .mob Overmaster Pyron
-step
-    .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
-    .accept 97197 >>Accept Fragment of the Firelands
-    .target Alaana Stormwalker
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
@@ -203,11 +204,10 @@ step
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
-    >>Kill |cRXP_ENEMY_Cyrus Therepentous|r (elite, bring help) (A Taste of Flame)
+    >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
     .complete 4022,1
     .complete 4022,2
-    .mob Cyrus Therepentous
     .mob Frenzied Black Drake
 step
     .goto Burning Steppes,95.09,31.56
@@ -225,10 +225,9 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Hurley Blackbreath|r or |cRXP_ENEMY_Blackbreath Crony|r. Loot |cRXP_LOOT_Lost Thunderbrew Recipe|r (Lost Thunderbrew Recipe)
-    .complete 4134,1
-    .mob Hurley Blackbreath
-    .mob Blackbreath Crony
+    >>Kill |cRXP_ENEMY_Lord Incendius|r. Loot |cRXP_LOOT_Tablet of Kurniya|r (Disharmony of Fire)
+    +Disharmony of Fire: part 2 done
+    .mob Lord Incendius
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -242,6 +241,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
     .accept 4201 >>Accept The Love Potion
     .target Mistress Nagmara
+step
+    .goto Searing Gorge,34.80,85.30,0
+    >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
+    .complete 4201,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -264,7 +267,6 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Lord Incendius|r (Disharmony of Fire)
-    >>Kill |cRXP_ENEMY_Lord Incendius|r. Loot |cRXP_LOOT_Tablet of Kurniya|r (Disharmony of Fire)
     >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r again (What Is Going On?)
     .complete 3907,1
     .complete 3907,2
@@ -289,6 +291,7 @@ step
     >>Kill |cRXP_ENEMY_Anvilrage Warden|r (KILL ON SIGHT: Dark Iron Dwarves)
     >>Kill |cRXP_ENEMY_Anvilrage Footman|r (KILL ON SIGHT: Dark Iron Dwarves)
     >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
+    >>Kill |cRXP_ENEMY_Hurley Blackbreath|r or |cRXP_ENEMY_Blackbreath Crony|r. Loot |cRXP_LOOT_Lost Thunderbrew Recipe|r (Lost Thunderbrew Recipe)
     >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
     >>Kill |cRXP_ENEMY_Molten War Golem|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Warbringer Construct|r. Loot |cRXP_LOOT_Essence of the Elements|r (The Last Element)
     >>Kill |cRXP_ENEMY_Magmus|r. Loot |cRXP_LOOT_Fragment of the Firelands|r (Fragment of the Firelands)
@@ -300,6 +303,7 @@ step
     .complete 4081,2
     .complete 4081,3
     .complete 4123,1
+    .complete 4134,1
     .complete 4136,1
     .complete 7201,1
     .complete 97197,1
@@ -311,44 +315,12 @@ step
     .mob Anvilrage Guardsman
     .mob Anvilrage Warden
     .mob Anvilrage Footman
+    .mob Hurley Blackbreath
+    .mob Blackbreath Crony
     .mob Ribbly Screwspigot
     .mob Molten War Golem
     .mob Magmus
     .target Kharan Mighthammer
-step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .turnin 4134 >>Turn in Lost Thunderbrew Recipe
-    .turnin 7201 >>Turn in The Last Element
-    .target Shadowmage Vivian Lagrave
-step
-    .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
-    .turnin 3907 >>Turn in Disharmony of Fire
-    .target Thunderheart
-step
-    .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .turnin 4081 >>Turn in KILL ON SIGHT: Dark Iron Dwarves
-    .target Warlord Goretooth
-step
-    .goto Badlands,3.94,46.73
-    >>Click |cRXP_PICK_KILL ON SIGHT|r
-    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials
-step
-    .goto Badlands,25.95,44.87
-    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 4063 >>Turn in The Rise of the Machines
-    .target Lotwil Veriatus
-step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4024 >>Turn in A Taste of Flame
-    .target Cyrus Therepentous
-step
-    .goto Blasted Lands,45.76,37.49
-    >>Open |cRXP_PICK_Gromsblood|r. Loot |cRXP_LOOT_Gromsblood|r (The Love Potion)
-    .complete 4201,1
 step
     .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
@@ -374,11 +346,26 @@ step
     >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r (The Love Potion)
     .complete 4201,3
 step
+    .goto Badlands,5.81,47.52
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    .turnin 4081 >>Turn in KILL ON SIGHT: Dark Iron Dwarves
+    .target Warlord Goretooth
+step
+    .goto Badlands,3.94,46.73
+    >>Click |cRXP_PICK_KILL ON SIGHT|r
+    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials
+step
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    .turnin 4134 >>Turn in Lost Thunderbrew Recipe
+    .turnin 7201 >>Turn in The Last Element
+    .target Shadowmage Vivian Lagrave
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    .complete 4082,2
-    .mob Anvilrage Soldier
+    >>Kill |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    .complete 4082,3
+    .mob Anvilrage Officer
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -402,11 +389,16 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Anvilrage Medic|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    >>Kill |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
     .complete 4082,1
-    .complete 4082,3
+    .complete 4082,2
     .mob Anvilrage Medic
-    .mob Anvilrage Officer
+    .mob Anvilrage Soldier
+step
+    .goto Badlands,3.33,48.26
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    .turnin 3907 >>Turn in Disharmony of Fire
+    .target Thunderheart
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
@@ -463,6 +455,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
     .turnin 4132 >>Turn in Operation: Death to Angerforge
     .target Warlord Goretooth
+step
+    .goto Badlands,25.95,44.87
+    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
+    .turnin 4063 >>Turn in The Rise of the Machines
+    .target Lotwil Veriatus
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin 4024 >>Turn in A Taste of Flame
+    .target Cyrus Therepentous
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r

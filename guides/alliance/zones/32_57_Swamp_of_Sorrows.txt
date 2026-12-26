@@ -5,7 +5,7 @@
 << Alliance
 #name 32-57 Swamp of Sorrows (A)
 #displayname 32-57 Swamp of Sorrows
-#next 52-60 Eastern Plaguelands (A)
+#next 54-60 Moonglade (A)
 
 step
     .goto Swamp of Sorrows,22.87,48.19,0
@@ -27,38 +27,34 @@ step
     .mob Dreaming Whelp
     .isOnQuest 1116
 step
-    .goto Swamp of Sorrows,22.30,50.41
-    >>Talk to |cRXP_FRIENDLY_Father Tuttle|r
-    .accept 93585 >>Accept This Light of Mine
-    .target Father Tuttle
-step
     .goto Swamp of Sorrows,26.74,59.83
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
     .accept 1396 >>Accept Encroaching Wildlife
     .target Watcher Biggs
 step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
-    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
-    .turnin -2783,1 >>Turn in Petty Squabbles if you have it
-    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
-    .turnin -8417,1 >>Turn in A Troubled Spirit if you have it << Warrior
-    .target Fallen Hero of the Horde
-    .isOnQuest 2681,2743,2783,3626,8417
+    .goto Swamp of Sorrows,25.38,59.33
+    >>Kill |cRXP_ENEMY_Sorrow Spinner|r (Encroaching Wildlife)
+    .complete 1396,2
+    .mob Sorrow Spinner
 step
-    .goto Swamp of Sorrows,28.66,43.62
-    >>Kill |cRXP_ENEMY_Swamp Jaguar|r (Encroaching Wildlife)
-    >>Kill |cRXP_ENEMY_Young Sawtooth Crocolisk|r (Encroaching Wildlife)
-    .complete 1396,3
-    .complete 1396,1
-    .mob Swamp Jaguar
-    .mob Young Sawtooth Crocolisk
+    .goto Swamp of Sorrows,22.30,50.41
+    >>Talk to |cRXP_FRIENDLY_Father Tuttle|r
+    .accept 93585 >>Accept This Light of Mine
+    .target Father Tuttle
 step
-    .goto Swamp of Sorrows,26.51,30.35
-    >>Talk to |cRXP_FRIENDLY_Pelluk|r
-    .accept 93430 >>Accept Taking the Bait Back
-    .target Pelluk
+    .goto Swamp of Sorrows,22.87,48.19
+    >>Click |cRXP_PICK_A Soggy Scroll|r
+    .turnin -624,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 624
+step
+    .goto Swamp of Sorrows,24.72,32.64
+    >>Talk to |cRXP_FRIENDLY_Karana|r
+    .accept 93429 >>Accept Blood of My Blood
+    .target Karana
+step
+    .goto Swamp of Sorrows,26.00,31.50
+    >>Confront Lorthuna (This Light of Mine)
+    .complete 93585,1
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
@@ -66,35 +62,33 @@ step
     .accept 1389 >>Accept Draenethyst Crystals
     .target Magtoor
 step
-    .goto Swamp of Sorrows,26.00,31.50
-    >>Confront Lorthuna (This Light of Mine)
-    .complete 93585,1
+    .goto Swamp of Sorrows,26.51,30.35
+    >>Talk to |cRXP_FRIENDLY_Pelluk|r
+    .accept 93430 >>Accept Taking the Bait Back
+    .target Pelluk
 step
-    .goto Swamp of Sorrows,24.72,32.64
-    >>Talk to |cRXP_FRIENDLY_Karana|r
-    .accept 93429 >>Accept Blood of My Blood
-    .target Karana
+    .goto Swamp of Sorrows,28.66,43.62
+    >>Kill |cRXP_ENEMY_Swamp Jaguar|r (Encroaching Wildlife)
+    .complete 1396,3
+    .mob Swamp Jaguar
 step
-    .goto Swamp of Sorrows,22.87,48.19
-    >>Click |cRXP_PICK_A Soggy Scroll|r
-    .turnin -624,1 >>Turn in Cortello's Riddle if you have it
-    .isOnQuest 624
-step
-    .goto Swamp of Sorrows,25.16,54.03
-    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
-    .accept 93176 >>Accept My Little Friends
-    .target Amaryllis Webb
-step
-    .goto Swamp of Sorrows,25.38,59.33
-    >>Kill |cRXP_ENEMY_Sorrow Spinner|r (Encroaching Wildlife)
-    .complete 1396,2
-    .mob Sorrow Spinner
+    .goto Swamp of Sorrows,25.88,52.18
+    >>Kill |cRXP_ENEMY_Young Sawtooth Crocolisk|r (Encroaching Wildlife)
+    .complete 1396,1
+    .mob Young Sawtooth Crocolisk
 step
     .goto Swamp of Sorrows,26.74,59.83
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
     .turnin 1396 >>Turn in Encroaching Wildlife
     .accept 1421 >>Accept The Lost Caravan
     .target Watcher Biggs
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
+    .turnin -2783,1 >>Turn in Petty Squabbles if you have it
+    .target Fallen Hero of the Horde
+    .isOnQuest 2681,2783
 step
     .goto Swamp of Sorrows,54.81,29.97
     >>Kill |cRXP_ENEMY_Lost One Fisherman|r. Loot |cRXP_LOOT_Lucky Lure|r (Taking the Bait Back)
@@ -103,16 +97,18 @@ step
 step
     .goto Swamp of Sorrows,57.41,24.94
     >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
-    >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
     .complete 1389,1
-    .complete 93429,1
-    .mob Lost One Muckdweller
-    .mob Lost One Hunter
-    .mob Lost One Chieftain
 step
     .goto Swamp of Sorrows,64.46,18.30
     >>Open |cRXP_PICK_Caravan Chest|r. Loot |cRXP_LOOT_Wizards' Reagents|r (The Lost Caravan)
     .complete 1421,1
+step
+    .goto Swamp of Sorrows,60.93,24.28
+    >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
+    .complete 93429,1
+    .mob Lost One Muckdweller
+    .mob Lost One Hunter
+    .mob Lost One Chieftain
 step
     .goto Swamp of Sorrows,26.51,30.35
     >>Talk to |cRXP_FRIENDLY_Pelluk|r
@@ -129,6 +125,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Karana|r
     .turnin 93429 >>Turn in Blood of My Blood
     .target Karana
+step
+    .goto Swamp of Sorrows,25.16,54.03
+    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
+    .accept 93176 >>Accept My Little Friends
+    .target Amaryllis Webb
 step
     .goto Swamp of Sorrows,26.74,59.83
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
@@ -211,7 +212,6 @@ step
     .goto Swamp of Sorrows,70.00,51.00
     >>Click |cRXP_PICK_Book|r
     .accept 81947 >>Accept Sanguine Sorcery
-    *Sanguine Sorcery: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Sanguine Sorcery|r (Sanguine Sorcery)
@@ -299,6 +299,13 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2801 >>Accept A Tale of Sorrow
+    .target Fallen Hero of the Horde
+    *Only if you have done Petty Squabbles (2783, starts in Blasted Lands)
+    .isQuestTurnedIn 2783
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 2702 >>Accept Heroes of Old
     .target Fallen Hero of the Horde
     *Only if you have done The Stones That Bind Us (2681, starts in Swamp of Sorrows)
@@ -306,10 +313,10 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .accept 2801 >>Accept A Tale of Sorrow
+    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
+    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
     .target Fallen Hero of the Horde
-    *Only if you have done Petty Squabbles (2783, starts in Blasted Lands)
-    .isQuestTurnedIn 2783
+    .isOnQuest 2743,3626
 step
     .goto Swamp of Sorrows,33.49,65.99
     >>Talk to |cRXP_FRIENDLY_Corporal Thund Splithoof|r

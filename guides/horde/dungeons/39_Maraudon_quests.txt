@@ -8,7 +8,7 @@
 
 step
     .goto 2652,43.68,34.74,0
-    >>|cRXP_WARN_The quests for Maraudon open between level 35 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    >>|cRXP_WARN_The quests for Maraudon open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step
     .goto 2652,43.68,34.74
@@ -152,6 +152,12 @@ step
     .accept 7044 >>Accept Legends of Maraudon
     .target Cavindra
 step
+    .goto Desolace,28.13,55.59
+    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    .complete 7068,1
+    .mob Shadowshard Smasher
+    .mob Shadowshard Rumbler
+step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Enter Maraudon with a group|r
     >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
@@ -160,18 +166,22 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
-    >>Talk to |cRXP_FRIENDLY_Noxxious Scion|r or do what the quest asks there (Vyletongue Corruption)
+    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
     >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
     >>Kill |cRXP_ENEMY_Noxxion|r or |cRXP_ENEMY_Noxxion's Spawn|r. Loot |cRXP_LOOT_Celebrian Rod|r (Legends of Maraudon)
+    .complete 7028,1
     .complete 7029,1
     .complete 7029,2
     .complete 7044,1
     .complete 7044,2
     .use 17693
+    .mob Cursed Centaur
+    .mob Putridus Satyr
+    .mob Putridus Trickster
     .mob Lord Vyletongue
     .mob Noxxion
     .mob Noxxion's Spawn
-    .target Noxxious Scion
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
@@ -203,19 +213,6 @@ step
     .complete 93404,2
     .complete 96776,1
     .mob Princess Theradras
-step
-    .goto Desolace,29.66,60.48
-    >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
-    .complete 7028,1
-    .mob The Nameless Prophet
-    .mob Cursed Centaur
-    .mob Spirit of Gelk
-step
-    .goto Desolace,28.13,55.59
-    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
-    .complete 7068,1
-    .mob Shadowshard Smasher
-    .mob Shadowshard Rumbler
 step
     .goto Desolace,23.22,70.33
     >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r

@@ -8,7 +8,7 @@
 
 step
     .goto Wetlands,49.67,18.23,0
-    >>|cRXP_WARN_The quests for The Stockade open between level 16 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
+    >>|cRXP_WARN_The quests for The Stockade open between level 21 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step
     .goto Wetlands,49.67,18.23
@@ -74,30 +74,30 @@ step
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Enter The Stockade with a group|r
-    >>Kill |cRXP_ENEMY_Bazil Thredd|r. Loot |cRXP_LOOT_Head of Bazil Thredd|r (The Stockade Riots)
-    >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)
     >>Kill |cRXP_ENEMY_Kam Deepfury|r. Loot |cRXP_LOOT_Head of Deepfury|r (The Fury Runs Deep)
+    >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)
     >>Kill |cRXP_ENEMY_Targorr the Dread|r. Loot |cRXP_LOOT_Head of Targorr|r (What Comes Around...)
     >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
     >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
     >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
     >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
-    .complete 391,1
-    .complete 377,1
+    >>Kill |cRXP_ENEMY_Bazil Thredd|r. Loot |cRXP_LOOT_Head of Bazil Thredd|r (The Stockade Riots)
     .complete 378,1
+    .complete 377,1
     .complete 386,1
     .complete 387,1
     .complete 387,2
     .complete 387,3
     .complete 388,1
-    .mob Bazil Thredd
-    .mob Dextren Ward
+    .complete 391,1
     .mob Kam Deepfury
+    .mob Dextren Ward
     .mob Targorr the Dread
     .mob Defias Prisoner
     .mob Defias Convict
     .mob Defias Insurgent
     .mob Defias Captive
+    .mob Bazil Thredd
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r

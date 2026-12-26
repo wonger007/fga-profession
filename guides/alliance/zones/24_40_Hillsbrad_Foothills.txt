@@ -43,13 +43,17 @@ step
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
-    .turnin -538,1 >>Turn in Southshore if you have it
+    .turnin -551,1 >>Turn in The Ensorcelled Parchment if you have it
     .turnin -511,1 >>Turn in Encrypted Letter if you have it
     .turnin -540,1 >>Turn in Preserving Knowledge if you have it
-    .turnin -551,1 >>Turn in The Ensorcelled Parchment if you have it
     .turnin -95786,1 >>Turn in An Acquaintance in Southshore if you have it
     .target Loremaster Dibbs
-    .isOnQuest 538,511,540,551,95786
+    .isOnQuest 551,511,540,95786
+step
+    .goto Hillsbrad Foothills,48.94,55.03
+    >>Buy |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Micha Yance|r (Soothing Turtle Bisque)
+    .complete 555,2
+    .target Micha Yance
 step
     .goto Hillsbrad Foothills,46.43,50.20
     >>Talk to |cRXP_FRIENDLY_Captain McManus|r
@@ -67,16 +71,26 @@ step
     .complete 689,1
     .isOnQuest 689
 step
-    .goto Hillsbrad Foothills,62.29,19.04
-    >>Buy |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Christoph Jeffcoat|r or |cRXP_FRIENDLY_Derak Nightfall|r (Soothing Turtle Bisque)
-    .complete 555,2
-    .target Christoph Jeffcoat
-    .target Derak Nightfall
+    .goto Hillsbrad Foothills,46.43,50.20
+    >>Talk to |cRXP_FRIENDLY_Captain McManus|r
+    .turnin 98059 >>Turn in Hillsbrad's Hoard
+    .target Captain McManus
 step
-    .goto Hillsbrad Foothills,68.11,28.94
-    >>Kill |cRXP_ENEMY_Snapjaw|r. Loot |cRXP_LOOT_Turtle Meat|r (Soothing Turtle Bisque)
-    .complete 555,1
-    .mob Snapjaw
+    .goto Hillsbrad Foothills,41.02,69.49
+    >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r (Down the Coast)
+    .complete 536,1
+    .mob Torn Fin Tidehunter
+step
+    .goto Hillsbrad Foothills,43.95,68.65
+    >>Kill |cRXP_ENEMY_Torn Fin Oracle|r (Down the Coast)
+    .complete 536,2
+    .mob Torn Fin Oracle
+step
+    .goto Hillsbrad Foothills,51.19,66.45
+    >>Talk to |cRXP_FRIENDLY_Tom "Half-fish" Wilson|r
+    .accept 98459 >>Accept A Lack of Virtue
+    .target Tom "Half-fish" Wilson
+    *A Lack of Virtue: keep it, you turn it in when you go to Bart Tidewater in Wetlands
 step
     .goto Hillsbrad Foothills,72.03,80.45
     >>Open |cRXP_PICK_Homebrew Hops|r. Loot |cRXP_LOOT_Sack of Homebrew Hops|r (Brewer's Trade)
@@ -85,34 +99,10 @@ step
     .complete 98071,2
     .use 279390
 step
-    .goto Hillsbrad Foothills,51.19,66.45
-    >>Talk to |cRXP_FRIENDLY_Tom "Half-fish" Wilson|r
-    .accept 98459 >>Accept A Lack of Virtue
-    .target Tom "Half-fish" Wilson
-    *A Lack of Virtue: keep it, you turn it in when you go to Bart Tidewater in Wetlands
-step
-    .goto Hillsbrad Foothills,43.95,68.65
-    >>Kill |cRXP_ENEMY_Torn Fin Oracle|r (Down the Coast)
-    .complete 536,2
-    .mob Torn Fin Oracle
-step
-    .goto Hillsbrad Foothills,41.02,69.49
-    >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r (Down the Coast)
-    .complete 536,1
-    .mob Torn Fin Tidehunter
-step
-    .goto Hillsbrad Foothills,48.14,59.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
-    .turnin -510,1 >>Turn in Foreboding Plans if you have it
-    .turnin -525,1 >>Turn in Further Mysteries if you have it
-    .target Magistrate Henry Maleb
-    .isOnQuest 510,525
-step
-    .goto Hillsbrad Foothills,50.35,59.05
-    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
-    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
-    .target Phin Odelic
-    .isOnQuest 661
+    .goto Hillsbrad Foothills,55.91,57.08
+    >>Kill |cRXP_ENEMY_Snapjaw|r. Loot |cRXP_LOOT_Turtle Meat|r (Soothing Turtle Bisque)
+    .complete 555,1
+    .mob Snapjaw
 step
     .goto Hillsbrad Foothills,52.13,58.74
     >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
@@ -129,11 +119,6 @@ step
     .turnin 536 >>Turn in Down the Coast
     .target Lieutenant Farren Orinelle
 step
-    .goto Hillsbrad Foothills,46.43,50.20
-    >>Talk to |cRXP_FRIENDLY_Captain McManus|r
-    .turnin 98059 >>Turn in Hillsbrad's Hoard
-    .target Captain McManus
-step
     .goto Hillsbrad Foothills,49.43,55.53,0
     >>|cRXP_WARN_The next quests are for level 29 and up. If you're lower, do another zone of your level first|r
     .xp 29
@@ -143,10 +128,13 @@ step
     .accept 565 >>Accept Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
 step
-    .goto Hillsbrad Foothills,52.42,55.96
-    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
-    .accept 564 >>Accept Costly Menace
-    .target Darren Malvew
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 514 >>Accept Letter to Stormpike
+    .target Loremaster Dibbs
+    *Letter to Stormpike: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+    *Only if you have done Encrypted Letter (511, starts in Alterac Mountains)
+    .isQuestTurnedIn 511
 step
     .goto Hillsbrad Foothills,51.46,58.39
     >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
@@ -157,6 +145,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
     .accept 659 >>Accept Hints of a New Plague?
     .target Phin Odelic
+step
+    .goto Hillsbrad Foothills,48.14,59.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    .turnin -510,1 >>Turn in Foreboding Plans if you have it
+    .turnin -525,1 >>Turn in Further Mysteries if you have it
+    .target Magistrate Henry Maleb
+    .isOnQuest 510,525
 step
     .goto Hillsbrad Foothills,48.33,60.03
     >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
@@ -171,45 +166,9 @@ step
     .mob Torn Fin Tidehunter
     .mob Torn Fin Oracle
 step
-    .goto Hillsbrad Foothills,38.80,24.62,0
+    .goto Hillsbrad Foothills,51.46,58.39,0
     >>Get |cRXP_LOOT_Hillman's Cloak|r. Check the quest log for where (Bartolo's Yeti Fur Cloak)
     .complete 565,3
-step
-    .goto Hillsbrad Foothills,38.80,24.62
-    >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
-    .complete 564,1
-    .mob Mountain Lion
-step
-    .goto Alterac Mountains,37.12,90.07
-    >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
-    >>Open |cRXP_PICK_Solid Chest|r. Loot |cRXP_LOOT_Bolt of Woolen Cloth|r (Bartolo's Yeti Fur Cloak)
-    .complete 564,2
-    .complete 565,1
-    .mob Hulking Mountain Lion
-step
-    .goto Hillsbrad Foothills,44.55,29.36
-    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
-    .complete 565,4
-    .mob Cave Yeti
-    .mob Ferocious Yeti
-step
-    .goto Hillsbrad Foothills,48.94,55.03
-    >>Buy |cRXP_LOOT_Fine Thread|r from |cRXP_FRIENDLY_Micha Yance|r (Bartolo's Yeti Fur Cloak)
-    .complete 565,2
-    .target Micha Yance
-step
-    .goto Hillsbrad Foothills,49.43,55.53
-    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
-    .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
-    .target Bartolo Ginsetti
-step
-    .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
-    .accept 514 >>Accept Letter to Stormpike
-    .target Loremaster Dibbs
-    *Letter to Stormpike: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
-    *Only if you have done Encrypted Letter (511, starts in Alterac Mountains)
-    .isQuestTurnedIn 511
 step
     .goto Hillsbrad Foothills,51.46,58.39
     >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
@@ -250,6 +209,39 @@ step
     .target Lieutenant Farren Orinelle
     *Reassignment: keep it, you turn it in when you go to Major Samuelson in Stormwind City
 step
+    .goto Hillsbrad Foothills,52.42,55.96
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    .accept 564 >>Accept Costly Menace
+    .target Darren Malvew
+step
+    .goto Hillsbrad Foothills,44.55,29.36
+    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
+    >>Open |cRXP_PICK_Solid Chest|r. Loot |cRXP_LOOT_Bolt of Woolen Cloth|r (Bartolo's Yeti Fur Cloak)
+    .complete 565,4
+    .complete 565,1
+    .mob Cave Yeti
+    .mob Ferocious Yeti
+step
+    .goto Alterac Mountains,37.12,90.07
+    >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
+    .complete 564,2
+    .mob Hulking Mountain Lion
+step
+    .goto Hillsbrad Foothills,38.80,24.62
+    >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
+    .complete 564,1
+    .mob Mountain Lion
+step
+    .goto Hillsbrad Foothills,48.94,55.03
+    >>Buy |cRXP_LOOT_Fine Thread|r from |cRXP_FRIENDLY_Micha Yance|r (Bartolo's Yeti Fur Cloak)
+    .complete 565,2
+    .target Micha Yance
+step
+    .goto Hillsbrad Foothills,49.43,55.53
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
+    .target Bartolo Ginsetti
+step
     .goto Arathi Highlands,60.18,53.85,0
     >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
     .xp 33
@@ -259,7 +251,6 @@ step
     .turnin 659 >>Turn in Hints of a New Plague?
     .accept 658 >>Accept Hints of a New Plague?
     .target Quae
-    *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
 step
     .goto Hillsbrad Foothills,52.42,55.96
     >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
@@ -276,14 +267,6 @@ step
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
-    .accept 95787 >>Accept Take Two With Water
-    .target Loremaster Dibbs
-    *Take Two With Water: done inside The Drowned City. Pick it up now, finish it with a group
-    *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 95786
-step
-    .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
     .accept 542 >>Accept Return to Milton
     .target Loremaster Dibbs
     *Return to Milton: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
@@ -297,6 +280,14 @@ step
     *Stormpike's Deciphering: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
     *Only if you have done The Ensorcelled Parchment (551, starts in Alterac Mountains)
     .isQuestTurnedIn 551
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 95787 >>Accept Take Two With Water
+    .target Loremaster Dibbs
+    *Take Two With Water: done inside The Drowned City. Pick it up now, finish it with a group
+    *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 95786
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -320,12 +311,24 @@ step
     *Findings for the Explorer's League: keep it, you turn it in when you go to Historian Karnik in Ironforge
     .isQuestTurnedIn 95787
 step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .turnin -538,1 >>Turn in Southshore if you have it
+    .target Loremaster Dibbs
+    .isOnQuest 538
+step
     .goto Hillsbrad Foothills,50.06,57.91
     >>Kill |cRXP_ENEMY_Shadowy Assassin|r until you get |cRXP_LOOT_Assassin's Contract|r, then use it to start the quest
     .mob Shadowy Assassin
     .collect 3668,1,522
     .use 3668
     .accept 522 >>Accept Assassin's Contract
+step
+    .goto Hillsbrad Foothills,50.35,59.05
+    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
+    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
+    .target Phin Odelic
+    .isOnQuest 661
 step
     .goto Hillsbrad Foothills,48.14,59.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r

@@ -22,15 +22,15 @@ step
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,62.55,69.85
-    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
-    .complete 276,1
-    .mob Mosshide Gnoll
-step
     .goto Wetlands,63.79,63.21
     >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
     .complete 276,2
     .mob Mosshide Mongrel
+step
+    .goto Wetlands,62.55,69.85
+    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
+    .complete 276,1
+    .mob Mosshide Gnoll
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -38,17 +38,11 @@ step
     .accept 277 >>Accept Fire Taboo
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,43.06,32.88
-    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
+    .goto Wetlands,61.20,58.26
+    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r or |cRXP_ENEMY_Mosshide Mistweaver|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
     .complete 277,1
     .mob Mosshide Fenrunner
-    .mob Mosshide Trapper
-    .mob Mosshide Brute
-step
-    .goto Wetlands,52.20,36.23
-    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
-    .complete 484,1
-    .mob Young Wetlands Crocolisk
+    .mob Mosshide Mistweaver
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -56,18 +50,7 @@ step
     .accept 275 >>Accept Blisters on the Land
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
-    .accept 95647 >>Accept Lost in the Thicket Things
-    .target Caitlin Grassman
-step
-    .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
-    .turnin 484 >>Turn in Young Crocolisk Skins
-    .accept 98815 >>Accept Highland Hides
-    .target James Halloran
-step
-    .goto Wetlands,37.41,33.39
+    .goto Wetlands,54.98,37.16
     >>Kill |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
     .complete 275,1
     .mob Fen Creeper
@@ -78,13 +61,32 @@ step
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,49.20,60.54
-    >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
-    .complete 95646,1
-    .mob Highland Horror
+    .goto Wetlands,52.20,36.23
+    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
+    .complete 484,1
+    .mob Young Wetlands Crocolisk
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .turnin 484 >>Turn in Young Crocolisk Skins
+    .accept 98815 >>Accept Highland Hides
+    .target James Halloran
+step
+    .goto Wetlands,11.88,58.82
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    .accept 95647 >>Accept Lost in the Thicket Things
+    .target Caitlin Grassman
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
+    .complete 98815,1
+    .mob Shadetooth
+    .mob Thicket Lurker
+    .mob Thicket Hunter
+step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Daewyn Songblade|r
     .turnin 95772 >>Turn in Songblade Search
     .accept 95795 >>Accept Fallen in the Fen
@@ -100,8 +102,11 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
+    >>Kill |cRXP_ENEMY_Highland Horror|r. Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
     >>Kill |cRXP_ENEMY_Ardin Grassman|r (Lost in the Thicket Things)
+    .complete 95646,1
     .complete 95647,1
+    .mob Highland Horror
     .mob Ardin Grassman
 step
     .goto Wetlands,47.79,56.16
@@ -114,24 +119,19 @@ step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Kill |cRXP_ENEMY_Relic Guardian|r. Loot |cRXP_LOOT_Titan Relic|r (Lost Relic Carry)
-    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
     .complete 95810,1
-    .complete 98815,1
     .mob Relic Guardian
-    .mob Shadetooth
-    .mob Thicket Lurker
-    .mob Thicket Hunter
-step
-    .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .turnin 95646 >>Turn in Horrors in the Highland
-    .target Rethiel the Greenwarden
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
     .turnin 95810 >>Turn in Lost Relic Carry
     .accept 98824 >>Accept Prehistoric Prism
     .target Prospector Whelgar
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .turnin 95646 >>Turn in Horrors in the Highland
+    .target Rethiel the Greenwarden
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r

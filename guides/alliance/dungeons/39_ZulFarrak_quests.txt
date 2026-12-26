@@ -75,18 +75,17 @@ step
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
 step << Mage
-    .goto Feralas,73.62,64.54
-    >>Kill |cRXP_ENEMY_Zukk'ash Tunneler|r, |cRXP_ENEMY_Zukk'ash Stinger|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
+    .goto Feralas,75.90,61.59
+    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
     .complete 82084,2
+    .mob Zukk'ash Worker
     .mob Zukk'ash Tunneler
-    .mob Zukk'ash Stinger
     .mob Zukk'ash Wasp
 step
     .goto Feralas,58.19,57.76
-    >>Talk to |cRXP_FRIENDLY_Screecher Spirit|r or do what the quest asks there (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
     .complete 3520,1
     .use 10699
-    .target Screecher Spirit
 step
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r

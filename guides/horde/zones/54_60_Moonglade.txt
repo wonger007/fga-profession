@@ -16,13 +16,9 @@ step
 step
     .goto Moonglade,56.21,30.64
     >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
-    .turnin -6126,1 >>Turn in Lessons Anew if you have it << Tauren Druid
-    .turnin -27,1 >>Turn in A Lesson to Learn if you have it << Tauren Druid
-    .turnin -5922,1 >>Turn in Moonglade if you have it << Tauren Druid
-    .turnin -6129,1 >>Turn in Curing the Sick if you have it << Tauren Druid
     .turnin -92612,1 >>Turn in Aid from Moonglade if you have it
     .target Dendrite Starblaze
-    .isOnQuest 6126,27,5922,6129,92612
+    .isOnQuest 92612
 step
     .goto Moonglade,56.21,30.64
     >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
@@ -30,13 +26,6 @@ step
     .target Dendrite Starblaze
     *Only if you have done Aid from Moonglade (92612, starts in Mount Hyjal)
     .isQuestTurnedIn 92612
-step << Skyborne Druid/Tauren Druid
-    .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
-    .turnin -94913,1 >>Turn in Moonglade if you have it << Skyborne Druid
-    .turnin -98340,1 >>Turn in The Great Cat Spirit if you have it << Tauren Druid/Skyborne Druid
-    .target Dendrite Starblaze
-    .isOnQuest 94913,98340
 step
     .goto Moonglade,44.88,35.60
     >>Talk to |cRXP_FRIENDLY_Umber|r

@@ -7,20 +7,9 @@
 #displayname Maraudon (from level 39)
 
 step
-    .goto Felwood,44.66,51.95,0
-    >>|cRXP_WARN_The quests for Maraudon open between level 35 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    .goto 2652,43.68,34.74,0
+    >>|cRXP_WARN_The quests for Maraudon open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
-step << Paladin
-    .goto Felwood,44.66,51.95
-    >>Talk to |cRXP_FRIENDLY_Gregory|r
-    .accept 81790 >>Accept Materials of Significance << Paladin
-    .target Gregory
-step << Paladin
-    .goto Felwood,41.47,42.16
-    >>Kill |cRXP_ENEMY_Infernal Bodyguard|r or |cRXP_ENEMY_Infernal Sentry|r (elite, bring help). Loot |cRXP_LOOT_Fiery Infernal Core|r (Materials of Significance)
-    .complete 81790,1
-    .mob Infernal Bodyguard
-    .mob Infernal Sentry
 step
     .goto 2652,43.68,34.74
     >>Click |cRXP_PICK_Shen'dralar Pylon|r
@@ -45,10 +34,6 @@ step
     .turnin 92914 >>Turn in Strange Pylons
     .accept 96010 >>Accept Fragments of the Pylons
     .target Mordent Evenshade
-step << Paladin
-    .goto Dustwallow Marsh,66.42,49.26,0
-    >>Get |cRXP_LOOT_Symbol of Faith|r. Check the quest log for where (Materials of Significance)
-    .complete 81790,4
 step
     .goto Dustwallow Marsh,66.42,49.26
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
@@ -76,17 +61,14 @@ step
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
 step
-    .goto Desolace,29.66,60.48
-    >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
-    .complete 7028,1
-    .mob The Nameless Prophet
-    .mob Cursed Centaur
-    .mob Spirit of Gelk
-step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
     .accept 7044 >>Accept Legends of Maraudon
     .target Cavindra
+step
+    .goto Desolace,33.22,65.67
+    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
+    +Vyletongue Corruption: part 2 done
 step
     .goto Desolace,36.38,85.69
     >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
@@ -100,11 +82,21 @@ step
     .goto Desolace,68.07,79.04
     >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
     .complete 96010,1
-step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .turnin 7070 >>Turn in Shadowshard Fragments
-    .target Archmage Tervosh
+step << Paladin
+    .goto Felwood,44.66,51.95
+    >>Talk to |cRXP_FRIENDLY_Gregory|r
+    .accept 81790 >>Accept Materials of Significance << Paladin
+    .target Gregory
+step << Paladin
+    .goto Felwood,41.47,42.16
+    >>Kill |cRXP_ENEMY_Infernal Bodyguard|r or |cRXP_ENEMY_Infernal Sentry|r (elite, bring help). Loot |cRXP_LOOT_Fiery Infernal Core|r (Materials of Significance)
+    .complete 81790,1
+    .mob Infernal Bodyguard
+    .mob Infernal Sentry
+step << Paladin
+    .goto Searing Gorge,34.80,85.30,0
+    >>Get |cRXP_LOOT_Symbol of Faith|r. Check the quest log for where (Materials of Significance)
+    .complete 81790,4
 step << Paladin
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
@@ -118,21 +110,21 @@ step
     .accept 96018 >>Accept Powering the Pylons
     .target Mordent Evenshade
 step
-    .goto 2652,43.68,34.74
-    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
-    +Powering the Pylons: part 2 done
-    .use 271882
+    .goto 2652,46.03,78.06
+    >>Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
+    +Powering the Pylons: part 1 done
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 3 done
     .use 271882
 step
-    .goto 2652,46.03,78.06
-    >>Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
+    .goto 2652,43.68,34.74
+    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     .complete 96018,1
     .complete 96018,2
     .complete 96018,3
+    .use 271882
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -182,31 +174,35 @@ step
     +Rot and Regret: part 2 done
     .target Woodwyrd
 step
-    .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Enter Maraudon with a group|r
-    >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
-    .complete 7065,1
-    .mob Princess Theradras
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .turnin 7070 >>Turn in Shadowshard Fragments
+    .target Archmage Tervosh
 step
     .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Still inside Maraudon|r
+    >>|cRXP_WARN_Enter Maraudon with a group|r
     >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
     .accept 7066 >>Accept Seed of Life
     .target Zaetar's Spirit
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
-    >>Talk to |cRXP_FRIENDLY_Noxxious Scion|r or do what the quest asks there (Vyletongue Corruption)
+    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
     >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
     >>Kill |cRXP_ENEMY_Noxxion|r or |cRXP_ENEMY_Noxxion's Spawn|r. Loot |cRXP_LOOT_Celebrian Rod|r (Legends of Maraudon)
-    *Vyletongue Corruption has more parts after this
+    .complete 7028,1
+    .complete 7041,1
+    .complete 7041,2
     .complete 7044,1
     .complete 7044,2
     .use 17693
+    .mob Cursed Centaur
+    .mob Putridus Satyr
+    .mob Putridus Trickster
     .mob Lord Vyletongue
     .mob Noxxion
     .mob Noxxion's Spawn
-    .target Noxxious Scion
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
@@ -228,8 +224,11 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
+    >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
     >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    .complete 7065,1
     .complete 7067,1
+    .mob Princess Theradras
 step << Paladin
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
@@ -241,11 +240,6 @@ step
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete 93404,1
     .complete 93404,2
-step
-    .goto Desolace,33.22,65.67
-    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
-    .complete 7041,1
-    .complete 7041,2
 step
     .goto Desolace,50.42,86.65
     >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r

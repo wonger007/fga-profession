@@ -16,26 +16,30 @@ step
     *Wet Job: from Mound of Dirt in Stonetalon Mountains
     +On my way
 step
-    .goto Loch Modan,22.07,73.13
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
-    .accept 224 >>Accept In Defense of the King's Lands
-    .target Mountaineer Cobbleflint
-step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
     .accept 267 >>Accept The Trogg Threat
     .target Captain Rugelfuss
 step
-    .goto Loch Modan,31.65,75.35
-    >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Stonesplinter Scout|r (In Defense of the King's Lands)
+    .goto Loch Modan,22.07,73.13
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
+    .accept 224 >>Accept In Defense of the King's Lands
+    .target Mountaineer Cobbleflint
+step
+    .goto Loch Modan,32.78,79.34
     >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r, |cRXP_ENEMY_Stonesplinter Seer|r or |cRXP_ENEMY_Stonesplinter Scout|r. Loot |cRXP_LOOT_Trogg Stone Tooth|r (The Trogg Threat)
-    .complete 224,1
-    .complete 224,2
     .complete 267,1
     .mob Stonesplinter Trogg
-    .mob Stonesplinter Scout
     .mob Stonesplinter Seer
+    .mob Stonesplinter Scout
+step
+    .goto Loch Modan,33.30,75.89
+    >>Kill |cRXP_ENEMY_Stonesplinter Scout|r (In Defense of the King's Lands)
+    >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r (In Defense of the King's Lands)
+    .complete 224,2
+    .complete 224,1
+    .mob Stonesplinter Scout
+    .mob Stonesplinter Trogg
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
@@ -68,16 +72,6 @@ step
     .complete 418,3
     .mob Forest Lurker
 step
-    .goto Loch Modan,24.76,18.40,0
-    >>Get |cRXP_LOOT_Jar of Snow|r. Check the quest log for where (Snowbound)
-    .complete 86667,1
-step
-    .goto Loch Modan,24.76,18.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
-    .turnin -353,1 >>Turn in Stormpike's Delivery if you have it
-    .target Mountaineer Stormpike
-    .isOnQuest 353
-step
     .goto Loch Modan,36.42,20.53
     >>Kill |cRXP_ENEMY_Tunnel Rat Vermin|r, |cRXP_ENEMY_Tunnel Rat Digger|r or |cRXP_ENEMY_Tunnel Rat Geomancer|r. Loot |cRXP_LOOT_Tunnel Rat Ear|r (Rat Catching)
     .complete 416,1
@@ -85,12 +79,13 @@ step
     .mob Tunnel Rat Digger
     .mob Tunnel Rat Geomancer
 step
+    .goto Loch Modan,41.77,19.05,0
+    >>Get |cRXP_LOOT_Jar of Snow|r. Check the quest log for where (Snowbound)
+    .complete 86667,1
+step
     .goto Loch Modan,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 86667 >>Turn in Snowbound
-    .turnin -94494,1 >>Turn in Call of Water if you have it << Shaman
-    .turnin -94501,1 >>Turn in Call of Water if you have it << Shaman
-    .turnin -94505,1 >>Turn in Call of Water if you have it << Shaman
     .target Norric Lochthane
 step
     .goto Loch Modan,46.05,13.61
@@ -109,23 +104,17 @@ step
     .complete 418,2
     .mob Black Bear Patriarch
 step
+    .goto Loch Modan,62.98,39.95
+    >>Kill |cRXP_ENEMY_Elder Mountain Boar|r or |cRXP_ENEMY_Mangy Mountain Boar|r. Loot |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
+    .complete 418,1
+    .mob Elder Mountain Boar
+    .mob Mangy Mountain Boar
+step
     .goto Loch Modan,63.56,47.92
     >>Talk to |cRXP_FRIENDLY_Bingles Blastenheimer|r
     .turnin -2039,1 >>Turn in Find Bingles if you have it
     .target Bingles Blastenheimer
     .isOnQuest 2039
-step
-    .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
-    .turnin -707,1 >>Turn in Ironband Wants You! if you have it
-    .turnin -739,1 >>Turn in Murdaloc if you have it
-    .target Prospector Ironband
-    .isOnQuest 707,739
-step
-    .goto Loch Modan,62.58,60.28
-    >>Kill |cRXP_ENEMY_Mangy Mountain Boar|r. Loot |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
-    .complete 418,1
-    .mob Mangy Mountain Boar
 step
     .goto Loch Modan,37.24,47.38
     >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r
@@ -174,6 +163,7 @@ step
 step
     .goto Loch Modan,24.76,18.40
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
+    .turnin -353,1 >>Turn in Stormpike's Delivery if you have it
     .turnin 1339 >>Turn in Mountaineer Stormpike's Task
     .accept 307 >>Accept Filthy Paws
     .accept 1338 >>Accept Stormpike's Order
@@ -223,13 +213,13 @@ step
     .use 253247
     .mob Headsplitter
 step
-    .goto Loch Modan,35.85,92.09
-    >>Kill |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
+    .goto Loch Modan,36.10,92.53
     >>Kill |cRXP_ENEMY_Stonesplinter Shaman|r (In Defense of the King's Lands)
-    .complete 263,2
+    >>Kill |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
     .complete 263,1
-    .mob Stonesplinter Bonesnapper
+    .complete 263,2
     .mob Stonesplinter Shaman
+    .mob Stonesplinter Bonesnapper
 step
     .goto Loch Modan,23.47,74.51
     >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r
@@ -242,16 +232,16 @@ step
     .accept 217 >>Accept In Defense of the King's Lands
     .target Captain Rugelfuss
 step
-    .goto Loch Modan,34.77,90.45
-    >>Kill |cRXP_ENEMY_Grawmug|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Gnasher|r (In Defense of the King's Lands)
+    .goto Loch Modan,34.64,90.55
     >>Kill |cRXP_ENEMY_Brawler|r (In Defense of the King's Lands)
-    .complete 217,1
-    .complete 217,2
+    >>Kill |cRXP_ENEMY_Gnasher|r (In Defense of the King's Lands)
+    >>Kill |cRXP_ENEMY_Grawmug|r (In Defense of the King's Lands)
     .complete 217,3
-    .mob Grawmug
-    .mob Gnasher
+    .complete 217,2
+    .complete 217,1
     .mob Brawler
+    .mob Gnasher
+    .mob Grawmug
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
@@ -259,10 +249,8 @@ step
     .target Captain Rugelfuss
 step
     .goto Loch Modan,52.19,69.32
-    >>Kill |cRXP_ENEMY_Miran|r or |cRXP_ENEMY_Huldar|r (Resupplying the Excavation)
+    >>Go to |cRXP_PICK_Miran|r or |cRXP_PICK_Huldar|r and do what the quest asks (Resupplying the Excavation)
     .complete 273,1
-    .mob Miran
-    .mob Huldar
     .isOnQuest 273
 step
     .goto Loch Modan,52.19,69.32
@@ -323,8 +311,8 @@ step
 step
     .goto Loch Modan,81.76,61.66
     >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
-    .accept 385 >>Accept Crocolisk Hunting
     .accept 86758 >>Accept Twisting the Knife
+    .accept 385 >>Accept Crocolisk Hunting
     .target Marek Ironheart
 step
     .goto Loch Modan,63.56,47.92
@@ -344,9 +332,9 @@ step
     .mob Large Loch Crocolisk
 step
     .goto Loch Modan,64.94,38.83
-    >>Talk to |cRXP_FRIENDLY_Elder Mountain Boar|r or do what the quest asks there (A Hunter's Challenge)
+    >>Kill |cRXP_ENEMY_Elder Mountain Boar|r (A Hunter's Challenge)
     .complete 258,1
-    .target Elder Mountain Boar
+    .mob Elder Mountain Boar
 step
     .goto Loch Modan,54.21,26.60
     >>Open |cRXP_PICK_Bingles's Blastencapper|r. Loot |cRXP_LOOT_Bingles' Blastencapper|r (Bingles' Missing Supplies)
@@ -473,7 +461,6 @@ step
     .goto Loch Modan,77.40,14.00
     >>Click |cRXP_PICK_Scrolls|r
     .accept 78148 >>Accept Runes of the Sorcerer-Kings
-    *Runes of the Sorcerer-Kings: keep it, you turn it in when you go to Garion Wendell in Stormwind City
 step
     .goto Loch Modan,77.40,14.00
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Runes of the Sorcerer-Kings|r (Runes of the Sorcerer-Kings)
@@ -482,15 +469,15 @@ step
 step
     .goto Loch Modan,46.05,13.61
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
-    .accept 250 >>Accept A Dark Threat Looms
-    .target Chief Engineer Hinderweir VII
-step
-    .goto Loch Modan,46.05,13.61
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
     .accept 278 >>Accept A Dark Threat Looms
     .target Chief Engineer Hinderweir VII
     *Only if you have done A Dark Threat Looms (274, starts in Wetlands)
     .isQuestTurnedIn 274
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .accept 250 >>Accept A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
 step
     .goto Loch Modan,32.81,30.61
     >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Lurker Venom|r (A Dark Threat Looms)
@@ -570,14 +557,21 @@ step
 step
     .goto Loch Modan,32.63,49.74
     >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
-    .accept 467 >>Accept Stonegear's Search
     .accept 468 >>Accept Report to Mountaineer Rockgar
+    .accept 467 >>Accept Stonegear's Search
     .target Mountaineer Kadrell
     *Stonegear's Search: keep it, you turn it in when you go to Pilot Stonegear in Dun Morogh
 step
     .goto Loch Modan,37.30,46.52
     >>Click |cRXP_PICK_WANTED|r
     .accept 256 >>Accept WANTED: Chok'sul
+step
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    .turnin -707,1 >>Turn in Ironband Wants You! if you have it
+    .turnin -739,1 >>Turn in Murdaloc if you have it
+    .target Prospector Ironband
+    .isOnQuest 707,739
 step
     .goto Loch Modan,79.59,14.70
     >>Kill |cRXP_ENEMY_Chok'sul|r (elite, bring help). Loot |cRXP_LOOT_Chok'sul's Head|r (WANTED: Chok'sul)

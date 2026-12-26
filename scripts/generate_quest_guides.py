@@ -84,11 +84,16 @@ ZONES = {
     16651: ("Shen'dralas", "2652", 13, 4000, 0, 2667, 0),
     616: ("Mount Hyjal", "2482", 14, 4000, 0, 2667, 0),
 }
+CAPITALS = {"Alliance": {1519, 1537, 1657}, "Horde": {1637, 1638, 1497}}
 CITIES = {1519, 1637, 1537, 1638, 1657, 1497}
 # A capital beside a starting zone counts as part of it: 12 Elwynn Forest and 1519 Stormwind City, and so on.
 NEIGHBOURS = {12: 1519, 1: 1537, 141: 1657, 14: 1637, 215: 1638, 85: 1497}
 NEIGHBOURS |= {city: zone for zone, city in NEIGHBOURS.items()}
+BLACKROCK_MOUNTAIN, BLACKROCK_DOOR = 10074, (51, 34.80, 85.30)  # the inside of the mountain has no map of its own
+TRADE_GOODS = 7  # item class
+FRIENDLY_TO_ALL, YELLOW = 35, {7, 189}  # NPC factions: helpers and quest props; wild animals
 OFF_CONTINENT = 6000  # yards a trip to another continent counts as
+INSIDE = 400  # yards from a dungeon's door to its inside
 STOP = 35  # yards each separate stop costs, so stops close together are done together
 
 # area: (name, tag, first other area IDs that mean the same dungeon)
@@ -105,9 +110,9 @@ DUNGEONS = {
     16667: ("The Shaper's Terrace", (16985,)),
 }
 # Quests that open a dungeon or part of one, kept even though the quest log files them elsewhere.
-KEY_QUESTS = {2057: (5505, 5511), 1583: (4743,), 1584: (3802,), 2100: (7046,)}
+KEY_QUESTS = {2057: (5505, 5511), 1583: (4743,), 1584: (3802,), 2100: (7046,), 721: (2843,)}
 # The level 60 class set chain (An Earnest Proposition onwards), in Classic and Forever numbering. RXPGuides has its own guides for it.
-SET_CHAIN = {*range(8905, 9033), *range(84147, 84211)}
+SET_CHAIN = {*range(8905, 9033), *range(84147, 84211), *range(97411, 97415), *range(97447, 97451)}
 # Helper units the game never shows by name.
 HIDDEN = re.compile(r"DNT|Kill Credit|Bunny|Invisible|\[PH\]|TEST|UNUSED|Trigger\b")
 # NPCs the data marks for one faction although they stand on neutral ground and serve both: Loren Ravenlock, Mount Hyjal.
@@ -194,6 +199,10 @@ class World:
     def _serves_us(self, ends: dict) -> bool:
         """False when every NPC that gives (or takes) the quest belongs to the other faction."""
         npcs = ids(ends.get(1))
+        theirs = CAPITALS["Horde" if self.faction == "Alliance" else "Alliance"]
+        homes = [set((self.npcs.get(i, {}).get("spawns") or {}).keys()) for i in npcs]
+        if npcs and all(home and home <= theirs for home in homes):
+            return False
         sides = [self.npcs.get(i, {}).get("friendlyToFaction") or "AH" for i in npcs if i not in BOTH_FACTIONS]
         return len(sides) < len(npcs) or not sides or any(self.faction[0] in side for side in sides)
 
@@ -243,6 +252,9 @@ class World:
         return out
 
     def _same_people(self, p: int, q: int) -> bool:
+        ends = self.quests[p].get("startedBy"), self.quests[p].get("finishedBy")
+        if any(end and not self._serves_us(end) for end in ends):
+            return False
         a, b = self.quests[p].get("requiredRaces") or 0, self.quests[q].get("requiredRaces") or 0
         if a and not a & self.mask or (a and b and not a & b & self.mask):
             return False
@@ -267,6 +279,8 @@ class World:
                     x, y = point.get(1), point.get(2)
                     if home in DUNGEONS:
                         out.append((home, None, None))
+                    elif area == BLACKROCK_MOUNTAIN:
+                        out.append(BLACKROCK_DOOR)
                     elif area in ZONES and x is not None and y is not None and 0 <= x <= 100 and 0 <= y <= 100:
                         out.append((area, float(x), float(y)))
             self._places[key] = out
@@ -326,27 +340,29 @@ class World:
         named = lambda pairs: [p for p in pairs if p[0]]  # noqa: E731
 
         for row in (objectives.get(1) or {}).values():
-            entity = self.npcs.get(row.get(1), {})
-            friendly = self.faction[0] in (entity.get("friendlyToFaction") or "")
-            add("creature", named([npc(row.get(1))]), "talk" if friendly or row.get(2) else "kill")
+            add("creature", named([npc(row.get(1))]), "use" if row.get(2) else self._approach(row.get(1)))
         for row in (objectives.get(2) or {}).values():
             add("object", named([obj(row.get(1))]), "use")
         for row in (objectives.get(3) or {}).values():
             item = self.items.get(row.get(1), {})
-            objects = named([obj(i) for i in ids(item.get("objectDrops"))])
-            drops = named([npc(i) for i in ids(item.get("npcDrops"))])
-            vendors = named([npc(i) for i in ids(item.get("vendors"))])
-            started = x.get("sourceItemId") == row.get(1)
-            if any(p for _, p in objects):
-                add("item", objects, "open", item.get("name"))
-            elif any(p for _, p in drops):
-                add("item", drops, "loot", item.get("name"))
-            elif any(p for _, p in vendors):
-                add("item", vendors, "buy", item.get("name"))
+            friends = [i for i in ids(item.get("npcDrops")) if self._approach(i) == "talk"]
+            sources = {
+                "open": named([obj(i) for i in ids(item.get("objectDrops"))]),
+                "loot": named([npc(i) for i in ids(item.get("npcDrops")) if i not in friends]),
+                "buy": named([npc(i) for i in ids(item.get("vendors")) if self.npcs.get(i, {}).get("friendlyToFaction") in ("AH", self.faction[0])]),
+                "ask": named([npc(i) for i in friends]),
+            }
+            verb, far = self._nearest_source(q, sources)
+            if x.get("sourceItemId") == row.get(1) and not verb:
+                add("item", [], "have", item.get("name"))
+            elif item.get("class") == TRADE_GOODS and (not verb or far):
+                add("item", [], "bring", item.get("name"))
             else:
-                add("item", [], "have" if started else "get", item.get("name"))
+                add("item", sources.get(verb, []), verb or "get", item.get("name"))
         for row in (objectives.get(5) or {}).values():
-            add("kill", named([npc(i) for i in ids(row.get(1))]), "kill")
+            mobs = ids(row.get(1))
+            peaceful = mobs and all(self._approach(i) == "talk" for i in mobs)
+            add("kill", named([npc(i) for i in mobs]), "use" if peaceful else "kill")
         for row in (objectives.get(6) or {}).values():
             add("spell", [], "cast")
         trigger = x.get("triggerEnd") or {}
@@ -372,9 +388,11 @@ class World:
         ]
         sort = x.get("zoneOrSort") or 0
         home = self.area(sort) if sort > 0 else 0
-        if home in DUNGEONS and rows and not extra and not any(row["points"] for row in rows):
-            for row in rows:  # a dungeon's quest with no known place: inside, the quest log says where
-                row["points"] = [(name, home, None, None) for name in row["names"] or [""]]
+        placed = [row for row in rows if row["points"]]
+        if home in DUNGEONS and not extra and all(all(p[2] is None for p in row["points"]) for row in placed):
+            for row in rows:  # a dungeon's quest with an unknown place: inside, the quest log says where
+                if not row["points"] and row["verb"] not in ("bring", "have", "cast"):
+                    row["points"] = [(name, home, None, None) for name in row["names"] or [""]]
         for index, row in enumerate(rows, 1):
             row["index"] = index
             row["mixed"] = len(kinds) > 1
@@ -390,6 +408,54 @@ class World:
                 "sources": [], "text": text, "index": 0, "mixed": False,
             })
         return rows
+
+    def _approach(self, i: int) -> str:
+        """What an objective wants from an NPC: 'talk', 'kill', or 'use' when the data can't tell."""
+        row = self.npcs.get(i, {})
+        side = row.get("friendlyToFaction") or ""
+        if self.faction[0] not in side:
+            return "kill"
+        if row.get("questStarts") or row.get("questEnds"):
+            return "talk"
+        if side == "AH" and not (row.get("npcFlags") or 0) & 3 and row.get("factionID") not in (None, FRIENDLY_TO_ALL):
+            return "kill"
+        return "talk" if side != "AH" and (row.get("npcFlags") or 0) & 3 else "use"
+
+    def _around(self, q: int) -> list[int]:
+        """The areas a quest belongs to: where its log entry files it, then where it starts and ends."""
+        x = self.quests[q]
+        sort = x.get("zoneOrSort") or 0
+        out = [self.area(sort)] if sort > 0 else []
+        for field in ("startedBy", "finishedBy"):
+            for i in ids((x.get(field) or {}).get(1)):
+                out += [place[0] for place in self.spawns("npc", i)[:3]]
+            for i in ids((x.get(field) or {}).get(2)):
+                out += [place[0] for place in self.spawns("object", i)[:3]]
+        return list(dict.fromkeys(out))
+
+    def _nearest_source(self, q: int, sources: dict[str, list]) -> tuple[str, bool]:
+        """The kind of source closest to the quest, and whether even that is outside its zones."""
+        around = self._around(q)
+        continents = {ZONES[a][2] for a in around if a in ZONES}
+        best = (3, "")
+        for verb, rows in sources.items():
+            areas = {place[0] for _, places in rows for place in places}
+            if areas:
+                same = any(a in ZONES and ZONES[a][2] in continents for a in areas)
+                score = 0 if areas & set(around) else 1 if same or areas & DUNGEONS.keys() else 2
+                if score < best[0]:
+                    best = (score, verb)
+        return best[1], best[0] > 0
+
+    def near(self, q: int, points: list[tuple]) -> list[tuple]:
+        """The spawn points (name, area, x, y) that make sense for the quest: its own zones, else its continent."""
+        around = self._around(q)
+        for area in around:
+            here = [p for p in points if p[1] == area]
+            if here:
+                return here
+        continents = {ZONES[a][2] for a in around if a in ZONES}
+        return [p for p in points if ZONES[p[1]][2] in continents] or points
 
     def _extra(self, row) -> list:
         out = []
@@ -499,7 +565,15 @@ class Node:
 
     def choose(self, i: int) -> None:
         self.at = self.places[i] if self.places else None
-        self.place = world_xy(*self.at[:3]) if self.at else None
+        self.place = self.ground()
+
+    def ground(self) -> tuple[int, float, float] | None:
+        """Where the stop is in the world. Inside a dungeon is a walk away from its door, so nothing outside is done
+        between two stops inside."""
+        if not self.at:
+            return None
+        continent, x, y = world_xy(*self.at[:3])
+        return continent, x + (INSIDE if self.kind != "L" and (self.dungeon or len(self.at[3]) > 3) else 0), y
 
 
 def leg(a: Node | None, b: Node | None) -> float:
@@ -625,7 +699,7 @@ def solve(nodes: list[Node], after: list[set[int]], tries: int = 5) -> list[int]
         raise AssertionError("a stop comes before one it depends on")
     for node, at in zip(nodes, places):
         node.at = at
-        node.place = world_xy(*at[:3]) if at else None
+        node.place = node.ground()
     return order
 
 
@@ -659,6 +733,8 @@ class Guide:
         self.outside: dict[int, list[list[int]]] = {}  # quest -> prerequisites done in other guides
         self.carry: set[int] = set()  # accepted here, turned in when the player gets to where it ends
         self.brought: set[int] = set()  # accepted elsewhere, on the way here
+        self.lead_ins: set[int] = set()  # quests from elsewhere that open one here
+        self.audience: dict[int, tuple[str, ...]] = {}  # race and class tags, where narrower than the quest's own
         self.near = {home}  # the zone, with the capital beside it
         self.arriving: set[int] = set()
         self.quests = self._select(set(quests))
@@ -730,14 +806,17 @@ class Guide:
         own = [o for o in out if o[0] == self.home]
         return (own or out)[:12]
 
+    def _by_the_door(self, spots: list[tuple]) -> bool:
+        door = self._entrance(self.dungeon, ())
+        return bool(door and spots) and all(distance(world_xy(*door[:3]), world_xy(*p[1:])) < 1000 for p in spots)
+
     def _stays_inside(self, q: int) -> bool:
         """Whether a quest given and taken inside the dungeon also has its objectives there. The data puts some of them
         on the map outside, right by the entrance."""
-        door = self._entrance(self.dungeon, ()) if self.dungeon else None
-        if not door or any(g[3] is not None for f in ("startedBy", "finishedBy") for g in self.w.givers(q, f)):
+        if not self.dungeon or any(g[3] is not None for f in ("startedBy", "finishedBy") for g in self.w.givers(q, f)):
             return False
         spots = [p for goal in self.w.goals(q) for p in goal["points"] if p[2] is not None]
-        return all(distance(world_xy(*door[:3]), world_xy(*p[1:])) < 1000 for p in spots)
+        return not spots or self._by_the_door(spots)
 
     def _entrance(self, area: int, info):
         row = self.w.entrances.get(area)
@@ -757,6 +836,7 @@ class Guide:
             self.after.append(set())
             return len(self.nodes) - 1
 
+        opens = {p for q in self.quests for alternatives in w.prereqs(q) for p in alternatives}
         for q in sorted(self.quests):
             level = w.level(q)
             stays_in = self._stays_inside(q)
@@ -766,14 +846,16 @@ class Guide:
             for goal in w.goals(q):
                 outdoor = [p for p in goal["points"] if p[2] is not None]
                 inside = [p[1] for p in goal["points"] if p[2] is None]
-                if stays_in:
+                # Done both inside and in the caves before the door: inside, unless doing it first opens a next quest.
+                both = self.dungeon in inside and w.dungeon_of[q] == self.dungeon
+                if stays_in or (both and not (q in opens and self._by_the_door(outdoor))):
                     outdoor, inside = [], inside or [self.dungeon]
                 if (q in self.carry or q in self.brought) and not any(p[1] in self.near for p in outdoor):
                     done_elsewhere = True
                     continue
                 if outdoor:
                     own = [p for p in outdoor if p[1] == self.home]
-                    places = [(a, x, y, names) for a, x, y, names in clusters(own or outdoor)]
+                    places = [(a, x, y, names) for a, x, y, names in clusters(own or w.near(q, outdoor))]
                     index["D", q].append(new(Node("D", q, goal, places, level)))
                 elif inside:
                     if not self.dungeon:
@@ -790,7 +872,7 @@ class Guide:
         for q in sorted(self.arriving):
             places = self._ends(q, "finishedBy")
             if places:
-                index["O", q].append(new(Node("O", q, places=places, level=0)))
+                index["O", q].append(new(Node("O", q, places=places, level=0 if q in self.lead_ins else w.level(q))))
 
         def rule(first: list[int], then: list[int]) -> None:
             for a in first:
@@ -870,11 +952,15 @@ class Guide:
             return bool(node.places) and all(len(p[3]) > 3 and p[3][3] == self.dungeon for p in node.places)
 
         within = [inside(node) for node in self.nodes]
-        run = [0] * len(self.nodes)  # how many runs must be over before this stop can be done
+        # Twice the runs that must be over before this stop can be done, plus one when it is inside. A stop without a
+        # place, such as an item to bring, is wherever the player is.
+        state = [int(inside) for inside in within]
         order = self._topological()
         for i in order:
             for j in self.after[i]:
-                run[j] = max(run[j], run[i] + (within[i] and not within[j]))
+                fits = self.nodes[j].place is None or state[i] % 2 == within[j]
+                state[j] = max(state[j], state[i] if fits else state[i] + 1)
+        run = [value // 2 for value in state]
         first = [math.inf] * len(self.nodes)  # the first run this stop has to be done for
         for i in reversed(order):
             node = self.nodes[i]
@@ -885,7 +971,7 @@ class Guide:
         for i in range(len(self.nodes)):
             if within[i]:
                 self.after[i].update(j for j in range(len(self.nodes)) if run[j] > run[i])
-            else:
+            elif self.nodes[i].place is not None or not state[i] % 2:
                 self.after[i].update(j for j in range(len(self.nodes)) if within[j] and run[j] >= first[i])
 
     def _stages(self) -> None:
@@ -964,12 +1050,15 @@ class Writer:
     def name(self, q: int) -> str:
         return clean(self.w.quests[q]["name"])
 
+    def tags(self, q: int) -> tuple[str, ...]:
+        return self.g.audience.get(q) or self.w.tags(q)
+
     def suffix(self, q: int) -> str:
-        tags = self.w.tags(q)
+        tags = self.tags(q)
         return " << " + "/".join(tags) if tags else ""
 
     def step(self, quests: list[int], lines: list[str]) -> None:
-        tags = [self.w.tags(q) for q in quests]
+        tags = [self.tags(q) for q in quests]
         head = "step"
         if tags and all(tags):
             union = sorted({t for ts in tags for t in ts})
@@ -1037,7 +1126,7 @@ class Writer:
             return False
         if first.quest in self.g.outside and first.quest != node.quest:
             return False
-        if self.w.tags(first.quest) != self.w.tags(node.quest):
+        if self.tags(first.quest) != self.tags(node.quest):
             return False
         if first.place is None or node.place is None:
             return first.place is node.place and first.quest == node.quest
@@ -1070,9 +1159,11 @@ class Writer:
                 f".xp {node.level}",
             ])
 
-    def dungeon_line(self, area: int) -> str:
-        """Say when to go in, and that a step is still inside after that."""
-        entering, self.inside = area != self.inside, area
+    def dungeon_line(self, area: int, quest: int) -> str:
+        """Say when to go in, and that a step is still inside after that. A step some players skip counts for nobody."""
+        entering = area != self.inside
+        if not self.tags(quest) and quest not in self.g.outside:
+            self.inside = area
         name = DUNGEONS[area][0]
         return f">>|cRXP_WARN_{'Enter ' + name + ' with a group' if entering else 'Still inside ' + name}|r"
 
@@ -1084,8 +1175,8 @@ class Writer:
         lines = [f".goto {coords(node.at)}"]
         shown = listing(names)
         if inside:
-            lines.append(self.dungeon_line(inside))
-        else:
+            lines.append(self.dungeon_line(inside, node.quest))
+        elif not self.tags(node.quest) and node.quest not in self.g.outside:
             self.inside = 0
         if kind == "npc":
             lines.append(f">>Talk to {coloured(shown, 'FRIENDLY')}")
@@ -1121,10 +1212,10 @@ class Writer:
             lines += [f".target {n}" for n in shown]
         accepted = [n.quest for n in group if n.kind == "A"]
         for q in accepted:
-            if q in self.g.carry:
+            if q in self.g.carry and not any(n.kind == "D" and n.quest == q for n in self.nodes):
                 lines.append(f"*{self.name(q)}: keep it, you turn it in when you go to {self.destination(q)}")
         lines += self.dungeon_note(accepted)
-        if node.quest in self.g.outside:
+        if node.quest in self.g.outside and node.kind != "O":
             if node.kind == "A":
                 needs = self.needs(node.quest)
                 if needs:
@@ -1151,8 +1242,8 @@ class Writer:
         if at:
             lines.append(f".goto {coords(at)}" + ("" if first.at else ",0"))
         if first.dungeon:
-            lines.append(self.dungeon_line(first.dungeon))
-        elif first.at:
+            lines.append(self.dungeon_line(first.dungeon, first.quest))
+        elif first.at and not self.tags(first.quest) and first.quest not in self.g.outside:
             self.inside = 0
         mobs, targets, done, use = [], [], [], []
         told: dict[str, list[str]] = {}  # what to do -> the quests it is for
@@ -1178,6 +1269,11 @@ class Writer:
                 targets += names
             elif verb == "open" and names:
                 text = f"Open {coloured(names, 'PICK')}. Loot |cRXP_LOOT_{item}|r"
+            elif verb == "ask" and names:
+                text = f"Get |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}. You may have to do something for it"
+                targets += names
+            elif verb == "bring":
+                text = f"Bring |cRXP_LOOT_{item}|r: from the auction house, a vendor or a profession"
             elif verb == "buy" and names:
                 text = f"Buy |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}"
                 targets += names
@@ -1210,7 +1306,7 @@ class Writer:
         for q in dict.fromkeys(n.quest for n in group):
             if q in self.g.carry and self.last_part_of(q) in group:
                 extra.append(f"*{self.name(q)}: keep it, you turn it in when you go to {self.destination(q)}")
-        lines += extra
+        lines += dict.fromkeys(extra)
         for q, i in dict.fromkeys(done):
             lines.append(f".complete {q},{i}")
         if not done and not any(line.startswith("+") for line in lines):
@@ -1343,6 +1439,8 @@ def zone_guide(w: World, zone: int, quests: set[int]) -> tuple[Guide, list[int]]
     }
     for q in w.usable - guide.quests - guide.arriving:
         rows = w.givers(q, "finishedBy")
+        if (w.quests[q].get("requiredClasses") or 1503) & 1503 != 1503 or (w.quests[q].get("zoneOrSort") or 0) < 0:
+            continue
         if len(rows) == 1 and rows[0][:5] in stops and not {g[2] for g in w.givers(q, "startedBy")} & near:
             guide.arriving.add(q)
     return guide, guide.build()
@@ -1386,9 +1484,40 @@ def dungeon_quests(w: World, dungeon: int) -> set[int]:
     return with_prerequisites(w, own - detours)
 
 
+def audiences(w: World, quests: set[int], dungeon: int) -> dict[int, tuple[str, ...]]:
+    """Who needs each quest: a step towards a quest that only some can take is for them alone."""
+    leads_to = collections.defaultdict(set)
+    for q in quests:
+        for alternatives in w.prereqs(q):
+            for p in alternatives:
+                if p in quests:
+                    leads_to[p].add(q)
+    out: dict[int, tuple[str, ...]] = {}
+
+    def find(q: int, seen: frozenset) -> tuple[str, ...]:
+        if q in out:
+            return out[q]
+        own = w.tags(q)
+        after = [find(n, seen | {q}) for n in sorted(leads_to[q]) if n not in seen]
+        if w.dungeon_of.get(q) == dungeon or not after or not all(after):
+            out[q] = own
+        else:
+            theirs = sorted({t for tags in after for t in tags})
+            if own:
+                both = {max(a, b, key=len) for a in own for b in theirs if set(a.split()) <= set(b.split()) or set(b.split()) <= set(a.split())}
+                theirs = sorted(both)
+            out[q] = tuple(theirs) or own
+        return out[q]
+
+    for q in sorted(quests):
+        find(q, frozenset())
+    return out
+
+
 def dungeon_guide(w: World, dungeon: int, quests: set[int]) -> tuple[Guide, list[int]]:
     spot = w.entrances[dungeon][4][1][1]
     guide = Guide(w, quests, spot, dungeon)
+    guide.audience = audiences(w, guide.quests, dungeon)
     return guide, guide.build()
 
 
@@ -1405,16 +1534,22 @@ def header(faction: str, name: str, group: str, subgroup: str, display: str, nxt
 def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     """What level the dungeon's own quests need, so nobody runs it before all of them are open."""
     own = [q for q in guide.quests if w.dungeon_of.get(q) == guide.dungeon]
-    levels = sorted(w.quests[q].get("requiredLevel") or 1 for q in own)
+    levels = sorted(max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8) for q in own)
     first = next((guide.nodes[i].at for i in order if guide.nodes[i].at), None)
-    if not first or levels[0] == levels[-1]:
-        return None
-    return [
-        "step", f".goto {coords(first)},0",
-        f">>|cRXP_WARN_The quests for {DUNGEONS[guide.dungeon][0]} open between level {levels[0]} and {levels[-1]}. "
-        f"This guide picks them all up before you go in, so at level {levels[-1]} one trip does the most|r",
-        "+Start collecting the quests",
+    bring = [
+        f"*Bring {clean(goal['item'])} for {clean(w.quests[q]['name'])}"
+        for q in sorted(guide.quests) for goal in w.goals(q) if goal["verb"] == "bring" and not w.tags(q)
     ]
+    if not first or (levels[0] == levels[-1] and not bring):
+        return None
+    if levels[0] == levels[-1]:
+        text = f"The quests for {DUNGEONS[guide.dungeon][0]} open at level {levels[0]}"
+    else:
+        text = (
+            f"The quests for {DUNGEONS[guide.dungeon][0]} open between level {levels[0]} and {levels[-1]}. This guide "
+            f"picks them all up before you go in, so at level {levels[-1]} one trip does the most"
+        )
+    return ["step", f".goto {coords(first)},0", f">>|cRXP_WARN_{text}|r", *dict.fromkeys(bring), "+Start collecting the quests"]
 
 
 def lead_step(w: World, guide: Guide) -> list[str] | None:
@@ -1476,13 +1611,18 @@ def make(job):
     return faction, kind, name, low, "\n".join(lines) + "\n", stats
 
 
+def away(a: int, b: int) -> float:
+    """Yards between the middles of two zones on the same continent."""
+    return math.dist(world_xy(a, 50, 50)[1:], world_xy(b, 50, 50)[1:])
+
+
 def plan_next(plans: dict[int, dict]) -> dict[int, int]:
-    """The zone to go to next: the one starting closest to where this one ends, same continent first."""
+    """The zone to go to next: it starts about where this one ends, and it's close by."""
     out = {}
     for zone, plan in plans.items():
         low, high = plan["range"]
         options = [
-            (abs(p["range"][0] - (high - 2)) + (0 if ZONES[z][2] == ZONES[zone][2] else 3), z)
+            (abs(p["range"][0] - (high - 2)) + (away(z, zone) / 1200 if ZONES[z][2] == ZONES[zone][2] else 6), z)
             for z, p in plans.items()
             if z != zone and z not in CITIES and p["range"][0] > low and p["range"][1] > high
         ]

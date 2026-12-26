@@ -5,7 +5,7 @@
 << Horde
 #name 32-57 Swamp of Sorrows (H)
 #displayname 32-57 Swamp of Sorrows
-#next 52-60 Eastern Plaguelands (H)
+#next 54-60 Moonglade (H)
 
 step
     .goto Swamp of Sorrows,22.87,48.19,0
@@ -16,10 +16,10 @@ step
     *Return to Fel'Zerul: from Atal'ai Exile in The Hinterlands
     +On my way
 step
-    .goto Swamp of Sorrows,26.51,30.35
-    >>Talk to |cRXP_FRIENDLY_Pelluk|r
-    .accept 93430 >>Accept Taking the Bait Back
-    .target Pelluk
+    .goto Swamp of Sorrows,24.72,32.64
+    >>Talk to |cRXP_FRIENDLY_Karana|r
+    .accept 93429 >>Accept Blood of My Blood
+    .target Karana
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
@@ -27,51 +27,10 @@ step
     .accept 1389 >>Accept Draenethyst Crystals
     .target Magtoor
 step
-    .goto Swamp of Sorrows,24.72,32.64
-    >>Talk to |cRXP_FRIENDLY_Karana|r
-    .accept 93429 >>Accept Blood of My Blood
-    .target Karana
-step
-    .goto Swamp of Sorrows,14.31,61.27
-    >>Kill |cRXP_ENEMY_Adolescent Whelp|r or |cRXP_ENEMY_Dreaming Whelp|r. Loot |cRXP_LOOT_Speck of Dream Dust|r (Dream Dust in the Swamp)
-    *Dream Dust in the Swamp: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
-    .complete 1116,1
-    .mob Adolescent Whelp
-    .mob Dreaming Whelp
-    .isOnQuest 1116
-step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
-    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
-    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
-    .turnin -8417,1 >>Turn in A Troubled Spirit if you have it << Warrior
-    .target Fallen Hero of the Horde
-    .isOnQuest 2681,2743,3626,8417
-step
-    .goto Swamp of Sorrows,44.70,57.21
-    >>Talk to |cRXP_FRIENDLY_Dar|r
-    .accept 93663 >>Accept Lost in Transit
-    .target Dar
-step
-    .goto Swamp of Sorrows,47.74,55.20
-    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r
-    .turnin -1420,1 >>Turn in Report to Helgrum if you have it
-    .accept 1418 >>Accept Neeka Bloodscar
-    .target Helgrum the Swift
-    *Neeka Bloodscar: keep it, you turn it in when you go to Neeka Bloodscar in Badlands
-step
-    .goto Swamp of Sorrows,47.79,54.94
-    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
-    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
-    .target Dispatch Commander Ruag
-    .isOnQuest 87451
-step
-    .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
-    .target Fel'zerul
-    .isOnQuest 1444
+    .goto Swamp of Sorrows,26.51,30.35
+    >>Talk to |cRXP_FRIENDLY_Pelluk|r
+    .accept 93430 >>Accept Taking the Bait Back
+    .target Pelluk
 step
     .goto Swamp of Sorrows,60.93,24.28
     >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
@@ -100,6 +59,29 @@ step
     >>Click |cRXP_PICK_Galen's Strongbox|r
     .turnin 1393 >>Turn in Galen's Escape
 step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
+    .target Fel'zerul
+    .isOnQuest 1444
+step
+    .goto Swamp of Sorrows,47.74,55.20
+    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r
+    .accept 1418 >>Accept Neeka Bloodscar
+    .target Helgrum the Swift
+    *Neeka Bloodscar: keep it, you turn it in when you go to Neeka Bloodscar in Badlands
+step
+    .goto Swamp of Sorrows,44.70,57.21
+    >>Talk to |cRXP_FRIENDLY_Dar|r
+    .accept 93663 >>Accept Lost in Transit
+    .target Dar
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
+    .target Fallen Hero of the Horde
+    .isOnQuest 2681
+step
     .goto Swamp of Sorrows,29.97,54.26
     >>Kill |cRXP_ENEMY_Mangled Corpse|r. Loot |cRXP_LOOT_Courier's Shipment|r (Lost in Transit)
     .complete 93663,1
@@ -109,6 +91,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
     .accept 93176 >>Accept My Little Friends
     .target Amaryllis Webb
+step
+    .goto Swamp of Sorrows,14.31,61.27
+    >>Kill |cRXP_ENEMY_Adolescent Whelp|r or |cRXP_ENEMY_Dreaming Whelp|r. Loot |cRXP_LOOT_Speck of Dream Dust|r (Dream Dust in the Swamp)
+    *Dream Dust in the Swamp: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
+    .complete 1116,1
+    .mob Adolescent Whelp
+    .mob Dreaming Whelp
+    .isOnQuest 1116
 step
     .goto Swamp of Sorrows,22.87,48.19
     >>Click |cRXP_PICK_A Soggy Scroll|r
@@ -146,6 +136,12 @@ step
     >>Talk to |cRXP_FRIENDLY_Dar|r
     .accept 698 >>Accept Lack of Surplus
     .target Dar
+step
+    .goto Swamp of Sorrows,47.74,55.20
+    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r
+    .turnin -1420,1 >>Turn in Report to Helgrum if you have it
+    .target Helgrum the Swift
+    .isOnQuest 1420
 step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
@@ -221,7 +217,6 @@ step
     .goto Swamp of Sorrows,70.00,51.00
     >>Click |cRXP_PICK_Book|r
     .accept 81947 >>Accept Sanguine Sorcery
-    *Sanguine Sorcery: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Sanguine Sorcery|r (Sanguine Sorcery)
@@ -294,76 +289,9 @@ step
     .turnin 1430 >>Turn in Fresh Meat
     .target Dar
 step
-    .goto Swamp of Sorrows,13.67,71.72,0
+    .goto Swamp of Sorrows,25.98,31.40,0
     >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
-step
-    .goto Swamp of Sorrows,13.67,71.72
-    >>Kill |cRXP_ENEMY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
-    .mob Itharius
-    .collect 10589,1,3374
-    .use 10589
-    .accept 3374 >>Accept The Essence of Eranikus
-    *Only if you have done The Essence of Eranikus (3373)
-    .isQuestTurnedIn 3373
-step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .accept 2784 >>Accept Fall From Grace
-    .target Fallen Hero of the Horde
-step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (Fall From Grace)
-    .complete 2784,1
-    .target Fallen Hero of the Horde
-step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 2784 >>Turn in Fall From Grace
-    .accept 2621 >>Accept The Disgraced One
-    .target Fallen Hero of the Horde
-step
-    .goto Swamp of Sorrows,47.79,54.94
-    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
-    .turnin 2621 >>Turn in The Disgraced One
-    .accept 2622 >>Accept The Missing Orders
-    .target Dispatch Commander Ruag
-step
-    .goto Swamp of Sorrows,44.97,57.37
-    >>Talk to |cRXP_FRIENDLY_Bengor|r
-    .turnin 2622 >>Turn in The Missing Orders
-    .accept 2623 >>Accept The Swamp Talker
-    .target Bengor
-step
-    .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .accept 1445 >>Accept The Temple of Atal'Hakkar
-    .target Fel'zerul
-    *The Temple of Atal'Hakkar: needed for quests in The Temple of Atal'Hakkar
-    *Only if you have done Return to Fel'Zerul (1444, starts in The Hinterlands)
-    .isQuestTurnedIn 1444
-step
-    .goto Swamp of Sorrows,80.58,47.49
-    >>Kill |cRXP_ENEMY_Enthralled Atal'ai|r (elite, bring help). Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
-    .complete 1445,1
-    .mob Enthralled Atal'ai
-    .isOnQuest 1445
-step
-    .goto Swamp of Sorrows,63.60,86.40
-    >>Kill |cRXP_ENEMY_Swamp Talker|r. Loot |cRXP_LOOT_Warchief's Orders|r (The Swamp Talker)
-    .complete 2623,1
-    .mob Swamp Talker
-step
-    .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .turnin 1445 >>Turn in The Temple of Atal'Hakkar
-    .target Fel'zerul
-    .isOnQuest 1445
-step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 2623 >>Turn in The Swamp Talker
-    .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
@@ -389,6 +317,74 @@ step
     .target Magtoor
     *The Found One: keep it, you turn it in when you go to Kum'isha the Collector in Blasted Lands
     .isQuestTurnedIn 93679
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2784 >>Accept Fall From Grace
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (Fall From Grace)
+    .complete 2784,1
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin 2784 >>Turn in Fall From Grace
+    .accept 2621 >>Accept The Disgraced One
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .accept 1445 >>Accept The Temple of Atal'Hakkar
+    .target Fel'zerul
+    *The Temple of Atal'Hakkar: needed for quests in The Temple of Atal'Hakkar
+    *Only if you have done Return to Fel'Zerul (1444, starts in The Hinterlands)
+    .isQuestTurnedIn 1444
+step
+    .goto Swamp of Sorrows,47.79,54.94
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
+    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
+    .turnin 2621 >>Turn in The Disgraced One
+    .accept 2622 >>Accept The Missing Orders
+    .target Dispatch Commander Ruag
+step
+    .goto Swamp of Sorrows,44.97,57.37
+    >>Talk to |cRXP_FRIENDLY_Bengor|r
+    .turnin 2622 >>Turn in The Missing Orders
+    .accept 2623 >>Accept The Swamp Talker
+    .target Bengor
+step
+    .goto Swamp of Sorrows,63.60,86.40
+    >>Kill |cRXP_ENEMY_Swamp Talker|r. Loot |cRXP_LOOT_Warchief's Orders|r (The Swamp Talker)
+    .complete 2623,1
+    .mob Swamp Talker
+step
+    .goto Swamp of Sorrows,80.58,47.49
+    >>Kill |cRXP_ENEMY_Enthralled Atal'ai|r (elite, bring help). Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
+    .complete 1445,1
+    .mob Enthralled Atal'ai
+    .isOnQuest 1445
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .turnin 1445 >>Turn in The Temple of Atal'Hakkar
+    .target Fel'zerul
+    .isOnQuest 1445
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin 2623 >>Turn in The Swamp Talker
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Kill |cRXP_ENEMY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
+    .mob Itharius
+    .collect 10589,1,3374
+    .use 10589
+    .accept 3374 >>Accept The Essence of Eranikus
+    *Only if you have done The Essence of Eranikus (3373)
+    .isQuestTurnedIn 3373
 step
     .goto Stranglethorn Vale,45.15,19.54,0
     >>Get |cRXP_LOOT_Chained Essence of Eranikus|r. Check the quest log for where (The Essence of Eranikus)
@@ -424,6 +420,12 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
+    .target Fallen Hero of the Horde
+    .isOnQuest 2743
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 2702 >>Accept Heroes of Old
     .target Fallen Hero of the Horde
     *Only if you have done The Stones That Bind Us (2681, starts in Swamp of Sorrows)
@@ -431,6 +433,7 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
     .accept 2801 >>Accept A Tale of Sorrow
     .target Fallen Hero of the Horde
 step

@@ -44,10 +44,9 @@ step
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,66.34,49.44
-    >>Talk to |cRXP_FRIENDLY_Theramore Guard|r or do what the quest asks there (The Return of the King?)
+    >>Go to |cRXP_PICK_Theramore Guard|r and do what the quest asks (The Return of the King?)
     .complete 95198,1
     .use 269000
-    .target Theramore Guard
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r

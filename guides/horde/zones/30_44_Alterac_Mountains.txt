@@ -5,7 +5,7 @@
 << Horde
 #name 30-44 Alterac Mountains (H)
 #displayname 30-44 Alterac Mountains
-#next 42-60 Blasted Lands (H)
+#next 40-53 The Hinterlands (H)
 
 step
     .goto Alterac Mountains,59.96,43.74,0
@@ -32,7 +32,6 @@ step
     .goto Alterac Mountains,48.40,57.60
     >>Click |cRXP_PICK_Manual|r
     .accept 79948 >>Accept Defensive Magics 101
-    *Defensive Magics 101: keep it, you turn it in when you go to Owen Thadd in Undercity
 step
     .goto Alterac Mountains,48.40,57.60
     >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Defensive Magics 101|r (Defensive Magics 101)
@@ -59,7 +58,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .accept 545 >>Accept Dalaran Patrols
     .target Magus Wordeen Voidglare
-    *Dalaran Patrols: keep it, you turn it in when you go to Magus Wordeen Voidglare in Hillsbrad Foothills
     *Dalaran Patrols: needed for quests in City of Dalaran
     *Only if you have done Prison Break In (544, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 544
@@ -76,7 +74,6 @@ step
     .collect 213421,1,95534
     .use 213421
     .accept 95534 >>Accept Strahnbrad Mystery
-    *Strahnbrad Mystery: keep it, you turn it in when you go to Shara Blazen in Hillsbrad Foothills
 step
     .goto Alterac Mountains,60.10,45.58
     >>Kill |cRXP_ENEMY_Ancient Fire Elemental|r (Strahnbrad Mystery)
@@ -127,11 +124,11 @@ step
     .isOnQuest 736
 step
     .goto Alterac Mountains,25.10,57.50
-    >>Talk to |cRXP_FRIENDLY_Dalaran Summoner|r or do what the quest asks there (Dalaran Patrols)
-    >>Talk to |cRXP_FRIENDLY_Elemental Slave|r or do what the quest asks there (Dalaran Patrols)
+    >>Kill |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
+    >>Kill |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
     *Dalaran Patrols: keep it, you turn it in when you go to Magus Wordeen Voidglare in Hillsbrad Foothills
     .complete 545,1
     .complete 545,2
-    .target Dalaran Summoner
-    .target Elemental Slave
+    .mob Dalaran Summoner
+    .mob Elemental Slave
     .isOnQuest 545
