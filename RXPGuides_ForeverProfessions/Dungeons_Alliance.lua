@@ -491,7 +491,7 @@ step
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
-    >>Kill |cRXP_ENEMY_Mutanus the Devourer|r until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Mutanus the Devourer|r (elite, bring help) until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981
     .use 10441
@@ -571,7 +571,7 @@ step
 step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
-    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Ragged Ghoul|r or |cRXP_ENEMY_Mangled Cadaver|r until you get |cRXP_LOOT_Bloodied Insignia|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Ragged Ghoul|r or |cRXP_ENEMY_Mangled Cadaver|r (elite, bring help) until you get |cRXP_LOOT_Bloodied Insignia|r, then use it to start the quest
     .mob Skeleton
     .mob Ragged Ghoul
     .mob Mangled Cadaver
@@ -824,7 +824,7 @@ step
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
-    >>Kill |cRXP_ENEMY_Dark Iron Agent|r until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Dark Iron Agent|r (elite, bring help) until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
     .mob Dark Iron Agent
     .collect 9326,1,2945
     .use 9326
@@ -1121,7 +1121,7 @@ step
 step
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
-    >>Kill |cRXP_ENEMY_Edwin VanCleef|r until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Edwin VanCleef|r (elite, bring help) until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
     .mob Edwin VanCleef
     .collect 2874,1,373
     .use 2874
@@ -1301,7 +1301,7 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Relic Guardian|r until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Relic Guardian|r (elite, bring help) until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
     .mob Relic Guardian
     .collect 270865,1,95810
     .use 270865
@@ -1771,7 +1771,7 @@ step
     .target Hammertoe Grez
 step
     .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help) until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
@@ -2283,7 +2283,7 @@ step
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Enter Krol'dok Stronghold with a group|r
-    >>Kill |cRXP_ENEMY_Tunk|r until you get |cRXP_LOOT_Krol'dok Moulding|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Tunk|r (elite, bring help) until you get |cRXP_LOOT_Krol'dok Moulding|r, then use it to start the quest
     .mob Tunk
     .collect 267138,1,94980
     .use 267138
@@ -3255,7 +3255,7 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Kill |cRXP_ENEMY_Shade of Eranikus|r until you get |cRXP_LOOT_Essence of Eranikus|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Shade of Eranikus|r (elite, bring help) until you get |cRXP_LOOT_Essence of Eranikus|r, then use it to start the quest
     .mob Shade of Eranikus
     .collect 10454,1,3373
     .use 10454
@@ -4203,7 +4203,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
@@ -4453,7 +4453,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
@@ -4601,7 +4601,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r until you get |cRXP_LOOT_General Drakkisath's Command|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (elite, bring help) until you get |cRXP_LOOT_General Drakkisath's Command|r, then use it to start the quest
     .mob Overlord Wyrmthalak
     .collect 12780,1,5089
     .use 12780
@@ -5159,7 +5159,7 @@ step << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Dwarf Paladin/Human Paladin
     .goto Hillsbrad Foothills,52.19,55.48
-    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. You may have to buy it or do something for it (Ancient Equine Spirit)
+    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. In return, bring |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (Ancient Equine Spirit)
     .complete 7643,1
     .target Merideth Carlson
 step << Dwarf Paladin/Human Paladin
@@ -5226,6 +5226,11 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7646 >>Turn in The Divination Scryer << Dwarf Paladin/Human Paladin
     .accept 7647 >>Accept Judgment and Redemption (level 60) << Human Paladin/Dwarf Paladin
     .target Lord Grayson Shadowbreaker
+step << Dwarf Paladin/Human Paladin
+    .goto Ironforge,47.10,13.79,0
+    >>Open |cRXP_LOOT_Lord Grayson's Satchel|r, which the quest gives you: |cRXP_LOOT_Blessed Arcanite Barding|r is in it (Judgment and Redemption)
+    .complete 7647,2
+    .use 18804
 step << Shaman
     .goto Ironforge,47.10,13.79
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
@@ -5263,11 +5268,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
-    >>Kill |cRXP_ENEMY_Risen Construct|r or |cRXP_ENEMY_Petrified Treant|r. Loot |cRXP_LOOT_Blessed Arcanite Barding|r (Judgment and Redemption)
     .complete 7647,1
-    .complete 7647,2
-    .mob Risen Construct
-    .mob Petrified Treant
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r

@@ -29,7 +29,7 @@ step
     .complete 93644,1
 step
     .goto 2652,67.55,26.25
-    >>Kill |cRXP_ENEMY_Corpsefeeder|r until you get |cRXP_LOOT_Corpsefeeder's Carapace|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Corpsefeeder|r (elite, bring help) until you get |cRXP_LOOT_Corpsefeeder's Carapace|r, then use it to start the quest
     .mob Corpsefeeder
     .collect 259893,1,93574
     .use 259893

@@ -126,7 +126,7 @@ step
     .mob Vilebranch Berserker
 step
     .goto The Hinterlands,63.70,71.36
-    >>Kill |cRXP_ENEMY_Vilebranch Berserker|r, |cRXP_ENEMY_Vilebranch Shadow Hunter|r or |cRXP_ENEMY_Jade Sludge|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Vilebranch Berserker|r, |cRXP_ENEMY_Vilebranch Shadow Hunter|r or |cRXP_ENEMY_Jade Sludge|r (elite, bring help) until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
     .mob Vilebranch Berserker
     .mob Vilebranch Shadow Hunter
     .mob Jade Sludge

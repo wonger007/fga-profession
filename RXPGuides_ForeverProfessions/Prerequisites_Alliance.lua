@@ -747,7 +747,7 @@ step
 step
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
-    >>Kill |cRXP_ENEMY_Edwin VanCleef|r until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Edwin VanCleef|r (elite, bring help) until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
     .mob Edwin VanCleef
     .collect 2874,1,373
     .use 2874
@@ -1154,7 +1154,7 @@ step
     .target Prospector Ryedol
 step
     .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help) until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
@@ -3045,7 +3045,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
@@ -3458,7 +3458,7 @@ step << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Dwarf Paladin/Human Paladin
     .goto Hillsbrad Foothills,52.19,55.48
-    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. You may have to buy it or do something for it (Ancient Equine Spirit)
+    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. In return, bring |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (Ancient Equine Spirit)
     .complete 7643,1
     .target Merideth Carlson
 step << Dwarf Paladin/Human Paladin

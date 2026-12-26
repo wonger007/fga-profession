@@ -36,7 +36,7 @@ step
     .mob Wrathtail Sorceress
 step
     .goto Ashenvale,13.55,12.06
-    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help) until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
     .mob Blackfathom Tide Priestess
     .collect 16790,1,6564
     .use 16790
@@ -259,7 +259,7 @@ step
     .target Pixel
 step
     .goto Ashenvale,73.06,61.48
-    >>Get |cRXP_LOOT_Warsong Saw Blades|r from |cRXP_FRIENDLY_Pixel|r. You may have to buy it or do something for it (Warsong Supplies)
+    >>Get |cRXP_LOOT_Warsong Saw Blades|r from |cRXP_FRIENDLY_Pixel|r. In return, bring |cRXP_LOOT_Deadly Blunderbuss|r: from the auction house, a vendor or a profession (Warsong Supplies)
     .complete 6571,1
     .target Pixel
 step

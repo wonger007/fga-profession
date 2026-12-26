@@ -184,7 +184,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
@@ -332,7 +332,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r until you get |cRXP_LOOT_General Drakkisath's Command|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (elite, bring help) until you get |cRXP_LOOT_General Drakkisath's Command|r, then use it to start the quest
     .mob Overlord Wyrmthalak
     .collect 12780,1,5089
     .use 12780

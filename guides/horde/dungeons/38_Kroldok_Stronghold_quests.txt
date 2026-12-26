@@ -211,7 +211,7 @@ step
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Enter Krol'dok Stronghold with a group|r
-    >>Kill |cRXP_ENEMY_Tunk|r until you get |cRXP_LOOT_Krol'dok Moulding|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Tunk|r (elite, bring help) until you get |cRXP_LOOT_Krol'dok Moulding|r, then use it to start the quest
     .mob Tunk
     .collect 267137,1,94973
     .use 267137

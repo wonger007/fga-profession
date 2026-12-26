@@ -213,7 +213,7 @@ step
     .mob Twilight Keeper Mayna
 step
     .goto Silithus,24.10,61.68
-    >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Waywatcher|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r until you get |cRXP_LOOT_Brann Bronzebeard's Lost Letter|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Waywatcher|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r (elite, bring help) until you get |cRXP_LOOT_Brann Bronzebeard's Lost Letter|r, then use it to start the quest
     .mob Hive'Zora Wasp
     .mob Hive'Zora Waywatcher
     .mob Hive'Zora Hive Sister

@@ -565,7 +565,7 @@ step
     .xp 16
 step
     .goto Darkshore,59.12,22.77
-    >>Kill |cRXP_ENEMY_Baron Marinous|r until you get |cRXP_LOOT_Clouded Water Globe|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Baron Marinous|r (elite, bring help) until you get |cRXP_LOOT_Clouded Water Globe|r, then use it to start the quest
     .mob Baron Marinous
     .collect 279275,1,98028
     .use 279275

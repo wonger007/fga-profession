@@ -766,7 +766,7 @@ step
     .target Ephram Barbaro
 step
     .goto Tirisfal Glades,8.69,60.07
-    >>Kill |cRXP_ENEMY_Whispering Horror|r until you get |cRXP_LOOT_Whispering Horror Residue|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Whispering Horror|r (elite, bring help) until you get |cRXP_LOOT_Whispering Horror Residue|r, then use it to start the quest
     .mob Whispering Horror
     .collect 268812,1,95328
     .use 268812

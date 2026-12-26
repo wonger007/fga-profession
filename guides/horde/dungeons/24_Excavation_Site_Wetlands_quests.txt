@@ -25,7 +25,7 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r
-    >>Kill |cRXP_ENEMY_Relic Guardian|r until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Relic Guardian|r (elite, bring help) until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
     .mob Relic Guardian
     .collect 270866,1,95664
     .use 270866

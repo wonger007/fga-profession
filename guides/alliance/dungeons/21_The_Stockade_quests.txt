@@ -48,7 +48,7 @@ step
 step
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
-    >>Kill |cRXP_ENEMY_Edwin VanCleef|r until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Edwin VanCleef|r (elite, bring help) until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
     .mob Edwin VanCleef
     .collect 2874,1,373
     .use 2874

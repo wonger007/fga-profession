@@ -1305,7 +1305,7 @@ step
     .isOnQuest 3721
 step
     .goto Stranglethorn Vale,23.25,72.10
-    >>Kill |cRXP_ENEMY_Mok'rash|r until you get |cRXP_LOOT_Monogrammed Sash|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Mok'rash|r (elite, bring help) until you get |cRXP_LOOT_Monogrammed Sash|r, then use it to start the quest
     .mob Mok'rash
     .collect 3985,1,8552
     .use 3985

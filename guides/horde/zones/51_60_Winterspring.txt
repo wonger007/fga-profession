@@ -50,11 +50,11 @@ step
 step
     .goto Winterspring,61.35,38.97
     >>Talk to |cRXP_FRIENDLY_Gregor Greystone|r
-    .accept 6029 >>Accept The Everlook Report
     .accept 6030 >>Accept Duke Nicholas Zverenhoff
+    .accept 6029 >>Accept The Everlook Report
     .target Gregor Greystone
-    *The Everlook Report: keep it, you turn it in when you go to Argent Officer Garush in Tirisfal Glades
     *Duke Nicholas Zverenhoff: keep it, you turn it in when you go to Duke Nicholas Zverenhoff in Eastern Plaguelands
+    *The Everlook Report: keep it, you turn it in when you go to Argent Officer Garush in Tirisfal Glades
 step
     .goto Winterspring,61.28,38.98
     >>Talk to |cRXP_FRIENDLY_Jessica Redpath|r
@@ -91,19 +91,6 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin -5085,1 >>Turn in Mystery Goo if you have it
-    .target Donova Snowden
-    .isOnQuest 5085
-step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 5086 >>Accept Toxic Horrors
-    .target Donova Snowden
-    *Only if you have done Mystery Goo (5085, starts in Felwood)
-    .isQuestTurnedIn 5085
-step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .turnin -980,1 >>Turn in The New Springs if you have it
     .target Donova Snowden
     .isOnQuest 980
@@ -115,6 +102,24 @@ step
     *Only if you have done The New Springs (980, starts in Un'Goro Crater)
     .isQuestTurnedIn 980
 step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .turnin -5085,1 >>Turn in Mystery Goo if you have it
+    .target Donova Snowden
+    .isOnQuest 5085
+step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .accept 5086 >>Accept Toxic Horrors
+    .target Donova Snowden
+    *Only if you have done Mystery Goo (5085, starts in Felwood)
+    .isQuestTurnedIn 5085
+step
+    .goto Winterspring,60.66,38.17
+    >>Talk to |cRXP_FRIENDLY_Meggi Peppinrocker|r
+    .accept 6603 >>Accept Trouble in Winterspring!
+    .target Meggi Peppinrocker
+step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
     .accept 3783 >>Accept Are We There, Yeti?
@@ -125,27 +130,33 @@ step
     .accept 5054 >>Accept Ursius of the Shardtooth
     .target Storm Shadowhoof
 step
-    .goto Winterspring,67.08,43.39
-    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot |cRXP_LOOT_Thick Yeti Fur|r (Are We There, Yeti?)
-    .complete 3783,1
-    .mob Ice Thistle Yeti
+    .goto Winterspring,61.32,36.90
+    >>Talk to |cRXP_FRIENDLY_Nami|r
+    .turnin -92008,1 >>Turn in Premiere Parts if you have it
+    .target Nami
+    .isOnQuest 92008
 step
     .goto Winterspring,60.92,32.90
     >>Kill |cRXP_ENEMY_Ursius|r (elite, bring help) (Ursius of the Shardtooth)
     .complete 5054,1
     .mob Ursius
 step
-    .goto Winterspring,60.88,37.62
-    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
-    .turnin 3783 >>Turn in Are We There, Yeti?
-    .accept 977 >>Accept Are We There, Yeti?
-    .target Umi Rumplesnicker
+    .goto Winterspring,67.08,43.39
+    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot |cRXP_LOOT_Thick Yeti Fur|r (Are We There, Yeti?)
+    .complete 3783,1
+    .mob Ice Thistle Yeti
 step
     .goto Winterspring,61.93,38.38
     >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
     .turnin 5054 >>Turn in Ursius of the Shardtooth
     .accept 5055 >>Accept Brumeran of the Chillwind
     .target Storm Shadowhoof
+step
+    .goto Winterspring,60.88,37.62
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
+    .turnin 3783 >>Turn in Are We There, Yeti?
+    .accept 977 >>Accept Are We There, Yeti?
+    .target Umi Rumplesnicker
 step
     .goto Winterspring,66.64,38.86
     >>Kill |cRXP_ENEMY_Winterfall Ursa|r (Winterfall Activity)
@@ -172,22 +183,17 @@ step
     .use 12771
     .accept 5083 >>Accept Winterfall Firewater
 step
-    .goto Winterspring,61.32,36.90
-    >>Talk to |cRXP_FRIENDLY_Nami|r
-    .turnin -92008,1 >>Turn in Premiere Parts if you have it
-    .target Nami
-    .isOnQuest 92008
-step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
     .turnin 977 >>Turn in Are We There, Yeti?
     .accept 5163 >>Accept Are We There, Yeti?
     .target Umi Rumplesnicker
 step
-    .goto Winterspring,60.66,38.17
-    >>Talk to |cRXP_FRIENDLY_Meggi Peppinrocker|r
-    .accept 6603 >>Accept Trouble in Winterspring!
-    .target Meggi Peppinrocker
+    .goto Winterspring,61.54,38.61
+    >>Go to |cRXP_PICK_Legacki|r and do what the quest asks (Are We There, Yeti?)
+    .complete 5163,1
+    .use 12928
+    .target Legacki
 step
     .goto Winterspring,62.54,57.90
     >>Kill |cRXP_ENEMY_Brumeran|r (elite, bring help) (Brumeran of the Chillwind)
@@ -231,12 +237,6 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 5087 >>Accept Winterfall Runners
-    .target Donova Snowden
-    .isQuestTurnedIn 5086
-step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .turnin 6603 >>Turn in Trouble in Winterspring!
     .target Donova Snowden
 step
@@ -254,6 +254,12 @@ step
     .target Donova Snowden
     *Falling to Corruption: keep it, you turn it in when you go to Deadwood Cauldron in Felwood
 step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .accept 5087 >>Accept Winterfall Runners
+    .target Donova Snowden
+    .isQuestTurnedIn 5086
+step
     .goto Winterspring,40.07,43.41
     >>Kill |cRXP_ENEMY_Winterfall Totemic|r (Threat of the Winterfall)
     >>Kill |cRXP_ENEMY_Winterfall Pathfinder|r (Threat of the Winterfall)
@@ -262,11 +268,10 @@ step
     .mob Winterfall Totemic
     .mob Winterfall Pathfinder
 step
-    .goto Winterspring,61.54,38.61
-    >>Go to |cRXP_PICK_Legacki|r and do what the quest asks (Are We There, Yeti?)
-    .complete 5163,1
-    .use 12928
-    .target Legacki
+    .goto Winterspring,60.88,37.62
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
+    .turnin 5163 >>Turn in Are We There, Yeti?
+    .target Umi Rumplesnicker
 step
     .goto Winterspring,61.93,38.38
     >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
@@ -316,14 +321,43 @@ step
     .turnin 5082 >>Turn in Threat of the Winterfall
     .target Donova Snowden
 step
-    .goto Winterspring,60.88,37.62
-    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
-    .turnin 5163 >>Turn in Are We There, Yeti?
-    .target Umi Rumplesnicker
-step
-    .goto Winterspring,60.75,37.78,0
+    .goto Winterspring,31.27,45.16,0
     >>|cRXP_WARN_The next quests are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
+step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .accept 5121 >>Accept High Chief Winterfall
+    .target Donova Snowden
+    .isQuestTurnedIn 5087
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .turnin -5160,1 >>Turn in The Matron Protectorate if you have it
+    .target Haleh
+    .isOnQuest 5160
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
+    .target Haleh
+    *Wrath of the Blue Flight: needed for quests in Blackrock Spire
+    *Only if you have done The Matron Protectorate (5160)
+    .isQuestTurnedIn 5160
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .turnin 5161 >>Turn in Wrath of the Blue Flight
+    .target Haleh
+    .isOnQuest 5161
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
+    .target Haleh
+    *Wrath of the Blue Flight: keep it, you turn it in when you go to Jeziba in Western Plaguelands
+    *Wrath of the Blue Flight: needed for quests in Blackrock Spire
+    .isQuestTurnedIn 5161
 step
     .goto Winterspring,60.75,37.78
     >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r
@@ -343,6 +377,14 @@ step
     *Only if you have done Mending Communications (93197, starts in Mount Hyjal)
     .isQuestTurnedIn 93197
 step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    .accept 4907 >>Accept Tinkee Steamboil (level 57)
+    .target Felnok Steelspring
+    *Tinkee Steamboil: keep it, you turn it in when you go to Tinkee Steamboil in Burning Steppes
+    *Tinkee Steamboil: a quest of Blackrock Spire, done there or close by
+    .isQuestTurnedIn 4810
+step
     .goto Winterspring,61.86,38.23
     >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r
     .accept 97490 >>Accept Halt the Hail
@@ -358,13 +400,39 @@ step
     .accept 5056 >>Accept Shy-Rotam
     .target Storm Shadowhoof
 step
+    .goto Winterspring,60.28,58.80
+    >>Kill |cRXP_ENEMY_Winterspring Screecher|r. Loot |cRXP_LOOT_Winterspring Owl Feather|r (Shroud of the Winter Wilds)
+    .complete 92859,2
+    .mob Winterspring Screecher
+step
+    .goto Winterspring,62.78,68.28
+    >>Open |cRXP_PICK_Frostmaul Shards|r. Loot |cRXP_LOOT_Frostmaul Shards|r (Luck Be With You)
+    .complete 969,1
+step
+    .goto Winterspring,68.34,58.53
+    >>Kill |cRXP_ENEMY_Hailspite|r (elite, bring help). Loot |cRXP_LOOT_Hailspite Frostmoss|r (Halt the Hail)
+    .complete 97490,1
+    .mob Hailspite
+step
+    .goto Winterspring,67.08,43.39
+    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
+    .complete 93406,1
+    .mob Ice Thistle Yeti
+    .isOnQuest 93406
+step
     .goto Winterspring,69.56,38.31
-    >>Kill |cRXP_ENEMY_High Chief Winterfall|r until you get |cRXP_LOOT_Crudely-written Log|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_High Chief Winterfall|r (elite, bring help) until you get |cRXP_LOOT_Crudely-written Log|r, then use it to start the quest
     .mob High Chief Winterfall
     .collect 12842,1,5123
     .use 12842
     .accept 5123 >>Accept The Final Piece
     .isQuestTurnedIn 5087
+step
+    .goto Winterspring,69.56,38.31
+    >>Kill |cRXP_ENEMY_High Chief Winterfall|r (elite, bring help) (High Chief Winterfall)
+    .complete 5121,1
+    .mob High Chief Winterfall
+    .isOnQuest 5121
 step
     .goto Winterspring,64.77,20.84
     >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r, |cRXP_ENEMY_Berserk Owlbeast|r or |cRXP_ENEMY_Crazed Owlbeast|r until you get |cRXP_LOOT_Blue-feathered Necklace|r, then use it to start the quest
@@ -382,10 +450,10 @@ step
     .target Rilan Howard
 step
     .goto Winterspring,60.39,14.77
-    >>Kill |cRXP_ENEMY_Chillwind Ravager|r. Loot |cRXP_LOOT_Chillwind Chimaera Fur|r (Shroud of the Winter Wilds)
     >>Kill |cRXP_ENEMY_Chillwind Ravager|r (Two-Headed Ravagers)
-    .complete 92859,1
+    >>Kill |cRXP_ENEMY_Chillwind Ravager|r. Loot |cRXP_LOOT_Chillwind Chimaera Fur|r (Shroud of the Winter Wilds)
     .complete 97403,1
+    .complete 92859,1
     .mob Chillwind Ravager
 step
     .goto Winterspring,58.26,12.87
@@ -416,119 +484,6 @@ step
     .complete 5056,1
     .mob Shy-Rotam
 step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 5121 >>Accept High Chief Winterfall
-    .target Donova Snowden
-    .isQuestTurnedIn 5087
-step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5123 >>Turn in The Final Piece
-    .target Donova Snowden
-    .isOnQuest 5123
-step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 5128 >>Accept Words of the High Chief
-    .target Donova Snowden
-    *Words of the High Chief: keep it, you turn it in when you go to Kelek Skykeeper in Felwood
-    .isQuestTurnedIn 5123
-step
-    .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .turnin -5160,1 >>Turn in The Matron Protectorate if you have it
-    .target Haleh
-    .isOnQuest 5160
-step
-    .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
-    .target Haleh
-    *Wrath of the Blue Flight: needed for quests in Blackrock Spire
-    *Only if you have done The Matron Protectorate (5160)
-    .isQuestTurnedIn 5160
-step
-    .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .turnin 5161 >>Turn in Wrath of the Blue Flight
-    .target Haleh
-    .isOnQuest 5161
-step
-    .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
-    .target Haleh
-    *Wrath of the Blue Flight: keep it, you turn it in when you go to Jeziba in Western Plaguelands
-    *Wrath of the Blue Flight: needed for quests in Blackrock Spire
-    .isQuestTurnedIn 5161
-step
-    .goto Winterspring,60.28,58.80
-    >>Kill |cRXP_ENEMY_Winterspring Screecher|r. Loot |cRXP_LOOT_Winterspring Owl Feather|r (Shroud of the Winter Wilds)
-    .complete 92859,2
-    .mob Winterspring Screecher
-step
-    .goto Winterspring,62.78,68.28
-    >>Open |cRXP_PICK_Frostmaul Shards|r. Loot |cRXP_LOOT_Frostmaul Shards|r (Luck Be With You)
-    .complete 969,1
-step
-    .goto Winterspring,68.34,58.53
-    >>Kill |cRXP_ENEMY_Hailspite|r (elite, bring help). Loot |cRXP_LOOT_Hailspite Frostmoss|r (Halt the Hail)
-    .complete 97490,1
-    .mob Hailspite
-step
-    .goto Winterspring,67.08,43.39
-    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
-    .complete 93406,1
-    .mob Ice Thistle Yeti
-    .isOnQuest 93406
-step
-    .goto Winterspring,69.56,38.31
-    >>Kill |cRXP_ENEMY_High Chief Winterfall|r (elite, bring help) (High Chief Winterfall)
-    .complete 5121,1
-    .mob High Chief Winterfall
-    .isOnQuest 5121
-step
-    .goto Winterspring,61.93,38.38
-    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
-    .turnin 5056 >>Turn in Shy-Rotam
-    .accept 5057 >>Accept Past Endeavors
-    .turnin 5057 >>Turn in Past Endeavors
-    .target Storm Shadowhoof
-step
-    .goto Winterspring,61.92,38.30
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r
-    .turnin 969 >>Turn in Luck Be With You
-    .accept 975 >>Accept Cache of Mau'ari
-    .turnin 975 >>Turn in Cache of Mau'ari
-    .target Witch Doctor Mau'ari
-step
-    .goto Winterspring,61.86,38.23
-    >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r
-    .turnin 97490 >>Turn in Halt the Hail
-    .target Umaron Stragarelm
-step
-    .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
-    .accept 4907 >>Accept Tinkee Steamboil (level 57)
-    .target Felnok Steelspring
-    *Tinkee Steamboil: keep it, you turn it in when you go to Tinkee Steamboil in Burning Steppes
-    *Tinkee Steamboil: a quest of Blackrock Spire, done there or close by
-    .isQuestTurnedIn 4810
-step
-    .goto Winterspring,61.36,38.83
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
-    .turnin 93406 >>Turn in Unfrozen Deliveries
-    .target Innkeeper Vizzie
-    .isOnQuest 93406
-step
-    .goto Winterspring,61.36,38.83
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
-    .accept 93269 >>Accept Top of the Post
-    .target Innkeeper Vizzie
-    *Top of the Post: keep it, you turn it in when you go to Sebelia in Mount Hyjal
-    .isQuestTurnedIn 93406
-step
     .goto Winterspring,61.32,36.90
     >>Talk to |cRXP_FRIENDLY_Nami|r
     .turnin -84211,1 >>Turn in Poacher's Den if you have it
@@ -543,6 +498,38 @@ step
     *Red Bag Blues: keep it, you turn it in when you go to Red Bag in Burning Steppes
     *Only if you have done Frosty Favors (84138)
     .isQuestTurnedIn 84138
+step
+    .goto Winterspring,61.86,38.23
+    >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r
+    .turnin 97490 >>Turn in Halt the Hail
+    .target Umaron Stragarelm
+step
+    .goto Winterspring,61.92,38.30
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r
+    .turnin 969 >>Turn in Luck Be With You
+    .accept 975 >>Accept Cache of Mau'ari
+    .turnin 975 >>Turn in Cache of Mau'ari
+    .target Witch Doctor Mau'ari
+step
+    .goto Winterspring,61.93,38.38
+    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
+    .turnin 5056 >>Turn in Shy-Rotam
+    .accept 5057 >>Accept Past Endeavors
+    .turnin 5057 >>Turn in Past Endeavors
+    .target Storm Shadowhoof
+step
+    .goto Winterspring,61.36,38.83
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
+    .turnin 93406 >>Turn in Unfrozen Deliveries
+    .target Innkeeper Vizzie
+    .isOnQuest 93406
+step
+    .goto Winterspring,61.36,38.83
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
+    .accept 93269 >>Accept Top of the Post
+    .target Innkeeper Vizzie
+    *Top of the Post: keep it, you turn it in when you go to Sebelia in Mount Hyjal
+    .isQuestTurnedIn 93406
 step
     .goto Winterspring,60.75,37.78
     >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r
@@ -560,6 +547,19 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .turnin 5123 >>Turn in The Final Piece
+    .target Donova Snowden
+    .isOnQuest 5123
+step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .turnin 5121 >>Turn in High Chief Winterfall
     .target Donova Snowden
     .isOnQuest 5121
+step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .accept 5128 >>Accept Words of the High Chief
+    .target Donova Snowden
+    *Words of the High Chief: keep it, you turn it in when you go to Kelek Skykeeper in Felwood
+    .isQuestTurnedIn 5123

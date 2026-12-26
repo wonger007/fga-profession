@@ -50,7 +50,7 @@ step
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
-    >>Kill |cRXP_ENEMY_Dark Iron Agent|r until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Dark Iron Agent|r (elite, bring help) until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
     .mob Dark Iron Agent
     .collect 9326,1,2945
     .use 9326

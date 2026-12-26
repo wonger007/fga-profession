@@ -509,21 +509,21 @@ step
     *Pusillin and the Elder Azj'Tordin: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Feralas,62.99,30.93
-    >>Kill |cRXP_ENEMY_Mushgog|r until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help) until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
     .mob Mushgog
     .collect 277558,1,99234
     .use 277558
     .accept 99234 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,63.03,29.45
-    >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help) until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
     .mob The Razza
     .collect 277556,1,97270
     .use 277556
     .accept 97270 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,62.80,28.58
-    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help) until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
     .mob Skarr the Unbreakable
     .collect 277557,1,99233
     .use 277557

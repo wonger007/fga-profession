@@ -280,7 +280,7 @@ step << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Dwarf Paladin/Human Paladin
     .goto Hillsbrad Foothills,52.19,55.48
-    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. You may have to buy it or do something for it (Ancient Equine Spirit)
+    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. In return, bring |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (Ancient Equine Spirit)
     .complete 7643,1
     .target Merideth Carlson
 step << Dwarf Paladin/Human Paladin
@@ -347,6 +347,11 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7646 >>Turn in The Divination Scryer << Dwarf Paladin/Human Paladin
     .accept 7647 >>Accept Judgment and Redemption (level 60) << Human Paladin/Dwarf Paladin
     .target Lord Grayson Shadowbreaker
+step << Dwarf Paladin/Human Paladin
+    .goto Ironforge,47.10,13.79,0
+    >>Open |cRXP_LOOT_Lord Grayson's Satchel|r, which the quest gives you: |cRXP_LOOT_Blessed Arcanite Barding|r is in it (Judgment and Redemption)
+    .complete 7647,2
+    .use 18804
 step << Shaman
     .goto Ironforge,47.10,13.79
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
@@ -384,11 +389,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
-    >>Kill |cRXP_ENEMY_Risen Construct|r or |cRXP_ENEMY_Petrified Treant|r. Loot |cRXP_LOOT_Blessed Arcanite Barding|r (Judgment and Redemption)
     .complete 7647,1
-    .complete 7647,2
-    .mob Risen Construct
-    .mob Petrified Treant
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r

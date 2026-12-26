@@ -23,7 +23,7 @@ step
     .complete 81955,1
 step
     .goto Searing Gorge,40.01,48.33
-    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Steamsmith|r until you get |cRXP_LOOT_Grimesilt Outhouse Key|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Steamsmith|r (elite, bring help) until you get |cRXP_LOOT_Grimesilt Outhouse Key|r, then use it to start the quest
     .mob Dark Iron Slaver
     .mob Dark Iron Taskmaster
     .mob Dark Iron Steamsmith

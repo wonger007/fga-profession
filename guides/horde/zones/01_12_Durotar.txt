@@ -5,7 +5,7 @@
 << Horde
 #name 01-12 Durotar (H)
 #displayname 1-12 Durotar
-#next 10-29 The Barrens (H)
+#next 10-30 The Barrens (H)
 
 step
     .goto Durotar,43.29,68.53
@@ -269,7 +269,7 @@ step
     .target Furl Scornbrow
 step
     .goto Durotar,51.05,56.33
-    >>Kill |cRXP_ENEMY_Ukorsbane|r until you get |cRXP_LOOT_Ukor's Lost Pack|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Ukorsbane|r (elite, bring help) until you get |cRXP_LOOT_Ukor's Lost Pack|r, then use it to start the quest
     .mob Ukorsbane
     .collect 275722,1,96876
     .use 275722
@@ -613,7 +613,7 @@ step
     .mob Fizzle Darkstorm
 step
     .goto Durotar,40.68,30.13
-    >>Kill |cRXP_ENEMY_Halikor|r until you get |cRXP_LOOT_Halikor's Hoof|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Halikor|r (elite, bring help) until you get |cRXP_LOOT_Halikor's Hoof|r, then use it to start the quest
     .mob Halikor
     .collect 275723,1,96877
     .use 275723

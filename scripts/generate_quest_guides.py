@@ -501,12 +501,12 @@ class World:
             rewarded = bool(before & set(ids(self.items.get(row.get(1), {}).get("questRewards"))))
             handed = self.items.get(x.get("sourceItemId"), {}).get("name")  # may be a copy of the item with its own number
             starter = ids((x.get("startedBy") or {}).get(3))
-            if row.get(1) in GIVEN | {x.get("sourceItemId"), *starter} or (row.get(1) in given and not verb) or (
+            if x.get("sourceItemId") in ids(item.get("itemDrops")):
+                add("item", [], "unpack", item.get("name"))
+            elif row.get(1) in GIVEN | {x.get("sourceItemId"), *starter} or (row.get(1) in given and not verb) or (
                 rewarded and verb != "loot"
             ) or (handed and handed == item.get("name")):
                 add("item", [], "have", item.get("name"))
-            elif not verb and x.get("sourceItemId") in ids(item.get("itemDrops")):
-                add("item", [], "unpack", item.get("name"))
             elif (made and (not verb or far or (verb == "loot" and item["class"] == 0))) or (not verb and self._crafted(item)):
                 add("item", [], "bring", item.get("name"))
             elif verb == "ask" and not friends:
@@ -524,8 +524,10 @@ class World:
         for row in (objectives.get(6) or {}).values():
             add("spell", [], "cast")
         trigger = x.get("triggerEnd") or {}
-        if trigger and trigger == self.quests.get(x.get("nextQuestInChain"), {}).get("triggerEnd"):
-            trigger = {}  # the escort is the next quest, this one only leads to it
+        following = self.quests.get(x.get("nextQuestInChain"), {})
+        asked = {row.get(2) for kind in (1, 2) for row in ((following.get("objectives") or {}).get(kind) or {}).values()}
+        if trigger and (trigger == following.get("triggerEnd") or trigger.get(1) in asked):
+            trigger = {}  # that is what the next quest asks, this one only leads to it
         if trigger.get(2):
             places = []
             for area, points in trigger[2].items():
@@ -606,6 +608,17 @@ class World:
             i for p in ids(item.get("questRewards")) if p != q and p in self.quests
             for i in ids((self.quests[p].get("finishedBy") or {}).get(1)) if self._approach(i) == "talk"
         ]
+
+    def traded_for(self, q: int, name: str) -> list[str]:
+        """What to bring to whoever hands an item of this quest out, when a small quest on the side says so."""
+        for row in ((self.quests[q].get("objectives") or {}).get(3) or {}).values():
+            item = self.items.get(row.get(1), {})
+            for p in ids(item.get("questRewards")) if item.get("name") == name else ():
+                if self.quests.get(p, {}).get("parentQuest") == q:
+                    goals = self.goals(p)
+                    if goals and all(g["verb"] == "bring" for g in goals):
+                        return [g["item"] for g in goals]
+        return []
 
     @staticmethod
     def _crafted(item: dict) -> bool:
@@ -1283,6 +1296,8 @@ class Guide:
                     rule(index["O", crumb], index["A", q])
         self._share_camps()
         self._break_circles()
+        if not self.dungeon:
+            self._kill_once()
         if self.to_the_door:
             kept = self._stop_at_the_door()
             index = collections.defaultdict(list, {key: [kept[i] for i in found if i in kept] for key, found in index.items()})
@@ -1316,6 +1331,19 @@ class Guide:
             order = solve(self.nodes, self.after, narrow, escorts, start)
         return self._portal_last(order, lambda: solve(self.nodes, self.after, narrow, escorts, start))
 
+    def _kill_once(self) -> None:
+        """Whoever drops an item that starts a quest may be wanted by another quest: that one is accepted first."""
+        for a, node in enumerate(self.nodes):
+            dropped = {place[3][1] if isinstance(place[3][1], str) else tuple(place[3][1]) for place in node.places if place[3][0] == "drop-npc"}
+            if node.kind != "A" or len(node.places) != 1 or len(dropped) != 1:
+                continue
+            name = dropped.pop()
+            name = name if isinstance(name, str) else name[0] if len(name) == 1 else None
+            wanted = {n.quest for n in self.nodes if n.kind == "D" and n.goal["verb"] in ("kill", "loot") and set(n.goal["names"]) == {name}}
+            for b, other in enumerate(self.nodes):
+                if other.kind == "A" and other.quest in wanted - {node.quest} and other.level <= node.level and not _reaches(self.after, a, b):
+                    self.after[b].add(a)
+
     def _finish_first(self, order: list[int]) -> bool:
         """What is left to do in the zone for a quest already accepted is done before a level check, not after it."""
         at = {i: k for k, i in enumerate(order)}
@@ -1325,7 +1353,9 @@ class Guide:
         for c in [i for i in order if self.nodes[i].kind == "L" and not self.nodes[i].places]:
             for i in order[at[c] + 1:]:
                 node = self.nodes[i]
-                if node.kind not in "DT" or not node.at or node.at[0] != self.home or accepted.get(node.quest, at[c]) >= at[c]:
+                there = next((self.nodes[p].at[0] for p in reversed(order[:at[c]]) if self.nodes[p].at), None)
+                near = node.at and (node.at[0] == self.home or (node.kind == "T" and node.at[0] == there))
+                if node.kind not in "DT" or not near or accepted.get(node.quest, at[c]) >= at[c]:
                     continue
                 if all(at[p] < at[c] for p in before[i]) and not _reaches(self.after, c, i):
                     self.after[i].add(c)
@@ -1853,7 +1883,8 @@ class Writer:
         else:
             loot = clean(self.w.items.get(item, {}).get("name") or "the quest item")
             verb, colour = {"drop-npc": ("Kill", "ENEMY"), "drop-friend": ("Talk to", "FRIENDLY")}.get(kind, ("Open", "PICK"))
-            lines.append(f">>{verb} {coloured(shown, colour)} until you get |cRXP_LOOT_{loot}|r, then use it to start the quest")
+            elite = self.elite(names) if kind == "drop-npc" else ""
+            lines.append(f">>{verb} {coloured(shown, colour)}{elite} until you get |cRXP_LOOT_{loot}|r, then use it to start the quest")
             if kind == "drop-npc":
                 lines += [f".mob {n}" for n in shown]
             elif kind == "drop-friend":
@@ -1937,7 +1968,11 @@ class Writer:
             elif verb == "open" and names:
                 text = f"Open {coloured(names, 'PICK')}. Loot |cRXP_LOOT_{item}|r{need}"
             elif verb == "ask" and names:
-                text = f"Get |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}. You may have to buy it or do something for it"
+                price = self.w.traded_for(q, goal["item"])
+                how = f"In return, bring {coloured(price, 'LOOT', ' and ')}: from the auction house, a vendor or a profession" if price else (
+                    "You may have to buy it or do something for it"
+                )
+                text = f"Get |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}. {how}"
                 targets += names
             elif verb == "bring":
                 text = f"Bring |cRXP_LOOT_{item}|r: from the auction house, a vendor or a profession"

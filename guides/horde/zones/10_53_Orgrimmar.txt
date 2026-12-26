@@ -35,6 +35,20 @@ step
     .isQuestTurnedIn 5726
 step
     .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin -829,1 >>Turn in Neeru Fireblade if you have it
+    .target Neeru Fireblade
+    .isOnQuest 829
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 809 >>Accept Ak'Zeloth
+    .target Neeru Fireblade
+    *Ak'Zeloth: keep it, you turn it in when you go to Ak'Zeloth in The Barrens
+    *Only if you have done Neeru Fireblade (829, starts in Durotar)
+    .isQuestTurnedIn 829
+step
+    .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
     .complete 5727,1
     .use 14544
@@ -145,12 +159,6 @@ step
 step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .accept 5761 >>Accept Slaying the Beast
-    .target Neeru Fireblade
-    *Slaying the Beast: done inside Ragefire Chasm. Pick it up now, finish it with a group
-step
-    .goto Orgrimmar,49.47,50.59
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
     .turnin 5729 >>Turn in Hidden Enemies
     .target Neeru Fireblade
     .isOnQuest 5729
@@ -160,6 +168,12 @@ step
     .accept 5730 >>Accept Hidden Enemies
     .target Neeru Fireblade
     .isQuestTurnedIn 5729
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 5761 >>Accept Slaying the Beast
+    .target Neeru Fireblade
+    *Slaying the Beast: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Orgrimmar,38.93,38.40
     >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
@@ -203,11 +217,11 @@ step
     .accept 97242 >>Accept Yelmak's Medley
     .target Kor'geld
 step
-    .goto Orgrimmar,69.65,31.10
-    >>Open |cRXP_PICK_Cattail|r. Loot |cRXP_LOOT_Handful of Cattails|r (Yelmak's Medley)
+    .goto Orgrimmar,70.44,29.91
     >>Open |cRXP_PICK_Speargrass|r. Loot |cRXP_LOOT_Speargrass Cuttings|r (Yelmak's Medley)
-    .complete 97242,1
+    >>Open |cRXP_PICK_Cattail|r. Loot |cRXP_LOOT_Handful of Cattails|r (Yelmak's Medley)
     .complete 97242,2
+    .complete 97242,1
 step
     .goto Orgrimmar,56.05,34.12
     >>Talk to |cRXP_FRIENDLY_Kor'geld|r
@@ -328,8 +342,8 @@ step
 step
     .goto Orgrimmar,22.56,52.63
     >>Talk to |cRXP_FRIENDLY_Keldran|r
-    .turnin 1431 >>Turn in Alliance Relations
     .turnin -1436,1 >>Turn in Alliance Relations if you have it
+    .turnin 1431 >>Turn in Alliance Relations
     .accept 1432 >>Accept Alliance Relations (level 30)
     .target Keldran
     *Alliance Relations: keep it, you turn it in when you go to Takata Steelblade in Desolace

@@ -65,7 +65,7 @@ step
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
-    >>Kill |cRXP_ENEMY_Mutanus the Devourer|r until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Mutanus the Devourer|r (elite, bring help) until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981
     .use 10441

@@ -410,7 +410,7 @@ step
     .target Gelinda Coppergleam
 step
     .goto 2548,31.48,73.20
-    >>Kill |cRXP_ENEMY_Scaldaron|r until you get |cRXP_LOOT_Head of Scaldaron|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Scaldaron|r (elite, bring help) until you get |cRXP_LOOT_Head of Scaldaron|r, then use it to start the quest
     .mob Scaldaron
     .collect 271613,1,95936
     .use 271613
@@ -922,7 +922,7 @@ step
     *It Is Time, Brother...: needed for quests in Krol'dok Stronghold
 step
     .goto 2548,54.93,59.80
-    >>Kill |cRXP_ENEMY_Cavalry Scout Alturin|r until you get |cRXP_LOOT_Farholde Scouting Report|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Cavalry Scout Alturin|r (elite, bring help) until you get |cRXP_LOOT_Farholde Scouting Report|r, then use it to start the quest
     .mob Cavalry Scout Alturin
     .collect 263930,1,93971
     .use 263930

@@ -437,7 +437,7 @@ step
     .target Ma Stonefield
 step
     .goto Elwynn Forest,26.50,86.84
-    >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r, |cRXP_ENEMY_Riverpaw Runt|r or |cRXP_ENEMY_Gruff Swiftbite|r until you get |cRXP_LOOT_Gold Pickup Schedule|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r, |cRXP_ENEMY_Riverpaw Runt|r or |cRXP_ENEMY_Gruff Swiftbite|r (elite, bring help) until you get |cRXP_LOOT_Gold Pickup Schedule|r, then use it to start the quest
     .mob Riverpaw Outrunner
     .mob Riverpaw Runt
     .mob Gruff Swiftbite
@@ -532,7 +532,7 @@ step
     .complete 91733,1
 step
     .goto Elwynn Forest,76.41,84.80
-    >>Kill |cRXP_ENEMY_Croaky|r until you get |cRXP_LOOT_Croaky's Head|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Croaky|r (elite, bring help) until you get |cRXP_LOOT_Croaky's Head|r, then use it to start the quest
     .mob Croaky
     .collect 247826,1,91740
     .use 247826
@@ -717,7 +717,7 @@ step
     .xp 9
 step
     .goto Elwynn Forest,83.38,84.46
-    >>Kill |cRXP_ENEMY_Elmpaw|r until you get |cRXP_LOOT_Elmpaw's Head|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Elmpaw|r (elite, bring help) until you get |cRXP_LOOT_Elmpaw's Head|r, then use it to start the quest
     .mob Elmpaw
     .collect 247862,1,91746
     .use 247862

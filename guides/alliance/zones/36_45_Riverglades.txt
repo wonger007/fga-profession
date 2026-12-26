@@ -890,7 +890,7 @@ step
     .complete 94927,1
 step
     .goto 2548,70.31,31.68
-    >>Kill |cRXP_ENEMY_Komuk|r until you get |cRXP_LOOT_Komuk's Warmaul|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Komuk|r (elite, bring help) until you get |cRXP_LOOT_Komuk's Warmaul|r, then use it to start the quest
     .mob Komuk
     .collect 266889,1,94926
     .use 266889
@@ -1046,7 +1046,7 @@ step
     .isQuestTurnedIn 94983
 step
     .goto 2548,31.48,73.20
-    >>Kill |cRXP_ENEMY_Scaldaron|r until you get |cRXP_LOOT_Head of Scaldaron|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Scaldaron|r (elite, bring help) until you get |cRXP_LOOT_Head of Scaldaron|r, then use it to start the quest
     .mob Scaldaron
     .collect 271612,1,95935
     .use 271612

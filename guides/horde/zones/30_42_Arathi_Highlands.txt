@@ -50,7 +50,7 @@ step
     .mob Witherbark Witch Doctor
 step
     .goto Arathi Highlands,69.60,81.57
-    >>Kill |cRXP_ENEMY_Witherbark Goliath|r until you get |cRXP_LOOT_Goliath's Wristguards|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Witherbark Goliath|r (elite, bring help) until you get |cRXP_LOOT_Goliath's Wristguards|r, then use it to start the quest
     .mob Witherbark Goliath
     .collect 253711,1,92707
     .use 253711

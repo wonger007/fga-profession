@@ -411,7 +411,7 @@ step << Warlock
     .mob Shadowfang Darksoul
 step
     .goto Ashenvale,13.55,12.06
-    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help) until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
     .mob Blackfathom Tide Priestess
     .collect 16790,1,6564
     .use 16790
@@ -1005,7 +1005,7 @@ step
 step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
-    >>Kill |cRXP_ENEMY_Charlga Razorflank|r until you get |cRXP_LOOT_Small Scroll|r, then use it to start the quest
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r (elite, bring help) until you get |cRXP_LOOT_Small Scroll|r, then use it to start the quest
     .mob Charlga Razorflank
     .collect 17008,1,6522
     .use 17008

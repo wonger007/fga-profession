@@ -192,6 +192,48 @@ class Zones(unittest.TestCase):
         ITEMS[13] = {"name": "Orders", "class": 12, "itemDrops": table(12)}
         self.assertIn("Open |cRXP_LOOT_Box of Orders|r", zone({10: quest("Ruse", 1, **wants(13), sourceItemId=12)}))
 
+    def test_a_box_the_quest_gives_beats_who_drops_the_item(self):
+        ITEMS[17] = {"name": "Satchel", "class": 12, "flags": 4}
+        ITEMS[18] = {"name": "Barding", "class": 12, "itemDrops": table(17), "npcDrops": table(4)}
+        out = zone({10: quest("Charger", 1, **wants(18), sourceItemId=17)})
+        self.assertIn("Open |cRXP_LOOT_Satchel|r", out)
+        self.assertNotIn("Boar", out)
+
+    def test_says_what_to_bring_for_an_item(self):
+        ITEMS[19] = {"name": "Blades", "class": 12, "npcDrops": table(1), "questRewards": table(11)}
+        ITEMS[20] = {"name": "Blunderbuss", "class": 7}
+        out = zone({10: quest("Supplies", 1, **wants(19)), 11: quest("Blades", 21, **wants(20), parentQuest=10)})
+        self.assertRegex(out, r"Get \|cRXP_LOOT_Blades\|r from [^\n]*In return, bring \|cRXP_LOOT_Blunderbuss")
+
+    def test_what_the_next_quest_asks_is_not_this_ones(self):
+        spot = {1: "Destroy the Seed", 2: {WESTFALL: {1: table(50.0, 50.0)}}}
+        out = zone({
+            10: quest("Go There", 1, triggerEnd=spot, nextQuestInChain=11),
+            11: quest("The Seed", 1, preQuestSingle=table(10), objectives={2: {1: {1: 1, 2: "Destroy the Seed"}}}),
+        })
+        self.assertNotIn(".complete 10", out)
+
+    def test_a_finished_quest_is_turned_in_before_the_level_check_next_door(self):
+        quests = {i: quest(f"Early {i}", 1, kill=[3], requiredLevel=5, questLevel=6) for i in range(10, 16)}
+        quests |= {i: quest(f"Late {i}", 1, kill=[4], requiredLevel=15, questLevel=16) for i in range(30, 36)}
+        guide, order = gen.zone_guide(world(quests), WESTFALL, set(quests))
+        check = next(i for i in order if guide.nodes[i].kind == "L")
+        last, late = [i for i in order if guide.nodes[i].kind == "T" and guide.nodes[i].quest < 30][-2:]
+        for i in (last, late):  # both are in the city next door
+            guide.nodes[i].at = (1657, *guide.nodes[i].at[1:])
+        guide.after[late].discard(check)
+        first = [i for i in order[:order.index(check)] if i not in (last, late)]
+        self.assertTrue(guide._finish_first([*first, last, check, late]))
+        self.assertIn(check, guide.after[late])
+
+    def test_a_boss_that_drops_a_quest_is_killed_once(self):
+        ITEMS[21] = {"name": "Log", "class": 12, "npcDrops": table(4)}
+        quests = {10: quest("Final Piece", 1), 11: quest("Chief", 1, kill=[4])}
+        quests[10]["startedBy"] = {3: table(21)}
+        guide, _ = gen.zone_guide(world(quests), WESTFALL, set(quests))
+        piece, chief = (next(i for i, n in enumerate(guide.nodes) if (n.kind, n.quest) == ("A", q)) for q in (10, 11))
+        self.assertIn(piece, guide.after[chief])
+
     def test_the_next_quests_escort_is_not_this_ones(self):
         end = {1: "Escort Ringo home", 2: {WESTFALL: table(table(52, 50))}}
         out = zone({
