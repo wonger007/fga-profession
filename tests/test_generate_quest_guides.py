@@ -14,6 +14,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts
 
 import generate_quest_guides as gen  # noqa: E402
 import questiedb  # noqa: E402
+import validate_guides as val  # noqa: E402
 
 WESTFALL, DEADMINES = 40, 1581
 
@@ -493,6 +494,45 @@ class Dungeons(unittest.TestCase):
             11: quest("Go There", 9, taker=1, zoneOrSort=DEADMINES, breadcrumbForQuestId=10),
         }
         self.assertEqual(gen.dungeon_quests(world(quests), DEADMINES), {10})
+
+
+class Checks(unittest.TestCase):
+    """The validator's checks fail on the mistakes they are for, and only on those."""
+
+    PATH = pathlib.Path("guides/horde/dungeons/12_Cave_quests.txt")
+
+    def steps(self, *steps):
+        return ["#displayname Cave (from level 12)", *"\n".join("step\n" + s for s in steps).split("\n")]
+
+    def test_escort_right_after_accepting(self):
+        accept, other = ".goto A,1,1\n.accept 9 >>Accept Home, Sweet Home (level 5)", ".goto A,2,2\n>>Kill |cRXP_ENEMY_X|r (Boars)"
+        bring = ".goto A,1,2\n>>Open |cRXP_PICK_Chest|r. Loot |cRXP_LOOT_Bell|r (Home, Sweet Home)"
+        escort = ".goto A,9,9\n>>Escort Bo to safety (Home, Sweet Home)\n.complete 9,1"
+        self.assertEqual(val.check_escorts(self.PATH, self.steps(accept, bring, escort)), [])
+        self.assertEqual(len(val.check_escorts(self.PATH, self.steps(accept, other, escort))), 1)
+
+    def test_trips_into_a_dungeon_and_its_caves(self):
+        inside = ".goto A,1,1\n>>|cRXP_WARN_Enter Cave with a group|r"
+        near = ".goto A,2,2\n>>Kill |cRXP_ENEMY_X|r (Boars)\n*Boars: outside the instance, before you go in"
+        door, town = ".goto A,3,3\n.accept 8 >>Accept By The Door", ".goto A,90,90\n.turnin 8 >>Turn in By The Door"
+        self.assertEqual(val.check_trips(self.PATH, self.steps(near, door, near, inside, town)), [])
+        self.assertEqual(len(val.check_trips(self.PATH, self.steps(near, town, near, inside))), 1)
+        self.assertEqual(len(val.check_trips(self.PATH, self.steps(inside, town, inside))), 1)
+
+    def test_a_tool_goes_with_its_objective(self):
+        need = " You need |cRXP_LOOT_Empty Vial|r for this, which the quest gives you (Fragments)\n.use 3"
+        water, stone = ">>Get |cRXP_LOOT_Vial of Water|r.", ">>Get |cRXP_LOOT_Crystal|r."
+        self.assertEqual(val.check_tools(self.PATH, self.steps(water + need, stone + " (Fragments)")), [])
+        self.assertEqual(len(val.check_tools(self.PATH, self.steps(water + " (Fragments)", stone + need))), 1)
+        again = ".accept 7 >>Accept Fragments"  # the next quest has the same name
+        self.assertEqual(val.check_tools(self.PATH, self.steps(water + " (Fragments)", again, stone + need)), [])
+        self.assertEqual(len(val.check_tools(self.PATH, self.steps((water + need).replace(".use 3", "")))), 1)
+
+    def test_a_tool_nobody_is_told_to_use(self):
+        ITEMS[22] = {"name": "Parchment", "class": 12, "flags": 64}
+        w = world({10: quest("Summoning", 1, kill=[3], sourceItemId=22)})
+        self.assertEqual(gen.missing_tools(w, ".complete 10,1\n.use 22"), [])
+        self.assertEqual(len(gen.missing_tools(w, ".complete 10,1")), 1)
 
 
 if __name__ == "__main__":

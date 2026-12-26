@@ -182,6 +182,134 @@ def check_audience(path, lines: list[str]) -> list[str]:
     return errors
 
 
+# Trips into a dungeon, and into the caves before its portal, that a guide can't do without. All others take one.
+# Raise a number only after checking in the quest data that the extra trip is forced.
+RUNS = {
+    ("alliance", "Blackrock Depths"): 2, ("alliance", "Blackrock Spire"): 2, ("alliance", "Scholomance"): 4,
+    ("alliance", "Stratholme"): 3, ("horde", "Uldaman"): 2, ("horde", "Blackrock Depths"): 3,
+    ("horde", "Blackrock Spire"): 4, ("horde", "Scholomance"): 4, ("horde", "Stratholme"): 3,
+}
+CAVES = {("alliance", "Gnomeregan"): 2, ("alliance", "Uldaman"): 2}
+CLASSES = ("Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid")
+NOT_AN_EVENT = ("Kill", "Talk", "Go to", "Open", "Get", "Buy", "Bring", "Use", "Click", "You ")
+
+
+def split_steps(lines: list[str]) -> list[tuple[str, list[str]]]:
+    """Each step's class or race tag and its lines."""
+    steps = "\n".join(line.strip() for line in lines).split("\nstep")[1:]
+    return [(head, body.split("\n")) for head, _, body in (step.partition("\n") for step in steps)]
+
+
+def quest_names(lines: list[str]) -> dict[str, int]:
+    found = (re.match(r"\s*\.accept (\d+) >>Accept (.+?)(?: \(level \d+\))?(?: <<.*)?$", line) for line in lines)
+    return {m[2]: int(m[1]) for m in found if m}
+
+
+def told(line: str, names) -> tuple[str, list[str]]:
+    """What an instruction says, and the quests it is for. Some of the names have a comma themselves."""
+    match = re.fullmatch(r">>(.*) \((.+)\)", line)
+    if not match or line.startswith(">>|cRXP_WARN_"):
+        return "", []
+    titles, parts = [], match[2].split(", ")
+    while parts:
+        size = next((n for n in range(len(parts), 1, -1) if ", ".join(parts[:n]) in names), 1)
+        titles.append(", ".join(parts[:size]))
+        parts = parts[size:]
+    return match[1], titles
+
+
+def check_escorts(path, lines: list[str]) -> list[str]:
+    """An escort starts on accepting the quest, so nothing for another quest comes in between."""
+    from generate_quest_guides import ESCORT, ESCORTS
+
+    errors, accepted, seen = [], {}, set()
+    steps, names = split_steps(lines), quest_names(lines)
+    for idx, (_, body) in enumerate(steps):
+        for line in body:
+            accepted |= {name: (idx, quest) for name, quest in quest_names([line]).items()}
+            text, titles = told(line, names)
+            for title in titles:
+                start, quest = accepted.get(title, (idx, 0))
+                escort = quest in ESCORTS or (ESCORT.search(text) and not text.startswith(NOT_AN_EVENT))
+                if not quest or not escort or quest in seen or text.startswith(NOT_AN_EVENT):
+                    continue
+                seen.add(quest)
+                between = {t for _, other in steps[start + 1 : idx] for row in other for t in told(row, names)[1]} - {title}
+                stops = [row for _, other in steps[start + 1 : idx] for row in other if row.startswith((".accept", ".turnin"))]
+                if between or stops:
+                    errors.append(f"{path}: step {idx + 1}: the escort of {title} doesn't come right after accepting it")
+    return errors
+
+
+def trips(steps: list[tuple[str, list[str]]], there) -> int:
+    """The most separate visits any class makes to where `there` says a step is."""
+    most = 0
+    for name in CLASSES:
+        visits, inside = 0, False
+        for head, body in steps:
+            tags = set(re.findall(r"\w+", head)) & set(CLASSES)
+            if tags and name not in tags:
+                continue
+            here = there(body)
+            if here is None:
+                continue
+            visits += here and not inside
+            inside = here
+        most = max(most, visits)
+    return most
+
+
+def check_trips(path, lines: list[str]) -> list[str]:
+    """Nobody is sent into a dungeon, or the caves before its portal, more often than needed."""
+    path = pathlib.Path(path)
+    title = next((m[1] for line in lines if (m := re.match(r"#displayname (.+?) \(from", line.strip()))), None)
+    if path.parent.name != "dungeons" or not title:
+        return []
+    key, steps, errors = (path.parent.parent.name, title), split_steps(lines), []
+    where = lambda body: next((m.groups() for line in body if (m := re.match(r"\.goto ([^,]+),([\d.]+),([\d.]+)", line))), None)
+    is_cave = lambda body: any("outside the instance, before you go in" in line for line in body)
+    caves = [where(body) for _, body in steps if is_cave(body)]
+
+    def in_caves(body):
+        if is_cave(body):
+            return True
+        at = where(body)
+        close = at and any(at[0] == c[0] and max(abs(float(at[i]) - float(c[i])) for i in (1, 2)) < 5 for c in caves if c)
+        return None if close else False  # by the door: neither a visit nor the end of one
+
+    inside = lambda body: any(line.startswith((f">>|cRXP_WARN_Enter {title} with", f">>|cRXP_WARN_Still inside {title}|r")) for line in body)
+    for what, there, limits in ((title, inside, RUNS), (f"the caves before {title}", in_caves, CAVES)):
+        count, limit = trips(steps, there), limits.get(key, 1)
+        if count > limit:
+            errors.append(f"{path}: goes into {what} {count} times, {limit} at most")
+    return errors
+
+
+def check_tools(path, lines: list[str]) -> list[str]:
+    """An item the quest gives to use has its button, and goes with the objective that sounds like it."""
+    from generate_quest_guides import NO_TOOLS
+
+    errors, wanted, tools, names, now = [], {}, [], quest_names(lines), {}
+    words = lambda text: set(re.findall(r"[\w']{4,}", text.lower())) - {"empty", "filled", "full", "from", "with"}
+    for idx, (_, body) in enumerate(split_steps(lines), 1):
+        for line in body:
+            now |= quest_names([line])  # two quests in a row may have the same name
+            text, titles = told(line, names)
+            tool = re.search(r"You need \|cRXP_LOOT_([^|]+)\|r for this, which the quest gives you", text)
+            loot = re.findall(r"\|cRXP_LOOT_([^|]+)\|r", text[: tool.start()] if tool else text)
+            for title in titles:
+                wanted.setdefault((title, now.get(title)), set()).update(set(loot) - NO_TOOLS)
+                if tool:
+                    tools.append((idx, (title, now.get(title)), tool[1], loot))
+            if tool and not any(row.startswith(".use ") for row in body):
+                errors.append(f"{path}: step {idx}: {tool[1]} has no .use")
+    for idx, quest, tool, loot in tools:
+        fitting = {item for item in wanted[quest] if words(item) & words(tool)}
+        if fitting and not fitting & set(loot):
+            errors.append(f"{path}: step {idx}: {tool} belongs to {', '.join(sorted(fitting))} ({quest[0]})")
+    return errors
+
+
 def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
     """Quests are accepted first, then done, then turned in. One brought from another guide needs .isOnQuest instead."""
     errors: list[str] = []
@@ -320,6 +448,8 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
 
     errors += check_audience(path, lines)
     errors += check_capitals(pathlib.Path(path), lines)
+    if path.parent.name in ROUTED:
+        errors += check_escorts(path, lines) + check_trips(path, lines) + check_tools(path, lines)
 
     for lineno, raw in enumerate(lines, start=1):
         s = raw.strip()

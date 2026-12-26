@@ -136,6 +136,7 @@ BETTER_AFTER = {5041: 871, 7816: 7815, 3903: 33}
 USABLE = 64  # the flag of items with a use
 READABLE = re.compile(r"\b(Notes?|Parchment|Letter|Journal|List|Instructions)\b")
 # Given with a quest but not needed for its objectives, and objectives that need nothing.
+NO_BUTTON = {1045, 1654}  # quests that give such an item, checked: nothing to do with it
 NO_TOOLS = {"Dartol's Rod of Transformation", "Crate With Holes", "Golden Flame", "Snufflenose Owner's Manual"}
 # What a new quest asks for that the data lists no objectives for.
 UNLISTED = re.compile(r"\b(kill|slay|destroy|collect)\b", re.I)
@@ -2402,6 +2403,19 @@ def load(path: pathlib.Path, cache: pathlib.Path | None) -> dict:
     return data
 
 
+def missing_tools(w: World, text: str) -> list[str]:
+    """Quests done in the guides that give an item to use, by its flag or the quest's text, without a button for it."""
+    missing = []
+    for q in sorted({int(m) for m in re.findall(r"\.complete (\d+)", text)} - NO_BUTTON):
+        source = w.quests[q].get("sourceItemId") if q in w.quests else None
+        item = w.items.get(source) or {}
+        name = clean(item.get("name") or "")
+        wanted = name and ((item.get("flags") or 0) & USABLE or re.search(rf"\b(use|using)\b[^.]*{re.escape(name)}", clean(w.text(q)), re.I))
+        if wanted and not re.search(rf"\.use {source}\b", text):
+            missing.append(f"{w.quests[q]['name']} ({q}) gives {name} to use, but no step has it")
+    return missing
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--questiedb", type=pathlib.Path, required=True, help="a QuestieDB checkout")
@@ -2459,6 +2473,13 @@ def main() -> int:
                     if path not in written:
                         path.unlink()
                         print(f"removed {path.relative_to(ROOT)}, no longer generated")
+        missing = [
+            f"{faction}: {line}" for faction, w in WORLDS.items()
+            for line in missing_tools(w, "\n".join(p.read_text(encoding="utf-8") for p in written if faction.lower() in p.parts))
+        ]
+        if missing:
+            print("\n".join(f"ERROR: {line}" for line in missing), file=sys.stderr)
+            return 1
     return 0
 
 

@@ -135,7 +135,7 @@ Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RX
 The files in `guides/*/zones/`, `guides/*/dungeons/` and `guides/*/prerequisites/` are generated: don't edit them by hand. Quest facts (IDs, places, prerequisites) come from [QuestieDB](https://github.com/Questie/QuestieDB), which is read as text and not copied into this repository.
 1. Get or update a QuestieDB checkout outside this repository.
 2. Raise `VERSION` in `scripts/generate_quest_guides.py`, which becomes `#version` in every generated guide.
-3. Generate (about a minute), then rebuild and validate:
+3. Generate (about a minute), then rebuild and validate. The generator ends with an error if a quest gives an item to use and no step has it:
    ```bash
    python3 scripts/generate_quest_guides.py --questiedb /path/to/QuestieDB
    python3 scripts/build_plugin.py
@@ -144,7 +144,7 @@ The files in `guides/*/zones/`, `guides/*/dungeons/` and `guides/*/prerequisites
 
 ## Development
 
-Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), checks `RXPGuides_ForeverProfessions.toc` and `fga-auctionmaster.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
+Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), that escorts come right after accepting them, that no dungeon guide goes into its dungeon or the caves before it more often than needed (the limits are `RUNS` and `CAVES` in the script), that items to use go with the right objective, checks `RXPGuides_ForeverProfessions.toc` and `fga-auctionmaster.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
 
 ```bash
 python3 scripts/validate_guides.py
