@@ -182,22 +182,22 @@ step
 step
     .goto Dustwallow Marsh,36.29,31.41
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
-    .accept 1166 >>Accept Overlord Mok'Morokk's Concern
+    .accept 1166 >>Accept Overlord Mok'Morokk's Concern (level 38)
     .target Overlord Mok'Morokk
 step
     .goto Dustwallow Marsh,36.40,30.85
     >>Talk to |cRXP_FRIENDLY_Krak|r
-    .accept 98192 >>Accept Skin Careful, Skin Sharp
+    .accept 98192 >>Accept Skin Careful, Skin Sharp (level 38)
     .target Krak
 step
     .goto Dustwallow Marsh,37.37,31.39
     >>Talk to |cRXP_FRIENDLY_Tharg|r
-    .accept 1168 >>Accept Army of the Black Dragon
+    .accept 1168 >>Accept Army of the Black Dragon (level 38)
     .target Tharg
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
-    .accept 1169 >>Accept Identifying the Brood
+    .accept 1169 >>Accept Identifying the Brood (level 38)
     .target Draz'Zilb
 step
     .goto Dustwallow Marsh,34.16,69.01
@@ -249,7 +249,7 @@ step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
     .turnin 1169 >>Turn in Identifying the Brood
-    .accept 1170 >>Accept The Brood of Onyxia
+    .accept 1170 >>Accept The Brood of Onyxia (level 38)
     .target Draz'Zilb
 step
     .goto Dustwallow Marsh,37.37,31.39
@@ -266,7 +266,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
     .turnin 1166 >>Turn in Overlord Mok'Morokk's Concern
     .turnin 1170 >>Turn in The Brood of Onyxia
-    .accept 1171 >>Accept The Brood of Onyxia
+    .accept 1171 >>Accept The Brood of Onyxia (level 38)
     .target Overlord Mok'Morokk
 step
     .goto Dustwallow Marsh,37.15,33.09

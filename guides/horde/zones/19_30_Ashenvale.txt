@@ -18,7 +18,7 @@ step
 step
     .goto Ashenvale,12.06,34.63
     >>Talk to |cRXP_FRIENDLY_Muglash|r
-    .accept 6641 >>Accept Vorsha the Lasher
+    .accept 6641 >>Accept Vorsha the Lasher (level 20)
     .target Muglash
 step
     .goto Ashenvale,11.69,34.91
@@ -106,7 +106,7 @@ step
     .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
-    .accept 6383 >>Accept The Ashenvale Hunt
+    .accept 6383 >>Accept The Ashenvale Hunt (level 20)
     .turnin 6383 >>Turn in The Ashenvale Hunt
     .target Senani Thunderheart
 step
@@ -116,12 +116,12 @@ step
 step
     .goto Ashenvale,73.67,60.00
     >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
-    .accept 25 >>Accept Stonetalon Standstill
+    .accept 25 >>Accept Stonetalon Standstill (level 23)
     .target Mastok Wrilehiss
 step
     .goto Ashenvale,71.40,67.63
     >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
-    .accept 6571 >>Accept Warsong Supplies
+    .accept 6571 >>Accept Warsong Supplies (level 22)
     .target Locke Okarr
 step
     .goto Ashenvale,71.11,68.12
@@ -159,7 +159,7 @@ step
 step
     .goto Ashenvale,70.01,71.16
     >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
-    .accept 6504 >>Accept The Lost Pages
+    .accept 6504 >>Accept The Lost Pages (level 23)
     .target Gurda Ragescar
 step
     .goto Ashenvale,70.01,71.16,0
@@ -202,7 +202,7 @@ step
     .mob Tideress
     .collect 16408,1,1918
     .use 16408
-    .accept 1918 >>Accept The Befouled Element
+    .accept 1918 >>Accept The Befouled Element (level 23)
 step
     .goto Ashenvale,39.76,65.21
     >>Kill |cRXP_ENEMY_Ursangous|r until you get |cRXP_LOOT_Ursangous's Paw|r, then use it to start the quest
@@ -282,7 +282,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
     .turnin 25 >>Turn in Stonetalon Standstill
     .turnin 1918 >>Turn in The Befouled Element
-    .accept 824 >>Accept Je'neu of the Earthen Ring
+    .accept 824 >>Accept Je'neu of the Earthen Ring (level 23)
     .target Mastok Wrilehiss
 step
     .goto Ashenvale,74.11,60.92

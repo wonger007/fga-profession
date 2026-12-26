@@ -22,7 +22,7 @@ step
     .mob Xavaric
     .collect 11668,1,939
     .use 11668
-    .accept 939 >>Accept Flute of Xavaric
+    .accept 939 >>Accept Flute of Xavaric (level 49)
 step
     .goto Felwood,41.74,48.88
     >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Filled Tainted Ooze Jar|r (A Little Slime Goes a Long Way)
@@ -33,7 +33,7 @@ step
     .goto Felwood,51.35,81.51
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
     .turnin -3942,1 >>Turn in Linken's Memory if you have it
-    .accept 4421 >>Accept The Corruption of the Jadefire
+    .accept 4421 >>Accept The Corruption of the Jadefire (level 49)
     .target Eridan Bluewind
 step
     .goto Felwood,51.35,81.51
@@ -115,8 +115,8 @@ step
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
     .turnin 4421 >>Turn in The Corruption of the Jadefire
     .turnin 939 >>Turn in Flute of Xavaric
-    .accept 4441 >>Accept Felbound Ancients
-    .accept 4906 >>Accept Further Corruption
+    .accept 4441 >>Accept Felbound Ancients (level 49)
+    .accept 4906 >>Accept Further Corruption (level 49)
     .target Eridan Bluewind
 step
     .goto Felwood,51.21,82.11
@@ -204,7 +204,7 @@ step
     .goto Felwood,51.35,81.51
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
     .turnin 4441 >>Turn in Felbound Ancients
-    .accept 4442 >>Accept Purified!
+    .accept 4442 >>Accept Purified! (level 49)
     .turnin 4442 >>Turn in Purified!
     .target Eridan Bluewind
 step
@@ -238,7 +238,7 @@ step
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .accept 91952 >>Accept The Source of the Corruption
+    .accept 91952 >>Accept The Source of the Corruption (level 55)
     .target Greta Mosshoof
     *The Source of the Corruption: keep it, you turn it in when you go to Ketharas in Mount Hyjal
 step
@@ -415,7 +415,7 @@ step
 step
     .goto Felwood,50.96,81.58
     >>Talk to |cRXP_FRIENDLY_Ivy Leafrunner|r
-    .accept 5249 >>Accept To Winterspring!
+    .accept 5249 >>Accept To Winterspring! (level 53)
     .target Ivy Leafrunner
     *To Winterspring!: keep it, you turn it in when you go to Wynd Nightchaser in Winterspring
 step

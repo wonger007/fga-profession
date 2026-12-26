@@ -127,6 +127,9 @@ SET_CHAIN = {*range(8905, 9033), *range(84147, 84211), *range(97411, 97415), *ra
 ELSEWHERE = {78150, 79536, 82208, 84394, 4293, 4294}
 # Quests that open after another one for some races than the data says: Ends Meet after either Praise.
 ALSO_AFTER = {93567: 93551}
+# Quests that other quest lists put after another one: done in that order where both are in a guide.
+BETTER_AFTER = {5041: 871, 7816: 7815, 3903: 33}
+TOO_EARLY = 5  # levels a quest may ask for above the level its part of a zone guide starts at
 # Helper units the game never shows by name.
 HIDDEN = re.compile(r"DNT|\bCredit\b|Bunny|Invisible|\[PH\]|TEST|UNUSED|Trigger\b")
 # NPCs the data marks for one faction although they stand on neutral ground and serve both: Loren Ravenlock, Mount Hyjal.
@@ -1182,7 +1185,7 @@ class Guide:
             if parent in self.quests:
                 rule(index["A", parent], index["A", q])
                 rule(index["T", q] or index["A", q], index["T", parent])
-            for crumb in ids(w.quests[q].get("breadcrumbs")):
+            for crumb in ids(w.quests[q].get("breadcrumbs")) + ([BETTER_AFTER[q]] if q in BETTER_AFTER else []):
                 if crumb in self.quests:
                     rule(index["T", crumb], index["A", q])
                 elif crumb in self.arriving:
@@ -1210,6 +1213,12 @@ class Guide:
                 break
             order = solve(self.nodes, self.after, narrow, escorts, start)
         return order
+
+    def starts_at(self) -> int:
+        """The level the guide's name gives."""
+        if self.dungeon:
+            return min((opens_at(self.w, q) for q in self.quests if self.w.dungeon_of.get(q) == self.dungeon), default=1)
+        return level_range(self.w, self.quests)[0] if self.quests else 1
 
     def _stop_at_the_door(self) -> dict[int, int]:
         """Keep picking up the dungeon's quests, their objectives elsewhere, and all that takes, and end at the door.
@@ -1398,11 +1407,16 @@ class Guide:
         if not counted:
             return
         self.low = counted[0]
+        asked = collections.defaultdict(int)  # level of a stop -> the most a quest accepted there asks for
+        for i, n in enumerate(self.nodes):
+            if n.kind == "A":
+                asked[level[i]] = max(asked[level[i]], self.w.quests[n.quest].get("requiredLevel") or 1)
         bounds, start, size = [], counted[0], 0
         for value in sorted(set(counted)):
             width = 3 if start < 20 else 4 if start < 50 else 5
             here = counted.count(value)
-            if value >= start + width and size >= 5 and len([c for c in counted if c >= value]) >= 4:
+            worth_it = value >= start + width and size >= 5 and len([c for c in counted if c >= value]) >= 4
+            if worth_it or asked[value] > start + TOO_EARLY:
                 bounds.append(value)
                 start, size = value, 0
             size += here
@@ -1461,6 +1475,7 @@ class Writer:
         self.nodes = [guide.nodes[i] for i in order]
         self.before_portal = {guide.nodes[i]: both for i, both in guide.before_portal.items()}
         self.inside = 0  # the dungeon the last step was in
+        self.asked = guide.starts_at()  # the level the player has at least
 
     def name(self, q: int) -> str:
         return clean(self.w.quests[q]["name"])
@@ -1589,10 +1604,16 @@ class Writer:
             lines.append("*These open after a visit: " + ", ".join(dict.fromkeys(self.name(q) + self.only(q) for q in later)))
         self.steps.append(["step", *lines, "+Ready to go in"])
 
+    def from_level(self, q: int) -> str:
+        """The level a quest asks for, where that is more than the guide has asked for up to here."""
+        need = self.w.quests[q].get("requiredLevel") or 1
+        return f" (level {need})" if need > self.asked else ""
+
     def only(self, q: int) -> str:
         return f" ({'/'.join(self.tags(q))} only)" if self.tags(q) else ""
 
     def level_check(self, node: Node, i: int) -> None:
+        self.asked = node.level
         at = self.next_spot(i)
         if at:
             self.steps.append([
@@ -1651,7 +1672,7 @@ class Writer:
             elif n.kind == "O":
                 lines.append(f".turnin -{n.quest},1 >>Turn in {name} if you have it{tag}")
             else:
-                lines.append(f".accept {n.quest} >>Accept {name}{tag}")
+                lines.append(f".accept {n.quest} >>Accept {name}{self.from_level(n.quest)}{tag}")
         if kind == "npc":
             lines += [f".target {n}" for n in shown]
         accepted = [n.quest for n in group if n.kind == "A"]
@@ -1996,10 +2017,16 @@ def header(faction: str, name: str, group: str, subgroup: str, display: str, nxt
     return lines
 
 
+def opens_at(w: World, q: int) -> int:
+    """The level a dungeon's quest makes sense from: it can be accepted and isn't red."""
+    return max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8)
+
+
 def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     """What level the dungeon's own quests need, so nobody runs it before all of them are open."""
     own = [q for q in guide.quests if w.dungeon_of.get(q) == guide.dungeon]
-    levels = sorted(max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8) for q in own)
+    levels = sorted(opens_at(w, q) for q in own)
+    levels.append(max([levels[-1], *(w.quests[q].get("requiredLevel") or 1 for q in guide.quests if not guide.tags(q))]))
     spots = [guide.nodes[i] for i in order if guide.nodes[i].at and guide.nodes[i].quest]
     first = next((n.at for n in [n for n in spots if not guide.tags(n.quest)] + spots), None)
     bring = [
@@ -2012,7 +2039,7 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
         text = f"The quests for {DUNGEONS[guide.dungeon][0]} open at level {levels[0]}"
     else:
         text = (
-            f"The quests for {DUNGEONS[guide.dungeon][0]} open between level {levels[0]} and {levels[-1]}. This guide "
+            f"The quests for {DUNGEONS[guide.dungeon][0]}, and those before them, open between level {levels[0]} and {levels[-1]}. This guide "
             f"picks them all up before you go in, so at level {levels[-1]} one trip does the most"
         )
     return ["step", f".goto {coords(first)},0", f">>|cRXP_WARN_{text}|r", *dict.fromkeys(bring), "+Start collecting the quests"]
@@ -2157,7 +2184,7 @@ def main() -> int:
             own = {q for q in quests if w.dungeon_of[q] == dungeon}
             if not own:
                 continue
-            low = min(max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8) for q in own)
+            low = min(opens_at(w, q) for q in own)
             name = f"{low:02d} {title} quests ({letter})"
             jobs.append((faction, "dungeon", dungeon, quests, name, f"{title} (from level {low})", None, low))
             name = f"{low:02d} {title} prerequisites ({letter})"

@@ -8,13 +8,13 @@
 
 step
     .goto Ironforge,38.37,55.31,0
-    >>|cRXP_WARN_The quests for Blackrock Depths open between level 48 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 48 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
-    .accept 3702 >>Accept The Smoldering Ruins of Thaurissan
+    .accept 3702 >>Accept The Smoldering Ruins of Thaurissan (level 50)
     .target Royal Historian Archesonus
 step
     .goto Ironforge,38.37,55.31
@@ -25,7 +25,7 @@ step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
     .turnin 3702 >>Turn in The Smoldering Ruins of Thaurissan
-    .accept 3701 >>Accept The Smoldering Ruins of Thaurissan
+    .accept 3701 >>Accept The Smoldering Ruins of Thaurissan (level 50)
     .target Royal Historian Archesonus
 step
     .goto Searing Gorge,39.06,38.99
@@ -162,7 +162,7 @@ step
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame
+    .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
@@ -176,7 +176,7 @@ step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .turnin 4022 >>Turn in A Taste of Flame
-    .accept 4024 >>Accept A Taste of Flame
+    .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,85.41,27.20
@@ -233,7 +233,7 @@ step
 step
     .goto Dun Morogh,46.83,52.36
     >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r
-    .accept 4126 >>Accept Hurley Blackbreath
+    .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
     .goto Ironforge,38.37,55.31
@@ -243,7 +243,7 @@ step
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .accept 4341 >>Accept Kharan Mighthammer
+    .accept 4341 >>Accept Kharan Mighthammer (level 50)
     .target King Magni Bronzebeard
 step
     .goto Redridge Mountains,24.90,44.45
@@ -266,7 +266,7 @@ step
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .accept 4286 >>Accept The Good Stuff
+    .accept 4286 >>Accept The Good Stuff (level 50)
     .target Oralius
 step
     .goto Burning Steppes,65.01,23.76
@@ -276,7 +276,7 @@ step
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,84.74,69.02
@@ -301,7 +301,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
-    .accept 4201 >>Accept The Love Potion
+    .accept 4201 >>Accept The Love Potion (level 50)
     .target Mistress Nagmara
 step
     .goto Searing Gorge,34.80,85.30
@@ -315,7 +315,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
     .turnin 4341 >>Turn in Kharan Mighthammer
-    .accept 4342 >>Accept Kharan's Tale
+    .accept 4342 >>Accept Kharan's Tale (level 50)
     .target Kharan Mighthammer
 step
     .goto Searing Gorge,34.80,85.30
@@ -365,7 +365,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
     .turnin 4342 >>Turn in Kharan's Tale
-    .accept 4361 >>Accept The Bearer of Bad News
+    .accept 4361 >>Accept The Bearer of Bad News (level 50)
     .target Kharan Mighthammer
 step
     .goto Dun Morogh,46.83,52.36,0
@@ -380,7 +380,7 @@ step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
     .turnin 4361 >>Turn in The Bearer of Bad News
-    .accept 4362 >>Accept The Fate of the Kingdom
+    .accept 4362 >>Accept The Fate of the Kingdom (level 50)
     .target King Magni Bronzebeard
 step
     .goto Azshara,50.04,81.70
@@ -414,7 +414,7 @@ step
     .mob Overmaster Pyron
     .collect 11446,1,4264
     .use 11446
-    .accept 4264 >>Accept A Crumpled Up Note
+    .accept 4264 >>Accept A Crumpled Up Note (level 50)
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
@@ -431,7 +431,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
-    .accept 4282 >>Accept A Shred of Hope
+    .accept 4282 >>Accept A Shred of Hope (level 50)
     .target Marshal Windsor
 step
     .goto Searing Gorge,34.80,85.30
@@ -447,7 +447,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
     .turnin 4282 >>Turn in A Shred of Hope
-    .accept 4322 >>Accept Jail Break!
+    .accept 4322 >>Accept Jail Break! (level 50)
     .target Marshal Windsor
 step
     .goto Searing Gorge,34.80,85.30
@@ -462,7 +462,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
     .turnin 4362 >>Turn in The Fate of the Kingdom
-    .accept 4363 >>Accept The Princess's Surprise
+    .accept 4363 >>Accept The Princess's Surprise (level 50)
     .target Princess Moira Bronzebeard
 step
     .goto Burning Steppes,65.15,23.91

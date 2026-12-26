@@ -8,7 +8,7 @@
 
 step
     .goto Undercity,53.74,54.46,0
-    >>|cRXP_WARN_The quests for Shadowfang Keep open between level 15 and 19. This guide picks them all up before you go in, so at level 19 one trip does the most|r
+    >>|cRXP_WARN_The quests for Shadowfang Keep, and those before them, open between level 15 and 19. This guide picks them all up before you go in, so at level 19 one trip does the most|r
     +Start collecting the quests
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
@@ -22,17 +22,17 @@ step << Rogue
 step
     .goto Undercity,53.74,54.46
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
-    .accept 1013 >>Accept The Book of Ur
+    .accept 1013 >>Accept The Book of Ur (level 16)
     .target Keeper Bel'dugur
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
-    .accept 1014 >>Accept Arugal Must Die
+    .accept 1014 >>Accept Arugal Must Die (level 18)
     .target Dalar Dawnweaver
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .accept 1098 >>Accept Deathstalkers in Shadowfang
+    .accept 1098 >>Accept Deathstalkers in Shadowfang (level 18)
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,44.80,67.80

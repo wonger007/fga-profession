@@ -42,7 +42,7 @@ step
 step
     .goto Duskwood,7.71,33.20
     >>Talk to |cRXP_FRIENDLY_Lars|r
-    .accept 226 >>Accept Wolves at Our Heels
+    .accept 226 >>Accept Wolves at Our Heels (level 19)
     .target Lars
 step
     .goto Duskwood,16.14,29.69
@@ -91,7 +91,7 @@ step
 step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
-    .accept 146 >>Accept Messenger to Darkshire
+    .accept 146 >>Accept Messenger to Darkshire (level 18)
     .target Lord Ello Ebonlocke
     *Messenger to Darkshire: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
     *Only if you have done Messenger to Darkshire (145, starts in Redridge Mountains)
@@ -139,7 +139,7 @@ step
 step
     .goto Duskwood,71.92,47.79
     >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r
-    .accept 377 >>Accept Crime and Punishment
+    .accept 377 >>Accept Crime and Punishment (level 22)
     .target Councilman Millstipe
     *Crime and Punishment: done inside The Stockade. Pick it up now, finish it with a group
 step
@@ -484,7 +484,7 @@ step
 step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .accept 1042 >>Accept The Carevin Family
+    .accept 1042 >>Accept The Carevin Family (level 25)
     .target Clerk Daltry
     *Only if you have done The Caravan Road (1041, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1041
@@ -541,7 +541,7 @@ step
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
-    .accept 1043 >>Accept The Scythe of Elune
+    .accept 1043 >>Accept The Scythe of Elune (level 25)
     .target Jonathan Carevin
     .isQuestTurnedIn 1042
 step
@@ -563,7 +563,7 @@ step
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
-    .accept 1044 >>Accept Answered Questions
+    .accept 1044 >>Accept Answered Questions (level 25)
     .target Jonathan Carevin
     *Answered Questions: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
     .isQuestTurnedIn 1043

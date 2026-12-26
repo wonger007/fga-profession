@@ -570,7 +570,7 @@ step
 step
     .goto Desolace,26.87,77.67
     >>Talk to |cRXP_FRIENDLY_Selendra|r
-    .accept 7064 >>Accept Corruption of Earth and Seed
+    .accept 7064 >>Accept Corruption of Earth and Seed (level 45)
     .target Selendra
     *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group
 step

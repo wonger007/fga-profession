@@ -121,7 +121,7 @@ step
 step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
-    .accept 4811 >>Accept The Red Crystal
+    .accept 4811 >>Accept The Red Crystal (level 12)
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.22,44.22
@@ -130,7 +130,7 @@ step
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
-    .accept 3524 >>Accept Washed Ashore
+    .accept 3524 >>Accept Washed Ashore (level 11)
     .target Gwennyth Bly'Leggonde
 step
     .goto Darkshore,39.37,43.48
@@ -170,7 +170,7 @@ step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 3524 >>Turn in Washed Ashore
-    .accept 4681 >>Accept Washed Ashore
+    .accept 4681 >>Accept Washed Ashore (level 11)
     .target Gwennyth Bly'Leggonde
 step
     .goto Darkshore,36.10,44.93
@@ -200,7 +200,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
     .turnin 4811 >>Turn in The Red Crystal
     .turnin 98025 >>Turn in WANTED: Jai'vhanel
-    .accept 4812 >>Accept As Water Cascades
+    .accept 4812 >>Accept As Water Cascades (level 12)
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.78,44.03
@@ -216,26 +216,26 @@ step
     >>Talk to |cRXP_FRIENDLY_Terenthis|r
     .turnin 984 >>Turn in How Big a Threat?
     .accept 985 >>Accept How Big a Threat?
-    .accept 4761 >>Accept Thundris Windweaver
+    .accept 4761 >>Accept Thundris Windweaver (level 11)
     .target Terenthis
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
     .turnin 4761 >>Turn in Thundris Windweaver
-    .accept 4762 >>Accept The Cliffspring River
+    .accept 4762 >>Accept The Cliffspring River (level 11)
     .target Thundris Windweaver
 step
     .goto Darkshore,41.93,31.53
     >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4723 >>Accept Beached Sea Creature
+    .accept 4723 >>Accept Beached Sea Creature (level 11)
 step
     .goto Darkshore,44.19,20.60
     >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4725 >>Accept Beached Sea Turtle
+    .accept 4725 >>Accept Beached Sea Turtle (level 12)
 step
     .goto Darkshore,53.11,18.08
     >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4727 >>Accept Beached Sea Turtle
+    .accept 4727 >>Accept Beached Sea Turtle (level 12)
 step
     .goto Darkshore,51.29,24.57
     >>Click |cRXP_PICK_Buzzbox 323|r
@@ -253,7 +253,7 @@ step
     .goto Darkshore,47.32,48.68
     >>Click |cRXP_PICK_Mysterious Red Crystal|r
     .turnin 4812 >>Turn in As Water Cascades
-    .accept 4813 >>Accept The Fragments Within
+    .accept 4813 >>Accept The Fragments Within (level 12)
 step
     .goto Darkshore,45.94,90.29
     >>Talk to |cRXP_FRIENDLY_Sentinel Aynasha|r
@@ -273,11 +273,11 @@ step
 step
     .goto Darkshore,36.01,70.88
     >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4728 >>Accept Beached Sea Creature
+    .accept 4728 >>Accept Beached Sea Creature (level 12)
 step
     .goto Darkshore,37.09,62.18
     >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4722 >>Accept Beached Sea Turtle
+    .accept 4722 >>Accept Beached Sea Turtle (level 11)
 step
     .goto Darkshore,39.94,54.61
     >>Kill |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
@@ -337,7 +337,7 @@ step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
     .turnin -97926,1 >>Turn in Making Do if you have it
-    .accept 4763 >>Accept The Blackwood Corrupted
+    .accept 4763 >>Accept The Blackwood Corrupted (level 15)
     .accept 97914 >>Accept Expanding Horizons
     .target Thundris Windweaver
     *Expanding Horizons: keep it, you turn it in when you go to Baros Alexston in Stormwind City
@@ -355,7 +355,7 @@ step
 step
     .goto Darkshore,37.22,44.22
     >>Click |cRXP_PICK_WANTED: Murkdeep!|r
-    .accept 4740 >>Accept WANTED: Murkdeep!
+    .accept 4740 >>Accept WANTED: Murkdeep! (level 15)
 step
     .goto Darkshore,38.66,72.84
     >>Kill |cRXP_ENEMY_Rabid Thistle Bear|r (Cleansing of the Infected)
@@ -373,7 +373,7 @@ step
 step
     .goto Darkshore,36.10,44.93
     >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
-    .accept 1138 >>Accept Fruit of the Sea
+    .accept 1138 >>Accept Fruit of the Sea (level 15)
     .target Gubber Blump
 step
     .goto Darkshore,35.74,43.71
@@ -564,7 +564,7 @@ step
     .goto Darkshore,37.44,41.84
     >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
     .turnin -730,1 >>Turn in Trouble In Darkshore? if you have it
-    .accept 98461 >>Accept Unrequited Love
+    .accept 98461 >>Accept Unrequited Love (level 18)
     .accept 729 >>Accept The Absent Minded Prospector
     .target Archaeologist Hollee
     *Unrequited Love: keep it, you turn it in when you go to Tarrel Rockweaver in Wetlands
@@ -586,7 +586,7 @@ step
 step
     .goto Darkshore,44.40,76.43
     >>Talk to |cRXP_FRIENDLY_Kerlonian Evershade|r
-    .accept 5321 >>Accept The Sleeper Has Awakened
+    .accept 5321 >>Accept The Sleeper Has Awakened (level 17)
     .target Kerlonian Evershade
 step
     .goto Darkshore,42.00,90.50
@@ -648,7 +648,7 @@ step
     .mob Baron Marinous
     .collect 279275,1,98028
     .use 279275
-    .accept 98028 >>Accept Baron Marinous
+    .accept 98028 >>Accept Baron Marinous (level 17)
 step
     .goto Darkshore,59.60,22.20
     >>Click |cRXP_PICK_Scrolls|r

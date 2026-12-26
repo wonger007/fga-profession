@@ -27,20 +27,20 @@ step
 step
     .goto Badlands,53.03,33.94
     >>Click |cRXP_PICK_Crumpled Map|r
-    .accept 720 >>Accept A Sign of Hope
+    .accept 720 >>Accept A Sign of Hope (level 35)
     *A Sign of Hope: needed for quests in Uldaman
 step
     .goto Badlands,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
     .turnin 720 >>Turn in A Sign of Hope
-    .accept 719 >>Accept A Dwarf and His Tools
-    .accept 721 >>Accept A Sign of Hope
+    .accept 719 >>Accept A Dwarf and His Tools (level 35)
+    .accept 721 >>Accept A Sign of Hope (level 35)
     .target Prospector Ryedol
     *A Sign of Hope: needed for quests in Uldaman
 step
     .goto Badlands,53.80,43.30
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
-    .accept 718 >>Accept Mirages
+    .accept 718 >>Accept Mirages (level 35)
     .target Sigrun Ironhew
 step
     .goto Badlands,56.70,39.90
@@ -78,8 +78,8 @@ step
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .accept 713 >>Accept Coolant Heads Prevail
-    .accept 710 >>Accept Study of the Elements: Rock
+    .accept 713 >>Accept Coolant Heads Prevail (level 35)
+    .accept 710 >>Accept Study of the Elements: Rock (level 35)
     .target Lotwil Veriatus
 step
     .goto Badlands,25.95,44.87,0
@@ -89,7 +89,7 @@ step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin 713 >>Turn in Coolant Heads Prevail
-    .accept 714 >>Accept Gyro... What?
+    .accept 714 >>Accept Gyro... What? (level 35)
     .target Lotwil Veriatus
 step
     .goto Badlands,25.95,44.87,0
@@ -103,7 +103,7 @@ step
 step
     .goto Badlands,25.82,44.24
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
-    .accept 715 >>Accept Liquid Stone
+    .accept 715 >>Accept Liquid Stone (level 35)
     .target Lucien Tosselwrench
 step
     .goto Badlands,25.82,44.24,0
@@ -207,7 +207,7 @@ step
     .mob Malevolent Mirage
     .collect 278744,1,97821
     .use 278744
-    .accept 97821 >>Accept Mirage Mirror
+    .accept 97821 >>Accept Mirage Mirror (level 37)
 step
     .goto Badlands,25.95,44.87,0
     >>You already carry |cRXP_LOOT_Mirage Mirror|r (Mirage Mirror)
@@ -369,7 +369,7 @@ step
     .mob Shadowforge Ruffian
     .collect 7666,1,2198
     .use 7666
-    .accept 2198 >>Accept The Shattered Necklace
+    .accept 2198 >>Accept The Shattered Necklace (level 37)
     *The Shattered Necklace: keep it, you turn it in when you go to Talvash del Kissel in Ironforge
     *The Shattered Necklace: needed for quests in Uldaman
 step

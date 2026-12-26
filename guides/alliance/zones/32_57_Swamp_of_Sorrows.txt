@@ -167,19 +167,12 @@ step
     >>Click |cRXP_PICK_Galen's Strongbox|r
     .turnin 1393 >>Turn in Galen's Escape
 step
-    .goto Swamp of Sorrows,26.74,59.83
-    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
-    .turnin 1398 >>Turn in Driftwood
-    .accept 1425 >>Accept Deliver the First Shipment
-    .accept 94929 >>Accept Deliver the Second Shipment
-    .target Watcher Biggs
-    *Deliver the First Shipment: keep it, you turn it in when you go to Quartermaster Lungertz in Blasted Lands
-    *Deliver the Second Shipment: keep it, you turn it in when you go to Demar Brant in Riverglades
-step
-    .goto Swamp of Sorrows,25.16,54.03
-    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
-    .turnin 93176 >>Turn in My Little Friends
-    .target Amaryllis Webb
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin 1392 >>Turn in Noboru the Cudgel
+    .accept 93464 >>Accept The Visiting Mage
+    .target Magtoor
+    *The Visiting Mage: keep it, you turn it in when you go to Azore Aldamort in Desolace
 step
     .goto Swamp of Sorrows,11.49,34.74
     >>Kill |cRXP_ENEMY_Swampwalker|r, |cRXP_ENEMY_Tangled Horror|r or |cRXP_ENEMY_Swampwalker Elder|r. Loot |cRXP_LOOT_Khadgar's Essays on Dimensional Convergence|r (Mazen's Behest)
@@ -190,47 +183,23 @@ step
     .mob Swampwalker Elder
     .isOnQuest 1364
 step
-    .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
-    .turnin 1392 >>Turn in Noboru the Cudgel
-    .accept 93464 >>Accept The Visiting Mage
-    .target Magtoor
-    *The Visiting Mage: keep it, you turn it in when you go to Azore Aldamort in Desolace
+    .goto Swamp of Sorrows,26.74,59.83
+    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
+    .turnin 1398 >>Turn in Driftwood
+    .accept 1425 >>Accept Deliver the First Shipment
+    .accept 94929 >>Accept Deliver the Second Shipment (level 36)
+    .target Watcher Biggs
+    *Deliver the First Shipment: keep it, you turn it in when you go to Quartermaster Lungertz in Blasted Lands
+    *Deliver the Second Shipment: keep it, you turn it in when you go to Demar Brant in Riverglades
 step
-    .goto Swamp of Sorrows,25.98,31.40,0
+    .goto Swamp of Sorrows,25.16,54.03
+    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
+    .turnin 93176 >>Turn in My Little Friends
+    .target Amaryllis Webb
+step
+    .goto Swamp of Sorrows,22.87,48.19,0
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
-step
-    .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
-    .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
-    .target Magtoor
-    .isOnQuest 93678
-step
-    .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
-    .accept 93679 >>Accept Visions of Another
-    .target Magtoor
-    *Only if you have done Abridged Notes on Draenethyst (93678, starts in Desolace)
-    .isQuestTurnedIn 93678
-step
-    .goto Swamp of Sorrows,24.69,31.48
-    >>Watch Onku's vision with Magtoor (Visions of Another)
-    .complete 93679,1
-    .isOnQuest 93679
-step
-    .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
-    .turnin 93679 >>Turn in Visions of Another
-    .target Magtoor
-    .isOnQuest 93679
-step
-    .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
-    .accept 93684 >>Accept The Found One
-    .target Magtoor
-    *The Found One: keep it, you turn it in when you go to Kum'isha the Collector in Blasted Lands
-    .isQuestTurnedIn 93679
 step
     .goto Swamp of Sorrows,22.87,48.19
     >>Click |cRXP_PICK_A Soggy Scroll|r
@@ -243,33 +212,6 @@ step
     *Cortello's Riddle: keep it, you turn it in when you go to Musty Scroll in Dustwallow Marsh
     *Only if you have done Cortello's Riddle (624, starts in Stranglethorn Vale)
     .isQuestTurnedIn 624
-step
-    .goto Swamp of Sorrows,13.67,71.72
-    >>Talk to |cRXP_FRIENDLY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
-    .target Itharius
-    .collect 10589,1,3374
-    .use 10589
-    .accept 3374 >>Accept The Essence of Eranikus
-    *Only if you have done The Essence of Eranikus (3373)
-    .isQuestTurnedIn 3373
-step
-    .goto Swamp of Sorrows,13.67,71.72,0
-    >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
-    .complete 3374,1
-    .isOnQuest 3374
-step
-    .goto Swamp of Sorrows,13.67,71.72
-    >>Talk to |cRXP_FRIENDLY_Itharius|r
-    .turnin 3374 >>Turn in The Essence of Eranikus
-    .target Itharius
-    .isOnQuest 3374
-step
-    .goto Swamp of Sorrows,13.67,71.72
-    >>Talk to |cRXP_FRIENDLY_Itharius|r
-    .accept 3512 >>Accept In Eranikus' Own Words
-    .target Itharius
-    *In Eranikus' Own Words: keep it, you turn it in when you go to Umbranse the Spiritspeaker in Winterspring
-    .isQuestTurnedIn 3374
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Click |cRXP_PICK_Book|r
@@ -293,8 +235,8 @@ step
     .isOnQuest 1448
 step
     .goto Swamp of Sorrows,34.29,66.14,0
-    >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
-    .xp 54
+    >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
+    .xp 52
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -364,3 +306,61 @@ step
     .target Fallen Hero of the Horde
     *Kirith: keep it, you turn it in when you go to Spirit of Kirith in Blasted Lands
     .isQuestTurnedIn 2701
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
+    .target Itharius
+    .collect 10589,1,3374
+    .use 10589
+    .accept 3374 >>Accept The Essence of Eranikus
+    *Only if you have done The Essence of Eranikus (3373)
+    .isQuestTurnedIn 3373
+step
+    .goto Swamp of Sorrows,13.67,71.72,0
+    >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
+    .complete 3374,1
+    .isOnQuest 3374
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r
+    .turnin 3374 >>Turn in The Essence of Eranikus
+    .target Itharius
+    .isOnQuest 3374
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r
+    .accept 3512 >>Accept In Eranikus' Own Words
+    .target Itharius
+    *In Eranikus' Own Words: keep it, you turn it in when you go to Umbranse the Spiritspeaker in Winterspring
+    .isQuestTurnedIn 3374
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
+    .target Magtoor
+    .isOnQuest 93678
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .accept 93679 >>Accept Visions of Another
+    .target Magtoor
+    *Only if you have done Abridged Notes on Draenethyst (93678, starts in Desolace)
+    .isQuestTurnedIn 93678
+step
+    .goto Swamp of Sorrows,24.69,31.48
+    >>Watch Onku's vision with Magtoor (Visions of Another)
+    .complete 93679,1
+    .isOnQuest 93679
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin 93679 >>Turn in Visions of Another
+    .target Magtoor
+    .isOnQuest 93679
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .accept 93684 >>Accept The Found One
+    .target Magtoor
+    *The Found One: keep it, you turn it in when you go to Kum'isha the Collector in Blasted Lands
+    .isQuestTurnedIn 93679

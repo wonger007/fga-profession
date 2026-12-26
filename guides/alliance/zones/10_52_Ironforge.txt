@@ -25,11 +25,45 @@ step
     >>Click |cRXP_PICK_Misplaced Packages|r
     .accept 97263 >>Accept Your Package Has Arrived
 step
-    .goto Ironforge,69.18,50.55
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2039 >>Accept Find Bingles
-    .target Gnoarn
-    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
+    .goto Ironforge,47.10,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .turnin 97263 >>Turn in Your Package Has Arrived
+    .target Eldrun Stormbreaker
+step
+    .goto Ironforge,32.18,44.50,0
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .accept 96403 >>Accept Important Heirlooms
+    .target Thom Filch
+    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
+step
+    .goto Ironforge,33.01,48.23
+    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
+    .accept 96394 >>Accept The Restless Dead
+    .target Afadra Dunwall
+    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -98423,1 >>Turn in The Treaty of Understanding if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 98423
+step << Dwarf/Gnome
+    .goto Ironforge,51.52,26.31
+    >>Talk to |cRXP_FRIENDLY_Golnir Bouldertoe|r
+    .turnin -6391,1 >>Turn in Ride to Ironforge if you have it << Dwarf/Gnome
+    .target Golnir Bouldertoe
+    .isOnQuest 6391
+step << Dwarf/Gnome
+    .goto Ironforge,51.52,26.31
+    >>Talk to |cRXP_FRIENDLY_Golnir Bouldertoe|r
+    .accept 6388 >>Accept Gryth Thurden << Dwarf/Gnome
+    .target Golnir Bouldertoe
+    *Only if you have done Ride to Ironforge (6391, starts in Loch Modan)
+    .isQuestTurnedIn 6391
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
@@ -45,19 +79,6 @@ step
     *Only if you have done Report to Ironforge (301, starts in Loch Modan)
     .isQuestTurnedIn 301
 step << Dwarf/Gnome
-    .goto Ironforge,51.52,26.31
-    >>Talk to |cRXP_FRIENDLY_Golnir Bouldertoe|r
-    .turnin -6391,1 >>Turn in Ride to Ironforge if you have it << Dwarf/Gnome
-    .target Golnir Bouldertoe
-    .isOnQuest 6391
-step << Dwarf/Gnome
-    .goto Ironforge,51.52,26.31
-    >>Talk to |cRXP_FRIENDLY_Golnir Bouldertoe|r
-    .accept 6388 >>Accept Gryth Thurden << Dwarf/Gnome
-    .target Golnir Bouldertoe
-    *Only if you have done Ride to Ironforge (6391, starts in Loch Modan)
-    .isQuestTurnedIn 6391
-step << Dwarf/Gnome
     .goto Ironforge,55.50,47.74
     >>Talk to |cRXP_FRIENDLY_Gryth Thurden|r
     .turnin 6388 >>Turn in Gryth Thurden << Dwarf/Gnome
@@ -71,45 +92,23 @@ step << Dwarf/Gnome
     *Return to Brock: keep it, you turn it in when you go to Brock Stoneseeker in Loch Modan
     .isQuestTurnedIn 6388
 step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin -98423,1 >>Turn in The Treaty of Understanding if you have it
-    .target King Magni Bronzebeard
-    .isOnQuest 98423
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2039 >>Accept Find Bingles (level 12)
+    .target Gnoarn
+    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
 step
-    .goto Ironforge,33.01,48.23
-    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
-    .accept 96394 >>Accept The Restless Dead
-    .target Afadra Dunwall
-    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
-step
-    .goto Ironforge,32.18,44.50
-    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
-    .accept 96403 >>Accept Important Heirlooms
-    .target Thom Filch
-    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
-step
-    .goto Ironforge,47.10,13.79
-    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
-    .turnin 97263 >>Turn in Your Package Has Arrived
-    .target Eldrun Stormbreaker
-step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,69.18,50.55,0
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
-    .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
-    .turnin -968,1 >>Turn in The Powers Below if you have it
-    .accept 971 >>Accept Knowledge in the Deeps
-    .target Gerrig Bonegrip
-    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
-step
-    .goto Ironforge,69.83,48.10
-    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .turnin -2931,1 >>Turn in Castpipe's Task if you have it
-    .target Master Mechanic Castpipe
-    .isOnQuest 2931
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After (level 20)
+    .accept 2041 >>Accept Speak with Shoni
+    .target Gnoarn
+    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
+    *The Day After: a quest of Gnomeregan, done there or close by
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
@@ -119,7 +118,7 @@ step
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
-    .accept 1073 >>Accept Ineptitude + Chemicals = Fun
+    .accept 1073 >>Accept Ineptitude + Chemicals = Fun (level 17)
     .target Lomac Gearstrip
     *Only if you have done An Old Colleague (1072, starts in Stonetalon Mountains)
     .isQuestTurnedIn 1072
@@ -139,18 +138,23 @@ step
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
-    .accept 1074 >>Accept Ineptitude + Chemicals = Fun
+    .accept 1074 >>Accept Ineptitude + Chemicals = Fun (level 17)
     .target Lomac Gearstrip
     *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
     .isQuestTurnedIn 1073
 step
-    .goto Ironforge,69.18,50.55
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2927 >>Accept The Day After
-    .accept 2041 >>Accept Speak with Shoni
-    .target Gnoarn
-    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
-    *The Day After: a quest of Gnomeregan, done there or close by
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .turnin -2931,1 >>Turn in Castpipe's Task if you have it
+    .target Master Mechanic Castpipe
+    .isOnQuest 2931
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .turnin -968,1 >>Turn in The Powers Below if you have it
+    .accept 971 >>Accept Knowledge in the Deeps (level 18)
+    .target Gerrig Bonegrip
+    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
 step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
@@ -163,7 +167,7 @@ step
 step
     .goto Ironforge,72.73,94.01
     >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
-    .accept 1179 >>Accept The Brassbolts Brothers
+    .accept 1179 >>Accept The Brassbolts Brothers (level 28)
     .target Pilot Longbeard
     *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
 step
@@ -207,7 +211,7 @@ step
 step
     .goto Ironforge,69.95,21.26
     >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
-    .accept 1453 >>Accept Reclaimers' Business in Desolace
+    .accept 1453 >>Accept Reclaimers' Business in Desolace (level 30)
     .target Roetten Stonehammer
     *Reclaimers' Business in Desolace: keep it, you turn it in when you go to Kreldig Ungor in Desolace
 step
@@ -279,9 +283,8 @@ step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin -514,1 >>Turn in Letter to Stormpike if you have it
-    .accept 707 >>Accept Ironband Wants You!
     .target Prospector Stormpike
-    *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
+    .isOnQuest 514
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
@@ -290,6 +293,12 @@ step
     *Further Mysteries: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     *Only if you have done Letter to Stormpike (514, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 514
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .accept 707 >>Accept Ironband Wants You!
+    .target Prospector Stormpike
+    *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
@@ -356,10 +365,9 @@ step
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
-    .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
     .turnin -653,1 >>Turn in Myzrael's Allies if you have it
     .target Gerrig Bonegrip
-    .isOnQuest 727,653
+    .isOnQuest 653
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
@@ -371,9 +379,10 @@ step
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
     .turnin -735,1 >>Turn in The Star, the Hand and the Heart if you have it
     .target Gerrig Bonegrip
-    .isOnQuest 735
+    .isOnQuest 727,735
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
@@ -385,8 +394,8 @@ step
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .turnin -554,1 >>Turn in Stormpike's Deciphering if you have it
     .turnin -2240,1 >>Turn in The Hidden Chamber if you have it
+    .turnin -554,1 >>Turn in Stormpike's Deciphering if you have it
     .accept 2398 >>Accept The Lost Dwarves
     .target Prospector Stormpike
     *The Lost Dwarves: keep it, you turn it in when you go to Baelog in Uldaman
@@ -394,9 +403,10 @@ step
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
     .target Historian Karnik
-    .isOnQuest 724
+    .isOnQuest 95799,724
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -405,12 +415,6 @@ step
     *Passing Word of a Threat: needed for quests in Uldaman
     *Only if you have done Prospect of Faith (724, starts in Badlands)
     .isQuestTurnedIn 724
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
-    .target Historian Karnik
-    .isOnQuest 95799
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
@@ -513,7 +517,7 @@ step
 step
     .goto Ironforge,18.15,51.45
     >>Talk to |cRXP_FRIENDLY_Innkeeper Firebrew|r
-    .accept 3790 >>Accept Assisting Arch Druid Staghelm
+    .accept 3790 >>Accept Assisting Arch Druid Staghelm (level 47)
     .target Innkeeper Firebrew
     *Assisting Arch Druid Staghelm: keep it, you turn it in when you go to Arch Druid Fandral Staghelm in Darnassus
 step
@@ -522,6 +526,12 @@ step
     .accept 2963 >>Accept Portents of Uldum
     .target High Explorer Magellas
     .isQuestTurnedIn 2439
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -2977,1 >>Turn in Return to Ironforge if you have it
+    .target Historian Karnik
+    .isOnQuest 2977
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -535,12 +545,6 @@ step
     .target Historian Karnik
     *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
     .isQuestTurnedIn 2963
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -2977,1 >>Turn in Return to Ironforge if you have it
-    .target Historian Karnik
-    .isOnQuest 2977
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -575,9 +579,10 @@ step
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -3566,1 >>Turn in Rise, Obsidion! if you have it
     .turnin -3368,1 >>Turn in Suntara Stones if you have it
     .target Curator Thorius
-    .isOnQuest 3368
+    .isOnQuest 3566,3368
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
@@ -586,12 +591,6 @@ step
     *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
     *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
     .isQuestTurnedIn 3368
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -3566,1 >>Turn in Rise, Obsidion! if you have it
-    .target Curator Thorius
-    .isOnQuest 3566
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -607,7 +606,7 @@ step
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
-    .accept 3702 >>Accept The Smoldering Ruins of Thaurissan
+    .accept 3702 >>Accept The Smoldering Ruins of Thaurissan (level 50)
     .target Royal Historian Archesonus
     *The Smoldering Ruins of Thaurissan: needed for quests in Blackrock Depths
 step
@@ -630,7 +629,7 @@ step
 step
     .goto Ironforge,55.92,81.39
     >>Talk to |cRXP_FRIENDLY_Courier Hammerfall|r
-    .accept 5090 >>Accept A Call to Arms: The Plaguelands!
+    .accept 5090 >>Accept A Call to Arms: The Plaguelands! (level 50)
     .target Courier Hammerfall
     *A Call to Arms: The Plaguelands!: keep it, you turn it in when you go to Commander Ashlam Valorfist in Western Plaguelands
 step

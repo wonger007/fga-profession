@@ -8,12 +8,12 @@
 
 step
     .goto Tanaris,66.99,22.36,0
-    >>|cRXP_WARN_The quests for The Temple of Atal'Hakkar open between level 42 and 50. This guide picks them all up before you go in, so at level 50 one trip does the most|r
+    >>|cRXP_WARN_The quests for The Temple of Atal'Hakkar, and those before them, open between level 42 and 50. This guide picks them all up before you go in, so at level 50 one trip does the most|r
     +Start collecting the quests
 step << Hunter
     .goto Ironforge,70.89,83.61
     >>Talk to |cRXP_FRIENDLY_Olmin Burningbeard|r
-    .accept 8151 >>Accept The Hunter's Charm << Hunter
+    .accept 8151 >>Accept The Hunter's Charm (level 50) << Hunter
     .target Olmin Burningbeard
 step
     .goto Tanaris,66.99,22.36
@@ -23,7 +23,7 @@ step
 step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .accept 9052 >>Accept Bloodpetal Poison << Druid
+    .accept 9052 >>Accept Bloodpetal Poison (level 50) << Druid
     .target Torwa Pathfinder
 step << Druid
     .goto Un'Goro Crater,48.33,81.52
@@ -34,7 +34,7 @@ step << Druid
 step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r
-    .accept 4141 >>Accept Muigin and Larion
+    .accept 4141 >>Accept Muigin and Larion (level 47)
     .target Muigin
 step << Druid
     .goto Un'Goro Crater,61.93,23.73
@@ -50,7 +50,7 @@ step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .turnin 9052 >>Turn in Bloodpetal Poison << Druid
-    .accept 9051 >>Accept Toxic Test << Druid
+    .accept 9051 >>Accept Toxic Test (level 50) << Druid
     .target Torwa Pathfinder
 step << Druid
     .goto Un'Goro Crater,57.26,23.68
@@ -62,12 +62,12 @@ step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r
     .turnin 4141 >>Turn in Muigin and Larion
-    .accept 4142 >>Accept A Visit to Gregan
+    .accept 4142 >>Accept A Visit to Gregan (level 47)
     .target Muigin
 step
     .goto Feralas,31.83,45.61
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple
+    .accept 3445 >>Accept The Sunken Temple (level 46)
     .target Angelas Moonbreeze
 step
     .goto Feralas,43.97,36.36
@@ -79,7 +79,7 @@ step
     .goto Feralas,45.12,25.57
     >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
     .turnin 4142 >>Turn in A Visit to Gregan
-    .accept 4143 >>Accept Haze of Evil
+    .accept 4143 >>Accept Haze of Evil (level 47)
     .target Gregan Brewspewer
 step
     .goto Tanaris,66.99,22.36
@@ -91,7 +91,7 @@ step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .turnin 3445 >>Turn in The Sunken Temple
-    .accept 3444 >>Accept The Stone Circle
+    .accept 3444 >>Accept The Stone Circle (level 46)
     .target Marvon Rivetseeker
 step
     .goto Tanaris,38.70,20.10
@@ -117,8 +117,8 @@ step << Hunter/Priest
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8151 >>Turn in The Hunter's Charm << Hunter
-    .accept 8153 >>Accept Courser Antlers << Hunter
-    .accept 8255 >>Accept Of Coursers We Know << Priest
+    .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
+    .accept 8255 >>Accept Of Coursers We Know (level 50) << Priest
     .target Ogtinc
 step << Hunter
     .goto Azshara,48.04,82.53
@@ -133,7 +133,7 @@ step << Priest
 step << Warlock
     .goto Stormwind City,39.24,84.96
     >>Talk to |cRXP_FRIENDLY_Demisette Cloyce|r
-    .accept 8419 >>Accept An Imp's Request << Warlock
+    .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
     .target Demisette Cloyce
 step
     .goto Stormwind City,69.45,40.40
@@ -147,7 +147,7 @@ step
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .accept 8423 >>Accept Warrior Kinship << Warrior
+    .accept 8423 >>Accept Warrior Kinship (level 50) << Warrior
     .target Fallen Hero of the Horde
 step << Warrior
     .goto Blasted Lands,51.40,38.60
@@ -163,7 +163,7 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
-    .accept 8414 >>Accept Dispelling Evil << Dwarf Paladin/Human Paladin
+    .accept 8414 >>Accept Dispelling Evil (level 50) << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,44.60,68.54
@@ -176,18 +176,18 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,52.05,83.27
     >>Talk to |cRXP_FRIENDLY_High Priest Thel'danis|r
     .turnin 8414 >>Turn in Dispelling Evil << Dwarf Paladin/Human Paladin
-    .accept 8416 >>Accept Inert Scourgestones << Dwarf Paladin/Human Paladin
+    .accept 8416 >>Accept Inert Scourgestones (level 50) << Dwarf Paladin/Human Paladin
     .target High Priest Thel'danis
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
     .turnin 8416 >>Turn in Inert Scourgestones << Dwarf Paladin/Human Paladin
-    .accept 8418 >>Accept Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8418 >>Accept Forging the Mightstone (level 50) << Human Paladin/Dwarf Paladin
     .target Commander Ashlam Valorfist
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
     >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
-    .accept 8234 >>Accept Sealed Azure Bag << Rogue
+    .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
     .target Lord Jorach Ravenholdt
 step
     .goto The Hinterlands,11.81,46.76
@@ -226,8 +226,8 @@ step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .turnin 3444 >>Turn in The Stone Circle
-    .accept 3446 >>Accept Into the Depths
-    .accept 3447 >>Accept Secret of the Circle
+    .accept 3446 >>Accept Into the Depths (level 46)
+    .accept 3447 >>Accept Secret of the Circle (level 46)
     .target Marvon Rivetseeker
 step
     .goto Tanaris,47.47,46.70
@@ -238,7 +238,7 @@ step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .turnin 9051 >>Turn in Toxic Test << Druid
-    .accept 9053 >>Accept A Better Ingredient << Druid
+    .accept 9053 >>Accept A Better Ingredient (level 50) << Druid
     .target Torwa Pathfinder
 step
     .goto Feralas,69.78,60.97
@@ -261,7 +261,7 @@ step << Warlock
     .goto Felwood,41.36,45.02
     >>Talk to |cRXP_FRIENDLY_Impsy|r
     .turnin 8419 >>Turn in An Imp's Request << Warlock
-    .accept 8421 >>Accept The Wrong Stuff << Warlock
+    .accept 8421 >>Accept The Wrong Stuff (level 50) << Warlock
     .target Impsy
 step << Warlock
     .goto Felwood,41.74,48.88
@@ -278,7 +278,7 @@ step << Warlock
     .goto Felwood,41.36,45.02
     >>Talk to |cRXP_FRIENDLY_Impsy|r
     .turnin 8421 >>Turn in The Wrong Stuff << Warlock
-    .accept 8422 >>Accept Trolls of a Feather << Warlock
+    .accept 8422 >>Accept Trolls of a Feather (level 50) << Warlock
     .target Impsy
 step << Rogue
     .goto Azshara,43.71,21.95
@@ -290,15 +290,15 @@ step << Mage/Rogue
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
-    .accept 8251 >>Accept Magic Dust << Mage
+    .accept 8251 >>Accept Magic Dust (level 50) << Mage
     .target Archmage Xylem
 step << Hunter/Priest
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8153 >>Turn in Courser Antlers << Hunter
     .turnin 8255 >>Turn in Of Coursers We Know << Priest
-    .accept 8231 >>Accept Wavethrashing << Hunter
-    .accept 8256 >>Accept The Ichor of Undeath << Priest
+    .accept 8231 >>Accept Wavethrashing (level 50) << Hunter
+    .accept 8256 >>Accept The Ichor of Undeath (level 50) << Priest
     .target Ogtinc
 step << Mage
     .goto Azshara,58.02,28.18
@@ -310,8 +310,8 @@ step << Mage/Rogue
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .turnin 8251 >>Turn in Magic Dust << Mage
-    .accept 8235 >>Accept Encoded Fragments << Rogue
-    .accept 8252 >>Accept The Siren's Coral << Mage
+    .accept 8235 >>Accept Encoded Fragments (level 50) << Rogue
+    .accept 8252 >>Accept The Siren's Coral (level 50) << Mage
     .target Archmage Xylem
 step << Priest
     .goto Azshara,16.57,69.40
@@ -334,8 +334,8 @@ step << Hunter/Priest
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8231 >>Turn in Wavethrashing << Hunter
     .turnin 8256 >>Turn in The Ichor of Undeath << Priest
-    .accept 8232 >>Accept The Green Drake << Hunter
-    .accept 8257 >>Accept Blood of Morphaz << Priest
+    .accept 8232 >>Accept The Green Drake (level 50) << Hunter
+    .accept 8257 >>Accept Blood of Morphaz (level 50) << Priest
     .target Ogtinc
 step << Mage
     .goto Azshara,38.12,53.04
@@ -347,8 +347,8 @@ step << Mage/Rogue
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .turnin 8235 >>Turn in Encoded Fragments << Rogue
     .turnin 8252 >>Turn in The Siren's Coral << Mage
-    .accept 8236 >>Accept The Azure Key << Rogue
-    .accept 8253 >>Accept Destroy Morphaz << Mage
+    .accept 8236 >>Accept The Azure Key (level 50) << Rogue
+    .accept 8253 >>Accept Destroy Morphaz (level 50) << Mage
     .target Archmage Xylem
 step
     .goto The Hinterlands,26.94,48.59
@@ -366,7 +366,7 @@ step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .turnin 8423 >>Turn in Warrior Kinship << Warrior
-    .accept 8424 >>Accept War on the Shadowsworn << Warrior
+    .accept 8424 >>Accept War on the Shadowsworn (level 50) << Warrior
     .target Fallen Hero of the Horde
 step << Warrior
     .goto Blasted Lands,66.02,31.69
@@ -383,7 +383,7 @@ step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .turnin 8424 >>Turn in War on the Shadowsworn << Warrior
-    .accept 8425 >>Accept Voodoo Feathers << Warrior
+    .accept 8425 >>Accept Voodoo Feathers (level 50) << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,74.77,46.71

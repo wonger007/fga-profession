@@ -8,7 +8,7 @@
 
 step
     .goto The Hinterlands,23.00,57.71,0
-    >>|cRXP_WARN_The quests for Zul'Farrak open between level 40 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    >>|cRXP_WARN_The quests for Zul'Farrak, and those before them, open between level 40 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step
     .goto The Hinterlands,23.00,57.71
@@ -17,9 +17,9 @@ step
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
     >>Talk to |cRXP_FRIENDLY_Fahrad|r
-    .accept 80526 >>Accept Fool Me Twice << Rogue
+    .accept 80526 >>Accept Fool Me Twice (level 45) << Rogue
     .turnin 80526 >>Turn in Fool Me Twice << Rogue
-    .accept 80411 >>Accept The Talisman of Kazdor << Rogue
+    .accept 80411 >>Accept The Talisman of Kazdor (level 45) << Rogue
     .target Fahrad
 step
     .goto Hillsbrad Foothills,61.44,19.06
@@ -41,7 +41,7 @@ step
 step << Mage
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 82084 >>Accept A Lesson in Literacy << Mage
+    .accept 82084 >>Accept A Lesson in Literacy (level 42) << Mage
     .target Owen Thadd
 step
     .goto Undercity,85.14,10.03
@@ -69,7 +69,7 @@ step
 step
     .goto Mulgore,32.50,20.66
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
-    .accept 96775 >>Accept Zum'rah's Head
+    .accept 96775 >>Accept Zum'rah's Head (level 42)
     .target Mazu'kon
 step
     .goto Durotar,55.95,74.72

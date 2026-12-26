@@ -8,22 +8,22 @@
 
 step
     .goto Orgrimmar,59.49,36.57,0
-    >>|cRXP_WARN_The quests for Uldaman open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
+    >>|cRXP_WARN_The quests for Uldaman, and those before them, open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     +Start collecting the quests
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2283 >>Accept Necklace Recovery
+    .accept 2283 >>Accept Necklace Recovery (level 37)
     .target Dran Droffers
 step
     .goto Undercity,62.32,48.61
     >>Talk to |cRXP_FRIENDLY_Patrick Garrett|r
-    .accept 2342 >>Accept Reclaimed Treasures
+    .accept 2342 >>Accept Reclaimed Treasures (level 33)
     .target Patrick Garrett
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
-    .accept 2258 >>Accept Badlands Reagent Run
+    .accept 2258 >>Accept Badlands Reagent Run (level 36)
     .target Jarkal Mossmeld
 step
     .goto Badlands,15.04,61.82
@@ -81,7 +81,7 @@ step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2258 >>Turn in Badlands Reagent Run
-    .accept 2202 >>Accept Uldaman Reagent Run
+    .accept 2202 >>Accept Uldaman Reagent Run (level 36)
     .target Jarkal Mossmeld
 step
     .goto Badlands,34.19,18.63
@@ -97,12 +97,12 @@ step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
     .turnin 2283 >>Turn in Necklace Recovery
-    .accept 2284 >>Accept Necklace Recovery, Take 2
+    .accept 2284 >>Accept Necklace Recovery, Take 2 (level 37)
     .target Dran Droffers
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .accept 1954 >>Accept The Infernal Orb << Mage
+    .accept 1954 >>Accept The Infernal Orb (level 35) << Mage
     .target Tabetha
 step << Mage
     .goto Desolace,80.47,77.84
@@ -113,7 +113,7 @@ step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin 1954 >>Turn in The Infernal Orb << Mage
-    .accept 1955 >>Accept The Exorcism << Mage
+    .accept 1955 >>Accept The Exorcism (level 35) << Mage
     .target Tabetha
 step << Mage
     .goto Dustwallow Marsh,45.79,56.97
@@ -126,7 +126,7 @@ step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin 1955 >>Turn in The Exorcism << Mage
-    .accept 1956 >>Accept Power in Uldaman << Mage
+    .accept 1956 >>Accept Power in Uldaman (level 35) << Mage
     .target Tabetha
 step
     .goto Undercity,62.32,48.61
@@ -137,13 +137,13 @@ step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
-    .accept 2278 >>Accept The Platinum Discs
+    .accept 2278 >>Accept The Platinum Discs (level 40)
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
     .turnin 2284 >>Turn in Necklace Recovery, Take 2
-    .accept 2318 >>Accept Translating the Journal
+    .accept 2318 >>Accept Translating the Journal (level 37)
     .target Remains of a Paladin
 step
     .goto Badlands,44.60,12.10
@@ -156,7 +156,7 @@ step
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .turnin 2278 >>Turn in The Platinum Discs
-    .accept 2280 >>Accept The Platinum Discs
+    .accept 2280 >>Accept The Platinum Discs (level 40)
 step << Mage
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
@@ -168,9 +168,9 @@ step
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2202 >>Turn in Uldaman Reagent Run
     .turnin 2318 >>Turn in Translating the Journal
-    .accept 2338 >>Accept Translating the Journal
+    .accept 2338 >>Accept Translating the Journal (level 37)
     .turnin 2338 >>Turn in Translating the Journal
-    .accept 2339 >>Accept Find the Gems and Power Source
+    .accept 2339 >>Accept Find the Gems and Power Source (level 37)
     .target Jarkal Mossmeld
 step
     .goto Badlands,44.60,12.10
@@ -189,7 +189,7 @@ step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2339 >>Turn in Find the Gems and Power Source
-    .accept 2340 >>Accept Deliver the Gems
+    .accept 2340 >>Accept Deliver the Gems (level 37)
     .target Jarkal Mossmeld
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
@@ -205,7 +205,7 @@ step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
     .turnin 2340 >>Turn in Deliver the Gems
-    .accept 2341 >>Accept Necklace Recovery, Take 3
+    .accept 2341 >>Accept Necklace Recovery, Take 3 (level 40)
     .target Dran Droffers
 step
     .goto Badlands,2.42,46.06

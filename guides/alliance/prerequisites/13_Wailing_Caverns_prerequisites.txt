@@ -8,12 +8,12 @@
 
 step
     .goto The Barrens,63.09,37.61,0
-    >>|cRXP_WARN_The quests for Wailing Caverns open between level 13 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
+    >>|cRXP_WARN_The quests for Wailing Caverns, and those before them, open between level 13 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
     +Start collecting the quests
 step
     .goto The Barrens,63.09,37.61
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
-    .accept 959 >>Accept Trouble at the Docks
+    .accept 959 >>Accept Trouble at the Docks (level 14)
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,62.37,37.62
@@ -46,7 +46,7 @@ step
 step
     .goto The Barrens,46.01,35.74
     >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .accept 1487 >>Accept Deviate Eradication
+    .accept 1487 >>Accept Deviate Eradication (level 15)
     .target Ebru
 step
     .goto The Barrens,47.41,33.39

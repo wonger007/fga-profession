@@ -8,12 +8,12 @@
 
 step
     .goto Ashenvale,11.56,34.29,0
-    >>|cRXP_WARN_The quests for Blackfathom Deeps open between level 17 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackfathom Deeps, and those before them, open between level 17 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
-    .accept 1740 >>Accept The Orb of Soran'ruk << Warlock
+    .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
 step << Warlock
     .goto Silverpine Forest,44.80,67.80
@@ -25,7 +25,7 @@ step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
     .accept 6563 >>Accept The Essence of Aku'Mai
-    .accept 6921 >>Accept Amongst the Ruins
+    .accept 6921 >>Accept Amongst the Ruins (level 21)
     .target Je'neu Sancrea
 step
     .goto Ashenvale,13.55,12.06
@@ -50,7 +50,7 @@ step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
     >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
-    .accept 6561 >>Accept Blackfathom Villainy
+    .accept 6561 >>Accept Blackfathom Villainy (level 18)
     .target Argent Guard Thaelrid
 step
     .goto Ashenvale,14.50,14.20
@@ -59,7 +59,7 @@ step
     .mob Baron Aquanis
     .collect 16782,1,6922
     .use 16782
-    .accept 6922 >>Accept Baron Aquanis
+    .accept 6922 >>Accept Baron Aquanis (level 21)
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r

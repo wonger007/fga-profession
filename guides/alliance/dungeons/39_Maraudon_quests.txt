@@ -8,7 +8,7 @@
 
 step
     .goto 2652,43.68,34.74,0
-    >>|cRXP_WARN_The quests for Maraudon open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    >>|cRXP_WARN_The quests for Maraudon, and those before them, open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step
     .goto 2652,43.68,34.74
@@ -42,7 +42,7 @@ step
 step << Paladin
     .goto Felwood,44.66,51.95
     >>Talk to |cRXP_FRIENDLY_Gregory|r
-    .accept 81790 >>Accept Materials of Significance << Paladin
+    .accept 81790 >>Accept Materials of Significance (level 45) << Paladin
     .target Gregory
 step << Paladin
     .goto Felwood,43.69,39.06,0
@@ -57,17 +57,17 @@ step << Paladin
 step
     .goto Desolace,68.50,8.88
     >>Talk to |cRXP_FRIENDLY_Talendria|r
-    .accept 7041 >>Accept Vyletongue Corruption
+    .accept 7041 >>Accept Vyletongue Corruption (level 41)
     .target Talendria
 step
     .goto Desolace,63.83,10.67
     >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r
-    .accept 7065 >>Accept Corruption of Earth and Seed
+    .accept 7065 >>Accept Corruption of Earth and Seed (level 45)
     .target Keeper Marandis
 step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r
-    .accept 7028 >>Accept Twisted Evils
+    .accept 7028 >>Accept Twisted Evils (level 41)
     .target Willow
 step
     .goto Desolace,28.13,55.59
@@ -79,7 +79,7 @@ step
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
-    .accept 7044 >>Accept Legends of Maraudon
+    .accept 7044 >>Accept Legends of Maraudon (level 41)
     .target Cavindra
 step
     .goto Desolace,33.22,65.67
@@ -190,7 +190,7 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
-    .accept 7066 >>Accept Seed of Life
+    .accept 7066 >>Accept Seed of Life (level 45)
     .target Zaetar's Spirit
 step
     .goto Desolace,29.10,62.50
@@ -217,7 +217,7 @@ step
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
     .turnin 7044 >>Turn in Legends of Maraudon
-    .accept 7046 >>Accept The Scepter of Celebras
+    .accept 7046 >>Accept The Scepter of Celebras (level 41)
     .target Celebras the Redeemed
 step
     .goto Desolace,29.10,62.50

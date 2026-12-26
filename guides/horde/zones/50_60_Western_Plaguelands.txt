@@ -46,7 +46,7 @@ step
 step
     .goto Western Plaguelands,47.35,49.63
     >>Click |cRXP_PICK_Locked Cabinet|r
-    .accept 5060 >>Accept Locked Away
+    .accept 5060 >>Accept Locked Away (level 52)
 step
     .goto Western Plaguelands,40.71,52.73
     >>Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
@@ -132,7 +132,7 @@ step
 step
     .goto Western Plaguelands,39.46,66.76
     >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .accept 4971 >>Accept A Matter of Time
+    .accept 4971 >>Accept A Matter of Time (level 53)
     .target Chromie
 step
     .goto Western Plaguelands,42.33,66.24
@@ -150,7 +150,7 @@ step
 step
     .goto Western Plaguelands,53.73,64.66
     >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
-    .accept 4984 >>Accept The Wildlife Suffers Too
+    .accept 4984 >>Accept The Wildlife Suffers Too (level 51)
     .target Mulgris Deepriver
 step
     .goto Western Plaguelands,49.17,78.57
@@ -188,7 +188,7 @@ step
     .goto Western Plaguelands,39.46,66.76
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .turnin 4971 >>Turn in A Matter of Time
-    .accept 4972 >>Accept Counting Out Time
+    .accept 4972 >>Accept Counting Out Time (level 53)
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
@@ -228,7 +228,7 @@ step
 step
     .goto Western Plaguelands,47.80,50.67
     >>Click |cRXP_PICK_Mrs. Dalson's Diary|r
-    .accept 5058 >>Accept Mrs. Dalson's Diary
+    .accept 5058 >>Accept Mrs. Dalson's Diary (level 52)
     .turnin 5058 >>Turn in Mrs. Dalson's Diary
 step
     .goto Western Plaguelands,48.23,49.67
@@ -281,12 +281,12 @@ step
     .goto Western Plaguelands,53.73,64.66
     >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
     .turnin 4984 >>Turn in The Wildlife Suffers Too
-    .accept 4985 >>Accept The Wildlife Suffers Too
+    .accept 4985 >>Accept The Wildlife Suffers Too (level 51)
     .target Mulgris Deepriver
 step
     .goto Western Plaguelands,70.09,44.12
     >>Talk to |cRXP_FRIENDLY_Fallen Skyborne|r
-    .accept 7790 >>Accept River Ends
+    .accept 7790 >>Accept River Ends (level 53)
     .target Fallen Skyborne
     *River Ends: keep it, you turn it in when you go to Argent Wayfinder in Eastern Plaguelands
 step
@@ -298,7 +298,7 @@ step
     .goto Western Plaguelands,53.73,64.66
     >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
     .turnin 4985 >>Turn in The Wildlife Suffers Too
-    .accept 4987 >>Accept Glyphed Oaken Branch
+    .accept 4987 >>Accept Glyphed Oaken Branch (level 51)
     .target Mulgris Deepriver
     *Glyphed Oaken Branch: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
 step
@@ -354,7 +354,7 @@ step
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
-    .accept 5164 >>Accept Catalogue of the Wayward
+    .accept 5164 >>Accept Catalogue of the Wayward (level 57)
     .target Jeziba
     *Catalogue of the Wayward: needed for quests in Blackrock Spire
     *Only if you have done Wrath of the Blue Flight (5162, starts in Winterspring)
@@ -367,13 +367,13 @@ step
 step
     .goto Western Plaguelands,39.35,66.60
     >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .accept 5166 >>Accept Breastplate of the Chromatic Flight
+    .accept 5166 >>Accept Breastplate of the Chromatic Flight (level 57)
     *Breastplate of the Chromatic Flight: done inside Blackrock Spire. Pick it up now, finish it with a group
     .isQuestTurnedIn 5164
 step
     .goto Western Plaguelands,39.35,66.60
     >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .accept 5167 >>Accept Legplates of the Chromatic Defier
+    .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
     *Legplates of the Chromatic Defier: done inside Blackrock Spire. Pick it up now, finish it with a group
     .isQuestTurnedIn 5164
 step
@@ -501,14 +501,14 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5461 >>Accept The Human, Ras Frostwhisper
+    .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
     *The Human, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
     .isQuestTurnedIn 5384
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5466 >>Accept The Lich, Ras Frostwhisper
+    .accept 5466 >>Accept The Lich, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
     *The Lich, Ras Frostwhisper: done inside Scholomance. Pick it up now, finish it with a group
     *Only if you have done Soulbound Keepsake (5465, starts in Eastern Plaguelands)
@@ -585,7 +585,7 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5462 >>Accept The Dying, Ras Frostwhisper
+    .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
     *The Dying, Ras Frostwhisper: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
     *The Dying, Ras Frostwhisper: needed for quests in Scholomance, Stratholme

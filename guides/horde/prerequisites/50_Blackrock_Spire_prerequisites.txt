@@ -8,7 +8,7 @@
 
 step
     .goto Tanaris,66.99,22.36,0
-    >>|cRXP_WARN_The quests for Blackrock Spire open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Spire, and those before them, open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
     .goto Tanaris,66.99,22.36
@@ -56,28 +56,28 @@ step
 step
     .goto Badlands,5.96,47.73
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 4724 >>Accept The Pack Mistress
+    .accept 4724 >>Accept The Pack Mistress (level 55)
     .target Galamav the Marksman
 step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r
-    .accept 4981 >>Accept Operative Bijou
+    .accept 4981 >>Accept Operative Bijou (level 55)
     .target Lexlort
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 4903 >>Accept Warlord's Command
+    .accept 4903 >>Accept Warlord's Command (level 55)
     .target Warlord Goretooth
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4768 >>Accept The Darkstone Tablet
+    .accept 4768 >>Accept The Darkstone Tablet (level 57)
     .target Shadowmage Vivian Lagrave
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why (level 55)
     .target Kibler
 step
     .goto Burning Steppes,65.24,24.00
@@ -119,9 +119,9 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98969 >>Accept The Eyes of the Spire << Warrior/Shaman/Warlock
-    .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
-    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
+    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
+    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step
     .goto Tanaris,66.99,22.36
@@ -149,12 +149,12 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4810 >>Turn in Return to Tinkee
-    .accept 4734 >>Accept Egg Freezing
+    .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r
-    .accept 4866 >>Accept Mother's Milk
+    .accept 4866 >>Accept Mother's Milk (level 55)
     .target Ragged John
 step
     .goto Searing Gorge,34.80,85.30

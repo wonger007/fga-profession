@@ -134,32 +134,6 @@ step
     .target Priestess A'moora
     .isOnQuest 2520
 step
-    .goto Darnassus,31.24,84.51
-    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
-    .turnin -741,1 >>Turn in The Absent Minded Prospector if you have it
-    .accept 730 >>Accept Trouble In Darkshore?
-    .target Chief Archaeologist Greywhisker
-    *Trouble In Darkshore?: keep it, you turn it in when you go to Archaeologist Hollee in Darkshore
-step
-    .goto Darnassus,31.24,84.51
-    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
-    .accept 942 >>Accept The Absent Minded Prospector
-    .target Chief Archaeologist Greywhisker
-    *The Absent Minded Prospector: keep it, you turn it in when you go to Archaeologist Flagongut in Wetlands
-    *Only if you have done The Absent Minded Prospector (741, starts in Darkshore)
-    .isQuestTurnedIn 741
-step << NightElf
-    .goto Darnassus,70.68,45.38
-    >>Talk to |cRXP_FRIENDLY_Mydrannul|r
-    .accept 6344 >>Accept Nessa Shadowsong << NightElf
-    .target Mydrannul
-step << NightElf
-    .goto Teldrassil,56.26,92.44
-    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
-    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
-    .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
-    .target Nessa Shadowsong
-step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
     .turnin -940,1 >>Turn in Teldrassil if you have it
@@ -173,38 +147,64 @@ step
     *Grove of the Ancients: keep it, you turn it in when you go to Onu in Darkshore
     *Only if you have done Teldrassil (940, starts in Teldrassil)
     .isQuestTurnedIn 940
+step << NightElf
+    .goto Darnassus,70.68,45.38
+    >>Talk to |cRXP_FRIENDLY_Mydrannul|r
+    .accept 6344 >>Accept Nessa Shadowsong (level 10) << NightElf
+    .target Mydrannul
+step << NightElf
+    .goto Teldrassil,56.26,92.44
+    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
+    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
+    .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
+    .target Nessa Shadowsong
 step
-    .goto Darnassus,38.69,15.84,0
-    >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
-    .xp 21
-step << NightElf
-    .goto Darnassus,38.69,15.84
-    >>Talk to |cRXP_FRIENDLY_Jartsam|r
-    .accept 97074 >>Accept Learning to Ride << NightElf
-    .target Jartsam
-step << NightElf
-    .goto Darnassus,38.69,15.84
-    >>Talk to |cRXP_FRIENDLY_Jartsam|r again (Learning to Ride)
-    .complete 97074,1
-    .target Jartsam
-step << NightElf
-    .goto Darnassus,38.28,15.36
-    >>Talk to |cRXP_FRIENDLY_Lelanai|r
-    .turnin 97074 >>Turn in Learning to Ride << NightElf
-    .target Lelanai
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .accept 730 >>Accept Trouble In Darkshore? (level 14)
+    .target Chief Archaeologist Greywhisker
+    *Trouble In Darkshore?: keep it, you turn it in when you go to Archaeologist Hollee in Darkshore
+step
+    .goto Darnassus,31.24,84.51,0
+    >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
+    .xp 17
+step
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .turnin -741,1 >>Turn in The Absent Minded Prospector if you have it
+    .target Chief Archaeologist Greywhisker
+    .isOnQuest 741
+step
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .accept 942 >>Accept The Absent Minded Prospector
+    .target Chief Archaeologist Greywhisker
+    *The Absent Minded Prospector: keep it, you turn it in when you go to Archaeologist Flagongut in Wetlands
+    *Only if you have done The Absent Minded Prospector (741, starts in Darkshore)
+    .isQuestTurnedIn 741
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 1081
 step
     .goto Darnassus,55.24,23.99
     >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r
-    .accept 1199 >>Accept Twilight Falls
+    .accept 1199 >>Accept Twilight Falls (level 20)
     .target Argent Guard Manados
     *Twilight Falls: done inside Blackfathom Deeps. Pick it up now, finish it with a group
 step
     .goto Darnassus,55.36,25.03
     >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r
-    .accept 1198 >>Accept In Search of Thaelrid
+    .accept 1198 >>Accept In Search of Thaelrid (level 18)
     .target Dawnwatcher Shaedlass
     *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
     *In Search of Thaelrid: a quest of Blackfathom Deeps, done there or close by
+step
+    .goto Darnassus,61.77,39.18,0
+    >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
+    .xp 27
 step
     .goto Darnassus,61.77,39.18
     >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
@@ -219,19 +219,11 @@ step
     *Only if you have done Velinde Starsong (1037, starts in Ashenvale)
     .isQuestTurnedIn 1037
 step
-    .goto Darnassus,59.51,45.38
-    >>Talk to |cRXP_FRIENDLY_Mathiel|r
-    .accept 2925 >>Accept Klockmort's Essentials
-    .target Mathiel
-    *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
-    *Klockmort's Essentials: a quest of Gnomeregan, done there or close by
-step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
-    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
-    .turnin -2972,1 >>Turn in Doling Justice if you have it
-    .target Tyrande Whisperwind
-    .isOnQuest 1081,2972
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .turnin -1044,1 >>Turn in Answered Questions if you have it
+    .target Thyn'tel Bladeweaver
+    .isOnQuest 1044
 step
     .goto Darnassus,62.29,83.29
     >>Open |cRXP_PICK_Velinde's Locker|r. Loot |cRXP_LOOT_Velinde's Journal|r (Velinde's Effects)
@@ -251,8 +243,34 @@ step
     *The Barrens Port: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
     .isQuestTurnedIn 1038
 step
-    .goto Darnassus,61.77,39.18
-    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
-    .turnin -1044,1 >>Turn in Answered Questions if you have it
-    .target Thyn'tel Bladeweaver
-    .isOnQuest 1044
+    .goto Darnassus,59.51,45.38
+    >>Talk to |cRXP_FRIENDLY_Mathiel|r
+    .accept 2925 >>Accept Klockmort's Essentials
+    .target Mathiel
+    *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
+    *Klockmort's Essentials: a quest of Gnomeregan, done there or close by
+step
+    .goto Darnassus,38.69,15.84,0
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
+step << NightElf
+    .goto Darnassus,38.69,15.84
+    >>Talk to |cRXP_FRIENDLY_Jartsam|r
+    .accept 97074 >>Accept Learning to Ride << NightElf
+    .target Jartsam
+step << NightElf
+    .goto Darnassus,38.69,15.84
+    >>Talk to |cRXP_FRIENDLY_Jartsam|r again (Learning to Ride)
+    .complete 97074,1
+    .target Jartsam
+step << NightElf
+    .goto Darnassus,38.28,15.36
+    >>Talk to |cRXP_FRIENDLY_Lelanai|r
+    .turnin 97074 >>Turn in Learning to Ride << NightElf
+    .target Lelanai
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin -2972,1 >>Turn in Doling Justice if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 2972

@@ -24,7 +24,7 @@ step
     >>Open |cRXP_PICK_Henrig Lonebrow's Journal|r until you get |cRXP_LOOT_Henrig Lonebrow's Journal|r, then use it to start the quest
     .collect 5791,1,1100
     .use 5791
-    .accept 1100 >>Accept Lonebrow's Journal
+    .accept 1100 >>Accept Lonebrow's Journal (level 29)
     *Lonebrow's Journal: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
     *Lonebrow's Journal: needed for quests in Razorfen Kraul
 step
@@ -48,7 +48,7 @@ step
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .accept 1176 >>Accept Load Lightening
+    .accept 1176 >>Accept Load Lightening (level 29)
     .target Pozzik
 step
     .goto Thousand Needles,81.63,77.95
@@ -320,7 +320,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
     .turnin -2769,1 >>Turn in The Brassbolts Brothers if you have it
     .turnin 1107 >>Turn in Encrusted Tail Fins
-    .accept 2770 >>Accept Gahz'rilla
+    .accept 2770 >>Accept Gahz'rilla (level 40)
     .target Wizzle Brassbolts
     *Gahz'rilla: done inside Zul'Farrak. Pick it up now, finish it with a group
 step

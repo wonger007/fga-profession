@@ -15,8 +15,8 @@ step
 step
     .goto Searing Gorge,37.65,26.47
     >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
-    .accept 7729 >>Accept JOB OPPORTUNITY: Culling the Competition
-    .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass
+    .accept 7729 >>Accept JOB OPPORTUNITY: Culling the Competition (level 45)
+    .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass (level 45)
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -259,7 +259,7 @@ step
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 7201 >>Accept The Last Element
+    .accept 7201 >>Accept The Last Element (level 48)
     .target Shadowmage Vivian Lagrave
     *The Last Element: a quest of Blackrock Depths, done there or close by
     .isQuestTurnedIn 3906

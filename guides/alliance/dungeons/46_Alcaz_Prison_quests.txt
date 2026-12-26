@@ -8,12 +8,12 @@
 
 step
     .goto Stormwind City,78.31,70.74,0
-    >>|cRXP_WARN_The quests for Alcaz Prison open between level 46 and 48. This guide picks them all up before you go in, so at level 48 one trip does the most|r
+    >>|cRXP_WARN_The quests for Alcaz Prison, and those before them, open between level 46 and 48. This guide picks them all up before you go in, so at level 48 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
-    .accept 95194 >>Accept Our Man in Theramore
+    .accept 95194 >>Accept Our Man in Theramore (level 48)
     .target Master Mathias Shaw
 step
     .goto Alterac Mountains,15.30,73.93
@@ -29,7 +29,7 @@ step
     .goto Dustwallow Marsh,66.21,45.08
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95194 >>Turn in Our Man in Theramore
-    .accept 95196 >>Accept Watch Yer Back
+    .accept 95196 >>Accept Watch Yer Back (level 48)
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,63.45,42.33
@@ -40,7 +40,7 @@ step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95196 >>Turn in Watch Yer Back
-    .accept 95198 >>Accept The Return of the King?
+    .accept 95198 >>Accept The Return of the King? (level 48)
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,66.34,49.44
@@ -52,15 +52,15 @@ step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95198 >>Turn in The Return of the King?
-    .accept 95262 >>Accept The Secret Prison
-    .accept 96381 >>Accept A Bit of Wet Work
+    .accept 95262 >>Accept The Secret Prison (level 48)
+    .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .turnin 96381 >>Turn in A Bit of Wet Work
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
-    .accept 96335 >>Accept The Man in the Iron Chains
+    .accept 96335 >>Accept The Man in the Iron Chains (level 48)
     .target Mason Connery
 step
     .goto Dustwallow Marsh,75.27,14.09
@@ -76,7 +76,7 @@ step
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Click |cRXP_PICK_Perfumed Note|r
     .turnin 95262 >>Turn in The Secret Prison
-    .accept 95263 >>Accept Somber News
+    .accept 95263 >>Accept Somber News (level 48)
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
@@ -88,7 +88,7 @@ step
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
     .turnin 96335 >>Turn in The Man in the Iron Chains
-    .accept 96337 >>Accept More Valuable Than Gold
+    .accept 96337 >>Accept More Valuable Than Gold (level 48)
     .target Mason Connery
 step
     .goto Dustwallow Marsh,75.27,14.09
@@ -113,7 +113,7 @@ step
 step
     .goto Stormwind City,78.29,71.14
     >>Talk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
-    .accept 96377 >>Accept State Secrets
+    .accept 96377 >>Accept State Secrets (level 48)
     .target Renzik "The Shiv"
 step
     .goto Stormwind City,78.29,71.14,0

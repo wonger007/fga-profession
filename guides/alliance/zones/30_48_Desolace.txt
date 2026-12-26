@@ -426,7 +426,7 @@ step
 step
     .goto Desolace,64.58,10.35
     >>Click |cRXP_PICK_Lost Shipping Crate|r
-    .accept 94841 >>Accept Lost Shipping Crate
+    .accept 94841 >>Accept Lost Shipping Crate (level 36)
     *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
 step
     .goto Desolace,66.20,9.63
@@ -456,19 +456,13 @@ step
 step
     .goto Desolace,68.50,8.88
     >>Talk to |cRXP_FRIENDLY_Talendria|r
-    .accept 7041 >>Accept Vyletongue Corruption
+    .accept 7041 >>Accept Vyletongue Corruption (level 41)
     .target Talendria
     *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group
 step
-    .goto Desolace,63.83,10.67
-    >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r
-    .accept 7065 >>Accept Corruption of Earth and Seed
-    .target Keeper Marandis
-    *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group
-step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r
-    .accept 7028 >>Accept Twisted Evils
+    .accept 7028 >>Accept Twisted Evils (level 41)
     .target Willow
     *Twisted Evils: a quest of Maraudon, done there or close by
 step
@@ -485,7 +479,7 @@ step
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
-    .accept 7044 >>Accept Legends of Maraudon
+    .accept 7044 >>Accept Legends of Maraudon (level 41)
     .target Cavindra
     *Legends of Maraudon: keep it, you turn it in when you go to Celebras the Redeemed in Maraudon
     *Legends of Maraudon: done inside Maraudon. Pick it up now, finish it with a group
@@ -519,3 +513,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Willow|r
     .turnin 7028 >>Turn in Twisted Evils
     .target Willow
+step
+    .goto Desolace,63.83,10.67,0
+    >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
+    .xp 48
+step
+    .goto Desolace,63.83,10.67
+    >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r
+    .accept 7065 >>Accept Corruption of Earth and Seed
+    .target Keeper Marandis
+    *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group

@@ -15,8 +15,8 @@ step
 step
     .goto Searing Gorge,37.65,26.47
     >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
-    .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass
-    .accept 7729 >>Accept JOB OPPORTUNITY: Culling the Competition
+    .accept 7728 >>Accept STOLEN: Smithing Tuyere and Lookout's Spyglass (level 45)
+    .accept 7729 >>Accept JOB OPPORTUNITY: Culling the Competition (level 45)
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -288,7 +288,7 @@ step
     .mob Overmaster Pyron
     .collect 11446,1,4264
     .use 11446
-    .accept 4264 >>Accept A Crumpled Up Note
+    .accept 4264 >>Accept A Crumpled Up Note (level 50)
     *A Crumpled Up Note: keep it, you turn it in when you go to Marshal Windsor in Blackrock Depths
     *A Crumpled Up Note: needed for quests in Blackrock Depths, Blackrock Spire
     *Only if you have done Abandoned Hope (4242)

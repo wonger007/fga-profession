@@ -8,12 +8,12 @@
 
 step
     .goto Wetlands,49.67,18.23,0
-    >>|cRXP_WARN_The quests for The Stockade open between level 21 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
+    >>|cRXP_WARN_The quests for The Stockade, and those before them, open between level 21 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
-    .accept 303 >>Accept The Dark Iron War
+    .accept 303 >>Accept The Dark Iron War (level 22)
     .target Motley Garmason
 step
     .goto Wetlands,48.01,16.61
@@ -33,17 +33,17 @@ step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
     .turnin 303 >>Turn in The Dark Iron War
-    .accept 378 >>Accept The Fury Runs Deep
+    .accept 378 >>Accept The Fury Runs Deep (level 22)
     .target Motley Garmason
 step
     .goto Redridge Mountains,21.17,46.58
     >>Talk to |cRXP_FRIENDLY_Guard Berton|r
-    .accept 386 >>Accept What Comes Around...
+    .accept 386 >>Accept What Comes Around... (level 22)
     .target Guard Berton
 step
     .goto Duskwood,71.92,47.79
     >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r
-    .accept 377 >>Accept Crime and Punishment
+    .accept 377 >>Accept Crime and Punishment (level 22)
     .target Councilman Millstipe
 step
     .goto Westfall,42.50,71.70
@@ -56,7 +56,7 @@ step
 step
     .goto Stormwind City,76.42,63.67
     >>Talk to |cRXP_FRIENDLY_Nikova Raskol|r
-    .accept 388 >>Accept The Color of Blood
+    .accept 388 >>Accept The Color of Blood (level 22)
     .target Nikova Raskol
 step
     .goto Stormwind City,57.74,47.86
@@ -68,7 +68,7 @@ step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
     .turnin 389 >>Turn in Bazil Thredd
-    .accept 387 >>Accept Quell the Uprising
+    .accept 387 >>Accept Quell the Uprising (level 22)
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
 step

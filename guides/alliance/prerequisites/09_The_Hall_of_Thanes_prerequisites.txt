@@ -8,7 +8,7 @@
 
 step
     .goto Dun Morogh,77.36,61.31,0
-    >>|cRXP_WARN_The quests for The Hall of Thanes open between level 9 and 10. This guide picks them all up before you go in, so at level 10 one trip does the most|r
+    >>|cRXP_WARN_The quests for The Hall of Thanes, and those before them, open between level 9 and 10. This guide picks them all up before you go in, so at level 10 one trip does the most|r
     +Start collecting the quests
 step
     .goto Dun Morogh,77.36,61.31
@@ -27,12 +27,12 @@ step
 step
     .goto Ironforge,33.01,48.23
     >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
-    .accept 96394 >>Accept The Restless Dead
+    .accept 96394 >>Accept The Restless Dead (level 10)
     .target Afadra Dunwall
 step
     .goto Ironforge,32.18,44.50
     >>Talk to |cRXP_FRIENDLY_Thom Filch|r
-    .accept 96403 >>Accept Important Heirlooms
+    .accept 96403 >>Accept Important Heirlooms (level 10)
     .target Thom Filch
 step
     .goto Ironforge,27.63,47.83

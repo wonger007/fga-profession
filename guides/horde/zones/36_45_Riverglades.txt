@@ -139,7 +139,7 @@ step
 step
     .goto 2548,59.92,45.97
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
-    .accept 94974 >>Accept Key Ingredients
+    .accept 94974 >>Accept Key Ingredients (level 38)
     .target Kreza Darkthorn
     *Key Ingredients: a quest of Krol'dok Stronghold, done there or close by
     *Only if you have done Krol'dok Moulding (94973)
@@ -263,8 +263,8 @@ step
 step
     .goto 2548,70.73,28.09
     >>Talk to |cRXP_FRIENDLY_Na'zok|r
-    .accept 95162 >>Accept Paletusk Harvesting
-    .accept 95163 >>Accept Drive Them Back
+    .accept 95162 >>Accept Paletusk Harvesting (level 38)
+    .accept 95163 >>Accept Drive Them Back (level 38)
     .target Na'zok
 step
     .goto 2548,72.26,38.46
@@ -905,7 +905,7 @@ step
     .goto 2548,58.13,45.32
     >>Talk to |cRXP_FRIENDLY_Tan'jani|r
     .turnin 95992 >>Turn in WANTED: Ghostmaw
-    .accept 95033 >>Accept On the Other Side
+    .accept 95033 >>Accept On the Other Side (level 40)
     .target Tan'jani
     *On the Other Side: keep it, you turn it in when you go to Witch Doctor Uzer'i in Feralas
 step

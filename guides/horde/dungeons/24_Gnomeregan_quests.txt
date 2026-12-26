@@ -8,12 +8,12 @@
 
 step
     .goto Orgrimmar,75.99,25.41,0
-    >>|cRXP_WARN_The quests for Gnomeregan open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     +Start collecting the quests
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
-    .accept 2841 >>Accept Rig Wars
+    .accept 2841 >>Accept Rig Wars (level 25)
     .target Nogg
 step
     .goto Orgrimmar,75.49,25.36
@@ -54,14 +54,14 @@ step
     .mob Dark Iron Agent
     .collect 9326,1,2945
     .use 9326
-    .accept 2945 >>Accept Grime-Encrusted Ring
+    .accept 2945 >>Accept Grime-Encrusted Ring (level 28)
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .turnin 2945 >>Turn in Grime-Encrusted Ring
-    .accept 2949 >>Accept Return of the Ring
-    .accept 2951 >>Accept The Sparklematic 5200!
+    .accept 2949 >>Accept Return of the Ring (level 28)
+    .accept 2951 >>Accept The Sparklematic 5200! (level 25)
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -80,7 +80,7 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .turnin 2951 >>Turn in The Sparklematic 5200!
-    .accept 2952 >>Accept The Sparklematic 5200!
+    .accept 2952 >>Accept The Sparklematic 5200! (level 25)
     .turnin 2952 >>Turn in The Sparklematic 5200!
 step
     .goto Stranglethorn Vale,27.60,77.48

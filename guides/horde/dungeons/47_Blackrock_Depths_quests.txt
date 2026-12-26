@@ -8,7 +8,7 @@
 
 step
     .goto Mulgore,33.35,22.54,0
-    >>|cRXP_WARN_The quests for Blackrock Depths open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests
 step
@@ -112,22 +112,22 @@ step
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
-    .accept 4061 >>Accept The Rise of the Machines
+    .accept 4061 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
-    .accept 3906 >>Accept Disharmony of Flame
+    .accept 3906 >>Accept Disharmony of Flame (level 48)
     .target Thunderheart
 step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .accept 4136 >>Accept Ribbly Screwspigot
+    .accept 4136 >>Accept Ribbly Screwspigot (level 48)
     .target Yuka Screwspigot
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,62.77,34.99
@@ -164,39 +164,39 @@ step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
     .turnin 3906 >>Turn in Disharmony of Flame
-    .accept 3907 >>Accept Disharmony of Fire
+    .accept 3907 >>Accept Disharmony of Fire (level 48)
     .target Thunderheart
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
     .turnin 4061 >>Turn in The Rise of the Machines
-    .accept 4062 >>Accept The Rise of the Machines
+    .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4134 >>Accept Lost Thunderbrew Recipe
-    .accept 7201 >>Accept The Last Element
+    .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
+    .accept 7201 >>Accept The Last Element (level 48)
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,3.74,47.43
     >>Click |cRXP_PICK_WANTED|r
-    .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves
+    .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves (level 48)
 step
     .goto Badlands,5.96,47.73
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 3981 >>Accept Commander Gor'shak
+    .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin 4062 >>Turn in The Rise of the Machines
-    .accept 4063 >>Accept The Rise of the Machines
+    .accept 4063 >>Accept The Rise of the Machines (level 52)
     .target Lotwil Veriatus
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame
+    .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
@@ -210,14 +210,14 @@ step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .turnin 4022 >>Turn in A Taste of Flame
-    .accept 4024 >>Accept A Taste of Flame
+    .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,28.96,28.93
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
-    .accept 3801 >>Accept Dark Iron Legacy
+    .accept 3801 >>Accept Dark Iron Legacy (level 48)
     .turnin 3801 >>Turn in Dark Iron Legacy
-    .accept 3802 >>Accept Dark Iron Legacy
+    .accept 3802 >>Accept Dark Iron Legacy (level 48)
     .target Franclorn Forgewright
 step
     .goto Searing Gorge,34.80,85.30
@@ -230,19 +230,19 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r
     .turnin 3981 >>Turn in Commander Gor'shak
-    .accept 3982 >>Accept What Is Going On?
+    .accept 3982 >>Accept What Is Going On? (level 48)
     .target Commander Gor'shak
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
-    .accept 4201 >>Accept The Love Potion
+    .accept 4201 >>Accept The Love Potion (level 50)
     .target Mistress Nagmara
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
-    .accept 82062 >>Accept Ever After
+    .accept 82062 >>Accept Ever After (level 48)
     .turnin 82062 >>Turn in Ever After
     .target Rugged Traveler
 step
@@ -272,7 +272,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r
     .turnin 3982 >>Turn in What Is Going On?
-    .accept 4001 >>Accept What Is Going On?
+    .accept 4001 >>Accept What Is Going On? (level 48)
     .target Commander Gor'shak
 step
     .goto Searing Gorge,34.80,85.30
@@ -329,9 +329,9 @@ step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 4001 >>Turn in What Is Going On?
-    .accept 4002 >>Accept The Eastern Kingdoms
+    .accept 4002 >>Accept The Eastern Kingdoms (level 48)
     .turnin 4002 >>Turn in The Eastern Kingdoms
-    .accept 4003 >>Accept The Royal Rescue
+    .accept 4003 >>Accept The Royal Rescue (level 48)
     .target Thrall
 step
     .goto Azshara,50.04,81.70
@@ -348,7 +348,7 @@ step
 step
     .goto Badlands,3.94,46.73
     >>Click |cRXP_PICK_KILL ON SIGHT|r
-    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials
+    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials (level 50)
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
@@ -378,7 +378,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
     .turnin 4003 >>Turn in The Royal Rescue
-    .accept 4004 >>Accept The Princess Saved?
+    .accept 4004 >>Accept The Princess Saved? (level 48)
     .target Princess Moira Bronzebeard
 step
     .goto Searing Gorge,34.80,85.30
@@ -402,7 +402,7 @@ step
 step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r
-    .accept 4122 >>Accept Grark Lorkrub
+    .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
 step
     .goto Badlands,25.95,44.87
@@ -428,7 +428,7 @@ step
     .goto Burning Steppes,40.20,34.24
     >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
     .turnin 4122 >>Turn in Grark Lorkrub
-    .accept 4121 >>Accept Precarious Predicament
+    .accept 4121 >>Accept Precarious Predicament (level 52)
     .target Grark Lorkrub
 step
     .goto Burning Steppes,25.73,27.10,0
@@ -447,7 +447,7 @@ step
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 4132 >>Accept Operation: Death to Angerforge
+    .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
 step
     .goto Searing Gorge,34.80,85.30

@@ -154,7 +154,7 @@ step
 step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .accept 1424 >>Accept Pool of Tears
+    .accept 1424 >>Accept Pool of Tears (level 38)
     .target Fel'zerul
     *Pool of Tears: needed for quests in The Temple of Atal'Hakkar
 step
@@ -391,7 +391,7 @@ step
     .target Itharius
     .collect 10589,1,3374
     .use 10589
-    .accept 3374 >>Accept The Essence of Eranikus
+    .accept 3374 >>Accept The Essence of Eranikus (level 48)
     *Only if you have done The Essence of Eranikus (3373)
     .isQuestTurnedIn 3373
 step
@@ -408,7 +408,7 @@ step
 step
     .goto Swamp of Sorrows,13.67,71.72
     >>Talk to |cRXP_FRIENDLY_Itharius|r
-    .accept 3512 >>Accept In Eranikus' Own Words
+    .accept 3512 >>Accept In Eranikus' Own Words (level 48)
     .target Itharius
     *In Eranikus' Own Words: keep it, you turn it in when you go to Umbranse the Spiritspeaker in Winterspring
     .isQuestTurnedIn 3374

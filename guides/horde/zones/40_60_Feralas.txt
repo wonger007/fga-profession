@@ -280,8 +280,8 @@ step
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7003 >>Accept Zapped Giants
-    .accept 7721 >>Accept Fuel for the Zapping
+    .accept 7003 >>Accept Zapped Giants (level 45)
+    .accept 7721 >>Accept Fuel for the Zapping (level 45)
     .target Zorbin Fandazzle
 step
     .goto Feralas,42.10,38.61
@@ -559,28 +559,28 @@ step
     .mob Mushgog
     .collect 277558,1,99234
     .use 277558
-    .accept 99234 >>Accept Brawl at the Maul
+    .accept 99234 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,63.03,29.45
     >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
     .mob The Razza
     .collect 277556,1,97270
     .use 277556
-    .accept 97270 >>Accept Brawl at the Maul
+    .accept 97270 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,62.80,28.58
     >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
     .mob Skarr the Unbreakable
     .collect 277557,1,99233
     .use 277557
-    .accept 99233 >>Accept Brawl at the Maul
+    .accept 99233 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
     .turnin 97270 >>Turn in Brawl at the Maul
     .turnin 99233 >>Turn in Brawl at the Maul
     .turnin 99234 >>Turn in Brawl at the Maul
-    .accept 97271 >>Accept Maul or Nothing!
+    .accept 97271 >>Accept Maul or Nothing! (level 55)
     .target Griniblix the Spectator
 step
     .goto Feralas,62.99,30.93

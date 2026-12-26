@@ -7,6 +7,10 @@
 #displayname City of Dalaran (from level 25)
 
 step
+    .goto Hillsbrad Foothills,62.63,20.65,0
+    >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
+    +Start collecting the quests
+step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 96986 >>Accept The Grave Knight
@@ -14,8 +18,8 @@ step
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
-    .accept 544 >>Accept Prison Break In
-    .accept 93680 >>Accept Key to the City
+    .accept 544 >>Accept Prison Break In (level 30)
+    .accept 93680 >>Accept Key to the City (level 30)
     .target Magus Wordeen Voidglare
 step
     .goto Alterac Mountains,20.34,86.40
@@ -42,7 +46,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .turnin 544 >>Turn in Prison Break In
     .turnin 93680 >>Turn in Key to the City
-    .accept 545 >>Accept Dalaran Patrols
+    .accept 545 >>Accept Dalaran Patrols (level 30)
     .target Magus Wordeen Voidglare
 step
     .goto Alterac Mountains,25.10,57.50
@@ -56,7 +60,7 @@ step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .turnin 545 >>Turn in Dalaran Patrols
-    .accept 92434 >>Accept Blood in the Streets
+    .accept 92434 >>Accept Blood in the Streets (level 30)
     .target Magus Wordeen Voidglare
 step
     .goto Undercity,46.61,74.09

@@ -106,12 +106,12 @@ step
     .goto Thunder Bluff,70.14,29.52
     >>Talk to |cRXP_FRIENDLY_Rahauro|r
     .turnin -5724,1 >>Turn in Returning the Lost Satchel if you have it
-    .accept 5722 >>Accept Searching for the Lost Satchel
     .accept 5723 >>Accept Testing an Enemy's Strength
+    .accept 5722 >>Accept Searching for the Lost Satchel
     .target Rahauro
     *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
-    *Searching for the Lost Satchel: needed for quests in Ragefire Chasm
     *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
+    *Searching for the Lost Satchel: needed for quests in Ragefire Chasm
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
@@ -121,7 +121,7 @@ step
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .accept 1064 >>Accept Forsaken Aid
+    .accept 1064 >>Accept Forsaken Aid (level 13)
     .target Magatha Grimtotem
     *Only if you have done The Elder Crone (1063, starts in The Barrens)
     .isQuestTurnedIn 1063
@@ -146,7 +146,7 @@ step
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .accept 1065 >>Accept Journey to Tarren Mill
+    .accept 1065 >>Accept Journey to Tarren Mill (level 13)
     .target Apothecary Zamah
     *Journey to Tarren Mill: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
     .isQuestTurnedIn 1064
@@ -161,15 +161,9 @@ step
     .target Apothecary Zamah
     .isOnQuest 1067
 step
-    .goto Thunder Bluff,35.97,59.92
-    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
-    .accept 1102 >>Accept A Vengeful Fate
-    .target Auld Stonespire
-    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
-step
     .goto Thunder Bluff,44.33,58.76
     >>Talk to |cRXP_FRIENDLY_Bluff Runner Windstrider|r
-    .accept 742 >>Accept The Ashenvale Hunt
+    .accept 742 >>Accept The Ashenvale Hunt (level 20)
     .target Bluff Runner Windstrider
     *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
 step
@@ -187,7 +181,7 @@ step
 step
     .goto Thunder Bluff,54.97,51.41
     >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
-    .accept 1196 >>Accept The Sacred Flame
+    .accept 1196 >>Accept The Sacred Flame (level 20)
     .target Zangen Stonehoof
     *The Sacred Flame: keep it, you turn it in when you go to Rau Cliffrunner in Thousand Needles
     *Only if you have done The Sacred Flame (1195, starts in Thunder Bluff)
@@ -195,23 +189,18 @@ step
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin -6561,1 >>Turn in Blackfathom Villainy if you have it
     .turnin -95664,1 >>Turn in Elder Knowledge if you have it
     .target Bashana Runetotem
-    .isOnQuest 95664
+    .isOnQuest 6561,95664
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .accept 98823 >>Accept Earthen Echo
+    .accept 98823 >>Accept Earthen Echo (level 24)
     .target Bashana Runetotem
     *Earthen Echo: a quest of Excavation Site: Wetlands, done there or close by
     *Only if you have done Elder Knowledge (95664)
     .isQuestTurnedIn 95664
-step
-    .goto Thunder Bluff,71.06,34.19
-    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .turnin -6561,1 >>Turn in Blackfathom Villainy if you have it
-    .target Bashana Runetotem
-    .isOnQuest 6561
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
@@ -238,9 +227,25 @@ step
     .target Muln Earthfury
     .isOnQuest 98823
 step
+    .goto Thunder Bluff,35.97,59.92,0
+    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Thunder Bluff,35.97,59.92
+    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
+    .accept 1102 >>Accept A Vengeful Fate
+    .target Auld Stonespire
+    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker
+    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
+step
     .goto Thunder Bluff,34.40,46.87,0
-    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
-    .xp 35
+    >>|cRXP_WARN_The next quests are for level 44 and up. If you're lower, do another zone of your level first|r
+    .xp 44
 step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
@@ -263,13 +268,13 @@ step
 step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 2965 >>Accept Portents of Uldum
+    .accept 2965 >>Accept Portents of Uldum (level 45)
     .target Sage Truthseeker
     .isQuestTurnedIn 2440
 step
     .goto Thunder Bluff,45.81,64.71
     >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
-    .accept 3762 >>Accept Assisting Arch Druid Runetotem
+    .accept 3762 >>Accept Assisting Arch Druid Runetotem (level 47)
     .target Innkeeper Pala
 step
     .goto Thunder Bluff,69.85,30.91
@@ -280,19 +285,13 @@ step
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
-    .target Nara Wildmane
-    .isOnQuest 92346
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
     .turnin 2965 >>Turn in Portents of Uldum
     .target Nara Wildmane
     .isOnQuest 2965
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .accept 2966 >>Accept Seeing What Happens
+    .accept 2966 >>Accept Seeing What Happens (level 45)
     .target Nara Wildmane
     *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
     .isQuestTurnedIn 2965
@@ -305,10 +304,16 @@ step
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .accept 2968 >>Accept A Future Task
+    .accept 2968 >>Accept A Future Task (level 45)
     .target Nara Wildmane
     *Only if you have done Return to Thunder Bluff (2967, starts in Tanaris)
     .isQuestTurnedIn 2967
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
+    .target Nara Wildmane
+    .isOnQuest 92346
 step
     .goto Thunder Bluff,77.46,21.97
     >>Talk to |cRXP_FRIENDLY_Ghede|r
@@ -318,14 +323,14 @@ step
 step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
     .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
+    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
     .target Arch Druid Hamuul Runetotem
 step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .accept 3782 >>Accept Morrowgrain Research
+    .accept 3782 >>Accept Morrowgrain Research (level 47)
     .target Arch Druid Hamuul Runetotem
     *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
     .isQuestTurnedIn 3761
@@ -338,7 +343,7 @@ step
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .accept 3786 >>Accept Morrowgrain Research
+    .accept 3786 >>Accept Morrowgrain Research (level 47)
     .target Bashana Runetotem
     .isQuestTurnedIn 3782
 step
@@ -358,9 +363,3 @@ step
     .turnin 2968 >>Turn in A Future Task
     .target Sage Truthseeker
     .isOnQuest 2968
-step << Orc/Skyborne/Tauren/Troll
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
-    .target Sage Truthseeker
-    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group

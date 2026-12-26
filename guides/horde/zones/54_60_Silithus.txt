@@ -73,29 +73,14 @@ step
     .accept 8284 >>Accept The Twilight Mystery
     .target Geologist Larksbane
 step
-    .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
-    .accept 8320 >>Accept Twilight Geolords
-    .target Huum Wildmane
-step
-    .goto Silithus,48.57,37.78
-    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
-    .accept 8318 >>Accept Secret Communication
-    .target Bor Wildmane
-step
     .goto Silithus,49.20,34.18
     >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
-    .accept 8304 >>Accept Dearest Natalia
+    .accept 8304 >>Accept Dearest Natalia (level 58)
     .target Commander Mar'alith
 step
     .goto Silithus,24.10,9.70
     >>Open |cRXP_PICK_Twilight Tablet Fragment|r. Loot |cRXP_LOOT_Twilight Tablet Fragment|r (The Twilight Mystery)
     .complete 8284,1
-step
-    .goto Silithus,26.36,34.05
-    >>Kill |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
-    .complete 8320,1
-    .mob Twilight Geolord
 step
     .goto Silithus,33.03,43.96
     >>Kill |cRXP_ENEMY_Dredge Crusher|r (Stepping Up Security)
@@ -109,7 +94,7 @@ step
     .mob Hive'Zora Hive Sister
     .collect 20461,1,8308
     .use 20461
-    .accept 8308 >>Accept Brann Bronzebeard's Lost Letter
+    .accept 8308 >>Accept Brann Bronzebeard's Lost Letter (level 58)
 step
     .goto Silithus,35.38,70.92
     >>Kill |cRXP_ENEMY_Stonelash Flayer|r. Loot |cRXP_LOOT_Stonelash Flayer Stinger|r (Noggle's Last Hope)
@@ -141,10 +126,15 @@ step
     .complete 8278,2
     .mob Stonelash Pincer
 step
+    .goto Silithus,48.57,37.78
+    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
+    .accept 8318 >>Accept Secret Communication (level 57)
+    .target Bor Wildmane
+step
     .goto Silithus,49.20,34.18
     >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
     .turnin 8304 >>Turn in Dearest Natalia
-    .accept 8306 >>Accept Into The Maw of Madness
+    .accept 8306 >>Accept Into The Maw of Madness (level 58)
     .target Commander Mar'alith
 step
     .goto Silithus,49.20,34.18,0
@@ -180,7 +170,7 @@ step
 step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
-    .accept 8309 >>Accept Glyph Chasing
+    .accept 8309 >>Accept Glyph Chasing (level 58)
     .target Rutgar Glyphshaper
 step
     .goto Silithus,40.81,88.86,0
@@ -189,7 +179,7 @@ step
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
-    .accept 8310 >>Accept Breaking the Code
+    .accept 8310 >>Accept Breaking the Code (level 58)
     .target Frankal Stonebridge
 step
     .goto Silithus,44.56,91.38
@@ -220,6 +210,18 @@ step
     .mob Tortured Sentinel
     .mob Tortured Druid
     .isOnQuest 1125
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .turnin 1125 >>Turn in The Spirits of Southwind
+    .target Layo Starstrike
+    .isOnQuest 1125
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .accept 1126 >>Accept Hive in the Tower
+    .target Layo Starstrike
+    .isQuestTurnedIn 1125
 step
     .goto Silithus,50.87,26.76
     >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r (Glyph Chasing)
@@ -271,7 +273,7 @@ step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
     .turnin 8309 >>Turn in Glyph Chasing
-    .accept 8314 >>Accept Unraveling the Mystery
+    .accept 8314 >>Accept Unraveling the Mystery (level 58)
     .target Rutgar Glyphshaper
 step
     .goto Silithus,67.19,69.76
@@ -281,17 +283,22 @@ step
     .accept 8323 >>Accept True Believers
     .target Hermit Ortell
 step
+    .goto Silithus,60.20,52.60
+    >>Kill |cRXP_ENEMY_Hive'Ashi Ambusher|r. Loot |cRXP_LOOT_Encrusted Silithid Object|r (Hive in the Tower)
+    .complete 1126,1
+    .mob Hive'Ashi Ambusher
+    .isOnQuest 1126
+step
+    .goto Silithus,51.63,38.50
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
+    .turnin 8282 >>Turn in Noggle's Lost Satchel
+    .target Noggle Ficklespragg
+step
     .goto Silithus,49.67,37.46
     >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
     .turnin 8314 >>Turn in Unraveling the Mystery
-    .accept 8315 >>Accept The Calling
+    .accept 8315 >>Accept The Calling (level 58)
     .target Geologist Larksbane
-step
-    .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
-    .turnin 8320 >>Turn in Twilight Geolords
-    .accept 8321 >>Accept Vyral the Vile
-    .target Huum Wildmane
 step
     .goto Silithus,48.57,37.78
     >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
@@ -317,20 +324,16 @@ step
 step
     .goto Silithus,81.87,18.93
     >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
-    .turnin 1125 >>Turn in The Spirits of Southwind
+    .turnin 1126 >>Turn in Hive in the Tower
     .target Layo Starstrike
-    .isOnQuest 1125
+    .isOnQuest 1126
 step
     .goto Silithus,81.87,18.93
     >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
-    .accept 1126 >>Accept Hive in the Tower
+    .accept 6844 >>Accept Umber, Archivist
     .target Layo Starstrike
-    .isQuestTurnedIn 1125
-step
-    .goto Silithus,72.39,15.58
-    >>Kill |cRXP_ENEMY_Vyral the Vile|r. Loot |cRXP_LOOT_Vyral's Signet Ring|r (Vyral the Vile)
-    .complete 8321,1
-    .mob Vyral the Vile
+    *Umber, Archivist: keep it, you turn it in when you go to Umber in Moonglade
+    .isQuestTurnedIn 1126
 step
     .goto Silithus,50.75,33.65
     >>Talk to |cRXP_FRIENDLY_Vish Kozus|r
@@ -342,36 +345,37 @@ step
     .turnin 8287 >>Turn in A Terrible Purpose
     .target Commander Mar'alith
 step
-    .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
-    .turnin 8321 >>Turn in Vyral the Vile
-    .target Huum Wildmane
-step
     .goto Silithus,49.67,37.46
     >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
     .turnin 8315 >>Turn in The Calling
     .target Geologist Larksbane
 step
-    .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
-    .turnin 8282 >>Turn in Noggle's Lost Satchel
-    .target Noggle Ficklespragg
+    .goto Silithus,48.62,37.87,0
+    >>|cRXP_WARN_The next quests are for level 60 and up. If you're lower, do another zone of your level first|r
+    .xp 60
 step
-    .goto Silithus,60.20,52.60
-    >>Kill |cRXP_ENEMY_Hive'Ashi Ambusher|r. Loot |cRXP_LOOT_Encrusted Silithid Object|r (Hive in the Tower)
-    .complete 1126,1
-    .mob Hive'Ashi Ambusher
-    .isOnQuest 1126
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .accept 8320 >>Accept Twilight Geolords
+    .target Huum Wildmane
 step
-    .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
-    .turnin 1126 >>Turn in Hive in the Tower
-    .target Layo Starstrike
-    .isOnQuest 1126
+    .goto Silithus,39.55,42.86
+    >>Kill |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
+    .complete 8320,1
+    .mob Twilight Geolord
 step
-    .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
-    .accept 6844 >>Accept Umber, Archivist
-    .target Layo Starstrike
-    *Umber, Archivist: keep it, you turn it in when you go to Umber in Moonglade
-    .isQuestTurnedIn 1126
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .turnin 8320 >>Turn in Twilight Geolords
+    .accept 8321 >>Accept Vyral the Vile
+    .target Huum Wildmane
+step
+    .goto Silithus,72.39,15.58
+    >>Kill |cRXP_ENEMY_Vyral the Vile|r. Loot |cRXP_LOOT_Vyral's Signet Ring|r (Vyral the Vile)
+    .complete 8321,1
+    .mob Vyral the Vile
+step
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .turnin 8321 >>Turn in Vyral the Vile
+    .target Huum Wildmane

@@ -8,12 +8,12 @@
 
 step
     .goto Azshara,42.40,42.62,0
-    >>|cRXP_WARN_The quests for Blackmaw Hold open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackmaw Hold, and those before them, open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
     +Start collecting the quests
 step << Paladin
     .goto Tirisfal Glades,17.58,67.60
     >>Talk to |cRXP_FRIENDLY_Knight of Mourning|r
-    .accept 99187 >>Accept The Reliquary of Tyr << Paladin
+    .accept 99187 >>Accept The Reliquary of Tyr (level 50) << Paladin
     .target Knight of Mourning
 step
     .goto Azshara,42.40,42.62
@@ -24,7 +24,7 @@ step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r
     .accept 86746 >>Accept The Legashi Threat
-    .accept 97327 >>Accept Blackmaw Pouches
+    .accept 97327 >>Accept Blackmaw Pouches (level 55)
     .target Ekkal
 step
     .goto Azshara,57.79,21.17
@@ -120,7 +120,7 @@ step
 step
     .goto Mulgore,33.40,22.58
     >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
-    .accept 97198 >>Accept Blackmaw Magic
+    .accept 97198 >>Accept Blackmaw Magic (level 52)
     .target Muln Earthfury
 step
     .goto Felwood,65.18,2.68

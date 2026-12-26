@@ -8,7 +8,7 @@
 
 step
     .goto Mulgore,33.35,22.54,0
-    >>|cRXP_WARN_The quests for Blackrock Depths open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests
 step
@@ -19,12 +19,12 @@ step
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
-    .accept 3906 >>Accept Disharmony of Flame
+    .accept 3906 >>Accept Disharmony of Flame (level 48)
     .target Thunderheart
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
-    .accept 4061 >>Accept The Rise of the Machines
+    .accept 4061 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
 step
     .goto Searing Gorge,39.06,38.99
@@ -147,9 +147,9 @@ step
 step
     .goto Burning Steppes,28.96,28.93
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
-    .accept 3801 >>Accept Dark Iron Legacy
+    .accept 3801 >>Accept Dark Iron Legacy (level 48)
     .turnin 3801 >>Turn in Dark Iron Legacy
-    .accept 3802 >>Accept Dark Iron Legacy
+    .accept 3802 >>Accept Dark Iron Legacy (level 48)
     .target Franclorn Forgewright
 step
     .goto Burning Steppes,62.77,34.99
@@ -160,17 +160,17 @@ step
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .accept 4136 >>Accept Ribbly Screwspigot
+    .accept 4136 >>Accept Ribbly Screwspigot (level 48)
     .target Yuka Screwspigot
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame
+    .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
@@ -184,40 +184,40 @@ step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .turnin 4022 >>Turn in A Taste of Flame
-    .accept 4024 >>Accept A Taste of Flame
+    .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
     .turnin 3906 >>Turn in Disharmony of Flame
-    .accept 3907 >>Accept Disharmony of Fire
+    .accept 3907 >>Accept Disharmony of Fire (level 48)
     .target Thunderheart
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
     .turnin 4061 >>Turn in The Rise of the Machines
-    .accept 4062 >>Accept The Rise of the Machines
+    .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4134 >>Accept Lost Thunderbrew Recipe
-    .accept 7201 >>Accept The Last Element
+    .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
+    .accept 7201 >>Accept The Last Element (level 48)
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,3.74,47.43
     >>Click |cRXP_PICK_WANTED|r
-    .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves
+    .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves (level 48)
 step
     .goto Badlands,5.96,47.73
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 3981 >>Accept Commander Gor'shak
+    .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin 4062 >>Turn in The Rise of the Machines
-    .accept 4063 >>Accept The Rise of the Machines
+    .accept 4063 >>Accept The Rise of the Machines (level 52)
     .target Lotwil Veriatus
 step
     .goto Searing Gorge,34.80,85.30

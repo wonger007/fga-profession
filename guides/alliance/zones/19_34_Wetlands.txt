@@ -148,7 +148,7 @@ step
     .goto Wetlands,11.50,52.17
     >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
     .turnin -98461,1 >>Turn in Unrequited Love if you have it
-    .accept 305 >>Accept In Search of the Excavation Team
+    .accept 305 >>Accept In Search of the Excavation Team (level 21)
     .target Tarrel Rockweaver
 step
     .goto Wetlands,16.94,39.92
@@ -161,7 +161,7 @@ step
 step
     .goto Wetlands,38.18,50.89
     >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
-    .accept 294 >>Accept Ormer's Revenge
+    .accept 294 >>Accept Ormer's Revenge (level 22)
     .target Ormer Ironbraid
 step
     .goto Wetlands,38.86,52.21
@@ -172,7 +172,7 @@ step
     .goto Wetlands,38.91,52.34
     >>Talk to |cRXP_FRIENDLY_Merrin Rockweaver|r
     .turnin 305 >>Turn in In Search of the Excavation Team
-    .accept 306 >>Accept In Search of the Excavation Team
+    .accept 306 >>Accept In Search of the Excavation Team (level 21)
     .target Merrin Rockweaver
 step
     .goto Wetlands,49.26,60.37
@@ -462,7 +462,7 @@ step
 step
     .goto Wetlands,10.85,55.90
     >>Talk to |cRXP_FRIENDLY_Harlo Barnaby|r
-    .accept 472 >>Accept Fall of Dun Modr
+    .accept 472 >>Accept Fall of Dun Modr (level 25)
     .target Harlo Barnaby
 step
     .goto Wetlands,10.90,59.64
@@ -487,7 +487,7 @@ step
 step
     .goto Wetlands,45.67,16.68
     >>Talk to |cRXP_FRIENDLY_Renegade Fire Elemental|r
-    .accept 87491 >>Accept Spark of Freedom
+    .accept 87491 >>Accept Spark of Freedom (level 25)
     .target Renegade Fire Elemental
 step
     .goto Wetlands,49.67,18.23
@@ -812,7 +812,7 @@ step
     .goto Wetlands,10.80,60.40
     >>Talk to |cRXP_FRIENDLY_Vincent Hyal|r
     .turnin -1301,1 >>Turn in James Hyal if you have it
-    .accept 1302 >>Accept James Hyal
+    .accept 1302 >>Accept James Hyal (level 30)
     .target Vincent Hyal
     *James Hyal: keep it, you turn it in when you go to Clerk Lendry in Dustwallow Marsh
 step
@@ -862,7 +862,7 @@ step
 step
     .goto Wetlands,9.96,57.96
     >>Talk to |cRXP_FRIENDLY_Red Jack Flint|r
-    .accept 1132 >>Accept Fiora Longears
+    .accept 1132 >>Accept Fiora Longears (level 30)
     .target Red Jack Flint
     *Fiora Longears: keep it, you turn it in when you go to Fiora Longears in Dustwallow Marsh
 step

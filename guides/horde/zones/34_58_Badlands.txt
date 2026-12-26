@@ -19,8 +19,8 @@ step
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .accept 713 >>Accept Coolant Heads Prevail
-    .accept 710 >>Accept Study of the Elements: Rock
+    .accept 713 >>Accept Coolant Heads Prevail (level 35)
+    .accept 710 >>Accept Study of the Elements: Rock (level 35)
     .target Lotwil Veriatus
 step
     .goto Badlands,25.95,44.87,0
@@ -30,7 +30,7 @@ step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin 713 >>Turn in Coolant Heads Prevail
-    .accept 714 >>Accept Gyro... What?
+    .accept 714 >>Accept Gyro... What? (level 35)
     .target Lotwil Veriatus
 step
     .goto Badlands,25.95,44.87,0
@@ -44,7 +44,7 @@ step
 step
     .goto Badlands,25.82,44.24
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
-    .accept 715 >>Accept Liquid Stone
+    .accept 715 >>Accept Liquid Stone (level 35)
     .target Lucien Tosselwrench
 step
     .goto Badlands,25.82,44.24,0
@@ -125,7 +125,7 @@ step
     .mob Malevolent Mirage
     .collect 278744,1,97821
     .use 278744
-    .accept 97821 >>Accept Mirage Mirror
+    .accept 97821 >>Accept Mirage Mirror (level 37)
 step
     .goto Badlands,25.95,44.87,0
     >>You already carry |cRXP_LOOT_Mirage Mirror|r (Mirage Mirror)
@@ -159,7 +159,7 @@ step
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
-    .accept 2338 >>Accept Translating the Journal
+    .accept 2338 >>Accept Translating the Journal (level 37)
     .target Jarkal Mossmeld
     *Translating the Journal: needed for quests in Uldaman
     *Only if you have done Translating the Journal (2318)
@@ -462,7 +462,7 @@ step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
     .turnin -4133,1 >>Turn in Vivian Lagrave if you have it
-    .accept 4134 >>Accept Lost Thunderbrew Recipe
+    .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
     .target Shadowmage Vivian Lagrave
     *Lost Thunderbrew Recipe: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
@@ -474,7 +474,7 @@ step
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
-    .accept 4062 >>Accept The Rise of the Machines
+    .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
     *The Rise of the Machines: needed for quests in Blackrock Depths
     *Only if you have done The Rise of the Machines (4061, starts in Badlands)
@@ -500,7 +500,7 @@ step
 step
     .goto Badlands,3.94,46.73
     >>Click |cRXP_PICK_KILL ON SIGHT|r
-    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials
+    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials (level 50)
     *KILL ON SIGHT: High Ranking Dark Iron Officials: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4081
 step

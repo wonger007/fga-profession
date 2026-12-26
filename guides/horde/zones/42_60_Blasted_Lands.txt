@@ -20,15 +20,15 @@ step
 step
     .goto Blasted Lands,50.55,14.20
     >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
-    .accept 2581 >>Accept Snickerfang Jowls
-    .accept 2583 >>Accept A Boar's Vitality
-    .accept 2585 >>Accept The Decisive Striker
+    .accept 2581 >>Accept Snickerfang Jowls (level 45)
+    .accept 2583 >>Accept A Boar's Vitality (level 45)
+    .accept 2585 >>Accept The Decisive Striker (level 45)
     .target Bloodmage Drazial
 step
     .goto Blasted Lands,50.64,14.30
     >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
-    .accept 2601 >>Accept The Basilisk's Bite
-    .accept 2603 >>Accept Vulture's Vigor
+    .accept 2601 >>Accept The Basilisk's Bite (level 45)
+    .accept 2603 >>Accept Vulture's Vigor (level 45)
     .target Bloodmage Lynnore
 step
     .goto Blasted Lands,46.80,19.40

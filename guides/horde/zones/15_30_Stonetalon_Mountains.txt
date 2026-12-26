@@ -103,7 +103,7 @@ step
 step
     .goto Stonetalon Mountains,73.25,94.89
     >>Talk to |cRXP_FRIENDLY_Darn Talongrip|r
-    .accept 6542 >>Accept Report to Kadrak
+    .accept 6542 >>Accept Report to Kadrak (level 17)
     .target Darn Talongrip
     *Report to Kadrak: keep it, you turn it in when you go to Kadrak in The Barrens
 step

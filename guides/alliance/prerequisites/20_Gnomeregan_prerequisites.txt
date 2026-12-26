@@ -8,7 +8,7 @@
 
 step
     .goto Stormwind City,51.05,48.39,0
-    >>|cRXP_WARN_The quests for Gnomeregan open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stormwind City,51.05,48.39
@@ -23,17 +23,17 @@ step
 step
     .goto Ironforge,67.92,46.10
     >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .accept 2924 >>Accept Essential Artificials
+    .accept 2924 >>Accept Essential Artificials (level 24)
     .target Klockmort Spannerspan
 step
     .goto Ironforge,69.83,48.10
     >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .accept 2930 >>Accept Data Rescue
+    .accept 2930 >>Accept Data Rescue (level 25)
     .target Master Mechanic Castpipe
 step
     .goto Ironforge,68.75,48.97
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
-    .accept 2929 >>Accept The Grand Betrayal
+    .accept 2929 >>Accept The Grand Betrayal (level 25)
     .target High Tinker Mekkatorque
 step
     .goto Ironforge,69.55,50.33

@@ -25,7 +25,7 @@ step
     .mob Lost One Fisherman
     .collect 4614,1,635
     .use 4614
-    .accept 635 >>Accept Crystal in the Mountains
+    .accept 635 >>Accept Crystal in the Mountains (level 30)
 step
     .goto Arathi Highlands,43.24,92.64
     >>Talk to |cRXP_FRIENDLY_Foggy MacKreel|r
@@ -52,7 +52,7 @@ step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
     .turnin -634,1 >>Turn in Plea to the Alliance if you have it
-    .accept 681 >>Accept Northfold Manor
+    .accept 681 >>Accept Northfold Manor (level 30)
     .target Captain Nials
 step
     .goto Arathi Highlands,30.97,29.79
@@ -93,7 +93,7 @@ step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
     .accept 682 >>Accept Stromgarde Badges
-    .accept 95315 >>Accept The Riverglades Report
+    .accept 95315 >>Accept The Riverglades Report (level 36)
     .target Captain Nials
     *The Riverglades Report: keep it, you turn it in when you go to Demar Brant in Riverglades
 step
@@ -252,7 +252,7 @@ step
 step
     .goto Arathi Highlands,31.78,82.68
     >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
-    .accept 663 >>Accept Land Ho!
+    .accept 663 >>Accept Land Ho! (level 35)
     .target Lolo the Lookout
 step
     .goto Arathi Highlands,32.28,81.38

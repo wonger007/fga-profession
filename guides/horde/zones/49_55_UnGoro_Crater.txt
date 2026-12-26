@@ -330,7 +330,7 @@ step
 step
     .goto Un'Goro Crater,43.89,7.24
     >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
-    .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards
+    .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards (level 55)
     .target Hol'anyee Marshal
     *Hol'anyee's Big Book of Big Lizards: keep it, you turn it in when you go to Tiala Whitemane in Mount Hyjal
 step

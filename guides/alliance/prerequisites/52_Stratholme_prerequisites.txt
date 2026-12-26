@@ -8,40 +8,40 @@
 
 step
     .goto Stranglethorn Vale,28.52,75.86,0
-    >>|cRXP_WARN_The quests for Stratholme open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,28.52,75.86
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
-    .accept 83934 >>Accept Show Me the Money!
+    .accept 83934 >>Accept Show Me the Money! (level 55)
     .target Pix Xizzix
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .accept 7638 >>Accept Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
+    .accept 7638 >>Accept Lord Grayson Shadowbreaker (level 60) << Dwarf Paladin/Human Paladin
     .target Duthorian Rall
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
     .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
-    .accept 7637 >>Accept Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
+    .accept 7637 >>Accept Emphasis on Sacrifice (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,24.73,8.16
     >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
     .turnin 7637 >>Turn in Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
-    .accept 7639 >>Accept To Show Due Judgment << Dwarf Paladin/Human Paladin
+    .accept 7639 >>Accept To Show Due Judgment (level 60) << Dwarf Paladin/Human Paladin
     .target High Priest Rohan
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
     .turnin 7639 >>Turn in To Show Due Judgment << Dwarf Paladin/Human Paladin
-    .accept 7640 >>Accept Exorcising Terrordale << Dwarf Paladin/Human Paladin
+    .accept 7640 >>Accept Exorcising Terrordale (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
-    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
+    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
@@ -57,7 +57,7 @@ step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .turnin 5382 >>Turn in Doctor Theolen Krastinov, the Butcher
-    .accept 5515 >>Accept Krastinov's Bag of Horrors
+    .accept 5515 >>Accept Krastinov's Bag of Horrors (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
@@ -69,7 +69,7 @@ step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .turnin 5515 >>Turn in Krastinov's Bag of Horrors
-    .accept 5384 >>Accept Kirtonos the Herald
+    .accept 5384 >>Accept Kirtonos the Herald (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
@@ -86,7 +86,7 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5461 >>Accept The Human, Ras Frostwhisper
+    .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
     .goto Eastern Plaguelands,5.16,35.57
@@ -113,12 +113,12 @@ step
 step
     .goto Eastern Plaguelands,69.93,53.72
     >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
-    .accept 5281 >>Accept The Restless Souls
+    .accept 5281 >>Accept The Restless Souls (level 55)
     .target Caretaker Alen
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
-    .accept 84318 >>Accept Oi! << Paladin
+    .accept 84318 >>Accept Oi! (level 54) << Paladin
     .target Orthas
 step << Paladin
     .goto Eastern Plaguelands,53.47,58.58
@@ -128,7 +128,7 @@ step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84318 >>Turn in Oi! << Paladin
-    .accept 84319 >>Accept Oh No Ye Don't! << Paladin
+    .accept 84319 >>Accept Oh No Ye Don't! (level 54) << Paladin
     .target Orthas
 step
     .goto Eastern Plaguelands,47.07,65.34
@@ -174,7 +174,7 @@ step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r
     .turnin 5281 >>Turn in The Restless Souls
-    .accept 5282 >>Accept The Restless Souls
+    .accept 5282 >>Accept The Restless Souls (level 55)
     .target Egan
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,11.23,21.10
@@ -200,21 +200,21 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98979 >>Accept The Weight of the World << Paladin/Rogue/Priest
-    .accept 98981 >>Accept The Weight of the World << Warrior/Shaman/Warlock
-    .accept 99004 >>Accept The Weight of the World << Hunter/Mage/Druid
+    .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
+    .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
+    .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
     .target Loren Ravenlock
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
     .turnin 7640 >>Turn in Exorcising Terrordale << Dwarf Paladin/Human Paladin
-    .accept 7641 >>Accept The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
+    .accept 7641 >>Accept The Work of Grimand Elmore (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r
     .turnin 7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
-    .accept 7642 >>Accept Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 7642 >>Accept Collection of Goods (level 60) << Human Paladin/Dwarf Paladin
     .target Grimand Elmore
 step << Dwarf Paladin/Human Paladin
     .goto Arathi Highlands,29.30,64.90,0
@@ -238,35 +238,35 @@ step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
-    .accept 5462 >>Accept The Dying, Ras Frostwhisper
+    .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
-    .accept 84330 >>Accept A Wee Bit O' Necromancy << Paladin
+    .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
     .target Orthas
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .accept 5251 >>Accept The Archivist
+    .accept 5251 >>Accept The Archivist (level 55)
     .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5212 >>Accept The Flesh Does Not Lie
+    .accept 5212 >>Accept The Flesh Does Not Lie (level 55)
     .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin 5462 >>Turn in The Dying, Ras Frostwhisper
-    .accept 5243 >>Accept Houses of the Holy
-    .accept 5463 >>Accept Menethil's Gift
+    .accept 5243 >>Accept Houses of the Holy (level 55)
+    .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .accept 5214 >>Accept The Great Ezra Grimm
+    .accept 5214 >>Accept The Great Ezra Grimm (level 55)
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,26.52,10.36

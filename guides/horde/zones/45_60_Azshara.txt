@@ -274,7 +274,7 @@ step
     .mob Cliff Walker
     .collect 246888,1,91607
     .use 246888
-    .accept 91607 >>Accept Pay Dirt!
+    .accept 91607 >>Accept Pay Dirt! (level 50)
 step
     .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
@@ -514,7 +514,7 @@ step
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .accept 91877 >>Accept Demon Hunter's Hunter
+    .accept 91877 >>Accept Demon Hunter's Hunter (level 55)
     .target Loramus Thalipedes
     *Demon Hunter's Hunter: keep it, you turn it in when you go to Maerion Thaelemaches in Mount Hyjal
 step

@@ -87,7 +87,7 @@ step
 step
     .goto Eastern Plaguelands,4.04,32.99
     >>Click |cRXP_PICK_Argent Wayfinder|r
-    .accept 8152 >>Accept Rapid Escape
+    .accept 8152 >>Accept Rapid Escape (level 53)
     *Only if you have done River Ends (7790, starts in Western Plaguelands)
     .isQuestTurnedIn 7790
 step
@@ -127,13 +127,13 @@ step
 step
     .goto Eastern Plaguelands,70.88,48.21
     >>Talk to |cRXP_FRIENDLY_Argent Medic|r
-    .accept 97986 >>Accept Argent Arbiter
+    .accept 97986 >>Accept Argent Arbiter (level 53)
     .target Argent Medic
     .isQuestTurnedIn 8152
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .accept 6026 >>Accept That's Asking A Lot
+    .accept 6026 >>Accept That's Asking A Lot (level 54)
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,70.88,48.43,0
@@ -149,7 +149,7 @@ step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
     .turnin 6026 >>Turn in That's Asking A Lot
-    .accept 6041 >>Accept When Smokey Sings, I Get Violent
+    .accept 6041 >>Accept When Smokey Sings, I Get Violent (level 54)
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,71.70,50.04
@@ -194,7 +194,7 @@ step
 step
     .goto Eastern Plaguelands,40.52,35.35
     >>Talk to |cRXP_FRIENDLY_Argent Medic|r
-    .accept 98109 >>Accept Bleeding Edge
+    .accept 98109 >>Accept Bleeding Edge (level 53)
     .target Argent Medic
     .isQuestTurnedIn 97986
 step
@@ -269,7 +269,7 @@ step
 step
     .goto Eastern Plaguelands,46.49,16.03
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
-    .accept 5246 >>Accept Fragments of the Past
+    .accept 5246 >>Accept Fragments of the Past (level 53)
     .target Aurora Skycaller
     *Only if you have done Troubled Spirits of Kel'Theril (5245, starts in Winterspring)
     .isQuestTurnedIn 5245
@@ -282,7 +282,7 @@ step
 step
     .goto Eastern Plaguelands,50.92,11.48
     >>Talk to |cRXP_FRIENDLY_Adon|r
-    .accept 97987 >>Accept Stormwind's High Order
+    .accept 97987 >>Accept Stormwind's High Order (level 53)
     .target Adon
     *Stormwind's High Order: keep it, you turn it in when you go to Saera Wirraway in Stormwind City
     .isQuestTurnedIn 98109
@@ -306,7 +306,7 @@ step
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5529 >>Accept Plagued Hatchlings
+    .accept 5529 >>Accept Plagued Hatchlings (level 55)
     .target Betina Bigglezink
     *Plagued Hatchlings: done inside Scholomance. Pick it up now, finish it with a group
 step

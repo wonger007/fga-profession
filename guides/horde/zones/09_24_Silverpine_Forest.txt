@@ -24,13 +24,13 @@ step << Undead
     .goto Silverpine Forest,43.42,41.68
     >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r
     .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
-    .accept 6321 >>Accept Supplying the Sepulcher << Undead
+    .accept 6321 >>Accept Supplying the Sepulcher (level 10) << Undead
     .target Deathguard Podrig
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .accept 437 >>Accept The Dead Fields
-    .accept 428 >>Accept Lost Deathstalkers
+    .accept 437 >>Accept The Dead Fields (level 10)
+    .accept 428 >>Accept Lost Deathstalkers (level 10)
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,44.20,39.81
@@ -40,20 +40,20 @@ step
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .accept 477 >>Accept Border Crossings
+    .accept 477 >>Accept Border Crossings (level 10)
     .target Shadow Priest Allister
 step << Undead
     .goto Silverpine Forest,45.62,42.60
     >>Talk to |cRXP_FRIENDLY_Karos Razok|r
     .turnin 6321 >>Turn in Supplying the Sepulcher << Undead
-    .accept 6323 >>Accept Ride to the Undercity << Undead
+    .accept 6323 >>Accept Ride to the Undercity (level 10) << Undead
     .target Karos Razok
     *Ride to the Undercity: keep it, you turn it in when you go to Gordon Wendham in Undercity
 step
     .goto Silverpine Forest,49.89,60.33
     >>Click |cRXP_PICK_Dalaran Crate|r
     .turnin 477 >>Turn in Border Crossings
-    .accept 478 >>Accept Maps and Runes
+    .accept 478 >>Accept Maps and Runes (level 10)
 step
     .goto Silverpine Forest,54.53,23.78
     >>Kill |cRXP_ENEMY_Moonrage Whitescalp|r (Prove Your Worth)
@@ -62,7 +62,7 @@ step
 step
     .goto Silverpine Forest,56.18,9.18
     >>Talk to |cRXP_FRIENDLY_Deathstalker Erland|r
-    .accept 435 >>Accept Escorting Erland
+    .accept 435 >>Accept Escorting Erland (level 10)
     .target Deathstalker Erland
 step
     .goto Silverpine Forest,54.37,13.38
@@ -73,8 +73,8 @@ step
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
     .turnin 428 >>Turn in Lost Deathstalkers
     .turnin 435 >>Turn in Escorting Erland
-    .accept 429 >>Accept Wild Hearts
-    .accept 449 >>Accept The Deathstalkers' Report
+    .accept 429 >>Accept Wild Hearts (level 10)
+    .accept 449 >>Accept The Deathstalkers' Report (level 10)
     .target Rane Yorick
 step
     .goto Silverpine Forest,50.41,18.50
@@ -104,27 +104,27 @@ step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
     .turnin 478 >>Turn in Maps and Runes
-    .accept 481 >>Accept Dalar's Analysis
+    .accept 481 >>Accept Dalar's Analysis (level 10)
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .turnin 437 >>Turn in The Dead Fields
     .turnin 449 >>Turn in The Deathstalkers' Report
-    .accept 3221 >>Accept Speak with Renferrel
+    .accept 3221 >>Accept Speak with Renferrel (level 10)
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .turnin 429 >>Turn in Wild Hearts
     .turnin 3221 >>Turn in Speak with Renferrel
-    .accept 430 >>Accept Return to Quinn
+    .accept 430 >>Accept Return to Quinn (level 10)
     .target Apothecary Renferrel
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r
     .turnin 430 >>Turn in Return to Quinn
-    .accept 91920 >>Accept Wild Eyes
+    .accept 91920 >>Accept Wild Eyes (level 10)
     .target Quinn Yorick
 step
     .goto Silverpine Forest,57.81,19.98
@@ -145,7 +145,7 @@ step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .turnin 91920 >>Turn in Wild Eyes
-    .accept 91921 >>Accept Return to Quinn (Again)
+    .accept 91921 >>Accept Return to Quinn (Again) (level 10)
     .target Apothecary Renferrel
 step
     .goto Silverpine Forest,38.32,27.13
@@ -170,7 +170,7 @@ step
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
-    .accept 425 >>Accept Ivar the Foul
+    .accept 425 >>Accept Ivar the Foul (level 10)
     .target Rane Yorick
 step
     .goto Silverpine Forest,51.52,13.90
@@ -187,7 +187,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .turnin 423 >>Turn in Arugal's Folly
     .turnin 481 >>Turn in Dalar's Analysis
-    .accept 482 >>Accept Dalaran's Intentions
+    .accept 482 >>Accept Dalaran's Intentions (level 10)
     .target Dalar Dawnweaver
 step
     .goto Silverpine Forest,43.98,40.93
@@ -497,7 +497,7 @@ step
     .mob Ravenclaw Drudger
     .collect 271343,1,95884
     .use 271343
-    .accept 95884 >>Accept The Offering Stone
+    .accept 95884 >>Accept The Offering Stone (level 20)
 step
     .goto Silverpine Forest,58.66,71.29
     >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r (Beren's Peril)
@@ -511,7 +511,7 @@ step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
     .turnin 95884 >>Turn in The Offering Stone
-    .accept 95883 >>Accept The Tortured Soul
+    .accept 95883 >>Accept The Tortured Soul (level 20)
 step
     .goto Silverpine Forest,59.64,70.76
     >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Tortured Soul|r (The Tortured Soul)
@@ -524,7 +524,7 @@ step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
     .turnin 95883 >>Turn in The Tortured Soul
-    .accept 95885 >>Accept The Offering of Blood
+    .accept 95885 >>Accept The Offering of Blood (level 20)
 step
     .goto Silverpine Forest,58.12,69.77
     >>Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
@@ -558,6 +558,6 @@ step
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .accept 493 >>Accept Journey to Hillsbrad Foothills
+    .accept 493 >>Accept Journey to Hillsbrad Foothills (level 19)
     .target Apothecary Renferrel
     *Journey to Hillsbrad Foothills: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills

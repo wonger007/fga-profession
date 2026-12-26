@@ -56,7 +56,7 @@ step
 step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
-    .accept 4495 >>Accept A Good Friend
+    .accept 4495 >>Accept A Good Friend (level 2)
     .target Dirania Silvershine
 step
     .goto Teldrassil,58.69,44.27
@@ -67,13 +67,13 @@ step
 step
     .goto Teldrassil,57.81,41.65
     >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
-    .accept 916 >>Accept Webwood Venom
+    .accept 916 >>Accept Webwood Venom (level 3)
     .target Gilshalan Windwalker
 step
     .goto Teldrassil,54.59,32.99
     >>Talk to |cRXP_FRIENDLY_Iverron|r
     .turnin 4495 >>Turn in A Good Friend
-    .accept 3519 >>Accept A Friend in Need
+    .accept 3519 >>Accept A Friend in Need (level 2)
     .target Iverron
 step
     .goto Teldrassil,56.65,26.31
@@ -96,7 +96,7 @@ step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
     .turnin 3519 >>Turn in A Friend in Need
-    .accept 3521 >>Accept Iverron's Antidote
+    .accept 3521 >>Accept Iverron's Antidote (level 2)
     .target Dirania Silvershine
 step
     .goto Teldrassil,57.81,41.65
@@ -135,7 +135,7 @@ step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
     .turnin 3521 >>Turn in Iverron's Antidote
-    .accept 3522 >>Accept Iverron's Antidote
+    .accept 3522 >>Accept Iverron's Antidote (level 2)
     .target Dirania Silvershine
 step
     .goto Teldrassil,59.06,39.45
@@ -274,7 +274,7 @@ step
 step
     .goto Teldrassil,52.91,57.20
     >>Talk to |cRXP_FRIENDLY_Moon Priestess Amara|r
-    .accept 487 >>Accept The Road to Darnassus
+    .accept 487 >>Accept The Road to Darnassus (level 5)
     .target Moon Priestess Amara
 step
     .goto Teldrassil,52.21,59.33
@@ -320,7 +320,7 @@ step
 step
     .goto Teldrassil,40.46,50.73
     >>Talk to |cRXP_FRIENDLY_Sentinel Shayla Nightbreeze|r
-    .accept 490 >>Accept Bounty: Gnarlpine Furbolg
+    .accept 490 >>Accept Bounty: Gnarlpine Furbolg (level 5)
     .target Sentinel Shayla Nightbreeze
 step
     .goto Teldrassil,46.47,53.42
@@ -649,7 +649,7 @@ step
     .turnin 927 >>Turn in The Moss-twined Heart
     .turnin 931 >>Turn in The Shimmering Frond
     .turnin -2498,1 >>Turn in Return to Denalan if you have it
-    .accept 941 >>Accept Planting the Heart
+    .accept 941 >>Accept Planting the Heart (level 9)
     .target Denalan
 step
     .goto Teldrassil,60.90,68.49
@@ -684,12 +684,12 @@ step << NightElf
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
     .turnin -6344,1 >>Turn in Nessa Shadowsong if you have it << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
-    .accept 6341 >>Accept The Bounty of Teldrassil << NightElf
+    .accept 6341 >>Accept The Bounty of Teldrassil (level 10) << NightElf
     .target Nessa Shadowsong
 step << NightElf
     .goto Teldrassil,58.40,94.02
     >>Talk to |cRXP_FRIENDLY_Vesprystus|r
     .turnin 6341 >>Turn in The Bounty of Teldrassil << NightElf
-    .accept 6342 >>Accept Flight to Auberdine << NightElf
+    .accept 6342 >>Accept Flight to Auberdine (level 10) << NightElf
     .target Vesprystus
     *Flight to Auberdine: keep it, you turn it in when you go to Laird in Darkshore

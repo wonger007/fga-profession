@@ -8,7 +8,7 @@
 
 step
     .goto Westfall,52.48,52.97,0
-    >>|cRXP_WARN_The quests for The Deadmines open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
+    >>|cRXP_WARN_The quests for The Deadmines, and those before them, open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
     *Bring Rough Dynamite for A Dynamite Plan
     +Start collecting the quests
 step
@@ -20,13 +20,13 @@ step
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .accept 65 >>Accept The Defias Brotherhood
+    .accept 65 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Redridge Mountains,21.39,45.35
     >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
     .turnin 65 >>Turn in The Defias Brotherhood
-    .accept 132 >>Accept The Defias Brotherhood
+    .accept 132 >>Accept The Defias Brotherhood (level 14)
     .target Wiley the Black
 step
     .goto Westfall,56.62,18.69
@@ -80,7 +80,7 @@ step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 132 >>Turn in The Defias Brotherhood
-    .accept 135 >>Accept The Defias Brotherhood
+    .accept 135 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Stormwind City,61.88,30.56
@@ -101,13 +101,13 @@ step
 step
     .goto Stormwind City,62.63,34.11
     >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
-    .accept 2040 >>Accept Underground Assault
+    .accept 2040 >>Accept Underground Assault (level 15)
     .target Shoni the Shilent
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
     .turnin 135 >>Turn in The Defias Brotherhood
-    .accept 141 >>Accept The Defias Brotherhood
+    .accept 141 >>Accept The Defias Brotherhood (level 14)
     .target Master Mathias Shaw
 step
     .goto Stormwind City,80.28,70.07
@@ -118,8 +118,8 @@ step
 step
     .goto Stormwind City,70.31,40.82
     >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
-    .accept 167 >>Accept Oh Brother...
-    .accept 168 >>Accept Collecting Memories
+    .accept 167 >>Accept Oh Brother... (level 15)
+    .accept 168 >>Accept Collecting Memories (level 14)
     .target Wilder Thistlenettle
 step
     .goto Stormwind City,61.88,30.56
@@ -130,7 +130,7 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .accept 1650 >>Accept The Tome of Valor << Dwarf Paladin/Human Paladin
+    .accept 1650 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
     .target Duthorian Rall
     *Only if you have done The Tome of Valor (1649)
     .isQuestTurnedIn 1649
@@ -138,7 +138,7 @@ step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 141 >>Turn in The Defias Brotherhood
-    .accept 142 >>Accept The Defias Brotherhood
+    .accept 142 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Westfall,52.48,52.97
@@ -164,7 +164,7 @@ step
 step
     .goto Westfall,55.68,47.50
     >>Talk to |cRXP_FRIENDLY_The Defias Traitor|r
-    .accept 155 >>Accept The Defias Brotherhood
+    .accept 155 >>Accept The Defias Brotherhood (level 14)
     .target The Defias Traitor
 step
     .goto Westfall,42.55,71.53
@@ -174,12 +174,12 @@ step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 155 >>Turn in The Defias Brotherhood
-    .accept 166 >>Accept The Defias Brotherhood
+    .accept 166 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Westfall,56.67,47.35
     >>Talk to |cRXP_FRIENDLY_Scout Riell|r
-    .accept 214 >>Accept Red Silk Bandanas
+    .accept 214 >>Accept Red Silk Bandanas (level 14)
     .target Scout Riell
 step
     .goto Westfall,42.19,76.83
@@ -209,7 +209,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .accept 1651 >>Accept The Tome of Valor << Dwarf Paladin/Human Paladin
+    .accept 1651 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isQuestTurnedIn 1650
 step << Dwarf Paladin/Human Paladin
@@ -226,7 +226,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .accept 1652 >>Accept The Tome of Valor << Dwarf Paladin/Human Paladin
+    .accept 1652 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isQuestTurnedIn 1651
 step << Dwarf Paladin/Human Paladin
@@ -238,7 +238,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .accept 1653 >>Accept The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .accept 1653 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Duthorian Rall
     .isQuestTurnedIn 1652
 step << Dwarf Paladin/Human Paladin
@@ -250,7 +250,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1654 >>Accept The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .accept 1654 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1653
 step << Dwarf Paladin/Human Paladin

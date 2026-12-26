@@ -8,7 +8,7 @@
 
 step
     .goto Stormwind City,48.71,87.62,0
-    >>|cRXP_WARN_The quests for City of Dalaran open between level 25 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stormwind City,48.71,87.62
@@ -23,12 +23,12 @@ step
 step
     .goto Hillsbrad Foothills,48.33,60.03
     >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
-    .accept 92432 >>Accept An Alarming Request
+    .accept 92432 >>Accept An Alarming Request (level 30)
     .target Emissary Jacques
 step
     .goto Alterac Mountains,14.15,60.05
     >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r
-    .accept 96603 >>Accept Unstable Magic
+    .accept 96603 >>Accept Unstable Magic (level 48)
     .target Archmage Celindra
 step
     .goto Silverpine Forest,68.62,45.13

@@ -8,7 +8,7 @@
 
 step
     .goto 2652,43.68,34.74,0
-    >>|cRXP_WARN_The quests for Maraudon open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    >>|cRXP_WARN_The quests for Maraudon, and those before them, open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step
     .goto 2652,43.68,34.74
@@ -50,12 +50,12 @@ step
 step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r
-    .accept 7028 >>Accept Twisted Evils
+    .accept 7028 >>Accept Twisted Evils (level 41)
     .target Willow
 step
     .goto Mulgore,32.63,24.20
     >>Talk to |cRXP_FRIENDLY_Olana Brighthoof|r
-    .accept 96776 >>Accept An'she's Radiance
+    .accept 96776 >>Accept An'she's Radiance (level 43)
     .target Olana Brighthoof
 step
     .goto Orgrimmar,39.16,86.27
@@ -135,12 +135,12 @@ step
 step
     .goto Desolace,23.22,70.33
     >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
-    .accept 7029 >>Accept Vyletongue Corruption
+    .accept 7029 >>Accept Vyletongue Corruption (level 41)
     .target Vark Battlescar
 step
     .goto Desolace,26.87,77.67
     >>Talk to |cRXP_FRIENDLY_Selendra|r
-    .accept 7064 >>Accept Corruption of Earth and Seed
+    .accept 7064 >>Accept Corruption of Earth and Seed (level 45)
     .target Selendra
 step
     .goto Desolace,33.22,65.67
@@ -150,7 +150,7 @@ step
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
-    .accept 7044 >>Accept Legends of Maraudon
+    .accept 7044 >>Accept Legends of Maraudon (level 41)
     .target Cavindra
 step
     .goto Desolace,28.13,55.59

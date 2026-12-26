@@ -37,7 +37,7 @@ step
 step
     .goto Dun Morogh,28.55,67.64
     >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
-    .accept 3361 >>Accept A Refugee's Quandary
+    .accept 3361 >>Accept A Refugee's Quandary (level 3)
     .target Felix Whindlebolt
 step
     .goto Dun Morogh,22.60,71.43
@@ -130,12 +130,12 @@ step
 step
     .goto Dun Morogh,30.19,45.53
     >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
-    .accept 310 >>Accept Bitter Rivals
+    .accept 310 >>Accept Bitter Rivals (level 2)
     .target Marleth Barleybrew
 step
     .goto Dun Morogh,49.43,48.41
     >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
-    .accept 317 >>Accept Stocking Jetsteam
+    .accept 317 >>Accept Stocking Jetsteam (level 2)
     .target Pilot Bellowfiz
 step
     .goto Dun Morogh,45.39,49.35
@@ -145,7 +145,7 @@ step
 step
     .goto Dun Morogh,46.02,51.68
     >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
-    .accept 400 >>Accept Tools for Steelgrill
+    .accept 400 >>Accept Tools for Steelgrill (level 2)
     .target Tharek Blackstone
 step
     .goto Dun Morogh,47.22,52.19
@@ -194,7 +194,7 @@ step
 step
     .goto Dun Morogh,50.08,49.42
     >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r
-    .accept 5541 >>Accept Ammo for Rumbleshot
+    .accept 5541 >>Accept Ammo for Rumbleshot (level 5)
     .target Loslor Rudge
 step
     .goto Dun Morogh,47.72,52.70
@@ -257,13 +257,13 @@ step
     .goto Dun Morogh,30.19,45.73
     >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
     .turnin 318 >>Turn in Evershine
-    .accept 315 >>Accept The Perfect Stout
+    .accept 315 >>Accept The Perfect Stout (level 5)
     .accept 319 >>Accept A Favor for Evershine
     .target Rejold Barleybrew
 step
     .goto Dun Morogh,31.53,44.65
     >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
-    .accept 98326 >>Accept Frosthowl
+    .accept 98326 >>Accept Frosthowl (level 5)
     .target Gretta Ganter
 step
     .goto Dun Morogh,39.33,48.79
@@ -299,7 +299,7 @@ step
 step
     .goto Dun Morogh,47.34,52.19
     >>Talk to |cRXP_FRIENDLY_Maxan Anvol|r
-    .accept 99158 >>Accept Dawn in the Mountains
+    .accept 99158 >>Accept Dawn in the Mountains (level 5)
     .target Maxan Anvol
 step
     .goto Dun Morogh,49.62,48.61
@@ -310,7 +310,7 @@ step
     .goto Dun Morogh,57.73,44.88
     >>Talk to |cRXP_FRIENDLY_Father Gavin|r
     .turnin 99158 >>Turn in Dawn in the Mountains
-    .accept 99159 >>Accept Finding Warmth
+    .accept 99159 >>Accept Finding Warmth (level 5)
     .target Father Gavin
 step
     .goto Dun Morogh,54.04,47.00
@@ -320,8 +320,8 @@ step
     .goto Dun Morogh,57.73,44.88
     >>Talk to |cRXP_FRIENDLY_Father Gavin|r
     .turnin 99159 >>Turn in Finding Warmth
-    .accept 99160 >>Accept Rime's Wrath
-    .accept 99162 >>Accept Treacherous Cold
+    .accept 99160 >>Accept Rime's Wrath (level 5)
+    .accept 99162 >>Accept Treacherous Cold (level 5)
     .target Father Gavin
 step
     .goto Dun Morogh,59.87,50.12
@@ -330,7 +330,7 @@ step
 step
     .goto Dun Morogh,69.08,56.33
     >>Talk to |cRXP_FRIENDLY_Foreman Stonebrow|r
-    .accept 432 >>Accept Those Blasted Troggs!
+    .accept 432 >>Accept Those Blasted Troggs! (level 5)
     .target Foreman Stonebrow
 step
     .goto Dun Morogh,71.14,53.90
@@ -369,7 +369,7 @@ step
     .goto Dun Morogh,57.73,44.88
     >>Talk to |cRXP_FRIENDLY_Father Gavin|r
     .turnin 99160 >>Turn in Rime's Wrath
-    .accept 99161 >>Accept Rime's Wrath
+    .accept 99161 >>Accept Rime's Wrath (level 5)
     .target Father Gavin
 step
     .goto Dun Morogh,58.34,42.06
@@ -429,7 +429,7 @@ step
 step
     .goto Dun Morogh,49.43,48.41
     >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
-    .accept 415 >>Accept Rejold's New Brew
+    .accept 415 >>Accept Rejold's New Brew (level 8)
     .target Pilot Bellowfiz
 step
     .goto Dun Morogh,45.85,49.37
@@ -446,18 +446,10 @@ step
     .target Gretta Ganter
     .isOnQuest 95065
 step
-    .goto Dun Morogh,25.69,42.98
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
-    .complete 412,1
-    .complete 412,2
-    .mob Leper Gnome
-    .mob Gibblewilt
-step
     .goto Dun Morogh,30.19,45.73
     >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
     .turnin 415 >>Turn in Rejold's New Brew
-    .accept 413 >>Accept Shimmer Stout
+    .accept 413 >>Accept Shimmer Stout (level 8)
     .target Rejold Barleybrew
 step
     .goto Dun Morogh,34.57,51.65
@@ -468,16 +460,6 @@ step
     .goto Dun Morogh,38.51,53.93
     >>Open |cRXP_PICK_MacGrann's Meat Locker|r. Loot |cRXP_LOOT_MacGrann's Dried Meats|r (Tundra MacGrann's Stolen Stash)
     .complete 312,1
-step
-    .goto Dun Morogh,34.57,51.65
-    >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
-    .turnin 312 >>Turn in Tundra MacGrann's Stolen Stash
-    .target Tundra MacGrann
-step
-    .goto Dun Morogh,45.85,49.37
-    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
-    .turnin 412 >>Turn in Operation Recombobulation
-    .target Razzle Sprysprocket
 step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
@@ -540,19 +522,19 @@ step
     .goto Dun Morogh,86.28,48.81
     >>Talk to |cRXP_FRIENDLY_Mountaineer Barleybrew|r
     .turnin 413 >>Turn in Shimmer Stout
-    .accept 414 >>Accept Stout to Kadrell
+    .accept 414 >>Accept Stout to Kadrell (level 8)
     .target Mountaineer Barleybrew
     *Stout to Kadrell: keep it, you turn it in when you go to Mountaineer Kadrell in Loch Modan
 step
     .goto Dun Morogh,83.89,39.19
     >>Talk to |cRXP_FRIENDLY_Pilot Hammerfoot|r
-    .accept 419 >>Accept The Lost Pilot
+    .accept 419 >>Accept The Lost Pilot (level 8)
     .target Pilot Hammerfoot
 step
     .goto Dun Morogh,79.67,36.17
     >>Click |cRXP_PICK_A Dwarven Corpse|r
     .turnin 419 >>Turn in The Lost Pilot
-    .accept 417 >>Accept A Pilot's Revenge
+    .accept 417 >>Accept A Pilot's Revenge (level 8)
 step
     .goto Dun Morogh,78.31,37.76
     >>Kill |cRXP_ENEMY_Mangeclaw|r. Loot |cRXP_LOOT_Mangy Claw|r (A Pilot's Revenge)
@@ -585,15 +567,40 @@ step
     .turnin 95212 >>Turn in Never Saddle on Quality
     .target Rudra Amberstill
 step
-    .goto Dun Morogh,49.62,48.61,0
+    .goto Ironforge,67.66,44.21
+    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
+    .accept 95041 >>Accept Data Hoarders
+    .target Jemma Quikswitch
+step
+    .goto Ironforge,39.55,57.49
+    >>Talk to |cRXP_FRIENDLY_Senator Barin Redstone|r
+    .turnin 291 >>Turn in The Reports
+    .target Senator Barin Redstone
+    .isOnQuest 291
+step
+    .goto Dun Morogh,26.35,41.21
+    >>Open |cRXP_PICK_Snowdrift|r. Loot |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
+    .complete 95041,1
+    .complete 412,1
+    .complete 412,2
+    .mob Leper Gnome
+    .mob Gibblewilt
+step
+    .goto Dun Morogh,34.57,51.65
+    >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
+    .turnin 312 >>Turn in Tundra MacGrann's Stolen Stash
+    .target Tundra MacGrann
+step
+    .goto Dun Morogh,45.85,49.37
+    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
+    .turnin 412 >>Turn in Operation Recombobulation
+    .target Razzle Sprysprocket
+step
+    .goto Dun Morogh,50.44,49.09,0
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
-step
-    .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
-    .turnin -467,1 >>Turn in Stonegear's Search if you have it
-    .accept 466 >>Accept Search for Incendicite
-    .target Pilot Stonegear
 step
     .goto Dun Morogh,50.44,49.09
     >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r
@@ -639,6 +646,21 @@ step
     .target Earthseer Farsen
     *Old Ironforge Incursion: done inside The Hall of Thanes. Pick it up now, finish it with a group
 step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin 98423 >>Turn in The Treaty of Understanding
+    .target King Magni Bronzebeard
+    .isOnQuest 98423
+step
+    .goto Ironforge,67.66,44.21
+    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
+    .turnin 95041 >>Turn in Data Hoarders
+    .target Jemma Quikswitch
+step
+    .goto Ironforge,69.55,50.33,0
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
     .goto Ironforge,69.55,50.33
     >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r
     .turnin -2923,1 >>Turn in Tinkmaster Overspark if you have it
@@ -646,26 +668,11 @@ step
     .target Tinkmaster Overspark
     *Save Techbot's Brain!: a quest of Gnomeregan, done there or close by
 step
-    .goto Ironforge,67.66,44.21
-    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
-    .accept 95041 >>Accept Data Hoarders
-    .target Jemma Quikswitch
-step
-    .goto Ironforge,39.55,57.49
-    >>Talk to |cRXP_FRIENDLY_Senator Barin Redstone|r
-    .turnin 291 >>Turn in The Reports
-    .target Senator Barin Redstone
-    .isOnQuest 291
-step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 98423 >>Turn in The Treaty of Understanding
-    .target King Magni Bronzebeard
-    .isOnQuest 98423
-step
-    .goto Dun Morogh,26.35,41.21
-    >>Open |cRXP_PICK_Snowdrift|r. Loot |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
-    .complete 95041,1
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    .turnin -467,1 >>Turn in Stonegear's Search if you have it
+    .accept 466 >>Accept Search for Incendicite
+    .target Pilot Stonegear
 step
     .goto Dun Morogh,19.78,31.93
     >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
@@ -675,11 +682,6 @@ step
     .goto Wetlands,48.40,62.15
     >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
     .complete 466,1
-step
-    .goto Ironforge,67.66,44.21
-    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
-    .turnin 95041 >>Turn in Data Hoarders
-    .target Jemma Quikswitch
 step
     .goto Ironforge,69.55,50.33
     >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r

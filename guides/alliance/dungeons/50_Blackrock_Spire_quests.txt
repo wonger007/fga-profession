@@ -8,7 +8,7 @@
 
 step
     .goto Tanaris,66.99,22.36,0
-    >>|cRXP_WARN_The quests for Blackrock Spire open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Spire, and those before them, open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
     .goto Tanaris,66.99,22.36
@@ -62,7 +62,7 @@ step
     .goto Burning Steppes,85.82,68.95
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
     .accept 4182 >>Accept Dragonkin Menace
-    .accept 4701 >>Accept Put Her Down
+    .accept 4701 >>Accept Put Her Down (level 55)
     .target Helendis Riverhorn
 step
     .goto Burning Steppes,77.32,61.90
@@ -77,8 +77,8 @@ step
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why (level 55)
     .target Kibler
 step
     .goto Burning Steppes,84.90,28.47
@@ -127,7 +127,7 @@ step
 step
     .goto Stormwind City,76.94,47.83
     >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
-    .accept 4766 >>Accept Mayara Brightwing
+    .accept 4766 >>Accept Mayara Brightwing (level 57)
     .target Count Remington Ridgewell
 step
     .goto Redridge Mountains,24.90,44.45
@@ -139,7 +139,7 @@ step
     .goto Burning Steppes,84.84,69.12
     >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
     .turnin 4766 >>Turn in Mayara Brightwing
-    .accept 4764 >>Accept Doomrigger's Clasp
+    .accept 4764 >>Accept Doomrigger's Clasp (level 57)
     .target Mayara Brightwing
 step
     .goto Burning Steppes,84.74,69.02
@@ -156,7 +156,7 @@ step
 step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r
-    .accept 4866 >>Accept Mother's Milk
+    .accept 4866 >>Accept Mother's Milk (level 55)
     .target Ragged John
 step
     .goto Burning Steppes,65.01,23.76
@@ -264,9 +264,9 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98969 >>Accept The Eyes of the Spire << Warrior/Shaman/Warlock
-    .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
-    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
+    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
+    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step
     .goto Tanaris,66.99,22.36
@@ -294,31 +294,31 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4810 >>Turn in Return to Tinkee
-    .accept 4734 >>Accept Egg Freezing
+    .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
-    .accept 4742 >>Accept Seal of Ascension
+    .accept 4742 >>Accept Seal of Ascension (level 57)
     .target Scarshield Infiltrator
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Warosh|r
-    .accept 4867 >>Accept Urok Doomhowl
+    .accept 4867 >>Accept Urok Doomhowl (level 55)
     .target Warosh
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Bijou|r
-    .accept 5001 >>Accept Bijou's Belongings
+    .accept 5001 >>Accept Bijou's Belongings (level 55)
     .target Bijou
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
-    .accept 5047 >>Accept Pip Quickwit, At Your Service!
+    .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
     .target Pip Quickwit
 step
     .goto Searing Gorge,34.80,85.30
@@ -327,12 +327,12 @@ step
     .mob Overlord Wyrmthalak
     .collect 12780,1,5089
     .use 12780
-    .accept 5089 >>Accept General Drakkisath's Command
+    .accept 5089 >>Accept General Drakkisath's Command (level 55)
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Awbee|r
-    .accept 5160 >>Accept The Matron Protectorate
+    .accept 5160 >>Accept The Matron Protectorate (level 57)
     .target Awbee
 step
     .goto Searing Gorge,34.80,85.30
@@ -365,7 +365,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .turnin 4742 >>Turn in Seal of Ascension
-    .accept 4743 >>Accept Seal of Ascension
+    .accept 4743 >>Accept Seal of Ascension (level 57)
     .target Scarshield Infiltrator
 step
     .goto Searing Gorge,34.80,85.30
@@ -397,7 +397,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Bijou|r
     .turnin 5001 >>Turn in Bijou's Belongings
-    .accept 5002 >>Accept Message to Maxwell
+    .accept 5002 >>Accept Message to Maxwell (level 55)
     .target Bijou
 step
     .goto Searing Gorge,34.80,85.30
@@ -457,21 +457,21 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4734 >>Turn in Egg Freezing
-    .accept 4735 >>Accept Egg Collection
+    .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
     .turnin 5002 >>Turn in Message to Maxwell
     .turnin 5089 >>Turn in General Drakkisath's Command
-    .accept 5081 >>Accept Maxwell's Mission
-    .accept 5102 >>Accept General Drakkisath's Demise
+    .accept 5081 >>Accept Maxwell's Mission (level 55)
+    .accept 5102 >>Accept General Drakkisath's Demise (level 55)
     .target Marshal Maxwell
 step
     .goto Burning Steppes,84.84,69.12
     >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
     .turnin 4764 >>Turn in Doomrigger's Clasp
-    .accept 4765 >>Accept Delivery to Ridgewell
+    .accept 4765 >>Accept Delivery to Ridgewell (level 57)
     .target Mayara Brightwing
 step
     .goto Burning Steppes,85.82,68.95
@@ -483,9 +483,9 @@ step
     >>Talk to |cRXP_FRIENDLY_Haleh|r
     .turnin 5160 >>Turn in The Matron Protectorate
     .turnin 6502 >>Turn in Drakefire Amulet
-    .accept 5161 >>Accept Wrath of the Blue Flight
+    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
     .turnin 5161 >>Turn in Wrath of the Blue Flight
-    .accept 5162 >>Accept Wrath of the Blue Flight
+    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
 step
     .goto Winterspring,60.99,38.78
@@ -496,14 +496,14 @@ step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
     .turnin 5162 >>Turn in Wrath of the Blue Flight
-    .accept 5164 >>Accept Catalogue of the Wayward
+    .accept 5164 >>Accept Catalogue of the Wayward (level 57)
     .target Jeziba
 step
     .goto Western Plaguelands,39.35,66.60
     >>Click |cRXP_PICK_Catalogue of the Wayward|r
     .turnin 5164 >>Turn in Catalogue of the Wayward
-    .accept 5166 >>Accept Breastplate of the Chromatic Flight
-    .accept 5167 >>Accept Legplates of the Chromatic Defier
+    .accept 5166 >>Accept Breastplate of the Chromatic Flight (level 57)
+    .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
 step
     .goto Western Plaguelands,43.60,70.40
     >>Open |cRXP_PICK_Blood of Heroes|r. Loot |cRXP_LOOT_Blood of Heroes|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)

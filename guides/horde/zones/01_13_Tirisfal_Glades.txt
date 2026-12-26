@@ -26,7 +26,7 @@ step
 step
     .goto Tirisfal Glades,30.86,66.05
     >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
-    .accept 376 >>Accept The Damned
+    .accept 376 >>Accept The Damned (level 2)
     .target Novice Elreth
 step
     .goto Tirisfal Glades,32.87,63.55
@@ -60,22 +60,22 @@ step
     .goto Tirisfal Glades,30.86,66.05
     >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
     .turnin 376 >>Turn in The Damned
-    .accept 6395 >>Accept Marla's Last Wish
+    .accept 6395 >>Accept Marla's Last Wish (level 3)
     .target Novice Elreth
 step
     .goto Tirisfal Glades,31.10,66.41
     >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
-    .accept 98389 >>Accept A Light in the Darkness
+    .accept 98389 >>Accept A Light in the Darkness (level 2)
     .target Aramis Hammerhand
 step
     .goto Tirisfal Glades,31.61,65.60
     >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
-    .accept 3902 >>Accept Scavenging Deathknell
+    .accept 3902 >>Accept Scavenging Deathknell (level 2)
     .target Deathguard Saltain
 step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
-    .accept 380 >>Accept Night Web's Hollow
+    .accept 380 >>Accept Night Web's Hollow (level 2)
     .target Executor Arren
 step
     .goto Tirisfal Glades,32.87,64.60
@@ -128,7 +128,7 @@ step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
     .turnin 380 >>Turn in Night Web's Hollow
-    .accept 381 >>Accept The Scarlet Crusade
+    .accept 381 >>Accept The Scarlet Crusade (level 2)
     .target Executor Arren
 step
     .goto Tirisfal Glades,37.62,67.49
@@ -141,7 +141,7 @@ step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
     .turnin 381 >>Turn in The Scarlet Crusade
-    .accept 382 >>Accept The Red Messenger
+    .accept 382 >>Accept The Red Messenger (level 2)
     .target Executor Arren
 step
     .goto Tirisfal Glades,37.62,67.49
@@ -152,7 +152,7 @@ step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
     .turnin 382 >>Turn in The Red Messenger
-    .accept 383 >>Accept Vital Intelligence
+    .accept 383 >>Accept Vital Intelligence (level 2)
     .target Executor Arren
 step
     .goto Tirisfal Glades,38.23,56.79
@@ -200,7 +200,7 @@ step
 step
     .goto Tirisfal Glades,43.06,54.69
     >>Talk to |cRXP_FRIENDLY_Gordo|r
-    .accept 5481 >>Accept Gordo's Task
+    .accept 5481 >>Accept Gordo's Task (level 5)
     .target Gordo
 step
     .goto Tirisfal Glades,43.38,55.03
@@ -224,7 +224,7 @@ step
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
-    .accept 427 >>Accept At War With The Scarlet Crusade
+    .accept 427 >>Accept At War With The Scarlet Crusade (level 5)
     .accept 99134 >>Accept Discipline
     .accept 99141 >>Accept Patience
     .target Executor Zygand
@@ -232,7 +232,7 @@ step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
     .turnin 365 >>Turn in Fields of Grief
-    .accept 367 >>Accept A New Plague
+    .accept 367 >>Accept A New Plague (level 6)
     .accept 407 >>Accept Fields of Grief
     .target Apothecary Johaan
 step
@@ -252,13 +252,13 @@ step
     .goto Tirisfal Glades,58.20,51.45
     >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
     .turnin 404 >>Turn in A Putrid Task
-    .accept 426 >>Accept The Mills Overrun
+    .accept 426 >>Accept The Mills Overrun (level 6)
     .target Deathguard Dillinger
 step
     .goto Tirisfal Glades,57.44,48.85
     >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
     .turnin 5481 >>Turn in Gordo's Task
-    .accept 5482 >>Accept Doom Weed
+    .accept 5482 >>Accept Doom Weed (level 5)
     .target Junior Apothecary Holland
 step
     .goto Tirisfal Glades,55.78,42.27
@@ -280,8 +280,8 @@ step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
     .turnin 358 >>Turn in Graverobbers
-    .accept 359 >>Accept Forsaken Duties
-    .accept 405 >>Accept The Prodigal Lich
+    .accept 359 >>Accept Forsaken Duties (level 6)
+    .accept 405 >>Accept The Prodigal Lich (level 5)
     .target Magistrate Sevren
 step
     .goto Tirisfal Glades,61.97,51.29
@@ -292,13 +292,13 @@ step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
     .turnin 405 >>Turn in The Prodigal Lich
-    .accept 357 >>Accept The Lich's Identity
+    .accept 357 >>Accept The Lich's Identity (level 5)
     .target Bethor Iceshard
 step
     .goto Tirisfal Glades,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
     .turnin 359 >>Turn in Forsaken Duties
-    .accept 360 >>Accept Return to the Magistrate
+    .accept 360 >>Accept Return to the Magistrate (level 6)
     .target Deathguard Linnea
 step
     .goto Tirisfal Glades,65.25,60.20
@@ -365,18 +365,18 @@ step
     .turnin 99134 >>Turn in Discipline
     .turnin 427 >>Turn in At War With The Scarlet Crusade
     .turnin 99141 >>Turn in Patience
-    .accept 370 >>Accept At War With The Scarlet Crusade
+    .accept 370 >>Accept At War With The Scarlet Crusade (level 5)
     .target Executor Zygand
 step
     .goto Tirisfal Glades,60.93,52.01
     >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r
-    .accept 374 >>Accept Proof of Demise
+    .accept 374 >>Accept Proof of Demise (level 5)
     .target Deathguard Burgess
 step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
     .turnin 367 >>Turn in A New Plague
-    .accept 368 >>Accept A New Plague
+    .accept 368 >>Accept A New Plague (level 6)
     .target Apothecary Johaan
 step
     .goto Tirisfal Glades,57.28,55.49
@@ -410,7 +410,7 @@ step
 step
     .goto Tirisfal Glades,31.97,46.33
     >>Talk to |cRXP_FRIENDLY_Bareth Dawnstone|r
-    .accept 99144 >>Accept Seeking Refuge
+    .accept 99144 >>Accept Seeking Refuge (level 5)
     .target Bareth Dawnstone
 step
     .goto Tirisfal Glades,39.00,48.75
@@ -464,7 +464,7 @@ step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
     .accept 369 >>Accept A New Plague
-    .accept 445 >>Accept Delivery to Silverpine Forest
+    .accept 445 >>Accept Delivery to Silverpine Forest (level 9)
     .target Apothecary Johaan
     *Delivery to Silverpine Forest: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
 step
@@ -822,7 +822,7 @@ step
 step
     .goto Tirisfal Glades,65.25,60.20
     >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
-    .accept 92422 >>Accept The Wrath of Rath'mael
+    .accept 92422 >>Accept The Wrath of Rath'mael (level 15)
     .target Deathguard Kristof
     *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
 step

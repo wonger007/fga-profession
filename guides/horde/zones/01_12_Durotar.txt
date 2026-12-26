@@ -22,12 +22,12 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warrior
     .goto Durotar,42.85,69.15
     >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
-    .accept 792 >>Accept Vile Familiars << Warrior/Paladin/Hunter/Rogue/Priest/Shaman/Mage/Druid
+    .accept 792 >>Accept Vile Familiars (level 2) << Warrior/Paladin/Hunter/Rogue/Priest/Shaman/Mage/Druid
     .target Zureetha Fargaze
 step
     .goto Durotar,44.63,68.65
     >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r
-    .accept 5441 >>Accept Lazy Peons
+    .accept 5441 >>Accept Lazy Peons (level 3)
     .target Foreman Thazz'ril
 step
     .goto Durotar,45.20,65.16
@@ -103,7 +103,7 @@ step
     .goto Durotar,44.63,68.65
     >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r
     .turnin 5441 >>Turn in Lazy Peons
-    .accept 6394 >>Accept Thazz'ril's Pick
+    .accept 6394 >>Accept Thazz'ril's Pick (level 3)
     .target Foreman Thazz'ril
 step
     .goto Durotar,43.73,53.79
@@ -165,7 +165,7 @@ step
 step
     .goto Durotar,51.11,42.45
     >>Talk to |cRXP_FRIENDLY_Cook Torka|r
-    .accept 96825 >>Accept This Fruit Could Bite Back
+    .accept 96825 >>Accept This Fruit Could Bite Back (level 3)
     .target Cook Torka
 step
     .goto Durotar,46.92,49.58
@@ -183,7 +183,7 @@ step
 step
     .goto Durotar,51.11,42.45
     >>Talk to |cRXP_FRIENDLY_Cook Torka|r
-    .accept 815 >>Accept Break a Few Eggs
+    .accept 815 >>Accept Break a Few Eggs (level 6)
     .target Cook Torka
 step
     .goto Durotar,49.88,40.39
@@ -206,7 +206,7 @@ step
     .mob Ukorsbane
     .collect 275722,1,96876
     .use 275722
-    .accept 96876 >>Accept Ukor's Lost Pack
+    .accept 96876 >>Accept Ukor's Lost Pack (level 5)
 step
     .goto Durotar,52.06,68.31
     >>Talk to |cRXP_FRIENDLY_Ukor|r
@@ -215,7 +215,7 @@ step
 step
     .goto Durotar,54.44,74.35
     >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r
-    .accept 786 >>Accept Thwarting Kolkar Aggression
+    .accept 786 >>Accept Thwarting Kolkar Aggression (level 5)
     .target Lar Prowltusk
 step
     .goto Durotar,49.81,81.29
@@ -246,13 +246,13 @@ step
 step
     .goto Durotar,55.96,73.93
     >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r
-    .accept 817 >>Accept Practical Prey
+    .accept 817 >>Accept Practical Prey (level 5)
     .target Vel'rin Fang
 step
     .goto Durotar,55.94,74.39
     >>Talk to |cRXP_FRIENDLY_Master Vornal|r
     .accept 97225 >>Accept Forgotten Loa Idols
-    .accept 818 >>Accept A Solvent Spirit
+    .accept 818 >>Accept A Solvent Spirit (level 5)
     .target Master Vornal
 step
     .goto Durotar,55.95,74.72
@@ -263,7 +263,7 @@ step
 step
     .goto Durotar,55.28,75.49
     >>Talk to |cRXP_FRIENDLY_Xar'Ti|r
-    .accept 97223 >>Accept Bloodtalon Matriarch
+    .accept 97223 >>Accept Bloodtalon Matriarch (level 5)
     .target Xar'Ti
 step
     .goto Durotar,55.84,80.27
@@ -395,14 +395,14 @@ step
 step
     .goto Durotar,52.24,43.15
     >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
-    .accept 99048 >>Accept A Missing Hand
+    .accept 99048 >>Accept A Missing Hand (level 8)
     .accept 806 >>Accept Dark Storms
     .target Orgnil Soulscar
 step
     .goto Durotar,58.60,45.60
     >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
     .turnin 99048 >>Turn in A Missing Hand
-    .accept 99049 >>Accept Threat from Below
+    .accept 99049 >>Accept Threat from Below (level 8)
     .target Heglan Shadeeye
 step
     .goto Durotar,58.85,44.35
@@ -418,7 +418,7 @@ step
     .goto Durotar,52.24,43.15
     >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
     .turnin 99049 >>Turn in Threat from Below
-    .accept 99051 >>Accept Threat from Below
+    .accept 99051 >>Accept Threat from Below (level 8)
     .target Orgnil Soulscar
 step
     .goto Durotar,51.95,43.50
@@ -428,7 +428,7 @@ step
 step
     .goto Durotar,50.84,43.59
     >>Talk to |cRXP_FRIENDLY_Takrin Pathseeker|r
-    .accept 840 >>Accept Conscript of the Horde
+    .accept 840 >>Accept Conscript of the Horde (level 10)
     .target Takrin Pathseeker
     *Conscript of the Horde: keep it, you turn it in when you go to Kargal Battlescar in The Barrens
 step
@@ -450,7 +450,7 @@ step
 step
     .goto Durotar,43.10,30.24
     >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
-    .accept 816 >>Accept Lost But Not Forgotten
+    .accept 816 >>Accept Lost But Not Forgotten (level 8)
     .target Misha Tor'kren
 step
     .goto Durotar,40.68,30.13
@@ -501,7 +501,7 @@ step
     .turnin 99051 >>Turn in Threat from Below
     .turnin 806 >>Turn in Dark Storms
     .accept 828 >>Accept Margoz
-    .accept 99052 >>Accept Threat from Below
+    .accept 99052 >>Accept Threat from Below (level 8)
     .target Orgnil Soulscar
 step
     .goto Durotar,56.41,20.04
@@ -549,7 +549,7 @@ step
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .accept 5726 >>Accept Hidden Enemies
+    .accept 5726 >>Accept Hidden Enemies (level 9)
     .target Thrall
     *Hidden Enemies: needed for quests in Ragefire Chasm
 step

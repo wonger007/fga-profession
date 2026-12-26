@@ -8,12 +8,12 @@
 
 step
     .goto Stormwind City,78.31,70.74,0
-    >>|cRXP_WARN_The quests for Alcaz Prison open between level 46 and 48. This guide picks them all up before you go in, so at level 48 one trip does the most|r
+    >>|cRXP_WARN_The quests for Alcaz Prison, and those before them, open between level 46 and 48. This guide picks them all up before you go in, so at level 48 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
-    .accept 95194 >>Accept Our Man in Theramore
+    .accept 95194 >>Accept Our Man in Theramore (level 48)
     .target Master Mathias Shaw
 step
     .goto Alterac Mountains,15.30,73.93
@@ -29,7 +29,7 @@ step
     .goto Dustwallow Marsh,66.21,45.08
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95194 >>Turn in Our Man in Theramore
-    .accept 95196 >>Accept Watch Yer Back
+    .accept 95196 >>Accept Watch Yer Back (level 48)
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,63.45,42.33
@@ -40,7 +40,7 @@ step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95196 >>Turn in Watch Yer Back
-    .accept 95198 >>Accept The Return of the King?
+    .accept 95198 >>Accept The Return of the King? (level 48)
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,66.34,49.44
@@ -52,8 +52,8 @@ step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
     .turnin 95198 >>Turn in The Return of the King?
-    .accept 95262 >>Accept The Secret Prison
-    .accept 96381 >>Accept A Bit of Wet Work
+    .accept 95262 >>Accept The Secret Prison (level 48)
+    .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,75.27,14.09

@@ -37,7 +37,7 @@ step
     .turnin 90702 >>Turn in Disturbed Grave
     .turnin -91882,1 >>Turn in The Grand Alliance if you have it
     .accept 92449 >>Accept Blight No More
-    .accept 92591 >>Accept Final Death
+    .accept 92591 >>Accept Final Death (level 57)
     .target Sefira Everbright
 step
     .goto 2482,15.93,52.72
@@ -148,7 +148,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .turnin 92102 >>Turn in Praise << NightElf
     .turnin 93551 >>Turn in Praise << Human/Dwarf/Gnome/Skyborne
-    .accept 93567 >>Accept Ends Meet
+    .accept 93567 >>Accept Ends Meet (level 56)
     .target Veteran of the Third War
 step
     .goto 2482,27.52,50.98
@@ -158,7 +158,7 @@ step
     .goto 2482,27.50,50.90
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .turnin 93567 >>Turn in Ends Meet
-    .accept 96558 >>Accept Soldier's Solace
+    .accept 96558 >>Accept Soldier's Solace (level 56)
     .target Veteran of the Third War
 step
     .goto 2482,28.82,52.41
@@ -172,7 +172,7 @@ step
     .goto 2482,29.00,52.80
     >>Use |cRXP_LOOT_Fishing Trip|r from the quest before to start the next one
     .use 274800
-    .accept 96561 >>Accept Last Wishes
+    .accept 96561 >>Accept Last Wishes (level 56)
 step
     .goto 2482,31.30,50.30,0
     >>You already carry |cRXP_LOOT_Fishing Trip|r (Last Wishes)
@@ -441,13 +441,13 @@ step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
     .turnin -92020,1 >>Turn in Hol'anyee's Big Book of Big Lizards if you have it
-    .accept 93407 >>Accept A Thorn in the Paw
+    .accept 93407 >>Accept A Thorn in the Paw (level 57)
     .target Tiala Whitemane
 step
     .goto 2482,68.99,49.99
     >>Talk to |cRXP_FRIENDLY_Thisalee Crow|r
     .turnin 91688 >>Turn in To the Summit of Eternity
-    .accept 93584 >>Accept Cult Closure
+    .accept 93584 >>Accept Cult Closure (level 56)
     .target Thisalee Crow
 step
     .goto 2482,73.62,40.48
@@ -464,24 +464,24 @@ step
     .turnin 93407 >>Turn in A Thorn in the Paw
     .accept 93127 >>Accept Summit Sentries
     .turnin 93127 >>Turn in Summit Sentries
-    .accept 93547 >>Accept A Thorny Solution
+    .accept 93547 >>Accept A Thorny Solution (level 57)
     .turnin 93547 >>Turn in A Thorny Solution
     .target Tiala Whitemane
 step
     .goto 2482,68.90,47.31
     >>Talk to |cRXP_FRIENDLY_Toron Rockhoof|r
-    .accept 92533 >>Accept Twisted Tools
+    .accept 92533 >>Accept Twisted Tools (level 56)
     .target Toron Rockhoof
 step
     .goto 2482,68.30,46.71
     >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .accept 92017 >>Accept Cleansing Winds
+    .accept 92017 >>Accept Cleansing Winds (level 56)
     .target Marn Euhorn
 step
     .goto 2482,63.32,25.82
     >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r
     .turnin -91877,1 >>Turn in Demon Hunter's Hunter if you have it
-    .accept 97009 >>Accept Maerion's Misery
+    .accept 97009 >>Accept Maerion's Misery (level 56)
     .target Maerion Thaelemaches
 step
     .goto 2482,70.54,27.75
@@ -583,13 +583,13 @@ step
 step
     .goto 2482,54.48,63.91
     >>Talk to |cRXP_FRIENDLY_Phoebe Highfeather|r
-    .accept 92147 >>Accept Highfeather Helper
-    .accept 96252 >>Accept Tarnished Treasures
+    .accept 92147 >>Accept Highfeather Helper (level 55)
+    .accept 96252 >>Accept Tarnished Treasures (level 55)
     .target Phoebe Highfeather
 step
     .goto 2482,54.31,63.95
     >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r
-    .accept 91883 >>Accept Spear of the Skylord
+    .accept 91883 >>Accept Spear of the Skylord (level 55)
     .target Skylord Omnuron
 step
     .goto 2482,54.31,63.95
@@ -633,7 +633,7 @@ step
     .goto 2482,53.33,84.26
     >>Talk to |cRXP_FRIENDLY_Fraxinus|r
     .turnin 91770 >>Turn in Bark Bite
-    .accept 92959 >>Accept The Dying Ancients
+    .accept 92959 >>Accept The Dying Ancients (level 55)
     .accept 95766 >>Accept Fine Feathered Friend
     .target Fraxinus
 step
@@ -687,7 +687,7 @@ step
 step
     .goto 2482,48.55,56.29
     >>Click |cRXP_PICK_Corrupted Growth|r
-    .accept 96296 >>Accept Fetid Corruption
+    .accept 96296 >>Accept Fetid Corruption (level 55)
 step
     .goto 2482,48.55,56.29
     >>Go to |cRXP_PICK_Corrupted Growth|r and do what the quest asks (Fetid Corruption)
@@ -966,7 +966,7 @@ step
 step
     .goto 2482,42.07,52.08
     >>Talk to |cRXP_FRIENDLY_Lisbael Highfeather|r
-    .accept 96145 >>Accept Past Wing and Claw
+    .accept 96145 >>Accept Past Wing and Claw (level 55)
     .target Lisbael Highfeather
 step
     .goto 2482,43.91,37.81
@@ -977,9 +977,9 @@ step
 step
     .goto 2482,49.33,32.63
     >>Talk to |cRXP_FRIENDLY_Yashiro|r
-    .accept 96959 >>Accept Blademaster's Bonfires
+    .accept 96959 >>Accept Blademaster's Bonfires (level 56)
     .turnin 96959 >>Turn in Blademaster's Bonfires
-    .accept 96983 >>Accept Yashiro's Windwalk
+    .accept 96983 >>Accept Yashiro's Windwalk (level 56)
     .target Yashiro
 step
     .goto 2482,53.66,33.48
@@ -1040,7 +1040,7 @@ step
     .goto 2482,63.32,25.82
     >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r
     .turnin 97009 >>Turn in Maerion's Misery
-    .accept 97010 >>Accept Blind Vengeance
+    .accept 97010 >>Accept Blind Vengeance (level 56)
     .target Maerion Thaelemaches
 step
     .goto 2482,58.29,33.53
@@ -1196,8 +1196,8 @@ step
     .goto 2482,68.30,46.71
     >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
     .turnin 92017 >>Turn in Cleansing Winds
-    .accept 92016 >>Accept Rootwork
-    .accept 96302 >>Accept Arch Absolution
+    .accept 92016 >>Accept Rootwork (level 56)
+    .accept 96302 >>Accept Arch Absolution (level 56)
     .target Marn Euhorn
 step
     .goto 2482,72.65,40.88
@@ -1218,7 +1218,7 @@ step
 step
     .goto 2482,76.92,35.40
     >>Click |cRXP_PICK_Bookshelf|r
-    .accept 93521 >>Accept Challenger of the Gods
+    .accept 93521 >>Accept Challenger of the Gods (level 57)
     .isQuestTurnedIn 92169
 step
     .goto 2482,84.00,33.55
@@ -1263,7 +1263,7 @@ step
     .goto 2482,70.87,51.55
     >>Talk to |cRXP_FRIENDLY_Sebelia|r
     .turnin -93269,1 >>Turn in Top of the Post if you have it
-    .accept 93197 >>Accept Mending Communications
+    .accept 93197 >>Accept Mending Communications (level 56)
     .target Sebelia
     *Mending Communications: keep it, you turn it in when you go to Innkeeper Vizzie in Winterspring
 step
@@ -1344,7 +1344,7 @@ step
     .goto 2482,32.89,54.44
     >>Talk to |cRXP_FRIENDLY_Galvinquam Leafsyre|r
     .turnin 96979 >>Turn in Sacred Refreshment
-    .accept 96991 >>Accept Trail Assist
+    .accept 96991 >>Accept Trail Assist (level 56)
     .target Galvinquam Leafsyre
 step
     .goto 2482,41.15,45.16
@@ -1409,7 +1409,7 @@ step
 step
     .goto 2482,68.60,44.08
     >>Talk to |cRXP_FRIENDLY_Fayran Elthas|r
-    .accept 93444 >>Accept Bait the Beast
+    .accept 93444 >>Accept Bait the Beast (level 56)
     .target Fayran Elthas
 step
     .goto 2482,63.32,25.82

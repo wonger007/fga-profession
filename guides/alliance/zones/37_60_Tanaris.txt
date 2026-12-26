@@ -296,7 +296,7 @@ step
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r
-    .accept 3362 >>Accept Thistleshrub Valley
+    .accept 3362 >>Accept Thistleshrub Valley (level 45)
     .target Tran'rek
 step
     .goto Tanaris,50.21,27.48
@@ -416,7 +416,7 @@ step
 step
     .goto Tanaris,37.60,81.40
     >>Talk to |cRXP_FRIENDLY_Stone Watcher of Norgannon|r
-    .accept 2954 >>Accept The Stone Watcher
+    .accept 2954 >>Accept The Stone Watcher (level 45)
     .target Stone Watcher of Norgannon
     *Only if you have done Seeing What Happens (2946, starts in Ironforge)
     .isQuestTurnedIn 2946
@@ -434,7 +434,7 @@ step
 step
     .goto Tanaris,37.63,81.40
     >>Click |cRXP_PICK_Uldum Pedestal|r
-    .accept 2977 >>Accept Return to Ironforge
+    .accept 2977 >>Accept Return to Ironforge (level 45)
     *Return to Ironforge: keep it, you turn it in when you go to Historian Karnik in Ironforge
     .isQuestTurnedIn 2954
 step
@@ -546,7 +546,7 @@ step
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
-    .accept 4496 >>Accept Bungle in the Jungle
+    .accept 4496 >>Accept Bungle in the Jungle (level 50)
     .target Alchemist Pestlezugg
     *Only if you have done March of the Silithid (4493, starts in Darnassus)
     .isQuestTurnedIn 4493
@@ -651,7 +651,7 @@ step
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
-    .accept 4507 >>Accept Pawn Captures Queen
+    .accept 4507 >>Accept Pawn Captures Queen (level 50)
     .target Alchemist Pestlezugg
     .isQuestTurnedIn 4496
 step
@@ -669,7 +669,7 @@ step
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
-    .accept 4508 >>Accept Calm Before the Storm
+    .accept 4508 >>Accept Calm Before the Storm (level 50)
     .target Alchemist Pestlezugg
     *Calm Before the Storm: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
     .isQuestTurnedIn 4507

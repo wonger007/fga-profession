@@ -8,7 +8,7 @@
 
 step
     .goto Undercity,56.25,92.20,0
-    >>|cRXP_WARN_The quests for Scarlet Monastery open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
+    >>|cRXP_WARN_The quests for Scarlet Monastery, and those before them, open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
@@ -17,12 +17,12 @@ step << Rogue
 step
     .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .accept 1048 >>Accept Into The Scarlet Monastery
+    .accept 1048 >>Accept Into The Scarlet Monastery (level 33)
     .target Varimathras
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .accept 1109 >>Accept Going, Going, Guano!
+    .accept 1109 >>Accept Going, Going, Guano! (level 30)
     .target Master Apothecary Faranell
 step
     .goto Thousand Needles,53.95,41.49
@@ -64,12 +64,12 @@ step
 step << Orc/Skyborne/Tauren/Troll
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .accept 1049 >>Accept Compendium of the Fallen (level 28) << Orc/Tauren/Troll/Skyborne
     .target Sage Truthseeker
 step << Mage
     .goto Thunder Bluff,25.70,14.19
     >>Talk to |cRXP_FRIENDLY_Ursyn Ghull|r
-    .accept 1947 >>Accept Journey to the Marsh << Mage
+    .accept 1947 >>Accept Journey to the Marsh (level 30) << Mage
     .target Ursyn Ghull
 step << Rogue
     .goto Stonetalon Mountains,58.22,51.74
@@ -107,13 +107,13 @@ step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin 1947 >>Turn in Journey to the Marsh << Mage
-    .accept 1949 >>Accept Hidden Secrets << Mage
+    .accept 1949 >>Accept Hidden Secrets (level 30) << Mage
     .target Tabetha
 step << Mage
     .goto Thousand Needles,78.29,75.70
     >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
     .turnin 1949 >>Turn in Hidden Secrets << Mage
-    .accept 1950 >>Accept Get the Scoop << Mage
+    .accept 1950 >>Accept Get the Scoop (level 30) << Mage
     .target Magus Tirth
 step << Mage
     .goto Thousand Needles,79.61,75.63
@@ -124,7 +124,7 @@ step << Mage
     .goto Thousand Needles,78.29,75.70
     >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
     .turnin 1950 >>Turn in Get the Scoop << Mage
-    .accept 1951 >>Accept Rituals of Power << Mage
+    .accept 1951 >>Accept Rituals of Power (level 30) << Mage
     .target Magus Tirth
 step << Rogue
     .goto Silverpine Forest,44.80,67.80
@@ -143,7 +143,7 @@ step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .turnin 1109 >>Turn in Going, Going, Guano!
-    .accept 1113 >>Accept Hearts of Zeal
+    .accept 1113 >>Accept Hearts of Zeal (level 30)
     .target Master Apothecary Faranell
 step
     .goto Undercity,57.80,65.42

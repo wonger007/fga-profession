@@ -217,7 +217,7 @@ step
 step
     .goto Arathi Highlands,31.78,82.68
     >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
-    .accept 663 >>Accept Land Ho!
+    .accept 663 >>Accept Land Ho! (level 35)
     .target Lolo the Lookout
 step
     .goto Arathi Highlands,32.28,81.38

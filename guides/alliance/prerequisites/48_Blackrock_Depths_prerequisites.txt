@@ -8,13 +8,13 @@
 
 step
     .goto Ironforge,38.37,55.31,0
-    >>|cRXP_WARN_The quests for Blackrock Depths open between level 48 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 48 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
-    .accept 3702 >>Accept The Smoldering Ruins of Thaurissan
+    .accept 3702 >>Accept The Smoldering Ruins of Thaurissan (level 50)
     .target Royal Historian Archesonus
 step
     .goto Ironforge,38.37,55.31
@@ -25,7 +25,7 @@ step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
     .turnin 3702 >>Turn in The Smoldering Ruins of Thaurissan
-    .accept 3701 >>Accept The Smoldering Ruins of Thaurissan
+    .accept 3701 >>Accept The Smoldering Ruins of Thaurissan (level 50)
     .target Royal Historian Archesonus
 step
     .goto Searing Gorge,39.06,38.99
@@ -166,7 +166,7 @@ step
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame
+    .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
@@ -180,7 +180,7 @@ step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .turnin 4022 >>Turn in A Taste of Flame
-    .accept 4024 >>Accept A Taste of Flame
+    .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,91.86,38.48
@@ -254,12 +254,12 @@ step
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .accept 4286 >>Accept The Good Stuff
+    .accept 4286 >>Accept The Good Stuff (level 50)
     .target Oralius
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,65.01,23.76
@@ -284,12 +284,12 @@ step
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .accept 4341 >>Accept Kharan Mighthammer
+    .accept 4341 >>Accept Kharan Mighthammer (level 50)
     .target King Magni Bronzebeard
 step
     .goto Dun Morogh,46.83,52.36
     >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r
-    .accept 4126 >>Accept Hurley Blackbreath
+    .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
     .goto Searing Gorge,34.80,85.30

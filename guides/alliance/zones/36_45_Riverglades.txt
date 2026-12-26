@@ -31,11 +31,11 @@ step
 step
     .goto 2548,65.90,81.11
     >>Click |cRXP_PICK_Wanted|r
-    .accept 95912 >>Accept WANTED: Blademaster Kaijo
+    .accept 95912 >>Accept WANTED: Blademaster Kaijo (level 38)
 step
     .goto 2548,65.59,80.78
     >>Click |cRXP_PICK_WANTED!|r
-    .accept 95991 >>Accept WANTED: Ghostmaw
+    .accept 95991 >>Accept WANTED: Ghostmaw (level 38)
 step
     .goto 2548,63.39,80.64
     >>Talk to |cRXP_FRIENDLY_Bertrand Ironbrow|r
@@ -97,7 +97,7 @@ step
 step
     .goto 2548,72.33,61.86
     >>Click |cRXP_PICK_Painted Hide|r
-    .accept 95260 >>Accept Terrors From the Deep
+    .accept 95260 >>Accept Terrors From the Deep (level 38)
 step
     .goto 2548,78.48,53.94
     >>Click |cRXP_PICK_WANTED!|r
@@ -107,7 +107,7 @@ step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
     .turnin 95260 >>Turn in Terrors From the Deep
-    .accept 95261 >>Accept It Takes Guts
+    .accept 95261 >>Accept It Takes Guts (level 38)
     .target Argo Brinewhistle
 step
     .goto 2548,79.45,52.71
@@ -672,7 +672,7 @@ step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
     .turnin 95261 >>Turn in It Takes Guts
-    .accept 95267 >>Accept The Monster Surfaces
+    .accept 95267 >>Accept The Monster Surfaces (level 38)
     .target Argo Brinewhistle
 step
     .goto 2548,79.02,54.20
@@ -783,7 +783,7 @@ step
 step
     .goto 2548,64.46,82.03
     >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r
-    .accept 94981 >>Accept Key Ingredients
+    .accept 94981 >>Accept Key Ingredients (level 38)
     .target Alphonse Dumas
     *Key Ingredients: a quest of Krol'dok Stronghold, done there or close by
     *Only if you have done Krol'dok Moulding (94980)

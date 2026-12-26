@@ -20,7 +20,7 @@ step
 step
     .goto Mulgore,44.18,77.03
     >>Talk to |cRXP_FRIENDLY_Brave Windfeather|r
-    .accept 3376 >>Accept Break Sharptusk!
+    .accept 3376 >>Accept Break Sharptusk! (level 3)
     .target Brave Windfeather
 step
     .goto Mulgore,48.77,80.92
@@ -126,7 +126,7 @@ step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
     .turnin 763 >>Turn in Rites of the Earthmother
-    .accept 767 >>Accept Rite of Vision
+    .accept 767 >>Accept Rite of Vision (level 3)
     .target Baine Bloodhoof
 step
     .goto Mulgore,46.88,61.19
@@ -150,12 +150,12 @@ step
 step
     .goto Mulgore,47.28,57.63
     >>Talk to |cRXP_FRIENDLY_Ahab Wheathoof|r
-    .accept 99411 >>Accept Kyle's Gone Missing!
+    .accept 99411 >>Accept Kyle's Gone Missing! (level 5)
     .target Ahab Wheathoof
 step
     .goto Mulgore,46.23,60.80
     >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
-    .accept 766 >>Accept Mazzranache
+    .accept 766 >>Accept Mazzranache (level 5)
     .target Maur Raincaller
 step
     .goto Mulgore,46.28,62.34
@@ -165,7 +165,7 @@ step
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
-    .accept 746 >>Accept Dwarven Digging
+    .accept 746 >>Accept Dwarven Digging (level 6)
     .accept 745 >>Accept Sharing the Land
     .target Baine Bloodhoof
 step
@@ -176,7 +176,7 @@ step
 step
     .goto Mulgore,46.54,64.94
     >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
-    .accept 743 >>Accept Dangers of the Windfury
+    .accept 743 >>Accept Dangers of the Windfury (level 5)
     .target Ruul Eagletalon
 step
     .goto Mulgore,48.74,68.60
@@ -197,13 +197,13 @@ step
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .accept 749 >>Accept The Ravaged Caravan
+    .accept 749 >>Accept The Ravaged Caravan (level 5)
     .target Morin Cloudstalker
 step
     .goto Mulgore,51.87,53.37
     >>Click |cRXP_PICK_Sealed Supply Crate|r
     .turnin 749 >>Turn in The Ravaged Caravan
-    .accept 751 >>Accept The Ravaged Caravan
+    .accept 751 >>Accept The Ravaged Caravan (level 5)
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
@@ -475,7 +475,7 @@ step
     .goto Mulgore,46.03,63.44
     >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r
     .turnin 770 >>Turn in The Demon Scarred Cloak
-    .accept 861 >>Accept The Hunter's Way
+    .accept 861 >>Accept The Hunter's Way (level 10)
     .target Skorn Whitecloud
 step
     .goto Mulgore,46.67,63.38

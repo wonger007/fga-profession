@@ -8,7 +8,7 @@
 
 step
     .goto Tirisfal Glades,83.13,68.94,0
-    >>|cRXP_WARN_The quests for Scholomance open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Scholomance, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
     .goto Tirisfal Glades,83.13,68.94
@@ -59,13 +59,13 @@ step
     .goto Tirisfal Glades,83.13,68.94
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
     .turnin 5098 >>Turn in All Along the Watchtowers
-    .accept 838 >>Accept Scholomance
+    .accept 838 >>Accept Scholomance (level 55)
     .target High Executor Derrington
 step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
     .turnin 838 >>Turn in Scholomance
-    .accept 964 >>Accept Skeletal Fragments
+    .accept 964 >>Accept Skeletal Fragments (level 55)
     .target Apothecary Dithers
 step
     .goto Western Plaguelands,37.36,56.33
@@ -77,7 +77,7 @@ step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
     .turnin 964 >>Turn in Skeletal Fragments
-    .accept 5514 >>Accept Mold Rhymes With...
+    .accept 5514 >>Accept Mold Rhymes With... (level 55)
     .target Apothecary Dithers
 step
     .goto Burning Steppes,65.24,24.00
@@ -115,7 +115,7 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4810 >>Turn in Return to Tinkee
-    .accept 4734 >>Accept Egg Freezing
+    .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
     .goto Searing Gorge,34.80,85.30
@@ -127,7 +127,7 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4734 >>Turn in Egg Freezing
-    .accept 4735 >>Accept Egg Collection
+    .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
 step
     .goto Searing Gorge,34.80,85.30
@@ -138,19 +138,19 @@ step
 step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
-    .accept 7623 >>Accept Lord Banehollow << Warlock
+    .accept 7623 >>Accept Lord Banehollow (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4735 >>Turn in Egg Collection
-    .accept 5522 >>Accept Leonid Barthalomew
+    .accept 5522 >>Accept Leonid Barthalomew (level 57)
     .target Tinkee Steamboil
 step
     .goto Tanaris,51.46,28.81
     >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
     .turnin 5514 >>Turn in Mold Rhymes With...
-    .accept 5802 >>Accept Fire Plume Forged
+    .accept 5802 >>Accept Fire Plume Forged (level 55)
     .target Krinkle Goodsteel
 step
     .goto Un'Goro Crater,48.86,47.01
@@ -159,7 +159,7 @@ step
 step << Shaman
     .goto Orgrimmar,38.66,35.92
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
-    .accept 7667 >>Accept Material Assistance << Shaman
+    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
     .target Sagorne Creststrider
 step << Shaman
     .goto Felwood,35.93,44.42,0
@@ -169,7 +169,7 @@ step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
     .turnin 7623 >>Turn in Lord Banehollow << Warlock
-    .accept 7624 >>Accept Ulathek the Traitor << Warlock
+    .accept 7624 >>Accept Ulathek the Traitor (level 60) << Warlock
     .target Lord Banehollow
 step << Warlock
     .goto Felwood,40.76,48.42
@@ -180,7 +180,7 @@ step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
     .turnin 7624 >>Turn in Ulathek the Traitor << Warlock
-    .accept 7625 >>Accept Xorothian Stardust << Warlock
+    .accept 7625 >>Accept Xorothian Stardust (level 60) << Warlock
     .target Lord Banehollow
 step << Warlock
     .goto Felwood,36.18,44.46
@@ -191,20 +191,20 @@ step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin 5522 >>Turn in Leonid Barthalomew
-    .accept 5531 >>Accept Betina Bigglezink
+    .accept 5531 >>Accept Betina Bigglezink (level 57)
     .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
     .turnin 5531 >>Turn in Betina Bigglezink
-    .accept 5529 >>Accept Plagued Hatchlings
-    .accept 4771 >>Accept Dawn's Gambit
+    .accept 5529 >>Accept Plagued Hatchlings (level 55)
+    .accept 4771 >>Accept Dawn's Gambit (level 57)
     .target Betina Bigglezink
 step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
     .turnin 5802 >>Turn in Fire Plume Forged
-    .accept 5804 >>Accept Araj's Scarab
+    .accept 5804 >>Accept Araj's Scarab (level 55)
     .target Apothecary Dithers
 step
     .goto Western Plaguelands,45.27,69.21
@@ -221,30 +221,30 @@ step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
     .turnin 5804 >>Turn in Araj's Scarab
-    .accept 5511 >>Accept The Key to Scholomance
+    .accept 5511 >>Accept The Key to Scholomance (level 55)
     .turnin 5511 >>Turn in The Key to Scholomance
     .target Apothecary Dithers
 step << Shaman
     .goto Orgrimmar,38.66,35.92
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
     .turnin 7667 >>Turn in Material Assistance << Shaman
-    .accept 7668 >>Accept The Darkreaver Menace << Shaman
+    .accept 7668 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Sagorne Creststrider
 step << Paladin/Priest/Rogue
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 99039 >>Accept The Path of Frost << Paladin/Rogue/Priest
+    .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
     .turnin 7625 >>Turn in Xorothian Stardust << Warlock
-    .accept 7629 >>Accept Imp Delivery << Warlock
+    .accept 7629 >>Accept Imp Delivery (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
-    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
+    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20

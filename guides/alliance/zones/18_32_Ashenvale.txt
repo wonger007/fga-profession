@@ -115,7 +115,7 @@ step
 step
     .goto Ashenvale,26.44,38.59
     >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
-    .accept 1010 >>Accept Bathran's Hair
+    .accept 1010 >>Accept Bathran's Hair (level 20)
     .target Orendil Broadleaf
 step
     .goto Ashenvale,31.86,22.94
@@ -125,7 +125,7 @@ step
     .goto Ashenvale,26.44,38.59
     >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
     .turnin 1010 >>Turn in Bathran's Hair
-    .accept 1020 >>Accept Orendil's Cure
+    .accept 1020 >>Accept Orendil's Cure (level 20)
     .target Orendil Broadleaf
 step
     .goto Ashenvale,36.62,49.58
@@ -136,7 +136,7 @@ step
     .goto Ashenvale,37.37,51.79
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
     .turnin 1020 >>Turn in Orendil's Cure
-    .accept 1033 >>Accept Elune's Tear
+    .accept 1033 >>Accept Elune's Tear (level 20)
     .target Pelturas Whitemoon
 step
     .goto Ashenvale,46.12,46.28
@@ -161,7 +161,7 @@ step
 step
     .goto Ashenvale,49.80,67.21
     >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
-    .accept 1016 >>Accept Elemental Bracers
+    .accept 1016 >>Accept Elemental Bracers (level 20)
     .target Sentinel Velene Starstrike
 step
     .goto Ashenvale,49.80,67.21,0
@@ -176,7 +176,7 @@ step
     .goto Ashenvale,37.37,51.79
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
     .turnin 1033 >>Turn in Elune's Tear
-    .accept 1034 >>Accept The Ruins of Stardust
+    .accept 1034 >>Accept The Ruins of Stardust (level 20)
     .target Pelturas Whitemoon
 step
     .goto Ashenvale,33.33,67.98
@@ -296,7 +296,7 @@ step
 step
     .goto Ashenvale,86.24,45.86
     >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
-    .accept 98417 >>Accept Vengeful Trail
+    .accept 98417 >>Accept Vengeful Trail (level 23)
     .target Maseara Autumnmoon
 step
     .goto Ashenvale,81.13,49.08

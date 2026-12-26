@@ -28,20 +28,13 @@ step
     .goto Elwynn Forest,48.17,42.94
     >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
     .accept 5261 >>Accept Eagan Peltskinner
-    .accept 18 >>Accept Brotherhood of Thieves
+    .accept 18 >>Accept Brotherhood of Thieves (level 2)
     .target Deputy Willem
 step
     .goto Elwynn Forest,53.62,48.33
     >>Kill |cRXP_ENEMY_Defias Thug|r. Loot |cRXP_LOOT_Red Burlap Bandana|r (Brotherhood of Thieves)
     .complete 18,1
     .mob Defias Thug
-step
-    .goto Elwynn Forest,48.17,42.94
-    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
-    .turnin 18 >>Turn in Brotherhood of Thieves
-    .accept 6 >>Accept Bounty on Garrick Padfoot
-    .accept 3903 >>Accept Milly Osworth
-    .target Deputy Willem
 step
     .goto Elwynn Forest,48.94,40.16
     >>Talk to |cRXP_FRIENDLY_Eagan Peltskinner|r
@@ -105,12 +98,6 @@ step
     .mob Kobold Vermin
     .mob Kobold Laborer
 step
-    .goto Elwynn Forest,50.69,39.35
-    >>Talk to |cRXP_FRIENDLY_Milly Osworth|r
-    .turnin 3903 >>Turn in Milly Osworth
-    .accept 3904 >>Accept Milly's Harvest
-    .target Milly Osworth
-step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
     .turnin 91743 >>Turn in Rascally Rodents
@@ -122,6 +109,13 @@ step
     .turnin 15 >>Turn in Investigate Echo Ridge
     .accept 21 >>Accept Skirmish at Echo Ridge
     .target Marshal McBride
+step
+    .goto Elwynn Forest,48.17,42.94
+    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
+    .turnin 18 >>Turn in Brotherhood of Thieves
+    .accept 6 >>Accept Bounty on Garrick Padfoot (level 2)
+    .accept 3903 >>Accept Milly Osworth (level 2)
+    .target Deputy Willem
 step
     .goto Elwynn Forest,47.18,32.16
     >>Talk to |cRXP_FRIENDLY_Kelsey Fargo|r
@@ -136,6 +130,12 @@ step
     .complete 91752,1
     .mob Kobold Laborer
     .mob Shinyfinder Narf
+step
+    .goto Elwynn Forest,50.69,39.35
+    >>Talk to |cRXP_FRIENDLY_Milly Osworth|r
+    .turnin 3903 >>Turn in Milly Osworth
+    .accept 3904 >>Accept Milly's Harvest (level 2)
+    .target Milly Osworth
 step
     .goto Elwynn Forest,48.92,41.61
     >>Talk to |cRXP_FRIENDLY_Marshal McBride|r
@@ -163,7 +163,7 @@ step
     .goto Elwynn Forest,50.69,39.35
     >>Talk to |cRXP_FRIENDLY_Milly Osworth|r
     .turnin 3904 >>Turn in Milly's Harvest
-    .accept 3905 >>Accept Grape Manifest
+    .accept 3905 >>Accept Grape Manifest (level 2)
     .target Milly Osworth
 step
     .goto Elwynn Forest,49.47,41.59
@@ -292,7 +292,7 @@ step
 step
     .goto Elwynn Forest,43.15,89.62
     >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
-    .accept 106 >>Accept Young Lovers
+    .accept 106 >>Accept Young Lovers (level 5)
     .target Maybell Maclure
 step
     .goto Elwynn Forest,35.34,87.78
@@ -304,29 +304,29 @@ step
     .goto Elwynn Forest,29.84,86.00
     >>Talk to |cRXP_FRIENDLY_Tommy Joe Stonefield|r
     .turnin 106 >>Turn in Young Lovers
-    .accept 111 >>Accept Speak with Gramma
+    .accept 111 >>Accept Speak with Gramma (level 5)
     .target Tommy Joe Stonefield
 step
     .goto Elwynn Forest,34.49,84.25
     >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
-    .accept 85 >>Accept Lost Necklace
+    .accept 85 >>Accept Lost Necklace (level 5)
     .target "Auntie" Bernice Stonefield
 step
     .goto Elwynn Forest,34.66,84.48
     >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r
-    .accept 88 >>Accept Princess Must Die!
+    .accept 88 >>Accept Princess Must Die! (level 6)
     .target Ma Stonefield
 step
     .goto Elwynn Forest,34.94,83.86
     >>Talk to |cRXP_FRIENDLY_Gramma Stonefield|r
     .turnin 111 >>Turn in Speak with Gramma
-    .accept 107 >>Accept Note to William
+    .accept 107 >>Accept Note to William (level 5)
     .target Gramma Stonefield
 step
     .goto Elwynn Forest,43.13,85.72
     >>Talk to |cRXP_FRIENDLY_Billy Maclure|r
     .turnin 85 >>Turn in Lost Necklace
-    .accept 86 >>Accept Pie for Billy
+    .accept 86 >>Accept Pie for Billy (level 5)
     .target Billy Maclure
 step
     .goto Elwynn Forest,42.14,67.26
@@ -341,7 +341,7 @@ step
     .turnin 107 >>Turn in Note to William
     .turnin 60 >>Turn in Kobold Candles
     .accept 61 >>Accept Shipment to Stormwind
-    .accept 112 >>Accept Collecting Kelp
+    .accept 112 >>Accept Collecting Kelp (level 5)
     .target William Pestle
 step
     .goto Elwynn Forest,53.97,66.36
@@ -357,7 +357,7 @@ step
 step
     .goto Elwynn Forest,65.10,69.84
     >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r
-    .accept 91723 >>Accept Delicate Instruments
+    .accept 91723 >>Accept Delicate Instruments (level 6)
     .target Hamish Bergwort
 step
     .goto Elwynn Forest,66.93,79.86
@@ -372,12 +372,12 @@ step
 step
     .goto Elwynn Forest,81.38,66.11
     >>Talk to |cRXP_FRIENDLY_Supervisor Raelen|r
-    .accept 5545 >>Accept A Bundle of Trouble
+    .accept 5545 >>Accept A Bundle of Trouble (level 5)
     .target Supervisor Raelen
 step
     .goto Elwynn Forest,82.47,63.83
     >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r
-    .accept 91732 >>Accept Good Steel
+    .accept 91732 >>Accept Good Steel (level 6)
     .target Hagar Lowe
 step
     .goto Elwynn Forest,80.15,60.03
@@ -407,7 +407,7 @@ step
     .goto Elwynn Forest,43.32,65.70
     >>Talk to |cRXP_FRIENDLY_William Pestle|r
     .turnin 112 >>Turn in Collecting Kelp
-    .accept 114 >>Accept The Escape
+    .accept 114 >>Accept The Escape (level 5)
     .target William Pestle
 step
     .goto Elwynn Forest,42.11,65.93
@@ -418,7 +418,7 @@ step
     .goto Elwynn Forest,34.49,84.25
     >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
     .turnin 86 >>Turn in Pie for Billy
-    .accept 84 >>Accept Back to Billy
+    .accept 84 >>Accept Back to Billy (level 5)
     .target "Auntie" Bernice Stonefield
 step
     .goto Elwynn Forest,34.66,84.48
@@ -434,7 +434,7 @@ step
     .goto Elwynn Forest,43.13,85.72
     >>Talk to |cRXP_FRIENDLY_Billy Maclure|r
     .turnin 84 >>Turn in Back to Billy
-    .accept 87 >>Accept Goldtooth
+    .accept 87 >>Accept Goldtooth (level 5)
     .target Billy Maclure
 step
     .goto Elwynn Forest,39.85,81.06
@@ -570,7 +570,7 @@ step
     .turnin 123 >>Turn in The Collector
     .turnin 176 >>Turn in WANTED: "Hogger"
     .accept 76 >>Accept The Jasperlode Mine
-    .accept 109 >>Accept Report to Gryan Stoutmantle
+    .accept 109 >>Accept Report to Gryan Stoutmantle (level 9)
     .accept 35 >>Accept Further Concerns
     .accept 147 >>Accept Manhunt
     .target Marshal Dughan
@@ -648,7 +648,7 @@ step
     .mob Defias Rogue Wizard
     .collect 1972,1,184
     .use 1972
-    .accept 184 >>Accept Furlbrow's Deed
+    .accept 184 >>Accept Furlbrow's Deed (level 8)
     *Furlbrow's Deed: keep it, you turn it in when you go to Farmer Furlbrow in Westfall
 step
     .goto Elwynn Forest,24.08,73.20
@@ -730,7 +730,7 @@ step
     .goto Elwynn Forest,65.22,69.71
     >>Talk to |cRXP_FRIENDLY_Theocritus|r
     .turnin -178,1 >>Turn in Theocritus' Retrieval if you have it
-    .accept 94 >>Accept A Watchful Eye
+    .accept 94 >>Accept A Watchful Eye (level 20)
     .target Theocritus
     *A Watchful Eye: keep it, you turn it in when you go to Old Lion Statue in Redridge Mountains
 step
@@ -762,7 +762,7 @@ step
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
-    .accept 345 >>Accept Ink Supplies
+    .accept 345 >>Accept Ink Supplies (level 20)
     .target Brother Paxton
     *Ink Supplies: keep it, you turn it in when you go to Foreman Oslow in Redridge Mountains
     *Only if you have done Brother Paxton (344, starts in Stormwind City)
@@ -776,7 +776,7 @@ step
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
-    .accept 346 >>Accept Return to Kristoff
+    .accept 346 >>Accept Return to Kristoff (level 20)
     .target Brother Paxton
     *Only if you have done Rethban Ore (347, starts in Redridge Mountains)
     .isQuestTurnedIn 347

@@ -8,7 +8,7 @@
 
 step
     .goto Tanaris,66.99,22.36,0
-    >>|cRXP_WARN_The quests for Blackrock Spire open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Blackrock Spire, and those before them, open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
     .goto Tanaris,66.99,22.36
@@ -56,28 +56,28 @@ step
 step
     .goto Badlands,5.96,47.73
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 4724 >>Accept The Pack Mistress
+    .accept 4724 >>Accept The Pack Mistress (level 55)
     .target Galamav the Marksman
 step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r
-    .accept 4981 >>Accept Operative Bijou
+    .accept 4981 >>Accept Operative Bijou (level 55)
     .target Lexlort
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 4903 >>Accept Warlord's Command
+    .accept 4903 >>Accept Warlord's Command (level 55)
     .target Warlord Goretooth
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4768 >>Accept The Darkstone Tablet
+    .accept 4768 >>Accept The Darkstone Tablet (level 57)
     .target Shadowmage Vivian Lagrave
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why (level 55)
     .target Kibler
 step
     .goto Burning Steppes,65.24,24.00
@@ -119,9 +119,9 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98969 >>Accept The Eyes of the Spire << Warrior/Shaman/Warlock
-    .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
-    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
+    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
+    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step
     .goto Tanaris,66.99,22.36
@@ -149,43 +149,43 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4810 >>Turn in Return to Tinkee
-    .accept 4734 >>Accept Egg Freezing
+    .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r
-    .accept 4866 >>Accept Mother's Milk
+    .accept 4866 >>Accept Mother's Milk (level 55)
     .target Ragged John
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
-    .accept 4742 >>Accept Seal of Ascension
+    .accept 4742 >>Accept Seal of Ascension (level 57)
     .target Scarshield Infiltrator
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Warosh|r
-    .accept 4867 >>Accept Urok Doomhowl
+    .accept 4867 >>Accept Urok Doomhowl (level 55)
     .target Warosh
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Bijou|r
     .turnin 4981 >>Turn in Operative Bijou
-    .accept 4982 >>Accept Bijou's Belongings
+    .accept 4982 >>Accept Bijou's Belongings (level 55)
     .target Bijou
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
-    .accept 5047 >>Accept Pip Quickwit, At Your Service!
+    .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
     .target Pip Quickwit
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Awbee|r
-    .accept 5160 >>Accept The Matron Protectorate
+    .accept 5160 >>Accept The Matron Protectorate (level 57)
     .target Awbee
 step
     .goto Searing Gorge,34.80,85.30
@@ -218,7 +218,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .turnin 4742 >>Turn in Seal of Ascension
-    .accept 4743 >>Accept Seal of Ascension
+    .accept 4743 >>Accept Seal of Ascension (level 57)
     .target Scarshield Infiltrator
 step
     .goto Searing Gorge,34.80,85.30
@@ -261,7 +261,7 @@ step
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Bijou|r
     .turnin 4982 >>Turn in Bijou's Belongings
-    .accept 4983 >>Accept Bijou's Reconnaissance Report
+    .accept 4983 >>Accept Bijou's Reconnaissance Report (level 55)
     .target Bijou
 step << Shaman/Warlock/Warrior
     .goto Searing Gorge,34.80,85.30
@@ -315,7 +315,7 @@ step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4734 >>Turn in Egg Freezing
-    .accept 4735 >>Accept Egg Collection
+    .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,65.89,21.92
@@ -337,7 +337,7 @@ step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
     .turnin 4903 >>Turn in Warlord's Command
-    .accept 4941 >>Accept Eitrigg's Wisdom
+    .accept 4941 >>Accept Eitrigg's Wisdom (level 55)
     .target Warlord Goretooth
 step
     .goto Badlands,2.90,47.76
@@ -357,15 +357,15 @@ step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 4941 >>Turn in Eitrigg's Wisdom
-    .accept 4974 >>Accept For The Horde!
+    .accept 4974 >>Accept For The Horde! (level 55)
     .target Thrall
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r
     .turnin 5160 >>Turn in The Matron Protectorate
-    .accept 5161 >>Accept Wrath of the Blue Flight
+    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
     .turnin 5161 >>Turn in Wrath of the Blue Flight
-    .accept 5162 >>Accept Wrath of the Blue Flight
+    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
 step
     .goto Winterspring,60.99,38.78
@@ -376,14 +376,14 @@ step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
     .turnin 5162 >>Turn in Wrath of the Blue Flight
-    .accept 5164 >>Accept Catalogue of the Wayward
+    .accept 5164 >>Accept Catalogue of the Wayward (level 57)
     .target Jeziba
 step
     .goto Western Plaguelands,39.35,66.60
     >>Click |cRXP_PICK_Catalogue of the Wayward|r
     .turnin 5164 >>Turn in Catalogue of the Wayward
-    .accept 5166 >>Accept Breastplate of the Chromatic Flight
-    .accept 5167 >>Accept Legplates of the Chromatic Defier
+    .accept 5166 >>Accept Breastplate of the Chromatic Flight (level 57)
+    .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
@@ -413,7 +413,7 @@ step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 4974 >>Turn in For The Horde!
-    .accept 6566 >>Accept What the Wind Carries
+    .accept 6566 >>Accept What the Wind Carries (level 55)
     .target Thrall
 step
     .goto Orgrimmar,31.73,37.82
@@ -424,13 +424,13 @@ step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 6566 >>Turn in What the Wind Carries
-    .accept 6567 >>Accept The Champion of the Horde
+    .accept 6567 >>Accept The Champion of the Horde (level 55)
     .target Thrall
 step
     .goto Desolace,55.31,68.51
     >>Talk to |cRXP_FRIENDLY_Rexxar|r
     .turnin 6567 >>Turn in The Champion of the Horde
-    .accept 6568 >>Accept The Testament of Rexxar
+    .accept 6568 >>Accept The Testament of Rexxar (level 55)
     .target Rexxar
 step
     .goto Eastern Plaguelands,26.52,10.36
@@ -449,7 +449,7 @@ step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .turnin 6568 >>Turn in The Testament of Rexxar
-    .accept 6569 >>Accept Oculus Illusions
+    .accept 6569 >>Accept Oculus Illusions (level 55)
     .target Myranda the Hag
 step
     .goto Searing Gorge,34.80,85.30
@@ -463,7 +463,7 @@ step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .turnin 6569 >>Turn in Oculus Illusions
-    .accept 6570 >>Accept Emberstrife
+    .accept 6570 >>Accept Emberstrife (level 55)
     .target Myranda the Hag
 step
     .goto Western Plaguelands,43.60,70.40
@@ -480,9 +480,9 @@ step
     .goto Dustwallow Marsh,56.66,87.72
     >>Talk to |cRXP_FRIENDLY_Emberstrife|r
     .turnin 6570 >>Turn in Emberstrife
-    .accept 6582 >>Accept The Test of Skulls, Scryer
-    .accept 6583 >>Accept The Test of Skulls, Somnus
-    .accept 6584 >>Accept The Test of Skulls, Chronalis
+    .accept 6582 >>Accept The Test of Skulls, Scryer (level 55)
+    .accept 6583 >>Accept The Test of Skulls, Somnus (level 55)
+    .accept 6584 >>Accept The Test of Skulls, Chronalis (level 55)
     .target Emberstrife
 step
     .goto Tanaris,66.89,24.03
@@ -510,7 +510,7 @@ step
     .turnin 6584 >>Turn in The Test of Skulls, Chronalis
     .turnin 6582 >>Turn in The Test of Skulls, Scryer
     .turnin 6583 >>Turn in The Test of Skulls, Somnus
-    .accept 6585 >>Accept The Test of Skulls, Axtroz
+    .accept 6585 >>Accept The Test of Skulls, Axtroz (level 55)
     .target Emberstrife
 step
     .goto Wetlands,81.82,48.24
@@ -521,13 +521,13 @@ step
     .goto Dustwallow Marsh,56.66,87.72
     >>Talk to |cRXP_FRIENDLY_Emberstrife|r
     .turnin 6585 >>Turn in The Test of Skulls, Axtroz
-    .accept 6601 >>Accept Ascension...
+    .accept 6601 >>Accept Ascension... (level 55)
     .target Emberstrife
 step
     .goto Desolace,55.31,68.51
     >>Talk to |cRXP_FRIENDLY_Rexxar|r
     .turnin 6601 >>Turn in Ascension...
-    .accept 6602 >>Accept Blood of the Black Dragon Champion
+    .accept 6602 >>Accept Blood of the Black Dragon Champion (level 55)
     .target Rexxar
 step
     .goto Burning Steppes,65.24,24.00

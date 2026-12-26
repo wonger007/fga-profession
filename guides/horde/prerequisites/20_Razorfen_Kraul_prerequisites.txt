@@ -8,17 +8,17 @@
 
 step
     .goto Undercity,48.82,69.28,0
-    >>|cRXP_WARN_The quests for Razorfen Kraul open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
+    >>|cRXP_WARN_The quests for Razorfen Kraul, and those before them, open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
     +Start collecting the quests
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .accept 1109 >>Accept Going, Going, Guano!
+    .accept 1109 >>Accept Going, Going, Guano! (level 30)
     .target Master Apothecary Faranell
 step
     .goto Thunder Bluff,35.97,59.92
     >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
-    .accept 1102 >>Accept A Vengeful Fate
+    .accept 1102 >>Accept A Vengeful Fate (level 29)
     .target Auld Stonespire
 step << Warrior
     .goto The Barrens,44.67,59.42
@@ -60,7 +60,7 @@ step << Warrior
 step << Shaman
     .goto Orgrimmar,37.96,37.73
     >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
-    .accept 1531 >>Accept Call of Air << Shaman
+    .accept 1531 >>Accept Call of Air (level 30) << Shaman
     .target Searn Firewarder
 step << Warrior
     .goto Stonetalon Mountains,73.30,60.53
@@ -78,7 +78,7 @@ step << Shaman
     .goto Thousand Needles,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
     .turnin 1531 >>Turn in Call of Air << Shaman
-    .accept 79360 >>Accept Elemental Aid << Shaman
+    .accept 79360 >>Accept Elemental Aid (level 30) << Shaman
     .target Prate Cloudseer
 step
     .goto The Barrens,42.90,90.20

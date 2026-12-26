@@ -36,7 +36,7 @@ step
 step
     .goto Thousand Needles,46.00,50.86
     >>Click |cRXP_PICK_Wanted Poster - Arnak Grimtotem|r
-    .accept 5147 >>Accept WANTED: Arnak Grimtotem
+    .accept 5147 >>Accept WANTED: Arnak Grimtotem (level 25)
 step
     .goto Thousand Needles,44.64,50.29
     >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
@@ -55,7 +55,7 @@ step
 step
     .goto Thousand Needles,44.93,48.92
     >>Talk to |cRXP_FRIENDLY_Elu|r
-    .accept 4767 >>Accept Wind Rider
+    .accept 4767 >>Accept Wind Rider (level 25)
     .target Elu
 step
     .goto Thousand Needles,42.01,31.47
@@ -108,7 +108,7 @@ step
 step
     .goto Thousand Needles,17.89,40.57
     >>Talk to |cRXP_FRIENDLY_Pao'ka Swiftmountain|r
-    .accept 4770 >>Accept Homeward Bound
+    .accept 4770 >>Accept Homeward Bound (level 25)
     .target Pao'ka Swiftmountain
 step
     .goto Thousand Needles,15.15,32.65
@@ -127,7 +127,7 @@ step
 step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
-    .accept 1149 >>Accept Test of Faith
+    .accept 1149 >>Accept Test of Faith (level 25)
     .turnin 1149 >>Turn in Test of Faith
     .target Dorn Plainstalker
     *Test of Faith: needed for quests in Scarlet Monastery
@@ -175,7 +175,7 @@ step
 step
     .goto Thousand Needles,37.95,26.45
     >>Talk to |cRXP_FRIENDLY_Lakota Windsong|r
-    .accept 4904 >>Accept Free at Last
+    .accept 4904 >>Accept Free at Last (level 25)
     .target Lakota Windsong
 step
     .goto Thousand Needles,30.93,37.12
@@ -237,22 +237,22 @@ step
 step
     .goto Thousand Needles,78.06,77.13
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
-    .accept 1104 >>Accept Salt Flat Venom
+    .accept 1104 >>Accept Salt Flat Venom (level 28)
     .target Fizzle Brassbolts
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .accept 1105 >>Accept Hardened Shells
+    .accept 1105 >>Accept Hardened Shells (level 28)
     .target Wizzle Brassbolts
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .accept 1176 >>Accept Load Lightening
+    .accept 1176 >>Accept Load Lightening (level 29)
     .target Pozzik
 step
     .goto Thousand Needles,81.63,77.95
     >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
-    .accept 1175 >>Accept A Bump in the Road
+    .accept 1175 >>Accept A Bump in the Road (level 28)
     .target Trackmaster Zherin
 step
     .goto Thousand Needles,84.20,70.73
@@ -274,8 +274,8 @@ step
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 1110 >>Accept Rocket Car Parts
-    .accept 5762 >>Accept Hemet Nesingwary
+    .accept 1110 >>Accept Rocket Car Parts (level 28)
+    .accept 5762 >>Accept Hemet Nesingwary (level 28)
     .target Kravel Koalbeard
     *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
 step

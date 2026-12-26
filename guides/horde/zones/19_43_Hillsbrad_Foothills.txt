@@ -24,7 +24,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .turnin -1065,1 >>Turn in Journey to Tarren Mill if you have it
     .accept 496 >>Accept Elixir of Suffering
-    .accept 501 >>Accept Elixir of Pain
+    .accept 501 >>Accept Elixir of Pain (level 21)
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,61.44,19.06
@@ -89,7 +89,7 @@ step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .turnin 501 >>Turn in Elixir of Pain
-    .accept 502 >>Accept Elixir of Pain
+    .accept 502 >>Accept Elixir of Pain (level 21)
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,33.22,34.76
@@ -161,7 +161,7 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .accept 509 >>Accept Elixir of Agony
+    .accept 509 >>Accept Elixir of Agony (level 24)
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,62.11,19.70
@@ -260,7 +260,7 @@ step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .turnin 509 >>Turn in Elixir of Agony
-    .accept 513 >>Accept Elixir of Agony
+    .accept 513 >>Accept Elixir of Agony (level 24)
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,30.19,42.16
@@ -310,13 +310,13 @@ step
 step
     .goto Hillsbrad Foothills,63.88,19.66
     >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
-    .accept 552 >>Accept Helcular's Revenge
+    .accept 552 >>Accept Helcular's Revenge (level 29)
     .target Novice Thaivand
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .turnin -96984,1 >>Turn in Heart of Disruption if you have it
-    .accept 544 >>Accept Prison Break In
+    .accept 544 >>Accept Prison Break In (level 30)
     .target Magus Wordeen Voidglare
     *Prison Break In: needed for quests in City of Dalaran
 step
@@ -336,25 +336,25 @@ step
 step
     .goto Hillsbrad Foothills,61.87,19.57
     >>Talk to |cRXP_FRIENDLY_Tallow|r
-    .accept 676 >>Accept The Hammer May Fall
+    .accept 676 >>Accept The Hammer May Fall (level 30)
     .target Tallow
     *The Hammer May Fall: keep it, you turn it in when you go to Drum Fel in Arathi Highlands
 step
     .goto Hillsbrad Foothills,63.88,19.66
     >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
     .turnin 552 >>Turn in Helcular's Revenge
-    .accept 553 >>Accept Helcular's Revenge
+    .accept 553 >>Accept Helcular's Revenge (level 29)
     .target Novice Thaivand
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
-    .accept 1361 >>Accept Regthar Deathgate
+    .accept 1361 >>Accept Regthar Deathgate (level 30)
     .target Krusk
     *Regthar Deathgate: keep it, you turn it in when you go to Regthar Deathgate in The Barrens
 step
     .goto Hillsbrad Foothills,61.50,20.93
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
-    .accept 556 >>Accept Stone Tokens
+    .accept 556 >>Accept Stone Tokens (level 30)
     .target Keeper Bel'varil
 step
     .goto Hillsbrad Foothills,44.05,26.55
@@ -442,7 +442,7 @@ step
     .goto Hillsbrad Foothills,61.50,20.93
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
     .turnin 556 >>Turn in Stone Tokens
-    .accept 557 >>Accept Bracers of Binding
+    .accept 557 >>Accept Bracers of Binding (level 30)
     .target Keeper Bel'varil
 step
     .goto Hillsbrad Foothills,61.60,20.85
@@ -475,12 +475,12 @@ step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .turnin -495,1 >>Turn in The Crown of Will if you have it
-    .accept 518 >>Accept The Crown of Will
+    .accept 518 >>Accept The Crown of Will (level 34)
     .target Melisara
 step
     .goto Hillsbrad Foothills,62.63,20.75
     >>Click |cRXP_PICK_WANTED|r
-    .accept 566 >>Accept WANTED: Baron Vardus
+    .accept 566 >>Accept WANTED: Baron Vardus (level 35)
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
@@ -512,7 +512,7 @@ step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .turnin 518 >>Turn in The Crown of Will
-    .accept 519 >>Accept The Crown of Will
+    .accept 519 >>Accept The Crown of Will (level 34)
     .target Melisara
 step
     .goto Hillsbrad Foothills,61.44,19.06
@@ -594,7 +594,7 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .accept 2935 >>Accept Consult Master Gadrin
+    .accept 2935 >>Accept Consult Master Gadrin (level 40)
     .target Apothecary Lydon
     *Consult Master Gadrin: keep it, you turn it in when you go to Master Gadrin in Durotar
     *Consult Master Gadrin: needed for quests in Zul'Farrak

@@ -17,6 +17,19 @@ step
     +On my way
 step
     .goto Burning Steppes,28.96,28.93
+    >>Click |cRXP_PICK_Book|r
+    .accept 81953 >>Accept Stonewrought Design
+step
+    .goto Burning Steppes,28.96,28.93
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Stonewrought Design|r (Stonewrought Design)
+    *Stonewrought Design: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 81953,1
+step
+    .goto Burning Steppes,28.96,28.93,0
+    >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
+step
+    .goto Burning Steppes,28.96,28.93
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3801 >>Accept Dark Iron Legacy
     .turnin 3801 >>Turn in Dark Iron Legacy
@@ -26,67 +39,33 @@ step
     *Dark Iron Legacy: needed for quests in Blackrock Depths
     *Dark Iron Legacy: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,28.96,28.93
-    >>Click |cRXP_PICK_Book|r
-    .accept 81953 >>Accept Stonewrought Design
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .accept 4296 >>Accept Tablet of the Seven (level 50)
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
+    .target Maxwort Uberglint
+    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,28.96,28.93
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Stonewrought Design|r (Stonewrought Design)
-    *Stonewrought Design: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81953,1
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 4726 >>Accept Broodling Essence (level 50)
+    .target Tinkee Steamboil
+    *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
+step
+    .goto Burning Steppes,59.64,37.69
+    >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
+    *The Smoldering Ruins of Thaurissan: keep it, you turn it in when you go to Royal Historian Archesonus in Ironforge
+    .complete 3701,1
+    .isOnQuest 3701
+step
+    .goto Burning Steppes,54.12,40.76
+    >>Open |cRXP_PICK_Tablet of the Seven|r. Loot |cRXP_LOOT_Tablet Transcript|r (Tablet of the Seven)
+    .complete 4296,1
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r
     .accept 3823 >>Accept Extinguish the Firegut
     .target Oralius
-step
-    .goto Burning Steppes,85.41,70.06
-    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .accept 4262 >>Accept Overmaster Pyron
-    .target Jalinda Sprig
-    *Overmaster Pyron: needed for quests in Blackrock Depths
-step
-    .goto Burning Steppes,79.16,45.08
-    >>Kill |cRXP_ENEMY_Firegut Ogre|r (Extinguish the Firegut)
-    >>Kill |cRXP_ENEMY_Firegut Brute|r (Extinguish the Firegut)
-    >>Kill |cRXP_ENEMY_Firegut Ogre Mage|r (Extinguish the Firegut)
-    .complete 3823,2
-    .complete 3823,3
-    .complete 3823,1
-    .mob Firegut Ogre
-    .mob Firegut Brute
-    .mob Firegut Ogre Mage
-step
-    .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Overmaster Pyron)
-    .complete 4262,1
-    .mob Overmaster Pyron
-step
-    .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .turnin 3823 >>Turn in Extinguish the Firegut
-    .target Oralius
-step
-    .goto Burning Steppes,85.41,70.06
-    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .turnin 4262 >>Turn in Overmaster Pyron
-    .target Jalinda Sprig
-step
-    .goto Burning Steppes,85.41,70.06,0
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
-step
-    .goto Burning Steppes,85.41,70.06
-    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .accept 4263 >>Accept Incendius!
-    .target Jalinda Sprig
-    *Incendius!: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,85.82,68.95
-    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .accept 4182 >>Accept Dragonkin Menace
-    .target Helendis Riverhorn
-    *Dragonkin Menace: needed for quests in Blackrock Depths, Blackrock Spire
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -108,100 +87,28 @@ step
     .target Marshal Maxwell
     .isOnQuest 4242
 step
-    .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .accept 4283 >>Accept FIFTY! YEP!
-    .accept 3824 >>Accept Gor'tesh the Brute Lord
-    .accept 4286 >>Accept The Good Stuff
-    .target Oralius
-    *The Good Stuff: a quest of Blackrock Depths, done there or close by
+    .goto Burning Steppes,85.41,70.06
+    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
+    .accept 4262 >>Accept Overmaster Pyron
+    .target Jalinda Sprig
+    *Overmaster Pyron: needed for quests in Blackrock Depths
 step
-    .goto Burning Steppes,77.32,61.90
-    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,3
-    .mob Black Wyrmkin
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .accept 4182 >>Accept Dragonkin Menace
+    .target Helendis Riverhorn
+    *Dragonkin Menace: needed for quests in Blackrock Depths, Blackrock Spire
 step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .accept 4726 >>Accept Broodling Essence
-    .target Tinkee Steamboil
-    *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4296 >>Accept Tablet of the Seven
-    .accept 4123 >>Accept The Heart of the Mountain
-    .target Maxwort Uberglint
-    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,59.19,32.29
+    .goto Burning Steppes,91.86,38.48
     >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
     .complete 4726,1
-step
-    .goto Burning Steppes,59.64,37.69
-    >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
-    *The Smoldering Ruins of Thaurissan: keep it, you turn it in when you go to Royal Historian Archesonus in Ironforge
-    .complete 3701,1
-    .isOnQuest 3701
-step
-    .goto Burning Steppes,54.12,40.76
-    >>Open |cRXP_PICK_Tablet of the Seven|r. Loot |cRXP_LOOT_Tablet Transcript|r (Tablet of the Seven)
-    .complete 4296,1
-step
-    .goto Burning Steppes,39.33,55.30
-    >>Kill |cRXP_ENEMY_Gor'tesh|r. Loot |cRXP_LOOT_Gor'tesh's Lopped Off Head|r (Gor'tesh the Brute Lord)
-    .complete 3824,1
-    .mob Gor'tesh
-step
-    .goto Burning Steppes,41.14,34.92
-    >>Kill |cRXP_ENEMY_Blackrock Warlock|r, |cRXP_ENEMY_Blackrock Slayer|r or |cRXP_ENEMY_Blackrock Battlemaster|r. Loot |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
-    .complete 4283,1
-    .mob Blackrock Warlock
-    .mob Blackrock Slayer
-    .mob Blackrock Battlemaster
-step
-    .goto Burning Steppes,36.00,22.20
-    >>Kill |cRXP_ENEMY_Ragged Traveler|r (elite, bring help). Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
-    .complete 4286,1
-    .mob Ragged Traveler
-step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
-    .complete 4224,1
-    .target Ragged John
-    .isOnQuest 4224
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .turnin 4296 >>Turn in Tablet of the Seven
-    .target Maxwort Uberglint
-step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .turnin 4726 >>Turn in Broodling Essence
-    .accept 4808 >>Accept Felnok Steelspring
-    .target Tinkee Steamboil
-    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
-    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
-step
-    .goto Burning Steppes,66.06,21.95
-    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .turnin -4324,1 >>Turn in Yuka Screwspigot if you have it
-    .accept 4136 >>Accept Ribbly Screwspigot
-    .target Yuka Screwspigot
-    *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,84.90,28.47
-    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
-    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,4
-    .complete 4182,2
-    .mob Black Drake
-    .mob Black Dragonspawn
+    .complete 4182,1
+    .mob Black Broodling
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame
+    .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
     *A Taste of Flame: needed for quests in Blackrock Depths
     *Only if you have done Trinkets... (3481, starts in Searing Gorge)
@@ -222,22 +129,69 @@ step
     .target Cyrus Therepentous
     .isOnQuest 4022
 step
-    .goto Burning Steppes,91.86,38.48
-    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    .complete 4182,1
-    .mob Black Broodling
+    .goto Burning Steppes,85.41,27.20
+    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,2
+    .complete 4182,4
+    .mob Black Dragonspawn
+    .mob Black Drake
 step
-    .goto Burning Steppes,85.82,68.95
-    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .turnin 4182 >>Turn in Dragonkin Menace
-    .accept 4183 >>Accept The True Masters
-    .target Helendis Riverhorn
-    *The True Masters: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
-    *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
+    .goto Burning Steppes,66.06,21.95
+    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
+    .turnin -4324,1 >>Turn in Yuka Screwspigot if you have it
+    .accept 4136 >>Accept Ribbly Screwspigot
+    .target Yuka Screwspigot
+    *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
+    .complete 4224,1
+    .target Ragged John
+    .isOnQuest 4224
+step
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .turnin 4296 >>Turn in Tablet of the Seven
+    .target Maxwort Uberglint
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4726 >>Turn in Broodling Essence
+    .accept 4808 >>Accept Felnok Steelspring (level 50)
+    .target Tinkee Steamboil
+    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
+    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
+step
+    .goto Burning Steppes,80.56,42.82
+    >>Kill |cRXP_ENEMY_Firegut Brute|r (Extinguish the Firegut)
+    >>Kill |cRXP_ENEMY_Firegut Ogre Mage|r (Extinguish the Firegut)
+    >>Kill |cRXP_ENEMY_Firegut Ogre|r (Extinguish the Firegut)
+    .complete 3823,3
+    .complete 3823,1
+    .complete 3823,2
+    .mob Firegut Brute
+    .mob Firegut Ogre Mage
+    .mob Firegut Ogre
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .turnin 4283 >>Turn in FIFTY! YEP!
+    .turnin 3823 >>Turn in Extinguish the Firegut
+    .accept 3824 >>Accept Gor'tesh the Brute Lord
+    .target Oralius
+step
+    .goto Burning Steppes,39.33,55.30
+    >>Kill |cRXP_ENEMY_Gor'tesh|r. Loot |cRXP_LOOT_Gor'tesh's Lopped Off Head|r (Gor'tesh the Brute Lord)
+    .complete 3824,1
+    .mob Gor'tesh
+step
+    .goto Burning Steppes,77.32,61.90
+    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,3
+    .mob Black Wyrmkin
+step
+    .goto Burning Steppes,84.56,68.68
+    >>Talk to |cRXP_FRIENDLY_Oralius|r
     .turnin 3824 >>Turn in Gor'tesh the Brute Lord
     .accept 3825 >>Accept Ogre Head On A Stick = Party
     .target Oralius
@@ -247,11 +201,13 @@ step
     .complete 3825,1
     .use 11079
 step
-    .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
-    .turnin 3825 >>Turn in Ogre Head On A Stick = Party
-    .turnin 4286 >>Turn in The Good Stuff
-    .target Oralius
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .turnin 4182 >>Turn in Dragonkin Menace
+    .accept 4183 >>Accept The True Masters
+    .target Helendis Riverhorn
+    *The True Masters: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
+    *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -267,23 +223,35 @@ step
     *Marshal Windsor: needed for quests in Blackrock Depths, Blackrock Spire
     .isQuestTurnedIn 4224
 step
-    .goto Burning Steppes,84.74,69.02,0
-    >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
-    .xp 55
+    .goto Burning Steppes,84.56,68.68
+    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    .turnin 3825 >>Turn in Ogre Head On A Stick = Party
+    .target Oralius
+step
+    .goto Burning Steppes,84.56,68.68,0
+    >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
+    .xp 53
+step
+    .goto Burning Steppes,84.56,68.68
+    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    .accept 4283 >>Accept FIFTY! YEP!
+    .accept 4286 >>Accept The Good Stuff
+    .target Oralius
+    *The Good Stuff: a quest of Blackrock Depths, done there or close by
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -5002,1 >>Turn in Message to Maxwell if you have it
+    .turnin -5089,1 >>Turn in General Drakkisath's Command if you have it
     .target Marshal Maxwell
-    .isOnQuest 5002
+    .isOnQuest 5089
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 5081 >>Accept Maxwell's Mission
+    .accept 5102 >>Accept General Drakkisath's Demise (level 55)
     .target Marshal Maxwell
-    *Maxwell's Mission: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Only if you have done Message to Maxwell (5002)
-    .isQuestTurnedIn 5002
+    *General Drakkisath's Demise: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Only if you have done General Drakkisath's Command (5089)
+    .isQuestTurnedIn 5089
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -302,38 +270,106 @@ step
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -5089,1 >>Turn in General Drakkisath's Command if you have it
+    .turnin -5002,1 >>Turn in Message to Maxwell if you have it
     .target Marshal Maxwell
-    .isOnQuest 5089
+    .isOnQuest 5002
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 5102 >>Accept General Drakkisath's Demise
+    .accept 5081 >>Accept Maxwell's Mission (level 55)
     .target Marshal Maxwell
-    *General Drakkisath's Demise: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Only if you have done General Drakkisath's Command (5089)
-    .isQuestTurnedIn 5089
+    *Maxwell's Mission: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Only if you have done Message to Maxwell (5002)
+    .isQuestTurnedIn 5002
 step
-    .goto Burning Steppes,84.84,69.12
-    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
-    .turnin -4766,1 >>Turn in Mayara Brightwing if you have it
-    .accept 4764 >>Accept Doomrigger's Clasp
-    .target Mayara Brightwing
-    *Doomrigger's Clasp: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin -4810,1 >>Turn in Return to Tinkee if you have it
+    .turnin -4907,1 >>Turn in Tinkee Steamboil if you have it
+    .target Tinkee Steamboil
+    .isOnQuest 4810,4907
 step
-    .goto Burning Steppes,84.84,69.12
-    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
-    .accept 4765 >>Accept Delivery to Ridgewell
-    .target Mayara Brightwing
-    *Delivery to Ridgewell: keep it, you turn it in when you go to Count Remington Ridgewell in Stormwind City
-    *Delivery to Ridgewell: a quest of Blackrock Spire, done there or close by
-    .isQuestTurnedIn 4764
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 4734 >>Accept Egg Freezing (level 57)
+    .target Tinkee Steamboil
+    *Egg Freezing: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Only if you have done Return to Tinkee (4810, starts in Winterspring)
+    .isQuestTurnedIn 4810
 step
-    .goto Burning Steppes,85.82,68.95
-    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .accept 4701 >>Accept Put Her Down
-    .target Helendis Riverhorn
-    *Put Her Down: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 4735 >>Accept Egg Collection (level 57)
+    .target Tinkee Steamboil
+    *Egg Collection: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .isQuestTurnedIn 4734
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 5522 >>Accept Leonid Barthalomew (level 57)
+    .target Tinkee Steamboil
+    *Leonid Barthalomew: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
+    *Leonid Barthalomew: needed for quests in Scholomance
+    .isQuestTurnedIn 4735
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    .accept 4866 >>Accept Mother's Milk (level 55)
+    .target Ragged John
+    *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
+step
+    .goto Burning Steppes,41.14,34.92
+    >>Kill |cRXP_ENEMY_Blackrock Warlock|r, |cRXP_ENEMY_Blackrock Slayer|r or |cRXP_ENEMY_Blackrock Battlemaster|r. Loot |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
+    .complete 4283,1
+    .mob Blackrock Warlock
+    .mob Blackrock Slayer
+    .mob Blackrock Battlemaster
+step
+    .goto Burning Steppes,26.40,24.45
+    >>Click |cRXP_PICK_Book|r
+    .accept 84396 >>Accept Magma or Lava?
+step
+    .goto Burning Steppes,26.40,24.45
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
+    *Magma or Lava?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84396,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Overmaster Pyron)
+    .complete 4262,1
+    .mob Overmaster Pyron
+step
+    .goto Burning Steppes,36.00,22.20
+    >>Kill |cRXP_ENEMY_Ragged Traveler|r (elite, bring help). Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
+    .complete 4286,1
+    .mob Ragged Traveler
+step
+    .goto Burning Steppes,53.00,24.40
+    >>Talk to |cRXP_FRIENDLY_Red Bag|r
+    .turnin -84146,1 >>Turn in Red Bag Blues if you have it
+    .target Red Bag
+    .isOnQuest 84146
+step
+    .goto Burning Steppes,53.00,24.40
+    >>Talk to |cRXP_FRIENDLY_Red Bag|r
+    .accept 84211 >>Accept Poacher's Den (level 58)
+    .target Red Bag
+    *Only if you have done Red Bag Blues (84146, starts in Winterspring)
+    .isQuestTurnedIn 84146
+step
+    .goto Burning Steppes,52.82,24.77
+    >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
+    *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
+    .complete 84211,2
+    .isOnQuest 84211
+step
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why (level 55)
+    .target Kibler
+    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
@@ -348,74 +384,36 @@ step
     *A Taste of Flame: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4022
 step
-    .goto Burning Steppes,65.89,21.92
-    >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .target Kibler
-    *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .goto Burning Steppes,84.56,68.68
+    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    .turnin 4283 >>Turn in FIFTY! YEP!
+    .turnin 4286 >>Turn in The Good Stuff
+    .target Oralius
 step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .turnin -4810,1 >>Turn in Return to Tinkee if you have it
-    .turnin -4907,1 >>Turn in Tinkee Steamboil if you have it
-    .target Tinkee Steamboil
-    .isOnQuest 4810,4907
+    .goto Burning Steppes,84.84,69.12
+    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
+    .turnin -4766,1 >>Turn in Mayara Brightwing if you have it
+    .accept 4764 >>Accept Doomrigger's Clasp (level 57)
+    .target Mayara Brightwing
+    *Doomrigger's Clasp: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .accept 4734 >>Accept Egg Freezing
-    .target Tinkee Steamboil
-    *Egg Freezing: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *Only if you have done Return to Tinkee (4810, starts in Winterspring)
-    .isQuestTurnedIn 4810
+    .goto Burning Steppes,84.84,69.12
+    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
+    .accept 4765 >>Accept Delivery to Ridgewell (level 57)
+    .target Mayara Brightwing
+    *Delivery to Ridgewell: keep it, you turn it in when you go to Count Remington Ridgewell in Stormwind City
+    *Delivery to Ridgewell: a quest of Blackrock Spire, done there or close by
+    .isQuestTurnedIn 4764
 step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .accept 4735 >>Accept Egg Collection
-    .target Tinkee Steamboil
-    *Egg Collection: done inside Blackrock Spire. Pick it up now, finish it with a group
-    .isQuestTurnedIn 4734
+    .goto Burning Steppes,85.41,70.06
+    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
+    .turnin 4262 >>Turn in Overmaster Pyron
+    .accept 4263 >>Accept Incendius!
+    .target Jalinda Sprig
+    *Incendius!: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .accept 5522 >>Accept Leonid Barthalomew
-    .target Tinkee Steamboil
-    *Leonid Barthalomew: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
-    *Leonid Barthalomew: needed for quests in Scholomance
-    .isQuestTurnedIn 4735
-step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r
-    .accept 4866 >>Accept Mother's Milk
-    .target Ragged John
-    *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,53.00,24.40
-    >>Talk to |cRXP_FRIENDLY_Red Bag|r
-    .turnin -84146,1 >>Turn in Red Bag Blues if you have it
-    .target Red Bag
-    .isOnQuest 84146
-step
-    .goto Burning Steppes,53.00,24.40
-    >>Talk to |cRXP_FRIENDLY_Red Bag|r
-    .accept 84211 >>Accept Poacher's Den
-    .target Red Bag
-    *Only if you have done Red Bag Blues (84146, starts in Winterspring)
-    .isQuestTurnedIn 84146
-step
-    .goto Burning Steppes,52.82,24.77
-    >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
-    *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
-    .complete 84211,2
-    .isOnQuest 84211
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Click |cRXP_PICK_Book|r
-    .accept 84396 >>Accept Magma or Lava?
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
-    *Magma or Lava?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84396,1
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .accept 4701 >>Accept Put Her Down (level 55)
+    .target Helendis Riverhorn
+    *Put Her Down: done inside Blackrock Spire. Pick it up now, finish it with a group

@@ -8,7 +8,7 @@
 
 step
     .goto Feralas,76.91,37.35,0
-    >>|cRXP_WARN_The quests for Dire Maul open between level 54 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Dire Maul, and those before them, open between level 54 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     *Bring Bolt of Runecloth for The Gordok Ogre Suit
     *Bring Rugged Leather for The Gordok Ogre Suit
     *Bring Rune Thread for The Gordok Ogre Suit
@@ -16,7 +16,7 @@ step
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
-    .accept 7563 >>Accept Rage of Blood << Warlock
+    .accept 7563 >>Accept Rage of Blood (level 60) << Warlock
     .target Mor'zul Bloodbringer
 step << Warlock
     .goto Winterspring,64.77,20.84
@@ -29,20 +29,20 @@ step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
     .turnin 7563 >>Turn in Rage of Blood << Warlock
-    .accept 7564 >>Accept Wildeyes << Warlock
+    .accept 7564 >>Accept Wildeyes (level 60) << Warlock
     .target Mor'zul Bloodbringer
 step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
     .turnin 7564 >>Turn in Wildeyes << Warlock
-    .accept 7623 >>Accept Lord Banehollow << Warlock
+    .accept 7623 >>Accept Lord Banehollow (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
-    .accept 7628 >>Accept Doomsday Candle << Warlock
-    .accept 7626 >>Accept Bell of Dethmoora << Warlock
-    .accept 7627 >>Accept Wheel of the Black March << Warlock
+    .accept 7628 >>Accept Doomsday Candle (level 60) << Warlock
+    .accept 7626 >>Accept Bell of Dethmoora (level 60) << Warlock
+    .accept 7627 >>Accept Wheel of the Black March (level 60) << Warlock
     .target Mor'zul Bloodbringer
 step << Warlock
     .goto Burning Steppes,31.69,66.49,0
@@ -63,13 +63,13 @@ step << Warlock
 step << Warlock
     .goto Blasted Lands,34.13,50.14
     >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
-    .accept 7581 >>Accept The Prison's Bindings << Warlock
+    .accept 7581 >>Accept The Prison's Bindings (level 60) << Warlock
     .target Daio the Decrepit
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
     .turnin 7623 >>Turn in Lord Banehollow << Warlock
-    .accept 7624 >>Accept Ulathek the Traitor << Warlock
+    .accept 7624 >>Accept Ulathek the Traitor (level 60) << Warlock
     .target Lord Banehollow
 step << Warlock
     .goto Felwood,40.76,48.42
@@ -80,7 +80,7 @@ step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
     .turnin 7624 >>Turn in Ulathek the Traitor << Warlock
-    .accept 7625 >>Accept Xorothian Stardust << Warlock
+    .accept 7625 >>Accept Xorothian Stardust (level 60) << Warlock
     .target Lord Banehollow
 step << Warlock
     .goto Felwood,36.18,44.46
@@ -94,8 +94,8 @@ step << Warlock
     .turnin 7626 >>Turn in Bell of Dethmoora << Warlock
     .turnin 7627 >>Turn in Wheel of the Black March << Warlock
     .turnin 7628 >>Turn in Doomsday Candle << Warlock
-    .accept 7629 >>Accept Imp Delivery << Warlock
-    .accept 7630 >>Accept Arcanite << Warlock
+    .accept 7629 >>Accept Imp Delivery (level 60) << Warlock
+    .accept 7630 >>Accept Arcanite (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
     .goto Western Plaguelands,69.70,73.20,0
@@ -117,7 +117,7 @@ step << Warlock
 step << Warlock
     .goto Burning Steppes,12.69,31.64
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
-    .accept 7631 >>Accept Dreadsteed of Xoroth << Warlock
+    .accept 7631 >>Accept Dreadsteed of Xoroth (level 60) << Warlock
     .target Mor'zul Bloodbringer
 step
     .goto Feralas,76.91,37.35

@@ -22,21 +22,21 @@ step
     .mob Winterfall Shaman
     .collect 12771,1,5083
     .use 12771
-    .accept 5083 >>Accept Winterfall Firewater
+    .accept 5083 >>Accept Winterfall Firewater (level 52)
 step
     .goto Winterspring,61.93,38.38
     >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
-    .accept 5054 >>Accept Ursius of the Shardtooth
+    .accept 5054 >>Accept Ursius of the Shardtooth (level 53)
     .target Storm Shadowhoof
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
-    .accept 3783 >>Accept Are We There, Yeti?
+    .accept 3783 >>Accept Are We There, Yeti? (level 52)
     .target Umi Rumplesnicker
 step
     .goto Winterspring,60.66,38.17
     >>Talk to |cRXP_FRIENDLY_Meggi Peppinrocker|r
-    .accept 6603 >>Accept Trouble in Winterspring!
+    .accept 6603 >>Accept Trouble in Winterspring! (level 52)
     .target Meggi Peppinrocker
 step
     .goto Winterspring,61.12,38.43
@@ -98,7 +98,7 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 4842 >>Accept Strange Sources
+    .accept 4842 >>Accept Strange Sources (level 51)
     .target Donova Snowden
     *Only if you have done The New Springs (980, starts in Un'Goro Crater)
     .isQuestTurnedIn 980
@@ -109,14 +109,14 @@ step
     .turnin 6603 >>Turn in Trouble in Winterspring!
     .turnin -3908,1 >>Turn in It's a Secret to Everybody if you have it
     .turnin -5085,1 >>Turn in Mystery Goo if you have it
-    .accept 5084 >>Accept Falling to Corruption
-    .accept 5082 >>Accept Threat of the Winterfall
+    .accept 5084 >>Accept Falling to Corruption (level 52)
+    .accept 5082 >>Accept Threat of the Winterfall (level 52)
     .target Donova Snowden
     *Falling to Corruption: keep it, you turn it in when you go to Deadwood Cauldron in Felwood
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 5086 >>Accept Toxic Horrors
+    .accept 5086 >>Accept Toxic Horrors (level 52)
     .target Donova Snowden
     *Only if you have done Mystery Goo (5085, starts in Felwood)
     .isQuestTurnedIn 5085
@@ -181,7 +181,7 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .accept 5087 >>Accept Winterfall Runners
+    .accept 5087 >>Accept Winterfall Runners (level 52)
     .target Donova Snowden
     .isQuestTurnedIn 5086
 step
@@ -256,14 +256,14 @@ step
 step
     .goto Winterspring,61.36,38.83
     >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
-    .accept 93406 >>Accept Unfrozen Deliveries
+    .accept 93406 >>Accept Unfrozen Deliveries (level 56)
     .target Innkeeper Vizzie
     *Only if you have done Mending Communications (93197, starts in Mount Hyjal)
     .isQuestTurnedIn 93197
 step
     .goto Winterspring,61.86,38.23
     >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r
-    .accept 97490 >>Accept Halt the Hail
+    .accept 97490 >>Accept Halt the Hail (level 56)
     .target Umaron Stragarelm
 step
     .goto Winterspring,61.92,38.30
@@ -474,7 +474,7 @@ step
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .accept 5161 >>Accept Wrath of the Blue Flight
+    .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
     *Wrath of the Blue Flight: needed for quests in Blackrock Spire
     *Only if you have done The Matron Protectorate (5160)
@@ -488,7 +488,7 @@ step
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .accept 5162 >>Accept Wrath of the Blue Flight
+    .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
     *Wrath of the Blue Flight: keep it, you turn it in when you go to Jeziba in Western Plaguelands
     *Wrath of the Blue Flight: needed for quests in Blackrock Spire
@@ -502,7 +502,7 @@ step
 step
     .goto Winterspring,61.36,38.83
     >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
-    .accept 93269 >>Accept Top of the Post
+    .accept 93269 >>Accept Top of the Post (level 56)
     .target Innkeeper Vizzie
     *Top of the Post: keep it, you turn it in when you go to Sebelia in Mount Hyjal
     .isQuestTurnedIn 93406
@@ -515,7 +515,7 @@ step
 step
     .goto Winterspring,61.63,38.61
     >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
-    .accept 4907 >>Accept Tinkee Steamboil
+    .accept 4907 >>Accept Tinkee Steamboil (level 57)
     .target Felnok Steelspring
     *Tinkee Steamboil: keep it, you turn it in when you go to Tinkee Steamboil in Burning Steppes
     *Tinkee Steamboil: a quest of Blackrock Spire, done there or close by

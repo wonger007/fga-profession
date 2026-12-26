@@ -116,7 +116,7 @@ step
 step
     .goto The Hinterlands,14.40,42.60
     >>Talk to |cRXP_FRIENDLY_Farseer Maret Firetend|r
-    .accept 86616 >>Accept Repurposed Totems
+    .accept 86616 >>Accept Repurposed Totems (level 45)
     .target Farseer Maret Firetend
 step
     .goto The Hinterlands,14.16,43.62

@@ -45,7 +45,7 @@ step
 step
     .goto The Hinterlands,30.73,46.90
     >>Talk to |cRXP_FRIENDLY_Rin'ji|r
-    .accept 2742 >>Accept Rin'ji is Trapped!
+    .accept 2742 >>Accept Rin'ji is Trapped! (level 42)
     .target Rin'ji
 step
     .goto The Hinterlands,34.58,56.33
@@ -79,7 +79,7 @@ step
     .goto The Hinterlands,86.30,59.01
     >>Click |cRXP_PICK_Rin'ji's Secret|r
     .turnin 2742 >>Turn in Rin'ji is Trapped!
-    .accept 2782 >>Accept Rin'ji's Secret
+    .accept 2782 >>Accept Rin'ji's Secret (level 42)
     *Rin'ji's Secret: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
 step
     .goto The Hinterlands,78.80,78.25,0
@@ -93,33 +93,80 @@ step
 step
     .goto The Hinterlands,79.08,78.99
     >>Click |cRXP_PICK_Call to Arms!|r
-    .accept 7861 >>Accept WANTED: Vile Priestess Hexx and Her Minions
-    .accept 7862 >>Accept Job Opening: Guard Captain of Revantusk Village
+    .accept 7862 >>Accept Job Opening: Guard Captain of Revantusk Village (level 46)
+    .accept 7861 >>Accept WANTED: Vile Priestess Hexx and Her Minions (level 46)
+step
+    .goto The Hinterlands,79.16,79.53
+    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
+    .accept 7849 >>Accept Separation Anxiety (level 46)
+    .accept 7828 >>Accept Stalking the Stalkers
+    .accept 7829 >>Accept Hunt the Savages
+    .accept 7830 >>Accept Avenging the Fallen
+    .target Huntsman Markhor
+step
+    .goto The Hinterlands,80.33,81.54
+    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r
+    .accept 7815 >>Accept Snapjaws, Mon!
+    .target Katoom the Angler
+step
+    .goto The Hinterlands,78.20,81.18
+    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r
+    .accept 7845 >>Accept Kidnapped Elder Torntusk! (level 46)
+    .accept 7850 >>Accept Dark Vessels (level 46)
+    .target Primal Torntusk
+step
+    .goto The Hinterlands,77.23,80.13
+    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
+    .accept 7839 >>Accept Vilebranch Hooligans
+    .target Smith Slagtree
+step
+    .goto The Hinterlands,69.22,53.89
+    >>Kill |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
+    .complete 7828,1
+    .mob Silvermane Stalker
+step
+    .goto The Hinterlands,60.60,52.20
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
+    .complete 7830,1
+    .mob Razorbeak Skylord
+step
+    .goto The Hinterlands,60.40,47.00
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r, |cRXP_ENEMY_Razorbeak Skylord|r or |cRXP_ENEMY_Jade Ooze|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
+    .mob Savage Owlbeast
+    .mob Razorbeak Skylord
+    .mob Jade Ooze
+    .collect 8704,1,485
+    .use 8704
+    .accept 485 >>Accept Find OOX-09/HL!
+step
+    .goto The Hinterlands,57.40,42.60
+    >>Open |cRXP_PICK_Slagtree's Lost Tools|r. Loot |cRXP_LOOT_Slagtree's Lost Tools|r (Vilebranch Hooligans)
+    .complete 7839,1
+step
+    .goto The Hinterlands,49.35,37.66
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
+    .turnin 485 >>Turn in Find OOX-09/HL!
+    .accept 836 >>Accept Rescue OOX-09/HL!
+    .target Homing Robot OOX-09/HL
+step
+    .goto The Hinterlands,79.14,61.36
+    >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
+    >>Kill |cRXP_ENEMY_Saltwater Snapjaw|r (Snapjaws, Mon!)
+    *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
+    .complete 836,1
+    .complete 7815,1
+    .mob Saltwater Snapjaw
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
     .accept 7841 >>Accept Message to the Wildhammer
     .target Otho Moji'ko
 step
-    .goto The Hinterlands,79.16,79.53
-    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
-    .accept 7828 >>Accept Stalking the Stalkers
-    .accept 7829 >>Accept Hunt the Savages
-    .accept 7830 >>Accept Avenging the Fallen
-    .accept 7849 >>Accept Separation Anxiety
-    .target Huntsman Markhor
-step
     .goto The Hinterlands,80.33,81.54
     >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r
-    .accept 7815 >>Accept Snapjaws, Mon!
+    .turnin 7815 >>Turn in Snapjaws, Mon!
     .accept 7816 >>Accept Gammerita, Mon!
     .target Katoom the Angler
-step
-    .goto The Hinterlands,78.20,81.18
-    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r
-    .accept 7845 >>Accept Kidnapped Elder Torntusk!
-    .accept 7850 >>Accept Dark Vessels
-    .target Primal Torntusk
 step
     .goto The Hinterlands,78.14,81.38
     >>Talk to |cRXP_FRIENDLY_Lard|r
@@ -128,60 +175,18 @@ step
 step
     .goto The Hinterlands,77.23,80.13
     >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
-    .accept 7839 >>Accept Vilebranch Hooligans
+    .turnin 7839 >>Turn in Vilebranch Hooligans
     .target Smith Slagtree
-step
-    .goto The Hinterlands,65.89,80.40
-    >>Kill |cRXP_ENEMY_Vilebranch Blood Drinker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
-    .complete 7862,3
-    .mob Vilebranch Blood Drinker
-step
-    .goto The Hinterlands,59.69,77.84
-    >>Talk to |cRXP_FRIENDLY_Elder Torntusk|r
-    .turnin 7845 >>Turn in Kidnapped Elder Torntusk!
-    .accept 7846 >>Accept Recover the Key!
-    .target Elder Torntusk
-step
-    .goto The Hinterlands,59.47,78.26
-    >>Kill |cRXP_ENEMY_Vile Priestess Hexx|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
-    .complete 7861,1
-    .mob Vile Priestess Hexx
-step
-    .goto The Hinterlands,57.66,81.51
-    >>Kill |cRXP_ENEMY_Vilebranch Aman'zasi Guard|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
-    .complete 7861,2
-    .mob Vilebranch Aman'zasi Guard
-step
-    .goto The Hinterlands,57.32,86.64
-    >>Kill |cRXP_ENEMY_Hitah'ya the Keeper|r (elite, bring help). Loot |cRXP_LOOT_Shackle Key|r (Recover the Key!)
-    .complete 7846,1
-    .mob Hitah'ya the Keeper
-step
-    .goto The Hinterlands,57.58,86.79
-    >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
-    *The Ancient Egg: keep it, you turn it in when you go to Yeh'kinya in Tanaris
-    .complete 4787,1
-    .isOnQuest 4787
-step
-    .goto The Hinterlands,59.69,77.84
-    >>Talk to |cRXP_FRIENDLY_Elder Torntusk|r
-    .turnin 7846 >>Turn in Recover the Key!
-    .accept 7847 >>Accept Return to Primal Torntusk
-    .target Elder Torntusk
-step
-    .goto The Hinterlands,62.11,75.35
-    >>Open |cRXP_PICK_Pile of Bones|r. Loot |cRXP_LOOT_Huntsman Malkhor's Bones|r (Separation Anxiety)
-    >>Kill |cRXP_ENEMY_Vilebranch Shadow Hunter|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
-    .complete 7849,2
-    .complete 7862,2
-    .mob Vilebranch Shadow Hunter
 step
     .goto The Hinterlands,65.34,73.36
     >>Open |cRXP_PICK_Vessel of Tainted Blood|r. Loot |cRXP_LOOT_Vessel of Tainted Blood|r (Dark Vessels)
     >>Kill |cRXP_ENEMY_Vilebranch Berserker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
+    >>Kill |cRXP_ENEMY_Vilebranch Shadow Hunter|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7850,1
     .complete 7862,1
+    .complete 7862,2
     .mob Vilebranch Berserker
+    .mob Vilebranch Shadow Hunter
 step
     .goto The Hinterlands,60.55,67.59
     >>Kill |cRXP_ENEMY_Vilebranch Soul Eater|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
@@ -191,11 +196,6 @@ step
     .goto The Hinterlands,58.56,64.76
     >>Open |cRXP_PICK_Pile of Skulls|r. Loot |cRXP_LOOT_Huntsman Malkhor's Skull|r (Separation Anxiety)
     .complete 7849,1
-step
-    .goto The Hinterlands,47.56,66.49
-    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
-    .complete 7844,2
-    .mob Vilebranch Soothsayer
 step
     .goto The Hinterlands,26.71,48.59
     >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
@@ -241,29 +241,6 @@ step
     .complete 77,1
     .isOnQuest 77
 step
-    .goto The Hinterlands,57.40,42.60
-    >>Open |cRXP_PICK_Slagtree's Lost Tools|r. Loot |cRXP_LOOT_Slagtree's Lost Tools|r (Vilebranch Hooligans)
-    .complete 7839,1
-step
-    .goto The Hinterlands,60.40,47.00
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r, |cRXP_ENEMY_Razorbeak Skylord|r or |cRXP_ENEMY_Jade Ooze|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
-    .mob Savage Owlbeast
-    .mob Razorbeak Skylord
-    .mob Jade Ooze
-    .collect 8704,1,485
-    .use 8704
-    .accept 485 >>Accept Find OOX-09/HL!
-step
-    .goto The Hinterlands,60.60,52.20
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
-    .complete 7830,1
-    .mob Razorbeak Skylord
-step
-    .goto The Hinterlands,69.22,53.89
-    >>Kill |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
-    .complete 7828,1
-    .mob Silvermane Stalker
-step
     .goto The Hinterlands,70.45,47.49
     >>Kill |cRXP_ENEMY_Vilebranch Scalper|r (Cannibalistic Cousins)
     .complete 7844,1
@@ -279,47 +256,58 @@ step
     .complete 7816,1
     .mob Gammerita
 step
-    .goto The Hinterlands,80.68,61.84
-    >>Kill |cRXP_ENEMY_Saltwater Snapjaw|r (Snapjaws, Mon!)
-    .complete 7815,1
-    .mob Saltwater Snapjaw
-step
-    .goto The Hinterlands,77.95,77.83
-    >>Talk to |cRXP_FRIENDLY_Qujo|r
-    .accept 98203 >>Accept Witch Doctor Ti'ik
-    .target Qujo
-step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
     .turnin 7841 >>Turn in Message to the Wildhammer
     .accept 7842 >>Accept Another Message to the Wildhammer
     .target Otho Moji'ko
 step
-    .goto The Hinterlands,79.16,79.53
-    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
-    .turnin 7830 >>Turn in Avenging the Fallen
-    .turnin 7828 >>Turn in Stalking the Stalkers
-    .turnin 7829 >>Turn in Hunt the Savages
-    .turnin 7849 >>Turn in Separation Anxiety
-    .target Huntsman Markhor
+    .goto The Hinterlands,77.95,77.83
+    >>Talk to |cRXP_FRIENDLY_Qujo|r
+    .accept 98203 >>Accept Witch Doctor Ti'ik
+    .target Qujo
 step
-    .goto The Hinterlands,78.20,81.18
-    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r
-    .turnin 7847 >>Turn in Return to Primal Torntusk
-    .turnin 7850 >>Turn in Dark Vessels
-    .turnin 7861 >>Turn in WANTED: Vile Priestess Hexx and Her Minions
-    .turnin 7862 >>Turn in Job Opening: Guard Captain of Revantusk Village
-    .target Primal Torntusk
+    .goto The Hinterlands,65.89,80.40
+    >>Kill |cRXP_ENEMY_Vilebranch Blood Drinker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
+    .complete 7862,3
+    .mob Vilebranch Blood Drinker
 step
-    .goto The Hinterlands,78.14,81.38
-    >>Talk to |cRXP_FRIENDLY_Lard|r
-    .turnin 7840 >>Turn in Lard Lost His Lunch
-    .target Lard
+    .goto The Hinterlands,62.11,75.35
+    >>Open |cRXP_PICK_Pile of Bones|r. Loot |cRXP_LOOT_Huntsman Malkhor's Bones|r (Separation Anxiety)
+    .complete 7849,2
 step
-    .goto The Hinterlands,77.23,80.13
-    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
-    .turnin 7839 >>Turn in Vilebranch Hooligans
-    .target Smith Slagtree
+    .goto The Hinterlands,59.69,77.84
+    >>Talk to |cRXP_FRIENDLY_Elder Torntusk|r
+    .turnin 7845 >>Turn in Kidnapped Elder Torntusk!
+    .accept 7846 >>Accept Recover the Key! (level 46)
+    .target Elder Torntusk
+step
+    .goto The Hinterlands,57.58,86.79
+    >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
+    *The Ancient Egg: keep it, you turn it in when you go to Yeh'kinya in Tanaris
+    .complete 4787,1
+    .isOnQuest 4787
+step
+    .goto The Hinterlands,57.32,86.64
+    >>Kill |cRXP_ENEMY_Hitah'ya the Keeper|r (elite, bring help). Loot |cRXP_LOOT_Shackle Key|r (Recover the Key!)
+    .complete 7846,1
+    .mob Hitah'ya the Keeper
+step
+    .goto The Hinterlands,57.66,81.51
+    >>Kill |cRXP_ENEMY_Vilebranch Aman'zasi Guard|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
+    .complete 7861,2
+    .mob Vilebranch Aman'zasi Guard
+step
+    .goto The Hinterlands,59.47,78.26
+    >>Kill |cRXP_ENEMY_Vile Priestess Hexx|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
+    .complete 7861,1
+    .mob Vile Priestess Hexx
+step
+    .goto The Hinterlands,59.69,77.84
+    >>Talk to |cRXP_FRIENDLY_Elder Torntusk|r
+    .turnin 7846 >>Turn in Recover the Key!
+    .accept 7847 >>Accept Return to Primal Torntusk (level 46)
+    .target Elder Torntusk
 step
     .goto The Hinterlands,33.75,75.21
     >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
@@ -357,15 +345,26 @@ step
     .accept 7843 >>Accept The Final Message to the Wildhammer
     .target Otho Moji'ko
 step
-    .goto The Hinterlands,78.80,78.25
-    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r
-    .turnin 7844 >>Turn in Cannibalistic Cousins
-    .target Mystic Yayo'jin
+    .goto The Hinterlands,79.16,79.53
+    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
+    .turnin 7829 >>Turn in Hunt the Savages
+    .turnin 7830 >>Turn in Avenging the Fallen
+    .turnin 7849 >>Turn in Separation Anxiety
+    .turnin 7828 >>Turn in Stalking the Stalkers
+    .target Huntsman Markhor
 step
-    .goto The Hinterlands,77.95,77.83
-    >>Talk to |cRXP_FRIENDLY_Qujo|r
-    .turnin 98203 >>Turn in Witch Doctor Ti'ik
-    .target Qujo
+    .goto The Hinterlands,78.20,81.18
+    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r
+    .turnin 7861 >>Turn in WANTED: Vile Priestess Hexx and Her Minions
+    .turnin 7847 >>Turn in Return to Primal Torntusk
+    .turnin 7850 >>Turn in Dark Vessels
+    .turnin 7862 >>Turn in Job Opening: Guard Captain of Revantusk Village
+    .target Primal Torntusk
+step
+    .goto The Hinterlands,78.14,81.38
+    >>Talk to |cRXP_FRIENDLY_Lard|r
+    .turnin 7840 >>Turn in Lard Lost His Lunch
+    .target Lard
 step
     .goto The Hinterlands,34.76,68.27
     >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
@@ -391,16 +390,20 @@ step
     *Ripple Delivery: keep it, you turn it in when you go to Dran Droffers in Orgrimmar
     .isQuestTurnedIn 77
 step
-    .goto The Hinterlands,49.35,37.66
-    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
-    .turnin 485 >>Turn in Find OOX-09/HL!
-    .accept 836 >>Accept Rescue OOX-09/HL!
-    .target Homing Robot OOX-09/HL
+    .goto The Hinterlands,47.56,66.49
+    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
+    .complete 7844,2
+    .mob Vilebranch Soothsayer
 step
-    .goto The Hinterlands,79.14,61.36
-    >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
-    *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 836,1
+    .goto The Hinterlands,77.95,77.83
+    >>Talk to |cRXP_FRIENDLY_Qujo|r
+    .turnin 98203 >>Turn in Witch Doctor Ti'ik
+    .target Qujo
+step
+    .goto The Hinterlands,78.80,78.25
+    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r
+    .turnin 7844 >>Turn in Cannibalistic Cousins
+    .target Mystic Yayo'jin
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
@@ -409,6 +412,5 @@ step
 step
     .goto The Hinterlands,80.33,81.54
     >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r
-    .turnin 7815 >>Turn in Snapjaws, Mon!
     .turnin 7816 >>Turn in Gammerita, Mon!
     .target Katoom the Angler

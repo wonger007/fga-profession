@@ -46,7 +46,7 @@ step
 step
     .goto Stranglethorn Vale,32.16,27.72
     >>Talk to |cRXP_FRIENDLY_Nimboya|r
-    .accept 581 >>Accept Hunt for Yenniku
+    .accept 581 >>Accept Hunt for Yenniku (level 30)
     .target Nimboya
 step
     .goto Stranglethorn Vale,35.66,10.53
@@ -228,12 +228,12 @@ step
 step
     .goto Stranglethorn Vale,32.12,29.24
     >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
-    .accept 570 >>Accept Mok'thardin's Enchantment
+    .accept 570 >>Accept Mok'thardin's Enchantment (level 33)
     .target Far Seer Mok'thardin
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
-    .accept 568 >>Accept The Defense of Grom'gol
+    .accept 568 >>Accept The Defense of Grom'gol (level 33)
     .target Commander Aggro'gosh
 step
     .goto Stranglethorn Vale,32.16,27.72
@@ -253,7 +253,7 @@ step
 step
     .goto Stranglethorn Vale,32.77,28.45
     >>Talk to |cRXP_FRIENDLY_Gemmil|r
-    .accept 97453 >>Accept Weed Whacked
+    .accept 97453 >>Accept Weed Whacked (level 33)
     .target Gemmil
 step
     .goto Stranglethorn Vale,33.82,28.54
@@ -346,7 +346,7 @@ step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
     .turnin 568 >>Turn in The Defense of Grom'gol
-    .accept 569 >>Accept The Defense of Grom'gol
+    .accept 569 >>Accept The Defense of Grom'gol (level 33)
     .target Commander Aggro'gosh
 step
     .goto Stranglethorn Vale,32.70,29.23
@@ -543,7 +543,7 @@ step
 step
     .goto Stranglethorn Vale,28.10,76.22
     >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r
-    .accept 595 >>Accept The Bloodsail Buccaneers
+    .accept 595 >>Accept The Bloodsail Buccaneers (level 37)
     .target First Mate Crazz
 step
     .goto Stranglethorn Vale,27.37,74.08
@@ -572,7 +572,7 @@ step
     .goto Stranglethorn Vale,27.28,69.52
     >>Click |cRXP_PICK_Bloodsail Correspondence|r
     .turnin 595 >>Turn in The Bloodsail Buccaneers
-    .accept 597 >>Accept The Bloodsail Buccaneers
+    .accept 597 >>Accept The Bloodsail Buccaneers (level 37)
 step
     .goto Stranglethorn Vale,26.90,73.59
     >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r
@@ -595,12 +595,12 @@ step
     .goto Stranglethorn Vale,28.10,76.22
     >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r
     .turnin 597 >>Turn in The Bloodsail Buccaneers
-    .accept 599 >>Accept The Bloodsail Buccaneers
+    .accept 599 >>Accept The Bloodsail Buccaneers (level 37)
     .target First Mate Crazz
 step
     .goto Stranglethorn Vale,28.59,75.90
     >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r
-    .accept 576 >>Accept Keep An Eye Out
+    .accept 576 >>Accept Keep An Eye Out (level 37)
     .target Dizzy One-Eye
 step
     .goto Stranglethorn Vale,27.17,77.01
@@ -624,7 +624,7 @@ step
 step
     .goto Stranglethorn Vale,27.00,77.13
     >>Talk to |cRXP_FRIENDLY_Kebok|r
-    .accept 209 >>Accept Skullsplitter Tusks
+    .accept 209 >>Accept Skullsplitter Tusks (level 37)
     .target Kebok
 step
     .goto Stranglethorn Vale,26.98,77.29
@@ -642,7 +642,7 @@ step
 step
     .goto Stranglethorn Vale,26.92,77.35
     >>Talk to |cRXP_FRIENDLY_Deeg|r
-    .accept 587 >>Accept Up to Snuff
+    .accept 587 >>Accept Up to Snuff (level 37)
     .target Deeg
 step
     .goto Stranglethorn Vale,29.44,89.12
@@ -1288,7 +1288,7 @@ step
 step
     .goto Stranglethorn Vale,28.36,76.35
     >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
-    .accept 3721 >>Accept An OOX of Your Own
+    .accept 3721 >>Accept An OOX of Your Own (level 45)
     .target Oglethorpe Obnoticus
     *Only if you have done Rescue OOX-17/TN! (648, starts in Tanaris); Rescue OOX-09/HL! (836, starts in The Hinterlands); Rescue OOX-22/FE! (2767, starts in Feralas)
     .isQuestTurnedIn 648
@@ -1328,7 +1328,7 @@ step
 step
     .goto Stranglethorn Vale,28.51,75.77
     >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
-    .accept 96379 >>Accept State Secrets
+    .accept 96379 >>Accept State Secrets (level 48)
     .target Rix Xizzix
     *State Secrets: a quest of Alcaz Prison, done there or close by
     *Only if you have done More Valuable Than Gold (96337)
@@ -1349,12 +1349,12 @@ step
     >>Open |cRXP_PICK_Half-Buried Bottle|r until you get |cRXP_LOOT_Carefully Folded Note|r, then use it to start the quest
     .collect 4098,1,594
     .use 4098
-    .accept 594 >>Accept Message in a Bottle
+    .accept 594 >>Accept Message in a Bottle (level 45)
 step
     .goto Stranglethorn Vale,38.53,80.58
     >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
     .turnin 594 >>Turn in Message in a Bottle
-    .accept 630 >>Accept Message in a Bottle
+    .accept 630 >>Accept Message in a Bottle (level 45)
     .target Princess Poobah
 step
     .goto Stranglethorn Vale,40.95,83.90

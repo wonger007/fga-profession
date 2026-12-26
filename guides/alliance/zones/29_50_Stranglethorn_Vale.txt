@@ -30,7 +30,7 @@ step
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
-    .accept 198 >>Accept Supplies to Private Thorsen
+    .accept 198 >>Accept Supplies to Private Thorsen (level 30)
     .accept 201 >>Accept Investigate the Camp
     .target Krazek
 step
@@ -86,7 +86,7 @@ step
 step
     .goto Stranglethorn Vale,38.02,3.33
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
-    .accept 203 >>Accept The Second Rebellion
+    .accept 203 >>Accept The Second Rebellion (level 30)
     .target Sergeant Yohwa
     *The Second Rebellion: needed for quests in The Drowned City
 step
@@ -108,7 +108,7 @@ step
     .goto Stranglethorn Vale,40.34,8.44
     >>Talk to |cRXP_FRIENDLY_Private Thorsen|r
     .turnin 198 >>Turn in Supplies to Private Thorsen
-    .accept 215 >>Accept Jungle Secrets
+    .accept 215 >>Accept Jungle Secrets (level 30)
     .target Private Thorsen
 step
     .goto Stranglethorn Vale,38.04,3.01
@@ -165,7 +165,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Krazek|r
     .turnin -1115,1 >>Turn in The Rumormonger if you have it
     .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
-    .accept 616 >>Accept The Haunted Isle
+    .accept 616 >>Accept The Haunted Isle (level 32)
     .target Krazek
 step
     .goto Stranglethorn Vale,26.95,77.21
@@ -203,7 +203,7 @@ step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
     .turnin 616 >>Turn in The Haunted Isle
-    .accept 578 >>Accept The Stone of the Tides
+    .accept 578 >>Accept The Stone of the Tides (level 32)
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
@@ -369,7 +369,7 @@ step
 step
     .goto Stranglethorn Vale,37.74,3.30
     >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r
-    .accept 210 >>Accept Krazek's Cookery
+    .accept 210 >>Accept Krazek's Cookery (level 32)
     .target Corporal Kaleb
 step
     .goto Stranglethorn Vale,37.66,3.39
@@ -422,7 +422,7 @@ step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
     .turnin 578 >>Turn in The Stone of the Tides
-    .accept 601 >>Accept Water Elementals
+    .accept 601 >>Accept Water Elementals (level 32)
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
@@ -446,7 +446,7 @@ step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
     .turnin 601 >>Turn in Water Elementals
-    .accept 602 >>Accept Magical Analysis
+    .accept 602 >>Accept Magical Analysis (level 32)
     .target Baron Revilgaz
     *Magical Analysis: keep it, you turn it in when you go to Archmage Ansirem Runeweaver in Alterac Mountains
 step
@@ -459,7 +459,7 @@ step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
     .turnin 210 >>Turn in Krazek's Cookery
-    .accept 627 >>Accept Favor for Krazek
+    .accept 627 >>Accept Favor for Krazek (level 32)
     .target Krazek
 step
     .goto Stranglethorn Vale,27.12,77.21
@@ -496,7 +496,7 @@ step
 step
     .goto Stranglethorn Vale,28.10,76.22
     >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r
-    .accept 595 >>Accept The Bloodsail Buccaneers
+    .accept 595 >>Accept The Bloodsail Buccaneers (level 37)
     .target First Mate Crazz
 step
     .goto Stranglethorn Vale,27.37,74.08
@@ -507,21 +507,21 @@ step
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .accept 95322 >>Accept Get the Goods
+    .accept 95322 >>Accept Get the Goods (level 36)
     .target Caravaneer Ruzzgot
     *Only if you have done I Know a Guy (95295, starts in Riverglades)
     .isQuestTurnedIn 95295
 step
     .goto Stranglethorn Vale,26.35,73.56
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
-    .accept 97332 >>Accept Twice Misplaced Trust
+    .accept 97332 >>Accept Twice Misplaced Trust (level 36)
     .target Wharfmaster Lozgil
     *Twice Misplaced Trust: keep it, you turn it in when you go to Wharfmaster Whizzbuzz in Riverglades
 step
     .goto Stranglethorn Vale,27.28,69.52
     >>Click |cRXP_PICK_Bloodsail Correspondence|r
     .turnin 595 >>Turn in The Bloodsail Buccaneers
-    .accept 597 >>Accept The Bloodsail Buccaneers
+    .accept 597 >>Accept The Bloodsail Buccaneers (level 37)
 step
     .goto Stranglethorn Vale,27.39,69.42
     >>Get |cRXP_LOOT_Catelyn's Blade|r from |cRXP_FRIENDLY_"Pretty Boy" Duncan|r. You may have to buy it or do something for it ("Pretty Boy" Duncan)
@@ -542,14 +542,14 @@ step
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .accept 95325 >>Accept We've Been Robbed!
+    .accept 95325 >>Accept We've Been Robbed! (level 36)
     .target Caravaneer Ruzzgot
     .isQuestTurnedIn 95322
 step
     .goto Stranglethorn Vale,28.10,76.22
     >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r
     .turnin 597 >>Turn in The Bloodsail Buccaneers
-    .accept 599 >>Accept The Bloodsail Buccaneers
+    .accept 599 >>Accept The Bloodsail Buccaneers (level 37)
     .target First Mate Crazz
 step
     .goto Stranglethorn Vale,28.29,77.59
@@ -584,7 +584,7 @@ step
 step
     .goto Stranglethorn Vale,26.92,77.35
     >>Talk to |cRXP_FRIENDLY_Deeg|r
-    .accept 587 >>Accept Up to Snuff
+    .accept 587 >>Accept Up to Snuff (level 37)
     .target Deeg
 step
     .goto Arathi Highlands,84.59,31.28
@@ -739,7 +739,7 @@ step
 step
     .goto Stranglethorn Vale,42.77,18.54
     >>Click |cRXP_PICK_Venture Co. Ledger|r
-    .accept 95326 >>Accept The Big Payback
+    .accept 95326 >>Accept The Big Payback (level 36)
     .isQuestTurnedIn 95325
 step
     .goto Stranglethorn Vale,43.36,20.43
@@ -841,7 +841,7 @@ step
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .accept 95327 >>Accept All's Well That Ends Well
+    .accept 95327 >>Accept All's Well That Ends Well (level 36)
     .target Caravaneer Ruzzgot
     *All's Well That Ends Well: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
     .isQuestTurnedIn 95326
@@ -957,7 +957,7 @@ step
 step
     .goto Stranglethorn Vale,38.00,3.01
     >>Click |cRXP_PICK_Lost Shipping Crate|r
-    .accept 93443 >>Accept Lost Shipping Crate
+    .accept 93443 >>Accept Lost Shipping Crate (level 36)
     *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
 step
     .goto Stranglethorn Vale,37.74,3.30
@@ -1032,13 +1032,13 @@ step
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
     .turnin -2874,1 >>Turn in Deliver to MacKinley if you have it
     .accept 609 >>Accept Voodoo Dues
-    .accept 2872 >>Accept Stoley's Debt
+    .accept 2872 >>Accept Stoley's Debt (level 40)
     .target "Sea Wolf" MacKinley
     *Stoley's Debt: keep it, you turn it in when you go to Stoley in Tanaris
 step
     .goto Stranglethorn Vale,27.61,76.74
     >>Talk to |cRXP_FRIENDLY_Fin Fizracket|r
-    .accept 348 >>Accept Stranglethorn Fever
+    .accept 348 >>Accept Stranglethorn Fever (level 40)
     .target Fin Fizracket
 step
     .goto Stranglethorn Vale,27.17,77.01
@@ -1053,7 +1053,7 @@ step
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
-    .accept 2864 >>Accept Tran'rek
+    .accept 2864 >>Accept Tran'rek (level 40)
     .target Krazek
     *Tran'rek: keep it, you turn it in when you go to Tran'rek in Tanaris
     *Tran'rek: a quest of Zul'Farrak, done there or close by
@@ -1245,7 +1245,7 @@ step
 step
     .goto Stranglethorn Vale,28.36,76.35
     >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
-    .accept 3721 >>Accept An OOX of Your Own
+    .accept 3721 >>Accept An OOX of Your Own (level 45)
     .target Oglethorpe Obnoticus
     *Only if you have done Rescue OOX-17/TN! (648, starts in Tanaris); Rescue OOX-09/HL! (836, starts in The Hinterlands); Rescue OOX-22/FE! (2767, starts in Feralas)
     .isQuestTurnedIn 648
@@ -1260,7 +1260,7 @@ step
 step
     .goto Stranglethorn Vale,28.51,75.77
     >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
-    .accept 96379 >>Accept State Secrets
+    .accept 96379 >>Accept State Secrets (level 48)
     .target Rix Xizzix
     *State Secrets: a quest of Alcaz Prison, done there or close by
     *Only if you have done More Valuable Than Gold (96337)
@@ -1306,12 +1306,12 @@ step
     >>Open |cRXP_PICK_Half-Buried Bottle|r until you get |cRXP_LOOT_Carefully Folded Note|r, then use it to start the quest
     .collect 4098,1,594
     .use 4098
-    .accept 594 >>Accept Message in a Bottle
+    .accept 594 >>Accept Message in a Bottle (level 45)
 step
     .goto Stranglethorn Vale,38.53,80.58
     >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
     .turnin 594 >>Turn in Message in a Bottle
-    .accept 630 >>Accept Message in a Bottle
+    .accept 630 >>Accept Message in a Bottle (level 45)
     .target Princess Poobah
 step
     .goto Stranglethorn Vale,40.95,83.90

@@ -8,29 +8,29 @@
 
 step
     .goto Stranglethorn Vale,28.52,75.86,0
-    >>|cRXP_WARN_The quests for Stratholme open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,28.52,75.86
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r
-    .accept 83934 >>Accept Show Me the Money!
+    .accept 83934 >>Accept Show Me the Money! (level 55)
     .target Pix Xizzix
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98979 >>Accept The Weight of the World << Paladin/Rogue/Priest
-    .accept 98981 >>Accept The Weight of the World << Warrior/Shaman/Warlock
-    .accept 99004 >>Accept The Weight of the World << Hunter/Mage/Druid
+    .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
+    .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
+    .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
     .target Loren Ravenlock
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
-    .accept 97178 >>Accept Ott of Tarren Mill << Paladin
+    .accept 97178 >>Accept Ott of Tarren Mill (level 60) << Paladin
     .target Danitha Morr
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
-    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
+    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
@@ -46,7 +46,7 @@ step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .turnin 5382 >>Turn in Doctor Theolen Krastinov, the Butcher
-    .accept 5515 >>Accept Krastinov's Bag of Horrors
+    .accept 5515 >>Accept Krastinov's Bag of Horrors (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
@@ -58,7 +58,7 @@ step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .turnin 5515 >>Turn in Krastinov's Bag of Horrors
-    .accept 5384 >>Accept Kirtonos the Herald
+    .accept 5384 >>Accept Kirtonos the Herald (level 55)
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
@@ -75,7 +75,7 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5461 >>Accept The Human, Ras Frostwhisper
+    .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
     .goto Eastern Plaguelands,5.16,35.57
@@ -92,8 +92,8 @@ step
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6042 >>Accept Un-Life's Little Annoyances
-    .accept 6022 >>Accept To Kill With Purpose
+    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
+    .accept 6022 >>Accept To Kill With Purpose (level 54)
     .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,22.23,63.51,0
@@ -103,7 +103,7 @@ step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
     .turnin 6022 >>Turn in To Kill With Purpose
-    .accept 6133 >>Accept The Ranger Lord's Behest
+    .accept 6133 >>Accept The Ranger Lord's Behest (level 54)
     .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,24.71,57.47
@@ -128,7 +128,7 @@ step
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
-    .accept 84318 >>Accept Oi! << Paladin
+    .accept 84318 >>Accept Oi! (level 54) << Paladin
     .target Orthas
 step << Paladin
     .goto Eastern Plaguelands,53.47,58.58
@@ -138,12 +138,12 @@ step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84318 >>Turn in Oi! << Paladin
-    .accept 84319 >>Accept Oh No Ye Don't! << Paladin
+    .accept 84319 >>Accept Oh No Ye Don't! (level 54) << Paladin
     .target Orthas
 step
     .goto Eastern Plaguelands,69.93,53.72
     >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
-    .accept 5281 >>Accept The Restless Souls
+    .accept 5281 >>Accept The Restless Souls (level 55)
     .target Caretaker Alen
 step
     .goto Eastern Plaguelands,44.45,28.28
@@ -177,7 +177,7 @@ step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r
     .turnin 5281 >>Turn in The Restless Souls
-    .accept 5282 >>Accept The Restless Souls
+    .accept 5282 >>Accept The Restless Souls (level 55)
     .target Egan
 step
     .goto Eastern Plaguelands,5.16,35.57
@@ -203,8 +203,8 @@ step
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
     .turnin 6042 >>Turn in Un-Life's Little Annoyances
     .turnin 6133 >>Turn in The Ranger Lord's Behest
-    .accept 6135 >>Accept Duskwing, Oh How I Hate Thee...
-    .accept 6136 >>Accept The Corpulent One
+    .accept 6135 >>Accept Duskwing, Oh How I Hate Thee... (level 56)
+    .accept 6136 >>Accept The Corpulent One (level 56)
     .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,23.85,74.22
@@ -245,7 +245,7 @@ step << Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
     .turnin 97178 >>Turn in Ott of Tarren Mill << Paladin
-    .accept 97179 >>Accept Collection of Goods << Paladin
+    .accept 97179 >>Accept Collection of Goods (level 60) << Paladin
     .target Ott
 step << Paladin
     .goto Western Plaguelands,65.77,75.37,0
@@ -265,42 +265,42 @@ step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
-    .accept 5462 >>Accept The Dying, Ras Frostwhisper
+    .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
     .turnin 6135 >>Turn in Duskwing, Oh How I Hate Thee...
     .turnin 6136 >>Turn in The Corpulent One
-    .accept 6163 >>Accept Ramstein
+    .accept 6163 >>Accept Ramstein (level 56)
     .target Nathanos Blightcaller
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
-    .accept 84330 >>Accept A Wee Bit O' Necromancy << Paladin
+    .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
     .target Orthas
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .accept 5251 >>Accept The Archivist
+    .accept 5251 >>Accept The Archivist (level 55)
     .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5212 >>Accept The Flesh Does Not Lie
+    .accept 5212 >>Accept The Flesh Does Not Lie (level 55)
     .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin 5462 >>Turn in The Dying, Ras Frostwhisper
-    .accept 5243 >>Accept Houses of the Holy
-    .accept 5463 >>Accept Menethil's Gift
+    .accept 5243 >>Accept Houses of the Holy (level 55)
+    .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .accept 5214 >>Accept The Great Ezra Grimm
+    .accept 5214 >>Accept The Great Ezra Grimm (level 55)
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,26.52,10.36
@@ -312,7 +312,7 @@ step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Talk to |cRXP_FRIENDLY_Aurius|r
-    .accept 5122 >>Accept The Medallion of Faith
+    .accept 5122 >>Accept The Medallion of Faith (level 55)
     .target Aurius
 step
     .goto Eastern Plaguelands,26.52,10.36
@@ -329,7 +329,7 @@ step
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Talk to |cRXP_FRIENDLY_Aurius|r
     .turnin 5122 >>Turn in The Medallion of Faith
-    .accept 5125 >>Accept Aurius' Reckoning
+    .accept 5125 >>Accept Aurius' Reckoning (level 55)
     .turnin 5125 >>Turn in Aurius' Reckoning
     .target Aurius
 step
@@ -431,7 +431,7 @@ step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
     .turnin 5212 >>Turn in The Flesh Does Not Lie
-    .accept 5213 >>Accept The Active Agent
+    .accept 5213 >>Accept The Active Agent (level 55)
     .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,71.89,48.29
@@ -455,12 +455,12 @@ step
     .mob Grand Crusader Dathrohan
     .collect 13250,1,5262
     .use 13250
-    .accept 5262 >>Accept The Truth Comes Crashing Down
+    .accept 5262 >>Accept The Truth Comes Crashing Down (level 55)
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5262 >>Turn in The Truth Comes Crashing Down
-    .accept 5263 >>Accept Above and Beyond
+    .accept 5263 >>Accept Above and Beyond (level 55)
     .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,71.66,49.94

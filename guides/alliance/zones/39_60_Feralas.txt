@@ -17,65 +17,12 @@ step
     *A Visit to Gregan: from Muigin in Un'Goro Crater
     +On my way
 step
-    .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
-    .accept 2866 >>Accept The Ruins of Solarsal
-    .target Shandris Feathermoon
-step
-    .goto Feralas,26.31,52.34
-    >>Click |cRXP_PICK_Solarsal Gazebo|r
-    .turnin 2866 >>Turn in The Ruins of Solarsal
-    .accept 2867 >>Accept Return to Feathermoon Stronghold
-step
-    .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
-    .turnin 2867 >>Turn in Return to Feathermoon Stronghold
-    .accept 3130 >>Accept Against the Hatecrest
-    .target Shandris Feathermoon
-step
-    .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
-    .turnin 3130 >>Turn in Against the Hatecrest
-    .accept 4124 >>Accept The Missing Courier
-    .accept 2869 >>Accept Against the Hatecrest
-    .target Latronicus Moonspear
-step
-    .goto Feralas,31.08,43.85
-    >>Click |cRXP_PICK_WANTED!|r
-    .accept 92858 >>Accept WANTED: Ohk'zi
-step
-    .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
-    .turnin 4124 >>Turn in The Missing Courier
-    .accept 4125 >>Accept The Missing Courier
-    .target Ginro Hearthkindle
-step
-    .goto Feralas,28.62,54.40
-    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
-    .complete 2869,1
-    .mob Hatecrest Screamer
-    .mob Hatecrest Warrior
-    .mob Hatecrest Wave Rider
-step
-    .goto Feralas,45.44,64.96
-    >>Click |cRXP_PICK_Wrecked Row Boat|r
-    .turnin 4125 >>Turn in The Missing Courier
-step
-    .goto Feralas,76.61,47.97
-    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
-    .collect 221497,1,95599
-    .use 221497
-    .accept 95599 >>Accept The Old Key
-step
-    .goto Feralas,79.21,49.41
-    >>Click |cRXP_PICK_Old Chest|r
-    .turnin 95599 >>Turn in The Old Key
-step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
     .turnin -1100,1 >>Turn in Lonebrow's Journal if you have it
     .target Falfindel Waywarder
-    .isOnQuest 1100
+    .isOnQuest 1059,1100
 step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
@@ -84,12 +31,6 @@ step
     *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
     *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
     .isQuestTurnedIn 1100
-step
-    .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
-    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
-    .target Falfindel Waywarder
-    .isOnQuest 1059
 step
     .goto Feralas,89.42,45.99
     >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
@@ -105,36 +46,81 @@ step
     *Only if you have done Pristine Pesterhide Pelts (98155, starts in Feralas)
     .isQuestTurnedIn 98155
 step
-    .goto Feralas,74.86,25.73
-    >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
-    .complete 92858,1
-    .mob Ohk'zi
+    .goto Feralas,76.61,47.97,0
+    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
+step
+    .goto Feralas,76.61,47.97
+    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
+    .collect 221497,1,95599
+    .use 221497
+    .accept 95599 >>Accept The Old Key
+step
+    .goto Feralas,68.82,53.78
+    >>Kill |cRXP_ENEMY_Woodpaw Mystic|r, |cRXP_ENEMY_Woodpaw Reaver|r or |cRXP_ENEMY_Woodpaw Mongrel|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
+    .mob Woodpaw Mystic
+    .mob Woodpaw Reaver
+    .mob Woodpaw Mongrel
+    .collect 8705,1,2766
+    .use 8705
+    .accept 2766 >>Accept Find OOX-22/FE! (level 40)
+step
+    .goto Feralas,53.35,55.70
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
+    .turnin 2766 >>Turn in Find OOX-22/FE!
+    .accept 2767 >>Accept Rescue OOX-22/FE! (level 40)
+    .target Homing Robot OOX-22/FE
+step
+    .goto Feralas,45.63,43.39
+    >>Escort OOX-22/FE to the dock along the Forgotten Coast (Rescue OOX-22/FE!)
+    *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
+    .complete 2767,1
+step
+    .goto Feralas,31.08,43.85
+    >>Click |cRXP_PICK_WANTED!|r
+    .accept 92858 >>Accept WANTED: Ohk'zi
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    .accept 2866 >>Accept The Ruins of Solarsal (level 40)
+    .target Shandris Feathermoon
+step
+    .goto Feralas,26.31,52.34
+    >>Click |cRXP_PICK_Solarsal Gazebo|r
+    .turnin 2866 >>Turn in The Ruins of Solarsal
+    .accept 2867 >>Accept Return to Feathermoon Stronghold (level 40)
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    .turnin 2867 >>Turn in Return to Feathermoon Stronghold
+    .accept 3130 >>Accept Against the Hatecrest (level 40)
+    .target Shandris Feathermoon
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .turnin 3130 >>Turn in Against the Hatecrest
+    .accept 4124 >>Accept The Missing Courier (level 40)
+    .accept 2869 >>Accept Against the Hatecrest (level 40)
+    .target Latronicus Moonspear
+step
+    .goto Feralas,28.62,54.40
+    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
+    .complete 2869,1
+    .mob Hatecrest Screamer
+    .mob Hatecrest Warrior
+    .mob Hatecrest Wave Rider
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin 2869 >>Turn in Against the Hatecrest
-    .turnin 92858 >>Turn in WANTED: Ohk'zi
+    .accept 2870 >>Accept Against Lord Shalzaru (level 40)
     .target Latronicus Moonspear
 step
-    .goto Feralas,30.38,46.17,0
-    >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
-    .xp 41
-step
-    .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
-    .accept 2870 >>Accept Against Lord Shalzaru
-    .target Latronicus Moonspear
-step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .accept 2821 >>Accept The Mark of Quality
-    .target Pratt McGrubben
-step
-    .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
-    .accept 2939 >>Accept In Search of Knowledge
-    .target Troyas Moonbreeze
-    *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
+    .goto Feralas,31.86,45.13
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    .turnin 4124 >>Turn in The Missing Courier
+    .accept 4125 >>Accept The Missing Courier (level 40)
+    .target Ginro Hearthkindle
 step
     .goto Feralas,31.83,45.61
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
@@ -146,18 +132,10 @@ step
     .complete 2870,1
     .mob Lord Shalzaru
 step
-    .goto Feralas,45.79,65.69
+    .goto Feralas,45.44,64.96
     >>Click |cRXP_PICK_Wrecked Row Boat|r
-    .accept 4127 >>Accept Boat Wreckage
-step
-    .goto Feralas,60.03,66.38
-    >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
-    .mob Gordunni Shaman
-    .mob Gordunni Brute
-    .mob Gordunni Mage-Lord
-    .collect 8705,1,2766
-    .use 8705
-    .accept 2766 >>Accept Find OOX-22/FE!
+    .turnin 4125 >>Turn in The Missing Courier
+    .accept 4127 >>Accept Boat Wreckage (level 40)
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The High Wilderness)
@@ -174,41 +152,81 @@ step
     .complete 2982,3
     .mob Gordunni Brute
 step
-    .goto Feralas,52.69,57.24
-    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
-    .complete 2821,1
-    .mob Feral Scar Yeti
-    .mob Enraged Feral Scar
-    .mob Hulking Feral Scar
-step
-    .goto Feralas,53.35,55.70
-    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
-    .turnin 2766 >>Turn in Find OOX-22/FE!
-    .accept 2767 >>Accept Rescue OOX-22/FE!
-    .target Homing Robot OOX-22/FE
-step
-    .goto Feralas,45.63,43.39
-    >>Escort OOX-22/FE to the dock along the Forgotten Coast (Rescue OOX-22/FE!)
-    *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 2767,1
+    .goto Feralas,74.86,25.73
+    >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
+    .complete 92858,1
+    .mob Ohk'zi
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
     .turnin 4127 >>Turn in Boat Wreckage
-    .accept 4129 >>Accept The Knife Revealed
+    .accept 4129 >>Accept The Knife Revealed (level 40)
     .target Ginro Hearthkindle
 step
     .goto Feralas,32.45,43.79
     >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
     .turnin 4129 >>Turn in The Knife Revealed
-    .accept 4130 >>Accept Psychometric Reading
+    .accept 4130 >>Accept Psychometric Reading (level 40)
     .target Quintis Jonespyre
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
     .turnin 4130 >>Turn in Psychometric Reading
-    .accept 4131 >>Accept The Woodpaw Gnolls
+    .accept 4131 >>Accept The Woodpaw Gnolls (level 40)
     .target Ginro Hearthkindle
+step
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .turnin 2982 >>Turn in The High Wilderness
+    .target Angelas Moonbreeze
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .turnin 2870 >>Turn in Against Lord Shalzaru
+    .turnin 92858 >>Turn in WANTED: Ohk'zi
+    .accept 2871 >>Accept Delivering the Relic (level 40)
+    .target Latronicus Moonspear
+step
+    .goto Feralas,30.08,45.06
+    >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r
+    .turnin 2871 >>Turn in Delivering the Relic
+    .target Vestia Moonspear
+step
+    .goto Feralas,73.32,56.31
+    >>Click |cRXP_PICK_Large Leather Backpacks|r
+    .turnin 4131 >>Turn in The Woodpaw Gnolls
+step
+    .goto Feralas,73.32,56.31
+    >>Open |cRXP_PICK_Large Leather Backpacks|r until you get |cRXP_LOOT_Undelivered Parcel|r, then use it to start the quest
+    .collect 11463,1,4281
+    .use 11463
+    .accept 4281 >>Accept Thalanaar Delivery (level 40)
+step
+    .goto Feralas,79.21,49.41
+    >>Click |cRXP_PICK_Old Chest|r
+    .turnin 95599 >>Turn in The Old Key
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin 4281 >>Turn in Thalanaar Delivery
+    .target Falfindel Waywarder
+step
+    .goto Feralas,73.32,56.31,0
+    >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
+    .xp 43
+step
+    .goto Feralas,73.32,56.31
+    >>Click |cRXP_PICK_Large Leather Backpacks|r
+    .accept 4135 >>Accept The Writhing Deep
+step
+    .goto Feralas,72.07,63.72
+    >>Click |cRXP_PICK_Zukk'ash Pod|r
+    .turnin 4135 >>Turn in The Writhing Deep
+    .accept 4265 >>Accept Freed from the Hive
+step
+    .goto Feralas,72.13,63.84
+    >>Free Raschal. (Freed from the Hive)
+    .complete 4265,1
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
@@ -249,40 +267,29 @@ step
     .accept 2972 >>Accept Doling Justice
     .target Jer'kai Moonweaver
 step
-    .goto Feralas,73.32,56.31
-    >>Click |cRXP_PICK_Large Leather Backpacks|r
-    .turnin 4131 >>Turn in The Woodpaw Gnolls
-    .accept 4135 >>Accept The Writhing Deep
-step
-    .goto Feralas,73.32,56.31
-    >>Open |cRXP_PICK_Large Leather Backpacks|r until you get |cRXP_LOOT_Undelivered Parcel|r, then use it to start the quest
-    .collect 11463,1,4281
-    .use 11463
-    .accept 4281 >>Accept Thalanaar Delivery
-step
-    .goto Feralas,72.07,63.72
-    >>Click |cRXP_PICK_Zukk'ash Pod|r
-    .turnin 4135 >>Turn in The Writhing Deep
-    .accept 4265 >>Accept Freed from the Hive
-step
-    .goto Feralas,72.13,63.84
-    >>Free Raschal. (Freed from the Hive)
-    .complete 4265,1
-step
-    .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
-    .turnin 4281 >>Turn in Thalanaar Delivery
-    .target Falfindel Waywarder
-step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
-    .turnin 2972 >>Turn in Doling Justice
-    .target Tyrande Whisperwind
+    .goto Feralas,44.81,43.42
+    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
+    .accept 7003 >>Accept Zapped Giants (level 45)
+    .accept 7721 >>Accept Fuel for the Zapping (level 45)
+    .target Zorbin Fandazzle
 step
     .goto Feralas,30.63,42.71
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .turnin 2821 >>Turn in The Mark of Quality
+    .accept 2821 >>Accept The Mark of Quality
     .target Pratt McGrubben
+step
+    .goto Feralas,47.55,53.18
+    >>Kill |cRXP_ENEMY_Sea Spray|r or |cRXP_ENEMY_Sea Elemental|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
+    .complete 7721,1
+    .mob Sea Spray
+    .mob Sea Elemental
+step
+    .goto Feralas,52.69,57.24
+    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
+    .complete 2821,1
+    .mob Feral Scar Yeti
+    .mob Enraged Feral Scar
+    .mob Hulking Feral Scar
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
@@ -290,11 +297,11 @@ step
     .accept 4266 >>Accept A Hero's Welcome
     .target Ginro Hearthkindle
 step
-    .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
-    .turnin 2870 >>Turn in Against Lord Shalzaru
-    .accept 2871 >>Accept Delivering the Relic
-    .target Latronicus Moonspear
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    .accept 2939 >>Accept In Search of Knowledge
+    .target Troyas Moonbreeze
+    *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
 step
     .goto Feralas,30.28,46.17
     >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
@@ -303,26 +310,72 @@ step
     .target Shandris Feathermoon
     *Rise of the Silithid: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
 step
-    .goto Feralas,30.08,45.06
-    >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r
-    .turnin 2871 >>Turn in Delivering the Relic
-    .target Vestia Moonspear
+    .goto Feralas,30.63,42.71
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    .turnin 2821 >>Turn in The Mark of Quality
+    .accept 7733 >>Accept Improved Quality
+    .target Pratt McGrubben
 step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .turnin 2982 >>Turn in The High Wilderness
-    .target Angelas Moonbreeze
+    .goto Feralas,39.62,22.23
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r (Zapped Giants)
+    .complete 7003,1
+    .mob Land Walker
+    .mob Cliff Giant
+    .mob Zapped Cliff Giant
 step
-    .goto Feralas,31.83,45.61,0
-    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
-    .xp 45
+    .goto Feralas,42.39,22.00
+    >>Talk to |cRXP_FRIENDLY_Rockbiter|r
+    .accept 2844 >>Accept The Giant Guardian (level 44)
+    .target Rockbiter
 step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple
-    .target Angelas Moonbreeze
-    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
-    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
+    .goto Feralas,38.22,10.30
+    >>Talk to |cRXP_FRIENDLY_Shay Leafrunner|r
+    .turnin 2844 >>Turn in The Giant Guardian
+    .accept 2845 >>Accept Wandering Shay (level 44)
+    .target Shay Leafrunner
+step
+    .goto Feralas,42.33,21.85
+    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
+    +Wandering Shay: part 2 done
+step
+    .goto Feralas,38.25,10.29
+    >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
+    .complete 2845,1
+    .complete 2845,2
+step
+    .goto Feralas,42.39,22.00
+    >>Talk to |cRXP_FRIENDLY_Rockbiter|r
+    .turnin 2845 >>Turn in Wandering Shay
+    .target Rockbiter
+step
+    .goto Feralas,54.05,32.51
+    >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
+    .complete 7733,1
+    .mob Rage Scar Yeti
+    .mob Elder Rage Scar
+    .mob Ferocious Rage Scar
+step
+    .goto Feralas,44.81,43.42
+    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
+    .turnin 7721 >>Turn in Fuel for the Zapping
+    .turnin 7003 >>Turn in Zapped Giants
+    .target Zorbin Fandazzle
+step
+    .goto Feralas,30.63,42.71
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    .turnin 7733 >>Turn in Improved Quality
+    .target Pratt McGrubben
+step
+    .goto Feralas,30.97,43.49,0
+    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Feralas,30.97,43.49
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r
+    .accept 3788 >>Accept Jonespyre's Request
+    .target Innkeeper Shyria
+    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
+    .isQuestTurnedIn 3781
 step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
@@ -337,17 +390,54 @@ step
     *Only if you have done Return to Troyas (2943, starts in Teldrassil)
     .isQuestTurnedIn 2943
 step
-    .goto Feralas,30.97,43.49
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r
-    .accept 3788 >>Accept Jonespyre's Request
-    .target Innkeeper Shyria
-    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
-    .isQuestTurnedIn 3781
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple
+    .target Angelas Moonbreeze
+    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
+    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .accept 7733 >>Accept Improved Quality
-    .target Pratt McGrubben
+    .goto Feralas,45.12,25.57
+    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
+    .turnin -4142,1 >>Turn in A Visit to Gregan if you have it
+    .target Gregan Brewspewer
+    .isOnQuest 4142
+step
+    .goto Feralas,45.12,25.57
+    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
+    .accept 4143 >>Accept Haze of Evil
+    .target Gregan Brewspewer
+    *Haze of Evil: keep it, you turn it in when you go to Muigin in Un'Goro Crater
+    *Haze of Evil: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
+    *Only if you have done A Visit to Gregan (4142, starts in Un'Goro Crater)
+    .isQuestTurnedIn 4142
+step
+    .goto Feralas,45.12,25.57
+    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
+    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    .complete 3909,1
+    .target Gregan Brewspewer
+    .isOnQuest 3909
+step
+    .goto Feralas,38.83,13.17
+    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r (The Stave of Equinex)
+    .complete 2879,1
+    .isOnQuest 2879
+step
+    .goto Feralas,38.83,13.17
+    >>Click |cRXP_PICK_Equinex Monolith|r
+    .turnin 2879 >>Turn in The Stave of Equinex
+    .isOnQuest 2879
+step
+    .goto Feralas,38.83,13.17
+    >>Click |cRXP_PICK_Equinex Monolith|r
+    .accept 2942 >>Accept The Morrow Stone
+    .isQuestTurnedIn 2879
+step
+    .goto Feralas,32.45,43.79,0
+    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
+    .complete 2942,1
+    .isOnQuest 2942
 step
     .goto Feralas,32.45,43.79
     >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
@@ -379,93 +469,16 @@ step
     .target Quintis Jonespyre
     .isOnQuest 3791
 step
-    .goto Feralas,44.81,43.42
-    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7721 >>Accept Fuel for the Zapping
-    .accept 7003 >>Accept Zapped Giants
-    .target Zorbin Fandazzle
-step
-    .goto Feralas,54.05,32.51
-    >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
-    .complete 7733,1
-    .mob Rage Scar Yeti
-    .mob Elder Rage Scar
-    .mob Ferocious Rage Scar
-step
-    .goto Feralas,42.39,22.00
-    >>Talk to |cRXP_FRIENDLY_Rockbiter|r
-    .accept 2844 >>Accept The Giant Guardian
-    .target Rockbiter
-step
-    .goto Feralas,38.83,13.17
-    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r (The Stave of Equinex)
-    .complete 2879,1
-    .isOnQuest 2879
-step
-    .goto Feralas,38.83,13.17
-    >>Click |cRXP_PICK_Equinex Monolith|r
-    .turnin 2879 >>Turn in The Stave of Equinex
-    .isOnQuest 2879
-step
-    .goto Feralas,38.83,13.17
-    >>Click |cRXP_PICK_Equinex Monolith|r
-    .accept 2942 >>Accept The Morrow Stone
-    .isQuestTurnedIn 2879
-step
-    .goto Feralas,38.22,10.30,0
-    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
-    .complete 2942,1
-    .isOnQuest 2942
-step
-    .goto Feralas,38.22,10.30
-    >>Talk to |cRXP_FRIENDLY_Shay Leafrunner|r
-    .turnin 2844 >>Turn in The Giant Guardian
-    .accept 2845 >>Accept Wandering Shay
-    .target Shay Leafrunner
-step
-    .goto Feralas,42.33,21.85
-    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
-    +Wandering Shay: part 2 done
-step
-    .goto Feralas,38.25,10.29
-    >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
-    .complete 2845,1
-    .complete 2845,2
-step
-    .goto Feralas,42.39,22.00
-    >>Talk to |cRXP_FRIENDLY_Rockbiter|r
-    .turnin 2845 >>Turn in Wandering Shay
-    .target Rockbiter
-step
-    .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r (Zapped Giants)
-    .complete 7003,1
-    .mob Land Walker
-    .mob Cliff Giant
-    .mob Zapped Cliff Giant
-step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .turnin 7733 >>Turn in Improved Quality
-    .target Pratt McGrubben
-step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
     .turnin 2942 >>Turn in The Morrow Stone
     .target Troyas Moonbreeze
     .isOnQuest 2942
 step
-    .goto Feralas,42.10,38.61
-    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
-    .complete 7721,1
-    .mob Sea Elemental
-    .mob Sea Spray
-step
-    .goto Feralas,44.81,43.42
-    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .turnin 7721 >>Turn in Fuel for the Zapping
-    .turnin 7003 >>Turn in Zapped Giants
-    .target Zorbin Fandazzle
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin 2972 >>Turn in Doling Justice
+    .target Tyrande Whisperwind
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
@@ -474,8 +487,8 @@ step
     *An Orphan Looking For a Home: keep it, you turn it in when you go to Quentin in Thousand Needles
 step
     .goto Feralas,76.91,37.35,0
-    >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
-    .xp 49
+    >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
+    .xp 54
 step
     .goto Feralas,76.91,37.35
     >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
@@ -488,28 +501,28 @@ step
     .mob Mushgog
     .collect 277558,1,99234
     .use 277558
-    .accept 99234 >>Accept Brawl at the Maul
+    .accept 99234 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,63.03,29.45
     >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
     .mob The Razza
     .collect 277556,1,97270
     .use 277556
-    .accept 97270 >>Accept Brawl at the Maul
+    .accept 97270 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,62.80,28.58
     >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
     .mob Skarr the Unbreakable
     .collect 277557,1,99233
     .use 277557
-    .accept 99233 >>Accept Brawl at the Maul
+    .accept 99233 >>Accept Brawl at the Maul (level 55)
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 99233 >>Turn in Brawl at the Maul
     .turnin 97270 >>Turn in Brawl at the Maul
+    .turnin 99233 >>Turn in Brawl at the Maul
     .turnin 99234 >>Turn in Brawl at the Maul
-    .accept 97271 >>Accept Maul or Nothing!
+    .accept 97271 >>Accept Maul or Nothing! (level 55)
     .target Griniblix the Spectator
 step
     .goto Feralas,62.99,30.93
@@ -529,28 +542,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
     .turnin 97271 >>Turn in Maul or Nothing!
     .target Griniblix the Spectator
-step
-    .goto Feralas,45.12,25.57
-    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
-    .turnin -4142,1 >>Turn in A Visit to Gregan if you have it
-    .target Gregan Brewspewer
-    .isOnQuest 4142
-step
-    .goto Feralas,45.12,25.57
-    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
-    .accept 4143 >>Accept Haze of Evil
-    .target Gregan Brewspewer
-    *Haze of Evil: keep it, you turn it in when you go to Muigin in Un'Goro Crater
-    *Haze of Evil: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
-    *Only if you have done A Visit to Gregan (4142, starts in Un'Goro Crater)
-    .isQuestTurnedIn 4142
-step
-    .goto Feralas,45.12,25.57
-    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
-    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
-    .complete 3909,1
-    .target Gregan Brewspewer
-    .isOnQuest 3909
 step
     .goto Feralas,31.65,43.45
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r

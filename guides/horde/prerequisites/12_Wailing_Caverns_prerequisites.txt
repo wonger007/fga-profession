@@ -8,17 +8,17 @@
 
 step
     .goto The Barrens,63.09,37.61,0
-    >>|cRXP_WARN_The quests for Wailing Caverns open between level 12 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
+    >>|cRXP_WARN_The quests for Wailing Caverns, and those before them, open between level 12 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
     +Start collecting the quests
 step
     .goto The Barrens,63.09,37.61
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
-    .accept 959 >>Accept Trouble at the Docks
+    .accept 959 >>Accept Trouble at the Docks (level 14)
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .accept 865 >>Accept Raptor Horns
+    .accept 865 >>Accept Raptor Horns (level 13)
     .target Mebok Mizzyrix
 step
     .goto The Barrens,60.25,32.21
@@ -30,7 +30,7 @@ step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 865 >>Turn in Raptor Horns
-    .accept 1491 >>Accept Smart Drinks
+    .accept 1491 >>Accept Smart Drinks (level 13)
     .target Mebok Mizzyrix
 step
     .goto The Barrens,52.26,31.93
@@ -79,7 +79,7 @@ step
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .accept 962 >>Accept Serpentbloom
+    .accept 962 >>Accept Serpentbloom (level 14)
     .target Apothecary Zamah
 step
     .goto Thunder Bluff,78.62,28.56
@@ -96,12 +96,12 @@ step
 step
     .goto The Barrens,46.01,35.74
     >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .accept 1487 >>Accept Deviate Eradication
+    .accept 1487 >>Accept Deviate Eradication (level 15)
     .target Ebru
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .accept 1486 >>Accept Deviate Hides
+    .accept 1486 >>Accept Deviate Hides (level 13)
     .target Nalpak
 step
     .goto The Barrens,47.49,32.92

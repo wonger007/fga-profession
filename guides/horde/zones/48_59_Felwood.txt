@@ -101,7 +101,7 @@ step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
     .turnin -5159,1 >>Turn in Cleansed Water Returns to Felwood if you have it
-    .accept 91952 >>Accept The Source of the Corruption
+    .accept 91952 >>Accept The Source of the Corruption (level 55)
     .target Greta Mosshoof
     *The Source of the Corruption: keep it, you turn it in when you go to Ketharas in Mount Hyjal
 step
@@ -209,12 +209,12 @@ step
     .goto Felwood,34.73,52.79
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
     .turnin -4882,1 >>Turn in Guarding Secrets if you have it
-    .accept 4521 >>Accept Wild Guardians
+    .accept 4521 >>Accept Wild Guardians (level 52)
     .target Trull Failbane
 step
     .goto Felwood,34.73,52.79
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
-    .accept 4883 >>Accept Guarding Secrets
+    .accept 4883 >>Accept Guarding Secrets (level 52)
     .target Trull Failbane
     *Guarding Secrets: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
     *Only if you have done Guarding Secrets (4882, starts in Winterspring)
@@ -287,7 +287,7 @@ step
 step
     .goto Felwood,60.20,5.84
     >>Click |cRXP_PICK_Deadwood Cauldron|r
-    .accept 5085 >>Accept Mystery Goo
+    .accept 5085 >>Accept Mystery Goo (level 52)
     *Mystery Goo: keep it, you turn it in when you go to Donova Snowden in Winterspring
     *Only if you have done Falling to Corruption (5084, starts in Winterspring)
     .isQuestTurnedIn 5084
@@ -386,7 +386,7 @@ step
     .goto Felwood,34.73,52.79
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
     .turnin 4521 >>Turn in Wild Guardians
-    .accept 4741 >>Accept Wild Guardians
+    .accept 4741 >>Accept Wild Guardians (level 52)
     .target Trull Failbane
 step
     .goto Felwood,38.79,46.70
@@ -436,7 +436,7 @@ step
     .goto Felwood,34.73,52.79
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
     .turnin 4741 >>Turn in Wild Guardians
-    .accept 4721 >>Accept Wild Guardians
+    .accept 4721 >>Accept Wild Guardians (level 52)
     .target Trull Failbane
 step
     .goto Winterspring,64.77,20.84

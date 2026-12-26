@@ -109,13 +109,13 @@ step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
     .turnin -121,1 >>Turn in Messenger to Stormwind if you have it
-    .accept 120 >>Accept Messenger to Stormwind
+    .accept 120 >>Accept Messenger to Stormwind (level 14)
     .target Magistrate Solomon
     *Messenger to Stormwind: keep it, you turn it in when you go to General Marcus Jonathan in Stormwind City
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
-    .accept 143 >>Accept Messenger to Westfall
+    .accept 143 >>Accept Messenger to Westfall (level 14)
     .target Magistrate Solomon
     *Messenger to Westfall: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
     *Only if you have done Messenger to Stormwind (121, starts in Stormwind City)
@@ -264,7 +264,7 @@ step
 step
     .goto Redridge Mountains,22.63,47.38
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
-    .accept 150 >>Accept Murloc Poachers
+    .accept 150 >>Accept Murloc Poachers (level 20)
     .accept 127 >>Accept Selling Fish
     .target Dockmaster Baren
 step
@@ -332,7 +332,7 @@ step
 step
     .goto Redridge Mountains,79.40,46.83
     >>Click |cRXP_PICK_Old Lion Statue|r
-    .accept 248 >>Accept Looking Further
+    .accept 248 >>Accept Looking Further (level 20)
     *Only if you have done A Watchful Eye (94, starts in Elwynn Forest)
     .isQuestTurnedIn 94
 step
@@ -436,7 +436,7 @@ step
 step
     .goto Redridge Mountains,21.17,46.58
     >>Talk to |cRXP_FRIENDLY_Guard Berton|r
-    .accept 386 >>Accept What Comes Around...
+    .accept 386 >>Accept What Comes Around... (level 22)
     .target Guard Berton
     *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
 step
@@ -532,7 +532,7 @@ step
     .goto Redridge Mountains,25.79,46.44
     >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
     .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
-    .accept 95772 >>Accept Songblade Search
+    .accept 95772 >>Accept Songblade Search (level 24)
     .target Dorin Songblade
     *Songblade Search: keep it, you turn it in when you go to Daewyn Songblade in Excavation Site: Wetlands
     *Songblade Search: needed for quests in Excavation Site: Wetlands

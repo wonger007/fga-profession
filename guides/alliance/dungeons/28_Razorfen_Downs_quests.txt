@@ -8,17 +8,17 @@
 
 step
     .goto Stormwind City,50.31,45.47,0
-    >>|cRXP_WARN_The quests for Razorfen Downs open between level 28 and 39. This guide picks them all up before you go in, so at level 39 one trip does the most|r
+    >>|cRXP_WARN_The quests for Razorfen Downs, and those before them, open between level 28 and 39. This guide picks them all up before you go in, so at level 39 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stormwind City,50.31,45.47
     >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
-    .accept 3636 >>Accept Bring the Light
+    .accept 3636 >>Accept Bring the Light (level 39)
     .target Archbishop Benedictus
 step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
-    .accept 96773 >>Accept The Coldbringer's Eye
+    .accept 96773 >>Accept The Coldbringer's Eye (level 34)
     .target Archmage Lan'dalock
 step
     .goto The Barrens,49.01,94.94
@@ -44,9 +44,9 @@ step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Enter Razorfen Downs with a group|r
     >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
-    .accept 3523 >>Accept Scourge of the Downs
+    .accept 3523 >>Accept Scourge of the Downs (level 32)
     .turnin 3523 >>Turn in Scourge of the Downs
-    .accept 3525 >>Accept Extinguishing the Idol
+    .accept 3525 >>Accept Extinguishing the Idol (level 32)
     .target Belnistrasz
 step
     .goto The Barrens,49.00,93.90

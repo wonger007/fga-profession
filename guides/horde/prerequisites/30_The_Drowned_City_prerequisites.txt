@@ -8,7 +8,7 @@
 
 step
     .goto Mulgore,32.50,20.66,0
-    >>|cRXP_WARN_The quests for The Drowned City open between level 30 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
+    >>|cRXP_WARN_The quests for The Drowned City, and those before them, open between level 30 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step
     .goto Mulgore,32.50,20.66
@@ -18,8 +18,8 @@ step
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
-    .accept 95789 >>Accept Shady Saltseers
-    .accept 95791 >>Accept The Saltseer Captain
+    .accept 95789 >>Accept Shady Saltseers (level 34)
+    .accept 95791 >>Accept The Saltseer Captain (level 34)
     .target Krazek
 step
     .goto Stranglethorn Vale,32.27,27.71

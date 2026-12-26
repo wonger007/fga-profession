@@ -251,6 +251,11 @@ class Zones(unittest.TestCase):
         self.assertIn("You already carry |cRXP_LOOT_Box|r", out)
         self.assertIn("You already carry |cRXP_LOOT_Heart|r", out)
 
+    def test_a_quest_for_much_higher_levels_waits_for_a_level_check(self):
+        out = zone({10: quest("Wolves", 1, kill=[3]), 11: quest("Boars", 1, kill=[4], requiredLevel=25, questLevel=28)})
+        self.assertLess(out.index(".complete 10,1"), out.index(".xp 25"), out)
+        self.assertLess(out.index(".xp 25"), out.index(".accept 11"), out)
+
     def test_nothing_to_do_in_the_other_factions_capital(self):
         self.assertEqual(world({10: quest("Mural", 1, kill=[22]), 11: quest("Fine", 1)}).usable, {11})
 
@@ -318,6 +323,14 @@ class Dungeons(unittest.TestCase):
         self.assertIn("*Bandanas: outside the instance, before you go in. There is more of it inside", out)
         self.assertLess(out.index(".complete 11,1"), out.index("Enter The Deadmines"), out)
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_says_what_level_a_quest_asks_for(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Step", 1, kill=[3], requiredLevel=14),
+            12: quest("Other Hunt", 1, kill=[6], preQuestSingle=table(11)),
+        })
+        self.assertIn(".accept 11 >>Accept Step (level 14)", out)
+        self.assertNotIn("Boss Hunt (level", out)
 
     def test_prerequisites_stop_at_the_door(self):
         out = dungeon({

@@ -8,7 +8,7 @@
 
 step
     .goto 2548,59.39,45.63,0
-    >>|cRXP_WARN_The quests for Krol'dok Stronghold open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
+    >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Thick Leather for Key Ingredients
     *Bring Iron Bar for Key Ingredients
     +Start collecting the quests
@@ -201,12 +201,12 @@ step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
     .turnin 95278 >>Turn in It Is Time, Brother...
-    .accept 94968 >>Accept Eye of Mugg
+    .accept 94968 >>Accept Eye of Mugg (level 40)
     .target Krom'rosh
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r
-    .accept 94972 >>Accept Tome of Twilight
+    .accept 94972 >>Accept Tome of Twilight (level 39)
     .target Tran'gul
 step
     .goto 2548,37.45,37.30
