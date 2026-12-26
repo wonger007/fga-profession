@@ -37,6 +37,7 @@ step
 step
     .goto Ashenvale,13.45,12.56
     >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    *The Essence of Aku'Mai: outside the instance, before you go in
     .complete 6563,1
 step
     .goto Ashenvale,11.56,34.29

@@ -413,7 +413,7 @@ step
     .isQuestTurnedIn 2879
 step
     .goto Feralas,38.22,10.30,0
-    >>Get |cRXP_LOOT_A Sparkling Stone|r. Check the quest log for where (The Morrow Stone)
+    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
     .complete 2942,1
     .isOnQuest 2942
 step

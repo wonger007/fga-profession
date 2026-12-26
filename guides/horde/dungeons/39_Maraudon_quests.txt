@@ -146,6 +146,7 @@ step
     .goto Desolace,33.22,65.67
     >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
     +Vyletongue Corruption: part 2 done
+    *Vyletongue Corruption: outside the instance, before you go in
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
@@ -154,6 +155,7 @@ step
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    *Shadowshard Fragments: outside the instance, before you go in
     .complete 7068,1
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler

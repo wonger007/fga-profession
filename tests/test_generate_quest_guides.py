@@ -241,6 +241,16 @@ class Zones(unittest.TestCase):
         self.assertIn("You already carry |cRXP_LOOT_Heart|r", out)
         self.assertEqual(out.count("LOOT_Heart|r"), 2, out)
 
+    def test_what_the_quest_before_gave_is_carried(self):
+        ITEMS[6] = {"name": "Box", "class": 12, "questRewards": table(10)}
+        ITEMS[7] = {"name": "Heart", "class": 12}
+        out = zone({
+            10: quest("Treasure", 1), 11: quest("Secrets", 1, **wants(6), preQuestSingle=table(10)),
+            12: quest("Relic", 1, **wants(2), sourceItemId=7),
+        })
+        self.assertIn("You already carry |cRXP_LOOT_Box|r", out)
+        self.assertIn("You already carry |cRXP_LOOT_Heart|r", out)
+
     def test_nothing_to_do_in_the_other_factions_capital(self):
         self.assertEqual(world({10: quest("Mural", 1, kill=[22]), 11: quest("Fine", 1)}).usable, {11})
 
@@ -298,6 +308,15 @@ class Dungeons(unittest.TestCase):
     def test_objectives_by_the_entrance_of_a_quest_inside_count_as_inside(self):
         NPCS[9] = npc("Digger", WESTFALL, (42.5, 71.5))
         out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig", 7, kill=[9])})
+        self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_plenty_outside_the_instance_is_done_on_the_way_in(self):
+        miner = npc("Miner", WESTFALL, *((42.5 + i / 100, 71.5) for i in range(12)))
+        miner["spawns"][DEADMINES] = table(table(-1, -1))
+        NPCS[9] = miner
+        out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Bandanas", 1, kill=[9], zoneOrSort=DEADMINES)})
+        self.assertIn("*Bandanas: outside the instance, before you go in. There is more of it inside", out)
+        self.assertLess(out.index(".complete 11,1"), out.index("Enter The Deadmines"), out)
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
 
     def test_leaves_out_quests_that_never_go_there(self):

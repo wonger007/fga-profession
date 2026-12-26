@@ -189,6 +189,7 @@ step
 step
     .goto Undercity,54.00,49.33
     >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
+    *Unending Torment: outside the instance, before you go in
     .complete 97291,2
 step
     .goto Undercity,48.82,69.28

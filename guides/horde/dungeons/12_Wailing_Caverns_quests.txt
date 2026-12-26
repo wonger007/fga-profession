@@ -38,6 +38,12 @@ step
     .accept 870 >>Accept The Forgotten Pools
     .target Tonga Runetotem
 step
+    .goto The Barrens,48.25,32.24
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    *Smart Drinks: outside the instance, before you go in. There is more of it inside
+    .complete 1491,1
+    .mob Devouring Ectoplasm
+step
     .goto The Barrens,45.06,22.53
     >>Explore the waters of the Forgotten Pools (The Forgotten Pools)
     .complete 870,1
@@ -58,21 +64,6 @@ step
     .turnin 877 >>Turn in The Stagnant Oasis
     .accept 880 >>Accept Altered Beings
     .target Tonga Runetotem
-step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
-step
-    .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .accept 1486 >>Accept Deviate Hides
-    .target Nalpak
-step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .accept 1487 >>Accept Deviate Eradication
-    .target Ebru
 step
     .goto The Barrens,46.78,39.94
     >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
@@ -103,13 +94,34 @@ step
     .accept 914 >>Accept Leaders of the Fang
     .target Nara Wildmane
 step
-    .goto The Barrens,46.00,36.50
-    >>|cRXP_WARN_Enter Wailing Caverns with a group|r
-    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
-    .complete 914,2
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .accept 1486 >>Accept Deviate Hides
+    .target Nalpak
+step
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    .accept 1487 >>Accept Deviate Eradication
+    .target Ebru
+step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    *Trouble at the Docks: outside the instance, before you go in
+    .complete 959,1
+    .mob Mad Magglish
+step
+    .goto The Barrens,47.41,33.39
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    *Deviate Hides, Serpentbloom: outside the instance, before you go in. There is more of it inside
+    .complete 1486,1
+    .complete 962,1
+    .mob Deviate Creeper
+    .mob Deviate Slayer
+    .mob Deviate Lurker
 step
     .goto The Barrens,46.00,36.50
-    >>|cRXP_WARN_Still inside Wailing Caverns|r
+    >>|cRXP_WARN_Enter Wailing Caverns with a group|r
     >>Kill |cRXP_ENEMY_Mutanus the Devourer|r until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981
@@ -119,39 +131,29 @@ step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Still inside Wailing Caverns|r
     >>Kill |cRXP_ENEMY_Lord Cobrahn|r or |cRXP_ENEMY_Cobrahn Snake Form|r. Loot |cRXP_LOOT_Gem of Cobrahn|r (Leaders of the Fang)
+    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
     >>Kill |cRXP_ENEMY_Lord Pythas|r. Loot |cRXP_LOOT_Gem of Pythas|r (Leaders of the Fang)
     >>Kill |cRXP_ENEMY_Lord Serpentis|r. Loot |cRXP_LOOT_Gem of Serpentis|r (Leaders of the Fang)
-    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
-    >>Kill |cRXP_ENEMY_Deviate Coiler|r, |cRXP_ENEMY_Deviate Stinglash|r or |cRXP_ENEMY_Deviate Creeper|r. Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r, |cRXP_ENEMY_Evolving Ectoplasm|r or |cRXP_ENEMY_Nightmare Ectoplasm|r. Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
     .complete 914,1
+    .complete 914,2
     .complete 914,3
     .complete 914,4
-    .complete 962,1
-    .complete 1486,1
     .complete 1487,1
     .complete 1487,2
     .complete 1487,3
     .complete 1487,4
-    .complete 1491,1
     .mob Lord Cobrahn
     .mob Cobrahn Snake Form
     .mob Lord Pythas
     .mob Lord Serpentis
-    .mob Deviate Coiler
-    .mob Deviate Stinglash
-    .mob Deviate Creeper
     .mob Deviate Ravager
     .mob Deviate Viper
     .mob Deviate Shambler
     .mob Deviate Dreadfang
-    .mob Devouring Ectoplasm
-    .mob Evolving Ectoplasm
-    .mob Nightmare Ectoplasm
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r

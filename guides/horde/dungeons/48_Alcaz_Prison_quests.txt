@@ -117,25 +117,24 @@ step
     >>Click |cRXP_PICK_Connery's Trunk|r
     .turnin 96337 >>Turn in More Valuable Than Gold
 step
-    .goto Orgrimmar,32.30,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .accept 96376 >>Accept State Secrets
-    .target Nazgrel
-step
     .goto Orgrimmar,34.28,39.35
     >>Talk to |cRXP_FRIENDLY_Eitrigg|r
     .turnin 96334 >>Turn in Blood Red Bandanas
     .target Eitrigg
 step
-    .goto Dustwallow Marsh,75.27,14.09
-    >>|cRXP_WARN_Enter Alcaz Prison with a group|r
-    >>Get |cRXP_LOOT_Document Box|r. Check the quest log for where (State Secrets)
-    .complete 96376,1
-step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 95483 >>Turn in Thrall Needs to Know
     .target Thrall
+step
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .accept 96376 >>Accept State Secrets
+    .target Nazgrel
+step
+    .goto Orgrimmar,32.30,35.75,0
+    >>You already carry |cRXP_LOOT_Document Box|r (State Secrets)
+    .complete 96376,1
 step
     .goto Orgrimmar,32.30,35.75
     >>Talk to |cRXP_FRIENDLY_Nazgrel|r

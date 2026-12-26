@@ -694,7 +694,7 @@ step
     .accept 98824 >>Accept Prehistoric Prism
     .target Prospector Whelgar
     *Prehistoric Prism: keep it, you turn it in when you go to High Explorer Magellas in Ironforge
-    *Prehistoric Prism: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    *Prehistoric Prism: a quest of Excavation Site: Wetlands, done there or close by
     *Only if you have done Lost Relic Carry (95810)
     .isQuestTurnedIn 95810
 step

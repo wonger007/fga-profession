@@ -396,7 +396,7 @@ step
     .isQuestTurnedIn 3373
 step
     .goto Swamp of Sorrows,13.67,71.72,0
-    >>Get |cRXP_LOOT_Chained Essence of Eranikus|r. Check the quest log for where (The Essence of Eranikus)
+    >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
     .complete 3374,1
     .isOnQuest 3374
 step

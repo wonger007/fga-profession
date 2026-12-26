@@ -33,6 +33,18 @@ step
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
 step
+    .goto The Barrens,48.25,32.24
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    *Smart Drinks: outside the instance, before you go in. There is more of it inside
+    .complete 1491,1
+    .mob Devouring Ectoplasm
+step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    *Trouble at the Docks: outside the instance, before you go in
+    .complete 959,1
+    .mob Mad Magglish
+step
     .goto The Barrens,46.01,35.74
     >>Talk to |cRXP_FRIENDLY_Ebru|r
     .accept 1487 >>Accept Deviate Eradication
@@ -42,6 +54,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
+step
+    .goto The Barrens,47.41,33.39
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    *Deviate Hides: outside the instance, before you go in. There is more of it inside
+    .complete 1486,1
+    .mob Deviate Creeper
+    .mob Deviate Slayer
+    .mob Deviate Lurker
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
@@ -53,28 +73,18 @@ step
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Still inside Wailing Caverns|r
-    >>Kill |cRXP_ENEMY_Deviate Coiler|r, |cRXP_ENEMY_Deviate Stinglash|r or |cRXP_ENEMY_Deviate Creeper|r. Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r, |cRXP_ENEMY_Evolving Ectoplasm|r or |cRXP_ENEMY_Nightmare Ectoplasm|r. Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
-    .complete 1486,1
     .complete 1487,1
     .complete 1487,2
     .complete 1487,3
     .complete 1487,4
-    .complete 1491,1
-    .mob Deviate Coiler
-    .mob Deviate Stinglash
-    .mob Deviate Creeper
     .mob Deviate Ravager
     .mob Deviate Viper
     .mob Deviate Shambler
     .mob Deviate Dreadfang
-    .mob Devouring Ectoplasm
-    .mob Evolving Ectoplasm
-    .mob Nightmare Ectoplasm
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
@@ -85,11 +95,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Ebru|r
     .turnin 1487 >>Turn in Deviate Eradication
     .target Ebru
-step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r

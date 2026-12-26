@@ -55,6 +55,7 @@ step
 step
     .goto Dun Morogh,20.90,36.02
     >>Kill |cRXP_ENEMY_Irradiated Invader|r (elite, bring help). Loot |cRXP_LOOT_Full Leaden Collection Phial|r (Gnogaine)
+    *Gnogaine: outside the instance, before you go in. There is more of it inside
     .complete 2926,1
     .mob Irradiated Invader
 step
@@ -66,6 +67,7 @@ step
 step
     .goto Dun Morogh,19.78,31.93
     >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
+    *Save Techbot's Brain!: outside the instance, before you go in
     .complete 2922,1
     .mob Techbot
 step

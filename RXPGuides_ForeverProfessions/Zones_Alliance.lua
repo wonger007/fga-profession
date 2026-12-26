@@ -10475,7 +10475,7 @@ step
     .accept 98824 >>Accept Prehistoric Prism
     .target Prospector Whelgar
     *Prehistoric Prism: keep it, you turn it in when you go to High Explorer Magellas in Ironforge
-    *Prehistoric Prism: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    *Prehistoric Prism: a quest of Excavation Site: Wetlands, done there or close by
     *Only if you have done Lost Relic Carry (95810)
     .isQuestTurnedIn 95810
 step
@@ -14761,7 +14761,7 @@ step
     .isQuestTurnedIn 3373
 step
     .goto Swamp of Sorrows,13.67,71.72,0
-    >>Get |cRXP_LOOT_Chained Essence of Eranikus|r. Check the quest log for where (The Essence of Eranikus)
+    >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
     .complete 3374,1
     .isOnQuest 3374
 step
@@ -18010,7 +18010,7 @@ step
     .isQuestTurnedIn 2879
 step
     .goto Feralas,38.22,10.30,0
-    >>Get |cRXP_LOOT_A Sparkling Stone|r. Check the quest log for where (The Morrow Stone)
+    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
     .complete 2942,1
     .isOnQuest 2942
 step

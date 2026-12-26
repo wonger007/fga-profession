@@ -96,6 +96,7 @@ SOURCES = ("npcDrops", "objectDrops", "vendors")
 RANDOM = 15  # an object with this many kinds of loot is a chest found anywhere
 FRIENDLY_TO_ALL, YELLOW = 35, {7, 189}  # NPC factions: helpers and quest props; wild animals
 OFF_CONTINENT = 6000  # yards a trip to another continent counts as
+PLENTY = 10  # spots before a dungeon's portal that are enough to do an objective there
 BY_THE_DOOR = 1000  # yards: caves and camps that belong to a dungeon
 BORDER = 200  # extra yards for every change of zone: walls and lakes make it longer than the straight line
 SAME_CAMP = 250  # yards between two spots with the same mobs that count as one
@@ -463,9 +464,14 @@ class World:
                 "ask": named([npc(i) for i in friends or self._rewarders(q, item)]),
             }
             verb, far = self._nearest_source(q, sources)
-            given = {self.quests[p].get("sourceItemId") for alternatives in self.prereqs(q) for p in alternatives}
+            before = {p for alternatives in self.prereqs(q) for p in alternatives}
+            given = {self.quests[p].get("sourceItemId") for p in before}
+            rewarded = bool(before & set(ids(self.items.get(row.get(1), {}).get("questRewards"))))
+            handed = self.items.get(x.get("sourceItemId"), {}).get("name")  # may be a copy of the item with its own number
             starter = ids((x.get("startedBy") or {}).get(3))
-            if row.get(1) in GIVEN | {x.get("sourceItemId"), *starter} or (row.get(1) in given and not verb):
+            if row.get(1) in GIVEN | {x.get("sourceItemId"), *starter} or (row.get(1) in given and not verb) or (
+                rewarded and verb != "loot"
+            ) or (handed and handed == item.get("name")):
                 add("item", [], "have", item.get("name"))
             elif (made and (not verb or far or (verb == "loot" and item["class"] == 0))) or (not verb and self._crafted(item)):
                 add("item", [], "bring", item.get("name"))
@@ -996,6 +1002,7 @@ class Guide:
         self.quests = self._select(set(quests))
         self.nodes: list[Node] = []
         self.after: list[set[int]] = []
+        self.before_portal: dict[int, bool] = {}  # objectives outside the instance -> whether there is more inside
 
     # which quests
 
@@ -1110,9 +1117,14 @@ class Guide:
                 inside = [p[1] for p in goal["points"] if p[2] is None]
                 if in_here and not goal["points"] and goal["verb"] in ("get", "kill", "use"):
                     inside = [self.dungeon]  # not known where, but all the rest of it is in here
-                # Done both inside and in the caves before the door: inside, unless doing it first opens a next quest.
+                # Done both inside and in the caves before the portal: on the way in where there is plenty of it, or where
+                # doing it first opens a next quest. Inside otherwise.
                 both = self.dungeon in inside and w.dungeon_of[q] == self.dungeon
-                if stays_in or (both and not (q in opens and self._by_the_door(outdoor))):
+                starts_out = any(g[3] is not None for g in w.givers(q, "startedBy"))
+                before = [p for p in outdoor if self._by_the_door([p])] if both and starts_out else []
+                if not stays_in and len(before) >= PLENTY:
+                    outdoor = before
+                elif stays_in or (both and not (q in opens and self._by_the_door(outdoor))):
                     outdoor, inside = [], inside or [self.dungeon]
                 if (q in self.carry or q in self.brought) and not any(p[1] in self.near for p in outdoor):
                     done_elsewhere = True
@@ -1121,6 +1133,8 @@ class Guide:
                     own = [p for p in outdoor if p[1] == self.home]
                     places = [(a, x, y, names) for a, x, y, names in clusters(own or w.near(q, outdoor))]
                     index["D", q].append(new(Node("D", q, goal, places, level)))
+                    if self.dungeon and w.dungeon_of[q] == self.dungeon and goal["verb"] in ("kill", "loot", "open") and self._by_the_door([("", *p[:3]) for p in places]):
+                        self.before_portal[index["D", q][-1]] = both
                 elif inside:
                     if not self.dungeon:
                         index["skip", q].append(1)
@@ -1294,6 +1308,8 @@ class Guide:
             node = self.nodes[i]
             if node.kind == "T" and node.quest in KEY_QUESTS.get(self.dungeon, ()):
                 first[i] = run[i]  # the key opens the door
+            if i in self.before_portal:
+                first[i] = run[i]  # on the way in, so what is missing can still be found inside
             for j in self.after[i]:
                 first[i] = min(first[i], run[j] if within[j] else first[j])
         for i, node in enumerate(self.nodes):
@@ -1402,6 +1418,7 @@ class Writer:
         self.g, self.w = guide, guide.w
         self.steps: list[list[str]] = []
         self.nodes = [guide.nodes[i] for i in order]
+        self.before_portal = {guide.nodes[i]: both for i, both in guide.before_portal.items()}
         self.inside = 0  # the dungeon the last step was in
 
     def name(self, q: int) -> str:
@@ -1670,6 +1687,12 @@ class Writer:
             elif self.last_part_of(q) not in group:
                 extra.append(f"+{title}: part {goal['index']} done" if len(group) == 1 else f"*{title} has more parts after this")
         lines += [f">>{text} ({', '.join(titles)})" for text, titles in told.items()]
+        here = [n for n in group if n in self.before_portal]
+        for also_inside in (False, True):
+            titles = dict.fromkeys(self.name(n.quest) for n in here if self.before_portal[n] == also_inside)
+            if titles:
+                more = ". There is more of it inside" if also_inside else ""
+                extra.append(f"*{', '.join(titles)}: outside the instance, before you go in{more}")
         for q in dict.fromkeys(n.quest for n in group):
             if q in self.g.carry and self.last_part_of(q) in group:
                 extra.append(f"*{self.name(q)}: keep it, you turn it in when you go to {self.destination(q)}")

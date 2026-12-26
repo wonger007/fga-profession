@@ -185,6 +185,12 @@ step
     .accept 870 >>Accept The Forgotten Pools
     .target Tonga Runetotem
 step
+    .goto The Barrens,48.25,32.24
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    *Smart Drinks: outside the instance, before you go in. There is more of it inside
+    .complete 1491,1
+    .mob Devouring Ectoplasm
+step
     .goto The Barrens,45.06,22.53
     >>Explore the waters of the Forgotten Pools (The Forgotten Pools)
     .complete 870,1
@@ -205,21 +211,6 @@ step
     .turnin 877 >>Turn in The Stagnant Oasis
     .accept 880 >>Accept Altered Beings
     .target Tonga Runetotem
-step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
-step
-    .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .accept 1486 >>Accept Deviate Hides
-    .target Nalpak
-step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .accept 1487 >>Accept Deviate Eradication
-    .target Ebru
 step
     .goto The Barrens,46.78,39.94
     >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
@@ -250,13 +241,34 @@ step
     .accept 914 >>Accept Leaders of the Fang
     .target Nara Wildmane
 step
-    .goto The Barrens,46.00,36.50
-    >>|cRXP_WARN_Enter Wailing Caverns with a group|r
-    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
-    .complete 914,2
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .accept 1486 >>Accept Deviate Hides
+    .target Nalpak
+step
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    .accept 1487 >>Accept Deviate Eradication
+    .target Ebru
+step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    *Trouble at the Docks: outside the instance, before you go in
+    .complete 959,1
+    .mob Mad Magglish
+step
+    .goto The Barrens,47.41,33.39
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    *Deviate Hides, Serpentbloom: outside the instance, before you go in. There is more of it inside
+    .complete 1486,1
+    .complete 962,1
+    .mob Deviate Creeper
+    .mob Deviate Slayer
+    .mob Deviate Lurker
 step
     .goto The Barrens,46.00,36.50
-    >>|cRXP_WARN_Still inside Wailing Caverns|r
+    >>|cRXP_WARN_Enter Wailing Caverns with a group|r
     >>Kill |cRXP_ENEMY_Mutanus the Devourer|r until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981
@@ -266,39 +278,29 @@ step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Still inside Wailing Caverns|r
     >>Kill |cRXP_ENEMY_Lord Cobrahn|r or |cRXP_ENEMY_Cobrahn Snake Form|r. Loot |cRXP_LOOT_Gem of Cobrahn|r (Leaders of the Fang)
+    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
     >>Kill |cRXP_ENEMY_Lord Pythas|r. Loot |cRXP_LOOT_Gem of Pythas|r (Leaders of the Fang)
     >>Kill |cRXP_ENEMY_Lord Serpentis|r. Loot |cRXP_LOOT_Gem of Serpentis|r (Leaders of the Fang)
-    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
-    >>Kill |cRXP_ENEMY_Deviate Coiler|r, |cRXP_ENEMY_Deviate Stinglash|r or |cRXP_ENEMY_Deviate Creeper|r. Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r, |cRXP_ENEMY_Evolving Ectoplasm|r or |cRXP_ENEMY_Nightmare Ectoplasm|r. Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
     .complete 914,1
+    .complete 914,2
     .complete 914,3
     .complete 914,4
-    .complete 962,1
-    .complete 1486,1
     .complete 1487,1
     .complete 1487,2
     .complete 1487,3
     .complete 1487,4
-    .complete 1491,1
     .mob Lord Cobrahn
     .mob Cobrahn Snake Form
     .mob Lord Pythas
     .mob Lord Serpentis
-    .mob Deviate Coiler
-    .mob Deviate Stinglash
-    .mob Deviate Creeper
     .mob Deviate Ravager
     .mob Deviate Viper
     .mob Deviate Shambler
     .mob Deviate Dreadfang
-    .mob Devouring Ectoplasm
-    .mob Evolving Ectoplasm
-    .mob Nightmare Ectoplasm
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
@@ -535,6 +537,7 @@ step
 step
     .goto Undercity,54.00,49.33
     >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
+    *Unending Torment: outside the instance, before you go in
     .complete 97291,2
 step
     .goto Undercity,48.82,69.28
@@ -680,6 +683,7 @@ step
 step
     .goto Ashenvale,13.45,12.56
     >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    *The Essence of Aku'Mai: outside the instance, before you go in
     .complete 6563,1
 step
     .goto Ashenvale,11.56,34.29
@@ -1461,6 +1465,14 @@ step
     .accept 1160 >>Accept Test of Lore
     .target Parqual Fintallas
 step
+    .goto Tirisfal Glades,83.81,32.53
+    >>Kill |cRXP_ENEMY_Scarlet Scout|r, |cRXP_ENEMY_Scarlet Magician|r or |cRXP_ENEMY_Scarlet Preserver|r (elite, bring help). Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
+    *Hearts of Zeal: outside the instance, before you go in. There is more of it inside
+    .complete 1113,1
+    .mob Scarlet Scout
+    .mob Scarlet Magician
+    .mob Scarlet Preserver
+step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
     >>Talk to |cRXP_FRIENDLY_Vorrel Sengutz|r
@@ -1473,13 +1485,11 @@ step
     >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Herod|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (Into The Scarlet Monastery)
-    >>Kill |cRXP_ENEMY_Houndmaster Loksey|r, |cRXP_ENEMY_Herod|r or |cRXP_ENEMY_Scarlet Commander Mograine|r. Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
     >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
     .complete 1048,1
     .complete 1048,2
     .complete 1048,3
     .complete 1048,4
-    .complete 1113,1
     .complete 1160,1
     .mob High Inquisitor Whitemane
     .mob Scarlet Commander Mograine
@@ -1552,19 +1562,64 @@ RXPGuides.RegisterGuide([[
 #displayname Razorfen Downs (from level 28)
 
 step
-    .goto Undercity,74.05,33.31,0
+    .goto The Barrens,42.90,90.20,0
     >>|cRXP_WARN_The quests for Razorfen Downs open between level 28 and 37. This guide picks them all up before you go in, so at level 37 one trip does the most|r
     +Start collecting the quests
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r until you get |cRXP_LOOT_Small Scroll|r, then use it to start the quest
+    .mob Charlga Razorflank
+    .collect 17008,1,6522
+    .use 17008
+    .accept 6522 >>Accept An Unholy Alliance
+step
+    .goto Mulgore,34.56,23.00
+    >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r
+    .accept 97196 >>Accept The Coldbringer's Eye
+    .target Sutara Plainstalker
 step
     .goto Undercity,74.05,33.31
     >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
     .accept 3341 >>Accept Bring the End
     .target Andrew Brownell
 step
-    .goto Mulgore,34.56,23.00
-    >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r
-    .accept 97196 >>Accept The Coldbringer's Eye
-    .target Sutara Plainstalker
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .turnin 6522 >>Turn in An Unholy Alliance
+    .accept 6521 >>Accept An Unholy Alliance
+    .target Varimathras
+step
+    .goto The Barrens,49.01,94.94
+    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
+    .accept 6626 >>Accept A Host of Evil
+    .target Myriam Moonsinger
+step
+    .goto The Barrens,47.05,91.74
+    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    *A Host of Evil: outside the instance, before you go in
+    .complete 6626,2
+    .mob Razorfen Thornweaver
+step
+    .goto The Barrens,47.30,89.89
+    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
+    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
+    *A Host of Evil: outside the instance, before you go in
+    .complete 6626,1
+    .complete 6626,3
+    .mob Razorfen Battleguard
+    .mob Death's Head Cultist
+step
+    .goto The Barrens,49.01,94.94
+    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
+    .turnin 6626 >>Turn in A Host of Evil
+    .target Myriam Moonsinger
+step
+    .goto The Barrens,48.40,95.40
+    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
+    *An Unholy Alliance: outside the instance, before you go in
+    .complete 6521,1
+    .mob Ambassador Malcin
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Enter Razorfen Downs with a group|r
@@ -1592,14 +1647,6 @@ step
     .complete 97196,1
     .mob Amnennar the Coldbringer
 step
-    .goto The Barrens,42.90,90.20
-    >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
-    >>Kill |cRXP_ENEMY_Charlga Razorflank|r until you get |cRXP_LOOT_Small Scroll|r, then use it to start the quest
-    .mob Charlga Razorflank
-    .collect 17008,1,6522
-    .use 17008
-    .accept 6522 >>Accept An Unholy Alliance
-step
     .goto Mulgore,34.56,23.00
     >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r
     .turnin 97196 >>Turn in The Coldbringer's Eye
@@ -1609,40 +1656,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
     .turnin 3341 >>Turn in Bring the End
     .target Andrew Brownell
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .turnin 6522 >>Turn in An Unholy Alliance
-    .accept 6521 >>Accept An Unholy Alliance
-    .target Varimathras
-step
-    .goto The Barrens,49.01,94.94
-    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .accept 6626 >>Accept A Host of Evil
-    .target Myriam Moonsinger
-step
-    .goto The Barrens,48.40,95.40
-    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
-    .complete 6521,1
-    .mob Ambassador Malcin
-step
-    .goto The Barrens,47.05,91.74
-    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
-    .complete 6626,2
-    .mob Razorfen Thornweaver
-step
-    .goto The Barrens,47.30,89.89
-    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
-    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
-    .complete 6626,1
-    .complete 6626,3
-    .mob Razorfen Battleguard
-    .mob Death's Head Cultist
-step
-    .goto The Barrens,49.01,94.94
-    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .turnin 6626 >>Turn in A Host of Evil
-    .target Myriam Moonsinger
 step
     .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r
@@ -1812,47 +1825,68 @@ step
     .complete 2258,1
     .mob Giant Buzzard
 step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .accept 2418 >>Accept Power Stones
-    .target Rigglefuzz
+    .goto Badlands,42.92,82.01
+    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
+    .complete 2258,3
+    .mob Rock Elemental
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
     .accept 709 >>Accept Solution to Doom
     .target Theldurin the Lost
 step
-    .goto Badlands,56.66,60.97
-    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
-    .complete 2258,2
-    .mob Feral Crag Coyote
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .accept 2418 >>Accept Power Stones
+    .target Rigglefuzz
+step
+    .goto Badlands,39.34,18.82
+    >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
+    *Solution to Doom: outside the instance, before you go in
+    .complete 709,1
 step
     .goto Badlands,47.40,10.80
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Shattered Necklace|r (Necklace Recovery)
+    *Power Stones, Necklace Recovery: outside the instance, before you go in. There is more of it inside
+    .complete 2418,1
+    .complete 2418,2
     .complete 2283,1
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
 step
-    .goto Badlands,39.34,18.82
-    >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
-    .complete 709,1
+    .goto Badlands,56.66,60.97
+    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
+    .complete 2258,2
+    .mob Feral Crag Coyote
 step
-    .goto Badlands,34.19,18.63
-    >>Open |cRXP_PICK_Garrett Family Chest|r. Loot |cRXP_LOOT_Garrett Family Treasure|r (Reclaimed Treasures)
-    .complete 2342,1
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .turnin 709 >>Turn in Solution to Doom
+    .target Theldurin the Lost
 step
-    .goto Badlands,15.07,37.57
-    >>Kill |cRXP_ENEMY_Lesser Rock Elemental|r or |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
-    .complete 2258,3
-    .mob Lesser Rock Elemental
-    .mob Rock Elemental
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .turnin 2418 >>Turn in Power Stones
+    .target Rigglefuzz
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2258 >>Turn in Badlands Reagent Run
     .accept 2202 >>Accept Uldaman Reagent Run
     .target Jarkal Mossmeld
+step
+    .goto Badlands,34.19,18.63
+    >>Open |cRXP_PICK_Garrett Family Chest|r. Loot |cRXP_LOOT_Garrett Family Treasure|r (Reclaimed Treasures)
+    *Reclaimed Treasures: outside the instance, before you go in
+    .complete 2342,1
+step
+    .goto Badlands,37.57,15.26
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    *Uldaman Reagent Run: outside the instance, before you go in. There is more of it inside
+    .complete 2202,1
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
@@ -1896,11 +1930,6 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
-    .complete 2202,1
-step
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .accept 2278 >>Accept The Platinum Discs
 step
@@ -1922,16 +1951,6 @@ step
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .turnin 2278 >>Turn in The Platinum Discs
     .accept 2280 >>Accept The Platinum Discs
-step
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
-    >>Kill |cRXP_ENEMY_Shadowforge Surveyor|r, |cRXP_ENEMY_Shadowforge Ruffian|r or |cRXP_ENEMY_Shadowforge Digger|r. Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
-    >>Kill |cRXP_ENEMY_Shadowforge Surveyor|r, |cRXP_ENEMY_Shadowforge Ruffian|r or |cRXP_ENEMY_Shadowforge Digger|r. Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
-    .complete 2418,1
-    .complete 2418,2
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-    .mob Shadowforge Digger
 step << Mage
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
@@ -1950,12 +1969,12 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
-    >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems and Power Source)
     >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems and Power Source)
+    >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems and Power Source)
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems and Power Source)
     >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Find the Gems and Power Source)
-    .complete 2339,2
     .complete 2339,1
+    .complete 2339,2
     .complete 2339,3
     .complete 2339,4
     .mob Grimlok
@@ -1966,16 +1985,6 @@ step
     .turnin 2339 >>Turn in Find the Gems and Power Source
     .accept 2340 >>Accept Deliver the Gems
     .target Jarkal Mossmeld
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 2418 >>Turn in Power Stones
-    .target Rigglefuzz
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin 709 >>Turn in Solution to Doom
-    .target Theldurin the Lost
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
@@ -2417,6 +2426,7 @@ step
     .goto Desolace,33.22,65.67
     >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
     +Vyletongue Corruption: part 2 done
+    *Vyletongue Corruption: outside the instance, before you go in
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
@@ -2425,6 +2435,7 @@ step
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    *Shadowshard Fragments: outside the instance, before you go in
     .complete 7068,1
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
@@ -3335,16 +3346,16 @@ step
     .accept 97327 >>Accept Blackmaw Pouches
     .target Ekkal
 step
-    .goto Azshara,58.46,20.90
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .goto Azshara,57.79,21.17
     >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    .complete 86746,1
-    .complete 86746,3
+    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
     .complete 86746,2
-    .mob Legashi Satyr
-    .mob Legashi Hellcaller
+    .complete 86746,3
+    .complete 86746,1
     .mob Legashi Rogue
+    .mob Legashi Hellcaller
+    .mob Legashi Satyr
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r
@@ -3407,9 +3418,17 @@ step
     .use 249698
     .accept 92070 >>Accept A Lost Memento
 step
-    .goto Azshara,22.56,51.42,0
+    .goto Azshara,35.80,26.50,0
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
     .complete 92070,1
+step
+    .goto Azshara,35.80,26.50
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    *Blackmaw Pouches: outside the instance, before you go in. There is more of it inside
+    .complete 97327,1
+    .mob Legashi Slayer
+    .mob Blackmaw Headhunter
+    .mob Legashi Satyr
 step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r
@@ -3463,27 +3482,24 @@ step
 step
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Enter Blackmaw Hold with a group|r
-    >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
     >>Kill |cRXP_ENEMY_Varrox Bleakhoof|r. Loot |cRXP_LOOT_Head of Varrox Bleakhoof|r (Blackmaw Reclamation)
     >>Open |cRXP_PICK_Totem of Ursoc|r. Loot |cRXP_LOOT_Totem of Ursoc|r (The Twin Bears)
+    >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
     >>Kill |cRXP_ENEMY_Withermaw|r. Loot |cRXP_LOOT_Claws of the Great Bear|r (Claws That Rend, Tusks that Gore)
     >>Kill |cRXP_ENEMY_Bonesnout the Unbroken|r. Loot |cRXP_LOOT_Tusks of the Unbroken|r (Claws That Rend, Tusks that Gore)
     >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
     >>Kill |cRXP_ENEMY_Elder Shaman Bloodmane|r. Loot |cRXP_LOOT_Blackmaw Ritual Totem|r (Blackmaw Magic)
-    >>Kill |cRXP_ENEMY_Withermaw|r, |cRXP_ENEMY_Bonesnout the Unbroken|r or |cRXP_ENEMY_Impaan the Imprisoner|r. Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
-    .complete 92066,2
     .complete 92065,1
     .complete 92066,1
+    .complete 92066,2
     .complete 92069,1
     .complete 92069,2
     .complete 92343,1
     .complete 97198,1
-    .complete 97327,1
     .mob Varrox Bleakhoof
     .mob Withermaw
     .mob Bonesnout the Unbroken
     .mob Elder Shaman Bloodmane
-    .mob Impaan the Imprisoner
 step << Paladin
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Still inside Blackmaw Hold|r
@@ -4119,25 +4135,24 @@ step
     >>Click |cRXP_PICK_Connery's Trunk|r
     .turnin 96337 >>Turn in More Valuable Than Gold
 step
-    .goto Orgrimmar,32.30,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .accept 96376 >>Accept State Secrets
-    .target Nazgrel
-step
     .goto Orgrimmar,34.28,39.35
     >>Talk to |cRXP_FRIENDLY_Eitrigg|r
     .turnin 96334 >>Turn in Blood Red Bandanas
     .target Eitrigg
 step
-    .goto Dustwallow Marsh,75.27,14.09
-    >>|cRXP_WARN_Enter Alcaz Prison with a group|r
-    >>Get |cRXP_LOOT_Document Box|r. Check the quest log for where (State Secrets)
-    .complete 96376,1
-step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 95483 >>Turn in Thrall Needs to Know
     .target Thrall
+step
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .accept 96376 >>Accept State Secrets
+    .target Nazgrel
+step
+    .goto Orgrimmar,32.30,35.75,0
+    >>You already carry |cRXP_LOOT_Document Box|r (State Secrets)
+    .complete 96376,1
 step
     .goto Orgrimmar,32.30,35.75
     >>Talk to |cRXP_FRIENDLY_Nazgrel|r

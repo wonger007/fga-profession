@@ -152,6 +152,14 @@ step
     .accept 1160 >>Accept Test of Lore
     .target Parqual Fintallas
 step
+    .goto Tirisfal Glades,83.81,32.53
+    >>Kill |cRXP_ENEMY_Scarlet Scout|r, |cRXP_ENEMY_Scarlet Magician|r or |cRXP_ENEMY_Scarlet Preserver|r (elite, bring help). Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
+    *Hearts of Zeal: outside the instance, before you go in. There is more of it inside
+    .complete 1113,1
+    .mob Scarlet Scout
+    .mob Scarlet Magician
+    .mob Scarlet Preserver
+step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
     >>Talk to |cRXP_FRIENDLY_Vorrel Sengutz|r
@@ -164,13 +172,11 @@ step
     >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Herod|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (Into The Scarlet Monastery)
-    >>Kill |cRXP_ENEMY_Houndmaster Loksey|r, |cRXP_ENEMY_Herod|r or |cRXP_ENEMY_Scarlet Commander Mograine|r. Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
     >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
     .complete 1048,1
     .complete 1048,2
     .complete 1048,3
     .complete 1048,4
-    .complete 1113,1
     .complete 1160,1
     .mob High Inquisitor Whitemane
     .mob Scarlet Commander Mograine

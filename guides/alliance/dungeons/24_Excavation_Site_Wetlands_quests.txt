@@ -67,6 +67,17 @@ step
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
 step
+    .goto Wetlands,49.20,60.54
+    >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
+    *Horrors in the Highland: outside the instance, before you go in. There is more of it inside
+    .complete 95646,1
+    .mob Highland Horror
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .turnin 95646 >>Turn in Horrors in the Highland
+    .target Rethiel the Greenwarden
+step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r
     .turnin 484 >>Turn in Young Crocolisk Skins
@@ -95,11 +106,8 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Highland Horror|r. Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
     >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r or do what the quest asks there (Lost in the Thicket Things)
-    .complete 95646,1
     .complete 95647,1
-    .mob Highland Horror
     .target Ardin Grassman
 step
     .goto Wetlands,47.79,56.16
@@ -127,26 +135,19 @@ step
     .accept 98824 >>Accept Prehistoric Prism
     .target Prospector Whelgar
 step
-    .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .turnin 95646 >>Turn in Horrors in the Highland
-    .target Rethiel the Greenwarden
-step
-    .goto Wetlands,47.79,56.16
-    >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r
-    >>Kill |cRXP_ENEMY_Relic Guardian|r. Loot |cRXP_LOOT_Titan Relic|r (Prehistoric Prism)
+    .goto Wetlands,8.55,55.74,0
+    >>You already carry |cRXP_LOOT_Titan Relic|r (Prehistoric Prism)
     .complete 98824,1
-    .mob Relic Guardian
-step
-    .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
-    .turnin 95809 >>Turn in Heartwoven
-    .target Caitlin Grassman
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r
     .turnin 98815 >>Turn in Highland Hides
     .target James Halloran
+step
+    .goto Wetlands,11.88,58.82
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    .turnin 95809 >>Turn in Heartwoven
+    .target Caitlin Grassman
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
