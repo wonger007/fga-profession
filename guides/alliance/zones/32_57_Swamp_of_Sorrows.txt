@@ -1,0 +1,353 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 31-40
+<< Alliance
+#name 32-57 Swamp of Sorrows (A)
+#displayname 32-57 Swamp of Sorrows
+#next 52-60 Eastern Plaguelands (A)
+
+step
+    .goto Swamp of Sorrows,22.87,48.19,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Dream Dust in the Swamp: level 33, from Krazek in Stranglethorn Vale
+    *Mazen's Behest: level 38, from Acolyte Dellis in Stormwind City
+    *In Search of The Temple: level 40, from Brohann Caskbelly in Stormwind City
+    *Into The Temple of Atal'Hakkar: level 47, from Brohann Caskbelly in Stormwind City
+    *Abridged Notes on Draenethyst: from Azore Aldamort in Desolace
+    *Cortello's Riddle: from Cortello's Riddle in Stranglethorn Vale
+    *Petty Squabbles: from Ambassador Ardalan in Blasted Lands
+    +On my way
+step
+    .goto Swamp of Sorrows,14.31,61.27
+    >>Kill |cRXP_ENEMY_Adolescent Whelp|r or |cRXP_ENEMY_Dreaming Whelp|r. Loot |cRXP_LOOT_Speck of Dream Dust|r (Dream Dust in the Swamp)
+    *Dream Dust in the Swamp: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
+    .complete 1116,1
+    .mob Adolescent Whelp
+    .mob Dreaming Whelp
+    .isOnQuest 1116
+step
+    .goto Swamp of Sorrows,22.30,50.41
+    >>Talk to |cRXP_FRIENDLY_Father Tuttle|r
+    .accept 93585 >>Accept This Light of Mine
+    .target Father Tuttle
+step
+    .goto Swamp of Sorrows,26.74,59.83
+    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
+    .accept 1396 >>Accept Encroaching Wildlife
+    .target Watcher Biggs
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
+    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
+    .turnin -2783,1 >>Turn in Petty Squabbles if you have it
+    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
+    .turnin -8417,1 >>Turn in A Troubled Spirit if you have it << Warrior
+    .target Fallen Hero of the Horde
+    .isOnQuest 2681,2743,2783,3626,8417
+step
+    .goto Swamp of Sorrows,28.66,43.62
+    >>Kill |cRXP_ENEMY_Swamp Jaguar|r (Encroaching Wildlife)
+    >>Kill |cRXP_ENEMY_Young Sawtooth Crocolisk|r (Encroaching Wildlife)
+    .complete 1396,3
+    .complete 1396,1
+    .mob Swamp Jaguar
+    .mob Young Sawtooth Crocolisk
+step
+    .goto Swamp of Sorrows,26.51,30.35
+    >>Talk to |cRXP_FRIENDLY_Pelluk|r
+    .accept 93430 >>Accept Taking the Bait Back
+    .target Pelluk
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
+    .accept 1389 >>Accept Draenethyst Crystals
+    .target Magtoor
+step
+    .goto Swamp of Sorrows,26.00,31.50
+    >>Confront Lorthuna (This Light of Mine)
+    .complete 93585,1
+step
+    .goto Swamp of Sorrows,24.72,32.64
+    >>Talk to |cRXP_FRIENDLY_Karana|r
+    .accept 93429 >>Accept Blood of My Blood
+    .target Karana
+step
+    .goto Swamp of Sorrows,22.87,48.19
+    >>Click |cRXP_PICK_A Soggy Scroll|r
+    .turnin -624,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 624
+step
+    .goto Swamp of Sorrows,25.16,54.03
+    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
+    .accept 93176 >>Accept My Little Friends
+    .target Amaryllis Webb
+step
+    .goto Swamp of Sorrows,25.38,59.33
+    >>Kill |cRXP_ENEMY_Sorrow Spinner|r (Encroaching Wildlife)
+    .complete 1396,2
+    .mob Sorrow Spinner
+step
+    .goto Swamp of Sorrows,26.74,59.83
+    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
+    .turnin 1396 >>Turn in Encroaching Wildlife
+    .accept 1421 >>Accept The Lost Caravan
+    .target Watcher Biggs
+step
+    .goto Swamp of Sorrows,54.81,29.97
+    >>Kill |cRXP_ENEMY_Lost One Fisherman|r. Loot |cRXP_LOOT_Lucky Lure|r (Taking the Bait Back)
+    .complete 93430,1
+    .mob Lost One Fisherman
+step
+    .goto Swamp of Sorrows,57.41,24.94
+    >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
+    >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
+    .complete 1389,1
+    .complete 93429,1
+    .mob Lost One Muckdweller
+    .mob Lost One Hunter
+    .mob Lost One Chieftain
+step
+    .goto Swamp of Sorrows,64.46,18.30
+    >>Open |cRXP_PICK_Caravan Chest|r. Loot |cRXP_LOOT_Wizards' Reagents|r (The Lost Caravan)
+    .complete 1421,1
+step
+    .goto Swamp of Sorrows,26.51,30.35
+    >>Talk to |cRXP_FRIENDLY_Pelluk|r
+    .turnin 93430 >>Turn in Taking the Bait Back
+    .target Pelluk
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin 93585 >>Turn in This Light of Mine
+    .turnin 1389 >>Turn in Draenethyst Crystals
+    .target Magtoor
+step
+    .goto Swamp of Sorrows,24.72,32.64
+    >>Talk to |cRXP_FRIENDLY_Karana|r
+    .turnin 93429 >>Turn in Blood of My Blood
+    .target Karana
+step
+    .goto Swamp of Sorrows,26.74,59.83
+    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
+    .turnin 1421 >>Turn in The Lost Caravan
+    .target Watcher Biggs
+step
+    .goto Swamp of Sorrows,26.74,59.83,0
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
+step
+    .goto Swamp of Sorrows,26.74,59.83
+    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
+    .accept 1398 >>Accept Driftwood
+    .target Watcher Biggs
+step
+    .goto Swamp of Sorrows,54.90,34.10
+    >>Kill |cRXP_ENEMY_Noboru the Cudgel|r until you get |cRXP_LOOT_Noboru's Cudgel|r, then use it to start the quest
+    .mob Noboru the Cudgel
+    .collect 6196,1,1392
+    .use 6196
+    .accept 1392 >>Accept Noboru the Cudgel
+step
+    .goto Swamp of Sorrows,83.51,13.78
+    >>Open |cRXP_PICK_Sundried Driftwood|r. Loot |cRXP_LOOT_Sundried Driftwood|r (Driftwood)
+    .complete 1398,1
+step
+    .goto Swamp of Sorrows,65.47,18.16
+    >>Talk to |cRXP_FRIENDLY_Galen Goodward|r
+    .accept 1393 >>Accept Galen's Escape
+    .target Galen Goodward
+step
+    .goto Swamp of Sorrows,53.08,29.55
+    >>Escort Galen out of the Fallow Sanctuary. (Galen's Escape)
+    .complete 1393,1
+step
+    .goto Swamp of Sorrows,47.81,39.76
+    >>Click |cRXP_PICK_Galen's Strongbox|r
+    .turnin 1393 >>Turn in Galen's Escape
+step
+    .goto Swamp of Sorrows,26.74,59.83
+    >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
+    .turnin 1398 >>Turn in Driftwood
+    .accept 1425 >>Accept Deliver the First Shipment
+    .accept 94929 >>Accept Deliver the Second Shipment
+    .target Watcher Biggs
+    *Deliver the First Shipment: keep it, you turn it in when you go to Quartermaster Lungertz in Blasted Lands
+    *Deliver the Second Shipment: keep it, you turn it in when you go to Demar Brant in Riverglades
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin 1392 >>Turn in Noboru the Cudgel
+    .accept 93464 >>Accept The Visiting Mage
+    .target Magtoor
+    *The Visiting Mage: keep it, you turn it in when you go to Azore Aldamort in Desolace
+step
+    .goto Swamp of Sorrows,11.49,34.74
+    >>Kill |cRXP_ENEMY_Swampwalker|r, |cRXP_ENEMY_Tangled Horror|r or |cRXP_ENEMY_Swampwalker Elder|r. Loot |cRXP_LOOT_Khadgar's Essays on Dimensional Convergence|r (Mazen's Behest)
+    *Mazen's Behest: keep it, you turn it in when you go to Watcher Mahar Ba in Blasted Lands
+    .complete 1364,1
+    .mob Swampwalker
+    .mob Tangled Horror
+    .mob Swampwalker Elder
+    .isOnQuest 1364
+step
+    .goto Arathi Highlands,61.17,55.34
+    >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r (My Little Friends)
+    .complete 93176,2
+    .mob Hay Weevil
+step
+    .goto Swamp of Sorrows,74.77,46.71,0
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
+step
+    .goto Swamp of Sorrows,74.77,46.71
+    >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
+    *Into The Temple of Atal'Hakkar: keep it, you turn it in when you go to Brohann Caskbelly in Stormwind City
+    .complete 1475,1
+    .isOnQuest 1475
+step
+    .goto Swamp of Sorrows,70.00,51.00
+    >>Click |cRXP_PICK_Book|r
+    .accept 81947 >>Accept Sanguine Sorcery
+    *Sanguine Sorcery: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+step
+    .goto Swamp of Sorrows,70.00,51.00
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Sanguine Sorcery|r (Sanguine Sorcery)
+    *Sanguine Sorcery: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 81947,1
+step
+    .goto Swamp of Sorrows,66.60,48.10
+    >>Search for the Temple of Atal'Hakkar (In Search of The Temple)
+    *In Search of The Temple: keep it, you turn it in when you go to Brohann Caskbelly in Stormwind City
+    .complete 1448,1
+    .isOnQuest 1448
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .accept 93679 >>Accept Visions of Another
+    .target Magtoor
+    *Only if you have done Abridged Notes on Draenethyst (93678, starts in Desolace)
+    .isQuestTurnedIn 93678
+step
+    .goto Swamp of Sorrows,24.69,31.48
+    >>Watch Onku's vision with Magtoor (Visions of Another)
+    .complete 93679,1
+    .isOnQuest 93679
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin 93679 >>Turn in Visions of Another
+    .target Magtoor
+    .isOnQuest 93679
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .accept 93684 >>Accept The Found One
+    .target Magtoor
+    *The Found One: keep it, you turn it in when you go to Kum'isha the Collector in Blasted Lands
+    .isQuestTurnedIn 93679
+step
+    .goto Swamp of Sorrows,22.87,48.19
+    >>Click |cRXP_PICK_A Soggy Scroll|r
+    .accept 625 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to Musty Scroll in Dustwallow Marsh
+    *Only if you have done Cortello's Riddle (624, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 624
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Kill |cRXP_ENEMY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
+    .mob Itharius
+    .collect 10589,1,3374
+    .use 10589
+    .accept 3374 >>Accept The Essence of Eranikus
+    *Only if you have done The Essence of Eranikus (3373)
+    .isQuestTurnedIn 3373
+step
+    .goto Stranglethorn Vale,45.15,19.54,0
+    >>Get |cRXP_LOOT_Chained Essence of Eranikus|r. Check the quest log for where (The Essence of Eranikus)
+    .complete 3374,1
+    .isOnQuest 3374
+step
+    .goto Stranglethorn Vale,45.15,19.54
+    >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r (My Little Friends)
+    .complete 93176,1
+    .mob Arbor Tarantula
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r
+    .turnin 3374 >>Turn in The Essence of Eranikus
+    .target Itharius
+    .isOnQuest 3374
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r
+    .accept 3512 >>Accept In Eranikus' Own Words
+    .target Itharius
+    *In Eranikus' Own Words: keep it, you turn it in when you go to Umbranse the Spiritspeaker in Winterspring
+    .isQuestTurnedIn 3374
+step
+    .goto Desolace,50.99,58.18,0
+    >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
+    .xp 54
+step
+    .goto Desolace,50.99,58.18
+    >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r (My Little Friends)
+    .complete 93176,3
+    .mob Flesh Picker
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2702 >>Accept Heroes of Old
+    .target Fallen Hero of the Horde
+    *Only if you have done The Stones That Bind Us (2681, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 2681
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2801 >>Accept A Tale of Sorrow
+    .target Fallen Hero of the Horde
+    *Only if you have done Petty Squabbles (2783, starts in Blasted Lands)
+    .isQuestTurnedIn 2783
+step
+    .goto Swamp of Sorrows,33.49,65.99
+    >>Talk to |cRXP_FRIENDLY_Corporal Thund Splithoof|r
+    .turnin 2702 >>Turn in Heroes of Old
+    .target Corporal Thund Splithoof
+    .isOnQuest 2702
+step
+    .goto Swamp of Sorrows,33.49,65.99
+    >>Talk to |cRXP_FRIENDLY_Corporal Thund Splithoof|r
+    .accept 2701 >>Accept Heroes of Old
+    .target Corporal Thund Splithoof
+    .isQuestTurnedIn 2702
+step
+    .goto Swamp of Sorrows,33.26,66.22
+    >>Click |cRXP_PICK_Spectral Lockbox|r
+    .turnin 2701 >>Turn in Heroes of Old
+    .isOnQuest 2701
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2721 >>Accept Kirith
+    .target Fallen Hero of the Horde
+    *Kirith: keep it, you turn it in when you go to Spirit of Kirith in Blasted Lands
+    .isQuestTurnedIn 2701
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (A Tale of Sorrow)
+    .complete 2801,1
+    .target Fallen Hero of the Horde
+    .isOnQuest 2801
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin 2801 >>Turn in A Tale of Sorrow
+    .target Fallen Hero of the Horde
+    .isOnQuest 2801
+step
+    .goto Swamp of Sorrows,25.16,54.03
+    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
+    .turnin 93176 >>Turn in My Little Friends
+    .target Amaryllis Webb

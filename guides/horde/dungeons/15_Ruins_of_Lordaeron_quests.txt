@@ -1,0 +1,217 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 11-20
+<< Horde
+#name 15 Ruins of Lordaeron quests (H)
+#displayname Ruins of Lordaeron (from level 15)
+
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .accept 447 >>Accept A Recipe For Death
+    .target Apothecary Renferrel
+step
+    .goto Silverpine Forest,35.34,10.38
+    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
+    .complete 447,2
+    .mob Mist Creeper
+    .mob Moss Stalker
+    .mob Krethis Shadowspinner
+step
+    .goto Elwynn Forest,73.55,39.90
+    >>Kill |cRXP_ENEMY_Elmpaw|r (elite, bring help). Loot |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
+    .complete 447,1
+    .mob Elmpaw
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .accept 356 >>Accept Rear Guard Patrol
+    .target Deathguard Linnea
+step
+    .goto Tirisfal Glades,75.81,60.48
+    >>Kill |cRXP_ENEMY_Wandering Spirit|r (Rear Guard Patrol)
+    >>Kill |cRXP_ENEMY_Bleeding Horror|r (Rear Guard Patrol)
+    .complete 356,2
+    .complete 356,1
+    .mob Wandering Spirit
+    .mob Bleeding Horror
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin 356 >>Turn in Rear Guard Patrol
+    .accept 99156 >>Accept Rear Guard Patrol
+    .target Deathguard Linnea
+step
+    .goto Tirisfal Glades,82.64,44.61
+    >>Kill |cRXP_ENEMY_Riptear|r (elite, bring help). Loot |cRXP_LOOT_Riptear's Heart|r (Rear Guard Patrol)
+    .complete 99156,1
+    .mob Riptear
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin 99156 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .accept 92422 >>Accept The Wrath of Rath'mael
+    .target Deathguard Kristof
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 447 >>Turn in A Recipe For Death
+    .accept 450 >>Accept A Recipe For Death
+    .target Master Apothecary Faranell
+step
+    .goto Silverpine Forest,42.98,73.18
+    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
+    .complete 450,1
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .turnin 450 >>Turn in A Recipe For Death
+    .accept 451 >>Accept A Recipe For Death
+    .target Apothecary Renferrel
+step
+    .goto Silverpine Forest,44.52,43.02
+    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r
+    .accept 92401 >>Accept A Frightened Request
+    .target Tabitha Heartweaver
+step
+    .goto Silverpine Forest,72.00,36.80
+    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
+    .complete 451,1
+    .mob Lake Skulker
+    .mob Elder Lake Skulker
+step
+    .goto Silverpine Forest,78.50,31.08
+    >>Kill |cRXP_ENEMY_Vile Fin Tidecaller|r or |cRXP_ENEMY_Vile Fin Shorecreeper|r. Loot |cRXP_LOOT_Hardened Tumor|r (A Recipe For Death)
+    .complete 451,3
+    .mob Vile Fin Tidecaller
+    .mob Vile Fin Shorecreeper
+step
+    .goto Silverpine Forest,76.96,24.73
+    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
+    .complete 451,2
+    .mob Lake Creeper
+    .mob Elder Lake Creeper
+step
+    .goto Undercity,58.08,89.51
+    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
+    .accept 92421 >>Accept Light's Justice
+    .target Morbin Lightbane
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 451 >>Turn in A Recipe For Death
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,46.31,71.91
+    >>Talk to |cRXP_FRIENDLY_Theodore Griffs|r
+    .accept 95216 >>Accept The New Plague
+    .target Theodore Griffs
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Enter Ruins of Lordaeron with a group|r
+    >>Open |cRXP_PICK_Crest of Lordaeron|r until you get |cRXP_LOOT_Crest of Lordaeron|r, then use it to start the quest
+    .collect 275521,1,95204
+    .use 275521
+    .accept 95204 >>Accept Crest of Lordaeron
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Kill |cRXP_ENEMY_The Baron|r until you get |cRXP_LOOT_Abominable Head|r, then use it to start the quest
+    .mob The Baron
+    .collect 280438,1,97288
+    .use 280438
+    .accept 97288 >>Accept Unending Torment
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Investigate the disappearance of Edward Heartweaver in the Ruins of Lordaeron. (A Frightened Request)
+    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot |cRXP_LOOT_Intact Limbs|r (Light's Justice)
+    >>Kill |cRXP_ENEMY_Rath'mael|r (The Wrath of Rath'mael)
+    >>Kill |cRXP_ENEMY_Witherfang|r. Loot |cRXP_LOOT_Highly Toxic Strain|r (The New Plague)
+    .complete 92401,1
+    .complete 92421,1
+    .complete 92422,1
+    .complete 95216,1
+    .mob Skeleton
+    .mob Cadaver
+    .mob Ragged Ghoul
+    .mob Rath'mael
+    .mob Witherfang
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .turnin 92422 >>Turn in The Wrath of Rath'mael
+    .target Deathguard Kristof
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .turnin 95204 >>Turn in Crest of Lordaeron
+    .target Oran Snakewrithe
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 97288 >>Turn in Unending Torment
+    .accept 97289 >>Accept Unending Torment
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,45.88,61.70
+    >>Talk to |cRXP_FRIENDLY_Unfinished Abomination|r
+    .turnin 97289 >>Turn in Unending Torment
+    .accept 97290 >>Accept Unending Torment
+    .target Unfinished Abomination
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 97290 >>Turn in Unending Torment
+    .accept 97291 >>Accept Unending Torment
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,58.08,89.51
+    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
+    .turnin 92421 >>Turn in Light's Justice
+    .target Morbin Lightbane
+step
+    .goto Undercity,75.20,51.18
+    >>Buy |cRXP_LOOT_Essence of Agony|r from |cRXP_FRIENDLY_Ezekiel Graves|r (Unending Torment)
+    .complete 97291,3
+    .target Ezekiel Graves
+step
+    .goto Undercity,65.19,49.84
+    >>Buy |cRXP_LOOT_Toxic Skullcap|r from |cRXP_FRIENDLY_Tawny Grisette|r (Unending Torment)
+    .complete 97291,1
+    .target Tawny Grisette
+step
+    .goto Undercity,54.00,49.33
+    >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
+    .complete 97291,2
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 97291 >>Turn in Unending Torment
+    .accept 97292 >>Accept Unending Torment
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,45.98,61.92
+    >>Go to |cRXP_PICK_Othmar's Head|r and do what the quest asks (Unending Torment)
+    .complete 97292,1
+    .use 281327
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 97292 >>Turn in Unending Torment
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,46.31,71.91
+    >>Talk to |cRXP_FRIENDLY_Theodore Griffs|r
+    .turnin 95216 >>Turn in The New Plague
+    .target Theodore Griffs
+step
+    .goto Silverpine Forest,44.52,43.02
+    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r
+    .turnin 92401 >>Turn in A Frightened Request
+    .target Tabitha Heartweaver

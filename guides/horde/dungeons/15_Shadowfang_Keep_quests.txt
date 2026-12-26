@@ -1,0 +1,71 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 11-20
+<< Horde
+#name 15 Shadowfang Keep quests (H)
+#displayname Shadowfang Keep (from level 15)
+
+step
+    .goto Undercity,53.74,54.46,0
+    >>|cRXP_WARN_The quests for Shadowfang Keep open between level 1 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    .accept 1013 >>Accept The Book of Ur
+    .target Keeper Bel'dugur
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    .accept 1014 >>Accept Arugal Must Die
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    .accept 1098 >>Accept Deathstalkers in Shadowfang
+    .target High Executor Hadrec
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Vincent|r
+    .turnin 1098 >>Turn in Deathstalkers in Shadowfang
+    .target Deathstalker Vincent
+step
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Still inside Shadowfang Keep|r
+    >>Open |cRXP_PICK_The Book of Ur|r. Loot |cRXP_LOOT_The Book of Ur|r (The Book of Ur)
+    >>Kill |cRXP_ENEMY_Archmage Arugal|r or |cRXP_ENEMY_Arugal|r. Loot |cRXP_LOOT_Head of Arugal|r (Arugal Must Die)
+    .complete 1013,1
+    .complete 1014,1
+    .mob Archmage Arugal
+    .mob Arugal
+step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Still inside Shadowfang Keep|r
+    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
+    +The Horn of Xelthos: part 2 done
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    .turnin 1014 >>Turn in Arugal Must Die
+    .target Dalar Dawnweaver
+step
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    .turnin 1013 >>Turn in The Book of Ur
+    .target Keeper Bel'dugur
+step << Rogue
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    .complete 78261,1
+    .complete 78261,2
+    .target Veenix
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .turnin 78261 >>Turn in The Horn of Xelthos << Rogue

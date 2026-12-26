@@ -1,0 +1,155 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 11-20
+<< Alliance
+#name 20 Razorfen Kraul quests (A)
+#displayname Razorfen Kraul (from level 20)
+
+step
+    .goto Redridge Mountains,21.49,44.72,0
+    >>|cRXP_WARN_The quests for Razorfen Kraul open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
+    +Start collecting the quests
+step << Warrior
+    .goto Redridge Mountains,21.49,44.72
+    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r
+    .accept 1699 >>Accept The Rethban Gauntlet << Warrior
+    .target Yorus Barleybrew
+step << Warrior
+    .goto Redridge Mountains,14.05,24.71
+    >>Enter the Rethban Caverns (The Rethban Gauntlet)
+    .complete 1699,1
+step << Warrior
+    .goto Redridge Mountains,21.49,44.72
+    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r
+    .turnin 1699 >>Turn in The Rethban Gauntlet << Warrior
+    .accept 1702 >>Accept The Shieldsmith << Warrior
+    .target Yorus Barleybrew
+step << Warrior
+    .goto Stormwind City,64.62,37.23
+    >>Talk to |cRXP_FRIENDLY_Furen Longbeard|r
+    .turnin 1702 >>Turn in The Shieldsmith << Warrior
+    .accept 1701 >>Accept Fire Hardened Mail << Warrior
+    .target Furen Longbeard
+step << Shaman
+    .goto Ironforge,47.10,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .accept 94789 >>Accept Call of Air << Shaman
+    .target Eldrun Stormbreaker
+step << Warrior
+    .goto Wetlands,49.26,60.37
+    >>Kill |cRXP_ENEMY_Leech Stalker|r or |cRXP_ENEMY_Cave Stalker|r. Loot |cRXP_LOOT_Scorched Spider Fang|r (Fire Hardened Mail)
+    .complete 1701,1
+    .mob Leech Stalker
+    .mob Cave Stalker
+step << Shaman
+    .goto Arathi Highlands,59.84,27.57
+    >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
+    .turnin 94789 >>Turn in Call of Air << Shaman
+    .accept 96264 >>Accept Elemental Aid << Shaman
+    .target Veyric Thunderhame
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1221 >>Accept Blueleaf Tubers
+    .target Mebok Mizzyrix
+step
+    .goto The Barrens,62.34,37.60
+    >>Open |cRXP_PICK_Snufflenose Command Sticks|r. Loot |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
+    .complete 1221,4
+    .complete 1221,3
+    .complete 1221,2
+step
+    .goto Thousand Needles,31.30,28.10
+    >>Open |cRXP_PICK_Henrig Lonebrow's Journal|r until you get |cRXP_LOOT_Henrig Lonebrow's Journal|r, then use it to start the quest
+    .collect 5791,1,1100
+    .use 5791
+    .accept 1100 >>Accept Lonebrow's Journal
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin 1100 >>Turn in Lonebrow's Journal
+    .accept 1101 >>Accept The Crone of the Kraul
+    .target Falfindel Waywarder
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
+    >>Talk to |cRXP_FRIENDLY_Heralath Fallowbrook|r
+    .accept 1142 >>Accept Mortality Wanes
+    .target Heralath Fallowbrook
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Talk to |cRXP_FRIENDLY_Willix the Importer|r
+    .accept 1144 >>Accept Willix the Importer
+    .target Willix the Importer
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Razorflank's Medallion|r (The Crone of the Kraul)
+    >>Kill |cRXP_ENEMY_Overlord Ramtusk|r, |cRXP_ENEMY_Charlga Razorflank|r or |cRXP_ENEMY_Aggem Thorncurse|r. Loot |cRXP_LOOT_Treshala's Pendant|r (Mortality Wanes)
+    >>Help Willix the Importer escape from Razorfen Kraul (Willix the Importer)
+    .complete 1101,1
+    .complete 1142,1
+    .complete 1144,1
+    .mob Charlga Razorflank
+    .mob Overlord Ramtusk
+    .mob Aggem Thorncurse
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Talk to |cRXP_FRIENDLY_Willix the Importer|r
+    .turnin 1144 >>Turn in Willix the Importer
+    .target Willix the Importer
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r (Blueleaf Tubers)
+    .complete 1221,1
+step << Warrior
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Kill |cRXP_ENEMY_Roogug|r. Loot |cRXP_LOOT_Vial of Phlogiston|r (Fire Hardened Mail)
+    .complete 1701,4
+    .mob Roogug
+step << Shaman
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Tattered Note|r (Elemental Aid)
+    .complete 96264,1
+    .mob Charlga Razorflank
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin 1101 >>Turn in The Crone of the Kraul
+    .target Falfindel Waywarder
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin 1221 >>Turn in Blueleaf Tubers
+    .target Mebok Mizzyrix
+step << Warrior
+    .goto Stonetalon Mountains,33.64,74.66
+    >>Kill |cRXP_ENEMY_Chimaera Matriarch|r. Loot |cRXP_LOOT_Galvanized Horn|r (Fire Hardened Mail)
+    >>Kill |cRXP_ENEMY_Fledgling Chimaera|r. Loot |cRXP_LOOT_Charred Horn|r (Fire Hardened Mail)
+    .complete 1701,3
+    .complete 1701,2
+    .mob Chimaera Matriarch
+    .mob Fledgling Chimaera
+step
+    .goto Darnassus,69.54,67.75
+    >>Talk to |cRXP_FRIENDLY_Treshala Fallowbrook|r
+    .turnin 1142 >>Turn in Mortality Wanes
+    .target Treshala Fallowbrook
+step << Warrior
+    .goto Stormwind City,64.62,37.23
+    >>Talk to |cRXP_FRIENDLY_Furen Longbeard|r
+    .turnin 1701 >>Turn in Fire Hardened Mail << Warrior
+    .target Furen Longbeard
+step << Shaman
+    .goto Arathi Highlands,59.84,27.57
+    >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
+    .turnin 96264 >>Turn in Elemental Aid << Shaman
+    .target Veyric Thunderhame

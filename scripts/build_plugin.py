@@ -10,6 +10,14 @@ GUIDES_DIR = ROOT / "guides"
 ADDON_DIR = ROOT / "RXPGuides_ForeverProfessions"
 
 
+# (faction, folder under guides/, generated file)
+TARGETS = [
+    (faction, f"{faction.lower()}{sub}", f"{prefix}_{faction}.lua")
+    for sub, prefix in (("", "Guides"), ("/zones", "Zones"), ("/dungeons", "Dungeons"))
+    for faction in ("Horde", "Alliance")
+]
+
+
 def render_faction_lua(faction: str, folder: str) -> str:
     files = sorted((GUIDES_DIR / folder).glob("*.txt"))
     lines = [
@@ -34,11 +42,8 @@ def render_faction_lua(faction: str, folder: str) -> str:
 
 def main() -> int:
     ADDON_DIR.mkdir(parents=True, exist_ok=True)
-    targets = [
-        ("Horde", "horde", ADDON_DIR / "Guides_Horde.lua"),
-        ("Alliance", "alliance", ADDON_DIR / "Guides_Alliance.lua"),
-    ]
-    for faction, folder, out_path in targets:
+    for faction, folder, lua_name in TARGETS:
+        out_path = ADDON_DIR / lua_name
         content = render_faction_lua(faction, folder)
         out_path.write_text(content, encoding="utf-8")
         print(f"Wrote {out_path.relative_to(ROOT)}")

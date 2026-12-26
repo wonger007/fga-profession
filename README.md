@@ -3,7 +3,7 @@
 Two World of Warcraft: Forever addons that work on their own or together:
 
 - **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from the AuctionMaster addon's prices. Open it with `/fga`.
-- **Forever Professions** (`RXPGuides_ForeverProfessions/`): RestedXP guides for every profession, Lockpicking, Camping and Library Books, based on [wow-professions.com/forever](https://www.wow-professions.com/forever/). Crafting guides also say when to buy materials.
+- **Forever Professions** (`RXPGuides_ForeverProfessions/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
 
 ## FGA AuctionMaster
 
@@ -58,12 +58,27 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
      RXPGuides_ForeverProfessions.toc
      Guides_Horde.lua
      Guides_Alliance.lua
+     Zones_Horde.lua
+     Zones_Alliance.lua
+     Dungeons_Horde.lua
+     Dungeons_Alliance.lua
    ```
-3. Restart WoW (or run `/reload` if the folder already existed), ensure **RestedXP Guides - Forever Professions** is enabled in AddOns, and open **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
+3. Restart WoW (or run `/reload` if the folder already existed), ensure **RestedXP Guides - Forever Professions** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
 
-### Included Guides (40 total: 20 Horde, 20 Alliance)
+### Zone leveling and dungeon quests
 
-All plain-text source files live under `guides/horde/` and `guides/alliance/` and compile into `RXPGuides_ForeverProfessions/Guides_Horde.lua` and `Guides_Alliance.lua` (faction-guarded so each character only loads its own faction).
+- **Forever Zone Leveling** has one guide for each zone and capital where your faction has at least five quests. It picks up quests together, does objectives that are close together in one go, and turns in together. Higher-level quests wait behind a level check instead of sending you out too early.
+- **Forever Dungeon Quests** has one guide per dungeon with all its quests and every quest you must do first, wherever it starts. It collects everything before you go in, so you only go back when a quest is unlocked by finishing another one. In the zone guides, a note marks each quest that a dungeon needs.
+
+A zone guide stays in its zone where it can: its first step lists quests to bring from elsewhere, and quests that end elsewhere say who takes them. You turn those in when you get there. Steps for quests you didn't pick up skip themselves.
+
+Not included: class, profession, reputation, repeatable and battleground quests, raids, the level 60 class set chain (RestedXP has its own guides for it), and quests nobody has recorded in WoW: Forever yet. Class quests that need a dungeon are in that dungeon's guide. Deadwind Pass and Darkspear Islands have no quests left after that, so they have no guide.
+
+The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
+
+### Included profession guides (40 total: 20 Horde, 20 Alliance)
+
+Their plain-text source files live directly under `guides/horde/` and `guides/alliance/` and compile into `RXPGuides_ForeverProfessions/Guides_Horde.lua` and `Guides_Alliance.lua` (faction-guarded so each character only loads its own faction).
 
 - **Fishing & Cooking (1–300 combined):**
   - 4 starter 1–75 Fishing guides per faction (Horde: Mulgore, Durotar, Tirisfal Glades, Zephras Isle; Alliance: Elwynn Forest, Dun Morogh, Teldrassil, Zephras Isle on map `2521`) chaining via `#next` into `75-300 Fishing & Cooking (H)` / `(A)`.
@@ -112,9 +127,20 @@ Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RX
    ```
 4. Copy the updated `RXPGuides_ForeverProfessions/` folder to `Interface/AddOns/` (or `/reload` if symlinked).
 
+#### 4. When quest data changes
+The files in `guides/*/zones/` and `guides/*/dungeons/` are generated: don't edit them by hand. Quest facts (IDs, places, prerequisites) come from [QuestieDB](https://github.com/Questie/QuestieDB), which is read as text and not copied into this repository.
+1. Get or update a QuestieDB checkout outside this repository.
+2. Raise `VERSION` in `scripts/generate_quest_guides.py`, which becomes `#version` in every generated guide.
+3. Generate (about a minute), then rebuild and validate:
+   ```bash
+   python3 scripts/generate_quest_guides.py --questiedb /path/to/QuestieDB
+   python3 scripts/build_plugin.py
+   python3 scripts/validate_guides.py
+   ```
+
 ## Development
 
-Validates all 40 `.txt` guide files (headers, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), checks `RXPGuides_ForeverProfessions.toc` and `fga-auctionmaster.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
+Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), checks `RXPGuides_ForeverProfessions.toc` and `fga-auctionmaster.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
 
 ```bash
 python3 scripts/validate_guides.py
@@ -124,4 +150,10 @@ Tests of FGA AuctionMaster's advice and window, outside the game with stand-ins 
 
 ```bash
 lua tests/test_fga_auctionmaster.lua
+```
+
+Tests of the route generator with a small made-up set of quests:
+
+```bash
+python3 tests/test_generate_quest_guides.py
 ```

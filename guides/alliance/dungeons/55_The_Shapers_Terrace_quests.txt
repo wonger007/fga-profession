@@ -1,0 +1,39 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 51-60
+<< Alliance
+#name 55 The Shaper's Terrace quests (A)
+#displayname The Shaper's Terrace (from level 55)
+
+step
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .accept 95924 >>Accept Panic at the Digsite
+    .accept 95925 >>Accept Mapping the Way Forward
+    .target Curator Thorius
+step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>Kill |cRXP_ENEMY_Venomridge|r (Panic at the Digsite)
+    >>Kill |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
+    >>Kill |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
+    >>Do what the quest log asks here (Mapping the Way Forward)
+    .complete 95924,1
+    .complete 95924,2
+    .complete 95924,3
+    .complete 95925,1
+    .complete 95925,2
+    .complete 95925,3
+    .complete 95925,4
+    .complete 95925,5
+    .use 271770
+    .mob Venomridge
+    .mob Ravasaur Matriarch
+    .mob Ironhide Ravasaur
+step
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin 95924 >>Turn in Panic at the Digsite
+    .turnin 95925 >>Turn in Mapping the Way Forward
+    .target Curator Thorius

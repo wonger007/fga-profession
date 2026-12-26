@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Tests of the quest guide generator with a small made-up set of quests.
+
+    python3 tests/test_generate_quest_guides.py
+"""
+
+import pathlib
+import re
+import sys
+import unittest
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
+
+import generate_quest_guides as gen  # noqa: E402
+import questiedb  # noqa: E402
+
+WESTFALL, DEADMINES = 40, 1581
+
+
+def table(*values):
+    return dict(enumerate(values, 1))
+
+
+def npc(name, area, *places, side=None):
+    return {"name": name, "spawns": {area: table(*(table(x, y) for x, y in places))}, "friendlyToFaction": side}
+
+
+def quest(name, giver, taker=None, kill=None, **more):
+    row = {
+        "name": name, "startedBy": {1: table(giver)}, "finishedBy": {1: table(taker or giver)}, "requiredLevel": 10,
+        "questLevel": 12, "zoneOrSort": WESTFALL,
+    }
+    if kill:
+        row["objectives"] = {1: table(*(table(k) for k in kill))}
+    return row | more
+
+
+NPCS = {
+    1: npc("Near Giver", WESTFALL, (50, 50), side="A"),
+    2: npc("Far Giver", WESTFALL, (90, 90), side="A"),
+    3: npc("Wolf", WESTFALL, (52, 50)),
+    4: npc("Boar", WESTFALL, (88, 90)),
+    5: npc("Boss", DEADMINES, (-1, -1)),
+    6: npc("Second Boss", DEADMINES, (-1, -1)),
+    7: npc("Prisoner", DEADMINES, (-1, -1), side="A"),
+    8: npc("Horde Giver", WESTFALL, (50, 51), side="H"),
+}
+
+
+def world(quests, faction="Alliance"):
+    side = {"quest": quests, "npc": NPCS, "object": {}, "item": {}}
+    entrance = {2: {}, 4: table(table(WESTFALL, 42.0, 71.0))}
+    w = gen.World(
+        {faction: side, "parent": {}, "seen": set(quests), "first": {}, "dungeons": {DEADMINES: entrance}}, faction
+    )
+    w.elite = {}
+    return w
+
+
+def text(guide, order):
+    return "\n".join("\n".join(step) for step in gen.Writer(guide, order).write())
+
+
+def zone(quests):
+    return text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
+
+
+def dungeon(quests):
+    w = world(quests)
+    return text(*gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES)))
+
+
+class Parser(unittest.TestCase):
+    def test_reads_lua_tables_as_data(self):
+        row = questiedb.Parser('{"a\\"b", -2.5, {nil, true}, [7] = {x = 1}}', 0, {}).expr()
+        self.assertEqual((row[1], row[2], row[3].get(2), row[7]["x"]), ('a"b', -2.5, True, 1))
+
+
+class Zones(unittest.TestCase):
+    def test_batches_pickups_and_turn_ins(self):
+        out = zone({
+            10: quest("Wolves", 1, kill=[3]), 11: quest("More Wolves", 1, kill=[3]), 12: quest("Boars", 2, kill=[4]),
+        })
+        self.assertEqual(out.count("Talk to |cRXP_FRIENDLY_Near Giver|r"), 2, out)
+        self.assertEqual(out.count("Talk to |cRXP_FRIENDLY_Far Giver|r"), 2, out)
+        self.assertIn("Kill |cRXP_ENEMY_Wolf|r (Wolves, More Wolves)", out)
+
+    def test_prerequisites_come_first(self):
+        out = zone({10: quest("Second", 1, preQuestSingle=table(11)), 11: quest("First", 2, kill=[4])})
+        self.assertLess(out.index(".turnin 11"), out.index(".accept 10"), out)
+
+    def test_stays_in_the_zone(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        out = zone({
+            10: quest("Wolves", 1, kill=[3]), 11: quest("Boars", 1, taker=9, kill=[4]),
+            12: quest("Bring It", 9, taker=1, kill=[3]), 13: quest("After", 1, preQuestSingle=table(12)),
+        })
+        self.assertNotIn(".goto Elwynn", out)
+        self.assertNotIn(".turnin 11", out)
+        self.assertIn("Boars: keep it, you turn it in when you go to Far Away in Elwynn Forest", out)
+        self.assertNotIn(".accept 12", out)
+        self.assertRegex(out, r"\.turnin 12 .*\n(.*\n)*?\.isOnQuest 12")
+        self.assertIn(".isQuestTurnedIn 12", out)
+
+    def test_leaves_out_the_other_factions_quests(self):
+        self.assertEqual(world({10: quest("Theirs", 8), 11: quest("Ours", 1)}).usable, {11})
+
+    def test_contradicting_prerequisites_still_give_a_route(self):
+        out = zone({10: quest("A", 1, preQuestSingle=table(11)), 11: quest("B", 2, preQuestSingle=table(10))})
+        self.assertEqual(len(re.findall(r"\.accept", out)), 2, out)
+
+
+class Dungeons(unittest.TestCase):
+    def test_includes_every_prerequisite(self):
+        w = world({
+            10: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(11)), 11: quest("Step", 2, preQuestGroup=table(12)),
+            12: quest("Start", 1), 13: quest("Unrelated", 1),
+        })
+        self.assertEqual(gen.dungeon_quests(w, DEADMINES), {10, 11, 12})
+
+    def test_one_run_when_quests_allow_it(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Other Hunt", 2, kill=[6]),
+            12: quest("Rescue", 7, taker=1, kill=[6]),
+        })
+        self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+        self.assertLess(max(out.index(".accept 10"), out.index(".accept 11")), out.index("Enter The Deadmines"), out)
+        self.assertLess(out.index(".accept 12"), out.index(".turnin 10"), out)
+
+    def test_second_run_only_for_what_the_first_unlocks(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Again", 1, kill=[6], preQuestSingle=table(10)),
+            12: quest("Other Hunt", 2, kill=[6]),
+        })
+        first, second = out.split("Enter The Deadmines")[1:]
+        self.assertIn(".complete 12,1", first, out)
+        self.assertIn(".complete 11,1", second, out)
+
+    def test_objectives_by_the_entrance_of_a_quest_inside_count_as_inside(self):
+        NPCS[9] = npc("Digger", WESTFALL, (42.5, 71.5))
+        out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig", 7, kill=[9])})
+        self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_leaves_out_lead_ins_from_elsewhere(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        quests = {
+            10: quest("Boss Hunt", 1, kill=[5]),
+            11: quest("Go There", 9, taker=1, zoneOrSort=DEADMINES, breadcrumbForQuestId=10),
+        }
+        self.assertEqual(gen.dungeon_quests(world(quests), DEADMINES), {10})
+
+
+if __name__ == "__main__":
+    unittest.main()

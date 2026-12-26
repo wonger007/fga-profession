@@ -1,0 +1,133 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 21-30
+<< Alliance
+#name 25 City of Dalaran quests (A)
+#displayname City of Dalaran (from level 25)
+
+step
+    .goto Alterac Mountains,14.15,60.05,0
+    >>|cRXP_WARN_The quests for City of Dalaran open between level 24 and 48. This guide picks them all up before you go in, so at level 48 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Alterac Mountains,14.15,60.05
+    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r
+    .accept 96603 >>Accept Unstable Magic
+    .target Archmage Celindra
+step
+    .goto Alterac Mountains,18.51,65.68
+    >>Talk to |cRXP_FRIENDLY_Arille Azuregaze|r
+    .accept 96609 >>Accept A Taste of Home
+    .target Arille Azuregaze
+step
+    .goto Alterac Mountains,21.62,73.18
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
+    .accept 96797 >>Accept The Orphan
+    .target Orphan Matron Aria
+step
+    .goto Hillsbrad Foothills,48.33,60.03
+    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
+    .accept 92432 >>Accept An Alarming Request
+    .target Emissary Jacques
+step
+    .goto Stormwind City,31.50,62.61
+    >>Talk to |cRXP_FRIENDLY_Shylamiir|r
+    .accept 92456 >>Accept A Green Sample
+    .target Shylamiir
+step
+    .goto Stormwind City,48.71,87.62
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    .accept 92489 >>Accept Power Overwhelming
+    .target High Sorcerer Andromath
+step
+    .goto Blasted Lands,66.07,19.40
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    .turnin 96797 >>Turn in The Orphan
+    .accept 96798 >>Accept Into the Darkness
+    .target Lieutenant Connar
+step
+    .goto Blasted Lands,66.73,31.67
+    >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
+    .turnin 96798 >>Turn in Into the Darkness
+    .accept 96811 >>Accept Escaping the Shadows
+    .target Sergeant Danneth
+step
+    .goto Blasted Lands,66.07,19.40
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    .turnin 96811 >>Turn in Escaping the Shadows
+    .accept 96799 >>Accept A Heavy Responsibility
+    .target Lieutenant Connar
+step
+    .goto Blasted Lands,65.23,15.33
+    >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
+    .turnin 96799 >>Turn in A Heavy Responsibility
+    .accept 96812 >>Accept Thicker Than Water
+    .target Sergeant Danneth
+step
+    .goto Azshara,68.10,29.38
+    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
+    .complete 96609,1
+    .mob Blood Elf Arcanist
+    .mob Lieutenant Suncrest
+    .mob Ranger Lydrea
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .turnin 92432 >>Turn in An Alarming Request
+    .accept 92457 >>Accept Starving Arcane
+    .accept 92458 >>Accept Heart of Disruption
+    .target Image of Archmage Modera
+step
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_Enter City of Dalaran with a group|r
+    >>Open |cRXP_PICK_Fel Plant|r. Loot |cRXP_LOOT_Fel Infused Blossom|r (A Green Sample)
+    >>Kill |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
+    >>Kill |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
+    >>Kill |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
+    >>Kill |cRXP_ENEMY_Shade of the Archmage|r. Loot |cRXP_LOOT_Arcane Mote|r (Heart of Disruption)
+    >>Kill |cRXP_ENEMY_Arcanic Enigma|r (Power Overwhelming)
+    >>Get |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
+    .complete 92456,1
+    .complete 92457,1
+    .complete 92457,2
+    .complete 92457,3
+    .complete 92458,1
+    .complete 92489,1
+    .complete 96603,1
+    .mob Seeking Remnant
+    .mob Saturated Remnant
+    .mob Mana Echo
+    .mob Shade of the Archmage
+    .mob Arcanic Enigma
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .turnin 92457 >>Turn in Starving Arcane
+    .turnin 92458 >>Turn in Heart of Disruption
+    .target Image of Archmage Modera
+step
+    .goto Alterac Mountains,14.15,60.05
+    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r
+    .turnin 96603 >>Turn in Unstable Magic
+    .target Archmage Celindra
+step
+    .goto Alterac Mountains,18.51,65.68
+    >>Talk to |cRXP_FRIENDLY_Arille Azuregaze|r
+    .turnin 96609 >>Turn in A Taste of Home
+    .target Arille Azuregaze
+step
+    .goto Alterac Mountains,21.62,73.18
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
+    .turnin 96812 >>Turn in Thicker Than Water
+    .target Orphan Matron Aria
+step
+    .goto Stormwind City,31.50,62.61
+    >>Talk to |cRXP_FRIENDLY_Shylamiir|r
+    .turnin 92456 >>Turn in A Green Sample
+    .target Shylamiir
+step
+    .goto Stormwind City,48.71,87.62
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    .turnin 92489 >>Turn in Power Overwhelming
+    .target High Sorcerer Andromath

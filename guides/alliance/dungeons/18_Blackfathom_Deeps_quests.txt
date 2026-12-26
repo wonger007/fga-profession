@@ -1,0 +1,100 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 11-20
+<< Alliance
+#name 18 Blackfathom Deeps quests (A)
+#displayname Blackfathom Deeps (from level 18)
+
+step
+    .goto The Barrens,49.31,57.21,0
+    >>|cRXP_WARN_The quests for Blackfathom Deeps open between level 18 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
+    +Start collecting the quests
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .accept 1740 >>Accept The Orb of Soran'ruk << Warlock
+    .target Doan Karhan
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .accept 971 >>Accept Knowledge in the Deeps
+    .target Gerrig Bonegrip
+step
+    .goto Darnassus,55.24,23.99
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r
+    .accept 1199 >>Accept Twilight Falls
+    .target Argent Guard Manados
+step
+    .goto Darnassus,55.36,25.03
+    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r
+    .accept 1198 >>Accept In Search of Thaelrid
+    .target Dawnwatcher Shaedlass
+step
+    .goto Darkshore,38.33,43.04
+    >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r
+    .accept 1275 >>Accept Researching the Corruption
+    .target Gershala Nightwhisper
+step
+    .goto Ashenvale,13.55,12.06
+    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
+    .complete 1275,1
+    .mob Fallenroot Satyr
+    .mob Blackfathom Tide Priestess
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
+    .turnin 1198 >>Turn in In Search of Thaelrid
+    .accept 1200 >>Accept Blackfathom Villainy
+    .target Argent Guard Thaelrid
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Open |cRXP_PICK_Pitted Iron Chest|r. Loot |cRXP_LOOT_Lorgalis Manuscript|r (Knowledge in the Deeps)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
+    >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
+    .complete 971,1
+    .complete 1199,1
+    .complete 1200,1
+    .mob Twilight Acolyte
+    .mob Twilight Reaver
+    .mob Twilight Aquamancer
+    .mob Twilight Lord Kelris
+step << Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete 1740,1
+    .mob Twilight Acolyte
+step
+    .goto Darkshore,38.33,43.04
+    >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r
+    .turnin 1275 >>Turn in Researching the Corruption
+    .target Gershala Nightwhisper
+step
+    .goto Darnassus,56.16,24.39
+    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Selgorm|r
+    .turnin 1200 >>Turn in Blackfathom Villainy
+    .target Dawnwatcher Selgorm
+step
+    .goto Darnassus,55.24,23.99
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r
+    .turnin 1199 >>Turn in Twilight Falls
+    .target Argent Guard Manados
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .turnin 971 >>Turn in Knowledge in the Deeps
+    .target Gerrig Bonegrip
+step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete 1740,2
+    .mob Shadowfang Darksoul
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .target Doan Karhan

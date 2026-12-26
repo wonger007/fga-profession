@@ -64,7 +64,13 @@ VALID_ZONES = {
     "Winterspring",
     "Silithus",
     "Moonglade",
-    "2521",  # Zephras Isle (WoW: Forever)
+    "Deadwind Pass",
+    # New in WoW: Forever, by map ID
+    "2521",  # Zephras Isle
+    "2482",  # Mount Hyjal
+    "2524",  # Darkspear Islands
+    "2548",  # Riverglades
+    "2652",  # Shen'dralas
 }
 
 VALID_SKILLS = {
@@ -83,6 +89,9 @@ VALID_SKILLS = {
     "lockpicking",
 }
 
+# Folders of generated questing guides, whose quests must run accept -> objectives -> turn in.
+ROUTED = ("zones", "dungeons")
+
 AUTOCOMPLETE_CMDS = (
     ".skill ",
     ".maxskill ",
@@ -93,6 +102,7 @@ AUTOCOMPLETE_CMDS = (
     ".zone ",
     ".fly ",
     ".train ",
+    ".xp ",
 )
 
 
@@ -122,6 +132,34 @@ def extract_faction(tag: str | None) -> str | None:
     if "Alliance" in tokens:
         return "Alliance"
     return None
+
+
+def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
+    """Quests are accepted first, then done, then turned in. One brought from another guide needs .isOnQuest instead."""
+    errors: list[str] = []
+    accepted: set[int] = set()
+    turned_in: set[int] = set()
+    for idx, step in enumerate(re.split(r"^step\b.*$", text, flags=re.MULTILINE)[1:], 1):
+        lines = [line.strip() for line in step.splitlines()]
+        brought = {int(q) for line in lines if line.startswith(".isOnQuest ") for q in re.findall(r"\d+", line)}
+        for line in lines:
+            match = re.match(r"\.(accept|complete|turnin) (\d+)", line)
+            if not match:
+                continue
+            command, quest = match.group(1), int(match.group(2))
+            where = f"{path}: step {idx}: quest {quest}"
+            if command == "accept":
+                if quest in accepted:
+                    errors.append(f"{where} is accepted twice")
+                accepted.add(quest)
+                continue
+            if quest not in accepted and quest not in brought:
+                errors.append(f"{where} has .{command} before .accept, and no .isOnQuest")
+            if quest in turned_in:
+                errors.append(f"{where} has .{command} after it was turned in")
+            if command == "turnin":
+                turned_in.add(quest)
+    return errors
 
 
 def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
@@ -256,6 +294,8 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
 
     if step_idx == 0:
         errors.append(f"{path}: guide contains no steps")
+    if path.parent.name in ROUTED:
+        errors += check_quest_order(path, "\n".join(lines))
 
     faction = extract_faction(meta.get("faction_tag"))
     if faction:
@@ -283,6 +323,8 @@ def main() -> int:
     if not files:
         print(f"ERROR: no .txt guide files found in {GUIDES_DIR}", file=sys.stderr)
         return 1
+
+    from build_plugin import TARGETS, render_faction_lua
 
     all_errors: list[str] = []
     guides_by_faction: dict[str, set[str]] = {"Horde": set(), "Alliance": set()}
@@ -319,18 +361,13 @@ def main() -> int:
             all_errors.append(f"{TOC_FILE}: missing '## Dependencies: RXPGuides'")
         if not re.search(r"^## Interface:\s*\d+", toc_text, re.MULTILINE):
             all_errors.append(f"{TOC_FILE}: missing valid '## Interface:' line")
-        for lua_name in ("Guides_Horde.lua", "Guides_Alliance.lua"):
+        for _, _, lua_name in TARGETS:
             if lua_name not in toc_text.splitlines():
                 all_errors.append(f"{TOC_FILE}: does not list {lua_name}")
 
     luac_bin = find_luac()
 
-    from build_plugin import render_faction_lua
-
-    for faction, folder, lua_name in (
-        ("Horde", "horde", "Guides_Horde.lua"),
-        ("Alliance", "alliance", "Guides_Alliance.lua"),
-    ):
+    for faction, folder, lua_name in TARGETS:
         lua_path = ADDON_DIR / lua_name
         if not lua_path.is_file():
             all_errors.append(f"missing generated plugin file: {lua_path}")

@@ -1,0 +1,41 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 1-10
+<< Horde
+#name 10 The Hall of Thanes quests (H)
+#displayname The Hall of Thanes (from level 10)
+
+step
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .accept 96403 >>Accept Important Heirlooms
+    .target Thom Filch
+step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Enter The Hall of Thanes with a group|r
+    >>Talk to |cRXP_FRIENDLY_Ghostly Attendant|r
+    .accept 96395 >>Accept An Ancient Grudge
+    .target Ghostly Attendant
+step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Still inside The Hall of Thanes|r
+    >>Kill |cRXP_ENEMY_Faldrim Anvilmar|r (An Ancient Grudge)
+    .complete 96395,1
+    .mob Faldrim Anvilmar
+step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Still inside The Hall of Thanes|r
+    >>Talk to |cRXP_FRIENDLY_Ghostly Attendant|r
+    .turnin 96395 >>Turn in An Ancient Grudge
+    .target Ghostly Attendant
+step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Still inside The Hall of Thanes|r
+    >>Open |cRXP_PICK_Dwarven Heirloom|r. Loot |cRXP_LOOT_Dwarven Heirloom|r (Important Heirlooms)
+    .complete 96403,1
+step
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .turnin 96403 >>Turn in Important Heirlooms
+    .target Thom Filch

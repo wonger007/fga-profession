@@ -1,0 +1,668 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 41-50
+<< Alliance
+#name 50 Blackrock Spire quests (A)
+#displayname Blackrock Spire (from level 50)
+
+step
+    .goto Tanaris,66.99,22.36,0
+    >>|cRXP_WARN_The quests for Blackrock Spire open between level 40 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+step
+    .goto Feralas,58.19,57.76
+    >>Talk to |cRXP_FRIENDLY_Screecher Spirit|r or do what the quest asks there (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
+    .target Screecher Spirit
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3520 >>Turn in Screecher Spirits
+    .accept 3527 >>Accept The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
+    >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    .complete 3527,1
+    .complete 3527,2
+    .mob Theka the Martyr
+    .mob Theka the Martyr Shapeshift
+    .mob Hydromancer Velratha
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .accept 4787 >>Accept The Ancient Egg
+    .target Yeh'kinya
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
+    .accept 98969 >>Accept The Eyes of the Spire << Warrior/Shaman/Warlock
+    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
+    .target Loren Ravenlock
+step << Paladin/Priest/Rogue
+    .goto The Hinterlands,57.58,86.79,0
+    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
+    .complete 98974,1
+step
+    .goto The Hinterlands,57.58,86.79
+    >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
+    .complete 4787,1
+step << Druid/Hunter/Mage
+    .goto Tanaris,66.99,22.36,0
+    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
+    .complete 98970,3
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 4787 >>Turn in The Ancient Egg
+    .accept 3528 >>Accept The God Hakkar
+    .target Yeh'kinya
+step << Shaman/Warlock/Warrior
+    .goto Ironforge,43.56,52.65,0
+    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
+    .complete 98969,1
+step << Shaman
+    .goto Ironforge,43.56,52.65
+    >>Talk to |cRXP_FRIENDLY_Deliana|r
+    .accept 97448 >>Accept Just Compensation << Shaman
+    .target Deliana
+    *Only if you have done Return to Deliana (8977, starts in Tanaris)
+    .isQuestTurnedIn 8977
+step
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .accept 4729 >>Accept Kibler's Exotic Pets
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .target Kibler
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 4726 >>Accept Broodling Essence
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .accept 4701 >>Accept Put Her Down
+    .accept 4182 >>Accept Dragonkin Menace
+    .target Helendis Riverhorn
+step
+    .goto Burning Steppes,91.86,38.48
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
+    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
+    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    .complete 4726,1
+    .complete 4182,1
+    .complete 4182,3
+    .mob Black Broodling
+    .mob Black Wyrmkin
+step
+    .goto Burning Steppes,85.41,27.20
+    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,2
+    .complete 4182,4
+    .mob Black Dragonspawn
+    .mob Black Drake
+step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .turnin 4182 >>Turn in Dragonkin Menace
+    .accept 4183 >>Accept The True Masters
+    .target Helendis Riverhorn
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    .turnin 4183 >>Turn in The True Masters
+    .accept 4184 >>Accept The True Masters
+    .target Magistrate Solomon
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where (The God Hakkar)
+    .complete 3528,1
+step
+    .goto Stormwind City,76.94,47.83
+    >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
+    .accept 4766 >>Accept Mayara Brightwing
+    .target Count Remington Ridgewell
+step
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .turnin 4184 >>Turn in The True Masters
+    .accept 4185 >>Accept The True Masters
+    .target Highlord Bolvar Fordragon
+step
+    .goto Stormwind City,80.10,38.17
+    >>Talk to |cRXP_FRIENDLY_Lady Katrana Prestor|r or do what the quest asks there (The True Masters)
+    .complete 4185,1
+    .target Lady Katrana Prestor
+step
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .turnin 4185 >>Turn in The True Masters
+    .accept 4186 >>Accept The True Masters
+    .target Highlord Bolvar Fordragon
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    .turnin 4186 >>Turn in The True Masters
+    .accept 4223 >>Accept The True Masters
+    .target Magistrate Solomon
+step
+    .goto Burning Steppes,84.84,69.12
+    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
+    .turnin 4766 >>Turn in Mayara Brightwing
+    .accept 4764 >>Accept Doomrigger's Clasp
+    .target Mayara Brightwing
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 4223 >>Turn in The True Masters
+    .accept 4224 >>Accept The True Masters
+    .target Marshal Maxwell
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4726 >>Turn in Broodling Essence
+    .accept 4808 >>Accept Felnok Steelspring
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    .accept 4866 >>Accept Mother's Milk
+    .target Ragged John
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
+    .complete 4224,1
+    .target Ragged John
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 4224 >>Turn in The True Masters
+    .accept 4241 >>Accept Marshal Windsor
+    .target Marshal Maxwell
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
+    .turnin 4241 >>Turn in Marshal Windsor
+    .accept 4242 >>Accept Abandoned Hope
+    .target Marshal Windsor
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 4242 >>Turn in Abandoned Hope
+    .target Marshal Maxwell
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
+    .mob Anvilrage Overseer
+    .collect 11446,1,4264
+    .use 11446
+    .accept 4264 >>Accept A Crumpled Up Note
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
+    .turnin 4264 >>Turn in A Crumpled Up Note
+    .accept 4282 >>Accept A Shred of Hope
+    .target Marshal Windsor
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_General Angerforge|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
+    >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
+    .complete 4282,1
+    .complete 4282,2
+    .mob General Angerforge
+    .mob Golem Lord Argelmach
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
+    .turnin 4282 >>Turn in A Shred of Hope
+    .accept 4322 >>Accept Jail Break!
+    .target Marshal Windsor
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Jail Break! (Jail Break!)
+    .complete 4322,1
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 4322 >>Turn in Jail Break!
+    .accept 6402 >>Accept Stormwind Rendezvous
+    .target Marshal Maxwell
+step
+    .goto Stormwind City,73.61,91.05
+    >>Talk to |cRXP_FRIENDLY_Reginald Windsor|r
+    .turnin 6402 >>Turn in Stormwind Rendezvous
+    .accept 6403 >>Accept The Great Masquerade
+    .target Reginald Windsor
+step
+    .goto Stormwind City,79.69,38.82
+    >>Reginald's March (The Great Masquerade)
+    .complete 6403,1
+step
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .turnin 6403 >>Turn in The Great Masquerade
+    .accept 6501 >>Accept The Dragon's Eye
+    .target Highlord Bolvar Fordragon
+step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    .turnin 4808 >>Turn in Felnok Steelspring
+    .accept 4809 >>Accept Chillwind Horns
+    .target Felnok Steelspring
+step
+    .goto Winterspring,66.52,51.22
+    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    .complete 4809,1
+    .mob Chillwind Chimaera
+step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    .turnin 4809 >>Turn in Chillwind Horns
+    .accept 4810 >>Accept Return to Tinkee
+    .target Felnok Steelspring
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .turnin 6501 >>Turn in The Dragon's Eye
+    .accept 6502 >>Accept Drakefire Amulet
+    .target Haleh
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3528 >>Turn in The God Hakkar
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.89,24.03
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    .accept 5065 >>Accept The Lost Tablets of Mosh'aru
+    .target Prospector Ironboot
+step << Shaman
+    .goto Eastern Plaguelands,26.11,11.30
+    >>Talk to |cRXP_FRIENDLY_Anthion Harmon|r
+    .accept 97449 >>Accept Anthion's Parting Words << Shaman
+    .target Anthion Harmon
+    *Only if you have done The Challenge (9015)
+    .isQuestTurnedIn 9015
+step
+    .goto Eastern Plaguelands,63.43,7.84
+    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    .complete 5065,1
+    .complete 5065,2
+step
+    .goto Tanaris,66.89,24.03
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    .turnin 5065 >>Turn in The Lost Tablets of Mosh'aru
+    .accept 4788 >>Accept The Final Tablets
+    .target Prospector Ironboot
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4810 >>Turn in Return to Tinkee
+    .accept 4734 >>Accept Egg Freezing
+    .target Tinkee Steamboil
+step << Shaman
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
+    >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Pauldrons of Elements|r (Anthion's Parting Words)
+    .complete 97449,3
+    .mob Gyth
+    .isOnQuest 97449
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    .accept 4742 >>Accept Seal of Ascension
+    .target Scarshield Infiltrator
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Warosh|r
+    .accept 4867 >>Accept Urok Doomhowl
+    .target Warosh
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Bijou|r
+    .accept 5001 >>Accept Bijou's Belongings
+    .target Bijou
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
+    .accept 5047 >>Accept Pip Quickwit, At Your Service!
+    .target Pip Quickwit
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r until you get |cRXP_LOOT_General Drakkisath's Command|r, then use it to start the quest
+    .mob Overlord Wyrmthalak
+    .collect 12780,1,5089
+    .use 12780
+    .accept 5089 >>Accept General Drakkisath's Command
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Awbee|r
+    .accept 5160 >>Accept The Matron Protectorate
+    .target Awbee
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Halycon|r (Put Her Down)
+    >>Kill |cRXP_ENEMY_Bloodaxe Worg Pup|r. Loot |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Gemstone of Spirestone|r (Seal of Ascension)
+    >>Kill |cRXP_ENEMY_War Master Voone|r. Loot |cRXP_LOOT_Gemstone of Smolderthorn|r (Seal of Ascension)
+    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r. Loot |cRXP_LOOT_Gemstone of Bloodaxe|r (Seal of Ascension)
+    >>Kill |cRXP_ENEMY_Scarshield Grunt|r, |cRXP_ENEMY_Scarshield Sentry|r or |cRXP_ENEMY_Scarshield Acolyte|r. Loot |cRXP_LOOT_Unadorned Seal of Ascension|r (Seal of Ascension)
+    .complete 4701,1
+    .complete 4729,1
+    .complete 4734,1
+    .complete 4742,1
+    .complete 4742,2
+    .complete 4742,3
+    .complete 4742,4
+    .use 12286
+    .mob Halycon
+    .mob Bloodaxe Worg Pup
+    .mob Highlord Omokk
+    .mob War Master Voone
+    .mob Overlord Wyrmthalak
+    .mob Scarshield Grunt
+    .mob Scarshield Sentry
+    .mob Scarshield Acolyte
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    .turnin 4742 >>Turn in Seal of Ascension
+    .accept 4743 >>Accept Seal of Ascension
+    .target Scarshield Infiltrator
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Open |cRXP_PICK_Doomrigger's Coffer|r. Loot |cRXP_LOOT_Doomrigger's Clasp|r (Doomrigger's Clasp)
+    >>Open |cRXP_PICK_Fifth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fifth Mosh'aru Tablet|r (The Final Tablets)
+    >>Open |cRXP_PICK_Sixth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Sixth Mosh'aru Tablet|r (The Final Tablets)
+    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
+    >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
+    >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
+    +Done, going there now
+    .complete 4764,1
+    .complete 4788,1
+    .complete 4788,2
+    .complete 4862,1
+    .complete 4867,1
+    .mob Urok Doomhowl
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Warosh|r
+    .turnin 4867 >>Turn in Urok Doomhowl
+    .target Warosh
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
+    .complete 5001,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Bijou|r
+    .turnin 5001 >>Turn in Bijou's Belongings
+    .accept 5002 >>Accept Message to Maxwell
+    .target Bijou
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Blood of the Black Dragon Champion|r (Drakefire Amulet)
+    .complete 6502,1
+    .mob General Drakkisath
+step << Shaman
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Scarshield Warlock|r, |cRXP_ENEMY_Firebrand Invoker|r or |cRXP_ENEMY_Firebrand Pyromancer|r. Loot |cRXP_LOOT_Cord of Elements|r (Just Compensation)
+    >>Kill |cRXP_ENEMY_Pyroguard Emberseer|r. Loot |cRXP_LOOT_Gauntlets of Elements|r (Just Compensation)
+    .complete 97448,1
+    .complete 97448,2
+    .mob Scarshield Warlock
+    .mob Firebrand Invoker
+    .mob Firebrand Pyromancer
+    .mob Pyroguard Emberseer
+    .isOnQuest 97448
+step << Shaman
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Boots of Elements|r (Anthion's Parting Words)
+    .complete 97449,1
+    .mob Highlord Omokk
+    .isOnQuest 97449
+step << Shaman/Warlock/Warrior
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
+    .complete 98969,2
+    .complete 98969,3
+    .mob Warchief Rend Blackhand
+    .mob General Drakkisath
+step << Druid/Hunter/Mage
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
+    .complete 98970,1
+    .complete 98970,2
+    .mob Warchief Rend Blackhand
+    .mob General Drakkisath
+step << Paladin/Priest/Rogue
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
+    .complete 98974,2
+    .complete 98974,3
+    .mob Warchief Rend Blackhand
+    .mob General Drakkisath
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r again (Mother's Milk)
+    .complete 4866,1
+    .target Ragged John
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    .turnin 4866 >>Turn in Mother's Milk
+    .target Ragged John
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4734 >>Turn in Egg Freezing
+    .accept 4735 >>Accept Egg Collection
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 5089 >>Turn in General Drakkisath's Command
+    .turnin 5002 >>Turn in Message to Maxwell
+    .accept 5081 >>Accept Maxwell's Mission
+    .accept 5102 >>Accept General Drakkisath's Demise
+    .target Marshal Maxwell
+step
+    .goto Burning Steppes,84.84,69.12
+    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
+    .turnin 4764 >>Turn in Doomrigger's Clasp
+    .accept 4765 >>Accept Delivery to Ridgewell
+    .target Mayara Brightwing
+step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .turnin 4701 >>Turn in Put Her Down
+    .target Helendis Riverhorn
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    .turnin 5160 >>Turn in The Matron Protectorate
+    .turnin 6502 >>Turn in Drakefire Amulet
+    .accept 5161 >>Accept Wrath of the Blue Flight
+    .turnin 5161 >>Turn in Wrath of the Blue Flight
+    .accept 5162 >>Accept Wrath of the Blue Flight
+    .target Haleh
+step
+    .goto Winterspring,60.99,38.78
+    >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r
+    .turnin 5047 >>Turn in Pip Quickwit, At Your Service!
+    .target Malyfous Darkhammer
+step
+    .goto Western Plaguelands,39.37,66.78
+    >>Talk to |cRXP_FRIENDLY_Jeziba|r
+    .turnin 5162 >>Turn in Wrath of the Blue Flight
+    .accept 5164 >>Accept Catalogue of the Wayward
+    .target Jeziba
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .turnin 5164 >>Turn in Catalogue of the Wayward
+    .accept 5166 >>Accept Breastplate of the Chromatic Flight
+    .accept 5167 >>Accept Legplates of the Chromatic Defier
+step
+    .goto Western Plaguelands,43.60,70.40
+    >>Open |cRXP_PICK_Blood of Heroes|r. Loot |cRXP_LOOT_Blood of Heroes|r (Legplates of the Chromatic Defier, Breastplate of the Chromatic Flight)
+    .complete 5167,3
+    .complete 5166,3
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Open |cRXP_PICK_Skin of Shadow|r. Loot |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
+    .complete 5167,4
+step << Shaman
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Kilt of Elements|r (Anthion's Parting Words)
+    .complete 97449,2
+    .mob Baron Rivendare
+    .isOnQuest 97449
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
+    .complete 5166,4
+    .mob Patchwork Horror
+    .mob Bile Spewer
+    .mob Venom Belcher
+step
+    .goto Dustwallow Marsh,56.37,87.83
+    >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
+    .complete 4743,1
+step
+    .goto Tanaris,66.89,24.03
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    .turnin 4788 >>Turn in The Final Tablets
+    .target Prospector Ironboot
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
+    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
+    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
+    .target Loren Ravenlock
+step
+    .goto Stormwind City,76.94,47.83
+    >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
+    .turnin 4765 >>Turn in Delivery to Ridgewell
+    .target Count Remington Ridgewell
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
+    >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Chromatic Carapace|r (Legplates of the Chromatic Defier)
+    .complete 5167,1
+    .mob Gyth
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    .turnin 4743 >>Turn in Seal of Ascension
+    .target Scarshield Infiltrator
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
+    >>Kill |cRXP_ENEMY_War Master Voone|r (Maxwell's Mission)
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r (Maxwell's Mission)
+    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (Maxwell's Mission)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r (General Drakkisath's Demise)
+    >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Chromatic Carapace|r (Breastplate of the Chromatic Flight)
+    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
+    .complete 4735,1
+    .complete 5081,1
+    .complete 5081,2
+    .complete 5081,3
+    .complete 5102,1
+    .complete 5166,1
+    .complete 5166,2
+    .complete 5167,2
+    .use 12287
+    .mob War Master Voone
+    .mob Highlord Omokk
+    .mob Overlord Wyrmthalak
+    .mob General Drakkisath
+    .mob Gyth
+    .mob Chromatic Whelp
+    .mob Chromatic Dragonspawn
+    .mob Chromatic Elite Guard
+step
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .turnin 4862 >>Turn in En-Ay-Es-Tee-Why
+    .turnin 4729 >>Turn in Kibler's Exotic Pets
+    .target Kibler
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4735 >>Turn in Egg Collection
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 5102 >>Turn in General Drakkisath's Demise
+    .turnin 5081 >>Turn in Maxwell's Mission
+    .target Marshal Maxwell
+step << Shaman
+    .goto Ironforge,43.56,52.65
+    >>Talk to |cRXP_FRIENDLY_Deliana|r
+    .turnin 97449 >>Turn in Anthion's Parting Words << Shaman
+    .target Deliana
+    .isOnQuest 97449
+step << Shaman
+    .goto Ironforge,43.56,52.65
+    >>Talk to |cRXP_FRIENDLY_Deliana|r
+    .turnin 97448 >>Turn in Just Compensation << Shaman
+    .target Deliana
+    .isOnQuest 97448
+step
+    .goto Western Plaguelands,39.37,66.78
+    >>Talk to |cRXP_FRIENDLY_Jeziba|r
+    .turnin 5167 >>Turn in Legplates of the Chromatic Defier
+    .turnin 5166 >>Turn in Breastplate of the Chromatic Flight
+    .target Jeziba

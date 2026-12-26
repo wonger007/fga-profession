@@ -1,0 +1,419 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-20
+<< Alliance
+#name 11-35 The Barrens (A)
+#displayname 11-35 The Barrens
+#next 30-48 Desolace (A)
+
+step
+    .goto The Barrens,56.52,7.45,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
+    *... and that note you found: from Burned-Out Remains in Westfall
+    *The Barrens Port: from Thyn'tel Bladeweaver in Darnassus
+    *Wharfmaster Dizzywig: from Kravel Koalbeard in Thousand Needles
+    +On my way
+step
+    .goto The Barrens,63.07,36.32
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    .accept 97253 >>Accept Parts and Pieces
+    .target Wrenix the Wretched
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
+    .accept 887 >>Accept Southsea Freebooters
+    .target Gazlowe
+step
+    .goto The Barrens,62.59,37.47
+    >>Click |cRXP_PICK_WANTED|r
+    .accept 895 >>Accept WANTED: Baron Longshore
+step
+    .goto The Barrens,63.83,45.85
+    >>Kill |cRXP_ENEMY_Southsea Brigand|r (Southsea Freebooters)
+    >>Kill |cRXP_ENEMY_Southsea Cannoneer|r (Southsea Freebooters)
+    .complete 887,1
+    .complete 887,2
+    .mob Southsea Brigand
+    .mob Southsea Cannoneer
+step
+    .goto The Barrens,63.30,49.00
+    >>Kill |cRXP_ENEMY_Baron Longshore|r. Loot |cRXP_LOOT_Baron Longshore's Head|r (WANTED: Baron Longshore)
+    .complete 895,1
+    .mob Baron Longshore
+step
+    .goto The Barrens,61.97,45.15
+    >>Open |cRXP_PICK_Pile of Complicated Parts|r. Loot |cRXP_LOOT_Handful of Complicated Parts|r (Parts and Pieces)
+    .complete 97253,1
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 895 >>Turn in WANTED: Baron Longshore
+    .turnin 887 >>Turn in Southsea Freebooters
+    .accept 890 >>Accept The Missing Shipment
+    .target Gazlowe
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin -1094,1 >>Turn in Further Instructions if you have it
+    .accept 894 >>Accept Samophlange
+    .target Sputtervalve
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .turnin -1039,1 >>Turn in The Barrens Port if you have it
+    .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
+    .turnin 890 >>Turn in The Missing Shipment
+    .accept 892 >>Accept The Missing Shipment
+    .target Wharfmaster Dizzywig
+step
+    .goto The Barrens,63.07,36.32
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    .turnin 97253 >>Turn in Parts and Pieces
+    .target Wrenix the Wretched
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 892 >>Turn in The Missing Shipment
+    .accept 888 >>Accept Stolen Booty
+    .target Gazlowe
+step
+    .goto The Barrens,52.40,11.65
+    >>Click |cRXP_PICK_Control Console|r
+    .turnin 894 >>Turn in Samophlange
+    .accept 900 >>Accept Samophlange
+step
+    .goto The Barrens,52.40,11.41
+    >>Go to |cRXP_PICK_Fuel Control Valve|r and do what the quest asks (Samophlange)
+    >>Go to |cRXP_PICK_Regulator Valve|r and do what the quest asks (Samophlange)
+    >>Go to |cRXP_PICK_Main Control Valve|r and do what the quest asks (Samophlange)
+    .complete 900,2
+    .complete 900,3
+    .complete 900,1
+step
+    .goto The Barrens,52.40,11.65
+    >>Click |cRXP_PICK_Control Console|r
+    .turnin 900 >>Turn in Samophlange
+    .accept 901 >>Accept Samophlange
+step
+    .goto The Barrens,52.84,10.39
+    >>Kill |cRXP_ENEMY_Tinkerer Sniggles|r. Loot |cRXP_LOOT_Console Key|r (Samophlange)
+    .complete 901,1
+    .mob Tinkerer Sniggles
+step
+    .goto The Barrens,52.40,11.65
+    >>Click |cRXP_PICK_Control Console|r
+    .turnin 901 >>Turn in Samophlange
+    .accept 902 >>Accept Samophlange
+step
+    .goto The Barrens,62.63,49.63
+    >>Open |cRXP_PICK_Drizzlik's Emporium|r. Loot |cRXP_LOOT_Shipment of Boots|r (Stolen Booty)
+    .complete 888,1
+step
+    .goto The Barrens,63.58,49.25
+    >>Open |cRXP_PICK_Fragile - Do Not Drop|r. Loot |cRXP_LOOT_Telescopic Lens|r (Stolen Booty)
+    .complete 888,2
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin 902 >>Turn in Samophlange
+    .target Sputtervalve
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 888 >>Turn in Stolen Booty
+    .target Gazlowe
+step
+    .goto The Barrens,46.39,73.82
+    >>Click |cRXP_PICK_Nailed Plank|r
+    .turnin -79008,1 >>Turn in ... and that note you found if you have it
+    .isOnQuest 79008
+step
+    .goto The Barrens,63.35,38.45,0
+    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .accept 896 >>Accept Miner's Fortune
+    .target Wharfmaster Dizzywig
+step
+    .goto The Barrens,63.09,37.61
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    .accept 959 >>Accept Trouble at the Docks
+    .target Crane Operator Bigglefuzz
+    *Trouble at the Docks: needed for quests in Wailing Caverns
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 865 >>Accept Raptor Horns
+    .target Mebok Mizzyrix
+    *Raptor Horns: needed for quests in Wailing Caverns
+step
+    .goto The Barrens,60.25,32.21
+    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r or |cRXP_ENEMY_Ishamuhale|r. Loot |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
+    .complete 865,1
+    .mob Sunscale Scytheclaw
+    .mob Ishamuhale
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin 865 >>Turn in Raptor Horns
+    .accept 1491 >>Accept Smart Drinks
+    .target Mebok Mizzyrix
+    *Smart Drinks: needed for quests in Wailing Caverns
+step
+    .goto The Barrens,61.06,3.95
+    >>Kill |cRXP_ENEMY_Venture Co. Enforcer|r, |cRXP_ENEMY_Venture Co. Overseer|r or |cRXP_ENEMY_Boss Copperplug|r. Loot |cRXP_LOOT_Cats Eye Emerald|r (Miner's Fortune)
+    .complete 896,1
+    .mob Venture Co. Enforcer
+    .mob Venture Co. Overseer
+    .mob Boss Copperplug
+step
+    .goto The Barrens,56.52,7.45
+    >>Talk to |cRXP_FRIENDLY_Wizzlecrank's Shredder|r
+    .accept 858 >>Accept Ignition
+    .target Wizzlecrank's Shredder
+step
+    .goto The Barrens,56.27,8.58
+    >>Kill |cRXP_ENEMY_Supervisor Lugwizzle|r. Loot |cRXP_LOOT_Ignition Key|r (Ignition)
+    .complete 858,1
+    .mob Supervisor Lugwizzle
+step
+    .goto The Barrens,56.52,7.45
+    >>Talk to |cRXP_FRIENDLY_Wizzlecrank's Shredder|r
+    .turnin 858 >>Turn in Ignition
+    .accept 863 >>Accept The Escape
+    .target Wizzlecrank's Shredder
+step
+    .goto The Barrens,55.36,7.68
+    >>Escort Wizzlecrank out of the Venture Co. drill site (The Escape)
+    .complete 863,1
+step
+    .goto The Barrens,48.25,32.24
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    .complete 1491,1
+    .mob Devouring Ectoplasm
+step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    .complete 959,1
+    .mob Mad Magglish
+step
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .accept 1486 >>Accept Deviate Hides
+    .target Nalpak
+    *Deviate Hides: needed for quests in Wailing Caverns
+step
+    .goto The Barrens,47.41,33.39
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    .complete 1486,1
+    .mob Deviate Creeper
+    .mob Deviate Slayer
+    .mob Deviate Lurker
+step
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .turnin 1486 >>Turn in Deviate Hides
+    .target Nalpak
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin 1491 >>Turn in Smart Drinks
+    .target Mebok Mizzyrix
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin 863 >>Turn in The Escape
+    .target Sputtervalve
+step
+    .goto The Barrens,63.09,37.61
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    .turnin 959 >>Turn in Trouble at the Docks
+    .target Crane Operator Bigglefuzz
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .turnin 896 >>Turn in Miner's Fortune
+    .target Wharfmaster Dizzywig
+step
+    .goto The Barrens,61.88,39.44,0
+    >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
+    .xp 17
+step
+    .goto The Barrens,61.88,39.44
+    >>Talk to |cRXP_FRIENDLY_Bainham|r
+    .accept 97005 >>Accept Chol'aruk the Ravener
+    .target Bainham
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1069 >>Accept Deepmoss Spider Eggs
+    .target Mebok Mizzyrix
+step
+    .goto The Barrens,62.59,37.47
+    >>Click |cRXP_PICK_WANTED|r
+    .accept 92706 >>Accept WANTED: Bruuz
+step
+    .goto The Barrens,65.32,39.24
+    >>Kill |cRXP_ENEMY_Bruuz|r (elite, bring help). Loot |cRXP_LOOT_Bruuz's Dorsal Fin|r (WANTED: Bruuz)
+    .complete 92706,1
+    .mob Bruuz
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .accept 1483 >>Accept Ziz Fizziks
+    .target Sputtervalve
+    *Ziz Fizziks: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+step
+    .goto The Barrens,62.70,36.30
+    >>Click |cRXP_PICK_Goblin Tome|r
+    .accept 79097 >>Accept Baxtan: On Destructive Magics
+    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+step
+    .goto The Barrens,62.70,36.30
+    >>Open |cRXP_PICK_Goblin Tome|r. Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Baxtan: On Destructive Magics)
+    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79097,1
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 92706 >>Turn in WANTED: Bruuz
+    .target Gazlowe
+step
+    .goto The Barrens,57.53,27.06
+    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
+    .complete 97005,1
+    .mob Chol'aruk
+step
+    .goto The Barrens,61.88,39.44
+    >>Talk to |cRXP_FRIENDLY_Bainham|r
+    .turnin 97005 >>Turn in Chol'aruk the Ravener
+    .target Bainham
+step
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    .accept 1487 >>Accept Deviate Eradication
+    .target Ebru
+    *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
+step
+    .goto The Barrens,49.30,33.04
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 78143 >>Accept Secrets of the Dreamers
+    *Secrets of the Dreamers: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+step
+    .goto The Barrens,49.30,33.04
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Secrets of the Dreamers|r (Secrets of the Dreamers)
+    *Secrets of the Dreamers: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78143,1
+step
+    .goto The Barrens,56.30,8.80
+    >>Click |cRXP_PICK_Manual|r
+    .accept 78145 >>Accept Arcanic Systems Manual
+    *Arcanic Systems Manual: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+step
+    .goto The Barrens,56.30,8.80
+    >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Arcanic Systems Manual|r (Arcanic Systems Manual)
+    *Arcanic Systems Manual: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78145,1
+step
+    .goto Stonetalon Mountains,76.35,43.65
+    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
+    .complete 1069,1
+step
+    .goto The Barrens,63.35,38.45,0
+    >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
+    .xp 21
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .accept 1040 >>Accept Passage to Booty Bay
+    .target Wharfmaster Dizzywig
+    *Passage to Booty Bay: keep it, you turn it in when you go to Caravaneer Ruzzgot in Stranglethorn Vale
+    *Only if you have done The Barrens Port (1039, starts in Darnassus)
+    .isQuestTurnedIn 1039
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .accept 1112 >>Accept Parts for Kravel
+    .target Wharfmaster Dizzywig
+    *Parts for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
+    *Only if you have done Wharfmaster Dizzywig (1111, starts in Thousand Needles)
+    .isQuestTurnedIn 1111
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .accept 1095 >>Accept Further Instructions
+    .target Sputtervalve
+    *Further Instructions: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+    *Only if you have done Further Instructions (1094, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 1094
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r or do what the quest asks there (The Glowing Shard)
+    .complete 6981,1
+    .use 10441
+    .target Sputtervalve
+    .isOnQuest 6981
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin 1069 >>Turn in Deepmoss Spider Eggs
+    .accept 1221 >>Accept Blueleaf Tubers
+    .target Mebok Mizzyrix
+    *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
+step
+    .goto The Barrens,62.34,37.60
+    >>Open |cRXP_PICK_Snufflenose Command Sticks|r. Loot |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
+    .complete 1221,4
+    .complete 1221,3
+    .complete 1221,2
+step
+    .goto The Barrens,48.18,32.78
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    .turnin 6981 >>Turn in The Glowing Shard
+    .target Falla Sagewind
+    .isOnQuest 6981
+step
+    .goto The Barrens,48.18,32.78
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    .accept 3370 >>Accept In Nightmares
+    .target Falla Sagewind
+    *In Nightmares: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
+    .isQuestTurnedIn 6981
+step
+    .goto The Barrens,46.39,73.82
+    >>Click |cRXP_PICK_Nailed Plank|r
+    .accept 79192 >>Accept Stepping Stones
+    *Stepping Stones: keep it, you turn it in when you go to Pocket Litter in Stonetalon Mountains
+    *Only if you have done ... and that note you found (79008, starts in Westfall)
+    .isQuestTurnedIn 79008
+step
+    .goto The Barrens,49.01,94.94
+    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
+    .accept 6626 >>Accept A Host of Evil
+    .target Myriam Moonsinger
+    *A Host of Evil: needed for quests in Razorfen Downs
+step
+    .goto The Barrens,47.05,91.74
+    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    .complete 6626,2
+    .mob Razorfen Thornweaver
+step
+    .goto The Barrens,47.30,89.89
+    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
+    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
+    .complete 6626,1
+    .complete 6626,3
+    .mob Razorfen Battleguard
+    .mob Death's Head Cultist
+step
+    .goto The Barrens,49.01,94.94
+    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
+    .turnin 6626 >>Turn in A Host of Evil
+    .target Myriam Moonsinger

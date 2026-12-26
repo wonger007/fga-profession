@@ -1,0 +1,133 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 51-60
+<< Horde
+#name 54-60 Moonglade (H)
+#displayname 54-60 Moonglade
+
+step
+    .goto Moonglade,51.69,45.10,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rabine Saturna: from Arch Druid Hamuul Runetotem in Thunder Bluff
+    *Umber, Archivist: from Layo Starstrike in Silithus
+    *Aid from Moonglade: from Ketharas in Mount Hyjal
+    +On my way
+step
+    .goto Moonglade,56.21,30.64
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    .turnin -6126,1 >>Turn in Lessons Anew if you have it << Tauren Druid
+    .turnin -27,1 >>Turn in A Lesson to Learn if you have it << Tauren Druid
+    .turnin -5922,1 >>Turn in Moonglade if you have it << Tauren Druid
+    .turnin -6129,1 >>Turn in Curing the Sick if you have it << Tauren Druid
+    .turnin -92612,1 >>Turn in Aid from Moonglade if you have it
+    .target Dendrite Starblaze
+    .isOnQuest 6126,27,5922,6129,92612
+step
+    .goto Moonglade,56.21,30.64
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    .accept 96209 >>Accept The Ancient, Orokai
+    .target Dendrite Starblaze
+    *Only if you have done Aid from Moonglade (92612, starts in Mount Hyjal)
+    .isQuestTurnedIn 92612
+step << Skyborne Druid/Tauren Druid
+    .goto Moonglade,56.21,30.64
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    .turnin -94913,1 >>Turn in Moonglade if you have it << Skyborne Druid
+    .turnin -98340,1 >>Turn in The Great Cat Spirit if you have it << Tauren Druid/Skyborne Druid
+    .target Dendrite Starblaze
+    .isOnQuest 94913,98340
+step
+    .goto Moonglade,44.88,35.60
+    >>Talk to |cRXP_FRIENDLY_Umber|r
+    .turnin -6844,1 >>Turn in Umber, Archivist if you have it
+    .target Umber
+    .isOnQuest 6844
+step
+    .goto Moonglade,44.88,35.60
+    >>Talk to |cRXP_FRIENDLY_Umber|r
+    .accept 6845 >>Accept Uncovering Past Secrets
+    .target Umber
+    *Only if you have done Umber, Archivist (6844, starts in Silithus)
+    .isQuestTurnedIn 6844
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin -1123,1 >>Turn in Rabine Saturna if you have it
+    .accept 5527 >>Accept A Reliquary of Purity
+    .target Rabine Saturna
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .accept 1124 >>Accept Wasteland
+    .target Rabine Saturna
+    *Wasteland: keep it, you turn it in when you go to Layo Starstrike in Silithus
+    *Only if you have done Rabine Saturna (1123, starts in Thunder Bluff)
+    .isQuestTurnedIn 1123
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin 6845 >>Turn in Uncovering Past Secrets
+    .target Rabine Saturna
+    .isOnQuest 6845
+step
+    .goto Moonglade,44.88,35.60
+    >>Talk to |cRXP_FRIENDLY_Umber|r
+    .accept 1185 >>Accept Under the Chitin Was...
+    .target Umber
+    .isQuestTurnedIn 6845
+step
+    .goto Moonglade,44.88,35.60
+    >>Talk to |cRXP_FRIENDLY_Umber|r
+    .turnin 1185 >>Turn in Under the Chitin Was...
+    .target Umber
+    .isOnQuest 1185
+step
+    .goto Moonglade,41.45,43.63
+    >>Talk to |cRXP_FRIENDLY_Orokai|r
+    .turnin 96209 >>Turn in The Ancient, Orokai
+    .target Orokai
+    .isOnQuest 96209
+step
+    .goto Moonglade,41.45,43.63
+    >>Talk to |cRXP_FRIENDLY_Orokai|r
+    .accept 95006 >>Accept Stolen Power
+    .target Orokai
+    .isQuestTurnedIn 96209
+step
+    .goto Moonglade,41.07,43.29
+    >>Events Observed (Stolen Power)
+    .complete 95006,1
+    .isOnQuest 95006
+step
+    .goto Silithus,63.23,55.35
+    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
+    .complete 5527,1
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin 5527 >>Turn in A Reliquary of Purity
+    .accept 5526 >>Accept Shards of the Felvine
+    .target Rabine Saturna
+step
+    .goto Moonglade,56.21,30.64
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    .turnin 95006 >>Turn in Stolen Power
+    .target Dendrite Starblaze
+    .isOnQuest 95006
+step
+    .goto Moonglade,56.21,30.64
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    .accept 93773 >>Accept The Pact
+    .target Dendrite Starblaze
+    *The Pact: keep it, you turn it in when you go to Ketharas in Mount Hyjal
+    .isQuestTurnedIn 95006
+step
+    .goto Moonglade,51.69,45.10,0
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where (Shards of the Felvine)
+    .complete 5526,1
+step
+    .goto Moonglade,51.69,45.10
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    .turnin 5526 >>Turn in Shards of the Felvine
+    .target Rabine Saturna

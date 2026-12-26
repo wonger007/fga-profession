@@ -1,0 +1,509 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 21-30
+<< Alliance
+#name 28-44 Arathi Highlands (A)
+#displayname 28-44 Arathi Highlands
+#next 43-52 Searing Gorge (A)
+
+step
+    .goto Arathi Highlands,62.50,33.73,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *No Honor Among Thieves: level 37, from Tokal in Stranglethorn Vale
+    *Summoning the Princess: level 47, from Theldurin the Lost in Badlands
+    *Eagle's Fist: from Carved Figurine in Loch Modan
+    *Malin's Request: from Archmage Malin in Stormwind City
+    *Sunken Treasure: from Fleet Master Seahorn in Stranglethorn Vale
+    +On my way
+step
+    .goto Swamp of Sorrows,58.08,26.76
+    >>Kill |cRXP_ENEMY_Lost One Hunter|r, |cRXP_ENEMY_Lost One Muckdweller|r or |cRXP_ENEMY_Lost One Fisherman|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
+    .mob Lost One Hunter
+    .mob Lost One Muckdweller
+    .mob Lost One Fisherman
+    .collect 4614,1,635
+    .use 4614
+    .accept 635 >>Accept Crystal in the Mountains
+step
+    .goto Arathi Highlands,44.29,92.88
+    >>Open |cRXP_PICK_Waterlogged Letter|r until you get |cRXP_LOOT_Waterlogged Envelope|r, then use it to start the quest
+    .collect 4433,1,637
+    .use 4433
+    .accept 637 >>Accept Sully Balloo's Letter
+    *Sully Balloo's Letter: keep it, you turn it in when you go to Sara Balloo in Ironforge
+step
+    .goto Arathi Highlands,43.24,92.64
+    >>Talk to |cRXP_FRIENDLY_Foggy MacKreel|r
+    .accept 647 >>Accept MacKreel's Moonshine
+    .target Foggy MacKreel
+    *MacKreel's Moonshine: keep it, you turn it in when you go to Brewmeister Bilger in Hillsbrad Foothills
+step
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin -670,1 >>Turn in Sunken Treasure if you have it
+    .target Shakes O'Breen
+    .isOnQuest 670
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    .turnin -634,1 >>Turn in Plea to the Alliance if you have it
+    .accept 681 >>Accept Northfold Manor
+    .target Captain Nials
+step
+    .goto Arathi Highlands,30.97,29.79
+    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
+    .complete 681,1
+    .mob Syndicate Highwayman
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Click |cRXP_PICK_Messenger Bag|r
+    .turnin -79975,1 >>Turn in Eagle's Fist if you have it
+    .isOnQuest 79975
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Click |cRXP_PICK_Messenger Bag|r
+    .accept 79976 >>Accept This Must Be The Place
+    *Only if you have done Eagle's Fist (79975, starts in Loch Modan)
+    .isQuestTurnedIn 79975
+step
+    .goto Arathi Highlands,22.48,24.15
+    >>Click |cRXP_PICK_Hastily Rolled-Up Satchel|r
+    .turnin 79976 >>Turn in This Must Be The Place
+    .isOnQuest 79976
+step
+    .goto Arathi Highlands,32.47,26.75
+    >>Kill |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
+    .complete 681,2
+    .mob Syndicate Mercenary
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    .turnin 681 >>Turn in Northfold Manor
+    .target Captain Nials
+step
+    .goto Arathi Highlands,46.65,47.01
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    .turnin -690,1 >>Turn in Malin's Request if you have it
+    .target Skuerto
+    .isOnQuest 690
+step
+    .goto Arathi Highlands,60.18,53.85
+    >>Talk to |cRXP_FRIENDLY_Quae|r
+    .turnin -659,1 >>Turn in Hints of a New Plague? if you have it
+    .turnin -658,1 >>Turn in Hints of a New Plague? if you have it
+    .target Quae
+    .isOnQuest 659,658
+step
+    .goto Arathi Highlands,73.60,65.20
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 79949 >>Accept A Web of Lies: Debunking Myths and Legends
+    *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+step
+    .goto Arathi Highlands,73.60,65.20
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
+    *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79949,1
+step
+    .goto Arathi Highlands,45.83,47.56,0
+    >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
+    .xp 33
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    .accept 682 >>Accept Stromgarde Badges
+    .accept 95315 >>Accept The Riverglades Report
+    .target Captain Nials
+    *The Riverglades Report: keep it, you turn it in when you go to Demar Brant in Riverglades
+step
+    .goto Arathi Highlands,46.04,47.76
+    >>Click |cRXP_PICK_Wanted Board|r
+    .accept 684 >>Accept WANTED: Marez Cowl
+step
+    .goto Arathi Highlands,46.20,47.75
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    .accept 691 >>Accept Worth Its Weight in Gold
+    .target Apprentice Kryten
+step
+    .goto Arathi Highlands,67.53,80.51
+    >>Kill |cRXP_ENEMY_Witherbark Shadow Hunter|r. Loot |cRXP_LOOT_Shadow Hunter Knife|r (Worth Its Weight in Gold)
+    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Shadow Hunter|r or |cRXP_ENEMY_Zalas Witherbark|r. Loot |cRXP_LOOT_Witherbark Tusk|r (Worth Its Weight in Gold)
+    .complete 691,3
+    .complete 691,1
+    .mob Witherbark Shadow Hunter
+    .mob Witherbark Headhunter
+    .mob Zalas Witherbark
+step
+    .goto Arathi Highlands,64.73,71.64
+    >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r. Loot |cRXP_LOOT_Witherbark Medicine Pouch|r (Worth Its Weight in Gold)
+    .complete 691,2
+    .mob Witherbark Witch Doctor
+step
+    .goto Arathi Highlands,60.18,53.85
+    >>Talk to |cRXP_FRIENDLY_Quae|r
+    .accept 657 >>Accept Hints of a New Plague?
+    .target Quae
+    *Only if you have done Hints of a New Plague? (658, starts in Arathi Highlands)
+    .isQuestTurnedIn 658
+step
+    .goto Arathi Highlands,60.24,53.92
+    >>Talk to |cRXP_FRIENDLY_Kinelory|r
+    .turnin 657 >>Turn in Hints of a New Plague?
+    .target Kinelory
+    .isOnQuest 657
+step
+    .goto Arathi Highlands,60.24,53.92
+    >>Talk to |cRXP_FRIENDLY_Kinelory|r
+    .accept 660 >>Accept Hints of a New Plague?
+    .target Kinelory
+    .isQuestTurnedIn 657
+step
+    .goto Arathi Highlands,60.10,53.83
+    >>Protect Kinelory (Hints of a New Plague?)
+    .complete 660,1
+    .isOnQuest 660
+step
+    .goto Arathi Highlands,60.18,53.85
+    >>Talk to |cRXP_FRIENDLY_Quae|r
+    .turnin 660 >>Turn in Hints of a New Plague?
+    .target Quae
+    .isOnQuest 660
+step
+    .goto Arathi Highlands,60.18,53.85
+    >>Talk to |cRXP_FRIENDLY_Quae|r
+    .accept 661 >>Accept Hints of a New Plague?
+    .target Quae
+    *Hints of a New Plague?: keep it, you turn it in when you go to Phin Odelic in Hillsbrad Foothills
+    .isQuestTurnedIn 660
+step
+    .goto Arathi Highlands,62.50,33.73
+    >>Click |cRXP_PICK_Shards of Myzrael|r
+    .turnin 635 >>Turn in Crystal in the Mountains
+    .accept 642 >>Accept The Princess Trapped
+step
+    .goto Arathi Highlands,81.82,35.85
+    >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
+    .complete 642,1
+    .mob Drywhisker Kobold
+    .mob Drywhisker Digger
+    .mob Drywhisker Surveyor
+step
+    .goto Arathi Highlands,84.31,30.95
+    >>Click |cRXP_PICK_Iridescent Shards|r
+    .turnin 642 >>Turn in The Princess Trapped
+    .accept 651 >>Accept Stones of Binding
+step
+    .goto Arathi Highlands,66.70,29.72
+    >>Open |cRXP_PICK_Stone of East Binding|r. Loot |cRXP_LOOT_Cresting Key|r (Stones of Binding)
+    .complete 651,2
+step
+    .goto Arathi Highlands,46.20,47.75
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    .turnin 691 >>Turn in Worth Its Weight in Gold
+    .target Apprentice Kryten
+step
+    .goto Arathi Highlands,46.65,47.01
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    .accept 693 >>Accept Wand over Fist
+    .target Skuerto
+step
+    .goto Arathi Highlands,25.46,30.11
+    >>Open |cRXP_PICK_Stone of West Binding|r. Loot |cRXP_LOOT_Burning Key|r (Stones of Binding)
+    .complete 651,1
+step
+    .goto Arathi Highlands,27.00,57.20
+    >>Talk to |cRXP_FRIENDLY_Groundskeeper Lomar|r
+    .accept 92867 >>Accept Ground to Keep
+    .target Groundskeeper Lomar
+step
+    .goto Arathi Highlands,28.33,63.36
+    >>Kill |cRXP_ENEMY_Syndicate Prowler|r (elite, bring help) (Ground to Keep)
+    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Stromgarde Badge|r (Stromgarde Badges)
+    >>Kill |cRXP_ENEMY_Marez Cowl|r (elite, bring help). Loot |cRXP_LOOT_Marez's Head|r (WANTED: Marez Cowl)
+    .complete 92867,3
+    .complete 682,1
+    .complete 684,1
+    .mob Syndicate Prowler
+    .mob Syndicate Conjuror
+    .mob Syndicate Magus
+    .mob Marez Cowl
+step
+    .goto Arathi Highlands,31.78,82.68
+    >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
+    .accept 663 >>Accept Land Ho!
+    .target Lolo the Lookout
+step
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin 663 >>Turn in Land Ho!
+    .target Shakes O'Breen
+step
+    .goto Arathi Highlands,54.75,81.87
+    >>Kill |cRXP_ENEMY_Kor'gresh Coldrage|r. Loot |cRXP_LOOT_Trelane's Wand of Invocation|r (Wand over Fist)
+    .complete 693,1
+    .mob Kor'gresh Coldrage
+step
+    .goto Arathi Highlands,52.04,50.73
+    >>Open |cRXP_PICK_Stone of Outer Binding|r. Loot |cRXP_LOOT_Thundering Key|r (Stones of Binding)
+    .complete 651,3
+step
+    .goto Arathi Highlands,46.65,47.01
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    .turnin 693 >>Turn in Wand over Fist
+    .accept 694 >>Accept Trelane's Defenses
+    .target Skuerto
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    .turnin 684 >>Turn in WANTED: Marez Cowl
+    .turnin 682 >>Turn in Stromgarde Badges
+    .target Captain Nials
+step
+    .goto Arathi Highlands,36.23,57.38
+    >>Click |cRXP_PICK_Stone of Inner Binding|r
+    .turnin 651 >>Turn in Stones of Binding
+step
+    .goto Arathi Highlands,24.04,65.18
+    >>Kill |cRXP_ENEMY_Witherbark Berserker|r (elite, bring help) (Ground to Keep)
+    .complete 92867,4
+    .mob Witherbark Berserker
+step
+    .goto Arathi Highlands,21.59,66.70
+    >>Kill |cRXP_ENEMY_Boulderfist Mauler|r (elite, bring help) (Ground to Keep)
+    >>Kill |cRXP_ENEMY_Boulderfist Shaman|r (elite, bring help). Loot |cRXP_LOOT_Azure Agate|r (Trelane's Defenses)
+    .complete 92867,1
+    .complete 694,1
+    .mob Boulderfist Mauler
+    .mob Boulderfist Shaman
+step
+    .goto Arathi Highlands,26.80,62.16
+    >>Kill |cRXP_ENEMY_Syndicate Conjuror|r (elite, bring help) (Ground to Keep)
+    .complete 92867,2
+    .mob Syndicate Conjuror
+step
+    .goto Arathi Highlands,28.98,59.68
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
+    .accept 92872 >>Accept Dutiful Steps
+    .target Caretaker Alaric
+step
+    .goto Arathi Highlands,46.20,47.75
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    .turnin 694 >>Turn in Trelane's Defenses
+    .accept 695 >>Accept An Apprentice's Enchantment
+    .target Apprentice Kryten
+step
+    .goto Arathi Highlands,46.65,47.01
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    .turnin 695 >>Turn in An Apprentice's Enchantment
+    .accept 696 >>Accept Attack on the Tower
+    .target Skuerto
+step
+    .goto Arathi Highlands,27.00,57.20
+    >>Talk to |cRXP_FRIENDLY_Groundskeeper Lomar|r
+    .turnin 92867 >>Turn in Ground to Keep
+    .target Groundskeeper Lomar
+step
+    .goto Arathi Highlands,14.97,67.70
+    >>Pouch of Tomb Dust thrown into the sea behind Stromgarde (Dutiful Steps)
+    .complete 92872,1
+    .use 278543
+step
+    .goto Arathi Highlands,18.03,67.87
+    >>Open |cRXP_PICK_Trelane's Lockbox|r. Loot |cRXP_LOOT_Trelane's Ember Agate|r (Attack on the Tower)
+    >>Open |cRXP_PICK_Trelane's Footlocker|r. Loot |cRXP_LOOT_Trelane's Phylactery|r (Attack on the Tower)
+    >>Open |cRXP_PICK_Trelane's Chest|r. Loot |cRXP_LOOT_Trelane's Orb|r (Attack on the Tower)
+    .complete 696,3
+    .complete 696,1
+    .complete 696,2
+step
+    .goto Arathi Highlands,28.98,59.68
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
+    .turnin 92872 >>Turn in Dutiful Steps
+    .target Caretaker Alaric
+step
+    .goto Arathi Highlands,46.65,47.01
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    .turnin 696 >>Turn in Attack on the Tower
+    .accept 697 >>Accept Malin's Request
+    .target Skuerto
+    *Malin's Request: keep it, you turn it in when you go to Archmage Malin in Stormwind City
+step
+    .goto Arathi Highlands,46.04,47.76,0
+    >>|cRXP_WARN_The next quests are for level 37 and up. If you're lower, do another zone of your level first|r
+    .xp 37
+step
+    .goto Arathi Highlands,46.04,47.76
+    >>Click |cRXP_PICK_Wanted Board|r
+    .accept 685 >>Accept WANTED: Otto and Falconcrest
+step
+    .goto Arathi Highlands,36.23,57.38
+    >>Click |cRXP_PICK_Stone of Inner Binding|r
+    .accept 652 >>Accept Breaking the Keystone
+step
+    .goto Arathi Highlands,26.22,65.55
+    >>Kill |cRXP_ENEMY_Otto|r (elite, bring help). Loot |cRXP_LOOT_Otto's Head|r (WANTED: Otto and Falconcrest)
+    >>Kill |cRXP_ENEMY_Lord Falconcrest|r (elite, bring help). Loot |cRXP_LOOT_Falconcrest's Head|r (WANTED: Otto and Falconcrest)
+    .complete 685,1
+    .complete 685,2
+    .mob Otto
+    .mob Lord Falconcrest
+step
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .accept 667 >>Accept Death From Below
+    .target Shakes O'Breen
+    *Only if you have done Sunken Treasure (670, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 670
+step
+    .goto Arathi Highlands,32.80,81.48
+    >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
+    .accept 662 >>Accept Deep Sea Salvage
+    .target First Mate Nilzlix
+step
+    .goto Arathi Highlands,33.87,80.55
+    >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r
+    .accept 665 >>Accept Sunken Treasure
+    .target Professor Phizzlethorpe
+step
+    .goto Arathi Highlands,33.87,80.60
+    >>Defend Professor Phizzlethorpe (Sunken Treasure)
+    .complete 665,1
+step
+    .goto Arathi Highlands,33.86,80.45
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    .turnin 665 >>Turn in Sunken Treasure
+    .accept 666 >>Accept Sunken Treasure
+    .target Doctor Draxlegauge
+step
+    .goto Arathi Highlands,34.00,80.80
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    .accept 664 >>Accept Drowned Sorrows
+    .target Captain Steelgut
+step
+    .goto Arathi Highlands,53.10,75.93
+    >>Kill |cRXP_ENEMY_Boulderfist Brute|r or |cRXP_ENEMY_Boulderfist Magus|r until you get |cRXP_LOOT_Illegible Recipe|r, then use it to start the quest
+    .mob Boulderfist Brute
+    .mob Boulderfist Magus
+    .collect 213422,1,79624
+    .use 213422
+    .accept 79624 >>Accept Anyone Can Cook
+step
+    .goto Arathi Highlands,53.10,75.93
+    >>Kill |cRXP_ENEMY_Boulderfist Brute|r or |cRXP_ENEMY_Boulderfist Magus|r. Loot |cRXP_LOOT_Illegible Recipe|r (Anyone Can Cook)
+    .complete 79624,1
+    .mob Boulderfist Brute
+    .mob Boulderfist Magus
+step
+    .goto Arathi Highlands,57.68,74.65
+    >>Talk to |cRXP_FRIENDLY_Skonk|r
+    .turnin 79624 >>Turn in Anyone Can Cook
+    .accept 79677 >>Accept A Quick Grocery Run
+    .target Skonk
+step
+    .goto Arathi Highlands,62.62,34.06
+    >>Kill |cRXP_ENEMY_Myzrael|r (elite, bring help). Loot |cRXP_LOOT_Eldritch Shackles|r (Summoning the Princess)
+    .complete 656,1
+    .mob Myzrael
+    .isOnQuest 656
+step
+    .goto Arathi Highlands,62.50,33.73
+    >>Click |cRXP_PICK_Shards of Myzrael|r
+    .turnin 656 >>Turn in Summoning the Princess
+    .isOnQuest 656
+step
+    .goto Arathi Highlands,63.90,30.00
+    >>Kill |cRXP_ENEMY_Fozruk|r (elite, bring help). Loot |cRXP_LOOT_Rod of Order|r (Breaking the Keystone)
+    .complete 652,1
+    .mob Fozruk
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    .turnin 685 >>Turn in WANTED: Otto and Falconcrest
+    .target Captain Nials
+step
+    .goto Hillsbrad Foothills,87.30,41.70
+    >>Kill |cRXP_ENEMY_Wild Gryphon|r. Loot |cRXP_LOOT_Hybrid Haunch|r (A Quick Grocery Run)
+    .complete 79677,1
+    .mob Wild Gryphon
+step
+    .goto Arathi Highlands,36.08,58.09
+    >>Click |cRXP_PICK_Keystone|r
+    .turnin 652 >>Turn in Breaking the Keystone
+    .accept 653 >>Accept Myzrael's Allies
+    *Myzrael's Allies: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
+step
+    .goto Arathi Highlands,23.39,85.09
+    >>Open |cRXP_PICK_Maiden's Folly Log|r. Loot |cRXP_LOOT_Maiden's Folly Log|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Maiden's Folly Charts|r. Loot |cRXP_LOOT_Maiden's Folly Charts|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Sealed Barrel|r. Loot |cRXP_LOOT_Smuggler's Spice Blend|r (A Quick Grocery Run)
+    .complete 662,2
+    .complete 662,1
+    .complete 79677,2
+step
+    .goto Arathi Highlands,20.65,85.00
+    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
+    >>Open |cRXP_PICK_Spirit of Silverpine Log|r. Loot |cRXP_LOOT_Spirit of Silverpine Log|r (Deep Sea Salvage)
+    >>Open |cRXP_PICK_Spirit of Silverpine Charts|r. Loot |cRXP_LOOT_Spirit of Silverpine Charts|r (Deep Sea Salvage)
+    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
+    .complete 664,2
+    .complete 662,4
+    .complete 662,3
+    .complete 664,1
+    .mob Daggerspine Sorceress
+    .mob Daggerspine Raider
+step
+    .goto Arathi Highlands,23.00,88.00
+    >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
+    .complete 666,1
+step
+    .goto Arathi Highlands,31.93,81.82
+    >>Defend Shakes O'Breen (Death From Below)
+    .complete 667,1
+    .isOnQuest 667
+step
+    .goto Arathi Highlands,32.80,81.48
+    >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
+    .turnin 662 >>Turn in Deep Sea Salvage
+    .target First Mate Nilzlix
+step
+    .goto Arathi Highlands,33.86,80.45
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    .turnin 666 >>Turn in Sunken Treasure
+    .accept 668 >>Accept Sunken Treasure
+    .target Doctor Draxlegauge
+step
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin 667 >>Turn in Death From Below
+    .target Shakes O'Breen
+    .isOnQuest 667
+step
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin 668 >>Turn in Sunken Treasure
+    .accept 669 >>Accept Sunken Treasure
+    .target Shakes O'Breen
+    *Sunken Treasure: keep it, you turn it in when you go to Fleet Master Seahorn in Stranglethorn Vale
+step
+    .goto Arathi Highlands,34.00,80.80
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    .turnin 664 >>Turn in Drowned Sorrows
+    .target Captain Steelgut
+step
+    .goto Arathi Highlands,57.68,74.65
+    >>Talk to |cRXP_FRIENDLY_Skonk|r
+    .turnin 79677 >>Turn in A Quick Grocery Run
+    .accept 79678 >>Accept Taste Testing
+    .turnin 79678 >>Turn in Taste Testing
+    .target Skonk
+step
+    .goto Arathi Highlands,93.83,71.43
+    >>Talk to |cRXP_FRIENDLY_Illari Duskfeather|r or do what the quest asks there (No Honor Among Thieves)
+    .complete 79242,1
+    .target Illari Duskfeather
+    .isOnQuest 79242
+step
+    .goto Arathi Highlands,94.07,69.44
+    >>Click |cRXP_PICK_Illari's Loot Cache|r
+    .turnin 79242 >>Turn in No Honor Among Thieves
+    .isOnQuest 79242

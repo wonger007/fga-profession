@@ -1,0 +1,222 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 31-40
+<< Alliance
+#name 39 Zul'Farrak quests (A)
+#displayname Zul'Farrak (from level 39)
+
+step
+    .goto Alterac Mountains,15.30,73.93,0
+    >>|cRXP_WARN_The quests for Zul'Farrak open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Alterac Mountains,15.30,73.93
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    .accept 96770 >>Accept The Witch Doctor's Head
+    .target Archmage Lan'dalock
+step << Rogue
+    .goto Alterac Mountains,84.45,80.32
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r
+    .accept 80526 >>Accept Fool Me Twice << Rogue
+    .turnin 80526 >>Turn in Fool Me Twice << Rogue
+    .accept 80411 >>Accept The Talisman of Kazdor << Rogue
+    .target Fahrad
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .accept 2988 >>Accept Witherbark Cages
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,23.13,58.82
+    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,2
+    .complete 2988,1
+step
+    .goto The Hinterlands,31.99,57.31
+    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,3
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 2988 >>Turn in Witherbark Cages
+    .accept 2989 >>Accept The Altar of Zul
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,48.98,68.66
+    >>Search the Altar of Zul (The Altar of Zul)
+    .complete 2989,1
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 2989 >>Turn in The Altar of Zul
+    .accept 2990 >>Accept Thadius Grimshade
+    .target Gryphon Master Talonaxe
+step
+    .goto Stormwind City,49.56,85.80
+    >>Talk to |cRXP_FRIENDLY_Jennea Cannon|r
+    .accept 2861 >>Accept Tabetha's Task
+    .target Jennea Cannon
+step << Mage
+    .goto Stormwind City,48.94,86.54
+    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
+    .accept 82084 >>Accept A Lesson in Literacy << Mage
+    .target Garion Wendell
+step
+    .goto Blasted Lands,66.90,19.47
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
+    .turnin 2990 >>Turn in Thadius Grimshade
+    .accept 2991 >>Accept Nekrum's Medallion
+    .target Thadius Grimshade
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+step << Mage
+    .goto Feralas,73.62,64.54
+    >>Kill |cRXP_ENEMY_Zukk'ash Tunneler|r, |cRXP_ENEMY_Zukk'ash Stinger|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
+    .complete 82084,2
+    .mob Zukk'ash Tunneler
+    .mob Zukk'ash Stinger
+    .mob Zukk'ash Wasp
+step
+    .goto Feralas,58.19,57.76
+    >>Talk to |cRXP_FRIENDLY_Screecher Spirit|r or do what the quest asks there (Screecher Spirits)
+    .complete 3520,1
+    .use 10699
+    .target Screecher Spirit
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 2861 >>Turn in Tabetha's Task
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .accept 2770 >>Accept Gahz'rilla
+    .target Wizzle Brassbolts
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3520 >>Turn in Screecher Spirits
+    .accept 3527 >>Accept The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .accept 2768 >>Accept Divino-matic Rod
+    .target Chief Engineer Bilgewhizzle
+step
+    .goto Tanaris,51.41,28.75
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    .accept 3042 >>Accept Troll Temper
+    .target Trenton Lighthammer
+step
+    .goto Tanaris,51.57,26.76
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    .accept 2865 >>Accept Scarab Shells
+    .target Tran'rek
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
+    >>Kill |cRXP_ENEMY_Sergeant Bly|r. Loot |cRXP_LOOT_Divino-matic Rod|r (Divino-matic Rod)
+    >>Kill |cRXP_ENEMY_Gahz'rilla|r. Loot |cRXP_LOOT_Gahz'rilla's Electrified Scale|r (Gahz'rilla)
+    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Tiara of the Deep|r (Tiara of the Deep)
+    >>Kill |cRXP_ENEMY_Scarab|r. Loot |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
+    >>Kill |cRXP_ENEMY_Nekrum Gutchewer|r. Loot |cRXP_LOOT_Nekrum's Medallion|r (Nekrum's Medallion)
+    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot |cRXP_LOOT_Troll Temper|r (Troll Temper)
+    >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    .complete 2768,1
+    .complete 2770,1
+    .complete 2846,1
+    .complete 2865,1
+    .complete 2991,1
+    .complete 3042,1
+    .complete 3527,1
+    .complete 3527,2
+    .mob Sergeant Bly
+    .mob Gahz'rilla
+    .mob Hydromancer Velratha
+    .mob Scarab
+    .mob Nekrum Gutchewer
+    .mob Sandfury Shadowcaster
+    .mob Sandfury Blood Drinker
+    .mob Sandfury Witch Doctor
+    .mob Theka the Martyr
+    .mob Theka the Martyr Shapeshift
+step << Rogue
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
+    .complete 80411,1
+step << Mage
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Open |cRXP_PICK_Shallow Grave|r. Loot |cRXP_LOOT_Farraki Papyrus|r (A Lesson in Literacy)
+    .complete 82084,3
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Kill |cRXP_ENEMY_Witch Doctor Zum'rah|r. Loot |cRXP_LOOT_Zum'rah's Head|r (The Witch Doctor's Head)
+    .complete 96770,1
+    .mob Witch Doctor Zum'rah
+step
+    .goto Tanaris,51.57,26.76
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    .turnin 2865 >>Turn in Scarab Shells
+    .target Tran'rek
+step
+    .goto Tanaris,51.41,28.75
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    .turnin 3042 >>Turn in Troll Temper
+    .target Trenton Lighthammer
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .turnin 2768 >>Turn in Divino-matic Rod
+    .target Chief Engineer Bilgewhizzle
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .turnin 2770 >>Turn in Gahz'rilla
+    .target Wizzle Brassbolts
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 2846 >>Turn in Tiara of the Deep
+    .target Tabetha
+step
+    .goto Alterac Mountains,15.30,73.93
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    .turnin 96770 >>Turn in The Witch Doctor's Head
+    .target Archmage Lan'dalock
+step << Rogue
+    .goto Alterac Mountains,84.45,80.32
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r
+    .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
+    .target Fahrad
+step << Mage
+    .goto The Hinterlands,53.60,49.20
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
+    .complete 82084,1
+    .mob Savage Owlbeast
+    .mob Primitive Owlbeast
+step << Mage
+    .goto Stormwind City,48.94,86.54
+    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
+    .turnin 82084 >>Turn in A Lesson in Literacy << Mage
+    .target Garion Wendell
+step
+    .goto Blasted Lands,66.90,19.47
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
+    .turnin 2991 >>Turn in Nekrum's Medallion
+    .target Thadius Grimshade

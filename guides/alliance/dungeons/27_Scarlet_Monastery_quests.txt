@@ -1,0 +1,150 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 21-30
+<< Alliance
+#name 27 Scarlet Monastery quests (A)
+#displayname Scarlet Monastery (from level 27)
+
+step
+    .goto Desolace,66.52,7.91,0
+    >>|cRXP_WARN_The quests for Scarlet Monastery open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Desolace,66.52,7.91
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    .accept 261 >>Accept Down the Scarlet Path
+    .target Brother Anton
+step
+    .goto Desolace,63.86,88.83
+    >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
+    .complete 261,1
+    .mob Undead Ravager
+step
+    .goto Desolace,66.52,7.91
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    .turnin 261 >>Turn in Down the Scarlet Path
+    .accept 1052 >>Accept Down the Scarlet Path
+    .target Brother Anton
+step
+    .goto Ironforge,74.97,12.48
+    >>Talk to |cRXP_FRIENDLY_Librarian Mae Paledust|r
+    .accept 1050 >>Accept Mythology of the Titans
+    .target Librarian Mae Paledust
+step << Mage
+    .goto Ironforge,27.25,8.30
+    >>Talk to |cRXP_FRIENDLY_Bink|r
+    .accept 1947 >>Accept Journey to the Marsh << Mage
+    .target Bink
+step
+    .goto Hillsbrad Foothills,51.47,58.35
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    .turnin 1052 >>Turn in Down the Scarlet Path
+    .accept 1053 >>Accept In the Name of the Light
+    .target Raleigh the Devout
+step
+    .goto Alterac Mountains,9.51,62.25
+    >>Talk to |cRXP_FRIENDLY_Magus Olvek|r
+    .accept 96800 >>Accept Past Due
+    .target Magus Olvek
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
+    +The Horn of Xelthos: part 2 done
+step << Rogue
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    .complete 78261,1
+    .complete 78261,2
+    .target Veenix
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1947 >>Turn in Journey to the Marsh << Mage
+    .accept 1949 >>Accept Hidden Secrets << Mage
+    .target Tabetha
+step << Mage
+    .goto Thousand Needles,78.29,75.70
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    .turnin 1949 >>Turn in Hidden Secrets << Mage
+    .accept 1950 >>Accept Get the Scoop << Mage
+    .target Magus Tirth
+step << Mage
+    .goto Thousand Needles,79.61,75.63
+    >>Talk to |cRXP_FRIENDLY_"Plucky" Johnson|r or do what the quest asks there (Get the Scoop)
+    .complete 1950,1
+    .target "Plucky" Johnson
+step << Mage
+    .goto Thousand Needles,78.29,75.70
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    .turnin 1950 >>Turn in Get the Scoop << Mage
+    .accept 1951 >>Accept Rituals of Power << Mage
+    .target Magus Tirth
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .turnin 78261 >>Turn in The Horn of Xelthos << Rogue
+    .accept 78307 >>Accept The Horn of Xelthos << Rogue
+    .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
+    .accept 78676 >>Accept The Eye of Bhossca << Rogue
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
+    >>Open |cRXP_PICK_Mythology of the Titans|r. Loot |cRXP_LOOT_Mythology of the Titans|r (Mythology of the Titans)
+    >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (In the Name of the Light)
+    >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (In the Name of the Light)
+    >>Kill |cRXP_ENEMY_Herod|r (In the Name of the Light)
+    >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (In the Name of the Light)
+    .complete 1050,1
+    .complete 1053,1
+    .complete 1053,2
+    .complete 1053,3
+    .complete 1053,4
+    .mob High Inquisitor Whitemane
+    .mob Scarlet Commander Mograine
+    .mob Herod
+    .mob Houndmaster Loksey
+step << Mage
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
+    .complete 1951,1
+step << Rogue
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
+    .complete 78676,1
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_The Lost Magic of the Runemasters|r. Loot |cRXP_LOOT_The Lost Magic of the Runemasters|r (Past Due)
+    .complete 96800,1
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .turnin 78676 >>Turn in The Eye of Bhossca << Rogue
+step
+    .goto Alterac Mountains,9.51,62.25
+    >>Talk to |cRXP_FRIENDLY_Magus Olvek|r
+    .turnin 96800 >>Turn in Past Due
+    .target Magus Olvek
+step
+    .goto Hillsbrad Foothills,51.47,58.35
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    .turnin 1053 >>Turn in In the Name of the Light
+    .target Raleigh the Devout
+step
+    .goto Ironforge,74.97,12.48
+    >>Talk to |cRXP_FRIENDLY_Librarian Mae Paledust|r
+    .turnin 1050 >>Turn in Mythology of the Titans
+    .target Librarian Mae Paledust
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1951 >>Turn in Rituals of Power << Mage
+    .target Tabetha

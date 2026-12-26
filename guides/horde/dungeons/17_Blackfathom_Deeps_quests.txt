@@ -1,0 +1,97 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 11-20
+<< Horde
+#name 17 Blackfathom Deeps quests (H)
+#displayname Blackfathom Deeps (from level 17)
+
+step
+    .goto The Barrens,49.31,57.21,0
+    >>|cRXP_WARN_The quests for Blackfathom Deeps open between level 17 and 21. This guide picks them all up before you go in, so at level 21 one trip does the most|r
+    +Start collecting the quests
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .accept 1740 >>Accept The Orb of Soran'ruk << Warlock
+    .target Doan Karhan
+step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete 1740,2
+    .mob Shadowfang Darksoul
+step
+    .goto Darnassus,55.36,25.03
+    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r
+    .accept 1198 >>Accept In Search of Thaelrid
+    .target Dawnwatcher Shaedlass
+step
+    .goto Ashenvale,13.55,12.06
+    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
+    .mob Blackfathom Tide Priestess
+    .collect 16790,1,6564
+    .use 16790
+    .accept 6564 >>Accept Allegiance to the Old Gods
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    .turnin 6564 >>Turn in Allegiance to the Old Gods
+    .accept 6563 >>Accept The Essence of Aku'Mai
+    .accept 6565 >>Accept Allegiance to the Old Gods
+    .accept 6921 >>Accept Amongst the Ruins
+    .target Je'neu Sancrea
+step
+    .goto Ashenvale,13.45,12.56
+    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    .complete 6563,1
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
+    .turnin 1198 >>Turn in In Search of Thaelrid
+    .accept 6561 >>Accept Blackfathom Villainy
+    .target Argent Guard Thaelrid
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Baron Aquanis|r until you get |cRXP_LOOT_Strange Water Globe|r, then use it to start the quest
+    .mob Baron Aquanis
+    .collect 16782,1,6922
+    .use 16782
+    .accept 6922 >>Accept Baron Aquanis
+step << Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete 1740,1
+    .mob Twilight Acolyte
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
+    >>Kill |cRXP_ENEMY_Lorgus Jett|r (Allegiance to the Old Gods)
+    >>Open |cRXP_PICK_Fathom Stone|r. Loot |cRXP_LOOT_Fathom Core|r (Amongst the Ruins)
+    .complete 6561,1
+    .complete 6565,1
+    .complete 6921,1
+    .mob Twilight Lord Kelris
+    .mob Lorgus Jett
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    .turnin 6563 >>Turn in The Essence of Aku'Mai
+    .turnin 6565 >>Turn in Allegiance to the Old Gods
+    .turnin 6921 >>Turn in Amongst the Ruins
+    .turnin 6922 >>Turn in Baron Aquanis
+    .target Je'neu Sancrea
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 6561 >>Turn in Blackfathom Villainy
+    .target Bashana Runetotem
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .target Doan Karhan

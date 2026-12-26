@@ -1,0 +1,73 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 21-30
+<< Horde
+#name 24 Excavation Site: Wetlands quests (H)
+#displayname Excavation Site: Wetlands (from level 24)
+
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
+    .accept 95697 >>Accept Changing Tastes
+    .target Borstan
+step
+    .goto Arathi Highlands,74.54,35.64
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    .accept 95663 >>Accept Dragonmaw Rumors
+    .target Zaruk
+step
+    .goto Wetlands,51.48,59.30
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
+    .turnin 95663 >>Turn in Dragonmaw Rumors
+    .accept 95682 >>Accept Open the Maw
+    .target Deathstalker Agent
+step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r
+    >>Kill |cRXP_ENEMY_Relic Guardian|r until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
+    .mob Relic Guardian
+    .collect 270866,1,95664
+    .use 270866
+    .accept 95664 >>Accept Elder Knowledge
+step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
+    >>Kill |cRXP_ENEMY_Relic Guardian|r. Loot |cRXP_LOOT_Titan Relic|r (Elder Knowledge)
+    >>Kill |cRXP_ENEMY_Dragonmaw Saboteur|r (Open the Maw)
+    >>Kill |cRXP_ENEMY_Dragonmaw Warder|r (Open the Maw)
+    >>Kill |cRXP_ENEMY_Dragonmaw Thaumaturgist|r. Loot |cRXP_LOOT_Dragonmaw Dispatch|r (Open the Maw)
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Meat|r (Changing Tastes)
+    .complete 95664,1
+    .complete 95682,1
+    .complete 95682,2
+    .complete 95682,3
+    .complete 95697,1
+    .mob Relic Guardian
+    .mob Dragonmaw Saboteur
+    .mob Dragonmaw Warder
+    .mob Dragonmaw Thaumaturgist
+    .mob Shadetooth
+    .mob Thicket Lurker
+    .mob Thicket Hunter
+step
+    .goto Wetlands,51.48,59.30
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
+    .turnin 95682 >>Turn in Open the Maw
+    .target Deathstalker Agent
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
+    .turnin 95697 >>Turn in Changing Tastes
+    .target Borstan
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 95664 >>Turn in Elder Knowledge
+    .accept 98823 >>Accept Earthen Echo
+    .target Bashana Runetotem
+step
+    .goto Mulgore,33.40,22.58
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    .turnin 98823 >>Turn in Earthen Echo
+    .target Muln Earthfury

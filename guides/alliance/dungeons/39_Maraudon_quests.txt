@@ -1,0 +1,283 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 31-40
+<< Alliance
+#name 39 Maraudon quests (A)
+#displayname Maraudon (from level 39)
+
+step
+    .goto Felwood,44.66,51.95,0
+    >>|cRXP_WARN_The quests for Maraudon open between level 35 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
+    +Start collecting the quests
+step << Paladin
+    .goto Felwood,44.66,51.95
+    >>Talk to |cRXP_FRIENDLY_Gregory|r
+    .accept 81790 >>Accept Materials of Significance << Paladin
+    .target Gregory
+step << Paladin
+    .goto Felwood,41.47,42.16
+    >>Kill |cRXP_ENEMY_Infernal Bodyguard|r or |cRXP_ENEMY_Infernal Sentry|r (elite, bring help). Loot |cRXP_LOOT_Fiery Infernal Core|r (Materials of Significance)
+    .complete 81790,1
+    .mob Infernal Bodyguard
+    .mob Infernal Sentry
+step
+    .goto 2652,43.68,34.74
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    .accept 92914 >>Accept Strange Pylons
+step
+    .goto 2652,43.68,34.74
+    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
+    +Strange Pylons: part 1 done
+step
+    .goto 2652,73.62,23.07
+    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
+    +Strange Pylons: part 2 done
+step
+    .goto 2652,47.38,77.31
+    >>Temple pylon found (Strange Pylons)
+    .complete 92914,1
+    .complete 92914,2
+    .complete 92914,3
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
+    .turnin 92914 >>Turn in Strange Pylons
+    .accept 96010 >>Accept Fragments of the Pylons
+    .target Mordent Evenshade
+step << Paladin
+    .goto Dustwallow Marsh,66.42,49.26,0
+    >>Get |cRXP_LOOT_Symbol of Faith|r. Check the quest log for where (Materials of Significance)
+    .complete 81790,4
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .accept 7070 >>Accept Shadowshard Fragments
+    .target Archmage Tervosh
+step
+    .goto Desolace,68.50,8.88
+    >>Talk to |cRXP_FRIENDLY_Talendria|r
+    .accept 7041 >>Accept Vyletongue Corruption
+    .target Talendria
+step
+    .goto Desolace,63.83,10.67
+    >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r
+    .accept 7065 >>Accept Corruption of Earth and Seed
+    .target Keeper Marandis
+step
+    .goto Desolace,62.20,39.63
+    >>Talk to |cRXP_FRIENDLY_Willow|r
+    .accept 7028 >>Accept Twisted Evils
+    .target Willow
+step
+    .goto Desolace,28.13,55.59
+    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    .complete 7070,1
+    .mob Shadowshard Smasher
+    .mob Shadowshard Rumbler
+step
+    .goto Desolace,29.66,60.48
+    >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    .complete 7028,1
+    .mob The Nameless Prophet
+    .mob Cursed Centaur
+    .mob Spirit of Gelk
+step
+    .goto Desolace,31.90,63.80
+    >>Talk to |cRXP_FRIENDLY_Cavindra|r
+    .accept 7044 >>Accept Legends of Maraudon
+    .target Cavindra
+step
+    .goto Desolace,36.38,85.69
+    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
+    .complete 96010,2
+step
+    .goto Desolace,50.42,86.65
+    >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
+    .accept 7067 >>Accept The Pariah's Instructions
+    .target Centaur Pariah
+step
+    .goto Desolace,68.07,79.04
+    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
+    .complete 96010,1
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .turnin 7070 >>Turn in Shadowshard Fragments
+    .target Archmage Tervosh
+step << Paladin
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
+    >>Buy |cRXP_LOOT_Triple-Brewed Molten Lager|r from |cRXP_FRIENDLY_Plugger Spazzring|r (Materials of Significance)
+    .complete 81790,3
+    .target Plugger Spazzring
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
+    .turnin 96010 >>Turn in Fragments of the Pylons
+    .accept 96018 >>Accept Powering the Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,43.68,34.74
+    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
+    +Powering the Pylons: part 2 done
+    .use 271882
+step
+    .goto 2652,73.62,23.07
+    >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
+    +Powering the Pylons: part 3 done
+    .use 271882
+step
+    .goto 2652,46.03,78.06
+    >>Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
+    .complete 96018,1
+    .complete 96018,2
+    .complete 96018,3
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
+    .turnin 96018 >>Turn in Powering the Pylons
+    .accept 93016 >>Accept A Brief History Lesson
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r again (A Brief History Lesson)
+    .complete 93016,1
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
+    .turnin 93016 >>Turn in A Brief History Lesson
+    .accept 93394 >>Accept Meeting the Magister
+    .target Mordent Evenshade
+step
+    .goto 2652,47.37,76.46
+    >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r
+    .turnin 93394 >>Turn in Meeting the Magister
+    .target Magister Kirandis
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    .accept 93341 >>Accept Forlorn Gardens
+    .target Mithera
+step
+    .goto 2652,70.30,79.71
+    >>Pedestal examined (Forlorn Gardens)
+    .complete 93341,1
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    .turnin 93341 >>Turn in Forlorn Gardens
+    .accept 93594 >>Accept Word of the Woods
+    .target Mithera
+step
+    .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    .turnin 93594 >>Turn in Word of the Woods
+    .accept 93404 >>Accept Rot and Regret
+    .target Woodwyrd
+step
+    .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r again (Rot and Regret)
+    +Rot and Regret: part 2 done
+    .target Woodwyrd
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Enter Maraudon with a group|r
+    >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
+    .complete 7065,1
+    .mob Princess Theradras
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
+    .accept 7066 >>Accept Seed of Life
+    .target Zaetar's Spirit
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Noxxious Scion|r or do what the quest asks there (Vyletongue Corruption)
+    >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
+    >>Kill |cRXP_ENEMY_Noxxion|r or |cRXP_ENEMY_Noxxion's Spawn|r. Loot |cRXP_LOOT_Celebrian Rod|r (Legends of Maraudon)
+    *Vyletongue Corruption has more parts after this
+    .complete 7044,1
+    .complete 7044,2
+    .use 17693
+    .mob Lord Vyletongue
+    .mob Noxxion
+    .mob Noxxion's Spawn
+    .target Noxxious Scion
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
+    .turnin 7044 >>Turn in Legends of Maraudon
+    .accept 7046 >>Accept The Scepter of Celebras
+    .target Celebras the Redeemed
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Go to |cRXP_PICK_Incantation of Celebras|r and do what the quest asks (The Scepter of Celebras)
+    .complete 7046,1
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
+    .turnin 7046 >>Turn in The Scepter of Celebras
+    .target Celebras the Redeemed
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    .complete 7067,1
+step << Paladin
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Open |cRXP_PICK_Grave Mound|r. Loot |cRXP_LOOT_Shimmering Grave Dust|r (Materials of Significance)
+    .complete 81790,2
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
+    .complete 93404,1
+    .complete 93404,2
+step
+    .goto Desolace,33.22,65.67
+    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
+    .complete 7041,1
+    .complete 7041,2
+step
+    .goto Desolace,50.42,86.65
+    >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
+    .turnin 7067 >>Turn in The Pariah's Instructions
+    .target Centaur Pariah
+step
+    .goto Desolace,62.20,39.63
+    >>Talk to |cRXP_FRIENDLY_Willow|r
+    .turnin 7028 >>Turn in Twisted Evils
+    .target Willow
+step
+    .goto Desolace,63.83,10.67
+    >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r
+    .turnin 7065 >>Turn in Corruption of Earth and Seed
+    .target Keeper Marandis
+step
+    .goto Desolace,68.50,8.88
+    >>Talk to |cRXP_FRIENDLY_Talendria|r
+    .turnin 7041 >>Turn in Vyletongue Corruption
+    .target Talendria
+step << Paladin
+    .goto Felwood,44.66,51.95
+    >>Talk to |cRXP_FRIENDLY_Gregory|r
+    .turnin 81790 >>Turn in Materials of Significance << Paladin
+    .target Gregory
+step
+    .goto Moonglade,36.18,41.79
+    >>Talk to |cRXP_FRIENDLY_Keeper Remulos|r
+    .turnin 7066 >>Turn in Seed of Life
+    .target Keeper Remulos
+step
+    .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    .turnin 93404 >>Turn in Rot and Regret
+    .target Woodwyrd

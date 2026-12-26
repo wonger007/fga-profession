@@ -1,0 +1,450 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 51-60
+<< Alliance
+#name 54 Dire Maul quests (A)
+#displayname Dire Maul (from level 54)
+
+step
+    .goto Burning Steppes,12.44,31.63,0
+    >>|cRXP_WARN_The quests for Dire Maul open between level 54 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    +Start collecting the quests
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .accept 7623 >>Accept Lord Banehollow << Warlock
+    .target Gorzeeki Wildeyes
+step << Warlock
+    .goto Burning Steppes,12.69,31.64
+    >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
+    .accept 7563 >>Accept Rage of Blood << Warlock
+    .target Mor'zul Bloodbringer
+step << Warlock
+    .goto Felwood,35.93,44.42
+    >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
+    .turnin 7623 >>Turn in Lord Banehollow << Warlock
+    .accept 7624 >>Accept Ulathek the Traitor << Warlock
+    .target Lord Banehollow
+step << Warlock
+    .goto Felwood,40.76,48.42
+    >>Kill |cRXP_ENEMY_Ulathek|r. Loot |cRXP_LOOT_The Traitor's Heart|r (Ulathek the Traitor)
+    .complete 7624,1
+    .mob Ulathek
+step << Warlock
+    .goto Felwood,35.93,44.42
+    >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
+    .turnin 7624 >>Turn in Ulathek the Traitor << Warlock
+    .accept 7625 >>Accept Xorothian Stardust << Warlock
+    .target Lord Banehollow
+step << Warlock
+    .goto Felwood,36.18,44.46
+    >>Buy |cRXP_LOOT_Xorothian Stardust|r from |cRXP_FRIENDLY_Ur'dan|r (Xorothian Stardust)
+    .complete 7625,1
+    .target Ur'dan
+step << Warlock
+    .goto Winterspring,64.99,61.09
+    >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r, |cRXP_ENEMY_Crazed Owlbeast|r or |cRXP_ENEMY_Berserk Owlbeast|r. Loot |cRXP_LOOT_Raging Beast's Blood|r (Rage of Blood)
+    .complete 7563,1
+    .mob Moontouched Owlbeast
+    .mob Crazed Owlbeast
+    .mob Berserk Owlbeast
+step << Warlock
+    .goto Burning Steppes,12.69,31.64
+    >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
+    .turnin 7563 >>Turn in Rage of Blood << Warlock
+    .accept 7564 >>Accept Wildeyes << Warlock
+    .target Mor'zul Bloodbringer
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7625 >>Turn in Xorothian Stardust << Warlock
+    .turnin 7564 >>Turn in Wildeyes << Warlock
+    .accept 7629 >>Accept Imp Delivery << Warlock
+    .target Gorzeeki Wildeyes
+step << Warlock
+    .goto Burning Steppes,12.69,31.64
+    >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
+    .accept 7626 >>Accept Bell of Dethmoora << Warlock
+    .accept 7627 >>Accept Wheel of the Black March << Warlock
+    .accept 7628 >>Accept Doomsday Candle << Warlock
+    .target Mor'zul Bloodbringer
+step << Warlock
+    .goto Blasted Lands,34.13,50.14,0
+    >>Get |cRXP_LOOT_Large Brilliant Shard|r. Check the quest log for where (Wheel of the Black March)
+    .complete 7627,1
+step << Warlock
+    .goto Blasted Lands,34.13,50.14
+    >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
+    .accept 7581 >>Accept The Prison's Bindings << Warlock
+    .target Daio the Decrepit
+step << Warlock
+    .goto Burning Steppes,90.47,52.28,0
+    >>Get |cRXP_LOOT_Elixir of Shadow Power|r. Check the quest log for where (Bell of Dethmoora)
+    .complete 7626,1
+step << Warlock
+    .goto Burning Steppes,90.47,52.28
+    >>Kill |cRXP_ENEMY_Black Dragonspawn|r, |cRXP_ENEMY_Black Wyrmkin|r or |cRXP_ENEMY_Black Broodling|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonscale|r (Doomsday Candle)
+    .complete 7628,1
+    .mob Black Dragonspawn
+    .mob Black Wyrmkin
+    .mob Black Broodling
+step << Warlock
+    .goto Burning Steppes,79.67,45.65
+    >>Open |cRXP_PICK_Dark Iron Deposit|r. Loot |cRXP_LOOT_Dark Iron Ore|r (Wheel of the Black March)
+    .complete 7627,2
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7626 >>Turn in Bell of Dethmoora << Warlock
+    .turnin 7628 >>Turn in Doomsday Candle << Warlock
+    .turnin 7627 >>Turn in Wheel of the Black March << Warlock
+    .accept 7630 >>Accept Arcanite << Warlock
+    .target Gorzeeki Wildeyes
+step << Warlock
+    .goto Western Plaguelands,69.70,73.20,0
+    >>Get |cRXP_LOOT_Arcanite Bar|r. Check the quest log for where (Arcanite)
+    .complete 7630,1
+step << Warlock
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Talk to |cRXP_FRIENDLY_J'eevee|r or do what the quest asks there (Imp Delivery)
+    .complete 7629,1
+    .use 18688
+    .target J'eevee
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7630 >>Turn in Arcanite << Warlock
+    .turnin 7629 >>Turn in Imp Delivery << Warlock
+    .target Gorzeeki Wildeyes
+step << Warlock
+    .goto Burning Steppes,12.69,31.64
+    >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
+    .accept 7631 >>Accept Dreadsteed of Xoroth << Warlock
+    .target Mor'zul Bloodbringer
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .accept 7488 >>Accept Lethtendris's Web
+    .target Latronicus Moonspear
+step
+    .goto Feralas,31.65,43.45
+    >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r
+    .accept 7482 >>Accept Elven Legends
+    .target Scholar Runethorn
+step
+    .goto Feralas,76.91,37.35
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
+    .target Azj'Tordin
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Enter Dire Maul with a group|r
+    >>Talk to |cRXP_FRIENDLY_Stomper Kreeg|r
+    .accept 5528 >>Accept The Gordok Taste Test
+    .target Stomper Kreeg
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
+    .accept 5518 >>Accept The Gordok Ogre Suit
+    .accept 5525 >>Accept Free Knot!
+    .target Knot Thimblejack
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Stomper Kreeg|r
+    .turnin 5528 >>Turn in The Gordok Taste Test
+    .target Stomper Kreeg
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Shen'dralar Ancient|r
+    .accept 7461 >>Accept The Madness Within
+    .target Shen'dralar Ancient
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .accept 7463 >>Accept Arcane Refreshment << Mage
+    .target Lorekeeper Lydros
+step << Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Garona: A Study on Stealth and Treachery|r, then use it to start the quest
+    .collect 18356,1,7498
+    .use 18356
+    .accept 7498 >>Accept Garona: A Study on Stealth and Treachery << Rogue
+step << Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
+    .turnin 7498 >>Turn in Garona: A Study on Stealth and Treachery << Rogue
+    .target Lorekeeper Kildrath
+step << Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Codex of Defense|r, then use it to start the quest
+    .collect 18357,1,7499
+    .use 18357
+    .accept 7499 >>Accept Codex of Defense << Warrior
+step << Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
+    .turnin 7499 >>Turn in Codex of Defense << Warrior
+    .target Lorekeeper Kildrath
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_The Arcanist's Cookbook|r, then use it to start the quest
+    .collect 18358,1,7500
+    .use 18358
+    .accept 7500 >>Accept The Arcanist's Cookbook << Mage
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
+    .turnin 7500 >>Turn in The Arcanist's Cookbook << Mage
+    .target Lorekeeper Kildrath
+step << Paladin
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_The Light and How to Swing It|r, then use it to start the quest
+    .collect 18359,1,7501
+    .use 18359
+    .accept 7501 >>Accept The Light and How To Swing It << Paladin
+step << Paladin
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
+    .turnin 7501 >>Turn in The Light and How To Swing It << Paladin
+    .target Lorekeeper Mykos
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Harnessing Shadows|r, then use it to start the quest
+    .collect 18360,1,7502
+    .use 18360
+    .accept 7502 >>Accept Harnessing Shadows << Warlock
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
+    .turnin 7502 >>Turn in Harnessing Shadows << Warlock
+    .target Lorekeeper Mykos
+step << Hunter
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_The Greatest Race of Hunters|r, then use it to start the quest
+    .collect 18361,1,7503
+    .use 18361
+    .accept 7503 >>Accept The Greatest Race of Hunters << Hunter
+step << Hunter
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
+    .turnin 7503 >>Turn in The Greatest Race of Hunters << Hunter
+    .target Lorekeeper Mykos
+step << Priest
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Holy Bologna: What the Light Won't Tell You|r, then use it to start the quest
+    .collect 18362,1,7504
+    .use 18362
+    .accept 7504 >>Accept Holy Bologna: What the Light Won't Tell You << Priest
+step << Priest
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7504 >>Turn in Holy Bologna: What the Light Won't Tell You << Priest
+    .target Lorekeeper Javon
+step << Shaman
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Frost Shock and You|r, then use it to start the quest
+    .collect 18363,1,7505
+    .use 18363
+    .accept 7505 >>Accept Frost Shock and You << Shaman
+step << Shaman
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7505 >>Turn in Frost Shock and You << Shaman
+    .target Lorekeeper Javon
+step << Druid
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill |cRXP_ENEMY_Captain Kromcrush|r until you get |cRXP_LOOT_The Emerald Dream|r, then use it to start the quest
+    .mob Captain Kromcrush
+    .collect 18364,1,7506
+    .use 18364
+    .accept 7506 >>Accept The Emerald Dream... << Druid
+step << Druid
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7506 >>Turn in The Emerald Dream... << Druid
+    .target Lorekeeper Javon
+step << Paladin/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Nostro's Compendium of Dragon Slaying|r, then use it to start the quest
+    .collect 18401,1,7507
+    .use 18401
+    .accept 7507 >>Accept Nostro's Compendium << Warrior/Paladin
+step << Paladin/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .turnin 7507 >>Turn in Nostro's Compendium << Warrior/Paladin
+    .target Lorekeeper Lydros
+step << Paladin/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
+    .use 18513
+    .accept 7508 >>Accept The Forging of Quel'Serrar << Warrior/Paladin
+step << Paladin/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
+    .target Lorekeeper Lydros
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
+    .accept 7703 >>Accept Unfinished Gordok Business
+    .target Captain Kromcrush
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_Ogre Tannin Basket|r or |cRXP_PICK_Knot Thimblejack's Cache|r. Loot |cRXP_LOOT_Ogre Tannin|r (The Gordok Ogre Suit)
+    >>Kill |cRXP_ENEMY_Gordok Brute|r, |cRXP_ENEMY_Gordok Mage-Lord|r or |cRXP_ENEMY_Gordok Captain|r. Loot |cRXP_LOOT_Gordok Shackle Key|r (Free Knot!)
+    .complete 5518,4
+    .complete 5525,1
+    .mob Gordok Brute
+    .mob Gordok Mage-Lord
+    .mob Gordok Captain
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
+    .turnin 5525 >>Turn in Free Knot!
+    .target Knot Thimblejack
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill |cRXP_ENEMY_Pusillin|r. Loot |cRXP_LOOT_Book of Incantations|r (Pusillin and the Elder Azj'Tordin)
+    >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
+    >>Talk to |cRXP_FRIENDLY_Prince Tortheldrin|r or do what the quest asks there (The Madness Within)
+    .complete 7441,1
+    .complete 7461,1
+    .complete 7461,2
+    .mob Pusillin
+    .mob Immol'thar
+    .target Prince Tortheldrin
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Shen'dralar Ancient|r
+    .turnin 7461 >>Turn in The Madness Within
+    .accept 7877 >>Accept The Treasure of the Shen'dralar
+    .target Shen'dralar Ancient
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
+    .turnin 7877 >>Turn in The Treasure of the Shen'dralar
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill |cRXP_ENEMY_Hydrospawn|r. Loot |cRXP_LOOT_Hydrospawn Essence|r (Arcane Refreshment)
+    .complete 7463,1
+    .mob Hydrospawn
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .turnin 7463 >>Turn in Arcane Refreshment << Mage
+    .target Lorekeeper Lydros
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Go to |cRXP_PICK_Skeletal Remains of Telmius Dreamseeker|r and do what the quest asks (Elven Legends)
+    >>Kill |cRXP_ENEMY_Lethtendris|r. Loot |cRXP_LOOT_Lethtendris's Web|r (Lethtendris's Web)
+    .complete 7482,1
+    .complete 7488,1
+    .mob Lethtendris
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
+    >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
+    .complete 7581,1
+    .complete 7631,1
+    .use 18818
+    .mob Wildspawn Satyr
+    .mob Wildspawn Rogue
+    .mob Wildspawn Trickster
+    .mob Xorothian Dreadsteed
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r
+    .turnin 7631 >>Turn in Dreadsteed of Xoroth << Warlock
+    .target Dreadsteed Spirit
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_The Prince's Chest|r. Loot |cRXP_LOOT_Gauntlet of Gordok Might|r (Unfinished Gordok Business)
+    .complete 7703,1
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
+    .turnin 7703 >>Turn in Unfinished Gordok Business
+    .target Captain Kromcrush
+step
+    .goto Feralas,31.65,43.45
+    >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r
+    .turnin 7482 >>Turn in Elven Legends
+    .target Scholar Runethorn
+step
+    .goto Feralas,30.63,42.71
+    >>Buy |cRXP_LOOT_Rune Thread|r from |cRXP_FRIENDLY_Pratt McGrubben|r or |cRXP_FRIENDLY_Vivianna|r (The Gordok Ogre Suit)
+    .complete 5518,3
+    .target Pratt McGrubben
+    .target Vivianna
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .turnin 7488 >>Turn in Lethtendris's Web
+    .target Latronicus Moonspear
+step
+    .goto Mulgore,37.39,44.91,0
+    >>Get |cRXP_LOOT_Bolt of Runecloth|r. Check the quest log for where (The Gordok Ogre Suit)
+    .complete 5518,1
+step
+    .goto Mulgore,37.39,44.91
+    >>Buy |cRXP_LOOT_Rugged Leather|r from |cRXP_FRIENDLY_Lhara|r (The Gordok Ogre Suit)
+    .complete 5518,2
+    .target Lhara
+step
+    .goto Feralas,76.91,37.35
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    .turnin 7441 >>Turn in Pusillin and the Elder Azj'Tordin
+    .target Azj'Tordin
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Enter Dire Maul with a group|r
+    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
+    .turnin 5518 >>Turn in The Gordok Ogre Suit
+    .target Knot Thimblejack
+step << Warlock
+    .goto Blasted Lands,34.13,50.14
+    >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
+    .turnin 7581 >>Turn in The Prison's Bindings << Warlock
+    .target Daio the Decrepit

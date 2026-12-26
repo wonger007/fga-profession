@@ -1,0 +1,143 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 41-50
+<< Horde
+#name 48 Alcaz Prison quests (H)
+#displayname Alcaz Prison (from level 48)
+
+step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .accept 95284 >>Accept The Elite of the Elite
+    .target Nazeer Bloodpike
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
+    .turnin 95284 >>Turn in The Elite of the Elite
+    .accept 95285 >>Accept Right Place, Wrong Time
+    .target Sergeant Ulka
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r again (Right Place, Wrong Time)
+    .complete 95285,1
+    .target Sergeant Ulka
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
+    .turnin 95285 >>Turn in Right Place, Wrong Time
+    .accept 95309 >>Accept No Orc Left Behind
+    .accept 96332 >>Accept A Little Payback
+    .accept 96334 >>Accept Blood Red Bandanas
+    .target Sergeant Ulka
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Enter Alcaz Prison with a group|r
+    >>Talk to |cRXP_FRIENDLY_Mason Connery|r
+    .accept 96335 >>Accept The Man in the Iron Chains
+    .target Mason Connery
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Katerina the Cleaner|r (No Orc Left Behind)
+    .complete 95309,1
+    .mob Katerina the Cleaner
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Commander Folkar|r
+    .turnin 95309 >>Turn in No Orc Left Behind
+    .accept 95454 >>Accept The Honor of the Kor'kron
+    .target Commander Folkar
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Blazeroar|r (The Honor of the Kor'kron)
+    >>Go to |cRXP_PICK_Perfumed Note|r and do what the quest asks (The Honor of the Kor'kron)
+    .complete 95454,1
+    .complete 95454,2
+    .mob Blazeroar
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Click |cRXP_PICK_Perfumed Note|r
+    .turnin 95454 >>Turn in The Honor of the Kor'kron
+    .accept 96369 >>Accept Bad News for Folkar
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Commander Folkar|r
+    .turnin 96369 >>Turn in Bad News for Folkar
+    .target Commander Folkar
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
+    >>Kill |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
+    >>Kill |cRXP_ENEMY_Tidemistress Ca'zass|r. Loot |cRXP_LOOT_Ca'zass's Head|r (A Little Payback)
+    >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
+    >>Kill |cRXP_ENEMY_The Questioner|r. Loot |cRXP_LOOT_Ornate Shackle Key|r (The Man in the Iron Chains)
+    .complete 96332,1
+    .complete 96332,2
+    .complete 96332,3
+    .complete 96334,1
+    .complete 96335,1
+    .mob Strashaz Soldier
+    .mob Strashaz Enchantress
+    .mob Tidemistress Ca'zass
+    .mob Alcaz Chaplain
+    .mob Defias Truthfinder
+    .mob Defias Mercenary
+    .mob The Questioner
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Mason Connery|r
+    .turnin 96335 >>Turn in The Man in the Iron Chains
+    .accept 96337 >>Accept More Valuable Than Gold
+    .target Mason Connery
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Commander Folkar|r
+    .accept 95483 >>Accept Thrall Needs to Know
+    .target Commander Folkar
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
+    .turnin 96332 >>Turn in A Little Payback
+    .target Sergeant Ulka
+step
+    .goto Westfall,43.37,67.83
+    >>Go to |cRXP_PICK_Loose Floorboard|r and do what the quest asks (More Valuable Than Gold)
+    .complete 96337,1
+    .use 274077
+step
+    .goto Westfall,43.42,67.88
+    >>Click |cRXP_PICK_Connery's Trunk|r
+    .turnin 96337 >>Turn in More Valuable Than Gold
+step
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .accept 96376 >>Accept State Secrets
+    .target Nazgrel
+step
+    .goto Orgrimmar,34.28,39.35
+    >>Talk to |cRXP_FRIENDLY_Eitrigg|r
+    .turnin 96334 >>Turn in Blood Red Bandanas
+    .target Eitrigg
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Enter Alcaz Prison with a group|r
+    >>Get |cRXP_LOOT_Document Box|r. Check the quest log for where (State Secrets)
+    .complete 96376,1
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 95483 >>Turn in Thrall Needs to Know
+    .target Thrall
+step
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .turnin 96376 >>Turn in State Secrets
+    .target Nazgrel

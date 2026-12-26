@@ -1,0 +1,53 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 11-20
+<< Alliance
+#name 15 Ruins of Lordaeron quests (A)
+#displayname Ruins of Lordaeron (from level 15)
+
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Enter Ruins of Lordaeron with a group|r
+    >>Look out for |cRXP_LOOT_Blood-Stained Parchment|r in here and use it to start the quest. Where it drops isn't known yet
+    .collect 251270,1,92415
+    .use 251270
+    .accept 92415 >>Accept Remember That I Love You
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Open |cRXP_PICK_Crest of Lordaeron|r until you get |cRXP_LOOT_Crest of Lordaeron|r, then use it to start the quest
+    .collect 268579,1,95189
+    .use 268579
+    .accept 95189 >>Accept Crest of Lordaeron
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Kill |cRXP_ENEMY_Skeleton|r until you get |cRXP_LOOT_Bloodied Insignia|r, then use it to start the quest
+    .mob Skeleton
+    .collect 268535,1,95195
+    .use 268535
+    .accept 95195 >>Accept Bloodied Insignia
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot |cRXP_LOOT_Bloodied Insignia|r (Bloodied Insignia)
+    .complete 95195,1
+    .mob Skeleton
+    .mob Cadaver
+    .mob Ragged Ghoul
+step
+    .goto Stormwind City,68.00,28.90
+    >>Talk to |cRXP_FRIENDLY_Lady Dena Kennedy|r
+    .turnin 95189 >>Turn in Crest of Lordaeron
+    .target Lady Dena Kennedy
+step
+    .goto Stormwind City,56.31,53.99
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r
+    .turnin 92415 >>Turn in Remember That I Love You
+    .target Orphan Matron Nightingale
+step
+    .goto Stormwind City,69.17,82.72
+    >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
+    .turnin 95195 >>Turn in Bloodied Insignia
+    .target General Marcus Jonathan

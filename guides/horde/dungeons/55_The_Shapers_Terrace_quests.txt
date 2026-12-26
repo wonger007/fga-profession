@@ -1,0 +1,54 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 51-60
+<< Horde
+#name 55 The Shaper's Terrace quests (H)
+#displayname The Shaper's Terrace (from level 55)
+
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 95926 >>Accept The Dark Crystal
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .accept 97049 >>Accept Essence of Seeping Slimes
+    .target Chemist Fuely
+step
+    .goto Mulgore,34.97,22.08
+    >>Talk to |cRXP_FRIENDLY_Mayena Earthseeker|r
+    .accept 95928 >>Accept Crystalline Elements
+    .target Mayena Earthseeker
+step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>Open |cRXP_PICK_Drained Crystal Fragment|r. Loot |cRXP_LOOT_Drained Crystal Fragment|r (The Dark Crystal)
+    >>Open |cRXP_PICK_Fiery Crystal Fragment|r. Loot |cRXP_LOOT_Fiery Crystal|r (Crystalline Elements)
+    >>Open |cRXP_PICK_Charged Crystal Fragment|r. Loot |cRXP_LOOT_Charged Crystal|r (Crystalline Elements)
+    >>Open |cRXP_PICK_Noxious Crystal Fragment|r. Loot |cRXP_LOOT_Noxious Crystal|r (Crystalline Elements)
+    >>Open |cRXP_PICK_Moist Crystal Fragment|r. Loot |cRXP_LOOT_Moist Crystal|r (Crystalline Elements)
+    >>Kill |cRXP_ENEMY_Seeping Slime|r. Loot |cRXP_LOOT_Seeping Slime Essence|r (Essence of Seeping Slimes)
+    .complete 95926,1
+    .complete 95928,1
+    .complete 95928,2
+    .complete 95928,3
+    .complete 95928,4
+    .complete 97049,1
+    .mob Seeping Slime
+step
+    .goto Mulgore,34.97,22.08
+    >>Talk to |cRXP_FRIENDLY_Mayena Earthseeker|r
+    .turnin 95928 >>Turn in Crystalline Elements
+    .target Mayena Earthseeker
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 95926 >>Turn in The Dark Crystal
+    .target Master Apothecary Faranell
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .turnin 97049 >>Turn in Essence of Seeping Slimes
+    .target Chemist Fuely

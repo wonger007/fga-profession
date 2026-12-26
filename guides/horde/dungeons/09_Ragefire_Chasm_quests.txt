@@ -1,0 +1,105 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 1-10
+<< Horde
+#name 09 Ragefire Chasm quests (H)
+#displayname Ragefire Chasm (from level 9)
+
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 5725 >>Accept The Power to Destroy...
+    .target Varimathras
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .accept 5722 >>Accept Searching for the Lost Satchel
+    .accept 5723 >>Accept Testing an Enemy's Strength
+    .target Rahauro
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 5726 >>Accept Hidden Enemies
+    .target Thrall
+step
+    .goto Durotar,53.08,9.40
+    >>Kill |cRXP_ENEMY_Burning Blade Fanatic|r or |cRXP_ENEMY_Burning Blade Apprentice|r. Loot |cRXP_LOOT_Lieutenant's Insignia|r (Hidden Enemies)
+    .complete 5726,1
+    .mob Burning Blade Fanatic
+    .mob Burning Blade Apprentice
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5726 >>Turn in Hidden Enemies
+    .accept 5727 >>Accept Hidden Enemies
+    .target Thrall
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 5761 >>Accept Slaying the Beast
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
+    .complete 5727,1
+    .use 14544
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5727 >>Turn in Hidden Enemies
+    .accept 5728 >>Accept Hidden Enemies
+    .target Thrall
+step
+    .goto Orgrimmar,52.60,49.00
+    >>|cRXP_WARN_Enter Ragefire Chasm with a group|r
+    >>Talk to |cRXP_FRIENDLY_Maur Grimtotem|r
+    .turnin 5722 >>Turn in Searching for the Lost Satchel
+    .accept 5724 >>Accept Returning the Lost Satchel
+    .target Maur Grimtotem
+step
+    .goto Orgrimmar,52.60,49.00
+    >>|cRXP_WARN_Still inside Ragefire Chasm|r
+    >>Kill |cRXP_ENEMY_Ragefire Trogg|r (Testing an Enemy's Strength)
+    >>Kill |cRXP_ENEMY_Ragefire Shaman|r (Testing an Enemy's Strength)
+    >>Kill |cRXP_ENEMY_Searing Blade Cultist|r or |cRXP_ENEMY_Searing Blade Warlock|r. Loot |cRXP_LOOT_Spells of Shadow|r (The Power to Destroy...)
+    >>Kill |cRXP_ENEMY_Searing Blade Cultist|r or |cRXP_ENEMY_Searing Blade Warlock|r. Loot |cRXP_LOOT_Incantations from the Nether|r (The Power to Destroy...)
+    >>Kill |cRXP_ENEMY_Bazzalan|r (Hidden Enemies)
+    >>Kill |cRXP_ENEMY_Jergosh the Invoker|r (Hidden Enemies)
+    >>Kill |cRXP_ENEMY_Taragaman the Hungerer|r. Loot |cRXP_LOOT_Taragaman the Hungerer's Heart|r (Slaying the Beast)
+    .complete 5723,1
+    .complete 5723,2
+    .complete 5725,1
+    .complete 5725,2
+    .complete 5728,1
+    .complete 5728,2
+    .complete 5761,1
+    .mob Ragefire Trogg
+    .mob Ragefire Shaman
+    .mob Searing Blade Cultist
+    .mob Searing Blade Warlock
+    .mob Bazzalan
+    .mob Jergosh the Invoker
+    .mob Taragaman the Hungerer
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin 5761 >>Turn in Slaying the Beast
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5728 >>Turn in Hidden Enemies
+    .target Thrall
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .turnin 5723 >>Turn in Testing an Enemy's Strength
+    .turnin 5724 >>Turn in Returning the Lost Satchel
+    .target Rahauro
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .turnin 5725 >>Turn in The Power to Destroy...
+    .target Varimathras

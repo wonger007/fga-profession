@@ -1,0 +1,340 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 1-10
+<< Horde
+#name 10-50 Thunder Bluff (H)
+#displayname 10-50 Thunder Bluff
+#next 48-59 Felwood (H)
+
+step
+    .goto Thunder Bluff,27.20,24.40,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Elder Crone: from Seereth Stonebreak in The Barrens
+    *Return to Thunder Bluff: from Uldum Pedestal in Tanaris
+    +On my way
+step
+    .goto Thunder Bluff,77.46,21.97
+    >>Talk to |cRXP_FRIENDLY_Ghede|r
+    .turnin -3761,1 >>Turn in Un'Goro Soil if you have it
+    .target Ghede
+    .isOnQuest 3761
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .turnin -1004,1 >>Turn in The New Frontier if you have it
+    .turnin -1018,1 >>Turn in The New Frontier if you have it
+    .turnin -1489,1 >>Turn in Hamuul Runetotem if you have it
+    .turnin -3369,1 >>Turn in In Nightmares if you have it
+    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .accept 886 >>Accept The Barrens Oases
+    .target Arch Druid Hamuul Runetotem
+    *The Barrens Oases: keep it, you turn it in when you go to Tonga Runetotem in The Barrens
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -2967,1 >>Turn in Return to Thunder Bluff if you have it
+    .turnin -4883,1 >>Turn in Guarding Secrets if you have it
+    .turnin -4987,1 >>Turn in Glyphed Oaken Branch if you have it
+    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
+    .target Nara Wildmane
+    .isOnQuest 2967,4883,4987,92346
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .turnin -5724,1 >>Turn in Returning the Lost Satchel if you have it
+    .target Rahauro
+    .isOnQuest 5724
+step
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
+    .turnin -3518,1 >>Turn in Delivery to Magatha Grimtotem if you have it
+    .turnin -1063,1 >>Turn in The Elder Crone if you have it
+    .turnin -5062,1 >>Turn in Sacred Fire if you have it
+    .target Magatha Grimtotem
+    .isOnQuest 3518,1063,5062
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin -6561,1 >>Turn in Blackfathom Villainy if you have it
+    .turnin -95664,1 >>Turn in Elder Knowledge if you have it
+    .target Bashana Runetotem
+    .isOnQuest 6561,95664
+step
+    .goto Thunder Bluff,54.97,51.41
+    >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
+    .turnin -1195,1 >>Turn in The Sacred Flame if you have it
+    .target Zangen Stonehoof
+    .isOnQuest 1195
+step << Tauren
+    .goto Thunder Bluff,45.77,55.84
+    >>Talk to |cRXP_FRIENDLY_Ahanu|r
+    .turnin -6362,1 >>Turn in Ride to Thunder Bluff if you have it << Tauren
+    .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    .goto Thunder Bluff,45.77,55.84
+    >>Talk to |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Accept Tal the Wind Rider Master << Tauren
+    .target Ahanu
+    *Only if you have done Ride to Thunder Bluff (6362, starts in The Barrens)
+    .isQuestTurnedIn 6362
+step
+    .goto Thunder Bluff,38.00,55.90
+    >>Talk to |cRXP_FRIENDLY_Eylah Sunhorn|r
+    .accept 97485 >>Accept Traditions of the Bluff
+    .target Eylah Sunhorn
+step << Tauren
+    .goto Thunder Bluff,47.00,49.83
+    >>Talk to |cRXP_FRIENDLY_Tal|r
+    .turnin 6363 >>Turn in Tal the Wind Rider Master << Tauren
+    .target Tal
+    .isOnQuest 6363
+step << Tauren
+    .goto Thunder Bluff,47.00,49.83
+    >>Talk to |cRXP_FRIENDLY_Tal|r
+    .accept 6364 >>Accept Return to Jahan << Tauren
+    .target Tal
+    *Return to Jahan: keep it, you turn it in when you go to Jahan Hawkwing in The Barrens
+    .isQuestTurnedIn 6363
+step
+    .goto Thunder Bluff,61.54,80.92
+    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
+    .turnin -1130,1 >>Turn in Melor Sends Word if you have it
+    .turnin -861,1 >>Turn in The Hunter's Way if you have it
+    .target Melor Stonehoof
+    .isOnQuest 1130,861
+step
+    .goto Thunder Bluff,61.54,80.92
+    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
+    .accept 860 >>Accept Sergra Darkthorn
+    .target Melor Stonehoof
+    *Sergra Darkthorn: keep it, you turn it in when you go to Sergra Darkthorn in The Barrens
+    *Only if you have done The Hunter's Way (861, starts in Mulgore)
+    .isQuestTurnedIn 861
+step
+    .goto Thunder Bluff,53.02,87.84
+    >>Go to |cRXP_PICK_Incense Burner|r and do what the quest asks (Traditions of the Bluff)
+    +Traditions of the Bluff: part 2 done
+step
+    .goto Thunder Bluff,38.00,55.90,0
+    >>Get |cRXP_LOOT_Prepared Incense|r. Check the quest log for where (Traditions of the Bluff)
+    .complete 97485,1
+    .complete 97485,2
+step
+    .goto Thunder Bluff,38.00,55.90
+    >>Talk to |cRXP_FRIENDLY_Eylah Sunhorn|r
+    .turnin 97485 >>Turn in Traditions of the Bluff
+    .target Eylah Sunhorn
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin -2280,1 >>Turn in The Platinum Discs if you have it
+    .target Sage Truthseeker
+    .isOnQuest 2280
+step
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .turnin -1067,1 >>Turn in Return to Thunder Bluff if you have it
+    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
+    .target Apothecary Zamah
+    .isOnQuest 1067,853
+step
+    .goto Thunder Bluff,78.62,28.56,0
+    >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .accept 1490 >>Accept Nara Wildmane
+    .target Arch Druid Hamuul Runetotem
+    *Nara Wildmane: needed for quests in Wailing Caverns
+    *Only if you have done Hamuul Runetotem (1489, starts in The Barrens)
+    .isQuestTurnedIn 1489
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin 1490 >>Turn in Nara Wildmane
+    .target Nara Wildmane
+    .isOnQuest 1490
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .accept 5723 >>Accept Testing an Enemy's Strength
+    .accept 5722 >>Accept Searching for the Lost Satchel
+    .target Rahauro
+    *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
+    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
+    *Searching for the Lost Satchel: needed for quests in Ragefire Chasm
+step
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
+    .accept 1064 >>Accept Forsaken Aid
+    .target Magatha Grimtotem
+    *Only if you have done The Elder Crone (1063, starts in The Barrens)
+    .isQuestTurnedIn 1063
+step
+    .goto Thunder Bluff,27.20,24.40
+    >>Talk to |cRXP_FRIENDLY_Clarice Foster|r
+    .accept 264 >>Accept Until Death Do Us Part
+    .target Clarice Foster
+    *Until Death Do Us Part: keep it, you turn it in when you go to Yuriv's Tombstone in Silverpine Forest
+step
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .turnin 1064 >>Turn in Forsaken Aid
+    .target Apothecary Zamah
+    .isOnQuest 1064
+step
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .accept 1065 >>Accept Journey to Tarren Mill
+    .target Apothecary Zamah
+    *Journey to Tarren Mill: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
+    .isQuestTurnedIn 1064
+step
+    .goto Thunder Bluff,35.97,59.92,0
+    >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
+    .xp 19
+step
+    .goto Thunder Bluff,35.97,59.92
+    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
+    .accept 1102 >>Accept A Vengeful Fate
+    .target Auld Stonespire
+    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
+step
+    .goto Thunder Bluff,44.33,58.76
+    >>Talk to |cRXP_FRIENDLY_Bluff Runner Windstrider|r
+    .accept 742 >>Accept The Ashenvale Hunt
+    .target Bluff Runner Windstrider
+    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
+step
+    .goto Thunder Bluff,54.97,51.41
+    >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
+    .accept 1196 >>Accept The Sacred Flame
+    .target Zangen Stonehoof
+    *The Sacred Flame: keep it, you turn it in when you go to Rau Cliffrunner in Thousand Needles
+    *Only if you have done The Sacred Flame (1195, starts in Thunder Bluff)
+    .isQuestTurnedIn 1195
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .accept 98823 >>Accept Earthen Echo
+    .target Bashana Runetotem
+    *Earthen Echo: needed for quests in Excavation Site: Wetlands
+    *Only if you have done Elder Knowledge (95664)
+    .isQuestTurnedIn 95664
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 914 >>Accept Leaders of the Fang
+    .target Nara Wildmane
+    *Leaders of the Fang: done inside Wailing Caverns. Pick it up now, finish it with a group
+    .isQuestTurnedIn 1490
+step
+    .goto Mulgore,33.40,22.58,0
+    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
+    .complete 914,2
+    .isOnQuest 914
+step
+    .goto Mulgore,33.40,22.58
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    .turnin 98823 >>Turn in Earthen Echo
+    .target Muln Earthfury
+    .isOnQuest 98823
+step
+    .goto Thunder Bluff,78.62,28.56,0
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .accept 3782 >>Accept Morrowgrain Research
+    .target Arch Druid Hamuul Runetotem
+    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
+    .isQuestTurnedIn 3761
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 2968 >>Accept A Future Task
+    .target Nara Wildmane
+    *Only if you have done Return to Thunder Bluff (2967, starts in Tanaris)
+    .isQuestTurnedIn 2967
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 3782 >>Turn in Morrowgrain Research
+    .target Bashana Runetotem
+    .isOnQuest 3782
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .accept 3786 >>Accept Morrowgrain Research
+    .target Bashana Runetotem
+    .isQuestTurnedIn 3782
+step
+    .goto Thunder Bluff,34.40,46.87,0
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (Morrowgrain Research)
+    .complete 3786,1
+    .isOnQuest 3786
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker
+    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 2440 >>Accept The Platinum Discs
+    .target Sage Truthseeker
+    *Only if you have done The Platinum Discs (2280)
+    .isQuestTurnedIn 2280
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin 2968 >>Turn in A Future Task
+    .target Sage Truthseeker
+    .isOnQuest 2968
+step
+    .goto Thunder Bluff,46.62,33.17
+    >>Talk to |cRXP_FRIENDLY_Bena Winterhoof|r
+    .turnin 2440 >>Turn in The Platinum Discs
+    .target Bena Winterhoof
+    .isOnQuest 2440
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 2965 >>Accept Portents of Uldum
+    .target Sage Truthseeker
+    .isQuestTurnedIn 2440
+step
+    .goto Thunder Bluff,45.81,64.71
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
+    .accept 3762 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Pala
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 3786 >>Turn in Morrowgrain Research
+    .target Bashana Runetotem
+    .isOnQuest 3786
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin 2965 >>Turn in Portents of Uldum
+    .target Nara Wildmane
+    .isOnQuest 2965
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 2966 >>Accept Seeing What Happens
+    .target Nara Wildmane
+    *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
+    .isQuestTurnedIn 2965
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
+    .target Arch Druid Hamuul Runetotem

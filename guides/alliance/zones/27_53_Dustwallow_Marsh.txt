@@ -1,0 +1,488 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 21-30
+<< Alliance
+#name 27-53 Dustwallow Marsh (A)
+#displayname 27-53 Dustwallow Marsh
+#next 51-60 Winterspring (A)
+
+step
+    .goto Dustwallow Marsh,31.11,66.14,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Our Man in Theramore: level 50, from Master Mathias Shaw in Stormwind City
+    *Fiora Longears: from Red Jack Flint in Wetlands
+    *The Missing Diplomat: from Mikhail in Wetlands
+    *James Hyal: from Vincent Hyal in Wetlands
+    *Morgan Stern: from Angus Stern in Stormwind City
+    *Cortello's Riddle: from A Soggy Scroll in Swamp of Sorrows
+    +On my way
+step
+    .goto Dustwallow Marsh,57.20,20.80
+    >>Click |cRXP_PICK_Waterlogged Book|r
+    .accept 79952 >>Accept RwlRwlRwlRwl!
+    *RwlRwlRwlRwl!: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+step
+    .goto Dustwallow Marsh,57.20,20.80
+    >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
+    *RwlRwlRwlRwl!: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79952,1
+step
+    .goto Dustwallow Marsh,55.44,25.92
+    >>Click |cRXP_PICK_Loose Dirt|r
+    .accept 1219 >>Accept The Orc Report
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
+    .accept 1218 >>Accept Soothing Spices
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin -95263,1 >>Turn in Somber News if you have it
+    .target Sully McCleary
+    .isOnQuest 95263
+step
+    .goto Dustwallow Marsh,66.15,46.07
+    >>Talk to |cRXP_FRIENDLY_Guard Byron|r
+    .accept 1282 >>Accept They Call Him Smiling Jim
+    .target Guard Byron
+step
+    .goto Dustwallow Marsh,65.00,47.00
+    >>Talk to |cRXP_FRIENDLY_Theramore Lieutenant|r
+    .turnin 1219 >>Turn in The Orc Report
+    .accept 1220 >>Accept Captain Vimes
+    .target Theramore Lieutenant
+step
+    .goto Dustwallow Marsh,66.44,51.46
+    >>Buy |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Helenia Olden|r (Soothing Spices)
+    .complete 1218,1
+    .target Helenia Olden
+step
+    .goto Dustwallow Marsh,68.02,48.71
+    >>Talk to |cRXP_FRIENDLY_Commander Samaul|r
+    .turnin -1264,1 >>Turn in The Missing Diplomat if you have it
+    .target Commander Samaul
+    .isOnQuest 1264
+step
+    .goto Dustwallow Marsh,68.02,48.71
+    >>Talk to |cRXP_FRIENDLY_Commander Samaul|r
+    .accept 1265 >>Accept The Missing Diplomat
+    .target Commander Samaul
+    *Only if you have done The Missing Diplomat (1264, starts in Wetlands)
+    .isQuestTurnedIn 1264
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1282 >>Turn in They Call Him Smiling Jim
+    .turnin 1220 >>Turn in Captain Vimes
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,67.88,48.24
+    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r
+    .turnin -1302,1 >>Turn in James Hyal if you have it
+    .target Clerk Lendry
+    .isOnQuest 1302
+step
+    .goto Dustwallow Marsh,59.92,40.90
+    >>Sentry Point explored (The Missing Diplomat)
+    .complete 1265,1
+    .isOnQuest 1265
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
+    .turnin 1218 >>Turn in Soothing Spices
+    .accept 1206 >>Accept Jarl Needs Eyes
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin -1799,1 >>Turn in Fragments of the Orb of Orahil if you have it << Warlock
+    .turnin -1947,1 >>Turn in Journey to the Marsh if you have it << Mage
+    .turnin -1951,1 >>Turn in Rituals of Power if you have it << Mage
+    .turnin -1953,1 >>Turn in Return to the Marsh if you have it << Mage
+    .turnin -2861,1 >>Turn in Tabetha's Task if you have it
+    .target Tabetha
+    .isOnQuest 1799,1947,1951,1953,2861
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .turnin -625,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 625
+step
+    .goto Dustwallow Marsh,29.63,48.62
+    >>Click |cRXP_PICK_Black Shield|r
+    .accept 1253 >>Accept The Black Shield
+step
+    .goto Dustwallow Marsh,29.70,47.64
+    >>Click |cRXP_PICK_Hoofprints|r
+    .accept 1284 >>Accept Suspicious Hoofprints
+step
+    .goto Dustwallow Marsh,32.32,22.29
+    >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
+    .complete 1206,1
+    .mob Darkmist Silkspinner
+    .mob Darkmist Spider
+    .mob Darkmist Lurker
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
+    .turnin 1206 >>Turn in Jarl Needs Eyes
+    .accept 1203 >>Accept Jarl Needs a Blade
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,55.44,26.27,0
+    >>Get |cRXP_LOOT_Moonsteel Broadsword|r. Check the quest log for where (Jarl Needs a Blade)
+    .complete 1203,1
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
+    .turnin 1203 >>Turn in Jarl Needs a Blade
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
+    .turnin -1132,1 >>Turn in Fiora Longears if you have it
+    .accept 1135 >>Accept Highperch Venom
+    .accept 1133 >>Accept Journey to Astranaar
+    .target Fiora Longears
+    *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .turnin -1260,1 >>Turn in Morgan Stern if you have it
+    .target Morgan Stern
+    .isOnQuest 1260
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1253 >>Turn in The Black Shield
+    .turnin 1284 >>Turn in Suspicious Hoofprints
+    .accept 1319 >>Accept The Black Shield
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .turnin 1265 >>Turn in The Missing Diplomat
+    .target Archmage Tervosh
+    .isOnQuest 1265
+step
+    .goto Dustwallow Marsh,64.75,50.43
+    >>Talk to |cRXP_FRIENDLY_Caz Twosprocket|r
+    .turnin 1319 >>Turn in The Black Shield
+    .accept 1320 >>Accept The Black Shield
+    .target Caz Twosprocket
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1320 >>Turn in The Black Shield
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,66.34,45.47,0
+    >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
+    .xp 33
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .accept 1204 >>Accept Mudrock Soup and Bugs
+    .target Morgan Stern
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .accept 1266 >>Accept The Missing Diplomat
+    .target Archmage Tervosh
+    .isQuestTurnedIn 1265
+step
+    .goto Dustwallow Marsh,59.40,53.20
+    >>Kill |cRXP_ENEMY_Mudrock Snapjaw|r, |cRXP_ENEMY_Mudrock Borer|r or |cRXP_ENEMY_Mudrock Burrower|r. Loot |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
+    .complete 1204,1
+    .mob Mudrock Snapjaw
+    .mob Mudrock Borer
+    .mob Mudrock Burrower
+step
+    .goto Dustwallow Marsh,35.15,38.26
+    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
+    .accept 1177 >>Accept Hungry!
+    .target Mudcrush Durtfeet
+step
+    .goto Dustwallow Marsh,45.24,24.65
+    >>Talk to |cRXP_FRIENDLY_Private Hendel|r
+    .turnin 1266 >>Turn in The Missing Diplomat
+    .target Private Hendel
+    .isOnQuest 1266
+step
+    .goto Dustwallow Marsh,45.24,24.65
+    >>Talk to |cRXP_FRIENDLY_Private Hendel|r
+    .accept 1324 >>Accept The Missing Diplomat
+    .target Private Hendel
+    .isQuestTurnedIn 1266
+step
+    .goto Dustwallow Marsh,45.24,24.65
+    >>Talk to |cRXP_FRIENDLY_Private Hendel|r again (The Missing Diplomat)
+    .complete 1324,1
+    .target Private Hendel
+    .isOnQuest 1324
+step
+    .goto Dustwallow Marsh,46.88,17.52
+    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
+    .accept 1222 >>Accept Stinky's Escape
+    .target "Stinky" Ignatz
+step
+    .goto Dustwallow Marsh,48.87,24.58
+    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
+    .complete 1222,1
+step
+    .goto Dustwallow Marsh,57.40,20.20
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    .complete 1177,1
+    .mob Mirefin Murloc
+    .mob Mirefin Puddlejumper
+    .mob Mirefin Coastrunner
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .turnin 1204 >>Turn in Mudrock Soup and Bugs
+    .turnin 1222 >>Turn in Stinky's Escape
+    .target Morgan Stern
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .turnin 1324 >>Turn in The Missing Diplomat
+    .target Archmage Tervosh
+    .isOnQuest 1324
+step
+    .goto Dustwallow Marsh,66.27,49.04
+    >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r
+    .accept 1267 >>Accept The Missing Diplomat
+    .target Lady Jaina Proudmoore
+    .isQuestTurnedIn 1324
+step
+    .goto Dustwallow Marsh,66.27,49.04
+    >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r
+    .turnin 1267 >>Turn in The Missing Diplomat
+    .target Lady Jaina Proudmoore
+    .isOnQuest 1267
+step
+    .goto Dustwallow Marsh,35.15,38.26
+    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
+    .turnin 1177 >>Turn in Hungry!
+    .target Mudcrush Durtfeet
+step
+    .goto Dustwallow Marsh,29.83,48.24,0
+    >>|cRXP_WARN_The next quests are for level 37 and up. If you're lower, do another zone of your level first|r
+    .xp 37
+step
+    .goto Dustwallow Marsh,29.83,48.24
+    >>Click |cRXP_PICK_Theramore Guard Badge|r
+    .accept 1252 >>Accept Lieutenant Paval Reethe
+step
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .accept 98233 >>Accept Sword in the Slime
+    .target Guard Jameson
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .accept 1258 >>Accept ... and Bugs
+    .target Morgan Stern
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1252 >>Turn in Lieutenant Paval Reethe
+    .accept 1259 >>Accept Lieutenant Paval Reethe
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,68.05,48.11
+    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r
+    .turnin 1259 >>Turn in Lieutenant Paval Reethe
+    .accept 1285 >>Accept Daelin's Men
+    .target Adjutant Tesoran
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1285 >>Turn in Daelin's Men
+    .accept 1286 >>Accept The Deserters
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,51.81,54.62
+    >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
+    .complete 98233,1
+    .mob Corrosive Swamp Ooze
+step
+    .goto Dustwallow Marsh,36.09,54.31
+    >>Talk to |cRXP_FRIENDLY_Balos Jacken|r
+    .turnin 1286 >>Turn in The Deserters
+    .accept 1287 >>Accept The Deserters
+    .target Balos Jacken
+step
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .turnin 98233 >>Turn in Sword in the Slime
+    .target Guard Jameson
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1287 >>Turn in The Deserters
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,46.06,57.09,0
+    >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
+    *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
+step
+    .goto Dustwallow Marsh,40.97,75.68
+    >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
+    .accept 98231 >>Accept Active Ingredient
+    .target Gizzix Grimegurgle
+step
+    .goto Dustwallow Marsh,41.01,75.73
+    >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
+    .accept 98205 >>Accept Whelps are the Worst!
+    .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
+    .target Drazzit Dripvalve
+step
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
+step
+    .goto Dustwallow Marsh,45.90,76.97
+    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
+    .complete 98231,1
+step
+    .goto Dustwallow Marsh,44.80,79.00
+    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    .complete 98205,2
+    .complete 98205,1
+    .mob Searing Whelp
+    .mob Searing Hatchling
+step
+    .goto Dustwallow Marsh,41.01,75.73
+    >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
+    .turnin 98215 >>Turn in Dragon Scales, Post Burnt Tails
+    .turnin 98205 >>Turn in Whelps are the Worst!
+    .target Drazzit Dripvalve
+step
+    .goto Dustwallow Marsh,40.97,75.68
+    >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
+    .turnin 98231 >>Turn in Active Ingredient
+    .target Gizzix Grimegurgle
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .accept 626 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to Cortello's Treasure in The Hinterlands
+    *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 625
+step
+    .goto Thousand Needles,16.21,41.61
+    >>Kill |cRXP_ENEMY_Highperch Wyvern|r, |cRXP_ENEMY_Highperch Consort|r or |cRXP_ENEMY_Heartrazor|r (elite, bring help). Loot |cRXP_LOOT_Highperch Venom Sac|r (Highperch Venom)
+    .complete 1135,1
+    .mob Highperch Wyvern
+    .mob Highperch Consort
+    .mob Heartrazor
+step
+    .goto Swamp of Sorrows,91.20,89.80,0
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Swamp of Sorrows,91.20,89.80
+    >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
+    .complete 1258,1
+    .mob Monstrous Crawler
+    .mob Silt Crawler
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .turnin 1258 >>Turn in ... and Bugs
+    .target Morgan Stern
+step
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
+    .turnin 1135 >>Turn in Highperch Venom
+    .target Fiora Longears
+step
+    .goto Dustwallow Marsh,66.21,45.08
+    >>Kill |cRXP_ENEMY_Sully McCleary|r (Our Man in Theramore)
+    .complete 95194,1
+    .mob Sully McCleary
+    .isOnQuest 95194
+step
+    .goto Dustwallow Marsh,66.21,45.08
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 95194 >>Turn in Our Man in Theramore
+    .target Sully McCleary
+    .isOnQuest 95194
+step
+    .goto Dustwallow Marsh,66.21,45.08
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95196 >>Accept Watch Yer Back
+    .target Sully McCleary
+    *Watch Yer Back: needed for quests in Alcaz Prison
+    .isQuestTurnedIn 95194
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95264 >>Accept Shaw Needs To Know
+    .target Sully McCleary
+    *Shaw Needs To Know: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
+    *Only if you have done Somber News (95263)
+    .isQuestTurnedIn 95263
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r again (Watch Yer Back)
+    .complete 95196,1
+    .target Sully McCleary
+    .isOnQuest 95196
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 95196 >>Turn in Watch Yer Back
+    .target Sully McCleary
+    .isOnQuest 95196
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95198 >>Accept The Return of the King?
+    .target Sully McCleary
+    *The Return of the King?: needed for quests in Alcaz Prison
+    .isQuestTurnedIn 95196
+step
+    .goto Dustwallow Marsh,66.34,49.44
+    >>Talk to |cRXP_FRIENDLY_Theramore Guard|r or do what the quest asks there (The Return of the King?)
+    .complete 95198,1
+    .use 269000
+    .target Theramore Guard
+    .isOnQuest 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 95198 >>Turn in The Return of the King?
+    .target Sully McCleary
+    .isOnQuest 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95262 >>Accept The Secret Prison
+    .target Sully McCleary
+    *The Secret Prison: keep it, you turn it in when you go to Perfumed Note in Alcaz Prison
+    *The Secret Prison: done inside Alcaz Prison. Pick it up now, finish it with a group
+    .isQuestTurnedIn 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 96381 >>Accept A Bit of Wet Work
+    .target Sully McCleary
+    *A Bit of Wet Work: needed for quests in Alcaz Prison
+    .isQuestTurnedIn 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 96381 >>Turn in A Bit of Wet Work
+    .target Sully McCleary
+    .isOnQuest 96381

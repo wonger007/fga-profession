@@ -1,0 +1,90 @@
+#forever
+#version 1
+#group Forever Dungeon Quests
+#subgroup Level 21-30
+<< Horde
+#name 24 Gnomeregan quests (H)
+#displayname Gnomeregan (from level 24)
+
+step
+    .goto Orgrimmar,75.99,25.41,0
+    >>|cRXP_WARN_The quests for Gnomeregan open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .accept 2841 >>Accept Rig Wars
+    .target Nogg
+step
+    .goto Orgrimmar,75.49,25.36
+    >>Talk to |cRXP_FRIENDLY_Sovik|r
+    .accept 2842 >>Accept Chief Engineer Scooty
+    .target Sovik
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Enter Gnomeregan with a group|r
+    >>Talk to |cRXP_FRIENDLY_Kernobee|r
+    .accept 2904 >>Accept A Fine Mess
+    .target Kernobee
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Kill |cRXP_ENEMY_Dark Iron Agent|r until you get |cRXP_LOOT_Grime-Encrusted Ring|r, then use it to start the quest
+    .mob Dark Iron Agent
+    .collect 9326,1,2945
+    .use 9326
+    .accept 2945 >>Accept Grime-Encrusted Ring
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
+    .turnin 2945 >>Turn in Grime-Encrusted Ring
+    .accept 2949 >>Accept Return of the Ring
+    .accept 2951 >>Accept The Sparklematic 5200!
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Open |cRXP_PICK_Thermaplugg's Safe|r. Loot |cRXP_LOOT_Rig Blueprints|r (Rig Wars)
+    >>Kill |cRXP_ENEMY_Mekgineer Thermaplugg|r. Loot |cRXP_LOOT_Thermaplugg's Safe Combination|r (Rig Wars)
+    >>Kernobee Rescue (A Fine Mess)
+    .complete 2841,1
+    .complete 2841,2
+    .complete 2904,1
+    .mob Mekgineer Thermaplugg
+step
+    .goto Dun Morogh,20.90,36.02
+    >>Kill |cRXP_ENEMY_Irradiated Invader|r, |cRXP_ENEMY_Caverndeep Looter|r or |cRXP_ENEMY_Caverndeep Pillager|r (elite, bring help). Loot |cRXP_LOOT_Grime-Encrusted Object|r (The Sparklematic 5200!)
+    .complete 2951,1
+    .mob Irradiated Invader
+    .mob Caverndeep Looter
+    .mob Caverndeep Pillager
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Enter Gnomeregan with a group|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
+    .turnin 2951 >>Turn in The Sparklematic 5200!
+    .accept 2952 >>Accept The Sparklematic 5200!
+    .turnin 2952 >>Turn in The Sparklematic 5200!
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    .turnin 2842 >>Turn in Chief Engineer Scooty
+    .accept 2843 >>Accept Gnomer-gooooone!
+    .target Scooty
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r again (Gnomer-gooooone!)
+    .complete 2843,1
+    .target Scooty
+step
+    .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    .turnin 2843 >>Turn in Gnomer-gooooone!
+    .turnin 2904 >>Turn in A Fine Mess
+    .target Scooty
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .turnin 2841 >>Turn in Rig Wars
+    .turnin 2949 >>Turn in Return of the Ring
+    .target Nogg

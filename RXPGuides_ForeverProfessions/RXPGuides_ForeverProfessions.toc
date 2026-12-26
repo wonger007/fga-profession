@@ -1,10 +1,14 @@
 ## Interface: 11509, 16001
 ## Interface-Classic: 11509
 ## Title: RestedXP Guides - Forever Professions
-## Notes: WoW: Forever 1-300 profession, Lockpicking, Camping, and Library Book guides for RestedXP
+## Notes: WoW: Forever zone leveling, dungeon quest, 1-300 profession, Lockpicking, Camping, and Library Book guides for RestedXP
 ## Author: wonger007
-## Version: 1.5.0
+## Version: 1.6.0
 ## Dependencies: RXPGuides
 
 Guides_Horde.lua
 Guides_Alliance.lua
+Zones_Horde.lua
+Zones_Alliance.lua
+Dungeons_Horde.lua
+Dungeons_Alliance.lua
