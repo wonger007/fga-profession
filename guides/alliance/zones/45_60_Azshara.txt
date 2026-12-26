@@ -5,6 +5,7 @@
 << Alliance
 #name 45-60 Azshara (A)
 #displayname 45-60 Azshara
+#next 51-60 Winterspring (A)
 
 step
     .goto Azshara,60.82,66.35,0

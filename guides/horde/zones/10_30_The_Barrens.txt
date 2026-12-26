@@ -3,16 +3,15 @@
 #group Forever Zone Leveling
 #subgroup Level 1-10
 << Horde
-#name 10-32 The Barrens (H)
-#displayname 10-32 The Barrens
-#next 32-60 Dustwallow Marsh (H)
+#name 10-30 The Barrens (H)
+#displayname 10-30 The Barrens
+#next 19-30 Ashenvale (H)
 
 step
     .goto The Barrens,62.34,20.07,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Ak'Zeloth: level 10, from Neeru Fireblade in Orgrimmar
     *Serpentbloom: level 15, from Apothecary Zamah in Thunder Bluff
-    *An Unholy Alliance: level 33, from Varimathras in Undercity
     *Conscript of the Horde: from Takrin Pathseeker in Durotar
     *Sergra Darkthorn: from Melor Stonehoof in Thunder Bluff
     *The Barrens Oases: from Arch Druid Hamuul Runetotem in Thunder Bluff
@@ -21,7 +20,6 @@ step
     *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
     *Regthar Deathgate: from Krusk in Hillsbrad Foothills
     *Parts of the Swarm: from Silithid Searcher in Thousand Needles
-    *Wharfmaster Dizzywig: from Kravel Koalbeard in Thousand Needles
     +On my way
 step
     .goto The Barrens,45.34,28.41
@@ -42,9 +40,8 @@ step
 step
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
-    .turnin -98024,1 >>Turn in Journey to the Crossroads if you have it << Skyborne
-    .accept 871 >>Accept Disrupt the Attacks
     .accept 5041 >>Accept Supplies for the Crossroads
+    .accept 871 >>Accept Disrupt the Attacks
     .target Thork
 step
     .goto The Barrens,52.23,31.01
@@ -57,17 +54,32 @@ step
     >>Talk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 >>Accept Raptor Thieves
     .target Gazrog
-step
-    .goto The Barrens,52.76,28.20
-    >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
-    .complete 844,1
-    .mob Greater Plainstrider
 step << Orc/Troll
     .goto The Barrens,52.62,29.84
     >>Talk to |cRXP_FRIENDLY_Zargh|r
     .turnin -6386,1 >>Turn in Return to the Crossroads if you have it << Orc/Troll
     .accept 6365 >>Accept Meats to Orgrimmar << Orc/Troll
     .target Zargh
+step
+    .goto The Barrens,54.38,25.90
+    >>Kill |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
+    >>Kill |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
+    >>Kill |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
+    .complete 871,1
+    .complete 871,2
+    .complete 871,3
+    .mob Razormane Water Seeker
+    .mob Razormane Thornweaver
+    .mob Razormane Hunter
+step
+    .goto The Barrens,58.37,27.01
+    >>Open |cRXP_PICK_Crossroads' Supply Crates|r. Loot |cRXP_LOOT_Crossroads' Supply Crates|r (Supplies for the Crossroads)
+    .complete 5041,1
+step
+    .goto The Barrens,56.95,30.47
+    >>Kill |cRXP_ENEMY_Fleeting Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
+    .complete 844,1
+    .mob Fleeting Plainstrider
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -203,31 +215,32 @@ step
     .turnin 855 >>Turn in Centaur Bracers
     .target Regthar Deathgate
 step
-    .goto The Barrens,54.38,25.90
-    >>Kill |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
-    >>Kill |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
-    >>Kill |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
-    .complete 871,1
-    .complete 871,2
-    .complete 871,3
-    .mob Razormane Water Seeker
-    .mob Razormane Thornweaver
-    .mob Razormane Hunter
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
+    .turnin 5041 >>Turn in Supplies for the Crossroads
+    .turnin 871 >>Turn in Disrupt the Attacks
+    .target Thork
+step << Skyborne
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
+    .turnin -98024,1 >>Turn in Journey to the Crossroads if you have it << Skyborne
+    .target Thork
+    .isOnQuest 98024
+step << Orc/Tauren/Troll
+    .goto The Barrens,51.50,30.34
+    >>Talk to |cRXP_FRIENDLY_Devrak|r
+    .turnin 6361 >>Turn in A Bundle of Hides << Tauren
+    .turnin 6365 >>Turn in Meats to Orgrimmar << Orc/Troll
+    .accept 6362 >>Accept Ride to Thunder Bluff << Tauren
+    .accept 6384 >>Accept Ride to Orgrimmar << Orc/Troll
+    .target Devrak
+    *Ride to Thunder Bluff: keep it, you turn it in when you go to Ahanu in Thunder Bluff
+    *Ride to Orgrimmar: keep it, you turn it in when you go to Innkeeper Gryshka in Orgrimmar
 step
-    .goto The Barrens,62.34,20.07
-    >>Talk to |cRXP_FRIENDLY_Ak'Zeloth|r
-    .turnin 924 >>Turn in The Demon Seed
-    .target Ak'Zeloth
-    .isOnQuest 924
-step
-    .goto The Barrens,58.37,27.01
-    >>Open |cRXP_PICK_Crossroads' Supply Crates|r. Loot |cRXP_LOOT_Crossroads' Supply Crates|r (Supplies for the Crossroads)
-    .complete 5041,1
-step
-    .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
-    .turnin 870 >>Turn in The Forgotten Pools
-    .target Tonga Runetotem
+    .goto The Barrens,51.93,30.32
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r
+    .turnin 869 >>Turn in Raptor Thieves
+    .target Gazrog
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -240,176 +253,34 @@ step
     .target Sergra Darkthorn
     .isOnQuest 842
 step
-    .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r
-    .turnin 869 >>Turn in Raptor Thieves
-    .target Gazrog
-step << Orc/Tauren/Troll
-    .goto The Barrens,51.50,30.34
-    >>Talk to |cRXP_FRIENDLY_Devrak|r
-    .turnin 6361 >>Turn in A Bundle of Hides << Tauren
-    .turnin 6365 >>Turn in Meats to Orgrimmar << Orc/Troll
-    .accept 6362 >>Accept Ride to Thunder Bluff << Tauren
-    .accept 6384 >>Accept Ride to Orgrimmar << Orc/Troll
-    .target Devrak
-    *Ride to Thunder Bluff: keep it, you turn it in when you go to Ahanu in Thunder Bluff
-    *Ride to Orgrimmar: keep it, you turn it in when you go to Innkeeper Gryshka in Orgrimmar
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
-    .turnin 871 >>Turn in Disrupt the Attacks
-    .turnin 5041 >>Turn in Supplies for the Crossroads
-    .target Thork
-step
-    .goto The Barrens,51.50,30.87,0
-    >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
-    .xp 12
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
-    .accept 872 >>Accept The Disruption Ends
-    .target Thork
-step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
-    .accept 867 >>Accept Harpy Raiders
-    .target Darsok Swiftdagger
-step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
-    .accept 877 >>Accept The Stagnant Oasis
+    .turnin 870 >>Turn in The Forgotten Pools
     .target Tonga Runetotem
-    *The Stagnant Oasis: needed for quests in Wailing Caverns
 step
-    .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .accept 903 >>Accept Prowlers of the Barrens
-    .target Sergra Darkthorn
+    .goto The Barrens,62.34,20.07
+    >>Talk to |cRXP_FRIENDLY_Ak'Zeloth|r
+    .turnin 924 >>Turn in The Demon Seed
+    .target Ak'Zeloth
+    .isOnQuest 924
 step
-    .goto The Barrens,52.40,11.65
-    >>Click |cRXP_PICK_Control Console|r
-    .accept 902 >>Accept Samophlange
-step
-    .goto The Barrens,54.20,15.08
-    >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot |cRXP_LOOT_Prowler Claws|r (Prowlers of the Barrens)
-    .complete 903,1
-    .mob Savannah Prowler
-step
-    .goto The Barrens,56.91,25.08
-    >>Kill |cRXP_ENEMY_Razormane Geomancer|r (The Disruption Ends)
-    +The Disruption Ends: part 1 done
-    .mob Razormane Geomancer
-step
-    .goto The Barrens,58.70,26.23
-    >>Kill |cRXP_ENEMY_Razormane Defender|r (The Disruption Ends)
-    >>Kill |cRXP_ENEMY_Kreenig Snarlsnout|r. Loot |cRXP_LOOT_Kreenig Snarlsnout's Tusk|r (The Disruption Ends)
-    .complete 872,1
-    .complete 872,2
-    .complete 872,3
-    .mob Razormane Defender
-    .mob Kreenig Snarlsnout
-step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .accept 888 >>Accept Stolen Booty
-    .target Gazlowe
+    .goto The Barrens,63.07,36.32,0
+    >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
 step
     .goto The Barrens,63.07,36.32
     >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
     .accept 97253 >>Accept Parts and Pieces
     .target Wrenix the Wretched
 step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
-    .turnin 902 >>Turn in Samophlange
-    .accept 3921 >>Accept Wenikee Boltbucket
-    .target Sputtervalve
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .accept 888 >>Accept Stolen Booty
+    .target Gazlowe
 step
     .goto The Barrens,62.59,37.47
     >>Click |cRXP_PICK_WANTED|r
     .accept 895 >>Accept WANTED: Baron Longshore
-step
-    .goto The Barrens,55.61,42.75
-    >>Go to |cRXP_PICK_Bubbling Fissure|r and do what the quest asks (The Stagnant Oasis)
-    .complete 877,1
-    .use 5068
-step
-    .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
-    .turnin 877 >>Turn in The Stagnant Oasis
-    .accept 880 >>Accept Altered Beings
-    .target Tonga Runetotem
-    *Altered Beings: needed for quests in Wailing Caverns
-step
-    .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .turnin 903 >>Turn in Prowlers of the Barrens
-    .accept 881 >>Accept Echeyakee
-    .target Sergra Darkthorn
-step
-    .goto The Barrens,55.86,17.19
-    >>Kill |cRXP_ENEMY_Echeyakee|r. Loot |cRXP_LOOT_Echeyakee's Hide|r (Echeyakee)
-    .complete 881,1
-    .mob Echeyakee
-step
-    .goto The Barrens,49.05,11.17
-    >>Talk to |cRXP_FRIENDLY_Wenikee Boltbucket|r
-    .turnin 3921 >>Turn in Wenikee Boltbucket
-    .accept 3922 >>Accept Nugget Slugs
-    .target Wenikee Boltbucket
-step
-    .goto The Barrens,37.90,16.17
-    >>Open |cRXP_PICK_Chen's Empty Keg|r until you get |cRXP_LOOT_Chen's Empty Keg|r, then use it to start the quest
-    .collect 4926,1,819
-    .use 4926
-    .accept 819 >>Accept Chen's Empty Keg
-step
-    .goto The Barrens,40.38,18.17
-    >>Kill |cRXP_ENEMY_Witchwing Roguefeather|r, |cRXP_ENEMY_Witchwing Harpy|r or |cRXP_ENEMY_Witchwing Slayer|r. Loot |cRXP_LOOT_Witchwing Talon|r (Harpy Raiders)
-    .complete 867,1
-    .mob Witchwing Roguefeather
-    .mob Witchwing Harpy
-    .mob Witchwing Slayer
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .turnin -1061,1 >>Turn in The Spirits of Stonetalon if you have it
-    .target Seereth Stonebreak
-    .isOnQuest 1061
-step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .accept 850 >>Accept Kolkar Leaders
-    .target Regthar Deathgate
-step
-    .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
-    .turnin -1358,1 >>Turn in Sample for Helbrim if you have it
-    .accept 848 >>Accept Fungal Spores
-    .target Apothecary Helbrim
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
-    .turnin 872 >>Turn in The Disruption Ends
-    .target Thork
-step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
-    .turnin 867 >>Turn in Harpy Raiders
-    .accept 875 >>Accept Harpy Lieutenants
-    .target Darsok Swiftdagger
-step
-    .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .turnin 881 >>Turn in Echeyakee
-    .accept 905 >>Accept The Angry Scytheclaws
-    .target Sergra Darkthorn
-step
-    .goto The Barrens,62.26,38.39
-    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
-    .turnin 819 >>Turn in Chen's Empty Keg
-    .accept 821 >>Accept Chen's Empty Keg
-    .target Brewmaster Drohn
 step
     .goto The Barrens,61.97,45.15
     >>Open |cRXP_PICK_Pile of Complicated Parts|r. Loot |cRXP_LOOT_Handful of Complicated Parts|r (Parts and Pieces)
@@ -424,26 +295,68 @@ step
     .complete 888,1
     .mob Baron Longshore
 step
-    .goto The Barrens,52.60,46.11
-    >>Go to |cRXP_PICK_Blue Raptor Nest|r and do what the quest asks (The Angry Scytheclaws)
-    >>Go to |cRXP_PICK_Red Raptor Nest|r and do what the quest asks (The Angry Scytheclaws)
-    >>Go to |cRXP_PICK_Yellow Raptor Nest|r and do what the quest asks (The Angry Scytheclaws)
-    .complete 905,1
-    .complete 905,3
-    .complete 905,2
+    .goto The Barrens,52.26,31.93
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    .accept 877 >>Accept The Stagnant Oasis
+    .target Tonga Runetotem
+    *The Stagnant Oasis: needed for quests in Wailing Caverns
 step
-    .goto The Barrens,46.44,48.48
-    >>Kill |cRXP_ENEMY_Stormsnout|r. Loot |cRXP_LOOT_Thunder Lizard Horn|r (Chen's Empty Keg)
-    .complete 821,3
-    .mob Stormsnout
+    .goto The Barrens,52.23,31.01
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    .accept 903 >>Accept Prowlers of the Barrens
+    .target Sergra Darkthorn
 step
-    .goto The Barrens,46.78,39.94
-    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
+    .goto The Barrens,54.20,15.08
+    >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot |cRXP_LOOT_Prowler Claws|r (Prowlers of the Barrens)
+    .complete 903,1
+    .mob Savannah Prowler
+step
+    .goto The Barrens,52.40,11.65
+    >>Click |cRXP_PICK_Control Console|r
+    .accept 902 >>Accept Samophlange
+step
+    .goto The Barrens,51.44,30.15
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    .accept 848 >>Accept Fungal Spores
+    .target Apothecary Helbrim
+step
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
+    .accept 872 >>Accept The Disruption Ends
+    .target Thork
+step
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    .accept 867 >>Accept Harpy Raiders
+    .target Darsok Swiftdagger
+step
+    .goto The Barrens,52.23,31.01
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    .turnin 903 >>Turn in Prowlers of the Barrens
+    .accept 881 >>Accept Echeyakee
+    .target Sergra Darkthorn
+step
+    .goto The Barrens,55.86,17.19
+    >>Kill |cRXP_ENEMY_Echeyakee|r. Loot |cRXP_LOOT_Echeyakee's Hide|r (Echeyakee)
+    .complete 881,1
+    .mob Echeyakee
+step
+    .goto The Barrens,58.70,26.23
+    >>Kill |cRXP_ENEMY_Razormane Defender|r (The Disruption Ends)
+    >>Kill |cRXP_ENEMY_Kreenig Snarlsnout|r. Loot |cRXP_LOOT_Kreenig Snarlsnout's Tusk|r (The Disruption Ends)
+    *The Disruption Ends has more parts after this
+    +Done here
+    .mob Razormane Defender
+    .mob Kreenig Snarlsnout
+step
+    .goto The Barrens,55.61,42.75
+    >>Go to |cRXP_PICK_Bubbling Fissure|r and do what the quest asks (The Stagnant Oasis)
+    .complete 877,1
+    .use 5068
+step
+    .goto The Barrens,46.68,38.76
     >>Open |cRXP_PICK_Laden Mushroom|r. Loot |cRXP_LOOT_Fungal Spores|r (Fungal Spores)
-    .complete 880,1
     .complete 848,1
-    .mob Oasis Snapjaw
-    .mob Oasis Snapjaw Hatchling
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r
@@ -458,15 +371,102 @@ step
     .mob Deviate Slayer
     .mob Deviate Lurker
 step
-    .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
-    .turnin 1486 >>Turn in Deviate Hides
-    .target Nalpak
+    .goto The Barrens,35.26,27.88
+    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
+    .turnin -1061,1 >>Turn in The Spirits of Stonetalon if you have it
+    .target Seereth Stonebreak
+    .isOnQuest 1061
+step
+    .goto The Barrens,40.38,18.17
+    >>Kill |cRXP_ENEMY_Witchwing Roguefeather|r, |cRXP_ENEMY_Witchwing Harpy|r or |cRXP_ENEMY_Witchwing Slayer|r. Loot |cRXP_LOOT_Witchwing Talon|r (Harpy Raiders)
+    .complete 867,1
+    .mob Witchwing Roguefeather
+    .mob Witchwing Harpy
+    .mob Witchwing Slayer
+step
+    .goto The Barrens,37.90,16.17
+    >>Open |cRXP_PICK_Chen's Empty Keg|r until you get |cRXP_LOOT_Chen's Empty Keg|r, then use it to start the quest
+    .collect 4926,1,819
+    .use 4926
+    .accept 819 >>Accept Chen's Empty Keg
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .accept 850 >>Accept Kolkar Leaders
+    .target Regthar Deathgate
+step
+    .goto The Barrens,51.44,30.15
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    .turnin 848 >>Turn in Fungal Spores
+    .turnin -1358,1 >>Turn in Sample for Helbrim if you have it
+    .accept 853 >>Accept Apothecary Zamah
+    .target Apothecary Helbrim
+    *Apothecary Zamah: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
+step
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    .turnin 867 >>Turn in Harpy Raiders
+    .accept 875 >>Accept Harpy Lieutenants
+    .target Darsok Swiftdagger
+step
+    .goto The Barrens,52.23,31.01
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    .turnin 881 >>Turn in Echeyakee
+    .accept 905 >>Accept The Angry Scytheclaws
+    .target Sergra Darkthorn
+step
+    .goto The Barrens,52.26,31.93
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    .turnin 877 >>Turn in The Stagnant Oasis
+    .accept 880 >>Accept Altered Beings
+    .target Tonga Runetotem
+    *Altered Beings: needed for quests in Wailing Caverns
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 888 >>Turn in Stolen Booty
+    .turnin 895 >>Turn in WANTED: Baron Longshore
+    .target Gazlowe
+step
+    .goto The Barrens,63.07,36.32
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    .turnin 97253 >>Turn in Parts and Pieces
+    .target Wrenix the Wretched
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin 902 >>Turn in Samophlange
+    .accept 3921 >>Accept Wenikee Boltbucket
+    .target Sputtervalve
+step
+    .goto The Barrens,62.26,38.39
+    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
+    .turnin 819 >>Turn in Chen's Empty Keg
+    .accept 821 >>Accept Chen's Empty Keg
+    .target Brewmaster Drohn
+step
+    .goto The Barrens,56.95,30.47
+    >>Kill |cRXP_ENEMY_Fleeting Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Kidney|r (Chen's Empty Keg)
+    .complete 821,2
+    .mob Fleeting Plainstrider
+step
+    .goto The Barrens,56.91,25.08
+    >>Kill |cRXP_ENEMY_Razormane Geomancer|r (The Disruption Ends)
+    .complete 872,1
+    .complete 872,2
+    .complete 872,3
+    .mob Razormane Geomancer
 step
     .goto The Barrens,54.20,15.08
     >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot |cRXP_LOOT_Savannah Lion Tusk|r (Chen's Empty Keg)
     .complete 821,1
     .mob Savannah Prowler
+step
+    .goto The Barrens,49.05,11.17
+    >>Talk to |cRXP_FRIENDLY_Wenikee Boltbucket|r
+    .turnin 3921 >>Turn in Wenikee Boltbucket
+    .accept 3922 >>Accept Nugget Slugs
+    .target Wenikee Boltbucket
 step
     .goto The Barrens,56.21,8.54
     >>Open |cRXP_PICK_Tool Bucket|r. Loot |cRXP_LOOT_Nugget Slug|r (Nugget Slugs)
@@ -492,22 +492,29 @@ step
     .turnin 850 >>Turn in Kolkar Leaders
     .target Regthar Deathgate
 step
-    .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
-    .turnin 848 >>Turn in Fungal Spores
-    .accept 853 >>Accept Apothecary Zamah
-    .target Apothecary Helbrim
-    *Apothecary Zamah: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .turnin 1486 >>Turn in Deviate Hides
+    .target Nalpak
 step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
-    .turnin 875 >>Turn in Harpy Lieutenants
-    .target Darsok Swiftdagger
+    .goto The Barrens,46.78,39.94
+    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
+    .complete 880,1
+    .mob Oasis Snapjaw
+    .mob Oasis Snapjaw Hatchling
 step
-    .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .turnin 905 >>Turn in The Angry Scytheclaws
-    .target Sergra Darkthorn
+    .goto The Barrens,46.44,48.48
+    >>Kill |cRXP_ENEMY_Stormsnout|r. Loot |cRXP_LOOT_Thunder Lizard Horn|r (Chen's Empty Keg)
+    .complete 821,3
+    .mob Stormsnout
+step
+    .goto The Barrens,52.02,46.47
+    >>Go to |cRXP_PICK_Yellow Raptor Nest|r and do what the quest asks (The Angry Scytheclaws)
+    >>Go to |cRXP_PICK_Red Raptor Nest|r and do what the quest asks (The Angry Scytheclaws)
+    >>Go to |cRXP_PICK_Blue Raptor Nest|r and do what the quest asks (The Angry Scytheclaws)
+    .complete 905,2
+    .complete 905,3
+    .complete 905,1
 step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
@@ -519,21 +526,20 @@ step
     *Mura Runetotem: keep it, you turn it in when you go to Mura Runetotem in Silverpine Forest
     *Hamuul Runetotem: needed for quests in Wailing Caverns
 step
-    .goto The Barrens,56.95,30.47
-    >>Kill |cRXP_ENEMY_Fleeting Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Kidney|r (Chen's Empty Keg)
-    .complete 821,2
-    .mob Fleeting Plainstrider
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
+    .turnin 872 >>Turn in The Disruption Ends
+    .target Thork
 step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin 888 >>Turn in Stolen Booty
-    .turnin 895 >>Turn in WANTED: Baron Longshore
-    .target Gazlowe
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    .turnin 875 >>Turn in Harpy Lieutenants
+    .target Darsok Swiftdagger
 step
-    .goto The Barrens,63.07,36.32
-    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
-    .turnin 97253 >>Turn in Parts and Pieces
-    .target Wrenix the Wretched
+    .goto The Barrens,52.23,31.01
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    .turnin 905 >>Turn in The Angry Scytheclaws
+    .target Sergra Darkthorn
 step
     .goto The Barrens,62.26,38.39
     >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
@@ -549,10 +555,16 @@ step
     .accept 891 >>Accept The Guns of Northwatch
     .target Captain Thalo'thas Brightsun
 step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
-    .accept 896 >>Accept Miner's Fortune
-    .target Wharfmaster Dizzywig
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1069 >>Accept Deepmoss Spider Eggs
+    .accept 865 >>Accept Raptor Horns
+    .target Mebok Mizzyrix
+    *Raptor Horns: needed for quests in Wailing Caverns
+step
+    .goto The Barrens,62.59,37.47
+    >>Click |cRXP_PICK_WANTED|r
+    .accept 92706 >>Accept WANTED: Bruuz
 step
     .goto The Barrens,63.09,37.61
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
@@ -560,21 +572,45 @@ step
     .target Crane Operator Bigglefuzz
     *Trouble at the Docks: a quest of Wailing Caverns, done there or close by
 step
-    .goto The Barrens,62.59,37.47
-    >>Click |cRXP_PICK_WANTED|r
-    .accept 92706 >>Accept WANTED: Bruuz
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .accept 896 >>Accept Miner's Fortune
+    .target Wharfmaster Dizzywig
 step
-    .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .accept 865 >>Accept Raptor Horns
-    .accept 1069 >>Accept Deepmoss Spider Eggs
-    .target Mebok Mizzyrix
-    *Raptor Horns: needed for quests in Wailing Caverns
+    .goto The Barrens,65.32,39.24
+    >>Kill |cRXP_ENEMY_Bruuz|r (elite, bring help). Loot |cRXP_LOOT_Bruuz's Dorsal Fin|r (WANTED: Bruuz)
+    .complete 92706,1
+    .mob Bruuz
+step
+    .goto The Barrens,62.70,36.30
+    >>Click |cRXP_PICK_Goblin Tome|r
+    .accept 79097 >>Accept Baxtan: On Destructive Magics
+step
+    .goto The Barrens,62.70,36.30
+    >>Open |cRXP_PICK_Goblin Tome|r. Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Baxtan: On Destructive Magics)
+    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 79097,1
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin 92706 >>Turn in WANTED: Bruuz
+    .target Gazlowe
+step
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    .accept 899 >>Accept Consumed by Hatred
+    .accept 4921 >>Accept Lost in Battle
+    .target Mankrik
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
     .accept 3261 >>Accept Jorn Skyseer
     .target Sergra Darkthorn
+step
+    .goto The Barrens,51.93,30.32
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r
+    .accept 3281 >>Accept Stolen Silver
+    .target Gazrog
 step
     .goto The Barrens,51.62,30.90
     >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
@@ -608,29 +644,20 @@ step
 step
     .goto The Barrens,43.77,12.17
     >>Talk to |cRXP_FRIENDLY_Vrang Wildgore|r
-    .accept 95494 >>Accept Bruised Pride and Lion Hides
     .accept 95507 >>Accept Vrang's Game
+    .accept 95494 >>Accept Bruised Pride and Lion Hides
     .target Vrang Wildgore
 step
-    .goto The Barrens,49.05,11.17
-    >>Talk to |cRXP_FRIENDLY_Wenikee Boltbucket|r
-    .accept 3923 >>Accept Rilli Greasygob
-    .target Wenikee Boltbucket
-    *Rilli Greasygob: keep it, you turn it in when you go to Rilli Greasygob in Orgrimmar
+    .goto The Barrens,43.36,14.27
+    >>Open |cRXP_PICK_Sprung Trap|r. Loot |cRXP_LOOT_Trapped Game|r (Vrang's Game)
+    .complete 95507,1
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r
-    .turnin 6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
+    .turnin 6541 >>Turn in Report to Kadrak
     .accept 6543 >>Accept The Warsong Reports
     .target Kadrak
-step
-    .goto The Barrens,61.06,3.95
-    >>Kill |cRXP_ENEMY_Venture Co. Enforcer|r, |cRXP_ENEMY_Venture Co. Overseer|r or |cRXP_ENEMY_Boss Copperplug|r. Loot |cRXP_LOOT_Cats Eye Emerald|r (Miner's Fortune)
-    .complete 896,1
-    .mob Venture Co. Enforcer
-    .mob Venture Co. Overseer
-    .mob Boss Copperplug
 step
     .goto The Barrens,56.52,7.45
     >>Talk to |cRXP_FRIENDLY_Wizzlecrank's Shredder|r
@@ -659,21 +686,69 @@ step
     >>Escort Wizzlecrank out of the Venture Co. drill site (The Escape)
     .complete 863,1
 step
-    .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r
-    .accept 3281 >>Accept Stolen Silver
-    .target Gazrog
+    .goto The Barrens,61.06,3.95
+    >>Kill |cRXP_ENEMY_Venture Co. Enforcer|r, |cRXP_ENEMY_Venture Co. Overseer|r or |cRXP_ENEMY_Boss Copperplug|r. Loot |cRXP_LOOT_Cats Eye Emerald|r (Miner's Fortune)
+    .complete 896,1
+    .mob Venture Co. Enforcer
+    .mob Venture Co. Overseer
+    .mob Boss Copperplug
 step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
-    .accept 899 >>Accept Consumed by Hatred
-    .accept 4921 >>Accept Lost in Battle
-    .target Mankrik
+    .goto Ashenvale,81.83,53.51
+    >>Get |cRXP_LOOT_Warsong Outrider Update|r from |cRXP_FRIENDLY_Warsong Outrider|r. You may have to buy it or do something for it (The Warsong Reports)
+    .complete 6543,3
+    .target Warsong Outrider
+step
+    .goto Ashenvale,71.05,68.36
+    >>Get |cRXP_LOOT_Warsong Scout Update|r from |cRXP_FRIENDLY_Warsong Scout|r. You may have to buy it or do something for it (The Warsong Reports)
+    .complete 6543,1
+    .target Warsong Scout
+step
+    .goto Ashenvale,12.22,34.22
+    >>Get |cRXP_LOOT_Warsong Runner Update|r from |cRXP_FRIENDLY_Warsong Runner|r. You may have to buy it or do something for it (The Warsong Reports)
+    .complete 6543,2
+    .target Warsong Runner
+step
+    .goto Stonetalon Mountains,63.06,59.18
+    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
+    .complete 1069,1
+step
+    .goto The Barrens,35.19,27.76
+    >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
+    .turnin -6523,1 >>Turn in Protect Kaya if you have it
+    .target Makaba Flathoof
+    .isOnQuest 6523
+step
+    .goto The Barrens,35.19,27.76
+    >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
+    .accept 6401 >>Accept Kaya's Alive
+    .target Makaba Flathoof
+    *Kaya's Alive: keep it, you turn it in when you go to Tammra Windfield in Stonetalon Mountains
+    *Only if you have done Protect Kaya (6523, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 6523
+step
+    .goto The Barrens,35.26,27.88
+    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
+    .turnin -1062,1 >>Turn in Goblin Invaders if you have it
+    .target Seereth Stonebreak
+    .isOnQuest 1062
+step
+    .goto The Barrens,35.26,27.88
+    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
+    .accept 1063 >>Accept The Elder Crone
+    .target Seereth Stonebreak
+    *The Elder Crone: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
+    *Only if you have done Goblin Invaders (1062, starts in The Barrens)
+    .isQuestTurnedIn 1062
 step
     .goto The Barrens,53.06,41.74
     >>Kill |cRXP_ENEMY_Verog the Dervish|r. Loot |cRXP_LOOT_Verog's Head|r (Verog the Dervish)
     .complete 851,1
     .mob Verog the Dervish
+step
+    .goto The Barrens,52.41,46.62
+    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r. Loot |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
+    .complete 865,1
+    .mob Sunscale Scytheclaw
 step
     .goto The Barrens,49.33,50.32
     >>Talk to |cRXP_FRIENDLY_Beaten Corpse|r or do what the quest asks there (Lost in Battle)
@@ -693,16 +768,11 @@ step
     .accept 882 >>Accept Ishamuhale
     .target Jorn Skyseer
 step
-    .goto The Barrens,57.28,53.67
-    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r. Loot |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
-    >>Open |cRXP_PICK_Stolen Silver|r. Loot |cRXP_LOOT_Stolen Silver|r (Stolen Silver)
-    .complete 865,1
-    .complete 3281,1
-    .mob Sunscale Scytheclaw
-step
     .goto The Barrens,61.85,54.65
     >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
-    +The Guns of Northwatch: part 4 done
+    >>Open |cRXP_PICK_Stolen Silver|r. Loot |cRXP_LOOT_Stolen Silver|r (Stolen Silver)
+    *The Guns of Northwatch has more parts after this
+    .complete 3281,1
     .mob Theramore Marine
     .mob Theramore Preserver
     .mob Captain Fairmount
@@ -742,6 +812,7 @@ step
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin 1069 >>Turn in Deepmoss Spider Eggs
     .turnin 865 >>Turn in Raptor Horns
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
@@ -760,50 +831,26 @@ step
 step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r
-    .turnin 899 >>Turn in Consumed by Hatred
     .turnin 4921 >>Turn in Lost in Battle
+    .turnin 899 >>Turn in Consumed by Hatred
     .accept 95774 >>Accept Her Name Is Olgra
     .target Mankrik
 step
-    .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
-    .complete 1491,1
-    .mob Devouring Ectoplasm
+    .goto The Barrens,51.93,30.32
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r
+    .turnin 3281 >>Turn in Stolen Silver
+    .target Gazrog
 step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .turnin 851 >>Turn in Verog the Dervish
-    .accept 852 >>Accept Hezrul Bloodmark
-    .target Regthar Deathgate
+    .goto The Barrens,49.05,11.17
+    >>Talk to |cRXP_FRIENDLY_Wenikee Boltbucket|r
+    .accept 3923 >>Accept Rilli Greasygob
+    .target Wenikee Boltbucket
+    *Rilli Greasygob: keep it, you turn it in when you go to Rilli Greasygob in Orgrimmar
 step
-    .goto The Barrens,46.83,34.66
-    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
-    .complete 959,1
-    .mob Mad Magglish
-step
-    .goto The Barrens,46.04,41.14
-    >>Kill |cRXP_ENEMY_Hezrul Bloodmark|r. Loot |cRXP_LOOT_Hezrul's Head|r (Hezrul Bloodmark)
-    .complete 852,1
-    .mob Hezrul Bloodmark
-step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .turnin 852 >>Turn in Hezrul Bloodmark
-    .accept 4021 >>Accept Counterattack!
-    .target Regthar Deathgate
-step
-    .goto The Barrens,44.53,28.15
-    >>Open |cRXP_PICK_Krom'zar's Banner|r. Loot |cRXP_LOOT_Piece of Krom'zar's Banner|r (Counterattack!)
-    .complete 4021,1
-step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .turnin 4021 >>Turn in Counterattack!
-    .target Regthar Deathgate
-step
-    .goto The Barrens,43.36,14.27
-    >>Open |cRXP_PICK_Sprung Trap|r. Loot |cRXP_LOOT_Trapped Game|r (Vrang's Game)
-    .complete 95507,1
+    .goto The Barrens,48.12,5.42
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    .turnin 6543 >>Turn in The Warsong Reports
+    .target Kadrak
 step
     .goto The Barrens,43.77,12.17
     >>Talk to |cRXP_FRIENDLY_Vrang Wildgore|r
@@ -817,6 +864,11 @@ step
     .turnin 95495 >>Turn in The Hermit Tanner
     .accept 95621 >>Accept Trouble in the Valley
     .target Walton
+step
+    .goto The Barrens,39.16,12.17
+    >>Kill |cRXP_ENEMY_Serena Bloodfeather|r. Loot |cRXP_LOOT_Serena's Head|r (Serena Bloodfeather)
+    .complete 876,1
+    .mob Serena Bloodfeather
 step
     .goto The Barrens,41.80,15.76
     >>Kill |cRXP_ENEMY_Corporal Adamore|r. Loot |cRXP_LOOT_Benedict's Orders|r (Trouble in the Valley)
@@ -839,38 +891,16 @@ step
     .turnin 95508 >>Turn in Unwelcome Guests
     .target Walton
 step
-    .goto The Barrens,39.16,12.17
-    >>Kill |cRXP_ENEMY_Serena Bloodfeather|r. Loot |cRXP_LOOT_Serena's Head|r (Serena Bloodfeather)
-    .complete 876,1
-    .mob Serena Bloodfeather
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .turnin 851 >>Turn in Verog the Dervish
+    .accept 852 >>Accept Hezrul Bloodmark
+    .target Regthar Deathgate
 step
-    .goto The Barrens,35.19,27.76
-    >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
-    .turnin -6523,1 >>Turn in Protect Kaya if you have it
-    .target Makaba Flathoof
-    .isOnQuest 6523
-step
-    .goto The Barrens,35.19,27.76
-    >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
-    .accept 6401 >>Accept Kaya's Alive
-    .target Makaba Flathoof
-    *Kaya's Alive: keep it, you turn it in when you go to Tammra Windfield in Stonetalon Mountains
-    *Only if you have done Protect Kaya (6523, starts in Stonetalon Mountains)
-    .isQuestTurnedIn 6523
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .turnin -1062,1 >>Turn in Goblin Invaders if you have it
-    .target Seereth Stonebreak
-    .isOnQuest 1062
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .accept 1063 >>Accept The Elder Crone
-    .target Seereth Stonebreak
-    *The Elder Crone: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
-    *Only if you have done Goblin Invaders (1062, starts in The Barrens)
-    .isQuestTurnedIn 1062
+    .goto The Barrens,46.04,41.14
+    >>Kill |cRXP_ENEMY_Hezrul Bloodmark|r. Loot |cRXP_LOOT_Hezrul's Head|r (Hezrul Bloodmark)
+    .complete 852,1
+    .mob Hezrul Bloodmark
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
@@ -905,6 +935,43 @@ step
     .complete 95774,1
     .mob Razormane Raider
 step
+    .goto The Barrens,46.83,34.66
+    >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
+    .complete 959,1
+    .mob Mad Magglish
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .turnin 852 >>Turn in Hezrul Bloodmark
+    .accept 4021 >>Accept Counterattack!
+    .target Regthar Deathgate
+step
+    .goto The Barrens,44.53,28.15
+    >>Open |cRXP_PICK_Krom'zar's Banner|r. Loot |cRXP_LOOT_Piece of Krom'zar's Banner|r (Counterattack!)
+    .complete 4021,1
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .turnin 4021 >>Turn in Counterattack!
+    .target Regthar Deathgate
+step
+    .goto The Barrens,48.25,32.24
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    .complete 1491,1
+    .mob Devouring Ectoplasm
+step
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    .turnin 876 >>Turn in Serena Bloodfeather
+    .accept 1060 >>Accept Letter to Jin'Zil
+    .target Darsok Swiftdagger
+    *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
+step
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    .turnin 95774 >>Turn in Her Name Is Olgra
+    .target Mankrik
+step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 1491 >>Turn in Smart Drinks
@@ -914,11 +981,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
     .turnin 896 >>Turn in Miner's Fortune
     .target Wharfmaster Dizzywig
-step
-    .goto The Barrens,65.32,39.24
-    >>Kill |cRXP_ENEMY_Bruuz|r (elite, bring help). Loot |cRXP_LOOT_Bruuz's Dorsal Fin|r (WANTED: Bruuz)
-    .complete 92706,1
-    .mob Bruuz
 step
     .goto The Barrens,63.09,37.61
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
@@ -930,40 +992,30 @@ step
     .turnin 863 >>Turn in The Escape
     .target Sputtervalve
 step
-    .goto The Barrens,62.70,36.30
-    >>Click |cRXP_PICK_Goblin Tome|r
-    .accept 79097 >>Accept Baxtan: On Destructive Magics
-step
-    .goto The Barrens,62.70,36.30
-    >>Open |cRXP_PICK_Goblin Tome|r. Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Baxtan: On Destructive Magics)
-    *Baxtan: On Destructive Magics: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79097,1
-step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin 92706 >>Turn in WANTED: Bruuz
-    .target Gazlowe
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
-    .turnin 95774 >>Turn in Her Name Is Olgra
-    .target Mankrik
-step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
-    .turnin 876 >>Turn in Serena Bloodfeather
-    .accept 1060 >>Accept Letter to Jin'Zil
-    .target Darsok Swiftdagger
-    *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
-step
-    .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r
-    .turnin 3281 >>Turn in Stolen Silver
-    .target Gazrog
-step
-    .goto The Barrens,51.07,29.63,0
+    .goto The Barrens,62.98,37.22,0
     >>|cRXP_WARN_The next quests are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .accept 1483 >>Accept Ziz Fizziks
+    .target Sputtervalve
+    *Ziz Fizziks: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+step
+    .goto The Barrens,52.65,29.06
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
+    .accept 97003 >>Accept Chol'aruk the Ravener
+    .target Gur'ak
+step
+    .goto The Barrens,57.53,27.06
+    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
+    .complete 97003,1
+    .mob Chol'aruk
+step
+    .goto The Barrens,52.65,29.06
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
+    .turnin 97003 >>Turn in Chol'aruk the Ravener
+    .target Gur'ak
 step
     .goto The Barrens,51.07,29.63
     >>Talk to |cRXP_FRIENDLY_Korran|r
@@ -983,49 +1035,29 @@ step
     .use 5099
     .accept 883 >>Accept Lakota'mani
 step
-    .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .accept 878 >>Accept Tribes at War
-    .target Mangletooth
-step
     .goto The Barrens,44.62,59.27
     >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r
     .accept 97250 >>Accept Wrongly Blamed, Justly Corrected
     .target Grunt Logmar
 step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .turnin 883 >>Turn in Lakota'mani
-    .accept 6382 >>Accept The Ashenvale Hunt
-    .target Jorn Skyseer
-    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
-step
-    .goto The Barrens,51.18,57.58
-    >>Kill |cRXP_ENEMY_Bristleback Geomancer|r (Tribes at War)
-    .complete 878,3
-    .mob Bristleback Geomancer
-step
-    .goto The Barrens,51.33,55.16
-    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
-    .complete 878,2
-    .mob Bristleback Thornweaver
+    .goto The Barrens,44.55,59.26
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    .accept 878 >>Accept Tribes at War
+    .target Mangletooth
 step
     .goto The Barrens,45.51,53.76
     >>Kill |cRXP_ENEMY_Bristleback Water Seeker|r (Tribes at War)
     .complete 878,1
     .mob Bristleback Water Seeker
 step
-    .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .turnin 878 >>Turn in Tribes at War
-    .accept 5052 >>Accept Blood Shards of Agamaggan
-    .target Mangletooth
-step
     .goto The Barrens,51.33,55.16
-    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
-    .complete 5052,1
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
+    .complete 878,2
     .mob Bristleback Thornweaver
-    .mob Bristleback Hunter
+step
+    .goto The Barrens,51.18,57.58
+    >>Kill |cRXP_ENEMY_Bristleback Geomancer|r (Tribes at War)
+    .complete 878,3
     .mob Bristleback Geomancer
 step
     .goto The Barrens,47.87,70.86
@@ -1088,7 +1120,8 @@ step
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .turnin 5052 >>Turn in Blood Shards of Agamaggan
+    .turnin 878 >>Turn in Tribes at War
+    .accept 5052 >>Accept Blood Shards of Agamaggan
     .target Mangletooth
 step
     .goto The Barrens,44.62,59.27
@@ -1096,86 +1129,50 @@ step
     .turnin 97250 >>Turn in Wrongly Blamed, Justly Corrected
     .target Grunt Logmar
 step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .turnin 883 >>Turn in Lakota'mani
+    .accept 6382 >>Accept The Ashenvale Hunt
+    .target Jorn Skyseer
+    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
+step
+    .goto The Barrens,51.33,55.16
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
+    .complete 5052,1
+    .mob Bristleback Thornweaver
+    .mob Bristleback Hunter
+    .mob Bristleback Geomancer
+step
     .goto The Barrens,51.07,29.63
     >>Talk to |cRXP_FRIENDLY_Korran|r
     .turnin 868 >>Turn in Egg Hunt
     .target Korran
 step
-    .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
-    .accept 97003 >>Accept Chol'aruk the Ravener
-    .target Gur'ak
+    .goto The Barrens,44.55,59.26
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    .turnin 5052 >>Turn in Blood Shards of Agamaggan
+    .target Mangletooth
 step
-    .goto The Barrens,57.53,27.06
-    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
-    .complete 97003,1
-    .mob Chol'aruk
-step
-    .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
-    .turnin 97003 >>Turn in Chol'aruk the Ravener
-    .target Gur'ak
-step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
-    .accept 1483 >>Accept Ziz Fizziks
-    .target Sputtervalve
-    *Ziz Fizziks: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
-step
-    .goto The Barrens,62.98,37.22,0
+    .goto The Barrens,44.55,59.26,0
     >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
-step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
-    .turnin -1094,1 >>Turn in Further Instructions if you have it
-    .target Sputtervalve
-    .isOnQuest 1094
-step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
-    .accept 1095 >>Accept Further Instructions
-    .target Sputtervalve
-    *Further Instructions: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
-    *Only if you have done Further Instructions (1094, starts in Stonetalon Mountains)
-    .isQuestTurnedIn 1094
-step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r or do what the quest asks there (The Glowing Shard)
-    .complete 6981,1
-    .use 10441
-    .target Sputtervalve
-    .isOnQuest 6981
-step
-    .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .accept 1221 >>Accept Blueleaf Tubers
-    .target Mebok Mizzyrix
-    *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
-step
-    .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
-    .accept 893 >>Accept Weapons of Choice
-    .target Tatternack Steelforge
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
     .accept 879 >>Accept Betrayal from Within
     .target Mangletooth
 step
-    .goto The Barrens,44.20,62.00
-    >>Kill |cRXP_ENEMY_Owatanka|r until you get |cRXP_LOOT_Owatanka's Tailspike|r, then use it to start the quest
-    .mob Owatanka
-    .collect 5102,1,884
-    .use 5102
-    .accept 884 >>Accept Owatanka
+    .goto The Barrens,45.10,57.68
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    .accept 893 >>Accept Weapons of Choice
+    .target Tatternack Steelforge
 step
-    .goto The Barrens,42.00,70.00
-    >>Kill |cRXP_ENEMY_Silithid Harvester|r until you get |cRXP_LOOT_Harvester's Head|r, then use it to start the quest
-    .mob Silithid Harvester
-    .collect 5138,1,897
-    .use 5138
-    .accept 897 >>Accept The Harvester
+    .goto The Barrens,46.00,70.00
+    >>Kill |cRXP_ENEMY_Aean Swiftriver|r until you get |cRXP_LOOT_Runed Scroll|r, then use it to start the quest
+    .mob Aean Swiftriver
+    .collect 10621,1,3513
+    .use 10621
+    .accept 3513 >>Accept The Runed Scroll
 step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
@@ -1245,12 +1242,19 @@ step
     .turnin 849 >>Turn in Revenge of Gann
     .target Gann Stonespire
 step
-    .goto The Barrens,46.00,70.00
-    >>Kill |cRXP_ENEMY_Aean Swiftriver|r until you get |cRXP_LOOT_Runed Scroll|r, then use it to start the quest
-    .mob Aean Swiftriver
-    .collect 10621,1,3513
-    .use 10621
-    .accept 3513 >>Accept The Runed Scroll
+    .goto The Barrens,42.00,70.00
+    >>Kill |cRXP_ENEMY_Silithid Harvester|r until you get |cRXP_LOOT_Harvester's Head|r, then use it to start the quest
+    .mob Silithid Harvester
+    .collect 5138,1,897
+    .use 5138
+    .accept 897 >>Accept The Harvester
+step
+    .goto The Barrens,44.20,62.00
+    >>Kill |cRXP_ENEMY_Owatanka|r until you get |cRXP_LOOT_Owatanka's Tailspike|r, then use it to start the quest
+    .mob Owatanka
+    .collect 5102,1,884
+    .use 5102
+    .accept 884 >>Accept Owatanka
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
@@ -1261,8 +1265,8 @@ step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
     .turnin 884 >>Turn in Owatanka
-    .turnin 885 >>Turn in Washte Pawne
     .turnin 897 >>Turn in The Harvester
+    .turnin 885 >>Turn in Washte Pawne
     .accept 874 >>Accept Mahren Skyseer
     .target Jorn Skyseer
 step
@@ -1286,6 +1290,33 @@ step
     >>Talk to |cRXP_FRIENDLY_Mahren Skyseer|r
     .turnin 873 >>Turn in Isha Awak
     .target Mahren Skyseer
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .turnin -1094,1 >>Turn in Further Instructions if you have it
+    .target Sputtervalve
+    .isOnQuest 1094
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    .accept 1095 >>Accept Further Instructions
+    .target Sputtervalve
+    *Further Instructions: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+    *Only if you have done Further Instructions (1094, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 1094
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r or do what the quest asks there (The Glowing Shard)
+    .complete 6981,1
+    .use 10441
+    .target Sputtervalve
+    .isOnQuest 6981
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1221 >>Accept Blueleaf Tubers
+    .target Mebok Mizzyrix
+    *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
 step
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
@@ -1319,10 +1350,67 @@ step
     .accept 3514 >>Accept Horde Presence
     .target Kadrak
 step
+    .goto Stonetalon Mountains,29.71,16.91
+    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). The quest gives you an item for this (Horde Presence)
+    .complete 3514,1
+    .use 10622
+    .mob Rynthariel the Keymaster
+step
+    .goto The Barrens,48.12,5.42
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    .turnin 3514 >>Turn in Horde Presence
+    .target Kadrak
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .turnin -1361,1 >>Turn in Regthar Deathgate if you have it
+    .accept 1362 >>Accept The Kolkar of Desolace
+    .target Regthar Deathgate
+    *The Kolkar of Desolace: keep it, you turn it in when you go to Felgur Twocuts in Desolace
+step
+    .goto The Barrens,51.07,29.63
+    >>Talk to |cRXP_FRIENDLY_Korran|r
+    .turnin -1148,1 >>Turn in Parts of the Swarm if you have it
+    .accept 1145 >>Accept The Swarm Grows
+    .target Korran
+    *The Swarm Grows: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
+step
+    .goto The Barrens,51.07,29.63
+    >>Talk to |cRXP_FRIENDLY_Korran|r
+    .accept 1184 >>Accept Parts of the Swarm
+    .target Korran
+    *Parts of the Swarm: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
+    *Only if you have done Parts of the Swarm (1148, starts in Thousand Needles)
+    .isQuestTurnedIn 1148
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
+    .target Gazlowe
+    .isOnQuest 1178
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin -1270,1 >>Turn in Stinky's Escape if you have it
+    .target Mebok Mizzyrix
+    .isOnQuest 1270
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
+    .target Wharfmaster Dizzywig
+    .isOnQuest 1111
+step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
     .accept 1153 >>Accept A New Ore Sample
     .target Tatternack Steelforge
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .accept 1130 >>Accept Melor Sends Word
+    .target Jorn Skyseer
+    *Melor Sends Word: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
 step
     .goto The Barrens,48.97,86.31
     >>Talk to |cRXP_FRIENDLY_Feegly the Exiled|r
@@ -1362,105 +1450,12 @@ step
     .turnin 6626 >>Turn in A Host of Evil
     .target Myriam Moonsinger
 step
-    .goto The Barrens,48.40,95.40
-    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
-    *An Unholy Alliance: keep it, you turn it in when you go to Varimathras in Undercity
-    .complete 6521,1
-    .mob Ambassador Malcin
-    .isOnQuest 6521
-step
-    .goto Thousand Needles,11.85,21.31
-    >>Kill |cRXP_ENEMY_Gravelsnout Digger|r or |cRXP_ENEMY_Gravelsnout Surveyor|r. Loot |cRXP_LOOT_Unrefined Ore Sample|r (A New Ore Sample)
+    .goto Thousand Needles,55.62,50.45
+    >>Kill |cRXP_ENEMY_Gibblesnik|r. Loot |cRXP_LOOT_Unrefined Ore Sample|r (A New Ore Sample)
     .complete 1153,1
-    .mob Gravelsnout Digger
-    .mob Gravelsnout Surveyor
-step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .accept 1130 >>Accept Melor Sends Word
-    .target Jorn Skyseer
-    *Melor Sends Word: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
+    .mob Gibblesnik
 step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
     .turnin 1153 >>Turn in A New Ore Sample
     .target Tatternack Steelforge
-step
-    .goto Stonetalon Mountains,53.35,72.63
-    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
-    .complete 1069,1
-step
-    .goto Stonetalon Mountains,29.71,16.91
-    >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). The quest gives you an item for this (Horde Presence)
-    .complete 3514,1
-    .use 10622
-    .mob Rynthariel the Keymaster
-step
-    .goto Ashenvale,12.22,34.22
-    >>Get |cRXP_LOOT_Warsong Runner Update|r from |cRXP_FRIENDLY_Warsong Runner|r. You may have to buy it or do something for it (The Warsong Reports)
-    .complete 6543,2
-    .target Warsong Runner
-step
-    .goto Ashenvale,81.83,53.51
-    >>Get |cRXP_LOOT_Warsong Outrider Update|r from |cRXP_FRIENDLY_Warsong Outrider|r. You may have to buy it or do something for it (The Warsong Reports)
-    .complete 6543,3
-    .target Warsong Outrider
-step
-    .goto Ashenvale,71.05,68.36
-    >>Get |cRXP_LOOT_Warsong Scout Update|r from |cRXP_FRIENDLY_Warsong Scout|r. You may have to buy it or do something for it (The Warsong Reports)
-    .complete 6543,1
-    .target Warsong Scout
-step
-    .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
-    .turnin 3514 >>Turn in Horde Presence
-    .turnin 6543 >>Turn in The Warsong Reports
-    .target Kadrak
-step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .turnin -1361,1 >>Turn in Regthar Deathgate if you have it
-    .accept 1362 >>Accept The Kolkar of Desolace
-    .target Regthar Deathgate
-    *The Kolkar of Desolace: keep it, you turn it in when you go to Felgur Twocuts in Desolace
-step
-    .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r
-    .turnin -1148,1 >>Turn in Parts of the Swarm if you have it
-    .accept 1145 >>Accept The Swarm Grows
-    .target Korran
-    *The Swarm Grows: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
-step
-    .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r
-    .accept 1184 >>Accept Parts of the Swarm
-    .target Korran
-    *Parts of the Swarm: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
-    *Only if you have done Parts of the Swarm (1148, starts in Thousand Needles)
-    .isQuestTurnedIn 1148
-step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
-    .target Gazlowe
-    .isOnQuest 1178
-step
-    .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .turnin -1270,1 >>Turn in Stinky's Escape if you have it
-    .turnin 1069 >>Turn in Deepmoss Spider Eggs
-    .target Mebok Mizzyrix
-step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
-    .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
-    .target Wharfmaster Dizzywig
-    .isOnQuest 1111
-step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
-    .accept 1112 >>Accept Parts for Kravel
-    .target Wharfmaster Dizzywig
-    *Parts for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
-    *Only if you have done Wharfmaster Dizzywig (1111, starts in Thousand Needles)
-    .isQuestTurnedIn 1111

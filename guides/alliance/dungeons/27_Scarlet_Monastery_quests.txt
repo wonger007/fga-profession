@@ -7,7 +7,7 @@
 #displayname Scarlet Monastery (from level 27)
 
 step
-    .goto Silverpine Forest,47.12,70.99,0
+    .goto Desolace,66.52,7.91,0
     >>|cRXP_WARN_The quests for Scarlet Monastery open between level 27 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step << Rogue
@@ -92,16 +92,6 @@ step << Rogue
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
-step << Rogue
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
-    .complete 78676,1
-step << Mage
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
-    .complete 1951,1
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
@@ -121,6 +111,16 @@ step
     .mob Scarlet Commander Mograine
     .mob Herod
     .mob Houndmaster Loksey
+step << Mage
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
+    .complete 1951,1
+step << Rogue
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
+    .complete 78676,1
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r

@@ -119,22 +119,10 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
-    .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
     .accept 98969 >>Accept The Eyes of the Spire << Warrior/Shaman/Warlock
+    .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
     .target Loren Ravenlock
-step << Paladin/Priest/Rogue
-    .goto Tanaris,66.99,22.36,0
-    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
-    .complete 98974,1
-step << Druid/Hunter/Mage
-    .goto Tanaris,66.99,22.36,0
-    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
-    .complete 98970,3
-step << Shaman/Warlock/Warrior
-    .goto Tanaris,66.99,22.36,0
-    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
-    .complete 98969,1
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -168,33 +156,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Ragged John|r
     .accept 4866 >>Accept Mother's Milk
     .target Ragged John
-step << Paladin/Priest/Rogue
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
-    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
-    .complete 98974,3
-    .complete 98974,2
-    .mob General Drakkisath
-    .mob Warchief Rend Blackhand
-step << Druid/Hunter/Mage
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
-    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
-    .complete 98970,2
-    .complete 98970,1
-    .mob General Drakkisath
-    .mob Warchief Rend Blackhand
-step << Shaman/Warlock/Warrior
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
-    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
-    .complete 98969,3
-    .complete 98969,2
-    .mob General Drakkisath
-    .mob Warchief Rend Blackhand
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
@@ -302,6 +263,39 @@ step
     .turnin 4982 >>Turn in Bijou's Belongings
     .accept 4983 >>Accept Bijou's Reconnaissance Report
     .target Bijou
+step << Shaman/Warlock/Warrior
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
+    .complete 98969,1
+    .complete 98969,2
+    .complete 98969,3
+    .mob Warchief Rend Blackhand
+    .mob General Drakkisath
+step << Druid/Hunter/Mage
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
+    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
+    .complete 98970,1
+    .complete 98970,2
+    .complete 98970,3
+    .mob Warchief Rend Blackhand
+    .mob General Drakkisath
+step << Paladin/Priest/Rogue
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
+    >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
+    .complete 98974,1
+    .complete 98974,2
+    .complete 98974,3
+    .mob Warchief Rend Blackhand
+    .mob General Drakkisath
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -350,13 +344,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
     .turnin 4768 >>Turn in The Darkstone Tablet
     .target Shadowmage Vivian Lagrave
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
-    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
-    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
-    .target Loren Ravenlock
 step
     .goto Dustwallow Marsh,56.37,87.83
     >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
@@ -558,3 +545,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Rexxar|r
     .turnin 6602 >>Turn in Blood of the Black Dragon Champion
     .target Rexxar
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
+    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
+    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
+    .target Loren Ravenlock

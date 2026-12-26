@@ -7,7 +7,7 @@
 #displayname Blackmaw Hold (from level 47)
 
 step
-    .goto Tirisfal Glades,17.58,67.60,0
+    .goto Azshara,42.40,42.62,0
     >>|cRXP_WARN_The quests for Blackmaw Hold open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
     +Start collecting the quests
 step << Paladin
@@ -143,12 +143,6 @@ step
     .collect 249698,1,92070
     .use 249698
     .accept 92070 >>Accept A Lost Memento
-step << Paladin
-    .goto Azshara,38.58,33.22
-    >>|cRXP_WARN_Enter Blackmaw Hold with a group|r
-    >>Kill |cRXP_ENEMY_Elder Shaman Bloodmane|r. Loot |cRXP_LOOT_Reliquary of Tyr|r (The Reliquary of Tyr)
-    .complete 99187,1
-    .mob Elder Shaman Bloodmane
 step
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Enter Blackmaw Hold with a group|r
@@ -176,6 +170,12 @@ step
     .mob Impaan the Imprisoner
     .mob Legashi Subjugator
     .mob Legashi Summoner
+    .mob Elder Shaman Bloodmane
+step << Paladin
+    .goto Azshara,38.58,33.22
+    >>|cRXP_WARN_Still inside Blackmaw Hold|r
+    >>Kill |cRXP_ENEMY_Elder Shaman Bloodmane|r. Loot |cRXP_LOOT_Reliquary of Tyr|r (The Reliquary of Tyr)
+    .complete 99187,1
     .mob Elder Shaman Bloodmane
 step
     .goto Azshara,41.31,20.10

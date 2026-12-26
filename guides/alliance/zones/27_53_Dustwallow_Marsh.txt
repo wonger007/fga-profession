@@ -5,7 +5,7 @@
 << Alliance
 #name 27-53 Dustwallow Marsh (A)
 #displayname 27-53 Dustwallow Marsh
-#next 49-55 Un'Goro Crater (A)
+#next 40-51 The Hinterlands (A)
 
 step
     .goto Dustwallow Marsh,31.11,66.14,0
@@ -91,6 +91,13 @@ step
     .accept 1206 >>Accept Jarl Needs Eyes
     .target "Swamp Eye" Jarl
 step
+    .goto Thousand Needles,11.15,34.55
+    >>Kill |cRXP_ENEMY_Highperch Wyvern|r, |cRXP_ENEMY_Highperch Consort|r or |cRXP_ENEMY_Highperch Patriarch|r. Loot |cRXP_LOOT_Highperch Venom Sac|r (Highperch Venom)
+    .complete 1135,1
+    .mob Highperch Wyvern
+    .mob Highperch Consort
+    .mob Highperch Patriarch
+step
     .goto Dustwallow Marsh,29.63,48.62
     >>Click |cRXP_PICK_Black Shield|r
     .accept 1253 >>Accept The Black Shield
@@ -126,12 +133,23 @@ step
     .complete 1265,1
     .isOnQuest 1265
 step
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
+    .turnin 1135 >>Turn in Highperch Venom
+    .target Fiora Longears
+step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .turnin 1284 >>Turn in Suspicious Hoofprints
     .turnin 1253 >>Turn in The Black Shield
     .accept 1319 >>Accept The Black Shield
     .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .turnin 1265 >>Turn in The Missing Diplomat
+    .target Archmage Tervosh
+    .isOnQuest 1265
 step
     .goto Dustwallow Marsh,64.75,50.43
     >>Talk to |cRXP_FRIENDLY_Caz Twosprocket|r
@@ -144,21 +162,9 @@ step
     .turnin 1320 >>Turn in The Black Shield
     .target Captain Garran Vimes
 step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .turnin 1265 >>Turn in The Missing Diplomat
-    .target Archmage Tervosh
-    .isOnQuest 1265
-step
-    .goto Dustwallow Marsh,66.42,49.26,0
+    .goto Dustwallow Marsh,66.34,45.47,0
     >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
     .xp 33
-step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .accept 1266 >>Accept The Missing Diplomat
-    .target Archmage Tervosh
-    .isQuestTurnedIn 1265
 step
     .goto Dustwallow Marsh,66.34,45.47
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
@@ -166,11 +172,18 @@ step
     .accept 1204 >>Accept Mudrock Soup and Bugs
     .target Morgan Stern
 step
-    .goto Dustwallow Marsh,53.00,43.60
-    >>Kill |cRXP_ENEMY_Mudrock Burrower|r or |cRXP_ENEMY_Mudrock Snapjaw|r. Loot |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .accept 1266 >>Accept The Missing Diplomat
+    .target Archmage Tervosh
+    .isQuestTurnedIn 1265
+step
+    .goto Dustwallow Marsh,59.40,53.20
+    >>Kill |cRXP_ENEMY_Mudrock Snapjaw|r, |cRXP_ENEMY_Mudrock Borer|r or |cRXP_ENEMY_Mudrock Burrower|r. Loot |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
     .complete 1204,1
-    .mob Mudrock Burrower
     .mob Mudrock Snapjaw
+    .mob Mudrock Borer
+    .mob Mudrock Burrower
 step
     .goto Dustwallow Marsh,35.15,38.26
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
@@ -248,6 +261,16 @@ step
     >>Click |cRXP_PICK_Theramore Guard Badge|r
     .accept 1252 >>Accept Lieutenant Paval Reethe
 step
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .accept 98233 >>Accept Sword in the Slime
+    .target Guard Jameson
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .accept 1258 >>Accept ... and Bugs
+    .target Morgan Stern
+step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .turnin 1252 >>Turn in Lieutenant Paval Reethe
@@ -266,15 +289,10 @@ step
     .accept 1286 >>Accept The Deserters
     .target Captain Garran Vimes
 step
-    .goto Dustwallow Marsh,66.34,45.47
-    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
-    .accept 1258 >>Accept ... and Bugs
-    .target Morgan Stern
-step
-    .goto Dustwallow Marsh,65.50,45.39
-    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
-    .accept 98233 >>Accept Sword in the Slime
-    .target Guard Jameson
+    .goto Dustwallow Marsh,51.81,54.62
+    >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
+    .complete 98233,1
+    .mob Corrosive Swamp Ooze
 step
     .goto Dustwallow Marsh,36.09,54.31
     >>Talk to |cRXP_FRIENDLY_Balos Jacken|r
@@ -282,20 +300,15 @@ step
     .accept 1287 >>Accept The Deserters
     .target Balos Jacken
 step
-    .goto Dustwallow Marsh,51.81,54.62
-    >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
-    .complete 98233,1
-    .mob Corrosive Swamp Ooze
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .turnin 98233 >>Turn in Sword in the Slime
+    .target Guard Jameson
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .turnin 1287 >>Turn in The Deserters
     .target Captain Garran Vimes
-step
-    .goto Dustwallow Marsh,65.50,45.39
-    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
-    .turnin 98233 >>Turn in Sword in the Slime
-    .target Guard Jameson
 step
     .goto Dustwallow Marsh,46.06,57.09,0
     >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
@@ -315,25 +328,25 @@ step
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .accept 98205 >>Accept Whelps are the Worst!
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
+    .accept 98205 >>Accept Whelps are the Worst!
     .target Drazzit Dripvalve
 step
-    .goto Dustwallow Marsh,43.17,76.10
-    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
+    .goto Dustwallow Marsh,44.40,78.80
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    .complete 98205,1
+    .complete 98205,2
+    .mob Searing Hatchling
+    .mob Searing Whelp
 step
     .goto Dustwallow Marsh,45.90,76.97
     >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
     .complete 98231,1
 step
-    .goto Dustwallow Marsh,44.80,79.00
-    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
-    .complete 98205,2
-    .complete 98205,1
-    .mob Searing Whelp
-    .mob Searing Hatchling
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
@@ -358,17 +371,6 @@ step
     *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
     .isQuestTurnedIn 625
 step
-    .goto Thousand Needles,16.21,41.61,0
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
-step
-    .goto Thousand Needles,16.21,41.61
-    >>Kill |cRXP_ENEMY_Highperch Wyvern|r, |cRXP_ENEMY_Highperch Consort|r or |cRXP_ENEMY_Heartrazor|r (elite, bring help). Loot |cRXP_LOOT_Highperch Venom Sac|r (Highperch Venom)
-    .complete 1135,1
-    .mob Highperch Wyvern
-    .mob Highperch Consort
-    .mob Heartrazor
-step
     .goto Swamp of Sorrows,91.20,89.80
     >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
     .complete 1258,1
@@ -380,10 +382,9 @@ step
     .turnin 1258 >>Turn in ... and Bugs
     .target Morgan Stern
 step
-    .goto Dustwallow Marsh,66.46,45.15
-    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
-    .turnin 1135 >>Turn in Highperch Venom
-    .target Fiora Longears
+    .goto Dustwallow Marsh,66.21,45.08,0
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
 step
     .goto Dustwallow Marsh,66.21,45.08
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r or do what the quest asks there (Our Man in Theramore)

@@ -5,7 +5,7 @@
 << Horde
 #name 01-13 Zephras Isle (H)
 #displayname 1-13 Zephras Isle
-#next 10-32 The Barrens (H)
+#next 09-24 Silverpine Forest (H)
 
 step
     .goto 2521,42.82,23.35
@@ -19,11 +19,6 @@ step
     .accept 92464 >>Accept Elemental Unrest
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
-step << Skyborne
-    .goto 2521,42.61,24.38
-    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r
-    .accept 92598 >>Accept The Gift of Skysight << Skyborne
-    .target Ventaari Brightwish
 step
     .goto 2521,43.44,24.79
     >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
@@ -43,6 +38,11 @@ step
     .turnin 92462 >>Turn in Infestation Investigation
     .accept 92463 >>Accept The Cirrusfly Queen
     .target Elatrell Featherlight
+step << Skyborne
+    .goto 2521,42.61,24.38
+    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r
+    .accept 92598 >>Accept The Gift of Skysight << Skyborne
+    .target Ventaari Brightwish
 step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
@@ -149,8 +149,8 @@ step
 step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
-    .turnin 92474 >>Turn in Falling With Style << Skyborne
     .turnin 92469 >>Turn in Return to Rorian
+    .turnin 92474 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
 step
     .goto 2521,42.05,23.49,0

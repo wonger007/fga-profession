@@ -7,7 +7,7 @@
 #displayname Uldaman (from level 30)
 
 step
-    .goto Dustwallow Marsh,46.06,57.09,0
+    .goto Badlands,51.22,76.78,0
     >>|cRXP_WARN_The quests for Uldaman open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Silver Bar for Lore for a Price
     +Start collecting the quests
@@ -214,12 +214,6 @@ step
     .turnin 762 >>Turn in An Ambassador of Evil
     .accept 1139 >>Accept The Lost Tablets of Will
     .target Advisor Belgrum
-step << Mage
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Enter Uldaman with a group|r
-    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
-    .complete 1956,1
-    .mob Obsidian Sentinel
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
@@ -289,6 +283,12 @@ step
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
     .mob Shadowforge Digger
+step << Mage
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
+    .complete 1956,1
+    .mob Obsidian Sentinel
 step
     .goto Badlands,35.52,16.36
     >>Open |cRXP_PICK_Carved Stone Urn|r. Loot |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)

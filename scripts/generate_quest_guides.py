@@ -92,12 +92,14 @@ NEIGHBOURS |= {city: zone for zone, city in NEIGHBOURS.items()}
 BLACKROCK_MOUNTAIN, BLACKROCK_DOOR = 10074, (51, 34.80, 85.30)  # the inside of the mountain has no map of its own
 TRADE_GOODS, QUEST_ITEM = 7, 12  # item classes
 CRAFTED = 64  # item flag
+SOURCES = ("npcDrops", "objectDrops", "vendors")
 RANDOM = 15  # an object with this many kinds of loot is a chest found anywhere
 FRIENDLY_TO_ALL, YELLOW = 35, {7, 189}  # NPC factions: helpers and quest props; wild animals
 OFF_CONTINENT = 6000  # yards a trip to another continent counts as
 BY_THE_DOOR = 1000  # yards: caves and camps that belong to a dungeon
 BORDER = 200  # extra yards for every change of zone: walls and lakes make it longer than the straight line
 SAME_CAMP = 250  # yards between two spots with the same mobs that count as one
+PUT_OFF = 6  # levels a trip out of the zone may wait
 INSIDE = 400  # yards from a dungeon's door to its inside
 STOP = 35  # yards each separate stop costs, so stops close together are done together
 
@@ -136,9 +138,11 @@ ESCORTS = {452, 1560, 4966, 5944}
 USE_ON = {2118, 4506, 5561, 6124, 6129, 6661, 9051}
 GIVEN = {8523}  # items the quest hands over although the data doesn't say so: the Field Testing Kit
 NEUTRAL_LEADERS = {"Ayessa Dawnsinger", "Elaadrin Evengale"}  # both sides talk to them on Zephras Isle
-NOT_FOR_US = re.compile(r"<NYI>|<TXT>|\[PH\]|DEPRECATED|UNUSED|^Field of Honor: Week ")  # unfinished and weekly quests
+NOT_FOR_US = re.compile(r"<NYI>|<TXT>|\[PH\]|DEPRECATED|UNUSED|^Field of Honor: Week |^The Battle for Darkspear Islands")  # unfinished and weekly quests
 RAIDS = {1977, 2159, 2677, 2717, 3428, 3429, 3456, 16597, 16871, 16074, 16236, 3457, 3606}
-BATTLEGROUNDS = {2597, 3277, 3358}
+BATTLEGROUNDS = {2597, 3277, 3358, 16606}
+# The Horde's way to Onyxia: in the guide of Blackrock Spire, where it starts and ends, not in a zone's.
+ATTUNEMENT = {*range(6566, 6571), *range(6582, 6586), 6601, 6602}
 RACE_TAGS = {
     "Alliance": {1: "Human", 4: "Dwarf", 8: "NightElf", 64: "Gnome", 1 << 32: "Skyborne"},
     "Horde": {2: "Orc", 16: "Undead", 32: "Tauren", 128: "Troll", 1 << 33: "Skyborne"},
@@ -428,6 +432,9 @@ class World:
             add("object", named([obj(row.get(1))]), "use")
         for row in (objectives.get(3) or {}).values():
             item = self.items.get(row.get(1), {})
+            if not any(item.get(k) for k in SOURCES) and not self._crafted(item):  # it is in something else
+                for box in ids(item.get("itemDrops")):
+                    item = {k: v for k, v in self.items.get(box, {}).items() if k in SOURCES} | item
             made = item.get("class") == TRADE_GOODS or (item.get("class") == 0 and self._crafted(item))
             holders = ids(item.get("objectDrops"))
             if made or item.get("npcDrops") or item.get("vendors"):
@@ -442,7 +449,8 @@ class World:
                 "ask": named([npc(i) for i in friends or self._rewarders(q, item)]),
             }
             verb, far = self._nearest_source(q, sources)
-            if x.get("sourceItemId") == row.get(1) or row.get(1) in GIVEN:
+            given = {self.quests[p].get("sourceItemId") for alternatives in self.prereqs(q) for p in alternatives}
+            if row.get(1) in GIVEN | given | {x.get("sourceItemId")} and (x.get("sourceItemId") == row.get(1) or not verb):
                 add("item", [], "have", item.get("name"))
             elif (made and (not verb or far or (verb == "loot" and item["class"] == 0))) or (not verb and self._crafted(item)):
                 add("item", [], "bring", item.get("name"))
@@ -452,7 +460,8 @@ class World:
                 add("item", sources.get(verb, []), verb or "get", item.get("name"))
         for row in (objectives.get(5) or {}).values():
             mobs = ids(row.get(1))
-            peaceful = mobs and all(self._approach(i) == "talk" for i in mobs)
+            ours = any(self.npcs.get(i, {}).get("friendlyToFaction") == self.faction[0] for i in mobs)
+            peaceful = mobs and all(self._approach(i) == "talk" or (ours and self._approach(i) == "use") for i in mobs)
             add("kill", named([npc(i) for i in mobs]), "use" if peaceful or q in USE_ON else "kill")
         for row in (objectives.get(6) or {}).values():
             add("spell", [], "cast")
@@ -480,8 +489,10 @@ class World:
         sort = x.get("zoneOrSort") or 0
         home = self.area(sort) if sort > 0 else 0
         placed = [row for row in rows if row["points"]]
-        if sort <= 0:  # a class quest: where its other parts are done
-            areas = {p[1] for row in placed for p in row["points"]}
+        areas = {p[1] for row in placed for p in row["points"]}
+        if sort > 0 and home not in DUNGEONS and len(areas) == 1 and areas <= DUNGEONS.keys():
+            home = min(areas)  # filed elsewhere, but all that is known of it is in one dungeon
+        elif sort <= 0:  # a class quest: where its other parts are done
             ends = {g[2] for g in self.givers(q, "finishedBy")}
             home = next((a for a in (areas, ends) if len(a) == 1 and a <= DUNGEONS.keys()), {0}).copy().pop()
         if home in DUNGEONS and not extra and all(all(p[2] is None for p in row["points"]) for row in placed):
@@ -607,9 +618,12 @@ class World:
                 row = self.items.get(item, {})
                 for kind, key in (("npc", "npcDrops"), ("object", "objectDrops")):
                     for eid in ids(row.get(key)):
+                        boss = kind == "npc" and self.npcs.get(eid, {}).get("rank")
+                        if boss and row.get("objectDrops"):
+                            continue
                         name = (self.npcs if kind == "npc" else self.objects).get(eid, {}).get("name")
                         for place in self.spawns(kind, eid):
-                            friend = kind == "npc" and self._approach(eid) == "talk"
+                            friend = kind == "npc" and not boss and self._approach(eid) == "talk"
                             out.append(("drop-friend" if friend else "drop-" + kind, name, *place, item))
             home = self.area(self.quests[q].get("zoneOrSort") or 0)
             for item in ids(table.get(3))[:1] if not out else ():
@@ -717,7 +731,7 @@ def improve(order: list[int], nodes: list[Node], after: list[set[int]], start: N
     where_is.append(len(spots))
 
     improved, rounds = True, 0
-    while improved and rounds < 12:
+    while improved and rounds < 100:
         improved = False
         rounds += 1
         for size in (1, 2, 3, 4):
@@ -871,7 +885,8 @@ def fit_in(order: list[int], placed: list[int], nodes: list[Node], after: list[s
             prv = some[order[at - 1]] if at else start
             nxt = some[order[at]] if at < len(order) else None
             costs.append((leg(prv, some[k]) + leg(some[k], nxt) - leg(prv, nxt), at))
-        order.insert(min(costs)[1], k)
+        # At the same cost, later: after what everybody does at that spot, and after everybody has gone in.
+        order.insert(min(costs, key=lambda c: (round(c[0]), -c[1]))[1], k)
     for _ in range(4):
         order = improve(order, some, rules, start, fixed)
         if not relocate(order, some, fixed):
@@ -1268,11 +1283,11 @@ class Guide:
                     self.after[i].add(j)
 
     def _stages(self) -> None:
-        """Split the guide into level bands. A band starts once the band before is finished, except for quests that
-        hang on a trip out of the zone, which wait for that trip instead of holding everyone up."""
+        """Split the guide into level bands. A band starts once the band before is finished, except that a trip out of
+        the zone, and what hangs on it, may be put off to the next band if that is only a few levels later."""
         order = self._topological()
         level = [n.level for n in self.nodes]
-        away = [bool(n.at) and n.at[0] != self.home and not self.dungeon for n in self.nodes]
+        away = [bool(n.at) and n.at[0] != self.home for n in self.nodes]
         for i in order:
             for j in self.after[i]:
                 level[j] = max(level[j], level[i])
@@ -1309,8 +1324,12 @@ class Guide:
                 if stage[i] >= k:
                     if stage[i] == k:
                         self.after[check].add(i)
-                elif stage[i] == k - 1 and not away[i]:
-                    self.after[i].add(check)
+                elif stage[i] == k - 1:
+                    starts = [self.low, *bounds]
+                    if not away[i] or starts[k] - starts[k - 1] > PUT_OFF:
+                        self.after[i].add(check)
+                    elif k < len(checks):
+                        self.after[i].add(checks[k])
 
 
 # --- text -----------------------------------------------------------------------------------------------------------
@@ -1436,6 +1455,8 @@ class Writer:
         if a.at[3][0].startswith("drop") or b.at[3][0].startswith("drop"):
             return False
         if "O" in (a.kind, b.kind):
+            if self.tags(a.quest) != self.tags(b.quest):
+                return False  # a step with "if you have it" for all would show to those who can do neither
             return a.kind == b.kind or (a if b.kind == "O" else b).quest not in self.g.outside
         return a.quest not in self.g.outside and b.quest not in self.g.outside
 
@@ -1659,7 +1680,7 @@ def level_range(w: World, quests: set[int]) -> tuple[int, int]:
 def zone_plan(w: World) -> dict[int, dict]:
     homes = collections.defaultdict(set)
     for q in w.usable:
-        if (w.quests[q].get("zoneOrSort") or 0) < 0 and not w.dungeon_chain.get(q):
+        if q in ATTUNEMENT or ((w.quests[q].get("zoneOrSort") or 0) < 0 and not w.dungeon_chain.get(q)):
             continue  # class quests have their own places; only those that lead to a dungeon stay
         if w.quests[q].get("requiredClasses") and w.quests[q]["requiredClasses"] & 1503 != 1503:
             continue
@@ -1721,13 +1742,14 @@ def zone_guide(w: World, zone: int, quests: set[int]) -> tuple[Guide, list[int]]
     guide.brought &= guide.quests
     for q in sorted(guide.brought):  # what follows a quest the player may not have, they may not get either
         guide.outside.setdefault(q, [])
+    later = {q for q in guide.quests if w.inside(q)}  # turned in after the dungeon, so what follows has to wait
     grown = True
     while grown:
         grown = False
         for q in sorted(guide.quests - guide.outside.keys()):
             for alternatives in w.prereqs(q):
                 inside = [p for p in alternatives if p in guide.quests]
-                if inside and all(p in guide.outside for p in inside):
+                if inside and all(p in guide.outside or p in later for p in inside):
                     guide.outside[q] = [inside]
                     grown = True
                     break
@@ -1738,6 +1760,9 @@ def zone_guide(w: World, zone: int, quests: set[int]) -> tuple[Guide, list[int]]
                 if w._same_people(p, q) and not w.dungeon_of.get(p) and (not class_quest(w, p) or class_quest(w, q)):
                     guide.arriving.add(p)
                     guide.lead_ins.setdefault(p, set()).add(q)
+    for p, opened in guide.lead_ins.items():
+        if not w.tags(p) and all(w.tags(q) for q in opened):  # only of use to who can take the next one
+            guide.audience[p] = tuple(sorted({t for q in opened for t in w.tags(q)}))
     # quests kept from other zones, where the route passes the one who takes them anyway
     stops = {
         g[:5] for q in guide.quests for field in ("startedBy", "finishedBy") for g in w.givers(q, field)[:1] if g[2] in near
@@ -1841,7 +1866,8 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     """What level the dungeon's own quests need, so nobody runs it before all of them are open."""
     own = [q for q in guide.quests if w.dungeon_of.get(q) == guide.dungeon]
     levels = sorted(max(w.quests[q].get("requiredLevel") or 1, (w.quests[q].get("questLevel") or 1) - 8) for q in own)
-    first = next((guide.nodes[i].at for i in order if guide.nodes[i].at), None)
+    spots = [guide.nodes[i] for i in order if guide.nodes[i].at]
+    first = next((n.at for n in [n for n in spots if not guide.tags(n.quest)] + spots), None)
     bring = [
         f"*Bring {clean(goal['item'])} for {clean(w.quests[q]['name'])}"
         for q in sorted(guide.quests) for goal in w.goals(q) if goal["verb"] == "bring" and not w.tags(q)
@@ -1922,6 +1948,12 @@ def away(a: int, b: int) -> float:
     return math.dist(world_xy(a, 50, 50)[1:], world_xy(b, 50, 50)[1:])
 
 
+def leaving(w: World, quests: set[int]) -> int:
+    """The level most of a zone's quests are done at; the last few are for later visits."""
+    levels = sorted((w.quests[q].get("questLevel") or 1) for q in quests if not w.dungeon_of.get(q)) or [MAX_LEVEL]
+    return min(MAX_LEVEL, levels[len(levels) * 3 // 4])
+
+
 def gap(levels: float) -> float:
     """Starting a zone a bit late costs little; starting it too early costs more."""
     return levels if levels > 0 else -levels * 0.7
@@ -1931,11 +1963,11 @@ def plan_next(plans: dict[int, dict]) -> dict[int, int]:
     """The zone to go to next: it starts about where this one ends, and it's close by."""
     out = {}
     for zone, plan in plans.items():
-        low, high = plan["range"]
+        low, end = plan["range"][0], plan["end"]
         options = [
-            (gap(p["range"][0] - (high - 2)) + (away(z, zone) / 900 if ZONES[z][2] == ZONES[zone][2] else 6), z)
+            (max(0, 25 - len(p["quests"])) / 5 + gap(p["range"][0] - (end - 2)) + (away(z, zone) / 900 if ZONES[z][2] == ZONES[zone][2] else 6), z)
             for z, p in plans.items()
-            if z != zone and z not in CITIES and p["range"][0] > low and p["range"][1] > high
+            if z != zone and z not in CITIES and p["range"][0] > low and p["end"] > end
         ]
         if options:
             out[zone] = min(options)[1]
@@ -1976,6 +2008,7 @@ def main() -> int:
         plans = zone_plan(w)
         for zone, plan in plans.items():
             low, high = plan["range"] = level_range(w, plan["quests"])
+            plan["end"] = leaving(w, plan["quests"])
             plan["name"] = f"{low:02d}-{high:02d} {ZONES[zone][0]} ({letter})"
         onward = plan_next(plans)
         for zone, plan in sorted(plans.items()):

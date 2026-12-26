@@ -5,6 +5,7 @@
 << Alliance
 #name 44-60 Blasted Lands (A)
 #displayname 44-60 Blasted Lands
+#next 54-60 Mount Hyjal (A)
 
 step
     .goto Blasted Lands,50.55,14.20,0

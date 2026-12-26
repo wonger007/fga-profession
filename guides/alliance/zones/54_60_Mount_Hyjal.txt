@@ -217,8 +217,8 @@ step
     .goto 2482,8.80,46.48
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .turnin 96550 >>Turn in Battle Recall
-    .accept 93510 >>Accept Wake Memories << Human/Dwarf/Gnome/Skyborne
     .accept 92101 >>Accept Lifted by Legacy << NightElf
+    .accept 93510 >>Accept Wake Memories << Human/Dwarf/Gnome/Skyborne
     .target Veteran of the Third War
 step
     .goto 2482,13.50,44.28
@@ -430,20 +430,6 @@ step
     .turnin -91877,1 >>Turn in Demon Hunter's Hunter if you have it
     .accept 97009 >>Accept Maerion's Misery
     .target Maerion Thaelemaches
-step << Dwarf/Gnome/Human/Skyborne
-    .goto Redridge Mountains,30.32,56.28
-    >>Tobin's spot on Lake Everstill visited (Wake Memories)
-    .complete 93510,1
-    .use 274795
-step << Dwarf/Gnome/Human/Skyborne
-    .goto Redridge Mountains,30.44,56.98
-    >>Click |cRXP_PICK_Weathered Anchor|r
-    .turnin 93510 >>Turn in Wake Memories << Human/Dwarf/Gnome/Skyborne
-step << Dwarf/Gnome/Human/Skyborne
-    .goto Redridge Mountains,30.46,56.97
-    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
-    .accept 93551 >>Accept Praise << Human/Dwarf/Gnome/Skyborne
-    .target Veteran of the Third War
 step << NightElf
     .goto Thousand Needles,31.93,24.11
     >>Tobin's spot visited (Lifted by Legacy)
@@ -519,17 +505,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Shalla'kal|r
     .turnin 93615 >>Turn in Kits and Cats
     .target Shalla'kal
-step << Dwarf/Gnome/Human/Skyborne
-    .goto 2482,27.50,50.90
-    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r again (Praise)
-    .complete 93551,1
-    .use 274795
-    .target Veteran of the Third War
-step << Dwarf/Gnome/Human/Skyborne
-    .goto 2482,27.50,50.90
-    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
-    .turnin 93551 >>Turn in Praise << Human/Dwarf/Gnome/Skyborne
-    .target Veteran of the Third War
 step << NightElf
     .goto 2482,27.50,50.90
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r again (Praise)
@@ -1169,6 +1144,20 @@ step
     .turnin 92008 >>Turn in Premiere Parts
     .accept 92009 >>Accept Crate Expectations
     .target Nami
+step << Dwarf/Gnome/Human/Skyborne
+    .goto Redridge Mountains,30.32,56.28
+    >>Tobin's spot on Lake Everstill visited (Wake Memories)
+    .complete 93510,1
+    .use 274795
+step << Dwarf/Gnome/Human/Skyborne
+    .goto Redridge Mountains,30.44,56.98
+    >>Click |cRXP_PICK_Weathered Anchor|r
+    .turnin 93510 >>Turn in Wake Memories << Human/Dwarf/Gnome/Skyborne
+step << Dwarf/Gnome/Human/Skyborne
+    .goto Redridge Mountains,30.46,56.97
+    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
+    .accept 93551 >>Accept Praise << Human/Dwarf/Gnome/Skyborne
+    .target Veteran of the Third War
 step
     .goto 2482,73.34,81.88
     >>Talk to |cRXP_FRIENDLY_Ketharas|r
@@ -1388,6 +1377,17 @@ step
     .turnin 99670 >>Turn in Return to Jereman
     .target Jereman
     .isOnQuest 99670
+step << Dwarf/Gnome/Human/Skyborne
+    .goto 2482,27.50,50.90
+    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r again (Praise)
+    .complete 93551,1
+    .use 274795
+    .target Veteran of the Third War
+step << Dwarf/Gnome/Human/Skyborne
+    .goto 2482,27.50,50.90
+    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
+    .turnin 93551 >>Turn in Praise << Human/Dwarf/Gnome/Skyborne
+    .target Veteran of the Third War
 step
     .goto 2482,60.10,61.18
     >>Talk to |cRXP_FRIENDLY_Kaylaena Springwhisper|r

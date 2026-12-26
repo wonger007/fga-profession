@@ -5,7 +5,7 @@
 << Horde
 #name 36-45 Riverglades (H)
 #displayname 36-45 Riverglades
-#next 43-54 Searing Gorge (H)
+#next 40-53 The Hinterlands (H)
 
 step
     .goto 2548,59.39,45.63,0

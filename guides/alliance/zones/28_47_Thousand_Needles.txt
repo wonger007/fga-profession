@@ -5,7 +5,7 @@
 << Alliance
 #name 28-47 Thousand Needles (A)
 #displayname 28-47 Thousand Needles
-#next 49-55 Un'Goro Crater (A)
+#next 37-60 Tanaris (A)
 
 step
     .goto Thousand Needles,31.30,28.10,0

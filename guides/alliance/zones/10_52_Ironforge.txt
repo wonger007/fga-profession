@@ -105,13 +105,11 @@ step
     .target Gerrig Bonegrip
     *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
 step
-    .goto Ironforge,69.18,50.55
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2041 >>Accept Speak with Shoni
-    .accept 2927 >>Accept The Day After
-    .target Gnoarn
-    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
-    *The Day After: a quest of Gnomeregan, done there or close by
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .turnin -2931,1 >>Turn in Castpipe's Task if you have it
+    .target Master Mechanic Castpipe
+    .isOnQuest 2931
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
@@ -146,46 +144,22 @@ step
     *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
     .isQuestTurnedIn 1073
 step
-    .goto Ironforge,69.83,48.10
-    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .turnin -2931,1 >>Turn in Castpipe's Task if you have it
-    .target Master Mechanic Castpipe
-    .isOnQuest 2931
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After
+    .accept 2041 >>Accept Speak with Shoni
+    .target Gnoarn
+    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
+    *The Day After: a quest of Gnomeregan, done there or close by
 step
-    .goto Ironforge,69.83,48.10,0
+    .goto Dun Morogh,45.89,49.39
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    .turnin 2927 >>Turn in The Day After
+    .target Ozzie Togglevolt
+step
+    .goto Ironforge,72.73,94.01,0
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
-step
-    .goto Ironforge,69.83,48.10
-    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .accept 2930 >>Accept Data Rescue
-    .target Master Mechanic Castpipe
-    *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
-step
-    .goto Ironforge,67.92,46.10
-    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
-    .accept 2924 >>Accept Essential Artificials
-    .target Klockmort Spannerspan
-    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
-step
-    .goto Ironforge,69.95,21.26
-    >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
-    .accept 1453 >>Accept Reclaimers' Business in Desolace
-    .target Roetten Stonehammer
-    *Reclaimers' Business in Desolace: keep it, you turn it in when you go to Kreldig Ungor in Desolace
-step
-    .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
-    .turnin -98824,1 >>Turn in Prehistoric Prism if you have it
-    .target High Explorer Magellas
-    .isOnQuest 98824
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -98313,1 >>Turn in For Further Study if you have it
-    .target Historian Karnik
-    .isOnQuest 98313
 step
     .goto Ironforge,72.73,94.01
     >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
@@ -205,6 +179,37 @@ step
     .target Sara Balloo
     *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
     .isQuestTurnedIn 637
+step
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .accept 2930 >>Accept Data Rescue
+    .target Master Mechanic Castpipe
+    *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
+step
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
+    .accept 2924 >>Accept Essential Artificials
+    .target Klockmort Spannerspan
+    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -98313,1 >>Turn in For Further Study if you have it
+    .target Historian Karnik
+    .isOnQuest 98313
+step
+    .goto Ironforge,69.93,18.55
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    .turnin -98824,1 >>Turn in Prehistoric Prism if you have it
+    .target High Explorer Magellas
+    .isOnQuest 98824
+step
+    .goto Ironforge,69.95,21.26
+    >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
+    .accept 1453 >>Accept Reclaimers' Business in Desolace
+    .target Roetten Stonehammer
+    *Reclaimers' Business in Desolace: keep it, you turn it in when you go to Kreldig Ungor in Desolace
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
@@ -274,8 +279,9 @@ step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin -514,1 >>Turn in Letter to Stormpike if you have it
+    .accept 707 >>Accept Ironband Wants You!
     .target Prospector Stormpike
-    .isOnQuest 514
+    *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
@@ -284,12 +290,6 @@ step
     *Further Mysteries: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     *Only if you have done Letter to Stormpike (514, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 514
-step
-    .goto Ironforge,74.64,11.74
-    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .accept 707 >>Accept Ironband Wants You!
-    .target Prospector Stormpike
-    *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
@@ -356,9 +356,10 @@ step
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
     .turnin -653,1 >>Turn in Myzrael's Allies if you have it
     .target Gerrig Bonegrip
-    .isOnQuest 653
+    .isOnQuest 727,653
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
@@ -370,10 +371,9 @@ step
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
-    .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
     .turnin -735,1 >>Turn in The Star, the Hand and the Heart if you have it
     .target Gerrig Bonegrip
-    .isOnQuest 727,735
+    .isOnQuest 735
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
@@ -394,10 +394,9 @@ step
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
     .target Historian Karnik
-    .isOnQuest 95799,724
+    .isOnQuest 724
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -406,6 +405,12 @@ step
     *Passing Word of a Threat: needed for quests in Uldaman
     *Only if you have done Prospect of Faith (724, starts in Badlands)
     .isQuestTurnedIn 724
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
+    .target Historian Karnik
+    .isOnQuest 95799
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
@@ -512,19 +517,24 @@ step
     .target Innkeeper Firebrew
     *Assisting Arch Druid Staghelm: keep it, you turn it in when you go to Arch Druid Fandral Staghelm in Darnassus
 step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -3182,1 >>Turn in Proof of Deed if you have it
-    .target Curator Thorius
-    .isOnQuest 3182
+    .goto Ironforge,69.93,18.55
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    .accept 2963 >>Accept Portents of Uldum
+    .target High Explorer Magellas
+    .isQuestTurnedIn 2439
 step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .accept 3201 >>Accept At Last!
-    .target Curator Thorius
-    *At Last!: keep it, you turn it in when you go to Mountaineer Pebblebitty in Loch Modan
-    *Only if you have done Proof of Deed (3182, starts in Loch Modan)
-    .isQuestTurnedIn 3182
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .turnin 2963 >>Turn in Portents of Uldum
+    .target Historian Karnik
+    .isOnQuest 2963
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .accept 2946 >>Accept Seeing What Happens
+    .target Historian Karnik
+    *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
+    .isQuestTurnedIn 2963
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -545,40 +555,29 @@ step
     .target High Explorer Magellas
     .isOnQuest 2964
 step
-    .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
-    .accept 2963 >>Accept Portents of Uldum
-    .target High Explorer Magellas
-    .isQuestTurnedIn 2439
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin 2963 >>Turn in Portents of Uldum
-    .target Historian Karnik
-    .isOnQuest 2963
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .accept 2946 >>Accept Seeing What Happens
-    .target Historian Karnik
-    *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
-    .isQuestTurnedIn 2963
-step
-    .goto Ironforge,77.54,11.82,0
-    >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
-    .xp 49
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .accept 3448 >>Accept Passing the Burden
-    .target Historian Karnik
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -3182,1 >>Turn in Proof of Deed if you have it
+    .target Curator Thorius
+    .isOnQuest 3182
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -3566,1 >>Turn in Rise, Obsidion! if you have it
+    .accept 3201 >>Accept At Last!
+    .target Curator Thorius
+    *At Last!: keep it, you turn it in when you go to Mountaineer Pebblebitty in Loch Modan
+    *Only if you have done Proof of Deed (3182, starts in Loch Modan)
+    .isQuestTurnedIn 3182
+step
+    .goto Ironforge,71.50,15.74,0
+    >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
+step
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .turnin -3368,1 >>Turn in Suntara Stones if you have it
     .target Curator Thorius
-    .isOnQuest 3566,3368
+    .isOnQuest 3368
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
@@ -587,6 +586,17 @@ step
     *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
     *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
     .isQuestTurnedIn 3368
+step
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -3566,1 >>Turn in Rise, Obsidion! if you have it
+    .target Curator Thorius
+    .isOnQuest 3566
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    .accept 3448 >>Accept Passing the Burden
+    .target Historian Karnik
 step
     .goto Ironforge,30.96,4.83
     >>Talk to |cRXP_FRIENDLY_Tymor|r
@@ -630,8 +640,3 @@ step
     .accept 3451 >>Accept Signal for Pickup
     .turnin 3451 >>Turn in Signal for Pickup
     .target Xiggs Fuselighter
-step
-    .goto Dun Morogh,45.89,49.39
-    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
-    .turnin 2927 >>Turn in The Day After
-    .target Ozzie Togglevolt

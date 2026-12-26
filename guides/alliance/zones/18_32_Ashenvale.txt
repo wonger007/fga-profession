@@ -5,7 +5,7 @@
 << Alliance
 #name 18-32 Ashenvale (A)
 #displayname 18-32 Ashenvale
-#next 30-48 Desolace (A)
+#next 28-44 Arathi Highlands (A)
 
 step
     .goto Ashenvale,26.20,38.70,0
@@ -21,11 +21,11 @@ step
     .accept 991 >>Accept Raene's Cleansing
     .target Raene Wolfrunner
 step
-    .goto Ashenvale,35.77,49.10
-    >>Talk to |cRXP_FRIENDLY_Faldreas Goeth'Shael|r
-    .accept 1056 >>Accept Journey to Stonetalon Peak
-    .target Faldreas Goeth'Shael
-    *Journey to Stonetalon Peak: keep it, you turn it in when you go to Keeper Albagorm in Stonetalon Mountains
+    .goto Ashenvale,34.89,49.79
+    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
+    .accept 1070 >>Accept On Guard in Stonetalon
+    .target Sentinel Thenysil
+    *On Guard in Stonetalon: keep it, you turn it in when you go to Kaela Shadowspear in Stonetalon Mountains
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
@@ -79,11 +79,11 @@ step
     .accept 1134 >>Accept Pridewings of Stonetalon
     .target Shindrell Swiftfire
 step
-    .goto Ashenvale,34.89,49.79
-    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
-    .accept 1070 >>Accept On Guard in Stonetalon
-    .target Sentinel Thenysil
-    *On Guard in Stonetalon: keep it, you turn it in when you go to Kaela Shadowspear in Stonetalon Mountains
+    .goto Ashenvale,35.77,49.10
+    >>Talk to |cRXP_FRIENDLY_Faldreas Goeth'Shael|r
+    .accept 1056 >>Accept Journey to Stonetalon Peak
+    .target Faldreas Goeth'Shael
+    *Journey to Stonetalon Peak: keep it, you turn it in when you go to Keeper Albagorm in Stonetalon Mountains
 step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
@@ -112,16 +112,27 @@ step
     .target Delgren the Purifier
     .isQuestTurnedIn 970
 step
-    .goto Ashenvale,26.44,38.59
-    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
-    .accept 1010 >>Accept Bathran's Hair
-    .target Orendil Broadleaf
+    .goto Ashenvale,14.79,31.29
+    >>Talk to |cRXP_FRIENDLY_Talen|r
+    .accept 1007 >>Accept The Ancient Statuette
+    .target Talen
 step
-    .goto Ashenvale,25.28,60.69
-    >>Kill |cRXP_ENEMY_Ilkrud Magthrull|r. Loot |cRXP_LOOT_Ilkrud Magthrull's Tome|r (The Tower of Althalaxx)
-    .complete 973,1
-    .mob Ilkrud Magthrull
-    .isOnQuest 973
+    .goto Ashenvale,14.20,20.64
+    >>Open |cRXP_PICK_Ancient Statuette|r. Loot |cRXP_LOOT_Ancient Statuette|r (The Ancient Statuette)
+    .complete 1007,1
+step
+    .goto Ashenvale,13.55,12.06
+    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
+    *Researching the Corruption: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
+    .complete 1275,1
+    .mob Fallenroot Satyr
+    .mob Blackfathom Tide Priestess
+    .isOnQuest 1275
+step
+    .goto Ashenvale,14.79,31.29
+    >>Talk to |cRXP_FRIENDLY_Talen|r
+    .turnin 1007 >>Turn in The Ancient Statuette
+    .target Talen
 step
     .goto Stonetalon Mountains,53.03,39.69
     >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
@@ -129,6 +140,17 @@ step
     .mob Pridewing Skyhunter
     .mob Pridewing Wyvern
     .mob Pridewing Consort
+step
+    .goto Ashenvale,25.28,60.69
+    >>Kill |cRXP_ENEMY_Ilkrud Magthrull|r. Loot |cRXP_LOOT_Ilkrud Magthrull's Tome|r (The Tower of Althalaxx)
+    .complete 973,1
+    .mob Ilkrud Magthrull
+    .isOnQuest 973
+step
+    .goto Ashenvale,26.44,38.59
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
+    .accept 1010 >>Accept Bathran's Hair
+    .target Orendil Broadleaf
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
@@ -156,6 +178,17 @@ step
     .turnin 1010 >>Turn in Bathran's Hair
     .accept 1020 >>Accept Orendil's Cure
     .target Orendil Broadleaf
+step
+    .goto Ashenvale,26.20,38.70
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    .turnin 976 >>Turn in Supplies to Auberdine
+    .target Delgren the Purifier
+    .isOnQuest 976
+step
+    .goto Ashenvale,34.67,48.84
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    .turnin 1134 >>Turn in Pridewings of Stonetalon
+    .target Shindrell Swiftfire
 step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
@@ -222,63 +255,20 @@ step
     .turnin 1025 >>Turn in An Aggressive Defense
     .target Raene Wolfrunner
 step
-    .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .turnin 976 >>Turn in Supplies to Auberdine
-    .target Delgren the Purifier
-    .isOnQuest 976
-step
-    .goto Ashenvale,14.79,31.29
-    >>Talk to |cRXP_FRIENDLY_Talen|r
-    .accept 1007 >>Accept The Ancient Statuette
-    .target Talen
-step
-    .goto Ashenvale,14.20,20.64
-    >>Open |cRXP_PICK_Ancient Statuette|r. Loot |cRXP_LOOT_Ancient Statuette|r (The Ancient Statuette)
-    .complete 1007,1
-step
-    .goto Ashenvale,13.55,12.06
-    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
-    *Researching the Corruption: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
-    .complete 1275,1
-    .mob Fallenroot Satyr
-    .mob Blackfathom Tide Priestess
-    .isOnQuest 1275
-step
-    .goto Ashenvale,14.79,31.29
-    >>Talk to |cRXP_FRIENDLY_Talen|r
-    .turnin 1007 >>Turn in The Ancient Statuette
-    .target Talen
-step
-    .goto Ashenvale,14.79,31.29,0
+    .goto Ashenvale,36.62,49.58,0
     >>|cRXP_WARN_The next quests are for level 22 and up. If you're lower, do another zone of your level first|r
     .xp 22
 step
-    .goto Ashenvale,14.79,31.29
-    >>Talk to |cRXP_FRIENDLY_Talen|r
-    .accept 1009 >>Accept Ruuzel
-    .target Talen
-step
-    .goto Ashenvale,7.22,13.06
-    >>Kill |cRXP_ENEMY_Ruuzel|r. Loot |cRXP_LOOT_Ring of Zoram|r (Ruuzel)
-    .complete 1009,1
-    .mob Ruuzel
-step
-    .goto Ashenvale,14.79,31.29
-    >>Talk to |cRXP_FRIENDLY_Talen|r
-    .turnin 1009 >>Turn in Ruuzel
-    .target Talen
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    .accept 1054 >>Accept Culling the Threat
+    .target Raene Wolfrunner
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
     .accept 1140 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
     .isQuestTurnedIn 973
-step
-    .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .accept 1054 >>Accept Culling the Threat
-    .target Raene Wolfrunner
 step
     .goto Ashenvale,53.54,46.22
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
@@ -308,14 +298,14 @@ step
     .accept 98417 >>Accept Vengeful Trail
     .target Maseara Autumnmoon
 step
+    .goto Ashenvale,81.13,49.08
+    >>Open |cRXP_PICK_Kurothel's Knapsack|r. Loot |cRXP_LOOT_Vine-Wrapped Scroll|r (Vengeful Trail)
+    .complete 98417,1
+step
     .goto Ashenvale,81.60,48.57
     >>Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
     .complete 1140,2
     .isOnQuest 1140
-step
-    .goto Ashenvale,81.13,49.08
-    >>Open |cRXP_PICK_Kurothel's Knapsack|r. Loot |cRXP_LOOT_Vine-Wrapped Scroll|r (Vengeful Trail)
-    .complete 98417,1
 step
     .goto Ashenvale,86.24,45.86
     >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
@@ -348,6 +338,21 @@ step
     >>Kill |cRXP_ENEMY_Dal Bloodclaw|r. Loot |cRXP_LOOT_Dal Bloodclaw's Skull|r (Culling the Threat)
     .complete 1054,1
     .mob Dal Bloodclaw
+step
+    .goto Ashenvale,14.79,31.29
+    >>Talk to |cRXP_FRIENDLY_Talen|r
+    .accept 1009 >>Accept Ruuzel
+    .target Talen
+step
+    .goto Ashenvale,7.22,13.06
+    >>Kill |cRXP_ENEMY_Ruuzel|r. Loot |cRXP_LOOT_Ring of Zoram|r (Ruuzel)
+    .complete 1009,1
+    .mob Ruuzel
+step
+    .goto Ashenvale,14.79,31.29
+    >>Talk to |cRXP_FRIENDLY_Talen|r
+    .turnin 1009 >>Turn in Ruuzel
+    .target Talen
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
@@ -407,14 +412,14 @@ step
     .accept 1045 >>Accept Raene's Cleansing
     .target Krolg
 step
-    .goto Ashenvale,54.76,77.69
-    >>Kill |cRXP_ENEMY_Bloodtooth Guard|r. The quest gives you an item for this (Raene's Cleansing)
+    .goto Ashenvale,54.75,79.62
     >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
+    >>Kill |cRXP_ENEMY_Bloodtooth Guard|r. The quest gives you an item for this (Raene's Cleansing)
     .complete 1045,1
     .complete 1045,2
     .use 5462
-    .mob Bloodtooth Guard
     .mob Ran Bloodtooth
+    .mob Bloodtooth Guard
 step
     .goto Ashenvale,50.84,75.08
     >>Talk to |cRXP_FRIENDLY_Krolg|r
@@ -423,7 +428,7 @@ step
     .target Krolg
 step
     .goto Ashenvale,49.48,67.09,0
-    >>Get |cRXP_LOOT_Dartol's Rod of Transformation|r. Check the quest log for where (Raene's Cleansing)
+    >>You already carry |cRXP_LOOT_Dartol's Rod of Transformation|r (Raene's Cleansing)
     .complete 1046,1
 step
     .goto Ashenvale,49.48,67.09
@@ -450,7 +455,6 @@ step
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
-    .turnin 1134 >>Turn in Pridewings of Stonetalon
     .accept 4581 >>Accept Kayneth Stillwind
     .target Shindrell Swiftfire
 step
@@ -502,17 +506,17 @@ step
 step
     .goto Ashenvale,78.27,46.40
     >>Kill |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
+    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
     .complete 98418,1
+    .complete 98418,4
     .complete 98418,3
     .complete 98418,2
-    .complete 98418,4
     .mob Xavian Betrayer
+    .mob Xavian Rogue
     .mob Xavian Hellcaller
     .mob Xavian Felsworn
-    .mob Xavian Rogue
 step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r

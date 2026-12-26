@@ -5,7 +5,7 @@
 << Horde
 #name 29-50 Stranglethorn Vale (H)
 #displayname 29-50 Stranglethorn Vale
-#next 48-59 Felwood (H)
+#next 42-60 Blasted Lands (H)
 
 step
     .goto Stranglethorn Vale,35.62,10.62,0
@@ -964,10 +964,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
     .turnin 95770 >>Turn in Locating the Lost City
     .accept 95775 >>Accept The Drowned City
+    .target Kin'weelay
+    *The Drowned City: done inside The Drowned City. Pick it up now, finish it with a group
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
     .accept 96078 >>Accept A Tale Spun Around the Fire
     .target Kin'weelay
     *A Tale Spun Around the Fire: keep it, you turn it in when you go to Master Gadrin in Durotar
-    *The Drowned City: done inside The Drowned City. Pick it up now, finish it with a group
+    .isQuestTurnedIn 95775
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r

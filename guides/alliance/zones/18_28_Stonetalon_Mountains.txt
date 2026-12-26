@@ -5,7 +5,7 @@
 << Alliance
 #name 18-28 Stonetalon Mountains (A)
 #displayname 18-28 Stonetalon Mountains
-#next 30-48 Desolace (A)
+#next 24-40 Hillsbrad Foothills (A)
 
 step
     .goto Stonetalon Mountains,37.10,8.10,0

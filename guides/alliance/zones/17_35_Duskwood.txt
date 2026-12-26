@@ -5,7 +5,7 @@
 << Alliance
 #name 17-35 Duskwood (A)
 #displayname 17-35 Duskwood
-#next 32-57 Swamp of Sorrows (A)
+#next 29-50 Stranglethorn Vale (A)
 
 step
     .goto Duskwood,18.38,56.37,0

@@ -5,7 +5,7 @@
 << Alliance
 #name 17-33 Silverpine Forest (A)
 #displayname 17-33 Silverpine Forest
-#next 30-53 Alterac Mountains (A)
+#next 24-40 Hillsbrad Foothills (A)
 
 step
     .goto Silverpine Forest,63.50,63.20,0

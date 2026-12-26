@@ -5,6 +5,7 @@
 << Horde
 #name 10-60 Undercity (H)
 #displayname 10-60 Undercity
+#next 50-60 Western Plaguelands (H)
 
 step
     .goto Undercity,50.14,67.97,0
@@ -18,39 +19,6 @@ step
     *Better Late Than Never: from Janice's Parcel in Western Plaguelands
     *Sawyer's Legacy: from Old Wardrobe in Mount Hyjal
     +On my way
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .turnin -444,1 >>Turn in Rot Hide Origins if you have it
-    .target Bethor Iceshard
-    .isOnQuest 444
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .accept 446 >>Accept Thule Ravenclaw
-    .target Bethor Iceshard
-    *Thule Ravenclaw: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
-    *Only if you have done Rot Hide Origins (444, starts in Silverpine Forest)
-    .isQuestTurnedIn 444
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .turnin -357,1 >>Turn in The Lich's Identity if you have it
-    .target Bethor Iceshard
-    .isOnQuest 357
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .accept 366 >>Accept Return the Book
-    .target Bethor Iceshard
-    *Only if you have done The Lich's Identity (357, starts in Undercity)
-    .isQuestTurnedIn 357
-step
-    .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
-    .turnin -491,1 >>Turn in Wand to Bethor if you have it
-    .target Bethor Iceshard
-    .isOnQuest 491
 step << Undead
     .goto Undercity,61.49,41.79
     >>Talk to |cRXP_FRIENDLY_Gordon Wendham|r
@@ -83,23 +51,6 @@ step
     .accept 97891 >>Accept Prompt Potion Runner
     .target Alessandro Luca
 step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .accept 5725 >>Accept The Power to Destroy...
-    .target Varimathras
-    *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group
-step
-    .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r or do what the quest asks there (Prompt Potion Runner)
-    .complete 97891,1
-    .use 279020
-    .target Doctor Martin Felben
-step
-    .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
-    .turnin 97891 >>Turn in Prompt Potion Runner
-    .target Doctor Martin Felben
-step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
     .turnin -1359,1 >>Turn in Zinge's Delivery if you have it
@@ -120,15 +71,87 @@ step
     .target Master Apothecary Faranell
     .isOnQuest 447
 step
-    .goto Undercity,48.82,69.28,0
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r or do what the quest asks there (Prompt Potion Runner)
+    .complete 97891,1
+    .use 279020
+    .target Doctor Martin Felben
+step
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    .turnin 97891 >>Turn in Prompt Potion Runner
+    .target Doctor Martin Felben
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 5725 >>Accept The Power to Destroy...
+    .target Varimathras
+    *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -357,1 >>Turn in The Lich's Identity if you have it
+    .target Bethor Iceshard
+    .isOnQuest 357
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .accept 366 >>Accept Return the Book
+    .target Bethor Iceshard
+    *Only if you have done The Lich's Identity (357, starts in Undercity)
+    .isQuestTurnedIn 357
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -444,1 >>Turn in Rot Hide Origins if you have it
+    .target Bethor Iceshard
+    .isOnQuest 444
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .accept 446 >>Accept Thule Ravenclaw
+    .target Bethor Iceshard
+    *Thule Ravenclaw: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
+    *Only if you have done Rot Hide Origins (444, starts in Silverpine Forest)
+    .isQuestTurnedIn 444
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -491,1 >>Turn in Wand to Bethor if you have it
+    .target Bethor Iceshard
+    .isOnQuest 491
+step
+    .goto Tirisfal Glades,68.20,41.92
+    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
+    .turnin 366 >>Turn in Return the Book
+    .target Gunther Arcanus
+    .isOnQuest 366
+step
+    .goto Undercity,73.40,33.00,0
     >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -451,1 >>Turn in A Recipe For Death if you have it
-    .target Master Apothecary Faranell
-    .isOnQuest 451
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 79094 >>Accept The Lessons of Ta'zo
+    .accept 78150 >>Accept Friend of the Library
+    .turnin 78150 >>Turn in Friend of the Library
+    .accept 79091 >>Accept Archmage Antonidas: The Unabridged Autobiography
+    .target Owen Thadd
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .turnin -95204,1 >>Turn in Crest of Lordaeron if you have it
+    .target Oran Snakewrithe
+    .isOnQuest 95204
+step
+    .goto Orgrimmar,38.70,78.40
+    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
+    .complete 79094,1
+step
+    .goto Ironforge,76.00,10.40
+    >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Archmage Antonidas: The Unabridged Autobiography)
+    .complete 79091,1
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -140,9 +163,10 @@ step
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -451,1 >>Turn in A Recipe For Death if you have it
     .turnin -97288,1 >>Turn in Unending Torment if you have it
     .target Master Apothecary Faranell
-    .isOnQuest 97288
+    .isOnQuest 451,97288
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -197,35 +221,29 @@ step
     .target Morbin Lightbane
     *Light's Justice: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
 step
-    .goto Undercity,73.06,32.85
-    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
-    .turnin -95204,1 >>Turn in Crest of Lordaeron if you have it
-    .target Oran Snakewrithe
-    .isOnQuest 95204
-step
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 79094 >>Accept The Lessons of Ta'zo
-    .accept 78150 >>Accept Friend of the Library
-    .turnin 78150 >>Turn in Friend of the Library
-    .accept 79091 >>Accept Archmage Antonidas: The Unabridged Autobiography
-    .target Owen Thadd
-step
-    .goto Undercity,73.40,33.00,0
+    .goto Undercity,56.25,92.20,0
     >>|cRXP_WARN_The next quests are for level 23 and up. If you're lower, do another zone of your level first|r
     .xp 23
 step
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 79536 >>Accept Greater Friend of the Library
-    .turnin 79536 >>Turn in Greater Friend of the Library
-    .target Owen Thadd
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .turnin -550,1 >>Turn in Battle of Hillsbrad if you have it
+    .turnin -6522,1 >>Turn in An Unholy Alliance if you have it
+    .target Varimathras
+    .isOnQuest 550,6522
 step
-    .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
-    .accept 1013 >>Accept The Book of Ur
-    .target Keeper Bel'dugur
-    *The Book of Ur: done inside Shadowfang Keep. Pick it up now, finish it with a group
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    .accept 96988 >>Accept Source of Power
+    .target Doctor Martin Felben
+    *Source of Power: done inside City of Dalaran. Pick it up now, finish it with a group
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -513,1 >>Turn in Elixir of Agony if you have it
+    .accept 1109 >>Accept Going, Going, Guano!
+    .target Master Apothecary Faranell
+    *Going, Going, Guano!: done inside Razorfen Kraul. Pick it up now, finish it with a group
 step
     .goto Undercity,57.80,65.42
     >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
@@ -266,42 +284,50 @@ step
     *Final Passage: keep it, you turn it in when you go to Dorn Plainstalker in Thousand Needles
     .isQuestTurnedIn 6628
 step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -513,1 >>Turn in Elixir of Agony if you have it
-    .accept 1109 >>Accept Going, Going, Guano!
-    .target Master Apothecary Faranell
-    *Going, Going, Guano!: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    .accept 1013 >>Accept The Book of Ur
+    .target Keeper Bel'dugur
+    *The Book of Ur: done inside Shadowfang Keep. Pick it up now, finish it with a group
 step
-    .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
-    .accept 96988 >>Accept Source of Power
-    .target Doctor Martin Felben
-    *Source of Power: done inside City of Dalaran. Pick it up now, finish it with a group
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin 79091 >>Turn in Archmage Antonidas: The Unabridged Autobiography
+    .turnin 79094 >>Turn in The Lessons of Ta'zo
+    .accept 79536 >>Accept Greater Friend of the Library
+    .turnin 79536 >>Turn in Greater Friend of the Library
+    .target Owen Thadd
 step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .turnin -6522,1 >>Turn in An Unholy Alliance if you have it
-    .turnin -550,1 >>Turn in Battle of Hillsbrad if you have it
-    .target Varimathras
-    .isOnQuest 6522,550
-step
-    .goto Undercity,56.25,92.20,0
+    .goto Undercity,73.40,33.00,0
     >>|cRXP_WARN_The next quests are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .accept 1048 >>Accept Into The Scarlet Monastery
-    .target Varimathras
-    *Into The Scarlet Monastery: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 82208 >>Accept Greater Friend of the Library
+    .turnin 82208 >>Turn in Greater Friend of the Library
+    .target Owen Thadd
 step
-    .goto Undercity,57.63,93.80
-    >>Talk to |cRXP_FRIENDLY_Sharlindra|r
-    .turnin -521,1 >>Turn in The Crown of Will if you have it
-    .accept 495 >>Accept The Crown of Will
-    .target Sharlindra
-    *The Crown of Will: keep it, you turn it in when you go to Melisara in Hillsbrad Foothills
+    .goto Undercity,74.05,33.31
+    >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
+    .accept 3341 >>Accept Bring the End
+    .target Andrew Brownell
+    *Bring the End: done inside Razorfen Downs. Pick it up now, finish it with a group
+step
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    .turnin -728,1 >>Turn in To the Undercity for Yagyin's Digest if you have it
+    .turnin -736,1 >>Turn in The Star, the Hand and the Heart if you have it
+    .target Keeper Bel'dugur
+    .isOnQuest 728,736
+step
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    .accept 737 >>Accept Forbidden Knowledge
+    .target Keeper Bel'dugur
+    *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
+    *Only if you have done The Star, the Hand and the Heart (736, starts in Undercity)
+    .isQuestTurnedIn 736
 step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
@@ -319,68 +345,22 @@ step
     .turnin 238 >>Turn in Errand for Apothecary Zinge
     .target Apothecary Zinge
 step
-    .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
-    .turnin -728,1 >>Turn in To the Undercity for Yagyin's Digest if you have it
-    .turnin -736,1 >>Turn in The Star, the Hand and the Heart if you have it
-    .target Keeper Bel'dugur
-    .isOnQuest 728,736
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 1048 >>Accept Into The Scarlet Monastery
+    .target Varimathras
+    *Into The Scarlet Monastery: done inside Scarlet Monastery. Pick it up now, finish it with a group
 step
-    .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
-    .accept 737 >>Accept Forbidden Knowledge
-    .target Keeper Bel'dugur
-    *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
-    *Only if you have done The Star, the Hand and the Heart (736, starts in Undercity)
-    .isQuestTurnedIn 736
+    .goto Undercity,57.63,93.80
+    >>Talk to |cRXP_FRIENDLY_Sharlindra|r
+    .turnin -521,1 >>Turn in The Crown of Will if you have it
+    .accept 495 >>Accept The Crown of Will
+    .target Sharlindra
+    *The Crown of Will: keep it, you turn it in when you go to Melisara in Hillsbrad Foothills
 step
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 82208 >>Accept Greater Friend of the Library
-    .turnin 82208 >>Turn in Greater Friend of the Library
-    .target Owen Thadd
-step
-    .goto Undercity,74.05,33.31
-    >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
-    .accept 3341 >>Accept Bring the End
-    .target Andrew Brownell
-    *Bring the End: done inside Razorfen Downs. Pick it up now, finish it with a group
-step
-    .goto Undercity,85.14,10.03,0
+    .goto Undercity,54.81,76.33,0
     >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
     .xp 43
-step
-    .goto Undercity,85.14,10.03
-    >>Talk to |cRXP_FRIENDLY_Anastasia Hartwell|r
-    .accept 2861 >>Accept Tabetha's Task
-    .target Anastasia Hartwell
-    *Tabetha's Task: keep it, you turn it in when you go to Tabetha in Dustwallow Marsh
-    *Tabetha's Task: a quest of Zul'Farrak, done there or close by
-step
-    .goto Undercity,73.06,32.85
-    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
-    .turnin -2782,1 >>Turn in Rin'ji's Secret if you have it
-    .target Oran Snakewrithe
-    .isOnQuest 2782
-step
-    .goto Undercity,73.06,32.85
-    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
-    .accept 8273 >>Accept Oran's Gratitude
-    .target Oran Snakewrithe
-    *Only if you have done Rin'ji's Secret (2782, starts in The Hinterlands)
-    .isQuestTurnedIn 2782
-step
-    .goto Undercity,73.06,32.85
-    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
-    .turnin 8273 >>Turn in Oran's Gratitude
-    .target Oran Snakewrithe
-    .isOnQuest 8273
-step
-    .goto Undercity,67.74,37.89
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Norman|r
-    .accept 3784 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Norman
-    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
 step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
@@ -402,12 +382,19 @@ step
     .target Andron Gant
     *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
 step
-    .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
-    .turnin -864,1 >>Turn in Return to Apothecary Zinge if you have it
-    .accept 243 >>Accept Into the Field
-    .target Apothecary Zinge
-    *Into the Field: keep it, you turn it in when you go to Chief Engineer Bilgewhizzle in Tanaris
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .accept 4293 >>Accept A Sample of Slime...
+    .target Chemist Fuely
+step
+    .goto Undercity,47.85,73.48
+    >>Open |cRXP_PICK_Testing Equipment|r. Loot |cRXP_LOOT_Corrupted Felwood Sample|r (A Sample of Slime...)
+    .complete 4293,1
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .turnin 4293 >>Turn in A Sample of Slime...
+    .target Chemist Fuely
 step
     .goto Undercity,48.71,71.39
     >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
@@ -440,56 +427,48 @@ step
     .target Chemist Cuely
     .isOnQuest 3570
 step
-    .goto Undercity,47.45,73.35
-    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .accept 4293 >>Accept A Sample of Slime...
-    .target Chemist Fuely
-step
-    .goto Undercity,47.85,73.48
-    >>Open |cRXP_PICK_Testing Equipment|r. Loot |cRXP_LOOT_Corrupted Felwood Sample|r (A Sample of Slime...)
-    .complete 4293,1
-step
-    .goto Undercity,47.45,73.35
-    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .turnin 4293 >>Turn in A Sample of Slime...
-    .target Chemist Fuely
-step
-    .goto Undercity,47.45,73.35,0
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
-step
-    .goto Undercity,47.45,73.35
-    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .accept 4294 >>Accept ... and a Batch of Ooze
-    .target Chemist Fuely
-step
-    .goto Undercity,47.74,73.57
-    >>Open |cRXP_PICK_Testing Equipment|r. Loot |cRXP_LOOT_Pure Un'Goro Sample|r (... and a Batch of Ooze)
-    .complete 4294,1
-step
-    .goto Undercity,47.45,73.35
-    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .turnin 4294 >>Turn in ... and a Batch of Ooze
-    .target Chemist Fuely
-step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -2938,1 >>Turn in Venom to the Undercity if you have it
-    .target Master Apothecary Faranell
-    .isOnQuest 2938
-step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
-    .accept 4133 >>Accept Vivian Lagrave
+    .turnin -864,1 >>Turn in Return to Apothecary Zinge if you have it
+    .accept 243 >>Accept Into the Field
     .target Apothecary Zinge
-    *Vivian Lagrave: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
-    *Vivian Lagrave: a quest of Blackrock Depths, done there or close by
+    *Into the Field: keep it, you turn it in when you go to Chief Engineer Bilgewhizzle in Tanaris
 step
-    .goto Undercity,58.05,91.79
-    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r
-    .accept 5961 >>Accept The Champion of the Banshee Queen
-    .target Lady Sylvanas Windrunner
-    *The Champion of the Banshee Queen: keep it, you turn it in when you go to Nathanos Blightcaller in Eastern Plaguelands
+    .goto Undercity,67.74,37.89
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Norman|r
+    .accept 3784 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Norman
+    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
+step
+    .goto Undercity,85.14,10.03
+    >>Talk to |cRXP_FRIENDLY_Anastasia Hartwell|r
+    .accept 2861 >>Accept Tabetha's Task
+    .target Anastasia Hartwell
+    *Tabetha's Task: keep it, you turn it in when you go to Tabetha in Dustwallow Marsh
+    *Tabetha's Task: a quest of Zul'Farrak, done there or close by
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .turnin -2782,1 >>Turn in Rin'ji's Secret if you have it
+    .target Oran Snakewrithe
+    .isOnQuest 2782
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .accept 8273 >>Accept Oran's Gratitude
+    .target Oran Snakewrithe
+    *Only if you have done Rin'ji's Secret (2782, starts in The Hinterlands)
+    .isQuestTurnedIn 2782
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .turnin 8273 >>Turn in Oran's Gratitude
+    .target Oran Snakewrithe
+    .isOnQuest 8273
+step
+    .goto Undercity,69.79,43.16,0
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
 step
     .goto Undercity,69.79,43.16
     >>Talk to |cRXP_FRIENDLY_Royal Overseer Bauhaus|r
@@ -519,12 +498,12 @@ step
 step
     .goto Undercity,63.90,44.08
     >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
+    .accept 7492 >>Accept Camp Mojache
     .accept 1004 >>Accept The New Frontier
     .accept 5094 >>Accept A Call to Arms: The Plaguelands!
-    .accept 7492 >>Accept Camp Mojache
     .target Harbinger Balthazad
-    *The New Frontier: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
     *Camp Mojache: keep it, you turn it in when you go to Talo Thornhoof in Feralas
+    *The New Frontier: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
     *Camp Mojache: a quest of Dire Maul, done there or close by
 step
     .goto Undercity,54.70,38.76
@@ -533,9 +512,67 @@ step
     .target Abigail Sawyer
     *Grain of Memory: keep it, you turn it in when you go to Old Wardrobe in Mount Hyjal
 step
-    .goto Undercity,54.70,38.76,0
+    .goto Undercity,50.14,67.97
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    .accept 4133 >>Accept Vivian Lagrave
+    .target Apothecary Zinge
+    *Vivian Lagrave: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
+    *Vivian Lagrave: a quest of Blackrock Depths, done there or close by
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -2938,1 >>Turn in Venom to the Undercity if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 2938
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .accept 4294 >>Accept ... and a Batch of Ooze
+    .target Chemist Fuely
+step
+    .goto Undercity,47.74,73.57
+    >>Open |cRXP_PICK_Testing Equipment|r. Loot |cRXP_LOOT_Pure Un'Goro Sample|r (... and a Batch of Ooze)
+    .complete 4294,1
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .turnin 4294 >>Turn in ... and a Batch of Ooze
+    .target Chemist Fuely
+step
+    .goto Undercity,58.05,91.79
+    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r
+    .accept 5961 >>Accept The Champion of the Banshee Queen
+    .target Lady Sylvanas Windrunner
+    *The Champion of the Banshee Queen: keep it, you turn it in when you go to Nathanos Blightcaller in Eastern Plaguelands
+step
+    .goto Undercity,56.25,92.20,0
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .turnin -6144,1 >>Turn in The Call to Command if you have it
+    .target Varimathras
+    .isOnQuest 6144
+step
+    .goto Undercity,47.45,73.35
+    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
+    .accept 97049 >>Accept Essence of Seeping Slimes
+    .target Chemist Fuely
+    *Essence of Seeping Slimes: done inside The Shaper's Terrace. Pick it up now, finish it with a group
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 95926 >>Accept The Dark Crystal
+    .target Master Apothecary Faranell
+    *The Dark Crystal: done inside The Shaper's Terrace. Pick it up now, finish it with a group
+step
+    .goto Undercity,50.14,67.97
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    .accept 4769 >>Accept Vivian Lagrave and the Darkstone Tablet
+    .target Apothecary Zinge
+    *Vivian Lagrave and the Darkstone Tablet: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
+    *Vivian Lagrave and the Darkstone Tablet: a quest of Blackrock Spire, done there or close by
 step
     .goto Undercity,54.70,38.76
     >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
@@ -549,64 +586,6 @@ step
     .target Abigail Sawyer
     *Only if you have done Sawyer's Legacy (97001, starts in Mount Hyjal)
     .isQuestTurnedIn 97001
-step
-    .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
-    .accept 4769 >>Accept Vivian Lagrave and the Darkstone Tablet
-    .target Apothecary Zinge
-    *Vivian Lagrave and the Darkstone Tablet: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
-    *Vivian Lagrave and the Darkstone Tablet: a quest of Blackrock Spire, done there or close by
-step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .accept 95926 >>Accept The Dark Crystal
-    .target Master Apothecary Faranell
-    *The Dark Crystal: done inside The Shaper's Terrace. Pick it up now, finish it with a group
-step
-    .goto Undercity,47.45,73.35
-    >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .accept 97049 >>Accept Essence of Seeping Slimes
-    .target Chemist Fuely
-    *Essence of Seeping Slimes: done inside The Shaper's Terrace. Pick it up now, finish it with a group
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .turnin -6144,1 >>Turn in The Call to Command if you have it
-    .target Varimathras
-    .isOnQuest 6144
-step
-    .goto Ironforge,76.00,10.40
-    >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Archmage Antonidas: The Unabridged Autobiography)
-    .complete 79091,1
-step
-    .goto Orgrimmar,38.70,78.40
-    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
-    .complete 79094,1
-step
-    .goto Tirisfal Glades,68.20,41.92
-    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
-    .turnin 366 >>Turn in Return the Book
-    .target Gunther Arcanus
-    .isOnQuest 366
-step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
-    .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
-    .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
-    .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
-    .target High Executor Derrington
-step
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin 79091 >>Turn in Archmage Antonidas: The Unabridged Autobiography
-    .turnin 79094 >>Turn in The Lessons of Ta'zo
-    .target Owen Thadd
-step
-    .goto Undercity,73.06,32.85
-    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
-    .accept 84394 >>Accept Greater Friend of the Library
-    .turnin 84394 >>Turn in Greater Friend of the Library
-    .target Oran Snakewrithe
 step
     .goto Undercity,69.79,43.16
     >>Talk to |cRXP_FRIENDLY_Royal Overseer Bauhaus|r
@@ -625,3 +604,16 @@ step
     .turnin 97007 >>Turn in Wood Remains
     .target Abigail Sawyer
     .isOnQuest 97007
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .accept 84394 >>Accept Greater Friend of the Library
+    .turnin 84394 >>Turn in Greater Friend of the Library
+    .target Oran Snakewrithe
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
+    .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
+    .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
+    .target High Executor Derrington

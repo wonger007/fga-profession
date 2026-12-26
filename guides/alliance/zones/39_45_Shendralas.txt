@@ -211,15 +211,26 @@ step
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
     .turnin 93594 >>Turn in Word of the Woods
     .accept 93404 >>Accept Rot and Regret
-    .accept 93601 >>Accept Passing the Blame
     .target Woodwyrd
     *Rot and Regret: done inside Maraudon. Pick it up now, finish it with a group
+step
+    .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    .accept 93601 >>Accept Passing the Blame
+    .target Woodwyrd
+    .isQuestTurnedIn 93404
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
     .turnin 93601 >>Turn in Passing the Blame
+    .target Kog'thug the Brave
+    .isOnQuest 93601
+step
+    .goto 2652,72.73,31.17
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
     .turnin -93604,1 >>Turn in Agamaggan's Blood if you have it
     .target Kog'thug the Brave
+    .isOnQuest 93604
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r

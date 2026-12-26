@@ -31,7 +31,6 @@ step
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin -98021,1 >>Turn in Journey to Sentinel Hill if you have it << Skyborne
     .accept 12 >>Accept The People's Militia
     .target Gryan Stoutmantle
 step
@@ -178,6 +177,12 @@ step
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 13 >>Turn in The People's Militia
     .target Gryan Stoutmantle
+step << Skyborne
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .turnin -98021,1 >>Turn in Journey to Sentinel Hill if you have it << Skyborne
+    .target Gryan Stoutmantle
+    .isOnQuest 98021
 step
     .goto Westfall,56.42,47.62
     >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r

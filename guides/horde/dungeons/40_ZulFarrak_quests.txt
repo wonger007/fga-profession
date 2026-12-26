@@ -48,12 +48,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Anastasia Hartwell|r
     .accept 2861 >>Accept Tabetha's Task
     .target Anastasia Hartwell
-step << Mage
-    .goto The Hinterlands,53.60,49.20
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
-    .complete 82084,1
-    .mob Savage Owlbeast
-    .mob Primitive Owlbeast
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -115,16 +109,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r
     .accept 2865 >>Accept Scarab Shells
     .target Tran'rek
-step << Mage
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
-    >>Open |cRXP_PICK_Shallow Grave|r. Loot |cRXP_LOOT_Farraki Papyrus|r (A Lesson in Literacy)
-    .complete 82084,3
-step << Rogue
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Enter Zul'Farrak with a group|r
-    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
-    .complete 80411,1
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
@@ -156,6 +140,16 @@ step
     .mob Theka the Martyr
     .mob Theka the Martyr Shapeshift
     .mob Witch Doctor Zum'rah
+step << Rogue
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
+    .complete 80411,1
+step << Mage
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Open |cRXP_PICK_Shallow Grave|r. Loot |cRXP_LOOT_Farraki Papyrus|r (A Lesson in Literacy)
+    .complete 82084,3
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r
@@ -197,12 +191,18 @@ step
     .turnin 96775 >>Turn in Zum'rah's Head
     .target Mazu'kon
 step << Mage
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin 82084 >>Turn in A Lesson in Literacy << Mage
-    .target Owen Thadd
+    .goto The Hinterlands,53.60,49.20
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
+    .complete 82084,1
+    .mob Savage Owlbeast
+    .mob Primitive Owlbeast
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
     >>Talk to |cRXP_FRIENDLY_Fahrad|r
     .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
     .target Fahrad
+step << Mage
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin 82084 >>Turn in A Lesson in Literacy << Mage
+    .target Owen Thadd

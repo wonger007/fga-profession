@@ -5,7 +5,7 @@
 << Alliance
 #name 01-13 Zephras Isle (A)
 #displayname 1-13 Zephras Isle
-#next 11-35 The Barrens (A)
+#next 09-22 Westfall (A)
 
 step
     .goto 2521,42.82,23.35

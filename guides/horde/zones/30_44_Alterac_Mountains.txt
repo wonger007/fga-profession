@@ -5,7 +5,7 @@
 << Horde
 #name 30-44 Alterac Mountains (H)
 #displayname 30-44 Alterac Mountains
-#next 40-53 The Hinterlands (H)
+#next 36-45 Riverglades (H)
 
 step
     .goto Alterac Mountains,59.96,43.74,0

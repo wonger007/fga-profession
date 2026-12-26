@@ -5,7 +5,7 @@
 << Alliance
 #name 32-57 Swamp of Sorrows (A)
 #displayname 32-57 Swamp of Sorrows
-#next 54-60 Moonglade (A)
+#next 49-60 Burning Steppes (A)
 
 step
     .goto Swamp of Sorrows,22.87,48.19,0

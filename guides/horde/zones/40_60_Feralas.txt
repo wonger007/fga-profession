@@ -5,6 +5,7 @@
 << Horde
 #name 40-60 Feralas (H)
 #displayname 40-60 Feralas
+#next 49-55 Un'Goro Crater (H)
 
 step
     .goto Feralas,60.03,66.38,0
@@ -36,12 +37,36 @@ step
     .accept 2862 >>Accept War on the Woodpaw
     .target Hadoken Swiftstrider
 step
-    .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .turnin -95033,1 >>Turn in On the Other Side if you have it
-    .accept 3121 >>Accept A Strange Request
-    .target Witch Doctor Uzer'i
-    *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
+    .goto Feralas,76.40,33.10
+    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r (Gordunni Cobalt)
+    .complete 2987,1
+step
+    .goto Feralas,76.22,29.81
+    >>Kill |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
+    .complete 2975,2
+    .mob Gordunni Ogre Mage
+step
+    .goto Feralas,74.75,26.61
+    >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
+    .complete 2975,1
+    .mob Gordunni Ogre
+step
+    .goto Feralas,75.13,29.73
+    >>Open |cRXP_PICK_Gordunni Scroll|r until you get |cRXP_LOOT_Gordunni Scroll|r, then use it to start the quest
+    .collect 9370,1,2978
+    .use 9370
+    .accept 2978 >>Accept The Gordunni Scroll
+step
+    .goto Feralas,66.99,47.23
+    >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
+    .complete 2973,1
+    .mob Sprite Darter
+    .mob Captured Sprite Darter
+step
+    .goto Feralas,60.38,57.09
+    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The Ogres of Feralas)
+    .complete 2975,3
+    .mob Gordunni Brute
 step
     .goto Feralas,70.62,54.20
     >>Kill |cRXP_ENEMY_Woodpaw Trapper|r, |cRXP_ENEMY_Woodpaw Mystic|r or |cRXP_ENEMY_Woodpaw Mongrel|r. Loot |cRXP_LOOT_Woodpaw Gnoll Mane|r (War on the Woodpaw)
@@ -50,34 +75,12 @@ step
     .mob Woodpaw Mystic
     .mob Woodpaw Mongrel
 step
-    .goto Feralas,60.38,57.09
-    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The Ogres of Feralas)
-    .complete 2975,3
-    .mob Gordunni Brute
-step
-    .goto Feralas,66.99,47.23
-    >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
-    .complete 2973,1
-    .mob Sprite Darter
-    .mob Captured Sprite Darter
-step
-    .goto Feralas,75.13,29.73
-    >>Open |cRXP_PICK_Gordunni Scroll|r until you get |cRXP_LOOT_Gordunni Scroll|r, then use it to start the quest
-    .collect 9370,1,2978
-    .use 9370
-    .accept 2978 >>Accept The Gordunni Scroll
-step
-    .goto Feralas,76.22,29.81
-    >>Kill |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
-    .complete 2975,2
-    .mob Gordunni Ogre Mage
-step
-    .goto Feralas,76.40,33.10
-    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r (Gordunni Cobalt)
-    >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
-    .complete 2987,1
-    .complete 2975,1
-    .mob Gordunni Ogre
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin -95033,1 >>Turn in On the Other Side if you have it
+    .accept 3121 >>Accept A Strange Request
+    .target Witch Doctor Uzer'i
+    *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
@@ -114,11 +117,6 @@ step
     .mob Gordunni Mauler
 step
     .goto Feralas,60.03,66.38
-    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The Ogres of Feralas)
-    .complete 2980,1
-    .mob Gordunni Shaman
-step
-    .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
     .mob Gordunni Shaman
     .mob Gordunni Brute
@@ -126,6 +124,11 @@ step
     .collect 8705,1,2766
     .use 8705
     .accept 2766 >>Accept Find OOX-22/FE!
+step
+    .goto Feralas,60.03,66.38
+    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The Ogres of Feralas)
+    .complete 2980,1
+    .mob Gordunni Shaman
 step
     .goto Feralas,58.93,64.15
     >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The Ogres of Feralas)
@@ -342,10 +345,47 @@ step
 step
     .goto Feralas,76.18,43.83
     >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
-    .accept 3063 >>Accept Vengeance on the Northspring
     .accept 3062 >>Accept Dark Heart
+    .accept 3063 >>Accept Vengeance on the Northspring
     .accept 4120 >>Accept The Strength of Corruption
     .target Talo Thornhoof
+step
+    .goto Felwood,53.81,27.74
+    >>Kill |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
+    .complete 4120,2
+    .mob Felpaw Ravager
+step
+    .goto Felwood,55.10,24.09
+    >>Kill |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
+    .complete 4120,1
+    .mob Angerclaw Grizzly
+step
+    .goto The Hinterlands,53.60,49.20
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Wildkin Muisek|r (Testing the Vessel)
+    .complete 3123,1
+    .mob Savage Owlbeast
+    .mob Primitive Owlbeast
+    .isOnQuest 3123
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin 3123 >>Turn in Testing the Vessel
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3123
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3124 >>Accept Hippogryph Muisek
+    .target Witch Doctor Uzer'i
+    .isQuestTurnedIn 3123
+step
+    .goto Feralas,55.29,64.79
+    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Hippogryph Muisek|r (Hippogryph Muisek)
+    .complete 3124,1
+    .mob Frayfeather Stagwing
+    .mob Frayfeather Hippogryph
+    .mob Frayfeather Skystormer
+    .isOnQuest 3124
 step
     .goto Feralas,55.29,64.79
     >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Resilient Sinew|r (Natural Materials)
@@ -375,29 +415,6 @@ step
     .mob Wandering Forest Walker
     .isOnQuest 3128
 step
-    .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
-    .complete 3128,2
-    .complete 3128,4
-    .mob Land Walker
-    .mob Cliff Giant
-    .mob Zapped Cliff Giant
-    .isOnQuest 3128
-step
-    .goto Feralas,37.44,15.62
-    >>Kill |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
-    .complete 3063,2
-    .mob Northspring Roguefeather
-step
-    .goto Feralas,38.86,14.63
-    >>Kill |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
-    >>Kill |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
-    .complete 3063,3
-    .complete 3063,4
-    .mob Northspring Slayer
-    .mob Northspring Windcaller
-step
     .goto Feralas,40.18,13.38
     >>Kill |cRXP_ENEMY_Northspring Harpy|r (Vengeance on the Northspring)
     .complete 3063,1
@@ -408,125 +425,34 @@ step
     .complete 3062,1
     .mob Edana Hatetalon
 step
-    .goto Felwood,53.81,27.74
-    >>Kill |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
-    .complete 4120,2
-    .mob Felpaw Ravager
+    .goto Feralas,39.14,13.05
+    >>Kill |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
+    >>Kill |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
+    .complete 3063,4
+    .complete 3063,3
+    .mob Northspring Windcaller
+    .mob Northspring Slayer
 step
-    .goto Felwood,55.10,24.09
-    >>Kill |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
-    .complete 4120,1
-    .mob Angerclaw Grizzly
+    .goto Feralas,37.44,15.62
+    >>Kill |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
+    .complete 3063,2
+    .mob Northspring Roguefeather
 step
-    .goto The Hinterlands,53.60,49.20
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Wildkin Muisek|r (Testing the Vessel)
-    .complete 3123,1
-    .mob Savage Owlbeast
-    .mob Primitive Owlbeast
-    .isOnQuest 3123
-step
-    .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .turnin 3123 >>Turn in Testing the Vessel
-    .target Witch Doctor Uzer'i
-    .isOnQuest 3123
+    .goto Feralas,39.62,22.23
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
+    .complete 3128,2
+    .complete 3128,4
+    .mob Land Walker
+    .mob Cliff Giant
+    .mob Zapped Cliff Giant
+    .isOnQuest 3128
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
     .turnin 3128 >>Turn in Natural Materials
     .target Witch Doctor Uzer'i
     .isOnQuest 3128
-step
-    .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .accept 3124 >>Accept Hippogryph Muisek
-    .target Witch Doctor Uzer'i
-    .isQuestTurnedIn 3123
-step
-    .goto Feralas,76.18,43.83
-    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
-    .turnin 3063 >>Turn in Vengeance on the Northspring
-    .turnin 3062 >>Turn in Dark Heart
-    .target Talo Thornhoof
-step
-    .goto Feralas,76.18,43.83,0
-    >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
-    .xp 54
-step
-    .goto Feralas,76.18,43.83
-    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
-    .turnin -7492,1 >>Turn in Camp Mojache if you have it
-    .turnin 4120 >>Turn in The Strength of Corruption
-    .accept 7489 >>Accept Lethtendris's Web
-    .target Talo Thornhoof
-    *Lethtendris's Web: done inside Dire Maul. Pick it up now, finish it with a group
-step
-    .goto Feralas,76.91,37.35
-    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
-    .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
-    .target Azj'Tordin
-    *Pusillin and the Elder Azj'Tordin: done inside Dire Maul. Pick it up now, finish it with a group
-step
-    .goto Feralas,62.99,30.93
-    >>Kill |cRXP_ENEMY_Mushgog|r until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
-    .mob Mushgog
-    .collect 277558,1,99234
-    .use 277558
-    .accept 99234 >>Accept Brawl at the Maul
-step
-    .goto Feralas,63.03,29.45
-    >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
-    .mob The Razza
-    .collect 277556,1,97270
-    .use 277556
-    .accept 97270 >>Accept Brawl at the Maul
-step
-    .goto Feralas,62.80,28.58
-    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
-    .mob Skarr the Unbreakable
-    .collect 277557,1,99233
-    .use 277557
-    .accept 99233 >>Accept Brawl at the Maul
-step
-    .goto Feralas,61.96,30.13
-    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 97270 >>Turn in Brawl at the Maul
-    .turnin 99233 >>Turn in Brawl at the Maul
-    .turnin 99234 >>Turn in Brawl at the Maul
-    .accept 97271 >>Accept Maul or Nothing!
-    .target Griniblix the Spectator
-step
-    .goto Feralas,62.80,28.58
-    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help). Loot |cRXP_LOOT_Skarr's Broken Gauntlet|r (Maul or Nothing!)
-    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help). Loot |cRXP_LOOT_Razza's Heart|r (Maul or Nothing!)
-    .complete 97271,3
-    .complete 97271,2
-    .mob Skarr the Unbreakable
-    .mob The Razza
-step
-    .goto Feralas,62.99,30.93
-    >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help). Loot |cRXP_LOOT_Mushgog's Crown of Thorns|r (Maul or Nothing!)
-    .complete 97271,1
-    .mob Mushgog
-step
-    .goto Feralas,61.96,30.13
-    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 97271 >>Turn in Maul or Nothing!
-    .target Griniblix the Spectator
-step
-    .goto Feralas,55.29,64.79
-    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Hippogryph Muisek|r (Hippogryph Muisek)
-    .complete 3124,1
-    .mob Frayfeather Stagwing
-    .mob Frayfeather Hippogryph
-    .mob Frayfeather Skystormer
-    .isOnQuest 3124
-step
-    .goto Feralas,74.40,44.00
-    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r
-    .accept 7481 >>Accept Elven Legends
-    .target Sage Korolusk
-    *Elven Legends: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
@@ -576,6 +502,13 @@ step
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3126
 step
+    .goto Feralas,76.18,43.83
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    .turnin 3062 >>Turn in Dark Heart
+    .turnin 3063 >>Turn in Vengeance on the Northspring
+    .turnin 4120 >>Turn in The Strength of Corruption
+    .target Talo Thornhoof
+step
     .goto Feralas,39.62,22.23
     >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Mountain Giant Muisek|r (Mountain Giant Muisek)
     .complete 3127,1
@@ -601,3 +534,73 @@ step
     .turnin 3129 >>Turn in Weapons of Spirit
     .target Witch Doctor Uzer'i
     .isOnQuest 3129
+step
+    .goto Feralas,74.40,44.00,0
+    >>|cRXP_WARN_The next quests are for level 54 and up. If you're lower, do another zone of your level first|r
+    .xp 54
+step
+    .goto Feralas,74.40,44.00
+    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r
+    .accept 7481 >>Accept Elven Legends
+    .target Sage Korolusk
+    *Elven Legends: done inside Dire Maul. Pick it up now, finish it with a group
+step
+    .goto Feralas,76.18,43.83
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    .turnin -7492,1 >>Turn in Camp Mojache if you have it
+    .accept 7489 >>Accept Lethtendris's Web
+    .target Talo Thornhoof
+    *Lethtendris's Web: done inside Dire Maul. Pick it up now, finish it with a group
+step
+    .goto Feralas,76.91,37.35
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
+    .target Azj'Tordin
+    *Pusillin and the Elder Azj'Tordin: done inside Dire Maul. Pick it up now, finish it with a group
+step
+    .goto Feralas,62.99,30.93
+    >>Kill |cRXP_ENEMY_Mushgog|r until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
+    .mob Mushgog
+    .collect 277558,1,99234
+    .use 277558
+    .accept 99234 >>Accept Brawl at the Maul
+step
+    .goto Feralas,63.03,29.45
+    >>Kill |cRXP_ENEMY_The Razza|r until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
+    .mob The Razza
+    .collect 277556,1,97270
+    .use 277556
+    .accept 97270 >>Accept Brawl at the Maul
+step
+    .goto Feralas,62.80,28.58
+    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
+    .mob Skarr the Unbreakable
+    .collect 277557,1,99233
+    .use 277557
+    .accept 99233 >>Accept Brawl at the Maul
+step
+    .goto Feralas,61.96,30.13
+    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
+    .turnin 97270 >>Turn in Brawl at the Maul
+    .turnin 99233 >>Turn in Brawl at the Maul
+    .turnin 99234 >>Turn in Brawl at the Maul
+    .accept 97271 >>Accept Maul or Nothing!
+    .target Griniblix the Spectator
+step
+    .goto Feralas,62.99,30.93
+    >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help). Loot |cRXP_LOOT_Mushgog's Crown of Thorns|r (Maul or Nothing!)
+    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help). Loot |cRXP_LOOT_Razza's Heart|r (Maul or Nothing!)
+    .complete 97271,1
+    .complete 97271,2
+    .mob Mushgog
+    .mob The Razza
+step
+    .goto Feralas,62.80,28.58
+    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help). Loot |cRXP_LOOT_Skarr's Broken Gauntlet|r (Maul or Nothing!)
+    .complete 97271,3
+    .mob Skarr the Unbreakable
+step
+    .goto Feralas,61.96,30.13
+    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
+    .turnin 97271 >>Turn in Maul or Nothing!
+    .target Griniblix the Spectator

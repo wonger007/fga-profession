@@ -5,7 +5,7 @@
 << Alliance
 #name 36-45 Riverglades (A)
 #displayname 36-45 Riverglades
-#next 43-58 Searing Gorge (A)
+#next 39-60 Feralas (A)
 
 step
     .goto 2548,66.15,79.62
@@ -1014,10 +1014,15 @@ step
     .turnin 94890 >>Turn in Bring Me His Head
     .accept 94891 >>Accept News to Farholde
     .accept 94983 >>Accept Twilight Mementos
-    .accept 94997 >>Accept Lingering Essence
     .target Sergeant Riftan
     *Twilight Mementos: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94997 >>Accept Lingering Essence
+    .target Sergeant Riftan
     *Lingering Essence: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94983
 step
     .goto 2548,31.48,73.20
     >>Kill |cRXP_ENEMY_Scaldaron|r until you get |cRXP_LOOT_Head of Scaldaron|r, then use it to start the quest
@@ -1040,17 +1045,28 @@ step
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
     .turnin 94891 >>Turn in News to Farholde
     .turnin 94907 >>Turn in A Small Favor
-    .turnin 94997 >>Turn in Lingering Essence
     .accept 94984 >>Accept Tome of Twilight
-    .accept 94998 >>Accept Curios of Curiosity
     .target Ashe Amberhall
     *Tome of Twilight: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin 94997 >>Turn in Lingering Essence
+    .target Ashe Amberhall
+    .isOnQuest 94997
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94998 >>Accept Curios of Curiosity
+    .target Ashe Amberhall
     *Curios of Curiosity: a quest of Krol'dok Stronghold, done there or close by
+    .isQuestTurnedIn 94997
 step
     .goto 2548,66.21,83.36
     >>Talk to |cRXP_FRIENDLY_Melanie Sable|r
     .turnin 94998 >>Turn in Curios of Curiosity
     .target Melanie Sable
+    .isOnQuest 94998
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r

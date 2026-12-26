@@ -5,7 +5,7 @@
 << Horde
 #name 01-12 Durotar (H)
 #displayname 1-12 Durotar
-#next 10-32 The Barrens (H)
+#next 10-30 The Barrens (H)
 
 step
     .goto Durotar,43.29,68.53
@@ -549,7 +549,6 @@ step
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
     .accept 5726 >>Accept Hidden Enemies
     .target Thrall
     *Hidden Enemies: needed for quests in Ragefire Chasm
@@ -605,6 +604,12 @@ step
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 5726 >>Turn in Hidden Enemies
     .target Thrall
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
+    .target Thrall
+    .isOnQuest 95350
 step
     .goto Durotar,41.54,18.60
     >>Talk to |cRXP_FRIENDLY_Rhinag|r

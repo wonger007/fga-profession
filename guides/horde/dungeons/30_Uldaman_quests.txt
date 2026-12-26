@@ -7,38 +7,9 @@
 #displayname Uldaman (from level 30)
 
 step
-    .goto Dustwallow Marsh,46.06,57.09,0
+    .goto Orgrimmar,59.49,36.57,0
     >>|cRXP_WARN_The quests for Uldaman open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     +Start collecting the quests
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .accept 1954 >>Accept The Infernal Orb << Mage
-    .target Tabetha
-step << Mage
-    .goto Desolace,80.47,77.84
-    >>Kill |cRXP_ENEMY_Burning Blade Summoner|r. Loot |cRXP_LOOT_Infernal Orb|r (The Infernal Orb)
-    .complete 1954,1
-    .mob Burning Blade Summoner
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1954 >>Turn in The Infernal Orb << Mage
-    .accept 1955 >>Accept The Exorcism << Mage
-    .target Tabetha
-step << Mage
-    .goto Dustwallow Marsh,45.79,56.97
-    >>Kill |cRXP_ENEMY_Demon of the Orb|r (elite, bring help) (The Exorcism)
-    >>Kill the Demon of the Orb (The Exorcism)
-    .complete 1955,1
-    .complete 1955,2
-    .mob Demon of the Orb
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1955 >>Turn in The Exorcism << Mage
-    .accept 1956 >>Accept Power in Uldaman << Mage
-    .target Tabetha
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
@@ -107,17 +78,40 @@ step
     .turnin 2283 >>Turn in Necklace Recovery
     .accept 2284 >>Accept Necklace Recovery, Take 2
     .target Dran Droffers
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .accept 1954 >>Accept The Infernal Orb << Mage
+    .target Tabetha
+step << Mage
+    .goto Desolace,80.47,77.84
+    >>Kill |cRXP_ENEMY_Burning Blade Summoner|r. Loot |cRXP_LOOT_Infernal Orb|r (The Infernal Orb)
+    .complete 1954,1
+    .mob Burning Blade Summoner
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1954 >>Turn in The Infernal Orb << Mage
+    .accept 1955 >>Accept The Exorcism << Mage
+    .target Tabetha
+step << Mage
+    .goto Dustwallow Marsh,45.79,56.97
+    >>Kill |cRXP_ENEMY_Demon of the Orb|r (elite, bring help) (The Exorcism)
+    >>Kill the Demon of the Orb (The Exorcism)
+    .complete 1955,1
+    .complete 1955,2
+    .mob Demon of the Orb
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1955 >>Turn in The Exorcism << Mage
+    .accept 1956 >>Accept Power in Uldaman << Mage
+    .target Tabetha
 step
     .goto Undercity,62.32,48.61
     >>Talk to |cRXP_FRIENDLY_Patrick Garrett|r
     .turnin 2342 >>Turn in Reclaimed Treasures
     .target Patrick Garrett
-step << Mage
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Enter Uldaman with a group|r
-    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
-    .complete 1956,1
-    .mob Obsidian Sentinel
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
@@ -157,6 +151,12 @@ step
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
     .mob Shadowforge Digger
+step << Mage
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
+    .complete 1956,1
+    .mob Obsidian Sentinel
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r

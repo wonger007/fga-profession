@@ -5,7 +5,7 @@
 << Alliance
 #name 48-58 Felwood (A)
 #displayname 48-58 Felwood
-#next 54-60 Moonglade (A)
+#next 51-60 Winterspring (A)
 
 step
     .goto Felwood,39.07,22.35,0
@@ -24,29 +24,16 @@ step
     .use 11668
     .accept 939 >>Accept Flute of Xavaric
 step
-    .goto Felwood,41.63,19.60
-    >>Kill |cRXP_ENEMY_Jadefire Trickster|r, |cRXP_ENEMY_Jadefire Hellcaller|r or |cRXP_ENEMY_Jadefire Betrayer|r. Loot |cRXP_LOOT_Jadefire Felbind|r (Flute of Xavaric)
-    .complete 939,1
-    .mob Jadefire Trickster
-    .mob Jadefire Hellcaller
-    .mob Jadefire Betrayer
-step
-    .goto Felwood,50.93,85.01
-    >>Talk to |cRXP_FRIENDLY_Grazle|r
-    .accept 8460 >>Accept Timbermaw Ally
-    .target Grazle
-step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .accept 5155 >>Accept Forces of Jaedenar
-    .target Greta Mosshoof
+    .goto Felwood,41.74,48.88
+    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Filled Tainted Ooze Jar|r (A Little Slime Goes a Long Way)
+    .complete 4512,2
+    .mob Tainted Ooze
+    .isOnQuest 4512
 step
     .goto Felwood,51.35,81.51
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
     .turnin -3942,1 >>Turn in Linken's Memory if you have it
-    .turnin 939 >>Turn in Flute of Xavaric
     .accept 4421 >>Accept The Corruption of the Jadefire
-    .accept 4441 >>Accept Felbound Ancients
     .target Eridan Bluewind
 step
     .goto Felwood,51.35,81.51
@@ -56,16 +43,39 @@ step
     *Only if you have done Linken's Memory (3942, starts in Un'Goro Crater)
     .isQuestTurnedIn 3942
 step
-    .goto Felwood,50.89,81.62
-    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
-    .accept 5156 >>Accept Verifying the Corruption
-    .target Taronn Redfeather
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .accept 5155 >>Accept Forces of Jaedenar
+    .target Greta Mosshoof
 step
-    .goto Felwood,40.63,70.60
-    >>Kill |cRXP_ENEMY_Cursed Ooze|r. Loot |cRXP_LOOT_Filled Cursed Ooze Jar|r (A Little Slime Goes a Long Way)
-    .complete 4512,1
-    .mob Cursed Ooze
-    .isOnQuest 4512
+    .goto Felwood,50.93,85.01
+    >>Talk to |cRXP_FRIENDLY_Grazle|r
+    .accept 8460 >>Accept Timbermaw Ally
+    .target Grazle
+step
+    .goto Felwood,48.39,91.40
+    >>Kill |cRXP_ENEMY_Deadwood Warrior|r (Timbermaw Ally)
+    >>Kill |cRXP_ENEMY_Deadwood Pathfinder|r (Timbermaw Ally)
+    .complete 8460,1
+    .complete 8460,2
+    .mob Deadwood Warrior
+    .mob Deadwood Pathfinder
+step
+    .goto Felwood,47.68,88.76
+    >>Kill |cRXP_ENEMY_Deadwood Gardener|r (Timbermaw Ally)
+    .complete 8460,3
+    .mob Deadwood Gardener
+step
+    .goto Felwood,40.66,85.54
+    >>Kill |cRXP_ENEMY_Jadefire Satyr|r or |cRXP_ENEMY_Jadefire Felsworn|r. Loot |cRXP_LOOT_Jadefire Felbind|r (Flute of Xavaric)
+    .complete 939,1
+    .mob Jadefire Satyr
+    .mob Jadefire Felsworn
+step
+    .goto Felwood,32.23,67.11
+    >>Kill |cRXP_ENEMY_Xavathras|r (The Corruption of the Jadefire)
+    .complete 4421,4
+    .mob Xavathras
 step
     .goto Felwood,36.90,66.85
     >>Kill |cRXP_ENEMY_Jadefire Shadowstalker|r (The Corruption of the Jadefire)
@@ -78,11 +88,6 @@ step
     .mob Jadefire Felsworn
     .mob Jadefire Rogue
 step
-    .goto Felwood,32.23,67.11
-    >>Kill |cRXP_ENEMY_Xavathras|r (The Corruption of the Jadefire)
-    .complete 4421,4
-    .mob Xavathras
-step
     .goto Felwood,36.46,61.85
     >>Kill |cRXP_ENEMY_Jaedenar Hound|r (Forces of Jaedenar)
     >>Kill |cRXP_ENEMY_Jaedenar Cultist|r (Forces of Jaedenar)
@@ -91,20 +96,50 @@ step
     .mob Jaedenar Hound
     .mob Jaedenar Cultist
 step
-    .goto Felwood,38.07,60.74
-    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r (Forces of Jaedenar)
+    .goto Felwood,37.98,60.65
     >>Kill |cRXP_ENEMY_Jaedenar Adept|r (Forces of Jaedenar)
-    .complete 5155,2
+    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r (Forces of Jaedenar)
     .complete 5155,3
-    .mob Jaedenar Guardian
+    .complete 5155,2
     .mob Jaedenar Adept
+    .mob Jaedenar Guardian
 step
-    .goto Felwood,41.74,48.88
-    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Filled Tainted Ooze Jar|r (A Little Slime Goes a Long Way)
+    .goto Felwood,44.20,65.29
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot |cRXP_LOOT_Silvery Claws|r (Silver Heart)
+    .complete 4084,1
+    .mob Angerclaw Mauler
+    .mob Felpaw Scavenger
+    .isOnQuest 4084
+step
+    .goto Felwood,51.35,81.51
+    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
+    .turnin 4421 >>Turn in The Corruption of the Jadefire
+    .turnin 939 >>Turn in Flute of Xavaric
+    .accept 4441 >>Accept Felbound Ancients
+    .accept 4906 >>Accept Further Corruption
+    .target Eridan Bluewind
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .turnin 5155 >>Turn in Forces of Jaedenar
+    .accept 5157 >>Accept Collection of the Corrupt Water
+    .target Greta Mosshoof
+step
+    .goto Felwood,50.89,81.62
+    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
+    .accept 5156 >>Accept Verifying the Corruption
+    .target Taronn Redfeather
+step
+    .goto Felwood,40.63,70.60
+    >>Kill |cRXP_ENEMY_Cursed Ooze|r. Loot |cRXP_LOOT_Filled Cursed Ooze Jar|r (A Little Slime Goes a Long Way)
     *A Little Slime Goes a Long Way: keep it, you turn it in when you go to Laris Geardawdle in Ironforge
-    .complete 4512,2
-    .mob Tainted Ooze
+    .complete 4512,1
+    .mob Cursed Ooze
     .isOnQuest 4512
+step
+    .goto Felwood,35.17,59.79
+    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
+    .complete 5157,1
 step
     .goto Felwood,41.03,41.96
     >>Explore the craters in Shatter Scar Vale (Verifying the Corruption)
@@ -123,27 +158,41 @@ step
     .mob Irontree Wanderer
     .isOnQuest 4084
 step
-    .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot |cRXP_LOOT_Silvery Claws|r (Silver Heart)
-    .complete 4084,1
-    .mob Angerclaw Mauler
-    .mob Felpaw Scavenger
-    .isOnQuest 4084
+    .goto Felwood,41.63,19.60
+    >>Kill |cRXP_ENEMY_Jadefire Trickster|r (Further Corruption)
+    >>Kill |cRXP_ENEMY_Jadefire Hellcaller|r (Further Corruption)
+    >>Kill |cRXP_ENEMY_Jadefire Betrayer|r (Further Corruption)
+    .complete 4906,3
+    .complete 4906,1
+    .complete 4906,2
+    .mob Jadefire Trickster
+    .mob Jadefire Hellcaller
+    .mob Jadefire Betrayer
 step
-    .goto Felwood,50.89,81.62
-    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
-    .turnin 5156 >>Turn in Verifying the Corruption
-    .target Taronn Redfeather
+    .goto Felwood,39.07,22.35
+    >>Kill |cRXP_ENEMY_Xavaric|r (Further Corruption)
+    .complete 4906,4
+    .mob Xavaric
+step
+    .goto Darnassus,39.18,85.59
+    >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r (Felbound Ancients)
+    .complete 4441,1
+step
+    .goto Felwood,50.93,85.01
+    >>Talk to |cRXP_FRIENDLY_Grazle|r
+    .turnin 8460 >>Turn in Timbermaw Ally
+    .target Grazle
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .turnin 5155 >>Turn in Forces of Jaedenar
-    .accept 5157 >>Accept Collection of the Corrupt Water
+    .turnin 5157 >>Turn in Collection of the Corrupt Water
+    .accept 5158 >>Accept Seeking Spiritual Aid
     .target Greta Mosshoof
+    *Seeking Spiritual Aid: keep it, you turn it in when you go to Islen Waterseer in The Barrens
 step
     .goto Felwood,51.35,81.51
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
-    .turnin 4421 >>Turn in The Corruption of the Jadefire
+    .turnin 4906 >>Turn in Further Corruption
     .target Eridan Bluewind
 step
     .goto Felwood,51.35,81.51
@@ -154,69 +203,25 @@ step
 step
     .goto Felwood,51.35,81.51
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
-    .accept 4906 >>Accept Further Corruption
-    .target Eridan Bluewind
-step
-    .goto Felwood,35.17,59.79
-    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
-    .complete 5157,1
-step
-    .goto Felwood,39.07,22.35
-    >>Kill |cRXP_ENEMY_Xavaric|r (Further Corruption)
-    .complete 4906,4
-    .mob Xavaric
-step
-    .goto Felwood,41.63,19.60
-    >>Kill |cRXP_ENEMY_Jadefire Hellcaller|r (Further Corruption)
-    >>Kill |cRXP_ENEMY_Jadefire Betrayer|r (Further Corruption)
-    >>Kill |cRXP_ENEMY_Jadefire Trickster|r (Further Corruption)
-    .complete 4906,1
-    .complete 4906,2
-    .complete 4906,3
-    .mob Jadefire Hellcaller
-    .mob Jadefire Betrayer
-    .mob Jadefire Trickster
-step
-    .goto Darnassus,39.18,85.59
-    >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r (Felbound Ancients)
-    .complete 4441,1
-step
-    .goto Felwood,48.39,91.40
-    >>Kill |cRXP_ENEMY_Deadwood Warrior|r (Timbermaw Ally)
-    >>Kill |cRXP_ENEMY_Deadwood Pathfinder|r (Timbermaw Ally)
-    .complete 8460,1
-    .complete 8460,2
-    .mob Deadwood Warrior
-    .mob Deadwood Pathfinder
-step
-    .goto Felwood,47.68,88.76
-    >>Kill |cRXP_ENEMY_Deadwood Gardener|r (Timbermaw Ally)
-    .complete 8460,3
-    .mob Deadwood Gardener
-step
-    .goto Felwood,50.93,85.01
-    >>Talk to |cRXP_FRIENDLY_Grazle|r
-    .turnin 8460 >>Turn in Timbermaw Ally
-    .target Grazle
-step
-    .goto Felwood,51.35,81.51
-    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
-    .turnin 4906 >>Turn in Further Corruption
     .turnin 4441 >>Turn in Felbound Ancients
     .accept 4442 >>Accept Purified!
     .turnin 4442 >>Turn in Purified!
     .target Eridan Bluewind
 step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .turnin 5157 >>Turn in Collection of the Corrupt Water
-    .accept 5158 >>Accept Seeking Spiritual Aid
-    .target Greta Mosshoof
-    *Seeking Spiritual Aid: keep it, you turn it in when you go to Islen Waterseer in The Barrens
+    .goto Felwood,50.89,81.62
+    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
+    .turnin 5156 >>Turn in Verifying the Corruption
+    .target Taronn Redfeather
 step
-    .goto Felwood,51.21,82.11,0
+    .goto Felwood,51.14,81.75,0
     >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
+step
+    .goto Felwood,51.14,81.75
+    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
+    .turnin -5128,1 >>Turn in Words of the High Chief if you have it
+    .accept 86577 >>Accept A Sampling of Putrescence
+    .target Kelek Skykeeper
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
@@ -236,12 +241,6 @@ step
     .accept 91952 >>Accept The Source of the Corruption
     .target Greta Mosshoof
     *The Source of the Corruption: keep it, you turn it in when you go to Ketharas in Mount Hyjal
-step
-    .goto Felwood,51.14,81.75
-    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
-    .turnin -5128,1 >>Turn in Words of the High Chief if you have it
-    .accept 86577 >>Accept A Sampling of Putrescence
-    .target Kelek Skykeeper
 step
     .goto Felwood,54.15,86.83
     >>Talk to |cRXP_FRIENDLY_Arathandris Silversky|r
@@ -307,32 +306,17 @@ step
     *Ancient Spirit: keep it, you turn it in when you go to Kayneth Stillwind in Ashenvale
     .complete 4261,1
 step
-    .goto Felwood,58.06,20.35
-    >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
-    .complete 4101,1
-    .mob Warpwood Moss Flayer
-    .mob Warpwood Shredder
-    .mob Dessecus
+    .goto Felwood,60.20,5.84
+    >>Click |cRXP_PICK_Deadwood Cauldron|r
+    .turnin -5084,1 >>Turn in Falling to Corruption if you have it
+    .isOnQuest 5084
 step
-    .goto Felwood,61.93,24.54
-    >>Talk to |cRXP_FRIENDLY_Golhine the Hooded|r
-    .turnin 86611 >>Turn in Stag Lord's Bauble
-    .target Golhine the Hooded
-step
-    .goto Felwood,64.77,8.13
-    >>Talk to |cRXP_FRIENDLY_Nafien|r
-    .turnin 8462 >>Turn in Speak to Nafien
-    .accept 8461 >>Accept Deadwood of the North
-    .target Nafien
-step
-    .goto Felwood,65.20,3.30
-    >>Click |cRXP_PICK_Book|r
-    .accept 84397 >>Accept Northern Kalimdor - A Comprehensive Guide
-step
-    .goto Felwood,65.20,3.30
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Northern Kalimdor - A Comprehensive Guide|r (Northern Kalimdor - A Comprehensive Guide)
-    *Northern Kalimdor - A Comprehensive Guide: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84397,1
+    .goto Felwood,60.20,5.84
+    >>Click |cRXP_PICK_Deadwood Cauldron|r
+    .accept 5085 >>Accept Mystery Goo
+    *Mystery Goo: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    *Only if you have done Falling to Corruption (5084, starts in Winterspring)
+    .isQuestTurnedIn 5084
 step
     .goto Felwood,65.18,2.68
     >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
@@ -348,17 +332,31 @@ step
     *Only if you have done Timbermaw Reinforcements (86798, starts in Azshara)
     .isQuestTurnedIn 86798
 step
-    .goto Felwood,60.20,5.84
-    >>Click |cRXP_PICK_Deadwood Cauldron|r
-    .turnin -5084,1 >>Turn in Falling to Corruption if you have it
-    .isOnQuest 5084
+    .goto Felwood,65.20,3.30
+    >>Click |cRXP_PICK_Book|r
+    .accept 84397 >>Accept Northern Kalimdor - A Comprehensive Guide
 step
-    .goto Felwood,60.20,5.84
-    >>Click |cRXP_PICK_Deadwood Cauldron|r
-    .accept 5085 >>Accept Mystery Goo
-    *Mystery Goo: keep it, you turn it in when you go to Donova Snowden in Winterspring
-    *Only if you have done Falling to Corruption (5084, starts in Winterspring)
-    .isQuestTurnedIn 5084
+    .goto Felwood,65.20,3.30
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Northern Kalimdor - A Comprehensive Guide|r (Northern Kalimdor - A Comprehensive Guide)
+    *Northern Kalimdor - A Comprehensive Guide: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84397,1
+step
+    .goto Felwood,64.77,8.13
+    >>Talk to |cRXP_FRIENDLY_Nafien|r
+    .turnin 8462 >>Turn in Speak to Nafien
+    .accept 8461 >>Accept Deadwood of the North
+    .target Nafien
+step
+    .goto Felwood,62.67,9.94
+    >>Kill |cRXP_ENEMY_Deadwood Shaman|r (Deadwood of the North)
+    >>Kill |cRXP_ENEMY_Deadwood Den Watcher|r (Deadwood of the North)
+    >>Kill |cRXP_ENEMY_Deadwood Avenger|r (Deadwood of the North)
+    .complete 8461,3
+    .complete 8461,1
+    .complete 8461,2
+    .mob Deadwood Shaman
+    .mob Deadwood Den Watcher
+    .mob Deadwood Avenger
 step
     .goto Felwood,62.75,7.74
     >>Kill |cRXP_ENEMY_Chieftain Bloodmaw|r. Loot |cRXP_LOOT_Bloodmaw's Basher|r (Chieftain Bloodmaw)
@@ -366,16 +364,11 @@ step
     .mob Chieftain Bloodmaw
     .isOnQuest 87346
 step
-    .goto Felwood,62.67,9.94
-    >>Kill |cRXP_ENEMY_Deadwood Den Watcher|r (Deadwood of the North)
-    >>Kill |cRXP_ENEMY_Deadwood Avenger|r (Deadwood of the North)
-    >>Kill |cRXP_ENEMY_Deadwood Shaman|r (Deadwood of the North)
-    .complete 8461,1
-    .complete 8461,2
-    .complete 8461,3
-    .mob Deadwood Den Watcher
-    .mob Deadwood Avenger
-    .mob Deadwood Shaman
+    .goto Felwood,65.18,2.68
+    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
+    .turnin 87346 >>Turn in Chieftain Bloodmaw
+    .target Gorn One Eye
+    .isOnQuest 87346
 step
     .goto Felwood,64.77,8.13
     >>Talk to |cRXP_FRIENDLY_Nafien|r
@@ -384,11 +377,17 @@ step
     .target Nafien
     *Speak to Salfa: keep it, you turn it in when you go to Salfa in Winterspring
 step
-    .goto Felwood,65.18,2.68
-    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
-    .turnin 87346 >>Turn in Chieftain Bloodmaw
-    .target Gorn One Eye
-    .isOnQuest 87346
+    .goto Felwood,58.06,20.35
+    >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
+    .complete 4101,1
+    .mob Warpwood Moss Flayer
+    .mob Warpwood Shredder
+    .mob Dessecus
+step
+    .goto Felwood,61.93,24.54
+    >>Talk to |cRXP_FRIENDLY_Golhine the Hooded|r
+    .turnin 86611 >>Turn in Stag Lord's Bauble
+    .target Golhine the Hooded
 step
     .goto Felwood,54.15,86.83
     >>Talk to |cRXP_FRIENDLY_Arathandris Silversky|r
@@ -414,10 +413,30 @@ step
     .target Greta Mosshoof
     .isQuestTurnedIn 5165
 step
-    .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
-    .complete 86577,1
-    .mob Angerclaw Mauler
+    .goto Felwood,50.96,81.58
+    >>Talk to |cRXP_FRIENDLY_Ivy Leafrunner|r
+    .accept 5249 >>Accept To Winterspring!
+    .target Ivy Leafrunner
+    *To Winterspring!: keep it, you turn it in when you go to Wynd Nightchaser in Winterspring
+step
+    .goto Felwood,41.74,48.88
+    >>Kill |cRXP_ENEMY_Tainted Ooze|r, |cRXP_ENEMY_Jaedenar Darkweaver|r or |cRXP_ENEMY_Jaedenar Enforcer|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
+    .complete 5882,1
+    .mob Tainted Ooze
+    .mob Jaedenar Darkweaver
+    .mob Jaedenar Enforcer
+step
+    .goto Felwood,38.79,46.70
+    >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
+    .complete 5242,1
+    .complete 5242,2
+    .complete 5242,3
+    .mob Salia
+    .mob Shadow Lord Fel'dan
+    .mob Moora
+    .isOnQuest 5242
 step
     .goto Felwood,38.30,50.51
     >>Kill |cRXP_ENEMY_Rakaiah|r (Retribution of the Light)
@@ -430,30 +449,10 @@ step
     .accept 5385 >>Accept The Remains of Trey Lightforge
     .target Remains of Trey Lightforge
 step
-    .goto Felwood,38.81,46.87
-    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
-    .complete 5242,1
-    .complete 5242,2
-    .complete 5242,3
-    .mob Moora
-    .mob Shadow Lord Fel'dan
-    .mob Salia
-    .isOnQuest 5242
-step
-    .goto Felwood,41.74,48.88
-    >>Kill |cRXP_ENEMY_Tainted Ooze|r, |cRXP_ENEMY_Jaedenar Darkweaver|r or |cRXP_ENEMY_Jaedenar Enforcer|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
-    .complete 5882,1
-    .mob Tainted Ooze
-    .mob Jaedenar Darkweaver
-    .mob Jaedenar Enforcer
-step
-    .goto Felwood,50.96,81.58
-    >>Talk to |cRXP_FRIENDLY_Ivy Leafrunner|r
-    .accept 5249 >>Accept To Winterspring!
-    .target Ivy Leafrunner
-    *To Winterspring!: keep it, you turn it in when you go to Wynd Nightchaser in Winterspring
+    .goto Felwood,44.20,65.29
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
+    .complete 86577,1
+    .mob Angerclaw Mauler
 step
     .goto Felwood,51.14,81.75
     >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r

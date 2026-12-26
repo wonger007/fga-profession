@@ -5,7 +5,7 @@
 << Horde
 #name 10-50 Thunder Bluff (H)
 #displayname 10-50 Thunder Bluff
-#next 49-60 Burning Steppes (H)
+#next 48-59 Felwood (H)
 
 step
     .goto Thunder Bluff,27.20,24.40,0
@@ -134,15 +134,15 @@ step
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .turnin 1064 >>Turn in Forsaken Aid
-    .target Apothecary Zamah
-    .isOnQuest 1064
-step
-    .goto Thunder Bluff,22.81,20.89
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
     .turnin -853,1 >>Turn in Apothecary Zamah if you have it
     .target Apothecary Zamah
     .isOnQuest 853
+step
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .turnin 1064 >>Turn in Forsaken Aid
+    .target Apothecary Zamah
+    .isOnQuest 1064
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
@@ -193,12 +193,6 @@ step
     *Only if you have done The Sacred Flame (1195, starts in Thunder Bluff)
     .isQuestTurnedIn 1195
 step
-    .goto Thunder Bluff,69.85,30.91
-    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .turnin -5062,1 >>Turn in Sacred Fire if you have it
-    .target Magatha Grimtotem
-    .isOnQuest 5062
-step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
     .turnin -95664,1 >>Turn in Elder Knowledge if you have it
@@ -232,88 +226,21 @@ step
     .target Arch Druid Hamuul Runetotem
     .isOnQuest 3369
 step
-    .goto Thunder Bluff,78.62,28.56,0
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
+    .turnin -5062,1 >>Turn in Sacred Fire if you have it
+    .target Magatha Grimtotem
+    .isOnQuest 5062
+step
+    .goto Mulgore,33.40,22.58
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    .turnin 98823 >>Turn in Earthen Echo
+    .target Muln Earthfury
+    .isOnQuest 98823
+step
+    .goto Thunder Bluff,34.40,46.87,0
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
-step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 936,3784
-step
-    .goto Thunder Bluff,77.46,21.97
-    >>Talk to |cRXP_FRIENDLY_Ghede|r
-    .turnin -3761,1 >>Turn in Un'Goro Soil if you have it
-    .target Ghede
-    .isOnQuest 3761
-step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .accept 3782 >>Accept Morrowgrain Research
-    .target Arch Druid Hamuul Runetotem
-    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
-    .isQuestTurnedIn 3761
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .turnin -2967,1 >>Turn in Return to Thunder Bluff if you have it
-    .target Nara Wildmane
-    .isOnQuest 2967
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .accept 2968 >>Accept A Future Task
-    .target Nara Wildmane
-    *Only if you have done Return to Thunder Bluff (2967, starts in Tanaris)
-    .isQuestTurnedIn 2967
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
-    .target Nara Wildmane
-    .isOnQuest 92346
-step
-    .goto Thunder Bluff,71.06,34.19
-    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .turnin 3782 >>Turn in Morrowgrain Research
-    .target Bashana Runetotem
-    .isOnQuest 3782
-step
-    .goto Thunder Bluff,71.06,34.19
-    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .accept 3786 >>Accept Morrowgrain Research
-    .target Bashana Runetotem
-    .isQuestTurnedIn 3782
-step
-    .goto Thunder Bluff,71.06,34.19,0
-    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (Morrowgrain Research)
-    .complete 3786,1
-    .isOnQuest 3786
-step
-    .goto Thunder Bluff,71.06,34.19
-    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .turnin 3786 >>Turn in Morrowgrain Research
-    .target Bashana Runetotem
-    .isOnQuest 3786
-step
-    .goto Thunder Bluff,45.81,64.71
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
-    .accept 3762 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Pala
-step << Orc/Skyborne/Tauren/Troll
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
-    .target Sage Truthseeker
-    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
-step
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .turnin 2968 >>Turn in A Future Task
-    .target Sage Truthseeker
-    .isOnQuest 2968
 step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
@@ -340,11 +267,22 @@ step
     .target Sage Truthseeker
     .isQuestTurnedIn 2440
 step
+    .goto Thunder Bluff,45.81,64.71
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
+    .accept 3762 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Pala
+step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
     .turnin -3518,1 >>Turn in Delivery to Magatha Grimtotem if you have it
     .target Magatha Grimtotem
     .isOnQuest 3518
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
+    .target Nara Wildmane
+    .isOnQuest 92346
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
@@ -359,13 +297,70 @@ step
     *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
     .isQuestTurnedIn 2965
 step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -2967,1 >>Turn in Return to Thunder Bluff if you have it
+    .target Nara Wildmane
+    .isOnQuest 2967
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 2968 >>Accept A Future Task
+    .target Nara Wildmane
+    *Only if you have done Return to Thunder Bluff (2967, starts in Tanaris)
+    .isQuestTurnedIn 2967
+step
+    .goto Thunder Bluff,77.46,21.97
+    >>Talk to |cRXP_FRIENDLY_Ghede|r
+    .turnin -3761,1 >>Turn in Un'Goro Soil if you have it
+    .target Ghede
+    .isOnQuest 3761
+step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
     .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
+    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
     .target Arch Druid Hamuul Runetotem
 step
-    .goto Mulgore,33.40,22.58
-    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
-    .turnin 98823 >>Turn in Earthen Echo
-    .target Muln Earthfury
-    .isOnQuest 98823
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .accept 3782 >>Accept Morrowgrain Research
+    .target Arch Druid Hamuul Runetotem
+    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
+    .isQuestTurnedIn 3761
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 3782 >>Turn in Morrowgrain Research
+    .target Bashana Runetotem
+    .isOnQuest 3782
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .accept 3786 >>Accept Morrowgrain Research
+    .target Bashana Runetotem
+    .isQuestTurnedIn 3782
+step
+    .goto Thunder Bluff,71.06,34.19,0
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (Morrowgrain Research)
+    .complete 3786,1
+    .isOnQuest 3786
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 3786 >>Turn in Morrowgrain Research
+    .target Bashana Runetotem
+    .isOnQuest 3786
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin 2968 >>Turn in A Future Task
+    .target Sage Truthseeker
+    .isOnQuest 2968
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker
+    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group

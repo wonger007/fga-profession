@@ -5,6 +5,7 @@
 << Horde
 #name 45-60 Azshara (H)
 #displayname 45-60 Azshara
+#next 51-60 Winterspring (H)
 
 step
     .goto Azshara,60.82,66.35,0

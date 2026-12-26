@@ -10,6 +10,17 @@ step
     .goto Burning Steppes,65.24,24.00,0
     >>|cRXP_WARN_The quests for Scholomance open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .accept 7638 >>Accept Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,48.43,50.22
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
+    .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
+    .accept 7637 >>Accept Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
+    .target Lord Grayson Shadowbreaker
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -25,6 +36,21 @@ step
     .turnin 4726 >>Turn in Broodling Essence
     .accept 4808 >>Accept Felnok Steelspring
     .target Tinkee Steamboil
+step << Shaman
+    .goto Ironforge,47.10,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .accept 97168 >>Accept Material Assistance << Shaman
+    .target Eldrun Stormbreaker
+step << Shaman
+    .goto Ironforge,24.73,8.16,0
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    .complete 97168,1
+step << Dwarf Paladin/Human Paladin
+    .goto Ironforge,24.73,8.16
+    >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
+    .turnin 7637 >>Turn in Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
+    .accept 7639 >>Accept To Show Due Judgment << Dwarf Paladin/Human Paladin
+    .target High Priest Rohan
 step
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
@@ -110,28 +136,12 @@ step
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
-step << Dwarf Paladin/Human Paladin
-    .goto Stormwind City,50.48,47.49
-    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .accept 7638 >>Accept Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
-    .target Duthorian Rall
-step << Dwarf Paladin/Human Paladin
-    .goto Stormwind City,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
-    .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
-    .accept 7637 >>Accept Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
-    .target Lord Grayson Shadowbreaker
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4810 >>Turn in Return to Tinkee
     .accept 4734 >>Accept Egg Freezing
     .target Tinkee Steamboil
-step << Warlock
-    .goto Burning Steppes,12.44,31.63
-    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
-    .accept 7623 >>Accept Lord Banehollow << Warlock
-    .target Gorzeeki Wildeyes
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
@@ -150,27 +160,17 @@ step
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
     .complete 4735,1
     .use 12287
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .accept 7623 >>Accept Lord Banehollow << Warlock
+    .target Gorzeeki Wildeyes
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4735 >>Turn in Egg Collection
     .accept 5522 >>Accept Leonid Barthalomew
     .target Tinkee Steamboil
-step << Shaman
-    .goto Ironforge,47.10,13.79
-    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
-    .accept 97168 >>Accept Material Assistance << Shaman
-    .target Eldrun Stormbreaker
-step << Shaman
-    .goto Ironforge,24.73,8.16,0
-    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
-    .complete 97168,1
-step << Dwarf Paladin/Human Paladin
-    .goto Ironforge,24.73,8.16
-    >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
-    .turnin 7637 >>Turn in Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
-    .accept 7639 >>Accept To Show Due Judgment << Dwarf Paladin/Human Paladin
-    .target High Priest Rohan
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
@@ -224,13 +224,23 @@ step << Dwarf Paladin/Human Paladin
     .accept 7642 >>Accept Collection of Goods << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
 step << Dwarf Paladin/Human Paladin
-    .goto Felwood,35.93,44.42,0
+    .goto 2482,68.50,47.75,0
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
     .complete 7642,4
     .complete 7642,3
     .complete 7642,2
+step << Paladin/Priest/Rogue
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99039 >>Accept The Path of Frost << Paladin/Rogue/Priest
+    .target Loren Ravenlock
+step << Dwarf Paladin/Human Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    .complete 7642,1
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
@@ -253,20 +263,6 @@ step << Warlock
     >>Get |cRXP_LOOT_Xorothian Stardust|r from |cRXP_FRIENDLY_Ur'dan|r. You may have to buy it or do something for it (Xorothian Stardust)
     .complete 7625,1
     .target Ur'dan
-step << Dwarf Paladin/Human Paladin
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
-    .complete 7642,1
-step << Paladin/Priest/Rogue
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 99039 >>Accept The Path of Frost << Paladin/Rogue/Priest
-    .target Loren Ravenlock
-step << Paladin/Priest/Rogue
-    .goto Stormwind City,59.73,33.78,0
-    >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
-    .complete 99039,1
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r
@@ -312,13 +308,10 @@ step
     .turnin 5801 >>Turn in Fire Plume Forged
     .accept 5803 >>Accept Araj's Scarab
     .target Alchemist Arbington
-step << Shaman
-    .goto Western Plaguelands,44.60,68.54
-    >>Kill |cRXP_ENEMY_Fallen Hero|r, |cRXP_ENEMY_Skeletal Warlord|r or |cRXP_ENEMY_Flesh Golem|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (Material Assistance)
-    .complete 97168,2
-    .mob Fallen Hero
-    .mob Skeletal Warlord
-    .mob Flesh Golem
+step
+    .goto Western Plaguelands,45.27,69.21
+    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
+    .complete 5803,1
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,44.60,68.54
     >>Kill |cRXP_ENEMY_Fallen Hero|r, |cRXP_ENEMY_Skeletal Warlord|r or |cRXP_ENEMY_Flesh Golem|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (The Divination Scryer)
@@ -326,10 +319,13 @@ step << Dwarf Paladin/Human Paladin
     .mob Fallen Hero
     .mob Skeletal Warlord
     .mob Flesh Golem
-step
-    .goto Western Plaguelands,45.27,69.21
-    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
-    .complete 5803,1
+step << Shaman
+    .goto Western Plaguelands,44.60,68.54
+    >>Kill |cRXP_ENEMY_Fallen Hero|r, |cRXP_ENEMY_Skeletal Warlord|r or |cRXP_ENEMY_Flesh Golem|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (Material Assistance)
+    .complete 97168,2
+    .mob Fallen Hero
+    .mob Skeletal Warlord
+    .mob Flesh Golem
 step
     .goto Western Plaguelands,42.66,83.77
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
@@ -355,43 +351,6 @@ step << Shaman
     .turnin 97168 >>Turn in Material Assistance << Shaman
     .accept 97169 >>Accept The Darkreaver Menace << Shaman
     .target Eldrun Stormbreaker
-step << Paladin/Priest/Rogue
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
-    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
-    .complete 99039,3
-    .complete 99039,2
-    .mob Darkmaster Gandling
-    .mob Ras Frostwhisper
-step << Shaman
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r (The Darkreaver Menace)
-    .complete 97169,1
-    .mob Death Knight Darkreaver
-step << Warlock
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
-    .complete 7629,1
-    .use 18688
-    .target J'eevee
-step << Dwarf Paladin/Human Paladin
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Kill |cRXP_ENEMY_Risen Construct|r or |cRXP_ENEMY_Petrified Treant|r. Loot |cRXP_LOOT_Blessed Arcanite Barding|r (Judgment and Redemption)
-    >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
-    .complete 7647,2
-    .complete 7647,1
-    .mob Risen Construct
-    .mob Petrified Treant
-step << Dwarf Paladin/Human Paladin
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
-    .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
-    .target Darkreaver's Fallen Charger
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -419,6 +378,45 @@ step
     .mob Vectus
     .mob Doctor Theolen Krastinov
     .mob Plagued Hatchling
+step << Dwarf Paladin/Human Paladin
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
+    >>Kill |cRXP_ENEMY_Risen Construct|r or |cRXP_ENEMY_Petrified Treant|r. Loot |cRXP_LOOT_Blessed Arcanite Barding|r (Judgment and Redemption)
+    .complete 7647,1
+    .complete 7647,2
+    .mob Risen Construct
+    .mob Petrified Treant
+step << Warlock
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
+    .complete 7629,1
+    .use 18688
+    .target J'eevee
+step << Dwarf Paladin/Human Paladin
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
+    .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .target Darkreaver's Fallen Charger
+step << Shaman
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r (The Darkreaver Menace)
+    .complete 97169,1
+    .mob Death Knight Darkreaver
+step << Paladin/Priest/Rogue
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
+    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
+    .complete 99039,1
+    .complete 99039,2
+    .complete 99039,3
+    .mob Ras Frostwhisper
+    .mob Darkmaster Gandling
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r

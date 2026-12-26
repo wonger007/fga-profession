@@ -5,6 +5,7 @@
 << Horde
 #name 42-60 Blasted Lands (H)
 #displayname 42-60 Blasted Lands
+#next 54-60 Mount Hyjal (H)
 
 step
     .goto Blasted Lands,50.55,14.20,0

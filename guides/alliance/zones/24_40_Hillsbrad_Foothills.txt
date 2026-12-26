@@ -5,7 +5,7 @@
 << Alliance
 #name 24-40 Hillsbrad Foothills (A)
 #displayname 24-40 Hillsbrad Foothills
-#next 40-51 The Hinterlands (A)
+#next 30-53 Alterac Mountains (A)
 
 step
     .goto Hillsbrad Foothills,50.57,57.09,0

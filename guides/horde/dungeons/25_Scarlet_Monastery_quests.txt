@@ -7,7 +7,7 @@
 #displayname Scarlet Monastery (from level 25)
 
 step
-    .goto Silverpine Forest,47.12,70.99,0
+    .goto Undercity,56.25,92.20,0
     >>|cRXP_WARN_The quests for Scarlet Monastery open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step << Rogue
@@ -151,21 +151,6 @@ step
     .turnin 1159 >>Turn in Test of Lore
     .accept 1160 >>Accept Test of Lore
     .target Parqual Fintallas
-step << Rogue
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
-    .complete 78676,1
-step << Mage
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
-    .complete 1951,1
-step << Orc/Skyborne/Tauren/Troll
-    .goto Tirisfal Glades,82.60,33.80
-    >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Compendium of the Fallen|r. Loot |cRXP_LOOT_Compendium of the Fallen|r (Compendium of the Fallen)
-    .complete 1049,1
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
@@ -191,6 +176,21 @@ step
     .mob Scarlet Commander Mograine
     .mob Herod
     .mob Houndmaster Loksey
+step << Orc/Skyborne/Tauren/Troll
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Compendium of the Fallen|r. Loot |cRXP_LOOT_Compendium of the Fallen|r (Compendium of the Fallen)
+    .complete 1049,1
+step << Mage
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
+    .complete 1951,1
+step << Rogue
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
+    .complete 78676,1
 step
     .goto Undercity,57.80,65.42
     >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
@@ -220,13 +220,13 @@ step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .turnin 78676 >>Turn in The Eye of Bhossca << Rogue
-step << Mage
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1951 >>Turn in Rituals of Power << Mage
-    .target Tabetha
 step << Orc/Skyborne/Tauren/Troll
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .turnin 1049 >>Turn in Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
     .target Sage Truthseeker
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin 1951 >>Turn in Rituals of Power << Mage
+    .target Tabetha

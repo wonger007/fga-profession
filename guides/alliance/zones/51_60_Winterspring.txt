@@ -5,6 +5,7 @@
 << Alliance
 #name 51-60 Winterspring (A)
 #displayname 51-60 Winterspring
+#next 54-60 Moonglade (A)
 
 step
     .goto Winterspring,61.92,38.30,0

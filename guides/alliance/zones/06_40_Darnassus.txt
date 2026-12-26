@@ -5,7 +5,7 @@
 << Alliance
 #name 06-40 Darnassus (A)
 #displayname 6-40 Darnassus
-#next 39-45 Shen'dralas (A)
+#next 17-35 Duskwood (A)
 
 step
     .goto Darnassus,31.24,84.51,0
@@ -70,6 +70,12 @@ step
     >>Do what the quest log asks here (Eyes of the Sentinels)
     .complete 98067,4
     .use 279378
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    .turnin 2498 >>Turn in Return to Denalan
+    .target Denalan
+    .isOnQuest 2498
 step
     .goto Darnassus,40.35,88.68
     >>Talk to |cRXP_FRIENDLY_Lariia|r
@@ -147,6 +153,12 @@ step << NightElf
     >>Talk to |cRXP_FRIENDLY_Mydrannul|r
     .accept 6344 >>Accept Nessa Shadowsong << NightElf
     .target Mydrannul
+step << NightElf
+    .goto Teldrassil,56.26,92.44
+    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
+    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
+    .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
+    .target Nessa Shadowsong
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
@@ -207,12 +219,6 @@ step
     *Only if you have done Velinde Starsong (1037, starts in Ashenvale)
     .isQuestTurnedIn 1037
 step
-    .goto Darnassus,61.77,39.18
-    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
-    .turnin -1044,1 >>Turn in Answered Questions if you have it
-    .target Thyn'tel Bladeweaver
-    .isOnQuest 1044
-step
     .goto Darnassus,59.51,45.38
     >>Talk to |cRXP_FRIENDLY_Mathiel|r
     .accept 2925 >>Accept Klockmort's Essentials
@@ -245,14 +251,8 @@ step
     *The Barrens Port: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
     .isQuestTurnedIn 1038
 step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
-    .turnin 2498 >>Turn in Return to Denalan
-    .target Denalan
-    .isOnQuest 2498
-step << NightElf
-    .goto Teldrassil,56.26,92.44
-    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
-    .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
-    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
-    .target Nessa Shadowsong
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .turnin -1044,1 >>Turn in Answered Questions if you have it
+    .target Thyn'tel Bladeweaver
+    .isOnQuest 1044

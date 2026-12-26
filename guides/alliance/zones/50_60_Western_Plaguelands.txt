@@ -5,6 +5,7 @@
 << Alliance
 #name 50-60 Western Plaguelands (A)
 #displayname 50-60 Western Plaguelands
+#next 52-60 Eastern Plaguelands (A)
 
 step
     .goto Western Plaguelands,42.70,84.03,0
@@ -393,9 +394,14 @@ step
     .goto Western Plaguelands,43.45,83.73
     >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
     .accept 5343 >>Accept Barov Family Fortune
-    .accept 5344 >>Accept The Last Barov
     .target Weldon Barov
     *Barov Family Fortune: done inside Scholomance. Pick it up now, finish it with a group
+step
+    .goto Western Plaguelands,43.45,83.73
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    .accept 5344 >>Accept The Last Barov
+    .target Weldon Barov
+    .isQuestTurnedIn 5343
 step
     .goto Western Plaguelands,45.27,69.21
     >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
@@ -452,6 +458,7 @@ step
     >>Kill |cRXP_ENEMY_Alexi Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Alexi Barov|r (The Last Barov)
     .complete 5344,1
     .mob Alexi Barov
+    .isOnQuest 5344
 step
     .goto Western Plaguelands,42.66,83.77
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
@@ -484,6 +491,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
     .turnin 5344 >>Turn in The Last Barov
     .target Weldon Barov
+    .isOnQuest 5344
 step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
@@ -516,19 +524,35 @@ step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
-    .accept 5515 >>Accept Krastinov's Bag of Horrors
-    .accept 5384 >>Accept Kirtonos the Herald
     .target Eva Sarkhoff
     *Doctor Theolen Krastinov, the Butcher: done inside Scholomance. Pick it up now, finish it with a group
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
+    .accept 5515 >>Accept Krastinov's Bag of Horrors
+    .target Eva Sarkhoff
     *Krastinov's Bag of Horrors: done inside Scholomance. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5382
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
+    .accept 5384 >>Accept Kirtonos the Herald
+    .target Eva Sarkhoff
     *Kirtonos the Herald: done inside Scholomance. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5515
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin -5465,1 >>Turn in Soulbound Keepsake if you have it
+    .target Magistrate Marduke
+    .isOnQuest 5465
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .accept 5461 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
     *The Human, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
+    .isQuestTurnedIn 5384
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
@@ -649,11 +673,18 @@ step
     .goto Arathi Highlands,18.50,66.20
     >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
     .complete 5461,1
+    .isOnQuest 5461
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
+    .target Magistrate Marduke
+    .isOnQuest 5461
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .accept 5462 >>Accept The Dying, Ras Frostwhisper
     .target Magistrate Marduke
     *The Dying, Ras Frostwhisper: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
     *The Dying, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
+    .isQuestTurnedIn 5461

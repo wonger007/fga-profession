@@ -93,13 +93,13 @@ step
     .mob Young Night Web Spider
 step
     .goto Tirisfal Glades,24.71,59.37
-    >>Kill |cRXP_ENEMY_Webbed Forsaken|r or |cRXP_ENEMY_Forsaken Adventurer|r (A Light in the Darkness)
+    >>Go to |cRXP_PICK_Webbed Forsaken|r or |cRXP_PICK_Forsaken Adventurer|r and do what the quest asks (A Light in the Darkness)
     >>Kill |cRXP_ENEMY_Night Web Spider|r (Night Web's Hollow)
     .complete 98389,1
     .complete 380,2
-    .mob Webbed Forsaken
-    .mob Forsaken Adventurer
     .mob Night Web Spider
+    .target Webbed Forsaken
+    .target Forsaken Adventurer
 step
     .goto Tirisfal Glades,31.17,65.08
     >>Go to |cRXP_PICK_Marla's Grave|r and do what the quest asks (Marla's Last Wish)
@@ -352,11 +352,11 @@ step
     .complete 99144,1
 step
     .goto Tirisfal Glades,39.43,55.28
-    >>Kill |cRXP_ENEMY_Deathguard Veteran|r or |cRXP_ENEMY_Deathguard Simmer|r. The quest gives you an item for this (Discipline)
+    >>Go to |cRXP_PICK_Deathguard Veteran|r or |cRXP_PICK_Deathguard Simmer|r and do what the quest asks (Discipline)
     .complete 99134,1
     .use 286176
-    .mob Deathguard Veteran
-    .mob Deathguard Simmer
+    .target Deathguard Veteran
+    .target Deathguard Simmer
 step
     .goto Tirisfal Glades,43.06,54.69
     >>Get |cRXP_LOOT_Gordo's Report|r from |cRXP_FRIENDLY_Gordo|r. You may have to buy it or do something for it (Patience)

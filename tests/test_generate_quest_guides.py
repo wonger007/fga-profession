@@ -198,6 +198,30 @@ class Zones(unittest.TestCase):
         self.assertEqual(sorted(order), [0, 1, 2, 3, 4])
         self.assertEqual([i for i in order if i < 3], everyone)
 
+    def test_what_follows_a_dungeon_quest_waits_for_it(self):
+        out = zone({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Next", 1, preQuestSingle=table(10))})
+        step = next(step for step in out.split("\nstep") if ".accept 11 " in step)
+        self.assertNotIn(".accept 10 ", step)
+        self.assertIn(".isQuestTurnedIn 10", step)
+
+    def test_level_bands_are_finished_before_the_next(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        quests = {q: quest(f"Low {q}", 1, kill=[3]) for q in range(10, 16)}
+        quests[16] = quest("Trip", 1, taker=9, requiredLevel=10)
+        quests[17] = quest("Back", 9, taker=1, preQuestSingle=table(16))
+        quests |= {q: quest(f"High {q}", 1, kill=[3], requiredLevel=20, questLevel=22) for q in range(20, 26)}
+        out = zone(quests)
+        self.assertLess(out.index(".turnin 17 "), out.index(".xp 20"), out)  # ten levels are too long to wait
+
+    def test_lead_ins_to_a_quest_for_some_are_for_them(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        w = world({
+            10: quest("Letter", 9, taker=1), 11: quest("Oath", 1, preQuestSingle=table(10), requiredRaces=1),
+            12: quest("Fine", 2),
+        })
+        out = text(*gen.zone_guide(w, WESTFALL, {11, 12}))
+        self.assertRegex(out, r"step << [^\n]*\n\.goto Westfall,50\.00,50\.00[^s]*[^\0]*?turnin -10,1")
+
     def test_starting_zones_begin_at_the_lowest_quest(self):
         out = zone({
             10: quest("Later", 2, requiredLevel=1, questLevel=6), 11: quest("First", 1, requiredLevel=1, questLevel=1),

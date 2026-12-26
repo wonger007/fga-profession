@@ -143,6 +143,31 @@ def extract_faction(tag: str | None) -> str | None:
     return None
 
 
+def check_audience(path, lines: list[str]) -> list[str]:
+    """Steps for everybody have something for everybody, and nobody is told to enter a dungeon they are in."""
+    errors, entered = [], None
+    steps = "\n".join(line.strip() for line in lines).split("\nstep")[1:]
+    for idx, step in enumerate(steps, 1):
+        head, *body = step.split("\n")
+        shared = "<<" not in head
+        quests = [line for line in body if re.match(r"\.(accept|turnin) ", line)]
+        sure = [line for line in quests if not line.startswith(".turnin -")]
+        if shared and len(sure) < len(quests) and sure and all("<<" in line for line in sure) and not any(
+            line.startswith((".isOnQuest", ".complete")) for line in body
+        ):
+            errors.append(f"{path}: step {idx}: shown to everybody, but only some can do anything there")
+        enter = next((m[1] for line in body if (m := re.match(r">>\|cRXP_WARN_Enter (.+) with a group\|r", line))), None)
+        if enter and enter == entered:
+            errors.append(f"{path}: step {idx}: says to enter {enter} right after a step inside")
+        still = any(line.startswith(">>|cRXP_WARN_Still inside ") for line in body)
+        conditional = any(line.startswith((".isOnQuest", ".isQuestTurnedIn")) for line in body)
+        if enter and shared and not conditional:
+            entered = enter
+        elif not enter and not still and shared:
+            entered = None
+    return errors
+
+
 def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
     """Quests are accepted first, then done, then turned in. One brought from another guide needs .isOnQuest instead."""
     errors: list[str] = []
@@ -278,6 +303,8 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
             errors.append(f"{path}: step {idx} has no .goto waypoint")
         if not has_autocomplete:
             errors.append(f"{path}: step {idx} has no autocompleting objective")
+
+    errors += check_audience(path, lines)
 
     for lineno, raw in enumerate(lines, start=1):
         s = raw.strip()

@@ -5,7 +5,7 @@
 << Horde
 #name 48-59 Felwood (H)
 #displayname 48-59 Felwood
-#next 54-60 Moonglade (H)
+#next 51-60 Winterspring (H)
 
 step
     .goto Felwood,51.35,81.51,0

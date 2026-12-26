@@ -5,7 +5,7 @@
 << Horde
 #name 17-42 Duskwood (H)
 #displayname 17-42 Duskwood
-#next 42-60 Blasted Lands (H)
+#next 40-60 Feralas (H)
 
 step
     .goto Duskwood,87.81,35.63

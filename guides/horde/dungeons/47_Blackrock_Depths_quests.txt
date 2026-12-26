@@ -432,7 +432,7 @@ step
     .target Grark Lorkrub
 step
     .goto Burning Steppes,25.73,27.10,0
-    >>Get |cRXP_LOOT_Thorium Shackles|r. Check the quest log for where (Precarious Predicament)
+    >>You already carry |cRXP_LOOT_Thorium Shackles|r (Precarious Predicament)
     +Precarious Predicament: part 1 done
 step
     .goto Burning Steppes,25.73,27.10

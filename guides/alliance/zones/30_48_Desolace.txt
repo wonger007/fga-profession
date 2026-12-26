@@ -5,7 +5,7 @@
 << Alliance
 #name 30-48 Desolace (A)
 #displayname 30-48 Desolace
-#next 44-60 Blasted Lands (A)
+#next 39-60 Feralas (A)
 
 step
     .goto Desolace,66.52,7.91,0

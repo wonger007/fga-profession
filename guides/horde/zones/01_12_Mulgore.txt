@@ -5,7 +5,7 @@
 << Horde
 #name 01-12 Mulgore (H)
 #displayname 1-12 Mulgore
-#next 10-32 The Barrens (H)
+#next 10-30 The Barrens (H)
 
 step
     .goto Mulgore,44.47,77.50
@@ -250,6 +250,14 @@ step << Tauren
     >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Talon|r (Poison Water)
     .complete 748,2
     .mob Plainstrider
+step
+    .goto Mulgore,39.99,69.50
+    >>Kill |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Chakuyak's Pelt|r (Chakuyak)
+    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Heart|r (Mazzranache)
+    .complete 96130,1
+    .complete 766,1
+    .mob Chakuyak
+    .mob Prairie Wolf
 step << Tauren
     .goto Mulgore,39.99,69.50
     >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Paw|r (Poison Water)
@@ -257,17 +265,11 @@ step << Tauren
     .mob Prairie Wolf
     .mob Chakuyak
 step
-    .goto Mulgore,39.99,69.50
-    >>Kill |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Chakuyak's Pelt|r (Chakuyak)
-    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Heart|r (Mazzranache)
+    .goto Mulgore,38.69,68.60
     >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Swoop Gizzard|r (Mazzranache)
     >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Trophy Swoop Quill|r (Swoop Hunting)
-    .complete 96130,1
-    .complete 766,1
     .complete 766,4
     .complete 761,1
-    .mob Chakuyak
-    .mob Prairie Wolf
     .mob Wiry Swoop
 step
     .goto Mulgore,38.91,66.14
@@ -423,6 +425,11 @@ step
     .goto Mulgore,33.35,22.54
     >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
     .turnin -95349,1 >>Turn in The Earthen Ring if you have it
+    .target Alaana Stormwalker
+    .isOnQuest 95349
+step << Skyborne
+    .goto Mulgore,33.35,22.54
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
     .accept 95350 >>Accept Welcome to Azeroth << Skyborne
     .target Alaana Stormwalker
     *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar

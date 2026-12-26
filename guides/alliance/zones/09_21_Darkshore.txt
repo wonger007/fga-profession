@@ -195,20 +195,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4681 >>Turn in Washed Ashore
     .target Gwennyth Bly'Leggonde
-step << NightElf
-    .goto Darkshore,36.77,44.28
-    >>Talk to |cRXP_FRIENDLY_Laird|r
-    .turnin -6342,1 >>Turn in Flight to Auberdine if you have it << NightElf
-    .target Laird
-    .isOnQuest 6342
-step << NightElf
-    .goto Darkshore,36.77,44.28
-    >>Talk to |cRXP_FRIENDLY_Laird|r
-    .accept 6343 >>Accept Return to Nessa << NightElf
-    .target Laird
-    *Return to Nessa: keep it, you turn it in when you go to Nessa Shadowsong in Teldrassil
-    *Only if you have done Flight to Auberdine (6342, starts in Teldrassil)
-    .isQuestTurnedIn 6342
 step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
@@ -309,6 +295,20 @@ step
     .turnin 4725 >>Turn in Beached Sea Turtle
     .turnin 4727 >>Turn in Beached Sea Turtle
     .target Gwennyth Bly'Leggonde
+step << NightElf
+    .goto Darkshore,36.77,44.28
+    >>Talk to |cRXP_FRIENDLY_Laird|r
+    .turnin -6342,1 >>Turn in Flight to Auberdine if you have it << NightElf
+    .target Laird
+    .isOnQuest 6342
+step << NightElf
+    .goto Darkshore,36.77,44.28
+    >>Talk to |cRXP_FRIENDLY_Laird|r
+    .accept 6343 >>Accept Return to Nessa << NightElf
+    .target Laird
+    *Return to Nessa: keep it, you turn it in when you go to Nessa Shadowsong in Teldrassil
+    *Only if you have done Flight to Auberdine (6342, starts in Teldrassil)
+    .isQuestTurnedIn 6342
 step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r

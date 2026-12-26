@@ -3,15 +3,15 @@
 #group Forever Zone Leveling
 #subgroup Level 31-40
 << Horde
-#name 32-60 Dustwallow Marsh (H)
-#displayname 32-60 Dustwallow Marsh
+#name 32-53 Dustwallow Marsh (H)
+#displayname 32-53 Dustwallow Marsh
+#next 43-54 Searing Gorge (H)
 
 step
     .goto Dustwallow Marsh,31.11,66.14,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Deadmire: level 42, from Melor Stonehoof in Thunder Bluff
     *Cortello's Riddle: from A Soggy Scroll in Swamp of Sorrows
-    *Emberstrife: from Myranda the Hag in Western Plaguelands
     +On my way
 step
     .goto Dustwallow Marsh,29.63,48.62
@@ -33,9 +33,9 @@ step
 step
     .goto Dustwallow Marsh,36.42,31.88
     >>Talk to |cRXP_FRIENDLY_Krog|r
+    .turnin 1269 >>Turn in Lieutenant Paval Reethe
     .turnin 1268 >>Turn in Suspicious Hoofprints
     .turnin 1251 >>Turn in The Black Shield
-    .turnin 1269 >>Turn in Lieutenant Paval Reethe
     .accept 1321 >>Accept The Black Shield
     .target Krog
 step
@@ -44,20 +44,11 @@ step
     .accept 1201 >>Accept Theramore Spies
     .target Nazeer Bloodpike
 step
-    .goto Dustwallow Marsh,40.94,25.52
-    >>Kill |cRXP_ENEMY_Theramore Infiltrator|r (Theramore Spies)
-    .complete 1201,1
-    .mob Theramore Infiltrator
-step
-    .goto Dustwallow Marsh,46.88,17.52
-    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
-    .accept 1270 >>Accept Stinky's Escape
-    .target "Stinky" Ignatz
-step
-    .goto Dustwallow Marsh,48.87,24.58
-    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
-    *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
-    .complete 1270,1
+    .goto Dustwallow Marsh,36.53,30.79
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    .turnin 1321 >>Turn in The Black Shield
+    .accept 1322 >>Accept The Black Shield
+    .target Do'gol
 step
     .goto Dustwallow Marsh,57.40,20.20
     >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
@@ -94,16 +85,25 @@ step
     .accept 1206 >>Accept Jarl Needs Eyes
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
-    .turnin 1321 >>Turn in The Black Shield
-    .accept 1322 >>Accept The Black Shield
-    .target Do'gol
+    .goto Dustwallow Marsh,40.65,35.32
+    >>Kill |cRXP_ENEMY_Theramore Infiltrator|r (Theramore Spies)
+    .complete 1201,1
+    .mob Theramore Infiltrator
+step
+    .goto Dustwallow Marsh,40.96,36.69
+    >>Talk to |cRXP_FRIENDLY_Ogron|r
+    .accept 1273 >>Accept Questioning Reethe
+    .target Ogron
+step
+    .goto Dustwallow Marsh,35.15,38.26
+    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
+    .turnin 1177 >>Turn in Hungry!
+    .target Mudcrush Durtfeet
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1238 >>Turn in The Lost Report
     .turnin 1201 >>Turn in Theramore Spies
+    .turnin 1238 >>Turn in The Lost Report
     .accept 1202 >>Accept The Theramore Docks
     .target Nazeer Bloodpike
 step
@@ -114,15 +114,15 @@ step
     .mob Darkmist Spider
     .mob Darkmist Lurker
 step
-    .goto Dustwallow Marsh,35.15,38.26
-    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
-    .turnin 1177 >>Turn in Hungry!
-    .target Mudcrush Durtfeet
+    .goto Dustwallow Marsh,46.88,17.52
+    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
+    .accept 1270 >>Accept Stinky's Escape
+    .target "Stinky" Ignatz
 step
-    .goto Dustwallow Marsh,40.96,36.69
-    >>Talk to |cRXP_FRIENDLY_Ogron|r
-    .accept 1273 >>Accept Questioning Reethe
-    .target Ogron
+    .goto Dustwallow Marsh,48.87,24.58
+    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
+    *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
+    .complete 1270,1
 step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
@@ -202,15 +202,6 @@ step
     .accept 1169 >>Accept Identifying the Brood
     .target Draz'Zilb
 step
-    .goto Dustwallow Marsh,38.66,65.57
-    >>Open |cRXP_PICK_Mok'Morokk's Grog|r. Loot |cRXP_LOOT_Mok'Morokk's Grog|r (Overlord Mok'Morokk's Concern)
-    .complete 1166,2
-step
-    .goto Dustwallow Marsh,37.81,68.23
-    >>Kill |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
-    .complete 1168,3
-    .mob Firemane Scalebane
-step
     .goto Dustwallow Marsh,34.16,69.01
     >>Kill |cRXP_ENEMY_Bloodfen Razormaw|r or |cRXP_ENEMY_Bloodfen Lashtail|r. Loot |cRXP_LOOT_Intact Raptor Hide|r (Skin Careful, Skin Sharp)
     .complete 98192,1
@@ -219,7 +210,26 @@ step
 step
     .goto Dustwallow Marsh,36.64,69.57
     >>Open |cRXP_PICK_Mok'Morokk's Strongbox|r. Loot |cRXP_LOOT_Mok'Morokk's Strongbox|r (Overlord Mok'Morokk's Concern)
+    >>Kill |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
     .complete 1166,3
+    .complete 1168,3
+    .mob Firemane Scalebane
+step
+    .goto Dustwallow Marsh,38.66,65.57
+    >>Open |cRXP_PICK_Mok'Morokk's Grog|r. Loot |cRXP_LOOT_Mok'Morokk's Grog|r (Overlord Mok'Morokk's Concern)
+    .complete 1166,2
+step
+    .goto Dustwallow Marsh,40.60,66.00
+    >>Kill |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
+    .complete 1168,1
+    .mob Firemane Scout
+step
+    .goto Dustwallow Marsh,43.80,66.20
+    >>Kill |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
+    >>Open |cRXP_PICK_Mok'Morokk's Snuff|r. Loot |cRXP_LOOT_Mok'Morokk's Snuff|r (Overlord Mok'Morokk's Concern)
+    .complete 1168,2
+    .complete 1166,1
+    .mob Firemane Ash Tail
 step
     .goto Dustwallow Marsh,44.40,78.40
     >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Tongue|r (Identifying the Brood)
@@ -229,17 +239,14 @@ step
     .mob Searing Hatchling
     .mob Searing Whelp
 step
-    .goto Dustwallow Marsh,44.53,66.04
-    >>Open |cRXP_PICK_Mok'Morokk's Snuff|r. Loot |cRXP_LOOT_Mok'Morokk's Snuff|r (Overlord Mok'Morokk's Concern)
-    >>Kill |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
-    .complete 1166,1
-    .complete 1168,2
-    .mob Firemane Ash Tail
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    .turnin 1240 >>Turn in The Troll Witchdoctor
+    .target Kin'weelay
 step
-    .goto Dustwallow Marsh,40.60,66.00
-    >>Kill |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
-    .complete 1168,1
-    .mob Firemane Scout
+    .goto Stranglethorn Vale,32.22,27.60
+    >>Click |cRXP_PICK_Bubbling Cauldron|r
+    .accept 1261 >>Accept Marg Speaks
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
@@ -285,12 +292,16 @@ step
     .mob Deadmire
     .isOnQuest 1205
 step
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin -2861,1 >>Turn in Tabetha's Task if you have it
-    .accept 2846 >>Accept Tiara of the Deep
-    .target Tabetha
-    *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .goto Dustwallow Marsh,56.60,62.60
+    >>Kill |cRXP_ENEMY_Muckshell Razorclaw|r, |cRXP_ENEMY_Muckshell Scrabbler|r or |cRXP_ENEMY_Muckshell Pincer|r. Loot |cRXP_LOOT_Jeweled Pendant|r (Marg Speaks)
+    .complete 1261,1
+    .mob Muckshell Razorclaw
+    .mob Muckshell Scrabbler
+    .mob Muckshell Pincer
+step
+    .goto Dustwallow Marsh,48.38,75.96
+    >>Go to |cRXP_PICK_Egg of Onyxia|r and do what the quest asks (The Brood of Onyxia)
+    .complete 1172,1
 step
     .goto Dustwallow Marsh,40.97,75.68
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
@@ -299,17 +310,13 @@ step
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
     .accept 98205 >>Accept Whelps are the Worst!
+    .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
     .target Drazzit Dripvalve
 step
     .goto Dustwallow Marsh,43.17,76.10
     >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
     .complete 98215,1
-step
-    .goto Dustwallow Marsh,48.38,75.96
-    >>Go to |cRXP_PICK_Egg of Onyxia|r and do what the quest asks (The Brood of Onyxia)
-    .complete 1172,1
 step
     .goto Dustwallow Marsh,45.90,76.97
     >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
@@ -334,6 +341,13 @@ step
     .turnin 98231 >>Turn in Active Ingredient
     .target Gizzix Grimegurgle
 step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin -2861,1 >>Turn in Tabetha's Task if you have it
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
+    *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
+step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
     .turnin 1172 >>Turn in The Brood of Onyxia
@@ -354,6 +368,13 @@ step
     .turnin 1173 >>Turn in Challenge Overlord Mok'Morokk
     .target Draz'Zilb
 step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .turnin 1261 >>Turn in Marg Speaks
+    .accept 1262 >>Accept Report to Zor
+    .target Nazeer Bloodpike
+    *Report to Zor: keep it, you turn it in when you go to Zor Lonetree in Orgrimmar
+step
     .goto Dustwallow Marsh,35.21,30.66,0
     >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
@@ -364,6 +385,33 @@ step
     .accept 95284 >>Accept The Elite of the Elite
     .target Nazeer Bloodpike
     *The Elite of the Elite: needed for quests in Alcaz Prison
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .turnin -625,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 625
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .accept 626 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to Cortello's Treasure in The Hinterlands
+    *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 625
+step
+    .goto Dustwallow Marsh,56.37,87.83
+    >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
+    *Seal of Ascension: keep it, you turn it in when you go to Scarshield Infiltrator in Blackrock Spire
+    .complete 4743,1
+    .isOnQuest 4743
+step
+    .goto Dustwallow Marsh,70.43,19.08
+    >>Talk to |cRXP_FRIENDLY_Dead Orc|r
+    .accept 95483 >>Accept Thrall Needs to Know
+    .target Dead Orc
+    *Thrall Needs to Know: keep it, you turn it in when you go to Thrall in Orgrimmar
+    *Thrall Needs to Know: a quest of Alcaz Prison, done there or close by
+    *Only if you have done Bad News for Folkar (96369)
+    .isQuestTurnedIn 96369
 step
     .goto Dustwallow Marsh,70.30,18.85
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
@@ -389,150 +437,3 @@ step
     *No Orc Left Behind: done inside Alcaz Prison. Pick it up now, finish it with a group
     *A Little Payback: done inside Alcaz Prison. Pick it up now, finish it with a group
     *Blood Red Bandanas: done inside Alcaz Prison. Pick it up now, finish it with a group
-step
-    .goto Dustwallow Marsh,70.43,19.08
-    >>Talk to |cRXP_FRIENDLY_Dead Orc|r
-    .accept 95483 >>Accept Thrall Needs to Know
-    .target Dead Orc
-    *Thrall Needs to Know: keep it, you turn it in when you go to Thrall in Orgrimmar
-    *Thrall Needs to Know: a quest of Alcaz Prison, done there or close by
-    *Only if you have done Bad News for Folkar (96369)
-    .isQuestTurnedIn 96369
-step
-    .goto Dustwallow Marsh,31.11,66.14
-    >>Click |cRXP_PICK_Musty Scroll|r
-    .turnin -625,1 >>Turn in Cortello's Riddle if you have it
-    .isOnQuest 625
-step
-    .goto Dustwallow Marsh,31.11,66.14
-    >>Click |cRXP_PICK_Musty Scroll|r
-    .accept 626 >>Accept Cortello's Riddle
-    *Cortello's Riddle: keep it, you turn it in when you go to Cortello's Treasure in The Hinterlands
-    *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
-    .isQuestTurnedIn 625
-step
-    .goto Dustwallow Marsh,56.37,87.83,0
-    >>|cRXP_WARN_The next quests are for level 57 and up. If you're lower, do another zone of your level first|r
-    .xp 57
-step
-    .goto Dustwallow Marsh,56.37,87.83
-    >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
-    *Seal of Ascension: keep it, you turn it in when you go to Scarshield Infiltrator in Blackrock Spire
-    .complete 4743,1
-    .isOnQuest 4743
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin -6570,1 >>Turn in Emberstrife if you have it
-    .target Emberstrife
-    .isOnQuest 6570
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .accept 6582 >>Accept The Test of Skulls, Scryer
-    .target Emberstrife
-    *The Test of Skulls, Scryer: needed for quests in Blackrock Spire
-    *Only if you have done Emberstrife (6570, starts in Western Plaguelands)
-    .isQuestTurnedIn 6570
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .accept 6583 >>Accept The Test of Skulls, Somnus
-    .target Emberstrife
-    *The Test of Skulls, Somnus: needed for quests in Blackrock Spire
-    *Only if you have done Emberstrife (6570, starts in Western Plaguelands)
-    .isQuestTurnedIn 6570
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .accept 6584 >>Accept The Test of Skulls, Chronalis
-    .target Emberstrife
-    *The Test of Skulls, Chronalis: needed for quests in Blackrock Spire
-    *Only if you have done Emberstrife (6570, starts in Western Plaguelands)
-    .isQuestTurnedIn 6570
-step
-    .goto Tanaris,64.16,48.49
-    >>Kill |cRXP_ENEMY_Chronalis|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Chronalis|r (The Test of Skulls, Chronalis)
-    .complete 6584,1
-    .mob Chronalis
-    .isOnQuest 6584
-step
-    .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
-    .turnin 1240 >>Turn in The Troll Witchdoctor
-    .target Kin'weelay
-step
-    .goto Stranglethorn Vale,32.22,27.60
-    >>Click |cRXP_PICK_Bubbling Cauldron|r
-    .accept 1261 >>Accept Marg Speaks
-step
-    .goto Swamp of Sorrows,76.00,66.60
-    >>Kill |cRXP_ENEMY_Somnus|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Somnus|r (The Test of Skulls, Somnus)
-    .complete 6583,1
-    .mob Somnus
-    .isOnQuest 6583
-step
-    .goto Winterspring,52.71,55.89
-    >>Kill |cRXP_ENEMY_Scryer|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Scryer|r (The Test of Skulls, Scryer)
-    .complete 6582,1
-    .mob Scryer
-    .isOnQuest 6582
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6584 >>Turn in The Test of Skulls, Chronalis
-    .target Emberstrife
-    .isOnQuest 6584
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6583 >>Turn in The Test of Skulls, Somnus
-    .target Emberstrife
-    .isOnQuest 6583
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6582 >>Turn in The Test of Skulls, Scryer
-    .target Emberstrife
-    .isOnQuest 6582
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .accept 6585 >>Accept The Test of Skulls, Axtroz
-    .target Emberstrife
-    *The Test of Skulls, Axtroz: needed for quests in Blackrock Spire
-    .isQuestTurnedIn 6582
-step
-    .goto Dustwallow Marsh,56.60,62.60
-    >>Kill |cRXP_ENEMY_Muckshell Razorclaw|r, |cRXP_ENEMY_Muckshell Scrabbler|r or |cRXP_ENEMY_Muckshell Pincer|r. Loot |cRXP_LOOT_Jeweled Pendant|r (Marg Speaks)
-    .complete 1261,1
-    .mob Muckshell Razorclaw
-    .mob Muckshell Scrabbler
-    .mob Muckshell Pincer
-step
-    .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1261 >>Turn in Marg Speaks
-    .accept 1262 >>Accept Report to Zor
-    .target Nazeer Bloodpike
-    *Report to Zor: keep it, you turn it in when you go to Zor Lonetree in Orgrimmar
-step
-    .goto Wetlands,81.82,48.24
-    >>Kill |cRXP_ENEMY_Axtroz|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Axtroz|r (The Test of Skulls, Axtroz)
-    .complete 6585,1
-    .mob Axtroz
-    .isOnQuest 6585
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6585 >>Turn in The Test of Skulls, Axtroz
-    .target Emberstrife
-    .isOnQuest 6585
-step
-    .goto Dustwallow Marsh,56.66,87.72
-    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .accept 6601 >>Accept Ascension...
-    .target Emberstrife
-    *Ascension...: keep it, you turn it in when you go to Rexxar in Desolace
-    *Ascension...: needed for quests in Blackrock Spire
-    .isQuestTurnedIn 6585

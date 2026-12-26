@@ -5,7 +5,7 @@
 << Alliance
 #name 11-35 The Barrens (A)
 #displayname 11-35 The Barrens
-#next 32-57 Swamp of Sorrows (A)
+#next 18-32 Ashenvale (A)
 
 step
     .goto The Barrens,56.52,7.45,0
