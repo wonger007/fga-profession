@@ -56,30 +56,7 @@ step
     .target Yuka Screwspigot
     *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame (level 52)
-    .target Cyrus Therepentous
-    *A Taste of Flame: needed for quests in Blackrock Depths
-    *Only if you have done Trinkets... (3481, starts in Searing Gorge)
-    .isQuestTurnedIn 3481
-step
-    .goto Burning Steppes,95.09,31.56
-    >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
-    >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
-    .complete 4022,1
-    .complete 4022,2
-    .mob Frenzied Black Drake
-    .target Cyrus Therepentous
-    .isOnQuest 4022
-step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4022 >>Turn in A Taste of Flame
-    .target Cyrus Therepentous
-    .isOnQuest 4022
-step
-    .goto Burning Steppes,91.86,38.48
+    .goto Burning Steppes,81.01,28.20
     >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
     .complete 4726,1
 step
@@ -107,21 +84,6 @@ step
     >>Open |cRXP_PICK_Tablet of the Seven|r. Loot |cRXP_LOOT_Tablet Transcript|r (Tablet of the Seven)
     .complete 4296,1
 step
-    .goto Burning Steppes,62.77,34.99
-    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
-    *The Rise of the Machines: keep it, you turn it in when you go to Hierophant Theodora Mulvadania in Badlands
-    .complete 4061,1
-    .mob War Reaver
-    .mob Greater Obsidian Elemental
-    .isOnQuest 4061
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .turnin 4296 >>Turn in Tablet of the Seven
-    .accept 4123 >>Accept The Heart of the Mountain (level 50)
-    .target Maxwort Uberglint
-    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4726 >>Turn in Broodling Essence
@@ -130,9 +92,97 @@ step
     *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
     *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
 step
-    .goto Burning Steppes,65.24,24.00,0
-    >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
-    .xp 55
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .turnin 4296 >>Turn in Tablet of the Seven
+    .target Maxwort Uberglint
+step
+    .goto Burning Steppes,65.15,23.91,0
+    >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
+    .xp 52
+step
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .accept 4123 >>Accept The Heart of the Mountain
+    .target Maxwort Uberglint
+    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
+step
+    .goto Burning Steppes,40.20,34.24
+    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
+    .turnin -4122,1 >>Turn in Grark Lorkrub if you have it
+    .target Grark Lorkrub
+    .isOnQuest 4122
+step
+    .goto Burning Steppes,40.20,34.24
+    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
+    .accept 4121 >>Accept Precarious Predicament
+    .target Grark Lorkrub
+    *Precarious Predicament: needed for quests in Blackrock Depths
+    *Only if you have done Grark Lorkrub (4122, starts in Badlands)
+    .isQuestTurnedIn 4122
+step
+    .goto Burning Steppes,25.73,27.10
+    >>Prisoner Transport (Precarious Predicament)
+    *Precarious Predicament: keep it, you turn it in when you go to Lexlort in Badlands
+    .complete 4121,1
+    .complete 4121,2
+    .isOnQuest 4121
+step
+    .goto Burning Steppes,62.77,34.99
+    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
+    *The Rise of the Machines: keep it, you turn it in when you go to Hierophant Theodora Mulvadania in Badlands
+    .complete 4061,1
+    .mob War Reaver
+    .mob Greater Obsidian Elemental
+    .isOnQuest 4061
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .accept 4022 >>Accept A Taste of Flame
+    .target Cyrus Therepentous
+    *A Taste of Flame: needed for quests in Blackrock Depths
+    *Only if you have done Trinkets... (3481, starts in Searing Gorge)
+    .isQuestTurnedIn 3481
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin -4023,1 >>Turn in A Taste of Flame if you have it
+    .target Cyrus Therepentous
+    .isOnQuest 4023
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
+    >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
+    .complete 4022,1
+    .complete 4022,2
+    .mob Frenzied Black Drake
+    .target Cyrus Therepentous
+    .isOnQuest 4022
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin 4022 >>Turn in A Taste of Flame
+    .target Cyrus Therepentous
+    .isOnQuest 4022
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .accept 4024 >>Accept A Taste of Flame
+    .target Cyrus Therepentous
+    *A Taste of Flame: done inside Blackrock Depths. Pick it up now, finish it with a group
+    .isQuestTurnedIn 4022
+step
+    .goto Burning Steppes,65.89,21.92,0
+    >>|cRXP_WARN_The next quests are for level 56 and up. If you're lower, do another zone of your level first|r
+    .xp 56
+step
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .accept 4729 >>Accept Kibler's Exotic Pets
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .target Kibler
+    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -170,36 +220,6 @@ step
     .target Ragged John
     *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,40.20,34.24
-    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
-    .turnin -4122,1 >>Turn in Grark Lorkrub if you have it
-    .target Grark Lorkrub
-    .isOnQuest 4122
-step
-    .goto Burning Steppes,40.20,34.24
-    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
-    .accept 4121 >>Accept Precarious Predicament
-    .target Grark Lorkrub
-    *Precarious Predicament: needed for quests in Blackrock Depths
-    *Only if you have done Grark Lorkrub (4122, starts in Badlands)
-    .isQuestTurnedIn 4122
-step
-    .goto Burning Steppes,25.73,27.10
-    >>Prisoner Transport (Precarious Predicament)
-    *Precarious Predicament: keep it, you turn it in when you go to Lexlort in Badlands
-    .complete 4121,1
-    .complete 4121,2
-    .isOnQuest 4121
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Click |cRXP_PICK_Book|r
-    .accept 84396 >>Accept Magma or Lava?
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
-    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84396,1
-step
     .goto Burning Steppes,53.00,24.40
     >>Talk to |cRXP_FRIENDLY_Red Bag|r
     .turnin -84146,1 >>Turn in Red Bag Blues if you have it
@@ -219,23 +239,11 @@ step
     .complete 84211,2
     .isOnQuest 84211
 step
-    .goto Burning Steppes,65.89,21.92
-    >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
-    .target Kibler
-    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
-    *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .goto Burning Steppes,26.40,24.45
+    >>Click |cRXP_PICK_Book|r
+    .accept 84396 >>Accept Magma or Lava?
 step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin -4023,1 >>Turn in A Taste of Flame if you have it
-    .target Cyrus Therepentous
-    .isOnQuest 4023
-step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4024 >>Accept A Taste of Flame
-    .target Cyrus Therepentous
-    *A Taste of Flame: done inside Blackrock Depths. Pick it up now, finish it with a group
-    .isQuestTurnedIn 4022
+    .goto Burning Steppes,26.40,24.45
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
+    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete 84396,1

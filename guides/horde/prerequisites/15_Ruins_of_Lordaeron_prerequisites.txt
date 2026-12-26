@@ -120,5 +120,5 @@ step
     *The Wrath of Rath'mael
     *The New Plague
     *You get these inside: Unending Torment, Crest of Lordaeron
-    *These open after a visit: Unending Torment
+    *These open after a visit: Unending Torment (next part)
     +Ready to go in

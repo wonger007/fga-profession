@@ -35,33 +35,33 @@ step
     .accept 96010 >>Accept Fragments of the Pylons
     .target Mordent Evenshade
 step
-    .goto Desolace,36.38,85.69
-    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
-    .complete 96010,2
-step
-    .goto Desolace,50.42,86.65
-    >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
-    .accept 7067 >>Accept The Pariah's Instructions
-    .target Centaur Pariah
-step
-    .goto Desolace,68.07,79.04
-    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
-    .complete 96010,1
-step
-    .goto Desolace,62.20,39.63
-    >>Talk to |cRXP_FRIENDLY_Willow|r
-    .accept 7028 >>Accept Twisted Evils (level 41)
-    .target Willow
+    .goto Orgrimmar,39.16,86.27
+    >>Talk to |cRXP_FRIENDLY_Uthel'nay|r
+    .accept 7068 >>Accept Shadowshard Fragments
+    .target Uthel'nay
 step
     .goto Mulgore,32.63,24.20
     >>Talk to |cRXP_FRIENDLY_Olana Brighthoof|r
     .accept 96776 >>Accept An'she's Radiance (level 43)
     .target Olana Brighthoof
 step
-    .goto Orgrimmar,39.16,86.27
-    >>Talk to |cRXP_FRIENDLY_Uthel'nay|r
-    .accept 7068 >>Accept Shadowshard Fragments
-    .target Uthel'nay
+    .goto Desolace,62.20,39.63
+    >>Talk to |cRXP_FRIENDLY_Willow|r
+    .accept 7028 >>Accept Twisted Evils (level 41)
+    .target Willow
+step
+    .goto Desolace,68.07,79.04
+    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
+    .complete 96010,1
+step
+    .goto Desolace,50.42,86.65
+    >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
+    .accept 7067 >>Accept The Pariah's Instructions
+    .target Centaur Pariah
+step
+    .goto Desolace,36.38,85.69
+    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
+    .complete 96010,2
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -133,25 +133,25 @@ step
     +Rot and Regret: part 2 done
     .target Woodwyrd
 step
-    .goto Desolace,23.22,70.33
-    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
-    .accept 7029 >>Accept Vyletongue Corruption (level 41)
-    .target Vark Battlescar
-step
     .goto Desolace,26.87,77.67
     >>Talk to |cRXP_FRIENDLY_Selendra|r
     .accept 7064 >>Accept Corruption of Earth and Seed (level 45)
     .target Selendra
 step
-    .goto Desolace,33.22,65.67
-    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
-    +Vyletongue Corruption: part 2 done
-    *Vyletongue Corruption: outside the instance, before you go in
+    .goto Desolace,23.22,70.33
+    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
+    .accept 7029 >>Accept Vyletongue Corruption (level 41)
+    .target Vark Battlescar
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
     .accept 7044 >>Accept Legends of Maraudon (level 41)
     .target Cavindra
+step
+    .goto Desolace,33.22,65.67
+    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
+    +Vyletongue Corruption: part 2 done
+    *Vyletongue Corruption: outside the instance, before you go in
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
@@ -162,7 +162,6 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_You're at Maraudon. These quests should be in your log:|r
-    *Shadowshard Fragments
     *Twisted Evils
     *Vyletongue Corruption
     *The Pariah's Instructions
@@ -170,5 +169,6 @@ step
     *Rot and Regret
     *Corruption of Earth and Seed
     *An'she's Radiance
+    *Shadowshard Fragments: done already, turn it in when you go to Uthel'nay in Orgrimmar
     *You get these inside: The Scepter of Celebras, Seed of Life
     +Ready to go in

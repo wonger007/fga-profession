@@ -22,15 +22,15 @@ step
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,62.55,69.85
-    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
-    .complete 276,1
-    .mob Mosshide Gnoll
-step
     .goto Wetlands,63.79,63.21
     >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
     .complete 276,2
     .mob Mosshide Mongrel
+step
+    .goto Wetlands,62.55,69.85
+    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
+    .complete 276,1
+    .mob Mosshide Gnoll
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -84,10 +84,14 @@ step
     .complete 95646,1
     .mob Highland Horror
 step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .turnin 95646 >>Turn in Horrors in the Highland
+    .target Rethiel the Greenwarden
+step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_You're at Excavation Site: Wetlands. These quests should be in your log:|r
     *Highland Hides
-    *Horrors in the Highland
     *Lost in the Thicket Things
     *Songblade Search
     *You get these inside: Fallen in the Fen, Heartwoven, Lost Relic Carry

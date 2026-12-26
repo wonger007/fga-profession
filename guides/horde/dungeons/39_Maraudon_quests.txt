@@ -133,25 +133,25 @@ step
     +Rot and Regret: part 2 done
     .target Woodwyrd
 step
-    .goto Desolace,23.22,70.33
-    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
-    .accept 7029 >>Accept Vyletongue Corruption (level 41)
-    .target Vark Battlescar
-step
     .goto Desolace,26.87,77.67
     >>Talk to |cRXP_FRIENDLY_Selendra|r
     .accept 7064 >>Accept Corruption of Earth and Seed (level 45)
     .target Selendra
 step
-    .goto Desolace,33.22,65.67
-    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
-    +Vyletongue Corruption: part 2 done
-    *Vyletongue Corruption: outside the instance, before you go in
+    .goto Desolace,23.22,70.33
+    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
+    .accept 7029 >>Accept Vyletongue Corruption (level 41)
+    .target Vark Battlescar
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
     .accept 7044 >>Accept Legends of Maraudon (level 41)
     .target Cavindra
+step
+    .goto Desolace,33.22,65.67
+    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
+    +Vyletongue Corruption: part 2 done
+    *Vyletongue Corruption: outside the instance, before you go in
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)

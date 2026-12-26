@@ -183,14 +183,17 @@ step
     .target Marshal Maxwell
 step
     .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
-    .mob Overmaster Pyron
+    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
+    .mob Anvilrage Overseer
+    .mob Anvilrage Warden
+    .mob Anvilrage Guardsman
     .collect 11446,1,4264
     .use 11446
     .accept 4264 >>Accept A Crumpled Up Note
 step
     .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
     .turnin 4264 >>Turn in A Crumpled Up Note
     .accept 4282 >>Accept A Shred of Hope

@@ -18,99 +18,37 @@ step
     *Guarding Secrets: from Crazed Owlbeast in Winterspring
     +On my way
 step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .accept 5155 >>Accept Forces of Jaedenar
-    .target Greta Mosshoof
-step
     .goto Felwood,50.93,85.01
     >>Talk to |cRXP_FRIENDLY_Grazle|r
     .accept 8460 >>Accept Timbermaw Ally
     .target Grazle
 step
-    .goto Felwood,48.39,91.40
-    >>Kill |cRXP_ENEMY_Deadwood Warrior|r (Timbermaw Ally)
-    >>Kill |cRXP_ENEMY_Deadwood Pathfinder|r (Timbermaw Ally)
-    .complete 8460,1
-    .complete 8460,2
-    .mob Deadwood Warrior
-    .mob Deadwood Pathfinder
-step
     .goto Felwood,47.68,88.76
     >>Kill |cRXP_ENEMY_Deadwood Gardener|r (Timbermaw Ally)
+    >>Kill |cRXP_ENEMY_Deadwood Pathfinder|r (Timbermaw Ally)
     .complete 8460,3
+    .complete 8460,2
     .mob Deadwood Gardener
+    .mob Deadwood Pathfinder
 step
-    .goto Felwood,37.72,61.33
-    >>Kill |cRXP_ENEMY_Jaedenar Cultist|r (Forces of Jaedenar)
-    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r (Forces of Jaedenar)
-    >>Kill |cRXP_ENEMY_Jaedenar Adept|r (Forces of Jaedenar)
-    .complete 5155,4
-    .complete 5155,2
-    .complete 5155,3
-    .mob Jaedenar Cultist
-    .mob Jaedenar Guardian
-    .mob Jaedenar Adept
-step
-    .goto Felwood,34.80,52.73
-    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r
-    .accept 6162 >>Accept A Husband's Last Battle
-    .target Dreka'Sur
-step
-    .goto Felwood,36.46,61.85
-    >>Kill |cRXP_ENEMY_Jaedenar Hound|r (Forces of Jaedenar)
-    .complete 5155,1
-    .mob Jaedenar Hound
-step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .turnin 5155 >>Turn in Forces of Jaedenar
-    .accept 5157 >>Accept Collection of the Corrupt Water
-    .target Greta Mosshoof
+    .goto Felwood,48.39,91.40
+    >>Kill |cRXP_ENEMY_Deadwood Warrior|r (Timbermaw Ally)
+    .complete 8460,1
+    .mob Deadwood Warrior
 step
     .goto Felwood,50.93,85.01
     >>Talk to |cRXP_FRIENDLY_Grazle|r
     .turnin 8460 >>Turn in Timbermaw Ally
     .target Grazle
 step
-    .goto Felwood,48.23,94.28
-    >>Kill |cRXP_ENEMY_Overlord Ror|r. Loot |cRXP_LOOT_Overlord Ror's Claw|r (A Husband's Last Battle)
-    .complete 6162,1
-    .mob Overlord Ror
-step
-    .goto Felwood,35.17,59.79
-    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
-    .complete 5157,1
-step
-    .goto Felwood,34.80,52.73
-    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r
-    .turnin 6162 >>Turn in A Husband's Last Battle
-    .target Dreka'Sur
-step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .turnin 5157 >>Turn in Collection of the Corrupt Water
-    .accept 5158 >>Accept Seeking Spiritual Aid
-    .target Greta Mosshoof
-    *Seeking Spiritual Aid: keep it, you turn it in when you go to Islen Waterseer in The Barrens
-step
     .goto Felwood,51.21,82.11,0
-    >>|cRXP_WARN_The next quests are for level 51 and up. If you're lower, do another zone of your level first|r
-    .xp 51
+    >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
+    .xp 48
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .turnin -5159,1 >>Turn in Cleansed Water Returns to Felwood if you have it
-    .accept 91952 >>Accept The Source of the Corruption (level 55)
+    .accept 5155 >>Accept Forces of Jaedenar
     .target Greta Mosshoof
-    *The Source of the Corruption: keep it, you turn it in when you go to Ketharas in Mount Hyjal
-step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .accept 5165 >>Accept Dousing the Flames of Protection
-    .target Greta Mosshoof
-    *Only if you have done Cleansed Water Returns to Felwood (5159, starts in The Barrens)
-    .isQuestTurnedIn 5159
 step
     .goto Felwood,51.35,81.51
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
@@ -125,16 +63,142 @@ step
     *Only if you have done Linken's Memory (3942, starts in Un'Goro Crater)
     .isQuestTurnedIn 3942
 step
-    .goto Felwood,51.14,81.75
-    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
-    .turnin -5128,1 >>Turn in Words of the High Chief if you have it
-    .accept 86577 >>Accept A Sampling of Putrescence
-    .target Kelek Skykeeper
-step
     .goto Felwood,50.89,81.62
     >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
     .accept 5156 >>Accept Verifying the Corruption
     .target Taronn Redfeather
+step
+    .goto Felwood,44.20,65.29
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot |cRXP_LOOT_Silvery Claws|r (Silver Heart)
+    .complete 4084,1
+    .mob Angerclaw Mauler
+    .mob Felpaw Scavenger
+    .isOnQuest 4084
+step
+    .goto Felwood,38.07,60.74
+    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r (Forces of Jaedenar)
+    >>Kill |cRXP_ENEMY_Jaedenar Adept|r (Forces of Jaedenar)
+    >>Kill |cRXP_ENEMY_Jaedenar Cultist|r (Forces of Jaedenar)
+    .complete 5155,2
+    .complete 5155,3
+    .complete 5155,4
+    .mob Jaedenar Guardian
+    .mob Jaedenar Adept
+    .mob Jaedenar Cultist
+step
+    .goto Felwood,36.46,61.85
+    >>Kill |cRXP_ENEMY_Jaedenar Hound|r (Forces of Jaedenar)
+    .complete 5155,1
+    .mob Jaedenar Hound
+step
+    .goto Felwood,34.80,52.73
+    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r
+    .accept 6162 >>Accept A Husband's Last Battle
+    .target Dreka'Sur
+step
+    .goto Felwood,34.21,52.34
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    .turnin -6605,1 >>Turn in A Strange One if you have it
+    .accept 4505 >>Accept Well of Corruption (level 49)
+    .target Winna Hazzard
+step
+    .goto Felwood,41.03,41.96
+    >>Explore the craters in Shatter Scar Vale (Verifying the Corruption)
+    >>Kill |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
+    >>Kill |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
+    .complete 5156,1
+    .complete 5156,2
+    .complete 5156,3
+    .mob Entropic Horror
+    .mob Entropic Beast
+step
+    .goto Felwood,47.84,26.45
+    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot |cRXP_LOOT_Irontree Heart|r (Silver Heart)
+    .complete 4084,2
+    .mob Irontree Stomper
+    .mob Irontree Wanderer
+    .isOnQuest 4084
+step
+    .goto Felwood,51.35,81.51
+    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
+    .turnin 4084 >>Turn in Silver Heart
+    .target Eridan Bluewind
+    .isOnQuest 4084
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .turnin 5155 >>Turn in Forces of Jaedenar
+    .accept 5157 >>Accept Collection of the Corrupt Water
+    .target Greta Mosshoof
+step
+    .goto Felwood,48.23,94.28
+    >>Kill |cRXP_ENEMY_Overlord Ror|r. Loot |cRXP_LOOT_Overlord Ror's Claw|r (A Husband's Last Battle)
+    .complete 6162,1
+    .mob Overlord Ror
+step
+    .goto Felwood,32.32,66.56
+    >>Open |cRXP_PICK_Corrupted Moonwell Spell Focus|r. Loot |cRXP_LOOT_Filled Flasket|r (Well of Corruption)
+    .complete 4505,1
+step
+    .goto Felwood,35.17,59.79
+    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r (Collection of the Corrupt Water)
+    .complete 5157,1
+step
+    .goto Felwood,34.21,52.34
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    .turnin 4505 >>Turn in Well of Corruption
+    .accept 4506 >>Accept Corrupted Sabers (level 49)
+    .target Winna Hazzard
+step
+    .goto Felwood,34.31,52.02
+    >>Go to |cRXP_PICK_Common Kitten|r and do what the quest asks (Corrupted Sabers)
+    .complete 4506,1
+    .use 12565
+    .target Common Kitten
+step
+    .goto Felwood,34.21,52.34
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    .turnin 4506 >>Turn in Corrupted Sabers
+    .target Winna Hazzard
+step
+    .goto Felwood,34.80,52.73
+    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r
+    .turnin 6162 >>Turn in A Husband's Last Battle
+    .target Dreka'Sur
+step
+    .goto Felwood,50.89,81.62
+    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
+    .turnin 5156 >>Turn in Verifying the Corruption
+    .target Taronn Redfeather
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .turnin 5157 >>Turn in Collection of the Corrupt Water
+    .accept 5158 >>Accept Seeking Spiritual Aid
+    .target Greta Mosshoof
+    *Seeking Spiritual Aid: keep it, you turn it in when you go to Islen Waterseer in The Barrens
+step
+    .goto Felwood,51.21,82.11,0
+    >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
+    .xp 52
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .turnin -5159,1 >>Turn in Cleansed Water Returns to Felwood if you have it
+    .target Greta Mosshoof
+    .isOnQuest 5159
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .accept 5165 >>Accept Dousing the Flames of Protection
+    .target Greta Mosshoof
+    *Only if you have done Cleansed Water Returns to Felwood (5159, starts in The Barrens)
+    .isQuestTurnedIn 5159
+step
+    .goto Felwood,51.14,81.75
+    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
+    .accept 86577 >>Accept A Sampling of Putrescence
+    .target Kelek Skykeeper
 step
     .goto Felwood,50.93,85.01
     >>Talk to |cRXP_FRIENDLY_Grazle|r
@@ -150,13 +214,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Maybess Riverbreeze|r
     .accept 4102 >>Accept Cleansing Felwood
     .target Maybess Riverbreeze
-step
-    .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot |cRXP_LOOT_Silvery Claws|r (Silver Heart)
-    .complete 4084,1
-    .mob Angerclaw Mauler
-    .mob Felpaw Scavenger
-    .isOnQuest 4084
 step
     .goto Felwood,44.20,65.29
     >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
@@ -176,19 +233,15 @@ step
     .use 13140
     .accept 5202 >>Accept A Strange Red Key
 step
-    .goto Felwood,37.68,52.69
-    >>Go to |cRXP_PICK_Brazier of Malice|r and do what the quest asks (Dousing the Flames of Protection)
-    >>Go to |cRXP_PICK_Brazier of Suffering|r and do what the quest asks (Dousing the Flames of Protection)
-    .complete 5165,2
-    .complete 5165,3
-    .use 12906
-    .isOnQuest 5165
+    .goto Felwood,34.21,52.34
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    .turnin 86612 >>Turn in Stag Lord's Bauble
+    .target Winna Hazzard
 step
-    .goto Felwood,36.48,55.19
-    >>Go to |cRXP_PICK_Brazier of Hatred|r and do what the quest asks (Dousing the Flames of Protection)
-    .complete 5165,4
-    .use 12906
-    .isOnQuest 5165
+    .goto Felwood,34.73,52.79
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    .accept 4521 >>Accept Wild Guardians
+    .target Trull Failbane
 step
     .goto Felwood,36.21,55.47
     >>Talk to |cRXP_FRIENDLY_Captured Arko'narin|r
@@ -202,47 +255,19 @@ step
 step
     .goto Felwood,36.27,56.30
     >>Go to |cRXP_PICK_Brazier of Pain|r and do what the quest asks (Dousing the Flames of Protection)
+    >>Go to |cRXP_PICK_Brazier of Hatred|r and do what the quest asks (Dousing the Flames of Protection)
     .complete 5165,1
+    .complete 5165,4
     .use 12906
     .isOnQuest 5165
 step
-    .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
-    .turnin -4882,1 >>Turn in Guarding Secrets if you have it
-    .accept 4521 >>Accept Wild Guardians (level 52)
-    .target Trull Failbane
-step
-    .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
-    .accept 4883 >>Accept Guarding Secrets (level 52)
-    .target Trull Failbane
-    *Guarding Secrets: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
-    *Only if you have done Guarding Secrets (4882, starts in Winterspring)
-    .isQuestTurnedIn 4882
-step
-    .goto Felwood,34.21,52.34
-    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
-    .turnin -6605,1 >>Turn in A Strange One if you have it
-    .turnin 86612 >>Turn in Stag Lord's Bauble
-    .accept 4505 >>Accept Well of Corruption
-    .target Winna Hazzard
-step
-    .goto Felwood,41.03,41.96
-    >>Explore the craters in Shatter Scar Vale (Verifying the Corruption)
-    >>Kill |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
-    >>Kill |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
-    .complete 5156,1
-    .complete 5156,2
-    .complete 5156,3
-    .mob Entropic Beast
-    .mob Entropic Horror
-step
-    .goto Felwood,47.84,26.45
-    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot |cRXP_LOOT_Irontree Heart|r (Silver Heart)
-    .complete 4084,2
-    .mob Irontree Stomper
-    .mob Irontree Wanderer
-    .isOnQuest 4084
+    .goto Felwood,36.73,53.27
+    >>Go to |cRXP_PICK_Brazier of Suffering|r and do what the quest asks (Dousing the Flames of Protection)
+    >>Go to |cRXP_PICK_Brazier of Malice|r and do what the quest asks (Dousing the Flames of Protection)
+    .complete 5165,3
+    .complete 5165,2
+    .use 12906
+    .isOnQuest 5165
 step
     .goto Felwood,58.06,20.35
     >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
@@ -251,20 +276,17 @@ step
     .mob Warpwood Shredder
     .mob Dessecus
 step
-    .goto Felwood,64.77,8.13
-    >>Talk to |cRXP_FRIENDLY_Nafien|r
-    .turnin 8462 >>Turn in Speak to Nafien
-    .accept 8461 >>Accept Deadwood of the North
-    .target Nafien
+    .goto Felwood,60.20,5.84
+    >>Click |cRXP_PICK_Deadwood Cauldron|r
+    .turnin -5084,1 >>Turn in Falling to Corruption if you have it
+    .isOnQuest 5084
 step
-    .goto Felwood,65.20,3.30
-    >>Click |cRXP_PICK_Book|r
-    .accept 84397 >>Accept Northern Kalimdor - A Comprehensive Guide
-step
-    .goto Felwood,65.20,3.30
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Northern Kalimdor - A Comprehensive Guide|r (Northern Kalimdor - A Comprehensive Guide)
-    *Northern Kalimdor - A Comprehensive Guide: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84397,1
+    .goto Felwood,60.20,5.84
+    >>Click |cRXP_PICK_Deadwood Cauldron|r
+    .accept 5085 >>Accept Mystery Goo
+    *Mystery Goo: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    *Only if you have done Falling to Corruption (5084, starts in Winterspring)
+    .isQuestTurnedIn 5084
 step
     .goto Felwood,65.18,2.68
     >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
@@ -280,17 +302,11 @@ step
     *Only if you have done Timbermaw Reinforcements (86798, starts in Azshara)
     .isQuestTurnedIn 86798
 step
-    .goto Felwood,60.20,5.84
-    >>Click |cRXP_PICK_Deadwood Cauldron|r
-    .turnin -5084,1 >>Turn in Falling to Corruption if you have it
-    .isOnQuest 5084
-step
-    .goto Felwood,60.20,5.84
-    >>Click |cRXP_PICK_Deadwood Cauldron|r
-    .accept 5085 >>Accept Mystery Goo (level 52)
-    *Mystery Goo: keep it, you turn it in when you go to Donova Snowden in Winterspring
-    *Only if you have done Falling to Corruption (5084, starts in Winterspring)
-    .isQuestTurnedIn 5084
+    .goto Felwood,64.77,8.13
+    >>Talk to |cRXP_FRIENDLY_Nafien|r
+    .turnin 8462 >>Turn in Speak to Nafien
+    .accept 8461 >>Accept Deadwood of the North
+    .target Nafien
 step
     .goto Felwood,62.75,7.74
     >>Kill |cRXP_ENEMY_Chieftain Bloodmaw|r. Loot |cRXP_LOOT_Bloodmaw's Basher|r (Chieftain Bloodmaw)
@@ -332,74 +348,22 @@ step
     .complete 4521,1
     .mob Raging Owlbeast
 step
-    .goto Felwood,51.35,81.51
-    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
-    .turnin 4084 >>Turn in Silver Heart
-    .target Eridan Bluewind
-    .isOnQuest 4084
-step
     .goto Felwood,51.35,82.01
     >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r
     .turnin 5203 >>Turn in Rescue From Jaedenar
     .accept 5204 >>Accept Retribution of the Light
     .target Jessir Moonbow
 step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .turnin 5165 >>Turn in Dousing the Flames of Protection
-    .target Greta Mosshoof
-    .isOnQuest 5165
-step
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
-    .accept 5242 >>Accept A Final Blow
-    .target Greta Mosshoof
-    .isQuestTurnedIn 5165
-step
     .goto Felwood,51.14,81.75
     >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
     .turnin 86577 >>Turn in A Sampling of Putrescence
     .target Kelek Skykeeper
-step
-    .goto Felwood,50.89,81.62
-    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
-    .turnin 5156 >>Turn in Verifying the Corruption
-    .target Taronn Redfeather
 step
     .goto Felwood,46.75,83.13
     >>Talk to |cRXP_FRIENDLY_Maybess Riverbreeze|r
     .turnin 4102 >>Turn in Cleansing Felwood
     .accept 5887 >>Accept Salve via Hunting
     .target Maybess Riverbreeze
-step
-    .goto Felwood,32.32,66.56
-    >>Open |cRXP_PICK_Corrupted Moonwell Spell Focus|r. Loot |cRXP_LOOT_Filled Flasket|r (Well of Corruption)
-    .complete 4505,1
-step
-    .goto Felwood,36.46,61.85
-    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r, |cRXP_ENEMY_Jaedenar Cultist|r or |cRXP_ENEMY_Jaedenar Adept|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
-    .complete 5887,1
-    .mob Jaedenar Guardian
-    .mob Jaedenar Cultist
-    .mob Jaedenar Adept
-step
-    .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
-    .turnin 4521 >>Turn in Wild Guardians
-    .accept 4741 >>Accept Wild Guardians (level 52)
-    .target Trull Failbane
-step
-    .goto Felwood,38.79,46.70
-    >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
-    .complete 5242,1
-    .complete 5242,2
-    .complete 5242,3
-    .mob Salia
-    .mob Shadow Lord Fel'dan
-    .mob Moora
-    .isOnQuest 5242
 step
     .goto Felwood,38.30,50.51
     >>Kill |cRXP_ENEMY_Rakaiah|r (Retribution of the Light)
@@ -412,10 +376,86 @@ step
     .accept 5385 >>Accept The Remains of Trey Lightforge
     .target Remains of Trey Lightforge
 step
+    .goto Felwood,34.73,52.79
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    .turnin 4521 >>Turn in Wild Guardians
+    .target Trull Failbane
+step
+    .goto Felwood,36.46,61.85
+    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r, |cRXP_ENEMY_Jaedenar Cultist|r or |cRXP_ENEMY_Jaedenar Adept|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
+    .complete 5887,1
+    .mob Jaedenar Guardian
+    .mob Jaedenar Cultist
+    .mob Jaedenar Adept
+step
     .goto Felwood,46.75,83.13
     >>Talk to |cRXP_FRIENDLY_Maybess Riverbreeze|r
     .turnin 5887 >>Turn in Salve via Hunting
     .target Maybess Riverbreeze
+step
+    .goto Felwood,51.35,82.01
+    >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r
+    .turnin 5385 >>Turn in The Remains of Trey Lightforge
+    .target Jessir Moonbow
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .turnin 5165 >>Turn in Dousing the Flames of Protection
+    .target Greta Mosshoof
+    .isOnQuest 5165
+step
+    .goto Felwood,51.21,82.11,0
+    >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
+    .xp 55
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .accept 5242 >>Accept A Final Blow
+    .target Greta Mosshoof
+    .isQuestTurnedIn 5165
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    .accept 91952 >>Accept The Source of the Corruption
+    .target Greta Mosshoof
+    *The Source of the Corruption: keep it, you turn it in when you go to Ketharas in Mount Hyjal
+step
+    .goto Felwood,51.14,81.75
+    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
+    .turnin -5128,1 >>Turn in Words of the High Chief if you have it
+    .target Kelek Skykeeper
+    .isOnQuest 5128
+step
+    .goto Felwood,34.73,52.79
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    .turnin -4882,1 >>Turn in Guarding Secrets if you have it
+    .accept 4741 >>Accept Wild Guardians
+    .target Trull Failbane
+step
+    .goto Felwood,34.73,52.79
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    .accept 4883 >>Accept Guarding Secrets
+    .target Trull Failbane
+    *Guarding Secrets: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
+    *Only if you have done Guarding Secrets (4882, starts in Winterspring)
+    .isQuestTurnedIn 4882
+step
+    .goto Felwood,38.81,46.87
+    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
+    .complete 5242,1
+    .complete 5242,2
+    .complete 5242,3
+    .mob Moora
+    .mob Shadow Lord Fel'dan
+    .mob Salia
+    .isOnQuest 5242
+step
+    .goto Winterspring,64.95,60.29
+    >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r (Wild Guardians)
+    .complete 4741,1
+    .mob Moontouched Owlbeast
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
@@ -423,21 +463,20 @@ step
     .target Greta Mosshoof
     .isOnQuest 5242
 step
-    .goto Felwood,51.35,82.01
-    >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r
-    .turnin 5385 >>Turn in The Remains of Trey Lightforge
-    .target Jessir Moonbow
-step
-    .goto Winterspring,64.95,60.29
-    >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r (Wild Guardians)
-    .complete 4741,1
-    .mob Moontouched Owlbeast
-step
     .goto Felwood,34.73,52.79
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
     .turnin 4741 >>Turn in Wild Guardians
-    .accept 4721 >>Accept Wild Guardians (level 52)
+    .accept 4721 >>Accept Wild Guardians
     .target Trull Failbane
+step
+    .goto Felwood,65.20,3.30
+    >>Click |cRXP_PICK_Book|r
+    .accept 84397 >>Accept Northern Kalimdor - A Comprehensive Guide
+step
+    .goto Felwood,65.20,3.30
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Northern Kalimdor - A Comprehensive Guide|r (Northern Kalimdor - A Comprehensive Guide)
+    *Northern Kalimdor - A Comprehensive Guide: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete 84397,1
 step
     .goto Winterspring,64.77,20.84
     >>Kill |cRXP_ENEMY_Berserk Owlbeast|r (Wild Guardians)
@@ -448,20 +487,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
     .turnin 4721 >>Turn in Wild Guardians
     .target Trull Failbane
-step
-    .goto Felwood,34.21,52.34
-    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
-    .turnin 4505 >>Turn in Well of Corruption
-    .accept 4506 >>Accept Corrupted Sabers
-    .target Winna Hazzard
-step
-    .goto Felwood,34.31,52.02
-    >>Go to |cRXP_PICK_Common Kitten|r and do what the quest asks (Corrupted Sabers)
-    .complete 4506,1
-    .use 12565
-    .target Common Kitten
-step
-    .goto Felwood,34.21,52.34
-    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
-    .turnin 4506 >>Turn in Corrupted Sabers
-    .target Winna Hazzard

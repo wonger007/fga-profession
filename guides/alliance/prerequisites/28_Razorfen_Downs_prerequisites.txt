@@ -41,9 +41,13 @@ step
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
 step
+    .goto The Barrens,49.01,94.94
+    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
+    .turnin 6626 >>Turn in A Host of Evil
+    .target Myriam Moonsinger
+step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_You're at Razorfen Downs. These quests should be in your log:|r
-    *A Host of Evil
     *The Coldbringer's Eye
     *Bring the Light
     *You get these inside: Scourge of the Downs, Extinguishing the Idol

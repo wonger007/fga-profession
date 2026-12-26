@@ -31,33 +31,74 @@ step
     .accept 1177 >>Accept Hungry!
     .target Mudcrush Durtfeet
 step
-    .goto Dustwallow Marsh,36.42,31.88
-    >>Talk to |cRXP_FRIENDLY_Krog|r
-    .turnin 1251 >>Turn in The Black Shield
-    .turnin 1268 >>Turn in Suspicious Hoofprints
-    .turnin 1269 >>Turn in Lieutenant Paval Reethe
-    .accept 1321 >>Accept The Black Shield
-    .target Krog
-step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .accept 1201 >>Accept Theramore Spies
     .target Nazeer Bloodpike
 step
-    .goto Dustwallow Marsh,40.94,25.52
+    .goto Dustwallow Marsh,40.65,35.32
     >>Kill |cRXP_ENEMY_Theramore Infiltrator|r (Theramore Spies)
     .complete 1201,1
     .mob Theramore Infiltrator
 step
-    .goto Dustwallow Marsh,46.88,17.52
-    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
-    .accept 1270 >>Accept Stinky's Escape
-    .target "Stinky" Ignatz
+    .goto Dustwallow Marsh,36.42,31.88
+    >>Talk to |cRXP_FRIENDLY_Krog|r
+    .turnin 1269 >>Turn in Lieutenant Paval Reethe
+    .turnin 1268 >>Turn in Suspicious Hoofprints
+    .turnin 1251 >>Turn in The Black Shield
+    .accept 1321 >>Accept The Black Shield
+    .target Krog
 step
-    .goto Dustwallow Marsh,48.87,24.58
-    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
-    *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
-    .complete 1270,1
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .turnin 1201 >>Turn in Theramore Spies
+    .accept 1202 >>Accept The Theramore Docks
+    .target Nazeer Bloodpike
+step
+    .goto Dustwallow Marsh,36.53,30.79
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    .turnin 1321 >>Turn in The Black Shield
+    .accept 1322 >>Accept The Black Shield
+    .target Do'gol
+step
+    .goto Dustwallow Marsh,40.96,36.69
+    >>Talk to |cRXP_FRIENDLY_Ogron|r
+    .accept 1273 >>Accept Questioning Reethe
+    .target Ogron
+step
+    .goto Dustwallow Marsh,42.65,38.07
+    >>Go to |cRXP_PICK_Paval Reethe|r and do what the quest asks (Questioning Reethe)
+    .complete 1273,1
+    .target Paval Reethe
+step
+    .goto Dustwallow Marsh,45.97,41.29
+    >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
+    .complete 1322,1
+    .mob Darkfang Creeper
+step
+    .goto Dustwallow Marsh,71.53,51.19
+    >>Open |cRXP_PICK_Captain's Footlocker|r. Loot |cRXP_LOOT_Captain's Documents|r (The Theramore Docks)
+    .complete 1202,1
+step
+    .goto Dustwallow Marsh,57.40,20.20
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    .complete 1177,1
+    .mob Mirefin Murloc
+    .mob Mirefin Puddlejumper
+    .mob Mirefin Coastrunner
+step
+    .goto Dustwallow Marsh,57.20,20.80
+    >>Click |cRXP_PICK_Waterlogged Book|r
+    .accept 79952 >>Accept RwlRwlRwlRwl!
+step
+    .goto Dustwallow Marsh,57.20,20.80
+    >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
+    *RwlRwlRwlRwl!: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 79952,1
+step
+    .goto Dustwallow Marsh,55.44,25.92
+    >>Click |cRXP_PICK_Loose Dirt|r
+    .accept 1238 >>Accept The Lost Report
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
@@ -74,23 +115,17 @@ step
     .accept 1206 >>Accept Jarl Needs Eyes
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,55.44,25.92
-    >>Click |cRXP_PICK_Loose Dirt|r
-    .accept 1238 >>Accept The Lost Report
+    .goto Dustwallow Marsh,36.53,30.79
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    .turnin 1322 >>Turn in The Black Shield
+    .accept 1323 >>Accept The Black Shield
+    .target Do'gol
 step
-    .goto Dustwallow Marsh,57.20,20.80
-    >>Click |cRXP_PICK_Waterlogged Book|r
-    .accept 79952 >>Accept RwlRwlRwlRwl!
-step
-    .goto Dustwallow Marsh,57.20,20.80
-    >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
-    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
-    *RwlRwlRwlRwl!: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79952,1
-    .complete 1177,1
-    .mob Mirefin Murloc
-    .mob Mirefin Puddlejumper
-    .mob Mirefin Coastrunner
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .turnin 1238 >>Turn in The Lost Report
+    .turnin 1202 >>Turn in The Theramore Docks
+    .target Nazeer Bloodpike
 step
     .goto Dustwallow Marsh,32.32,22.29
     >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
@@ -99,23 +134,15 @@ step
     .mob Darkmist Spider
     .mob Darkmist Lurker
 step
-    .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1201 >>Turn in Theramore Spies
-    .turnin 1238 >>Turn in The Lost Report
-    .accept 1202 >>Accept The Theramore Docks
-    .target Nazeer Bloodpike
+    .goto Dustwallow Marsh,46.88,17.52
+    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
+    .accept 1270 >>Accept Stinky's Escape
+    .target "Stinky" Ignatz
 step
-    .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
-    .turnin 1321 >>Turn in The Black Shield
-    .accept 1322 >>Accept The Black Shield
-    .target Do'gol
-step
-    .goto Dustwallow Marsh,40.96,36.69
-    >>Talk to |cRXP_FRIENDLY_Ogron|r
-    .accept 1273 >>Accept Questioning Reethe
-    .target Ogron
+    .goto Dustwallow Marsh,48.87,24.58
+    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
+    *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
+    .complete 1270,1
 step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
@@ -136,20 +163,6 @@ step
     .turnin 1203 >>Turn in Jarl Needs a Blade
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,71.53,51.19
-    >>Open |cRXP_PICK_Captain's Footlocker|r. Loot |cRXP_LOOT_Captain's Documents|r (The Theramore Docks)
-    .complete 1202,1
-step
-    .goto Dustwallow Marsh,45.97,41.29
-    >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
-    .complete 1322,1
-    .mob Darkfang Creeper
-step
-    .goto Dustwallow Marsh,42.65,38.07
-    >>Go to |cRXP_PICK_Paval Reethe|r and do what the quest asks (Questioning Reethe)
-    .complete 1273,1
-    .target Paval Reethe
-step
     .goto Dustwallow Marsh,35.15,38.26
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
     .turnin 1177 >>Turn in Hungry!
@@ -158,15 +171,8 @@ step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .turnin 1239 >>Turn in The Severed Head
-    .turnin 1202 >>Turn in The Theramore Docks
     .accept 1240 >>Accept The Troll Witchdoctor
     .target Nazeer Bloodpike
-step
-    .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
-    .turnin 1322 >>Turn in The Black Shield
-    .accept 1323 >>Accept The Black Shield
-    .target Do'gol
 step
     .goto Dustwallow Marsh,36.42,31.88
     >>Talk to |cRXP_FRIENDLY_Krog|r
@@ -200,43 +206,6 @@ step
     .accept 1169 >>Accept Identifying the Brood (level 38)
     .target Draz'Zilb
 step
-    .goto Dustwallow Marsh,34.16,69.01
-    >>Kill |cRXP_ENEMY_Bloodfen Razormaw|r or |cRXP_ENEMY_Bloodfen Lashtail|r. Loot |cRXP_LOOT_Intact Raptor Hide|r (Skin Careful, Skin Sharp)
-    .complete 98192,1
-    .mob Bloodfen Razormaw
-    .mob Bloodfen Lashtail
-step
-    .goto Dustwallow Marsh,36.64,69.57
-    >>Open |cRXP_PICK_Mok'Morokk's Strongbox|r. Loot |cRXP_LOOT_Mok'Morokk's Strongbox|r (Overlord Mok'Morokk's Concern)
-    >>Kill |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
-    .complete 1166,3
-    .complete 1168,3
-    .mob Firemane Scalebane
-step
-    .goto Dustwallow Marsh,38.66,65.57
-    >>Open |cRXP_PICK_Mok'Morokk's Grog|r. Loot |cRXP_LOOT_Mok'Morokk's Grog|r (Overlord Mok'Morokk's Concern)
-    .complete 1166,2
-step
-    .goto Dustwallow Marsh,40.60,66.00
-    >>Kill |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
-    .complete 1168,1
-    .mob Firemane Scout
-step
-    .goto Dustwallow Marsh,43.80,66.20
-    >>Kill |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
-    >>Open |cRXP_PICK_Mok'Morokk's Snuff|r. Loot |cRXP_LOOT_Mok'Morokk's Snuff|r (Overlord Mok'Morokk's Concern)
-    .complete 1168,2
-    .complete 1166,1
-    .mob Firemane Ash Tail
-step
-    .goto Dustwallow Marsh,44.40,78.40
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Tongue|r (Identifying the Brood)
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Heart|r (Identifying the Brood)
-    .complete 1169,1
-    .complete 1169,2
-    .mob Searing Hatchling
-    .mob Searing Whelp
-step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
     .turnin 1240 >>Turn in The Troll Witchdoctor
@@ -246,21 +215,55 @@ step
     >>Click |cRXP_PICK_Bubbling Cauldron|r
     .accept 1261 >>Accept Marg Speaks
 step
+    .goto Dustwallow Marsh,56.60,62.60
+    >>Kill |cRXP_ENEMY_Muckshell Razorclaw|r, |cRXP_ENEMY_Muckshell Scrabbler|r or |cRXP_ENEMY_Muckshell Pincer|r. Loot |cRXP_LOOT_Jeweled Pendant|r (Marg Speaks)
+    .complete 1261,1
+    .mob Muckshell Razorclaw
+    .mob Muckshell Scrabbler
+    .mob Muckshell Pincer
+step
+    .goto Dustwallow Marsh,44.40,78.40
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Heart|r (Identifying the Brood)
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Tongue|r (Identifying the Brood)
+    .complete 1169,2
+    .complete 1169,1
+    .mob Searing Hatchling
+    .mob Searing Whelp
+step
+    .goto Dustwallow Marsh,44.53,66.04
+    >>Open |cRXP_PICK_Mok'Morokk's Snuff|r. Loot |cRXP_LOOT_Mok'Morokk's Snuff|r (Overlord Mok'Morokk's Concern)
+    >>Kill |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
+    .complete 1166,1
+    .complete 1168,2
+    .mob Firemane Ash Tail
+step
+    .goto Dustwallow Marsh,40.60,66.00
+    >>Kill |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
+    .complete 1168,1
+    .mob Firemane Scout
+step
+    .goto Dustwallow Marsh,38.66,65.57
+    >>Open |cRXP_PICK_Mok'Morokk's Grog|r. Loot |cRXP_LOOT_Mok'Morokk's Grog|r (Overlord Mok'Morokk's Concern)
+    .complete 1166,2
+step
+    .goto Dustwallow Marsh,37.81,68.23
+    >>Kill |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
+    >>Open |cRXP_PICK_Mok'Morokk's Strongbox|r. Loot |cRXP_LOOT_Mok'Morokk's Strongbox|r (Overlord Mok'Morokk's Concern)
+    .complete 1168,3
+    .complete 1166,3
+    .mob Firemane Scalebane
+step
+    .goto Dustwallow Marsh,34.16,69.01
+    >>Kill |cRXP_ENEMY_Bloodfen Razormaw|r or |cRXP_ENEMY_Bloodfen Lashtail|r. Loot |cRXP_LOOT_Intact Raptor Hide|r (Skin Careful, Skin Sharp)
+    .complete 98192,1
+    .mob Bloodfen Razormaw
+    .mob Bloodfen Lashtail
+step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
     .turnin 1169 >>Turn in Identifying the Brood
     .accept 1170 >>Accept The Brood of Onyxia (level 38)
     .target Draz'Zilb
-step
-    .goto Dustwallow Marsh,37.37,31.39
-    >>Talk to |cRXP_FRIENDLY_Tharg|r
-    .turnin 1168 >>Turn in Army of the Black Dragon
-    .target Tharg
-step
-    .goto Dustwallow Marsh,36.40,30.85
-    >>Talk to |cRXP_FRIENDLY_Krak|r
-    .turnin 98192 >>Turn in Skin Careful, Skin Sharp
-    .target Krak
 step
     .goto Dustwallow Marsh,36.29,31.41
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
@@ -268,6 +271,23 @@ step
     .turnin 1170 >>Turn in The Brood of Onyxia
     .accept 1171 >>Accept The Brood of Onyxia (level 38)
     .target Overlord Mok'Morokk
+step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .turnin 1261 >>Turn in Marg Speaks
+    .accept 1262 >>Accept Report to Zor
+    .target Nazeer Bloodpike
+    *Report to Zor: keep it, you turn it in when you go to Zor Lonetree in Orgrimmar
+step
+    .goto Dustwallow Marsh,36.40,30.85
+    >>Talk to |cRXP_FRIENDLY_Krak|r
+    .turnin 98192 >>Turn in Skin Careful, Skin Sharp
+    .target Krak
+step
+    .goto Dustwallow Marsh,37.37,31.39
+    >>Talk to |cRXP_FRIENDLY_Tharg|r
+    .turnin 1168 >>Turn in Army of the Black Dragon
+    .target Tharg
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
@@ -290,35 +310,23 @@ step
     .mob Deadmire
     .isOnQuest 1205
 step
-    .goto Dustwallow Marsh,56.60,62.60
-    >>Kill |cRXP_ENEMY_Muckshell Razorclaw|r, |cRXP_ENEMY_Muckshell Scrabbler|r or |cRXP_ENEMY_Muckshell Pincer|r. Loot |cRXP_LOOT_Jeweled Pendant|r (Marg Speaks)
-    .complete 1261,1
-    .mob Muckshell Razorclaw
-    .mob Muckshell Scrabbler
-    .mob Muckshell Pincer
-step
-    .goto Dustwallow Marsh,48.38,75.96
-    >>Go to |cRXP_PICK_Egg of Onyxia|r and do what the quest asks (The Brood of Onyxia)
-    .complete 1172,1
-step
-    .goto Dustwallow Marsh,41.01,75.73
-    >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .accept 98205 >>Accept Whelps are the Worst!
-    .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
-    .target Drazzit Dripvalve
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin -2861,1 >>Turn in Tabetha's Task if you have it
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
+    *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
 step
     .goto Dustwallow Marsh,40.97,75.68
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
     .accept 98231 >>Accept Active Ingredient
     .target Gizzix Grimegurgle
 step
-    .goto Dustwallow Marsh,43.17,76.10
-    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
-step
-    .goto Dustwallow Marsh,45.90,76.97
-    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
-    .complete 98231,1
+    .goto Dustwallow Marsh,41.01,75.73
+    >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
+    .accept 98205 >>Accept Whelps are the Worst!
+    .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
+    .target Drazzit Dripvalve
 step
     .goto Dustwallow Marsh,44.40,78.40
     >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
@@ -327,6 +335,18 @@ step
     .complete 98205,1
     .mob Searing Whelp
     .mob Searing Hatchling
+step
+    .goto Dustwallow Marsh,45.90,76.97
+    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
+    .complete 98231,1
+step
+    .goto Dustwallow Marsh,48.38,75.96
+    >>Go to |cRXP_PICK_Egg of Onyxia|r and do what the quest asks (The Brood of Onyxia)
+    .complete 1172,1
+step
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
@@ -338,13 +358,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
     .turnin 98231 >>Turn in Active Ingredient
     .target Gizzix Grimegurgle
-step
-    .goto Dustwallow Marsh,46.06,57.09
-    >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin -2861,1 >>Turn in Tabetha's Task if you have it
-    .accept 2846 >>Accept Tiara of the Deep
-    .target Tabetha
-    *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
@@ -365,13 +378,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
     .turnin 1173 >>Turn in Challenge Overlord Mok'Morokk
     .target Draz'Zilb
-step
-    .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1261 >>Turn in Marg Speaks
-    .accept 1262 >>Accept Report to Zor
-    .target Nazeer Bloodpike
-    *Report to Zor: keep it, you turn it in when you go to Zor Lonetree in Orgrimmar
 step
     .goto Dustwallow Marsh,35.21,30.66,0
     >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r

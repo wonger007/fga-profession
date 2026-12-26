@@ -9,8 +9,6 @@
 step
     .goto 2548,59.39,45.63,0
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
-    *Bring Thick Leather for Key Ingredients
-    *Bring Iron Bar for Key Ingredients
     +Start collecting the quests
 step
     .goto 2548,59.39,45.63

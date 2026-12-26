@@ -97,10 +97,6 @@ step
     .turnin 93574 >>Turn in Corpsefeeder's Carapace
     .target Kog'thug the Brave
 step
-    .goto 2652,73.62,23.07,0
-    >>|cRXP_WARN_The next quests are for level 46 and up. If you're lower, do another zone of your level first|r
-    .xp 46
-step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 3 done
@@ -136,6 +132,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r
     .turnin 93394 >>Turn in Meeting the Magister
     .target Magister Kirandis
+step
+    .goto 2652,42.00,79.02,0
+    >>|cRXP_WARN_The next quests are for level 46 and up. If you're lower, do another zone of your level first|r
+    .xp 46
 step
     .goto 2652,42.00,79.02
     >>Talk to |cRXP_FRIENDLY_Vindael|r

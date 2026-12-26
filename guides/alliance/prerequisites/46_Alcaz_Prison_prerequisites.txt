@@ -59,8 +59,8 @@ step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_You're at Alcaz Prison. These quests should be in your log:|r
     *The Secret Prison
-    *A Bit of Wet Work
     *The Dragon's Journal
+    *A Bit of Wet Work: done already, turn it in when you go to Sully McCleary in Dustwallow Marsh
     *You get these inside: Somber News, The Man in the Iron Chains, More Valuable Than Gold
     *These open after a visit: State Secrets
     +Ready to go in

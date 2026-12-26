@@ -15,10 +15,23 @@ step
     *The Demon Hunter: level 57, from Fallen Hero of the Horde in Swamp of Sorrows
     +On my way
 step
+    .goto Azshara,20.70,62.00
+    >>Click |cRXP_PICK_Book|r
+    .accept 81952 >>Accept Everyday Etiquette
+step
+    .goto Azshara,20.70,62.00
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Everyday Etiquette|r (Everyday Etiquette)
+    *Everyday Etiquette: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 81952,1
+step
+    .goto Azshara,11.37,78.17,0
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
     .goto Azshara,11.37,78.17
     >>Talk to |cRXP_FRIENDLY_Loh'atu|r
-    .accept 5535 >>Accept Spiritual Unrest
     .accept 5536 >>Accept A Land Filled with Hatred
+    .accept 5535 >>Accept Spiritual Unrest
     .target Loh'atu
 step
     .goto Azshara,17.27,70.71
@@ -29,15 +42,27 @@ step
     .mob Highborne Apparition
     .mob Highborne Lichling
 step
-    .goto Azshara,20.27,62.23
-    >>Kill |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
+    .goto Azshara,19.76,62.16
     >>Kill |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
-    >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
-    .complete 5536,2
+    >>Kill |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
     .complete 5536,1
-    .complete 5536,3
-    .mob Haldarr Trickster
+    .complete 5536,2
     .mob Haldarr Satyr
+    .mob Haldarr Trickster
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    .accept 91568 >>Accept Long Walks on the Beach
+    .target Izvi Gildfizz
+step
+    .goto Azshara,21.82,52.10
+    >>Talk to |cRXP_FRIENDLY_Kurll|r
+    .accept 91488 >>Accept Home on the Range
+    .target Kurll
+step
+    .goto Azshara,19.24,60.89
+    >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
+    .complete 5536,3
     .mob Haldarr Felsworn
 step
     .goto Azshara,11.37,78.17
@@ -46,24 +71,19 @@ step
     .turnin 5536 >>Turn in A Land Filled with Hatred
     .target Loh'atu
 step
-    .goto Azshara,20.70,62.00
-    >>Click |cRXP_PICK_Book|r
-    .accept 81952 >>Accept Everyday Etiquette
-step
-    .goto Azshara,20.70,62.00
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Everyday Etiquette|r (Everyday Etiquette)
-    *Everyday Etiquette: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 81952,1
-step
-    .goto Azshara,21.82,52.10
-    >>Talk to |cRXP_FRIENDLY_Kurll|r
-    .accept 91488 >>Accept Home on the Range
-    .target Kurll
-step
-    .goto Azshara,21.78,55.20
-    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
+    .goto Azshara,38.20,68.95
+    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
     .complete 91488,1
-    .mob Mosshoof Runner
+    .mob Mosshoof Courser
+step
+    .goto Azshara,46.61,56.78
+    >>Open |cRXP_PICK_Loose Sand|r. Loot |cRXP_LOOT_Highborne Treasure Fragment|r (Long Walks on the Beach)
+    .complete 91568,1
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    .turnin 91568 >>Turn in Long Walks on the Beach
+    .target Izvi Gildfizz
 step
     .goto Azshara,21.82,52.10
     >>Talk to |cRXP_FRIENDLY_Kurll|r
@@ -82,8 +102,8 @@ step
     .target Kurll
 step
     .goto Azshara,22.26,51.48,0
-    >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
-    .xp 48
+    >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
 step
     .goto Azshara,22.26,51.48
     >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
@@ -93,19 +113,21 @@ step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
     .accept 91569 >>Accept Blue Gold
-    .accept 91568 >>Accept Long Walks on the Beach
     .target Izvi Gildfizz
 step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r
-    .turnin -91735,1 >>Turn in Remote Contact if you have it
+    .turnin -3564,1 >>Turn in Andron's Payment to Jediga if you have it
     .turnin -3562,1 >>Turn in Magatha's Payment to Jediga if you have it
     .turnin -3563,1 >>Turn in Jes'rimon's Payment to Jediga if you have it
-    .turnin -3564,1 >>Turn in Andron's Payment to Jediga if you have it
     .turnin -91734,1 >>Turn in Remote Contact if you have it
+    .turnin -91735,1 >>Turn in Remote Contact if you have it
     .turnin -91737,1 >>Turn in Remote Contact if you have it
     .accept 3517 >>Accept Stealing Knowledge
+    .accept 92346 >>Accept Beneath Nordrassil
     .target Jediga
+    *Beneath Nordrassil: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
+    *Beneath Nordrassil: needed for quests in Blackmaw Hold
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r
@@ -129,6 +151,11 @@ step
     .accept 3601 >>Accept Kim'jael Indeed!
     .target Kim'jael
 step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin 86804 >>Turn in An Unlikely Source
+    .accept 86925 >>Accept Toil and Trouble
+step
     .goto Azshara,56.39,28.85
     >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r (Betrayed)
     >>Kill |cRXP_ENEMY_Blood Elf Surveyor|r (Betrayed)
@@ -146,6 +173,7 @@ step
     .goto Azshara,59.52,31.31
     >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
     .turnin 3505 >>Turn in Betrayed
+    .accept 91538 >>Accept Sin'dorei Tome of Summoning
     .accept 91497 >>Accept Seals of the Sin'dorei
     .target Sin'dorei Tome of Summoning
 step
@@ -162,17 +190,6 @@ step
     .complete 91497,2
     .mob Magister Hawkhelm
 step
-    .goto Azshara,53.45,21.82
-    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .turnin 3601 >>Turn in Kim'jael Indeed!
-    .accept 5534 >>Accept Kim'jael's "Missing" Equipment
-    .target Kim'jael
-step
-    .goto Azshara,57.70,21.02
-    >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86804 >>Turn in An Unlikely Source
-    .accept 86925 >>Accept Toil and Trouble
-step
     .goto Azshara,66.85,28.94
     >>Kill |cRXP_ENEMY_Lieutenant Suncrest|r. Loot |cRXP_LOOT_Seal of the Warden|r (Seals of the Sin'dorei)
     >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r. Loot |cRXP_LOOT_Mana-Siphoning Wand|r (Blue Gold)
@@ -185,6 +202,13 @@ step
     >>Kill |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Seal of the Ranger|r (Seals of the Sin'dorei)
     .complete 91497,3
     .mob Ranger Lydrea
+step
+    .goto Azshara,66.75,18.80
+    >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
+    .complete 86814,1
+    .use 235518
+    .target Prince Halanox
+    .isOnQuest 86814
 step
     .goto Azshara,64.22,17.72
     >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
@@ -215,6 +239,11 @@ step
     .turnin 86925 >>Turn in Toil and Trouble
     .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
 step
+    .goto Azshara,57.79,21.17
+    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    .complete 86746,2
+    .mob Legashi Rogue
+step
     .goto Azshara,59.62,22.75
     >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
     .complete 86926,1
@@ -223,20 +252,34 @@ step
     >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
     .complete 86926,2
 step
-    .goto Azshara,57.79,21.17
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    .complete 86746,2
-    .mob Legashi Rogue
+    .goto Azshara,59.52,31.31
+    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
+    .turnin 91497 >>Turn in Seals of the Sin'dorei
+    .accept 91500 >>Accept An Explosive Gambit
+    .target Sin'dorei Tome of Summoning
+step
+    .goto Azshara,59.51,31.37
+    >>Kill |cRXP_ENEMY_Magus Rimtori|r. Loot |cRXP_LOOT_Head of Magus Rimtori|r (An Explosive Gambit)
+    .complete 91500,1
+    .mob Magus Rimtori
 step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
     .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
     .accept 86927 >>Accept Running Firewater
 step
-    .goto Azshara,59.52,31.31
-    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
-    .turnin 91497 >>Turn in Seals of the Sin'dorei
-    .target Sin'dorei Tome of Summoning
+    .goto Azshara,53.45,21.82
+    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
+    .turnin 3601 >>Turn in Kim'jael Indeed!
+    .accept 5534 >>Accept Kim'jael's "Missing" Equipment
+    .target Kim'jael
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .turnin 86746 >>Turn in The Legashi Threat
+    .accept 86752 >>Accept Report to Rageroar
+    .target Ekkal
+    *Report to Rageroar: needed for quests in Blackmaw Hold
 step
     .goto Azshara,47.39,46.20
     >>Open |cRXP_PICK_the Fourth Tide Pool|r. Loot |cRXP_LOOT_Filled Vial Labeled #4|r (Seeping Corruption)
@@ -245,9 +288,7 @@ step
 step
     .goto Azshara,47.67,47.21
     >>Kill |cRXP_ENEMY_Spitelash Myrmidon|r or |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Some Rune|r (Kim'jael's "Missing" Equipment)
-    >>Open |cRXP_PICK_Loose Sand|r. Loot |cRXP_LOOT_Highborne Treasure Fragment|r (Long Walks on the Beach)
     .complete 5534,1
-    .complete 91568,1
     .mob Spitelash Myrmidon
     .mob Spitelash Siren
 step
@@ -268,15 +309,6 @@ step
     .isOnQuest 3568
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
-    .mob Cliff Thunderer
-    .mob Cliff Breaker
-    .mob Cliff Walker
-    .collect 246888,1,91607
-    .use 246888
-    .accept 91607 >>Accept Pay Dirt! (level 50)
-step
-    .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
     *The Love Potion: keep it, you turn it in when you go to Mistress Nagmara in Blackrock Depths
     .complete 4201,2
@@ -284,6 +316,15 @@ step
     .mob Cliff Breaker
     .mob Cliff Walker
     .isOnQuest 4201
+step
+    .goto Azshara,50.04,81.70
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
+    .mob Cliff Thunderer
+    .mob Cliff Breaker
+    .mob Cliff Walker
+    .collect 246888,1,91607
+    .use 246888
+    .accept 91607 >>Accept Pay Dirt! (level 50)
 step
     .goto Azshara,37.90,56.40,0
     >>You already carry |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
@@ -303,7 +344,6 @@ step
 step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
-    .turnin 91568 >>Turn in Long Walks on the Beach
     .turnin 91569 >>Turn in Blue Gold
     .turnin 91607 >>Turn in Pay Dirt!
     .accept 91685 >>Accept Ley of the Land
@@ -312,14 +352,17 @@ step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r
     .turnin 3517 >>Turn in Stealing Knowledge
+    .turnin 91538 >>Turn in Sin'dorei Tome of Summoning
     .accept 3518 >>Accept Delivery to Magatha Grimtotem
     .accept 3541 >>Accept Delivery to Jes'rimon
     .accept 3542 >>Accept Delivery to Andron Gant
     .accept 3561 >>Accept Delivery to Archmage Xylem
+    .accept 91547 >>Accept Sin'dorei Tome of Summoning
     .target Jediga
     *Delivery to Magatha Grimtotem: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
     *Delivery to Jes'rimon: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
     *Delivery to Andron Gant: keep it, you turn it in when you go to Andron Gant in Undercity
+    *Sin'dorei Tome of Summoning: keep it, you turn it in when you go to Zevrost in Orgrimmar
 step
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
@@ -337,23 +380,48 @@ step
     .turnin 91685 >>Turn in Ley of the Land
     .target Izvi Gildfizz
 step
+    .goto Azshara,22.26,51.48
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
+    .turnin 91500 >>Turn in An Explosive Gambit
+    .accept 91531 >>Accept Revenge Exacted
+    .target Ag'tor Bloodfist
+    *Revenge Exacted: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
+step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r
     .turnin 3565 >>Turn in Xylem's Payment to Jediga
     .target Jediga
 step
-    .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
-    .turnin 86746 >>Turn in The Legashi Threat
-    .accept 86752 >>Accept Report to Rageroar
-    .target Ekkal
-    *Report to Rageroar: needed for quests in Blackmaw Hold
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+    *A Lost Memento: a quest of Blackmaw Hold, done there or close by
+step
+    .goto Azshara,41.31,20.10,0
+    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    .complete 92070,1
+step
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    .accept 92066 >>Accept The Twin Bears
+    .target Lorekeeper Nok
+    *The Twin Bears: done inside Blackmaw Hold. Pick it up now, finish it with a group
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
     .turnin 86927 >>Turn in Running Firewater
     .accept 86812 >>Accept Transmuted Tincture
     .target Elder Bramblesnap
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
+    .target Gatekeeper Rageroar
+    .isOnQuest 86814
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
@@ -408,16 +476,16 @@ step
     .mob Thunderhead Skystormer
     .mob Mosshoof Courser
 step
+    .goto Azshara,43.17,18.09
+    >>Talk to |cRXP_FRIENDLY_Unele|r
+    .turnin 92070 >>Turn in A Lost Memento
+    .target Unele
+step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
     .turnin 86812 >>Turn in Transmuted Tincture
     .accept 86813 >>Accept Potential Panacea
     .target Elder Bramblesnap
-step
-    .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
-    .turnin 86797 >>Turn in Return to Rageroar
-    .target Gatekeeper Rageroar
 step
     .goto Azshara,45.27,22.34
     >>Talk to |cRXP_FRIENDLY_Furze|r or do what the quest asks there (Potential Panacea)
@@ -430,81 +498,42 @@ step
     .turnin 86813 >>Turn in Potential Panacea
     .target Elder Bramblesnap
 step
-    .goto Azshara,41.31,20.10,0
-    >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
-    .xp 52
-step
-    .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
-    .accept 92066 >>Accept The Twin Bears
-    .target Lorekeeper Nok
-    *The Twin Bears: done inside Blackmaw Hold. Pick it up now, finish it with a group
-step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
-    .mob Legashi Slayer
-    .mob Legashi Satyr
-    .collect 249698,1,92070
-    .use 249698
-    .accept 92070 >>Accept A Lost Memento
-    *A Lost Memento: a quest of Blackmaw Hold, done there or close by
-step
-    .goto Azshara,59.52,31.31,0
-    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
-    .complete 92070,1
-step
-    .goto Azshara,59.52,31.31
-    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
-    .accept 91538 >>Accept Sin'dorei Tome of Summoning
-    .accept 91500 >>Accept An Explosive Gambit
-    .target Sin'dorei Tome of Summoning
-step
-    .goto Azshara,59.51,31.37
-    >>Kill |cRXP_ENEMY_Magus Rimtori|r. Loot |cRXP_LOOT_Head of Magus Rimtori|r (An Explosive Gambit)
-    .complete 91500,1
-    .mob Magus Rimtori
-step
-    .goto Azshara,66.75,18.80
-    >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
-    .complete 86814,1
-    .use 235518
-    .target Prince Halanox
-    .isOnQuest 86814
-step
-    .goto Azshara,43.17,18.09
-    >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
-    .target Unele
-step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
-    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
-    .target Gatekeeper Rageroar
-    .isOnQuest 86814
-step
-    .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .turnin 86797 >>Turn in Return to Rageroar
     .accept 86798 >>Accept Timbermaw Reinforcements
     .target Gatekeeper Rageroar
     *Timbermaw Reinforcements: keep it, you turn it in when you go to Gorn One Eye in Felwood
     *Timbermaw Reinforcements: needed for quests in Blackmaw Hold
 step
-    .goto Azshara,22.26,51.48
-    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
-    .turnin 91500 >>Turn in An Explosive Gambit
-    .accept 91531 >>Accept Revenge Exacted
-    .target Ag'tor Bloodfist
-    *Revenge Exacted: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
+    .goto Azshara,42.28,20.13,0
+    >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
+    .xp 55
 step
-    .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r
-    .turnin 91538 >>Turn in Sin'dorei Tome of Summoning
-    .accept 91547 >>Accept Sin'dorei Tome of Summoning
-    .accept 92346 >>Accept Beneath Nordrassil
-    .target Jediga
-    *Sin'dorei Tome of Summoning: keep it, you turn it in when you go to Zevrost in Orgrimmar
-    *Beneath Nordrassil: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
-    *Beneath Nordrassil: needed for quests in Blackmaw Hold
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .accept 92065 >>Accept Blackmaw Reclamation
+    .target Gatekeeper Rageroar
+    *Blackmaw Reclamation: done inside Blackmaw Hold. Pick it up now, finish it with a group
+    .isQuestTurnedIn 86814
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .accept 97327 >>Accept Blackmaw Pouches
+    .target Ekkal
+    *Blackmaw Pouches: a quest of Blackmaw Hold, done there or close by
+step
+    .goto Azshara,35.80,26.50
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    .complete 97327,1
+    .mob Legashi Slayer
+    .mob Blackmaw Headhunter
+    .mob Legashi Satyr
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .turnin 97327 >>Turn in Blackmaw Pouches
+    .target Ekkal
 step
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
@@ -514,13 +543,9 @@ step
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .accept 91877 >>Accept Demon Hunter's Hunter (level 55)
+    .accept 91877 >>Accept Demon Hunter's Hunter
     .target Loramus Thalipedes
     *Demon Hunter's Hunter: keep it, you turn it in when you go to Maerion Thaelemaches in Mount Hyjal
-step
-    .goto Azshara,60.82,66.35,0
-    >>|cRXP_WARN_The next quests are for level 57 and up. If you're lower, do another zone of your level first|r
-    .xp 57
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r or do what the quest asks there (The Demon Hunter)
@@ -583,11 +608,11 @@ step
     .isQuestTurnedIn 3509
 step
     .goto Azshara,56.73,44.79
-    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bloodied Head|r (The Name of the Beast)
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Beaten Head|r (The Name of the Beast)
+    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bloodied Head|r (The Name of the Beast)
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bruised Head|r (The Name of the Beast)
-    .complete 3510,2
     .complete 3510,1
+    .complete 3510,2
     .complete 3510,3
     .mob Hetaera
     .isOnQuest 3510
@@ -633,28 +658,3 @@ step
     .target Loramus Thalipedes
     *The Formation of Felbane: keep it, you turn it in when you go to Galvan the Ancient in Stranglethorn Vale
     .isQuestTurnedIn 3602
-step
-    .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
-    .accept 97327 >>Accept Blackmaw Pouches
-    .target Ekkal
-    *Blackmaw Pouches: a quest of Blackmaw Hold, done there or close by
-step
-    .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
-    .accept 92065 >>Accept Blackmaw Reclamation
-    .target Gatekeeper Rageroar
-    *Blackmaw Reclamation: done inside Blackmaw Hold. Pick it up now, finish it with a group
-    .isQuestTurnedIn 86814
-step
-    .goto Azshara,35.80,26.50
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
-    .complete 97327,1
-    .mob Legashi Slayer
-    .mob Blackmaw Headhunter
-    .mob Legashi Satyr
-step
-    .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
-    .turnin 97327 >>Turn in Blackmaw Pouches
-    .target Ekkal

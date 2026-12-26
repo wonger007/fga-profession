@@ -7,14 +7,9 @@
 #displayname Before Razorfen Downs (from level 28)
 
 step
-    .goto Mulgore,34.56,23.00,0
+    .goto The Barrens,42.90,90.20,0
     >>|cRXP_WARN_The quests for Razorfen Downs, and those before them, open between level 28 and 37. This guide picks them all up before you go in, so at level 37 one trip does the most|r
     +Start collecting the quests
-step
-    .goto Mulgore,34.56,23.00
-    >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r
-    .accept 97196 >>Accept The Coldbringer's Eye (level 34)
-    .target Sutara Plainstalker
 step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
@@ -23,6 +18,11 @@ step
     .collect 17008,1,6522
     .use 17008
     .accept 6522 >>Accept An Unholy Alliance
+step
+    .goto Mulgore,34.56,23.00
+    >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r
+    .accept 97196 >>Accept The Coldbringer's Eye (level 34)
+    .target Sutara Plainstalker
 step
     .goto Undercity,74.05,33.31
     >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
@@ -40,18 +40,6 @@ step
     .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
 step
-    .goto The Barrens,48.40,95.40
-    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
-    *An Unholy Alliance: outside the instance, before you go in
-    .complete 6521,1
-    .mob Ambassador Malcin
-step
-    .goto The Barrens,47.05,91.74
-    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
-    *A Host of Evil: outside the instance, before you go in
-    .complete 6626,2
-    .mob Razorfen Thornweaver
-step
     .goto The Barrens,47.30,89.89
     >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
     >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
@@ -61,11 +49,27 @@ step
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
 step
+    .goto The Barrens,47.05,91.74
+    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    *A Host of Evil: outside the instance, before you go in
+    .complete 6626,2
+    .mob Razorfen Thornweaver
+step
+    .goto The Barrens,49.01,94.94
+    >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
+    .turnin 6626 >>Turn in A Host of Evil
+    .target Myriam Moonsinger
+step
+    .goto The Barrens,48.40,95.40
+    >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
+    *An Unholy Alliance: outside the instance, before you go in
+    .complete 6521,1
+    .mob Ambassador Malcin
+step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_You're at Razorfen Downs. These quests should be in your log:|r
-    *A Host of Evil
-    *An Unholy Alliance
     *The Coldbringer's Eye
     *Bring the End
+    *An Unholy Alliance: done already, turn it in when you go to Varimathras in Undercity
     *You get these inside: Scourge of the Downs, Extinguishing the Idol
     +Ready to go in

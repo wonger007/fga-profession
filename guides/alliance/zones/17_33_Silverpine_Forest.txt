@@ -22,13 +22,26 @@ step
     *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 79096,1
 step
+    .goto Silverpine Forest,63.50,63.20
+    >>Click |cRXP_PICK_Dalaran Digest|r
+    .accept 78127 >>Accept The Dalaran Digest
+step
+    .goto Silverpine Forest,63.50,63.20
+    >>Open |cRXP_PICK_Dalaran Digest|r. Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (The Dalaran Digest)
+    *The Dalaran Digest: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78127,1
+step
+    .goto Silverpine Forest,58.66,71.29,0
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
     .goto Silverpine Forest,58.66,71.29
     >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r until you get |cRXP_LOOT_Note Scrap|r, then use it to start the quest
     .mob Ravenclaw Guardian
     .mob Ravenclaw Drudger
     .collect 271343,1,95884
     .use 271343
-    .accept 95884 >>Accept The Offering Stone (level 20)
+    .accept 95884 >>Accept The Offering Stone
 step
     .goto Silverpine Forest,58.12,69.77,0
     >>You already carry |cRXP_LOOT_Note Scrap|r (The Offering Stone)
@@ -37,7 +50,7 @@ step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
     .turnin 95884 >>Turn in The Offering Stone
-    .accept 95883 >>Accept The Tortured Soul (level 20)
+    .accept 95883 >>Accept The Tortured Soul
 step
     .goto Silverpine Forest,58.66,71.29
     >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Tortured Soul|r (The Tortured Soul)
@@ -48,7 +61,7 @@ step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
     .turnin 95883 >>Turn in The Tortured Soul
-    .accept 95885 >>Accept The Offering of Blood (level 20)
+    .accept 95885 >>Accept The Offering of Blood
 step
     .goto Silverpine Forest,58.12,69.77
     >>Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
@@ -61,15 +74,6 @@ step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
     .turnin 95885 >>Turn in The Offering of Blood
-step
-    .goto Silverpine Forest,63.50,63.20
-    >>Click |cRXP_PICK_Dalaran Digest|r
-    .accept 78127 >>Accept The Dalaran Digest
-step
-    .goto Silverpine Forest,63.50,63.20
-    >>Open |cRXP_PICK_Dalaran Digest|r. Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (The Dalaran Digest)
-    *The Dalaran Digest: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 78127,1
 step
     .goto Silverpine Forest,68.62,45.13,0
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r

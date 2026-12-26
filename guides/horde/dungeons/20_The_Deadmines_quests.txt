@@ -2,7 +2,7 @@
 #version 1
 #group Forever Dungeon Quests
 #subgroup Level 11-20
-<< Horde
+<< Horde Undead Paladin
 #name 20 The Deadmines quests (H)
 #displayname The Deadmines (from level 20)
 
@@ -52,15 +52,15 @@ step << Undead Paladin
     .accept 96204 >>Accept The Windshaper's Wrath << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
-    .goto Silverpine Forest,65.70,29.70
-    >>Escort Lumina Windsinger to safety (The Windshaper's Wrath)
-    +The Windshaper's Wrath: part 2 done
-step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Windshaper's Wrath)
+    +The Windshaper's Wrath: part 1 done
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.70,29.70
+    >>Escort Lumina Windsinger to safety (The Windshaper's Wrath)
     .complete 96204,1
     .complete 96204,2
-    .target Lumina Windsinger
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r

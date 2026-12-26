@@ -1749,7 +1749,7 @@ RXPGuides.RegisterGuide([[
 step
     .goto The Barrens,46.36,73.90,0
     >>|cRXP_WARN_You need level 14 for every quest of this chain|r
-    *There is nothing to kill, but it crosses both continents, and Arathi Highlands is a level 30 zone: stay on the roads
+    *There is nothing to kill, but it crosses both continents, and Stranglethorn Vale, Duskwood and Arathi Highlands are for levels 20 to 45: stay on the roads
     .xp 14
 step
     .goto The Barrens,46.36,73.90

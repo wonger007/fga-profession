@@ -98,9 +98,14 @@ step << Warlock
     .accept 7630 >>Accept Arcanite (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
-    .goto Western Plaguelands,69.70,73.20,0
+    .goto Burning Steppes,12.44,31.63,0
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Arcanite)
     .complete 7630,1
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7630 >>Turn in Arcanite << Warlock
+    .target Gorzeeki Wildeyes
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -112,7 +117,6 @@ step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
     .turnin 7629 >>Turn in Imp Delivery << Warlock
-    .turnin 7630 >>Turn in Arcanite << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
     .goto Burning Steppes,12.69,31.64

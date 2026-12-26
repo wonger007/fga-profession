@@ -18,6 +18,27 @@ step
     *An Acquaintance in Southshore: from Brother Nimetz in Stranglethorn Vale
     +On my way
 step
+    .goto Hillsbrad Foothills,51.19,66.45
+    >>Talk to |cRXP_FRIENDLY_Tom "Half-fish" Wilson|r
+    .accept 98459 >>Accept A Lack of Virtue
+    .target Tom "Half-fish" Wilson
+    *A Lack of Virtue: keep it, you turn it in when you go to Bart Tidewater in Wetlands
+step
+    .goto Hillsbrad Foothills,52.13,58.74,0
+    >>|cRXP_WARN_The next quests are for level 24 and up. If you're lower, do another zone of your level first|r
+    .xp 24
+step
+    .goto Hillsbrad Foothills,52.13,58.74
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
+    .accept 98071 >>Accept Brewer's Trade
+    .target Brewmeister Bilger
+step
+    .goto Hillsbrad Foothills,51.46,58.39
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    .turnin -98219,1 >>Turn in The Shamed Lieutenant if you have it
+    .accept 536 >>Accept Down the Coast (level 25)
+    .target Lieutenant Farren Orinelle
+step
     .goto Hillsbrad Foothills,46.43,50.20
     >>Talk to |cRXP_FRIENDLY_Captain McManus|r
     .accept 98059 >>Accept Hillsbrad's Hoard
@@ -33,63 +54,6 @@ step
     .turnin 98059 >>Turn in Hillsbrad's Hoard
     .target Captain McManus
 step
-    .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
-    .accept 98071 >>Accept Brewer's Trade
-    .target Brewmeister Bilger
-step
-    .goto Hillsbrad Foothills,71.66,79.78
-    >>Fallrook Varietal delivered to Dun Garok (Brewer's Trade)
-    >>Open |cRXP_PICK_Homebrew Hops|r. Loot |cRXP_LOOT_Sack of Homebrew Hops|r (Brewer's Trade)
-    .complete 98071,1
-    .complete 98071,2
-    .use 279390
-step
-    .goto Hillsbrad Foothills,51.19,66.45
-    >>Talk to |cRXP_FRIENDLY_Tom "Half-fish" Wilson|r
-    .accept 98459 >>Accept A Lack of Virtue
-    .target Tom "Half-fish" Wilson
-    *A Lack of Virtue: keep it, you turn it in when you go to Bart Tidewater in Wetlands
-step
-    .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
-    .turnin 98071 >>Turn in Brewer's Trade
-    .target Brewmeister Bilger
-step
-    .goto Hillsbrad Foothills,52.13,58.74,0
-    >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
-    .xp 27
-step
-    .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
-    .turnin -647,1 >>Turn in MacKreel's Moonshine if you have it
-    .target Brewmeister Bilger
-    .isOnQuest 647
-step
-    .goto Hillsbrad Foothills,51.89,58.68
-    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r
-    .accept 555 >>Accept Soothing Turtle Bisque (level 28)
-    .target Chef Jessen
-step
-    .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
-    .turnin -98219,1 >>Turn in The Shamed Lieutenant if you have it
-    .accept 536 >>Accept Down the Coast
-    .target Lieutenant Farren Orinelle
-step
-    .goto Hillsbrad Foothills,50.35,59.05
-    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
-    .accept 659 >>Accept Hints of a New Plague? (level 30)
-    .target Phin Odelic
-    *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
-step
-    .goto Hillsbrad Foothills,48.33,60.03
-    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
-    .accept 92432 >>Accept An Alarming Request (level 30)
-    .target Emissary Jacques
-    *An Alarming Request: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
-    *An Alarming Request: needed for quests in City of Dalaran
-step
     .goto Hillsbrad Foothills,41.02,69.49
     >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r (Down the Coast)
     .complete 536,1
@@ -100,11 +64,38 @@ step
     .complete 536,2
     .mob Torn Fin Oracle
 step
+    .goto Hillsbrad Foothills,72.03,80.45
+    >>Open |cRXP_PICK_Homebrew Hops|r. Loot |cRXP_LOOT_Sack of Homebrew Hops|r (Brewer's Trade)
+    >>Fallrook Varietal delivered to Dun Garok (Brewer's Trade)
+    .complete 98071,1
+    .complete 98071,2
+    .use 279390
+step
+    .goto Hillsbrad Foothills,52.13,58.74
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
+    .turnin 98071 >>Turn in Brewer's Trade
+    .target Brewmeister Bilger
+step
     .goto Hillsbrad Foothills,51.46,58.39
     >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
     .turnin 536 >>Turn in Down the Coast
+    .target Lieutenant Farren Orinelle
+step
+    .goto Hillsbrad Foothills,51.46,58.39,0
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
+    .goto Hillsbrad Foothills,51.46,58.39
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
     .accept 559 >>Accept Farren's Proof
     .target Lieutenant Farren Orinelle
+step
+    .goto Hillsbrad Foothills,48.14,59.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    .turnin -525,1 >>Turn in Further Mysteries if you have it
+    .turnin -510,1 >>Turn in Foreboding Plans if you have it
+    .target Magistrate Henry Maleb
+    .isOnQuest 525,510
 step
     .goto Hillsbrad Foothills,41.02,69.49
     >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot |cRXP_LOOT_Murloc Head|r (Farren's Proof)
@@ -112,16 +103,19 @@ step
     .mob Torn Fin Tidehunter
     .mob Torn Fin Oracle
 step
-    .goto Hillsbrad Foothills,43.54,30.19
-    >>Open |cRXP_PICK_Alterac Granite|r. Loot |cRXP_LOOT_Alterac Granite|r (A King's Tribute)
-    *A King's Tribute: keep it, you turn it in when you go to Grand Mason Marblesten in Ironforge
-    .complete 689,1
-    .isOnQuest 689
+    .goto Hillsbrad Foothills,48.33,60.03
+    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
+    .accept 92432 >>Accept An Alarming Request (level 30)
+    .target Emissary Jacques
+    *An Alarming Request: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
+    *An Alarming Request: needed for quests in City of Dalaran
 step
-    .goto Hillsbrad Foothills,48.94,55.03
-    >>Buy |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Micha Yance|r (Soothing Turtle Bisque)
-    .complete 555,2
-    .target Micha Yance
+    .goto Hillsbrad Foothills,50.35,59.05
+    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
+    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
+    .accept 659 >>Accept Hints of a New Plague? (level 30)
+    .target Phin Odelic
+    *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
 step
     .goto Hillsbrad Foothills,51.46,58.39
     >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
@@ -141,29 +135,95 @@ step
     .accept 562 >>Accept Stormwind Ho!
     .target Lieutenant Farren Orinelle
 step
+    .goto Hillsbrad Foothills,51.57,58.57
+    >>Talk to |cRXP_FRIENDLY_Barkeep Kelly|r
+    .accept 98463 >>Accept Talk of the Town
+    .target Barkeep Kelly
+    *Talk of the Town: keep it, you turn it in when you go to Nixxrax Fillamug in Stranglethorn Vale
+step
+    .goto Hillsbrad Foothills,51.89,58.68
+    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r
+    .accept 555 >>Accept Soothing Turtle Bisque
+    .target Chef Jessen
+step
+    .goto Hillsbrad Foothills,52.13,58.74
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
+    .turnin -647,1 >>Turn in MacKreel's Moonshine if you have it
+    .target Brewmeister Bilger
+    .isOnQuest 647
+step
+    .goto Hillsbrad Foothills,57.24,68.35
+    >>Kill |cRXP_ENEMY_Daggerspine Siren|r (Stormwind Ho!)
+    >>Kill |cRXP_ENEMY_Daggerspine Shorehunter|r (Stormwind Ho!)
+    .complete 562,2
+    .complete 562,1
+    .mob Daggerspine Siren
+    .mob Daggerspine Shorehunter
+step
     .goto Hillsbrad Foothills,55.91,57.08
     >>Kill |cRXP_ENEMY_Snapjaw|r. Loot |cRXP_LOOT_Turtle Meat|r (Soothing Turtle Bisque)
     .complete 555,1
     .mob Snapjaw
 step
-    .goto Hillsbrad Foothills,58.16,70.01
-    >>Kill |cRXP_ENEMY_Daggerspine Shorehunter|r (Stormwind Ho!)
-    >>Kill |cRXP_ENEMY_Daggerspine Siren|r (Stormwind Ho!)
-    .complete 562,1
-    .complete 562,2
-    .mob Daggerspine Shorehunter
-    .mob Daggerspine Siren
+    .goto Hillsbrad Foothills,52.42,55.96
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    .accept 564 >>Accept Costly Menace (level 30)
+    .target Darren Malvew
+step
+    .goto Hillsbrad Foothills,49.43,55.53
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    .accept 565 >>Accept Bartolo's Yeti Fur Cloak (level 29)
+    .target Bartolo Ginsetti
+step
+    .goto Hillsbrad Foothills,48.94,55.03,0
+    >>Bring |cRXP_LOOT_Hillman's Cloak|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
+    >>Bring |cRXP_LOOT_Bolt of Woolen Cloth|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
+    .complete 565,3
+    .complete 565,1
+step
+    .goto Hillsbrad Foothills,48.94,55.03
+    >>Buy |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Micha Yance|r (Soothing Turtle Bisque)
+    >>Buy |cRXP_LOOT_Fine Thread|r from |cRXP_FRIENDLY_Micha Yance|r (Bartolo's Yeti Fur Cloak)
+    .complete 555,2
+    .complete 565,2
+    .target Micha Yance
+step
+    .goto Hillsbrad Foothills,38.80,24.62
+    >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
+    .complete 564,1
+    .mob Mountain Lion
+step
+    .goto Alterac Mountains,37.12,90.07
+    >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
+    .complete 564,2
+    .mob Hulking Mountain Lion
+step
+    .goto Hillsbrad Foothills,43.54,30.19
+    >>Open |cRXP_PICK_Alterac Granite|r. Loot |cRXP_LOOT_Alterac Granite|r (A King's Tribute)
+    *A King's Tribute: keep it, you turn it in when you go to Grand Mason Marblesten in Ironforge
+    .complete 689,1
+    .isOnQuest 689
+step
+    .goto Hillsbrad Foothills,44.55,29.36
+    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
+    .complete 565,4
+    .mob Cave Yeti
+    .mob Ferocious Yeti
+step
+    .goto Hillsbrad Foothills,49.43,55.53
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
+    .target Bartolo Ginsetti
+step
+    .goto Hillsbrad Foothills,52.42,55.96
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    .turnin 564 >>Turn in Costly Menace
+    .target Darren Malvew
 step
     .goto Hillsbrad Foothills,51.89,58.68
     >>Talk to |cRXP_FRIENDLY_Chef Jessen|r
     .turnin 555 >>Turn in Soothing Turtle Bisque
     .target Chef Jessen
-step
-    .goto Hillsbrad Foothills,51.57,58.57
-    >>Talk to |cRXP_FRIENDLY_Barkeep Kelly|r
-    .accept 98463 >>Accept Talk of the Town (level 28)
-    .target Barkeep Kelly
-    *Talk of the Town: keep it, you turn it in when you go to Nixxrax Fillamug in Stranglethorn Vale
 step
     .goto Hillsbrad Foothills,51.46,58.39
     >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
@@ -171,15 +231,6 @@ step
     .accept 563 >>Accept Reassignment
     .target Lieutenant Farren Orinelle
     *Reassignment: keep it, you turn it in when you go to Major Samuelson in Stormwind City
-step
-    .goto Hillsbrad Foothills,52.42,55.96,0
-    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
-    .xp 31
-step
-    .goto Hillsbrad Foothills,52.42,55.96
-    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
-    .accept 564 >>Accept Costly Menace
-    .target Darren Malvew
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -189,11 +240,15 @@ step
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
-    .accept 514 >>Accept Letter to Stormpike
+    .accept 514 >>Accept Letter to Stormpike (level 30)
     .target Loremaster Dibbs
     *Letter to Stormpike: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
     *Only if you have done Encrypted Letter (511, starts in Alterac Mountains)
     .isQuestTurnedIn 511
+step
+    .goto Hillsbrad Foothills,50.57,57.09,0
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -209,67 +264,6 @@ step
     *Return to Milton: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
     *Only if you have done Preserving Knowledge (540, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 540
-step
-    .goto Hillsbrad Foothills,50.06,57.91
-    >>Kill |cRXP_ENEMY_Shadowy Assassin|r until you get |cRXP_LOOT_Assassin's Contract|r, then use it to start the quest
-    .mob Shadowy Assassin
-    .collect 3668,1,522
-    .use 3668
-    .accept 522 >>Accept Assassin's Contract
-step
-    .goto Hillsbrad Foothills,50.35,59.05
-    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
-    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
-    .target Phin Odelic
-    .isOnQuest 661
-step
-    .goto Hillsbrad Foothills,48.14,59.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
-    .turnin 522 >>Turn in Assassin's Contract
-    .turnin -510,1 >>Turn in Foreboding Plans if you have it
-    .turnin -525,1 >>Turn in Further Mysteries if you have it
-    .target Magistrate Henry Maleb
-step
-    .goto Hillsbrad Foothills,49.43,55.53
-    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
-    .accept 565 >>Accept Bartolo's Yeti Fur Cloak
-    .target Bartolo Ginsetti
-step
-    .goto Hillsbrad Foothills,44.55,29.36,0
-    >>Bring |cRXP_LOOT_Hillman's Cloak|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
-    >>Bring |cRXP_LOOT_Bolt of Woolen Cloth|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
-    .complete 565,3
-    .complete 565,1
-step
-    .goto Hillsbrad Foothills,44.55,29.36
-    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
-    .complete 565,4
-    .mob Cave Yeti
-    .mob Ferocious Yeti
-step
-    .goto Alterac Mountains,37.12,90.07
-    >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
-    .complete 564,2
-    .mob Hulking Mountain Lion
-step
-    .goto Hillsbrad Foothills,38.80,24.62
-    >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
-    .complete 564,1
-    .mob Mountain Lion
-step
-    .goto Hillsbrad Foothills,48.94,55.03
-    >>Buy |cRXP_LOOT_Fine Thread|r from |cRXP_FRIENDLY_Micha Yance|r (Bartolo's Yeti Fur Cloak)
-    .complete 565,2
-    .target Micha Yance
-step
-    .goto Hillsbrad Foothills,49.43,55.53
-    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
-    .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
-    .target Bartolo Ginsetti
-step
-    .goto Hillsbrad Foothills,50.57,57.09,0
-    >>|cRXP_WARN_The next quests are for level 37 and up. If you're lower, do another zone of your level first|r
-    .xp 37
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -335,7 +329,14 @@ step
     *Only if you have done Down the Scarlet Path (1052, starts in Desolace)
     .isQuestTurnedIn 1052
 step
-    .goto Hillsbrad Foothills,52.42,55.96
-    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
-    .turnin 564 >>Turn in Costly Menace
-    .target Darren Malvew
+    .goto Hillsbrad Foothills,50.06,57.91
+    >>Kill |cRXP_ENEMY_Shadowy Assassin|r until you get |cRXP_LOOT_Assassin's Contract|r, then use it to start the quest
+    .mob Shadowy Assassin
+    .collect 3668,1,522
+    .use 3668
+    .accept 522 >>Accept Assassin's Contract
+step
+    .goto Hillsbrad Foothills,48.14,59.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    .turnin 522 >>Turn in Assassin's Contract
+    .target Magistrate Henry Maleb

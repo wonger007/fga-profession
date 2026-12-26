@@ -98,9 +98,14 @@ step << Warlock
     .accept 7630 >>Accept Arcanite (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
-    .goto Western Plaguelands,69.70,73.20,0
+    .goto Burning Steppes,12.44,31.63,0
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Arcanite)
     .complete 7630,1
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7630 >>Turn in Arcanite << Warlock
+    .target Gorzeeki Wildeyes
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -112,7 +117,6 @@ step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
     .turnin 7629 >>Turn in Imp Delivery << Warlock
-    .turnin 7630 >>Turn in Arcanite << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
     .goto Burning Steppes,12.69,31.64
@@ -238,11 +242,23 @@ step << Paladin/Warrior
     .collect 18401,1,7507
     .use 18401
     .accept 7507 >>Accept Nostro's Compendium (level 60) << Warrior/Paladin
-step << Mage/Paladin/Warrior
+step << Paladin/Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
     .turnin 7507 >>Turn in Nostro's Compendium << Warrior/Paladin
+    .target Lorekeeper Lydros
+step << Paladin/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
+    .use 18513
+    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Warrior/Paladin
+step << Mage/Paladin/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
     .accept 7463 >>Accept Arcane Refreshment (level 60) << Mage
     .target Lorekeeper Lydros
 step << Mage
@@ -251,6 +267,12 @@ step << Mage
     >>Kill |cRXP_ENEMY_Hydrospawn|r. Loot |cRXP_LOOT_Hydrospawn Essence|r (Arcane Refreshment)
     .complete 7463,1
     .mob Hydrospawn
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .turnin 7463 >>Turn in Arcane Refreshment << Mage
+    .target Lorekeeper Lydros
 step << Rogue
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -258,6 +280,12 @@ step << Rogue
     .collect 18356,1,7498
     .use 18356
     .accept 7498 >>Accept Garona: A Study on Stealth and Treachery << Rogue
+step << Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
+    .turnin 7498 >>Turn in Garona: A Study on Stealth and Treachery << Rogue
+    .target Lorekeeper Kildrath
 step << Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -265,6 +293,12 @@ step << Warrior
     .collect 18357,1,7499
     .use 18357
     .accept 7499 >>Accept Codex of Defense << Warrior
+step << Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
+    .turnin 7499 >>Turn in Codex of Defense << Warrior
+    .target Lorekeeper Kildrath
 step << Mage
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -272,6 +306,12 @@ step << Mage
     .collect 18358,1,7500
     .use 18358
     .accept 7500 >>Accept The Arcanist's Cookbook << Mage
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
+    .turnin 7500 >>Turn in The Arcanist's Cookbook << Mage
+    .target Lorekeeper Kildrath
 step << Paladin
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -279,6 +319,12 @@ step << Paladin
     .collect 18359,1,7501
     .use 18359
     .accept 7501 >>Accept The Light and How To Swing It << Paladin
+step << Paladin
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
+    .turnin 7501 >>Turn in The Light and How To Swing It << Paladin
+    .target Lorekeeper Mykos
 step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -286,6 +332,12 @@ step << Warlock
     .collect 18360,1,7502
     .use 18360
     .accept 7502 >>Accept Harnessing Shadows << Warlock
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
+    .turnin 7502 >>Turn in Harnessing Shadows << Warlock
+    .target Lorekeeper Mykos
 step << Hunter
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -293,6 +345,12 @@ step << Hunter
     .collect 18361,1,7503
     .use 18361
     .accept 7503 >>Accept The Greatest Race of Hunters << Hunter
+step << Hunter
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
+    .turnin 7503 >>Turn in The Greatest Race of Hunters << Hunter
+    .target Lorekeeper Mykos
 step << Priest
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -300,6 +358,12 @@ step << Priest
     .collect 18362,1,7504
     .use 18362
     .accept 7504 >>Accept Holy Bologna: What the Light Won't Tell You << Priest
+step << Priest
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7504 >>Turn in Holy Bologna: What the Light Won't Tell You << Priest
+    .target Lorekeeper Javon
 step << Shaman
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -307,6 +371,12 @@ step << Shaman
     .collect 18363,1,7505
     .use 18363
     .accept 7505 >>Accept Frost Shock and You << Shaman
+step << Shaman
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7505 >>Turn in Frost Shock and You << Shaman
+    .target Lorekeeper Javon
 step << Druid
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -314,12 +384,12 @@ step << Druid
     .collect 18364,1,7506
     .use 18364
     .accept 7506 >>Accept The Emerald Dream... << Druid
-step << Paladin/Warrior
+step << Druid
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
-    .use 18513
-    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Warrior/Paladin
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7506 >>Turn in The Emerald Dream... << Druid
+    .target Lorekeeper Javon
 step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -327,42 +397,12 @@ step << Warlock
     .complete 7631,1
     .use 18818
     .mob Xorothian Dreadsteed
-step << Mage
+step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
-    .turnin 7463 >>Turn in Arcane Refreshment << Mage
-    .target Lorekeeper Lydros
-step << Mage/Rogue/Warrior
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Kildrath|r
-    .turnin 7498 >>Turn in Garona: A Study on Stealth and Treachery << Rogue
-    .turnin 7499 >>Turn in Codex of Defense << Warrior
-    .turnin 7500 >>Turn in The Arcanist's Cookbook << Mage
-    .target Lorekeeper Kildrath
-step << Hunter/Paladin/Warlock
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
-    .turnin 7501 >>Turn in The Light and How To Swing It << Paladin
-    .turnin 7502 >>Turn in Harnessing Shadows << Warlock
-    .turnin 7503 >>Turn in The Greatest Race of Hunters << Hunter
-    .target Lorekeeper Mykos
-step << Druid/Priest/Shaman
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
-    .turnin 7504 >>Turn in Holy Bologna: What the Light Won't Tell You << Priest
-    .turnin 7505 >>Turn in Frost Shock and You << Shaman
-    .turnin 7506 >>Turn in The Emerald Dream... << Druid
-    .target Lorekeeper Javon
-step << Paladin/Warrior
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
-    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
-    .target Lorekeeper Lydros
+    >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r
+    .turnin 7631 >>Turn in Dreadsteed of Xoroth << Warlock
+    .target Dreadsteed Spirit
 step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -371,12 +411,6 @@ step << Warlock
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
-step << Warlock
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r
-    .turnin 7631 >>Turn in Dreadsteed of Xoroth << Warlock
-    .target Dreadsteed Spirit
 step
     .goto Feralas,31.65,43.45
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r

@@ -387,6 +387,12 @@ step << Dwarf Paladin/Human Paladin
     .complete 7647,2
     .mob Risen Construct
     .mob Petrified Treant
+step << Dwarf Paladin/Human Paladin
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
+    .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .target Darkreaver's Fallen Charger
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
@@ -394,12 +400,6 @@ step << Warlock
     .complete 7629,1
     .use 18688
     .target J'eevee
-step << Dwarf Paladin/Human Paladin
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Still inside Scholomance|r
-    >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
-    .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
-    .target Darkreaver's Fallen Charger
 step << Shaman
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r

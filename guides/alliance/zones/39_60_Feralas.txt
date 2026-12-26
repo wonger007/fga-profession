@@ -17,21 +17,6 @@ step
     *A Visit to Gregan: from Muigin in Un'Goro Crater
     +On my way
 step
-    .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
-    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
-    .turnin -1100,1 >>Turn in Lonebrow's Journal if you have it
-    .target Falfindel Waywarder
-    .isOnQuest 1059,1100
-step
-    .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
-    .accept 1101 >>Accept The Crone of the Kraul
-    .target Falfindel Waywarder
-    *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
-    *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
-    .isQuestTurnedIn 1100
-step
     .goto Feralas,89.42,45.99
     >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
     .turnin -98155,1 >>Turn in Pristine Pesterhide Pelts if you have it
@@ -45,6 +30,30 @@ step
     *Packaged Pristine Pelts: keep it, you turn it in when you go to Kimberly Grant in Stormwind City
     *Only if you have done Pristine Pesterhide Pelts (98155, starts in Feralas)
     .isQuestTurnedIn 98155
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
+    .target Falfindel Waywarder
+    .isOnQuest 1059
+step
+    .goto Feralas,89.64,46.57,0
+    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin -1100,1 >>Turn in Lonebrow's Journal if you have it
+    .target Falfindel Waywarder
+    .isOnQuest 1100
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .accept 1101 >>Accept The Crone of the Kraul
+    .target Falfindel Waywarder
+    *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
+    .isQuestTurnedIn 1100
 step
     .goto Feralas,76.61,47.97,0
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
@@ -137,26 +146,6 @@ step
     .turnin 4125 >>Turn in The Missing Courier
     .accept 4127 >>Accept Boat Wreckage (level 40)
 step
-    .goto Feralas,60.03,66.38
-    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The High Wilderness)
-    .complete 2982,2
-    .mob Gordunni Shaman
-step
-    .goto Feralas,58.93,64.15
-    >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The High Wilderness)
-    .complete 2982,1
-    .mob Gordunni Warlock
-step
-    .goto Feralas,60.38,57.09
-    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
-    .complete 2982,3
-    .mob Gordunni Brute
-step
-    .goto Feralas,74.86,25.73
-    >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
-    .complete 92858,1
-    .mob Ohk'zi
-step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
     .turnin 4127 >>Turn in Boat Wreckage
@@ -175,22 +164,20 @@ step
     .accept 4131 >>Accept The Woodpaw Gnolls (level 40)
     .target Ginro Hearthkindle
 step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .turnin 2982 >>Turn in The High Wilderness
-    .target Angelas Moonbreeze
+    .goto Feralas,58.93,64.15
+    >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The High Wilderness)
+    .complete 2982,1
+    .mob Gordunni Warlock
 step
-    .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
-    .turnin 2870 >>Turn in Against Lord Shalzaru
-    .turnin 92858 >>Turn in WANTED: Ohk'zi
-    .accept 2871 >>Accept Delivering the Relic (level 40)
-    .target Latronicus Moonspear
+    .goto Feralas,60.03,66.38
+    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The High Wilderness)
+    .complete 2982,2
+    .mob Gordunni Shaman
 step
-    .goto Feralas,30.08,45.06
-    >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r
-    .turnin 2871 >>Turn in Delivering the Relic
-    .target Vestia Moonspear
+    .goto Feralas,60.38,57.09
+    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
+    .complete 2982,3
+    .mob Gordunni Brute
 step
     .goto Feralas,73.32,56.31
     >>Click |cRXP_PICK_Large Leather Backpacks|r
@@ -211,22 +198,61 @@ step
     .turnin 4281 >>Turn in Thalanaar Delivery
     .target Falfindel Waywarder
 step
-    .goto Feralas,73.32,56.31,0
+    .goto Feralas,74.86,25.73
+    >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
+    .complete 92858,1
+    .mob Ohk'zi
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .turnin 92858 >>Turn in WANTED: Ohk'zi
+    .turnin 2870 >>Turn in Against Lord Shalzaru
+    .accept 2871 >>Accept Delivering the Relic (level 40)
+    .target Latronicus Moonspear
+step
+    .goto Feralas,30.08,45.06
+    >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r
+    .turnin 2871 >>Turn in Delivering the Relic
+    .target Vestia Moonspear
+step
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .turnin 2982 >>Turn in The High Wilderness
+    .target Angelas Moonbreeze
+step
+    .goto Feralas,31.78,45.50,0
     >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
     .xp 43
 step
-    .goto Feralas,73.32,56.31
-    >>Click |cRXP_PICK_Large Leather Backpacks|r
-    .accept 4135 >>Accept The Writhing Deep
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    .accept 2939 >>Accept In Search of Knowledge
+    .target Troyas Moonbreeze
+    *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
 step
-    .goto Feralas,72.07,63.72
-    >>Click |cRXP_PICK_Zukk'ash Pod|r
-    .turnin 4135 >>Turn in The Writhing Deep
-    .accept 4265 >>Accept Freed from the Hive
+    .goto Feralas,30.63,42.71
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    .accept 2821 >>Accept The Mark of Quality
+    .target Pratt McGrubben
 step
-    .goto Feralas,72.13,63.84
-    >>Free Raschal. (Freed from the Hive)
-    .complete 4265,1
+    .goto Feralas,44.81,43.42
+    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
+    .accept 7721 >>Accept Fuel for the Zapping (level 45)
+    .accept 7003 >>Accept Zapped Giants (level 45)
+    .target Zorbin Fandazzle
+step
+    .goto Feralas,47.55,53.18
+    >>Kill |cRXP_ENEMY_Sea Spray|r or |cRXP_ENEMY_Sea Elemental|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
+    .complete 7721,1
+    .mob Sea Spray
+    .mob Sea Elemental
+step
+    .goto Feralas,52.69,57.24
+    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
+    .complete 2821,1
+    .mob Feral Scar Yeti
+    .mob Enraged Feral Scar
+    .mob Hulking Feral Scar
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
@@ -267,48 +293,23 @@ step
     .accept 2972 >>Accept Doling Justice
     .target Jer'kai Moonweaver
 step
-    .goto Feralas,44.81,43.42
-    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7003 >>Accept Zapped Giants (level 45)
-    .accept 7721 >>Accept Fuel for the Zapping (level 45)
-    .target Zorbin Fandazzle
+    .goto Feralas,73.32,56.31
+    >>Click |cRXP_PICK_Large Leather Backpacks|r
+    .accept 4135 >>Accept The Writhing Deep
 step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .accept 2821 >>Accept The Mark of Quality
-    .target Pratt McGrubben
+    .goto Feralas,72.07,63.72
+    >>Click |cRXP_PICK_Zukk'ash Pod|r
+    .turnin 4135 >>Turn in The Writhing Deep
+    .accept 4265 >>Accept Freed from the Hive
 step
-    .goto Feralas,47.55,53.18
-    >>Kill |cRXP_ENEMY_Sea Spray|r or |cRXP_ENEMY_Sea Elemental|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
-    .complete 7721,1
-    .mob Sea Spray
-    .mob Sea Elemental
+    .goto Feralas,72.13,63.84
+    >>Free Raschal. (Freed from the Hive)
+    .complete 4265,1
 step
-    .goto Feralas,52.69,57.24
-    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
-    .complete 2821,1
-    .mob Feral Scar Yeti
-    .mob Enraged Feral Scar
-    .mob Hulking Feral Scar
-step
-    .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
-    .turnin 4265 >>Turn in Freed from the Hive
-    .accept 4266 >>Accept A Hero's Welcome
-    .target Ginro Hearthkindle
-step
-    .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
-    .accept 2939 >>Accept In Search of Knowledge
-    .target Troyas Moonbreeze
-    *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
-step
-    .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
-    .turnin 4266 >>Turn in A Hero's Welcome
-    .accept 4267 >>Accept Rise of the Silithid
-    .target Shandris Feathermoon
-    *Rise of the Silithid: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin 2972 >>Turn in Doling Justice
+    .target Tyrande Whisperwind
 step
     .goto Feralas,30.63,42.71
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
@@ -361,6 +362,19 @@ step
     .turnin 7003 >>Turn in Zapped Giants
     .target Zorbin Fandazzle
 step
+    .goto Feralas,31.86,45.13
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    .turnin 4265 >>Turn in Freed from the Hive
+    .accept 4266 >>Accept A Hero's Welcome
+    .target Ginro Hearthkindle
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    .turnin 4266 >>Turn in A Hero's Welcome
+    .accept 4267 >>Accept Rise of the Silithid
+    .target Shandris Feathermoon
+    *Rise of the Silithid: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
+step
     .goto Feralas,30.63,42.71
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
     .turnin 7733 >>Turn in Improved Quality
@@ -389,13 +403,6 @@ step
     .target Troyas Moonbreeze
     *Only if you have done Return to Troyas (2943, starts in Teldrassil)
     .isQuestTurnedIn 2943
-step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple
-    .target Angelas Moonbreeze
-    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
-    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Feralas,45.12,25.57
     >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
@@ -475,10 +482,12 @@ step
     .target Troyas Moonbreeze
     .isOnQuest 2942
 step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
-    .turnin 2972 >>Turn in Doling Justice
-    .target Tyrande Whisperwind
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple
+    .target Angelas Moonbreeze
+    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
+    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
@@ -519,8 +528,8 @@ step
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 97270 >>Turn in Brawl at the Maul
     .turnin 99233 >>Turn in Brawl at the Maul
+    .turnin 97270 >>Turn in Brawl at the Maul
     .turnin 99234 >>Turn in Brawl at the Maul
     .accept 97271 >>Accept Maul or Nothing! (level 55)
     .target Griniblix the Spectator

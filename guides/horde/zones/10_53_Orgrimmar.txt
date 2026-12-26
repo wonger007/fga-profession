@@ -33,28 +33,6 @@ step
     *Hidden Enemies: needed for quests in Ragefire Chasm
     *Only if you have done Hidden Enemies (5726, starts in Orgrimmar)
     .isQuestTurnedIn 5726
-step << Skyborne
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
-    .target Thrall
-    .isOnQuest 95350
-step << Skyborne
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .accept 93739 >>Accept Exploring the Horde << Skyborne
-    .target Thrall
-    *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
-    .isQuestTurnedIn 95350
-step << Skyborne
-    .goto Orgrimmar,32.30,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r or do what the quest asks there (Exploring the Horde)
-    >>Kill |cRXP_ENEMY_Vol'jin|r (elite, bring help) (Exploring the Horde)
-    .complete 93739,1
-    .complete 93739,2
-    .mob Vol'jin
-    .target Nazgrel
-    .isOnQuest 93739
 step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
@@ -88,18 +66,6 @@ step << Orc/Troll
     .target Doras
     *Return to the Crossroads: keep it, you turn it in when you go to Zargh in The Barrens
     .isQuestTurnedIn 6385
-step << Skyborne
-    .goto Undercity,58.05,91.79
-    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,4
-    .target Lady Sylvanas Windrunner
-    .isOnQuest 93739
-step << Skyborne
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,3
-    .target Cairne Bloodhoof
-    .isOnQuest 93739
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
@@ -109,11 +75,33 @@ step
 step << Skyborne
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
+    .target Thrall
+    .isOnQuest 95350
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 98024 >>Accept Journey to the Crossroads << Skyborne
     .target Thrall
     *Journey to the Crossroads: keep it, you turn it in when you go to Thork in The Barrens
     *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
     .isQuestTurnedIn 95350
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 93739 >>Accept Exploring the Horde << Skyborne
+    .target Thrall
+    *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
+    .isQuestTurnedIn 95350
+step << Skyborne
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r or do what the quest asks there (Exploring the Horde)
+    >>Talk to |cRXP_FRIENDLY_Vol'jin|r or do what the quest asks there (Exploring the Horde)
+    .complete 93739,1
+    .complete 93739,2
+    .target Nazgrel
+    .target Vol'jin
+    .isOnQuest 93739
 step
     .goto Orgrimmar,31.73,37.82,0
     >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
@@ -131,12 +119,35 @@ step
     .accept 5729 >>Accept Hidden Enemies
     .target Thrall
     .isQuestTurnedIn 5728
+step << Skyborne
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r or do what the quest asks there (Exploring the Horde)
+    .complete 93739,3
+    .target Cairne Bloodhoof
+    .isOnQuest 93739
+step << Skyborne
+    .goto Undercity,58.05,91.79
+    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r or do what the quest asks there (Exploring the Horde)
+    .complete 93739,4
+    .target Lady Sylvanas Windrunner
+    .isOnQuest 93739
 step
-    .goto Orgrimmar,38.93,38.40
-    >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
-    .accept 1061 >>Accept The Spirits of Stonetalon (level 13)
-    .target Zor Lonetree
-    *The Spirits of Stonetalon: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
+    .goto Orgrimmar,55.66,72.14
+    >>Talk to |cRXP_FRIENDLY_Thatog|r
+    .accept 97246 >>Accept Meal Appeal
+    .target Thatog
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
+    .turnin 97246 >>Turn in Meal Appeal
+    .accept 97249 >>Accept Favorite Food
+    .target Borstan
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 5761 >>Accept Slaying the Beast
+    .target Neeru Fireblade
+    *Slaying the Beast: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
@@ -150,22 +161,42 @@ step
     .target Neeru Fireblade
     .isQuestTurnedIn 5729
 step
-    .goto Orgrimmar,49.47,50.59
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .accept 5761 >>Accept Slaying the Beast
-    .target Neeru Fireblade
-    *Slaying the Beast: done inside Ragefire Chasm. Pick it up now, finish it with a group
+    .goto Orgrimmar,38.93,38.40
+    >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
+    .accept 1061 >>Accept The Spirits of Stonetalon (level 13)
+    .target Zor Lonetree
+    *The Spirits of Stonetalon: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
 step
-    .goto Orgrimmar,55.66,72.14
-    >>Talk to |cRXP_FRIENDLY_Thatog|r
-    .accept 97246 >>Accept Meal Appeal
-    .target Thatog
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5730 >>Turn in Hidden Enemies
+    .target Thrall
+    .isOnQuest 5730
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 93739 >>Turn in Exploring the Horde << Skyborne
+    .target Thrall
+    .isOnQuest 93739
 step
-    .goto Orgrimmar,57.20,53.32
-    >>Talk to |cRXP_FRIENDLY_Borstan|r
-    .turnin 97246 >>Turn in Meal Appeal
-    .accept 97249 >>Accept Favorite Food
-    .target Borstan
+    .goto Orgrimmar,36.54,29.09
+    >>Talk to |cRXP_FRIENDLY_Migi|r
+    .turnin 97249 >>Turn in Favorite Food
+    .target Migi
+step
+    .goto Orgrimmar,36.54,28.49
+    >>Talk to |cRXP_FRIENDLY_Thra|r
+    .accept 97326 >>Accept Rocks to Rests
+    .target Thra
+step
+    .goto Orgrimmar,43.57,32.11
+    >>Open |cRXP_PICK_Smooth Boulder|r. Loot |cRXP_LOOT_Smooth Boulder|r (Rocks to Rests)
+    .complete 97326,1
+step
+    .goto Orgrimmar,36.54,28.49
+    >>Talk to |cRXP_FRIENDLY_Thra|r
+    .turnin 97326 >>Turn in Rocks to Rests
+    .target Thra
 step
     .goto Orgrimmar,56.05,34.12
     >>Talk to |cRXP_FRIENDLY_Kor'geld|r
@@ -193,46 +224,9 @@ step
     .turnin 97275 >>Turn in Whuut's the Rush
     .target Whuut
 step
-    .goto Orgrimmar,36.54,29.09
-    >>Talk to |cRXP_FRIENDLY_Migi|r
-    .turnin 97249 >>Turn in Favorite Food
-    .target Migi
-step
-    .goto Orgrimmar,36.54,28.49
-    >>Talk to |cRXP_FRIENDLY_Thra|r
-    .accept 97326 >>Accept Rocks to Rests
-    .target Thra
-step
-    .goto Orgrimmar,43.57,32.11
-    >>Open |cRXP_PICK_Smooth Boulder|r. Loot |cRXP_LOOT_Smooth Boulder|r (Rocks to Rests)
-    .complete 97326,1
-step
-    .goto Orgrimmar,36.54,28.49
-    >>Talk to |cRXP_FRIENDLY_Thra|r
-    .turnin 97326 >>Turn in Rocks to Rests
-    .target Thra
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 5730 >>Turn in Hidden Enemies
-    .target Thrall
-    .isOnQuest 5730
-step << Skyborne
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 93739 >>Turn in Exploring the Horde << Skyborne
-    .target Thrall
-    .isOnQuest 93739
-step
-    .goto Orgrimmar,37.68,75.16,0
+    .goto Orgrimmar,76.52,24.41,0
     >>|cRXP_WARN_The next quests are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
-step
-    .goto Orgrimmar,37.68,75.16
-    >>Talk to |cRXP_FRIENDLY_Warcaller Gorlach|r
-    .accept 235 >>Accept The Ashenvale Hunt (level 20)
-    .target Warcaller Gorlach
-    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
 step
     .goto Orgrimmar,76.52,24.41
     >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
@@ -258,9 +252,40 @@ step
     .target Rilli Greasygob
     .isOnQuest 3924
 step
-    .goto Orgrimmar,75.99,25.41,0
+    .goto Orgrimmar,37.68,75.16,0
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Orgrimmar,37.68,75.16
+    >>Talk to |cRXP_FRIENDLY_Warcaller Gorlach|r
+    .accept 235 >>Accept The Ashenvale Hunt
+    .target Warcaller Gorlach
+    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
+step
+    .goto Orgrimmar,57.20,53.32,0
     >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
     .xp 28
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
+    .accept 95697 >>Accept Changing Tastes
+    .target Borstan
+    *Changing Tastes: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .turnin -1184,1 >>Turn in Parts of the Swarm if you have it
+    .turnin -1145,1 >>Turn in The Swarm Grows if you have it
+    .target Belgrom Rockmaul
+    .isOnQuest 1184,1145
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .accept 1146 >>Accept The Swarm Grows (level 29)
+    .target Belgrom Rockmaul
+    *The Swarm Grows: keep it, you turn it in when you go to Moktar Krin in Thousand Needles
+    *Only if you have done The Swarm Grows (1145, starts in The Barrens)
+    .isQuestTurnedIn 1145
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
@@ -295,32 +320,6 @@ step
     .target Sovik
     *Chief Engineer Scooty: keep it, you turn it in when you go to Scooty in Stranglethorn Vale
     *Chief Engineer Scooty: needed for quests in Gnomeregan
-step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -1145,1 >>Turn in The Swarm Grows if you have it
-    .target Belgrom Rockmaul
-    .isOnQuest 1145
-step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .accept 1146 >>Accept The Swarm Grows (level 29)
-    .target Belgrom Rockmaul
-    *The Swarm Grows: keep it, you turn it in when you go to Moktar Krin in Thousand Needles
-    *Only if you have done The Swarm Grows (1145, starts in The Barrens)
-    .isQuestTurnedIn 1145
-step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -1184,1 >>Turn in Parts of the Swarm if you have it
-    .target Belgrom Rockmaul
-    .isOnQuest 1184
-step
-    .goto Orgrimmar,57.20,53.32
-    >>Talk to |cRXP_FRIENDLY_Borstan|r
-    .accept 95697 >>Accept Changing Tastes
-    .target Borstan
-    *Changing Tastes: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
 step
     .goto Orgrimmar,51.30,45.90
     >>Talk to |cRXP_FRIENDLY_Craven Drok|r
@@ -367,24 +366,36 @@ step
     *Only if you have done Necklace Recovery (2283, starts in Orgrimmar)
     .isQuestTurnedIn 2283
 step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
-    .target Dran Droffers
-    .isOnQuest 2340
+    .goto Orgrimmar,59.49,36.57,0
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2341 >>Accept Necklace Recovery, Take 3 (level 40)
+    .turnin -81,1 >>Turn in Ripple Delivery if you have it
+    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
+    .accept 649 >>Accept Ripple Recovery (level 42)
+    .target Dran Droffers
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .accept 2341 >>Accept Necklace Recovery, Take 3
     .target Dran Droffers
     *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
     *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
     *Only if you have done Deliver the Gems (2340, starts in Badlands)
     .isQuestTurnedIn 2340
+step
+    .goto Orgrimmar,59.65,36.94
+    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
+    .turnin 649 >>Turn in Ripple Recovery
+    .accept 650 >>Accept Ripple Recovery (level 42)
+    .target Malton Droffers
+    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
 step << Orc
     .goto Orgrimmar,69.41,13.10
     >>Talk to |cRXP_FRIENDLY_Kildar|r
-    .accept 97194 >>Accept Learning to Ride (level 40) << Orc
+    .accept 97194 >>Accept Learning to Ride << Orc
     .target Kildar
 step << Orc
     .goto Orgrimmar,69.41,13.10
@@ -399,47 +410,10 @@ step << Orc
 step
     .goto Orgrimmar,75.23,34.24
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .accept 2981 >>Accept A Threat in Feralas (level 38)
+    .turnin -2976,1 >>Turn in A Grim Discovery if you have it
+    .accept 2981 >>Accept A Threat in Feralas
     .target Belgrom Rockmaul
     *A Threat in Feralas: keep it, you turn it in when you go to Rok Orhan in Feralas
-step
-    .goto Orgrimmar,75.23,34.24,0
-    >>|cRXP_WARN_The next quests are for level 42 and up. If you're lower, do another zone of your level first|r
-    .xp 42
-step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -2976,1 >>Turn in A Grim Discovery if you have it
-    .target Belgrom Rockmaul
-    .isOnQuest 2976
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin -81,1 >>Turn in Ripple Delivery if you have it
-    .accept 649 >>Accept Ripple Recovery
-    .target Dran Droffers
-step
-    .goto Orgrimmar,59.65,36.94
-    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
-    .turnin 649 >>Turn in Ripple Recovery
-    .accept 650 >>Accept Ripple Recovery
-    .target Malton Droffers
-    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
-step
-    .goto Orgrimmar,55.52,34.08
-    >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
-    .turnin -3541,1 >>Turn in Delivery to Jes'rimon if you have it
-    .accept 91735 >>Accept Remote Contact (level 44)
-    .target Jes'rimon
-    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
-step
-    .goto Orgrimmar,55.52,34.08
-    >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
-    .accept 3563 >>Accept Jes'rimon's Payment to Jediga (level 45)
-    .target Jes'rimon
-    *Jes'rimon's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
-    *Only if you have done Delivery to Jes'rimon (3541, starts in Azshara)
-    .isQuestTurnedIn 3541
 step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
@@ -455,11 +429,30 @@ step
     *Only if you have done A Strange Request (3121, starts in Feralas)
     .isQuestTurnedIn 3121
 step
+    .goto Orgrimmar,54.10,68.41,0
+    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
     .goto Orgrimmar,54.10,68.41
     >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .accept 936 >>Accept Assisting Arch Druid Runetotem (level 47)
+    .accept 936 >>Accept Assisting Arch Druid Runetotem
     .target Innkeeper Gryshka
     *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
+step
+    .goto Orgrimmar,55.52,34.08
+    >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
+    .turnin -3541,1 >>Turn in Delivery to Jes'rimon if you have it
+    .accept 91735 >>Accept Remote Contact
+    .target Jes'rimon
+    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
+step
+    .goto Orgrimmar,55.52,34.08
+    >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
+    .accept 3563 >>Accept Jes'rimon's Payment to Jediga
+    .target Jes'rimon
+    *Jes'rimon's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
+    *Only if you have done Delivery to Jes'rimon (3541, starts in Azshara)
+    .isQuestTurnedIn 3541
 step
     .goto Orgrimmar,75.23,34.24,0
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
@@ -473,23 +466,10 @@ step
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
-    .turnin -32,1 >>Turn in Rise of the Silithid if you have it
-    .turnin -4509,1 >>Turn in Calm Before the Storm if you have it
-    .target Zilzibin Drumlore
-    .isOnQuest 32,4509
-step
-    .goto Orgrimmar,56.26,46.68
-    >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
-    .accept 4511 >>Accept Calm Before the Storm
-    .target Zilzibin Drumlore
-    *Only if you have done Calm Before the Storm (4509, starts in Tanaris)
-    .isQuestTurnedIn 4509
-step
-    .goto Orgrimmar,56.26,46.68
-    >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
     .turnin -7732,1 >>Turn in Zukk'ash Report if you have it
+    .turnin -32,1 >>Turn in Rise of the Silithid if you have it
     .target Zilzibin Drumlore
-    .isOnQuest 7732
+    .isOnQuest 7732,32
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
@@ -498,6 +478,19 @@ step
     *March of the Silithid: keep it, you turn it in when you go to Alchemist Pestlezugg in Tanaris
     *Only if you have done Rise of the Silithid (32, starts in Tanaris)
     .isQuestTurnedIn 32,7732
+step
+    .goto Orgrimmar,56.26,46.68
+    >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
+    .turnin -4509,1 >>Turn in Calm Before the Storm if you have it
+    .target Zilzibin Drumlore
+    .isOnQuest 4509
+step
+    .goto Orgrimmar,56.26,46.68
+    >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
+    .accept 4511 >>Accept Calm Before the Storm
+    .target Zilzibin Drumlore
+    *Only if you have done Calm Before the Storm (4509, starts in Tanaris)
+    .isQuestTurnedIn 4509
 step
     .goto Orgrimmar,49.58,69.12
     >>Talk to |cRXP_FRIENDLY_Karus|r

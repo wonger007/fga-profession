@@ -140,18 +140,18 @@ step
     .target Marshal Redpath
     .isQuestTurnedIn 500
 step
+    .goto Alterac Mountains,60.26,43.98
+    >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
+    +Dark Council: part 1 done
+    .mob Argus Shadow Mage
+    .isOnQuest 537
+step
     .goto Alterac Mountains,51.10,40.31
     >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
     .complete 540,1
     .mob Crushridge Ogre
     .mob Crushridge Brute
     .isOnQuest 540
-step
-    .goto Alterac Mountains,56.11,27.30
-    >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
-    +Dark Council: part 1 done
-    .mob Argus Shadow Mage
-    .isOnQuest 537
 step
     .goto Alterac Mountains,56.28,26.70
     >>Kill |cRXP_ENEMY_Baron Vardus|r. Loot |cRXP_LOOT_Head of Baron Vardus|r (Baron's Demise)
@@ -197,29 +197,22 @@ step
     .isOnQuest 504
 step
     .goto Alterac Mountains,35.58,54.42
-    >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Star of Xil'yeh|r (The Star, the Hand and the Heart)
-    *The Star, the Hand and the Heart: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
-    .complete 735,1
-    .mob Grel'borg the Miser
-    .isOnQuest 735
-step
-    .goto Alterac Mountains,35.58,54.42
     >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Perenolde Tiara|r (The Perenolde Tiara)
     *The Perenolde Tiara: keep it, you turn it in when you go to Count Remington Ridgewell in Stormwind City
     .complete 543,1
     .mob Grel'borg the Miser
     .isOnQuest 543
 step
-    .goto Alterac Mountains,21.62,73.18,0
+    .goto Alterac Mountains,35.58,54.42
+    >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Star of Xil'yeh|r (The Star, the Hand and the Heart)
+    *The Star, the Hand and the Heart: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
+    .complete 735,1
+    .mob Grel'borg the Miser
+    .isOnQuest 735
+step
+    .goto Alterac Mountains,17.80,65.95,0
     >>|cRXP_WARN_The next quests are for level 42 and up. If you're lower, do another zone of your level first|r
     .xp 42
-step
-    .goto Alterac Mountains,21.62,73.18
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
-    .turnin -96812,1 >>Turn in Thicker Than Water if you have it
-    .accept 96797 >>Accept The Orphan (level 45)
-    .target Orphan Matron Aria
-    *The Orphan: keep it, you turn it in when you go to Lieutenant Connar in Blasted Lands
 step
     .goto Alterac Mountains,17.80,65.95
     >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r
@@ -230,7 +223,22 @@ step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
     .accept 96770 >>Accept The Witch Doctor's Head
-    .accept 96772 >>Accept The Dragon's Journal (level 46)
     .target Archmage Lan'dalock
     *The Witch Doctor's Head: done inside Zul'Farrak. Pick it up now, finish it with a group
+step
+    .goto Alterac Mountains,15.30,73.93,0
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Alterac Mountains,15.30,73.93
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    .accept 96772 >>Accept The Dragon's Journal
+    .target Archmage Lan'dalock
     *The Dragon's Journal: done inside Alcaz Prison. Pick it up now, finish it with a group
+step
+    .goto Alterac Mountains,21.62,73.18
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
+    .turnin -96812,1 >>Turn in Thicker Than Water if you have it
+    .accept 96797 >>Accept The Orphan
+    .target Orphan Matron Aria
+    *The Orphan: keep it, you turn it in when you go to Lieutenant Connar in Blasted Lands

@@ -2,7 +2,7 @@
 #version 1
 #group Forever Dungeon Prerequisites
 #subgroup Level 11-20
-<< Alliance
+<< Alliance Rogue
 #name 15 Shadowfang Keep prerequisites (A)
 #displayname Before Shadowfang Keep (from level 15)
 
@@ -15,7 +15,7 @@ step << Rogue
     >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
     +The Horn of Xelthos: part 1 done
     .target Veenix
-step
+step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_You're at Shadowfang Keep. These quests should be in your log:|r
     *The Horn of Xelthos (Rogue only)

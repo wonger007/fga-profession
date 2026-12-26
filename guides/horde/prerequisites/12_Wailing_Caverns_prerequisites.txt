@@ -38,12 +38,6 @@ step
     .accept 870 >>Accept The Forgotten Pools
     .target Tonga Runetotem
 step
-    .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
-    *Smart Drinks: outside the instance, before you go in. There is more of it inside
-    .complete 1491,1
-    .mob Devouring Ectoplasm
-step
     .goto The Barrens,45.06,22.53
     >>Explore the waters of the Forgotten Pools (The Forgotten Pools)
     .complete 870,1
@@ -104,15 +98,26 @@ step
     .accept 1486 >>Accept Deviate Hides (level 13)
     .target Nalpak
 step
-    .goto The Barrens,47.49,32.92
-    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    .goto The Barrens,47.41,33.39
     >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
-    *Serpentbloom, Deviate Hides: outside the instance, before you go in. There is more of it inside
-    .complete 962,1
+    *Deviate Hides: outside the instance, before you go in. There is more of it inside
     .complete 1486,1
     .mob Deviate Creeper
     .mob Deviate Slayer
     .mob Deviate Lurker
+step
+    .goto The Barrens,45.99,35.66
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    .turnin 1486 >>Turn in Deviate Hides
+    .target Nalpak
+step
+    .goto The Barrens,47.49,32.92
+    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    *Serpentbloom, Smart Drinks: outside the instance, before you go in. There is more of it inside
+    .complete 962,1
+    .complete 1491,1
+    .mob Devouring Ectoplasm
 step
     .goto The Barrens,46.83,34.66
     >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
@@ -122,11 +127,10 @@ step
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_You're at Wailing Caverns. These quests should be in your log:|r
-    *Deviate Hides
-    *Trouble at the Docks
-    *Serpentbloom
-    *Smart Drinks
     *Deviate Eradication
     *Leaders of the Fang
+    *Trouble at the Docks: done already, turn it in when you go to Crane Operator Bigglefuzz in The Barrens
+    *Serpentbloom: done already, turn it in when you go to Apothecary Zamah in Thunder Bluff
+    *Smart Drinks: done already, turn it in when you go to Mebok Mizzyrix in The Barrens
     *You get these inside: The Glowing Shard
     +Ready to go in

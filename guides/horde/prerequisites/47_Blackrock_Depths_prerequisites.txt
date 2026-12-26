@@ -233,6 +233,6 @@ step
     *Disharmony of Fire
     *A Taste of Flame
     *The Rise of the Machines
-    *You get these inside: What Is Going On?, The Love Potion, Ever After, The Princess Saved?
-    *These open after a visit: The Eastern Kingdoms, KILL ON SIGHT: High Ranking Dark Iron Officials, Precarious Predicament, Grark Lorkrub, Operation: Death to Angerforge, The Royal Rescue
+    *You get these inside: What Is Going On?, The Love Potion, Ever After
+    *These open after a visit: The Eastern Kingdoms, KILL ON SIGHT: High Ranking Dark Iron Officials, Precarious Predicament, Grark Lorkrub, Operation: Death to Angerforge, The Royal Rescue, The Princess Saved?
     +Ready to go in

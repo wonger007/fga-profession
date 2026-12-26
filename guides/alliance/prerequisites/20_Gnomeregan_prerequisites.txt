@@ -53,12 +53,6 @@ step
     .accept 2926 >>Accept Gnogaine
     .target Ozzie Togglevolt
 step
-    .goto Dun Morogh,19.78,31.93
-    >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
-    *Save Techbot's Brain!: outside the instance, before you go in
-    .complete 2922,1
-    .mob Techbot
-step
     .goto Dun Morogh,20.90,36.02
     >>Kill |cRXP_ENEMY_Irradiated Invader|r (elite, bring help). Loot |cRXP_LOOT_Full Leaden Collection Phial|r (Gnogaine)
     *Gnogaine: outside the instance, before you go in. There is more of it inside
@@ -71,13 +65,19 @@ step
     .accept 2962 >>Accept The Only Cure is More Green Glow
     .target Ozzie Togglevolt
 step
+    .goto Dun Morogh,19.78,31.93
+    >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
+    *Save Techbot's Brain!: outside the instance, before you go in
+    .complete 2922,1
+    .mob Techbot
+step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_You're at Gnomeregan. These quests should be in your log:|r
-    *Save Techbot's Brain!
     *Essential Artificials
     *Gyrodrillmatic Excavationators
     *Data Rescue
     *The Only Cure is More Green Glow
     *The Grand Betrayal
+    *Save Techbot's Brain!: done already, turn it in when you go to Tinkmaster Overspark in Ironforge
     *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
     +Ready to go in

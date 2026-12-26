@@ -55,6 +55,8 @@ NPCS = {
     24: npc("Credit", WESTFALL, (60, 60)),
     25: npc("Talking Boss", WESTFALL, (60, 60), side="AH") | {"factionID": 15, "npcFlags": 1, "rank": 1},
     26: npc("Wolf", WESTFALL, (56, 50)),
+    30: npc("Pirate Boss", WESTFALL, (55, 50)) | {"questStarts": table(99), "factionID": 119},
+    31: npc("Own Leader", WESTFALL, (55, 51), side="A") | {"npcFlags": 3, "rank": 3, "factionID": 12},
     28: npc("Kit Vendor", 16, (50, 50), side="AH"),
     27: npc("Azshara Elf", 16, (50, 50)),
     22: npc("Guard in Orgrimmar", 1637, (50, 50), side="AH"),
@@ -64,6 +66,7 @@ ITEMS = {
     2: {"name": "Heart", "npcDrops": table(4, 21), "objectDrops": table(1)},
     3: {"name": "Token", "npcDrops": table(1)},
     4: {"name": "Kit", "class": 12, "vendors": table(28), "npcDrops": table(28)},
+    6: {"name": "Chapter", "class": 12, "questRewards": table(11)},
     5: {"name": "Potion", "class": 0, "requiredLevel": 15},
 }
 OBJECTS = {1: npc("Far Chest", 141, (50, 50))}
@@ -134,6 +137,20 @@ class Zones(unittest.TestCase):
         out = zone({10: quest("Boars", 1, kill=[20]), 11: quest("Token", 2, **wants(3))})
         self.assertIn("Kill |cRXP_ENEMY_Boar in the Wild|r", out)
         self.assertIn("Get |cRXP_LOOT_Token|r from |cRXP_FRIENDLY_Near Giver|r", out)
+
+    def test_a_hostile_boss_with_quests_and_an_own_leader(self):
+        w = world({10: quest("Pirates", 1)})
+        self.assertEqual((w._approach(30), w._approach(31)), ("kill", "talk"))
+
+    def test_an_item_earned_with_another_quest_waits_for_its_turn_in(self):
+        out = zone({10: quest("Book", 1) | wants(6), 11: quest("Page", 2, taker=1, kill=[4])})
+        self.assertLess(out.index(".turnin 11"), out.index(".complete 10,1"), out)
+        self.assertIn("for turning in Page", out)
+
+    def test_starting_quests_wait_for_their_level(self):
+        low = quest("One", 1, kill=[3]) | {"requiredLevel": 1, "questLevel": 1}
+        out = zone({10: low, 11: quest("Three", 1, kill=[3]) | {"requiredLevel": 3, "questLevel": 3}})
+        self.assertLess(out.index(".xp 3"), out.index(".accept 11"), out)
 
     def test_items_come_from_the_quests_own_zone(self):
         out = zone({10: quest("Tubes", 1, **wants(1)), 11: quest("Hearts", 1, **wants(2))})
@@ -343,6 +360,13 @@ class Dungeons(unittest.TestCase):
             self.assertNotIn(number, out)
         door = out[out.index("You're at The Deadmines"):]
         self.assertIn("*Boss Hunt\n*You get these inside: Rescue\n*These open after a visit: Again\n+Ready", door)
+
+    def test_a_quest_after_a_visit_is_not_listed_as_open_inside(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Prisoner's Plea", 7, kill=[6], preQuestSingle=table(10)),
+            12: quest("Prisoner's Wish", 7, kill=[6]),
+        }, True)
+        self.assertRegex(out, r"You get these inside: Prisoner's Wish\n.*open after a visit: Prisoner's Plea")
 
     def test_no_prerequisites_guide_when_all_quests_start_inside(self):
         w = world({12: quest("Rescue", 7, kill=[6])})

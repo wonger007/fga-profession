@@ -284,6 +284,6 @@ step
     *The Weight of the World (Paladin/Rogue/Priest only)
     *The Weight of the World (Warrior/Shaman/Warlock only)
     *The Weight of the World (Hunter/Mage/Druid only)
-    *You get these inside: The Medallion of Faith, Aurius' Reckoning, The Truth Comes Crashing Down
-    *These open after a visit: The Active Agent, Above and Beyond
+    *You get these inside: The Medallion of Faith, Aurius' Reckoning
+    *These open after a visit: The Active Agent, The Truth Comes Crashing Down, Above and Beyond
     +Ready to go in

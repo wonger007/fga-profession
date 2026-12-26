@@ -303,6 +303,6 @@ step
     *The Good Stuff
     *A Taste of Flame
     *Kharan Mighthammer
-    *You get these inside: The Love Potion, Abandoned Hope, Ever After, A Shred of Hope, Jail Break!, Kharan's Tale, The Bearer of Bad News, The Princess's Surprise
-    *These open after a visit: A Crumpled Up Note, The Fate of the Kingdom
+    *You get these inside: The Love Potion, Abandoned Hope, Ever After, Kharan's Tale, The Bearer of Bad News
+    *These open after a visit: A Crumpled Up Note, A Shred of Hope, Jail Break!, The Fate of the Kingdom, The Princess's Surprise
     +Ready to go in

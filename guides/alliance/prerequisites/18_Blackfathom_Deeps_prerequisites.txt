@@ -53,8 +53,8 @@ step
     >>|cRXP_WARN_You're at Blackfathom Deeps. These quests should be in your log:|r
     *Knowledge in the Deeps
     *In Search of Thaelrid
-    *Researching the Corruption
     *Twilight Falls
     *The Orb of Soran'ruk (Warlock only)
+    *Researching the Corruption: done already, turn it in when you go to Gershala Nightwhisper in Darkshore
     *You get these inside: Blackfathom Villainy
     +Ready to go in

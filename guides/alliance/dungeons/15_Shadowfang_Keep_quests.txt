@@ -2,7 +2,7 @@
 #version 1
 #group Forever Dungeon Quests
 #subgroup Level 11-20
-<< Alliance
+<< Alliance Rogue
 #name 15 Shadowfang Keep quests (A)
 #displayname Shadowfang Keep (from level 15)
 

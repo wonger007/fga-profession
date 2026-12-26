@@ -18,51 +18,6 @@ step
     *Kirith: from Fallen Hero of the Horde in Swamp of Sorrows
     +On my way
 step
-    .goto Blasted Lands,50.55,14.20
-    >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
-    .accept 2581 >>Accept Snickerfang Jowls (level 45)
-    .accept 2583 >>Accept A Boar's Vitality (level 45)
-    .accept 2585 >>Accept The Decisive Striker (level 45)
-    .target Bloodmage Drazial
-step
-    .goto Blasted Lands,50.64,14.30
-    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
-    .accept 2601 >>Accept The Basilisk's Bite (level 45)
-    .accept 2603 >>Accept Vulture's Vigor (level 45)
-    .target Bloodmage Lynnore
-step
-    .goto Blasted Lands,46.80,19.40
-    >>Kill |cRXP_ENEMY_Black Slayer|r. Loot |cRXP_LOOT_Vulture Gizzard|r (The Decisive Striker, The Basilisk's Bite, Vulture's Vigor)
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (Snickerfang Jowls, A Boar's Vitality)
-    .complete 2585,2
-    .complete 2601,2
-    .complete 2603,1
-    .complete 2581,3
-    .complete 2583,2
-    .mob Black Slayer
-    .mob Scorpok Stinger
-step
-    .goto Blasted Lands,46.60,20.60
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (The Decisive Striker)
-    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (A Boar's Vitality, The Basilisk's Bite)
-    .complete 2585,1
-    .complete 2583,3
-    .complete 2601,1
-    .mob Scorpok Stinger
-    .mob Deatheye
-step
-    .goto Blasted Lands,50.22,36.86
-    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls, Vulture's Vigor)
-    >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls, A Boar's Vitality, The Decisive Striker)
-    .complete 2581,1
-    .complete 2603,2
-    .complete 2581,2
-    .complete 2583,1
-    .complete 2585,3
-    .mob Snickerfang Hyena
-    .mob Ravage
-    .mob Helboar
-step
     .goto Blasted Lands,55.40,32.20
     >>Click |cRXP_PICK_Book|r
     .accept 81956 >>Accept Conjurer's Codex
@@ -72,11 +27,60 @@ step
     *Conjurer's Codex: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete 81956,1
 step
+    .goto Blasted Lands,50.64,14.30,0
+    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Blasted Lands,50.64,14.30
+    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
+    .accept 2601 >>Accept The Basilisk's Bite
+    .accept 2603 >>Accept Vulture's Vigor
+    .target Bloodmage Lynnore
+step
     .goto Blasted Lands,50.55,14.20
     >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
+    .accept 2583 >>Accept A Boar's Vitality
+    .accept 2581 >>Accept Snickerfang Jowls
+    .accept 2585 >>Accept The Decisive Striker
+    .target Bloodmage Drazial
+step
+    .goto Blasted Lands,46.80,19.40
+    >>Kill |cRXP_ENEMY_Black Slayer|r. Loot |cRXP_LOOT_Vulture Gizzard|r (The Basilisk's Bite, The Decisive Striker, Vulture's Vigor)
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (The Decisive Striker, Snickerfang Jowls)
+    .complete 2601,2
+    .complete 2585,2
+    .complete 2603,1
+    .complete 2585,1
+    .complete 2581,3
+    .mob Black Slayer
+    .mob Scorpok Stinger
+step
+    .goto Blasted Lands,46.60,20.60
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (A Boar's Vitality)
+    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (A Boar's Vitality, The Basilisk's Bite)
+    .complete 2583,2
+    .complete 2583,3
+    .complete 2601,1
+    .mob Scorpok Stinger
+    .mob Deatheye
+step
+    .goto Blasted Lands,50.22,36.86
+    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls, Vulture's Vigor)
+    >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (The Decisive Striker, Snickerfang Jowls, A Boar's Vitality)
+    .complete 2581,1
+    .complete 2603,2
+    .complete 2585,3
+    .complete 2581,2
+    .complete 2583,1
+    .mob Snickerfang Hyena
+    .mob Ravage
+    .mob Helboar
+step
+    .goto Blasted Lands,50.55,14.20
+    >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
+    .turnin 2585 >>Turn in The Decisive Striker
     .turnin 2581 >>Turn in Snickerfang Jowls
     .turnin 2583 >>Turn in A Boar's Vitality
-    .turnin 2585 >>Turn in The Decisive Striker
     .target Bloodmage Drazial
 step
     .goto Blasted Lands,50.64,14.30
@@ -156,49 +160,6 @@ step
     *Only if you have done The Found One (93684, starts in Swamp of Sorrows)
     .isQuestTurnedIn 93684
 step
-    .goto Blasted Lands,46.67,20.94
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Imperfect Draenethyst Fragment|r (Everything Counts In Large Amounts)
-    .complete 3501,1
-    .mob Scorpok Stinger
-    .mob Black Slayer
-    .mob Deatheye
-step
-    .goto Blasted Lands,46.67,20.94
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Flawless Draenethyst Sphere|r (To Serve Kum'isha)
-    .complete 93685,1
-    .mob Scorpok Stinger
-    .mob Black Slayer
-    .mob Deatheye
-    .isOnQuest 93685
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 3501 >>Turn in Everything Counts In Large Amounts
-    .target Kum'isha the Collector
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 93685 >>Turn in To Serve Kum'isha
-    .target Kum'isha the Collector
-    .isOnQuest 93685
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .accept 93572 >>Accept To Serve The Draenei
-    .target Kum'isha the Collector
-    .isQuestTurnedIn 93685
-step
-    .goto Blasted Lands,51.99,35.60
-    >>Protect the draenei refugees as they pass through Kum'isha's rift (To Serve The Draenei)
-    .complete 93572,1
-    .isOnQuest 93572
-step
-    .goto Blasted Lands,51.98,35.65
-    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 93572 >>Turn in To Serve The Draenei
-    .target Kum'isha the Collector
-    .isOnQuest 93572
-step
     .goto Blasted Lands,54.09,52.49
     >>Go to |cRXP_PICK_Servant of Razelikh|r and do what the quest asks (The Stones That Bind Us)
     .complete 2681,1
@@ -264,18 +225,61 @@ step
     .target Bloodmage Lynnore
     .isQuestTurnedIn 81917
 step
-    .goto Blasted Lands,47.64,29.83
-    >>Kill |cRXP_ENEMY_Razelikh the Defiler|r (elite, bring help). Loot |cRXP_LOOT_Severed Horn of the Defiler|r (You Are Rakh'likh, Demon)
-    *You Are Rakh'likh, Demon: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
-    .complete 3628,1
-    .mob Razelikh the Defiler
-    .isOnQuest 3628
+    .goto Blasted Lands,46.67,20.94
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Flawless Draenethyst Sphere|r (To Serve Kum'isha)
+    .complete 93685,1
+    .mob Scorpok Stinger
+    .mob Black Slayer
+    .mob Deatheye
+    .isOnQuest 93685
+step
+    .goto Blasted Lands,46.67,20.94
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r, |cRXP_ENEMY_Black Slayer|r or |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Imperfect Draenethyst Fragment|r (Everything Counts In Large Amounts)
+    .complete 3501,1
+    .mob Scorpok Stinger
+    .mob Black Slayer
+    .mob Deatheye
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin 93685 >>Turn in To Serve Kum'isha
+    .target Kum'isha the Collector
+    .isOnQuest 93685
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin 3501 >>Turn in Everything Counts In Large Amounts
+    .target Kum'isha the Collector
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .accept 93572 >>Accept To Serve The Draenei
+    .target Kum'isha the Collector
+    .isQuestTurnedIn 93685
+step
+    .goto Blasted Lands,51.99,35.60
+    >>Protect the draenei refugees as they pass through Kum'isha's rift (To Serve The Draenei)
+    .complete 93572,1
+    .isOnQuest 93572
+step
+    .goto Blasted Lands,51.98,35.65
+    >>Talk to |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin 93572 >>Turn in To Serve The Draenei
+    .target Kum'isha the Collector
+    .isOnQuest 93572
 step
     .goto Blasted Lands,46.85,34.87
     >>Kill |cRXP_ENEMY_Calefactus the Unleashed|r (elite, bring help). Loot |cRXP_LOOT_Fel Lifeblood|r (Brought to Heel)
     .complete 81919,1
     .mob Calefactus the Unleashed
     .isOnQuest 81919
+step
+    .goto Blasted Lands,47.64,29.83
+    >>Kill |cRXP_ENEMY_Razelikh the Defiler|r (elite, bring help). Loot |cRXP_LOOT_Severed Horn of the Defiler|r (You Are Rakh'likh, Demon)
+    *You Are Rakh'likh, Demon: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
+    .complete 3628,1
+    .mob Razelikh the Defiler
+    .isOnQuest 3628
 step
     .goto Blasted Lands,50.64,14.30
     >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
