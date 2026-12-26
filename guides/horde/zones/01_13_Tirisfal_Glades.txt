@@ -31,10 +31,18 @@ step
 step
     .goto Tirisfal Glades,32.87,63.55
     >>Kill |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
-    >>Kill |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
     .complete 364,2
-    .complete 364,1
     .mob Wretched Zombie
+step
+    .goto Tirisfal Glades,34.57,58.86
+    >>Kill |cRXP_ENEMY_Ragged Scavenger|r or |cRXP_ENEMY_Young Scavenger|r. Loot |cRXP_LOOT_Scavenger Paw|r (The Damned)
+    .complete 376,1
+    .mob Ragged Scavenger
+    .mob Young Scavenger
+step
+    .goto Tirisfal Glades,33.19,63.84
+    >>Kill |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
+    .complete 364,1
     .mob Mindless Zombie
 step
     .goto Tirisfal Glades,32.39,69.47
@@ -48,17 +56,6 @@ step
     .turnin 364 >>Turn in The Mindless Ones
     .accept 3901 >>Accept Rattling the Rattlecages
     .target Shadow Priest Sarvis
-step
-    .goto Tirisfal Glades,34.57,58.86
-    >>Kill |cRXP_ENEMY_Ragged Scavenger|r or |cRXP_ENEMY_Young Scavenger|r. Loot |cRXP_LOOT_Scavenger Paw|r (The Damned)
-    .complete 376,1
-    .mob Ragged Scavenger
-    .mob Young Scavenger
-step
-    .goto Tirisfal Glades,33.29,61.66
-    >>Kill |cRXP_ENEMY_Rattlecage Skeleton|r (Rattling the Rattlecages)
-    .complete 3901,1
-    .mob Rattlecage Skeleton
 step
     .goto Tirisfal Glades,30.86,66.05
     >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
@@ -76,23 +73,19 @@ step
     .accept 3902 >>Accept Scavenging Deathknell
     .target Deathguard Saltain
 step
-    .goto Tirisfal Glades,32.87,64.60
-    >>Open |cRXP_PICK_Equipment Boxes|r. Loot |cRXP_LOOT_Scavenged Goods|r (Scavenging Deathknell)
-    .complete 3902,1
-step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
     .accept 380 >>Accept Night Web's Hollow
     .target Executor Arren
 step
-    .goto Tirisfal Glades,31.61,65.60
-    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
-    .turnin 3902 >>Turn in Scavenging Deathknell
-    .target Deathguard Saltain
+    .goto Tirisfal Glades,32.87,64.60
+    >>Open |cRXP_PICK_Equipment Boxes|r. Loot |cRXP_LOOT_Scavenged Goods|r (Scavenging Deathknell)
+    .complete 3902,1
 step
-    .goto Tirisfal Glades,31.17,65.08
-    >>Go to |cRXP_PICK_Marla's Grave|r and do what the quest asks (Marla's Last Wish)
-    .complete 6395,1
+    .goto Tirisfal Glades,33.29,61.66
+    >>Kill |cRXP_ENEMY_Rattlecage Skeleton|r (Rattling the Rattlecages)
+    .complete 3901,1
+    .mob Rattlecage Skeleton
 step
     .goto Tirisfal Glades,28.32,57.43
     >>Kill |cRXP_ENEMY_Young Night Web Spider|r (Night Web's Hollow)
@@ -108,6 +101,10 @@ step
     .target Webbed Forsaken
     .target Forsaken Adventurer
 step
+    .goto Tirisfal Glades,31.17,65.08
+    >>Go to |cRXP_PICK_Marla's Grave|r and do what the quest asks (Marla's Last Wish)
+    .complete 6395,1
+step
     .goto Tirisfal Glades,30.86,66.05
     >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
     .turnin 6395 >>Turn in Marla's Last Wish
@@ -122,6 +119,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
     .turnin 98389 >>Turn in A Light in the Darkness
     .target Aramis Hammerhand
+step
+    .goto Tirisfal Glades,31.61,65.60
+    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
+    .turnin 3902 >>Turn in Scavenging Deathknell
+    .target Deathguard Saltain
 step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
@@ -183,18 +185,9 @@ step
     .turnin 590 >>Turn in A Rogue's Deal
     .target Calvin Montague
 step
-    .goto Tirisfal Glades,43.06,54.69,0
+    .goto Tirisfal Glades,40.91,54.17,0
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
-step
-    .goto Tirisfal Glades,43.06,54.69
-    >>Talk to |cRXP_FRIENDLY_Gordo|r
-    .accept 5481 >>Accept Gordo's Task
-    .target Gordo
-step
-    .goto Tirisfal Glades,43.38,55.03
-    >>Open |cRXP_PICK_Gloom Weed|r. Loot |cRXP_LOOT_Gloom Weed|r (Gordo's Task)
-    .complete 5481,1
 step
     .goto Tirisfal Glades,40.91,54.17
     >>Talk to |cRXP_FRIENDLY_Deathguard Simmer|r
@@ -205,14 +198,24 @@ step
     >>Open |cRXP_PICK_Tirisfal Pumpkin|r. Loot |cRXP_LOOT_Tirisfal Pumpkin|r (Fields of Grief)
     .complete 365,1
 step
-    .goto Tirisfal Glades,46.87,33.38
-    >>Kill |cRXP_ENEMY_Darkeye Bonecaster|r, |cRXP_ENEMY_Cracked Skull Soldier|r or |cRXP_ENEMY_Rattlecage Soldier|r until you get |cRXP_LOOT_A Letter to Yvette|r, then use it to start the quest
-    .mob Darkeye Bonecaster
-    .mob Cracked Skull Soldier
-    .mob Rattlecage Soldier
-    .collect 2839,1,361
-    .use 2839
-    .accept 361 >>Accept A Letter Undelivered
+    .goto Tirisfal Glades,43.06,54.69
+    >>Talk to |cRXP_FRIENDLY_Gordo|r
+    .accept 5481 >>Accept Gordo's Task
+    .target Gordo
+step
+    .goto Tirisfal Glades,43.38,55.03
+    >>Open |cRXP_PICK_Gloom Weed|r. Loot |cRXP_LOOT_Gloom Weed|r (Gordo's Task)
+    .complete 5481,1
+step
+    .goto Tirisfal Glades,58.20,51.45
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
+    .accept 404 >>Accept A Putrid Task
+    .target Deathguard Dillinger
+step
+    .goto Tirisfal Glades,58.47,51.39
+    >>Talk to |cRXP_FRIENDLY_Deathguard Bartholomew|r
+    .accept 86784 >>Accept Sticks and Bones
+    .target Deathguard Bartholomew
 step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
@@ -221,8 +224,8 @@ step
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
-    .accept 99134 >>Accept Discipline
     .accept 427 >>Accept At War With The Scarlet Crusade
+    .accept 99134 >>Accept Discipline
     .accept 99141 >>Accept Patience
     .target Executor Zygand
 step
@@ -233,21 +236,6 @@ step
     .accept 407 >>Accept Fields of Grief
     .target Apothecary Johaan
 step
-    .goto Tirisfal Glades,58.47,51.39
-    >>Talk to |cRXP_FRIENDLY_Deathguard Bartholomew|r
-    .accept 86784 >>Accept Sticks and Bones
-    .target Deathguard Bartholomew
-step
-    .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
-    .accept 404 >>Accept A Putrid Task
-    .target Deathguard Dillinger
-step
-    .goto Tirisfal Glades,58.20,51.45
-    >>Get |cRXP_LOOT_Dillinger's Report|r from |cRXP_FRIENDLY_Deathguard Dillinger|r. You may have to buy it or do something for it (Patience)
-    .complete 99141,1
-    .target Deathguard Dillinger
-step
     .goto Tirisfal Glades,55.20,53.58
     >>Open |cRXP_PICK_Dry Branch|r. Loot |cRXP_LOOT_Dry Branch|r (Sticks and Bones)
     >>Kill |cRXP_ENEMY_Rotting Dead|r or |cRXP_ENEMY_Ravaged Corpse|r. Loot |cRXP_LOOT_Putrid Claw|r (A Putrid Task)
@@ -255,6 +243,11 @@ step
     .complete 404,1
     .mob Rotting Dead
     .mob Ravaged Corpse
+step
+    .goto Tirisfal Glades,58.20,51.45
+    >>Get |cRXP_LOOT_Dillinger's Report|r from |cRXP_FRIENDLY_Deathguard Dillinger|r. You may have to buy it or do something for it (Patience)
+    .complete 99141,1
+    .target Deathguard Dillinger
 step
     .goto Tirisfal Glades,58.20,51.45
     >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
@@ -296,11 +289,6 @@ step
     .turnin 407 >>Turn in Fields of Grief
     .target Captured Scarlet Zealot
 step
-    .goto Tirisfal Glades,61.58,52.60
-    >>Talk to |cRXP_FRIENDLY_Yvette Farthing|r
-    .turnin 361 >>Turn in A Letter Undelivered
-    .target Yvette Farthing
-step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
     .turnin 405 >>Turn in The Prodigal Lich
@@ -326,6 +314,15 @@ step
     >>Open |cRXP_PICK_Doom Weed|r. Loot |cRXP_LOOT_Doom Weed|r (Doom Weed)
     .complete 5482,1
 step
+    .goto Tirisfal Glades,46.87,33.38
+    >>Kill |cRXP_ENEMY_Darkeye Bonecaster|r, |cRXP_ENEMY_Cracked Skull Soldier|r or |cRXP_ENEMY_Rattlecage Soldier|r until you get |cRXP_LOOT_A Letter to Yvette|r, then use it to start the quest
+    .mob Darkeye Bonecaster
+    .mob Cracked Skull Soldier
+    .mob Rattlecage Soldier
+    .collect 2839,1,361
+    .use 2839
+    .accept 361 >>Accept A Letter Undelivered
+step
     .goto Tirisfal Glades,46.11,34.26
     >>Kill |cRXP_ENEMY_Cracked Skull Soldier|r or |cRXP_ENEMY_Rattlecage Soldier|r. Loot |cRXP_LOOT_Notched Rib|r (The Mills Overrun)
     >>Kill |cRXP_ENEMY_Darkeye Bonecaster|r. Loot |cRXP_LOOT_Blackened Skull|r (The Mills Overrun)
@@ -335,19 +332,16 @@ step
     .mob Rattlecage Soldier
     .mob Darkeye Bonecaster
 step
+    .goto Tirisfal Glades,40.75,44.96
+    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot |cRXP_LOOT_Darkhound Blood|r (A New Plague)
+    .complete 367,1
+    .mob Decrepit Darkhound
+    .mob Cursed Darkhound
+step
     .goto Tirisfal Glades,32.08,47.40
     >>Kill |cRXP_ENEMY_Scarlet Warrior|r (At War With The Scarlet Crusade)
     .complete 427,1
     .mob Scarlet Warrior
-step
-    .goto Tirisfal Glades,31.97,46.33
-    >>Talk to |cRXP_FRIENDLY_Bareth Dawnstone|r
-    .accept 99144 >>Accept Seeking Refuge
-    .target Bareth Dawnstone
-step
-    .goto Tirisfal Glades,39.00,48.75
-    >>Escort Bareth Dawnstone out of Crusader's Outpost (Seeking Refuge)
-    .complete 99144,1
 step
     .goto Tirisfal Glades,39.43,55.28
     >>Go to |cRXP_PICK_Deathguard Veteran|r or |cRXP_PICK_Deathguard Simmer|r and do what the quest asks (Discipline)
@@ -361,28 +355,16 @@ step
     .complete 99141,3
     .target Gordo
 step
-    .goto Tirisfal Glades,46.87,50.13
-    >>Kill |cRXP_ENEMY_Cursed Darkhound|r or |cRXP_ENEMY_Decrepit Darkhound|r. Loot |cRXP_LOOT_Darkhound Blood|r (A New Plague)
-    .complete 367,1
-    .mob Cursed Darkhound
-    .mob Decrepit Darkhound
-step
     .goto Tirisfal Glades,58.20,51.45
     >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
     .turnin 426 >>Turn in The Mills Overrun
     .target Deathguard Dillinger
 step
-    .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
-    .turnin 367 >>Turn in A New Plague
-    .accept 368 >>Accept A New Plague
-    .target Apothecary Johaan
-step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
-    .turnin 99141 >>Turn in Patience
-    .turnin 427 >>Turn in At War With The Scarlet Crusade
     .turnin 99134 >>Turn in Discipline
+    .turnin 427 >>Turn in At War With The Scarlet Crusade
+    .turnin 99141 >>Turn in Patience
     .accept 370 >>Accept At War With The Scarlet Crusade
     .target Executor Zygand
 step
@@ -391,10 +373,11 @@ step
     .accept 374 >>Accept Proof of Demise
     .target Deathguard Burgess
 step
-    .goto Tirisfal Glades,60.22,52.66
-    >>Talk to |cRXP_FRIENDLY_Shari Stilwell|r
-    .turnin 99144 >>Turn in Seeking Refuge
-    .target Shari Stilwell
+    .goto Tirisfal Glades,59.45,52.40
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    .turnin 367 >>Turn in A New Plague
+    .accept 368 >>Accept A New Plague
+    .target Apothecary Johaan
 step
     .goto Tirisfal Glades,57.28,55.49
     >>Talk to |cRXP_FRIENDLY_Eleanor Shackleton|r
@@ -425,10 +408,24 @@ step
     .complete 374,1
     .mob Scarlet Warrior
 step
+    .goto Tirisfal Glades,31.97,46.33
+    >>Talk to |cRXP_FRIENDLY_Bareth Dawnstone|r
+    .accept 99144 >>Accept Seeking Refuge
+    .target Bareth Dawnstone
+step
+    .goto Tirisfal Glades,39.00,48.75
+    >>Escort Bareth Dawnstone out of Crusader's Outpost (Seeking Refuge)
+    .complete 99144,1
+step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
     .turnin 368 >>Turn in A New Plague
     .target Apothecary Johaan
+step
+    .goto Tirisfal Glades,60.22,52.66
+    >>Talk to |cRXP_FRIENDLY_Shari Stilwell|r
+    .turnin 99144 >>Turn in Seeking Refuge
+    .target Shari Stilwell
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
@@ -439,6 +436,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r
     .turnin 374 >>Turn in Proof of Demise
     .target Deathguard Burgess
+step
+    .goto Tirisfal Glades,61.58,52.60
+    >>Talk to |cRXP_FRIENDLY_Yvette Farthing|r
+    .turnin 361 >>Turn in A Letter Undelivered
+    .target Yvette Farthing
 step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
@@ -459,11 +461,6 @@ step
     .accept 99142 >>Accept Tomb Weed
     .target Junior Apothecary Holland
 step
-    .goto Tirisfal Glades,59.43,52.19
-    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r
-    .accept 95314 >>Accept That Shadowvale Green Elixir
-    .target Carolai Anise
-step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
     .accept 369 >>Accept A New Plague
@@ -478,8 +475,8 @@ step
 step
     .goto Tirisfal Glades,61.72,52.29
     >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
-    .accept 354 >>Accept Deaths in the Family
     .accept 362 >>Accept The Haunted Mills
+    .accept 354 >>Accept Deaths in the Family
     .target Coleman Farthing
 step
     .goto Tirisfal Glades,61.89,52.73
@@ -526,25 +523,6 @@ step
     .complete 369,1
     .mob Vicious Night Web Spider
 step
-    .goto Tirisfal Glades,68.20,41.92
-    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
-    .turnin -366,1 >>Turn in Return the Book if you have it
-    .target Gunther Arcanus
-    .isOnQuest 366
-step
-    .goto Tirisfal Glades,68.20,41.92
-    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
-    .accept 409 >>Accept Proving Allegiance
-    .target Gunther Arcanus
-    *Only if you have done Return the Book (366, starts in Undercity)
-    .isQuestTurnedIn 366
-step
-    .goto Tirisfal Glades,66.67,44.97
-    >>Kill |cRXP_ENEMY_Lillith Nefara|r (Proving Allegiance)
-    .complete 409,1
-    .mob Lillith Nefara
-    .isOnQuest 409
-step
     .goto Tirisfal Glades,60.74,51.50
     >>Click |cRXP_PICK_Wanted!|r
     .accept 398 >>Accept WANTED: Maggot Eye
@@ -561,10 +539,21 @@ step
     .accept 492 >>Accept A New Plague
     .target Apothecary Johaan
 step
+    .goto Tirisfal Glades,59.43,52.19
+    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r
+    .accept 95314 >>Accept That Shadowvale Green Elixir
+    .target Carolai Anise
+step
     .goto Tirisfal Glades,57.44,48.85
     >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
     .turnin 99142 >>Turn in Tomb Weed
     .target Junior Apothecary Holland
+step
+    .goto Tirisfal Glades,46.87,50.13
+    >>Kill |cRXP_ENEMY_Cursed Darkhound|r or |cRXP_ENEMY_Decrepit Darkhound|r. Loot |cRXP_LOOT_Darkhound Hide|r (Hides for the Forsaken)
+    .complete 97558,2
+    .mob Cursed Darkhound
+    .mob Decrepit Darkhound
 step
     .goto Tirisfal Glades,46.67,60.16
     >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
@@ -582,12 +571,6 @@ step
     .goto Tirisfal Glades,9.60,63.00
     >>Open |cRXP_PICK_Bottle|r. Loot |cRXP_LOOT_Bottle of Whispering Elixir|r (That Shadowvale Green Elixir)
     .complete 95314,1
-step
-    .goto Tirisfal Glades,40.75,44.96
-    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot |cRXP_LOOT_Darkhound Hide|r (Hides for the Forsaken)
-    .complete 97558,2
-    .mob Decrepit Darkhound
-    .mob Cursed Darkhound
 step
     .goto Tirisfal Glades,42.84,32.54
     >>Kill |cRXP_ENEMY_Thurman Agamand|r. Loot |cRXP_LOOT_Thurman's Remains|r (Deaths in the Family)
@@ -630,15 +613,22 @@ step
 step
     .goto Tirisfal Glades,68.20,41.92
     >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
-    .turnin 409 >>Turn in Proving Allegiance
+    .turnin -366,1 >>Turn in Return the Book if you have it
     .target Gunther Arcanus
-    .isOnQuest 409
+    .isOnQuest 366
 step
     .goto Tirisfal Glades,68.20,41.92
     >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
-    .accept 411 >>Accept The Prodigal Lich Returns
+    .accept 409 >>Accept Proving Allegiance
     .target Gunther Arcanus
-    .isQuestTurnedIn 409
+    *Only if you have done Return the Book (366, starts in Undercity)
+    .isQuestTurnedIn 366
+step
+    .goto Tirisfal Glades,66.67,44.97
+    >>Kill |cRXP_ENEMY_Lillith Nefara|r (Proving Allegiance)
+    .complete 409,1
+    .mob Lillith Nefara
+    .isOnQuest 409
 step
     .goto Tirisfal Glades,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
@@ -674,8 +664,8 @@ step
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
-    .turnin 398 >>Turn in WANTED: Maggot Eye
     .turnin 372 >>Turn in At War With The Scarlet Crusade
+    .turnin 398 >>Turn in WANTED: Maggot Eye
     .target Executor Zygand
 step
     .goto Tirisfal Glades,59.43,52.19
@@ -694,6 +684,19 @@ step
     .goto Tirisfal Glades,59.41,52.30
     >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
     .complete 79095,1
+step
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    .turnin -440,1 >>Turn in The Engraved Ring if you have it
+    .accept 408 >>Accept The Family Crypt
+    .target Magistrate Sevren
+step
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    .accept 441 >>Accept Raleigh and the Undercity
+    .target Magistrate Sevren
+    *Only if you have done The Engraved Ring (440, starts in Silverpine Forest)
+    .isQuestTurnedIn 440
 step
     .goto Tirisfal Glades,61.50,53.50
     >>Talk to |cRXP_FRIENDLY_Deathguard Terrence|r
@@ -723,11 +726,6 @@ step
     .mob Dark Neophyte
     .mob Dark Enforcer
 step
-    .goto Tirisfal Glades,82.64,44.61
-    >>Kill |cRXP_ENEMY_Riptear|r (elite, bring help). Loot |cRXP_LOOT_Riptear's Heart|r (Rear Guard Patrol)
-    .complete 99156,1
-    .mob Riptear
-step
     .goto Tirisfal Glades,65.93,61.13
     >>Talk to |cRXP_FRIENDLY_Hadric Harlson|r
     .turnin 96898 >>Turn in Remnants of War
@@ -735,29 +733,22 @@ step
     .accept 96899 >>Accept Bandarion Keep
     .target Hadric Harlson
 step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin 99156 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea
+    .goto Tirisfal Glades,82.64,44.61
+    >>Kill |cRXP_ENEMY_Riptear|r (elite, bring help). Loot |cRXP_LOOT_Riptear's Heart|r (Rear Guard Patrol)
+    .complete 99156,1
+    .mob Riptear
 step
-    .goto Tirisfal Glades,65.25,60.20
-    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
-    .accept 92422 >>Accept The Wrath of Rath'mael
-    .target Deathguard Kristof
-    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    .goto Tirisfal Glades,68.20,41.92
+    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
+    .turnin 409 >>Turn in Proving Allegiance
+    .target Gunther Arcanus
+    .isOnQuest 409
 step
-    .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
-    .turnin -440,1 >>Turn in The Engraved Ring if you have it
-    .accept 408 >>Accept The Family Crypt
-    .target Magistrate Sevren
-step
-    .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
-    .accept 441 >>Accept Raleigh and the Undercity
-    .target Magistrate Sevren
-    *Only if you have done The Engraved Ring (440, starts in Silverpine Forest)
-    .isQuestTurnedIn 440
+    .goto Tirisfal Glades,68.20,41.92
+    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
+    .accept 411 >>Accept The Prodigal Lich Returns
+    .target Gunther Arcanus
+    .isQuestTurnedIn 409
 step
     .goto Tirisfal Glades,52.81,26.35
     >>Kill |cRXP_ENEMY_Captain Dargol|r. Loot |cRXP_LOOT_Dargol's Skull|r (The Family Crypt)
@@ -823,6 +814,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
     .turnin 408 >>Turn in The Family Crypt
     .target Magistrate Sevren
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin 99156 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .accept 92422 >>Accept The Wrath of Rath'mael
+    .target Deathguard Kristof
+    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
 step
     .goto Undercity,49.37,15.88
     >>Talk to |cRXP_FRIENDLY_Father Lankester|r

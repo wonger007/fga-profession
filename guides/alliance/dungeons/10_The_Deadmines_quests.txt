@@ -141,10 +141,21 @@ step
     .accept 142 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
 step
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    .turnin 92752 >>Turn in Explosive Consultation
+    .accept 92753 >>Accept Destruction in Deadmines
+    .target Alba Fairmoon
+step
     .goto Westfall,45.10,69.33
     >>Kill |cRXP_ENEMY_Defias Messenger|r. Loot |cRXP_LOOT_A Mysterious Message|r (The Defias Brotherhood)
     .complete 142,1
     .mob Defias Messenger
+step
+    .goto Westfall,51.98,49.15
+    >>Explosives placed (Destruction in Deadmines)
+    +Destruction in Deadmines: part 2 done
+    .use 254553
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -189,12 +200,6 @@ step << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isQuestTurnedIn 1651
 step
-    .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
-    .turnin 92752 >>Turn in Explosive Consultation
-    .accept 92753 >>Accept Destruction in Deadmines
-    .target Alba Fairmoon
-step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 155 >>Turn in The Defias Brotherhood
@@ -205,11 +210,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Scout Riell|r
     .accept 214 >>Accept Red Silk Bandanas
     .target Scout Riell
-step
-    .goto Westfall,51.98,49.15
-    >>Explosives placed (Destruction in Deadmines)
-    +Destruction in Deadmines: part 2 done
-    .use 254553
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r

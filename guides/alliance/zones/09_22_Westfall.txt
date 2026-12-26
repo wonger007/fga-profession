@@ -409,12 +409,6 @@ step
     *Only if you have done The Defias Brotherhood (132, starts in Redridge Mountains)
     .isQuestTurnedIn 132
 step
-    .goto Westfall,45.10,69.33
-    >>Kill |cRXP_ENEMY_Defias Messenger|r. Loot |cRXP_LOOT_A Mysterious Message|r (The Defias Brotherhood)
-    .complete 142,1
-    .mob Defias Messenger
-    .isOnQuest 142
-step
     .goto Westfall,52.48,52.97
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
     .turnin -92752,1 >>Turn in Explosive Consultation if you have it
@@ -428,6 +422,21 @@ step
     *Destruction in Deadmines: done inside The Deadmines. Pick it up now, finish it with a group
     *Only if you have done Explosive Consultation (92752, starts in Stormwind City)
     .isQuestTurnedIn 92752
+step
+    .goto Westfall,45.10,69.33
+    >>Kill |cRXP_ENEMY_Defias Messenger|r. Loot |cRXP_LOOT_A Mysterious Message|r (The Defias Brotherhood)
+    .complete 142,1
+    .mob Defias Messenger
+    .isOnQuest 142
+step
+    .goto Westfall,52.70,53.80
+    >>Click |cRXP_PICK_Gnomish Tome|r
+    .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
+step
+    .goto Westfall,52.70,53.80
+    >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)
+    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79093,1
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -446,15 +455,6 @@ step
     >>Escort The Defias Traitor to discover where VanCleef is hiding (The Defias Brotherhood)
     .complete 155,1
     .isOnQuest 155
-step
-    .goto Westfall,52.70,53.80
-    >>Click |cRXP_PICK_Gnomish Tome|r
-    .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
-step
-    .goto Westfall,52.70,53.80
-    >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)
-    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 79093,1
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r

@@ -182,6 +182,14 @@ class Zones(unittest.TestCase):
         start = next(i for i, step in enumerate(steps) if ".accept 10 " in step)
         self.assertIn(".complete 10,1", steps[start + 1], out)
 
+    def test_the_area_is_cleared_before_an_escort_leads_away(self):
+        road = {1: "Escort Farmer to the road", 2: {WESTFALL: table(table(90, 88))}}
+        out = zone({
+            10: quest("Escort", 1, taker=2, triggerEnd=road), 11: quest("Wolves", 2, kill=[3]),
+            12: quest("Boars", 2, kill=[4]),
+        })
+        self.assertLess(out.index(".complete 11,1"), out.index(".accept 10 "), out)
+
     def test_leaves_out_reputation_and_unfinished_quests(self):
         w = world({
             10: quest("Friends", 1, objectives={4: table(table(92, 3000))}), 11: quest("Praise <NYI> <TXT>", 1),

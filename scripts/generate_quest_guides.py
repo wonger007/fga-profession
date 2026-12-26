@@ -99,6 +99,7 @@ OFF_CONTINENT = 6000  # yards a trip to another continent counts as
 BY_THE_DOOR = 1000  # yards: caves and camps that belong to a dungeon
 BORDER = 200  # extra yards for every change of zone: walls and lakes make it longer than the straight line
 SAME_CAMP = 250  # yards between two spots with the same mobs that count as one
+ESCORT_AREA = 300  # yards around the start of an escort
 PUT_OFF = 6  # levels a trip out of the zone may wait
 INSIDE = 400  # yards from a dungeon's door to its inside
 STOP = 35  # yards each separate stop costs, so stops close together are done together
@@ -1181,7 +1182,31 @@ class Guide:
             (index["A", q][0], d) for q in sorted(self.quests) if index["A", q] for d in index["D", q]
             if q in ESCORTS or (self.nodes[d].goal["verb"] == "event" and ESCORT.search((self.nodes[d].goal["names"] or [""])[0]))
         ]
-        return solve(self.nodes, self.after, narrow, escorts, self._start())
+        self._clear_the_area(escorts)
+        start = self._start()
+        order = solve(self.nodes, self.after, narrow, escorts, start)
+        for _ in range(3):  # the route may have picked another camp of the same mobs, next to an escort
+            if not self._clear_the_area(escorts):
+                break
+            order = solve(self.nodes, self.after, narrow, escorts, start)
+        return order
+
+    def _clear_the_area(self, escorts: list[tuple[int, int]]) -> bool:
+        """An escort that leads away starts once the rest around its start is picked up and done, so nobody walks back.
+        Returns whether that added a rule."""
+        added = False
+        for a, d in escorts:
+            start, end = self.nodes[a], self.nodes[d]
+            if not start.place or not end.place or distance(start.place, end.place) < ESCORT_AREA:
+                continue
+            for i, node in enumerate(self.nodes):
+                if i in (a, d) or node.kind not in "AD" or not node.place or node.stage != start.stage:
+                    continue
+                here = distance(start.place, node.place) < ESCORT_AREA <= distance(end.place, node.place)
+                if here and a not in self.after[i] and not _reaches(self.after, a, i) and not _reaches(self.after, d, i):
+                    self.after[i].add(a)
+                    added = True
+        return added
 
     def tags(self, q: int) -> tuple[str, ...]:
         return self.audience.get(q) or self.w.tags(q)

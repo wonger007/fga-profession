@@ -25,18 +25,18 @@ step
     .accept 97977 >>Accept Nature's Call
     .target Tarindrella
 step
+    .goto Teldrassil,54.52,43.73
+    >>Open |cRXP_PICK_Gnarlpine Totem|r. Loot |cRXP_LOOT_Gnarlpine Totem|r (Nature's Call)
+    >>Kill |cRXP_ENEMY_Grellkin|r or |cRXP_ENEMY_Grell|r. Loot |cRXP_LOOT_Fel Moss|r (The Woodland Protector)
+    .complete 97977,1
+    .complete 459,1
+    .mob Grellkin
+    .mob Grell
+step
     .goto Teldrassil,56.68,44.25
     >>Kill |cRXP_ENEMY_Young Thistle Boar|r (The Balance of Nature)
     .complete 456,2
     .mob Young Thistle Boar
-step
-    .goto Teldrassil,54.87,43.51
-    >>Kill |cRXP_ENEMY_Grellkin|r or |cRXP_ENEMY_Grell|r. Loot |cRXP_LOOT_Fel Moss|r (The Woodland Protector)
-    >>Open |cRXP_PICK_Gnarlpine Totem|r. Loot |cRXP_LOOT_Gnarlpine Totem|r (Nature's Call)
-    .complete 459,1
-    .complete 97977,1
-    .mob Grellkin
-    .mob Grell
 step
     .goto Teldrassil,57.83,45.21
     >>Talk to |cRXP_FRIENDLY_Tarindrella|r
@@ -253,8 +253,8 @@ step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r
     .turnin 997 >>Turn in Denalan's Earth
-    .accept 919 >>Accept Timberling Sprouts
     .accept 918 >>Accept Timberling Seeds
+    .accept 919 >>Accept Timberling Sprouts
     .target Denalan
 step
     .goto Teldrassil,60.06,69.73
@@ -279,11 +279,11 @@ step
 step
     .goto Teldrassil,52.21,59.33
     >>Kill |cRXP_ENEMY_Strigid Owl|r. Loot |cRXP_LOOT_Strigid Owl Feather|r (Zenn's Bidding)
-    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
     >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Nightsaber Fang|r (Zenn's Bidding)
+    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
     .complete 488,2
-    .complete 87288,1
     .complete 488,1
+    .complete 87288,1
     .mob Strigid Owl
     .mob Nightsaber
 step
@@ -387,16 +387,16 @@ step
     .turnin 99047 >>Turn in Not Dead Yet
     .target Byancie
 step
-    .goto Teldrassil,55.51,57.15
-    >>Talk to |cRXP_FRIENDLY_Aldia|r
-    .turnin 87288 >>Turn in Soft Saber Pelts
-    .target Aldia
-step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
     .turnin 2459 >>Turn in Ferocitas the Dream Eater
     .turnin 932 >>Turn in Twisted Hatred
     .target Tallonkai Swiftroot
+step
+    .goto Teldrassil,55.51,57.15
+    >>Talk to |cRXP_FRIENDLY_Aldia|r
+    .turnin 87288 >>Turn in Soft Saber Pelts
+    .target Aldia
 step
     .goto Teldrassil,55.96,57.27
     >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
@@ -444,84 +444,29 @@ step
     .accept 99050 >>Accept The Great Tree Provides
     .target Byancie
 step
-    .goto Teldrassil,51.18,43.14
-    >>Kill |cRXP_ENEMY_Xethorr the Wicked|r (elite, bring help). Loot |cRXP_LOOT_Mature Fel Moss|r (Twisted Hatred)
-    >>Kill |cRXP_ENEMY_Befouled Webwood|r (Twisted Hatred)
-    .complete 98403,1
-    .complete 98403,2
-    .mob Xethorr the Wicked
-    .mob Befouled Webwood
+    .goto Teldrassil,55.38,57.20
+    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Aldia|r, |cRXP_FRIENDLY_Danlyia|r or |cRXP_FRIENDLY_Innkeeper Keldamyr|r (The Great Tree Provides)
+    .complete 99050,3
+    .target Aldia
+    .target Danlyia
+    .target Innkeeper Keldamyr
 step
-    .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
-    .accept 937 >>Accept The Enchanted Glade
-    .target Sentinel Arynia Cloudsbreak
+    .goto Teldrassil,54.90,68.89
+    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
+    .complete 99050,1
+    .mob Lasher Sproutling
+    .mob Wrathvine
 step
-    .goto Teldrassil,34.33,34.08
-    >>Kill |cRXP_ENEMY_Bloodfeather Rogue|r, |cRXP_ENEMY_Bloodfeather Matriarch|r or |cRXP_ENEMY_Bloodfeather Wind Witch|r. Loot |cRXP_LOOT_Bloodfeather Belt|r (The Enchanted Glade)
-    .complete 937,1
-    .mob Bloodfeather Rogue
-    .mob Bloodfeather Matriarch
-    .mob Bloodfeather Wind Witch
+    .goto Teldrassil,55.27,57.15
+    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Narret Shadowgrove|r (The Great Tree Provides)
+    .complete 99050,2
+    .target Narret Shadowgrove
 step
-    .goto Teldrassil,31.54,31.61
-    >>Talk to |cRXP_FRIENDLY_Mist|r
-    .accept 938 >>Accept Mist
-    .target Mist
-step
-    .goto Teldrassil,38.33,34.39
-    >>Lead Mist safely to Sentinel Arynia Cloudsbreak (Mist)
-    .complete 938,1
-step
-    .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
-    .turnin 938 >>Turn in Mist
-    .turnin 937 >>Turn in The Enchanted Glade
-    .accept 98392 >>Accept Darkness in the Glade
-    .target Sentinel Arynia Cloudsbreak
-step
-    .goto Teldrassil,38.44,34.06
-    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r (Crown of the Earth)
-    .complete 7383,1
-step
-    .goto Teldrassil,34.61,28.76
-    >>Click |cRXP_PICK_Strange Fronded Plant|r
-    .accept 931 >>Accept The Shimmering Frond
-step
-    .goto Teldrassil,34.22,27.94
-    >>Kill |cRXP_ENEMY_Witchmother Arysa|r. Loot |cRXP_LOOT_Witchmother Arysa's Amulet|r (Darkness in the Glade)
-    .complete 98392,3
-    .mob Witchmother Arysa
-step
-    .goto Teldrassil,33.18,36.13
-    >>Kill |cRXP_ENEMY_Windmistress Gaedress|r. Loot |cRXP_LOOT_Windmistress Gaedress' Amulet|r (Darkness in the Glade)
-    .complete 98392,2
-    .mob Windmistress Gaedress
-step
-    .goto Teldrassil,35.05,39.29
-    >>Kill |cRXP_ENEMY_Hatescreech|r. Loot |cRXP_LOOT_Hatescreech's Amulet|r (Darkness in the Glade)
-    .complete 98392,1
-    .mob Hatescreech
-step
-    .goto Darnassus,38.18,21.64
-    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
-    .turnin 922 >>Turn in Rellian Greenspyre
-    .accept 923 >>Accept Tumors
-    .target Rellian Greenspyre
-step
-    .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
-    .accept 2518 >>Accept Tears of the Moon
-    .target Priestess A'moora
-step
-    .goto Teldrassil,38.83,79.81
-    >>Kill |cRXP_ENEMY_Ursal the Mauler|r (Ursal the Mauler)
-    .complete 486,1
-    .mob Ursal the Mauler
-step
-    .goto Teldrassil,42.61,76.19
-    >>Click |cRXP_PICK_Strange Fruited Plant|r
-    .accept 930 >>Accept The Glowing Fruit
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r
+    .turnin 99050 >>Turn in The Great Tree Provides
+    .accept 99073 >>Accept Easing Suffering
+    .target Byancie
 step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
@@ -543,54 +488,102 @@ step
     .use 8149
     .mob Rageclaw
 step
-    .goto Teldrassil,54.90,68.89
-    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
-    .complete 99050,1
-    .mob Lasher Sproutling
-    .mob Wrathvine
+    .goto Teldrassil,44.94,61.59
+    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
+    .turnin 2561 >>Turn in Druid of the Claw
+    .target Oben Rageclaw
 step
-    .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
-    .turnin 7383 >>Turn in Crown of the Earth
-    .accept 935 >>Accept Crown of the Earth
-    .target Corithras Moonrage
+    .goto Teldrassil,42.61,76.19
+    >>Click |cRXP_PICK_Strange Fruited Plant|r
+    .accept 930 >>Accept The Glowing Fruit
 step
-    .goto Teldrassil,56.00,59.52
-    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
-    .turnin 99053 >>Turn in Escaping Ban'ethil
-    .target Sentinel Kyra Starsong
+    .goto Teldrassil,38.83,79.81
+    >>Kill |cRXP_ENEMY_Ursal the Mauler|r (Ursal the Mauler)
+    .complete 486,1
+    .mob Ursal the Mauler
 step
-    .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
-    .turnin 486 >>Turn in Ursal the Mauler
-    .target Athridas Bearmantle
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    .accept 2518 >>Accept Tears of the Moon
+    .target Priestess A'moora
 step
-    .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
-    .turnin 98403 >>Turn in Twisted Hatred
-    .target Tallonkai Swiftroot
+    .goto Darnassus,38.18,21.64
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .turnin 922 >>Turn in Rellian Greenspyre
+    .accept 923 >>Accept Tumors
+    .target Rellian Greenspyre
 step
-    .goto Teldrassil,55.38,57.20
-    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Aldia|r, |cRXP_FRIENDLY_Danlyia|r or |cRXP_FRIENDLY_Innkeeper Keldamyr|r (The Great Tree Provides)
-    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Narret Shadowgrove|r (The Great Tree Provides)
-    .complete 99050,3
-    .complete 99050,2
-    .target Aldia
-    .target Danlyia
-    .target Innkeeper Keldamyr
-    .target Narret Shadowgrove
+    .goto Teldrassil,37.54,36.81
+    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
+    .turnin 99073 >>Turn in Easing Suffering
+    .target Sentinel Eralya Leafshadow
 step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r
-    .turnin 99050 >>Turn in The Great Tree Provides
-    .accept 99073 >>Accept Easing Suffering
-    .target Byancie
+    .goto Teldrassil,38.32,34.36
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    .accept 937 >>Accept The Enchanted Glade
+    .target Sentinel Arynia Cloudsbreak
 step
-    .goto Teldrassil,43.86,28.94
-    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot |cRXP_LOOT_Mossy Tumor|r (Tumors)
-    .complete 923,1
-    .mob Elder Timberling
-    .mob Timberling Mire Beast
+    .goto Teldrassil,34.33,34.08
+    >>Kill |cRXP_ENEMY_Bloodfeather Rogue|r, |cRXP_ENEMY_Bloodfeather Matriarch|r or |cRXP_ENEMY_Bloodfeather Wind Witch|r. Loot |cRXP_LOOT_Bloodfeather Belt|r (The Enchanted Glade)
+    .complete 937,1
+    .mob Bloodfeather Rogue
+    .mob Bloodfeather Matriarch
+    .mob Bloodfeather Wind Witch
+step
+    .goto Teldrassil,38.32,34.36
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    .turnin 937 >>Turn in The Enchanted Glade
+    .accept 98392 >>Accept Darkness in the Glade
+    .target Sentinel Arynia Cloudsbreak
+step
+    .goto Teldrassil,35.05,39.29
+    >>Kill |cRXP_ENEMY_Hatescreech|r. Loot |cRXP_LOOT_Hatescreech's Amulet|r (Darkness in the Glade)
+    .complete 98392,1
+    .mob Hatescreech
+step
+    .goto Teldrassil,33.18,36.13
+    >>Kill |cRXP_ENEMY_Windmistress Gaedress|r. Loot |cRXP_LOOT_Windmistress Gaedress' Amulet|r (Darkness in the Glade)
+    .complete 98392,2
+    .mob Windmistress Gaedress
+step
+    .goto Teldrassil,34.61,28.76
+    >>Click |cRXP_PICK_Strange Fronded Plant|r
+    .accept 931 >>Accept The Shimmering Frond
+step
+    .goto Teldrassil,34.22,27.94
+    >>Kill |cRXP_ENEMY_Witchmother Arysa|r. Loot |cRXP_LOOT_Witchmother Arysa's Amulet|r (Darkness in the Glade)
+    .complete 98392,3
+    .mob Witchmother Arysa
+step
+    .goto Teldrassil,31.54,31.61
+    >>Talk to |cRXP_FRIENDLY_Mist|r
+    .accept 938 >>Accept Mist
+    .target Mist
+step
+    .goto Teldrassil,38.33,34.39
+    >>Lead Mist safely to Sentinel Arynia Cloudsbreak (Mist)
+    .complete 938,1
+step
+    .goto Teldrassil,38.32,34.36
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    .turnin 98392 >>Turn in Darkness in the Glade
+    .turnin 938 >>Turn in Mist
+    .accept 98398 >>Accept The Oracle Tree
+    .target Sentinel Arynia Cloudsbreak
+step
+    .goto Teldrassil,38.44,34.06
+    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r (Crown of the Earth)
+    .complete 7383,1
+step
+    .goto Teldrassil,36.97,34.04
+    >>Click |cRXP_PICK_Oracle Tree Bark|r
+    .turnin 98398 >>Turn in The Oracle Tree
+    .accept 940 >>Accept Teldrassil
+step
+    .goto Teldrassil,41.00,25.60
+    >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
+    .complete 2518,1
+    .mob Lady Sathrah
 step
     .goto Teldrassil,42.81,28.39
     >>Kill |cRXP_ENEMY_Blackmoss the Fetid|r until you get |cRXP_LOOT_Moss-twined Heart|r, then use it to start the quest
@@ -599,31 +592,45 @@ step
     .use 5179
     .accept 927 >>Accept The Moss-twined Heart
 step
-    .goto Teldrassil,41.00,25.60
-    >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
-    .complete 2518,1
-    .mob Lady Sathrah
+    .goto Teldrassil,43.86,28.94
+    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot |cRXP_LOOT_Mossy Tumor|r (Tumors)
+    .complete 923,1
+    .mob Elder Timberling
+    .mob Timberling Mire Beast
 step
-    .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
-    .turnin 98392 >>Turn in Darkness in the Glade
-    .accept 98398 >>Accept The Oracle Tree
-    .target Sentinel Arynia Cloudsbreak
+    .goto Teldrassil,51.18,43.14
+    >>Kill |cRXP_ENEMY_Xethorr the Wicked|r (elite, bring help). Loot |cRXP_LOOT_Mature Fel Moss|r (Twisted Hatred)
+    >>Kill |cRXP_ENEMY_Befouled Webwood|r (Twisted Hatred)
+    .complete 98403,1
+    .complete 98403,2
+    .mob Xethorr the Wicked
+    .mob Befouled Webwood
 step
-    .goto Teldrassil,36.97,34.04
-    >>Click |cRXP_PICK_Oracle Tree Bark|r
-    .turnin 98398 >>Turn in The Oracle Tree
-    .accept 940 >>Accept Teldrassil
+    .goto Teldrassil,55.57,56.95
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    .turnin 98403 >>Turn in Twisted Hatred
+    .target Tallonkai Swiftroot
 step
-    .goto Teldrassil,37.54,36.81
-    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
-    .turnin 99073 >>Turn in Easing Suffering
-    .target Sentinel Eralya Leafshadow
+    .goto Teldrassil,55.96,57.27
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    .turnin 486 >>Turn in Ursal the Mauler
+    .target Athridas Bearmantle
+step
+    .goto Teldrassil,56.00,59.52
+    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
+    .turnin 99053 >>Turn in Escaping Ban'ethil
+    .target Sentinel Kyra Starsong
+step
+    .goto Teldrassil,56.14,61.71
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    .turnin 7383 >>Turn in Crown of the Earth
+    .accept 935 >>Accept Crown of the Earth
+    .target Corithras Moonrage
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
-    .turnin 940 >>Turn in Teldrassil
     .turnin 935 >>Turn in Crown of the Earth
+    .turnin 940 >>Turn in Teldrassil
     .target Arch Druid Fandral Staghelm
 step
     .goto Darnassus,38.18,21.64
@@ -636,16 +643,11 @@ step
     .turnin 2518 >>Turn in Tears of the Moon
     .target Priestess A'moora
 step
-    .goto Teldrassil,44.94,61.59
-    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
-    .turnin 2561 >>Turn in Druid of the Claw
-    .target Oben Rageclaw
-step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r
-    .turnin 931 >>Turn in The Shimmering Frond
-    .turnin 927 >>Turn in The Moss-twined Heart
     .turnin 930 >>Turn in The Glowing Fruit
+    .turnin 927 >>Turn in The Moss-twined Heart
+    .turnin 931 >>Turn in The Shimmering Frond
     .turnin -2498,1 >>Turn in Return to Denalan if you have it
     .accept 941 >>Accept Planting the Heart
     .target Denalan
