@@ -72,7 +72,7 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
 
 A zone guide stays in its zone where it can: its first step lists quests to bring from elsewhere, and quests that end elsewhere say who takes them. You turn those in when you get there. Steps for quests you didn't pick up skip themselves.
 
-Not included: class, profession, reputation, repeatable and battleground quests, raids, the level 60 class set chain (RestedXP has its own guides for it), and quests nobody has recorded in WoW: Forever yet. Class quests that need a dungeon are in that dungeon's guide. Deadwind Pass and Darkspear Islands have no quests left after that, so they have no guide.
+Not included: class, profession, reputation, repeatable and battleground quests, raids, the level 60 class set chain (RestedXP has its own guides for it), the rewards for ten and more library books (see the library book guides), and quests nobody has recorded in WoW: Forever yet. Class quests that need a dungeon are in that dungeon's guide. Deadwind Pass and Darkspear Islands have no quests left after that, so they have no guide.
 
 The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
 

@@ -419,24 +419,17 @@ step
     .target Ivy Leafrunner
     *To Winterspring!: keep it, you turn it in when you go to Wynd Nightchaser in Winterspring
 step
-    .goto Felwood,41.74,48.88
-    >>Kill |cRXP_ENEMY_Tainted Ooze|r, |cRXP_ENEMY_Jaedenar Darkweaver|r or |cRXP_ENEMY_Jaedenar Enforcer|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
+    .goto Felwood,44.20,65.29
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
+    .complete 86577,1
+    .mob Angerclaw Mauler
+step
+    .goto Felwood,39.99,56.04
+    >>Kill |cRXP_ENEMY_Tainted Ooze|r, |cRXP_ENEMY_Jaedenar Darkweaver|r or |cRXP_ENEMY_Ironbeak Hunter|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
     .complete 5882,1
     .mob Tainted Ooze
     .mob Jaedenar Darkweaver
-    .mob Jaedenar Enforcer
-step
-    .goto Felwood,38.79,46.70
-    >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
-    .complete 5242,1
-    .complete 5242,2
-    .complete 5242,3
-    .mob Salia
-    .mob Shadow Lord Fel'dan
-    .mob Moora
-    .isOnQuest 5242
+    .mob Ironbeak Hunter
 step
     .goto Felwood,38.30,50.51
     >>Kill |cRXP_ENEMY_Rakaiah|r (Retribution of the Light)
@@ -449,10 +442,17 @@ step
     .accept 5385 >>Accept The Remains of Trey Lightforge
     .target Remains of Trey Lightforge
 step
-    .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
-    .complete 86577,1
-    .mob Angerclaw Mauler
+    .goto Felwood,38.81,46.87
+    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
+    .complete 5242,1
+    .complete 5242,2
+    .complete 5242,3
+    .mob Moora
+    .mob Salia
+    .mob Shadow Lord Fel'dan
+    .isOnQuest 5242
 step
     .goto Felwood,51.14,81.75
     >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r

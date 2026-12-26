@@ -32,17 +32,17 @@ step
     .turnin 136 >>Turn in Captain Sander's Hidden Treasure
     .accept 138 >>Accept Captain Sander's Hidden Treasure
 step
+    .goto Westfall,38.14,50.79
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Foe Reaper 4000|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
+    .complete 103,1
+    .mob Harvest Watcher
+    .mob Foe Reaper 4000
+    .mob Harvest Golem
+step
     .goto Westfall,40.52,47.79
     >>Click |cRXP_PICK_Broken Barrel|r
     .turnin 138 >>Turn in Captain Sander's Hidden Treasure
     .accept 139 >>Accept Captain Sander's Hidden Treasure
-step
-    .goto Westfall,53.15,30.63
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
-    .complete 103,1
-    .mob Harvest Watcher
-    .mob Rusty Harvest Golem
-    .mob Harvest Golem
 step
     .goto Westfall,40.63,17.03
     >>Click |cRXP_PICK_Old Jug|r

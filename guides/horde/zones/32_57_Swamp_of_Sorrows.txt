@@ -31,13 +31,6 @@ step
     .accept 93430 >>Accept Taking the Bait Back
     .target Pelluk
 step
-    .goto Swamp of Sorrows,60.93,24.28
-    >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
-    .complete 93429,1
-    .mob Lost One Muckdweller
-    .mob Lost One Hunter
-    .mob Lost One Chieftain
-step
     .goto Swamp of Sorrows,54.81,29.97
     >>Kill |cRXP_ENEMY_Lost One Fisherman|r. Loot |cRXP_LOOT_Lucky Lure|r (Taking the Bait Back)
     .complete 93430,1
@@ -45,7 +38,12 @@ step
 step
     .goto Swamp of Sorrows,57.41,24.94
     >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
+    >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
     .complete 1389,1
+    .complete 93429,1
+    .mob Lost One Muckdweller
+    .mob Lost One Hunter
+    .mob Lost One Chieftain
 step
     .goto Swamp of Sorrows,65.47,18.16
     >>Talk to |cRXP_FRIENDLY_Galen Goodward|r
@@ -89,10 +87,25 @@ step
     .mob Dreaming Whelp
     .isOnQuest 1116
 step
-    .goto Swamp of Sorrows,24.72,32.64
-    >>Talk to |cRXP_FRIENDLY_Karana|r
-    .turnin 93429 >>Turn in Blood of My Blood
-    .target Karana
+    .goto Stranglethorn Vale,45.15,19.54
+    >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r (My Little Friends)
+    .complete 93176,1
+    .mob Arbor Tarantula
+step
+    .goto Desolace,50.99,58.18
+    >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r (My Little Friends)
+    .complete 93176,3
+    .mob Flesh Picker
+step
+    .goto Arathi Highlands,61.17,55.34
+    >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r (My Little Friends)
+    .complete 93176,2
+    .mob Hay Weevil
+step
+    .goto Swamp of Sorrows,26.51,30.35
+    >>Talk to |cRXP_FRIENDLY_Pelluk|r
+    .turnin 93430 >>Turn in Taking the Bait Back
+    .target Pelluk
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
@@ -102,14 +115,31 @@ step
     .target Magtoor
     *The Visiting Mage: keep it, you turn it in when you go to Azore Aldamort in Desolace
 step
-    .goto Swamp of Sorrows,26.51,30.35
-    >>Talk to |cRXP_FRIENDLY_Pelluk|r
-    .turnin 93430 >>Turn in Taking the Bait Back
-    .target Pelluk
+    .goto Swamp of Sorrows,24.72,32.64
+    >>Talk to |cRXP_FRIENDLY_Karana|r
+    .turnin 93429 >>Turn in Blood of My Blood
+    .target Karana
 step
-    .goto Swamp of Sorrows,44.70,57.21,0
+    .goto Swamp of Sorrows,22.87,48.19,0
     >>|cRXP_WARN_The next quests are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
+step
+    .goto Swamp of Sorrows,22.87,48.19
+    >>Click |cRXP_PICK_A Soggy Scroll|r
+    .turnin -624,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 624
+step
+    .goto Swamp of Sorrows,22.87,48.19
+    >>Click |cRXP_PICK_A Soggy Scroll|r
+    .accept 625 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to Musty Scroll in Dustwallow Marsh
+    *Only if you have done Cortello's Riddle (624, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 624
+step
+    .goto Swamp of Sorrows,25.16,54.03
+    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
+    .turnin 93176 >>Turn in My Little Friends
+    .target Amaryllis Webb
 step
     .goto Swamp of Sorrows,44.70,57.21
     >>Talk to |cRXP_FRIENDLY_Dar|r
@@ -133,17 +163,6 @@ step
     .complete 698,1
     .mob Sawtooth Crocolisk
 step
-    .goto Swamp of Sorrows,54.90,34.10
-    >>Kill |cRXP_ENEMY_Noboru the Cudgel|r until you get |cRXP_LOOT_Noboru's Cudgel|r, then use it to start the quest
-    .mob Noboru the Cudgel
-    .collect 6196,1,1392
-    .use 6196
-    .accept 1392 >>Accept Noboru the Cudgel
-step
-    .goto Swamp of Sorrows,68.04,52.84
-    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
-    .complete 1424,1
-step
     .goto Swamp of Sorrows,81.32,80.97
     >>Talk to |cRXP_FRIENDLY_Tok'Kar|r
     .turnin 698 >>Turn in Lack of Surplus
@@ -160,42 +179,21 @@ step
     .turnin 699 >>Turn in Lack of Surplus
     .target Tok'Kar
 step
-    .goto Arathi Highlands,61.17,55.34
-    >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r (My Little Friends)
-    .complete 93176,2
-    .mob Hay Weevil
+    .goto Swamp of Sorrows,68.04,52.84
+    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
+    .complete 1424,1
 step
-    .goto Desolace,50.99,58.18
-    >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r (My Little Friends)
-    .complete 93176,3
-    .mob Flesh Picker
-step
-    .goto Stranglethorn Vale,45.15,19.54
-    >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r (My Little Friends)
-    .complete 93176,1
-    .mob Arbor Tarantula
+    .goto Swamp of Sorrows,54.90,34.10
+    >>Kill |cRXP_ENEMY_Noboru the Cudgel|r until you get |cRXP_LOOT_Noboru's Cudgel|r, then use it to start the quest
+    .mob Noboru the Cudgel
+    .collect 6196,1,1392
+    .use 6196
+    .accept 1392 >>Accept Noboru the Cudgel
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
     .turnin 1392 >>Turn in Noboru the Cudgel
     .target Magtoor
-step
-    .goto Swamp of Sorrows,22.87,48.19
-    >>Click |cRXP_PICK_A Soggy Scroll|r
-    .turnin -624,1 >>Turn in Cortello's Riddle if you have it
-    .isOnQuest 624
-step
-    .goto Swamp of Sorrows,22.87,48.19
-    >>Click |cRXP_PICK_A Soggy Scroll|r
-    .accept 625 >>Accept Cortello's Riddle
-    *Cortello's Riddle: keep it, you turn it in when you go to Musty Scroll in Dustwallow Marsh
-    *Only if you have done Cortello's Riddle (624, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 624
-step
-    .goto Swamp of Sorrows,25.16,54.03
-    >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
-    .turnin 93176 >>Turn in My Little Friends
-    .target Amaryllis Webb
 step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
@@ -313,6 +311,13 @@ step
     .accept 2621 >>Accept The Disgraced One
     .target Fallen Hero of the Horde
 step
+    .goto Swamp of Sorrows,47.79,54.94
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
+    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
+    .turnin 2621 >>Turn in The Disgraced One
+    .accept 2622 >>Accept The Missing Orders
+    .target Dispatch Commander Ruag
+step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
     .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
@@ -326,13 +331,6 @@ step
     *The Temple of Atal'Hakkar: a quest of The Temple of Atal'Hakkar, done there or close by
     *Only if you have done Return to Fel'Zerul (1444, starts in The Hinterlands)
     .isQuestTurnedIn 1444
-step
-    .goto Swamp of Sorrows,47.79,54.94
-    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
-    .turnin 2621 >>Turn in The Disgraced One
-    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
-    .accept 2622 >>Accept The Missing Orders
-    .target Dispatch Commander Ruag
 step
     .goto Swamp of Sorrows,44.97,57.37
     >>Talk to |cRXP_FRIENDLY_Bengor|r
@@ -426,8 +424,8 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
     .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
+    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
     .accept 2801 >>Accept A Tale of Sorrow
     .target Fallen Hero of the Horde
 step

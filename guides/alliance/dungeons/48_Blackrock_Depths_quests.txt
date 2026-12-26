@@ -59,12 +59,12 @@ step
     .accept 3443 >>Accept Forging the Shaft
     .target Velarok Windblade
 step
-    .goto Searing Gorge,41.65,30.55
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Slaver|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    .goto Searing Gorge,40.01,48.33
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
     .complete 3443,1
     .mob Slave Worker
-    .mob Dark Iron Taskmaster
     .mob Dark Iron Slaver
+    .mob Dark Iron Taskmaster
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -72,7 +72,7 @@ step
     .accept 3452 >>Accept The Flame's Casing
     .target Velarok Windblade
 step
-    .goto Searing Gorge,17.87,38.07
+    .goto Searing Gorge,26.08,26.13
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
     .complete 3452,1
     .mob Twilight Fire Guard

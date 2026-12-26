@@ -120,6 +120,11 @@ DUNGEONS = {
 KEY_QUESTS = {2057: (5505, 5511), 1583: (4743,), 1584: (3802,), 2100: (7046,), 721: (2843,)}
 # The level 60 class set chain (An Earnest Proposition onwards), in Classic and Forever numbering. RXPGuides has its own guides for it.
 SET_CHAIN = {*range(8905, 9033), *range(84147, 84211), *range(97411, 97415), *range(97447, 97451)}
+# Rewards for ten and more library books, which have a guide of their own, and Undercity's slime tests, which need a trip
+# to Felwood and Un'Goro Crater that the data leaves out.
+ELSEWHERE = {78150, 79536, 82208, 84394, 4293, 4294}
+# Quests that open after another one for some races than the data says: Ends Meet after either Praise.
+ALSO_AFTER = {93567: 93551}
 # Helper units the game never shows by name.
 HIDDEN = re.compile(r"DNT|\bCredit\b|Bunny|Invisible|\[PH\]|TEST|UNUSED|Trigger\b")
 # NPCs the data marks for one faction although they stand on neutral ground and serve both: Loren Ravenlock, Mount Hyjal.
@@ -189,6 +194,7 @@ class World:
         self.random_loot = {  # treasure chests with a bit of everything, and what only miners open
             i for i, n in held.items() if n >= RANDOM or re.search(r"(Vein|Deposit)$", self.objects.get(i, {}).get("name") or "")
         }
+        self.usable -= {q for q in self.usable if self._behind_enemy_lines(q)}
         self.dungeon_of = {q: self._dungeon_of(q) for q in self.usable}
         self._prune_dungeons()
         self.dungeon_chain = self._dungeon_chain()
@@ -198,7 +204,7 @@ class World:
     def _usable(self, q: int) -> bool:
         """A quest every character of the faction (or some of its races or classes) can do once while leveling."""
         x = self.quests[q]
-        if q in SET_CHAIN or q not in self.seen or not x.get("name") or not x.get("startedBy") or not x.get("finishedBy"):
+        if q in SET_CHAIN or q in ELSEWHERE or q not in self.seen or not x.get("name") or not x.get("startedBy") or not x.get("finishedBy"):
             return False
         races = x.get("requiredRaces") or 0
         if races and not races & self.mask:
@@ -222,6 +228,12 @@ class World:
         if x["name"].startswith("A Donation of ") or any("Mark of Honor" in name for name in wanted):
             return False  # cloth donations and battleground marks
         return not (area in RAIDS or area in BATTLEGROUNDS or area == 16941) and (x.get("questLevel") or 0) > -1
+
+    def _behind_enemy_lines(self, q: int) -> bool:
+        """Whether something has to be done in a capital of the other faction."""
+        theirs = CAPITALS["Horde" if self.faction == "Alliance" else "Alliance"]
+        areas = [{p[1] for p in goal["points"]} for goal in self.goals(q)]
+        return any(a and a <= theirs for a in areas)
 
     def _serves_us(self, ends: dict) -> bool:
         """False when every NPC that gives (or takes) the quest belongs to the other faction."""
@@ -267,7 +279,8 @@ class World:
         """Each inner list is a set of alternatives: one of them must be turned in."""
         x = self.quests[q]
         out = []
-        single = [abs(p) for p in ids(x.get("preQuestSingle")) if abs(p) in self.quests]
+        single = [abs(p) for p in ids(x.get("preQuestSingle")) + ([ALSO_AFTER[q]] if q in ALSO_AFTER else [])]
+        single = [p for p in single if p in self.quests]
         single = [p for p in single if self._same_people(p, q)]
         if single:
             out.append(single)
@@ -450,7 +463,8 @@ class World:
             }
             verb, far = self._nearest_source(q, sources)
             given = {self.quests[p].get("sourceItemId") for alternatives in self.prereqs(q) for p in alternatives}
-            if row.get(1) in GIVEN | given | {x.get("sourceItemId")} and (x.get("sourceItemId") == row.get(1) or not verb):
+            starter = ids((x.get("startedBy") or {}).get(3))
+            if row.get(1) in GIVEN | {x.get("sourceItemId"), *starter} or (row.get(1) in given and not verb):
                 add("item", [], "have", item.get("name"))
             elif (made and (not verb or far or (verb == "loot" and item["class"] == 0))) or (not verb and self._crafted(item)):
                 add("item", [], "bring", item.get("name"))
@@ -706,7 +720,7 @@ class Node:
         if not self.at:
             return None
         continent, x, y = world_xy(*self.at[:3])
-        return continent, x + (INSIDE if self.kind != "L" and (self.dungeon or len(self.at[3]) > 3) else 0), y, self.at[0]
+        return continent, x + (INSIDE if self.dungeon or (self.kind in "ATO" and len(self.at[3]) > 3) else 0), y, self.at[0]
 
 
 def leg(a: Node | None, b: Node | None) -> float:
@@ -1086,9 +1100,15 @@ class Guide:
             done_elsewhere = False
             if not self.dungeon and w.inside(q):
                 index["skip", q].append(1)  # all of it is for the dungeon's guide
-            for goal in w.goals(q) if not index["skip", q] else ():
+            goals = w.goals(q) if not index["skip", q] else []
+            in_here = bool(self.dungeon) and w.dungeon_of[q] == self.dungeon and any(goal["points"] for goal in goals) and all(
+                any(p[1] == self.dungeon and p[2] is None for p in goal["points"]) for goal in goals if goal["points"]
+            )
+            for goal in goals:
                 outdoor = [p for p in goal["points"] if p[2] is not None]
                 inside = [p[1] for p in goal["points"] if p[2] is None]
+                if in_here and not goal["points"] and goal["verb"] in ("get", "kill", "use"):
+                    inside = [self.dungeon]  # not known where, but all the rest of it is in here
                 # Done both inside and in the caves before the door: inside, unless doing it first opens a next quest.
                 both = self.dungeon in inside and w.dungeon_of[q] == self.dungeon
                 if stays_in or (both and not (q in opens and self._by_the_door(outdoor))):
@@ -1770,7 +1790,7 @@ def zone_guide(w: World, zone: int, quests: set[int]) -> tuple[Guide, list[int]]
     top = max((w.level(q) for q in guide.quests), default=0)
     for q in w.usable - guide.quests - guide.arriving:
         rows = w.givers(q, "finishedBy")
-        if class_quest(w, q) or w.level(q) > top + 5:
+        if class_quest(w, q) or q in ATTUNEMENT or w.level(q) > top + 5:
             continue
         if len(rows) == 1 and rows[0][:5] in stops and not {g[2] for g in w.givers(q, "startedBy")} & near:
             guide.arriving.add(q)

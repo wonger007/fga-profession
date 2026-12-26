@@ -21,12 +21,32 @@ step
     *Zanzil's Mixture and a Fool's Stout: from Crank Fizzlebub in Stranglethorn Vale
     +On my way
 step
-    .goto Thousand Needles,53.95,41.49
-    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
-    .accept 1149 >>Accept Test of Faith
-    .turnin 1149 >>Turn in Test of Faith
-    .target Dorn Plainstalker
-    *Test of Faith: needed for quests in Scarlet Monastery
+    .goto Thousand Needles,32.24,22.17
+    >>Talk to |cRXP_FRIENDLY_Brave Moonhorn|r
+    .accept 4542 >>Accept Message to Freewind Post
+    .target Brave Moonhorn
+step
+    .goto Thousand Needles,39.43,33.10
+    >>Kill |cRXP_ENEMY_Galak Messenger|r until you get |cRXP_LOOT_Assassination Note|r, then use it to start the quest
+    .mob Galak Messenger
+    .collect 12564,1,4881
+    .use 12564
+    .accept 4881 >>Accept Assassination Plot
+step
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    .accept 4821 >>Accept Alien Egg
+    .target Hagar Lightninghoof
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    .turnin 4542 >>Turn in Message to Freewind Post
+    .accept 4841 >>Accept Pacify the Centaur
+    .target Cliffwatcher Longhorn
+step
+    .goto Thousand Needles,46.00,50.86
+    >>Click |cRXP_PICK_Wanted Poster - Arnak Grimtotem|r
+    .accept 5147 >>Accept WANTED: Arnak Grimtotem
 step
     .goto Thousand Needles,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
@@ -41,25 +61,49 @@ step
     *Only if you have done The Sacred Flame (1196, starts in Thunder Bluff)
     .isQuestTurnedIn 1196
 step
-    .goto Thousand Needles,46.00,50.86
-    >>Click |cRXP_PICK_Wanted Poster - Arnak Grimtotem|r
-    .accept 5147 >>Accept WANTED: Arnak Grimtotem
+    .goto Thousand Needles,53.95,41.49
+    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
+    .accept 1149 >>Accept Test of Faith
+    .turnin 1149 >>Turn in Test of Faith
+    .target Dorn Plainstalker
+    *Test of Faith: needed for quests in Scarlet Monastery
 step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
-    .accept 4821 >>Accept Alien Egg
-    .target Hagar Lightninghoof
+    .goto Thousand Needles,44.53,39.60
+    >>Kill |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
+    >>Kill |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
+    >>Kill |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
+    .complete 4841,2
+    .complete 4841,1
+    .complete 4841,3
+    .mob Galak Wrangler
+    .mob Galak Scout
+    .mob Galak Windchaser
 step
     .goto Thousand Needles,37.63,56.13
     >>Open |cRXP_PICK_Alien Egg|r. Loot |cRXP_LOOT_Alien Egg|r (Alien Egg)
     .complete 4821,1
 step
-    .goto Thousand Needles,39.43,33.10
-    >>Kill |cRXP_ENEMY_Galak Messenger|r until you get |cRXP_LOOT_Assassination Note|r, then use it to start the quest
-    .mob Galak Messenger
-    .collect 12564,1,4881
-    .use 12564
-    .accept 4881 >>Accept Assassination Plot
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    .turnin 4821 >>Turn in Alien Egg
+    .accept 4865 >>Accept Serpent Wild
+    .target Hagar Lightninghoof
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    .turnin 4841 >>Turn in Pacify the Centaur
+    .accept 5064 >>Accept Grimtotem Spying
+    .target Cliffwatcher Longhorn
+step
+    .goto Thousand Needles,44.93,48.92
+    >>Talk to |cRXP_FRIENDLY_Elu|r
+    .accept 4767 >>Accept Wind Rider
+    .target Elu
+step
+    .goto Thousand Needles,42.01,31.47
+    >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r (The Sacred Flame)
+    .complete 1197,1
+    .isOnQuest 1197
 step
     .goto Thousand Needles,38.11,26.87
     >>Kill |cRXP_ENEMY_Arnak Grimtotem|r. Loot |cRXP_LOOT_Arnak's Hoof|r (WANTED: Arnak Grimtotem)
@@ -74,55 +118,6 @@ step
     .goto Thousand Needles,30.93,37.12
     >>Escort Lakota Windsong from the Darkcloud Pinnacle. (Free at Last)
     .complete 4904,1
-step
-    .goto Thousand Needles,32.24,22.17
-    >>Talk to |cRXP_FRIENDLY_Brave Moonhorn|r
-    .accept 4542 >>Accept Message to Freewind Post
-    .target Brave Moonhorn
-step
-    .goto Thousand Needles,42.01,31.47
-    >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r (The Sacred Flame)
-    .complete 1197,1
-    .isOnQuest 1197
-step
-    .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 5147 >>Turn in WANTED: Arnak Grimtotem
-    .turnin 4542 >>Turn in Message to Freewind Post
-    .accept 4841 >>Accept Pacify the Centaur
-    .target Cliffwatcher Longhorn
-step
-    .goto Thousand Needles,44.53,39.60
-    >>Kill |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
-    >>Kill |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
-    >>Kill |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
-    .complete 4841,2
-    .complete 4841,1
-    .complete 4841,3
-    .mob Galak Wrangler
-    .mob Galak Scout
-    .mob Galak Windchaser
-step
-    .goto Thousand Needles,44.93,48.92
-    >>Talk to |cRXP_FRIENDLY_Elu|r
-    .accept 4767 >>Accept Wind Rider
-    .target Elu
-step
-    .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 4841 >>Turn in Pacify the Centaur
-    .accept 5064 >>Accept Grimtotem Spying
-    .target Cliffwatcher Longhorn
-step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
-    .turnin 4821 >>Turn in Alien Egg
-    .accept 4865 >>Accept Serpent Wild
-    .target Hagar Lightninghoof
-step
-    .goto Thousand Needles,33.76,39.99
-    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
-    .complete 5064,2
 step
     .goto Thousand Needles,17.89,40.57
     >>Talk to |cRXP_FRIENDLY_Pao'ka Swiftmountain|r
@@ -155,8 +150,8 @@ step
 step
     .goto Thousand Needles,21.54,32.35
     >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
-    .turnin 4865 >>Turn in Serpent Wild
     .turnin 4770 >>Turn in Homeward Bound
+    .turnin 4865 >>Turn in Serpent Wild
     .accept 5062 >>Accept Sacred Fire
     .target Motega Firemane
 step
@@ -167,6 +162,10 @@ step
     .goto Thousand Needles,35.62,36.20
     >>Open |cRXP_PICK_Incendia Agave|r. Loot |cRXP_LOOT_Incendia Agave|r (Sacred Fire)
     .complete 5062,1
+step
+    .goto Thousand Needles,33.76,39.99
+    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
+    .complete 5064,2
 step
     .goto Thousand Needles,39.34,41.53
     >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
@@ -180,6 +179,7 @@ step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
     .turnin 5064 >>Turn in Grimtotem Spying
+    .turnin 5147 >>Turn in WANTED: Arnak Grimtotem
     .target Cliffwatcher Longhorn
 step
     .goto Thousand Needles,45.97,51.61
@@ -199,27 +199,14 @@ step
 step
     .goto Thousand Needles,46.21,51.51
     >>Talk to |cRXP_FRIENDLY_Jandia|r
-    .accept 98069 >>Accept Stolen Freewind Supplies
     .accept 98070 >>Accept Stop the Screeching
+    .accept 98069 >>Accept Stolen Freewind Supplies
     .target Jandia
-step
-    .goto Thousand Needles,53.95,41.49
-    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
-    .accept 1150 >>Accept Test of Endurance
-    .target Dorn Plainstalker
-    *Test of Endurance: needed for quests in Scarlet Monastery
-step
-    .goto Thousand Needles,60.05,56.14
-    >>Kill |cRXP_ENEMY_Stormheart|r (elite, bring help). Loot |cRXP_LOOT_Stormheart's Still-beating Heart|r (Thundering Hearts)
-    *Thundering Hearts: keep it, you turn it in when you go to Calder Gray in Undercity
-    .complete 97985,1
-    .mob Stormheart
-    .isOnQuest 97985
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 5762 >>Accept Hemet Nesingwary
     .accept 1110 >>Accept Rocket Car Parts
+    .accept 5762 >>Accept Hemet Nesingwary
     .target Kravel Koalbeard
     *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
 step
@@ -297,6 +284,19 @@ step
     .turnin 1104 >>Turn in Salt Flat Venom
     .target Fizzle Brassbolts
 step
+    .goto Thousand Needles,60.05,56.14
+    >>Kill |cRXP_ENEMY_Stormheart|r (elite, bring help). Loot |cRXP_LOOT_Stormheart's Still-beating Heart|r (Thundering Hearts)
+    *Thundering Hearts: keep it, you turn it in when you go to Calder Gray in Undercity
+    .complete 97985,1
+    .mob Stormheart
+    .isOnQuest 97985
+step
+    .goto Thousand Needles,53.95,41.49
+    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
+    .accept 1150 >>Accept Test of Endurance
+    .target Dorn Plainstalker
+    *Test of Endurance: needed for quests in Scarlet Monastery
+step
     .goto Thousand Needles,26.60,55.80
     >>Kill |cRXP_ENEMY_Grenka Bloodscreech|r. Loot |cRXP_LOOT_Grenka's Claw|r (Test of Endurance)
     >>Kill |cRXP_ENEMY_Screeching Windcaller|r (Stop the Screeching)
@@ -317,8 +317,8 @@ step
 step
     .goto Thousand Needles,46.21,51.51
     >>Talk to |cRXP_FRIENDLY_Jandia|r
-    .turnin 98069 >>Turn in Stolen Freewind Supplies
     .turnin 98070 >>Turn in Stop the Screeching
+    .turnin 98069 >>Turn in Stolen Freewind Supplies
     .target Jandia
 step
     .goto Thousand Needles,53.95,41.49
@@ -420,16 +420,10 @@ step
     *Only if you have done The Swarm Grows (1146, starts in Orgrimmar)
     .isQuestTurnedIn 1146
 step
-    .goto Thousand Needles,71.74,83.32
-    >>Kill |cRXP_ENEMY_Silithid Searcher|r (The Swarm Grows)
-    .complete 1147,1
-    .mob Silithid Searcher
-    .isOnQuest 1147
-step
-    .goto Thousand Needles,69.37,85.35
-    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r (The Swarm Grows)
-    .complete 1147,2
-    .mob Silithid Hive Drone
+    .goto Thousand Needles,65.14,85.12
+    >>Kill |cRXP_ENEMY_Silithid Invader|r (The Swarm Grows)
+    .complete 1147,3
+    .mob Silithid Invader
     .isOnQuest 1147
 step
     .goto Thousand Needles,67.72,83.51
@@ -441,10 +435,16 @@ step
     .use 5877
     .accept 1148 >>Accept Parts of the Swarm
 step
-    .goto Thousand Needles,65.14,85.12
-    >>Kill |cRXP_ENEMY_Silithid Invader|r (The Swarm Grows)
-    .complete 1147,3
-    .mob Silithid Invader
+    .goto Thousand Needles,69.37,85.35
+    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r (The Swarm Grows)
+    .complete 1147,2
+    .mob Silithid Hive Drone
+    .isOnQuest 1147
+step
+    .goto Thousand Needles,71.74,83.32
+    >>Kill |cRXP_ENEMY_Silithid Searcher|r (The Swarm Grows)
+    .complete 1147,1
+    .mob Silithid Searcher
     .isOnQuest 1147
 step
     .goto Thousand Needles,71.74,83.32
@@ -493,9 +493,8 @@ step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .turnin -1112,1 >>Turn in Parts for Kravel if you have it
-    .accept 1111 >>Accept Wharfmaster Dizzywig
     .target Kravel Koalbeard
-    *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
+    .isOnQuest 1112
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -518,6 +517,12 @@ step
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1111 >>Accept Wharfmaster Dizzywig
+    .target Kravel Koalbeard
+    *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .accept 1115 >>Accept The Rumormonger
     .target Kravel Koalbeard
     *The Rumormonger: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
@@ -526,19 +531,6 @@ step
     .goto Thousand Needles,77.79,77.27,0
     >>|cRXP_WARN_The next quests are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
-step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
-    .target Kravel Koalbeard
-    .isOnQuest 1119
-step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 1120 >>Accept Get the Gnomes Drunk
-    .target Kravel Koalbeard
-    *Only if you have done Zanzil's Mixture and a Fool's Stout (1119, starts in Stranglethorn Vale)
-    .isQuestTurnedIn 1119
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -553,6 +545,19 @@ step
     *Back to Booty Bay: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
     *Only if you have done Rumors for Kravel (1117, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1117
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
+    .target Kravel Koalbeard
+    .isOnQuest 1119
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1120 >>Accept Get the Gnomes Drunk
+    .target Kravel Koalbeard
+    *Only if you have done Zanzil's Mixture and a Fool's Stout (1119, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1119
 step
     .goto Thousand Needles,78.06,77.13
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r

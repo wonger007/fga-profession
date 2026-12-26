@@ -49,6 +49,23 @@ step
     .accept 86752 >>Accept Report to Rageroar
     .target Ekkal
 step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+step
+    .goto Azshara,41.31,20.10,0
+    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    .complete 92070,1
+step
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    .accept 92066 >>Accept The Twin Bears
+    .target Lorekeeper Nok
+step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
     .turnin 86752 >>Turn in Report to Rageroar
@@ -120,24 +137,16 @@ step
     .use 235518
     .target Prince Halanox
 step
+    .goto Azshara,43.17,18.09
+    >>Talk to |cRXP_FRIENDLY_Unele|r
+    .turnin 92070 >>Turn in A Lost Memento
+    .target Unele
+step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
     .turnin 86814 >>Turn in Blackmaw Counter-Offensive
     .accept 92065 >>Accept Blackmaw Reclamation
     .target Gatekeeper Rageroar
-step
-    .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
-    .accept 92066 >>Accept The Twin Bears
-    .target Lorekeeper Nok
-step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
-    .mob Legashi Slayer
-    .mob Legashi Satyr
-    .collect 249698,1,92070
-    .use 249698
-    .accept 92070 >>Accept A Lost Memento
 step
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Enter Blackmaw Hold with a group|r
@@ -146,7 +155,6 @@ step
     >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
     >>Kill |cRXP_ENEMY_Withermaw|r. Loot |cRXP_LOOT_Claws of the Great Bear|r (Claws That Rend, Tusks that Gore)
     >>Kill |cRXP_ENEMY_Bonesnout the Unbroken|r. Loot |cRXP_LOOT_Tusks of the Unbroken|r (Claws That Rend, Tusks that Gore)
-    >>Kill |cRXP_ENEMY_Impaan the Imprisoner|r, |cRXP_ENEMY_Legashi Subjugator|r or |cRXP_ENEMY_Legashi Summoner|r. Loot |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
     >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
     >>Kill |cRXP_ENEMY_Elder Shaman Bloodmane|r. Loot |cRXP_LOOT_Blackmaw Ritual Totem|r (Blackmaw Magic)
     >>Kill |cRXP_ENEMY_Withermaw|r, |cRXP_ENEMY_Bonesnout the Unbroken|r or |cRXP_ENEMY_Impaan the Imprisoner|r. Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
@@ -155,17 +163,14 @@ step
     .complete 92066,2
     .complete 92069,1
     .complete 92069,2
-    .complete 92070,1
     .complete 92344,1
     .complete 97173,1
     .complete 97327,1
     .mob Varrox Bleakhoof
     .mob Withermaw
     .mob Bonesnout the Unbroken
-    .mob Impaan the Imprisoner
-    .mob Legashi Subjugator
-    .mob Legashi Summoner
     .mob Elder Shaman Bloodmane
+    .mob Impaan the Imprisoner
 step
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
@@ -177,20 +182,15 @@ step
     .turnin 97327 >>Turn in Blackmaw Pouches
     .target Ekkal
 step
-    .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
-    .turnin 92066 >>Turn in The Twin Bears
-    .target Lorekeeper Nok
-step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
     .turnin 92065 >>Turn in Blackmaw Reclamation
     .target Gatekeeper Rageroar
 step
-    .goto Azshara,43.17,18.09
-    >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
-    .target Unele
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    .turnin 92066 >>Turn in The Twin Bears
+    .target Lorekeeper Nok
 step
     .goto Darnassus,35.37,8.40
     >>Talk to |cRXP_FRIENDLY_Mathrengyl Bearwalker|r

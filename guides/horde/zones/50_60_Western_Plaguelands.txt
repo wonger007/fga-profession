@@ -24,11 +24,70 @@ step
     *Find Myranda: from Tirion Fordring in Eastern Plaguelands
     +On my way
 step
+    .goto Western Plaguelands,51.92,28.06
+    >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
+    .accept 6004 >>Accept Unfinished Business
+    .target Kirsta Deepshadow
+step
+    .goto Western Plaguelands,52.77,37.56
+    >>Kill |cRXP_ENEMY_Scarlet Mage|r (Unfinished Business)
+    .complete 6004,3
+    .mob Scarlet Mage
+step
+    .goto Western Plaguelands,50.76,40.47
+    >>Kill |cRXP_ENEMY_Scarlet Knight|r (Unfinished Business)
+    .complete 6004,4
+    .mob Scarlet Knight
+step
+    .goto Western Plaguelands,51.70,44.03
+    >>Kill |cRXP_ENEMY_Scarlet Hunter|r (Unfinished Business)
+    .complete 6004,2
+    .mob Scarlet Hunter
+step
+    .goto Western Plaguelands,47.35,49.63
+    >>Click |cRXP_PICK_Locked Cabinet|r
+    .accept 5060 >>Accept Locked Away
+step
     .goto Western Plaguelands,40.71,52.73
     >>Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
     .complete 5096,1
     .use 12807
     .isOnQuest 5096
+step
+    .goto Western Plaguelands,40.27,52.16
+    >>Kill |cRXP_ENEMY_Scarlet Medic|r (Unfinished Business)
+    .complete 6004,1
+    .mob Scarlet Medic
+step
+    .goto Western Plaguelands,38.40,54.05
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    .turnin -5050,1 >>Turn in Good Luck Charm if you have it
+    .accept 5021 >>Accept Better Late Than Never
+    .target Janice Felstone
+step
+    .goto Western Plaguelands,38.40,54.05
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    .accept 5051 >>Accept Two Halves Become One
+    .target Janice Felstone
+    *Only if you have done Good Luck Charm (5050, starts in Undercity)
+    .isQuestTurnedIn 5050
+step
+    .goto Western Plaguelands,38.40,54.05,0
+    >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
+    .complete 5051,1
+    .isOnQuest 5051
+step
+    .goto Western Plaguelands,38.40,54.05
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    .turnin 5051 >>Turn in Two Halves Become One
+    .target Janice Felstone
+    .isOnQuest 5051
+step
+    .goto Western Plaguelands,38.73,55.24
+    >>Click |cRXP_PICK_Janice's Parcel|r
+    .turnin 5021 >>Turn in Better Late Than Never
+    .accept 5023 >>Accept Better Late Than Never
+    *Better Late Than Never: keep it, you turn it in when you go to Royal Overseer Bauhaus in Undercity
 step
     .goto Western Plaguelands,36.93,57.41
     >>Kill |cRXP_ENEMY_Cauldron Lord Bilemaw|r. Loot |cRXP_LOOT_Felstone Field Cauldron Key|r (Target: Felstone Field)
@@ -144,15 +203,6 @@ step
     .target Chromie
     .isQuestTurnedIn 5153
 step
-    .goto Western Plaguelands,42.69,69.60
-    >>Open |cRXP_PICK_Small Lockbox|r. Loot |cRXP_LOOT_Andorhal Watch|r (Counting Out Time)
-    .complete 4972,1
-step
-    .goto Western Plaguelands,43.37,69.51
-    >>Open |cRXP_PICK_Musty Tome|r. Loot |cRXP_LOOT_Annals of Darrowshire|r (The Annals of Darrowshire)
-    .complete 5154,1
-    .isOnQuest 5154
-step
     .goto Western Plaguelands,44.30,63.25
     >>Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
     .complete 5098,3
@@ -176,9 +226,19 @@ step
     .accept 5232 >>Accept Return to the Bulwark
     .isQuestTurnedIn 5231
 step
+    .goto Western Plaguelands,47.80,50.67
+    >>Click |cRXP_PICK_Mrs. Dalson's Diary|r
+    .accept 5058 >>Accept Mrs. Dalson's Diary
+    .turnin 5058 >>Turn in Mrs. Dalson's Diary
+step
+    .goto Western Plaguelands,48.23,49.67
+    >>Kill |cRXP_ENEMY_Farmer Dalson|r. Loot |cRXP_LOOT_Dalson Cabinet Key|r (Locked Away)
+    .complete 5060,1
+    .mob Farmer Dalson
+step
     .goto Western Plaguelands,47.35,49.63
     >>Click |cRXP_PICK_Locked Cabinet|r
-    .accept 5060 >>Accept Locked Away
+    .turnin 5060 >>Turn in Locked Away
 step
     .goto Western Plaguelands,46.52,44.91
     >>Kill |cRXP_ENEMY_Diseased Wolf|r (The Wildlife Suffers Too)
@@ -196,128 +256,6 @@ step
     *A Plague Upon Thee: keep it, you turn it in when you go to Mickey Levine in Tirisfal Glades
     *Only if you have done A Plague Upon Thee (5902, starts in Tirisfal Glades)
     .isQuestTurnedIn 5902
-step
-    .goto Western Plaguelands,51.92,28.06
-    >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
-    .accept 6004 >>Accept Unfinished Business
-    .target Kirsta Deepshadow
-step
-    .goto Western Plaguelands,50.76,40.47
-    >>Kill |cRXP_ENEMY_Scarlet Knight|r (Unfinished Business)
-    .complete 6004,4
-    .mob Scarlet Knight
-step
-    .goto Western Plaguelands,48.23,49.67
-    >>Kill |cRXP_ENEMY_Farmer Dalson|r. Loot |cRXP_LOOT_Dalson Cabinet Key|r (Locked Away)
-    .complete 5060,1
-    .mob Farmer Dalson
-step
-    .goto Western Plaguelands,47.80,50.67
-    >>Click |cRXP_PICK_Mrs. Dalson's Diary|r
-    .accept 5058 >>Accept Mrs. Dalson's Diary
-    .turnin 5058 >>Turn in Mrs. Dalson's Diary
-step
-    .goto Western Plaguelands,47.35,49.63
-    >>Click |cRXP_PICK_Locked Cabinet|r
-    .turnin 5060 >>Turn in Locked Away
-step
-    .goto Western Plaguelands,40.27,52.16
-    >>Kill |cRXP_ENEMY_Scarlet Medic|r (Unfinished Business)
-    .complete 6004,1
-    .mob Scarlet Medic
-step
-    .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
-    .turnin -5050,1 >>Turn in Good Luck Charm if you have it
-    .accept 5021 >>Accept Better Late Than Never
-    .target Janice Felstone
-step
-    .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
-    .accept 5051 >>Accept Two Halves Become One
-    .target Janice Felstone
-    *Only if you have done Good Luck Charm (5050, starts in Undercity)
-    .isQuestTurnedIn 5050
-step
-    .goto Western Plaguelands,38.40,54.05,0
-    >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
-    .complete 5051,1
-    .isOnQuest 5051
-step
-    .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
-    .turnin 5051 >>Turn in Two Halves Become One
-    .target Janice Felstone
-    .isOnQuest 5051
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .turnin 5232 >>Turn in Return to the Bulwark
-    .target Shadow Priestess Vandis
-    .isOnQuest 5232
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .accept 5233 >>Accept Target: Writhing Haunt
-    .target Shadow Priestess Vandis
-    .isQuestTurnedIn 5232
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin 4972 >>Turn in Counting Out Time
-    .target Chromie
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin 5154 >>Turn in The Annals of Darrowshire
-    .target Chromie
-    .isOnQuest 5154
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .accept 5210 >>Accept Brother Carlin
-    .target Chromie
-    *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands
-    .isQuestTurnedIn 5154
-step
-    .goto Western Plaguelands,46.62,71.05
-    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5098,4
-    .use 12815
-    .target Andorhal Tower Four
-    .isOnQuest 5098
-step
-    .goto Western Plaguelands,52.88,66.08
-    >>Kill |cRXP_ENEMY_Cauldron Lord Razarch|r. Loot |cRXP_LOOT_Writhing Haunt Cauldron Key|r (Target: Writhing Haunt)
-    .complete 5233,1
-    .mob Cauldron Lord Razarch
-    .isOnQuest 5233
-step
-    .goto Western Plaguelands,53.02,65.61
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .turnin 5233 >>Turn in Target: Writhing Haunt
-    .isOnQuest 5233
-step
-    .goto Western Plaguelands,53.02,65.61
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .accept 5234 >>Accept Return to the Bulwark
-    .isQuestTurnedIn 5233
-step
-    .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
-    .turnin 4984 >>Turn in The Wildlife Suffers Too
-    .accept 4985 >>Accept The Wildlife Suffers Too
-    .target Mulgris Deepriver
-step
-    .goto Western Plaguelands,51.70,44.03
-    >>Kill |cRXP_ENEMY_Scarlet Hunter|r (Unfinished Business)
-    .complete 6004,2
-    .mob Scarlet Hunter
-step
-    .goto Western Plaguelands,52.77,37.56
-    >>Kill |cRXP_ENEMY_Scarlet Mage|r (Unfinished Business)
-    .complete 6004,3
-    .mob Scarlet Mage
 step
     .goto Western Plaguelands,51.92,28.06
     >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
@@ -340,6 +278,12 @@ step
     .turnin 6023 >>Turn in Unfinished Business
     .target Kirsta Deepshadow
 step
+    .goto Western Plaguelands,53.73,64.66
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    .turnin 4984 >>Turn in The Wildlife Suffers Too
+    .accept 4985 >>Accept The Wildlife Suffers Too
+    .target Mulgris Deepriver
+step
     .goto Western Plaguelands,70.09,44.12
     >>Talk to |cRXP_FRIENDLY_Fallen Skyborne|r
     .accept 7790 >>Accept River Ends
@@ -358,24 +302,49 @@ step
     .target Mulgris Deepriver
     *Glyphed Oaken Branch: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
 step
-    .goto Western Plaguelands,38.73,55.24
-    >>Click |cRXP_PICK_Janice's Parcel|r
-    .turnin 5021 >>Turn in Better Late Than Never
-    .accept 5023 >>Accept Better Late Than Never
-    *Better Late Than Never: keep it, you turn it in when you go to Royal Overseer Bauhaus in Undercity
+    .goto Western Plaguelands,46.62,71.05
+    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,4
+    .use 12815
+    .target Andorhal Tower Four
+    .isOnQuest 5098
 step
-    .goto Western Plaguelands,38.20,54.60,0
+    .goto Western Plaguelands,43.37,69.51
+    >>Open |cRXP_PICK_Musty Tome|r. Loot |cRXP_LOOT_Annals of Darrowshire|r (The Annals of Darrowshire)
+    .complete 5154,1
+    .isOnQuest 5154
+step
+    .goto Western Plaguelands,42.69,69.60
+    >>Open |cRXP_PICK_Small Lockbox|r. Loot |cRXP_LOOT_Andorhal Watch|r (Counting Out Time)
+    .complete 4972,1
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin 4972 >>Turn in Counting Out Time
+    .target Chromie
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin 5154 >>Turn in The Annals of Darrowshire
+    .target Chromie
+    .isOnQuest 5154
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .accept 5210 >>Accept Brother Carlin
+    .target Chromie
+    *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands
+    .isQuestTurnedIn 5154
+step
+    .goto Western Plaguelands,39.46,66.76,0
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
-    .goto Western Plaguelands,38.20,54.60
-    >>Click |cRXP_PICK_Book|r
-    .accept 84395 >>Accept Undead Potatoes
-step
-    .goto Western Plaguelands,38.20,54.60
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Undead Potatoes|r (Undead Potatoes)
-    *Undead Potatoes: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84395,1
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin -5941,1 >>Turn in Return to Chromie if you have it
+    .target Chromie
+    .isOnQuest 5941
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
@@ -391,6 +360,68 @@ step
     *Only if you have done Wrath of the Blue Flight (5162, starts in Winterspring)
     .isQuestTurnedIn 5162
 step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .turnin 5164 >>Turn in Catalogue of the Wayward
+    .isOnQuest 5164
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .accept 5166 >>Accept Breastplate of the Chromatic Flight
+    *Breastplate of the Chromatic Flight: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5164
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .accept 5167 >>Accept Legplates of the Chromatic Defier
+    *Legplates of the Chromatic Defier: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5164
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .turnin 5232 >>Turn in Return to the Bulwark
+    .target Shadow Priestess Vandis
+    .isOnQuest 5232
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .accept 5233 >>Accept Target: Writhing Haunt
+    .target Shadow Priestess Vandis
+    .isQuestTurnedIn 5232
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .turnin 5098 >>Turn in All Along the Watchtowers
+    .target High Executor Derrington
+    .isOnQuest 5098
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .accept 105 >>Accept Alas, Andorhal
+    .target High Executor Derrington
+    .isQuestTurnedIn 5098
+step
+    .goto Western Plaguelands,44.60,68.54
+    >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
+    *Skeletal Fragments: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
+    .complete 964,1
+    .mob Skeletal Acolyte
+    .mob Skeletal Executioner
+    .mob Skeletal Warlord
+    .isOnQuest 964
+step
+    .goto Western Plaguelands,45.27,69.21
+    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
+    *Araj's Scarab: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
+    .complete 5804,1
+    .isOnQuest 5804
+step
+    .goto Western Plaguelands,45.27,69.21
+    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Phylactery Shard|r (Alas, Andorhal)
+    *Alas, Andorhal: keep it, you turn it in when you go to High Executor Derrington in Tirisfal Glades
+    .complete 105,1
+    .isOnQuest 105
+step
     .goto Western Plaguelands,43.45,83.73
     >>Kill |cRXP_ENEMY_Weldon Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Weldon Barov|r (The Last Barov)
     *The Last Barov: keep it, you turn it in when you go to Alexi Barov in Tirisfal Glades
@@ -400,10 +431,9 @@ step
 step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
-    .turnin -6568,1 >>Turn in The Testament of Rexxar if you have it
     .turnin -5861,1 >>Turn in Find Myranda if you have it
     .target Myranda the Hag
-    .isOnQuest 6568,5861
+    .isOnQuest 5861
 step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
@@ -411,6 +441,22 @@ step
     .target Myranda the Hag
     *Only if you have done Find Myranda (5861, starts in Eastern Plaguelands)
     .isQuestTurnedIn 5861
+step
+    .goto Western Plaguelands,52.88,66.08
+    >>Kill |cRXP_ENEMY_Cauldron Lord Razarch|r. Loot |cRXP_LOOT_Writhing Haunt Cauldron Key|r (Target: Writhing Haunt)
+    .complete 5233,1
+    .mob Cauldron Lord Razarch
+    .isOnQuest 5233
+step
+    .goto Western Plaguelands,53.02,65.61
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .turnin 5233 >>Turn in Target: Writhing Haunt
+    .isOnQuest 5233
+step
+    .goto Western Plaguelands,53.02,65.61
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .accept 5234 >>Accept Return to the Bulwark
+    .isQuestTurnedIn 5233
 step
     .goto Western Plaguelands,65.77,75.37
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
@@ -455,91 +501,18 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5466 >>Accept The Lich, Ras Frostwhisper
-    .target Magistrate Marduke
-    *The Lich, Ras Frostwhisper: done inside Scholomance. Pick it up now, finish it with a group
-    *Only if you have done Soulbound Keepsake (5465, starts in Eastern Plaguelands)
-    .isQuestTurnedIn 5465
-step
-    .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .accept 5461 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
     *The Human, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
     .isQuestTurnedIn 5384
 step
-    .goto Arathi Highlands,18.50,66.20
-    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
-    .complete 5461,1
-    .isOnQuest 5461
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .turnin 5234 >>Turn in Return to the Bulwark
-    .target Shadow Priestess Vandis
-    .isOnQuest 5234
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .accept 5235 >>Accept Target: Gahrron's Withering
-    .target Shadow Priestess Vandis
-    .isQuestTurnedIn 5234
-step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
-    .turnin 5098 >>Turn in All Along the Watchtowers
-    .target High Executor Derrington
-    .isOnQuest 5098
-step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
-    .accept 105 >>Accept Alas, Andorhal
-    .target High Executor Derrington
-    .isQuestTurnedIn 5098
-step
-    .goto Western Plaguelands,39.35,66.60
-    >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .turnin 5164 >>Turn in Catalogue of the Wayward
-    .isOnQuest 5164
-step
-    .goto Western Plaguelands,39.35,66.60
-    >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .accept 5166 >>Accept Breastplate of the Chromatic Flight
-    *Breastplate of the Chromatic Flight: done inside Blackrock Spire. Pick it up now, finish it with a group
-    .isQuestTurnedIn 5164
-step
-    .goto Western Plaguelands,39.35,66.60
-    >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .accept 5167 >>Accept Legplates of the Chromatic Defier
-    *Legplates of the Chromatic Defier: done inside Blackrock Spire. Pick it up now, finish it with a group
-    .isQuestTurnedIn 5164
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin -5941,1 >>Turn in Return to Chromie if you have it
-    .target Chromie
-    .isOnQuest 5941
-step
-    .goto Western Plaguelands,44.60,68.54
-    >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
-    *Skeletal Fragments: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
-    .complete 964,1
-    .mob Skeletal Acolyte
-    .mob Skeletal Executioner
-    .mob Skeletal Warlord
-    .isOnQuest 964
-step
-    .goto Western Plaguelands,45.27,69.21
-    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
-    *Araj's Scarab: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
-    .complete 5804,1
-    .isOnQuest 5804
-step
-    .goto Western Plaguelands,45.27,69.21
-    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Phylactery Shard|r (Alas, Andorhal)
-    *Alas, Andorhal: keep it, you turn it in when you go to High Executor Derrington in Tirisfal Glades
-    .complete 105,1
-    .isOnQuest 105
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .accept 5466 >>Accept The Lich, Ras Frostwhisper
+    .target Magistrate Marduke
+    *The Lich, Ras Frostwhisper: done inside Scholomance. Pick it up now, finish it with a group
+    *Only if you have done Soulbound Keepsake (5465, starts in Eastern Plaguelands)
+    .isQuestTurnedIn 5465
 step
     .goto Western Plaguelands,51.92,28.06
     >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
@@ -578,6 +551,55 @@ step
     .turnin 6025 >>Turn in Unfinished Business
     .target Kirsta Deepshadow
 step
+    .goto Western Plaguelands,38.20,54.60
+    >>Click |cRXP_PICK_Book|r
+    .accept 84395 >>Accept Undead Potatoes
+step
+    .goto Western Plaguelands,38.20,54.60
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Undead Potatoes|r (Undead Potatoes)
+    *Undead Potatoes: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete 84395,1
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .turnin 5234 >>Turn in Return to the Bulwark
+    .target Shadow Priestess Vandis
+    .isOnQuest 5234
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .accept 5235 >>Accept Target: Gahrron's Withering
+    .target Shadow Priestess Vandis
+    .isQuestTurnedIn 5234
+step
+    .goto Arathi Highlands,18.50,66.20
+    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
+    .complete 5461,1
+    .isOnQuest 5461
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
+    .target Magistrate Marduke
+    .isOnQuest 5461
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .accept 5462 >>Accept The Dying, Ras Frostwhisper
+    .target Magistrate Marduke
+    *The Dying, Ras Frostwhisper: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
+    *The Dying, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
+    .isQuestTurnedIn 5461
+step
+    .goto Western Plaguelands,69.41,72.84
+    >>Click |cRXP_PICK_Book|r
+    .accept 84402 >>Accept Necromancy 101
+step
+    .goto Western Plaguelands,69.41,72.84
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Necromancy 101|r (Necromancy 101)
+    *Necromancy 101: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete 84402,1
+step
     .goto Western Plaguelands,62.18,59.06
     >>Kill |cRXP_ENEMY_Cauldron Lord Soulwrath|r. Loot |cRXP_LOOT_Gahrron's Withering Cauldron Key|r (Target: Gahrron's Withering)
     .complete 5235,1
@@ -594,26 +616,3 @@ step
     .accept 5236 >>Accept Return to the Bulwark
     *Return to the Bulwark: keep it, you turn it in when you go to Shadow Priestess Vandis in Tirisfal Glades
     .isQuestTurnedIn 5235
-step
-    .goto Western Plaguelands,69.41,72.84
-    >>Click |cRXP_PICK_Book|r
-    .accept 84402 >>Accept Necromancy 101
-step
-    .goto Western Plaguelands,69.41,72.84
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Necromancy 101|r (Necromancy 101)
-    *Necromancy 101: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84402,1
-step
-    .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
-    .target Magistrate Marduke
-    .isOnQuest 5461
-step
-    .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
-    .accept 5462 >>Accept The Dying, Ras Frostwhisper
-    .target Magistrate Marduke
-    *The Dying, Ras Frostwhisper: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
-    *The Dying, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
-    .isQuestTurnedIn 5461

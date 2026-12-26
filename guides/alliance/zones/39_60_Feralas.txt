@@ -36,8 +36,8 @@ step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin 3130 >>Turn in Against the Hatecrest
-    .accept 2869 >>Accept Against the Hatecrest
     .accept 4124 >>Accept The Missing Courier
+    .accept 2869 >>Accept Against the Hatecrest
     .target Latronicus Moonspear
 step
     .goto Feralas,31.08,43.85
@@ -49,6 +49,13 @@ step
     .turnin 4124 >>Turn in The Missing Courier
     .accept 4125 >>Accept The Missing Courier
     .target Ginro Hearthkindle
+step
+    .goto Feralas,28.62,54.40
+    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
+    .complete 2869,1
+    .mob Hatecrest Screamer
+    .mob Hatecrest Warrior
+    .mob Hatecrest Wave Rider
 step
     .goto Feralas,45.44,64.96
     >>Click |cRXP_PICK_Wrecked Row Boat|r
@@ -102,13 +109,6 @@ step
     >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
     .complete 92858,1
     .mob Ohk'zi
-step
-    .goto Feralas,28.62,54.40
-    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
-    .complete 2869,1
-    .mob Hatecrest Screamer
-    .mob Hatecrest Warrior
-    .mob Hatecrest Wave Rider
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
@@ -279,16 +279,16 @@ step
     .turnin 2972 >>Turn in Doling Justice
     .target Tyrande Whisperwind
 step
+    .goto Feralas,30.63,42.71
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    .turnin 2821 >>Turn in The Mark of Quality
+    .target Pratt McGrubben
+step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
     .turnin 4265 >>Turn in Freed from the Hive
     .accept 4266 >>Accept A Hero's Welcome
     .target Ginro Hearthkindle
-step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .turnin 2982 >>Turn in The High Wilderness
-    .target Angelas Moonbreeze
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
@@ -308,26 +308,21 @@ step
     .turnin 2871 >>Turn in Delivering the Relic
     .target Vestia Moonspear
 step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .turnin 2821 >>Turn in The Mark of Quality
-    .target Pratt McGrubben
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .turnin 2982 >>Turn in The High Wilderness
+    .target Angelas Moonbreeze
 step
-    .goto Feralas,30.63,42.71,0
+    .goto Feralas,31.83,45.61,0
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .accept 7733 >>Accept Improved Quality
-    .target Pratt McGrubben
-step
-    .goto Feralas,30.97,43.49
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r
-    .accept 3788 >>Accept Jonespyre's Request
-    .target Innkeeper Shyria
-    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
-    .isQuestTurnedIn 3781
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple
+    .target Angelas Moonbreeze
+    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
+    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
@@ -342,12 +337,47 @@ step
     *Only if you have done Return to Troyas (2943, starts in Teldrassil)
     .isQuestTurnedIn 2943
 step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple
-    .target Angelas Moonbreeze
-    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
-    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
+    .goto Feralas,30.97,43.49
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r
+    .accept 3788 >>Accept Jonespyre's Request
+    .target Innkeeper Shyria
+    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
+    .isQuestTurnedIn 3781
+step
+    .goto Feralas,30.63,42.71
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    .accept 7733 >>Accept Improved Quality
+    .target Pratt McGrubben
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .turnin 3788 >>Turn in Jonespyre's Request
+    .target Quintis Jonespyre
+    .isOnQuest 3788
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .turnin -3787,1 >>Turn in Jonespyre's Request if you have it
+    .target Quintis Jonespyre
+    .isOnQuest 3787
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .accept 3791 >>Accept The Mystery of Morrowgrain
+    .target Quintis Jonespyre
+    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
+    .isQuestTurnedIn 3781
+step
+    .goto Feralas,32.45,43.79,0
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (The Mystery of Morrowgrain)
+    .complete 3791,1
+    .isOnQuest 3791
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .turnin 3791 >>Turn in The Mystery of Morrowgrain
+    .target Quintis Jonespyre
+    .isOnQuest 3791
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
@@ -425,36 +455,6 @@ step
     .target Troyas Moonbreeze
     .isOnQuest 2942
 step
-    .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
-    .turnin -3787,1 >>Turn in Jonespyre's Request if you have it
-    .target Quintis Jonespyre
-    .isOnQuest 3787
-step
-    .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
-    .turnin 3788 >>Turn in Jonespyre's Request
-    .target Quintis Jonespyre
-    .isOnQuest 3788
-step
-    .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
-    .accept 3791 >>Accept The Mystery of Morrowgrain
-    .target Quintis Jonespyre
-    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
-    .isQuestTurnedIn 3781
-step
-    .goto Feralas,32.45,43.79,0
-    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where (The Mystery of Morrowgrain)
-    .complete 3791,1
-    .isOnQuest 3791
-step
-    .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
-    .turnin 3791 >>Turn in The Mystery of Morrowgrain
-    .target Quintis Jonespyre
-    .isOnQuest 3791
-step
     .goto Feralas,42.10,38.61
     >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
     .complete 7721,1
@@ -506,9 +506,9 @@ step
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 99234 >>Turn in Brawl at the Maul
-    .turnin 97270 >>Turn in Brawl at the Maul
     .turnin 99233 >>Turn in Brawl at the Maul
+    .turnin 97270 >>Turn in Brawl at the Maul
+    .turnin 99234 >>Turn in Brawl at the Maul
     .accept 97271 >>Accept Maul or Nothing!
     .target Griniblix the Spectator
 step

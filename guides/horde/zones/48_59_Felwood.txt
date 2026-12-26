@@ -372,16 +372,16 @@ step
     .accept 5887 >>Accept Salve via Hunting
     .target Maybess Riverbreeze
 step
-    .goto Felwood,41.97,84.18
-    >>Kill |cRXP_ENEMY_Jadefire Satyr|r, |cRXP_ENEMY_Felpaw Wolf|r or |cRXP_ENEMY_Jadefire Felsworn|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
-    .complete 5887,1
-    .mob Jadefire Satyr
-    .mob Felpaw Wolf
-    .mob Jadefire Felsworn
-step
     .goto Felwood,32.32,66.56
     >>Open |cRXP_PICK_Corrupted Moonwell Spell Focus|r. Loot |cRXP_LOOT_Filled Flasket|r (Well of Corruption)
     .complete 4505,1
+step
+    .goto Felwood,36.46,61.85
+    >>Kill |cRXP_ENEMY_Jaedenar Guardian|r, |cRXP_ENEMY_Jaedenar Cultist|r or |cRXP_ENEMY_Jaedenar Adept|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
+    .complete 5887,1
+    .mob Jaedenar Guardian
+    .mob Jaedenar Cultist
+    .mob Jaedenar Adept
 step
     .goto Felwood,34.73,52.79
     >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
@@ -389,16 +389,16 @@ step
     .accept 4741 >>Accept Wild Guardians
     .target Trull Failbane
 step
-    .goto Felwood,38.81,46.87
-    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
-    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
+    .goto Felwood,38.79,46.70
     >>Kill |cRXP_ENEMY_Salia|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Shadow Lord Fel'dan|r. Loot |cRXP_LOOT_Shadow Lord Fel'dan's Head|r (A Final Blow)
+    >>Kill |cRXP_ENEMY_Moora|r (A Final Blow)
     .complete 5242,1
     .complete 5242,2
     .complete 5242,3
-    .mob Moora
-    .mob Shadow Lord Fel'dan
     .mob Salia
+    .mob Shadow Lord Fel'dan
+    .mob Moora
     .isOnQuest 5242
 step
     .goto Felwood,38.30,50.51

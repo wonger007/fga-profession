@@ -1041,23 +1041,24 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Relic Guardian|r. Loot |cRXP_LOOT_Titan Relic|r (Elder Knowledge)
     >>Kill |cRXP_ENEMY_Dragonmaw Saboteur|r (Open the Maw)
     >>Kill |cRXP_ENEMY_Dragonmaw Warder|r (Open the Maw)
     >>Kill |cRXP_ENEMY_Dragonmaw Thaumaturgist|r. Loot |cRXP_LOOT_Dragonmaw Dispatch|r (Open the Maw)
     >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Meat|r (Changing Tastes)
-    .complete 95664,1
     .complete 95682,1
     .complete 95682,2
     .complete 95682,3
     .complete 95697,1
-    .mob Relic Guardian
     .mob Dragonmaw Saboteur
     .mob Dragonmaw Warder
     .mob Dragonmaw Thaumaturgist
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter
+step
+    .goto Wetlands,51.48,59.30,0
+    >>You already carry |cRXP_LOOT_Titan Relic|r (Elder Knowledge)
+    .complete 95664,1
 step
     .goto Wetlands,51.48,59.30
     >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
@@ -3393,6 +3394,23 @@ step
     .accept 86798 >>Accept Timbermaw Reinforcements
     .target Gatekeeper Rageroar
 step
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    .accept 92066 >>Accept The Twin Bears
+    .target Lorekeeper Nok
+step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+step
+    .goto Azshara,22.56,51.42,0
+    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    .complete 92070,1
+step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r
     .accept 92346 >>Accept Beneath Nordrassil
@@ -3432,52 +3450,40 @@ step
     .use 235518
     .target Prince Halanox
 step
+    .goto Azshara,43.17,18.09
+    >>Talk to |cRXP_FRIENDLY_Unele|r
+    .turnin 92070 >>Turn in A Lost Memento
+    .target Unele
+step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
     .turnin 86814 >>Turn in Blackmaw Counter-Offensive
     .accept 92065 >>Accept Blackmaw Reclamation
     .target Gatekeeper Rageroar
 step
-    .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
-    .accept 92066 >>Accept The Twin Bears
-    .target Lorekeeper Nok
-step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
-    .mob Legashi Slayer
-    .mob Legashi Satyr
-    .collect 249698,1,92070
-    .use 249698
-    .accept 92070 >>Accept A Lost Memento
-step
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Enter Blackmaw Hold with a group|r
+    >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
     >>Kill |cRXP_ENEMY_Varrox Bleakhoof|r. Loot |cRXP_LOOT_Head of Varrox Bleakhoof|r (Blackmaw Reclamation)
     >>Open |cRXP_PICK_Totem of Ursoc|r. Loot |cRXP_LOOT_Totem of Ursoc|r (The Twin Bears)
-    >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
     >>Kill |cRXP_ENEMY_Withermaw|r. Loot |cRXP_LOOT_Claws of the Great Bear|r (Claws That Rend, Tusks that Gore)
     >>Kill |cRXP_ENEMY_Bonesnout the Unbroken|r. Loot |cRXP_LOOT_Tusks of the Unbroken|r (Claws That Rend, Tusks that Gore)
-    >>Kill |cRXP_ENEMY_Impaan the Imprisoner|r, |cRXP_ENEMY_Legashi Subjugator|r or |cRXP_ENEMY_Legashi Summoner|r. Loot |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
     >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
     >>Kill |cRXP_ENEMY_Elder Shaman Bloodmane|r. Loot |cRXP_LOOT_Blackmaw Ritual Totem|r (Blackmaw Magic)
     >>Kill |cRXP_ENEMY_Withermaw|r, |cRXP_ENEMY_Bonesnout the Unbroken|r or |cRXP_ENEMY_Impaan the Imprisoner|r. Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    .complete 92066,2
     .complete 92065,1
     .complete 92066,1
-    .complete 92066,2
     .complete 92069,1
     .complete 92069,2
-    .complete 92070,1
     .complete 92343,1
     .complete 97198,1
     .complete 97327,1
     .mob Varrox Bleakhoof
     .mob Withermaw
     .mob Bonesnout the Unbroken
-    .mob Impaan the Imprisoner
-    .mob Legashi Subjugator
-    .mob Legashi Summoner
     .mob Elder Shaman Bloodmane
+    .mob Impaan the Imprisoner
 step << Paladin
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Still inside Blackmaw Hold|r
@@ -3489,11 +3495,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
     .turnin 92066 >>Turn in The Twin Bears
     .target Lorekeeper Nok
-step
-    .goto Azshara,43.17,18.09
-    >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
-    .target Unele
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
@@ -3578,12 +3579,12 @@ step
     .accept 3443 >>Accept Forging the Shaft
     .target Velarok Windblade
 step
-    .goto Searing Gorge,41.65,30.55
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Slaver|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    .goto Searing Gorge,40.01,48.33
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
     .complete 3443,1
     .mob Slave Worker
-    .mob Dark Iron Taskmaster
     .mob Dark Iron Slaver
+    .mob Dark Iron Taskmaster
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -3591,7 +3592,7 @@ step
     .accept 3452 >>Accept The Flame's Casing
     .target Velarok Windblade
 step
-    .goto Searing Gorge,17.87,38.07
+    .goto Searing Gorge,26.08,26.13
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
     .complete 3452,1
     .mob Twilight Fire Guard
@@ -5137,18 +5138,6 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .accept 98981 >>Accept The Weight of the World << Warrior/Shaman/Warlock
     .accept 99004 >>Accept The Weight of the World << Hunter/Mage/Druid
     .target Loren Ravenlock
-step << Druid/Hunter/Mage
-    .goto Tirisfal Glades,22.09,44.66,0
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
-    .complete 99004,1
-step << Shaman/Warlock/Warrior
-    .goto Tirisfal Glades,22.09,44.66,0
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
-    .complete 98981,1
-step << Paladin/Priest/Rogue
-    .goto Tirisfal Glades,22.09,44.66,0
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
-    .complete 98979,1
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
@@ -5496,8 +5485,10 @@ step << Paladin
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
     >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
+    .complete 98979,1
     .complete 98979,2
     .complete 98979,3
     .mob Grand Crusader Dathrohan
@@ -5506,8 +5497,10 @@ step << Paladin/Priest/Rogue
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
     >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
+    .complete 98981,1
     .complete 98981,2
     .complete 98981,3
     .mob Grand Crusader Dathrohan
@@ -5516,8 +5509,10 @@ step << Shaman/Warlock/Warrior
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
     >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
+    .complete 99004,1
     .complete 99004,2
     .complete 99004,3
     .mob Grand Crusader Dathrohan

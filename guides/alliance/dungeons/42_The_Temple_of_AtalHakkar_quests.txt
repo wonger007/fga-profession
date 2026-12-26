@@ -148,12 +148,12 @@ step << Dwarf Paladin/Human Paladin
     .accept 8414 >>Accept Dispelling Evil << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Dwarf Paladin/Human Paladin
-    .goto Western Plaguelands,52.73,65.94
-    >>Kill |cRXP_ENEMY_Rotting Ghoul|r, |cRXP_ENEMY_Freezing Ghoul|r or |cRXP_ENEMY_Searing Ghoul|r. Loot |cRXP_LOOT_Minion's Scourgestone|r (Dispelling Evil)
+    .goto Western Plaguelands,44.60,68.54
+    >>Kill |cRXP_ENEMY_Searing Ghoul|r, |cRXP_ENEMY_Skeletal Acolyte|r or |cRXP_ENEMY_Skeletal Executioner|r. Loot |cRXP_LOOT_Minion's Scourgestone|r (Dispelling Evil)
     .complete 8414,1
-    .mob Rotting Ghoul
-    .mob Freezing Ghoul
     .mob Searing Ghoul
+    .mob Skeletal Acolyte
+    .mob Skeletal Executioner
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,52.05,83.27
     >>Talk to |cRXP_FRIENDLY_High Priest Thel'danis|r

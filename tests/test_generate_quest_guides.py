@@ -222,6 +222,20 @@ class Zones(unittest.TestCase):
         out = text(*gen.zone_guide(w, WESTFALL, {11, 12}))
         self.assertRegex(out, r"step << [^\n]*\n\.goto Westfall,50\.00,50\.00[^s]*[^\0]*?turnin -10,1")
 
+    def test_a_spot_with_many_mobs_is_still_outside(self):
+        few = gen.Node("D", places=[(WESTFALL, 50, 50, ["Wolf"])])
+        many = gen.Node("D", places=[(WESTFALL, 50, 50, ["Wolf", "Boar", "Bear", "Crab"])])
+        self.assertEqual(few.place, many.place)
+
+    def test_what_starts_the_quest_is_not_looked_for_again(self):
+        letter = quest("Letter", 1, **wants(2)) | {"startedBy": {3: table(2)}}
+        out = zone({10: letter, 11: quest("Fine", 1)})
+        self.assertIn("You already carry |cRXP_LOOT_Heart|r", out)
+        self.assertEqual(out.count("LOOT_Heart|r"), 2, out)
+
+    def test_nothing_to_do_in_the_other_factions_capital(self):
+        self.assertEqual(world({10: quest("Mural", 1, kill=[22]), 11: quest("Fine", 1)}).usable, {11})
+
     def test_starting_zones_begin_at_the_lowest_quest(self):
         out = zone({
             10: quest("Later", 2, requiredLevel=1, questLevel=6), 11: quest("First", 1, requiredLevel=1, questLevel=1),

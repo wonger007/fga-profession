@@ -143,6 +143,18 @@ def extract_faction(tag: str | None) -> str | None:
     return None
 
 
+ENEMY_CAPITALS = {"horde": {"Stormwind City", "Ironforge", "Darnassus"}, "alliance": {"Orgrimmar", "Undercity", "Thunder Bluff"}}
+
+
+def check_capitals(path, lines: list[str]) -> list[str]:
+    """Zone guides never send anybody into a capital of the other faction. Some dungeons do have their door there."""
+    theirs = ENEMY_CAPITALS.get(path.parent.parent.name, set()) if path.parent.name == "zones" else set()
+    return [
+        f"{path}:{n}: leads into {m[1]}" for n, line in enumerate(lines, 1)
+        if (m := re.match(r"\s*\.goto ([^,]+),", line)) and m[1] in theirs
+    ]
+
+
 def check_audience(path, lines: list[str]) -> list[str]:
     """Steps for everybody have something for everybody, and nobody is told to enter a dungeon they are in."""
     errors, entered = [], None
@@ -305,6 +317,7 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
             errors.append(f"{path}: step {idx} has no autocompleting objective")
 
     errors += check_audience(path, lines)
+    errors += check_capitals(pathlib.Path(path), lines)
 
     for lineno, raw in enumerate(lines, start=1):
         s = raw.strip()

@@ -46,6 +46,13 @@ step
     *Only if you have done The Tower of Althalaxx (967, starts in Darkshore)
     .isQuestTurnedIn 967
 step
+    .goto Ashenvale,11.18,29.25
+    >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot |cRXP_LOOT_Wrathtail Head|r (The Zoram Strand)
+    .complete 1008,1
+    .mob Wrathtail Razortail
+    .mob Wrathtail Sea Witch
+    .mob Wrathtail Sorceress
+step
     .goto Ashenvale,20.31,42.33
     >>Talk to |cRXP_FRIENDLY_Teronis' Corpse|r
     .turnin 991 >>Turn in Raene's Cleansing
@@ -58,20 +65,6 @@ step
     .mob Saltspittle Warrior
     .mob Saltspittle Puddlejumper
     .mob Saltspittle Oracle
-step
-    .goto Ashenvale,14.26,23.08
-    >>Kill |cRXP_ENEMY_Wrathtail Sorceress|r or |cRXP_ENEMY_Wrathtail Wave Rider|r. Loot |cRXP_LOOT_Wrathtail Head|r (The Zoram Strand)
-    .complete 1008,1
-    .mob Wrathtail Sorceress
-    .mob Wrathtail Wave Rider
-step
-    .goto Ashenvale,31.62,30.68
-    >>Kill |cRXP_ENEMY_Dark Strand Cultist|r, |cRXP_ENEMY_Dark Strand Excavator|r or |cRXP_ENEMY_Dark Strand Adept|r. Loot |cRXP_LOOT_Glowing Soul Gem|r (The Tower of Althalaxx)
-    .complete 970,1
-    .mob Dark Strand Cultist
-    .mob Dark Strand Excavator
-    .mob Dark Strand Adept
-    .isOnQuest 970
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
@@ -95,6 +88,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
     .turnin 1024 >>Turn in Raene's Cleansing
     .target Shael'dryn
+step
+    .goto Ashenvale,31.62,30.68
+    >>Kill |cRXP_ENEMY_Dark Strand Cultist|r, |cRXP_ENEMY_Dark Strand Excavator|r or |cRXP_ENEMY_Dark Strand Adept|r. Loot |cRXP_LOOT_Glowing Soul Gem|r (The Tower of Althalaxx)
+    .complete 970,1
+    .mob Dark Strand Cultist
+    .mob Dark Strand Excavator
+    .mob Dark Strand Adept
+    .isOnQuest 970
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
@@ -506,17 +507,17 @@ step
 step
     .goto Ashenvale,78.27,46.40
     >>Kill |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
+    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
     .complete 98418,1
-    .complete 98418,4
     .complete 98418,3
     .complete 98418,2
+    .complete 98418,4
     .mob Xavian Betrayer
-    .mob Xavian Rogue
     .mob Xavian Hellcaller
     .mob Xavian Felsworn
+    .mob Xavian Rogue
 step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r

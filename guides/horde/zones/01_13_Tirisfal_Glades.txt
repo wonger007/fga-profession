@@ -29,16 +29,25 @@ step
     .accept 376 >>Accept The Damned
     .target Novice Elreth
 step
+    .goto Tirisfal Glades,32.87,63.55
+    >>Kill |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
+    >>Kill |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
+    .complete 364,2
+    .complete 364,1
+    .mob Wretched Zombie
+    .mob Mindless Zombie
+step
     .goto Tirisfal Glades,32.39,69.47
     >>Kill |cRXP_ENEMY_Duskbat|r or |cRXP_ENEMY_Mangy Duskbat|r. Loot |cRXP_LOOT_Duskbat Wing|r (The Damned)
     .complete 376,2
     .mob Duskbat
     .mob Mangy Duskbat
 step
-    .goto Tirisfal Glades,33.19,63.84
-    >>Kill |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
-    .complete 364,1
-    .mob Mindless Zombie
+    .goto Tirisfal Glades,30.84,66.20
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
+    .turnin 364 >>Turn in The Mindless Ones
+    .accept 3901 >>Accept Rattling the Rattlecages
+    .target Shadow Priest Sarvis
 step
     .goto Tirisfal Glades,34.57,58.86
     >>Kill |cRXP_ENEMY_Ragged Scavenger|r or |cRXP_ENEMY_Young Scavenger|r. Loot |cRXP_LOOT_Scavenger Paw|r (The Damned)
@@ -46,22 +55,16 @@ step
     .mob Ragged Scavenger
     .mob Young Scavenger
 step
-    .goto Tirisfal Glades,32.87,63.55
-    >>Kill |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
-    .complete 364,2
-    .mob Wretched Zombie
+    .goto Tirisfal Glades,33.29,61.66
+    >>Kill |cRXP_ENEMY_Rattlecage Skeleton|r (Rattling the Rattlecages)
+    .complete 3901,1
+    .mob Rattlecage Skeleton
 step
     .goto Tirisfal Glades,30.86,66.05
     >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
     .turnin 376 >>Turn in The Damned
     .accept 6395 >>Accept Marla's Last Wish
     .target Novice Elreth
-step
-    .goto Tirisfal Glades,30.84,66.20
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
-    .turnin 364 >>Turn in The Mindless Ones
-    .accept 3901 >>Accept Rattling the Rattlecages
-    .target Shadow Priest Sarvis
 step
     .goto Tirisfal Glades,31.10,66.41
     >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
@@ -73,19 +76,23 @@ step
     .accept 3902 >>Accept Scavenging Deathknell
     .target Deathguard Saltain
 step
+    .goto Tirisfal Glades,32.87,64.60
+    >>Open |cRXP_PICK_Equipment Boxes|r. Loot |cRXP_LOOT_Scavenged Goods|r (Scavenging Deathknell)
+    .complete 3902,1
+step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
     .accept 380 >>Accept Night Web's Hollow
     .target Executor Arren
 step
-    .goto Tirisfal Glades,32.87,64.60
-    >>Open |cRXP_PICK_Equipment Boxes|r. Loot |cRXP_LOOT_Scavenged Goods|r (Scavenging Deathknell)
-    .complete 3902,1
+    .goto Tirisfal Glades,31.61,65.60
+    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
+    .turnin 3902 >>Turn in Scavenging Deathknell
+    .target Deathguard Saltain
 step
-    .goto Tirisfal Glades,33.29,61.66
-    >>Kill |cRXP_ENEMY_Rattlecage Skeleton|r (Rattling the Rattlecages)
-    .complete 3901,1
-    .mob Rattlecage Skeleton
+    .goto Tirisfal Glades,31.17,65.08
+    >>Go to |cRXP_PICK_Marla's Grave|r and do what the quest asks (Marla's Last Wish)
+    .complete 6395,1
 step
     .goto Tirisfal Glades,28.32,57.43
     >>Kill |cRXP_ENEMY_Young Night Web Spider|r (Night Web's Hollow)
@@ -101,10 +108,6 @@ step
     .target Webbed Forsaken
     .target Forsaken Adventurer
 step
-    .goto Tirisfal Glades,31.17,65.08
-    >>Go to |cRXP_PICK_Marla's Grave|r and do what the quest asks (Marla's Last Wish)
-    .complete 6395,1
-step
     .goto Tirisfal Glades,30.86,66.05
     >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
     .turnin 6395 >>Turn in Marla's Last Wish
@@ -119,11 +122,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
     .turnin 98389 >>Turn in A Light in the Darkness
     .target Aramis Hammerhand
-step
-    .goto Tirisfal Glades,31.61,65.60
-    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
-    .turnin 3902 >>Turn in Scavenging Deathknell
-    .target Deathguard Saltain
 step
     .goto Tirisfal Glades,32.15,66.01
     >>Talk to |cRXP_FRIENDLY_Executor Arren|r
@@ -797,12 +795,13 @@ step
     .use 268812
     .accept 95328 >>Accept Whispering Horror Residue
 step
-    .goto Tirisfal Glades,8.69,60.07
-    >>Kill |cRXP_ENEMY_Whispering Horror|r (elite, bring help). Loot |cRXP_LOOT_Whispering Horror Residue|r (Whispering Horror Residue)
-    >>Kill |cRXP_ENEMY_Shadowvale Mystic|r or |cRXP_ENEMY_Shadowvale Lurcher|r. Loot |cRXP_LOOT_Faintly Glowing Bone|r (As Above, So Below)
+    .goto Tirisfal Glades,9.38,61.99,0
+    >>You already carry |cRXP_LOOT_Whispering Horror Residue|r (Whispering Horror Residue)
     .complete 95328,1
+step
+    .goto Tirisfal Glades,9.38,61.99
+    >>Kill |cRXP_ENEMY_Shadowvale Mystic|r or |cRXP_ENEMY_Shadowvale Lurcher|r. Loot |cRXP_LOOT_Faintly Glowing Bone|r (As Above, So Below)
     .complete 99152,1
-    .mob Whispering Horror
     .mob Shadowvale Mystic
     .mob Shadowvale Lurcher
 step

@@ -38,11 +38,17 @@ step
     .accept 277 >>Accept Fire Taboo
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,61.20,58.26
-    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r or |cRXP_ENEMY_Mosshide Mistweaver|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
+    .goto Wetlands,43.06,32.88
+    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
     .complete 277,1
     .mob Mosshide Fenrunner
-    .mob Mosshide Mistweaver
+    .mob Mosshide Trapper
+    .mob Mosshide Brute
+step
+    .goto Wetlands,52.20,36.23
+    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
+    .complete 484,1
+    .mob Young Wetlands Crocolisk
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -60,11 +66,6 @@ step
     .turnin 275 >>Turn in Blisters on the Land
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
-step
-    .goto Wetlands,52.20,36.23
-    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
-    .complete 484,1
-    .mob Young Wetlands Crocolisk
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r
@@ -110,14 +111,15 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Relic Guardian|r. Loot |cRXP_LOOT_Titan Relic|r (Lost Relic Carry)
     >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
-    .complete 95810,1
     .complete 98815,1
-    .mob Relic Guardian
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter
+step
+    .goto Wetlands,38.81,52.39,0
+    >>You already carry |cRXP_LOOT_Titan Relic|r (Lost Relic Carry)
+    .complete 95810,1
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r

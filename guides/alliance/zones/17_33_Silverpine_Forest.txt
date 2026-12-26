@@ -30,11 +30,9 @@ step
     .use 271343
     .accept 95884 >>Accept The Offering Stone
 step
-    .goto Silverpine Forest,58.66,71.29
-    >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Note Scrap|r (The Offering Stone)
+    .goto Silverpine Forest,58.12,69.77,0
+    >>You already carry |cRXP_LOOT_Note Scrap|r (The Offering Stone)
     .complete 95884,1
-    .mob Ravenclaw Guardian
-    .mob Ravenclaw Drudger
 step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r

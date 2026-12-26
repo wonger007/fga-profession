@@ -8,18 +8,6 @@
 #next 43-58 Searing Gorge (A)
 
 step
-    .goto 2652,34.34,24.30
-    >>Kill |cRXP_ENEMY_Magram Necromancer|r until you get |cRXP_LOOT_Tattered Journal|r, then use it to start the quest
-    .mob Magram Necromancer
-    .collect 260347,1,93644
-    .use 260347
-    .accept 93644 >>Accept Tattered Journal
-step
-    .goto 2652,34.34,24.30
-    >>Kill |cRXP_ENEMY_Magram Necromancer|r. Loot |cRXP_LOOT_Tattered Journal|r (Tattered Journal)
-    .complete 93644,1
-    .mob Magram Necromancer
-step
     .goto 2652,43.68,34.74
     >>Click |cRXP_PICK_Shen'dralar Pylon|r
     .accept 92914 >>Accept Strange Pylons
@@ -29,33 +17,42 @@ step
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 1 done
 step
-    .goto 2652,59.30,23.13
+    .goto 2652,46.80,32.22
+    >>Kill |cRXP_ENEMY_Magram Necromancer|r until you get |cRXP_LOOT_Tattered Journal|r, then use it to start the quest
+    .mob Magram Necromancer
+    .collect 260347,1,93644
+    .use 260347
+    .accept 93644 >>Accept Tattered Journal
+step
+    .goto 2652,67.55,26.25,0
+    >>You already carry |cRXP_LOOT_Tattered Journal|r (Tattered Journal)
+    .complete 93644,1
+step
+    .goto 2652,67.55,26.25
     >>Kill |cRXP_ENEMY_Corpsefeeder|r until you get |cRXP_LOOT_Corpsefeeder's Carapace|r, then use it to start the quest
     .mob Corpsefeeder
     .collect 259893,1,93574
     .use 259893
     .accept 93574 >>Accept Corpsefeeder's Carapace
 step
-    .goto 2652,59.30,23.13
-    >>Kill |cRXP_ENEMY_Corpsefeeder|r (elite, bring help). Loot |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
+    .goto 2652,73.62,23.07,0
+    >>You already carry |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
     .complete 93574,1
-    .mob Corpsefeeder
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 2 done
 step
-    .goto 2652,46.46,53.72
+    .goto 2652,50.57,59.54
     >>Kill |cRXP_ENEMY_Prowler|r until you get |cRXP_LOOT_Partially Digested Collar|r, then use it to start the quest
     .mob Prowler
     .collect 259461,1,93568
     .use 259461
     .accept 93568 >>Accept Partially Digested Collar
 step
-    .goto 2652,46.46,53.72
-    >>Kill |cRXP_ENEMY_Prowler|r. Loot |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
+    .goto 2652,47.46,65.63,0
+    >>You already carry |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
     .complete 93568,1
-    .mob Prowler
 step
     .goto 2652,47.46,65.63
     >>Talk to |cRXP_FRIENDLY_Liranne|r
@@ -155,6 +152,11 @@ step
     .accept 93546 >>Accept Spectral Iron Ore
     .target Vindael
 step
+    .goto 2652,46.00,78.22
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
+    .accept 99257 >>Accept A Heart of Crystal
+    .target Historian Biraxas
+step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
     .accept 93341 >>Accept Forlorn Gardens
@@ -169,17 +171,6 @@ step
     >>Pedestal examined (Forlorn Gardens)
     .complete 93341,1
 step
-    .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
-    .turnin 93546 >>Turn in Spectral Iron Ore
-    .accept 96060 >>Accept Tempered Expectations
-    .target Vindael
-step
-    .goto 2652,46.00,78.22
-    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
-    .accept 99257 >>Accept A Heart of Crystal
-    .target Historian Biraxas
-step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
     .turnin 93341 >>Turn in Forlorn Gardens
@@ -189,16 +180,13 @@ step
     *Word of the Woods: needed for quests in Maraudon
 step
     .goto 2652,65.01,75.26
-    >>Kill |cRXP_ENEMY_Terrible Tulip|r, |cRXP_ENEMY_Rowdy Rose|r or |cRXP_ENEMY_Malevolent Marigold|r (What They've Done to My Peonies)
-    +What They've Done to My Peonies: part 3 done
-    .mob Terrible Tulip
-    .mob Rowdy Rose
-    .mob Malevolent Marigold
-step
-    .goto 2652,65.01,75.26
     >>Kill |cRXP_ENEMY_Rowdy Rose|r (What They've Done to My Peonies)
-    +What They've Done to My Peonies: part 1 done
+    >>Kill |cRXP_ENEMY_Terrible Tulip|r, |cRXP_ENEMY_Rowdy Rose|r or |cRXP_ENEMY_Malevolent Marigold|r (What They've Done to My Peonies)
+    *What They've Done to My Peonies has more parts after this
+    +Done here
     .mob Rowdy Rose
+    .mob Terrible Tulip
+    .mob Malevolent Marigold
 step
     .goto 2652,67.50,72.74
     >>Kill |cRXP_ENEMY_Terrible Tulip|r (What They've Done to My Peonies)
@@ -257,7 +245,7 @@ step
     .isQuestTurnedIn 93606
 step
     .goto 2652,43.33,32.88,0
-    >>Get |cRXP_LOOT_Forlorn Necklace|r. Check the quest log for where (Forlorn Necklace)
+    >>You already carry |cRXP_LOOT_Forlorn Necklace|r (Forlorn Necklace)
     .complete 93609,1
     .isOnQuest 93609
 step
@@ -266,7 +254,25 @@ step
     .complete 99257,1
     .mob Decrepit Pylon Protector
 step
-    .goto 2652,46.46,53.72
+    .goto 2652,46.00,78.22
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
+    .turnin 99257 >>Turn in A Heart of Crystal
+    .accept 99258 >>Accept Mana Mania
+    .target Historian Biraxas
+step
+    .goto 2652,42.00,79.02
+    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    .turnin 93546 >>Turn in Spectral Iron Ore
+    .accept 96060 >>Accept Tempered Expectations
+    .target Vindael
+step
+    .goto 2652,43.58,55.53
+    >>Go to |cRXP_PICK_Nascent Pylon Protector|r and do what the quest asks (Mana Mania)
+    .complete 99258,1
+    .use 286648
+    .target Nascent Pylon Protector
+step
+    .goto 2652,48.00,55.26
     >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. The quest gives you an item for this (Tempered Expectations)
     .complete 96060,1
     .use 271992
@@ -284,18 +290,6 @@ step
     .turnin 93609 >>Turn in Forlorn Necklace
     .target Mithera
     .isOnQuest 93609
-step
-    .goto 2652,46.00,78.22
-    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
-    .turnin 99257 >>Turn in A Heart of Crystal
-    .accept 99258 >>Accept Mana Mania
-    .target Historian Biraxas
-step
-    .goto 2652,43.58,55.53
-    >>Go to |cRXP_PICK_Nascent Pylon Protector|r and do what the quest asks (Mana Mania)
-    .complete 99258,1
-    .use 286648
-    .target Nascent Pylon Protector
 step
     .goto 2652,46.00,78.22
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r

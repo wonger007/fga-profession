@@ -56,12 +56,13 @@ step
     .use 253711
     .accept 92707 >>Accept The Giant in the Den
 step
-    .goto Arathi Highlands,69.60,81.57
-    >>Kill |cRXP_ENEMY_Witherbark Goliath|r (elite, bring help). Loot |cRXP_LOOT_Goliath's Wristguards|r (The Giant in the Den)
-    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
+    .goto Arathi Highlands,68.17,79.50,0
+    >>You already carry |cRXP_LOOT_Goliath's Wristguards|r (The Giant in the Den)
     .complete 92707,1
+step
+    .goto Arathi Highlands,68.17,79.50
+    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
     .complete 677,2
-    .mob Witherbark Goliath
     .mob Witherbark Headhunter
 step
     .goto Arathi Highlands,63.96,68.19
@@ -318,11 +319,9 @@ step
     .use 213422
     .accept 79624 >>Accept Anyone Can Cook
 step
-    .goto Arathi Highlands,53.10,75.93
-    >>Kill |cRXP_ENEMY_Boulderfist Brute|r or |cRXP_ENEMY_Boulderfist Magus|r. Loot |cRXP_LOOT_Illegible Recipe|r (Anyone Can Cook)
+    .goto Arathi Highlands,57.68,74.65,0
+    >>You already carry |cRXP_LOOT_Illegible Recipe|r (Anyone Can Cook)
     .complete 79624,1
-    .mob Boulderfist Brute
-    .mob Boulderfist Magus
 step
     .goto Arathi Highlands,57.68,74.65
     >>Talk to |cRXP_FRIENDLY_Skonk|r

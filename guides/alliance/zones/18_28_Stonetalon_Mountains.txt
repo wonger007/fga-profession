@@ -60,12 +60,6 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
-    .target Gaxim Rustfizzle
-    .isOnQuest 1074
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
     .turnin 1085 >>Turn in On Guard in Stonetalon
     .target Gaxim Rustfizzle
     .isOnQuest 1085
@@ -78,9 +72,10 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
     .turnin -1077,1 >>Turn in Special Delivery for Gaxim if you have it
     .target Gaxim Rustfizzle
-    .isOnQuest 1077
+    .isOnQuest 1074,1077
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -141,12 +136,6 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin 1079 >>Turn in Covert Ops - Alpha
-    .target Gaxim Rustfizzle
-    .isOnQuest 1079
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
     .turnin 1071 >>Turn in A Gnome's Respite
     .target Gaxim Rustfizzle
     .isOnQuest 1071
@@ -164,6 +153,12 @@ step
     .target Gaxim Rustfizzle
     *A Scroll from Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
     .isQuestTurnedIn 1071
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1079 >>Turn in Covert Ops - Alpha
+    .target Gaxim Rustfizzle
+    .isOnQuest 1079
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r

@@ -55,32 +55,6 @@ step
     .accept 2880 >>Accept Troll Necklace Bounty
     .target Fraggar Thundermantle
 step
-    .goto The Hinterlands,23.13,58.82
-    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete 2988,2
-    .complete 2988,1
-step
-    .goto The Hinterlands,36.00,72.80
-    >>Click |cRXP_PICK_Book|r
-    .accept 81954 >>Accept Venomous Journeys
-step
-    .goto The Hinterlands,36.00,72.80
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Venomous Journeys|r (Venomous Journeys)
-    *Venomous Journeys: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81954,1
-step
-    .goto The Hinterlands,46.28,66.93
-    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
-    .complete 2880,1
-    .mob Vilebranch Soothsayer
-    .mob Vilebranch Axe Thrower
-    .mob Vilebranch Scalper
-step
-    .goto The Hinterlands,31.99,57.31
-    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete 2988,3
-step
     .goto The Hinterlands,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
     .turnin 1451 >>Turn in Rhapsody Shindigger
@@ -93,6 +67,32 @@ step
     .target Rhapsody Shindigger
     *Rhapsody's Kalimdor Kocktail: needed for quests in The Temple of Atal'Hakkar
     .isQuestTurnedIn 1451
+step
+    .goto The Hinterlands,31.99,57.31
+    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,3
+step
+    .goto The Hinterlands,36.00,72.80
+    >>Click |cRXP_PICK_Book|r
+    .accept 81954 >>Accept Venomous Journeys
+step
+    .goto The Hinterlands,36.00,72.80
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Venomous Journeys|r (Venomous Journeys)
+    *Venomous Journeys: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 81954,1
+step
+    .goto The Hinterlands,27.97,57.96
+    >>Kill |cRXP_ENEMY_Witherbark Hideskinner|r, |cRXP_ENEMY_Witherbark Scalper|r or |cRXP_ENEMY_Witherbark Venomblood|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
+    .complete 2880,1
+    .mob Witherbark Hideskinner
+    .mob Witherbark Scalper
+    .mob Witherbark Venomblood
+step
+    .goto The Hinterlands,23.28,58.81
+    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,1
+    .complete 2988,2
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
@@ -267,8 +267,8 @@ step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
+    .accept 86620 >>Accept Fledgling Rescue
     .target Gryphon Master Talonaxe
-    .isOnQuest 2993
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
@@ -276,11 +276,6 @@ step
     .target Gryphon Master Talonaxe
     *Only if you have done Return to the Hinterlands (2993, starts in Blasted Lands)
     .isQuestTurnedIn 2993
-step
-    .goto The Hinterlands,9.75,44.47
-    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .accept 86620 >>Accept Fledgling Rescue
-    .target Gryphon Master Talonaxe
 step
     .goto The Hinterlands,11.84,46.70
     >>Talk to |cRXP_FRIENDLY_Tove Redstone|r

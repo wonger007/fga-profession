@@ -16,6 +16,34 @@ step
     *Return to Witch Doctor Uzer'i: from Neeru Fireblade in Orgrimmar
     +On my way
 step
+    .goto Feralas,75.94,42.74
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
+    .accept 2973 >>Accept A New Cloak's Sheen
+    .target Krueg Skullsplitter
+step
+    .goto Feralas,74.91,42.46
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    .accept 2862 >>Accept War on the Woodpaw
+    .target Hadoken Swiftstrider
+step
+    .goto Feralas,66.99,47.23
+    >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
+    .complete 2973,1
+    .mob Sprite Darter
+    .mob Captured Sprite Darter
+step
+    .goto Feralas,70.62,54.20
+    >>Kill |cRXP_ENEMY_Woodpaw Trapper|r, |cRXP_ENEMY_Woodpaw Mystic|r or |cRXP_ENEMY_Woodpaw Mongrel|r. Loot |cRXP_LOOT_Woodpaw Gnoll Mane|r (War on the Woodpaw)
+    .complete 2862,1
+    .mob Woodpaw Trapper
+    .mob Woodpaw Mystic
+    .mob Woodpaw Mongrel
+step
+    .goto Feralas,74.91,44.02
+    >>Talk to |cRXP_FRIENDLY_Blaise Montgomery|r
+    .accept 92878 >>Accept Lost for Words
+    .target Blaise Montgomery
+step
     .goto Feralas,75.70,44.31
     >>Talk to |cRXP_FRIENDLY_Orwin Gizzmick|r
     .accept 2987 >>Accept Gordunni Cobalt
@@ -29,27 +57,27 @@ step
 step
     .goto Feralas,75.94,42.74
     >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
-    .accept 2973 >>Accept A New Cloak's Sheen
+    .turnin 2973 >>Turn in A New Cloak's Sheen
+    .accept 2974 >>Accept A Grim Discovery
     .target Krueg Skullsplitter
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .accept 2862 >>Accept War on the Woodpaw
+    .turnin 2862 >>Turn in War on the Woodpaw
+    .accept 2863 >>Accept Alpha Strike
     .target Hadoken Swiftstrider
 step
-    .goto Feralas,76.40,33.10
+    .goto Feralas,75.36,33.85
+    >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
     >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r (Gordunni Cobalt)
+    .complete 2975,1
     .complete 2987,1
+    .mob Gordunni Ogre
 step
     .goto Feralas,76.22,29.81
     >>Kill |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
     .complete 2975,2
     .mob Gordunni Ogre Mage
-step
-    .goto Feralas,74.75,26.61
-    >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
-    .complete 2975,1
-    .mob Gordunni Ogre
 step
     .goto Feralas,75.13,29.73
     >>Open |cRXP_PICK_Gordunni Scroll|r until you get |cRXP_LOOT_Gordunni Scroll|r, then use it to start the quest
@@ -57,23 +85,27 @@ step
     .use 9370
     .accept 2978 >>Accept The Gordunni Scroll
 step
-    .goto Feralas,66.99,47.23
-    >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
-    .complete 2973,1
-    .mob Sprite Darter
-    .mob Captured Sprite Darter
+    .goto Feralas,68.74,39.25
+    >>Kill |cRXP_ENEMY_Grimtotem Naturalist|r, |cRXP_ENEMY_Grimtotem Raider|r or |cRXP_ENEMY_Grimtotem Shaman|r. Loot |cRXP_LOOT_Grimtotem Horn|r (A Grim Discovery)
+    .complete 2974,1
+    .mob Grimtotem Naturalist
+    .mob Grimtotem Raider
+    .mob Grimtotem Shaman
+step
+    .goto Feralas,66.59,38.23
+    >>Kill |cRXP_ENEMY_Namida Grimtotem|r (elite, bring help). Loot |cRXP_LOOT_Namida's Hoof|r (Lost for Words)
+    .complete 92878,1
+    .mob Namida Grimtotem
 step
     .goto Feralas,60.38,57.09
     >>Kill |cRXP_ENEMY_Gordunni Brute|r (The Ogres of Feralas)
     .complete 2975,3
     .mob Gordunni Brute
 step
-    .goto Feralas,70.62,54.20
-    >>Kill |cRXP_ENEMY_Woodpaw Trapper|r, |cRXP_ENEMY_Woodpaw Mystic|r or |cRXP_ENEMY_Woodpaw Mongrel|r. Loot |cRXP_LOOT_Woodpaw Gnoll Mane|r (War on the Woodpaw)
-    .complete 2862,1
-    .mob Woodpaw Trapper
-    .mob Woodpaw Mystic
-    .mob Woodpaw Mongrel
+    .goto Feralas,65.74,52.63
+    >>Kill |cRXP_ENEMY_Woodpaw Alpha|r (Alpha Strike)
+    .complete 2863,1
+    .mob Woodpaw Alpha
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
@@ -84,15 +116,16 @@ step
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 2862 >>Turn in War on the Woodpaw
-    .accept 2863 >>Accept Alpha Strike
+    .turnin 2863 >>Turn in Alpha Strike
+    .accept 2902 >>Accept Woodpaw Investigation
     .target Hadoken Swiftstrider
 step
     .goto Feralas,75.94,42.74
     >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
-    .turnin 2973 >>Turn in A New Cloak's Sheen
-    .accept 2974 >>Accept A Grim Discovery
+    .turnin 2974 >>Turn in A Grim Discovery
+    .accept 2976 >>Accept A Grim Discovery
     .target Krueg Skullsplitter
+    *A Grim Discovery: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
@@ -101,20 +134,43 @@ step
     .accept 2980 >>Accept The Ogres of Feralas
     .target Rok Orhan
 step
+    .goto Feralas,75.70,44.31
+    >>Talk to |cRXP_FRIENDLY_Orwin Gizzmick|r
+    .turnin 2987 >>Turn in Gordunni Cobalt
+    .target Orwin Gizzmick
+step
+    .goto Feralas,71.63,55.92
+    >>Click |cRXP_PICK_Woodpaw Battle Map|r
+    .turnin 2902 >>Turn in Woodpaw Investigation
+    .accept 2903 >>Accept The Battle Plans
+step
     .goto Feralas,74.91,44.02
     >>Talk to |cRXP_FRIENDLY_Blaise Montgomery|r
-    .accept 92878 >>Accept Lost for Words
+    .turnin 92878 >>Turn in Lost for Words
     .target Blaise Montgomery
 step
-    .goto Feralas,65.74,52.63
-    >>Kill |cRXP_ENEMY_Woodpaw Alpha|r (Alpha Strike)
-    .complete 2863,1
-    .mob Woodpaw Alpha
+    .goto Feralas,74.91,42.46
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    .turnin 2903 >>Turn in The Battle Plans
+    .accept 7730 >>Accept Zukk'ash Infestation
+    .target Hadoken Swiftstrider
 step
-    .goto Feralas,61.11,57.53
-    >>Kill |cRXP_ENEMY_Gordunni Mauler|r (The Ogres of Feralas)
-    .complete 2980,3
-    .mob Gordunni Mauler
+    .goto Feralas,76.61,47.97
+    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
+    .collect 221497,1,95599
+    .use 221497
+    .accept 95599 >>Accept The Old Key
+step
+    .goto Feralas,79.21,49.41
+    >>Click |cRXP_PICK_Old Chest|r
+    .turnin 95599 >>Turn in The Old Key
+step
+    .goto Feralas,75.90,61.59
+    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Carapace|r (Zukk'ash Infestation)
+    .complete 7730,1
+    .mob Zukk'ash Worker
+    .mob Zukk'ash Tunneler
+    .mob Zukk'ash Wasp
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
@@ -130,9 +186,12 @@ step
     .complete 2980,1
     .mob Gordunni Shaman
 step
-    .goto Feralas,58.93,64.15
+    .goto Feralas,59.33,64.41
+    >>Kill |cRXP_ENEMY_Gordunni Mauler|r (The Ogres of Feralas)
     >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The Ogres of Feralas)
+    .complete 2980,3
     .complete 2980,2
+    .mob Gordunni Mauler
     .mob Gordunni Warlock
 step
     .goto Feralas,53.35,55.70
@@ -146,82 +205,24 @@ step
     *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
     .complete 2767,1
 step
-    .goto Feralas,66.59,38.23
-    >>Kill |cRXP_ENEMY_Namida Grimtotem|r (elite, bring help). Loot |cRXP_LOOT_Namida's Hoof|r (Lost for Words)
-    .complete 92878,1
-    .mob Namida Grimtotem
-step
-    .goto Feralas,68.74,39.25
-    >>Kill |cRXP_ENEMY_Grimtotem Naturalist|r, |cRXP_ENEMY_Grimtotem Raider|r or |cRXP_ENEMY_Grimtotem Shaman|r. Loot |cRXP_LOOT_Grimtotem Horn|r (A Grim Discovery)
-    .complete 2974,1
-    .mob Grimtotem Naturalist
-    .mob Grimtotem Raider
-    .mob Grimtotem Shaman
-step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 2863 >>Turn in Alpha Strike
-    .accept 2902 >>Accept Woodpaw Investigation
+    .turnin 7730 >>Turn in Zukk'ash Infestation
     .target Hadoken Swiftstrider
-step
-    .goto Feralas,71.63,55.92
-    >>Click |cRXP_PICK_Woodpaw Battle Map|r
-    .turnin 2902 >>Turn in Woodpaw Investigation
-    .accept 2903 >>Accept The Battle Plans
-step
-    .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 2903 >>Turn in The Battle Plans
-    .accept 7730 >>Accept Zukk'ash Infestation
-    .target Hadoken Swiftstrider
-step
-    .goto Feralas,75.94,42.74
-    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
-    .turnin 2974 >>Turn in A Grim Discovery
-    .accept 2976 >>Accept A Grim Discovery
-    .target Krueg Skullsplitter
-    *A Grim Discovery: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
     .turnin 2980 >>Turn in The Ogres of Feralas
     .target Rok Orhan
 step
-    .goto Feralas,75.70,44.31
-    >>Talk to |cRXP_FRIENDLY_Orwin Gizzmick|r
-    .turnin 2987 >>Turn in Gordunni Cobalt
-    .target Orwin Gizzmick
-step
-    .goto Feralas,76.61,47.97
-    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
-    .collect 221497,1,95599
-    .use 221497
-    .accept 95599 >>Accept The Old Key
-step
-    .goto Feralas,79.21,49.41
-    >>Click |cRXP_PICK_Old Chest|r
-    .turnin 95599 >>Turn in The Old Key
-step
-    .goto Feralas,75.90,61.59
-    >>Kill |cRXP_ENEMY_Zukk'ash Tunneler|r, |cRXP_ENEMY_Zukk'ash Stinger|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Carapace|r (Zukk'ash Infestation)
-    .complete 7730,1
-    .mob Zukk'ash Tunneler
-    .mob Zukk'ash Stinger
-    .mob Zukk'ash Wasp
-step
-    .goto Feralas,74.91,44.02
-    >>Talk to |cRXP_FRIENDLY_Blaise Montgomery|r
-    .turnin 92878 >>Turn in Lost for Words
-    .target Blaise Montgomery
-step
-    .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 7730 >>Turn in Zukk'ash Infestation
-    .target Hadoken Swiftstrider
-step
-    .goto Feralas,74.91,42.46,0
+    .goto Feralas,75.80,43.58,0
     >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
     .xp 43
+step
+    .goto Feralas,75.80,43.58
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
+    .accept 2979 >>Accept Dark Ceremony
+    .target Rok Orhan
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
@@ -233,21 +234,6 @@ step
     .accept 2822 >>Accept The Mark of Quality
     .target Jangdor Swiftstrider
 step
-    .goto Feralas,75.80,43.58
-    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
-    .accept 2979 >>Accept Dark Ceremony
-    .target Rok Orhan
-step
-    .goto Feralas,75.58,60.85
-    >>Kill |cRXP_ENEMY_Stinglasher|r. Loot |cRXP_LOOT_Stinglasher's Glands|r (Stinglasher)
-    .complete 7731,1
-    .mob Stinglasher
-step
-    .goto Feralas,60.39,70.77
-    >>Kill |cRXP_ENEMY_Gordunni Mage-Lord|r. Loot |cRXP_LOOT_Gordunni Orb|r (Dark Ceremony)
-    .complete 2979,1
-    .mob Gordunni Mage-Lord
-step
     .goto Feralas,52.69,57.24
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
     .complete 2822,1
@@ -255,36 +241,15 @@ step
     .mob Enraged Feral Scar
     .mob Hulking Feral Scar
 step
-    .goto Feralas,44.81,43.42
-    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7003 >>Accept Zapped Giants
-    .accept 7721 >>Accept Fuel for the Zapping
-    .target Zorbin Fandazzle
+    .goto Feralas,60.39,70.77
+    >>Kill |cRXP_ENEMY_Gordunni Mage-Lord|r. Loot |cRXP_LOOT_Gordunni Orb|r (Dark Ceremony)
+    .complete 2979,1
+    .mob Gordunni Mage-Lord
 step
-    .goto Feralas,36.27,34.56
-    >>Kill |cRXP_ENEMY_Sea Spray|r or |cRXP_ENEMY_Sea Elemental|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
-    .complete 7721,1
-    .mob Sea Spray
-    .mob Sea Elemental
-step
-    .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r (Zapped Giants)
-    .complete 7003,1
-    .mob Land Walker
-    .mob Cliff Giant
-    .mob Zapped Cliff Giant
-step
-    .goto Feralas,44.81,43.42
-    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .turnin 7721 >>Turn in Fuel for the Zapping
-    .turnin 7003 >>Turn in Zapped Giants
-    .target Zorbin Fandazzle
-step
-    .goto Feralas,74.43,42.91
-    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
-    .turnin 2822 >>Turn in The Mark of Quality
-    .accept 7734 >>Accept Improved Quality
-    .target Jangdor Swiftstrider
+    .goto Feralas,75.58,60.85
+    >>Kill |cRXP_ENEMY_Stinglasher|r. Loot |cRXP_LOOT_Stinglasher's Glands|r (Stinglasher)
+    .complete 7731,1
+    .mob Stinglasher
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
@@ -300,12 +265,43 @@ step
     .target Hadoken Swiftstrider
     *Zukk'ash Report: keep it, you turn it in when you go to Zilzibin Drumlore in Orgrimmar
 step
+    .goto Feralas,74.43,42.91
+    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
+    .turnin 2822 >>Turn in The Mark of Quality
+    .accept 7734 >>Accept Improved Quality
+    .target Jangdor Swiftstrider
+step
     .goto Feralas,54.05,32.51
     >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
     .complete 7734,1
     .mob Rage Scar Yeti
     .mob Elder Rage Scar
     .mob Ferocious Rage Scar
+step
+    .goto Feralas,44.81,43.42
+    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
+    .accept 7003 >>Accept Zapped Giants
+    .accept 7721 >>Accept Fuel for the Zapping
+    .target Zorbin Fandazzle
+step
+    .goto Feralas,42.10,38.61
+    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
+    .complete 7721,1
+    .mob Sea Elemental
+    .mob Sea Spray
+step
+    .goto Feralas,39.62,22.23
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r (Zapped Giants)
+    .complete 7003,1
+    .mob Land Walker
+    .mob Cliff Giant
+    .mob Zapped Cliff Giant
+step
+    .goto Feralas,44.81,43.42
+    >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
+    .turnin 7721 >>Turn in Fuel for the Zapping
+    .turnin 7003 >>Turn in Zapped Giants
+    .target Zorbin Fandazzle
 step
     .goto Feralas,74.43,42.91
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
@@ -331,17 +327,17 @@ step
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .accept 3128 >>Accept Natural Materials
-    .target Witch Doctor Uzer'i
-    *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
-    .isQuestTurnedIn 3122
-step
-    .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
     .accept 3380 >>Accept The Sunken Temple
     .target Witch Doctor Uzer'i
     *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
     *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3128 >>Accept Natural Materials
+    .target Witch Doctor Uzer'i
+    *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
+    .isQuestTurnedIn 3122
 step
     .goto Feralas,76.18,43.83
     >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
@@ -350,22 +346,68 @@ step
     .accept 4120 >>Accept The Strength of Corruption
     .target Talo Thornhoof
 step
-    .goto Felwood,53.81,27.74
-    >>Kill |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
-    .complete 4120,2
-    .mob Felpaw Ravager
-step
-    .goto Felwood,55.10,24.09
-    >>Kill |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
-    .complete 4120,1
-    .mob Angerclaw Grizzly
-step
     .goto The Hinterlands,53.60,49.20
     >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Wildkin Muisek|r (Testing the Vessel)
     .complete 3123,1
     .mob Savage Owlbeast
     .mob Primitive Owlbeast
     .isOnQuest 3123
+step
+    .goto Felwood,55.10,24.09
+    >>Kill |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
+    .complete 4120,1
+    .mob Angerclaw Grizzly
+step
+    .goto Felwood,53.81,27.74
+    >>Kill |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
+    .complete 4120,2
+    .mob Felpaw Ravager
+step
+    .goto Feralas,40.55,8.60
+    >>Kill |cRXP_ENEMY_Edana Hatetalon|r (elite, bring help). Loot |cRXP_LOOT_Edana's Dark Heart|r (Dark Heart)
+    .complete 3062,1
+    .mob Edana Hatetalon
+step
+    .goto Feralas,40.18,13.38
+    >>Kill |cRXP_ENEMY_Northspring Harpy|r (Vengeance on the Northspring)
+    >>Kill |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
+    .complete 3063,1
+    .complete 3063,4
+    .mob Northspring Harpy
+    .mob Northspring Windcaller
+step
+    .goto Feralas,38.86,14.63
+    >>Kill |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
+    .complete 3063,3
+    .mob Northspring Slayer
+step
+    .goto Feralas,37.44,15.62
+    >>Kill |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
+    .complete 3063,2
+    .mob Northspring Roguefeather
+step
+    .goto Feralas,39.62,22.23
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
+    .complete 3128,4
+    .complete 3128,2
+    .mob Land Walker
+    .mob Cliff Giant
+    .mob Zapped Cliff Giant
+    .isOnQuest 3128
+step
+    .goto Feralas,44.01,23.00
+    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot |cRXP_LOOT_Splintered Log|r (Natural Materials)
+    .complete 3128,1
+    .mob Wandering Forest Walker
+    .isOnQuest 3128
+step
+    .goto Feralas,45.12,25.57
+    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
+    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    .complete 3909,1
+    .target Gregan Brewspewer
+    .isOnQuest 3909
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
@@ -393,59 +435,6 @@ step
     .mob Frayfeather Stagwing
     .mob Frayfeather Hippogryph
     .mob Frayfeather Skystormer
-    .isOnQuest 3128
-step
-    .goto Feralas,48.99,46.27
-    >>Kill |cRXP_ENEMY_Mirrorscale|r. Loot |cRXP_LOOT_Mirrorscale's Wing|r (Mirrorscale)
-    *Mirrorscale: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
-    .complete 97378,1
-    .mob Mirrorscale
-    .isOnQuest 97378
-step
-    .goto Feralas,45.12,25.57
-    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
-    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
-    .complete 3909,1
-    .target Gregan Brewspewer
-    .isOnQuest 3909
-step
-    .goto Feralas,44.01,23.00
-    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot |cRXP_LOOT_Splintered Log|r (Natural Materials)
-    .complete 3128,1
-    .mob Wandering Forest Walker
-    .isOnQuest 3128
-step
-    .goto Feralas,40.18,13.38
-    >>Kill |cRXP_ENEMY_Northspring Harpy|r (Vengeance on the Northspring)
-    .complete 3063,1
-    .mob Northspring Harpy
-step
-    .goto Feralas,40.55,8.60
-    >>Kill |cRXP_ENEMY_Edana Hatetalon|r (elite, bring help). Loot |cRXP_LOOT_Edana's Dark Heart|r (Dark Heart)
-    .complete 3062,1
-    .mob Edana Hatetalon
-step
-    .goto Feralas,39.14,13.05
-    >>Kill |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
-    >>Kill |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
-    .complete 3063,4
-    .complete 3063,3
-    .mob Northspring Windcaller
-    .mob Northspring Slayer
-step
-    .goto Feralas,37.44,15.62
-    >>Kill |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
-    .complete 3063,2
-    .mob Northspring Roguefeather
-step
-    .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
-    .complete 3128,2
-    .complete 3128,4
-    .mob Land Walker
-    .mob Cliff Giant
-    .mob Zapped Cliff Giant
     .isOnQuest 3128
 step
     .goto Feralas,74.42,43.36
@@ -516,6 +505,13 @@ step
     .mob Cliff Giant
     .mob Zapped Cliff Giant
     .isOnQuest 3127
+step
+    .goto Feralas,48.99,46.27
+    >>Kill |cRXP_ENEMY_Mirrorscale|r. Loot |cRXP_LOOT_Mirrorscale's Wing|r (Mirrorscale)
+    *Mirrorscale: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
+    .complete 97378,1
+    .mob Mirrorscale
+    .isOnQuest 97378
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
