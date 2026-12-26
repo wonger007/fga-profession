@@ -1733,6 +1733,74 @@ step
     .target Baelann Swiftcurrent
 ]])
 
+-- Source: guides/horde/14_Cozy_Sleeping_Bag_Horde.txt
+RXPGuides.RegisterGuide([[
+#forever
+#version 1
+#group Forever Professions
+#subgroup Camping
+#guideKind profession
+<< Horde
+#name 14 Cozy Sleeping Bag (H)
+#displayname Cozy Sleeping Bag (from level 14)
+
+-- Six quests in a row, all from things you click. Each starts where the one before ends, so the order is fixed.
+
+step
+    .goto The Barrens,46.36,73.90,0
+    >>|cRXP_WARN_You need level 14 for every quest of this chain|r
+    *There is nothing to kill, but it crosses both continents, and Arathi Highlands is a level 30 zone: stay on the roads
+    .xp 14
+step
+    .goto The Barrens,46.36,73.90
+    >>Click the |cRXP_PICK_Burned-Out Remains|r at the burned tower south of Camp Taurajo
+    .accept 79007 >>Accept ... and that note you found
+step
+    .goto Westfall,37.41,50.70
+    >>Travel to Westfall. Click the |cRXP_PICK_Burned-Out Remains|r at the Alexston Farmstead, or the plank beside them
+    *Way there: zeppelin from Orgrimmar to Grom'gol, then the road north through Stranglethorn Vale and Duskwood
+    *Westfall is an Alliance zone: keep away from Sentinel Hill
+    .turnin 79007 >>Turn in ... and that note you found
+step
+    .goto Westfall,37.36,50.77
+    >>Click the |cRXP_PICK_Nailed Plank|r beside them
+    .accept 79192 >>Accept Stepping Stones
+step
+    .goto Stonetalon Mountains,40.75,52.57
+    >>Travel to Stonetalon Mountains. Click the |cRXP_PICK_Pocket Litter|r at the abandoned camp past Sun Rock Retreat
+    *Way there: your hearthstone if it is set in Kalimdor, or the zeppelin from Grom'gol back to Orgrimmar
+    .turnin 79192 >>Turn in Stepping Stones
+    .accept 79980 >>Accept Scramble
+step
+    .goto Stonetalon Mountains,39.62,49.82
+    >>Click the |cRXP_PICK_Mound of Dirt|r, a short way north of the camp
+    .turnin 79980 >>Turn in Scramble
+    .accept 79974 >>Accept Wet Job
+step
+    .goto Loch Modan,49.45,12.86
+    >>Travel to Loch Modan. Click the |cRXP_PICK_Carved Figurine|r on the Stonewrought Dam
+    *Way there: zeppelin from Orgrimmar to Undercity, then the road through Silverpine Forest, Hillsbrad Foothills, Arathi Highlands and Wetlands
+    .turnin 79974 >>Turn in Wet Job
+    .accept 79975 >>Accept Eagle's Fist
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Go north through Wetlands and over the Thandol Span. Click the |cRXP_PICK_Messenger Bag|r at Thoradin's Wall, on the border with Hillsbrad Foothills
+    .turnin 79975 >>Turn in Eagle's Fist
+    .accept 79976 >>Accept This Must Be The Place
+step
+    .goto Arathi Highlands,22.48,24.15
+    >>Click the |cRXP_PICK_Hastily Rolled-Up Satchel|r right beside it, not the Messenger Bag again
+    .turnin 79976 >>Turn in This Must Be The Place
+    .collect 211527,1 >>You get the Cozy Sleeping Bag
+step
+    .goto Arathi Highlands,22.48,24.15
+    >>How to use the |cRXP_LOOT_Cozy Sleeping Bag|r:
+    *Put it down outside inns and cities, step onto it and stay still
+    *Each minute of rest adds 1% experience, up to 3%. The bag has a cooldown of an hour
+    *You can log out on it to gather rested experience anywhere
+    +Got it
+]])
+
 -- Source: guides/horde/75-300_Fishing_and_Cooking_Horde.txt
 RXPGuides.RegisterGuide([[
 #forever

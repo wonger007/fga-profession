@@ -79,7 +79,7 @@ Not included: class, profession, reputation, repeatable and battleground quests,
 
 The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
 
-### Included profession guides (40 total: 20 Horde, 20 Alliance)
+### Included profession guides (42 total: 21 Horde, 21 Alliance)
 
 Their plain-text source files live directly under `guides/horde/` and `guides/alliance/` and compile into `RXPGuides_ForeverProfessions/Guides_Horde.lua` and `Guides_Alliance.lua` (faction-guarded so each character only loads its own faction).
 
@@ -94,6 +94,7 @@ Their plain-text source files live directly under `guides/horde/` and `guides/al
 - **Class & Forever Extras (Horde & Alliance):**
   - Lockpicking (1–300, `<< Horde Rogue` / `<< Alliance Rogue`).
   - Camping & Campfire Kits (Basic/Journeyman/Expert Campfire Kits + Tier 1–3 camp items & crafting station blueprints).
+  - Cozy Sleeping Bag (from level 14: the six-quest chain in order, with the way between the zones).
   - Library Book Locator (all 40 unique deduplicated books across Kalimdor & Eastern Kingdoms, omitting redundant duplicate spawns such as the Loch Modan copy of *Rumi of Gnomeregan*, routed geographically to Owen Thadd in Undercity or Garion Wendell in Stormwind City).
 
 ### Updating When Game or Addon Versions Change
