@@ -247,7 +247,8 @@ def _parse_job(job):
     root, path, marker, cache = job
     if not cache:
         return _parse(pathlib.Path(root), path, marker)
-    source = (pathlib.Path(root) / path).read_bytes() + pathlib.Path(__file__).read_bytes()
+    names = sorted((pathlib.Path(root) / "src/corrections/enum").glob("*.lua"))  # the constants the tables use
+    source = b"".join(f.read_bytes() for f in (pathlib.Path(root) / path, pathlib.Path(__file__), *names))
     entry = pathlib.Path(cache) / f"{hashlib.sha256(source + marker.encode()).hexdigest()}.pickle"
     if entry.is_file():
         return pickle.loads(entry.read_bytes())
@@ -338,6 +339,8 @@ def apply_layer(rows: dict, layer: dict) -> None:
                     row[name] = _merge_add(old, value)
             elif key.endswith("_remove"):
                 name = key[:-7]
+                if value is None:
+                    continue
                 old = row.get(name)
                 if name in GROUP_ROWS and isinstance(old, dict):
                     merged = LuaTable(old)
