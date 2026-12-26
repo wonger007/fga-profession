@@ -71,6 +71,7 @@ step
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
     .complete 3520,1
     .use 10699
+    .target Screecher Spirit
 step
     .goto Mulgore,32.50,20.66
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r

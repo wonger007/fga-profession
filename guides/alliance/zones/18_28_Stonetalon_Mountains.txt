@@ -60,22 +60,10 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin 1085 >>Turn in On Guard in Stonetalon
-    .target Gaxim Rustfizzle
-    .isOnQuest 1085
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .accept 1071 >>Accept A Gnome's Respite
-    .target Gaxim Rustfizzle
-    .isQuestTurnedIn 1085
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
     .turnin -1077,1 >>Turn in Special Delivery for Gaxim if you have it
+    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
     .target Gaxim Rustfizzle
-    .isOnQuest 1074,1077
+    .isOnQuest 1077,1074
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -93,11 +81,22 @@ step
     .isQuestTurnedIn 1077
     .isQuestTurnedIn 1074
 step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1085 >>Turn in On Guard in Stonetalon
+    .target Gaxim Rustfizzle
+    .isOnQuest 1085
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1071 >>Accept A Gnome's Respite
+    .target Gaxim Rustfizzle
+    .isQuestTurnedIn 1085
+step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1092 >>Turn in Gerenzo's Orders
-    .turnin -1095,1 >>Turn in Further Instructions if you have it
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
+    .turnin 1092 >>Turn in Gerenzo's Orders
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
 step
@@ -127,6 +126,13 @@ step
     >>Open |cRXP_PICK_Venture Co. Documents|r. Loot |cRXP_LOOT_Venture Co. Letters|r (Covert Ops - Beta)
     .complete 1080,1
     .isOnQuest 1080
+step
+    .goto Stonetalon Mountains,58.99,62.60
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    .turnin 1093 >>Turn in Super Reaper 6000
+    .accept 1094 >>Accept Further Instructions
+    .target Ziz Fizziks
+    *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -171,24 +177,6 @@ step
     .target Kaela Shadowspear
     .isOnQuest 1091
 step
-    .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1093 >>Turn in Super Reaper 6000
-    .accept 1094 >>Accept Further Instructions
-    .target Ziz Fizziks
-    *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens
-step
-    .goto Stonetalon Mountains,40.75,52.57
-    >>Click |cRXP_PICK_Pocket Litter|r
-    .turnin -79192,1 >>Turn in Stepping Stones if you have it
-    .isOnQuest 79192
-step
-    .goto Stonetalon Mountains,37.10,8.10
-    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
-    .turnin -1056,1 >>Turn in Journey to Stonetalon Peak if you have it
-    .target Keeper Albagorm
-    .isOnQuest 1056
-step
     .goto Stonetalon Mountains,59.90,66.85,0
     >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
@@ -201,6 +189,12 @@ step
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    .turnin -1095,1 >>Turn in Further Instructions if you have it
+    .target Ziz Fizziks
+    .isOnQuest 1095
+step
+    .goto Stonetalon Mountains,58.99,62.60
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
     .accept 1096 >>Accept Gerenzo Wrenchwhistle
     .target Ziz Fizziks
     *Only if you have done Further Instructions (1095, starts in The Barrens)
@@ -210,67 +204,6 @@ step
     >>Kill |cRXP_ENEMY_Gerenzo Wrenchwhistle|r. Loot |cRXP_LOOT_Gerenzo's Mechanical Arm|r (Gerenzo Wrenchwhistle)
     .complete 1096,1
     .mob Gerenzo Wrenchwhistle
-    .isOnQuest 1096
-step
-    .goto Stonetalon Mountains,37.10,8.10
-    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
-    .accept 1057 >>Accept Reclaiming the Charred Vale
-    .target Keeper Albagorm
-step
-    .goto Stonetalon Mountains,40.75,52.57
-    >>Click |cRXP_PICK_Pocket Litter|r
-    .accept 79980 >>Accept Scramble
-    *Only if you have done Stepping Stones (79192, starts in The Barrens)
-    .isQuestTurnedIn 79192
-step
-    .goto Stonetalon Mountains,39.62,49.82
-    >>Click |cRXP_PICK_Mound of Dirt|r
-    .turnin 79980 >>Turn in Scramble
-    .isOnQuest 79980
-step
-    .goto Stonetalon Mountains,37.40,49.33
-    >>Kill |cRXP_ENEMY_Rogue Flame Spirit|r. Loot |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
-    .complete 1083,1
-    .mob Rogue Flame Spirit
-    .isOnQuest 1083
-step
-    .goto Stonetalon Mountains,30.80,61.32
-    >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
-    .complete 1057,2
-    .mob Bloodfury Ambusher
-step
-    .goto Stonetalon Mountains,32.84,64.18
-    >>Kill |cRXP_ENEMY_Bloodfury Harpy|r (Reclaiming the Charred Vale)
-    .complete 1057,1
-    .mob Bloodfury Harpy
-step
-    .goto Stonetalon Mountains,35.33,67.64
-    >>Kill |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
-    .complete 1057,4
-    .mob Bloodfury Roguefeather
-step
-    .goto Stonetalon Mountains,34.64,72.55
-    >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
-    *Retrieval for Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
-    .complete 1078,1
-    .mob Scorched Basilisk
-    .isOnQuest 1078
-step
-    .goto Stonetalon Mountains,36.98,69.00
-    >>Kill |cRXP_ENEMY_Bloodfury Slayer|r (Reclaiming the Charred Vale)
-    .complete 1057,3
-    .mob Bloodfury Slayer
-step
-    .goto Stonetalon Mountains,59.90,66.85
-    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
-    .turnin 1083 >>Turn in Enraged Spirits
-    .target Kaela Shadowspear
-    .isOnQuest 1083
-step
-    .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1096 >>Turn in Gerenzo Wrenchwhistle
-    .target Ziz Fizziks
     .isOnQuest 1096
 step
     .goto Stonetalon Mountains,48.68,39.86
@@ -287,19 +220,54 @@ step
 step
     .goto Stonetalon Mountains,37.10,8.10
     >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
-    .turnin 1057 >>Turn in Reclaiming the Charred Vale
-    .accept 1059 >>Accept Reclaiming the Charred Vale
+    .turnin -1056,1 >>Turn in Journey to Stonetalon Peak if you have it
+    .accept 1057 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
-    *Reclaiming the Charred Vale: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
 step
-    .goto Stonetalon Mountains,35.79,5.74
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
-    .turnin 86574 >>Turn in Stonetalon Supply Run
-    .target Innkeeper Faralia
+    .goto Stonetalon Mountains,30.80,61.32
+    >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
+    .complete 1057,2
+    .mob Bloodfury Ambusher
 step
-    .goto Ironforge,72.08,51.88,0
-    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
-    .xp 25
+    .goto Stonetalon Mountains,32.84,64.18
+    >>Kill |cRXP_ENEMY_Bloodfury Harpy|r (Reclaiming the Charred Vale)
+    .complete 1057,1
+    .mob Bloodfury Harpy
+step
+    .goto Stonetalon Mountains,35.33,67.64
+    >>Kill |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
+    .complete 1057,4
+    .mob Bloodfury Roguefeather
+step
+    .goto Stonetalon Mountains,32.64,73.51
+    >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
+    .complete 1083,1
+    .mob Burning Destroyer
+    .isOnQuest 1083
+step
+    .goto Stonetalon Mountains,34.64,72.55
+    >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
+    *Retrieval for Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
+    .complete 1078,1
+    .mob Scorched Basilisk
+    .isOnQuest 1078
+step
+    .goto Stonetalon Mountains,36.98,69.00
+    >>Kill |cRXP_ENEMY_Bloodfury Slayer|r (Reclaiming the Charred Vale)
+    .complete 1057,3
+    .mob Bloodfury Slayer
+step
+    .goto Stonetalon Mountains,58.99,62.60
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    .turnin 1096 >>Turn in Gerenzo Wrenchwhistle
+    .target Ziz Fizziks
+    .isOnQuest 1096
+step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .turnin 1083 >>Turn in Enraged Spirits
+    .target Kaela Shadowspear
+    .isOnQuest 1083
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
@@ -312,6 +280,50 @@ step
     .accept 1073 >>Accept Ineptitude + Chemicals = Fun
     .target Lomac Gearstrip
     .isQuestTurnedIn 1072
+step
+    .goto Stonetalon Mountains,28.38,12.29
+    >>Open |cRXP_PICK_Alliance Chest|r. Loot |cRXP_LOOT_Minor Mana Potion|r (Ineptitude + Chemicals = Fun)
+    *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Lomac Gearstrip in Ironforge
+    .complete 1073,1
+    .isOnQuest 1073
+step
+    .goto Stonetalon Mountains,35.79,5.74
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
+    .turnin 86574 >>Turn in Stonetalon Supply Run
+    .target Innkeeper Faralia
+step
+    .goto Stonetalon Mountains,37.10,8.10
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
+    .turnin 1057 >>Turn in Reclaiming the Charred Vale
+    .accept 1059 >>Accept Reclaiming the Charred Vale
+    .target Keeper Albagorm
+    *Reclaiming the Charred Vale: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
+step
+    .goto Stonetalon Mountains,40.75,52.57
+    >>Click |cRXP_PICK_Pocket Litter|r
+    .turnin -79192,1 >>Turn in Stepping Stones if you have it
+    .isOnQuest 79192
+step
+    .goto Stonetalon Mountains,40.75,52.57
+    >>Click |cRXP_PICK_Pocket Litter|r
+    .accept 79980 >>Accept Scramble
+    *Only if you have done Stepping Stones (79192, starts in The Barrens)
+    .isQuestTurnedIn 79192
+step
+    .goto Stonetalon Mountains,39.62,49.82
+    >>Click |cRXP_PICK_Mound of Dirt|r
+    .turnin 79980 >>Turn in Scramble
+    .isOnQuest 79980
+step
+    .goto Stonetalon Mountains,39.62,49.82,0
+    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
+    .xp 25
+step
+    .goto Stonetalon Mountains,39.62,49.82
+    >>Click |cRXP_PICK_Mound of Dirt|r
+    .accept 79974 >>Accept Wet Job
+    *Wet Job: keep it, you turn it in when you go to Carved Figurine in Loch Modan
+    .isQuestTurnedIn 79980
 step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
@@ -326,24 +338,12 @@ step
     *Castpipe's Task: keep it, you turn it in when you go to Master Mechanic Castpipe in Ironforge
     *Castpipe's Task: needed for quests in Gnomeregan
 step
-    .goto Stonetalon Mountains,35.02,68.87
-    >>Open |cRXP_PICK_Solid Chest|r. Loot |cRXP_LOOT_Minor Mana Potion|r (Ineptitude + Chemicals = Fun)
-    *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Lomac Gearstrip in Ironforge
-    .complete 1073,1
-    .isOnQuest 1073
-step
     .goto Stonetalon Mountains,32.80,63.45
     >>Kill |cRXP_ENEMY_Charred Ancient|r or |cRXP_ENEMY_Blackened Ancient|r. Loot |cRXP_LOOT_Corroded Shrapnel|r (Wounded Ancients)
     .complete 1084,1
     .mob Charred Ancient
     .mob Blackened Ancient
     .isOnQuest 1084
-step
-    .goto Stonetalon Mountains,39.62,49.82
-    >>Click |cRXP_PICK_Mound of Dirt|r
-    .accept 79974 >>Accept Wet Job
-    *Wet Job: keep it, you turn it in when you go to Carved Figurine in Loch Modan
-    .isQuestTurnedIn 79980
 step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r

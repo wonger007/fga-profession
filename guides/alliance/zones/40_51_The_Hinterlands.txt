@@ -8,7 +8,7 @@
 #next 50-60 Western Plaguelands (A)
 
 step
-    .goto The Hinterlands,17.60,50.40,0
+    .goto The Hinterlands,52.21,49.11,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Super Snapper FX: level 45, from Curgle Cranklehop in Tanaris
     *The Ancient Egg: level 47, from Yeh'kinya in Tanaris
@@ -33,6 +33,12 @@ step
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .accept 2988 >>Accept Witherbark Cages
+    .target Gryphon Master Talonaxe
+    *Witherbark Cages: needed for quests in Zul'Farrak
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin 1450 >>Turn in Gryphon Master Talonaxe
     .target Gryphon Master Talonaxe
     .isOnQuest 1450
@@ -43,19 +49,6 @@ step
     .target Gryphon Master Talonaxe
     *Rhapsody Shindigger: needed for quests in The Temple of Atal'Hakkar
     .isQuestTurnedIn 1450
-step
-    .goto The Hinterlands,9.75,44.47
-    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
-    .accept 2988 >>Accept Witherbark Cages
-    .target Gryphon Master Talonaxe
-    *Witherbark Cages: needed for quests in Zul'Farrak
-step
-    .goto The Hinterlands,14.16,43.62
-    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r
-    .turnin -3843,1 >>Turn in The Newest Member of the Family if you have it
-    .target Agnar Beastamer
-    .isOnQuest 3843
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
@@ -128,6 +121,12 @@ step
 step
     .goto The Hinterlands,14.16,43.62
     >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r
+    .turnin -3843,1 >>Turn in The Newest Member of the Family if you have it
+    .target Agnar Beastamer
+    .isOnQuest 3843
+step
+    .goto The Hinterlands,14.16,43.62
+    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r
     .accept 4297 >>Accept Food for Baby
     .target Agnar Beastamer
     *Only if you have done The Newest Member of the Family (3843, starts in Thousand Needles)
@@ -138,10 +137,29 @@ step
     .accept 2877 >>Accept Skulk Rock Clean-up
     .target Fraggar Thundermantle
 step
-    .goto The Hinterlands,17.60,50.40
-    >>Kill |cRXP_ENEMY_Trained Razorbeak|r or |cRXP_ENEMY_Mangy Silvermane|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
-    .mob Trained Razorbeak
-    .mob Mangy Silvermane
+    .goto Feralas,57.79,57.94
+    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,3
+    .mob Groddoc Ape
+    .isOnQuest 1452
+step
+    .goto Feralas,69.78,60.97
+    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,2
+    .mob Grizzled Ironfur Bear
+    .isOnQuest 1452
+step
+    .goto Tanaris,44.38,40.05
+    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,1
+    .mob Fire Roc
+    .isOnQuest 1452
+step
+    .goto The Hinterlands,52.21,49.11
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r, |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Green Sludge|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
+    .mob Razorbeak Skylord
+    .mob Savage Owlbeast
+    .mob Green Sludge
     .collect 8704,1,485
     .use 8704
     .accept 485 >>Accept Find OOX-09/HL!
@@ -228,27 +246,15 @@ step
     *Thadius Grimshade: keep it, you turn it in when you go to Thadius Grimshade in Blasted Lands
     *Thadius Grimshade: needed for quests in Zul'Farrak
 step
-    .goto Tanaris,44.38,40.05,0
+    .goto The Hinterlands,9.75,44.47,0
     >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
-    .goto Tanaris,44.38,40.05
-    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,1
-    .mob Fire Roc
-    .isOnQuest 1452
-step
-    .goto Feralas,69.78,60.97
-    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,2
-    .mob Grizzled Ironfur Bear
-    .isOnQuest 1452
-step
-    .goto Feralas,60.63,61.23
-    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,3
-    .mob Groddoc Ape
-    .isOnQuest 1452
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
+    .accept 86620 >>Accept Fledgling Rescue
+    .target Gryphon Master Talonaxe
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
@@ -256,11 +262,6 @@ step
     .target Gryphon Master Talonaxe
     *Only if you have done Return to the Hinterlands (2993, starts in Blasted Lands)
     .isQuestTurnedIn 2993
-step
-    .goto The Hinterlands,9.75,44.47
-    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .accept 86620 >>Accept Fledgling Rescue
-    .target Gryphon Master Talonaxe
 step
     .goto The Hinterlands,11.84,46.70
     >>Talk to |cRXP_FRIENDLY_Tove Redstone|r

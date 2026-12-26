@@ -7,15 +7,27 @@
 #displayname 1-13 Zephras Isle
 #next 10-32 The Barrens (H)
 
-step << Skyborne
-    .goto 2521,43.68,24.10
-    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r
-    .accept 92474 >>Accept Falling With Style << Skyborne
-    .target Myriaal Mistwake
-step << Skyborne
-    .goto 2521,42.82,23.35,0
-    >>Do what the quest log asks (Falling With Style)
-    .complete 92474,1
+step
+    .goto 2521,38.31,30.18
+    >>Talk to |cRXP_FRIENDLY_Hanaa Nightwind|r
+    .accept 92544 >>Accept Al'Aketh Thugs
+    .target Hanaa Nightwind
+step
+    .goto 2521,36.82,33.14
+    >>Kill |cRXP_ENEMY_Al'Aketh Brute|r (Al'Aketh Thugs)
+    >>Kill |cRXP_ENEMY_Al'Aketh Neophyte|r (Al'Aketh Thugs)
+    >>Go to |cRXP_PICK_Malduko Cloudcrush|r and do what the quest asks (Al'Aketh Thugs)
+    .complete 92544,1
+    .complete 92544,2
+    .complete 92544,3
+    .mob Al'Aketh Brute
+    .mob Al'Aketh Neophyte
+    .target Malduko Cloudcrush
+step
+    .goto 2521,38.31,30.18
+    >>Talk to |cRXP_FRIENDLY_Hanaa Nightwind|r
+    .turnin 92544 >>Turn in Al'Aketh Thugs
+    .target Hanaa Nightwind
 step
     .goto 2521,42.82,23.35
     >>Talk to |cRXP_FRIENDLY_Ailee Farheart|r
@@ -25,9 +37,8 @@ step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
     .turnin 92460 >>Turn in Coming of Age
-    .turnin 92474 >>Turn in Falling With Style << Skyborne
-    .accept 92461 >>Accept Harmony in Balance
     .accept 92464 >>Accept Elemental Unrest
+    .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
 step << Skyborne
     .goto 2521,42.61,24.38
@@ -46,6 +57,7 @@ step
     .complete 92461,1
     .complete 92462,1
     .mob Pesky Cirrusfly
+    .target Juvenile Vuldren
 step
     .goto 2521,47.25,21.98
     >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
@@ -71,57 +83,6 @@ step
     .accept 92469 >>Accept Return to Rorian
     .target Yala Windwatcher
 step
-    .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
-    .turnin 92469 >>Turn in Return to Rorian
-    .turnin 92461 >>Turn in Harmony in Balance
-    .target Rorian the Dayseeker
-step
-    .goto 2521,38.31,30.18
-    >>Talk to |cRXP_FRIENDLY_Hanaa Nightwind|r
-    .accept 92544 >>Accept Al'Aketh Thugs
-    .target Hanaa Nightwind
-step
-    .goto 2521,36.81,33.09
-    >>Kill |cRXP_ENEMY_Al'Aketh Neophyte|r (Al'Aketh Thugs)
-    >>Kill |cRXP_ENEMY_Al'Aketh Brute|r (Al'Aketh Thugs)
-    >>Go to |cRXP_PICK_Malduko Cloudcrush|r and do what the quest asks (Al'Aketh Thugs)
-    .complete 92544,2
-    .complete 92544,1
-    .complete 92544,3
-    .mob Al'Aketh Neophyte
-    .mob Al'Aketh Brute
-step
-    .goto 2521,38.31,30.18
-    >>Talk to |cRXP_FRIENDLY_Hanaa Nightwind|r
-    .turnin 92544 >>Turn in Al'Aketh Thugs
-    .target Hanaa Nightwind
-step << Skyborne
-    .goto 2521,42.61,24.38
-    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r
-    .turnin 92598 >>Turn in The Gift of Skysight << Skyborne
-    .target Ventaari Brightwish
-step
-    .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
-    .accept 93552 >>Accept Harvesting Windstones
-    .target Dalia the Collector
-step
-    .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
-    .turnin 92462 >>Turn in Infestation Investigation
-    .accept 92463 >>Accept The Cirrusfly Queen
-    .target Elatrell Featherlight
-step
-    .goto 2521,48.41,28.53
-    >>Kill |cRXP_ENEMY_Cirrusfly Queen|r (The Cirrusfly Queen)
-    .complete 92463,1
-    .mob Cirrusfly Queen
-step
-    .goto 2521,46.61,24.60
-    >>Open |cRXP_PICK_Raw Windstone|r. Loot |cRXP_LOOT_Windstone Cluster|r (Harvesting Windstones)
-    .complete 93552,1
-step
     .goto 2521,43.76,24.06
     >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r
     .accept 94414 >>Accept The Anchors of Zephras
@@ -136,184 +97,61 @@ step
     >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r
     .turnin 94414 >>Turn in The Anchors of Zephras
     .target Halaan Hawk-Eye
+step << Skyborne
+    .goto 2521,43.68,24.10
+    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r
+    .accept 92474 >>Accept Falling With Style << Skyborne
+    .target Myriaal Mistwake
+step << Skyborne
+    .goto 2521,43.44,24.79,0
+    >>Do what the quest log asks (Falling With Style)
+    .complete 92474,1
+step
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    .turnin 92462 >>Turn in Infestation Investigation
+    .accept 92463 >>Accept The Cirrusfly Queen
+    .target Elatrell Featherlight
+step << Skyborne
+    .goto 2521,42.61,24.38
+    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r
+    .turnin 92598 >>Turn in The Gift of Skysight << Skyborne
+    .target Ventaari Brightwish
+step
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    .turnin 92474 >>Turn in Falling With Style << Skyborne
+    .turnin 92469 >>Turn in Return to Rorian
+    .turnin 92461 >>Turn in Harmony in Balance
+    .target Rorian the Dayseeker
 step
     .goto 2521,43.37,23.98
     >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
-    .turnin 93552 >>Turn in Harvesting Windstones
+    .accept 93552 >>Accept Harvesting Windstones
     .target Dalia the Collector
+step
+    .goto 2521,46.61,24.60
+    >>Open |cRXP_PICK_Raw Windstone|r. Loot |cRXP_LOOT_Windstone Cluster|r (Harvesting Windstones)
+    .complete 93552,1
+step
+    .goto 2521,48.41,28.53
+    >>Kill |cRXP_ENEMY_Cirrusfly Queen|r (The Cirrusfly Queen)
+    .complete 92463,1
+    .mob Cirrusfly Queen
 step
     .goto 2521,43.44,24.79
     >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
     .turnin 92463 >>Turn in The Cirrusfly Queen
     .target Elatrell Featherlight
 step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
-    .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
-    .target Elegael Thornpaw
-    .isOnQuest 94493
+    .goto 2521,43.37,23.98
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
+    .turnin 93552 >>Turn in Harvesting Windstones
+    .target Dalia the Collector
 step
-    .goto 2521,45.67,45.50,0
+    .goto 2521,42.05,23.49,0
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
-step
-    .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
-    .accept 92514 >>Accept Welcome to Shen'dar Village
-    .target Constable Aonda
-step
-    .goto 2521,43.51,44.77
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r
-    .accept 92595 >>Accept The Windshapers
-    .target Illaya Amberwind
-step
-    .goto 2521,43.51,44.77
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r or do what the quest asks there (Welcome to Shen'dar Village)
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r again (The Windshapers)
-    .complete 92514,1
-    .complete 92595,1
-    .target Illaya Amberwind
-step
-    .goto 2521,43.51,44.77
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r
-    .turnin 92595 >>Turn in The Windshapers
-    .accept 94411 >>Accept Meddlesome Mages
-    .target Illaya Amberwind
-step
-    .goto 2521,43.01,43.23
-    >>Go to |cRXP_PICK_Coriella Calmbreeze|r and do what the quest asks (Welcome to Shen'dar Village)
-    .complete 92514,2
-step
-    .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin 92514 >>Turn in Welcome to Shen'dar Village
-    .accept 92517 >>Accept The Criminal Element
-    .target Constable Aonda
-step
-    .goto 2521,44.46,44.96
-    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
-    .accept 92516 >>Accept Hippogryph Harassment
-    .accept 93319 >>Accept Pilfered Windstones
-    .target Teeri Wellwind
-step
-    .goto 2521,44.68,44.52
-    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
-    .accept 92515 >>Accept The Problem With Prideclaws
-    .target Indari Sunseam
-step
-    .goto 2521,44.88,44.18
-    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
-    .accept 93951 >>Accept A Little Beauty
-    .target Taleen Shimmerthread
-step
-    .goto 2521,46.10,39.39
-    >>Kill |cRXP_ENEMY_High Order Apprentice|r (Meddlesome Mages)
-    .complete 94411,1
-    .mob High Order Apprentice
-step
-    .goto 2521,50.62,34.27
-    >>Kill |cRXP_ENEMY_"Badwind" Bennic|r (The Criminal Element)
-    .complete 92517,2
-    .mob "Badwind" Bennic
-step
-    .goto 2521,48.82,37.33
-    >>Kill |cRXP_ENEMY_Highlands Bandit|r (The Criminal Element)
-    >>Kill |cRXP_ENEMY_Highlands Bandit|r or |cRXP_ENEMY_"Badwind" Bennic|r. Loot |cRXP_LOOT_Pilfered Windstone|r (Pilfered Windstones)
-    .complete 92517,1
-    .complete 93319,1
-    .mob Highlands Bandit
-    .mob "Badwind" Bennic
-step
-    .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin 92517 >>Turn in The Criminal Element
-    .accept 93036 >>Accept Infiltrating the Cult
-    .target Constable Aonda
-step
-    .goto 2521,44.88,45.53
-    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r
-    .turnin 93036 >>Turn in Infiltrating the Cult
-    .accept 92529 >>Accept Falaath Village
-    .target Sania Silverstream
-step
-    .goto 2521,43.51,44.77
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r
-    .turnin 94411 >>Turn in Meddlesome Mages
-    .target Illaya Amberwind
-step
-    .goto 2521,43.38,45.81
-    >>Click |cRXP_PICK_Bounty Available: Vulgara the Insatiable!|r
-    .accept 93318 >>Accept WANTED: Vulgara the Insatiable
-step
-    .goto 2521,39.96,44.69
-    >>Kill |cRXP_ENEMY_Prideclaw|r. Loot |cRXP_LOOT_Prideclaw Pelt|r (The Problem With Prideclaws)
-    .complete 92515,1
-    .mob Prideclaw
-step
-    .goto 2521,33.04,54.63
-    >>Kill |cRXP_ENEMY_Hippogryph Matriarch|r (Hippogryph Harassment)
-    .complete 92516,3
-    .mob Hippogryph Matriarch
-step
-    .goto 2521,35.62,53.65
-    >>Kill |cRXP_ENEMY_Hippogryph Protector|r (Hippogryph Harassment)
-    >>Open |cRXP_PICK_Hippogryph Down|r. Loot |cRXP_LOOT_Hippogryph Down|r (A Little Beauty)
-    .complete 92516,2
-    .complete 93951,1
-    .mob Hippogryph Protector
-step
-    .goto 2521,38.27,52.51
-    >>Kill |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
-    .complete 92516,1
-    .mob Hippogryph Youth
-step
-    .goto 2521,42.66,52.80
-    >>Kill |cRXP_ENEMY_Vulgara the Insatiable|r (elite, bring help). Loot |cRXP_LOOT_Vulgara's Head|r (WANTED: Vulgara the Insatiable)
-    .complete 93318,1
-    .mob Vulgara the Insatiable
-step
-    .goto 2521,46.89,56.23
-    >>Talk to |cRXP_FRIENDLY_Missionary Jasaan|r
-    .turnin 92529 >>Turn in Falaath Village
-    .accept 92528 >>Accept Among the Faithful
-    .target Missionary Jasaan
-step
-    .goto 2521,48.84,53.93
-    >>Go to |cRXP_PICK_Wardrobe|r and do what the quest asks (Among the Faithful)
-    .complete 92528,1
-step
-    .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin 92528 >>Turn in Among the Faithful
-    .accept 92550 >>Accept Havoc in the Highlands
-    .accept 93926 >>Accept The Western Watch
-    .target Constable Aonda
-step
-    .goto 2521,45.24,45.18
-    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
-    .turnin 93318 >>Turn in WANTED: Vulgara the Insatiable
-    .accept 92551 >>Accept Stolen Supplies
-    .target Danarii Bellowveil
-step
-    .goto 2521,44.88,44.18
-    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
-    .turnin 93951 >>Turn in A Little Beauty
-    .target Taleen Shimmerthread
-step
-    .goto 2521,44.68,44.52
-    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
-    .turnin 92515 >>Turn in The Problem With Prideclaws
-    .target Indari Sunseam
-step
-    .goto 2521,43.85,43.84
-    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
-    .accept 92553 >>Accept Restocking the Larders
-    .target Zerril Softbreeze
-step
-    .goto 2521,42.87,39.15
-    >>Kill |cRXP_ENEMY_Galestrider|r. Loot |cRXP_LOOT_Strider Meat|r (Restocking the Larders)
-    .complete 92553,2
-    .mob Galestrider
 step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
@@ -355,21 +193,148 @@ step
     .turnin 92473 >>Turn in Aggressive Encroachment
     .target Valreaa Valewind
 step
-    .goto 2521,42.54,40.08
-    >>Kill |cRXP_ENEMY_Galestrider|r. Loot |cRXP_LOOT_Small Egg|r (Restocking the Larders)
-    .complete 92553,1
-    .mob Galestrider
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92472 >>Turn in The Next Step
+    .accept 92514 >>Accept Welcome to Shen'dar Village
+    .target Constable Aonda
 step
-    .goto 2521,43.85,43.84
-    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
-    .turnin 92553 >>Turn in Restocking the Larders
-    .target Zerril Softbreeze
+    .goto 2521,43.51,44.77
+    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r
+    .accept 92595 >>Accept The Windshapers
+    .target Illaya Amberwind
+step
+    .goto 2521,43.51,44.77
+    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r again (The Windshapers)
+    .complete 92595,1
+    .target Illaya Amberwind
+step
+    .goto 2521,43.51,44.77
+    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r
+    .turnin 92595 >>Turn in The Windshapers
+    .accept 94411 >>Accept Meddlesome Mages
+    .target Illaya Amberwind
+step
+    .goto 2521,43.51,44.77
+    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r or do what the quest asks there (Welcome to Shen'dar Village)
+    >>Go to |cRXP_PICK_Coriella Calmbreeze|r and do what the quest asks (Welcome to Shen'dar Village)
+    .complete 92514,1
+    .complete 92514,2
+    .target Illaya Amberwind
+    .target Coriella Calmbreeze
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92514 >>Turn in Welcome to Shen'dar Village
+    .accept 92517 >>Accept The Criminal Element
+    .target Constable Aonda
+step
+    .goto 2521,44.88,44.18
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
+    .accept 93951 >>Accept A Little Beauty
+    .target Taleen Shimmerthread
+step
+    .goto 2521,44.68,44.52
+    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
+    .accept 92515 >>Accept The Problem With Prideclaws
+    .target Indari Sunseam
 step
     .goto 2521,44.46,44.96
     >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
-    .turnin 93319 >>Turn in Pilfered Windstones
-    .turnin 92516 >>Turn in Hippogryph Harassment
+    .accept 93319 >>Accept Pilfered Windstones
+    .accept 92516 >>Accept Hippogryph Harassment
     .target Teeri Wellwind
+step
+    .goto 2521,43.85,43.84
+    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
+    .accept 92553 >>Accept Restocking the Larders
+    .target Zerril Softbreeze
+step
+    .goto 2521,42.54,40.08
+    >>Kill |cRXP_ENEMY_Galestrider|r. Loot |cRXP_LOOT_Strider Meat|r (Restocking the Larders)
+    >>Kill |cRXP_ENEMY_Galestrider|r. Loot |cRXP_LOOT_Small Egg|r (Restocking the Larders)
+    .complete 92553,2
+    .complete 92553,1
+    .mob Galestrider
+step
+    .goto 2521,46.10,39.39
+    >>Kill |cRXP_ENEMY_High Order Apprentice|r (Meddlesome Mages)
+    .complete 94411,1
+    .mob High Order Apprentice
+step
+    .goto 2521,50.62,34.27
+    >>Kill |cRXP_ENEMY_"Badwind" Bennic|r (The Criminal Element)
+    .complete 92517,2
+    .mob "Badwind" Bennic
+step
+    .goto 2521,48.82,37.33
+    >>Kill |cRXP_ENEMY_Highlands Bandit|r or |cRXP_ENEMY_"Badwind" Bennic|r. Loot |cRXP_LOOT_Pilfered Windstone|r (Pilfered Windstones)
+    >>Kill |cRXP_ENEMY_Highlands Bandit|r (The Criminal Element)
+    .complete 93319,1
+    .complete 92517,1
+    .mob Highlands Bandit
+    .mob "Badwind" Bennic
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92517 >>Turn in The Criminal Element
+    .accept 93036 >>Accept Infiltrating the Cult
+    .target Constable Aonda
+step
+    .goto 2521,44.88,45.53
+    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r
+    .turnin 93036 >>Turn in Infiltrating the Cult
+    .accept 92529 >>Accept Falaath Village
+    .target Sania Silverstream
+step
+    .goto 2521,43.38,45.81
+    >>Click |cRXP_PICK_Bounty Available: Vulgara the Insatiable!|r
+    .accept 93318 >>Accept WANTED: Vulgara the Insatiable
+step
+    .goto 2521,42.66,52.80
+    >>Kill |cRXP_ENEMY_Vulgara the Insatiable|r (elite, bring help). Loot |cRXP_LOOT_Vulgara's Head|r (WANTED: Vulgara the Insatiable)
+    .complete 93318,1
+    .mob Vulgara the Insatiable
+step
+    .goto 2521,46.89,56.23
+    >>Talk to |cRXP_FRIENDLY_Missionary Jasaan|r
+    .turnin 92529 >>Turn in Falaath Village
+    .accept 92528 >>Accept Among the Faithful
+    .target Missionary Jasaan
+step
+    .goto 2521,48.84,53.93
+    >>Go to |cRXP_PICK_Wardrobe|r and do what the quest asks (Among the Faithful)
+    .complete 92528,1
+    .target Wardrobe
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92528 >>Turn in Among the Faithful
+    .accept 92550 >>Accept Havoc in the Highlands
+    .accept 93926 >>Accept The Western Watch
+    .target Constable Aonda
+step
+    .goto 2521,45.24,45.18
+    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
+    .turnin 93318 >>Turn in WANTED: Vulgara the Insatiable
+    .accept 92551 >>Accept Stolen Supplies
+    .target Danarii Bellowveil
+step
+    .goto 2521,49.02,53.82
+    >>Kill |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
+    >>Go to |cRXP_PICK_Living Lightning|r and do what the quest asks (Havoc in the Highlands)
+    >>Open |cRXP_PICK_Supply Cache|r. Loot |cRXP_LOOT_Stolen Shen'dar Supplies|r (Stolen Supplies)
+    *Havoc in the Highlands has more parts after this
+    .complete 92551,1
+    .mob Al'Aketh Stormcaller
+    .target Living Lightning
+step
+    .goto 2521,50.39,56.96
+    >>Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
+    .complete 92550,1
+    .complete 92550,2
+    .complete 92550,3
+    .mob Commander Cyclas
 step
     .goto 2521,42.34,61.98
     >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r again (The Western Watch)
@@ -391,21 +356,55 @@ step
     .complete 93927,2
     .complete 93927,3
     .complete 93927,4
+    .target Skypriest Aanders
 step
-    .goto 2521,50.39,56.96
-    >>Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
-    >>Open |cRXP_PICK_Supply Cache|r. Loot |cRXP_LOOT_Stolen Shen'dar Supplies|r (Stolen Supplies)
-    *Havoc in the Highlands has more parts after this
-    .complete 92551,1
-    .mob Commander Cyclas
+    .goto 2521,33.04,54.63
+    >>Kill |cRXP_ENEMY_Hippogryph Matriarch|r (Hippogryph Harassment)
+    .complete 92516,3
+    .mob Hippogryph Matriarch
 step
-    .goto 2521,48.93,53.97
-    >>Go to |cRXP_PICK_Living Lightning|r and do what the quest asks (Havoc in the Highlands)
-    >>Kill |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
-    .complete 92550,1
-    .complete 92550,2
-    .complete 92550,3
-    .mob Al'Aketh Stormcaller
+    .goto 2521,35.62,53.65
+    >>Kill |cRXP_ENEMY_Hippogryph Protector|r (Hippogryph Harassment)
+    >>Open |cRXP_PICK_Hippogryph Down|r. Loot |cRXP_LOOT_Hippogryph Down|r (A Little Beauty)
+    .complete 92516,2
+    .complete 93951,1
+    .mob Hippogryph Protector
+step
+    .goto 2521,38.27,52.51
+    >>Kill |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
+    .complete 92516,1
+    .mob Hippogryph Youth
+step
+    .goto 2521,39.96,44.69
+    >>Kill |cRXP_ENEMY_Prideclaw|r. Loot |cRXP_LOOT_Prideclaw Pelt|r (The Problem With Prideclaws)
+    .complete 92515,1
+    .mob Prideclaw
+step
+    .goto 2521,43.51,44.77
+    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r
+    .turnin 94411 >>Turn in Meddlesome Mages
+    .target Illaya Amberwind
+step
+    .goto 2521,43.85,43.84
+    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
+    .turnin 92553 >>Turn in Restocking the Larders
+    .target Zerril Softbreeze
+step
+    .goto 2521,44.46,44.96
+    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
+    .turnin 93319 >>Turn in Pilfered Windstones
+    .turnin 92516 >>Turn in Hippogryph Harassment
+    .target Teeri Wellwind
+step
+    .goto 2521,44.68,44.52
+    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
+    .turnin 92515 >>Turn in The Problem With Prideclaws
+    .target Indari Sunseam
+step
+    .goto 2521,44.88,44.18
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
+    .turnin 93951 >>Turn in A Little Beauty
+    .target Taleen Shimmerthread
 step
     .goto 2521,45.24,45.18
     >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
@@ -414,9 +413,8 @@ step
 step
     .goto 2521,45.67,45.50
     >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin 92550 >>Turn in Havoc in the Highlands
-    .turnin 92472 >>Turn in The Next Step
     .turnin 93927 >>Turn in A Last Request
+    .turnin 92550 >>Turn in Havoc in the Highlands
     .accept 92579 >>Accept To Valanaar
     .accept 93948 >>Accept Deliver the Signet
     .target Constable Aonda
@@ -451,6 +449,7 @@ step
     .goto 2521,61.98,75.82
     >>Go to |cRXP_PICK_Skyhopper|r and do what the quest asks (Bugged)
     .complete 93949,1
+    .target Skyhopper
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
@@ -538,8 +537,8 @@ step
     >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
     .turnin 92698 >>Turn in What Is My Purpose?
     .turnin 92682 >>Turn in Make Yourself Useful
-    .turnin 92683 >>Turn in Flutterfly Dust
     .turnin 92684 >>Turn in Ornery Ornery Galestriders
+    .turnin 92683 >>Turn in Flutterfly Dust
     .accept 92685 >>Accept The Hills Have Eyes
     .target Aamelia Windfield
 step
@@ -653,19 +652,19 @@ step
 step
     .goto 2521,65.75,66.93
     >>Kill |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
-    >>Kill |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
     >>Kill |cRXP_ENEMY_Al'Aketh Brawler|r, |cRXP_ENEMY_Al'Aketh Healer|r or |cRXP_ENEMY_Commander Belguilos|r (Breaking the Breaker)
+    >>Kill |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
     .complete 92642,1
-    .complete 92642,2
     .complete 92645,1
+    .complete 92642,2
     .mob Al'Aketh Healer
     .mob Al'Aketh Brawler
     .mob Commander Belguilos
 step
     .goto 2521,69.65,67.07
     >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
-    .turnin 92642 >>Turn in Disrupting Logistics
     .turnin 92645 >>Turn in Breaking the Breaker
+    .turnin 92642 >>Turn in Disrupting Logistics
     .accept 92880 >>Accept Return to Valanaar
     .target Yorana Windyreed
 step
@@ -723,23 +722,26 @@ step
     .goto 2521,61.76,39.13
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
     .turnin 94484 >>Turn in Unnerving Silence
+    .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
     .accept 94485 >>Accept Tears of the Lady
     .accept 94486 >>Accept Feathers for Binding
     .accept 94487 >>Accept Unwanted and Unworthy
     .target Elegael Thornpaw
-step
-    .goto 2521,60.72,38.73
-    >>Open |cRXP_PICK_Lady's Tear Moss|r. Loot |cRXP_LOOT_Lady's Tear Moss|r (Tears of the Lady)
-    >>Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
-    .complete 94485,1
-    .complete 94486,1
-    .mob Shadowgale Shriekling
 step
     .goto 2521,63.00,37.30
     >>Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
     .complete 94487,1
     .mob Al'Aketh Stormchaser
     .mob Al'Aketh Footsoldier
+step
+    .goto 2521,60.72,38.73
+    >>Open |cRXP_PICK_Lady's Tear Moss|r. Loot |cRXP_LOOT_Lady's Tear Moss|r (Tears of the Lady)
+    .complete 94485,1
+step
+    .goto 2521,57.08,39.59
+    >>Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
+    .complete 94486,1
+    .mob Shadowgale Shriekling
 step
     .goto 2521,61.76,39.13
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
@@ -750,6 +752,16 @@ step
     .accept 94489 >>Accept The Wounds of Betrayal
     .target Elegael Thornpaw
 step
+    .goto 2521,63.81,36.01
+    >>Talk to |cRXP_FRIENDLY_Vayn Moongaze|r
+    .accept 93165 >>Accept Mercy Falls on Deaf Ears
+    .target Vayn Moongaze
+step
+    .goto 2521,64.48,34.74
+    >>Go to |cRXP_PICK_Jorel Windsinger|r and do what the quest asks (The Wounds of Betrayal)
+    +The Wounds of Betrayal: part 2 done
+    .target Jorel Windsinger
+step
     .goto 2521,65.53,36.32
     >>Kill |cRXP_ENEMY_Commander Haalien|r until you get |cRXP_LOOT_Ripped Missive|r, then use it to start the quest
     .mob Commander Haalien
@@ -759,15 +771,8 @@ step
 step
     .goto 2521,65.53,36.32
     >>Kill |cRXP_ENEMY_Commander Haalien|r. Loot |cRXP_LOOT_Commander Haalien's Severed Head|r (The Ties That Bind)
-    >>Go to |cRXP_PICK_Jorel Windsinger|r and do what the quest asks (The Wounds of Betrayal)
-    *The Wounds of Betrayal has more parts after this
     .complete 94488,1
     .mob Commander Haalien
-step
-    .goto 2521,63.81,36.01
-    >>Talk to |cRXP_FRIENDLY_Vayn Moongaze|r
-    .accept 93165 >>Accept Mercy Falls on Deaf Ears
-    .target Vayn Moongaze
 step
     .goto 2521,61.76,39.13
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
@@ -802,7 +807,7 @@ step
     .turnin 93172 >>Turn in Free the Hollows
     .target Strange Hermit
 step
-    .goto 2521,62.27,51.10
+    .goto 2521,61.85,49.58
     >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
     >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
     .complete 93740,1
@@ -892,16 +897,16 @@ step
 step
     .goto 2521,61.70,50.05
     >>Kill |cRXP_ENEMY_Al'Aketh Spiritcaller|r (Making Our Move)
-    >>Kill |cRXP_ENEMY_Al'Aketh Blademaster|r (Making Our Move)
     >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r (Making Our Move)
+    >>Kill |cRXP_ENEMY_Al'Aketh Blademaster|r (Making Our Move)
     >>Talk to |cRXP_FRIENDLY_Hyusaa Quickbreeze|r again (Making Our Move)
     .complete 92947,2
-    .complete 92947,3
     .complete 92947,1
+    .complete 92947,3
     .complete 92947,4
     .mob Al'Aketh Spiritcaller
-    .mob Al'Aketh Blademaster
     .mob Al'Aketh Guardian
+    .mob Al'Aketh Blademaster
     .target Hyusaa Quickbreeze
 step
     .goto 2521,63.79,50.54

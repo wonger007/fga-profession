@@ -22,9 +22,9 @@ step
     .target Archmage Lan'dalock
 step
     .goto Dustwallow Marsh,66.21,45.08
-    >>Kill |cRXP_ENEMY_Sully McCleary|r (Our Man in Theramore)
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r again (Our Man in Theramore)
     .complete 95194,1
-    .mob Sully McCleary
+    .target Sully McCleary
 step
     .goto Dustwallow Marsh,66.21,45.08
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
@@ -47,6 +47,7 @@ step
     >>Go to |cRXP_PICK_Theramore Guard|r and do what the quest asks (The Return of the King?)
     .complete 95198,1
     .use 269000
+    .target Theramore Guard
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
@@ -65,11 +66,11 @@ step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Blazeroar|r (The Secret Prison)
-    >>Kill |cRXP_ENEMY_Mason Connery|r (The Secret Prison)
+    >>Talk to |cRXP_FRIENDLY_Mason Connery|r or do what the quest asks there (The Secret Prison)
     .complete 95262,1
     .complete 95262,2
     .mob Blazeroar
-    .mob Mason Connery
+    .target Mason Connery
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r

@@ -44,18 +44,14 @@ step
     .accept 3442 >>Accept The Flawless Flame
     .target Velarok Windblade
 step
-    .goto Searing Gorge,35.30,39.79
-    >>Kill |cRXP_ENEMY_Magma Elemental|r, |cRXP_ENEMY_Blazing Elemental|r or |cRXP_ENEMY_Inferno Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    .goto Searing Gorge,52.24,50.37
+    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
     .complete 3442,1
+    .complete 3442,2
     .mob Magma Elemental
     .mob Blazing Elemental
-    .mob Inferno Elemental
-step
-    .goto Searing Gorge,45.80,41.61
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
-    .complete 3442,2
     .mob Heavy War Golem
-    .mob Magma Elemental
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -155,10 +151,18 @@ step
     .accept 4182 >>Accept Dragonkin Menace
     .target Helendis Riverhorn
 step
-    .goto Burning Steppes,91.86,38.48
-    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    .complete 4182,1
-    .mob Black Broodling
+    .goto Burning Steppes,88.93,37.64
+    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,3
+    .mob Black Wyrmkin
+step
+    .goto Burning Steppes,84.90,28.47
+    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
+    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,4
+    .complete 4182,2
+    .mob Black Drake
+    .mob Black Dragonspawn
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
@@ -171,6 +175,7 @@ step
     .complete 4022,1
     .complete 4022,2
     .mob Frenzied Black Drake
+    .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
@@ -178,18 +183,10 @@ step
     .accept 4024 >>Accept A Taste of Flame
     .target Cyrus Therepentous
 step
-    .goto Burning Steppes,85.41,27.20
-    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
-    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,2
-    .complete 4182,4
-    .mob Black Dragonspawn
-    .mob Black Drake
-step
-    .goto Burning Steppes,88.93,37.64
-    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,3
-    .mob Black Wyrmkin
+    .goto Burning Steppes,91.86,38.48
+    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
+    .complete 4182,1
+    .mob Black Broodling
 step
     .goto Burning Steppes,85.82,68.95
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
@@ -260,10 +257,6 @@ step
     .accept 4286 >>Accept The Good Stuff
     .target Oralius
 step
-    .goto Burning Steppes,69.88,38.12
-    >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
-    .complete 3701,1
-step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
     .accept 4123 >>Accept The Heart of the Mountain
@@ -273,6 +266,10 @@ step
     >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
     .complete 4224,1
     .target Ragged John
+step
+    .goto Burning Steppes,69.88,38.12
+    >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
+    .complete 3701,1
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -300,10 +297,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
     .accept 4201 >>Accept The Love Potion
     .target Mistress Nagmara
-step
-    .goto Searing Gorge,34.80,85.30,0
-    >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
-    .complete 4201,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -370,20 +363,34 @@ step
     .accept 4361 >>Accept The Bearer of Bad News
     .target Kharan Mighthammer
 step
-    .goto Dun Morogh,46.83,52.36
-    >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r
-    .turnin 4126 >>Turn in Hurley Blackbreath
-    .target Ragnar Thunderbrew
+    .goto Burning Steppes,65.15,23.91,0
+    >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
+    .complete 4201,1
 step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 4361 >>Turn in The Bearer of Bad News
-    .accept 4362 >>Accept The Fate of the Kingdom
-    .target King Magni Bronzebeard
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .turnin 4123 >>Turn in The Heart of the Mountain
+    .target Maxwort Uberglint
 step
-    .goto Un'Goro Crater,31.96,49.63
-    >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r (The Love Potion)
-    .complete 4201,3
+    .goto Burning Steppes,66.06,21.95
+    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
+    .turnin 4136 >>Turn in Ribbly Screwspigot
+    .target Yuka Screwspigot
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin 4024 >>Turn in A Taste of Flame
+    .target Cyrus Therepentous
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 4242 >>Turn in Abandoned Hope
+    .target Marshal Maxwell
+step
+    .goto Burning Steppes,85.41,70.06
+    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
+    .turnin 4263 >>Turn in Incendius!
+    .target Jalinda Sprig
 step
     .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
@@ -392,30 +399,20 @@ step
     .mob Cliff Breaker
     .mob Cliff Walker
 step
-    .goto Burning Steppes,85.41,70.06
-    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .turnin 4263 >>Turn in Incendius!
-    .target Jalinda Sprig
+    .goto Un'Goro Crater,31.96,49.63
+    >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r (The Love Potion)
+    .complete 4201,3
 step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4242 >>Turn in Abandoned Hope
-    .target Marshal Maxwell
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin 4361 >>Turn in The Bearer of Bad News
+    .accept 4362 >>Accept The Fate of the Kingdom
+    .target King Magni Bronzebeard
 step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4024 >>Turn in A Taste of Flame
-    .target Cyrus Therepentous
-step
-    .goto Burning Steppes,66.06,21.95
-    >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .turnin 4136 >>Turn in Ribbly Screwspigot
-    .target Yuka Screwspigot
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .turnin 4123 >>Turn in The Heart of the Mountain
-    .target Maxwort Uberglint
+    .goto Dun Morogh,46.83,52.36
+    >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r
+    .turnin 4126 >>Turn in Hurley Blackbreath
+    .target Ragnar Thunderbrew
 step
     .goto Searing Gorge,34.80,85.30
     >>Kill |cRXP_ENEMY_Overmaster Pyron|r until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
@@ -426,12 +423,6 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)
-    .complete 4362,1
-    .mob Emperor Dagran Thaurissan
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
     .turnin 4201 >>Turn in The Love Potion
     .target Mistress Nagmara
@@ -442,13 +433,6 @@ step
     .turnin 4264 >>Turn in A Crumpled Up Note
     .accept 4282 >>Accept A Shred of Hope
     .target Marshal Windsor
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
-    .turnin 4362 >>Turn in The Fate of the Kingdom
-    .accept 4363 >>Accept The Princess's Surprise
-    .target Princess Moira Bronzebeard
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -469,7 +453,17 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Jail Break! (Jail Break!)
+    >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)
     .complete 4322,1
+    .complete 4362,1
+    .mob Emperor Dagran Thaurissan
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
+    .turnin 4362 >>Turn in The Fate of the Kingdom
+    .accept 4363 >>Accept The Princess's Surprise
+    .target Princess Moira Bronzebeard
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r

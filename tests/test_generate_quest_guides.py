@@ -51,12 +51,20 @@ NPCS = {
     8: npc("Horde Giver", WESTFALL, (50, 51), side="H"),
     20: npc("Boar in the Wild", WESTFALL, (52, 50), side="AH") | {"factionID": 189},
     21: npc("Vendor Far Off", 141, (50, 50), side="A"),
+    23: npc("New Friend", WESTFALL, (50, 50)) | {"questEnds": table(10)},
+    24: npc("Credit", WESTFALL, (60, 60)),
+    25: npc("Talking Boss", WESTFALL, (60, 60), side="AH") | {"factionID": 15, "npcFlags": 1, "rank": 1},
+    26: npc("Wolf", WESTFALL, (56, 50)),
+    28: npc("Kit Vendor", 16, (50, 50), side="AH"),
+    27: npc("Azshara Elf", 16, (50, 50)),
     22: npc("Guard in Orgrimmar", 1637, (50, 50), side="AH"),
 }
 ITEMS = {
     1: {"name": "Tube", "class": 7, "vendors": table(21)},
     2: {"name": "Heart", "npcDrops": table(4, 21), "objectDrops": table(1)},
     3: {"name": "Token", "npcDrops": table(1)},
+    4: {"name": "Kit", "class": 12, "vendors": table(28), "npcDrops": table(28)},
+    5: {"name": "Potion", "class": 0, "requiredLevel": 15},
 }
 OBJECTS = {1: npc("Far Chest", 141, (50, 50))}
 
@@ -141,6 +149,44 @@ class Zones(unittest.TestCase):
             if ".accept 10 " in step or ".turnin 10 " in step:
                 self.assertNotIn(".isOnQuest", step)
 
+    def test_sides_the_data_leaves_out(self):
+        out = zone({
+            10: quest("Friend", 1, kill=[23]), 11: quest("Marker", 1, kill=[24]), 12: quest("Boss", 1, kill=[25]),
+        })
+        self.assertNotIn("ENEMY_New Friend", out)
+        self.assertNotIn("Credit", out)
+        self.assertIn("Kill |cRXP_ENEMY_Talking Boss|r", out)
+
+    def test_items_without_a_source_nearby(self):
+        out = zone({
+            10: quest("Testing", 1, **wants(4)), 11: quest("Brew", 1, **wants(5)),
+            12: quest("Given", 1, **wants(4), sourceItemId=4),
+        })
+        self.assertNotIn(".goto Azshara", out)
+        self.assertIn("Get |cRXP_LOOT_Kit|r. Check the quest log for where", out)
+        self.assertIn("Bring |cRXP_LOOT_Potion|r", out)
+        self.assertIn("You already carry |cRXP_LOOT_Kit|r", out)
+
+    def test_items_to_bring_cause_no_detour(self):
+        out = zone({
+            10: quest("Tubes", 2, **wants(1)), 11: quest("Wolves", 1, kill=[3]), 12: quest("Boars", 2, kill=[4]),
+        })
+        self.assertLess(out.rindex("Far Giver"), out.index("Near Giver"), out)
+
+    def test_same_mobs_in_one_go(self):
+        out = zone({10: quest("Wolves", 1, kill=[3]), 11: quest("More Wolves", 1, kill=[26])})
+        self.assertIn(".complete 10,1\n.complete 11,1", out)
+
+    def test_leaves_all_of_a_dungeon_quest_to_the_dungeon_guide(self):
+        out = zone({10: quest("Both Places", 1, kill=[3, 5]), 11: quest("Next", 1, preQuestSingle=table(10))})
+        self.assertNotIn(".complete 10", out)
+
+    def test_turn_ins_brought_along_fit_the_zones_level(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        quests = {10: quest("Wolves", 1, kill=[3]), 11: quest("Late", 9, taker=1, requiredLevel=50, questLevel=52)}
+        w = world(quests)
+        self.assertNotIn("turnin -11", text(*gen.zone_guide(w, WESTFALL, {10})))
+
     def test_contradicting_prerequisites_still_give_a_route(self):
         out = zone({10: quest("A", 1, preQuestSingle=table(11)), 11: quest("B", 2, preQuestSingle=table(10))})
         self.assertEqual(len(re.findall(r"\.accept", out)), 2, out)
@@ -176,6 +222,11 @@ class Dungeons(unittest.TestCase):
         NPCS[9] = npc("Digger", WESTFALL, (42.5, 71.5))
         out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig", 7, kill=[9])})
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
+
+    def test_leaves_out_quests_that_never_go_there(self):
+        elsewhere = quest("Elves", 1, kill=[27], zoneOrSort=DEADMINES)
+        w = world({10: quest("Boss Hunt", 1, kill=[5], zoneOrSort=DEADMINES), 11: elsewhere})
+        self.assertEqual(gen.dungeon_quests(w, DEADMINES), {10})
 
     def test_items_to_bring_cost_no_extra_run(self):
         out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Suit", 7, **wants(1), zoneOrSort=DEADMINES)})

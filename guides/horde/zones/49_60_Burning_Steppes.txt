@@ -34,12 +34,6 @@ step
     *Stonewrought Design: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete 81953,1
 step
-    .goto Burning Steppes,53.00,24.40
-    >>Talk to |cRXP_FRIENDLY_Red Bag|r
-    .turnin -84146,1 >>Turn in Red Bag Blues if you have it
-    .target Red Bag
-    .isOnQuest 84146
-step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
     .accept 4296 >>Accept Tablet of the Seven
@@ -47,7 +41,6 @@ step
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .turnin -4810,1 >>Turn in Return to Tinkee if you have it
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
     *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
@@ -59,13 +52,7 @@ step
     .target Yuka Screwspigot
     *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin -4023,1 >>Turn in A Taste of Flame if you have it
-    .target Cyrus Therepentous
-    .isOnQuest 4023
-step
-    .goto Burning Steppes,91.86,38.48
+    .goto Burning Steppes,81.01,28.20
     >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r (Broodling Essence)
     .complete 4726,1
 step
@@ -103,9 +90,22 @@ step
     .turnin 4726 >>Turn in Broodling Essence
     .target Tinkee Steamboil
 step
-    .goto Burning Steppes,40.20,34.24,0
+    .goto Burning Steppes,65.24,24.00,0
     >>|cRXP_WARN_The next quests are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .accept 4808 >>Accept Felnok Steelspring
+    .target Tinkee Steamboil
+    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
+    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
+step
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    .accept 4123 >>Accept The Heart of the Mountain
+    .target Maxwort Uberglint
+    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,40.20,34.24
     >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
@@ -136,19 +136,6 @@ step
     .mob Greater Obsidian Elemental
     .isOnQuest 4061
 step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
-    .accept 4123 >>Accept The Heart of the Mountain
-    .target Maxwort Uberglint
-    *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .accept 4808 >>Accept Felnok Steelspring
-    .target Tinkee Steamboil
-    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
-    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
-step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .accept 4022 >>Accept A Taste of Flame
@@ -158,11 +145,18 @@ step
     .isQuestTurnedIn 3481
 step
     .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin -4023,1 >>Turn in A Taste of Flame if you have it
+    .target Cyrus Therepentous
+    .isOnQuest 4023
+step
+    .goto Burning Steppes,95.09,31.56
     >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
     .complete 4022,1
     .complete 4022,2
     .mob Frenzied Black Drake
+    .target Cyrus Therepentous
     .isOnQuest 4022
 step
     .goto Burning Steppes,95.09,31.56
@@ -184,17 +178,18 @@ step
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
     .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .accept 4729 >>Accept Kibler's Exotic Pets
     .target Kibler
-    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
     *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
+    *Kibler's Exotic Pets: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin -4810,1 >>Turn in Return to Tinkee if you have it
     .turnin -4907,1 >>Turn in Tinkee Steamboil if you have it
     .target Tinkee Steamboil
-    .isOnQuest 4907
+    .isOnQuest 4810,4907
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -225,10 +220,11 @@ step
     .target Ragged John
     *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r again (Mother's Milk)
-    .complete 4866,1
-    .target Ragged John
+    .goto Burning Steppes,53.00,24.40
+    >>Talk to |cRXP_FRIENDLY_Red Bag|r
+    .turnin -84146,1 >>Turn in Red Bag Blues if you have it
+    .target Red Bag
+    .isOnQuest 84146
 step
     .goto Burning Steppes,53.00,24.40
     >>Talk to |cRXP_FRIENDLY_Red Bag|r
@@ -239,10 +235,8 @@ step
 step
     .goto Burning Steppes,52.82,24.77
     >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
-    >>Open |cRXP_PICK_Vertically Composited Patch Hampler|r. Loot |cRXP_LOOT_Vertically Composited Patch Hampler|r (Poacher's Den)
     *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
     .complete 84211,2
-    .complete 84211,1
     .isOnQuest 84211
 step
     .goto Burning Steppes,26.40,24.45

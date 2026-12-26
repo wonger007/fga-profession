@@ -95,10 +95,10 @@ step
     .target Grull Hawkwind
 step
     .goto Mulgore,51.49,79.36
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
     >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
-    .complete 780,1
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
     .complete 780,2
+    .complete 780,1
     .mob Battleboar
 step
     .goto Mulgore,44.47,77.50
@@ -134,19 +134,34 @@ step
     .turnin 767 >>Turn in Rite of Vision
     .target Zarlman Two-Moons
 step
-    .goto Mulgore,46.23,60.80,0
+    .goto Mulgore,46.88,61.19,0
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
+step
+    .goto Mulgore,46.88,61.19
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
+    .accept 771 >>Accept Rite of Vision
+    .target Zarlman Two-Moons
+step
+    .goto Mulgore,46.93,59.65
+    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r
+    .accept 96130 >>Accept Chakuyak
+    .target Yaw Sharpmane
+step
+    .goto Mulgore,47.28,57.63
+    >>Talk to |cRXP_FRIENDLY_Ahab Wheathoof|r
+    .accept 99411 >>Accept Kyle's Gone Missing!
+    .target Ahab Wheathoof
 step
     .goto Mulgore,46.23,60.80
     >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
     .accept 766 >>Accept Mazzranache
     .target Maur Raincaller
 step
-    .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
-    .accept 771 >>Accept Rite of Vision
-    .target Zarlman Two-Moons
+    .goto Mulgore,46.28,62.34
+    >>Go to |cRXP_PICK_Kyle the Frenzied|r and do what the quest asks (Kyle's Gone Missing!)
+    .complete 99411,1
+    .target Kyle the Frenzied
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
@@ -163,17 +178,21 @@ step
     >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
     .accept 743 >>Accept Dangers of the Windfury
     .target Ruul Eagletalon
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    .accept 748 >>Accept Poison Water << Tauren
+    .target Mull Thunderhorn
+step
+    .goto Mulgore,47.67,62.68
+    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r
+    .accept 761 >>Accept Swoop Hunting
+    .target Harken Windtotem
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
     .accept 749 >>Accept The Ravaged Caravan
     .target Morin Cloudstalker
-step
-    .goto Mulgore,61.73,71.98
-    >>Kill |cRXP_ENEMY_Windfury Harpy|r or |cRXP_ENEMY_Windfury Wind Witch|r. Loot |cRXP_LOOT_Windfury Talon|r (Dangers of the Windfury)
-    .complete 743,1
-    .mob Windfury Harpy
-    .mob Windfury Wind Witch
 step
     .goto Mulgore,57.62,63.18
     >>Talk to |cRXP_FRIENDLY_Malah Longwind|r
@@ -181,38 +200,22 @@ step
     .accept 99081 >>Accept Grim Tidings
     .target Malah Longwind
 step
-    .goto Mulgore,51.87,53.37
-    >>Click |cRXP_PICK_Sealed Supply Crate|r
-    .turnin 749 >>Turn in The Ravaged Caravan
-    .accept 751 >>Accept The Ravaged Caravan
-step
-    .goto Mulgore,43.81,50.80
-    >>Open |cRXP_PICK_Well Stone|r. Loot |cRXP_LOOT_Well Stone|r (Rite of Vision)
-    .complete 771,1
-step
-    .goto Mulgore,46.93,59.65
-    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r
-    .accept 96130 >>Accept Chakuyak
-    .target Yaw Sharpmane
-step
-    .goto Mulgore,47.67,62.68
-    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r
-    .accept 761 >>Accept Swoop Hunting
-    .target Harken Windtotem
+    .goto Mulgore,61.73,71.98
+    >>Kill |cRXP_ENEMY_Windfury Harpy|r or |cRXP_ENEMY_Windfury Wind Witch|r. Loot |cRXP_LOOT_Windfury Talon|r (Dangers of the Windfury)
+    .complete 743,1
+    .mob Windfury Harpy
+    .mob Windfury Wind Witch
 step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
-    .accept 748 >>Accept Poison Water << Tauren
-    .target Mull Thunderhorn
-step
-    .goto Mulgore,48.74,68.60
-    >>Open |cRXP_PICK_Ambercorn|r. Loot |cRXP_LOOT_Ambercorn|r (Rite of Vision)
-    .complete 771,2
-step << Tauren
-    .goto Mulgore,47.52,76.83
+    .goto Mulgore,48.42,81.40
     >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Talon|r (Poison Water)
     .complete 748,2
     .mob Plainstrider
+step
+    .goto Mulgore,39.99,69.50
+    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Heart|r (Mazzranache)
+    .complete 766,1
+    .mob Prairie Wolf
+    .mob Chakuyak
 step << Tauren
     .goto Mulgore,39.99,69.50
     >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Paw|r (Poison Water)
@@ -221,13 +224,12 @@ step << Tauren
     .mob Chakuyak
 step
     .goto Mulgore,39.99,69.50
-    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Heart|r (Mazzranache)
-    >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Swoop Gizzard|r (Mazzranache)
+    >>Kill |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Chakuyak's Pelt|r (Chakuyak)
     >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Trophy Swoop Quill|r (Swoop Hunting)
-    .complete 766,1
-    .complete 766,4
+    >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Swoop Gizzard|r (Mazzranache)
+    .complete 96130,1
     .complete 761,1
-    .mob Prairie Wolf
+    .complete 766,4
     .mob Chakuyak
     .mob Wiry Swoop
 step
@@ -253,11 +255,8 @@ step
 step
     .goto Mulgore,38.91,66.14
     >>Kill |cRXP_ENEMY_Adult Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Scale|r (Mazzranache)
-    >>Kill |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Chakuyak's Pelt|r (Chakuyak)
     .complete 766,3
-    .complete 96130,1
     .mob Adult Plainstrider
-    .mob Chakuyak
 step
     .goto Mulgore,46.54,64.94
     >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
@@ -276,91 +275,28 @@ step << Tauren
     .accept 754 >>Accept Winterhoof Cleansing << Tauren
     .target Mull Thunderhorn
 step
-    .goto Mulgore,48.35,63.74
-    >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r
-    .accept 99108 >>Accept Sparring Match
-    .target Krang Stonehoof
+    .goto Mulgore,48.74,68.60
+    >>Open |cRXP_PICK_Ambercorn|r. Loot |cRXP_LOOT_Ambercorn|r (Rite of Vision)
+    .complete 771,2
+step
+    .goto Mulgore,51.69,68.55
+    >>Open |cRXP_PICK_Well Stone|r. Loot |cRXP_LOOT_Well Stone|r (Rite of Vision)
+    .complete 771,1
 step << Tauren
     .goto Mulgore,51.76,68.43
     >>Cleanse the Winterhoof Water Well (Winterhoof Cleansing)
     .complete 754,1
     .use 5411
 step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin 751 >>Turn in The Ravaged Caravan
-    .target Morin Cloudstalker
-step
-    .goto Mulgore,48.78,63.43
-    >>Go to |cRXP_PICK_Novice Warrior|r and do what the quest asks (Sparring Match)
-    .complete 99108,1
-step
     .goto Mulgore,48.35,63.74
     >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r
-    .turnin 99108 >>Turn in Sparring Match
+    .accept 99108 >>Accept Sparring Match
     .target Krang Stonehoof
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
     .turnin 754 >>Turn in Winterhoof Cleansing << Tauren
     .accept 756 >>Accept Thunderhorn Totem << Tauren
-    .target Mull Thunderhorn
-step
-    .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
-    .turnin 771 >>Turn in Rite of Vision
-    .accept 772 >>Accept Rite of Vision
-    .target Zarlman Two-Moons
-step
-    .goto Mulgore,46.93,59.65
-    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r
-    .turnin 96130 >>Turn in Chakuyak
-    .target Yaw Sharpmane
-step
-    .goto Mulgore,47.28,57.63
-    >>Talk to |cRXP_FRIENDLY_Ahab Wheathoof|r
-    .accept 99411 >>Accept Kyle's Gone Missing!
-    .target Ahab Wheathoof
-step << Tauren
-    .goto Mulgore,50.93,49.24
-    >>Kill |cRXP_ENEMY_Prairie Stalker|r. Loot |cRXP_LOOT_Stalker Claws|r (Thunderhorn Totem)
-    .complete 756,1
-    .mob Prairie Stalker
-step
-    .goto Mulgore,51.06,44.92
-    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Flatland Cougar Femur|r (Mazzranache)
-    .complete 766,2
-    .mob Flatland Cougar
-step << Tauren
-    .goto Mulgore,51.06,44.92
-    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Cougar Claws|r (Thunderhorn Totem)
-    .complete 756,2
-    .mob Flatland Cougar
-step
-    .goto Mulgore,34.31,43.29
-    >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
-    .turnin 772 >>Turn in Rite of Vision
-    .target Seer Wiserunner
-step
-    .goto Mulgore,33.10,54.80
-    >>Open |cRXP_PICK_Forge|r. Loot |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
-    .complete 746,1
-step
-    .goto Mulgore,46.28,62.34
-    >>Go to |cRXP_PICK_Kyle the Frenzied|r and do what the quest asks (Kyle's Gone Missing!)
-    .complete 99411,1
-step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
-    .turnin 99101 >>Turn in Our Ancient Enemy
-    .turnin 745 >>Turn in Sharing the Land
-    .turnin 746 >>Turn in Dwarven Digging
-    .target Baine Bloodhoof
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
-    .turnin 756 >>Turn in Thunderhorn Totem << Tauren
-    .accept 758 >>Accept Thunderhorn Cleansing << Tauren
     .target Mull Thunderhorn
 step
     .goto Mulgore,47.67,62.68
@@ -372,21 +308,89 @@ step
     >>Talk to |cRXP_FRIENDLY_Ahab Wheathoof|r
     .turnin 99411 >>Turn in Kyle's Gone Missing!
     .target Ahab Wheathoof
+step
+    .goto Mulgore,51.06,44.92
+    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Flatland Cougar Femur|r (Mazzranache)
+    .complete 766,2
+    .mob Flatland Cougar
+step << Tauren
+    .goto Mulgore,51.06,44.92
+    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Cougar Claws|r (Thunderhorn Totem)
+    .complete 756,2
+    .mob Flatland Cougar
+step << Tauren
+    .goto Mulgore,50.93,49.24
+    >>Kill |cRXP_ENEMY_Prairie Stalker|r. Loot |cRXP_LOOT_Stalker Claws|r (Thunderhorn Totem)
+    .complete 756,1
+    .mob Prairie Stalker
+step
+    .goto Mulgore,51.87,53.37
+    >>Click |cRXP_PICK_Sealed Supply Crate|r
+    .turnin 749 >>Turn in The Ravaged Caravan
+    .accept 751 >>Accept The Ravaged Caravan
+step
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin 751 >>Turn in The Ravaged Caravan
+    .target Morin Cloudstalker
+step
+    .goto Mulgore,48.78,63.43
+    >>Go to |cRXP_PICK_Novice Warrior|r and do what the quest asks (Sparring Match)
+    .complete 99108,1
+    .target Novice Warrior
+step
+    .goto Mulgore,48.35,63.74
+    >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r
+    .turnin 99108 >>Turn in Sparring Match
+    .target Krang Stonehoof
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    .turnin 756 >>Turn in Thunderhorn Totem << Tauren
+    .accept 758 >>Accept Thunderhorn Cleansing << Tauren
+    .target Mull Thunderhorn
+step
+    .goto Mulgore,46.88,61.19
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
+    .turnin 771 >>Turn in Rite of Vision
+    .accept 772 >>Accept Rite of Vision
+    .target Zarlman Two-Moons
+step
+    .goto Mulgore,46.23,60.80
+    >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
+    .turnin 766 >>Turn in Mazzranache
+    .target Maur Raincaller
+step
+    .goto Mulgore,33.10,54.80
+    >>Open |cRXP_PICK_Forge|r. Loot |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
+    .complete 746,1
+step
+    .goto Mulgore,34.31,43.29
+    >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
+    .turnin 772 >>Turn in Rite of Vision
+    .target Seer Wiserunner
 step << Tauren
     .goto Mulgore,44.17,51.11
     >>Cleanse the Thunderhorn Water Well (Thunderhorn Cleansing)
     .complete 758,1
     .use 5415
 step
-    .goto Mulgore,46.23,60.80
-    >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
-    .turnin 766 >>Turn in Mazzranache
-    .target Maur Raincaller
+    .goto Mulgore,46.93,59.65
+    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r
+    .turnin 96130 >>Turn in Chakuyak
+    .target Yaw Sharpmane
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
     .turnin 758 >>Turn in Thunderhorn Cleansing << Tauren
     .target Mull Thunderhorn
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    .turnin 99101 >>Turn in Our Ancient Enemy
+    .turnin 745 >>Turn in Sharing the Land
+    .turnin 746 >>Turn in Dwarven Digging
+    .target Baine Bloodhoof
 step
     .goto Mulgore,46.67,63.38,0
     >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
@@ -453,17 +457,6 @@ step
     .complete 98424,1
     .mob Venture Co. Supervisor
 step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .turnin -1004,1 >>Turn in The New Frontier if you have it
-    .turnin -1018,1 >>Turn in The New Frontier if you have it
-    .turnin -1489,1 >>Turn in Hamuul Runetotem if you have it
-    .turnin -3369,1 >>Turn in In Nightmares if you have it
-    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 936,1004,1018,1489,3369,3784
-step
     .goto Thunder Bluff,37.75,59.57
     >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
     .accept 744 >>Accept Preparation for Ceremony
@@ -476,14 +469,6 @@ step
     .use 4854
     .accept 770 >>Accept The Demon Scarred Cloak
 step
-    .goto Mulgore,32.83,33.63
-    >>Kill |cRXP_ENEMY_Windfury Matriarch|r. Loot |cRXP_LOOT_Bronze Feather|r (Preparation for Ceremony)
-    >>Kill |cRXP_ENEMY_Windfury Sorceress|r. Loot |cRXP_LOOT_Azure Feather|r (Preparation for Ceremony)
-    .complete 744,2
-    .complete 744,1
-    .mob Windfury Matriarch
-    .mob Windfury Sorceress
-step
     .goto Mulgore,33.35,22.54
     >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
     .turnin -95349,1 >>Turn in The Earthen Ring if you have it
@@ -491,10 +476,13 @@ step
     .target Alaana Stormwalker
     *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar
 step
-    .goto Thunder Bluff,37.75,59.57
-    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
-    .turnin 744 >>Turn in Preparation for Ceremony
-    .target Eyahn Eagletalon
+    .goto Mulgore,32.37,32.22
+    >>Kill |cRXP_ENEMY_Windfury Sorceress|r. Loot |cRXP_LOOT_Azure Feather|r (Preparation for Ceremony)
+    >>Kill |cRXP_ENEMY_Windfury Matriarch|r. Loot |cRXP_LOOT_Bronze Feather|r (Preparation for Ceremony)
+    .complete 744,1
+    .complete 744,2
+    .mob Windfury Sorceress
+    .mob Windfury Matriarch
 step
     .goto Mulgore,34.31,43.29
     >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
@@ -521,9 +509,9 @@ step << Tauren
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin 98424 >>Turn in Fizsprocket's Notes
     .turnin 764 >>Turn in The Venture Co.
     .turnin 765 >>Turn in Supervisor Fizsprocket
-    .turnin 98424 >>Turn in Fizsprocket's Notes
     .accept 98427 >>Accept Ceasing Operations
     .target Morin Cloudstalker
 step
@@ -556,8 +544,8 @@ step
     .goto Thunder Bluff,60.30,51.68
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
     .turnin 98430 >>Turn in The Longwalkers
-    .turnin 775 >>Turn in Journey into Thunder Bluff
     .turnin 99082 >>Turn in The High Chieftain
+    .turnin 775 >>Turn in Journey into Thunder Bluff
     .accept 776 >>Accept Rites of the Earthmother
     .target Cairne Bloodhoof
 step << Tauren
@@ -590,15 +578,20 @@ step
     .goto Thunder Bluff,61.54,80.92
     >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
     .turnin 861 >>Turn in The Hunter's Way
-    .turnin -1130,1 >>Turn in Melor Sends Word if you have it
     .target Melor Stonehoof
+step
+    .goto Thunder Bluff,37.75,59.57
+    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
+    .turnin 744 >>Turn in Preparation for Ceremony
+    .target Eyahn Eagletalon
 step
     .goto Thunder Bluff,60.30,51.68
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
     .turnin 776 >>Turn in Rites of the Earthmother
     .target Cairne Bloodhoof
-step << Tauren
+step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -1489,1 >>Turn in Hamuul Runetotem if you have it
     .turnin 98435 >>Turn in Thunderhorn's Report << Tauren
     .target Arch Druid Hamuul Runetotem

@@ -20,6 +20,7 @@ step
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
     .complete 3520,1
     .use 10699
+    .target Screecher Spirit
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -52,43 +53,6 @@ step
     .turnin 4787 >>Turn in The Ancient Egg
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
-step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .accept 4768 >>Accept The Darkstone Tablet
-    .target Shadowmage Vivian Lagrave
-step
-    .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 98325 >>Accept Blood and Thunder
-    .accept 4903 >>Accept Warlord's Command
-    .target Warlord Goretooth
-step
-    .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r again (Blood and Thunder)
-    .complete 98325,1
-    .target Warlord Goretooth
-step
-    .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
-    .turnin 98325 >>Turn in Blood and Thunder
-    .target Warlord Goretooth
-step
-    .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
-    .accept 4981 >>Accept Operative Bijou
-    .target Lexlort
-step
-    .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .accept 4724 >>Accept The Pack Mistress
-    .target Galamav the Marksman
-step
-    .goto Burning Steppes,65.89,21.92
-    >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .accept 4729 >>Accept Kibler's Exotic Pets
-    .accept 4862 >>Accept En-Ay-Es-Tee-Why
-    .target Kibler
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -129,14 +93,22 @@ step
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
     .accept 98969 >>Accept The Eyes of the Spire << Warrior/Shaman/Warlock
     .accept 98970 >>Accept The Eyes of the Spire << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire << Paladin/Rogue/Priest
     .target Loren Ravenlock
+step << Paladin/Priest/Rogue
+    .goto Tanaris,66.99,22.36,0
+    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
+    .complete 98974,1
 step << Druid/Hunter/Mage
     .goto Tanaris,66.99,22.36,0
     >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
     .complete 98970,3
+step << Shaman/Warlock/Warrior
+    .goto Tanaris,66.99,22.36,0
+    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
+    .complete 98969,1
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -147,26 +119,44 @@ step
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
     .accept 5065 >>Accept The Lost Tablets of Mosh'aru
     .target Prospector Ironboot
-step << Paladin/Priest/Rogue
-    .goto Eastern Plaguelands,63.76,10.22,0
-    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
-    .complete 98974,1
 step
     .goto Eastern Plaguelands,63.76,10.22
     >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     .complete 5065,2
     .complete 5065,1
-step << Shaman/Warlock/Warrior
-    .goto Tanaris,66.89,24.03,0
-    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
-    .complete 98969,1
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
     .turnin 5065 >>Turn in The Lost Tablets of Mosh'aru
     .accept 4788 >>Accept The Final Tablets
     .target Prospector Ironboot
+step
+    .goto Badlands,5.96,47.73
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
+    .accept 4724 >>Accept The Pack Mistress
+    .target Galamav the Marksman
+step
+    .goto Badlands,5.88,47.63
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    .accept 4981 >>Accept Operative Bijou
+    .target Lexlort
+step
+    .goto Badlands,5.81,47.52
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    .accept 4903 >>Accept Warlord's Command
+    .target Warlord Goretooth
+step
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    .accept 4768 >>Accept The Darkstone Tablet
+    .target Shadowmage Vivian Lagrave
+step
+    .goto Burning Steppes,65.89,21.92
+    >>Talk to |cRXP_FRIENDLY_Kibler|r
+    .accept 4729 >>Accept Kibler's Exotic Pets
+    .accept 4862 >>Accept En-Ay-Es-Tee-Why
+    .target Kibler
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -181,8 +171,9 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Open |cRXP_PICK_Fifth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fifth Mosh'aru Tablet|r (The Final Tablets)
-    .complete 4788,1
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r (Warlord's Command)
+    +Warlord's Command: part 2 done
+    .mob Highlord Omokk
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -251,12 +242,12 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Open |cRXP_PICK_Darkstone Tablet|r. Loot |cRXP_LOOT_Darkstone Tablet|r (The Darkstone Tablet)
+    >>Open |cRXP_PICK_Fifth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fifth Mosh'aru Tablet|r (The Final Tablets)
     >>Open |cRXP_PICK_Sixth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Sixth Mosh'aru Tablet|r (The Final Tablets)
     >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
-    >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
     >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
-    +Done, going there now
     .complete 4768,1
+    .complete 4788,1
     .complete 4788,2
     .complete 4862,1
     .complete 4867,1
@@ -271,7 +262,6 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (Warlord's Command)
-    >>Kill |cRXP_ENEMY_Highlord Omokk|r (Warlord's Command)
     >>Kill |cRXP_ENEMY_War Master Voone|r (Warlord's Command)
     >>Open |cRXP_PICK_Inconspicuous Documents|r. Loot |cRXP_LOOT_Important Blackrock Documents|r (Warlord's Command)
     >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
@@ -281,7 +271,6 @@ step
     .complete 4903,4
     .complete 4982,1
     .mob Overlord Wyrmthalak
-    .mob Highlord Omokk
     .mob War Master Voone
 step
     .goto Searing Gorge,34.80,85.30
@@ -318,6 +307,21 @@ step << Paladin/Priest/Rogue
     .mob Warchief Rend Blackhand
     .mob General Drakkisath
 step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
+    +Done, going there now
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r again (Mother's Milk)
+    .complete 4866,1
+    .target Ragged John
+step
+    .goto Burning Steppes,65.01,23.76
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    .turnin 4866 >>Turn in Mother's Milk
+    .target Ragged John
+step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .turnin 4734 >>Turn in Egg Freezing
@@ -326,14 +330,19 @@ step
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .turnin 4862 >>Turn in En-Ay-Es-Tee-Why
     .turnin 4729 >>Turn in Kibler's Exotic Pets
+    .turnin 4862 >>Turn in En-Ay-Es-Tee-Why
     .target Kibler
 step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
-    .turnin 4768 >>Turn in The Darkstone Tablet
-    .target Shadowmage Vivian Lagrave
+    .goto Badlands,5.96,47.73
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
+    .turnin 4724 >>Turn in The Pack Mistress
+    .target Galamav the Marksman
+step
+    .goto Badlands,5.88,47.63
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    .turnin 4983 >>Turn in Bijou's Reconnaissance Report
+    .target Lexlort
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
@@ -341,15 +350,10 @@ step
     .accept 4941 >>Accept Eitrigg's Wisdom
     .target Warlord Goretooth
 step
-    .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
-    .turnin 4983 >>Turn in Bijou's Reconnaissance Report
-    .target Lexlort
-step
-    .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
-    .turnin 4724 >>Turn in The Pack Mistress
-    .target Galamav the Marksman
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    .turnin 4768 >>Turn in The Darkstone Tablet
+    .target Shadowmage Vivian Lagrave
 step
     .goto Winterspring,60.99,38.78
     >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r
@@ -421,28 +425,6 @@ step
     .mob Chromatic Dragonspawn
     .mob Chromatic Elite Guard
 step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r again (Mother's Milk)
-    .complete 4866,1
-    .target Ragged John
-step
-    .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r
-    .turnin 4866 >>Turn in Mother's Milk
-    .target Ragged John
-step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
-    .turnin 4735 >>Turn in Egg Collection
-    .target Tinkee Steamboil
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
-    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
-    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
-    .target Loren Ravenlock
-step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 4974 >>Turn in For The Horde!
@@ -465,6 +447,13 @@ step
     .turnin 6567 >>Turn in The Champion of the Horde
     .accept 6568 >>Accept The Testament of Rexxar
     .target Rexxar
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
+    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
+    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -541,8 +530,8 @@ step
     .goto Dustwallow Marsh,56.66,87.72
     >>Talk to |cRXP_FRIENDLY_Emberstrife|r
     .turnin 6584 >>Turn in The Test of Skulls, Chronalis
-    .turnin 6582 >>Turn in The Test of Skulls, Scryer
     .turnin 6583 >>Turn in The Test of Skulls, Somnus
+    .turnin 6582 >>Turn in The Test of Skulls, Scryer
     .accept 6585 >>Accept The Test of Skulls, Axtroz
     .target Emberstrife
 step
@@ -562,6 +551,11 @@ step
     .turnin 6601 >>Turn in Ascension...
     .accept 6602 >>Accept Blood of the Black Dragon Champion
     .target Rexxar
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    .turnin 4735 >>Turn in Egg Collection
+    .target Tinkee Steamboil
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r

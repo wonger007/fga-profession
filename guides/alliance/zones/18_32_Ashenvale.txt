@@ -23,7 +23,6 @@ step
 step
     .goto Ashenvale,34.89,49.79
     >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
-    .turnin -1082,1 >>Turn in Update for Sentinel Thenysil if you have it
     .accept 1070 >>Accept On Guard in Stonetalon
     .target Sentinel Thenysil
     *On Guard in Stonetalon: keep it, you turn it in when you go to Kaela Shadowspear in Stonetalon Mountains
@@ -74,24 +73,6 @@ step
     .mob Dark Strand Adept
     .isOnQuest 970
 step
-    .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .turnin 970 >>Turn in The Tower of Althalaxx
-    .target Delgren the Purifier
-    .isOnQuest 970
-step
-    .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
-    .turnin 1008 >>Turn in The Zoram Strand
-    .accept 1134 >>Accept Pridewings of Stonetalon
-    .target Shindrell Swiftfire
-step
-    .goto Ashenvale,35.77,49.10
-    >>Talk to |cRXP_FRIENDLY_Faldreas Goeth'Shael|r
-    .accept 1056 >>Accept Journey to Stonetalon Peak
-    .target Faldreas Goeth'Shael
-    *Journey to Stonetalon Peak: keep it, you turn it in when you go to Keeper Albagorm in Stonetalon Mountains
-step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
     .turnin 1023 >>Turn in Raene's Cleansing
@@ -103,6 +84,24 @@ step
     .turnin 1024 >>Turn in Raene's Cleansing
     .target Shael'dryn
 step
+    .goto Ashenvale,35.77,49.10
+    >>Talk to |cRXP_FRIENDLY_Faldreas Goeth'Shael|r
+    .accept 1056 >>Accept Journey to Stonetalon Peak
+    .target Faldreas Goeth'Shael
+    *Journey to Stonetalon Peak: keep it, you turn it in when you go to Keeper Albagorm in Stonetalon Mountains
+step
+    .goto Ashenvale,34.67,48.84
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    .turnin 1008 >>Turn in The Zoram Strand
+    .accept 1134 >>Accept Pridewings of Stonetalon
+    .target Shindrell Swiftfire
+step
+    .goto Ashenvale,26.20,38.70
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    .turnin 970 >>Turn in The Tower of Althalaxx
+    .target Delgren the Purifier
+    .isOnQuest 970
+step
     .goto Ashenvale,26.20,38.70,0
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
@@ -112,115 +111,6 @@ step
     .accept 973 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
     .isQuestTurnedIn 970
-step
-    .goto Ashenvale,26.44,38.59
-    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
-    .accept 1010 >>Accept Bathran's Hair
-    .target Orendil Broadleaf
-step
-    .goto Ashenvale,31.86,22.94
-    >>Open |cRXP_PICK_Plant Bundle|r. Loot |cRXP_LOOT_Bathran's Hair|r (Bathran's Hair)
-    .complete 1010,1
-step
-    .goto Ashenvale,26.44,38.59
-    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
-    .turnin 1010 >>Turn in Bathran's Hair
-    .accept 1020 >>Accept Orendil's Cure
-    .target Orendil Broadleaf
-step
-    .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .accept 1025 >>Accept An Aggressive Defense
-    .target Raene Wolfrunner
-step
-    .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1020 >>Turn in Orendil's Cure
-    .accept 1033 >>Accept Elune's Tear
-    .target Pelturas Whitemoon
-step
-    .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
-    .accept 1016 >>Accept Elemental Bracers
-    .target Sentinel Velene Starstrike
-step
-    .goto Ashenvale,53.98,64.19
-    >>Kill |cRXP_ENEMY_Foulweald Totemic|r (An Aggressive Defense)
-    >>Kill |cRXP_ENEMY_Foulweald Warrior|r (An Aggressive Defense)
-    .complete 1025,3
-    .complete 1025,4
-    .mob Foulweald Totemic
-    .mob Foulweald Warrior
-step
-    .goto Ashenvale,49.80,67.21,0
-    >>Get |cRXP_LOOT_Divined Scroll|r. Check the quest log for where (Elemental Bracers)
-    .complete 1016,1
-step
-    .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
-    .turnin 1016 >>Turn in Elemental Bracers
-    .target Sentinel Velene Starstrike
-step
-    .goto Ashenvale,50.21,60.40
-    >>Kill |cRXP_ENEMY_Foulweald Den Watcher|r (An Aggressive Defense)
-    >>Kill |cRXP_ENEMY_Foulweald Ursa|r (An Aggressive Defense)
-    .complete 1025,1
-    .complete 1025,2
-    .mob Foulweald Den Watcher
-    .mob Foulweald Ursa
-step
-    .goto Ashenvale,46.12,46.28
-    >>Open |cRXP_PICK_Elune's Tear|r. Loot |cRXP_LOOT_Elune's Tear|r (Elune's Tear)
-    .complete 1033,1
-step
-    .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1033 >>Turn in Elune's Tear
-    .accept 1034 >>Accept The Ruins of Stardust
-    .target Pelturas Whitemoon
-step
-    .goto Ashenvale,25.28,60.69
-    >>Kill |cRXP_ENEMY_Ilkrud Magthrull|r. Loot |cRXP_LOOT_Ilkrud Magthrull's Tome|r (The Tower of Althalaxx)
-    .complete 973,1
-    .mob Ilkrud Magthrull
-    .isOnQuest 973
-step
-    .goto Ashenvale,33.33,67.98
-    >>Open |cRXP_PICK_Stardust Covered Bush|r. Loot |cRXP_LOOT_Handful of Stardust|r (The Ruins of Stardust)
-    .complete 1034,1
-step
-    .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1034 >>Turn in The Ruins of Stardust
-    .target Pelturas Whitemoon
-step
-    .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .turnin 1025 >>Turn in An Aggressive Defense
-    .target Raene Wolfrunner
-step
-    .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .turnin 973 >>Turn in The Tower of Althalaxx
-    .target Delgren the Purifier
-    .isOnQuest 973
-step
-    .goto Ashenvale,26.21,38.88
-    >>Talk to |cRXP_FRIENDLY_Feero Ironhand|r
-    .accept 976 >>Accept Supplies to Auberdine
-    .target Feero Ironhand
-    .isQuestTurnedIn 973
-step
-    .goto Ashenvale,29.50,16.80
-    >>Protect Feero Ironhand (Supplies to Auberdine)
-    .complete 976,1
-    .isOnQuest 976
-step
-    .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .turnin 976 >>Turn in Supplies to Auberdine
-    .target Delgren the Purifier
-    .isOnQuest 976
 step
     .goto Ashenvale,14.79,31.29
     >>Talk to |cRXP_FRIENDLY_Talen|r
@@ -244,9 +134,136 @@ step
     .turnin 1007 >>Turn in The Ancient Statuette
     .target Talen
 step
-    .goto Ashenvale,14.79,31.29,0
+    .goto Stonetalon Mountains,53.03,39.69
+    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
+    .complete 1134,1
+    .mob Pridewing Skyhunter
+    .mob Pridewing Wyvern
+    .mob Pridewing Consort
+step
+    .goto Ashenvale,25.28,60.69
+    >>Kill |cRXP_ENEMY_Ilkrud Magthrull|r. Loot |cRXP_LOOT_Ilkrud Magthrull's Tome|r (The Tower of Althalaxx)
+    .complete 973,1
+    .mob Ilkrud Magthrull
+    .isOnQuest 973
+step
+    .goto Ashenvale,26.20,38.70
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    .turnin 973 >>Turn in The Tower of Althalaxx
+    .target Delgren the Purifier
+    .isOnQuest 973
+step
+    .goto Ashenvale,26.21,38.88
+    >>Talk to |cRXP_FRIENDLY_Feero Ironhand|r
+    .accept 976 >>Accept Supplies to Auberdine
+    .target Feero Ironhand
+    .isQuestTurnedIn 973
+step
+    .goto Ashenvale,26.44,38.59
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
+    .accept 1010 >>Accept Bathran's Hair
+    .target Orendil Broadleaf
+step
+    .goto Ashenvale,29.50,16.80
+    >>Protect Feero Ironhand (Supplies to Auberdine)
+    .complete 976,1
+    .isOnQuest 976
+step
+    .goto Ashenvale,31.86,22.94
+    >>Open |cRXP_PICK_Plant Bundle|r. Loot |cRXP_LOOT_Bathran's Hair|r (Bathran's Hair)
+    .complete 1010,1
+step
+    .goto Ashenvale,26.44,38.59
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
+    .turnin 1010 >>Turn in Bathran's Hair
+    .accept 1020 >>Accept Orendil's Cure
+    .target Orendil Broadleaf
+step
+    .goto Ashenvale,26.20,38.70
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    .turnin 976 >>Turn in Supplies to Auberdine
+    .target Delgren the Purifier
+    .isOnQuest 976
+step
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    .accept 1025 >>Accept An Aggressive Defense
+    .target Raene Wolfrunner
+step
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    .turnin 1020 >>Turn in Orendil's Cure
+    .accept 1033 >>Accept Elune's Tear
+    .target Pelturas Whitemoon
+step
+    .goto Ashenvale,46.12,46.28
+    >>Open |cRXP_PICK_Elune's Tear|r. Loot |cRXP_LOOT_Elune's Tear|r (Elune's Tear)
+    .complete 1033,1
+step
+    .goto Ashenvale,50.24,60.07
+    >>Kill |cRXP_ENEMY_Foulweald Ursa|r (An Aggressive Defense)
+    >>Kill |cRXP_ENEMY_Foulweald Den Watcher|r (An Aggressive Defense)
+    .complete 1025,2
+    .complete 1025,1
+    .mob Foulweald Ursa
+    .mob Foulweald Den Watcher
+step
+    .goto Ashenvale,54.58,63.00
+    >>Kill |cRXP_ENEMY_Foulweald Warrior|r (An Aggressive Defense)
+    >>Kill |cRXP_ENEMY_Foulweald Totemic|r (An Aggressive Defense)
+    .complete 1025,4
+    .complete 1025,3
+    .mob Foulweald Warrior
+    .mob Foulweald Totemic
+step
+    .goto Ashenvale,49.80,67.21
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    .accept 1016 >>Accept Elemental Bracers
+    .target Sentinel Velene Starstrike
+step
+    .goto Ashenvale,49.80,67.21,0
+    >>Get |cRXP_LOOT_Divined Scroll|r. Check the quest log for where (Elemental Bracers)
+    .complete 1016,1
+step
+    .goto Ashenvale,49.80,67.21
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    .turnin 1016 >>Turn in Elemental Bracers
+    .target Sentinel Velene Starstrike
+step
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    .turnin 1033 >>Turn in Elune's Tear
+    .accept 1034 >>Accept The Ruins of Stardust
+    .target Pelturas Whitemoon
+step
+    .goto Ashenvale,33.33,67.98
+    >>Open |cRXP_PICK_Stardust Covered Bush|r. Loot |cRXP_LOOT_Handful of Stardust|r (The Ruins of Stardust)
+    .complete 1034,1
+step
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    .turnin 1034 >>Turn in The Ruins of Stardust
+    .target Pelturas Whitemoon
+step
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    .turnin 1025 >>Turn in An Aggressive Defense
+    .target Raene Wolfrunner
+step
+    .goto Ashenvale,36.62,49.58,0
     >>|cRXP_WARN_The next quests are for level 22 and up. If you're lower, do another zone of your level first|r
     .xp 22
+step
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    .accept 1054 >>Accept Culling the Threat
+    .target Raene Wolfrunner
+step
+    .goto Ashenvale,26.20,38.70
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    .accept 1140 >>Accept The Tower of Althalaxx
+    .target Delgren the Purifier
+    .isQuestTurnedIn 973
 step
     .goto Ashenvale,14.79,31.29
     >>Talk to |cRXP_FRIENDLY_Talen|r
@@ -263,16 +280,10 @@ step
     .turnin 1009 >>Turn in Ruuzel
     .target Talen
 step
-    .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .accept 1140 >>Accept The Tower of Althalaxx
-    .target Delgren the Purifier
-    .isQuestTurnedIn 973
-step
-    .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .accept 1054 >>Accept Culling the Threat
-    .target Raene Wolfrunner
+    .goto Ashenvale,39.61,36.31
+    >>Kill |cRXP_ENEMY_Dal Bloodclaw|r. Loot |cRXP_LOOT_Dal Bloodclaw's Skull|r (Culling the Threat)
+    .complete 1054,1
+    .mob Dal Bloodclaw
 step
     .goto Ashenvale,53.54,46.22
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
@@ -338,11 +349,6 @@ step
     .accept 1029 >>Accept Raene's Cleansing
     .target Shael'dryn
 step
-    .goto Ashenvale,39.61,36.31
-    >>Kill |cRXP_ENEMY_Dal Bloodclaw|r. Loot |cRXP_LOOT_Dal Bloodclaw's Skull|r (Culling the Threat)
-    .complete 1054,1
-    .mob Dal Bloodclaw
-step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
     .turnin 1140 >>Turn in The Tower of Althalaxx
@@ -355,6 +361,12 @@ step
     .target Delgren the Purifier
     *The Tower of Althalaxx: keep it, you turn it in when you go to Balthule Shadowstrike in Darkshore
     .isQuestTurnedIn 1140
+step
+    .goto Ashenvale,34.89,49.79
+    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
+    .turnin -1082,1 >>Turn in Update for Sentinel Thenysil if you have it
+    .target Sentinel Thenysil
+    .isOnQuest 1082
 step
     .goto Ashenvale,34.89,49.79
     >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
@@ -395,14 +407,14 @@ step
     .accept 1045 >>Accept Raene's Cleansing
     .target Krolg
 step
-    .goto Ashenvale,54.75,79.62
-    >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
+    .goto Ashenvale,54.76,77.69
     >>Kill |cRXP_ENEMY_Bloodtooth Guard|r (Raene's Cleansing)
+    >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
     .complete 1045,1
     .complete 1045,2
     .use 5462
-    .mob Ran Bloodtooth
     .mob Bloodtooth Guard
+    .mob Ran Bloodtooth
 step
     .goto Ashenvale,50.84,75.08
     >>Talk to |cRXP_FRIENDLY_Krolg|r
@@ -410,31 +422,31 @@ step
     .accept 1046 >>Accept Raene's Cleansing
     .target Krolg
 step
+    .goto Ashenvale,49.48,67.09,0
+    >>Get |cRXP_LOOT_Dartol's Rod of Transformation|r. Check the quest log for where (Raene's Cleansing)
+    .complete 1046,1
+step
     .goto Ashenvale,49.48,67.09
     >>Talk to |cRXP_FRIENDLY_Shandrina|r
     .accept 86757 >>Accept Slowing the Orc Advance
     .target Shandrina
 step
-    .goto Stonetalon Mountains,53.03,39.69,0
-    >>Get |cRXP_LOOT_Dartol's Rod of Transformation|r. Check the quest log for where (Raene's Cleansing)
-    .complete 1046,1
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    .accept 1035 >>Accept Fallen Sky Lake
+    .target Pelturas Whitemoon
 step
-    .goto Stonetalon Mountains,53.03,39.69
-    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
-    .complete 1134,1
-    .mob Pridewing Skyhunter
-    .mob Pridewing Wyvern
-    .mob Pridewing Consort
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    .turnin 1046 >>Turn in Raene's Cleansing
+    .target Raene Wolfrunner
 step
-    .goto Ashenvale,21.73,53.34
-    >>Talk to |cRXP_FRIENDLY_Illiyana|r
-    .accept 1021 >>Accept Vile Satyr! Dryads in Danger!
-    .target Illiyana
-step
-    .goto Ashenvale,22.23,52.98
-    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
-    .accept 1022 >>Accept The Howling Vale
-    .target Sentinel Melyria Frostshadow
+    .goto Ashenvale,34.98,48.46
+    >>Talk to |cRXP_FRIENDLY_Llana|r
+    .accept 95737 >>Accept Seeking Caitlin
+    .target Llana
+    *Seeking Caitlin: keep it, you turn it in when you go to Caitlin Grassman in Wetlands
+    *Seeking Caitlin: needed for quests in Excavation Site: Wetlands
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
@@ -442,10 +454,21 @@ step
     .accept 4581 >>Accept Kayneth Stillwind
     .target Shindrell Swiftfire
 step
-    .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .accept 1035 >>Accept Fallen Sky Lake
-    .target Pelturas Whitemoon
+    .goto Ashenvale,22.23,52.98
+    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
+    .accept 1022 >>Accept The Howling Vale
+    .target Sentinel Melyria Frostshadow
+step
+    .goto Ashenvale,21.73,53.34
+    >>Talk to |cRXP_FRIENDLY_Illiyana|r
+    .accept 1021 >>Accept Vile Satyr! Dryads in Danger!
+    .target Illiyana
+step
+    .goto Ashenvale,26.20,38.70
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    .turnin -981,1 >>Turn in The Tower of Althalaxx if you have it
+    .target Delgren the Purifier
+    .isOnQuest 981
 step
     .goto Ashenvale,50.49,39.13
     >>Go to |cRXP_PICK_Tome of Mel'Thandris|r and do what the quest asks (The Howling Vale)
@@ -465,13 +488,41 @@ step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
     .turnin 4581 >>Turn in Kayneth Stillwind
-    .turnin -4261,1 >>Turn in Ancient Spirit if you have it
     .accept 1011 >>Accept Forsaken Diseases
     .target Kayneth Stillwind
 step
     .goto Ashenvale,86.24,45.86
     >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
     .accept 98418 >>Accept Shared Fury
+    .target Maseara Autumnmoon
+step
+    .goto Ashenvale,75.31,71.93
+    >>Open |cRXP_PICK_Bottle of Disease|r. Loot |cRXP_LOOT_Bottle of Disease|r (Forsaken Diseases)
+    .complete 1011,1
+step
+    .goto Ashenvale,78.27,46.40
+    >>Kill |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
+    >>Kill |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
+    >>Kill |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
+    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
+    .complete 98418,1
+    .complete 98418,3
+    .complete 98418,2
+    .complete 98418,4
+    .mob Xavian Betrayer
+    .mob Xavian Hellcaller
+    .mob Xavian Felsworn
+    .mob Xavian Rogue
+step
+    .goto Ashenvale,85.24,44.71
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
+    .turnin 1011 >>Turn in Forsaken Diseases
+    .accept 1012 >>Accept Insane Druids
+    .target Kayneth Stillwind
+step
+    .goto Ashenvale,86.24,45.86
+    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
+    .turnin 98418 >>Turn in Shared Fury
     .target Maseara Autumnmoon
 step
     .goto Ashenvale,89.17,57.67
@@ -484,9 +535,18 @@ step
     .complete 86757,2
     .mob Horde Scout
 step
-    .goto Ashenvale,75.31,71.93
-    >>Open |cRXP_PICK_Bottle of Disease|r. Loot |cRXP_LOOT_Bottle of Disease|r (Forsaken Diseases)
-    .complete 1011,1
+    .goto Ashenvale,77.96,72.74
+    >>Kill |cRXP_ENEMY_Uthil Mooncall|r (Insane Druids)
+    >>Kill |cRXP_ENEMY_Taneel Darkwood|r (Insane Druids)
+    .complete 1012,2
+    .complete 1012,1
+    .mob Uthil Mooncall
+    .mob Taneel Darkwood
+step
+    .goto Ashenvale,75.05,74.20
+    >>Kill |cRXP_ENEMY_Mavoris Cloudsbreak|r (Insane Druids)
+    .complete 1012,3
+    .mob Mavoris Cloudsbreak
 step
     .goto Ashenvale,66.66,82.17
     >>Kill |cRXP_ENEMY_Shadethicket Oracle|r. Loot |cRXP_LOOT_Fallen Moonstone|r (Fallen Sky Lake)
@@ -504,45 +564,10 @@ step
     .accept 1032 >>Accept Satyr Slaying!
     .target Illiyana
 step
-    .goto Ashenvale,22.23,52.98
-    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
-    .turnin 1022 >>Turn in The Howling Vale
-    .accept 1037 >>Accept Velinde Starsong
-    .target Sentinel Melyria Frostshadow
-    *Velinde Starsong: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
-step
-    .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .turnin -981,1 >>Turn in The Tower of Althalaxx if you have it
-    .target Delgren the Purifier
-    .isOnQuest 981
-step
-    .goto Ashenvale,34.98,48.46
-    >>Talk to |cRXP_FRIENDLY_Llana|r
-    .accept 95737 >>Accept Seeking Caitlin
-    .target Llana
-    *Seeking Caitlin: keep it, you turn it in when you go to Caitlin Grassman in Wetlands
-    *Seeking Caitlin: needed for quests in Excavation Site: Wetlands
-step
-    .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .turnin 1046 >>Turn in Raene's Cleansing
-    .target Raene Wolfrunner
-step
-    .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1035 >>Turn in Fallen Sky Lake
-    .target Pelturas Whitemoon
-step
-    .goto Ashenvale,49.48,67.09
-    >>Talk to |cRXP_FRIENDLY_Shandrina|r
-    .turnin 86757 >>Turn in Slowing the Orc Advance
-    .target Shandrina
-step
-    .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
-    .turnin 1017 >>Turn in Mage Summoner
-    .target Sentinel Velene Starstrike
+    .goto Ashenvale,85.24,44.71
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
+    .turnin 1012 >>Turn in Insane Druids
+    .target Kayneth Stillwind
 step
     .goto Ashenvale,79.29,47.35
     >>Kill |cRXP_ENEMY_Bleakheart Shadowstalker|r, |cRXP_ENEMY_Xavian Felsworn|r or |cRXP_ENEMY_Xavian Rogue|r. Loot |cRXP_LOOT_Satyr Horns|r (Satyr Slaying!)
@@ -551,48 +576,27 @@ step
     .mob Xavian Felsworn
     .mob Xavian Rogue
 step
-    .goto Ashenvale,78.27,46.40
-    >>Kill |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
-    .complete 98418,1
-    .complete 98418,3
-    .complete 98418,4
-    .complete 98418,2
-    .mob Xavian Betrayer
-    .mob Xavian Hellcaller
-    .mob Xavian Rogue
-    .mob Xavian Felsworn
+    .goto Ashenvale,49.80,67.21
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    .turnin 1017 >>Turn in Mage Summoner
+    .target Sentinel Velene Starstrike
 step
-    .goto Ashenvale,85.24,44.71
-    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
-    .turnin 1011 >>Turn in Forsaken Diseases
-    .accept 1012 >>Accept Insane Druids
-    .target Kayneth Stillwind
+    .goto Ashenvale,49.48,67.09
+    >>Talk to |cRXP_FRIENDLY_Shandrina|r
+    .turnin 86757 >>Turn in Slowing the Orc Advance
+    .target Shandrina
 step
-    .goto Ashenvale,86.24,45.86
-    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
-    .turnin 98418 >>Turn in Shared Fury
-    .target Maseara Autumnmoon
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    .turnin 1035 >>Turn in Fallen Sky Lake
+    .target Pelturas Whitemoon
 step
-    .goto Ashenvale,77.96,72.74
-    >>Kill |cRXP_ENEMY_Uthil Mooncall|r (Insane Druids)
-    >>Kill |cRXP_ENEMY_Taneel Darkwood|r (Insane Druids)
-    .complete 1012,2
-    .complete 1012,1
-    .mob Uthil Mooncall
-    .mob Taneel Darkwood
-step
-    .goto Ashenvale,75.05,74.20
-    >>Kill |cRXP_ENEMY_Mavoris Cloudsbreak|r (Insane Druids)
-    .complete 1012,3
-    .mob Mavoris Cloudsbreak
-step
-    .goto Ashenvale,85.24,44.71
-    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
-    .turnin 1012 >>Turn in Insane Druids
-    .target Kayneth Stillwind
+    .goto Ashenvale,22.23,52.98
+    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
+    .turnin 1022 >>Turn in The Howling Vale
+    .accept 1037 >>Accept Velinde Starsong
+    .target Sentinel Melyria Frostshadow
+    *Velinde Starsong: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
 step
     .goto Ashenvale,21.73,53.34
     >>Talk to |cRXP_FRIENDLY_Illiyana|r

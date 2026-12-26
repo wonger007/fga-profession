@@ -32,11 +32,6 @@ step
     .turnin 136 >>Turn in Captain Sander's Hidden Treasure
     .accept 138 >>Accept Captain Sander's Hidden Treasure
 step
-    .goto Westfall,37.41,50.70
-    >>Click |cRXP_PICK_Burned-Out Remains|r
-    .turnin -79007,1 >>Turn in ... and that note you found if you have it
-    .isOnQuest 79007
-step
     .goto Westfall,40.52,47.79
     >>Click |cRXP_PICK_Broken Barrel|r
     .turnin 138 >>Turn in Captain Sander's Hidden Treasure
@@ -100,6 +95,11 @@ step
     >>Kill |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
     .complete 152,2
     .mob Murloc Warrior
+step
+    .goto Westfall,37.41,50.70
+    >>Click |cRXP_PICK_Burned-Out Remains|r
+    .turnin -79007,1 >>Turn in ... and that note you found if you have it
+    .isOnQuest 79007
 step
     .goto Westfall,37.36,50.77
     >>Click |cRXP_PICK_Nailed Plank|r

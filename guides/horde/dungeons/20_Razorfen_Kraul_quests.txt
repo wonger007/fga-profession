@@ -33,11 +33,13 @@ step
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
-    .goto The Barrens,62.34,37.60
-    >>Open |cRXP_PICK_Snufflenose Command Sticks|r. Loot |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
+    .goto The Barrens,62.33,37.62,0
+    >>You already carry |cRXP_LOOT_Snufflenose Command Stick|r (Blueleaf Tubers)
+    .complete 1221,4
+step
+    .goto The Barrens,62.33,37.62
     >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
     >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
-    .complete 1221,4
     .complete 1221,3
     .complete 1221,2
 step << Warrior
@@ -45,6 +47,10 @@ step << Warrior
     >>Talk to |cRXP_FRIENDLY_Thun'grim Firegaze|r
     .accept 1838 >>Accept Brutal Armor << Warrior
     .target Thun'grim Firegaze
+step << Warrior
+    .goto Orgrimmar,37.96,37.73,0
+    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
+    .complete 1838,3
 step << Shaman
     .goto Orgrimmar,37.96,37.73
     >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
@@ -62,10 +68,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
     .accept 1102 >>Accept A Vengeful Fate
     .target Auld Stonespire
-step << Warrior
-    .goto Undercity,48.82,69.28,0
-    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
-    .complete 1838,3
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r

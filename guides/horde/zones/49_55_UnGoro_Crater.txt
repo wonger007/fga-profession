@@ -18,6 +18,11 @@ step
     *Linken's Sword: from A Conspicuous Gravestone in Tanaris
     +On my way
 step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .accept 4290 >>Accept The Fare of Lar'korwi
+    .target Torwa Pathfinder
+step
     .goto Un'Goro Crater,63.02,68.60
     >>Click |cRXP_PICK_A Wrecked Raft|r
     .accept 3844 >>Accept It's a Secret to Everybody
@@ -27,26 +32,24 @@ step
     .turnin 3844 >>Turn in It's a Secret to Everybody
     .accept 3845 >>Accept It's a Secret to Everybody
 step
-    .goto Un'Goro Crater,71.64,75.96,0
+    .goto Un'Goro Crater,49.46,48.48,0
+    >>Get |cRXP_LOOT_Lion-headed Key|r. Check the quest log for where (It's a Secret to Everybody)
+    >>Get |cRXP_LOOT_Curled Map Parchment|r. Check the quest log for where (It's a Secret to Everybody)
     >>Get |cRXP_LOOT_Large Compass|r. Check the quest log for where (It's a Secret to Everybody)
+    .complete 3845,3
+    .complete 3845,2
     .complete 3845,1
 step
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .accept 4290 >>Accept The Fare of Lar'korwi
-    .target Torwa Pathfinder
+    .goto Un'Goro Crater,49.46,48.48
+    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)
+    *Un'Goro Soil: keep it, you turn it in when you go to Ghede in Thunder Bluff
+    .complete 3761,1
+    .isOnQuest 3761
 step
-    .goto Un'Goro Crater,68.74,56.71,0
-    >>Get |cRXP_LOOT_Curled Map Parchment|r. Check the quest log for where (It's a Secret to Everybody)
-    .complete 3845,2
-step
-    .goto Un'Goro Crater,68.74,56.71
-    >>Open |cRXP_PICK_Fresh Threshadon Carcass|r. Loot |cRXP_LOOT_Piece of Threshadon Carcass|r (The Fare of Lar'korwi)
-    .complete 4290,1
-step
-    .goto Un'Goro Crater,45.54,8.72,0
-    >>Get |cRXP_LOOT_Lion-headed Key|r. Check the quest log for where (It's a Secret to Everybody)
-    .complete 3845,3
+    .goto Un'Goro Crater,46.38,13.44
+    >>Talk to |cRXP_FRIENDLY_Karna Remtravel|r
+    .accept 4243 >>Accept Chasing A-Me 01
+    .target Karna Remtravel
 step
     .goto Un'Goro Crater,45.54,8.72
     >>Talk to |cRXP_FRIENDLY_Larion|r
@@ -82,10 +85,10 @@ step
     .accept 3881 >>Accept Expedition Salvation
     .target Williden Marshal
 step
-    .goto Un'Goro Crater,43.89,7.24
-    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
-    .accept 3883 >>Accept Alien Ecology
-    .target Hol'anyee Marshal
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .accept 4284 >>Accept Crystals of Power
+    .target J.D. Collie
 step
     .goto Un'Goro Crater,41.92,2.70
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
@@ -112,11 +115,6 @@ step
     .target J.D. Collie
     .isQuestTurnedIn 4005
 step
-    .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
-    .accept 4284 >>Accept Crystals of Power
-    .target J.D. Collie
-step
     .goto Un'Goro Crater,43.50,7.42
     >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
     .accept 3882 >>Accept Roll the Bones
@@ -127,26 +125,10 @@ step
     .accept 4503 >>Accept Shizzle's Flyer
     .target Shizzle
 step
-    .goto Un'Goro Crater,46.38,13.44
-    >>Talk to |cRXP_FRIENDLY_Karna Remtravel|r
-    .accept 4243 >>Accept Chasing A-Me 01
-    .target Karna Remtravel
-step
-    .goto Un'Goro Crater,59.17,35.29
-    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r (Larion and Muigin)
-    .complete 4145,4
-    .mob Bloodpetal Thresher
-step
     .goto Un'Goro Crater,61.93,23.73
     >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodpetal Sprout|r (Bloodpetal Zapper)
     .complete 4148,1
     .isOnQuest 4148
-step
-    .goto Un'Goro Crater,67.66,16.76
-    >>Talk to |cRXP_FRIENDLY_A-Me 01|r
-    .turnin 4243 >>Turn in Chasing A-Me 01
-    .accept 4244 >>Accept Chasing A-Me 01
-    .target A-Me 01
 step
     .goto Un'Goro Crater,67.05,15.27
     >>Kill |cRXP_ENEMY_Un'Goro Stomper|r, |cRXP_ENEMY_Un'Goro Gorilla|r or |cRXP_ENEMY_Un'Goro Thunderer|r until you get |cRXP_LOOT_A Mangled Journal|r, then use it to start the quest
@@ -156,6 +138,12 @@ step
     .collect 11116,1,3884
     .use 11116
     .accept 3884 >>Accept Williden's Journal
+step
+    .goto Un'Goro Crater,67.66,16.76
+    >>Talk to |cRXP_FRIENDLY_A-Me 01|r
+    .turnin 4243 >>Turn in Chasing A-Me 01
+    .accept 4244 >>Accept Chasing A-Me 01
+    .target A-Me 01
 step
     .goto Un'Goro Crater,67.66,16.76,0
     >>Bring |cRXP_LOOT_Mithril Casing|r: from the auction house, a vendor or a profession (Chasing A-Me 01)
@@ -172,17 +160,22 @@ step
     .complete 4145,1
     .mob Bloodpetal Lasher
 step
-    .goto Un'Goro Crater,68.54,36.54
-    >>Open |cRXP_PICK_Crate of Foodstuffs|r. Loot |cRXP_LOOT_Crate of Foodstuffs|r (Expedition Salvation)
-    .complete 3881,1
+    .goto Un'Goro Crater,69.25,31.91
+    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r (Larion and Muigin)
+    .complete 4145,4
+    .mob Bloodpetal Thresher
+step
+    .goto Un'Goro Crater,68.74,56.71
+    >>Open |cRXP_PICK_Fresh Threshadon Carcass|r. Loot |cRXP_LOOT_Piece of Threshadon Carcass|r (The Fare of Lar'korwi)
+    .complete 4290,1
 step
     .goto Un'Goro Crater,71.80,63.40
-    >>Open |cRXP_PICK_Red Power Crystal|r. Loot |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
     >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Red Power Crystal|r. Loot |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
     >>Open |cRXP_PICK_Green Power Crystal|r. Loot |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
     >>Open |cRXP_PICK_Blue Power Crystal|r. Loot |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
-    .complete 4284,1
     .complete 4284,2
+    .complete 4284,1
     .complete 4284,3
     .complete 4284,4
 step
@@ -191,25 +184,6 @@ step
     .turnin 4290 >>Turn in The Fare of Lar'korwi
     .accept 4291 >>Accept The Scent of Lar'korwi
     .target Torwa Pathfinder
-step
-    .goto Un'Goro Crater,63.00,77.00
-    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
-    .complete 4291,1
-    .mob Lar'korwi Mate
-step
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 4291 >>Turn in The Scent of Lar'korwi
-    .target Torwa Pathfinder
-step
-    .goto Un'Goro Crater,64.16,74.25
-    >>Kill |cRXP_ENEMY_Ravasaur|r, |cRXP_ENEMY_Ravasaur Runner|r or |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_White Ravasaur Claw|r (Bone-Bladed Weapons)
-    *Bone-Bladed Weapons: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
-    .complete 4300,1
-    .mob Ravasaur
-    .mob Ravasaur Runner
-    .mob Lar'korwi Mate
-    .isOnQuest 4300
 step
     .goto Un'Goro Crater,51.55,68.50
     >>Kill |cRXP_ENEMY_Bloodpetal Flayer|r (Larion and Muigin)
@@ -221,9 +195,61 @@ step
     .complete 4503,1
     .mob Diemetradon
 step
-    .goto Un'Goro Crater,48.69,85.32
-    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r (Alien Ecology)
-    .complete 3883,1
+    .goto Un'Goro Crater,39.21,51.87
+    >>Kill |cRXP_ENEMY_Bloodpetal Trapper|r (Larion and Muigin)
+    .complete 4145,2
+    .mob Bloodpetal Trapper
+step
+    .goto Un'Goro Crater,46.43,13.78
+    >>Protect A-Me 01 until you reach Karna Remtravel (Chasing A-Me 01)
+    .complete 4245,1
+step
+    .goto Un'Goro Crater,46.38,13.44
+    >>Talk to |cRXP_FRIENDLY_Karna Remtravel|r
+    .turnin 4245 >>Turn in Chasing A-Me 01
+    .target Karna Remtravel
+step
+    .goto Un'Goro Crater,45.54,8.72
+    >>Talk to |cRXP_FRIENDLY_Larion|r
+    .turnin 4145 >>Turn in Larion and Muigin
+    .accept 4147 >>Accept Marvon's Workshop
+    .target Larion
+    *Marvon's Workshop: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
+    *Marvon's Workshop: needed for quests in The Temple of Atal'Hakkar
+step
+    .goto Un'Goro Crater,45.54,8.72
+    >>Talk to |cRXP_FRIENDLY_Larion|r
+    .turnin 4148 >>Turn in Bloodpetal Zapper
+    .target Larion
+    .isOnQuest 4148
+step
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .turnin 3961 >>Turn in Linken's Adventure
+    .target Linken
+    .isOnQuest 3961
+step
+    .goto Un'Goro Crater,43.89,7.24
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    .accept 3883 >>Accept Alien Ecology
+    .target Hol'anyee Marshal
+step
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .turnin 4284 >>Turn in Crystals of Power
+    .accept 4285 >>Accept The Northern Pylon
+    .accept 4287 >>Accept The Eastern Pylon
+    .accept 4288 >>Accept The Western Pylon
+    .target J.D. Collie
+step
+    .goto Un'Goro Crater,29.20,42.40
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
+    .complete 4503,2
+    .mob Frenzied Pterrordax
+step
+    .goto Un'Goro Crater,23.86,59.19
+    >>Go to |cRXP_PICK_Western Crystal Pylon|r and do what the quest asks (The Western Pylon)
+    .complete 4288,1
 step
     .goto Un'Goro Crater,32.66,73.52
     >>Open |cRXP_PICK_Dinosaur Bone|r. Loot |cRXP_LOOT_Dinosaur Bone|r (Roll the Bones)
@@ -233,15 +259,40 @@ step
     >>Open |cRXP_PICK_Research Equipment|r. Loot |cRXP_LOOT_Research Equipment|r (Expedition Salvation)
     .complete 3881,2
 step
-    .goto Un'Goro Crater,29.20,42.40
-    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
-    .complete 4503,2
-    .mob Frenzied Pterrordax
+    .goto Un'Goro Crater,48.69,85.32
+    >>Open |cRXP_PICK_Gorishi Hive Hatchery|r. Loot |cRXP_LOOT_Hive Wall Sample|r (Alien Ecology)
+    .complete 3883,1
 step
-    .goto Un'Goro Crater,34.17,40.61
-    >>Kill |cRXP_ENEMY_Bloodpetal Trapper|r (Larion and Muigin)
-    .complete 4145,2
-    .mob Bloodpetal Trapper
+    .goto Un'Goro Crater,63.00,77.00
+    >>Kill |cRXP_ENEMY_Ravasaur|r, |cRXP_ENEMY_Ravasaur Runner|r or |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_White Ravasaur Claw|r (Bone-Bladed Weapons)
+    *Bone-Bladed Weapons: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
+    .complete 4300,1
+    .mob Ravasaur
+    .mob Ravasaur Runner
+    .mob Lar'korwi Mate
+    .isOnQuest 4300
+step
+    .goto Un'Goro Crater,63.00,77.00
+    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
+    .complete 4291,1
+    .mob Lar'korwi Mate
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 4291 >>Turn in The Scent of Lar'korwi
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,77.16,49.98
+    >>Go to |cRXP_PICK_Eastern Crystal Pylon|r and do what the quest asks (The Eastern Pylon)
+    .complete 4287,1
+step
+    .goto Un'Goro Crater,68.54,36.54
+    >>Open |cRXP_PICK_Crate of Foodstuffs|r. Loot |cRXP_LOOT_Crate of Foodstuffs|r (Expedition Salvation)
+    .complete 3881,1
+step
+    .goto Un'Goro Crater,56.52,12.54
+    >>Go to |cRXP_PICK_Northern Crystal Pylon|r and do what the quest asks (The Northern Pylon)
+    .complete 4285,1
 step
     .goto Un'Goro Crater,44.23,11.59
     >>Talk to |cRXP_FRIENDLY_Shizzle|r
@@ -255,72 +306,6 @@ step
 step
     .goto Un'Goro Crater,41.92,2.70
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
-    .turnin 4284 >>Turn in Crystals of Power
-    .accept 4285 >>Accept The Northern Pylon
-    .accept 4287 >>Accept The Eastern Pylon
-    .accept 4288 >>Accept The Western Pylon
-    .target J.D. Collie
-step
-    .goto Un'Goro Crater,43.89,7.24
-    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
-    .turnin 3883 >>Turn in Alien Ecology
-    .target Hol'anyee Marshal
-step
-    .goto Un'Goro Crater,43.95,7.14
-    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r
-    .turnin 3884 >>Turn in Williden's Journal
-    .turnin 3881 >>Turn in Expedition Salvation
-    .target Williden Marshal
-step
-    .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
-    .turnin 3961 >>Turn in Linken's Adventure
-    .target Linken
-    .isOnQuest 3961
-step
-    .goto Un'Goro Crater,45.54,8.72
-    >>Talk to |cRXP_FRIENDLY_Larion|r
-    .turnin 4148 >>Turn in Bloodpetal Zapper
-    .target Larion
-    .isOnQuest 4148
-step
-    .goto Un'Goro Crater,45.54,8.72
-    >>Talk to |cRXP_FRIENDLY_Larion|r
-    .turnin 4145 >>Turn in Larion and Muigin
-    .accept 4147 >>Accept Marvon's Workshop
-    .target Larion
-    *Marvon's Workshop: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
-    *Marvon's Workshop: needed for quests in The Temple of Atal'Hakkar
-step
-    .goto Un'Goro Crater,46.43,13.78
-    >>Protect A-Me 01 until you reach Karna Remtravel (Chasing A-Me 01)
-    .complete 4245,1
-step
-    .goto Un'Goro Crater,46.38,13.44
-    >>Talk to |cRXP_FRIENDLY_Karna Remtravel|r
-    .turnin 4245 >>Turn in Chasing A-Me 01
-    .target Karna Remtravel
-step
-    .goto Un'Goro Crater,56.52,12.54
-    >>Go to |cRXP_PICK_Northern Crystal Pylon|r and do what the quest asks (The Northern Pylon)
-    .complete 4285,1
-step
-    .goto Un'Goro Crater,77.16,49.98
-    >>Go to |cRXP_PICK_Eastern Crystal Pylon|r and do what the quest asks (The Eastern Pylon)
-    .complete 4287,1
-step
-    .goto Un'Goro Crater,49.46,48.48
-    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)
-    *Un'Goro Soil: keep it, you turn it in when you go to Ghede in Thunder Bluff
-    .complete 3761,1
-    .isOnQuest 3761
-step
-    .goto Un'Goro Crater,23.86,59.19
-    >>Go to |cRXP_PICK_Western Crystal Pylon|r and do what the quest asks (The Western Pylon)
-    .complete 4288,1
-step
-    .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
     .turnin 4285 >>Turn in The Northern Pylon
     .turnin 4287 >>Turn in The Eastern Pylon
     .turnin 4288 >>Turn in The Western Pylon
@@ -328,9 +313,26 @@ step
     .turnin 4321 >>Turn in Making Sense of It
     .target J.D. Collie
 step
-    .goto Un'Goro Crater,44.66,8.10,0
+    .goto Un'Goro Crater,43.95,7.14
+    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r
+    .turnin 3881 >>Turn in Expedition Salvation
+    .turnin 3884 >>Turn in Williden's Journal
+    .target Williden Marshal
+step
+    .goto Un'Goro Crater,43.89,7.24
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    .turnin 3883 >>Turn in Alien Ecology
+    .target Hol'anyee Marshal
+step
+    .goto Un'Goro Crater,43.89,7.24,0
     >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
+step
+    .goto Un'Goro Crater,43.89,7.24
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards
+    .target Hol'anyee Marshal
+    *Hol'anyee's Big Book of Big Lizards: keep it, you turn it in when you go to Tiala Whitemane in Mount Hyjal
 step
     .goto Un'Goro Crater,44.66,8.10
     >>Talk to |cRXP_FRIENDLY_Linken|r
@@ -360,11 +362,11 @@ step
     .use 280459
     .accept 87494 >>Accept Microcrystal Contamination
 step
-    .goto Un'Goro Crater,29.60,42.20
-    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r or |cRXP_ENEMY_Elder Diemetradon|r. Loot |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
+    .goto Un'Goro Crater,29.20,42.40
     >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r (Beware of Pterrordax)
-    .complete 87494,1
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r or |cRXP_ENEMY_Elder Diemetradon|r. Loot |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
     .complete 4501,2
+    .complete 87494,1
     .mob Frenzied Pterrordax
     .mob Elder Diemetradon
 step
@@ -377,6 +379,15 @@ step
     >>Go to |cRXP_PICK_Fire Plume Ridge Hot Spot|r and do what the quest asks (Finding the Source)
     .complete 974,1
     .use 12472
+step
+    .goto Un'Goro Crater,49.41,49.33
+    >>Kill |cRXP_ENEMY_Living Blaze|r, |cRXP_ENEMY_Scorching Elemental|r or |cRXP_ENEMY_Blazerunner|r (elite, bring help). Loot |cRXP_LOOT_Un'Goro Ash|r (Volcanic Activity)
+    *Volcanic Activity: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
+    .complete 4502,1
+    .mob Living Blaze
+    .mob Scorching Elemental
+    .mob Blazerunner
+    .isOnQuest 4502
 step
     .goto Un'Goro Crater,49.41,49.33
     >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help) (It's Dangerous to Go Alone)
@@ -400,11 +411,6 @@ step
     .accept 87492 >>Accept Uncanny Crystal
     .target Torwa Pathfinder
 step
-    .goto Un'Goro Crater,79.65,49.83
-    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r (The Bait for Lar'korwi)
-    .complete 4292,1
-    .mob Lar'korwi
-step
     .goto Un'Goro Crater,67.05,15.27
     >>Kill |cRXP_ENEMY_Un'Goro Thunderer|r. Loot |cRXP_LOOT_Un'Goro Thunderer Pelt|r (The Apes of Un'Goro)
     >>Kill |cRXP_ENEMY_Un'Goro Gorilla|r. Loot |cRXP_LOOT_Un'Goro Gorilla Pelt|r (The Apes of Un'Goro)
@@ -416,18 +422,17 @@ step
     .mob Un'Goro Gorilla
     .mob Un'Goro Stomper
 step
-    .goto Un'Goro Crater,66.26,75.15
-    >>Open |cRXP_PICK_Damaged Blue Crystal|r. Loot |cRXP_LOOT_Damaged Blue Crystal|r (Uncanny Crystal)
-    .complete 87492,1
-step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 87492 >>Turn in Uncanny Crystal
-    .turnin 4292 >>Turn in The Bait for Lar'korwi
     .turnin 4289 >>Turn in The Apes of Un'Goro
     .turnin 87494 >>Turn in Microcrystal Contamination
     .accept 4301 >>Accept The Mighty U'cha
     .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,79.65,49.83
+    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r (The Bait for Lar'korwi)
+    .complete 4292,1
+    .mob Lar'korwi
 step
     .goto Un'Goro Crater,68.34,12.24
     >>Kill |cRXP_ENEMY_U'cha|r. Loot |cRXP_LOOT_U'cha's Pelt|r (The Mighty U'cha)
@@ -444,12 +449,6 @@ step
     .turnin 3962 >>Turn in It's Dangerous to Go Alone
     .target Linken
     .isOnQuest 3962
-step
-    .goto Un'Goro Crater,43.89,7.24
-    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
-    .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards
-    .target Hol'anyee Marshal
-    *Hol'anyee's Big Book of Big Lizards: keep it, you turn it in when you go to Tiala Whitemane in Mount Hyjal
 step
     .goto Un'Goro Crater,43.71,8.29
     >>Escort Ringo to Spraggle Frock at Marshal's Refuge (A Little Help From My Friends)
@@ -469,15 +468,6 @@ step
     .target Krakle
     *The New Springs: keep it, you turn it in when you go to Donova Snowden in Winterspring
 step
-    .goto Un'Goro Crater,48.33,51.60
-    >>Kill |cRXP_ENEMY_Living Blaze|r, |cRXP_ENEMY_Scorching Elemental|r or |cRXP_ENEMY_Blazerunner|r (elite, bring help). Loot |cRXP_LOOT_Un'Goro Ash|r (Volcanic Activity)
-    *Volcanic Activity: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
-    .complete 4502,1
-    .mob Living Blaze
-    .mob Scorching Elemental
-    .mob Blazerunner
-    .isOnQuest 4502
-step
     .goto Un'Goro Crater,54.30,62.88
     >>Kill |cRXP_ENEMY_Primal Ooze|r or |cRXP_ENEMY_Gargantuan Ooze|r. Loot |cRXP_LOOT_Merged Ooze Sample|r (Melding of Influences)
     *Melding of Influences: keep it, you turn it in when you go to Chemist Fuely in Undercity
@@ -486,7 +476,13 @@ step
     .mob Gargantuan Ooze
     .isOnQuest 4642
 step
+    .goto Un'Goro Crater,66.26,75.15
+    >>Open |cRXP_PICK_Damaged Blue Crystal|r. Loot |cRXP_LOOT_Damaged Blue Crystal|r (Uncanny Crystal)
+    .complete 87492,1
+step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 87492 >>Turn in Uncanny Crystal
+    .turnin 4292 >>Turn in The Bait for Lar'korwi
     .turnin 4301 >>Turn in The Mighty U'cha
     .target Torwa Pathfinder

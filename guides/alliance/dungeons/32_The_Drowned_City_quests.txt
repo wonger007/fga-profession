@@ -26,11 +26,15 @@ step
     .goto Stranglethorn Vale,44.10,9.54
     >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
     >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
-    >>Kill |cRXP_ENEMY_Kurzen Medicine Man|r. Loot |cRXP_LOOT_Jungle Remedy|r (Bad Medicine)
     .complete 204,2
     .complete 203,1
-    .complete 204,1
     .mob Kurzen Jungle Fighter
+step
+    .goto Stranglethorn Vale,46.94,7.29
+    >>Kill |cRXP_ENEMY_Kurzen Headshrinker|r, |cRXP_ENEMY_Kurzen Witch Doctor|r or |cRXP_ENEMY_Kurzen Medicine Man|r. Loot |cRXP_LOOT_Jungle Remedy|r (Bad Medicine)
+    .complete 204,1
+    .mob Kurzen Headshrinker
+    .mob Kurzen Witch Doctor
     .mob Kurzen Medicine Man
 step
     .goto Stranglethorn Vale,38.02,3.33
@@ -66,7 +70,7 @@ step
     .accept 205 >>Accept Troll Witchery
     .target Brother Nimetz
 step
-    .goto Stranglethorn Vale,45.06,34.07
+    .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
     .complete 205,1
     .mob Skullsplitter Mystic

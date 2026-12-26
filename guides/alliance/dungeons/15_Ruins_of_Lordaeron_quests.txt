@@ -29,13 +29,9 @@ step
     .use 268535
     .accept 95195 >>Accept Bloodied Insignia
 step
-    .goto Undercity,72.41,11.37
-    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
-    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot |cRXP_LOOT_Bloodied Insignia|r (Bloodied Insignia)
+    .goto Stormwind City,68.00,28.90,0
+    >>You already carry |cRXP_LOOT_Bloodied Insignia|r (Bloodied Insignia)
     .complete 95195,1
-    .mob Skeleton
-    .mob Cadaver
-    .mob Ragged Ghoul
 step
     .goto Stormwind City,68.00,28.90
     >>Talk to |cRXP_FRIENDLY_Lady Dena Kennedy|r

@@ -177,6 +177,7 @@ step
     .mob Twilight Fanatic
     .mob Twilight Champion
     .mob Twilight Corrupter
+    .target Rog'mar Scout
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
@@ -230,6 +231,11 @@ step
     .mob Twilight Warlock
     .mob Twilight Outrider
 step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
+    .turnin 94975 >>Turn in A Token of Vengeance
+    .target Da'grosh
+step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r
     .turnin 94972 >>Turn in Tome of Twilight
@@ -246,18 +252,11 @@ step
     .accept 94974 >>Accept Key Ingredients
     .target Kreza Darkthorn
 step
-    .goto 2548,33.47,37.93,0
-    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
-    .complete 94974,1
-step
-    .goto 2548,33.47,37.93
-    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94975 >>Turn in A Token of Vengeance
-    .target Da'grosh
-step
     .goto 2548,59.92,45.97,0
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     .complete 94974,2
+    .complete 94974,1
 step
     .goto 2548,59.92,45.97
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r

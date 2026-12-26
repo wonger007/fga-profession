@@ -13,33 +13,30 @@ step
     *Taking Back Silithus: from Cenarion Emissary Blackhoof in Orgrimmar
     +On my way
 step
-    .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
-    .accept 8277 >>Accept Deadly Desert Venom
-    .target Beetix Ficklespragg
-step
     .goto Silithus,51.15,38.29
     >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
     .turnin -8276,1 >>Turn in Taking Back Silithus if you have it
     .accept 8280 >>Accept Securing the Supply Lines
     .target Windcaller Proudhorn
 step
-    .goto Silithus,49.20,34.18
-    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
-    .accept 8304 >>Accept Dearest Natalia
-    .target Commander Mar'alith
+    .goto Silithus,51.61,38.63
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    .accept 8277 >>Accept Deadly Desert Venom
+    .target Beetix Ficklespragg
 step
-    .goto Silithus,52.97,27.05
+    .goto Silithus,58.87,31.26
+    >>Kill |cRXP_ENEMY_Dredge Striker|r (Securing the Supply Lines)
+    .complete 8280,1
+    .mob Dredge Striker
+step
+    .goto Silithus,61.84,26.60
     >>Kill |cRXP_ENEMY_Stonelash Scorpid|r. Loot |cRXP_LOOT_Stonelash Scorpid Stinger|r (Deadly Desert Venom)
     .complete 8277,1
     .mob Stonelash Scorpid
 step
-    .goto Silithus,56.37,23.93
-    >>Kill |cRXP_ENEMY_Dredge Striker|r (Securing the Supply Lines)
+    .goto Silithus,56.04,26.97
     >>Kill |cRXP_ENEMY_Sand Skitterer|r. Loot |cRXP_LOOT_Sand Skitterer Fang|r (Deadly Desert Venom)
-    .complete 8280,1
     .complete 8277,2
-    .mob Dredge Striker
     .mob Sand Skitterer
 step
     .goto Silithus,51.61,38.63
@@ -47,10 +44,6 @@ step
     .turnin 8277 >>Turn in Deadly Desert Venom
     .accept 8278 >>Accept Noggle's Last Hope
     .target Beetix Ficklespragg
-step
-    .goto Silithus,51.35,38.27
-    >>Click |cRXP_PICK_Wanted Poster: Deathclasp|r
-    .accept 8283 >>Accept WANTED: Deathclasp, Terror of the Sands
 step
     .goto Silithus,51.15,38.29
     >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
@@ -73,12 +66,21 @@ step
     .accept 8318 >>Accept Secret Communication
     .target Bor Wildmane
 step
-    .goto Silithus,39.55,42.86
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    .accept 8304 >>Accept Dearest Natalia
+    .target Commander Mar'alith
+step
+    .goto Silithus,24.10,9.70
+    >>Open |cRXP_PICK_Twilight Tablet Fragment|r. Loot |cRXP_LOOT_Twilight Tablet Fragment|r (The Twilight Mystery)
+    .complete 8284,1
+step
+    .goto Silithus,26.36,34.05
     >>Kill |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
     .complete 8320,1
     .mob Twilight Geolord
 step
-    .goto Silithus,37.66,55.64
+    .goto Silithus,33.03,43.96
     >>Kill |cRXP_ENEMY_Dredge Crusher|r (Stepping Up Security)
     .complete 8281,1
     .mob Dredge Crusher
@@ -99,10 +101,17 @@ step
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r or do what the quest asks there (Dearest Natalia)
-    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r or do what the quest asks there (Dearest Natalia)
     .complete 8304,1
-    .complete 8304,2
     .target Frankal Stonebridge
+step
+    .goto Silithus,41.28,88.45
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
+    .turnin 8308 >>Turn in Brann Bronzebeard's Lost Letter
+    .target Rutgar Glyphshaper
+step
+    .goto Silithus,41.28,88.45
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r or do what the quest asks there (Dearest Natalia)
+    .complete 8304,2
     .target Rutgar Glyphshaper
 step
     .goto Silithus,40.57,83.91
@@ -127,13 +136,40 @@ step
     .accept 8306 >>Accept Into The Maw of Madness
     .target Commander Mar'alith
 step
-    .goto Silithus,24.10,9.70
-    >>Open |cRXP_PICK_Twilight Tablet Fragment|r. Loot |cRXP_LOOT_Twilight Tablet Fragment|r (The Twilight Mystery)
-    .complete 8284,1
-step
-    .goto Silithus,81.87,18.93,0
+    .goto Silithus,49.20,34.18,0
     >>Go to |cRXP_PICK_Mistress Natalia Mar'alith|r and do what the quest asks (Into The Maw of Madness)
     .complete 8306,1
+    .target Mistress Natalia Mar'alith
+step
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    .turnin 8306 >>Turn in Into The Maw of Madness
+    .target Commander Mar'alith
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    .turnin 8284 >>Turn in The Twilight Mystery
+    .accept 8285 >>Accept The Deserter
+    .target Geologist Larksbane
+step
+    .goto Silithus,51.35,38.27
+    >>Click |cRXP_PICK_Wanted Poster: Deathclasp|r
+    .accept 8283 >>Accept WANTED: Deathclasp, Terror of the Sands
+step
+    .goto Silithus,51.61,38.63
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    .turnin 8278 >>Turn in Noggle's Last Hope
+    .target Beetix Ficklespragg
+step
+    .goto Silithus,51.63,38.50
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
+    .accept 8282 >>Accept Noggle's Lost Satchel
+    .target Noggle Ficklespragg
+step
+    .goto Silithus,72.39,15.58
+    >>Kill |cRXP_ENEMY_Vyral the Vile|r. Loot |cRXP_LOOT_Vyral's Signet Ring|r (Vyral the Vile)
+    .complete 8321,1
+    .mob Vyral the Vile
 step
     .goto Silithus,81.87,18.93
     >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
@@ -148,73 +184,43 @@ step
     *Only if you have done Wasteland (1124, starts in Moonglade)
     .isQuestTurnedIn 1124
 step
-    .goto Silithus,72.39,15.58
-    >>Kill |cRXP_ENEMY_Vyral the Vile|r. Loot |cRXP_LOOT_Vyral's Signet Ring|r (Vyral the Vile)
-    .complete 8321,1
-    .mob Vyral the Vile
-step
-    .goto Silithus,49.67,37.46
-    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
-    .turnin 8284 >>Turn in The Twilight Mystery
-    .accept 8285 >>Accept The Deserter
-    .target Geologist Larksbane
-step
-    .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
-    .turnin 8278 >>Turn in Noggle's Last Hope
-    .target Beetix Ficklespragg
-step
-    .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
-    .accept 8282 >>Accept Noggle's Lost Satchel
-    .target Noggle Ficklespragg
-step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
     .turnin 8285 >>Turn in The Deserter
     .accept 8279 >>Accept The Twilight Lexicon
     .target Hermit Ortell
 step
+    .goto Silithus,45.07,92.31
+    >>Kill |cRXP_ENEMY_Deathclasp|r (elite, bring help). Loot |cRXP_LOOT_Deathclasp's Pincer|r (WANTED: Deathclasp, Terror of the Sands)
+    >>Open |cRXP_PICK_Noggle's Satchel|r. Loot |cRXP_LOOT_Noggle's Satchel|r (Noggle's Lost Satchel)
+    .complete 8283,1
+    .complete 8282,1
+    .mob Deathclasp
+step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
     .accept 8309 >>Accept Glyph Chasing
     .target Rutgar Glyphshaper
+step
+    .goto Silithus,40.81,88.86,0
+    >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where (Glyph Chasing)
+    .complete 8309,3
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
     .accept 8310 >>Accept Breaking the Code
     .target Frankal Stonebridge
 step
-    .goto Silithus,16.09,86.37
-    >>Kill |cRXP_ENEMY_Twilight Keeper Exeter|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 2|r (The Twilight Lexicon)
-    .complete 8279,2
-    .mob Twilight Keeper Exeter
+    .goto Silithus,52.34,78.47
+    >>Kill |cRXP_ENEMY_Hive'Regal Spitfire|r, |cRXP_ENEMY_Hive'Regal Slavemaker|r or |cRXP_ENEMY_Hive'Regal Hive Lord|r (elite, bring help). Loot |cRXP_LOOT_Hive'Regal Silithid Brain|r (Breaking the Code)
+    .complete 8310,3
+    .mob Hive'Regal Spitfire
+    .mob Hive'Regal Slavemaker
+    .mob Hive'Regal Hive Lord
 step
-    .goto Silithus,34.31,63.72
-    >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Reaver|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r (elite, bring help). Loot |cRXP_LOOT_Hive'Zora Silithid Brain|r (Breaking the Code)
-    .complete 8310,2
-    .mob Hive'Zora Wasp
-    .mob Hive'Zora Reaver
-    .mob Hive'Zora Hive Sister
-step
-    .goto Silithus,39.23,44.56
-    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (Secret Communication)
-    .complete 8318,1
-    .mob Twilight Avenger
-    .mob Twilight Geolord
-    .mob Twilight Stonecaller
-step
-    .goto Silithus,26.35,36.62
-    >>Kill |cRXP_ENEMY_Twilight Keeper Mayna|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 1|r (The Twilight Lexicon)
-    .complete 8279,1
-    .mob Twilight Keeper Mayna
-step
-    .goto Silithus,42.14,30.36
-    >>Kill |cRXP_ENEMY_Hive'Ashi Defender|r, |cRXP_ENEMY_Hive'Ashi Swarmer|r or |cRXP_ENEMY_Hive'Ashi Stinger|r (elite, bring help). Loot |cRXP_LOOT_Hive'Ashi Silithid Brain|r (Breaking the Code)
-    .complete 8310,1
-    .mob Hive'Ashi Defender
-    .mob Hive'Ashi Swarmer
-    .mob Hive'Ashi Stinger
+    .goto Silithus,37.27,62.50
+    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r (Glyph Chasing)
+    .complete 8309,2
 step
     .goto Silithus,40.86,42.22
     >>Kill |cRXP_ENEMY_Twilight Keeper Havunth|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 3|r (The Twilight Lexicon)
@@ -225,20 +231,29 @@ step
     >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r (Glyph Chasing)
     .complete 8309,1
 step
-    .goto Silithus,37.27,62.50,0
-    >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where (Glyph Chasing)
-    .complete 8309,3
+    .goto Silithus,46.44,22.98
+    >>Kill |cRXP_ENEMY_Hive'Ashi Swarmer|r, |cRXP_ENEMY_Hive'Ashi Defender|r or |cRXP_ENEMY_Hive'Ashi Stinger|r (elite, bring help). Loot |cRXP_LOOT_Hive'Ashi Silithid Brain|r (Breaking the Code)
+    .complete 8310,1
+    .mob Hive'Ashi Swarmer
+    .mob Hive'Ashi Defender
+    .mob Hive'Ashi Stinger
 step
-    .goto Silithus,37.27,62.50
-    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r (Glyph Chasing)
-    .complete 8309,2
+    .goto Silithus,26.35,36.62
+    >>Kill |cRXP_ENEMY_Twilight Keeper Mayna|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 1|r (The Twilight Lexicon)
+    .complete 8279,1
+    .mob Twilight Keeper Mayna
 step
-    .goto Silithus,52.34,78.47
-    >>Kill |cRXP_ENEMY_Hive'Regal Spitfire|r, |cRXP_ENEMY_Hive'Regal Slavemaker|r or |cRXP_ENEMY_Hive'Regal Hive Lord|r (elite, bring help). Loot |cRXP_LOOT_Hive'Regal Silithid Brain|r (Breaking the Code)
-    .complete 8310,3
-    .mob Hive'Regal Spitfire
-    .mob Hive'Regal Slavemaker
-    .mob Hive'Regal Hive Lord
+    .goto Silithus,34.31,63.72
+    >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Reaver|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r (elite, bring help). Loot |cRXP_LOOT_Hive'Zora Silithid Brain|r (Breaking the Code)
+    .complete 8310,2
+    .mob Hive'Zora Wasp
+    .mob Hive'Zora Reaver
+    .mob Hive'Zora Hive Sister
+step
+    .goto Silithus,16.09,86.37
+    >>Kill |cRXP_ENEMY_Twilight Keeper Exeter|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 2|r (The Twilight Lexicon)
+    .complete 8279,2
+    .mob Twilight Keeper Exeter
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
@@ -248,16 +263,8 @@ step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
     .turnin 8309 >>Turn in Glyph Chasing
-    .turnin 8308 >>Turn in Brann Bronzebeard's Lost Letter
     .accept 8314 >>Accept Unraveling the Mystery
     .target Rutgar Glyphshaper
-step
-    .goto Silithus,44.56,91.38
-    >>Open |cRXP_PICK_Noggle's Satchel|r. Loot |cRXP_LOOT_Noggle's Satchel|r (Noggle's Lost Satchel)
-    >>Kill |cRXP_ENEMY_Deathclasp|r (elite, bring help). Loot |cRXP_LOOT_Deathclasp's Pincer|r (WANTED: Deathclasp, Terror of the Sands)
-    .complete 8282,1
-    .complete 8283,1
-    .mob Deathclasp
 step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
@@ -296,15 +303,23 @@ step
     .complete 8315,1
     .mob Emissary Roman'khan
 step
-    .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
-    .turnin 8321 >>Turn in Vyral the Vile
-    .target Huum Wildmane
+    .goto Silithus,40.86,42.22
+    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (Secret Communication, True Believers)
+    .complete 8318,1
+    .complete 8323,1
+    .mob Twilight Avenger
+    .mob Twilight Geolord
+    .mob Twilight Stonecaller
 step
     .goto Silithus,48.57,37.78
     >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
     .turnin 8318 >>Turn in Secret Communication
     .target Bor Wildmane
+step
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .turnin 8321 >>Turn in Vyral the Vile
+    .target Huum Wildmane
 step
     .goto Silithus,49.67,37.46
     >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
@@ -313,7 +328,6 @@ step
 step
     .goto Silithus,49.20,34.18
     >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
-    .turnin 8306 >>Turn in Into The Maw of Madness
     .turnin 8287 >>Turn in A Terrible Purpose
     .target Commander Mar'alith
 step
@@ -321,13 +335,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Vish Kozus|r
     .turnin 8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
     .target Vish Kozus
-step
-    .goto Silithus,67.49,17.04
-    >>Kill |cRXP_ENEMY_Twilight Overlord|r, |cRXP_ENEMY_Twilight Avenger|r or |cRXP_ENEMY_Twilight Flamereaver|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
-    .complete 8323,1
-    .mob Twilight Overlord
-    .mob Twilight Avenger
-    .mob Twilight Flamereaver
 step
     .goto Silithus,81.87,18.93
     >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r

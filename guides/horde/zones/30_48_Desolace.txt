@@ -16,22 +16,10 @@ step
     *The Visiting Mage: from Magtoor in Swamp of Sorrows
     +On my way
 step
-    .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
-    .accept 5561 >>Accept Kodo Roundup
-    .target Smeed Scrabblescrew
-step
-    .goto Desolace,56.29,59.68
-    >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r
-    .accept 1367 >>Accept Magram Alliance
-    .accept 1368 >>Accept Gelkis Alliance
-    .target Gurda Wildmane
-step
-    .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
-    .turnin -1362,1 >>Turn in The Kolkar of Desolace if you have it
-    .target Felgur Twocuts
-    .isOnQuest 1362
+    .goto Desolace,25.32,67.05
+    >>Talk to |cRXP_FRIENDLY_Aka'rai|r
+    .accept 97265 >>Accept Hate the Hatefury
+    .target Aka'rai
 step
     .goto Desolace,52.57,54.39
     >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
@@ -65,25 +53,6 @@ step
     .target Maurin Bonesplitter
     .isQuestTurnedIn 1433
 step
-    .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin -93464,1 >>Turn in The Visiting Mage if you have it
-    .accept 5741 >>Accept Sceptre of Light
-    .target Azore Aldamort
-step
-    .goto Desolace,54.80,27.79
-    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r. Loot |cRXP_LOOT_Infused Burning Gem|r (The Burning of Spirits)
-    .complete 1435,1
-    .mob Burning Blade Felsworn
-    .mob Burning Blade Augur
-    .mob Burning Blade Adept
-    .isOnQuest 1435
-step
-    .goto Desolace,55.17,30.15
-    >>Kill |cRXP_ENEMY_Burning Blade Seer|r. Loot |cRXP_LOOT_Sceptre of Light|r (Sceptre of Light)
-    .complete 5741,1
-    .mob Burning Blade Seer
-step
     .goto Desolace,54.80,27.79
     >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r until you get |cRXP_LOOT_Flayed Demon Skin|r, then use it to start the quest
     .mob Burning Blade Felsworn
@@ -93,34 +62,23 @@ step
     .use 20310
     .accept 1480 >>Accept The Corrupter
 step
+    .goto Desolace,54.80,27.79
+    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r. Loot |cRXP_LOOT_Infused Burning Gem|r (The Burning of Spirits)
+    .complete 1435,1
+    .mob Burning Blade Felsworn
+    .mob Burning Blade Augur
+    .mob Burning Blade Adept
+    .isOnQuest 1435
+step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin 5741 >>Turn in Sceptre of Light
+    .accept 5741 >>Accept Sceptre of Light
     .target Azore Aldamort
 step
-    .goto Desolace,25.32,67.05
-    >>Talk to |cRXP_FRIENDLY_Aka'rai|r
-    .accept 97265 >>Accept Hate the Hatefury
-    .target Aka'rai
-step
-    .goto Desolace,25.05,72.27
-    >>Talk to |cRXP_FRIENDLY_Roon Wildmane|r
-    .accept 5763 >>Accept Hunting in Stranglethorn
-    .target Roon Wildmane
-    *Hunting in Stranglethorn: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
-step
-    .goto Desolace,36.22,79.25
-    >>Talk to |cRXP_FRIENDLY_Uthek the Wise|r
-    .turnin 1368 >>Turn in Gelkis Alliance
-    .target Uthek the Wise
-step
-    .goto Desolace,51.47,59.16
-    >>Kill |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r or |cRXP_ENEMY_Ancient Kodo|r (Kodo Roundup)
-    .complete 5561,1
-    .use 13892
-    .mob Aged Kodo
-    .mob Dying Kodo
-    .mob Ancient Kodo
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .turnin 1480 >>Turn in The Corrupter
+    .target Maurin Bonesplitter
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
@@ -130,9 +88,27 @@ step
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
-    .turnin 1480 >>Turn in The Corrupter
     .accept 1481 >>Accept The Corrupter
     .target Maurin Bonesplitter
+step
+    .goto Desolace,60.86,61.86
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    .accept 5561 >>Accept Kodo Roundup
+    .target Smeed Scrabblescrew
+step
+    .goto Desolace,51.47,59.16
+    >>Kill |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r or |cRXP_ENEMY_Ancient Kodo|r (Kodo Roundup)
+    .complete 5561,1
+    .use 13892
+    .mob Aged Kodo
+    .mob Dying Kodo
+    .mob Ancient Kodo
+step
+    .goto Desolace,56.29,59.68
+    >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r
+    .accept 1367 >>Accept Magram Alliance
+    .accept 1368 >>Accept Gelkis Alliance
+    .target Gurda Wildmane
 step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
@@ -145,21 +121,21 @@ step
     .target Warug
 step
     .goto Desolace,74.44,24.35
-    >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Hate the Hatefury)
-    .complete 97265,4
-    .mob Hatefury Felsworn
-step
-    .goto Desolace,74.44,24.35
     >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Befouled by Satyr)
     .complete 1434,2
     .mob Hatefury Felsworn
     .isOnQuest 1434
 step
+    .goto Desolace,74.44,24.35
+    >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Hate the Hatefury)
+    .complete 97265,4
+    .mob Hatefury Felsworn
+step
     .goto Desolace,76.47,23.63
-    >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot |cRXP_LOOT_Shadowstalker Scalp|r (The Corrupter)
     >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r (Hate the Hatefury)
-    .complete 1481,1
+    >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot |cRXP_LOOT_Shadowstalker Scalp|r (The Corrupter)
     .complete 97265,3
+    .complete 1481,1
     .mob Hatefury Shadowstalker
 step
     .goto Desolace,77.57,22.22
@@ -195,6 +171,16 @@ step
     .complete 97265,5
     .mob Hatefury Rogue
 step
+    .goto Desolace,55.17,30.15
+    >>Kill |cRXP_ENEMY_Burning Blade Seer|r. Loot |cRXP_LOOT_Sceptre of Light|r (Sceptre of Light)
+    .complete 5741,1
+    .mob Burning Blade Seer
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    .turnin 5741 >>Turn in Sceptre of Light
+    .target Azore Aldamort
+step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
     .turnin 1481 >>Turn in The Corrupter
@@ -213,14 +199,30 @@ step
     *Alliance Relations: keep it, you turn it in when you go to Keldran in Orgrimmar
     .isQuestTurnedIn 1434
 step
+    .goto Desolace,36.22,79.25
+    >>Talk to |cRXP_FRIENDLY_Uthek the Wise|r
+    .turnin 1368 >>Turn in Gelkis Alliance
+    .target Uthek the Wise
+step
+    .goto Desolace,25.05,72.27
+    >>Talk to |cRXP_FRIENDLY_Roon Wildmane|r
+    .accept 5763 >>Accept Hunting in Stranglethorn
+    .target Roon Wildmane
+    *Hunting in Stranglethorn: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
+step
     .goto Desolace,25.32,67.05
     >>Talk to |cRXP_FRIENDLY_Aka'rai|r
     .turnin 97265 >>Turn in Hate the Hatefury
     .target Aka'rai
 step
-    .goto Desolace,22.64,71.97,0
+    .goto Desolace,25.82,68.21,0
     >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
+step
+    .goto Desolace,25.82,68.21
+    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
+    .accept 5381 >>Accept Hand of Iruxos
+    .target Taiga Wisemane
 step
     .goto Desolace,22.64,71.97
     >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r
@@ -231,11 +233,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r
     .accept 6143 >>Accept Other Fish to Fry
     .target Drulzegar Skraghook
-step
-    .goto Desolace,25.82,68.21
-    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
-    .accept 5381 >>Accept Hand of Iruxos
-    .target Taiga Wisemane
 step
     .goto Desolace,45.40,75.29
     >>Talk to |cRXP_FRIENDLY_Rigger Gizelton|r
@@ -248,6 +245,7 @@ step
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
+    .turnin -1362,1 >>Turn in The Kolkar of Desolace if you have it
     .accept 1365 >>Accept Khan Dez'hepah
     .target Felgur Twocuts
 step
@@ -307,10 +305,22 @@ step
     .accept 6027 >>Accept Book of the Ancients
     .target Azore Aldamort
 step
-    .goto Desolace,36.25,23.14
+    .goto Desolace,36.07,30.41
+    >>Click |cRXP_PICK_Rackmore's Log|r
+    .accept 6161 >>Accept Claim Rackmore's Treasure!
+step
+    .goto Desolace,36.05,24.78
+    >>Kill |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
     >>Kill |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
+    .complete 6143,3
     .complete 6143,2
+    .mob Slitherblade Sorceress
     .mob Slitherblade Naga
+step
+    .goto Desolace,31.97,18.97
+    >>Kill |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
+    .complete 6143,1
+    .mob Slitherblade Myrmidon
 step
     .goto Desolace,28.24,6.67
     >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r (Book of the Ancients)
@@ -319,25 +329,6 @@ step
     .complete 1482,1
     .mob Lord Kragaru
     .mob Slitherblade Oracle
-step
-    .goto Desolace,31.97,18.97
-    >>Kill |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
-    .complete 6143,1
-    .mob Slitherblade Myrmidon
-step
-    .goto Desolace,36.05,24.78
-    >>Kill |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
-    .complete 6143,3
-    .mob Slitherblade Sorceress
-step
-    .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin 6027 >>Turn in Book of the Ancients
-    .target Azore Aldamort
-step
-    .goto Desolace,36.07,30.41
-    >>Click |cRXP_PICK_Rackmore's Log|r
-    .accept 6161 >>Accept Claim Rackmore's Treasure!
 step
     .goto Desolace,30.60,31.90
     >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
@@ -374,6 +365,7 @@ step
     >>Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks (Portals of the Legion)
     .complete 5581,1
     .use 14547
+    .target Demon Portal Guardian
 step
     .goto Desolace,69.28,76.40
     >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
@@ -408,7 +400,7 @@ step
     .turnin 5581 >>Turn in Portals of the Legion
     .target Taiga Wisemane
 step
-    .goto Desolace,34.55,23.24
+    .goto Desolace,31.97,18.97
     >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
     .complete 6161,2
     .mob Slitherblade Naga
@@ -419,9 +411,20 @@ step
     >>Click |cRXP_PICK_Rackmore's Chest|r
     .turnin 6161 >>Turn in Claim Rackmore's Treasure!
 step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    .turnin 6027 >>Turn in Book of the Ancients
+    .target Azore Aldamort
+step
     .goto Desolace,38.88,27.16,0
     >>|cRXP_WARN_The next quests are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    .turnin -93464,1 >>Turn in The Visiting Mage if you have it
+    .target Azore Aldamort
+    .isOnQuest 93464
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
@@ -429,20 +432,6 @@ step
     .target Azore Aldamort
     *Only if you have done The Visiting Mage (93464, starts in Swamp of Sorrows)
     .isQuestTurnedIn 93464
-step
-    .goto Desolace,33.95,53.50
-    >>Talk to |cRXP_FRIENDLY_Melizza Brimbuzzle|r
-    .accept 6132 >>Accept Get Me Out of Here!
-    .target Melizza Brimbuzzle
-step
-    .goto Desolace,40.15,61.58
-    >>Melizza Brimbuzzle escorted to safety (Get Me Out of Here!)
-    .complete 6132,1
-step
-    .goto Desolace,47.83,61.83
-    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
-    .accept 6134 >>Accept Ghost-o-plasm Round Up
-    .target Hornizz Brimbuzzle
 step
     .goto Desolace,47.51,54.62
     >>Click |cRXP_PICK_Extinguished Campfire|r
@@ -458,24 +447,56 @@ step
     .accept 93225 >>Accept Carved Centaur Totems
     .target Gurda Wildmane
 step
-    .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
-    .turnin 79229 >>Turn in Highway Robbery
-    .accept 5501 >>Accept Bone Collector
-    .accept 79235 >>Accept On the Lam
-    .target Bibbly F'utzbuckle
-    *On the Lam: keep it, you turn it in when you go to Tokal in Stranglethorn Vale
+    .goto Desolace,43.47,78.93
+    >>Talk to |cRXP_FRIENDLY_Umarak|r
+    .accept 96222 >>Accept Khan Hratha
+    .target Umarak
 step
-    .goto Desolace,80.87,76.54
-    >>Kill |cRXP_ENEMY_Gimashi|r. Loot |cRXP_LOOT_Gimashi's Findings|r (Notes on Draenethyst)
-    .complete 93465,1
-    .mob Gimashi
-    .isOnQuest 93465
+    .goto Desolace,23.41,72.58
+    >>Click |cRXP_PICK_Lost Shipping Crate|r
+    .accept 94895 >>Accept Lost Shipping Crate
+    *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
 step
-    .goto Desolace,64.18,91.63
-    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r (Ghost-o-plasm Round Up)
-    .complete 6134,1
-    .mob Centaur Spectre
+    .goto Desolace,28.13,55.59
+    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    *Shadowshard Fragments: keep it, you turn it in when you go to Uthel'nay in Orgrimmar
+    .complete 7068,1
+    .mob Shadowshard Smasher
+    .mob Shadowshard Rumbler
+    .isOnQuest 7068
+step
+    .goto Desolace,29.55,52.00
+    >>Kill |cRXP_ENEMY_Khan Hratha|r (elite, bring help). Loot |cRXP_LOOT_Maraudine Key Fragment|r (Khan Hratha)
+    .complete 96222,1
+    .mob Khan Hratha
+step
+    .goto Desolace,33.95,53.50
+    >>Talk to |cRXP_FRIENDLY_Melizza Brimbuzzle|r
+    .accept 6132 >>Accept Get Me Out of Here!
+    .target Melizza Brimbuzzle
+step
+    .goto Desolace,40.15,61.58
+    >>Melizza Brimbuzzle escorted to safety (Get Me Out of Here!)
+    .complete 6132,1
+step
+    .goto Desolace,47.83,61.83
+    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
+    .turnin 6132 >>Turn in Get Me Out of Here!
+    .accept 6134 >>Accept Ghost-o-plasm Round Up
+    .target Hornizz Brimbuzzle
+step
+    .goto Desolace,43.47,78.93
+    >>Talk to |cRXP_FRIENDLY_Umarak|r
+    .turnin 96222 >>Turn in Khan Hratha
+    .target Umarak
+step
+    .goto Desolace,55.91,77.76
+    >>Kill |cRXP_ENEMY_Jugkar Grim'rod|r (The Corrupter)
+    >>Kill |cRXP_ENEMY_Lord Azrethoc|r (elite, bring help) (The Corrupter)
+    .complete 1488,2
+    .complete 1488,1
+    .mob Jugkar Grim'rod
+    .mob Lord Azrethoc
 step
     .goto Desolace,69.28,76.40
     >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
@@ -484,43 +505,43 @@ step
     .mob Magram Stormer
     .mob Magram Wrangler
 step
-    .goto Desolace,56.95,75.74
-    >>Kill |cRXP_ENEMY_Lord Azrethoc|r (elite, bring help) (The Corrupter)
-    >>Kill |cRXP_ENEMY_Jugkar Grim'rod|r (The Corrupter)
-    .complete 1488,1
-    .complete 1488,2
-    .mob Lord Azrethoc
-    .mob Jugkar Grim'rod
+    .goto Desolace,64.18,91.63
+    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r (Ghost-o-plasm Round Up)
+    .complete 6134,1
+    .mob Centaur Spectre
 step
-    .goto Desolace,43.47,78.93
-    >>Talk to |cRXP_FRIENDLY_Umarak|r
-    .accept 96222 >>Accept Khan Hratha
-    .target Umarak
+    .goto Desolace,80.87,76.54
+    >>Kill |cRXP_ENEMY_Gimashi|r. Loot |cRXP_LOOT_Gimashi's Findings|r (Notes on Draenethyst)
+    .complete 93465,1
+    .mob Gimashi
+    .isOnQuest 93465
 step
-    .goto Desolace,47.83,61.83
-    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
-    .turnin 6132 >>Turn in Get Me Out of Here!
-    .turnin 6134 >>Turn in Ghost-o-plasm Round Up
-    .target Hornizz Brimbuzzle
-step
-    .goto Desolace,52.18,58.57
-    >>Open |cRXP_PICK_Kodo Bones|r. Loot |cRXP_LOOT_Kodo Bone|r (Bone Collector)
-    .complete 5501,1
-step
-    .goto Desolace,52.57,54.39
-    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
-    .turnin 1488 >>Turn in The Corrupter
-    .target Takata Steelblade
+    .goto Desolace,62.33,38.99
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    .turnin 79229 >>Turn in Highway Robbery
+    .accept 5501 >>Accept Bone Collector
+    .accept 79235 >>Accept On the Lam
+    .target Bibbly F'utzbuckle
+    *On the Lam: keep it, you turn it in when you go to Tokal in Stranglethorn Vale
 step
     .goto Desolace,56.29,59.68
     >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r
     .turnin 93225 >>Turn in Carved Centaur Totems
     .target Gurda Wildmane
 step
-    .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
-    .turnin 5501 >>Turn in Bone Collector
-    .target Bibbly F'utzbuckle
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .turnin 1488 >>Turn in The Corrupter
+    .target Takata Steelblade
+step
+    .goto Desolace,52.18,58.57
+    >>Open |cRXP_PICK_Kodo Bones|r. Loot |cRXP_LOOT_Kodo Bone|r (Bone Collector)
+    .complete 5501,1
+step
+    .goto Desolace,47.83,61.83
+    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
+    .turnin 6134 >>Turn in Ghost-o-plasm Round Up
+    .target Hornizz Brimbuzzle
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
@@ -535,28 +556,10 @@ step
     *Abridged Notes on Draenethyst: keep it, you turn it in when you go to Magtoor in Swamp of Sorrows
     .isQuestTurnedIn 93465
 step
-    .goto Desolace,29.55,52.00
-    >>Kill |cRXP_ENEMY_Khan Hratha|r (elite, bring help). Loot |cRXP_LOOT_Maraudine Key Fragment|r (Khan Hratha)
-    .complete 96222,1
-    .mob Khan Hratha
-step
-    .goto Desolace,28.13,55.59
-    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
-    *Shadowshard Fragments: keep it, you turn it in when you go to Uthel'nay in Orgrimmar
-    .complete 7068,1
-    .mob Shadowshard Smasher
-    .mob Shadowshard Rumbler
-    .isOnQuest 7068
-step
-    .goto Desolace,23.41,72.58
-    >>Click |cRXP_PICK_Lost Shipping Crate|r
-    .accept 94895 >>Accept Lost Shipping Crate
-    *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
-step
-    .goto Desolace,43.47,78.93
-    >>Talk to |cRXP_FRIENDLY_Umarak|r
-    .turnin 96222 >>Turn in Khan Hratha
-    .target Umarak
+    .goto Desolace,62.33,38.99
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    .turnin 5501 >>Turn in Bone Collector
+    .target Bibbly F'utzbuckle
 step
     .goto Desolace,62.20,39.63,0
     >>|cRXP_WARN_The next quests are for level 42 and up. If you're lower, do another zone of your level first|r
@@ -568,12 +571,29 @@ step
     .target Willow
     *Twisted Evils: needed for quests in Maraudon
 step
-    .goto Desolace,31.90,63.80
-    >>Talk to |cRXP_FRIENDLY_Cavindra|r
-    .accept 7044 >>Accept Legends of Maraudon
-    .target Cavindra
-    *Legends of Maraudon: keep it, you turn it in when you go to Celebras the Redeemed in Maraudon
-    *Legends of Maraudon: done inside Maraudon. Pick it up now, finish it with a group
+    .goto Desolace,66.25,79.42
+    >>Talk to |cRXP_FRIENDLY_Gorhak|r
+    .accept 93226 >>Accept Buying Friendship: Magram
+    .turnin 93226 >>Turn in Buying Friendship: Magram
+    .target Gorhak
+step
+    .goto Desolace,50.42,86.65
+    >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
+    .accept 7067 >>Accept The Pariah's Instructions
+    .target Centaur Pariah
+    *The Pariah's Instructions: done inside Maraudon. Pick it up now, finish it with a group
+step
+    .goto Desolace,26.87,77.67
+    >>Talk to |cRXP_FRIENDLY_Selendra|r
+    .accept 7064 >>Accept Corruption of Earth and Seed
+    .target Selendra
+    *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group
+step
+    .goto Desolace,23.22,70.33
+    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
+    .accept 7029 >>Accept Vyletongue Corruption
+    .target Vark Battlescar
+    *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group
 step
     .goto Desolace,29.66,60.48
     >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
@@ -582,34 +602,12 @@ step
     .mob Cursed Centaur
     .mob Spirit of Gelk
 step
-    .goto Desolace,23.22,70.33
-    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
-    .accept 7029 >>Accept Vyletongue Corruption
-    .target Vark Battlescar
-    *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group
-step
-    .goto Desolace,26.87,77.67
-    >>Talk to |cRXP_FRIENDLY_Selendra|r
-    .accept 7064 >>Accept Corruption of Earth and Seed
-    .target Selendra
-    *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group
-step
-    .goto Desolace,33.22,65.67
-    >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r (Vyletongue Corruption)
-    .complete 7029,1
-    .complete 7029,2
-step
-    .goto Desolace,50.42,86.65
-    >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
-    .accept 7067 >>Accept The Pariah's Instructions
-    .target Centaur Pariah
-    *The Pariah's Instructions: done inside Maraudon. Pick it up now, finish it with a group
-step
-    .goto Desolace,66.25,79.42
-    >>Talk to |cRXP_FRIENDLY_Gorhak|r
-    .accept 93226 >>Accept Buying Friendship: Magram
-    .turnin 93226 >>Turn in Buying Friendship: Magram
-    .target Gorhak
+    .goto Desolace,31.90,63.80
+    >>Talk to |cRXP_FRIENDLY_Cavindra|r
+    .accept 7044 >>Accept Legends of Maraudon
+    .target Cavindra
+    *Legends of Maraudon: keep it, you turn it in when you go to Celebras the Redeemed in Maraudon
+    *Legends of Maraudon: done inside Maraudon. Pick it up now, finish it with a group
 step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r

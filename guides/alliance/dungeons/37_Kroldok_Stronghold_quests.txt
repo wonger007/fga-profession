@@ -51,31 +51,32 @@ step
     .accept 94889 >>Accept Carving a Path
     .target Sergeant Riftan
 step
-    .goto 2548,29.53,43.40
-    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
-    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
-    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    .goto 2548,28.58,44.24
     >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    .complete 94889,1
-    .complete 94888,1
-    .complete 94889,2
+    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
+    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete 94889,3
-    .mob Twilight Fanatic
-    .mob Twilight Corrupter
+    .complete 94889,2
+    .complete 94888,1
+    .complete 94889,1
     .mob Twilight Champion
+    .mob Twilight Corrupter
+    .mob Twilight Fanatic
+    .target Twilight Enforcer
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin 94889 >>Turn in Carving a Path
     .turnin 94888 >>Turn in No Soldier Left Behind
+    .turnin 94889 >>Turn in Carving a Path
     .accept 94890 >>Accept Bring Me His Head
     .target Sergeant Riftan
 step
     .goto 2548,26.61,47.77
-    >>Kill |cRXP_ENEMY_Twilight Thrall|r (A Small Favor)
+    >>Go to |cRXP_PICK_Twilight Thrall|r and do what the quest asks (A Small Favor)
     .complete 94907,1
     .use 268646
-    .mob Twilight Thrall
+    .target Twilight Thrall
 step
     .goto 2548,25.95,44.24
     >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
@@ -101,12 +102,6 @@ step
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Enter Krol'dok Stronghold with a group|r
-    >>Kill |cRXP_ENEMY_Nar'gurk|r. Loot |cRXP_LOOT_Tome of Twilight|r (Tome of Twilight)
-    .complete 94984,1
-    .mob Nar'gurk
-step
-    .goto 2548,37.45,37.30
-    >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
     >>Kill |cRXP_ENEMY_Tunk|r until you get |cRXP_LOOT_Krol'dok Moulding|r, then use it to start the quest
     .mob Tunk
     .collect 267138,1,94980
@@ -117,14 +112,17 @@ step
     >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
     >>Kill |cRXP_ENEMY_Overlord Mugg|r. Loot |cRXP_LOOT_Eye of Mugg|r (Eye of Mugg)
     >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
+    >>Kill |cRXP_ENEMY_Nar'gurk|r. Loot |cRXP_LOOT_Tome of Twilight|r (Tome of Twilight)
     >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
     .complete 94982,1
     .complete 94983,1
+    .complete 94984,1
     .complete 96771,1
     .mob Overlord Mugg
     .mob Twilight Grunt
     .mob Twilight Warlock
     .mob Twilight Outrider
+    .mob Nar'gurk
     .mob Zalfan Moonshadow
 step
     .goto 2548,30.71,49.06
@@ -139,9 +137,16 @@ step
     .accept 94981 >>Accept Key Ingredients
     .target Alphonse Dumas
 step
-    .goto 2548,66.67,81.01,0
+    .goto 2548,64.46,82.03,0
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     .complete 94981,2
+    .complete 94981,1
+step
+    .goto 2548,64.46,82.03
+    >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r
+    .turnin 94981 >>Turn in Key Ingredients
+    .target Alphonse Dumas
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
@@ -159,15 +164,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Melanie Sable|r
     .turnin 94998 >>Turn in Curios of Curiosity
     .target Melanie Sable
-step
-    .goto 2548,64.46,82.03,0
-    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
-    .complete 94981,1
-step
-    .goto 2548,64.46,82.03
-    >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r
-    .turnin 94981 >>Turn in Key Ingredients
-    .target Alphonse Dumas
 step
     .goto Alterac Mountains,17.80,65.95
     >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r

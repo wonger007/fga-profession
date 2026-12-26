@@ -115,10 +115,10 @@ step
     .target Mathrengyl Bearwalker
 step
     .goto Azshara,66.75,18.80
-    >>Kill |cRXP_ENEMY_Prince Halanox|r (elite, bring help) (Blackmaw Counter-Offensive)
+    >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
     .complete 86814,1
     .use 235518
-    .mob Prince Halanox
+    .target Prince Halanox
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r

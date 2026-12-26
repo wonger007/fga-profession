@@ -182,6 +182,7 @@ step
     .mob Lord Vyletongue
     .mob Noxxion
     .mob Noxxion's Spawn
+    .target Noxxious Scion
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r

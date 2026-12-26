@@ -115,18 +115,18 @@ step
 step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Enter Ruins of Lordaeron with a group|r
-    >>Open |cRXP_PICK_Crest of Lordaeron|r until you get |cRXP_LOOT_Crest of Lordaeron|r, then use it to start the quest
-    .collect 275521,1,95204
-    .use 275521
-    .accept 95204 >>Accept Crest of Lordaeron
-step
-    .goto Undercity,72.41,11.37
-    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
     >>Kill |cRXP_ENEMY_The Baron|r until you get |cRXP_LOOT_Abominable Head|r, then use it to start the quest
     .mob The Baron
     .collect 280438,1,97288
     .use 280438
     .accept 97288 >>Accept Unending Torment
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Open |cRXP_PICK_Crest of Lordaeron|r until you get |cRXP_LOOT_Crest of Lordaeron|r, then use it to start the quest
+    .collect 275521,1,95204
+    .use 275521
+    .accept 95204 >>Accept Crest of Lordaeron
 step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
@@ -172,24 +172,24 @@ step
     .accept 97291 >>Accept Unending Torment
     .target Master Apothecary Faranell
 step
-    .goto Undercity,54.00,49.33
-    >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
-    .complete 97291,2
-step
-    .goto Undercity,65.19,49.84
-    >>Buy |cRXP_LOOT_Toxic Skullcap|r from |cRXP_FRIENDLY_Tawny Grisette|r (Unending Torment)
-    .complete 97291,1
-    .target Tawny Grisette
+    .goto Undercity,58.08,89.51
+    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
+    .turnin 92421 >>Turn in Light's Justice
+    .target Morbin Lightbane
 step
     .goto Undercity,75.20,51.18
     >>Buy |cRXP_LOOT_Essence of Agony|r from |cRXP_FRIENDLY_Ezekiel Graves|r (Unending Torment)
     .complete 97291,3
     .target Ezekiel Graves
 step
-    .goto Undercity,58.08,89.51
-    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
-    .turnin 92421 >>Turn in Light's Justice
-    .target Morbin Lightbane
+    .goto Undercity,65.19,49.84
+    >>Buy |cRXP_LOOT_Toxic Skullcap|r from |cRXP_FRIENDLY_Tawny Grisette|r (Unending Torment)
+    .complete 97291,1
+    .target Tawny Grisette
+step
+    .goto Undercity,54.00,49.33
+    >>Open |cRXP_PICK_Blisterweed|r. Loot |cRXP_LOOT_Blisterweed|r (Unending Torment)
+    .complete 97291,2
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r

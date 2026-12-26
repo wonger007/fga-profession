@@ -80,7 +80,9 @@ step << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
     .goto Westfall,42.50,71.70,0
+    >>Get |cRXP_LOOT_Purified Kor Gem|r. Check the quest log for where (A Moon-Kissed Blade)
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
+    .complete 95036,4
     .complete 95036,1
 step << Undead Paladin
     .goto Westfall,42.50,71.70
@@ -88,10 +90,6 @@ step << Undead Paladin
     >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (A Moon-Kissed Blade)
     .complete 95036,2
     .mob Goblin Woodcarver
-step << Undead Paladin
-    .goto Silverpine Forest,44.80,67.80,0
-    >>Get |cRXP_LOOT_Purified Kor Gem|r. Check the quest log for where (A Moon-Kissed Blade)
-    .complete 95036,4
 step << Undead Paladin
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r

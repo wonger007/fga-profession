@@ -9,6 +9,7 @@
 step
     .goto Westfall,52.48,52.97,0
     >>|cRXP_WARN_The quests for The Deadmines open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
+    *Bring Rough Dynamite for A Dynamite Plan
     +Start collecting the quests
 step
     .goto Westfall,52.48,52.97
@@ -83,15 +84,32 @@ step
     .accept 92749 >>Accept A Dynamite Plan
     .target Sprite Jumpsprocket
 step
+    .goto Stormwind City,61.88,30.56,0
+    >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    .complete 92749,1
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    .turnin 92749 >>Turn in A Dynamite Plan
+    .accept 92750 >>Accept Detonation at a Distance
+    .target Sprite Jumpsprocket
+step
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
+    .accept 2040 >>Accept Underground Assault
+    .target Shoni the Shilent
+step
+    .goto Stormwind City,70.31,40.82
+    >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
+    .accept 167 >>Accept Oh Brother...
+    .accept 168 >>Accept Collecting Memories
+    .target Wilder Thistlenettle
+step
     .goto Redridge Mountains,21.39,45.35
     >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
     .turnin 65 >>Turn in The Defias Brotherhood
     .accept 132 >>Accept The Defias Brotherhood
     .target Wiley the Black
-step
-    .goto Westfall,41.69,89.24,0
-    >>Get |cRXP_LOOT_Rough Dynamite|r. Check the quest log for where (A Dynamite Plan)
-    .complete 92749,1
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
@@ -122,35 +140,16 @@ step << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isQuestTurnedIn 1651
 step
+    .goto Westfall,42.22,82.61
+    >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
+    .complete 167,1
+    .mob Foreman Thistlenettle
+step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 132 >>Turn in The Defias Brotherhood
     .accept 135 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
-step << Dwarf Paladin/Human Paladin
-    .goto Stormwind City,50.48,47.49
-    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
-    .target Duthorian Rall
-    .isOnQuest 1652
-step << Dwarf Paladin/Human Paladin
-    .goto Stormwind City,50.48,47.49
-    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .accept 1653 >>Accept The Test of Righteousness << Dwarf Paladin/Human Paladin
-    .target Duthorian Rall
-    .isQuestTurnedIn 1652
-step
-    .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
-    .turnin 92749 >>Turn in A Dynamite Plan
-    .accept 92750 >>Accept Detonation at a Distance
-    .target Sprite Jumpsprocket
-step
-    .goto Stormwind City,70.31,40.82
-    >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
-    .accept 167 >>Accept Oh Brother...
-    .accept 168 >>Accept Collecting Memories
-    .target Wilder Thistlenettle
 step
     .goto Stormwind City,80.28,70.07
     >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
@@ -163,11 +162,18 @@ step
     .turnin 135 >>Turn in The Defias Brotherhood
     .accept 141 >>Accept The Defias Brotherhood
     .target Master Mathias Shaw
-step
-    .goto Stormwind City,62.63,34.11
-    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
-    .accept 2040 >>Accept Underground Assault
-    .target Shoni the Shilent
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    .isOnQuest 1652
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .accept 1653 >>Accept The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    .isQuestTurnedIn 1652
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
@@ -281,13 +287,10 @@ step
 step
     .goto Westfall,41.55,82.54
     >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
-    >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
     .complete 168,1
-    .complete 167,1
     .mob Skeletal Miner
     .mob Undead Dynamiter
     .mob Undead Excavator
-    .mob Foreman Thistlenettle
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r

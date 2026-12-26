@@ -82,27 +82,11 @@ step
     .goto Desolace,68.07,79.04
     >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
     .complete 96010,1
-step << Paladin
-    .goto Felwood,44.66,51.95
-    >>Talk to |cRXP_FRIENDLY_Gregory|r
-    .accept 81790 >>Accept Materials of Significance << Paladin
-    .target Gregory
-step << Paladin
-    .goto Felwood,41.47,42.16
-    >>Kill |cRXP_ENEMY_Infernal Bodyguard|r or |cRXP_ENEMY_Infernal Sentry|r (elite, bring help). Loot |cRXP_LOOT_Fiery Infernal Core|r (Materials of Significance)
-    .complete 81790,1
-    .mob Infernal Bodyguard
-    .mob Infernal Sentry
-step << Paladin
-    .goto Searing Gorge,34.80,85.30,0
-    >>Get |cRXP_LOOT_Symbol of Faith|r. Check the quest log for where (Materials of Significance)
-    .complete 81790,4
-step << Paladin
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Buy |cRXP_LOOT_Triple-Brewed Molten Lager|r from |cRXP_FRIENDLY_Plugger Spazzring|r (Materials of Significance)
-    .complete 81790,3
-    .target Plugger Spazzring
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
+    .turnin 7070 >>Turn in Shadowshard Fragments
+    .target Archmage Tervosh
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -173,14 +157,34 @@ step
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r again (Rot and Regret)
     +Rot and Regret: part 2 done
     .target Woodwyrd
-step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .turnin 7070 >>Turn in Shadowshard Fragments
-    .target Archmage Tervosh
+step << Paladin
+    .goto Felwood,44.66,51.95
+    >>Talk to |cRXP_FRIENDLY_Gregory|r
+    .accept 81790 >>Accept Materials of Significance << Paladin
+    .target Gregory
+step << Paladin
+    .goto Felwood,43.69,39.06,0
+    >>Get |cRXP_LOOT_Symbol of Faith|r. Check the quest log for where (Materials of Significance)
+    >>Get |cRXP_LOOT_Triple-Brewed Molten Lager|r. Check the quest log for where (Materials of Significance)
+    .complete 81790,4
+    .complete 81790,3
+step << Paladin
+    .goto Felwood,43.69,39.06
+    >>Kill |cRXP_ENEMY_Infernal Sentry|r or |cRXP_ENEMY_Infernal Bodyguard|r (elite, bring help). Loot |cRXP_LOOT_Fiery Infernal Core|r (Materials of Significance)
+    .complete 81790,1
+    .mob Infernal Sentry
+    .mob Infernal Bodyguard
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Enter Maraudon with a group|r
+    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
+    .complete 7041,1
+    .complete 7041,2
+    .use 17693
+    .target Noxxious Scion
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
     .accept 7066 >>Accept Seed of Life
     .target Zaetar's Spirit
@@ -188,15 +192,11 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
-    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
     >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
     >>Kill |cRXP_ENEMY_Noxxion|r or |cRXP_ENEMY_Noxxion's Spawn|r. Loot |cRXP_LOOT_Celebrian Rod|r (Legends of Maraudon)
     .complete 7028,1
-    .complete 7041,1
-    .complete 7041,2
     .complete 7044,1
     .complete 7044,2
-    .use 17693
     .mob Cursed Centaur
     .mob Putridus Satyr
     .mob Putridus Trickster

@@ -54,11 +54,11 @@ step
 step
     .goto Silverpine Forest,58.12,69.77
     >>Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
-    >>Kill |cRXP_ENEMY_Tortured Soul|r (The Offering of Blood)
+    >>Go to |cRXP_PICK_Tortured Soul|r and do what the quest asks (The Offering of Blood)
     .complete 95885,1
     .complete 95885,2
     .use 210713
-    .mob Tortured Soul
+    .target Tortured Soul
 step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
