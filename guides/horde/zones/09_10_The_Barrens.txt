@@ -8,7 +8,7 @@
 #next 11-15 The Barrens (H)
 
 step
-    .goto The Barrens,44.88,58.61,0
+    .goto The Barrens,52.26,31.93,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Conscript of the Horde: from Takrin Pathseeker in Durotar
     *Sergra Darkthorn: from Melor Stonehoof in Thunder Bluff

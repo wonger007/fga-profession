@@ -2448,8 +2448,9 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
 
 
 def first_spot(guide: Guide, order: list[int]):
-    """The first stop in the zone."""
-    return next((n.at for n in (guide.nodes[i] for i in order) if n.at and n.at[0] == guide.home), None)
+    """The first stop in the zone, one for every race and class if there is any."""
+    spots = [n for n in (guide.nodes[i] for i in order) if n.at and n.at[0] == guide.home]
+    return next((n.at for n in [n for n in spots if not guide.tags(n.quest)] + spots), None)
 
 
 def lead_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:

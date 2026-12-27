@@ -460,6 +460,17 @@ class Zones(unittest.TestCase):
         begins = next(guide.nodes[i].at for i in order if guide.nodes[i].at)
         self.assertIn(gen.coords(begins), gen.level_step(guide, order)[1])
 
+    def test_the_first_steps_do_not_point_to_a_stop_only_some_races_have(self):
+        w = world({10: quest("Near", 1, kill=[3]), 11: quest("Far", 2, kill=[4])})
+        guide, order = gen.zone_guide(w, WESTFALL, {10, 11})
+        begins = next(guide.nodes[i] for i in order if guide.nodes[i].at)
+        guide.audience = {begins.quest: ("Human",)}
+        others = next(guide.nodes[i].at for i in order if guide.nodes[i].quest not in (0, begins.quest))
+        self.assertNotEqual(begins.at, others)
+        self.assertEqual(others, gen.first_spot(guide, order))
+        guide.audience = {10: ("Human",), 11: ("Human",)}  # no stop is for everybody: the first one will do
+        self.assertEqual(begins.at, gen.first_spot(guide, order))
+
     def test_a_quest_that_another_one_closes_comes_before_it(self):
         quests = {10: quest("Lead", 1, kill=[3], exclusiveTo=table(11)), 11: quest("Main", 1, kill=[4])}
         out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
