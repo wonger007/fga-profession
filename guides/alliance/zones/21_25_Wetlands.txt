@@ -1,0 +1,331 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 21-25
+<< Alliance
+#name 21-25 Wetlands (A)
+#displayname 21-25 Wetlands
+#next 26-35 Wetlands (A)
+
+step
+    .goto Wetlands,56.37,40.40,0
+    >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
+    .xp 21
+step
+    .goto Wetlands,56.37,40.40,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Absent Minded Prospector: from Chief Archaeologist Greywhisker in Darnassus
+    *Unrequited Love: from Archaeologist Hollee in Darkshore
+    +On my way
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .accept 275 >>Accept Blisters on the Land
+    .target Rethiel the Greenwarden
+    *Blisters on the Land: needed for quests in Excavation Site: Wetlands
+    *Only if you have done Fire Taboo (277, in the 16-20 guide)
+    .isQuestTurnedIn 277
+step
+    .goto Wetlands,38.81,52.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
+    .accept 299 >>Accept Uncovering the Past (level 22)
+    .target Prospector Whelgar
+step
+    .goto Wetlands,38.18,50.89
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
+    .accept 294 >>Accept Ormer's Revenge (level 22)
+    .target Ormer Ironbraid
+step
+    .goto Wetlands,24.16,48.27
+    >>Kill |cRXP_ENEMY_Mottled Raptor|r (Ormer's Revenge)
+    .complete 294,1
+    .mob Mottled Raptor
+step
+    .goto Wetlands,24.22,52.53
+    >>Kill |cRXP_ENEMY_Mottled Screecher|r (Ormer's Revenge)
+    .complete 294,2
+    .mob Mottled Screecher
+step
+    .goto Wetlands,11.80,57.99
+    >>Talk to |cRXP_FRIENDLY_Sida|r
+    .accept 470 >>Accept Digging Through the Ooze
+    .target Sida
+step
+    .goto Wetlands,10.90,59.64
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
+    .accept 288 >>Accept The Third Fleet (level 22)
+    .target First Mate Fitzsimmons
+step
+    .goto Wetlands,10.84,60.43
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r
+    .turnin -942,1 >>Turn in The Absent Minded Prospector if you have it
+    .target Archaeologist Flagongut
+    .isOnQuest 942
+step
+    .goto Wetlands,10.84,60.43
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r
+    .accept 943 >>Accept The Absent Minded Prospector
+    .target Archaeologist Flagongut
+    *Only if you have done The Absent Minded Prospector (942, starts in Darnassus)
+    .isQuestTurnedIn 942
+step
+    .goto Wetlands,10.70,60.95
+    >>Buy |cRXP_LOOT_Flagon of Dwarven Honeymead|r from |cRXP_FRIENDLY_Innkeeper Helbrek|r (The Third Fleet)
+    .complete 288,1
+    .target Innkeeper Helbrek
+step
+    .goto Wetlands,8.32,58.57
+    >>Talk to |cRXP_FRIENDLY_Karl Boran|r
+    .accept 281 >>Accept Reclaiming Goods
+    .target Karl Boran
+    *Only if you have done Claws from the Deep (279, in the 16-20 guide)
+    .isQuestTurnedIn 279
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .accept 471 >>Accept Apprentice's Duties
+    .target James Halloran
+    *Only if you have done Young Crocolisk Skins (484, in the 16-20 guide)
+    .isQuestTurnedIn 484
+step
+    .goto Wetlands,11.50,52.17
+    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
+    .turnin -98461,1 >>Turn in Unrequited Love if you have it
+    .accept 305 >>Accept In Search of the Excavation Team
+    .target Tarrel Rockweaver
+step
+    .goto Wetlands,13.52,41.38
+    >>Click |cRXP_PICK_Damaged Crate|r
+    .turnin 281 >>Turn in Reclaiming Goods
+    .isOnQuest 281
+step
+    .goto Wetlands,13.52,41.38
+    >>Click |cRXP_PICK_Damaged Crate|r
+    .accept 284 >>Accept The Search Continues
+    .isQuestTurnedIn 281
+step
+    .goto Wetlands,13.60,38.22
+    >>Click |cRXP_PICK_Sealed Barrel|r
+    .turnin 284 >>Turn in The Search Continues
+    .isOnQuest 284
+step
+    .goto Wetlands,13.60,38.22
+    >>Click |cRXP_PICK_Sealed Barrel|r
+    .accept 285 >>Accept Search More Hovels
+    .isQuestTurnedIn 284
+step
+    .goto Wetlands,13.94,34.81
+    >>Click |cRXP_PICK_Half-buried Barrel|r
+    .turnin 285 >>Turn in Search More Hovels
+    .isOnQuest 285
+step
+    .goto Wetlands,13.94,34.81
+    >>Click |cRXP_PICK_Half-buried Barrel|r
+    .accept 286 >>Accept Return the Statuette
+    .isQuestTurnedIn 285
+step
+    .goto Wetlands,19.03,24.79
+    >>Kill |cRXP_ENEMY_Giant Wetlands Crocolisk|r. Loot |cRXP_LOOT_Giant Crocolisk Skin|r (Apprentice's Duties)
+    .complete 471,1
+    .mob Giant Wetlands Crocolisk
+    .isOnQuest 471
+step
+    .goto Wetlands,23.58,32.00
+    >>Kill |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
+    .complete 275,1
+    .mob Fen Creeper
+    .isOnQuest 275
+step
+    .goto Wetlands,28.85,42.41
+    >>Kill |cRXP_ENEMY_Mottled Scytheclaw|r, |cRXP_ENEMY_Mottled Razormaw|r or |cRXP_ENEMY_Mottled Raptor|r. Loot |cRXP_LOOT_Stone of Relu|r (The Absent Minded Prospector)
+    .complete 943,1
+    .mob Mottled Scytheclaw
+    .mob Mottled Razormaw
+    .mob Mottled Raptor
+    .isOnQuest 943
+step
+    .goto Wetlands,34.20,47.60
+    >>Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Golm Fragment|r (Uncovering the Past)
+    >>Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Ados Fragment|r (Uncovering the Past)
+    >>Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Modr Fragment|r (Uncovering the Past)
+    >>Open |cRXP_PICK_Loose Soil|r. Loot |cRXP_LOOT_Neru Fragment|r (Uncovering the Past)
+    .complete 299,3
+    .complete 299,1
+    .complete 299,2
+    .complete 299,4
+step
+    .goto Wetlands,38.18,50.89
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
+    .turnin 294 >>Turn in Ormer's Revenge
+    .accept 295 >>Accept Ormer's Revenge (level 22)
+    .target Ormer Ironbraid
+step
+    .goto Wetlands,38.81,52.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
+    .turnin 299 >>Turn in Uncovering the Past
+    .target Prospector Whelgar
+step
+    .goto Wetlands,38.91,52.34
+    >>Talk to |cRXP_FRIENDLY_Merrin Rockweaver|r
+    .turnin 305 >>Turn in In Search of the Excavation Team
+    .accept 306 >>Accept In Search of the Excavation Team
+    .target Merrin Rockweaver
+step
+    .goto Wetlands,38.86,52.21
+    >>Open |cRXP_PICK_Flagongut's Fossil|r. Loot |cRXP_LOOT_Flagongut's Fossil|r (The Absent Minded Prospector)
+    .complete 943,2
+    .isOnQuest 943
+step
+    .goto Wetlands,35.30,49.49
+    >>Kill |cRXP_ENEMY_Mottled Scytheclaw|r (Ormer's Revenge)
+    >>Kill |cRXP_ENEMY_Mottled Razormaw|r (Ormer's Revenge)
+    .complete 295,1
+    .complete 295,2
+    .mob Mottled Scytheclaw
+    .mob Mottled Razormaw
+step
+    .goto Wetlands,10.90,59.64
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
+    .turnin 288 >>Turn in The Third Fleet
+    .target First Mate Fitzsimmons
+step
+    .goto Wetlands,10.84,60.43
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r
+    .turnin 943 >>Turn in The Absent Minded Prospector
+    .target Archaeologist Flagongut
+    .isOnQuest 943
+step
+    .goto Wetlands,8.32,58.57
+    >>Talk to |cRXP_FRIENDLY_Karl Boran|r
+    .turnin 286 >>Turn in Return the Statuette
+    .target Karl Boran
+    .isOnQuest 286
+step
+    .goto Wetlands,8.32,58.57
+    >>Talk to |cRXP_FRIENDLY_Karl Boran|r
+    .accept 98189 >>Accept Return the Statuette
+    .target Karl Boran
+    .isQuestTurnedIn 286
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .turnin 471 >>Turn in Apprentice's Duties
+    .target James Halloran
+    .isOnQuest 471
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .accept 98072 >>Accept Crocs of the Sky
+    .target James Halloran
+    .isQuestTurnedIn 471
+step
+    .goto Wetlands,11.50,52.17
+    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
+    .turnin 306 >>Turn in In Search of the Excavation Team
+    .target Tarrel Rockweaver
+step
+    .goto Wetlands,44.73,25.38
+    >>Kill |cRXP_ENEMY_Black Ooze|r, |cRXP_ENEMY_Crimson Ooze|r or |cRXP_ENEMY_Monstrous Ooze|r. Loot |cRXP_LOOT_Sida's Bag|r (Digging Through the Ooze)
+    .complete 470,1
+    .mob Black Ooze
+    .mob Crimson Ooze
+    .mob Monstrous Ooze
+step
+    .goto Wetlands,61.79,40.10
+    >>Kill |cRXP_ENEMY_Lost Whelp|r, |cRXP_ENEMY_Red Whelp|r or |cRXP_ENEMY_Crimson Whelp|r. Loot |cRXP_LOOT_Pristine Crimson Scale|r (Crocs of the Sky)
+    .complete 98072,1
+    .mob Lost Whelp
+    .mob Red Whelp
+    .mob Crimson Whelp
+    .isOnQuest 98072
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .turnin 275 >>Turn in Blisters on the Land
+    .target Rethiel the Greenwarden
+    .isOnQuest 275
+step
+    .goto Wetlands,38.18,50.89
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
+    .turnin 295 >>Turn in Ormer's Revenge
+    .target Ormer Ironbraid
+step
+    .goto Wetlands,11.80,57.99
+    >>Talk to |cRXP_FRIENDLY_Sida|r
+    .turnin 470 >>Turn in Digging Through the Ooze
+    .target Sida
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .turnin 98189 >>Turn in Return the Statuette
+    .target Captain Stoutfist
+    .isOnQuest 98189
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .accept 98190 >>Accept A Friend of the Family
+    .target Captain Stoutfist
+    *A Friend of the Family: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
+    .isQuestTurnedIn 98189
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .turnin 98072 >>Turn in Crocs of the Sky
+    .target James Halloran
+    .isOnQuest 98072
+step
+    .goto Wetlands,8.55,55.74,0
+    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
+    .xp 25
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .accept 98815 >>Accept Highland Hides
+    .target James Halloran
+    *Highland Hides: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    *Only if you have done Young Crocolisk Skins (484, in the 16-20 guide)
+    .isQuestTurnedIn 484
+step
+    .goto Wetlands,10.10,56.90
+    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r
+    .accept 473 >>Accept Report to Captain Stoutfist
+    .target Valstag Ironjaw
+    *Only if you have done The Algaz Gauntlet (455, in the 16-20 guide)
+    .isQuestTurnedIn 455
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .accept 98221 >>Accept From the Ashes
+    .target Captain Stoutfist
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .turnin 473 >>Turn in Report to Captain Stoutfist
+    .target Captain Stoutfist
+    .isOnQuest 473
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .accept 464 >>Accept War Banners
+    .target Captain Stoutfist
+step
+    .goto Wetlands,9.86,57.49,0
+    >>Do what the quest log asks (From the Ashes)
+    +From the Ashes: done
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .turnin 98221 >>Turn in From the Ashes
+    .target Captain Stoutfist
+step
+    .goto Wetlands,46.79,45.31
+    >>Kill |cRXP_ENEMY_Dragonmaw Raider|r, |cRXP_ENEMY_Dragonmaw Bonewarder|r or |cRXP_ENEMY_Dragonmaw Swamprunner|r. Loot |cRXP_LOOT_Dragonmaw War Banner|r (War Banners)
+    .complete 464,1
+    .mob Dragonmaw Raider
+    .mob Dragonmaw Bonewarder
+    .mob Dragonmaw Swamprunner
+step
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    .turnin 464 >>Turn in War Banners
+    .target Captain Stoutfist

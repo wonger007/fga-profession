@@ -1,0 +1,227 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 51-55
+<< Horde
+#name 51-55 Un'Goro Crater (H)
+#displayname 51-55 Un'Goro Crater
+#next 54-55 Silithus (H)
+
+step
+    .goto Un'Goro Crater,30.93,50.44,0
+    >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
+    .xp 51
+step
+    .goto Un'Goro Crater,30.93,50.44,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Aquementas: level 51, from Eridan Bluewind in Felwood
+    *Volcanic Activity: level 52, from Liv Rizzlefix in The Barrens
+    *Melding of Influences: level 52, from Chemist Fuely in Undercity
+    +On my way
+step
+    .goto Un'Goro Crater,30.93,50.44
+    >>Talk to |cRXP_FRIENDLY_Krakle|r
+    .accept 974 >>Accept Finding the Source
+    .target Krakle
+step
+    .goto Un'Goro Crater,36.40,42.60
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r or |cRXP_ENEMY_Elder Diemetradon|r until you get |cRXP_LOOT_Crystal Infused Scale|r, then use it to start the quest
+    .mob Frenzied Pterrordax
+    .mob Elder Diemetradon
+    .collect 280459,1,87494
+    .use 280459
+    .accept 87494 >>Accept Microcrystal Contamination
+step
+    .goto Un'Goro Crater,49.69,45.64,0
+    >>You already carry |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
+    .complete 87494,1
+step
+    .goto Un'Goro Crater,49.69,45.64
+    >>Go to |cRXP_PICK_Fire Plume Ridge Hot Spot|r and do what the quest asks (Finding the Source)
+    .complete 974,1
+    .use 12472
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .accept 4289 >>Accept The Apes of Un'Goro
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .accept 4292 >>Accept The Bait for Lar'korwi
+    .target Torwa Pathfinder
+    *Only if you have done The Scent of Lar'korwi (4291, in the 47-50 guide)
+    .isQuestTurnedIn 4291
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 87494 >>Turn in Microcrystal Contamination
+    .accept 87492 >>Accept Uncanny Crystal
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,67.05,15.27
+    >>Kill |cRXP_ENEMY_Un'Goro Stomper|r. Loot |cRXP_LOOT_Un'Goro Stomper Pelt|r (The Apes of Un'Goro)
+    >>Kill |cRXP_ENEMY_Un'Goro Gorilla|r. Loot |cRXP_LOOT_Un'Goro Gorilla Pelt|r (The Apes of Un'Goro)
+    >>Kill |cRXP_ENEMY_Un'Goro Thunderer|r. Loot |cRXP_LOOT_Un'Goro Thunderer Pelt|r (The Apes of Un'Goro)
+    .complete 4289,2
+    .complete 4289,1
+    .complete 4289,3
+    .mob Un'Goro Stomper
+    .mob Un'Goro Gorilla
+    .mob Un'Goro Thunderer
+step
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .turnin -4005,1 >>Turn in Aquementas if you have it
+    .target J.D. Collie
+    .isOnQuest 4005
+step
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .accept 3942 >>Accept Linken's Memory
+    .target J.D. Collie
+    *Linken's Memory: keep it, you turn it in when you go to Eridan Bluewind in Felwood
+    *Only if you have done A Gnome's Assistance (3941, in the 47-50 guide)
+    .isQuestTurnedIn 3941
+step
+    .goto Un'Goro Crater,41.92,2.70
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    .accept 3961 >>Accept Linken's Adventure
+    .target J.D. Collie
+    .isQuestTurnedIn 4005
+step
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .turnin 3961 >>Turn in Linken's Adventure
+    .target Linken
+    .isOnQuest 3961
+step
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .accept 3962 >>Accept It's Dangerous to Go Alone
+    .target Linken
+    .isQuestTurnedIn 3961
+step
+    .goto Un'Goro Crater,43.62,8.50
+    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
+    .accept 4492 >>Accept Lost!
+    .target Spraggle Frock
+step
+    .goto Un'Goro Crater,43.53,8.44
+    >>Click |cRXP_PICK_Beware of Pterrordax|r
+    .accept 4501 >>Accept Beware of Pterrordax
+step
+    .goto Un'Goro Crater,30.93,50.44
+    >>Talk to |cRXP_FRIENDLY_Krakle|r
+    .turnin 974 >>Turn in Finding the Source
+    .accept 980 >>Accept The New Springs
+    .target Krakle
+    *The New Springs: keep it, you turn it in when you go to Donova Snowden in Winterspring
+step
+    .goto Un'Goro Crater,38.00,45.60
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r (Beware of Pterrordax)
+    .complete 4501,2
+    .mob Frenzied Pterrordax
+step
+    .goto Un'Goro Crater,49.41,49.33
+    >>Kill |cRXP_ENEMY_Living Blaze|r, |cRXP_ENEMY_Scorching Elemental|r or |cRXP_ENEMY_Blazerunner|r (elite, bring help). Loot |cRXP_LOOT_Un'Goro Ash|r (Volcanic Activity)
+    *Volcanic Activity: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
+    .complete 4502,1
+    .mob Living Blaze
+    .mob Scorching Elemental
+    .mob Blazerunner
+    .isOnQuest 4502
+step
+    .goto Un'Goro Crater,49.41,49.33
+    >>Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). You need |cRXP_LOOT_Silver Totem of Aquementas|r for this, which the quest gives you (It's Dangerous to Go Alone)
+    >>Open |cRXP_PICK_Ornate Chest|r. Loot |cRXP_LOOT_Golden Flame|r (It's Dangerous to Go Alone)
+    .complete 3962,1
+    .complete 3962,2
+    .use 11522
+    .mob Blazerunner
+    .isOnQuest 3962
+step
+    .goto Un'Goro Crater,54.30,62.88
+    >>Kill |cRXP_ENEMY_Primal Ooze|r or |cRXP_ENEMY_Gargantuan Ooze|r. Loot |cRXP_LOOT_Merged Ooze Sample|r. You need |cRXP_LOOT_Encased Corrupt Ooze|r for this, which the quest gives you (Melding of Influences)
+    *Melding of Influences: keep it, you turn it in when you go to Chemist Fuely in Undercity
+    .complete 4642,1
+    .use 12288
+    .mob Primal Ooze
+    .mob Gargantuan Ooze
+    .isOnQuest 4642
+step
+    .goto Un'Goro Crater,66.26,75.15
+    >>Open |cRXP_PICK_Damaged Blue Crystal|r. Loot |cRXP_LOOT_Damaged Blue Crystal|r (Uncanny Crystal)
+    .complete 87492,1
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 4289 >>Turn in The Apes of Un'Goro
+    .accept 4301 >>Accept The Mighty U'cha
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,79.65,49.83
+    >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r. You need |cRXP_LOOT_Torwa's Pouch|r for this, which the quest gives you (The Bait for Lar'korwi)
+    .complete 4292,1
+    .use 11568
+    .mob Lar'korwi
+    .isOnQuest 4292
+step
+    .goto Un'Goro Crater,68.34,12.24
+    >>Kill |cRXP_ENEMY_U'cha|r. Loot |cRXP_LOOT_U'cha's Pelt|r (The Mighty U'cha)
+    .complete 4301,1
+    .mob U'cha
+step
+    .goto Un'Goro Crater,57.20,10.20
+    >>Kill |cRXP_ENEMY_Pterrordax|r (Beware of Pterrordax)
+    .complete 4501,1
+    .mob Pterrordax
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 87492 >>Turn in Uncanny Crystal
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 4292 >>Turn in The Bait for Lar'korwi
+    .target Torwa Pathfinder
+    .isOnQuest 4292
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
+    .turnin 4301 >>Turn in The Mighty U'cha
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,51.90,49.85
+    >>Talk to |cRXP_FRIENDLY_Ringo|r
+    .turnin 4492 >>Turn in Lost!
+    .accept 4491 >>Accept A Little Help From My Friends
+    .target Ringo
+step
+    .goto Un'Goro Crater,43.71,8.29
+    >>Escort Ringo to Spraggle Frock at Marshal's Refuge (A Little Help From My Friends)
+    .complete 4491,1
+    .use 11804
+step
+    .goto Un'Goro Crater,43.62,8.50
+    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
+    .turnin 4501 >>Turn in Beware of Pterrordax
+    .turnin 4491 >>Turn in A Little Help From My Friends
+    .target Spraggle Frock
+step
+    .goto Un'Goro Crater,44.66,8.10
+    >>Talk to |cRXP_FRIENDLY_Linken|r
+    .turnin 3962 >>Turn in It's Dangerous to Go Alone
+    .target Linken
+    .isOnQuest 3962
+step
+    .goto Un'Goro Crater,43.89,7.24,0
+    >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
+    .xp 55
+step
+    .goto Un'Goro Crater,43.89,7.24
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards
+    .target Hol'anyee Marshal
+    *Hol'anyee's Big Book of Big Lizards: keep it, you turn it in when you go to Tiala Whitemane in Mount Hyjal

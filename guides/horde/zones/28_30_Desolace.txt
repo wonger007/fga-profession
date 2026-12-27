@@ -1,0 +1,176 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 26-30
+<< Horde
+#name 28-30 Desolace (H)
+#displayname 28-30 Desolace
+#next 31-35 Desolace (H)
+
+step
+    .goto Desolace,52.57,54.39,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Alliance Relations: from Keldran in Orgrimmar
+    +On my way
+step
+    .goto Desolace,25.32,67.05
+    >>Talk to |cRXP_FRIENDLY_Aka'rai|r
+    .accept 97265 >>Accept Hate the Hatefury
+    .target Aka'rai
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    .accept 5741 >>Accept Sceptre of Light (level 30)
+    .target Azore Aldamort
+step
+    .goto Desolace,54.80,27.79
+    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r until you get |cRXP_LOOT_Flayed Demon Skin|r, then use it to start the quest
+    .mob Burning Blade Felsworn
+    .mob Burning Blade Augur
+    .mob Burning Blade Adept
+    .collect 20310,1,1480
+    .use 20310
+    .accept 1480 >>Accept The Corrupter
+step
+    .goto Desolace,55.17,30.15
+    >>Kill |cRXP_ENEMY_Burning Blade Seer|r. Loot |cRXP_LOOT_Sceptre of Light|r (Sceptre of Light)
+    .complete 5741,1
+    .mob Burning Blade Seer
+step
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .turnin -1432,1 >>Turn in Alliance Relations if you have it
+    .target Takata Steelblade
+    .isOnQuest 1432
+step
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .accept 1433 >>Accept Alliance Relations (level 30)
+    .target Takata Steelblade
+    *Only if you have done Alliance Relations (1432, starts in Orgrimmar)
+    .isQuestTurnedIn 1432
+step
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .accept 1434 >>Accept Befouled by Satyr
+    .target Takata Steelblade
+    *Only if you have done Alliance Relations (1432, starts in Orgrimmar)
+    .isQuestTurnedIn 1432
+step
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .turnin 1480 >>Turn in The Corrupter
+    .accept 1481 >>Accept The Corrupter
+    .target Maurin Bonesplitter
+step
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .turnin 1433 >>Turn in Alliance Relations
+    .target Maurin Bonesplitter
+    .isOnQuest 1433
+step
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .accept 1435 >>Accept The Burning of Spirits
+    .target Maurin Bonesplitter
+    .isQuestTurnedIn 1433
+step
+    .goto Desolace,74.44,24.35
+    >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Befouled by Satyr)
+    .complete 1434,2
+    .mob Hatefury Felsworn
+    .isOnQuest 1434
+step
+    .goto Desolace,74.44,24.35
+    >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Hate the Hatefury)
+    .complete 97265,4
+    .mob Hatefury Felsworn
+step
+    .goto Desolace,76.47,23.63
+    >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot |cRXP_LOOT_Shadowstalker Scalp|r (The Corrupter)
+    >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r (Hate the Hatefury)
+    .complete 1481,1
+    .complete 97265,3
+    .mob Hatefury Shadowstalker
+step
+    .goto Desolace,77.57,22.22
+    >>Kill |cRXP_ENEMY_Hatefury Betrayer|r (Befouled by Satyr)
+    .complete 1434,3
+    .mob Hatefury Betrayer
+    .isOnQuest 1434
+step
+    .goto Desolace,78.21,18.90
+    >>Kill |cRXP_ENEMY_Hatefury Trickster|r (Hate the Hatefury)
+    .complete 97265,1
+    .mob Hatefury Trickster
+step
+    .goto Desolace,76.02,19.85
+    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r (Befouled by Satyr)
+    .complete 1434,4
+    .mob Hatefury Hellcaller
+    .isOnQuest 1434
+step
+    .goto Desolace,76.02,19.85
+    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r (Hate the Hatefury)
+    .complete 97265,2
+    .mob Hatefury Hellcaller
+step
+    .goto Desolace,73.55,19.11
+    >>Kill |cRXP_ENEMY_Hatefury Rogue|r (Befouled by Satyr)
+    .complete 1434,1
+    .mob Hatefury Rogue
+    .isOnQuest 1434
+step
+    .goto Desolace,73.55,19.11
+    >>Kill |cRXP_ENEMY_Hatefury Rogue|r (Hate the Hatefury)
+    .complete 97265,5
+    .mob Hatefury Rogue
+step
+    .goto Desolace,54.80,27.79
+    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r. Loot |cRXP_LOOT_Infused Burning Gem|r. You need |cRXP_LOOT_Burning Gem|r for this, which the quest gives you (The Burning of Spirits)
+    .complete 1435,1
+    .use 6436
+    .mob Burning Blade Felsworn
+    .mob Burning Blade Augur
+    .mob Burning Blade Adept
+    .isOnQuest 1435
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    .turnin 5741 >>Turn in Sceptre of Light
+    .target Azore Aldamort
+step
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .turnin 1481 >>Turn in The Corrupter
+    .target Maurin Bonesplitter
+step
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .turnin 1435 >>Turn in The Burning of Spirits
+    .target Maurin Bonesplitter
+    .isOnQuest 1435
+step
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .turnin 1434 >>Turn in Befouled by Satyr
+    .target Takata Steelblade
+    .isOnQuest 1434
+step
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .accept 1436 >>Accept Alliance Relations (level 30)
+    .target Takata Steelblade
+    *Alliance Relations: keep it, you turn it in when you go to Keldran in Orgrimmar
+    .isQuestTurnedIn 1434
+step
+    .goto Desolace,25.32,67.05
+    >>Talk to |cRXP_FRIENDLY_Aka'rai|r
+    .turnin 97265 >>Turn in Hate the Hatefury
+    .target Aka'rai
+step
+    .goto Desolace,25.05,72.27
+    >>Talk to |cRXP_FRIENDLY_Roon Wildmane|r
+    .accept 5763 >>Accept Hunting in Stranglethorn
+    .target Roon Wildmane
+    *Hunting in Stranglethorn: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale

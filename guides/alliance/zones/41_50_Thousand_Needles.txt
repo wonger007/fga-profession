@@ -1,0 +1,90 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 41-45
+<< Alliance
+#name 41-50 Thousand Needles (A)
+#displayname 41-50 Thousand Needles
+#next 47-50 Un'Goro Crater (A)
+
+step
+    .goto Thousand Needles,77.79,77.27,0
+    >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Thousand Needles,77.79,77.27,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Zanzil's Mixture and a Fool's Stout: from Crank Fizzlebub in Stranglethorn Vale
+    *The Brassbolts Brothers: from Klockmort Spannerspan in Ironforge
+    *An Orphan Looking For a Home: from Kindal Moonweaver in Feralas
+    +On my way
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
+    .target Kravel Koalbeard
+    .isOnQuest 1119
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1120 >>Accept Get the Gnomes Drunk
+    .target Kravel Koalbeard
+    *Only if you have done Zanzil's Mixture and a Fool's Stout (1119, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1119
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .turnin -2769,1 >>Turn in The Brassbolts Brothers if you have it
+    .accept 2770 >>Accept Gahz'rilla
+    .target Wizzle Brassbolts
+    *Gahz'rilla: done inside Zul'Farrak. Pick it up now, finish it with a group
+step
+    .goto Thousand Needles,79.90,76.74
+    >>Talk to |cRXP_FRIENDLY_Goblin Pit Boss|r
+    .turnin -1121,1 >>Turn in Get the Goblins Drunk if you have it
+    .target Goblin Pit Boss
+    .isOnQuest 1121
+step
+    .goto Thousand Needles,78.35,74.72
+    >>Talk to |cRXP_FRIENDLY_Quentin|r
+    .turnin -3841,1 >>Turn in An Orphan Looking For a Home if you have it
+    .target Quentin
+    .isOnQuest 3841
+step
+    .goto Thousand Needles,78.35,74.72
+    >>Talk to |cRXP_FRIENDLY_Quentin|r
+    .accept 3842 >>Accept A Short Incubation
+    .target Quentin
+    *Only if you have done An Orphan Looking For a Home (3841, starts in Feralas)
+    .isQuestTurnedIn 3841
+step
+    .goto Thousand Needles,78.35,74.72,0
+    >>Bring |cRXP_LOOT_Elixir of Lesser Fortitude|r: from the auction house, a vendor or a profession (A Short Incubation)
+    .complete 3842,1
+    .isOnQuest 3842
+step
+    .goto Thousand Needles,78.35,74.72
+    >>Talk to |cRXP_FRIENDLY_Quentin|r
+    .turnin 3842 >>Turn in A Short Incubation
+    .target Quentin
+    .isOnQuest 3842
+step
+    .goto Thousand Needles,78.35,74.72
+    >>Talk to |cRXP_FRIENDLY_Quentin|r
+    .accept 3843 >>Accept The Newest Member of the Family
+    .target Quentin
+    *The Newest Member of the Family: keep it, you turn it in when you go to Agnar Beastamer in The Hinterlands
+    .isQuestTurnedIn 3842
+step
+    .goto Thousand Needles,77.56,76.94
+    >>Talk to |cRXP_FRIENDLY_Gnome Pit Boss|r
+    .turnin 1120 >>Turn in Get the Gnomes Drunk
+    .target Gnome Pit Boss
+    .isOnQuest 1120
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1122 >>Accept Report Back to Fizzlebub
+    .target Kravel Koalbeard
+    *Report Back to Fizzlebub: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
+    .isQuestTurnedIn 1120

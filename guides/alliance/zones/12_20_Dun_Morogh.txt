@@ -1,0 +1,54 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-15
+<< Alliance
+#name 12-20 Dun Morogh (A)
+#displayname 12-20 Dun Morogh
+#next 16-20 Wetlands (A)
+
+step
+    .goto Dun Morogh,49.62,48.61,0
+    >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Dun Morogh,77.36,61.31
+    >>Kill |cRXP_ENEMY_Dark Iron Spy|r or |cRXP_ENEMY_Captain Beld|r until you get |cRXP_LOOT_Dark Iron Map|r, then use it to start the quest
+    .mob Dark Iron Spy
+    .mob Captain Beld
+    .collect 274268,1,96391
+    .use 274268
+    .accept 96391 >>Accept Underground Map
+    *Underground Map: needed for quests in The Hall of Thanes
+step
+    .goto Dun Morogh,64.87,58.47
+    >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
+    .turnin 96391 >>Turn in Underground Map
+    .accept 96393 >>Accept Old Ironforge Incursion
+    .target Earthseer Farsen
+    *Old Ironforge Incursion: done inside The Hall of Thanes. Pick it up now, finish it with a group
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -98423,1 >>Turn in The Treaty of Understanding if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 98423
+step
+    .goto Dun Morogh,49.62,48.61,0
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    .turnin -467,1 >>Turn in Stonegear's Search if you have it
+    .accept 466 >>Accept Search for Incendicite
+    .target Pilot Stonegear
+step
+    .goto Wetlands,48.40,62.15
+    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
+    .complete 466,1
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    .turnin 466 >>Turn in Search for Incendicite
+    .target Pilot Stonegear

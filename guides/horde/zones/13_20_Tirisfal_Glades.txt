@@ -1,0 +1,58 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-15
+<< Horde
+#name 13-20 Tirisfal Glades (H)
+#displayname 13-20 Tirisfal Glades
+#next 19-20 Hillsbrad Foothills (H)
+
+step
+    .goto Tirisfal Glades,61.26,50.84,0
+    >>|cRXP_WARN_The quests in this guide are for level 13 and up. If you're lower, do another zone of your level first|r
+    .xp 13
+step
+    .goto Tirisfal Glades,61.26,50.84,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Engraved Ring: from High Executor Hadrec in Silverpine Forest
+    +On my way
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>Click |cRXP_PICK_Apothecary Society Primer|r
+    .accept 79095 >>Accept The Apothecary's Metaphysical Primer
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
+    .complete 79095,1
+step
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    .turnin -440,1 >>Turn in The Engraved Ring if you have it
+    .target Magistrate Sevren
+    .isOnQuest 440
+step
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    .accept 441 >>Accept Raleigh and the Undercity
+    .target Magistrate Sevren
+    *Only if you have done The Engraved Ring (440, starts in Silverpine Forest)
+    .isQuestTurnedIn 440
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .accept 92422 >>Accept The Wrath of Rath'mael (level 15)
+    .target Deathguard Kristof
+    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
+    .isQuestTurnedIn 99156
+step
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin 79095 >>Turn in The Apothecary's Metaphysical Primer
+    .target Owen Thadd
+step
+    .goto Undercity,62.01,42.75
+    >>Talk to |cRXP_FRIENDLY_Raleigh Andrean|r
+    .turnin 441 >>Turn in Raleigh and the Undercity
+    .target Raleigh Andrean
+    .isOnQuest 441

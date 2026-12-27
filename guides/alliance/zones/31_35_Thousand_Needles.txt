@@ -1,0 +1,133 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 31-35
+<< Alliance
+#name 31-35 Thousand Needles (A)
+#displayname 31-35 Thousand Needles
+#next 38-40 Thousand Needles (A)
+
+step
+    .goto Thousand Needles,31.30,28.10,0
+    >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Thousand Needles,31.30,28.10,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Parts for Kravel: from Wharfmaster Dizzywig in The Barrens
+    *Goblin Sponsorship: from Baron Revilgaz in Stranglethorn Vale
+    +On my way
+step
+    .goto Thousand Needles,31.30,28.10
+    >>Open |cRXP_PICK_Henrig Lonebrow's Journal|r until you get |cRXP_LOOT_Henrig Lonebrow's Journal|r, then use it to start the quest
+    .collect 5791,1,1100
+    .use 5791
+    .accept 1100 >>Accept Lonebrow's Journal
+    *Lonebrow's Journal: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
+    *Lonebrow's Journal: needed for quests in Razorfen Kraul
+step
+    .goto Thousand Needles,34.40,40.10
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 79947 >>Accept Geomancy: The Stone-Cold Truth
+step
+    .goto Thousand Needles,34.40,40.10
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Geomancy: The Stone-Cold Truth|r (Geomancy: The Stone-Cold Truth)
+    *Geomancy: The Stone-Cold Truth: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79947,1
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .turnin -1112,1 >>Turn in Parts for Kravel if you have it
+    .accept 1111 >>Accept Wharfmaster Dizzywig
+    .target Kravel Koalbeard
+    *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1114 >>Accept Delivery to the Gnomes
+    .target Kravel Koalbeard
+    *Only if you have done Parts for Kravel (1112, starts in The Barrens)
+    .isQuestTurnedIn 1112
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
+    .target Kravel Koalbeard
+    .isOnQuest 1117
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .accept 1107 >>Accept Encrusted Tail Fins
+    .target Wizzle Brassbolts
+    *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
+    .isQuestTurnedIn 1104
+    .isQuestTurnedIn 1105
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .accept 1178 >>Accept Goblin Sponsorship
+    .target Pozzik
+    *Goblin Sponsorship: keep it, you turn it in when you go to Gazlowe in The Barrens
+    *Only if you have done Load Lightening (1176, in the 26-30 guide)
+    .isQuestTurnedIn 1176
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .turnin -1183,1 >>Turn in Goblin Sponsorship if you have it
+    .target Pozzik
+    .isOnQuest 1183
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    .accept 1186 >>Accept The Eighteenth Pilot
+    .target Pozzik
+    *Only if you have done Goblin Sponsorship (1183, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 1183
+step
+    .goto Thousand Needles,80.33,76.09
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    .turnin 1186 >>Turn in The Eighteenth Pilot
+    .target Razzeric
+    .isOnQuest 1186
+step
+    .goto Stranglethorn Vale,25.00,25.20
+    >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
+    .complete 1107,1
+    .mob Saltscale Warrior
+    .mob Saltscale Forager
+    .mob Saltscale Hunter
+    .isOnQuest 1107
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    .turnin 1107 >>Turn in Encrusted Tail Fins
+    .target Wizzle Brassbolts
+    .isOnQuest 1107
+step
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    .accept 1106 >>Accept Martek the Exiled
+    .target Fizzle Brassbolts
+    *Martek the Exiled: keep it, you turn it in when you go to Martek the Exiled in Badlands
+    *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
+    .isQuestTurnedIn 1104
+    .isQuestTurnedIn 1105
+step
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    .turnin 1114 >>Turn in Delivery to the Gnomes
+    .target Fizzle Brassbolts
+    .isOnQuest 1114
+step
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    .turnin -1137,1 >>Turn in News for Fizzle if you have it
+    .target Fizzle Brassbolts
+    .isOnQuest 1137
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1115 >>Accept The Rumormonger
+    .target Kravel Koalbeard
+    *The Rumormonger: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
+    .isQuestTurnedIn 1114

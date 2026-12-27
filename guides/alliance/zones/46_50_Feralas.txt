@@ -1,0 +1,153 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 46-50
+<< Alliance
+#name 46-50 Feralas (A)
+#displayname 46-50 Feralas
+#next 54-60 Feralas (A)
+
+step
+    .goto Feralas,42.39,22.00,0
+    >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
+    .xp 46
+step
+    .goto Feralas,42.39,22.00,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Videre Elixir: level 49, from Donova Snowden in Winterspring
+    *Return to Troyas: from Daryn Lightwind in Teldrassil
+    *Jonespyre's Request: from Tannysa in Stormwind City
+    *A Visit to Gregan: from Muigin in Un'Goro Crater
+    +On my way
+step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    .turnin -2943,1 >>Turn in Return to Troyas if you have it
+    .target Troyas Moonbreeze
+    .isOnQuest 2943
+step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    .accept 2879 >>Accept The Stave of Equinex
+    .target Troyas Moonbreeze
+    *Only if you have done Return to Troyas (2943, starts in Teldrassil)
+    .isQuestTurnedIn 2943
+step
+    .goto Feralas,30.97,43.49
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r
+    .accept 3788 >>Accept Jonespyre's Request (level 47)
+    .target Innkeeper Shyria
+    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
+    .isQuestTurnedIn 3781
+step
+    .goto Feralas,42.39,22.00
+    >>Talk to |cRXP_FRIENDLY_Rockbiter|r
+    .accept 2844 >>Accept The Giant Guardian
+    .target Rockbiter
+step
+    .goto Feralas,38.83,13.17
+    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r. You need |cRXP_LOOT_Troyas' Stave|r for this, which the quest gives you (The Stave of Equinex)
+    .complete 2879,1
+    .use 9263
+    .isOnQuest 2879
+step
+    .goto Feralas,38.83,13.17
+    >>Click |cRXP_PICK_Equinex Monolith|r
+    .turnin 2879 >>Turn in The Stave of Equinex
+    .isOnQuest 2879
+step
+    .goto Feralas,38.83,13.17
+    >>Click |cRXP_PICK_Equinex Monolith|r
+    .accept 2942 >>Accept The Morrow Stone
+    .isQuestTurnedIn 2879
+step
+    .goto Feralas,38.22,10.30,0
+    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
+    .complete 2942,1
+    .isOnQuest 2942
+step
+    .goto Feralas,38.22,10.30
+    >>Talk to |cRXP_FRIENDLY_Shay Leafrunner|r
+    .turnin 2844 >>Turn in The Giant Guardian
+    .accept 2845 >>Accept Wandering Shay
+    .target Shay Leafrunner
+step
+    .goto Feralas,38.25,10.29
+    >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
+    +Wandering Shay: part 1 done
+step
+    .goto Feralas,42.33,21.85
+    >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
+    .complete 2845,1
+    .complete 2845,2
+step
+    .goto Feralas,42.39,22.00
+    >>Talk to |cRXP_FRIENDLY_Rockbiter|r
+    .turnin 2845 >>Turn in Wandering Shay
+    .target Rockbiter
+step
+    .goto Feralas,45.12,25.57
+    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
+    .turnin -4142,1 >>Turn in A Visit to Gregan if you have it
+    .target Gregan Brewspewer
+    .isOnQuest 4142
+step
+    .goto Feralas,45.12,25.57
+    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
+    .accept 4143 >>Accept Haze of Evil (level 47)
+    .target Gregan Brewspewer
+    *Haze of Evil: keep it, you turn it in when you go to Muigin in Un'Goro Crater
+    *Haze of Evil: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
+    *Only if you have done A Visit to Gregan (4142, starts in Un'Goro Crater)
+    .isQuestTurnedIn 4142
+step
+    .goto Feralas,45.12,25.57
+    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
+    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    .complete 3909,1
+    .target Gregan Brewspewer
+    .isOnQuest 3909
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .turnin -3787,1 >>Turn in Jonespyre's Request if you have it
+    .target Quintis Jonespyre
+    .isOnQuest 3787
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .turnin 3788 >>Turn in Jonespyre's Request
+    .target Quintis Jonespyre
+    .isOnQuest 3788
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .accept 3791 >>Accept The Mystery of Morrowgrain (level 47)
+    .target Quintis Jonespyre
+    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
+    .isQuestTurnedIn 3781
+step
+    .goto Feralas,32.45,43.79,0
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (The Mystery of Morrowgrain)
+    .complete 3791,1
+    .use 11020
+    .isOnQuest 3791
+step
+    .goto Feralas,32.45,43.79
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    .turnin 3791 >>Turn in The Mystery of Morrowgrain
+    .target Quintis Jonespyre
+    .isOnQuest 3791
+step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    .turnin 2942 >>Turn in The Morrow Stone
+    .target Troyas Moonbreeze
+    .isOnQuest 2942
+step
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple
+    .target Angelas Moonbreeze
+    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
+    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar

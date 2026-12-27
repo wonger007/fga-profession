@@ -1,0 +1,164 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 51-55
+<< Alliance
+#name 54-55 Silithus (A)
+#displayname 54-55 Silithus
+#next 56-60 Silithus (A)
+
+step
+    .goto Silithus,81.87,18.93,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Wasteland: from Rabine Saturna in Moonglade
+    *Taking Back Silithus: from Cenarion Emissary Jademoon in Ironforge
+    +On my way
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .turnin -1124,1 >>Turn in Wasteland if you have it
+    .target Layo Starstrike
+    .isOnQuest 1124
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .accept 1125 >>Accept The Spirits of Southwind
+    .target Layo Starstrike
+    *Only if you have done Wasteland (1124, starts in Moonglade)
+    .isQuestTurnedIn 1124
+step
+    .goto Silithus,62.65,52.84
+    >>Kill |cRXP_ENEMY_Tortured Druid|r (The Spirits of Southwind)
+    >>Kill |cRXP_ENEMY_Tortured Sentinel|r (The Spirits of Southwind)
+    .complete 1125,1
+    .complete 1125,2
+    .mob Tortured Druid
+    .mob Tortured Sentinel
+    .isOnQuest 1125
+step
+    .goto Silithus,51.61,38.63
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    .accept 8277 >>Accept Deadly Desert Venom
+    .target Beetix Ficklespragg
+step
+    .goto Silithus,51.15,38.29
+    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    .turnin -8275,1 >>Turn in Taking Back Silithus if you have it
+    .accept 8280 >>Accept Securing the Supply Lines
+    .target Windcaller Proudhorn
+step
+    .goto Silithus,56.04,26.97
+    >>Kill |cRXP_ENEMY_Sand Skitterer|r. Loot |cRXP_LOOT_Sand Skitterer Fang|r (Deadly Desert Venom)
+    .complete 8277,2
+    .mob Sand Skitterer
+step
+    .goto Silithus,61.84,26.60
+    >>Kill |cRXP_ENEMY_Stonelash Scorpid|r. Loot |cRXP_LOOT_Stonelash Scorpid Stinger|r (Deadly Desert Venom)
+    .complete 8277,1
+    .mob Stonelash Scorpid
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .turnin 1125 >>Turn in The Spirits of Southwind
+    .target Layo Starstrike
+    .isOnQuest 1125
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .accept 1126 >>Accept Hive in the Tower
+    .target Layo Starstrike
+    .isQuestTurnedIn 1125
+step
+    .goto Silithus,58.87,31.26
+    >>Kill |cRXP_ENEMY_Dredge Striker|r (Securing the Supply Lines)
+    .complete 8280,1
+    .mob Dredge Striker
+step
+    .goto Silithus,51.61,38.63
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    .turnin 8277 >>Turn in Deadly Desert Venom
+    .accept 8278 >>Accept Noggle's Last Hope
+    .target Beetix Ficklespragg
+step
+    .goto Silithus,51.15,38.29
+    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    .turnin 8280 >>Turn in Securing the Supply Lines
+    .accept 8281 >>Accept Stepping Up Security
+    .target Windcaller Proudhorn
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    .accept 8284 >>Accept The Twilight Mystery
+    .target Geologist Larksbane
+step
+    .goto Silithus,39.45,60.76
+    >>Kill |cRXP_ENEMY_Stonelash Pincer|r. Loot |cRXP_LOOT_Stonelash Pincer Stinger|r (Noggle's Last Hope)
+    .complete 8278,2
+    .mob Stonelash Pincer
+step
+    .goto Silithus,29.41,78.61
+    >>Kill |cRXP_ENEMY_Rock Stalker|r. Loot |cRXP_LOOT_Rock Stalker Fang|r (Noggle's Last Hope)
+    .complete 8278,3
+    .mob Rock Stalker
+step
+    .goto Silithus,25.88,78.43
+    >>Kill |cRXP_ENEMY_Stonelash Flayer|r. Loot |cRXP_LOOT_Stonelash Flayer Stinger|r (Noggle's Last Hope)
+    .complete 8278,1
+    .mob Stonelash Flayer
+step
+    .goto Silithus,33.03,43.96
+    >>Kill |cRXP_ENEMY_Dredge Crusher|r (Stepping Up Security)
+    .complete 8281,1
+    .mob Dredge Crusher
+step
+    .goto Silithus,24.10,9.70
+    >>Open |cRXP_PICK_Twilight Tablet Fragment|r. Loot |cRXP_LOOT_Twilight Tablet Fragment|r (The Twilight Mystery)
+    .complete 8284,1
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    .turnin 8284 >>Turn in The Twilight Mystery
+    .target Geologist Larksbane
+step
+    .goto Silithus,51.15,38.29
+    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    .turnin 8281 >>Turn in Stepping Up Security
+    .target Windcaller Proudhorn
+step
+    .goto Silithus,51.61,38.63
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    .turnin 8278 >>Turn in Noggle's Last Hope
+    .target Beetix Ficklespragg
+step
+    .goto Silithus,51.63,38.50
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
+    .accept 8282 >>Accept Noggle's Lost Satchel
+    .target Noggle Ficklespragg
+step
+    .goto Silithus,60.20,52.60
+    >>Kill |cRXP_ENEMY_Hive'Ashi Ambusher|r. Loot |cRXP_LOOT_Encrusted Silithid Object|r (Hive in the Tower)
+    .complete 1126,1
+    .mob Hive'Ashi Ambusher
+    .isOnQuest 1126
+step
+    .goto Silithus,44.56,91.38
+    >>Open |cRXP_PICK_Noggle's Satchel|r. Loot |cRXP_LOOT_Noggle's Satchel|r (Noggle's Lost Satchel)
+    .complete 8282,1
+step
+    .goto Silithus,51.63,38.50
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
+    .turnin 8282 >>Turn in Noggle's Lost Satchel
+    .target Noggle Ficklespragg
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .turnin 1126 >>Turn in Hive in the Tower
+    .target Layo Starstrike
+    .isOnQuest 1126
+step
+    .goto Silithus,81.87,18.93
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    .accept 6844 >>Accept Umber, Archivist
+    .target Layo Starstrike
+    *Umber, Archivist: keep it, you turn it in when you go to Umber in Moonglade
+    .isQuestTurnedIn 1126

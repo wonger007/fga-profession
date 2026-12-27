@@ -1,0 +1,175 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 16-20
+<< Alliance
+#name 17-20 Stonetalon Mountains (A)
+#displayname 17-20 Stonetalon Mountains
+#next 21-25 Stonetalon Mountains (A)
+
+step
+    .goto Stonetalon Mountains,59.52,67.15,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *On Guard in Stonetalon: from Sentinel Thenysil in Ashenvale
+    *Ineptitude + Chemicals = Fun: from Lomac Gearstrip in Ironforge
+    *Special Delivery for Gaxim: from Collin Mauren in Stormwind City
+    *Ziz Fizziks: from Sputtervalve in The Barrens
+    +On my way
+step
+    .goto Stonetalon Mountains,74.40,85.70
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 78149 >>Accept Fury of the Land
+step
+    .goto Stonetalon Mountains,74.40,85.70
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Fury of the Land|r (Fury of the Land)
+    *Fury of the Land: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78149,1
+step
+    .goto Stonetalon Mountains,71.87,60.00
+    >>Talk to |cRXP_FRIENDLY_Piznik|r
+    .accept 1090 >>Accept Gerenzo's Orders
+    .target Piznik
+step
+    .goto Stonetalon Mountains,71.87,60.00
+    >>Talk to |cRXP_FRIENDLY_Piznik|r again (Gerenzo's Orders)
+    .complete 1090,1
+    .target Piznik
+step
+    .goto Stonetalon Mountains,71.87,60.00
+    >>Talk to |cRXP_FRIENDLY_Piznik|r
+    .turnin 1090 >>Turn in Gerenzo's Orders
+    .accept 1092 >>Accept Gerenzo's Orders
+    .target Piznik
+step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .turnin -1070,1 >>Turn in On Guard in Stonetalon if you have it
+    .target Kaela Shadowspear
+    .isOnQuest 1070
+step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .accept 1085 >>Accept On Guard in Stonetalon
+    .target Kaela Shadowspear
+    *Only if you have done On Guard in Stonetalon (1070, starts in Ashenvale)
+    .isQuestTurnedIn 1070
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1085 >>Turn in On Guard in Stonetalon
+    .target Gaxim Rustfizzle
+    .isOnQuest 1085
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1071 >>Accept A Gnome's Respite
+    .target Gaxim Rustfizzle
+    .isQuestTurnedIn 1085
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin -1074,1 >>Turn in Ineptitude + Chemicals = Fun if you have it
+    .turnin -1077,1 >>Turn in Special Delivery for Gaxim if you have it
+    .target Gaxim Rustfizzle
+    .isOnQuest 1074,1077
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1079 >>Accept Covert Ops - Alpha
+    .target Gaxim Rustfizzle
+    *Only if you have done Special Delivery for Gaxim (1077, starts in Stormwind City); Ineptitude + Chemicals = Fun (1074, starts in Ironforge)
+    .isQuestTurnedIn 1077
+    .isQuestTurnedIn 1074
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1080 >>Accept Covert Ops - Beta
+    .target Gaxim Rustfizzle
+    *Only if you have done Special Delivery for Gaxim (1077, starts in Stormwind City); Ineptitude + Chemicals = Fun (1074, starts in Ironforge)
+    .isQuestTurnedIn 1077
+    .isQuestTurnedIn 1074
+step
+    .goto Stonetalon Mountains,58.99,62.60
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    .turnin 1092 >>Turn in Gerenzo's Orders
+    .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
+    .accept 1093 >>Accept Super Reaper 6000
+    .target Ziz Fizziks
+step
+    .goto Stonetalon Mountains,65.58,51.65
+    >>Kill |cRXP_ENEMY_Venture Co. Operator|r. Loot |cRXP_LOOT_Super Reaper 6000 Blueprints|r (Super Reaper 6000)
+    .complete 1093,1
+    .mob Venture Co. Operator
+step
+    .goto Stonetalon Mountains,66.09,51.33
+    >>Open |cRXP_PICK_Venture Co. Engineering Plans|r. Loot |cRXP_LOOT_Venture Co. Engineering Plans|r (Covert Ops - Alpha)
+    .complete 1079,1
+    .isOnQuest 1079
+step
+    .goto Stonetalon Mountains,66.84,51.26
+    >>Kill |cRXP_ENEMY_Venture Co. Logger|r (A Gnome's Respite)
+    .complete 1071,1
+    .mob Venture Co. Logger
+    .isOnQuest 1071
+step
+    .goto Stonetalon Mountains,68.11,55.31
+    >>Kill |cRXP_ENEMY_Venture Co. Deforester|r (A Gnome's Respite)
+    .complete 1071,2
+    .mob Venture Co. Deforester
+    .isOnQuest 1071
+step
+    .goto Stonetalon Mountains,74.46,59.30
+    >>Open |cRXP_PICK_Venture Co. Documents|r. Loot |cRXP_LOOT_Venture Co. Letters|r (Covert Ops - Beta)
+    .complete 1080,1
+    .isOnQuest 1080
+step
+    .goto Stonetalon Mountains,58.99,62.60
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    .turnin 1093 >>Turn in Super Reaper 6000
+    .accept 1094 >>Accept Further Instructions
+    .target Ziz Fizziks
+    *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1071 >>Turn in A Gnome's Respite
+    .target Gaxim Rustfizzle
+    .isOnQuest 1071
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1072 >>Accept An Old Colleague
+    .target Gaxim Rustfizzle
+    *An Old Colleague: keep it, you turn it in when you go to Lomac Gearstrip in Ironforge
+    .isQuestTurnedIn 1071
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1075 >>Accept A Scroll from Mauren
+    .target Gaxim Rustfizzle
+    *A Scroll from Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
+    .isQuestTurnedIn 1071
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1079 >>Turn in Covert Ops - Alpha
+    .target Gaxim Rustfizzle
+    .isOnQuest 1079
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .turnin 1080 >>Turn in Covert Ops - Beta
+    .target Gaxim Rustfizzle
+    .isOnQuest 1080
+step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 1091 >>Accept Kaela's Update
+    .target Gaxim Rustfizzle
+    .isQuestTurnedIn 1079
+step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .turnin 1091 >>Turn in Kaela's Update
+    .target Kaela Shadowspear
+    .isOnQuest 1091

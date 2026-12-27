@@ -1,0 +1,120 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 06-10
+<< Horde
+#name 10-15 Undercity (H)
+#displayname 10-15 Undercity
+#next 17-20 Undercity (H)
+
+step
+    .goto Undercity,84.07,17.45,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Zinge's Delivery: from Apothecary Renferrel in Silverpine Forest
+    *Rot Hide Origins: from Apothecary Renferrel in Silverpine Forest
+    +On my way
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -357,1 >>Turn in The Lich's Identity if you have it
+    .target Bethor Iceshard
+    .isOnQuest 357
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .accept 366 >>Accept Return the Book
+    .target Bethor Iceshard
+    *Only if you have done The Lich's Identity (357, starts in Undercity)
+    .isQuestTurnedIn 357
+step
+    .goto Undercity,84.07,17.45,0
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -444,1 >>Turn in Rot Hide Origins if you have it
+    .target Bethor Iceshard
+    .isOnQuest 444
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .accept 446 >>Accept Thule Ravenclaw
+    .target Bethor Iceshard
+    *Thule Ravenclaw: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
+    *Only if you have done Rot Hide Origins (444, starts in Silverpine Forest)
+    .isQuestTurnedIn 444
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    .turnin -491,1 >>Turn in Wand to Bethor if you have it
+    .target Bethor Iceshard
+    .isOnQuest 491
+step << Undead
+    .goto Undercity,61.49,41.79
+    >>Talk to |cRXP_FRIENDLY_Gordon Wendham|r
+    .turnin -6323,1 >>Turn in Ride to the Undercity if you have it << Undead
+    .target Gordon Wendham
+    .isOnQuest 6323
+step << Undead
+    .goto Undercity,61.49,41.79
+    >>Talk to |cRXP_FRIENDLY_Gordon Wendham|r
+    .accept 6322 >>Accept Michael Garrett << Undead
+    .target Gordon Wendham
+    *Only if you have done Ride to the Undercity (6323, starts in Silverpine Forest)
+    .isQuestTurnedIn 6323
+step
+    .goto Undercity,58.61,54.68
+    >>Talk to |cRXP_FRIENDLY_Alessandro Luca|r
+    .accept 97891 >>Accept Prompt Potion Runner
+    .target Alessandro Luca
+step
+    .goto Undercity,50.14,67.97
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    .turnin -1359,1 >>Turn in Zinge's Delivery if you have it
+    .target Apothecary Zinge
+    .isOnQuest 1359
+step
+    .goto Undercity,50.14,67.97
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    .accept 1358 >>Accept Sample for Helbrim
+    .target Apothecary Zinge
+    *Sample for Helbrim: keep it, you turn it in when you go to Apothecary Helbrim in The Barrens
+    *Only if you have done Zinge's Delivery (1359, starts in Silverpine Forest)
+    .isQuestTurnedIn 1359
+step
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r or do what the quest asks there (Prompt Potion Runner)
+    .complete 97891,1
+    .use 279020
+    .target Doctor Martin Felben
+step
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    .turnin 97891 >>Turn in Prompt Potion Runner
+    .target Doctor Martin Felben
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    .accept 5725 >>Accept The Power to Destroy...
+    .target Varimathras
+    *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group
+step << Undead
+    .goto Undercity,63.25,48.56
+    >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
+    .turnin 6322 >>Turn in Michael Garrett << Undead
+    .target Michael Garrett
+    .isOnQuest 6322
+step << Undead
+    .goto Undercity,63.25,48.56
+    >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
+    .accept 6324 >>Accept Return to Podrig << Undead
+    .target Michael Garrett
+    *Return to Podrig: keep it, you turn it in when you go to Deathguard Podrig in Silverpine Forest
+    .isQuestTurnedIn 6322
+step
+    .goto Tirisfal Glades,68.20,41.92
+    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
+    .turnin 366 >>Turn in Return the Book
+    .target Gunther Arcanus
+    .isOnQuest 366

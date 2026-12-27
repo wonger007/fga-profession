@@ -1,0 +1,93 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 26-30
+<< Horde
+#name 28-30 Arathi Highlands (H)
+#displayname 28-30 Arathi Highlands
+#next 31-35 Arathi Highlands (H)
+
+step
+    .goto Arathi Highlands,74.72,36.29,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Eagle's Fist: from Carved Figurine in Loch Modan
+    *The Hammer May Fall: from Tallow in Hillsbrad Foothills
+    +On my way
+step
+    .goto Arathi Highlands,74.24,33.92
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    .turnin -676,1 >>Turn in The Hammer May Fall if you have it
+    .accept 677 >>Accept Call to Arms (level 30)
+    .target Drum Fel
+step
+    .goto Arathi Highlands,74.54,35.64
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    .accept 95663 >>Accept Dragonmaw Rumors
+    .target Zaruk
+    *Dragonmaw Rumors: keep it, you turn it in when you go to Deathstalker Agent in Wetlands
+    *Dragonmaw Rumors: needed for quests in Excavation Site: Wetlands
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    .accept 671 >>Accept Foul Magics (level 30)
+    .target Tor'gan
+step
+    .goto Arathi Highlands,70.87,61.66
+    >>Kill |cRXP_ENEMY_Witherbark Axe Thrower|r (Call to Arms)
+    .complete 677,1
+    .mob Witherbark Axe Thrower
+step
+    .goto Arathi Highlands,71.56,67.11
+    >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r (Call to Arms)
+    .complete 677,3
+    .mob Witherbark Witch Doctor
+step
+    .goto Arathi Highlands,69.60,81.57
+    >>Kill |cRXP_ENEMY_Witherbark Goliath|r (elite, bring help) until you get |cRXP_LOOT_Goliath's Wristguards|r, then use it to start the quest
+    .mob Witherbark Goliath
+    .collect 253711,1,92707
+    .use 253711
+    .accept 92707 >>Accept The Giant in the Den (level 30)
+step
+    .goto Arathi Highlands,68.17,79.50,0
+    >>You already carry |cRXP_LOOT_Goliath's Wristguards|r (The Giant in the Den)
+    .complete 92707,1
+step
+    .goto Arathi Highlands,68.17,79.50
+    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
+    .complete 677,2
+    .mob Witherbark Headhunter
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Click |cRXP_PICK_Messenger Bag|r
+    .turnin -79975,1 >>Turn in Eagle's Fist if you have it
+    .isOnQuest 79975
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Click |cRXP_PICK_Messenger Bag|r
+    .accept 79976 >>Accept This Must Be The Place
+    *Only if you have done Eagle's Fist (79975, starts in Loch Modan)
+    .isQuestTurnedIn 79975
+step
+    .goto Arathi Highlands,22.48,24.15
+    >>Click |cRXP_PICK_Hastily Rolled-Up Satchel|r
+    .turnin 79976 >>Turn in This Must Be The Place
+    .isOnQuest 79976
+step
+    .goto Arathi Highlands,32.27,28.30
+    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r. Loot |cRXP_LOOT_Bloodstone Amulet|r (Foul Magics)
+    .complete 671,1
+    .mob Syndicate Highwayman
+    .mob Syndicate Mercenary
+    .mob Syndicate Pathstalker
+step
+    .goto Arathi Highlands,74.24,33.92
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    .turnin 92707 >>Turn in The Giant in the Den
+    .turnin 677 >>Turn in Call to Arms
+    .target Drum Fel
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    .turnin 671 >>Turn in Foul Magics
+    .target Tor'gan

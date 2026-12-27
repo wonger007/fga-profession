@@ -1,0 +1,84 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 36-40
+<< Alliance
+#name 37-40 Hillsbrad Foothills (A)
+#displayname 37-40 Hillsbrad Foothills
+#next 40-45 The Hinterlands (A)
+
+step
+    .goto Hillsbrad Foothills,50.57,57.09,0
+    >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
+    .xp 37
+step
+    .goto Hillsbrad Foothills,50.57,57.09,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Ensorcelled Parchment: from Worn Wooden Chest in Alterac Mountains
+    *Down the Scarlet Path: from Brother Anton in Desolace
+    *An Acquaintance in Southshore: from Brother Nimetz in Stranglethorn Vale
+    +On my way
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .turnin -551,1 >>Turn in The Ensorcelled Parchment if you have it
+    .target Loremaster Dibbs
+    .isOnQuest 551
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 554 >>Accept Stormpike's Deciphering
+    .target Loremaster Dibbs
+    *Stormpike's Deciphering: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+    *Only if you have done The Ensorcelled Parchment (551, starts in Alterac Mountains)
+    .isQuestTurnedIn 551
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .turnin -95786,1 >>Turn in An Acquaintance in Southshore if you have it
+    .target Loremaster Dibbs
+    .isOnQuest 95786
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 95787 >>Accept Take Two With Water
+    .target Loremaster Dibbs
+    *Take Two With Water: done inside The Drowned City. Pick it up now, finish it with a group
+    *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 95786
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 95788 >>Accept Magics of the Drowned City
+    .target Loremaster Dibbs
+    *Magics of the Drowned City: done inside The Drowned City. Pick it up now, finish it with a group
+    *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 95786
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 95798 >>Accept The Web of Magic
+    .target Loremaster Dibbs
+    *The Web of Magic: keep it, you turn it in when you go to Abra Cadabra in Alterac Mountains
+    .isQuestTurnedIn 95788
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 95799 >>Accept Findings for the Explorer's League
+    .target Loremaster Dibbs
+    *Findings for the Explorer's League: keep it, you turn it in when you go to Historian Karnik in Ironforge
+    .isQuestTurnedIn 95787
+step
+    .goto Hillsbrad Foothills,51.47,58.35
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    .turnin -1052,1 >>Turn in Down the Scarlet Path if you have it
+    .target Raleigh the Devout
+    .isOnQuest 1052
+step
+    .goto Hillsbrad Foothills,51.47,58.35
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    .accept 1053 >>Accept In the Name of the Light
+    .target Raleigh the Devout
+    *In the Name of the Light: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    *Only if you have done Down the Scarlet Path (1052, starts in Desolace)
+    .isQuestTurnedIn 1052

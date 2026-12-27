@@ -1,0 +1,423 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 01-05
+<< Alliance
+#name 01-05 Zephras Isle (A)
+#displayname 1-5 Zephras Isle
+#next 06-10 Zephras Isle (A)
+
+step
+    .goto 2521,42.82,23.35
+    >>Talk to |cRXP_FRIENDLY_Ailee Farheart|r
+    .accept 92460 >>Accept Coming of Age
+    .target Ailee Farheart
+step
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    .turnin 92460 >>Turn in Coming of Age
+    .accept 92461 >>Accept Harmony in Balance
+    .target Rorian the Dayseeker
+step
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    .accept 92462 >>Accept Infestation Investigation
+    .target Elatrell Featherlight
+step
+    .goto 2521,44.58,25.55
+    >>Go to |cRXP_PICK_Juvenile Vuldren|r and do what the quest asks (Harmony in Balance)
+    >>Kill |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
+    .complete 92461,1
+    .complete 92462,1
+    .mob Pesky Cirrusfly
+    .target Juvenile Vuldren
+step
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    .turnin 92461 >>Turn in Harmony in Balance
+    .target Rorian the Dayseeker
+step
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    .turnin 92462 >>Turn in Infestation Investigation
+    .target Elatrell Featherlight
+step
+    .goto 2521,43.44,24.79,0
+    >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
+    .xp 2
+step
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    .accept 92463 >>Accept The Cirrusfly Queen
+    .target Elatrell Featherlight
+step
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    .accept 92464 >>Accept Elemental Unrest
+    .target Rorian the Dayseeker
+step
+    .goto 2521,43.37,23.98
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
+    .accept 93552 >>Accept Harvesting Windstones
+    .target Dalia the Collector
+step
+    .goto 2521,43.76,24.06
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r
+    .accept 94414 >>Accept The Anchors of Zephras
+    .target Halaan Hawk-Eye
+step
+    .goto 2521,43.76,24.06
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r again (The Anchors of Zephras)
+    .complete 94414,1
+    .target Halaan Hawk-Eye
+step
+    .goto 2521,43.76,24.06
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r
+    .turnin 94414 >>Turn in The Anchors of Zephras
+    .target Halaan Hawk-Eye
+step
+    .goto 2521,47.25,21.98
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    .turnin 92464 >>Turn in Elemental Unrest
+    .accept 92465 >>Accept Agitators
+    .target Yala Windwatcher
+step
+    .goto 2521,47.01,20.27
+    >>Kill |cRXP_ENEMY_Roiling Winds|r (Agitators)
+    >>Kill |cRXP_ENEMY_Al'Aketh Convert|r (Agitators)
+    .complete 92465,2
+    .complete 92465,1
+    .mob Roiling Winds
+    .mob Al'Aketh Convert
+step
+    .goto 2521,47.25,21.98
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    .turnin 92465 >>Turn in Agitators
+    .accept 92469 >>Accept Return to Rorian (level 3)
+    .target Yala Windwatcher
+step
+    .goto 2521,46.61,24.60
+    >>Open |cRXP_PICK_Raw Windstone|r. Loot |cRXP_LOOT_Windstone Cluster|r (Harvesting Windstones)
+    .complete 93552,1
+step
+    .goto 2521,48.41,28.53
+    >>Kill |cRXP_ENEMY_Cirrusfly Queen|r (The Cirrusfly Queen)
+    .complete 92463,1
+    .mob Cirrusfly Queen
+step
+    .goto 2521,38.31,30.18
+    >>Talk to |cRXP_FRIENDLY_Hanaa Nightwind|r
+    .accept 92544 >>Accept Al'Aketh Thugs
+    .target Hanaa Nightwind
+step
+    .goto 2521,36.82,33.14
+    >>Kill |cRXP_ENEMY_Al'Aketh Brute|r (Al'Aketh Thugs)
+    >>Kill |cRXP_ENEMY_Al'Aketh Neophyte|r (Al'Aketh Thugs)
+    >>Go to |cRXP_PICK_Malduko Cloudcrush|r and do what the quest asks (Al'Aketh Thugs)
+    .complete 92544,1
+    .complete 92544,2
+    .complete 92544,3
+    .mob Al'Aketh Brute
+    .mob Al'Aketh Neophyte
+    .target Malduko Cloudcrush
+step
+    .goto 2521,38.31,30.18
+    >>Talk to |cRXP_FRIENDLY_Hanaa Nightwind|r
+    .turnin 92544 >>Turn in Al'Aketh Thugs
+    .target Hanaa Nightwind
+step << Skyborne
+    .goto 2521,43.33,24.92
+    >>Talk to |cRXP_FRIENDLY_Falorne Fallwind|r
+    .accept 92597 >>Accept Reading the Leylines << Skyborne
+    .target Falorne Fallwind
+step
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    .turnin 92463 >>Turn in The Cirrusfly Queen
+    .target Elatrell Featherlight
+step
+    .goto 2521,43.37,23.98
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
+    .turnin 93552 >>Turn in Harvesting Windstones
+    .target Dalia the Collector
+step << Skyborne
+    .goto 2521,46.29,17.87
+    >>Go to |cRXP_PICK_Ley Line|r and do what the quest asks (Reading the Leylines)
+    .complete 92597,1
+step << Skyborne
+    .goto 2521,43.68,24.10
+    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r
+    .accept 92474 >>Accept Falling With Style << Skyborne
+    .target Myriaal Mistwake
+step << Skyborne
+    .goto 2521,43.33,24.92,0
+    >>Do what the quest log asks (Falling With Style)
+    .complete 92474,1
+step << Skyborne
+    .goto 2521,43.33,24.92
+    >>Talk to |cRXP_FRIENDLY_Falorne Fallwind|r
+    .turnin 92597 >>Turn in Reading the Leylines << Skyborne
+    .target Falorne Fallwind
+step
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    .turnin 92469 >>Turn in Return to Rorian
+    .turnin 92474 >>Turn in Falling With Style << Skyborne
+    .target Rorian the Dayseeker
+step
+    .goto 2521,42.05,23.49,0
+    >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
+    .xp 4
+step
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    .accept 92471 >>Accept Aetheen of the Gales
+    .target Rorian the Dayseeker
+step
+    .goto 2521,42.76,23.66
+    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r
+    .turnin 92471 >>Turn in Aetheen of the Gales
+    .accept 92470 >>Accept Foul Matriarch
+    .target Aetheen of the Gales
+step
+    .goto 2521,42.41,25.17
+    >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r
+    .accept 92473 >>Accept Aggressive Encroachment
+    .target Valreaa Valewind
+step
+    .goto 2521,39.85,27.76
+    >>Kill |cRXP_ENEMY_Scrawny Ursera|r. Loot |cRXP_LOOT_Scrawny Ursera Claw|r (Aggressive Encroachment)
+    .complete 92473,1
+    .mob Scrawny Ursera
+step
+    .goto 2521,35.65,26.07
+    >>Kill |cRXP_ENEMY_Urs'anah|r. Loot |cRXP_LOOT_Head of Urs'anah|r (Foul Matriarch)
+    >>Kill |cRXP_ENEMY_Ursera Scavenger|r (Foul Matriarch)
+    .complete 92470,1
+    .complete 92470,2
+    .mob Urs'anah
+    .mob Ursera Scavenger
+step
+    .goto 2521,42.76,23.66
+    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r
+    .turnin 92470 >>Turn in Foul Matriarch
+    .accept 92472 >>Accept The Next Step
+    .target Aetheen of the Gales
+step
+    .goto 2521,42.41,25.17
+    >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r
+    .turnin 92473 >>Turn in Aggressive Encroachment
+    .target Valreaa Valewind
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92472 >>Turn in The Next Step
+    .accept 93461 >>Accept Welcome to Shen'dar Village
+    .target Constable Aonda
+step
+    .goto 2521,44.98,46.36
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    .accept 92596 >>Accept The High Order
+    .target Rathiril Sunlance
+step
+    .goto 2521,44.98,46.36
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r or do what the quest asks there (Welcome to Shen'dar Village)
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r again (The High Order)
+    .complete 93461,1
+    .complete 92596,1
+    .target Rathiril Sunlance
+step
+    .goto 2521,44.98,46.36
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    .turnin 92596 >>Turn in The High Order
+    .accept 94413 >>Accept A Magical Affront
+    .target Rathiril Sunlance
+step
+    .goto 2521,43.01,43.23
+    >>Go to |cRXP_PICK_Coriella Calmbreeze|r and do what the quest asks (Welcome to Shen'dar Village)
+    .complete 93461,2
+    .target Coriella Calmbreeze
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 93461 >>Turn in Welcome to Shen'dar Village
+    .accept 92517 >>Accept The Criminal Element
+    .target Constable Aonda
+step
+    .goto 2521,44.88,44.18
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
+    .accept 93951 >>Accept A Little Beauty
+    .target Taleen Shimmerthread
+step
+    .goto 2521,44.68,44.52
+    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
+    .accept 92515 >>Accept The Problem With Prideclaws
+    .target Indari Sunseam
+step
+    .goto 2521,44.46,44.96
+    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
+    .accept 92516 >>Accept Hippogryph Harassment
+    .accept 93319 >>Accept Pilfered Windstones
+    .target Teeri Wellwind
+step
+    .goto 2521,43.85,43.84
+    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
+    .accept 92553 >>Accept Restocking the Larders
+    .target Zerril Softbreeze
+step
+    .goto 2521,42.54,40.08
+    >>Kill |cRXP_ENEMY_Galestrider|r. Loot |cRXP_LOOT_Strider Meat|r (Restocking the Larders)
+    .complete 92553,2
+    .mob Galestrider
+step
+    .goto 2521,50.62,34.27
+    >>Kill |cRXP_ENEMY_"Badwind" Bennic|r (The Criminal Element)
+    .complete 92517,2
+    .mob "Badwind" Bennic
+step
+    .goto 2521,48.82,37.33
+    >>Kill |cRXP_ENEMY_Highlands Bandit|r or |cRXP_ENEMY_"Badwind" Bennic|r. Loot |cRXP_LOOT_Pilfered Windstone|r (Pilfered Windstones)
+    >>Kill |cRXP_ENEMY_Highlands Bandit|r (The Criminal Element)
+    .complete 93319,1
+    .complete 92517,1
+    .mob Highlands Bandit
+    .mob "Badwind" Bennic
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92517 >>Turn in The Criminal Element
+    .accept 93036 >>Accept Infiltrating the Cult (level 5)
+    .target Constable Aonda
+step
+    .goto 2521,44.88,45.53
+    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r
+    .turnin 93036 >>Turn in Infiltrating the Cult
+    .accept 92529 >>Accept Falaath Village (level 5)
+    .target Sania Silverstream
+step
+    .goto 2521,46.89,56.23
+    >>Talk to |cRXP_FRIENDLY_Missionary Jasaan|r
+    .turnin 92529 >>Turn in Falaath Village
+    .accept 92528 >>Accept Among the Faithful (level 5)
+    .target Missionary Jasaan
+step
+    .goto 2521,48.84,53.93
+    >>Go to |cRXP_PICK_Wardrobe|r and do what the quest asks (Among the Faithful)
+    .complete 92528,1
+    .target Wardrobe
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92528 >>Turn in Among the Faithful
+    .accept 92550 >>Accept Havoc in the Highlands (level 5)
+    .accept 93926 >>Accept The Western Watch (level 5)
+    .target Constable Aonda
+step
+    .goto 2521,45.24,45.18
+    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
+    .accept 92551 >>Accept Stolen Supplies (level 5)
+    .target Danarii Bellowveil
+step
+    .goto 2521,49.02,53.82
+    >>Kill |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
+    >>Go to |cRXP_PICK_Living Lightning|r and do what the quest asks (Havoc in the Highlands)
+    >>Open |cRXP_PICK_Supply Cache|r. Loot |cRXP_LOOT_Stolen Shen'dar Supplies|r (Stolen Supplies)
+    *Havoc in the Highlands has more parts after this
+    .complete 92551,1
+    .mob Al'Aketh Stormcaller
+    .target Living Lightning
+step
+    .goto 2521,50.39,56.96
+    >>Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
+    .complete 92550,1
+    .complete 92550,2
+    .complete 92550,3
+    .mob Commander Cyclas
+step
+    .goto 2521,42.34,61.98
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r or do what the quest asks there (The Western Watch)
+    .complete 93926,1
+    .target Peacekeeper Vaaniel
+step
+    .goto 2521,42.34,61.98
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r
+    .turnin 93926 >>Turn in The Western Watch
+    .accept 93927 >>Accept A Last Request (level 5)
+    .target Peacekeeper Vaaniel
+step
+    .goto 2521,42.37,62.07
+    >>Open |cRXP_PICK_Bloody Note|r. Loot |cRXP_LOOT_Bloody Note|r (A Last Request)
+    >>Open |cRXP_PICK_Raani Windgazer|r. Loot |cRXP_LOOT_Raani's Lucky Feather|r (A Last Request)
+    >>Go to |cRXP_PICK_Skypriest Aanders|r and do what the quest asks (A Last Request)
+    >>Open |cRXP_PICK_Arvensus Shadowsong|r. Loot |cRXP_LOOT_Shadowsong Family Signet|r (A Last Request)
+    .complete 93927,1
+    .complete 93927,2
+    .complete 93927,3
+    .complete 93927,4
+    .target Skypriest Aanders
+step
+    .goto 2521,33.04,54.63
+    >>Kill |cRXP_ENEMY_Hippogryph Matriarch|r (Hippogryph Harassment)
+    .complete 92516,3
+    .mob Hippogryph Matriarch
+step
+    .goto 2521,35.62,53.65
+    >>Kill |cRXP_ENEMY_Hippogryph Protector|r (Hippogryph Harassment)
+    >>Open |cRXP_PICK_Hippogryph Down|r. Loot |cRXP_LOOT_Hippogryph Down|r (A Little Beauty)
+    .complete 92516,2
+    .complete 93951,1
+    .mob Hippogryph Protector
+step
+    .goto 2521,38.27,52.51
+    >>Kill |cRXP_ENEMY_Hippogryph Youth|r, |cRXP_ENEMY_Hippogryph Protector|r or |cRXP_ENEMY_Galestrider|r. Loot |cRXP_LOOT_Small Egg|r (Restocking the Larders)
+    >>Kill |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
+    .complete 92553,1
+    .complete 92516,1
+    .mob Hippogryph Youth
+    .mob Hippogryph Protector
+    .mob Galestrider
+step
+    .goto 2521,38.73,46.88
+    >>Kill |cRXP_ENEMY_Windshaper Novice Seer|r (A Magical Affront)
+    >>Kill |cRXP_ENEMY_Prideclaw|r. Loot |cRXP_LOOT_Prideclaw Pelt|r (The Problem With Prideclaws)
+    .complete 94413,1
+    .complete 92515,1
+    .mob Windshaper Novice Seer
+    .mob Prideclaw
+step
+    .goto 2521,43.85,43.84
+    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
+    .turnin 92553 >>Turn in Restocking the Larders
+    .target Zerril Softbreeze
+step
+    .goto 2521,44.88,44.18
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
+    .turnin 93951 >>Turn in A Little Beauty
+    .target Taleen Shimmerthread
+step
+    .goto 2521,44.68,44.52
+    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
+    .turnin 92515 >>Turn in The Problem With Prideclaws
+    .target Indari Sunseam
+step
+    .goto 2521,44.46,44.96
+    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
+    .turnin 93319 >>Turn in Pilfered Windstones
+    .turnin 92516 >>Turn in Hippogryph Harassment
+    .target Teeri Wellwind
+step
+    .goto 2521,45.24,45.18
+    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
+    .turnin 92551 >>Turn in Stolen Supplies
+    .target Danarii Bellowveil
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92550 >>Turn in Havoc in the Highlands
+    .turnin 93927 >>Turn in A Last Request
+    .target Constable Aonda
+step
+    .goto 2521,44.98,46.36
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    .turnin 94413 >>Turn in A Magical Affront
+    .target Rathiril Sunlance

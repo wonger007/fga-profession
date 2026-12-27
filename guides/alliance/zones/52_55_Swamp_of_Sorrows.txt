@@ -1,0 +1,146 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 51-55
+<< Alliance
+#name 52-55 Swamp of Sorrows (A)
+#displayname 52-55 Swamp of Sorrows
+#next 56-60 Burning Steppes (A)
+
+step
+    .goto Swamp of Sorrows,33.49,65.99,0
+    >>|cRXP_WARN_The quests in this guide are for level 52 and up. If you're lower, do another zone of your level first|r
+    .xp 52
+step
+    .goto Swamp of Sorrows,33.49,65.99,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Abridged Notes on Draenethyst: from Azore Aldamort in Desolace
+    *Petty Squabbles: from Ambassador Ardalan in Blasted Lands
+    +On my way
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r until you get |cRXP_LOOT_Oathstone of Ysera's Dragonflight|r, then use it to start the quest
+    .target Itharius
+    .collect 10589,1,3374
+    .use 10589
+    .accept 3374 >>Accept The Essence of Eranikus
+    *Only if you have done The Essence of Eranikus (3373)
+    .isQuestTurnedIn 3373
+step
+    .goto Swamp of Sorrows,13.67,71.72,0
+    >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
+    .complete 3374,1
+    .isOnQuest 3374
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r
+    .turnin 3374 >>Turn in The Essence of Eranikus
+    .target Itharius
+    .isOnQuest 3374
+step
+    .goto Swamp of Sorrows,13.67,71.72
+    >>Talk to |cRXP_FRIENDLY_Itharius|r
+    .accept 3512 >>Accept In Eranikus' Own Words
+    .target Itharius
+    *In Eranikus' Own Words: keep it, you turn it in when you go to Umbranse the Spiritspeaker in Winterspring
+    .isQuestTurnedIn 3374
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
+    .target Fallen Hero of the Horde
+    .isOnQuest 2681
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2702 >>Accept Heroes of Old
+    .target Fallen Hero of the Horde
+    *Only if you have done The Stones That Bind Us (2681, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 2681
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
+    .turnin -2783,1 >>Turn in Petty Squabbles if you have it
+    .target Fallen Hero of the Horde
+    .isOnQuest 2743,2783
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2801 >>Accept A Tale of Sorrow
+    .target Fallen Hero of the Horde
+    *Only if you have done Petty Squabbles (2783, starts in Blasted Lands)
+    .isQuestTurnedIn 2783
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
+    .target Fallen Hero of the Horde
+    .isOnQuest 3626
+step
+    .goto Swamp of Sorrows,33.49,65.99
+    >>Talk to |cRXP_FRIENDLY_Corporal Thund Splithoof|r
+    .turnin 2702 >>Turn in Heroes of Old
+    .target Corporal Thund Splithoof
+    .isOnQuest 2702
+step
+    .goto Swamp of Sorrows,33.49,65.99
+    >>Talk to |cRXP_FRIENDLY_Corporal Thund Splithoof|r
+    .accept 2701 >>Accept Heroes of Old
+    .target Corporal Thund Splithoof
+    .isQuestTurnedIn 2702
+step
+    .goto Swamp of Sorrows,33.26,66.22
+    >>Click |cRXP_PICK_Spectral Lockbox|r
+    .turnin 2701 >>Turn in Heroes of Old
+    .isOnQuest 2701
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2721 >>Accept Kirith
+    .target Fallen Hero of the Horde
+    *Kirith: keep it, you turn it in when you go to Spirit of Kirith in Blasted Lands
+    .isQuestTurnedIn 2701
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (A Tale of Sorrow)
+    .complete 2801,1
+    .target Fallen Hero of the Horde
+    .isOnQuest 2801
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin 2801 >>Turn in A Tale of Sorrow
+    .target Fallen Hero of the Horde
+    .isOnQuest 2801
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
+    .target Magtoor
+    .isOnQuest 93678
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .accept 93679 >>Accept Visions of Another
+    .target Magtoor
+    *Only if you have done Abridged Notes on Draenethyst (93678, starts in Desolace)
+    .isQuestTurnedIn 93678
+step
+    .goto Swamp of Sorrows,24.69,31.48
+    >>Watch Onku's vision with Magtoor (Visions of Another)
+    .complete 93679,1
+    .isOnQuest 93679
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .turnin 93679 >>Turn in Visions of Another
+    .target Magtoor
+    .isOnQuest 93679
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    .accept 93684 >>Accept The Found One
+    .target Magtoor
+    *The Found One: keep it, you turn it in when you go to Kum'isha the Collector in Blasted Lands
+    .isQuestTurnedIn 93679

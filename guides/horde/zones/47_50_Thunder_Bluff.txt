@@ -1,0 +1,145 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 46-50
+<< Horde
+#name 47-50 Thunder Bluff (H)
+#displayname 47-50 Thunder Bluff
+#next 50-55 Western Plaguelands (H)
+
+step
+    .goto Thunder Bluff,34.40,46.87,0
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Thunder Bluff,34.40,46.87,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Return to Thunder Bluff: from Uldum Pedestal in Tanaris
+    +On my way
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin -2280,1 >>Turn in The Platinum Discs if you have it
+    .target Sage Truthseeker
+    .isOnQuest 2280
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 2440 >>Accept The Platinum Discs
+    .target Sage Truthseeker
+    *Only if you have done The Platinum Discs (2280)
+    .isQuestTurnedIn 2280
+step
+    .goto Thunder Bluff,46.62,33.17
+    >>Talk to |cRXP_FRIENDLY_Bena Winterhoof|r
+    .turnin 2440 >>Turn in The Platinum Discs
+    .target Bena Winterhoof
+    .isOnQuest 2440
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -3369,1 >>Turn in In Nightmares if you have it
+    .target Arch Druid Hamuul Runetotem
+    .isOnQuest 3369
+step
+    .goto Thunder Bluff,78.62,28.56,0
+    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .target Arch Druid Hamuul Runetotem
+    .isOnQuest 936,3784
+step
+    .goto Thunder Bluff,77.46,21.97
+    >>Talk to |cRXP_FRIENDLY_Ghede|r
+    .turnin -3761,1 >>Turn in Un'Goro Soil if you have it
+    .target Ghede
+    .isOnQuest 3761
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .accept 3782 >>Accept Morrowgrain Research
+    .target Arch Druid Hamuul Runetotem
+    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
+    .isQuestTurnedIn 3761
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -2967,1 >>Turn in Return to Thunder Bluff if you have it
+    .target Nara Wildmane
+    .isOnQuest 2967
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 2968 >>Accept A Future Task
+    .target Nara Wildmane
+    *Only if you have done Return to Thunder Bluff (2967, starts in Tanaris)
+    .isQuestTurnedIn 2967
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin -92346,1 >>Turn in Beneath Nordrassil if you have it
+    .target Nara Wildmane
+    .isOnQuest 92346
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 3782 >>Turn in Morrowgrain Research
+    .target Bashana Runetotem
+    .isOnQuest 3782
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .accept 3786 >>Accept Morrowgrain Research
+    .target Bashana Runetotem
+    .isQuestTurnedIn 3782
+step
+    .goto Thunder Bluff,71.06,34.19,0
+    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (Morrowgrain Research)
+    .complete 3786,1
+    .use 11020
+    .isOnQuest 3786
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
+    .turnin 3786 >>Turn in Morrowgrain Research
+    .target Bashana Runetotem
+    .isOnQuest 3786
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 2965 >>Accept Portents of Uldum
+    .target Sage Truthseeker
+    .isQuestTurnedIn 2440
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin 2968 >>Turn in A Future Task
+    .target Sage Truthseeker
+    .isOnQuest 2968
+step
+    .goto Thunder Bluff,45.81,64.71
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
+    .accept 3762 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Pala
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin 2965 >>Turn in Portents of Uldum
+    .target Nara Wildmane
+    .isOnQuest 2965
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 2966 >>Accept Seeing What Happens
+    .target Nara Wildmane
+    *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
+    .isQuestTurnedIn 2965
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
+    .target Arch Druid Hamuul Runetotem

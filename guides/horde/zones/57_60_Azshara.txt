@@ -1,0 +1,155 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 56-60
+<< Horde
+#name 57-60 Azshara (H)
+#displayname 57-60 Azshara
+
+step
+    .goto Azshara,60.82,66.35,0
+    >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
+    .xp 57
+step
+    .goto Azshara,60.82,66.35,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Demon Hunter: level 57, from Fallen Hero of the Horde in Swamp of Sorrows
+    +On my way
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .accept 97327 >>Accept Blackmaw Pouches
+    .target Ekkal
+    *Blackmaw Pouches: a quest of Blackmaw Hold, done there or close by
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .accept 92065 >>Accept Blackmaw Reclamation
+    .target Gatekeeper Rageroar
+    *Blackmaw Reclamation: done inside Blackmaw Hold. Pick it up now, finish it with a group
+    *Only if you have done Blackmaw Counter-Offensive (86814, in the 51-55 guide)
+    .isQuestTurnedIn 86814
+step
+    .goto Azshara,35.80,26.50
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    .complete 97327,1
+    .mob Legashi Slayer
+    .mob Blackmaw Headhunter
+    .mob Legashi Satyr
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    .turnin 97327 >>Turn in Blackmaw Pouches
+    .target Ekkal
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r or do what the quest asks there (The Demon Hunter)
+    .complete 2744,1
+    .target Loramus Thalipedes
+    .isOnQuest 2744
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .turnin 2744 >>Turn in The Demon Hunter
+    .target Loramus Thalipedes
+    .isOnQuest 2744
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .accept 3141 >>Accept Loramus
+    .target Loramus Thalipedes
+    .isQuestTurnedIn 2744
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r again (Loramus)
+    .complete 3141,1
+    .target Loramus Thalipedes
+    .isOnQuest 3141
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .turnin 3141 >>Turn in Loramus
+    .target Loramus Thalipedes
+    .isOnQuest 3141
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .accept 3508 >>Accept Breaking the Ward
+    .target Loramus Thalipedes
+    .isQuestTurnedIn 3141
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .turnin 3508 >>Turn in Breaking the Ward
+    .target Loramus Thalipedes
+    .isOnQuest 3508
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .accept 3509 >>Accept The Name of the Beast
+    .target Loramus Thalipedes
+    .isQuestTurnedIn 3508
+step
+    .goto Azshara,77.13,42.79
+    >>Talk to |cRXP_FRIENDLY_Lord Arkkoroc|r
+    .turnin 3509 >>Turn in The Name of the Beast
+    .target Lord Arkkoroc
+    .isOnQuest 3509
+step
+    .goto Azshara,77.13,42.79
+    >>Talk to |cRXP_FRIENDLY_Lord Arkkoroc|r
+    .accept 3510 >>Accept The Name of the Beast
+    .target Lord Arkkoroc
+    .isQuestTurnedIn 3509
+step
+    .goto Azshara,56.73,44.79
+    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Beaten Head|r (The Name of the Beast)
+    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bloodied Head|r (The Name of the Beast)
+    >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bruised Head|r (The Name of the Beast)
+    .complete 3510,1
+    .complete 3510,2
+    .complete 3510,3
+    .mob Hetaera
+    .isOnQuest 3510
+step
+    .goto Azshara,77.13,42.79
+    >>Talk to |cRXP_FRIENDLY_Lord Arkkoroc|r
+    .turnin 3510 >>Turn in The Name of the Beast
+    .target Lord Arkkoroc
+    .isOnQuest 3510
+step
+    .goto Azshara,77.13,42.79
+    >>Talk to |cRXP_FRIENDLY_Lord Arkkoroc|r
+    .accept 3511 >>Accept The Name of the Beast
+    .target Lord Arkkoroc
+    .isQuestTurnedIn 3510
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .turnin 3511 >>Turn in The Name of the Beast
+    .target Loramus Thalipedes
+    .isOnQuest 3511
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .accept 3602 >>Accept Azsharite
+    .target Loramus Thalipedes
+    .isQuestTurnedIn 3511
+step
+    .goto Azshara,56.09,78.76
+    >>Open |cRXP_PICK_Azsharite Formation|r. Loot |cRXP_LOOT_Crystallized Azsharite|r (Azsharite)
+    .complete 3602,1
+    .isOnQuest 3602
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .turnin 3602 >>Turn in Azsharite
+    .target Loramus Thalipedes
+    .isOnQuest 3602
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .accept 3621 >>Accept The Formation of Felbane
+    .target Loramus Thalipedes
+    *The Formation of Felbane: keep it, you turn it in when you go to Galvan the Ancient in Stranglethorn Vale
+    .isQuestTurnedIn 3602

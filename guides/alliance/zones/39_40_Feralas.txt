@@ -1,0 +1,121 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 36-40
+<< Alliance
+#name 39-40 Feralas (A)
+#displayname 39-40 Feralas
+#next 41-45 Feralas (A)
+
+step
+    .goto Feralas,89.64,46.57,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Lonebrow's Journal: from Henrig Lonebrow's Journal in Thousand Needles
+    +On my way
+step
+    .goto Feralas,89.42,45.99
+    >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
+    .turnin -98155,1 >>Turn in Pristine Pesterhide Pelts if you have it
+    .target Kristy Grant
+    .isOnQuest 98155
+step
+    .goto Feralas,89.42,45.99
+    >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
+    .accept 98156 >>Accept Packaged Pristine Pelts
+    .target Kristy Grant
+    *Packaged Pristine Pelts: keep it, you turn it in when you go to Kimberly Grant in Stormwind City
+    *Only if you have done Pristine Pesterhide Pelts (98155, starts in Feralas)
+    .isQuestTurnedIn 98155
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
+    .target Falfindel Waywarder
+    .isOnQuest 1059
+step
+    .goto Feralas,89.64,46.57,0
+    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .turnin -1100,1 >>Turn in Lonebrow's Journal if you have it
+    .target Falfindel Waywarder
+    .isOnQuest 1100
+step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    .accept 1101 >>Accept The Crone of the Kraul
+    .target Falfindel Waywarder
+    *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
+    .isQuestTurnedIn 1100
+step
+    .goto Feralas,76.61,47.97,0
+    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
+step
+    .goto Feralas,76.61,47.97
+    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
+    .collect 221497,1,95599
+    .use 221497
+    .accept 95599 >>Accept The Old Key
+step
+    .goto Feralas,79.21,49.41
+    >>Click |cRXP_PICK_Old Chest|r
+    .turnin 95599 >>Turn in The Old Key
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    .accept 2866 >>Accept The Ruins of Solarsal (level 40)
+    .target Shandris Feathermoon
+step
+    .goto Feralas,26.31,52.34
+    >>Click |cRXP_PICK_Solarsal Gazebo|r
+    .turnin 2866 >>Turn in The Ruins of Solarsal
+    .accept 2867 >>Accept Return to Feathermoon Stronghold (level 40)
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    .turnin 2867 >>Turn in Return to Feathermoon Stronghold
+    .accept 3130 >>Accept Against the Hatecrest (level 40)
+    .target Shandris Feathermoon
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .turnin 3130 >>Turn in Against the Hatecrest
+    .accept 2869 >>Accept Against the Hatecrest (level 40)
+    .accept 4124 >>Accept The Missing Courier (level 40)
+    .target Latronicus Moonspear
+step
+    .goto Feralas,31.08,43.85
+    >>Click |cRXP_PICK_WANTED!|r
+    .accept 92858 >>Accept WANTED: Ohk'zi
+step
+    .goto Feralas,31.86,45.13
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    .turnin 4124 >>Turn in The Missing Courier
+    .accept 4125 >>Accept The Missing Courier (level 40)
+    .target Ginro Hearthkindle
+step
+    .goto Feralas,28.62,54.40
+    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
+    .complete 2869,1
+    .mob Hatecrest Screamer
+    .mob Hatecrest Warrior
+    .mob Hatecrest Wave Rider
+step
+    .goto Feralas,45.44,64.96
+    >>Click |cRXP_PICK_Wrecked Row Boat|r
+    .turnin 4125 >>Turn in The Missing Courier
+step
+    .goto Feralas,74.86,25.73
+    >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
+    .complete 92858,1
+    .mob Ohk'zi
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .turnin 2869 >>Turn in Against the Hatecrest
+    .turnin 92858 >>Turn in WANTED: Ohk'zi
+    .target Latronicus Moonspear

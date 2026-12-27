@@ -1,0 +1,69 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 16-20
+<< Alliance
+#name 18-25 Ironforge (A)
+#displayname 18-25 Ironforge
+#next 27-30 Ironforge (A)
+
+step
+    .goto Ironforge,50.83,5.62,0
+    >>|cRXP_WARN_The quests in this guide are for level 18 and up. If you're lower, do another zone of your level first|r
+    .xp 18
+step
+    .goto Ironforge,50.83,5.62,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *An Old Colleague: from Gaxim Rustfizzle in Stonetalon Mountains
+    +On my way
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .turnin -968,1 >>Turn in The Powers Below if you have it
+    .accept 971 >>Accept Knowledge in the Deeps
+    .target Gerrig Bonegrip
+    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After (level 20)
+    .target Gnoarn
+    *The Day After: a quest of Gnomeregan, done there or close by
+step
+    .goto Ironforge,72.08,51.88
+    >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
+    .turnin -1072,1 >>Turn in An Old Colleague if you have it
+    .target Lomac Gearstrip
+    .isOnQuest 1072
+step
+    .goto Ironforge,72.08,51.88
+    >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
+    .accept 1073 >>Accept Ineptitude + Chemicals = Fun
+    .target Lomac Gearstrip
+    *Only if you have done An Old Colleague (1072, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 1072
+step
+    .goto Ironforge,72.08,51.88,0
+    >>Bring |cRXP_LOOT_Elixir of Minor Fortitude|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
+    >>Bring |cRXP_LOOT_Minor Mana Potion|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
+    .complete 1073,2
+    .complete 1073,1
+    .isOnQuest 1073
+step
+    .goto Ironforge,72.08,51.88
+    >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
+    .turnin 1073 >>Turn in Ineptitude + Chemicals = Fun
+    .target Lomac Gearstrip
+    .isOnQuest 1073
+step
+    .goto Ironforge,72.08,51.88
+    >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
+    .accept 1074 >>Accept Ineptitude + Chemicals = Fun
+    .target Lomac Gearstrip
+    *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
+    .isQuestTurnedIn 1073
+step
+    .goto Dun Morogh,45.89,49.39
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    .turnin 2927 >>Turn in The Day After
+    .target Ozzie Togglevolt

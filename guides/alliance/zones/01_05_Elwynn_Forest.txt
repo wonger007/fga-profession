@@ -1,0 +1,433 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 01-05
+<< Alliance
+#name 01-05 Elwynn Forest (A)
+#displayname 1-5 Elwynn Forest
+#next 06-10 Elwynn Forest (A)
+
+step
+    .goto Elwynn Forest,48.17,42.94
+    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
+    .accept 783 >>Accept A Threat Within
+    .target Deputy Willem
+step
+    .goto Elwynn Forest,48.92,41.61
+    >>Talk to |cRXP_FRIENDLY_Marshal McBride|r
+    .turnin 783 >>Turn in A Threat Within
+    .accept 7 >>Accept Kobold Camp Cleanup
+    .target Marshal McBride
+step
+    .goto Elwynn Forest,48.17,42.94
+    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
+    .accept 5261 >>Accept Eagan Peltskinner
+    .target Deputy Willem
+step
+    .goto Elwynn Forest,48.94,40.16
+    >>Talk to |cRXP_FRIENDLY_Eagan Peltskinner|r
+    .turnin 5261 >>Turn in Eagan Peltskinner
+    .accept 33 >>Accept Wolves Across the Border
+    .target Eagan Peltskinner
+step
+    .goto Elwynn Forest,48.83,38.33
+    >>Kill |cRXP_ENEMY_Timber Wolf|r or |cRXP_ENEMY_Young Wolf|r. Loot |cRXP_LOOT_Tough Wolf Meat|r (Wolves Across the Border)
+    .complete 33,1
+    .mob Timber Wolf
+    .mob Young Wolf
+step
+    .goto Elwynn Forest,48.87,35.14
+    >>Kill |cRXP_ENEMY_Kobold Worker|r, |cRXP_ENEMY_Kobold Vermin|r or |cRXP_ENEMY_Kobold Laborer|r until you get |cRXP_LOOT_Nibbled-On Book|r, then use it to start the quest
+    .mob Kobold Worker
+    .mob Kobold Vermin
+    .mob Kobold Laborer
+    .collect 247834,1,91741
+    .use 247834
+    .accept 91741 >>Accept Nibbled-On Book
+step
+    .goto Elwynn Forest,49.61,40.41
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
+    .turnin 91741 >>Turn in Nibbled-On Book
+    .accept 92124 >>Accept Book Inventory
+    .target Brother Paxton
+step
+    .goto Elwynn Forest,49.48,40.67
+    >>Talk to |cRXP_FRIENDLY_Daniel|r
+    .turnin 92124 >>Turn in Book Inventory
+    .target Daniel
+step
+    .goto Elwynn Forest,49.61,40.41
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
+    .accept 91743 >>Accept Rascally Rodents
+    .target Brother Paxton
+step
+    .goto Elwynn Forest,49.17,36.55
+    >>Kill |cRXP_ENEMY_Kobold Vermin|r (Kobold Camp Cleanup)
+    >>Kill |cRXP_ENEMY_Kobold Worker|r, |cRXP_ENEMY_Kobold Vermin|r or |cRXP_ENEMY_Kobold Laborer|r. Loot |cRXP_LOOT_Stolen Book|r (Rascally Rodents)
+    .complete 7,1
+    .complete 91743,1
+    .mob Kobold Vermin
+    .mob Kobold Worker
+    .mob Kobold Laborer
+step
+    .goto Elwynn Forest,49.61,40.41
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
+    .turnin 91743 >>Turn in Rascally Rodents
+    .accept 91745 >>Accept Mining Consultant
+    .target Brother Paxton
+step
+    .goto Elwynn Forest,48.92,41.61
+    >>Talk to |cRXP_FRIENDLY_Marshal McBride|r
+    .turnin 7 >>Turn in Kobold Camp Cleanup
+    .accept 15 >>Accept Investigate Echo Ridge
+    .target Marshal McBride
+step
+    .goto Elwynn Forest,47.18,32.16
+    >>Talk to |cRXP_FRIENDLY_Kelsey Fargo|r
+    .turnin 91745 >>Turn in Mining Consultant
+    .accept 91752 >>Accept The Big Picture
+    .target Kelsey Fargo
+step
+    .goto Elwynn Forest,49.22,28.01
+    >>Kill |cRXP_ENEMY_Shinyfinder Narf|r (elite, bring help). Loot |cRXP_LOOT_Sack of "Picture" Books|r (The Big Picture)
+    .complete 91752,1
+    .mob Shinyfinder Narf
+step
+    .goto Elwynn Forest,49.31,34.68
+    >>Kill |cRXP_ENEMY_Kobold Worker|r (Investigate Echo Ridge)
+    .complete 15,1
+    .mob Kobold Worker
+step
+    .goto Elwynn Forest,48.94,40.16
+    >>Talk to |cRXP_FRIENDLY_Eagan Peltskinner|r
+    .turnin 33 >>Turn in Wolves Across the Border
+    .target Eagan Peltskinner
+step
+    .goto Elwynn Forest,48.92,41.61
+    >>Talk to |cRXP_FRIENDLY_Marshal McBride|r
+    .turnin 15 >>Turn in Investigate Echo Ridge
+    .turnin 91752 >>Turn in The Big Picture
+    .accept 91758 >>Accept Follow That Kobold!
+    .target Marshal McBride
+step
+    .goto Elwynn Forest,51.21,40.80
+    >>Talk to |cRXP_FRIENDLY_Tordrin Sternblade|r
+    .turnin 91758 >>Turn in Follow That Kobold!
+    .accept 91772 >>Accept Shhh! We're Hunting Kobolds
+    .target Tordrin Sternblade
+step
+    .goto Elwynn Forest,44.81,59.61
+    >>Go to |cRXP_PICK_Kobold Tracks|r and do what the quest asks (Shhh! We're Hunting Kobolds)
+    .complete 91772,1
+    .use 247970
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    .turnin 91772 >>Turn in Shhh! We're Hunting Kobolds
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,42.11,65.93,0
+    >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
+    .xp 2
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    .accept 91775 >>Accept Book Return
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,45.56,47.74
+    >>Talk to |cRXP_FRIENDLY_Falkhaan Isenstrider|r
+    .accept 2158 >>Accept Rest and Relaxation
+    .target Falkhaan Isenstrider
+step
+    .goto Elwynn Forest,48.17,42.94
+    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
+    .accept 18 >>Accept Brotherhood of Thieves
+    .target Deputy Willem
+step
+    .goto Elwynn Forest,53.62,48.33
+    >>Kill |cRXP_ENEMY_Defias Thug|r. Loot |cRXP_LOOT_Red Burlap Bandana|r (Brotherhood of Thieves)
+    .complete 18,1
+    .mob Defias Thug
+step
+    .goto Elwynn Forest,48.17,42.94
+    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
+    .turnin 18 >>Turn in Brotherhood of Thieves
+    .accept 6 >>Accept Bounty on Garrick Padfoot
+    .accept 3903 >>Accept Milly Osworth
+    .target Deputy Willem
+step
+    .goto Elwynn Forest,48.92,41.61
+    >>Talk to |cRXP_FRIENDLY_Marshal McBride|r
+    .accept 21 >>Accept Skirmish at Echo Ridge
+    .target Marshal McBride
+step
+    .goto Elwynn Forest,49.00,28.35
+    >>Kill |cRXP_ENEMY_Kobold Laborer|r (Skirmish at Echo Ridge)
+    .complete 21,1
+    .mob Kobold Laborer
+step
+    .goto Elwynn Forest,50.69,39.35
+    >>Talk to |cRXP_FRIENDLY_Milly Osworth|r
+    .turnin 3903 >>Turn in Milly Osworth
+    .accept 3904 >>Accept Milly's Harvest
+    .target Milly Osworth
+step
+    .goto Elwynn Forest,53.93,48.78
+    >>Open |cRXP_PICK_Milly's Harvest|r. Loot |cRXP_LOOT_Milly's Harvest|r (Milly's Harvest)
+    .complete 3904,1
+step
+    .goto Elwynn Forest,57.52,48.25
+    >>Kill |cRXP_ENEMY_Garrick Padfoot|r. Loot |cRXP_LOOT_Garrick's Head|r (Bounty on Garrick Padfoot)
+    .complete 6,1
+    .mob Garrick Padfoot
+step
+    .goto Elwynn Forest,50.69,39.35
+    >>Talk to |cRXP_FRIENDLY_Milly Osworth|r
+    .turnin 3904 >>Turn in Milly's Harvest
+    .accept 3905 >>Accept Grape Manifest
+    .target Milly Osworth
+step
+    .goto Elwynn Forest,49.47,41.59
+    >>Talk to |cRXP_FRIENDLY_Brother Neals|r
+    .turnin 3905 >>Turn in Grape Manifest
+    .target Brother Neals
+step
+    .goto Elwynn Forest,48.92,41.61
+    >>Talk to |cRXP_FRIENDLY_Marshal McBride|r
+    .turnin 21 >>Turn in Skirmish at Echo Ridge
+    .accept 54 >>Accept Report to Goldshire
+    .target Marshal McBride
+step
+    .goto Elwynn Forest,48.17,42.94
+    >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
+    .turnin 6 >>Turn in Bounty on Garrick Padfoot
+    .target Deputy Willem
+step
+    .goto Elwynn Forest,43.77,65.80
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r
+    .turnin 2158 >>Turn in Rest and Relaxation
+    .target Innkeeper Farley
+step
+    .goto Elwynn Forest,39.85,81.06
+    >>Kill |cRXP_ENEMY_Nimsy|r (elite, bring help). Loot |cRXP_LOOT_Picture Book: Fun with Elementals|r (Book Return)
+    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot |cRXP_LOOT_Lost Book|r (Book Return)
+    .complete 91775,1
+    .complete 91775,2
+    .mob Nimsy
+    .mob Kobold Tunneler
+    .mob Kobold Miner
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    .turnin 54 >>Turn in Report to Goldshire
+    .turnin 91775 >>Turn in Book Return
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,42.11,65.93,0
+    >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
+    .xp 4
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    .accept 62 >>Accept The Fargodeep Mine
+    .accept 91777 >>Accept Rare Books
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,43.32,65.70
+    >>Talk to |cRXP_FRIENDLY_William Pestle|r
+    .accept 60 >>Accept Kobold Candles
+    .target William Pestle
+step
+    .goto Elwynn Forest,47.46,62.18
+    >>Talk to |cRXP_FRIENDLY_Jason Mathers|r
+    .accept 99127 >>Accept A Net Disaster
+    .target Jason Mathers
+step
+    .goto Elwynn Forest,47.61,62.32
+    >>Talk to |cRXP_FRIENDLY_Lee Brown|r
+    .accept 99143 >>Accept Bottles and Baubles
+    .target Lee Brown
+step
+    .goto Elwynn Forest,48.56,63.77
+    >>Open |cRXP_PICK_Fishing Trap|r. Loot |cRXP_LOOT_Half-Eaten Fish|r (A Net Disaster)
+    .complete 99127,1
+step
+    .goto Elwynn Forest,47.46,62.18
+    >>Talk to |cRXP_FRIENDLY_Jason Mathers|r
+    .turnin 99127 >>Turn in A Net Disaster
+    .accept 99128 >>Accept Slimy Menace
+    .target Jason Mathers
+step
+    .goto Elwynn Forest,53.97,66.36
+    >>Kill |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
+    >>Kill |cRXP_ENEMY_Murloc|r (Slimy Menace)
+    >>Open |cRXP_PICK_Junk Pile|r. Loot |cRXP_LOOT_Shiny Junk|r (Bottles and Baubles)
+    .complete 99128,2
+    .complete 99128,1
+    .complete 99143,1
+    .mob Murloc Streamrunner
+    .mob Murloc
+step
+    .goto Elwynn Forest,62.04,55.31
+    >>Kill |cRXP_ENEMY_Geosculptor Yip|r (elite, bring help). Loot |cRXP_LOOT_Geomancy for Curious Young Wizards|r (Rare Books)
+    .complete 91777,1
+    .mob Geosculptor Yip
+step
+    .goto Elwynn Forest,62.14,48.05
+    >>Kill |cRXP_ENEMY_Mother Fang|r (elite, bring help). Loot |cRXP_LOOT_Arcane Explainer: Magical Stuff in Simple Words|r (Rare Books)
+    .complete 91777,2
+    .mob Mother Fang
+step
+    .goto Elwynn Forest,49.61,40.41
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
+    .turnin 91777 >>Turn in Rare Books
+    .target Brother Paxton
+step
+    .goto Elwynn Forest,47.46,62.18
+    >>Talk to |cRXP_FRIENDLY_Jason Mathers|r
+    .turnin 99128 >>Turn in Slimy Menace
+    .accept 99129 >>Accept A Man About a Murloc
+    .target Jason Mathers
+step
+    .goto Elwynn Forest,43.77,65.80
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r
+    .turnin -69,1 >>Turn in The Legend of Stalvan if you have it
+    .target Innkeeper Farley
+    .isOnQuest 69
+step
+    .goto Elwynn Forest,42.14,67.26
+    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
+    .turnin 99129 >>Turn in A Man About a Murloc
+    .accept 47 >>Accept Gold Dust Exchange
+    .accept 99130 >>Accept An Enticing Offer
+    .target Remy "Two Times"
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
+    .accept 85 >>Accept Lost Necklace (level 5)
+    .target "Auntie" Bernice Stonefield
+step
+    .goto Elwynn Forest,39.85,81.06
+    >>Kill |cRXP_ENEMY_Kobold Tunneler|r, |cRXP_ENEMY_Kobold Miner|r or |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Large Candle|r (Kobold Candles)
+    >>Kill |cRXP_ENEMY_Kobold Tunneler|r, |cRXP_ENEMY_Kobold Miner|r or |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Gold Dust|r (Gold Dust Exchange)
+    >>Scout through the Fargodeep Mine (The Fargodeep Mine)
+    .complete 60,1
+    .complete 47,1
+    .complete 62,1
+    .mob Kobold Tunneler
+    .mob Kobold Miner
+    .mob Goldtooth
+step
+    .goto Elwynn Forest,43.13,85.72
+    >>Talk to |cRXP_FRIENDLY_Billy Maclure|r
+    .turnin 85 >>Turn in Lost Necklace
+    .accept 86 >>Accept Pie for Billy (level 5)
+    .target Billy Maclure
+step
+    .goto Elwynn Forest,44.50,83.76
+    >>Kill |cRXP_ENEMY_Rockhide Boar|r or |cRXP_ENEMY_Stonetusk Boar|r. Loot |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
+    .complete 86,1
+    .mob Rockhide Boar
+    .mob Stonetusk Boar
+step
+    .goto Elwynn Forest,43.15,89.62
+    >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
+    .accept 106 >>Accept Young Lovers (level 5)
+    .target Maybell Maclure
+step
+    .goto Elwynn Forest,41.47,87.17
+    >>Open |cRXP_PICK_Overgrown Duskweed|r. Loot |cRXP_LOOT_Duskweed Petal|r (An Enticing Offer)
+    .complete 99130,2
+step
+    .goto Elwynn Forest,35.34,87.78
+    >>Kill |cRXP_ENEMY_Stonetusk Boar|r or |cRXP_ENEMY_Young Forest Bear|r. Loot |cRXP_LOOT_Vial of Animal Blood|r (An Enticing Offer)
+    .complete 99130,1
+    .mob Stonetusk Boar
+    .mob Young Forest Bear
+step
+    .goto Elwynn Forest,29.84,86.00
+    >>Talk to |cRXP_FRIENDLY_Tommy Joe Stonefield|r
+    .turnin 106 >>Turn in Young Lovers
+    .accept 111 >>Accept Speak with Gramma (level 5)
+    .target Tommy Joe Stonefield
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
+    .turnin 86 >>Turn in Pie for Billy
+    .accept 84 >>Accept Back to Billy (level 5)
+    .target "Auntie" Bernice Stonefield
+step
+    .goto Elwynn Forest,34.94,83.86
+    >>Talk to |cRXP_FRIENDLY_Gramma Stonefield|r
+    .turnin 111 >>Turn in Speak with Gramma
+    .accept 107 >>Accept Note to William (level 5)
+    .target Gramma Stonefield
+step
+    .goto Elwynn Forest,42.14,67.26
+    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
+    .turnin 47 >>Turn in Gold Dust Exchange
+    .turnin 99130 >>Turn in An Enticing Offer
+    .accept 99131 >>Accept Baited for Success
+    .target Remy "Two Times"
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    .turnin 62 >>Turn in The Fargodeep Mine
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,43.32,65.70
+    >>Talk to |cRXP_FRIENDLY_William Pestle|r
+    .turnin 60 >>Turn in Kobold Candles
+    .turnin 107 >>Turn in Note to William
+    .accept 61 >>Accept Shipment to Stormwind
+    .accept 112 >>Accept Collecting Kelp (level 5)
+    .target William Pestle
+step
+    .goto Elwynn Forest,47.46,62.18
+    >>Talk to |cRXP_FRIENDLY_Jason Mathers|r
+    .turnin 99131 >>Turn in Baited for Success
+    .target Jason Mathers
+step
+    .goto Elwynn Forest,47.61,62.32
+    >>Talk to |cRXP_FRIENDLY_Lee Brown|r
+    .turnin 99143 >>Turn in Bottles and Baubles
+    .target Lee Brown
+step
+    .goto Elwynn Forest,53.97,66.36
+    >>Kill |cRXP_ENEMY_Murloc|r or |cRXP_ENEMY_Murloc Streamrunner|r. Loot |cRXP_LOOT_Crystal Kelp Frond|r (Collecting Kelp)
+    .complete 112,1
+    .mob Murloc
+    .mob Murloc Streamrunner
+step
+    .goto Elwynn Forest,43.32,65.70
+    >>Talk to |cRXP_FRIENDLY_William Pestle|r
+    .turnin 112 >>Turn in Collecting Kelp
+    .accept 114 >>Accept The Escape (level 5)
+    .target William Pestle
+step
+    .goto Elwynn Forest,43.13,85.72
+    >>Talk to |cRXP_FRIENDLY_Billy Maclure|r
+    .turnin 84 >>Turn in Back to Billy
+    .accept 87 >>Accept Goldtooth (level 5)
+    .target Billy Maclure
+step
+    .goto Elwynn Forest,43.15,89.62
+    >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
+    .turnin 114 >>Turn in The Escape
+    .target Maybell Maclure
+step
+    .goto Elwynn Forest,39.85,81.06
+    >>Kill |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Bernice's Necklace|r (Goldtooth)
+    .complete 87,1
+    .mob Goldtooth
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
+    .turnin 87 >>Turn in Goldtooth
+    .target "Auntie" Bernice Stonefield
+step
+    .goto Stormwind City,63.16,74.41
+    >>Talk to |cRXP_FRIENDLY_Morgan Pestle|r
+    .turnin 61 >>Turn in Shipment to Stormwind
+    .target Morgan Pestle

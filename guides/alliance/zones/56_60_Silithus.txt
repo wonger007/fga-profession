@@ -1,0 +1,262 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 56-60
+<< Alliance
+#name 56-60 Silithus (A)
+#displayname 56-60 Silithus
+#next 57-60 Western Plaguelands (A)
+
+step
+    .goto Silithus,67.19,69.76,0
+    >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
+    .xp 56
+step
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    .accept 8304 >>Accept Dearest Natalia (level 58)
+    .target Commander Mar'alith
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    .accept 8285 >>Accept The Deserter
+    .target Geologist Larksbane
+    *Only if you have done The Twilight Mystery (8284, in the 54-55 guide)
+    .isQuestTurnedIn 8284
+step
+    .goto Silithus,51.35,38.27
+    >>Click |cRXP_PICK_Wanted Poster: Deathclasp|r
+    .accept 8283 >>Accept WANTED: Deathclasp, Terror of the Sands
+step
+    .goto Silithus,67.19,69.76
+    >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
+    .turnin 8285 >>Turn in The Deserter
+    .target Hermit Ortell
+    .isOnQuest 8285
+step
+    .goto Silithus,67.19,69.76
+    >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
+    .accept 8279 >>Accept The Twilight Lexicon
+    .target Hermit Ortell
+    .isQuestTurnedIn 8285
+step
+    .goto Silithus,41.28,88.45
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r or do what the quest asks there (Dearest Natalia)
+    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r or do what the quest asks there (Dearest Natalia)
+    .complete 8304,2
+    .complete 8304,1
+    .target Rutgar Glyphshaper
+    .target Frankal Stonebridge
+step
+    .goto Silithus,16.09,86.37
+    >>Kill |cRXP_ENEMY_Twilight Keeper Exeter|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 2|r (The Twilight Lexicon)
+    .complete 8279,2
+    .mob Twilight Keeper Exeter
+    .isOnQuest 8279
+step
+    .goto Silithus,26.35,36.62
+    >>Kill |cRXP_ENEMY_Twilight Keeper Mayna|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 1|r (The Twilight Lexicon)
+    .complete 8279,1
+    .mob Twilight Keeper Mayna
+    .isOnQuest 8279
+step
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    .turnin 8304 >>Turn in Dearest Natalia
+    .accept 8306 >>Accept Into The Maw of Madness (level 58)
+    .target Commander Mar'alith
+step
+    .goto Silithus,49.20,34.18,0
+    >>Go to |cRXP_PICK_Mistress Natalia Mar'alith|r and do what the quest asks (Into The Maw of Madness)
+    .complete 8306,1
+    .target Mistress Natalia Mar'alith
+step
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    .turnin 8306 >>Turn in Into The Maw of Madness
+    .target Commander Mar'alith
+step
+    .goto Silithus,48.57,37.78
+    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
+    .accept 8318 >>Accept Secret Communication (level 57)
+    .target Bor Wildmane
+step
+    .goto Silithus,40.86,42.22
+    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (Secret Communication)
+    .complete 8318,1
+    .mob Twilight Avenger
+    .mob Twilight Geolord
+    .mob Twilight Stonecaller
+step
+    .goto Silithus,40.86,42.22
+    >>Kill |cRXP_ENEMY_Twilight Keeper Havunth|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 3|r (The Twilight Lexicon)
+    .complete 8279,3
+    .mob Twilight Keeper Havunth
+    .isOnQuest 8279
+step
+    .goto Silithus,34.13,63.33
+    >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Reaver|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r (elite, bring help) until you get |cRXP_LOOT_Brann Bronzebeard's Lost Letter|r, then use it to start the quest
+    .mob Hive'Zora Wasp
+    .mob Hive'Zora Reaver
+    .mob Hive'Zora Hive Sister
+    .collect 20461,1,8308
+    .use 20461
+    .accept 8308 >>Accept Brann Bronzebeard's Lost Letter (level 58)
+step
+    .goto Silithus,40.81,88.86
+    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
+    .accept 8310 >>Accept Breaking the Code (level 58)
+    .target Frankal Stonebridge
+step
+    .goto Silithus,41.28,88.45
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
+    .turnin 8308 >>Turn in Brann Bronzebeard's Lost Letter
+    .accept 8309 >>Accept Glyph Chasing (level 58)
+    .target Rutgar Glyphshaper
+step
+    .goto Silithus,45.07,92.31,0
+    >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
+    .complete 8309,3
+    .use 20453
+step
+    .goto Silithus,45.07,92.31
+    >>Kill |cRXP_ENEMY_Deathclasp|r (elite, bring help). Loot |cRXP_LOOT_Deathclasp's Pincer|r (WANTED: Deathclasp, Terror of the Sands)
+    .complete 8283,1
+    .mob Deathclasp
+step
+    .goto Silithus,60.97,78.77
+    >>Kill |cRXP_ENEMY_Hive'Regal Slavemaker|r, |cRXP_ENEMY_Hive'Regal Spitfire|r or |cRXP_ENEMY_Hive'Regal Hive Lord|r (elite, bring help). Loot |cRXP_LOOT_Hive'Regal Silithid Brain|r (Breaking the Code)
+    .complete 8310,3
+    .mob Hive'Regal Slavemaker
+    .mob Hive'Regal Spitfire
+    .mob Hive'Regal Hive Lord
+step
+    .goto Silithus,67.19,69.76
+    >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
+    .turnin 8279 >>Turn in The Twilight Lexicon
+    .target Hermit Ortell
+    .isOnQuest 8279
+step
+    .goto Silithus,67.19,69.76
+    >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
+    .accept 8287 >>Accept A Terrible Purpose
+    .target Hermit Ortell
+    .isQuestTurnedIn 8279
+step
+    .goto Silithus,67.19,69.76
+    >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
+    .accept 8323 >>Accept True Believers
+    .target Hermit Ortell
+    .isQuestTurnedIn 8279
+step
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    .turnin 8287 >>Turn in A Terrible Purpose
+    .target Commander Mar'alith
+    .isOnQuest 8287
+step
+    .goto Silithus,50.75,33.65
+    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r
+    .turnin 8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
+    .target Vish Kozus
+step
+    .goto Silithus,50.87,26.76
+    >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
+    .complete 8309,1
+    .use 20453
+step
+    .goto Silithus,46.44,22.98
+    >>Kill |cRXP_ENEMY_Hive'Ashi Swarmer|r, |cRXP_ENEMY_Hive'Ashi Defender|r or |cRXP_ENEMY_Hive'Ashi Stinger|r (elite, bring help). Loot |cRXP_LOOT_Hive'Ashi Silithid Brain|r (Breaking the Code)
+    .complete 8310,1
+    .mob Hive'Ashi Swarmer
+    .mob Hive'Ashi Defender
+    .mob Hive'Ashi Stinger
+step
+    .goto Silithus,40.86,42.22
+    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
+    .complete 8323,1
+    .mob Twilight Avenger
+    .mob Twilight Geolord
+    .mob Twilight Stonecaller
+    .isOnQuest 8323
+step
+    .goto Silithus,37.27,62.50
+    >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
+    .complete 8309,2
+    .use 20453
+step
+    .goto Silithus,34.31,63.72
+    >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Reaver|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r (elite, bring help). Loot |cRXP_LOOT_Hive'Zora Silithid Brain|r (Breaking the Code)
+    .complete 8310,2
+    .mob Hive'Zora Wasp
+    .mob Hive'Zora Reaver
+    .mob Hive'Zora Hive Sister
+step
+    .goto Silithus,40.81,88.86
+    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
+    .turnin 8310 >>Turn in Breaking the Code
+    .target Frankal Stonebridge
+step
+    .goto Silithus,41.28,88.45
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
+    .turnin 8309 >>Turn in Glyph Chasing
+    .accept 8314 >>Accept Unraveling the Mystery (level 58)
+    .target Rutgar Glyphshaper
+step
+    .goto Silithus,67.19,69.76
+    >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
+    .turnin 8323 >>Turn in True Believers
+    .target Hermit Ortell
+    .isOnQuest 8323
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    .turnin 8314 >>Turn in Unraveling the Mystery
+    .accept 8315 >>Accept The Calling (level 58)
+    .target Geologist Larksbane
+step
+    .goto Silithus,48.77,58.14
+    >>Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r. You need |cRXP_LOOT_Glyphs of Calling|r for this, which the quest gives you (The Calling)
+    .complete 8315,1
+    .use 20464
+    .mob Emissary Roman'khan
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    .turnin 8315 >>Turn in The Calling
+    .target Geologist Larksbane
+step
+    .goto Silithus,48.57,37.78
+    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
+    .turnin 8318 >>Turn in Secret Communication
+    .target Bor Wildmane
+step
+    .goto Silithus,48.62,37.87,0
+    >>|cRXP_WARN_The next quests are for level 60 and up. If you're lower, do another zone of your level first|r
+    .xp 60
+step
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .accept 8320 >>Accept Twilight Geolords
+    .target Huum Wildmane
+step
+    .goto Silithus,39.55,42.86
+    >>Kill |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
+    .complete 8320,1
+    .mob Twilight Geolord
+step
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .turnin 8320 >>Turn in Twilight Geolords
+    .accept 8321 >>Accept Vyral the Vile
+    .target Huum Wildmane
+step
+    .goto Silithus,72.39,15.58
+    >>Kill |cRXP_ENEMY_Vyral the Vile|r. Loot |cRXP_LOOT_Vyral's Signet Ring|r (Vyral the Vile)
+    .complete 8321,1
+    .mob Vyral the Vile
+step
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    .turnin 8321 >>Turn in Vyral the Vile
+    .target Huum Wildmane

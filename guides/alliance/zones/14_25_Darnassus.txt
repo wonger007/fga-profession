@@ -1,0 +1,64 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-15
+<< Alliance
+#name 14-25 Darnassus (A)
+#displayname 14-25 Darnassus
+#next 27-40 Darnassus (A)
+
+step
+    .goto Darnassus,31.24,84.51,0
+    >>|cRXP_WARN_The quests in this guide are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto Darnassus,31.24,84.51,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Absent Minded Prospector: from Archaeologist Hollee in Darkshore
+    +On my way
+step
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .turnin -741,1 >>Turn in The Absent Minded Prospector if you have it
+    .accept 730 >>Accept Trouble In Darkshore?
+    .target Chief Archaeologist Greywhisker
+    *Trouble In Darkshore?: keep it, you turn it in when you go to Archaeologist Hollee in Darkshore
+step
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .accept 942 >>Accept The Absent Minded Prospector (level 15)
+    .target Chief Archaeologist Greywhisker
+    *The Absent Minded Prospector: keep it, you turn it in when you go to Archaeologist Flagongut in Wetlands
+    *Only if you have done The Absent Minded Prospector (741, starts in Darkshore)
+    .isQuestTurnedIn 741
+step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    .turnin -940,1 >>Turn in Teldrassil if you have it
+    .target Arch Druid Fandral Staghelm
+    .isOnQuest 940
+step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    .accept 952 >>Accept Grove of the Ancients
+    .target Arch Druid Fandral Staghelm
+    *Grove of the Ancients: keep it, you turn it in when you go to Onu in Darkshore
+    *Only if you have done Teldrassil (940, starts in Teldrassil)
+    .isQuestTurnedIn 940
+step
+    .goto Darnassus,55.24,23.99,0
+    >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
+    .xp 21
+step
+    .goto Darnassus,55.24,23.99
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r
+    .accept 1199 >>Accept Twilight Falls
+    .target Argent Guard Manados
+    *Twilight Falls: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+step
+    .goto Darnassus,55.36,25.03
+    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r
+    .accept 1198 >>Accept In Search of Thaelrid
+    .target Dawnwatcher Shaedlass
+    *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
+    *In Search of Thaelrid: done inside Blackfathom Deeps. Pick it up now, finish it with a group

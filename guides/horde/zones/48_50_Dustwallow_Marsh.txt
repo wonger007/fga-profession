@@ -1,0 +1,71 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 46-50
+<< Horde
+#name 48-50 Dustwallow Marsh (H)
+#displayname 48-50 Dustwallow Marsh
+#next 50-55 Western Plaguelands (H)
+
+step
+    .goto Dustwallow Marsh,31.11,66.14,0
+    >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
+    .xp 48
+step
+    .goto Dustwallow Marsh,31.11,66.14,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Cortello's Riddle: from A Soggy Scroll in Swamp of Sorrows
+    +On my way
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .turnin -625,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 625
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .accept 626 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to Cortello's Treasure in The Hinterlands
+    *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 625
+step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    .turnin -95283,1 >>Turn in The Missing Kor'kron if you have it
+    .accept 95284 >>Accept The Elite of the Elite
+    .target Nazeer Bloodpike
+    *The Elite of the Elite: needed for quests in Alcaz Prison
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
+    .turnin 95284 >>Turn in The Elite of the Elite
+    .accept 95285 >>Accept Right Place, Wrong Time
+    .target Sergeant Ulka
+    *Right Place, Wrong Time: needed for quests in Alcaz Prison
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r again (Right Place, Wrong Time)
+    .complete 95285,1
+    .target Sergeant Ulka
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
+    .turnin 95285 >>Turn in Right Place, Wrong Time
+    .accept 95309 >>Accept No Orc Left Behind
+    .accept 96332 >>Accept A Little Payback
+    .accept 96334 >>Accept Blood Red Bandanas
+    .target Sergeant Ulka
+    *No Orc Left Behind: keep it, you turn it in when you go to Commander Folkar in Alcaz Prison
+    *Blood Red Bandanas: keep it, you turn it in when you go to Eitrigg in Orgrimmar
+    *No Orc Left Behind: done inside Alcaz Prison. Pick it up now, finish it with a group
+    *A Little Payback: done inside Alcaz Prison. Pick it up now, finish it with a group
+    *Blood Red Bandanas: done inside Alcaz Prison. Pick it up now, finish it with a group
+step
+    .goto Dustwallow Marsh,70.43,19.08
+    >>Talk to |cRXP_FRIENDLY_Dead Orc|r
+    .accept 95483 >>Accept Thrall Needs to Know
+    .target Dead Orc
+    *Thrall Needs to Know: keep it, you turn it in when you go to Thrall in Orgrimmar
+    *Thrall Needs to Know: a quest of Alcaz Prison, done there or close by
+    *Only if you have done Bad News for Folkar (96369)
+    .isQuestTurnedIn 96369

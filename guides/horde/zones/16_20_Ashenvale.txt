@@ -1,0 +1,113 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 16-20
+<< Horde
+#name 16-20 Ashenvale (H)
+#displayname 16-20 Ashenvale
+#next 21-30 Ashenvale (H)
+
+step
+    .goto Ashenvale,73.78,61.46,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Ashenvale Hunt: from Warcaller Gorlach in Orgrimmar
+    *The Ashenvale Hunt: from Bluff Runner Windstrider in Thunder Bluff
+    +On my way
+step
+    .goto Ashenvale,11.69,34.91
+    >>Talk to |cRXP_FRIENDLY_Marukai|r
+    .accept 6442 >>Accept Naga at the Zoram Strand
+    .target Marukai
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    .turnin -6562,1 >>Turn in Trouble in the Deeps if you have it
+    .accept 6563 >>Accept The Essence of Aku'Mai (level 17)
+    .target Je'neu Sancrea
+    *The Essence of Aku'Mai: a quest of Blackfathom Deeps, done there or close by
+step
+    .goto Ashenvale,11.18,29.25
+    >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot |cRXP_LOOT_Wrathtail Head|r (Naga at the Zoram Strand)
+    .complete 6442,1
+    .mob Wrathtail Razortail
+    .mob Wrathtail Sea Witch
+    .mob Wrathtail Sorceress
+step
+    .goto Ashenvale,13.55,12.06
+    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help) until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
+    .mob Blackfathom Tide Priestess
+    .collect 16790,1,6564
+    .use 16790
+    .accept 6564 >>Accept Allegiance to the Old Gods (level 17)
+    *Allegiance to the Old Gods: needed for quests in Blackfathom Deeps
+step
+    .goto Ashenvale,13.45,12.56
+    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    .complete 6563,1
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    .turnin 6563 >>Turn in The Essence of Aku'Mai
+    .turnin 6564 >>Turn in Allegiance to the Old Gods
+    .target Je'neu Sancrea
+step
+    .goto Ashenvale,11.69,34.91
+    >>Talk to |cRXP_FRIENDLY_Marukai|r
+    .turnin 6442 >>Turn in Naga at the Zoram Strand
+    .target Marukai
+step
+    .goto Ashenvale,12.06,34.63,0
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Ashenvale,12.06,34.63
+    >>Talk to |cRXP_FRIENDLY_Muglash|r
+    .accept 6641 >>Accept Vorsha the Lasher
+    .target Muglash
+step
+    .goto Ashenvale,9.57,27.56
+    >>Kill |cRXP_ENEMY_Vorsha the Lasher|r (Vorsha the Lasher)
+    .complete 6641,1
+    .mob Vorsha the Lasher
+step
+    .goto Ashenvale,12.22,34.22
+    >>Talk to |cRXP_FRIENDLY_Warsong Runner|r
+    .turnin 6641 >>Turn in Vorsha the Lasher
+    .target Warsong Runner
+step
+    .goto Ashenvale,40.46,61.42
+    >>Talk to |cRXP_FRIENDLY_Va'xug Firefure|r
+    .accept 98251 >>Accept Never Coming Back
+    .target Va'xug Firefure
+step
+    .goto Ashenvale,38.61,67.57
+    >>Kill |cRXP_ENEMY_Shadowhorn Stag|r (Never Coming Back)
+    >>Kill |cRXP_ENEMY_Ashenvale Bear|r (Never Coming Back)
+    .complete 98251,1
+    .complete 98251,2
+    .mob Shadowhorn Stag
+    .mob Ashenvale Bear
+step
+    .goto Ashenvale,40.46,61.42
+    >>Talk to |cRXP_FRIENDLY_Va'xug Firefure|r
+    .turnin 98251 >>Turn in Never Coming Back
+    .accept 98252 >>Accept A Void Path
+    .target Va'xug Firefure
+step
+    .goto Ashenvale,44.37,56.48
+    >>Eye of Kilrogg guided to the road (A Void Path)
+    .complete 98252,1
+step
+    .goto Ashenvale,44.37,56.48
+    >>Talk to |cRXP_FRIENDLY_Eye of Kilrogg|r
+    .turnin 98252 >>Turn in A Void Path
+    .target Eye of Kilrogg
+step
+    .goto Ashenvale,73.78,61.46
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
+    .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
+    .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
+    .accept 6383 >>Accept The Ashenvale Hunt
+    .turnin 6383 >>Turn in The Ashenvale Hunt
+    .target Senani Thunderheart

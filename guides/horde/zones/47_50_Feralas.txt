@@ -1,0 +1,184 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 46-50
+<< Horde
+#name 47-50 Feralas (H)
+#displayname 47-50 Feralas
+#next 54-60 Feralas (H)
+
+step
+    .goto Feralas,76.18,43.83,0
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Feralas,76.18,43.83,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Mirrorscale: level 47, from Melor Stonehoof in Thunder Bluff
+    *The Videre Elixir: level 49, from Donova Snowden in Winterspring
+    *Return to Witch Doctor Uzer'i: from Neeru Fireblade in Orgrimmar
+    +On my way
+step
+    .goto Feralas,76.18,43.83
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    .accept 3062 >>Accept Dark Heart
+    .accept 3063 >>Accept Vengeance on the Northspring
+    .accept 4120 >>Accept The Strength of Corruption
+    .target Talo Thornhoof
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3380 >>Accept The Sunken Temple
+    .target Witch Doctor Uzer'i
+    *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
+    *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3126 >>Accept Treant Muisek
+    .target Witch Doctor Uzer'i
+    *Only if you have done Faerie Dragon Muisek (3125, in the 41-45 guide)
+    .isQuestTurnedIn 3125
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3122
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3128 >>Accept Natural Materials
+    .target Witch Doctor Uzer'i
+    *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
+    .isQuestTurnedIn 3122
+step
+    .goto Feralas,45.12,25.57
+    >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
+    *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    .complete 3909,1
+    .target Gregan Brewspewer
+    .isOnQuest 3909
+step
+    .goto Feralas,44.01,23.00
+    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot |cRXP_LOOT_Treant Muisek|r. You need |cRXP_LOOT_Treant Muisek Vessel|r for this, which the quest gives you (Treant Muisek)
+    .complete 3126,1
+    .use 9606
+    .mob Wandering Forest Walker
+    .isOnQuest 3126
+step
+    .goto Feralas,44.01,23.00
+    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot |cRXP_LOOT_Splintered Log|r (Natural Materials)
+    .complete 3128,1
+    .mob Wandering Forest Walker
+    .isOnQuest 3128
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin 3126 >>Turn in Treant Muisek
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3126
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3127 >>Accept Mountain Giant Muisek
+    .target Witch Doctor Uzer'i
+    .isQuestTurnedIn 3126
+step
+    .goto Feralas,55.29,64.79
+    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Resilient Sinew|r (Natural Materials)
+    .complete 3128,3
+    .mob Frayfeather Stagwing
+    .mob Frayfeather Hippogryph
+    .mob Frayfeather Skystormer
+    .isOnQuest 3128
+step
+    .goto Feralas,48.99,46.27
+    >>Kill |cRXP_ENEMY_Mirrorscale|r. Loot |cRXP_LOOT_Mirrorscale's Wing|r (Mirrorscale)
+    *Mirrorscale: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
+    .complete 97378,1
+    .mob Mirrorscale
+    .isOnQuest 97378
+step
+    .goto Feralas,39.62,22.23
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Mountain Giant Muisek|r. You need |cRXP_LOOT_Mountain Giant Muisek Vessel|r for this, which the quest gives you (Mountain Giant Muisek)
+    .complete 3127,1
+    .use 9621
+    .mob Land Walker
+    .mob Cliff Giant
+    .mob Zapped Cliff Giant
+    .isOnQuest 3127
+step
+    .goto Feralas,39.62,22.23
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
+    .complete 3128,2
+    .complete 3128,4
+    .mob Land Walker
+    .mob Cliff Giant
+    .mob Zapped Cliff Giant
+    .isOnQuest 3128
+step
+    .goto Feralas,37.44,15.62
+    >>Kill |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
+    .complete 3063,2
+    .mob Northspring Roguefeather
+step
+    .goto Feralas,38.86,14.63
+    >>Kill |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
+    >>Kill |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
+    .complete 3063,3
+    .complete 3063,4
+    .mob Northspring Slayer
+    .mob Northspring Windcaller
+step
+    .goto Feralas,40.18,13.38
+    >>Kill |cRXP_ENEMY_Northspring Harpy|r (Vengeance on the Northspring)
+    .complete 3063,1
+    .mob Northspring Harpy
+step
+    .goto Feralas,40.55,8.60
+    >>Kill |cRXP_ENEMY_Edana Hatetalon|r (elite, bring help). Loot |cRXP_LOOT_Edana's Dark Heart|r (Dark Heart)
+    .complete 3062,1
+    .mob Edana Hatetalon
+step
+    .goto Felwood,53.81,27.74
+    >>Kill |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
+    .complete 4120,2
+    .mob Felpaw Ravager
+step
+    .goto Felwood,55.10,24.09
+    >>Kill |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
+    .complete 4120,1
+    .mob Angerclaw Grizzly
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin 3128 >>Turn in Natural Materials
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3128
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin 3127 >>Turn in Mountain Giant Muisek
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3127
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .accept 3129 >>Accept Weapons of Spirit
+    .target Witch Doctor Uzer'i
+    .isQuestTurnedIn 3127
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    .turnin 3129 >>Turn in Weapons of Spirit
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3129
+step
+    .goto Feralas,76.18,43.83
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    .turnin 3062 >>Turn in Dark Heart
+    .turnin 3063 >>Turn in Vengeance on the Northspring
+    .turnin 4120 >>Turn in The Strength of Corruption
+    .target Talo Thornhoof

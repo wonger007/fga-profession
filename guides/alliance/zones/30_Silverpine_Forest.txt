@@ -1,0 +1,47 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 26-30
+<< Alliance
+#name 30 Silverpine Forest (A)
+#displayname 30 Silverpine Forest
+#next 31-35 Alterac Mountains (A)
+
+step
+    .goto Silverpine Forest,68.62,45.13,0
+    >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
+step
+    .goto Silverpine Forest,68.62,45.13,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *An Alarming Request: from Emissary Jacques in Hillsbrad Foothills
+    +On my way
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .turnin -92432,1 >>Turn in An Alarming Request if you have it
+    .target Image of Archmage Modera
+    .isOnQuest 92432
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .accept 92457 >>Accept Starving Arcane
+    .target Image of Archmage Modera
+    *Starving Arcane: done inside City of Dalaran. Pick it up now, finish it with a group
+    *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 92432
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .accept 92458 >>Accept Heart of Disruption
+    .target Image of Archmage Modera
+    *Heart of Disruption: done inside City of Dalaran. Pick it up now, finish it with a group
+    *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 92432
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .accept 92459 >>Accept Friend of the Kirin Tor
+    .target Image of Archmage Modera
+    *Friend of the Kirin Tor: keep it, you turn it in when you go to Archmage Celindra in Alterac Mountains
+    .isQuestTurnedIn 92458

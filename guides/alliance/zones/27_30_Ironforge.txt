@@ -1,0 +1,114 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 26-30
+<< Alliance
+#name 27-30 Ironforge (A)
+#displayname 27-30 Ironforge
+#next 31-35 Ironforge (A)
+
+step
+    .goto Ironforge,63.50,67.30,0
+    >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
+    .xp 27
+step
+    .goto Ironforge,63.50,67.30,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Sully Balloo's Letter: from Waterlogged Letter in Arathi Highlands
+    +On my way
+step
+    .goto Ironforge,72.73,94.01
+    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
+    .accept 1179 >>Accept The Brassbolts Brothers (level 28)
+    .target Pilot Longbeard
+    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
+step
+    .goto Ironforge,63.50,67.30
+    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
+    .turnin -637,1 >>Turn in Sully Balloo's Letter if you have it
+    .target Sara Balloo
+    .isOnQuest 637
+step
+    .goto Ironforge,63.50,67.30
+    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
+    .accept 683 >>Accept Sara Balloo's Plea
+    .target Sara Balloo
+    *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
+    .isQuestTurnedIn 637
+step
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .turnin -2931,1 >>Turn in Castpipe's Task if you have it
+    .accept 2930 >>Accept Data Rescue
+    .target Master Mechanic Castpipe
+    *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
+step
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
+    .accept 2924 >>Accept Essential Artificials
+    .target Klockmort Spannerspan
+    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin 683 >>Turn in Sara Balloo's Plea
+    .target King Magni Bronzebeard
+    .isOnQuest 683
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .accept 686 >>Accept A King's Tribute
+    .target King Magni Bronzebeard
+    .isQuestTurnedIn 683
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -98423,1 >>Turn in The Treaty of Understanding if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 98423
+step
+    .goto Ironforge,39.04,88.05
+    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
+    .turnin 686 >>Turn in A King's Tribute
+    .target Grand Mason Marblesten
+    .isOnQuest 686
+step
+    .goto Ironforge,39.04,88.05
+    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
+    .turnin -689,1 >>Turn in A King's Tribute if you have it
+    .target Grand Mason Marblesten
+    .isOnQuest 689
+step
+    .goto Ironforge,39.04,88.05
+    >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
+    .accept 700 >>Accept A King's Tribute
+    .target Grand Mason Marblesten
+    *Only if you have done A King's Tribute (689, starts in Ironforge)
+    .isQuestTurnedIn 689
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin 700 >>Turn in A King's Tribute
+    .target King Magni Bronzebeard
+    .isOnQuest 700
+step
+    .goto Ironforge,39.09,56.20,0
+    >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
+    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
+    .turnin -98300,1 >>Turn in Word to Ironforge if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 4361,4363,98300
+step
+    .goto Ironforge,69.95,21.26
+    >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
+    .turnin -1457,1 >>Turn in The Karnitol Shipwreck if you have it
+    .turnin -1467,1 >>Turn in Reagents for Reclaimers Inc. if you have it
+    .accept 1453 >>Accept Reclaimers' Business in Desolace
+    .target Roetten Stonehammer
+    *Reclaimers' Business in Desolace: keep it, you turn it in when you go to Kreldig Ungor in Desolace

@@ -1,0 +1,351 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 06-10
+<< Horde
+#name 06-10 Durotar (H)
+#displayname 6-10 Durotar
+#next 09-10 The Barrens (H)
+
+step
+    .goto Durotar,52.24,43.15,0
+    >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
+    .xp 6
+step
+    .goto Durotar,55.28,75.49
+    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r
+    .accept 97223 >>Accept Bloodtalon Matriarch
+    .target Xar'Ti
+step
+    .goto Durotar,55.94,74.39
+    >>Talk to |cRXP_FRIENDLY_Master Vornal|r
+    .accept 97225 >>Accept Forgotten Loa Idols
+    .target Master Vornal
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    .accept 808 >>Accept Minshina's Skull
+    .accept 826 >>Accept Zalazane
+    .target Master Gadrin
+step
+    .goto Durotar,65.56,84.74
+    >>Open |cRXP_PICK_Forgotten Loa Idol|r. Loot |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
+    .complete 97225,1
+step
+    .goto Durotar,67.44,87.82
+    >>Open |cRXP_PICK_Imprisoned Darkspear|r. Loot |cRXP_LOOT_Minshina's Skull|r (Minshina's Skull)
+    >>Kill |cRXP_ENEMY_Zalazane|r. Loot |cRXP_LOOT_Zalazane's Head|r (Zalazane)
+    >>Kill |cRXP_ENEMY_Voodoo Troll|r (Zalazane)
+    *Zalazane has more parts after this
+    .complete 808,1
+    .mob Zalazane
+    .mob Voodoo Troll
+step
+    .goto Durotar,67.14,84.99
+    >>Kill |cRXP_ENEMY_Hexed Troll|r (Zalazane)
+    .complete 826,1
+    .complete 826,2
+    .complete 826,3
+    .mob Hexed Troll
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .accept 99048 >>Accept A Missing Hand (level 8)
+    .target Orgnil Soulscar
+step
+    .goto Durotar,58.60,45.60
+    >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
+    .turnin 99048 >>Turn in A Missing Hand
+    .accept 99049 >>Accept Threat from Below (level 8)
+    .target Heglan Shadeeye
+step
+    .goto Durotar,58.85,44.35
+    >>Open |cRXP_PICK_Abandoned Dagger|r. Loot |cRXP_LOOT_Orcish Dagger|r (Threat from Below)
+    >>Open |cRXP_PICK_Weapon Piece|r. Loot |cRXP_LOOT_Broken Bone Trident|r (Threat from Below)
+    .complete 99049,1
+    .complete 99049,3
+step
+    .goto Durotar,60.08,42.45
+    >>Open |cRXP_PICK_Strange Debris|r. Loot |cRXP_LOOT_Banner Scrap|r (Threat from Below)
+    .complete 99049,2
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .turnin 99049 >>Turn in Threat from Below
+    .accept 99051 >>Accept Threat from Below (level 8)
+    .target Orgnil Soulscar
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    .accept 837 >>Accept Encroachment
+    .target Gar'Thok
+step
+    .goto Durotar,51.11,42.45
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r
+    .accept 815 >>Accept Break a Few Eggs
+    .target Cook Torka
+step
+    .goto Durotar,58.38,26.21
+    >>Kill |cRXP_ENEMY_Spitelash Scout|r or |cRXP_ENEMY_Spitelash Attendant|r. Loot |cRXP_LOOT_Naga Spinefin|r (Threat from Below)
+    .complete 99051,1
+    .mob Spitelash Scout
+    .mob Spitelash Attendant
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .turnin 99051 >>Turn in Threat from Below
+    .accept 99052 >>Accept Threat from Below (level 8)
+    .target Orgnil Soulscar
+step
+    .goto Durotar,68.81,71.78
+    >>Kill |cRXP_ENEMY_Bloodtalon Matriarch|r. Loot |cRXP_LOOT_Bloodtalon Matriarch Eggs|r (Bloodtalon Matriarch)
+    >>Open |cRXP_PICK_Taillasher Eggs|r. Loot |cRXP_LOOT_Taillasher Egg|r (Break a Few Eggs)
+    .complete 97223,1
+    .complete 815,1
+    .mob Bloodtalon Matriarch
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    .turnin 97225 >>Turn in Forgotten Loa Idols
+    .turnin 808 >>Turn in Minshina's Skull
+    .turnin 826 >>Turn in Zalazane
+    .target Master Gadrin
+step
+    .goto Durotar,55.28,75.49
+    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r
+    .turnin 97223 >>Turn in Bloodtalon Matriarch
+    .target Xar'Ti
+step
+    .goto Durotar,46.40,49.00
+    >>Kill |cRXP_ENEMY_Razormane Scout|r (Encroachment)
+    >>Kill |cRXP_ENEMY_Razormane Quilboar|r (Encroachment)
+    .complete 837,2
+    .complete 837,1
+    .mob Razormane Scout
+    .mob Razormane Quilboar
+step
+    .goto Durotar,43.20,39.40
+    >>Kill |cRXP_ENEMY_Razormane Battleguard|r (Encroachment)
+    >>Kill |cRXP_ENEMY_Razormane Dustrunner|r (Encroachment)
+    .complete 837,4
+    .complete 837,3
+    .mob Razormane Battleguard
+    .mob Razormane Dustrunner
+step
+    .goto Durotar,43.10,30.24
+    >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
+    .accept 816 >>Accept Lost But Not Forgotten (level 8)
+    .target Misha Tor'kren
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .accept 834 >>Accept Winds in the Desert (level 7)
+    .target Rezlak
+step
+    .goto Durotar,52.24,21.77
+    >>Kill |cRXP_ENEMY_Dustwind Storm Witch|r or |cRXP_ENEMY_Dustwind Eggtender|r until you get |cRXP_LOOT_Dull Storm Orb|r, then use it to start the quest
+    .mob Dustwind Storm Witch
+    .mob Dustwind Eggtender
+    .collect 277661,1,97281
+    .use 277661
+    .accept 97281 >>Accept A Simmering Storm (level 7)
+step
+    .goto Durotar,50.09,25.75
+    >>Open |cRXP_PICK_Stolen Supply Sack|r. Loot |cRXP_LOOT_Sack of Supplies|r (Winds in the Desert)
+    .complete 834,1
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .turnin 834 >>Turn in Winds in the Desert
+    .turnin 97281 >>Turn in A Simmering Storm
+    .accept 835 >>Accept Securing the Lines (level 7)
+    .accept 97282 >>Accept Stormy Potential
+    .target Rezlak
+step
+    .goto Durotar,41.54,18.60
+    >>Talk to |cRXP_FRIENDLY_Rhinag|r
+    .accept 812 >>Accept Need for a Cure (level 7)
+    .target Rhinag
+step
+    .goto Durotar,34.98,26.13
+    >>Kill |cRXP_ENEMY_Dreadmaw Crocolisk|r. Loot |cRXP_LOOT_Kron's Amulet|r (Lost But Not Forgotten)
+    .complete 816,1
+    .mob Dreadmaw Crocolisk
+step
+    .goto Durotar,39.63,28.11
+    >>Kill |cRXP_ENEMY_Thunder Lizard|r, |cRXP_ENEMY_Lightning Hide|r or |cRXP_ENEMY_Halikor|r (elite, bring help). Loot |cRXP_LOOT_Charged Thunder Lizard Organ|r (Stormy Potential)
+    .complete 97282,1
+    .mob Thunder Lizard
+    .mob Lightning Hide
+    .mob Halikor
+step
+    .goto Durotar,43.10,30.24
+    >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
+    .turnin 816 >>Turn in Lost But Not Forgotten
+    .target Misha Tor'kren
+step
+    .goto Durotar,52.81,24.29
+    >>Kill |cRXP_ENEMY_Dustwind Savage|r (Securing the Lines)
+    .complete 835,1
+    .mob Dustwind Savage
+step
+    .goto Durotar,59.22,17.60
+    >>Kill |cRXP_ENEMY_Aggor the Young|r (elite, bring help). Loot |cRXP_LOOT_Aggor's Belt|r (Threat from Below)
+    .complete 99052,1
+    .mob Aggor the Young
+step
+    .goto Durotar,52.01,21.41
+    >>Kill |cRXP_ENEMY_Dustwind Storm Witch|r (Securing the Lines)
+    .complete 835,2
+    .mob Dustwind Storm Witch
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .turnin 97282 >>Turn in Stormy Potential
+    .turnin 835 >>Turn in Securing the Lines
+    .target Rezlak
+step
+    .goto Durotar,51.11,42.45
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r
+    .turnin 815 >>Turn in Break a Few Eggs
+    .target Cook Torka
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    .turnin 837 >>Turn in Encroachment
+    .target Gar'Thok
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .turnin 99052 >>Turn in Threat from Below
+    .target Orgnil Soulscar
+step
+    .goto Durotar,52.24,43.15,0
+    >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
+    .xp 9
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .accept 806 >>Accept Dark Storms
+    .target Orgnil Soulscar
+    *Only if you have done Report to Orgnil (823, in the 1-5 guide)
+    .isQuestTurnedIn 823
+step
+    .goto Durotar,50.84,43.59
+    >>Talk to |cRXP_FRIENDLY_Takrin Pathseeker|r
+    .accept 840 >>Accept Conscript of the Horde (level 10)
+    .target Takrin Pathseeker
+    *Conscript of the Horde: keep it, you turn it in when you go to Kargal Battlescar in The Barrens
+step
+    .goto Durotar,40.68,30.13
+    >>Kill |cRXP_ENEMY_Halikor|r (elite, bring help) until you get |cRXP_LOOT_Halikor's Hoof|r, then use it to start the quest
+    .mob Halikor
+    .collect 275723,1,96877
+    .use 275723
+    .accept 96877 >>Accept Halikor's Hoof
+step
+    .goto Durotar,42.12,26.66
+    >>Kill |cRXP_ENEMY_Fizzle Darkstorm|r. Loot |cRXP_LOOT_Fizzle's Claw|r (Dark Storms)
+    .complete 806,1
+    .mob Fizzle Darkstorm
+    .isOnQuest 806
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .turnin 806 >>Turn in Dark Storms
+    .target Orgnil Soulscar
+    .isOnQuest 806
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    .accept 828 >>Accept Margoz
+    .target Orgnil Soulscar
+    .isQuestTurnedIn 806
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .turnin 828 >>Turn in Margoz
+    .target Margoz
+    .isOnQuest 828
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .accept 827 >>Accept Skull Rock
+    .target Margoz
+    .isQuestTurnedIn 828
+step
+    .goto Durotar,52.41,26.80
+    >>Kill |cRXP_ENEMY_Burning Blade Thug|r, |cRXP_ENEMY_Burning Blade Neophyte|r or |cRXP_ENEMY_Burning Blade Cultist|r. Loot |cRXP_LOOT_Searing Collar|r (Skull Rock)
+    .complete 827,1
+    .mob Burning Blade Thug
+    .mob Burning Blade Neophyte
+    .mob Burning Blade Cultist
+    .isOnQuest 827
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .turnin 827 >>Turn in Skull Rock
+    .target Margoz
+    .isOnQuest 827
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .accept 829 >>Accept Neeru Fireblade
+    .target Margoz
+    .isQuestTurnedIn 827
+step
+    .goto Orgrimmar,47.24,53.58
+    >>Get |cRXP_LOOT_Venomtail Antidote|r from |cRXP_FRIENDLY_Kor'ghan|r. You may have to buy it or do something for it (Need for a Cure)
+    .complete 812,1
+    .target Kor'ghan
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 5726 >>Accept Hidden Enemies
+    .target Thrall
+    *Hidden Enemies: needed for quests in Ragefire Chasm
+step
+    .goto Orgrimmar,63.28,44.75
+    >>Talk to |cRXP_FRIENDLY_Kamari|r
+    .turnin 96877 >>Turn in Halikor's Hoof
+    .target Kamari
+step
+    .goto Durotar,52.61,8.82
+    >>Kill |cRXP_ENEMY_Gazz'uz|r until you get |cRXP_LOOT_Eye of Burning Shadow|r, then use it to start the quest
+    .mob Gazz'uz
+    .collect 4903,1,832
+    .use 4903
+    .accept 832 >>Accept Burning Shadows
+step
+    .goto Durotar,53.08,9.40
+    >>Kill |cRXP_ENEMY_Burning Blade Fanatic|r or |cRXP_ENEMY_Burning Blade Apprentice|r. Loot |cRXP_LOOT_Lieutenant's Insignia|r (Hidden Enemies)
+    .complete 5726,1
+    .mob Burning Blade Fanatic
+    .mob Burning Blade Apprentice
+step
+    .goto Durotar,41.54,18.60
+    >>Talk to |cRXP_FRIENDLY_Rhinag|r
+    .turnin 812 >>Turn in Need for a Cure
+    .target Rhinag
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin 829 >>Turn in Neeru Fireblade
+    .target Neeru Fireblade
+    .isOnQuest 829
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin 832 >>Turn in Burning Shadows
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 5726 >>Turn in Hidden Enemies
+    .target Thrall
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
+    .target Thrall
+    .isOnQuest 95350

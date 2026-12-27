@@ -1,0 +1,210 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 16-20
+<< Alliance
+#name 16-20 Loch Modan (A)
+#displayname 16-20 Loch Modan
+#next 21-25 Wetlands (A)
+
+step
+    .goto Loch Modan,46.05,13.61,0
+    >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
+    .xp 16
+step
+    .goto Loch Modan,46.05,13.61,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *A Dark Threat Looms: from Ashlan Stonesmirk in Wetlands
+    *Wet Job: from Mound of Dirt in Stonetalon Mountains
+    +On my way
+step
+    .goto Loch Modan,81.73,64.14
+    >>Talk to |cRXP_FRIENDLY_Vyrin Swiftwind|r
+    .accept 271 >>Accept Vyrin's Revenge
+    .target Vyrin Swiftwind
+    *Only if you have done A Hunter's Challenge (258, in the 12-15 guide)
+    .isQuestTurnedIn 258
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .turnin -274,1 >>Turn in A Dark Threat Looms if you have it
+    .accept 250 >>Accept A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .accept 278 >>Accept A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
+    *Only if you have done A Dark Threat Looms (274, starts in Wetlands)
+    .isQuestTurnedIn 274
+step
+    .goto Loch Modan,34.60,44.47
+    >>Talk to |cRXP_FRIENDLY_Magistrate Bluntnose|r
+    .accept 255 >>Accept Mercenaries
+    .target Magistrate Bluntnose
+step
+    .goto Loch Modan,29.58,46.82
+    >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Lurker Venom|r (A Dark Threat Looms)
+    .complete 278,1
+    .mob Forest Lurker
+    .isOnQuest 278
+step
+    .goto Loch Modan,37.92,63.38
+    >>Kill |cRXP_ENEMY_Ol' Sooty|r (elite, bring help). Loot |cRXP_LOOT_Ol' Sooty's Head|r (Vyrin's Revenge)
+    .complete 271,1
+    .mob Ol' Sooty
+    .isOnQuest 271
+step
+    .goto Loch Modan,50.50,53.50
+    >>Click |cRXP_PICK_Discarded Fishing Toolbox|r
+    .accept 86614 >>Accept Silver of the Waves
+step
+    .goto Loch Modan,61.93,44.39
+    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot |cRXP_LOOT_Crocolisk Tear|r (A Dark Threat Looms)
+    .complete 278,3
+    .mob Daggerfang
+    .mob Loch Crocolisk
+    .mob Large Loch Crocolisk
+    .isOnQuest 278
+step
+    .goto Loch Modan,83.47,65.46
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
+    .turnin 271 >>Turn in Vyrin's Revenge
+    .target Daryl the Youngling
+    .isOnQuest 271
+step
+    .goto Loch Modan,83.47,65.46
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
+    .accept 531 >>Accept Vyrin's Revenge
+    .target Daryl the Youngling
+    .isQuestTurnedIn 271
+step
+    .goto Loch Modan,81.73,64.14
+    >>Talk to |cRXP_FRIENDLY_Vyrin Swiftwind|r
+    .turnin 531 >>Turn in Vyrin's Revenge
+    .target Vyrin Swiftwind
+    .isOnQuest 531
+step
+    .goto Loch Modan,69.67,25.54
+    >>Kill |cRXP_ENEMY_Mo'grosh Ogre|r (elite, bring help) (Mercenaries)
+    .complete 255,1
+    .mob Mo'grosh Ogre
+step
+    .goto Loch Modan,69.67,25.54
+    >>Kill |cRXP_ENEMY_Mo'grosh Shaman|r, |cRXP_ENEMY_Mo'grosh Enforcer|r or |cRXP_ENEMY_Mo'grosh Ogre|r (elite, bring help). Loot |cRXP_LOOT_Mo'grosh Crystal|r (A Dark Threat Looms)
+    .complete 278,2
+    .mob Mo'grosh Shaman
+    .mob Mo'grosh Enforcer
+    .mob Mo'grosh Ogre
+    .isOnQuest 278
+step
+    .goto Loch Modan,70.83,23.85
+    >>Kill |cRXP_ENEMY_Mo'grosh Enforcer|r (elite, bring help) (Mercenaries)
+    .complete 255,3
+    .mob Mo'grosh Enforcer
+step
+    .goto Loch Modan,75.84,17.51
+    >>Kill |cRXP_ENEMY_Mo'grosh Brute|r (elite, bring help) (Mercenaries)
+    .complete 255,2
+    .mob Mo'grosh Brute
+step
+    .goto Loch Modan,77.40,14.00
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 78148 >>Accept Runes of the Sorcerer-Kings
+step
+    .goto Loch Modan,77.40,14.00
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Runes of the Sorcerer-Kings|r (Runes of the Sorcerer-Kings)
+    *Runes of the Sorcerer-Kings: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78148,1
+step
+    .goto Loch Modan,56.05,13.24
+    >>Click |cRXP_PICK_Suspicious Barrel|r
+    .turnin 250 >>Turn in A Dark Threat Looms
+    .accept 199 >>Accept A Dark Threat Looms
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .turnin 199 >>Turn in A Dark Threat Looms
+    .accept 161 >>Accept A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
+    *A Dark Threat Looms: keep it, you turn it in when you go to Ashlan Stonesmirk in Wetlands
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .turnin 278 >>Turn in A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
+    .isOnQuest 278
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .accept 280 >>Accept A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
+    .isQuestTurnedIn 278
+step
+    .goto Loch Modan,50.58,14.30
+    >>Click |cRXP_PICK_Explosive Charge|r
+    .turnin 280 >>Turn in A Dark Threat Looms
+    .isOnQuest 280
+step
+    .goto Loch Modan,50.58,14.30
+    >>Click |cRXP_PICK_Explosive Charge|r
+    .accept 283 >>Accept A Dark Threat Looms
+    .isQuestTurnedIn 280
+step
+    .goto Loch Modan,46.05,13.61
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
+    .turnin 283 >>Turn in A Dark Threat Looms
+    .target Chief Engineer Hinderweir VII
+    .isOnQuest 283
+step
+    .goto Loch Modan,40.28,39.28
+    >>Talk to |cRXP_FRIENDLY_Khara Deepwater|r
+    .turnin 86614 >>Turn in Silver of the Waves
+    .target Khara Deepwater
+step
+    .goto Loch Modan,34.60,44.47
+    >>Talk to |cRXP_FRIENDLY_Magistrate Bluntnose|r
+    .turnin 255 >>Turn in Mercenaries
+    .target Magistrate Bluntnose
+step
+    .goto Loch Modan,32.63,49.74,0
+    >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
+    .xp 19
+step
+    .goto Loch Modan,32.63,49.74
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
+    .accept 467 >>Accept Stonegear's Search (level 20)
+    .accept 468 >>Accept Report to Mountaineer Rockgar
+    .target Mountaineer Kadrell
+    *Stonegear's Search: keep it, you turn it in when you go to Pilot Stonegear in Dun Morogh
+step
+    .goto Loch Modan,37.30,46.52
+    >>Click |cRXP_PICK_WANTED|r
+    .accept 256 >>Accept WANTED: Chok'sul
+step
+    .goto Loch Modan,79.59,14.70
+    >>Kill |cRXP_ENEMY_Chok'sul|r (elite, bring help). Loot |cRXP_LOOT_Chok'sul's Head|r (WANTED: Chok'sul)
+    .complete 256,1
+    .mob Chok'sul
+step
+    .goto Loch Modan,49.45,12.86
+    >>Click |cRXP_PICK_Carved Figurine|r
+    .turnin -79974,1 >>Turn in Wet Job if you have it
+    .isOnQuest 79974
+step
+    .goto Loch Modan,49.45,12.86
+    >>Click |cRXP_PICK_Carved Figurine|r
+    .accept 79975 >>Accept Eagle's Fist
+    *Eagle's Fist: keep it, you turn it in when you go to Messenger Bag in Arathi Highlands
+    *Only if you have done Wet Job (79974, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 79974
+step
+    .goto Loch Modan,25.44,10.38
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Rockgar|r
+    .turnin 468 >>Turn in Report to Mountaineer Rockgar
+    .target Mountaineer Rockgar
+step
+    .goto Loch Modan,34.60,44.47
+    >>Talk to |cRXP_FRIENDLY_Magistrate Bluntnose|r
+    .turnin 256 >>Turn in WANTED: Chok'sul
+    .target Magistrate Bluntnose

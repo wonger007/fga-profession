@@ -1,0 +1,185 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 41-45
+<< Horde
+#name 41-50 Swamp of Sorrows (H)
+#displayname 41-50 Swamp of Sorrows
+#next 52-55 Swamp of Sorrows (H)
+
+step
+    .goto Swamp of Sorrows,81.32,80.97,0
+    >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Swamp of Sorrows,81.32,80.97,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Return to Fel'Zerul: from Atal'ai Exile in The Hinterlands
+    +On my way
+step
+    .goto Swamp of Sorrows,44.70,57.21
+    >>Talk to |cRXP_FRIENDLY_Dar|r
+    .accept 1430 >>Accept Fresh Meat
+    .target Dar
+step
+    .goto Swamp of Sorrows,81.32,80.97
+    >>Talk to |cRXP_FRIENDLY_Tok'Kar|r
+    .accept 1422 >>Accept Threat From the Sea
+    .target Tok'Kar
+    *Only if you have done Lack of Surplus (699, in the 36-40 guide)
+    .isQuestTurnedIn 699
+step
+    .goto Swamp of Sorrows,83.76,80.41
+    >>Talk to |cRXP_FRIENDLY_Katar|r
+    .turnin 1422 >>Turn in Threat From the Sea
+    .target Katar
+    .isOnQuest 1422
+step
+    .goto Swamp of Sorrows,83.76,80.41
+    >>Talk to |cRXP_FRIENDLY_Katar|r
+    .accept 1426 >>Accept Threat From the Sea
+    .target Katar
+    .isQuestTurnedIn 1422
+step
+    .goto Swamp of Sorrows,63.22,84.91
+    >>Kill |cRXP_ENEMY_Marsh Flesheater|r (Threat From the Sea)
+    .complete 1426,3
+    .mob Marsh Flesheater
+    .isOnQuest 1426
+step
+    .goto Swamp of Sorrows,85.93,84.97
+    >>Kill |cRXP_ENEMY_Marsh Murloc|r (Threat From the Sea)
+    >>Kill |cRXP_ENEMY_Marsh Inkspewer|r (Threat From the Sea)
+    .complete 1426,1
+    .complete 1426,2
+    .mob Marsh Murloc
+    .mob Marsh Inkspewer
+    .isOnQuest 1426
+step
+    .goto Swamp of Sorrows,83.76,80.41
+    >>Talk to |cRXP_FRIENDLY_Katar|r
+    .turnin 1426 >>Turn in Threat From the Sea
+    .target Katar
+    .isOnQuest 1426
+step
+    .goto Swamp of Sorrows,83.76,80.41
+    >>Talk to |cRXP_FRIENDLY_Katar|r
+    .accept 1427 >>Accept Threat From the Sea
+    .target Katar
+    .isQuestTurnedIn 1426
+step
+    .goto Swamp of Sorrows,81.32,80.97
+    >>Talk to |cRXP_FRIENDLY_Tok'Kar|r
+    .turnin 1427 >>Turn in Threat From the Sea
+    .target Tok'Kar
+    .isOnQuest 1427
+step
+    .goto Swamp of Sorrows,83.76,80.41
+    >>Talk to |cRXP_FRIENDLY_Katar|r
+    .accept 1428 >>Accept Continued Threat
+    .target Katar
+    .isQuestTurnedIn 1427
+step
+    .goto Swamp of Sorrows,63.22,84.91
+    >>Kill |cRXP_ENEMY_Marsh Flesheater|r (Continued Threat)
+    >>Kill |cRXP_ENEMY_Marsh Oracle|r (Continued Threat)
+    >>Kill |cRXP_ENEMY_Marsh Inkspewer|r (Continued Threat)
+    .complete 1428,2
+    .complete 1428,3
+    .complete 1428,1
+    .mob Marsh Flesheater
+    .mob Marsh Oracle
+    .mob Marsh Inkspewer
+    .isOnQuest 1428
+step
+    .goto Swamp of Sorrows,83.76,80.41
+    >>Talk to |cRXP_FRIENDLY_Katar|r
+    .turnin 1428 >>Turn in Continued Threat
+    .target Katar
+    .isOnQuest 1428
+step
+    .goto Swamp of Sorrows,94.60,68.40
+    >>Kill |cRXP_ENEMY_Monstrous Crawler|r. Loot |cRXP_LOOT_Monstrous Crawler Leg|r (Fresh Meat)
+    .complete 1430,1
+    .mob Monstrous Crawler
+step
+    .goto Swamp of Sorrows,70.00,51.00
+    >>Click |cRXP_PICK_Book|r
+    .accept 81947 >>Accept Sanguine Sorcery
+step
+    .goto Swamp of Sorrows,70.00,51.00
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Sanguine Sorcery|r (Sanguine Sorcery)
+    *Sanguine Sorcery: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 81947,1
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .accept 1429 >>Accept The Atal'ai Exile
+    .target Fel'zerul
+    *The Atal'ai Exile: keep it, you turn it in when you go to Atal'ai Exile in The Hinterlands
+    *The Atal'ai Exile: needed for quests in The Temple of Atal'Hakkar
+    *Only if you have done Pool of Tears (1424, in the 36-40 guide)
+    .isQuestTurnedIn 1424
+step
+    .goto Swamp of Sorrows,44.70,57.21
+    >>Talk to |cRXP_FRIENDLY_Dar|r
+    .turnin 1430 >>Turn in Fresh Meat
+    .target Dar
+step
+    .goto Swamp of Sorrows,34.29,66.14,0
+    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .accept 2784 >>Accept Fall From Grace
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (Fall From Grace)
+    .complete 2784,1
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin 2784 >>Turn in Fall From Grace
+    .accept 2621 >>Accept The Disgraced One
+    .target Fallen Hero of the Horde
+step
+    .goto Swamp of Sorrows,47.79,54.94
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
+    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
+    .turnin 2621 >>Turn in The Disgraced One
+    .accept 2622 >>Accept The Missing Orders
+    .target Dispatch Commander Ruag
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
+    .target Fel'zerul
+    .isOnQuest 1444
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .accept 1445 >>Accept The Temple of Atal'Hakkar
+    .target Fel'zerul
+    *The Temple of Atal'Hakkar: a quest of The Temple of Atal'Hakkar, done there or close by
+    *Only if you have done Return to Fel'Zerul (1444, starts in The Hinterlands)
+    .isQuestTurnedIn 1444
+step
+    .goto Swamp of Sorrows,80.58,47.49
+    >>Kill |cRXP_ENEMY_Enthralled Atal'ai|r (elite, bring help). Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
+    .complete 1445,1
+    .mob Enthralled Atal'ai
+    .isOnQuest 1445
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .turnin 1445 >>Turn in The Temple of Atal'Hakkar
+    .target Fel'zerul
+    .isOnQuest 1445
+step
+    .goto Swamp of Sorrows,44.97,57.37
+    >>Talk to |cRXP_FRIENDLY_Bengor|r
+    .turnin 2622 >>Turn in The Missing Orders
+    .target Bengor

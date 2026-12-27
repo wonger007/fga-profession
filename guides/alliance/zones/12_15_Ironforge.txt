@@ -1,0 +1,60 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-15
+<< Alliance
+#name 12-15 Ironforge (A)
+#displayname 12-15 Ironforge
+#next 16-20 Wetlands (A)
+
+step
+    .goto Ironforge,74.64,11.74,0
+    >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Ironforge,74.64,11.74,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Report to Ironforge: from Jern Hornhelm in Loch Modan
+    +On my way
+step
+    .goto Ironforge,33.01,48.23
+    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
+    .accept 96394 >>Accept The Restless Dead
+    .target Afadra Dunwall
+    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
+step
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .accept 96403 >>Accept Important Heirlooms
+    .target Thom Filch
+    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .turnin -301,1 >>Turn in Report to Ironforge if you have it
+    .target Prospector Stormpike
+    .isOnQuest 301
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .accept 302 >>Accept Powder to Ironband
+    .target Prospector Stormpike
+    *Powder to Ironband: keep it, you turn it in when you go to Jern Hornhelm in Loch Modan
+    *Only if you have done Report to Ironforge (301, starts in Loch Modan)
+    .isQuestTurnedIn 301
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2039 >>Accept Find Bingles
+    .target Gnoarn
+    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
+step
+    .goto Ironforge,69.18,50.55,0
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2041 >>Accept Speak with Shoni
+    .target Gnoarn
+    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City

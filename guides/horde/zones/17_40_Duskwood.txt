@@ -1,0 +1,61 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 16-20
+<< Horde
+#name 17-40 Duskwood (H)
+#displayname 17-40 Duskwood
+#next 42-50 Blasted Lands (H)
+
+step
+    .goto Duskwood,16.70,28.40
+    >>Click |cRXP_PICK_Spellbook|r
+    .accept 78147 >>Accept Crimes Against Anatomy
+step
+    .goto Duskwood,16.70,28.40
+    >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Crimes Against Anatomy|r (Crimes Against Anatomy)
+    *Crimes Against Anatomy: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 78147,1
+step
+    .goto Duskwood,87.81,35.63,0
+    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
+step
+    .goto Duskwood,87.81,35.63
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r
+    .accept 1372 >>Accept Nothing But The Truth
+    .target Deathstalker Zraedus
+step
+    .goto Duskwood,87.45,35.25
+    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r
+    .turnin 1372 >>Turn in Nothing But The Truth
+    .accept 1383 >>Accept Nothing But The Truth
+    .target Apothecary Faustin
+step
+    .goto Swamp of Sorrows,5.50,31.38
+    >>Kill |cRXP_ENEMY_Mire Lord|r. Loot |cRXP_LOOT_Mire Lord Fungus|r (Nothing But The Truth)
+    .complete 1383,2
+    .mob Mire Lord
+step
+    .goto Swamp of Sorrows,71.20,12.00
+    >>Kill |cRXP_ENEMY_Shadow Panther|r. Loot |cRXP_LOOT_Shadow Panther Heart|r (Nothing But The Truth)
+    .complete 1383,1
+    .mob Shadow Panther
+step
+    .goto Desolace,32.07,24.66
+    >>Kill |cRXP_ENEMY_Deepstrider Searcher|r (elite, bring help). Loot |cRXP_LOOT_Deepstrider Tumor|r (Nothing But The Truth)
+    .complete 1383,3
+    .mob Deepstrider Searcher
+step
+    .goto Duskwood,87.45,35.25
+    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r
+    .turnin 1383 >>Turn in Nothing But The Truth
+    .accept 1388 >>Accept Nothing But The Truth
+    .target Apothecary Faustin
+step
+    .goto Duskwood,87.81,35.63
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r
+    .turnin 1388 >>Turn in Nothing But The Truth
+    .accept 1391 >>Accept Nothing But The Truth
+    .target Deathstalker Zraedus
+    *Nothing But The Truth: keep it, you turn it in when you go to Infiltrator Marksen in Swamp of Sorrows

@@ -1,0 +1,276 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 56-60
+<< Alliance
+#name 57-60 Western Plaguelands (A)
+#displayname 57-60 Western Plaguelands
+
+step
+    .goto Western Plaguelands,42.70,84.03,0
+    >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
+    .xp 57
+step
+    .goto Western Plaguelands,42.70,84.03,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Fire Plume Forged: from Krinkle Goodsteel in Tanaris
+    *Of Love and Family: from Tirion Fordring in Eastern Plaguelands
+    *Wrath of the Blue Flight: from Haleh in Winterspring
+    *Soulbound Keepsake: from Leonid Barthalomew the Revered in Eastern Plaguelands
+    *Find Myranda: from Tirion Fordring in Eastern Plaguelands
+    +On my way
+step
+    .goto Western Plaguelands,42.66,83.77
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    .turnin -5801,1 >>Turn in Fire Plume Forged if you have it
+    .target Alchemist Arbington
+    .isOnQuest 5801
+step
+    .goto Western Plaguelands,42.66,83.77
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    .accept 5803 >>Accept Araj's Scarab
+    .target Alchemist Arbington
+    *Araj's Scarab: needed for quests in Scholomance
+    *Only if you have done Fire Plume Forged (5801, starts in Tanaris)
+    .isQuestTurnedIn 5801
+step
+    .goto Western Plaguelands,42.70,84.03
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    .accept 211 >>Accept Alas, Andorhal
+    .target Commander Ashlam Valorfist
+    *Only if you have done All Along the Watchtowers (5097, in the 50-55 guide)
+    .isQuestTurnedIn 5097
+step
+    .goto Western Plaguelands,43.45,83.73
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    .accept 5343 >>Accept Barov Family Fortune
+    .target Weldon Barov
+    *Barov Family Fortune: done inside Scholomance. Pick it up now, finish it with a group
+step
+    .goto Western Plaguelands,43.45,83.73
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    .accept 5344 >>Accept The Last Barov
+    .target Weldon Barov
+    .isQuestTurnedIn 5343
+step
+    .goto Western Plaguelands,45.27,69.21
+    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
+    .complete 5803,1
+    .isOnQuest 5803
+step
+    .goto Western Plaguelands,45.27,69.21
+    >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Phylactery Shard|r (Alas, Andorhal)
+    .complete 211,1
+    .isOnQuest 211
+step
+    .goto Western Plaguelands,39.37,66.78
+    >>Talk to |cRXP_FRIENDLY_Jeziba|r
+    .turnin -5162,1 >>Turn in Wrath of the Blue Flight if you have it
+    .target Jeziba
+    .isOnQuest 5162
+step
+    .goto Western Plaguelands,39.37,66.78
+    >>Talk to |cRXP_FRIENDLY_Jeziba|r
+    .accept 5164 >>Accept Catalogue of the Wayward
+    .target Jeziba
+    *Catalogue of the Wayward: needed for quests in Blackrock Spire
+    *Only if you have done Wrath of the Blue Flight (5162, starts in Winterspring)
+    .isQuestTurnedIn 5162
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .turnin 5164 >>Turn in Catalogue of the Wayward
+    .isOnQuest 5164
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .accept 5166 >>Accept Breastplate of the Chromatic Flight
+    *Breastplate of the Chromatic Flight: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5164
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
+    .accept 5167 >>Accept Legplates of the Chromatic Defier
+    *Legplates of the Chromatic Defier: done inside Blackrock Spire. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5164
+step
+    .goto Western Plaguelands,38.20,54.60
+    >>Click |cRXP_PICK_Book|r
+    .accept 84395 >>Accept Undead Potatoes
+step
+    .goto Western Plaguelands,38.20,54.60
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Undead Potatoes|r (Undead Potatoes)
+    *Undead Potatoes: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84395,1
+step
+    .goto Tirisfal Glades,83.06,71.60
+    >>Kill |cRXP_ENEMY_Alexi Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Alexi Barov|r (The Last Barov)
+    .complete 5344,1
+    .mob Alexi Barov
+    .isOnQuest 5344
+step
+    .goto Western Plaguelands,42.66,83.77
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    .turnin 5803 >>Turn in Araj's Scarab
+    .target Alchemist Arbington
+    .isOnQuest 5803
+step
+    .goto Western Plaguelands,42.66,83.77
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    .accept 5505 >>Accept The Key to Scholomance
+    .target Alchemist Arbington
+    *The Key to Scholomance: a quest of Scholomance, done there or close by
+    .isQuestTurnedIn 5803
+step
+    .goto Western Plaguelands,42.66,83.77
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    .turnin 5505 >>Turn in The Key to Scholomance
+    .target Alchemist Arbington
+    .isOnQuest 5505
+step
+    .goto Western Plaguelands,42.70,84.03
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    .turnin 211 >>Turn in Alas, Andorhal
+    .target Commander Ashlam Valorfist
+    .isOnQuest 211
+step
+    .goto Western Plaguelands,43.45,83.73
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    .turnin 5344 >>Turn in The Last Barov
+    .target Weldon Barov
+    .isOnQuest 5344
+step
+    .goto Western Plaguelands,43.61,84.51
+    >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
+    .turnin -6184,1 >>Turn in Flint Shadowmore if you have it
+    .turnin -6185,1 >>Turn in The Eastern Plagues if you have it
+    .target Flint Shadowmore
+    .isOnQuest 6184,6185
+step
+    .goto Western Plaguelands,43.61,84.51
+    >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
+    .accept 6186 >>Accept The Blightcaller Cometh
+    .target Flint Shadowmore
+    *The Blightcaller Cometh: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
+    *Only if you have done The Eastern Plagues (6185, starts in Western Plaguelands)
+    .isQuestTurnedIn 6185
+step
+    .goto Western Plaguelands,50.79,77.85
+    >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
+    .turnin -5861,1 >>Turn in Find Myranda if you have it
+    .target Myranda the Hag
+    .isOnQuest 5861
+step
+    .goto Western Plaguelands,50.79,77.85
+    >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
+    .accept 5862 >>Accept Scarlet Subterfuge
+    .target Myranda the Hag
+    *Only if you have done Find Myranda (5861, starts in Eastern Plaguelands)
+    .isQuestTurnedIn 5861
+step
+    .goto Western Plaguelands,65.77,75.37
+    >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
+    .turnin -5846,1 >>Turn in Of Love and Family if you have it
+    .target Artist Renfray
+    .isOnQuest 5846
+step
+    .goto Western Plaguelands,65.77,75.37
+    >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
+    .accept 5848 >>Accept Of Love and Family
+    .target Artist Renfray
+    *Of Love and Family: keep it, you turn it in when you go to Tirion Fordring in Eastern Plaguelands
+    *Of Love and Family: done inside Stratholme. Pick it up now, finish it with a group
+    *Only if you have done Of Love and Family (5846, starts in Eastern Plaguelands)
+    .isQuestTurnedIn 5846
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
+    .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
+    .target Eva Sarkhoff
+    *Doctor Theolen Krastinov, the Butcher: done inside Scholomance. Pick it up now, finish it with a group
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
+    .accept 5515 >>Accept Krastinov's Bag of Horrors
+    .target Eva Sarkhoff
+    *Krastinov's Bag of Horrors: done inside Scholomance. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5382
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
+    .accept 5384 >>Accept Kirtonos the Herald
+    .target Eva Sarkhoff
+    *Kirtonos the Herald: done inside Scholomance. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5515
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .accept 5461 >>Accept The Human, Ras Frostwhisper
+    .target Magistrate Marduke
+    *The Human, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
+    .isQuestTurnedIn 5384
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .turnin -5465,1 >>Turn in Soulbound Keepsake if you have it
+    .target Magistrate Marduke
+    .isOnQuest 5465
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .accept 5466 >>Accept The Lich, Ras Frostwhisper
+    .target Magistrate Marduke
+    *The Lich, Ras Frostwhisper: done inside Scholomance. Pick it up now, finish it with a group
+    *Only if you have done Soulbound Keepsake (5465, starts in Eastern Plaguelands)
+    .isQuestTurnedIn 5465
+step
+    .goto Arathi Highlands,29.30,64.90
+    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
+    .complete 5461,1
+    .isOnQuest 5461
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
+    .target Magistrate Marduke
+    .isOnQuest 5461
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    .accept 5462 >>Accept The Dying, Ras Frostwhisper
+    .target Magistrate Marduke
+    *The Dying, Ras Frostwhisper: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
+    *The Dying, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
+    .isQuestTurnedIn 5461
+step
+    .goto Western Plaguelands,69.41,72.84
+    >>Click |cRXP_PICK_Book|r
+    .accept 84402 >>Accept Necromancy 101
+step
+    .goto Western Plaguelands,69.41,72.84
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Necromancy 101|r (Necromancy 101)
+    *Necromancy 101: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84402,1
+step
+    .goto Western Plaguelands,42.02,14.79
+    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r
+    .turnin 5862 >>Turn in Scarlet Subterfuge
+    .target Highlord Taelan Fordring
+    .isOnQuest 5862
+step
+    .goto Western Plaguelands,42.02,14.79
+    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r
+    .accept 5944 >>Accept In Dreams
+    .target Highlord Taelan Fordring
+    .isQuestTurnedIn 5862
+step
+    .goto Western Plaguelands,53.86,24.32
+    >>Redemption? (In Dreams)
+    .complete 5944,1
+    .isOnQuest 5944
+step
+    .goto Western Plaguelands,53.95,24.45
+    >>Talk to |cRXP_FRIENDLY_Lord Tirion Fordring|r
+    .turnin 5944 >>Turn in In Dreams
+    .target Lord Tirion Fordring
+    .isOnQuest 5944

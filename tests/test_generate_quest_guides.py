@@ -368,6 +368,70 @@ class Zones(unittest.TestCase):
     def test_nothing_to_do_in_the_other_factions_capital(self):
         self.assertEqual(world({10: quest("Mural", 1, kill=[22]), 11: quest("Fine", 1)}).usable, {11})
 
+    @staticmethod
+    def of_levels(*levels, start=10, **more):
+        return {start + i: quest(f"Quest {start + i}", 1, kill=[3], requiredLevel=n, questLevel=n, **more) for i, n in enumerate(levels)}
+
+    def test_zones_are_split_into_parts_of_five_levels(self):
+        quests = self.of_levels(9, 9, 10, 10, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20)
+        parts = gen.split_levels(world(quests), WESTFALL, set(quests))
+        self.assertEqual(["9-10", "11-15", "16-20"], [p.levels() for p in parts])
+        self.assertEqual(sorted(quests), sorted(q for p in parts for q in p.quests))
+
+    def test_few_quests_join_the_part_beside_them(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 14, 14, 16, 17, 18, 19, 20)
+        self.assertEqual(["6-10", "14-20"], [p.levels() for p in gen.split_levels(world(quests), WESTFALL, set(quests))])
+        quests = self.of_levels(6, 7, 8, 27, 28, 29)  # too far apart to join
+        self.assertEqual(["6-10", "27-30"], [p.levels() for p in gen.split_levels(world(quests), WESTFALL, set(quests))])
+
+    def test_a_stray_quest_does_not_widen_the_name(self):
+        quests = self.of_levels(6, 6, 7, 7, 8, 8, 9, 10, 24)
+        self.assertEqual(["6-10"], [p.levels() for p in gen.split_levels(world(quests), WESTFALL, set(quests))])
+
+    def test_a_quest_is_never_in_an_earlier_part_than_the_one_before_it(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+        quests[10]["preQuestSingle"] = table(19)  # level 6, after one of level 20
+        first, last = gen.split_levels(world(quests), WESTFALL, set(quests))
+        self.assertIn(10, last.quests)
+        quests[11]["parentQuest"] = 18
+        quests[18]["requiredLevel"] = quests[18]["questLevel"] = 7
+        quests[11]["requiredLevel"] = quests[11]["questLevel"] = 19
+        parts = gen.split_levels(world(quests), WESTFALL, set(quests))
+        self.assertTrue(any({11, 18} <= p.quests for p in parts))
+
+    def test_later_parts_know_what_the_earlier_ones_did(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+        quests[15]["preQuestSingle"] = table(14)
+        w = world(quests)
+        parts = gen.split_levels(w, WESTFALL, set(quests))
+        out = [text(*gen.zone_guide(w, WESTFALL, p.quests, parts)) for p in parts]
+        self.assertIn(".turnin 14 ", out[0])
+        self.assertNotRegex(out[1], r"turnin -?14\b")
+        self.assertIn("*Only if you have done Quest 14 (14, in the 6-10 guide)", out[1])
+        self.assertIn(".isQuestTurnedIn 14", out[1])
+
+    def test_a_turn_in_elsewhere_waits_for_the_part_that_goes_there(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+        quests[14]["finishedBy"] = quests[15]["startedBy"] = {1: table(21)}  # in Teldrassil
+        quests[15]["preQuestSingle"] = table(14)
+        w = world(quests)
+        parts = gen.split_levels(w, WESTFALL, set(quests))
+        first, second = (text(*gen.zone_guide(w, WESTFALL, p.quests, parts)) for p in parts)
+        self.assertNotRegex(first, r"turnin -?14\b")
+        self.assertIn("keep it, you turn it in when you go to Vendor Far Off", first)
+        self.assertLess(second.index(".turnin -14,1"), second.index(".accept 15 "))
+
+    def test_the_next_guide_is_the_zones_own_next_part(self):
+        part = gen.Part
+        plans = {
+            WESTFALL: [part(set(range(20)), 9, 10), part(set(range(20)), 11, 15)],
+            10: [part(set(range(20)), 16, 20)], 141: [part(set(range(20)), 16, 20)],
+        }
+        onward = gen.plan_next(plans)
+        self.assertEqual((WESTFALL, 1), onward[WESTFALL, 0])
+        self.assertEqual((10, 0), onward[WESTFALL, 1])  # on the same continent
+        self.assertNotIn((10, 0), onward)
+
     def test_starting_zones_begin_at_the_lowest_quest(self):
         out = zone({
             10: quest("Later", 2, requiredLevel=1, questLevel=6), 11: quest("First", 1, requiredLevel=1, questLevel=1),

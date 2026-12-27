@@ -1,0 +1,83 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 41-45
+<< Alliance
+#name 41-50 Badlands (A)
+#displayname 41-50 Badlands
+#next 49-50 Burning Steppes (A)
+
+step
+    .goto Badlands,53.80,43.30,0
+    >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Badlands,53.80,43.30,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *An Ambassador of Evil: level 41, from Historian Karnik in Ironforge
+    +On my way
+step
+    .goto Badlands,53.80,43.30
+    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
+    .accept 706 >>Accept Fiery Blaze Enchantments
+    .target Sigrun Ironhew
+step
+    .goto Badlands,61.94,54.26
+    >>Talk to |cRXP_FRIENDLY_Garek|r
+    .accept 717 >>Accept Tremors of the Earth
+    .target Garek
+    *Only if you have done Tremors of the Earth (732, in the 36-40 guide)
+    .isQuestTurnedIn 732
+step
+    .goto Badlands,81.88,49.46
+    >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
+    >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
+    .complete 717,1
+    .complete 717,2
+    .use 4640
+    .mob Blacklash
+    .mob Hematus
+    .isOnQuest 717
+step
+    .goto Badlands,80.42,53.59
+    >>Kill |cRXP_ENEMY_Scorched Guardian|r or |cRXP_ENEMY_Scalding Whelp|r (elite, bring help). Loot |cRXP_LOOT_Black Drake's Heart|r (Fiery Blaze Enchantments)
+    .complete 706,1
+    .mob Scorched Guardian
+    .mob Scalding Whelp
+step
+    .goto Badlands,61.94,54.26
+    >>Talk to |cRXP_FRIENDLY_Garek|r
+    .turnin 717 >>Turn in Tremors of the Earth
+    .target Garek
+    .isOnQuest 717
+step
+    .goto Badlands,53.80,43.30
+    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
+    .turnin 706 >>Turn in Fiery Blaze Enchantments
+    .target Sigrun Ironhew
+step
+    .goto Badlands,42.10,28.88
+    >>Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
+    *An Ambassador of Evil: keep it, you turn it in when you go to Advisor Belgrum in Ironforge
+    .complete 762,1
+    .mob Ambassador Infernus
+    .isOnQuest 762
+step
+    .goto Badlands,25.95,44.87
+    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
+    .accept 778 >>Accept This Is Going to Be Hard
+    .target Lotwil Veriatus
+    *Only if you have done This Is Going to Be Hard (777, in the 36-40 guide)
+    .isQuestTurnedIn 777
+step
+    .goto Badlands,26.01,45.78
+    >>Kill |cRXP_ENEMY_Fam'retor Guardian|r. Loot |cRXP_LOOT_Lotwil's Shackles of Elemental Binding|r (This Is Going to Be Hard)
+    .complete 778,1
+    .mob Fam'retor Guardian
+    .isOnQuest 778
+step
+    .goto Badlands,25.95,44.87
+    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
+    .turnin 778 >>Turn in This Is Going to Be Hard
+    .target Lotwil Veriatus
+    .isOnQuest 778

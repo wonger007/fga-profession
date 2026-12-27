@@ -1,0 +1,391 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 01-05
+<< Alliance
+#name 01-05 Dun Morogh (A)
+#displayname 1-5 Dun Morogh
+#next 06-10 Dun Morogh (A)
+
+step
+    .goto Dun Morogh,29.93,71.20
+    >>Talk to |cRXP_FRIENDLY_Sten Stoutarm|r
+    .accept 179 >>Accept Dwarven Outfitters
+    .target Sten Stoutarm
+step
+    .goto Dun Morogh,28.48,75.06
+    >>Kill |cRXP_ENEMY_Ragged Young Wolf|r or |cRXP_ENEMY_Ragged Timber Wolf|r. Loot |cRXP_LOOT_Tough Wolf Meat|r (Dwarven Outfitters)
+    .complete 179,1
+    .mob Ragged Young Wolf
+    .mob Ragged Timber Wolf
+step
+    .goto Dun Morogh,29.93,71.20
+    >>Talk to |cRXP_FRIENDLY_Sten Stoutarm|r
+    .turnin 179 >>Turn in Dwarven Outfitters
+    .accept 233 >>Accept Coldridge Valley Mail Delivery
+    .target Sten Stoutarm
+step
+    .goto Dun Morogh,29.71,71.25
+    >>Talk to |cRXP_FRIENDLY_Balir Frosthammer|r
+    .accept 170 >>Accept A New Threat
+    .target Balir Frosthammer
+step
+    .goto Dun Morogh,25.37,73.10
+    >>Kill |cRXP_ENEMY_Burly Rockjaw Trogg|r (A New Threat)
+    .complete 170,2
+    .mob Burly Rockjaw Trogg
+step
+    .goto Dun Morogh,22.60,71.43
+    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
+    .turnin 233 >>Turn in Coldridge Valley Mail Delivery
+    .accept 183 >>Accept The Boar Hunter
+    .accept 234 >>Accept Coldridge Valley Mail Delivery
+    .target Talin Keeneye
+step
+    .goto Dun Morogh,21.92,70.12
+    >>Kill |cRXP_ENEMY_Small Crag Boar|r (The Boar Hunter)
+    .complete 183,1
+    .mob Small Crag Boar
+step
+    .goto Dun Morogh,22.60,71.43
+    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
+    .turnin 183 >>Turn in The Boar Hunter
+    .target Talin Keeneye
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .turnin 234 >>Turn in Coldridge Valley Mail Delivery
+    .accept 182 >>Accept The Troll Cave
+    .target Grelin Whitebeard
+step
+    .goto Dun Morogh,28.76,80.09
+    >>Kill |cRXP_ENEMY_Frostmane Troll Whelp|r (The Troll Cave)
+    .complete 182,1
+    .mob Frostmane Troll Whelp
+step
+    .goto Dun Morogh,30.68,75.71
+    >>Kill |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
+    .complete 170,1
+    .mob Rockjaw Trogg
+step
+    .goto Dun Morogh,29.71,71.25
+    >>Talk to |cRXP_FRIENDLY_Balir Frosthammer|r
+    .turnin 170 >>Turn in A New Threat
+    .target Balir Frosthammer
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .turnin 182 >>Turn in The Troll Cave
+    .target Grelin Whitebeard
+step
+    .goto Dun Morogh,25.08,75.71,0
+    >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
+    .xp 2
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .accept 218 >>Accept The Stolen Journal
+    .target Grelin Whitebeard
+step
+    .goto Dun Morogh,28.55,67.64
+    >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
+    .accept 3361 >>Accept A Refugee's Quandary (level 3)
+    .target Felix Whindlebolt
+step
+    .goto Dun Morogh,30.48,80.15
+    >>Kill |cRXP_ENEMY_Grik'nir the Cold|r. Loot |cRXP_LOOT_Grelin Whitebeard's Journal|r (The Stolen Journal)
+    .complete 218,1
+    .mob Grik'nir the Cold
+step
+    .goto Dun Morogh,26.33,79.28
+    >>Open |cRXP_PICK_Felix's Bucket of Bolts|r. Loot |cRXP_LOOT_Felix's Bucket of Bolts|r (A Refugee's Quandary)
+    .complete 3361,3
+step
+    .goto Dun Morogh,22.78,80.00
+    >>Open |cRXP_PICK_Felix's Chest|r. Loot |cRXP_LOOT_Felix's Chest|r (A Refugee's Quandary)
+    .complete 3361,2
+step
+    .goto Dun Morogh,20.88,76.07
+    >>Open |cRXP_PICK_Felix's Box|r. Loot |cRXP_LOOT_Felix's Box|r (A Refugee's Quandary)
+    .complete 3361,1
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .turnin 218 >>Turn in The Stolen Journal
+    .accept 282 >>Accept Senir's Observations
+    .target Grelin Whitebeard
+step
+    .goto Dun Morogh,33.85,72.24
+    >>Talk to |cRXP_FRIENDLY_Hands Springsprocket|r
+    .accept 2160 >>Accept Supplies to Tannok
+    .target Hands Springsprocket
+step
+    .goto Dun Morogh,33.48,71.84
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Thalos|r
+    .turnin 282 >>Turn in Senir's Observations
+    .accept 420 >>Accept Senir's Observations
+    .target Mountaineer Thalos
+step
+    .goto Dun Morogh,28.55,67.64
+    >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
+    .turnin 3361 >>Turn in A Refugee's Quandary
+    .target Felix Whindlebolt
+step
+    .goto Dun Morogh,30.19,45.53
+    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
+    .accept 310 >>Accept Bitter Rivals
+    .target Marleth Barleybrew
+step
+    .goto Dun Morogh,49.43,48.41
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    .accept 317 >>Accept Stocking Jetsteam
+    .target Pilot Bellowfiz
+step
+    .goto Dun Morogh,45.39,49.35
+    >>Kill |cRXP_ENEMY_Young Black Bear|r. Loot |cRXP_LOOT_Thick Bear Fur|r (Stocking Jetsteam)
+    .complete 317,2
+    .mob Young Black Bear
+step
+    .goto Dun Morogh,46.02,51.68
+    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
+    .accept 400 >>Accept Tools for Steelgrill
+    .target Tharek Blackstone
+step
+    .goto Dun Morogh,47.22,52.19
+    >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r
+    .turnin 2160 >>Turn in Supplies to Tannok
+    .target Tannok Frosthammer
+step
+    .goto Dun Morogh,47.72,52.70
+    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
+    .turnin 310 >>Turn in Bitter Rivals
+step
+    .goto Dun Morogh,46.73,53.83
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    .turnin 420 >>Turn in Senir's Observations
+    .target Senir Whitebeard
+step
+    .goto Dun Morogh,47.38,61.23
+    >>Kill |cRXP_ENEMY_Crag Boar|r or |cRXP_ENEMY_Large Crag Boar|r. Loot |cRXP_LOOT_Chunk of Boar Meat|r (Stocking Jetsteam)
+    .complete 317,1
+    .mob Crag Boar
+    .mob Large Crag Boar
+step
+    .goto Dun Morogh,50.44,49.09
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r
+    .turnin 400 >>Turn in Tools for Steelgrill
+    .target Beldin Steelgrill
+step
+    .goto Dun Morogh,49.43,48.41
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    .turnin 317 >>Turn in Stocking Jetsteam
+    .target Pilot Bellowfiz
+step
+    .goto Dun Morogh,49.43,48.41,0
+    >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
+    .xp 4
+step
+    .goto Dun Morogh,49.43,48.41
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    .accept 318 >>Accept Evershine
+    .target Pilot Bellowfiz
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    .accept 313 >>Accept The Grizzled Den
+    .target Pilot Stonegear
+step
+    .goto Dun Morogh,50.08,49.42
+    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r
+    .accept 5541 >>Accept Ammo for Rumbleshot (level 5)
+    .target Loslor Rudge
+step
+    .goto Dun Morogh,47.72,52.70
+    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
+    .accept 311 >>Accept Return to Marleth
+step
+    .goto Dun Morogh,47.34,52.19
+    >>Talk to |cRXP_FRIENDLY_Maxan Anvol|r
+    .accept 99158 >>Accept Dawn in the Mountains (level 5)
+    .target Maxan Anvol
+step
+    .goto Dun Morogh,46.73,53.83
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    .accept 98322 >>Accept Secure the Mountain
+    .target Senir Whitebeard
+step
+    .goto Dun Morogh,45.34,51.94
+    >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r
+    .accept 98321 >>Accept Flintfire's Shipment
+    .target Tognus Flintfire
+step
+    .goto Dun Morogh,44.13,56.95
+    >>Open |cRXP_PICK_Ammo Crate|r. Loot |cRXP_LOOT_Rumbleshot's Ammo|r (Ammo for Rumbleshot)
+    .complete 5541,1
+step
+    .goto Dun Morogh,44.10,57.07
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r
+    .turnin 98322 >>Turn in Secure the Mountain
+    .accept 98319 >>Accept Secure the Mountain
+    .target Mountaineer Gretchen
+step
+    .goto Dun Morogh,40.68,65.13
+    >>Talk to |cRXP_FRIENDLY_Hegnar Rumbleshot|r
+    .turnin 5541 >>Turn in Ammo for Rumbleshot
+    .target Hegnar Rumbleshot
+step
+    .goto Dun Morogh,24.98,75.96
+    >>Talk to |cRXP_FRIENDLY_Nori Pridedrift|r
+    .accept 3364 >>Accept Scalding Mornbrew Delivery
+    .target Nori Pridedrift
+step
+    .goto Dun Morogh,28.67,67.52
+    >>Talk to |cRXP_FRIENDLY_Grund Drokda|r
+    .accept 97277 >>Accept Grund and Gozwin
+    .target Grund Drokda
+step
+    .goto Dun Morogh,28.77,66.37
+    >>Talk to |cRXP_FRIENDLY_Durnan Furcutter|r
+    .turnin 3364 >>Turn in Scalding Mornbrew Delivery
+    .accept 3365 >>Accept Bring Back the Mug
+    .target Durnan Furcutter
+step
+    .goto Dun Morogh,27.37,62.86
+    >>Kill |cRXP_ENEMY_Snow Leopard Prowler|r (Grund and Gozwin)
+    >>Open |cRXP_PICK_Gozwin's Mechanic's Log|r. Loot |cRXP_LOOT_Gozwin's Mechanic's Log|r (Grund and Gozwin)
+    .complete 97277,1
+    .complete 97277,2
+    .mob Snow Leopard Prowler
+step
+    .goto Dun Morogh,24.98,75.96
+    >>Talk to |cRXP_FRIENDLY_Nori Pridedrift|r
+    .turnin 3365 >>Turn in Bring Back the Mug
+    .target Nori Pridedrift
+step
+    .goto Dun Morogh,28.67,67.52
+    >>Talk to |cRXP_FRIENDLY_Grund Drokda|r
+    .turnin 97277 >>Turn in Grund and Gozwin
+    .target Grund Drokda
+step
+    .goto Dun Morogh,30.19,45.73
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    .turnin 318 >>Turn in Evershine
+    .accept 319 >>Accept A Favor for Evershine
+    .target Rejold Barleybrew
+step
+    .goto Dun Morogh,30.19,45.53
+    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
+    .turnin 311 >>Turn in Return to Marleth
+    .target Marleth Barleybrew
+step
+    .goto Dun Morogh,38.12,42.91
+    >>Kill |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
+    .complete 319,1
+    .mob Ice Claw Bear
+step
+    .goto Dun Morogh,40.56,46.76
+    >>Open |cRXP_PICK_Flintfire's Shipment|r. Loot |cRXP_LOOT_Flintfire's Shipment|r (Flintfire's Shipment)
+    .complete 98321,1
+step
+    .goto Dun Morogh,57.73,44.88
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    .turnin 99158 >>Turn in Dawn in the Mountains
+    .accept 99159 >>Accept Finding Warmth (level 5)
+    .target Father Gavin
+step
+    .goto Dun Morogh,54.04,47.00
+    >>Open |cRXP_PICK_Fallen Log|r. Loot |cRXP_LOOT_Mostly Dry Firewood|r (Finding Warmth)
+    .complete 99159,1
+step
+    .goto Dun Morogh,57.73,44.88
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    .turnin 99159 >>Turn in Finding Warmth
+    .accept 99160 >>Accept Rime's Wrath (level 5)
+    .accept 99162 >>Accept Treacherous Cold (level 5)
+    .target Father Gavin
+step
+    .goto Dun Morogh,59.87,50.12
+    >>Open |cRXP_PICK_Sunhammer's Rifle|r. Loot |cRXP_LOOT_Sunhammer's Rifle|r (Treacherous Cold)
+    .complete 99162,2
+step
+    .goto Dun Morogh,58.72,54.08
+    >>Kill |cRXP_ENEMY_Elder Crag Boar|r (A Favor for Evershine)
+    .complete 319,2
+    .mob Elder Crag Boar
+step
+    .goto Dun Morogh,57.07,56.26
+    >>Kill |cRXP_ENEMY_Snow Leopard|r (A Favor for Evershine)
+    .complete 319,3
+    .mob Snow Leopard
+step
+    .goto Dun Morogh,53.16,58.78
+    >>Open |cRXP_PICK_Stoneanvil's Rifle|r. Loot |cRXP_LOOT_Stoneanvil's Rifle|r (Treacherous Cold)
+    .complete 99162,1
+step
+    .goto Dun Morogh,45.34,51.94
+    >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r
+    .turnin 98321 >>Turn in Flintfire's Shipment
+    .target Tognus Flintfire
+step
+    .goto Dun Morogh,43.03,49.62
+    >>Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
+    >>Kill |cRXP_ENEMY_Wendigo|r, |cRXP_ENEMY_Elder Wendigo|r or |cRXP_ENEMY_Wendigo Shaman|r. Loot |cRXP_LOOT_Wendigo Mane|r (The Grizzled Den)
+    .complete 98319,1
+    .complete 313,1
+    .mob Wendigo
+    .mob Elder Wendigo
+    .mob Wendigo Shaman
+    .target Mountaineer Cornelius
+step
+    .goto Dun Morogh,30.19,45.73
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    .turnin 319 >>Turn in A Favor for Evershine
+    .accept 320 >>Accept Return to Bellowfiz
+    .target Rejold Barleybrew
+step
+    .goto Dun Morogh,44.10,57.07
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r
+    .turnin 98319 >>Turn in Secure the Mountain
+    .accept 98323 >>Accept Secure the Mountain
+    .target Mountaineer Gretchen
+step
+    .goto Dun Morogh,46.73,53.83
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    .turnin 98323 >>Turn in Secure the Mountain
+    .target Senir Whitebeard
+step
+    .goto Dun Morogh,49.43,48.41
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    .turnin 320 >>Turn in Return to Bellowfiz
+    .target Pilot Bellowfiz
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    .turnin 313 >>Turn in The Grizzled Den
+    .target Pilot Stonegear
+step
+    .goto Dun Morogh,52.10,44.04
+    >>Open |cRXP_PICK_Coalbeard's Rifle|r. Loot |cRXP_LOOT_Coalbeard's Rifle|r (Treacherous Cold)
+    .complete 99162,3
+step
+    .goto Dun Morogh,54.83,44.76
+    >>Kill |cRXP_ENEMY_Minor Ice Elemental|r (Rime's Wrath)
+    .complete 99160,1
+    .mob Minor Ice Elemental
+step
+    .goto Dun Morogh,57.73,44.88
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    .turnin 99160 >>Turn in Rime's Wrath
+    .accept 99161 >>Accept Rime's Wrath (level 5)
+    .target Father Gavin
+step
+    .goto Dun Morogh,58.34,42.06
+    >>Kill |cRXP_ENEMY_Avala|r. Loot |cRXP_LOOT_Avala's Core|r (Rime's Wrath)
+    .complete 99161,1
+    .mob Avala
+step
+    .goto Dun Morogh,57.73,44.88
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    .turnin 99161 >>Turn in Rime's Wrath
+    .turnin 99162 >>Turn in Treacherous Cold
+    .target Father Gavin

@@ -1,0 +1,100 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 26-30
+<< Horde
+#name 26-30 Stonetalon Mountains (H)
+#displayname 26-30 Stonetalon Mountains
+#next 28-30 Desolace (H)
+
+step
+    .goto Stonetalon Mountains,45.94,60.42,0
+    >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
+    .xp 26
+step
+    .goto Stonetalon Mountains,45.94,60.42
+    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
+    .accept 1088 >>Accept Ordanus
+    .target Braelyn Firehand
+    *Only if you have done Cenarius' Legacy (1087, in the 21-25 guide)
+    .isQuestTurnedIn 1087
+step
+    .goto Stonetalon Mountains,78.80,45.69
+    >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r
+    .turnin -1152,1 >>Turn in Test of Lore if you have it
+    .turnin -1154,1 >>Turn in Test of Lore if you have it
+    .target Braug Dimspirit
+    .isOnQuest 1152,1154
+step
+    .goto Stonetalon Mountains,78.80,45.69
+    >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r
+    .accept 6627 >>Accept Test of Lore
+    .target Braug Dimspirit
+    *Test of Lore: needed for quests in Scarlet Monastery
+    *Only if you have done Test of Lore (1154, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 1154
+step
+    .goto Stonetalon Mountains,78.80,45.69
+    >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r again (Test of Lore)
+    .complete 6627,1
+    .target Braug Dimspirit
+    .isOnQuest 6627
+step
+    .goto Stonetalon Mountains,78.80,45.69
+    >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r
+    .turnin 6627 >>Turn in Test of Lore
+    .target Braug Dimspirit
+    .isOnQuest 6627
+step
+    .goto Stonetalon Mountains,78.80,45.69
+    >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r
+    .accept 1159 >>Accept Test of Lore
+    .target Braug Dimspirit
+    *Test of Lore: keep it, you turn it in when you go to Parqual Fintallas in Undercity
+    *Test of Lore: needed for quests in Scarlet Monastery
+    .isQuestTurnedIn 6627
+step
+    .goto Ashenvale,62.05,51.37
+    >>Kill |cRXP_ENEMY_Keeper Ordanus|r. Loot |cRXP_LOOT_Ordanus' Head|r (Ordanus)
+    .complete 1088,1
+    .mob Keeper Ordanus
+    .isOnQuest 1088
+step
+    .goto Stonetalon Mountains,45.94,60.42
+    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
+    .turnin 1088 >>Turn in Ordanus
+    .target Braelyn Firehand
+    .isOnQuest 1088
+step
+    .goto Stonetalon Mountains,45.94,60.42
+    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
+    .accept 1089 >>Accept The Den
+    .target Braelyn Firehand
+    .isQuestTurnedIn 1088
+step
+    .goto Stonetalon Mountains,39.62,49.82
+    >>Click |cRXP_PICK_Mound of Dirt|r
+    .accept 79974 >>Accept Wet Job
+    *Wet Job: keep it, you turn it in when you go to Carved Figurine in Loch Modan
+    *Only if you have done Scramble (79980, in the 21-25 guide)
+    .isQuestTurnedIn 79980
+step
+    .goto Stonetalon Mountains,29.55,15.84
+    >>Open |cRXP_PICK_Druids' Cache|r. Loot |cRXP_LOOT_Claw Key|r (The Den)
+    .complete 1089,2
+    .isOnQuest 1089
+step
+    .goto Stonetalon Mountains,27.96,13.81
+    >>Open |cRXP_PICK_Barrow Cache|r. Loot |cRXP_LOOT_Barrow Key|r (The Den)
+    .complete 1089,3
+    .isOnQuest 1089
+step
+    .goto Stonetalon Mountains,25.55,11.36
+    >>Open |cRXP_PICK_Sleepers' Cache|r. Loot |cRXP_LOOT_Sleepers' Key|r (The Den)
+    .complete 1089,1
+    .isOnQuest 1089
+step
+    .goto Stonetalon Mountains,26.60,10.87
+    >>Click |cRXP_PICK_Talon Den Hoard|r
+    .turnin 1089 >>Turn in The Den
+    .isOnQuest 1089

@@ -1,0 +1,116 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 01-05
+<< Alliance
+#name 01-10 Stormwind City (A)
+#displayname 1-10 Stormwind City
+#next 12-15 Stormwind City (A)
+
+step
+    .goto Stormwind City,63.76,73.59
+    >>Talk to |cRXP_FRIENDLY_Renato Gallina|r
+    .accept 332 >>Accept Wine Shop Advert
+    .target Renato Gallina
+step
+    .goto Stormwind City,62.32,67.95
+    >>Talk to |cRXP_FRIENDLY_Harlan Bagley|r
+    .accept 333 >>Accept Harlan Needs a Resupply
+    .target Harlan Bagley
+step
+    .goto Stormwind City,58.09,67.49
+    >>Talk to |cRXP_FRIENDLY_Rema Schneider|r
+    .turnin 333 >>Turn in Harlan Needs a Resupply
+    .accept 334 >>Accept Package for Thurman
+    .target Rema Schneider
+step
+    .goto Stormwind City,60.28,76.75
+    >>Talk to |cRXP_FRIENDLY_Suzetta Gallina|r
+    .turnin 332 >>Turn in Wine Shop Advert
+    .target Suzetta Gallina
+step
+    .goto Stormwind City,52.59,83.40
+    >>Talk to |cRXP_FRIENDLY_Thurman Schneider|r
+    .turnin 334 >>Turn in Package for Thurman
+    .target Thurman Schneider
+step
+    .goto Stormwind City,77.17,60.99,0
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step << Human
+    .goto Stormwind City,77.17,60.99
+    >>Talk to |cRXP_FRIENDLY_Osric Strang|r
+    .turnin -6281,1 >>Turn in Continue to Stormwind if you have it << Human
+    .target Osric Strang
+    .isOnQuest 6281
+step << Human
+    .goto Stormwind City,77.17,60.99
+    >>Talk to |cRXP_FRIENDLY_Osric Strang|r
+    .accept 6261 >>Accept Dungar Longdrink << Human
+    .target Osric Strang
+    *Only if you have done Continue to Stormwind (6281, starts in Westfall)
+    .isQuestTurnedIn 6281
+step << Human
+    .goto Stormwind City,71.29,72.23
+    >>Talk to |cRXP_FRIENDLY_Dungar Longdrink|r
+    .turnin 6261 >>Turn in Dungar Longdrink << Human
+    .target Dungar Longdrink
+    .isOnQuest 6261
+step << Human
+    .goto Stormwind City,71.29,72.23
+    >>Talk to |cRXP_FRIENDLY_Dungar Longdrink|r
+    .accept 6285 >>Accept Return to Lewis << Human
+    .target Dungar Longdrink
+    *Return to Lewis: keep it, you turn it in when you go to Quartermaster Lewis in Westfall
+    .isQuestTurnedIn 6261
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .turnin -94947,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
+    .target Highlord Bolvar Fordragon
+    .isOnQuest 94947
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .accept 98021 >>Accept Journey to Sentinel Hill << Skyborne
+    .target Highlord Bolvar Fordragon
+    *Journey to Sentinel Hill: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+    *Only if you have done Welcome to Azeroth (94947, starts in Alterac Mountains)
+    .isQuestTurnedIn 94947
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .accept 93963 >>Accept Exploring the Alliance << Skyborne
+    .target Highlord Bolvar Fordragon
+    *Only if you have done Welcome to Azeroth (94947, starts in Alterac Mountains)
+    .isQuestTurnedIn 94947
+step << Skyborne
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r or do what the quest asks there (Exploring the Alliance)
+    .complete 93963,3
+    .target King Magni Bronzebeard
+    .isOnQuest 93963
+step << Skyborne
+    .goto Ironforge,68.75,48.97
+    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r or do what the quest asks there (Exploring the Alliance)
+    .complete 93963,2
+    .target High Tinker Mekkatorque
+    .isOnQuest 93963
+step << Skyborne
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r or do what the quest asks there (Exploring the Alliance)
+    .complete 93963,4
+    .target Tyrande Whisperwind
+    .isOnQuest 93963
+step << Skyborne
+    .goto Stormwind City,78.98,45.00
+    >>Go to |cRXP_PICK_Randal Emerson|r and do what the quest asks (Exploring the Alliance)
+    .complete 93963,1
+    .target Randal Emerson
+    .isOnQuest 93963
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .turnin 93963 >>Turn in Exploring the Alliance << Skyborne
+    .target Highlord Bolvar Fordragon
+    .isOnQuest 93963

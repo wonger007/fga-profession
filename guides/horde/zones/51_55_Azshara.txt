@@ -1,0 +1,194 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 51-55
+<< Horde
+#name 51-55 Azshara (H)
+#displayname 51-55 Azshara
+#next 57-60 Azshara (H)
+
+step
+    .goto Azshara,63.01,21.43,0
+    >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
+    .xp 51
+step
+    .goto Azshara,63.01,21.43,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Blackmaw Counter-Offensive: level 52, from Gorn One Eye in Felwood
+    +On my way
+step
+    .goto Azshara,63.01,21.43
+    >>Talk to |cRXP_FRIENDLY_Korsa|r
+    .accept 86792 >>Accept Thinning Their Forces
+    .target Korsa
+    *Thinning Their Forces: needed for quests in Blackmaw Hold
+    *Only if you have done Missing Blackmaw Scouts (86791, in the 48-50 guide)
+    .isQuestTurnedIn 86791
+step
+    .goto Azshara,64.22,17.72
+    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
+    >>Kill |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
+    >>Kill |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
+    .complete 86792,1
+    .complete 86792,2
+    .complete 86792,3
+    .mob Legashi Hellraiser
+    .mob Legashi Soulstealer
+    .mob Legashi Blackguard
+    .isOnQuest 86792
+step
+    .goto Azshara,66.75,18.80
+    >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
+    .complete 86814,1
+    .use 235518
+    .target Prince Halanox
+    .isOnQuest 86814
+step
+    .goto Azshara,66.58,14.58
+    >>Talk to |cRXP_FRIENDLY_Graal|r
+    .accept 86796 >>Accept Later, Satyr
+    .target Graal
+step
+    .goto Azshara,62.67,17.89
+    >>Help Graal break out of Legashi Stronghold (Later, Satyr)
+    .complete 86796,1
+step
+    .goto Azshara,63.01,21.43
+    >>Talk to |cRXP_FRIENDLY_Korsa|r
+    .turnin 86796 >>Turn in Later, Satyr
+    .target Korsa
+step
+    .goto Azshara,63.01,21.43
+    >>Talk to |cRXP_FRIENDLY_Korsa|r
+    .turnin 86792 >>Turn in Thinning Their Forces
+    .target Korsa
+    .isOnQuest 86792
+step
+    .goto Azshara,63.01,21.43
+    >>Talk to |cRXP_FRIENDLY_Korsa|r
+    .accept 86797 >>Accept Return to Rageroar
+    .target Korsa
+    *Return to Rageroar: needed for quests in Blackmaw Hold
+    *Only if you have done Master Feardred (86777, in the 48-50 guide)
+    .isQuestTurnedIn 86777
+step
+    .goto Azshara,59.52,31.31
+    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
+    .accept 91500 >>Accept An Explosive Gambit
+    .target Sin'dorei Tome of Summoning
+    *Only if you have done Seals of the Sin'dorei (91497, in the 48-50 guide)
+    .isQuestTurnedIn 91497
+step
+    .goto Azshara,59.52,31.31
+    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
+    .accept 91538 >>Accept Sin'dorei Tome of Summoning
+    .target Sin'dorei Tome of Summoning
+step
+    .goto Azshara,59.51,31.37
+    >>Kill |cRXP_ENEMY_Magus Rimtori|r. Loot |cRXP_LOOT_Head of Magus Rimtori|r (An Explosive Gambit)
+    .complete 91500,1
+    .mob Magus Rimtori
+    .isOnQuest 91500
+step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+    *A Lost Memento: a quest of Blackmaw Hold, done there or close by
+step
+    .goto Azshara,41.31,20.10,0
+    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    .complete 92070,1
+step
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    .accept 92066 >>Accept The Twin Bears
+    .target Lorekeeper Nok
+    *The Twin Bears: done inside Blackmaw Hold. Pick it up now, finish it with a group
+step
+    .goto Azshara,43.17,18.09
+    >>Talk to |cRXP_FRIENDLY_Unele|r
+    .turnin 92070 >>Turn in A Lost Memento
+    .target Unele
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .turnin 86797 >>Turn in Return to Rageroar
+    .target Gatekeeper Rageroar
+    .isOnQuest 86797
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .accept 86798 >>Accept Timbermaw Reinforcements
+    .target Gatekeeper Rageroar
+    *Timbermaw Reinforcements: keep it, you turn it in when you go to Gorn One Eye in Felwood
+    *Timbermaw Reinforcements: needed for quests in Blackmaw Hold
+    .isQuestTurnedIn 86797
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
+    .target Gatekeeper Rageroar
+    .isOnQuest 86814
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r
+    .turnin 91538 >>Turn in Sin'dorei Tome of Summoning
+    .accept 91547 >>Accept Sin'dorei Tome of Summoning
+    .accept 92346 >>Accept Beneath Nordrassil
+    .target Jediga
+    *Sin'dorei Tome of Summoning: keep it, you turn it in when you go to Zevrost in Orgrimmar
+    *Beneath Nordrassil: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
+    *Beneath Nordrassil: needed for quests in Blackmaw Hold
+step
+    .goto Azshara,22.26,51.48
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
+    .turnin 91500 >>Turn in An Explosive Gambit
+    .target Ag'tor Bloodfist
+    .isOnQuest 91500
+step
+    .goto Azshara,22.26,51.48
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
+    .accept 91531 >>Accept Revenge Exacted
+    .target Ag'tor Bloodfist
+    *Revenge Exacted: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
+    .isQuestTurnedIn 91500
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    .accept 91685 >>Accept Ley of the Land
+    .target Izvi Gildfizz
+    *Only if you have done Blue Gold (91569, in the 48-50 guide)
+    .isQuestTurnedIn 91569
+step
+    .goto Azshara,40.54,79.87
+    >>Kill |cRXP_ENEMY_Celegosa|r (elite, bring help). Loot |cRXP_LOOT_Tear of Mennar|r. You need |cRXP_LOOT_Mana-Siphoning Wand|r for this, which the quest gives you (Ley of the Land)
+    .complete 91685,1
+    .use 247238
+    .mob Celegosa
+    .isOnQuest 91685
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    .turnin 91685 >>Turn in Ley of the Land
+    .target Izvi Gildfizz
+    .isOnQuest 91685
+step
+    .goto Azshara,42.40,42.62,0
+    >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
+    .xp 55
+step
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
+    .accept 92069 >>Accept Claws That Rend, Tusks that Gore
+    .target Ogtinc
+    *Claws That Rend, Tusks that Gore: done inside Blackmaw Hold. Pick it up now, finish it with a group
+step
+    .goto Azshara,60.82,66.35
+    >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
+    .accept 91877 >>Accept Demon Hunter's Hunter
+    .target Loramus Thalipedes
+    *Demon Hunter's Hunter: keep it, you turn it in when you go to Maerion Thaelemaches in Mount Hyjal

@@ -1,10 +1,11 @@
 #forever
 #version 1
 #group Forever Zone Leveling
-#subgroup Level 51-60
+#subgroup Level 51-55
 << Horde
 #name 54-60 Moonglade (H)
 #displayname 54-60 Moonglade
+#next 56-60 Winterspring (H)
 
 step
     .goto Moonglade,51.69,45.10,0

@@ -1,0 +1,130 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 46-50
+<< Alliance
+#name 47-50 Stranglethorn Vale (A)
+#displayname 47-50 Stranglethorn Vale
+#next 51-60 Blasted Lands (A)
+
+step
+    .goto Stranglethorn Vale,27.14,77.45,0
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Stranglethorn Vale,27.14,77.45,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rescue OOX-22/FE!: from Homing Robot OOX-22/FE in Feralas
+    *Rescue OOX-17/TN!: from Homing Robot OOX-17/TN in Tanaris
+    *Rescue OOX-09/HL!: from Homing Robot OOX-09/HL in The Hinterlands
+    +On my way
+step
+    .goto Stranglethorn Vale,23.25,72.10
+    >>Kill |cRXP_ENEMY_Mok'rash|r (elite, bring help) until you get |cRXP_LOOT_Monogrammed Sash|r, then use it to start the quest
+    .mob Mok'rash
+    .collect 3985,1,8552
+    .use 3985
+    .accept 8552 >>Accept The Monogrammed Sash
+step
+    .goto Stranglethorn Vale,26.69,73.61
+    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r
+    .turnin 8552 >>Turn in The Monogrammed Sash
+    .accept 8553 >>Accept The Captain's Cutlass
+    .target Captain Hecklebury Smotts
+step
+    .goto Stranglethorn Vale,26.66,73.64
+    >>Talk to |cRXP_FRIENDLY_Sprogger|r
+    .turnin 8553 >>Turn in The Captain's Cutlass
+    .accept 8554 >>Accept Facing Negolash
+    .target Sprogger
+step
+    .goto Stranglethorn Vale,27.14,77.45
+    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r
+    .accept 580 >>Accept Whiskey Slim's Lost Grog
+    .target Whiskey Slim
+step
+    .goto Stranglethorn Vale,28.36,76.35
+    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
+    .turnin -648,1 >>Turn in Rescue OOX-17/TN! if you have it
+    .turnin -836,1 >>Turn in Rescue OOX-09/HL! if you have it
+    .turnin -2767,1 >>Turn in Rescue OOX-22/FE! if you have it
+    .target Oglethorpe Obnoticus
+    .isOnQuest 648,836,2767
+step
+    .goto Stranglethorn Vale,28.36,76.35
+    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
+    .accept 3721 >>Accept An OOX of Your Own
+    .target Oglethorpe Obnoticus
+    *Only if you have done Rescue OOX-17/TN! (648, starts in Tanaris); Rescue OOX-09/HL! (836, starts in The Hinterlands); Rescue OOX-22/FE! (2767, starts in Feralas)
+    .isQuestTurnedIn 648
+    .isQuestTurnedIn 836
+    .isQuestTurnedIn 2767
+step
+    .goto Stranglethorn Vale,28.36,76.35
+    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
+    .turnin 3721 >>Turn in An OOX of Your Own
+    .target Oglethorpe Obnoticus
+    .isOnQuest 3721
+step
+    .goto Stranglethorn Vale,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    .accept 96379 >>Accept State Secrets (level 48)
+    .target Rix Xizzix
+    *State Secrets: a quest of Alcaz Prison, done there or close by
+    *Only if you have done More Valuable Than Gold (96337)
+    .isQuestTurnedIn 96337
+step
+    .goto Stranglethorn Vale,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    .turnin 96379 >>Turn in State Secrets
+    .target Rix Xizzix
+    .isOnQuest 96379
+step
+    .goto Stranglethorn Vale,32.45,81.57
+    >>Kill |cRXP_ENEMY_Negolash|r (elite, bring help). Loot |cRXP_LOOT_Smotts' Cutlass|r (Facing Negolash)
+    .complete 8554,1
+    .mob Negolash
+step
+    .goto Stranglethorn Vale,38.53,80.58
+    >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
+    .accept 630 >>Accept Message in a Bottle
+    .target Princess Poobah
+    *Only if you have done Message in a Bottle (594, in the 41-45 guide)
+    .isQuestTurnedIn 594
+step
+    .goto Stranglethorn Vale,40.95,83.90
+    >>Kill |cRXP_ENEMY_King Mukla|r (elite, bring help). Loot |cRXP_LOOT_Shackle Key|r (Message in a Bottle)
+    .complete 630,1
+    .mob King Mukla
+    .isOnQuest 630
+step
+    .goto Stranglethorn Vale,38.53,80.58
+    >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
+    .turnin 630 >>Turn in Message in a Bottle
+    .target Princess Poobah
+    .isOnQuest 630
+step
+    .goto The Hinterlands,77.35,83.27
+    >>Open |cRXP_PICK_Pupellyverbos Port|r. Loot |cRXP_LOOT_Pupellyverbos Port|r (Whiskey Slim's Lost Grog)
+    .complete 580,1
+step
+    .goto Stranglethorn Vale,30.52,47.87
+    >>Open |cRXP_PICK_Arena Treasure Chest|r until you get |cRXP_LOOT_Arena Master|r, then use it to start the quest
+    .collect 18706,1,7810
+    .use 18706
+    .accept 7810 >>Accept Arena Master
+step
+    .goto Stranglethorn Vale,29.59,47.38
+    >>Talk to |cRXP_FRIENDLY_Short John Mithril|r
+    .turnin 7810 >>Turn in Arena Master
+    .target Short John Mithril
+step
+    .goto Stranglethorn Vale,26.69,73.61
+    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r
+    .turnin 8554 >>Turn in Facing Negolash
+    .target Captain Hecklebury Smotts
+step
+    .goto Stranglethorn Vale,27.14,77.45
+    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r
+    .turnin 580 >>Turn in Whiskey Slim's Lost Grog
+    .target Whiskey Slim

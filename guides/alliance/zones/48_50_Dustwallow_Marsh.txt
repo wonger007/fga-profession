@@ -1,0 +1,111 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 46-50
+<< Alliance
+#name 48-50 Dustwallow Marsh (A)
+#displayname 48-50 Dustwallow Marsh
+#next 50-55 Western Plaguelands (A)
+
+step
+    .goto Dustwallow Marsh,31.11,66.14,0
+    >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
+    .xp 48
+step
+    .goto Dustwallow Marsh,31.11,66.14,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Our Man in Theramore: level 50, from Master Mathias Shaw in Stormwind City
+    *Cortello's Riddle: from A Soggy Scroll in Swamp of Sorrows
+    +On my way
+step
+    .goto Dustwallow Marsh,66.21,45.08
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r or do what the quest asks there (Our Man in Theramore)
+    .complete 95194,1
+    .target Sully McCleary
+    .isOnQuest 95194
+step
+    .goto Dustwallow Marsh,66.21,45.08
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 95194 >>Turn in Our Man in Theramore
+    .target Sully McCleary
+    .isOnQuest 95194
+step
+    .goto Dustwallow Marsh,66.21,45.08
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95196 >>Accept Watch Yer Back
+    .target Sully McCleary
+    *Watch Yer Back: needed for quests in Alcaz Prison
+    .isQuestTurnedIn 95194
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin -95263,1 >>Turn in Somber News if you have it
+    .target Sully McCleary
+    .isOnQuest 95263
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95264 >>Accept Shaw Needs To Know
+    .target Sully McCleary
+    *Shaw Needs To Know: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
+    *Only if you have done Somber News (95263)
+    .isQuestTurnedIn 95263
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r again (Watch Yer Back)
+    .complete 95196,1
+    .target Sully McCleary
+    .isOnQuest 95196
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 95196 >>Turn in Watch Yer Back
+    .target Sully McCleary
+    .isOnQuest 95196
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95198 >>Accept The Return of the King?
+    .target Sully McCleary
+    *The Return of the King?: needed for quests in Alcaz Prison
+    .isQuestTurnedIn 95196
+step
+    .goto Dustwallow Marsh,66.34,49.44
+    >>Go to |cRXP_PICK_Theramore Guard|r and do what the quest asks (The Return of the King?)
+    .complete 95198,1
+    .use 269000
+    .target Theramore Guard
+    .isOnQuest 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .turnin 95198 >>Turn in The Return of the King?
+    .target Sully McCleary
+    .isOnQuest 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 95262 >>Accept The Secret Prison
+    .target Sully McCleary
+    *The Secret Prison: keep it, you turn it in when you go to Perfumed Note in Alcaz Prison
+    *The Secret Prison: done inside Alcaz Prison. Pick it up now, finish it with a group
+    .isQuestTurnedIn 95198
+step
+    .goto Dustwallow Marsh,63.45,42.33
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    .accept 96381 >>Accept A Bit of Wet Work
+    .target Sully McCleary
+    *A Bit of Wet Work: done inside Alcaz Prison. Pick it up now, finish it with a group
+    .isQuestTurnedIn 95198
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .turnin -625,1 >>Turn in Cortello's Riddle if you have it
+    .isOnQuest 625
+step
+    .goto Dustwallow Marsh,31.11,66.14
+    >>Click |cRXP_PICK_Musty Scroll|r
+    .accept 626 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to Cortello's Treasure in The Hinterlands
+    *Only if you have done Cortello's Riddle (625, starts in Swamp of Sorrows)
+    .isQuestTurnedIn 625

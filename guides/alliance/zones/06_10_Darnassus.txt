@@ -1,0 +1,147 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 06-10
+<< Alliance
+#name 06-10 Darnassus (A)
+#displayname 6-10 Darnassus
+#next 14-25 Darnassus (A)
+
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
+    .accept 98067 >>Accept Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    .turnin -2518,1 >>Turn in Tears of the Moon if you have it
+    .target Priestess A'moora
+    .isOnQuest 2518
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    .accept 2520 >>Accept Sathrah's Sacrifice
+    .target Priestess A'moora
+    *Only if you have done Tears of the Moon (2518, starts in Darnassus)
+    .isQuestTurnedIn 2518
+step
+    .goto Darnassus,28.94,45.80
+    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
+    .turnin -98391,1 >>Turn in The Sisterhood of Elune if you have it
+    .accept 2519 >>Accept The Temple of the Moon
+    .target Sister Aquinne
+step
+    .goto Darnassus,41.04,43.55
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete 98067,2
+    .use 279378
+step
+    .goto Darnassus,38.18,21.64
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .turnin -923,1 >>Turn in Tumors if you have it
+    .target Rellian Greenspyre
+    .isOnQuest 923
+step
+    .goto Darnassus,38.18,21.64
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .accept 2498 >>Accept Return to Denalan
+    .target Rellian Greenspyre
+    *Only if you have done Tumors (923, starts in Darnassus)
+    .isQuestTurnedIn 923
+step
+    .goto Darnassus,33.39,16.77
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete 98067,1
+    .use 279378
+step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    .turnin -935,1 >>Turn in Crown of the Earth if you have it
+    .target Arch Druid Fandral Staghelm
+    .isOnQuest 935
+step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    .accept 98046 >>Accept Crown of the Earth
+    .target Arch Druid Fandral Staghelm
+    *Only if you have done Crown of the Earth (935, starts in Teldrassil)
+    .isQuestTurnedIn 935
+step
+    .goto Darnassus,66.46,15.35
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete 98067,3
+    .use 279378
+step
+    .goto Darnassus,89.14,34.76
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete 98067,4
+    .use 279378
+step
+    .goto Darnassus,40.35,88.68
+    >>Talk to |cRXP_FRIENDLY_Lariia|r
+    .turnin 98046 >>Turn in Crown of the Earth
+    .target Lariia
+    .isOnQuest 98046
+step
+    .goto Darnassus,40.35,88.68
+    >>Talk to |cRXP_FRIENDLY_Lariia|r
+    .accept 98065 >>Accept Crown of the Earth
+    .target Lariia
+    .isQuestTurnedIn 98046
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
+    .turnin 98067 >>Turn in Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+step
+    .goto Darnassus,39.18,85.59
+    >>Go to |cRXP_PICK_Temple of the Moon Fountain|r and do what the quest asks (Sathrah's Sacrifice)
+    .complete 2520,1
+    .use 8155
+    .isOnQuest 2520
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    .turnin 2520 >>Turn in Sathrah's Sacrifice
+    .target Priestess A'moora
+    .isOnQuest 2520
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    .turnin 2519 >>Turn in The Temple of the Moon
+    .target Priestess A'moora
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin 98065 >>Turn in Crown of the Earth
+    .target Tyrande Whisperwind
+    .isOnQuest 98065
+step
+    .goto Darnassus,39.10,81.59,0
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
+    .turnin -2972,1 >>Turn in Doling Justice if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 1081,2972
+step << NightElf
+    .goto Darnassus,70.68,45.38
+    >>Talk to |cRXP_FRIENDLY_Mydrannul|r
+    .accept 6344 >>Accept Nessa Shadowsong << NightElf
+    .target Mydrannul
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    .turnin 2498 >>Turn in Return to Denalan
+    .target Denalan
+    .isOnQuest 2498
+step << NightElf
+    .goto Teldrassil,56.26,92.44
+    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
+    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
+    .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
+    .target Nessa Shadowsong

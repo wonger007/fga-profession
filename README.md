@@ -69,11 +69,11 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
 
 ### Zone leveling and dungeon quests
 
-- **Forever Zone Leveling** has one guide for each zone and capital where your faction has at least five quests. It picks up quests together, does objectives that are close together in one go, and turns in together. Higher-level quests wait behind a level check instead of sending you out too early.
+- **Forever Zone Leveling** covers each zone and capital where your faction has at least five quests, in guides of about five levels: Westfall is 9-10, 11-15 and 16-20. All zones are cut at the same levels, so at level 11 you can take any 11-15 guide, and the menu groups them that way. Each quest is in one guide only. Levels with few quests are joined, so a guide can span more. Each guide picks up quests together, does objectives that are close together in one go, and turns in together. Higher-level quests wait behind a level check instead of sending you out too early.
 - **Forever Dungeon Quests** has one guide per dungeon with all its quests and every quest you must do first, wherever it starts. It collects everything before you go in, so you only go back when a quest is unlocked by finishing another one. In the zone guides, a note marks each quest that a dungeon needs.
 - **Forever Dungeon Prerequisites** has one guide per dungeon that gets you ready and stops at the door: every quest you can pick up beforehand is in your log, and objectives outside the instance are done. Its last step lists the quests you should have, the ones you get inside and the ones that open after a visit. Dungeons whose quests all start inside have none (The Hall of Thanes for the Horde, Ruins of Lordaeron for the Alliance).
 
-A zone guide stays in its zone where it can: its first step lists quests to bring from elsewhere, and quests that end elsewhere say who takes them. You turn those in when you get there. Steps for quests you didn't pick up skip themselves.
+A zone guide stays in its zone where it can: its first step lists quests to bring from elsewhere, and quests that end elsewhere say who takes them. You turn those in when you get there. Steps for quests you didn't pick up skip themselves, and so do quests that follow one from an earlier guide of the zone you haven't done; a note names that guide.
 
 Not included: class, profession, reputation, repeatable and battleground quests, raids, the level 60 class set chain (RestedXP has its own guides for it), the rewards for ten and more library books (see the library book guides), and quests nobody has recorded in WoW: Forever yet. Class quests that need a dungeon are in that dungeon's guide. Deadwind Pass and Darkspear Islands have no quests left after that, so they have no guide.
 

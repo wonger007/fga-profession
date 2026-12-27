@@ -1,0 +1,116 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 16-20
+<< Alliance
+#name 16-20 Westfall (A)
+#displayname 16-20 Westfall
+#next 17-20 Duskwood (A)
+
+step
+    .goto Westfall,41.51,66.73,0
+    >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
+    .xp 16
+step
+    .goto Westfall,41.51,66.73,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Oh Brother...: level 17, from Wilder Thistlenettle in Stormwind City
+    *Devils in Westfall: level 18, from Collin Mauren in Stormwind City
+    *The Legend of Stalvan: from Clerk Daltry in Duskwood
+    +On my way
+step
+    .goto Westfall,30.01,86.02
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    .accept 104 >>Accept The Coastal Menace
+    .accept 152 >>Accept The Coast Isn't Clear
+    .target Captain Grayson
+step
+    .goto Westfall,42.22,82.61
+    >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
+    *Oh Brother...: keep it, you turn it in when you go to Wilder Thistlenettle in Stormwind City
+    .complete 167,1
+    .mob Foreman Thistlenettle
+    .isOnQuest 167
+step
+    .goto Westfall,45.40,70.40
+    >>Click |cRXP_PICK_Spellbook|r
+    .accept 78142 >>Accept Bewitchments and Glamours
+step
+    .goto Westfall,45.40,70.40
+    >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Bewitchments and Glamours|r (Bewitchments and Glamours)
+    *Bewitchments and Glamours: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 78142,1
+step
+    .goto Westfall,41.75,59.40
+    >>Kill |cRXP_ENEMY_Dust Devil|r. Loot |cRXP_LOOT_Dust Devil Debris|r (Devils in Westfall)
+    *Devils in Westfall: keep it, you turn it in when you go to Collin Mauren in Stormwind City
+    .complete 1076,1
+    .mob Dust Devil
+    .isOnQuest 1076
+step
+    .goto Westfall,52.70,53.80
+    >>Click |cRXP_PICK_Gnomish Tome|r
+    .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
+step
+    .goto Westfall,52.70,53.80
+    >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)
+    *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79093,1
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .accept 166 >>Accept The Defias Brotherhood
+    .target Gryan Stoutmantle
+    *The Defias Brotherhood: done inside The Deadmines. Pick it up now, finish it with a group
+    *Only if you have done The Defias Brotherhood (155, in the 11-15 guide)
+    .isQuestTurnedIn 155
+step
+    .goto Westfall,44.47,8.75
+    >>Kill |cRXP_ENEMY_Murloc Coastrunner|r (The Coast Isn't Clear)
+    .complete 152,1
+    .mob Murloc Coastrunner
+step
+    .goto Westfall,28.44,32.85
+    >>Kill |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
+    .complete 152,2
+    .mob Murloc Warrior
+step
+    .goto Westfall,37.41,50.70
+    >>Click |cRXP_PICK_Burned-Out Remains|r
+    .accept 79008 >>Accept ... and that note you found
+    *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in The Barrens
+step
+    .goto Westfall,26.77,72.12
+    >>Kill |cRXP_ENEMY_Murloc Tidehunter|r (The Coast Isn't Clear)
+    >>Kill |cRXP_ENEMY_Murloc Oracle|r (The Coast Isn't Clear)
+    .complete 152,3
+    .complete 152,4
+    .mob Murloc Tidehunter
+    .mob Murloc Oracle
+step
+    .goto Westfall,29.27,75.95
+    >>Kill |cRXP_ENEMY_Old Murk-Eye|r. Loot |cRXP_LOOT_Scale of Old Murk-Eye|r (The Coastal Menace)
+    .complete 104,1
+    .mob Old Murk-Eye
+step
+    .goto Westfall,30.01,86.02
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    .turnin 104 >>Turn in The Coastal Menace
+    .turnin 152 >>Turn in The Coast Isn't Clear
+    .target Captain Grayson
+step
+    .goto Westfall,41.51,66.73,0
+    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
+    .xp 25
+step
+    .goto Westfall,41.51,66.73
+    >>Click |cRXP_PICK_Old Footlocker|r
+    .turnin -67,1 >>Turn in The Legend of Stalvan if you have it
+    .isOnQuest 67
+step
+    .goto Westfall,41.51,66.73
+    >>Click |cRXP_PICK_Old Footlocker|r
+    .accept 68 >>Accept The Legend of Stalvan
+    *The Legend of Stalvan: keep it, you turn it in when you go to Clerk Daltry in Duskwood
+    *Only if you have done The Legend of Stalvan (67, starts in Duskwood)
+    .isQuestTurnedIn 67

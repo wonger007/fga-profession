@@ -1,0 +1,113 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 36-40
+<< Horde
+#name 36-40 Tanaris (H)
+#displayname 36-40 Tanaris
+#next 41-45 Tanaris (H)
+
+step
+    .goto Tanaris,50.96,27.24,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Shipping and Handling: from Friz Frazzlespark in Riverglades
+    *Safety First: from Razzeric in Thousand Needles
+    +On my way
+step
+    .goto Tanaris,67.60,23.15
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Steamfizzle|r
+    .turnin -95296,1 >>Turn in Shipping and Handling if you have it
+    .target Wharfmaster Steamfizzle
+    .isOnQuest 95296
+step
+    .goto Tanaris,67.60,23.15
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Steamfizzle|r
+    .accept 95383 >>Accept Shipping and Handling
+    .target Wharfmaster Steamfizzle
+    *Only if you have done Shipping and Handling (95296, starts in Riverglades)
+    .isQuestTurnedIn 95296
+step
+    .goto Tanaris,67.35,23.98
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    .turnin 95383 >>Turn in Shipping and Handling
+    .target Tazzik
+    .isOnQuest 95383
+step
+    .goto Tanaris,67.35,23.98
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    .accept 95312 >>Accept Coming to Collect
+    .target Tazzik
+    .isQuestTurnedIn 95383
+step
+    .goto Tanaris,52.51,27.91
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Fizzgrimble|r
+    .accept 95144 >>Accept Overseas Delivery
+    .target Innkeeper Fizzgrimble
+    *Overseas Delivery: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
+step
+    .goto Tanaris,51.66,27.83
+    >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r
+    .turnin 95312 >>Turn in Coming to Collect
+    .target Fizbuz Mithril
+    .isOnQuest 95312
+step
+    .goto Tanaris,51.66,27.83
+    >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r
+    .accept 95321 >>Accept Tazzik's Dues
+    .target Fizbuz Mithril
+    .isQuestTurnedIn 95312
+step
+    .goto Tanaris,50.96,27.24
+    >>Talk to |cRXP_FRIENDLY_Shreev|r
+    .turnin -1188,1 >>Turn in Safety First if you have it
+    .target Shreev
+    .isOnQuest 1188
+step
+    .goto Tanaris,50.96,27.24
+    >>Talk to |cRXP_FRIENDLY_Shreev|r
+    .accept 1189 >>Accept Safety First
+    .target Shreev
+    *Safety First: keep it, you turn it in when you go to Razzeric in Thousand Needles
+    *Only if you have done Safety First (1188, starts in Thousand Needles)
+    .isQuestTurnedIn 1188
+step
+    .goto Tanaris,67.35,23.98
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r or do what the quest asks there (Tazzik's Dues)
+    .complete 95321,1
+    .target Tazzik
+    .isOnQuest 95321
+step
+    .goto Tanaris,67.35,23.98
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    .turnin 95321 >>Turn in Tazzik's Dues
+    .target Tazzik
+    .isOnQuest 95321
+step
+    .goto Tanaris,67.35,23.98
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    .accept 95472 >>Accept Consolation Prize
+    .target Tazzik
+    *Consolation Prize: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
+    .isQuestTurnedIn 95321
+step
+    .goto Tanaris,52.46,28.51,0
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .accept 1690 >>Accept Wastewander Justice
+    .target Chief Engineer Bilgewhizzle
+step
+    .goto Tanaris,63.76,31.40
+    >>Kill |cRXP_ENEMY_Wastewander Thief|r (Wastewander Justice)
+    >>Kill |cRXP_ENEMY_Wastewander Bandit|r (Wastewander Justice)
+    .complete 1690,2
+    .complete 1690,1
+    .mob Wastewander Thief
+    .mob Wastewander Bandit
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .turnin 1690 >>Turn in Wastewander Justice
+    .target Chief Engineer Bilgewhizzle

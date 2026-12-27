@@ -1,0 +1,72 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 36-40
+<< Alliance
+#name 36-45 Stormwind City (A)
+#displayname 36-45 Stormwind City
+#next 42-45 Searing Gorge (A)
+
+step
+    .goto Stormwind City,51.80,74.24,0
+    >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
+    .xp 36
+step
+    .goto Stormwind City,51.80,74.24
+    >>Talk to |cRXP_FRIENDLY_Mazen Mac'Nadir|r
+    .accept 1363 >>Accept Mazen's Behest (level 37)
+    .target Mazen Mac'Nadir
+step
+    .goto Stormwind City,51.40,73.81
+    >>Talk to |cRXP_FRIENDLY_Acolyte Dellis|r
+    .turnin 1363 >>Turn in Mazen's Behest
+    .target Acolyte Dellis
+step
+    .goto Stormwind City,52.62,43.18
+    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r
+    .accept 6141 >>Accept Brother Anton
+    .target Brother Crowley
+    *Brother Anton: keep it, you turn it in when you go to Brother Anton in Desolace
+step
+    .goto Stormwind City,50.31,45.47
+    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
+    .turnin -293,1 >>Turn in Cleansing the Eye if you have it
+    .target Archbishop Benedictus
+    .isOnQuest 293
+step
+    .goto Stormwind City,50.31,45.47,0
+    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
+step
+    .goto Stormwind City,50.31,45.47
+    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
+    .accept 3636 >>Accept Bring the Light
+    .target Archbishop Benedictus
+    *Bring the Light: done inside Razorfen Downs. Pick it up now, finish it with a group
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .turnin -1448,1 >>Turn in In Search of The Temple if you have it
+    .target Brohann Caskbelly
+    .isOnQuest 1448
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .accept 1449 >>Accept To The Hinterlands
+    .target Brohann Caskbelly
+    *To The Hinterlands: keep it, you turn it in when you go to Falstad Wildhammer in The Hinterlands
+    *To The Hinterlands: needed for quests in The Temple of Atal'Hakkar
+    *Only if you have done In Search of The Temple (1448, starts in Stormwind City)
+    .isQuestTurnedIn 1448
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .turnin -1469,1 >>Turn in Rhapsody's Tale if you have it
+    .target Brohann Caskbelly
+    .isOnQuest 1469
+step
+    .goto Stormwind City,48.71,87.62
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    .accept 1477 >>Accept Vital Supplies (level 40)
+    .target High Sorcerer Andromath
+    *Vital Supplies: keep it, you turn it in when you go to Watchmaster Sorigal in Duskwood

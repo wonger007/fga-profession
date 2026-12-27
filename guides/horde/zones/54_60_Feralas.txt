@@ -1,0 +1,79 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 51-55
+<< Horde
+#name 54-60 Feralas (H)
+#displayname 54-60 Feralas
+#next 56-60 Silithus (H)
+
+step
+    .goto Feralas,76.91,37.35,0
+    >>|cRXP_WARN_The quests in this guide are for level 54 and up. If you're lower, do another zone of your level first|r
+    .xp 54
+step
+    .goto Feralas,76.91,37.35
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
+    .target Azj'Tordin
+    *Pusillin and the Elder Azj'Tordin: done inside Dire Maul. Pick it up now, finish it with a group
+step
+    .goto Feralas,76.18,43.83
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    .turnin -7492,1 >>Turn in Camp Mojache if you have it
+    .accept 7489 >>Accept Lethtendris's Web
+    .target Talo Thornhoof
+    *Lethtendris's Web: done inside Dire Maul. Pick it up now, finish it with a group
+step
+    .goto Feralas,74.40,44.00
+    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r
+    .accept 7481 >>Accept Elven Legends
+    .target Sage Korolusk
+    *Elven Legends: done inside Dire Maul. Pick it up now, finish it with a group
+step
+    .goto Feralas,62.99,30.93
+    >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help) until you get |cRXP_LOOT_Mushgog's Crown of Thorns|r, then use it to start the quest
+    .mob Mushgog
+    .collect 277558,1,99234
+    .use 277558
+    .accept 99234 >>Accept Brawl at the Maul (level 55)
+step
+    .goto Feralas,63.03,29.45
+    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help) until you get |cRXP_LOOT_Razza's Heart|r, then use it to start the quest
+    .mob The Razza
+    .collect 277556,1,97270
+    .use 277556
+    .accept 97270 >>Accept Brawl at the Maul (level 55)
+step
+    .goto Feralas,62.80,28.58
+    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help) until you get |cRXP_LOOT_Skarr's Broken Gauntlet|r, then use it to start the quest
+    .mob Skarr the Unbreakable
+    .collect 277557,1,99233
+    .use 277557
+    .accept 99233 >>Accept Brawl at the Maul (level 55)
+step
+    .goto Feralas,61.96,30.13
+    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
+    .turnin 97270 >>Turn in Brawl at the Maul
+    .turnin 99233 >>Turn in Brawl at the Maul
+    .turnin 99234 >>Turn in Brawl at the Maul
+    .accept 97271 >>Accept Maul or Nothing! (level 55)
+    .target Griniblix the Spectator
+step
+    .goto Feralas,62.99,30.93
+    >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help). Loot |cRXP_LOOT_Mushgog's Crown of Thorns|r (Maul or Nothing!)
+    >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help). Loot |cRXP_LOOT_Razza's Heart|r (Maul or Nothing!)
+    .complete 97271,1
+    .complete 97271,2
+    .mob Mushgog
+    .mob The Razza
+step
+    .goto Feralas,62.80,28.58
+    >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help). Loot |cRXP_LOOT_Skarr's Broken Gauntlet|r (Maul or Nothing!)
+    .complete 97271,3
+    .mob Skarr the Unbreakable
+step
+    .goto Feralas,61.96,30.13
+    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
+    .turnin 97271 >>Turn in Maul or Nothing!
+    .target Griniblix the Spectator

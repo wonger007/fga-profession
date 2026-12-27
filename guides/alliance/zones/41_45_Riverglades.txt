@@ -1,0 +1,389 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 41-45
+<< Alliance
+#name 41-45 Riverglades (A)
+#displayname 41-45 Riverglades
+#next 47-50 Un'Goro Crater (A)
+
+step
+    .goto 2548,66.67,81.01,0
+    >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .accept 95122 >>Accept Unchecked Expansion
+    .target Wharfmaster Whizzbuzz
+    *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
+    .isQuestTurnedIn 95119
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .accept 95123 >>Accept A Blast Ye Scurvy Dogs!
+    .target Wharfmaster Whizzbuzz
+    *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
+    .isQuestTurnedIn 95119
+step
+    .goto 2548,78.74,35.67
+    >>Kill |cRXP_ENEMY_Eastsea Bombardier|r (Unchecked Expansion)
+    .complete 95122,2
+    .mob Eastsea Bombardier
+    .isOnQuest 95122
+step
+    .goto 2548,78.24,34.79
+    >>Open |cRXP_PICK_Powder Keg|r. Loot |cRXP_LOOT_Eastsea Powder Keg|r (A Blast Ye Scurvy Dogs!)
+    .complete 95123,1
+    .isOnQuest 95123
+step
+    .goto 2548,78.74,33.16
+    >>Kill |cRXP_ENEMY_Eastsea Raider|r (Unchecked Expansion)
+    .complete 95122,1
+    .mob Eastsea Raider
+    .isOnQuest 95122
+step
+    .goto 2548,68.50,12.85
+    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
+    .accept 96126 >>Accept An Ogre's Captive
+    .target Dunston Willis
+    *Only if you have done In Need of Relief (96125, in the 36-40 guide)
+    .isQuestTurnedIn 96125
+step
+    .goto 2548,67.18,18.65
+    >>Kill |cRXP_ENEMY_Gronok the Butcher|r. Loot |cRXP_LOOT_Gronok's Key|r (An Ogre's Captive)
+    .complete 96126,1
+    .mob Gronok the Butcher
+    .isOnQuest 96126
+step
+    .goto 2548,68.50,12.85
+    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
+    .turnin 96126 >>Turn in An Ogre's Captive
+    .target Dunston Willis
+    .isOnQuest 96126
+step
+    .goto 2548,68.50,12.85
+    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
+    .accept 94927 >>Accept Dunston Checks Out
+    .target Dunston Willis
+    .isQuestTurnedIn 96126
+step
+    .goto 2548,66.96,29.74
+    >>Pedestal examined (Dunston Checks Out)
+    .complete 94927,1
+    .isOnQuest 94927
+step
+    .goto 2548,70.31,31.68
+    >>Kill |cRXP_ENEMY_Komuk|r (elite, bring help) until you get |cRXP_LOOT_Komuk's Warmaul|r, then use it to start the quest
+    .mob Komuk
+    .collect 266889,1,94926
+    .use 266889
+    .accept 94926 >>Accept Drop the Hammer
+step
+    .goto 2548,79.45,52.71,0
+    >>You already carry |cRXP_LOOT_Komuk's Warmaul|r (Drop the Hammer)
+    .complete 94926,1
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .turnin 95122 >>Turn in Unchecked Expansion
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 95122
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .turnin 95123 >>Turn in A Blast Ye Scurvy Dogs!
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 95123
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .accept 95124 >>Accept Admiral Lamora
+    .target Wharfmaster Whizzbuzz
+    .isQuestTurnedIn 95123
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .accept 95165 >>Accept See Ya, Scallywags!
+    .target Wharfmaster Whizzbuzz
+    .isQuestTurnedIn 95123
+step
+    .goto 2548,90.87,39.35
+    >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
+    .complete 95165,3
+    .use 268505
+    .isOnQuest 95165
+step
+    .goto 2548,90.60,30.32
+    >>Kill |cRXP_ENEMY_Admiral Lamora|r (Admiral Lamora)
+    +Admiral Lamora: part 1 done
+    .mob Admiral Lamora
+    .isOnQuest 95124
+step
+    .goto 2548,90.63,29.45
+    >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
+    .complete 95165,2
+    .use 268505
+    .isOnQuest 95165
+step
+    .goto 2548,90.54,29.20
+    >>Open |cRXP_PICK_Admiral's Treasure Chest|r. Loot |cRXP_LOOT_Lamora's Loot|r (Admiral Lamora)
+    .complete 95124,1
+    .complete 95124,2
+    .isOnQuest 95124
+step
+    .goto 2548,88.27,25.77
+    >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
+    .complete 95165,1
+    .use 268505
+    .isOnQuest 95165
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .turnin 95124 >>Turn in Admiral Lamora
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 95124
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .turnin 95165 >>Turn in See Ya, Scallywags!
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 95165
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94907 >>Accept A Small Favor
+    .target Ashe Amberhall
+    *A Small Favor: needed for quests in Krol'dok Stronghold
+    *Only if you have done Curious Trinkets (94881, in the 36-40 guide)
+    .isQuestTurnedIn 94881
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94886 >>Accept The Western Front
+    .target Demar Brant
+    *The Western Front: needed for quests in Krol'dok Stronghold
+    *Only if you have done Scraps of Knowledge (94879, in the 36-40 guide)
+    .isQuestTurnedIn 94879
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94887 >>Accept Saving Marshal Ryan
+    .target Demar Brant
+    *Only if you have done Field Marshal's Log (94885, in the 36-40 guide)
+    .isQuestTurnedIn 94885
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .turnin 94926 >>Turn in Drop the Hammer
+    .target Demar Brant
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
+    .turnin 94927 >>Turn in Dunston Checks Out
+    .target Watcher Cornelius
+    .isOnQuest 94927
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94886 >>Turn in The Western Front
+    .target Sergeant Riftan
+    .isOnQuest 94886
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94888 >>Accept No Soldier Left Behind
+    .target Sergeant Riftan
+    *No Soldier Left Behind: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94886
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94889 >>Accept Carving a Path
+    .target Sergeant Riftan
+    *Carving a Path: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94886
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 96015 >>Accept A Miner Problem
+    .target Sergeant Riftan
+    .isQuestTurnedIn 94886
+step
+    .goto 2548,28.58,44.24
+    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    .complete 94889,3
+    .complete 94889,2
+    .mob Twilight Champion
+    .mob Twilight Corrupter
+    .isOnQuest 94889
+step
+    .goto 2548,26.15,40.80
+    >>Talk to |cRXP_FRIENDLY_Marshal Ryan|r or do what the quest asks there (Saving Marshal Ryan)
+    .complete 94887,1
+    .use 267256
+    .target Marshal Ryan
+    .isOnQuest 94887
+step
+    .goto 2548,26.15,40.80
+    >>Talk to |cRXP_FRIENDLY_Marshal Ryan|r
+    .turnin 94887 >>Turn in Saving Marshal Ryan
+    .target Marshal Ryan
+    .isOnQuest 94887
+step
+    .goto 2548,26.15,40.80
+    >>Talk to |cRXP_FRIENDLY_Marshal Ryan|r
+    .accept 94892 >>Accept Dying Wish
+    .target Marshal Ryan
+    .isQuestTurnedIn 94887
+step
+    .goto 2548,26.47,35.58
+    >>Kill |cRXP_ENEMY_Ogre Miner|r (A Miner Problem)
+    >>Kill |cRXP_ENEMY_Twilight Subjugator|r (A Miner Problem)
+    .complete 96015,1
+    .complete 96015,2
+    .mob Ogre Miner
+    .mob Twilight Subjugator
+    .isOnQuest 96015
+step
+    .goto 2548,28.19,41.51
+    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
+    .complete 94888,1
+    .target Twilight Enforcer
+    .isOnQuest 94888
+step
+    .goto 2548,29.53,43.40
+    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    .complete 94889,1
+    .mob Twilight Fanatic
+    .isOnQuest 94889
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94889 >>Turn in Carving a Path
+    .target Sergeant Riftan
+    .isOnQuest 94889
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94888 >>Turn in No Soldier Left Behind
+    .target Sergeant Riftan
+    .isOnQuest 94888
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94890 >>Accept Bring Me His Head
+    .target Sergeant Riftan
+    *Bring Me His Head: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94888
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 96015 >>Turn in A Miner Problem
+    .target Sergeant Riftan
+    .isOnQuest 96015
+step
+    .goto 2548,26.61,47.77
+    >>Go to |cRXP_PICK_Twilight Thrall|r and do what the quest asks (A Small Favor)
+    .complete 94907,1
+    .use 268646
+    .target Twilight Thrall
+    .isOnQuest 94907
+step
+    .goto 2548,25.95,44.24
+    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    .complete 94890,1
+    .mob Overlord Kilgar
+    .isOnQuest 94890
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin 94890 >>Turn in Bring Me His Head
+    .target Sergeant Riftan
+    .isOnQuest 94890
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94891 >>Accept News to Farholde
+    .target Sergeant Riftan
+    .isQuestTurnedIn 94890
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94983 >>Accept Twilight Mementos
+    .target Sergeant Riftan
+    *Twilight Mementos: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+    .isQuestTurnedIn 94890
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94997 >>Accept Lingering Essence
+    .target Sergeant Riftan
+    *Lingering Essence: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94983
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin 94891 >>Turn in News to Farholde
+    .target Ashe Amberhall
+    .isOnQuest 94891
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin 94907 >>Turn in A Small Favor
+    .target Ashe Amberhall
+    .isOnQuest 94907
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94984 >>Accept Tome of Twilight
+    .target Ashe Amberhall
+    *Tome of Twilight: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+    .isQuestTurnedIn 94907
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin 94997 >>Turn in Lingering Essence
+    .target Ashe Amberhall
+    .isOnQuest 94997
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94998 >>Accept Curios of Curiosity
+    .target Ashe Amberhall
+    *Curios of Curiosity: a quest of Krol'dok Stronghold, done there or close by
+    .isQuestTurnedIn 94997
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .turnin 94892 >>Turn in Dying Wish
+    .target Demar Brant
+    .isOnQuest 94892
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94893 >>Accept Delivering Closure
+    .target Demar Brant
+    *Delivering Closure: keep it, you turn it in when you go to Abigail Lawson in Stormwind City
+    .isQuestTurnedIn 94892
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94982 >>Accept Eye of Mugg
+    .target Demar Brant
+    *Eye of Mugg: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+    .isQuestTurnedIn 94890
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94894 >>Accept The Twilight Threat
+    .target Demar Brant
+    *The Twilight Threat: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
+    .isQuestTurnedIn 94891
+step
+    .goto 2548,66.21,83.36
+    >>Talk to |cRXP_FRIENDLY_Melanie Sable|r
+    .turnin 94998 >>Turn in Curios of Curiosity
+    .target Melanie Sable
+    .isOnQuest 94998

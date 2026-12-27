@@ -1,0 +1,130 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 31-35
+<< Alliance
+#name 31-35 Alterac Mountains (A)
+#displayname 31-35 Alterac Mountains
+#next 37-40 Alterac Mountains (A)
+
+step
+    .goto Alterac Mountains,51.10,40.31,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Syndicate Assassins: level 30, from Magistrate Henry Maleb in Hillsbrad Foothills
+    *Crushridge Bounty: level 33, from Marshal Redpath in Hillsbrad Foothills
+    *Preserving Knowledge: level 35, from Loremaster Dibbs in Hillsbrad Foothills
+    *Magical Analysis: from Baron Revilgaz in Stranglethorn Vale
+    +On my way
+step
+    .goto Alterac Mountains,12.30,56.30
+    >>Talk to |cRXP_FRIENDLY_Denaaris Stargale|r
+    .turnin -94946,1 >>Turn in The Magical City of Dalaran if you have it
+    .target Denaaris Stargale
+    .isOnQuest 94946
+step << Skyborne
+    .goto Alterac Mountains,12.30,56.30
+    >>Talk to |cRXP_FRIENDLY_Denaaris Stargale|r
+    .accept 94947 >>Accept Welcome to Azeroth << Skyborne
+    .target Denaaris Stargale
+step << Skyborne
+    .goto Alterac Mountains,12.04,56.21
+    >>Go to |cRXP_PICK_Skyborne Portal to Stormwind|r and do what the quest asks (Welcome to Azeroth)
+    *Welcome to Azeroth: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
+    .complete 94947,1
+step
+    .goto Alterac Mountains,58.35,66.70
+    >>Kill |cRXP_ENEMY_Syndicate Footpad|r (Syndicate Assassins)
+    >>Kill |cRXP_ENEMY_Syndicate Thief|r (Syndicate Assassins)
+    *Syndicate Assassins: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
+    .complete 505,1
+    .complete 505,2
+    .mob Syndicate Footpad
+    .mob Syndicate Thief
+    .isOnQuest 505
+step
+    .goto Alterac Mountains,58.32,67.92,0
+    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Alterac Mountains,58.32,67.92
+    >>Click |cRXP_PICK_Syndicate Documents|r
+    .accept 510 >>Accept Foreboding Plans
+    .accept 511 >>Accept Encrypted Letter
+    *Encrypted Letter: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
+step
+    .goto Hillsbrad Foothills,48.14,59.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    .turnin 510 >>Turn in Foreboding Plans
+    .accept 512 >>Accept Noble Deaths
+    .target Magistrate Henry Maleb
+step
+    .goto Alterac Mountains,48.40,57.60
+    >>Click |cRXP_PICK_Manual|r
+    .accept 79948 >>Accept Defensive Magics 101
+step
+    .goto Alterac Mountains,48.40,57.60
+    >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Defensive Magics 101|r (Defensive Magics 101)
+    *Defensive Magics 101: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 79948,1
+step
+    .goto Alterac Mountains,61.38,43.36
+    >>Kill |cRXP_ENEMY_Syndicate Spy|r or |cRXP_ENEMY_Syndicate Wizard|r. Loot |cRXP_LOOT_Alterac Signet Ring|r (Noble Deaths)
+    *Noble Deaths: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
+    .complete 512,1
+    .mob Syndicate Spy
+    .mob Syndicate Wizard
+step
+    .goto Alterac Mountains,61.33,43.96
+    >>Kill |cRXP_ENEMY_Syndicate Wizard|r or |cRXP_ENEMY_Argus Shadow Mage|r until you get |cRXP_LOOT_Singed Note|r, then use it to start the quest
+    .mob Syndicate Wizard
+    .mob Argus Shadow Mage
+    .collect 213421,1,95534
+    .use 213421
+    .accept 95534 >>Accept Strahnbrad Mystery
+step
+    .goto Alterac Mountains,60.10,45.58
+    >>Kill |cRXP_ENEMY_Ancient Fire Elemental|r (Strahnbrad Mystery)
+    *Strahnbrad Mystery: keep it, you turn it in when you go to Kundric Zanden in Hillsbrad Foothills
+    .complete 95534,1
+    .mob Ancient Fire Elemental
+step
+    .goto Alterac Mountains,51.10,40.31
+    >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Dirty Knucklebones|r (Crushridge Bounty)
+    *Crushridge Bounty: keep it, you turn it in when you go to Marshal Redpath in Hillsbrad Foothills
+    .complete 500,1
+    .mob Crushridge Ogre
+    .mob Crushridge Brute
+    .isOnQuest 500
+step
+    .goto Alterac Mountains,51.10,40.31
+    >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
+    .complete 540,1
+    .mob Crushridge Ogre
+    .mob Crushridge Brute
+    .isOnQuest 540
+step
+    .goto Alterac Mountains,38.42,46.38
+    >>Open |cRXP_PICK_Weathered Bookcase|r. Loot |cRXP_LOOT_Worn Leather Book|r (Preserving Knowledge)
+    *Preserving Knowledge: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
+    .complete 540,2
+    .isOnQuest 540
+step
+    .goto Alterac Mountains,14.16,59.73
+    >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r
+    .turnin -602,1 >>Turn in Magical Analysis if you have it
+    .target Archmage Ansirem Runeweaver
+    .isOnQuest 602
+step
+    .goto Alterac Mountains,14.16,59.73
+    >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r
+    .accept 603 >>Accept Ansirem's Key (level 32)
+    .target Archmage Ansirem Runeweaver
+    *Ansirem's Key: keep it, you turn it in when you go to Catelyn the Blade in Stranglethorn Vale
+    *Only if you have done Magical Analysis (602, starts in Stranglethorn Vale)
+    .isQuestTurnedIn 602
+step
+    .goto Alterac Mountains,9.51,62.25
+    >>Talk to |cRXP_FRIENDLY_Magus Olvek|r
+    .accept 96800 >>Accept Past Due
+    .target Magus Olvek
+    *Past Due: done inside Scarlet Monastery. Pick it up now, finish it with a group

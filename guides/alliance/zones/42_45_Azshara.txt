@@ -1,0 +1,109 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 41-45
+<< Alliance
+#name 42-45 Azshara (A)
+#displayname 42-45 Azshara
+#next 48-50 Azshara (A)
+
+step
+    .goto Azshara,20.70,62.00
+    >>Click |cRXP_PICK_Book|r
+    .accept 81952 >>Accept Everyday Etiquette
+step
+    .goto Azshara,20.70,62.00
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Everyday Etiquette|r (Everyday Etiquette)
+    *Everyday Etiquette: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete 81952,1
+step
+    .goto Azshara,20.62,61.91,0
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
+    .goto Azshara,20.62,61.91
+    >>Talk to |cRXP_FRIENDLY_Sentinel Keldara Sunblade|r
+    .accept 88857 >>Accept Saving a Sentinel
+    .target Sentinel Keldara Sunblade
+step
+    .goto Azshara,12.60,77.36
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    .accept 89001 >>Accept Home on the Range
+    .target Berdun Cliffbrew
+step
+    .goto Azshara,11.81,78.36
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    .turnin 88857 >>Turn in Saving a Sentinel
+    .turnin -98096,1 >>Turn in Sisters In Duty if you have it
+    .accept 88807 >>Accept Slay the Spitelash
+    .target Commander Truesong
+step
+    .goto Azshara,11.37,78.17
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r
+    .accept 5535 >>Accept Spiritual Unrest
+    .accept 5536 >>Accept A Land Filled with Hatred
+    .target Loh'atu
+step
+    .goto Azshara,17.28,68.55
+    >>Kill |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    .complete 5535,2
+    .mob Highborne Lichling
+step
+    .goto Azshara,20.27,62.23
+    >>Kill |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
+    >>Kill |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
+    >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
+    .complete 5536,2
+    .complete 5536,1
+    .complete 5536,3
+    .mob Haldarr Trickster
+    .mob Haldarr Satyr
+    .mob Haldarr Felsworn
+step
+    .goto Azshara,21.78,55.20
+    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
+    .complete 89001,1
+    .mob Mosshoof Runner
+step
+    .goto Azshara,26.37,56.12
+    >>Kill |cRXP_ENEMY_Spitelash Screamer|r (Slay the Spitelash)
+    .complete 88807,2
+    .mob Spitelash Screamer
+step
+    .goto Azshara,30.99,55.09
+    >>Kill |cRXP_ENEMY_Spitelash Warrior|r (Slay the Spitelash)
+    .complete 88807,1
+    .mob Spitelash Warrior
+step
+    .goto Azshara,17.27,70.71
+    >>Kill |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
+    .complete 5535,1
+    .mob Highborne Apparition
+step
+    .goto Azshara,12.60,77.36
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    .turnin 89001 >>Turn in Home on the Range
+    .accept 89013 >>Accept Gettin' Buzzed
+    .target Berdun Cliffbrew
+step
+    .goto Azshara,18.43,56.45
+    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
+    .complete 89013,1
+    .use 238501
+    .mob Honey Wasp
+step
+    .goto Azshara,12.60,77.36
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    .turnin 89013 >>Turn in Gettin' Buzzed
+    .target Berdun Cliffbrew
+step
+    .goto Azshara,11.81,78.36
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    .turnin 88807 >>Turn in Slay the Spitelash
+    .target Commander Truesong
+step
+    .goto Azshara,11.37,78.17
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r
+    .turnin 5535 >>Turn in Spiritual Unrest
+    .turnin 5536 >>Turn in A Land Filled with Hatred
+    .target Loh'atu

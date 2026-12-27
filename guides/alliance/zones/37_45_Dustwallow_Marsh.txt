@@ -1,0 +1,168 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 36-40
+<< Alliance
+#name 37-45 Dustwallow Marsh (A)
+#displayname 37-45 Dustwallow Marsh
+#next 48-50 Dustwallow Marsh (A)
+
+step
+    .goto Dustwallow Marsh,29.83,48.24,0
+    >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
+    .xp 37
+step
+    .goto Dustwallow Marsh,29.83,48.24,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *James Hyal: from Vincent Hyal in Wetlands
+    +On my way
+step
+    .goto Dustwallow Marsh,67.88,48.24
+    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r
+    .turnin -1302,1 >>Turn in James Hyal if you have it
+    .target Clerk Lendry
+    .isOnQuest 1302
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .accept 1258 >>Accept ... and Bugs
+    .target Morgan Stern
+    *Only if you have done Mudrock Soup and Bugs (1204, in the 32-35 guide)
+    .isQuestTurnedIn 1204
+step
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .accept 98233 >>Accept Sword in the Slime
+    .target Guard Jameson
+step
+    .goto Dustwallow Marsh,29.83,48.24
+    >>Click |cRXP_PICK_Theramore Guard Badge|r
+    .accept 1252 >>Accept Lieutenant Paval Reethe
+    *Only if you have done James Hyal (1302, starts in Wetlands)
+    .isQuestTurnedIn 1302,1282
+step
+    .goto Swamp of Sorrows,91.20,89.80
+    >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
+    .complete 1258,1
+    .mob Monstrous Crawler
+    .mob Silt Crawler
+    .isOnQuest 1258
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1252 >>Turn in Lieutenant Paval Reethe
+    .target Captain Garran Vimes
+    .isOnQuest 1252
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .accept 1259 >>Accept Lieutenant Paval Reethe
+    .target Captain Garran Vimes
+    .isQuestTurnedIn 1252
+step
+    .goto Dustwallow Marsh,68.05,48.11
+    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r
+    .turnin 1259 >>Turn in Lieutenant Paval Reethe
+    .target Adjutant Tesoran
+    .isOnQuest 1259
+step
+    .goto Dustwallow Marsh,68.05,48.11
+    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r
+    .accept 1285 >>Accept Daelin's Men
+    .target Adjutant Tesoran
+    .isQuestTurnedIn 1259
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1285 >>Turn in Daelin's Men
+    .target Captain Garran Vimes
+    .isOnQuest 1285
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .accept 1286 >>Accept The Deserters
+    .target Captain Garran Vimes
+    .isQuestTurnedIn 1285
+step
+    .goto Dustwallow Marsh,51.81,54.62
+    >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
+    .complete 98233,1
+    .mob Corrosive Swamp Ooze
+step
+    .goto Dustwallow Marsh,36.09,54.31
+    >>Talk to |cRXP_FRIENDLY_Balos Jacken|r
+    .turnin 1286 >>Turn in The Deserters
+    .target Balos Jacken
+    .isOnQuest 1286
+step
+    .goto Dustwallow Marsh,36.09,54.31
+    >>Talk to |cRXP_FRIENDLY_Balos Jacken|r
+    .accept 1287 >>Accept The Deserters
+    .target Balos Jacken
+    .isQuestTurnedIn 1286
+step
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .turnin 98233 >>Turn in Sword in the Slime
+    .target Guard Jameson
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
+    .turnin 1258 >>Turn in ... and Bugs
+    .target Morgan Stern
+    .isOnQuest 1258
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1287 >>Turn in The Deserters
+    .target Captain Garran Vimes
+    .isOnQuest 1287
+step
+    .goto Dustwallow Marsh,46.06,57.09,0
+    >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
+    .turnin -2861,1 >>Turn in Tabetha's Task if you have it
+    .accept 2846 >>Accept Tiara of the Deep
+    .target Tabetha
+    *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
+step
+    .goto Dustwallow Marsh,40.97,75.68
+    >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
+    .accept 98231 >>Accept Active Ingredient
+    .target Gizzix Grimegurgle
+step
+    .goto Dustwallow Marsh,41.01,75.73
+    >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
+    .accept 98205 >>Accept Whelps are the Worst!
+    .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
+    .target Drazzit Dripvalve
+step
+    .goto Dustwallow Marsh,43.17,76.10
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    .complete 98215,1
+step
+    .goto Dustwallow Marsh,45.90,76.97
+    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
+    .complete 98231,1
+step
+    .goto Dustwallow Marsh,44.80,79.00
+    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    .complete 98205,2
+    .complete 98205,1
+    .mob Searing Whelp
+    .mob Searing Hatchling
+step
+    .goto Dustwallow Marsh,41.01,75.73
+    >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
+    .turnin 98215 >>Turn in Dragon Scales, Post Burnt Tails
+    .turnin 98205 >>Turn in Whelps are the Worst!
+    .target Drazzit Dripvalve
+step
+    .goto Dustwallow Marsh,40.97,75.68
+    >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
+    .turnin 98231 >>Turn in Active Ingredient
+    .target Gizzix Grimegurgle

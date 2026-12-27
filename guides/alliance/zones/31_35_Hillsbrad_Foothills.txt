@@ -1,0 +1,108 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 31-35
+<< Alliance
+#name 31-35 Hillsbrad Foothills (A)
+#displayname 31-35 Hillsbrad Foothills
+#next 37-40 Hillsbrad Foothills (A)
+
+step
+    .goto Hillsbrad Foothills,50.57,57.09,0
+    >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Hillsbrad Foothills,50.57,57.09,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Encrypted Letter: from Syndicate Documents in Alterac Mountains
+    +On my way
+step
+    .goto Hillsbrad Foothills,52.42,55.96
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    .accept 564 >>Accept Costly Menace
+    .target Darren Malvew
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .turnin -511,1 >>Turn in Encrypted Letter if you have it
+    .target Loremaster Dibbs
+    .isOnQuest 511
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 514 >>Accept Letter to Stormpike
+    .target Loremaster Dibbs
+    *Letter to Stormpike: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+    *Only if you have done Encrypted Letter (511, starts in Alterac Mountains)
+    .isQuestTurnedIn 511
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .turnin -538,1 >>Turn in Southshore if you have it
+    .turnin -540,1 >>Turn in Preserving Knowledge if you have it
+    .target Loremaster Dibbs
+    .isOnQuest 538,540
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 542 >>Accept Return to Milton
+    .target Loremaster Dibbs
+    *Return to Milton: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
+    *Only if you have done Preserving Knowledge (540, starts in Hillsbrad Foothills)
+    .isQuestTurnedIn 540
+step
+    .goto Hillsbrad Foothills,50.06,57.91
+    >>Kill |cRXP_ENEMY_Shadowy Assassin|r until you get |cRXP_LOOT_Assassin's Contract|r, then use it to start the quest
+    .mob Shadowy Assassin
+    .collect 3668,1,522
+    .use 3668
+    .accept 522 >>Accept Assassin's Contract
+step
+    .goto Hillsbrad Foothills,48.14,59.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    .turnin 522 >>Turn in Assassin's Contract
+    .turnin -510,1 >>Turn in Foreboding Plans if you have it
+    .turnin -525,1 >>Turn in Further Mysteries if you have it
+    .target Magistrate Henry Maleb
+step
+    .goto Hillsbrad Foothills,49.43,55.53
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    .accept 565 >>Accept Bartolo's Yeti Fur Cloak
+    .target Bartolo Ginsetti
+step
+    .goto Hillsbrad Foothills,48.94,55.03,0
+    >>Bring |cRXP_LOOT_Hillman's Cloak|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
+    >>Bring |cRXP_LOOT_Bolt of Woolen Cloth|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
+    .complete 565,3
+    .complete 565,1
+step
+    .goto Hillsbrad Foothills,48.94,55.03
+    >>Buy |cRXP_LOOT_Fine Thread|r from |cRXP_FRIENDLY_Micha Yance|r (Bartolo's Yeti Fur Cloak)
+    .complete 565,2
+    .target Micha Yance
+step
+    .goto Hillsbrad Foothills,38.80,24.62
+    >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
+    .complete 564,1
+    .mob Mountain Lion
+step
+    .goto Alterac Mountains,37.12,90.07
+    >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
+    .complete 564,2
+    .mob Hulking Mountain Lion
+step
+    .goto Hillsbrad Foothills,44.55,29.36
+    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
+    .complete 565,4
+    .mob Cave Yeti
+    .mob Ferocious Yeti
+step
+    .goto Hillsbrad Foothills,49.43,55.53
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
+    .target Bartolo Ginsetti
+step
+    .goto Hillsbrad Foothills,52.42,55.96
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    .turnin 564 >>Turn in Costly Menace
+    .target Darren Malvew

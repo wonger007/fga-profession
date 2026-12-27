@@ -1,0 +1,221 @@
+#forever
+#version 1
+#group Forever Zone Leveling
+#subgroup Level 11-15
+<< Alliance
+#name 12-15 Redridge Mountains (A)
+#displayname 12-15 Redridge Mountains
+#next 17-20 Redridge Mountains (A)
+
+step
+    .goto Redridge Mountains,17.59,43.84,0
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Messenger to Stormwind: from General Marcus Jonathan in Stormwind City
+    *The Defias Brotherhood: from Gryan Stoutmantle in Westfall
+    *Return to Verner: from Smith Argus in Elwynn Forest
+    +On my way
+step
+    .goto Redridge Mountains,21.39,43.96
+    >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
+    .accept 116 >>Accept Dry Times
+    .target Barkeep Daniels
+step
+    .goto Redridge Mountains,21.53,44.30
+    >>Talk to |cRXP_FRIENDLY_Darcy|r
+    .accept 129 >>Accept A Free Lunch
+    .target Darcy
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    .turnin -121,1 >>Turn in Messenger to Stormwind if you have it
+    .accept 120 >>Accept Messenger to Stormwind (level 14)
+    .target Magistrate Solomon
+    *Messenger to Stormwind: keep it, you turn it in when you go to General Marcus Jonathan in Stormwind City
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    .accept 143 >>Accept Messenger to Westfall (level 14)
+    .target Magistrate Solomon
+    *Messenger to Westfall: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+    *Only if you have done Messenger to Stormwind (121, starts in Stormwind City)
+    .isQuestTurnedIn 121
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    .turnin -144,1 >>Turn in Messenger to Westfall if you have it
+    .target Magistrate Solomon
+    .isOnQuest 144
+step
+    .goto Redridge Mountains,25.88,47.27
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    .accept 1097 >>Accept Elmore's Task
+    .target Verner Osgood
+    *Elmore's Task: keep it, you turn it in when you go to Grimand Elmore in Stormwind City
+step
+    .goto Redridge Mountains,24.23,53.64
+    >>Talk to |cRXP_FRIENDLY_Shawn|r
+    .accept 3741 >>Accept Hilary's Necklace
+    .target Shawn
+step
+    .goto Redridge Mountains,10.37,71.26
+    >>Talk to |cRXP_FRIENDLY_Guard Parker|r
+    .turnin 129 >>Turn in A Free Lunch
+    .accept 130 >>Accept Visit the Herbalist
+    .accept 244 >>Accept Encroaching Gnolls
+    .target Guard Parker
+step
+    .goto Redridge Mountains,25.64,60.00
+    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
+    .turnin 244 >>Turn in Encroaching Gnolls
+    .accept 246 >>Accept Assessing the Threat
+    .accept 98407 >>Accept Show of Force
+    .target Deputy Feldon
+step
+    .goto Redridge Mountains,10.21,63.92
+    >>Kill |cRXP_ENEMY_Redridge Mongrel|r (Assessing the Threat)
+    >>Kill |cRXP_ENEMY_Redridge Thrasher|r. Loot |cRXP_LOOT_Spiked Collar|r (Show of Force)
+    .complete 246,1
+    .complete 98407,1
+    .mob Redridge Mongrel
+    .mob Redridge Thrasher
+step
+    .goto Elwynn Forest,44.00,65.69
+    >>Get |cRXP_LOOT_Skin of Sweet Rum|r from |cRXP_FRIENDLY_Barkeep Dobbins|r. You may have to buy it or do something for it (Dry Times)
+    .complete 116,4
+    .target Barkeep Dobbins
+step
+    .goto Stormwind City,60.03,76.86
+    >>Get |cRXP_LOOT_Cask of Merlot|r from |cRXP_FRIENDLY_Roberto Pupellyverbos|r. You may have to buy it or do something for it (Dry Times)
+    .complete 116,2
+    .target Roberto Pupellyverbos
+step
+    .goto Westfall,44.62,80.25
+    >>Buy |cRXP_LOOT_Keg of Thunderbrew|r from |cRXP_FRIENDLY_Grimbooze Thunderbrew|r (Dry Times)
+    .complete 116,1
+    .target Grimbooze Thunderbrew
+step
+    .goto Duskwood,73.66,44.05
+    >>Get |cRXP_LOOT_Bottle of Moonshine|r from |cRXP_FRIENDLY_Barkeep Hann|r. You may have to buy it or do something for it (Dry Times)
+    .complete 116,3
+    .target Barkeep Hann
+step
+    .goto Redridge Mountains,26.92,82.73
+    >>Kill |cRXP_ENEMY_Redridge Poacher|r (Assessing the Threat)
+    .complete 246,2
+    .mob Redridge Poacher
+step
+    .goto Redridge Mountains,25.64,60.00
+    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
+    .turnin 98407 >>Turn in Show of Force
+    .turnin 246 >>Turn in Assessing the Threat
+    .target Deputy Feldon
+step
+    .goto Redridge Mountains,25.71,54.30
+    >>Open |cRXP_PICK_Glinting Mud|r. Loot |cRXP_LOOT_Hilary's Necklace|r (Hilary's Necklace)
+    .complete 3741,1
+step
+    .goto Redridge Mountains,24.15,53.63
+    >>Talk to |cRXP_FRIENDLY_Hilary|r
+    .turnin 3741 >>Turn in Hilary's Necklace
+    .target Hilary
+step
+    .goto Redridge Mountains,16.77,46.33
+    >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
+    .turnin 130 >>Turn in Visit the Herbalist
+    .accept 131 >>Accept Delivering Daffodils
+    .target Martie Jainrose
+step
+    .goto Redridge Mountains,21.53,44.30
+    >>Talk to |cRXP_FRIENDLY_Darcy|r
+    .turnin 131 >>Turn in Delivering Daffodils
+    .target Darcy
+step
+    .goto Redridge Mountains,21.39,43.96
+    >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
+    .turnin 116 >>Turn in Dry Times
+    .target Barkeep Daniels
+step
+    .goto Redridge Mountains,17.59,43.84,0
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
+step
+    .goto Redridge Mountains,17.59,43.84
+    >>Talk to |cRXP_FRIENDLY_Chef Breanna|r
+    .accept 92 >>Accept Redridge Goulash
+    .target Chef Breanna
+step
+    .goto Redridge Mountains,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    .turnin -65,1 >>Turn in The Defias Brotherhood if you have it
+    .target Wiley the Black
+    .isOnQuest 65
+step
+    .goto Redridge Mountains,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    .accept 132 >>Accept The Defias Brotherhood
+    .target Wiley the Black
+    *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+    *The Defias Brotherhood: needed for quests in The Deadmines
+    *Only if you have done The Defias Brotherhood (65, starts in Westfall)
+    .isQuestTurnedIn 65
+step
+    .goto Redridge Mountains,25.88,47.27
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    .turnin -119,1 >>Turn in Return to Verner if you have it
+    .accept 118 >>Accept The Price of Shoes
+    .target Verner Osgood
+    *The Price of Shoes: keep it, you turn it in when you go to Smith Argus in Elwynn Forest
+step
+    .goto Redridge Mountains,25.88,47.27
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    .accept 122 >>Accept Underbelly Scales
+    .target Verner Osgood
+    *Only if you have done Return to Verner (119, starts in Elwynn Forest)
+    .isQuestTurnedIn 119
+step
+    .goto Redridge Mountains,27.05,48.64
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    .accept 125 >>Accept The Lost Tools
+    .target Foreman Oslow
+step
+    .goto Redridge Mountains,39.14,33.34
+    >>Kill |cRXP_ENEMY_Snarlflare|r or |cRXP_ENEMY_Black Dragon Whelp|r. Loot |cRXP_LOOT_Underbelly Whelp Scale|r (Underbelly Scales)
+    .complete 122,1
+    .mob Snarlflare
+    .mob Black Dragon Whelp
+    .isOnQuest 122
+step
+    .goto Redridge Mountains,47.32,38.79
+    >>Kill |cRXP_ENEMY_Dire Condor|r. Loot |cRXP_LOOT_Tough Condor Meat|r (Redridge Goulash)
+    >>Kill |cRXP_ENEMY_Greater Tarantula|r or |cRXP_ENEMY_Chatter|r. Loot |cRXP_LOOT_Crisp Spider Meat|r (Redridge Goulash)
+    .complete 92,2
+    .complete 92,3
+    .mob Dire Condor
+    .mob Greater Tarantula
+    .mob Chatter
+step
+    .goto Redridge Mountains,36.43,54.66
+    >>Open |cRXP_PICK_Sunken Chest|r. Loot |cRXP_LOOT_Oslow's Toolbox|r (The Lost Tools)
+    .complete 125,1
+step
+    .goto Redridge Mountains,27.05,48.64
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    .turnin 125 >>Turn in The Lost Tools
+    .target Foreman Oslow
+step
+    .goto Redridge Mountains,25.88,47.27
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    .turnin 122 >>Turn in Underbelly Scales
+    .target Verner Osgood
+    .isOnQuest 122
+step
+    .goto Redridge Mountains,11.72,52.30
+    >>Kill |cRXP_ENEMY_Great Goretusk|r or |cRXP_ENEMY_Bellygrub|r. Loot |cRXP_LOOT_Great Goretusk Snout|r (Redridge Goulash)
+    .complete 92,1
+    .mob Great Goretusk
+    .mob Bellygrub
+step
+    .goto Redridge Mountains,17.59,43.84
+    >>Talk to |cRXP_FRIENDLY_Chef Breanna|r
+    .turnin 92 >>Turn in Redridge Goulash
+    .target Chef Breanna
