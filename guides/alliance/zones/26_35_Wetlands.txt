@@ -5,7 +5,7 @@
 << Alliance
 #name 26-35 Wetlands (A)
 #displayname 26-35 Wetlands
-#next 36-40 Arathi Highlands (A)
+#next 32-35 Badlands (A)
 
 step
     .goto Wetlands,10.90,59.64,0

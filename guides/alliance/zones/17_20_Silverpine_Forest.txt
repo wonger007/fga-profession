@@ -5,7 +5,7 @@
 << Alliance
 #name 17-20 Silverpine Forest (A)
 #displayname 17-20 Silverpine Forest
-#next 18-25 Hillsbrad Foothills (A)
+#next 21-25 Wetlands (A)
 
 step
     .goto Silverpine Forest,43.40,41.20

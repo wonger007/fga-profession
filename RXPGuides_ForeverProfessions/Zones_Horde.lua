@@ -3935,12 +3935,17 @@ RXPGuides.RegisterGuide([[
 #next 11-15 The Barrens (H)
 
 step
-    .goto The Barrens,52.26,31.93,0
+    .goto The Barrens,44.88,58.61,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Conscript of the Horde: from Takrin Pathseeker in Durotar
     *Sergra Darkthorn: from Melor Stonehoof in Thunder Bluff
     *The Barrens Oases: from Arch Druid Hamuul Runetotem in Thunder Bluff
     +On my way
+step << Tauren
+    .goto The Barrens,44.88,58.61
+    >>Talk to |cRXP_FRIENDLY_Kirge Sternhorn|r
+    .accept 854 >>Accept Journey to the Crossroads << Tauren
+    .target Kirge Sternhorn
 step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
@@ -3948,6 +3953,11 @@ step
     .accept 870 >>Accept The Forgotten Pools (level 10)
     .target Tonga Runetotem
     *The Forgotten Pools: needed for quests in Wailing Caverns
+step << Tauren
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
+    .turnin 854 >>Turn in Journey to the Crossroads << Tauren
+    .target Thork
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
@@ -5674,12 +5684,6 @@ step
     *Protect Kaya: keep it, you turn it in when you go to Makaba Flathoof in The Barrens
     .complete 6523,1
 step
-    .goto Stonetalon Mountains,73.25,94.89
-    >>Talk to |cRXP_FRIENDLY_Darn Talongrip|r
-    .accept 6542 >>Accept Report to Kadrak (level 17)
-    .target Darn Talongrip
-    *Report to Kadrak: keep it, you turn it in when you go to Kadrak in The Barrens
-step
     .goto Stonetalon Mountains,71.25,95.02
     >>Talk to |cRXP_FRIENDLY_Xen'Zilla|r
     .accept 6461 >>Accept Blood Feeders
@@ -5694,14 +5698,6 @@ step
     .complete 6421,1
     .complete 6421,2
 step
-    .goto Stonetalon Mountains,54.93,75.90
-    >>Kill |cRXP_ENEMY_Deepmoss Creeper|r (Blood Feeders)
-    >>Kill |cRXP_ENEMY_Deepmoss Venomspitter|r (Blood Feeders)
-    .complete 6461,1
-    .complete 6461,2
-    .mob Deepmoss Creeper
-    .mob Deepmoss Venomspitter
-step
     .goto Stonetalon Mountains,47.22,64.04
     >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
     .turnin 6421 >>Turn in Boulderslide Ravine
@@ -5714,19 +5710,54 @@ step
     .use 16603
     .mob Goggeroc
 step
-    .goto Stonetalon Mountains,71.25,95.02
-    >>Talk to |cRXP_FRIENDLY_Xen'Zilla|r
-    .turnin 6461 >>Turn in Blood Feeders
-    .target Xen'Zilla
-step
     .goto Stonetalon Mountains,47.22,64.04
     >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
     .turnin 6481 >>Turn in Earthen Arise
     .target Mor'rogal
 step
-    .goto Stonetalon Mountains,47.36,64.25,0
+    .goto Stonetalon Mountains,53.70,74.14
+    >>Kill |cRXP_ENEMY_Deepmoss Venomspitter|r (Blood Feeders)
+    >>Kill |cRXP_ENEMY_Deepmoss Creeper|r (Blood Feeders)
+    .complete 6461,2
+    .complete 6461,1
+    .mob Deepmoss Venomspitter
+    .mob Deepmoss Creeper
+step
+    .goto Stonetalon Mountains,71.25,95.02
+    >>Talk to |cRXP_FRIENDLY_Xen'Zilla|r
+    .turnin 6461 >>Turn in Blood Feeders
+    .target Xen'Zilla
+step
+    .goto Stonetalon Mountains,73.25,94.89
+    >>Talk to |cRXP_FRIENDLY_Darn Talongrip|r
+    .accept 6542 >>Accept Report to Kadrak (level 17)
+    .target Darn Talongrip
+    *Report to Kadrak: keep it, you turn it in when you go to Kadrak in The Barrens
+step
+    .goto The Barrens,35.26,27.88
+    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
+    .turnin 1062 >>Turn in Goblin Invaders
+    .target Seereth Stonebreak
+    .isOnQuest 1062
+step
+    .goto The Barrens,35.26,27.88,0
     >>|cRXP_WARN_The next quests are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
+step
+    .goto The Barrens,35.26,27.88
+    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
+    .accept 1068 >>Accept Shredding Machines
+    .target Seereth Stonebreak
+    .isQuestTurnedIn 1062
+step
+    .goto Stonetalon Mountains,59.06,75.71
+    >>Click |cRXP_PICK_Wanted Poster: Besseleth|r
+    .accept 6284 >>Accept Arachnophobia
+step
+    .goto Stonetalon Mountains,53.60,72.60
+    >>Kill |cRXP_ENEMY_Besseleth|r (elite, bring help). Loot |cRXP_LOOT_Besseleth's Fang|r (Arachnophobia)
+    .complete 6284,1
+    .mob Besseleth
 step
     .goto Stonetalon Mountains,47.36,64.25
     >>Talk to |cRXP_FRIENDLY_Tsunaman|r
@@ -5734,6 +5765,11 @@ step
     .target Tsunaman
     *Trouble in the Deeps: keep it, you turn it in when you go to Je'neu Sancrea in Ashenvale
     *Trouble in the Deeps: a quest of Blackfathom Deeps, done there or close by
+step
+    .goto Stonetalon Mountains,47.20,61.16
+    >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
+    .turnin 6284 >>Turn in Arachnophobia
+    .target Maggran Earthbinder
 step
     .goto Stonetalon Mountains,47.46,58.38
     >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
@@ -5744,27 +5780,16 @@ step
     >>Open |cRXP_PICK_Gaea Seed|r. Loot |cRXP_LOOT_Gaea Seed|r (Cycle of Rebirth)
     .complete 6301,1
 step
+    .goto Stonetalon Mountains,47.46,58.38
+    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
+    .turnin 6301 >>Turn in Cycle of Rebirth
+    .target Tammra Windfield
+step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
-step
-    .goto Stonetalon Mountains,59.06,75.71
-    >>Click |cRXP_PICK_Wanted Poster: Besseleth|r
-    .accept 6284 >>Accept Arachnophobia
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .turnin 1062 >>Turn in Goblin Invaders
-    .target Seereth Stonebreak
-    .isOnQuest 1062
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .accept 1068 >>Accept Shredding Machines
-    .target Seereth Stonebreak
-    .isQuestTurnedIn 1062
 step
     .goto Stonetalon Mountains,71.87,60.00
     >>Talk to |cRXP_FRIENDLY_Piznik|r
@@ -5814,21 +5839,6 @@ step
     .accept 1094 >>Accept Further Instructions
     .target Ziz Fizziks
     *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens
-step
-    .goto Stonetalon Mountains,53.60,72.60
-    >>Kill |cRXP_ENEMY_Besseleth|r (elite, bring help). Loot |cRXP_LOOT_Besseleth's Fang|r (Arachnophobia)
-    .complete 6284,1
-    .mob Besseleth
-step
-    .goto Stonetalon Mountains,47.20,61.16
-    >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
-    .turnin 6284 >>Turn in Arachnophobia
-    .target Maggran Earthbinder
-step
-    .goto Stonetalon Mountains,47.46,58.38
-    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
-    .turnin 6301 >>Turn in Cycle of Rebirth
-    .target Tammra Windfield
 ]])
 
 -- Source: guides/horde/zones/16_20_Ashenvale.txt
@@ -9519,7 +9529,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 31-35 Alterac Mountains (H)
 #displayname 31-35 Alterac Mountains
-#next 36-40 Hillsbrad Foothills (H)
+#next 36-40 Arathi Highlands (H)
 
 step
     .goto Alterac Mountains,16.30,89.31,0
@@ -14512,7 +14522,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 39-40 Duskwood (H)
 #displayname 39-40 Duskwood
-#next 42-50 Blasted Lands (H)
+#next 41-45 Stranglethorn Vale (H)
 
 step
     .goto Duskwood,16.70,28.40
@@ -17162,7 +17172,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 44-50 Desolace (H)
 #displayname 44-50 Desolace
-#next 50-55 Western Plaguelands (H)
+#next 51-55 Winterspring (H)
 
 step
     .goto Desolace,62.20,39.63,0
@@ -18018,7 +18028,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 47-50 Feralas (H)
 #displayname 47-50 Feralas
-#next 54-60 Feralas (H)
+#next 51-55 Un'Goro Crater (H)
 
 step
     .goto Feralas,76.18,43.83,0
@@ -18340,7 +18350,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 47-50 Thunder Bluff (H)
 #displayname 47-50 Thunder Bluff
-#next 50-55 Western Plaguelands (H)
+#next 51-55 Winterspring (H)
 
 step
     .goto Thunder Bluff,34.40,46.87,0
@@ -18798,7 +18808,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 47-50 Undercity (H)
 #displayname 47-50 Undercity
-#next 52-55 Undercity (H)
+#next 50-55 Western Plaguelands (H)
 
 step
     .goto Undercity,48.71,71.39,0
@@ -19058,7 +19068,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 47-55 Orgrimmar (H)
 #displayname 47-55 Orgrimmar
-#next 57-60 Azshara (H)
+#next 51-55 Winterspring (H)
 
 step
     .goto Orgrimmar,54.10,68.41,0
@@ -19526,7 +19536,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 48-50 Dustwallow Marsh (H)
 #displayname 48-50 Dustwallow Marsh
-#next 50-55 Western Plaguelands (H)
+#next 51-55 Un'Goro Crater (H)
 
 step
     .goto Dustwallow Marsh,31.11,66.14,0
@@ -19717,6 +19727,86 @@ step
     .accept 4984 >>Accept The Wildlife Suffers Too (level 51)
     .target Mulgris Deepriver
 step
+    .goto Western Plaguelands,36.93,57.41
+    >>Kill |cRXP_ENEMY_Cauldron Lord Bilemaw|r. Loot |cRXP_LOOT_Felstone Field Cauldron Key|r (Target: Felstone Field)
+    .complete 5229,1
+    .mob Cauldron Lord Bilemaw
+    .isOnQuest 5229
+step
+    .goto Western Plaguelands,37.25,56.78
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .turnin 5229 >>Turn in Target: Felstone Field
+    .isOnQuest 5229
+step
+    .goto Western Plaguelands,37.25,56.78
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .accept 5230 >>Accept Return to the Bulwark
+    .isQuestTurnedIn 5229
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .turnin 5230 >>Turn in Return to the Bulwark
+    .target Shadow Priestess Vandis
+    .isOnQuest 5230
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .accept 5231 >>Accept Target: Dalson's Tears
+    .target Shadow Priestess Vandis
+    .isQuestTurnedIn 5230
+step
+    .goto Western Plaguelands,38.40,54.05
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    .turnin -5050,1 >>Turn in Good Luck Charm if you have it
+    .accept 5021 >>Accept Better Late Than Never
+    .target Janice Felstone
+step
+    .goto Western Plaguelands,38.40,54.05
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    .accept 5051 >>Accept Two Halves Become One
+    .target Janice Felstone
+    *Only if you have done Good Luck Charm (5050, starts in Undercity)
+    .isQuestTurnedIn 5050
+step
+    .goto Western Plaguelands,38.40,54.05,0
+    >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
+    .complete 5051,1
+    .isOnQuest 5051
+step
+    .goto Western Plaguelands,38.40,54.05
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    .turnin 5051 >>Turn in Two Halves Become One
+    .target Janice Felstone
+    .isOnQuest 5051
+step
+    .goto Western Plaguelands,38.73,55.24
+    >>Click |cRXP_PICK_Janice's Parcel|r
+    .turnin 5021 >>Turn in Better Late Than Never
+    .accept 5023 >>Accept Better Late Than Never
+    *Better Late Than Never: keep it, you turn it in when you go to Royal Overseer Bauhaus in Undercity
+step
+    .goto Western Plaguelands,40.71,52.73
+    >>Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
+    .complete 5096,1
+    .use 12807
+    .isOnQuest 5096
+step
+    .goto Western Plaguelands,46.11,52.61
+    >>Kill |cRXP_ENEMY_Cauldron Lord Malvinious|r. Loot |cRXP_LOOT_Dalson's Tears Cauldron Key|r (Target: Dalson's Tears)
+    .complete 5231,1
+    .mob Cauldron Lord Malvinious
+    .isOnQuest 5231
+step
+    .goto Western Plaguelands,46.18,51.90
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .turnin 5231 >>Turn in Target: Dalson's Tears
+    .isOnQuest 5231
+step
+    .goto Western Plaguelands,46.18,51.90
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .accept 5232 >>Accept Return to the Bulwark
+    .isQuestTurnedIn 5231
+step
     .goto Western Plaguelands,47.80,50.67
     >>Click |cRXP_PICK_Mrs. Dalson's Diary|r
     .accept 5058 >>Accept Mrs. Dalson's Diary (level 52)
@@ -19752,90 +19842,23 @@ step
     *Only if you have done A Plague Upon Thee (5902, starts in Tirisfal Glades)
     .isQuestTurnedIn 5902
 step
-    .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
-    .turnin -5050,1 >>Turn in Good Luck Charm if you have it
-    .accept 5021 >>Accept Better Late Than Never
-    .target Janice Felstone
-step
-    .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
-    .accept 5051 >>Accept Two Halves Become One
-    .target Janice Felstone
-    *Only if you have done Good Luck Charm (5050, starts in Undercity)
-    .isQuestTurnedIn 5050
-step
-    .goto Western Plaguelands,38.40,54.05,0
-    >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
-    .complete 5051,1
-    .isOnQuest 5051
-step
-    .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
-    .turnin 5051 >>Turn in Two Halves Become One
-    .target Janice Felstone
-    .isOnQuest 5051
-step
-    .goto Western Plaguelands,36.93,57.41
-    >>Kill |cRXP_ENEMY_Cauldron Lord Bilemaw|r. Loot |cRXP_LOOT_Felstone Field Cauldron Key|r (Target: Felstone Field)
-    .complete 5229,1
-    .mob Cauldron Lord Bilemaw
-    .isOnQuest 5229
-step
-    .goto Western Plaguelands,37.25,56.78
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .turnin 5229 >>Turn in Target: Felstone Field
-    .isOnQuest 5229
-step
-    .goto Western Plaguelands,37.25,56.78
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .accept 5230 >>Accept Return to the Bulwark
-    .isQuestTurnedIn 5229
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .turnin 5230 >>Turn in Return to the Bulwark
-    .target Shadow Priestess Vandis
-    .isOnQuest 5230
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .accept 5231 >>Accept Target: Dalson's Tears
-    .target Shadow Priestess Vandis
-    .isQuestTurnedIn 5230
-step
-    .goto Western Plaguelands,38.73,55.24
-    >>Click |cRXP_PICK_Janice's Parcel|r
-    .turnin 5021 >>Turn in Better Late Than Never
-    .accept 5023 >>Accept Better Late Than Never
-    *Better Late Than Never: keep it, you turn it in when you go to Royal Overseer Bauhaus in Undercity
-step
-    .goto Western Plaguelands,40.71,52.73
-    >>Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
-    .complete 5096,1
-    .use 12807
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .turnin 5096 >>Turn in Scarlet Diversions
+    .target High Executor Derrington
     .isOnQuest 5096
 step
-    .goto Western Plaguelands,46.11,52.61
-    >>Kill |cRXP_ENEMY_Cauldron Lord Malvinious|r. Loot |cRXP_LOOT_Dalson's Tears Cauldron Key|r (Target: Dalson's Tears)
-    .complete 5231,1
-    .mob Cauldron Lord Malvinious
-    .isOnQuest 5231
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .turnin 5232 >>Turn in Return to the Bulwark
+    .target Shadow Priestess Vandis
+    .isOnQuest 5232
 step
-    .goto Western Plaguelands,46.18,51.90
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .turnin 5231 >>Turn in Target: Dalson's Tears
-    .isOnQuest 5231
-step
-    .goto Western Plaguelands,46.18,51.90
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .accept 5232 >>Accept Return to the Bulwark
-    .isQuestTurnedIn 5231
-step
-    .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
-    .turnin 4984 >>Turn in The Wildlife Suffers Too
-    .target Mulgris Deepriver
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .accept 5233 >>Accept Target: Writhing Haunt
+    .target Shadow Priestess Vandis
+    .isQuestTurnedIn 5232
 step
     .goto Western Plaguelands,42.97,83.55
     >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r
@@ -19849,55 +19872,55 @@ step
     .target Marlene Redpath
     *Little Pamela: keep it, you turn it in when you go to Pamela Redpath in Eastern Plaguelands
 step
-    .goto Western Plaguelands,49.17,78.57,0
+    .goto Western Plaguelands,52.88,66.08
+    >>Kill |cRXP_ENEMY_Cauldron Lord Razarch|r. Loot |cRXP_LOOT_Writhing Haunt Cauldron Key|r (Target: Writhing Haunt)
+    .complete 5233,1
+    .mob Cauldron Lord Razarch
+    .isOnQuest 5233
+step
+    .goto Western Plaguelands,53.02,65.61
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .turnin 5233 >>Turn in Target: Writhing Haunt
+    .isOnQuest 5233
+step
+    .goto Western Plaguelands,53.02,65.61
+    >>Click |cRXP_PICK_Scourge Cauldron|r
+    .accept 5234 >>Accept Return to the Bulwark
+    .isQuestTurnedIn 5233
+step
+    .goto Western Plaguelands,53.73,64.66
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    .turnin 4984 >>Turn in The Wildlife Suffers Too
+    .target Mulgris Deepriver
+step
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .turnin 5234 >>Turn in Return to the Bulwark
+    .target Shadow Priestess Vandis
+    .isOnQuest 5234
+step
+    .goto Tirisfal Glades,83.04,71.91,0
     >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
     .xp 53
 step
-    .goto Western Plaguelands,49.17,78.57
-    >>Talk to |cRXP_FRIENDLY_Marlene Redpath|r
-    .turnin -5152,1 >>Turn in Auntie Marlene if you have it
-    .target Marlene Redpath
-    .isOnQuest 5152
+    .goto Tirisfal Glades,83.04,71.91
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    .accept 5235 >>Accept Target: Gahrron's Withering
+    .target Shadow Priestess Vandis
+    .isQuestTurnedIn 5234
 step
-    .goto Western Plaguelands,49.17,78.57
-    >>Talk to |cRXP_FRIENDLY_Marlene Redpath|r
-    .accept 5153 >>Accept A Strange Historian
-    .target Marlene Redpath
-    *Only if you have done Auntie Marlene (5152, starts in Eastern Plaguelands)
-    .isQuestTurnedIn 5152
-step
-    .goto Western Plaguelands,49.70,76.76
-    >>Open |cRXP_PICK_Joseph Redpath's Monument|r. Loot |cRXP_LOOT_Joseph's Wedding Ring|r (A Strange Historian)
-    .complete 5153,1
-    .isOnQuest 5153
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .accept 4971 >>Accept A Matter of Time
-    .target Chromie
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin 5153 >>Turn in A Strange Historian
-    .target Chromie
-    .isOnQuest 5153
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .accept 5154 >>Accept The Annals of Darrowshire
-    .target Chromie
-    .isQuestTurnedIn 5153
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    .accept 5098 >>Accept All Along the Watchtowers
+    .target High Executor Derrington
+    *All Along the Watchtowers: needed for quests in Scholomance
+    .isQuestTurnedIn 5096
 step
     .goto Western Plaguelands,39.46,66.76
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .turnin -5941,1 >>Turn in Return to Chromie if you have it
+    .accept 4971 >>Accept A Matter of Time
     .target Chromie
-    .isOnQuest 5941
-step
-    .goto Western Plaguelands,43.37,69.51
-    >>Open |cRXP_PICK_Musty Tome|r. Loot |cRXP_LOOT_Annals of Darrowshire|r (The Annals of Darrowshire)
-    .complete 5154,1
-    .isOnQuest 5154
 step
     .goto Western Plaguelands,44.60,68.54
     >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
@@ -19919,152 +19942,6 @@ step
     .accept 4985 >>Accept The Wildlife Suffers Too
     .target Mulgris Deepriver
 step
-    .goto Western Plaguelands,63.73,49.75
-    >>Kill |cRXP_ENEMY_Diseased Grizzly|r (The Wildlife Suffers Too)
-    .complete 4985,1
-    .mob Diseased Grizzly
-step
-    .goto Western Plaguelands,70.09,44.12
-    >>Talk to |cRXP_FRIENDLY_Fallen Skyborne|r
-    .accept 7790 >>Accept River Ends
-    .target Fallen Skyborne
-    *River Ends: keep it, you turn it in when you go to Argent Wayfinder in Eastern Plaguelands
-step
-    .goto Western Plaguelands,51.92,28.06
-    >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
-    .accept 6004 >>Accept Unfinished Business
-    .target Kirsta Deepshadow
-step
-    .goto Western Plaguelands,50.76,40.47
-    >>Kill |cRXP_ENEMY_Scarlet Knight|r (Unfinished Business)
-    .complete 6004,4
-    .mob Scarlet Knight
-step
-    .goto Western Plaguelands,40.73,52.62
-    >>Kill |cRXP_ENEMY_Scarlet Hunter|r (Unfinished Business)
-    >>Kill |cRXP_ENEMY_Scarlet Medic|r (Unfinished Business)
-    .complete 6004,2
-    .complete 6004,1
-    .mob Scarlet Hunter
-    .mob Scarlet Medic
-step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
-    .turnin 5096 >>Turn in Scarlet Diversions
-    .target High Executor Derrington
-    .isOnQuest 5096
-step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
-    .accept 5098 >>Accept All Along the Watchtowers
-    .target High Executor Derrington
-    *All Along the Watchtowers: needed for quests in Scholomance
-    .isQuestTurnedIn 5096
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .turnin 5232 >>Turn in Return to the Bulwark
-    .target Shadow Priestess Vandis
-    .isOnQuest 5232
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .accept 5233 >>Accept Target: Writhing Haunt
-    .target Shadow Priestess Vandis
-    .isQuestTurnedIn 5232
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin 5154 >>Turn in The Annals of Darrowshire
-    .target Chromie
-    .isOnQuest 5154
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .accept 5210 >>Accept Brother Carlin
-    .target Chromie
-    *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands
-    .isQuestTurnedIn 5154
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin 4971 >>Turn in A Matter of Time
-    .accept 4972 >>Accept Counting Out Time
-    .target Chromie
-step
-    .goto Western Plaguelands,40.05,71.60
-    >>Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5098,1
-    .use 12815
-    .target Andorhal Tower One
-    .isOnQuest 5098
-step
-    .goto Western Plaguelands,42.69,69.60
-    >>Open |cRXP_PICK_Small Lockbox|r. Loot |cRXP_LOOT_Andorhal Watch|r (Counting Out Time)
-    .complete 4972,1
-step
-    .goto Western Plaguelands,46.62,71.05
-    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5098,4
-    .use 12815
-    .target Andorhal Tower Four
-    .isOnQuest 5098
-step
-    .goto Western Plaguelands,52.88,66.08
-    >>Kill |cRXP_ENEMY_Cauldron Lord Razarch|r. Loot |cRXP_LOOT_Writhing Haunt Cauldron Key|r (Target: Writhing Haunt)
-    .complete 5233,1
-    .mob Cauldron Lord Razarch
-    .isOnQuest 5233
-step
-    .goto Western Plaguelands,53.02,65.61
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .turnin 5233 >>Turn in Target: Writhing Haunt
-    .isOnQuest 5233
-step
-    .goto Western Plaguelands,53.02,65.61
-    >>Click |cRXP_PICK_Scourge Cauldron|r
-    .accept 5234 >>Accept Return to the Bulwark
-    .isQuestTurnedIn 5233
-step
-    .goto Western Plaguelands,44.30,63.25
-    >>Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5098,3
-    .use 12815
-    .target Andorhal Tower Three
-    .isOnQuest 5098
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .turnin 5234 >>Turn in Return to the Bulwark
-    .target Shadow Priestess Vandis
-    .isOnQuest 5234
-step
-    .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
-    .accept 5235 >>Accept Target: Gahrron's Withering
-    .target Shadow Priestess Vandis
-    .isQuestTurnedIn 5234
-step
-    .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
-    .turnin 4972 >>Turn in Counting Out Time
-    .target Chromie
-step
-    .goto Western Plaguelands,42.33,66.24
-    >>Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
-    *All Along the Watchtowers: keep it, you turn it in when you go to High Executor Derrington in Tirisfal Glades
-    .complete 5098,2
-    .use 12815
-    .target Andorhal Tower Two
-    .isOnQuest 5098
-step
-    .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
-    .turnin 4985 >>Turn in The Wildlife Suffers Too
-    .accept 4987 >>Accept Glyphed Oaken Branch
-    .target Mulgris Deepriver
-    *Glyphed Oaken Branch: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
-step
     .goto Western Plaguelands,62.18,59.06
     >>Kill |cRXP_ENEMY_Cauldron Lord Soulwrath|r. Loot |cRXP_LOOT_Gahrron's Withering Cauldron Key|r (Target: Gahrron's Withering)
     .complete 5235,1
@@ -20082,10 +19959,138 @@ step
     *Return to the Bulwark: keep it, you turn it in when you go to Shadow Priestess Vandis in Tirisfal Glades
     .isQuestTurnedIn 5235
 step
+    .goto Western Plaguelands,70.09,44.12
+    >>Talk to |cRXP_FRIENDLY_Fallen Skyborne|r
+    .accept 7790 >>Accept River Ends
+    .target Fallen Skyborne
+    *River Ends: keep it, you turn it in when you go to Argent Wayfinder in Eastern Plaguelands
+step
+    .goto Western Plaguelands,63.73,49.75
+    >>Kill |cRXP_ENEMY_Diseased Grizzly|r (The Wildlife Suffers Too)
+    .complete 4985,1
+    .mob Diseased Grizzly
+step
+    .goto Western Plaguelands,53.73,64.66
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    .turnin 4985 >>Turn in The Wildlife Suffers Too
+    .accept 4987 >>Accept Glyphed Oaken Branch
+    .target Mulgris Deepriver
+    *Glyphed Oaken Branch: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
+step
+    .goto Western Plaguelands,49.17,78.57
+    >>Talk to |cRXP_FRIENDLY_Marlene Redpath|r
+    .turnin -5152,1 >>Turn in Auntie Marlene if you have it
+    .target Marlene Redpath
+    .isOnQuest 5152
+step
+    .goto Western Plaguelands,49.17,78.57
+    >>Talk to |cRXP_FRIENDLY_Marlene Redpath|r
+    .accept 5153 >>Accept A Strange Historian
+    .target Marlene Redpath
+    *Only if you have done Auntie Marlene (5152, starts in Eastern Plaguelands)
+    .isQuestTurnedIn 5152
+step
+    .goto Western Plaguelands,49.70,76.76
+    >>Open |cRXP_PICK_Joseph Redpath's Monument|r. Loot |cRXP_LOOT_Joseph's Wedding Ring|r (A Strange Historian)
+    .complete 5153,1
+    .isOnQuest 5153
+step
+    .goto Western Plaguelands,46.62,71.05
+    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,4
+    .use 12815
+    .target Andorhal Tower Four
+    .isOnQuest 5098
+step
+    .goto Western Plaguelands,40.05,71.60
+    >>Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,1
+    .use 12815
+    .target Andorhal Tower One
+    .isOnQuest 5098
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin 4971 >>Turn in A Matter of Time
+    .accept 4972 >>Accept Counting Out Time
+    .target Chromie
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin 5153 >>Turn in A Strange Historian
+    .target Chromie
+    .isOnQuest 5153
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .accept 5154 >>Accept The Annals of Darrowshire
+    .target Chromie
+    .isQuestTurnedIn 5153
+step
+    .goto Western Plaguelands,43.37,69.51
+    >>Open |cRXP_PICK_Musty Tome|r. Loot |cRXP_LOOT_Annals of Darrowshire|r (The Annals of Darrowshire)
+    .complete 5154,1
+    .isOnQuest 5154
+step
+    .goto Western Plaguelands,42.69,69.60
+    >>Open |cRXP_PICK_Small Lockbox|r. Loot |cRXP_LOOT_Andorhal Watch|r (Counting Out Time)
+    .complete 4972,1
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin 4972 >>Turn in Counting Out Time
+    .target Chromie
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .turnin 5154 >>Turn in The Annals of Darrowshire
+    .target Chromie
+    .isOnQuest 5154
+step
+    .goto Western Plaguelands,39.46,66.76
+    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    .accept 5210 >>Accept Brother Carlin
+    .target Chromie
+    *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands
+    .isQuestTurnedIn 5154
+step
+    .goto Western Plaguelands,42.33,66.24
+    >>Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5098,2
+    .use 12815
+    .target Andorhal Tower Two
+    .isOnQuest 5098
+step
+    .goto Western Plaguelands,44.30,63.25
+    >>Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
+    *All Along the Watchtowers: keep it, you turn it in when you go to High Executor Derrington in Tirisfal Glades
+    .complete 5098,3
+    .use 12815
+    .target Andorhal Tower Three
+    .isOnQuest 5098
+step
+    .goto Western Plaguelands,51.92,28.06
+    >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
+    .accept 6004 >>Accept Unfinished Business
+    .target Kirsta Deepshadow
+step
     .goto Western Plaguelands,52.77,37.56
     >>Kill |cRXP_ENEMY_Scarlet Mage|r (Unfinished Business)
     .complete 6004,3
     .mob Scarlet Mage
+step
+    .goto Western Plaguelands,51.89,44.61
+    >>Kill |cRXP_ENEMY_Scarlet Medic|r (Unfinished Business)
+    >>Kill |cRXP_ENEMY_Scarlet Hunter|r (Unfinished Business)
+    .complete 6004,1
+    .complete 6004,2
+    .mob Scarlet Medic
+    .mob Scarlet Hunter
+step
+    .goto Western Plaguelands,50.76,40.47
+    >>Kill |cRXP_ENEMY_Scarlet Knight|r (Unfinished Business)
+    .complete 6004,4
+    .mob Scarlet Knight
 step
     .goto Western Plaguelands,51.92,28.06
     >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r

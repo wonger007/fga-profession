@@ -5,7 +5,7 @@
 << Horde
 #name 31-35 Alterac Mountains (H)
 #displayname 31-35 Alterac Mountains
-#next 36-40 Hillsbrad Foothills (H)
+#next 36-40 Arathi Highlands (H)
 
 step
     .goto Alterac Mountains,16.30,89.31,0

@@ -5,7 +5,7 @@
 << Horde
 #name 47-50 Undercity (H)
 #displayname 47-50 Undercity
-#next 52-55 Undercity (H)
+#next 50-55 Western Plaguelands (H)
 
 step
     .goto Undercity,48.71,71.39,0

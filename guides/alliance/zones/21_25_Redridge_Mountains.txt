@@ -5,7 +5,7 @@
 << Alliance
 #name 21-25 Redridge Mountains (A)
 #displayname 21-25 Redridge Mountains
-#next 26-30 Duskwood (A)
+#next 27-30 Stranglethorn Vale (A)
 
 step
     .goto Redridge Mountains,26.45,57.85,0

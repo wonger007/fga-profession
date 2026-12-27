@@ -460,6 +460,23 @@ class Zones(unittest.TestCase):
         begins = next(guide.nodes[i].at for i in order if guide.nodes[i].at)
         self.assertIn(gen.coords(begins), gen.level_step(guide, order)[1])
 
+    def test_a_quest_that_another_one_closes_comes_before_it(self):
+        quests = {10: quest("Lead", 1, kill=[3], exclusiveTo=table(11)), 11: quest("Main", 1, kill=[4])}
+        out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
+        self.assertLess(out.index(".turnin 10 "), out.index(".accept 11 "), out)
+        quests[11]["exclusiveTo"] = table(10)  # each closes the other: only one is possible
+        self.assertEqual(1, len(gen.zone_guide(world(quests), WESTFALL, set(quests))[0].quests))
+
+    def test_a_trip_only_some_make_is_no_reason_to_wait(self):
+        quests = {n: quest(f"Quest {n}", 1, kill=[3], requiredLevel=20, questLevel=20) for n in range(10, 16)}
+        quests |= {n: quest(f"Quest {n}", 1, kill=[3], requiredLevel=24, questLevel=24) for n in range(16, 20)}
+        quests[10]["objectives"] = quests[16]["objectives"] = {1: table(table(27))}  # in Azshara
+        out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
+        self.assertLess(out.index(".xp 24"), out.index(".complete 10,1"), out)  # everybody goes there later
+        quests[16]["requiredRaces"] = 1
+        out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
+        self.assertLess(out.index(".complete 10,1"), out.index(".xp 24"), out)
+
     def test_the_next_guide_is_the_zones_own_next_part(self):
         part = gen.Part
         plans = {

@@ -26,6 +26,11 @@ step
     >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Archmage Theocritus' Research Journal)
     .complete 79092,1
 step
+    .goto Stormwind City,48.94,86.54
+    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
+    .turnin 79092 >>Turn in Archmage Theocritus' Research Journal
+    .target Garion Wendell
+step
     .goto Elwynn Forest,41.71,65.54
     >>Talk to |cRXP_FRIENDLY_Smith Argus|r
     .turnin -118,1 >>Turn in The Price of Shoes if you have it
@@ -89,8 +94,3 @@ step
     .turnin 346 >>Turn in Return to Kristoff
     .target Brother Kristoff
     .isOnQuest 346
-step
-    .goto Stormwind City,48.94,86.54
-    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
-    .turnin 79092 >>Turn in Archmage Theocritus' Research Journal
-    .target Garion Wendell

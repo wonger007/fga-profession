@@ -5,7 +5,7 @@
 << Alliance
 #name 48-50 Dustwallow Marsh (A)
 #displayname 48-50 Dustwallow Marsh
-#next 50-55 Western Plaguelands (A)
+#next 51-55 Un'Goro Crater (A)
 
 step
     .goto Dustwallow Marsh,66.21,45.08,0

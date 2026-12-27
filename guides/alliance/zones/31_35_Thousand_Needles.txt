@@ -5,7 +5,7 @@
 << Alliance
 #name 31-35 Thousand Needles (A)
 #displayname 31-35 Thousand Needles
-#next 38-40 Thousand Needles (A)
+#next 36-40 Tanaris (A)
 
 step
     .goto Thousand Needles,31.30,28.10,0

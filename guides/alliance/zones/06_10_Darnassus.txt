@@ -5,7 +5,7 @@
 << Alliance
 #name 06-10 Darnassus (A)
 #displayname 6-10 Darnassus
-#next 14-25 Darnassus (A)
+#next 07-10 Darkshore (A)
 
 step
     .goto Darnassus,39.65,89.54
@@ -118,6 +118,12 @@ step
     .target Tyrande Whisperwind
     .isOnQuest 98065
 step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    .turnin 2498 >>Turn in Return to Denalan
+    .target Denalan
+    .isOnQuest 2498
+step << NightElf
     .goto Darnassus,70.68,45.38,0
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
@@ -126,12 +132,6 @@ step << NightElf
     >>Talk to |cRXP_FRIENDLY_Mydrannul|r
     .accept 6344 >>Accept Nessa Shadowsong << NightElf
     .target Mydrannul
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
-    .turnin 2498 >>Turn in Return to Denalan
-    .target Denalan
-    .isOnQuest 2498
 step << NightElf
     .goto Teldrassil,56.26,92.44
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r

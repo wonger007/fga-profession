@@ -5,7 +5,7 @@
 << Alliance
 #name 41-45 Riverglades (A)
 #displayname 41-45 Riverglades
-#next 47-50 Un'Goro Crater (A)
+#next 42-50 Blasted Lands (A)
 
 step
     .goto 2548,79.45,52.71,0

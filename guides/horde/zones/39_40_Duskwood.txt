@@ -5,7 +5,7 @@
 << Horde
 #name 39-40 Duskwood (H)
 #displayname 39-40 Duskwood
-#next 42-50 Blasted Lands (H)
+#next 41-45 Stranglethorn Vale (H)
 
 step
     .goto Duskwood,16.70,28.40

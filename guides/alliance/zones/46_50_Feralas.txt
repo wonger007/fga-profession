@@ -5,7 +5,7 @@
 << Alliance
 #name 46-50 Feralas (A)
 #displayname 46-50 Feralas
-#next 54-60 Feralas (A)
+#next 47-50 Un'Goro Crater (A)
 
 step
     .goto Feralas,31.78,45.50,0

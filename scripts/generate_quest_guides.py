@@ -337,6 +337,13 @@ class World:
         out = {e for e in ids(self.quests[q].get("exclusiveTo")) if e in self.usable}
         return {e for e in out if self._same_people(e, q)}
 
+    def closed_by(self, q: int) -> set[int]:
+        """Quests after which this one can't be taken any more, while it doesn't close them: it leads up to them, so
+        both can be done in that order."""
+        if class_quest(self, q):
+            return set()  # some of those choose between two ways
+        return {o for o in self.exclusive(q) if q not in self.exclusive(o)}
+
     # --- places -----------------------------------------------------------------------------------------------------
 
     def spawns(self, kind: str, eid: int) -> list[tuple[int, float, float]]:
@@ -1114,7 +1121,7 @@ class Guide:
         for q in sorted(quests):  # of quests that rule each other out, keep the one that leads further
             if q not in quests:
                 continue
-            for other in sorted(w.exclusive(q)):
+            for other in sorted(w.exclusive(q) - w.closed_by(q)):
                 if other in quests and other != q and not self._differ(q, other):
                     if (-children[q], q) <= (-children[other], other):
                         quests.discard(other)
@@ -1280,6 +1287,8 @@ class Guide:
                 for p in alternatives:
                     rule(index["O", p], index["O", q])  # who brings it has turned in the ones before it
         for q in sorted(self.quests):
+            for o in sorted(w.closed_by(q) & self.quests):
+                rule(index["T", q] or index["A", q], index["A", o])
             rule(index["A", q], index["D", q] + index["T", q])
             rule(index["D", q], index["T", q])
             for d in index["D", q]:
@@ -1651,7 +1660,8 @@ class Guide:
                 stage[j] = max(stage[j], stage[i])
         for i, node in enumerate(self.nodes):
             node.stage = stage[i]
-            if node.at and node.at[0] != self.home:
+            some = node.kind == "O" or self.tags(node.quest) or node.quest in self.outside  # not everybody makes this trip
+            if node.at and node.at[0] != self.home and not some:
                 there[stage[i]].add(node.at[0])
         checks = []
         for k, bound in enumerate(bounds, 1):
@@ -1740,9 +1750,8 @@ class Writer:
             zone = ZONES.get(places[0][2], ("",))[0] if places else ""
             if places and places[0][2] == self.g.home and not self.g.dungeon and p not in self.g.earlier:
                 done = self.w.dungeon_of.get(p) or home_zone(self.w, p)
-                if done != self.g.home:
-                    names.append(f"{self.name(p)} ({p}, done in {self.place_name(done)})")
-                    continue
+                names.append(f"{self.name(p)} ({p}{', done in ' + self.place_name(done) if done != self.g.home else ''})")
+                continue
             where = f", in the {self.g.earlier[p]} guide" if p in self.g.earlier else f", starts in {zone}" if zone else ""
             names.append(f"{self.name(p)} ({p}{where})")
         return "; ".join(names)
@@ -2114,13 +2123,17 @@ def quest_levels(w: World, quests: set[int]) -> dict[int, int]:
     """The level each quest can be done at, counting those that must be done before it. A quest and the ones that are
     handed out during it get the same level, so they stay together."""
     level = {q: w.level(q) for q in quests}
+    leads = collections.defaultdict(set)
+    for q in quests:
+        for o in w.closed_by(q):
+            leads[o].add(q)
     grown = True
     while grown:
         grown = False
         for q in quests:
             parent = w.quests[q].get("parentQuest")
             first = {p for alternatives in w.prereqs(q) for p in alternatives} | set(ids(w.quests[q].get("breadcrumbs")))
-            first |= {parent, BETTER_AFTER.get(q)}
+            first |= {parent, BETTER_AFTER.get(q)} | leads[q]
             high = max([level[q], *(level[p] for p in first if p in level)])
             if high > level[q]:
                 level[q] = high
@@ -2523,7 +2536,7 @@ def away(a: int, b: int) -> float:
 
 def gap(levels: float) -> float:
     """Starting a zone a bit late costs little; starting it too early costs more."""
-    return levels * 1.5 if levels > 0 else -levels * 0.5
+    return levels * 2 if levels > 0 else -levels * 0.5
 
 
 def plan_next(plans: dict[int, list[Part]], faction: str = "") -> dict[tuple[int, int], tuple[int, int]]:
@@ -2542,9 +2555,9 @@ def plan_next(plans: dict[int, list[Part]], faction: str = "") -> dict[tuple[int
                 for i, other in enumerate(others):
                     if other.low <= part.low or other.high < part.high or (z == zone and i <= k):
                         continue
-                    far = 0 if z == zone else 1 + away(z, leave) / 900 if ZONES[z][2] == ZONES[leave][2] else 8
+                    far = 0 if z == zone else 1 + away(z, leave) / 1800 if ZONES[z][2] == ZONES[leave][2] else 9
                     skipped = 3 if z != zone and i else 0  # its quests follow on those of the part before
-                    small = max(0, 10 - len(other.quests)) / 2.5
+                    small = max(0, 10 - len(other.quests)) / 2.5 + (3 if len(other.quests) < FEW else 0)
                     options.append((small + gap(other.low - part.high - 1) + far + skipped, z, i))
             if options:
                 out[zone, k] = min(options)[1:]

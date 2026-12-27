@@ -5,7 +5,7 @@
 << Alliance
 #name 44-50 Desolace (A)
 #displayname 44-50 Desolace
-#next 50-55 Western Plaguelands (A)
+#next 51-55 Winterspring (A)
 
 step
     .goto Desolace,68.50,8.88,0
