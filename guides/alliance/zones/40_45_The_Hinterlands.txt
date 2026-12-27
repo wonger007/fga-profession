@@ -8,7 +8,7 @@
 #next 47-50 The Hinterlands (A)
 
 step
-    .goto The Hinterlands,60.40,47.00,0
+    .goto The Hinterlands,11.81,46.76,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Super Snapper FX: level 45, from Curgle Cranklehop in Tanaris
     *To The Hinterlands: from Brohann Caskbelly in Stormwind City
@@ -66,9 +66,36 @@ step
     *Rhapsody's Kalimdor Kocktail: needed for quests in The Temple of Atal'Hakkar
     .isQuestTurnedIn 1451
 step
-    .goto The Hinterlands,31.99,57.31
-    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete 2988,3
+    .goto The Hinterlands,23.28,58.81
+    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,1
+    .complete 2988,2
+step
+    .goto Feralas,57.79,57.94
+    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,3
+    .mob Groddoc Ape
+    .isOnQuest 1452
+step
+    .goto Feralas,69.78,60.97
+    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,2
+    .mob Grizzled Ironfur Bear
+    .isOnQuest 1452
+step
+    .goto Tanaris,44.38,40.05
+    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
+    .complete 1452,1
+    .mob Fire Roc
+    .isOnQuest 1452
+step
+    .goto The Hinterlands,46.28,66.93
+    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
+    .complete 2880,1
+    .mob Vilebranch Soothsayer
+    .mob Vilebranch Axe Thrower
+    .mob Vilebranch Scalper
 step
     .goto The Hinterlands,36.00,72.80
     >>Click |cRXP_PICK_Book|r
@@ -79,18 +106,23 @@ step
     *Venomous Journeys: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 81954,1
 step
-    .goto The Hinterlands,27.97,57.96
-    >>Kill |cRXP_ENEMY_Witherbark Hideskinner|r, |cRXP_ENEMY_Witherbark Scalper|r or |cRXP_ENEMY_Witherbark Venomblood|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
-    .complete 2880,1
-    .mob Witherbark Hideskinner
-    .mob Witherbark Scalper
-    .mob Witherbark Venomblood
+    .goto The Hinterlands,31.99,57.31
+    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete 2988,3
 step
-    .goto The Hinterlands,23.28,58.81
-    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete 2988,1
-    .complete 2988,2
+    .goto The Hinterlands,26.94,48.59
+    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
+    .turnin 1452 >>Turn in Rhapsody's Kalimdor Kocktail
+    .target Rhapsody Shindigger
+    .isOnQuest 1452
+step
+    .goto The Hinterlands,26.94,48.59
+    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
+    .accept 1469 >>Accept Rhapsody's Tale
+    .target Rhapsody Shindigger
+    *Rhapsody's Tale: keep it, you turn it in when you go to Brohann Caskbelly in Stormwind City
+    *Rhapsody's Tale: needed for quests in The Temple of Atal'Hakkar
+    .isQuestTurnedIn 1452
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
@@ -136,29 +168,11 @@ step
     .accept 2877 >>Accept Skulk Rock Clean-up
     .target Fraggar Thundermantle
 step
-    .goto Tanaris,44.38,40.05
-    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,1
-    .mob Fire Roc
-    .isOnQuest 1452
-step
-    .goto Feralas,69.78,60.97
-    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,2
-    .mob Grizzled Ironfur Bear
-    .isOnQuest 1452
-step
-    .goto Feralas,57.79,57.94
-    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,3
-    .mob Groddoc Ape
-    .isOnQuest 1452
-step
-    .goto The Hinterlands,60.40,47.00
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r, |cRXP_ENEMY_Razorbeak Skylord|r or |cRXP_ENEMY_Jade Ooze|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
-    .mob Savage Owlbeast
+    .goto The Hinterlands,52.21,49.11
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r, |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Green Sludge|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
     .mob Razorbeak Skylord
-    .mob Jade Ooze
+    .mob Savage Owlbeast
+    .mob Green Sludge
     .collect 8704,1,485
     .use 8704
     .accept 485 >>Accept Find OOX-09/HL!
@@ -203,20 +217,6 @@ step
     .goto The Hinterlands,47.58,65.41
     >>Open |cRXP_PICK_Vilebranch Totem|r. Loot |cRXP_LOOT_Vilebranch Totem|r (Repurposed Totems)
     .complete 86616,1
-step
-    .goto The Hinterlands,26.94,48.59
-    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1452 >>Turn in Rhapsody's Kalimdor Kocktail
-    .target Rhapsody Shindigger
-    .isOnQuest 1452
-step
-    .goto The Hinterlands,26.94,48.59
-    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .accept 1469 >>Accept Rhapsody's Tale
-    .target Rhapsody Shindigger
-    *Rhapsody's Tale: keep it, you turn it in when you go to Brohann Caskbelly in Stormwind City
-    *Rhapsody's Tale: needed for quests in The Temple of Atal'Hakkar
-    .isQuestTurnedIn 1452
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r

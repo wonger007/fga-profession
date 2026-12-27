@@ -8,11 +8,11 @@
 #next 54-60 Feralas (A)
 
 step
-    .goto Feralas,42.39,22.00,0
+    .goto Feralas,31.78,45.50,0
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Feralas,42.39,22.00,0
+    .goto Feralas,31.78,45.50,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Videre Elixir: level 49, from Donova Snowden in Winterspring
     *Return to Troyas: from Daryn Lightwind in Teldrassil

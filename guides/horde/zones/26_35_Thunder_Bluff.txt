@@ -8,9 +8,29 @@
 #next 36-40 Desolace (H)
 
 step
-    .goto Thunder Bluff,34.40,46.87,0
+    .goto Thunder Bluff,61.54,80.92,0
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
+step
+    .goto Thunder Bluff,61.54,80.92
+    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
+    .turnin -1130,1 >>Turn in Melor Sends Word if you have it
+    .target Melor Stonehoof
+    .isOnQuest 1130
+step
+    .goto Thunder Bluff,54.97,51.41
+    >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
+    .turnin -1195,1 >>Turn in The Sacred Flame if you have it
+    .target Zangen Stonehoof
+    .isOnQuest 1195
+step
+    .goto Thunder Bluff,54.97,51.41
+    >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
+    .accept 1196 >>Accept The Sacred Flame
+    .target Zangen Stonehoof
+    *The Sacred Flame: keep it, you turn it in when you go to Rau Cliffrunner in Thousand Needles
+    *Only if you have done The Sacred Flame (1195, done in Ashenvale)
+    .isQuestTurnedIn 1195
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
@@ -27,29 +47,15 @@ step
     *Only if you have done Elder Knowledge (95664)
     .isQuestTurnedIn 95664
 step
-    .goto Thunder Bluff,54.97,51.41
-    >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
-    .turnin -1195,1 >>Turn in The Sacred Flame if you have it
-    .target Zangen Stonehoof
-    .isOnQuest 1195
+    .goto Mulgore,33.40,22.58
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    .turnin 98823 >>Turn in Earthen Echo
+    .target Muln Earthfury
+    .isOnQuest 98823
 step
-    .goto Thunder Bluff,54.97,51.41
-    >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
-    .accept 1196 >>Accept The Sacred Flame
-    .target Zangen Stonehoof
-    *The Sacred Flame: keep it, you turn it in when you go to Rau Cliffrunner in Thousand Needles
-    *Only if you have done The Sacred Flame (1195, starts in Thunder Bluff)
-    .isQuestTurnedIn 1195
-step
-    .goto Thunder Bluff,35.97,59.92,0
+    .goto Thunder Bluff,34.40,46.87,0
     >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
-step
-    .goto Thunder Bluff,35.97,59.92
-    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
-    .accept 1102 >>Accept A Vengeful Fate
-    .target Auld Stonespire
-    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
 step << Orc/Skyborne/Tauren/Troll
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
@@ -57,8 +63,8 @@ step << Orc/Skyborne/Tauren/Troll
     .target Sage Truthseeker
     *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
 step
-    .goto Mulgore,33.40,22.58
-    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
-    .turnin 98823 >>Turn in Earthen Echo
-    .target Muln Earthfury
-    .isOnQuest 98823
+    .goto Thunder Bluff,35.97,59.92
+    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
+    .accept 1102 >>Accept A Vengeful Fate
+    .target Auld Stonespire
+    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group

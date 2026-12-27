@@ -62,12 +62,12 @@ step
     .target Brother Paxton
 step
     .goto Elwynn Forest,49.17,36.55
-    >>Kill |cRXP_ENEMY_Kobold Vermin|r (Kobold Camp Cleanup)
     >>Kill |cRXP_ENEMY_Kobold Worker|r, |cRXP_ENEMY_Kobold Vermin|r or |cRXP_ENEMY_Kobold Laborer|r. Loot |cRXP_LOOT_Stolen Book|r (Rascally Rodents)
-    .complete 7,1
+    >>Kill |cRXP_ENEMY_Kobold Vermin|r (Kobold Camp Cleanup)
     .complete 91743,1
-    .mob Kobold Vermin
+    .complete 7,1
     .mob Kobold Worker
+    .mob Kobold Vermin
     .mob Kobold Laborer
 step
     .goto Elwynn Forest,49.61,40.41
@@ -220,8 +220,8 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
-    .turnin 54 >>Turn in Report to Goldshire
     .turnin 91775 >>Turn in Book Return
+    .turnin 54 >>Turn in Report to Goldshire
     .target Marshal Dughan
 step
     .goto Elwynn Forest,42.11,65.93,0
@@ -230,14 +230,9 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
-    .accept 62 >>Accept The Fargodeep Mine
     .accept 91777 >>Accept Rare Books
+    .accept 62 >>Accept The Fargodeep Mine
     .target Marshal Dughan
-step
-    .goto Elwynn Forest,43.32,65.70
-    >>Talk to |cRXP_FRIENDLY_William Pestle|r
-    .accept 60 >>Accept Kobold Candles
-    .target William Pestle
 step
     .goto Elwynn Forest,47.46,62.18
     >>Talk to |cRXP_FRIENDLY_Jason Mathers|r
@@ -260,14 +255,14 @@ step
     .target Jason Mathers
 step
     .goto Elwynn Forest,53.97,66.36
-    >>Kill |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
     >>Kill |cRXP_ENEMY_Murloc|r (Slimy Menace)
+    >>Kill |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
     >>Open |cRXP_PICK_Junk Pile|r. Loot |cRXP_LOOT_Shiny Junk|r (Bottles and Baubles)
-    .complete 99128,2
     .complete 99128,1
+    .complete 99128,2
     .complete 99143,1
-    .mob Murloc Streamrunner
     .mob Murloc
+    .mob Murloc Streamrunner
 step
     .goto Elwynn Forest,62.04,55.31
     >>Kill |cRXP_ENEMY_Geosculptor Yip|r (elite, bring help). Loot |cRXP_LOOT_Geomancy for Curious Young Wizards|r (Rare Books)
@@ -290,11 +285,10 @@ step
     .accept 99129 >>Accept A Man About a Murloc
     .target Jason Mathers
 step
-    .goto Elwynn Forest,43.77,65.80
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r
-    .turnin -69,1 >>Turn in The Legend of Stalvan if you have it
-    .target Innkeeper Farley
-    .isOnQuest 69
+    .goto Elwynn Forest,43.32,65.70
+    >>Talk to |cRXP_FRIENDLY_William Pestle|r
+    .accept 60 >>Accept Kobold Candles
+    .target William Pestle
 step
     .goto Elwynn Forest,42.14,67.26
     >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
@@ -366,8 +360,8 @@ step
 step
     .goto Elwynn Forest,42.14,67.26
     >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
-    .turnin 47 >>Turn in Gold Dust Exchange
     .turnin 99130 >>Turn in An Enticing Offer
+    .turnin 47 >>Turn in Gold Dust Exchange
     .accept 99131 >>Accept Baited for Success
     .target Remy "Two Times"
 step

@@ -8,11 +8,11 @@
 #next 19-20 Hillsbrad Foothills (H)
 
 step
-    .goto Undercity,53.74,54.46,0
+    .goto Undercity,58.08,89.51,0
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Undercity,53.74,54.46,0
+    .goto Undercity,58.08,89.51,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Recipe For Death: from Apothecary Renferrel in Silverpine Forest
     +On my way
@@ -28,7 +28,7 @@ step
     .accept 97292 >>Accept Unending Torment
     .target Master Apothecary Faranell
     *Unending Torment: a quest of Ruins of Lordaeron, done there or close by
-    *Only if you have done Unending Torment (97291, starts in Undercity)
+    *Only if you have done Unending Torment (97291, done in Ruins of Lordaeron)
     .isQuestTurnedIn 97291
 step
     .goto Undercity,48.82,69.28

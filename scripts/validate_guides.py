@@ -96,7 +96,7 @@ ARGUMENTS = {
     ".accept": r"\d+ >>.+",
     ".complete": r"\d+,[1-9]\d*",
     ".turnin": r"(\d+|-\d+,1) >>.+",
-    ".xp": r"[1-9]\d?",
+    ".xp": r"[1-9]\d?|<[1-9]\d?,1",
     ".isOnQuest": r"\d+(,\d+)*",
     ".isQuestTurnedIn": r"\d+(,\d+)*",
 }
@@ -231,7 +231,7 @@ def check_escorts(path, lines: list[str]) -> list[str]:
             for title in titles:
                 start, quest = accepted.get(title, (idx, 0))
                 escort = quest in ESCORTS or (ESCORT.search(text) and not text.startswith(NOT_AN_EVENT))
-                if not quest or not escort or quest in seen or text.startswith(NOT_AN_EVENT):
+                if not quest or not escort or quest in seen or text.startswith("You already carry"):
                     continue
                 seen.add(quest)
                 between = {t for _, other in steps[start + 1 : idx] for row in other for t in told(row, names)[1]} - {title}

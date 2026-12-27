@@ -63,7 +63,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .accept 3782 >>Accept Morrowgrain Research
     .target Arch Druid Hamuul Runetotem
-    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
+    *Only if you have done Un'Goro Soil (3761, done in Un'Goro Crater)
     .isQuestTurnedIn 3761
 step
     .goto Thunder Bluff,75.65,31.61
@@ -109,6 +109,11 @@ step
     .target Bashana Runetotem
     .isOnQuest 3786
 step
+    .goto Thunder Bluff,45.81,64.71
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
+    .accept 3762 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Pala
+step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .accept 2965 >>Accept Portents of Uldum
@@ -121,10 +126,11 @@ step
     .target Sage Truthseeker
     .isOnQuest 2968
 step
-    .goto Thunder Bluff,45.81,64.71
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
-    .accept 3762 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Pala
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
+    .turnin -3518,1 >>Turn in Delivery to Magatha Grimtotem if you have it
+    .target Magatha Grimtotem
+    .isOnQuest 3518
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r

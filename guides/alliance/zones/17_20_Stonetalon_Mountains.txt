@@ -8,7 +8,7 @@
 #next 21-25 Stonetalon Mountains (A)
 
 step
-    .goto Stonetalon Mountains,59.52,67.15,0
+    .goto Stonetalon Mountains,74.40,85.70,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *On Guard in Stonetalon: from Sentinel Thenysil in Ashenvale
     *Ineptitude + Chemicals = Fun: from Lomac Gearstrip in Ironforge

@@ -8,11 +8,11 @@
 #next 17-20 Duskwood (A)
 
 step
-    .goto Westfall,41.51,66.73,0
+    .goto Westfall,30.01,86.02,0
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Westfall,41.51,66.73,0
+    .goto Westfall,30.01,86.02,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Oh Brother...: level 17, from Wilder Thistlenettle in Stormwind City
     *Devils in Westfall: level 18, from Collin Mauren in Stormwind City
@@ -100,13 +100,14 @@ step
     .target Captain Grayson
 step
     .goto Westfall,41.51,66.73,0
-    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
-    .xp 25
+    >>|cRXP_WARN_The rest of this guide is for level 25 and up. It's skipped if you're lower: come back for it then|r
+    +Go on
 step
     .goto Westfall,41.51,66.73
     >>Click |cRXP_PICK_Old Footlocker|r
     .turnin -67,1 >>Turn in The Legend of Stalvan if you have it
     .isOnQuest 67
+    .xp <25,1
 step
     .goto Westfall,41.51,66.73
     >>Click |cRXP_PICK_Old Footlocker|r
@@ -114,3 +115,4 @@ step
     *The Legend of Stalvan: keep it, you turn it in when you go to Clerk Daltry in Duskwood
     *Only if you have done The Legend of Stalvan (67, starts in Duskwood)
     .isQuestTurnedIn 67
+    .xp <25,1

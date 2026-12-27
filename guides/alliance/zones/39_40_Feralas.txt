@@ -8,7 +8,7 @@
 #next 41-45 Feralas (A)
 
 step
-    .goto Feralas,89.64,46.57,0
+    .goto Feralas,89.42,45.99,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Lonebrow's Journal: from Henrig Lonebrow's Journal in Thousand Needles
     +On my way
@@ -24,7 +24,7 @@ step
     .accept 98156 >>Accept Packaged Pristine Pelts
     .target Kristy Grant
     *Packaged Pristine Pelts: keep it, you turn it in when you go to Kimberly Grant in Stormwind City
-    *Only if you have done Pristine Pesterhide Pelts (98155, starts in Feralas)
+    *Only if you have done Pristine Pesterhide Pelts (98155, done in Thousand Needles)
     .isQuestTurnedIn 98155
 step
     .goto Feralas,89.64,46.57

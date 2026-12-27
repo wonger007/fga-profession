@@ -8,28 +8,48 @@
 #next 12-20 Dun Morogh (A)
 
 step
-    .goto Dun Morogh,46.73,53.83,0
+    .goto Dun Morogh,45.85,49.37,0
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
-    .goto Dun Morogh,46.73,53.83,0
+    .goto Dun Morogh,45.85,49.37,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fishin' Time: level 9, from Gilbert Gray in Stormwind City
     +On my way
+step
+    .goto Ironforge,67.66,44.21
+    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
+    .accept 95041 >>Accept Data Hoarders (level 7)
+    .target Jemma Quikswitch
+step
+    .goto Dun Morogh,45.85,49.37
+    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
+    .accept 412 >>Accept Operation Recombobulation (level 7)
+    .target Razzle Sprysprocket
 step
     .goto Dun Morogh,30.19,45.73
     >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
     .accept 315 >>Accept The Perfect Stout
     .target Rejold Barleybrew
 step
-    .goto Dun Morogh,31.53,44.65
-    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
-    .accept 98326 >>Accept Frosthowl
-    .target Gretta Ganter
+    .goto Dun Morogh,25.69,42.98
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
+    >>Open |cRXP_PICK_Snowdrift|r. Loot |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
+    .complete 412,1
+    .complete 412,2
+    .complete 95041,1
+    .mob Leper Gnome
+    .mob Gibblewilt
 step
     .goto Dun Morogh,41.40,44.22
     >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
     .complete 315,1
+step
+    .goto Dun Morogh,31.53,44.65
+    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
+    .accept 98326 >>Accept Frosthowl
+    .target Gretta Ganter
 step
     .goto Dun Morogh,30.19,45.73
     >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
@@ -41,34 +61,15 @@ step
     .complete 98326,1
     .mob Frosthowl
 step
-    .goto Dun Morogh,46.02,51.68
-    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
-    .accept 415 >>Accept Rejold's New Brew (level 8)
-    .target Tharek Blackstone
-step
-    .goto Dun Morogh,45.85,49.37
-    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
-    .accept 412 >>Accept Operation Recombobulation (level 7)
-    .target Razzle Sprysprocket
-step
-    .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
-    .turnin 415 >>Turn in Rejold's New Brew
-    .accept 413 >>Accept Shimmer Stout (level 8)
-    .target Rejold Barleybrew
-step
-    .goto Dun Morogh,25.69,42.98
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
-    .complete 412,1
-    .complete 412,2
-    .mob Leper Gnome
-    .mob Gibblewilt
-step
     .goto Dun Morogh,45.85,49.37
     >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
     .turnin 412 >>Turn in Operation Recombobulation
     .target Razzle Sprysprocket
+step
+    .goto Dun Morogh,46.02,51.68
+    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
+    .accept 415 >>Accept Rejold's New Brew (level 8)
+    .target Tharek Blackstone
 step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
@@ -83,6 +84,28 @@ step
     *Only if you have done Frostmane Hold (287, starts in Dun Morogh); Secure the Mountain (98323, in the 1-5 guide)
     .isQuestTurnedIn 287
     .isQuestTurnedIn 98323
+step
+    .goto Dun Morogh,30.19,45.73
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    .turnin 415 >>Turn in Rejold's New Brew
+    .accept 413 >>Accept Shimmer Stout (level 8)
+    .target Rejold Barleybrew
+step
+    .goto Dun Morogh,31.53,44.65
+    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
+    .turnin 98326 >>Turn in Frosthowl
+    .target Gretta Ganter
+step
+    .goto Ironforge,39.55,57.49
+    >>Talk to |cRXP_FRIENDLY_Senator Barin Redstone|r
+    .turnin 291 >>Turn in The Reports
+    .target Senator Barin Redstone
+    .isOnQuest 291
+step
+    .goto Ironforge,67.66,44.21
+    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
+    .turnin 95041 >>Turn in Data Hoarders
+    .target Jemma Quikswitch
 step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
@@ -185,52 +208,24 @@ step
     .turnin 95212 >>Turn in Never Saddle on Quality
     .target Rudra Amberstill
 step
-    .goto Ironforge,67.66,44.21
-    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
-    .accept 95041 >>Accept Data Hoarders (level 7)
-    .target Jemma Quikswitch
-step
-    .goto Ironforge,39.55,57.49
-    >>Talk to |cRXP_FRIENDLY_Senator Barin Redstone|r
-    .turnin 291 >>Turn in The Reports
-    .target Senator Barin Redstone
-    .isOnQuest 291
-step
-    .goto Dun Morogh,26.35,41.21
-    >>Open |cRXP_PICK_Snowdrift|r. Loot |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
-    .complete 95041,1
-step
-    .goto Dun Morogh,31.53,44.65
-    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
-    .turnin 98326 >>Turn in Frosthowl
-    .target Gretta Ganter
-step
-    .goto Dun Morogh,31.53,44.65,0
+    .goto Dun Morogh,63.08,49.85,0
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
-    .goto Dun Morogh,31.53,44.65
-    >>Buy |cRXP_LOOT_Shiny Bauble|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
-    >>Buy |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
-    *Fishin' Time: keep it, you turn it in when you go to Gilbert Gray in Stormwind City
-    .complete 95065,1
-    .complete 95065,2
-    .target Gretta Ganter
-    .isOnQuest 95065
+    .goto Dun Morogh,63.08,49.85
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .accept 314 >>Accept Protecting the Herd
+    .target Rudra Amberstill
 step
-    .goto Dun Morogh,34.57,51.65
-    >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
-    .accept 312 >>Accept Tundra MacGrann's Stolen Stash
-    .target Tundra MacGrann
+    .goto Dun Morogh,62.62,46.05
+    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
+    .complete 314,1
+    .mob Vagash
 step
-    .goto Dun Morogh,38.51,53.93
-    >>Open |cRXP_PICK_MacGrann's Meat Locker|r. Loot |cRXP_LOOT_MacGrann's Dried Meats|r (Tundra MacGrann's Stolen Stash)
-    .complete 312,1
-step
-    .goto Dun Morogh,34.57,51.65
-    >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
-    .turnin 312 >>Turn in Tundra MacGrann's Stolen Stash
-    .target Tundra MacGrann
+    .goto Dun Morogh,63.08,49.85
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .turnin 314 >>Turn in Protecting the Herd
+    .target Rudra Amberstill
 step
     .goto Dun Morogh,50.44,49.09
     >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r
@@ -264,22 +259,25 @@ step
     .turnin 96390 >>Turn in Nip 'Em in the Bud
     .target Earthseer Farsen
 step
-    .goto Dun Morogh,63.08,49.85
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 314 >>Accept Protecting the Herd
-    .target Rudra Amberstill
+    .goto Dun Morogh,34.57,51.65
+    >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
+    .accept 312 >>Accept Tundra MacGrann's Stolen Stash
+    .target Tundra MacGrann
 step
-    .goto Dun Morogh,62.62,46.05
-    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
-    .complete 314,1
-    .mob Vagash
+    .goto Dun Morogh,38.51,53.93
+    >>Open |cRXP_PICK_MacGrann's Meat Locker|r. Loot |cRXP_LOOT_MacGrann's Dried Meats|r (Tundra MacGrann's Stolen Stash)
+    .complete 312,1
 step
-    .goto Dun Morogh,63.08,49.85
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .turnin 314 >>Turn in Protecting the Herd
-    .target Rudra Amberstill
+    .goto Dun Morogh,34.57,51.65
+    >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
+    .turnin 312 >>Turn in Tundra MacGrann's Stolen Stash
+    .target Tundra MacGrann
 step
-    .goto Ironforge,67.66,44.21
-    >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
-    .turnin 95041 >>Turn in Data Hoarders
-    .target Jemma Quikswitch
+    .goto Dun Morogh,31.53,44.65
+    >>Buy |cRXP_LOOT_Shiny Bauble|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
+    >>Buy |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
+    *Fishin' Time: keep it, you turn it in when you go to Gilbert Gray in Stormwind City
+    .complete 95065,1
+    .complete 95065,2
+    .target Gretta Ganter
+    .isOnQuest 95065

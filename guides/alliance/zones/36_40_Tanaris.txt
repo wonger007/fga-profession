@@ -8,7 +8,7 @@
 #next 41-45 Tanaris (A)
 
 step
-    .goto Tanaris,50.96,27.24,0
+    .goto Tanaris,67.60,23.15,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shipping and Handling: from Friz Frazzlespark in Riverglades
     *Safety First: from Razzeric in Thousand Needles

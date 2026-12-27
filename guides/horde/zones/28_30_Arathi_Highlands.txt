@@ -8,7 +8,7 @@
 #next 31-35 Arathi Highlands (H)
 
 step
-    .goto Arathi Highlands,74.72,36.29,0
+    .goto Arathi Highlands,74.24,33.92,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Eagle's Fist: from Carved Figurine in Loch Modan
     *The Hammer May Fall: from Tallow in Hillsbrad Foothills

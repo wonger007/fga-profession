@@ -8,11 +8,11 @@
 #next 27-30 Hillsbrad Foothills (H)
 
 step
-    .goto Silverpine Forest,43.42,40.86,0
+    .goto Silverpine Forest,44.20,39.81,0
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Silverpine Forest,43.42,40.86,0
+    .goto Silverpine Forest,44.20,39.81,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Husband's Revenge: level 17, from Raleigh Andrean in Undercity
     +On my way

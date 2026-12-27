@@ -31,7 +31,7 @@ step
     .accept 6627 >>Accept Test of Lore
     .target Braug Dimspirit
     *Test of Lore: needed for quests in Scarlet Monastery
-    *Only if you have done Test of Lore (1154, starts in Stonetalon Mountains)
+    *Only if you have done Test of Lore (1154, done in Ashenvale)
     .isQuestTurnedIn 1154
 step
     .goto Stonetalon Mountains,78.80,45.69

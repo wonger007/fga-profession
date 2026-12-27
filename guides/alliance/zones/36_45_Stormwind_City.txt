@@ -56,7 +56,7 @@ step
     .target Brohann Caskbelly
     *To The Hinterlands: keep it, you turn it in when you go to Falstad Wildhammer in The Hinterlands
     *To The Hinterlands: needed for quests in The Temple of Atal'Hakkar
-    *Only if you have done In Search of The Temple (1448, starts in Stormwind City)
+    *Only if you have done In Search of The Temple (1448, done in Swamp of Sorrows)
     .isQuestTurnedIn 1448
 step
     .goto Stormwind City,69.45,40.40
@@ -64,6 +64,12 @@ step
     .turnin -1469,1 >>Turn in Rhapsody's Tale if you have it
     .target Brohann Caskbelly
     .isOnQuest 1469
+step
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    .turnin -94894,1 >>Turn in The Twilight Threat if you have it
+    .target Highlord Bolvar Fordragon
+    .isOnQuest 94894
 step
     .goto Stormwind City,48.71,87.62
     >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r

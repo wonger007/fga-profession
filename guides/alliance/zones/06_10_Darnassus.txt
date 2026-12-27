@@ -23,7 +23,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
     .accept 2520 >>Accept Sathrah's Sacrifice
     .target Priestess A'moora
-    *Only if you have done Tears of the Moon (2518, starts in Darnassus)
+    *Only if you have done Tears of the Moon (2518, done in Teldrassil)
     .isQuestTurnedIn 2518
 step
     .goto Darnassus,28.94,45.80
@@ -47,7 +47,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
     .accept 2498 >>Accept Return to Denalan
     .target Rellian Greenspyre
-    *Only if you have done Tumors (923, starts in Darnassus)
+    *Only if you have done Tumors (923, done in Teldrassil)
     .isQuestTurnedIn 923
 step
     .goto Darnassus,33.39,16.77
@@ -118,16 +118,9 @@ step
     .target Tyrande Whisperwind
     .isOnQuest 98065
 step
-    .goto Darnassus,39.10,81.59,0
+    .goto Darnassus,70.68,45.38,0
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
-step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
-    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
-    .turnin -2972,1 >>Turn in Doling Justice if you have it
-    .target Tyrande Whisperwind
-    .isOnQuest 1081,2972
 step << NightElf
     .goto Darnassus,70.68,45.38
     >>Talk to |cRXP_FRIENDLY_Mydrannul|r

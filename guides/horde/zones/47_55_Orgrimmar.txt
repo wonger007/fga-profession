@@ -41,9 +41,15 @@ step
     *Only if you have done Delivery to Jes'rimon (3541, starts in Azshara)
     .isQuestTurnedIn 3541
 step
-    .goto Orgrimmar,56.26,46.68,0
+    .goto Orgrimmar,75.23,34.24,0
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
     .xp 50
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .turnin -91531,1 >>Turn in Revenge Exacted if you have it
+    .target Belgrom Rockmaul
+    .isOnQuest 91531
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r

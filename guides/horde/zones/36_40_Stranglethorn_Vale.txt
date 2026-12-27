@@ -8,11 +8,11 @@
 #next 41-45 Stranglethorn Vale (H)
 
 step
-    .goto Stranglethorn Vale,35.55,10.55,0
+    .goto Stranglethorn Vale,32.16,27.72,0
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Stranglethorn Vale,35.55,10.55,0
+    .goto Stranglethorn Vale,32.16,27.72,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Sunken Treasure: from Shakes O'Breen in Arathi Highlands
     *On the Lam: from Bibbly F'utzbuckle in Desolace

@@ -8,11 +8,11 @@
 #next 56-60 Burning Steppes (H)
 
 step
-    .goto Swamp of Sorrows,44.97,57.37,0
+    .goto Swamp of Sorrows,25.98,31.40,0
     >>|cRXP_WARN_The quests in this guide are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
 step
-    .goto Swamp of Sorrows,44.97,57.37,0
+    .goto Swamp of Sorrows,25.98,31.40,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Abridged Notes on Draenethyst: from Azore Aldamort in Desolace
     +On my way
@@ -72,7 +72,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 2702 >>Accept Heroes of Old
     .target Fallen Hero of the Horde
-    *Only if you have done The Stones That Bind Us (2681, starts in Swamp of Sorrows)
+    *Only if you have done The Stones That Bind Us (2681, done in Blasted Lands)
     .isQuestTurnedIn 2681
 step
     .goto Swamp of Sorrows,34.29,66.14

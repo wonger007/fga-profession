@@ -8,7 +8,7 @@
 #next 46-50 Feralas (A)
 
 step
-    .goto Feralas,60.03,66.38,0
+    .goto Feralas,45.44,64.96,0
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -76,30 +76,6 @@ step
     .complete 2870,1
     .mob Lord Shalzaru
     .isOnQuest 2870
-step
-    .goto Feralas,60.03,66.38
-    >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
-    .mob Gordunni Shaman
-    .mob Gordunni Brute
-    .mob Gordunni Mage-Lord
-    .collect 8705,1,2766
-    .use 8705
-    .accept 2766 >>Accept Find OOX-22/FE!
-step
-    .goto Feralas,60.03,66.38
-    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The High Wilderness)
-    .complete 2982,2
-    .mob Gordunni Shaman
-step
-    .goto Feralas,58.93,64.15
-    >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The High Wilderness)
-    .complete 2982,1
-    .mob Gordunni Warlock
-step
-    .goto Feralas,60.38,57.09
-    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
-    .complete 2982,3
-    .mob Gordunni Brute
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
@@ -189,6 +165,30 @@ step
     .target Kindal Moonweaver
     *An Orphan Looking For a Home: keep it, you turn it in when you go to Quentin in Thousand Needles
 step
+    .goto Feralas,60.38,57.09
+    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
+    .complete 2982,3
+    .mob Gordunni Brute
+step
+    .goto Feralas,60.03,66.38
+    >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
+    .mob Gordunni Shaman
+    .mob Gordunni Brute
+    .mob Gordunni Mage-Lord
+    .collect 8705,1,2766
+    .use 8705
+    .accept 2766 >>Accept Find OOX-22/FE!
+step
+    .goto Feralas,60.03,66.38
+    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The High Wilderness)
+    .complete 2982,2
+    .mob Gordunni Shaman
+step
+    .goto Feralas,58.93,64.15
+    >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The High Wilderness)
+    .complete 2982,1
+    .mob Gordunni Warlock
+step
     .goto Feralas,52.69,57.24
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
     .complete 2821,1
@@ -218,11 +218,6 @@ step
     .accept 4266 >>Accept A Hero's Welcome
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4265
-step
-    .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .turnin 2982 >>Turn in The High Wilderness
-    .target Angelas Moonbreeze
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
@@ -260,6 +255,11 @@ step
     .turnin 2821 >>Turn in The Mark of Quality
     .target Pratt McGrubben
 step
+    .goto Feralas,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .turnin 2982 >>Turn in The High Wilderness
+    .target Angelas Moonbreeze
+step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
     .accept 2939 >>Accept In Search of Knowledge (level 42)
@@ -283,8 +283,8 @@ step
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7003 >>Accept Zapped Giants
     .accept 7721 >>Accept Fuel for the Zapping
+    .accept 7003 >>Accept Zapped Giants
     .target Zorbin Fandazzle
 step
     .goto Feralas,42.10,38.61

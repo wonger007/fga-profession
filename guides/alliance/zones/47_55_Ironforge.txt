@@ -8,11 +8,11 @@
 #next 56-60 Burning Steppes (A)
 
 step
-    .goto Ironforge,77.54,11.82,0
+    .goto Ironforge,69.93,18.55,0
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto Ironforge,77.54,11.82,0
+    .goto Ironforge,69.93,18.55,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Suntara Stones: from Singed Letter in Searing Gorge
     *Return to Ironforge: from Uldum Pedestal in Tanaris
@@ -92,6 +92,13 @@ step
     .accept 5090 >>Accept A Call to Arms: The Plaguelands!
     .target Courier Hammerfall
     *A Call to Arms: The Plaguelands!: keep it, you turn it in when you go to Commander Ashlam Valorfist in Western Plaguelands
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
+    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 4361,4363
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r

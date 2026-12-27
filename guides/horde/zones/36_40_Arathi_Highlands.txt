@@ -8,11 +8,11 @@
 #next 41-45 The Hinterlands (H)
 
 step
-    .goto Arathi Highlands,73.80,33.96,0
+    .goto Arathi Highlands,93.83,71.43,0
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Arathi Highlands,73.80,33.96,0
+    .goto Arathi Highlands,93.83,71.43,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *No Honor Among Thieves: level 37, from Tokal in Stranglethorn Vale
     *Summoning the Princess: level 47, from Theldurin the Lost in Badlands

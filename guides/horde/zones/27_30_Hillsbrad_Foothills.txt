@@ -8,7 +8,7 @@
 #next 31-35 Alterac Mountains (H)
 
 step
-    .goto Hillsbrad Foothills,63.24,20.66,0
+    .goto Hillsbrad Foothills,43.36,68.20,0
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -83,21 +83,18 @@ step
     .isOnQuest 517
 step
     .goto Hillsbrad Foothills,71.58,79.57
-    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
-    .complete 541,1
-    .mob Dun Garok Mountaineer
-    .isOnQuest 541
-step
-    .goto Hillsbrad Foothills,71.58,79.57
     >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r, |cRXP_ENEMY_Dun Garok Rifleman|r or |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help). Loot |cRXP_LOOT_Humbert's Sword|r (Humbert's Sword)
     .complete 547,1
     .mob Dun Garok Mountaineer
     .mob Dun Garok Rifleman
     .mob Dun Garok Priest
 step
-    .goto Hillsbrad Foothills,70.68,78.60
+    .goto Hillsbrad Foothills,71.58,79.57
+    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Dun Garok Rifleman|r (elite, bring help) (Battle of Hillsbrad)
+    .complete 541,1
     .complete 541,2
+    .mob Dun Garok Mountaineer
     .mob Dun Garok Rifleman
     .isOnQuest 541
 step
@@ -157,6 +154,12 @@ step
     .accept 1361 >>Accept Regthar Deathgate
     .target Krusk
     *Regthar Deathgate: keep it, you turn it in when you go to Regthar Deathgate in The Barrens
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
+    .accept 96986 >>Accept The Grave Knight
+    .target Melisara
+    *The Grave Knight: done inside City of Dalaran. Pick it up now, finish it with a group
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
@@ -223,12 +226,6 @@ step
     .turnin 544 >>Turn in Prison Break In
     .target Magus Wordeen Voidglare
 step
-    .goto Hillsbrad Foothills,62.63,20.65
-    >>Talk to |cRXP_FRIENDLY_Melisara|r
-    .accept 96986 >>Accept The Grave Knight
-    .target Melisara
-    *The Grave Knight: done inside City of Dalaran. Pick it up now, finish it with a group
-step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
     .turnin 533 >>Turn in Infiltration
@@ -259,9 +256,11 @@ step
     *The Hammer May Fall: also to do elsewhere: kill Boulderfist Ogre in Arathi Highlands (36, 45)
     *The Hammer May Fall: also to do elsewhere: kill Boulderfist Enforcer in Arathi Highlands (32, 45)
 step
-    .goto Alterac Mountains,37.55,66.24
-    >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
-    .complete 553,3
+    .goto Hillsbrad Foothills,43.89,28.06
+    >>Go to |cRXP_PICK_Flame of Azel|r and do what the quest asks (Helcular's Revenge)
+    >>Go to |cRXP_PICK_Flame of Veraz|r and do what the quest asks (Helcular's Revenge)
+    .complete 553,1
+    .complete 553,2
     .use 3710
 step
     .goto Alterac Mountains,23.31,54.14
@@ -269,11 +268,9 @@ step
     .complete 557,1
     .mob Elemental Slave
 step
-    .goto Hillsbrad Foothills,44.05,26.55
-    >>Go to |cRXP_PICK_Flame of Veraz|r and do what the quest asks (Helcular's Revenge)
-    >>Go to |cRXP_PICK_Flame of Azel|r and do what the quest asks (Helcular's Revenge)
-    .complete 553,2
-    .complete 553,1
+    .goto Alterac Mountains,37.55,66.24
+    >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
+    .complete 553,3
     .use 3710
 step
     .goto Hillsbrad Foothills,61.50,20.93

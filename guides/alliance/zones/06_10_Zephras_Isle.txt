@@ -5,10 +5,10 @@
 << Alliance
 #name 06-10 Zephras Isle (A)
 #displayname 6-10 Zephras Isle
-#next 11-15 The Barrens (A)
+#next 09-10 Westfall (A)
 
 step
-    .goto 2521,66.17,76.51,0
+    .goto 2521,65.96,74.31,0
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step

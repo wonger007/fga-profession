@@ -8,7 +8,7 @@
 #next 57-60 Eastern Plaguelands (H)
 
 step
-    .goto Eastern Plaguelands,63.43,7.84,0
+    .goto Eastern Plaguelands,71.70,50.04,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Lost Tablets of Mosh'aru: level 55, from Prospector Ironboot in Tanaris
     *Little Pamela: from Marlene Redpath in Western Plaguelands
@@ -37,17 +37,15 @@ step
     *Only if you have done Brother Carlin (5210, starts in Western Plaguelands)
     .isQuestTurnedIn 5210
 step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
-    .accept 5503 >>Accept Argent Dawn Commission
-    .turnin 5503 >>Turn in Argent Dawn Commission
-    .target Duke Nicholas Zverenhoff
-step
     .goto Eastern Plaguelands,69.93,53.72
     >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
     .accept 6021 >>Accept Zaeldarr the Outcast
     .target Caretaker Alen
+step
+    .goto Eastern Plaguelands,46.86,55.43
+    >>Open |cRXP_PICK_Shattered Sword of Marduk|r. Loot |cRXP_LOOT_Shattered Sword of Marduk|r (Villains of Darrowshire)
+    .complete 5181,2
+    .isOnQuest 5181
 step
     .goto Eastern Plaguelands,31.15,77.98
     >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r
@@ -109,6 +107,11 @@ step
     .complete 5542,1
     .mob Plaguehound Runt
 step
+    .goto Eastern Plaguelands,24.71,57.47
+    >>Kill |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
+    .complete 5543,1
+    .mob Plaguebat
+step
     .goto Eastern Plaguelands,44.34,41.18
     >>Open |cRXP_PICK_Horgus' Skull|r. Loot |cRXP_LOOT_Skull of Horgus|r (Villains of Darrowshire)
     .complete 5181,1
@@ -119,25 +122,11 @@ step
     .complete 5542,2
     .mob Plaguehound
 step
-    .goto Eastern Plaguelands,46.86,55.43
-    >>Open |cRXP_PICK_Shattered Sword of Marduk|r. Loot |cRXP_LOOT_Shattered Sword of Marduk|r (Villains of Darrowshire)
-    .complete 5181,2
-    .isOnQuest 5181
-step
-    .goto Eastern Plaguelands,47.07,65.34
-    >>Kill |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
-    .complete 5543,1
-    .mob Plaguebat
-step
-    .goto Eastern Plaguelands,69.93,53.72
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
-    .turnin 6021 >>Turn in Zaeldarr the Outcast
-    .target Caretaker Alen
-step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5241 >>Turn in Uncle Carlin
+    .turnin 5181 >>Turn in Villains of Darrowshire
     .target Carlin Redpath
+    .isOnQuest 5181
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
@@ -147,13 +136,30 @@ step
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5181 >>Turn in Villains of Darrowshire
+    .turnin 5241 >>Turn in Uncle Carlin
+    .accept 5211 >>Accept Defenders of Darrowshire
     .target Carlin Redpath
-    .isOnQuest 5181
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
+    .accept 5503 >>Accept Argent Dawn Commission
+    .turnin 5503 >>Turn in Argent Dawn Commission
+    .target Duke Nicholas Zverenhoff
+step
+    .goto Eastern Plaguelands,51.72,58.32
+    >>Go to |cRXP_PICK_Darrowshire Spirit|r and do what the quest asks (Defenders of Darrowshire)
+    .complete 5211,1
+    .target Darrowshire Spirit
+step
+    .goto Eastern Plaguelands,69.93,53.72
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
+    .turnin 6021 >>Turn in Zaeldarr the Outcast
+    .target Caretaker Alen
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .accept 5211 >>Accept Defenders of Darrowshire
+    .turnin 5211 >>Turn in Defenders of Darrowshire
     .target Carlin Redpath
 step
     .goto Eastern Plaguelands,70.88,48.21
@@ -167,16 +173,6 @@ step
     .accept 97986 >>Accept Argent Arbiter (level 53)
     .target Argent Medic
     .isQuestTurnedIn 8152
-step
-    .goto Eastern Plaguelands,57.32,32.01
-    >>Go to |cRXP_PICK_Darrowshire Spirit|r and do what the quest asks (Defenders of Darrowshire)
-    .complete 5211,1
-    .target Darrowshire Spirit
-step
-    .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
-    .turnin 5211 >>Turn in Defenders of Darrowshire
-    .target Carlin Redpath
 step
     .goto Eastern Plaguelands,50.97,45.73
     >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
@@ -229,8 +225,8 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5542 >>Turn in Demon Dogs
     .turnin 5543 >>Turn in Blood Tinged Skies
+    .turnin 5542 >>Turn in Demon Dogs
     .turnin 5544 >>Turn in Carrion Grubbage
     .accept 5742 >>Accept Redemption
     .target Tirion Fordring
@@ -292,10 +288,22 @@ step
     .target Nathanos Blightcaller
     *Un-Life's Little Annoyances: needed for quests in Stratholme
 step
-    .goto Eastern Plaguelands,43.46,51.71
-    >>Kill |cRXP_ENEMY_Noxious Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,1
-    .mob Noxious Plaguebat
+    .goto Eastern Plaguelands,44.81,31.04
+    >>Kill |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,2
+    .mob Monstrous Plaguebat
+step
+    .goto Eastern Plaguelands,63.43,7.84
+    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    *The Lost Tablets of Mosh'aru: keep it, you turn it in when you go to Prospector Ironboot in Tanaris
+    .complete 5065,1
+    .complete 5065,2
+    .isOnQuest 5065
+step
+    .goto Eastern Plaguelands,62.53,26.81
+    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
+    .complete 5845,1
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
@@ -318,28 +326,15 @@ step
     .accept 6041 >>Accept When Smokey Sings, I Get Violent
     .target Smokey LaRue
 step
-    .goto Eastern Plaguelands,62.53,26.81
-    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
-    .complete 5845,1
+    .goto Eastern Plaguelands,43.46,51.71
+    >>Kill |cRXP_ENEMY_Noxious Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,1
+    .mob Noxious Plaguebat
 step
-    .goto Eastern Plaguelands,63.76,10.22
-    >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    *The Lost Tablets of Mosh'aru: keep it, you turn it in when you go to Prospector Ironboot in Tanaris
-    .complete 5065,2
-    .complete 5065,1
-    .isOnQuest 5065
-step
-    .goto Eastern Plaguelands,44.66,18.62
-    >>Kill |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,2
-    .mob Monstrous Plaguebat
-step
-    .goto Eastern Plaguelands,24.73,17.85
-    >>Go to |cRXP_PICK_Scourge Structure|r and do what the quest asks (When Smokey Sings, I Get Violent)
-    .complete 6041,1
-    .use 15736
-    .target Scourge Structure
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin 6042 >>Turn in Un-Life's Little Annoyances
+    .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -349,10 +344,11 @@ step
     *Of Love and Family: keep it, you turn it in when you go to Artist Renfray in Western Plaguelands
     *Of Love and Family: needed for quests in Stratholme
 step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin 6042 >>Turn in Un-Life's Little Annoyances
-    .target Nathanos Blightcaller
+    .goto Eastern Plaguelands,22.69,29.17
+    >>Go to |cRXP_PICK_Scourge Structure|r and do what the quest asks (When Smokey Sings, I Get Violent)
+    .complete 6041,1
+    .use 15736
+    .target Scourge Structure
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r

@@ -8,7 +8,7 @@
 #next 36-40 Desolace (A)
 
 step
-    .goto Desolace,66.74,10.87,0
+    .goto Desolace,66.20,9.63,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Reclaimers' Business in Desolace: from Roetten Stonehammer in Ironforge
     +On my way

@@ -8,11 +8,11 @@
 #next 51-55 Azshara (A)
 
 step
-    .goto Azshara,36.91,53.17,0
+    .goto Azshara,11.81,78.36,0
     >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
-    .goto Azshara,36.91,53.17,0
+    .goto Azshara,11.81,78.36,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Arcane Runes: level 49, from Tymor in Ironforge
     *A Taste of Home: level 49, from Arille Azuregaze in Alterac Mountains

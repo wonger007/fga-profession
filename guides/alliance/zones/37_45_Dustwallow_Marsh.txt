@@ -8,11 +8,11 @@
 #next 48-50 Dustwallow Marsh (A)
 
 step
-    .goto Dustwallow Marsh,29.83,48.24,0
+    .goto Dustwallow Marsh,67.88,48.24,0
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Dustwallow Marsh,29.83,48.24,0
+    .goto Dustwallow Marsh,67.88,48.24,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *James Hyal: from Vincent Hyal in Wetlands
     +On my way
@@ -101,10 +101,11 @@ step
     .target Balos Jacken
     .isQuestTurnedIn 1286
 step
-    .goto Dustwallow Marsh,65.50,45.39
-    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
-    .turnin 98233 >>Turn in Sword in the Slime
-    .target Guard Jameson
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
+    .turnin 1287 >>Turn in The Deserters
+    .target Captain Garran Vimes
+    .isOnQuest 1287
 step
     .goto Dustwallow Marsh,66.34,45.47
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
@@ -112,11 +113,10 @@ step
     .target Morgan Stern
     .isOnQuest 1258
 step
-    .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
-    .turnin 1287 >>Turn in The Deserters
-    .target Captain Garran Vimes
-    .isOnQuest 1287
+    .goto Dustwallow Marsh,65.50,45.39
+    >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
+    .turnin 98233 >>Turn in Sword in the Slime
+    .target Guard Jameson
 step
     .goto Dustwallow Marsh,46.06,57.09,0
     >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r

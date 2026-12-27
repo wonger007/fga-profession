@@ -421,6 +421,45 @@ class Zones(unittest.TestCase):
         self.assertIn("keep it, you turn it in when you go to Vendor Far Off", first)
         self.assertLess(second.index(".turnin -14,1"), second.index(".accept 15 "))
 
+    def test_no_trip_only_to_turn_in_for_a_quest_that_starts_here(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+        quests[14]["finishedBy"] = {1: table(21)}  # in Teldrassil, but the next quest starts here
+        quests[15]["preQuestSingle"] = table(14)
+        w = world(quests)
+        parts = gen.split_levels(w, WESTFALL, set(quests))
+        self.assertNotIn("Teldrassil", text(*gen.zone_guide(w, WESTFALL, parts[1].quests, parts)))
+
+    def test_objectives_elsewhere_wait_only_for_a_trip_there(self):
+        quests = {n: quest(f"Quest {n}", 1, kill=[3], requiredLevel=20, questLevel=20) for n in range(10, 16)}
+        quests |= {n: quest(f"Quest {n}", 1, kill=[3], requiredLevel=24, questLevel=24) for n in range(16, 20)}
+        quests[10]["objectives"] = {1: table(table(27))}  # in Azshara
+        out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
+        self.assertLess(out.index(".complete 10,1"), out.index(".xp 24"), out)
+
+    def test_quests_above_the_levels_hold_nobody_up(self):
+        quests = self.of_levels(6, 6, 7, 7, 8, 8, 9, 10, 24)
+        w = world(quests)
+        parts = gen.split_levels(w, WESTFALL, set(quests))
+        out = text(*gen.zone_guide(w, WESTFALL, parts[0].quests, parts))
+        self.assertNotIn(".xp 24", out)
+        tail = out[out.index("The rest of this guide is for level 24"):]
+        self.assertEqual(tail.count("step"), tail.count(".xp <24,1"), tail)
+        self.assertNotIn(".xp <", out[:out.index("The rest of this guide is for level 24")])
+
+    def test_a_far_off_quest_does_not_name_the_part(self):
+        quests = self.of_levels(17, 39, 39, 39, 40)
+        self.assertEqual(["39-40"], [p.levels() for p in gen.split_levels(world(quests), WESTFALL, set(quests))])
+        quests = self.of_levels(27, 27, 28, 40)
+        self.assertEqual(["27-30"], [p.levels() for p in gen.split_levels(world(quests), WESTFALL, set(quests))])
+
+    def test_the_first_steps_point_to_where_the_route_begins(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+        w = world(quests)
+        parts = gen.split_levels(w, WESTFALL, set(quests))
+        guide, order = gen.zone_guide(w, WESTFALL, parts[1].quests, parts)
+        begins = next(guide.nodes[i].at for i in order if guide.nodes[i].at)
+        self.assertIn(gen.coords(begins), gen.level_step(guide, order)[1])
+
     def test_the_next_guide_is_the_zones_own_next_part(self):
         part = gen.Part
         plans = {
@@ -431,6 +470,10 @@ class Zones(unittest.TestCase):
         self.assertEqual((WESTFALL, 1), onward[WESTFALL, 0])
         self.assertEqual((10, 0), onward[WESTFALL, 1])  # on the same continent
         self.assertNotIn((10, 0), onward)
+        top = {WESTFALL: [part(set(range(20)), 56, 60)], 10: [part(set(range(20)), 57, 60)]}
+        self.assertEqual({}, gen.plan_next(top))
+        isle = {16593: [part(set(range(20)), 6, 10)], WESTFALL: [part(set(range(20)), 9, 10)], 17: [part(set(range(20)), 11, 15)]}
+        self.assertEqual((WESTFALL, 0), gen.plan_next(isle, "Alliance")[16593, 0])
 
     def test_starting_zones_begin_at_the_lowest_quest(self):
         out = zone({
@@ -574,6 +617,9 @@ class Checks(unittest.TestCase):
         escort = ".goto A,9,9\n>>Escort Bo to safety (Home, Sweet Home)\n.complete 9,1"
         self.assertEqual(val.check_escorts(self.PATH, self.steps(accept, bring, escort)), [])
         self.assertEqual(len(val.check_escorts(self.PATH, self.steps(accept, other, escort))), 1)
+        ambush = ".goto A,9,9\n>>Kill |cRXP_ENEMY_Y|r (Pyrewood Ambush)\n.complete 452,1"  # listed as one that starts on accepting
+        accept = ".goto A,1,1\n.accept 452 >>Accept Pyrewood Ambush"
+        self.assertEqual(len(val.check_escorts(self.PATH, self.steps(accept, other, ambush))), 1)
 
     def test_trips_into_a_dungeon_and_its_caves(self):
         inside = ".goto A,1,1\n>>|cRXP_WARN_Enter Cave with a group|r"

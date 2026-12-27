@@ -8,11 +8,11 @@
 #next 57-60 Azshara (A)
 
 step
-    .goto Azshara,63.01,21.43,0
+    .goto Azshara,11.81,78.36,0
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Azshara,63.01,21.43,0
+    .goto Azshara,11.81,78.36,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Blackmaw Counter-Offensive: level 52, from Gorn One Eye in Felwood
     +On my way

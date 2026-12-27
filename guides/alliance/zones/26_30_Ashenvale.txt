@@ -8,7 +8,7 @@
 #next 30-35 Desolace (A)
 
 step
-    .goto Ashenvale,85.24,44.71,0
+    .goto Ashenvale,50.84,75.08,0
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step

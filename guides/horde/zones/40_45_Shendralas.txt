@@ -97,7 +97,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
     .accept 93606 >>Accept Not on Squealing Terms
     .target Kog'thug the Brave
-    *Only if you have done Agamaggan's Blood (93604, starts in Shen'dralas)
+    *Only if you have done Agamaggan's Blood (93604, done in The Barrens)
     .isQuestTurnedIn 93604
 step
     .goto 2652,73.62,23.07,0

@@ -8,7 +8,7 @@
 #next 27-30 Hillsbrad Foothills (H)
 
 step
-    .goto Hillsbrad Foothills,61.44,19.06,0
+    .goto Hillsbrad Foothills,62.33,20.45,0
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -68,12 +68,6 @@ step
     .accept 546 >>Accept Souvenirs of Death
     .target Deathguard Samsa
 step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 501 >>Turn in Elixir of Pain
-    .accept 502 >>Accept Elixir of Pain
-    .target Apothecary Lydon
-step
     .goto Hillsbrad Foothills,33.88,42.42
     >>Kill |cRXP_ENEMY_Hillsbrad Peasant|r, |cRXP_ENEMY_Hillsbrad Footman|r or |cRXP_ENEMY_Hillsbrad Farmhand|r. Loot |cRXP_LOOT_Hillsbrad Human Skull|r (Souvenirs of Death)
     >>Kill |cRXP_ENEMY_Blacksmith Verringtan|r (Battle of Hillsbrad)
@@ -114,27 +108,43 @@ step
     .accept 532 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
 step
-    .goto Hillsbrad Foothills,30.19,42.16
-    >>Kill |cRXP_ENEMY_Hillsbrad Councilman|r (Battle of Hillsbrad)
-    >>Go to |cRXP_PICK_Hillsbrad Proclamation|r and do what the quest asks (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Magistrate Burnside|r (Battle of Hillsbrad)
-    >>Open |cRXP_PICK_Hillsbrad Town Registry|r. Loot |cRXP_LOOT_Hillsbrad Town Registry|r (Battle of Hillsbrad)
-    .complete 532,1
-    .complete 532,2
-    .complete 532,3
-    .complete 532,4
-    .mob Hillsbrad Councilman
-    .mob Magistrate Burnside
+    .goto Hillsbrad Foothills,62.11,19.70
+    >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r
+    .turnin 546 >>Turn in Souvenirs of Death
+    .target Deathguard Samsa
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .turnin 501 >>Turn in Elixir of Pain
+    .accept 502 >>Accept Elixir of Pain
+    .target Apothecary Lydon
+step
+    .goto Alterac Mountains,38.58,95.09
+    >>Do what the quest log asks here (Valuable Vantages)
+    .complete 98095,1
+    .use 279395
 step
     .goto Hillsbrad Foothills,32.66,35.32
     >>Talk to |cRXP_FRIENDLY_Stanley|r
     .turnin 502 >>Turn in Elixir of Pain
     .target Stanley
 step
-    .goto Hillsbrad Foothills,62.11,19.70
-    >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r
-    .turnin 546 >>Turn in Souvenirs of Death
-    .target Deathguard Samsa
+    .goto Hillsbrad Foothills,29.52,41.53
+    >>Open |cRXP_PICK_Hillsbrad Town Registry|r. Loot |cRXP_LOOT_Hillsbrad Town Registry|r (Battle of Hillsbrad)
+    >>Kill |cRXP_ENEMY_Magistrate Burnside|r (Battle of Hillsbrad)
+    >>Go to |cRXP_PICK_Hillsbrad Proclamation|r and do what the quest asks (Battle of Hillsbrad)
+    >>Kill |cRXP_ENEMY_Hillsbrad Councilman|r (Battle of Hillsbrad)
+    .complete 532,1
+    .complete 532,2
+    .complete 532,3
+    .complete 532,4
+    .mob Magistrate Burnside
+    .mob Hillsbrad Councilman
+step
+    .goto Hillsbrad Foothills,64.00,53.82
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Masoj|r
+    .turnin 98095 >>Turn in Valuable Vantages
+    .target Deathstalker Masoj
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
@@ -158,11 +168,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .accept 509 >>Accept Elixir of Agony
     .target Apothecary Lydon
-step
-    .goto Alterac Mountains,38.58,95.09
-    >>Do what the quest log asks here (Valuable Vantages)
-    .complete 98095,1
-    .use 279395
 step
     .goto Hillsbrad Foothills,32.62,39.79
     >>Kill |cRXP_ENEMY_Citizen Wilkes|r (Dangerous!)
@@ -194,15 +199,10 @@ step
     >>Open |cRXP_PICK_Mudsnout Blossom|r. Loot |cRXP_LOOT_Mudsnout Blossoms|r (Elixir of Agony)
     .complete 509,1
 step
-    .goto Hillsbrad Foothills,64.00,53.82
-    >>Talk to |cRXP_FRIENDLY_Deathstalker Masoj|r
-    .turnin 98095 >>Turn in Valuable Vantages
-    .target Deathstalker Masoj
-step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
-    .turnin 539 >>Turn in Battle of Hillsbrad
     .turnin 567 >>Turn in Dangerous!
+    .turnin 539 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,61.44,19.06

@@ -331,7 +331,7 @@ step
     .accept 1117 >>Accept Rumors for Kravel
     .target Krazek
     *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
-    *Only if you have done Dream Dust in the Swamp (1116, starts in Stranglethorn Vale)
+    *Only if you have done Dream Dust in the Swamp (1116, done in Swamp of Sorrows)
     .isQuestTurnedIn 1116
 step
     .goto Stranglethorn Vale,27.12,77.21

@@ -8,7 +8,7 @@
 #next 46-50 The Hinterlands (H)
 
 step
-    .goto The Hinterlands,26.71,48.59,0
+    .goto The Hinterlands,23.41,58.06,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Grim Message: level 39, from Nimboya in Stranglethorn Vale
     *Lines of Communication: level 44, from Oran Snakewrithe in Undercity
@@ -119,83 +119,19 @@ step
     .accept 7839 >>Accept Vilebranch Hooligans
     .target Smith Slagtree
 step
-    .goto The Hinterlands,47.56,66.49
-    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
-    .complete 7844,2
-    .mob Vilebranch Soothsayer
-step
-    .goto The Hinterlands,31.83,48.34
-    >>Kill |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
-    >>Kill |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
-    .complete 7841,1
-    .complete 7841,4
-    .mob Highvale Scout
-    .mob Highvale Marksman
-step
-    .goto The Hinterlands,26.71,48.59
-    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
-    .turnin -650,1 >>Turn in Ripple Recovery if you have it
-    .target Gilveradin Sunchaser
-    .isOnQuest 650
-step
-    .goto The Hinterlands,26.71,48.59
-    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
-    .accept 77 >>Accept A Sticky Situation
-    .target Gilveradin Sunchaser
-    *Only if you have done Ripple Recovery (650, starts in Orgrimmar)
-    .isQuestTurnedIn 650
-step
-    .goto The Hinterlands,30.80,47.61
-    >>Kill |cRXP_ENEMY_Highvale Ranger|r (Message to the Wildhammer)
-    .complete 7841,3
-    .mob Highvale Ranger
-step
-    .goto The Hinterlands,33.33,47.34
-    >>Kill |cRXP_ENEMY_Highvale Outrunner|r (Message to the Wildhammer)
-    .complete 7841,2
-    .mob Highvale Outrunner
-step
-    .goto The Hinterlands,57.27,41.09
-    >>Open |cRXP_PICK_Horde Supply Crate|r. Loot |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
-    .complete 77,1
-    .isOnQuest 77
-step
-    .goto The Hinterlands,57.40,42.60
-    >>Open |cRXP_PICK_Slagtree's Lost Tools|r. Loot |cRXP_LOOT_Slagtree's Lost Tools|r (Vilebranch Hooligans)
-    .complete 7839,1
+    .goto The Hinterlands,69.22,53.89
+    >>Kill |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
+    .complete 7828,1
+    .mob Silvermane Stalker
 step
     .goto The Hinterlands,70.45,47.49
     >>Kill |cRXP_ENEMY_Vilebranch Scalper|r (Cannibalistic Cousins)
     .complete 7844,1
     .mob Vilebranch Scalper
 step
-    .goto The Hinterlands,69.22,53.89
-    >>Kill |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
-    .complete 7828,1
-    .mob Silvermane Stalker
-step
-    .goto The Hinterlands,78.80,78.25
-    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r
-    .turnin 7844 >>Turn in Cannibalistic Cousins
-    .target Mystic Yayo'jin
-step
-    .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
-    .turnin 7841 >>Turn in Message to the Wildhammer
-    .accept 7842 >>Accept Another Message to the Wildhammer
-    .target Otho Moji'ko
-step
-    .goto The Hinterlands,77.23,80.13
-    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
-    .turnin 7839 >>Turn in Vilebranch Hooligans
-    .target Smith Slagtree
-step
-    .goto The Hinterlands,60.60,52.20
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
-    .complete 7842,1
-    .complete 7830,1
-    .mob Razorbeak Skylord
+    .goto The Hinterlands,57.40,42.60
+    >>Open |cRXP_PICK_Slagtree's Lost Tools|r. Loot |cRXP_LOOT_Slagtree's Lost Tools|r (Vilebranch Hooligans)
+    .complete 7839,1
 step
     .goto The Hinterlands,53.60,49.20
     >>Kill |cRXP_ENEMY_Savage Owlbeast|r (Hunt the Savages)
@@ -211,10 +147,51 @@ step
     .use 8704
     .accept 485 >>Accept Find OOX-09/HL!
 step
+    .goto The Hinterlands,47.56,66.49
+    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
+    .complete 7844,2
+    .mob Vilebranch Soothsayer
+step
     .goto The Hinterlands,39.86,50.59
     >>Kill |cRXP_ENEMY_Silvermane Howler|r (Stalking the Stalkers)
     .complete 7828,2
     .mob Silvermane Howler
+step
+    .goto The Hinterlands,31.83,48.34
+    >>Kill |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
+    .complete 7841,1
+    .mob Highvale Scout
+step
+    .goto The Hinterlands,26.71,48.59
+    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
+    .turnin -650,1 >>Turn in Ripple Recovery if you have it
+    .target Gilveradin Sunchaser
+    .isOnQuest 650
+step
+    .goto The Hinterlands,26.71,48.59
+    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
+    .accept 77 >>Accept A Sticky Situation
+    .target Gilveradin Sunchaser
+    *Only if you have done Ripple Recovery (650, starts in Orgrimmar)
+    .isQuestTurnedIn 650
+step
+    .goto The Hinterlands,31.08,47.87
+    >>Kill |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
+    >>Kill |cRXP_ENEMY_Highvale Outrunner|r (Message to the Wildhammer)
+    .complete 7841,4
+    .complete 7841,2
+    .mob Highvale Marksman
+    .mob Highvale Outrunner
+step
+    .goto The Hinterlands,47.17,40.35
+    >>Open |cRXP_PICK_Horde Supply Crate|r. Loot |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
+    .complete 77,1
+    .isOnQuest 77
+step
+    .goto The Hinterlands,30.80,47.61
+    >>Kill |cRXP_ENEMY_Highvale Ranger|r (Message to the Wildhammer)
+    .complete 7841,3
+    .mob Highvale Ranger
 step
     .goto The Hinterlands,26.71,48.59
     >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
@@ -242,12 +219,35 @@ step
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
-    .turnin 7842 >>Turn in Another Message to the Wildhammer
+    .turnin 7841 >>Turn in Message to the Wildhammer
+    .accept 7842 >>Accept Another Message to the Wildhammer
     .target Otho Moji'ko
+step
+    .goto The Hinterlands,78.80,78.25
+    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r
+    .turnin 7844 >>Turn in Cannibalistic Cousins
+    .target Mystic Yayo'jin
+step
+    .goto The Hinterlands,60.60,52.20
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
+    .complete 7830,1
+    .complete 7842,1
+    .mob Razorbeak Skylord
+step
+    .goto The Hinterlands,77.23,80.13
+    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
+    .turnin 7839 >>Turn in Vilebranch Hooligans
+    .target Smith Slagtree
 step
     .goto The Hinterlands,79.16,79.53
     >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
-    .turnin 7830 >>Turn in Avenging the Fallen
-    .turnin 7828 >>Turn in Stalking the Stalkers
     .turnin 7829 >>Turn in Hunt the Savages
+    .turnin 7828 >>Turn in Stalking the Stalkers
+    .turnin 7830 >>Turn in Avenging the Fallen
     .target Huntsman Markhor
+step
+    .goto The Hinterlands,79.38,79.08
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
+    .turnin 7842 >>Turn in Another Message to the Wildhammer
+    .target Otho Moji'ko

@@ -8,11 +8,11 @@
 #next 52-55 Undercity (H)
 
 step
-    .goto Undercity,54.81,76.33,0
+    .goto Undercity,48.71,71.39,0
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto Undercity,54.81,76.33,0
+    .goto Undercity,48.71,71.39,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Delivery to Andron Gant: from Jediga in Azshara
     *Better Late Than Never: from Janice's Parcel in Western Plaguelands
@@ -28,7 +28,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
     .accept 3569 >>Accept Seeping Corruption
     .target Chemist Cuely
-    *Only if you have done Seeping Corruption (3568, starts in Undercity)
+    *Only if you have done Seeping Corruption (3568, done in Azshara)
     .isQuestTurnedIn 3568
 step
     .goto Undercity,49.04,70.80

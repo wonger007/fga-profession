@@ -8,37 +8,14 @@
 #next 21-25 The Barrens (H)
 
 step
-    .goto The Barrens,45.89,77.00,0
+    .goto The Barrens,45.34,28.41,0
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto The Barrens,45.89,77.00,0
+    .goto The Barrens,45.34,28.41,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Kadrak: from Darn Talongrip in Stonetalon Mountains
     +On my way
-step
-    .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
-    .accept 97003 >>Accept Chol'aruk the Ravener
-    .target Gur'ak
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
-    .accept 899 >>Accept Consumed by Hatred
-    .accept 4921 >>Accept Lost in Battle
-    .target Mankrik
-step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
-    .accept 876 >>Accept Serena Bloodfeather
-    .target Darsok Swiftdagger
-    *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
-    .isQuestTurnedIn 875
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
-    .accept 6541 >>Accept Report to Kadrak (level 17)
-    .target Thork
 step
     .goto The Barrens,45.34,28.41
     >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
@@ -47,11 +24,32 @@ step
     *Only if you have done Verog the Dervish (851, in the 11-15 guide)
     .isQuestTurnedIn 851
 step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
-    .accept 1487 >>Accept Deviate Eradication
-    .target Ebru
-    *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
+    .accept 6541 >>Accept Report to Kadrak (level 17)
+    .target Thork
+step
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    .accept 876 >>Accept Serena Bloodfeather
+    .target Darsok Swiftdagger
+    *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
+    .isQuestTurnedIn 875
+step
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    .accept 4921 >>Accept Lost in Battle
+    .accept 899 >>Accept Consumed by Hatred
+    .target Mankrik
+step
+    .goto The Barrens,49.30,33.04
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 78143 >>Accept Secrets of the Dreamers
+step
+    .goto The Barrens,49.30,33.04
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Secrets of the Dreamers|r (Secrets of the Dreamers)
+    *Secrets of the Dreamers: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete 78143,1
 step
     .goto The Barrens,46.04,41.14
     >>Kill |cRXP_ENEMY_Hezrul Bloodmark|r. Loot |cRXP_LOOT_Hezrul's Head|r (Hezrul Bloodmark)
@@ -76,11 +74,6 @@ step
     *Only if you have done Jorn Skyseer (3261, in the 11-15 guide)
     .isQuestTurnedIn 3261
 step
-    .goto The Barrens,51.18,57.58
-    >>Kill |cRXP_ENEMY_Bristleback Geomancer|r (Tribes at War)
-    .complete 878,3
-    .mob Bristleback Geomancer
-step
     .goto The Barrens,51.33,55.16
     >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Bristleback Quilboar Tusk|r (Consumed by Hatred)
     >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
@@ -88,6 +81,11 @@ step
     .complete 878,2
     .mob Bristleback Thornweaver
     .mob Bristleback Hunter
+    .mob Bristleback Geomancer
+step
+    .goto The Barrens,53.32,53.19
+    >>Kill |cRXP_ENEMY_Bristleback Geomancer|r (Tribes at War)
+    .complete 878,3
     .mob Bristleback Geomancer
 step
     .goto The Barrens,62.29,39.03
@@ -136,10 +134,17 @@ step
     .mob Ishamuhale
     .isOnQuest 882
 step
-    .goto The Barrens,57.53,27.06
-    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
-    .complete 97003,1
-    .mob Chol'aruk
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    .turnin 899 >>Turn in Consumed by Hatred
+    .turnin 4921 >>Turn in Lost in Battle
+    .accept 95774 >>Accept Her Name Is Olgra
+    .target Mankrik
+step
+    .goto The Barrens,52.65,29.06
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
+    .accept 97003 >>Accept Chol'aruk the Ravener
+    .target Gur'ak
 step
     .goto The Barrens,56.30,8.80
     >>Click |cRXP_PICK_Manual|r
@@ -210,64 +215,11 @@ step
     .target Regthar Deathgate
     .isOnQuest 4021
 step
-    .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
-    .turnin 97003 >>Turn in Chol'aruk the Ravener
-    .target Gur'ak
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
-    .turnin 4921 >>Turn in Lost in Battle
-    .turnin 899 >>Turn in Consumed by Hatred
-    .accept 95774 >>Accept Her Name Is Olgra
-    .target Mankrik
-step
-    .goto The Barrens,60.43,54.77
-    >>Kill |cRXP_ENEMY_Cannoneer Whessan|r (The Guns of Northwatch)
-    +The Guns of Northwatch: part 2 done
-    .mob Cannoneer Whessan
-step
-    .goto The Barrens,61.85,54.65
-    >>Kill |cRXP_ENEMY_Captain Fairmount|r (The Guns of Northwatch)
-    >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
-    *The Guns of Northwatch has more parts after this
-    +Done here
-    .mob Captain Fairmount
-    .mob Theramore Marine
-    .mob Theramore Preserver
-step
-    .goto The Barrens,63.18,56.64
-    >>Kill |cRXP_ENEMY_Cannoneer Smythe|r (The Guns of Northwatch)
-    .complete 891,1
-    .complete 891,2
-    .complete 891,3
-    .complete 891,4
-    .mob Cannoneer Smythe
-step
-    .goto The Barrens,61.96,54.96
-    >>Talk to |cRXP_FRIENDLY_Gilthares Firebough|r
-    .accept 898 >>Accept Free From the Hold
-    .target Gilthares Firebough
-step
-    .goto The Barrens,62.27,39.09
-    >>Escort Gilthares Firebough back to Ratchet (Free From the Hold)
-    .complete 898,1
-step
-    .goto The Barrens,62.29,39.03
-    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r
-    .turnin 891 >>Turn in The Guns of Northwatch
-    .turnin 898 >>Turn in Free From the Hold
-    .target Captain Thalo'thas Brightsun
-step
-    .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .turnin 1069 >>Turn in Deepmoss Spider Eggs
-    .target Mebok Mizzyrix
-step
-    .goto The Barrens,48.75,51.77
-    >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
-    .complete 95774,1
-    .mob Razormane Raider
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    .accept 1487 >>Accept Deviate Eradication
+    .target Ebru
+    *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
 step
     .goto The Barrens,45.51,53.76
     >>Kill |cRXP_ENEMY_Bristleback Water Seeker|r (Tribes at War)
@@ -285,6 +237,19 @@ step
     .accept 907 >>Accept Enraged Thunder Lizards
     .target Jorn Skyseer
     .isQuestTurnedIn 882
+step
+    .goto The Barrens,44.55,59.26
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    .turnin 878 >>Turn in Tribes at War
+    .accept 5052 >>Accept Blood Shards of Agamaggan
+    .target Mangletooth
+step
+    .goto The Barrens,45.51,53.76
+    >>Kill |cRXP_ENEMY_Bristleback Hunter|r, |cRXP_ENEMY_Bristleback Thornweaver|r or |cRXP_ENEMY_Bristleback Water Seeker|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
+    .complete 5052,1
+    .mob Bristleback Hunter
+    .mob Bristleback Thornweaver
+    .mob Bristleback Water Seeker
 step
     .goto The Barrens,48.95,59.71
     >>Kill |cRXP_ENEMY_Thunderhead|r or |cRXP_ENEMY_Stormsnout|r. Loot |cRXP_LOOT_Thunder Lizard Blood|r (Enraged Thunder Lizards)
@@ -307,16 +272,8 @@ step
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .turnin 878 >>Turn in Tribes at War
-    .accept 5052 >>Accept Blood Shards of Agamaggan
+    .turnin 5052 >>Turn in Blood Shards of Agamaggan
     .target Mangletooth
-step
-    .goto The Barrens,45.51,53.76
-    >>Kill |cRXP_ENEMY_Bristleback Hunter|r, |cRXP_ENEMY_Bristleback Thornweaver|r or |cRXP_ENEMY_Bristleback Water Seeker|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
-    .complete 5052,1
-    .mob Bristleback Hunter
-    .mob Bristleback Thornweaver
-    .mob Bristleback Water Seeker
 step
     .goto The Barrens,46.76,50.95
     >>Kill |cRXP_ENEMY_Thunderhawk Hatchling|r. Loot |cRXP_LOOT_Thunderhawk Wings|r (Cry of the Thunderhawk)
@@ -330,19 +287,62 @@ step
     .target Jorn Skyseer
     .isOnQuest 913
 step
-    .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .turnin 5052 >>Turn in Blood Shards of Agamaggan
-    .target Mangletooth
+    .goto The Barrens,48.75,51.77
+    >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
+    .complete 95774,1
+    .mob Razormane Raider
 step
-    .goto The Barrens,49.30,33.04
-    >>Click |cRXP_PICK_Scrolls|r
-    .accept 78143 >>Accept Secrets of the Dreamers
+    .goto The Barrens,60.43,54.77
+    >>Kill |cRXP_ENEMY_Cannoneer Whessan|r (The Guns of Northwatch)
+    +The Guns of Northwatch: part 2 done
+    .mob Cannoneer Whessan
 step
-    .goto The Barrens,49.30,33.04
-    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Secrets of the Dreamers|r (Secrets of the Dreamers)
-    *Secrets of the Dreamers: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 78143,1
+    .goto The Barrens,61.85,54.65
+    >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
+    >>Kill |cRXP_ENEMY_Captain Fairmount|r (The Guns of Northwatch)
+    *The Guns of Northwatch has more parts after this
+    +Done here
+    .mob Theramore Marine
+    .mob Theramore Preserver
+    .mob Captain Fairmount
+step
+    .goto The Barrens,63.18,56.64
+    >>Kill |cRXP_ENEMY_Cannoneer Smythe|r (The Guns of Northwatch)
+    .complete 891,1
+    .complete 891,2
+    .complete 891,3
+    .complete 891,4
+    .mob Cannoneer Smythe
+step
+    .goto The Barrens,61.96,54.96
+    >>Talk to |cRXP_FRIENDLY_Gilthares Firebough|r
+    .accept 898 >>Accept Free From the Hold
+    .target Gilthares Firebough
+step
+    .goto The Barrens,62.27,39.09
+    >>Escort Gilthares Firebough back to Ratchet (Free From the Hold)
+    .complete 898,1
+step
+    .goto The Barrens,62.29,39.03
+    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r
+    .turnin 898 >>Turn in Free From the Hold
+    .turnin 891 >>Turn in The Guns of Northwatch
+    .target Captain Thalo'thas Brightsun
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin 1069 >>Turn in Deepmoss Spider Eggs
+    .target Mebok Mizzyrix
+step
+    .goto The Barrens,57.53,27.06
+    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
+    .complete 97003,1
+    .mob Chol'aruk
+step
+    .goto The Barrens,52.65,29.06
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
+    .turnin 97003 >>Turn in Chol'aruk the Ravener
+    .target Gur'ak
 step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r
@@ -449,23 +449,17 @@ step
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .turnin 883 >>Turn in Lakota'mani
+    .target Jorn Skyseer
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
     .accept 6382 >>Accept The Ashenvale Hunt (level 20)
     .target Jorn Skyseer
     *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
     .isQuestTurnedIn 882
 step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .turnin 883 >>Turn in Lakota'mani
-    .target Jorn Skyseer
-step
     .goto The Barrens,51.07,29.63
     >>Talk to |cRXP_FRIENDLY_Korran|r
     .turnin 868 >>Turn in Egg Hunt
     .target Korran
-step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
-    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
-    .target Gazlowe
-    .isOnQuest 1178

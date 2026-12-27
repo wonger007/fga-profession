@@ -8,11 +8,11 @@
 #next 36-40 Desolace (H)
 
 step
-    .goto Desolace,56.19,59.57,0
+    .goto Desolace,60.86,61.86,0
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Desolace,56.19,59.57,0
+    .goto Desolace,60.86,61.86,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Kolkar of Desolace: from Regthar Deathgate in The Barrens
     +On my way

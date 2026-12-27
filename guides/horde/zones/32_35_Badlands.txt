@@ -39,8 +39,8 @@ step
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 705 >>Turn in Pearl Diving
     .turnin 2418 >>Turn in Power Stones
+    .turnin 705 >>Turn in Pearl Diving
     .target Rigglefuzz
 step
     .goto Badlands,25.95,44.87,0

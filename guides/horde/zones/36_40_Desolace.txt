@@ -8,11 +8,11 @@
 #next 39-40 Feralas (H)
 
 step
-    .goto Desolace,52.57,54.39,0
+    .goto Desolace,38.88,27.16,0
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Desolace,52.57,54.39,0
+    .goto Desolace,38.88,27.16,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shadowshard Fragments: level 39, from Uthel'nay in Orgrimmar
     *The Visiting Mage: from Magtoor in Swamp of Sorrows

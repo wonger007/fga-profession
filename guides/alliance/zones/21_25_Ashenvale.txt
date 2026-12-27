@@ -8,11 +8,11 @@
 #next 26-30 Ashenvale (A)
 
 step
-    .goto Ashenvale,26.20,38.70,0
+    .goto Ashenvale,14.79,31.29,0
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Ashenvale,26.20,38.70,0
+    .goto Ashenvale,14.79,31.29,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Researching the Corruption: level 21, from Gershala Nightwhisper in Darkshore
     *Update for Sentinel Thenysil: from Kaela Shadowspear in Stonetalon Mountains

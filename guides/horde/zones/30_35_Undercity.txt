@@ -8,11 +8,11 @@
 #next 36-45 Undercity (H)
 
 step
-    .goto Undercity,48.82,69.28,0
+    .goto Undercity,46.61,74.09,0
     >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
-    .goto Undercity,48.82,69.28,0
+    .goto Undercity,46.61,74.09,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Test of Lore: from Braug Dimspirit in Stonetalon Mountains
     +On my way

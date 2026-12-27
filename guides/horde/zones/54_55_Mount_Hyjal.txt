@@ -8,7 +8,7 @@
 #next 56-60 Mount Hyjal (H)
 
 step
-    .goto 2482,73.34,81.88,0
+    .goto 2482,18.78,62.01,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Grain of Memory: from Abigail Sawyer in Undercity
     *The Pact: from Dendrite Starblaze in Moonglade

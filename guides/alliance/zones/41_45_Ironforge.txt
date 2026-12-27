@@ -28,7 +28,7 @@ step
     .accept 1139 >>Accept The Lost Tablets of Will
     .target Advisor Belgrum
     *The Lost Tablets of Will: done inside Uldaman. Pick it up now, finish it with a group
-    *Only if you have done An Ambassador of Evil (762, starts in Ironforge)
+    *Only if you have done An Ambassador of Evil (762, done in Badlands)
     .isQuestTurnedIn 762
 step
     .goto Ironforge,71.50,15.74

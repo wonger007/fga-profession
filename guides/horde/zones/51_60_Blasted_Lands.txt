@@ -5,14 +5,13 @@
 << Horde
 #name 51-60 Blasted Lands (H)
 #displayname 51-60 Blasted Lands
-#next 56-60 Burning Steppes (H)
 
 step
-    .goto Blasted Lands,54.09,52.49,0
+    .goto Blasted Lands,50.64,14.30,0
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Blasted Lands,54.09,52.49,0
+    .goto Blasted Lands,50.64,14.30,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Vek'zol: level 52, from Zevrost in Orgrimmar
     *The Stones That Bind Us: level 54, from Fallen Hero of the Horde in Swamp of Sorrows

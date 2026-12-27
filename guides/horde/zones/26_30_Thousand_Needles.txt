@@ -8,11 +8,11 @@
 #next 32-35 Thousand Needles (H)
 
 step
-    .goto Thousand Needles,78.06,77.13,0
+    .goto Thousand Needles,78.14,77.12,0
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Thousand Needles,78.06,77.13,0
+    .goto Thousand Needles,78.14,77.12,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Steelsnap: level 27, from Melor Stonehoof in Thunder Bluff
     *Thundering Hearts: level 30, from Calder Gray in Undercity

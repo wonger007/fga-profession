@@ -8,11 +8,11 @@
 #next 49-50 Burning Steppes (A)
 
 step
-    .goto Searing Gorge,41.14,25.56,0
+    .goto Searing Gorge,37.65,26.47,0
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Searing Gorge,41.14,25.56,0
+    .goto Searing Gorge,37.65,26.47,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Dwarven Justice: from Curator Thorius in Ironforge
     +On my way

@@ -8,7 +8,7 @@
 #next 09-10 Westfall (A)
 
 step
-    .goto Elwynn Forest,24.23,74.45,0
+    .goto Elwynn Forest,24.57,78.23,0
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step

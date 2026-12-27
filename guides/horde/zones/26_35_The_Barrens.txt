@@ -8,15 +8,35 @@
 #next 32-35 Dustwallow Marsh (H)
 
 step
-    .goto The Barrens,48.97,86.31,0
+    .goto The Barrens,45.10,57.68,0
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto The Barrens,48.97,86.31,0
+    .goto The Barrens,45.10,57.68,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Regthar Deathgate: from Krusk in Hillsbrad Foothills
     *Parts of the Swarm: from Silithid Searcher in Thousand Needles
     +On my way
+step
+    .goto The Barrens,45.10,57.68
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    .accept 1153 >>Accept A New Ore Sample
+    .target Tatternack Steelforge
+    *Only if you have done Weapons of Choice (893, in the 21-25 guide)
+    .isQuestTurnedIn 893
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .accept 1130 >>Accept Melor Sends Word
+    .target Jorn Skyseer
+    *Melor Sends Word: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
+step
+    .goto Thousand Needles,11.85,21.31
+    >>Kill |cRXP_ENEMY_Gravelsnout Digger|r or |cRXP_ENEMY_Gravelsnout Surveyor|r. Loot |cRXP_LOOT_Unrefined Ore Sample|r (A New Ore Sample)
+    .complete 1153,1
+    .mob Gravelsnout Digger
+    .mob Gravelsnout Surveyor
+    .isOnQuest 1153
 step
     .goto The Barrens,48.97,86.31
     >>Talk to |cRXP_FRIENDLY_Feegly the Exiled|r
@@ -32,18 +52,11 @@ step
     .turnin 857 >>Turn in The Tear of the Moons
     .target Feegly the Exiled
 step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .accept 1130 >>Accept Melor Sends Word
-    .target Jorn Skyseer
-    *Melor Sends Word: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
-step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
-    .accept 1153 >>Accept A New Ore Sample
+    .turnin 1153 >>Turn in A New Ore Sample
     .target Tatternack Steelforge
-    *Only if you have done Weapons of Choice (893, in the 21-25 guide)
-    .isQuestTurnedIn 893
+    .isOnQuest 1153
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r
@@ -51,10 +64,6 @@ step
     .target Kadrak
     *Only if you have done The Runed Scroll (3513, in the 21-25 guide)
     .isQuestTurnedIn 3513
-step
-    .goto Stonetalon Mountains,29.71,16.91,0
-    >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
-    .xp 30
 step
     .goto Stonetalon Mountains,29.71,16.91
     >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). You need |cRXP_LOOT_Kadrak's Flag|r for this, which the quest gives you (Horde Presence)
@@ -68,6 +77,10 @@ step
     .turnin 3514 >>Turn in Horde Presence
     .target Kadrak
     .isOnQuest 3514
+step
+    .goto The Barrens,45.34,28.41,0
+    >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
 step
     .goto The Barrens,45.34,28.41
     >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
@@ -91,17 +104,34 @@ step
     *Only if you have done Parts of the Swarm (1148, starts in Thousand Needles)
     .isQuestTurnedIn 1148
 step
-    .goto Thousand Needles,55.62,50.45
-    >>Kill |cRXP_ENEMY_Gibblesnik|r. Loot |cRXP_LOOT_Unrefined Ore Sample|r (A New Ore Sample)
-    .complete 1153,1
-    .mob Gibblesnik
-    .isOnQuest 1153
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
+    .target Gazlowe
+    .isOnQuest 1178
+step
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin -1270,1 >>Turn in Stinky's Escape if you have it
+    .target Mebok Mizzyrix
+    .isOnQuest 1270
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
+    .target Wharfmaster Dizzywig
+    .isOnQuest 1111
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
     *A Host of Evil: a quest of Razorfen Downs, done there or close by
+step
+    .goto The Barrens,47.05,91.74
+    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    .complete 6626,2
+    .mob Razorfen Thornweaver
 step
     .goto The Barrens,47.30,89.89
     >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
@@ -111,18 +141,7 @@ step
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
 step
-    .goto The Barrens,47.05,91.74
-    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
-    .complete 6626,2
-    .mob Razorfen Thornweaver
-step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .turnin 6626 >>Turn in A Host of Evil
     .target Myriam Moonsinger
-step
-    .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
-    .turnin 1153 >>Turn in A New Ore Sample
-    .target Tatternack Steelforge
-    .isOnQuest 1153

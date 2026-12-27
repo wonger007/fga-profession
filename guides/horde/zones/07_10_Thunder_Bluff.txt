@@ -71,12 +71,6 @@ step
     *Only if you have done The Hunter's Way (861, starts in Mulgore)
     .isQuestTurnedIn 861
 step
-    .goto Thunder Bluff,61.54,80.92
-    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
-    .turnin -1130,1 >>Turn in Melor Sends Word if you have it
-    .target Melor Stonehoof
-    .isOnQuest 1130
-step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .accept 886 >>Accept The Barrens Oases

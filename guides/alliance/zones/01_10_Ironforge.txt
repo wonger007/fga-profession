@@ -16,7 +16,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
     .turnin 97263 >>Turn in Your Package Has Arrived
     .target Eldrun Stormbreaker
-step
+step << Dwarf/Gnome
     .goto Ironforge,51.52,26.31,0
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10

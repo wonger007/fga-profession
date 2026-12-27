@@ -34,7 +34,7 @@ step
     .accept 737 >>Accept Forbidden Knowledge
     .target Keeper Bel'dugur
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
-    *Only if you have done The Star, the Hand and the Heart (736, starts in Undercity)
+    *Only if you have done The Star, the Hand and the Heart (736, done in Alterac Mountains)
     .isQuestTurnedIn 736
 step
     .goto Undercity,58.61,54.68
@@ -111,9 +111,3 @@ step
     .accept 243 >>Accept Into the Field
     .target Apothecary Zinge
     *Into the Field: keep it, you turn it in when you go to Chief Engineer Bilgewhizzle in Tanaris
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
-    .turnin -6144,1 >>Turn in The Call to Command if you have it
-    .target Varimathras
-    .isOnQuest 6144

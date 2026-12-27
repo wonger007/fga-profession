@@ -8,11 +8,11 @@
 #next 37-40 Hillsbrad Foothills (A)
 
 step
-    .goto Hillsbrad Foothills,50.57,57.09,0
+    .goto Hillsbrad Foothills,52.42,55.96,0
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Hillsbrad Foothills,50.57,57.09,0
+    .goto Hillsbrad Foothills,52.42,55.96,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Encrypted Letter: from Syndicate Documents in Alterac Mountains
     +On my way
@@ -48,7 +48,7 @@ step
     .accept 542 >>Accept Return to Milton
     .target Loremaster Dibbs
     *Return to Milton: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
-    *Only if you have done Preserving Knowledge (540, starts in Hillsbrad Foothills)
+    *Only if you have done Preserving Knowledge (540, done in Alterac Mountains)
     .isQuestTurnedIn 540
 step
     .goto Hillsbrad Foothills,50.06,57.91

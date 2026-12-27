@@ -8,7 +8,7 @@
 #next 51-55 Felwood (A)
 
 step
-    .goto Felwood,40.63,70.60,0
+    .goto Felwood,50.93,85.01,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Little Slime Goes a Long Way: level 49, from Laris Geardawdle in Ironforge
     +On my way

@@ -8,7 +8,7 @@
 #next 57-60 Western Plaguelands (H)
 
 step
-    .goto Western Plaguelands,44.60,68.54,0
+    .goto Western Plaguelands,53.73,64.66,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Scarlet Diversions: level 50, from High Executor Derrington in Tirisfal Glades
     *Target: Felstone Field: level 50, from Shadow Priestess Vandis in Tirisfal Glades

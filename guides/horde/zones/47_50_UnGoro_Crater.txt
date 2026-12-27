@@ -8,7 +8,7 @@
 #next 51-55 Un'Goro Crater (H)
 
 step
-    .goto Un'Goro Crater,49.46,48.48,0
+    .goto Un'Goro Crater,71.64,75.96,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Un'Goro Soil: level 47, from Arch Druid Hamuul Runetotem in Thunder Bluff
     *Bone-Bladed Weapons: level 49, from Jes'rimon in Orgrimmar

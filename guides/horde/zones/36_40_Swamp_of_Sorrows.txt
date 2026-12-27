@@ -8,11 +8,11 @@
 #next 41-50 Swamp of Sorrows (H)
 
 step
-    .goto Swamp of Sorrows,22.87,48.19,0
+    .goto Swamp of Sorrows,44.70,57.21,0
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Swamp of Sorrows,22.87,48.19,0
+    .goto Swamp of Sorrows,44.70,57.21,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Cortello's Riddle: from Cortello's Riddle in Stranglethorn Vale
     +On my way

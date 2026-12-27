@@ -5,7 +5,6 @@
 << Alliance
 #name 54-60 Feralas (A)
 #displayname 54-60 Feralas
-#next 56-60 Silithus (A)
 
 step
     .goto Feralas,76.91,37.35,0

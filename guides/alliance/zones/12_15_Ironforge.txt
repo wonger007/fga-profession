@@ -8,11 +8,11 @@
 #next 16-20 Wetlands (A)
 
 step
-    .goto Ironforge,74.64,11.74,0
+    .goto Ironforge,33.01,48.23,0
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Ironforge,74.64,11.74,0
+    .goto Ironforge,33.01,48.23,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Ironforge: from Jern Hornhelm in Loch Modan
     +On my way

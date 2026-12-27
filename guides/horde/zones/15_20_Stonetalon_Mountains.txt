@@ -8,7 +8,7 @@
 #next 21-25 Stonetalon Mountains (H)
 
 step
-    .goto Stonetalon Mountains,66.84,51.26,0
+    .goto Stonetalon Mountains,47.22,64.04,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Avenge My Village: level 15, from Makaba Flathoof in The Barrens
     *Goblin Invaders: level 16, from Seereth Stonebreak in The Barrens

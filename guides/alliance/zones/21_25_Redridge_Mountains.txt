@@ -8,11 +8,11 @@
 #next 26-30 Duskwood (A)
 
 step
-    .goto Redridge Mountains,28.41,48.97,0
+    .goto Redridge Mountains,26.45,57.85,0
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Redridge Mountains,28.41,48.97,0
+    .goto Redridge Mountains,26.45,57.85,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Ink Supplies: from Brother Paxton in Elwynn Forest
     +On my way
@@ -174,8 +174,8 @@ step
     .target Magistrate Solomon
 step
     .goto Redridge Mountains,25.79,46.44,0
-    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
-    .xp 28
+    >>|cRXP_WARN_The rest of this guide is for level 28 and up. It's skipped if you're lower: come back for it then|r
+    +Go on
 step
     .goto Redridge Mountains,25.79,46.44
     >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
@@ -184,3 +184,4 @@ step
     .target Dorin Songblade
     *Songblade Search: keep it, you turn it in when you go to Daewyn Songblade in Excavation Site: Wetlands
     *Songblade Search: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    .xp <28,1

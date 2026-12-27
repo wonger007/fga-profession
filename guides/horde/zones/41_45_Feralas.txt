@@ -8,11 +8,11 @@
 #next 47-50 Feralas (H)
 
 step
-    .goto Feralas,60.03,66.38,0
+    .goto Feralas,75.94,42.74,0
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Feralas,60.03,66.38,0
+    .goto Feralas,75.94,42.74,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Return to Witch Doctor Uzer'i: from Neeru Fireblade in Orgrimmar
     +On my way
@@ -25,8 +25,9 @@ step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
     .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
+    .accept 3121 >>Accept A Strange Request
     .target Witch Doctor Uzer'i
-    .isOnQuest 3122
+    *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
@@ -67,12 +68,6 @@ step
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3123
 step
-    .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .accept 3121 >>Accept A Strange Request
-    .target Witch Doctor Uzer'i
-    *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
-step
     .goto Feralas,74.43,42.91
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
     .accept 2822 >>Accept The Mark of Quality
@@ -80,14 +75,14 @@ step
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .accept 7731 >>Accept Stinglasher
+    .accept 7730 >>Accept Zukk'ash Infestation
     .target Hadoken Swiftstrider
     *Only if you have done The Battle Plans (2903, in the 39-40 guide)
     .isQuestTurnedIn 2903
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .accept 7730 >>Accept Zukk'ash Infestation
+    .accept 7731 >>Accept Stinglasher
     .target Hadoken Swiftstrider
     *Only if you have done The Battle Plans (2903, in the 39-40 guide)
     .isQuestTurnedIn 2903
@@ -276,8 +271,8 @@ step
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7721 >>Accept Fuel for the Zapping
     .accept 7003 >>Accept Zapped Giants
+    .accept 7721 >>Accept Fuel for the Zapping
     .target Zorbin Fandazzle
 step
     .goto Feralas,42.10,38.61

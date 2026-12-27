@@ -8,11 +8,11 @@
 #next 21-25 The Barrens (H)
 
 step
-    .goto Thunder Bluff,27.20,24.40,0
+    .goto Thunder Bluff,78.62,28.56,0
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Thunder Bluff,27.20,24.40,0
+    .goto Thunder Bluff,78.62,28.56,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Elder Crone: from Seereth Stonebreak in The Barrens
     +On my way
@@ -110,7 +110,6 @@ step
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .turnin -3518,1 >>Turn in Delivery to Magatha Grimtotem if you have it
     .turnin -5062,1 >>Turn in Sacred Fire if you have it
     .target Magatha Grimtotem
-    .isOnQuest 3518,5062
+    .isOnQuest 5062

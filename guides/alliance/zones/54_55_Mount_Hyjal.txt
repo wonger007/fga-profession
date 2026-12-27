@@ -8,7 +8,7 @@
 #next 56-60 Mount Hyjal (A)
 
 step
-    .goto 2482,73.34,81.88,0
+    .goto 2482,22.51,48.64,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Pact: from Dendrite Starblaze in Moonglade
     +On my way

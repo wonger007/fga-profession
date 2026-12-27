@@ -5,10 +5,9 @@
 << Horde
 #name 54-60 Moonglade (H)
 #displayname 54-60 Moonglade
-#next 56-60 Winterspring (H)
 
 step
-    .goto Moonglade,51.69,45.10,0
+    .goto Moonglade,56.21,30.64,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rabine Saturna: from Arch Druid Hamuul Runetotem in Thunder Bluff
     *Umber, Archivist: from Layo Starstrike in Silithus

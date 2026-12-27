@@ -91,6 +91,7 @@ CITIES = {1519, 1637, 1537, 1638, 1657, 1497}
 # A capital beside a starting zone counts as part of it: 12 Elwynn Forest and 1519 Stormwind City, and so on.
 NEIGHBOURS = {12: 1519, 1: 1537, 141: 1657, 14: 1637, 215: 1638, 85: 1497}
 NEIGHBOURS |= {city: zone for zone, city in NEIGHBOURS.items()}
+LEADS_TO = {("Alliance", 16593): 12, ("Horde", 16593): 215}  # where to go on from Zephras Isle, a continent of its own
 BLACKROCK_MOUNTAIN, BLACKROCK_DOOR = 10074, (51, 34.80, 85.30)  # the inside of the mountain has no map of its own
 TRADE_GOODS, QUEST_ITEM = 7, 12  # item classes
 CRAFTED = 64  # item flag
@@ -1095,7 +1096,7 @@ class Guide:
         self.carry: set[int] = set()  # accepted here, turned in when the player gets to where it ends
         self.brought: set[int] = set()  # accepted elsewhere, on the way here
         self.lead_ins: dict[int, set[int]] = {}  # quest from elsewhere -> the ones it opens here
-        self.low = 0  # the level a part of a zone starts at
+        self.low, self.high = 0, MAX_LEVEL  # the levels of a part of a zone
         self.earlier: dict[int, str] = {}  # quest -> the levels of the zone's earlier part that has it
         self.audience: dict[int, tuple[str, ...]] = {}  # race and class tags, where narrower than the quest's own
         self.near = {home}  # the zone, with the capital beside it
@@ -1617,14 +1618,15 @@ class Guide:
 
     def _stages(self) -> None:
         """Split the guide into level bands. A band starts once the band before is finished, except that a trip out of
-        the zone, and what hangs on it, may be put off to the next band if that is only a few levels later."""
+        the zone, and what hangs on it, may be put off to the next band if that goes there too, only a few levels later."""
         order = self._topological()
         level = [n.level for n in self.nodes]
-        away = [bool(n.at) and n.at[0] != self.home for n in self.nodes]
+        trips = [{n.at[0]} - {self.home} if n.at else set() for n in self.nodes]  # the other zones a stop, or one before it, is in
+        there = collections.defaultdict(set)  # stage -> the other zones it goes to anyway
         for i in order:
             for j in self.after[i]:
                 level[j] = max(level[j], level[i])
-                away[j] = away[j] or away[i]
+                trips[j] = trips[j] | trips[i]
         counted = sorted(level[i] for i, n in enumerate(self.nodes) if n.kind == "A")
         if not counted:
             return
@@ -1649,6 +1651,8 @@ class Guide:
                 stage[j] = max(stage[j], stage[i])
         for i, node in enumerate(self.nodes):
             node.stage = stage[i]
+            if node.at and node.at[0] != self.home:
+                there[stage[i]].add(node.at[0])
         checks = []
         for k, bound in enumerate(bounds, 1):
             self.nodes.append(Node("L", level=bound))
@@ -1664,7 +1668,8 @@ class Guide:
                         self.after[check].add(i)
                 elif stage[i] == k - 1:
                     starts = [lowest, *bounds]
-                    if not away[i] or starts[k] - starts[k - 1] > PUT_OFF:
+                    late = starts[k] - starts[k - 1] > PUT_OFF or starts[k] > self.high
+                    if not trips[i] or not trips[i] <= there[k] or late:
                         self.after[i].add(check)
                     elif k < len(checks):
                         self.after[i].add(checks[k])
@@ -1697,6 +1702,7 @@ class Writer:
         self.nodes = [guide.nodes[i] for i in order]
         self.before_portal = {guide.nodes[i]: both for i, both in guide.before_portal.items()}
         self.inside = 0  # the dungeon the last step was in
+        self.above = 0  # the level of the quests above the guide's own
         self.asked = guide.starts_at()  # the level the player has at least
 
     def name(self, q: int) -> str:
@@ -1732,6 +1738,11 @@ class Writer:
                 continue
             places = self.w.givers(p, "startedBy") if p in self.w.quests else []
             zone = ZONES.get(places[0][2], ("",))[0] if places else ""
+            if places and places[0][2] == self.g.home and not self.g.dungeon and p not in self.g.earlier:
+                done = self.w.dungeon_of.get(p) or home_zone(self.w, p)
+                if done != self.g.home:
+                    names.append(f"{self.name(p)} ({p}, done in {self.place_name(done)})")
+                    continue
             where = f", in the {self.g.earlier[p]} guide" if p in self.g.earlier else f", starts in {zone}" if zone else ""
             names.append(f"{self.name(p)} ({p}{where})")
         return "; ".join(names)
@@ -1767,7 +1778,7 @@ class Writer:
     def write(self) -> list[list[str]]:
         i = 0
         while i < len(self.nodes):
-            node = self.nodes[i]
+            node, done, above = self.nodes[i], len(self.steps), self.above
             if node.kind == "L":
                 if node.places:
                     self.at_the_door(node)
@@ -1786,6 +1797,9 @@ class Writer:
                     j += 1
                 self.talk(self.nodes[i:j])
                 i = j
+            if above:
+                for step in self.steps[done:]:
+                    step.append(f".xp <{above},1")
         return self.steps
 
     def together(self, group: list[Node], node: Node) -> bool:
@@ -1852,9 +1866,18 @@ class Writer:
     def level_check(self, node: Node, i: int) -> None:
         self.asked = node.level
         at = self.next_spot(i)
-        if at:
+        if at and node.level > self.g.high:  # a few quests above the guide's levels: they don't hold up who goes on
+            self.above = node.level
             self.steps.append([
-                "step",
+                "step", f".goto {coords(at)},0",
+                f">>|cRXP_WARN_The rest of this guide is for level {node.level} and up. It's skipped if you're lower: come back for it then|r",
+                "+Go on",
+            ])
+        elif at:
+            tags = [self.tags(n.quest) for n in self.nodes[i + 1:] if n.quest]
+            head = " << " + "/".join(sorted({t for ts in tags for t in ts})) if tags and all(tags) else ""
+            self.steps.append([
+                "step" + head,
                 f".goto {coords(at)},0",
                 f">>|cRXP_WARN_The next quests are for level {node.level} and up. If you're lower, do another zone of your level first|r",
                 f".xp {node.level}",
@@ -2124,6 +2147,10 @@ def split_levels(w: World, zone: int, quests: set[int]) -> list[Part]:
         for edge in (-1, 0):
             while len(kept) > 1 and count[kept[edge]] <= min(2, STRAY * len(group)):
                 kept.pop(edge)
+            rest = [level[q] for q in group if bracket(q) in kept and bracket(q) != kept[edge]]
+            far = rest and min(abs(level[q] - other) for q in group if bracket(q) == kept[edge] for other in rest) > APART
+            if far and count[kept[edge]] <= 2 < len(rest):
+                kept.pop(edge)
         return min(level[q] for q in group if bracket(q) in kept), (kept[-1] + 1) * BRACKET
 
     groups = [{q for q in quests if bracket(q) == b} for b in sorted({bracket(q) for q in quests})]
@@ -2210,7 +2237,7 @@ def zone_guide(w: World, zone: int, quests: set[int], parts: Sequence[Part] = ()
     parts = parts or [Part(quests, min((w.level(q) for q in quests), default=1), MAX_LEVEL)]
     whole = {q for part in parts for q in part.quests if not w._all_inside(q, "startedBy")}
     guide = Guide(w, quests & whole, zone)
-    guide.low = parts[here].low
+    guide.low, guide.high = parts[here].low, parts[here].high
     guide.earlier = {q: part.levels() for part in parts[:here] for q in part.quests & whole}
     near = guide.near = {zone, NEIGHBOURS.get(zone, zone)}
 
@@ -2240,9 +2267,11 @@ def zone_guide(w: World, zone: int, quests: set[int], parts: Sequence[Part] = ()
     # what an earlier part left to turn in elsewhere, for the first part that needs it
     earlier = set(guide.earlier)
     for p in sorted(earlier & needed - wanted_by(earlier)):
-        if not {g[2] for g in w.givers(p, "finishedBy") if g[3] is not None} & near and can_wait(p):
-            guide.arriving.add(p)
-            guide.lead_ins[p] = {q for q in guide.quests if p in wanted_by({q})}
+        ends = {g[2] for g in w.givers(p, "finishedBy") if g[3] is not None}
+        opened = {q for q in guide.quests if p in wanted_by({q})}
+        if not ends & near and can_wait(p) and any(g[2] in ends for q in opened for g in w.givers(q, "startedBy")):
+            guide.arriving.add(p)  # the next quest starts there; otherwise it isn't worth a trip
+            guide.lead_ins[p] = opened
     guide.carry &= guide.quests
     guide.brought &= guide.quests
     for q in sorted(guide.brought):  # what follows a quest the player may not have, they may not get either
@@ -2270,15 +2299,21 @@ def zone_guide(w: World, zone: int, quests: set[int], parts: Sequence[Part] = ()
             guide.audience[p] = tuple(sorted({t for q in opened for t in w.tags(q)}))
     # quests kept from other zones, where the route passes the one who takes them anyway, in the part for their level
     stops = [
-        {g[:5] for q in part.quests & whole for field in ("startedBy", "finishedBy") for g in w.givers(q, field)[:1] if g[2] in near}
+        {
+            g[:5] for q in part.quests & whole for field in ("startedBy", "finishedBy")[:1 if w.inside(q) else 2]
+            for g in w.givers(q, field)[:1] if g[2] in near
+        }
         for part in parts
     ]
-    top = max((w.level(q) for q in whole), default=0)
+    top = [max((w.level(q) for q in part.quests & whole), default=0) for part in parts]
     for q in w.usable - whole - guide.arriving:
         rows = w.givers(q, "finishedBy")
-        if class_quest(w, q) or q in ATTUNEMENT or w.level(q) > top + 5:
+        if class_quest(w, q) or q in ATTUNEMENT:
             continue
-        passing = [k for k in range(len(parts)) if len(rows) == 1 and rows[0][:5] in stops[k]]
+        known = [k for k in range(len(parts)) if len(rows) == 1 and rows[0][:5] in stops[k]]
+        passing = [k for k in known if w.level(q) <= top[k] + 5]
+        if known and not passing and rows[0][2] == zone and w.level(q) <= max(top) + 5:
+            passing = [k for k in range(len(parts)) if w.level(q) <= top[k] + 5]  # only parts for lower levels pass there
         if passing and not {g[2] for g in w.givers(q, "startedBy")} & near:
             if here == next((k for k in passing if parts[k].high >= w.level(q)), passing[-1]):
                 guide.arriving.add(q)
@@ -2399,15 +2434,20 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     return ["step", f".goto {coords(first)},0", f">>|cRXP_WARN_{text}|r", *dict.fromkeys(bring), "+Start collecting the quests"]
 
 
-def lead_step(w: World, guide: Guide) -> list[str] | None:
+def first_spot(guide: Guide, order: list[int]):
+    """The first stop in the zone."""
+    return next((n.at for n in (guide.nodes[i] for i in order) if n.at and n.at[0] == guide.home), None)
+
+
+def lead_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     """What to pick up before travelling here."""
     rows = []
-    for q in sorted(guide.lead_ins.keys() | guide.brought, key=lambda q: (q not in guide.brought, w.level(q), q)):
+    for q in sorted((guide.lead_ins.keys() | guide.brought) - guide.earlier.keys(), key=lambda q: (q not in guide.brought, w.level(q), q)):
         starts = w.givers(q, "startedBy")
         if starts and starts[0][2] in ZONES and not {g[2] for g in starts} & guide.near and not w.tags(q):
             kind = f"level {w.level(q)}, " if q in guide.brought else ""
             rows.append(f"*{clean(w.quests[q]['name'])}: {kind}from {clean(starts[0][1])} in {ZONES[starts[0][2]][0]}")
-    first = next((n.at for n in guide.nodes if n.at and n.at[0] == guide.home), None)
+    first = first_spot(guide, order)
     if not rows or not first:
         return None
     return [
@@ -2422,9 +2462,9 @@ def subgroup(low: int, size: int = 10) -> str:
     return f"Level {start + 1}-{start + size}" if size == 10 else f"Level {start + 1:02d}-{start + size:02d}"
 
 
-def level_step(guide: Guide) -> list[str] | None:
+def level_step(guide: Guide, order: list[int]) -> list[str] | None:
     """A later part of a zone starts with what level it is for."""
-    first = next((n.at for n in guide.nodes if n.at and n.at[0] == guide.home), None)
+    first = first_spot(guide, order)
     return first and [
         "step", f".goto {coords(first)},0",
         f">>|cRXP_WARN_The quests in this guide are for level {guide.low} and up. If you're lower, do another zone of your level first|r",
@@ -2446,9 +2486,9 @@ def make(job):
     if kind == "zone":
         guide, order = zone_guide(w, area, quests, parts)
         lines = header(faction, name, "Forever Zone Leveling", subgroup(low, BRACKET), display, nxt)
-        first = [lead_step(w, guide)]
+        first = [lead_step(w, guide, order)]
         if quests != parts[0].quests:
-            first.insert(0, level_step(guide))
+            first.insert(0, level_step(guide, order))
     else:
         guide, order = dungeon_guide(w, area, quests, kind == "prerequisite")
         if guide.to_the_door and not guide.ready | guide.finished:
@@ -2486,12 +2526,15 @@ def gap(levels: float) -> float:
     return levels * 1.5 if levels > 0 else -levels * 0.5
 
 
-def plan_next(plans: dict[int, list[Part]]) -> dict[tuple[int, int], tuple[int, int]]:
+def plan_next(plans: dict[int, list[Part]], faction: str = "") -> dict[tuple[int, int], tuple[int, int]]:
     """The part to go on with, as (zone, number): the zone's own next one, unless a zone close by fits the level
-    better."""
+    better. At the highest level there is none."""
     out = {}
     for zone, parts in plans.items():
+        leave = LEADS_TO.get((faction, zone), zone)
         for k, part in enumerate(parts):
+            if part.high >= MAX_LEVEL:
+                continue
             options = []
             for z, others in plans.items():
                 if z in CITIES and z != zone:
@@ -2499,7 +2542,7 @@ def plan_next(plans: dict[int, list[Part]]) -> dict[tuple[int, int], tuple[int, 
                 for i, other in enumerate(others):
                     if other.low <= part.low or other.high < part.high or (z == zone and i <= k):
                         continue
-                    far = 0 if z == zone else 1 + away(z, zone) / 900 if ZONES[z][2] == ZONES[zone][2] else 8
+                    far = 0 if z == zone else 1 + away(z, leave) / 900 if ZONES[z][2] == ZONES[leave][2] else 8
                     skipped = 3 if z != zone and i else 0  # its quests follow on those of the part before
                     small = max(0, 10 - len(other.quests)) / 2.5
                     options.append((small + gap(other.low - part.high - 1) + far + skipped, z, i))
@@ -2553,7 +2596,7 @@ def main() -> int:
                 w.elite[clean(row["name"])] = w.elite.get(clean(row["name"]), True) and row.get("rank") in (1, 2, 3)
         letter = faction[0]
         plans = {zone: split_levels(w, zone, plan["quests"]) for zone, plan in zone_plan(w).items()}
-        onward = plan_next(plans)
+        onward = plan_next(plans, faction)
 
         def title_of(zone: int, k: int) -> str:
             return f"{plans[zone][k].levels('02d')} {ZONES[zone][0]} ({letter})"

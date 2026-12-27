@@ -1,10 +1,10 @@
 #forever
 #version 1
 #group Forever Zone Leveling
-#subgroup Level 16-20
+#subgroup Level 36-40
 << Horde
-#name 17-40 Duskwood (H)
-#displayname 17-40 Duskwood
+#name 39-40 Duskwood (H)
+#displayname 39-40 Duskwood
 #next 42-50 Blasted Lands (H)
 
 step

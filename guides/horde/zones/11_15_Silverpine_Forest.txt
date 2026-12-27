@@ -17,6 +17,20 @@ step
     *Thule Ravenclaw: from Bethor Iceshard in Undercity
     +On my way
 step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -447,1 >>Turn in A Recipe For Death if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 447
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 450 >>Accept A Recipe For Death
+    .target Master Apothecary Faranell
+    *A Recipe For Death: needed for quests in Ruins of Lordaeron
+    *Only if you have done A Recipe For Death (447, in the 9-10 guide)
+    .isQuestTurnedIn 447
+step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .accept 423 >>Accept Arugal's Folly
@@ -131,6 +145,11 @@ step
     .mob Pyrewood Elder
     .isOnQuest 99
 step
+    .goto Silverpine Forest,42.98,73.18
+    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
+    .complete 450,1
+    .isOnQuest 450
+step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .turnin 448 >>Turn in Report to Hadrec
@@ -157,15 +176,15 @@ step
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
-    .accept 98298 >>Accept Arugal's Folly
-    .target Dalar Dawnweaver
-    .isQuestTurnedIn 99
-step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .turnin 481 >>Turn in Dalar's Analysis
     .accept 482 >>Accept Dalaran's Intentions
     .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    .accept 98298 >>Accept Arugal's Folly
+    .target Dalar Dawnweaver
+    .isQuestTurnedIn 99
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
@@ -209,9 +228,22 @@ step
     .target High Executor Hadrec
     *The Engraved Ring: keep it, you turn it in when you go to Magistrate Sevren in Tirisfal Glades
 step
-    .goto Silverpine Forest,43.42,40.86,0
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .turnin 450 >>Turn in A Recipe For Death
+    .target Apothecary Renferrel
+    .isOnQuest 450
+step
+    .goto Silverpine Forest,42.80,40.86,0
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .accept 451 >>Accept A Recipe For Death
+    .target Apothecary Renferrel
+    *A Recipe For Death: needed for quests in Ruins of Lordaeron
+    .isQuestTurnedIn 450
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
@@ -234,20 +266,6 @@ step
     .mob Rot Hide Savage
     .mob Rot Hide Plague Weaver
 step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -447,1 >>Turn in A Recipe For Death if you have it
-    .target Master Apothecary Faranell
-    .isOnQuest 447
-step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .accept 450 >>Accept A Recipe For Death
-    .target Master Apothecary Faranell
-    *A Recipe For Death: needed for quests in Ruins of Lordaeron
-    *Only if you have done A Recipe For Death (447, in the 9-10 guide)
-    .isQuestTurnedIn 447
-step
     .goto Silverpine Forest,67.87,24.85
     >>Click |cRXP_PICK_Shallow Grave|r
     .turnin 460 >>Turn in Resting in Pieces
@@ -259,36 +277,11 @@ step
     .accept 491 >>Accept Wand to Bethor
     *Wand to Bethor: keep it, you turn it in when you go to Bethor Iceshard in Undercity
 step
-    .goto Silverpine Forest,42.98,73.18
-    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
-    .complete 450,1
-    .isOnQuest 450
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .turnin 443 >>Turn in Rot Hide Ichor
-    .accept 444 >>Accept Rot Hide Origins
-    .target Apothecary Renferrel
-    *Rot Hide Origins: keep it, you turn it in when you go to Bethor Iceshard in Undercity
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .turnin 450 >>Turn in A Recipe For Death
-    .target Apothecary Renferrel
-    .isOnQuest 450
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .accept 451 >>Accept A Recipe For Death
-    .target Apothecary Renferrel
-    *A Recipe For Death: needed for quests in Ruins of Lordaeron
-    .isQuestTurnedIn 450
-step
-    .goto Silverpine Forest,72.00,36.80
-    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
-    .complete 451,1
-    .mob Lake Skulker
-    .mob Elder Lake Skulker
+    .goto Silverpine Forest,76.96,24.73
+    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
+    .complete 451,2
+    .mob Lake Creeper
+    .mob Elder Lake Creeper
     .isOnQuest 451
 step
     .goto Silverpine Forest,78.50,31.08
@@ -298,10 +291,17 @@ step
     .mob Vile Fin Shorecreeper
     .isOnQuest 451
 step
-    .goto Silverpine Forest,76.96,24.73
-    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
+    .goto Silverpine Forest,72.00,36.80
+    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
     *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
-    .complete 451,2
-    .mob Lake Creeper
-    .mob Elder Lake Creeper
+    .complete 451,1
+    .mob Lake Skulker
+    .mob Elder Lake Skulker
     .isOnQuest 451
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .turnin 443 >>Turn in Rot Hide Ichor
+    .accept 444 >>Accept Rot Hide Origins
+    .target Apothecary Renferrel
+    *Rot Hide Origins: keep it, you turn it in when you go to Bethor Iceshard in Undercity

@@ -8,11 +8,11 @@
 #next 31-35 Hillsbrad Foothills (A)
 
 step
-    .goto Hillsbrad Foothills,51.46,58.39,0
+    .goto Hillsbrad Foothills,43.54,30.19,0
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Hillsbrad Foothills,51.46,58.39,0
+    .goto Hillsbrad Foothills,43.54,30.19,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A King's Tribute: level 28, from Grand Mason Marblesten in Ironforge
     *The Shamed Lieutenant: from Lord Grayson Shadowbreaker in Stormwind City

@@ -8,11 +8,11 @@
 #next 36-45 Stormwind City (A)
 
 step
-    .goto Stormwind City,49.93,45.99,0
+    .goto Stormwind City,40.14,85.31,0
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Stormwind City,49.93,45.99,0
+    .goto Stormwind City,40.14,85.31,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old History Book: from Flesh Eater in Duskwood
     *Seeking Wisdom: from Sven Yorgen in Duskwood
@@ -30,7 +30,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Zardeth of the Black Claw|r
     .accept 336 >>Accept A Noble Brew
     .target Zardeth of the Black Claw
-    *Only if you have done A Noble Brew (335, starts in Stormwind City)
+    *Only if you have done A Noble Brew (335, done in Duskwood)
     .isQuestTurnedIn 335
 step
     .goto Stormwind City,51.49,69.38
@@ -110,7 +110,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tyrion|r
     .accept 434 >>Accept The Attack!
     .target Tyrion
-    *Only if you have done Items of Some Consequence (2746, starts in Stormwind City)
+    *Only if you have done Items of Some Consequence (2746, done in Elwynn Forest)
     .isQuestTurnedIn 2746
 step
     .goto Stormwind City,72.80,35.61

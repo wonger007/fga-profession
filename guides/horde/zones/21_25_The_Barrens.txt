@@ -8,40 +8,14 @@
 #next 26-35 The Barrens (H)
 
 step
-    .goto The Barrens,45.89,77.00,0
+    .goto The Barrens,44.81,74.93,0
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto The Barrens,45.89,77.00,0
+    .goto The Barrens,44.81,74.93,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
     +On my way
-step
-    .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
-    .accept 893 >>Accept Weapons of Choice
-    .target Tatternack Steelforge
-step
-    .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .accept 879 >>Accept Betrayal from Within
-    .target Mangletooth
-    *Only if you have done Blood Shards of Agamaggan (5052, in the 16-20 guide)
-    .isQuestTurnedIn 5052
-step
-    .goto The Barrens,44.20,62.00
-    >>Kill |cRXP_ENEMY_Owatanka|r until you get |cRXP_LOOT_Owatanka's Tailspike|r, then use it to start the quest
-    .mob Owatanka
-    .collect 5102,1,884
-    .use 5102
-    .accept 884 >>Accept Owatanka
-step
-    .goto The Barrens,42.00,70.00
-    >>Kill |cRXP_ENEMY_Silithid Harvester|r until you get |cRXP_LOOT_Harvester's Head|r, then use it to start the quest
-    .mob Silithid Harvester
-    .collect 5138,1,897
-    .use 5138
-    .accept 897 >>Accept The Harvester
 step
     .goto The Barrens,44.81,74.93
     >>Kill |cRXP_ENEMY_Washte Pawne|r until you get |cRXP_LOOT_Washte Pawne's Feather|r, then use it to start the quest
@@ -50,12 +24,83 @@ step
     .use 5103
     .accept 885 >>Accept Washte Pawne
 step
+    .goto The Barrens,42.00,70.00
+    >>Kill |cRXP_ENEMY_Silithid Harvester|r until you get |cRXP_LOOT_Harvester's Head|r, then use it to start the quest
+    .mob Silithid Harvester
+    .collect 5138,1,897
+    .use 5138
+    .accept 897 >>Accept The Harvester
+step
+    .goto The Barrens,44.20,62.00
+    >>Kill |cRXP_ENEMY_Owatanka|r until you get |cRXP_LOOT_Owatanka's Tailspike|r, then use it to start the quest
+    .mob Owatanka
+    .collect 5102,1,884
+    .use 5102
+    .accept 884 >>Accept Owatanka
+step
+    .goto The Barrens,44.55,59.26
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    .accept 879 >>Accept Betrayal from Within
+    .target Mangletooth
+    *Only if you have done Blood Shards of Agamaggan (5052, in the 16-20 guide)
+    .isQuestTurnedIn 5052
+step
+    .goto The Barrens,45.10,57.68
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    .accept 893 >>Accept Weapons of Choice
+    .target Tatternack Steelforge
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .accept 874 >>Accept Mahren Skyseer
+    .target Jorn Skyseer
+    *Only if you have done Cry of the Thunderhawk (913, in the 16-20 guide)
+    .isQuestTurnedIn 913
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    .turnin 884 >>Turn in Owatanka
+    .turnin 885 >>Turn in Washte Pawne
+    .turnin 897 >>Turn in The Harvester
+    .target Jorn Skyseer
+step
+    .goto The Barrens,46.00,70.00
+    >>Kill |cRXP_ENEMY_Aean Swiftriver|r (elite, bring help) until you get |cRXP_LOOT_Runed Scroll|r, then use it to start the quest
+    .mob Aean Swiftriver
+    .collect 10621,1,3513
+    .use 10621
+    .accept 3513 >>Accept The Runed Scroll
+step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
     .accept 846 >>Accept Revenge of Gann
     .target Gann Stonespire
     *Only if you have done Gann's Reclamation (843, in the 16-20 guide)
     .isQuestTurnedIn 843
+step
+    .goto The Barrens,49.18,84.13
+    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Nitroglycerin|r (Revenge of Gann)
+    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Wood Pulp|r (Revenge of Gann)
+    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Sodium Nitrate|r (Revenge of Gann)
+    .complete 846,1
+    .complete 846,2
+    .complete 846,3
+    .mob Bael'dun Soldier
+    .mob Bael'dun Rifleman
+    .mob Bael'dun Officer
+    .isOnQuest 846
+step
+    .goto The Barrens,45.89,77.00
+    >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
+    .turnin 846 >>Turn in Revenge of Gann
+    .target Gann Stonespire
+    .isOnQuest 846
+step
+    .goto The Barrens,45.89,77.00
+    >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
+    .accept 849 >>Accept Revenge of Gann
+    .target Gann Stonespire
+    .isQuestTurnedIn 846
 step
     .goto The Barrens,41.16,79.86
     >>Kill |cRXP_ENEMY_Razormane Warfrenzy|r. Loot |cRXP_LOOT_Razormane War Shield|r (Weapons of Choice)
@@ -85,29 +130,11 @@ step
     .mob Nak
     .isOnQuest 879
 step
-    .goto The Barrens,49.18,84.13
-    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Nitroglycerin|r (Revenge of Gann)
-    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Wood Pulp|r (Revenge of Gann)
-    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Sodium Nitrate|r (Revenge of Gann)
-    .complete 846,1
-    .complete 846,2
-    .complete 846,3
-    .mob Bael'dun Soldier
-    .mob Bael'dun Rifleman
-    .mob Bael'dun Officer
-    .isOnQuest 846
-step
-    .goto The Barrens,45.89,77.00
-    >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
-    .turnin 846 >>Turn in Revenge of Gann
-    .target Gann Stonespire
-    .isOnQuest 846
-step
-    .goto The Barrens,45.89,77.00
-    >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
-    .accept 849 >>Accept Revenge of Gann
-    .target Gann Stonespire
-    .isQuestTurnedIn 846
+    .goto The Barrens,46.97,85.63
+    >>Go to |cRXP_PICK_Bael Modan Flying Machine|r and do what the quest asks (Revenge of Gann)
+    .complete 849,1
+    .use 5021
+    .isOnQuest 849
 step
     .goto The Barrens,45.12,80.07
     >>Kill |cRXP_ENEMY_Kuz|r. Loot |cRXP_LOOT_Kuz's Skull|r (Betrayal from Within)
@@ -115,24 +142,11 @@ step
     .mob Kuz
     .isOnQuest 879
 step
-    .goto The Barrens,46.97,85.63
-    >>Go to |cRXP_PICK_Bael Modan Flying Machine|r and do what the quest asks (Revenge of Gann)
-    .complete 849,1
-    .use 5021
-    .isOnQuest 849
-step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
     .turnin 849 >>Turn in Revenge of Gann
     .target Gann Stonespire
     .isOnQuest 849
-step
-    .goto The Barrens,46.00,70.00
-    >>Kill |cRXP_ENEMY_Aean Swiftriver|r (elite, bring help) until you get |cRXP_LOOT_Runed Scroll|r, then use it to start the quest
-    .mob Aean Swiftriver
-    .collect 10621,1,3513
-    .use 10621
-    .accept 3513 >>Accept The Runed Scroll
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
@@ -145,24 +159,6 @@ step
     .accept 906 >>Accept Betrayal from Within
     .target Mangletooth
     .isQuestTurnedIn 879
-step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .turnin 884 >>Turn in Owatanka
-    .target Jorn Skyseer
-step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .accept 874 >>Accept Mahren Skyseer
-    .target Jorn Skyseer
-    *Only if you have done Cry of the Thunderhawk (913, in the 16-20 guide)
-    .isQuestTurnedIn 913
-step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .turnin 885 >>Turn in Washte Pawne
-    .turnin 897 >>Turn in The Harvester
-    .target Jorn Skyseer
 step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
@@ -191,7 +187,6 @@ step
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .turnin -1270,1 >>Turn in Stinky's Escape if you have it
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
     *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group

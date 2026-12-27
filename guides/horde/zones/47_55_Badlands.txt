@@ -43,7 +43,7 @@ step
     .target Galamav the Marksman
     *Commander Gor'shak: keep it, you turn it in when you go to Commander Gor'shak in Blackrock Depths
     *Commander Gor'shak: done inside Blackrock Depths. Pick it up now, finish it with a group
-    *Only if you have done Disharmony of Flame (3906, starts in Badlands)
+    *Only if you have done Disharmony of Flame (3906, done in Searing Gorge)
     .isQuestTurnedIn 3906
 step
     .goto Badlands,81.88,49.46
@@ -85,7 +85,7 @@ step
     .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
     *The Rise of the Machines: needed for quests in Blackrock Depths
-    *Only if you have done The Rise of the Machines (4061, starts in Badlands)
+    *Only if you have done The Rise of the Machines (4061, done in Burning Steppes)
     .isQuestTurnedIn 4061
 step
     .goto Badlands,3.33,48.26
@@ -93,7 +93,7 @@ step
     .accept 3907 >>Accept Disharmony of Fire
     .target Thunderheart
     *Disharmony of Fire: done inside Blackrock Depths. Pick it up now, finish it with a group
-    *Only if you have done Disharmony of Flame (3906, starts in Badlands)
+    *Only if you have done Disharmony of Flame (3906, done in Searing Gorge)
     .isQuestTurnedIn 3906
 step
     .goto Badlands,3.94,46.73

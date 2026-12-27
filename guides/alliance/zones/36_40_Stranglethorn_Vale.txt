@@ -8,11 +8,11 @@
 #next 41-45 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,35.55,10.55,0
+    .goto Stranglethorn Vale,38.04,3.01,0
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Stranglethorn Vale,35.55,10.55,0
+    .goto Stranglethorn Vale,38.04,3.01,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Meal Served Cold: level 37, from Angus Stern in Stormwind City
     *Ansirem's Key: from Archmage Ansirem Runeweaver in Alterac Mountains

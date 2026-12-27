@@ -8,7 +8,7 @@
 #next 21-30 Ashenvale (H)
 
 step
-    .goto Ashenvale,73.78,61.46,0
+    .goto Ashenvale,11.69,34.91,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Ashenvale Hunt: from Warcaller Gorlach in Orgrimmar
     *The Ashenvale Hunt: from Bluff Runner Windstrider in Thunder Bluff

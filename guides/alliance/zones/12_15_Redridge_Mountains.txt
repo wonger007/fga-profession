@@ -8,7 +8,7 @@
 #next 17-20 Redridge Mountains (A)
 
 step
-    .goto Redridge Mountains,17.59,43.84,0
+    .goto Redridge Mountains,21.39,43.96,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Stormwind: from General Marcus Jonathan in Stormwind City
     *The Defias Brotherhood: from Gryan Stoutmantle in Westfall
@@ -60,8 +60,8 @@ step
     .goto Redridge Mountains,10.37,71.26
     >>Talk to |cRXP_FRIENDLY_Guard Parker|r
     .turnin 129 >>Turn in A Free Lunch
-    .accept 130 >>Accept Visit the Herbalist
     .accept 244 >>Accept Encroaching Gnolls
+    .accept 130 >>Accept Visit the Herbalist
     .target Guard Parker
 step
     .goto Redridge Mountains,25.64,60.00

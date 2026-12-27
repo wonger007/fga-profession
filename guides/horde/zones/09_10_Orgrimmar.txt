@@ -19,7 +19,7 @@ step
     .accept 5727 >>Accept Hidden Enemies
     .target Thrall
     *Hidden Enemies: needed for quests in Ragefire Chasm
-    *Only if you have done Hidden Enemies (5726, starts in Orgrimmar)
+    *Only if you have done Hidden Enemies (5726, done in Durotar)
     .isQuestTurnedIn 5726
 step
     .goto Orgrimmar,49.47,50.59

@@ -5,7 +5,7 @@
 << Alliance
 #name 14-25 Darnassus (A)
 #displayname 14-25 Darnassus
-#next 27-40 Darnassus (A)
+#next 27-30 Darnassus (A)
 
 step
     .goto Darnassus,31.24,84.51,0
@@ -62,3 +62,9 @@ step
     .target Dawnwatcher Shaedlass
     *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
     *In Search of Thaelrid: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 1081

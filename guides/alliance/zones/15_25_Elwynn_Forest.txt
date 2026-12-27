@@ -8,15 +8,23 @@
 #next 26-30 Duskwood (A)
 
 step
-    .goto Elwynn Forest,65.22,69.71,0
+    .goto Elwynn Forest,65.40,70.10,0
     >>|cRXP_WARN_The quests in this guide are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
-    .goto Elwynn Forest,65.22,69.71,0
+    .goto Elwynn Forest,65.40,70.10,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Price of Shoes: from Verner Osgood in Redridge Mountains
     *Rethban Ore: from Foreman Oslow in Redridge Mountains
     +On my way
+step
+    .goto Elwynn Forest,65.40,70.10
+    >>Click |cRXP_PICK_Library Book|r
+    .accept 79092 >>Accept Archmage Theocritus' Research Journal
+step
+    .goto Elwynn Forest,65.40,70.10
+    >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Archmage Theocritus' Research Journal)
+    .complete 79092,1
 step
     .goto Elwynn Forest,41.71,65.54
     >>Talk to |cRXP_FRIENDLY_Smith Argus|r
@@ -32,17 +40,15 @@ step
     *Only if you have done The Price of Shoes (118, starts in Redridge Mountains)
     .isQuestTurnedIn 118
 step
-    .goto Elwynn Forest,65.40,70.10
-    >>Click |cRXP_PICK_Library Book|r
-    .accept 79092 >>Accept Archmage Theocritus' Research Journal
-step
-    .goto Elwynn Forest,65.40,70.10
-    >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Archmage Theocritus' Research Journal)
-    .complete 79092,1
-step
-    .goto Elwynn Forest,65.22,69.71,0
+    .goto Elwynn Forest,43.77,65.80,0
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
+step
+    .goto Elwynn Forest,43.77,65.80
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r
+    .turnin -69,1 >>Turn in The Legend of Stalvan if you have it
+    .target Innkeeper Farley
+    .isOnQuest 69
 step
     .goto Elwynn Forest,65.22,69.71
     >>Talk to |cRXP_FRIENDLY_Theocritus|r

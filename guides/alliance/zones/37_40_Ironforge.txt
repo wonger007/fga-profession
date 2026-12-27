@@ -8,11 +8,11 @@
 #next 41-45 Ironforge (A)
 
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,77.54,11.82,0
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,77.54,11.82,0
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Myzrael's Allies: from Keystone in Arathi Highlands
     *Prospect of Faith: from Prospector Ryedol in Badlands
@@ -67,6 +67,13 @@ step
     *The Lost Dwarves: keep it, you turn it in when you go to Baelog in Uldaman
     *The Lost Dwarves: done inside Uldaman. Pick it up now, finish it with a group
 step
+    .goto Ironforge,69.95,21.26
+    >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
+    .turnin -1457,1 >>Turn in The Karnitol Shipwreck if you have it
+    .turnin -1467,1 >>Turn in Reagents for Reclaimers Inc. if you have it
+    .target Roetten Stonehammer
+    .isOnQuest 1457,1467
+step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
     .turnin -653,1 >>Turn in Myzrael's Allies if you have it
@@ -93,7 +100,7 @@ step
     .accept 737 >>Accept Forbidden Knowledge
     .target Gerrig Bonegrip
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
-    *Only if you have done The Star, the Hand and the Heart (735, starts in Ironforge)
+    *Only if you have done The Star, the Hand and the Heart (735, done in Alterac Mountains)
     .isQuestTurnedIn 735
 step
     .goto Ironforge,36.38,3.61

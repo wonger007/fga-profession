@@ -24,8 +24,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
     .accept 366 >>Accept Return the Book
     .target Bethor Iceshard
-    *Only if you have done The Lich's Identity (357, starts in Undercity)
+    *Only if you have done The Lich's Identity (357, done in Tirisfal Glades)
     .isQuestTurnedIn 357
+step
+    .goto Tirisfal Glades,68.20,41.92
+    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
+    .turnin 366 >>Turn in Return the Book
+    .target Gunther Arcanus
+    .isOnQuest 366
 step
     .goto Undercity,84.07,17.45,0
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
@@ -63,6 +69,19 @@ step << Undead
     .target Gordon Wendham
     *Only if you have done Ride to the Undercity (6323, starts in Silverpine Forest)
     .isQuestTurnedIn 6323
+step << Undead
+    .goto Undercity,63.25,48.56
+    >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
+    .turnin 6322 >>Turn in Michael Garrett << Undead
+    .target Michael Garrett
+    .isOnQuest 6322
+step << Undead
+    .goto Undercity,63.25,48.56
+    >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
+    .accept 6324 >>Accept Return to Podrig << Undead
+    .target Michael Garrett
+    *Return to Podrig: keep it, you turn it in when you go to Deathguard Podrig in Silverpine Forest
+    .isQuestTurnedIn 6322
 step
     .goto Undercity,58.61,54.68
     >>Talk to |cRXP_FRIENDLY_Alessandro Luca|r
@@ -99,22 +118,3 @@ step
     .accept 5725 >>Accept The Power to Destroy...
     .target Varimathras
     *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group
-step << Undead
-    .goto Undercity,63.25,48.56
-    >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
-    .turnin 6322 >>Turn in Michael Garrett << Undead
-    .target Michael Garrett
-    .isOnQuest 6322
-step << Undead
-    .goto Undercity,63.25,48.56
-    >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
-    .accept 6324 >>Accept Return to Podrig << Undead
-    .target Michael Garrett
-    *Return to Podrig: keep it, you turn it in when you go to Deathguard Podrig in Silverpine Forest
-    .isQuestTurnedIn 6322
-step
-    .goto Tirisfal Glades,68.20,41.92
-    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
-    .turnin 366 >>Turn in Return the Book
-    .target Gunther Arcanus
-    .isOnQuest 366
