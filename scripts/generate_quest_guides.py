@@ -2630,8 +2630,6 @@ def main() -> int:
             low = min(opens_at(w, q) for q in own)
             name = f"{low:02d} {title} quests ({letter})"
             jobs.append((faction, "dungeon", dungeon, quests, name, f"{title} (from level {low})", None, low, ()))
-            name = f"{low:02d} {title} prerequisites ({letter})"
-            jobs.append((faction, "prerequisite", dungeon, quests, name, f"Before {title} (from level {low})", None, low, ()))
     if args.only:
         jobs = [j for j in jobs if args.only.lower() in j[4].lower()]
 

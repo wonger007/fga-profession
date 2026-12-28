@@ -13,7 +13,7 @@ ADDON_DIR = ROOT / "RXPGuides_ForeverProfessions"
 # (faction, folder under guides/, generated file)
 TARGETS = [
     (faction, f"{faction.lower()}{sub}", f"{prefix}_{faction}.lua")
-    for sub, prefix in (("", "Guides"), ("/zones", "Zones"), ("/dungeons", "Dungeons"), ("/prerequisites", "Prerequisites"))
+    for sub, prefix in (("", "Guides"), ("/zones", "Zones"), ("/dungeons", "Dungeons"))
     for faction in ("Horde", "Alliance")
 ]
 
