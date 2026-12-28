@@ -16,12 +16,12 @@ RXPGuides.RegisterGuide([[
 #next 06-10 Dun Morogh (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1426/0,327.95,-6214.50
@@ -400,6 +400,7 @@ step
     .complete 99161,1
     .mob Avala
 step
+    #label travel1
     .goto 1426/0,-1041.20,-5350.41
     >>Talk to |cRXP_FRIENDLY_Father Gavin|r
     .turnin 99161 >>Turn in Rime's Wrath
@@ -419,12 +420,12 @@ RXPGuides.RegisterGuide([[
 #next 06-10 Elwynn Forest (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1429/0,-136.50,-8933.63
@@ -840,6 +841,7 @@ step
     .turnin 87 >>Turn in Goldtooth
     .target "Auntie" Bernice Stonefield
 step
+    #label travel1
     .goto 1453/0,625.28,-8857.67
     >>Talk to |cRXP_FRIENDLY_Morgan Pestle|r
     .turnin 61 >>Turn in Shipment to Stormwind
@@ -858,12 +860,12 @@ RXPGuides.RegisterGuide([[
 #next 06-10 Teldrassil (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1438/1,763.87,10389.99
@@ -1232,6 +1234,7 @@ step
     .turnin 490 >>Turn in Bounty: Gnarlpine Furbolg
     .target Sentinel Shayla Nightbreeze
 step
+    #label travel1
     .goto 1457/1,2534.06,10085.44
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
     .turnin 922 >>Turn in Rellian Greenspyre
@@ -1678,18 +1681,19 @@ RXPGuides.RegisterGuide([[
 #next 12-15 Ironforge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1285.17,-4825.24
     >>Click |cRXP_PICK_Misplaced Packages|r
     .accept 97263 >>Accept Your Package Has Arrived
 step
+    #label travel1
     .goto 1455/0,-1086.09,-4641.81
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
     .turnin 97263 >>Turn in Your Package Has Arrived
@@ -1738,12 +1742,12 @@ RXPGuides.RegisterGuide([[
 #next 12-15 Stormwind City (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1453/0,614.85,-8848.17
@@ -1767,6 +1771,7 @@ step
     .turnin 332 >>Turn in Wine Shop Advert
     .target Suzetta Gallina
 step
+    #label travel1
     .goto 1453/0,808.99,-8961.77
     >>Talk to |cRXP_FRIENDLY_Thurman Schneider|r
     .turnin 334 >>Turn in Package for Thurman
@@ -1835,26 +1840,27 @@ step << Skyborne
     .target High Tinker Mekkatorque
     .isOnQuest 93963
 step << Skyborne
-    #completewith next
+    #completewith travel2
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step << Skyborne
+    #label travel2
     .goto 1457/1,2524.32,9662.79
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r or do what the quest asks there (Exploring the Alliance)
     .complete 93963,4
     .target Tyrande Whisperwind
     .isOnQuest 93963
 step << Skyborne
-    #completewith next
+    #completewith travel3
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step << Skyborne
     .goto 1453/0,350.33,-8517.10
@@ -1863,6 +1869,7 @@ step << Skyborne
     .target Randal Emerson
     .isOnQuest 93963
 step << Skyborne
+    #label travel3
     .goto 1453/0,328.95,-8440.09
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
     .turnin 93963 >>Turn in Exploring the Alliance << Skyborne
@@ -1882,12 +1889,12 @@ RXPGuides.RegisterGuide([[
 #next 07-10 Darkshore (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1457/1,2518.50,9606.74
@@ -2000,6 +2007,7 @@ step
     .target Tyrande Whisperwind
     .isOnQuest 98065
 step
+    #label travel1
     .goto 1438/1,713.97,9507.13
     >>Talk to |cRXP_FRIENDLY_Denalan|r
     .turnin 2498 >>Turn in Return to Denalan
@@ -2034,12 +2042,12 @@ RXPGuides.RegisterGuide([[
 #next 08-10 Loch Modan (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1426/0,-1580.00,-5714.50
@@ -2323,6 +2331,7 @@ step
     .complete 96390,1
     .mob Dark Iron Spy
 step
+    #label travel1
     .goto 1426/0,-1392.85,-5796.57
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
     .turnin 96390 >>Turn in Nip 'Em in the Bud
@@ -2341,12 +2350,12 @@ RXPGuides.RegisterGuide([[
 #next 09-10 Westfall (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1429/0,682.42,-9750.24
@@ -2669,6 +2678,7 @@ step
     .turnin 91746 >>Turn in Elmpaw's Head
     .target Helene Peltskinner
 step
+    #label travel1
     .goto 1429/0,73.78,-9465.62
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
     .accept 109 >>Accept Report to Gryan Stoutmantle
@@ -2688,12 +2698,12 @@ RXPGuides.RegisterGuide([[
 #next 07-10 Darkshore (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1438/1,965.52,9887.83
@@ -3094,6 +3104,7 @@ step
     .target Rellian Greenspyre
     .isOnQuest 923
 step
+    #label travel1
     .goto 1457/1,2550.24,9632.19
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
     .turnin 2518 >>Turn in Tears of the Moon
@@ -3892,12 +3903,12 @@ RXPGuides.RegisterGuide([[
 #next 11-15 Darkshore (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1439/1,492.30,6580.92
@@ -4033,6 +4044,7 @@ step
     .turnin 98025 >>Turn in WANTED: Jai'vhanel
     .target Sentinel Glynda Nal'Shea
 step
+    #label travel1
     .goto 1439/1,48.86,6748.58
     >>Talk to |cRXP_FRIENDLY_Asterion|r
     .turnin 957 >>Turn in Bashal'Aran
@@ -4051,12 +4063,12 @@ RXPGuides.RegisterGuide([[
 #next 12-15 Loch Modan (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1432/0,-2602.69,-5832.86
@@ -4158,6 +4170,7 @@ step << Dwarf/Gnome
     .target Thorgrum Borrelson
     *Ride to Ironforge: keep it, you turn it in when you go to Golnir Bouldertoe in Ironforge
 step
+    #label travel1
     .goto 1432/0,-2893.94,-5402.72
     >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
     .turnin 416 >>Turn in Rat Catching
@@ -4176,12 +4189,12 @@ RXPGuides.RegisterGuide([[
 #next 11-15 Westfall (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1436/0,918.75,-9851.67
@@ -4303,6 +4316,7 @@ step << Human
     .target Thor
     *Continue to Stormwind: keep it, you turn it in when you go to Osric Strang in Stormwind City
 step
+    #label travel1
     .goto 1436/0,1180.20,-10635.79
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
     .turnin 92742 >>Turn in Testing the Wells
@@ -4322,12 +4336,12 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Darkshore (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1439/1,193.62,7083.45
@@ -4747,6 +4761,7 @@ step
     .turnin 4740 >>Turn in WANTED: Murkdeep!
     .target Sentinel Glynda Nal'Shea
 step
+    #label travel1
     .goto 1439/1,492.30,6580.92
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
     .turnin 4763 >>Turn in The Blackwood Corrupted
@@ -4766,12 +4781,12 @@ RXPGuides.RegisterGuide([[
 #next 17-20 The Barrens (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1413/1,-3767.88,-841.78
@@ -4984,6 +4999,7 @@ step
     .turnin 959 >>Turn in Trouble at the Docks
     .target Crane Operator Bigglefuzz
 step
+    #label travel1
     .goto 1413/1,-3796.26,-985.68
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
     .turnin 896 >>Turn in Miner's Fortune
@@ -5002,12 +5018,12 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Westfall (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1436/0,919.80,-9853.07
@@ -5396,6 +5412,7 @@ step
     .target Gryan Stoutmantle
     .isOnQuest 14
 step
+    #label travel1
     .goto 1436/0,1033.55,-10504.68
     >>Talk to |cRXP_FRIENDLY_Scout Riell|r
     .turnin 214 >>Turn in Red Silk Bandanas
@@ -5415,12 +5432,12 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Wetlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-974.78,-4823.65
@@ -5468,6 +5485,7 @@ step
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
+    #label travel1
     .goto 1455/0,-1260.52,-4835.90
     >>Talk to |cRXP_FRIENDLY_Gnoarn|r
     .accept 2041 >>Accept Speak with Shoni
@@ -5487,12 +5505,12 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Loch Modan (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1432/0,-2643.23,-5893.00
@@ -5778,6 +5796,7 @@ step
     >>Open |cRXP_PICK_Miners' League Crates|r. Loot |cRXP_LOOT_Miners' Gear|r (Filthy Paws)
     .complete 307,1
 step
+    #label travel1
     .goto 1432/0,-2676.88,-4826.38
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
     .turnin 307 >>Turn in Filthy Paws
@@ -5796,12 +5815,12 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Redridge Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1433/0,-2145.38,-9211.54
@@ -6011,6 +6030,7 @@ step
     .mob Great Goretusk
     .mob Bellygrub
 step
+    #label travel1
     .goto 1433/0,-2062.88,-9209.80
     >>Talk to |cRXP_FRIENDLY_Chef Breanna|r
     .turnin 92 >>Turn in Redridge Goulash
@@ -6029,12 +6049,12 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Stormwind City (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1453/0,1193.08,-8328.92
@@ -6211,6 +6231,7 @@ step
     .target Sprite Jumpsprocket
     .isOnQuest 92751
 step
+    #label travel1
     .goto 1453/0,647.53,-8349.88
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
     .accept 92752 >>Accept Explosive Consultation
@@ -6232,12 +6253,12 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Wetlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1426/0,-2007.98,-5889.81
@@ -6274,6 +6295,7 @@ step
     >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
     .complete 466,1
 step
+    #label travel1
     .goto 1426/0,-641.78,-5472.87
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
     .turnin 466 >>Turn in Search for Incendicite
@@ -6292,12 +6314,12 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Darnassus (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1457/1,2607.48,9642.20
@@ -6355,6 +6377,7 @@ step
     *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
     *In Search of Thaelrid: done inside Blackfathom Deeps. Pick it up now, finish it with a group
 step
+    #label travel1
     .goto 1457/1,2524.32,9662.79
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
     .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
@@ -6374,12 +6397,12 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Duskwood (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1429/0,-734.38,-9562.11
@@ -6463,6 +6486,7 @@ step
     *Only if you have done Rethban Ore (347, starts in Redridge Mountains)
     .isQuestTurnedIn 347
 step
+    #label travel1
     .goto 1453/0,766.40,-8623.17
     >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r
     .turnin 346 >>Turn in Return to Kristoff
@@ -6482,12 +6506,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Ashenvale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1440/1,-411.88,2767.14
@@ -6654,6 +6678,7 @@ step
     >>Open |cRXP_PICK_Stardust Covered Bush|r. Loot |cRXP_LOOT_Handful of Stardust|r (The Ruins of Stardust)
     .complete 1034,1
 step
+    #label travel1
     .goto 1440/1,-455.13,2682.19
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
     .turnin 1034 >>Turn in The Ruins of Stardust
@@ -6672,12 +6697,12 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Stonetalon Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1439/1,89.47,5002.18
@@ -6989,6 +7014,7 @@ step
     .target Balthule Shadowstrike
     .isOnQuest 1143
 step
+    #label travel1
     .goto 1439/1,-658.53,7246.30
     >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
     .accept 981 >>Accept The Tower of Althalaxx
@@ -7009,12 +7035,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Wetlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1432/0,-3264.06,-4738.29
@@ -7219,6 +7245,7 @@ step
     .target Mountaineer Kadrell
     *Stonegear's Search: keep it, you turn it in when you go to Pilot Stonegear in Dun Morogh
 step
+    #label travel1
     .goto 1432/0,-2695.64,-4678.89
     >>Talk to |cRXP_FRIENDLY_Mountaineer Rockgar|r
     .turnin 468 >>Turn in Report to Mountaineer Rockgar
@@ -7237,12 +7264,12 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Duskwood (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1436/0,1966.65,-11406.85
@@ -7346,6 +7373,7 @@ step
     .isOnQuest 67
     .xp <25,1
 step
+    #label travel1
     .goto 1436/0,1564.15,-10956.81
     >>Click |cRXP_PICK_Old Footlocker|r
     .accept 68 >>Accept The Legend of Stalvan
@@ -7367,12 +7395,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Wetlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1437/0,-2459.57,-2648.77
@@ -7539,6 +7567,7 @@ step
     .turnin 98282 >>Turn in Alchemical Hazards
     .target Caitlin Grassman
 step
+    #label travel1
     .goto 1437/0,-734.03,-3762.19
     >>Talk to |cRXP_FRIENDLY_Karl Boran|r
     .turnin 279 >>Turn in Claws from the Deep
@@ -7557,12 +7586,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Duskwood (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1431/0,-1201.18,-10594.50
@@ -7678,6 +7707,7 @@ step
     .turnin 240 >>Turn in Return to Jitters
     .target Jitters
 step
+    #label travel1
     .goto 1431/0,624.83,-10314.60
     >>Talk to |cRXP_FRIENDLY_Lars|r
     .turnin 226 >>Turn in Wolves at Our Heels
@@ -7696,12 +7726,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Redridge Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1433/0,-2268.26,-9279.31
@@ -7922,6 +7952,7 @@ step
     .turnin 91 >>Turn in Solomon's Law
     .target Bailiff Conacher
 step
+    #label travel1
     .goto 1433/0,-2172.30,-9261.06
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
     .turnin 150 >>Turn in Murloc Poachers
@@ -7940,12 +7971,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Wetlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1421/0,1627.20,513.40
@@ -8007,6 +8038,7 @@ step
     .use 210713
     .target Tortured Soul
 step
+    #label travel1
     .goto 1421/0,1008.96,-286.56
     >>Click |cRXP_PICK_Offering Stone|r
     .turnin 95885 >>Turn in The Offering of Blood
@@ -8024,12 +8056,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Stonetalon Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1442/1,-386.95,125.75
@@ -8192,6 +8224,7 @@ step
     .target Gaxim Rustfizzle
     .isQuestTurnedIn 1079
 step
+    #label travel1
     .goto 1442/1,321.08,739.70
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
     .turnin 1091 >>Turn in Kaela's Update
@@ -8211,12 +8244,12 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Stormwind City (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1453/0,872.42,-8998.13
@@ -8293,6 +8326,7 @@ step
     .target Warden Thelwater
     .isOnQuest 389
 step
+    #label travel1
     .goto 1453/0,872.42,-8998.13
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
     .turnin 79091 >>Turn in Archmage Antonidas: The Unabridged Autobiography
@@ -8311,12 +8345,12 @@ RXPGuides.RegisterGuide([[
 #next 21-35 The Barrens (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1413/1,-3647.30,-1052.57
@@ -8401,6 +8435,7 @@ step
     .turnin 97005 >>Turn in Chol'aruk the Ravener
     .target Bainham
 step
+    #label travel1
     .goto 1413/1,-3696.95,-929.61
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 1069 >>Turn in Deepmoss Spider Eggs
@@ -8419,12 +8454,12 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Hillsbrad Foothills (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1424/0,-571.08,-1017.38
@@ -8465,6 +8500,7 @@ step
     .complete 98059,1
     .use 279386
 step
+    #label travel1
     .goto 1424/0,-418.76,-670.77
     >>Talk to |cRXP_FRIENDLY_Captain McManus|r
     .turnin 98059 >>Turn in Hillsbrad's Hoard
@@ -8483,12 +8519,12 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Ironforge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1115.56,-4598.67
@@ -8547,6 +8583,7 @@ step
     *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
     .isQuestTurnedIn 1073
 step
+    #label travel1
     .goto 1426/0,-458.08,-5498.47
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
     .turnin 2927 >>Turn in The Day After
@@ -8565,12 +8602,12 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Ashenvale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1440/1,847.06,3470.21
@@ -8870,6 +8907,7 @@ step
     .target Raene Wolfrunner
     .isQuestTurnedIn 1029
 step
+    #label travel1
     .goto 1440/1,-1231.94,1786.92
     >>Talk to |cRXP_FRIENDLY_Krolg|r
     .turnin 1030 >>Turn in Raene's Cleansing
@@ -8889,12 +8927,12 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Duskwood (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1431/0,-1152.58,-10559.76
@@ -9275,6 +9313,7 @@ step
     .target Commander Althea Ebonlocke
     .isOnQuest 97
 step
+    #label travel1
     .goto 1431/0,-1212.25,-10573.26
     >>Talk to |cRXP_FRIENDLY_Calor|r
     .turnin 173 >>Turn in Worgen in the Woods
@@ -9293,12 +9332,12 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Stranglethorn Vale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1433/0,-2255.23,-9412.67
@@ -9470,6 +9509,7 @@ step
     >>|cRXP_WARN_The rest of this guide is for level 28 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step
+    #label travel1
     .goto 1433/0,-2240.90,-9247.45
     >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
     .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
@@ -9492,12 +9532,12 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Ashenvale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1442/1,321.08,739.70
@@ -9666,6 +9706,7 @@ step
     .target Kaela Shadowspear
     .isOnQuest 1084
 step
+    #label travel1
     .goto 1442/1,321.08,739.70
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
     .accept 1082 >>Accept Update for Sentinel Thenysil
@@ -9686,12 +9727,12 @@ RXPGuides.RegisterGuide([[
 #next 26-35 Stormwind City (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1453/0,1093.15,-8778.92
@@ -9788,6 +9829,7 @@ step
     .turnin -347,1 >>Turn in Rethban Ore if you have it
     .target Brother Paxton
 step
+    #label travel1
     .goto 1429/0,-1400.97,-9545.45
     >>Talk to |cRXP_FRIENDLY_Marshal Haggard|r
     .turnin 74 >>Turn in The Legend of Stalvan
@@ -9807,12 +9849,12 @@ RXPGuides.RegisterGuide([[
 #next 26-35 Wetlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1437/0,-2720.90,-3261.42
@@ -10133,6 +10175,7 @@ step
     .mob Dragonmaw Bonewarder
     .mob Dragonmaw Swamprunner
 step
+    #label travel1
     .goto 1437/0,-797.71,-3732.42
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
     .turnin 464 >>Turn in War Banners
@@ -10151,12 +10194,12 @@ RXPGuides.RegisterGuide([[
 #next 32-35 Dustwallow Marsh (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1413/1,-3758.76,-902.58
@@ -10277,6 +10320,7 @@ step
     *Only if you have done Wharfmaster Dizzywig (1111, starts in Thousand Needles)
     .isQuestTurnedIn 1111
 step
+    #label travel1
     .goto 1413/1,-3728.36,-835.70
     >>Talk to |cRXP_FRIENDLY_Gazlowe|r
     .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
@@ -10296,12 +10340,12 @@ RXPGuides.RegisterGuide([[
 #next 30-35 Desolace (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1440/1,-1231.94,1786.92
@@ -10506,6 +10550,7 @@ step
     .turnin 1012 >>Turn in Insane Druids
     .target Kayneth Stillwind
 step
+    #label travel1
     .goto 1440/1,446.83,2622.61
     >>Talk to |cRXP_FRIENDLY_Illiyana|r
     .turnin 1032 >>Turn in Satyr Slaying!
@@ -10524,12 +10569,12 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Swamp of Sorrows (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1431/0,74.03,-10283.28
@@ -10851,6 +10896,7 @@ step
     .target Jonathan Carevin
     .isOnQuest 223
 step
+    #label travel1
     .goto 1431/0,-1321.60,-10581.36
     >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
     .turnin 181 >>Turn in Look to the Stars
@@ -10870,12 +10916,12 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Thousand Needles (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1441/1,-3855.76,-6233.33
@@ -10968,6 +11014,7 @@ step
     .turnin 1104 >>Turn in Salt Flat Venom
     .target Fizzle Brassbolts
 step
+    #label travel1
     .goto 1441/1,-3855.76,-6233.33
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .turnin 1110 >>Turn in Rocket Car Parts
@@ -10986,12 +11033,12 @@ RXPGuides.RegisterGuide([[
 #next 36-45 Stormwind City (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1453/0,1025.37,-8983.89
@@ -11334,6 +11381,7 @@ step
     *Only if you have done An Old History Book (337, starts in Duskwood)
     .isQuestTurnedIn 337
 step
+    #label travel1
     .goto 1453/0,383.52,-8345.83
     >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
     .turnin -542,1 >>Turn in Return to Milton if you have it
@@ -11353,12 +11401,12 @@ RXPGuides.RegisterGuide([[
 #next 32-35 Badlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1437/0,-840.71,-3791.68
@@ -11955,6 +12003,7 @@ step
     *The Missing Diplomat: keep it, you turn it in when you go to Commander Samaul in Dustwallow Marsh
     .isQuestTurnedIn 1250
 step
+    #label travel1
     .goto 1437/0,-801.85,-3745.38
     >>Talk to |cRXP_FRIENDLY_Red Jack Flint|r
     .accept 1132 >>Accept Fiora Longears
@@ -11974,12 +12023,12 @@ RXPGuides.RegisterGuide([[
 #next 30-35 Desolace (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1457/1,2284.47,9961.78
@@ -12057,6 +12106,7 @@ step << NightElf
     .target Lelanai
     .xp <40,1
 step
+    #label travel1
     .goto 1457/1,2524.32,9662.79
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
     .turnin -2972,1 >>Turn in Doling Justice if you have it
@@ -12077,12 +12127,12 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Alterac Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1424/0,-326.28,-243.95
@@ -12199,6 +12249,7 @@ step
     .target Phin Odelic
     *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
 step
+    #label travel1
     .goto 1424/0,-479.56,-880.44
     >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
     .accept 92432 >>Accept An Alarming Request
@@ -12219,12 +12270,12 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Ironforge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1288.57,-5065.37
@@ -12322,6 +12373,7 @@ step
     .target King Magni Bronzebeard
     .isOnQuest 98300
 step
+    #label travel1
     .goto 1455/0,-1266.61,-4681.25
     >>Talk to |cRXP_FRIENDLY_Roetten Stonehammer|r
     .accept 1453 >>Accept Reclaimers' Business in Desolace
@@ -12341,12 +12393,12 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Stranglethorn Vale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1434/0,415.82,-14469.68
@@ -12499,6 +12551,7 @@ step
     .turnin 203 >>Turn in The Second Rebellion
     .target Sergeant Yohwa
 step
+    #label travel1
     .goto 1434/0,-206.33,-11297.05
     >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
     .turnin 215 >>Turn in Jungle Secrets
@@ -12517,12 +12570,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Arathi Highlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1417/0,-2461.44,-2362.12
@@ -12777,6 +12830,7 @@ step
     >>Click |cRXP_PICK_Stone of Inner Binding|r
     .turnin 651 >>Turn in Stones of Binding
 step
+    #label travel1
     .goto 1417/0,-2516.88,-1274.44
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
     .turnin 682 >>Turn in Stromgarde Badges
@@ -12795,12 +12849,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Desolace (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1443/1,1257.31,163.29
@@ -13027,6 +13081,7 @@ step
     >>Click |cRXP_PICK_Rackmore's Chest|r
     .turnin 6161 >>Turn in Claim Rackmore's Treasure!
 step
+    #label travel1
     .goto 1443/1,2485.34,-362.26
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
     .turnin 6027 >>Turn in Book of the Ancients
@@ -13045,12 +13100,12 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Alterac Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1421/0,567.96,403.36
@@ -13084,6 +13139,7 @@ step
     *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 92432
 step
+    #label travel1
     .goto 1421/0,567.96,403.36
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
     .accept 92459 >>Accept Friend of the Kirin Tor
@@ -13104,12 +13160,12 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Alterac Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1416/0,438.60,448.88
@@ -13227,6 +13283,7 @@ step
     *Only if you have done Magical Analysis (602, starts in Stranglethorn Vale)
     .isQuestTurnedIn 602
 step
+    #label travel1
     .goto 1416/0,516.72,337.79
     >>Talk to |cRXP_FRIENDLY_Magus Olvek|r
     .accept 96800 >>Accept Past Due
@@ -13246,12 +13303,12 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Hillsbrad Foothills (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1424/0,-610.44,-793.63
@@ -13349,6 +13406,7 @@ step
     .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
 step
+    #label travel1
     .goto 1424/0,-610.44,-793.63
     >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
     .turnin 564 >>Turn in Costly Menace
@@ -13367,12 +13425,12 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Ironforge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1257.12,-4827.56
@@ -13432,6 +13490,7 @@ step
     .complete 2948,1
     .isOnQuest 2948
 step
+    #label travel1
     .goto 1455/0,-1001.40,-4588.06
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .turnin 2948 >>Turn in Gnome Improvement
@@ -13451,12 +13510,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Stranglethorn Vale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1434/0,-206.33,-11297.05
@@ -13959,6 +14018,7 @@ step
     .turnin 97048 >>Turn in Returning to Port
     .target Captain Aransas
 step
+    #label travel1
     .goto 1434/0,415.82,-14469.68
     >>Talk to |cRXP_FRIENDLY_Drizzlik|r
     .turnin 628 >>Turn in Excelsior
@@ -13978,12 +14038,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Swamp of Sorrows (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1435/0,-2551.27,-10557.82
@@ -14053,32 +14113,34 @@ step
     .accept 93429 >>Accept Blood of My Blood
     .target Karana
 step
+    #label travel1
     .goto 1434/0,-660.02,-12000.23
     >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,1
     .use 213565
     .mob Arbor Tarantula
 step
-    #completewith next
+    #completewith travel2
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
+    #label travel2
     .goto 1443/1,1941.00,-1292.24
     >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,3
     .use 213565
     .mob Flesh Picker
 step
-    #completewith next
+    #completewith travel3
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1417/0,-3069.12,-1461.16
@@ -14138,6 +14200,7 @@ step
     .turnin 93176 >>Turn in My Little Friends
     .target Amaryllis Webb
 step
+    #label travel3
     .goto 1435/0,-2836.42,-10535.80
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
     .turnin 1421 >>Turn in The Lost Caravan
@@ -14156,12 +14219,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Tanaris (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1441/1,-1810.20,-4791.17
@@ -14240,20 +14303,22 @@ step
     *Only if you have done Goblin Sponsorship (1183, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1183
 step
+    #label travel1
     .goto 1441/1,-3967.52,-6198.72
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
     .turnin 1186 >>Turn in The Eighteenth Pilot
     .target Razzeric
     .isOnQuest 1186
 step
-    #completewith next
+    #completewith travel2
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
+    #label travel2
     .goto 1434/0,625.75,-12241.01
     >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
     .complete 1107,1
@@ -14262,12 +14327,12 @@ step
     .mob Saltscale Hunter
     .isOnQuest 1107
 step
-    #completewith next
+    #completewith travel3
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1441/1,-3871.16,-6228.93
@@ -14297,6 +14362,7 @@ step
     .target Fizzle Brassbolts
     .isOnQuest 1137
 step
+    #label travel3
     .goto 1441/1,-3855.76,-6233.33
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .accept 1115 >>Accept The Rumormonger
@@ -14317,12 +14383,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Badlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1418/0,-3133.66,-6767.58
@@ -14456,6 +14522,7 @@ step
     .complete 710,1
     .mob Lesser Rock Elemental
 step
+    #label travel1
     .goto 1418/0,-2724.64,-6633.94
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin 710 >>Turn in Study of the Elements: Rock
@@ -14474,12 +14541,12 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Stranglethorn Vale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1431/0,354.29,-10240.44
@@ -14538,6 +14605,7 @@ step
     .target Madame Eva
     .isOnQuest 98
 step
+    #label travel1
     .goto 1431/0,354.29,-10240.44
     >>Click |cRXP_PICK_A Weathered Grave|r
     .turnin 231 >>Turn in A Daughter's Love
@@ -14555,12 +14623,12 @@ RXPGuides.RegisterGuide([[
 #next 37-45 Dustwallow Marsh (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1445/1,-4464.15,-3613.25
@@ -14808,6 +14876,7 @@ step
     *The arrow points to your next stop
     .complete 1203,1
 step
+    #label travel1
     .goto 1445/1,-3885.60,-2952.45
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .turnin 1203 >>Turn in Jarl Needs a Blade
@@ -14826,12 +14895,12 @@ RXPGuides.RegisterGuide([[
 #next 40-45 The Hinterlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1417/0,-2546.40,-1261.24
@@ -15188,6 +15257,7 @@ step
     .target Illari Duskfeather
     .isOnQuest 79242
 step
+    #label travel1
     .goto 1417/0,-4253.52,-1799.56
     >>Click |cRXP_PICK_Illari's Loot Cache|r
     .turnin 79242 >>Turn in No Honor Among Thieves
@@ -15206,12 +15276,12 @@ RXPGuides.RegisterGuide([[
 #next 42-45 Searing Gorge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1418/0,-3353.35,-7163.01
@@ -15610,6 +15680,7 @@ step
     .mob Boss Tho'grun
     .isOnQuest 732
 step
+    #label travel1
     .goto 1418/0,-3620.07,-6789.63
     >>Talk to |cRXP_FRIENDLY_Garek|r
     .turnin 732 >>Turn in Tremors of the Earth
@@ -15629,12 +15700,12 @@ RXPGuides.RegisterGuide([[
 #next 39-40 Feralas (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1443/1,1242.93,214.86
@@ -15875,6 +15946,7 @@ step
     *The Karnitol Shipwreck: keep it, you turn it in when you go to Roetten Stonehammer in Ironforge
     .isQuestTurnedIn 1456
 step
+    #label travel1
     .goto 1443/1,1242.93,214.86
     >>Talk to |cRXP_FRIENDLY_Brother Anton|r
     .turnin 261 >>Turn in Down the Scarlet Path
@@ -16797,12 +16869,12 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Stranglethorn Vale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1434/0,-206.33,-11297.05
@@ -17412,6 +17484,7 @@ step
     .target Privateer Bloads
     *Akiris by the Bundle: keep it, you turn it in when you go to Privateer Groy in Dustwallow Marsh
 step
+    #label travel1
     .goto 1434/0,410.07,-14412.67
     >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r
     .turnin 95385 >>Turn in Torn Mystical Scroll
@@ -17430,12 +17503,12 @@ RXPGuides.RegisterGuide([[
 #next 42-50 Blasted Lands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1435/0,-2836.42,-10535.80
@@ -17530,6 +17603,7 @@ step
     *Deliver the First Shipment: keep it, you turn it in when you go to Quartermaster Lungertz in Blasted Lands
     .isQuestTurnedIn 1398
 step
+    #label travel1
     .goto 1435/0,-2836.42,-10535.80
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
     .accept 94929 >>Accept Deliver the Second Shipment
@@ -17550,12 +17624,12 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Tanaris (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1446/1,-4883.40,-6939.90
@@ -17657,6 +17731,7 @@ step
     .mob Wastewander Thief
     .mob Wastewander Bandit
 step
+    #label travel1
     .goto 1446/1,-3838.74,-7186.46
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .turnin 1690 >>Turn in Wastewander Justice
@@ -17675,12 +17750,12 @@ RXPGuides.RegisterGuide([[
 #next 42-45 Searing Gorge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1453/0,822.72,-8855.70
@@ -17746,6 +17821,7 @@ step
     .target Highlord Bolvar Fordragon
     .isOnQuest 94894
 step
+    #label travel1
     .goto 1453/0,876.42,-9010.64
     >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
     .accept 1477 >>Accept Vital Supplies (level 40)
@@ -17765,12 +17841,12 @@ RXPGuides.RegisterGuide([[
 #next 41-55 Alterac Mountains (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1416/0,352.64,116.74
@@ -17843,6 +17919,7 @@ step
     .mob Baron Vardus
     .isOnQuest 523
 step
+    #label travel1
     .goto 1416/0,-788.08,990.31
     >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
     *Dark Council: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
@@ -17864,12 +17941,12 @@ RXPGuides.RegisterGuide([[
 #next 40-45 The Hinterlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1424/0,-551.24,-817.73
@@ -17939,6 +18016,7 @@ step
     .target Raleigh the Devout
     .isOnQuest 1052
 step
+    #label travel1
     .goto 1424/0,-580.04,-844.61
     >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
     .accept 1053 >>Accept In the Name of the Light
@@ -17960,12 +18038,12 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Ironforge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1326.57,-4631.41
@@ -18089,6 +18167,7 @@ step
     .target Talvash del Kissel
     .isOnQuest 2199
 step
+    #label travel1
     .goto 1455/0,-1001.40,-4588.06
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .accept 2200 >>Accept Back to Uldaman
@@ -18110,12 +18189,12 @@ RXPGuides.RegisterGuide([[
 #next 48-50 Dustwallow Marsh (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1445/1,-4538.70,-3721.40
@@ -18145,20 +18224,22 @@ step
     .accept 98233 >>Accept Sword in the Slime
     .target Guard Jameson
 step
+    #label travel1
     .goto 1445/1,-2541.07,-3721.40
     >>Click |cRXP_PICK_Theramore Guard Badge|r
     .accept 1252 >>Accept Lieutenant Paval Reethe
     *Only if you have done James Hyal (1302, starts in Wetlands)
     .isQuestTurnedIn 1302,1282
 step
-    #completewith next
+    #completewith travel2
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
+    #label travel2
     .goto 1435/0,-4315.13,-10994.04
     >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
     .complete 1258,1
@@ -18166,12 +18247,12 @@ step
     .mob Silt Crawler
     .isOnQuest 1258
 step
-    #completewith next
+    #completewith travel3
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1445/1,-4556.02,-3734.70
@@ -18288,6 +18369,7 @@ step
     .turnin 98205 >>Turn in Whelps are the Worst!
     .target Drazzit Dripvalve
 step
+    #label travel3
     .goto 1445/1,-3125.93,-4681.80
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
     .turnin 98231 >>Turn in Active Ingredient
@@ -18306,12 +18388,12 @@ RXPGuides.RegisterGuide([[
 #next 41-50 Thousand Needles (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1441/1,-3867.64,-6229.22
@@ -18391,6 +18473,7 @@ step
     .target Razzeric
     .isOnQuest 1187
 step
+    #label travel1
     .goto 1441/1,-3967.52,-6198.72
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
     .accept 1188 >>Accept Safety First
@@ -18411,12 +18494,12 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Feralas (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1444/1,-772.69,-4497.72
@@ -18525,6 +18608,7 @@ step
     .complete 92858,1
     .mob Ohk'zi
 step
+    #label travel1
     .goto 1444/1,3330.59,-4506.06
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin 2869 >>Turn in Against the Hatecrest
@@ -18846,12 +18930,12 @@ RXPGuides.RegisterGuide([[
 #next 47-50 The Hinterlands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1425/0,-2029.68,266.67
@@ -18912,18 +18996,19 @@ step
     *Rhapsody's Kalimdor Kocktail: needed for quests in The Temple of Atal'Hakkar
     .isQuestTurnedIn 1451
 step
+    #label travel1
     .goto 1425/0,-2471.28,-42.65
     >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
     >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
     .complete 2988,1
     .complete 2988,2
 step
-    #completewith next
+    #completewith travel2
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1444/1,1425.59,-5051.36
@@ -18938,18 +19023,19 @@ step
     .mob Grizzled Ironfur Bear
     .isOnQuest 1452
 step
+    #label travel2
     .goto 1446/1,-3281.22,-7717.30
     >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
     .complete 1452,1
     .mob Fire Roc
     .isOnQuest 1452
 step
-    #completewith next
+    #completewith travel3
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1425/0,-3356.78,-251.09
@@ -19108,6 +19194,7 @@ step
     .turnin 86616 >>Turn in Repurposed Totems
     .target Farseer Maret Firetend
 step
+    #label travel3
     .goto 1425/0,-1950.38,325.46
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin 2989 >>Turn in The Altar of Zul
@@ -19129,12 +19216,12 @@ RXPGuides.RegisterGuide([[
 #next 46-50 Feralas (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1444/1,2283.92,-5376.60
@@ -19443,6 +19530,7 @@ step
     .turnin 7003 >>Turn in Zapped Giants
     .target Zorbin Fandazzle
 step
+    #label travel1
     .goto 1444/1,3313.22,-4345.75
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
     .turnin 7733 >>Turn in Improved Quality
@@ -19461,12 +19549,12 @@ RXPGuides.RegisterGuide([[
 #next 47-55 Ironforge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1324.99,-4620.27
@@ -19559,6 +19647,7 @@ step
     *Only if you have done Restoring the Necklace (2204)
     .isQuestTurnedIn 2204
 step
+    #label travel1
     .goto 1455/0,-1001.40,-4588.06
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .turnin 2361 >>Turn in Restoring the Necklace
@@ -19972,12 +20061,12 @@ RXPGuides.RegisterGuide([[
 #next 47-50 Stranglethorn Vale (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1434/0,448.36,-14447.56
@@ -20198,6 +20287,7 @@ step
     .use 4098
     .accept 594 >>Accept Message in a Bottle
 step
+    #label travel1
     .goto 1434/0,-237.60,-14596.87
     >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
     .turnin 594 >>Turn in Message in a Bottle
@@ -20216,12 +20306,12 @@ RXPGuides.RegisterGuide([[
 #next 46-50 Tanaris (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1446/1,-3683.49,-7139.08
@@ -20511,6 +20601,7 @@ step
     .turnin 113 >>Turn in Insect Part Analysis
     .target Senior Surveyor Fizzledowser
 step
+    #label travel1
     .goto 1446/1,-3855.99,-7987.32
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .turnin 3161 >>Turn in Gahz'ridian
@@ -20529,12 +20620,12 @@ RXPGuides.RegisterGuide([[
 #next 49-50 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1418/0,-3417.54,-6607.91
@@ -20605,6 +20696,7 @@ step
     .mob Fam'retor Guardian
     .isOnQuest 778
 step
+    #label travel1
     .goto 1418/0,-2724.64,-6633.94
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin 778 >>Turn in This Is Going to Be Hard
@@ -20624,12 +20716,12 @@ RXPGuides.RegisterGuide([[
 #next 47-50 Un'Goro Crater (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1441/1,-3855.76,-6233.33
@@ -20707,6 +20799,7 @@ step
     .target Gnome Pit Boss
     .isOnQuest 1120
 step
+    #label travel1
     .goto 1441/1,-3855.76,-6233.33
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .accept 1122 >>Accept Report Back to Fizzlebub
@@ -20727,12 +20820,12 @@ RXPGuides.RegisterGuide([[
 #next 50-55 Western Plaguelands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1416/0,-213.24,483.98
@@ -20773,6 +20866,7 @@ step
     .target Archmage Lan'dalock
     *The Dragon's Journal: done inside Alcaz Prison. Pick it up now, finish it with a group
 step
+    #label travel1
     .goto 1416/0,177.64,133.73
     >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
     .turnin -96812,1 >>Turn in Thicker Than Water if you have it
@@ -20793,12 +20887,12 @@ RXPGuides.RegisterGuide([[
 #next 48-50 Azshara (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1447/1,-4326.70,3245.16
@@ -20895,6 +20989,7 @@ step
     .turnin 88807 >>Turn in Slay the Spitelash
     .target Commander Truesong
 step
+    #label travel1
     .goto 1447/1,-3853.57,2698.29
     >>Talk to |cRXP_FRIENDLY_Loh'atu|r
     .turnin 5535 >>Turn in Spiritual Unrest
@@ -20914,12 +21009,12 @@ RXPGuides.RegisterGuide([[
 #next 46-50 Searing Gorge (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1427/0,-1166.32,-6833.09
@@ -21063,6 +21158,7 @@ step
     .turnin 3443 >>Turn in Forging the Shaft
     .target Velarok Windblade
 step
+    #label travel1
     .goto 1427/0,-1192.42,-6509.07
     >>Talk to |cRXP_FRIENDLY_Taskmaster Scrange|r
     .turnin 7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
@@ -21082,12 +21178,12 @@ RXPGuides.RegisterGuide([[
 #next 51-60 Blasted Lands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1419/0,-3097.90,-11286.03
@@ -21214,6 +21310,7 @@ step
     .turnin 2603 >>Turn in Vulture's Vigor
     .target Bloodmage Lynnore
 step
+    #label travel1
     .goto 1419/0,-2935.43,-10884.09
     >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
     .turnin 2581 >>Turn in Snickerfang Jowls
@@ -21234,12 +21331,12 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Winterspring (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1443/1,1153.93,185.78
@@ -21284,6 +21381,7 @@ step
     .target Centaur Pariah
     *The Pariah's Instructions: done inside Maraudon. Pick it up now, finish it with a group
 step
+    #label travel1
     .goto 1443/1,1437.11,-736.11
     >>Talk to |cRXP_FRIENDLY_Willow|r
     .turnin 7028 >>Turn in Twisted Evils
@@ -21302,12 +21400,12 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Felwood (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1448/1,-1286.47,3874.57
@@ -21387,6 +21485,7 @@ step
     .mob Tainted Ooze
     .isOnQuest 4512
 step
+    #label travel1
     .goto 1448/1,-1302.57,3985.72
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
     .turnin 5157 >>Turn in Collection of the Corrupt Water
@@ -21407,12 +21506,12 @@ RXPGuides.RegisterGuide([[
 #next 47-50 Un'Goro Crater (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1444/1,3233.29,-4475.01
@@ -21554,6 +21653,7 @@ step
     .target Troyas Moonbreeze
     .isOnQuest 2942
 step
+    #label travel1
     .goto 1444/1,3229.82,-4480.11
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
     .accept 3445 >>Accept The Sunken Temple
@@ -21574,12 +21674,12 @@ RXPGuides.RegisterGuide([[
 #next 49-50 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1427/0,-1162.97,-6493.61
@@ -21818,6 +21918,7 @@ step
     .target Dying Archaeologist
     .isQuestTurnedIn 3372
 step
+    #label travel1
     .goto 1427/0,-1244.85,-6479.63
     >>Kill |cRXP_ENEMY_Lathoric the Black|r (elite, bring help). Loot |cRXP_LOOT_Head of Lathoric the Black|r (Rise, Obsidion!)
     >>Kill |cRXP_ENEMY_Obsidion|r (elite, bring help). Loot |cRXP_LOOT_Heart of Obsidion|r (Rise, Obsidion!)
@@ -21841,12 +21942,12 @@ RXPGuides.RegisterGuide([[
 #next 51-60 Tanaris (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1446/1,-3932.58,-7212.22
@@ -21984,29 +22085,31 @@ step
     .accept 2641 >>Accept Sprinkle's Secret Ingredient
     .target Sprinkle
 step
+    #label travel1
     .goto 1413/1,-3710.12,-991.76
     >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
     .complete 3444,1
     .isOnQuest 3444
 step
-    #completewith next
+    #completewith travel2
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
+    #label travel2
     .goto 1425/0,-3153.89,-67.81
     >>Open |cRXP_PICK_Violet Tragan|r. Loot |cRXP_LOOT_Violet Tragan|r (Sprinkle's Secret Ingredient)
     .complete 2641,1
 step
-    #completewith next
+    #completewith travel3
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1446/1,-2815.47,-9619.40
@@ -22130,6 +22233,7 @@ step
     .target Yeh'kinya
     .isOnQuest 4787
 step
+    #label travel3
     .goto 1446/1,-4841.31,-6903.56
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 3528 >>Accept The God Hakkar
@@ -22151,12 +22255,12 @@ RXPGuides.RegisterGuide([[
 #next 49-50 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1434/0,737.42,-14236.13
@@ -22275,6 +22379,7 @@ step
     .turnin 8554 >>Turn in Facing Negolash
     .target Captain Hecklebury Smotts
 step
+    #label travel1
     .goto 1434/0,489.20,-14463.72
     >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r
     .turnin 580 >>Turn in Whiskey Slim's Lost Grog
@@ -22293,12 +22398,12 @@ RXPGuides.RegisterGuide([[
 #next 50-55 Western Plaguelands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1425/0,-1950.38,325.46
@@ -22364,6 +22469,7 @@ step
     .turnin 86620 >>Turn in Fledgling Rescue
     .target Gryphon Master Talonaxe
 step
+    #label travel1
     .goto 1425/0,-1950.38,325.46
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin 2994 >>Turn in Saving Sharpbeak
@@ -22383,12 +22489,12 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Un'Goro Crater (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1449/1,-2117.68,-7840.17
@@ -22652,6 +22758,7 @@ step
     .turnin 3884 >>Turn in Williden's Journal
     .target Williden Marshal
 step
+    #label travel1
     .goto 1449/1,-1018.04,-6033.58
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
     .turnin 4285 >>Turn in The Northern Pylon
@@ -22674,12 +22781,12 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1455/0,-1266.45,-4666.94
@@ -22796,6 +22903,7 @@ step
     .target Curator Thorius
     .isOnQuest 3368
 step
+    #label travel1
     .goto 1455/0,-1278.85,-4652.11
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .accept 3371 >>Accept Dwarven Justice
@@ -22817,12 +22925,12 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Azshara (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1447/1,-3875.89,2691.86
@@ -23150,6 +23258,7 @@ step
     .turnin 90813 >>Turn in Pay Dirt!
     .target Berdun Cliffbrew
 step
+    #label travel1
     .goto 1447/1,-3875.89,2691.86
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
     .turnin 88809 >>Turn in Preserving Eldarath
@@ -23169,12 +23278,12 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Un'Goro Crater (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1445/1,-4451.02,-3610.80
@@ -23272,6 +23381,7 @@ step
     .turnin -625,1 >>Turn in Cortello's Riddle if you have it
     .isOnQuest 625
 step
+    #label travel1
     .goto 1445/1,-2608.28,-4347.90
     >>Click |cRXP_PICK_Musty Scroll|r
     .accept 626 >>Accept Cortello's Riddle
@@ -23292,12 +23402,12 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1428/0,-1115.24,-7595.71
@@ -23414,6 +23524,7 @@ step
     .turnin 3825 >>Turn in Ogre Head On A Stick = Party
     .target Oralius
 step
+    #label travel1
     .goto 1428/0,-2768.66,-8398.57
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
     .turnin 4262 >>Turn in Overmaster Pyron
@@ -23432,12 +23543,12 @@ RXPGuides.RegisterGuide([[
 #next 57-60 Western Plaguelands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1422/0,-1419.10,957.86
@@ -23875,6 +23986,7 @@ step
     >>Overlook Hearthglen from a high vantage point (Unfinished Business)
     .complete 6025,1
 step
+    #label travel1
     .goto 1422/0,-1815.56,2562.52
     >>Talk to |cRXP_FRIENDLY_Kirsta Deepshadow|r
     .turnin 6025 >>Turn in Unfinished Business
@@ -23893,12 +24005,12 @@ RXPGuides.RegisterGuide([[
 #next 57-60 Azshara (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1447/1,-3875.89,2691.86
@@ -24111,6 +24223,7 @@ step
     .target Ogtinc
     *Claws That Rend, Tusks that Gore: done inside Blackmaw Hold. Pick it up now, finish it with a group
 step
+    #label travel1
     .goto 1447/1,-6361.18,3098.04
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
     .accept 91877 >>Accept Demon Hunter's Hunter
@@ -24130,12 +24243,12 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1428/0,-3052.19,-7647.05
@@ -24309,6 +24422,7 @@ step
     *Marshal Windsor: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4224
 step
+    #label travel1
     .goto 1428/0,-2780.67,-8376.90
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
     .turnin 4182 >>Turn in Dragonkin Menace
@@ -24330,12 +24444,12 @@ RXPGuides.RegisterGuide([[
 #next 54-60 Moonglade (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1448/1,-1471.62,3804.81
@@ -24746,6 +24860,7 @@ step
     .mob Salia
     .isOnQuest 5242
 step
+    #label travel1
     .goto 1448/1,-1302.57,3985.72
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
     .turnin 5242 >>Turn in A Final Blow
@@ -24765,12 +24880,12 @@ RXPGuides.RegisterGuide([[
 #next 54-55 Silithus (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1449/1,-1018.04,-6033.58
@@ -24984,6 +25099,7 @@ step
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
+    #label travel1
     .goto 1449/1,-1090.93,-6145.54
     >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
     .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards
@@ -25003,12 +25119,12 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Winterspring (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1452/1,-4692.73,6705.59
@@ -25331,6 +25447,7 @@ step
     .target Donova Snowden
     .isOnQuest 4842
 step
+    #label travel1
     .goto 1452/1,-2537.17,6395.58
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .turnin 5082 >>Turn in Threat of the Winterfall
@@ -25348,12 +25465,12 @@ RXPGuides.RegisterGuide([[
 #displayname 51-60 Blasted Lands
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1419/0,-3363.55,-11478.73
@@ -25613,6 +25730,7 @@ step
     .target Fallen Hero of the Horde
     .isQuestTurnedIn 3627
 step
+    #label travel1
     .goto 1419/0,-2837.94,-11233.10
     >>Kill |cRXP_ENEMY_Razelikh the Defiler|r (elite, bring help). Loot |cRXP_LOOT_Severed Horn of the Defiler|r (You Are Rakh'likh, Demon)
     *You Are Rakh'likh, Demon: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
@@ -25632,12 +25750,12 @@ RXPGuides.RegisterGuide([[
 #displayname 51-60 Tanaris
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1446/1,-3777.33,-7105.96
@@ -25767,6 +25885,7 @@ step
     >>Click |cRXP_PICK_Half-Buried Mech|r
     .accept 84135 >>Accept Beach Bot
 step
+    #label travel1
     .goto 1446/1,-4307.94,-10087.22
     >>Click |cRXP_PICK_Access Hatch|r
     .turnin 84135 >>Turn in Beach Bot
@@ -25784,12 +25903,12 @@ RXPGuides.RegisterGuide([[
 #next 57-60 Eastern Plaguelands (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1423/0,-5264.39,2151.85
@@ -25901,30 +26020,32 @@ step
     *Only if you have done River Ends (7790, starts in Western Plaguelands)
     .isQuestTurnedIn 7790
 step
+    #label travel1
     .goto 1422/0,-1411.36,2822.56
     >>Open |cRXP_PICK_Chair|r. Loot |cRXP_LOOT_Davil's Libram|r (Heroes of Darrowshire)
     .complete 5168,1
     .isOnQuest 5168
 step
-    #completewith next
+    #completewith travel2
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
+    #label travel2
     .goto 1447/1,-5381.97,3565.10
     >>Open |cRXP_PICK_Sacred Highborne Writings|r. Loot |cRXP_LOOT_Sacred Highborne Writings|r (Fragments of the Past)
     .complete 5246,1
     .isOnQuest 5246
 step
-    #completewith next
+    #completewith travel3
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1423/0,-5340.53,2257.35
@@ -26076,31 +26197,33 @@ step
     >>Open |cRXP_PICK_Augustus' Receipt Book|r. Loot |cRXP_LOOT_Augustus' Receipt Book|r (Augustus' Receipt Book)
     .complete 6164,1
 step
+    #label travel3
     .goto 1423/0,-2744.71,2935.97
     >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r
     .turnin 6164 >>Turn in Augustus' Receipt Book
     .target Augustus the Touched
 step
-    #completewith next
+    #completewith travel4
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
+    #label travel4
     .goto 1444/1,1345.67,-4033.49
     >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r. You need |cRXP_LOOT_Empty Water Vial|r for this, which the quest gives you (Fragments of the Past)
     .complete 5247,3
     .use 16974
     .isOnQuest 5247
 step
-    #completewith next
+    #completewith travel5
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1423/0,-4446.58,3362.87
@@ -26190,6 +26313,7 @@ step
     .target Betina Bigglezink
     *Plagued Hatchlings: done inside Scholomance. Pick it up now, finish it with a group
 step
+    #label travel5
     .goto 1423/0,-2477.98,2672.21
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .turnin 5845 >>Turn in Of Lost Honor
@@ -26211,12 +26335,12 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Burning Steppes (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1435/0,-2536.59,-10717.60
@@ -26350,6 +26474,7 @@ step
     .target Magtoor
     .isOnQuest 93679
 step
+    #label travel1
     .goto 1435/0,-2818.98,-10101.11
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
     .accept 93684 >>Accept The Found One
@@ -27248,12 +27373,12 @@ step << NightElf
     .accept 92102 >>Accept Praise << NightElf
     .target Veteran of the Third War
 step << Dwarf/Gnome/Human/Skyborne
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step << Dwarf/Gnome/Human/Skyborne
     .goto 1433/0,-2339.25,-9389.93
@@ -27265,6 +27390,7 @@ step << Dwarf/Gnome/Human/Skyborne
     >>Click |cRXP_PICK_Weathered Anchor|r
     .turnin 93510 >>Turn in Wake Memories << Human/Dwarf/Gnome/Skyborne
 step << Dwarf/Gnome/Human/Skyborne
+    #label travel1
     .goto 1433/0,-2342.29,-9399.93
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .accept 93551 >>Accept Praise << Human/Dwarf/Gnome/Skyborne
@@ -27390,12 +27516,12 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Silithus (A)
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1451/1,-314.35,-6397.74
@@ -27546,6 +27672,7 @@ step
     .target Layo Starstrike
     .isOnQuest 1126
 step
+    #label travel1
     .goto 1451/1,-314.35,-6397.74
     >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
     .accept 6844 >>Accept Umber, Archivist
@@ -27565,12 +27692,12 @@ RXPGuides.RegisterGuide([[
 #displayname 54-60 Feralas
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1444/1,96.76,-4097.43
@@ -27636,6 +27763,7 @@ step
     .target Scholar Runethorn
     *Elven Legends: done inside Dire Maul. Pick it up now, finish it with a group
 step
+    #label travel1
     .goto 1444/1,3330.59,-4506.06
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin -7494,1 >>Turn in Feathermoon Stronghold if you have it
@@ -27655,12 +27783,12 @@ RXPGuides.RegisterGuide([[
 #displayname 54-60 Moonglade
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1450/1,-2678.89,8020.14
@@ -27763,6 +27891,7 @@ step
     .target Dendrite Starblaze
     .isOnQuest 95006
 step
+    #label travel1
     .goto 1450/1,-2678.89,8020.14
     >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
     .accept 93773 >>Accept The Pact
@@ -27782,12 +27911,12 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Burning Steppes
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1428/0,-2780.67,-8376.90
@@ -27925,6 +28054,7 @@ step
     >>Click |cRXP_PICK_Book|r
     .accept 84396 >>Accept Magma or Lava?
 step
+    #label travel1
     .goto 1428/0,-1040.26,-7508.26
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
     *Magma or Lava?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
@@ -28553,12 +28683,12 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Silithus
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1451/1,823.87,-6752.00
@@ -28811,6 +28941,7 @@ step
     .complete 8321,1
     .mob Vyral the Vile
 step
+    #label travel1
     .goto 1451/1,844.08,-6837.72
     >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
     .turnin 8321 >>Turn in Vyral the Vile
@@ -28828,12 +28959,12 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Winterspring
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1452/1,-2537.17,6395.58
@@ -29101,6 +29232,7 @@ step
     .target Donova Snowden
     .isOnQuest 5123
 step
+    #label travel1
     .goto 1452/1,-2537.17,6395.58
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .accept 5128 >>Accept Words of the High Chief
@@ -29120,12 +29252,12 @@ RXPGuides.RegisterGuide([[
 #displayname 57-60 Azshara
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1437/0,-565.32,-3724.71,-1
     .goto 1453/0,1330.04,-8645.41,-1
     .goto 1434/0,568.32,-14278.67,-1
-    >>|cRXP_WARN_The next step is in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     .goto 1447/1,-5406.82,4027.08
@@ -29268,6 +29400,7 @@ step
     .target Loramus Thalipedes
     .isOnQuest 3602
 step
+    #label travel1
     .goto 1447/1,-6361.18,3098.04
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
     .accept 3621 >>Accept The Formation of Felbane
@@ -29287,12 +29420,12 @@ RXPGuides.RegisterGuide([[
 #displayname 57-60 Eastern Plaguelands
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1423/0,-5337.52,2255.92
@@ -29579,6 +29712,7 @@ step
     .turnin 5942 >>Turn in Hidden Treasures
     .isOnQuest 5942
 step
+    #label travel1
     .goto 1423/0,-3270.41,1576.44
     >>Click |cRXP_PICK_Mound of Dirt|r
     .turnin 6024 >>Turn in Hameya's Plea
@@ -29595,12 +29729,12 @@ RXPGuides.RegisterGuide([[
 #displayname 57-60 Western Plaguelands
 
 step
-    #completewith next
+    #completewith travel1
     .goto 1439/1,817.84,6422.88,-1
     .goto 1445/1,-4734.00,-4003.50,-1
     .goto 1413/1,-3831.72,-995.82,-1
-    >>|cRXP_WARN_The next step is in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     .goto 1422/0,-1417.38,965.31
@@ -29865,6 +29999,7 @@ step
     .complete 5944,1
     .isOnQuest 5944
 step
+    #label travel1
     .goto 1422/0,-1902.85,2666.02
     >>Talk to |cRXP_FRIENDLY_Lord Tirion Fordring|r
     .turnin 5944 >>Turn in In Dreams

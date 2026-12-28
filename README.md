@@ -74,7 +74,7 @@ A zone guide stays in its zone where it can: its first step lists quests to brin
 
 Not included: class, profession, reputation, repeatable and battleground quests, raids, the level 60 class set chain (RestedXP has its own guides for it), the rewards for ten and more library books (see the library book guides), and quests nobody has recorded in WoW: Forever yet. Class quests that need a dungeon are in that dungeon's guide. Deadwind Pass and Darkspear Islands have no quests left after that, so they have no guide.
 
-RestedXP shows no arrow to a place on the other continent, or while you are inside a dungeon. Where the next step may be across the sea, a travel step points to the nearest boat or zeppelin instead. It goes away once you are there. `scripts/travel.py` adds these steps to every guide when the plugin is built, so they aren't in the `.txt` files. It also writes places on the two old continents as map, continent and world position (`1425/0,-1950.38,325.46`), as RestedXP's own Forever guides do.
+RestedXP shows no arrow to a place on the other continent, or while you are inside a dungeon. Where the next step may be across the sea, a travel step points to the nearest boat or zeppelin instead. It stays for all the steps over there, so also when you open a guide again halfway, and goes away once you are there. `scripts/travel.py` adds these steps to every guide when the plugin is built, so they aren't in the `.txt` files. It also writes places on the two old continents as map, continent and world position (`1425/0,-1950.38,325.46`), as RestedXP's own Forever guides do.
 
 The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
 

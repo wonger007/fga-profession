@@ -5,8 +5,8 @@ A place in the .txt files is a zone and a percentage. The addon gets it as Reste
 continent.
 
 RestedXP shows no arrow while the place of a step is on the other continent. Before a step that may need a crossing,
-build_plugin.py puts one that points to the nearest dock or zeppelin. It runs beside the step it leads to, so it goes
-away as soon as the player is on that continent, or has done that step already.
+build_plugin.py puts one that points to the nearest dock or zeppelin. It runs beside the steps on that continent, so it
+is there too when a guide is opened again halfway. It goes away as soon as the player is on that continent.
 """
 
 from __future__ import annotations
@@ -65,35 +65,50 @@ CROSSINGS = {
 }
 
 
-def travel_step(faction: str, continent: str, head: str) -> list[str]:
+WHOLE_MAPS = {"the Eastern Kingdoms": "1415", "Kalimdor": "1414"}  # the continent itself, for places that no zone covers
+
+
+def travel_step(faction: str, continent: str, head: str, label: str) -> str:
     way, docks = CROSSINGS[faction, continent]
-    return [
+    return "\n".join([
         head,
-        "    #completewith next",
+        f"    #completewith {label}",
         *(f"    .goto {dock},-1" for dock in docks),  # -1: the arrow takes the nearest of them
-        f"    >>|cRXP_WARN_The next step is in {continent}: take {way}, or any faster way you have|r",
-        "    .zoneskip " + "/".join(CONTINENTS[continent]),
+        f"    >>|cRXP_WARN_The next steps are in {continent}: take {way}, or any faster way you have|r",
+        "    .zoneskip " + "/".join((*CONTINENTS[continent], WHOLE_MAPS[continent])),
         f"    +I'm in {continent}",
         "",
-    ]
+    ])
 
 
 def add_travel(body: str, faction: str) -> str:
-    """The guide with a travel step before each step that may be on another continent than the player."""
-    parts = re.split(r"(?m)^(?=step\b)", body)
-    out = [parts[0]]
-    here = None  # the continent the player must be on by now; None: can't tell
-    before = ""
-    for step in parts[1:]:
-        zones = re.findall(r"(?m)^\s*\.goto ([^,\n]+),", step)
-        places = {CONTINENT_OF.get(zone, zone) for zone in zones}
-        there = places.pop() if len(places) == 1 else None
-        if there in CONTINENTS and here != there and (here is None or here in CONTINENTS) and "#completewith" not in before + step:
-            out.append("\n".join(travel_step(faction, there, step.split("\n", 1)[0].rstrip())))
-        out.append(step)
-        if zones:
-            here = there
-        before = step
+    """The guide with a travel step before each run of steps that may be on another continent than the player."""
+    intro, *steps = re.split(r"(?m)^(?=step\b)", body)
+    heads = [step.split("\n", 1)[0].rstrip() for step in steps]
+    sides = []  # per step: its continent or new zone, "" for both continents, None without a place
+    for step in steps:
+        places = {CONTINENT_OF.get(zone, zone) for zone in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", step)}
+        sides.append((places.pop() if len(places) == 1 else "") if places else None)
+    travel: dict[int, list[str]] = {}
+    labels: dict[int, str] = {}
+    here = None  # where the player must be by now; None: can't tell
+    for n, there in enumerate(sides):
+        if there is None:
+            continue
+        beside_another = "#completewith" in "".join(steps[max(n - 1, 0):n + 1])
+        if there in CONTINENTS and here != there and (not here or here in CONTINENTS) and not beside_another:
+            end = next((k for k in range(n, len(steps)) if sides[k] not in (there, None)), len(steps))
+            run = [k for k in range(n, end) if sides[k]]
+            # A step for one class or race is missing from the guide of the others: they need a travel step of their own.
+            for head in ["step"] if any(heads[k] == "step" for k in run) else dict.fromkeys(heads[k] for k in run):
+                last = max(k for k in run if heads[k] == head)
+                labels[last] = f"travel{len(labels) + 1}"
+                travel.setdefault(n, []).append(travel_step(faction, there, head, labels[last]))
+        here = there
+    out = [intro]
+    for n, step in enumerate(steps):
+        out += travel.get(n, [])
+        out.append(step.replace(heads[n], f"{heads[n]}\n    #label {labels[n]}", 1) if n in labels else step)
     return "".join(out)
 
 

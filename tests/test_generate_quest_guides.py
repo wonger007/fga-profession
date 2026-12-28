@@ -703,12 +703,36 @@ class Travel(unittest.TestCase):
 
     def test_a_crossing_gets_a_step_that_goes_away_on_arrival(self):
         out = travel.add_travel(self.guide("Westfall", "Duskwood", "Tanaris", "Feralas"), "Alliance")
-        self.assertEqual(2, out.count("#completewith next"))  # at the start, where nobody knows, and before Tanaris
+        self.assertEqual(2, out.count("#completewith travel"))  # at the start, where nobody knows, and before Tanaris
         crossing = out[out.index("Duskwood,50"):out.index("Tanaris,50")]
         self.assertIn(".goto Stormwind City,22.61,56.08,-1", crossing)
-        self.assertIn("The next step is in Kalimdor", crossing)
+        self.assertIn("The next steps are in Kalimdor", crossing)
         self.assertRegex(crossing, r"\.zoneskip .*Tanaris")
         self.assertNotIn("The next step", out[out.index("Tanaris,50"):])
+
+    def test_a_crossing_stays_until_the_last_step_there(self):
+        # RestedXP opens a guide again at the step it was left at, and hides the arrow if that is across the sea
+        out = travel.add_travel(self.guide("Westfall", "Duskwood", "Tanaris", "Feralas", "Westfall"), "Alliance")
+        for label, zone in (("travel1", "Duskwood"), ("travel2", "Feralas")):
+            self.assertIn(f"#completewith {label}\n", out)
+            self.assertIn(f"step\n    #label {label}\n    .goto {zone},50,50\n", out)
+
+    def test_a_crossing_is_for_everyone_with_steps_there(self):
+        rogue, mage, all_ = (f"step{tag}\n    .goto Tanaris,50,50\n    +Done" for tag in (" << Rogue", " << Mage", ""))
+        start = self.guide("Westfall") + "\n"
+        out = travel.add_travel("\n".join((start + rogue, mage)), "Horde")
+        self.assertIn("step << Rogue\n    #completewith travel2\n", out)
+        self.assertIn("step << Mage\n    #completewith travel3\n", out)
+        out = travel.add_travel("\n".join((start + rogue, all_, mage)), "Horde")
+        self.assertIn("step\n    #completewith travel2\n", out)
+        self.assertIn("step\n    #label travel2\n", out)
+
+    def test_every_travel_step_ends_with_a_step_the_same_players_have(self):
+        for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
+            for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide")[1:]:
+                heads = {b: a for a, b in re.findall(r"(?m)^(step.*)\n    #completewith (travel\d+)$", guide)}
+                ends = {b: a for a, b in re.findall(r"(?m)^(step.*)\n    #label (travel\d+)$", guide)}
+                self.assertEqual(heads, ends, path)
 
     def test_keeps_the_tags_of_the_step_it_leads_to(self):
         body = self.guide("Westfall") + "\nstep << Rogue\n    .goto Tanaris,50,50\n    +Done"
@@ -738,7 +762,8 @@ class Travel(unittest.TestCase):
             for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt"):
                 body = path.read_text(encoding="utf-8").strip()
                 out = travel.add_travel(body, faction)
-                left = re.sub(r"(?m)^step[^\n]*\n    #completewith next\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next step is in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
+                left = re.sub(r"(?m)^step[^\n]*\n    #completewith travel\d+\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next steps are in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
+                left = re.sub(r"(?m)^    #label travel\d+\n", "", left)
                 self.assertEqual(body, left, path)
 
 
