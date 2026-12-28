@@ -247,7 +247,7 @@ def flight_point(faction: str, zone: str, x: float, y: float) -> str | None:
 
 
 # A step with one of these is skipped by some players, so the step after it can't count on them having been there.
-SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$)")
+SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|maxlevel|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$)")
 
 
 def for_all_readers(step: str, intro: str) -> bool:

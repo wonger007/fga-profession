@@ -118,3 +118,4 @@ step
     .accept 5725 >>Accept The Power to Destroy...
     .target Varimathras
     *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group
+    .maxlevel 22

@@ -16,11 +16,14 @@ step
     .goto Blasted Lands,55.40,32.20
     >>Click |cRXP_PICK_Book|r
     .accept 81956 >>Accept Conjurer's Codex
+    .maxlevel 56
 step
     .goto Blasted Lands,55.40,32.20
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Conjurer's Codex|r (Conjurer's Codex)
     *Conjurer's Codex: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81956,1
+    .complete -81956,1
+    .isOnQuest 81956
+    .maxlevel 56
 step
     .goto Blasted Lands,66.90,19.47
     >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
@@ -35,6 +38,7 @@ step
     *Nekrum's Medallion: done inside Zul'Farrak. Pick it up now, finish it with a group
     *Only if you have done Thadius Grimshade (2990, starts in The Hinterlands)
     .isQuestTurnedIn 2990
+    .maxlevel 58
 step
     .goto Blasted Lands,66.90,19.47
     >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
@@ -44,13 +48,13 @@ step
 step
     .goto Blasted Lands,66.90,19.47
     >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r again (The Divination)
-    .complete 2992,1
+    .complete -2992,1
     .target Thadius Grimshade
     .isOnQuest 2992
 step
     .goto Blasted Lands,66.90,19.47
     >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
-    .turnin 2992 >>Turn in The Divination
+    .turnin -2992 >>Turn in The Divination
     .target Thadius Grimshade
     .isOnQuest 2992
 step

@@ -50,6 +50,7 @@ step
     *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
     *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
     .isQuestTurnedIn 1100
+    .maxlevel 42
 step
     .goto Feralas,76.61,47.97
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
@@ -84,13 +85,19 @@ step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin 3130 >>Turn in Against the Hatecrest
-    .accept 2869 >>Accept Against the Hatecrest (level 40)
     .accept 4124 >>Accept The Missing Courier (level 40)
     .target Latronicus Moonspear
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    .accept 2869 >>Accept Against the Hatecrest (level 40)
+    .target Latronicus Moonspear
+    .maxlevel 53
 step
     .goto Feralas,31.08,43.85
     >>Click |cRXP_PICK_WANTED!|r
     .accept 92858 >>Accept WANTED: Ohk'zi
+    .maxlevel 53
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
@@ -100,10 +107,12 @@ step
 step
     .goto Feralas,28.62,54.40
     >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
-    .complete 2869,1
+    .complete -2869,1
     .mob Hatecrest Screamer
     .mob Hatecrest Warrior
     .mob Hatecrest Wave Rider
+    .isOnQuest 2869
+    .maxlevel 53
 step
     .goto Feralas,45.44,64.96
     >>Click |cRXP_PICK_Wrecked Row Boat|r
@@ -111,11 +120,13 @@ step
 step
     .goto Feralas,74.86,25.73
     >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)
-    .complete 92858,1
+    .complete -92858,1
     .mob Ohk'zi
+    .isOnQuest 92858
+    .maxlevel 53
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
-    .turnin 2869 >>Turn in Against the Hatecrest
-    .turnin 92858 >>Turn in WANTED: Ohk'zi
+    .turnin -2869,1 >>Turn in Against the Hatecrest
+    .turnin -92858,1 >>Turn in WANTED: Ohk'zi
     .target Latronicus Moonspear

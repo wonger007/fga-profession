@@ -39,16 +39,28 @@ step
     .goto Ironforge,69.83,48.10
     >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
     .turnin -2931,1 >>Turn in Castpipe's Task if you have it
+    .target Master Mechanic Castpipe
+    .isOnQuest 2931
+step
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
     .accept 2930 >>Accept Data Rescue
     .target Master Mechanic Castpipe
     *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 37
 step
     .goto Ironforge,67.92,46.10
     >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
     .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
+    .target Klockmort Spannerspan
+    .isOnQuest 2925
+step
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
     .accept 2924 >>Accept Essential Artificials
     .target Klockmort Spannerspan
     *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 37
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r

@@ -84,33 +84,38 @@ step << Skyborne
     .target Highlord Bolvar Fordragon
     *Only if you have done Welcome to Azeroth (94947, starts in Alterac Mountains)
     .isQuestTurnedIn 94947
+    .maxlevel 18
 step << Skyborne
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r or do what the quest asks there (Exploring the Alliance)
-    .complete 93963,3
+    .complete -93963,3
     .target King Magni Bronzebeard
     .isOnQuest 93963
+    .maxlevel 18
 step << Skyborne
     .goto Ironforge,68.75,48.97
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r or do what the quest asks there (Exploring the Alliance)
-    .complete 93963,2
+    .complete -93963,2
     .target High Tinker Mekkatorque
     .isOnQuest 93963
+    .maxlevel 18
 step << Skyborne
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r or do what the quest asks there (Exploring the Alliance)
-    .complete 93963,4
+    .complete -93963,4
     .target Tyrande Whisperwind
     .isOnQuest 93963
+    .maxlevel 18
 step << Skyborne
     .goto Stormwind City,78.98,45.00
     >>Go to |cRXP_PICK_Randal Emerson|r and do what the quest asks (Exploring the Alliance)
-    .complete 93963,1
+    .complete -93963,1
     .target Randal Emerson
     .isOnQuest 93963
+    .maxlevel 18
 step << Skyborne
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
-    .turnin 93963 >>Turn in Exploring the Alliance << Skyborne
+    .turnin -93963,1 >>Turn in Exploring the Alliance << Skyborne
     .target Highlord Bolvar Fordragon
     .isOnQuest 93963

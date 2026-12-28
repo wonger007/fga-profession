@@ -26,21 +26,26 @@ step
     .target Watcher Biggs
     *Only if you have done The Lost Caravan (1421, in the 31-35 guide)
     .isQuestTurnedIn 1421
+    .maxlevel 52
 step
     .goto Swamp of Sorrows,66.60,48.10
     >>Search for the Temple of Atal'Hakkar (In Search of The Temple)
     *In Search of The Temple: keep it, you turn it in when you go to Brohann Caskbelly in Stormwind City
-    .complete 1448,1
+    .complete -1448,1
     .isOnQuest 1448
+    .maxlevel 53
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Click |cRXP_PICK_Book|r
     .accept 81947 >>Accept Sanguine Sorcery
+    .maxlevel 56
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Sanguine Sorcery|r (Sanguine Sorcery)
     *Sanguine Sorcery: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81947,1
+    .complete -81947,1
+    .isOnQuest 81947
+    .maxlevel 56
 step
     .goto Swamp of Sorrows,74.77,46.71
     >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
@@ -50,8 +55,9 @@ step
 step
     .goto Swamp of Sorrows,93.25,36.51
     >>Open |cRXP_PICK_Sundried Driftwood|r. Loot |cRXP_LOOT_Sundried Driftwood|r (Driftwood)
-    .complete 1398,1
+    .complete -1398,1
     .isOnQuest 1398
+    .maxlevel 52
 step
     .goto Swamp of Sorrows,54.90,34.10
     >>Kill |cRXP_ENEMY_Noboru the Cudgel|r until you get |cRXP_LOOT_Noboru's Cudgel|r, then use it to start the quest
@@ -59,21 +65,23 @@ step
     .collect 6196,1,1392
     .use 6196
     .accept 1392 >>Accept Noboru the Cudgel
+    .maxlevel 48
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
     .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
-    .turnin 1392 >>Turn in Noboru the Cudgel
+    .turnin -1392 >>Turn in Noboru the Cudgel
     .target Magtoor
 step
     .goto Swamp of Sorrows,11.49,34.74
     >>Kill |cRXP_ENEMY_Swampwalker|r, |cRXP_ENEMY_Tangled Horror|r or |cRXP_ENEMY_Swampwalker Elder|r. Loot |cRXP_LOOT_Khadgar's Essays on Dimensional Convergence|r (Mazen's Behest)
     *Mazen's Behest: keep it, you turn it in when you go to Watcher Mahar Ba in Blasted Lands
-    .complete 1364,1
+    .complete -1364,1
     .mob Swampwalker
     .mob Tangled Horror
     .mob Swampwalker Elder
     .isOnQuest 1364
+    .maxlevel 51
 step
     .goto Swamp of Sorrows,22.87,48.19
     >>Click |cRXP_PICK_A Soggy Scroll|r
@@ -89,7 +97,7 @@ step
 step
     .goto Swamp of Sorrows,26.74,59.83
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
-    .turnin 1398 >>Turn in Driftwood
+    .turnin -1398,1 >>Turn in Driftwood
     .target Watcher Biggs
     .isOnQuest 1398
 step

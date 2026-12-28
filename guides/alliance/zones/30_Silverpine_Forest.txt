@@ -30,6 +30,7 @@ step
     *Starving Arcane: done inside City of Dalaran. Pick it up now, finish it with a group
     *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 92432
+    .maxlevel 41
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
@@ -38,6 +39,7 @@ step
     *Heart of Disruption: done inside City of Dalaran. Pick it up now, finish it with a group
     *Only if you have done An Alarming Request (92432, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 92432
+    .maxlevel 41
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r

@@ -22,8 +22,14 @@ step
     .goto Stonetalon Mountains,74.54,97.94
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Jin'Zil|r
     .turnin -1060,1 >>Turn in Letter to Jin'Zil if you have it
+    .target Witch Doctor Jin'Zil
+    .isOnQuest 1060
+step
+    .goto Stonetalon Mountains,74.54,97.94
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Jin'Zil|r
     .accept 1058 >>Accept Jin'Zil's Forest Magic
     .target Witch Doctor Jin'Zil
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
@@ -37,19 +43,26 @@ step
     .target Ziz Fizziks
     *Only if you have done Further Instructions (1095, starts in The Barrens)
     .isQuestTurnedIn 1095
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,47.36,64.25
     >>Talk to |cRXP_FRIENDLY_Tsunaman|r
     .accept 6393 >>Accept Elemental War
     .target Tsunaman
+    .maxlevel 32
+step
+    .goto Stonetalon Mountains,47.20,61.16
+    >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
+    .accept 5881 >>Accept Calling in the Reserves (level 23)
+    .target Maggran Earthbinder
+    *Calling in the Reserves: keep it, you turn it in when you go to Grish Longrunner in Thousand Needles
 step
     .goto Stonetalon Mountains,47.20,61.16
     >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
     .accept 6282 >>Accept Harpies Threaten
-    .accept 5881 >>Accept Calling in the Reserves (level 23)
     .accept 86576 >>Accept Bloodfury Trinkets
     .target Maggran Earthbinder
-    *Calling in the Reserves: keep it, you turn it in when you go to Grish Longrunner in Thousand Needles
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,47.46,58.38
     >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
@@ -57,6 +70,7 @@ step
     .target Tammra Windfield
     *Only if you have done Cycle of Rebirth (6301, in the 15-20 guide)
     .isQuestTurnedIn 6301
+    .maxlevel 32
 step
     .goto Stonetalon Mountains,40.75,52.57
     >>Click |cRXP_PICK_Pocket Litter|r
@@ -76,131 +90,163 @@ step
 step
     .goto Stonetalon Mountains,30.80,61.32
     >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Harpies Threaten)
-    .complete 6282,2
+    .complete -6282,2
     .mob Bloodfury Ambusher
+    .isOnQuest 6282
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,32.84,64.18
     >>Kill |cRXP_ENEMY_Bloodfury Harpy|r (Harpies Threaten)
     >>Kill |cRXP_ENEMY_Bloodfury Windcaller|r, |cRXP_ENEMY_Bloodfury Harpy|r or |cRXP_ENEMY_Bloodfury Ambusher|r. Loot |cRXP_LOOT_Glittering Sunstone|r (Bloodfury Trinkets)
-    .complete 6282,1
-    .complete 86576,1
+    .complete -6282,1
+    .complete -86576,1
     .mob Bloodfury Harpy
     .mob Bloodfury Windcaller
     .mob Bloodfury Ambusher
+    .isOnQuest 6282,86576
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,33.61,68.96
     >>Go to |cRXP_PICK_Gaea Dirt Mound|r and do what the quest asks (New Life)
-    .complete 6381,1
+    .complete -6381,1
     .use 16208
     .isOnQuest 6381
+    .maxlevel 32
 step
     .goto Stonetalon Mountains,32.64,73.51
     >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot |cRXP_LOOT_Incendrites|r (Elemental War)
-    .complete 6393,1
+    .complete -6393,1
     .mob Burning Destroyer
+    .isOnQuest 6393
+    .maxlevel 32
 step
     .goto Stonetalon Mountains,35.33,67.64
     >>Kill |cRXP_ENEMY_Bloodfury Roguefeather|r (Harpies Threaten)
-    .complete 6282,4
+    .complete -6282,4
     .mob Bloodfury Roguefeather
+    .isOnQuest 6282
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,36.98,69.00
     >>Kill |cRXP_ENEMY_Bloodfury Slayer|r (Harpies Threaten)
-    .complete 6282,3
+    .complete -6282,3
     .mob Bloodfury Slayer
+    .isOnQuest 6282
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,45.94,60.42
     >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
     .accept 1087 >>Accept Cenarius' Legacy
     .target Braelyn Firehand
+    .maxlevel 32
 step
     .goto Stonetalon Mountains,47.20,61.16
     >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
-    .turnin 6282 >>Turn in Harpies Threaten
+    .turnin -6282,1 >>Turn in Harpies Threaten
+    .target Maggran Earthbinder
+step
+    .goto Stonetalon Mountains,47.20,61.16
+    >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
     .accept 6283 >>Accept Bloodfury Bloodline
     .target Maggran Earthbinder
+    .isQuestTurnedIn 6282
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,47.46,58.38
     >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
-    .turnin 6381 >>Turn in New Life
+    .turnin -6381,1 >>Turn in New Life
     .target Tammra Windfield
     .isOnQuest 6381
 step
     .goto Stonetalon Mountains,63.37,39.70
     >>Kill |cRXP_ENEMY_Gerenzo Wrenchwhistle|r. Loot |cRXP_LOOT_Gerenzo's Mechanical Arm|r (Gerenzo Wrenchwhistle)
-    .complete 1096,1
+    .complete -1096,1
     .mob Gerenzo Wrenchwhistle
     .isOnQuest 1096
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,47.79,40.17
     >>Open |cRXP_PICK_Mirkweed|r or |cRXP_PICK_Dried Mirkweed Pile|r. Loot |cRXP_LOOT_Mirkweed Pods|r (Pigments for Paints)
     *Pigments for Paints: keep it, you turn it in when you go to Tah Winterhoof in Thunder Bluff
-    .complete 97538,1
+    .complete -97538,1
     .isOnQuest 97538
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,44.86,22.56
     >>Kill |cRXP_ENEMY_Antlered Courser|r. Loot |cRXP_LOOT_Courser Eye|r (Jin'Zil's Forest Magic)
-    .complete 1058,3
+    .complete -1058,3
     .mob Antlered Courser
+    .isOnQuest 1058
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,35.96,14.57
     >>Kill |cRXP_ENEMY_Cenarion Botanist|r (Cenarius' Legacy)
     >>Kill |cRXP_ENEMY_Daughter of Cenarius|r (Cenarius' Legacy)
     >>Kill |cRXP_ENEMY_Son of Cenarius|r (Cenarius' Legacy)
-    .complete 1087,3
-    .complete 1087,2
-    .complete 1087,1
+    .complete -1087,3
+    .complete -1087,2
+    .complete -1087,1
     .mob Cenarion Botanist
     .mob Daughter of Cenarius
     .mob Son of Cenarius
+    .isOnQuest 1087
+    .maxlevel 32
 step
     .goto Stonetalon Mountains,32.17,10.36
     >>Kill |cRXP_ENEMY_Twilight Runner|r. Loot |cRXP_LOOT_Twilight Whisker|r (Jin'Zil's Forest Magic)
-    .complete 1058,2
+    .complete -1058,2
     .mob Twilight Runner
+    .isOnQuest 1058
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,33.13,13.21
     >>Kill |cRXP_ENEMY_Wily Fey Dragon|r. Loot |cRXP_LOOT_Fey Dragon Scale|r (Jin'Zil's Forest Magic)
-    .complete 1058,4
+    .complete -1058,4
     .mob Wily Fey Dragon
+    .isOnQuest 1058
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,35.71,18.34
     >>Kill |cRXP_ENEMY_Sap Beast|r. Loot |cRXP_LOOT_Stonetalon Sap|r (Jin'Zil's Forest Magic)
-    .complete 1058,1
+    .complete -1058,1
     .mob Sap Beast
+    .isOnQuest 1058
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,30.75,61.91
     >>Kill |cRXP_ENEMY_Bloodfury Ripper|r (elite, bring help). Loot |cRXP_LOOT_Bloodfury Ripper's Remains|r (Bloodfury Bloodline)
-    .complete 6283,1
+    .complete -6283,1
     .mob Bloodfury Ripper
+    .isOnQuest 6283
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,45.94,60.42
     >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
-    .turnin 1087 >>Turn in Cenarius' Legacy
+    .turnin -1087,1 >>Turn in Cenarius' Legacy
     .target Braelyn Firehand
 step
     .goto Stonetalon Mountains,47.20,61.16
     >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
-    .turnin 6283 >>Turn in Bloodfury Bloodline
+    .turnin -6283,1 >>Turn in Bloodfury Bloodline
     .target Maggran Earthbinder
 step
     .goto Stonetalon Mountains,47.22,64.04
     >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
-    .turnin 86576 >>Turn in Bloodfury Trinkets
+    .turnin -86576,1 >>Turn in Bloodfury Trinkets
     .target Mor'rogal
 step
     .goto Stonetalon Mountains,47.36,64.25
     >>Talk to |cRXP_FRIENDLY_Tsunaman|r
-    .turnin 6393 >>Turn in Elemental War
+    .turnin -6393,1 >>Turn in Elemental War
     .target Tsunaman
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1096 >>Turn in Gerenzo Wrenchwhistle
+    .turnin -1096,1 >>Turn in Gerenzo Wrenchwhistle
     .target Ziz Fizziks
     .isOnQuest 1096
 step
     .goto Stonetalon Mountains,74.54,97.94
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Jin'Zil|r
-    .turnin 1058 >>Turn in Jin'Zil's Forest Magic
+    .turnin -1058,1 >>Turn in Jin'Zil's Forest Magic
     .target Witch Doctor Jin'Zil

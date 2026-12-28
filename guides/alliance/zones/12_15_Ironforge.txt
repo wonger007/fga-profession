@@ -22,12 +22,14 @@ step
     .accept 96394 >>Accept The Restless Dead
     .target Afadra Dunwall
     *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
+    .maxlevel 21
 step
     .goto Ironforge,32.18,44.50
     >>Talk to |cRXP_FRIENDLY_Thom Filch|r
     .accept 96403 >>Accept Important Heirlooms
     .target Thom Filch
     *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
+    .maxlevel 21
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r

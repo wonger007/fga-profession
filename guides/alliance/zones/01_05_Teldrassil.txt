@@ -17,57 +17,79 @@ step
     >>Talk to |cRXP_FRIENDLY_Conservator Ilthalaine|r
     .accept 456 >>Accept The Balance of Nature
     .target Conservator Ilthalaine
+    .maxlevel 6
 step
     .goto Teldrassil,57.83,45.21
     >>Talk to |cRXP_FRIENDLY_Tarindrella|r
     .turnin 458 >>Turn in The Woodland Protector
+    .target Tarindrella
+step
+    .goto Teldrassil,57.83,45.21
+    >>Talk to |cRXP_FRIENDLY_Tarindrella|r
     .accept 459 >>Accept The Woodland Protector
     .accept 97977 >>Accept Nature's Call
     .target Tarindrella
+    .maxlevel 7
 step
     .goto Teldrassil,56.68,44.25
     >>Kill |cRXP_ENEMY_Young Thistle Boar|r (The Balance of Nature)
-    .complete 456,2
+    .complete -456,2
     .mob Young Thistle Boar
+    .isOnQuest 456
+    .maxlevel 6
 step
     .goto Teldrassil,54.87,43.51
     >>Kill |cRXP_ENEMY_Grellkin|r or |cRXP_ENEMY_Grell|r. Loot |cRXP_LOOT_Fel Moss|r (The Woodland Protector)
     >>Open |cRXP_PICK_Gnarlpine Totem|r. Loot |cRXP_LOOT_Gnarlpine Totem|r (Nature's Call)
-    .complete 459,1
-    .complete 97977,1
+    .complete -459,1
+    .complete -97977,1
     .mob Grellkin
     .mob Grell
+    .isOnQuest 459,97977
+    .maxlevel 7
 step
     .goto Teldrassil,57.83,45.21
     >>Talk to |cRXP_FRIENDLY_Tarindrella|r
-    .turnin 97977 >>Turn in Nature's Call
-    .turnin 459 >>Turn in The Woodland Protector
+    .turnin -97977,1 >>Turn in Nature's Call
+    .turnin -459,1 >>Turn in The Woodland Protector
     .target Tarindrella
 step
     .goto Teldrassil,62.02,42.89
     >>Kill |cRXP_ENEMY_Young Nightsaber|r (The Balance of Nature)
-    .complete 456,1
+    .complete -456,1
     .mob Young Nightsaber
+    .isOnQuest 456
+    .maxlevel 6
 step
     .goto Teldrassil,58.69,44.27
     >>Talk to |cRXP_FRIENDLY_Conservator Ilthalaine|r
-    .turnin 456 >>Turn in The Balance of Nature
+    .turnin -456,1 >>Turn in The Balance of Nature
+    .target Conservator Ilthalaine
+step
+    .goto Teldrassil,58.69,44.27
+    >>Talk to |cRXP_FRIENDLY_Conservator Ilthalaine|r
     .accept 457 >>Accept The Balance of Nature
     .target Conservator Ilthalaine
+    .isQuestTurnedIn 456
+    .maxlevel 7
 step
     .goto Teldrassil,62.04,36.87
     >>Kill |cRXP_ENEMY_Mangy Nightsaber|r (The Balance of Nature)
-    .complete 457,1
+    .complete -457,1
     .mob Mangy Nightsaber
+    .isOnQuest 457
+    .maxlevel 7
 step
     .goto Teldrassil,58.24,34.84
     >>Kill |cRXP_ENEMY_Thistle Boar|r (The Balance of Nature)
-    .complete 457,2
+    .complete -457,2
     .mob Thistle Boar
+    .isOnQuest 457
+    .maxlevel 7
 step
     .goto Teldrassil,58.69,44.27
     >>Talk to |cRXP_FRIENDLY_Conservator Ilthalaine|r
-    .turnin 457 >>Turn in The Balance of Nature
+    .turnin -457,1 >>Turn in The Balance of Nature
     .target Conservator Ilthalaine
 step
     .goto Teldrassil,60.90,41.96
@@ -83,6 +105,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
     .accept 916 >>Accept Webwood Venom (level 3)
     .target Gilshalan Windwalker
+    .maxlevel 8
 step
     .goto Teldrassil,54.59,32.99
     >>Talk to |cRXP_FRIENDLY_Iverron|r
@@ -96,73 +119,123 @@ step
     .collect 277190,1,97236
     .use 277190
     .accept 97236 >>Accept Fang of Githyiss
+    .maxlevel 10
 step
     .goto Teldrassil,56.89,28.20
     >>Kill |cRXP_ENEMY_Webwood Spider|r. Loot |cRXP_LOOT_Webwood Venom Sac|r (Webwood Venom)
-    .complete 916,1
+    .complete -916,1
     .mob Webwood Spider
+    .isOnQuest 916
+    .maxlevel 8
 step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
     .turnin 3519 >>Turn in A Friend in Need
+    .target Dirania Silvershine
+step
+    .goto Teldrassil,60.90,41.96
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
     .accept 3521 >>Accept Iverron's Antidote
     .target Dirania Silvershine
+    .maxlevel 8
 step
     .goto Teldrassil,57.81,41.65
     >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
-    .turnin 97236 >>Turn in Fang of Githyiss
-    .turnin 916 >>Turn in Webwood Venom
+    .turnin -97236 >>Turn in Fang of Githyiss
+    .turnin -916,1 >>Turn in Webwood Venom
+    .target Gilshalan Windwalker
+step
+    .goto Teldrassil,57.81,41.65
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
     .accept 917 >>Accept Webwood Egg
     .target Gilshalan Windwalker
+    .isQuestTurnedIn 916
+    .maxlevel 10
 step
     .goto Teldrassil,54.39,39.74
     >>Open |cRXP_PICK_Hyacinth Mushroom|r. Loot |cRXP_LOOT_Hyacinth Mushroom|r (Iverron's Antidote)
-    .complete 3521,1
+    .complete -3521,1
+    .isOnQuest 3521
+    .maxlevel 8
 step
     .goto Teldrassil,56.80,26.46
     >>Open |cRXP_PICK_Webwood Eggs|r. Loot |cRXP_LOOT_Webwood Egg|r (Webwood Egg)
     >>Kill |cRXP_ENEMY_Webwood Spider|r. Loot |cRXP_LOOT_Webwood Ichor|r (Iverron's Antidote)
-    .complete 917,1
-    .complete 3521,3
+    .complete -917,1
+    .complete -3521,3
     .mob Webwood Spider
+    .isOnQuest 917,3521
+    .maxlevel 8
+step
+    .goto Teldrassil,56.80,26.46
+    >>Open |cRXP_PICK_Webwood Eggs|r. Loot |cRXP_LOOT_Webwood Egg|r (Webwood Egg)
+    .complete -917,1
+    .isOnQuest 917
+    .xp <9,1
+    .maxlevel 10
 step
     .goto Teldrassil,57.73,37.53
     >>Open |cRXP_PICK_Moonpetal Lily|r. Loot |cRXP_LOOT_Moonpetal Lily|r (Iverron's Antidote)
-    .complete 3521,2
+    .complete -3521,2
+    .isOnQuest 3521
+    .maxlevel 8
 step
     .goto Teldrassil,57.81,41.65
     >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
-    .turnin 917 >>Turn in Webwood Egg
+    .turnin -917,1 >>Turn in Webwood Egg
+    .target Gilshalan Windwalker
+step
+    .goto Teldrassil,57.81,41.65
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
     .accept 920 >>Accept Tenaron's Summons
     .target Gilshalan Windwalker
+    .isQuestTurnedIn 917
 step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
-    .turnin 3521 >>Turn in Iverron's Antidote
+    .turnin -3521,1 >>Turn in Iverron's Antidote
+    .target Dirania Silvershine
+step
+    .goto Teldrassil,60.90,41.96
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
     .accept 3522 >>Accept Iverron's Antidote
     .target Dirania Silvershine
+    .isQuestTurnedIn 3521
 step
     .goto Teldrassil,59.06,39.45
     >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
-    .turnin 920 >>Turn in Tenaron's Summons
+    .turnin -920 >>Turn in Tenaron's Summons
+    .target Tenaron Stormgrip
+step
+    .goto Teldrassil,59.06,39.45
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
     .accept 921 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
+    .isQuestTurnedIn 920
+    .maxlevel 10
 step
     .goto Teldrassil,59.95,33.05
     >>Open |cRXP_PICK_Shadowglen Moonwell|r. Loot |cRXP_LOOT_Filled Crystal Phial|r. You need |cRXP_LOOT_Crystal Phial|r for this, which the quest gives you (Crown of the Earth)
-    .complete 921,1
+    .complete -921,1
     .use 5185
+    .isOnQuest 921
+    .maxlevel 10
 step
     .goto Teldrassil,54.59,32.99
     >>Talk to |cRXP_FRIENDLY_Iverron|r
-    .turnin 3522 >>Turn in Iverron's Antidote
+    .turnin -3522 >>Turn in Iverron's Antidote
     .target Iverron
 step
     .goto Teldrassil,59.06,39.45
     >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
-    .turnin 921 >>Turn in Crown of the Earth
+    .turnin -921,1 >>Turn in Crown of the Earth
+    .target Tenaron Stormgrip
+step
+    .goto Teldrassil,59.06,39.45
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
     .accept 928 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
+    .isQuestTurnedIn 921
 step
     .goto Teldrassil,61.16,47.64
     >>Talk to |cRXP_FRIENDLY_Porthannius|r
@@ -173,25 +246,36 @@ step
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
     .accept 2438 >>Accept The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
+    .maxlevel 11
 step
     .goto Teldrassil,56.14,61.71
     >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
-    .turnin 928 >>Turn in Crown of the Earth
+    .turnin -928 >>Turn in Crown of the Earth
+    .target Corithras Moonrage
+step
+    .goto Teldrassil,56.14,61.71
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
     .accept 929 >>Accept Crown of the Earth
     .target Corithras Moonrage
+    .isQuestTurnedIn 928
+    .maxlevel 10
 step
     .goto Teldrassil,63.38,58.09
     >>Open |cRXP_PICK_Starbreeze Village Moonwell|r. Loot |cRXP_LOOT_Filled Jade Phial|r. You need |cRXP_LOOT_Jade Phial|r for this, which the quest gives you (Crown of the Earth)
-    .complete 929,1
+    .complete -929,1
     .use 5619
+    .isOnQuest 929
+    .maxlevel 10
 step
     .goto Teldrassil,68.02,59.65
     >>Open |cRXP_PICK_Tallonkai's Dresser|r. Loot |cRXP_LOOT_Emerald Dreamcatcher|r (The Emerald Dreamcatcher)
-    .complete 2438,1
+    .complete -2438,1
+    .isOnQuest 2438
+    .maxlevel 11
 step
     .goto Teldrassil,56.14,61.71
     >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
-    .turnin 929 >>Turn in Crown of the Earth
+    .turnin -929,1 >>Turn in Crown of the Earth
     .target Corithras Moonrage
 step
     .goto Teldrassil,55.62,59.79
@@ -201,7 +285,7 @@ step
 step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
-    .turnin 2438 >>Turn in The Emerald Dreamcatcher
+    .turnin -2438,1 >>Turn in The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
 step
     .goto Teldrassil,55.57,56.95
@@ -211,13 +295,21 @@ step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
     .accept 932 >>Accept Twisted Hatred
+    .target Tallonkai Swiftroot
+    .maxlevel 13
+step
+    .goto Teldrassil,55.57,56.95
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
     .accept 2459 >>Accept Ferocitas the Dream Eater
     .target Tallonkai Swiftroot
+    .isQuestTurnedIn 2438
+    .maxlevel 13
 step
     .goto Teldrassil,55.51,57.15
     >>Talk to |cRXP_FRIENDLY_Aldia|r
     .accept 87288 >>Accept Soft Saber Pelts
     .target Aldia
+    .maxlevel 12
 step
     .goto Teldrassil,55.96,57.27
     >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
@@ -233,17 +325,22 @@ step
     >>Talk to |cRXP_FRIENDLY_Zenn Foulhoof|r
     .accept 488 >>Accept Zenn's Bidding
     .target Zenn Foulhoof
+    .maxlevel 10
 step
     .goto Teldrassil,69.37,53.41
     >>Kill |cRXP_ENEMY_Ferocitas the Dream Eater|r. Loot |cRXP_LOOT_Tallonkai's Jewel|r (Ferocitas the Dream Eater)
     +Ferocitas the Dream Eater: part 2 done
     .mob Ferocitas the Dream Eater
+    .isOnQuest 2459
+    .maxlevel 13
 step
     .goto Teldrassil,67.40,55.41
     >>Kill |cRXP_ENEMY_Gnarlpine Mystic|r (Ferocitas the Dream Eater)
-    .complete 2459,1
-    .complete 2459,2
+    .complete -2459,1
+    .complete -2459,2
     .mob Gnarlpine Mystic
+    .isOnQuest 2459
+    .maxlevel 13
 step
     .goto Teldrassil,66.26,58.52
     >>Talk to |cRXP_FRIENDLY_Gaerolas Talvethren|r
@@ -254,98 +351,135 @@ step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r
     .turnin 997 >>Turn in Denalan's Earth
+    .target Denalan
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r
     .accept 918 >>Accept Timberling Seeds
     .accept 919 >>Accept Timberling Sprouts
     .target Denalan
+    .maxlevel 12
 step
     .goto Teldrassil,61.53,69.35
     >>Kill |cRXP_ENEMY_Timberling|r. Loot |cRXP_LOOT_Timberling Seed|r (Timberling Seeds)
     >>Open |cRXP_PICK_Timberling Sprout|r. Loot |cRXP_LOOT_Timberling Sprout|r (Timberling Sprouts)
-    .complete 918,1
-    .complete 919,1
+    .complete -918,1
+    .complete -919,1
     .mob Timberling
+    .isOnQuest 918,919
+    .maxlevel 12
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r
-    .turnin 918 >>Turn in Timberling Seeds
-    .turnin 919 >>Turn in Timberling Sprouts
+    .turnin -918,1 >>Turn in Timberling Seeds
+    .turnin -919,1 >>Turn in Timberling Sprouts
+    .target Denalan
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r
     .accept 922 >>Accept Rellian Greenspyre
     .target Denalan
+    .isQuestTurnedIn 918
 step
     .goto Teldrassil,52.91,57.20
     >>Talk to |cRXP_FRIENDLY_Moon Priestess Amara|r
     .accept 487 >>Accept The Road to Darnassus (level 5)
     .target Moon Priestess Amara
+    .maxlevel 13
 step
     .goto Teldrassil,52.21,59.33
     >>Kill |cRXP_ENEMY_Strigid Owl|r. Loot |cRXP_LOOT_Strigid Owl Feather|r (Zenn's Bidding)
     >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Nightsaber Fang|r (Zenn's Bidding)
     >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
-    .complete 488,2
-    .complete 488,1
-    .complete 87288,1
+    .complete -488,2
+    .complete -488,1
+    .complete -87288,1
     .mob Strigid Owl
     .mob Nightsaber
+    .isOnQuest 488,87288
+    .maxlevel 10
+step
+    .goto Teldrassil,51.64,60.23
+    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
+    .complete -87288,1
+    .mob Nightsaber
+    .isOnQuest 87288
+    .xp <11,1
+    .maxlevel 12
 step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
     .accept 2541 >>Accept The Sleeping Druid
     .target Oben Rageclaw
+    .maxlevel 13
 step
     .goto Teldrassil,44.18,59.38
     >>Kill |cRXP_ENEMY_Gnarlpine Shaman|r. Loot |cRXP_LOOT_Shaman Voodoo Charm|r (The Sleeping Druid)
-    .complete 2541,1
+    .complete -2541,1
     .mob Gnarlpine Shaman
+    .isOnQuest 2541
+    .maxlevel 13
 step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
-    .turnin 2541 >>Turn in The Sleeping Druid
+    .turnin -2541,1 >>Turn in The Sleeping Druid
     .target Oben Rageclaw
 step
     .goto Teldrassil,40.46,50.73
     >>Talk to |cRXP_FRIENDLY_Sentinel Shayla Nightbreeze|r
     .accept 490 >>Accept Bounty: Gnarlpine Furbolg (level 5)
     .target Sentinel Shayla Nightbreeze
+    .maxlevel 13
 step
     .goto Teldrassil,46.47,53.42
     >>Kill |cRXP_ENEMY_Gnarlpine Ambusher|r (The Road to Darnassus)
     >>Kill |cRXP_ENEMY_Gnarlpine Defender|r, |cRXP_ENEMY_Gnarlpine Shaman|r or |cRXP_ENEMY_Gnarlpine Augur|r. Loot |cRXP_LOOT_Gnarlpine Fang|r (Bounty: Gnarlpine Furbolg)
-    .complete 487,1
-    .complete 490,1
+    .complete -487,1
+    .complete -490,1
     .mob Gnarlpine Ambusher
     .mob Gnarlpine Defender
     .mob Gnarlpine Shaman
     .mob Gnarlpine Augur
+    .isOnQuest 487,490
+    .maxlevel 13
 step
     .goto Teldrassil,49.71,44.59
     >>Kill |cRXP_ENEMY_Befouled Webwood|r, |cRXP_ENEMY_Webwood Silkspinner|r or |cRXP_ENEMY_Webwood Lurker|r. Loot |cRXP_LOOT_Webwood Spider Silk|r (Zenn's Bidding)
-    .complete 488,3
+    .complete -488,3
     .mob Befouled Webwood
     .mob Webwood Silkspinner
     .mob Webwood Lurker
+    .isOnQuest 488
+    .maxlevel 10
 step
     .goto Teldrassil,51.31,50.19
     >>Kill |cRXP_ENEMY_Lord Melenas|r. Loot |cRXP_LOOT_Melenas' Head|r (Twisted Hatred)
-    .complete 932,1
+    .complete -932,1
     .mob Lord Melenas
+    .isOnQuest 932
+    .maxlevel 13
 step
     .goto Teldrassil,60.35,56.16
     >>Talk to |cRXP_FRIENDLY_Zenn Foulhoof|r
-    .turnin 488 >>Turn in Zenn's Bidding
+    .turnin -488,1 >>Turn in Zenn's Bidding
     .target Zenn Foulhoof
 step
     .goto Teldrassil,56.00,59.52
     >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
     .accept 489 >>Accept Seek Redemption!
     .target Sentinel Kyra Starsong
+    .isQuestTurnedIn 488
+    .maxlevel 12
 step
     .goto Teldrassil,59.04,62.23
     >>Open |cRXP_PICK_Fel Cone|r. Loot |cRXP_LOOT_Fel Cone|r (Seek Redemption!)
-    .complete 489,1
+    .complete -489,1
+    .isOnQuest 489
+    .maxlevel 12
 step
     .goto Teldrassil,60.35,56.16
     >>Talk to |cRXP_FRIENDLY_Zenn Foulhoof|r
-    .turnin 489 >>Turn in Seek Redemption!
+    .turnin -489,1 >>Turn in Seek Redemption!
     .target Zenn Foulhoof
 step
     .goto Teldrassil,55.96,57.27
@@ -355,26 +489,26 @@ step
 step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
-    .turnin 2459 >>Turn in Ferocitas the Dream Eater
-    .turnin 932 >>Turn in Twisted Hatred
+    .turnin -2459,1 >>Turn in Ferocitas the Dream Eater
+    .turnin -932,1 >>Turn in Twisted Hatred
     .target Tallonkai Swiftroot
 step
     .goto Teldrassil,55.51,57.15
     >>Talk to |cRXP_FRIENDLY_Aldia|r
-    .turnin 87288 >>Turn in Soft Saber Pelts
+    .turnin -87288,1 >>Turn in Soft Saber Pelts
     .target Aldia
 step
     .goto Teldrassil,52.91,57.20
     >>Talk to |cRXP_FRIENDLY_Moon Priestess Amara|r
-    .turnin 487 >>Turn in The Road to Darnassus
+    .turnin -487,1 >>Turn in The Road to Darnassus
     .target Moon Priestess Amara
 step
     .goto Teldrassil,40.46,50.73
     >>Talk to |cRXP_FRIENDLY_Sentinel Shayla Nightbreeze|r
-    .turnin 490 >>Turn in Bounty: Gnarlpine Furbolg
+    .turnin -490,1 >>Turn in Bounty: Gnarlpine Furbolg
     .target Sentinel Shayla Nightbreeze
 step
     .goto Darnassus,38.18,21.64
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
-    .turnin 922 >>Turn in Rellian Greenspyre
+    .turnin -922 >>Turn in Rellian Greenspyre
     .target Rellian Greenspyre

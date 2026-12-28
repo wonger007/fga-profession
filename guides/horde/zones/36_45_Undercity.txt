@@ -52,9 +52,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Varimathras|r
     .turnin -550,1 >>Turn in Battle of Hillsbrad if you have it
     .turnin -6522,1 >>Turn in An Unholy Alliance if you have it
+    .target Varimathras
+    .isOnQuest 550,6522
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r
     .accept 1048 >>Accept Into The Scarlet Monastery
     .target Varimathras
     *Into The Scarlet Monastery: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    .maxlevel 52
 step
     .goto Undercity,57.63,93.80
     >>Talk to |cRXP_FRIENDLY_Sharlindra|r
@@ -68,6 +74,7 @@ step
     .accept 3341 >>Accept Bring the End (level 37)
     .target Andrew Brownell
     *Bring the End: done inside Razorfen Downs. Pick it up now, finish it with a group
+    .maxlevel 52
 step
     .goto Undercity,73.06,32.85
     >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r

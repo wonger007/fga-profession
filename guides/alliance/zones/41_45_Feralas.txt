@@ -22,6 +22,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
     .accept 2982 >>Accept The High Wilderness
     .target Angelas Moonbreeze
+    .maxlevel 55
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
@@ -63,6 +64,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
     .accept 2821 >>Accept The Mark of Quality
     .target Pratt McGrubben
+    .maxlevel 57
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
@@ -70,51 +72,67 @@ step
     .target Latronicus Moonspear
     *Only if you have done Against the Hatecrest (2869, in the 39-40 guide)
     .isQuestTurnedIn 2869
+    .maxlevel 56
 step
     .goto Feralas,28.50,70.46
     >>Kill |cRXP_ENEMY_Lord Shalzaru|r. Loot |cRXP_LOOT_Mysterious Relic|r (Against Lord Shalzaru)
-    .complete 2870,1
+    .complete -2870,1
     .mob Lord Shalzaru
     .isOnQuest 2870
+    .maxlevel 56
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
     .accept 2969 >>Accept Freedom for All Creatures
     .target Kindal Moonweaver
+    .maxlevel 58
 step
     .goto Feralas,67.27,46.67
     >>Save at least 6 Sprite Darters from capture (Freedom for All Creatures)
-    .complete 2969,1
+    .complete -2969,1
     .use 12301
+    .isOnQuest 2969
+    .maxlevel 58
 step
     .goto Feralas,65.94,45.65
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
-    .turnin 2969 >>Turn in Freedom for All Creatures
+    .turnin -2969,1 >>Turn in Freedom for All Creatures
     .target Kindal Moonweaver
 step
     .goto Feralas,65.95,45.61
     >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
     .accept 2970 >>Accept Doling Justice
     .target Jer'kai Moonweaver
+    .isQuestTurnedIn 2969
+    .maxlevel 58
 step
     .goto Feralas,67.40,46.47
     >>Kill |cRXP_ENEMY_Grimtotem Raider|r (Doling Justice)
     >>Kill |cRXP_ENEMY_Grimtotem Shaman|r (Doling Justice)
-    .complete 2970,2
-    .complete 2970,3
+    .complete -2970,2
+    .complete -2970,3
     .mob Grimtotem Raider
     .mob Grimtotem Shaman
+    .isOnQuest 2970
+    .maxlevel 58
 step
     .goto Feralas,67.31,39.36
     >>Kill |cRXP_ENEMY_Grimtotem Naturalist|r (Doling Justice)
-    .complete 2970,1
+    .complete -2970,1
     .mob Grimtotem Naturalist
+    .isOnQuest 2970
+    .maxlevel 58
 step
     .goto Feralas,65.95,45.61
     >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
-    .turnin 2970 >>Turn in Doling Justice
+    .turnin -2970,1 >>Turn in Doling Justice
+    .target Jer'kai Moonweaver
+step
+    .goto Feralas,65.95,45.61
+    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
     .accept 2972 >>Accept Doling Justice
     .target Jer'kai Moonweaver
+    .isQuestTurnedIn 2970
 step
     .goto Feralas,73.32,56.31
     >>Click |cRXP_PICK_Large Leather Backpacks|r
@@ -142,11 +160,13 @@ step
     >>Click |cRXP_PICK_Zukk'ash Pod|r
     .accept 4265 >>Accept Freed from the Hive
     .isQuestTurnedIn 4135
+    .maxlevel 57
 step
     .goto Feralas,72.13,63.84
     >>Free Raschal. (Freed from the Hive)
-    .complete 4265,1
+    .complete -4265,1
     .isOnQuest 4265
+    .maxlevel 57
 step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
@@ -156,7 +176,7 @@ step
 step
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
-    .turnin 2972 >>Turn in Doling Justice
+    .turnin -2972 >>Turn in Doling Justice
     .target Tyrande Whisperwind
 step
     .goto Feralas,65.94,45.65
@@ -164,11 +184,14 @@ step
     .accept 3841 >>Accept An Orphan Looking For a Home
     .target Kindal Moonweaver
     *An Orphan Looking For a Home: keep it, you turn it in when you go to Quentin in Thousand Needles
+    .isQuestTurnedIn 2972
 step
     .goto Feralas,60.38,57.09
     >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
-    .complete 2982,3
+    .complete -2982,3
     .mob Gordunni Brute
+    .isOnQuest 2982
+    .maxlevel 55
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
@@ -178,38 +201,53 @@ step
     .collect 8705,1,2766
     .use 8705
     .accept 2766 >>Accept Find OOX-22/FE!
+    .maxlevel 56
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The High Wilderness)
-    .complete 2982,2
+    .complete -2982,2
     .mob Gordunni Shaman
+    .isOnQuest 2982
+    .maxlevel 55
 step
     .goto Feralas,58.93,64.15
     >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The High Wilderness)
-    .complete 2982,1
+    .complete -2982,1
     .mob Gordunni Warlock
+    .isOnQuest 2982
+    .maxlevel 55
 step
     .goto Feralas,52.69,57.24
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
-    .complete 2821,1
+    .complete -2821,1
     .mob Feral Scar Yeti
     .mob Enraged Feral Scar
     .mob Hulking Feral Scar
+    .isOnQuest 2821
+    .maxlevel 57
 step
     .goto Feralas,53.35,55.70
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
-    .turnin 2766 >>Turn in Find OOX-22/FE!
+    .turnin -2766 >>Turn in Find OOX-22/FE!
+    .target Homing Robot OOX-22/FE
+step
+    .goto Feralas,53.35,55.70
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
     .accept 2767 >>Accept Rescue OOX-22/FE!
     .target Homing Robot OOX-22/FE
+    .isQuestTurnedIn 2766
+    .maxlevel 56
 step
     .goto Feralas,45.63,43.39
     >>Escort OOX-22/FE to the dock along the Forgotten Coast (Rescue OOX-22/FE!)
     *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 2767,1
+    .complete -2767,1
+    .isOnQuest 2767
+    .maxlevel 56
 step
     .goto Feralas,31.86,45.13
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
-    .turnin 4265 >>Turn in Freed from the Hive
+    .turnin -4265,1 >>Turn in Freed from the Hive
     .target Ginro Hearthkindle
     .isOnQuest 4265
 step
@@ -221,7 +259,7 @@ step
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
-    .turnin 2870 >>Turn in Against Lord Shalzaru
+    .turnin -2870,1 >>Turn in Against Lord Shalzaru
     .target Latronicus Moonspear
     .isOnQuest 2870
 step
@@ -233,7 +271,7 @@ step
 step
     .goto Feralas,30.28,46.17
     >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
-    .turnin 4266 >>Turn in A Hero's Welcome
+    .turnin -4266 >>Turn in A Hero's Welcome
     .target Shandris Feathermoon
     .isOnQuest 4266
 step
@@ -246,18 +284,18 @@ step
 step
     .goto Feralas,30.08,45.06
     >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r
-    .turnin 2871 >>Turn in Delivering the Relic
+    .turnin -2871 >>Turn in Delivering the Relic
     .target Vestia Moonspear
     .isOnQuest 2871
 step
     .goto Feralas,30.63,42.71
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .turnin 2821 >>Turn in The Mark of Quality
+    .turnin -2821,1 >>Turn in The Mark of Quality
     .target Pratt McGrubben
 step
     .goto Feralas,31.83,45.61
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .turnin 2982 >>Turn in The High Wilderness
+    .turnin -2982,1 >>Turn in The High Wilderness
     .target Angelas Moonbreeze
 step
     .goto Feralas,31.78,45.50
@@ -280,6 +318,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
     .accept 7733 >>Accept Improved Quality
     .target Pratt McGrubben
+    .isQuestTurnedIn 2821
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
@@ -303,10 +342,11 @@ step
 step
     .goto Feralas,54.05,32.51
     >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
-    .complete 7733,1
+    .complete -7733,1
     .mob Rage Scar Yeti
     .mob Elder Rage Scar
     .mob Ferocious Rage Scar
+    .isOnQuest 7733
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
@@ -316,5 +356,5 @@ step
 step
     .goto Feralas,30.63,42.71
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
-    .turnin 7733 >>Turn in Improved Quality
+    .turnin -7733 >>Turn in Improved Quality
     .target Pratt McGrubben

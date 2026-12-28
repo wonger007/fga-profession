@@ -12,55 +12,95 @@ step
     >>Talk to |cRXP_FRIENDLY_Ember Bladewhisper|r
     .accept 95156 >>Accept Stuff 'Em and Stick 'Em
     .target Ember Bladewhisper
+    .maxlevel 46
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
     .accept 94881 >>Accept Curious Trinkets
-    .accept 94879 >>Accept Scraps of Knowledge
     .target Ashe Amberhall
     *Curious Trinkets: needed for quests in Krol'dok Stronghold
+    .maxlevel 47
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94879 >>Accept Scraps of Knowledge
+    .target Ashe Amberhall
     *Scraps of Knowledge: needed for quests in Krol'dok Stronghold
+    .maxlevel 50
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .turnin -94929,1 >>Turn in Deliver the Second Shipment if you have it
     .turnin -95315,1 >>Turn in The Riverglades Report if you have it
     .accept 94613 >>Accept My Kingdom for a Horse
+    .target Demar Brant
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .accept 94877 >>Accept Saving Sunnyglade
     .target Demar Brant
+    .maxlevel 50
 step
     .goto 2548,65.90,81.11
     >>Click |cRXP_PICK_Wanted|r
     .accept 95912 >>Accept WANTED: Blademaster Kaijo (level 38)
+    .maxlevel 52
 step
     .goto 2548,65.59,80.78
     >>Click |cRXP_PICK_WANTED!|r
     .accept 95991 >>Accept WANTED: Ghostmaw (level 38)
+    .maxlevel 52
 step
     .goto 2548,63.39,80.64
     >>Talk to |cRXP_FRIENDLY_Bertrand Ironbrow|r
     .accept 95943 >>Accept Foreman's Plight
     .target Bertrand Ironbrow
+    .maxlevel 47
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .turnin 94613 >>Turn in My Kingdom for a Horse
+    .target Benjy Wheeler
+step
+    .goto 2548,54.89,73.00
+    >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .accept 94614 >>Accept Freshwater Fiends
     .accept 94615 >>Accept Foal Play
     .target Benjy Wheeler
+    .maxlevel 47
 step
     .goto 2548,54.72,75.29
     >>Open |cRXP_PICK_Hay Bale|r. Loot |cRXP_LOOT_Bundle of Hay|r (Stuff 'Em and Stick 'Em)
     >>Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
-    .complete 95156,1
-    .complete 94615,1
+    .complete -95156,1
+    .complete -94615,1
+    .isOnQuest 95156,94615
+    .maxlevel 46
+step
+    .goto 2548,54.55,78.15
+    >>Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
+    .complete -94615,1
+    .isOnQuest 94615
+    .xp <47,1
+    .maxlevel 47
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
-    .turnin 94615 >>Turn in Foal Play
+    .turnin -94615,1 >>Turn in Foal Play
+    .target Benjy Wheeler
+step
+    .goto 2548,54.89,73.00
+    >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .accept 94617 >>Accept Coyote Huntin'
+    .target Benjy Wheeler
+    .isQuestTurnedIn 94615
+    .maxlevel 47
+step
+    .goto 2548,54.89,73.00
+    >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .accept 94618 >>Accept Wheeler's Fleeing Steeds
     .target Benjy Wheeler
+    .isQuestTurnedIn 94615
 step
     .goto 2548,61.64,58.82
     >>Talk to |cRXP_FRIENDLY_Picked Carcass|r
@@ -70,24 +110,34 @@ step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .turnin 95983 >>Turn in A Feast for Buzzards
+    .target Watcher Cornelius
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 94925 >>Accept A Fur Trade
     .accept 94924 >>Accept Hunting the Hunters
     .accept 95984 >>Accept Song of the Strider
     .target Watcher Cornelius
+    .maxlevel 48
 step
     .goto 2548,56.25,55.20
     >>Kill |cRXP_ENEMY_Rog'mar Poacher|r (Hunting the Hunters)
-    .complete 94924,1
+    .complete -94924,1
     .mob Rog'mar Poacher
+    .isOnQuest 94924
+    .maxlevel 48
 step
     .goto 2548,51.16,57.18
     >>Open |cRXP_PICK_Foreman's Crate|r. Loot |cRXP_LOOT_Foreman's Crate|r (Foreman's Plight)
-    .complete 95943,1
+    .complete -95943,1
+    .isOnQuest 95943
+    .maxlevel 47
 step
     .goto 2548,47.31,51.41
     >>Talk to |cRXP_FRIENDLY_Fuzzle|r
     .accept 94961 >>Accept Biting the Hand
     .target Fuzzle
+    .maxlevel 50
 step
     .goto 2548,47.57,48.55
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r until you get |cRXP_LOOT_Field Marshal's Log|r, then use it to start the quest
@@ -97,17 +147,21 @@ step
     .collect 266427,1,94885
     .use 266427
     .accept 94885 >>Accept Field Marshal's Log
+    .maxlevel 50
 step
     .goto 2548,47.70,47.30
     >>You already carry |cRXP_LOOT_Field Marshal's Log|r (Field Marshal's Log)
     *The arrow points to your next stop
-    .complete 94885,1
+    .complete -94885,1
+    .isOnQuest 94885
+    .maxlevel 50
 step
     .goto 2548,47.70,47.30
     >>Talk to |cRXP_FRIENDLY_Apprentice Claire|r
     .accept 95642 >>Accept Abominable Magics
     .accept 95643 >>Accept Indiscriminate Purge
     .target Apprentice Claire
+    .maxlevel 50
 step
     .goto 2548,47.93,47.97
     >>Kill |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
@@ -115,29 +169,40 @@ step
     >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r (Abominable Magics)
     >>Kill |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
     >>Kill |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
-    .complete 94877,1
-    .complete 94961,1
-    .complete 95642,1
-    .complete 95643,1
-    .complete 95643,2
+    .complete -94877,1
+    .complete -94961,1
+    .complete -95642,1
+    .complete -95643,1
+    .complete -95643,2
     .mob Twilight Raider
     .mob Twilight Shadowmancer
     .mob Twilight Neophyte
     .mob Twilight Ritualist
     .mob Empowered Brute
     .mob Twilight Ritual Circle
+    .isOnQuest 94877,94961,95642,95643
+    .maxlevel 50
 step
     .goto 2548,47.37,48.42
     >>Kill |cRXP_ENEMY_Twilight Neophyte|r (Saving Sunnyglade)
-    .complete 94877,3
+    .complete -94877,3
     .mob Twilight Neophyte
+    .isOnQuest 94877
+    .maxlevel 50
 step
     .goto 2548,47.70,47.30
     >>Talk to |cRXP_FRIENDLY_Apprentice Claire|r
-    .turnin 95643 >>Turn in Indiscriminate Purge
-    .turnin 95642 >>Turn in Abominable Magics
+    .turnin -95643,1 >>Turn in Indiscriminate Purge
+    .turnin -95642,1 >>Turn in Abominable Magics
+    .target Apprentice Claire
+step
+    .goto 2548,47.70,47.30
+    >>Talk to |cRXP_FRIENDLY_Apprentice Claire|r
     .accept 95562 >>Accept Cut Off the Heads
     .target Apprentice Claire
+    .isQuestTurnedIn 95642
+    .isQuestTurnedIn 95643
+    .maxlevel 51
 step
     .goto 2548,46.12,49.44
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
@@ -145,60 +210,103 @@ step
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
     >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
-    .complete 94877,2
-    .complete 94881,1
-    .complete 95562,1
-    .complete 95562,2
-    .complete 94879,1
+    .complete -94877,2
+    .complete -94881,1
+    .complete -95562,1
+    .complete -95562,2
+    .complete -94879,1
     .mob Twilight Shadowmancer
     .mob Twilight Neophyte
     .mob Chogg'Zac
+    .isOnQuest 94877,94881,95562,94879
+    .maxlevel 47
+step
+    .goto 2548,46.12,49.44
+    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
+    >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    .complete -94877,2
+    .complete -94879,1
+    .mob Twilight Shadowmancer
+    .isOnQuest 94877,94879
+    .xp <48,1
+    .maxlevel 50
+step
+    .goto 2548,44.85,51.20
+    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
+    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
+    .complete -95562,1
+    .complete -95562,2
+    .mob Chogg'Zac
+    .isOnQuest 95562
+    .xp <48,1
+    .maxlevel 51
 step
     .goto 2548,47.70,47.30
     >>Talk to |cRXP_FRIENDLY_Apprentice Claire|r
-    .turnin 95562 >>Turn in Cut Off the Heads
+    .turnin -95562,1 >>Turn in Cut Off the Heads
+    .target Apprentice Claire
+step
+    .goto 2548,47.70,47.30
+    >>Talk to |cRXP_FRIENDLY_Apprentice Claire|r
     .accept 94884 >>Accept An Unsettling Discovery
     .target Apprentice Claire
+    .isQuestTurnedIn 95562
 step
     .goto 2548,52.79,42.35
     >>Talk to |cRXP_FRIENDLY_Farmer Elbrim|r
     .accept 94829 >>Accept What We Lost
     .target Farmer Elbrim
+    .maxlevel 50
 step
     .goto 2548,48.40,44.10
     >>Go to |cRXP_PICK_Loose Soil|r and do what the quest asks (What We Lost)
-    .complete 94829,1
+    .complete -94829,1
+    .isOnQuest 94829
+    .maxlevel 50
 step
     .goto 2548,52.79,42.35
     >>Talk to |cRXP_FRIENDLY_Farmer Elbrim|r
-    .turnin 94829 >>Turn in What We Lost
+    .turnin -94829,1 >>Turn in What We Lost
+    .target Farmer Elbrim
+step
+    .goto 2548,52.79,42.35
+    >>Talk to |cRXP_FRIENDLY_Farmer Elbrim|r
     .accept 94858 >>Accept All That's Left
     .target Farmer Elbrim
+    .isQuestTurnedIn 94829
+    .maxlevel 50
 step
     .goto 2548,53.03,44.76
     >>Kill |cRXP_ENEMY_Converted Farmer|r. Loot |cRXP_LOOT_Damaged Locket|r (All That's Left)
     >>Open |cRXP_PICK_Discarded Doll|r. Loot |cRXP_LOOT_Discarded Doll|r (All That's Left)
-    .complete 94858,2
-    .complete 94858,1
+    .complete -94858,2
+    .complete -94858,1
     .mob Converted Farmer
+    .isOnQuest 94858
+    .maxlevel 50
 step
     .goto 2548,58.53,42.17
     >>Kill |cRXP_ENEMY_Ghostmaw|r (elite, bring help). Loot |cRXP_LOOT_Ghostmaw's Fang|r (WANTED: Ghostmaw)
     >>Kill |cRXP_ENEMY_Blademaster Kaijo|r (elite, bring help). Loot |cRXP_LOOT_Blademaster's Banner|r (WANTED: Blademaster Kaijo)
-    .complete 95991,1
-    .complete 95912,1
+    .complete -95991,1
+    .complete -95912,1
     .mob Ghostmaw
     .mob Blademaster Kaijo
+    .isOnQuest 95991,95912
+    .maxlevel 52
 step
     .goto 2548,68.15,48.57
     >>Talk to |cRXP_FRIENDLY_Sleebo Fizzlespout|r
     .accept 96063 >>Accept Gaseous Gold
     .target Sleebo Fizzlespout
+    .maxlevel 47
 step
     .goto 2548,66.64,56.63
     >>Kill |cRXP_ENEMY_Roving Tallstrider|r. Loot |cRXP_LOOT_Intact Tallstrider Beak|r (Song of the Strider)
-    .complete 95984,1
+    .complete -95984,1
     .mob Roving Tallstrider
+    .isOnQuest 95984
+    .maxlevel 48
 step
     .goto 2548,72.33,61.86
     >>Click |cRXP_PICK_Painted Hide|r
@@ -218,67 +326,97 @@ step
     >>Click |cRXP_PICK_WANTED!|r
     .accept 95120 >>Accept WANTED: Old Rot-Chum
     .accept 95254 >>Accept WANTED: Trapclaw
+    .maxlevel 52
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 97332
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .accept 95118 >>Accept Saltwater Savages
     .target Wharfmaster Whizzbuzz
+    .maxlevel 51
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
     .turnin 95260 >>Turn in Terrors From the Deep
+    .target Argo Brinewhistle
+step
+    .goto 2548,79.95,52.49
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
     .accept 95261 >>Accept It Takes Guts (level 38)
     .target Argo Brinewhistle
+    .maxlevel 52
 step
     .goto 2548,84.38,51.20
     >>Kill |cRXP_ENEMY_Trapclaw|r. Loot |cRXP_LOOT_Trapclaw's Pincer|r (WANTED: Trapclaw)
-    .complete 95254,1
+    .complete -95254,1
     .mob Trapclaw
+    .isOnQuest 95254
+    .maxlevel 52
 step
     .goto 2548,79.02,54.20
     >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
-    .turnin 95254 >>Turn in WANTED: Trapclaw
+    .turnin -95254,1 >>Turn in WANTED: Trapclaw
+    .target Fimbo Greasemitz
+step
+    .goto 2548,79.02,54.20
+    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
     .accept 95121 >>Accept A Taste of the Sea
     .target Fimbo Greasemitz
+    .maxlevel 50
 step
     .goto 2548,73.72,63.15
     >>Kill |cRXP_ENEMY_Sand Crawler|r. Loot |cRXP_LOOT_Sand Crawler Meat|r (A Taste of the Sea)
     >>Kill |cRXP_ENEMY_Murloc Oracle|r, |cRXP_ENEMY_Murloc Warrior|r or |cRXP_ENEMY_Murloc Tideskimmer|r. Loot |cRXP_LOOT_Saltwater Murloc Eye|r (A Taste of the Sea)
-    .complete 95121,2
-    .complete 95121,1
+    .complete -95121,2
+    .complete -95121,1
     .mob Sand Crawler
     .mob Murloc Oracle
     .mob Murloc Warrior
     .mob Murloc Tideskimmer
+    .isOnQuest 95121
+    .maxlevel 50
 step
     .goto 2548,73.23,67.01
     >>Kill |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
     >>Kill |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
-    .complete 95118,2
-    .complete 95118,1
+    .complete -95118,2
+    .complete -95118,1
     .mob Murloc Oracle
     .mob Murloc Warrior
+    .isOnQuest 95118
+    .maxlevel 51
 step
     .goto 2548,77.22,72.78
     >>Kill |cRXP_ENEMY_Old Rot-Chum|r (elite, bring help). Loot |cRXP_LOOT_Rot-Covered Harpoon|r (WANTED: Old Rot-Chum)
-    .complete 95120,1
+    .complete -95120,1
     .mob Old Rot-Chum
+    .isOnQuest 95120
+    .maxlevel 52
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .turnin 94884 >>Turn in An Unsettling Discovery
-    .turnin 94879 >>Turn in Scraps of Knowledge
-    .turnin 94881 >>Turn in Curious Trinkets
+    .turnin -94884 >>Turn in An Unsettling Discovery
+    .turnin -94879,1 >>Turn in Scraps of Knowledge
+    .turnin -94881,1 >>Turn in Curious Trinkets
     .target Ashe Amberhall
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
-    .turnin 94877 >>Turn in Saving Sunnyglade
-    .turnin 94885 >>Turn in Field Marshal's Log
+    .turnin -94877,1 >>Turn in Saving Sunnyglade
+    .turnin -94885 >>Turn in Field Marshal's Log
     .turnin 95059 >>Turn in Frazzlespark's Crate
+    .target Demar Brant
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .accept 95329 >>Accept Out in the Field
     .target Demar Brant
+    .isQuestTurnedIn 94877
 step
     .goto 2548,64.63,82.89
     >>Talk to |cRXP_FRIENDLY_Cassandra Wheeler|r
@@ -289,173 +427,306 @@ step
     >>Talk to |cRXP_FRIENDLY_Tessa Dawnbright|r
     .accept 95561 >>Accept Apple of My Eye
     .target Tessa Dawnbright
+    .isQuestTurnedIn 94877
+    .maxlevel 47
 step
     .goto 2548,62.80,83.87
     >>Open |cRXP_PICK_Fresh Apple|r. Loot |cRXP_LOOT_Fresh Apple|r (Apple of My Eye)
-    .complete 95561,1
+    .complete -95561,1
+    .isOnQuest 95561
+    .maxlevel 47
 step
     .goto 2548,61.82,83.08
     >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
     .accept 95603 >>Accept Bats in the Belfry
     .target Sister Rowland
+    .maxlevel 47
 step
     .goto 2548,60.77,85.29
     >>Kill |cRXP_ENEMY_Roosting Duskbat|r (Bats in the Belfry)
-    .complete 95603,1
+    .complete -95603,1
     .mob Roosting Duskbat
+    .isOnQuest 95603
+    .maxlevel 47
 step
     .goto 2548,61.82,83.08
     >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
-    .turnin 95603 >>Turn in Bats in the Belfry
+    .turnin -95603,1 >>Turn in Bats in the Belfry
+    .target Sister Rowland
+step
+    .goto 2548,61.82,83.08
+    >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
     .accept 95613 >>Accept Keeping the Light On
     .target Sister Rowland
+    .isQuestTurnedIn 95603
+    .maxlevel 47
 step
     .goto 2548,62.21,85.95
     >>Buy |cRXP_LOOT_Holy Candle|r from |cRXP_FRIENDLY_Marla Bell|r (Keeping the Light On)
-    .complete 95613,1
+    .complete -95613,1
     .target Marla Bell
+    .isOnQuest 95613
+    .maxlevel 47
 step
     .goto 2548,63.53,85.09
     >>Talk to |cRXP_FRIENDLY_Wheatley|r
-    .turnin 95991 >>Turn in WANTED: Ghostmaw
+    .turnin -95991,1 >>Turn in WANTED: Ghostmaw
     .target Wheatley
 step
     .goto 2548,63.84,82.22
     >>Talk to |cRXP_FRIENDLY_Tessa Dawnbright|r
-    .turnin 95561 >>Turn in Apple of My Eye
+    .turnin -95561,1 >>Turn in Apple of My Eye
+    .target Tessa Dawnbright
+step
+    .goto 2548,63.84,82.22
+    >>Talk to |cRXP_FRIENDLY_Tessa Dawnbright|r
     .accept 95913 >>Accept Fit for a Princess
     .target Tessa Dawnbright
+    .isQuestTurnedIn 95561
+    .maxlevel 47
 step
     .goto 2548,66.15,79.62
     >>Talk to |cRXP_FRIENDLY_Ember Bladewhisper|r
-    .turnin 95912 >>Turn in WANTED: Blademaster Kaijo
-    .turnin 95156 >>Turn in Stuff 'Em and Stick 'Em
+    .turnin -95912,1 >>Turn in WANTED: Blademaster Kaijo
+    .turnin -95156,1 >>Turn in Stuff 'Em and Stick 'Em
+    .target Ember Bladewhisper
+step
+    .goto 2548,66.15,79.62
+    >>Talk to |cRXP_FRIENDLY_Ember Bladewhisper|r
     .accept 95184 >>Accept The Sharpest of Blades
     .target Ember Bladewhisper
+    .isQuestTurnedIn 95156
+    .maxlevel 47
 step
     .goto 2548,66.15,79.62
     >>Bring |cRXP_LOOT_Solid Sharpening Stone|r: from the auction house, a vendor or a profession (The Sharpest of Blades)
     *The arrow points to your next stop
-    .complete 95184,1
+    .complete -95184,1
+    .isOnQuest 95184
+    .maxlevel 47
 step
     .goto 2548,66.15,79.62
     >>Talk to |cRXP_FRIENDLY_Ember Bladewhisper|r
-    .turnin 95184 >>Turn in The Sharpest of Blades
+    .turnin -95184,1 >>Turn in The Sharpest of Blades
     .target Ember Bladewhisper
 step
     .goto 2548,65.55,78.97
     >>Talk to |cRXP_FRIENDLY_Brother Lowley|r
     .accept 96081 >>Accept Wound Dressings
     .target Brother Lowley
+    .isQuestTurnedIn 94877
+    .maxlevel 50
 step
     .goto 2548,65.55,78.97
     >>Bring |cRXP_LOOT_Mageweave Cloth|r: from the auction house, a vendor or a profession (Wound Dressings)
     *The arrow points to your next stop
-    .complete 96081,1
+    .complete -96081,1
+    .isOnQuest 96081
+    .maxlevel 50
 step
     .goto 2548,65.55,78.97
     >>Talk to |cRXP_FRIENDLY_Brother Lowley|r
-    .turnin 96081 >>Turn in Wound Dressings
+    .turnin -96081,1 >>Turn in Wound Dressings
+    .target Brother Lowley
+step
+    .goto 2548,65.55,78.97
+    >>Talk to |cRXP_FRIENDLY_Brother Lowley|r
     .accept 96082 >>Accept Doctor's Orderly
     .target Brother Lowley
+    .isQuestTurnedIn 96081
+    .maxlevel 50
 step
     .goto 2548,65.43,79.19
     >>Go to |cRXP_PICK_Wounded Soldier|r and do what the quest asks (Doctor's Orderly)
-    .complete 96082,1
+    .complete -96082,1
     .use 272126
     .target Wounded Soldier
+    .isOnQuest 96082
+    .maxlevel 50
 step
     .goto 2548,65.55,78.97
     >>Talk to |cRXP_FRIENDLY_Brother Lowley|r
-    .turnin 96082 >>Turn in Doctor's Orderly
+    .turnin -96082,1 >>Turn in Doctor's Orderly
+    .target Brother Lowley
+step
+    .goto 2548,65.55,78.97
+    >>Talk to |cRXP_FRIENDLY_Brother Lowley|r
     .accept 96083 >>Accept Clerical Quarantine
     .target Brother Lowley
+    .isQuestTurnedIn 96082
 step
     .goto 2548,63.39,80.64
     >>Talk to |cRXP_FRIENDLY_Bertrand Ironbrow|r
-    .turnin 95943 >>Turn in Foreman's Plight
+    .turnin -95943,1 >>Turn in Foreman's Plight
+    .target Bertrand Ironbrow
+step
+    .goto 2548,63.39,80.64
+    >>Talk to |cRXP_FRIENDLY_Bertrand Ironbrow|r
     .accept 96009 >>Accept High Stakes
     .target Bertrand Ironbrow
+    .isQuestTurnedIn 95943
+    .maxlevel 47
 step
     .goto 2548,61.82,83.08
     >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
-    .turnin 95613 >>Turn in Keeping the Light On
-    .turnin 96083 >>Turn in Clerical Quarantine
+    .turnin -95613,1 >>Turn in Keeping the Light On
+    .turnin -96083 >>Turn in Clerical Quarantine
+    .target Sister Rowland
+step
+    .goto 2548,61.82,83.08
+    >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
     .accept 95615 >>Accept In Memoriam
+    .target Sister Rowland
+    .isQuestTurnedIn 95613
+    .maxlevel 47
+step
+    .goto 2548,61.82,83.08
+    >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
     .accept 96084 >>Accept Something's in the Water
     .target Sister Rowland
+    .isQuestTurnedIn 96083
+    .maxlevel 50
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
-    .turnin 95329 >>Turn in Out in the Field
-    .turnin 95984 >>Turn in Song of the Strider
+    .turnin -95329 >>Turn in Out in the Field
+    .turnin -95984,1 >>Turn in Song of the Strider
+    .target Watcher Cornelius
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 95986 >>Accept King of the Wild Plains
     .target Watcher Cornelius
+    .isQuestTurnedIn 95984
+    .maxlevel 51
 step
     .goto 2548,62.33,58.99
     >>Open |cRXP_PICK_Marsh Gas Vent|r. Loot |cRXP_LOOT_Marsh Gas Vial|r (Gaseous Gold)
     >>Open |cRXP_PICK_Freshwater Spout|r. Loot |cRXP_LOOT_Filled Freshwater Phial|r (Something's in the Water)
-    .complete 96063,1
-    .complete 96084,1
+    .complete -96063,1
+    .complete -96084,1
+    .isOnQuest 96063,96084
+    .maxlevel 47
+step
+    .goto 2548,61.97,56.26
+    >>Open |cRXP_PICK_Freshwater Spout|r. Loot |cRXP_LOOT_Filled Freshwater Phial|r (Something's in the Water)
+    .complete -96084,1
+    .isOnQuest 96084
+    .xp <48,1
+    .maxlevel 50
 step
     .goto 2548,59.41,53.89
     >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
     >>Kill |cRXP_ENEMY_Wildplains Huntress|r or |cRXP_ENEMY_Wildplains Patriarch|r. Loot |cRXP_LOOT_Prized Lion Hide|r (A Fur Trade)
     >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
-    .complete 95986,1
-    .complete 94925,1
-    .complete 95261,1
+    .complete -95986,1
+    .complete -94925,1
+    .complete -95261,1
     .use 271779
     .mob Ombassa
     .mob Wildplains Huntress
     .mob Wildplains Patriarch
     .mob Glade Viper
+    .isOnQuest 95986,94925,95261
+    .maxlevel 48
+step
+    .goto 2548,59.41,53.89
+    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
+    .complete -95986,1
+    .use 271779
+    .mob Ombassa
+    .isOnQuest 95986
+    .xp <49,1
+    .maxlevel 51
+step
+    .goto 2548,58.98,53.58
+    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
+    .complete -95261,1
+    .mob Wildplains Huntress
+    .mob Wildplains Patriarch
+    .mob Glade Viper
+    .isOnQuest 95261
+    .xp <49,1
+    .maxlevel 52
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
-    .turnin 95986 >>Turn in King of the Wild Plains
-    .turnin 94924 >>Turn in Hunting the Hunters
-    .turnin 94925 >>Turn in A Fur Trade
+    .turnin -95986,1 >>Turn in King of the Wild Plains
+    .turnin -94924,1 >>Turn in Hunting the Hunters
+    .turnin -94925,1 >>Turn in A Fur Trade
+    .target Watcher Cornelius
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 94928 >>Accept A Few Furs for Friz
+    .target Watcher Cornelius
+    .isQuestTurnedIn 94925
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 95064 >>Accept Preventative Measures
     .accept 95426 >>Accept Rog'mar Supplies
     .target Watcher Cornelius
+    .isQuestTurnedIn 94924
+    .maxlevel 48
 step
     .goto 2548,53.67,66.27
     >>Talk to |cRXP_FRIENDLY_Lost Horse|r
-    .turnin 94618 >>Turn in Wheeler's Fleeing Steeds
+    .turnin -94618 >>Turn in Wheeler's Fleeing Steeds
+    .target Lost Horse
+step
+    .goto 2548,53.67,66.27
+    >>Talk to |cRXP_FRIENDLY_Lost Horse|r
     .accept 94992 >>Accept Rescue Roundup
     .target Lost Horse
+    .isQuestTurnedIn 94618
+    .maxlevel 47
 step
     .goto 2548,55.08,72.95
     >>Escort the lost horse to Wheeler's Grange (Rescue Roundup)
-    .complete 94992,1
+    .complete -94992,1
+    .isOnQuest 94992
+    .maxlevel 47
 step
     .goto 2548,61.82,83.08
     >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
-    .turnin 96084 >>Turn in Something's in the Water
+    .turnin -96084,1 >>Turn in Something's in the Water
+    .target Sister Rowland
+step
+    .goto 2548,61.82,83.08
+    >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
     .accept 96085 >>Accept Upstream Contamination
     .target Sister Rowland
+    .isQuestTurnedIn 96084
+    .maxlevel 52
 step
     .goto 2548,61.89,83.69
     >>Go to |cRXP_PICK_Burned Memorial Candle|r and do what the quest asks (In Memoriam)
-    .complete 95615,1
+    .complete -95615,1
     .use 269997
+    .isOnQuest 95615
+    .maxlevel 47
 step
     .goto 2548,54.87,84.90
     >>Kill |cRXP_ENEMY_Sootfur|r. Loot |cRXP_LOOT_Sootfur's Pelt|r (Coyote Huntin')
-    .complete 94617,1
+    .complete -94617,1
     .mob Sootfur
+    .isOnQuest 94617
+    .maxlevel 47
 step
     .goto 2548,51.75,82.82
     >>Kill |cRXP_ENEMY_Plains Coyote|r. Loot |cRXP_LOOT_Coyote Pelt|r (Fit for a Princess)
-    .complete 95913,1
+    .complete -95913,1
     .mob Plains Coyote
+    .isOnQuest 95913
+    .maxlevel 47
 step
     .goto 2548,49.99,79.18
     >>Kill |cRXP_ENEMY_Mudfin Oracle|r (Freshwater Fiends)
-    .complete 94614,2
+    .complete -94614,2
     .mob Mudfin Oracle
+    .isOnQuest 94614
+    .maxlevel 47
 step
     .goto 2548,46.10,71.02
     >>Talk to |cRXP_FRIENDLY_Curly|r
@@ -465,9 +736,14 @@ step
     .goto 2548,41.18,62.92
     >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
     .turnin 95330 >>Turn in Love Thy Neighbor
+    .target Halligan Turner
+step
+    .goto 2548,41.18,62.92
+    >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
     .accept 94842 >>Accept Unsavory Plant Food
     .accept 94931 >>Accept Stolen Saws
     .target Halligan Turner
+    .maxlevel 47
 step
     .goto 2548,41.41,64.46
     >>Talk to |cRXP_FRIENDLY_Hurley|r
@@ -478,13 +754,20 @@ step
     .goto 2548,39.57,74.67
     >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
     .accept 94679 >>Accept Snargl's Snout
+    .target Cedric Dalton
+    .maxlevel 50
+step
+    .goto 2548,39.57,74.67
+    >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
     .accept 94678 >>Accept Gnoll Infestation
     .target Cedric Dalton
+    .maxlevel 47
 step
     .goto 2548,43.33,82.68
     >>Talk to |cRXP_FRIENDLY_Robbie Holmsby|r
     .accept 94923 >>Accept Hats Off
     .target Robbie Holmsby
+    .maxlevel 47
 step
     .goto 2548,43.43,82.42
     >>Talk to |cRXP_FRIENDLY_Eleanor Holmsby|r
@@ -493,47 +776,68 @@ step
 step
     .goto 2548,45.32,80.17
     >>Open |cRXP_PICK_Fresh Manure|r. Loot |cRXP_LOOT_Fresh Manure|r (Unsavory Plant Food)
-    .complete 94842,2
+    .complete -94842,2
+    .isOnQuest 94842
+    .maxlevel 47
 step
     .goto 2548,49.27,78.71
     >>Open |cRXP_PICK_Hollow Clam Shell|r. Loot |cRXP_LOOT_Robbie's Hat|r (Hats Off)
     >>Kill |cRXP_ENEMY_Mudfin Warrior|r (Freshwater Fiends)
     >>Kill |cRXP_ENEMY_Mudfin Warrior|r or |cRXP_ENEMY_Mudfin Oracle|r. Loot |cRXP_LOOT_Mudfin Murloc Head|r (Unsavory Plant Food)
-    .complete 94923,1
-    .complete 94614,1
-    .complete 94842,3
+    .complete -94923,1
+    .complete -94614,1
+    .complete -94842,3
     .mob Mudfin Warrior
     .mob Mudfin Oracle
+    .isOnQuest 94923,94614,94842
+    .maxlevel 47
 step
     .goto 2548,46.10,71.02
     >>Talk to |cRXP_FRIENDLY_Curly|r or do what the quest asks there (Helping Hands)
     >>Kill |cRXP_ENEMY_Jumbo Crawfish|r. Loot |cRXP_LOOT_Jumbo Crawfish Shell|r (Unsavory Plant Food)
     .complete 94861,1
-    .complete 94842,1
+    .complete -94842,1
     .mob Jumbo Crawfish
     .target Curly
+    .maxlevel 47
+step
+    .goto 2548,46.10,71.02
+    >>Talk to |cRXP_FRIENDLY_Curly|r or do what the quest asks there (Helping Hands)
+    .complete 94861,1
+    .target Curly
+    .xp <48,1
 step
     .goto 2548,41.18,62.92
     >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
     .turnin 94861 >>Turn in Helping Hands
-    .turnin 94842 >>Turn in Unsavory Plant Food
+    .turnin -94842,1 >>Turn in Unsavory Plant Food
+    .target Halligan Turner
+step
+    .goto 2548,41.18,62.92
+    >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
     .accept 94843 >>Accept From Seed to Sprout
     .target Halligan Turner
+    .isQuestTurnedIn 94842
+    .maxlevel 47
 step
     .goto 2548,38.73,62.50
     >>Open |cRXP_PICK_Bundle of Wood|r. Loot |cRXP_LOOT_Wood Bundle|r (High Stakes)
     >>Go to |cRXP_PICK_Loamy Soil|r and do what the quest asks (From Seed to Sprout)
-    .complete 96009,1
-    .complete 94843,1
+    .complete -96009,1
+    .complete -94843,1
     .use 266161
+    .isOnQuest 96009,94843
+    .maxlevel 47
 step
     .goto 2548,30.02,59.79
     >>Kill |cRXP_ENEMY_Redridge Brute|r (Gnoll Infestation)
     >>Kill |cRXP_ENEMY_Redridge Mystic|r (Gnoll Infestation)
-    .complete 94678,3
-    .complete 94678,1
+    .complete -94678,3
+    .complete -94678,1
     .mob Redridge Brute
     .mob Redridge Mystic
+    .isOnQuest 94678
+    .maxlevel 47
 step
     .goto 2548,23.66,67.82
     >>Talk to |cRXP_FRIENDLY_Scout Bolain|r
@@ -543,117 +847,155 @@ step
     .goto 2548,19.33,70.39
     >>Kill |cRXP_ENEMY_Redridge Trapper|r (Gnoll Infestation)
     >>Open |cRXP_PICK_Stolen Tools|r. Loot |cRXP_LOOT_Saw Blade|r (Stolen Saws)
-    .complete 94678,2
-    .complete 94931,1
+    .complete -94678,2
+    .complete -94931,1
     .mob Redridge Trapper
+    .isOnQuest 94678,94931
+    .maxlevel 47
 step
     .goto 2548,16.00,73.20
     >>Kill |cRXP_ENEMY_Snargl|r (elite, bring help). Loot |cRXP_LOOT_Snargl's Snout|r (Snargl's Snout)
-    .complete 94679,1
+    .complete -94679,1
     .mob Snargl
+    .isOnQuest 94679
+    .maxlevel 50
 step
     .goto 2548,30.21,69.07
     >>Talk to |cRXP_FRIENDLY_Gelinda Coppergleam|r
     .accept 95934 >>Accept Proof of Profit
     .accept 95792 >>Accept Clear 'em Out
     .target Gelinda Coppergleam
+    .maxlevel 52
 step
     .goto 2548,29.99,72.96
     >>Kill |cRXP_ENEMY_Cinderscale Warrior|r (Clear 'em Out)
     >>Kill |cRXP_ENEMY_Cinderscale Whelp|r (Clear 'em Out)
     >>Open |cRXP_PICK_Cubic Draconia|r. Loot |cRXP_LOOT_Cubic Draconia|r (Proof of Profit)
-    .complete 95792,2
-    .complete 95792,1
-    .complete 95934,1
+    .complete -95792,2
+    .complete -95792,1
+    .complete -95934,1
     .mob Cinderscale Warrior
     .mob Cinderscale Whelp
+    .isOnQuest 95792,95934
+    .maxlevel 52
 step
     .goto 2548,30.21,69.07
     >>Talk to |cRXP_FRIENDLY_Gelinda Coppergleam|r
-    .turnin 95792 >>Turn in Clear 'em Out
-    .turnin 95934 >>Turn in Proof of Profit
+    .turnin -95792,1 >>Turn in Clear 'em Out
+    .turnin -95934,1 >>Turn in Proof of Profit
     .target Gelinda Coppergleam
 step
     .goto 2548,39.57,74.67
     >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
-    .turnin 94678 >>Turn in Gnoll Infestation
-    .turnin 94679 >>Turn in Snargl's Snout
+    .turnin -94678,1 >>Turn in Gnoll Infestation
+    .turnin -94679,1 >>Turn in Snargl's Snout
     .turnin 95147 >>Turn in The Lost Scout
     .accept 95148 >>Accept Southern Watch Gnoll Report
     .target Cedric Dalton
 step
     .goto 2548,41.18,62.92
     >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
-    .turnin 94843 >>Turn in From Seed to Sprout
-    .turnin 94931 >>Turn in Stolen Saws
+    .turnin -94843,1 >>Turn in From Seed to Sprout
+    .turnin -94931,1 >>Turn in Stolen Saws
     .target Halligan Turner
 step
     .goto 2548,47.31,51.41
     >>Talk to |cRXP_FRIENDLY_Fuzzle|r
-    .turnin 94961 >>Turn in Biting the Hand
+    .turnin -94961,1 >>Turn in Biting the Hand
+    .target Fuzzle
+step
+    .goto 2548,47.31,51.41
+    >>Talk to |cRXP_FRIENDLY_Fuzzle|r
     .accept 94963 >>Accept Biting the Hand
     .target Fuzzle
+    .isQuestTurnedIn 94961
+    .maxlevel 50
 step
     .goto 2548,41.62,47.73
     >>Help Fuzzle escape Sunnyglade. (Biting the Hand)
-    .complete 94963,1
+    .complete -94963,1
+    .isOnQuest 94963
+    .maxlevel 50
 step
     .goto 2548,41.59,47.73
     >>Click |cRXP_PICK_Fuzzle's Treasure|r
-    .turnin 94963 >>Turn in Biting the Hand
+    .turnin -94963,1 >>Turn in Biting the Hand
 step
     .goto 2548,52.79,42.35
     >>Talk to |cRXP_FRIENDLY_Farmer Elbrim|r
-    .turnin 94858 >>Turn in All That's Left
+    .turnin -94858,1 >>Turn in All That's Left
     .target Farmer Elbrim
 step
     .goto 2548,59.69,37.18
     >>Kill |cRXP_ENEMY_Rog'mar Trainee|r (Preventative Measures)
     >>Open |cRXP_PICK_Rog'mar Supply Crate|r. Loot |cRXP_LOOT_Rog'mar Supply Crate|r (Rog'mar Supplies)
-    .complete 95064,1
-    .complete 95426,1
+    .complete -95064,1
+    .complete -95426,1
     .mob Rog'mar Trainee
+    .isOnQuest 95064,95426
+    .maxlevel 48
 step
     .goto 2548,59.48,30.42
     >>Kill |cRXP_ENEMY_Krek the Noxious|r (elite, bring help) (Upstream Contamination)
     >>Contaminant eliminated (Upstream Contamination)
-    .complete 96085,1
-    .complete 96085,2
+    .complete -96085,1
+    .complete -96085,2
     .mob Krek the Noxious
+    .isOnQuest 96085
+    .maxlevel 52
 step
     .goto 2548,74.78,25.64
     >>Open |cRXP_PICK_Rotflesh Mushroom|r. Loot |cRXP_LOOT_Rotflesh Mushroom|r (It Takes Guts)
-    .complete 95261,2
+    .complete -95261,2
+    .isOnQuest 95261
+    .maxlevel 52
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
-    .turnin 95261 >>Turn in It Takes Guts
+    .turnin -95261,1 >>Turn in It Takes Guts
+    .target Argo Brinewhistle
+step
+    .goto 2548,79.95,52.49
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
     .accept 95267 >>Accept The Monster Surfaces (level 38)
     .target Argo Brinewhistle
+    .isQuestTurnedIn 95261
+    .maxlevel 52
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin 95120 >>Turn in WANTED: Old Rot-Chum
-    .turnin 95118 >>Turn in Saltwater Savages
+    .turnin -95120,1 >>Turn in WANTED: Old Rot-Chum
+    .turnin -95118,1 >>Turn in Saltwater Savages
     .target Wharfmaster Whizzbuzz
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
-    .turnin 95426 >>Turn in Rog'mar Supplies
-    .turnin 95064 >>Turn in Preventative Measures
+    .turnin -95426,1 >>Turn in Rog'mar Supplies
+    .turnin -95064,1 >>Turn in Preventative Measures
+    .target Watcher Cornelius
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 95066 >>Accept The Rog'mar Situation
     .target Watcher Cornelius
+    .isQuestTurnedIn 95064
+    .isQuestTurnedIn 95426
 step
     .goto 2548,63.39,80.64
     >>Talk to |cRXP_FRIENDLY_Bertrand Ironbrow|r
-    .turnin 96009 >>Turn in High Stakes
+    .turnin -96009,1 >>Turn in High Stakes
     .target Bertrand Ironbrow
 step
     .goto 2548,63.84,82.22
     >>Talk to |cRXP_FRIENDLY_Tessa Dawnbright|r
-    .turnin 95913 >>Turn in Fit for a Princess
+    .turnin -95913,1 >>Turn in Fit for a Princess
+    .target Tessa Dawnbright
+step
+    .goto 2548,63.84,82.22
+    >>Talk to |cRXP_FRIENDLY_Tessa Dawnbright|r
     .accept 95961 >>Accept Stepped Out
     .target Tessa Dawnbright
+    .isQuestTurnedIn 95913
 step
     .goto 2548,64.46,82.03
     >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r
@@ -668,144 +1010,180 @@ step
     *Key Ingredients: a quest of Krol'dok Stronghold, done there or close by
     *Only if you have done Krol'dok Moulding (94980)
     .isQuestTurnedIn 94980
+    .maxlevel 51
 step
     .goto 2548,64.46,82.03
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
-    .complete 94981,2
-    .complete 94981,1
+    .complete -94981,2
+    .complete -94981,1
     .isOnQuest 94981
+    .maxlevel 51
 step
     .goto 2548,64.46,82.03
     >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r
-    .turnin 94981 >>Turn in Key Ingredients
+    .turnin -94981,1 >>Turn in Key Ingredients
     .target Alphonse Dumas
     .isOnQuest 94981
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
-    .turnin 95066 >>Turn in The Rog'mar Situation
+    .turnin -95066 >>Turn in The Rog'mar Situation
     .turnin 95148 >>Turn in Southern Watch Gnoll Report
     .target Demar Brant
 step
     .goto 2548,74.42,72.63
     >>Kill |cRXP_ENEMY_Monstrous Threshadon|r. Loot |cRXP_LOOT_Sea Monster's Head|r. You need |cRXP_LOOT_Big Ball o' Bait|r for this, which the quest gives you (The Monster Surfaces)
-    .complete 95267,1
+    .complete -95267,1
     .use 268647
     .mob Monstrous Threshadon
+    .isOnQuest 95267
+    .maxlevel 52
 step
     .goto 2548,78.85,54.23
     >>Talk to |cRXP_FRIENDLY_Gray Dawnbright|r
-    .turnin 95961 >>Turn in Stepped Out
+    .turnin -95961 >>Turn in Stepped Out
     .target Gray Dawnbright
 step
     .goto 2548,78.77,53.98
     >>Talk to |cRXP_FRIENDLY_Innkeeper Zizplink|r
     .accept 95988 >>Accept Goes Down Smooth
     .target Innkeeper Zizplink
+    .isQuestTurnedIn 95961
+    .maxlevel 47
 step
     .goto 2548,78.40,54.98
     >>Get |cRXP_LOOT_Fresh Chum|r from |cRXP_FRIENDLY_Gritta Chumwater|r. You may have to buy it or do something for it (Goes Down Smooth)
-    .complete 95988,2
+    .complete -95988,2
     .target Gritta Chumwater
+    .isOnQuest 95988
+    .maxlevel 47
 step
     .goto 2548,76.80,51.13
     >>Get |cRXP_LOOT_Expired Poison|r from |cRXP_FRIENDLY_Krikshank|r. You may have to buy it or do something for it (Goes Down Smooth)
     >>Get |cRXP_LOOT_Goblin Degreaser|r from |cRXP_FRIENDLY_Kor'gar|r. You may have to buy it or do something for it (Goes Down Smooth)
-    .complete 95988,4
-    .complete 95988,3
+    .complete -95988,4
+    .complete -95988,3
     .target Krikshank
     .target Kor'gar
+    .isOnQuest 95988
+    .maxlevel 47
 step
     .goto 2548,84.39,44.54
     >>Kill |cRXP_ENEMY_Shore Crawler|r. Loot |cRXP_LOOT_Crawler Spittle|r (Goes Down Smooth)
-    .complete 95988,1
+    .complete -95988,1
     .mob Shore Crawler
+    .isOnQuest 95988
+    .maxlevel 47
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
-    .turnin 95267 >>Turn in The Monster Surfaces
+    .turnin -95267,1 >>Turn in The Monster Surfaces
     .target Argo Brinewhistle
 step
     .goto 2548,79.02,54.20
     >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
-    .turnin 95121 >>Turn in A Taste of the Sea
+    .turnin -95121,1 >>Turn in A Taste of the Sea
     .target Fimbo Greasemitz
 step
     .goto 2548,78.77,53.98
     >>Talk to |cRXP_FRIENDLY_Innkeeper Zizplink|r
-    .turnin 95988 >>Turn in Goes Down Smooth
+    .turnin -95988,1 >>Turn in Goes Down Smooth
+    .target Innkeeper Zizplink
+step
+    .goto 2548,78.77,53.98
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Zizplink|r
     .accept 95957 >>Accept Drink Up!
     .target Innkeeper Zizplink
+    .isQuestTurnedIn 95988
 step
     .goto 2548,78.85,54.23
     >>Talk to |cRXP_FRIENDLY_Gray Dawnbright|r
-    .turnin 95957 >>Turn in Drink Up!
+    .turnin -95957 >>Turn in Drink Up!
+    .target Gray Dawnbright
+step
+    .goto 2548,78.85,54.23
+    >>Talk to |cRXP_FRIENDLY_Gray Dawnbright|r
     .accept 95975 >>Accept Her World
     .target Gray Dawnbright
+    .isQuestTurnedIn 95957
+    .maxlevel 51
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
-    .turnin 94928 >>Turn in A Few Furs for Friz
+    .turnin -94928 >>Turn in A Few Furs for Friz
     .target Friz Frazzlespark
 step
     .goto 2548,75.99,52.65
     >>Talk to |cRXP_FRIENDLY_Jasper Geartoggle|r
     .accept 95982 >>Accept Not My Circus
     .target Jasper Geartoggle
+    .maxlevel 47
 step
     .goto 2548,75.99,52.65
     >>Bring |cRXP_LOOT_Briny Seafood Stew|r: from the auction house, a vendor or a profession (Not My Circus)
     *The arrow points to your next stop
-    .complete 95982,1
+    .complete -95982,1
+    .isOnQuest 95982
+    .maxlevel 47
 step
     .goto 2548,75.99,52.65
     >>Talk to |cRXP_FRIENDLY_Jasper Geartoggle|r
-    .turnin 95982 >>Turn in Not My Circus
+    .turnin -95982,1 >>Turn in Not My Circus
     .target Jasper Geartoggle
 step
     .goto 2548,68.15,48.57
     >>Talk to |cRXP_FRIENDLY_Sleebo Fizzlespout|r
-    .turnin 96063 >>Turn in Gaseous Gold
-    .accept 96067 >>Accept Rock 'em and Sock 'em
+    .turnin -96063,1 >>Turn in Gaseous Gold
     .target Sleebo Fizzlespout
-step
-    .goto 2548,68.25,48.68
-    >>Kill |cRXP_ENEMY_G45-B4G|r (Rock 'em and Sock 'em)
-    .complete 96067,1
-    .mob G45-B4G
 step
     .goto 2548,68.15,48.57
     >>Talk to |cRXP_FRIENDLY_Sleebo Fizzlespout|r
-    .turnin 96067 >>Turn in Rock 'em and Sock 'em
+    .accept 96067 >>Accept Rock 'em and Sock 'em
+    .target Sleebo Fizzlespout
+    .isQuestTurnedIn 96063
+    .maxlevel 50
+step
+    .goto 2548,68.25,48.68
+    >>Kill |cRXP_ENEMY_G45-B4G|r (Rock 'em and Sock 'em)
+    .complete -96067,1
+    .mob G45-B4G
+    .isOnQuest 96067
+    .maxlevel 50
+step
+    .goto 2548,68.15,48.57
+    >>Talk to |cRXP_FRIENDLY_Sleebo Fizzlespout|r
+    .turnin -96067,1 >>Turn in Rock 'em and Sock 'em
     .target Sleebo Fizzlespout
 step
     .goto 2548,65.38,53.66
     >>Open |cRXP_PICK_Wildflower|r. Loot |cRXP_LOOT_Wildflower|r (Her World)
-    .complete 95975,1
+    .complete -95975,1
+    .isOnQuest 95975
+    .maxlevel 51
 step
     .goto 2548,63.84,82.22
     >>Talk to |cRXP_FRIENDLY_Tessa Dawnbright|r
-    .turnin 95975 >>Turn in Her World
+    .turnin -95975,1 >>Turn in Her World
     .target Tessa Dawnbright
 step
     .goto 2548,61.82,83.08
     >>Talk to |cRXP_FRIENDLY_Sister Rowland|r
-    .turnin 95615 >>Turn in In Memoriam
-    .turnin 96085 >>Turn in Upstream Contamination
+    .turnin -95615,1 >>Turn in In Memoriam
+    .turnin -96085,1 >>Turn in Upstream Contamination
     .target Sister Rowland
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
-    .turnin 94992 >>Turn in Rescue Roundup
-    .turnin 94614 >>Turn in Freshwater Fiends
-    .turnin 94617 >>Turn in Coyote Huntin'
+    .turnin -94992,1 >>Turn in Rescue Roundup
+    .turnin -94614,1 >>Turn in Freshwater Fiends
+    .turnin -94617,1 >>Turn in Coyote Huntin'
     .target Benjy Wheeler
 step
     .goto 2548,43.33,82.68
     >>Talk to |cRXP_FRIENDLY_Robbie Holmsby|r
-    .turnin 94923 >>Turn in Hats Off
+    .turnin -94923,1 >>Turn in Hats Off
     .target Robbie Holmsby
 step
     .goto 2548,36.38,75.75
@@ -823,75 +1201,100 @@ step
     .collect 271612,1,95935
     .use 271612
     .accept 95935 >>Accept Hail the Dragonslayer
+    .maxlevel 53
 step
     .goto 2548,39.57,74.67
     >>You already carry |cRXP_LOOT_Head of Scaldaron|r (Hail the Dragonslayer)
     *The arrow points to your next stop
-    .complete 95935,1
+    .complete -95935,1
+    .isOnQuest 95935
+    .maxlevel 53
 step
     .goto 2548,39.57,74.67
     >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
-    .turnin 95935 >>Turn in Hail the Dragonslayer
+    .turnin -95935 >>Turn in Hail the Dragonslayer
     .target Cedric Dalton
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 96125 >>Accept In Need of Relief
     .target Watcher Cornelius
+    .isQuestTurnedIn 94924
+    .isQuestTurnedIn 94925
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
     .accept 95219 >>Accept From Port to Port
-    .accept 95288 >>Accept Smuggler's Paradise
     .target Friz Frazzlespark
     *From Port to Port: keep it, you turn it in when you go to Mardrack Greenwell in Feralas
+step
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    .accept 95288 >>Accept Smuggler's Paradise
+    .target Friz Frazzlespark
+    .isQuestTurnedIn 94928
+    .maxlevel 53
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .accept 95119 >>Accept Unfriendly Competition
     .target Wharfmaster Whizzbuzz
+    .maxlevel 53
 step
     .goto 2548,86.36,36.98
     >>Kill |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
     >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
     >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
-    .complete 95119,2
-    .complete 95119,1
-    .complete 95288,1
+    .complete -95119,2
+    .complete -95119,1
+    .complete -95288,1
     .mob Eastsea Musketeer
     .mob Eastsea Buccaneer
+    .isOnQuest 95119,95288
+    .maxlevel 53
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
-    .turnin 95288 >>Turn in Smuggler's Paradise
+    .turnin -95288,1 >>Turn in Smuggler's Paradise
+    .target Friz Frazzlespark
+step
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
     .accept 95293 >>Accept Smuggler's Special
     .target Friz Frazzlespark
+    .isQuestTurnedIn 95288
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin 95119 >>Turn in Unfriendly Competition
+    .turnin -95119,1 >>Turn in Unfriendly Competition
     .target Wharfmaster Whizzbuzz
 step
     .goto 2548,91.26,39.72
     >>Talk to |cRXP_FRIENDLY_Captain Bentcoin|r
-    .turnin 95293 >>Turn in Smuggler's Special
+    .turnin -95293 >>Turn in Smuggler's Special
     .target Captain Bentcoin
 step
     .goto 2548,91.20,39.75
     >>Talk to |cRXP_FRIENDLY_Captain Haynes|r
     .accept 95294 >>Accept Smuggler's Bargain
     .target Captain Haynes
+    .isQuestTurnedIn 95293
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
-    .turnin 95294 >>Turn in Smuggler's Bargain
+    .turnin -95294 >>Turn in Smuggler's Bargain
+    .target Friz Frazzlespark
+step
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
     .accept 95295 >>Accept I Know a Guy
     .accept 95296 >>Accept Shipping and Handling
     .target Friz Frazzlespark
     *I Know a Guy: keep it, you turn it in when you go to Caravaneer Ruzzgot in Stranglethorn Vale
     *Shipping and Handling: keep it, you turn it in when you go to Wharfmaster Steamfizzle in Tanaris
+    .isQuestTurnedIn 95294
 step
     .goto 2548,68.50,12.85
     >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
-    .turnin 96125 >>Turn in In Need of Relief
+    .turnin -96125 >>Turn in In Need of Relief
     .target Dunston Willis

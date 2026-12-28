@@ -29,11 +29,14 @@ step
     .goto Thousand Needles,34.40,40.10
     >>Click |cRXP_PICK_Scrolls|r
     .accept 79947 >>Accept Geomancy: The Stone-Cold Truth
+    .maxlevel 43
 step
     .goto Thousand Needles,34.40,40.10
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Geomancy: The Stone-Cold Truth|r (Geomancy: The Stone-Cold Truth)
     *Geomancy: The Stone-Cold Truth: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 79947,1
+    .complete -79947,1
+    .isOnQuest 79947
+    .maxlevel 43
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -62,6 +65,7 @@ step
     *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
     .isQuestTurnedIn 1104
     .isQuestTurnedIn 1105
+    .maxlevel 43
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
@@ -92,15 +96,16 @@ step
 step
     .goto Stranglethorn Vale,25.00,25.20
     >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
-    .complete 1107,1
+    .complete -1107,1
     .mob Saltscale Warrior
     .mob Saltscale Forager
     .mob Saltscale Hunter
     .isOnQuest 1107
+    .maxlevel 43
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .turnin 1107 >>Turn in Encrusted Tail Fins
+    .turnin -1107,1 >>Turn in Encrusted Tail Fins
     .target Wizzle Brassbolts
     .isOnQuest 1107
 step

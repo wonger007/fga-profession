@@ -25,6 +25,7 @@ step
     .target First Mate Fitzsimmons
     *Only if you have done The Third Fleet (288, in the 21-25 guide)
     .isQuestTurnedIn 288
+    .maxlevel 36
 step
     .goto Wetlands,10.85,55.90
     >>Talk to |cRXP_FRIENDLY_Harlo Barnaby|r
@@ -36,25 +37,29 @@ step
     +The Cursed Crew: part 3 done
     .mob First Mate Snellig
     .isOnQuest 289
+    .maxlevel 36
 step
     .goto Wetlands,14.07,24.90
     >>Kill |cRXP_ENEMY_Cursed Marine|r (The Cursed Crew)
     +The Cursed Crew: part 2 done
     .mob Cursed Marine
     .isOnQuest 289
+    .maxlevel 36
 step
     .goto Wetlands,13.99,30.18
     >>Kill |cRXP_ENEMY_Cursed Sailor|r (The Cursed Crew)
-    .complete 289,1
-    .complete 289,2
-    .complete 289,3
+    .complete -289,1
+    .complete -289,2
+    .complete -289,3
     .mob Cursed Sailor
     .isOnQuest 289
+    .maxlevel 36
 step
     .goto Wetlands,7.92,55.80
     >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
     .accept 98208 >>Accept Bloom of the Heavens
     .target Sylessa Duskwhisper
+    .maxlevel 36
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r
@@ -73,7 +78,7 @@ step
 step
     .goto Wetlands,10.90,59.64
     >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
-    .turnin 289 >>Turn in The Cursed Crew
+    .turnin -289,1 >>Turn in The Cursed Crew
     .target First Mate Fitzsimmons
     .isOnQuest 289
 step
@@ -82,6 +87,7 @@ step
     .accept 290 >>Accept Lifting the Curse
     .target First Mate Fitzsimmons
     .isQuestTurnedIn 289
+    .maxlevel 37
 step
     .goto Wetlands,10.58,60.59
     >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
@@ -98,7 +104,9 @@ step
 step
     .goto Wetlands,12.15,63.79
     >>Open |cRXP_PICK_Nord'el|r. Loot |cRXP_LOOT_Nord'el|r (Bloom of the Heavens)
-    .complete 98208,1
+    .complete -98208,1
+    .isOnQuest 98208
+    .maxlevel 36
 step
     .goto Wetlands,12.11,64.19
     >>Click |cRXP_PICK_Waterlogged Chest|r
@@ -109,12 +117,14 @@ step
     >>Click |cRXP_PICK_Waterlogged Chest|r
     .accept 324 >>Accept The Lost Ingots
     .isQuestTurnedIn 321
+    .maxlevel 36
 step
     .goto Wetlands,10.22,66.31
     >>Kill |cRXP_ENEMY_Bluegill Raider|r. Loot |cRXP_LOOT_Lightforge Ingot|r (The Lost Ingots)
-    .complete 324,1
+    .complete -324,1
     .mob Bluegill Raider
     .isOnQuest 324
+    .maxlevel 36
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -128,6 +138,7 @@ step
     .target Prospector Whelgar
     *Only if you have done Uncovering the Past (299, in the 21-25 guide)
     .isQuestTurnedIn 299
+    .maxlevel 38
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -144,17 +155,19 @@ step
     .target Ormer Ironbraid
     *Only if you have done Ormer's Revenge (295, in the 21-25 guide)
     .isQuestTurnedIn 295
+    .maxlevel 36
 step
     .goto Wetlands,34.36,50.06
     >>Kill |cRXP_ENEMY_Goaz Warder|r (elite, bring help). Loot |cRXP_LOOT_Titanic Keystone|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Understanding Our Present)
-    .complete 98216,1
+    .complete -98216,1
     .use 279996
     .mob Goaz Warder
     .isOnQuest 98216
+    .maxlevel 38
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
-    .turnin 98216 >>Turn in Understanding Our Present
+    .turnin -98216,1 >>Turn in Understanding Our Present
     .target Prospector Whelgar
     .isOnQuest 98216
 step
@@ -163,6 +176,7 @@ step
     .accept 98310 >>Accept Gleaning Our Future
     .target Prospector Whelgar
     .isQuestTurnedIn 98216
+    .maxlevel 40
 step
     .goto Wetlands,47.46,47.01
     >>Click |cRXP_PICK_Dragonmaw Catapult|r
@@ -173,11 +187,13 @@ step
     >>Click |cRXP_PICK_Dragonmaw Catapult|r
     .accept 474 >>Accept Defeat Nek'rosh
     .isQuestTurnedIn 465
+    .maxlevel 40
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .accept 98246 >>Accept Trying Times
     .target Howin Kindfeather
+    .maxlevel 36
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
@@ -189,6 +205,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .accept 98245 >>Accept Razormaw Needling
     .target Howin Kindfeather
+    .maxlevel 36
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -197,6 +214,7 @@ step
     *Horrors in the Highland: a quest of Excavation Site: Wetlands, done there or close by
     *Only if you have done Blisters on the Land (275, in the 21-25 guide)
     .isQuestTurnedIn 275
+    .maxlevel 38
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
@@ -204,12 +222,14 @@ step
     .target Rethiel the Greenwarden
     *Only if you have done Blisters on the Land (275, in the 21-25 guide)
     .isQuestTurnedIn 275
+    .maxlevel 37
 step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
     .accept 303 >>Accept The Dark Iron War
     .target Motley Garmason
     *The Dark Iron War: needed for quests in The Stockade
+    .maxlevel 37
 step
     .goto Wetlands,49.80,18.26
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
@@ -225,13 +245,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Ashlan Stonesmirk|r
     .accept 88756 >>Accept Bring Back a Bang
     .target Ashlan Stonesmirk
+    .maxlevel 38
 step
     .goto Wetlands,50.44,17.19
     >>Kill |cRXP_ENEMY_Modr|r (elite, bring help). Loot |cRXP_LOOT_Heart of Modr|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
-    .complete 98310,2
+    .complete -98310,2
     .use 280394
     .mob Modr
     .isOnQuest 98310
+    .maxlevel 40
 step
     .goto Wetlands,51.28,7.95
     >>Click |cRXP_PICK_Ebenezer Rustlocke's Corpse|r
@@ -245,27 +267,36 @@ step
 step
     .goto Wetlands,37.60,20.11
     >>Open |cRXP_PICK_Razormaw Egg|r or |cRXP_PICK_Razormaw Eggs|r. Loot |cRXP_LOOT_Perfect Razormaw Egg|r (Trying Times)
-    .complete 98246,1
+    .complete -98246,1
+    .isOnQuest 98246
+    .maxlevel 36
 step
     .goto Wetlands,46.69,18.63
     >>Kill |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
     >>Kill |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
     >>Kill |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
     >>Kill |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
-    .complete 303,4
-    .complete 303,2
-    .complete 303,3
-    .complete 303,1
+    .complete -303,4
+    .complete -303,2
+    .complete -303,3
+    .complete -303,1
     .mob Dark Iron Demolitionist
     .mob Dark Iron Tunneler
     .mob Dark Iron Saboteur
     .mob Dark Iron Dwarf
+    .isOnQuest 303
+    .maxlevel 37
 step
     .goto Wetlands,49.90,18.24
     >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
     .turnin 632 >>Turn in The Thandol Span
+    .target Rhag Garmason
+step
+    .goto Wetlands,49.90,18.24
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
     .accept 633 >>Accept The Thandol Span
     .target Rhag Garmason
+    .maxlevel 38
 step
     .goto Wetlands,49.85,18.09
     >>Talk to |cRXP_FRIENDLY_Roggo Harlbarrow|r
@@ -274,92 +305,121 @@ step
 step
     .goto Arathi Highlands,48.79,88.05
     >>Go to |cRXP_PICK_Cache of Explosives|r and do what the quest asks (The Thandol Span)
-    .complete 633,1
+    .complete -633,1
+    .isOnQuest 633
+    .maxlevel 38
 step
     .goto Wetlands,60.21,23.57
     >>Kill |cRXP_ENEMY_Neru|r (elite, bring help). Loot |cRXP_LOOT_Heart of Neru|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
-    .complete 98310,4
+    .complete -98310,4
     .use 280394
     .mob Neru
     .isOnQuest 98310
+    .maxlevel 40
 step
     .goto Wetlands,61.89,26.05
     >>Open |cRXP_PICK_Stolen Explosives|r. Loot |cRXP_LOOT_Stolen Explosives|r (Bring Back a Bang)
-    .complete 88756,1
+    .complete -88756,1
+    .isOnQuest 88756
+    .maxlevel 38
 step
     .goto Wetlands,69.59,29.00
     >>Kill |cRXP_ENEMY_Carnage|r (elite, bring help). Loot |cRXP_LOOT_Carnage's Head|r (Carnage)
-    .complete 98283,2
+    .complete -98283,2
     .mob Carnage
     .isOnQuest 98283
+    .maxlevel 37
 step
     .goto Wetlands,68.68,31.29
     >>Kill |cRXP_ENEMY_Highland Razormaw|r or |cRXP_ENEMY_Elder Razormaw|r. Loot |cRXP_LOOT_Razormaw Incisor|r (Razormaw Needling)
-    .complete 98245,1
+    .complete -98245,1
     .mob Highland Razormaw
     .mob Elder Razormaw
+    .isOnQuest 98245
+    .maxlevel 36
 step
     .goto Wetlands,59.85,36.32
     >>Kill |cRXP_ENEMY_Maddened Rotclaw|r. Loot |cRXP_LOOT_Malignant Rotclaw Flesh|r (Carnage)
-    .complete 98283,1
+    .complete -98283,1
     .mob Maddened Rotclaw
     .isOnQuest 98283
+    .maxlevel 37
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
-    .turnin 98245 >>Turn in Razormaw Needling
-    .turnin 98246 >>Turn in Trying Times
+    .turnin -98245,1 >>Turn in Razormaw Needling
+    .turnin -98246,1 >>Turn in Trying Times
+    .target Howin Kindfeather
+step
+    .goto Wetlands,49.36,42.13
+    >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .accept 98291 >>Accept Death to the Dragonmaw
     .target Howin Kindfeather
+    .isQuestTurnedIn 98245
+    .isQuestTurnedIn 98246
+    .maxlevel 37
 step
     .goto Wetlands,58.84,45.16
     >>Click |cRXP_PICK_Dragonmaw Armaments|r
     .accept 98293 >>Accept Forced Disarmament
+    .maxlevel 37
 step
     .goto Wetlands,60.17,44.96
     >>Kill |cRXP_ENEMY_Dragonmaw Soulbinder|r (elite, bring help) (Death to the Dragonmaw)
-    .complete 98291,2
+    .complete -98291,2
     .mob Dragonmaw Soulbinder
+    .isOnQuest 98291
+    .maxlevel 37
 step
     .goto Wetlands,63.09,45.76
     >>Kill |cRXP_ENEMY_Dragonmaw Reclaimer|r (elite, bring help) (Death to the Dragonmaw)
-    .complete 98291,1
+    .complete -98291,1
     .mob Dragonmaw Reclaimer
+    .isOnQuest 98291
+    .maxlevel 37
 step
     .goto Wetlands,65.89,46.74
     >>Kill |cRXP_ENEMY_Dragonmaw Infiltrator|r (elite, bring help) (Death to the Dragonmaw)
-    .complete 98291,3
+    .complete -98291,3
     .mob Dragonmaw Infiltrator
+    .isOnQuest 98291
+    .maxlevel 37
 step
     .goto Wetlands,71.44,47.35
     >>Open |cRXP_PICK_Dragonmaw Armaments|r. Loot |cRXP_LOOT_Dragonmaw Armaments|r (Forced Disarmament)
-    .complete 98293,1
+    .complete -98293,1
+    .isOnQuest 98293
+    .maxlevel 37
 step
     .goto Wetlands,76.55,46.82
     >>Kill |cRXP_ENEMY_Ados|r (elite, bring help). Loot |cRXP_LOOT_Heart of Ados|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
-    .complete 98310,1
+    .complete -98310,1
     .use 280394
     .mob Ados
     .isOnQuest 98310
+    .maxlevel 40
 step
     .goto Wetlands,65.96,71.43
     >>Kill |cRXP_ENEMY_Golm|r (elite, bring help). Loot |cRXP_LOOT_Heart of Golm|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
-    .complete 98310,3
+    .complete -98310,3
     .use 280394
     .mob Golm
     .isOnQuest 98310
+    .maxlevel 40
 step
     .goto Wetlands,49.20,60.54
     >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
-    .complete 95646,1
+    .complete -95646,1
     .mob Highland Horror
     .isOnQuest 95646
+    .maxlevel 38
 step
     .goto Wetlands,53.51,54.67
     >>Kill |cRXP_ENEMY_Chieftain Nek'rosh|r (elite, bring help). Loot |cRXP_LOOT_Nek'rosh's Head|r (Defeat Nek'rosh)
-    .complete 474,1
+    .complete -474,1
     .mob Chieftain Nek'rosh
     .isOnQuest 474
+    .maxlevel 40
 step
     .goto Wetlands,53.49,54.53
     >>Click |cRXP_PICK_Tattered Spellbook|r
@@ -369,44 +429,56 @@ step
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .turnin 95646 >>Turn in Horrors in the Highland
+    .turnin -95646,1 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
     .isOnQuest 95646
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .turnin 98283 >>Turn in Carnage
+    .turnin -98283,1 >>Turn in Carnage
     .target Rethiel the Greenwarden
     .isOnQuest 98283
 step
     .goto Wetlands,50.05,18.17
     >>Talk to |cRXP_FRIENDLY_Ashlan Stonesmirk|r
-    .turnin 88756 >>Turn in Bring Back a Bang
+    .turnin -88756,1 >>Turn in Bring Back a Bang
     .target Ashlan Stonesmirk
 step
     .goto Wetlands,49.90,18.24
     >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
-    .turnin 633 >>Turn in The Thandol Span
+    .turnin -633,1 >>Turn in The Thandol Span
+    .target Rhag Garmason
+step
+    .goto Wetlands,49.90,18.24
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
     .accept 634 >>Accept Plea to the Alliance (level 28)
     .target Rhag Garmason
     *Plea to the Alliance: keep it, you turn it in when you go to Captain Nials in Arathi Highlands
+    .isQuestTurnedIn 633
 step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
-    .turnin 303 >>Turn in The Dark Iron War
+    .turnin -303,1 >>Turn in The Dark Iron War
+    .target Motley Garmason
+step
+    .goto Wetlands,49.67,18.23
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
     .accept 378 >>Accept The Fury Runs Deep
     .target Motley Garmason
     *The Fury Runs Deep: done inside The Stockade. Pick it up now, finish it with a group
+    .isQuestTurnedIn 303
+    .maxlevel 34
 step
     .goto Wetlands,15.45,23.61
     >>Kill |cRXP_ENEMY_Captain Halyndor|r. Loot |cRXP_LOOT_Intrepid Strongbox Key|r (Lifting the Curse)
-    .complete 290,1
+    .complete -290,1
     .mob Captain Halyndor
     .isOnQuest 290
+    .maxlevel 37
 step
     .goto Wetlands,14.38,24.04
     >>Click |cRXP_PICK_Intrepid's Locked Strongbox|r
-    .turnin 290 >>Turn in Lifting the Curse
+    .turnin -290,1 >>Turn in Lifting the Curse
     .isOnQuest 290
 step
     .goto Wetlands,14.38,24.04
@@ -416,10 +488,15 @@ step
 step
     .goto Wetlands,7.92,55.80
     >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
-    .turnin 98208 >>Turn in Bloom of the Heavens
+    .turnin -98208,1 >>Turn in Bloom of the Heavens
+    .target Sylessa Duskwhisper
+step
+    .goto Wetlands,7.92,55.80
+    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
     .accept 98209 >>Accept Bloom of the Heavens
     .target Sylessa Duskwhisper
     *Bloom of the Heavens: keep it, you turn it in when you go to Thundris Windweaver in Darkshore
+    .isQuestTurnedIn 98208
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
@@ -429,7 +506,7 @@ step
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
-    .turnin 474 >>Turn in Defeat Nek'rosh
+    .turnin -474,1 >>Turn in Defeat Nek'rosh
     .target Captain Stoutfist
     .isOnQuest 474
 step
@@ -441,12 +518,12 @@ step
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
-    .turnin 98293 >>Turn in Forced Disarmament
+    .turnin -98293,1 >>Turn in Forced Disarmament
     .target Captain Stoutfist
 step
     .goto Wetlands,10.58,60.59
     >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
-    .turnin 324 >>Turn in The Lost Ingots
+    .turnin -324,1 >>Turn in The Lost Ingots
     .target Glorin Steelbrow
     .isOnQuest 324
 step
@@ -459,7 +536,7 @@ step
 step
     .goto Wetlands,10.58,60.59
     >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
-    .turnin 292 >>Turn in The Eye of Paleth
+    .turnin -292 >>Turn in The Eye of Paleth
     .target Glorin Steelbrow
     .isOnQuest 292
 step
@@ -481,19 +558,20 @@ step
 step
     .goto Wetlands,33.26,51.51
     >>Kill |cRXP_ENEMY_Sarltooth|r. Loot |cRXP_LOOT_Sarltooth's Talon|r (Ormer's Revenge)
-    .complete 296,1
+    .complete -296,1
     .mob Sarltooth
     .isOnQuest 296
+    .maxlevel 36
 step
     .goto Wetlands,38.18,50.89
     >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
-    .turnin 296 >>Turn in Ormer's Revenge
+    .turnin -296,1 >>Turn in Ormer's Revenge
     .target Ormer Ironbraid
     .isOnQuest 296
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
-    .turnin 98310 >>Turn in Gleaning Our Future
+    .turnin -98310,1 >>Turn in Gleaning Our Future
     .target Prospector Whelgar
     .isOnQuest 98310
 step
@@ -506,12 +584,12 @@ step
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
-    .turnin 98291 >>Turn in Death to the Dragonmaw
+    .turnin -98291,1 >>Turn in Death to the Dragonmaw
     .target Howin Kindfeather
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
-    .turnin 98230 >>Turn in This Land Was Their Land
+    .turnin -98230 >>Turn in This Land Was Their Land
     .target Howin Kindfeather
     .isOnQuest 98230
 step
@@ -523,33 +601,45 @@ step
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .accept 98297 >>Accept Stopping the Cycle
     .target Howin Kindfeather
+    .isQuestTurnedIn 98291
+    .maxlevel 42
 step
     .goto Wetlands,49.80,18.26
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
     .accept 304 >>Accept A Grim Task
     .target Longbraid the Grim
+    .maxlevel 42
 step
     .goto Wetlands,62.49,28.42
     >>Kill |cRXP_ENEMY_Balgaras the Foul|r (elite, bring help). Loot |cRXP_LOOT_Ear of Balgaras|r (A Grim Task)
-    .complete 304,1
+    .complete -304,1
     .mob Balgaras the Foul
+    .isOnQuest 304
+    .maxlevel 42
 step
     .goto Wetlands,76.08,45.44
     >>Kill |cRXP_ENEMY_Subdued Dragonspawn|r (elite, bring help) (Stopping the Cycle)
-    .complete 98297,1
+    .complete -98297,1
     .mob Subdued Dragonspawn
+    .isOnQuest 98297
+    .maxlevel 42
 step
     .goto Wetlands,49.80,18.26
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
-    .turnin 304 >>Turn in A Grim Task
+    .turnin -304,1 >>Turn in A Grim Task
     .target Longbraid the Grim
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
-    .turnin 98297 >>Turn in Stopping the Cycle
+    .turnin -98297,1 >>Turn in Stopping the Cycle
+    .target Howin Kindfeather
+step
+    .goto Wetlands,49.36,42.13
+    >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .accept 98300 >>Accept Word to Ironforge
     .target Howin Kindfeather
     *Word to Ironforge: keep it, you turn it in when you go to King Magni Bronzebeard in Ironforge
+    .isQuestTurnedIn 98297
 step
     .goto Wetlands,10.80,60.40
     >>Talk to |cRXP_FRIENDLY_Vincent Hyal|r

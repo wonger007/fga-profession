@@ -43,6 +43,7 @@ step
     .accept 3636 >>Accept Bring the Light
     .target Archbishop Benedictus
     *Bring the Light: done inside Razorfen Downs. Pick it up now, finish it with a group
+    .maxlevel 52
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r

@@ -24,19 +24,21 @@ step
     .target Mountaineer Gravelgaw
     *Only if you have done In Defense of the King's Lands (224, in the 8-10 guide)
     .isQuestTurnedIn 224
+    .maxlevel 21
 step
     .goto Loch Modan,34.63,84.87
     >>Kill |cRXP_ENEMY_Stonesplinter Seer|r (In Defense of the King's Lands)
     >>Kill |cRXP_ENEMY_Stonesplinter Skullthumper|r (In Defense of the King's Lands)
-    .complete 237,2
-    .complete 237,1
+    .complete -237,2
+    .complete -237,1
     .mob Stonesplinter Seer
     .mob Stonesplinter Skullthumper
     .isOnQuest 237
+    .maxlevel 21
 step
     .goto Loch Modan,23.54,76.40
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r
-    .turnin 237 >>Turn in In Defense of the King's Lands
+    .turnin -237,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Gravelgaw
     .isOnQuest 237
 step
@@ -45,36 +47,41 @@ step
     .accept 263 >>Accept In Defense of the King's Lands
     .target Mountaineer Wallbang
     .isQuestTurnedIn 237
+    .maxlevel 21
 step
     .goto Loch Modan,31.77,86.26
     >>Talk to |cRXP_FRIENDLY_Mountaineer Ylva|r
     .accept 86585 >>Accept Banner of the Fallen
     .target Mountaineer Ylva
+    .maxlevel 23
 step
     .goto Loch Modan,31.81,86.48
     >>Go to |cRXP_PICK_Headsplitter|r and do what the quest asks (Banner of the Fallen)
-    .complete 86585,1
+    .complete -86585,1
     .use 253247
     .target Headsplitter
+    .isOnQuest 86585
+    .maxlevel 23
 step
     .goto Loch Modan,36.10,92.53
     >>Kill |cRXP_ENEMY_Stonesplinter Shaman|r (In Defense of the King's Lands)
     >>Kill |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
-    .complete 263,1
-    .complete 263,2
+    .complete -263,1
+    .complete -263,2
     .mob Stonesplinter Shaman
     .mob Stonesplinter Bonesnapper
     .isOnQuest 263
+    .maxlevel 21
 step
     .goto Loch Modan,23.47,74.51
     >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r
-    .turnin 263 >>Turn in In Defense of the King's Lands
+    .turnin -263,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Wallbang
     .isOnQuest 263
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
-    .turnin 86585 >>Turn in Banner of the Fallen
+    .turnin -86585,1 >>Turn in Banner of the Fallen
     .target Captain Rugelfuss
 step
     .goto Loch Modan,23.23,73.68
@@ -83,22 +90,25 @@ step
     .target Captain Rugelfuss
     *Only if you have done The Trogg Threat (267, in the 8-10 guide)
     .isQuestTurnedIn 267
+    .isQuestTurnedIn 263
+    .maxlevel 23
 step
     .goto Loch Modan,34.64,90.55
     >>Kill |cRXP_ENEMY_Brawler|r (In Defense of the King's Lands)
     >>Kill |cRXP_ENEMY_Gnasher|r (In Defense of the King's Lands)
     >>Kill |cRXP_ENEMY_Grawmug|r (In Defense of the King's Lands)
-    .complete 217,3
-    .complete 217,2
-    .complete 217,1
+    .complete -217,3
+    .complete -217,2
+    .complete -217,1
     .mob Brawler
     .mob Gnasher
     .mob Grawmug
     .isOnQuest 217
+    .maxlevel 23
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
-    .turnin 217 >>Turn in In Defense of the King's Lands
+    .turnin -217,1 >>Turn in In Defense of the King's Lands
     .target Captain Rugelfuss
     .isOnQuest 217
 step
@@ -119,12 +129,18 @@ step
     .target Jern Hornhelm
     *Only if you have done Powder to Ironband (302, starts in Ironforge)
     .isQuestTurnedIn 302
+    .maxlevel 21
 step
     .goto Loch Modan,64.90,66.66
     >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
     .turnin 436 >>Turn in Ironband's Excavation
+    .target Magmar Fellhew
+step
+    .goto Loch Modan,64.90,66.66
+    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
     .accept 297 >>Accept Gathering Idols (level 13)
     .target Magmar Fellhew
+    .maxlevel 24
 step
     .goto Loch Modan,68.69,62.43
     >>Open |cRXP_PICK_Excavation Tools|r until you get |cRXP_LOOT_Excavation Tools|r, then use it to start the quest
@@ -141,98 +157,140 @@ step
     >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
     .accept 257 >>Accept A Hunter's Boast
     .target Daryl the Youngling
+    .maxlevel 22
 step
     .goto Loch Modan,75.79,70.46
     >>Kill |cRXP_ENEMY_Mountain Buzzard|r (A Hunter's Boast)
-    .complete 257,1
+    .complete -257,1
     .mob Mountain Buzzard
+    .isOnQuest 257
+    .maxlevel 22
 step
     .goto Loch Modan,83.47,65.46
     >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
-    .turnin 257 >>Turn in A Hunter's Boast
+    .turnin -257,1 >>Turn in A Hunter's Boast
+    .target Daryl the Youngling
+step
+    .goto Loch Modan,83.47,65.46
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
     .accept 258 >>Accept A Hunter's Challenge
     .target Daryl the Youngling
+    .isQuestTurnedIn 257
+    .maxlevel 23
 step
     .goto Loch Modan,81.76,61.66
     >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
     .accept 385 >>Accept Crocolisk Hunting
+    .target Marek Ironheart
+    .maxlevel 21
+step
+    .goto Loch Modan,81.76,61.66
+    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
     .accept 86758 >>Accept Twisting the Knife
     .target Marek Ironheart
+    .maxlevel 22
 step
     .goto Loch Modan,63.56,47.92
     >>Talk to |cRXP_FRIENDLY_Bingles Blastenheimer|r
     .turnin -2039,1 >>Turn in Find Bingles if you have it
+    .target Bingles Blastenheimer
+    .isOnQuest 2039
+step
+    .goto Loch Modan,63.56,47.92
+    >>Talk to |cRXP_FRIENDLY_Bingles Blastenheimer|r
     .accept 2038 >>Accept Bingles' Missing Supplies
     .target Bingles Blastenheimer
+    .maxlevel 21
 step
     .goto Loch Modan,64.94,38.83
     >>Kill |cRXP_ENEMY_Elder Mountain Boar|r (A Hunter's Challenge)
-    .complete 258,1
+    .complete -258,1
     .mob Elder Mountain Boar
+    .isOnQuest 258
+    .maxlevel 23
 step
     .goto Loch Modan,54.21,26.60
     >>Open |cRXP_PICK_Bingles's Blastencapper|r. Loot |cRXP_LOOT_Bingles' Blastencapper|r (Bingles' Missing Supplies)
     >>Open |cRXP_PICK_Bingles's Toolbucket|r. Loot |cRXP_LOOT_Bingles' Hammer|r (Bingles' Missing Supplies)
-    .complete 2038,4
-    .complete 2038,3
+    .complete -2038,4
+    .complete -2038,3
+    .isOnQuest 2038
+    .maxlevel 21
 step
     .goto Loch Modan,48.38,20.51
     >>Open |cRXP_PICK_Bingles's Toolbucket|r. Loot |cRXP_LOOT_Bingles' Screwdriver|r (Bingles' Missing Supplies)
-    .complete 2038,2
+    .complete -2038,2
+    .isOnQuest 2038
+    .maxlevel 21
 step
     .goto Loch Modan,48.73,30.09
     >>Open |cRXP_PICK_Bingles's Toolbucket|r. Loot |cRXP_LOOT_Bingles' Wrench|r (Bingles' Missing Supplies)
-    .complete 2038,1
+    .complete -2038,1
+    .isOnQuest 2038
+    .maxlevel 21
 step
     .goto Loch Modan,61.93,44.39
     >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
     >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot |cRXP_LOOT_Crocolisk Meat|r (Crocolisk Hunting)
     >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot |cRXP_LOOT_Crocolisk Skin|r (Crocolisk Hunting)
-    .complete 86758,1
-    .complete 385,1
-    .complete 385,2
+    .complete -86758,1
+    .complete -385,1
+    .complete -385,2
     .mob Daggerfang
     .mob Loch Crocolisk
     .mob Large Loch Crocolisk
+    .isOnQuest 86758,385
+    .maxlevel 21
+step
+    .goto Loch Modan,61.93,44.39
+    >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
+    .complete -86758,1
+    .mob Daggerfang
+    .isOnQuest 86758
+    .xp <22,1
+    .maxlevel 22
 step
     .goto Loch Modan,63.56,47.92
     >>Talk to |cRXP_FRIENDLY_Bingles Blastenheimer|r
-    .turnin 2038 >>Turn in Bingles' Missing Supplies
+    .turnin -2038,1 >>Turn in Bingles' Missing Supplies
     .target Bingles Blastenheimer
 step
     .goto Loch Modan,81.76,61.66
     >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
-    .turnin 385 >>Turn in Crocolisk Hunting
-    .turnin 86758 >>Turn in Twisting the Knife
+    .turnin -385,1 >>Turn in Crocolisk Hunting
+    .turnin -86758,1 >>Turn in Twisting the Knife
     .target Marek Ironheart
 step
     .goto Loch Modan,83.47,65.46
     >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
-    .turnin 258 >>Turn in A Hunter's Challenge
+    .turnin -258,1 >>Turn in A Hunter's Challenge
     .target Daryl the Youngling
 step
     .goto Loch Modan,70.63,64.78
     >>Kill |cRXP_ENEMY_Stonesplinter Digger|r, |cRXP_ENEMY_Stonesplinter Geomancer|r or |cRXP_ENEMY_Berserk Trogg|r. Loot |cRXP_LOOT_Carved Stone Idol|r (Gathering Idols)
-    .complete 297,1
+    .complete -297,1
     .mob Stonesplinter Digger
     .mob Stonesplinter Geomancer
     .mob Berserk Trogg
+    .isOnQuest 297
+    .maxlevel 24
 step
     .goto Loch Modan,64.90,66.66
     >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
-    .turnin 297 >>Turn in Gathering Idols
+    .turnin -297,1 >>Turn in Gathering Idols
     .target Magmar Fellhew
 step
     .goto Loch Modan,52.19,69.32
     >>Go to |cRXP_PICK_Miran|r or |cRXP_PICK_Huldar|r and do what the quest asks (Resupplying the Excavation)
-    .complete 273,1
+    .complete -273,1
     .target Miran
     .target Huldar
     .isOnQuest 273
+    .maxlevel 21
 step
     .goto Loch Modan,52.19,69.32
     >>Talk to |cRXP_FRIENDLY_Huldar|r
-    .turnin 273 >>Turn in Resupplying the Excavation
+    .turnin -273,1 >>Turn in Resupplying the Excavation
     .target Huldar
     .isOnQuest 273
 step
@@ -244,7 +302,7 @@ step
 step
     .goto Loch Modan,52.21,69.43
     >>Talk to |cRXP_FRIENDLY_Miran|r
-    .turnin 454 >>Turn in After the Ambush
+    .turnin -454 >>Turn in After the Ambush
     .target Miran
     .isOnQuest 454
 step
@@ -253,11 +311,13 @@ step
     .accept 309 >>Accept Protecting the Shipment
     .target Miran
     .isQuestTurnedIn 454
+    .maxlevel 21
 step
     .goto Loch Modan,65.12,65.77
     >>Escort Miran to the excavation site (Protecting the Shipment)
-    .complete 309,1
+    .complete -309,1
     .isOnQuest 309
+    .maxlevel 21
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
@@ -267,7 +327,7 @@ step
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
-    .turnin 309 >>Turn in Protecting the Shipment
+    .turnin -309,1 >>Turn in Protecting the Shipment
     .target Prospector Ironband
     .isOnQuest 309
 step
@@ -282,16 +342,23 @@ step
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
     .turnin 1339 >>Turn in Mountaineer Stormpike's Task
     .turnin -353,1 >>Turn in Stormpike's Delivery if you have it
-    .accept 307 >>Accept Filthy Paws
     .accept 1338 >>Accept Stormpike's Order
     .target Mountaineer Stormpike
     *Stormpike's Order: keep it, you turn it in when you go to Furen Longbeard in Stormwind City
 step
+    .goto Loch Modan,24.76,18.40
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
+    .accept 307 >>Accept Filthy Paws
+    .target Mountaineer Stormpike
+    .maxlevel 21
+step
     .goto Loch Modan,35.30,24.38
     >>Open |cRXP_PICK_Miners' League Crates|r. Loot |cRXP_LOOT_Miners' Gear|r (Filthy Paws)
-    .complete 307,1
+    .complete -307,1
+    .isOnQuest 307
+    .maxlevel 21
 step
     .goto Loch Modan,24.76,18.40
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
-    .turnin 307 >>Turn in Filthy Paws
+    .turnin -307,1 >>Turn in Filthy Paws
     .target Mountaineer Stormpike

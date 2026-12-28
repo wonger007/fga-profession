@@ -34,6 +34,7 @@ step
     .accept 2988 >>Accept Witherbark Cages
     .target Gryphon Master Talonaxe
     *Witherbark Cages: needed for quests in Zul'Farrak
+    .maxlevel 56
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
@@ -52,6 +53,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
     .accept 2880 >>Accept Troll Necklace Bounty
     .target Fraggar Thundermantle
+    .maxlevel 56
 step
     .goto The Hinterlands,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
@@ -65,54 +67,67 @@ step
     .target Rhapsody Shindigger
     *Rhapsody's Kalimdor Kocktail: needed for quests in The Temple of Atal'Hakkar
     .isQuestTurnedIn 1451
+    .maxlevel 53
 step
     .goto The Hinterlands,23.28,58.81
     >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
     >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete 2988,1
-    .complete 2988,2
+    .complete -2988,1
+    .complete -2988,2
+    .isOnQuest 2988
+    .maxlevel 56
 step
     .goto Feralas,57.79,57.94
     >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,3
+    .complete -1452,3
     .mob Groddoc Ape
     .isOnQuest 1452
+    .maxlevel 53
 step
     .goto Feralas,69.78,60.97
     >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,2
+    .complete -1452,2
     .mob Grizzled Ironfur Bear
     .isOnQuest 1452
+    .maxlevel 53
 step
     .goto Tanaris,44.38,40.05
     >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,1
+    .complete -1452,1
     .mob Fire Roc
     .isOnQuest 1452
+    .maxlevel 53
 step
     .goto The Hinterlands,46.28,66.93
     >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
-    .complete 2880,1
+    .complete -2880,1
     .mob Vilebranch Soothsayer
     .mob Vilebranch Axe Thrower
     .mob Vilebranch Scalper
+    .isOnQuest 2880
+    .maxlevel 56
 step
     .goto The Hinterlands,36.00,72.80
     >>Click |cRXP_PICK_Book|r
     .accept 81954 >>Accept Venomous Journeys
+    .maxlevel 56
 step
     .goto The Hinterlands,36.00,72.80
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Venomous Journeys|r (Venomous Journeys)
     *Venomous Journeys: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81954,1
+    .complete -81954,1
+    .isOnQuest 81954
+    .maxlevel 56
 step
     .goto The Hinterlands,31.99,57.31
     >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete 2988,3
+    .complete -2988,3
+    .isOnQuest 2988
+    .maxlevel 56
 step
     .goto The Hinterlands,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1452 >>Turn in Rhapsody's Kalimdor Kocktail
+    .turnin -1452,1 >>Turn in Rhapsody's Kalimdor Kocktail
     .target Rhapsody Shindigger
     .isOnQuest 1452
 step
@@ -126,12 +141,12 @@ step
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
-    .turnin 2880 >>Turn in Troll Necklace Bounty
+    .turnin -2880,1 >>Turn in Troll Necklace Bounty
     .target Fraggar Thundermantle
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 2988 >>Turn in Witherbark Cages
+    .turnin -2988,1 >>Turn in Witherbark Cages
     .target Gryphon Master Talonaxe
 step
     .goto The Hinterlands,9.75,44.47
@@ -141,9 +156,15 @@ step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
+    .target Gryphon Master Talonaxe
+    .isOnQuest 2993
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .accept 2989 >>Accept The Altar of Zul
     .target Gryphon Master Talonaxe
     *The Altar of Zul: needed for quests in Zul'Farrak
+    .isQuestTurnedIn 2988
 step
     .goto The Hinterlands,14.40,42.60
     >>Talk to |cRXP_FRIENDLY_Farseer Maret Firetend|r
@@ -162,6 +183,7 @@ step
     .target Agnar Beastamer
     *Only if you have done The Newest Member of the Family (3843, starts in Thousand Needles)
     .isQuestTurnedIn 3843
+    .maxlevel 58
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
@@ -206,13 +228,15 @@ step
 step
     .goto The Hinterlands,69.22,53.89
     >>Kill |cRXP_ENEMY_Silvermane Stalker|r. Loot |cRXP_LOOT_Silvermane Stalker Flank|r (Food for Baby)
-    .complete 4297,1
+    .complete -4297,1
     .mob Silvermane Stalker
     .isOnQuest 4297
+    .maxlevel 58
 step
     .goto The Hinterlands,48.98,68.66
     >>Search the Altar of Zul (The Altar of Zul)
-    .complete 2989,1
+    .complete -2989,1
+    .isOnQuest 2989
 step
     .goto The Hinterlands,47.58,65.41
     >>Open |cRXP_PICK_Vilebranch Totem|r. Loot |cRXP_LOOT_Vilebranch Totem|r (Repurposed Totems)
@@ -225,7 +249,7 @@ step
 step
     .goto The Hinterlands,14.16,43.62
     >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r
-    .turnin 4297 >>Turn in Food for Baby
+    .turnin -4297,1 >>Turn in Food for Baby
     .target Agnar Beastamer
     .isOnQuest 4297
 step
@@ -237,7 +261,7 @@ step
 step
     .goto The Hinterlands,14.16,43.62
     >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r
-    .turnin 4298 >>Turn in Becoming a Parent
+    .turnin -4298 >>Turn in Becoming a Parent
     .target Agnar Beastamer
     .isOnQuest 4298
 step
@@ -248,8 +272,13 @@ step
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 2989 >>Turn in The Altar of Zul
+    .turnin -2989 >>Turn in The Altar of Zul
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .accept 2990 >>Accept Thadius Grimshade
     .target Gryphon Master Talonaxe
     *Thadius Grimshade: keep it, you turn it in when you go to Thadius Grimshade in Blasted Lands
     *Thadius Grimshade: needed for quests in Zul'Farrak
+    .isQuestTurnedIn 2989

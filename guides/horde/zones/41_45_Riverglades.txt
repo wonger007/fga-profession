@@ -19,6 +19,7 @@ step
     *Break Their Chains: needed for quests in Krol'dok Stronghold
     *Only if you have done The Wayward Warrior (94744, in the 36-40 guide)
     .isQuestTurnedIn 94744
+    .maxlevel 55
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
@@ -27,6 +28,7 @@ step
     *Carving a Path: needed for quests in Krol'dok Stronghold
     *Only if you have done The Wayward Warrior (94744, in the 36-40 guide)
     .isQuestTurnedIn 94744
+    .maxlevel 55
 step
     .goto 2548,27.32,36.98
     >>Talk to |cRXP_FRIENDLY_Crag'rog|r
@@ -34,34 +36,37 @@ step
     .target Crag'rog
     *Only if you have done Rise Up! (95432, in the 36-40 guide)
     .isQuestTurnedIn 95432
+    .maxlevel 57
 step
     .goto 2548,27.82,43.37
     >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks (Break Their Chains)
-    .complete 94748,1
+    .complete -94748,1
     .target Rog'mar Scout
     .isOnQuest 94748
+    .maxlevel 55
 step
     .goto 2548,27.54,43.70
     >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
     >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
-    .complete 94745,2
-    .complete 94745,3
-    .complete 94745,1
+    .complete -94745,2
+    .complete -94745,3
+    .complete -94745,1
     .mob Twilight Corrupter
     .mob Twilight Champion
     .mob Twilight Fanatic
     .isOnQuest 94745
+    .maxlevel 55
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94748 >>Turn in Break Their Chains
+    .turnin -94748,1 >>Turn in Break Their Chains
     .target Da'grosh
     .isOnQuest 94748
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94745 >>Turn in Carving a Path
+    .turnin -94745,1 >>Turn in Carving a Path
     .target Da'grosh
     .isOnQuest 94745
 step
@@ -71,22 +76,26 @@ step
     .target Da'grosh
     *Bring Me His Head: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 94745
+    .isQuestTurnedIn 94748
+    .maxlevel 57
 step
     .goto 2548,29.95,41.61
     >>Kill |cRXP_ENEMY_Executioner Morg|r (elite, bring help). Loot |cRXP_LOOT_Executioner's Mace|r (Death to the Executioner)
-    .complete 95433,1
+    .complete -95433,1
     .mob Executioner Morg
     .isOnQuest 95433
+    .maxlevel 57
 step
     .goto 2548,25.95,44.24
     >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
-    .complete 94768,1
+    .complete -94768,1
     .mob Overlord Kilgar
     .isOnQuest 94768
+    .maxlevel 57
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94768 >>Turn in Bring Me His Head
+    .turnin -94768,1 >>Turn in Bring Me His Head
     .target Da'grosh
     .isOnQuest 94768
 step
@@ -96,6 +105,7 @@ step
     .target Da'grosh
     *A Token of Vengeance: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
     .isQuestTurnedIn 94768
+    .maxlevel 52
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
@@ -110,15 +120,16 @@ step
     .collect 263930,1,93971
     .use 263930
     .accept 93971 >>Accept Farholde Scouting Report
+    .maxlevel 56
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
-    .turnin 93971 >>Turn in Farholde Scouting Report
+    .turnin -93971 >>Turn in Farholde Scouting Report
     .target Krom'rosh
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
-    .turnin 95278 >>Turn in It Is Time, Brother...
+    .turnin -95278 >>Turn in It Is Time, Brother...
     .target Krom'rosh
     .isOnQuest 95278
 step
@@ -128,6 +139,7 @@ step
     .target Krom'rosh
     *Eye of Mugg: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
     .isQuestTurnedIn 95278
+    .maxlevel 56
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r
@@ -135,6 +147,7 @@ step
     .target Tran'gul
     *Tome of Twilight: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
     .isQuestTurnedIn 95278
+    .maxlevel 55
 step
     .goto 2548,65.59,21.32
     >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
@@ -142,16 +155,18 @@ step
     .target Jezap Jinglesprocket
     *Only if you have done A Treat for a Friend (94737, in the 36-40 guide)
     .isQuestTurnedIn 94737
+    .maxlevel 55
 step
     .goto 2548,65.39,19.74
     >>Kill |cRXP_ENEMY_Snufflesnout|r (elite, bring help) (Bloodmaster's Ring)
-    .complete 94965,1
+    .complete -94965,1
     .mob Snufflesnout
     .isOnQuest 94965
+    .maxlevel 55
 step
     .goto 2548,65.59,21.32
     >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
-    .turnin 94965 >>Turn in Bloodmaster's Ring
+    .turnin -94965,1 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isOnQuest 94965
 step
@@ -160,22 +175,24 @@ step
     .accept 95063 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94965
+    .maxlevel 56
 step
     .goto 2548,65.56,21.47
     >>Kill |cRXP_ENEMY_Chub'chob|r (elite, bring help) (Bloodmaster's Ring)
-    .complete 95063,1
+    .complete -95063,1
     .mob Chub'chob
     .isOnQuest 95063
+    .maxlevel 56
 step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r
-    .turnin 95063 >>Turn in Bloodmaster's Ring
+    .turnin -95063,1 >>Turn in Bloodmaster's Ring
     .target Clugfist
     .isOnQuest 95063
 step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r
-    .turnin 95433 >>Turn in Death to the Executioner
+    .turnin -95433,1 >>Turn in Death to the Executioner
     .target Clugfist
     .isOnQuest 95433
 step
@@ -185,6 +202,7 @@ step
     .target Wharfmaster Whizzbuzz
     *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
     .isQuestTurnedIn 95119
+    .maxlevel 55
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
@@ -192,30 +210,33 @@ step
     .target Wharfmaster Whizzbuzz
     *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
     .isQuestTurnedIn 95119
+    .maxlevel 55
 step
     .goto 2548,78.74,35.67
     >>Kill |cRXP_ENEMY_Eastsea Bombardier|r (Unchecked Expansion)
     >>Kill |cRXP_ENEMY_Eastsea Raider|r (Unchecked Expansion)
-    .complete 95122,2
-    .complete 95122,1
+    .complete -95122,2
+    .complete -95122,1
     .mob Eastsea Bombardier
     .mob Eastsea Raider
     .isOnQuest 95122
+    .maxlevel 55
 step
     .goto 2548,78.24,34.79
     >>Open |cRXP_PICK_Powder Keg|r. Loot |cRXP_LOOT_Eastsea Powder Keg|r (A Blast Ye Scurvy Dogs!)
-    .complete 95123,1
+    .complete -95123,1
     .isOnQuest 95123
+    .maxlevel 55
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin 95122 >>Turn in Unchecked Expansion
+    .turnin -95122,1 >>Turn in Unchecked Expansion
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95122
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin 95123 >>Turn in A Blast Ye Scurvy Dogs!
+    .turnin -95123,1 >>Turn in A Blast Ye Scurvy Dogs!
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95123
 step
@@ -224,51 +245,58 @@ step
     .accept 95124 >>Accept Admiral Lamora
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
+    .maxlevel 56
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .accept 95165 >>Accept See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
+    .maxlevel 55
 step
     .goto 2548,90.87,39.35
     >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
-    .complete 95165,3
+    .complete -95165,3
     .use 268505
     .isOnQuest 95165
+    .maxlevel 55
 step
     .goto 2548,90.60,30.32
     >>Kill |cRXP_ENEMY_Admiral Lamora|r (Admiral Lamora)
     +Admiral Lamora: part 1 done
     .mob Admiral Lamora
     .isOnQuest 95124
+    .maxlevel 56
 step
     .goto 2548,90.63,29.45
     >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
-    .complete 95165,2
+    .complete -95165,2
     .use 268505
     .isOnQuest 95165
+    .maxlevel 55
 step
     .goto 2548,90.54,29.20
     >>Open |cRXP_PICK_Admiral's Treasure Chest|r. Loot |cRXP_LOOT_Lamora's Loot|r (Admiral Lamora)
-    .complete 95124,1
-    .complete 95124,2
+    .complete -95124,1
+    .complete -95124,2
     .isOnQuest 95124
+    .maxlevel 56
 step
     .goto 2548,88.27,25.77
     >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
-    .complete 95165,1
+    .complete -95165,1
     .use 268505
     .isOnQuest 95165
+    .maxlevel 55
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin 95165 >>Turn in See Ya, Scallywags!
+    .turnin -95165,1 >>Turn in See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95165
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin 95124 >>Turn in Admiral Lamora
+    .turnin -95124,1 >>Turn in Admiral Lamora
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95124

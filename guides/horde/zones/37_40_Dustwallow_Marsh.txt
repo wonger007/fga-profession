@@ -23,91 +23,114 @@ step
     .accept 1261 >>Accept Marg Speaks
     *Only if you have done The Troll Witchdoctor (1240, in the 32-35 guide)
     .isQuestTurnedIn 1240
+    .maxlevel 50
 step
     .goto Dustwallow Marsh,36.29,31.41
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
     .accept 1166 >>Accept Overlord Mok'Morokk's Concern (level 38)
     .target Overlord Mok'Morokk
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,36.40,30.85
     >>Talk to |cRXP_FRIENDLY_Krak|r
     .accept 98192 >>Accept Skin Careful, Skin Sharp (level 38)
     .target Krak
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,37.37,31.39
     >>Talk to |cRXP_FRIENDLY_Tharg|r
     .accept 1168 >>Accept Army of the Black Dragon (level 38)
     .target Tharg
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
     .accept 1169 >>Accept Identifying the Brood (level 38)
     .target Draz'Zilb
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,34.16,69.01
     >>Kill |cRXP_ENEMY_Bloodfen Razormaw|r or |cRXP_ENEMY_Bloodfen Lashtail|r. Loot |cRXP_LOOT_Intact Raptor Hide|r (Skin Careful, Skin Sharp)
-    .complete 98192,1
+    .complete -98192,1
     .mob Bloodfen Razormaw
     .mob Bloodfen Lashtail
+    .isOnQuest 98192
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,36.64,69.57
     >>Open |cRXP_PICK_Mok'Morokk's Strongbox|r. Loot |cRXP_LOOT_Mok'Morokk's Strongbox|r (Overlord Mok'Morokk's Concern)
     >>Kill |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
-    .complete 1166,3
-    .complete 1168,3
+    .complete -1166,3
+    .complete -1168,3
     .mob Firemane Scalebane
+    .isOnQuest 1166,1168
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,38.66,65.57
     >>Open |cRXP_PICK_Mok'Morokk's Grog|r. Loot |cRXP_LOOT_Mok'Morokk's Grog|r (Overlord Mok'Morokk's Concern)
-    .complete 1166,2
+    .complete -1166,2
+    .isOnQuest 1166
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,40.60,66.00
     >>Kill |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
-    .complete 1168,1
+    .complete -1168,1
     .mob Firemane Scout
+    .isOnQuest 1168
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,43.80,66.20
     >>Kill |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
     >>Open |cRXP_PICK_Mok'Morokk's Snuff|r. Loot |cRXP_LOOT_Mok'Morokk's Snuff|r (Overlord Mok'Morokk's Concern)
-    .complete 1168,2
-    .complete 1166,1
+    .complete -1168,2
+    .complete -1166,1
     .mob Firemane Ash Tail
+    .isOnQuest 1168,1166
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,44.40,78.40
     >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Heart|r (Identifying the Brood)
     >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Tongue|r (Identifying the Brood)
-    .complete 1169,2
-    .complete 1169,1
+    .complete -1169,2
+    .complete -1169,1
     .mob Searing Hatchling
     .mob Searing Whelp
+    .isOnQuest 1169
+    .maxlevel 53
 step
     .goto Dustwallow Marsh,56.60,62.60
     >>Kill |cRXP_ENEMY_Muckshell Razorclaw|r, |cRXP_ENEMY_Muckshell Scrabbler|r or |cRXP_ENEMY_Muckshell Pincer|r. Loot |cRXP_LOOT_Jeweled Pendant|r (Marg Speaks)
-    .complete 1261,1
+    .complete -1261,1
     .mob Muckshell Razorclaw
     .mob Muckshell Scrabbler
     .mob Muckshell Pincer
     .isOnQuest 1261
+    .maxlevel 50
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
-    .turnin 1169 >>Turn in Identifying the Brood
+    .turnin -1169,1 >>Turn in Identifying the Brood
+    .target Draz'Zilb
+step
+    .goto Dustwallow Marsh,37.15,33.09
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
     .accept 1170 >>Accept The Brood of Onyxia (level 38)
     .target Draz'Zilb
+    .isQuestTurnedIn 1169
 step
     .goto Dustwallow Marsh,37.37,31.39
     >>Talk to |cRXP_FRIENDLY_Tharg|r
-    .turnin 1168 >>Turn in Army of the Black Dragon
+    .turnin -1168,1 >>Turn in Army of the Black Dragon
     .target Tharg
 step
     .goto Dustwallow Marsh,36.40,30.85
     >>Talk to |cRXP_FRIENDLY_Krak|r
-    .turnin 98192 >>Turn in Skin Careful, Skin Sharp
+    .turnin -98192,1 >>Turn in Skin Careful, Skin Sharp
     .target Krak
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1261 >>Turn in Marg Speaks
+    .turnin -1261,1 >>Turn in Marg Speaks
     .target Nazeer Bloodpike
     .isOnQuest 1261
 step
@@ -120,12 +143,17 @@ step
 step
     .goto Dustwallow Marsh,36.29,31.41
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
-    .turnin 1166 >>Turn in Overlord Mok'Morokk's Concern
-    .turnin 1170 >>Turn in The Brood of Onyxia
+    .turnin -1166,1 >>Turn in Overlord Mok'Morokk's Concern
+    .turnin -1170 >>Turn in The Brood of Onyxia
+    .target Overlord Mok'Morokk
+step
+    .goto Dustwallow Marsh,36.29,31.41
+    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
     .accept 1171 >>Accept The Brood of Onyxia (level 38)
     .target Overlord Mok'Morokk
+    .isQuestTurnedIn 1170
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
-    .turnin 1171 >>Turn in The Brood of Onyxia
+    .turnin -1171 >>Turn in The Brood of Onyxia
     .target Draz'Zilb

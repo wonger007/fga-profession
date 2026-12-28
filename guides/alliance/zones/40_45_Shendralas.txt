@@ -12,10 +12,13 @@ step
     >>Click |cRXP_PICK_Shen'dralar Pylon|r
     .accept 92914 >>Accept Strange Pylons
     *Strange Pylons: needed for quests in Maraudon
+    .maxlevel 53
 step
     .goto 2652,43.68,34.74
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 1 done
+    .isOnQuest 92914
+    .maxlevel 53
 step
     .goto 2652,46.80,32.22
     >>Kill |cRXP_ENEMY_Magram Necromancer|r until you get |cRXP_LOOT_Tattered Journal|r, then use it to start the quest
@@ -23,11 +26,14 @@ step
     .collect 260347,1,93644
     .use 260347
     .accept 93644 >>Accept Tattered Journal
+    .maxlevel 56
 step
     .goto 2652,67.55,26.25
     >>You already carry |cRXP_LOOT_Tattered Journal|r (Tattered Journal)
     *The arrow points to your next stop
-    .complete 93644,1
+    .complete -93644,1
+    .isOnQuest 93644
+    .maxlevel 56
 step
     .goto 2652,67.55,26.25
     >>Kill |cRXP_ENEMY_Corpsefeeder|r (elite, bring help) until you get |cRXP_LOOT_Corpsefeeder's Carapace|r, then use it to start the quest
@@ -35,48 +41,73 @@ step
     .collect 259893,1,93574
     .use 259893
     .accept 93574 >>Accept Corpsefeeder's Carapace
+    .maxlevel 56
 step
     .goto 2652,73.62,23.07
     >>You already carry |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
     *The arrow points to your next stop
-    .complete 93574,1
+    .complete -93574,1
+    .isOnQuest 93574
+    .maxlevel 56
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 2 done
+    .isOnQuest 92914
+    .maxlevel 53
 step
     .goto 2652,47.38,77.31
     >>Temple pylon found (Strange Pylons)
-    .complete 92914,1
-    .complete 92914,2
-    .complete 92914,3
+    .complete -92914,1
+    .complete -92914,2
+    .complete -92914,3
+    .isOnQuest 92914
+    .maxlevel 53
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 93644 >>Turn in Tattered Journal
-    .turnin 92914 >>Turn in Strange Pylons
+    .turnin -93644 >>Turn in Tattered Journal
+    .turnin -92914,1 >>Turn in Strange Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96010 >>Accept Fragments of the Pylons
     .target Mordent Evenshade
     *Fragments of the Pylons: needed for quests in Maraudon
+    .isQuestTurnedIn 92914
+    .maxlevel 51
 step
     .goto Desolace,68.07,79.04
     >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
-    .complete 96010,1
+    .complete -96010,1
+    .isOnQuest 96010
+    .maxlevel 51
 step
     .goto Desolace,36.38,85.69
     >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
-    .complete 96010,2
+    .complete -96010,2
+    .isOnQuest 96010
+    .maxlevel 51
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 96010 >>Turn in Fragments of the Pylons
+    .turnin -96010,1 >>Turn in Fragments of the Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96018 >>Accept Powering the Pylons
     .target Mordent Evenshade
     *Powering the Pylons: needed for quests in Maraudon
+    .isQuestTurnedIn 96010
+    .maxlevel 53
 step
     .goto 2652,46.03,78.06
     >>Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
     +Powering the Pylons: part 1 done
+    .isOnQuest 96018
+    .maxlevel 53
 step
     .goto 2652,57.32,59.15
     >>Kill |cRXP_ENEMY_Prowler|r until you get |cRXP_LOOT_Partially Digested Collar|r, then use it to start the quest
@@ -84,15 +115,18 @@ step
     .collect 259461,1,93568
     .use 259461
     .accept 93568 >>Accept Partially Digested Collar
+    .maxlevel 56
 step
     .goto 2652,72.73,31.17
     >>You already carry |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
     *The arrow points to your next stop
-    .complete 93568,1
+    .complete -93568,1
+    .isOnQuest 93568
+    .maxlevel 56
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
-    .turnin 93574 >>Turn in Corpsefeeder's Carapace
+    .turnin -93574 >>Turn in Corpsefeeder's Carapace
     .turnin -93604,1 >>Turn in Agamaggan's Blood if you have it
     .target Kog'thug the Brave
 step
@@ -102,21 +136,25 @@ step
     .target Kog'thug the Brave
     *Only if you have done Agamaggan's Blood (93604, done in The Barrens)
     .isQuestTurnedIn 93604
+    .maxlevel 56
 step
     .goto 2652,73.62,23.07
     >>Get |cRXP_LOOT_Benevolent Bouquet|r. Check the quest log for where (Not on Squealing Terms)
     *The arrow points to your next stop
-    .complete 93606,1
+    .complete -93606,1
     .isOnQuest 93606
+    .maxlevel 56
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 3 done
     .use 271882
+    .isOnQuest 96018
+    .maxlevel 53
 step
     .goto 2652,58.15,14.78
     >>Talk to |cRXP_FRIENDLY_Quolga the Wise|r
-    .turnin 93606 >>Turn in Not on Squealing Terms
+    .turnin -93606,1 >>Turn in Not on Squealing Terms
     .target Quolga the Wise
     .isOnQuest 93606
 step
@@ -129,63 +167,88 @@ step
     .goto 2652,43.68,34.74
     >>You already carry |cRXP_LOOT_Forlorn Necklace|r (Forlorn Necklace)
     *The arrow points to your next stop
-    .complete 93609,1
+    .complete -93609,1
     .isOnQuest 93609
 step
     .goto 2652,43.68,34.74
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
-    .complete 96018,1
-    .complete 96018,2
-    .complete 96018,3
+    .complete -96018,1
+    .complete -96018,2
+    .complete -96018,3
     .use 271882
+    .isOnQuest 96018
+    .maxlevel 53
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 96018 >>Turn in Powering the Pylons
+    .turnin -96018,1 >>Turn in Powering the Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 93016 >>Accept A Brief History Lesson
     .target Mordent Evenshade
     *A Brief History Lesson: needed for quests in Maraudon
+    .isQuestTurnedIn 96018
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r again (A Brief History Lesson)
-    .complete 93016,1
+    .complete -93016,1
+    .target Mordent Evenshade
+    .isOnQuest 93016
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
+    .turnin -93016 >>Turn in A Brief History Lesson
     .target Mordent Evenshade
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 93016 >>Turn in A Brief History Lesson
     .accept 93394 >>Accept Meeting the Magister
     .target Mordent Evenshade
     *Meeting the Magister: needed for quests in Maraudon
+    .isQuestTurnedIn 93016
 step
     .goto 2652,47.37,76.46
     >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r
-    .turnin 93394 >>Turn in Meeting the Magister
+    .turnin -93394 >>Turn in Meeting the Magister
     .target Magister Kirandis
 step
     .goto 2652,42.00,79.02
     >>Talk to |cRXP_FRIENDLY_Vindael|r
     .accept 93450 >>Accept Phantasmal Problems
     .target Vindael
+    .isQuestTurnedIn 93394
+    .maxlevel 52
 step
     .goto 2652,41.40,78.62
     >>Go to |cRXP_PICK_the marked place|r and do what the quest asks (Phantasmal Problems)
-    .complete 93450,1
+    .complete -93450,1
+    .isOnQuest 93450
+    .maxlevel 52
 step
     .goto 2652,42.00,79.02
     >>Talk to |cRXP_FRIENDLY_Vindael|r
-    .turnin 93450 >>Turn in Phantasmal Problems
+    .turnin -93450,1 >>Turn in Phantasmal Problems
+    .target Vindael
+step
+    .goto 2652,42.00,79.02
+    >>Talk to |cRXP_FRIENDLY_Vindael|r
     .accept 93546 >>Accept Spectral Iron Ore
     .target Vindael
+    .isQuestTurnedIn 93450
+    .maxlevel 52
 step
     .goto 2652,46.00,78.22
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
     .accept 99257 >>Accept A Heart of Crystal
     .target Historian Biraxas
+    .isQuestTurnedIn 93394
+    .maxlevel 53
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
-    .turnin 93609 >>Turn in Forlorn Necklace
+    .turnin -93609 >>Turn in Forlorn Necklace
     .target Mithera
     .isOnQuest 93609
 step
@@ -194,22 +257,39 @@ step
     .accept 93341 >>Accept Forlorn Gardens
     .target Mithera
     *Forlorn Gardens: needed for quests in Maraudon
+    .isQuestTurnedIn 93394
+    .maxlevel 53
 step
     .goto 2652,54.07,76.77
     >>Open |cRXP_PICK_Spectral Iron Deposit|r. Loot |cRXP_LOOT_Spectral Iron Ore|r (Spectral Iron Ore)
-    .complete 93546,1
+    .complete -93546,1
+    .isOnQuest 93546
+    .maxlevel 52
 step
     .goto 2652,70.30,79.71
     >>Pedestal examined (Forlorn Gardens)
-    .complete 93341,1
+    .complete -93341,1
+    .isOnQuest 93341
+    .maxlevel 53
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
-    .turnin 93341 >>Turn in Forlorn Gardens
+    .turnin -93341,1 >>Turn in Forlorn Gardens
+    .target Mithera
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
     .accept 93362 >>Accept What They've Done to My Peonies
+    .target Mithera
+    .isQuestTurnedIn 93341
+    .maxlevel 53
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
     .accept 93594 >>Accept Word of the Woods
     .target Mithera
     *Word of the Woods: needed for quests in Maraudon
+    .isQuestTurnedIn 93341
 step
     .goto 2652,65.01,75.26
     >>Kill |cRXP_ENEMY_Rowdy Rose|r (What They've Done to My Peonies)
@@ -219,20 +299,29 @@ step
     .mob Rowdy Rose
     .mob Terrible Tulip
     .mob Malevolent Marigold
+    .isOnQuest 93362
+    .maxlevel 53
 step
     .goto 2652,67.50,72.74
     >>Kill |cRXP_ENEMY_Terrible Tulip|r (What They've Done to My Peonies)
-    .complete 93362,1
-    .complete 93362,2
-    .complete 93362,3
+    .complete -93362,1
+    .complete -93362,2
+    .complete -93362,3
     .mob Terrible Tulip
+    .isOnQuest 93362
+    .maxlevel 53
 step
     .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
-    .turnin 93594 >>Turn in Word of the Woods
+    .turnin -93594 >>Turn in Word of the Woods
+    .target Woodwyrd
+step
+    .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
     .accept 93404 >>Accept Rot and Regret
     .target Woodwyrd
     *Rot and Regret: done inside Maraudon. Pick it up now, finish it with a group
+    .isQuestTurnedIn 93594
 step
     .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
@@ -242,57 +331,75 @@ step
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
-    .turnin 93601 >>Turn in Passing the Blame
+    .turnin -93601 >>Turn in Passing the Blame
     .target Kog'thug the Brave
     .isOnQuest 93601
 step
     .goto 2652,72.56,23.04
     >>Kill |cRXP_ENEMY_Decrepit Pylon Protector|r. Loot |cRXP_LOOT_Depleted Crystal Heart|r (A Heart of Crystal)
-    .complete 99257,1
+    .complete -99257,1
     .mob Decrepit Pylon Protector
+    .isOnQuest 99257
+    .maxlevel 53
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
-    .turnin 93362 >>Turn in What They've Done to My Peonies
+    .turnin -93362,1 >>Turn in What They've Done to My Peonies
     .target Mithera
 step
     .goto 2652,46.00,78.22
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
-    .turnin 99257 >>Turn in A Heart of Crystal
+    .turnin -99257,1 >>Turn in A Heart of Crystal
+    .target Historian Biraxas
+step
+    .goto 2652,46.00,78.22
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
     .accept 99258 >>Accept Mana Mania
     .target Historian Biraxas
+    .isQuestTurnedIn 99257
+    .maxlevel 53
 step
     .goto 2652,42.00,79.02
     >>Talk to |cRXP_FRIENDLY_Vindael|r
-    .turnin 93546 >>Turn in Spectral Iron Ore
+    .turnin -93546,1 >>Turn in Spectral Iron Ore
+    .target Vindael
+step
+    .goto 2652,42.00,79.02
+    >>Talk to |cRXP_FRIENDLY_Vindael|r
     .accept 96060 >>Accept Tempered Expectations
     .target Vindael
+    .isQuestTurnedIn 93546
+    .maxlevel 52
 step
     .goto 2652,43.58,55.53
     >>Go to |cRXP_PICK_Nascent Pylon Protector|r and do what the quest asks (Mana Mania)
-    .complete 99258,1
+    .complete -99258,1
     .use 286648
     .target Nascent Pylon Protector
+    .isOnQuest 99258
+    .maxlevel 53
 step
     .goto 2652,48.00,55.26
     >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. You need |cRXP_LOOT_Phantasmal Blade|r for this, which the quest gives you (Tempered Expectations)
-    .complete 96060,1
+    .complete -96060,1
     .use 271992
     .mob Blind Screecher
     .mob Bear
     .mob Prowler
+    .isOnQuest 96060
+    .maxlevel 52
 step
     .goto 2652,47.46,65.63
     >>Talk to |cRXP_FRIENDLY_Liranne|r
-    .turnin 93568 >>Turn in Partially Digested Collar
+    .turnin -93568 >>Turn in Partially Digested Collar
     .target Liranne
 step
     .goto 2652,46.00,78.22
     >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
-    .turnin 99258 >>Turn in Mana Mania
+    .turnin -99258,1 >>Turn in Mana Mania
     .target Historian Biraxas
 step
     .goto 2652,42.00,79.02
     >>Talk to |cRXP_FRIENDLY_Vindael|r
-    .turnin 96060 >>Turn in Tempered Expectations
+    .turnin -96060,1 >>Turn in Tempered Expectations
     .target Vindael

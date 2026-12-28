@@ -40,6 +40,7 @@ step
     *The Stockade Riots: done inside The Stockade. Pick it up now, finish it with a group
     *Only if you have done Bazil Thredd (389, in the 17-20 guide)
     .isQuestTurnedIn 389
+    .maxlevel 36
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
@@ -76,7 +77,7 @@ step
 step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin 392 >>Turn in The Curious Visitor
+    .turnin -392 >>Turn in The Curious Visitor
     .target Baros Alexston
     .isOnQuest 392
 step
@@ -112,17 +113,19 @@ step
     .target Tyrion
     *Only if you have done Items of Some Consequence (2746, done in Elwynn Forest)
     .isQuestTurnedIn 2746
+    .maxlevel 38
 step
     .goto Stormwind City,72.80,35.61
     >>Overhear Lescovar and Marzon's Conversation (The Attack!)
     >>Go to |cRXP_PICK_Lord Gregor Lescovar|r and do what the quest asks (The Attack!)
     >>Go to |cRXP_PICK_Marzon the Silent Blade|r and do what the quest asks (The Attack!)
-    .complete 434,1
-    .complete 434,2
-    .complete 434,3
+    .complete -434,1
+    .complete -434,2
+    .complete -434,3
     .target Lord Gregor Lescovar
     .target Marzon the Silent Blade
     .isOnQuest 434
+    .maxlevel 38
 step
     .goto Stormwind City,80.24,44.07
     >>Talk to |cRXP_FRIENDLY_Bishop DeLavey|r
@@ -132,7 +135,7 @@ step
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
-    .turnin 393 >>Turn in Shadow of the Past
+    .turnin -393 >>Turn in Shadow of the Past
     .target Master Mathias Shaw
     .isOnQuest 393
 step
@@ -150,13 +153,13 @@ step
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r
-    .turnin 350 >>Turn in Look to an Old Friend
+    .turnin -350 >>Turn in Look to an Old Friend
     .target Elling Trias
     .isOnQuest 350
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r
-    .turnin 434 >>Turn in The Attack!
+    .turnin -434,1 >>Turn in The Attack!
     .target Elling Trias
     .isOnQuest 434
 step
@@ -187,7 +190,7 @@ step
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
-    .turnin 394 >>Turn in The Head of the Beast
+    .turnin -394 >>Turn in The Head of the Beast
     .target Master Mathias Shaw
     .isOnQuest 394
 step
@@ -229,7 +232,7 @@ step
 step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin 395 >>Turn in Brotherhood's End
+    .turnin -395 >>Turn in Brotherhood's End
     .target Baros Alexston
     .isOnQuest 395
 step
@@ -241,13 +244,13 @@ step
 step
     .goto Stormwind City,73.23,35.58
     >>Talk to |cRXP_FRIENDLY_Tyrion|r
-    .turnin 2745 >>Turn in Infiltrating the Castle
+    .turnin -2745 >>Turn in Infiltrating the Castle
     .target Tyrion
     .isOnQuest 2745
 step
     .goto Stormwind City,80.10,38.17
     >>Talk to |cRXP_FRIENDLY_Lady Katrana Prestor|r
-    .turnin 396 >>Turn in An Audience with the King
+    .turnin -396 >>Turn in An Audience with the King
     .target Lady Katrana Prestor
     .isOnQuest 396
 step
@@ -286,12 +289,14 @@ step
     .accept 92456 >>Accept A Green Sample
     .target Shylamiir
     *A Green Sample: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
 step
     .goto Stormwind City,48.71,87.62
     >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
     .accept 92489 >>Accept Power Overwhelming
     .target High Sorcerer Andromath
     *Power Overwhelming: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
 step
     .goto Stormwind City,50.50,87.47
     >>Talk to |cRXP_FRIENDLY_Archmage Malin|r

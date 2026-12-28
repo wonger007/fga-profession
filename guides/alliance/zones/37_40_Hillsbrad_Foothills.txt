@@ -46,6 +46,7 @@ step
     *Take Two With Water: done inside The Drowned City. Pick it up now, finish it with a group
     *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
     .isQuestTurnedIn 95786
+    .maxlevel 50
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -54,6 +55,7 @@ step
     *Magics of the Drowned City: done inside The Drowned City. Pick it up now, finish it with a group
     *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
     .isQuestTurnedIn 95786
+    .maxlevel 50
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -82,3 +84,4 @@ step
     *In the Name of the Light: done inside Scarlet Monastery. Pick it up now, finish it with a group
     *Only if you have done Down the Scarlet Path (1052, starts in Desolace)
     .isQuestTurnedIn 1052
+    .maxlevel 50

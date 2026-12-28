@@ -25,8 +25,13 @@ step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .turnin 227 >>Turn in Morgan Ladimore
+    .target Commander Althea Ebonlocke
+step
+    .goto Duskwood,73.54,46.82
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .accept 228 >>Accept Mor'Ladim
     .target Commander Althea Ebonlocke
+    .maxlevel 43
 step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
@@ -34,36 +39,50 @@ step
     .target Commander Althea Ebonlocke
     *Only if you have done The Legend of Stalvan (97, in the 21-25 guide)
     .isQuestTurnedIn 97
+    .maxlevel 43
 step
     .goto Duskwood,77.35,36.19
     >>Kill |cRXP_ENEMY_Stalvan Mistmantle|r. Loot |cRXP_LOOT_Mistmantle Family Ring|r (The Legend of Stalvan)
-    .complete 98,1
+    .complete -98,1
     .mob Stalvan Mistmantle
     .isOnQuest 98
+    .maxlevel 43
 step
     .goto Duskwood,16.67,37.35
     >>Kill |cRXP_ENEMY_Mor'Ladim|r (elite, bring help). Loot |cRXP_LOOT_Mor'Ladim's Skull|r (Mor'Ladim)
-    .complete 228,1
+    .complete -228,1
     .mob Mor'Ladim
+    .isOnQuest 228
+    .maxlevel 43
 step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
-    .turnin 228 >>Turn in Mor'Ladim
+    .turnin -228,1 >>Turn in Mor'Ladim
+    .target Commander Althea Ebonlocke
+step
+    .goto Duskwood,73.54,46.82
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .accept 229 >>Accept The Daughter Who Lived
     .target Commander Althea Ebonlocke
+    .isQuestTurnedIn 228
 step
     .goto Duskwood,74.02,47.82
     >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r
-    .turnin 229 >>Turn in The Daughter Who Lived
+    .turnin -229 >>Turn in The Daughter Who Lived
+    .target Watcher Ladimore
+step
+    .goto Duskwood,74.02,47.82
+    >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r
     .accept 231 >>Accept A Daughter's Love
     .target Watcher Ladimore
+    .isQuestTurnedIn 229
 step
     .goto Duskwood,75.79,45.32
     >>Talk to |cRXP_FRIENDLY_Madame Eva|r
-    .turnin 98 >>Turn in The Legend of Stalvan
+    .turnin -98,1 >>Turn in The Legend of Stalvan
     .target Madame Eva
     .isOnQuest 98
 step
     .goto Duskwood,17.73,29.08
     >>Click |cRXP_PICK_A Weathered Grave|r
-    .turnin 231 >>Turn in A Daughter's Love
+    .turnin -231 >>Turn in A Daughter's Love

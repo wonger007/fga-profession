@@ -21,14 +21,17 @@ step
     .goto Elwynn Forest,65.40,70.10
     >>Click |cRXP_PICK_Library Book|r
     .accept 79092 >>Accept Archmage Theocritus' Research Journal
+    .maxlevel 26
 step
     .goto Elwynn Forest,65.40,70.10
     >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Archmage Theocritus' Research Journal)
-    .complete 79092,1
+    .complete -79092,1
+    .isOnQuest 79092
+    .maxlevel 26
 step
     .goto Stormwind City,48.94,86.54
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
-    .turnin 79092 >>Turn in Archmage Theocritus' Research Journal
+    .turnin -79092,1 >>Turn in Archmage Theocritus' Research Journal
     .target Garion Wendell
 step
     .goto Elwynn Forest,41.71,65.54

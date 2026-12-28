@@ -1702,6 +1702,17 @@ class Guide:
 # --- text -----------------------------------------------------------------------------------------------------------
 
 
+def gray_level(level: int) -> int:
+    """The highest level at which quests and enemies are gray to a player of this level."""
+    return 0 if level <= 5 else level - 5 - level // 10 if level < 40 else level - 1 - level // 5
+
+
+def last_green(quest_level: int) -> int | None:
+    """The last level at which a quest isn't gray yet. None: it never is, or its level isn't known."""
+    last = max((n for n in range(1, MAX_LEVEL + 1) if gray_level(n) < quest_level), default=MAX_LEVEL)
+    return last if quest_level > 0 and last < MAX_LEVEL else None
+
+
 def clean(text: str) -> str:
     return re.sub(r"\s+", " ", text.replace("(DND)", "").replace("|", "").replace("]]", "] ]").replace(">>", ">").replace("<<", "<")).strip()
 
@@ -1734,6 +1745,27 @@ class Writer:
         self.inside = 0  # the dungeon the last step was in
         self.above = 0  # the level of the quests above the guide's own
         self.asked = guide.starts_at()  # the level the player has at least
+        # In a zone's guide: quests left out once gray -> the last level they are for, and with them all the player may not have
+        self.until = {q: last for q in guide.quests if (last := self.last_level(q))} if not guide.dungeon else {}
+        self.unsure = set(self.until)
+        while more := {q for q in guide.quests - self.unsure if self.after_unsure(q) or self.w.quests[q].get("parentQuest") in self.unsure}:
+            self.unsure |= more
+
+    def last_level(self, q: int) -> int | None:
+        """The last level to do a quest at. None: always, as it is only talking, or is never gray."""
+        only_talk = all(goal["verb"] in ("talk", "have") for goal in self.w.goals(q))
+        if only_talk and not any(row[0] == "drop-npc" for row in self.w.givers(q, "startedBy")):
+            return None
+        return last_green(self.w.quests[q].get("questLevel") or 0)
+
+    def after_unsure(self, q: int) -> list[list[int]]:
+        """What must be done before a quest, but may have been left out because it was gray."""
+        out = []
+        for alternatives in self.w.prereqs(q):
+            here = [p for p in alternatives if p in self.g.quests]
+            if here and all(p in self.unsure for p in here):
+                out.append(alternatives)
+        return out
 
     def name(self, q: int) -> str:
         return clean(self.w.quests[q]["name"])
@@ -1758,7 +1790,10 @@ class Writer:
         out = []
         for alternatives in self.g.outside.get(q, ()):
             out.append(".isQuestTurnedIn " + ",".join(str(p) for p in alternatives))
-        return out
+        out += [".isQuestTurnedIn " + ",".join(str(p) for p in alternatives) for alternatives in self.after_unsure(q)]
+        if self.w.quests[q].get("parentQuest") in self.unsure:
+            out.append(f".isOnQuest {self.w.quests[q]['parentQuest']}")
+        return list(dict.fromkeys(out))
 
     def needs(self, q: int) -> str:
         names = []
@@ -2040,6 +2075,10 @@ class Writer:
             return False
         if (first.quest in self.g.outside) != (node.quest in self.g.outside):
             return False
+        if first.quest != node.quest and any(
+            n.quest in self.unsure and (n.goal["mixed"] or n.goal["verb"] in ("log", "note")) for n in (*group, node)
+        ):
+            return False  # it has a box to tick, which nobody without that quest should have to
         if first.quest in self.g.outside and first.quest != node.quest:
             return False
         if self.tags(first.quest) != self.tags(node.quest):
@@ -2124,6 +2163,15 @@ class Writer:
         return f">>|cRXP_WARN_{'Enter ' + name + ' with a group' if entering else 'Still inside ' + name}|r"
 
     def talk(self, group: list[Node]) -> None:
+        """What can be left out for being gray, or for what was, has a step of its own."""
+        apart: dict[tuple, list[Node]] = {}
+        for n in group:
+            alone = n.kind == "A" and n.quest in self.unsure
+            apart.setdefault((self.until.get(n.quest), *self.conditions(n.quest)) if alone else (), []).append(n)
+        for key in sorted(apart, key=bool):
+            self.talk_once(apart[key])
+
+    def talk_once(self, group: list[Node]) -> None:
         node = group[0]
         kind, names, item = node.at[3][:3]
         inside = node.at[3][3] if len(node.at[3]) > 3 else 0
@@ -2167,7 +2215,10 @@ class Writer:
         taken = {n.quest for n in group if n.kind == "A"}  # turn in first, except what is only accepted here
         for n in sorted(group, key=lambda n: n.kind == "A" or n.quest in taken):
             name, tag = self.name(n.quest), self.suffix(n.quest)
-            if n.kind == "T":
+            if n.kind == "T" and n.quest in self.unsure:  # nothing to do without it, or when its objectives were left undone
+                undone = n.quest in self.until and any(goal["verb"] != "have" for goal in self.w.goals(n.quest))
+                lines.append(f".turnin -{n.quest}{',1' if undone else ''} >>Turn in {name}{tag}")
+            elif n.kind == "T":
                 lines.append(f".turnin {n.quest} >>Turn in {name}{tag}")
             elif n.kind == "O":
                 lines.append(f".turnin -{n.quest},1 >>Turn in {name} if you have it{tag}")
@@ -2191,6 +2242,10 @@ class Writer:
                 lines += self.conditions(node.quest)
             else:
                 lines.append(f".isOnQuest {node.quest}")
+        elif node.kind == "A" and node.quest in self.unsure:
+            lines += self.conditions(node.quest)
+        if node.kind == "A" and node.quest in self.until:
+            lines.append(f".maxlevel {self.until[node.quest]}")
         if all(n.kind == "O" for n in group):
             lines.append(".isOnQuest " + ",".join(str(q) for q in quests))
         self.step(quests, lines)
@@ -2204,6 +2259,17 @@ class Writer:
         return ZONES[area][0] if area in ZONES else DUNGEONS[area][0] if area in DUNGEONS else "another zone"
 
     def objectives(self, group: list[Node], note: str = "") -> None:
+        """All in one step while none of it is gray. From then on what is left has steps of its own."""
+        lasts = {self.until.get(n.quest) for n in group}
+        first = min(lasts - {None}, default=None)
+        self.objectives_once(group, note, [f".maxlevel {first}"] if first else [])
+        for last in sorted(lasts - {first, None}) + [None] * (first is not None and None in lasts):
+            self.objectives_once(
+                [n for n in group if self.until.get(n.quest) == last], note,
+                [f".xp <{first + 1},1"] + ([f".maxlevel {last}"] if last else []),
+            )
+
+    def objectives_once(self, group: list[Node], note: str, levels: list[str]) -> None:
         first = group[0]
         lines = []
         at = first.at or self.next_spot(self.nodes.index(first))
@@ -2325,7 +2391,7 @@ class Writer:
             lines.append("*The arrow points to your next stop")
         lines += dict.fromkeys(extra)
         for q, i in dict.fromkeys(done):
-            lines.append(f".complete {'-' if first.dungeon else ''}{q},{i}")  # -: RestedXP skips it without the quest
+            lines.append(f".complete {'-' if first.dungeon or q in self.unsure else ''}{q},{i}")  # -: RestedXP skips it without the quest
         if not done and not any(line.startswith("+") for line in lines):
             lines.append("+Done here")
         lines += [f".use {i}" for i in dict.fromkeys(use)]
@@ -2333,7 +2399,9 @@ class Writer:
         lines += [f".target {t}" for t in dict.fromkeys(targets)]
         if first.quest in self.g.outside:
             lines.append(f".isOnQuest {first.quest}")
-        self.step([n.quest for n in group], lines)
+        elif all(n.quest in self.unsure for n in group):
+            lines.append(".isOnQuest " + ",".join(str(q) for q in dict.fromkeys(n.quest for n in group)))
+        self.step([n.quest for n in group], lines + levels)
 
     def optional_drops(self, mobs: list[str]) -> list[str]:
         """In a dungeon's guide: which quest that may start here is not needed."""

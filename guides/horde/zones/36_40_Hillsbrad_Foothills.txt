@@ -32,6 +32,7 @@ step
     *Lord Aliden Perenolde: also to do elsewhere: kill Lord Aliden Perenolde in Alterac Mountains (39, 15)
     *Only if you have done Blackmoore's Legacy (506, starts in Alterac Mountains)
     .isQuestTurnedIn 506
+    .maxlevel 52
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
@@ -44,70 +45,105 @@ step
     .accept 566 >>Accept WANTED: Baron Vardus
     *Only if you have done WANTED: Syndicate Personnel (549, in the 19-20 guide)
     .isQuestTurnedIn 549
+    .maxlevel 50
 step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .turnin -495,1 >>Turn in The Crown of Will if you have it
+    .target Melisara
+    .isOnQuest 495
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 518 >>Accept The Crown of Will
     .target Melisara
+    .maxlevel 48
 step
     .goto Alterac Mountains,43.11,46.89
     >>Kill |cRXP_ENEMY_Crushridge Mauler|r (elite, bring help) (The Crown of Will)
-    .complete 518,1
+    .complete -518,1
     .mob Crushridge Mauler
+    .isOnQuest 518
+    .maxlevel 48
 step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
-    .turnin 518 >>Turn in The Crown of Will
+    .turnin -518,1 >>Turn in The Crown of Will
+    .target Melisara
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 519 >>Accept The Crown of Will
     .target Melisara
+    .isQuestTurnedIn 518
+    .maxlevel 51
 step
     .goto Alterac Mountains,39.57,52.89
     >>Kill |cRXP_ENEMY_Targ|r (elite, bring help). Loot |cRXP_LOOT_Targ's Head|r (The Crown of Will)
-    .complete 519,1
+    .complete -519,1
     .mob Targ
+    .isOnQuest 519
+    .maxlevel 51
 step
     .goto Alterac Mountains,38.65,46.75
     >>Kill |cRXP_ENEMY_Muckrake|r (elite, bring help). Loot |cRXP_LOOT_Muckrake's Head|r (The Crown of Will)
-    .complete 519,2
+    .complete -519,2
     .mob Muckrake
+    .isOnQuest 519
+    .maxlevel 51
 step
     .goto Alterac Mountains,39.50,41.82
     >>Kill |cRXP_ENEMY_Glommus|r (elite, bring help). Loot |cRXP_LOOT_Glommus's Head|r (The Crown of Will)
-    .complete 519,3
+    .complete -519,3
     .mob Glommus
+    .isOnQuest 519
+    .maxlevel 51
 step
     .goto Alterac Mountains,56.28,26.70
     >>Kill |cRXP_ENEMY_Baron Vardus|r. Loot |cRXP_LOOT_Head of Baron Vardus|r (WANTED: Baron Vardus)
-    .complete 566,1
+    .complete -566,1
     .mob Baron Vardus
     .isOnQuest 566
+    .maxlevel 50
 step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
-    .turnin 519 >>Turn in The Crown of Will
+    .turnin -519,1 >>Turn in The Crown of Will
+    .target Melisara
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 520 >>Accept The Crown of Will
     .target Melisara
+    .isQuestTurnedIn 519
+    .maxlevel 53
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
-    .turnin 566 >>Turn in WANTED: Baron Vardus
+    .turnin -566,1 >>Turn in WANTED: Baron Vardus
     .target High Executor Darthalia
     .isOnQuest 566
 step
     .goto Alterac Mountains,35.68,54.25
     >>Kill |cRXP_ENEMY_Mug'thol|r (elite, bring help). Loot |cRXP_LOOT_Mug'thol's Head|r (The Crown of Will)
     >>Kill |cRXP_ENEMY_Mug'thol|r (elite, bring help). Loot |cRXP_LOOT_Crown of Will|r (The Crown of Will)
-    .complete 520,1
-    .complete 520,2
+    .complete -520,1
+    .complete -520,2
     .mob Mug'thol
+    .isOnQuest 520
+    .maxlevel 53
 step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r
-    .turnin 520 >>Turn in The Crown of Will
+    .turnin -520,1 >>Turn in The Crown of Will
+    .target Melisara
+step
+    .goto Hillsbrad Foothills,62.63,20.65
+    >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 521 >>Accept The Crown of Will
     .target Melisara
     *The Crown of Will: keep it, you turn it in when you go to Sharlindra in Undercity
+    .isQuestTurnedIn 520
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r

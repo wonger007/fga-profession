@@ -24,30 +24,34 @@ step
     .target Master Apothecary Faranell
     *Only if you have done Elixir of Agony (513, in the 21-25 guide)
     .isQuestTurnedIn 513
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,43.36,68.20
     >>Bring |cRXP_LOOT_Strong Troll's Blood Potion|r: from the auction house, a vendor or a profession (Elixir of Agony)
     *The arrow points to your next stop
-    .complete 515,1
+    .complete -515,1
     .isOnQuest 515
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,43.36,68.20
     >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot |cRXP_LOOT_Torn Fin Eye|r (Elixir of Agony)
-    .complete 515,3
+    .complete -515,3
     .mob Torn Fin Tidehunter
     .mob Torn Fin Oracle
     .isOnQuest 515
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,55.87,66.59
     >>Kill |cRXP_ENEMY_Daggerspine Siren|r or |cRXP_ENEMY_Daggerspine Shorehunter|r. Loot |cRXP_LOOT_Daggerspine Scale|r (Elixir of Agony)
-    .complete 515,2
+    .complete -515,2
     .mob Daggerspine Siren
     .mob Daggerspine Shorehunter
     .isOnQuest 515
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 515 >>Turn in Elixir of Agony
+    .turnin -515,1 >>Turn in Elixir of Agony
     .target Apothecary Lydon
     .isOnQuest 515
 step
@@ -56,6 +60,7 @@ step
     .accept 517 >>Accept Elixir of Agony
     .target Apothecary Lydon
     .isQuestTurnedIn 515
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
@@ -63,50 +68,57 @@ step
     .target High Executor Darthalia
     *Only if you have done Battle of Hillsbrad (539, in the 21-25 guide)
     .isQuestTurnedIn 539
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.76,20.21
     >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r
     .accept 547 >>Accept Humbert's Sword
     .target Deathguard Humbert
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,72.53,79.65
     >>Kill |cRXP_ENEMY_Captain Ironhill|r (elite, bring help) (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help) (Battle of Hillsbrad)
-    .complete 541,4
-    .complete 541,3
+    .complete -541,4
+    .complete -541,3
     .mob Captain Ironhill
     .mob Dun Garok Priest
     .isOnQuest 541
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,71.62,80.15
     >>Open |cRXP_PICK_Keg of Shindigger Stout|r. Loot |cRXP_LOOT_Keg of Shindigger Stout|r (Elixir of Agony)
-    .complete 517,1
+    .complete -517,1
     .isOnQuest 517
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,71.58,79.57
     >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r, |cRXP_ENEMY_Dun Garok Rifleman|r or |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help). Loot |cRXP_LOOT_Humbert's Sword|r (Humbert's Sword)
-    .complete 547,1
+    .complete -547,1
     .mob Dun Garok Mountaineer
     .mob Dun Garok Rifleman
     .mob Dun Garok Priest
+    .isOnQuest 547
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,71.58,79.57
     >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Dun Garok Rifleman|r (elite, bring help) (Battle of Hillsbrad)
-    .complete 541,1
-    .complete 541,2
+    .complete -541,1
+    .complete -541,2
     .mob Dun Garok Mountaineer
     .mob Dun Garok Rifleman
     .isOnQuest 541
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.76,20.21
     >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r
-    .turnin 547 >>Turn in Humbert's Sword
+    .turnin -547,1 >>Turn in Humbert's Sword
     .target Deathguard Humbert
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
-    .turnin 541 >>Turn in Battle of Hillsbrad
+    .turnin -541,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
     .isOnQuest 541
 step
@@ -119,7 +131,7 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 517 >>Turn in Elixir of Agony
+    .turnin -517,1 >>Turn in Elixir of Agony
     .target Apothecary Lydon
     .isOnQuest 517
 step
@@ -131,7 +143,7 @@ step
 step
     .goto Hillsbrad Foothills,62.81,18.73
     >>Click |cRXP_PICK_Dusty Rug|r
-    .turnin 524 >>Turn in Elixir of Agony
+    .turnin -524 >>Turn in Elixir of Agony
     .isOnQuest 524
 step
     .goto Hillsbrad Foothills,63.88,19.66
@@ -142,6 +154,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
     .accept 552 >>Accept Helcular's Revenge
     .target Novice Thaivand
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
@@ -149,6 +162,7 @@ step
     .target Krusk
     *Only if you have done The Rescue (498, in the 19-20 guide)
     .isQuestTurnedIn 498
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
@@ -161,13 +175,20 @@ step
     .accept 96986 >>Accept The Grave Knight
     .target Melisara
     *The Grave Knight: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .turnin -96984,1 >>Turn in Heart of Disruption if you have it
+    .target Magus Wordeen Voidglare
+    .isOnQuest 96984
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .accept 544 >>Accept Prison Break In
     .target Magus Wordeen Voidglare
     *Prison Break In: needed for quests in City of Dalaran
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
@@ -181,55 +202,71 @@ step
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
     .accept 556 >>Accept Stone Tokens
     .target Keeper Bel'varil
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,44.55,29.36
     >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Helcular's Rod|r (Helcular's Revenge)
-    .complete 552,1
+    .complete -552,1
     .mob Cave Yeti
     .mob Ferocious Yeti
+    .isOnQuest 552
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,26.98,31.50
     >>Kill |cRXP_ENEMY_Dalaran Theurgist|r. Loot |cRXP_LOOT_Worn Stone Token|r (Stone Tokens)
-    .complete 556,1
+    .complete -556,1
     .mob Dalaran Theurgist
+    .isOnQuest 556
+    .maxlevel 41
 step
     .goto Alterac Mountains,16.58,89.03
     >>Kill |cRXP_ENEMY_Kegan Darkmar|r. Loot |cRXP_LOOT_Bloodstone Oval|r (Prison Break In)
-    .complete 544,4
+    .complete -544,4
     .mob Kegan Darkmar
+    .isOnQuest 544
+    .maxlevel 41
 step
     .goto Alterac Mountains,20.34,86.40
     >>Kill |cRXP_ENEMY_Alina|r. Loot |cRXP_LOOT_Bloodstone Shard|r (Prison Break In)
     >>Kill |cRXP_ENEMY_Dermot|r. Loot |cRXP_LOOT_Bloodstone Wedge|r (Prison Break In)
     >>Kill |cRXP_ENEMY_Ricter|r. Loot |cRXP_LOOT_Bloodstone Marble|r (Prison Break In)
-    .complete 544,3
-    .complete 544,1
-    .complete 544,2
+    .complete -544,3
+    .complete -544,1
+    .complete -544,2
     .mob Alina
     .mob Dermot
     .mob Ricter
+    .isOnQuest 544
+    .maxlevel 41
 step
     .goto Alterac Mountains,47.68,81.86
     >>Kill |cRXP_ENEMY_Syndicate Thief|r or |cRXP_ENEMY_Syndicate Footpad|r. Loot |cRXP_LOOT_Syndicate Missive|r (Infiltration)
-    .complete 533,1
+    .complete -533,1
     .mob Syndicate Thief
     .mob Syndicate Footpad
     .isOnQuest 533
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,61.50,20.93
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
-    .turnin 556 >>Turn in Stone Tokens
+    .turnin -556,1 >>Turn in Stone Tokens
+    .target Keeper Bel'varil
+step
+    .goto Hillsbrad Foothills,61.50,20.93
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
     .accept 557 >>Accept Bracers of Binding
     .target Keeper Bel'varil
+    .isQuestTurnedIn 556
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
-    .turnin 544 >>Turn in Prison Break In
+    .turnin -544,1 >>Turn in Prison Break In
     .target Magus Wordeen Voidglare
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
-    .turnin 533 >>Turn in Infiltration
+    .turnin -533,1 >>Turn in Infiltration
     .target Krusk
     .isOnQuest 533
 step
@@ -242,12 +279,19 @@ step
     *Gol'dir: also to do elsewhere: talk to Gol'dir in Alterac Mountains (60, 44)
     *Gol'dir: also to do elsewhere: Find where Gol'dir is being held in Alterac Mountains (61, 44)
     .isQuestTurnedIn 533
+    .maxlevel 45
 step
     .goto Hillsbrad Foothills,63.88,19.66
     >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
-    .turnin 552 >>Turn in Helcular's Revenge
+    .turnin -552,1 >>Turn in Helcular's Revenge
+    .target Novice Thaivand
+step
+    .goto Hillsbrad Foothills,63.88,19.66
+    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
     .accept 553 >>Accept Helcular's Revenge
     .target Novice Thaivand
+    .isQuestTurnedIn 552
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.87,19.57
     >>Talk to |cRXP_FRIENDLY_Tallow|r
@@ -256,29 +300,36 @@ step
     *The Hammer May Fall: keep it, you turn it in when you go to Drum Fel in Arathi Highlands
     *The Hammer May Fall: also to do elsewhere: kill Boulderfist Ogre in Arathi Highlands (36, 45)
     *The Hammer May Fall: also to do elsewhere: kill Boulderfist Enforcer in Arathi Highlands (32, 45)
+    .maxlevel 40
 step
     .goto Hillsbrad Foothills,43.89,28.06
     >>Go to |cRXP_PICK_Flame of Azel|r and do what the quest asks (Helcular's Revenge)
     >>Go to |cRXP_PICK_Flame of Veraz|r and do what the quest asks (Helcular's Revenge)
-    .complete 553,1
-    .complete 553,2
+    .complete -553,1
+    .complete -553,2
     .use 3710
+    .isOnQuest 553
+    .maxlevel 41
 step
     .goto Alterac Mountains,23.31,54.14
     >>Kill |cRXP_ENEMY_Elemental Slave|r. Loot |cRXP_LOOT_Bracers of Earth Binding|r (Bracers of Binding)
-    .complete 557,1
+    .complete -557,1
     .mob Elemental Slave
+    .isOnQuest 557
+    .maxlevel 41
 step
     .goto Alterac Mountains,37.55,66.24
     >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
-    .complete 553,3
+    .complete -553,3
     .use 3710
+    .isOnQuest 553
+    .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.50,20.93
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
-    .turnin 557 >>Turn in Bracers of Binding
+    .turnin -557,1 >>Turn in Bracers of Binding
     .target Keeper Bel'varil
 step
     .goto Hillsbrad Foothills,52.75,53.37
     >>Click |cRXP_PICK_Helcular's Grave|r
-    .turnin 553 >>Turn in Helcular's Revenge
+    .turnin -553,1 >>Turn in Helcular's Revenge

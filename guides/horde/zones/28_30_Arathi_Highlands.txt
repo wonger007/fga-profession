@@ -17,8 +17,14 @@ step
     .goto Arathi Highlands,74.24,33.92
     >>Talk to |cRXP_FRIENDLY_Drum Fel|r
     .turnin -676,1 >>Turn in The Hammer May Fall if you have it
+    .target Drum Fel
+    .isOnQuest 676
+step
+    .goto Arathi Highlands,74.24,33.92
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
     .accept 677 >>Accept Call to Arms (level 30)
     .target Drum Fel
+    .maxlevel 40
 step
     .goto Arathi Highlands,74.54,35.64
     >>Talk to |cRXP_FRIENDLY_Zaruk|r
@@ -31,16 +37,21 @@ step
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
     .accept 671 >>Accept Foul Magics (level 30)
     .target Tor'gan
+    .maxlevel 41
 step
     .goto Arathi Highlands,70.87,61.66
     >>Kill |cRXP_ENEMY_Witherbark Axe Thrower|r (Call to Arms)
-    .complete 677,1
+    .complete -677,1
     .mob Witherbark Axe Thrower
+    .isOnQuest 677
+    .maxlevel 40
 step
     .goto Arathi Highlands,71.56,67.11
     >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r (Call to Arms)
-    .complete 677,3
+    .complete -677,3
     .mob Witherbark Witch Doctor
+    .isOnQuest 677
+    .maxlevel 40
 step
     .goto Arathi Highlands,69.60,81.57
     >>Kill |cRXP_ENEMY_Witherbark Goliath|r (elite, bring help) until you get |cRXP_LOOT_Goliath's Wristguards|r, then use it to start the quest
@@ -48,16 +59,21 @@ step
     .collect 253711,1,92707
     .use 253711
     .accept 92707 >>Accept The Giant in the Den (level 30)
+    .maxlevel 41
 step
     .goto Arathi Highlands,68.17,79.50
     >>You already carry |cRXP_LOOT_Goliath's Wristguards|r (The Giant in the Den)
     *The arrow points to your next stop
-    .complete 92707,1
+    .complete -92707,1
+    .isOnQuest 92707
+    .maxlevel 41
 step
     .goto Arathi Highlands,68.17,79.50
     >>Kill |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
-    .complete 677,2
+    .complete -677,2
     .mob Witherbark Headhunter
+    .isOnQuest 677
+    .maxlevel 40
 step
     .goto Arathi Highlands,22.48,24.14
     >>Click |cRXP_PICK_Messenger Bag|r
@@ -77,18 +93,20 @@ step
 step
     .goto Arathi Highlands,32.27,28.30
     >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r. Loot |cRXP_LOOT_Bloodstone Amulet|r (Foul Magics)
-    .complete 671,1
+    .complete -671,1
     .mob Syndicate Highwayman
     .mob Syndicate Mercenary
     .mob Syndicate Pathstalker
+    .isOnQuest 671
+    .maxlevel 41
 step
     .goto Arathi Highlands,74.24,33.92
     >>Talk to |cRXP_FRIENDLY_Drum Fel|r
-    .turnin 92707 >>Turn in The Giant in the Den
-    .turnin 677 >>Turn in Call to Arms
+    .turnin -92707 >>Turn in The Giant in the Den
+    .turnin -677,1 >>Turn in Call to Arms
     .target Drum Fel
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 671 >>Turn in Foul Magics
+    .turnin -671,1 >>Turn in Foul Magics
     .target Tor'gan

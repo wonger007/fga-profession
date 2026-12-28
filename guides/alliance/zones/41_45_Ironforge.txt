@@ -30,6 +30,7 @@ step
     *The Lost Tablets of Will: done inside Uldaman. Pick it up now, finish it with a group
     *Only if you have done An Ambassador of Evil (762, done in Badlands)
     .isQuestTurnedIn 762
+    .maxlevel 56
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r

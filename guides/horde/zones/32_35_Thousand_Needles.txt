@@ -31,6 +31,7 @@ step
     .target Moktar Krin
     *Only if you have done The Swarm Grows (1146, starts in Orgrimmar)
     .isQuestTurnedIn 1146
+    .maxlevel 43
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -80,6 +81,7 @@ step
     *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
     .isQuestTurnedIn 1104
     .isQuestTurnedIn 1105
+    .maxlevel 43
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
@@ -110,17 +112,19 @@ step
 step
     .goto Stranglethorn Vale,25.00,25.20
     >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
-    .complete 1107,1
+    .complete -1107,1
     .mob Saltscale Warrior
     .mob Saltscale Forager
     .mob Saltscale Hunter
     .isOnQuest 1107
+    .maxlevel 43
 step
     .goto Thousand Needles,65.14,85.12
     >>Kill |cRXP_ENEMY_Silithid Invader|r (The Swarm Grows)
-    .complete 1147,3
+    .complete -1147,3
     .mob Silithid Invader
     .isOnQuest 1147
+    .maxlevel 43
 step
     .goto Thousand Needles,67.72,83.51
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r until you get |cRXP_LOOT_Cracked Silithid Carapace|r, then use it to start the quest
@@ -130,30 +134,35 @@ step
     .collect 5877,1,1148
     .use 5877
     .accept 1148 >>Accept Parts of the Swarm
+    .maxlevel 43
 step
     .goto Thousand Needles,69.37,85.35
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r (The Swarm Grows)
-    .complete 1147,2
+    .complete -1147,2
     .mob Silithid Hive Drone
     .isOnQuest 1147
+    .maxlevel 43
 step
     .goto Thousand Needles,71.74,83.32
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Silithid Heart|r (Parts of the Swarm)
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Silithid Talon|r (Parts of the Swarm)
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Intact Silithid Carapace|r (Parts of the Swarm)
     *Parts of the Swarm: keep it, you turn it in when you go to Korran in The Barrens
-    .complete 1148,1
-    .complete 1148,2
-    .complete 1148,3
+    .complete -1148,1
+    .complete -1148,2
+    .complete -1148,3
     .mob Silithid Hive Drone
     .mob Silithid Invader
     .mob Silithid Searcher
+    .isOnQuest 1148
+    .maxlevel 43
 step
     .goto Thousand Needles,71.74,83.32
     >>Kill |cRXP_ENEMY_Silithid Searcher|r (The Swarm Grows)
-    .complete 1147,1
+    .complete -1147,1
     .mob Silithid Searcher
     .isOnQuest 1147
+    .maxlevel 43
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -164,13 +173,13 @@ step
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .turnin 1107 >>Turn in Encrusted Tail Fins
+    .turnin -1107,1 >>Turn in Encrusted Tail Fins
     .target Wizzle Brassbolts
     .isOnQuest 1107
 step
     .goto Thousand Needles,67.58,63.94
     >>Talk to |cRXP_FRIENDLY_Moktar Krin|r
-    .turnin 1147 >>Turn in The Swarm Grows
+    .turnin -1147,1 >>Turn in The Swarm Grows
     .target Moktar Krin
     .isOnQuest 1147
 step
@@ -183,8 +192,11 @@ step
     .goto Thousand Needles,34.40,40.10
     >>Click |cRXP_PICK_Scrolls|r
     .accept 79947 >>Accept Geomancy: The Stone-Cold Truth
+    .maxlevel 43
 step
     .goto Thousand Needles,34.40,40.10
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Geomancy: The Stone-Cold Truth|r (Geomancy: The Stone-Cold Truth)
     *Geomancy: The Stone-Cold Truth: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79947,1
+    .complete -79947,1
+    .isOnQuest 79947
+    .maxlevel 43

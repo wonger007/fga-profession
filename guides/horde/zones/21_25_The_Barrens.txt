@@ -23,6 +23,7 @@ step
     .collect 5103,1,885
     .use 5103
     .accept 885 >>Accept Washte Pawne
+    .maxlevel 32
 step
     .goto The Barrens,42.00,70.00
     >>Kill |cRXP_ENEMY_Silithid Harvester|r until you get |cRXP_LOOT_Harvester's Head|r, then use it to start the quest
@@ -30,6 +31,7 @@ step
     .collect 5138,1,897
     .use 5138
     .accept 897 >>Accept The Harvester
+    .maxlevel 31
 step
     .goto The Barrens,44.20,62.00
     >>Kill |cRXP_ENEMY_Owatanka|r until you get |cRXP_LOOT_Owatanka's Tailspike|r, then use it to start the quest
@@ -37,6 +39,7 @@ step
     .collect 5102,1,884
     .use 5102
     .accept 884 >>Accept Owatanka
+    .maxlevel 31
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
@@ -44,11 +47,13 @@ step
     .target Mangletooth
     *Only if you have done Blood Shards of Agamaggan (5052, in the 16-20 guide)
     .isQuestTurnedIn 5052
+    .maxlevel 32
 step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
     .accept 893 >>Accept Weapons of Choice
     .target Tatternack Steelforge
+    .maxlevel 31
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
@@ -59,9 +64,9 @@ step
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
-    .turnin 884 >>Turn in Owatanka
-    .turnin 885 >>Turn in Washte Pawne
-    .turnin 897 >>Turn in The Harvester
+    .turnin -884 >>Turn in Owatanka
+    .turnin -885 >>Turn in Washte Pawne
+    .turnin -897 >>Turn in The Harvester
     .target Jorn Skyseer
 step
     .goto The Barrens,46.00,70.00
@@ -70,6 +75,7 @@ step
     .collect 10621,1,3513
     .use 10621
     .accept 3513 >>Accept The Runed Scroll
+    .maxlevel 32
 step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
@@ -77,22 +83,24 @@ step
     .target Gann Stonespire
     *Only if you have done Gann's Reclamation (843, in the 16-20 guide)
     .isQuestTurnedIn 843
+    .maxlevel 33
 step
     .goto The Barrens,49.18,84.13
     >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Nitroglycerin|r (Revenge of Gann)
     >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Wood Pulp|r (Revenge of Gann)
     >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Sodium Nitrate|r (Revenge of Gann)
-    .complete 846,1
-    .complete 846,2
-    .complete 846,3
+    .complete -846,1
+    .complete -846,2
+    .complete -846,3
     .mob Bael'dun Soldier
     .mob Bael'dun Rifleman
     .mob Bael'dun Officer
     .isOnQuest 846
+    .maxlevel 33
 step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
-    .turnin 846 >>Turn in Revenge of Gann
+    .turnin -846,1 >>Turn in Revenge of Gann
     .target Gann Stonespire
     .isOnQuest 846
 step
@@ -101,56 +109,67 @@ step
     .accept 849 >>Accept Revenge of Gann
     .target Gann Stonespire
     .isQuestTurnedIn 846
+    .maxlevel 33
 step
     .goto The Barrens,41.16,79.86
     >>Kill |cRXP_ENEMY_Razormane Warfrenzy|r. Loot |cRXP_LOOT_Razormane War Shield|r (Weapons of Choice)
-    .complete 893,3
+    .complete -893,3
     .mob Razormane Warfrenzy
+    .isOnQuest 893
+    .maxlevel 31
 step
     .goto The Barrens,40.15,80.54
     >>Kill |cRXP_ENEMY_Lok Orcbane|r. Loot |cRXP_LOOT_Lok's Skull|r (Betrayal from Within)
-    .complete 879,3
+    .complete -879,3
     .mob Lok Orcbane
     .isOnQuest 879
+    .maxlevel 32
 step
     .goto The Barrens,41.53,80.84
     >>Kill |cRXP_ENEMY_Razormane Seer|r. Loot |cRXP_LOOT_Charred Razormane Wand|r (Weapons of Choice)
-    .complete 893,2
+    .complete -893,2
     .mob Razormane Seer
+    .isOnQuest 893
+    .maxlevel 31
 step
     .goto The Barrens,43.80,82.33
     >>Kill |cRXP_ENEMY_Razormane Stalker|r or |cRXP_ENEMY_Razormane Pathfinder|r. Loot |cRXP_LOOT_Razormane Backstabber|r (Weapons of Choice)
-    .complete 893,1
+    .complete -893,1
     .mob Razormane Stalker
     .mob Razormane Pathfinder
+    .isOnQuest 893
+    .maxlevel 31
 step
     .goto The Barrens,43.75,83.26
     >>Kill |cRXP_ENEMY_Nak|r. Loot |cRXP_LOOT_Nak's Skull|r (Betrayal from Within)
-    .complete 879,2
+    .complete -879,2
     .mob Nak
     .isOnQuest 879
+    .maxlevel 32
 step
     .goto The Barrens,46.97,85.63
     >>Go to |cRXP_PICK_Bael Modan Flying Machine|r and do what the quest asks (Revenge of Gann)
-    .complete 849,1
+    .complete -849,1
     .use 5021
     .isOnQuest 849
+    .maxlevel 33
 step
     .goto The Barrens,45.12,80.07
     >>Kill |cRXP_ENEMY_Kuz|r. Loot |cRXP_LOOT_Kuz's Skull|r (Betrayal from Within)
-    .complete 879,1
+    .complete -879,1
     .mob Kuz
     .isOnQuest 879
+    .maxlevel 32
 step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
-    .turnin 849 >>Turn in Revenge of Gann
+    .turnin -849,1 >>Turn in Revenge of Gann
     .target Gann Stonespire
     .isOnQuest 849
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r
-    .turnin 879 >>Turn in Betrayal from Within
+    .turnin -879,1 >>Turn in Betrayal from Within
     .target Mangletooth
     .isOnQuest 879
 step
@@ -162,7 +181,7 @@ step
 step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
-    .turnin 893 >>Turn in Weapons of Choice
+    .turnin -893,1 >>Turn in Weapons of Choice
     .target Tatternack Steelforge
 step
     .goto The Barrens,48.18,32.78
@@ -181,7 +200,7 @@ step
 step
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
-    .turnin 906 >>Turn in Betrayal from Within
+    .turnin -906 >>Turn in Betrayal from Within
     .target Thork
     .isOnQuest 906
 step
@@ -190,6 +209,7 @@ step
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
     *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto The Barrens,62.98,37.22
     >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
@@ -216,20 +236,22 @@ step
     .accept 873 >>Accept Isha Awak
     .target Mahren Skyseer
     .isQuestTurnedIn 874
+    .maxlevel 34
 step
     .goto The Barrens,65.49,47.18
     >>Kill |cRXP_ENEMY_Isha Awak|r. Loot |cRXP_LOOT_Heart of Isha Awak|r (Isha Awak)
-    .complete 873,1
+    .complete -873,1
     .mob Isha Awak
     .isOnQuest 873
+    .maxlevel 34
 step
     .goto The Barrens,65.84,43.86
     >>Talk to |cRXP_FRIENDLY_Mahren Skyseer|r
-    .turnin 873 >>Turn in Isha Awak
+    .turnin -873,1 >>Turn in Isha Awak
     .target Mahren Skyseer
     .isOnQuest 873
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r
-    .turnin 3513 >>Turn in The Runed Scroll
+    .turnin -3513 >>Turn in The Runed Scroll
     .target Kadrak

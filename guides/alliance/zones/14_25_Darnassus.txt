@@ -55,6 +55,7 @@ step
     .accept 1199 >>Accept Twilight Falls
     .target Argent Guard Manados
     *Twilight Falls: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+    .maxlevel 32
 step
     .goto Darnassus,55.36,25.03
     >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r

@@ -23,44 +23,62 @@ step
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
     .accept 1105 >>Accept Hardened Shells (level 28)
     .target Wizzle Brassbolts
+    .maxlevel 37
 step
     .goto Thousand Needles,78.06,77.13
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .accept 1104 >>Accept Salt Flat Venom (level 28)
     .target Fizzle Brassbolts
+    .maxlevel 37
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .accept 1110 >>Accept Rocket Car Parts (level 28)
     .accept 5762 >>Accept Hemet Nesingwary (level 28)
     .target Kravel Koalbeard
     *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
 step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    .accept 1110 >>Accept Rocket Car Parts (level 28)
+    .target Kravel Koalbeard
+    .maxlevel 38
+step
     .goto Thousand Needles,73.50,57.70
     >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
     >>Kill |cRXP_ENEMY_Scorpid Reaver|r. Loot |cRXP_LOOT_Salty Scorpid Venom|r (Salt Flat Venom)
-    .complete 1110,1
-    .complete 1104,1
+    .complete -1110,1
+    .complete -1104,1
     .mob Scorpid Reaver
+    .isOnQuest 1110,1104
+    .maxlevel 37
+step
+    .goto Thousand Needles,73.50,57.70
+    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    .complete -1110,1
+    .isOnQuest 1110
+    .xp <38,1
+    .maxlevel 38
 step
     .goto Thousand Needles,76.20,58.61
     >>Kill |cRXP_ENEMY_Sparkleshell Tortoise|r. Loot |cRXP_LOOT_Hardened Tortoise Shell|r (Hardened Shells)
-    .complete 1105,1
+    .complete -1105,1
     .mob Sparkleshell Tortoise
+    .isOnQuest 1105
+    .maxlevel 37
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
-    .turnin 1105 >>Turn in Hardened Shells
+    .turnin -1105,1 >>Turn in Hardened Shells
     .target Wizzle Brassbolts
 step
     .goto Thousand Needles,78.06,77.13
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
-    .turnin 1104 >>Turn in Salt Flat Venom
+    .turnin -1104,1 >>Turn in Salt Flat Venom
     .target Fizzle Brassbolts
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .turnin 1110 >>Turn in Rocket Car Parts
+    .turnin -1110,1 >>Turn in Rocket Car Parts
     .target Kravel Koalbeard
 step
     .goto Thousand Needles,53.95,41.49
@@ -70,12 +88,14 @@ step
     *Test of Endurance: needed for quests in Scarlet Monastery
     *Only if you have done Test of Faith (1149, in the 23-25 guide)
     .isQuestTurnedIn 1149
+    .maxlevel 37
 step
     .goto Thousand Needles,46.21,51.51
     >>Talk to |cRXP_FRIENDLY_Jandia|r
     .accept 98069 >>Accept Stolen Freewind Supplies
     .accept 98070 >>Accept Stop the Screeching
     .target Jandia
+    .maxlevel 37
 step
     .goto Thousand Needles,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
@@ -89,96 +109,113 @@ step
     .target Rau Cliffrunner
     *Only if you have done The Sacred Flame (1196, starts in Thunder Bluff)
     .isQuestTurnedIn 1196
+    .maxlevel 36
 step
     .goto Thousand Needles,46.00,50.86
     >>Click |cRXP_PICK_Wanted Poster - Arnak Grimtotem|r
     .accept 5147 >>Accept WANTED: Arnak Grimtotem
+    .maxlevel 36
 step
     .goto Thousand Needles,44.93,48.92
     >>Talk to |cRXP_FRIENDLY_Elu|r
     .accept 4767 >>Accept Wind Rider
     .target Elu
+    .maxlevel 36
 step
     .goto Thousand Needles,42.01,31.47
     >>Open |cRXP_PICK_Ancient Brazier|r. Loot |cRXP_LOOT_Cloven Hoof|r. You need |cRXP_LOOT_Filled Etched Phial|r for this, which the quest gives you (The Sacred Flame)
-    .complete 1197,1
+    .complete -1197,1
     .use 5868
     .isOnQuest 1197
+    .maxlevel 36
 step
     .goto Thousand Needles,38.11,26.87
     >>Kill |cRXP_ENEMY_Arnak Grimtotem|r. Loot |cRXP_LOOT_Arnak's Hoof|r (WANTED: Arnak Grimtotem)
-    .complete 5147,1
+    .complete -5147,1
     .mob Arnak Grimtotem
+    .isOnQuest 5147
+    .maxlevel 36
 step
     .goto Thousand Needles,37.95,26.45
     >>Talk to |cRXP_FRIENDLY_Lakota Windsong|r
     .accept 4904 >>Accept Free at Last
     .target Lakota Windsong
+    .maxlevel 36
 step
     .goto Thousand Needles,30.93,37.12
     >>Escort Lakota Windsong from the Darkcloud Pinnacle. (Free at Last)
-    .complete 4904,1
+    .complete -4904,1
+    .isOnQuest 4904
+    .maxlevel 36
 step
     .goto Thousand Needles,21.43,32.55
     >>Talk to |cRXP_FRIENDLY_Wizlo Bearingshiner|r
     .accept 5151 >>Accept Hypercapacitor Gizmo
     .target Wizlo Bearingshiner
+    .maxlevel 37
 step
     .goto Thousand Needles,18.02,41.68
     >>Open |cRXP_PICK_Highperch Wyvern Egg|r. Loot |cRXP_LOOT_Highperch Wyvern Egg|r (Wind Rider)
-    .complete 4767,1
+    .complete -4767,1
+    .isOnQuest 4767
+    .maxlevel 36
 step
     .goto Thousand Needles,27.35,51.00
     >>Kill |cRXP_ENEMY_Screeching Roguefeather|r (Stop the Screeching)
     >>Open |cRXP_PICK_Stolen Freewind Supplies|r. Loot |cRXP_LOOT_Stolen Freewind Supplies|r (Stolen Freewind Supplies)
     >>Kill |cRXP_ENEMY_Screeching Harpy|r (Stop the Screeching)
-    .complete 98070,2
-    .complete 98069,1
-    .complete 98070,1
+    .complete -98070,2
+    .complete -98069,1
+    .complete -98070,1
     .mob Screeching Roguefeather
     .mob Screeching Harpy
+    .isOnQuest 98070,98069
+    .maxlevel 37
 step
     .goto Thousand Needles,26.31,53.67
     >>Kill |cRXP_ENEMY_Screeching Windcaller|r (Stop the Screeching)
-    .complete 98070,3
+    .complete -98070,3
     .mob Screeching Windcaller
+    .isOnQuest 98070
+    .maxlevel 37
 step
     .goto Thousand Needles,26.60,55.80
     >>Kill |cRXP_ENEMY_Grenka Bloodscreech|r. Loot |cRXP_LOOT_Grenka's Claw|r (Test of Endurance)
-    .complete 1150,1
+    .complete -1150,1
     .mob Grenka Bloodscreech
     .isOnQuest 1150
+    .maxlevel 37
 step
     .goto Thousand Needles,44.93,48.92
     >>Talk to |cRXP_FRIENDLY_Elu|r
-    .turnin 4767 >>Turn in Wind Rider
+    .turnin -4767,1 >>Turn in Wind Rider
     .target Elu
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 5147 >>Turn in WANTED: Arnak Grimtotem
+    .turnin -5147,1 >>Turn in WANTED: Arnak Grimtotem
     .target Cliffwatcher Longhorn
 step
     .goto Thousand Needles,45.97,51.61
     >>Talk to |cRXP_FRIENDLY_Thalia Amberhide|r
-    .turnin 4904 >>Turn in Free at Last
+    .turnin -4904,1 >>Turn in Free at Last
     .target Thalia Amberhide
 step
     .goto Thousand Needles,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
-    .turnin 1197 >>Turn in The Sacred Flame
+    .turnin -1197,1 >>Turn in The Sacred Flame
     .target Rau Cliffrunner
     .isOnQuest 1197
 step
     .goto Thousand Needles,46.21,51.51
     >>Talk to |cRXP_FRIENDLY_Jandia|r
-    .turnin 98069 >>Turn in Stolen Freewind Supplies
-    .turnin 98070 >>Turn in Stop the Screeching
+    .turnin -98069,1 >>Turn in Stolen Freewind Supplies
+    .turnin -98070,1 >>Turn in Stop the Screeching
     .target Jandia
 step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
-    .turnin 1150 >>Turn in Test of Endurance
+    .turnin -1150,1 >>Turn in Test of Endurance
     .target Dorn Plainstalker
     .isOnQuest 1150
 step
@@ -188,48 +225,56 @@ step
     .target Dorn Plainstalker
     *Test of Strength: needed for quests in Scarlet Monastery
     .isQuestTurnedIn 1150
+    .maxlevel 37
 step
     .goto Thousand Needles,22.76,24.62
     >>Kill |cRXP_ENEMY_Enraged Panther|r (elite, bring help). Loot |cRXP_LOOT_Hypercapacitor Gizmo|r. You need |cRXP_LOOT_Panther Cage Key|r for this, which the quest gives you (Hypercapacitor Gizmo)
-    .complete 5151,1
+    .complete -5151,1
     .use 12942
     .mob Enraged Panther
+    .isOnQuest 5151
+    .maxlevel 37
 step
     .goto Thousand Needles,17.79,19.79
     >>Kill |cRXP_ENEMY_Steelsnap|r. Loot |cRXP_LOOT_Steelsnap's Rib|r (Steelsnap)
     *Steelsnap: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
-    .complete 1131,1
+    .complete -1131,1
     .mob Steelsnap
     .isOnQuest 1131
+    .maxlevel 37
 step
     .goto Thousand Needles,17.10,38.10
     >>Kill |cRXP_ENEMY_Rok'Alim the Pounder|r (elite, bring help). Loot |cRXP_LOOT_Fragments of Rok'Alim|r (Test of Strength)
-    .complete 1151,1
+    .complete -1151,1
     .mob Rok'Alim the Pounder
     .isOnQuest 1151
+    .maxlevel 37
 step
     .goto Thousand Needles,17.89,40.57
     >>Talk to |cRXP_FRIENDLY_Pao'ka Swiftmountain|r
     .accept 4770 >>Accept Homeward Bound
     .target Pao'ka Swiftmountain
+    .maxlevel 36
 step
     .goto Thousand Needles,15.15,32.65
     >>Escort Pao'ka from Highperch (Homeward Bound)
-    .complete 4770,1
+    .complete -4770,1
+    .isOnQuest 4770
+    .maxlevel 36
 step
     .goto Thousand Needles,21.43,32.55
     >>Talk to |cRXP_FRIENDLY_Wizlo Bearingshiner|r
-    .turnin 5151 >>Turn in Hypercapacitor Gizmo
+    .turnin -5151,1 >>Turn in Hypercapacitor Gizmo
     .target Wizlo Bearingshiner
 step
     .goto Thousand Needles,21.54,32.35
     >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
-    .turnin 4770 >>Turn in Homeward Bound
+    .turnin -4770,1 >>Turn in Homeward Bound
     .target Motega Firemane
 step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
-    .turnin 1151 >>Turn in Test of Strength
+    .turnin -1151,1 >>Turn in Test of Strength
     .target Dorn Plainstalker
     .isOnQuest 1151
 step
@@ -254,44 +299,53 @@ step
     .goto Thousand Needles,60.05,56.14
     >>Kill |cRXP_ENEMY_Stormheart|r (elite, bring help). Loot |cRXP_LOOT_Stormheart's Still-beating Heart|r (Thundering Hearts)
     *Thundering Hearts: keep it, you turn it in when you go to Calder Gray in Undercity
-    .complete 97985,1
+    .complete -97985,1
     .mob Stormheart
     .isOnQuest 97985
+    .maxlevel 41
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
     .accept 1176 >>Accept Load Lightening
     .target Pozzik
+    .maxlevel 37
 step
     .goto Thousand Needles,81.63,77.95
     >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
     .accept 1175 >>Accept A Bump in the Road
     .target Trackmaster Zherin
+    .maxlevel 41
 step
     .goto Thousand Needles,84.20,70.73
     >>Kill |cRXP_ENEMY_Salt Flats Vulture|r. Loot |cRXP_LOOT_Hollow Vulture Bone|r (Load Lightening)
-    .complete 1176,1
+    .complete -1176,1
     .mob Salt Flats Vulture
+    .isOnQuest 1176
+    .maxlevel 37
 step
     .goto Thousand Needles,75.49,57.37
     >>Kill |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
-    .complete 1175,1
+    .complete -1175,1
     .mob Saltstone Basilisk
+    .isOnQuest 1175
+    .maxlevel 41
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
-    .turnin 1176 >>Turn in Load Lightening
+    .turnin -1176,1 >>Turn in Load Lightening
     .target Pozzik
 step
     .goto Thousand Needles,77.95,89.18
     >>Kill |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
     >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
-    .complete 1175,3
-    .complete 1175,2
+    .complete -1175,3
+    .complete -1175,2
     .mob Saltstone Gazer
     .mob Saltstone Crystalhide
+    .isOnQuest 1175
+    .maxlevel 41
 step
     .goto Thousand Needles,81.63,77.95
     >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
-    .turnin 1175 >>Turn in A Bump in the Road
+    .turnin -1175,1 >>Turn in A Bump in the Road
     .target Trackmaster Zherin

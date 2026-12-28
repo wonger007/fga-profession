@@ -31,17 +31,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
     .accept 1135 >>Accept Highperch Venom
     .target Fiora Longears
+    .maxlevel 37
 step
     .goto Thousand Needles,16.21,41.61
     >>Kill |cRXP_ENEMY_Highperch Wyvern|r, |cRXP_ENEMY_Highperch Consort|r or |cRXP_ENEMY_Heartrazor|r (elite, bring help). Loot |cRXP_LOOT_Highperch Venom Sac|r (Highperch Venom)
-    .complete 1135,1
+    .complete -1135,1
     .mob Highperch Wyvern
     .mob Highperch Consort
     .mob Heartrazor
+    .isOnQuest 1135
+    .maxlevel 37
 step
     .goto Dustwallow Marsh,66.46,45.15
     >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
-    .turnin 1135 >>Turn in Highperch Venom
+    .turnin -1135,1 >>Turn in Highperch Venom
     .target Fiora Longears
 step
     .goto Dustwallow Marsh,66.34,45.47
@@ -51,8 +54,14 @@ step
     .goto Dustwallow Marsh,66.34,45.47
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
     .turnin -1260,1 >>Turn in Morgan Stern if you have it
+    .target Morgan Stern
+    .isOnQuest 1260
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
     .accept 1204 >>Accept Mudrock Soup and Bugs (level 33)
     .target Morgan Stern
+    .maxlevel 47
 step
     .goto Dustwallow Marsh,66.15,46.07
     >>Talk to |cRXP_FRIENDLY_Guard Byron|r
@@ -71,6 +80,7 @@ step
     .target Commander Samaul
     *Only if you have done The Missing Diplomat (1264, starts in Wetlands)
     .isQuestTurnedIn 1264
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
@@ -85,12 +95,13 @@ step
 step
     .goto Dustwallow Marsh,59.92,40.90
     >>Sentry Point explored (The Missing Diplomat)
-    .complete 1265,1
+    .complete -1265,1
     .isOnQuest 1265
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,66.42,49.26
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .turnin 1265 >>Turn in The Missing Diplomat
+    .turnin -1265,1 >>Turn in The Missing Diplomat
     .target Archmage Tervosh
     .isOnQuest 1265
 step
@@ -102,10 +113,12 @@ step
 step
     .goto Dustwallow Marsh,59.40,53.20
     >>Kill |cRXP_ENEMY_Mudrock Snapjaw|r, |cRXP_ENEMY_Mudrock Borer|r or |cRXP_ENEMY_Mudrock Burrower|r. Loot |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
-    .complete 1204,1
+    .complete -1204,1
     .mob Mudrock Snapjaw
     .mob Mudrock Borer
     .mob Mudrock Burrower
+    .isOnQuest 1204
+    .maxlevel 47
 step
     .goto Dustwallow Marsh,29.63,48.62
     >>Click |cRXP_PICK_Black Shield|r
@@ -119,10 +132,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
     .accept 1177 >>Accept Hungry!
     .target Mudcrush Durtfeet
+    .maxlevel 45
 step
     .goto Dustwallow Marsh,45.24,24.65
     >>Talk to |cRXP_FRIENDLY_Private Hendel|r
-    .turnin 1266 >>Turn in The Missing Diplomat
+    .turnin -1266 >>Turn in The Missing Diplomat
     .target Private Hendel
     .isOnQuest 1266
 step
@@ -134,7 +148,7 @@ step
 step
     .goto Dustwallow Marsh,45.24,24.65
     >>Talk to |cRXP_FRIENDLY_Private Hendel|r again (The Missing Diplomat)
-    .complete 1324,1
+    .complete -1324,1
     .target Private Hendel
     .isOnQuest 1324
 step
@@ -142,15 +156,19 @@ step
     >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
     .accept 1222 >>Accept Stinky's Escape
     .target "Stinky" Ignatz
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,48.87,24.58
     >>Help Stinky find Bogbean Leaves (Stinky's Escape)
-    .complete 1222,1
+    .complete -1222,1
+    .isOnQuest 1222
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .accept 1218 >>Accept Soothing Spices
     .target "Swamp Eye" Jarl
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
@@ -159,16 +177,29 @@ step
     .goto Dustwallow Marsh,57.20,20.80
     >>Click |cRXP_PICK_Waterlogged Book|r
     .accept 79952 >>Accept RwlRwlRwlRwl!
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,57.20,20.80
     >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
     >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
     *RwlRwlRwlRwl!: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 79952,1
-    .complete 1177,1
+    .complete -79952,1
+    .complete -1177,1
     .mob Mirefin Murloc
     .mob Mirefin Puddlejumper
     .mob Mirefin Coastrunner
+    .isOnQuest 79952,1177
+    .maxlevel 43
+step
+    .goto Dustwallow Marsh,57.40,20.20
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    .complete -1177,1
+    .mob Mirefin Murloc
+    .mob Mirefin Puddlejumper
+    .mob Mirefin Coastrunner
+    .isOnQuest 1177
+    .xp <44,1
+    .maxlevel 45
 step
     .goto Dustwallow Marsh,65.00,47.00
     >>Talk to |cRXP_FRIENDLY_Theramore Lieutenant|r
@@ -186,7 +217,7 @@ step
 step
     .goto Dustwallow Marsh,66.42,49.26
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .turnin 1324 >>Turn in The Missing Diplomat
+    .turnin -1324 >>Turn in The Missing Diplomat
     .target Archmage Tervosh
     .isOnQuest 1324
 step
@@ -198,7 +229,7 @@ step
 step
     .goto Dustwallow Marsh,66.27,49.04
     >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r
-    .turnin 1267 >>Turn in The Missing Diplomat
+    .turnin -1267 >>Turn in The Missing Diplomat
     .target Lady Jaina Proudmoore
     .isOnQuest 1267
 step
@@ -210,8 +241,10 @@ step
 step
     .goto Dustwallow Marsh,66.44,51.46
     >>Buy |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Helenia Olden|r (Soothing Spices)
-    .complete 1218,1
+    .complete -1218,1
     .target Helenia Olden
+    .isOnQuest 1218
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
@@ -220,40 +253,56 @@ step
 step
     .goto Dustwallow Marsh,66.34,45.47
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
-    .turnin 1204 >>Turn in Mudrock Soup and Bugs
-    .turnin 1222 >>Turn in Stinky's Escape
+    .turnin -1204,1 >>Turn in Mudrock Soup and Bugs
+    .turnin -1222,1 >>Turn in Stinky's Escape
     .target Morgan Stern
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
-    .turnin 1218 >>Turn in Soothing Spices
+    .turnin -1218,1 >>Turn in Soothing Spices
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .accept 1206 >>Accept Jarl Needs Eyes
     .target "Swamp Eye" Jarl
+    .isQuestTurnedIn 1218
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,35.15,38.26
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
-    .turnin 1177 >>Turn in Hungry!
+    .turnin -1177,1 >>Turn in Hungry!
     .target Mudcrush Durtfeet
 step
     .goto Dustwallow Marsh,32.32,22.29
     >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
-    .complete 1206,1
+    .complete -1206,1
     .mob Darkmist Silkspinner
     .mob Darkmist Spider
     .mob Darkmist Lurker
+    .isOnQuest 1206
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
-    .turnin 1206 >>Turn in Jarl Needs Eyes
+    .turnin -1206,1 >>Turn in Jarl Needs Eyes
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .accept 1203 >>Accept Jarl Needs a Blade
     .target "Swamp Eye" Jarl
+    .isQuestTurnedIn 1206
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Moonsteel Broadsword|r: from the auction house, a vendor or a profession (Jarl Needs a Blade)
     *The arrow points to your next stop
-    .complete 1203,1
+    .complete -1203,1
+    .isOnQuest 1203
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
-    .turnin 1203 >>Turn in Jarl Needs a Blade
+    .turnin -1203,1 >>Turn in Jarl Needs a Blade
     .target "Swamp Eye" Jarl

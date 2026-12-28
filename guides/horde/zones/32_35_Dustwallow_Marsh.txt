@@ -24,6 +24,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
     .accept 1177 >>Accept Hungry!
     .target Mudcrush Durtfeet
+    .maxlevel 45
 step
     .goto Dustwallow Marsh,36.42,31.88
     >>Talk to |cRXP_FRIENDLY_Krog|r
@@ -37,43 +38,63 @@ step
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .accept 1201 >>Accept Theramore Spies
     .target Nazeer Bloodpike
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,36.53,30.79
     >>Talk to |cRXP_FRIENDLY_Do'gol|r
     .turnin 1321 >>Turn in The Black Shield
+    .target Do'gol
+step
+    .goto Dustwallow Marsh,36.53,30.79
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r
     .accept 1322 >>Accept The Black Shield
     .target Do'gol
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,40.94,25.52
     >>Kill |cRXP_ENEMY_Theramore Infiltrator|r (Theramore Spies)
-    .complete 1201,1
+    .complete -1201,1
     .mob Theramore Infiltrator
+    .isOnQuest 1201
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,46.88,17.52
     >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
     .accept 1270 >>Accept Stinky's Escape
     .target "Stinky" Ignatz
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,48.87,24.58
     >>Help Stinky find Bogbean Leaves (Stinky's Escape)
     *Stinky's Escape: keep it, you turn it in when you go to Mebok Mizzyrix in The Barrens
-    .complete 1270,1
+    .complete -1270,1
+    .isOnQuest 1270
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .accept 1218 >>Accept Soothing Spices
     .target "Swamp Eye" Jarl
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Soothing Spices|r: from the auction house, a vendor or a profession (Soothing Spices)
     *The arrow points to your next stop
-    .complete 1218,1
+    .complete -1218,1
+    .isOnQuest 1218
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
-    .turnin 1218 >>Turn in Soothing Spices
+    .turnin -1218,1 >>Turn in Soothing Spices
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .accept 1206 >>Accept Jarl Needs Eyes
     .target "Swamp Eye" Jarl
+    .isQuestTurnedIn 1218
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
@@ -82,69 +103,105 @@ step
     .goto Dustwallow Marsh,57.20,20.80
     >>Click |cRXP_PICK_Waterlogged Book|r
     .accept 79952 >>Accept RwlRwlRwlRwl!
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,57.20,20.80
     >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
     >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
     *RwlRwlRwlRwl!: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79952,1
-    .complete 1177,1
+    .complete -79952,1
+    .complete -1177,1
     .mob Mirefin Murloc
     .mob Mirefin Puddlejumper
     .mob Mirefin Coastrunner
+    .isOnQuest 79952,1177
+    .maxlevel 43
+step
+    .goto Dustwallow Marsh,57.40,20.20
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    .complete -1177,1
+    .mob Mirefin Murloc
+    .mob Mirefin Puddlejumper
+    .mob Mirefin Coastrunner
+    .isOnQuest 1177
+    .xp <44,1
+    .maxlevel 45
 step
     .goto Dustwallow Marsh,32.32,22.29
     >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
-    .complete 1206,1
+    .complete -1206,1
     .mob Darkmist Silkspinner
     .mob Darkmist Spider
     .mob Darkmist Lurker
+    .isOnQuest 1206
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
-    .turnin 1201 >>Turn in Theramore Spies
+    .turnin -1201,1 >>Turn in Theramore Spies
     .turnin 1238 >>Turn in The Lost Report
+    .target Nazeer Bloodpike
+step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .accept 1202 >>Accept The Theramore Docks
     .target Nazeer Bloodpike
+    .isQuestTurnedIn 1201
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,35.15,38.26
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
-    .turnin 1177 >>Turn in Hungry!
+    .turnin -1177,1 >>Turn in Hungry!
     .target Mudcrush Durtfeet
 step
     .goto Dustwallow Marsh,40.96,36.69
     >>Talk to |cRXP_FRIENDLY_Ogron|r
     .accept 1273 >>Accept Questioning Reethe
     .target Ogron
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,42.65,38.07
     >>Go to |cRXP_PICK_Paval Reethe|r and do what the quest asks (Questioning Reethe)
-    .complete 1273,1
+    .complete -1273,1
     .target Paval Reethe
+    .isOnQuest 1273
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,45.97,41.29
     >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
-    .complete 1322,1
+    .complete -1322,1
     .mob Darkfang Creeper
+    .isOnQuest 1322
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,71.53,51.19
     >>Open |cRXP_PICK_Captain's Footlocker|r. Loot |cRXP_LOOT_Captain's Documents|r (The Theramore Docks)
-    .complete 1202,1
+    .complete -1202,1
+    .isOnQuest 1202
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
-    .turnin 1206 >>Turn in Jarl Needs Eyes
+    .turnin -1206,1 >>Turn in Jarl Needs Eyes
+    .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,55.44,26.27
+    >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .accept 1203 >>Accept Jarl Needs a Blade
     .target "Swamp Eye" Jarl
+    .isQuestTurnedIn 1206
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Moonsteel Broadsword|r: from the auction house, a vendor or a profession (Jarl Needs a Blade)
     *The arrow points to your next stop
-    .complete 1203,1
+    .complete -1203,1
+    .isOnQuest 1203
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
-    .turnin 1203 >>Turn in Jarl Needs a Blade
+    .turnin -1203,1 >>Turn in Jarl Needs a Blade
     .target "Swamp Eye" Jarl
 step
     .goto Dustwallow Marsh,55.44,25.92
@@ -153,22 +210,33 @@ step
 step
     .goto Dustwallow Marsh,36.53,30.79
     >>Talk to |cRXP_FRIENDLY_Do'gol|r
-    .turnin 1322 >>Turn in The Black Shield
+    .turnin -1322,1 >>Turn in The Black Shield
+    .target Do'gol
+step
+    .goto Dustwallow Marsh,36.53,30.79
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r
     .accept 1323 >>Accept The Black Shield
     .target Do'gol
+    .isQuestTurnedIn 1322
 step
     .goto Dustwallow Marsh,36.42,31.88
     >>Talk to |cRXP_FRIENDLY_Krog|r
-    .turnin 1273 >>Turn in Questioning Reethe
-    .turnin 1323 >>Turn in The Black Shield
+    .turnin -1273,1 >>Turn in Questioning Reethe
+    .turnin -1323 >>Turn in The Black Shield
+    .target Krog
+step
+    .goto Dustwallow Marsh,36.42,31.88
+    >>Talk to |cRXP_FRIENDLY_Krog|r
     .accept 1276 >>Accept The Black Shield
     .target Krog
     *The Black Shield: keep it, you turn it in when you go to Mosarn in Thunder Bluff
+    .isQuestTurnedIn 1273
+    .isQuestTurnedIn 1323
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .turnin 1239 >>Turn in The Severed Head
-    .turnin 1202 >>Turn in The Theramore Docks
+    .turnin -1202,1 >>Turn in The Theramore Docks
     .accept 1240 >>Accept The Troll Witchdoctor
     .target Nazeer Bloodpike
     *The Troll Witchdoctor: keep it, you turn it in when you go to Kin'weelay in Stranglethorn Vale

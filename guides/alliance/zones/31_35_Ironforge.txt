@@ -22,12 +22,14 @@ step
     .accept 2929 >>Accept The Grand Betrayal
     .target High Tinker Mekkatorque
     *The Grand Betrayal: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 43
 step
     .goto Ironforge,74.97,12.48
     >>Talk to |cRXP_FRIENDLY_Librarian Mae Paledust|r
     .accept 1050 >>Accept Mythology of the Titans
     .target Librarian Mae Paledust
     *Mythology of the Titans: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    .maxlevel 47
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
@@ -56,17 +58,19 @@ step
     .target Talvash del Kissel
     *Only if you have done Return of the Ring (2947)
     .isQuestTurnedIn 2947
+    .maxlevel 43
 step
     .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Gnome Improvement)
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Gnome Improvement)
     *The arrow points to your next stop
-    .complete 2948,2
-    .complete 2948,1
+    .complete -2948,2
+    .complete -2948,1
     .isOnQuest 2948
+    .maxlevel 43
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2948 >>Turn in Gnome Improvement
+    .turnin -2948,1 >>Turn in Gnome Improvement
     .target Talvash del Kissel
     .isOnQuest 2948

@@ -22,40 +22,54 @@ step
     .goto Westfall,30.01,86.02
     >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
     .accept 104 >>Accept The Coastal Menace
+    .target Captain Grayson
+    .maxlevel 26
+step
+    .goto Westfall,30.01,86.02
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
     .accept 152 >>Accept The Coast Isn't Clear
     .target Captain Grayson
+    .maxlevel 25
 step
     .goto Westfall,42.22,82.61
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
     *Oh Brother...: keep it, you turn it in when you go to Wilder Thistlenettle in Stormwind City
-    .complete 167,1
+    .complete -167,1
     .mob Foreman Thistlenettle
     .isOnQuest 167
+    .maxlevel 26
 step
     .goto Westfall,45.40,70.40
     >>Click |cRXP_PICK_Spellbook|r
     .accept 78142 >>Accept Bewitchments and Glamours
+    .maxlevel 26
 step
     .goto Westfall,45.40,70.40
     >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Bewitchments and Glamours|r (Bewitchments and Glamours)
     *Bewitchments and Glamours: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 78142,1
+    .complete -78142,1
+    .isOnQuest 78142
+    .maxlevel 26
 step
     .goto Westfall,41.75,59.40
     >>Kill |cRXP_ENEMY_Dust Devil|r. Loot |cRXP_LOOT_Dust Devil Debris|r (Devils in Westfall)
     *Devils in Westfall: keep it, you turn it in when you go to Collin Mauren in Stormwind City
-    .complete 1076,1
+    .complete -1076,1
     .mob Dust Devil
     .isOnQuest 1076
+    .maxlevel 27
 step
     .goto Westfall,52.70,53.80
     >>Click |cRXP_PICK_Gnomish Tome|r
     .accept 79093 >>Accept Rumi of Gnomeregan: The Collected Works
+    .maxlevel 26
 step
     .goto Westfall,52.70,53.80
     >>Open |cRXP_PICK_Gnomish Tome|r. Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Rumi of Gnomeregan: The Collected Works)
     *Rumi of Gnomeregan: The Collected Works: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 79093,1
+    .complete -79093,1
+    .isOnQuest 79093
+    .maxlevel 26
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -64,16 +78,21 @@ step
     *The Defias Brotherhood: done inside The Deadmines. Pick it up now, finish it with a group
     *Only if you have done The Defias Brotherhood (155, in the 11-15 guide)
     .isQuestTurnedIn 155
+    .maxlevel 28
 step
     .goto Westfall,44.47,8.75
     >>Kill |cRXP_ENEMY_Murloc Coastrunner|r (The Coast Isn't Clear)
-    .complete 152,1
+    .complete -152,1
     .mob Murloc Coastrunner
+    .isOnQuest 152
+    .maxlevel 25
 step
     .goto Westfall,28.44,32.85
     >>Kill |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
-    .complete 152,2
+    .complete -152,2
     .mob Murloc Warrior
+    .isOnQuest 152
+    .maxlevel 25
 step
     .goto Westfall,37.41,50.70
     >>Click |cRXP_PICK_Burned-Out Remains|r
@@ -83,20 +102,24 @@ step
     .goto Westfall,26.77,72.12
     >>Kill |cRXP_ENEMY_Murloc Tidehunter|r (The Coast Isn't Clear)
     >>Kill |cRXP_ENEMY_Murloc Oracle|r (The Coast Isn't Clear)
-    .complete 152,3
-    .complete 152,4
+    .complete -152,3
+    .complete -152,4
     .mob Murloc Tidehunter
     .mob Murloc Oracle
+    .isOnQuest 152
+    .maxlevel 25
 step
     .goto Westfall,29.27,75.95
     >>Kill |cRXP_ENEMY_Old Murk-Eye|r. Loot |cRXP_LOOT_Scale of Old Murk-Eye|r (The Coastal Menace)
-    .complete 104,1
+    .complete -104,1
     .mob Old Murk-Eye
+    .isOnQuest 104
+    .maxlevel 26
 step
     .goto Westfall,30.01,86.02
     >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
-    .turnin 104 >>Turn in The Coastal Menace
-    .turnin 152 >>Turn in The Coast Isn't Clear
+    .turnin -104,1 >>Turn in The Coastal Menace
+    .turnin -152,1 >>Turn in The Coast Isn't Clear
     .target Captain Grayson
 step
     .goto Westfall,41.51,66.73

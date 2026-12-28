@@ -62,9 +62,11 @@ step << Orc/Skyborne/Tauren/Troll
     .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
     .target Sage Truthseeker
     *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    .maxlevel 47
 step
     .goto Thunder Bluff,35.97,59.92
     >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
     .accept 1102 >>Accept A Vengeful Fate
     .target Auld Stonespire
     *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .maxlevel 42

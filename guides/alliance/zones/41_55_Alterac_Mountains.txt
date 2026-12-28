@@ -20,21 +20,24 @@ step
     .goto Alterac Mountains,35.58,54.42
     >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Star of Xil'yeh|r (The Star, the Hand and the Heart)
     *The Star, the Hand and the Heart: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
-    .complete 735,1
+    .complete -735,1
     .mob Grel'borg the Miser
     .isOnQuest 735
+    .maxlevel 55
 step
     .goto Alterac Mountains,17.80,65.95
     >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r
     .accept 96771 >>Accept Vengeance of the Highborne
     .target Ranath Nightstride
     *Vengeance of the Highborne: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+    .maxlevel 56
 step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
     .accept 96770 >>Accept The Witch Doctor's Head
     .target Archmage Lan'dalock
     *The Witch Doctor's Head: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 57
 step
     .goto Alterac Mountains,15.30,73.93
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r

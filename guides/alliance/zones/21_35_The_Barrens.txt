@@ -39,6 +39,7 @@ step
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
     *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto The Barrens,48.18,32.78
     >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
@@ -75,23 +76,28 @@ step
     .accept 6626 >>Accept A Host of Evil (level 28)
     .target Myriam Moonsinger
     *A Host of Evil: a quest of Razorfen Downs, done there or close by
+    .maxlevel 43
 step
     .goto The Barrens,47.05,91.74
     >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
-    .complete 6626,2
+    .complete -6626,2
     .mob Razorfen Thornweaver
+    .isOnQuest 6626
+    .maxlevel 43
 step
     .goto The Barrens,47.30,89.89
     >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
     >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
-    .complete 6626,1
-    .complete 6626,3
+    .complete -6626,1
+    .complete -6626,3
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
+    .isOnQuest 6626
+    .maxlevel 43
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .turnin 6626 >>Turn in A Host of Evil
+    .turnin -6626,1 >>Turn in A Host of Evil
     .target Myriam Moonsinger
 step
     .goto The Barrens,63.35,38.45

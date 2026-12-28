@@ -30,6 +30,7 @@ step
     .target Razzeric
     *Only if you have done The Eighteenth Pilot (1186, in the 31-35 guide)
     .isQuestTurnedIn 1186
+    .maxlevel 51
 step
     .goto Thousand Needles,80.33,76.09
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
@@ -70,8 +71,9 @@ step
 step
     .goto Dustwallow Marsh,54.07,56.49
     >>Open |cRXP_PICK_Gizmorium Shipping Crate|r. Loot |cRXP_LOOT_Seaforium Booster|r (Razzeric's Tweaking)
-    .complete 1187,1
+    .complete -1187,1
     .isOnQuest 1187
+    .maxlevel 51
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
@@ -81,7 +83,7 @@ step
 step
     .goto Thousand Needles,80.33,76.09
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
-    .turnin 1187 >>Turn in Razzeric's Tweaking
+    .turnin -1187,1 >>Turn in Razzeric's Tweaking
     .target Razzeric
     .isOnQuest 1187
 step

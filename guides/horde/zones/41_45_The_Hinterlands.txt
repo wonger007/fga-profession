@@ -19,9 +19,10 @@ step
     .goto The Hinterlands,23.41,58.06
     >>Place the grim message. (Grim Message)
     *Grim Message: keep it, you turn it in when you go to Nimboya in Stranglethorn Vale
-    .complete 2932,1
+    .complete -2932,1
     .use 15002
     .isOnQuest 2932
+    .maxlevel 52
 step
     .goto The Hinterlands,23.00,57.71
     >>Click |cRXP_PICK_Venom Bottle|r
@@ -31,37 +32,49 @@ step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .turnin 2933 >>Turn in Venom Bottles
+    .target Apothecary Lydon
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .accept 2934 >>Accept Undamaged Venom Sac
     .target Apothecary Lydon
     *Undamaged Venom Sac: needed for quests in Zul'Farrak
+    .maxlevel 56
 step
     .goto The Hinterlands,28.56,46.05
     >>Go to |cRXP_PICK_Highvale Report|r and do what the quest asks (Lines of Communication)
     >>Go to |cRXP_PICK_Highvale Notes|r and do what the quest asks (Lines of Communication)
-    .complete 2995,3
-    .complete 2995,2
+    .complete -2995,3
+    .complete -2995,2
     .isOnQuest 2995
+    .maxlevel 58
 step
     .goto The Hinterlands,31.99,46.82
     >>Go to |cRXP_PICK_Highvale Records|r and do what the quest asks (Lines of Communication)
     *Lines of Communication: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 2995,1
+    .complete -2995,1
     .isOnQuest 2995
+    .maxlevel 58
 step
     .goto The Hinterlands,30.73,46.90
     >>Talk to |cRXP_FRIENDLY_Rin'ji|r
     .accept 2742 >>Accept Rin'ji is Trapped! (level 42)
     .target Rin'ji
+    .maxlevel 58
 step
     .goto The Hinterlands,34.58,56.33
     >>Escort Rin'ji to safety (Rin'ji is Trapped!)
-    .complete 2742,1
+    .complete -2742,1
+    .isOnQuest 2742
+    .maxlevel 58
 step
     .goto The Hinterlands,34.76,68.27
     >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
     *Undamaged Venom Sac: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
-    .complete 2934,1
+    .complete -2934,1
     .mob Witherbark Broodguard
+    .isOnQuest 2934
+    .maxlevel 56
 step
     .goto The Hinterlands,33.75,75.21
     >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
@@ -81,17 +94,24 @@ step
     .goto The Hinterlands,36.00,72.80
     >>Click |cRXP_PICK_Book|r
     .accept 81954 >>Accept Venomous Journeys
+    .maxlevel 56
 step
     .goto The Hinterlands,36.00,72.80
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Venomous Journeys|r (Venomous Journeys)
     *Venomous Journeys: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 81954,1
+    .complete -81954,1
+    .isOnQuest 81954
+    .maxlevel 56
 step
     .goto The Hinterlands,86.30,59.01
     >>Click |cRXP_PICK_Rin'ji's Secret|r
-    .turnin 2742 >>Turn in Rin'ji is Trapped!
+    .turnin -2742,1 >>Turn in Rin'ji is Trapped!
+step
+    .goto The Hinterlands,86.30,59.01
+    >>Click |cRXP_PICK_Rin'ji's Secret|r
     .accept 2782 >>Accept Rin'ji's Secret (level 42)
     *Rin'ji's Secret: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .isQuestTurnedIn 2742
 step
     .goto The Hinterlands,78.80,78.25
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r

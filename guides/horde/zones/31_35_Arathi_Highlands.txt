@@ -26,24 +26,38 @@ step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
     .turnin -638,1 >>Turn in Trollbane if you have it
+    .target Zengu
+    .isOnQuest 638
+step
+    .goto Arathi Highlands,73.80,33.96
+    >>Talk to |cRXP_FRIENDLY_Zengu|r
     .accept 639 >>Accept Sigil of Strom (level 32)
     .target Zengu
+    .maxlevel 46
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
     .turnin 655 >>Turn in Hammerfall
+    .target Tor'gan
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
     .accept 672 >>Accept Raising Spirits
     .target Tor'gan
+    .maxlevel 42
 step
     .goto Arathi Highlands,73.41,36.89
     >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
     .accept 97539 >>Accept Silky Sutures
     .target Doctor Gregory Victor
+    .maxlevel 45
 step
     .goto Arathi Highlands,69.94,50.23
     >>Kill |cRXP_ENEMY_Plains Creeper|r. Loot |cRXP_LOOT_Surgical Spidersilk|r (Silky Sutures)
-    .complete 97539,1
+    .complete -97539,1
     .mob Plains Creeper
+    .isOnQuest 97539
+    .maxlevel 45
 step
     .goto Arathi Highlands,61.22,57.40
     >>Kill |cRXP_ENEMY_Hammerfall Peon|r or |cRXP_ENEMY_Hammerfall Grunt|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
@@ -52,120 +66,172 @@ step
     .collect 4614,1,635
     .use 4614
     .accept 635 >>Accept Crystal in the Mountains
+    .maxlevel 43
 step
     .goto Arathi Highlands,28.33,63.36
     >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Sigil of Strom|r (Sigil of Strom)
-    .complete 639,1
+    .complete -639,1
     .mob Syndicate Prowler
     .mob Syndicate Conjuror
     .mob Syndicate Magus
+    .isOnQuest 639
+    .maxlevel 46
 step
     .goto Arathi Highlands,41.03,44.80
     >>Kill |cRXP_ENEMY_Highland Strider|r or |cRXP_ENEMY_Highland Thrasher|r. Loot |cRXP_LOOT_Highland Raptor Eye|r (Raising Spirits)
-    .complete 672,1
+    .complete -672,1
     .mob Highland Strider
     .mob Highland Thrasher
+    .isOnQuest 672
+    .maxlevel 42
 step
     .goto Arathi Highlands,54.18,38.09
     >>Kill |cRXP_ENEMY_Marcel Dabyrie|r. Loot |cRXP_LOOT_Marcel's Head|r (To Steal From Thieves)
     >>Kill |cRXP_ENEMY_Fardel Dabyrie|r. Loot |cRXP_LOOT_Fardel's Head|r (To Steal From Thieves)
-    .complete 1164,2
-    .complete 1164,3
+    .complete -1164,2
+    .complete -1164,3
     .mob Marcel Dabyrie
     .mob Fardel Dabyrie
     .isOnQuest 1164
+    .maxlevel 45
 step
     .goto Arathi Highlands,56.38,36.09
     >>Kill |cRXP_ENEMY_Kenata Dabyrie|r. Loot |cRXP_LOOT_Kenata's Head|r (To Steal From Thieves)
     *To Steal From Thieves: keep it, you turn it in when you go to Genavie Callow in Undercity
-    .complete 1164,1
+    .complete -1164,1
     .mob Kenata Dabyrie
     .isOnQuest 1164
+    .maxlevel 45
 step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin 635 >>Turn in Crystal in the Mountains
+    .turnin -635 >>Turn in Crystal in the Mountains
+step
+    .goto Arathi Highlands,62.50,33.73
+    >>Click |cRXP_PICK_Shards of Myzrael|r
     .accept 642 >>Accept The Princess Trapped
+    .maxlevel 46
 step
     .goto Arathi Highlands,73.41,36.89
     >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
-    .turnin 97539 >>Turn in Silky Sutures
+    .turnin -97539,1 >>Turn in Silky Sutures
+    .target Doctor Gregory Victor
+step
+    .goto Arathi Highlands,73.41,36.89
+    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
     .accept 92519 >>Accept Ward Restocking
     .target Doctor Gregory Victor
+    .isQuestTurnedIn 97539
+    .maxlevel 45
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 672 >>Turn in Raising Spirits
+    .turnin -672,1 >>Turn in Raising Spirits
+    .target Tor'gan
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
     .accept 674 >>Accept Raising Spirits
     .target Tor'gan
+    .isQuestTurnedIn 672
 step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
-    .turnin 639 >>Turn in Sigil of Strom
+    .turnin -639,1 >>Turn in Sigil of Strom
     .target Zengu
 step
     .goto Arathi Highlands,72.64,33.93
     >>Talk to |cRXP_FRIENDLY_Gor'mul|r
-    .turnin 674 >>Turn in Raising Spirits
+    .turnin -674 >>Turn in Raising Spirits
+    .target Gor'mul
+step
+    .goto Arathi Highlands,72.64,33.93
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
     .accept 675 >>Accept Raising Spirits
     .target Gor'mul
+    .isQuestTurnedIn 674
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 675 >>Turn in Raising Spirits
+    .turnin -675 >>Turn in Raising Spirits
+    .target Tor'gan
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
     .accept 701 >>Accept Guile of the Raptor
     .target Tor'gan
+    .isQuestTurnedIn 675
+    .maxlevel 46
 step
     .goto Arathi Highlands,73.60,65.20
     >>Click |cRXP_PICK_Scrolls|r
     .accept 79949 >>Accept A Web of Lies: Debunking Myths and Legends
+    .maxlevel 43
 step
     .goto Arathi Highlands,73.60,65.20
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
     *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79949,1
+    .complete -79949,1
+    .isOnQuest 79949
+    .maxlevel 43
 step
     .goto Arathi Highlands,50.38,67.50
     >>Kill |cRXP_ENEMY_Highland Fleshstalker|r. Loot |cRXP_LOOT_Raptor Heart|r (Guile of the Raptor)
-    .complete 701,1
+    .complete -701,1
     .mob Highland Fleshstalker
+    .isOnQuest 701
+    .maxlevel 46
 step
     .goto Arathi Highlands,60.22,58.93
     >>Open |cRXP_PICK_Packaged Tonics|r. Loot |cRXP_LOOT_Packaged Tonics|r (Ward Restocking)
-    .complete 92519,1
+    .complete -92519,1
+    .isOnQuest 92519
+    .maxlevel 45
 step
     .goto Arathi Highlands,73.41,36.89
     >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
-    .turnin 92519 >>Turn in Ward Restocking
+    .turnin -92519,1 >>Turn in Ward Restocking
     .target Doctor Gregory Victor
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 701 >>Turn in Guile of the Raptor
-    .accept 702 >>Accept Guile of the Raptor
+    .turnin -701,1 >>Turn in Guile of the Raptor
     .target Tor'gan
-step
-    .goto Arathi Highlands,72.64,33.93
-    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
-    .turnin 702 >>Turn in Guile of the Raptor
-    .accept 847 >>Accept Guile of the Raptor
-    .target Gor'mul
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 847 >>Turn in Guile of the Raptor
+    .accept 702 >>Accept Guile of the Raptor
+    .target Tor'gan
+    .isQuestTurnedIn 701
+step
+    .goto Arathi Highlands,72.64,33.93
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    .turnin -702 >>Turn in Guile of the Raptor
+    .target Gor'mul
+step
+    .goto Arathi Highlands,72.64,33.93
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    .accept 847 >>Accept Guile of the Raptor
+    .target Gor'mul
+    .isQuestTurnedIn 702
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    .turnin -847 >>Turn in Guile of the Raptor
     .target Tor'gan
 step
     .goto Arathi Highlands,81.82,35.85
     >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
-    .complete 642,1
+    .complete -642,1
     .mob Drywhisker Kobold
     .mob Drywhisker Digger
     .mob Drywhisker Surveyor
+    .isOnQuest 642
+    .maxlevel 46
 step
     .goto Arathi Highlands,84.31,30.95
     >>Click |cRXP_PICK_Iridescent Shards|r
-    .turnin 642 >>Turn in The Princess Trapped
+    .turnin -642,1 >>Turn in The Princess Trapped
 step
     .goto Arathi Highlands,84.31,30.95
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
@@ -174,6 +240,8 @@ step
     .goto Arathi Highlands,84.31,30.95
     >>Click |cRXP_PICK_Iridescent Shards|r
     .accept 651 >>Accept Stones of Binding
+    .isQuestTurnedIn 642
+    .maxlevel 47
 step
     .goto Arathi Highlands,74.24,33.92
     >>Talk to |cRXP_FRIENDLY_Drum Fel|r
@@ -181,23 +249,29 @@ step
     .target Drum Fel
     *Only if you have done Call to Arms (677, in the 28-30 guide)
     .isQuestTurnedIn 677
+    .maxlevel 47
 step
     .goto Arathi Highlands,66.70,29.72
     >>Open |cRXP_PICK_Stone of East Binding|r. Loot |cRXP_LOOT_Cresting Key|r (Stones of Binding)
-    .complete 651,2
+    .complete -651,2
+    .isOnQuest 651
+    .maxlevel 47
 step
     .goto Arathi Highlands,52.04,50.73
     >>Open |cRXP_PICK_Stone of Outer Binding|r. Loot |cRXP_LOOT_Thundering Key|r (Stones of Binding)
-    .complete 651,3
+    .complete -651,3
+    .isOnQuest 651
+    .maxlevel 47
 step
     .goto Arathi Highlands,53.10,75.93
     >>Kill |cRXP_ENEMY_Boulderfist Brute|r (Call to Arms)
     >>Kill |cRXP_ENEMY_Boulderfist Magus|r (Call to Arms)
-    .complete 678,1
-    .complete 678,2
+    .complete -678,1
+    .complete -678,2
     .mob Boulderfist Brute
     .mob Boulderfist Magus
     .isOnQuest 678
+    .maxlevel 47
 step
     .goto Arathi Highlands,31.78,82.68
     >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
@@ -211,14 +285,16 @@ step
 step
     .goto Arathi Highlands,25.46,30.11
     >>Open |cRXP_PICK_Stone of West Binding|r. Loot |cRXP_LOOT_Burning Key|r (Stones of Binding)
-    .complete 651,1
+    .complete -651,1
+    .isOnQuest 651
+    .maxlevel 47
 step
     .goto Arathi Highlands,36.23,57.38
     >>Click |cRXP_PICK_Stone of Inner Binding|r
-    .turnin 651 >>Turn in Stones of Binding
+    .turnin -651,1 >>Turn in Stones of Binding
 step
     .goto Arathi Highlands,74.24,33.92
     >>Talk to |cRXP_FRIENDLY_Drum Fel|r
-    .turnin 678 >>Turn in Call to Arms
+    .turnin -678,1 >>Turn in Call to Arms
     .target Drum Fel
     .isOnQuest 678

@@ -23,9 +23,15 @@ step
     .goto Desolace,66.52,7.91
     >>Talk to |cRXP_FRIENDLY_Brother Anton|r
     .turnin -6141,1 >>Turn in Brother Anton if you have it
+    .target Brother Anton
+    .isOnQuest 6141
+step
+    .goto Desolace,66.52,7.91
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
     .accept 261 >>Accept Down the Scarlet Path
     .target Brother Anton
     *Down the Scarlet Path: needed for quests in Scarlet Monastery
+    .maxlevel 48
 step
     .goto Desolace,66.20,9.63
     >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
@@ -33,6 +39,7 @@ step
     .target Kreldig Ungor
     *Only if you have done Reagents for Reclaimers Inc. (1459, in the 30-35 guide)
     .isQuestTurnedIn 1459
+    .maxlevel 50
 step
     .goto Desolace,66.20,9.63
     >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
@@ -51,25 +58,31 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r
     .accept 93224 >>Accept Carved Centaur Totems
     .target Captain Pentigast
+    .maxlevel 50
 step
     .goto Desolace,62.33,38.99
     >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
     .accept 5501 >>Accept Bone Collector
     .target Bibbly F'utzbuckle
+    .maxlevel 48
 step
     .goto Desolace,52.18,58.57
     >>Open |cRXP_PICK_Kodo Bones|r. Loot |cRXP_LOOT_Kodo Bone|r (Bone Collector)
-    .complete 5501,1
+    .complete -5501,1
+    .isOnQuest 5501
+    .maxlevel 48
 step
     .goto Desolace,43.47,78.93
     >>Talk to |cRXP_FRIENDLY_Umarak|r
     .accept 96222 >>Accept Khan Hratha
     .target Umarak
+    .maxlevel 52
 step
     .goto Desolace,47.83,61.83
     >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
     .accept 6134 >>Accept Ghost-o-plasm Round Up
     .target Hornizz Brimbuzzle
+    .maxlevel 48
 step
     .goto Desolace,47.51,54.62
     >>Click |cRXP_PICK_Extinguished Campfire|r
@@ -87,6 +100,7 @@ step
     .target Azore Aldamort
     *Only if you have done The Visiting Mage (93464, starts in Swamp of Sorrows)
     .isQuestTurnedIn 93464
+    .maxlevel 50
 step
     .goto Desolace,36.11,30.45
     >>Click |cRXP_PICK_Karnitol's Chest|r
@@ -100,92 +114,105 @@ step
 step
     .goto Desolace,29.55,52.00
     >>Kill |cRXP_ENEMY_Khan Hratha|r (elite, bring help). Loot |cRXP_LOOT_Maraudine Key Fragment|r (Khan Hratha)
-    .complete 96222,1
+    .complete -96222,1
     .mob Khan Hratha
+    .isOnQuest 96222
+    .maxlevel 52
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
     *Shadowshard Fragments: keep it, you turn it in when you go to Archmage Tervosh in Dustwallow Marsh
-    .complete 7070,1
+    .complete -7070,1
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
     .isOnQuest 7070
+    .maxlevel 52
 step
     .goto Desolace,33.95,53.50
     >>Talk to |cRXP_FRIENDLY_Melizza Brimbuzzle|r
     .accept 6132 >>Accept Get Me Out of Here!
     .target Melizza Brimbuzzle
+    .maxlevel 48
 step
     .goto Desolace,40.15,61.58
     >>Melizza Brimbuzzle escorted to safety (Get Me Out of Here!)
-    .complete 6132,1
+    .complete -6132,1
+    .isOnQuest 6132
+    .maxlevel 48
 step
     .goto Desolace,43.47,78.93
     >>Talk to |cRXP_FRIENDLY_Umarak|r
-    .turnin 96222 >>Turn in Khan Hratha
+    .turnin -96222,1 >>Turn in Khan Hratha
     .target Umarak
 step
     .goto Desolace,51.79,83.52
     >>Kill |cRXP_ENEMY_Doomwarder Captain|r or |cRXP_ENEMY_Kaskk|r. Loot |cRXP_LOOT_Doomwarder Blood|r (Reagents for Reclaimers Inc.)
     >>Kill |cRXP_ENEMY_Nether Sorceress|r or |cRXP_ENEMY_Nether Sister|r. Loot |cRXP_LOOT_Nether Wing|r (Reagents for Reclaimers Inc.)
-    .complete 1466,3
-    .complete 1466,2
+    .complete -1466,3
+    .complete -1466,2
     .mob Doomwarder Captain
     .mob Kaskk
     .mob Nether Sorceress
     .mob Nether Sister
     .isOnQuest 1466
+    .maxlevel 50
 step
     .goto Desolace,63.86,88.83
     >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
     >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
-    .complete 261,1
-    .complete 6134,1
+    .complete -261,1
+    .complete -6134,1
     .use 15848
     .mob Undead Ravager
     .mob Centaur Spectre
+    .isOnQuest 261,6134
+    .maxlevel 48
 step
     .goto Desolace,80.87,76.54
     >>Kill |cRXP_ENEMY_Gimashi|r. Loot |cRXP_LOOT_Gimashi's Findings|r (Notes on Draenethyst)
-    .complete 93465,1
+    .complete -93465,1
     .mob Gimashi
     .isOnQuest 93465
+    .maxlevel 50
 step
     .goto Desolace,69.28,76.40
     >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
-    .complete 93224,1
+    .complete -93224,1
     .mob Magram Guardian
     .mob Magram Stormer
     .mob Magram Wrangler
+    .isOnQuest 93224
+    .maxlevel 50
 step
     .goto Desolace,56.88,75.49
     >>Kill |cRXP_ENEMY_Mage Hunter|r. Loot |cRXP_LOOT_Felhound Brain|r (Reagents for Reclaimers Inc.)
-    .complete 1466,1
+    .complete -1466,1
     .mob Mage Hunter
     .isOnQuest 1466
+    .maxlevel 50
 step
     .goto Desolace,47.83,61.83
     >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
-    .turnin 6132 >>Turn in Get Me Out of Here!
-    .turnin 6134 >>Turn in Ghost-o-plasm Round Up
+    .turnin -6132,1 >>Turn in Get Me Out of Here!
+    .turnin -6134,1 >>Turn in Ghost-o-plasm Round Up
     .target Hornizz Brimbuzzle
 step
     .goto Desolace,62.33,38.99
     >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
     .turnin 79229 >>Turn in Highway Robbery
-    .turnin 5501 >>Turn in Bone Collector
+    .turnin -5501,1 >>Turn in Bone Collector
     .accept 79235 >>Accept On the Lam
     .target Bibbly F'utzbuckle
     *On the Lam: keep it, you turn it in when you go to Tokal in Stranglethorn Vale
 step
     .goto Desolace,66.66,10.93
     >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r
-    .turnin 93224 >>Turn in Carved Centaur Totems
+    .turnin -93224,1 >>Turn in Carved Centaur Totems
     .target Captain Pentigast
 step
     .goto Desolace,66.20,9.63
     >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
-    .turnin 1466 >>Turn in Reagents for Reclaimers Inc.
+    .turnin -1466,1 >>Turn in Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     .isOnQuest 1466
 step
@@ -207,6 +234,7 @@ step
     .accept 1456 >>Accept The Karnitol Shipwreck
     .target Kreldig Ungor
     .isQuestTurnedIn 1455
+    .maxlevel 48
 step
     .goto Desolace,64.58,10.35
     >>Click |cRXP_PICK_Lost Shipping Crate|r
@@ -215,7 +243,7 @@ step
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin 93465 >>Turn in Notes on Draenethyst
+    .turnin -93465,1 >>Turn in Notes on Draenethyst
     .target Azore Aldamort
     .isOnQuest 93465
 step
@@ -228,14 +256,15 @@ step
 step
     .goto Desolace,29.16,11.34
     >>Kill |cRXP_ENEMY_Slitherblade Sea Witch|r or |cRXP_ENEMY_Slitherblade Tidehunter|r. Loot |cRXP_LOOT_Karnitol's Satchel|r (The Karnitol Shipwreck)
-    .complete 1456,1
+    .complete -1456,1
     .mob Slitherblade Sea Witch
     .mob Slitherblade Tidehunter
     .isOnQuest 1456
+    .maxlevel 48
 step
     .goto Desolace,66.20,9.63
     >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
-    .turnin 1456 >>Turn in The Karnitol Shipwreck
+    .turnin -1456,1 >>Turn in The Karnitol Shipwreck
     .target Kreldig Ungor
     .isOnQuest 1456
 step
@@ -248,8 +277,13 @@ step
 step
     .goto Desolace,66.52,7.91
     >>Talk to |cRXP_FRIENDLY_Brother Anton|r
-    .turnin 261 >>Turn in Down the Scarlet Path
+    .turnin -261,1 >>Turn in Down the Scarlet Path
+    .target Brother Anton
+step
+    .goto Desolace,66.52,7.91
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
     .accept 1052 >>Accept Down the Scarlet Path
     .target Brother Anton
     *Down the Scarlet Path: keep it, you turn it in when you go to Raleigh the Devout in Hillsbrad Foothills
     *Down the Scarlet Path: needed for quests in Scarlet Monastery
+    .isQuestTurnedIn 261

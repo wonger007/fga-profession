@@ -17,6 +17,7 @@ step
     .accept 7041 >>Accept Vyletongue Corruption
     .target Talendria
     *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group
+    .maxlevel 58
 step
     .goto Desolace,63.83,10.67
     >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r
@@ -29,13 +30,16 @@ step
     .accept 7028 >>Accept Twisted Evils
     .target Willow
     *Twisted Evils: a quest of Maraudon, done there or close by
+    .maxlevel 58
 step
     .goto Desolace,29.66,60.48
     >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
-    .complete 7028,1
+    .complete -7028,1
     .mob The Nameless Prophet
     .mob Cursed Centaur
     .mob Spirit of Gelk
+    .isOnQuest 7028
+    .maxlevel 58
 step
     .goto Desolace,31.90,63.80
     >>Talk to |cRXP_FRIENDLY_Cavindra|r
@@ -52,5 +56,5 @@ step
 step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r
-    .turnin 7028 >>Turn in Twisted Evils
+    .turnin -7028,1 >>Turn in Twisted Evils
     .target Willow

@@ -20,9 +20,15 @@ step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
     .turnin -968,1 >>Turn in The Powers Below if you have it
+    .target Gerrig Bonegrip
+    .isOnQuest 968
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
     .accept 971 >>Accept Knowledge in the Deeps
     .target Gerrig Bonegrip
     *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+    .maxlevel 30
 step
     .goto Ironforge,69.18,50.55
     >>Talk to |cRXP_FRIENDLY_Gnoarn|r
@@ -42,18 +48,20 @@ step
     .target Lomac Gearstrip
     *Only if you have done An Old Colleague (1072, starts in Stonetalon Mountains)
     .isQuestTurnedIn 1072
+    .maxlevel 27
 step
     .goto Ironforge,72.08,51.88
     >>Bring |cRXP_LOOT_Elixir of Minor Fortitude|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
     >>Bring |cRXP_LOOT_Minor Mana Potion|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
     *The arrow points to your next stop
-    .complete 1073,2
-    .complete 1073,1
+    .complete -1073,2
+    .complete -1073,1
     .isOnQuest 1073
+    .maxlevel 27
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
-    .turnin 1073 >>Turn in Ineptitude + Chemicals = Fun
+    .turnin -1073,1 >>Turn in Ineptitude + Chemicals = Fun
     .target Lomac Gearstrip
     .isOnQuest 1073
 step

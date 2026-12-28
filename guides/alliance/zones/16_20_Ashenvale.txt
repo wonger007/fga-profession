@@ -22,8 +22,14 @@ step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .turnin -1133,1 >>Turn in Journey to Astranaar if you have it
+    .target Shindrell Swiftfire
+    .isOnQuest 1133
+step
+    .goto Ashenvale,34.67,48.84
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .accept 1008 >>Accept The Zoram Strand
     .target Shindrell Swiftfire
+    .maxlevel 25
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
@@ -37,32 +43,48 @@ step
     .target Delgren the Purifier
     *Only if you have done The Tower of Althalaxx (967, starts in Darkshore)
     .isQuestTurnedIn 967
+    .maxlevel 27
 step
     .goto Ashenvale,11.18,29.25
     >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot |cRXP_LOOT_Wrathtail Head|r (The Zoram Strand)
-    .complete 1008,1
+    .complete -1008,1
     .mob Wrathtail Razortail
     .mob Wrathtail Sea Witch
     .mob Wrathtail Sorceress
+    .isOnQuest 1008
+    .maxlevel 25
 step
     .goto Ashenvale,20.31,42.33
     >>Talk to |cRXP_FRIENDLY_Teronis' Corpse|r
     .turnin 991 >>Turn in Raene's Cleansing
+    .target Teronis' Corpse
+step
+    .goto Ashenvale,20.31,42.33
+    >>Talk to |cRXP_FRIENDLY_Teronis' Corpse|r
     .accept 1023 >>Accept Raene's Cleansing (level 18)
     .target Teronis' Corpse
+    .maxlevel 27
 step
     .goto Ashenvale,20.48,43.25
     >>Kill |cRXP_ENEMY_Saltspittle Warrior|r, |cRXP_ENEMY_Saltspittle Puddlejumper|r or |cRXP_ENEMY_Saltspittle Oracle|r. Loot |cRXP_LOOT_Glowing Gem|r (Raene's Cleansing)
-    .complete 1023,1
+    .complete -1023,1
     .mob Saltspittle Warrior
     .mob Saltspittle Puddlejumper
     .mob Saltspittle Oracle
+    .isOnQuest 1023
+    .maxlevel 27
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
-    .turnin 1008 >>Turn in The Zoram Strand
+    .turnin -1008,1 >>Turn in The Zoram Strand
+    .target Shindrell Swiftfire
+step
+    .goto Ashenvale,34.67,48.84
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .accept 1134 >>Accept Pridewings of Stonetalon (level 18)
     .target Shindrell Swiftfire
+    .isQuestTurnedIn 1008
+    .maxlevel 27
 step
     .goto Ashenvale,34.89,49.79
     >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
@@ -72,14 +94,16 @@ step
 step
     .goto Stonetalon Mountains,53.03,39.69
     >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
-    .complete 1134,1
+    .complete -1134,1
     .mob Pridewing Skyhunter
     .mob Pridewing Wyvern
     .mob Pridewing Consort
+    .isOnQuest 1134
+    .maxlevel 27
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
-    .turnin 1134 >>Turn in Pridewings of Stonetalon
+    .turnin -1134,1 >>Turn in Pridewings of Stonetalon
     .target Shindrell Swiftfire
 step
     .goto Ashenvale,35.77,49.10
@@ -90,26 +114,32 @@ step
 step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .turnin 1023 >>Turn in Raene's Cleansing
+    .turnin -1023,1 >>Turn in Raene's Cleansing
+    .target Raene Wolfrunner
+step
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
     .accept 1024 >>Accept Raene's Cleansing (level 18)
     .target Raene Wolfrunner
+    .isQuestTurnedIn 1023
 step
     .goto Ashenvale,53.54,46.22
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
-    .turnin 1024 >>Turn in Raene's Cleansing
+    .turnin -1024 >>Turn in Raene's Cleansing
     .target Shael'dryn
 step
     .goto Ashenvale,31.62,30.68
     >>Kill |cRXP_ENEMY_Dark Strand Cultist|r, |cRXP_ENEMY_Dark Strand Excavator|r or |cRXP_ENEMY_Dark Strand Adept|r. Loot |cRXP_LOOT_Glowing Soul Gem|r (The Tower of Althalaxx)
-    .complete 970,1
+    .complete -970,1
     .mob Dark Strand Cultist
     .mob Dark Strand Excavator
     .mob Dark Strand Adept
     .isOnQuest 970
+    .maxlevel 27
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
-    .turnin 970 >>Turn in The Tower of Althalaxx
+    .turnin -970,1 >>Turn in The Tower of Althalaxx
     .target Delgren the Purifier
     .isOnQuest 970
 step
@@ -121,30 +151,41 @@ step
     >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
     .accept 1010 >>Accept Bathran's Hair (level 20)
     .target Orendil Broadleaf
+    .maxlevel 26
 step
     .goto Ashenvale,14.79,31.29
     >>Talk to |cRXP_FRIENDLY_Talen|r
     .accept 1007 >>Accept The Ancient Statuette
     .target Talen
+    .maxlevel 26
 step
     .goto Ashenvale,14.20,20.64
     >>Open |cRXP_PICK_Ancient Statuette|r. Loot |cRXP_LOOT_Ancient Statuette|r (The Ancient Statuette)
-    .complete 1007,1
+    .complete -1007,1
+    .isOnQuest 1007
+    .maxlevel 26
 step
     .goto Ashenvale,14.79,31.29
     >>Talk to |cRXP_FRIENDLY_Talen|r
-    .turnin 1007 >>Turn in The Ancient Statuette
+    .turnin -1007,1 >>Turn in The Ancient Statuette
     .target Talen
 step
     .goto Ashenvale,31.86,22.94
     >>Open |cRXP_PICK_Plant Bundle|r. Loot |cRXP_LOOT_Bathran's Hair|r (Bathran's Hair)
-    .complete 1010,1
+    .complete -1010,1
+    .isOnQuest 1010
+    .maxlevel 26
 step
     .goto Ashenvale,26.44,38.59
     >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
-    .turnin 1010 >>Turn in Bathran's Hair
+    .turnin -1010,1 >>Turn in Bathran's Hair
+    .target Orendil Broadleaf
+step
+    .goto Ashenvale,26.44,38.59
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
     .accept 1020 >>Accept Orendil's Cure (level 20)
     .target Orendil Broadleaf
+    .isQuestTurnedIn 1010
 step
     .goto Ashenvale,34.89,49.79
     >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
@@ -154,25 +195,41 @@ step
 step
     .goto Ashenvale,37.37,51.79
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1020 >>Turn in Orendil's Cure
+    .turnin -1020 >>Turn in Orendil's Cure
+    .target Pelturas Whitemoon
+step
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
     .accept 1033 >>Accept Elune's Tear (level 20)
     .target Pelturas Whitemoon
+    .isQuestTurnedIn 1020
+    .maxlevel 28
 step
     .goto Ashenvale,46.12,46.28
     >>Open |cRXP_PICK_Elune's Tear|r. Loot |cRXP_LOOT_Elune's Tear|r (Elune's Tear)
-    .complete 1033,1
+    .complete -1033,1
+    .isOnQuest 1033
+    .maxlevel 28
 step
     .goto Ashenvale,37.37,51.79
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1033 >>Turn in Elune's Tear
+    .turnin -1033,1 >>Turn in Elune's Tear
+    .target Pelturas Whitemoon
+step
+    .goto Ashenvale,37.37,51.79
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
     .accept 1034 >>Accept The Ruins of Stardust (level 20)
     .target Pelturas Whitemoon
+    .isQuestTurnedIn 1033
+    .maxlevel 30
 step
     .goto Ashenvale,33.33,67.98
     >>Open |cRXP_PICK_Stardust Covered Bush|r. Loot |cRXP_LOOT_Handful of Stardust|r (The Ruins of Stardust)
-    .complete 1034,1
+    .complete -1034,1
+    .isOnQuest 1034
+    .maxlevel 30
 step
     .goto Ashenvale,37.37,51.79
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1034 >>Turn in The Ruins of Stardust
+    .turnin -1034,1 >>Turn in The Ruins of Stardust
     .target Pelturas Whitemoon

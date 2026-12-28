@@ -21,13 +21,14 @@ step
 step
     .goto Arathi Highlands,93.83,71.43
     >>Go to |cRXP_PICK_Illari Duskfeather|r and do what the quest asks (No Honor Among Thieves)
-    .complete 79242,1
+    .complete -79242,1
     .target Illari Duskfeather
     .isOnQuest 79242
+    .maxlevel 50
 step
     .goto Arathi Highlands,94.07,69.44
     >>Click |cRXP_PICK_Illari's Loot Cache|r
-    .turnin 79242 >>Turn in No Honor Among Thieves
+    .turnin -79242,1 >>Turn in No Honor Among Thieves
     .isOnQuest 79242
 step
     .goto Arathi Highlands,74.72,36.29
@@ -36,6 +37,7 @@ step
     .target Tor'gan
     *Only if you have done Foul Magics (671, in the 28-30 guide)
     .isQuestTurnedIn 671
+    .maxlevel 50
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
@@ -49,6 +51,7 @@ step
     .target Drum Fel
     *Only if you have done Call to Arms (678, in the 31-35 guide)
     .isQuestTurnedIn 678
+    .maxlevel 50
 step
     .goto Arathi Highlands,74.04,33.07
     >>Talk to |cRXP_FRIENDLY_Korin Fel|r
@@ -56,6 +59,7 @@ step
     .target Korin Fel
     *Only if you have done Call to Arms (678, in the 31-35 guide)
     .isQuestTurnedIn 678
+    .maxlevel 50
 step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
@@ -63,6 +67,7 @@ step
     .target Zengu
     *Only if you have done Sigil of Strom (639, in the 31-35 guide)
     .isQuestTurnedIn 639
+    .maxlevel 50
 step
     .goto Arathi Highlands,53.10,75.93
     >>Kill |cRXP_ENEMY_Boulderfist Brute|r or |cRXP_ENEMY_Boulderfist Magus|r until you get |cRXP_LOOT_Illegible Recipe|r, then use it to start the quest
@@ -71,17 +76,26 @@ step
     .collect 213422,1,79624
     .use 213422
     .accept 79624 >>Accept Anyone Can Cook
+    .maxlevel 50
 step
     .goto Arathi Highlands,57.68,74.65
     >>You already carry |cRXP_LOOT_Illegible Recipe|r (Anyone Can Cook)
     *The arrow points to your next stop
-    .complete 79624,1
+    .complete -79624,1
+    .isOnQuest 79624
+    .maxlevel 50
 step
     .goto Arathi Highlands,57.68,74.65
     >>Talk to |cRXP_FRIENDLY_Skonk|r
-    .turnin 79624 >>Turn in Anyone Can Cook
+    .turnin -79624 >>Turn in Anyone Can Cook
+    .target Skonk
+step
+    .goto Arathi Highlands,57.68,74.65
+    >>Talk to |cRXP_FRIENDLY_Skonk|r
     .accept 79677 >>Accept A Quick Grocery Run
     .target Skonk
+    .isQuestTurnedIn 79624
+    .maxlevel 50
 step
     .goto Arathi Highlands,34.00,80.80
     >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
@@ -89,6 +103,7 @@ step
     .target Captain Steelgut
     *Only if you have done Land Ho! (663, in the 31-35 guide)
     .isQuestTurnedIn 663
+    .maxlevel 50
 step
     .goto Arathi Highlands,33.87,80.55
     >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r
@@ -96,15 +111,17 @@ step
     .target Professor Phizzlethorpe
     *Only if you have done Land Ho! (663, in the 31-35 guide)
     .isQuestTurnedIn 663
+    .maxlevel 50
 step
     .goto Arathi Highlands,33.87,80.60
     >>Defend Professor Phizzlethorpe (Sunken Treasure)
-    .complete 665,1
+    .complete -665,1
     .isOnQuest 665
+    .maxlevel 50
 step
     .goto Arathi Highlands,33.86,80.45
     >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
-    .turnin 665 >>Turn in Sunken Treasure
+    .turnin -665,1 >>Turn in Sunken Treasure
     .target Doctor Draxlegauge
     .isOnQuest 665
 step
@@ -113,6 +130,7 @@ step
     .accept 666 >>Accept Sunken Treasure
     .target Doctor Draxlegauge
     .isQuestTurnedIn 665
+    .maxlevel 50
 step
     .goto Arathi Highlands,32.80,81.48
     >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
@@ -120,6 +138,7 @@ step
     .target First Mate Nilzlix
     *Only if you have done Land Ho! (663, in the 31-35 guide)
     .isQuestTurnedIn 663
+    .maxlevel 50
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
@@ -133,62 +152,71 @@ step
     .target Shakes O'Breen
     *Only if you have done Sunken Treasure (670, starts in Stranglethorn Vale)
     .isQuestTurnedIn 670
+    .maxlevel 55
 step
     .goto Arathi Highlands,31.93,81.82
     >>Defend Shakes O'Breen (Death From Below)
-    .complete 667,1
+    .complete -667,1
     .isOnQuest 667
+    .maxlevel 55
 step
     .goto Arathi Highlands,23.39,85.09
     >>Open |cRXP_PICK_Maiden's Folly Log|r. Loot |cRXP_LOOT_Maiden's Folly Log|r (Deep Sea Salvage)
     >>Open |cRXP_PICK_Maiden's Folly Charts|r. Loot |cRXP_LOOT_Maiden's Folly Charts|r (Deep Sea Salvage)
-    .complete 662,2
-    .complete 662,1
+    .complete -662,2
+    .complete -662,1
     .isOnQuest 662
+    .maxlevel 50
 step
     .goto Arathi Highlands,21.35,84.00
     >>Open |cRXP_PICK_Sealed Barrel|r. Loot |cRXP_LOOT_Smuggler's Spice Blend|r (A Quick Grocery Run)
-    .complete 79677,2
+    .complete -79677,2
+    .isOnQuest 79677
+    .maxlevel 50
 step
     .goto Arathi Highlands,20.65,85.00
     >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
-    .complete 664,2
+    .complete -664,2
     .mob Daggerspine Sorceress
     .isOnQuest 664
+    .maxlevel 50
 step
     .goto Arathi Highlands,20.65,85.10
     >>Open |cRXP_PICK_Spirit of Silverpine Log|r. Loot |cRXP_LOOT_Spirit of Silverpine Log|r (Deep Sea Salvage)
     >>Open |cRXP_PICK_Spirit of Silverpine Charts|r. Loot |cRXP_LOOT_Spirit of Silverpine Charts|r (Deep Sea Salvage)
-    .complete 662,4
-    .complete 662,3
+    .complete -662,4
+    .complete -662,3
     .isOnQuest 662
+    .maxlevel 50
 step
     .goto Arathi Highlands,22.57,86.91
     >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
-    .complete 664,1
+    .complete -664,1
     .mob Daggerspine Raider
     .isOnQuest 664
+    .maxlevel 50
 step
     .goto Arathi Highlands,23.00,88.00
     >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
-    .complete 666,1
+    .complete -666,1
     .isOnQuest 666
+    .maxlevel 50
 step
     .goto Arathi Highlands,32.80,81.48
     >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
-    .turnin 662 >>Turn in Deep Sea Salvage
+    .turnin -662,1 >>Turn in Deep Sea Salvage
     .target First Mate Nilzlix
     .isOnQuest 662
 step
     .goto Arathi Highlands,34.00,80.80
     >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
-    .turnin 664 >>Turn in Drowned Sorrows
+    .turnin -664,1 >>Turn in Drowned Sorrows
     .target Captain Steelgut
     .isOnQuest 664
 step
     .goto Arathi Highlands,33.86,80.45
     >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
-    .turnin 666 >>Turn in Sunken Treasure
+    .turnin -666,1 >>Turn in Sunken Treasure
     .target Doctor Draxlegauge
     .isOnQuest 666
 step
@@ -200,13 +228,13 @@ step
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 667 >>Turn in Death From Below
+    .turnin -667,1 >>Turn in Death From Below
     .target Shakes O'Breen
     .isOnQuest 667
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 668 >>Turn in Sunken Treasure
+    .turnin -668 >>Turn in Sunken Treasure
     .target Shakes O'Breen
     .isOnQuest 668
 step
@@ -220,41 +248,46 @@ step
     .goto Arathi Highlands,19.97,67.51
     >>Kill |cRXP_ENEMY_Boulderfist Shaman|r (elite, bring help) (Call to Arms)
     >>Kill |cRXP_ENEMY_Boulderfist Lord|r (elite, bring help) (Call to Arms)
-    .complete 679,1
-    .complete 679,2
+    .complete -679,1
+    .complete -679,2
     .mob Boulderfist Shaman
     .mob Boulderfist Lord
     .isOnQuest 679
+    .maxlevel 50
 step
     .goto Arathi Highlands,18.59,66.41
     >>Kill |cRXP_ENEMY_Or'Kalar|r (elite, bring help). Loot |cRXP_LOOT_Or'Kalar's Head|r (The Real Threat)
-    .complete 680,1
+    .complete -680,1
     .mob Or'Kalar
     .isOnQuest 680
+    .maxlevel 50
 step
     .goto Arathi Highlands,24.39,58.82
     >>Kill |cRXP_ENEMY_Stromgarde Troll Hunter|r, |cRXP_ENEMY_Stromgarde Defender|r or |cRXP_ENEMY_Stromgarde Vindicator|r (elite, bring help). Loot |cRXP_LOOT_Sigil Fragment|r (The Broken Sigil)
-    .complete 640,1
+    .complete -640,1
     .mob Stromgarde Troll Hunter
     .mob Stromgarde Defender
     .mob Stromgarde Vindicator
     .isOnQuest 640
+    .maxlevel 50
 step
     .goto Arathi Highlands,29.62,62.97
     >>Kill |cRXP_ENEMY_Marez Cowl|r (elite, bring help). Loot |cRXP_LOOT_Befouled Bloodstone Orb|r (Foul Magics)
-    .complete 673,1
+    .complete -673,1
     .mob Marez Cowl
     .isOnQuest 673
+    .maxlevel 50
 step
     .goto Arathi Highlands,36.23,57.38
     >>Click |cRXP_PICK_Stone of Inner Binding|r
     .accept 652 >>Accept Breaking the Keystone
     *Only if you have done Stones of Binding (651, in the 31-35 guide)
     .isQuestTurnedIn 651
+    .maxlevel 52
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 640 >>Turn in The Broken Sigil
+    .turnin -640,1 >>Turn in The Broken Sigil
     .target Tor'gan
     .isOnQuest 640
 step
@@ -266,19 +299,19 @@ step
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 673 >>Turn in Foul Magics
+    .turnin -673,1 >>Turn in Foul Magics
     .target Tor'gan
     .isOnQuest 673
 step
     .goto Arathi Highlands,74.24,33.92
     >>Talk to |cRXP_FRIENDLY_Drum Fel|r
-    .turnin 679 >>Turn in Call to Arms
+    .turnin -679,1 >>Turn in Call to Arms
     .target Drum Fel
     .isOnQuest 679
 step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
-    .turnin 641 >>Turn in Sigil of Thoradin
+    .turnin -641 >>Turn in Sigil of Thoradin
     .target Zengu
     .isOnQuest 641
 step
@@ -287,6 +320,7 @@ step
     .accept 643 >>Accept Sigil of Arathor
     .target Zengu
     .isQuestTurnedIn 641
+    .maxlevel 51
 step
     .goto Arathi Highlands,62.62,34.06
     >>Kill |cRXP_ENEMY_Myzrael|r (elite, bring help). Loot |cRXP_LOOT_Eldritch Shackles|r. You need |cRXP_LOOT_Scroll of Myzrael|r for this, which the quest gives you (Summoning the Princess)
@@ -302,13 +336,14 @@ step
 step
     .goto Arathi Highlands,33.47,52.08
     >>Kill |cRXP_ENEMY_Lieutenant Valorcall|r (elite, bring help). Loot |cRXP_LOOT_Sigil of Arathor|r (Sigil of Arathor)
-    .complete 643,1
+    .complete -643,1
     .mob Lieutenant Valorcall
     .isOnQuest 643
+    .maxlevel 51
 step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
-    .turnin 643 >>Turn in Sigil of Arathor
+    .turnin -643,1 >>Turn in Sigil of Arathor
     .target Zengu
     .isOnQuest 643
 step
@@ -317,27 +352,32 @@ step
     .accept 644 >>Accept Sigil of Trollbane
     .target Zengu
     .isQuestTurnedIn 643
+    .maxlevel 52
 step
     .goto Arathi Highlands,28.36,58.11
     >>Kill |cRXP_ENEMY_Prince Galen Trollbane|r (elite, bring help). Loot |cRXP_LOOT_Sigil of Trollbane|r (Sigil of Trollbane)
-    .complete 644,1
+    .complete -644,1
     .mob Prince Galen Trollbane
     .isOnQuest 644
+    .maxlevel 52
 step
     .goto Hillsbrad Foothills,87.30,41.70
     >>Kill |cRXP_ENEMY_Wild Gryphon|r. Loot |cRXP_LOOT_Hybrid Haunch|r (A Quick Grocery Run)
-    .complete 79677,1
+    .complete -79677,1
     .mob Wild Gryphon
+    .isOnQuest 79677
+    .maxlevel 50
 step
     .goto Arathi Highlands,63.90,30.00
     >>Kill |cRXP_ENEMY_Fozruk|r (elite, bring help). Loot |cRXP_LOOT_Rod of Order|r (Breaking the Keystone)
-    .complete 652,1
+    .complete -652,1
     .mob Fozruk
     .isOnQuest 652
+    .maxlevel 52
 step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
-    .turnin 644 >>Turn in Sigil of Trollbane
+    .turnin -644,1 >>Turn in Sigil of Trollbane
     .target Zengu
     .isOnQuest 644
 step
@@ -349,7 +389,7 @@ step
 step
     .goto Arathi Highlands,36.08,58.09
     >>Click |cRXP_PICK_Keystone|r
-    .turnin 652 >>Turn in Breaking the Keystone
+    .turnin -652,1 >>Turn in Breaking the Keystone
     .isOnQuest 652
 step
     .goto Arathi Highlands,36.08,58.09
@@ -359,7 +399,7 @@ step
 step
     .goto Arathi Highlands,28.86,59.62
     >>Click |cRXP_PICK_Trollbane's Tomb|r
-    .turnin 645 >>Turn in Trol'kalar
+    .turnin -645 >>Turn in Trol'kalar
     .isOnQuest 645
 step
     .goto Arathi Highlands,28.86,59.62
@@ -369,14 +409,19 @@ step
 step
     .goto Arathi Highlands,57.68,74.65
     >>Talk to |cRXP_FRIENDLY_Skonk|r
-    .turnin 79677 >>Turn in A Quick Grocery Run
-    .accept 79678 >>Accept Taste Testing
-    .turnin 79678 >>Turn in Taste Testing
+    .turnin -79677,1 >>Turn in A Quick Grocery Run
+    .turnin -79678 >>Turn in Taste Testing
     .target Skonk
+step
+    .goto Arathi Highlands,57.68,74.65
+    >>Talk to |cRXP_FRIENDLY_Skonk|r
+    .accept 79678 >>Accept Taste Testing
+    .target Skonk
+    .isQuestTurnedIn 79677
 step
     .goto Arathi Highlands,74.54,35.64
     >>Talk to |cRXP_FRIENDLY_Zaruk|r
-    .turnin 688 >>Turn in Myzrael's Allies
+    .turnin -688 >>Turn in Myzrael's Allies
     .target Zaruk
     .isOnQuest 688
 step
@@ -389,12 +434,12 @@ step
 step
     .goto Arathi Highlands,73.80,33.96
     >>Talk to |cRXP_FRIENDLY_Zengu|r
-    .turnin 646 >>Turn in Trol'kalar
+    .turnin -646 >>Turn in Trol'kalar
     .target Zengu
     .isOnQuest 646
 step
     .goto Arathi Highlands,74.04,33.07
     >>Talk to |cRXP_FRIENDLY_Korin Fel|r
-    .turnin 680 >>Turn in The Real Threat
+    .turnin -680,1 >>Turn in The Real Threat
     .target Korin Fel
     .isOnQuest 680

@@ -19,6 +19,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
     .accept 116 >>Accept Dry Times
     .target Barkeep Daniels
+    .maxlevel 21
 step
     .goto Redridge Mountains,21.53,44.30
     >>Talk to |cRXP_FRIENDLY_Darcy|r
@@ -56,6 +57,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Shawn|r
     .accept 3741 >>Accept Hilary's Necklace
     .target Shawn
+    .maxlevel 21
 step
     .goto Redridge Mountains,10.37,71.26
     >>Talk to |cRXP_FRIENDLY_Guard Parker|r
@@ -67,56 +69,75 @@ step
     .goto Redridge Mountains,25.64,60.00
     >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
     .turnin 244 >>Turn in Encroaching Gnolls
+    .target Deputy Feldon
+step
+    .goto Redridge Mountains,25.64,60.00
+    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
     .accept 246 >>Accept Assessing the Threat
     .accept 98407 >>Accept Show of Force
     .target Deputy Feldon
+    .maxlevel 23
 step
     .goto Redridge Mountains,10.21,63.92
     >>Kill |cRXP_ENEMY_Redridge Mongrel|r (Assessing the Threat)
     >>Kill |cRXP_ENEMY_Redridge Thrasher|r. Loot |cRXP_LOOT_Spiked Collar|r (Show of Force)
-    .complete 246,1
-    .complete 98407,1
+    .complete -246,1
+    .complete -98407,1
     .mob Redridge Mongrel
     .mob Redridge Thrasher
+    .isOnQuest 246,98407
+    .maxlevel 23
 step
     .goto Elwynn Forest,44.00,65.69
     >>Get |cRXP_LOOT_Skin of Sweet Rum|r from |cRXP_FRIENDLY_Barkeep Dobbins|r. You may have to buy it or do something for it (Dry Times)
-    .complete 116,4
+    .complete -116,4
     .target Barkeep Dobbins
+    .isOnQuest 116
+    .maxlevel 21
 step
     .goto Stormwind City,60.03,76.86
     >>Get |cRXP_LOOT_Cask of Merlot|r from |cRXP_FRIENDLY_Roberto Pupellyverbos|r. You may have to buy it or do something for it (Dry Times)
-    .complete 116,2
+    .complete -116,2
     .target Roberto Pupellyverbos
+    .isOnQuest 116
+    .maxlevel 21
 step
     .goto Westfall,44.62,80.25
     >>Buy |cRXP_LOOT_Keg of Thunderbrew|r from |cRXP_FRIENDLY_Grimbooze Thunderbrew|r (Dry Times)
-    .complete 116,1
+    .complete -116,1
     .target Grimbooze Thunderbrew
+    .isOnQuest 116
+    .maxlevel 21
 step
     .goto Duskwood,73.66,44.05
     >>Get |cRXP_LOOT_Bottle of Moonshine|r from |cRXP_FRIENDLY_Barkeep Hann|r. You may have to buy it or do something for it (Dry Times)
-    .complete 116,3
+    .complete -116,3
     .target Barkeep Hann
+    .isOnQuest 116
+    .maxlevel 21
 step
     .goto Redridge Mountains,26.92,82.73
     >>Kill |cRXP_ENEMY_Redridge Poacher|r (Assessing the Threat)
-    .complete 246,2
+    .complete -246,2
     .mob Redridge Poacher
+    .isOnQuest 246
+    .maxlevel 23
 step
     .goto Redridge Mountains,25.64,60.00
     >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
-    .turnin 98407 >>Turn in Show of Force
-    .turnin 246 >>Turn in Assessing the Threat
+    .turnin -98407,1 >>Turn in Show of Force
+    .turnin -246,1 >>Turn in Assessing the Threat
     .target Deputy Feldon
 step
     .goto Redridge Mountains,25.71,54.30
     >>Open |cRXP_PICK_Glinting Mud|r. Loot |cRXP_LOOT_Hilary's Necklace|r (Hilary's Necklace)
-    .complete 3741,1
+    .complete -3741,1
+    .isOnQuest 3741
+    .maxlevel 21
 step
     .goto Redridge Mountains,24.15,53.63
     >>Talk to |cRXP_FRIENDLY_Hilary|r
-    .turnin 3741 >>Turn in Hilary's Necklace
+    .turnin -3741,1 >>Turn in Hilary's Necklace
     .target Hilary
 step
     .goto Redridge Mountains,16.77,46.33
@@ -132,7 +153,7 @@ step
 step
     .goto Redridge Mountains,21.39,43.96
     >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
-    .turnin 116 >>Turn in Dry Times
+    .turnin -116,1 >>Turn in Dry Times
     .target Barkeep Daniels
 step
     .goto Redridge Mountains,17.59,43.84
@@ -143,6 +164,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Chef Breanna|r
     .accept 92 >>Accept Redridge Goulash
     .target Chef Breanna
+    .maxlevel 24
 step
     .goto Redridge Mountains,21.39,45.35
     >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
@@ -172,50 +194,59 @@ step
     .target Verner Osgood
     *Only if you have done Return to Verner (119, starts in Elwynn Forest)
     .isQuestTurnedIn 119
+    .maxlevel 24
 step
     .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
     .accept 125 >>Accept The Lost Tools
     .target Foreman Oslow
+    .maxlevel 22
 step
     .goto Redridge Mountains,39.14,33.34
     >>Kill |cRXP_ENEMY_Snarlflare|r or |cRXP_ENEMY_Black Dragon Whelp|r. Loot |cRXP_LOOT_Underbelly Whelp Scale|r (Underbelly Scales)
-    .complete 122,1
+    .complete -122,1
     .mob Snarlflare
     .mob Black Dragon Whelp
     .isOnQuest 122
+    .maxlevel 24
 step
     .goto Redridge Mountains,47.32,38.79
     >>Kill |cRXP_ENEMY_Dire Condor|r. Loot |cRXP_LOOT_Tough Condor Meat|r (Redridge Goulash)
     >>Kill |cRXP_ENEMY_Greater Tarantula|r or |cRXP_ENEMY_Chatter|r. Loot |cRXP_LOOT_Crisp Spider Meat|r (Redridge Goulash)
-    .complete 92,2
-    .complete 92,3
+    .complete -92,2
+    .complete -92,3
     .mob Dire Condor
     .mob Greater Tarantula
     .mob Chatter
+    .isOnQuest 92
+    .maxlevel 24
 step
     .goto Redridge Mountains,36.43,54.66
     >>Open |cRXP_PICK_Sunken Chest|r. Loot |cRXP_LOOT_Oslow's Toolbox|r (The Lost Tools)
-    .complete 125,1
+    .complete -125,1
+    .isOnQuest 125
+    .maxlevel 22
 step
     .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
-    .turnin 125 >>Turn in The Lost Tools
+    .turnin -125,1 >>Turn in The Lost Tools
     .target Foreman Oslow
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
-    .turnin 122 >>Turn in Underbelly Scales
+    .turnin -122,1 >>Turn in Underbelly Scales
     .target Verner Osgood
     .isOnQuest 122
 step
     .goto Redridge Mountains,11.72,52.30
     >>Kill |cRXP_ENEMY_Great Goretusk|r or |cRXP_ENEMY_Bellygrub|r. Loot |cRXP_LOOT_Great Goretusk Snout|r (Redridge Goulash)
-    .complete 92,1
+    .complete -92,1
     .mob Great Goretusk
     .mob Bellygrub
+    .isOnQuest 92
+    .maxlevel 24
 step
     .goto Redridge Mountains,17.59,43.84
     >>Talk to |cRXP_FRIENDLY_Chef Breanna|r
-    .turnin 92 >>Turn in Redridge Goulash
+    .turnin -92,1 >>Turn in Redridge Goulash
     .target Chef Breanna

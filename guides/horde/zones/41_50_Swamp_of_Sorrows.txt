@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Dar|r
     .accept 1430 >>Accept Fresh Meat
     .target Dar
+    .maxlevel 55
 step
     .goto Swamp of Sorrows,81.32,80.97
     >>Talk to |cRXP_FRIENDLY_Tok'Kar|r
@@ -40,25 +41,28 @@ step
     .accept 1426 >>Accept Threat From the Sea
     .target Katar
     .isQuestTurnedIn 1422
+    .maxlevel 53
 step
     .goto Swamp of Sorrows,63.22,84.91
     >>Kill |cRXP_ENEMY_Marsh Flesheater|r (Threat From the Sea)
-    .complete 1426,3
+    .complete -1426,3
     .mob Marsh Flesheater
     .isOnQuest 1426
+    .maxlevel 53
 step
     .goto Swamp of Sorrows,85.93,84.97
     >>Kill |cRXP_ENEMY_Marsh Murloc|r (Threat From the Sea)
     >>Kill |cRXP_ENEMY_Marsh Inkspewer|r (Threat From the Sea)
-    .complete 1426,1
-    .complete 1426,2
+    .complete -1426,1
+    .complete -1426,2
     .mob Marsh Murloc
     .mob Marsh Inkspewer
     .isOnQuest 1426
+    .maxlevel 53
 step
     .goto Swamp of Sorrows,83.76,80.41
     >>Talk to |cRXP_FRIENDLY_Katar|r
-    .turnin 1426 >>Turn in Threat From the Sea
+    .turnin -1426,1 >>Turn in Threat From the Sea
     .target Katar
     .isOnQuest 1426
 step
@@ -70,7 +74,7 @@ step
 step
     .goto Swamp of Sorrows,81.32,80.97
     >>Talk to |cRXP_FRIENDLY_Tok'Kar|r
-    .turnin 1427 >>Turn in Threat From the Sea
+    .turnin -1427 >>Turn in Threat From the Sea
     .target Tok'Kar
     .isOnQuest 1427
 step
@@ -79,38 +83,45 @@ step
     .accept 1428 >>Accept Continued Threat
     .target Katar
     .isQuestTurnedIn 1427
+    .maxlevel 56
 step
     .goto Swamp of Sorrows,63.22,84.91
     >>Kill |cRXP_ENEMY_Marsh Flesheater|r (Continued Threat)
     >>Kill |cRXP_ENEMY_Marsh Oracle|r (Continued Threat)
     >>Kill |cRXP_ENEMY_Marsh Inkspewer|r (Continued Threat)
-    .complete 1428,2
-    .complete 1428,3
-    .complete 1428,1
+    .complete -1428,2
+    .complete -1428,3
+    .complete -1428,1
     .mob Marsh Flesheater
     .mob Marsh Oracle
     .mob Marsh Inkspewer
     .isOnQuest 1428
+    .maxlevel 56
 step
     .goto Swamp of Sorrows,83.76,80.41
     >>Talk to |cRXP_FRIENDLY_Katar|r
-    .turnin 1428 >>Turn in Continued Threat
+    .turnin -1428,1 >>Turn in Continued Threat
     .target Katar
     .isOnQuest 1428
 step
     .goto Swamp of Sorrows,94.60,68.40
     >>Kill |cRXP_ENEMY_Monstrous Crawler|r. Loot |cRXP_LOOT_Monstrous Crawler Leg|r (Fresh Meat)
-    .complete 1430,1
+    .complete -1430,1
     .mob Monstrous Crawler
+    .isOnQuest 1430
+    .maxlevel 55
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Click |cRXP_PICK_Book|r
     .accept 81947 >>Accept Sanguine Sorcery
+    .maxlevel 56
 step
     .goto Swamp of Sorrows,70.00,51.00
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Sanguine Sorcery|r (Sanguine Sorcery)
     *Sanguine Sorcery: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 81947,1
+    .complete -81947,1
+    .isOnQuest 81947
+    .maxlevel 56
 step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
@@ -123,7 +134,7 @@ step
 step
     .goto Swamp of Sorrows,44.70,57.21
     >>Talk to |cRXP_FRIENDLY_Dar|r
-    .turnin 1430 >>Turn in Fresh Meat
+    .turnin -1430,1 >>Turn in Fresh Meat
     .target Dar
 step
     .goto Swamp of Sorrows,34.29,66.14

@@ -12,6 +12,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
     .accept 98067 >>Accept Eyes of the Sentinels
     .target Sentinel Dalia Sunblade
+    .maxlevel 16
 step
     .goto Darnassus,36.65,85.93
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
@@ -25,6 +26,7 @@ step
     .target Priestess A'moora
     *Only if you have done Tears of the Moon (2518, done in Teldrassil)
     .isQuestTurnedIn 2518
+    .maxlevel 17
 step
     .goto Darnassus,28.94,45.80
     >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
@@ -34,8 +36,10 @@ step
 step
     .goto Darnassus,41.04,43.55
     >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete 98067,2
+    .complete -98067,2
     .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,38.18,21.64
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
@@ -52,8 +56,10 @@ step
 step
     .goto Darnassus,33.39,16.77
     >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete 98067,1
+    .complete -98067,1
     .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
@@ -70,13 +76,17 @@ step
 step
     .goto Darnassus,66.46,15.35
     >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete 98067,3
+    .complete -98067,3
     .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,89.14,34.76
     >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete 98067,4
+    .complete -98067,4
     .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,40.35,88.68
     >>Talk to |cRXP_FRIENDLY_Lariia|r
@@ -92,18 +102,19 @@ step
 step
     .goto Darnassus,39.65,89.54
     >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
-    .turnin 98067 >>Turn in Eyes of the Sentinels
+    .turnin -98067,1 >>Turn in Eyes of the Sentinels
     .target Sentinel Dalia Sunblade
 step
     .goto Darnassus,39.18,85.59
     >>Go to |cRXP_PICK_Temple of the Moon Fountain|r and do what the quest asks (Sathrah's Sacrifice)
-    .complete 2520,1
+    .complete -2520,1
     .use 8155
     .isOnQuest 2520
+    .maxlevel 17
 step
     .goto Darnassus,36.65,85.93
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
-    .turnin 2520 >>Turn in Sathrah's Sacrifice
+    .turnin -2520,1 >>Turn in Sathrah's Sacrifice
     .target Priestess A'moora
     .isOnQuest 2520
 step

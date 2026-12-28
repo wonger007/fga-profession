@@ -17,11 +17,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Drizzlik|r
     .accept 575 >>Accept Supply and Demand
     .target Drizzlik
+    .maxlevel 38
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
     .accept 201 >>Accept Investigate the Camp (level 28)
     .target Krazek
+    .maxlevel 40
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
@@ -52,49 +54,59 @@ step
     >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
     .accept 185 >>Accept Tiger Mastery (level 28)
     .target Ajeck Rouack
+    .maxlevel 38
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
     .accept 190 >>Accept Panther Mastery (level 28)
     .target Sir S. J. Erlgadin
+    .maxlevel 38
 step
     .goto Stranglethorn Vale,37.60,13.20
     >>Kill |cRXP_ENEMY_Young Stranglethorn Tiger|r (Tiger Mastery)
-    .complete 185,1
+    .complete -185,1
     .mob Young Stranglethorn Tiger
+    .isOnQuest 185
+    .maxlevel 38
 step
     .goto Stranglethorn Vale,41.78,12.75
     >>Kill |cRXP_ENEMY_Young Panther|r (Panther Mastery)
-    .complete 190,1
+    .complete -190,1
     .mob Young Panther
+    .isOnQuest 190
+    .maxlevel 38
 step
     .goto Stranglethorn Vale,40.39,12.26
     >>Kill |cRXP_ENEMY_River Crocolisk|r. Loot |cRXP_LOOT_Large River Crocolisk Skin|r (Supply and Demand)
-    .complete 575,1
+    .complete -575,1
     .mob River Crocolisk
+    .isOnQuest 575
+    .maxlevel 38
 step
     .goto Stranglethorn Vale,35.65,10.59
     >>Locate the hunters' camp (Investigate the Camp)
-    .complete 201,1
+    .complete -201,1
+    .isOnQuest 201
+    .maxlevel 40
 step
     .goto Stranglethorn Vale,35.62,10.62
     >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .turnin 185 >>Turn in Tiger Mastery
+    .turnin -185,1 >>Turn in Tiger Mastery
     .target Ajeck Rouack
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .turnin 190 >>Turn in Panther Mastery
+    .turnin -190,1 >>Turn in Panther Mastery
     .target Sir S. J. Erlgadin
 step
     .goto Stranglethorn Vale,28.29,77.59
     >>Talk to |cRXP_FRIENDLY_Drizzlik|r
-    .turnin 575 >>Turn in Supply and Demand
+    .turnin -575,1 >>Turn in Supply and Demand
     .target Drizzlik
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
-    .turnin 201 >>Turn in Investigate the Camp
+    .turnin -201,1 >>Turn in Investigate the Camp
     .target Krazek
 step
     .goto Stranglethorn Vale,26.95,77.21
@@ -110,22 +122,29 @@ step
     >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
     .accept 186 >>Accept Tiger Mastery
     .target Ajeck Rouack
+    .isQuestTurnedIn 185
+    .maxlevel 41
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
     .accept 191 >>Accept Panther Mastery
     .target Sir S. J. Erlgadin
+    .isQuestTurnedIn 190
+    .maxlevel 41
 step
     .goto Stranglethorn Vale,28.60,11.80
     >>Kill |cRXP_ENEMY_Panther|r (Panther Mastery)
-    .complete 191,1
+    .complete -191,1
     .mob Panther
+    .isOnQuest 191
+    .maxlevel 41
 step
     .goto Stranglethorn Vale,38.02,3.33
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
     .accept 203 >>Accept The Second Rebellion
     .target Sergeant Yohwa
     *The Second Rebellion: needed for quests in The Drowned City
+    .maxlevel 41
 step
     .goto Stranglethorn Vale,40.34,8.44
     >>Talk to |cRXP_FRIENDLY_Private Thorsen|r
@@ -135,27 +154,31 @@ step
 step
     .goto Stranglethorn Vale,44.64,9.98
     >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
-    .complete 203,1
+    .complete -203,1
     .mob Kurzen Jungle Fighter
+    .isOnQuest 203
+    .maxlevel 41
 step
     .goto Stranglethorn Vale,46.08,15.32
     >>Kill |cRXP_ENEMY_Stranglethorn Tiger|r (Tiger Mastery)
-    .complete 186,1
+    .complete -186,1
     .mob Stranglethorn Tiger
+    .isOnQuest 186
+    .maxlevel 41
 step
     .goto Stranglethorn Vale,35.62,10.62
     >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .turnin 186 >>Turn in Tiger Mastery
+    .turnin -186,1 >>Turn in Tiger Mastery
     .target Ajeck Rouack
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .turnin 191 >>Turn in Panther Mastery
+    .turnin -191,1 >>Turn in Panther Mastery
     .target Sir S. J. Erlgadin
 step
     .goto Stranglethorn Vale,38.02,3.33
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
-    .turnin 203 >>Turn in The Second Rebellion
+    .turnin -203,1 >>Turn in The Second Rebellion
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,38.04,3.01

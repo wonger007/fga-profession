@@ -12,16 +12,24 @@ step
     >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
     .accept 4821 >>Accept Alien Egg (level 24)
     .target Hagar Lightninghoof
+    .maxlevel 33
 step
     .goto Thousand Needles,37.63,56.13
     >>Open |cRXP_PICK_Alien Egg|r. Loot |cRXP_LOOT_Alien Egg|r (Alien Egg)
-    .complete 4821,1
+    .complete -4821,1
+    .isOnQuest 4821
+    .maxlevel 33
 step
     .goto Thousand Needles,44.64,50.29
     >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
-    .turnin 4821 >>Turn in Alien Egg
+    .turnin -4821,1 >>Turn in Alien Egg
+    .target Hagar Lightninghoof
+step
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
     .accept 4865 >>Accept Serpent Wild (level 24)
     .target Hagar Lightninghoof
+    .isQuestTurnedIn 4821
 step
     .goto Thousand Needles,39.43,33.10
     >>Kill |cRXP_ENEMY_Galak Messenger|r until you get |cRXP_LOOT_Assassination Note|r, then use it to start the quest
@@ -29,6 +37,7 @@ step
     .collect 12564,1,4881
     .use 12564
     .accept 4881 >>Accept Assassination Plot
+    .maxlevel 35
 step
     .goto Thousand Needles,32.24,22.17
     >>Talk to |cRXP_FRIENDLY_Brave Moonhorn|r
@@ -37,52 +46,79 @@ step
 step
     .goto Thousand Needles,21.54,32.35
     >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
-    .turnin 4865 >>Turn in Serpent Wild
+    .turnin -4865 >>Turn in Serpent Wild
+    .target Motega Firemane
+step
+    .goto Thousand Needles,21.54,32.35
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
     .accept 5062 >>Accept Sacred Fire (level 24)
     .target Motega Firemane
+    .isQuestTurnedIn 4865
+    .maxlevel 34
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
     .turnin 4542 >>Turn in Message to Freewind Post
+    .target Cliffwatcher Longhorn
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
     .accept 4841 >>Accept Pacify the Centaur
     .target Cliffwatcher Longhorn
+    .maxlevel 32
 step
     .goto Thousand Needles,44.53,39.60
     >>Kill |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
     >>Kill |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
     >>Kill |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
-    .complete 4841,2
-    .complete 4841,1
-    .complete 4841,3
+    .complete -4841,2
+    .complete -4841,1
+    .complete -4841,3
     .mob Galak Wrangler
     .mob Galak Scout
     .mob Galak Windchaser
+    .isOnQuest 4841
+    .maxlevel 32
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 4841 >>Turn in Pacify the Centaur
+    .turnin -4841,1 >>Turn in Pacify the Centaur
+    .target Cliffwatcher Longhorn
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
     .accept 5064 >>Accept Grimtotem Spying (level 24)
     .target Cliffwatcher Longhorn
+    .isQuestTurnedIn 4841
+    .maxlevel 35
 step
     .goto Thousand Needles,33.76,39.99
     >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
-    .complete 5064,2
+    .complete -5064,2
+    .isOnQuest 5064
+    .maxlevel 35
 step
     .goto Thousand Needles,31.79,32.58
     >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #1|r (Grimtotem Spying)
-    .complete 5064,1
+    .complete -5064,1
+    .isOnQuest 5064
+    .maxlevel 35
 step
     .goto Thousand Needles,35.62,36.20
     >>Open |cRXP_PICK_Incendia Agave|r. Loot |cRXP_LOOT_Incendia Agave|r (Sacred Fire)
-    .complete 5062,1
+    .complete -5062,1
+    .isOnQuest 5062
+    .maxlevel 34
 step
     .goto Thousand Needles,39.34,41.53
     >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
-    .complete 5064,3
+    .complete -5064,3
+    .isOnQuest 5064
+    .maxlevel 35
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
-    .turnin 5064 >>Turn in Grimtotem Spying
+    .turnin -5064,1 >>Turn in Grimtotem Spying
     .target Cliffwatcher Longhorn
 step
     .goto Thousand Needles,53.95,41.49
@@ -94,35 +130,51 @@ step
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .turnin 5062 >>Turn in Sacred Fire
+    .turnin -5062,1 >>Turn in Sacred Fire
+    .target Magatha Grimtotem
+step
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
     .accept 5088 >>Accept Arikara (level 24)
     .target Magatha Grimtotem
+    .isQuestTurnedIn 5062
+    .maxlevel 35
 step
     .goto Thousand Needles,38.09,35.38
     >>Kill |cRXP_ENEMY_Arikara|r (elite, bring help). Loot |cRXP_LOOT_Arikara Serpent Skin|r. You need |cRXP_LOOT_Incendia Powder|r for this, which the quest gives you (Arikara)
     >>Go to |cRXP_PICK_Sacred Fire of Life|r and do what the quest asks (Arikara)
-    .complete 5088,1
-    .complete 5088,2
+    .complete -5088,1
+    .complete -5088,2
     .use 12785
     .mob Arikara
+    .isOnQuest 5088
+    .maxlevel 35
 step
     .goto Thousand Needles,21.54,32.35
     >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
-    .turnin 5088 >>Turn in Arikara
+    .turnin -5088,1 >>Turn in Arikara
     .target Motega Firemane
 step
     .goto Thousand Needles,21.25,32.06
     >>Talk to |cRXP_FRIENDLY_Kanati Greycloud|r
-    .turnin 4881 >>Turn in Assassination Plot
-    .accept 4966 >>Accept Protect Kanati Greycloud
+    .turnin -4881 >>Turn in Assassination Plot
     .target Kanati Greycloud
-step
-    .goto Thousand Needles,21.22,31.54
-    >>Kill |cRXP_ENEMY_Galak Assassin|r (Protect Kanati Greycloud)
-    .complete 4966,1
-    .mob Galak Assassin
 step
     .goto Thousand Needles,21.25,32.06
     >>Talk to |cRXP_FRIENDLY_Kanati Greycloud|r
-    .turnin 4966 >>Turn in Protect Kanati Greycloud
+    .accept 4966 >>Accept Protect Kanati Greycloud
+    .target Kanati Greycloud
+    .isQuestTurnedIn 4881
+    .maxlevel 35
+step
+    .goto Thousand Needles,21.22,31.54
+    >>Kill |cRXP_ENEMY_Galak Assassin|r (Protect Kanati Greycloud)
+    .complete -4966,1
+    .mob Galak Assassin
+    .isOnQuest 4966
+    .maxlevel 35
+step
+    .goto Thousand Needles,21.25,32.06
+    >>Talk to |cRXP_FRIENDLY_Kanati Greycloud|r
+    .turnin -4966,1 >>Turn in Protect Kanati Greycloud
     .target Kanati Greycloud

@@ -29,11 +29,13 @@ step
     .target Morgan Stern
     *Only if you have done Mudrock Soup and Bugs (1204, in the 32-35 guide)
     .isQuestTurnedIn 1204
+    .maxlevel 50
 step
     .goto Dustwallow Marsh,65.50,45.39
     >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
     .accept 98233 >>Accept Sword in the Slime
     .target Guard Jameson
+    .maxlevel 52
 step
     .goto Dustwallow Marsh,29.83,48.24
     >>Click |cRXP_PICK_Theramore Guard Badge|r
@@ -43,10 +45,11 @@ step
 step
     .goto Swamp of Sorrows,91.20,89.80
     >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
-    .complete 1258,1
+    .complete -1258,1
     .mob Monstrous Crawler
     .mob Silt Crawler
     .isOnQuest 1258
+    .maxlevel 50
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
@@ -86,8 +89,10 @@ step
 step
     .goto Dustwallow Marsh,51.81,54.62
     >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
-    .complete 98233,1
+    .complete -98233,1
     .mob Corrosive Swamp Ooze
+    .isOnQuest 98233
+    .maxlevel 52
 step
     .goto Dustwallow Marsh,36.09,54.31
     >>Talk to |cRXP_FRIENDLY_Balos Jacken|r
@@ -109,13 +114,13 @@ step
 step
     .goto Dustwallow Marsh,66.34,45.47
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
-    .turnin 1258 >>Turn in ... and Bugs
+    .turnin -1258,1 >>Turn in ... and Bugs
     .target Morgan Stern
     .isOnQuest 1258
 step
     .goto Dustwallow Marsh,65.50,45.39
     >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
-    .turnin 98233 >>Turn in Sword in the Slime
+    .turnin -98233,1 >>Turn in Sword in the Slime
     .target Guard Jameson
 step
     .goto Dustwallow Marsh,46.06,57.09
@@ -125,44 +130,58 @@ step
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin -2861,1 >>Turn in Tabetha's Task if you have it
+    .target Tabetha
+    .isOnQuest 2861
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 2846 >>Accept Tiara of the Deep
     .target Tabetha
     *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 57
 step
     .goto Dustwallow Marsh,40.97,75.68
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
     .accept 98231 >>Accept Active Ingredient
     .target Gizzix Grimegurgle
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
     .accept 98205 >>Accept Whelps are the Worst!
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
     .target Drazzit Dripvalve
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,43.17,76.10
     >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
+    .complete -98215,1
+    .isOnQuest 98215
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,45.90,76.97
     >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
-    .complete 98231,1
+    .complete -98231,1
+    .isOnQuest 98231
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,44.80,79.00
     >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
     >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
-    .complete 98205,2
-    .complete 98205,1
+    .complete -98205,2
+    .complete -98205,1
     .mob Searing Whelp
     .mob Searing Hatchling
+    .isOnQuest 98205
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .turnin 98215 >>Turn in Dragon Scales, Post Burnt Tails
-    .turnin 98205 >>Turn in Whelps are the Worst!
+    .turnin -98215,1 >>Turn in Dragon Scales, Post Burnt Tails
+    .turnin -98205,1 >>Turn in Whelps are the Worst!
     .target Drazzit Dripvalve
 step
     .goto Dustwallow Marsh,40.97,75.68
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
-    .turnin 98231 >>Turn in Active Ingredient
+    .turnin -98231,1 >>Turn in Active Ingredient
     .target Gizzix Grimegurgle

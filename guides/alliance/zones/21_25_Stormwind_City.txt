@@ -51,6 +51,7 @@ step
     .accept 387 >>Accept Quell the Uprising (level 22)
     .target Warden Thelwater
     *Quell the Uprising: done inside The Stockade. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto Stormwind City,55.04,54.16
     >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r
@@ -95,6 +96,7 @@ step
     .accept 388 >>Accept The Color of Blood (level 22)
     .target Nikova Raskol
     *The Color of Blood: done inside The Stockade. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r

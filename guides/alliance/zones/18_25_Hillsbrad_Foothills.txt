@@ -21,32 +21,43 @@ step
     .goto Hillsbrad Foothills,52.13,58.74
     >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
     .turnin -647,1 >>Turn in MacKreel's Moonshine if you have it
+    .target Brewmeister Bilger
+    .isOnQuest 647
+step
+    .goto Hillsbrad Foothills,52.13,58.74
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
     .accept 98071 >>Accept Brewer's Trade
     .target Brewmeister Bilger
+    .maxlevel 34
 step
     .goto Hillsbrad Foothills,71.66,79.78
     >>Fallrook Varietal delivered to Dun Garok (Brewer's Trade)
     >>Open |cRXP_PICK_Homebrew Hops|r. Loot |cRXP_LOOT_Sack of Homebrew Hops|r (Brewer's Trade)
-    .complete 98071,1
-    .complete 98071,2
+    .complete -98071,1
+    .complete -98071,2
     .use 279390
+    .isOnQuest 98071
+    .maxlevel 34
 step
     .goto Hillsbrad Foothills,52.13,58.74
     >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
-    .turnin 98071 >>Turn in Brewer's Trade
+    .turnin -98071,1 >>Turn in Brewer's Trade
     .target Brewmeister Bilger
 step
     .goto Hillsbrad Foothills,46.43,50.20
     >>Talk to |cRXP_FRIENDLY_Captain McManus|r
     .accept 98059 >>Accept Hillsbrad's Hoard
     .target Captain McManus
+    .maxlevel 34
 step
     .goto Hillsbrad Foothills,29.57,42.63
     >>Sealed Company Request delivered to Hillsbrad council (Hillsbrad's Hoard)
-    .complete 98059,1
+    .complete -98059,1
     .use 279386
+    .isOnQuest 98059
+    .maxlevel 34
 step
     .goto Hillsbrad Foothills,46.43,50.20
     >>Talk to |cRXP_FRIENDLY_Captain McManus|r
-    .turnin 98059 >>Turn in Hillsbrad's Hoard
+    .turnin -98059,1 >>Turn in Hillsbrad's Hoard
     .target Captain McManus

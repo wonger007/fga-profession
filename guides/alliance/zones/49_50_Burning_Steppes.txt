@@ -11,11 +11,14 @@ step
     .goto Burning Steppes,28.96,28.93
     >>Click |cRXP_PICK_Book|r
     .accept 81953 >>Accept Stonewrought Design
+    .maxlevel 56
 step
     .goto Burning Steppes,28.96,28.93
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Stonewrought Design|r (Stonewrought Design)
     *Stonewrought Design: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81953,1
+    .complete -81953,1
+    .isOnQuest 81953
+    .maxlevel 56
 step
     .goto Burning Steppes,28.96,28.93
     >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r

@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
     .accept 706 >>Accept Fiery Blaze Enchantments
     .target Sigrun Ironhew
+    .maxlevel 56
 step
     .goto Badlands,61.94,54.26
     >>Talk to |cRXP_FRIENDLY_Garek|r
@@ -41,9 +42,11 @@ step
 step
     .goto Badlands,80.42,53.59
     >>Kill |cRXP_ENEMY_Scorched Guardian|r or |cRXP_ENEMY_Scalding Whelp|r (elite, bring help). Loot |cRXP_LOOT_Black Drake's Heart|r (Fiery Blaze Enchantments)
-    .complete 706,1
+    .complete -706,1
     .mob Scorched Guardian
     .mob Scalding Whelp
+    .isOnQuest 706
+    .maxlevel 56
 step
     .goto Badlands,61.94,54.26
     >>Talk to |cRXP_FRIENDLY_Garek|r
@@ -53,15 +56,16 @@ step
 step
     .goto Badlands,53.80,43.30
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
-    .turnin 706 >>Turn in Fiery Blaze Enchantments
+    .turnin -706,1 >>Turn in Fiery Blaze Enchantments
     .target Sigrun Ironhew
 step
     .goto Badlands,42.10,28.88
     >>Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
     *An Ambassador of Evil: keep it, you turn it in when you go to Advisor Belgrum in Ironforge
-    .complete 762,1
+    .complete -762,1
     .mob Ambassador Infernus
     .isOnQuest 762
+    .maxlevel 55
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
@@ -69,15 +73,17 @@ step
     .target Lotwil Veriatus
     *Only if you have done This Is Going to Be Hard (777, in the 36-40 guide)
     .isQuestTurnedIn 777
+    .maxlevel 56
 step
     .goto Badlands,26.01,45.78
     >>Kill |cRXP_ENEMY_Fam'retor Guardian|r. Loot |cRXP_LOOT_Lotwil's Shackles of Elemental Binding|r (This Is Going to Be Hard)
-    .complete 778,1
+    .complete -778,1
     .mob Fam'retor Guardian
     .isOnQuest 778
+    .maxlevel 56
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 778 >>Turn in This Is Going to Be Hard
+    .turnin -778,1 >>Turn in This Is Going to Be Hard
     .target Lotwil Veriatus
     .isOnQuest 778

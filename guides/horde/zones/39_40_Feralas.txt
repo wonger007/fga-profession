@@ -17,50 +17,73 @@ step
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
     .accept 2862 >>Accept War on the Woodpaw
     .target Hadoken Swiftstrider
+    .maxlevel 52
 step
     .goto Feralas,72.48,37.77
     >>Kill |cRXP_ENEMY_Woodpaw Trapper|r, |cRXP_ENEMY_Woodpaw Mongrel|r or |cRXP_ENEMY_Woodpaw Brute|r. Loot |cRXP_LOOT_Woodpaw Gnoll Mane|r (War on the Woodpaw)
-    .complete 2862,1
+    .complete -2862,1
     .mob Woodpaw Trapper
     .mob Woodpaw Mongrel
     .mob Woodpaw Brute
+    .isOnQuest 2862
+    .maxlevel 52
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 2862 >>Turn in War on the Woodpaw
+    .turnin -2862,1 >>Turn in War on the Woodpaw
+    .target Hadoken Swiftstrider
+step
+    .goto Feralas,74.91,42.46
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
     .accept 2863 >>Accept Alpha Strike
     .target Hadoken Swiftstrider
+    .isQuestTurnedIn 2862
+    .maxlevel 53
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
     .turnin -2981,1 >>Turn in A Threat in Feralas if you have it
+    .target Rok Orhan
+    .isOnQuest 2981
+step
+    .goto Feralas,75.80,43.58
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
     .accept 2975 >>Accept The Ogres of Feralas
     .target Rok Orhan
+    .maxlevel 53
 step
     .goto Feralas,75.70,44.31
     >>Talk to |cRXP_FRIENDLY_Orwin Gizzmick|r
     .accept 2987 >>Accept Gordunni Cobalt
     .target Orwin Gizzmick
+    .maxlevel 53
 step
     .goto Feralas,74.91,44.02
     >>Talk to |cRXP_FRIENDLY_Blaise Montgomery|r
     .accept 92878 >>Accept Lost for Words
     .target Blaise Montgomery
+    .maxlevel 53
 step
     .goto Feralas,65.74,52.63
     >>Kill |cRXP_ENEMY_Woodpaw Alpha|r (Alpha Strike)
-    .complete 2863,1
+    .complete -2863,1
     .mob Woodpaw Alpha
+    .isOnQuest 2863
+    .maxlevel 53
 step
     .goto Feralas,60.38,57.09
     >>Kill |cRXP_ENEMY_Gordunni Brute|r (The Ogres of Feralas)
-    .complete 2975,3
+    .complete -2975,3
     .mob Gordunni Brute
+    .isOnQuest 2975
+    .maxlevel 53
 step
     .goto Feralas,66.59,38.23
     >>Kill |cRXP_ENEMY_Namida Grimtotem|r (elite, bring help). Loot |cRXP_LOOT_Namida's Hoof|r (Lost for Words)
-    .complete 92878,1
+    .complete -92878,1
     .mob Namida Grimtotem
+    .isOnQuest 92878
+    .maxlevel 53
 step
     .goto Feralas,75.13,29.73
     >>Open |cRXP_PICK_Gordunni Scroll|r until you get |cRXP_LOOT_Gordunni Scroll|r, then use it to start the quest
@@ -70,32 +93,41 @@ step
 step
     .goto Feralas,76.22,29.81
     >>Kill |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
-    .complete 2975,2
+    .complete -2975,2
     .mob Gordunni Ogre Mage
+    .isOnQuest 2975
+    .maxlevel 53
 step
     .goto Feralas,76.40,33.10
     >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r. You need |cRXP_LOOT_Orwin's Shovel|r for this, which the quest gives you (Gordunni Cobalt)
     >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
-    .complete 2987,1
-    .complete 2975,1
+    .complete -2987,1
+    .complete -2975,1
     .use 9466
     .mob Gordunni Ogre
+    .isOnQuest 2987,2975
+    .maxlevel 53
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 2863 >>Turn in Alpha Strike
+    .turnin -2863,1 >>Turn in Alpha Strike
+    .target Hadoken Swiftstrider
+step
+    .goto Feralas,74.91,42.46
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
     .accept 2902 >>Accept Woodpaw Investigation
     .target Hadoken Swiftstrider
+    .isQuestTurnedIn 2863
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
-    .turnin 2975 >>Turn in The Ogres of Feralas
+    .turnin -2975,1 >>Turn in The Ogres of Feralas
     .turnin 2978 >>Turn in The Gordunni Scroll
     .target Rok Orhan
 step
     .goto Feralas,75.70,44.31
     >>Talk to |cRXP_FRIENDLY_Orwin Gizzmick|r
-    .turnin 2987 >>Turn in Gordunni Cobalt
+    .turnin -2987,1 >>Turn in Gordunni Cobalt
     .target Orwin Gizzmick
 step
     .goto Feralas,76.61,47.97
@@ -110,15 +142,19 @@ step
 step
     .goto Feralas,71.63,55.92
     >>Click |cRXP_PICK_Woodpaw Battle Map|r
-    .turnin 2902 >>Turn in Woodpaw Investigation
+    .turnin -2902 >>Turn in Woodpaw Investigation
+step
+    .goto Feralas,71.63,55.92
+    >>Click |cRXP_PICK_Woodpaw Battle Map|r
     .accept 2903 >>Accept The Battle Plans
+    .isQuestTurnedIn 2902
 step
     .goto Feralas,74.91,44.02
     >>Talk to |cRXP_FRIENDLY_Blaise Montgomery|r
-    .turnin 92878 >>Turn in Lost for Words
+    .turnin -92878,1 >>Turn in Lost for Words
     .target Blaise Montgomery
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 2903 >>Turn in The Battle Plans
+    .turnin -2903 >>Turn in The Battle Plans
     .target Hadoken Swiftstrider

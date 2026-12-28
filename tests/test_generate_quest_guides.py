@@ -8,6 +8,7 @@ import pathlib
 import re
 import sys
 import unittest
+import unittest.mock
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
@@ -86,12 +87,14 @@ def world(quests, faction="Alliance"):
     return w
 
 
-def text(guide, order):
-    return "\n".join("\n".join(step) for step in gen.Writer(guide, order).write())
+def text(guide, order, gray=False):
+    """The steps. Without what makes gray quests skip themselves, unless asked for: the route is the same."""
+    with unittest.mock.patch.object(gen, "last_green", gen.last_green if gray else lambda level: None):
+        return "\n".join("\n".join(step) for step in gen.Writer(guide, order).write())
 
 
-def zone(quests):
-    return text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))
+def zone(quests, gray=False):
+    return text(*gen.zone_guide(world(quests), WESTFALL, set(quests)), gray)
 
 
 def dungeon(quests, to_the_door=False):
@@ -870,6 +873,68 @@ class DungeonItems(unittest.TestCase):
                 self.assertTrue(not key.outside or key.item)
         for dungeon, ways in dungeon_items.HOW.items():
             self.assertLessEqual(set(ways), set(kill_order.RANK[dungeon]), dungeon)
+
+
+class GrayQuests(unittest.TestCase):
+    def steps(self, quests):
+        return [s.split("\n") for s in re.split(r"(?m)^step\b.*\n", zone(quests, gray=True))[1:]]
+
+    def test_knows_when_a_quest_turns_gray(self):
+        # the last level a quest of each level is green at; one level later it is gray
+        for quest_level, last in ((1, 5), (4, 8), (5, 10), (13, 18), (14, 20), (22, 28), (31, 38), (32, 40), (40, 50), (47, 58)):
+            self.assertEqual(last, gen.last_green(quest_level), quest_level)
+        for never in (48, 60, 0, -1):
+            self.assertIsNone(gen.last_green(never), never)
+
+    def test_a_quest_with_killing_is_skipped_once_gray(self):
+        accept, kill, turn_in = self.steps({10: quest("Wolves", 1, kill=[3])})
+        self.assertIn(".maxlevel 17", accept)
+        self.assertLessEqual({".maxlevel 17", ".complete -10,1", ".isOnQuest 10"}, set(kill))
+        self.assertIn(".turnin -10,1 >>Turn in Wolves", turn_in)  # a finished one is still turned in
+        self.assertFalse([line for line in turn_in if line.startswith(".maxlevel")])
+
+    def test_a_quest_that_is_only_talking_is_never_skipped(self):
+        out = zone({10: quest("A Letter", 1, 2)}, gray=True)
+        self.assertNotIn(".maxlevel", out)
+        self.assertIn(".turnin 10 ", out)
+
+    def test_collecting_is_not_only_talking(self):
+        self.assertIn(".maxlevel 17", zone({10: quest("Hearts", 1, **wants(2))}, gray=True))
+
+    def test_what_follows_a_skipped_quest_waits_for_it(self):
+        steps = self.steps({10: quest("Wolves", 1, kill=[3]), 11: quest("A Letter", 1, 2, preQuestSingle=table(10))})
+        letter = next(s for s in steps if any(line.startswith(".accept 11 ") for line in s))
+        self.assertIn(".isQuestTurnedIn 10", letter)
+        self.assertFalse([line for line in letter if line.startswith((".turnin 10", ".turnin -10", ".maxlevel"))])
+
+    def test_a_talking_quest_is_not_in_a_step_that_gets_skipped(self):
+        steps = self.steps({10: quest("Wolves", 1, kill=[3]), 11: quest("A Letter", 1, 2)})
+        letter = next(s for s in steps if any(line.startswith(".accept 11 ") for line in s))
+        self.assertFalse([line for line in letter if line.startswith((".accept 10", ".maxlevel"))])
+
+    def test_the_one_that_is_not_gray_yet_gets_a_step_of_its_own(self):
+        steps = self.steps({10: quest("Wolves", 1, kill=[3]), 11: quest("More Wolves", 1, kill=[3], questLevel=14)})
+        both, rest = (s for s in steps if any(line.startswith(".complete") for line in s))
+        self.assertLessEqual({".complete -10,1", ".complete -11,1", ".maxlevel 17"}, set(both))
+        self.assertLessEqual({".complete -11,1", ".xp <18,1", ".maxlevel 20"}, set(rest))
+        self.assertNotIn(".complete -10,1", rest)
+
+    def test_only_zone_guides_skip_gray_quests(self):
+        for path in gen.GUIDES_DIR.glob("*/*/*.txt"):
+            skips = ".maxlevel" in path.read_text(encoding="utf-8")
+            self.assertFalse(skips and path.parent.name != "zones", path)
+        for faction in ("horde", "alliance"):
+            self.assertTrue(any(".maxlevel" in p.read_text(encoding="utf-8") for p in (gen.GUIDES_DIR / faction / "zones").glob("*.txt")))
+
+    def test_no_guide_asks_for_a_quest_that_may_be_skipped(self):
+        for path in gen.GUIDES_DIR.glob("*/zones/*.txt"):
+            unsure = set()
+            for step in re.split(r"(?m)^step\b.*\n", path.read_text(encoding="utf-8"))[1:]:
+                skipped = re.search(r"(?m)^\s*\.(?:maxlevel|isOnQuest|isQuestTurnedIn) ", step)
+                if ".maxlevel " in step:
+                    unsure |= set(re.findall(r"\.accept (\d+)", step))
+                for q in re.findall(r"\.(?:complete|turnin) (\d+)", step):
+                    self.assertFalse(q in unsure and not skipped, (path, q))
 
 
 class OptionalDrops(unittest.TestCase):

@@ -26,12 +26,14 @@ step
     .target Abercrombie
     *Only if you have done Ghoulish Effigy (133, in the 21-25 guide)
     .isQuestTurnedIn 133
+    .maxlevel 37
 step
     .goto Duskwood,78.35,35.95
     >>Open |cRXP_PICK_Tear of Tilloa|r. Loot |cRXP_LOOT_Tear of Tilloa|r (A Noble Brew)
     *A Noble Brew: keep it, you turn it in when you go to Zardeth of the Black Claw in Stormwind City
-    .complete 335,1
+    .complete -335,1
     .isOnQuest 335
+    .maxlevel 37
 step
     .goto Duskwood,79.80,48.02
     >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
@@ -39,6 +41,7 @@ step
     .target Viktori Prism'Antras
     *Only if you have done Look to the Stars (177, in the 21-25 guide)
     .isQuestTurnedIn 177
+    .maxlevel 37
 step
     .goto Duskwood,75.75,47.57
     >>Talk to |cRXP_FRIENDLY_Calor|r
@@ -46,6 +49,7 @@ step
     .target Calor
     *Only if you have done Worgen in the Woods (173, in the 21-25 guide)
     .isQuestTurnedIn 173
+    .maxlevel 36
 step
     .goto Duskwood,74.83,44.22
     >>Talk to |cRXP_FRIENDLY_Watcher Backus|r
@@ -59,12 +63,14 @@ step
     .target Watcher Backus
     *Only if you have done The Missing Diplomat (1243, starts in Stormwind City)
     .isQuestTurnedIn 1243
+    .maxlevel 37
 step
     .goto Duskwood,63.98,49.83
     >>Kill |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
-    .complete 221,1
+    .complete -221,1
     .mob Nightbane Dark Runner
     .isOnQuest 221
+    .maxlevel 36
 step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
@@ -85,10 +91,11 @@ step
     .target Commander Althea Ebonlocke
     *Only if you have done The Night Watch (57, in the 21-25 guide)
     .isQuestTurnedIn 57
+    .maxlevel 37
 step
     .goto Duskwood,75.75,47.57
     >>Talk to |cRXP_FRIENDLY_Calor|r
-    .turnin 221 >>Turn in Worgen in the Woods
+    .turnin -221,1 >>Turn in Worgen in the Woods
     .target Calor
     .isOnQuest 221
 step
@@ -97,6 +104,7 @@ step
     .accept 222 >>Accept Worgen in the Woods
     .target Calor
     .isQuestTurnedIn 221
+    .maxlevel 38
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
@@ -109,23 +117,27 @@ step
     .accept 1043 >>Accept The Scythe of Elune
     .target Jonathan Carevin
     .isQuestTurnedIn 1042
+    .maxlevel 37
 step
     .goto Duskwood,72.32,70.19
     >>Kill |cRXP_ENEMY_Nightbane Vile Fang|r (Worgen in the Woods)
-    .complete 222,1
+    .complete -222,1
     .mob Nightbane Vile Fang
     .isOnQuest 222
+    .maxlevel 38
 step
     .goto Duskwood,73.53,79.14
     >>Go to |cRXP_PICK_Mound of Dirt|r and do what the quest asks (The Scythe of Elune)
-    .complete 1043,1
+    .complete -1043,1
     .isOnQuest 1043
+    .maxlevel 37
 step
     .goto Duskwood,62.33,82.20
     >>Kill |cRXP_ENEMY_Nightbane Tainted One|r (Worgen in the Woods)
-    .complete 222,2
+    .complete -222,2
     .mob Nightbane Tainted One
     .isOnQuest 222
+    .maxlevel 38
 step
     .goto Duskwood,41.61,68.88
     >>Kill |cRXP_ENEMY_Lost Watcher|r until you get |cRXP_LOOT_Merrick's Bow|r, then use it to start the quest
@@ -133,32 +145,40 @@ step
     .collect 281142,1,96138
     .use 281142
     .accept 96138 >>Accept Merrick's Bow
+    .maxlevel 37
 step
     .goto Duskwood,36.57,72.44
     >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
-    .complete 96138,2
+    .complete -96138,2
     .mob Splinter Fist Taskmaster
+    .isOnQuest 96138
+    .maxlevel 37
 step
     .goto Duskwood,38.00,80.00
     >>Kill |cRXP_ENEMY_Zzarc' Vul|r. Loot |cRXP_LOOT_Ogre's Monocle|r (Look to the Stars)
-    .complete 181,1
+    .complete -181,1
     .mob Zzarc' Vul
     .isOnQuest 181
+    .maxlevel 37
 step
     .goto Duskwood,34.68,75.65
     >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
-    .complete 96138,1
+    .complete -96138,1
     .mob Splinter Fist Warrior
+    .isOnQuest 96138
+    .maxlevel 37
 step
     .goto Duskwood,33.42,76.35
     >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
-    .complete 134,1
+    .complete -134,1
     .isOnQuest 134
+    .maxlevel 37
 step
     .goto Duskwood,23.92,72.07
     >>Open |cRXP_PICK_Defias Strongbox|r. Loot |cRXP_LOOT_Defias Docket|r (The Missing Diplomat)
-    .complete 1244,1
+    .complete -1244,1
     .isOnQuest 1244
+    .maxlevel 37
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
@@ -172,6 +192,7 @@ step
     .target Sven Yorgen
     *Only if you have done Armed and Ready (325, starts in Stormwind City)
     .isQuestTurnedIn 325
+    .maxlevel 40
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
@@ -183,26 +204,28 @@ step
 step
     .goto Duskwood,16.90,33.40
     >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). You need |cRXP_LOOT_Morbent's Bane|r for this, which the quest gives you (Morbent Fel)
-    .complete 55,1
+    .complete -55,1
     .use 7297
     .mob Morbent Fel
     .isOnQuest 55
+    .maxlevel 40
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin 55 >>Turn in Morbent Fel
+    .turnin -55,1 >>Turn in Morbent Fel
     .target Sven Yorgen
     .isOnQuest 55
 step
     .goto Duskwood,23.71,34.07
     >>Kill |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
-    .complete 58,1
+    .complete -58,1
     .mob Plague Spreader
     .isOnQuest 58
+    .maxlevel 37
 step
     .goto Duskwood,28.11,31.46
     >>Talk to |cRXP_FRIENDLY_Abercrombie|r
-    .turnin 134 >>Turn in Ogre Thieves
+    .turnin -134,1 >>Turn in Ogre Thieves
     .target Abercrombie
     .isOnQuest 134
 step
@@ -214,7 +237,7 @@ step
 step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
-    .turnin 160 >>Turn in Note to the Mayor
+    .turnin -160 >>Turn in Note to the Mayor
     .target Lord Ello Ebonlocke
     .isOnQuest 160
 step
@@ -226,7 +249,7 @@ step
 step
     .goto Duskwood,72.62,47.62
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 251 >>Turn in Translate Abercrombie's Note
+    .turnin -251 >>Turn in Translate Abercrombie's Note
     .target Sirra Von'Indi
     .isOnQuest 251
 step
@@ -238,7 +261,7 @@ step
 step
     .goto Duskwood,72.62,47.62
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 401 >>Turn in Wait for Sirra to Finish
+    .turnin -401 >>Turn in Wait for Sirra to Finish
     .target Sirra Von'Indi
     .isOnQuest 401
 step
@@ -250,12 +273,12 @@ step
 step
     .goto Duskwood,72.62,47.62
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 96138 >>Turn in Merrick's Bow
+    .turnin -96138,1 >>Turn in Merrick's Bow
     .target Sirra Von'Indi
 step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
-    .turnin 252 >>Turn in Translation to Ello
+    .turnin -252 >>Turn in Translation to Ello
     .target Lord Ello Ebonlocke
     .isOnQuest 252
 step
@@ -264,28 +287,30 @@ step
     .accept 253 >>Accept Bride of the Embalmer
     .target Lord Ello Ebonlocke
     .isQuestTurnedIn 252
+    .maxlevel 37
 step
     .goto Duskwood,28.82,30.91
     >>Kill |cRXP_ENEMY_Eliza|r (elite, bring help). Loot |cRXP_LOOT_The Embalmer's Heart|r (Bride of the Embalmer)
-    .complete 253,1
+    .complete -253,1
     .mob Eliza
     .isOnQuest 253
+    .maxlevel 37
 step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
-    .turnin 253 >>Turn in Bride of the Embalmer
+    .turnin -253,1 >>Turn in Bride of the Embalmer
     .target Lord Ello Ebonlocke
     .isOnQuest 253
 step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
-    .turnin 58 >>Turn in The Night Watch
+    .turnin -58,1 >>Turn in The Night Watch
     .target Commander Althea Ebonlocke
     .isOnQuest 58
 step
     .goto Duskwood,74.83,44.22
     >>Talk to |cRXP_FRIENDLY_Watcher Backus|r
-    .turnin 1244 >>Turn in The Missing Diplomat
+    .turnin -1244,1 >>Turn in The Missing Diplomat
     .target Watcher Backus
     .isOnQuest 1244
 step
@@ -298,7 +323,7 @@ step
 step
     .goto Duskwood,75.75,47.57
     >>Talk to |cRXP_FRIENDLY_Calor|r
-    .turnin 222 >>Turn in Worgen in the Woods
+    .turnin -222,1 >>Turn in Worgen in the Woods
     .target Calor
     .isOnQuest 222
 step
@@ -310,7 +335,7 @@ step
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
-    .turnin 1043 >>Turn in The Scythe of Elune
+    .turnin -1043,1 >>Turn in The Scythe of Elune
     .target Jonathan Carevin
     .isOnQuest 1043
 step
@@ -323,12 +348,12 @@ step
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r
-    .turnin 223 >>Turn in Worgen in the Woods
+    .turnin -223 >>Turn in Worgen in the Woods
     .target Jonathan Carevin
     .isOnQuest 223
 step
     .goto Duskwood,79.80,48.02
     >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .turnin 181 >>Turn in Look to the Stars
+    .turnin -181,1 >>Turn in Look to the Stars
     .target Viktori Prism'Antras
     .isOnQuest 181

@@ -57,16 +57,18 @@ step
     *A Dynamite Plan: needed for quests in The Deadmines
     *Only if you have done Explosive Consultation (92748, starts in Westfall)
     .isQuestTurnedIn 92748
+    .maxlevel 22
 step
     .goto Stormwind City,61.88,30.56
     >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
     *The arrow points to your next stop
-    .complete 92749,1
+    .complete -92749,1
     .isOnQuest 92749
+    .maxlevel 22
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
-    .turnin 92749 >>Turn in A Dynamite Plan
+    .turnin -92749,1 >>Turn in A Dynamite Plan
     .target Sprite Jumpsprocket
     .isOnQuest 92749
 step
@@ -81,18 +83,25 @@ step
     .goto Stormwind City,75.05,30.12
     >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
     .turnin 97234 >>Turn in Reading Room
+    .target Donyal Tovald
+step
+    .goto Stormwind City,75.05,30.12
+    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
     .accept 97237 >>Accept Shelf Picked (level 13)
     .target Donyal Tovald
+    .maxlevel 24
 step
     .goto Stormwind City,75.62,30.49
     >>Open |cRXP_PICK_Trollbane Conquests|r. Loot |cRXP_LOOT_Trollbane Conquests|r (Shelf Picked)
     >>Open |cRXP_PICK_Cycles of Morality|r. Loot |cRXP_LOOT_Cycles of Morality|r (Shelf Picked)
     >>Open |cRXP_PICK_The Forsaken Ally|r. Loot |cRXP_LOOT_The Forsaken Ally|r (Shelf Picked)
     >>Open |cRXP_PICK_Field Accounts of Horde Razings|r. Loot |cRXP_LOOT_Field Accounts of Horde Razings|r (Shelf Picked)
-    .complete 97237,2
-    .complete 97237,4
-    .complete 97237,3
-    .complete 97237,1
+    .complete -97237,2
+    .complete -97237,4
+    .complete -97237,3
+    .complete -97237,1
+    .isOnQuest 97237
+    .maxlevel 24
 step
     .goto Stormwind City,80.28,70.07
     >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
@@ -145,22 +154,29 @@ step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
     .turnin 97220 >>Turn in Philmor's Favor
-    .accept 97222 >>Accept Gatehouse Goods
     .target Elaine Trias
-step
-    .goto Stormwind City,66.48,74.80
-    >>Go to |cRXP_PICK_Gatehouse Door|r and do what the quest asks (Gatehouse Goods)
-    .complete 97222,1
-    .use 277198
 step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
-    .turnin 97222 >>Turn in Gatehouse Goods
+    .accept 97222 >>Accept Gatehouse Goods
+    .target Elaine Trias
+    .maxlevel 21
+step
+    .goto Stormwind City,66.48,74.80
+    >>Go to |cRXP_PICK_Gatehouse Door|r and do what the quest asks (Gatehouse Goods)
+    .complete -97222,1
+    .use 277198
+    .isOnQuest 97222
+    .maxlevel 21
+step
+    .goto Stormwind City,66.56,73.37
+    >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
+    .turnin -97222,1 >>Turn in Gatehouse Goods
     .target Elaine Trias
 step
     .goto Stormwind City,38.84,62.35
     >>Talk to |cRXP_FRIENDLY_Roy Lewells|r
-    .turnin 97237 >>Turn in Shelf Picked
+    .turnin -97237,1 >>Turn in Shelf Picked
     .target Roy Lewells
 step
     .goto Stormwind City,59.40,34.26

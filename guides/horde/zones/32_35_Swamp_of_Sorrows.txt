@@ -17,43 +17,53 @@ step
     >>Talk to |cRXP_FRIENDLY_Karana|r
     .accept 93429 >>Accept Blood of My Blood
     .target Karana
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
     .accept 1389 >>Accept Draenethyst Crystals
     .target Magtoor
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,26.51,30.35
     >>Talk to |cRXP_FRIENDLY_Pelluk|r
     .accept 93430 >>Accept Taking the Bait Back
     .target Pelluk
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,54.81,29.97
     >>Kill |cRXP_ENEMY_Lost One Fisherman|r. Loot |cRXP_LOOT_Lucky Lure|r (Taking the Bait Back)
-    .complete 93430,1
+    .complete -93430,1
     .mob Lost One Fisherman
+    .isOnQuest 93430
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,57.41,24.94
     >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
     >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
-    .complete 1389,1
-    .complete 93429,1
+    .complete -1389,1
+    .complete -93429,1
     .mob Lost One Muckdweller
     .mob Lost One Hunter
     .mob Lost One Chieftain
+    .isOnQuest 1389,93429
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,65.47,18.16
     >>Talk to |cRXP_FRIENDLY_Galen Goodward|r
     .accept 1393 >>Accept Galen's Escape
     .target Galen Goodward
+    .maxlevel 47
 step
     .goto Swamp of Sorrows,53.08,29.55
     >>Escort Galen out of the Fallow Sanctuary. (Galen's Escape)
-    .complete 1393,1
+    .complete -1393,1
+    .isOnQuest 1393
+    .maxlevel 47
 step
     .goto Swamp of Sorrows,47.81,39.76
     >>Click |cRXP_PICK_Galen's Strongbox|r
-    .turnin 1393 >>Turn in Galen's Escape
+    .turnin -1393,1 >>Turn in Galen's Escape
 step
     .goto Swamp of Sorrows,47.74,55.20
     >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r
@@ -66,62 +76,78 @@ step
     >>Talk to |cRXP_FRIENDLY_Dar|r
     .accept 93663 >>Accept Lost in Transit
     .target Dar
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,29.97,54.26
     >>Kill |cRXP_ENEMY_Mangled Corpse|r. Loot |cRXP_LOOT_Courier's Shipment|r (Lost in Transit)
-    .complete 93663,1
+    .complete -93663,1
     .mob Mangled Corpse
+    .isOnQuest 93663
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,25.16,54.03
     >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
     .accept 93176 >>Accept My Little Friends
     .target Amaryllis Webb
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,24.72,32.64
     >>Talk to |cRXP_FRIENDLY_Karana|r
-    .turnin 93429 >>Turn in Blood of My Blood
+    .turnin -93429,1 >>Turn in Blood of My Blood
     .target Karana
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
-    .turnin 1389 >>Turn in Draenethyst Crystals
-    .turnin 93663 >>Turn in Lost in Transit
+    .turnin -1389,1 >>Turn in Draenethyst Crystals
+    .turnin -93663,1 >>Turn in Lost in Transit
+    .target Magtoor
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r
     .accept 93464 >>Accept The Visiting Mage
     .target Magtoor
     *The Visiting Mage: keep it, you turn it in when you go to Azore Aldamort in Desolace
+    .isQuestTurnedIn 1389
 step
     .goto Swamp of Sorrows,26.51,30.35
     >>Talk to |cRXP_FRIENDLY_Pelluk|r
-    .turnin 93430 >>Turn in Taking the Bait Back
+    .turnin -93430,1 >>Turn in Taking the Bait Back
     .target Pelluk
 step
     .goto Arathi Highlands,61.17,55.34
     >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
-    .complete 93176,2
+    .complete -93176,2
     .use 213565
     .mob Hay Weevil
+    .isOnQuest 93176
+    .maxlevel 43
 step
     .goto Desolace,50.99,58.18
     >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
-    .complete 93176,3
+    .complete -93176,3
     .use 213565
     .mob Flesh Picker
+    .isOnQuest 93176
+    .maxlevel 43
 step
     .goto Stranglethorn Vale,45.15,19.54
     >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
-    .complete 93176,1
+    .complete -93176,1
     .use 213565
     .mob Arbor Tarantula
+    .isOnQuest 93176
+    .maxlevel 43
 step
     .goto Swamp of Sorrows,14.31,61.27
     >>Kill |cRXP_ENEMY_Adolescent Whelp|r or |cRXP_ENEMY_Dreaming Whelp|r. Loot |cRXP_LOOT_Speck of Dream Dust|r (Dream Dust in the Swamp)
     *Dream Dust in the Swamp: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
-    .complete 1116,1
+    .complete -1116,1
     .mob Adolescent Whelp
     .mob Dreaming Whelp
     .isOnQuest 1116
+    .maxlevel 45
 step
     .goto Swamp of Sorrows,25.16,54.03
     >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
-    .turnin 93176 >>Turn in My Little Friends
+    .turnin -93176,1 >>Turn in My Little Friends
     .target Amaryllis Webb

@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r
     .accept 8551 >>Accept The Captain's Chest
     .target Captain Hecklebury Smotts
+    .maxlevel 58
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
@@ -28,13 +29,20 @@ step
     .target Fleet Master Seahorn
     *Only if you have done The Bloodsail Buccaneers (604, in the 36-40 guide)
     .isQuestTurnedIn 604
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
     .turnin -1118,1 >>Turn in Back to Booty Bay if you have it
     .turnin -1122,1 >>Turn in Report Back to Fizzlebub if you have it
+    .target Crank Fizzlebub
+    .isOnQuest 1118,1122
+step
+    .goto Stranglethorn Vale,27.12,77.21
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
     .accept 621 >>Accept Zanzil's Secret
     .target Crank Fizzlebub
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
@@ -48,6 +56,7 @@ step
     .target "Sea Wolf" MacKinley
     *Only if you have done Return to MacKinley (607, in the 36-40 guide)
     .isQuestTurnedIn 607
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
@@ -57,60 +66,71 @@ step
 step
     .goto Stranglethorn Vale,29.32,88.29
     >>Kill |cRXP_ENEMY_Captain Keelhaul|r (The Bloodsail Buccaneers)
-    .complete 608,2
+    .complete -608,2
     .mob Captain Keelhaul
     .isOnQuest 608
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,30.58,90.63
     >>Kill |cRXP_ENEMY_Fleet Master Firallon|r (The Bloodsail Buccaneers)
-    .complete 608,3
+    .complete -608,3
     .mob Fleet Master Firallon
     .isOnQuest 608
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,32.87,88.20
     >>Kill |cRXP_ENEMY_Captain Stillwater|r (The Bloodsail Buccaneers)
-    .complete 608,1
+    .complete -608,1
     .mob Captain Stillwater
     .isOnQuest 608
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,36.95,69.73
     >>Kill |cRXP_ENEMY_Gorlash|r (elite, bring help). Loot |cRXP_LOOT_Smotts' Chest|r (The Captain's Chest)
-    .complete 8551,1
+    .complete -8551,1
     .mob Gorlash
+    .isOnQuest 8551
+    .maxlevel 58
 step
     .goto Stranglethorn Vale,40.00,58.24
     >>Kill |cRXP_ENEMY_Chucky "Ten Thumbs"|r. Loot |cRXP_LOOT_Chucky's Huge Ring|r (Voodoo Dues)
-    .complete 609,3
+    .complete -609,3
     .mob Chucky "Ten Thumbs"
     .isOnQuest 609
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,40.00,58.24
     >>Kill |cRXP_ENEMY_Zanzil Naga|r, |cRXP_ENEMY_Zanzil Zombie|r or |cRXP_ENEMY_Zanzil Witch Doctor|r. Loot |cRXP_LOOT_Zanzil's Mixture|r (Zanzil's Secret)
-    .complete 621,1
+    .complete -621,1
     .mob Zanzil Naga
     .mob Zanzil Zombie
     .mob Zanzil Witch Doctor
+    .isOnQuest 621
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,34.92,51.84
     >>Kill |cRXP_ENEMY_Jon-Jon the Crow|r. Loot |cRXP_LOOT_Jon-Jon's Golden Spyglass|r (Voodoo Dues)
     >>Kill |cRXP_ENEMY_Maury "Club Foot" Wilkins|r. Loot |cRXP_LOOT_Maury's Clubbed Foot|r (Voodoo Dues)
-    .complete 609,2
-    .complete 609,1
+    .complete -609,2
+    .complete -609,1
     .mob Jon-Jon the Crow
     .mob Maury "Club Foot" Wilkins
     .isOnQuest 609
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,32.22,27.60
     >>Click |cRXP_PICK_Bubbling Cauldron|r
     .accept 586 >>Accept Speaking with Gan'zulah
     *Only if you have done Bloodscalp Clan Heads (584, in the 36-40 guide)
     .isQuestTurnedIn 584
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,45.93,42.40
     >>Kill |cRXP_ENEMY_Skullsplitter Hunter|r (Speaking with Gan'zulah)
     +Speaking with Gan'zulah: part 1 done
     .mob Skullsplitter Hunter
     .isOnQuest 586
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,47.58,42.90
     >>Kill |cRXP_ENEMY_Skullsplitter Headhunter|r (Speaking with Gan'zulah)
@@ -120,19 +140,21 @@ step
     .mob Skullsplitter Headhunter
     .mob Skullsplitter Berserker
     .isOnQuest 586
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,44.30,45.00
     >>Kill |cRXP_ENEMY_Ana'thek the Cruel|r. Loot |cRXP_LOOT_Broken Armor of Ana'thek|r (Speaking with Gan'zulah)
-    .complete 586,1
-    .complete 586,2
-    .complete 586,3
-    .complete 586,4
+    .complete -586,1
+    .complete -586,2
+    .complete -586,3
+    .complete -586,4
     .mob Ana'thek the Cruel
     .isOnQuest 586
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,32.22,27.60
     >>Click |cRXP_PICK_Bubbling Cauldron|r
-    .turnin 586 >>Turn in Speaking with Gan'zulah
+    .turnin -586,1 >>Turn in Speaking with Gan'zulah
     .isOnQuest 586
 step
     .goto Stranglethorn Vale,32.22,27.60
@@ -140,10 +162,11 @@ step
     .accept 588 >>Accept The Fate of Yenniku
     *Only if you have done Speaking with Nezzliok (585, in the 36-40 guide)
     .isQuestTurnedIn 585
+    .isQuestTurnedIn 586
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
-    .turnin 588 >>Turn in The Fate of Yenniku
+    .turnin -588 >>Turn in The Fate of Yenniku
     .target Kin'weelay
     .isOnQuest 588
 step
@@ -152,6 +175,7 @@ step
     .accept 589 >>Accept The Singing Crystals
     .target Kin'weelay
     .isQuestTurnedIn 588
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
@@ -159,6 +183,7 @@ step
     .target Commander Aggro'gosh
     *Only if you have done The Defense of Grom'gol (569, in the 31-35 guide)
     .isQuestTurnedIn 569
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,32.12,29.24
     >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
@@ -166,22 +191,25 @@ step
     .target Far Seer Mok'thardin
     *Only if you have done Mok'thardin's Enchantment (571, in the 36-40 guide)
     .isQuestTurnedIn 571
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,28.96,61.93
     >>Open |cRXP_PICK_The Holy Spring|r. Loot |cRXP_LOOT_Holy Spring Water|r (Mok'thardin's Enchantment)
     +Mok'thardin's Enchantment: part 2 done
     .isOnQuest 573
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,27.05,62.46
     >>Kill |cRXP_ENEMY_Naga Explorer|r (Mok'thardin's Enchantment)
-    .complete 573,1
-    .complete 573,2
+    .complete -573,1
+    .complete -573,2
     .mob Naga Explorer
     .isOnQuest 573
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,26.69,73.61
     >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r
-    .turnin 8551 >>Turn in The Captain's Chest
+    .turnin -8551,1 >>Turn in The Captain's Chest
     .target Captain Hecklebury Smotts
 step
     .goto Stranglethorn Vale,26.95,77.21
@@ -193,7 +221,7 @@ step
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
-    .turnin 621 >>Turn in Zanzil's Secret
+    .turnin -621,1 >>Turn in Zanzil's Secret
     .target Crank Fizzlebub
 step
     .goto Stranglethorn Vale,27.12,77.21
@@ -203,10 +231,11 @@ step
     *Zanzil's Mixture and a Fool's Stout: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
     *Only if you have done Back to Booty Bay (1118, starts in Thousand Needles)
     .isQuestTurnedIn 1118
+    .isQuestTurnedIn 621
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
-    .turnin 608 >>Turn in The Bloodsail Buccaneers
+    .turnin -608,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     .isOnQuest 608
 step
@@ -214,10 +243,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Fin Fizracket|r
     .accept 348 >>Accept Stranglethorn Fever
     .target Fin Fizracket
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
-    .turnin 609 >>Turn in Voodoo Dues
+    .turnin -609,1 >>Turn in Voodoo Dues
     .target "Sea Wolf" MacKinley
     .isOnQuest 609
 step
@@ -226,21 +256,25 @@ step
     .accept 613 >>Accept Cracking Maury's Foot
     .target "Sea Wolf" MacKinley
     .isQuestTurnedIn 609
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,35.05,60.88
     >>Kill |cRXP_ENEMY_Mokk the Savage|r. Loot |cRXP_LOOT_Heart of Mokk|r (Stranglethorn Fever)
-    .complete 348,1
+    .complete -348,1
     .mob Mokk the Savage
+    .isOnQuest 348
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,43.39,47.90
     >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r. Loot |cRXP_LOOT_Pulsing Blue Shard|r (The Singing Crystals)
-    .complete 589,1
+    .complete -589,1
     .mob Ironjaw Basilisk
     .isOnQuest 589
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
-    .turnin 589 >>Turn in The Singing Crystals
+    .turnin -589,1 >>Turn in The Singing Crystals
     .target Kin'weelay
     .isOnQuest 589
 step
@@ -249,39 +283,43 @@ step
     .accept 591 >>Accept The Mind's Eye
     .target Kin'weelay
     .isQuestTurnedIn 589
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,51.23,27.87
     >>Kill |cRXP_ENEMY_Mosh'Ogg Mauler|r (elite, bring help) (The Offense of Grom'gol)
     >>Kill |cRXP_ENEMY_Mosh'Ogg Spellcrafter|r (elite, bring help) (The Offense of Grom'gol)
     >>Kill |cRXP_ENEMY_Mosh'Ogg Warmonger|r (elite, bring help) (The Offense of Grom'gol)
     >>Kill |cRXP_ENEMY_Mosh'Ogg Shaman|r (elite, bring help) (The Offense of Grom'gol)
-    .complete 97386,3
-    .complete 97386,1
-    .complete 97386,2
-    .complete 97386,4
+    .complete -97386,3
+    .complete -97386,1
+    .complete -97386,2
+    .complete -97386,4
     .mob Mosh'Ogg Mauler
     .mob Mosh'Ogg Spellcrafter
     .mob Mosh'Ogg Warmonger
     .mob Mosh'Ogg Shaman
     .isOnQuest 97386
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,51.23,27.87
     >>Kill |cRXP_ENEMY_Mosh'Ogg Shaman|r, |cRXP_ENEMY_Mosh'Ogg Mauler|r or |cRXP_ENEMY_Mosh'Ogg Spellcrafter|r (elite, bring help). Loot |cRXP_LOOT_Maury's Key|r (Cracking Maury's Foot)
-    .complete 613,1
+    .complete -613,1
     .mob Mosh'Ogg Shaman
     .mob Mosh'Ogg Mauler
     .mob Mosh'Ogg Spellcrafter
     .isOnQuest 613
+    .maxlevel 55
 step
     .goto Stranglethorn Vale,52.93,27.60
     >>Kill |cRXP_ENEMY_Mai'Zoth|r (elite, bring help). Loot |cRXP_LOOT_Mind's Eye|r (The Mind's Eye)
-    .complete 591,1
+    .complete -591,1
     .mob Mai'Zoth
     .isOnQuest 591
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
-    .turnin 591 >>Turn in The Mind's Eye
+    .turnin -591,1 >>Turn in The Mind's Eye
     .target Kin'weelay
     .isOnQuest 591
 step
@@ -290,39 +328,41 @@ step
     .accept 592 >>Accept Saving Yenniku
     .target Kin'weelay
     .isQuestTurnedIn 591
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,39.02,58.35
     >>Kill |cRXP_ENEMY_Yenniku|r. Loot |cRXP_LOOT_Filled Soul Gem|r (Saving Yenniku)
-    .complete 592,1
+    .complete -592,1
     .mob Yenniku
     .isOnQuest 592
+    .maxlevel 57
 step
     .goto Stranglethorn Vale,32.16,27.72
     >>Talk to |cRXP_FRIENDLY_Nimboya|r
-    .turnin 592 >>Turn in Saving Yenniku
+    .turnin -592,1 >>Turn in Saving Yenniku
     .target Nimboya
     .isOnQuest 592
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
-    .turnin 97386 >>Turn in The Offense of Grom'gol
+    .turnin -97386,1 >>Turn in The Offense of Grom'gol
     .target Commander Aggro'gosh
     .isOnQuest 97386
 step
     .goto Stranglethorn Vale,32.12,29.24
     >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
-    .turnin 573 >>Turn in Mok'thardin's Enchantment
+    .turnin -573,1 >>Turn in Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
     .isOnQuest 573
 step
     .goto Stranglethorn Vale,27.61,76.74
     >>Talk to |cRXP_FRIENDLY_Fin Fizracket|r
-    .turnin 348 >>Turn in Stranglethorn Fever
+    .turnin -348,1 >>Turn in Stranglethorn Fever
     .target Fin Fizracket
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
-    .turnin 613 >>Turn in Cracking Maury's Foot
+    .turnin -613,1 >>Turn in Cracking Maury's Foot
     .target "Sea Wolf" MacKinley
     .isOnQuest 613
 step

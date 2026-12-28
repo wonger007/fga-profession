@@ -12,82 +12,104 @@ step
     >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
     .accept 224 >>Accept In Defense of the King's Lands (level 10)
     .target Mountaineer Cobbleflint
+    .maxlevel 17
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
     .accept 267 >>Accept The Trogg Threat (level 10)
     .target Captain Rugelfuss
+    .maxlevel 17
 step
     .goto Loch Modan,31.65,75.35
     >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r, |cRXP_ENEMY_Stonesplinter Seer|r or |cRXP_ENEMY_Stonesplinter Scout|r. Loot |cRXP_LOOT_Trogg Stone Tooth|r (The Trogg Threat)
     >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r (In Defense of the King's Lands)
     >>Kill |cRXP_ENEMY_Stonesplinter Scout|r (In Defense of the King's Lands)
-    .complete 267,1
-    .complete 224,1
-    .complete 224,2
+    .complete -267,1
+    .complete -224,1
+    .complete -224,2
     .mob Stonesplinter Trogg
     .mob Stonesplinter Seer
     .mob Stonesplinter Scout
+    .isOnQuest 267,224
+    .maxlevel 17
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
-    .turnin 267 >>Turn in The Trogg Threat
+    .turnin -267,1 >>Turn in The Trogg Threat
     .target Captain Rugelfuss
 step
     .goto Loch Modan,22.07,73.13
     >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
-    .turnin 224 >>Turn in In Defense of the King's Lands
+    .turnin -224,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Cobbleflint
 step
     .goto Loch Modan,36.50,48.30
     >>Talk to |cRXP_FRIENDLY_Grenhild Darktalon|r
     .accept 86667 >>Accept Snowbound (level 10)
     .target Grenhild Darktalon
+    .maxlevel 15
 step
     .goto Loch Modan,34.83,49.28
     >>Get |cRXP_LOOT_Jar of Snow|r. Check the quest log for where (Snowbound)
     *The arrow points to your next stop
-    .complete 86667,1
+    .complete -86667,1
+    .isOnQuest 86667
+    .maxlevel 15
 step
     .goto Loch Modan,34.83,49.28
     >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r
     .accept 418 >>Accept Thelsamar Blood Sausages
     .target Vidra Hearthstove
+    .maxlevel 16
 step
     .goto Loch Modan,32.63,49.74
     >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
     .turnin -414,1 >>Turn in Stout to Kadrell if you have it
+    .target Mountaineer Kadrell
+    .isOnQuest 414
+step
+    .goto Loch Modan,32.63,49.74
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
     .accept 416 >>Accept Rat Catching (level 10)
     .target Mountaineer Kadrell
+    .maxlevel 16
 step
     .goto Loch Modan,29.58,46.82
     >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Spider Ichor|r (Thelsamar Blood Sausages)
-    .complete 418,3
+    .complete -418,3
     .mob Forest Lurker
+    .isOnQuest 418
+    .maxlevel 16
 step
     .goto Loch Modan,36.42,20.53
     >>Kill |cRXP_ENEMY_Tunnel Rat Vermin|r, |cRXP_ENEMY_Tunnel Rat Digger|r or |cRXP_ENEMY_Tunnel Rat Geomancer|r. Loot |cRXP_LOOT_Tunnel Rat Ear|r (Rat Catching)
-    .complete 416,1
+    .complete -416,1
     .mob Tunnel Rat Vermin
     .mob Tunnel Rat Digger
     .mob Tunnel Rat Geomancer
+    .isOnQuest 416
+    .maxlevel 16
 step
     .goto Loch Modan,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
-    .turnin 86667 >>Turn in Snowbound
+    .turnin -86667,1 >>Turn in Snowbound
     .target Norric Lochthane
 step
     .goto Loch Modan,62.98,39.95
     >>Kill |cRXP_ENEMY_Elder Mountain Boar|r or |cRXP_ENEMY_Mangy Mountain Boar|r. Loot |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
-    .complete 418,1
+    .complete -418,1
     .mob Elder Mountain Boar
     .mob Mangy Mountain Boar
+    .isOnQuest 418
+    .maxlevel 16
 step
     .goto Loch Modan,68.29,42.79
     >>Kill |cRXP_ENEMY_Black Bear Patriarch|r or |cRXP_ENEMY_Grizzled Black Bear|r. Loot |cRXP_LOOT_Bear Meat|r (Thelsamar Blood Sausages)
-    .complete 418,2
+    .complete -418,2
     .mob Black Bear Patriarch
     .mob Grizzled Black Bear
+    .isOnQuest 418
+    .maxlevel 16
 step << Dwarf/Gnome
     .goto Loch Modan,37.02,47.81
     >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r
@@ -97,7 +119,7 @@ step << Dwarf/Gnome
 step
     .goto Loch Modan,34.83,49.28
     >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r
-    .turnin 418 >>Turn in Thelsamar Blood Sausages
+    .turnin -418,1 >>Turn in Thelsamar Blood Sausages
     .target Vidra Hearthstove
 step << Dwarf/Gnome
     .goto Loch Modan,33.94,50.95
@@ -109,5 +131,5 @@ step << Dwarf/Gnome
 step
     .goto Loch Modan,32.63,49.74
     >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
-    .turnin 416 >>Turn in Rat Catching
+    .turnin -416,1 >>Turn in Rat Catching
     .target Mountaineer Kadrell

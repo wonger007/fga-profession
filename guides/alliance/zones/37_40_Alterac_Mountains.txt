@@ -31,32 +31,37 @@ step
     .target Marshal Redpath
     *Only if you have done Crushridge Bounty (500, in the 31-35 guide)
     .isQuestTurnedIn 500
+    .maxlevel 50
 step
     .goto Alterac Mountains,15.37,74.09
     >>Talk to |cRXP_FRIENDLY_Archmage Timear|r
     .accept 97130 >>Accept Ancient Gurubashi Secrets
     .target Archmage Timear
     *Ancient Gurubashi Secrets: done inside The Drowned City. Pick it up now, finish it with a group
+    .maxlevel 50
 step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
     .accept 96773 >>Accept The Coldbringer's Eye
     .target Archmage Lan'dalock
     *The Coldbringer's Eye: done inside Razorfen Downs. Pick it up now, finish it with a group
+    .maxlevel 51
 step
     .goto Alterac Mountains,35.58,54.42
     >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Perenolde Tiara|r (The Perenolde Tiara)
     *The Perenolde Tiara: keep it, you turn it in when you go to Count Remington Ridgewell in Stormwind City
-    .complete 543,1
+    .complete -543,1
     .mob Grel'borg the Miser
     .isOnQuest 543
+    .maxlevel 50
 step
     .goto Alterac Mountains,36.37,53.93
     >>Kill |cRXP_ENEMY_Crushridge Warmonger|r (elite, bring help) (Crushridge Warmongers)
     *Crushridge Warmongers: keep it, you turn it in when you go to Marshal Redpath in Hillsbrad Foothills
-    .complete 504,1
+    .complete -504,1
     .mob Crushridge Warmonger
     .isOnQuest 504
+    .maxlevel 50
 step
     .goto Alterac Mountains,39.18,14.66
     >>Open |cRXP_PICK_Worn Wooden Chest|r until you get |cRXP_LOOT_Ensorcelled Parchment|r, then use it to start the quest
@@ -70,18 +75,21 @@ step
     +Dark Council: part 2 done
     .mob Nagaz
     .isOnQuest 537
+    .maxlevel 50
 step
     .goto Alterac Mountains,56.28,26.70
     >>Kill |cRXP_ENEMY_Baron Vardus|r. Loot |cRXP_LOOT_Head of Baron Vardus|r (Baron's Demise)
     *Baron's Demise: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
-    .complete 523,1
+    .complete -523,1
     .mob Baron Vardus
     .isOnQuest 523
+    .maxlevel 50
 step
     .goto Alterac Mountains,56.11,27.30
     >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
     *Dark Council: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
-    .complete 537,1
-    .complete 537,2
+    .complete -537,1
+    .complete -537,2
     .mob Argus Shadow Mage
     .isOnQuest 537
+    .maxlevel 50

@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Guard Howe|r
     .accept 128 >>Accept Blackrock Bounty
     .target Guard Howe
+    .maxlevel 32
 step
     .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
@@ -34,6 +35,7 @@ step
     .target Foreman Oslow
     *Only if you have done Ink Supplies (345, starts in Elwynn Forest)
     .isQuestTurnedIn 345
+    .maxlevel 31
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
@@ -41,66 +43,81 @@ step
     .target Verner Osgood
     *Only if you have done A Baying of Gnolls (124, in the 17-20 guide)
     .isQuestTurnedIn 124
+    .maxlevel 32
 step
     .goto Redridge Mountains,24.53,46.16
     >>Click |cRXP_PICK_Wanted: Gath'Ilzogg|r
     .accept 169 >>Accept WANTED: Gath'Ilzogg
+    .maxlevel 33
 step
     .goto Redridge Mountains,24.29,46.18
     >>Click |cRXP_PICK_Wanted: Incinerator Gar'im|r
     .accept 95999 >>Accept WANTED: Incinerator Gar'im
+    .maxlevel 32
 step
     .goto Redridge Mountains,21.66,46.44
     >>Click |cRXP_PICK_Wanted: Lieutenant Fangore|r
     .accept 180 >>Accept WANTED: Lieutenant Fangore
+    .maxlevel 33
 step
     .goto Redridge Mountains,21.17,46.58
     >>Talk to |cRXP_FRIENDLY_Guard Berton|r
     .accept 386 >>Accept What Comes Around... (level 22)
     .target Guard Berton
     *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
+    .maxlevel 32
 step
     .goto Redridge Mountains,16.77,46.33
     >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
     .accept 34 >>Accept An Unwelcome Guest
     .target Martie Jainrose
+    .maxlevel 31
 step
     .goto Redridge Mountains,10.59,49.31
     >>Kill |cRXP_ENEMY_Bellygrub|r. Loot |cRXP_LOOT_Bellygrub's Tusk|r (An Unwelcome Guest)
-    .complete 34,1
+    .complete -34,1
     .mob Bellygrub
+    .isOnQuest 34
+    .maxlevel 31
 step
     .goto Redridge Mountains,16.77,46.33
     >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
-    .turnin 34 >>Turn in An Unwelcome Guest
+    .turnin -34,1 >>Turn in An Unwelcome Guest
     .target Martie Jainrose
 step
     .goto Redridge Mountains,15.20,21.05
     >>Kill |cRXP_ENEMY_Redridge Drudger|r. Loot |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
     *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
-    .complete 347,1
+    .complete -347,1
     .mob Redridge Drudger
     .isOnQuest 347
+    .maxlevel 31
 step
     .goto Redridge Mountains,22.56,21.38
     >>Kill |cRXP_ENEMY_Yowler|r. Loot |cRXP_LOOT_Yowler's Paw|r (Howling in the Hills)
-    .complete 126,1
+    .complete -126,1
     .mob Yowler
     .isOnQuest 126
+    .maxlevel 32
 step
     .goto Redridge Mountains,24.51,11.22
     >>Kill |cRXP_ENEMY_Blackrock Champion|r (Blackrock Bounty)
-    .complete 128,1
+    .complete -128,1
     .mob Blackrock Champion
+    .isOnQuest 128
+    .maxlevel 32
 step
     .goto Redridge Mountains,23.30,12.55
     >>Talk to |cRXP_FRIENDLY_Corporal Keeshan|r
     .accept 219 >>Accept Missing In Action
     .target Corporal Keeshan
+    .maxlevel 32
 step
     .goto Redridge Mountains,28.27,48.70
     >>Escort Corporal Keeshan back to Redridge (Missing In Action)
-    .complete 219,1
+    .complete -219,1
+    .isOnQuest 219
+    .maxlevel 32
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
@@ -109,68 +126,78 @@ step
     *Only if you have done Blackrock Menace (20, in the 17-20 guide); Blackrock Blockade (98387, in the 17-20 guide)
     .isQuestTurnedIn 20
     .isQuestTurnedIn 98387
+    .maxlevel 32
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
-    .turnin 219 >>Turn in Missing In Action
+    .turnin -219,1 >>Turn in Missing In Action
     .target Marshal Marris
 step
     .goto Redridge Mountains,64.36,59.41
     >>Kill |cRXP_ENEMY_Tharil'zun|r (elite, bring help). Loot |cRXP_LOOT_Tharil'zun's Head|r (Tharil'zun)
-    .complete 19,1
+    .complete -19,1
     .mob Tharil'zun
     .isOnQuest 19
+    .maxlevel 32
 step
     .goto Redridge Mountains,64.52,55.79
     >>Kill |cRXP_ENEMY_Gath'Ilzogg|r (elite, bring help). Loot |cRXP_LOOT_Head of Gath'Ilzogg|r (WANTED: Gath'Ilzogg)
-    .complete 169,1
+    .complete -169,1
     .mob Gath'Ilzogg
+    .isOnQuest 169
+    .maxlevel 33
 step
     .goto Redridge Mountains,75.09,37.06
     >>Kill |cRXP_ENEMY_Lieutenant Fangore|r. Loot |cRXP_LOOT_Fangore's Paw|r (WANTED: Lieutenant Fangore)
-    .complete 180,1
+    .complete -180,1
     .mob Lieutenant Fangore
+    .isOnQuest 180
+    .maxlevel 33
 step
     .goto Redridge Mountains,79.40,46.83
     >>Click |cRXP_PICK_Old Lion Statue|r
     .accept 249 >>Accept Morganth
     *Only if you have done Looking Further (248, in the 17-20 guide)
     .isQuestTurnedIn 248
+    .maxlevel 34
 step
     .goto Redridge Mountains,75.02,49.49
     >>Kill |cRXP_ENEMY_Morganth|r (elite, bring help). Loot |cRXP_LOOT_Pendant of Shadow|r (Morganth)
     *Morganth: keep it, you turn it in when you go to Theocritus in Elwynn Forest
-    .complete 249,1
+    .complete -249,1
     .mob Morganth
     .isOnQuest 249
+    .maxlevel 34
 step
     .goto Redridge Mountains,72.82,86.33
     >>Kill |cRXP_ENEMY_Incinerator Gar'im|r (elite, bring help). Loot |cRXP_LOOT_Broken Staff of Incinerator Gar'im|r (WANTED: Incinerator Gar'im)
-    .complete 95999,1
+    .complete -95999,1
     .mob Incinerator Gar'im
+    .isOnQuest 95999
+    .maxlevel 32
 step
     .goto Redridge Mountains,26.45,57.85
     >>Talk to |cRXP_FRIENDLY_Guard Howe|r
-    .turnin 128 >>Turn in Blackrock Bounty
+    .turnin -128,1 >>Turn in Blackrock Bounty
     .target Guard Howe
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
-    .turnin 19 >>Turn in Tharil'zun
+    .turnin -19,1 >>Turn in Tharil'zun
     .target Marshal Marris
     .isOnQuest 19
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
-    .turnin 126 >>Turn in Howling in the Hills
+    .turnin -126,1 >>Turn in Howling in the Hills
     .target Verner Osgood
     .isOnQuest 126
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
-    .turnin 169 >>Turn in WANTED: Gath'Ilzogg
-    .turnin 180 >>Turn in WANTED: Lieutenant Fangore
-    .turnin 95999 >>Turn in WANTED: Incinerator Gar'im
+    .turnin -169,1 >>Turn in WANTED: Gath'Ilzogg
+    .turnin -180,1 >>Turn in WANTED: Lieutenant Fangore
+    .turnin -95999,1 >>Turn in WANTED: Incinerator Gar'im
     .target Magistrate Solomon
 step
     .goto Redridge Mountains,25.79,46.44

@@ -98,16 +98,19 @@ step
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .accept 1690 >>Accept Wastewander Justice
     .target Chief Engineer Bilgewhizzle
+    .maxlevel 53
 step
     .goto Tanaris,63.76,31.40
     >>Kill |cRXP_ENEMY_Wastewander Thief|r (Wastewander Justice)
     >>Kill |cRXP_ENEMY_Wastewander Bandit|r (Wastewander Justice)
-    .complete 1690,2
-    .complete 1690,1
+    .complete -1690,2
+    .complete -1690,1
     .mob Wastewander Thief
     .mob Wastewander Bandit
+    .isOnQuest 1690
+    .maxlevel 53
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
-    .turnin 1690 >>Turn in Wastewander Justice
+    .turnin -1690,1 >>Turn in Wastewander Justice
     .target Chief Engineer Bilgewhizzle

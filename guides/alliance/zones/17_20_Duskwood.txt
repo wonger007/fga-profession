@@ -23,15 +23,19 @@ step
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
     .accept 96139 >>Accept The Valor Family (level 18)
     .target Sirra Von'Indi
+    .maxlevel 30
 step
     .goto Duskwood,45.12,67.03
     >>Talk to |cRXP_FRIENDLY_Watcher Dodds|r
     .accept 245 >>Accept Eight-Legged Menaces
     .target Watcher Dodds
+    .maxlevel 27
 step
     .goto Duskwood,21.14,55.62
     >>Open |cRXP_PICK_Memory of Valor|r. Loot |cRXP_LOOT_Raven Hill Tome|r (The Valor Family)
-    .complete 96139,1
+    .complete -96139,1
+    .isOnQuest 96139
+    .maxlevel 30
 step
     .goto Duskwood,18.38,56.37
     >>Talk to |cRXP_FRIENDLY_Jitters|r
@@ -41,8 +45,10 @@ step
 step
     .goto Duskwood,10.76,46.63
     >>Kill |cRXP_ENEMY_Pygmy Venom Web Spider|r (Eight-Legged Menaces)
-    .complete 245,1
+    .complete -245,1
     .mob Pygmy Venom Web Spider
+    .isOnQuest 245
+    .maxlevel 27
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
@@ -53,44 +59,64 @@ step
     >>Talk to |cRXP_FRIENDLY_Lars|r
     .accept 226 >>Accept Wolves at Our Heels (level 19)
     .target Lars
+    .maxlevel 27
 step
     .goto Duskwood,16.14,29.69
     >>Kill |cRXP_ENEMY_Rabid Dire Wolf|r (Wolves at Our Heels)
-    .complete 226,2
+    .complete -226,2
     .mob Rabid Dire Wolf
+    .isOnQuest 226
+    .maxlevel 27
 step
     .goto Duskwood,16.70,28.40
     >>Click |cRXP_PICK_Spellbook|r
     .accept 78147 >>Accept Crimes Against Anatomy
+    .maxlevel 26
 step
     .goto Duskwood,16.70,28.40
     >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Crimes Against Anatomy|r (Crimes Against Anatomy)
     *Crimes Against Anatomy: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 78147,1
+    .complete -78147,1
+    .isOnQuest 78147
+    .maxlevel 26
 step
     .goto Duskwood,31.55,24.37
     >>Kill |cRXP_ENEMY_Starving Dire Wolf|r (Wolves at Our Heels)
-    .complete 226,1
+    .complete -226,1
     .mob Starving Dire Wolf
+    .isOnQuest 226
+    .maxlevel 27
 step
     .goto Duskwood,73.75,43.48
     >>Talk to |cRXP_FRIENDLY_Chef Grual|r
     .turnin 5 >>Turn in Jitters' Growling Gut
-    .accept 93 >>Accept Dusky Crab Cakes
     .target Chef Grual
-step
-    .goto Duskwood,66.70,20.77
-    >>Kill |cRXP_ENEMY_Green Recluse|r, |cRXP_ENEMY_Venom Web Spider|r or |cRXP_ENEMY_Pygmy Venom Web Spider|r. Loot |cRXP_LOOT_Gooey Spider Leg|r (Dusky Crab Cakes)
-    .complete 93,1
-    .mob Green Recluse
-    .mob Venom Web Spider
-    .mob Pygmy Venom Web Spider
 step
     .goto Duskwood,73.75,43.48
     >>Talk to |cRXP_FRIENDLY_Chef Grual|r
-    .turnin 93 >>Turn in Dusky Crab Cakes
+    .accept 93 >>Accept Dusky Crab Cakes
+    .target Chef Grual
+    .maxlevel 26
+step
+    .goto Duskwood,66.70,20.77
+    >>Kill |cRXP_ENEMY_Green Recluse|r, |cRXP_ENEMY_Venom Web Spider|r or |cRXP_ENEMY_Pygmy Venom Web Spider|r. Loot |cRXP_LOOT_Gooey Spider Leg|r (Dusky Crab Cakes)
+    .complete -93,1
+    .mob Green Recluse
+    .mob Venom Web Spider
+    .mob Pygmy Venom Web Spider
+    .isOnQuest 93
+    .maxlevel 26
+step
+    .goto Duskwood,73.75,43.48
+    >>Talk to |cRXP_FRIENDLY_Chef Grual|r
+    .turnin -93,1 >>Turn in Dusky Crab Cakes
+    .target Chef Grual
+step
+    .goto Duskwood,73.75,43.48
+    >>Talk to |cRXP_FRIENDLY_Chef Grual|r
     .accept 240 >>Accept Return to Jitters
     .target Chef Grual
+    .isQuestTurnedIn 93
 step
     .goto Duskwood,71.93,46.42
     >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
@@ -108,20 +134,20 @@ step
 step
     .goto Duskwood,72.62,47.62
     >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
-    .turnin 96139 >>Turn in The Valor Family
+    .turnin -96139,1 >>Turn in The Valor Family
     .target Sirra Von'Indi
 step
     .goto Duskwood,45.12,67.03
     >>Talk to |cRXP_FRIENDLY_Watcher Dodds|r
-    .turnin 245 >>Turn in Eight-Legged Menaces
+    .turnin -245,1 >>Turn in Eight-Legged Menaces
     .target Watcher Dodds
 step
     .goto Duskwood,18.38,56.37
     >>Talk to |cRXP_FRIENDLY_Jitters|r
-    .turnin 240 >>Turn in Return to Jitters
+    .turnin -240 >>Turn in Return to Jitters
     .target Jitters
 step
     .goto Duskwood,7.71,33.20
     >>Talk to |cRXP_FRIENDLY_Lars|r
-    .turnin 226 >>Turn in Wolves at Our Heels
+    .turnin -226,1 >>Turn in Wolves at Our Heels
     .target Lars

@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
     .accept 2973 >>Accept A New Cloak's Sheen
     .target Krueg Skullsplitter
+    .maxlevel 56
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
@@ -35,6 +36,7 @@ step
     .target Witch Doctor Uzer'i
     *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
     .isQuestTurnedIn 3122
+    .maxlevel 58
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
@@ -44,21 +46,24 @@ step
 step
     .goto Feralas,66.99,47.23
     >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
-    .complete 2973,1
+    .complete -2973,1
     .mob Sprite Darter
     .mob Captured Sprite Darter
+    .isOnQuest 2973
+    .maxlevel 56
 step
     .goto The Hinterlands,53.60,49.20
     >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Wildkin Muisek|r. You need |cRXP_LOOT_Wildkin Muisek Vessel|r for this, which the quest gives you (Testing the Vessel)
-    .complete 3123,1
+    .complete -3123,1
     .use 9618
     .mob Savage Owlbeast
     .mob Primitive Owlbeast
     .isOnQuest 3123
+    .maxlevel 58
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .turnin 3123 >>Turn in Testing the Vessel
+    .turnin -3123,1 >>Turn in Testing the Vessel
     .target Witch Doctor Uzer'i
     .isOnQuest 3123
 step
@@ -67,11 +72,13 @@ step
     .accept 3124 >>Accept Hippogryph Muisek
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3123
+    .maxlevel 58
 step
     .goto Feralas,74.43,42.91
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
     .accept 2822 >>Accept The Mark of Quality
     .target Jangdor Swiftstrider
+    .maxlevel 57
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
@@ -79,6 +86,7 @@ step
     .target Hadoken Swiftstrider
     *Only if you have done The Battle Plans (2903, in the 39-40 guide)
     .isQuestTurnedIn 2903
+    .maxlevel 56
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
@@ -86,12 +94,19 @@ step
     .target Hadoken Swiftstrider
     *Only if you have done The Battle Plans (2903, in the 39-40 guide)
     .isQuestTurnedIn 2903
+    .maxlevel 58
 step
     .goto Feralas,75.94,42.74
     >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
-    .turnin 2973 >>Turn in A New Cloak's Sheen
+    .turnin -2973,1 >>Turn in A New Cloak's Sheen
+    .target Krueg Skullsplitter
+step
+    .goto Feralas,75.94,42.74
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
     .accept 2974 >>Accept A Grim Discovery
     .target Krueg Skullsplitter
+    .isQuestTurnedIn 2973
+    .maxlevel 56
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
@@ -99,6 +114,7 @@ step
     .target Rok Orhan
     *Only if you have done The Ogres of Feralas (2975, in the 39-40 guide)
     .isQuestTurnedIn 2975
+    .maxlevel 55
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
@@ -106,26 +122,30 @@ step
     .target Rok Orhan
     *Only if you have done The Gordunni Scroll (2978, in the 39-40 guide)
     .isQuestTurnedIn 2978
+    .maxlevel 57
 step
     .goto Feralas,75.58,60.85
     >>Kill |cRXP_ENEMY_Stinglasher|r. Loot |cRXP_LOOT_Stinglasher's Glands|r (Stinglasher)
-    .complete 7731,1
+    .complete -7731,1
     .mob Stinglasher
     .isOnQuest 7731
+    .maxlevel 58
 step
     .goto Feralas,75.90,61.59
     >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Carapace|r (Zukk'ash Infestation)
-    .complete 7730,1
+    .complete -7730,1
     .mob Zukk'ash Worker
     .mob Zukk'ash Tunneler
     .mob Zukk'ash Wasp
     .isOnQuest 7730
+    .maxlevel 56
 step
     .goto Feralas,60.39,70.77
     >>Kill |cRXP_ENEMY_Gordunni Mage-Lord|r. Loot |cRXP_LOOT_Gordunni Orb|r (Dark Ceremony)
-    .complete 2979,1
+    .complete -2979,1
     .mob Gordunni Mage-Lord
     .isOnQuest 2979
+    .maxlevel 57
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
@@ -135,52 +155,66 @@ step
     .collect 8705,1,2766
     .use 8705
     .accept 2766 >>Accept Find OOX-22/FE!
+    .maxlevel 56
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The Ogres of Feralas)
-    .complete 2980,1
+    .complete -2980,1
     .mob Gordunni Shaman
     .isOnQuest 2980
+    .maxlevel 55
 step
     .goto Feralas,59.33,64.41
     >>Kill |cRXP_ENEMY_Gordunni Mauler|r (The Ogres of Feralas)
     >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The Ogres of Feralas)
-    .complete 2980,3
-    .complete 2980,2
+    .complete -2980,3
+    .complete -2980,2
     .mob Gordunni Mauler
     .mob Gordunni Warlock
     .isOnQuest 2980
+    .maxlevel 55
 step
     .goto Feralas,55.29,64.79
     >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Hippogryph Muisek|r. You need |cRXP_LOOT_Hippogryph Muisek Vessel|r for this, which the quest gives you (Hippogryph Muisek)
-    .complete 3124,1
+    .complete -3124,1
     .use 9619
     .mob Frayfeather Stagwing
     .mob Frayfeather Hippogryph
     .mob Frayfeather Skystormer
     .isOnQuest 3124
+    .maxlevel 58
 step
     .goto Feralas,52.69,57.24
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
-    .complete 2822,1
+    .complete -2822,1
     .mob Feral Scar Yeti
     .mob Enraged Feral Scar
     .mob Hulking Feral Scar
+    .isOnQuest 2822
+    .maxlevel 57
 step
     .goto Feralas,53.35,55.70
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
-    .turnin 2766 >>Turn in Find OOX-22/FE!
+    .turnin -2766 >>Turn in Find OOX-22/FE!
+    .target Homing Robot OOX-22/FE
+step
+    .goto Feralas,53.35,55.70
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
     .accept 2767 >>Accept Rescue OOX-22/FE!
     .target Homing Robot OOX-22/FE
+    .isQuestTurnedIn 2766
+    .maxlevel 56
 step
     .goto Feralas,45.63,43.39
     >>Escort OOX-22/FE to the dock along the Forgotten Coast (Rescue OOX-22/FE!)
     *Rescue OOX-22/FE!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 2767,1
+    .complete -2767,1
+    .isOnQuest 2767
+    .maxlevel 56
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .turnin 3124 >>Turn in Hippogryph Muisek
+    .turnin -3124,1 >>Turn in Hippogryph Muisek
     .target Witch Doctor Uzer'i
     .isOnQuest 3124
 step
@@ -189,36 +223,40 @@ step
     .accept 3125 >>Accept Faerie Dragon Muisek
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3124
+    .maxlevel 56
 step
     .goto Feralas,67.40,46.47
     >>Kill |cRXP_ENEMY_Grimtotem Raider|r, |cRXP_ENEMY_Grimtotem Shaman|r or |cRXP_ENEMY_Grimtotem Naturalist|r. Loot |cRXP_LOOT_Grimtotem Horn|r (A Grim Discovery)
-    .complete 2974,1
+    .complete -2974,1
     .mob Grimtotem Raider
     .mob Grimtotem Shaman
     .mob Grimtotem Naturalist
+    .isOnQuest 2974
+    .maxlevel 56
 step
     .goto Feralas,66.99,47.23
     >>Kill |cRXP_ENEMY_Sprite Darter|r. Loot |cRXP_LOOT_Faerie Dragon Muisek|r. You need |cRXP_LOOT_Faerie Dragon Muisek Vessel|r for this, which the quest gives you (Faerie Dragon Muisek)
-    .complete 3125,1
+    .complete -3125,1
     .use 9620
     .mob Sprite Darter
     .isOnQuest 3125
+    .maxlevel 56
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .turnin 3125 >>Turn in Faerie Dragon Muisek
+    .turnin -3125,1 >>Turn in Faerie Dragon Muisek
     .target Witch Doctor Uzer'i
     .isOnQuest 3125
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
-    .turnin 2980 >>Turn in The Ogres of Feralas
+    .turnin -2980,1 >>Turn in The Ogres of Feralas
     .target Rok Orhan
     .isOnQuest 2980
 step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
-    .turnin 2979 >>Turn in Dark Ceremony
+    .turnin -2979,1 >>Turn in Dark Ceremony
     .target Rok Orhan
     .isOnQuest 2979
 step
@@ -231,26 +269,31 @@ step
 step
     .goto Feralas,75.94,42.74
     >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
-    .turnin 2974 >>Turn in A Grim Discovery
+    .turnin -2974,1 >>Turn in A Grim Discovery
+    .target Krueg Skullsplitter
+step
+    .goto Feralas,75.94,42.74
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
     .accept 2976 >>Accept A Grim Discovery
     .target Krueg Skullsplitter
     *A Grim Discovery: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
+    .isQuestTurnedIn 2974
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 7730 >>Turn in Zukk'ash Infestation
+    .turnin -7730,1 >>Turn in Zukk'ash Infestation
     .target Hadoken Swiftstrider
     .isOnQuest 7730
 step
     .goto Feralas,74.91,42.46
     >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
-    .turnin 7731 >>Turn in Stinglasher
+    .turnin -7731,1 >>Turn in Stinglasher
     .target Hadoken Swiftstrider
     .isOnQuest 7731
 step
     .goto Feralas,74.43,42.91
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
-    .turnin 2822 >>Turn in The Mark of Quality
+    .turnin -2822,1 >>Turn in The Mark of Quality
     .target Jangdor Swiftstrider
 step
     .goto Feralas,74.43,42.91
@@ -261,13 +304,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
     .accept 7734 >>Accept Improved Quality
     .target Jangdor Swiftstrider
+    .isQuestTurnedIn 2822
 step
     .goto Feralas,54.05,32.51
     >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
-    .complete 7734,1
+    .complete -7734,1
     .mob Rage Scar Yeti
     .mob Elder Rage Scar
     .mob Ferocious Rage Scar
+    .isOnQuest 7734
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
@@ -297,7 +342,7 @@ step
 step
     .goto Feralas,74.43,42.91
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
-    .turnin 7734 >>Turn in Improved Quality
+    .turnin -7734 >>Turn in Improved Quality
     .target Jangdor Swiftstrider
 step
     .goto Feralas,74.91,42.46
@@ -306,3 +351,4 @@ step
     .target Hadoken Swiftstrider
     *Zukk'ash Report: keep it, you turn it in when you go to Zilzibin Drumlore in Orgrimmar
     .isQuestTurnedIn 7730
+    .isQuestTurnedIn 7731

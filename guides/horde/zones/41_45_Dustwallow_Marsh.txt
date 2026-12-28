@@ -23,67 +23,84 @@ step
     .target Draz'Zilb
     *Only if you have done The Brood of Onyxia (1171, in the 37-40 guide)
     .isQuestTurnedIn 1171
+    .maxlevel 56
 step
     .goto Dustwallow Marsh,50.20,52.70
     >>Kill |cRXP_ENEMY_Deadmire|r. Loot |cRXP_LOOT_Deadmire's Tooth|r (Deadmire)
     *Deadmire: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
-    .complete 1205,1
+    .complete -1205,1
     .mob Deadmire
     .isOnQuest 1205
+    .maxlevel 56
 step
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin -2861,1 >>Turn in Tabetha's Task if you have it
+    .target Tabetha
+    .isOnQuest 2861
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 2846 >>Accept Tiara of the Deep
     .target Tabetha
     *Tiara of the Deep: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 57
 step
     .goto Dustwallow Marsh,40.97,75.68
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
     .accept 98231 >>Accept Active Ingredient
     .target Gizzix Grimegurgle
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
     .accept 98205 >>Accept Whelps are the Worst!
     .accept 98215 >>Accept Dragon Scales, Post Burnt Tails
     .target Drazzit Dripvalve
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,44.40,78.80
     >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
     >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
-    .complete 98205,1
-    .complete 98205,2
+    .complete -98205,1
+    .complete -98205,2
     .mob Searing Hatchling
     .mob Searing Whelp
+    .isOnQuest 98205
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,48.38,75.96
     >>Go to |cRXP_PICK_Egg of Onyxia|r and do what the quest asks (The Brood of Onyxia)
-    .complete 1172,1
+    .complete -1172,1
     .isOnQuest 1172
+    .maxlevel 56
 step
     .goto Dustwallow Marsh,45.90,76.97
     >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
-    .complete 98231,1
+    .complete -98231,1
+    .isOnQuest 98231
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,43.17,76.10
     >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
-    .complete 98215,1
+    .complete -98215,1
+    .isOnQuest 98215
+    .maxlevel 55
 step
     .goto Dustwallow Marsh,41.01,75.73
     >>Talk to |cRXP_FRIENDLY_Drazzit Dripvalve|r
-    .turnin 98215 >>Turn in Dragon Scales, Post Burnt Tails
-    .turnin 98205 >>Turn in Whelps are the Worst!
+    .turnin -98215,1 >>Turn in Dragon Scales, Post Burnt Tails
+    .turnin -98205,1 >>Turn in Whelps are the Worst!
     .target Drazzit Dripvalve
 step
     .goto Dustwallow Marsh,40.97,75.68
     >>Talk to |cRXP_FRIENDLY_Gizzix Grimegurgle|r
-    .turnin 98231 >>Turn in Active Ingredient
+    .turnin -98231,1 >>Turn in Active Ingredient
     .target Gizzix Grimegurgle
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
-    .turnin 1172 >>Turn in The Brood of Onyxia
+    .turnin -1172,1 >>Turn in The Brood of Onyxia
     .target Draz'Zilb
     .isOnQuest 1172
 step
@@ -95,12 +112,12 @@ step
 step
     .goto Dustwallow Marsh,36.29,31.41
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r again (Challenge Overlord Mok'Morokk)
-    .complete 1173,1
+    .complete -1173,1
     .target Overlord Mok'Morokk
     .isOnQuest 1173
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
-    .turnin 1173 >>Turn in Challenge Overlord Mok'Morokk
+    .turnin -1173 >>Turn in Challenge Overlord Mok'Morokk
     .target Draz'Zilb
     .isOnQuest 1173

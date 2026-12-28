@@ -58,11 +58,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
     .accept 681 >>Accept Northfold Manor
     .target Captain Nials
+    .maxlevel 38
 step
     .goto Arathi Highlands,32.47,26.75
     >>Kill |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
-    .complete 681,2
+    .complete -681,2
     .mob Syndicate Mercenary
+    .isOnQuest 681
+    .maxlevel 38
 step
     .goto Arathi Highlands,32.27,28.30
     >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
@@ -72,15 +75,18 @@ step
     .collect 4614,1,635
     .use 4614
     .accept 635 >>Accept Crystal in the Mountains
+    .maxlevel 43
 step
     .goto Arathi Highlands,30.97,29.79
     >>Kill |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
-    .complete 681,1
+    .complete -681,1
     .mob Syndicate Highwayman
+    .isOnQuest 681
+    .maxlevel 38
 step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
-    .turnin 681 >>Turn in Northfold Manor
+    .turnin -681,1 >>Turn in Northfold Manor
     .target Captain Nials
 step
     .goto Arathi Highlands,46.65,47.01
@@ -93,6 +99,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
     .accept 691 >>Accept Worth Its Weight in Gold
     .target Apprentice Kryten
+    .maxlevel 45
 step
     .goto Arathi Highlands,60.18,53.85
     >>Talk to |cRXP_FRIENDLY_Quae|r
@@ -106,44 +113,53 @@ step
     .target Quae
     *Only if you have done Hints of a New Plague? (659, starts in Hillsbrad Foothills)
     .isQuestTurnedIn 659
+    .maxlevel 45
 step
     .goto Arathi Highlands,71.20,65.91
     >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r. Loot |cRXP_LOOT_Witherbark Medicine Pouch|r (Worth Its Weight in Gold)
-    .complete 691,2
+    .complete -691,2
     .mob Witherbark Witch Doctor
+    .isOnQuest 691
+    .maxlevel 45
 step
     .goto Arathi Highlands,73.60,65.20
     >>Click |cRXP_PICK_Scrolls|r
     .accept 79949 >>Accept A Web of Lies: Debunking Myths and Legends
+    .maxlevel 43
 step
     .goto Arathi Highlands,73.60,65.20
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
     *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 79949,1
+    .complete -79949,1
+    .isOnQuest 79949
+    .maxlevel 43
 step
     .goto Arathi Highlands,68.29,80.06
     >>Kill |cRXP_ENEMY_Witherbark Shadow Hunter|r. Loot |cRXP_LOOT_Shadow Hunter Knife|r (Worth Its Weight in Gold)
     >>Kill |cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Shadow Hunter|r or |cRXP_ENEMY_Zalas Witherbark|r. Loot |cRXP_LOOT_Witherbark Tusk|r (Worth Its Weight in Gold)
-    .complete 691,3
-    .complete 691,1
+    .complete -691,3
+    .complete -691,1
     .mob Witherbark Shadow Hunter
     .mob Witherbark Headhunter
     .mob Zalas Witherbark
+    .isOnQuest 691
+    .maxlevel 45
 step
     .goto Arathi Highlands,52.47,61.53
     >>Kill |cRXP_ENEMY_Forsaken Courier|r. Loot |cRXP_LOOT_Sealed Folder|r (Hints of a New Plague?)
-    .complete 658,1
+    .complete -658,1
     .mob Forsaken Courier
     .isOnQuest 658
+    .maxlevel 45
 step
     .goto Arathi Highlands,46.20,47.75
     >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
-    .turnin 691 >>Turn in Worth Its Weight in Gold
+    .turnin -691,1 >>Turn in Worth Its Weight in Gold
     .target Apprentice Kryten
 step
     .goto Arathi Highlands,60.18,53.85
     >>Talk to |cRXP_FRIENDLY_Quae|r
-    .turnin 658 >>Turn in Hints of a New Plague?
+    .turnin -658,1 >>Turn in Hints of a New Plague?
     .target Quae
     .isOnQuest 658
 step
@@ -155,13 +171,13 @@ step
 step
     .goto Arathi Highlands,60.24,53.92
     >>Talk to |cRXP_FRIENDLY_Kinelory|r
-    .turnin 657 >>Turn in Hints of a New Plague?
+    .turnin -657 >>Turn in Hints of a New Plague?
     .target Kinelory
     .isOnQuest 657
 step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin 635 >>Turn in Crystal in the Mountains
+    .turnin -635 >>Turn in Crystal in the Mountains
 step
     .goto Arathi Highlands,62.50,33.73
     >>|cRXP_WARN_The next quests are for level 34 and up. If you're lower, do another zone of your level first|r
@@ -170,37 +186,49 @@ step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
     .accept 642 >>Accept The Princess Trapped
+    .maxlevel 46
 step
     .goto Arathi Highlands,81.82,35.85
     >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
-    .complete 642,1
+    .complete -642,1
     .mob Drywhisker Kobold
     .mob Drywhisker Digger
     .mob Drywhisker Surveyor
+    .isOnQuest 642
+    .maxlevel 46
 step
     .goto Arathi Highlands,84.31,30.95
     >>Click |cRXP_PICK_Iridescent Shards|r
-    .turnin 642 >>Turn in The Princess Trapped
+    .turnin -642,1 >>Turn in The Princess Trapped
+step
+    .goto Arathi Highlands,84.31,30.95
+    >>Click |cRXP_PICK_Iridescent Shards|r
     .accept 651 >>Accept Stones of Binding
+    .isQuestTurnedIn 642
+    .maxlevel 47
 step
     .goto Arathi Highlands,66.70,29.72
     >>Open |cRXP_PICK_Stone of East Binding|r. Loot |cRXP_LOOT_Cresting Key|r (Stones of Binding)
-    .complete 651,2
+    .complete -651,2
+    .isOnQuest 651
+    .maxlevel 47
 step
     .goto Arathi Highlands,60.24,53.92
     >>Talk to |cRXP_FRIENDLY_Kinelory|r
     .accept 660 >>Accept Hints of a New Plague?
     .target Kinelory
     .isQuestTurnedIn 657
+    .maxlevel 46
 step
     .goto Arathi Highlands,60.10,53.83
     >>Protect Kinelory (Hints of a New Plague?)
-    .complete 660,1
+    .complete -660,1
     .isOnQuest 660
+    .maxlevel 46
 step
     .goto Arathi Highlands,60.18,53.85
     >>Talk to |cRXP_FRIENDLY_Quae|r
-    .turnin 660 >>Turn in Hints of a New Plague?
+    .turnin -660,1 >>Turn in Hints of a New Plague?
     .target Quae
     .isOnQuest 660
 step
@@ -213,28 +241,37 @@ step
 step
     .goto Arathi Highlands,52.04,50.73
     >>Open |cRXP_PICK_Stone of Outer Binding|r. Loot |cRXP_LOOT_Thundering Key|r (Stones of Binding)
-    .complete 651,3
+    .complete -651,3
+    .isOnQuest 651
+    .maxlevel 47
 step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
     .accept 682 >>Accept Stromgarde Badges
     .target Captain Nials
+    .isQuestTurnedIn 681
+    .maxlevel 46
 step
     .goto Arathi Highlands,25.46,30.11
     >>Open |cRXP_PICK_Stone of West Binding|r. Loot |cRXP_LOOT_Burning Key|r (Stones of Binding)
-    .complete 651,1
+    .complete -651,1
+    .isOnQuest 651
+    .maxlevel 47
 step
     .goto Arathi Highlands,28.98,59.68
     >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
     .accept 92872 >>Accept Dutiful Steps
     .target Caretaker Alaric
+    .maxlevel 47
 step
     .goto Arathi Highlands,28.33,63.36
     >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Stromgarde Badge|r (Stromgarde Badges)
-    .complete 682,1
+    .complete -682,1
     .mob Syndicate Prowler
     .mob Syndicate Conjuror
     .mob Syndicate Magus
+    .isOnQuest 682
+    .maxlevel 46
 step
     .goto Arathi Highlands,31.78,82.68
     >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
@@ -248,19 +285,21 @@ step
 step
     .goto Arathi Highlands,14.97,67.70
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde (Dutiful Steps)
-    .complete 92872,1
+    .complete -92872,1
     .use 278543
+    .isOnQuest 92872
+    .maxlevel 47
 step
     .goto Arathi Highlands,28.98,59.68
     >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
-    .turnin 92872 >>Turn in Dutiful Steps
+    .turnin -92872,1 >>Turn in Dutiful Steps
     .target Caretaker Alaric
 step
     .goto Arathi Highlands,36.23,57.38
     >>Click |cRXP_PICK_Stone of Inner Binding|r
-    .turnin 651 >>Turn in Stones of Binding
+    .turnin -651,1 >>Turn in Stones of Binding
 step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r
-    .turnin 682 >>Turn in Stromgarde Badges
+    .turnin -682,1 >>Turn in Stromgarde Badges
     .target Captain Nials

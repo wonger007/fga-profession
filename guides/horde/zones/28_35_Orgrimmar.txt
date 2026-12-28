@@ -20,9 +20,15 @@ step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
     .turnin -2949,1 >>Turn in Return of the Ring if you have it
+    .target Nogg
+    .isOnQuest 2949
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
     .accept 2841 >>Accept Rig Wars
     .target Nogg
     *Rig Wars: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 43
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
@@ -30,18 +36,20 @@ step
     .target Nogg
     *Only if you have done Return of the Ring (2949)
     .isQuestTurnedIn 2949
+    .maxlevel 43
 step
     .goto Orgrimmar,75.99,25.41
     >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
     *The arrow points to your next stop
-    .complete 2950,2
-    .complete 2950,1
+    .complete -2950,2
+    .complete -2950,1
     .isOnQuest 2950
+    .maxlevel 43
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
-    .turnin 2950 >>Turn in Nogg's Ring Redo
+    .turnin -2950,1 >>Turn in Nogg's Ring Redo
     .target Nogg
     .isOnQuest 2950
 step
@@ -77,6 +85,7 @@ step
     .accept 95697 >>Accept Changing Tastes
     .target Borstan
     *Changing Tastes: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    .maxlevel 38
 step
     .goto Orgrimmar,51.30,45.90
     >>Talk to |cRXP_FRIENDLY_Craven Drok|r

@@ -23,9 +23,15 @@ step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
     .turnin -886,1 >>Turn in The Barrens Oases if you have it
+    .target Tonga Runetotem
+    .isOnQuest 886
+step
+    .goto The Barrens,52.26,31.93
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
     .accept 870 >>Accept The Forgotten Pools (level 10)
     .target Tonga Runetotem
     *The Forgotten Pools: needed for quests in Wailing Caverns
+    .maxlevel 18
 step << Tauren
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
@@ -35,8 +41,14 @@ step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
     .turnin -860,1 >>Turn in Sergra Darkthorn if you have it
+    .target Sergra Darkthorn
+    .isOnQuest 860
+step
+    .goto The Barrens,52.23,31.01
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
     .accept 844 >>Accept Plainstrider Menace (level 10)
     .target Sergra Darkthorn
+    .maxlevel 17
 step << Orc/Troll
     .goto The Barrens,52.62,29.84
     >>Talk to |cRXP_FRIENDLY_Zargh|r
@@ -46,24 +58,34 @@ step << Orc/Troll
 step
     .goto The Barrens,52.76,28.20
     >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
-    .complete 844,1
+    .complete -844,1
     .mob Greater Plainstrider
+    .isOnQuest 844
+    .maxlevel 17
 step
     .goto The Barrens,51.93,30.32
     >>Talk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 >>Accept Raptor Thieves
     .target Gazrog
+    .maxlevel 18
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .turnin 844 >>Turn in Plainstrider Menace
+    .turnin -844,1 >>Turn in Plainstrider Menace
+    .target Sergra Darkthorn
+step
+    .goto The Barrens,52.23,31.01
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
     .accept 845 >>Accept The Zhevra (level 10)
     .target Sergra Darkthorn
+    .isQuestTurnedIn 844
+    .maxlevel 18
 step
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
     .accept 871 >>Accept Disrupt the Attacks
     .target Thork
+    .maxlevel 17
 step
     .goto The Barrens,51.44,30.15
     >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
@@ -78,18 +100,22 @@ step << Tauren
 step
     .goto The Barrens,45.06,22.53
     >>Explore the waters of the Forgotten Pools (The Forgotten Pools)
-    .complete 870,1
+    .complete -870,1
+    .isOnQuest 870
+    .maxlevel 18
 step
     .goto The Barrens,54.38,25.90
     >>Kill |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
     >>Kill |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
     >>Kill |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
-    .complete 871,1
-    .complete 871,2
-    .complete 871,3
+    .complete -871,1
+    .complete -871,2
+    .complete -871,3
     .mob Razormane Water Seeker
     .mob Razormane Thornweaver
     .mob Razormane Hunter
+    .isOnQuest 871
+    .maxlevel 17
 step
     .goto The Barrens,62.26,19.38
     >>Talk to |cRXP_FRIENDLY_Kargal Battlescar|r
@@ -111,22 +137,26 @@ step
 step
     .goto The Barrens,59.27,44.30
     >>Kill |cRXP_ENEMY_Sunscale Screecher|r. Loot |cRXP_LOOT_Raptor Head|r (Raptor Thieves)
-    .complete 869,1
+    .complete -869,1
     .mob Sunscale Screecher
+    .isOnQuest 869
+    .maxlevel 18
 step
     .goto The Barrens,53.35,36.78
     >>Kill |cRXP_ENEMY_Zhevra Runner|r. Loot |cRXP_LOOT_Zhevra Hooves|r (The Zhevra)
-    .complete 845,1
+    .complete -845,1
     .mob Zhevra Runner
+    .isOnQuest 845
+    .maxlevel 18
 step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
-    .turnin 870 >>Turn in The Forgotten Pools
+    .turnin -870,1 >>Turn in The Forgotten Pools
     .target Tonga Runetotem
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
-    .turnin 845 >>Turn in The Zhevra
+    .turnin -845,1 >>Turn in The Zhevra
     .target Sergra Darkthorn
 step
     .goto The Barrens,52.23,31.01
@@ -137,7 +167,7 @@ step
 step
     .goto The Barrens,51.93,30.32
     >>Talk to |cRXP_FRIENDLY_Gazrog|r
-    .turnin 869 >>Turn in Raptor Thieves
+    .turnin -869,1 >>Turn in Raptor Thieves
     .target Gazrog
 step << Orc/Tauren/Troll
     .goto The Barrens,51.50,30.34
@@ -152,7 +182,7 @@ step << Orc/Tauren/Troll
 step
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
-    .turnin 871 >>Turn in Disrupt the Attacks
+    .turnin -871,1 >>Turn in Disrupt the Attacks
     .target Thork
 step << Skyborne
     .goto The Barrens,51.50,30.87

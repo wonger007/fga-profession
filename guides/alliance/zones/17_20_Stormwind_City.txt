@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
     .accept 79091 >>Accept Archmage Antonidas: The Unabridged Autobiography
     .target Garion Wendell
+    .maxlevel 26
 step
     .goto Stormwind City,53.02,86.64
     >>Talk to |cRXP_FRIENDLY_Collin Mauren|r
@@ -68,13 +69,21 @@ step
     .goto Stormwind City,62.63,34.11
     >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
     .turnin -2041,1 >>Turn in Speak with Shoni if you have it
+    .target Shoni the Shilent
+    .isOnQuest 2041
+step
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
     .accept 2040 >>Accept Underground Assault
     .target Shoni the Shilent
     *Underground Assault: done inside The Deadmines. Pick it up now, finish it with a group
+    .maxlevel 26
 step
     .goto Ironforge,76.00,10.40
     >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Archmage Antonidas: The Unabridged Autobiography)
-    .complete 79091,1
+    .complete -79091,1
+    .isOnQuest 79091
+    .maxlevel 26
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
@@ -84,5 +93,5 @@ step
 step
     .goto Stormwind City,48.94,86.54
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
-    .turnin 79091 >>Turn in Archmage Antonidas: The Unabridged Autobiography
+    .turnin -79091,1 >>Turn in Archmage Antonidas: The Unabridged Autobiography
     .target Garion Wendell

@@ -18,19 +18,21 @@ step
     .target Krolg
     *Only if you have done Raene's Cleansing (1030, in the 21-25 guide)
     .isQuestTurnedIn 1030
+    .maxlevel 37
 step
     .goto Ashenvale,54.76,77.69
     >>Kill |cRXP_ENEMY_Bloodtooth Guard|r (Raene's Cleansing)
     >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
-    .complete 1045,1
-    .complete 1045,2
+    .complete -1045,1
+    .complete -1045,2
     .mob Bloodtooth Guard
     .mob Ran Bloodtooth
     .isOnQuest 1045
+    .maxlevel 37
 step
     .goto Ashenvale,50.84,75.08
     >>Talk to |cRXP_FRIENDLY_Krolg|r
-    .turnin 1045 >>Turn in Raene's Cleansing
+    .turnin -1045,1 >>Turn in Raene's Cleansing
     .target Krolg
     .isOnQuest 1045
 step
@@ -43,13 +45,14 @@ step
     .goto Ashenvale,49.48,67.09
     >>You already carry |cRXP_LOOT_Dartol's Rod of Transformation|r (Raene's Cleansing)
     *The arrow points to your next stop
-    .complete 1046,1
+    .complete -1046,1
     .isOnQuest 1046
 step
     .goto Ashenvale,49.48,67.09
     >>Talk to |cRXP_FRIENDLY_Shandrina|r
     .accept 86757 >>Accept Slowing the Orc Advance
     .target Shandrina
+    .maxlevel 37
 step
     .goto Ashenvale,21.73,53.34
     >>Talk to |cRXP_FRIENDLY_Illiyana|r
@@ -60,6 +63,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
     .accept 1022 >>Accept The Howling Vale
     .target Sentinel Melyria Frostshadow
+    .maxlevel 37
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
@@ -75,7 +79,7 @@ step
 step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
-    .turnin 1046 >>Turn in Raene's Cleansing
+    .turnin -1046 >>Turn in Raene's Cleansing
     .target Raene Wolfrunner
     .isOnQuest 1046
 step
@@ -85,26 +89,37 @@ step
     .target Pelturas Whitemoon
     *Only if you have done The Ruins of Stardust (1034, in the 16-20 guide)
     .isQuestTurnedIn 1034
+    .maxlevel 37
 step
     .goto Ashenvale,50.49,39.13
     >>Go to |cRXP_PICK_Tome of Mel'Thandris|r and do what the quest asks (The Howling Vale)
-    .complete 1022,1
+    .complete -1022,1
+    .isOnQuest 1022
+    .maxlevel 37
 step
     .goto Ashenvale,78.33,44.82
     >>Talk to |cRXP_FRIENDLY_Anilia|r
     .turnin 1021 >>Turn in Vile Satyr! Dryads in Danger!
+    .target Anilia
+step
+    .goto Ashenvale,78.33,44.82
+    >>Talk to |cRXP_FRIENDLY_Anilia|r
     .accept 1031 >>Accept The Branch of Cenarius
     .target Anilia
+    .maxlevel 40
 step
     .goto Ashenvale,77.99,42.42
     >>Kill |cRXP_ENEMY_Geltharis|r. Loot |cRXP_LOOT_Branch of Cenarius|r (The Branch of Cenarius)
-    .complete 1031,1
+    .complete -1031,1
     .mob Geltharis
+    .isOnQuest 1031
+    .maxlevel 40
 step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
     .accept 1011 >>Accept Forsaken Diseases
     .target Kayneth Stillwind
+    .maxlevel 36
 step
     .goto Ashenvale,86.24,45.86
     >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
@@ -112,105 +127,137 @@ step
     .target Maseara Autumnmoon
     *Only if you have done Vengeful Trail (98417, in the 21-25 guide)
     .isQuestTurnedIn 98417
+    .maxlevel 37
 step
     .goto Ashenvale,75.31,71.93
     >>Open |cRXP_PICK_Bottle of Disease|r. Loot |cRXP_LOOT_Bottle of Disease|r (Forsaken Diseases)
-    .complete 1011,1
+    .complete -1011,1
+    .isOnQuest 1011
+    .maxlevel 36
 step
     .goto Ashenvale,78.27,46.40
     >>Kill |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
     >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
-    .complete 98418,1
-    .complete 98418,3
-    .complete 98418,2
-    .complete 98418,4
+    .complete -98418,1
+    .complete -98418,3
+    .complete -98418,2
+    .complete -98418,4
     .mob Xavian Betrayer
     .mob Xavian Hellcaller
     .mob Xavian Felsworn
     .mob Xavian Rogue
     .isOnQuest 98418
+    .maxlevel 37
 step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
     .turnin 4581 >>Turn in Kayneth Stillwind
-    .turnin 1011 >>Turn in Forsaken Diseases
+    .turnin -1011,1 >>Turn in Forsaken Diseases
+    .target Kayneth Stillwind
+step
+    .goto Ashenvale,85.24,44.71
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
     .accept 1012 >>Accept Insane Druids
     .target Kayneth Stillwind
+    .isQuestTurnedIn 1011
+    .maxlevel 40
 step
     .goto Ashenvale,86.24,45.86
     >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
-    .turnin 98418 >>Turn in Shared Fury
+    .turnin -98418,1 >>Turn in Shared Fury
     .target Maseara Autumnmoon
     .isOnQuest 98418
 step
     .goto Ashenvale,89.17,57.67
     >>Kill |cRXP_ENEMY_Horde Grunt|r. Loot |cRXP_LOOT_Jagged Orcish Sword|r (Slowing the Orc Advance)
-    .complete 86757,1
+    .complete -86757,1
     .mob Horde Grunt
+    .isOnQuest 86757
+    .maxlevel 37
 step
     .goto Ashenvale,86.98,59.38
     >>Kill |cRXP_ENEMY_Horde Scout|r. Loot |cRXP_LOOT_Curved Orcish Dagger|r (Slowing the Orc Advance)
-    .complete 86757,2
+    .complete -86757,2
     .mob Horde Scout
+    .isOnQuest 86757
+    .maxlevel 37
 step
     .goto Ashenvale,77.96,72.74
     >>Kill |cRXP_ENEMY_Uthil Mooncall|r (Insane Druids)
     >>Kill |cRXP_ENEMY_Taneel Darkwood|r (Insane Druids)
-    .complete 1012,2
-    .complete 1012,1
+    .complete -1012,2
+    .complete -1012,1
     .mob Uthil Mooncall
     .mob Taneel Darkwood
+    .isOnQuest 1012
+    .maxlevel 40
 step
     .goto Ashenvale,75.05,74.20
     >>Kill |cRXP_ENEMY_Mavoris Cloudsbreak|r (Insane Druids)
-    .complete 1012,3
+    .complete -1012,3
     .mob Mavoris Cloudsbreak
+    .isOnQuest 1012
+    .maxlevel 40
 step
     .goto Ashenvale,66.66,82.17
     >>Kill |cRXP_ENEMY_Shadethicket Oracle|r. Loot |cRXP_LOOT_Fallen Moonstone|r (Fallen Sky Lake)
-    .complete 1035,1
+    .complete -1035,1
     .mob Shadethicket Oracle
     .isOnQuest 1035
+    .maxlevel 37
 step
     .goto Ashenvale,49.48,67.09
     >>Talk to |cRXP_FRIENDLY_Shandrina|r
-    .turnin 86757 >>Turn in Slowing the Orc Advance
+    .turnin -86757,1 >>Turn in Slowing the Orc Advance
     .target Shandrina
 step
     .goto Ashenvale,37.37,51.79
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
-    .turnin 1035 >>Turn in Fallen Sky Lake
+    .turnin -1035,1 >>Turn in Fallen Sky Lake
     .target Pelturas Whitemoon
     .isOnQuest 1035
 step
     .goto Ashenvale,22.23,52.98
     >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
-    .turnin 1022 >>Turn in The Howling Vale
+    .turnin -1022,1 >>Turn in The Howling Vale
+    .target Sentinel Melyria Frostshadow
+step
+    .goto Ashenvale,22.23,52.98
+    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
     .accept 1037 >>Accept Velinde Starsong
     .target Sentinel Melyria Frostshadow
     *Velinde Starsong: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
+    .isQuestTurnedIn 1022
 step
     .goto Ashenvale,21.73,53.34
     >>Talk to |cRXP_FRIENDLY_Illiyana|r
-    .turnin 1031 >>Turn in The Branch of Cenarius
+    .turnin -1031,1 >>Turn in The Branch of Cenarius
+    .target Illiyana
+step
+    .goto Ashenvale,21.73,53.34
+    >>Talk to |cRXP_FRIENDLY_Illiyana|r
     .accept 1032 >>Accept Satyr Slaying!
     .target Illiyana
+    .isQuestTurnedIn 1031
+    .maxlevel 40
 step
     .goto Ashenvale,79.29,47.35
     >>Kill |cRXP_ENEMY_Bleakheart Shadowstalker|r, |cRXP_ENEMY_Xavian Felsworn|r or |cRXP_ENEMY_Xavian Rogue|r. Loot |cRXP_LOOT_Satyr Horns|r (Satyr Slaying!)
-    .complete 1032,1
+    .complete -1032,1
     .mob Bleakheart Shadowstalker
     .mob Xavian Felsworn
     .mob Xavian Rogue
+    .isOnQuest 1032
+    .maxlevel 40
 step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
-    .turnin 1012 >>Turn in Insane Druids
+    .turnin -1012,1 >>Turn in Insane Druids
     .target Kayneth Stillwind
 step
     .goto Ashenvale,21.73,53.34
     >>Talk to |cRXP_FRIENDLY_Illiyana|r
-    .turnin 1032 >>Turn in Satyr Slaying!
+    .turnin -1032,1 >>Turn in Satyr Slaying!
     .target Illiyana

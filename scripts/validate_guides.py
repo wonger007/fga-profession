@@ -95,8 +95,9 @@ ROUTED = ("zones", "dungeons")
 ARGUMENTS = {
     ".accept": r"\d+ >>.+",
     ".complete": r"-?\d+,[1-9]\d*",
-    ".turnin": r"(\d+|-\d+,1) >>.+",
+    ".turnin": r"(\d+|-\d+(,1)?) >>.+",
     ".xp": r"[1-9]\d?|<[1-9]\d?,1",
+    ".maxlevel": r"[1-5]?\d",
     ".isOnQuest": r"\d+(,\d+)*",
     ".isQuestTurnedIn": r"\d+(,\d+)*",
 }

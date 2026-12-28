@@ -11,11 +11,14 @@ step
     .goto Blasted Lands,55.40,32.20
     >>Click |cRXP_PICK_Book|r
     .accept 81956 >>Accept Conjurer's Codex
+    .maxlevel 56
 step
     .goto Blasted Lands,55.40,32.20
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Conjurer's Codex|r (Conjurer's Codex)
     *Conjurer's Codex: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 81956,1
+    .complete -81956,1
+    .isOnQuest 81956
+    .maxlevel 56
 step
     .goto Blasted Lands,50.64,14.30
     >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r

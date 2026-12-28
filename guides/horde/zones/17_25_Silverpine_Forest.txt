@@ -23,11 +23,13 @@ step
     .target Dalar Dawnweaver
     *Only if you have done Arugal's Folly (99, in the 11-15 guide)
     .isQuestTurnedIn 99
+    .maxlevel 26
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
     .accept 516 >>Accept Beren's Peril
     .target Shadow Priest Allister
+    .maxlevel 27
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
@@ -35,57 +37,65 @@ step
     .target Shadow Priest Allister
     *Only if you have done Dalaran's Intentions (482, in the 11-15 guide)
     .isQuestTurnedIn 482
+    .maxlevel 26
 step
     .goto Silverpine Forest,44.52,43.02
     >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r
     .accept 92401 >>Accept A Frightened Request
     .target Tabitha Heartweaver
     *A Frightened Request: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    .maxlevel 28
 step
     .goto Silverpine Forest,58.66,71.29
     >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r (Beren's Peril)
     >>Kill |cRXP_ENEMY_Ravenclaw Drudger|r (Beren's Peril)
-    .complete 516,2
-    .complete 516,1
+    .complete -516,2
+    .complete -516,1
     .mob Ravenclaw Guardian
     .mob Ravenclaw Drudger
+    .isOnQuest 516
+    .maxlevel 27
 step
     .goto Silverpine Forest,64.56,75.45
     >>Kill |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
-    .complete 95981,2
+    .complete -95981,2
     .mob Dalaran Wizard
     .isOnQuest 95981
+    .maxlevel 26
 step
     .goto Silverpine Forest,61.92,77.05
     >>Kill |cRXP_ENEMY_Dalaran Watcher|r (Watching the Roads)
-    .complete 95981,1
+    .complete -95981,1
     .mob Dalaran Watcher
     .isOnQuest 95981
+    .maxlevel 26
 step
     .goto Silverpine Forest,46.08,85.63
     >>Kill |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
     >>Kill |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
-    .complete 98299,1
-    .complete 98299,2
+    .complete -98299,1
+    .complete -98299,2
     .mob Haggard Refugee
     .mob Sickly Refugee
     .isOnQuest 98299
+    .maxlevel 26
 step
     .goto Silverpine Forest,45.05,84.86
     >>Kill |cRXP_ENEMY_Valdred Moray|r. Loot |cRXP_LOOT_Valdred's Hands|r (A Husband's Revenge)
     *A Husband's Revenge: keep it, you turn it in when you go to Raleigh Andrean in Undercity
-    .complete 530,1
+    .complete -530,1
     .mob Valdred Moray
     .isOnQuest 530
+    .maxlevel 26
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .turnin 516 >>Turn in Beren's Peril
+    .turnin -516,1 >>Turn in Beren's Peril
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .turnin 95981 >>Turn in Watching the Roads
+    .turnin -95981,1 >>Turn in Watching the Roads
     .target Shadow Priest Allister
     .isOnQuest 95981
 step
@@ -95,42 +105,51 @@ step
     .target Shadow Priest Allister
     *Only if you have done Ambermill Investigations (479, in the 11-15 guide)
     .isQuestTurnedIn 479
+    .isQuestTurnedIn 95981
+    .maxlevel 28
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
-    .turnin 98299 >>Turn in Stop the Spread
+    .turnin -98299,1 >>Turn in Stop the Spread
     .target Dalar Dawnweaver
     .isOnQuest 98299
 step
     .goto Silverpine Forest,63.50,63.20
     >>Click |cRXP_PICK_Dalaran Digest|r
     .accept 78127 >>Accept The Dalaran Digest
+    .maxlevel 26
 step
     .goto Silverpine Forest,63.50,63.20
     >>Open |cRXP_PICK_Dalaran Digest|r. Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (The Dalaran Digest)
     *The Dalaran Digest: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 78127,1
+    .complete -78127,1
+    .isOnQuest 78127
+    .maxlevel 26
 step
     .goto Silverpine Forest,63.40,64.27
     >>Kill |cRXP_ENEMY_Archmage Ataeric|r. Loot |cRXP_LOOT_Ataeric's Staff|r (The Weaver)
-    .complete 480,1
+    .complete -480,1
     .mob Archmage Ataeric
     .isOnQuest 480
+    .maxlevel 28
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .turnin 480 >>Turn in The Weaver
+    .turnin -480,1 >>Turn in The Weaver
     .target Shadow Priest Allister
     .isOnQuest 480
 step
     .goto Silverpine Forest,43.40,41.20
     >>Click |cRXP_PICK_Arcane Secrets|r
     .accept 79096 >>Accept Ataeric: On Arcane Curiosities
+    .maxlevel 26
 step
     .goto Silverpine Forest,43.40,41.20
     >>Open |cRXP_PICK_Arcane Secrets|r. Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (Ataeric: On Arcane Curiosities)
     *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79096,1
+    .complete -79096,1
+    .isOnQuest 79096
+    .maxlevel 26
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
@@ -148,6 +167,7 @@ step
     .target High Executor Hadrec
     *Only if you have done Report to Hadrec (448, in the 11-15 guide)
     .isQuestTurnedIn 448
+    .maxlevel 31
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
@@ -158,19 +178,21 @@ step
 step
     .goto Silverpine Forest,65.71,23.67
     >>Kill |cRXP_ENEMY_Thule Ravenclaw|r (elite, bring help). Loot |cRXP_LOOT_Thule's Head|r (Assault on Fenris Isle)
-    .complete 442,1
+    .complete -442,1
     .mob Thule Ravenclaw
     .isOnQuest 442
+    .maxlevel 31
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .accept 1014 >>Accept Arugal Must Die
     .target Dalar Dawnweaver
     *Arugal Must Die: done inside Shadowfang Keep. Pick it up now, finish it with a group
+    .maxlevel 34
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .turnin 442 >>Turn in Assault on Fenris Isle
+    .turnin -442,1 >>Turn in Assault on Fenris Isle
     .target High Executor Hadrec
     .isOnQuest 442
 step
@@ -181,36 +203,53 @@ step
     .collect 271343,1,95884
     .use 271343
     .accept 95884 >>Accept The Offering Stone
+    .maxlevel 30
 step
     .goto Silverpine Forest,58.12,69.77
     >>You already carry |cRXP_LOOT_Note Scrap|r (The Offering Stone)
     *The arrow points to your next stop
-    .complete 95884,1
+    .complete -95884,1
+    .isOnQuest 95884
+    .maxlevel 30
 step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
-    .turnin 95884 >>Turn in The Offering Stone
+    .turnin -95884 >>Turn in The Offering Stone
+step
+    .goto Silverpine Forest,58.12,69.77
+    >>Click |cRXP_PICK_Offering Stone|r
     .accept 95883 >>Accept The Tortured Soul
+    .isQuestTurnedIn 95884
+    .maxlevel 30
 step
     .goto Silverpine Forest,59.64,70.76
     >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Tortured Soul|r (The Tortured Soul)
-    .complete 95883,1
+    .complete -95883,1
     .mob Ravenclaw Guardian
     .mob Ravenclaw Drudger
+    .isOnQuest 95883
+    .maxlevel 30
 step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
-    .turnin 95883 >>Turn in The Tortured Soul
+    .turnin -95883,1 >>Turn in The Tortured Soul
+step
+    .goto Silverpine Forest,58.12,69.77
+    >>Click |cRXP_PICK_Offering Stone|r
     .accept 95885 >>Accept The Offering of Blood
+    .isQuestTurnedIn 95883
+    .maxlevel 30
 step
     .goto Silverpine Forest,58.12,69.77
     >>Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
     >>Go to |cRXP_PICK_Tortured Soul|r and do what the quest asks (The Offering of Blood)
-    .complete 95885,1
-    .complete 95885,2
+    .complete -95885,1
+    .complete -95885,2
     .use 210713
     .target Tortured Soul
+    .isOnQuest 95885
+    .maxlevel 30
 step
     .goto Silverpine Forest,58.12,69.77
     >>Click |cRXP_PICK_Offering Stone|r
-    .turnin 95885 >>Turn in The Offering of Blood
+    .turnin -95885,1 >>Turn in The Offering of Blood

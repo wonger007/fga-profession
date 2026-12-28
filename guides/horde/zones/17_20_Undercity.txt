@@ -22,6 +22,7 @@ step
     .accept 92421 >>Accept Light's Justice
     .target Morbin Lightbane
     *Light's Justice: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    .maxlevel 28
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -30,6 +31,7 @@ step
     *Unending Torment: a quest of Ruins of Lordaeron, done there or close by
     *Only if you have done Unending Torment (97291, done in Ruins of Lordaeron)
     .isQuestTurnedIn 97291
+    .maxlevel 27
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -54,6 +56,7 @@ step
     *The New Plague: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
     *Only if you have done A Recipe For Death (451, starts in Silverpine Forest)
     .isQuestTurnedIn 451
+    .maxlevel 28
 step
     .goto Undercity,45.88,61.70
     >>Talk to |cRXP_FRIENDLY_Unfinished Abomination|r
@@ -70,9 +73,10 @@ step
 step
     .goto Undercity,45.98,61.92
     >>Go to |cRXP_PICK_Othmar's Head|r and do what the quest asks (Unending Torment)
-    .complete 97292,1
+    .complete -97292,1
     .use 281327
     .isOnQuest 97292
+    .maxlevel 27
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -82,7 +86,7 @@ step
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin 97292 >>Turn in Unending Torment
+    .turnin -97292,1 >>Turn in Unending Torment
     .target Master Apothecary Faranell
     .isOnQuest 97292
 step
@@ -91,17 +95,21 @@ step
     .accept 1013 >>Accept The Book of Ur
     .target Keeper Bel'dugur
     *The Book of Ur: done inside Shadowfang Keep. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
     .accept 79094 >>Accept The Lessons of Ta'zo
     .target Owen Thadd
+    .maxlevel 26
 step
     .goto Orgrimmar,38.70,78.40
     >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
-    .complete 79094,1
+    .complete -79094,1
+    .isOnQuest 79094
+    .maxlevel 26
 step
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin 79094 >>Turn in The Lessons of Ta'zo
+    .turnin -79094,1 >>Turn in The Lessons of Ta'zo
     .target Owen Thadd

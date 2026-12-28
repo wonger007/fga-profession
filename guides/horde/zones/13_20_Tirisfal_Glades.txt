@@ -20,10 +20,13 @@ step
     .goto Tirisfal Glades,59.41,52.30
     >>Click |cRXP_PICK_Apothecary Society Primer|r
     .accept 79095 >>Accept The Apothecary's Metaphysical Primer
+    .maxlevel 26
 step
     .goto Tirisfal Glades,59.41,52.30
     >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
-    .complete 79095,1
+    .complete -79095,1
+    .isOnQuest 79095
+    .maxlevel 26
 step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
@@ -45,10 +48,11 @@ step
     *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
     *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
     .isQuestTurnedIn 99156
+    .maxlevel 28
 step
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin 79095 >>Turn in The Apothecary's Metaphysical Primer
+    .turnin -79095,1 >>Turn in The Apothecary's Metaphysical Primer
     .target Owen Thadd
 step
     .goto Undercity,62.01,42.75

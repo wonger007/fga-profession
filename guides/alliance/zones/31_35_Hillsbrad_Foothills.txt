@@ -21,6 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
     .accept 564 >>Accept Costly Menace
     .target Darren Malvew
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -57,10 +58,11 @@ step
     .collect 3668,1,522
     .use 3668
     .accept 522 >>Accept Assassin's Contract
+    .maxlevel 47
 step
     .goto Hillsbrad Foothills,48.14,59.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
-    .turnin 522 >>Turn in Assassin's Contract
+    .turnin -522 >>Turn in Assassin's Contract
     .turnin -510,1 >>Turn in Foreboding Plans if you have it
     .turnin -525,1 >>Turn in Further Mysteries if you have it
     .target Magistrate Henry Maleb
@@ -69,41 +71,52 @@ step
     >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
     .accept 565 >>Accept Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,48.94,55.03
     >>Bring |cRXP_LOOT_Hillman's Cloak|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
     >>Bring |cRXP_LOOT_Bolt of Woolen Cloth|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
     *The arrow points to your next stop
-    .complete 565,3
-    .complete 565,1
+    .complete -565,3
+    .complete -565,1
+    .isOnQuest 565
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,48.94,55.03
     >>Buy |cRXP_LOOT_Fine Thread|r from |cRXP_FRIENDLY_Micha Yance|r (Bartolo's Yeti Fur Cloak)
-    .complete 565,2
+    .complete -565,2
     .target Micha Yance
+    .isOnQuest 565
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,38.80,24.62
     >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
-    .complete 564,1
+    .complete -564,1
     .mob Mountain Lion
+    .isOnQuest 564
+    .maxlevel 42
 step
     .goto Alterac Mountains,37.12,90.07
     >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
-    .complete 564,2
+    .complete -564,2
     .mob Hulking Mountain Lion
+    .isOnQuest 564
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,44.55,29.36
     >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
-    .complete 565,4
+    .complete -565,4
     .mob Cave Yeti
     .mob Ferocious Yeti
+    .isOnQuest 565
+    .maxlevel 42
 step
     .goto Hillsbrad Foothills,49.43,55.53
     >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
-    .turnin 565 >>Turn in Bartolo's Yeti Fur Cloak
+    .turnin -565,1 >>Turn in Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
 step
     .goto Hillsbrad Foothills,52.42,55.96
     >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
-    .turnin 564 >>Turn in Costly Menace
+    .turnin -564,1 >>Turn in Costly Menace
     .target Darren Malvew

@@ -11,11 +11,14 @@ step
     .goto Searing Gorge,37.80,49.30
     >>Click |cRXP_PICK_Book|r
     .accept 81955 >>Accept A Mind of Metal
+    .maxlevel 56
 step
     .goto Searing Gorge,37.80,49.30
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_A Mind of Metal|r (A Mind of Metal)
     *A Mind of Metal: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 81955,1
+    .complete -81955,1
+    .isOnQuest 81955
+    .maxlevel 56
 step
     .goto Searing Gorge,40.01,48.33
     >>Kill |cRXP_ENEMY_Dark Iron Slaver|r, |cRXP_ENEMY_Dark Iron Taskmaster|r or |cRXP_ENEMY_Dark Iron Steamsmith|r (elite, bring help) until you get |cRXP_LOOT_Grimesilt Outhouse Key|r, then use it to start the quest
@@ -25,39 +28,54 @@ step
     .collect 11818,1,4451
     .use 11818
     .accept 4451 >>Accept The Key to Freedom (level 43)
+    .maxlevel 58
 step
     .goto Searing Gorge,65.59,62.17
     >>Click |cRXP_PICK_Wooden Outhouse|r
     .accept 4449 >>Accept Caught! (level 43)
+    .maxlevel 56
 step
     .goto Searing Gorge,63.14,61.34
     >>Bring |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
     *The arrow points to your next stop
     +Caught!: part 2 done
+    .isOnQuest 4449
+    .maxlevel 56
 step
     .goto Searing Gorge,63.14,61.34
     >>Kill |cRXP_ENEMY_Dark Iron Geologist|r (Caught!)
-    .complete 4449,1
-    .complete 4449,2
+    .complete -4449,1
+    .complete -4449,2
     .mob Dark Iron Geologist
+    .isOnQuest 4449
+    .maxlevel 56
 step
     .goto Searing Gorge,65.59,62.17
     >>Click |cRXP_PICK_Wooden Outhouse|r
-    .turnin 4449 >>Turn in Caught!
-    .turnin 4451 >>Turn in The Key to Freedom
+    .turnin -4449,1 >>Turn in Caught!
+    .turnin -4451 >>Turn in The Key to Freedom
+step
+    .goto Searing Gorge,65.59,62.17
+    >>Click |cRXP_PICK_Wooden Outhouse|r
     .accept 4450 >>Accept Ledger from Tanaris (level 43)
     *Ledger from Tanaris: also to do elsewhere: Overdue Package from Damaged Crate in Dustwallow Marsh (54, 56)
     *Ledger from Tanaris: also to do elsewhere: Goodsteel's Balanced Flameberge from Jarquia in Swamp of Sorrows (94, 60)
+    .isQuestTurnedIn 4449
+    .maxlevel 57
 step
     .goto Searing Gorge,65.50,62.19
     >>Open |cRXP_PICK_Goodsteel Ledger|r. Loot |cRXP_LOOT_Goodsteel Ledger|r (Ledger from Tanaris)
-    .complete 4450,1
+    .complete -4450,1
+    .isOnQuest 4450
+    .maxlevel 57
 step
     .goto Searing Gorge,62.43,71.03
     >>Kill |cRXP_ENEMY_Glassweb Spider|r. Loot |cRXP_LOOT_Solid Crystal Leg Shaft|r (Ledger from Tanaris)
     *Ledger from Tanaris: keep it, you turn it in when you go to Krinkle Goodsteel in Tanaris
-    .complete 4450,2
+    .complete -4450,2
     .mob Glassweb Spider
+    .isOnQuest 4450
+    .maxlevel 57
 step
     .goto Searing Gorge,73.52,82.31
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r

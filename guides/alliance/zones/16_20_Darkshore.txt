@@ -24,6 +24,7 @@ step
     .target Onu
     *Only if you have done Return to Onu (950, in the 11-15 guide)
     .isQuestTurnedIn 950
+    .maxlevel 26
 step
     .goto Darkshore,43.75,76.50
     >>Talk to |cRXP_FRIENDLY_Arbal|r
@@ -31,16 +32,20 @@ step
     .target Arbal
     *Only if you have done Return to Onu (950, in the 11-15 guide)
     .isQuestTurnedIn 950
+    .maxlevel 26
 step
     .goto Darkshore,44.40,76.43
     >>Talk to |cRXP_FRIENDLY_Kerlonian Evershade|r
     .accept 5321 >>Accept The Sleeper Has Awakened (level 17)
     .target Kerlonian Evershade
+    .maxlevel 26
 step
     .goto Darkshore,42.00,90.50
     >>Escort Kerlonian Evershade on the road south to his bag (The Sleeper Has Awakened)
     *The Sleeper Has Awakened: keep it, you turn it in when you go to Liladris Moonriver in Ashenvale
-    .complete 5321,1
+    .complete -5321,1
+    .isOnQuest 5321
+    .maxlevel 26
 step
     .goto Darkshore,31.26,87.44
     >>Click |cRXP_PICK_Beached Sea Creature|r
@@ -89,6 +94,7 @@ step
     .isQuestTurnedIn 4727
     .isQuestTurnedIn 4728
     .isQuestTurnedIn 4730
+    .maxlevel 26
 step
     .goto Darkshore,37.44,41.84
     >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
@@ -104,6 +110,7 @@ step
     .target Terenthis
     *Only if you have done How Big a Threat? (985, in the 11-15 guide)
     .isQuestTurnedIn 985
+    .maxlevel 26
 step
     .goto Darkshore,39.37,43.48
     >>Talk to |cRXP_FRIENDLY_Terenthis|r
@@ -113,40 +120,49 @@ step
 step
     .goto Darkshore,49.24,12.73
     >>Kill |cRXP_ENEMY_Stormscale Beastmistress|r. Loot |cRXP_LOOT_Rod of Deep Dominion|r (Holy Diver)
-    .complete 87760,1
+    .complete -87760,1
     .mob Stormscale Beastmistress
     .isOnQuest 87760
+    .maxlevel 26
 step
     .goto Darkshore,56.66,13.48
     >>Talk to |cRXP_FRIENDLY_Gelkak Gyromast|r
     .accept 2098 >>Accept Gyromast's Retrieval
     .target Gelkak Gyromast
+    .maxlevel 26
 step
     .goto Darkshore,56.90,13.05
     >>Kill |cRXP_ENEMY_Raging Reef Crawler|r. Loot |cRXP_LOOT_Bottom of Gelkak's Key|r (Gyromast's Retrieval)
-    .complete 2098,3
+    .complete -2098,3
     .mob Raging Reef Crawler
+    .isOnQuest 2098
+    .maxlevel 26
 step
     .goto Darkshore,59.93,19.86
     >>Kill |cRXP_ENEMY_Stormscale Sorceress|r (Swelling Forces)
-    .complete 98013,2
+    .complete -98013,2
     .mob Stormscale Sorceress
     .isOnQuest 98013
+    .maxlevel 26
 step
     .goto Darkshore,61.28,20.81
     >>Kill |cRXP_ENEMY_Stormscale Warrior|r (Swelling Forces)
-    .complete 98013,3
+    .complete -98013,3
     .mob Stormscale Warrior
     .isOnQuest 98013
+    .maxlevel 26
 step
     .goto Darkshore,59.60,22.20
     >>Click |cRXP_PICK_Scrolls|r
     .accept 78124 >>Accept Nar'thalas Almanac
+    .maxlevel 26
 step
     .goto Darkshore,59.60,22.20
     >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Nar'thalas Almanac, Vol. 74|r (Nar'thalas Almanac)
     *Nar'thalas Almanac: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete 78124,1
+    .complete -78124,1
+    .isOnQuest 78124
+    .maxlevel 26
 step
     .goto Darkshore,59.12,22.77
     >>Kill |cRXP_ENEMY_Baron Marinous|r (elite, bring help) until you get |cRXP_LOOT_Clouded Water Globe|r, then use it to start the quest
@@ -154,65 +170,78 @@ step
     .collect 279275,1,98028
     .use 279275
     .accept 98028 >>Accept Baron Marinous (level 17)
+    .maxlevel 27
 step
     .goto Darkshore,58.24,22.65
     >>Kill |cRXP_ENEMY_Stormscale Myrmidon|r (Swelling Forces)
-    .complete 98013,1
+    .complete -98013,1
     .mob Stormscale Myrmidon
     .isOnQuest 98013
+    .maxlevel 26
 step
     .goto Darkshore,58.53,24.25
     >>Open |cRXP_PICK_Mathystra Relic|r. Loot |cRXP_LOOT_Mathystra Relic|r (Mathystra Relics)
-    .complete 951,1
+    .complete -951,1
     .isOnQuest 951
+    .maxlevel 26
 step
     .goto Darkshore,43.55,76.29
     >>Talk to |cRXP_FRIENDLY_Onu|r
-    .turnin 951 >>Turn in Mathystra Relics
+    .turnin -951,1 >>Turn in Mathystra Relics
     .target Onu
     .isOnQuest 951
 step
     .goto Darkshore,43.55,76.29
     >>Talk to |cRXP_FRIENDLY_Onu|r
-    .turnin 98028 >>Turn in Baron Marinous
+    .turnin -98028 >>Turn in Baron Marinous
     .target Onu
 step
     .goto Darkshore,43.75,76.50
     >>Talk to |cRXP_FRIENDLY_Arbal|r
-    .turnin 98013 >>Turn in Swelling Forces
+    .turnin -98013,1 >>Turn in Swelling Forces
     .target Arbal
     .isOnQuest 98013
 step
     .goto Darkshore,41.67,83.34
     >>Kill |cRXP_ENEMY_Moonstalker Sire|r. Loot |cRXP_LOOT_Fine Moonstalker Pelt|r (A Lost Master)
-    .complete 986,1
+    .complete -986,1
     .mob Moonstalker Sire
     .isOnQuest 986
+    .maxlevel 26
 step
     .goto Darkshore,38.13,81.22
     >>Kill |cRXP_ENEMY_Giant Foreststrider|r. Loot |cRXP_LOOT_Top of Gelkak's Key|r (Gyromast's Retrieval)
-    .complete 2098,1
+    .complete -2098,1
     .mob Giant Foreststrider
+    .isOnQuest 2098
+    .maxlevel 26
 step
     .goto Darkshore,35.73,83.70
     >>Talk to |cRXP_FRIENDLY_Prospector Remtravel|r
     .turnin 729 >>Turn in The Absent Minded Prospector
+    .target Prospector Remtravel
+step
+    .goto Darkshore,35.73,83.70
+    >>Talk to |cRXP_FRIENDLY_Prospector Remtravel|r
     .accept 731 >>Accept The Absent Minded Prospector
     .target Prospector Remtravel
+    .maxlevel 26
 step
     .goto Darkshore,35.67,84.03
     >>Escort Prospector Remtravel (The Absent Minded Prospector)
-    .complete 731,1
+    .complete -731,1
+    .isOnQuest 731
+    .maxlevel 26
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
-    .turnin 87760 >>Turn in Holy Diver
+    .turnin -87760,1 >>Turn in Holy Diver
     .target Gwennyth Bly'Leggonde
     .isOnQuest 87760
 step
     .goto Darkshore,39.37,43.48
     >>Talk to |cRXP_FRIENDLY_Terenthis|r
-    .turnin 986 >>Turn in A Lost Master
+    .turnin -986,1 >>Turn in A Lost Master
     .target Terenthis
     .isOnQuest 986
 step
@@ -224,37 +253,52 @@ step
 step
     .goto Darkshore,37.44,41.84
     >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
-    .turnin 731 >>Turn in The Absent Minded Prospector
+    .turnin -731,1 >>Turn in The Absent Minded Prospector
+    .target Archaeologist Hollee
+step
+    .goto Darkshore,37.44,41.84
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
     .accept 741 >>Accept The Absent Minded Prospector
     .target Archaeologist Hollee
     *The Absent Minded Prospector: keep it, you turn it in when you go to Chief Archaeologist Greywhisker in Darnassus
+    .isQuestTurnedIn 731
 step
     .goto Darkshore,39.27,27.79
     >>Kill |cRXP_ENEMY_Greymist Seer|r or |cRXP_ENEMY_Greymist Coastrunner|r. Loot |cRXP_LOOT_Middle of Gelkak's Key|r (Gyromast's Retrieval)
-    .complete 2098,2
+    .complete -2098,2
     .mob Greymist Seer
     .mob Greymist Coastrunner
+    .isOnQuest 2098
+    .maxlevel 26
 step
     .goto Darkshore,56.66,13.48
     >>Talk to |cRXP_FRIENDLY_Gelkak Gyromast|r
-    .turnin 2098 >>Turn in Gyromast's Retrieval
+    .turnin -2098,1 >>Turn in Gyromast's Retrieval
+    .target Gelkak Gyromast
+step
+    .goto Darkshore,56.66,13.48
+    >>Talk to |cRXP_FRIENDLY_Gelkak Gyromast|r
     .accept 2078 >>Accept Gyromast's Revenge
     .target Gelkak Gyromast
+    .isQuestTurnedIn 2098
+    .maxlevel 26
 step
     .goto Darkshore,55.81,18.29
     >>Go to |cRXP_PICK_The Threshwackonator 4100|r and do what the quest asks (Gyromast's Revenge)
-    .complete 2078,1
+    .complete -2078,1
     .use 7442
     .target The Threshwackonator 4100
+    .isOnQuest 2078
+    .maxlevel 26
 step
     .goto Darkshore,56.66,13.48
     >>Talk to |cRXP_FRIENDLY_Gelkak Gyromast|r
-    .turnin 2078 >>Turn in Gyromast's Revenge
+    .turnin -2078,1 >>Turn in Gyromast's Revenge
     .target Gelkak Gyromast
 step
     .goto Darkshore,45.01,85.30
     >>Talk to |cRXP_FRIENDLY_Volcor|r
-    .turnin 993 >>Turn in A Lost Master
+    .turnin -993 >>Turn in A Lost Master
     .target Volcor
     .isOnQuest 993
 step
@@ -267,15 +311,17 @@ step
     .accept 994 >>Accept Escape Through Force
     .target Volcor
     .isQuestTurnedIn 993
+    .maxlevel 28
 step
     .goto Darkshore,41.92,81.76
     >>Help Volcor to the road (Escape Through Force)
-    .complete 994,1
+    .complete -994,1
     .isOnQuest 994
+    .maxlevel 28
 step
     .goto Darkshore,39.37,43.48
     >>Talk to |cRXP_FRIENDLY_Terenthis|r
-    .turnin 994 >>Turn in Escape Through Force
+    .turnin -994,1 >>Turn in Escape Through Force
     .target Terenthis
     .isOnQuest 994
 step
@@ -285,6 +331,7 @@ step
     .target Sentinel Selarin
     *Trek to Ashenvale: keep it, you turn it in when you go to Raene Wolfrunner in Ashenvale
     .isQuestTurnedIn 994
+    .isQuestTurnedIn 994,995
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
@@ -304,16 +351,18 @@ step
     .target Balthule Shadowstrike
     *Only if you have done The Tower of Althalaxx (1167, starts in Ashenvale)
     .isQuestTurnedIn 1167
+    .maxlevel 38
 step
     .goto Darkshore,56.02,26.33
     >>Kill |cRXP_ENEMY_Athrikus Narassin|r. Loot |cRXP_LOOT_Athrikus Narassin's Head|r (The Tower of Althalaxx)
-    .complete 1143,1
+    .complete -1143,1
     .mob Athrikus Narassin
     .isOnQuest 1143
+    .maxlevel 38
 step
     .goto Darkshore,54.97,24.89
     >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
-    .turnin 1143 >>Turn in The Tower of Althalaxx
+    .turnin -1143,1 >>Turn in The Tower of Althalaxx
     .target Balthule Shadowstrike
     .isOnQuest 1143
 step

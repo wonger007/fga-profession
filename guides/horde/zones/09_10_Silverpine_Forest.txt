@@ -23,82 +23,133 @@ step
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .accept 421 >>Accept Prove Your Worth
     .target Dalar Dawnweaver
+    .maxlevel 15
 step
     .goto Silverpine Forest,54.53,23.78
     >>Kill |cRXP_ENEMY_Moonrage Whitescalp|r (Prove Your Worth)
-    .complete 421,1
+    .complete -421,1
     .mob Moonrage Whitescalp
+    .isOnQuest 421
+    .maxlevel 15
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
     .turnin 428 >>Turn in Lost Deathstalkers
+    .target Rane Yorick
+step
+    .goto Silverpine Forest,53.46,13.43
+    >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
     .accept 429 >>Accept Wild Hearts (level 10)
     .target Rane Yorick
+    .maxlevel 16
 step
     .goto Silverpine Forest,61.01,9.04
     >>Kill |cRXP_ENEMY_Mottled Worg|r, |cRXP_ENEMY_Worg|r or |cRXP_ENEMY_Gorefang|r. Loot |cRXP_LOOT_Discolored Worg Heart|r (Wild Hearts)
-    .complete 429,1
+    .complete -429,1
     .mob Mottled Worg
     .mob Worg
     .mob Gorefang
+    .isOnQuest 429
+    .maxlevel 16
 step
     .goto Silverpine Forest,56.18,9.18
     >>Talk to |cRXP_FRIENDLY_Deathstalker Erland|r
     .accept 435 >>Accept Escorting Erland (level 10)
     .target Deathstalker Erland
+    .maxlevel 16
 step
     .goto Silverpine Forest,54.37,13.38
     >>Erland must reach Rane Yorick (Escorting Erland)
-    .complete 435,1
+    .complete -435,1
+    .isOnQuest 435
+    .maxlevel 16
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
-    .turnin 435 >>Turn in Escorting Erland
+    .turnin -435,1 >>Turn in Escorting Erland
+    .target Rane Yorick
+step
+    .goto Silverpine Forest,53.46,13.43
+    >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
     .accept 449 >>Accept The Deathstalkers' Report (level 10)
     .target Rane Yorick
+    .isQuestTurnedIn 435
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
-    .turnin 421 >>Turn in Prove Your Worth
+    .turnin -421,1 >>Turn in Prove Your Worth
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .accept 422 >>Accept Arugal's Folly
     .target Dalar Dawnweaver
+    .isQuestTurnedIn 421
+    .maxlevel 16
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
-    .turnin 449 >>Turn in The Deathstalkers' Report
+    .turnin -449 >>Turn in The Deathstalkers' Report
+    .target High Executor Hadrec
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .accept 3221 >>Accept Speak with Renferrel (level 10)
     .target High Executor Hadrec
+    .isQuestTurnedIn 449
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .turnin -445,1 >>Turn in Delivery to Silverpine Forest if you have it
-    .turnin 429 >>Turn in Wild Hearts
-    .turnin 3221 >>Turn in Speak with Renferrel
+    .turnin -429,1 >>Turn in Wild Hearts
+    .turnin -3221 >>Turn in Speak with Renferrel
+    .target Apothecary Renferrel
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .accept 447 >>Accept A Recipe For Death
-    .accept 430 >>Accept Return to Quinn (level 10)
     .target Apothecary Renferrel
     *A Recipe For Death: needed for quests in Ruins of Lordaeron
+    .maxlevel 17
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .accept 430 >>Accept Return to Quinn (level 10)
+    .target Apothecary Renferrel
+    .isQuestTurnedIn 429
 step
     .goto Silverpine Forest,50.41,18.50
     >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
-    .complete 447,1
+    .complete -447,1
     .mob Ferocious Grizzled Bear
     .mob Giant Grizzled Bear
+    .isOnQuest 447
+    .maxlevel 17
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r
-    .turnin 430 >>Turn in Return to Quinn
+    .turnin -430 >>Turn in Return to Quinn
+    .target Quinn Yorick
+step
+    .goto Silverpine Forest,53.43,12.59
+    >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r
     .accept 91920 >>Accept Wild Eyes (level 10)
     .target Quinn Yorick
+    .isQuestTurnedIn 430
+    .maxlevel 16
 step
     .goto Silverpine Forest,58.94,18.02
     >>Kill |cRXP_ENEMY_Vile Fin Shredder|r. Loot |cRXP_LOOT_Murloc Eye|r (Wild Eyes)
-    .complete 91920,1
+    .complete -91920,1
     .mob Vile Fin Shredder
+    .isOnQuest 91920
+    .maxlevel 16
 step
     .goto Silverpine Forest,52.83,28.58
     >>Open |cRXP_PICK_Dusty Spellbooks|r. Loot |cRXP_LOOT_Remedy of Arugal|r (Arugal's Folly)
-    .complete 422,1
+    .complete -422,1
+    .isOnQuest 422
+    .maxlevel 16
 step << Undead
     .goto Silverpine Forest,45.62,42.60
     >>Talk to |cRXP_FRIENDLY_Karos Razok|r
@@ -109,39 +160,50 @@ step << Undead
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
-    .turnin 422 >>Turn in Arugal's Folly
+    .turnin -422,1 >>Turn in Arugal's Folly
     .target Dalar Dawnweaver
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .turnin 91920 >>Turn in Wild Eyes
+    .turnin -91920,1 >>Turn in Wild Eyes
+    .target Apothecary Renferrel
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .accept 91921 >>Accept Return to Quinn (Again) (level 10)
     .target Apothecary Renferrel
+    .isQuestTurnedIn 91920
 step
     .goto Silverpine Forest,35.34,10.38
     >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
     *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
-    .complete 447,2
+    .complete -447,2
     .mob Mist Creeper
     .mob Moss Stalker
     .mob Krethis Shadowspinner
+    .isOnQuest 447
+    .maxlevel 17
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r
-    .turnin 91921 >>Turn in Return to Quinn (Again)
+    .turnin -91921 >>Turn in Return to Quinn (Again)
     .target Quinn Yorick
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
     .accept 425 >>Accept Ivar the Foul (level 10)
     .target Rane Yorick
+    .isQuestTurnedIn 91921
+    .maxlevel 17
 step
     .goto Silverpine Forest,51.52,13.90
     >>Kill |cRXP_ENEMY_Ivar the Foul|r. Loot |cRXP_LOOT_Ivar's Head|r (Ivar the Foul)
-    .complete 425,1
+    .complete -425,1
     .mob Ivar the Foul
+    .isOnQuest 425
+    .maxlevel 17
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r
-    .turnin 425 >>Turn in Ivar the Foul
+    .turnin -425,1 >>Turn in Ivar the Foul
     .target Rane Yorick

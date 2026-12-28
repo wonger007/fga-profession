@@ -25,6 +25,7 @@ step
     .target Foreman Oslow
     *Only if you have done The Lost Tools (125, in the 12-15 guide)
     .isQuestTurnedIn 125
+    .maxlevel 26
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
@@ -38,6 +39,7 @@ step
     .target Verner Osgood
     *Only if you have done Return to Verner (119, starts in Elwynn Forest)
     .isQuestTurnedIn 119
+    .maxlevel 26
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
@@ -62,36 +64,39 @@ step
     .goto Redridge Mountains,23.38,27.93
     >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot |cRXP_LOOT_Iron Pike|r (The Everstill Bridge)
     >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot |cRXP_LOOT_Iron Rivet|r (The Everstill Bridge)
-    .complete 89,1
-    .complete 89,2
+    .complete -89,1
+    .complete -89,2
     .mob Redridge Basher
     .mob Redridge Mystic
     .mob Redridge Brute
     .isOnQuest 89
+    .maxlevel 26
 step
     .goto Redridge Mountains,23.38,27.93
     >>Kill |cRXP_ENEMY_Redridge Brute|r (A Baying of Gnolls)
     >>Kill |cRXP_ENEMY_Redridge Mystic|r (A Baying of Gnolls)
-    .complete 124,1
-    .complete 124,2
+    .complete -124,1
+    .complete -124,2
     .mob Redridge Brute
     .mob Redridge Mystic
     .isOnQuest 124
+    .maxlevel 26
 step
     .goto Redridge Mountains,22.63,47.38
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
     .accept 127 >>Accept Selling Fish
     .target Dockmaster Baren
+    .maxlevel 27
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
-    .turnin 124 >>Turn in A Baying of Gnolls
+    .turnin -124,1 >>Turn in A Baying of Gnolls
     .target Verner Osgood
     .isOnQuest 124
 step
     .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
-    .turnin 89 >>Turn in The Everstill Bridge
+    .turnin -89,1 >>Turn in The Everstill Bridge
     .target Foreman Oslow
     .isOnQuest 89
 step
@@ -100,56 +105,65 @@ step
     .accept 98386 >>Accept Alther's Mill
     .target Foreman Oslow
     .isQuestTurnedIn 89
+    .maxlevel 27
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
     .accept 20 >>Accept Blackrock Menace (level 18)
     .accept 98387 >>Accept Blackrock Blockade (level 18)
     .target Marshal Marris
+    .maxlevel 27
 step
     .goto Redridge Mountains,47.81,41.45
     >>Kill |cRXP_ENEMY_Greater Tarantula|r (Alther's Mill)
     >>Go to |cRXP_PICK_Tarantula Egg|r and do what the quest asks (Alther's Mill)
-    .complete 98386,1
-    .complete 98386,2
+    .complete -98386,1
+    .complete -98386,2
     .mob Greater Tarantula
     .isOnQuest 98386
+    .maxlevel 27
 step
     .goto Redridge Mountains,61.99,54.10
     >>Kill |cRXP_ENEMY_Blackrock Sentry|r, |cRXP_ENEMY_Blackrock Shadowcaster|r or |cRXP_ENEMY_Blackrock Scout|r (elite, bring help). Loot |cRXP_LOOT_Battleworn Axe|r (Blackrock Menace)
-    .complete 20,1
+    .complete -20,1
     .mob Blackrock Sentry
     .mob Blackrock Shadowcaster
     .mob Blackrock Scout
+    .isOnQuest 20
+    .maxlevel 27
 step
     .goto Redridge Mountains,69.70,80.90
     >>Open |cRXP_PICK_Blackrock Supplies|r, |cRXP_PICK_Water Barrel|r or |cRXP_PICK_Meat Haunch|r. Loot |cRXP_LOOT_Blackrock Supplies|r (Blackrock Blockade)
     >>Open |cRXP_PICK_Stolen Weapon|r or |cRXP_PICK_Weapon Rack|r. Loot |cRXP_LOOT_Stolen Weapon|r (Blackrock Blockade)
-    .complete 98387,2
-    .complete 98387,1
+    .complete -98387,2
+    .complete -98387,1
+    .isOnQuest 98387
+    .maxlevel 27
 step
     .goto Redridge Mountains,53.42,59.45
     >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Spotted Sunfish|r (Selling Fish)
-    .complete 127,1
+    .complete -127,1
     .mob Murloc Flesheater
     .mob Murloc Minor Tidecaller
     .mob Murloc Tidecaller
+    .isOnQuest 127
+    .maxlevel 27
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
-    .turnin 20 >>Turn in Blackrock Menace
-    .turnin 98387 >>Turn in Blackrock Blockade
+    .turnin -20,1 >>Turn in Blackrock Menace
+    .turnin -98387,1 >>Turn in Blackrock Blockade
     .target Marshal Marris
 step
     .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
-    .turnin 98386 >>Turn in Alther's Mill
+    .turnin -98386,1 >>Turn in Alther's Mill
     .target Foreman Oslow
     .isOnQuest 98386
 step
     .goto Redridge Mountains,22.63,47.38
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
-    .turnin 127 >>Turn in Selling Fish
+    .turnin -127,1 >>Turn in Selling Fish
     .target Dockmaster Baren
 step
     .goto Redridge Mountains,22.63,47.38
@@ -160,28 +174,37 @@ step
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
     .accept 150 >>Accept Murloc Poachers
     .target Dockmaster Baren
+    .maxlevel 26
 step
     .goto Redridge Mountains,24.63,44.26
     >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r
     .accept 91 >>Accept Solomon's Law
     .target Bailiff Conacher
+    .maxlevel 30
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
     .accept 115 >>Accept Shadow Magic
     .target Marshal Marris
+    .isQuestTurnedIn 20
+    .isQuestTurnedIn 98387
+    .maxlevel 30
 step
     .goto Redridge Mountains,53.42,59.45
     >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Murloc Fin|r (Murloc Poachers)
-    .complete 150,1
+    .complete -150,1
     .mob Murloc Flesheater
     .mob Murloc Minor Tidecaller
     .mob Murloc Tidecaller
+    .isOnQuest 150
+    .maxlevel 26
 step
     .goto Redridge Mountains,61.99,54.10
     >>Kill |cRXP_ENEMY_Blackrock Shadowcaster|r (elite, bring help). Loot |cRXP_LOOT_Midnight Orb|r (Shadow Magic)
-    .complete 115,1
+    .complete -115,1
     .mob Blackrock Shadowcaster
+    .isOnQuest 115
+    .maxlevel 30
 step
     .goto Redridge Mountains,73.96,48.69
     >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r until you get |cRXP_LOOT_Glowing Shadowhide Pendant|r, then use it to start the quest
@@ -192,13 +215,16 @@ step
     .use 1962
     .accept 178 >>Accept Theocritus' Retrieval
     *Theocritus' Retrieval: keep it, you turn it in when you go to Theocritus in Elwynn Forest
+    .maxlevel 30
 step
     .goto Redridge Mountains,73.96,48.69
     >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r. Loot |cRXP_LOOT_Shadowhide Pendant|r (Solomon's Law)
-    .complete 91,1
+    .complete -91,1
     .mob Shadowhide Darkweaver
     .mob Shadowhide Gnoll
     .mob Shadowhide Warrior
+    .isOnQuest 91
+    .maxlevel 30
 step
     .goto Redridge Mountains,79.40,46.83
     >>Click |cRXP_PICK_Old Lion Statue|r
@@ -218,15 +244,15 @@ step
 step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
-    .turnin 115 >>Turn in Shadow Magic
+    .turnin -115,1 >>Turn in Shadow Magic
     .target Marshal Marris
 step
     .goto Redridge Mountains,24.63,44.26
     >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r
-    .turnin 91 >>Turn in Solomon's Law
+    .turnin -91,1 >>Turn in Solomon's Law
     .target Bailiff Conacher
 step
     .goto Redridge Mountains,22.63,47.38
     >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
-    .turnin 150 >>Turn in Murloc Poachers
+    .turnin -150,1 >>Turn in Murloc Poachers
     .target Dockmaster Baren

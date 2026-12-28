@@ -116,16 +116,18 @@ step
     *Lore for a Price: needed for quests in Uldaman
     *Only if you have done The Shattered Necklace (2198, starts in Badlands)
     .isQuestTurnedIn 2198
+    .maxlevel 51
 step
     .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
     *The arrow points to your next stop
-    .complete 2199,1
+    .complete -2199,1
     .isOnQuest 2199
+    .maxlevel 51
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2199 >>Turn in Lore for a Price
+    .turnin -2199,1 >>Turn in Lore for a Price
     .target Talvash del Kissel
     .isOnQuest 2199
 step

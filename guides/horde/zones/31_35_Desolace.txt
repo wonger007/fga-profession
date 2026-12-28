@@ -21,52 +21,78 @@ step
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
     .accept 5561 >>Accept Kodo Roundup
     .target Smeed Scrabblescrew
+    .maxlevel 42
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
     .turnin -1362,1 >>Turn in The Kolkar of Desolace if you have it
+    .target Felgur Twocuts
+    .isOnQuest 1362
+step
+    .goto Desolace,56.19,59.57
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
     .accept 1365 >>Accept Khan Dez'hepah
     .target Felgur Twocuts
+    .maxlevel 43
 step
     .goto Desolace,51.47,59.16
     >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks (Kodo Roundup)
-    .complete 5561,1
+    .complete -5561,1
     .use 13892
     .target Aged Kodo
     .target Dying Kodo
     .target Ancient Kodo
+    .isOnQuest 5561
+    .maxlevel 42
 step
     .goto Desolace,55.41,55.81
     >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r
     .turnin -5361,1 >>Turn in Family Tree if you have it
+    .target Nataka Longhorn
+    .isOnQuest 5361
+step
+    .goto Desolace,55.41,55.81
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r
     .accept 5386 >>Accept Catch of the Day (level 32)
     .target Nataka Longhorn
+    .maxlevel 46
 step
     .goto Desolace,72.94,46.68
     >>Kill |cRXP_ENEMY_Khan Dez'hepah|r. Loot |cRXP_LOOT_Khan Dez'hepah's Head|r (Khan Dez'hepah)
-    .complete 1365,1
+    .complete -1365,1
     .mob Khan Dez'hepah
+    .isOnQuest 1365
+    .maxlevel 43
 step
     .goto Desolace,66.54,37.51
     >>Talk to |cRXP_FRIENDLY_Cork Gizelton|r
     .accept 5821 >>Accept Bodyguard for Hire
     .target Cork Gizelton
+    .maxlevel 43
 step
     .goto Desolace,67.17,56.62
     >>Escort Gizelton Caravan past Kolkar Centaur Village (Bodyguard for Hire)
-    .complete 5821,1
+    .complete -5821,1
+    .isOnQuest 5821
+    .maxlevel 43
 step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
-    .turnin 5561 >>Turn in Kodo Roundup
-    .turnin 5821 >>Turn in Bodyguard for Hire
+    .turnin -5561,1 >>Turn in Kodo Roundup
+    .turnin -5821,1 >>Turn in Bodyguard for Hire
     .target Smeed Scrabblescrew
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
-    .turnin 1365 >>Turn in Khan Dez'hepah
+    .turnin -1365,1 >>Turn in Khan Dez'hepah
+    .target Felgur Twocuts
+step
+    .goto Desolace,56.19,59.57
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
     .accept 1366 >>Accept Centaur Bounty
     .target Felgur Twocuts
+    .isQuestTurnedIn 1365
+    .maxlevel 38
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
@@ -74,82 +100,102 @@ step
     .target Maurin Bonesplitter
     *Only if you have done The Corrupter (1481, in the 28-30 guide)
     .isQuestTurnedIn 1481
+    .maxlevel 43
 step
     .goto Desolace,36.07,30.41
     >>Click |cRXP_PICK_Rackmore's Log|r
     .accept 6161 >>Accept Claim Rackmore's Treasure!
+    .maxlevel 45
 step
     .goto Desolace,30.76,55.71
     >>Kill |cRXP_ENEMY_Maraudine Mauler|r, |cRXP_ENEMY_Maraudine Windchaser|r or |cRXP_ENEMY_Maraudine Scout|r. Loot |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
-    .complete 1366,1
+    .complete -1366,1
     .mob Maraudine Mauler
     .mob Maraudine Windchaser
     .mob Maraudine Scout
+    .isOnQuest 1366
+    .maxlevel 38
 step
     .goto Desolace,23.32,72.87
     >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r
     .accept 6143 >>Accept Other Fish to Fry (level 32)
     .target Drulzegar Skraghook
+    .maxlevel 45
 step
     .goto Desolace,21.89,78.97
     >>Kill |cRXP_ENEMY_Drysnap Crawler|r or |cRXP_ENEMY_Drysnap Pincer|r. Loot |cRXP_LOOT_Rackmore's Silver Key|r (Claim Rackmore's Treasure!)
-    .complete 6161,1
+    .complete -6161,1
     .mob Drysnap Crawler
     .mob Drysnap Pincer
+    .isOnQuest 6161
+    .maxlevel 45
 step
     .goto Desolace,22.45,73.12
     >>Get |cRXP_LOOT_Bloodbelly Fish|r from |cRXP_FRIENDLY_Jinar'Zillen|r. You may have to buy it or do something for it (Catch of the Day)
-    .complete 5386,1
+    .complete -5386,1
     .target Jinar'Zillen
+    .isOnQuest 5386
+    .maxlevel 46
 step
     .goto Desolace,22.64,71.97
     >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r
     .accept 6142 >>Accept Clam Bait
     .target Mai'Lahii
+    .maxlevel 43
 step
     .goto Desolace,30.60,31.90
     >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
-    .complete 6142,1
+    .complete -6142,1
+    .isOnQuest 6142
+    .maxlevel 43
 step
     .goto Desolace,31.97,18.97
     >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
     >>Kill |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
-    .complete 6161,2
-    .complete 6143,1
+    .complete -6161,2
+    .complete -6143,1
     .mob Slitherblade Naga
     .mob Slitherblade Warrior
     .mob Slitherblade Myrmidon
+    .isOnQuest 6161,6143
+    .maxlevel 45
 step
     .goto Desolace,31.57,15.60
     >>Kill |cRXP_ENEMY_Slitherblade Oracle|r. Loot |cRXP_LOOT_Oracle Crystal|r (The Corrupter)
-    .complete 1482,1
+    .complete -1482,1
     .mob Slitherblade Oracle
     .isOnQuest 1482
+    .maxlevel 43
 step
     .goto Desolace,30.00,8.71
     >>Click |cRXP_PICK_Rackmore's Chest|r
-    .turnin 6161 >>Turn in Claim Rackmore's Treasure!
+    .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!
 step
     .goto Desolace,36.25,23.14
     >>Kill |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
     >>Kill |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
-    .complete 6143,2
-    .complete 6143,3
+    .complete -6143,2
+    .complete -6143,3
     .mob Slitherblade Naga
     .mob Slitherblade Sorceress
+    .isOnQuest 6143
+    .maxlevel 45
 step
     .goto Desolace,55.00,26.20
     >>Click |cRXP_PICK_Mysterious Book|r
     .accept 79950 >>Accept Demons and You
+    .maxlevel 43
 step
     .goto Desolace,55.00,26.20
     >>Open |cRXP_PICK_Mysterious Book|r. Loot |cRXP_LOOT_Demons and You|r (Demons and You)
     *Demons and You: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete 79950,1
+    .complete -79950,1
+    .isOnQuest 79950
+    .maxlevel 43
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
-    .turnin 1482 >>Turn in The Corrupter
+    .turnin -1482,1 >>Turn in The Corrupter
     .target Maurin Bonesplitter
     .isOnQuest 1482
 step
@@ -161,28 +207,28 @@ step
 step
     .goto Desolace,52.57,54.39
     >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
-    .turnin 1484 >>Turn in The Corrupter
+    .turnin -1484 >>Turn in The Corrupter
     .target Takata Steelblade
     .isOnQuest 1484
 step
     .goto Desolace,55.41,55.81
     >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r
-    .turnin 5386 >>Turn in Catch of the Day
+    .turnin -5386,1 >>Turn in Catch of the Day
     .target Nataka Longhorn
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
-    .turnin 1366 >>Turn in Centaur Bounty
+    .turnin -1366,1 >>Turn in Centaur Bounty
     .target Felgur Twocuts
 step
     .goto Desolace,23.32,72.87
     >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r
-    .turnin 6143 >>Turn in Other Fish to Fry
+    .turnin -6143,1 >>Turn in Other Fish to Fry
     .target Drulzegar Skraghook
 step
     .goto Desolace,22.64,71.97
     >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r
-    .turnin 6142 >>Turn in Clam Bait
+    .turnin -6142,1 >>Turn in Clam Bait
     .target Mai'Lahii
 step
     .goto Desolace,25.82,68.21
@@ -193,26 +239,32 @@ step
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
     .accept 5381 >>Accept Hand of Iruxos
     .target Taiga Wisemane
+    .maxlevel 47
 step
     .goto Desolace,45.40,75.29
     >>Talk to |cRXP_FRIENDLY_Rigger Gizelton|r
     .accept 5943 >>Accept Gizelton Caravan
     .target Rigger Gizelton
+    .maxlevel 47
 step
     .goto Desolace,55.69,67.79
     >>Escort Gizelton Caravan past Mannoroc Coven (Gizelton Caravan)
-    .complete 5943,1
+    .complete -5943,1
+    .isOnQuest 5943
+    .maxlevel 47
 step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
-    .turnin 5943 >>Turn in Gizelton Caravan
+    .turnin -5943,1 >>Turn in Gizelton Caravan
     .target Smeed Scrabblescrew
 step
     .goto Desolace,55.00,26.60
     >>Kill |cRXP_ENEMY_Demon Spirit|r. Loot |cRXP_LOOT_Demon Box|r. You need |cRXP_LOOT_Demon Pick|r for this, which the quest gives you (Hand of Iruxos)
-    .complete 5381,1
+    .complete -5381,1
     .use 14523
     .mob Demon Spirit
+    .isOnQuest 5381
+    .maxlevel 47
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
@@ -226,33 +278,43 @@ step
     .target Azore Aldamort
     *Only if you have done Sceptre of Light (5741, in the 28-30 guide)
     .isQuestTurnedIn 5741
+    .maxlevel 47
 step
     .goto Desolace,28.24,6.67
     >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r. You need |cRXP_LOOT_Gem of the Serpent|r for this, which the quest gives you (Book of the Ancients)
-    .complete 6027,1
+    .complete -6027,1
     .use 15766
     .mob Lord Kragaru
     .isOnQuest 6027
+    .maxlevel 47
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin 6027 >>Turn in Book of the Ancients
+    .turnin -6027,1 >>Turn in Book of the Ancients
     .target Azore Aldamort
     .isOnQuest 6027
 step
     .goto Desolace,25.82,68.21
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
-    .turnin 5381 >>Turn in Hand of Iruxos
-    .accept 5581 >>Accept Portals of the Legion
+    .turnin -5381,1 >>Turn in Hand of Iruxos
     .target Taiga Wisemane
-step
-    .goto Desolace,51.40,71.60
-    >>Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks (Portals of the Legion)
-    .complete 5581,1
-    .use 14547
-    .target Demon Portal Guardian
 step
     .goto Desolace,25.82,68.21
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
-    .turnin 5581 >>Turn in Portals of the Legion
+    .accept 5581 >>Accept Portals of the Legion
+    .target Taiga Wisemane
+    .isQuestTurnedIn 5381
+    .maxlevel 47
+step
+    .goto Desolace,51.40,71.60
+    >>Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks (Portals of the Legion)
+    .complete -5581,1
+    .use 14547
+    .target Demon Portal Guardian
+    .isOnQuest 5581
+    .maxlevel 47
+step
+    .goto Desolace,25.82,68.21
+    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
+    .turnin -5581,1 >>Turn in Portals of the Legion
     .target Taiga Wisemane

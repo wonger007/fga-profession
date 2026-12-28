@@ -24,6 +24,7 @@ step
     .target Tatternack Steelforge
     *Only if you have done Weapons of Choice (893, in the 21-25 guide)
     .isQuestTurnedIn 893
+    .maxlevel 36
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
@@ -33,28 +34,32 @@ step
 step
     .goto Thousand Needles,11.85,21.31
     >>Kill |cRXP_ENEMY_Gravelsnout Digger|r or |cRXP_ENEMY_Gravelsnout Surveyor|r. Loot |cRXP_LOOT_Unrefined Ore Sample|r (A New Ore Sample)
-    .complete 1153,1
+    .complete -1153,1
     .mob Gravelsnout Digger
     .mob Gravelsnout Surveyor
     .isOnQuest 1153
+    .maxlevel 36
 step
     .goto The Barrens,48.97,86.31
     >>Talk to |cRXP_FRIENDLY_Feegly the Exiled|r
     .accept 857 >>Accept The Tear of the Moons
     .target Feegly the Exiled
+    .maxlevel 37
 step
     .goto The Barrens,49.13,84.25
     >>Open |cRXP_PICK_General Twinbraid's Strongbox|r. Loot |cRXP_LOOT_Tear of the Moons|r (The Tear of the Moons)
-    .complete 857,1
+    .complete -857,1
+    .isOnQuest 857
+    .maxlevel 37
 step
     .goto The Barrens,48.97,86.31
     >>Talk to |cRXP_FRIENDLY_Feegly the Exiled|r
-    .turnin 857 >>Turn in The Tear of the Moons
+    .turnin -857,1 >>Turn in The Tear of the Moons
     .target Feegly the Exiled
 step
     .goto The Barrens,45.10,57.68
     >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
-    .turnin 1153 >>Turn in A New Ore Sample
+    .turnin -1153,1 >>Turn in A New Ore Sample
     .target Tatternack Steelforge
     .isOnQuest 1153
 step
@@ -64,17 +69,19 @@ step
     .target Kadrak
     *Only if you have done The Runed Scroll (3513, in the 21-25 guide)
     .isQuestTurnedIn 3513
+    .maxlevel 36
 step
     .goto Stonetalon Mountains,29.71,16.91
     >>Kill |cRXP_ENEMY_Rynthariel the Keymaster|r (elite, bring help). You need |cRXP_LOOT_Kadrak's Flag|r for this, which the quest gives you (Horde Presence)
-    .complete 3514,1
+    .complete -3514,1
     .use 10622
     .mob Rynthariel the Keymaster
     .isOnQuest 3514
+    .maxlevel 36
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r
-    .turnin 3514 >>Turn in Horde Presence
+    .turnin -3514,1 >>Turn in Horde Presence
     .target Kadrak
     .isOnQuest 3514
 step
@@ -127,21 +134,26 @@ step
     .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
     *A Host of Evil: a quest of Razorfen Downs, done there or close by
+    .maxlevel 43
 step
     .goto The Barrens,47.05,91.74
     >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
-    .complete 6626,2
+    .complete -6626,2
     .mob Razorfen Thornweaver
+    .isOnQuest 6626
+    .maxlevel 43
 step
     .goto The Barrens,47.30,89.89
     >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
     >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
-    .complete 6626,1
-    .complete 6626,3
+    .complete -6626,1
+    .complete -6626,3
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
+    .isOnQuest 6626
+    .maxlevel 43
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .turnin 6626 >>Turn in A Host of Evil
+    .turnin -6626,1 >>Turn in A Host of Evil
     .target Myriam Moonsinger

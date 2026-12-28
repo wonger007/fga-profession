@@ -26,6 +26,7 @@ step
     .target Kaela Shadowspear
     *Only if you have done Kaela's Update (1091, in the 17-20 guide)
     .isQuestTurnedIn 1091
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
@@ -39,86 +40,112 @@ step
     .target Ziz Fizziks
     *Only if you have done Further Instructions (1095, starts in The Barrens)
     .isQuestTurnedIn 1095
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,63.37,39.70
     >>Kill |cRXP_ENEMY_Gerenzo Wrenchwhistle|r. Loot |cRXP_LOOT_Gerenzo's Mechanical Arm|r (Gerenzo Wrenchwhistle)
-    .complete 1096,1
+    .complete -1096,1
     .mob Gerenzo Wrenchwhistle
     .isOnQuest 1096
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,48.68,39.86
     >>Talk to |cRXP_FRIENDLY_Night Elf Courier|r
     .accept 86574 >>Accept Stonetalon Supply Run
     .target Night Elf Courier
+    .maxlevel 31
 step
     .goto Stonetalon Mountains,37.10,8.10
     >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
     .turnin -1056,1 >>Turn in Journey to Stonetalon Peak if you have it
+    .target Keeper Albagorm
+    .isOnQuest 1056
+step
+    .goto Stonetalon Mountains,37.10,8.10
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
     .accept 1057 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,30.80,61.32
     >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
-    .complete 1057,2
+    .complete -1057,2
     .mob Bloodfury Ambusher
+    .isOnQuest 1057
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,32.84,64.18
     >>Kill |cRXP_ENEMY_Bloodfury Harpy|r (Reclaiming the Charred Vale)
-    .complete 1057,1
+    .complete -1057,1
     .mob Bloodfury Harpy
+    .isOnQuest 1057
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,35.33,67.64
     >>Kill |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
-    .complete 1057,4
+    .complete -1057,4
     .mob Bloodfury Roguefeather
+    .isOnQuest 1057
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,32.64,73.51
     >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
-    .complete 1083,1
+    .complete -1083,1
     .mob Burning Destroyer
     .isOnQuest 1083
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,34.64,72.55
     >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
     *Retrieval for Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
-    .complete 1078,1
+    .complete -1078,1
     .mob Scorched Basilisk
     .isOnQuest 1078
+    .maxlevel 33
 step
     .goto Stonetalon Mountains,36.98,69.00
     >>Kill |cRXP_ENEMY_Bloodfury Slayer|r (Reclaiming the Charred Vale)
-    .complete 1057,3
+    .complete -1057,3
     .mob Bloodfury Slayer
+    .isOnQuest 1057
+    .maxlevel 34
 step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
-    .turnin 1083 >>Turn in Enraged Spirits
+    .turnin -1083,1 >>Turn in Enraged Spirits
     .target Kaela Shadowspear
     .isOnQuest 1083
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
-    .turnin 1096 >>Turn in Gerenzo Wrenchwhistle
+    .turnin -1096,1 >>Turn in Gerenzo Wrenchwhistle
     .target Ziz Fizziks
     .isOnQuest 1096
 step
     .goto Stonetalon Mountains,53.03,39.69
     >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Stonetalon Supply Bundle|r (Stonetalon Supply Run)
-    .complete 86574,1
+    .complete -86574,1
     .mob Pridewing Skyhunter
     .mob Pridewing Wyvern
     .mob Pridewing Consort
+    .isOnQuest 86574
+    .maxlevel 31
 step
     .goto Stonetalon Mountains,37.10,8.10
     >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
-    .turnin 1057 >>Turn in Reclaiming the Charred Vale
+    .turnin -1057,1 >>Turn in Reclaiming the Charred Vale
+    .target Keeper Albagorm
+step
+    .goto Stonetalon Mountains,37.10,8.10
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
     .accept 1059 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
     *Reclaiming the Charred Vale: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
+    .isQuestTurnedIn 1057
 step
     .goto Stonetalon Mountains,35.79,5.74
     >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
-    .turnin 86574 >>Turn in Stonetalon Supply Run
+    .turnin -86574,1 >>Turn in Stonetalon Supply Run
     .target Innkeeper Faralia
 step
     .goto Stonetalon Mountains,40.75,52.57
@@ -153,6 +180,7 @@ step
     .target Kaela Shadowspear
     *Only if you have done Kaela's Update (1091, in the 17-20 guide)
     .isQuestTurnedIn 1091
+    .maxlevel 35
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
@@ -163,14 +191,15 @@ step
 step
     .goto Stonetalon Mountains,32.80,63.45
     >>Kill |cRXP_ENEMY_Charred Ancient|r or |cRXP_ENEMY_Blackened Ancient|r. Loot |cRXP_LOOT_Corroded Shrapnel|r (Wounded Ancients)
-    .complete 1084,1
+    .complete -1084,1
     .mob Charred Ancient
     .mob Blackened Ancient
     .isOnQuest 1084
+    .maxlevel 35
 step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
-    .turnin 1084 >>Turn in Wounded Ancients
+    .turnin -1084,1 >>Turn in Wounded Ancients
     .target Kaela Shadowspear
     .isOnQuest 1084
 step
@@ -180,3 +209,4 @@ step
     .target Kaela Shadowspear
     *Update for Sentinel Thenysil: keep it, you turn it in when you go to Sentinel Thenysil in Ashenvale
     .isQuestTurnedIn 1083
+    .isQuestTurnedIn 1084

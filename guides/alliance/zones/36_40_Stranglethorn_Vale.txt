@@ -27,6 +27,7 @@ step
     .target Lieutenant Doren
     *Only if you have done Special Forces (574, in the 31-35 guide)
     .isQuestTurnedIn 574
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,38.00,3.01
     >>Click |cRXP_PICK_Lost Shipping Crate|r
@@ -40,6 +41,7 @@ step
     *Troll Witchery: needed for quests in The Drowned City
     *Only if you have done Kurzen's Mystery (207, in the 31-35 guide)
     .isQuestTurnedIn 207
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
@@ -47,6 +49,7 @@ step
     .target Barnil Stonepot
     *Only if you have done Welcome to the Jungle (583, in the 27-30 guide)
     .isQuestTurnedIn 583
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
@@ -55,6 +58,8 @@ step
     .accept 341 >>Accept Chapter III
     .accept 342 >>Accept Chapter IV
     .target Barnil Stonepot
+    .isOnQuest 338
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
@@ -62,6 +67,7 @@ step
     .target Hemet Nesingwary
     *Only if you have done Raptor Mastery (195, in the 31-35 guide)
     .isQuestTurnedIn 195
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
@@ -75,32 +81,37 @@ step
     .target Sir S. J. Erlgadin
     *Only if you have done Panther Mastery (192, in the 31-35 guide)
     .isQuestTurnedIn 192
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,24.79,10.98
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 1|r (Chapter I)
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 8|r (Chapter I)
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 20|r (Chapter III)
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 27|r (Chapter IV)
-    .complete 339,1
-    .complete 339,4
-    .complete 341,2
-    .complete 342,3
+    .complete -339,1
+    .complete -339,4
+    .complete -341,2
+    .complete -342,3
     .mob Bloodscalp Mystic
     .mob Bloodscalp Scout
     .mob Bloodscalp Hunter
+    .isOnQuest 339,341,342
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,33.43,37.21
     >>Kill |cRXP_ENEMY_Jungle Stalker|r (Raptor Mastery)
-    .complete 196,1
+    .complete -196,1
     .mob Jungle Stalker
     .isOnQuest 196
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,36.46,41.15
     >>Kill |cRXP_ENEMY_Cold Eye Basilisk|r. Loot |cRXP_LOOT_Chilled Basilisk Haunch|r (A Meal Served Cold)
     *A Meal Served Cold: keep it, you turn it in when you go to Angus Stern in Stormwind City
-    .complete 212,1
+    .complete -212,1
     .mob Cold Eye Basilisk
     .isOnQuest 212
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r until you get |cRXP_LOOT_Partial Mystical Notes|r, then use it to start the quest
@@ -108,12 +119,14 @@ step
     .collect 213127,1,95384
     .use 213127
     .accept 95384 >>Accept Partial Mystical Notes
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
-    .complete 205,1
+    .complete -205,1
     .mob Skullsplitter Mystic
     .isOnQuest 205
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 4|r (Chapter I)
@@ -121,14 +134,16 @@ step
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 10|r (Chapter II)
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 11|r (Chapter II)
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 14|r (Chapter II)
-    .complete 339,2
-    .complete 339,3
-    .complete 340,1
-    .complete 340,2
-    .complete 340,3
+    .complete -339,2
+    .complete -339,3
+    .complete -340,1
+    .complete -340,2
+    .complete -340,3
     .mob Skullsplitter Warrior
     .mob Skullsplitter Axe Thrower
     .mob Skullsplitter Mystic
+    .isOnQuest 339,340
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 16|r (Chapter II)
@@ -136,62 +151,72 @@ step
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 21|r (Chapter III)
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 24|r (Chapter III)
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 25|r (Chapter IV)
-    .complete 340,4
-    .complete 341,1
-    .complete 341,3
-    .complete 341,4
-    .complete 342,1
+    .complete -340,4
+    .complete -341,1
+    .complete -341,3
+    .complete -341,4
+    .complete -342,1
     .mob Skullsplitter Warrior
     .mob Skullsplitter Axe Thrower
     .mob Skullsplitter Mystic
+    .isOnQuest 340,341,342
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 26|r (Chapter IV)
-    .complete 342,2
+    .complete -342,2
     .mob Skullsplitter Warrior
     .mob Skullsplitter Axe Thrower
     .mob Skullsplitter Mystic
+    .isOnQuest 342
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,49.60,24.00
     >>You already carry |cRXP_LOOT_Partial Mystical Notes|r (Partial Mystical Notes)
     *The arrow points to your next stop
-    .complete 95384,1
+    .complete -95384,1
+    .isOnQuest 95384
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,49.60,24.00
     >>Kill |cRXP_ENEMY_Bhag'thera|r (elite, bring help). Loot |cRXP_LOOT_Fang of Bhag'thera|r (Panther Mastery)
-    .complete 193,1
+    .complete -193,1
     .mob Bhag'thera
     .isOnQuest 193
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,47.88,6.86
     >>Kill |cRXP_ENEMY_Kurzen Elite|r (Colonel Kurzen)
     +Colonel Kurzen: part 1 done
     .mob Kurzen Elite
     .isOnQuest 202
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,49.13,5.73
     >>Kill |cRXP_ENEMY_Kurzen Subchief|r (Colonel Kurzen)
     +Colonel Kurzen: part 2 done
     .mob Kurzen Subchief
     .isOnQuest 202
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,49.94,3.95
     >>Kill |cRXP_ENEMY_Colonel Kurzen|r (elite, bring help). Loot |cRXP_LOOT_Kurzen's Head|r (Colonel Kurzen)
-    .complete 202,1
-    .complete 202,2
-    .complete 202,3
+    .complete -202,1
+    .complete -202,2
+    .complete -202,3
     .mob Colonel Kurzen
     .isOnQuest 202
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,38.04,3.01
     >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
-    .turnin 202 >>Turn in Colonel Kurzen
+    .turnin -202,1 >>Turn in Colonel Kurzen
     .target Lieutenant Doren
     .isOnQuest 202
 step
     .goto Stranglethorn Vale,37.83,3.56
     >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r
-    .turnin 205 >>Turn in Troll Witchery
+    .turnin -205,1 >>Turn in Troll Witchery
     .target Brother Nimetz
     .isOnQuest 205
 step
@@ -205,10 +230,10 @@ step
 step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
-    .turnin 339 >>Turn in Chapter I
-    .turnin 340 >>Turn in Chapter II
-    .turnin 341 >>Turn in Chapter III
-    .turnin 342 >>Turn in Chapter IV
+    .turnin -339,1 >>Turn in Chapter I
+    .turnin -340,1 >>Turn in Chapter II
+    .turnin -341,1 >>Turn in Chapter III
+    .turnin -342,1 >>Turn in Chapter IV
     .target Barnil Stonepot
 step
     .goto Stranglethorn Vale,35.66,10.53
@@ -217,27 +242,28 @@ step
     >>You got |cRXP_LOOT_Green Hills of Stranglethorn - Chapter II|r for turning in Chapter II (The Green Hills of Stranglethorn)
     >>You got |cRXP_LOOT_Green Hills of Stranglethorn - Chapter I|r for turning in Chapter I (The Green Hills of Stranglethorn)
     *The arrow points to your next stop
-    .complete 338,4
-    .complete 338,3
-    .complete 338,2
-    .complete 338,1
+    .complete -338,4
+    .complete -338,3
+    .complete -338,2
+    .complete -338,1
     .isOnQuest 338
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
-    .turnin 338 >>Turn in The Green Hills of Stranglethorn
+    .turnin -338,1 >>Turn in The Green Hills of Stranglethorn
     .target Barnil Stonepot
     .isOnQuest 338
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .turnin 193 >>Turn in Panther Mastery
+    .turnin -193,1 >>Turn in Panther Mastery
     .target Sir S. J. Erlgadin
     .isOnQuest 193
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin 196 >>Turn in Raptor Mastery
+    .turnin -196,1 >>Turn in Raptor Mastery
     .target Hemet Nesingwary
     .isOnQuest 196
 step
@@ -250,6 +276,7 @@ step
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
     .accept 606 >>Accept Scaring Shaky
     .target "Sea Wolf" MacKinley
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,27.28,77.53
     >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r
@@ -263,6 +290,7 @@ step
     .target Catelyn the Blade
     *Only if you have done Ansirem's Key (603, starts in Alterac Mountains)
     .isQuestTurnedIn 603
+    .maxlevel 48
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
@@ -270,6 +298,7 @@ step
     .target Crank Fizzlebub
     *Only if you have done Singing Blue Shards (605, in the 31-35 guide)
     .isQuestTurnedIn 605
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
@@ -283,6 +312,7 @@ step
     .target Caravaneer Ruzzgot
     *Only if you have done I Know a Guy (95295, starts in Riverglades)
     .isQuestTurnedIn 95295
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,27.28,69.52
     >>Click |cRXP_PICK_Bloodsail Correspondence|r
@@ -291,18 +321,20 @@ step
 step
     .goto Stranglethorn Vale,27.39,69.42
     >>Kill |cRXP_ENEMY_"Pretty Boy" Duncan|r. Loot |cRXP_LOOT_Catelyn's Blade|r ("Pretty Boy" Duncan)
-    .complete 610,1
+    .complete -610,1
     .mob "Pretty Boy" Duncan
     .isOnQuest 610
+    .maxlevel 48
 step
     .goto Stranglethorn Vale,29.85,71.00
     >>Go to |cRXP_PICK_Bloodsail Trunk|r and do what the quest asks (Get the Goods)
-    .complete 95322,1
+    .complete -95322,1
     .isOnQuest 95322
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .turnin 95322 >>Turn in Get the Goods
+    .turnin -95322,1 >>Turn in Get the Goods
     .target Caravaneer Ruzzgot
     .isOnQuest 95322
 step
@@ -322,6 +354,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r
     .accept 576 >>Accept Keep An Eye Out (level 37)
     .target Dizzy One-Eye
+    .maxlevel 52
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
@@ -348,6 +381,7 @@ step
     .target Kebok
     *Only if you have done Bloodscalp Ears (189, in the 31-35 guide)
     .isQuestTurnedIn 189
+    .maxlevel 52
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r
@@ -356,11 +390,13 @@ step
     .target Krazek
     *Shady Saltseers: done inside The Drowned City. Pick it up now, finish it with a group
     *The Saltseer Captain: done inside The Drowned City. Pick it up now, finish it with a group
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,26.92,77.35
     >>Talk to |cRXP_FRIENDLY_Deeg|r
     .accept 587 >>Accept Up to Snuff (level 37)
     .target Deeg
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,26.98,77.29
     >>Talk to |cRXP_FRIENDLY_Tokal|r
@@ -374,10 +410,11 @@ step
     .target Tokal
     *Only if you have done On the Lam (79235, starts in Desolace)
     .isQuestTurnedIn 79235
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,27.28,77.53
     >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r
-    .turnin 610 >>Turn in "Pretty Boy" Duncan
+    .turnin -610,1 >>Turn in "Pretty Boy" Duncan
     .target Catelyn the Blade
     .isOnQuest 610
 step
@@ -386,59 +423,79 @@ step
     .accept 611 >>Accept The Curse of the Tides
     .target Catelyn the Blade
     .isQuestTurnedIn 610
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Snuff|r (Up to Snuff)
-    .complete 576,1
-    .complete 587,1
+    .complete -576,1
+    .complete -587,1
     .mob Bloodsail Sea Dog
     .mob Bloodsail Deckhand
     .mob Bloodsail Elder Magus
+    .isOnQuest 576,587
+    .maxlevel 51
+step
+    .goto Stranglethorn Vale,29.45,89.46
+    >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
+    .complete -576,1
+    .mob Bloodsail Sea Dog
+    .mob Bloodsail Deckhand
+    .mob Bloodsail Elder Magus
+    .isOnQuest 576
+    .xp <52,1
+    .maxlevel 52
 step
     .goto Stranglethorn Vale,32.57,66.64
     >>Kill |cRXP_ENEMY_Elder Mistvale Gorilla|r. Loot |cRXP_LOOT_Mistvale Giblets|r (Scaring Shaky)
-    .complete 606,1
+    .complete -606,1
     .mob Elder Mistvale Gorilla
+    .isOnQuest 606
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,41.67,43.91
     >>Kill |cRXP_ENEMY_Venture Co. Strip Miner|r, |cRXP_ENEMY_Venture Co. Tinkerer|r or |cRXP_ENEMY_Venture Co. Surveyor|r. Loot |cRXP_LOOT_Singing Blue Crystal|r (Venture Company Mining)
-    .complete 600,1
+    .complete -600,1
     .mob Venture Co. Strip Miner
     .mob Venture Co. Tinkerer
     .mob Venture Co. Surveyor
     .isOnQuest 600
+    .maxlevel 51
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Skullsplitter Tusk|r (Skullsplitter Tusks)
-    .complete 209,1
+    .complete -209,1
     .mob Skullsplitter Warrior
     .mob Skullsplitter Axe Thrower
     .mob Skullsplitter Mystic
     .isOnQuest 209
+    .maxlevel 52
 step
     .goto Stranglethorn Vale,42.77,18.54
     >>Click |cRXP_PICK_Venture Co. Ledger|r
-    .turnin 95325 >>Turn in We've Been Robbed!
+    .turnin -95325 >>Turn in We've Been Robbed!
     .isOnQuest 95325
 step
     .goto Stranglethorn Vale,42.77,18.54
     >>Click |cRXP_PICK_Venture Co. Ledger|r
     .accept 95326 >>Accept The Big Payback
     .isQuestTurnedIn 95325
+    .maxlevel 48
 step
     .goto Stranglethorn Vale,43.36,20.43
     >>Kill |cRXP_ENEMY_Venture Co. Agent|r. Loot |cRXP_LOOT_Ruzzgot's Shipment|r (The Big Payback)
-    .complete 95326,1
+    .complete -95326,1
     .mob Venture Co. Agent
     .isOnQuest 95326
+    .maxlevel 48
 step
     .goto Stranglethorn Vale,24.97,23.58
     >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r. You need |cRXP_LOOT_Catelyn's Blade|r for this, which the quest gives you (The Curse of the Tides)
-    .complete 611,1
+    .complete -611,1
     .use 4027
     .mob Gazban
     .isOnQuest 611
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,26.35,73.56
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
@@ -451,13 +508,18 @@ step
 step
     .goto Stranglethorn Vale,26.90,73.59
     >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r
-    .turnin 606 >>Turn in Scaring Shaky
+    .turnin -606,1 >>Turn in Scaring Shaky
+    .target "Shaky" Phillipe
+step
+    .goto Stranglethorn Vale,26.90,73.59
+    >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r
     .accept 607 >>Accept Return to MacKinley
     .target "Shaky" Phillipe
+    .isQuestTurnedIn 606
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .turnin 95326 >>Turn in The Big Payback
+    .turnin -95326,1 >>Turn in The Big Payback
     .target Caravaneer Ruzzgot
     .isOnQuest 95326
 step
@@ -470,51 +532,52 @@ step
 step
     .goto Stranglethorn Vale,28.59,75.90
     >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r
-    .turnin 576 >>Turn in Keep An Eye Out
+    .turnin -576,1 >>Turn in Keep An Eye Out
     .target Dizzy One-Eye
 step
     .goto Stranglethorn Vale,28.38,76.25
     >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r
-    .turnin 95384 >>Turn in Partial Mystical Notes
+    .turnin -95384 >>Turn in Partial Mystical Notes
     .target Dudd Fizzlescroll
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
-    .turnin 607 >>Turn in Return to MacKinley
+    .turnin -607 >>Turn in Return to MacKinley
     .target "Sea Wolf" MacKinley
 step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
-    .turnin 611 >>Turn in The Curse of the Tides
+    .turnin -611,1 >>Turn in The Curse of the Tides
     .target Baron Revilgaz
     .isOnQuest 611
 step
     .goto Stranglethorn Vale,27.04,77.17
     >>Buy |cRXP_LOOT_Cherry Grog|r from |cRXP_FRIENDLY_Nixxrax Fillamug|r (Cherry for Your Thoughts?)
-    .complete 79236,1
+    .complete -79236,1
     .target Nixxrax Fillamug
     .isOnQuest 79236
+    .maxlevel 50
 step
     .goto Stranglethorn Vale,27.00,77.13
     >>Talk to |cRXP_FRIENDLY_Kebok|r
-    .turnin 209 >>Turn in Skullsplitter Tusks
+    .turnin -209,1 >>Turn in Skullsplitter Tusks
     .target Kebok
     .isOnQuest 209
 step
     .goto Stranglethorn Vale,26.92,77.35
     >>Talk to |cRXP_FRIENDLY_Deeg|r
-    .turnin 587 >>Turn in Up to Snuff
+    .turnin -587,1 >>Turn in Up to Snuff
     .target Deeg
 step
     .goto Stranglethorn Vale,26.98,77.29
     >>Talk to |cRXP_FRIENDLY_Tokal|r
-    .turnin 79236 >>Turn in Cherry for Your Thoughts?
+    .turnin -79236,1 >>Turn in Cherry for Your Thoughts?
     .target Tokal
     .isOnQuest 79236
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
-    .turnin 600 >>Turn in Venture Company Mining
+    .turnin -600,1 >>Turn in Venture Company Mining
     .target Crank Fizzlebub
     .isOnQuest 600
 step
@@ -532,32 +595,38 @@ step
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
     .accept 604 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,26.76,76.38
     >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r
     .accept 617 >>Accept Akiris by the Bundle
     .target Privateer Bloads
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,27.05,62.46
     >>Kill |cRXP_ENEMY_Naga Explorer|r. Loot |cRXP_LOOT_Akiris Reed|r (Akiris by the Bundle)
-    .complete 617,1
+    .complete -617,1
     .mob Naga Explorer
+    .isOnQuest 617
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
     .accept 197 >>Accept Raptor Mastery
     .target Hemet Nesingwary
     .isQuestTurnedIn 196
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,31.50,41.20
     >>Kill |cRXP_ENEMY_Tethis|r (elite, bring help). Loot |cRXP_LOOT_Talon of Tethis|r (Raptor Mastery)
-    .complete 197,1
+    .complete -197,1
     .mob Tethis
     .isOnQuest 197
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin 197 >>Turn in Raptor Mastery
+    .turnin -197,1 >>Turn in Raptor Mastery
     .target Hemet Nesingwary
     .isOnQuest 197
 step
@@ -567,6 +636,9 @@ step
     .target Hemet Nesingwary
     *Only if you have done Tiger Mastery (188, in the 31-35 guide)
     .isQuestTurnedIn 188
+    .isQuestTurnedIn 193
+    .isQuestTurnedIn 197
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,45.06,34.07
     >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r until you get |cRXP_LOOT_Torn Mystical Scroll|r, then use it to start the quest
@@ -574,16 +646,18 @@ step
     .collect 217161,1,95385
     .use 217161
     .accept 95385 >>Accept Torn Mystical Scroll
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,38.21,35.58
     >>Kill |cRXP_ENEMY_King Bangalash|r (elite, bring help). Loot |cRXP_LOOT_Head of Bangalash|r (Big Game Hunter)
-    .complete 208,1
+    .complete -208,1
     .mob King Bangalash
     .isOnQuest 208
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin 208 >>Turn in Big Game Hunter
+    .turnin -208,1 >>Turn in Big Game Hunter
     .target Hemet Nesingwary
     .isOnQuest 208
 step
@@ -598,24 +672,31 @@ step
     >>Kill |cRXP_ENEMY_Bloodsail Swashbuckler|r (The Bloodsail Buccaneers)
     >>Open |cRXP_PICK_Bloodsail Orders|r. Loot |cRXP_LOOT_Bloodsail Orders|r (The Bloodsail Buccaneers)
     >>Open |cRXP_PICK_Bloodsail Charts|r. Loot |cRXP_LOOT_Bloodsail Charts|r (The Bloodsail Buccaneers)
-    .complete 604,1
-    .complete 604,2
-    .complete 604,3
+    .complete -604,1
+    .complete -604,2
+    .complete -604,3
     .mob Bloodsail Swashbuckler
+    .isOnQuest 604
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
-    .turnin 604 >>Turn in The Bloodsail Buccaneers
+    .turnin -604,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,26.76,76.38
     >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r
-    .turnin 617 >>Turn in Akiris by the Bundle
+    .turnin -617,1 >>Turn in Akiris by the Bundle
+    .target Privateer Bloads
+step
+    .goto Stranglethorn Vale,26.76,76.38
+    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r
     .accept 623 >>Accept Akiris by the Bundle
     .target Privateer Bloads
     *Akiris by the Bundle: keep it, you turn it in when you go to Privateer Groy in Dustwallow Marsh
+    .isQuestTurnedIn 617
 step
     .goto Stranglethorn Vale,28.38,76.25
     >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r
-    .turnin 95385 >>Turn in Torn Mystical Scroll
+    .turnin -95385 >>Turn in Torn Mystical Scroll
     .target Dudd Fizzlescroll

@@ -22,8 +22,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .turnin -493,1 >>Turn in Journey to Hillsbrad Foothills if you have it
     .turnin -1065,1 >>Turn in Journey to Tarren Mill if you have it
+    .target Apothecary Lydon
+    .isOnQuest 493,1065
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .accept 496 >>Accept Elixir of Suffering
     .target Apothecary Lydon
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
@@ -31,64 +37,78 @@ step
     .target Apothecary Lydon
     *Only if you have done Journey to Tarren Mill (1065, starts in Thunder Bluff)
     .isQuestTurnedIn 1065
+    .maxlevel 30
 step
     .goto Hillsbrad Foothills,62.57,20.67
     >>Click |cRXP_PICK_WANTED|r
     .accept 549 >>Accept WANTED: Syndicate Personnel
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
     .accept 498 >>Accept The Rescue
     .target Krusk
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,79.79,39.65
     >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
-    .complete 498,2
+    .complete -498,2
+    .isOnQuest 498
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,79.61,41.71
     >>Kill |cRXP_ENEMY_Syndicate Shadow Mage|r. Loot |cRXP_LOOT_Vial of Innocent Blood|r (Blood of Innocents)
-    .complete 1066,1
+    .complete -1066,1
     .mob Syndicate Shadow Mage
     .isOnQuest 1066
+    .maxlevel 30
 step
     .goto Hillsbrad Foothills,79.71,43.17
     >>Kill |cRXP_ENEMY_Syndicate Watchman|r (WANTED: Syndicate Personnel)
     >>Kill |cRXP_ENEMY_Syndicate Rogue|r (WANTED: Syndicate Personnel)
-    .complete 549,2
-    .complete 549,1
+    .complete -549,2
+    .complete -549,1
     .mob Syndicate Watchman
     .mob Syndicate Rogue
+    .isOnQuest 549
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,75.33,41.50
     >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
-    .complete 498,1
+    .complete -498,1
+    .isOnQuest 498
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,65.01,51.83
     >>Kill |cRXP_ENEMY_Giant Moss Creeper|r or |cRXP_ENEMY_Elder Moss Creeper|r. Loot |cRXP_LOOT_Creeper Ichor|r (Elixir of Suffering)
-    .complete 496,2
+    .complete -496,2
     .mob Giant Moss Creeper
     .mob Elder Moss Creeper
+    .isOnQuest 496
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,64.35,33.97
     >>Kill |cRXP_ENEMY_Gray Bear|r or |cRXP_ENEMY_Vicious Gray Bear|r. Loot |cRXP_LOOT_Gray Bear Tongue|r (Elixir of Suffering)
-    .complete 496,1
+    .complete -496,1
     .mob Gray Bear
     .mob Vicious Gray Bear
+    .isOnQuest 496
+    .maxlevel 28
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
-    .turnin 498 >>Turn in The Rescue
+    .turnin -498,1 >>Turn in The Rescue
     .target Krusk
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
     .turnin 494 >>Turn in Time To Strike
-    .turnin 549 >>Turn in WANTED: Syndicate Personnel
+    .turnin -549,1 >>Turn in WANTED: Syndicate Personnel
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 1066 >>Turn in Blood of Innocents
+    .turnin -1066,1 >>Turn in Blood of Innocents
     .target Apothecary Lydon
     .isOnQuest 1066
 step
@@ -101,11 +121,16 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin 496 >>Turn in Elixir of Suffering
+    .turnin -496,1 >>Turn in Elixir of Suffering
+    .target Apothecary Lydon
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .accept 499 >>Accept Elixir of Suffering
     .target Apothecary Lydon
+    .isQuestTurnedIn 496
 step
     .goto Hillsbrad Foothills,61.55,19.14
     >>Talk to |cRXP_FRIENDLY_Umpi|r
-    .turnin 499 >>Turn in Elixir of Suffering
+    .turnin -499 >>Turn in Elixir of Suffering
     .target Umpi
