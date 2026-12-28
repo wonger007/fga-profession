@@ -37,6 +37,7 @@ step
 step
     .goto The Barrens,46.0,36.0
     >>Next stop: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
     >>Upgrade Campfire Kits (optional):
     *Journeyman Campfire Kit (Cooking 90, holds 5 items): Blueprint: Journeyman Campfire (273087) drops from Lord Serpentis in Wailing Caverns
     *Expert Campfire Kit (learn at Cooking 200, use at 220, holds 10 items): Blueprint: Expert Campfire (273101) drops from Slavecrusher Grox in Krol'dok Stronghold
@@ -45,6 +46,7 @@ step
 step
     .goto Orgrimmar,57.4,54.0
     >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Tier 1 Camp Items (learned from your profession trainer at skill 20):
     *Alchemy: Mana Well (MP5) | Blacksmithing: Sharpening Wheel (Str) | Enchanting: Enchanted Lute (Armor/Stats/Res)
     *Engineering: Reagent Bot (vendor) | Leatherworking: Camp Tent (5% rested XP/hr) | Tailoring: Faction Banner (Spirit)
@@ -96,26 +98,32 @@ step
 step
     .goto Winterspring,60.7,37.7
     >>Start in: |cRXP_PICK_Winterspring|r
+    >>Nearest flight point: |cRXP_PICK_Everlook, Winterspring|r
     >>Loot |cRXP_LOOT_Ka-Boom!|r (228136) in Everlook, Winterspring
     +Book 1/40: Ka-Boom!
 step
     .goto Felwood,65.2,3.3
+    >>Nearest flight point: |cRXP_PICK_Bloodvenom Post, Felwood|r
     >>Loot |cRXP_LOOT_Northern Kalimdor - A Comprehensive Guide|r (228134) inside the Timbermaw Hold tunnel (halfway through, at the north end of Felwood)
     +Book 2/40: Northern Kalimdor - A Comprehensive Guide
 step
     .goto Darkshore,59.6,22.2
+    >>Nearest flight point: |cRXP_PICK_Zoram'gar Outpost, Ashenvale|r
     >>Loot |cRXP_LOOT_Nar'thalas Almanac, Vol. 74|r (Scrolls) in the Ruins of Mathystra, Darkshore — head down the stairs before reaching the flooded bottom floor
     +Book 3/40: Nar'thalas Almanac, Vol. 74
 step
     .goto Azshara,20.7,62.0
+    >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Loot |cRXP_LOOT_Everyday Etiquette|r (Book) in Azshara — north of the flight path, just before the ruins
     +Book 4/40: Everyday Etiquette
 step
     .goto Orgrimmar,38.7,78.4
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Loot |cRXP_LOOT_The Lessons of Ta'zo|r (207972) in the Cleft of Shadow / Valley of Spirits area in Orgrimmar
     +Book 5/40: The Lessons of Ta'zo
 step
     .goto The Barrens,56.3,8.8
+    >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
     >>Loot |cRXP_LOOT_Arcanic Systems Manual|r (Manual) at the Sludge Fen Oil Rig in northern Barrens — in the control room at the very top of the rig
     +Book 6/40: Arcanic Systems Manual
 step
@@ -128,27 +136,33 @@ step
     +Book 8/40: Secrets of the Dreamers
 step
     .goto Stonetalon Mountains,74.4,85.7
+    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Loot |cRXP_LOOT_Fury of the Land|r (Scrolls) at Grimtotem Post in Stonetalon Mountains — on a barrel inside a tent on the eastern side next to the large totem
     +Book 9/40: Fury of the Land
 step
     .goto Desolace,55.1,26.2
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Loot |cRXP_LOOT_Demons and You|r (Mysterious Book) at Thunder Axe Fortress in Desolace — inside the large inner-ring building next to the escort quest
     +Book 10/40: Demons and You
 step
     .goto Dustwallow Marsh,57.2,20.8
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (Waterlogged Book) by the furnace in the middle of the murloc camp in northern Dustwallow Marsh
     +Book 11/40: RwlRwlRwlRwl!
 step
     .goto Feralas,50.6,15.7
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Loot |cRXP_LOOT_The Liminal and the Arcane|r (220347, Book) in northern Feralas
     +Book 12/40: The Liminal and the Arcane
 step
     .goto Thousand Needles,34.4,40.1
+    >>Nearest flight point: |cRXP_PICK_Freewind Post, Thousand Needles|r
     >>Take the path up starting at 31.9, 38.5 and loot |cRXP_LOOT_Geomancy: The Stone-Cold Truth|r (Scrolls) in Thousand Needles
     +Book 13/40: Geomancy: The Stone-Cold Truth
 step
     #label travel1
     .goto Tanaris,72.7,47.8
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Loot |cRXP_LOOT_Legends of the Tidesages|r (Book) in Lost Rigger Cove, Tanaris — on a bookshelf inside the middle of the three main pirate buildings
     +Book 14/40: Legends of the Tidesages
 
@@ -166,10 +180,12 @@ step
 step
     .goto Tirisfal Glades,59.4,52.3
     >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (Apothecary Society Primer) in Brill — on the Alchemy Shop shelf as you enter
     +Book 15/40: The Apothecary's Metaphysical Primer
 step
     .goto Silverpine Forest,43.4,41.2
+    >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
     >>Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (210177) in The Sepulcher, Silverpine Forest
     +Book 16/40: Ataeric: On Arcane Curiosities
 step
@@ -178,6 +194,7 @@ step
     +Book 17/40: The Dalaran Digest, Vol. 23
 step
     .goto Western Plaguelands,38.3,54.6
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Loot |cRXP_LOOT_Undead Potatoes|r (228132) inside the farmhouse in Western Plaguelands (guarded by mobs)
     +Book 18/40: Undead Potatoes
 step
@@ -186,6 +203,7 @@ step
     +Book 19/40: Necromancy 101
 step
     .goto Eastern Plaguelands,31.3,21.0
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Loot |cRXP_LOOT_Scourge: Undead Menace or Misunderstood?|r (228140) on the zone side of the bridge in front of Stratholme in Eastern Plaguelands
     +Book 20/40: Scourge: Undead Menace or Misunderstood?
 step
@@ -198,38 +216,47 @@ step
     +Book 22/40: A Study of the Light
 step
     .goto Alterac Mountains,48.4,57.6
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Loot |cRXP_LOOT_Defensive Magics 101|r (Manual) in Alterac Mountains (guarded by a level 40 Ogre)
     +Book 23/40: Defensive Magics 101
 step
     .goto The Hinterlands,36.0,72.8
+    >>Nearest flight point: |cRXP_PICK_Revantusk Village, The Hinterlands|r
     >>Loot |cRXP_LOOT_Venomous Journeys|r (Book) in southern The Hinterlands
     +Book 24/40: Venomous Journeys
 step
     .goto Arathi Highlands,73.6,65.2
+    >>Nearest flight point: |cRXP_PICK_Hammerfall, Arathi Highlands|r
     >>Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (Scrolls) in southeastern Arathi Highlands
     +Book 25/40: A Web of Lies: Debunking Myths and Legends
 step
     .goto Wetlands,33.6,47.9
+    >>Nearest flight point: |cRXP_PICK_Hammerfall, Arathi Highlands|r
     >>Loot |cRXP_LOOT_Goaz Scrolls|r (Scrolls) at Whelgar's Excavation Site in Wetlands — hug the right-hand side into the lower pit, on a crate at the end
     +Book 26/40: Goaz Scrolls
 step
     .goto Loch Modan,77.4,14.0
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Loot |cRXP_LOOT_Runes of the Sorcerer-Kings|r (Scrolls) in northeastern Loch Modan — inside the Ogre cave on the left path with two Ogres
     +Book 27/40: Runes of the Sorcerer-Kings
 step
     .goto Ironforge,75.7,10.5
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Library Book) on the center research table in Ironforge's Hall of Explorers (hostile Alliance city — stealth/corpse-run or skip if you already have enough books)
     +Book 28/40: Archmage Antonidas: The Unabridged Autobiography
 step
     .goto Searing Gorge,37.8,49.3
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>Loot |cRXP_LOOT_A Mind of Metal|r (Book) inside a tent with a Dark Iron Dwarf in Searing Gorge
     +Book 29/40: A Mind of Metal
 step
     .goto Badlands,56.7,39.9
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Loot |cRXP_LOOT_Mummies: A Guide to the Unsavory Undead|r (Scrolls) in Badlands — climb up the hill past the two dwarves' camp
     +Book 30/40: Mummies: A Guide to the Unsavory Undead
 step
     .goto Burning Steppes,29.0,28.9
+    >>Nearest flight point: |cRXP_PICK_Flame Crest, Burning Steppes|r
     >>Enter Blackrock Mountain from Burning Steppes and loot |cRXP_LOOT_Stonewrought Design|r (Book) at the tomb near the summoning stone next to Franclorn Forgewright
     +Book 31/40: Stonewrought Design
 step
@@ -238,10 +265,12 @@ step
     +Book 32/40: Magma or Lava?
 step
     .goto Elwynn Forest,65.4,70.1
+    >>Nearest flight point: |cRXP_PICK_Flame Crest, Burning Steppes|r
     >>Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Library Book) on the 3rd-floor table inside the Tower of Azora in Elwynn Forest
     +Book 33/40: Archmage Theocritus' Research Journal
 step
     .goto Westfall,52.7,53.8
+    >>Nearest flight point: |cRXP_PICK_Grom'gol, Stranglethorn Vale|r
     >>Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Gnomish Tome) behind the innkeeper in Sentinel Hill Inn, Westfall
     *Note: Do NOT also farm the redundant spawn in Loch Modan (35.6, 48.9) — it is the exact same book and only counts once
     +Book 34/40: Rumi of Gnomeregan: The Collected Works
@@ -251,10 +280,12 @@ step
     +Book 35/40: Bewitchments and Glamours
 step
     .goto Duskwood,16.6,28.5
+    >>Nearest flight point: |cRXP_PICK_Grom'gol, Stranglethorn Vale|r
     >>Loot |cRXP_LOOT_Crimes Against Anatomy|r (Spellbook) inside Raven Hill Crypt, Duskwood — take the westernmost crypt entrance and follow the stairs all the way down
     +Book 36/40: Crimes Against Anatomy
 step
     .goto Swamp of Sorrows,61.4,22.4
+    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
     >>Loot |cRXP_LOOT_A Luddite's Guide to Caring for Your Demonic Pet|r (215824) in northern Swamp of Sorrows
     +Book 37/40: A Luddite's Guide to Caring for Your Demonic Pet
 step
@@ -263,10 +294,12 @@ step
     +Book 38/40: Sanguine Sorcery
 step
     .goto Blasted Lands,55.4,32.2
+    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
     >>Loot |cRXP_LOOT_Conjurer's Codex|r (Book) in Blasted Lands
     +Book 39/40: Conjurer's Codex
 step
     .goto Stranglethorn Vale,41.4,50.9
+    >>Nearest flight point: |cRXP_PICK_Grom'gol, Stranglethorn Vale|r
     >>Take the path at 37.1, 48.8 and loot |cRXP_LOOT_Basilisks: Should Petrification be Feared?|r (Research Notes) on the large table outside the basilisk cave in Stranglethorn Vale
     +Book 40/40: Basilisks: Should Petrification be Feared?
 
@@ -277,6 +310,7 @@ step
 step
     #label travel2
     .goto Undercity,74.0,32.5
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Owen Thadd::211022|r in the inner ring of the Magic Quarter, Undercity to turn in all your Library Books and claim milestone rewards:
     *10 Books: Friend of the Library (78150) — Scholarly Pendant / Erudite's Amulet
     *20 Books: Greater Friend of the Library (79536) — Field Researcher's Loop / Philanthropist's Ring
@@ -381,6 +415,7 @@ step
     #label travel1
     .goto Tanaris,50.8,27.0
     >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Craft 36x Nature Protection Potion (36 Liferoot, 36 Stranglekelp, 36 Leaded Vial)
     .use 6057
     .skill alchemy,225 >>Level Alchemy to 225
@@ -411,6 +446,7 @@ step
     +I'm in Kalimdor
 step
     .goto Orgrimmar,56.1,34.4
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Kor'geld|r in Orgrimmar and buy |cRXP_LOOT_Recipe: Elixir of Superior Defense|r (teaches Elixir of Greater Defense)
     *Alternative if you skipped Stonescale Oil: buy Recipe: Superior Mana Potion (13477) from Algernon in Undercity
     .buy 13478,1 >>Buy Recipe: Elixir of Superior Defense
@@ -421,6 +457,7 @@ step
     #label travel2
     .goto Orgrimmar,56.1,34.4
     >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Craft 44x Elixir of Greater Defense (88 Stonescale Oil, 44 Sungrass, 44 Crystal Vial) — learn |cRXP_LOOT_Recipe: Transmute Arcanite|r at 275 if you bought it
     .use 13478
     .skill alchemy,300 >>Level Alchemy to 300
@@ -495,6 +532,7 @@ step
     +I'm in Kalimdor
 step
     .goto Orgrimmar,82.0,23.2
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Saru Steelfury|r in Orgrimmar (requires level 20, 50s)
     *Buy 40 Green Dye (2605) from Tamar in Orgrimmar
     *Shopping list (140-210): 240 Iron Bar, 40 Green Dye, 60 Solid Stone, 75 Steel Bar, 204 Mithril Bar
@@ -505,6 +543,7 @@ step
     #label travel1
     .goto Orgrimmar,82.0,23.2
     >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Craft Expert Blacksmithing recipes:
     *140-175: 40x Green Iron Bracers (240 Iron Bar, 40 Green Dye)
     *175-180: 8x Solid Grinding Stone (32 Solid Stone) — keep (if you have Plans: Mithril Spurs, craft 129 total to 185 and skip next)
@@ -521,6 +560,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stranglethorn Vale,29.0,75.5
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Brikk Keencraft|r in Booty Bay, Stranglethorn Vale (requires level 35, 5g)
     *Tip: Buy Plans: Mithril Spurs (7989) on the AH if affordable — saves ~130 Thorium Bar and ~150 Mithril Bar
     .maxskill blacksmithing,300 >>Learn Artisan Blacksmithing
@@ -542,6 +582,7 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,51.4,28.7
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Derotain Mudsipper::14567|r in Gadgetzan, Tanaris (level 50+)
     *Complete A Blue Light Bargain (7652) then Imperial Plate Bracer (7655, 20 Thorium Bar) — bring 40+ Thorium Bar if also getting Belt/Boots/Leggings
     .accept 7652 >>Accept A Blue Light Bargain
@@ -553,6 +594,7 @@ step
 step
     .goto Tanaris,51.4,28.7
     >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Craft 27x Imperial Plate Bracers (540 Thorium Bar, 27 Star Ruby) from 245 to 270
     *Alt: Thorium Belt (245-255) or dungeon-drop Officer's Gloves (250-255)
     .skill blacksmithing,270 >>Level Blacksmithing to 270
@@ -630,6 +672,7 @@ step
     +I'm in Kalimdor
 step
     .goto Desolace,26.2,69.8
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Talk to |cRXP_FRIENDLY_Wulan|r in Shadowprey Village, Desolace and buy/read |cRXP_LOOT_Expert Cookbook|r (requires Cooking 125)
     *Also buy 20 Alterac Swiss (8932) from Innkeeper Sikewa (24.1, 68.2) for the Artisan Cooking quest
     .buy 16072,1 >>Buy Expert Cookbook
@@ -641,6 +684,7 @@ step
     #label travel1
     .goto Desolace,26.2,69.8
     >>Next stop: |cRXP_PICK_Desolace|r
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Cook 28x Goblin Deviled Clams (28 Tangy Clam Meat, 28 Hot Spices) until Cooking reaches 175
     .skill cooking,175 >>Level Cooking to 175
 step
@@ -665,11 +709,13 @@ step
 step
     .goto Dustwallow Marsh,36.7,31.0
     >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Cook 55x Roast Raptor (55 Raptor Flesh, 55 Hot Spices) — or 55x Mithril Headed Trout — until Cooking reaches 225
     .use 12228
     .skill cooking,225 >>Level Cooking to 225
 step
     .goto Tanaris,52.6,28.0
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Bring 12 Giant Egg, 10 Zesty Clam Meat, and 20 Alterac Swiss to |cRXP_FRIENDLY_Dirge Quikcleave|r in Gadgetzan, Tanaris (requires level 35 and Cooking 225)
     .accept 6610 >>Accept Clamlette Surprise
     .turnin 6610 >>Turn in Clamlette Surprise (unlocks Artisan Cooking, cap 300)
@@ -766,6 +812,7 @@ step
     +I'm in Kalimdor
 step
     .goto Stonetalon Mountains,49.2,57.2
+    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Talk to |cRXP_FRIENDLY_Hgarth|r in Sun Rock Retreat, Stonetalon Mountains (or Vanessa Sellers in Dalaran / Melanie Sable in Riverglades) (requires level 20, 50s)
     *Buy 32 Maple Seed (17034) + 50 Stranglethorn Seed (17035) from Jeeda and 45 Leaded Vial (3372) from Kulwia in Sun Rock Retreat
     .maxskill enchanting,225 >>Learn Expert Enchanting
@@ -775,6 +822,7 @@ step
     #label travel1
     .goto Stonetalon Mountains,49.2,57.2
     >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Craft Expert Enchanting recipes:
     *150-151: 1x Runed Golden Rod (1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Soul Dust)
     *151-165: 16x Minor Mana Oil (16 Soul Dust, 32 Maple Seed, 16 Leaded Vial)
@@ -795,6 +843,7 @@ step
 step
     #label travel2
     .goto Badlands,65.5,43.8
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Enter Uldaman (back entrance in Badlands, bring a group or level 60 helper, ~12g, and ~50 Vision Dust) and clear the mobs in |cRXP_FRIENDLY_Annora|r's room so she spawns (requires level 35)
     *|cRXP_WARN_Learn Artisan Enchanting AND craft to 250 inside Uldaman|r so you can learn all her 230-250 recipes before leaving!
     *225-250: 37x Enchant Gloves - Agility (37 Vision Dust)
@@ -811,6 +860,7 @@ step
     +I'm in Kalimdor
 step
     .goto Silithus,52.0,39.0
+    >>Nearest flight point: |cRXP_PICK_Cenarion Hold, Silithus|r
     >>Talk to |cRXP_FRIENDLY_Kania|r (upstairs in the Cenarion Hold inn, Silithus) and buy both oil formulas; buy Crystal Vials (8925) from Mishta
     .buy 20754,1 >>Buy Formula: Lesser Mana Oil
     .buy 20755,1 >>Buy Formula: Wizard Oil
@@ -821,6 +871,7 @@ step
     #label travel3
     .goto Silithus,52.0,39.0
     >>Next stop: |cRXP_PICK_Silithus|r
+    >>Nearest flight point: |cRXP_PICK_Cenarion Hold, Silithus|r
     >>Craft 26x Lesser Mana Oil (26 Dream Dust, 26 Purple Lotus, 26 Crystal Vial) — alt: 23x Enchant Bracer - Greater Strength
     .use 20754
     .skill enchanting,270 >>Level Enchanting to 270
@@ -833,6 +884,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Undercity,64.2,38.0
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Daniel Bartlett|r in Undercity and buy |cRXP_LOOT_Formula: Enchant Shield - Greater Stamina|r (BoP)
     .buy 16217,1 >>Buy Formula: Enchant Shield - Greater Stamina
     +Buy (or already know) Formula: Enchant Shield - Greater Stamina
@@ -842,6 +894,7 @@ step
     #label travel4
     .goto Undercity,64.2,38.0
     >>Next stop: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Craft from 270 to 299:
     *270-275: 5x Enchant Shield - Greater Stamina (30 Dream Dust)
     *275-295: 26x Wizard Oil (78 Illusion Dust, 52 Firebloom, 26 Crystal Vial) — alt: 23x Enchant Shield - Greater Stamina
@@ -860,6 +913,7 @@ step
 step
     #label travel5
     .goto Moonglade,48.3,40.1
+    >>Nearest flight point: |cRXP_PICK_Nighthaven, Moonglade|r
     >>Talk to |cRXP_FRIENDLY_Lorelae Wintersong|r in Nighthaven, Moonglade and buy |cRXP_LOOT_Formula: Runed Arcanite Rod|r (BoP), then craft 1x Runed Arcanite Rod (1 Arcanite Rod, 1 Golden Pearl, 10 Illusion Dust, 4 Greater Eternal Essence, 4 Small Brilliant Shard, 2 Large Brilliant Shard)
     *Or craft 1 more Enchant Shield - Greater Stamina for 300 and make the rod later
     .buy 16243,1 >>Buy Formula: Runed Arcanite Rod
@@ -933,6 +987,7 @@ step
     +I'm in Kalimdor
 step
     .goto Orgrimmar,75.8,25.2
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Roxxik|r in Orgrimmar (requires level 20, 50s)
     *Shopping list (150-225): 30 Bronze Bar, 45 Wool Cloth, 15 Medium Leather, 4 Steel Bar, 122 Solid Stone, 75 Mithril Bar, 21 Mageweave Cloth, 3 Iron Bar, 3 Silk Cloth
     .maxskill engineering,225 >>Learn Expert Engineering
@@ -941,6 +996,7 @@ step
 step
     .goto Orgrimmar,75.8,25.2
     >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Craft Expert Engineering recipes:
     *150-160: 15x Bronze Framework (30 Bronze Bar, 15 Medium Leather, 15 Wool Cloth) — keep all
     *160-175: 15x Explosive Sheep (30 Heavy Blasting Powder, 15 Whirring Bronze Gizmo, 15 Bronze Framework, 30 Wool Cloth) — keep 5 if choosing Goblin
@@ -957,6 +1013,7 @@ step
     .skill engineering,286,1
 step
     .goto Tanaris,52.3,27.7
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Buzzek Bracketswing|r outside the inn in Gadgetzan, Tanaris (or |cRXP_FRIENDLY_Kaylaena Springwhisper::249235|r in Mount Hyjal) (requires level 35, 5g)
     *Shopping list (225-300): 84 Mithril Bar, 88 Dense Stone, 174 Thorium Bar, 28 Runecloth
     .maxskill engineering,300 >>Learn Artisan Engineering
@@ -973,6 +1030,7 @@ step
     .skill engineering,286 >>Level Engineering to 286
 step
     .goto Winterspring,60.8,38.6
+    >>Nearest flight point: |cRXP_PICK_Everlook, Winterspring|r
     >>Talk to |cRXP_FRIENDLY_Xizzer Fizzbolt|r in Everlook, Winterspring (or Kor'gar in Riverglades) and buy |cRXP_LOOT_Schematic: Thorium Tube|r (BoP)
     .buy 16047,1 >>Buy Schematic: Thorium Tube
     +Buy (or already know) Schematic: Thorium Tube
@@ -982,6 +1040,7 @@ step
     #label travel1
     .goto Winterspring,60.8,38.6
     >>Next stop: |cRXP_PICK_Winterspring|r
+    >>Nearest flight point: |cRXP_PICK_Everlook, Winterspring|r
     >>Craft 15x Thorium Tube (90 Thorium Bar) — alt if you have the world-drop schematic: 14x Thorium Shells
     .use 16047
     .skill engineering,300 >>Level Engineering to 300
@@ -1052,6 +1111,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,36.5,30.4
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Balai Lok'Wein|r in Brackenwall Village, Dustwallow Marsh (or buy all three on the AH) and read |cRXP_LOOT_Expert First Aid - Under Wraps|r (requires First Aid 125)
     .buy 16084,1 >>Buy Expert First Aid - Under Wraps
     .buy 16112,1 >>Buy Manual: Heavy Silk Bandage
@@ -1065,6 +1125,7 @@ step
     #label travel1
     .goto Dustwallow Marsh,36.5,30.4
     >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Craft Expert First Aid bandages:
     *150-180: 47x Silk Bandage (47 Silk Cloth)
     *180-210: Use Manual: Heavy Silk Bandage (16112) and craft 47x Heavy Silk Bandage (94 Silk Cloth)
@@ -1081,6 +1142,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Arathi Highlands,73.4,36.9
+    >>Nearest flight point: |cRXP_PICK_Hammerfall, Arathi Highlands|r
     >>Bring ~90 Mageweave Cloth and ~70 Runecloth to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall, Arathi Highlands (requires level 35 and First Aid 225)
     *Put the Triage Bandages on your action bar, press CTRL+V for health bars, heal critically injured patients first, save 15, and turn in immediately
     .accept 6622 >>Accept Triage
@@ -1158,6 +1220,7 @@ step
     #label travel1
     .goto Stranglethorn Vale,27.4,77.2
     >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy/read |cRXP_LOOT_Expert Fishing - The Bass and You|r (requires level 20 and Fishing 125), and buy plenty of |cRXP_LOOT_Bright Baubles|r
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .buy 6532,10 >>Buy Bright Baubles
@@ -1175,6 +1238,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,46.0,45.0
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Apply |cRXP_LOOT_Bright Baubles|r and fish in Dustwallow Marsh until Fishing reaches 225
     .use 6532
     .skill fishing,225 >>Level Fishing to 225 in Dustwallow Marsh
@@ -1194,6 +1258,7 @@ step
 step
     #label travel3
     .goto Stranglethorn Vale,26.0,55.0
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Catch |cRXP_LOOT_Savage Coast Blue Sailfin|r along the west coast of Stranglethorn Vale
     .collect 16969,1,6607,1 >>Catch Savage Coast Blue Sailfin
 step
@@ -1207,6 +1272,7 @@ step
 step
     #label travel4
     .goto Desolace,24.0,71.0
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Catch |cRXP_LOOT_Sar'theris Striker|r along the coast at Shadowprey Village in Desolace
     .collect 16968,1,6607,1 >>Catch Sar'theris Striker
 step
@@ -1219,6 +1285,7 @@ step
 step
     #label travel5
     .goto Swamp of Sorrows,90.4,73.5
+    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
     >>Catch |cRXP_LOOT_Misty Reed Mahi Mahi|r along the east coast of Swamp of Sorrows (Misty Reed Strand)
     .collect 16970,1,6607,1 >>Catch Misty Reed Mahi Mahi
 step
@@ -1231,12 +1298,14 @@ step
     +I'm in Kalimdor
 step
     .goto Feralas,62.8,51.5
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Use |cRXP_LOOT_Bright Baubles|r and catch |cRXP_LOOT_Feralas Ahi|r in the Verdantis River, Feralas (west of the main road bridge)
     .use 6532
     .collect 16967,1,6607,1 >>Catch Feralas Ahi
 step
     #label travel6
     .goto Dustwallow Marsh,58.5,59.9
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Return to |cRXP_FRIENDLY_Nat Pagle|r in Dustwallow Marsh
     .turnin 6607 >>Turn in Nat Pagle, Angler Extreme (unlocks Artisan Fishing, cap 300)
     .target Nat Pagle
@@ -1302,6 +1371,7 @@ step
 step
     #label travel1
     .goto Silverpine Forest,46.0,68.0
+    >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
     >>Gather Mageroyal, Briarthorn, and Stranglekelp (85+) in southern Silverpine Forest until Herbalism reaches 115
     .skill herbalism,115 >>Level Herbalism to 115 in Silverpine Forest
 step
@@ -1361,6 +1431,7 @@ step
 step
     #label travel3
     .goto The Hinterlands,48.0,52.0
+    >>Nearest flight point: |cRXP_PICK_Revantusk Village, The Hinterlands|r
     >>Gather Sungrass, Purple Lotus, Ghost Mushroom (245+, inside caves), and Golden Sansam in The Hinterlands until Herbalism reaches 270
     .skill herbalism,270 >>Level Herbalism to 270 in The Hinterlands
 step
@@ -1374,6 +1445,7 @@ step
 step
     #label travel4
     .goto Felwood,48.0,52.0
+    >>Nearest flight point: |cRXP_PICK_Bloodvenom Post, Felwood|r
     >>Gather Sungrass, Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, and Plaguebloom in Felwood until Herbalism reaches 300
     .skill herbalism,300 >>Level Herbalism to 300 in Felwood
 ]])
@@ -1446,6 +1518,7 @@ step
     +I'm in Kalimdor
 step
     .goto Thunder Bluff,41.8,42.6
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Una|r in Thunder Bluff (requires level 20, 50s)
     *Shopping list (150-225): 292 Heavy Leather, 10 Iron Buckle, 390 Thick Leather, 50 Fine Thread, 134 Silken Thread
     .maxskill leatherworking,225 >>Learn Expert Leatherworking
@@ -1454,6 +1527,7 @@ step
 step
     .goto Thunder Bluff,41.8,42.6
     >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Craft Expert Leatherworking recipes:
     *150-165: 15x Barbaric Shoulders (120 Heavy Leather, 15 Cured Heavy Hide, 30 Fine Thread) — alt without hides: Pattern: Barbaric Leggings from Jandia in Thousand Needles
     *165-175: 10x Guardian Gloves (40 Heavy Leather, 10 Cured Heavy Hide, 10 Silken Thread)
@@ -1462,6 +1536,7 @@ step
     .skill leatherworking,205 >>Level Leatherworking to 205
 step
     .goto Feralas,74.4,42.9
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Hahrana Ironhide|r in Camp Mojache, Feralas (requires level 35, 5g)
     *Shopping list (225-265): 224 Thick Leather, 64 Silken Thread, 288 Rugged Leather, 36 Black Dye, 36 Rune Thread
     .maxskill leatherworking,300 >>Learn Artisan Leatherworking
@@ -1480,6 +1555,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Tirisfal Glades,83.2,69.6
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Werg Thickblade|r at The Bulwark in Tirisfal Glades and buy |cRXP_LOOT_Pattern: Wicked Leather Gauntlets|r (BoP)
     .buy 15725,1 >>Buy Pattern: Wicked Leather Gauntlets
     +Buy (or already know) Pattern: Wicked Leather Gauntlets
@@ -1488,12 +1564,14 @@ step
 step
     .goto Tirisfal Glades,83.2,69.6
     >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Craft 36x Wicked Leather Gauntlets (288 Rugged Leather, 36 Black Dye, 36 Rune Thread) from 235 to 265
     *Alt if you have the pattern: Blue Suede Shoes, Wicked Leather Headband (255-265), or Charged Scorpid Bracers (255-265)
     .use 15725
     .skill leatherworking,265 >>Level Leatherworking to 265
 step
     .goto Eastern Plaguelands,81.5,59.8
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Jase Farlane|r at Light's Hope Chapel in Eastern Plaguelands and buy |cRXP_LOOT_Pattern: Runic Leather Headband|r (BoP)
     .buy 15756,1 >>Buy Pattern: Runic Leather Headband
     +Buy (or already know) Pattern: Runic Leather Headband
@@ -1503,6 +1581,7 @@ step
     #label travel2
     .goto Eastern Plaguelands,81.5,59.8
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Craft 49x Runic Leather Headband (686 Rugged Leather, 490 Runecloth, 49 Rune Thread) from 265 to 300
     *Cheaper AH pattern alternatives: Tooled Leather Bracers (270-300), Blue Suede Bracers (275-300), Blue Suede Shoulders (265-290), Wicked Leather Belt (295-300)
     .use 15756
@@ -1531,12 +1610,14 @@ step
 step
     .goto The Barrens,65.0,45.5
     >>Start in: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Board the ship near Ratchet in The Barrens and pick the |cRXP_LOOT_Buccaneer's Strongboxes|r inside until Lockpicking reaches 100 (requires character level 20)
     *|cRXP_WARN_Do NOT open The Jewel of the Southsea|r at the bottom of the ship at low level — it spawns a hostile mob
     .skill lockpicking,100 >>Level Lockpicking to 100 at the ship near Ratchet
 step
     #label travel1
     .goto Ashenvale,12.5,26.0
+    >>Nearest flight point: |cRXP_PICK_Zoram'gar Outpost, Ashenvale|r
     >>Pick |cRXP_LOOT_Waterlogged Footlockers|r along the shore of Zoram Strand in Ashenvale until Lockpicking reaches 150 (requires character level 30)
     *At 110+ you can also open the underwater Waterlogged Footlockers
     .skill lockpicking,150 >>Level Lockpicking to 150 at Zoram Strand
@@ -1550,6 +1631,7 @@ step
 step
     #label travel2
     .goto Badlands,42.0,28.0
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Go to Angor Fortress in Badlands: pick |cRXP_LOOT_Battered Footlockers|r upstairs (150-175), then |cRXP_LOOT_Dented Footlockers|r downstairs (175-225; requires character level 45)
     .skill lockpicking,225 >>Level Lockpicking to 225 at Angor Fortress
 step
@@ -1700,6 +1782,7 @@ step
 step
     .goto Durotar,44.0,62.0
     >>Start in: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Skin Mottled Boars in the Valley of Trials, Durotar (or any starting zone beasts — in Forever, starting-area mobs give skillups all the way to 75)
     .mob Mottled Boar
     .skill skinning,75 >>Level Skinning to 75
@@ -1715,6 +1798,7 @@ step
     .skill skinning,125,1
 step
     .goto The Barrens,58.0,54.0
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Kill and skin Sunscale Scytheclaws, Zhevra Chargers, and Ornery Plainstriders west of Northwatch Hold in The Barrens until Skinning reaches 125 (then train Expert Skinning)
     .mob Sunscale Scytheclaw
     .mob Zhevra Charger
@@ -1732,6 +1816,7 @@ step
     #label travel1
     .goto The Barrens,58.0,54.0
     >>Next stop: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Finish skinning around the raptor camp west of Northwatch Hold until Skinning reaches 150
     .skill skinning,150 >>Level Skinning to 150 in The Barrens
 step
@@ -1743,6 +1828,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Hillsbrad Foothills,45.0,32.0
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>In Hillsbrad Foothills outside Foothill Caverns, kill and skin Vicious Gray Bears and Starving Mountain Lions until Skinning reaches 160 (or go to Duskwood Rotting Orchard)
     .mob Vicious Gray Bear
     .mob Starving Mountain Lion
@@ -1771,6 +1857,7 @@ step
     .target Thuwd
 step
     .goto Feralas,55.0,56.0
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Ride to the yeti cave at Feral Scar Vale in southern Feralas and kill/skin Feral Scar Yetis, Enraged Feral Scars, and (at 230+) Hulking Feral Scars until Skinning reaches 280
     .mob Feral Scar Yeti
     .mob Enraged Feral Scar
@@ -1779,6 +1866,7 @@ step
 step
     #label travel3
     .goto Un'Goro Crater,32.0,45.0
+    >>Nearest flight point: |cRXP_PICK_Marshal's Refuge, Un'Goro Crater|r
     >>Fly to Marshal's Refuge and kill/skin Diemetradons, Pterrordaxes, Elder Diemetradons, and Frenzied Pterrordaxes in western Un'Goro Crater until Skinning reaches 300
     .mob Diemetradon
     .mob Pterrordax
@@ -1852,6 +1940,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Undercity,70.2,29.8
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Josef Gregorian|r in Undercity (requires level 20, 50s)
     *Shopping list (150-225): 592 Silk Cloth, 605 Mageweave Cloth, 115 Runecloth, 42 Fine Thread, 74 Red Dye, 98 Silken Thread
     .maxskill tailoring,225 >>Learn Expert Tailoring
@@ -1860,6 +1949,7 @@ step
 step
     .goto Undercity,70.2,29.8
     >>Next stop: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Craft Expert Tailoring recipes:
     *140-150: 23x Bolt of Mageweave (115 Mageweave Cloth) — keep all (144 total needed by 225)
     *150-171: 21x Crimson Silk Vest (84 Bolt of Silk Cloth, 42 Red Dye, 42 Fine Thread)
@@ -1868,6 +1958,7 @@ step
     .skill tailoring,200 >>Level Tailoring to 200
 step
     .goto Hillsbrad Foothills,63.7,20.8
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Daryl Stack|r in Tarren Mill, Hillsbrad Foothills (requires level 35, 5g)
     *Vendor materials (200-300): 44 Heavy Silken Thread, 34 Red Dye, 132 Rune Thread
     .maxskill tailoring,300 >>Learn Artisan Tailoring
@@ -1891,6 +1982,7 @@ step
     +I'm in Kalimdor
 step
     .goto Winterspring,61.2,37.2
+    >>Nearest flight point: |cRXP_PICK_Everlook, Winterspring|r
     >>Talk to |cRXP_FRIENDLY_Qia|r inside the bank building in Everlook, Winterspring and buy |cRXP_LOOT_Pattern: Runecloth Gloves|r (BoP)
     .buy 14481,1 >>Buy Pattern: Runecloth Gloves
     +Buy (or already know) Pattern: Runecloth Gloves
@@ -1899,6 +1991,7 @@ step
 step
     .goto Winterspring,61.2,37.2
     >>Next stop: |cRXP_PICK_Winterspring|r
+    >>Nearest flight point: |cRXP_PICK_Everlook, Winterspring|r
     >>Craft 11x Runecloth Gloves (44 Bolt of Runecloth, 44 Rugged Leather, 11 Rune Thread) from 240 to 250
     .use 14481
     .skill tailoring,250 >>Level Tailoring to 250
@@ -1941,6 +2034,7 @@ step
 step
     .goto Durotar,53.2,81.6
     >>Start in: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Lau'Tiki|r on the coast south of Sen'jin Village
     .maxskill fishing,75 >>Learn Apprentice Fishing from Lau'Tiki
     .target Lau'Tiki
@@ -1948,6 +2042,7 @@ step
 step
     .goto Durotar,56.1,73.4
     >>Start in: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Zansoa|r in Sen'jin Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1961,6 +2056,7 @@ step
 step
     .goto Durotar,53.2,81.6
     >>Start in: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish on the coast next to |cRXP_FRIENDLY_Lau'Tiki|r until Fishing reaches 75
     *You will catch about 70 Raw Slitherskin Mackerel — keep all fish for Cooking
     .use 6529
@@ -1997,6 +2093,7 @@ step
 step
     .goto Mulgore,44.2,63.8
     >>Start in: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Uthan Stillwater|r at Stonebull Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Uthan Stillwater
     .target Uthan Stillwater
@@ -2004,6 +2101,7 @@ step
 step
     .goto Mulgore,46.7,59.1
     >>Start in: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Harn Longcast|r in Bloodhoof Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2018,6 +2116,7 @@ step
 step
     .goto Mulgore,44.6,60.6
     >>Start in: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Stonebull Lake until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all fish for Cooking
     .use 6529
@@ -2053,6 +2152,7 @@ step
 step
     .goto Tirisfal Glades,67.2,51.0
     >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Clyde Kellen|r at Brightwater Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Clyde Kellen
     .target Clyde Kellen
@@ -2060,6 +2160,7 @@ step
 step
     .goto Tirisfal Glades,65.9,59.6
     >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Martine Tramblay|r at Death's Watch Waystation, south-east of Brill
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2073,6 +2174,7 @@ step
 step
     .goto Tirisfal Glades,67.2,51.0
     >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Brightwater Lake until Fishing reaches 75
     *You will catch about 30 Raw Brilliant Smallfish and 20 Raw Longjaw Mud Snapper, plus some Sickly Looking Fish and junk — keep your cooking fish
     .use 6529
@@ -2162,6 +2264,7 @@ step
 step
     .goto The Barrens,46.36,73.90
     >>Start in: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Camp Taurajo, The Barrens|r
     >>|cRXP_WARN_You need level 14 for every quest of this chain|r
     *There is nothing to kill, but it crosses both continents, and Stranglethorn Vale, Duskwood and Arathi Highlands are for levels 20 to 45: stay on the roads
     .xp 14
@@ -2179,6 +2282,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Westfall,37.41,50.70
+    >>Nearest flight point: |cRXP_PICK_Grom'gol, Stranglethorn Vale|r
     >>Travel to Westfall. Click the |cRXP_PICK_Burned-Out Remains|r at the Alexston Farmstead, or the plank beside them
     *Way there: zeppelin from Orgrimmar to Grom'gol, then the road north through Stranglethorn Vale and Duskwood
     *Westfall is an Alliance zone: keep away from Sentinel Hill
@@ -2198,6 +2302,7 @@ step
     +I'm in Kalimdor
 step
     .goto Stonetalon Mountains,40.75,52.57
+    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Travel to Stonetalon Mountains. Click the |cRXP_PICK_Pocket Litter|r at the abandoned camp past Sun Rock Retreat
     *Way there: your hearthstone if it is set in Kalimdor, or the zeppelin from Grom'gol back to Orgrimmar
     .turnin 79192 >>Turn in Stepping Stones
@@ -2217,6 +2322,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Loch Modan,49.45,12.86
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Travel to Loch Modan. Click the |cRXP_PICK_Carved Figurine|r on the Stonewrought Dam
     *Way there: zeppelin from Orgrimmar to Undercity, then the road through Silverpine Forest, Hillsbrad Foothills, Arathi Highlands and Wetlands
     .turnin 79974 >>Turn in Wet Job
@@ -2224,6 +2330,7 @@ step
 step
     .goto Arathi Highlands,22.48,24.14
     >>Next stop: |cRXP_PICK_Arathi Highlands|r
+    >>Nearest flight point: |cRXP_PICK_Hammerfall, Arathi Highlands|r
     >>Go north through Wetlands and over the Thandol Span. Click the |cRXP_PICK_Messenger Bag|r at Thoradin's Wall, on the border with Hillsbrad Foothills
     .turnin 79975 >>Turn in Eagle's Fist
     .accept 79976 >>Accept This Must Be The Place
@@ -2335,6 +2442,7 @@ step
 step
     .goto Stranglethorn Vale,27.4,77.2
     >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy |cRXP_LOOT_Expert Fishing - The Bass and You|r, and read it (requires level 20 and Fishing 125)
     *Check the Auction House before you leave for |cRXP_LOOT_Expert Fishing - The Bass and You|r (vendor 1g), |cRXP_LOOT_Recipe: Mithril Head Trout|r (vendor 22s), and |cRXP_LOOT_Recipe: Filet of Redgill|r (vendor 1g 60s). If you buy all three there, skip Booty Bay and go straight to Stonetalon Mountains.
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
@@ -2346,6 +2454,7 @@ step
     #label travel1
     .goto Stranglethorn Vale,28.2,74.3
     >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Kelsey Yance|r in Booty Bay
     .buy 17062,1 >>Buy Recipe: Mithril Head Trout
     .buy 13941,1 >>Buy Recipe: Filet of Redgill
@@ -2362,6 +2471,7 @@ step
     +I'm in Kalimdor
 step
     .goto Stonetalon Mountains,49.7,51.2
+    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Travel/fly to Sun Rock Retreat in Stonetalon Mountains and talk to |cRXP_FRIENDLY_Kulwia|r
     *Buy 7 Nightcrawlers: you need 2 until Fishing 150, and keep the other 5 for Dustwallow Marsh
     .buy 6530,7 >>Buy 7 Nightcrawlers
@@ -2371,12 +2481,14 @@ step
 step
     .goto Stonetalon Mountains,48.5,57.5
     >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Attach a |cRXP_LOOT_Nightcrawler|r and fish in the open water at Sun Rock Retreat until Fishing reaches 205
     *You will catch about 95 Raw Longjaw Mud Snapper and 145 Raw Bristle Whisker Catfish
     .use 6530
     .skill fishing,205 >>Level Fishing to 205 in Stonetalon Mountains
 step
     .goto Desolace,26.2,69.8
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Fly to Shadowprey Village in Desolace and talk to |cRXP_FRIENDLY_Wulan|r (top floor of the eastern-most building)
     .buy 16072,1 >>Buy Expert Cookbook
     +Buy (or already know) Expert Cookbook
@@ -2385,6 +2497,7 @@ step
 step
     .goto Desolace,24.1,68.2
     >>Next stop: |cRXP_PICK_Desolace|r
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Talk to |cRXP_FRIENDLY_Innkeeper Sikewa|r in Shadowprey Village and buy 20 |cRXP_LOOT_Alterac Swiss|r for the Artisan Cooking quest later
     .buy 8932,20 >>Buy 20 Alterac Swiss
     .collect 8932,20 >>Buy 20 Alterac Swiss from Innkeeper Sikewa
@@ -2393,6 +2506,7 @@ step
 step
     .goto Desolace,24.1,68.2
     >>Next stop: |cRXP_PICK_Desolace|r
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Cook any remaining |cRXP_LOOT_Raw Longjaw Mud Snapper|r until Cooking reaches 125, then read |cRXP_LOOT_Expert Cookbook|r immediately so you don't cap at 150
     .use 16072
     .maxskill cooking,225 >>Read Expert Cookbook at Cooking 125 (cap 225)
@@ -2410,6 +2524,7 @@ step
 step
     .goto The Barrens,62.6,38.0
     >>Next stop: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>If you have no |cRXP_LOOT_Nightcrawlers|r left, buy 5 from |cRXP_FRIENDLY_Kilxx|r in Ratchet
     .buy 6530,5 >>Buy 5 Nightcrawlers
     .collect 6530,5 >>Have 5 Nightcrawlers for Dustwallow Marsh
@@ -2417,6 +2532,7 @@ step
     .skill fishing,225,1
 step
     .goto Dustwallow Marsh,46.0,45.0
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Attach a |cRXP_LOOT_Nightcrawler|r and fish anywhere in the Dustwallow Marsh swamp until Fishing reaches 225
     *|cRXP_WARN_Do NOT fish in the ocean|r — stay in the inland swamp waters, and keep a Nightcrawler active so fish don't get away
     .use 6530
@@ -2437,6 +2553,7 @@ step
 step
     #label travel3
     .goto Stranglethorn Vale,26.0,55.0
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Fish along the west coast of Stranglethorn Vale (Savage Coast or Southern Savage Coast) for |cRXP_LOOT_Savage Coast Blue Sailfin|r
     *If you only catch Raw Mithril Head Trout and Raw Bristle Whisker Catfish, move to another spot along the coast (especially away from Grom'gol)
     .collect 16969,1,6607,1 >>Catch Savage Coast Blue Sailfin
@@ -2451,6 +2568,7 @@ step
 step
     #label travel4
     .goto Desolace,24.0,71.0
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Fish along the coast at Shadowprey Village in Desolace for |cRXP_LOOT_Sar'theris Striker|r
     *If you only catch Raw Mithril Head Trout and Raw Bristle Whisker Catfish, move to another spot along the coast
     .collect 16968,1,6607,1 >>Catch Sar'theris Striker
@@ -2464,6 +2582,7 @@ step
 step
     #label travel5
     .goto Swamp of Sorrows,90.4,73.5
+    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
     >>Fish along the east coast of Swamp of Sorrows (Misty Reed Strand) for |cRXP_LOOT_Misty Reed Mahi Mahi|r
     *The small islands just off the coast keep you away from murlocs, just verify your subzone still says Misty Reed Strand
     .collect 16970,1,6607,1 >>Catch Misty Reed Mahi Mahi
@@ -2478,6 +2597,7 @@ step
 step
     .goto Feralas,75.4,44.3
     >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>If you didn't save an |cRXP_LOOT_Aquadynamic Fish Attractor|r, buy |cRXP_LOOT_Bright Baubles|r from |cRXP_FRIENDLY_Sheendra Tallgrass|r in Camp Mojache before fishing in Verdantis River
     .buy 6532,2 >>Buy Bright Baubles
     .goto Feralas,62.8,51.5
@@ -2488,6 +2608,7 @@ step
     .target Sheendra Tallgrass
 step
     .goto Dustwallow Marsh,58.5,59.9
+    >>Nearest flight point: |cRXP_PICK_Brackenwall Village, Dustwallow Marsh|r
     >>Return to |cRXP_FRIENDLY_Nat Pagle|r in Dustwallow Marsh
     .turnin 6607 >>Turn in Nat Pagle, Angler Extreme (unlocks Artisan Fishing, cap 300)
     .target Nat Pagle
@@ -2516,6 +2637,7 @@ step
 
 step
     .goto Tanaris,52.6,28.0
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Fly to Gadgetzan in Tanaris and talk to |cRXP_FRIENDLY_Dirge Quikcleave|r inside the inn (requires level 35 and Cooking 225)
     *If you are high level, enable low-level quest tracking to see his exclamation mark
     .accept 6610 >>Accept Clamlette Surprise
@@ -2545,6 +2667,7 @@ step
 
 step
     .goto Feralas,75.4,44.3
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Fly to Camp Mojache in Feralas and talk to |cRXP_FRIENDLY_Sheendra Tallgrass|r
     .buy 6532,12 >>Buy 12 Bright Baubles
     .collect 6532,12 >>Buy 12 Bright Baubles from Sheendra Tallgrass
@@ -2552,6 +2675,7 @@ step
     .skill fishing,300,1
 step
     .goto Feralas,62.8,51.5
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Attach |cRXP_LOOT_Bright Baubles|r (reapply every 10 minutes) and fish in the Verdantis River / lakes in Feralas until Fishing reaches 300
     *|cRXP_WARN_Any lake or river in Feralas works EXCEPT Jademir Lake|r
     .use 6532

@@ -36,7 +36,7 @@ def render_faction_lua(faction: str, folder: str) -> str:
             raise ValueError(f"{path} contains ']]', which breaks Lua long-bracket strings")
         lines.append(f"-- Source: guides/{folder}/{path.name}")
         lines.append("RXPGuides.RegisterGuide([[")
-        lines.append(add_travel(name_zones(body), faction))
+        lines.append(add_travel(name_zones(body, faction), faction))
         lines.append("]])")
         lines.append("")
     return "\n".join(lines)

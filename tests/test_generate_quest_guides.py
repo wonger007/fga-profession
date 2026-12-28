@@ -775,10 +775,12 @@ class Travel(unittest.TestCase):
         """Its arrow goes first: across the sea it would hide the arrow of the next step."""
         for path in gen.GUIDES_DIR.glob("**/*.txt"):
             steps = re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8"))[1:]
-            for step, after in zip(steps, steps[1:]):
-                if "#completewith next" in step:
-                    here, there = ({travel.CONTINENT_OF.get(z, z) for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", s)} for s in (step, after))
-                    self.assertLessEqual(here, there, (path, step))
+            sides = [{travel.CONTINENT_OF.get(z, z) for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", s)} for s in steps]
+            for n, step in enumerate(steps):
+                if m := re.search(r"#completewith (\S+)", step):
+                    last = n + 1 if m[1] == "next" else next(k for k, s in enumerate(steps) if re.search(rf"#label {re.escape(m[1])}\s", s))
+                    for there in sides[n + 1:last + 1]:
+                        self.assertEqual(sides[n], there or sides[n], (path, step))
 
     def test_a_step_beside_the_next_one_stays_before_it(self):
         beside = "\nstep\n    #completewith next\n    .goto The Barrens,63,38,30\n    +Take the boat\n"
@@ -788,7 +790,7 @@ class Travel(unittest.TestCase):
 
     def stops(self, body):
         """Per step, the zone named in it."""
-        steps = travel.name_zones(body).split("\nstep")[1:]
+        steps = travel.name_zones(body, "Alliance").split("\nstep")[1:]
         return [(re.findall(r">>(?:Start in|Next stop): \|cRXP_PICK_(.*)\|r", step) or [None])[0] for step in steps]
 
     def test_names_the_zone_in_the_first_step_and_when_it_changes(self):
@@ -814,7 +816,37 @@ class Travel(unittest.TestCase):
 
     def test_a_guide_for_one_class_starts_once(self):
         body = "<< Alliance Rogue\n#name Test\n" + "".join(f"\nstep << Rogue\n    .goto {z},50,50\n    +Done" for z in ("Westfall", "Westfall", "Duskwood"))
-        self.assertEqual(["Start in", "Next stop"], re.findall(r">>(Start in|Next stop)", travel.name_zones(body)))
+        self.assertEqual(["Start in", "Next stop"], re.findall(r">>(Start in|Next stop)", travel.name_zones(body, "Alliance")))
+
+    def test_a_guide_for_two_classes_counts_only_steps_for_both(self):
+        intro = "<< Alliance Rogue/Alliance Warlock\n#name Test\n"
+        self.assertEqual([True, False, False, True], [travel.for_all_readers(f"step{tag}\n", intro)
+                                                      for tag in ("", " << Rogue", " << Warlock", " << Rogue/Warlock")])
+
+    def test_names_the_flight_point_with_its_zone(self):
+        def points(faction, *zones):
+            return re.findall(r">>Nearest flight point: \|cRXP_PICK_(.*)\|r", travel.name_zones(self.guide(*zones), faction))
+        self.assertEqual(["Sentinel Hill, Westfall", "Darkshire, Duskwood"], points("Alliance", "Westfall", "Westfall", "Duskwood"))
+        self.assertEqual(["Orgrimmar", "Camp Mojache, Feralas", "Tarren Mill, Hillsbrad Foothills"],
+                         points("Horde", "Orgrimmar", "Feralas", "Alterac Mountains"))
+        self.assertEqual(["Rog'mar, Riverglades"], points("Horde", "2548", "2521"))  # none known on Zephras Isle
+        named = self.guide("Westfall") + "\nstep\n    .goto Duskwood,50,50\n    >>Go to Duskwood\n    +Done"
+        self.assertIn("50,50\n    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r\n    >>Go to", travel.name_zones(named, "Alliance"))
+
+    def test_the_nearest_flight_point_of_a_zone(self):
+        self.assertEqual("Camp Taurajo, The Barrens", travel.flight_point("Horde", "The Barrens", 44, 62))
+        self.assertEqual("Freewind Post, Thousand Needles", travel.flight_point("Horde", "The Barrens", 42.9, 90.2))
+        self.assertEqual("Darkshire, Duskwood", travel.flight_point("Alliance", "Stranglethorn Vale", 38, 3))
+
+    def test_knows_a_flight_point_for_every_zone_on_the_guides_way(self):
+        for faction in ("Horde", "Alliance"):
+            known = {place for place, *_ in travel.FLIGHT_POINTS[faction]}
+            for zone, places in (*travel.FLY_TO[faction].items(), *travel.ALSO_NEAR[faction].items()):
+                self.assertLessEqual(set(places), known, zone)
+                self.assertEqual({travel.CONTINENT_OF[zone]}, {travel.CONTINENT_OF[z] for p, z, *_ in travel.FLIGHT_POINTS[faction] if p in places})
+            used = {z for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt")
+                    for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", path.read_text(encoding="utf-8"))}
+            self.assertLessEqual({z for z in used if not travel.flight_point(faction, z, 50, 50)}, {"2521", "2524", "2652"}, faction)
 
     def test_a_first_step_without_a_place_names_the_first_zone(self):
         self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))
@@ -830,10 +862,10 @@ class Travel(unittest.TestCase):
         for faction in ("Horde", "Alliance"):
             for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt"):
                 body = path.read_text(encoding="utf-8").strip()
-                out = travel.add_travel(travel.name_zones(body), faction)
+                out = travel.add_travel(travel.name_zones(body, faction), faction)
                 left = re.sub(r"(?m)^step[^\n]*\n    #completewith travel\d+\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next steps are in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
                 left = re.sub(r"(?m)^    #label travel\d+\n", "", left)
-                left = re.sub(r"(?m)^    >>(?:Start in|Next stop): [^\n]*\n", "", left)
+                left = re.sub(r"(?m)^    >>(?:Start in|Next stop|Nearest flight point): [^\n]*\n", "", left)
                 self.assertEqual(body, left, path)
 
 
