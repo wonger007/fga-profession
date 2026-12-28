@@ -440,6 +440,8 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
+    >>It is the glowing rune on the floor of Baron Rivendare's room
     >>Click |cRXP_PICK_Menethil's Gift|r
     .turnin 5463 >>Turn in Menethil's Gift
     .accept 5464 >>Accept Menethil's Gift (level 57)

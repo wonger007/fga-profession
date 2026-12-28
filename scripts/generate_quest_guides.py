@@ -2280,7 +2280,7 @@ class Writer:
             if source and verb in ("use", "extra", "event", "cast", "talk", "unpack") or tool:
                 use.append(source)
             if verb == "note":
-                extra.append("+Done, going there now")
+                extra.append("+Done, going there now" if q in CANT_WAIT else "+Done")
             elif verb == "log":
                 extra.append(f"+{title}: done")
             elif goal["mixed"] and q in self.g.partial:
@@ -2303,8 +2303,10 @@ class Writer:
             for line in dict.fromkeys(self.how(first.dungeon, known)):
                 if line.startswith(".use "):
                     use.append(int(line[5:]))
-                else:
+                elif line not in self.told:
                     lines.append(line)
+                    if any(more.startswith("+") for more in extra) and not self.tags(first.quest):  # a step without a box is skipped without its quest
+                        self.told.add(line)
         lines += [f">>{text}" for text in texts]
         here = [n for n in group if n in self.before_portal]
         for also_inside in (False, True):

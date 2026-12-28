@@ -7628,6 +7628,8 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
+    >>It is the glowing rune on the floor of Baron Rivendare's room
     >>Click |cRXP_PICK_Menethil's Gift|r
     .turnin 5463 >>Turn in Menethil's Gift
     .accept 5464 >>Accept Menethil's Gift (level 57)
@@ -8209,25 +8211,22 @@ step
     >>|cRXP_WARN_Still inside Stratholme|r
     >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle (Aurius' Reckoning)
-    +Done, going there now
+    +Done
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -98979,3
     .mob Baron Rivendare
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -98981,3
     .mob Baron Rivendare
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -99004,3
     .mob Baron Rivendare
@@ -8241,6 +8240,7 @@ step
     #label inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>It is the glowing rune on the floor of Baron Rivendare's room
     >>Click |cRXP_PICK_Menethil's Gift|r
     .turnin 5463 >>Turn in Menethil's Gift
 step

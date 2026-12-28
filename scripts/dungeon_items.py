@@ -157,6 +157,7 @@ HOW = {
     "Stratholme": {
         "Ramstein the Gorger": (GATE, 0),
         "Baron Rivendare": (GATE, 0),
+        "Menethil's Gift": (GATE, 0),
     },
     "Dire Maul": {
         "Immol'thar": ("Kill the guardians of all five pylons first: that takes down the force field around him", 0),
@@ -167,8 +168,11 @@ HOW = {
     "Maraudon": {"Celebras the Redeemed": (f"Kill {enemy('Celebras the Cursed')} first: he turns into Celebras the Redeemed", 0)},
 }
 
-# How to meet somebody outside.
-MEET = {"Franclorn Forgewright": "He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body"}
+# How to find somebody or something.
+MEET = {
+    "Menethil's Gift": "It is the glowing rune on the floor of Baron Rivendare's room",
+    "Franclorn Forgewright": "He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body",
+}
 
 # What the reward of a quest opens.
 OPENS = {

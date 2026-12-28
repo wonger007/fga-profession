@@ -840,6 +840,18 @@ class DungeonItems(unittest.TestCase):
             self.in_order(self.quests_guide(faction, "Stratholme"), ".accept 5122 ", ".complete -5122,1", ".itemcount 12382,<1", ".turnin 5122 ",
                           "Aurius helps you", ".turnin 5125 ")
 
+    def test_the_gate_to_the_baron_is_told_once_to_who_has_seen_it(self):
+        for faction in ("horde", "alliance"):
+            step = lambda name, mark: next(s for s in re.split(r"(?m)^(?=step\b)", self.quests_guide(faction, name)) if mark in s)
+            gift = step("Scholomance", ".turnin 5463 ")
+            self.assertIn(dungeon_items.GATE, gift)
+            self.assertIn("floor of Baron Rivendare's room", gift)
+            aurius = step("Stratholme", "Aurius helps you")
+            self.assertIn(dungeon_items.GATE, aurius)
+            self.assertRegex(aurius, r"(?m)^    \+Done$")
+            out = self.quests_guide(faction, "Stratholme")
+            self.assertNotIn(dungeon_items.GATE, out[out.index("Aurius helps you"):out.index(".turnin 5463 ")])
+
     def test_what_a_ritual_or_a_machine_takes_is_told(self):
         for faction in ("horde", "alliance"):
             self.in_order(self.quests_guide(faction, "Dire_Maul"), ".accept 7631 ", ".collect 18663,1", ".complete -7631,1", ".turnin 7631 ", ".accept 5518 ")
