@@ -36,6 +36,7 @@ step
 step
     .goto Westfall,34.67,18.42
     >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
+    >>|cRXP_WARN_Optional|r: |cRXP_LOOT_Captain Sander's Treasure Map|r may drop here. Its quest, Captain Sander's Hidden Treasure, is not needed for The Deadmines
     .complete 92744,1
     .mob Murloc Netter
     .mob Murloc Minor Oracle

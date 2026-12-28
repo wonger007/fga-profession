@@ -164,6 +164,8 @@ INSIDE_FIRST = {
     4866: (1583, "Mother Smolderweb", "Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts"),
     5125: (2017, "Baron Rivendare", "Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle"),
 }
+# Items that start a quest of no use to the dungeon, but drop from what its guide has the player kill: item -> quest.
+OPTIONAL_DROPS = {1357: 136}
 CANT_WAIT = {4866}  # what follows is outside, and against the clock
 # Objectives that begin the moment the quest is accepted, told by their text or listed here: Pyrewood Ambush, Tooga's
 # Quest, Protect Kanati Greycloud, In Dreams.
@@ -1719,6 +1721,7 @@ def coloured(names: list[str], colour: str, joiner: str = " or ") -> str:
 
 class Writer:
     def __init__(self, guide: Guide, order: list[int]):
+        self.warned: set[int] = set()  # the items said to be optional
         self.g, self.w = guide, guide.w
         self.steps: list[list[str]] = []
         self.nodes = [guide.nodes[i] for i in order]
@@ -2308,6 +2311,7 @@ class Writer:
                     if any(more.startswith("+") for more in extra) and not self.tags(first.quest):  # a step without a box is skipped without its quest
                         self.told.add(line)
         lines += [f">>{text}" for text in texts]
+        lines += self.optional_drops(mobs)
         here = [n for n in group if n in self.before_portal]
         for also_inside in (False, True):
             titles = dict.fromkeys(self.name(n.quest) for n in here if self.before_portal[n] == also_inside)
@@ -2330,6 +2334,19 @@ class Writer:
         if first.quest in self.g.outside:
             lines.append(f".isOnQuest {first.quest}")
         self.step([n.quest for n in group], lines)
+
+    def optional_drops(self, mobs: list[str]) -> list[str]:
+        """In a dungeon's guide: which quest that may start here is not needed."""
+        lines = []
+        for item, q in OPTIONAL_DROPS.items() if self.g.dungeon else ():
+            row = self.w.items.get(item) or {}
+            if q not in self.g.quests and set(mobs) & {clean(self.w.npcs[n]["name"]) for n in ids(row.get("npcDrops")) if n in self.w.npcs}:
+                line = (f">>|cRXP_WARN_Optional|r: |cRXP_LOOT_{clean(row['name'])}|r may drop here. Its quest, "
+                        f"{clean(self.w.quests[q]['name'])}, is not needed for {DUNGEONS[self.g.dungeon][0]}")
+                if item not in self.warned:
+                    self.warned.add(item)
+                    lines.append(line)
+        return lines
 
     def last_part_of(self, q: int) -> Node:
         return [n for n in self.nodes if n.kind == "D" and n.quest == q][-1]

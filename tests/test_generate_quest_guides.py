@@ -872,6 +872,16 @@ class DungeonItems(unittest.TestCase):
             self.assertLessEqual(set(ways), set(kill_order.RANK[dungeon]), dungeon)
 
 
+class OptionalDrops(unittest.TestCase):
+    def test_the_deadmines_guide_says_the_treasure_map_is_optional(self):
+        text = (gen.GUIDES_DIR / "alliance/dungeons/10_The_Deadmines_quests.txt").read_text(encoding="utf-8")
+        self.assertNotIn(".accept 136 ", text)
+        steps = [s for s in re.split(r"(?m)^(?=step\b)", text) if "Captain Sander's Treasure Map" in s]
+        self.assertEqual(1, len(steps))
+        self.assertIn("Optional|r: ", steps[0])
+        self.assertIn(".complete 92744,1", steps[0])  # Murloc Gills, which the dungeon does need
+
+
 class Travel(unittest.TestCase):
     """The steps that point to a boat or zeppelin, as RestedXP has no arrow to the other continent."""
 
