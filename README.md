@@ -1,9 +1,9 @@
-# FGA AuctionMaster and Forever Profession Guides (WoW: Forever)
+# FGA AuctionMaster and FGA Forever Guides (WoW: Forever)
 
 Two World of Warcraft: Forever addons that work on their own or together:
 
 - **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from the AuctionMaster addon's prices. Open it with `/fga`.
-- **Forever Professions** (`RXPGuides_ForeverProfessions/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
+- **FGA Forever Guides** (`RXPGuides_ForeverProfessions/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
 
 ## FGA AuctionMaster
 
@@ -47,7 +47,7 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
 
 **Where this comes from:** the daily prices of common materials in AuctionMaster's US and EU data, 16 auction houses, 5 to 23 December 2026, each day compared with the week around it. That covers only two weekends, so treat it as a hint and check it again once there is more data. A day there runs from 22:00 to 22:00 UTC, so "Saturday" starts on Friday evening.
 
-## Forever Professions guides
+## FGA Forever Guides
 
 ### Installation
 
@@ -63,7 +63,7 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
      Dungeons_Horde.lua
      Dungeons_Alliance.lua
    ```
-3. Restart WoW (or run `/reload` if the folder already existed), ensure **RestedXP Guides - Forever Professions** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
+3. Restart WoW (or run `/reload` if the folder already existed), ensure **FGA Forever Guides** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
 
 ### Zone leveling and dungeon quests
 
