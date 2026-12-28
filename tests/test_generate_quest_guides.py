@@ -738,20 +738,11 @@ class Travel(unittest.TestCase):
         body = self.guide("Westfall") + "\nstep << Rogue\n    .goto Tanaris,50,50\n    +Done"
         self.assertEqual(2, travel.add_travel(body, "Horde").count("step << Rogue"))
 
-    def test_places_say_their_continent(self):
-        # the same quest giver in RestedXP's own guides: 1425/0,-1950.45,325.19
-        out = travel.to_world("    .goto The Hinterlands,9.75,44.47\n    .goto Darkshore,32.43,43.75,-1\n    .goto 2521,43.76,24.06")
-        m = re.match(r"    \.goto 1425/0,(-?[\d.]+),(-?[\d.]+)\n", out)
-        self.assertAlmostEqual(-1950.45, float(m[1]), delta=1)
-        self.assertAlmostEqual(325.19, float(m[2]), delta=1)
-        self.assertRegex(out, r"\n    \.goto 1439/1,81\d\.\d+,642\d\.\d+,-1\n    \.goto 2521,43\.76,24\.06$")
-
-    def test_no_place_on_the_two_continents_is_left_without_one(self):
-        self.assertEqual(set(travel.CONTINENT_OF), set(travel.MAPS))
-        for faction in ("Horde", "Alliance"):
-            for path in sorted((gen.ROOT / "RXPGuides_ForeverProfessions").glob(f"*_{faction}.lua")):
-                for zone in set(re.findall(r"(?m)^\s*\.goto ([^,\n]+),", path.read_text(encoding="utf-8"))):
-                    self.assertRegex(zone, r"^(14\d\d/[01]|2\d{3})$", path)
+    def test_places_in_the_addon_are_a_zone_and_percentages(self):
+        for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
+            for zone, x, y in set(re.findall(r"(?m)^\s*\.goto ([^,\n]+),([^,\n]+),([^,\n]+)", path.read_text(encoding="utf-8"))):
+                self.assertTrue(zone in travel.CONTINENT_OF or re.fullmatch(r"2\d{3}", zone), (path, zone))
+                self.assertTrue(0 <= float(x) <= 100 and 0 <= float(y) <= 100, (path, zone, x, y))
 
     def test_new_zones_have_no_known_way(self):
         out = travel.add_travel(self.guide("2482", "Tanaris"), "Horde")

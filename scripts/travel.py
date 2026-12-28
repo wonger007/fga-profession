@@ -1,8 +1,4 @@
-"""Places and travel steps for the RestedXP guides, as build_plugin.py puts them in the addon.
-
-A place in the .txt files is a zone and a percentage. The addon gets it as RestedXP's own Forever guides write it:
-"1425/0,-1950.38,325.46" is map 1425, continent 0, and yards in the world. RestedXP then needn't ask the game for the
-continent.
+"""Travel steps for the RestedXP guides.
 
 RestedXP shows no arrow while the place of a step is on the other continent. Before a step that may need a crossing,
 build_plugin.py puts one that points to the nearest dock or zeppelin. It runs beside the steps on that continent, so it
@@ -12,8 +8,6 @@ is there too when a guide is opened again halfway. It goes away as soon as the p
 from __future__ import annotations
 
 import re
-
-from generate_quest_guides import ZONES
 
 CONTINENTS = {
     "the Eastern Kingdoms": (
@@ -29,20 +23,6 @@ CONTINENTS = {
     ),
 }
 CONTINENT_OF = {zone: continent for continent, zones in CONTINENTS.items() for zone in zones}
-
-# The game's map numbers.
-MAPS = {
-    "Durotar": 1411, "Mulgore": 1412, "The Barrens": 1413, "Alterac Mountains": 1416, "Arathi Highlands": 1417, "Badlands": 1418,
-    "Blasted Lands": 1419, "Tirisfal Glades": 1420, "Silverpine Forest": 1421, "Western Plaguelands": 1422, "Eastern Plaguelands": 1423,
-    "Hillsbrad Foothills": 1424, "The Hinterlands": 1425, "Dun Morogh": 1426, "Searing Gorge": 1427, "Burning Steppes": 1428,
-    "Elwynn Forest": 1429, "Deadwind Pass": 1430, "Duskwood": 1431, "Loch Modan": 1432, "Redridge Mountains": 1433,
-    "Stranglethorn Vale": 1434, "Swamp of Sorrows": 1435, "Westfall": 1436, "Wetlands": 1437, "Teldrassil": 1438, "Darkshore": 1439,
-    "Ashenvale": 1440, "Thousand Needles": 1441, "Stonetalon Mountains": 1442, "Desolace": 1443, "Feralas": 1444,
-    "Dustwallow Marsh": 1445, "Tanaris": 1446, "Azshara": 1447, "Felwood": 1448, "Un'Goro Crater": 1449, "Moonglade": 1450,
-    "Silithus": 1451, "Winterspring": 1452, "Stormwind City": 1453, "Orgrimmar": 1454, "Ironforge": 1455, "Thunder Bluff": 1456,
-    "Darnassus": 1457, "Undercity": 1458,
-}
-EDGES = {name: rest for name, _, *rest in ZONES.values() if name in MAPS}  # continent, left, right, top, bottom
 
 # (faction, continent to go to): how to get there, and where that leaves from
 CROSSINGS = {
@@ -110,17 +90,3 @@ def add_travel(body: str, faction: str) -> str:
         out += travel.get(n, [])
         out.append(step.replace(heads[n], f"{heads[n]}\n    #label {labels[n]}", 1) if n in labels else step)
     return "".join(out)
-
-
-def to_world(body: str) -> str:
-    """The guide with its places in yards of the world. The new zones stay as they are: their continents aren't known."""
-
-    def place(m: re.Match) -> str:
-        if m[2] not in MAPS:
-            return m[0]
-        continent, left, right, top, bottom = EDGES[m[2]]
-        across = left + (right - left) * float(m[3]) / 100
-        down = top + (bottom - top) * float(m[4]) / 100
-        return f"{m[1]}{MAPS[m[2]]}/{continent},{across:.2f},{down:.2f}"
-
-    return re.sub(r"(?m)^(\s*\.goto )([^,\n]+),([\d.]+),([\d.]+)", place, body)

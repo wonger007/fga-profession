@@ -16,9 +16,9 @@ RXPGuides.RegisterGuide([[
 #displayname Camping & Campfire Kits
 
 step
-    .goto 1454/1,-4485.75,1768.56,-1
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
+    .goto Orgrimmar,57.4,54.0,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
     >>Learn Apprentice Cooking from any Cooking trainer — it teaches |cRXP_LOOT_Basic Campfire Kit|r (holds 3 camp items) at skill 1
     *Buy Simple Wood (4470) and Flint and Tinder (4471) from the nearby Cooking/Trade Supply vendor (Xen'to / Naal Mistrunner / Ronald Burch)
     *Tip: craft a stack of Basic Campfire Kits (279981) and leave Flint and Tinder in your bank
@@ -27,21 +27,21 @@ step
     .maxskill cooking,75 >>Learn Apprentice Cooking (unlocks Basic Campfire Kit)
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1413/1,-2038.18,-820.16
+    .goto The Barrens,46.0,36.0
     >>Upgrade Campfire Kits (optional):
     *Journeyman Campfire Kit (Cooking 90, holds 5 items): Blueprint: Journeyman Campfire (273087) drops from Lord Serpentis in Wailing Caverns
     *Expert Campfire Kit (learn at Cooking 200, use at 220, holds 10 items): Blueprint: Expert Campfire (273101) drops from Slavecrusher Grox in Krol'dok Stronghold
     *How Camping works: place a campfire, place your profession's camp item (1h cooldown), and /sit for 1 minute to gain 1h Camp Benefits
     +Click Next once you've reviewed Campfire Kit upgrades
 step
-    .goto 1454/1,-4485.75,1768.56
+    .goto Orgrimmar,57.4,54.0
     >>Tier 1 Camp Items (learned from your profession trainer at skill 20):
     *Alchemy: Mana Well (MP5) | Blacksmithing: Sharpening Wheel (Str) | Enchanting: Enchanted Lute (Armor/Stats/Res)
     *Engineering: Reagent Bot (vendor) | Leatherworking: Camp Tent (5% rested XP/hr) | Tailoring: Faction Banner (Spirit)
@@ -50,7 +50,7 @@ step
     +Click Next for Tier 2 & Tier 3 Crafting Station blueprints
 step
     #label travel1
-    .goto 1454/1,-4485.75,1768.56
+    .goto Orgrimmar,57.4,54.0
     >>Key Crafting Station Blueprints (can also buy stations on the AH or use another player's camp):
     *Alchemy: Fermenter (140, Rath'mael, Ruins of Lordaeron) / Alchemy Lab (300, Ras Frostwhisper, Scholomance)
     *Blacksmithing: Anvil (140, Gilnid, Deadmines) / Master Forge (300, Golem Lord Argelmach, BRD)
@@ -84,67 +84,67 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1452/1,-4626.70,6748.66
+    .goto Winterspring,60.7,37.7
     >>Loot |cRXP_LOOT_Ka-Boom!|r (228136) in Everlook, Winterspring
     +Book 1/40: Ka-Boom!
 step
-    .goto 1448/1,-2107.00,7006.51
+    .goto Felwood,65.2,3.3
     >>Loot |cRXP_LOOT_Northern Kalimdor - A Comprehensive Guide|r (228134) inside the Timbermaw Hold tunnel (halfway through, at the north end of Felwood)
     +Book 2/40: Northern Kalimdor - A Comprehensive Guide
 step
-    .goto 1439/1,-961.80,7363.75
+    .goto Darkshore,59.6,22.2
     >>Loot |cRXP_LOOT_Nar'thalas Almanac, Vol. 74|r (Scrolls) in the Ruins of Mathystra, Darkshore — head down the stairs before reaching the flooded bottom floor
     +Book 3/40: Nar'thalas Almanac, Vol. 74
 step
-    .goto 1447/1,-4326.70,3245.16
+    .goto Azshara,20.7,62.0
     >>Loot |cRXP_LOOT_Everyday Etiquette|r (Book) in Azshara — north of the flight path, just before the ruins
     +Book 4/40: Everyday Etiquette
 step
-    .goto 1454/1,-4223.57,1540.18
+    .goto Orgrimmar,38.7,78.4
     >>Loot |cRXP_LOOT_The Lessons of Ta'zo|r (207972) in the Cleft of Shadow / Valley of Spirits area in Orgrimmar
     +Book 5/40: The Lessons of Ta'zo
 step
-    .goto 1413/1,-3081.88,1017.47
+    .goto The Barrens,56.3,8.8
     >>Loot |cRXP_LOOT_Arcanic Systems Manual|r (Manual) at the Sludge Fen Oil Rig in northern Barrens — in the control room at the very top of the rig
     +Book 6/40: Arcanic Systems Manual
 step
-    .goto 1413/1,-3730.39,-840.43
+    .goto The Barrens,62.7,36.3
     >>Loot |cRXP_LOOT_Baxtan: On Destructive Magics|r (Goblin Tome) in Ratchet — inside the Engineering building near Gazlowe, on the table behind the Flight Master
     +Book 7/40: Baxtan: On Destructive Magics
 step
-    .goto 1413/1,-2038.18,-853.94
+    .goto The Barrens,46.0,36.5
     >>Enter the Cavern of Mists (Wailing Caverns cave, do NOT enter the dungeon portal) and loot |cRXP_LOOT_Secrets of the Dreamers|r (Scrolls) in the final room (cave coords 52.8, 54.7)
     +Book 8/40: Secrets of the Dreamers
 step
-    .goto 1442/1,-386.95,125.75
+    .goto Stonetalon Mountains,74.4,85.7
     >>Loot |cRXP_LOOT_Fury of the Land|r (Scrolls) at Grimtotem Post in Stonetalon Mountains — on a barrel inside a tent on the eastern side next to the large totem
     +Book 9/40: Fury of the Land
 step
-    .goto 1443/1,1756.26,-333.48
+    .goto Desolace,55.1,26.2
     >>Loot |cRXP_LOOT_Demons and You|r (Mysterious Book) at Thunder Axe Fortress in Desolace — inside the large inner-ring building next to the escort quest
     +Book 10/40: Demons and You
 step
-    .goto 1445/1,-3978.00,-2761.00
+    .goto Dustwallow Marsh,57.2,20.8
     >>Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (Waterlogged Book) by the furnace in the middle of the murloc camp in northern Dustwallow Marsh
     +Book 11/40: RwlRwlRwlRwl!
 step
-    .goto 1444/1,1925.30,-3094.38
+    .goto Feralas,50.6,15.7
     >>Loot |cRXP_LOOT_The Liminal and the Arcane|r (220347, Book) in northern Feralas
     +Book 12/40: The Liminal and the Arcane
 step
-    .goto 1441/1,-1946.60,-5143.13
+    .goto Thousand Needles,34.4,40.1
     >>Take the path up starting at 31.9, 38.5 and loot |cRXP_LOOT_Geomancy: The Stone-Cold Truth|r (Scrolls) in Thousand Needles
     +Book 13/40: Geomancy: The Stone-Cold Truth
 step
     #label travel1
-    .goto 1446/1,-5235.30,-8073.80
+    .goto Tanaris,72.7,47.8
     >>Loot |cRXP_LOOT_Legends of the Tidesages|r (Book) in Lost Rigger Cove, Tanaris — on a bookshelf inside the middle of the three main pirate buildings
     +Book 14/40: Legends of the Tidesages
 
@@ -154,114 +154,114 @@ step
 
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1420/0,349.31,2261.72
+    .goto Tirisfal Glades,59.4,52.3
     >>Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (Apothecary Society Primer) in Brill — on the Alchemy Shop shelf as you enter
     +Book 15/40: The Apothecary's Metaphysical Primer
 step
-    .goto 1421/0,1627.20,513.40
+    .goto Silverpine Forest,43.4,41.2
     >>Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (210177) in The Sepulcher, Silverpine Forest
     +Book 16/40: Ataeric: On Arcane Curiosities
 step
-    .goto 1421/0,783.00,-99.80
+    .goto Silverpine Forest,63.5,63.1
     >>Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (Dalaran Digest) in southern Silverpine Forest (Ambermill / Dalaran outskirts)
     +Book 17/40: The Dalaran Digest, Vol. 23
 step
-    .goto 1422/0,-1229.90,1801.62
+    .goto Western Plaguelands,38.3,54.6
     >>Loot |cRXP_LOOT_Undead Potatoes|r (228132) inside the farmhouse in Western Plaguelands (guarded by mobs)
     +Book 18/40: Undead Potatoes
 step
-    .goto 1422/0,-2567.20,1279.82
+    .goto Western Plaguelands,69.4,72.8
     >>Loot |cRXP_LOOT_Necromancy 101|r (228141) in southeastern Western Plaguelands (no enemies nearby)
     +Book 19/40: Necromancy 101
 step
-    .goto 1423/0,-3602.53,3089.93
+    .goto Eastern Plaguelands,31.3,21.0
     >>Loot |cRXP_LOOT_Scourge: Undead Menace or Misunderstood?|r (228140) on the zone side of the bridge in front of Stratholme in Eastern Plaguelands
     +Book 20/40: Scourge: Undead Menace or Misunderstood?
 step
-    .goto 1423/0,-4290.85,2479.26
+    .goto Eastern Plaguelands,47.3,42.3
     >>Loot |cRXP_LOOT_The Knight and the Lady|r in central Eastern Plaguelands (watch for patrolling bats)
     +Book 21/40: The Knight and the Lady
 step
-    .goto 1423/0,-5344.84,2310.11
+    .goto Eastern Plaguelands,71.8,48.2
     >>Loot |cRXP_LOOT_A Study of the Light|r inside Light's Hope Chapel, Eastern Plaguelands
     +Book 22/40: A Study of the Light
 step
-    .goto 1416/0,-572.20,424.61
+    .goto Alterac Mountains,48.4,57.6
     >>Loot |cRXP_LOOT_Defensive Magics 101|r (Manual) in Alterac Mountains (guarded by a level 40 Ogre)
     +Book 23/40: Defensive Magics 101
 step
-    .goto 1425/0,-2961.00,-401.78
+    .goto The Hinterlands,36.0,72.8
     >>Loot |cRXP_LOOT_Venomous Journeys|r (Book) in southern The Hinterlands
     +Book 24/40: Venomous Journeys
 step
-    .goto 1417/0,-3516.60,-1697.80
+    .goto Arathi Highlands,73.6,65.2
     >>Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (Scrolls) in southeastern Arathi Highlands
     +Book 25/40: A Web of Lies: Debunking Myths and Legends
 step
-    .goto 1437/0,-1779.36,-3468.12
+    .goto Wetlands,33.6,47.9
     >>Loot |cRXP_LOOT_Goaz Scrolls|r (Scrolls) at Whelgar's Excavation Site in Wetlands — hug the right-hand side into the lower pit, on a crate at the end
     +Book 26/40: Goaz Scrolls
 step
-    .goto 1432/0,-4128.69,-4745.46
+    .goto Loch Modan,77.4,14.0
     >>Loot |cRXP_LOOT_Runes of the Sorcerer-Kings|r (Scrolls) in northeastern Loch Modan — inside the Ogre cave on the left path with two Ogres
     +Book 27/40: Runes of the Sorcerer-Kings
 step
-    .goto 1455/0,-1312.03,-4624.44
+    .goto Ironforge,75.7,10.5
     >>Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Library Book) on the center research table in Ironforge's Hall of Explorers (hostile Alliance city — stealth/corpse-run or skip if you already have enough books)
     +Book 28/40: Archmage Antonidas: The Unabridged Autobiography
 step
-    .goto 1427/0,-1166.32,-6833.09
+    .goto Searing Gorge,37.8,49.3
     >>Loot |cRXP_LOOT_A Mind of Metal|r (Book) inside a tent with a Dark Iron Dwarf in Searing Gorge
     +Book 29/40: A Mind of Metal
 step
-    .goto 1418/0,-3489.70,-6551.54
+    .goto Badlands,56.7,39.9
     >>Loot |cRXP_LOOT_Mummies: A Guide to the Unsavory Undead|r (Scrolls) in Badlands — climb up the hill past the two dwarves' camp
     +Book 30/40: Mummies: A Guide to the Unsavory Undead
 step
-    .goto 1428/0,-1116.41,-7595.13
+    .goto Burning Steppes,29.0,28.9
     >>Enter Blackrock Mountain from Burning Steppes and loot |cRXP_LOOT_Stonewrought Design|r (Book) at the tomb near the summoning stone next to Franclorn Forgewright
     +Book 31/40: Stonewrought Design
 step
-    .goto 1428/0,-1133.98,-7581.46
+    .goto Burning Steppes,29.6,28.2
     >>Inside Blackrock Mountain, head past Lothos Riftwaker (MC entrance NPC) and loot |cRXP_LOOT_Magma or Lava?|r just before the mobs
     +Book 32/40: Magma or Lava?
 step
-    .goto 1429/0,-734.38,-9562.11
+    .goto Elwynn Forest,65.4,70.1
     >>Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Library Book) on the 3rd-floor table inside the Tower of Azora in Elwynn Forest
     +Book 33/40: Archmage Theocritus' Research Journal
 step
-    .goto 1436/0,1172.50,-10655.15
+    .goto Westfall,52.7,53.8
     >>Loot |cRXP_LOOT_Rumi of Gnomeregan: The Collected Works|r (Gnomish Tome) behind the innkeeper in Sentinel Hill Inn, Westfall
     *Note: Do NOT also farm the redundant spawn in Loch Modan (35.6, 48.9) — it is the exact same book and only counts once
     +Book 34/40: Rumi of Gnomeregan: The Collected Works
 step
-    .goto 1436/0,1428.00,-11044.76
+    .goto Westfall,45.4,70.5
     >>Loot |cRXP_LOOT_Bewitchments and Glamours|r (Spellbook) in Moonbrook, Westfall — inside the first house on the east side
     +Book 35/40: Bewitchments and Glamours
 step
-    .goto 1431/0,384.80,-10230.00
+    .goto Duskwood,16.6,28.5
     >>Loot |cRXP_LOOT_Crimes Against Anatomy|r (Spellbook) inside Raven Hill Crypt, Duskwood — take the westernmost crypt entrance and follow the stairs all the way down
     +Book 36/40: Crimes Against Anatomy
 step
-    .goto 1435/0,-3631.52,-9963.50
+    .goto Swamp of Sorrows,61.4,22.4
     >>Loot |cRXP_LOOT_A Luddite's Guide to Caring for Your Demonic Pet|r (215824) in northern Swamp of Sorrows
     +Book 37/40: A Luddite's Guide to Caring for Your Demonic Pet
 step
-    .goto 1435/0,-3828.80,-10400.79
+    .goto Swamp of Sorrows,70.0,51.0
     >>Loot |cRXP_LOOT_Sanguine Sorcery|r (Book) at the Temple of Atal'Hakkar in Swamp of Sorrows — climb to the top level on the back side of the temple
     +Book 38/40: Sanguine Sorcery
 step
-    .goto 1419/0,-3097.90,-11286.03
+    .goto Blasted Lands,55.4,32.2
     >>Loot |cRXP_LOOT_Conjurer's Codex|r (Book) in Blasted Lands
     +Book 39/40: Conjurer's Codex
 step
-    .goto 1434/0,-420.73,-13334.29
+    .goto Stranglethorn Vale,41.4,50.9
     >>Take the path at 37.1, 48.8 and loot |cRXP_LOOT_Basilisks: Should Petrification be Feared?|r (Research Notes) on the large table outside the basilisk cave in Stranglethorn Vale
     +Book 40/40: Basilisks: Should Petrification be Feared?
 
@@ -271,7 +271,7 @@ step
 
 step
     #label travel2
-    .goto 1458/0,163.34,1670.00
+    .goto Undercity,74.0,32.5
     >>Talk to |cRXP_FRIENDLY_Owen Thadd::211022|r in the inner ring of the Magic Quarter, Undercity to turn in all your Library Books and claim milestone rewards:
     *10 Books: Friend of the Library (78150) — Scholarly Pendant / Erudite's Amulet
     *20 Books: Greater Friend of the Library (79536) — Field Researcher's Loop / Philanthropist's Ring
@@ -293,9 +293,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Alchemy
 
 step
-    .goto 1454/1,-4474.53,1961.38,-1
-    .goto 1458/0,414.60,1408.24,-1
-    .goto 1456/1,28.41,-1083.86,-1
+    .goto Orgrimmar,56.6,33.4,-1
+    .goto Undercity,47.8,73.4,-1
+    .goto Thunder Bluff,46.8,33.6,-1
     >>Talk to |cRXP_FRIENDLY_Whuut|r (Orgrimmar), |cRXP_FRIENDLY_Doctor Martin Felben|r (Undercity), or |cRXP_FRIENDLY_Kray|r (Thunder Bluff)
     *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday, or on Friday evening in the US.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -306,18 +306,18 @@ step
     .target Kray
     .skill alchemy,66,1
 step
-    .goto 1454/1,-4474.53,1961.38,-1
-    .goto 1458/0,414.60,1408.24,-1
-    .goto 1456/1,28.41,-1083.86,-1
+    .goto Orgrimmar,56.6,33.4,-1
+    .goto Undercity,47.8,73.4,-1
+    .goto Thunder Bluff,46.8,33.6,-1
     >>Buy |cRXP_LOOT_Empty Vials|r from the nearby Alchemy Supply vendor and craft:
     *1-11: 10x Elixir of Minor Force (10 Silverleaf, 10 Empty Vial)
     *11-56: 45x Elixir of Minor Defense (45 Silverleaf, 45 Peacebloom, 45 Empty Vial)
     *56-66: 10x Minor Mana Potion (10 Mageroyal, 10 Peacebloom, 10 Empty Vial)
     .skill alchemy,66 >>Level Alchemy to 66
 step
-    .goto 1454/1,-4474.53,1961.38,-1
-    .goto 1458/0,414.60,1408.24,-1
-    .goto 1456/1,28.41,-1083.86,-1
+    .goto Orgrimmar,56.6,33.4,-1
+    .goto Undercity,47.8,73.4,-1
+    .goto Thunder Bluff,46.8,33.6,-1
     >>Talk to |cRXP_FRIENDLY_Yelmak|r (Orgrimmar), |cRXP_FRIENDLY_Doctor Marsh|r (Undercity), or |cRXP_FRIENDLY_Bena Winterhoof|r (Thunder Bluff) (requires level 10, 5s)
     .maxskill alchemy,150 >>Learn Journeyman Alchemy
     .target Yelmak
@@ -325,9 +325,9 @@ step
     .target Bena Winterhoof
     .skill alchemy,150,1
 step
-    .goto 1454/1,-4474.53,1961.38,-1
-    .goto 1458/0,414.60,1408.24,-1
-    .goto 1456/1,28.41,-1083.86,-1
+    .goto Orgrimmar,56.6,33.4,-1
+    .goto Undercity,47.8,73.4,-1
+    .goto Thunder Bluff,46.8,33.6,-1
     >>Craft through Journeyman Alchemy:
     *66-90: 27x Elixir of Minor Fortitude (54 Earthroot, 27 Peacebloom, 27 Empty Vial) — or 24x Rage Potion if cheaper
     *90-120: 30x Elixir of Wisdom (30 Mageroyal, 60 Briarthorn, 30 Empty Vial)
@@ -335,8 +335,8 @@ step
     *130-150: 20x Fire Oil (40 Firefin Snapper, 20 Empty Vial) — keep 32 Fire Oil for 150-166
     .skill alchemy,150 >>Level Alchemy to 150
 step
-    .goto 1458/0,414.60,1408.24,-1
-    .goto 1448/1,-888.00,5024.85,-1
+    .goto Undercity,47.8,73.4,-1
+    .goto Felwood,44.0,55.0,-1
     >>Talk to |cRXP_FRIENDLY_Doctor Herbert Halsey|r in Undercity (or |cRXP_FRIENDLY_Master Mycologist Shurome|r in Felwood, who teaches both Expert & Artisan) (requires level 20, 50s)
     *Shopping list (150-225): 71 Stranglekelp, 51 Kingsblood, 36 Liferoot, 90 Leaded Vial
     .maxskill alchemy,225 >>Learn Expert Alchemy
@@ -344,16 +344,16 @@ step
     .target Master Mycologist Shurome
     .skill alchemy,195,1
 step
-    .goto 1458/0,414.60,1408.24,-1
-    .goto 1448/1,-888.00,5024.85,-1
+    .goto Undercity,47.8,73.4,-1
+    .goto Felwood,44.0,55.0,-1
     >>Craft Expert Alchemy recipes:
     *150-166: 16x Elixir of Fire Power (32 Fire Oil, 16 Kingsblood, 16 Leaded Vial)
     *166-195: 35x Mana Potion (35 Stranglekelp, 35 Kingsblood, 35 Leaded Vial)
     .skill alchemy,195 >>Level Alchemy to 195
 step
-    .goto 1446/1,-3724.20,-7117.00,-1
-    .goto 1434/0,427.94,-14414.80,-1
-    .goto 1444/1,153.05,-4373.09,-1
+    .goto Tanaris,50.8,27.0,-1
+    .goto Stranglethorn Vale,28.1,76.3,-1
+    .goto Feralas,76.1,43.3,-1
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan, Tanaris (or |cRXP_FRIENDLY_Glyx Brewright|r in Booty Bay / |cRXP_FRIENDLY_Bronk|r in Camp Mojache if under level 35)
     *At Pestlezugg (level 35+): also buy Recipe: Philosopher's Stone (9303) and Recipe: Transmute Arcanite (12958, learn at 275)
     .buy 6057,1 >>Buy Recipe: Nature Protection Potion (BoP)
@@ -364,29 +364,29 @@ step
     .skill alchemy,225,1
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     #label travel1
-    .goto 1446/1,-3724.20,-7117.00
+    .goto Tanaris,50.8,27.0
     >>Craft 36x Nature Protection Potion (36 Liferoot, 36 Stranglekelp, 36 Leaded Vial)
     .use 6057
     .skill alchemy,225 >>Level Alchemy to 225
 step
-    .goto 1435/0,-3335.59,-10474.18,-1
-    .goto 1448/1,-888.00,5024.85,-1
+    .goto Swamp of Sorrows,48.5,55.8,-1
+    .goto Felwood,44.0,55.0,-1
     >>Talk to |cRXP_FRIENDLY_Rogvar|r in Stonard, Swamp of Sorrows (or |cRXP_FRIENDLY_Master Mycologist Shurome|r in Felwood) (requires level 35, 5g)
     *Shopping list (225-300): 26 Liferoot, 26 Stranglekelp, 25 Khadgar's Whisker, 44 Sungrass, 25 Blindweed, 47 Stonescale Eel, 75 Leaded Vial, 70 Crystal Vial
     .maxskill alchemy,300 >>Learn Artisan Alchemy
     .target Rogvar
     .target Master Mycologist Shurome
 step
-    .goto 1435/0,-3335.59,-10474.18,-1
-    .goto 1448/1,-888.00,5024.85,-1
+    .goto Swamp of Sorrows,48.5,55.8,-1
+    .goto Felwood,44.0,55.0,-1
     >>Craft through Artisan Alchemy:
     *225-235: 26x Nature Protection Potion (26 Liferoot, 26 Stranglekelp, 26 Leaded Vial) — optional: craft Philosopher's Stone for transmutes
     *235-250: 15x Elixir of Greater Intellect (15 Blindweed, 15 Khadgar's Whisker, 15 Crystal Vial)
@@ -395,14 +395,14 @@ step
     .skill alchemy,265 >>Level Alchemy to 265
 step
     #completewith travel2
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1454/1,-4467.52,1952.02
+    .goto Orgrimmar,56.1,34.4
     >>Talk to |cRXP_FRIENDLY_Kor'geld|r in Orgrimmar and buy |cRXP_LOOT_Recipe: Elixir of Superior Defense|r (teaches Elixir of Greater Defense)
     *Alternative if you skipped Stonescale Oil: buy Recipe: Superior Mana Potion (13477) from Algernon in Undercity
     .buy 13478,1 >>Buy Recipe: Elixir of Superior Defense
@@ -411,7 +411,7 @@ step
     .skill alchemy,300,1
 step
     #label travel2
-    .goto 1454/1,-4467.52,1952.02
+    .goto Orgrimmar,56.1,34.4
     >>Craft 44x Elixir of Greater Defense (88 Stonescale Oil, 44 Sungrass, 44 Crystal Vial) — learn |cRXP_LOOT_Recipe: Transmute Arcanite|r at 275 if you bought it
     .use 13478
     .skill alchemy,300 >>Level Alchemy to 300
@@ -429,9 +429,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Blacksmithing
 
 step
-    .goto 1454/1,-4822.23,2056.85,-1
-    .goto 1458/0,282.26,1689.84,-1
-    .goto 1456/1,105.66,-1235.58,-1
+    .goto Orgrimmar,81.4,23.2,-1
+    .goto Undercity,61.6,29.4,-1
+    .goto Thunder Bluff,39.4,55.4,-1
     >>Talk to |cRXP_FRIENDLY_Ug'thok|r (Orgrimmar), |cRXP_FRIENDLY_Basil Frye|r (Undercity), or |cRXP_FRIENDLY_Thrag Stonehoof|r (Thunder Bluff)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -445,17 +445,17 @@ step
     .target Thrag Stonehoof
     .skill blacksmithing,75,1
 step
-    .goto 1454/1,-4822.23,2056.85,-1
-    .goto 1458/0,282.26,1689.84,-1
-    .goto 1456/1,105.66,-1235.58,-1
+    .goto Orgrimmar,81.4,23.2,-1
+    .goto Undercity,61.6,29.4,-1
+    .goto Thunder Bluff,39.4,55.4,-1
     >>Craft Apprentice Blacksmithing recipes:
     *1-25: 30x Rough Sharpening Stone (30 Rough Stone)
     *25-75: 84x Rough Grinding Stone (168 Rough Stone)
     .skill blacksmithing,75 >>Level Blacksmithing to 75
 step
-    .goto 1454/1,-4802.60,2049.36,-1
-    .goto 1458/0,286.09,1687.28,-1
-    .goto 1456/1,105.66,-1235.58,-1
+    .goto Orgrimmar,80.0,24.0,-1
+    .goto Undercity,61.2,29.8,-1
+    .goto Thunder Bluff,39.4,55.4,-1
     >>Talk to |cRXP_FRIENDLY_Snarl|r (Orgrimmar), |cRXP_FRIENDLY_James Van Brunt|r (Undercity), or |cRXP_FRIENDLY_Karn Stonehoof|r (Thunder Bluff) (requires level 10, 5s)
     .maxskill blacksmithing,150 >>Learn Journeyman Blacksmithing
     .target Snarl
@@ -463,9 +463,9 @@ step
     .target Karn Stonehoof
     .skill blacksmithing,140,1
 step
-    .goto 1454/1,-4802.60,2049.36,-1
-    .goto 1458/0,286.09,1687.28,-1
-    .goto 1456/1,105.66,-1235.58,-1
+    .goto Orgrimmar,80.0,24.0,-1
+    .goto Undercity,61.2,29.8,-1
+    .goto Thunder Bluff,39.4,55.4,-1
     >>Craft Journeyman Blacksmithing recipes:
     *75-84: 60x Coarse Grinding Stone (120 Coarse Stone) — keep all 60
     *84-95: 11x Rough Bronze Leggings (66 Bronze Bar)
@@ -476,14 +476,14 @@ step
     .skill blacksmithing,140 >>Level Blacksmithing to 140
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1454/1,-4830.64,2056.85
+    .goto Orgrimmar,82.0,23.2
     >>Talk to |cRXP_FRIENDLY_Saru Steelfury|r in Orgrimmar (requires level 20, 50s)
     *Buy 40 Green Dye (2605) from Tamar in Orgrimmar
     *Shopping list (140-210): 240 Iron Bar, 40 Green Dye, 60 Solid Stone, 75 Steel Bar, 204 Mithril Bar
@@ -492,7 +492,7 @@ step
     .skill blacksmithing,210,1
 step
     #label travel1
-    .goto 1454/1,-4830.64,2056.85
+    .goto Orgrimmar,82.0,23.2
     >>Craft Expert Blacksmithing recipes:
     *140-175: 40x Green Iron Bracers (240 Iron Bar, 40 Green Dye)
     *175-180: 8x Solid Grinding Stone (32 Solid Stone) — keep (if you have Plans: Mithril Spurs, craft 129 total to 185 and skip next)
@@ -502,34 +502,34 @@ step
     .skill blacksmithing,210 >>Level Blacksmithing to 210
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1434/0,370.51,-14380.77
+    .goto Stranglethorn Vale,29.0,75.5
     >>Talk to |cRXP_FRIENDLY_Brikk Keencraft|r in Booty Bay, Stranglethorn Vale (requires level 35, 5g)
     *Tip: Buy Plans: Mithril Spurs (7989) on the AH if affordable — saves ~130 Thorium Bar and ~150 Mithril Bar
     .maxskill blacksmithing,300 >>Learn Artisan Blacksmithing
     .target Brikk Keencraft
 step
     #label travel2
-    .goto 1434/0,370.51,-14380.77
+    .goto Stranglethorn Vale,29.0,75.5
     >>Craft from 210 to 245 (with Plans: Mithril Spurs — or Heavy Mithril path):
     *Mithril Spurs path: 210-225: 15x Mithril Spurs; 225-235: 16x Dense Sharpening Stone (16 Dense Stone); 235-245: 28x Mithril Spurs
     *Heavy Mithril path: 210-215: 6x Heavy Mithril Axe; 215-225: 10x Mithril Coif; 225-235: 16x Dense Sharpening Stone; 235-240: 11x Heavy Mithril Boots; 240-245: 5x Imperial Plate Belt
     .skill blacksmithing,245 >>Level Blacksmithing to 245
 step
     #completewith travel3
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1446/1,-3765.60,-7195.20
+    .goto Tanaris,51.4,28.7
     >>Talk to |cRXP_FRIENDLY_Derotain Mudsipper::14567|r in Gadgetzan, Tanaris (level 50+)
     *Complete A Blue Light Bargain (7652) then Imperial Plate Bracer (7655, 20 Thorium Bar) — bring 40+ Thorium Bar if also getting Belt/Boots/Leggings
     .accept 7652 >>Accept A Blue Light Bargain
@@ -539,13 +539,13 @@ step
     .target Derotain Mudsipper::14567
     .skill blacksmithing,270,1
 step
-    .goto 1446/1,-3765.60,-7195.20
+    .goto Tanaris,51.4,28.7
     >>Craft 27x Imperial Plate Bracers (540 Thorium Bar, 27 Star Ruby) from 245 to 270
     *Alt: Thorium Belt (245-255) or dungeon-drop Officer's Gloves (250-255)
     .skill blacksmithing,270 >>Level Blacksmithing to 270
 step
     #label travel3
-    .goto 1446/1,-3765.60,-7195.20
+    .goto Tanaris,51.4,28.7
     >>Craft from 270 to 300 using whichever plans are cheapest on your realm:
     *Option A (cheapest with AH plans): 22x Radiant Boots (270-290) + 10x Radiant Leggings (290-300) — 508 Thorium Bar, 128 Heart of Fire
     *Option B (Thorium Leggings plan): 8-11x Imperial Plate Bracers (270-275) + 27x Thorium Leggings (275-300)
@@ -565,9 +565,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Cooking (Standalone)
 
 step
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
-    .goto 1454/1,-4485.75,1768.56,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
+    .goto Orgrimmar,57.4,54.0,-1
     >>Talk to |cRXP_FRIENDLY_Aska Mistrunner|r (Thunder Bluff), |cRXP_FRIENDLY_Eunice Burch|r (Undercity), or |cRXP_FRIENDLY_Zamja|r (Orgrimmar)
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -579,9 +579,9 @@ step
     .target Zamja
     .skill cooking,50,1
 step
-    .goto 1456/1,-15.44,-1215.40,-1
-    .goto 1458/0,275.54,1602.16,-1
-    .goto 1458/0,96.21,1686.00,-1
+    .goto Thunder Bluff,51.0,52.5,-1
+    .goto Undercity,62.3,43.1,-1
+    .goto Undercity,81.0,30.0,-1
     >>Buy |cRXP_LOOT_Recipe: Brilliant Smallfish|r (6325, Sewa Mistrunner in Thunder Bluff), |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r (6328, Naal Mistrunner / Lizbeth Cromwell by the Undercity Fishing trainer), and |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r (6330, Naal Mistrunner / Ronald Burch)
     *Cook 55x Brilliant Smallfish (55 Raw Brilliant Smallfish) — or 55x Slitherskin Mackerel — until Cooking reaches 50
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
@@ -594,9 +594,9 @@ step
     .target Ronald Burch
     .skill cooking,50 >>Level Cooking to 50
 step
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
-    .goto 1454/1,-4485.75,1768.56,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
+    .goto Orgrimmar,57.4,54.0,-1
     >>Learn Journeyman Cooking (requires Cooking 50), then cook:
     *50-100: 55x Longjaw Mud Snapper (or 55x Rainbow Fin Albacore)
     *100-150: 53x Bristle Whisker Catfish (53 Raw Bristle Whisker Catfish)
@@ -607,14 +607,14 @@ step
     .skill cooking,150 >>Level Cooking to 150
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1443/1,3055.31,-1640.60
+    .goto Desolace,26.2,69.8
     >>Talk to |cRXP_FRIENDLY_Wulan|r in Shadowprey Village, Desolace and buy/read |cRXP_LOOT_Expert Cookbook|r (requires Cooking 125)
     *Also buy 20 Alterac Swiss (8932) from Innkeeper Sikewa (24.1, 68.2) for the Artisan Cooking quest
     .buy 16072,1 >>Buy Expert Cookbook
@@ -624,13 +624,13 @@ step
     .skill cooking,175,1
 step
     #label travel1
-    .goto 1443/1,3055.31,-1640.60
+    .goto Desolace,26.2,69.8
     >>Cook 28x Goblin Deviled Clams (28 Tangy Clam Meat, 28 Hot Spices) until Cooking reaches 175
     .skill cooking,175 >>Level Cooking to 175
 step
-    .goto 1445/1,-2901.75,-3118.00,-1
-    .goto 1417/0,-3531.00,-915.40,-1
-    .goto 1434/0,134.41,-12411.17,-1
+    .goto Dustwallow Marsh,36.7,31.0,-1
+    .goto Arathi Highlands,74.0,32.6,-1
+    .goto Stranglethorn Vale,32.7,29.2,-1
     >>Buy |cRXP_LOOT_Recipe: Roast Raptor|r (BoP) from |cRXP_FRIENDLY_Ogg'marr|r (Brackenwall Village), |cRXP_FRIENDLY_Keena|r (Hammerfall), or |cRXP_FRIENDLY_Nerrist|r (Grom'gol) — alt: Recipe: Mithril Head Trout
     .buy 12228,1 >>Buy Recipe: Roast Raptor
     +Buy (or already know) Recipe: Roast Raptor
@@ -640,25 +640,25 @@ step
     .skill cooking,225,1
 step
     #completewith travel2
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1445/1,-2901.75,-3118.00
+    .goto Dustwallow Marsh,36.7,31.0
     >>Cook 55x Roast Raptor (55 Raptor Flesh, 55 Hot Spices) — or 55x Mithril Headed Trout — until Cooking reaches 225
     .use 12228
     .skill cooking,225 >>Level Cooking to 225
 step
-    .goto 1446/1,-3848.40,-7163.00
+    .goto Tanaris,52.6,28.0
     >>Bring 12 Giant Egg, 10 Zesty Clam Meat, and 20 Alterac Swiss to |cRXP_FRIENDLY_Dirge Quikcleave|r in Gadgetzan, Tanaris (requires level 35 and Cooking 225)
     .accept 6610 >>Accept Clamlette Surprise
     .turnin 6610 >>Turn in Clamlette Surprise (unlocks Artisan Cooking, cap 300)
     .target Dirge Quikcleave
 step
-    .goto 1446/1,-4814.40,-6891.60
+    .goto Tanaris,66.6,22.1
     >>Before leaving Tanaris, talk to |cRXP_FRIENDLY_Gikkix|r in Steamwheedle Port and buy |cRXP_LOOT_Recipe: Spotted Yellowtail|r and |cRXP_LOOT_Recipe: Nightfin Soup|r
     .buy 13939,1 >>Buy Recipe: Spotted Yellowtail
     .buy 13945,1 >>Buy Recipe: Nightfin Soup
@@ -667,7 +667,7 @@ step
     .skill cooking,300,1
 step
     #label travel2
-    .goto 1446/1,-4814.40,-6891.60
+    .goto Tanaris,66.6,22.1
     >>Cook through Artisan Cooking:
     *225-285: 72x Spotted Yellowtail (72 Raw Spotted Yellowtail) — alt: 72x Filet of Redgill
     *285-300: 18x Nightfin Soup (18 Raw Nightfin Snapper, 18 Refreshing Spring Water) — alt: 69x Filet of Redgill
@@ -688,9 +688,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Enchanting
 
 step
-    .goto 1454/1,-4435.28,1914.58,-1
-    .goto 1458/0,282.26,1483.76,-1
-    .goto 1456/1,45.11,-1114.48,-1
+    .goto Orgrimmar,53.8,38.4,-1
+    .goto Undercity,61.6,61.6,-1
+    .goto Thunder Bluff,45.2,38.0,-1
     >>Talk to |cRXP_FRIENDLY_Jhag|r (Orgrimmar), |cRXP_FRIENDLY_Malcomb Wynn|r (Undercity), or |cRXP_FRIENDLY_Mot Dawnstrider|r (Thunder Bluff)
     *When to buy materials: no day of the week is reliably cheaper for dust and essences, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -704,18 +704,18 @@ step
     .target Mot Dawnstrider
     .skill enchanting,70,1
 step
-    .goto 1454/1,-4435.28,1914.58,-1
-    .goto 1458/0,282.26,1483.76,-1
-    .goto 1456/1,45.11,-1114.48,-1
+    .goto Orgrimmar,53.8,38.4,-1
+    .goto Undercity,61.6,61.6,-1
+    .goto Thunder Bluff,45.2,38.0,-1
     >>Craft Apprentice Enchanting recipes (disenchant any spare green gear first for free skillups up to 60):
     *1-2: 1x Runed Copper Rod (1 Copper Rod, 1 Mote of Magic)
     *2-21: 19x Enchant Bracer - Inferior Stamina (19 Mote of Magic)
     *21-70: 49x Enchant Chest - Inferior Stamina (49 Strange Dust) OR 49x Enchant Bracer - Minor Deflect (49 Lesser Magic Essence)
     .skill enchanting,70 >>Level Enchanting to 70
 step
-    .goto 1454/1,-4435.28,1914.58,-1
-    .goto 1458/0,282.26,1483.76,-1
-    .goto 1456/1,45.11,-1114.48,-1
+    .goto Orgrimmar,53.8,38.4,-1
+    .goto Undercity,61.6,61.6,-1
+    .goto Thunder Bluff,45.2,38.0,-1
     >>Talk to |cRXP_FRIENDLY_Godan|r (Orgrimmar), |cRXP_FRIENDLY_Lavinia Crowe|r (Undercity), or |cRXP_FRIENDLY_Teg Dawnstrider|r (Thunder Bluff) (requires level 10, 5s)
     *Also buy Formula: Minor Mana Oil (20752) and Formula: Lesser Wizard Oil (20753) from the Enchanting Supplies vendor before leaving
     .buy 20752,1 >>Buy Formula: Minor Mana Oil
@@ -726,9 +726,9 @@ step
     .target Teg Dawnstrider
     .skill enchanting,150,1
 step
-    .goto 1454/1,-4435.28,1914.58,-1
-    .goto 1458/0,282.26,1483.76,-1
-    .goto 1456/1,45.11,-1114.48,-1
+    .goto Orgrimmar,53.8,38.4,-1
+    .goto Undercity,61.6,61.6,-1
+    .goto Thunder Bluff,45.2,38.0,-1
     >>Craft Journeyman Enchanting (Strange Dust path — or Lesser Magic Essence path):
     *70-85: 21x Enchant Chest - Inferior Stamina (21 Strange Dust)
     *85-100: 15x Enchant Bracer - Minor Stamina (30 Strange Dust)
@@ -739,14 +739,14 @@ step
     .skill enchanting,150 >>Level Enchanting to 150
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1442/1,843.56,1054.00
+    .goto Stonetalon Mountains,49.2,57.2
     >>Talk to |cRXP_FRIENDLY_Hgarth|r in Sun Rock Retreat, Stonetalon Mountains (or Vanessa Sellers in Dalaran / Melanie Sable in Riverglades) (requires level 20, 50s)
     *Buy 32 Maple Seed (17034) + 50 Stranglethorn Seed (17035) from Jeeda and 45 Leaded Vial (3372) from Kulwia in Sun Rock Retreat
     .maxskill enchanting,225 >>Learn Expert Enchanting
@@ -754,7 +754,7 @@ step
     .skill enchanting,225,1
 step
     #label travel1
-    .goto 1442/1,843.56,1054.00
+    .goto Stonetalon Mountains,49.2,57.2
     >>Craft Expert Enchanting recipes:
     *150-151: 1x Runed Golden Rod (1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Soul Dust)
     *151-165: 16x Minor Mana Oil (16 Soul Dust, 32 Maple Seed, 16 Leaded Vial)
@@ -767,14 +767,14 @@ step
     .skill enchanting,225 >>Level Enchanting to 225
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel2
-    .goto 1418/0,-3708.64,-6616.20
+    .goto Badlands,65.5,43.8
     >>Enter Uldaman (back entrance in Badlands, bring a group or level 60 helper, ~12g, and ~50 Vision Dust) and clear the mobs in |cRXP_FRIENDLY_Annora|r's room so she spawns (requires level 35)
     *|cRXP_WARN_Learn Artisan Enchanting AND craft to 250 inside Uldaman|r so you can learn all her 230-250 recipes before leaving!
     *225-250: 37x Enchant Gloves - Agility (37 Vision Dust)
@@ -783,14 +783,14 @@ step
     .target Annora
 step
     #completewith travel3
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1451/1,726.32,-6863.97
+    .goto Silithus,52.0,39.0
     >>Talk to |cRXP_FRIENDLY_Kania|r (upstairs in the Cenarion Hold inn, Silithus) and buy both oil formulas; buy Crystal Vials (8925) from Mishta
     .buy 20754,1 >>Buy Formula: Lesser Mana Oil
     .buy 20755,1 >>Buy Formula: Wizard Oil
@@ -799,19 +799,19 @@ step
     .skill enchanting,270,1
 step
     #label travel3
-    .goto 1451/1,726.32,-6863.97
+    .goto Silithus,52.0,39.0
     >>Craft 26x Lesser Mana Oil (26 Dream Dust, 26 Purple Lotus, 26 Crystal Vial) — alt: 23x Enchant Bracer - Greater Strength
     .use 20754
     .skill enchanting,270 >>Level Enchanting to 270
 step
     #completewith travel4
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1458/0,257.32,1634.80
+    .goto Undercity,64.2,38.0
     >>Talk to |cRXP_FRIENDLY_Daniel Bartlett|r in Undercity and buy |cRXP_LOOT_Formula: Enchant Shield - Greater Stamina|r (BoP)
     .buy 16217,1 >>Buy Formula: Enchant Shield - Greater Stamina
     +Buy (or already know) Formula: Enchant Shield - Greater Stamina
@@ -819,7 +819,7 @@ step
     .skill enchanting,299,1
 step
     #label travel4
-    .goto 1458/0,257.32,1634.80
+    .goto Undercity,64.2,38.0
     >>Craft from 270 to 299:
     *270-275: 5x Enchant Shield - Greater Stamina (30 Dream Dust)
     *275-295: 26x Wizard Oil (78 Illusion Dust, 52 Firebloom, 26 Crystal Vial) — alt: 23x Enchant Shield - Greater Stamina
@@ -829,15 +829,15 @@ step
     .skill enchanting,299 >>Level Enchanting to 299
 step
     #completewith travel5
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     #label travel5
-    .goto 1450/1,-2496.25,7874.46
+    .goto Moonglade,48.3,40.1
     >>Talk to |cRXP_FRIENDLY_Lorelae Wintersong|r in Nighthaven, Moonglade and buy |cRXP_LOOT_Formula: Runed Arcanite Rod|r (BoP), then craft 1x Runed Arcanite Rod (1 Arcanite Rod, 1 Golden Pearl, 10 Illusion Dust, 4 Greater Eternal Essence, 4 Small Brilliant Shard, 2 Large Brilliant Shard)
     *Or craft 1 more Enchant Shield - Greater Stamina for 300 and make the rod later
     .buy 16243,1 >>Buy Formula: Runed Arcanite Rod
@@ -858,8 +858,8 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Engineering
 
 step
-    .goto 1454/1,-4743.72,2038.13,-1
-    .goto 1458/0,144.16,1403.12,-1
+    .goto Orgrimmar,75.8,25.2,-1
+    .goto Undercity,76.0,74.2,-1
     >>Talk to |cRXP_FRIENDLY_Thund|r (Orgrimmar, recommended — Expert trainer is here too) or |cRXP_FRIENDLY_Graham Van Talen|r (Undercity)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -872,24 +872,24 @@ step
     .target Graham Van Talen
     .skill engineering,56,1
 step
-    .goto 1454/1,-4743.72,2038.13,-1
-    .goto 1458/0,144.16,1403.12,-1
+    .goto Orgrimmar,75.8,25.2,-1
+    .goto Undercity,76.0,74.2,-1
     >>Craft Apprentice Engineering recipes:
     *1-35: 56x Rough Blasting Powder (56 Rough Stone) — keep all
     *35-55: 28x Handful of Copper Bolts (28 Copper Bar) — keep all
     *55-56: 1x Arclight Spanner (6 Copper Bar) — keep this tool
     .skill engineering,56 >>Level Engineering to 56
 step
-    .goto 1454/1,-4743.72,2038.13,-1
-    .goto 1458/0,144.16,1403.12,-1
+    .goto Orgrimmar,75.8,25.2,-1
+    .goto Undercity,76.0,74.2,-1
     >>Talk to |cRXP_FRIENDLY_Nogg|r (Orgrimmar) or |cRXP_FRIENDLY_Franklin Lloyd|r (Undercity) (requires level 10, 5s)
     .maxskill engineering,150 >>Learn Journeyman Engineering
     .target Nogg
     .target Franklin Lloyd
     .skill engineering,150,1
 step
-    .goto 1454/1,-4743.72,2038.13,-1
-    .goto 1458/0,144.16,1403.12,-1
+    .goto Orgrimmar,75.8,25.2,-1
+    .goto Undercity,76.0,74.2,-1
     >>Craft Journeyman Engineering recipes (buy 25 Weak Flux from Engineering Supply vendor):
     *56-75: 28x Rough Copper Bomb (28 Copper Bar, 28 Handful of Copper Bolts, 56 Rough Blasting Powder, 28 Linen Cloth)
     *75-95: 51x Coarse Blasting Powder (51 Coarse Stone) — keep all
@@ -901,21 +901,21 @@ step
     .skill engineering,150 >>Level Engineering to 150
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1454/1,-4743.72,2038.13
+    .goto Orgrimmar,75.8,25.2
     >>Talk to |cRXP_FRIENDLY_Roxxik|r in Orgrimmar (requires level 20, 50s)
     *Shopping list (150-225): 30 Bronze Bar, 45 Wool Cloth, 15 Medium Leather, 4 Steel Bar, 122 Solid Stone, 75 Mithril Bar, 21 Mageweave Cloth, 3 Iron Bar, 3 Silk Cloth
     .maxskill engineering,225 >>Learn Expert Engineering
     .target Roxxik
     .skill engineering,200,1
 step
-    .goto 1454/1,-4743.72,2038.13
+    .goto Orgrimmar,75.8,25.2
     >>Craft Expert Engineering recipes:
     *150-160: 15x Bronze Framework (30 Bronze Bar, 15 Medium Leather, 15 Wool Cloth) — keep all
     *160-175: 15x Explosive Sheep (30 Heavy Blasting Powder, 15 Whirring Bronze Gizmo, 15 Bronze Framework, 30 Wool Cloth) — keep 5 if choosing Goblin
@@ -924,20 +924,20 @@ step
     *195-200: 6x Mithril Tube (18 Mithril Bar) — keep all 6 if choosing Gnomish
     .skill engineering,200 >>Level Engineering to 200
 step
-    .goto 1454/1,-4740.91,2038.13
+    .goto Orgrimmar,75.6,25.2
     >>Before leaving Orgrimmar, talk to |cRXP_FRIENDLY_Sovik|r and buy |cRXP_LOOT_Schematic: Thorium Widget|r (plus Schematic: Thorium Grenade 16041 if on a PvP ruleset)
     .buy 16042,1 >>Buy Schematic: Thorium Widget
     +Buy (or already know) Schematic: Thorium Widget
     .target Sovik
     .skill engineering,286,1
 step
-    .goto 1446/1,-3827.70,-7149.20
+    .goto Tanaris,52.3,27.7
     >>Talk to |cRXP_FRIENDLY_Buzzek Bracketswing|r outside the inn in Gadgetzan, Tanaris (or |cRXP_FRIENDLY_Kaylaena Springwhisper::249235|r in Mount Hyjal) (requires level 35, 5g)
     *Shopping list (225-300): 84 Mithril Bar, 88 Dense Stone, 174 Thorium Bar, 28 Runecloth
     .maxskill engineering,300 >>Learn Artisan Engineering
     .target Buzzek Bracketswing
 step
-    .goto 1446/1,-3827.70,-7149.20
+    .goto Tanaris,52.3,27.7
     >>Craft Artisan Engineering recipes:
     *200-215: 21x Unstable Trigger (21 Mithril Bar, 21 Mageweave Cloth, 21 Solid Blasting Powder) — keep 20
     *215-238: 40x Mithril Casing (120 Mithril Bar) — keep all 40
@@ -947,7 +947,7 @@ step
     .use 16042
     .skill engineering,286 >>Level Engineering to 286
 step
-    .goto 1452/1,-4633.80,6706.06
+    .goto Winterspring,60.8,38.6
     >>Talk to |cRXP_FRIENDLY_Xizzer Fizzbolt|r in Everlook, Winterspring (or Kor'gar in Riverglades) and buy |cRXP_LOOT_Schematic: Thorium Tube|r (BoP)
     .buy 16047,1 >>Buy Schematic: Thorium Tube
     +Buy (or already know) Schematic: Thorium Tube
@@ -955,7 +955,7 @@ step
     .skill engineering,300,1
 step
     #label travel1
-    .goto 1452/1,-4633.80,6706.06
+    .goto Winterspring,60.8,38.6
     >>Craft 15x Thorium Tube (90 Thorium Bar) — alt if you have the world-drop schematic: 14x Thorium Shells
     .use 16047
     .skill engineering,300 >>Level Engineering to 300
@@ -973,9 +973,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 First Aid
 
 step
-    .goto 1454/1,-4160.48,1484.02,-1
-    .goto 1458/0,169.09,1524.72,-1
-    .goto 1456/1,207.98,-997.55,-1
+    .goto Orgrimmar,34.2,84.4,-1
+    .goto Undercity,73.4,55.2,-1
+    .goto Thunder Bluff,29.6,21.2,-1
     >>Talk to |cRXP_FRIENDLY_Arnok|r (Orgrimmar), |cRXP_FRIENDLY_Mary Edras|r (Undercity), or |cRXP_FRIENDLY_Pand Stonebinder|r (Thunder Bluff)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -987,17 +987,17 @@ step
     .target Pand Stonebinder
     .skill firstaid,75,1
 step
-    .goto 1454/1,-4160.48,1484.02,-1
-    .goto 1458/0,169.09,1524.72,-1
-    .goto 1456/1,207.98,-997.55,-1
+    .goto Orgrimmar,34.2,84.4,-1
+    .goto Undercity,73.4,55.2,-1
+    .goto Thunder Bluff,29.6,21.2,-1
     >>Craft Apprentice First Aid (Bandages path — or 86x Minor Healing Potion with Peacebloom, Mild Spices, Empty Vial):
     *1-40: 50x Linen Bandage (50 Linen Cloth)
     *40-75: 49x Heavy Linen Bandage (98 Linen Cloth)
     .skill firstaid,75 >>Level First Aid to 75
 step
-    .goto 1454/1,-4160.48,1484.02,-1
-    .goto 1458/0,169.09,1524.72,-1
-    .goto 1456/1,207.98,-997.55,-1
+    .goto Orgrimmar,34.2,84.4,-1
+    .goto Undercity,73.4,55.2,-1
+    .goto Thunder Bluff,29.6,21.2,-1
     >>Talk to your First Aid trainer to learn Journeyman First Aid (and learn Silk Bandage before you leave at 150)
     .maxskill firstaid,150 >>Learn Journeyman First Aid
     .target Arnok
@@ -1005,9 +1005,9 @@ step
     .target Pand Stonebinder
     .skill firstaid,150,1
 step
-    .goto 1454/1,-4160.48,1484.02,-1
-    .goto 1458/0,169.09,1524.72,-1
-    .goto 1456/1,207.98,-997.55,-1
+    .goto Orgrimmar,34.2,84.4,-1
+    .goto Undercity,73.4,55.2,-1
+    .goto Thunder Bluff,29.6,21.2,-1
     >>Craft Journeyman First Aid (Bandages path — or 90-125 Simple Poultice + 125-150 Healing Potion if cheaper):
     *75-80: 16x Heavy Linen Bandage (32 Linen Cloth)
     *80-115: 55x Wool Bandage (55 Wool Cloth)
@@ -1016,14 +1016,14 @@ step
     .skill firstaid,150 >>Level First Aid to 150
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1445/1,-2891.25,-3097.00
+    .goto Dustwallow Marsh,36.5,30.4
     >>Talk to |cRXP_FRIENDLY_Balai Lok'Wein|r in Brackenwall Village, Dustwallow Marsh (or buy all three on the AH) and read |cRXP_LOOT_Expert First Aid - Under Wraps|r (requires First Aid 125)
     .buy 16084,1 >>Buy Expert First Aid - Under Wraps
     .buy 16112,1 >>Buy Manual: Heavy Silk Bandage
@@ -1035,7 +1035,7 @@ step
     .skill firstaid,225,1
 step
     #label travel1
-    .goto 1445/1,-2891.25,-3097.00
+    .goto Dustwallow Marsh,36.5,30.4
     >>Craft Expert First Aid bandages:
     *150-180: 47x Silk Bandage (47 Silk Cloth)
     *180-210: Use Manual: Heavy Silk Bandage (16112) and craft 47x Heavy Silk Bandage (94 Silk Cloth)
@@ -1045,13 +1045,13 @@ step
     .skill firstaid,225 >>Level First Aid to 225
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1417/0,-3509.40,-1018.60
+    .goto Arathi Highlands,73.4,36.9
     >>Bring ~90 Mageweave Cloth and ~70 Runecloth to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall, Arathi Highlands (requires level 35 and First Aid 225)
     *Put the Triage Bandages on your action bar, press CTRL+V for health bars, heal critically injured patients first, save 15, and turn in immediately
     .accept 6622 >>Accept Triage
@@ -1059,7 +1059,7 @@ step
     .target Doctor Gregory Victor
 step
     #label travel2
-    .goto 1417/0,-3509.40,-1018.60
+    .goto Arathi Highlands,73.4,36.9
     >>Learn each bandage from |cRXP_FRIENDLY_Doctor Gregory Victor|r and craft to 300:
     *225-240: 29x Mageweave Bandage (29 Mageweave Cloth)
     *240-260: 30x Heavy Mageweave Bandage (60 Mageweave Cloth)
@@ -1081,9 +1081,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Fishing (Standalone)
 
 step
-    .goto 1412/1,-241.07,-2350.08,-1
-    .goto 1411/1,-4775.22,-1068.40,-1
-    .goto 1420/0,-3.10,2300.88,-1
+    .goto Mulgore,44.2,63.8,-1
+    .goto Durotar,53.2,81.6,-1
+    .goto Tirisfal Glades,67.2,51.0,-1
     .goto 2521,45.0,48.4,-1
     >>Learn Apprentice Fishing from a starting-zone trainer (Uthan Stillwater in Mulgore, Lau'Tiki in Durotar, Clyde Kellen in Tirisfal Glades, or Fenn Fairweather / Baelann Swiftcurrent on Zephras Isle)
     *Buy a Fishing Pole (6256) and Shiny Baubles (6529) from the nearby Fishing Supply vendor
@@ -1093,17 +1093,17 @@ step
     .maxskill fishing,75 >>Learn Apprentice Fishing
     .skill fishing,75,1
 step
-    .goto 1412/1,-265.68,-2218.81,-1
-    .goto 1411/1,-4775.22,-1068.40,-1
-    .goto 1420/0,-3.10,2300.88,-1
+    .goto Mulgore,44.6,60.6,-1
+    .goto Durotar,53.2,81.6,-1
+    .goto Tirisfal Glades,67.2,51.0,-1
     .goto 2521,45.0,48.4,-1
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in any starting zone (NOT a capital city) until Fishing reaches 75
     .use 6529
     .skill fishing,75 >>Level Fishing to 75 in a starting zone
 step
-    .goto 1454/1,-4645.58,1884.62,-1
-    .goto 1456/1,-62.42,-1385.92,-1
-    .goto 1458/0,96.21,1686.00,-1
+    .goto Orgrimmar,68.8,41.6,-1
+    .goto Thunder Bluff,55.5,77.0,-1
+    .goto Undercity,81.0,30.0,-1
     >>Learn Journeyman Fishing (requires level 10 and Fishing 50) from |cRXP_FRIENDLY_Lumak|r (Orgrimmar), |cRXP_FRIENDLY_Kah Mistrunner|r (Thunder Bluff), or |cRXP_FRIENDLY_Armand Cromwell|r (Undercity)
     .maxskill fishing,150 >>Learn Journeyman Fishing
     .target Lumak
@@ -1111,21 +1111,21 @@ step
     .target Armand Cromwell
     .skill fishing,150,1
 step
-    .goto 1454/1,-4645.58,1884.62,-1
-    .goto 1456/1,-62.42,-1385.92,-1
-    .goto 1458/0,96.21,1686.00,-1
+    .goto Orgrimmar,68.8,41.6,-1
+    .goto Thunder Bluff,55.5,77.0,-1
+    .goto Undercity,81.0,30.0,-1
     >>Fish in any Horde capital city (or The Barrens / Silverpine Forest) until Fishing reaches 150 (use Nightcrawlers if fish get away)
     .skill fishing,150 >>Level Fishing to 150
 step
     #completewith travel1
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel1
-    .goto 1434/0,472.61,-14453.09
+    .goto Stranglethorn Vale,27.4,77.2
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy/read |cRXP_LOOT_Expert Fishing - The Bass and You|r (requires level 20 and Fishing 125), and buy plenty of |cRXP_LOOT_Bright Baubles|r
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .buy 6532,10 >>Buy Bright Baubles
@@ -1135,84 +1135,84 @@ step
     .skill fishing,225,1
 step
     #completewith travel2
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1445/1,-3390.00,-3608.00
+    .goto Dustwallow Marsh,46.0,45.0
     >>Apply |cRXP_LOOT_Bright Baubles|r and fish in Dustwallow Marsh until Fishing reaches 225
     .use 6532
     .skill fishing,225 >>Level Fishing to 225 in Dustwallow Marsh
 step
     #label travel2
-    .goto 1445/1,-4046.25,-4129.50
+    .goto Dustwallow Marsh,58.5,59.9
     >>Talk to |cRXP_FRIENDLY_Nat Pagle|r at Tidefury Cove (requires level 35 and Fishing 225)
     .accept 6607 >>Accept Nat Pagle, Angler Extreme
     .target Nat Pagle
 step
     #completewith travel3
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel3
-    .goto 1434/0,561.94,-13508.70
+    .goto Stranglethorn Vale,26.0,55.0
     >>Catch |cRXP_LOOT_Savage Coast Blue Sailfin|r along the west coast of Stranglethorn Vale
     .collect 16969,1,6607,1 >>Catch Savage Coast Blue Sailfin
 step
     #completewith travel4
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     #label travel4
-    .goto 1443/1,3154.20,-1676.58
+    .goto Desolace,24.0,71.0
     >>Catch |cRXP_LOOT_Sar'theris Striker|r along the coast at Shadowprey Village in Desolace
     .collect 16968,1,6607,1 >>Catch Sar'theris Striker
 step
     #completewith travel5
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel5
-    .goto 1435/0,-4296.78,-10744.82
+    .goto Swamp of Sorrows,90.4,73.5
     >>Catch |cRXP_LOOT_Misty Reed Mahi Mahi|r along the east coast of Swamp of Sorrows (Misty Reed Strand)
     .collect 16970,1,6607,1 >>Catch Misty Reed Mahi Mahi
 step
     #completewith travel6
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1444/1,1077.40,-4752.99
+    .goto Feralas,62.8,51.5
     >>Use |cRXP_LOOT_Bright Baubles|r and catch |cRXP_LOOT_Feralas Ahi|r in the Verdantis River, Feralas (west of the main road bridge)
     .use 6532
     .collect 16967,1,6607,1 >>Catch Feralas Ahi
 step
     #label travel6
-    .goto 1445/1,-4046.25,-4129.50
+    .goto Dustwallow Marsh,58.5,59.9
     >>Return to |cRXP_FRIENDLY_Nat Pagle|r in Dustwallow Marsh
     .turnin 6607 >>Turn in Nat Pagle, Angler Extreme (unlocks Artisan Fishing, cap 300)
     .target Nat Pagle
 step
-    .goto 1444/1,1077.40,-4752.99,-1
-    .goto 1446/1,-4911.00,-7715.00,-1
-    .goto 1425/0,-4655.00,-73.20,-1
-    .goto 1448/1,-1118.00,5139.84,-1
+    .goto Feralas,62.8,51.5,-1
+    .goto Tanaris,68.0,40.0,-1
+    .goto The Hinterlands,80.0,60.0,-1
+    .goto Felwood,48.0,52.0,-1
     >>Use |cRXP_LOOT_Bright Baubles|r and fish in Feralas, Felwood, The Hinterlands, Tanaris, Un'Goro Crater, or Western Plaguelands until Fishing reaches 300
     .use 6532
     .skill fishing,300 >>Level Fishing to 300
@@ -1230,9 +1230,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Herbalism
 
 step
-    .goto 1454/1,-4460.51,1903.34,-1
-    .goto 1458/0,355.14,1561.20,-1
-    .goto 1456/1,-2.91,-1131.18,-1
+    .goto Orgrimmar,55.6,39.6,-1
+    .goto Undercity,54.0,49.5,-1
+    .goto Thunder Bluff,49.8,40.4,-1
     >>Talk to |cRXP_FRIENDLY_Jandi|r (Orgrimmar), |cRXP_FRIENDLY_Martha Alliestar|r (Undercity), or |cRXP_FRIENDLY_Komin Winterhoof|r (Thunder Bluff)
     *Skyborne tip: pick Wild Harvest (247841) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
     *Turn on Find Herbs from the Professions window and drag it to your action bar (it resets when you die)
@@ -1242,16 +1242,16 @@ step
     .target Komin Winterhoof
     .skill herbalism,70,1
 step
-    .goto 1411/1,-4500.24,680.00,-1
-    .goto 1412/1,-351.84,-1989.10,-1
-    .goto 1420/0,502.92,2391.24,-1
+    .goto Durotar,48.0,32.0,-1
+    .goto Mulgore,46.0,55.0,-1
+    .goto Tirisfal Glades,56.0,48.0,-1
     .goto 2521,45.0,45.0,-1
     >>Gather Peacebloom, Silverleaf, and Earthroot (requires 15) in Durotar, Mulgore, Tirisfal Glades, or Zephras Isle until Herbalism reaches 70
     .skill herbalism,70 >>Level Herbalism to 70 in a starting zone
 step
-    .goto 1454/1,-4460.51,1903.34,-1
-    .goto 1458/0,355.14,1561.20,-1
-    .goto 1456/1,-2.91,-1131.18,-1
+    .goto Orgrimmar,55.6,39.6,-1
+    .goto Undercity,54.0,49.5,-1
+    .goto Thunder Bluff,49.8,40.4,-1
     >>Visit a capital Herbalism trainer (starting-zone junior trainers only teach up to 75)
     .maxskill herbalism,150 >>Learn Journeyman Herbalism (requires Herbalism 50)
     .target Jandi
@@ -1260,25 +1260,25 @@ step
     .skill herbalism,115,1
 step
     #completewith travel1
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel1
-    .goto 1421/0,1518.00,-237.00
+    .goto Silverpine Forest,46.0,68.0
     >>Gather Mageroyal, Briarthorn, and Stranglekelp (85+) in southern Silverpine Forest until Herbalism reaches 115
     .skill herbalism,115 >>Level Herbalism to 115 in Silverpine Forest
 step
-    .goto 1424/0,-469.00,-538.52,-1
-    .goto 1442/1,560.35,897.66,-1
+    .goto Hillsbrad Foothills,48.0,44.0,-1
+    .goto Stonetalon Mountains,55.0,62.0,-1
     >>Gather Bruiseweed, Wild Steelbloom, Stranglekelp, Kingsblood (125+), and Liferoot (150+) in Hillsbrad Foothills or Stonetalon Mountains until 125, then train Expert Herbalism
     .skill herbalism,125 >>Level Herbalism to 125
 step
-    .goto 1454/1,-4460.51,1903.34,-1
-    .goto 1458/0,355.14,1561.20,-1
-    .goto 1456/1,-2.91,-1131.18,-1
+    .goto Orgrimmar,55.6,39.6,-1
+    .goto Undercity,54.0,49.5,-1
+    .goto Thunder Bluff,49.8,40.4,-1
     >>Visit a capital Herbalism trainer to learn Expert Herbalism (requires Herbalism 125)
     .maxskill herbalism,225 >>Learn Expert Herbalism
     .target Jandi
@@ -1286,60 +1286,60 @@ step
     .target Komin Winterhoof
     .skill herbalism,170,1
 step
-    .goto 1424/0,-469.00,-538.52,-1
-    .goto 1442/1,560.35,897.66,-1
+    .goto Hillsbrad Foothills,48.0,44.0,-1
+    .goto Stonetalon Mountains,55.0,62.0,-1
     >>Continue gathering in Hillsbrad Foothills or Stonetalon Mountains until Herbalism reaches 170
     .skill herbalism,170 >>Level Herbalism to 170
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel2
-    .goto 1434/0,-76.16,-12530.28,-1
-    .goto 1417/0,-2811.00,-1453.00,-1
+    .goto Stranglethorn Vale,36.0,32.0,-1
+    .goto Arathi Highlands,54.0,55.0,-1
     >>Gather Kingsblood, Liferoot, Fadeleaf, Goldthorn, and Khadgar's Whisker (185+) in Stranglethorn Vale or Arathi Highlands until Herbalism reaches 205
     .skill herbalism,205 >>Level Herbalism to 205
 step
-    .goto 1454/1,-4460.51,1903.34,-1
-    .goto 1458/0,355.14,1561.20,-1
-    .goto 1456/1,-2.91,-1131.18,-1
+    .goto Orgrimmar,55.6,39.6,-1
+    .goto Undercity,54.0,49.5,-1
+    .goto Thunder Bluff,49.8,40.4,-1
     >>Visit a capital Herbalism trainer BEFORE heading to Tanaris or Searing Gorge (neither zone has a trainer)
     .maxskill herbalism,300 >>Learn Artisan Herbalism (requires Herbalism 200)
     .target Jandi
     .target Martha Alliestar
     .target Komin Winterhoof
 step
-    .goto 1446/1,-3531.00,-7623.00,-1
-    .goto 1427/0,-1393.88,-6843.50,-1
+    .goto Tanaris,48.0,38.0,-1
+    .goto Searing Gorge,48.0,50.0,-1
     >>Gather Purple Lotus and Firebloom in Tanaris or Searing Gorge until Herbalism reaches 230
     .skill herbalism,230 >>Level Herbalism to 230
 step
     #completewith travel3
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel3
-    .goto 1425/0,-3423.00,132.16
+    .goto The Hinterlands,48.0,52.0
     >>Gather Sungrass, Purple Lotus, Ghost Mushroom (245+, inside caves), and Golden Sansam in The Hinterlands until Herbalism reaches 270
     .skill herbalism,270 >>Level Herbalism to 270 in The Hinterlands
 step
     #completewith travel4
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     #label travel4
-    .goto 1448/1,-1118.00,5139.84
+    .goto Felwood,48.0,52.0
     >>Gather Sungrass, Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, and Plaguebloom in Felwood until Herbalism reaches 300
     .skill herbalism,300 >>Level Herbalism to 300 in Felwood
 ]])
@@ -1356,9 +1356,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Leatherworking
 
 step
-    .goto 1454/1,-4567.06,1852.80,-1
-    .goto 1458/0,199.78,1508.08,-1
-    .goto 1456/1,72.26,-1152.06,-1
+    .goto Orgrimmar,63.2,45.0,-1
+    .goto Undercity,70.2,57.8,-1
+    .goto Thunder Bluff,42.6,43.4,-1
     >>Talk to |cRXP_FRIENDLY_Kamari|r (Orgrimmar), |cRXP_FRIENDLY_Dan Golthas|r (Undercity), or |cRXP_FRIENDLY_Mak|r (Thunder Bluff)
     *When to buy materials: leather is usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -1369,18 +1369,18 @@ step
     .target Mak
     .skill leatherworking,70,1
 step
-    .goto 1454/1,-4567.06,1852.80,-1
-    .goto 1458/0,199.78,1508.08,-1
-    .goto 1456/1,72.26,-1152.06,-1
+    .goto Orgrimmar,63.2,45.0,-1
+    .goto Undercity,70.2,57.8,-1
+    .goto Thunder Bluff,42.6,43.4,-1
     >>Craft Apprentice Leatherworking recipes (buy Salt and Coarse Thread from the nearby Leatherworking Supply vendor):
     *1-30: 35x Light Leather (105 Ruined Leather Scraps)
     *30-40: 10x Cured Light Hide (10 Light Hide, 10 Salt) — keep all 10 (alt: 14x Light Armor Kit)
     *40-70: 30x Embossed Leather Gloves (90 Light Leather, 60 Coarse Thread)
     .skill leatherworking,70 >>Level Leatherworking to 70
 step
-    .goto 1454/1,-4561.46,1856.54,-1
-    .goto 1458/0,199.78,1508.08,-1
-    .goto 1456/1,72.26,-1152.06,-1
+    .goto Orgrimmar,62.8,44.6,-1
+    .goto Undercity,70.2,57.8,-1
+    .goto Thunder Bluff,42.6,43.4,-1
     >>Talk to |cRXP_FRIENDLY_Karolek|r (Orgrimmar), |cRXP_FRIENDLY_Arthur Moore|r (Undercity), or |cRXP_FRIENDLY_Tarn|r (Thunder Bluff) (requires level 10, 5s)
     .maxskill leatherworking,150 >>Learn Journeyman Leatherworking
     .target Karolek
@@ -1388,9 +1388,9 @@ step
     .target Tarn
     .skill leatherworking,150,1
 step
-    .goto 1454/1,-4561.46,1856.54,-1
-    .goto 1458/0,199.78,1508.08,-1
-    .goto 1456/1,72.26,-1152.06,-1
+    .goto Orgrimmar,62.8,44.6,-1
+    .goto Undercity,70.2,57.8,-1
+    .goto Thunder Bluff,42.6,43.4,-1
     >>Craft Journeyman Leatherworking recipes:
     *70-80: 10x Embossed Leather Pants (10 Cured Light Hide, 60 Light Leather, 20 Coarse Thread)
     *80-95: 20x Cured Medium Hide (20 Medium Hide, 20 Salt) — keep all 20
@@ -1402,21 +1402,21 @@ step
     .skill leatherworking,150 >>Level Leatherworking to 150
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1456/1,80.61,-1146.50
+    .goto Thunder Bluff,41.8,42.6
     >>Talk to |cRXP_FRIENDLY_Una|r in Thunder Bluff (requires level 20, 50s)
     *Shopping list (150-225): 292 Heavy Leather, 10 Iron Buckle, 390 Thick Leather, 50 Fine Thread, 134 Silken Thread
     .maxskill leatherworking,225 >>Learn Expert Leatherworking
     .target Una
     .skill leatherworking,205,1
 step
-    .goto 1456/1,80.61,-1146.50
+    .goto Thunder Bluff,41.8,42.6
     >>Craft Expert Leatherworking recipes:
     *150-165: 15x Barbaric Shoulders (120 Heavy Leather, 15 Cured Heavy Hide, 30 Fine Thread) — alt without hides: Pattern: Barbaric Leggings from Jandia in Thousand Needles
     *165-175: 10x Guardian Gloves (40 Heavy Leather, 10 Cured Heavy Hide, 10 Silken Thread)
@@ -1424,38 +1424,38 @@ step
     *185-205: 22x Nightscape Headband (110 Thick Leather, 44 Silken Thread)
     .skill leatherworking,205 >>Level Leatherworking to 205
 step
-    .goto 1444/1,271.20,-4354.56
+    .goto Feralas,74.4,42.9
     >>Talk to |cRXP_FRIENDLY_Hahrana Ironhide|r in Camp Mojache, Feralas (requires level 35, 5g)
     *Shopping list (225-265): 224 Thick Leather, 64 Silken Thread, 288 Rugged Leather, 36 Black Dye, 36 Rune Thread
     .maxskill leatherworking,300 >>Learn Artisan Leatherworking
     .target Hahrana Ironhide
 step
     #label travel1
-    .goto 1444/1,271.20,-4354.56
+    .goto Feralas,74.4,42.9
     >>Craft 36x Nightscape Pants (504 Thick Leather, 144 Silken Thread) from 205 to 235
     .skill leatherworking,235 >>Level Leatherworking to 235
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1420/0,-725.98,1740.65
+    .goto Tirisfal Glades,83.2,69.6
     >>Talk to |cRXP_FRIENDLY_Werg Thickblade|r at The Bulwark in Tirisfal Glades and buy |cRXP_LOOT_Pattern: Wicked Leather Gauntlets|r (BoP)
     .buy 15725,1 >>Buy Pattern: Wicked Leather Gauntlets
     +Buy (or already know) Pattern: Wicked Leather Gauntlets
     .target Werg Thickblade
     .skill leatherworking,265,1
 step
-    .goto 1420/0,-725.98,1740.65
+    .goto Tirisfal Glades,83.2,69.6
     >>Craft 36x Wicked Leather Gauntlets (288 Rugged Leather, 36 Black Dye, 36 Rune Thread) from 235 to 265
     *Alt if you have the pattern: Blue Suede Shoes, Wicked Leather Headband (255-265), or Charged Scorpid Bracers (255-265)
     .use 15725
     .skill leatherworking,265 >>Level Leatherworking to 265
 step
-    .goto 1423/0,-5762.13,1977.53
+    .goto Eastern Plaguelands,81.5,59.8
     >>Talk to |cRXP_FRIENDLY_Jase Farlane|r at Light's Hope Chapel in Eastern Plaguelands and buy |cRXP_LOOT_Pattern: Runic Leather Headband|r (BoP)
     .buy 15756,1 >>Buy Pattern: Runic Leather Headband
     +Buy (or already know) Pattern: Runic Leather Headband
@@ -1463,7 +1463,7 @@ step
     .skill leatherworking,300,1
 step
     #label travel2
-    .goto 1423/0,-5762.13,1977.53
+    .goto Eastern Plaguelands,81.5,59.8
     >>Craft 49x Runic Leather Headband (686 Rugged Leather, 490 Runecloth, 49 Rune Thread) from 265 to 300
     *Cheaper AH pattern alternatives: Tooled Leather Bracers (270-300), Blue Suede Bracers (275-300), Blue Suede Shoulders (265-290), Wicked Leather Belt (295-300)
     .use 15756
@@ -1483,38 +1483,38 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1413/1,-3963.45,-1461.98
+    .goto The Barrens,65.0,45.5
     >>Board the ship near Ratchet in The Barrens and pick the |cRXP_LOOT_Buccaneer's Strongboxes|r inside until Lockpicking reaches 100 (requires character level 20)
     *|cRXP_WARN_Do NOT open The Jewel of the Southsea|r at the bottom of the ship at low level — it spawns a hostile mob
     .skill lockpicking,100 >>Level Lockpicking to 100 at the ship near Ratchet
 step
     #label travel1
-    .goto 1440/1,979.12,3673.56
+    .goto Ashenvale,12.5,26.0
     >>Pick |cRXP_LOOT_Waterlogged Footlockers|r along the shore of Zoram Strand in Ashenvale until Lockpicking reaches 150 (requires character level 30)
     *At 110+ you can also open the underwater Waterlogged Footlockers
     .skill lockpicking,150 >>Level Lockpicking to 150 at Zoram Strand
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel2
-    .goto 1418/0,-3123.96,-6354.24
+    .goto Badlands,42.0,28.0
     >>Go to Angor Fortress in Badlands: pick |cRXP_LOOT_Battered Footlockers|r upstairs (150-175), then |cRXP_LOOT_Dented Footlockers|r downstairs (175-225; requires character level 45)
     .skill lockpicking,225 >>Level Lockpicking to 225 at Angor Fortress
 step
-    .goto 1427/0,-1304.64,-6873.24,-1
-    .goto 1446/1,-5256.00,-8037.00,-1
+    .goto Searing Gorge,44.0,52.0,-1
+    .goto Tanaris,73.0,47.0,-1
     >>Pick |cRXP_LOOT_Dented Footlockers|r in The Slag Pit (Searing Gorge, recommended — lower part needs 200, upper part goes all the way to 300) OR Lost Rigger Cove (Tanaris east coast) until Lockpicking reaches 300 (requires character level 60)
     .skill lockpicking,300 >>Level Lockpicking to 300 in The Slag Pit or Lost Rigger Cove
 ]])
@@ -1531,9 +1531,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Mining
 
 step
-    .goto 1454/1,-4704.46,2021.28,-1
-    .goto 1458/0,334.04,1638.64,-1
-    .goto 1456/1,157.86,-1252.29,-1
+    .goto Orgrimmar,73.0,27.0,-1
+    .goto Undercity,56.2,37.4,-1
+    .goto Thunder Bluff,34.4,57.8,-1
     >>Talk to |cRXP_FRIENDLY_Makaru|r (Orgrimmar), |cRXP_FRIENDLY_Brom Killian|r (Undercity), or |cRXP_FRIENDLY_Brek Stonehoof|r (Thunder Bluff)
     *Buy a Mining Pick (2901) from the Mining Supplier near your trainer — keep it in your bags
     *Skyborne tip: pick Mining for Dummies (247840) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
@@ -1547,16 +1547,16 @@ step
     .target Brek Stonehoof
     .skill mining,65,1
 step
-    .goto 1411/1,-4500.24,680.00,-1
-    .goto 1412/1,-351.84,-1989.10,-1
-    .goto 1420/0,141.48,2481.60,-1
+    .goto Durotar,48.0,32.0,-1
+    .goto Mulgore,46.0,55.0,-1
+    .goto Tirisfal Glades,64.0,45.0,-1
     .goto 2521,45.0,45.0,-1
     >>Mine Copper Veins in Durotar (recommended), Mulgore, Tirisfal Glades, or Zephras Isle (and smelt Copper Ore at a forge) until Mining reaches 65
     .skill mining,65 >>Level Mining to 65
 step
-    .goto 1454/1,-4704.46,2021.28,-1
-    .goto 1458/0,334.04,1638.64,-1
-    .goto 1456/1,157.86,-1252.29,-1
+    .goto Orgrimmar,73.0,27.0,-1
+    .goto Undercity,56.2,37.4,-1
+    .goto Thunder Bluff,34.4,57.8,-1
     >>Visit a capital Mining trainer (starting-zone junior trainers only teach up to 75) and smelt any Copper/Tin into Bronze Bars (up to ~105)
     .maxskill mining,150 >>Learn Journeyman Mining (requires Mining 50)
     .target Makaru
@@ -1564,15 +1564,15 @@ step
     .target Brek Stonehoof
     .skill mining,125,1
 step
-    .goto 1421/0,1434.00,435.00,-1
-    .goto 1424/0,-469.00,-538.52,-1
-    .goto 1413/1,-2646.16,-1225.52,-1
+    .goto Silverpine Forest,48.0,44.0,-1
+    .goto Hillsbrad Foothills,48.0,44.0,-1
+    .goto The Barrens,52.0,42.0,-1
     >>Mine Tin (65+) and Silver (75+) in Silverpine Forest, Hillsbrad Foothills, or The Barrens until Mining reaches 125
     .skill mining,125 >>Level Mining to 125
 step
-    .goto 1454/1,-4704.46,2021.28,-1
-    .goto 1458/0,334.04,1638.64,-1
-    .goto 1456/1,157.86,-1252.29,-1
+    .goto Orgrimmar,73.0,27.0,-1
+    .goto Undercity,56.2,37.4,-1
+    .goto Thunder Bluff,34.4,57.8,-1
     >>Visit a capital Mining trainer to learn Expert Mining (and Smelt Iron / Smelt Gold at 155)
     .maxskill mining,225 >>Learn Expert Mining (requires Mining 125)
     .target Makaru
@@ -1580,21 +1580,21 @@ step
     .target Brek Stonehoof
     .skill mining,175,1
 step
-    .goto 1441/1,-2413.00,-5374.84,-1
-    .goto 1417/0,-2811.00,-1453.00,-1
-    .goto 1443/1,1895.60,-987.04,-1
+    .goto Thousand Needles,45.0,48.0,-1
+    .goto Arathi Highlands,54.0,55.0,-1
+    .goto Desolace,52.0,48.0,-1
     >>Mine Iron Deposits (125+) and Gold Veins (155+) in Thousand Needles (safest around level 30), Riverglades (best for high level/mount), Arathi Highlands, or Desolace until Mining reaches 175
     *Optional shortcut: smelt 20 Iron Ore (125-138) and 25 Gold Ore (155-175)
     .skill mining,175 >>Level Mining to 175
 step
-    .goto 1425/0,-3423.00,132.16,-1
-    .goto 1446/1,-3531.00,-7623.00,-1
+    .goto The Hinterlands,48.0,52.0,-1
+    .goto Tanaris,48.0,38.0,-1
     >>Mine Mithril Deposits (175+) in The Hinterlands or Tanaris until Mining reaches 200, then learn Artisan Mining
     .skill mining,200 >>Level Mining to 200
 step
-    .goto 1454/1,-4704.46,2021.28,-1
-    .goto 1458/0,334.04,1638.64,-1
-    .goto 1456/1,157.86,-1252.29,-1
+    .goto Orgrimmar,73.0,27.0,-1
+    .goto Undercity,56.2,37.4,-1
+    .goto Thunder Bluff,34.4,57.8,-1
     >>Visit a capital Mining trainer to learn Artisan Mining (requires Mining 200)
     .maxskill mining,300 >>Learn Artisan Mining
     .target Makaru
@@ -1602,21 +1602,21 @@ step
     .target Brek Stonehoof
     .skill mining,245,1
 step
-    .goto 1425/0,-3423.00,132.16,-1
-    .goto 1446/1,-3531.00,-7623.00,-1
+    .goto The Hinterlands,48.0,52.0,-1
+    .goto Tanaris,48.0,38.0,-1
     >>Continue mining Mithril and Truesilver (230+) in The Hinterlands or Tanaris until Mining reaches 245
     .skill mining,245 >>Level Mining to 245
 step
-    .goto 1449/1,-1317.00,-7150.68,-1
-    .goto 1419/0,-2984.00,-11504.86,-1
-    .goto 1448/1,-1118.00,5139.84,-1
+    .goto Un'Goro Crater,50.0,48.0,-1
+    .goto Blasted Lands,52.0,42.0,-1
+    .goto Felwood,48.0,52.0,-1
     >>Mine Small Thorium Veins (245+), Mithril, and Truesilver in Un'Goro Crater, Blasted Lands, or Felwood until Mining reaches 275
     .skill mining,275 >>Level Mining to 275
 step
-    .goto 1449/1,-1317.00,-7150.68,-1
-    .goto 1423/0,-4493.04,2258.50,-1
-    .goto 1452/1,-4293.00,6261.16,-1
-    .goto 1428/0,-1790.08,-7889.88,-1
+    .goto Un'Goro Crater,50.0,48.0,-1
+    .goto Eastern Plaguelands,52.0,50.0,-1
+    .goto Winterspring,56.0,48.0,-1
+    .goto Burning Steppes,52.0,44.0,-1
     >>Mine Rich Thorium Veins (275+) and Small Thorium Veins in Un'Goro Crater, Eastern Plaguelands, Winterspring, or Burning Steppes until Mining reaches 300
     .skill mining,300 >>Level Mining to 300
 ]])
@@ -1633,9 +1633,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Skinning
 
 step
-    .goto 1454/1,-4567.06,1850.93,-1
-    .goto 1458/0,195.95,1502.96,-1
-    .goto 1456/1,53.46,-1150.67,-1
+    .goto Orgrimmar,63.2,45.2,-1
+    .goto Undercity,70.6,58.6,-1
+    .goto Thunder Bluff,44.4,43.2,-1
     >>Talk to |cRXP_FRIENDLY_Thuwd|r (Orgrimmar), |cRXP_FRIENDLY_Killian Hagey|r (Undercity), or |cRXP_FRIENDLY_Mooranta|r (Thunder Bluff)
     *Buy a Skinning Knife (7005) from the Leatherworking Supply / General Goods vendor — keep it in your bags
     *Skyborne tip: pick Pelt Collecting for Beginners (247846) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
@@ -1648,21 +1648,21 @@ step
     .skill skinning,75,1
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1411/1,-4288.72,-377.50
+    .goto Durotar,44.0,62.0
     >>Skin Mottled Boars in the Valley of Trials, Durotar (or any starting zone beasts — in Forever, starting-area mobs give skillups all the way to 75)
     .mob Mottled Boar
     .skill skinning,75 >>Level Skinning to 75
 step
-    .goto 1454/1,-4567.06,1850.93,-1
-    .goto 1413/1,-1886.19,-2387.55,-1
-    .goto 1456/1,53.46,-1150.67,-1
+    .goto Orgrimmar,63.2,45.2,-1
+    .goto The Barrens,44.5,59.2,-1
+    .goto Thunder Bluff,44.4,43.2,-1
     >>Learn Journeyman Skinning from |cRXP_FRIENDLY_Thuwd|r (Orgrimmar), |cRXP_FRIENDLY_Dranh|r (Camp Taurajo, The Barrens), or |cRXP_FRIENDLY_Mooranta|r (Thunder Bluff) (requires Skinning 50)
     .maxskill skinning,150 >>Learn Journeyman Skinning
     .target Thuwd
@@ -1670,15 +1670,15 @@ step
     .target Mooranta
     .skill skinning,125,1
 step
-    .goto 1413/1,-3254.14,-2036.24
+    .goto The Barrens,58.0,54.0
     >>Kill and skin Sunscale Scytheclaws, Zhevra Chargers, and Ornery Plainstriders west of Northwatch Hold in The Barrens until Skinning reaches 125 (then train Expert Skinning)
     .mob Sunscale Scytheclaw
     .mob Zhevra Charger
     .mob Ornery Plainstrider
     .skill skinning,125 >>Level Skinning to 125 in The Barrens
 step
-    .goto 1413/1,-1886.19,-2387.55,-1
-    .goto 1454/1,-4567.06,1850.93,-1
+    .goto The Barrens,44.5,59.2,-1
+    .goto Orgrimmar,63.2,45.2,-1
     >>Visit |cRXP_FRIENDLY_Dranh|r in Camp Taurajo (or a capital trainer) to learn Expert Skinning (requires Skinning 125)
     .maxskill skinning,225 >>Learn Expert Skinning
     .target Dranh
@@ -1686,46 +1686,46 @@ step
     .skill skinning,150,1
 step
     #label travel1
-    .goto 1413/1,-3254.14,-2036.24
+    .goto The Barrens,58.0,54.0
     >>Finish skinning around the raptor camp west of Northwatch Hold until Skinning reaches 150
     .skill skinning,150 >>Level Skinning to 150 in The Barrens
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1424/0,-373.00,-282.56
+    .goto Hillsbrad Foothills,45.0,32.0
     >>In Hillsbrad Foothills outside Foothill Caverns, kill and skin Vicious Gray Bears and Starving Mountain Lions until Skinning reaches 160 (or go to Duskwood Rotting Orchard)
     .mob Vicious Gray Bear
     .mob Starving Mountain Lion
     .skill skinning,160 >>Level Skinning to 160 outside Foothill Caverns
 step
     #label travel2
-    .goto 1424/0,-405.00,-261.23
+    .goto Hillsbrad Foothills,46.0,31.0
     >>Enter Foothill Caverns and kill/skin Cave Yetis and Ferocious Yetis until Skinning reaches 225
     .mob Cave Yeti
     .mob Ferocious Yeti
     .skill skinning,225 >>Level Skinning to 225 in Foothill Caverns
 step
     #completewith travel3
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1444/1,264.25,-4359.19,-1
-    .goto 1454/1,-4567.06,1850.93,-1
+    .goto Feralas,74.5,43.0,-1
+    .goto Orgrimmar,63.2,45.2,-1
     >>Talk to |cRXP_FRIENDLY_Kulleg Stonehorn|r in Camp Mojache, Feralas (or a capital trainer) to learn Artisan Skinning (requires Skinning 200)
     .maxskill skinning,300 >>Learn Artisan Skinning
     .target Kulleg Stonehorn
     .target Thuwd
 step
-    .goto 1444/1,1619.50,-4961.48
+    .goto Feralas,55.0,56.0
     >>Ride to the yeti cave at Feral Scar Vale in southern Feralas and kill/skin Feral Scar Yetis, Enraged Feral Scars, and (at 230+) Hulking Feral Scars until Skinning reaches 280
     .mob Feral Scar Yeti
     .mob Enraged Feral Scar
@@ -1733,7 +1733,7 @@ step
     .skill skinning,280 >>Level Skinning to 280 in Feral Scar Vale
 step
     #label travel3
-    .goto 1449/1,-651.00,-7076.70
+    .goto Un'Goro Crater,32.0,45.0
     >>Fly to Marshal's Refuge and kill/skin Diemetradons, Pterrordaxes, Elder Diemetradons, and Frenzied Pterrordaxes in western Un'Goro Crater until Skinning reaches 300
     .mob Diemetradon
     .mob Pterrordax
@@ -1754,9 +1754,9 @@ RXPGuides.RegisterGuide([[
 #displayname 1-300 Tailoring
 
 step
-    .goto 1454/1,-4567.06,1807.87,-1
-    .goto 1458/0,199.78,1687.28,-1
-    .goto 1456/1,51.38,-1164.59,-1
+    .goto Orgrimmar,63.2,49.8,-1
+    .goto Undercity,70.2,29.8,-1
+    .goto Thunder Bluff,44.6,45.2,-1
     >>Talk to |cRXP_FRIENDLY_Snang|r (Orgrimmar), |cRXP_FRIENDLY_Victor Ward|r (Undercity), or |cRXP_FRIENDLY_Vhan|r (Thunder Bluff)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -1767,17 +1767,17 @@ step
     .target Vhan
     .skill tailoring,55,1
 step
-    .goto 1454/1,-4567.06,1807.87,-1
-    .goto 1458/0,199.78,1687.28,-1
-    .goto 1456/1,51.38,-1164.59,-1
+    .goto Orgrimmar,63.2,49.8,-1
+    .goto Undercity,70.2,29.8,-1
+    .goto Thunder Bluff,44.6,45.2,-1
     >>Craft Apprentice Tailoring recipes (buy 28 Coarse Thread from Tailoring Supply vendor):
     *1-30: 30x Bolt of Linen Cloth (60 Linen Cloth) — keep all
     *30-55: 28x Linen Belt (28 Bolt of Linen Cloth, 28 Coarse Thread)
     .skill tailoring,55 >>Level Tailoring to 55
 step
-    .goto 1454/1,-4567.06,1807.87,-1
-    .goto 1458/0,199.78,1687.28,-1
-    .goto 1456/1,51.38,-1164.59,-1
+    .goto Orgrimmar,63.2,49.8,-1
+    .goto Undercity,70.2,29.8,-1
+    .goto Thunder Bluff,44.6,45.2,-1
     >>Talk to |cRXP_FRIENDLY_Magar|r (Orgrimmar), |cRXP_FRIENDLY_Rhiannon Davis|r (Undercity), or |cRXP_FRIENDLY_Tepa|r (Thunder Bluff) (requires level 10, 5s)
     .maxskill tailoring,150 >>Learn Journeyman Tailoring
     .target Magar
@@ -1785,9 +1785,9 @@ step
     .target Tepa
     .skill tailoring,140,1
 step
-    .goto 1454/1,-4567.06,1807.87,-1
-    .goto 1458/0,199.78,1687.28,-1
-    .goto 1456/1,51.38,-1164.59,-1
+    .goto Orgrimmar,63.2,49.8,-1
+    .goto Undercity,70.2,29.8,-1
+    .goto Thunder Bluff,44.6,45.2,-1
     >>Craft Journeyman Tailoring recipes (buy 82 Fine Thread, 10 Blue Dye):
     *55-80: 37x Bolt of Woolen Cloth (111 Wool Cloth) — keep all
     *80-95: 22x Woolen Cape (22 Bolt of Woolen Cloth, 22 Fine Thread)
@@ -1798,20 +1798,20 @@ step
     .skill tailoring,140 >>Level Tailoring to 140
 step
     #completewith travel1
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1458/0,199.78,1687.28
+    .goto Undercity,70.2,29.8
     >>Talk to |cRXP_FRIENDLY_Josef Gregorian|r in Undercity (requires level 20, 50s)
     *Shopping list (150-225): 592 Silk Cloth, 605 Mageweave Cloth, 115 Runecloth, 42 Fine Thread, 74 Red Dye, 98 Silken Thread
     .maxskill tailoring,225 >>Learn Expert Tailoring
     .target Josef Gregorian
     .skill tailoring,200,1
 step
-    .goto 1458/0,199.78,1687.28
+    .goto Undercity,70.2,29.8
     >>Craft Expert Tailoring recipes:
     *140-150: 23x Bolt of Mageweave (115 Mageweave Cloth) — keep all (144 total needed by 225)
     *150-171: 21x Crimson Silk Vest (84 Bolt of Silk Cloth, 42 Red Dye, 42 Fine Thread)
@@ -1819,14 +1819,14 @@ step
     *185-200: 22x Black Mageweave Leggings (44 Bolt of Mageweave, 66 Silken Thread)
     .skill tailoring,200 >>Level Tailoring to 200
 step
-    .goto 1424/0,-971.40,-43.66
+    .goto Hillsbrad Foothills,63.7,20.8
     >>Talk to |cRXP_FRIENDLY_Daryl Stack|r in Tarren Mill, Hillsbrad Foothills (requires level 35, 5g)
     *Vendor materials (200-300): 44 Heavy Silken Thread, 34 Red Dye, 132 Rune Thread
     .maxskill tailoring,300 >>Learn Artisan Tailoring
     .target Daryl Stack
 step
     #label travel1
-    .goto 1424/0,-971.40,-43.66
+    .goto Hillsbrad Foothills,63.7,20.8
     >>Craft Artisan Tailoring recipes:
     *200-205: 5x Black Mageweave Shoulders (15 Bolt of Mageweave, 10 Heavy Silken Thread)
     *205-215: 23x Bolt of Runecloth (115 Runecloth) — keep all (311 total needed by 280)
@@ -1835,33 +1835,33 @@ step
     .skill tailoring,240 >>Level Tailoring to 240
 step
     #completewith travel2
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1452/1,-4662.20,6772.32
+    .goto Winterspring,61.2,37.2
     >>Talk to |cRXP_FRIENDLY_Qia|r inside the bank building in Everlook, Winterspring and buy |cRXP_LOOT_Pattern: Runecloth Gloves|r (BoP)
     .buy 14481,1 >>Buy Pattern: Runecloth Gloves
     +Buy (or already know) Pattern: Runecloth Gloves
     .target Qia
     .skill tailoring,250,1
 step
-    .goto 1452/1,-4662.20,6772.32
+    .goto Winterspring,61.2,37.2
     >>Craft 11x Runecloth Gloves (44 Bolt of Runecloth, 44 Rugged Leather, 11 Rune Thread) from 240 to 250
     .use 14481
     .skill tailoring,250 >>Level Tailoring to 250
 step
-    .goto 1452/1,-4662.20,6772.32
+    .goto Winterspring,61.2,37.2
     >>Obtain |cRXP_LOOT_Pattern: Runecloth Cuffs|r (BoP) in Mount Hyjal (south of Winterspring; quest Threading a Solution 95769 from |cRXP_FRIENDLY_Kal'tinzan::265788|r in Elderwild, or bought from Pexmit) and craft 39x Runecloth Cuffs (195 Bolt of Runecloth, 39 Ironweb Spider Silk, 39 Rune Thread)
     *Alt (stay in Everlook): craft Runecloth Gloves to 260, then Pattern: Runecloth Shoulders (AH) to 280
     .use 254124
     .skill tailoring,280 >>Level Tailoring to 280
 step
     #label travel2
-    .goto 1452/1,-4662.20,6772.32
+    .goto Winterspring,61.2,37.2
     >>Craft from 280 to 300 using whichever pattern you have:
     *58x Runecloth Shoulders (406 Bolt of Runecloth, 116 Ironweb Spider Silk, 232 Rugged Leather, 58 Rune Thread — AH pattern)
     *Alt: 58x Wizardweave Turban (AH pattern) or Cenarion Circle patterns from Mishta in Silithus (requires a Loom)
@@ -1883,20 +1883,20 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1411/1,-4775.22,-1068.40
+    .goto Durotar,53.2,81.6
     >>Talk to |cRXP_FRIENDLY_Lau'Tiki|r on the coast south of Sen'jin Village
     .maxskill fishing,75 >>Learn Apprentice Fishing from Lau'Tiki
     .target Lau'Tiki
     .skill fishing,75,1
 step
-    .goto 1411/1,-4928.57,-779.35
+    .goto Durotar,56.1,73.4
     >>Talk to |cRXP_FRIENDLY_Zansoa|r in Sen'jin Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1908,14 +1908,14 @@ step
     .target Zansoa
     .skill fishing,75,1
 step
-    .goto 1411/1,-4775.22,-1068.40
+    .goto Durotar,53.2,81.6
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish on the coast next to |cRXP_FRIENDLY_Lau'Tiki|r until Fishing reaches 75
     *You will catch about 70 Raw Slitherskin Mackerel — keep all fish for Cooking
     .use 6529
     .skill fishing,75 >>Level Fishing to 75 on the coast south of Sen'jin Village
 step
     #label travel1
-    .goto 1411/1,-4775.22,-1068.40
+    .goto Durotar,53.2,81.6
     >>Talk to |cRXP_FRIENDLY_Lau'Tiki|r on the coast south of Sen'jin Village (requires character level 10)
     .maxskill fishing,150 >>Learn Journeyman Fishing from Lau'Tiki
     .target Lau'Tiki
@@ -1936,20 +1936,20 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1412/1,-241.07,-2350.08
+    .goto Mulgore,44.2,63.8
     >>Talk to |cRXP_FRIENDLY_Uthan Stillwater|r at Stonebull Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Uthan Stillwater
     .target Uthan Stillwater
     .skill fishing,75,1
 step
-    .goto 1412/1,-394.92,-2157.28
+    .goto Mulgore,46.7,59.1
     >>Talk to |cRXP_FRIENDLY_Harn Longcast|r in Bloodhoof Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1962,14 +1962,14 @@ step
     .target Harn Longcast
     .skill fishing,75,1
 step
-    .goto 1412/1,-265.68,-2218.81
+    .goto Mulgore,44.6,60.6
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Stonebull Lake until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all fish for Cooking
     .use 6529
     .skill fishing,75 >>Level Fishing to 75 in Stonebull Lake
 step
     #label travel1
-    .goto 1412/1,-241.07,-2350.08
+    .goto Mulgore,44.2,63.8
     >>Talk to |cRXP_FRIENDLY_Uthan Stillwater|r at Stonebull Lake (requires character level 10)
     .maxskill fishing,150 >>Learn Journeyman Fishing from Uthan Stillwater
     .target Uthan Stillwater
@@ -1990,19 +1990,19 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1420/0,-3.10,2300.88
+    .goto Tirisfal Glades,67.2,51.0
     >>Talk to |cRXP_FRIENDLY_Clyde Kellen|r at Brightwater Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Clyde Kellen
     .target Clyde Kellen
     .skill fishing,75,1
 step
-    .goto 1420/0,55.64,2041.85
+    .goto Tirisfal Glades,65.9,59.6
     >>Talk to |cRXP_FRIENDLY_Martine Tramblay|r at Death's Watch Waystation, south-east of Brill
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2014,14 +2014,14 @@ step
     .target Martine Tramblay
     .skill fishing,75,1
 step
-    .goto 1420/0,-3.10,2300.88
+    .goto Tirisfal Glades,67.2,51.0
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Brightwater Lake until Fishing reaches 75
     *You will catch about 30 Raw Brilliant Smallfish and 20 Raw Longjaw Mud Snapper, plus some Sickly Looking Fish and junk — keep your cooking fish
     .use 6529
     .skill fishing,75 >>Level Fishing to 75 in Brightwater Lake
 step
     #label travel1
-    .goto 1420/0,-3.10,2300.88
+    .goto Tirisfal Glades,67.2,51.0
     >>Talk to |cRXP_FRIENDLY_Clyde Kellen|r at Brightwater Lake (requires character level 10)
     .maxskill fishing,150 >>Learn Journeyman Fishing from Clyde Kellen
     .target Clyde Kellen
@@ -2092,86 +2092,86 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1413/1,-2074.66,-3380.68
+    .goto The Barrens,46.36,73.90
     >>|cRXP_WARN_You need level 14 for every quest of this chain|r
     *There is nothing to kill, but it crosses both continents, and Stranglethorn Vale, Duskwood and Arathi Highlands are for levels 20 to 45: stay on the roads
     .xp 14
 step
     #label travel1
-    .goto 1413/1,-2074.66,-3380.68
+    .goto The Barrens,46.36,73.90
     >>Click the |cRXP_PICK_Burned-Out Remains|r at the burned tower south of Camp Taurajo
     .accept 79007 >>Accept ... and that note you found
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1436/0,1707.65,-10582.83
+    .goto Westfall,37.41,50.70
     >>Travel to Westfall. Click the |cRXP_PICK_Burned-Out Remains|r at the Alexston Farmstead, or the plank beside them
     *Way there: zeppelin from Orgrimmar to Grom'gol, then the road north through Stranglethorn Vale and Duskwood
     *Westfall is an Alliance zone: keep away from Sentinel Hill
     .turnin 79007 >>Turn in ... and that note you found
 step
     #label travel2
-    .goto 1436/0,1709.40,-10584.46
+    .goto Westfall,37.36,50.77
     >>Click the |cRXP_PICK_Nailed Plank|r beside them
     .accept 79192 >>Accept Stepping Stones
 step
     #completewith travel3
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1442/1,1256.18,1204.80
+    .goto Stonetalon Mountains,40.75,52.57
     >>Travel to Stonetalon Mountains. Click the |cRXP_PICK_Pocket Litter|r at the abandoned camp past Sun Rock Retreat
     *Way there: your hearthstone if it is set in Kalimdor, or the zeppelin from Grom'gol back to Orgrimmar
     .turnin 79192 >>Turn in Stepping Stones
     .accept 79980 >>Accept Scramble
 step
     #label travel3
-    .goto 1442/1,1311.36,1294.36
+    .goto Stonetalon Mountains,39.62,49.82
     >>Click the |cRXP_PICK_Mound of Dirt|r, a short way north of the camp
     .turnin 79980 >>Turn in Scramble
     .accept 79974 >>Accept Wet Job
 step
     #completewith travel4
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto 1432/0,-3357.83,-4724.50
+    .goto Loch Modan,49.45,12.86
     >>Travel to Loch Modan. Click the |cRXP_PICK_Carved Figurine|r on the Stonewrought Dam
     *Way there: zeppelin from Orgrimmar to Undercity, then the road through Silverpine Forest, Hillsbrad Foothills, Arathi Highlands and Wetlands
     .turnin 79974 >>Turn in Wet Job
     .accept 79975 >>Accept Eagle's Fist
 step
-    .goto 1417/0,-1676.28,-712.36
+    .goto Arathi Highlands,22.48,24.14
     >>Go north through Wetlands and over the Thandol Span. Click the |cRXP_PICK_Messenger Bag|r at Thoradin's Wall, on the border with Hillsbrad Foothills
     .turnin 79975 >>Turn in Eagle's Fist
     .accept 79976 >>Accept This Must Be The Place
 step
-    .goto 1417/0,-1676.28,-712.60
+    .goto Arathi Highlands,22.48,24.15
     >>Click the |cRXP_PICK_Hastily Rolled-Up Satchel|r right beside it, not the Messenger Bag again
     .turnin 79976 >>Turn in This Must Be The Place
     .collect 211527,1 >>You get the Cozy Sleeping Bag
 step
     #label travel4
-    .goto 1417/0,-1676.28,-712.60
+    .goto Arathi Highlands,22.48,24.15
     >>How to use the |cRXP_LOOT_Cozy Sleeping Bag|r:
     *Put it down outside inns and cities, step onto it and stay still
     *Each minute of rest adds 1% experience, up to 3%. The bag has a cooldown of an hour
@@ -2195,9 +2195,9 @@ RXPGuides.RegisterGuide([[
 -- ============================================================================
 
 step
-    .goto 1456/1,-62.42,-1385.92,-1
-    .goto 1454/1,-4645.58,1884.62,-1
-    .goto 1458/0,96.21,1686.00,-1
+    .goto Thunder Bluff,55.5,77.0,-1
+    .goto Orgrimmar,68.8,41.6,-1
+    .goto Undercity,81.0,30.0,-1
     >>Fish in your closest Horde capital city until Fishing reaches 130:
     *Thunder Bluff (recommended): pond near the Auction House
     *Orgrimmar: pond in the Valley of Honor by the Fishing trainer
@@ -2205,8 +2205,8 @@ step
     *Expected catch: ~20 Raw Brilliant Smallfish, ~60 Raw Longjaw Mud Snapper, ~30 Raw Bristle Whisker Catfish
     .skill fishing,130 >>Level Fishing to 130 in a Horde capital city
 step
-    .goto 1456/1,-15.44,-1215.40,-1
-    .goto 1458/0,275.54,1602.16,-1
+    .goto Thunder Bluff,51.0,52.5,-1
+    .goto Undercity,62.3,43.1,-1
     >>Buy |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r from |cRXP_FRIENDLY_Naal Mistrunner|r in Thunder Bluff or |cRXP_FRIENDLY_Ronald Burch|r in Undercity
     *Also buy |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r (Naal Mistrunner in Thunder Bluff / Lizbeth Cromwell in Undercity) and |cRXP_LOOT_Recipe: Brilliant Smallfish|r (Sewa Mistrunner in Thunder Bluff) if you don't have them yet
     *Nobody sells these recipes in Orgrimmar — use Thunder Bluff, Undercity, or the Auction House
@@ -2218,9 +2218,9 @@ step
     .target Ronald Burch
     .skill cooking,175,1
 step
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
-    .goto 1454/1,-4485.75,1768.56,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
+    .goto Orgrimmar,57.4,54.0,-1
     >>Talk to |cRXP_FRIENDLY_Aska Mistrunner|r (Thunder Bluff), |cRXP_FRIENDLY_Eunice Burch|r (Undercity), or |cRXP_FRIENDLY_Zamja|r (Orgrimmar)
     .maxskill cooking,75 >>Learn Apprentice Cooking
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
@@ -2230,18 +2230,18 @@ step
     .target Zamja
     .skill cooking,50,1
 step
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
-    .goto 1454/1,-4485.75,1768.56,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
+    .goto Orgrimmar,57.4,54.0,-1
     >>Learn |cRXP_LOOT_Recipe: Brilliant Smallfish|r (or |cRXP_LOOT_Recipe: Slitherskin Mackerel|r if you fished in Durotar) and cook your fish until Cooking reaches 50
     *If you are a few points short of 50, catch and cook a few more
     .use 6325
     .use 6326
     .skill cooking,50 >>Level Cooking to 50 with Brilliant Smallfish or Slitherskin Mackerel
 step
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
-    .goto 1454/1,-4485.75,1768.56,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
+    .goto Orgrimmar,57.4,54.0,-1
     >>Talk to your Cooking trainer again to learn Journeyman Cooking
     .maxskill cooking,150 >>Learn Journeyman Cooking
     .target Aska Mistrunner
@@ -2249,9 +2249,9 @@ step
     .target Zamja
     .skill cooking,100,1
 step
-    .goto 1456/1,-12.31,-1219.58,-1
-    .goto 1458/0,277.46,1590.64,-1
-    .goto 1454/1,-4485.75,1768.56,-1
+    .goto Thunder Bluff,50.7,53.1,-1
+    .goto Undercity,62.1,44.9,-1
+    .goto Orgrimmar,57.4,54.0,-1
     >>Learn |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r and cook all your |cRXP_LOOT_Raw Longjaw Mud Snapper|r
     *Don't worry if you don't hit 100 yet — you will catch more Raw Longjaw Mud Snapper in Stonetalon Mountains
     .use 6328
@@ -2263,13 +2263,13 @@ step
 
 step
     #completewith next
-    .goto 1413/1,-3831.72,-995.82,30
+    .goto The Barrens,63.7,38.6,30
     >>Check the Auction House first for |cRXP_LOOT_Expert Fishing - The Bass and You|r (vendor 1g), |cRXP_LOOT_Recipe: Mithril Head Trout|r (vendor 22s), and |cRXP_LOOT_Recipe: Filet of Redgill|r (vendor 1g 60s). If you buy all three on the AH, skip Booty Bay and go straight to Stonetalon Mountains.
     >>Otherwise, travel to Ratchet in The Barrens and take the boat to Booty Bay
     .zoneskip Stranglethorn Vale
     .skill fishing,205,1
 step
-    .goto 1434/0,472.61,-14453.09
+    .goto Stranglethorn Vale,27.4,77.2
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy |cRXP_LOOT_Expert Fishing - The Bass and You|r, and read it (requires level 20 and Fishing 125)
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .use 16083
@@ -2277,7 +2277,7 @@ step
     .target Old Man Heming
     .skill fishing,205,1
 step
-    .goto 1434/0,421.56,-14329.72
+    .goto Stranglethorn Vale,28.2,74.3
     >>Talk to |cRXP_FRIENDLY_Kelsey Yance|r in Booty Bay
     .buy 17062,1 >>Buy Recipe: Mithril Head Trout
     .buy 13941,1 >>Buy Recipe: Filet of Redgill
@@ -2286,14 +2286,14 @@ step
     .skill cooking,250,1
 step
     #completewith travel1
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1442/1,819.15,1249.42
+    .goto Stonetalon Mountains,49.7,51.2
     >>Travel/fly to Sun Rock Retreat in Stonetalon Mountains and talk to |cRXP_FRIENDLY_Kulwia|r
     *Buy 7 Nightcrawlers: you need 2 until Fishing 150, and keep the other 5 for Dustwallow Marsh
     .buy 6530,7 >>Buy 7 Nightcrawlers
@@ -2301,32 +2301,32 @@ step
     .target Kulwia
     .skill fishing,205,1
 step
-    .goto 1442/1,877.74,1044.22
+    .goto Stonetalon Mountains,48.5,57.5
     >>Attach a |cRXP_LOOT_Nightcrawler|r and fish in the open water at Sun Rock Retreat until Fishing reaches 205
     *You will catch about 95 Raw Longjaw Mud Snapper and 145 Raw Bristle Whisker Catfish
     .use 6530
     .skill fishing,205 >>Level Fishing to 205 in Stonetalon Mountains
 step
-    .goto 1443/1,3055.31,-1640.60
+    .goto Desolace,26.2,69.8
     >>Fly to Shadowprey Village in Desolace and talk to |cRXP_FRIENDLY_Wulan|r (top floor of the eastern-most building)
     .buy 16072,1 >>Buy Expert Cookbook
     +Buy (or already know) Expert Cookbook
     .target Wulan
     .maxskill cooking,225,1
 step
-    .goto 1443/1,3149.70,-1592.64
+    .goto Desolace,24.1,68.2
     >>Talk to |cRXP_FRIENDLY_Innkeeper Sikewa|r in Shadowprey Village and buy 20 |cRXP_LOOT_Alterac Swiss|r for the Artisan Cooking quest later
     .buy 8932,20 >>Buy 20 Alterac Swiss
     .collect 8932,20 >>Buy 20 Alterac Swiss from Innkeeper Sikewa
     .target Innkeeper Sikewa
     .maxskill cooking,300,1
 step
-    .goto 1443/1,3149.70,-1592.64
+    .goto Desolace,24.1,68.2
     >>Cook any remaining |cRXP_LOOT_Raw Longjaw Mud Snapper|r until Cooking reaches 125, then read |cRXP_LOOT_Expert Cookbook|r immediately so you don't cap at 150
     .use 16072
     .maxskill cooking,225 >>Read Expert Cookbook at Cooking 125 (cap 225)
 step
-    .goto 1443/1,3149.70,-1592.64
+    .goto Desolace,24.1,68.2
     >>Learn |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r and cook all your |cRXP_LOOT_Raw Bristle Whisker Catfish|r
     *Don't worry if you stop slightly short of 175 — you will catch more Raw Bristle Whisker Catfish in Dustwallow Marsh
     .use 6330
@@ -2337,84 +2337,84 @@ step
 -- ============================================================================
 
 step
-    .goto 1413/1,-3720.26,-955.28
+    .goto The Barrens,62.6,38.0
     >>If you have no |cRXP_LOOT_Nightcrawlers|r left, buy 5 from |cRXP_FRIENDLY_Kilxx|r in Ratchet
     .buy 6530,5 >>Buy 5 Nightcrawlers
     .collect 6530,5 >>Have 5 Nightcrawlers for Dustwallow Marsh
     .target Kilxx
     .skill fishing,225,1
 step
-    .goto 1445/1,-3390.00,-3608.00
+    .goto Dustwallow Marsh,46.0,45.0
     >>Attach a |cRXP_LOOT_Nightcrawler|r and fish anywhere in the Dustwallow Marsh swamp until Fishing reaches 225
     *|cRXP_WARN_Do NOT fish in the ocean|r — stay in the inland swamp waters, and keep a Nightcrawler active so fish don't get away
     .use 6530
     .skill fishing,225 >>Level Fishing to 225 in Dustwallow Marsh swamp
 step
     #label travel1
-    .goto 1445/1,-4046.25,-4129.50
+    .goto Dustwallow Marsh,58.5,59.9
     >>Talk to |cRXP_FRIENDLY_Nat Pagle|r at Tidefury Cove (requires character level 35 and Fishing 225)
     .accept 6607 >>Accept Nat Pagle, Angler Extreme
     .target Nat Pagle
 step
     #completewith travel2
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel2
-    .goto 1434/0,561.94,-13508.70
+    .goto Stranglethorn Vale,26.0,55.0
     >>Fish along the west coast of Stranglethorn Vale (Savage Coast or Southern Savage Coast) for |cRXP_LOOT_Savage Coast Blue Sailfin|r
     *If you only catch Raw Mithril Head Trout and Raw Bristle Whisker Catfish, move to another spot along the coast (especially away from Grom'gol)
     .collect 16969,1,6607,1 >>Catch Savage Coast Blue Sailfin
 step
     #completewith travel3
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
     #label travel3
-    .goto 1443/1,3154.20,-1676.58
+    .goto Desolace,24.0,71.0
     >>Fish along the coast at Shadowprey Village in Desolace for |cRXP_LOOT_Sar'theris Striker|r
     *If you only catch Raw Mithril Head Trout and Raw Bristle Whisker Catfish, move to another spot along the coast
     .collect 16968,1,6607,1 >>Catch Sar'theris Striker
 step
     #completewith travel4
-    .goto 1411/1,-4648.30,1321.90,-1
-    .goto 1413/1,-3831.72,-995.82,-1
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
     >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/1415
     +I'm in the Eastern Kingdoms
 step
     #label travel4
-    .goto 1435/0,-4296.78,-10744.82
+    .goto Swamp of Sorrows,90.4,73.5
     >>Fish along the east coast of Swamp of Sorrows (Misty Reed Strand) for |cRXP_LOOT_Misty Reed Mahi Mahi|r
     *The small islands just off the coast keep you away from murlocs, just verify your subzone still says Misty Reed Strand
     .collect 16970,1,6607,1 >>Catch Misty Reed Mahi Mahi
 step
     #completewith travel5
-    .goto 1420/0,241.78,2054.50,-1
-    .goto 1434/0,215.45,-12441.37,-1
-    .goto 1434/0,568.32,-14278.67,-1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/1414
     +I'm in Kalimdor
 step
-    .goto 1444/1,201.70,-4419.42
+    .goto Feralas,75.4,44.3
     >>If you didn't save an |cRXP_LOOT_Aquadynamic Fish Attractor|r, buy |cRXP_LOOT_Bright Baubles|r from |cRXP_FRIENDLY_Sheendra Tallgrass|r in Camp Mojache before fishing in Verdantis River
     .buy 6532,2 >>Buy Bright Baubles
-    .goto 1444/1,1077.40,-4752.99
+    .goto Feralas,62.8,51.5
     >>Attach your |cRXP_LOOT_Aquadynamic Fish Attractor|r or |cRXP_LOOT_Bright Baubles|r and fish in the Verdantis River (just west of the main road bridge) for |cRXP_LOOT_Feralas Ahi|r
     .use 6533
     .use 6532
     .collect 16967,1,6607,1 >>Catch Feralas Ahi
     .target Sheendra Tallgrass
 step
-    .goto 1445/1,-4046.25,-4129.50
+    .goto Dustwallow Marsh,58.5,59.9
     >>Return to |cRXP_FRIENDLY_Nat Pagle|r in Dustwallow Marsh
     .turnin 6607 >>Turn in Nat Pagle, Angler Extreme (unlocks Artisan Fishing, cap 300)
     .target Nat Pagle
@@ -2424,12 +2424,12 @@ step
 -- ============================================================================
 
 step
-    .goto 1445/1,-3390.00,-3608.00
+    .goto Dustwallow Marsh,46.0,45.0
     >>Keep fishing in the Dustwallow Marsh swamp until Fishing reaches 255
     *|cRXP_WARN_Do NOT fish in the ocean|r — ocean catches Raw Rockscale Cod instead of Raw Mithril Head Trout
     .skill fishing,255 >>Level Fishing to 255 in Dustwallow Marsh swamp
 step
-    .goto 1445/1,-2886.00,-3146.00
+    .goto Dustwallow Marsh,36.4,31.8
     >>Return to Brackenwall Village (or drop a campfire) to cook:
     *1) Finish cooking any |cRXP_LOOT_Raw Bristle Whisker Catfish|r if Cooking is still below 175
     *2) Learn |cRXP_LOOT_Recipe: Mithril Head Trout|r and cook |cRXP_LOOT_Raw Mithril Head Trout|r until Cooking reaches 225
@@ -2442,26 +2442,26 @@ step
 -- ============================================================================
 
 step
-    .goto 1446/1,-3848.40,-7163.00
+    .goto Tanaris,52.6,28.0
     >>Fly to Gadgetzan in Tanaris and talk to |cRXP_FRIENDLY_Dirge Quikcleave|r inside the inn (requires level 35 and Cooking 225)
     *If you are high level, enable low-level quest tracking to see his exclamation mark
     .accept 6610 >>Accept Clamlette Surprise
     .target Dirge Quikcleave
 step
-    .goto 1446/1,-3531.00,-7531.00
+    .goto Tanaris,48.0,36.0
     >>Kill Rocs, Fire Rocs, and Searing Rocs around Tanaris for 12 |cRXP_LOOT_Giant Egg|r
     .collect 12207,12,6610,1 >>Collect 12 Giant Eggs
     .mob Roc
     .mob Fire Roc
     .mob Searing Roc
 step
-    .goto 1446/1,-4945.50,-7784.00
+    .goto Tanaris,68.5,41.5
     >>Kill Steeljaw Snappers and Surf Gliders along the eastern coast of Tanaris and open Big-mouth Clams for 10 |cRXP_LOOT_Zesty Clam Meat|r
     .collect 7974,10,6610,1 >>Collect 10 Zesty Clam Meat
     .mob Steeljaw Snapper
     .mob Surf Glider
 step
-    .goto 1446/1,-3848.40,-7163.00
+    .goto Tanaris,52.6,28.0
     >>Ensure you have 12 Giant Eggs, 10 Zesty Clam Meat, and 20 Alterac Swiss, then return to |cRXP_FRIENDLY_Dirge Quikcleave|r in Gadgetzan
     .turnin 6610 >>Turn in Clamlette Surprise (unlocks Artisan Cooking, cap 300)
     .target Dirge Quikcleave
@@ -2471,25 +2471,25 @@ step
 -- ============================================================================
 
 step
-    .goto 1444/1,201.70,-4419.42
+    .goto Feralas,75.4,44.3
     >>Fly to Camp Mojache in Feralas and talk to |cRXP_FRIENDLY_Sheendra Tallgrass|r
     .buy 6532,12 >>Buy 12 Bright Baubles
     .collect 6532,12 >>Buy 12 Bright Baubles from Sheendra Tallgrass
     .target Sheendra Tallgrass
     .skill fishing,300,1
 step
-    .goto 1444/1,1077.40,-4752.99
+    .goto Feralas,62.8,51.5
     >>Attach |cRXP_LOOT_Bright Baubles|r (reapply every 10 minutes) and fish in the Verdantis River / lakes in Feralas until Fishing reaches 300
     *|cRXP_WARN_Any lake or river in Feralas works EXCEPT Jademir Lake|r
     .use 6532
     .skill fishing,300 >>Level Fishing to 300 in Feralas
 step
-    .goto 1444/1,201.70,-4419.42
+    .goto Feralas,75.4,44.3
     >>Cook your remaining |cRXP_LOOT_Raw Mithril Head Trout|r into |cRXP_LOOT_Mithril Headed Trout|r until Cooking reaches 250
     .skill cooking,250 >>Level Cooking to 250 with Mithril Headed Trout
 step
     #label travel5
-    .goto 1444/1,201.70,-4419.42
+    .goto Feralas,75.4,44.3
     >>Learn |cRXP_LOOT_Recipe: Filet of Redgill|r and cook your |cRXP_LOOT_Raw Redgill|r into |cRXP_LOOT_Filet of Redgill|r until Cooking reaches 300
     *If you run out of Raw Redgill before 300, fish a little more in Feralas
     .use 13941
