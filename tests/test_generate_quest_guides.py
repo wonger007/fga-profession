@@ -693,8 +693,10 @@ class Travel(unittest.TestCase):
         return "#name Test\n\n" + "\n".join(f"step\n    .goto {zone},50,50\n    +Done" for zone in zones)
 
     def test_knows_every_zone_of_the_two_continents(self):
+        new = {"the Eastern Kingdoms": {"2548"}, "Kalimdor": {"2482", "2652"}}
         for number, name in enumerate(("the Eastern Kingdoms", "Kalimdor")):
-            self.assertEqual({z[0] for z in gen.ZONES.values() if z[2] == number}, set(travel.CONTINENTS[name]))
+            self.assertEqual({z[0] for z in gen.ZONES.values() if z[2] == number} | new[name], set(travel.CONTINENTS[name]))
+        self.assertEqual({z[1]: z[0] for z in gen.ZONES.values() if z[2] > 1}, travel.NEW_ZONES)
 
     def test_leaves_from_the_continent_the_player_is_on(self):
         for (_, there), (_, docks) in travel.CROSSINGS.items():
@@ -726,13 +728,28 @@ class Travel(unittest.TestCase):
         out = travel.add_travel("\n".join((start + rogue, all_, mage)), "Horde")
         self.assertIn("step\n    #completewith travel2\n", out)
         self.assertIn("step\n    #label travel2\n", out)
+        self.assertIn("step << Mage\n    #completewith travel3\n", out)  # after the last step for everyone
+        self.assertIn("step << Mage\n    #label travel3\n", out)
 
-    def test_every_travel_step_ends_with_a_step_the_same_players_have(self):
+    def test_every_step_on_a_continent_has_one_travel_step_beside_it(self):
+        """As RestedXP runs them: from where a travel step stands up to its label, for the players who have both."""
+        checked = 0
         for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
-            for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide")[1:]:
-                heads = {b: a for a, b in re.findall(r"(?m)^(step.*)\n    #completewith (travel\d+)$", guide)}
-                ends = {b: a for a, b in re.findall(r"(?m)^(step.*)\n    #label (travel\d+)$", guide)}
-                self.assertEqual(heads, ends, path)
+            for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
+                active = {}  # label: (head, continent)
+                for step in re.split(r"(?m)^(?=step\b)", guide)[1:]:
+                    head = step.split("\n", 1)[0]
+                    if m := re.search(r"#completewith (travel\d+)", step):
+                        active[m[1]] = head, re.search(r"The next steps are in (.*?):", step)[1]
+                        continue
+                    sides = {travel.CONTINENT_OF.get(z) for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", step)}
+                    if len(sides) == 1 and sides != {None} and "#completewith" not in step:
+                        self.assertEqual([(c, True) for c in sides], [(c, h in ("step", head)) for h, c in active.values()], (path, step))
+                        checked += 1
+                    if m := re.search(r"#label (travel\d+)", step):
+                        self.assertEqual(head, active.pop(m[1])[0], (path, step))
+                self.assertEqual({}, active, path)
+        self.assertGreater(checked, 5000)
 
     def test_keeps_the_tags_of_the_step_it_leads_to(self):
         body = self.guide("Westfall") + "\nstep << Rogue\n    .goto Tanaris,50,50\n    +Done"
@@ -744,9 +761,21 @@ class Travel(unittest.TestCase):
                 self.assertTrue(zone in travel.CONTINENT_OF or re.fullmatch(r"2\d{3}", zone), (path, zone))
                 self.assertTrue(0 <= float(x) <= 100 and 0 <= float(y) <= 100, (path, zone, x, y))
 
-    def test_new_zones_have_no_known_way(self):
-        out = travel.add_travel(self.guide("2482", "Tanaris"), "Horde")
-        self.assertNotIn("The next step", out)
+    def test_new_zones_belong_to_their_continent(self):
+        out = travel.add_travel(self.guide("2482", "Tanaris", "2548", "Badlands"), "Horde")
+        self.assertEqual(["Kalimdor", "the Eastern Kingdoms"], re.findall(r"The next steps are in (.*?):", out))
+        self.assertRegex(out, r"\.zoneskip .*Winterspring.*/2482/")
+
+    def test_no_way_to_or_from_the_islands(self):
+        self.assertNotIn("The next step", travel.add_travel(self.guide("2521"), "Horde"))
+        out = travel.add_travel(self.guide("2521", "Tanaris"), "Horde")  # for a player who skipped the island
+        self.assertRegex(out, r"The next steps are in Kalimdor.*\n    \.zoneskip .*/1414/2521\n")
+
+    def test_a_step_beside_the_next_one_stays_before_it(self):
+        beside = "\nstep\n    #completewith next\n    .goto The Barrens,63,38,30\n    +Take the boat\n"
+        out = travel.add_travel(self.guide("Tanaris") + beside + self.guide("Westfall").split("\n\n")[1], "Horde")
+        self.assertLess(out.index("in the Eastern Kingdoms"), out.index("Take the boat"))
+        self.assertRegex(out, r"Take the boat\nstep\n    #label travel2\n    \.goto Westfall")
 
     def stops(self, body):
         """Per step, the zone named in it."""
@@ -761,15 +790,22 @@ class Travel(unittest.TestCase):
     def test_names_the_zone_once(self):
         there = "\nstep\n    .goto Stormwind City,50,50\n    >>Go to {}\n    +Done"
         self.assertEqual(["Westfall", None], self.stops(self.guide("Westfall") + there.format("the bank in Stormwind")))
+        herbs = there.format("|cRXP_LOOT_Stormwind Seasoning Herbs|r")  # what a thing is called doesn't say where to go
+        self.assertEqual(["Westfall", "Stormwind City"], self.stops(self.guide("Westfall") + herbs))
         first = "\n" + there.format("the bank in Stormwind")
         self.assertEqual(["Stormwind City"], self.stops(first))  # the first step always names it
 
     def test_names_the_zone_for_players_who_skip_a_step(self):
-        for skipped in ("step << Rogue\n    .goto Duskwood,50,50", "step\n    .goto Duskwood,50,50\n    .isOnQuest 1"):
+        for skipped in ("step << Rogue\n    .goto Duskwood,50,50", "step\n    .goto Duskwood,50,50\n    .isOnQuest 1",
+                        "step\n    .goto Duskwood,50,50\n    .maxskill cooking,225,1"):
             body = self.guide("Westfall") + f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
             self.assertEqual(["Westfall", "Duskwood", "Duskwood"], self.stops(body))
             body = f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
             self.assertEqual(["Duskwood", "Duskwood"], self.stops(body))  # either may be a player's first step
+
+    def test_a_guide_for_one_class_starts_once(self):
+        body = "<< Alliance Rogue\n#name Test\n" + "".join(f"\nstep << Rogue\n    .goto {z},50,50\n    +Done" for z in ("Westfall", "Westfall", "Duskwood"))
+        self.assertEqual(["Start in", "Next stop"], re.findall(r">>(Start in|Next stop)", travel.name_zones(body)))
 
     def test_a_first_step_without_a_place_names_the_first_zone(self):
         self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))
