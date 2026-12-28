@@ -14,6 +14,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts
 
 import generate_quest_guides as gen  # noqa: E402
 import questiedb  # noqa: E402
+import travel  # noqa: E402
 import validate_guides as val  # noqa: E402
 
 WESTFALL, DEADMINES = 40, 1581
@@ -682,6 +683,48 @@ class Checks(unittest.TestCase):
         w = world({10: quest("Summoning", 1, kill=[3], sourceItemId=22)})
         self.assertEqual(gen.missing_tools(w, ".complete 10,1\n.use 22"), [])
         self.assertEqual(len(gen.missing_tools(w, ".complete 10,1")), 1)
+
+
+class Travel(unittest.TestCase):
+    """The steps that point to a boat or zeppelin, as RestedXP has no arrow to the other continent."""
+
+    @staticmethod
+    def guide(*zones):
+        return "#name Test\n\n" + "\n".join(f"step\n    .goto {zone},50,50\n    +Done" for zone in zones)
+
+    def test_knows_every_zone_of_the_two_continents(self):
+        for number, name in enumerate(("the Eastern Kingdoms", "Kalimdor")):
+            self.assertEqual({z[0] for z in gen.ZONES.values() if z[2] == number}, set(travel.CONTINENTS[name]))
+
+    def test_leaves_from_the_continent_the_player_is_on(self):
+        for (_, there), (_, docks) in travel.CROSSINGS.items():
+            for dock in docks:
+                self.assertNotEqual(there, travel.CONTINENT_OF[dock.split(",")[0]])
+
+    def test_a_crossing_gets_a_step_that_goes_away_on_arrival(self):
+        out = travel.add_travel(self.guide("Westfall", "Duskwood", "Tanaris", "Feralas"), "Alliance")
+        self.assertEqual(2, out.count("#completewith next"))  # at the start, where nobody knows, and before Tanaris
+        crossing = out[out.index("Duskwood,50"):out.index("Tanaris,50")]
+        self.assertIn(".goto Stormwind City,22.61,56.08,-1", crossing)
+        self.assertIn("The next step is in Kalimdor", crossing)
+        self.assertRegex(crossing, r"\.zoneskip .*Tanaris")
+        self.assertNotIn("The next step", out[out.index("Tanaris,50"):])
+
+    def test_keeps_the_tags_of_the_step_it_leads_to(self):
+        body = self.guide("Westfall") + "\nstep << Rogue\n    .goto Tanaris,50,50\n    +Done"
+        self.assertEqual(2, travel.add_travel(body, "Horde").count("step << Rogue"))
+
+    def test_new_zones_have_no_known_way(self):
+        out = travel.add_travel(self.guide("2482", "Tanaris"), "Horde")
+        self.assertNotIn("The next step", out)
+
+    def test_changes_nothing_else_in_the_guides(self):
+        for faction in ("Horde", "Alliance"):
+            for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt"):
+                body = path.read_text(encoding="utf-8").strip()
+                out = travel.add_travel(body, faction)
+                left = re.sub(r"(?m)^step[^\n]*\n    #completewith next\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next step is in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
+                self.assertEqual(body, left, path)
 
 
 if __name__ == "__main__":
