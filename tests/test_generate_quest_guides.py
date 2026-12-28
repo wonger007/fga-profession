@@ -1191,6 +1191,13 @@ class Travel(unittest.TestCase):
         # again only for who was too high a level for the steps that named it, and for whoever skipped them all
         self.assertEqual(["Westfall", "Duskwood", "Westfall", None, None, "Westfall", "Westfall", None], self.stops(body))
 
+    def test_a_step_for_who_has_a_quest_does_not_name_the_zone_for_the_others(self):
+        step = "\nstep\n    .goto Westfall,50,50\n    +Go on\n    {}.maxlevel 47"
+        for gate in (".isOnQuest 1", ".isQuestTurnedIn 1", ".turnin -1 >>Turn in", ".xp <40,1"):
+            gated = step.format(gate + "\n    ")
+            body = self.guide("Westfall", "Duskwood") + gated * 2 + step.format("") * 2
+            self.assertEqual(["Westfall", "Duskwood", "Westfall", None, "Westfall", None], self.stops(body), gate)
+
     def test_a_first_step_without_a_place_names_the_first_zone(self):
         self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))
 

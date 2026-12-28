@@ -1530,8 +1530,6 @@ step
     .target Bethor Iceshard
 step
     .goto Undercity,84.07,17.45
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
     .accept 357 >>Accept The Lich's Identity (level 5)
     .target Bethor Iceshard
@@ -1593,8 +1591,6 @@ step
     .target Captured Scarlet Zealot
 step
     .goto Tirisfal Glades,67.96,42.09
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Open |cRXP_PICK_Gunther's Books|r. Loot |cRXP_LOOT_The Lich's Spellbook|r (The Lich's Identity)
     .complete -357,1
     .isOnQuest 357
@@ -2981,8 +2977,6 @@ step
     .isOnQuest 775
 step
     .goto Thunder Bluff,60.30,51.68
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
     .accept 776 >>Accept Rites of the Earthmother
     .target Cairne Bloodhoof
@@ -2995,6 +2989,8 @@ step
     .target Cairne Bloodhoof
 step
     .goto Thunder Bluff,37.75,59.57
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
     .accept 744 >>Accept Preparation for Ceremony
     .target Eyahn Eagletalon
@@ -3033,8 +3029,6 @@ step << Skyborne
     *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar
 step
     .goto Mulgore,51.25,24.82
-    >>Next stop: |cRXP_PICK_Mulgore|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
     .complete -776,1
     .mob Arra'chea
@@ -5544,8 +5538,6 @@ step
     .isOnQuest 447
 step
     .goto Undercity,48.82,69.28
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 450 >>Accept A Recipe For Death
     .target Master Apothecary Faranell
@@ -5565,6 +5557,8 @@ step
     .maxlevel 20
 step
     .goto Silverpine Forest,43.42,40.86
+    >>Next stop: |cRXP_PICK_Silverpine Forest|r
+    >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
     .accept 437 >>Accept The Dead Fields
     .target High Executor Hadrec
@@ -5617,8 +5611,6 @@ step
     .isOnQuest 423
 step
     .goto Silverpine Forest,44.20,39.81
-    >>Next stop: |cRXP_PICK_Silverpine Forest|r
-    >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .accept 424 >>Accept Arugal's Folly
     .target Dalar Dawnweaver
@@ -7325,8 +7317,6 @@ step
     .isOnQuest 6548
 step
     .goto The Barrens,35.19,27.76
-    >>Next stop: |cRXP_PICK_The Barrens|r
-    >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
     .accept 6629 >>Accept Kill Grundig Darkcloud
     .target Makaba Flathoof
@@ -7457,8 +7447,6 @@ step
     .xp 18
 step
     .goto The Barrens,35.26,27.88
-    >>Next stop: |cRXP_PICK_The Barrens|r
-    >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
     .accept 1068 >>Accept Shredding Machines
     .target Seereth Stonebreak
@@ -9231,8 +9219,6 @@ step
     .target Stanley
 step
     .goto Hillsbrad Foothills,29.52,41.53
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Open |cRXP_PICK_Hillsbrad Town Registry|r. Loot |cRXP_LOOT_Hillsbrad Town Registry|r (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Magistrate Burnside|r (Battle of Hillsbrad)
     >>Go to |cRXP_PICK_Hillsbrad Proclamation|r and do what the quest asks (Battle of Hillsbrad)
@@ -9261,8 +9247,6 @@ step
     .xp 25
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
     .accept 539 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
@@ -9270,6 +9254,8 @@ step
     .maxlevel 35
 step
     .goto Hillsbrad Foothills,62.51,19.73
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Click |cRXP_PICK_Dangerous!|r
     .accept 567 >>Accept Dangerous!
     .maxlevel 35
@@ -10146,8 +10132,6 @@ step
     .maxlevel 33
 step
     .goto Ashenvale,57.50,56.05
-    >>Next stop: |cRXP_PICK_Ashenvale|r
-    >>Nearest flight point: |cRXP_PICK_Splintertree Post, Ashenvale|r
     >>Kill |cRXP_ENEMY_Shadumbra|r until you get |cRXP_LOOT_Shadumbra's Head|r, then use it to start the quest
     .mob Shadumbra
     .collect 16304,1,24
@@ -10256,6 +10240,8 @@ step
     .maxlevel 33
 step
     .goto Ashenvale,11.56,34.29
+    >>Next stop: |cRXP_PICK_Ashenvale|r
+    >>Nearest flight point: |cRXP_PICK_Zoram'gar Outpost, Ashenvale|r
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
     .accept 6921 >>Accept Amongst the Ruins
     .target Je'neu Sancrea
@@ -10422,8 +10408,6 @@ step
     .target Magatha Grimtotem
 step
     .goto Thunder Bluff,69.85,30.91
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
     .accept 5088 >>Accept Arikara (level 24)
     .target Magatha Grimtotem
@@ -10560,8 +10544,6 @@ step
     .isOnQuest 1088
 step
     .goto Stonetalon Mountains,45.94,60.42
-    >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Sun Rock Retreat, Stonetalon Mountains|r
     >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
     .accept 1089 >>Accept The Den
     .target Braelyn Firehand
@@ -11281,8 +11263,6 @@ step
     .isOnQuest 513
 step
     .goto Undercity,48.82,69.28
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 515 >>Accept Elixir of Agony
     .target Master Apothecary Faranell
@@ -11337,6 +11317,8 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.76,20.21
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r
     .accept 547 >>Accept Humbert's Sword
     .target Deathguard Humbert
@@ -11425,8 +11407,6 @@ step
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Krusk|r
     .accept 533 >>Accept Infiltration
     .target Krusk
@@ -11514,8 +11494,6 @@ step
     .maxlevel 41
 step
     .goto Alterac Mountains,47.68,81.86
-    >>Next stop: |cRXP_PICK_Alterac Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Kill |cRXP_ENEMY_Syndicate Thief|r or |cRXP_ENEMY_Syndicate Footpad|r. Loot |cRXP_LOOT_Syndicate Missive|r (Infiltration)
     .complete -533,1
     .mob Syndicate Thief
@@ -11531,8 +11509,6 @@ step
     .target Keeper Bel'varil
 step
     .goto Hillsbrad Foothills,61.50,20.93
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
     .accept 557 >>Accept Bracers of Binding
     .target Keeper Bel'varil
@@ -11551,8 +11527,6 @@ step
     .isOnQuest 533
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Krusk|r
     .accept 503 >>Accept Gol'dir
     .target Krusk
@@ -11576,6 +11550,8 @@ step
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.87,19.57
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Tallow|r
     .accept 676 >>Accept The Hammer May Fall
     .target Tallow
@@ -12385,8 +12361,6 @@ step
     .isOnQuest 93680
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .accept 545 >>Accept Dalaran Patrols
     .target Magus Wordeen Voidglare
@@ -12462,8 +12436,6 @@ step
     .maxlevel 43
 step
     .goto Alterac Mountains,35.58,54.42
-    >>Next stop: |cRXP_PICK_Alterac Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Kill |cRXP_ENEMY_Grel'borg the Miser|r (elite, bring help). Loot |cRXP_LOOT_Star of Xil'yeh|r (The Star, the Hand and the Heart)
     *The Star, the Hand and the Heart: keep it, you turn it in when you go to Keeper Bel'dugur in Undercity
     .complete -736,1
@@ -14495,6 +14467,8 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,67.72,83.51
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r until you get |cRXP_LOOT_Cracked Silithid Carapace|r, then use it to start the quest
     .mob Silithid Hive Drone
     .mob Silithid Invader
@@ -15334,8 +15308,6 @@ step
     .target Melisara
 step
     .goto Hillsbrad Foothills,62.63,20.65
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 519 >>Accept The Crown of Will
     .target Melisara
@@ -15380,8 +15352,6 @@ step
     .target Melisara
 step
     .goto Hillsbrad Foothills,62.63,20.65
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Melisara|r
     .accept 520 >>Accept The Crown of Will
     .target Melisara
@@ -17981,8 +17951,6 @@ step
     .target Hemet Nesingwary
 step
     .goto Stranglethorn Vale,35.66,10.81
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Grom'gol, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
     .accept 78830 >>Accept Terror of the Desert Skies
     .target Hemet Nesingwary
@@ -17997,8 +17965,6 @@ step
     .target Jarkal Mossmeld
 step
     .goto Badlands,2.42,46.06
-    >>Next stop: |cRXP_PICK_Badlands|r
-    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .accept 2202 >>Accept Uldaman Reagent Run
     .target Jarkal Mossmeld
@@ -18155,8 +18121,6 @@ step
     .xp 40
 step
     .goto Badlands,2.42,46.06
-    >>Next stop: |cRXP_PICK_Badlands|r
-    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .accept 2339 >>Accept Find the Gems and Power Source
     .target Jarkal Mossmeld
@@ -18179,6 +18143,8 @@ step
     .isQuestTurnedIn 2339
 step
     .goto Badlands,2.91,45.60
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Talk to |cRXP_FRIENDLY_Gorn|r
     .accept 782 >>Accept Broken Alliances
     .target Gorn
@@ -18197,8 +18163,6 @@ step
     .target Gorn
 step
     .goto Badlands,25.95,44.87
-    >>Next stop: |cRXP_PICK_Badlands|r
-    >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .accept 778 >>Accept This Is Going to Be Hard
     .target Lotwil Veriatus
@@ -18556,8 +18520,6 @@ step
 step
     #label travel2
     .goto Stranglethorn Vale,32.22,27.60
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Grom'gol, Stranglethorn Vale|r
     >>Click |cRXP_PICK_Bubbling Cauldron|r
     .accept 1261 >>Accept Marg Speaks
     *Only if you have done The Troll Witchdoctor (1240, in the 32-35 guide)
@@ -19258,7 +19220,6 @@ step
     .target Mordent Evenshade
 step
     .goto 2652,35.17,46.61
-    >>Next stop: |cRXP_PICK_Shen'dralas|r
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96018 >>Accept Powering the Pylons
     .target Mordent Evenshade
@@ -19812,8 +19773,6 @@ step
     .isOnQuest 3123
 step
     .goto Feralas,74.42,43.36
-    >>Next stop: |cRXP_PICK_Feralas|r
-    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
     .accept 3124 >>Accept Hippogryph Muisek
     .target Witch Doctor Uzer'i
@@ -19821,6 +19780,8 @@ step
     .maxlevel 58
 step
     .goto Feralas,74.43,42.91
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Camp Mojache, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
     .accept 2822 >>Accept The Mark of Quality
     .target Jangdor Swiftstrider
@@ -21040,8 +21001,6 @@ step
     .target Yeh'kinya
 step
     .goto Tanaris,66.99,22.36
-    >>Next stop: |cRXP_PICK_Tanaris|r
-    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
@@ -21174,6 +21133,8 @@ step
     .isQuestTurnedIn 654
 step
     .goto Tanaris,51.41,28.75
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
     .accept 3042 >>Accept Troll Temper
     .target Trenton Lighthammer
@@ -21368,6 +21329,8 @@ step
     .maxlevel 58
 step
     .goto The Hinterlands,30.73,46.90
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
+    >>Nearest flight point: |cRXP_PICK_Revantusk Village, The Hinterlands|r
     >>Talk to |cRXP_FRIENDLY_Rin'ji|r
     .accept 2742 >>Accept Rin'ji is Trapped! (level 42)
     .target Rin'ji

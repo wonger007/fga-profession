@@ -14216,6 +14216,8 @@ step
     .maxlevel 37
 step
     .goto Wetlands,58.84,45.16
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Click |cRXP_PICK_Dragonmaw Armaments|r
     .accept 98293 >>Accept Forced Disarmament
     .maxlevel 37
@@ -14454,8 +14456,6 @@ step
     .xp 30
 step
     .goto Wetlands,49.36,42.13
-    >>Next stop: |cRXP_PICK_Wetlands|r
-    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .accept 98297 >>Accept Stopping the Cycle
     .target Howin Kindfeather
@@ -14463,6 +14463,8 @@ step
     .maxlevel 42
 step
     .goto Wetlands,49.80,18.26
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
     .accept 304 >>Accept A Grim Task
     .target Longbraid the Grim
@@ -16007,8 +16009,6 @@ step
     .maxlevel 43
 step
     .goto Alterac Mountains,61.38,43.36
-    >>Next stop: |cRXP_PICK_Alterac Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Kill |cRXP_ENEMY_Syndicate Spy|r or |cRXP_ENEMY_Syndicate Wizard|r. Loot |cRXP_LOOT_Alterac Signet Ring|r (Noble Deaths)
     *Noble Deaths: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     .complete -512,1
@@ -16018,6 +16018,8 @@ step
     .maxlevel 45
 step
     .goto Alterac Mountains,61.33,43.96
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Kill |cRXP_ENEMY_Syndicate Wizard|r or |cRXP_ENEMY_Argus Shadow Mage|r until you get |cRXP_LOOT_Singed Note|r, then use it to start the quest
     .mob Syndicate Wizard
     .mob Argus Shadow Mage
@@ -16044,8 +16046,6 @@ step
     .maxlevel 45
 step
     .goto Alterac Mountains,51.10,40.31
-    >>Next stop: |cRXP_PICK_Alterac Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
     .complete -540,1
     .mob Crushridge Ogre
@@ -16076,6 +16076,8 @@ step
 step
     #label travel1
     .goto Alterac Mountains,9.51,62.25
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Magus Olvek|r
     .accept 96800 >>Accept Past Due
     .target Magus Olvek
@@ -16665,8 +16667,6 @@ step
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
     .accept 601 >>Accept Water Elementals (level 32)
     .target Baron Revilgaz
@@ -16809,8 +16809,6 @@ step
     .xp 35
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
     .accept 574 >>Accept Special Forces
     .target Sergeant Yohwa
@@ -16876,6 +16874,8 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,44.27,7.90
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Talk to |cRXP_FRIENDLY_Wendel Mathers|r
     .accept 97047 >>Accept The Cook in the Cage
     .target Wendel Mathers
@@ -18451,8 +18451,6 @@ step
     .target Skonk
 step
     .goto Arathi Highlands,93.83,71.43
-    >>Next stop: |cRXP_PICK_Arathi Highlands|r
-    >>Nearest flight point: |cRXP_PICK_Refuge Pointe, Arathi Highlands|r
     >>Go to |cRXP_PICK_Illari Duskfeather|r and do what the quest asks (No Honor Among Thieves)
     .complete -79242,1
     .target Illari Duskfeather
@@ -18763,8 +18761,6 @@ step
     .target Hemet Nesingwary
 step
     .goto Stranglethorn Vale,35.66,10.81
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
     .accept 78830 >>Accept Terror of the Desert Skies
     .target Hemet Nesingwary
@@ -18780,8 +18776,6 @@ step
     .isOnQuest 739
 step
     .goto Loch Modan,65.93,65.62
-    >>Next stop: |cRXP_PICK_Loch Modan|r
-    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
     .accept 704 >>Accept Agmond's Fate
     .target Prospector Ironband
@@ -18846,8 +18840,6 @@ step
     .isQuestTurnedIn 712
 step
     .goto Badlands,25.82,44.24
-    >>Next stop: |cRXP_PICK_Badlands|r
-    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
     .accept 716 >>Accept Stone Is Better than Cloth
     .target Lucien Tosselwrench
@@ -18936,8 +18928,6 @@ step
     .xp 40
 step
     .goto Badlands,61.94,54.26
-    >>Next stop: |cRXP_PICK_Badlands|r
-    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Garek|r
     .accept 732 >>Accept Tremors of the Earth
     .target Garek
@@ -21724,8 +21714,6 @@ step
     .isOnQuest 500
 step
     .goto Hillsbrad Foothills,49.47,58.73
-    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
-    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
     .accept 504 >>Accept Crushridge Warmongers
     .target Marshal Redpath
@@ -22173,8 +22161,6 @@ step
     .isQuestTurnedIn 1285
 step
     .goto Dustwallow Marsh,51.81,54.62
-    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
-    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
     .complete -98233,1
     .mob Corrosive Swamp Ooze
@@ -22653,7 +22639,6 @@ step
     .target Mordent Evenshade
 step
     .goto 2652,35.17,46.61
-    >>Next stop: |cRXP_PICK_Shen'dralas|r
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96018 >>Accept Powering the Pylons
     .target Mordent Evenshade
@@ -23111,6 +23096,8 @@ step
     .maxlevel 56
 step
     .goto The Hinterlands,36.00,72.80
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
+    >>Nearest flight point: |cRXP_PICK_Aerie Peak, The Hinterlands|r
     >>Click |cRXP_PICK_Book|r
     .accept 81954 >>Accept Venomous Journeys
     .maxlevel 56
@@ -23500,8 +23487,6 @@ step
     .isQuestTurnedIn 2972
 step
     .goto Feralas,60.38,57.09
-    >>Next stop: |cRXP_PICK_Feralas|r
-    >>Nearest flight point: |cRXP_PICK_Thalanaar, Feralas|r
     >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
     .complete -2982,3
     .mob Gordunni Brute
@@ -23535,8 +23520,6 @@ step
     .maxlevel 55
 step
     .goto Feralas,52.69,57.24
-    >>Next stop: |cRXP_PICK_Feralas|r
-    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
     .complete -2821,1
     .mob Feral Scar Yeti
@@ -24716,6 +24699,8 @@ step
     .maxlevel 56
 step
     .goto Tanaris,72.66,47.82
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Click |cRXP_PICK_Book|r
     .accept 81949 >>Accept Legends of the Tidesages
     .maxlevel 56

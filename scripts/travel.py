@@ -253,7 +253,9 @@ SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zonesk
 def seen_until(step: str) -> int:
     """The last level at which players see a step: 0 where that takes more than a level, such as having a quest."""
     last = re.search(r"(?m)^\s*\.maxlevel (\d+)", step)
-    return int(last[1]) if last else 0 if SKIPPABLE.search(step) else 99
+    if SKIPPABLE.search(re.sub(r"(?m)^\s*\.maxlevel .*", "", step)):
+        return 0
+    return int(last[1]) if last else 99
 
 
 def for_all_readers(step: str, intro: str) -> bool:
