@@ -134,20 +134,26 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
+    >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
+    .turnin 2284 >>Turn in Necklace Recovery, Take 2
+    .accept 2318 >>Accept Translating the Journal (level 37)
+    .target Remains of a Paladin
+step << Mage
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
+    .complete -1956,1
+    .mob Obsidian Sentinel
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .accept 2278 >>Accept The Platinum Discs (level 40)
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
-    >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
-    .turnin 2284 >>Turn in Necklace Recovery, Take 2
-    .accept 2318 >>Accept Translating the Journal (level 37)
-    .target Remains of a Paladin
-step
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
     >>Go to |cRXP_PICK_Lore Keeper of Norgannon|r and do what the quest asks (The Platinum Discs)
-    .complete 2278,1
+    .complete -2278,1
     .target Lore Keeper of Norgannon
 step
     .goto Badlands,44.60,12.10
@@ -155,12 +161,6 @@ step
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .turnin 2278 >>Turn in The Platinum Discs
     .accept 2280 >>Accept The Platinum Discs (level 40)
-step << Mage
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
-    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
-    .complete 1956,1
-    .mob Obsidian Sentinel
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
@@ -173,15 +173,24 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
-    >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems and Power Source)
-    >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems and Power Source)
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems and Power Source)
-    >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Find the Gems and Power Source)
-    .complete 2339,1
-    .complete 2339,2
-    .complete 2339,3
-    .complete 2339,4
+    .complete -2339,3
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems and Power Source)
+    .complete -2339,1
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems and Power Source)
+    .complete -2339,2
     .mob Grimlok
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Find the Gems and Power Source)
+    .complete -2339,4
     .mob Archaedas
 step
     .goto Badlands,2.42,46.06

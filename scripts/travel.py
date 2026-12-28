@@ -115,7 +115,8 @@ def add_travel(body: str, faction: str) -> str:
     for side, run in stretches(sides):
         if side in CONTINENTS:
             for first, last in travel_spans(run, heads):
-                labels[last] = f"travel{len(labels) + 1}"
+                has = re.search(r"(?m)^\s*#label (\S+)", steps[last])  # RestedXP knows one label per step
+                labels[last] = has[1] if has else f"travel{len(labels) + 1}"
                 while first and beside[first - 1]:
                     first -= 1  # "#completewith next" must stay right before its next step
                 island = before if before in NEW_ZONES else ""
@@ -124,7 +125,7 @@ def add_travel(body: str, faction: str) -> str:
     out = [intro]
     for n, step in enumerate(steps):
         out += travel.get(n, [])
-        out.append(step.replace(heads[n], f"{heads[n]}\n    #label {labels[n]}", 1) if n in labels else step)
+        out.append(step.replace(heads[n], f"{heads[n]}\n    #label {labels[n]}", 1) if n in labels and "#label" not in step else step)
     return "".join(out)
 
 
@@ -273,6 +274,9 @@ def name_zones(body: str, faction: str) -> str:
     begun = False  # whether every player has had a step by now
     here: set[str] = set()  # the zones the player can be in by now
     for n, step in enumerate(steps):
+        if "#completewith inside" in step:  # beside the steps for the bosses, which say where to go
+            out.append(step)
+            continue
         zones, at = places[n], step
         if not begun and not zones:
             zones, at = next(((later, there) for later, there in zip(places[n:], steps[n:]) if later), ([], step))

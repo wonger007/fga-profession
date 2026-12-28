@@ -36,12 +36,16 @@ step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
+    +Doctor Theolen Krastinov, the Butcher: part 1 done
+    .mob Doctor Theolen Krastinov
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
     >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
     >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
-    .complete 5382,1
-    .complete 5382,2
-    .complete 5382,3
-    .mob Doctor Theolen Krastinov
+    .complete -5382,1
+    .complete -5382,2
+    .complete -5382,3
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -52,7 +56,7 @@ step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Jandice Barov|r. Loot |cRXP_LOOT_Krastinov's Bag of Horrors|r (Krastinov's Bag of Horrors)
-    .complete 5515,1
+    .complete -5515,1
     .mob Jandice Barov
 step
     .goto Western Plaguelands,70.22,73.71
@@ -64,7 +68,7 @@ step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
-    .complete 5384,1
+    .complete -5384,1
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -305,11 +309,54 @@ step
     .accept 5251 >>Accept The Archivist (level 55)
     .target Duke Nicholas Zverenhoff
 step
+    #completewith inside1
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
+    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
+    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
+    >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
+    .complete -5212,1
+    .complete -5243,1
+    .complete -5282,1
+    .complete -5848,1
+    .complete -83934,1
+    .use 13289
+    .mob Ravaged Cadaver
+    .mob Mangled Cadaver
+    .mob Plague Ghoul
+    .target Restless Soul
+step << Paladin
+    #completewith inside1
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    .complete -97179,1
+step << Paladin/Priest/Rogue
+    #completewith inside1
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
+    .complete -98979,1
+step << Shaman/Warlock/Warrior
+    #completewith inside1
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
+    .complete -98981,1
+step << Druid/Hunter/Mage
+    #completewith inside1
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
+    .complete -99004,1
+step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Kill |cRXP_ENEMY_Ramstein the Gorger|r. Loot |cRXP_LOOT_Head of Ramstein the Gorger|r (Ramstein)
-    .complete 6163,1
-    .mob Ramstein the Gorger
+    >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
+    .complete -5214,1
+    .mob Ezra Grimm
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -319,13 +366,41 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>Click |cRXP_PICK_Menethil's Gift|r
-    .turnin 5463 >>Turn in Menethil's Gift
+    >>Open |cRXP_PICK_Malor's Strongbox|r. Loot |cRXP_LOOT_Medallion of Faith|r (The Medallion of Faith)
+    .complete -5122,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>Open |cRXP_PICK_Malor's Strongbox|r. Loot |cRXP_LOOT_Medallion of Faith|r (The Medallion of Faith)
-    .complete 5122,1
+    >>Kill |cRXP_ENEMY_Archivist Galford|r (The Archivist)
+    +The Archivist: part 1 done
+    .mob Archivist Galford
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Go to |cRXP_PICK_Scarlet Archive|r and do what the quest asks (The Archivist)
+    .complete -5251,1
+    .complete -5251,2
+step << Paladin/Priest/Rogue
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
+    .complete -98979,2
+    .mob Grand Crusader Dathrohan
+    .mob Balnazzar
+step << Shaman/Warlock/Warrior
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
+    .complete -98981,2
+    .mob Grand Crusader Dathrohan
+    .mob Balnazzar
+step << Druid/Hunter/Mage
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
+    .complete -99004,2
+    .mob Grand Crusader Dathrohan
+    .mob Balnazzar
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -334,76 +409,80 @@ step
     .accept 5125 >>Accept Aurius' Reckoning (level 55)
     .turnin 5125 >>Turn in Aurius' Reckoning
     .target Aurius
-step
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Still inside Stratholme|r
-    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
-    >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
-    >>Kill |cRXP_ENEMY_Archivist Galford|r (The Archivist)
-    >>Go to |cRXP_PICK_Scarlet Archive|r and do what the quest asks (The Archivist)
-    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
-    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
-    >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
-    .complete 5212,1
-    .complete 5214,1
-    .complete 5243,1
-    .complete 5251,1
-    .complete 5251,2
-    .complete 5282,1
-    .complete 5848,1
-    .complete 83934,1
-    .use 13289
-    .mob Ravaged Cadaver
-    .mob Mangled Cadaver
-    .mob Plague Ghoul
-    .mob Ezra Grimm
-    .mob Archivist Galford
-    .target Restless Soul
 step << Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Maleki the Pallid|r. Loot |cRXP_LOOT_Necrotic Runestone|r (A Wee Bit O' Necromancy)
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
-    .complete 84330,1
-    .complete 97179,1
+    .complete -84330,1
     .mob Maleki the Pallid
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Kill |cRXP_ENEMY_Ramstein the Gorger|r. Loot |cRXP_LOOT_Head of Ramstein the Gorger|r (Ramstein)
+    .complete -6163,1
+    .mob Ramstein the Gorger
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
-    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
-    .complete 98979,1
-    .complete 98979,2
-    .complete 98979,3
-    .mob Grand Crusader Dathrohan
-    .mob Balnazzar
+    .complete -98979,3
     .mob Baron Rivendare
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
-    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
-    .complete 98981,1
-    .complete 98981,2
-    .complete 98981,3
-    .mob Grand Crusader Dathrohan
-    .mob Balnazzar
+    .complete -98981,3
     .mob Baron Rivendare
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
-    >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r or |cRXP_ENEMY_Balnazzar|r. Loot |cRXP_LOOT_Mantle of the Grand Crusader|r (The Weight of the World)
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
-    .complete 99004,1
-    .complete 99004,2
-    .complete 99004,3
-    .mob Grand Crusader Dathrohan
-    .mob Balnazzar
+    .complete -99004,3
     .mob Baron Rivendare
+step
+    #label inside1
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Click |cRXP_PICK_Menethil's Gift|r
+    .turnin 5463 >>Turn in Menethil's Gift
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
+    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
+    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
+    >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
+    .complete -5212,1
+    .complete -5243,1
+    .complete -5282,1
+    .complete -5848,1
+    .complete -83934,1
+    .use 13289
+    .mob Ravaged Cadaver
+    .mob Mangled Cadaver
+    .mob Plague Ghoul
+    .target Restless Soul
+step << Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    .complete -97179,1
+step << Paladin/Priest/Rogue
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
+    .complete -98979,1
+step << Shaman/Warlock/Warrior
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
+    .complete -98981,1
+step << Druid/Hunter/Mage
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
+    .complete -99004,1
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r
@@ -446,6 +525,13 @@ step
     .turnin 5251 >>Turn in The Archivist
     .target Duke Nicholas Zverenhoff
 step
+    #completewith inside2
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
+    .complete -5213,1
+step
+    #label inside2
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Kill |cRXP_ENEMY_Grand Crusader Dathrohan|r until you get |cRXP_LOOT_Head of Balnazzar|r, then use it to start the quest
@@ -455,9 +541,9 @@ step
     .accept 5262 >>Accept The Truth Comes Crashing Down (level 55)
 step
     .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Still inside Stratholme|r
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
-    .complete 5213,1
+    .complete -5213,1
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
@@ -473,7 +559,7 @@ step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Head of Baron Rivendare|r (Above and Beyond)
-    .complete 5263,1
+    .complete -5263,1
     .mob Baron Rivendare
 step
     .goto Eastern Plaguelands,71.63,50.09

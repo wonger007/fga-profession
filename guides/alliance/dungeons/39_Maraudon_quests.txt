@@ -166,25 +166,43 @@ step
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
 step
+    #completewith inside1
     .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Enter Maraudon with a group|r
+    >>|cRXP_WARN_Along the way in Maraudon|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
-    >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
-    >>Kill |cRXP_ENEMY_Noxxion|r or |cRXP_ENEMY_Noxxion's Spawn|r. Loot |cRXP_LOOT_Celebrian Rod|r (Legends of Maraudon)
-    .complete 7028,1
-    .complete 7041,1
-    .complete 7041,2
-    .complete 7044,1
-    .complete 7044,2
+    >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
+    .complete -7028,1
+    .complete -7041,1
+    .complete -7041,2
+    .complete -7067,1
+    .complete -93404,1
+    .complete -93404,2
     .use 17693
     .mob Cursed Centaur
     .mob Putridus Satyr
     .mob Putridus Trickster
-    .mob Lord Vyletongue
+    .target Noxxious Scion
+step << Paladin
+    #completewith inside1
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Along the way in Maraudon|r
+    >>Open |cRXP_PICK_Grave Mound|r. Loot |cRXP_LOOT_Shimmering Grave Dust|r (Materials of Significance)
+    .complete -81790,2
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Enter Maraudon with a group|r
+    >>Kill |cRXP_ENEMY_Noxxion|r or |cRXP_ENEMY_Noxxion's Spawn|r. Loot |cRXP_LOOT_Celebrian Rod|r (Legends of Maraudon)
+    .complete -7044,2
     .mob Noxxion
     .mob Noxxion's Spawn
-    .target Noxxious Scion
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
+    .complete -7044,1
+    .mob Lord Vyletongue
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
@@ -196,7 +214,7 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Go to |cRXP_PICK_Incantation of Celebras|r and do what the quest asks (The Scepter of Celebras)
-    .complete 7046,1
+    .complete -7046,1
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
@@ -207,9 +225,10 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
-    .complete 7065,1
+    .complete -7065,1
     .mob Princess Theradras
 step
+    #label inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
@@ -217,17 +236,27 @@ step
     .target Zaetar's Spirit
 step
     .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Still inside Maraudon|r
+    >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
     >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
-    .complete 7067,1
-    .complete 93404,1
-    .complete 93404,2
+    .complete -7028,1
+    .complete -7041,1
+    .complete -7041,2
+    .complete -7067,1
+    .complete -93404,1
+    .complete -93404,2
+    .use 17693
+    .mob Cursed Centaur
+    .mob Putridus Satyr
+    .mob Putridus Trickster
+    .target Noxxious Scion
 step << Paladin
     .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Still inside Maraudon|r
+    >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
     >>Open |cRXP_PICK_Grave Mound|r. Loot |cRXP_LOOT_Shimmering Grave Dust|r (Materials of Significance)
-    .complete 81790,2
+    .complete -81790,2
 step
     .goto Desolace,50.42,86.65
     >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
@@ -257,7 +286,7 @@ step << Paladin
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Get |cRXP_LOOT_Triple-Brewed Molten Lager|r from |cRXP_FRIENDLY_Plugger Spazzring|r. You may have to buy it or do something for it (Materials of Significance)
-    .complete 81790,3
+    .complete -81790,3
     .target Plugger Spazzring
 step
     .goto Moonglade,36.18,41.79

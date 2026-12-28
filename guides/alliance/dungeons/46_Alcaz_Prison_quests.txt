@@ -56,6 +56,19 @@ step
     .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .target Sully McCleary
 step
+    #completewith inside1
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Along the way in Alcaz Prison|r
+    >>Do what the quest log asks here (A Bit of Wet Work)
+    +A Bit of Wet Work: done
+step
+    #completewith inside2
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Along the way in Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Mason Connery|r or do what the quest asks there (The Secret Prison)
+    .complete -95262,2
+    .target Mason Connery
+step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
@@ -64,11 +77,23 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_The Questioner|r. Loot |cRXP_LOOT_Ornate Shackle Key|r (The Man in the Iron Chains)
+    .complete -96335,1
+    .mob The Questioner
+step
+    #label inside2
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Blazeroar|r (The Secret Prison)
-    >>Talk to |cRXP_FRIENDLY_Mason Connery|r or do what the quest asks there (The Secret Prison)
-    .complete 95262,1
-    .complete 95262,2
+    >>Kill |cRXP_ENEMY_Blazeroar|r. Loot |cRXP_LOOT_Zarla's Journal|r (The Dragon's Journal)
+    .complete -95262,1
+    .complete -96772,1
     .mob Blazeroar
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Mason Connery|r or do what the quest asks there (The Secret Prison)
+    .complete -95262,2
     .target Mason Connery
 step
     .goto Dustwallow Marsh,75.27,14.09
@@ -77,12 +102,7 @@ step
     .turnin 95262 >>Turn in The Secret Prison
     .accept 95263 >>Accept Somber News (level 48)
 step
-    .goto Dustwallow Marsh,75.27,14.09
-    >>|cRXP_WARN_Still inside Alcaz Prison|r
-    >>Kill |cRXP_ENEMY_The Questioner|r. Loot |cRXP_LOOT_Ornate Shackle Key|r (The Man in the Iron Chains)
-    .complete 96335,1
-    .mob The Questioner
-step
+    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
@@ -91,12 +111,9 @@ step
     .target Mason Connery
 step
     .goto Dustwallow Marsh,75.27,14.09
-    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
     >>Do what the quest log asks here (A Bit of Wet Work)
-    >>Kill |cRXP_ENEMY_Blazeroar|r. Loot |cRXP_LOOT_Zarla's Journal|r (The Dragon's Journal)
     +A Bit of Wet Work: done
-    .complete 96772,1
-    .mob Blazeroar
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r

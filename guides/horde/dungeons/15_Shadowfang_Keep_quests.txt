@@ -29,6 +29,12 @@ step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step << Rogue
+    #completewith inside1
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Along the way in Shadowfang Keep|r
+    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
+    +The Horn of Xelthos: part 2 done
 step
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
@@ -39,14 +45,18 @@ step
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Still inside Shadowfang Keep|r
     >>Open |cRXP_PICK_The Book of Ur|r. Loot |cRXP_LOOT_The Book of Ur|r (The Book of Ur)
+    .complete -1013,1
+step
+    #label inside1
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Still inside Shadowfang Keep|r
     >>Kill |cRXP_ENEMY_Archmage Arugal|r or |cRXP_ENEMY_Arugal|r. Loot |cRXP_LOOT_Head of Arugal|r (Arugal Must Die)
-    .complete 1013,1
-    .complete 1014,1
+    .complete -1014,1
     .mob Archmage Arugal
     .mob Arugal
 step << Rogue
     .goto Silverpine Forest,44.80,67.80
-    >>|cRXP_WARN_Still inside Shadowfang Keep|r
+    >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
     +The Horn of Xelthos: part 2 done
 step

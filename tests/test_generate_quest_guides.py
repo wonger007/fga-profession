@@ -14,6 +14,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts
 
 import generate_quest_guides as gen  # noqa: E402
 import questiedb  # noqa: E402
+import kill_order  # noqa: E402
 import travel  # noqa: E402
 import validate_guides as val  # noqa: E402
 
@@ -563,8 +564,8 @@ class Dungeons(unittest.TestCase):
             12: quest("Other Hunt", 2, kill=[6]),
         })
         first, second = out.split("Enter The Deadmines")[1:]
-        self.assertIn(".complete 12,1", first, out)
-        self.assertIn(".complete 11,1", second, out)
+        self.assertIn(".complete -12,1", first, out)
+        self.assertIn(".complete -11,1", second, out)
 
     def test_objectives_by_the_entrance_of_a_quest_inside_count_as_inside(self):
         NPCS[9] = npc("Digger", WESTFALL, (42.5, 71.5))
@@ -683,6 +684,77 @@ class Checks(unittest.TestCase):
         w = world({10: quest("Summoning", 1, kill=[3], sourceItemId=22)})
         self.assertEqual(gen.missing_tools(w, ".complete 10,1\n.use 22"), [])
         self.assertEqual(len(gen.missing_tools(w, ".complete 10,1")), 1)
+
+
+class KillOrder(unittest.TestCase):
+    """The steps inside a dungeon, as a group comes past the bosses."""
+
+    @staticmethod
+    def visits():
+        """(guide, dungeon, steps) for every time a guide goes into a dungeon."""
+        for path in sorted(gen.GUIDES_DIR.glob("*/dungeons/*.txt")):
+            here, steps = "", []
+            for step in re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8"))[1:]:
+                m = re.search(r"\|cRXP_WARN_(Enter|Still inside|Along the way in|Before you leave) (.*?)(?: with a group|: get what is still missing)?\|r", step)
+                if steps and (not m or m[2] != here or m[1] == "Enter" and any("WARN_Enter" in s and s.startswith("step\n") for s in steps)):
+                    yield path, here, steps
+                    steps = []
+                if m:
+                    here = m[2]
+                    steps.append(step)
+            if steps:
+                yield path, here, steps
+
+    @staticmethod
+    def stops(dungeon, step):
+        """The places in the kill order of what is killed in the step."""
+        rank = kill_order.RANK[dungeon]
+        kills = [re.findall(r"\|cRXP_ENEMY_([^|]*)\|r", line.split(". Loot")[0]) for line in re.findall(r">>Kill (.*)", step)]
+        return {rank[names[0]] for names in kills if all(name in rank for name in names)}
+
+    def test_knows_every_dungeon(self):
+        self.assertEqual({name for name, _ in gen.DUNGEONS.values()}, set(kill_order.ORDER))
+        for stops in kill_order.ORDER.values():
+            names = [name for stop in stops for name in stop.split("/")]
+            self.assertEqual(len(names), len(set(names)))
+
+    def test_one_boss_per_step(self):
+        checked = 0
+        for path, dungeon, steps in self.visits():
+            for step in steps:
+                self.assertLessEqual(len(self.stops(dungeon, step)), 1, (path, step))
+                checked += len(self.stops(dungeon, step))
+        self.assertGreater(checked, 200)
+
+    def test_zulfarrak_is_in_kill_order(self):
+        for faction, more in (("horde", []), ("alliance", ["Nekrum Gutchewer"])):
+            steps = next(steps for path, dungeon, steps in self.visits() if faction in path.parts and "ZulFarrak_quests" in path.name)
+            kills = [re.search(r">>Kill \|cRXP_ENEMY_([^|]*)", step) for step in steps if "Along the way" not in step and "Before you" not in step]
+            self.assertEqual(["Theka the Martyr", "Witch Doctor Zum'rah", *more, "Sergeant Bly", "Hydromancer Velratha", "Gahz'rilla"],
+                             [m[1] for m in kills if m])
+
+    def test_what_is_found_along_the_way_shows_beside_the_bosses_until_the_last_one(self):
+        beside = 0
+        for path, _, steps in self.visits():
+            for n, step in enumerate(steps):
+                if m := re.search(r"#completewith (inside\d+)", step):
+                    beside += 1
+                    head = step.split("\n", 1)[0]
+                    last = next(k for k, other in enumerate(steps) if f"#label {m[1]}\n" in other)
+                    self.assertGreater(last, n, (path, step))
+                    self.assertIn(steps[last].split("\n", 1)[0], ("step", head), (path, step))  # else RestedXP doesn't know the label
+                    for goal in re.findall(r"\.complete \S+", step):  # and it comes back for who still misses some
+                        self.assertTrue(any(goal in other for other in steps[last + 1:]), (path, goal))
+        self.assertGreater(beside, 60)
+
+    def test_an_objective_inside_is_skipped_without_its_quest(self):
+        for path, _, steps in self.visits():
+            self.assertNotRegex("".join(steps), r"\.complete \d", path)
+
+    def test_a_step_has_one_label(self):
+        for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
+            for step in re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8")):
+                self.assertLessEqual(step.count("#label "), 1, (path, step))
 
 
 class Travel(unittest.TestCase):

@@ -43,30 +43,53 @@ step
     .mob Fallenroot Satyr
     .mob Blackfathom Tide Priestess
 step
+    #completewith inside1
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
+    .complete -1199,1
+    .mob Twilight Acolyte
+    .mob Twilight Reaver
+    .mob Twilight Aquamancer
+step << Warlock
+    #completewith inside1
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,1
+    .mob Twilight Acolyte
+step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
+    >>Open |cRXP_PICK_Pitted Iron Chest|r. Loot |cRXP_LOOT_Lorgalis Manuscript|r (Knowledge in the Deeps)
+    .complete -971,1
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
     >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
     .turnin 1198 >>Turn in In Search of Thaelrid
     .accept 1200 >>Accept Blackfathom Villainy
     .target Argent Guard Thaelrid
 step
+    #label inside1
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
-    >>Open |cRXP_PICK_Pitted Iron Chest|r. Loot |cRXP_LOOT_Lorgalis Manuscript|r (Knowledge in the Deeps)
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
-    .complete 971,1
-    .complete 1199,1
-    .complete 1200,1
+    .complete -1200,1
+    .mob Twilight Lord Kelris
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
+    .complete -1199,1
     .mob Twilight Acolyte
     .mob Twilight Reaver
     .mob Twilight Aquamancer
-    .mob Twilight Lord Kelris
 step << Warlock
     .goto Ashenvale,14.50,14.20
-    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
-    .complete 1740,1
+    .complete -1740,1
     .mob Twilight Acolyte
 step
     .goto Darkshore,38.33,43.04
@@ -92,7 +115,7 @@ step << Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
-    .complete 1740,2
+    .complete -1740,2
     .mob Shadowfang Darksoul
 step << Warlock
     .goto The Barrens,49.31,57.21

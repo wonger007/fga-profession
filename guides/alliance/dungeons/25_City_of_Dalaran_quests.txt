@@ -38,27 +38,51 @@ step
     .accept 92458 >>Accept Heart of Disruption
     .target Image of Archmage Modera
 step
+    #completewith inside1
     .goto Alterac Mountains,8.46,59.21
-    >>|cRXP_WARN_Enter City of Dalaran with a group|r
+    >>|cRXP_WARN_Along the way in City of Dalaran|r
     >>Open |cRXP_PICK_Fel Plant|r. Loot |cRXP_LOOT_Fel Infused Blossom|r (A Green Sample)
     >>Kill |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
     >>Kill |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
     >>Kill |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
-    >>Kill |cRXP_ENEMY_Shade of the Archmage|r. Loot |cRXP_LOOT_Arcane Mote|r (Heart of Disruption)
-    >>Kill |cRXP_ENEMY_Arcanic Enigma|r (Power Overwhelming)
     >>Get |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
-    .complete 92456,1
-    .complete 92457,1
-    .complete 92457,2
-    .complete 92457,3
-    .complete 92458,1
-    .complete 92489,1
-    .complete 96603,1
+    .complete -92456,1
+    .complete -92457,1
+    .complete -92457,2
+    .complete -92457,3
+    .complete -96603,1
     .mob Seeking Remnant
     .mob Saturated Remnant
     .mob Mana Echo
-    .mob Shade of the Archmage
+step
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_Enter City of Dalaran with a group|r
+    >>Kill |cRXP_ENEMY_Arcanic Enigma|r (Power Overwhelming)
+    .complete -92489,1
     .mob Arcanic Enigma
+step
+    #label inside1
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_Still inside City of Dalaran|r
+    >>Kill |cRXP_ENEMY_Shade of the Archmage|r. Loot |cRXP_LOOT_Arcane Mote|r (Heart of Disruption)
+    .complete -92458,1
+    .mob Shade of the Archmage
+step
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_Before you leave City of Dalaran: get what is still missing|r
+    >>Open |cRXP_PICK_Fel Plant|r. Loot |cRXP_LOOT_Fel Infused Blossom|r (A Green Sample)
+    >>Kill |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
+    >>Kill |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
+    >>Kill |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
+    >>Get |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
+    .complete -92456,1
+    .complete -92457,1
+    .complete -92457,2
+    .complete -92457,3
+    .complete -96603,1
+    .mob Seeking Remnant
+    .mob Saturated Remnant
+    .mob Mana Echo
 step
     .goto Alterac Mountains,14.15,60.05
     >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r

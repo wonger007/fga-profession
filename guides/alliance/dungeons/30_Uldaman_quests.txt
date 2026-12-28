@@ -233,18 +233,6 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
-    >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
-    .turnin 2200 >>Turn in Back to Uldaman
-    .accept 2201 >>Accept Find the Gems (level 37)
-    .target Remains of a Paladin
-step
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
-    >>Click |cRXP_PICK_The Discs of Norgannon|r
-    .accept 2278 >>Accept The Platinum Discs (level 40)
-step
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
     >>Talk to |cRXP_FRIENDLY_Baelog|r
     .turnin 2398 >>Turn in The Lost Dwarves
     .accept 2240 >>Accept The Hidden Chamber (level 35)
@@ -252,14 +240,38 @@ step
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
+    >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
+    .turnin 2200 >>Turn in Back to Uldaman
+    .accept 2201 >>Accept Find the Gems (level 37)
+    .target Remains of a Paladin
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems)
+    .complete -2201,3
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Explore the Hidden Chamber (The Hidden Chamber)
+    .complete -2240,1
+step << Mage
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
+    .complete -1956,1
+    .mob Obsidian Sentinel
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
     >>Open |cRXP_PICK_Tablet of Will|r. Loot |cRXP_LOOT_Tablet of Will|r (The Lost Tablets of Will)
     >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems)
+    .complete -1139,1
+    .complete -2201,1
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems)
-    >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems)
-    .complete 1139,1
-    .complete 2201,1
-    .complete 2201,2
-    .complete 2201,3
+    .complete -2201,2
     .mob Grimlok
 step
     .goto Badlands,44.60,12.10
@@ -271,12 +283,18 @@ step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Restoring the Necklace)
-    >>Explore the Hidden Chamber (The Hidden Chamber)
-    >>Go to |cRXP_PICK_Lore Keeper of Norgannon|r and do what the quest asks (The Platinum Discs)
-    .complete 2204,1
-    .complete 2240,1
-    .complete 2278,1
+    .complete -2204,1
     .mob Archaedas
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Click |cRXP_PICK_The Discs of Norgannon|r
+    .accept 2278 >>Accept The Platinum Discs (level 40)
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Go to |cRXP_PICK_Lore Keeper of Norgannon|r and do what the quest asks (The Platinum Discs)
+    .complete -2278,1
     .target Lore Keeper of Norgannon
 step
     .goto Badlands,44.60,12.10
@@ -284,12 +302,6 @@ step
     >>Click |cRXP_PICK_The Discs of Norgannon|r
     .turnin 2278 >>Turn in The Platinum Discs
     .accept 2279 >>Accept The Platinum Discs (level 40)
-step << Mage
-    .goto Badlands,44.60,12.10
-    >>|cRXP_WARN_Still inside Uldaman|r
-    >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
-    .complete 1956,1
-    .mob Obsidian Sentinel
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r

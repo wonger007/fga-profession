@@ -77,8 +77,38 @@ step << Shaman
     .accept 79360 >>Accept Elemental Aid (level 30) << Shaman
     .target Prate Cloudseer
 step
+    #completewith inside1
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Along the way in Razorfen Kraul|r
+    >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
+    .complete -1109,1
+    .complete -1221,1
+    .use 6684
+    .mob Kraul Bat
+    .mob Greater Kraul Bat
+    .mob Blind Hunter
+step << Warrior
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
+    >>Kill |cRXP_ENEMY_Roogug|r. Loot |cRXP_LOOT_Vial of Phlogiston|r (Brutal Armor)
+    .complete -1838,4
+    .mob Roogug
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Razorflank's Heart|r (A Vengeful Fate)
+    .complete -1102,1
+    .mob Charlga Razorflank
+step << Shaman
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Tattered Note|r (Elemental Aid)
+    .complete -79360,1
+    .mob Charlga Razorflank
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
     >>Talk to |cRXP_FRIENDLY_Willix the Importer|r
     .accept 1144 >>Accept Willix the Importer (level 23)
     .target Willix the Importer
@@ -86,8 +116,9 @@ step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Still inside Razorfen Kraul|r
     >>Help Willix the Importer escape from Razorfen Kraul (Willix the Importer)
-    .complete 1144,1
+    .complete -1144,1
 step
+    #label inside1
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Still inside Razorfen Kraul|r
     >>Talk to |cRXP_FRIENDLY_Willix the Importer|r
@@ -95,30 +126,15 @@ step
     .target Willix the Importer
 step
     .goto The Barrens,42.90,90.20
-    >>|cRXP_WARN_Still inside Razorfen Kraul|r
-    >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Razorflank's Heart|r (A Vengeful Fate)
+    >>|cRXP_WARN_Before you leave Razorfen Kraul: get what is still missing|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
     >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
-    .complete 1102,1
-    .complete 1109,1
-    .complete 1221,1
+    .complete -1109,1
+    .complete -1221,1
     .use 6684
-    .mob Charlga Razorflank
     .mob Kraul Bat
     .mob Greater Kraul Bat
     .mob Blind Hunter
-step << Warrior
-    .goto The Barrens,42.90,90.20
-    >>|cRXP_WARN_Still inside Razorfen Kraul|r
-    >>Kill |cRXP_ENEMY_Roogug|r. Loot |cRXP_LOOT_Vial of Phlogiston|r (Brutal Armor)
-    .complete 1838,4
-    .mob Roogug
-step << Shaman
-    .goto The Barrens,42.90,90.20
-    >>|cRXP_WARN_Still inside Razorfen Kraul|r
-    >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Tattered Note|r (Elemental Aid)
-    .complete 79360,1
-    .mob Charlga Razorflank
 step << Shaman
     .goto Thousand Needles,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r

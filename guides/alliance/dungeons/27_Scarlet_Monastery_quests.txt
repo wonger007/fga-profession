@@ -92,35 +92,54 @@ step << Rogue
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
+step << Rogue
+    #completewith inside1
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Along the way in Scarlet Monastery|r
+    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
+    .complete -78676,1
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
-    >>Open |cRXP_PICK_Mythology of the Titans|r. Loot |cRXP_LOOT_Mythology of the Titans|r (Mythology of the Titans)
-    >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (In the Name of the Light)
-    >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (In the Name of the Light)
-    >>Kill |cRXP_ENEMY_Herod|r (In the Name of the Light)
     >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (In the Name of the Light)
-    >>Open |cRXP_PICK_The Lost Magic of the Runemasters|r. Loot |cRXP_LOOT_The Lost Magic of the Runemasters|r (Past Due)
-    .complete 1050,1
-    .complete 1053,1
-    .complete 1053,2
-    .complete 1053,3
-    .complete 1053,4
-    .complete 96800,1
-    .mob High Inquisitor Whitemane
-    .mob Scarlet Commander Mograine
-    .mob Herod
+    .complete -1053,4
     .mob Houndmaster Loksey
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Mythology of the Titans|r. Loot |cRXP_LOOT_Mythology of the Titans|r (Mythology of the Titans)
+    >>Open |cRXP_PICK_The Lost Magic of the Runemasters|r. Loot |cRXP_LOOT_The Lost Magic of the Runemasters|r (Past Due)
+    .complete -1050,1
+    .complete -96800,1
 step << Mage
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
-    .complete 1951,1
-step << Rogue
+    .complete -1951,1
+step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_Herod|r (In the Name of the Light)
+    .complete -1053,3
+    .mob Herod
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (In the Name of the Light)
+    .complete -1053,2
+    .mob Scarlet Commander Mograine
+step
+    #label inside1
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (In the Name of the Light)
+    .complete -1053,1
+    .mob High Inquisitor Whitemane
+step << Rogue
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Before you leave Scarlet Monastery: get what is still missing|r
     >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
-    .complete 78676,1
+    .complete -78676,1
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r

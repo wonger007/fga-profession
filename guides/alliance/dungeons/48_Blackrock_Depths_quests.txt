@@ -292,11 +292,34 @@ step
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
+    #completewith inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Along the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
+    .complete -4286,1
+    .mob Anvilrage Overseer
+    .mob Anvilrage Warden
+    .mob Anvilrage Guardsman
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
-    .accept 4201 >>Accept The Love Potion (level 50)
-    .target Mistress Nagmara
+    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
+    .turnin 4341 >>Turn in Kharan Mighthammer
+    .accept 4342 >>Accept Kharan's Tale (level 50)
+    .target Kharan Mighthammer
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r again (Kharan's Tale)
+    .complete -4342,1
+    .target Kharan Mighthammer
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
+    .turnin 4342 >>Turn in Kharan's Tale
+    .accept 4361 >>Accept The Bearer of Bad News (level 50)
+    .target Kharan Mighthammer
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -307,22 +330,8 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
-    .turnin 4341 >>Turn in Kharan Mighthammer
-    .accept 4342 >>Accept Kharan's Tale (level 50)
-    .target Kharan Mighthammer
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
-    .accept 82062 >>Accept Ever After
-    .turnin 82062 >>Turn in Ever After
-    .target Rugged Traveler
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Fineous Darkvire|r. Loot |cRXP_LOOT_Ironfel|r (Dark Iron Legacy)
-    .complete 3802,1
+    .complete -3802,1
     .mob Fineous Darkvire
 step
     .goto Searing Gorge,34.80,85.30
@@ -332,37 +341,56 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
     >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
-    >>Kill |cRXP_ENEMY_Hurley Blackbreath|r or |cRXP_ENEMY_Blackbreath Crony|r. Loot |cRXP_LOOT_Lost Thunderbrew Recipe|r (Hurley Blackbreath)
-    >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
-    >>Kill |cRXP_ENEMY_Lord Incendius|r (Incendius!)
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
-    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r again (Kharan's Tale)
-    .complete 4024,1
-    .complete 4123,1
-    .complete 4126,1
-    .complete 4136,1
-    .complete 4263,1
-    .complete 4286,1
-    .complete 4342,1
-    .use 11231
-    .mob Bael'Gar
-    .mob Hurley Blackbreath
-    .mob Blackbreath Crony
-    .mob Ribbly Screwspigot
-    .mob Lord Incendius
-    .mob Anvilrage Overseer
-    .mob Anvilrage Warden
-    .mob Anvilrage Guardsman
-    .target Kharan Mighthammer
+    .complete -4123,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
-    .turnin 4342 >>Turn in Kharan's Tale
-    .accept 4361 >>Accept The Bearer of Bad News (level 50)
-    .target Kharan Mighthammer
+    >>Kill |cRXP_ENEMY_Lord Incendius|r (Incendius!)
+    .complete -4263,1
+    .mob Lord Incendius
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
+    .complete -4024,1
+    .use 11231
+    .mob Bael'Gar
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_Hurley Blackbreath|r or |cRXP_ENEMY_Blackbreath Crony|r. Loot |cRXP_LOOT_Lost Thunderbrew Recipe|r (Hurley Blackbreath)
+    .complete -4126,1
+    .mob Hurley Blackbreath
+    .mob Blackbreath Crony
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
+    .accept 4201 >>Accept The Love Potion (level 50)
+    .target Mistress Nagmara
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
+    .complete -4136,1
+    .mob Ribbly Screwspigot
+step
+    #label inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
+    .accept 82062 >>Accept Ever After
+    .turnin 82062 >>Turn in Ever After
+    .target Rugged Traveler
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you leave Blackrock Depths: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
+    .complete -4286,1
+    .mob Anvilrage Overseer
+    .mob Anvilrage Warden
+    .mob Anvilrage Guardsman
 step
     .goto Burning Steppes,65.15,23.91
     >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
@@ -419,12 +447,6 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
-    >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
-    .turnin 4201 >>Turn in The Love Potion
-    .target Mistress Nagmara
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
@@ -443,10 +465,13 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_General Angerforge|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
-    >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
-    .complete 4282,1
-    .complete 4282,2
+    .complete -4282,1
     .mob General Angerforge
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
+    .complete -4282,2
     .mob Golem Lord Argelmach
 step
     .goto Searing Gorge,34.80,85.30
@@ -459,9 +484,18 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Jail Break! (Jail Break!)
+    .complete -4322,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
+    .turnin 4201 >>Turn in The Love Potion
+    .target Mistress Nagmara
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)
-    .complete 4322,1
-    .complete 4362,1
+    .complete -4362,1
     .mob Emperor Dagran Thaurissan
 step
     .goto Searing Gorge,34.80,85.30

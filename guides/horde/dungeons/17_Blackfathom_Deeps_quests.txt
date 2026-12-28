@@ -19,7 +19,7 @@ step << Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
-    .complete 1740,2
+    .complete -1740,2
     .mob Shadowfang Darksoul
 step
     .goto Ashenvale,13.55,12.06
@@ -41,6 +41,13 @@ step
     >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
     *The Essence of Aku'Mai: outside the instance, before you go in
     .complete 6563,1
+step << Warlock
+    #completewith inside1
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,1
+    .mob Twilight Acolyte
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
@@ -50,27 +57,34 @@ step
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Kill |cRXP_ENEMY_Lorgus Jett|r (Allegiance to the Old Gods)
+    .complete -6565,1
+    .mob Lorgus Jett
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Open |cRXP_PICK_Fathom Stone|r. Loot |cRXP_LOOT_Fathom Core|r (Amongst the Ruins)
+    .complete -6921,1
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
     >>Kill |cRXP_ENEMY_Baron Aquanis|r until you get |cRXP_LOOT_Strange Water Globe|r, then use it to start the quest
     .mob Baron Aquanis
     .collect 16782,1,6922
     .use 16782
     .accept 6922 >>Accept Baron Aquanis (level 21)
 step
+    #label inside1
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
-    >>Kill |cRXP_ENEMY_Lorgus Jett|r (Allegiance to the Old Gods)
-    >>Open |cRXP_PICK_Fathom Stone|r. Loot |cRXP_LOOT_Fathom Core|r (Amongst the Ruins)
-    .complete 6561,1
-    .complete 6565,1
-    .complete 6921,1
+    .complete -6561,1
     .mob Twilight Lord Kelris
-    .mob Lorgus Jett
 step << Warlock
     .goto Ashenvale,14.50,14.20
-    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
-    .complete 1740,1
+    .complete -1740,1
     .mob Twilight Acolyte
 step
     .goto Ashenvale,11.56,34.29

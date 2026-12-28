@@ -113,13 +113,16 @@ step << Druid
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
-    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
-    .complete 3527,2
-    .complete 3527,1
-    .mob Hydromancer Velratha
+    .complete -3527,1
     .mob Theka the Martyr
     .mob Theka the Martyr Shapeshift
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
+    .complete -3527,2
+    .mob Hydromancer Velratha
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -383,83 +386,44 @@ step
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
 step
+    #completewith inside1
     .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
-    .complete 1446,1
-    .mob Jammal'an the Prophet
-step
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Shade of Eranikus|r (elite, bring help) until you get |cRXP_LOOT_Essence of Eranikus|r, then use it to start the quest
-    .mob Shade of Eranikus
-    .collect 10454,1,3373
-    .use 10454
-    .accept 3373 >>Accept The Essence of Eranikus (level 48)
-step
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Click |cRXP_PICK_Essence Font|r
-    .turnin 3373 >>Turn in The Essence of Eranikus
-step
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Click |cRXP_PICK_Altar of Hakkar|r
-    .turnin 3446 >>Turn in Into the Depths
-step
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Click |cRXP_PICK_Idol of Hakkar|r
-    .turnin 3447 >>Turn in Secret of the Circle
-step
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>|cRXP_WARN_Along the way in The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
     >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
-    .complete 1445,1
-    .complete 3528,1
-    .complete 4146,1
-    .use 10465
+    .complete -1445,1
+    .complete -4146,1
     .mob Cursed Atal'ai
     .mob Atal'ai Warrior
     .mob Atal'ai Witch Doctor
     .mob Murk Worm
     .mob Saturated Ooze
     .mob Deep Lurker
-step << Hunter
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
+    >>Click |cRXP_PICK_Altar of Hakkar|r
+    .turnin 3446 >>Turn in Into the Depths
+step << Druid
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Tooth of Morphaz|r (The Green Drake)
-    .complete 8232,1
-    .mob Morphaz
-step << Rogue
+    >>Kill |cRXP_ENEMY_Atal'alarion|r. Loot |cRXP_LOOT_Putrid Vine|r (A Better Ingredient)
+    .complete -9053,1
+    .mob Atal'alarion
+step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Azure Key|r (The Azure Key)
-    .complete 8236,1
-    .mob Morphaz
-step << Mage
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Arcane Shard|r (Destroy Morphaz)
-    .complete 8253,1
-    .mob Morphaz
-step << Priest
-    .goto Swamp of Sorrows,69.90,53.50
-    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Blood of Morphaz|r (Blood of Morphaz)
-    .complete 8257,1
-    .mob Morphaz
+    >>Click |cRXP_PICK_Idol of Hakkar|r
+    .turnin 3447 >>Turn in Secret of the Circle
 step << Shaman
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Gasher|r or |cRXP_ENEMY_Zul'Lor|r. Loot |cRXP_LOOT_Amber Voodoo Feather|r (Da Voodoo)
     >>Kill |cRXP_ENEMY_Hukku|r or |cRXP_ENEMY_Mijan|r. Loot |cRXP_LOOT_Blue Voodoo Feather|r (Da Voodoo)
     >>Kill |cRXP_ENEMY_Zolo|r or |cRXP_ENEMY_Loro|r. Loot |cRXP_LOOT_Green Voodoo Feather|r (Da Voodoo)
-    .complete 8413,1
-    .complete 8413,2
-    .complete 8413,3
+    .complete -8413,1
+    .complete -8413,2
+    .complete -8413,3
     .mob Gasher
     .mob Zul'Lor
     .mob Hukku
@@ -472,9 +436,9 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Gasher|r or |cRXP_ENEMY_Zul'Lor|r. Loot |cRXP_LOOT_Amber Voodoo Feather|r (Trolls of a Feather)
     >>Kill |cRXP_ENEMY_Hukku|r or |cRXP_ENEMY_Mijan|r. Loot |cRXP_LOOT_Blue Voodoo Feather|r (Trolls of a Feather)
     >>Kill |cRXP_ENEMY_Zolo|r or |cRXP_ENEMY_Loro|r. Loot |cRXP_LOOT_Green Voodoo Feather|r (Trolls of a Feather)
-    .complete 8422,1
-    .complete 8422,2
-    .complete 8422,3
+    .complete -8422,1
+    .complete -8422,2
+    .complete -8422,3
     .mob Gasher
     .mob Zul'Lor
     .mob Hukku
@@ -487,21 +451,78 @@ step << Warrior
     >>Kill |cRXP_ENEMY_Gasher|r or |cRXP_ENEMY_Zul'Lor|r. Loot |cRXP_LOOT_Amber Voodoo Feather|r (Voodoo Feathers)
     >>Kill |cRXP_ENEMY_Hukku|r or |cRXP_ENEMY_Mijan|r. Loot |cRXP_LOOT_Blue Voodoo Feather|r (Voodoo Feathers)
     >>Kill |cRXP_ENEMY_Zolo|r or |cRXP_ENEMY_Loro|r. Loot |cRXP_LOOT_Green Voodoo Feather|r (Voodoo Feathers)
-    .complete 8425,1
-    .complete 8425,2
-    .complete 8425,3
+    .complete -8425,1
+    .complete -8425,2
+    .complete -8425,3
     .mob Gasher
     .mob Zul'Lor
     .mob Hukku
     .mob Mijan
     .mob Zolo
     .mob Loro
-step << Druid
+step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Atal'alarion|r. Loot |cRXP_LOOT_Putrid Vine|r (A Better Ingredient)
-    .complete 9053,1
-    .mob Atal'alarion
+    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
+    .complete -3528,1
+    .use 10465
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
+    .complete -1446,1
+    .mob Jammal'an the Prophet
+step << Hunter
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Tooth of Morphaz|r (The Green Drake)
+    .complete -8232,1
+    .mob Morphaz
+step << Rogue
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Azure Key|r (The Azure Key)
+    .complete -8236,1
+    .mob Morphaz
+step << Mage
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Arcane Shard|r (Destroy Morphaz)
+    .complete -8253,1
+    .mob Morphaz
+step << Priest
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Blood of Morphaz|r (Blood of Morphaz)
+    .complete -8257,1
+    .mob Morphaz
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Kill |cRXP_ENEMY_Shade of Eranikus|r (elite, bring help) until you get |cRXP_LOOT_Essence of Eranikus|r, then use it to start the quest
+    .mob Shade of Eranikus
+    .collect 10454,1,3373
+    .use 10454
+    .accept 3373 >>Accept The Essence of Eranikus (level 48)
+step
+    #label inside1
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Click |cRXP_PICK_Essence Font|r
+    .turnin 3373 >>Turn in The Essence of Eranikus
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Before you leave The Temple of Atal'Hakkar: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
+    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
+    .complete -1445,1
+    .complete -4146,1
+    .mob Cursed Atal'ai
+    .mob Atal'ai Warrior
+    .mob Atal'ai Witch Doctor
+    .mob Murk Worm
+    .mob Saturated Ooze
+    .mob Deep Lurker
 step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r

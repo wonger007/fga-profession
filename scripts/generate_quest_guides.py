@@ -25,6 +25,7 @@ from typing import NamedTuple, Sequence
 sys.dont_write_bytecode = True
 
 import questiedb  # noqa: E402
+from kill_order import rank  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
@@ -1329,7 +1330,7 @@ class Guide:
         narrow = {i for i, n in enumerate(self.nodes) if n.quest and 0 < len(self.tags(n.quest)) < 5}
         escorts = [
             (index["A", q][0], d) for q in sorted(self.quests) if index["A", q] for d in index["D", q]
-            if q in ESCORTS or (self.nodes[d].goal["verb"] == "event" and ESCORT.search((self.nodes[d].goal["names"] or [""])[0]))
+            if self.is_escort(self.nodes[d])
         ]
         for k, (a, d) in enumerate(escorts):  # it starts when you talk to the one who gave the quest once more
             for t in index["D", self.nodes[a].quest]:
@@ -1484,6 +1485,11 @@ class Guide:
         """How often a route goes back into the caves before the portal, ahead of the first time inside."""
         near = [i in self.before_portal for i in order if self.nodes[i].place and (i in self.before_door or i in self.before_portal)]
         return sum(now and not before for before, now in zip([False, *near], near))
+
+    @staticmethod
+    def is_escort(node: Node) -> bool:
+        """Whether an objective begins the moment its quest is accepted."""
+        return node.quest in ESCORTS or (node.goal["verb"] == "event" and bool(ESCORT.search((node.goal["names"] or [""])[0])))
 
     def _inside(self, node: Node) -> bool:
         if node.kind == "D":
@@ -1710,6 +1716,10 @@ class Writer:
         self.g, self.w = guide, guide.w
         self.steps: list[list[str]] = []
         self.nodes = [guide.nodes[i] for i in order]
+        self.rank: dict[Node, tuple] = {}  # the stops inside a dungeon -> their place in the order of the kills
+        self.early: dict[Node, int] = {}  # the same, but something else inside waits for it, so it has a step of its own too
+        self.along: dict[Node, int] = {}  # what is done on the way past the bosses -> the visit it belongs to
+        self.kill_order(order)
         self.before_portal = {guide.nodes[i]: both for i, both in guide.before_portal.items()}
         self.inside = 0  # the dungeon the last step was in
         self.above = 0  # the level of the quests above the guide's own
@@ -1784,10 +1794,71 @@ class Writer:
                 out.append(f"*{self.name(q)}: needed for quests in {', '.join(leads)}")
         return out
 
+    def along_the_way(self, group: list[Node], again: bool = True) -> None:
+        """A step that stays beside those for the bosses, and comes back after them for what is still missing."""
+        name = DUNGEONS[group[0].dungeon][0]
+        self.objectives(group, f"Along the way in {name}")
+        self.steps[-1].insert(1, "")  # the label comes when the visit is over
+        if again:
+            self.objectives(group, f"Before you leave {name}: get what is still missing")
+        self.beside.append((self.steps[-2], self.steps.pop()) if again else (self.steps[-1], None))
+
+    def show_early(self, i: int) -> None:
+        """Before the first boss of a visit: what is found along the way, although its own step comes later."""
+        if i >= len(self.nodes) or self.nodes[i] in self.along:
+            return
+        j = i
+        while j < len(self.nodes) and self.area_of(self.nodes[j]) == self.area_of(self.nodes[i]):
+            j += 1
+        left = [n for n in self.nodes[i:j] if n in self.early]
+        while left:
+            group = [left[0]]
+            for n in left[1:]:
+                if self.together(group, n):
+                    group.append(n)
+            left = [n for n in left if n not in group]
+            self.along_the_way(group, again=False)
+
+    def leave(self, start: int) -> None:
+        """End the steps along the way with the last step of the visit that their players have."""
+        for step, again in self.beside:
+            goals = {line for line in step if line.startswith(".complete")}
+            own = next((k for k, other in enumerate(self.steps) if k >= start and "#completewith" not in other[1] and other[1] and goals & set(other)), None)
+            shown = [other for other in self.steps[start:own] if other[0] in ("step", step[0]) and other[1] and "#completewith" not in other[1]]
+            last = shown[-1] if shown else None
+            if last is None:  # these players have nothing else here
+                self.steps.remove(step)
+            else:
+                label = next((line for line in last if line.startswith("#label ")), None)
+                if not label:
+                    self.labels += 1
+                    label = f"#label inside{self.labels}"
+                    last.insert(1, label)
+                step[1] = label.replace("#label", "#completewith")
+        self.steps += [again for _, again in self.beside if again]
+        self.beside = []
+
     def write(self) -> list[list[str]]:
-        i = 0
+        i = visit = 0
+        self.beside: list[tuple[list[str], list[str]]] = []
+        self.labels = 0
         while i < len(self.nodes):
             node, done, above = self.nodes[i], len(self.steps), self.above
+            if self.beside and self.area_of(node) != self.area_of(self.nodes[i - 1]):
+                self.leave(visit)
+            if node in self.along:
+                if not self.beside:
+                    visit = done
+                j = i + 1
+                while j < len(self.nodes) and self.together(self.nodes[i:j], self.nodes[j]):
+                    j += 1
+                self.along_the_way(self.nodes[i:j])
+                i = j
+                self.show_early(i)
+                continue
+            if self.area_of(node) and (not i or self.area_of(self.nodes[i - 1]) != self.area_of(node)):
+                visit = done
+                self.show_early(i)
             if node.kind == "L":
                 if node.places:
                     self.at_the_door(node)
@@ -1809,10 +1880,59 @@ class Writer:
             if above:
                 for step in self.steps[done:]:
                     step.append(f".xp <{above},1")
+        self.leave(visit)
         return self.steps
+
+    @staticmethod
+    def area_of(node: Node) -> int:
+        """The dungeon a stop is in, or 0."""
+        if node.kind == "D":
+            return node.dungeon
+        return node.at[3][3] if node.at and len(node.at[3]) > 3 else 0
+
+    def kill_order(self, order: list[int]) -> None:
+        """Put the stops of each visit to a dungeon in the order a group comes past them. What isn't in one place is
+        done along the way, if nothing else inside has to be done before or after it."""
+        i, visits = 0, 0
+        while i < len(order):
+            area, j = self.area_of(self.nodes[i]), i + 1
+            while j < len(order) and self.area_of(self.nodes[j]) == area:
+                j += 1
+            if area:
+                visits += 1
+                visit = order[i:j]
+                after = {n: self.g.after[n] & set(visit) for n in visit}
+                own, best = {}, {}
+                for n in visit:
+                    node = self.g.nodes[n]
+                    names = node.goal["names"] if node.kind == "D" else node.at[3][1]
+                    item = node.goal["item"] if node.kind == "D" else ""
+                    own[n] = rank(DUNGEONS[area][0], listing(names), clean(item or ""))
+                    if node.kind == "D" and own[n] is None and self.g.is_escort(node):  # it starts on accepting the quest
+                        own[n] = next((own[k] for k in visit if self.g.nodes[k].kind == "A" and self.g.nodes[k].quest == node.quest), None)
+                for n in reversed(visit):  # what something else waits for comes right before it
+                    best[n] = min((best[k] for k in after[n]), default=math.inf)
+                    best[n] = best[n] if own[n] is None else min(best[n], own[n])
+                    if self.g.nodes[n].kind == "D" and own[n] is None and not any(n in after[k] for k in visit):
+                        (self.early if after[n] else self.along)[self.g.nodes[n]] = visits
+                left, done = list(visit), []
+                while left:
+                    ready = [n for n in left if not any(n in after[k] for k in left)]
+                    n = min(ready, key=lambda n: (self.g.nodes[n] not in self.along, best[n], math.inf if own[n] is None else own[n], visit.index(n)))
+                    left.remove(n)
+                    done.append(n)
+                self.rank.update({self.g.nodes[n]: (own[n], best[n] if own[n] is None else 0) for n in visit})
+                self.nodes[i:j] = [self.g.nodes[n] for n in done]
+                if all(own[n] is None for n in visit):  # no boss to do it beside
+                    for n in visit:
+                        self.along.pop(self.g.nodes[n], None)
+                        self.early.pop(self.g.nodes[n], None)
+            i = j
 
     def together(self, group: list[Node], node: Node) -> bool:
         first = group[0]
+        if self.rank.get(first) != self.rank.get(node) or any(kind.get(first) != kind.get(node) for kind in (self.along, self.early)):
+            return False
         if node.kind != "D" or node.dungeon != first.dungeon or len(group) >= (12 if first.dungeon else 5):
             return False
         if (first.quest in self.g.outside) != (node.quest in self.g.outside):
@@ -1971,13 +2091,15 @@ class Writer:
     def place_name(area: int) -> str:
         return ZONES[area][0] if area in ZONES else DUNGEONS[area][0] if area in DUNGEONS else "another zone"
 
-    def objectives(self, group: list[Node]) -> None:
+    def objectives(self, group: list[Node], note: str = "") -> None:
         first = group[0]
         lines = []
         at = first.at or self.next_spot(self.nodes.index(first))
         if at:
             lines.append(f".goto {coords(at)}")
-        if first.dungeon:
+        if note:
+            lines.append(f">>|cRXP_WARN_{note}|r")
+        elif first.dungeon:
             lines.append(self.dungeon_line(first.dungeon, first.quest))
         elif first.at and not self.tags(first.quest) and first.quest not in self.g.outside:
             self.inside = 0
@@ -2057,7 +2179,14 @@ class Writer:
                 done += [(q, g["index"]) for g in self.w.goals(q)]
             elif self.last_part_of(q) not in group:
                 extra.append(f"+{title}: part {goal['index']} done" if len(group) == 1 else f"*{title} has more parts after this")
-        lines += [f">>{text} ({', '.join(titles)})" for text, titles in told.items()]
+        texts = [f"{text} ({', '.join(titles)})" for text, titles in told.items()]
+        if first.dungeon:  # all that one enemy drops in one line
+            loot: dict[str, list[str]] = {}
+            for text in texts:
+                who, found, what = text.partition(". Loot ")
+                loot.setdefault(who if found else text, []).extend([what] if found else [])
+            texts = [who + (". Loot " + " and ".join(what) if what else "") for who, what in loot.items()]
+        lines += [f">>{text}" for text in texts]
         here = [n for n in group if n in self.before_portal]
         for also_inside in (False, True):
             titles = dict.fromkeys(self.name(n.quest) for n in here if self.before_portal[n] == also_inside)
@@ -2071,7 +2200,7 @@ class Writer:
             lines.append("*The arrow points to your next stop")
         lines += dict.fromkeys(extra)
         for q, i in dict.fromkeys(done):
-            lines.append(f".complete {q},{i}")
+            lines.append(f".complete {'-' if first.dungeon else ''}{q},{i}")  # -: RestedXP skips it without the quest
         if not done and not any(line.startswith("+") for line in lines):
             lines.append("+Done here")
         lines += [f".use {i}" for i in dict.fromkeys(use)]
@@ -2583,7 +2712,7 @@ def load(path: pathlib.Path, cache: pathlib.Path | None) -> dict:
 def missing_tools(w: World, text: str) -> list[str]:
     """Quests done in the guides that give an item to use, by its flag or the quest's text, without a button for it."""
     missing = []
-    for q in sorted({int(m) for m in re.findall(r"\.complete (\d+)", text)} - NO_BUTTON):
+    for q in sorted({int(m) for m in re.findall(r"\.complete -?(\d+)", text)} - NO_BUTTON):
         source = w.quests[q].get("sourceItemId") if q in w.quests else None
         item = w.items.get(source) or {}
         name = clean(item.get("name") or "")

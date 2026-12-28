@@ -16,7 +16,7 @@ step
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Still inside The Hall of Thanes|r
     >>Kill |cRXP_ENEMY_Faldrim Anvilmar|r (An Ancient Grudge)
-    .complete 96395,1
+    .complete -96395,1
     .mob Faldrim Anvilmar
 step
     .goto Ironforge,27.63,47.83

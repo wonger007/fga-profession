@@ -100,8 +100,33 @@ step
     .accept 94984 >>Accept Tome of Twilight (level 39)
     .target Ashe Amberhall
 step
+    #completewith inside1
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_Along the way in Krol'dok Stronghold|r
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
+    >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
+    .complete -94983,1
+    .complete -96771,1
+    .mob Twilight Grunt
+    .mob Twilight Warlock
+    .mob Twilight Outrider
+    .mob Zalfan Moonshadow
+step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Enter Krol'dok Stronghold with a group|r
+    >>Kill |cRXP_ENEMY_Nar'gurk|r. Loot |cRXP_LOOT_Tome of Twilight|r (Tome of Twilight)
+    .complete -94984,1
+    .mob Nar'gurk
+step
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
+    >>Kill |cRXP_ENEMY_Overlord Mugg|r. Loot |cRXP_LOOT_Eye of Mugg|r (Eye of Mugg)
+    .complete -94982,1
+    .mob Overlord Mugg
+step
+    #label inside1
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
     >>Kill |cRXP_ENEMY_Tunk|r (elite, bring help) until you get |cRXP_LOOT_Krol'dok Moulding|r, then use it to start the quest
     .mob Tunk
     .collect 267138,1,94980
@@ -109,20 +134,14 @@ step
     .accept 94980 >>Accept Krol'dok Moulding (level 38)
 step
     .goto 2548,37.45,37.30
-    >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
-    >>Kill |cRXP_ENEMY_Overlord Mugg|r. Loot |cRXP_LOOT_Eye of Mugg|r (Eye of Mugg)
+    >>|cRXP_WARN_Before you leave Krol'dok Stronghold: get what is still missing|r
     >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
-    >>Kill |cRXP_ENEMY_Nar'gurk|r. Loot |cRXP_LOOT_Tome of Twilight|r (Tome of Twilight)
     >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
-    .complete 94982,1
-    .complete 94983,1
-    .complete 94984,1
-    .complete 96771,1
-    .mob Overlord Mugg
+    .complete -94983,1
+    .complete -96771,1
     .mob Twilight Grunt
     .mob Twilight Warlock
     .mob Twilight Outrider
-    .mob Nar'gurk
     .mob Zalfan Moonshadow
 step
     .goto 2548,30.71,49.06

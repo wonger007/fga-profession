@@ -73,33 +73,63 @@ step
     .accept 95776 >>Accept The Only Good Brinescale...
     .target Commander Aggro'gosh
 step
+    #completewith inside1
     .goto Stranglethorn Vale,21.24,27.81
-    >>|cRXP_WARN_Enter The Drowned City with a group|r
+    >>|cRXP_WARN_Along the way in The Drowned City|r
     >>Open |cRXP_PICK_The First Tablet of I'lalai|r. Loot |cRXP_LOOT_The First Tablet of I'lalai|r (The Drowned City)
     >>Open |cRXP_PICK_The Second Tablet of I'lalai|r. Loot |cRXP_LOOT_The Second Tablet of I'lalai|r (The Drowned City)
     >>Open |cRXP_PICK_The Third Tablet of I'lalai|r. Loot |cRXP_LOOT_The Third Tablet of I'lalai|r (The Drowned City)
     >>Open |cRXP_PICK_The Fourth Tablet of I'lalai|r. Loot |cRXP_LOOT_The Fourth Tablet of I'lalai|r (The Drowned City)
-    >>Kill |cRXP_ENEMY_Var'Taka|r (The Only Good Brinescale...)
     >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
-    >>Kill |cRXP_ENEMY_Captain Dreadrise|r (The Saltseer Captain)
     >>Kill |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
-    >>Kill |cRXP_ENEMY_Deathless Marrow|r. Loot |cRXP_LOOT_Ancient Gurubashi Idol|r (Ancient Gurubashi Idol)
-    .complete 95775,1
-    .complete 95775,2
-    .complete 95775,3
-    .complete 95775,4
-    .complete 95776,1
-    .complete 95789,1
-    .complete 95791,1
-    .complete 95791,2
-    .complete 96774,1
-    .mob Var'Taka
+    .complete -95775,1
+    .complete -95775,2
+    .complete -95775,3
+    .complete -95775,4
+    .complete -95789,1
+    .complete -95791,2
     .mob Saltseer Manhunter
     .mob Saltseer Murderer
     .mob Saltseer Cultist
-    .mob Captain Dreadrise
     .mob Saltseer Coroner
+step
+    .goto Stranglethorn Vale,21.24,27.81
+    >>|cRXP_WARN_Enter The Drowned City with a group|r
+    >>Kill |cRXP_ENEMY_Var'Taka|r (The Only Good Brinescale...)
+    .complete -95776,1
+    .mob Var'Taka
+step
+    .goto Stranglethorn Vale,21.24,27.81
+    >>|cRXP_WARN_Still inside The Drowned City|r
+    >>Kill |cRXP_ENEMY_Captain Dreadrise|r (The Saltseer Captain)
+    .complete -95791,1
+    .mob Captain Dreadrise
+step
+    #label inside1
+    .goto Stranglethorn Vale,21.24,27.81
+    >>|cRXP_WARN_Still inside The Drowned City|r
+    >>Kill |cRXP_ENEMY_Deathless Marrow|r. Loot |cRXP_LOOT_Ancient Gurubashi Idol|r (Ancient Gurubashi Idol)
+    .complete -96774,1
     .mob Deathless Marrow
+step
+    .goto Stranglethorn Vale,21.24,27.81
+    >>|cRXP_WARN_Before you leave The Drowned City: get what is still missing|r
+    >>Open |cRXP_PICK_The First Tablet of I'lalai|r. Loot |cRXP_LOOT_The First Tablet of I'lalai|r (The Drowned City)
+    >>Open |cRXP_PICK_The Second Tablet of I'lalai|r. Loot |cRXP_LOOT_The Second Tablet of I'lalai|r (The Drowned City)
+    >>Open |cRXP_PICK_The Third Tablet of I'lalai|r. Loot |cRXP_LOOT_The Third Tablet of I'lalai|r (The Drowned City)
+    >>Open |cRXP_PICK_The Fourth Tablet of I'lalai|r. Loot |cRXP_LOOT_The Fourth Tablet of I'lalai|r (The Drowned City)
+    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
+    >>Kill |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
+    .complete -95775,1
+    .complete -95775,2
+    .complete -95775,3
+    .complete -95775,4
+    .complete -95789,1
+    .complete -95791,2
+    .mob Saltseer Manhunter
+    .mob Saltseer Murderer
+    .mob Saltseer Cultist
+    .mob Saltseer Coroner
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r

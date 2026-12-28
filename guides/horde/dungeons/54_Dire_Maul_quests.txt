@@ -128,7 +128,7 @@ step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
-    .complete 7629,1
+    .complete -7629,1
     .use 18688
     .target J'eevee
 step << Warlock
@@ -157,19 +157,54 @@ step
     .accept 7481 >>Accept Elven Legends
     .target Sage Korolusk
 step
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
+    >>Go to |cRXP_PICK_Skeletal Remains of Telmius Dreamseeker|r and do what the quest asks (Elven Legends)
+    .complete -5526,1
+    .complete -7481,1
+    .use 18539
+step << Warlock
+    #completewith inside2
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
+    .complete -7581,1
+    .mob Wildspawn Satyr
+    .mob Wildspawn Rogue
+    .mob Wildspawn Trickster
+step << Warlock
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
+    .complete -7631,1
+    .mob Xorothian Dreadsteed
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Enter Dire Maul with a group|r
-    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
-    .accept 5518 >>Accept The Gordok Ogre Suit (level 56)
-    .accept 5525 >>Accept Free Knot! (level 57)
-    .target Knot Thimblejack
+    >>Kill |cRXP_ENEMY_Pusillin|r. Loot |cRXP_LOOT_Book of Incantations|r (Pusillin and the Elder Azj'Tordin)
+    .complete -7441,1
+    .mob Pusillin
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .accept 7463 >>Accept Arcane Refreshment (level 60) << Mage
+    .target Lorekeeper Lydros
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill |cRXP_ENEMY_Hydrospawn|r. Loot |cRXP_LOOT_Hydrospawn Essence|r (Arcane Refreshment)
+    .complete -7463,1
+    .mob Hydrospawn
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Stomper Kreeg|r
-    .accept 5528 >>Accept The Gordok Taste Test (level 57)
-    .turnin 5528 >>Turn in The Gordok Taste Test
-    .target Stomper Kreeg
+    >>Kill |cRXP_ENEMY_Lethtendris|r. Loot |cRXP_LOOT_Lethtendris's Web|r (Lethtendris's Web)
+    .complete -7489,1
+    .mob Lethtendris
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -179,54 +214,14 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
-    .accept 7703 >>Accept Unfinished Gordok Business (level 56)
-    .target Captain Kromcrush
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Bring |cRXP_LOOT_Bolt of Runecloth|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
-    >>Bring |cRXP_LOOT_Rugged Leather|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
-    >>Bring |cRXP_LOOT_Rune Thread|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
-    >>Open |cRXP_PICK_Ogre Tannin Basket|r. Loot |cRXP_LOOT_Ogre Tannin|r (The Gordok Ogre Suit)
-    .complete 5518,1
-    .complete 5518,2
-    .complete 5518,3
-    .complete 5518,4
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
-    .turnin 5518 >>Turn in The Gordok Ogre Suit
-    .target Knot Thimblejack
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Kill |cRXP_ENEMY_Gordok Brute|r, |cRXP_ENEMY_Gordok Mage-Lord|r or |cRXP_ENEMY_Gordok Captain|r. Loot |cRXP_LOOT_Gordok Shackle Key|r (Free Knot!)
-    .complete 5525,1
-    .mob Gordok Brute
-    .mob Gordok Mage-Lord
-    .mob Gordok Captain
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
-    .turnin 5525 >>Turn in Free Knot!
-    .target Knot Thimblejack
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
-    >>Kill |cRXP_ENEMY_Pusillin|r. Loot |cRXP_LOOT_Book of Incantations|r (Pusillin and the Elder Azj'Tordin)
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
-    >>Kill |cRXP_ENEMY_Prince Tortheldrin|r (The Madness Within)
-    .complete 5526,1
-    .complete 7441,1
-    .complete 7461,1
-    .complete 7461,2
-    .use 18539
-    .mob Pusillin
+    .complete -7461,1
     .mob Immol'thar
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill |cRXP_ENEMY_Prince Tortheldrin|r (The Madness Within)
+    .complete -7461,2
     .mob Prince Tortheldrin
 step
     .goto Feralas,59.20,45.10
@@ -238,24 +233,20 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
-    .turnin 7877 >>Turn in The Treasure of the Shen'dralar
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Go to |cRXP_PICK_Skeletal Remains of Telmius Dreamseeker|r and do what the quest asks (Elven Legends)
-    >>Kill |cRXP_ENEMY_Lethtendris|r. Loot |cRXP_LOOT_Lethtendris's Web|r (Lethtendris's Web)
-    >>Open |cRXP_PICK_The Prince's Chest|r. Loot |cRXP_LOOT_Gauntlet of Gordok Might|r (Unfinished Gordok Business)
-    .complete 7481,1
-    .complete 7489,1
-    .complete 7703,1
-    .mob Lethtendris
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
-    .turnin 7703 >>Turn in Unfinished Gordok Business
+    .accept 7703 >>Accept Unfinished Gordok Business (level 56)
     .target Captain Kromcrush
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_The Prince's Chest|r. Loot |cRXP_LOOT_Gauntlet of Gordok Might|r (Unfinished Gordok Business)
+    .complete -7703,1
+step << Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
+    .turnin 7463 >>Turn in Arcane Refreshment << Mage
+    .target Lorekeeper Lydros
 step << Paladin/Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -275,25 +266,51 @@ step << Paladin/Warrior
     >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
     .use 18513
     .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Warrior/Paladin
-step << Mage/Paladin/Warrior
+step << Paladin/Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
     .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
-    .accept 7463 >>Accept Arcane Refreshment (level 60) << Mage
     .target Lorekeeper Lydros
-step << Mage
+step << Priest
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Kill |cRXP_ENEMY_Hydrospawn|r. Loot |cRXP_LOOT_Hydrospawn Essence|r (Arcane Refreshment)
-    .complete 7463,1
-    .mob Hydrospawn
-step << Mage
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Holy Bologna: What the Light Won't Tell You|r, then use it to start the quest
+    .collect 18362,1,7504
+    .use 18362
+    .accept 7504 >>Accept Holy Bologna: What the Light Won't Tell You << Priest
+step << Priest
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
-    .turnin 7463 >>Turn in Arcane Refreshment << Mage
-    .target Lorekeeper Lydros
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7504 >>Turn in Holy Bologna: What the Light Won't Tell You << Priest
+    .target Lorekeeper Javon
+step << Shaman
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Frost Shock and You|r, then use it to start the quest
+    .collect 18363,1,7505
+    .use 18363
+    .accept 7505 >>Accept Frost Shock and You << Shaman
+step << Shaman
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7505 >>Turn in Frost Shock and You << Shaman
+    .target Lorekeeper Javon
+step << Druid
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_The Emerald Dream|r, then use it to start the quest
+    .collect 18364,1,7506
+    .use 18364
+    .accept 7506 >>Accept The Emerald Dream... << Druid
+step << Druid
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
+    .turnin 7506 >>Turn in The Emerald Dream... << Druid
+    .target Lorekeeper Javon
 step << Rogue
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -372,62 +389,89 @@ step << Hunter
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Mykos|r
     .turnin 7503 >>Turn in The Greatest Race of Hunters << Hunter
     .target Lorekeeper Mykos
-step << Priest
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Holy Bologna: What the Light Won't Tell You|r, then use it to start the quest
-    .collect 18362,1,7504
-    .use 18362
-    .accept 7504 >>Accept Holy Bologna: What the Light Won't Tell You << Priest
-step << Priest
+    >>Talk to |cRXP_FRIENDLY_Stomper Kreeg|r
+    .accept 5528 >>Accept The Gordok Taste Test (level 57)
+    .turnin 5528 >>Turn in The Gordok Taste Test
+    .target Stomper Kreeg
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
-    .turnin 7504 >>Turn in Holy Bologna: What the Light Won't Tell You << Priest
-    .target Lorekeeper Javon
-step << Shaman
+    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
+    .accept 5518 >>Accept The Gordok Ogre Suit (level 56)
+    .accept 5525 >>Accept Free Knot! (level 57)
+    .target Knot Thimblejack
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_Frost Shock and You|r, then use it to start the quest
-    .collect 18363,1,7505
-    .use 18363
-    .accept 7505 >>Accept Frost Shock and You << Shaman
-step << Shaman
+    >>Bring |cRXP_LOOT_Bolt of Runecloth|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
+    >>Bring |cRXP_LOOT_Rugged Leather|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
+    >>Bring |cRXP_LOOT_Rune Thread|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
+    >>Open |cRXP_PICK_Ogre Tannin Basket|r. Loot |cRXP_LOOT_Ogre Tannin|r (The Gordok Ogre Suit)
+    .complete -5518,1
+    .complete -5518,2
+    .complete -5518,3
+    .complete -5518,4
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
-    .turnin 7505 >>Turn in Frost Shock and You << Shaman
-    .target Lorekeeper Javon
-step << Druid
+    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
+    .turnin 5518 >>Turn in The Gordok Ogre Suit
+    .target Knot Thimblejack
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Open |cRXP_PICK_A Dusty Tome|r until you get |cRXP_LOOT_The Emerald Dream|r, then use it to start the quest
-    .collect 18364,1,7506
-    .use 18364
-    .accept 7506 >>Accept The Emerald Dream... << Druid
-step << Druid
+    >>Kill |cRXP_ENEMY_Gordok Brute|r, |cRXP_ENEMY_Gordok Mage-Lord|r or |cRXP_ENEMY_Gordok Captain|r. Loot |cRXP_LOOT_Gordok Shackle Key|r (Free Knot!)
+    .complete -5525,1
+    .mob Gordok Brute
+    .mob Gordok Mage-Lord
+    .mob Gordok Captain
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Javon|r
-    .turnin 7506 >>Turn in The Emerald Dream... << Druid
-    .target Lorekeeper Javon
+    >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
+    .turnin 5525 >>Turn in Free Knot!
+    .target Knot Thimblejack
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
+    .turnin 7703 >>Turn in Unfinished Gordok Business
+    .target Captain Kromcrush
+step
+    #label inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
+    .turnin 7877 >>Turn in The Treasure of the Shen'dralar
 step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
-    .complete 7631,1
+    .complete -7631,1
     .mob Xorothian Dreadsteed
 step << Warlock
+    #label inside2
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r
     .turnin 7631 >>Turn in Dreadsteed of Xoroth << Warlock
     .target Dreadsteed Spirit
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
+    >>Go to |cRXP_PICK_Skeletal Remains of Telmius Dreamseeker|r and do what the quest asks (Elven Legends)
+    .complete -5526,1
+    .complete -7481,1
+    .use 18539
 step << Warlock
     .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
     >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
-    .complete 7581,1
+    .complete -7581,1
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster

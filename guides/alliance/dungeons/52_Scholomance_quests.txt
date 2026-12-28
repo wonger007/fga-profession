@@ -143,7 +143,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
-    .complete 4734,1
+    .complete -4734,1
     .use 12286
 step
     .goto Burning Steppes,65.24,24.00
@@ -155,7 +155,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
-    .complete 4735,1
+    .complete -4735,1
     .use 12287
 step << Warlock
     .goto Burning Steppes,12.44,31.63
@@ -261,7 +261,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
-    .complete 7642,1
+    .complete -7642,1
 step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
@@ -363,67 +363,129 @@ step << Shaman
     .accept 97169 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Eldrun Stormbreaker
 step
+    #completewith inside1
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    .complete -5529,1
+    .mob Plagued Hatchling
+step << Warlock
+    #completewith inside1
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
+    .complete -7629,1
+    .use 18688
+    .target J'eevee
+step << Paladin/Priest/Rogue
+    #completewith inside2
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
+    .complete -99039,1
+step << Dwarf Paladin/Human Paladin
+    #completewith inside1
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
+    .complete -7647,1
+step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Open |cRXP_PICK_The Deed to Brill|r. Loot |cRXP_LOOT_The Deed to Brill|r (Barov Family Fortune)
-    >>Kill |cRXP_ENEMY_Vectus|r. You need |cRXP_LOOT_Dawn's Gambit|r for this, which the quest gives you (Dawn's Gambit)
-    >>Place Dawn's Gambit (Dawn's Gambit)
-    >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
+    .complete -5343,3
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
-    >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
-    >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
-    >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
-    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
-    .complete 5343,1
-    .complete 4771,1
-    .complete 4771,2
-    .complete 5343,2
-    .complete 5343,3
-    .complete 5343,4
-    .complete 5382,1
-    .complete 5382,2
-    .complete 5382,3
-    .complete 5529,1
+    .complete -5343,4
+step << Shaman
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r (The Darkreaver Menace)
+    .complete -97169,1
+    .mob Death Knight Darkreaver
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Place Dawn's Gambit (Dawn's Gambit)
+    +Dawn's Gambit: part 2 done
+    .use 12368
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Vectus|r. You need |cRXP_LOOT_Dawn's Gambit|r for this, which the quest gives you (Dawn's Gambit)
+    .complete -4771,1
+    .complete -4771,2
     .use 12368
     .mob Vectus
+step << Paladin/Priest/Rogue
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
+    .complete -99039,2
+    .mob Ras Frostwhisper
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Open |cRXP_PICK_The Deed to Brill|r. Loot |cRXP_LOOT_The Deed to Brill|r (Barov Family Fortune)
+    .complete -5343,1
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
+    +Doctor Theolen Krastinov, the Butcher: part 1 done
     .mob Doctor Theolen Krastinov
-    .mob Plagued Hatchling
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Go to |cRXP_PICK_Remains of Eva Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
+    >>Go to |cRXP_PICK_Remains of Lucien Sarkhoff|r and do what the quest asks (Doctor Theolen Krastinov, the Butcher)
+    .complete -5382,1
+    .complete -5382,2
+    .complete -5382,3
+step
+    #label inside1
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
+    .complete -5343,2
+step << Paladin/Priest/Rogue
+    #label inside2
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
+    .complete -99039,3
+    .mob Darkmaster Gandling
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
-    .complete 7647,1
+    .complete -7647,1
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
     .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
     .target Darkreaver's Fallen Charger
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    .complete -5529,1
+    .mob Plagued Hatchling
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Still inside Scholomance|r
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
-    .complete 7629,1
+    .complete -7629,1
     .use 18688
     .target J'eevee
-step << Shaman
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Still inside Scholomance|r
-    >>Kill |cRXP_ENEMY_Death Knight Darkreaver|r. Loot |cRXP_LOOT_Darkreaver's Head|r (The Darkreaver Menace)
-    .complete 97169,1
-    .mob Death Knight Darkreaver
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Still inside Scholomance|r
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
-    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
-    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
-    .complete 99039,1
-    .complete 99039,2
-    .complete 99039,3
-    .mob Ras Frostwhisper
-    .mob Darkmaster Gandling
+    .complete -99039,1
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -434,7 +496,7 @@ step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Jandice Barov|r. Loot |cRXP_LOOT_Krastinov's Bag of Horrors|r (Krastinov's Bag of Horrors)
-    .complete 5515,1
+    .complete -5515,1
     .mob Jandice Barov
 step
     .goto Western Plaguelands,70.22,73.71
@@ -446,7 +508,7 @@ step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
-    .complete 5384,1
+    .complete -5384,1
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -507,7 +569,7 @@ step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Human Head of Ras Frostwhisper|r. You need |cRXP_LOOT_Soulbound Keepsake|r for this, which the quest gives you (The Lich, Ras Frostwhisper)
-    .complete 5466,1
+    .complete -5466,1
     .use 13752
     .mob Ras Frostwhisper
 step

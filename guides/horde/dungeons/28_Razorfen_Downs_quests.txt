@@ -66,6 +66,12 @@ step
     .complete 6521,1
     .mob Ambassador Malcin
 step
+    #completewith inside1
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Along the way in Razorfen Downs|r
+    >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
+    .complete -97196,1
+step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Enter Razorfen Downs with a group|r
     >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
@@ -77,20 +83,24 @@ step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Protect Belnistrasz while he performs the ritual to shut down the idol (Extinguishing the Idol)
-    .complete 3525,1
+    .complete -3525,1
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Click |cRXP_PICK_Belnistrasz's Brazier|r
     .turnin 3525 >>Turn in Extinguishing the Idol
 step
+    #label inside1
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Kill |cRXP_ENEMY_Amnennar the Coldbringer|r. Loot |cRXP_LOOT_Skull of the Coldbringer|r (Bring the End)
-    >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
-    .complete 3341,1
-    .complete 97196,1
+    .complete -3341,1
     .mob Amnennar the Coldbringer
+step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Before you leave Razorfen Downs: get what is still missing|r
+    >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
+    .complete -97196,1
 step
     .goto Mulgore,34.56,23.00
     >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r

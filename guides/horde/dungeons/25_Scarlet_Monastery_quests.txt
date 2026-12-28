@@ -51,7 +51,7 @@ step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
-    .complete 1109,1
+    .complete -1109,1
     .mob Kraul Bat
     .mob Greater Kraul Bat
     .mob Blind Hunter
@@ -130,8 +130,8 @@ step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    .complete 78261,1
-    .complete 78261,2
+    .complete -78261,1
+    .complete -78261,2
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
@@ -159,6 +159,12 @@ step
     .mob Scarlet Scout
     .mob Scarlet Magician
     .mob Scarlet Preserver
+step << Rogue
+    #completewith inside1
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Along the way in Scarlet Monastery|r
+    >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
+    .complete -78676,1
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
@@ -168,35 +174,48 @@ step
 step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
-    >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (Into The Scarlet Monastery)
-    >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (Into The Scarlet Monastery)
-    >>Kill |cRXP_ENEMY_Herod|r (Into The Scarlet Monastery)
     >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (Into The Scarlet Monastery)
-    >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
-    .complete 1048,1
-    .complete 1048,2
-    .complete 1048,3
-    .complete 1048,4
-    .complete 1160,1
-    .mob High Inquisitor Whitemane
-    .mob Scarlet Commander Mograine
-    .mob Herod
+    .complete -1048,4
     .mob Houndmaster Loksey
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Open |cRXP_PICK_Beginnings of the Undead Threat|r. Loot |cRXP_LOOT_Beginnings of the Undead Threat|r (Test of Lore)
+    .complete -1160,1
 step << Orc/Skyborne/Tauren/Troll
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Open |cRXP_PICK_Compendium of the Fallen|r. Loot |cRXP_LOOT_Compendium of the Fallen|r (Compendium of the Fallen)
-    .complete 1049,1
+    .complete -1049,1
 step << Mage
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
-    .complete 1951,1
-step << Rogue
+    .complete -1951,1
+step
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_Herod|r (Into The Scarlet Monastery)
+    .complete -1048,3
+    .mob Herod
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_Scarlet Commander Mograine|r (Into The Scarlet Monastery)
+    .complete -1048,2
+    .mob Scarlet Commander Mograine
+step
+    #label inside1
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (Into The Scarlet Monastery)
+    .complete -1048,1
+    .mob High Inquisitor Whitemane
+step << Rogue
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Before you leave Scarlet Monastery: get what is still missing|r
     >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
-    .complete 78676,1
+    .complete -78676,1
 step
     .goto Undercity,57.80,65.42
     >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r

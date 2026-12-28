@@ -30,12 +30,12 @@ step
     >>Open |cRXP_PICK_Noxious Crystal Fragment|r. Loot |cRXP_LOOT_Noxious Crystal|r (Crystalline Elements)
     >>Open |cRXP_PICK_Moist Crystal Fragment|r. Loot |cRXP_LOOT_Moist Crystal|r (Crystalline Elements)
     >>Kill |cRXP_ENEMY_Seeping Slime|r. Loot |cRXP_LOOT_Seeping Slime Essence|r (Essence of Seeping Slimes)
-    .complete 95926,1
-    .complete 95928,1
-    .complete 95928,2
-    .complete 95928,3
-    .complete 95928,4
-    .complete 97049,1
+    .complete -95926,1
+    .complete -95928,1
+    .complete -95928,2
+    .complete -95928,3
+    .complete -95928,4
+    .complete -97049,1
     .mob Seeping Slime
 step
     .goto Mulgore,34.97,22.08

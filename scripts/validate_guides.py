@@ -94,7 +94,7 @@ ROUTED = ("zones", "dungeons")
 
 ARGUMENTS = {
     ".accept": r"\d+ >>.+",
-    ".complete": r"\d+,[1-9]\d*",
+    ".complete": r"-?\d+,[1-9]\d*",
     ".turnin": r"(\d+|-\d+,1) >>.+",
     ".xp": r"[1-9]\d?|<[1-9]\d?,1",
     ".isOnQuest": r"\d+(,\d+)*",
@@ -322,7 +322,7 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
             for command, form in ARGUMENTS.items():
                 if line.startswith(command + " ") and not re.fullmatch(form, line[len(command) + 1 :]):
                     errors.append(f"{path}: step {idx}: malformed {line!r}")
-            match = re.match(r"\.(accept|complete|turnin) (\d+)", line)
+            match = re.match(r"\.(accept|complete(?= -?\d)|turnin) (?:(?<=complete )-)?(\d+)", line)
             if not match:
                 continue
             command, quest = match.group(1), int(match.group(2))

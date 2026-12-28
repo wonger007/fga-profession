@@ -72,32 +72,63 @@ step
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
 step
+    #completewith inside1
     .goto Stormwind City,52.41,70.01
-    >>|cRXP_WARN_Enter The Stockade with a group|r
-    >>Kill |cRXP_ENEMY_Kam Deepfury|r. Loot |cRXP_LOOT_Head of Deepfury|r (The Fury Runs Deep)
-    >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)
-    >>Kill |cRXP_ENEMY_Targorr the Dread|r. Loot |cRXP_LOOT_Head of Targorr|r (What Comes Around...)
+    >>|cRXP_WARN_Along the way in The Stockade|r
     >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
     >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
     >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
     >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
-    >>Kill |cRXP_ENEMY_Bazil Thredd|r. Loot |cRXP_LOOT_Head of Bazil Thredd|r (The Stockade Riots)
-    .complete 378,1
-    .complete 377,1
-    .complete 386,1
-    .complete 387,1
-    .complete 387,2
-    .complete 387,3
-    .complete 388,1
-    .complete 391,1
-    .mob Kam Deepfury
-    .mob Dextren Ward
-    .mob Targorr the Dread
+    .complete -387,1
+    .complete -387,2
+    .complete -387,3
+    .complete -388,1
     .mob Defias Prisoner
     .mob Defias Convict
     .mob Defias Insurgent
+    .mob Dextren Ward
     .mob Defias Captive
+step
+    .goto Stormwind City,52.41,70.01
+    >>|cRXP_WARN_Enter The Stockade with a group|r
+    >>Kill |cRXP_ENEMY_Targorr the Dread|r. Loot |cRXP_LOOT_Head of Targorr|r (What Comes Around...)
+    .complete -386,1
+    .mob Targorr the Dread
+step
+    .goto Stormwind City,52.41,70.01
+    >>|cRXP_WARN_Still inside The Stockade|r
+    >>Kill |cRXP_ENEMY_Kam Deepfury|r. Loot |cRXP_LOOT_Head of Deepfury|r (The Fury Runs Deep)
+    .complete -378,1
+    .mob Kam Deepfury
+step
+    .goto Stormwind City,52.41,70.01
+    >>|cRXP_WARN_Still inside The Stockade|r
+    >>Kill |cRXP_ENEMY_Bazil Thredd|r. Loot |cRXP_LOOT_Head of Bazil Thredd|r (The Stockade Riots)
+    .complete -391,1
     .mob Bazil Thredd
+step
+    #label inside1
+    .goto Stormwind City,52.41,70.01
+    >>|cRXP_WARN_Still inside The Stockade|r
+    >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)
+    .complete -377,1
+    .mob Dextren Ward
+step
+    .goto Stormwind City,52.41,70.01
+    >>|cRXP_WARN_Before you leave The Stockade: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
+    .complete -387,1
+    .complete -387,2
+    .complete -387,3
+    .complete -388,1
+    .mob Defias Prisoner
+    .mob Defias Convict
+    .mob Defias Insurgent
+    .mob Dextren Ward
+    .mob Defias Captive
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r

@@ -263,25 +263,40 @@ step
     .mob Undead Dynamiter
     .mob Undead Excavator
 step
+    #completewith inside1
     .goto Westfall,42.50,71.70
-    >>|cRXP_WARN_Enter The Deadmines with a group|r
-    >>Kill |cRXP_ENEMY_Edwin VanCleef|r. Loot |cRXP_LOOT_Head of VanCleef|r (The Defias Brotherhood)
-    >>Kill |cRXP_ENEMY_Sneed's Shredder|r. Loot |cRXP_LOOT_Gnoam Sprecklesprocket|r (Underground Assault)
+    >>|cRXP_WARN_Along the way in The Deadmines|r
     >>Do what the quest log asks here (Destruction in Deadmines)
-    .complete 166,1
-    .complete 2040,1
-    .complete 92753,1
-    .complete 92753,2
+    .complete -92753,1
+    .complete -92753,2
     .use 254553
-    .mob Edwin VanCleef
-    .mob Sneed's Shredder
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
-    >>|cRXP_WARN_Still inside The Deadmines|r
+    >>|cRXP_WARN_Enter The Deadmines with a group|r
     >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (The Test of Righteousness)
-    .complete 1654,1
+    .complete -1654,1
     .mob Goblin Woodcarver
     .isOnQuest 1654
+step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Enter The Deadmines with a group|r
+    >>Kill |cRXP_ENEMY_Sneed's Shredder|r. Loot |cRXP_LOOT_Gnoam Sprecklesprocket|r (Underground Assault)
+    .complete -2040,1
+    .mob Sneed's Shredder
+step
+    #label inside1
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Still inside The Deadmines|r
+    >>Kill |cRXP_ENEMY_Edwin VanCleef|r. Loot |cRXP_LOOT_Head of VanCleef|r (The Defias Brotherhood)
+    .complete -166,1
+    .mob Edwin VanCleef
+step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you leave The Deadmines: get what is still missing|r
+    >>Do what the quest log asks here (Destruction in Deadmines)
+    .complete -92753,1
+    .complete -92753,2
+    .use 254553
 step
     .goto Westfall,38.68,83.70
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
@@ -318,7 +333,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Jordan's Hammer|r. Loot |cRXP_LOOT_Jordan's Smithing Hammer|r (The Test of Righteousness)
-    .complete 1654,3
+    .complete -1654,3
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92

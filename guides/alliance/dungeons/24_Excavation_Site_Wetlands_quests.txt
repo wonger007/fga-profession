@@ -89,8 +89,33 @@ step
     .accept 95647 >>Accept Lost in the Thicket Things
     .target Caitlin Grassman
 step
+    #completewith inside1
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
+    .complete -98815,1
+    .mob Shadetooth
+    .mob Thicket Lurker
+    .mob Thicket Hunter
+step
+    #completewith inside2
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r
+    >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r or do what the quest asks there (Lost in the Thicket Things)
+    .complete -95647,1
+    .target Ardin Grassman
+step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r
+    >>Kill |cRXP_ENEMY_Relic Guardian|r (elite, bring help) until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
+    .mob Relic Guardian
+    .collect 270865,1,95810
+    .use 270865
+    .accept 95810 >>Accept Lost Relic Carry
+step
+    #label inside2
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Daewyn Songblade|r
     .turnin 95772 >>Turn in Songblade Search
     .accept 95795 >>Accept Fallen in the Fen
@@ -98,18 +123,11 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Relic Guardian|r (elite, bring help) until you get |cRXP_LOOT_Titan Relic|r, then use it to start the quest
-    .mob Relic Guardian
-    .collect 270865,1,95810
-    .use 270865
-    .accept 95810 >>Accept Lost Relic Carry
-step
-    .goto Wetlands,47.79,56.16
-    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r or do what the quest asks there (Lost in the Thicket Things)
-    .complete 95647,1
+    .complete -95647,1
     .target Ardin Grassman
 step
+    #label inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r
@@ -118,9 +136,9 @@ step
     .target Ardin Grassman
 step
     .goto Wetlands,47.79,56.16
-    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
+    >>|cRXP_WARN_Before you leave Excavation Site: Wetlands: get what is still missing|r
     >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
-    .complete 98815,1
+    .complete -98815,1
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter

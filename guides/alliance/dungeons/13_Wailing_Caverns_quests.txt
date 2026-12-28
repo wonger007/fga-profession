@@ -63,6 +63,23 @@ step
     .complete 1491,1
     .mob Devouring Ectoplasm
 step
+    #completewith inside1
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Along the way in Wailing Caverns|r
+    >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    .complete -1487,1
+    .complete -1487,2
+    .complete -1487,3
+    .complete -1487,4
+    .mob Deviate Ravager
+    .mob Deviate Viper
+    .mob Deviate Shambler
+    .mob Deviate Dreadfang
+step
+    #label inside1
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
     >>Kill |cRXP_ENEMY_Mutanus the Devourer|r (elite, bring help) until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
@@ -72,15 +89,15 @@ step
     .accept 6981 >>Accept The Glowing Shard (level 15)
 step
     .goto The Barrens,46.00,36.50
-    >>|cRXP_WARN_Still inside Wailing Caverns|r
+    >>|cRXP_WARN_Before you leave Wailing Caverns: get what is still missing|r
     >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
-    .complete 1487,1
-    .complete 1487,2
-    .complete 1487,3
-    .complete 1487,4
+    .complete -1487,1
+    .complete -1487,2
+    .complete -1487,3
+    .complete -1487,4
     .mob Deviate Ravager
     .mob Deviate Viper
     .mob Deviate Shambler

@@ -120,8 +120,49 @@ step
     .complete 962,1
     .mob Devouring Ectoplasm
 step
+    #completewith inside1
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Along the way in Wailing Caverns|r
+    >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
+    >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    .complete -1487,1
+    .complete -1487,2
+    .complete -1487,3
+    .complete -1487,4
+    .mob Deviate Ravager
+    .mob Deviate Viper
+    .mob Deviate Shambler
+    .mob Deviate Dreadfang
+step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
+    >>Kill |cRXP_ENEMY_Lord Cobrahn|r or |cRXP_ENEMY_Cobrahn Snake Form|r. Loot |cRXP_LOOT_Gem of Cobrahn|r (Leaders of the Fang)
+    .complete -914,1
+    .mob Lord Cobrahn
+    .mob Cobrahn Snake Form
+step
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Still inside Wailing Caverns|r
+    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
+    .complete -914,2
+step
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Still inside Wailing Caverns|r
+    >>Kill |cRXP_ENEMY_Lord Pythas|r. Loot |cRXP_LOOT_Gem of Pythas|r (Leaders of the Fang)
+    .complete -914,3
+    .mob Lord Pythas
+step
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Still inside Wailing Caverns|r
+    >>Kill |cRXP_ENEMY_Lord Serpentis|r. Loot |cRXP_LOOT_Gem of Serpentis|r (Leaders of the Fang)
+    .complete -914,4
+    .mob Lord Serpentis
+step
+    #label inside1
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Still inside Wailing Caverns|r
     >>Kill |cRXP_ENEMY_Mutanus the Devourer|r (elite, bring help) until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981
@@ -129,27 +170,15 @@ step
     .accept 6981 >>Accept The Glowing Shard (level 15)
 step
     .goto The Barrens,46.00,36.50
-    >>|cRXP_WARN_Still inside Wailing Caverns|r
-    >>Kill |cRXP_ENEMY_Lord Cobrahn|r or |cRXP_ENEMY_Cobrahn Snake Form|r. Loot |cRXP_LOOT_Gem of Cobrahn|r (Leaders of the Fang)
-    >>Get |cRXP_LOOT_Gem of Anacondra|r. Check the quest log for where (Leaders of the Fang)
-    >>Kill |cRXP_ENEMY_Lord Pythas|r. Loot |cRXP_LOOT_Gem of Pythas|r (Leaders of the Fang)
-    >>Kill |cRXP_ENEMY_Lord Serpentis|r. Loot |cRXP_LOOT_Gem of Serpentis|r (Leaders of the Fang)
+    >>|cRXP_WARN_Before you leave Wailing Caverns: get what is still missing|r
     >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
     >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
-    .complete 914,1
-    .complete 914,2
-    .complete 914,3
-    .complete 914,4
-    .complete 1487,1
-    .complete 1487,2
-    .complete 1487,3
-    .complete 1487,4
-    .mob Lord Cobrahn
-    .mob Cobrahn Snake Form
-    .mob Lord Pythas
-    .mob Lord Serpentis
+    .complete -1487,1
+    .complete -1487,2
+    .complete -1487,3
+    .complete -1487,4
     .mob Deviate Ravager
     .mob Deviate Viper
     .mob Deviate Shambler
