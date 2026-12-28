@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import pathlib
 
-from travel import add_travel
+from travel import add_travel, to_world
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
@@ -36,7 +36,7 @@ def render_faction_lua(faction: str, folder: str) -> str:
             raise ValueError(f"{path} contains ']]', which breaks Lua long-bracket strings")
         lines.append(f"-- Source: guides/{folder}/{path.name}")
         lines.append("RXPGuides.RegisterGuide([[")
-        lines.append(add_travel(body, faction))
+        lines.append(to_world(add_travel(body, faction)))
         lines.append("]])")
         lines.append("")
     return "\n".join(lines)
