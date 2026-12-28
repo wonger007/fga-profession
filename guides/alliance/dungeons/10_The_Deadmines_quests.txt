@@ -337,6 +337,13 @@ step << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
+    #completewith inside2
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_On the way in Shadowfang Keep|r
+    >>After |cRXP_ENEMY_Rethilgore|r, free the prisoner in the cell beside him: he opens the door to the courtyard
+    +Done
+step << Dwarf Paladin/Human Paladin
+    #label inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Jordan's Hammer|r. Loot |cRXP_LOOT_Jordan's Smithing Hammer|r (The Test of Righteousness)

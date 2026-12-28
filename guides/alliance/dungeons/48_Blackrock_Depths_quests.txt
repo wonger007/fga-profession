@@ -206,6 +206,7 @@ step
     .target Magistrate Solomon
 step
     .goto Burning Steppes,28.96,28.93
+    >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3801 >>Accept Dark Iron Legacy
     .turnin 3801 >>Turn in Dark Iron Legacy
@@ -292,7 +293,7 @@ step
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
-    #completewith inside3
+    #completewith inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
@@ -367,6 +368,13 @@ step
     .complete -4263,1
     .mob Lord Incendius
 step
+    #completewith inside3
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>The gates to the inner city open with the |cRXP_LOOT_Shadowforge Key|r (Dark Iron Legacy), or with a high Lockpicking skill. One in the group is enough
+    .itemcount 11000,<1
+    .collect 11000,1
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Bael'Gar|r. Loot |cRXP_LOOT_Encased Fiery Essence|r. You need |cRXP_LOOT_Altered Black Dragonflight Molt|r for this, which the quest gives you (A Taste of Flame)
@@ -374,6 +382,7 @@ step
     .use 11231
     .mob Bael'Gar
 step
+    #label inside3
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Hurley Blackbreath|r or |cRXP_ENEMY_Blackbreath Crony|r. Loot |cRXP_LOOT_Lost Thunderbrew Recipe|r (Hurley Blackbreath)
@@ -393,7 +402,7 @@ step
     .complete -4136,1
     .mob Ribbly Screwspigot
 step
-    #label inside3
+    #label inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
@@ -462,14 +471,13 @@ step
     .turnin 4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
 step
-    #completewith inside4
+    #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
     >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
     .itemcount 11140,<1
     .collect 11140,1
 step
-    #label inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
@@ -480,6 +488,7 @@ step
     .use 11446
     .accept 4264 >>Accept A Crumpled Up Note (level 50)
 step
+    #label inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
@@ -487,6 +496,14 @@ step
     .accept 4282 >>Accept A Shred of Hope (level 50)
     .target Marshal Windsor
 step
+    #completewith inside6
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>The gates to the inner city open with the |cRXP_LOOT_Shadowforge Key|r (Dark Iron Legacy), or with a high Lockpicking skill. One in the group is enough
+    .itemcount 11000,<1
+    .collect 11000,1
+step
+    #label inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_General Angerforge|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
@@ -517,15 +534,20 @@ step
     .turnin 4201 >>Turn in The Love Potion
     .target Mistress Nagmara
 step
-    #completewith inside5
+    #completewith inside7
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
     >>To leave the Grim Guzzler by the back door, buy |cRXP_LOOT_Dark Iron Ale Mugs|r at the bar and give them to Private Rocknot until |cRXP_ENEMY_Phalanx|r breaks it open, or do Mistress Nagmara's quest for a love potion and she opens it
-    >>In the Lyceum, kill the two |cRXP_ENEMY_Shadowforge Flame Keepers|r, loot a |cRXP_LOOT_Shadowforge Torch|r from each and light both braziers: that opens the way to |cRXP_ENEMY_Magmus|r and the Emperor
-    .itemcount 11885,<2
-    .collect 11885,2
+    +Done
 step
-    #label inside5
+    #completewith inside7
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>In the Lyceum, kill the two |cRXP_ENEMY_Shadowforge Flame Keepers|r, loot a |cRXP_LOOT_Shadowforge Torch|r from each and light both braziers: that opens the way to |cRXP_ENEMY_Magmus|r and the Emperor
+    .itemcount 11885,<1
+    .collect 11885,1
+step
+    #label inside7
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)

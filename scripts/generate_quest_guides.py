@@ -25,8 +25,8 @@ from typing import NamedTuple, Sequence
 sys.dont_write_bytecode = True
 
 import questiedb  # noqa: E402
-from dungeon_items import ERRANDS, FROM, HOW, KEYS, OPENS
-from kill_order import RANK, rank  # noqa: E402
+from dungeon_items import ERRANDS, FROM, HOW, KEYS, MEET, OPENS, USED
+from kill_order import IN_THEIR_TURN, RANK, rank  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
@@ -162,7 +162,9 @@ FILED_ELSEWHERE = {5526: 2557}
 SHOWS_UP_AFTER = {7066: (7064, 7065)}
 INSIDE_FIRST = {
     4866: (1583, "Mother Smolderweb", "Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts"),
+    5125: (2017, "Baron Rivendare", "Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle"),
 }
+CANT_WAIT = {4866}  # what follows is outside, and against the clock
 # Objectives that begin the moment the quest is accepted, told by their text or listed here: Pyrewood Ambush, Tooga's
 # Quest, Protect Kanati Greycloud, In Dreams.
 ESCORT = re.compile(
@@ -1586,6 +1588,7 @@ class Guide:
         """Do everything a run needs before entering, and everything inside before leaving again, so there are only as
         many runs as the quests force."""
         within = [self._inside(node) for node in self.nodes]
+        self.run_rules: set[tuple[int, int]] = set()  # what only keeps two runs apart: no reason inside one of them
         order = self._topological()
         state = self._visits(order)
         run = [value // 2 for value in state]
@@ -1601,11 +1604,13 @@ class Guide:
             for j in self.after[i]:
                 first[i] = min(first[i], run[j] if within[j] else first[j])
         for i, node in enumerate(self.nodes):
-            if node.kind == "D" and node.goal["verb"] == "note":  # what follows can't wait
+            if node.kind == "D" and node.goal["verb"] == "note" and node.quest in CANT_WAIT:  # what follows can't wait
                 self._straight_after(i, within, run, first)
         for i in range(len(self.nodes)):
             if within[i]:
-                self.after[i].update(j for j in range(len(self.nodes)) if run[j] > run[i])
+                later = {j for j in range(len(self.nodes)) if run[j] > run[i]} - self.after[i]
+                self.run_rules |= {(i, j) for j in later}
+                self.after[i] |= later
             elif self.nodes[i].place is not None or not state[i] % 2:
                 self.after[i].update(j for j in range(len(self.nodes)) if within[j] and run[j] >= first[i])
         self.before_door = {i for i in range(len(self.nodes)) if not within[i] and first[i] <= 0}
@@ -1718,6 +1723,7 @@ class Writer:
         self.steps: list[list[str]] = []
         self.nodes = [guide.nodes[i] for i in order]
         self.rank: dict[Node, tuple] = {}  # the stops inside a dungeon -> their place in the order of the kills
+        self.due: dict[Node, float] = {}  # the same, or that of what they have to be done before
         self.early: dict[Node, int] = {}  # the same, but something else inside waits for it, so it has a step of its own too
         self.along: dict[Node, int] = {}  # what is done on the way past the bosses -> the visit it belongs to
         self.kill_order(order)
@@ -1886,16 +1892,12 @@ class Writer:
         self.leave(visit)
         return self.steps
 
-    def place_in(self, node: Node) -> float:
-        """The stop a node is at, or the one it is done for."""
-        own, best = self.rank.get(node, (None, math.inf))
-        return best if own is None else own
-
     def plan_keys(self, i: int) -> None:
         """At the start of a visit: which keys and summoning items it takes, from which stop to which."""
         area = self.area_of(self.nodes[i])
         name = DUNGEONS[area][0]
         self.keys: list[tuple] = []  # (the stop it shows from, the one it is for, the players, the key)
+        self.told: set[str] = set()  # the hints for this visit that everybody has seen
         visit = []
         for n in self.nodes[i:]:
             if self.area_of(n) != area:
@@ -1903,33 +1905,40 @@ class Writer:
             if n not in self.along:
                 visit.append(n)
         for key in KEYS.get(name, ()):
-            passed = [n for n in visit if math.inf > self.place_in(n) >= RANK[name].get(key.at, 0)]
+            found = RANK[name].get(key.at, 0)
+            passed = [n for n in visit if math.inf > self.due.get(n, math.inf) >= found]  # not who is seen earlier than their turn
             if not key.opens and not key.beyond:  # good to have, for the next time
                 here = next((n for n in passed if not self.tags(n.quest)), None)
                 if here:
-                    self.keys.append((here, None, (), key))
+                    self.keys.append((visit[self.step_start(visit, visit.index(here))], None, (), key))
                 continue
             ends: dict[tuple, Node] = {}
             for n in visit:
-                if key.serves(name, self.place_in(n)):
+                if key.serves(name, math.inf if self.rank[n][0] is None else self.rank[n][0]):
                     ends.setdefault(self.tags(n.quest), n)
             if () in ends:
                 ends = {(): ends[()]}
             for tags, end in ends.items():
                 start = min([visit.index(end), *(visit.index(n) for n in passed)]) if key.at else 0
-                while start and (  # they may share a step, or an escort begins on accepting the quest
-                    self.rank.get(visit[start - 1]) == self.rank.get(visit[start]) or visit[start - 1].quest == visit[start].quest and self.g.is_escort(visit[start])
-                ):
-                    start -= 1
+                start = self.step_start(visit, start)
                 if not key.outside:
                     self.keys.append((visit[start], end, tags, key))
                 elif key not in self.asked_for:
                     self.asked_for.add(key)
                     self.steps.append([
-                        "step" + (" << " + "/".join(tags) if tags else ""), f".goto {coords(self.nodes[i].at or self.next_spot(i))}",
+                        "step" + (" << " + "/".join(sorted(tags)) if tags else ""), f".goto {coords(self.nodes[i].at or self.next_spot(i))}",
                         *(f">>{text}" for text in key.text), f".itemcount {key.item},<1", "+I have it, or somebody in my group can open it",
                     ])
         self.waiting: list[tuple[Node, list[str]]] = []  # steps for keys that need the label of the step they are for
+
+    def step_start(self, visit: list[Node], k: int) -> int:
+        """The first stop of the step that a stop may share, or of the quest that an escort begins with."""
+        while k and (
+            self.rank.get(visit[k - 1]) == self.rank.get(visit[k])
+            or visit[k].kind == "D" and visit[k - 1].quest == visit[k].quest and self.g.is_escort(visit[k])
+        ):
+            k -= 1
+        return k
 
     def show_keys(self, i: int) -> None:
         """Beside the steps for the bosses: a key from where it is found to the first stop that needs it."""
@@ -1939,7 +1948,7 @@ class Writer:
             _, end, tags, key = entry
             at = node.at or self.next_spot(i)
             step = [
-                "step" + (" << " + "/".join(tags) if tags else ""), "#completewith next", f".goto {coords(at)}",
+                "step" + (" << " + "/".join(sorted(tags)) if tags else ""), "#completewith next", f".goto {coords(at)}",
                 f">>|cRXP_WARN_On the way in {DUNGEONS[self.area_of(node)][0]}|r", *(f">>{text}" for text in key.text),
                 *([f".itemcount {key.item},<{key.count}", f".collect {key.item},{key.count}"] if key.item else ["+Done"]),
             ]
@@ -1980,7 +1989,10 @@ class Writer:
             if area:
                 visits += 1
                 visit = order[i:j]
-                after = {n: self.g.after[n] & set(visit) for n in visit}
+                apart = getattr(self.g, "run_rules", set())
+                after = {n: {k for k in self.g.after[n] & set(visit) if (n, k) not in apart} for n in visit}
+                last = {n for n in visit if self.g.nodes[n].kind == "D" and self.g.nodes[n].quest in CANT_WAIT}  # comes last anyway
+                waits = {n: after[n] - last for n in visit}
                 own, best = {}, {}
                 for n in visit:
                     node = self.g.nodes[n]
@@ -1990,17 +2002,19 @@ class Writer:
                     if node.kind == "D" and own[n] is None and self.g.is_escort(node):  # it starts on accepting the quest
                         own[n] = next((own[k] for k in visit if self.g.nodes[k].kind == "A" and self.g.nodes[k].quest == node.quest), None)
                 for n in reversed(visit):  # what something else waits for comes right before it
-                    best[n] = min((best[k] for k in after[n]), default=math.inf)
+                    best[n] = min((best[k] for k in waits[n] if k in best), default=math.inf)
                     if own[n] is not None:  # a kill waits for its turn, and so does what comes after it: Urok needs the head of Omokk
-                        best[n] = own[n] if self.g.nodes[n].kind == "D" else min(best[n], own[n])
+                        best[n] = own[n] if self.g.nodes[n].kind == "D" or IN_THEIR_TURN & set(self.g.nodes[n].at[3][1]) else min(best[n], own[n])
                     if self.g.nodes[n].kind == "D" and own[n] is None and not any(n in after[k] for k in visit):
-                        (self.early if after[n] else self.along)[self.g.nodes[n]] = visits
+                        (self.early if waits[n] else self.along)[self.g.nodes[n]] = visits
                 left, done = list(visit), []
                 while left:
                     ready = [n for n in left if not any(n in after[k] for k in left)]
-                    n = min(ready, key=lambda n: (self.g.nodes[n] not in self.along, best[n], math.inf if own[n] is None else own[n], visit.index(n)))
+                    here = own[done[-1]] if done else None  # nobody kills a boss twice, or walks back to one
+                    n = min(ready, key=lambda n: (self.g.nodes[n] not in self.along, here is None or own[n] != here, best[n], math.inf if own[n] is None else own[n], visit.index(n)))
                     left.remove(n)
                     done.append(n)
+                self.due.update({self.g.nodes[n]: best[n] for n in visit})
                 self.rank.update({self.g.nodes[n]: (own[n], best[n] if own[n] is None else 0) for n in visit})
                 self.nodes[i:j] = [self.g.nodes[n] for n in done]
                 if all(own[n] is None for n in visit):  # no boss to do it beside
@@ -2117,6 +2131,12 @@ class Writer:
             lines.append(self.dungeon_line(inside, node.quest))
         elif not self.tags(node.quest) and node.quest not in self.g.outside:
             self.inside = 0
+        if inside and kind in ("npc", "object"):
+            hint = self.how(inside, shown)
+            lines += [line for line in hint if line not in self.told]
+            if not self.tags(group[0].quest):
+                self.told.update(hint)
+        lines += [f">>{MEET[name]}" for name in shown if name in MEET]
         if kind == "npc":
             lines.append(f">>Talk to {coloured(shown, 'FRIENDLY')}")
         elif kind == "object":
@@ -2249,6 +2269,7 @@ class Writer:
                 text = f"You already carry |cRXP_LOOT_{item}|r"
             elif item in FROM:
                 text = FROM[item]
+                use += [USED[item]] if item in USED else []
             elif item:
                 text = f"Get |cRXP_LOOT_{item}|r. Check the quest log for where{need}"
             else:
@@ -2739,10 +2760,10 @@ def run_errands(steps: list[list[str]]) -> None:
             spots = []
             for k, step in enumerate(steps[:door]):
                 m = next((m for line in step if (m := re.match(r"\.goto ([^,]+),([\d.]+),([\d.]+)", line))), None)
-                if step[0] == "step" and m and m[1] == zone:
+                if step[0] in ("step", errand.head) and m and m[1] == zone and (k >= taken or not errand.accepted):
                     spots.append((math.hypot(float(m[2]) - x, float(m[3]) - y), k))
             at = min(spots)[1] + 1 if spots else door
-        steps[at:at] = [["step", *lines] for lines in errand.steps]
+        steps[at:at] = [[errand.head, *lines] for lines in errand.steps]
 
 
 def make(job):

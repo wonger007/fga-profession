@@ -16,6 +16,13 @@ step << Warlock
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
 step << Warlock
+    #completewith inside1
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_On the way in Shadowfang Keep|r
+    >>After |cRXP_ENEMY_Rethilgore|r, free the prisoner in the cell beside him: he opens the door to the courtyard
+    +Done
+step << Warlock
+    #label inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
@@ -42,7 +49,7 @@ step
     *The Essence of Aku'Mai: outside the instance, before you go in
     .complete 6563,1
 step << Warlock
-    #completewith inside1
+    #completewith inside2
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
@@ -75,7 +82,7 @@ step
     .use 16782
     .accept 6922 >>Accept Baron Aquanis (level 21)
 step
-    #label inside1
+    #label inside2
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)

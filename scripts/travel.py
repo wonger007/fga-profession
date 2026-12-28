@@ -247,7 +247,7 @@ def flight_point(faction: str, zone: str, x: float, y: float) -> str | None:
 
 
 # A step with one of these is skipped by some players, so the step after it can't count on them having been there.
-SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|isQuestTurnedIn|zoneskip|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$)")
+SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$)")
 
 
 def for_all_readers(step: str, intro: str) -> bool:
@@ -274,7 +274,7 @@ def name_zones(body: str, faction: str) -> str:
     begun = False  # whether every player has had a step by now
     here: set[str] = set()  # the zones the player can be in by now
     for n, step in enumerate(steps):
-        if "#completewith inside" in step:  # beside the steps for the bosses, which say where to go
+        if "#completewith inside" in step or "WARN_On the way in " in step:  # beside the steps for the bosses, which say where to go
             out.append(step)
             continue
         zones, at = places[n], step

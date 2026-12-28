@@ -41,6 +41,13 @@ step << Rogue
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
 step << Rogue
+    #completewith inside1
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_On the way in Shadowfang Keep|r
+    >>After |cRXP_ENEMY_Rethilgore|r, free the prisoner in the cell beside him: he opens the door to the courtyard
+    +Done
+step << Rogue
+    #label inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
@@ -93,7 +100,7 @@ step << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
 step << Rogue
-    #completewith inside2
+    #completewith inside3
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Along the way in Scarlet Monastery|r
     >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
@@ -117,14 +124,14 @@ step << Mage
     >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
     .complete -1951,1
 step
-    #completewith inside1
+    #completewith inside2
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_On the way in Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_Arcanist Doan|r in the Library, then open |cRXP_PICK_Doan's Strongbox|r behind him. Loot |cRXP_LOOT_The Scarlet Key|r: it opens the doors of the Armory and the Cathedral. One in the group is enough
     .itemcount 7146,<1
     .collect 7146,1
 step
-    #label inside1
+    #label inside2
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_Herod|r (In the Name of the Light)
@@ -137,7 +144,7 @@ step
     .complete -1053,2
     .mob Scarlet Commander Mograine
 step
-    #label inside2
+    #label inside3
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (In the Name of the Light)

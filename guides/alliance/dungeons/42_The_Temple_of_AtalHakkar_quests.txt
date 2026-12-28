@@ -408,13 +408,14 @@ step
 step << Druid
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Click the serpent statues on the balconies above in this order to summon him: south, north, southwest, southeast, northwest, northeast
+    >>Click the statues around the circle in this order: south, north, southwest, southeast, northwest, northeast. Atal'alarion shows up, and so does the Idol of Hakkar
     >>Kill |cRXP_ENEMY_Atal'alarion|r. Loot |cRXP_LOOT_Putrid Vine|r (A Better Ingredient)
     .complete -9053,1
     .mob Atal'alarion
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Click the statues around the circle in this order: south, north, southwest, southeast, northwest, northeast. Atal'alarion shows up, and so does the Idol of Hakkar
     >>Click |cRXP_PICK_Idol of Hakkar|r
     .turnin 3447 >>Turn in Secret of the Circle
 step << Dwarf Paladin/Human Paladin

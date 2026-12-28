@@ -90,9 +90,9 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .accept 5544 >>Accept Carrion Grubbage
-    .accept 5542 >>Accept Demon Dogs
     .accept 5543 >>Accept Blood Tinged Skies
+    .accept 5542 >>Accept Demon Dogs
+    .accept 5544 >>Accept Carrion Grubbage
     .target Tirion Fordring
 step
     .goto Eastern Plaguelands,17.81,56.01
@@ -102,6 +102,7 @@ step
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
     .accept 6022 >>Accept To Kill With Purpose (level 54)
     .target Nathanos Blightcaller
 step
@@ -114,7 +115,6 @@ step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
     .turnin 6022 >>Turn in To Kill With Purpose
-    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
     .accept 6133 >>Accept The Ranger Lord's Behest (level 54)
     .target Nathanos Blightcaller
 step
@@ -132,11 +132,6 @@ step
     >>Kill |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
     .complete 5542,2
     .mob Plaguehound
-step
-    .goto Eastern Plaguelands,50.97,45.73
-    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
-    .complete 5544,1
-    .mob Carrion Grub
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
@@ -158,15 +153,10 @@ step
     .accept 5281 >>Accept The Restless Souls (level 55)
     .target Caretaker Alen
 step
-    .goto Eastern Plaguelands,44.45,28.28
-    >>Kill |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
-    .complete 5542,3
-    .mob Frenzied Plaguehound
-step
-    .goto Eastern Plaguelands,44.66,18.62
-    >>Kill |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,2
-    .mob Monstrous Plaguebat
+    .goto Eastern Plaguelands,58.57,24.59
+    >>Kill |cRXP_ENEMY_Carrion Devourer|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
+    .complete 5544,1
+    .mob Carrion Devourer
 step
     .goto Eastern Plaguelands,46.74,13.01
     >>Kill |cRXP_ENEMY_Pathstrider|r (The Ranger Lord's Behest)
@@ -180,23 +170,22 @@ step
     .mob Pathstrider
     .mob Woodsman
     .mob Ranger
-step << Paladin
-    .goto Eastern Plaguelands,27.47,23.15
-    >>Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
-    .complete 84319,1
-    .mob Stitched Horror
 step
-    .goto Eastern Plaguelands,11.36,26.60
-    >>Talk to |cRXP_FRIENDLY_Egan|r
-    .turnin 5281 >>Turn in The Restless Souls
-    .accept 5282 >>Accept The Restless Souls (level 55)
-    .target Egan
+    .goto Eastern Plaguelands,44.66,18.62
+    >>Kill |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,2
+    .mob Monstrous Plaguebat
+step
+    .goto Eastern Plaguelands,44.45,28.28
+    >>Kill |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
+    .complete 5542,3
+    .mob Frenzied Plaguehound
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin 5544 >>Turn in Carrion Grubbage
     .turnin 5542 >>Turn in Demon Dogs
     .turnin 5543 >>Turn in Blood Tinged Skies
-    .turnin 5544 >>Turn in Carrion Grubbage
     .accept 5742 >>Accept Redemption
     .target Tirion Fordring
 step
@@ -234,6 +223,17 @@ step
     .turnin 5781 >>Turn in Of Forgotten Memories
     .accept 5845 >>Accept Of Lost Honor
     .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,11.36,26.60
+    >>Talk to |cRXP_FRIENDLY_Egan|r
+    .turnin 5281 >>Turn in The Restless Souls
+    .accept 5282 >>Accept The Restless Souls (level 55)
+    .target Egan
+step << Paladin
+    .goto Eastern Plaguelands,27.47,23.15
+    >>Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
+    .complete 84319,1
+    .mob Stitched Horror
 step
     .goto Eastern Plaguelands,47.69,24.87
     >>Kill |cRXP_ENEMY_Borelgore|r (elite, bring help) (The Corpulent One)
@@ -324,15 +324,15 @@ step
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
+    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
     >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
-    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
+    .complete -5848,1
     .complete -5212,1
     .complete -5243,1
     .complete -5282,1
-    .complete -5848,1
     .complete -83934,1
     .use 13289
     .mob Ravaged Cadaver
@@ -369,13 +369,6 @@ step
     >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
     .complete -5214,1
     .mob Ezra Grimm
-step
-    #completewith next
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_On the way in Stratholme|r
-    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
-    .itemcount 12382,<1
-    .collect 12382,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -421,12 +414,18 @@ step << Druid/Hunter/Mage
     .mob Grand Crusader Dathrohan
     .mob Balnazzar
 step
+    #completewith next
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_On the way in Stratholme|r
+    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
+    .itemcount 12382,<1
+    .collect 12382,1
+step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Talk to |cRXP_FRIENDLY_Aurius|r
     .turnin 5122 >>Turn in The Medallion of Faith
     .accept 5125 >>Accept Aurius' Reckoning (level 55)
-    .turnin 5125 >>Turn in Aurius' Reckoning
     .target Aurius
 step << Paladin
     .goto Eastern Plaguelands,26.52,10.36
@@ -437,28 +436,43 @@ step << Paladin
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
-    >>The gate to him opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Ramstein the Gorger|r. Loot |cRXP_LOOT_Head of Ramstein the Gorger|r (Ramstein)
     .complete -6163,1
     .mob Ramstein the Gorger
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
+    >>Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle (Aurius' Reckoning)
+    +Done, going there now
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -98979,3
     .mob Baron Rivendare
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -98981,3
     .mob Baron Rivendare
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -99004,3
     .mob Baron Rivendare
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Talk to |cRXP_FRIENDLY_Aurius|r
+    .turnin 5125 >>Turn in Aurius' Reckoning
+    .target Aurius
 step
     #label inside1
     .goto Eastern Plaguelands,26.52,10.36
@@ -468,15 +482,15 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
     >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
-    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
+    .complete -5848,1
     .complete -5212,1
     .complete -5243,1
     .complete -5282,1
-    .complete -5848,1
     .complete -83934,1
     .use 13289
     .mob Ravaged Cadaver
@@ -524,15 +538,10 @@ step << Paladin
     .turnin 84330 >>Turn in A Wee Bit O' Necromancy << Paladin
     .target Rotting Dwarf Corpse
 step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
-    .turnin 5214 >>Turn in The Great Ezra Grimm
-    .target Smokey LaRue
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .turnin 5243 >>Turn in Houses of the Holy
-    .target Leonid Barthalomew the Revered
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    .turnin 5251 >>Turn in The Archivist
+    .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
@@ -540,10 +549,15 @@ step
     .accept 5213 >>Accept The Active Agent (level 55)
     .target Betina Bigglezink
 step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
-    .turnin 5251 >>Turn in The Archivist
-    .target Duke Nicholas Zverenhoff
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin 5243 >>Turn in Houses of the Holy
+    .target Leonid Barthalomew the Revered
+step
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    .turnin 5214 >>Turn in The Great Ezra Grimm
+    .target Smokey LaRue
 step
     #completewith inside2
     .goto Eastern Plaguelands,26.52,10.36
@@ -565,16 +579,16 @@ step
     >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
     .complete -5213,1
 step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .turnin 5213 >>Turn in The Active Agent
-    .target Betina Bigglezink
-step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5262 >>Turn in The Truth Comes Crashing Down
     .accept 5263 >>Accept Above and Beyond (level 55)
     .target Duke Nicholas Zverenhoff
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .turnin 5213 >>Turn in The Active Agent
+    .target Betina Bigglezink
 step
     #completewith next
     .goto Eastern Plaguelands,26.52,10.36
@@ -585,6 +599,7 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Head of Baron Rivendare|r (Above and Beyond)
     .complete -5263,1
     .mob Baron Rivendare

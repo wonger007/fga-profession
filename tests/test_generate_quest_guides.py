@@ -798,6 +798,58 @@ class DungeonItems(unittest.TestCase):
             marks = [".collect 12533,1", ".collect 12534,1", ".complete -4867,1"]
             self.assertEqual(sorted(marks, key=out.index), marks, path)
 
+    @staticmethod
+    def quests_guide(faction, name):
+        return next((gen.GUIDES_DIR / faction / "dungeons").glob(f"*_{name}_quests.txt")).read_text(encoding="utf-8")
+
+    def in_order(self, out, *marks):
+        self.assertEqual(sorted(marks, key=out.index), list(marks))
+
+    def test_blackrock_spire_is_in_kill_order_although_the_poison_comes_last(self):
+        for faction in ("horde", "alliance"):
+            out = self.quests_guide(faction, "Blackrock_Spire")
+            self.in_order(out, ".accept 4742 ", ".complete -4742,1", ".complete -4742,2", ".complete -4867,1", ".complete -4742,3", ".turnin 4742 ",
+                          ".accept 5160 ", "Let Mother Smolderweb poison you")
+            self.in_order(out[out.index("Let Mother Smolderweb"):], ".turnin 4743 ", ">>Kill |cRXP_ENEMY_Gyth|r")
+
+    def test_a_boss_is_killed_in_one_go(self):
+        for path, dungeon, steps in KillOrder.visits():
+            stops = [KillOrder.stops(dungeon, step) for step in steps if step.startswith("step\n") and "#completewith" not in step and "Before you" not in step]
+            seen, last = set(), None
+            for (stop,) in (s for s in stops if len(s) == 1):
+                self.assertTrue(stop == last or stop not in seen, (path, dungeon, stop))
+                seen.add(stop)
+                last = stop
+
+    def test_a_locked_door_is_named_in_every_visit_past_it(self):
+        for faction, name, item in (
+            ("horde", "Blackrock_Spire", 13704), ("alliance", "Dire_Maul", 13704), ("alliance", "Dire_Maul", 18266), ("alliance", "Dire_Maul", 18268),
+            ("alliance", "Blackrock_Depths", 11000), ("alliance", "Blackrock_Depths", 11885), ("horde", "Blackrock_Depths", 11000),
+        ):
+            self.assertIn(f".itemcount {item},<", self.quests_guide(faction, name), (faction, name))
+        for faction, name in (("horde", "The_Deadmines"), ("alliance", "The_Deadmines"), ("alliance", "Shadowfang_Keep")):
+            self.assertIn("free the prisoner", self.quests_guide(faction, name), (faction, name))
+
+    def test_the_gordok_keys_show_in_the_north_wing(self):
+        for faction in ("horde", "alliance"):
+            out = self.quests_guide(faction, "Dire_Maul")
+            self.in_order(out, "Prince Tortheldrin|r (", ".itemcount 18266,<1", ".accept 5518 ", ".turnin 5518 ", ".accept 7703 ")
+
+    def test_a_shortcut_shows_where_its_key_drops(self):
+        for faction in ("horde", "alliance"):
+            self.in_order(self.quests_guide(faction, "Stratholme"), ".accept 5122 ", ".complete -5122,1", ".itemcount 12382,<1", ".turnin 5122 ",
+                          "Aurius helps you", ".turnin 5125 ")
+
+    def test_what_a_ritual_or_a_machine_takes_is_told(self):
+        for faction in ("horde", "alliance"):
+            self.in_order(self.quests_guide(faction, "Dire_Maul"), ".accept 7631 ", ".collect 18663,1", ".complete -7631,1", ".turnin 7631 ", ".accept 5518 ")
+            for name, hint, mark in (("The_Temple_of_AtalHakkar", dungeon_items.STATUES, ".turnin 3447 "), ("Maraudon", "he turns into Celebras", ".turnin 7044 ")):
+                step = next(s for s in re.split(r"(?m)^(?=step\b)", self.quests_guide(faction, name)) if mark in s)
+                self.assertIn(hint, step)
+        self.in_order(self.quests_guide("alliance", "Gnomeregan"), ".accept 2930 ", ".collect 9279,1", ".collect 9280,1", ".collect 9282,1", "Enter Gnomeregan",
+                      ".collect 9281,1", ".complete -2930,1")
+        self.in_order(self.quests_guide("alliance", "Scholomance"), ".collect 13873,1", ".use 18746", ".turnin 7647 ", "Darkmaster Gandling|r. Loot")
+
     def test_names_only_stops_that_the_kill_order_knows(self):
         for dungeon, keys in dungeon_items.KEYS.items():
             known = kill_order.RANK[dungeon]
@@ -933,7 +985,7 @@ class Travel(unittest.TestCase):
 
     def test_names_the_zone_for_players_who_skip_a_step(self):
         for skipped in ("step << Rogue\n    .goto Duskwood,50,50", "step\n    .goto Duskwood,50,50\n    .isOnQuest 1",
-                        "step\n    .goto Duskwood,50,50\n    .maxskill cooking,225,1"):
+                        "step\n    .goto Duskwood,50,50\n    .maxskill cooking,225,1", "step\n    .goto Duskwood,50,50\n    .itemcount 1,<1"):
             body = self.guide("Westfall") + f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
             self.assertEqual(["Westfall", "Duskwood", "Duskwood"], self.stops(body))
             body = f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
@@ -989,7 +1041,7 @@ class Travel(unittest.TestCase):
     def test_every_guide_names_a_zone_in_its_first_step(self):
         for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
             for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
-                first = next(s for s in re.split(r"(?m)^(?=step\b)", guide)[1:] if "#completewith travel" not in s)
+                first = next(s for s in re.split(r"(?m)^(?=step\b)", guide)[1:] if "#completewith" not in s)  # not what shows beside it
                 if ".goto" in guide:
                     self.assertIn(">>Start in: |cRXP_PICK_", first, path)
 

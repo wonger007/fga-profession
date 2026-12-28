@@ -131,6 +131,11 @@ step << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
+    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
+    .itemcount 13704,<1
+    +I have it, or somebody in my group can open it
+step << Warlock
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
     .complete -7629,1
@@ -146,6 +151,14 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Mor'zul Bloodbringer|r
     .accept 7631 >>Accept Dreadsteed of Xoroth (level 60) << Warlock
     .target Mor'zul Bloodbringer
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Buy |cRXP_LOOT_J'eevee's Jar|r, |cRXP_LOOT_Black Lodestone|r and |cRXP_LOOT_Xorothian Glyphs|r from |cRXP_FRIENDLY_Gorzeeki Wildeyes|r, unless another Warlock in the group has them. You need them for the ritual in Dire Maul (Dreadsteed of Xoroth)
+    .collect 18663,1
+    .collect 18670,1
+    .collect 18629,1
+    .target Gorzeeki Wildeyes
+    .isOnQuest 7631
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
@@ -157,7 +170,7 @@ step
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
 step
-    #completewith inside3
+    #completewith inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
@@ -174,13 +187,6 @@ step << Warlock
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
-step << Warlock
-    #completewith inside3
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Along the way in Dire Maul|r
-    >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
-    .complete -7631,1
-    .mob Xorothian Dreadsteed
 step
     #completewith inside1
     .goto Feralas,59.20,45.10
@@ -226,6 +232,19 @@ step
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     .complete -7461,1
     .mob Immol'thar
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Do the ritual where |cRXP_ENEMY_Immol'thar|r was, once he is dead, with the |cRXP_LOOT_J'eevee's Jar|r, the |cRXP_LOOT_Black Lodestone|r and the |cRXP_LOOT_Xorothian Glyphs|r. Bring Soul Shards
+    >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
+    .complete -7631,1
+    .mob Xorothian Dreadsteed
+step << Warlock
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r
+    .turnin 7631 >>Turn in Dreadsteed of Xoroth << Warlock
+    .target Dreadsteed Spirit
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -239,32 +258,6 @@ step
     .turnin 7461 >>Turn in The Madness Within
     .accept 7877 >>Accept The Treasure of the Shen'dralar (level 56)
     .target Shen'dralar Ancient
-step
-    #completewith inside2
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_On the way in Dire Maul|r
-    >>The ogres of the north wing drop the |cRXP_LOOT_Gordok Courtyard Key|r: it opens the door to the courtyard
-    .itemcount 18266,<1
-    .collect 18266,1
-step
-    #completewith inside2
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_On the way in Dire Maul|r
-    >>|cRXP_ENEMY_Guard Mol'dar|r drops the |cRXP_LOOT_Gordok Inner Door Key|r. If you leave the guards alive for the tribute, a Rogue can pick the lock
-    .itemcount 18268,<1
-    .collect 18268,1
-step
-    #label inside2
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
-    .accept 7703 >>Accept Unfinished Gordok Business (level 56)
-    .target Captain Kromcrush
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Open |cRXP_PICK_The Prince's Chest|r. Loot |cRXP_LOOT_Gauntlet of Gordok Might|r (Unfinished Gordok Business)
-    .complete -7703,1
 step << Mage
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -416,11 +409,24 @@ step << Hunter
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Stomper Kreeg|r
-    .accept 5528 >>Accept The Gordok Taste Test (level 57)
-    .turnin 5528 >>Turn in The Gordok Taste Test
-    .target Stomper Kreeg
+    >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
+    .turnin 7877 >>Turn in The Treasure of the Shen'dralar
 step
+    #completewith inside2
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>The ogres of the north wing drop the |cRXP_LOOT_Gordok Courtyard Key|r, and it can be in |cRXP_PICK_Fengus's Chest|r: it opens the door to the courtyard
+    .itemcount 18266,<1
+    .collect 18266,1
+step
+    #completewith inside3
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>|cRXP_ENEMY_Guard Mol'dar|r drops the |cRXP_LOOT_Gordok Inner Door Key|r. If you leave the guards alive for the tribute, a Rogue can pick the lock
+    .itemcount 18268,<1
+    .collect 18268,1
+step
+    #label inside2
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Knot Thimblejack|r
@@ -459,30 +465,33 @@ step
     .turnin 5525 >>Turn in Free Knot!
     .target Knot Thimblejack
 step
+    #label inside3
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Leave him alive. He talks to you once you wear the Gordok Ogre Suit from Knot Thimblejack
+    >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
+    .accept 7703 >>Accept Unfinished Gordok Business (level 56)
+    .target Captain Kromcrush
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Open |cRXP_PICK_The Prince's Chest|r. Loot |cRXP_LOOT_Gauntlet of Gordok Might|r (Unfinished Gordok Business)
+    .complete -7703,1
+step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
     .turnin 7703 >>Turn in Unfinished Gordok Business
     .target Captain Kromcrush
 step
-    #label inside3
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
-    .turnin 7877 >>Turn in The Treasure of the Shen'dralar
-step << Warlock
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
-    .complete -7631,1
-    .mob Xorothian Dreadsteed
-step << Warlock
     #label inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r
-    .turnin 7631 >>Turn in Dreadsteed of Xoroth << Warlock
-    .target Dreadsteed Spirit
+    >>Leave him alive. He talks to you once King Gordok is dead and you have become the new king
+    >>Talk to |cRXP_FRIENDLY_Stomper Kreeg|r
+    .accept 5528 >>Accept The Gordok Taste Test (level 57)
+    .turnin 5528 >>Turn in The Gordok Taste Test
+    .target Stomper Kreeg
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r

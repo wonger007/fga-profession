@@ -75,13 +75,13 @@ step
     >>Kill |cRXP_ENEMY_Overseer Wrex|r: his keyring opens the gate to the next level
     +Done
 step
-    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
     .accept 96335 >>Accept The Man in the Iron Chains (level 48)
     .target Mason Connery
 step
+    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_The Questioner|r. Loot |cRXP_LOOT_Ornate Shackle Key|r (The Man in the Iron Chains)

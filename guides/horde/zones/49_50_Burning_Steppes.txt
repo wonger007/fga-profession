@@ -27,6 +27,7 @@ step
     .xp 49
 step
     .goto Burning Steppes,28.96,28.93
+    >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3801 >>Accept Dark Iron Legacy
     .turnin 3801 >>Turn in Dark Iron Legacy

@@ -16,8 +16,8 @@ ORDER = {
     ),
     "Ruins of Lordaeron": ("The Baron", "Witherfang", "The Abandoned", "Bjork", "Rath'mael", "Viktor the Vile"),
     "Shadowfang Keep": (
-        "Rethilgore", "Deathstalker Vincent/Deathstalker Adamant", "Razorclaw the Butcher", "Baron Silverlaine", "Commander Springvale",
-        "Odo the Blindwatcher", "Fenrus the Devourer", "The Book of Ur", "Wolf Master Nandos", "Archmage Arugal/Arugal",
+        "Rethilgore", "Deathstalker Vincent/Deathstalker Adamant", "Jordan's Hammer", "Razorclaw the Butcher", "Baron Silverlaine", "Commander Springvale",
+        "Odo the Blindwatcher", "Fenrus the Devourer", "The Book of Ur", "Wolf Master Nandos", "Archmage Arugal/Arugal", "Enchanted Silver Ingot",
     ),
     "The Stockade": ("Targorr the Dread", "Kam Deepfury", "Hamhock", "Bazil Thredd", "Dextren Ward"),
     "Blackfathom Deeps": (
@@ -78,18 +78,19 @@ ORDER = {
         "Plugger Spazzring", "Ambassador Flamelash", "Magmus", "Emperor Dagran Thaurissan", "Princess Moira Bronzebeard",
     ),
     "Blackrock Spire": (  # the lower part, then the upper one
-        "Warosh", "Highlord Omokk", "Shadow Hunter Vosh'gajin", "Fifth Mosh'aru Tablet", "Bijou", "War Master Voone", "Sixth Mosh'aru Tablet",
+        "Scarshield Infiltrator", "Warosh", "Highlord Omokk", "Shadow Hunter Vosh'gajin", "Fifth Mosh'aru Tablet", "Bijou", "War Master Voone", "Sixth Mosh'aru Tablet",
         "Bijou's Belongings", "Mother Smolderweb", "Urok Doomhowl", "Quartermaster Zigris", "Halycon", "Overlord Wyrmthalak",
         "Pyroguard Emberseer", "Solakar Flamewreath", "Darkstone Tablet", "Doomrigger's Coffer", "Goraluk Anvilcrack", "Gyth",
-        "Warchief Rend Blackhand", "Awbee", "The Beast", "General Drakkisath",
+        "Warchief Rend Blackhand", "Awbee", "Pip Quickwit", "The Beast", "General Drakkisath",
     ),
     "Stratholme": (  # the main gate, then the service entrance
         "Ezra Grimm", "Hearthsinger Forresten", "The Unforgiven", "Timmy the Cruel", "Malor's Strongbox", "Cannon Master Willey", "Archivist Galford",
         "Scarlet Archive", "Grand Crusader Dathrohan/Balnazzar", "Magistrate Barthilas", "Aurius", "Baroness Anastari", "Nerub'enkan",
-        "Maleki the Pallid", "Ramstein the Gorger", "Baron Rivendare",
+        "Maleki the Pallid", "Ramstein the Gorger", "Baron Rivendare", "Menethil's Gift",
     ),
     "Scholomance": (
-        "The Deed to Southshore", "Kirtonos the Herald", "Jandice Barov", "The Deed to Tarren Mill", "Rattlegore", "Death Knight Darkreaver",
+        "The Deed to Southshore", "Kirtonos the Herald", "Jandice Barov", "The Deed to Tarren Mill", "Rattlegore",
+        "Death Knight Darkreaver", "Charger's Redeemed Soul/Darkreaver's Fallen Charger",
         "Marduk Blackpool", "Place Dawn's Gambit", "Vectus", "Ras Frostwhisper", "The Deed to Brill", "Instructor Malicia", "Doctor Theolen Krastinov",
         "Remains of Eva Sarkhoff/Remains of Lucien Sarkhoff", "Lorekeeper Polkelt", "The Ravenian", "Lord Alexei Barov", "The Deed to Caer Darrow",
         "Lady Illucia Barov", "Darkmaster Gandling",
@@ -97,11 +98,14 @@ ORDER = {
     "Dire Maul": (  # east, west with the library, north
         "Pusillin", "Zevrim Thornhoof", "Hydrospawn", "Lethtendris", "Alzzin the Wildshaper",
         "Shen'dralar Ancient", "Tendris Warpwood", "Ancient Equine Spirit", "Illyanna Ravenoak", "Magister Kalendris", "Immol'thar",
-        "Prince Tortheldrin", "The Prince's Chest", "Lorekeeper Lydros", "Lorekeeper Javon", "Lorekeeper Kildrath", "Lorekeeper Mykos",
-        "Guard Mol'dar", "Stomper Kreeg", "Guard Fengus", "Knot Thimblejack", "Guard Slip'kik", "Captain Kromcrush", "King Gordok",
+        "Xorothian Dreadsteed", "Dreadsteed Spirit",
+        "Prince Tortheldrin", "The Prince's Chest", "Lorekeeper Lydros", "Lorekeeper Javon", "Lorekeeper Kildrath", "Lorekeeper Mykos", "Treasure of the Shen'dralar",
+        "Guard Mol'dar", "Guard Fengus", "Knot Thimblejack", "Guard Slip'kik", "Captain Kromcrush", "King Gordok", "Stomper Kreeg",
     ),
     "The Shaper's Terrace": ("Titanosaur", "Venomridge", "Thunderhoof", "Direhorn Matriarch"),
 }
+# People who only talk to a group that has got as far as them: never put forward for what they send it back to.
+IN_THEIR_TURN = {"Captain Kromcrush", "Stomper Kreeg"}
 RANK = {dungeon: {name: n for n, stop in enumerate(stops) for name in stop.split("/")} for dungeon, stops in ORDER.items()}
 
 

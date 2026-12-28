@@ -168,12 +168,14 @@ step
 step
     .goto Desolace,28.15,62.39
     >>Kill |cRXP_ENEMY_The Nameless Prophet|r in the cave before the portals of Maraudon. Loot the |cRXP_LOOT_Amulet of Spirits|r (The Pariah's Instructions)
+    .itemcount 17758,<1
     .collect 17757,1
     .mob The Nameless Prophet
     .isOnQuest 7067
 step
     .goto Desolace,29.66,60.48
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Kolk|r, then kill |cRXP_ENEMY_Kolk|r. Loot the |cRXP_LOOT_Gem of the First Khan|r (The Pariah's Instructions)
+    .itemcount 17758,<1
     .collect 17761,1
     .use 17757
     .mob Spirit of Kolk
@@ -182,6 +184,7 @@ step
 step
     .goto Desolace,29.43,56.93
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Gelk|r, then kill |cRXP_ENEMY_Gelk|r. Loot the |cRXP_LOOT_Gem of the Second Khan|r (The Pariah's Instructions)
+    .itemcount 17758,<1
     .collect 17762,1
     .use 17757
     .mob Spirit of Gelk
@@ -190,6 +193,7 @@ step
 step
     .goto Desolace,35.79,60.43
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Magra|r, then kill |cRXP_ENEMY_Magra|r. Loot the |cRXP_LOOT_Gem of the Third Khan|r (The Pariah's Instructions)
+    .itemcount 17758,<1
     .collect 17763,1
     .use 17757
     .mob Spirit of Magra
@@ -210,6 +214,7 @@ step
     .complete -93404,1
     .complete -93404,2
     .use 17693
+    .use 17757
     .mob Cursed Centaur
     .mob Putridus Satyr
     .mob Putridus Trickster
@@ -236,6 +241,7 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
+    >>Kill |cRXP_ENEMY_Celebras the Cursed|r first: he turns into Celebras the Redeemed
     >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
     .turnin 7044 >>Turn in Legends of Maraudon
     .accept 7046 >>Accept The Scepter of Celebras (level 41)
@@ -279,6 +285,7 @@ step
     .complete -93404,1
     .complete -93404,2
     .use 17693
+    .use 17757
     .mob Cursed Centaur
     .mob Putridus Satyr
     .mob Putridus Trickster
@@ -314,6 +321,14 @@ step
     .turnin 7070 >>Turn in Shadowshard Fragments
     .target Archmage Tervosh
 step << Paladin
+    #completewith inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>The gates to the inner city open with the |cRXP_LOOT_Shadowforge Key|r (Dark Iron Legacy), or with a high Lockpicking skill. One in the group is enough
+    .itemcount 11000,<1
+    .collect 11000,1
+step << Paladin
+    #label inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Get |cRXP_LOOT_Triple-Brewed Molten Lager|r from |cRXP_FRIENDLY_Plugger Spazzring|r. You may have to buy it or do something for it (Materials of Significance)

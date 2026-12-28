@@ -431,6 +431,13 @@ step
     .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
 step
+    #completewith next
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_On the way in Stratholme|r
+    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
+    .itemcount 12382,<1
+    .collect 12382,1
+step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Click |cRXP_PICK_Menethil's Gift|r

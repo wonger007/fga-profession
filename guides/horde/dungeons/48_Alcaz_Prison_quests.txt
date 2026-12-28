@@ -37,9 +37,7 @@ step
     >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
     >>Kill |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
     >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
-    .complete -96332,1
-    .complete -96332,2
-    .complete -96332,3
+    *A Little Payback has more parts after this
     .complete -96334,1
     .mob Strashaz Soldier
     .mob Strashaz Enchantress
@@ -53,13 +51,13 @@ step
     >>Kill |cRXP_ENEMY_Overseer Wrex|r: his keyring opens the gate to the next level
     +Done
 step
-    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
     .accept 96335 >>Accept The Man in the Iron Chains
     .target Mason Connery
 step
+    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_The Questioner|r. Loot |cRXP_LOOT_Ornate Shackle Key|r (The Man in the Iron Chains)
@@ -69,7 +67,9 @@ step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Tidemistress Ca'zass|r. Loot |cRXP_LOOT_Ca'zass's Head|r (A Little Payback)
-    +A Little Payback: part 3 done
+    .complete -96332,1
+    .complete -96332,2
+    .complete -96332,3
     .mob Tidemistress Ca'zass
 step
     .goto Dustwallow Marsh,75.27,14.09
@@ -103,7 +103,6 @@ step
     .turnin 95454 >>Turn in The Honor of the Kor'kron
     .accept 96369 >>Accept Bad News for Folkar
 step
-    #label inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Commander Folkar|r
@@ -112,31 +111,30 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Mason Connery|r
+    .turnin 96335 >>Turn in The Man in the Iron Chains
+    .accept 96337 >>Accept More Valuable Than Gold
+    .target Mason Connery
+step
+    #label inside2
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Talk to |cRXP_FRIENDLY_Commander Folkar|r
+    .accept 95483 >>Accept Thrall Needs to Know
+    .target Commander Folkar
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
     >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
     >>Kill |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
     >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
-    .complete -96332,1
-    .complete -96332,2
-    .complete -96332,3
+    *A Little Payback has more parts after this
     .complete -96334,1
     .mob Strashaz Soldier
     .mob Strashaz Enchantress
     .mob Alcaz Chaplain
     .mob Defias Truthfinder
     .mob Defias Mercenary
-step
-    .goto Dustwallow Marsh,75.27,14.09
-    >>|cRXP_WARN_Still inside Alcaz Prison|r
-    >>Talk to |cRXP_FRIENDLY_Mason Connery|r
-    .turnin 96335 >>Turn in The Man in the Iron Chains
-    .accept 96337 >>Accept More Valuable Than Gold
-    .target Mason Connery
-step
-    .goto Dustwallow Marsh,75.27,14.09
-    >>|cRXP_WARN_Still inside Alcaz Prison|r
-    >>Talk to |cRXP_FRIENDLY_Commander Folkar|r
-    .accept 95483 >>Accept Thrall Needs to Know
-    .target Commander Folkar
 step
     .goto Dustwallow Marsh,70.30,18.85
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
