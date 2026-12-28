@@ -8,11 +8,11 @@
 #next 16-20 Darkshore (A)
 
 step
-    .goto Darkshore,41.96,28.62,0
+    .goto Darkshore,41.96,28.62
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto Darkshore,41.96,28.62,0
+    .goto Darkshore,41.96,28.62
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Business in Auberdine: from Borgus Steelhand in Stormwind City
     +On my way
@@ -251,7 +251,7 @@ step
     .turnin 2138 >>Turn in Cleansing of the Infected
     .target Tharnariun Treetender
 step
-    .goto Darkshore,38.84,43.42,0
+    .goto Darkshore,38.84,43.42
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step

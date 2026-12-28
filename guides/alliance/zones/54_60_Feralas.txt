@@ -7,7 +7,7 @@
 #displayname 54-60 Feralas
 
 step
-    .goto Feralas,76.91,37.35,0
+    .goto Feralas,76.91,37.35
     >>|cRXP_WARN_The quests in this guide are for level 54 and up. If you're lower, do another zone of your level first|r
     .xp 54
 step

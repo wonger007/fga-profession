@@ -8,11 +8,11 @@
 #next 51-55 Un'Goro Crater (H)
 
 step
-    .goto Feralas,76.18,43.83,0
+    .goto Feralas,76.18,43.83
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto Feralas,76.18,43.83,0
+    .goto Feralas,76.18,43.83
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Mirrorscale: level 47, from Melor Stonehoof in Thunder Bluff
     *The Videre Elixir: level 49, from Donova Snowden in Winterspring

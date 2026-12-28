@@ -8,7 +8,7 @@
 #next 37-45 Dustwallow Marsh (A)
 
 step
-    .goto Dustwallow Marsh,66.46,45.15,0
+    .goto Dustwallow Marsh,66.46,45.15
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fiora Longears: from Red Jack Flint in Wetlands
     *The Missing Diplomat: from Mikhail in Wetlands
@@ -23,7 +23,7 @@ step
     .target Fiora Longears
     *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
 step
-    .goto Dustwallow Marsh,66.46,45.15,0
+    .goto Dustwallow Marsh,66.46,45.15
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -44,7 +44,7 @@ step
     .turnin 1135 >>Turn in Highperch Venom
     .target Fiora Longears
 step
-    .goto Dustwallow Marsh,66.34,45.47,0
+    .goto Dustwallow Marsh,66.34,45.47
     >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
 step
@@ -248,8 +248,9 @@ step
     .accept 1203 >>Accept Jarl Needs a Blade
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,55.44,26.27,0
+    .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Moonsteel Broadsword|r: from the auction house, a vendor or a profession (Jarl Needs a Blade)
+    *The arrow points to your next stop
     .complete 1203,1
 step
     .goto Dustwallow Marsh,55.44,26.27

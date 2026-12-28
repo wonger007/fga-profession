@@ -7,11 +7,11 @@
 #displayname 51-60 Felwood
 
 step
-    .goto Felwood,51.35,81.51,0
+    .goto Felwood,51.35,81.51
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Felwood,51.35,81.51,0
+    .goto Felwood,51.35,81.51
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Linken's Memory: from J.D. Collie in Un'Goro Crater
     *Cleansed Water Returns to Felwood: from Islen Waterseer in The Barrens
@@ -327,7 +327,7 @@ step
     .target Greta Mosshoof
     .isOnQuest 5165
 step
-    .goto Felwood,51.21,82.11,0
+    .goto Felwood,51.21,82.11
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step

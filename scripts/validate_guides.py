@@ -412,6 +412,8 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
                         radius = float(parts[3])
                         if radius > 0 and len(parts) == 4:
                             has_autocomplete = True
+                        if radius == 0 and len(parts) == 4:
+                            errors.append(f"{path}:{lineno}: a waypoint ending in ',0' has no arrow in RestedXP: {s}")
                     except ValueError:
                         errors.append(f"{path}:{lineno}: non-numeric radius: {parts[3]}")
 

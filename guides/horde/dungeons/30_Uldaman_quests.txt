@@ -7,7 +7,7 @@
 #displayname Uldaman (from level 30)
 
 step
-    .goto Orgrimmar,59.49,36.57,0
+    .goto Orgrimmar,59.49,36.57
     >>|cRXP_WARN_The quests for Uldaman, and those before them, open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     +Start collecting the quests
 step

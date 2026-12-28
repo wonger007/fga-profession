@@ -8,11 +8,11 @@
 #next 17-20 Stormwind City (A)
 
 step
-    .goto Stormwind City,30.49,28.75,0
+    .goto Stormwind City,30.49,28.75
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Stormwind City,30.49,28.75,0
+    .goto Stormwind City,30.49,28.75
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Explosive Consultation: from Alba Fairmoon in Westfall
     *Messenger to Stormwind: from Magistrate Solomon in Redridge Mountains
@@ -58,8 +58,9 @@ step
     *Only if you have done Explosive Consultation (92748, starts in Westfall)
     .isQuestTurnedIn 92748
 step
-    .goto Stormwind City,61.88,30.56,0
+    .goto Stormwind City,61.88,30.56
     >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    *The arrow points to your next stop
     .complete 92749,1
     .isOnQuest 92749
 step

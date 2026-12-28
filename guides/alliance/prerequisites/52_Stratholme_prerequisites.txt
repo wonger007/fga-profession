@@ -7,7 +7,7 @@
 #displayname Before Stratholme (from level 52)
 
 step
-    .goto Stranglethorn Vale,28.52,75.86,0
+    .goto Stranglethorn Vale,28.52,75.86
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
@@ -216,10 +216,11 @@ step << Dwarf Paladin/Human Paladin
     .accept 7642 >>Accept Collection of Goods (level 60) << Human Paladin/Dwarf Paladin
     .target Grimand Elmore
 step << Dwarf Paladin/Human Paladin
-    .goto Arathi Highlands,29.30,64.90,0
+    .goto Arathi Highlands,29.30,64.90
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
     .complete 7642,4
     .complete 7642,3
     .complete 7642,2

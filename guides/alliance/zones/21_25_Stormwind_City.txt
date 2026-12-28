@@ -8,11 +8,11 @@
 #next 26-35 Stormwind City (A)
 
 step
-    .goto Stormwind City,36.24,67.61,0
+    .goto Stormwind City,36.24,67.61
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Stormwind City,36.24,67.61,0
+    .goto Stormwind City,36.24,67.61
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Friend of the Family: from Captain Stoutfist in Wetlands
     +On my way

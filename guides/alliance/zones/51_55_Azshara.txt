@@ -8,11 +8,11 @@
 #next 57-60 Azshara (A)
 
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Blackmaw Counter-Offensive: level 52, from Gorn One Eye in Felwood
     +On my way
@@ -24,8 +24,9 @@ step
     *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
     .isQuestTurnedIn 88807
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>Do what the quest log asks (Reclaiming Ravencrest)
+    *The arrow points to your next stop
     +Reclaiming Ravencrest: done
     .isOnQuest 88812
 step
@@ -131,8 +132,9 @@ step
     .accept 92070 >>Accept A Lost Memento
     *A Lost Memento: a quest of Blackmaw Hold, done there or close by
 step
-    .goto Azshara,41.31,20.10,0
+    .goto Azshara,41.31,20.10
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    *The arrow points to your next stop
     .complete 92070,1
 step
     .goto Azshara,41.31,20.10
@@ -206,7 +208,7 @@ step
     .target Commander Truesong
     .isOnQuest 89470
 step
-    .goto Azshara,42.40,42.62,0
+    .goto Azshara,42.40,42.62
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step

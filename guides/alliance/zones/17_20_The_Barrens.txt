@@ -8,7 +8,7 @@
 #next 21-35 The Barrens (A)
 
 step
-    .goto The Barrens,61.88,39.44,0
+    .goto The Barrens,61.88,39.44
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step

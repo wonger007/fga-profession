@@ -8,11 +8,11 @@
 #next 26-35 Wetlands (A)
 
 step
-    .goto Wetlands,56.37,40.40,0
+    .goto Wetlands,56.37,40.40
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Wetlands,56.37,40.40,0
+    .goto Wetlands,56.37,40.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Absent Minded Prospector: from Chief Archaeologist Greywhisker in Darnassus
     *Unrequited Love: from Archaeologist Hollee in Darkshore
@@ -274,7 +274,7 @@ step
     .target James Halloran
     .isOnQuest 98072
 step
-    .goto Wetlands,8.55,55.74,0
+    .goto Wetlands,8.55,55.74
     >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
     .xp 25
 step
@@ -309,8 +309,9 @@ step
     .accept 464 >>Accept War Banners
     .target Captain Stoutfist
 step
-    .goto Wetlands,9.86,57.49,0
+    .goto Wetlands,9.86,57.49
     >>Do what the quest log asks (From the Ashes)
+    *The arrow points to your next stop
     +From the Ashes: done
 step
     .goto Wetlands,9.86,57.49

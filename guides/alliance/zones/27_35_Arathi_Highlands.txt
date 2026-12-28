@@ -8,7 +8,7 @@
 #next 36-40 Arathi Highlands (A)
 
 step
-    .goto Arathi Highlands,44.29,92.88,0
+    .goto Arathi Highlands,44.29,92.88
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Eagle's Fist: from Carved Figurine in Loch Modan
     *Hints of a New Plague?: from Phin Odelic in Hillsbrad Foothills
@@ -50,7 +50,7 @@ step
     .target Captain Nials
     .isOnQuest 634
 step
-    .goto Arathi Highlands,45.83,47.56,0
+    .goto Arathi Highlands,45.83,47.56
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -163,7 +163,7 @@ step
     >>Click |cRXP_PICK_Shards of Myzrael|r
     .turnin 635 >>Turn in Crystal in the Mountains
 step
-    .goto Arathi Highlands,62.50,33.73,0
+    .goto Arathi Highlands,62.50,33.73
     >>|cRXP_WARN_The next quests are for level 34 and up. If you're lower, do another zone of your level first|r
     .xp 34
 step

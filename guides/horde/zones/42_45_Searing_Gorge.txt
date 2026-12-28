@@ -30,8 +30,9 @@ step
     >>Click |cRXP_PICK_Wooden Outhouse|r
     .accept 4449 >>Accept Caught! (level 43)
 step
-    .goto Searing Gorge,63.14,61.34,0
+    .goto Searing Gorge,63.14,61.34
     >>Bring |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
+    *The arrow points to your next stop
     +Caught!: part 2 done
 step
     .goto Searing Gorge,63.14,61.34
@@ -58,7 +59,7 @@ step
     .complete 4450,2
     .mob Glassweb Spider
 step
-    .goto Searing Gorge,37.65,26.47,0
+    .goto Searing Gorge,37.65,26.47
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step

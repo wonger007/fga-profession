@@ -8,11 +8,11 @@
 #next 48-50 Dustwallow Marsh (A)
 
 step
-    .goto Dustwallow Marsh,67.88,48.24,0
+    .goto Dustwallow Marsh,67.88,48.24
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Dustwallow Marsh,67.88,48.24,0
+    .goto Dustwallow Marsh,67.88,48.24
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *James Hyal: from Vincent Hyal in Wetlands
     +On my way
@@ -118,7 +118,7 @@ step
     .turnin 98233 >>Turn in Sword in the Slime
     .target Guard Jameson
 step
-    .goto Dustwallow Marsh,46.06,57.09,0
+    .goto Dustwallow Marsh,46.06,57.09
     >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step

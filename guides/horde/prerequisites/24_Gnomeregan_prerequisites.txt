@@ -7,7 +7,7 @@
 #displayname Before Gnomeregan (from level 24)
 
 step
-    .goto Orgrimmar,75.99,25.41,0
+    .goto Orgrimmar,75.99,25.41
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     +Start collecting the quests
 step

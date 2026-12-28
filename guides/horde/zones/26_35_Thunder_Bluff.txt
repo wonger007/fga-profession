@@ -8,7 +8,7 @@
 #next 36-40 Desolace (H)
 
 step
-    .goto Thunder Bluff,61.54,80.92,0
+    .goto Thunder Bluff,61.54,80.92
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -53,7 +53,7 @@ step
     .target Muln Earthfury
     .isOnQuest 98823
 step
-    .goto Thunder Bluff,34.40,46.87,0
+    .goto Thunder Bluff,34.40,46.87
     >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step << Orc/Skyborne/Tauren/Troll

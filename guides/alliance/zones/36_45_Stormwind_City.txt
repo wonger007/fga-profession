@@ -8,7 +8,7 @@
 #next 42-45 Searing Gorge (A)
 
 step
-    .goto Stormwind City,51.80,74.24,0
+    .goto Stormwind City,51.80,74.24
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -34,7 +34,7 @@ step
     .target Archbishop Benedictus
     .isOnQuest 293
 step
-    .goto Stormwind City,50.31,45.47,0
+    .goto Stormwind City,50.31,45.47
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
     .xp 39
 step

@@ -7,7 +7,7 @@
 #displayname Blackrock Depths (from level 47)
 
 step
-    .goto Mulgore,33.35,22.54,0
+    .goto Mulgore,33.35,22.54
     >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests
@@ -314,8 +314,9 @@ step
     .mob Magmus
     .target Kharan Mighthammer
 step
-    .goto Badlands,2.90,47.76,0
+    .goto Badlands,2.90,47.76
     >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
+    *The arrow points to your next stop
     .complete 4201,1
 step
     .goto Badlands,2.90,47.76

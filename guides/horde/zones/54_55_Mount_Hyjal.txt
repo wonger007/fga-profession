@@ -8,7 +8,7 @@
 #next 56-60 Mount Hyjal (H)
 
 step
-    .goto 2482,18.78,62.01,0
+    .goto 2482,18.78,62.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Grain of Memory: from Abigail Sawyer in Undercity
     *The Pact: from Dendrite Starblaze in Moonglade
@@ -31,8 +31,9 @@ step
     .accept 97119 >>Accept Now We're Cooking
     .target Ortak Lomgok
 step
-    .goto 2482,12.93,52.85,0
+    .goto 2482,12.93,52.85
     >>Bring |cRXP_LOOT_Savory Stag Sliders|r: from the auction house, a vendor or a profession (Now We're Cooking)
+    *The arrow points to your next stop
     .complete 97119,1
 step
     .goto 2482,12.93,52.85
@@ -112,8 +113,9 @@ step
     .accept 93828 >>Accept Herbs of the Hollow
     .target Fennar Mossmane
 step
-    .goto 2482,20.16,77.99,0
+    .goto 2482,20.16,77.99
     >>Do what the quest log asks (Herbs of the Hollow)
+    *The arrow points to your next stop
     +Herbs of the Hollow: done
 step
     .goto 2482,20.16,77.99
@@ -122,8 +124,9 @@ step
     .accept 93830 >>Accept Water of Hyjal
     .target Fennar Mossmane
 step
-    .goto 2482,20.16,77.99,0
+    .goto 2482,20.16,77.99
     >>Get |cRXP_LOOT_Filled Hyjal Waterskin|r. Check the quest log for where (Water of Hyjal)
+    *The arrow points to your next stop
     .complete 93830,1
 step
     .goto 2482,20.16,77.99
@@ -163,8 +166,9 @@ step
     .accept 95108 >>Accept Mystic Mix
     .target Elder Pinespeaker
 step
-    .goto 2482,21.77,78.98,0
+    .goto 2482,21.77,78.98
     >>Do what the quest log asks (Mystic Mix)
+    *The arrow points to your next stop
     +Mystic Mix: done
 step
     .goto 2482,21.77,78.98
@@ -318,8 +322,9 @@ step
     .accept 95316 >>Accept The Experimental Method
     .target Curious Crow
 step
-    .goto 2482,48.26,85.72,0
+    .goto 2482,48.26,85.72
     >>Do what the quest log asks (The Experimental Method)
+    *The arrow points to your next stop
     +The Experimental Method: done
 step
     .goto 2482,48.26,85.72

@@ -8,11 +8,11 @@
 #next 41-45 The Hinterlands (H)
 
 step
-    .goto Hillsbrad Foothills,63.24,20.66,0
+    .goto Hillsbrad Foothills,63.24,20.66
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Hillsbrad Foothills,63.24,20.66,0
+    .goto Hillsbrad Foothills,63.24,20.66
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Blackmoore's Legacy: from Gol'dir in Alterac Mountains
     *The Crown of Will: from Sharlindra in Undercity
@@ -115,7 +115,7 @@ step
     .target Apothecary Lydon
     .isOnQuest 2933
 step
-    .goto Hillsbrad Foothills,61.44,19.06,0
+    .goto Hillsbrad Foothills,61.44,19.06
     >>|cRXP_WARN_The rest of this guide is for level 42 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step

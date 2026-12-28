@@ -471,6 +471,17 @@ class Zones(unittest.TestCase):
         guide.audience = {10: ("Human",), 11: ("Human",)}  # no stop is for everybody: the first one will do
         self.assertEqual(begins.at, gen.first_spot(guide, order))
 
+    def test_every_waypoint_has_an_arrow(self):
+        quests = self.of_levels(6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+        quests[10]["objectives"] = {3: table(table(1))}  # a thing with no place
+        w = world(quests)
+        parts = gen.split_levels(w, WESTFALL, set(quests))
+        for part in parts:
+            guide, order = gen.zone_guide(w, WESTFALL, part.quests, parts)
+            out = text(guide, order) + "\n" + "\n".join(gen.level_step(guide, order))
+            self.assertIn(".goto", out)
+            self.assertNotRegex(out, r"(?m)\.goto .*,0$")
+
     def test_a_quest_that_another_one_closes_comes_before_it(self):
         quests = {10: quest("Lead", 1, kill=[3], exclusiveTo=table(11)), 11: quest("Main", 1, kill=[4])}
         out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests)))

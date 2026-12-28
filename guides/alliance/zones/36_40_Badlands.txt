@@ -8,11 +8,11 @@
 #next 42-45 Searing Gorge (A)
 
 step
-    .goto Badlands,51.22,76.78,0
+    .goto Badlands,51.22,76.78
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Badlands,51.22,76.78,0
+    .goto Badlands,51.22,76.78
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Uldaman Reagent Run: level 39, from Ghak Healtouch in Loch Modan
     *Reclaimed Treasures: level 40, from Krom Stoutarm in Ironforge
@@ -200,8 +200,9 @@ step
     .use 278744
     .accept 97821 >>Accept Mirage Mirror (level 37)
 step
-    .goto Badlands,10.74,75.86,0
+    .goto Badlands,10.74,75.86
     >>You already carry |cRXP_LOOT_Mirage Mirror|r (Mirage Mirror)
+    *The arrow points to your next stop
     .complete 97821,1
 step
     .goto Badlands,10.74,75.86
@@ -221,8 +222,9 @@ step
     .use 211269
     .accept 78823 >>Accept Terror of the Desert Skies
 step
-    .goto Badlands,4.11,79.91,0
+    .goto Badlands,4.11,79.91
     >>You already carry |cRXP_LOOT_Primitive Drawing|r (Terror of the Desert Skies)
+    *The arrow points to your next stop
     .complete 78823,1
 step
     .goto Badlands,4.11,79.91
@@ -305,8 +307,9 @@ step
     .target Lucien Tosselwrench
     .isQuestTurnedIn 712
 step
-    .goto Badlands,25.82,44.24,0
+    .goto Badlands,25.82,44.24
     >>Bring |cRXP_LOOT_Patterned Bronze Bracers|r: from the auction house, a vendor or a profession (Stone Is Better than Cloth)
+    *The arrow points to your next stop
     .complete 716,1
     .isOnQuest 716
 step
@@ -378,7 +381,7 @@ step
     .target Sigrun Ironhew
     .isOnQuest 733
 step
-    .goto Badlands,61.94,54.26,0
+    .goto Badlands,61.94,54.26
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step

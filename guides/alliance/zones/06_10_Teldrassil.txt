@@ -8,7 +8,7 @@
 #next 07-10 Darkshore (A)
 
 step
-    .goto Teldrassil,55.96,57.27,0
+    .goto Teldrassil,55.96,57.27
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -244,7 +244,7 @@ step
     .target Athridas Bearmantle
     .isOnQuest 483
 step
-    .goto Teldrassil,55.96,57.27,0
+    .goto Teldrassil,55.96,57.27
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step

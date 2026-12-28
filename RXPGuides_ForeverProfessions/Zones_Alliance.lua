@@ -86,7 +86,7 @@ step
     .turnin 182 >>Turn in The Troll Cave
     .target Grelin Whitebeard
 step
-    .goto Dun Morogh,25.08,75.71,0
+    .goto Dun Morogh,25.08,75.71
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
@@ -189,7 +189,7 @@ step
     .turnin 317 >>Turn in Stocking Jetsteam
     .target Pilot Bellowfiz
 step
-    .goto Dun Morogh,49.43,48.41,0
+    .goto Dun Morogh,49.43,48.41
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step
@@ -529,7 +529,7 @@ step
     .turnin 91772 >>Turn in Shhh! We're Hunting Kobolds
     .target Marshal Dughan
 step
-    .goto Elwynn Forest,42.11,65.93,0
+    .goto Elwynn Forest,42.11,65.93
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
@@ -627,7 +627,7 @@ step
     .turnin 54 >>Turn in Report to Goldshire
     .target Marshal Dughan
 step
-    .goto Elwynn Forest,42.11,65.93,0
+    .goto Elwynn Forest,42.11,65.93
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step
@@ -904,7 +904,7 @@ step
     .turnin 457 >>Turn in The Balance of Nature
     .target Conservator Ilthalaine
 step
-    .goto Teldrassil,60.90,41.96,0
+    .goto Teldrassil,60.90,41.96
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
@@ -1038,7 +1038,7 @@ step
     .turnin 2438 >>Turn in The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
 step
-    .goto Teldrassil,55.57,56.95,0
+    .goto Teldrassil,55.57,56.95
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step
@@ -1260,7 +1260,7 @@ step
     .turnin 92462 >>Turn in Infestation Investigation
     .target Elatrell Featherlight
 step
-    .goto 2521,43.44,24.79,0
+    .goto 2521,43.44,24.79
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
@@ -1368,8 +1368,9 @@ step << Skyborne
     .accept 92474 >>Accept Falling With Style << Skyborne
     .target Myriaal Mistwake
 step << Skyborne
-    .goto 2521,43.33,24.92,0
+    .goto 2521,43.33,24.92
     >>Do what the quest log asks (Falling With Style)
+    *The arrow points to your next stop
     .complete 92474,1
 step << Skyborne
     .goto 2521,43.33,24.92
@@ -1383,7 +1384,7 @@ step
     .turnin 92474 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
 step
-    .goto 2521,42.05,23.49,0
+    .goto 2521,42.05,23.49
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step
@@ -1662,7 +1663,7 @@ step
     .turnin 97263 >>Turn in Your Package Has Arrived
     .target Eldrun Stormbreaker
 step << Dwarf/Gnome
-    .goto Ironforge,51.52,26.31,0
+    .goto Ironforge,51.52,26.31
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step << Dwarf/Gnome
@@ -1731,7 +1732,7 @@ step
     .turnin 334 >>Turn in Package for Thurman
     .target Thurman Schneider
 step << Human/Skyborne
-    .goto Stormwind City,77.17,60.99,0
+    .goto Stormwind City,77.17,60.99
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step << Human
@@ -1941,7 +1942,7 @@ step
     .target Denalan
     .isOnQuest 2498
 step << NightElf
-    .goto Darnassus,70.68,45.38,0
+    .goto Darnassus,70.68,45.38
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step << NightElf
@@ -1969,11 +1970,11 @@ RXPGuides.RegisterGuide([[
 #next 08-10 Loch Modan (A)
 
 step
-    .goto Dun Morogh,68.67,55.97,0
+    .goto Dun Morogh,68.67,55.97
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
-    .goto Dun Morogh,68.67,55.97,0
+    .goto Dun Morogh,68.67,55.97
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fishin' Time: level 9, from Gilbert Gray in Stormwind City
     +On my way
@@ -2007,8 +2008,9 @@ step
     .complete 432,1
     .mob Rockjaw Skullthumper
 step
-    .goto Dun Morogh,69.16,54.80,0
+    .goto Dun Morogh,69.16,54.80
     >>You already carry |cRXP_LOOT_Empty Powder Keg|r (Stolen Blasting Powder)
+    *The arrow points to your next stop
     .complete 95213,1
 step
     .goto Dun Morogh,69.16,54.80
@@ -2180,7 +2182,7 @@ step
     .turnin 95212 >>Turn in Never Saddle on Quality
     .target Rudra Amberstill
 step
-    .goto Dun Morogh,63.08,49.85,0
+    .goto Dun Morogh,63.08,49.85
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
@@ -2267,7 +2269,7 @@ RXPGuides.RegisterGuide([[
 #next 09-10 Westfall (A)
 
 step
-    .goto Elwynn Forest,24.57,78.23,0
+    .goto Elwynn Forest,24.57,78.23
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -2477,8 +2479,9 @@ step
     .accept 91738 >>Accept An Apple Treat (level 7)
     .target Sergeant De Vries
 step
-    .goto Elwynn Forest,24.08,73.20,0
+    .goto Elwynn Forest,24.08,73.20
     >>Get |cRXP_LOOT_Thunder Applejack|r. Check the quest log for where (An Apple Treat)
+    *The arrow points to your next stop
     .complete 91738,1
 step
     .goto Elwynn Forest,24.08,73.20
@@ -2570,7 +2573,7 @@ step
     .turnin 46 >>Turn in Bounty on Murlocs
     .target Guard Thomas
 step
-    .goto Elwynn Forest,83.38,84.46,0
+    .goto Elwynn Forest,83.38,84.46
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
@@ -2605,7 +2608,7 @@ RXPGuides.RegisterGuide([[
 #next 07-10 Darkshore (A)
 
 step
-    .goto Teldrassil,55.96,57.27,0
+    .goto Teldrassil,55.96,57.27
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -2841,7 +2844,7 @@ step
     .target Athridas Bearmantle
     .isOnQuest 483
 step
-    .goto Teldrassil,55.96,57.27,0
+    .goto Teldrassil,55.96,57.27
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
@@ -3021,7 +3024,7 @@ RXPGuides.RegisterGuide([[
 #next 09-10 Westfall (A)
 
 step
-    .goto 2521,65.96,74.31,0
+    .goto 2521,65.96,74.31
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -3370,7 +3373,7 @@ step
     .target Elaadrin Evengale
     .isOnQuest 92834
 step
-    .goto 2521,66.63,79.94,0
+    .goto 2521,66.63,79.94
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
@@ -3881,7 +3884,7 @@ step
     .turnin 955 >>Turn in Bashal'Aran
     .target Asterion
 step
-    .goto Darkshore,44.17,36.29,0
+    .goto Darkshore,44.17,36.29
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step
@@ -3988,8 +3991,9 @@ step
     .accept 86667 >>Accept Snowbound (level 10)
     .target Grenhild Darktalon
 step
-    .goto Loch Modan,34.83,49.28,0
+    .goto Loch Modan,34.83,49.28
     >>Get |cRXP_LOOT_Jar of Snow|r. Check the quest log for where (Snowbound)
+    *The arrow points to your next stop
     .complete 86667,1
 step
     .goto Loch Modan,34.83,49.28
@@ -4206,11 +4210,11 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Darkshore (A)
 
 step
-    .goto Darkshore,41.96,28.62,0
+    .goto Darkshore,41.96,28.62
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto Darkshore,41.96,28.62,0
+    .goto Darkshore,41.96,28.62
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Business in Auberdine: from Borgus Steelhand in Stormwind City
     +On my way
@@ -4449,7 +4453,7 @@ step
     .turnin 2138 >>Turn in Cleansing of the Infected
     .target Tharnariun Treetender
 step
-    .goto Darkshore,38.84,43.42,0
+    .goto Darkshore,38.84,43.42
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step
@@ -4748,7 +4752,7 @@ step
     .turnin 902 >>Turn in Samophlange
     .target Sputtervalve
 step
-    .goto The Barrens,63.09,37.61,0
+    .goto The Barrens,63.09,37.61
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step
@@ -4870,11 +4874,11 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Westfall (A)
 
 step
-    .goto Westfall,59.92,19.42,0
+    .goto Westfall,59.92,19.42
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto Westfall,59.92,19.42,0
+    .goto Westfall,59.92,19.42
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Humble Beginnings: level 12, from Baros Alexston in Stormwind City
     *Collecting Memories: level 15, from Wilder Thistlenettle in Stormwind City
@@ -5088,7 +5092,7 @@ step
     *Explosive Consultation: needed for quests in The Deadmines
     .isQuestTurnedIn 92747
 step
-    .goto Westfall,52.48,52.97,0
+    .goto Westfall,52.48,52.97
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step
@@ -5275,11 +5279,11 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Wetlands (A)
 
 step
-    .goto Ironforge,33.01,48.23,0
+    .goto Ironforge,33.01,48.23
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Ironforge,33.01,48.23,0
+    .goto Ironforge,33.01,48.23
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Ironforge: from Jern Hornhelm in Loch Modan
     +On my way
@@ -5316,7 +5320,7 @@ step
     .target Gnoarn
     *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
 step
-    .goto Ironforge,69.18,50.55,0
+    .goto Ironforge,69.18,50.55
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
@@ -5339,11 +5343,11 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Loch Modan (A)
 
 step
-    .goto Loch Modan,23.54,76.40,0
+    .goto Loch Modan,23.54,76.40
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Loch Modan,23.54,76.40,0
+    .goto Loch Modan,23.54,76.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Powder to Ironband: from Prospector Stormpike in Ironforge
     *Find Bingles: from Gnoarn in Ironforge
@@ -5463,8 +5467,9 @@ step
     .use 278049
     .accept 86613 >>Accept Excavation Tools (level 13)
 step
-    .goto Loch Modan,83.47,65.46,0
+    .goto Loch Modan,83.47,65.46
     >>You already carry |cRXP_LOOT_Excavation Tools|r (Excavation Tools)
+    *The arrow points to your next stop
     .complete 86613,1
 step
     .goto Loch Modan,83.47,65.46
@@ -5639,7 +5644,7 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Redridge Mountains (A)
 
 step
-    .goto Redridge Mountains,21.39,43.96,0
+    .goto Redridge Mountains,21.39,43.96
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Stormwind: from General Marcus Jonathan in Stormwind City
     *The Defias Brotherhood: from Gryan Stoutmantle in Westfall
@@ -5766,7 +5771,7 @@ step
     .turnin 116 >>Turn in Dry Times
     .target Barkeep Daniels
 step
-    .goto Redridge Mountains,17.59,43.84,0
+    .goto Redridge Mountains,17.59,43.84
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
@@ -5864,11 +5869,11 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Stormwind City (A)
 
 step
-    .goto Stormwind City,30.49,28.75,0
+    .goto Stormwind City,30.49,28.75
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Stormwind City,30.49,28.75,0
+    .goto Stormwind City,30.49,28.75
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Explosive Consultation: from Alba Fairmoon in Westfall
     *Messenger to Stormwind: from Magistrate Solomon in Redridge Mountains
@@ -5914,8 +5919,9 @@ step
     *Only if you have done Explosive Consultation (92748, starts in Westfall)
     .isQuestTurnedIn 92748
 step
-    .goto Stormwind City,61.88,30.56,0
+    .goto Stormwind City,61.88,30.56
     >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    *The arrow points to your next stop
     .complete 92749,1
     .isOnQuest 92749
 step
@@ -6058,7 +6064,7 @@ RXPGuides.RegisterGuide([[
 #next 16-20 Wetlands (A)
 
 step
-    .goto Dun Morogh,77.36,61.31,0
+    .goto Dun Morogh,77.36,61.31
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
@@ -6078,7 +6084,7 @@ step
     .target Earthseer Farsen
     *Old Ironforge Incursion: done inside The Hall of Thanes. Pick it up now, finish it with a group
 step
-    .goto Dun Morogh,49.62,48.61,0
+    .goto Dun Morogh,49.62,48.61
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -6110,11 +6116,11 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Darnassus (A)
 
 step
-    .goto Darnassus,31.24,84.51,0
+    .goto Darnassus,31.24,84.51
     >>|cRXP_WARN_The quests in this guide are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step
-    .goto Darnassus,31.24,84.51,0
+    .goto Darnassus,31.24,84.51
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Absent Minded Prospector: from Archaeologist Hollee in Darkshore
     +On my way
@@ -6148,7 +6154,7 @@ step
     *Only if you have done Teldrassil (940, starts in Teldrassil)
     .isQuestTurnedIn 940
 step
-    .goto Darnassus,55.24,23.99,0
+    .goto Darnassus,55.24,23.99
     >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -6184,11 +6190,11 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Duskwood (A)
 
 step
-    .goto Elwynn Forest,65.40,70.10,0
+    .goto Elwynn Forest,65.40,70.10
     >>|cRXP_WARN_The quests in this guide are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
-    .goto Elwynn Forest,65.40,70.10,0
+    .goto Elwynn Forest,65.40,70.10
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Price of Shoes: from Verner Osgood in Redridge Mountains
     *Rethban Ore: from Foreman Oslow in Redridge Mountains
@@ -6221,7 +6227,7 @@ step
     *Only if you have done The Price of Shoes (118, starts in Redridge Mountains)
     .isQuestTurnedIn 118
 step
-    .goto Elwynn Forest,43.77,65.80,0
+    .goto Elwynn Forest,43.77,65.80
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -6284,7 +6290,7 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Ashenvale (A)
 
 step
-    .goto Ashenvale,36.62,49.58,0
+    .goto Ashenvale,36.62,49.58
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Tower of Althalaxx: from Balthule Shadowstrike in Darkshore
     +On my way
@@ -6389,7 +6395,7 @@ step
     .target Delgren the Purifier
     .isOnQuest 970
 step
-    .goto Ashenvale,26.44,38.59,0
+    .goto Ashenvale,26.44,38.59
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
 step
@@ -6466,11 +6472,11 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Stonetalon Mountains (A)
 
 step
-    .goto Darkshore,43.55,76.29,0
+    .goto Darkshore,43.55,76.29
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Darkshore,43.55,76.29,0
+    .goto Darkshore,43.55,76.29
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Trouble In Darkshore?: from Chief Archaeologist Greywhisker in Darnassus
     *The Tower of Althalaxx: from Delgren the Purifier in Ashenvale
@@ -6716,7 +6722,7 @@ step
     .target Volcor
     .isOnQuest 993
 step
-    .goto Darkshore,45.01,85.30,0
+    .goto Darkshore,45.01,85.30
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
 step
@@ -6795,11 +6801,11 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Wetlands (A)
 
 step
-    .goto Loch Modan,46.05,13.61,0
+    .goto Loch Modan,46.05,13.61
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Loch Modan,46.05,13.61,0
+    .goto Loch Modan,46.05,13.61
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Dark Threat Looms: from Ashlan Stonesmirk in Wetlands
     *Wet Job: from Mound of Dirt in Stonetalon Mountains
@@ -6954,7 +6960,7 @@ step
     .target Vyrin Swiftwind
     .isOnQuest 531
 step
-    .goto Loch Modan,65.93,65.62,0
+    .goto Loch Modan,65.93,65.62
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
 step
@@ -7015,11 +7021,11 @@ RXPGuides.RegisterGuide([[
 #next 17-20 Duskwood (A)
 
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,30.01,86.02
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,30.01,86.02
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Oh Brother...: level 17, from Wilder Thistlenettle in Stormwind City
     *Devils in Westfall: level 18, from Collin Mauren in Stormwind City
@@ -7106,7 +7112,7 @@ step
     .turnin 152 >>Turn in The Coast Isn't Clear
     .target Captain Grayson
 step
-    .goto Westfall,41.51,66.73,0
+    .goto Westfall,41.51,66.73
     >>|cRXP_WARN_The rest of this guide is for level 25 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step
@@ -7137,7 +7143,7 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Wetlands (A)
 
 step
-    .goto Wetlands,50.05,18.17,0
+    .goto Wetlands,50.05,18.17
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Algaz Gauntlet: level 19, from Mountaineer Rockgar in Loch Modan
     *A Dark Threat Looms: from Chief Engineer Hinderweir VII in Loch Modan
@@ -7227,7 +7233,7 @@ step
     .turnin 484 >>Turn in Young Crocolisk Skins
     .target James Halloran
 step
-    .goto Wetlands,8.32,58.57,0
+    .goto Wetlands,8.32,58.57
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -7319,7 +7325,7 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Duskwood (A)
 
 step
-    .goto Duskwood,75.34,48.75,0
+    .goto Duskwood,75.34,48.75
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Darkshire: from Magistrate Solomon in Redridge Mountains
     +On my way
@@ -7450,11 +7456,11 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Redridge Mountains (A)
 
 step
-    .goto Redridge Mountains,27.05,48.64,0
+    .goto Redridge Mountains,27.05,48.64
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Redridge Mountains,27.05,48.64,0
+    .goto Redridge Mountains,27.05,48.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Westfall: from Gryan Stoutmantle in Westfall
     *Return to Verner: from Smith Argus in Elwynn Forest
@@ -7594,7 +7600,7 @@ step
     .turnin 127 >>Turn in Selling Fish
     .target Dockmaster Baren
 step
-    .goto Redridge Mountains,22.63,47.38,0
+    .goto Redridge Mountains,22.63,47.38
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -7704,7 +7710,7 @@ step
     *The Dalaran Digest: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 78127,1
 step
-    .goto Silverpine Forest,58.66,71.29,0
+    .goto Silverpine Forest,58.66,71.29
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -7716,8 +7722,9 @@ step
     .use 271343
     .accept 95884 >>Accept The Offering Stone
 step
-    .goto Silverpine Forest,58.12,69.77,0
+    .goto Silverpine Forest,58.12,69.77
     >>You already carry |cRXP_LOOT_Note Scrap|r (The Offering Stone)
+    *The arrow points to your next stop
     .complete 95884,1
 step
     .goto Silverpine Forest,58.12,69.77
@@ -7761,7 +7768,7 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Stonetalon Mountains (A)
 
 step
-    .goto Stonetalon Mountains,74.40,85.70,0
+    .goto Stonetalon Mountains,74.40,85.70
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *On Guard in Stonetalon: from Sentinel Thenysil in Ashenvale
     *Ineptitude + Chemicals = Fun: from Lomac Gearstrip in Ironforge
@@ -7940,11 +7947,11 @@ RXPGuides.RegisterGuide([[
 #next 21-25 Stormwind City (A)
 
 step
-    .goto Stormwind City,48.94,86.54,0
+    .goto Stormwind City,48.94,86.54
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Stormwind City,48.94,86.54,0
+    .goto Stormwind City,48.94,86.54
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Speak with Shoni: from Gnoarn in Ironforge
     +On my way
@@ -8032,7 +8039,7 @@ RXPGuides.RegisterGuide([[
 #next 21-35 The Barrens (A)
 
 step
-    .goto The Barrens,61.88,39.44,0
+    .goto The Barrens,61.88,39.44
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
@@ -8138,7 +8145,7 @@ step
     .target Tom "Half-fish" Wilson
     *A Lack of Virtue: keep it, you turn it in when you go to Bart Tidewater in Wetlands
 step
-    .goto Hillsbrad Foothills,52.13,58.74,0
+    .goto Hillsbrad Foothills,52.13,58.74
     >>|cRXP_WARN_The next quests are for level 24 and up. If you're lower, do another zone of your level first|r
     .xp 24
 step
@@ -8188,11 +8195,11 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Ironforge (A)
 
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_The quests in this guide are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old Colleague: from Gaxim Rustfizzle in Stonetalon Mountains
     +On my way
@@ -8223,9 +8230,10 @@ step
     *Only if you have done An Old Colleague (1072, starts in Stonetalon Mountains)
     .isQuestTurnedIn 1072
 step
-    .goto Ironforge,72.08,51.88,0
+    .goto Ironforge,72.08,51.88
     >>Bring |cRXP_LOOT_Elixir of Minor Fortitude|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
     >>Bring |cRXP_LOOT_Minor Mana Potion|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
+    *The arrow points to your next stop
     .complete 1073,2
     .complete 1073,1
     .isOnQuest 1073
@@ -8261,11 +8269,11 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Ashenvale (A)
 
 step
-    .goto Ashenvale,14.79,31.29,0
+    .goto Ashenvale,14.79,31.29
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Ashenvale,14.79,31.29,0
+    .goto Ashenvale,14.79,31.29
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Researching the Corruption: level 21, from Gershala Nightwhisper in Darkshore
     *Update for Sentinel Thenysil: from Kaela Shadowspear in Stonetalon Mountains
@@ -8354,8 +8362,9 @@ step
     .accept 1016 >>Accept Elemental Bracers
     .target Sentinel Velene Starstrike
 step
-    .goto Ashenvale,49.80,67.21,0
+    .goto Ashenvale,49.80,67.21
     >>Get |cRXP_LOOT_Divined Scroll|r. Check the quest log for where. You need |cRXP_LOOT_Divining Scroll|r for this, which the quest gives you (Elemental Bracers)
+    *The arrow points to your next stop
     .complete 1016,1
     .use 5456
 step
@@ -8433,7 +8442,7 @@ step
     .target Delgren the Purifier
     .isOnQuest 976
 step
-    .goto Ashenvale,26.20,38.70,0
+    .goto Ashenvale,26.20,38.70
     >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
     .xp 25
 step
@@ -8576,11 +8585,11 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Duskwood (A)
 
 step
-    .goto Duskwood,73.54,46.82,0
+    .goto Duskwood,73.54,46.82
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Duskwood,73.54,46.82,0
+    .goto Duskwood,73.54,46.82
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Legend of Stalvan: from Old Footlocker in Westfall
     *The Legend of Stalvan: from Marshal Haggard in Elwynn Forest
@@ -8850,7 +8859,7 @@ step
     .turnin 268 >>Turn in Return to Sven
     .target Sven Yorgen
 step
-    .goto Duskwood,7.78,34.07,0
+    .goto Duskwood,7.78,34.07
     >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
     .xp 25
 step
@@ -8972,11 +8981,11 @@ RXPGuides.RegisterGuide([[
 #next 27-30 Stranglethorn Vale (A)
 
 step
-    .goto Redridge Mountains,26.45,57.85,0
+    .goto Redridge Mountains,26.45,57.85
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Redridge Mountains,26.45,57.85,0
+    .goto Redridge Mountains,26.45,57.85
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Ink Supplies: from Brother Paxton in Elwynn Forest
     +On my way
@@ -9137,7 +9146,7 @@ step
     .turnin 95999 >>Turn in WANTED: Incinerator Gar'im
     .target Magistrate Solomon
 step
-    .goto Redridge Mountains,25.79,46.44,0
+    .goto Redridge Mountains,25.79,46.44
     >>|cRXP_WARN_The rest of this guide is for level 28 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step
@@ -9163,11 +9172,11 @@ RXPGuides.RegisterGuide([[
 #next 26-30 Ashenvale (A)
 
 step
-    .goto Stonetalon Mountains,59.90,66.85,0
+    .goto Stonetalon Mountains,59.90,66.85
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Stonetalon Mountains,59.90,66.85,0
+    .goto Stonetalon Mountains,59.90,66.85
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Retrieval for Mauren: level 23, from Collin Mauren in Stormwind City
     *Journey to Stonetalon Peak: from Faldreas Goeth'Shael in Ashenvale
@@ -9292,7 +9301,7 @@ step
     .turnin 79980 >>Turn in Scramble
     .isOnQuest 79980
 step
-    .goto Stonetalon Mountains,39.62,49.82,0
+    .goto Stonetalon Mountains,39.62,49.82
     >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
     .xp 25
 step
@@ -9349,11 +9358,11 @@ RXPGuides.RegisterGuide([[
 #next 26-35 Stormwind City (A)
 
 step
-    .goto Stormwind City,36.24,67.61,0
+    .goto Stormwind City,36.24,67.61
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Stormwind City,36.24,67.61,0
+    .goto Stormwind City,36.24,67.61
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Friend of the Family: from Captain Stoutfist in Wetlands
     +On my way
@@ -9462,11 +9471,11 @@ RXPGuides.RegisterGuide([[
 #next 26-35 Wetlands (A)
 
 step
-    .goto Wetlands,56.37,40.40,0
+    .goto Wetlands,56.37,40.40
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Wetlands,56.37,40.40,0
+    .goto Wetlands,56.37,40.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Absent Minded Prospector: from Chief Archaeologist Greywhisker in Darnassus
     *Unrequited Love: from Archaeologist Hollee in Darkshore
@@ -9728,7 +9737,7 @@ step
     .target James Halloran
     .isOnQuest 98072
 step
-    .goto Wetlands,8.55,55.74,0
+    .goto Wetlands,8.55,55.74
     >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
     .xp 25
 step
@@ -9763,8 +9772,9 @@ step
     .accept 464 >>Accept War Banners
     .target Captain Stoutfist
 step
-    .goto Wetlands,9.86,57.49,0
+    .goto Wetlands,9.86,57.49
     >>Do what the quest log asks (From the Ashes)
+    *The arrow points to your next stop
     +From the Ashes: done
 step
     .goto Wetlands,9.86,57.49
@@ -9797,11 +9807,11 @@ RXPGuides.RegisterGuide([[
 #next 32-35 Dustwallow Marsh (A)
 
 step
-    .goto The Barrens,62.98,37.22,0
+    .goto The Barrens,62.98,37.22
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto The Barrens,62.98,37.22,0
+    .goto The Barrens,62.98,37.22
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
     *... and that note you found: from Burned-Out Remains in Westfall
@@ -9855,7 +9865,7 @@ step
     *Only if you have done ... and that note you found (79008, starts in Westfall)
     .isQuestTurnedIn 79008
 step
-    .goto The Barrens,49.01,94.94,0
+    .goto The Barrens,49.01,94.94
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -9897,7 +9907,7 @@ step
     *Only if you have done The Barrens Port (1039, starts in Darnassus)
     .isQuestTurnedIn 1039
 step
-    .goto The Barrens,63.35,38.45,0
+    .goto The Barrens,63.35,38.45
     >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
     .xp 33
 step
@@ -9934,7 +9944,7 @@ RXPGuides.RegisterGuide([[
 #next 30-35 Desolace (A)
 
 step
-    .goto Ashenvale,50.84,75.08,0
+    .goto Ashenvale,50.84,75.08
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -9966,8 +9976,9 @@ step
     .target Krolg
     .isQuestTurnedIn 1045
 step
-    .goto Ashenvale,49.48,67.09,0
+    .goto Ashenvale,49.48,67.09
     >>You already carry |cRXP_LOOT_Dartol's Rod of Transformation|r (Raene's Cleansing)
+    *The arrow points to your next stop
     .complete 1046,1
     .isOnQuest 1046
 step
@@ -10153,11 +10164,11 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Swamp of Sorrows (A)
 
 step
-    .goto Duskwood,28.11,31.46,0
+    .goto Duskwood,28.11,31.46
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Duskwood,28.11,31.46,0
+    .goto Duskwood,28.11,31.46
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Noble Brew: level 27, from Zardeth of the Black Claw in Stormwind City
     *Armed and Ready: from Grimand Elmore in Stormwind City
@@ -10491,7 +10502,7 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Thousand Needles (A)
 
 step
-    .goto Thousand Needles,77.79,77.27,0
+    .goto Thousand Needles,77.79,77.27
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Pristine Pesterhide Pelts: level 26, from Kristy Grant in Feralas
     +On my way
@@ -10599,11 +10610,11 @@ RXPGuides.RegisterGuide([[
 #next 36-45 Stormwind City (A)
 
 step
-    .goto Stormwind City,40.14,85.31,0
+    .goto Stormwind City,40.14,85.31
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Stormwind City,40.14,85.31,0
+    .goto Stormwind City,40.14,85.31
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old History Book: from Flesh Eater in Duskwood
     *Seeking Wisdom: from Sven Yorgen in Duskwood
@@ -10861,7 +10872,7 @@ step
     .target Elling Trias
     .isOnQuest 1247
 step
-    .goto Stormwind City,66.03,74.10,0
+    .goto Stormwind City,66.03,74.10
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -10909,7 +10920,7 @@ step
     .target Angus Stern
     .isOnQuest 1271
 step
-    .goto Stormwind City,51.79,93.64,0
+    .goto Stormwind City,51.79,93.64
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step
@@ -10958,11 +10969,11 @@ RXPGuides.RegisterGuide([[
 #next 32-35 Badlands (A)
 
 step
-    .goto Wetlands,10.90,59.64,0
+    .goto Wetlands,10.90,59.64
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Wetlands,10.90,59.64,0
+    .goto Wetlands,10.90,59.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Doomed Fleet: from Bishop Farthing in Stormwind City
     *The Missing Diplomat: from Elling Trias in Stormwind City
@@ -11465,7 +11476,7 @@ step
     .target Howin Kindfeather
     .isOnQuest 98230
 step
-    .goto Wetlands,49.36,42.13,0
+    .goto Wetlands,49.36,42.13
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -11571,11 +11582,11 @@ RXPGuides.RegisterGuide([[
 #next 30-35 Desolace (A)
 
 step
-    .goto Darnassus,61.77,39.18,0
+    .goto Darnassus,61.77,39.18
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Darnassus,61.77,39.18,0
+    .goto Darnassus,61.77,39.18
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Velinde Starsong: from Sentinel Melyria Frostshadow in Ashenvale
     +On my way
@@ -11624,7 +11635,7 @@ step
     *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
     *Klockmort's Essentials: a quest of Gnomeregan, done there or close by
 step
-    .goto Darnassus,38.69,15.84,0
+    .goto Darnassus,38.69,15.84
     >>|cRXP_WARN_The rest of this guide is for level 40 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step << NightElf
@@ -11666,11 +11677,11 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Alterac Mountains (A)
 
 step
-    .goto Hillsbrad Foothills,43.54,30.19,0
+    .goto Hillsbrad Foothills,43.54,30.19
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Hillsbrad Foothills,43.54,30.19,0
+    .goto Hillsbrad Foothills,43.54,30.19
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A King's Tribute: level 28, from Grand Mason Marblesten in Ironforge
     *The Shamed Lieutenant: from Lord Grayson Shadowbreaker in Stormwind City
@@ -11763,7 +11774,7 @@ step
     .target Lieutenant Farren Orinelle
     *Reassignment: keep it, you turn it in when you go to Major Samuelson in Stormwind City
 step
-    .goto Hillsbrad Foothills,51.57,58.57,0
+    .goto Hillsbrad Foothills,51.57,58.57
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -11800,11 +11811,11 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Ironforge (A)
 
 step
-    .goto Ironforge,72.73,94.01,0
+    .goto Ironforge,72.73,94.01
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Ironforge,72.73,94.01,0
+    .goto Ironforge,72.73,94.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Sully Balloo's Letter: from Waterlogged Letter in Arathi Highlands
     +On my way
@@ -11885,7 +11896,7 @@ step
     .target King Magni Bronzebeard
     .isOnQuest 700
 step
-    .goto Ironforge,39.09,56.20,0
+    .goto Ironforge,39.09,56.20
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -11914,7 +11925,7 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,28.29,77.59,0
+    .goto Stranglethorn Vale,28.29,77.59
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Passage to Booty Bay: from Wharfmaster Dizzywig in The Barrens
     +On my way
@@ -12003,7 +12014,7 @@ step
     .turnin 201 >>Turn in Investigate the Camp
     .target Krazek
 step
-    .goto Stranglethorn Vale,26.95,77.21,0
+    .goto Stranglethorn Vale,26.95,77.21
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -12082,7 +12093,7 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Arathi Highlands (A)
 
 step
-    .goto Arathi Highlands,44.29,92.88,0
+    .goto Arathi Highlands,44.29,92.88
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Eagle's Fist: from Carved Figurine in Loch Modan
     *Hints of a New Plague?: from Phin Odelic in Hillsbrad Foothills
@@ -12124,7 +12135,7 @@ step
     .target Captain Nials
     .isOnQuest 634
 step
-    .goto Arathi Highlands,45.83,47.56,0
+    .goto Arathi Highlands,45.83,47.56
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -12237,7 +12248,7 @@ step
     >>Click |cRXP_PICK_Shards of Myzrael|r
     .turnin 635 >>Turn in Crystal in the Mountains
 step
-    .goto Arathi Highlands,62.50,33.73,0
+    .goto Arathi Highlands,62.50,33.73
     >>|cRXP_WARN_The next quests are for level 34 and up. If you're lower, do another zone of your level first|r
     .xp 34
 step
@@ -12352,7 +12363,7 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Desolace (A)
 
 step
-    .goto Desolace,66.20,9.63,0
+    .goto Desolace,66.20,9.63
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Reclaimers' Business in Desolace: from Roetten Stonehammer in Ironforge
     +On my way
@@ -12594,11 +12605,11 @@ RXPGuides.RegisterGuide([[
 #next 31-35 Alterac Mountains (A)
 
 step
-    .goto Silverpine Forest,68.62,45.13,0
+    .goto Silverpine Forest,68.62,45.13
     >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
-    .goto Silverpine Forest,68.62,45.13,0
+    .goto Silverpine Forest,68.62,45.13
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Alarming Request: from Emissary Jacques in Hillsbrad Foothills
     +On my way
@@ -12645,7 +12656,7 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Alterac Mountains (A)
 
 step
-    .goto Alterac Mountains,12.30,56.30,0
+    .goto Alterac Mountains,12.30,56.30
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Syndicate Assassins: level 30, from Magistrate Henry Maleb in Hillsbrad Foothills
     *Crushridge Bounty: level 33, from Marshal Redpath in Hillsbrad Foothills
@@ -12679,7 +12690,7 @@ step
     .mob Syndicate Thief
     .isOnQuest 505
 step
-    .goto Alterac Mountains,58.32,67.92,0
+    .goto Alterac Mountains,58.32,67.92
     >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -12779,11 +12790,11 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Hillsbrad Foothills (A)
 
 step
-    .goto Hillsbrad Foothills,52.42,55.96,0
+    .goto Hillsbrad Foothills,52.42,55.96
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Hillsbrad Foothills,52.42,55.96,0
+    .goto Hillsbrad Foothills,52.42,55.96
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Encrypted Letter: from Syndicate Documents in Alterac Mountains
     +On my way
@@ -12841,9 +12852,10 @@ step
     .accept 565 >>Accept Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
 step
-    .goto Hillsbrad Foothills,48.94,55.03,0
+    .goto Hillsbrad Foothills,48.94,55.03
     >>Bring |cRXP_LOOT_Hillman's Cloak|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
     >>Bring |cRXP_LOOT_Bolt of Woolen Cloth|r: from the auction house, a vendor or a profession (Bartolo's Yeti Fur Cloak)
+    *The arrow points to your next stop
     .complete 565,3
     .complete 565,1
 step
@@ -12891,11 +12903,11 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Ironforge (A)
 
 step
-    .goto Ironforge,68.75,48.97,0
+    .goto Ironforge,68.75,48.97
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Ironforge,68.75,48.97,0
+    .goto Ironforge,68.75,48.97
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Letter to Stormpike: from Loremaster Dibbs in Hillsbrad Foothills
     +On my way
@@ -12940,9 +12952,10 @@ step
     *Only if you have done Return of the Ring (2947)
     .isQuestTurnedIn 2947
 step
-    .goto Ironforge,36.38,3.61,0
+    .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Gnome Improvement)
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Gnome Improvement)
+    *The arrow points to your next stop
     .complete 2948,2
     .complete 2948,1
     .isOnQuest 2948
@@ -12966,11 +12979,11 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,38.04,3.01,0
+    .goto Stranglethorn Vale,38.04,3.01
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Stranglethorn Vale,38.04,3.01,0
+    .goto Stranglethorn Vale,38.04,3.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Goblin Sponsorship: from Gazlowe in The Barrens
     +On my way
@@ -12988,8 +13001,9 @@ step
     .target Sergeant Yohwa
     *Bad Medicine: needed for quests in The Drowned City
 step
-    .goto Stranglethorn Vale,37.74,3.30,0
+    .goto Stranglethorn Vale,37.74,3.30
     >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    *The arrow points to your next stop
     .complete 204,1
 step
     .goto Stranglethorn Vale,37.74,3.30
@@ -13345,7 +13359,7 @@ step
     .turnin 204 >>Turn in Bad Medicine
     .target Sergeant Yohwa
 step
-    .goto Stranglethorn Vale,38.02,3.33,0
+    .goto Stranglethorn Vale,38.02,3.33
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step
@@ -13484,7 +13498,7 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Swamp of Sorrows (A)
 
 step
-    .goto Swamp of Sorrows,14.31,61.27,0
+    .goto Swamp of Sorrows,14.31,61.27
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Dream Dust in the Swamp: level 33, from Krazek in Stranglethorn Vale
     +On my way
@@ -13638,11 +13652,11 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Tanaris (A)
 
 step
-    .goto Thousand Needles,31.30,28.10,0
+    .goto Thousand Needles,31.30,28.10
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Thousand Needles,31.30,28.10,0
+    .goto Thousand Needles,31.30,28.10
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Parts for Kravel: from Wharfmaster Dizzywig in The Barrens
     *Goblin Sponsorship: from Baron Revilgaz in Stranglethorn Vale
@@ -13810,7 +13824,7 @@ step
     *Mummies: A Guide to the Unsavory Undead: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 79951,1
 step
-    .goto Badlands,53.80,43.30,0
+    .goto Badlands,53.80,43.30
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step
@@ -13863,8 +13877,9 @@ step
     .accept 713 >>Accept Coolant Heads Prevail
     .target Lotwil Veriatus
 step
-    .goto Badlands,25.95,44.87,0
+    .goto Badlands,25.95,44.87
     >>Bring |cRXP_LOOT_Frost Oil|r: from the auction house, a vendor or a profession (Coolant Heads Prevail)
+    *The arrow points to your next stop
     .complete 713,1
 step
     .goto Badlands,25.95,44.87
@@ -13873,8 +13888,9 @@ step
     .accept 714 >>Accept Gyro... What?
     .target Lotwil Veriatus
 step
-    .goto Badlands,25.95,44.87,0
+    .goto Badlands,25.95,44.87
     >>Bring |cRXP_LOOT_Gyrochronatom|r: from the auction house, a vendor or a profession (Gyro... What?)
+    *The arrow points to your next stop
     .complete 714,1
 step
     .goto Badlands,25.95,44.87
@@ -13887,9 +13903,10 @@ step
     .accept 715 >>Accept Liquid Stone
     .target Lucien Tosselwrench
 step
-    .goto Badlands,25.82,44.24,0
+    .goto Badlands,25.82,44.24
     >>Bring |cRXP_LOOT_Lesser Invisibility Potion|r: from the auction house, a vendor or a profession (Liquid Stone)
     >>Bring |cRXP_LOOT_Healing Potion|r: from the auction house, a vendor or a profession (Liquid Stone)
+    *The arrow points to your next stop
     .complete 715,2
     .complete 715,1
 step
@@ -13921,7 +13938,7 @@ RXPGuides.RegisterGuide([[
 #next 36-40 Stranglethorn Vale (A)
 
 step
-    .goto Duskwood,17.73,29.08,0
+    .goto Duskwood,17.73,29.08
     >>|cRXP_WARN_The quests in this guide are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
 step
@@ -13994,7 +14011,7 @@ RXPGuides.RegisterGuide([[
 #next 37-45 Dustwallow Marsh (A)
 
 step
-    .goto Dustwallow Marsh,66.46,45.15,0
+    .goto Dustwallow Marsh,66.46,45.15
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fiora Longears: from Red Jack Flint in Wetlands
     *The Missing Diplomat: from Mikhail in Wetlands
@@ -14009,7 +14026,7 @@ step
     .target Fiora Longears
     *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
 step
-    .goto Dustwallow Marsh,66.46,45.15,0
+    .goto Dustwallow Marsh,66.46,45.15
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -14030,7 +14047,7 @@ step
     .turnin 1135 >>Turn in Highperch Venom
     .target Fiora Longears
 step
-    .goto Dustwallow Marsh,66.34,45.47,0
+    .goto Dustwallow Marsh,66.34,45.47
     >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
 step
@@ -14234,8 +14251,9 @@ step
     .accept 1203 >>Accept Jarl Needs a Blade
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,55.44,26.27,0
+    .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Moonsteel Broadsword|r: from the auction house, a vendor or a profession (Jarl Needs a Blade)
+    *The arrow points to your next stop
     .complete 1203,1
 step
     .goto Dustwallow Marsh,55.44,26.27
@@ -14256,11 +14274,11 @@ RXPGuides.RegisterGuide([[
 #next 40-45 The Hinterlands (A)
 
 step
-    .goto Arathi Highlands,46.65,47.01,0
+    .goto Arathi Highlands,46.65,47.01
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Arathi Highlands,46.65,47.01,0
+    .goto Arathi Highlands,46.65,47.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *No Honor Among Thieves: level 37, from Tokal in Stranglethorn Vale
     *Summoning the Princess: level 47, from Theldurin the Lost in Badlands
@@ -14293,8 +14311,9 @@ step
     .use 213422
     .accept 79624 >>Accept Anyone Can Cook
 step
-    .goto Arathi Highlands,57.68,74.65,0
+    .goto Arathi Highlands,57.68,74.65
     >>You already carry |cRXP_LOOT_Illegible Recipe|r (Anyone Can Cook)
+    *The arrow points to your next stop
     .complete 79624,1
 step
     .goto Arathi Highlands,57.68,74.65
@@ -14627,11 +14646,11 @@ RXPGuides.RegisterGuide([[
 #next 42-45 Searing Gorge (A)
 
 step
-    .goto Badlands,51.22,76.78,0
+    .goto Badlands,51.22,76.78
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Badlands,51.22,76.78,0
+    .goto Badlands,51.22,76.78
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Uldaman Reagent Run: level 39, from Ghak Healtouch in Loch Modan
     *Reclaimed Treasures: level 40, from Krom Stoutarm in Ironforge
@@ -14819,8 +14838,9 @@ step
     .use 278744
     .accept 97821 >>Accept Mirage Mirror (level 37)
 step
-    .goto Badlands,10.74,75.86,0
+    .goto Badlands,10.74,75.86
     >>You already carry |cRXP_LOOT_Mirage Mirror|r (Mirage Mirror)
+    *The arrow points to your next stop
     .complete 97821,1
 step
     .goto Badlands,10.74,75.86
@@ -14840,8 +14860,9 @@ step
     .use 211269
     .accept 78823 >>Accept Terror of the Desert Skies
 step
-    .goto Badlands,4.11,79.91,0
+    .goto Badlands,4.11,79.91
     >>You already carry |cRXP_LOOT_Primitive Drawing|r (Terror of the Desert Skies)
+    *The arrow points to your next stop
     .complete 78823,1
 step
     .goto Badlands,4.11,79.91
@@ -14924,8 +14945,9 @@ step
     .target Lucien Tosselwrench
     .isQuestTurnedIn 712
 step
-    .goto Badlands,25.82,44.24,0
+    .goto Badlands,25.82,44.24
     >>Bring |cRXP_LOOT_Patterned Bronze Bracers|r: from the auction house, a vendor or a profession (Stone Is Better than Cloth)
+    *The arrow points to your next stop
     .complete 716,1
     .isOnQuest 716
 step
@@ -14997,7 +15019,7 @@ step
     .target Sigrun Ironhew
     .isOnQuest 733
 step
-    .goto Badlands,61.94,54.26,0
+    .goto Badlands,61.94,54.26
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step
@@ -15039,11 +15061,11 @@ RXPGuides.RegisterGuide([[
 #next 39-40 Feralas (A)
 
 step
-    .goto Desolace,66.52,7.91,0
+    .goto Desolace,66.52,7.91
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Desolace,66.52,7.91,0
+    .goto Desolace,66.52,7.91
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shadowshard Fragments: level 39, from Archmage Tervosh in Dustwallow Marsh
     *Reclaimers' Business in Desolace: from Roetten Stonehammer in Ironforge
@@ -15388,8 +15410,9 @@ step
     .use 266427
     .accept 94885 >>Accept Field Marshal's Log
 step
-    .goto 2548,47.70,47.30,0
+    .goto 2548,47.70,47.30
     >>You already carry |cRXP_LOOT_Field Marshal's Log|r (Field Marshal's Log)
+    *The arrow points to your next stop
     .complete 94885,1
 step
     .goto 2548,47.70,47.30
@@ -15622,8 +15645,9 @@ step
     .accept 95184 >>Accept The Sharpest of Blades
     .target Ember Bladewhisper
 step
-    .goto 2548,66.15,79.62,0
+    .goto 2548,66.15,79.62
     >>Bring |cRXP_LOOT_Solid Sharpening Stone|r: from the auction house, a vendor or a profession (The Sharpest of Blades)
+    *The arrow points to your next stop
     .complete 95184,1
 step
     .goto 2548,66.15,79.62
@@ -15636,8 +15660,9 @@ step
     .accept 96081 >>Accept Wound Dressings
     .target Brother Lowley
 step
-    .goto 2548,65.55,78.97,0
+    .goto 2548,65.55,78.97
     >>Bring |cRXP_LOOT_Mageweave Cloth|r: from the auction house, a vendor or a profession (Wound Dressings)
+    *The arrow points to your next stop
     .complete 96081,1
 step
     .goto 2548,65.55,78.97
@@ -15956,9 +15981,10 @@ step
     *Only if you have done Krol'dok Moulding (94980)
     .isQuestTurnedIn 94980
 step
-    .goto 2548,64.46,82.03,0
+    .goto 2548,64.46,82.03
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    *The arrow points to your next stop
     .complete 94981,2
     .complete 94981,1
     .isOnQuest 94981
@@ -16041,8 +16067,9 @@ step
     .accept 95982 >>Accept Not My Circus
     .target Jasper Geartoggle
 step
-    .goto 2548,75.99,52.65,0
+    .goto 2548,75.99,52.65
     >>Bring |cRXP_LOOT_Briny Seafood Stew|r: from the auction house, a vendor or a profession (Not My Circus)
+    *The arrow points to your next stop
     .complete 95982,1
 step
     .goto 2548,75.99,52.65
@@ -16098,7 +16125,7 @@ step
     .turnin 94999 >>Turn in Eyes for the Watchman
     .target Watcher Fredericks
 step
-    .goto 2548,31.48,73.20,0
+    .goto 2548,31.48,73.20
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step
@@ -16109,8 +16136,9 @@ step
     .use 271612
     .accept 95935 >>Accept Hail the Dragonslayer
 step
-    .goto 2548,39.57,74.67,0
+    .goto 2548,39.57,74.67
     >>You already carry |cRXP_LOOT_Head of Scaldaron|r (Hail the Dragonslayer)
+    *The arrow points to your next stop
     .complete 95935,1
 step
     .goto 2548,39.57,74.67
@@ -16193,11 +16221,11 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,38.04,3.01,0
+    .goto Stranglethorn Vale,38.04,3.01
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Stranglethorn Vale,38.04,3.01,0
+    .goto Stranglethorn Vale,38.04,3.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Meal Served Cold: level 37, from Angus Stern in Stormwind City
     *Ansirem's Key: from Archmage Ansirem Runeweaver in Alterac Mountains
@@ -16337,8 +16365,9 @@ step
     .mob Skullsplitter Axe Thrower
     .mob Skullsplitter Mystic
 step
-    .goto Stranglethorn Vale,49.60,24.00,0
+    .goto Stranglethorn Vale,49.60,24.00
     >>You already carry |cRXP_LOOT_Partial Mystical Notes|r (Partial Mystical Notes)
+    *The arrow points to your next stop
     .complete 95384,1
 step
     .goto Stranglethorn Vale,49.60,24.00
@@ -16395,11 +16424,12 @@ step
     .turnin 342 >>Turn in Chapter IV
     .target Barnil Stonepot
 step
-    .goto Stranglethorn Vale,35.66,10.53,0
+    .goto Stranglethorn Vale,35.66,10.53
     >>You got |cRXP_LOOT_Green Hills of Stranglethorn - Chapter IV|r for turning in Chapter IV (The Green Hills of Stranglethorn)
     >>You got |cRXP_LOOT_Green Hills of Stranglethorn - Chapter III|r for turning in Chapter III (The Green Hills of Stranglethorn)
     >>You got |cRXP_LOOT_Green Hills of Stranglethorn - Chapter II|r for turning in Chapter II (The Green Hills of Stranglethorn)
     >>You got |cRXP_LOOT_Green Hills of Stranglethorn - Chapter I|r for turning in Chapter I (The Green Hills of Stranglethorn)
+    *The arrow points to your next stop
     .complete 338,4
     .complete 338,3
     .complete 338,2
@@ -16701,7 +16731,7 @@ step
     .target Crank Fizzlebub
     .isOnQuest 600
 step
-    .goto Stranglethorn Vale,27.12,77.21,0
+    .goto Stranglethorn Vale,27.12,77.21
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step
@@ -16816,11 +16846,11 @@ RXPGuides.RegisterGuide([[
 #next 42-50 Blasted Lands (A)
 
 step
-    .goto Swamp of Sorrows,26.74,59.83,0
+    .goto Swamp of Sorrows,26.74,59.83
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Swamp of Sorrows,26.74,59.83,0
+    .goto Swamp of Sorrows,26.74,59.83
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Mazen's Behest: level 38, from Acolyte Dellis in Stormwind City
     *In Search of The Temple: level 40, from Brohann Caskbelly in Stormwind City
@@ -16928,7 +16958,7 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Tanaris (A)
 
 step
-    .goto Tanaris,67.60,23.15,0
+    .goto Tanaris,67.60,23.15
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shipping and Handling: from Friz Frazzlespark in Riverglades
     *Safety First: from Razzeric in Thousand Needles
@@ -17010,7 +17040,7 @@ step
     *Consolation Prize: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
     .isQuestTurnedIn 95321
 step
-    .goto Tanaris,52.46,28.51,0
+    .goto Tanaris,52.46,28.51
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step
@@ -17045,7 +17075,7 @@ RXPGuides.RegisterGuide([[
 #next 42-45 Searing Gorge (A)
 
 step
-    .goto Stormwind City,51.80,74.24,0
+    .goto Stormwind City,51.80,74.24
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -17071,7 +17101,7 @@ step
     .target Archbishop Benedictus
     .isOnQuest 293
 step
-    .goto Stormwind City,50.31,45.47,0
+    .goto Stormwind City,50.31,45.47
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
     .xp 39
 step
@@ -17127,11 +17157,11 @@ RXPGuides.RegisterGuide([[
 #next 41-55 Alterac Mountains (A)
 
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Baron's Demise: level 37, from Magistrate Henry Maleb in Hillsbrad Foothills
     *Dark Council: level 37, from Magistrate Henry Maleb in Hillsbrad Foothills
@@ -17218,11 +17248,11 @@ RXPGuides.RegisterGuide([[
 #next 40-45 The Hinterlands (A)
 
 step
-    .goto Hillsbrad Foothills,50.57,57.09,0
+    .goto Hillsbrad Foothills,50.57,57.09
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Hillsbrad Foothills,50.57,57.09,0
+    .goto Hillsbrad Foothills,50.57,57.09
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Ensorcelled Parchment: from Worn Wooden Chest in Alterac Mountains
     *Down the Scarlet Path: from Brother Anton in Desolace
@@ -17306,11 +17336,11 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Ironforge (A)
 
 step
-    .goto Ironforge,77.54,11.82,0
+    .goto Ironforge,77.54,11.82
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Ironforge,77.54,11.82,0
+    .goto Ironforge,77.54,11.82
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Myzrael's Allies: from Keystone in Arathi Highlands
     *Prospect of Faith: from Prospector Ryedol in Badlands
@@ -17415,8 +17445,9 @@ step
     *Only if you have done The Shattered Necklace (2198, starts in Badlands)
     .isQuestTurnedIn 2198
 step
-    .goto Ironforge,36.38,3.61,0
+    .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    *The arrow points to your next stop
     .complete 2199,1
     .isOnQuest 2199
 step
@@ -17447,11 +17478,11 @@ RXPGuides.RegisterGuide([[
 #next 48-50 Dustwallow Marsh (A)
 
 step
-    .goto Dustwallow Marsh,67.88,48.24,0
+    .goto Dustwallow Marsh,67.88,48.24
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Dustwallow Marsh,67.88,48.24,0
+    .goto Dustwallow Marsh,67.88,48.24
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *James Hyal: from Vincent Hyal in Wetlands
     +On my way
@@ -17557,7 +17588,7 @@ step
     .turnin 98233 >>Turn in Sword in the Slime
     .target Guard Jameson
 step
-    .goto Dustwallow Marsh,46.06,57.09,0
+    .goto Dustwallow Marsh,46.06,57.09
     >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -17619,11 +17650,11 @@ RXPGuides.RegisterGuide([[
 #next 41-50 Thousand Needles (A)
 
 step
-    .goto Thousand Needles,78.06,77.13,0
+    .goto Thousand Needles,78.06,77.13
     >>|cRXP_WARN_The quests in this guide are for level 38 and up. If you're lower, do another zone of your level first|r
     .xp 38
 step
-    .goto Thousand Needles,78.06,77.13,0
+    .goto Thousand Needles,78.06,77.13
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rumors for Kravel: from Krazek in Stranglethorn Vale
     *News for Fizzle: from Martek the Exiled in Badlands
@@ -17716,7 +17747,7 @@ RXPGuides.RegisterGuide([[
 #next 41-45 Feralas (A)
 
 step
-    .goto Feralas,89.42,45.99,0
+    .goto Feralas,89.42,45.99
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Lonebrow's Journal: from Henrig Lonebrow's Journal in Thousand Needles
     +On my way
@@ -17741,7 +17772,7 @@ step
     .target Falfindel Waywarder
     .isOnQuest 1059
 step
-    .goto Feralas,89.64,46.57,0
+    .goto Feralas,89.64,46.57
     >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -17759,7 +17790,7 @@ step
     *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
     .isQuestTurnedIn 1100
 step
-    .goto Feralas,76.61,47.97,0
+    .goto Feralas,76.61,47.97
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
     .xp 39
 step
@@ -17857,8 +17888,9 @@ step
     .use 260347
     .accept 93644 >>Accept Tattered Journal
 step
-    .goto 2652,67.55,26.25,0
+    .goto 2652,67.55,26.25
     >>You already carry |cRXP_LOOT_Tattered Journal|r (Tattered Journal)
+    *The arrow points to your next stop
     .complete 93644,1
 step
     .goto 2652,67.55,26.25
@@ -17868,8 +17900,9 @@ step
     .use 259893
     .accept 93574 >>Accept Corpsefeeder's Carapace
 step
-    .goto 2652,73.62,23.07,0
+    .goto 2652,73.62,23.07
     >>You already carry |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
+    *The arrow points to your next stop
     .complete 93574,1
 step
     .goto 2652,73.62,23.07
@@ -17916,8 +17949,9 @@ step
     .use 259461
     .accept 93568 >>Accept Partially Digested Collar
 step
-    .goto 2652,72.73,31.17,0
+    .goto 2652,72.73,31.17
     >>You already carry |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
+    *The arrow points to your next stop
     .complete 93568,1
 step
     .goto 2652,72.73,31.17
@@ -17933,8 +17967,9 @@ step
     *Only if you have done Agamaggan's Blood (93604, done in The Barrens)
     .isQuestTurnedIn 93604
 step
-    .goto 2652,73.62,23.07,0
+    .goto 2652,73.62,23.07
     >>Get |cRXP_LOOT_Benevolent Bouquet|r. Check the quest log for where (Not on Squealing Terms)
+    *The arrow points to your next stop
     .complete 93606,1
     .isOnQuest 93606
 step
@@ -17955,8 +17990,9 @@ step
     .accept 93609 >>Accept Forlorn Necklace
     .isQuestTurnedIn 93606
 step
-    .goto 2652,43.68,34.74,0
+    .goto 2652,43.68,34.74
     >>You already carry |cRXP_LOOT_Forlorn Necklace|r (Forlorn Necklace)
+    *The arrow points to your next stop
     .complete 93609,1
     .isOnQuest 93609
 step
@@ -18138,7 +18174,7 @@ RXPGuides.RegisterGuide([[
 #next 47-50 The Hinterlands (A)
 
 step
-    .goto The Hinterlands,11.81,46.76,0
+    .goto The Hinterlands,11.81,46.76
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Super Snapper FX: level 45, from Curgle Cranklehop in Tanaris
     *To The Hinterlands: from Brohann Caskbelly in Stormwind City
@@ -18264,7 +18300,7 @@ step
     .turnin 2988 >>Turn in Witherbark Cages
     .target Gryphon Master Talonaxe
 step
-    .goto The Hinterlands,9.75,44.47,0
+    .goto The Hinterlands,9.75,44.47
     >>|cRXP_WARN_The next quests are for level 44 and up. If you're lower, do another zone of your level first|r
     .xp 44
 step
@@ -18397,7 +18433,7 @@ RXPGuides.RegisterGuide([[
 #next 46-50 Feralas (A)
 
 step
-    .goto Feralas,45.44,64.96,0
+    .goto Feralas,45.44,64.96
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -18655,7 +18691,7 @@ step
     .target Troyas Moonbreeze
     *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
 step
-    .goto Feralas,31.78,45.50,0
+    .goto Feralas,31.78,45.50
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
@@ -18721,11 +18757,11 @@ RXPGuides.RegisterGuide([[
 #next 47-55 Ironforge (A)
 
 step
-    .goto Ironforge,77.34,9.71,0
+    .goto Ironforge,77.34,9.71
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Ironforge,77.34,9.71,0
+    .goto Ironforge,77.34,9.71
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Proof of Deed: from Mountaineer Pebblebitty in Loch Modan
     +On my way
@@ -18830,7 +18866,7 @@ RXPGuides.RegisterGuide([[
 #next 42-50 Blasted Lands (A)
 
 step
-    .goto 2548,79.45,52.71,0
+    .goto 2548,79.45,52.71
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -18902,8 +18938,9 @@ step
     .use 266889
     .accept 94926 >>Accept Drop the Hammer
 step
-    .goto 2548,79.45,52.71,0
+    .goto 2548,79.45,52.71
     >>You already carry |cRXP_LOOT_Komuk's Warmaul|r (Drop the Hammer)
+    *The arrow points to your next stop
     .complete 94926,1
 step
     .goto 2548,79.45,52.71
@@ -19223,11 +19260,11 @@ RXPGuides.RegisterGuide([[
 #next 47-50 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,27.78,77.07,0
+    .goto Stranglethorn Vale,27.78,77.07
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Stranglethorn Vale,27.78,77.07,0
+    .goto Stranglethorn Vale,27.78,77.07
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Back to Booty Bay: from Kravel Koalbeard in Thousand Needles
     +On my way
@@ -19431,7 +19468,7 @@ step
     .target "Sea Wolf" MacKinley
     .isOnQuest 613
 step
-    .goto Stranglethorn Vale,36.11,80.47,0
+    .goto Stranglethorn Vale,36.11,80.47
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
@@ -19459,11 +19496,11 @@ RXPGuides.RegisterGuide([[
 #next 46-50 Tanaris (A)
 
 step
-    .goto Tanaris,50.21,27.48,0
+    .goto Tanaris,50.21,27.48
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Tanaris,50.21,27.48,0
+    .goto Tanaris,50.21,27.48
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Stoley's Debt: from "Sea Wolf" MacKinley in Stranglethorn Vale
     +On my way
@@ -19681,7 +19718,7 @@ step
     .target Curgle Cranklehop
     *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
 step
-    .goto Tanaris,52.36,26.91,0
+    .goto Tanaris,52.36,26.91
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
@@ -19764,11 +19801,11 @@ RXPGuides.RegisterGuide([[
 #next 49-50 Burning Steppes (A)
 
 step
-    .goto Badlands,53.80,43.30,0
+    .goto Badlands,53.80,43.30
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Badlands,53.80,43.30,0
+    .goto Badlands,53.80,43.30
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Ambassador of Evil: level 41, from Historian Karnik in Ironforge
     +On my way
@@ -19851,11 +19888,11 @@ RXPGuides.RegisterGuide([[
 #next 47-50 Un'Goro Crater (A)
 
 step
-    .goto Thousand Needles,77.79,77.27,0
+    .goto Thousand Needles,77.79,77.27
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Thousand Needles,77.79,77.27,0
+    .goto Thousand Needles,77.79,77.27
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Zanzil's Mixture and a Fool's Stout: from Crank Fizzlebub in Stranglethorn Vale
     *The Brassbolts Brothers: from Klockmort Spannerspan in Ironforge
@@ -19901,8 +19938,9 @@ step
     *Only if you have done An Orphan Looking For a Home (3841, starts in Feralas)
     .isQuestTurnedIn 3841
 step
-    .goto Thousand Needles,78.35,74.72,0
+    .goto Thousand Needles,78.35,74.72
     >>Bring |cRXP_LOOT_Elixir of Lesser Fortitude|r: from the auction house, a vendor or a profession (A Short Incubation)
+    *The arrow points to your next stop
     .complete 3842,1
     .isOnQuest 3842
 step
@@ -19945,11 +19983,11 @@ RXPGuides.RegisterGuide([[
 #next 50-55 Western Plaguelands (A)
 
 step
-    .goto Alterac Mountains,35.58,54.42,0
+    .goto Alterac Mountains,35.58,54.42
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Alterac Mountains,35.58,54.42,0
+    .goto Alterac Mountains,35.58,54.42
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Star, the Hand and the Heart: level 41, from Gerrig Bonegrip in Ironforge
     +On my way
@@ -19973,7 +20011,7 @@ step
     .target Archmage Lan'dalock
     *The Witch Doctor's Head: done inside Zul'Farrak. Pick it up now, finish it with a group
 step
-    .goto Alterac Mountains,15.30,73.93,0
+    .goto Alterac Mountains,15.30,73.93
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
     .xp 50
 step
@@ -20012,7 +20050,7 @@ step
     *Everyday Etiquette: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 81952,1
 step
-    .goto Azshara,20.62,61.91,0
+    .goto Azshara,20.62,61.91
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
@@ -20138,8 +20176,9 @@ step
     >>Click |cRXP_PICK_Wooden Outhouse|r
     .accept 4449 >>Accept Caught! (level 43)
 step
-    .goto Searing Gorge,63.14,61.34,0
+    .goto Searing Gorge,63.14,61.34
     >>Bring |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
+    *The arrow points to your next stop
     +Caught!: part 2 done
 step
     .goto Searing Gorge,63.14,61.34
@@ -20166,7 +20205,7 @@ step
     .complete 4450,2
     .mob Glassweb Spider
 step
-    .goto Searing Gorge,73.52,82.31,0
+    .goto Searing Gorge,73.52,82.31
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
@@ -20275,7 +20314,7 @@ RXPGuides.RegisterGuide([[
 #next 51-60 Blasted Lands (A)
 
 step
-    .goto Blasted Lands,55.40,32.20,0
+    .goto Blasted Lands,55.40,32.20
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Thadius Grimshade: from Gryphon Master Talonaxe in The Hinterlands
     +On my way
@@ -20328,7 +20367,7 @@ step
     *Return to the Hinterlands: keep it, you turn it in when you go to Gryphon Master Talonaxe in The Hinterlands
     .isQuestTurnedIn 2992
 step
-    .goto Blasted Lands,63.51,17.01,0
+    .goto Blasted Lands,63.51,17.01
     >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
@@ -20419,7 +20458,7 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Winterspring (A)
 
 step
-    .goto Desolace,68.50,8.88,0
+    .goto Desolace,68.50,8.88
     >>|cRXP_WARN_The quests in this guide are for level 44 and up. If you're lower, do another zone of your level first|r
     .xp 44
 step
@@ -20479,7 +20518,7 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Felwood (A)
 
 step
-    .goto Felwood,50.93,85.01,0
+    .goto Felwood,50.93,85.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Little Slime Goes a Long Way: level 49, from Laris Geardawdle in Ironforge
     +On my way
@@ -20507,7 +20546,7 @@ step
     .turnin 8460 >>Turn in Timbermaw Ally
     .target Grazle
 step
-    .goto Felwood,51.21,82.11,0
+    .goto Felwood,51.21,82.11
     >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
@@ -20576,11 +20615,11 @@ RXPGuides.RegisterGuide([[
 #next 47-50 Un'Goro Crater (A)
 
 step
-    .goto Feralas,31.78,45.50,0
+    .goto Feralas,31.78,45.50
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Feralas,31.78,45.50,0
+    .goto Feralas,31.78,45.50
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Videre Elixir: level 49, from Donova Snowden in Winterspring
     *Return to Troyas: from Daryn Lightwind in Teldrassil
@@ -20629,8 +20668,9 @@ step
     .accept 2942 >>Accept The Morrow Stone
     .isQuestTurnedIn 2879
 step
-    .goto Feralas,38.22,10.30,0
+    .goto Feralas,38.22,10.30
     >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
+    *The arrow points to your next stop
     .complete 2942,1
     .isOnQuest 2942
 step
@@ -20695,8 +20735,9 @@ step
     *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
     .isQuestTurnedIn 3781
 step
-    .goto Feralas,32.45,43.79,0
+    .goto Feralas,32.45,43.79
     >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (The Mystery of Morrowgrain)
+    *The arrow points to your next stop
     .complete 3791,1
     .use 11020
     .isOnQuest 3791
@@ -20733,11 +20774,11 @@ RXPGuides.RegisterGuide([[
 #next 49-50 Burning Steppes (A)
 
 step
-    .goto Searing Gorge,37.65,26.47,0
+    .goto Searing Gorge,37.65,26.47
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Searing Gorge,37.65,26.47,0
+    .goto Searing Gorge,37.65,26.47
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Dwarven Justice: from Curator Thorius in Ironforge
     +On my way
@@ -20992,11 +21033,11 @@ RXPGuides.RegisterGuide([[
 #next 51-60 Tanaris (A)
 
 step
-    .goto Tanaris,53.82,29.07,0
+    .goto Tanaris,53.82,29.07
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Tanaris,53.82,29.07,0
+    .goto Tanaris,53.82,29.07
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Meet at the Grave: level 49, from Donova Snowden in Winterspring
     *Seeing What Happens: from Historian Karnik in Ironforge
@@ -21208,7 +21249,7 @@ step
     .turnin 2662 >>Turn in Noggenfogger Elixir
     .target Marin Noggenfogger
 step
-    .goto Tanaris,50.89,26.96,0
+    .goto Tanaris,50.89,26.96
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
     .xp 50
 step
@@ -21278,11 +21319,11 @@ RXPGuides.RegisterGuide([[
 #next 49-50 Burning Steppes (A)
 
 step
-    .goto Stranglethorn Vale,23.25,72.10,0
+    .goto Stranglethorn Vale,23.25,72.10
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto Stranglethorn Vale,23.25,72.10,0
+    .goto Stranglethorn Vale,23.25,72.10
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rescue OOX-22/FE!: from Homing Robot OOX-22/FE in Feralas
     *Rescue OOX-17/TN!: from Homing Robot OOX-17/TN in Tanaris
@@ -21412,11 +21453,11 @@ RXPGuides.RegisterGuide([[
 #next 50-55 Western Plaguelands (A)
 
 step
-    .goto The Hinterlands,9.75,44.47,0
+    .goto The Hinterlands,9.75,44.47
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto The Hinterlands,9.75,44.47,0
+    .goto The Hinterlands,9.75,44.47
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Ancient Egg: level 47, from Yeh'kinya in Tanaris
     *Return to the Hinterlands: from Thadius Grimshade in Blasted Lands
@@ -21494,7 +21535,7 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Un'Goro Crater (A)
 
 step
-    .goto Un'Goro Crater,71.64,75.96,0
+    .goto Un'Goro Crater,71.64,75.96
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Un'Goro Soil: level 47, from Arch Druid Fandral Staghelm in Darnassus
     *Linken's Sword: from A Conspicuous Gravestone in Tanaris
@@ -21514,10 +21555,11 @@ step
     .turnin 3844 >>Turn in It's a Secret to Everybody
     .accept 3845 >>Accept It's a Secret to Everybody
 step
-    .goto Un'Goro Crater,49.46,48.48,0
+    .goto Un'Goro Crater,49.46,48.48
     >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Lion-headed Key|r is in it (It's a Secret to Everybody)
     >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Curled Map Parchment|r is in it (It's a Secret to Everybody)
     >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Large Compass|r is in it (It's a Secret to Everybody)
+    *The arrow points to your next stop
     .complete 3845,3
     .complete 3845,2
     .complete 3845,1
@@ -21718,8 +21760,9 @@ step
     .accept 4244 >>Accept Chasing A-Me 01 (level 48)
     .target A-Me 01
 step
-    .goto Un'Goro Crater,67.66,16.76,0
+    .goto Un'Goro Crater,67.66,16.76
     >>Bring |cRXP_LOOT_Mithril Casing|r: from the auction house, a vendor or a profession (Chasing A-Me 01)
+    *The arrow points to your next stop
     .complete 4244,1
 step
     .goto Un'Goro Crater,67.66,16.76
@@ -21775,11 +21818,11 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Burning Steppes (A)
 
 step
-    .goto Ironforge,69.93,18.55,0
+    .goto Ironforge,69.93,18.55
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto Ironforge,69.93,18.55,0
+    .goto Ironforge,69.93,18.55
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Suntara Stones: from Singed Letter in Searing Gorge
     *Return to Ironforge: from Uldum Pedestal in Tanaris
@@ -21850,7 +21893,7 @@ step
     .turnin 3451 >>Turn in Signal for Pickup
     .target Xiggs Fuselighter
 step
-    .goto Ironforge,55.92,81.39,0
+    .goto Ironforge,55.92,81.39
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
     .xp 50
 step
@@ -21910,11 +21953,11 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Azshara (A)
 
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Arcane Runes: level 49, from Tymor in Ironforge
     *A Taste of Home: level 49, from Arille Azuregaze in Alterac Mountains
@@ -22205,8 +22248,9 @@ step
     .use 243203
     .accept 90813 >>Accept Pay Dirt! (level 50)
 step
-    .goto Azshara,50.56,42.70,0
+    .goto Azshara,50.56,42.70
     >>You already carry |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
+    *The arrow points to your next stop
     .complete 90813,1
 step
     .goto Azshara,50.56,42.70
@@ -22253,11 +22297,11 @@ RXPGuides.RegisterGuide([[
 #next 51-55 Un'Goro Crater (A)
 
 step
-    .goto Dustwallow Marsh,66.21,45.08,0
+    .goto Dustwallow Marsh,66.21,45.08
     >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
-    .goto Dustwallow Marsh,66.21,45.08,0
+    .goto Dustwallow Marsh,66.21,45.08
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Our Man in Theramore: level 50, from Master Mathias Shaw in Stormwind City
     *Cortello's Riddle: from A Soggy Scroll in Swamp of Sorrows
@@ -22377,7 +22421,7 @@ step
     *Stonewrought Design: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 81953,1
 step
-    .goto Burning Steppes,28.96,28.93,0
+    .goto Burning Steppes,28.96,28.93
     >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
     .xp 49
 step
@@ -22500,7 +22544,7 @@ RXPGuides.RegisterGuide([[
 #next 57-60 Western Plaguelands (A)
 
 step
-    .goto Western Plaguelands,42.70,84.03,0
+    .goto Western Plaguelands,42.70,84.03
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Good Luck Charm: from Ol' Emma in Stormwind City
     *A Call to Arms: The Plaguelands!: from Crier Goodman in Stormwind City
@@ -22542,8 +22586,9 @@ step
     *Only if you have done Good Luck Charm (5050, starts in Stormwind City)
     .isQuestTurnedIn 5050
 step
-    .goto Western Plaguelands,38.40,54.05,0
+    .goto Western Plaguelands,38.40,54.05
     >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
+    *The arrow points to your next stop
     .complete 5051,1
     .isOnQuest 5051
 step
@@ -22689,7 +22734,7 @@ step
     .turnin 5223 >>Turn in Return to Chillwind Camp
     .target High Priestess MacDonnell
 step
-    .goto Western Plaguelands,42.97,84.50,0
+    .goto Western Plaguelands,42.97,84.50
     >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
     .xp 53
 step
@@ -22952,11 +22997,11 @@ RXPGuides.RegisterGuide([[
 #next 57-60 Azshara (A)
 
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Blackmaw Counter-Offensive: level 52, from Gorn One Eye in Felwood
     +On my way
@@ -22968,8 +23013,9 @@ step
     *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
     .isQuestTurnedIn 88807
 step
-    .goto Azshara,11.81,78.36,0
+    .goto Azshara,11.81,78.36
     >>Do what the quest log asks (Reclaiming Ravencrest)
+    *The arrow points to your next stop
     +Reclaiming Ravencrest: done
     .isOnQuest 88812
 step
@@ -23075,8 +23121,9 @@ step
     .accept 92070 >>Accept A Lost Memento
     *A Lost Memento: a quest of Blackmaw Hold, done there or close by
 step
-    .goto Azshara,41.31,20.10,0
+    .goto Azshara,41.31,20.10
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    *The arrow points to your next stop
     .complete 92070,1
 step
     .goto Azshara,41.31,20.10
@@ -23150,7 +23197,7 @@ step
     .target Commander Truesong
     .isOnQuest 89470
 step
-    .goto Azshara,42.40,42.62,0
+    .goto Azshara,42.40,42.62
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -23179,11 +23226,11 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Burning Steppes (A)
 
 step
-    .goto Burning Steppes,95.09,31.56,0
+    .goto Burning Steppes,95.09,31.56
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Burning Steppes,95.09,31.56,0
+    .goto Burning Steppes,95.09,31.56
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Smoldering Ruins of Thaurissan: level 51, from Royal Historian Archesonus in Ironforge
     *The True Masters: from Magistrate Solomon in Redridge Mountains
@@ -23371,11 +23418,11 @@ RXPGuides.RegisterGuide([[
 #next 54-60 Moonglade (A)
 
 step
-    .goto Felwood,54.15,86.83,0
+    .goto Felwood,54.15,86.83
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Felwood,54.15,86.83,0
+    .goto Felwood,54.15,86.83
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Linken's Memory: from J.D. Collie in Un'Goro Crater
     *Cleansed Water Returns to Felwood: from Islen Waterseer in The Barrens
@@ -23736,7 +23783,7 @@ step
     .target Gorn One Eye
     .isOnQuest 87346
 step
-    .goto Felwood,65.20,3.30,0
+    .goto Felwood,65.20,3.30
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -23798,11 +23845,11 @@ RXPGuides.RegisterGuide([[
 #next 54-55 Silithus (A)
 
 step
-    .goto Un'Goro Crater,41.92,2.70,0
+    .goto Un'Goro Crater,41.92,2.70
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Un'Goro Crater,41.92,2.70,0
+    .goto Un'Goro Crater,41.92,2.70
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Aquementas: level 51, from Eridan Bluewind in Felwood
     *A Little Slime Goes a Long Way: level 51, from Laris Geardawdle in Ironforge
@@ -23858,8 +23905,9 @@ step
     .use 280459
     .accept 87494 >>Accept Microcrystal Contamination
 step
-    .goto Un'Goro Crater,29.20,42.40,0
+    .goto Un'Goro Crater,29.20,42.40
     >>You already carry |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
+    *The arrow points to your next stop
     .complete 87494,1
 step
     .goto Un'Goro Crater,29.20,42.40
@@ -24004,7 +24052,7 @@ step
     .target Linken
     .isOnQuest 3962
 step
-    .goto Un'Goro Crater,43.89,7.24,0
+    .goto Un'Goro Crater,43.89,7.24
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -24027,7 +24075,7 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Winterspring (A)
 
 step
-    .goto Winterspring,61.63,38.61,0
+    .goto Winterspring,61.63,38.61
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Felnok Steelspring: from Tinkee Steamboil in Burning Steppes
     *The New Springs: from Krakle in Un'Goro Crater
@@ -24097,7 +24145,7 @@ step
     .target Salfa
     .isOnQuest 8465
 step
-    .goto Winterspring,27.73,34.50,0
+    .goto Winterspring,27.73,34.50
     >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
     .xp 53
 step
@@ -24364,11 +24412,11 @@ RXPGuides.RegisterGuide([[
 #displayname 51-60 Blasted Lands
 
 step
-    .goto Blasted Lands,63.33,40.83,0
+    .goto Blasted Lands,63.33,40.83
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Blasted Lands,63.33,40.83,0
+    .goto Blasted Lands,63.33,40.83
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Stones That Bind Us: level 54, from Fallen Hero of the Horde in Swamp of Sorrows
     *Uniting the Shattered Amulet: level 57, from Fallen Hero of the Horde in Swamp of Sorrows
@@ -24567,7 +24615,7 @@ step
     .target Servant of Grol
     .isOnQuest 2681
 step
-    .goto Blasted Lands,42.57,13.01,0
+    .goto Blasted Lands,42.57,13.01
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -24640,11 +24688,11 @@ RXPGuides.RegisterGuide([[
 #displayname 51-60 Tanaris
 
 step
-    .goto Tanaris,51.57,26.76,0
+    .goto Tanaris,51.57,26.76
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Tanaris,51.57,26.76,0
+    .goto Tanaris,51.57,26.76
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Mold Rhymes With...: from Alchemist Arbington in Western Plaguelands
     +On my way
@@ -24698,7 +24746,7 @@ step
     .target Krinkle Goodsteel
     .isOnQuest 4450
 step
-    .goto Tanaris,51.46,28.81,0
+    .goto Tanaris,51.46,28.81
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -24784,7 +24832,7 @@ RXPGuides.RegisterGuide([[
 #next 57-60 Eastern Plaguelands (A)
 
 step
-    .goto Eastern Plaguelands,69.93,53.72,0
+    .goto Eastern Plaguelands,69.93,53.72
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Lost Tablets of Mosh'aru: level 55, from Prospector Ironboot in Tanaris
     *Little Pamela: from Marlene Redpath in Western Plaguelands
@@ -24849,8 +24897,9 @@ step
     .accept 5149 >>Accept Pamela's Doll
     .target Pamela Redpath
 step
-    .goto Eastern Plaguelands,31.15,77.98,0
+    .goto Eastern Plaguelands,31.15,77.98
     >>Get |cRXP_LOOT_Pamela's Doll|r. Check the quest log for where (Pamela's Doll)
+    *The arrow points to your next stop
     .complete 5149,1
 step
     .goto Eastern Plaguelands,31.15,77.98
@@ -24976,9 +25025,10 @@ step
     .target Aurora Skycaller
     .isQuestTurnedIn 5246
 step
-    .goto Eastern Plaguelands,44.45,28.28,0
+    .goto Eastern Plaguelands,44.45,28.28
     >>Get |cRXP_LOOT_Crystal Restore|r. Check the quest log for where (Fragments of the Past)
     >>Bring |cRXP_LOOT_Enchanted Thorium Bar|r: from the auction house, a vendor or a profession (Fragments of the Past)
+    *The arrow points to your next stop
     .complete 5247,2
     .complete 5247,1
     .isOnQuest 5247
@@ -25080,7 +25130,7 @@ step
     .target Aurora Skycaller
     .isOnQuest 5247
 step
-    .goto Eastern Plaguelands,46.49,16.03,0
+    .goto Eastern Plaguelands,46.49,16.03
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -25104,11 +25154,12 @@ step
     .accept 6026 >>Accept That's Asking A Lot
     .target Smokey LaRue
 step
-    .goto Eastern Plaguelands,70.88,48.43,0
+    .goto Eastern Plaguelands,70.88,48.43
     >>Bring |cRXP_LOOT_Unstable Trigger|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring |cRXP_LOOT_Hi-Explosive Bomb|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring |cRXP_LOOT_Golden Rod|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring |cRXP_LOOT_Thorium Bar|r: from the auction house, a vendor or a profession (That's Asking A Lot)
+    *The arrow points to your next stop
     .complete 6026,4
     .complete 6026,3
     .complete 6026,2
@@ -25168,11 +25219,11 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Burning Steppes (A)
 
 step
-    .goto Swamp of Sorrows,13.67,71.72,0
+    .goto Swamp of Sorrows,13.67,71.72
     >>|cRXP_WARN_The quests in this guide are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
 step
-    .goto Swamp of Sorrows,13.67,71.72,0
+    .goto Swamp of Sorrows,13.67,71.72
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Abridged Notes on Draenethyst: from Azore Aldamort in Desolace
     *Petty Squabbles: from Ambassador Ardalan in Blasted Lands
@@ -25187,8 +25238,9 @@ step
     *Only if you have done The Essence of Eranikus (3373)
     .isQuestTurnedIn 3373
 step
-    .goto Swamp of Sorrows,13.67,71.72,0
+    .goto Swamp of Sorrows,13.67,71.72
     >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
+    *The arrow points to your next stop
     .complete 3374,1
     .isOnQuest 3374
 step
@@ -25318,7 +25370,7 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Mount Hyjal (A)
 
 step
-    .goto 2482,22.51,48.64,0
+    .goto 2482,22.51,48.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Pact: from Dendrite Starblaze in Moonglade
     +On my way
@@ -25338,8 +25390,9 @@ step
     .accept 92433 >>Accept Now We're Cooking
     .target Hnaz Blunderflame
 step
-    .goto 2482,15.64,49.99,0
+    .goto 2482,15.64,49.99
     >>Bring |cRXP_LOOT_Savory Stag Sliders|r: from the auction house, a vendor or a profession (Now We're Cooking)
+    *The arrow points to your next stop
     .complete 92433,1
 step
     .goto 2482,15.64,49.99
@@ -25401,8 +25454,9 @@ step
     .accept 95108 >>Accept Mystic Mix
     .target Elder Pinespeaker
 step
-    .goto 2482,25.31,75.87,0
+    .goto 2482,25.31,75.87
     >>Do what the quest log asks (Mystic Mix)
+    *The arrow points to your next stop
     +Mystic Mix: done
 step
     .goto 2482,25.31,75.87
@@ -25506,8 +25560,9 @@ step
     .accept 95316 >>Accept The Experimental Method
     .target Curious Crow
 step
-    .goto 2482,48.26,85.72,0
+    .goto 2482,48.26,85.72
     >>Do what the quest log asks (The Experimental Method)
+    *The arrow points to your next stop
     +The Experimental Method: done
 step
     .goto 2482,48.26,85.72
@@ -25816,8 +25871,9 @@ step
     .accept 93828 >>Accept Herbs of the Hollow
     .target Fennar Mossmane
 step
-    .goto 2482,20.16,77.99,0
+    .goto 2482,20.16,77.99
     >>Do what the quest log asks (Herbs of the Hollow)
+    *The arrow points to your next stop
     +Herbs of the Hollow: done
 step
     .goto 2482,20.16,77.99
@@ -25826,8 +25882,9 @@ step
     .accept 93830 >>Accept Water of Hyjal
     .target Fennar Mossmane
 step
-    .goto 2482,20.16,77.99,0
+    .goto 2482,20.16,77.99
     >>Get |cRXP_LOOT_Filled Hyjal Waterskin|r. Check the quest log for where (Water of Hyjal)
+    *The arrow points to your next stop
     .complete 93830,1
 step
     .goto 2482,20.16,77.99
@@ -26325,7 +26382,7 @@ RXPGuides.RegisterGuide([[
 #next 56-60 Silithus (A)
 
 step
-    .goto Silithus,81.87,18.93,0
+    .goto Silithus,81.87,18.93
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Wasteland: from Rabine Saturna in Moonglade
     *Taking Back Silithus: from Cenarion Emissary Jademoon in Ironforge
@@ -26492,7 +26549,7 @@ RXPGuides.RegisterGuide([[
 #displayname 54-60 Feralas
 
 step
-    .goto Feralas,76.91,37.35,0
+    .goto Feralas,76.91,37.35
     >>|cRXP_WARN_The quests in this guide are for level 54 and up. If you're lower, do another zone of your level first|r
     .xp 54
 step
@@ -26574,7 +26631,7 @@ RXPGuides.RegisterGuide([[
 #displayname 54-60 Moonglade
 
 step
-    .goto Moonglade,56.21,30.64,0
+    .goto Moonglade,56.21,30.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rabine Saturna: from Mathrengyl Bearwalker in Darnassus
     *Umber, Archivist: from Layo Starstrike in Silithus
@@ -26693,11 +26750,11 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Burning Steppes
 
 step
-    .goto Burning Steppes,85.82,68.95,0
+    .goto Burning Steppes,85.82,68.95
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
-    .goto Burning Steppes,85.82,68.95,0
+    .goto Burning Steppes,85.82,68.95
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Return to Tinkee: from Felnok Steelspring in Winterspring
     *Red Bag Blues: from Nami in Winterspring
@@ -26845,7 +26902,7 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Mount Hyjal
 
 step
-    .goto 2482,54.31,63.95,0
+    .goto 2482,54.31,63.95
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -27090,8 +27147,9 @@ step
     .accept 96561 >>Accept Last Wishes
     .isQuestTurnedIn 96558
 step
-    .goto 2482,15.67,54.66,0
+    .goto 2482,15.67,54.66
     >>You already carry |cRXP_LOOT_Fishing Trip|r (Last Wishes)
+    *The arrow points to your next stop
     .complete 96561,1
     .isOnQuest 96561
 step
@@ -27234,8 +27292,9 @@ step
     .target Marn Euhorn
     .isQuestTurnedIn 93444
 step
-    .goto 2482,70.66,51.25,0
+    .goto 2482,70.66,51.25
     >>Get |cRXP_LOOT_Vacant Heart|r. Check the quest log for where (Power Wash)
+    *The arrow points to your next stop
     +Power Wash: part 1 done
     .isOnQuest 96301
 step
@@ -27277,8 +27336,9 @@ step
     .target Tiala Whitemane
     .isQuestTurnedIn 90647
 step
-    .goto 2482,68.85,50.60,0
+    .goto 2482,68.85,50.60
     >>Do what the quest log asks (Paying Back the Pact)
+    *The arrow points to your next stop
     +Paying Back the Pact: done
     .isOnQuest 92169
 step
@@ -27453,7 +27513,7 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Silithus
 
 step
-    .goto Silithus,49.20,34.18,0
+    .goto Silithus,49.20,34.18
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -27511,8 +27571,9 @@ step
     .accept 8306 >>Accept Into The Maw of Madness (level 58)
     .target Commander Mar'alith
 step
-    .goto Silithus,49.20,34.18,0
+    .goto Silithus,49.20,34.18
     >>Go to |cRXP_PICK_Mistress Natalia Mar'alith|r and do what the quest asks (Into The Maw of Madness)
+    *The arrow points to your next stop
     .complete 8306,1
     .target Mistress Natalia Mar'alith
 step
@@ -27559,8 +27620,9 @@ step
     .accept 8309 >>Accept Glyph Chasing (level 58)
     .target Rutgar Glyphshaper
 step
-    .goto Silithus,45.07,92.31,0
+    .goto Silithus,45.07,92.31
     >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
+    *The arrow points to your next stop
     .complete 8309,3
     .use 20453
 step
@@ -27676,7 +27738,7 @@ step
     .turnin 8318 >>Turn in Secret Communication
     .target Bor Wildmane
 step
-    .goto Silithus,48.62,37.87,0
+    .goto Silithus,48.62,37.87
     >>|cRXP_WARN_The next quests are for level 60 and up. If you're lower, do another zone of your level first|r
     .xp 60
 step
@@ -27718,11 +27780,11 @@ RXPGuides.RegisterGuide([[
 #displayname 56-60 Winterspring
 
 step
-    .goto Winterspring,31.27,45.16,0
+    .goto Winterspring,31.27,45.16
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
-    .goto Winterspring,31.27,45.16,0
+    .goto Winterspring,31.27,45.16
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Find Ranshalla: from Erelas Ambersky in Teldrassil
     *Mending Communications: from Sebelia in Mount Hyjal
@@ -28002,11 +28064,11 @@ RXPGuides.RegisterGuide([[
 #displayname 57-60 Azshara
 
 step
-    .goto Azshara,42.00,38.88,0
+    .goto Azshara,42.00,38.88
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
-    .goto Azshara,42.00,38.88,0
+    .goto Azshara,42.00,38.88
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Demon Hunter: level 57, from Fallen Hero of the Horde in Swamp of Sorrows
     +On my way
@@ -28161,11 +28223,11 @@ RXPGuides.RegisterGuide([[
 #displayname 57-60 Eastern Plaguelands
 
 step
-    .goto Eastern Plaguelands,71.63,50.09,0
+    .goto Eastern Plaguelands,71.63,50.09
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
-    .goto Eastern Plaguelands,71.63,50.09,0
+    .goto Eastern Plaguelands,71.63,50.09
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Eastern Plagues: level 57, from Flint Shadowmore in Western Plaguelands
     *Order Must Be Restored: level 57, from Highlord Bolvar Fordragon in Stormwind City
@@ -28305,8 +28367,9 @@ step
     .isQuestTurnedIn 5168
     .isQuestTurnedIn 5181
 step
-    .goto Eastern Plaguelands,71.70,50.04,0
+    .goto Eastern Plaguelands,71.70,50.04
     >>Get |cRXP_LOOT_Resonating Skull|r. Check the quest log for where. You need |cRXP_LOOT_Mystic Crystal|r for this, which the quest gives you (Marauders of Darrowshire)
+    *The arrow points to your next stop
     .complete 5206,1
     .use 13156
     .isOnQuest 5206
@@ -28460,11 +28523,11 @@ RXPGuides.RegisterGuide([[
 #displayname 57-60 Western Plaguelands
 
 step
-    .goto Western Plaguelands,42.66,83.77,0
+    .goto Western Plaguelands,42.66,83.77
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
-    .goto Western Plaguelands,42.66,83.77,0
+    .goto Western Plaguelands,42.66,83.77
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fire Plume Forged: from Krinkle Goodsteel in Tanaris
     *Of Love and Family: from Tirion Fordring in Eastern Plaguelands

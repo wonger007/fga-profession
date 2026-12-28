@@ -7,7 +7,7 @@
 #displayname Before Blackrock Spire (from level 50)
 
 step
-    .goto Tanaris,66.99,22.36,0
+    .goto Tanaris,66.99,22.36
     >>|cRXP_WARN_The quests for Blackrock Spire, and those before them, open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step

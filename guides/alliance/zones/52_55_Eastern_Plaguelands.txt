@@ -8,7 +8,7 @@
 #next 57-60 Eastern Plaguelands (A)
 
 step
-    .goto Eastern Plaguelands,69.93,53.72,0
+    .goto Eastern Plaguelands,69.93,53.72
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Lost Tablets of Mosh'aru: level 55, from Prospector Ironboot in Tanaris
     *Little Pamela: from Marlene Redpath in Western Plaguelands
@@ -73,8 +73,9 @@ step
     .accept 5149 >>Accept Pamela's Doll
     .target Pamela Redpath
 step
-    .goto Eastern Plaguelands,31.15,77.98,0
+    .goto Eastern Plaguelands,31.15,77.98
     >>Get |cRXP_LOOT_Pamela's Doll|r. Check the quest log for where (Pamela's Doll)
+    *The arrow points to your next stop
     .complete 5149,1
 step
     .goto Eastern Plaguelands,31.15,77.98
@@ -200,9 +201,10 @@ step
     .target Aurora Skycaller
     .isQuestTurnedIn 5246
 step
-    .goto Eastern Plaguelands,44.45,28.28,0
+    .goto Eastern Plaguelands,44.45,28.28
     >>Get |cRXP_LOOT_Crystal Restore|r. Check the quest log for where (Fragments of the Past)
     >>Bring |cRXP_LOOT_Enchanted Thorium Bar|r: from the auction house, a vendor or a profession (Fragments of the Past)
+    *The arrow points to your next stop
     .complete 5247,2
     .complete 5247,1
     .isOnQuest 5247
@@ -304,7 +306,7 @@ step
     .target Aurora Skycaller
     .isOnQuest 5247
 step
-    .goto Eastern Plaguelands,46.49,16.03,0
+    .goto Eastern Plaguelands,46.49,16.03
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -328,11 +330,12 @@ step
     .accept 6026 >>Accept That's Asking A Lot
     .target Smokey LaRue
 step
-    .goto Eastern Plaguelands,70.88,48.43,0
+    .goto Eastern Plaguelands,70.88,48.43
     >>Bring |cRXP_LOOT_Unstable Trigger|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring |cRXP_LOOT_Hi-Explosive Bomb|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring |cRXP_LOOT_Golden Rod|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring |cRXP_LOOT_Thorium Bar|r: from the auction house, a vendor or a profession (That's Asking A Lot)
+    *The arrow points to your next stop
     .complete 6026,4
     .complete 6026,3
     .complete 6026,2

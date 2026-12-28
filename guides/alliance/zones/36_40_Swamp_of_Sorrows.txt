@@ -8,11 +8,11 @@
 #next 42-50 Blasted Lands (A)
 
 step
-    .goto Swamp of Sorrows,26.74,59.83,0
+    .goto Swamp of Sorrows,26.74,59.83
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Swamp of Sorrows,26.74,59.83,0
+    .goto Swamp of Sorrows,26.74,59.83
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Mazen's Behest: level 38, from Acolyte Dellis in Stormwind City
     *In Search of The Temple: level 40, from Brohann Caskbelly in Stormwind City

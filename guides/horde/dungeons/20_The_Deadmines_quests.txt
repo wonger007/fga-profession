@@ -79,8 +79,9 @@ step << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
-    .goto Silverpine Forest,44.80,67.80,0
+    .goto Silverpine Forest,44.80,67.80
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
+    *The arrow points to your next stop
     .complete 95036,1
 step << Undead Paladin
     .goto Silverpine Forest,44.80,67.80

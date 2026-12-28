@@ -7,7 +7,7 @@
 #displayname Before The Hall of Thanes (from level 9)
 
 step
-    .goto Dun Morogh,77.36,61.31,0
+    .goto Dun Morogh,77.36,61.31
     >>|cRXP_WARN_The quests for The Hall of Thanes, and those before them, open between level 9 and 10. This guide picks them all up before you go in, so at level 10 one trip does the most|r
     +Start collecting the quests
 step

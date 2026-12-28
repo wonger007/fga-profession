@@ -8,11 +8,11 @@
 #next 32-35 Badlands (A)
 
 step
-    .goto Wetlands,10.90,59.64,0
+    .goto Wetlands,10.90,59.64
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Wetlands,10.90,59.64,0
+    .goto Wetlands,10.90,59.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Doomed Fleet: from Bishop Farthing in Stormwind City
     *The Missing Diplomat: from Elling Trias in Stormwind City
@@ -515,7 +515,7 @@ step
     .target Howin Kindfeather
     .isOnQuest 98230
 step
-    .goto Wetlands,49.36,42.13,0
+    .goto Wetlands,49.36,42.13
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step

@@ -7,7 +7,7 @@
 #displayname Before Zul'Farrak (from level 40)
 
 step
-    .goto The Hinterlands,23.00,57.71,0
+    .goto The Hinterlands,23.00,57.71
     >>|cRXP_WARN_The quests for Zul'Farrak, and those before them, open between level 40 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step

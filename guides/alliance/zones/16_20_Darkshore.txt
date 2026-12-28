@@ -8,11 +8,11 @@
 #next 17-20 Stonetalon Mountains (A)
 
 step
-    .goto Darkshore,43.55,76.29,0
+    .goto Darkshore,43.55,76.29
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Darkshore,43.55,76.29,0
+    .goto Darkshore,43.55,76.29
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Trouble In Darkshore?: from Chief Archaeologist Greywhisker in Darnassus
     *The Tower of Althalaxx: from Delgren the Purifier in Ashenvale
@@ -258,7 +258,7 @@ step
     .target Volcor
     .isOnQuest 993
 step
-    .goto Darkshore,45.01,85.30,0
+    .goto Darkshore,45.01,85.30
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
 step

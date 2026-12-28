@@ -7,7 +7,7 @@
 #displayname Blackmaw Hold (from level 47)
 
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_The quests for Blackmaw Hold, and those before them, open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
     +Start collecting the quests
 step
@@ -57,8 +57,9 @@ step
     .use 249698
     .accept 92070 >>Accept A Lost Memento
 step
-    .goto Azshara,41.31,20.10,0
+    .goto Azshara,41.31,20.10
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    *The arrow points to your next stop
     .complete 92070,1
 step
     .goto Azshara,41.31,20.10

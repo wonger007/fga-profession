@@ -48,8 +48,9 @@ step
     .mob Thicket Lurker
     .mob Thicket Hunter
 step
-    .goto Wetlands,51.48,59.30,0
+    .goto Wetlands,51.48,59.30
     >>You already carry |cRXP_LOOT_Titan Relic|r (Elder Knowledge)
+    *The arrow points to your next stop
     .complete 95664,1
 step
     .goto Wetlands,51.48,59.30

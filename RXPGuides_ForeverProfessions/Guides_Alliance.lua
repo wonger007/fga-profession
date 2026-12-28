@@ -1733,7 +1733,7 @@ RXPGuides.RegisterGuide([[
 -- Six quests in a row, all from things you click. Each starts where the one before ends, so the order is fixed.
 
 step
-    .goto Westfall,37.41,50.70,0
+    .goto Westfall,37.41,50.70
     >>|cRXP_WARN_You need level 14 for every quest of this chain|r
     *There is nothing to kill, but it crosses both continents, and Dustwallow Marsh and Arathi Highlands are for levels 20 to 45: stay on the roads
     .xp 14

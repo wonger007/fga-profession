@@ -8,11 +8,11 @@
 #next 26-35 The Barrens (H)
 
 step
-    .goto The Barrens,44.81,74.93,0
+    .goto The Barrens,44.81,74.93
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto The Barrens,44.81,74.93,0
+    .goto The Barrens,44.81,74.93
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
     +On my way

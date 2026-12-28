@@ -43,7 +43,7 @@ step
     .turnin 705 >>Turn in Pearl Diving
     .target Rigglefuzz
 step
-    .goto Badlands,25.95,44.87,0
+    .goto Badlands,25.95,44.87
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step
@@ -53,8 +53,9 @@ step
     .accept 713 >>Accept Coolant Heads Prevail
     .target Lotwil Veriatus
 step
-    .goto Badlands,25.95,44.87,0
+    .goto Badlands,25.95,44.87
     >>Bring |cRXP_LOOT_Frost Oil|r: from the auction house, a vendor or a profession (Coolant Heads Prevail)
+    *The arrow points to your next stop
     .complete 713,1
 step
     .goto Badlands,25.95,44.87
@@ -63,8 +64,9 @@ step
     .accept 714 >>Accept Gyro... What?
     .target Lotwil Veriatus
 step
-    .goto Badlands,25.95,44.87,0
+    .goto Badlands,25.95,44.87
     >>Bring |cRXP_LOOT_Gyrochronatom|r: from the auction house, a vendor or a profession (Gyro... What?)
+    *The arrow points to your next stop
     .complete 714,1
 step
     .goto Badlands,25.95,44.87
@@ -77,9 +79,10 @@ step
     .accept 715 >>Accept Liquid Stone
     .target Lucien Tosselwrench
 step
-    .goto Badlands,25.82,44.24,0
+    .goto Badlands,25.82,44.24
     >>Bring |cRXP_LOOT_Lesser Invisibility Potion|r: from the auction house, a vendor or a profession (Liquid Stone)
     >>Bring |cRXP_LOOT_Healing Potion|r: from the auction house, a vendor or a profession (Liquid Stone)
+    *The arrow points to your next stop
     .complete 715,2
     .complete 715,1
 step

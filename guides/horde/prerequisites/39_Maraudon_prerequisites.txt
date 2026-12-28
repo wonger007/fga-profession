@@ -7,7 +7,7 @@
 #displayname Before Maraudon (from level 39)
 
 step
-    .goto 2652,43.68,34.74,0
+    .goto 2652,43.68,34.74
     >>|cRXP_WARN_The quests for Maraudon, and those before them, open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step

@@ -8,11 +8,11 @@
 #next 32-35 Dustwallow Marsh (H)
 
 step
-    .goto The Barrens,45.10,57.68,0
+    .goto The Barrens,45.10,57.68
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto The Barrens,45.10,57.68,0
+    .goto The Barrens,45.10,57.68
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Regthar Deathgate: from Krusk in Hillsbrad Foothills
     *Parts of the Swarm: from Silithid Searcher in Thousand Needles
@@ -78,7 +78,7 @@ step
     .target Kadrak
     .isOnQuest 3514
 step
-    .goto The Barrens,45.34,28.41,0
+    .goto The Barrens,45.34,28.41
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step

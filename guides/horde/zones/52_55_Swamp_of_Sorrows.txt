@@ -8,11 +8,11 @@
 #next 56-60 Burning Steppes (H)
 
 step
-    .goto Swamp of Sorrows,25.98,31.40,0
+    .goto Swamp of Sorrows,25.98,31.40
     >>|cRXP_WARN_The quests in this guide are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
 step
-    .goto Swamp of Sorrows,25.98,31.40,0
+    .goto Swamp of Sorrows,25.98,31.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Abridged Notes on Draenethyst: from Azore Aldamort in Desolace
     +On my way
@@ -138,8 +138,9 @@ step
     *Only if you have done The Essence of Eranikus (3373)
     .isQuestTurnedIn 3373
 step
-    .goto Swamp of Sorrows,13.67,71.72,0
+    .goto Swamp of Sorrows,13.67,71.72
     >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
+    *The arrow points to your next stop
     .complete 3374,1
     .isOnQuest 3374
 step

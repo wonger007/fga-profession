@@ -8,7 +8,7 @@
 #next 17-20 Redridge Mountains (A)
 
 step
-    .goto Redridge Mountains,21.39,43.96,0
+    .goto Redridge Mountains,21.39,43.96
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Stormwind: from General Marcus Jonathan in Stormwind City
     *The Defias Brotherhood: from Gryan Stoutmantle in Westfall
@@ -135,7 +135,7 @@ step
     .turnin 116 >>Turn in Dry Times
     .target Barkeep Daniels
 step
-    .goto Redridge Mountains,17.59,43.84,0
+    .goto Redridge Mountains,17.59,43.84
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step

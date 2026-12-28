@@ -113,7 +113,7 @@ step
     .turnin 763 >>Turn in Rites of the Earthmother
     .target Baine Bloodhoof
 step
-    .goto Mulgore,46.67,63.38,0
+    .goto Mulgore,46.67,63.38
     >>|cRXP_WARN_The next quests are for level 3 and up. If you're lower, do another zone of your level first|r
     .xp 3
 step
@@ -255,7 +255,7 @@ step << Tauren
     .turnin 756 >>Turn in Thunderhorn Totem << Tauren
     .target Mull Thunderhorn
 step
-    .goto Mulgore,47.52,63.58,0
+    .goto Mulgore,47.52,63.58
     >>|cRXP_WARN_The next quests are for level 5 and up. If you're lower, do another zone of your level first|r
     .xp 5
 step << Tauren

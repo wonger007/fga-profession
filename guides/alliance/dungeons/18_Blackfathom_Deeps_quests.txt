@@ -7,7 +7,7 @@
 #displayname Blackfathom Deeps (from level 18)
 
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_The quests for Blackfathom Deeps, and those before them, open between level 18 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
     +Start collecting the quests
 step

@@ -15,7 +15,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before The Hall of Thanes (from level 9)
 
 step
-    .goto Dun Morogh,77.36,61.31,0
+    .goto Dun Morogh,77.36,61.31
     >>|cRXP_WARN_The quests for The Hall of Thanes, and those before them, open between level 9 and 10. This guide picks them all up before you go in, so at level 10 one trip does the most|r
     +Start collecting the quests
 step
@@ -63,7 +63,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before The Deadmines (from level 10)
 
 step
-    .goto Westfall,52.48,52.97,0
+    .goto Westfall,52.48,52.97
     >>|cRXP_WARN_The quests for The Deadmines, and those before them, open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
     *Bring Rough Dynamite for A Dynamite Plan
     +Start collecting the quests
@@ -147,8 +147,9 @@ step
     .accept 92749 >>Accept A Dynamite Plan
     .target Sprite Jumpsprocket
 step
-    .goto Stormwind City,61.88,30.56,0
+    .goto Stormwind City,61.88,30.56
     >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    *The arrow points to your next stop
     .complete 92749,1
 step
     .goto Stormwind City,61.88,30.56
@@ -353,7 +354,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Wailing Caverns (from level 13)
 
 step
-    .goto The Barrens,63.09,37.61,0
+    .goto The Barrens,63.09,37.61
     >>|cRXP_WARN_The quests for Wailing Caverns, and those before them, open between level 13 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
     +Start collecting the quests
 step
@@ -460,7 +461,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Blackfathom Deeps (from level 18)
 
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_The quests for Blackfathom Deeps, and those before them, open between level 18 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
     +Start collecting the quests
 step << Warlock
@@ -524,7 +525,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Gnomeregan (from level 20)
 
 step
-    .goto Stormwind City,51.05,48.39,0
+    .goto Stormwind City,51.05,48.39
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     +Start collecting the quests
 step
@@ -612,7 +613,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Razorfen Kraul (from level 20)
 
 step
-    .goto The Barrens,62.37,37.62,0
+    .goto The Barrens,62.37,37.62
     >>|cRXP_WARN_The quests for Razorfen Kraul, and those before them, open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
     +Start collecting the quests
 step << Warrior
@@ -706,7 +707,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before The Stockade (from level 21)
 
 step
-    .goto Wetlands,49.67,18.23,0
+    .goto Wetlands,49.67,18.23
     >>|cRXP_WARN_The quests for The Stockade, and those before them, open between level 21 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step
@@ -892,7 +893,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before City of Dalaran (from level 25)
 
 step
-    .goto Stormwind City,48.71,87.62,0
+    .goto Stormwind City,48.71,87.62
     >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     +Start collecting the quests
 step
@@ -944,7 +945,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Scarlet Monastery (from level 27)
 
 step
-    .goto Desolace,66.52,7.91,0
+    .goto Desolace,66.52,7.91
     >>|cRXP_WARN_The quests for Scarlet Monastery, and those before them, open between level 27 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step
@@ -1051,7 +1052,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Razorfen Downs (from level 28)
 
 step
-    .goto Stormwind City,50.31,45.47,0
+    .goto Stormwind City,50.31,45.47
     >>|cRXP_WARN_The quests for Razorfen Downs, and those before them, open between level 28 and 39. This guide picks them all up before you go in, so at level 39 one trip does the most|r
     +Start collecting the quests
 step
@@ -1109,7 +1110,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Uldaman (from level 30)
 
 step
-    .goto Badlands,53.03,33.94,0
+    .goto Badlands,53.03,33.94
     >>|cRXP_WARN_The quests for Uldaman, and those before them, open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Silver Bar for Lore for a Price
     +Start collecting the quests
@@ -1230,8 +1231,9 @@ step
     .accept 2199 >>Accept Lore for a Price (level 37)
     .target Talvash del Kissel
 step
-    .goto Ironforge,36.38,3.61,0
+    .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    *The arrow points to your next stop
     .complete 2199,1
 step
     .goto Ironforge,36.38,3.61
@@ -1356,7 +1358,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before The Drowned City (from level 32)
 
 step
-    .goto Stranglethorn Vale,26.95,77.21,0
+    .goto Stranglethorn Vale,26.95,77.21
     >>|cRXP_WARN_The quests for The Drowned City, and those before them, open between level 32 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     *Bring Jungle Remedy for Bad Medicine
     +Start collecting the quests
@@ -1373,8 +1375,9 @@ step
     .accept 204 >>Accept Bad Medicine
     .target Sergeant Yohwa
 step
-    .goto Stranglethorn Vale,44.10,9.54,0
+    .goto Stranglethorn Vale,44.10,9.54
     >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    *The arrow points to your next stop
     .complete 204,1
 step
     .goto Stranglethorn Vale,44.10,9.54
@@ -1461,7 +1464,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Krol'dok Stronghold (from level 37)
 
 step
-    .goto Alterac Mountains,17.80,65.95,0
+    .goto Alterac Mountains,17.80,65.95
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 37 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     +Start collecting the quests
 step
@@ -1574,7 +1577,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Maraudon (from level 39)
 
 step
-    .goto 2652,43.68,34.74,0
+    .goto 2652,43.68,34.74
     >>|cRXP_WARN_The quests for Maraudon, and those before them, open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step
@@ -1765,7 +1768,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Zul'Farrak (from level 39)
 
 step
-    .goto The Hinterlands,9.75,44.47,0
+    .goto The Hinterlands,9.75,44.47
     >>|cRXP_WARN_The quests for Zul'Farrak, and those before them, open between level 39 and 45. This guide picks them all up before you go in, so at level 45 one trip does the most|r
     +Start collecting the quests
 step
@@ -1910,7 +1913,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before The Temple of Atal'Hakkar (from level 42)
 
 step
-    .goto Stormwind City,69.45,40.40,0
+    .goto Stormwind City,69.45,40.40
     >>|cRXP_WARN_The quests for The Temple of Atal'Hakkar, and those before them, open between level 42 and 50. This guide picks them all up before you go in, so at level 50 one trip does the most|r
     +Start collecting the quests
 step
@@ -2323,7 +2326,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Alcaz Prison (from level 46)
 
 step
-    .goto Stormwind City,78.31,70.74,0
+    .goto Stormwind City,78.31,70.74
     >>|cRXP_WARN_The quests for Alcaz Prison, and those before them, open between level 46 and 48. This guide picks them all up before you go in, so at level 48 one trip does the most|r
     +Start collecting the quests
 step
@@ -2393,7 +2396,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Blackmaw Hold (from level 47)
 
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_The quests for Blackmaw Hold, and those before them, open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
     +Start collecting the quests
 step
@@ -2556,7 +2559,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Blackrock Depths (from level 48)
 
 step
-    .goto Ironforge,38.37,55.31,0
+    .goto Ironforge,38.37,55.31
     >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 48 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests
@@ -2868,7 +2871,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Blackrock Spire (from level 50)
 
 step
-    .goto Tanaris,66.99,22.36,0
+    .goto Tanaris,66.99,22.36
     >>|cRXP_WARN_The quests for Blackrock Spire, and those before them, open between level 50 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
@@ -3190,7 +3193,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Scholomance (from level 52)
 
 step
-    .goto Burning Steppes,65.24,24.00,0
+    .goto Burning Steppes,65.24,24.00
     >>|cRXP_WARN_The quests for Scholomance, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
@@ -3357,8 +3360,9 @@ step << Shaman
     .accept 97168 >>Accept Material Assistance (level 58) << Shaman
     .target Eldrun Stormbreaker
 step << Shaman
-    .goto Ironforge,24.73,8.16,0
+    .goto Ironforge,24.73,8.16
     >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    *The arrow points to your next stop
     .complete 97168,1
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,24.73,8.16
@@ -3426,10 +3430,11 @@ step << Dwarf Paladin/Human Paladin
     .accept 7642 >>Accept Collection of Goods (level 60) << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
 step << Dwarf Paladin/Human Paladin
-    .goto Eastern Plaguelands,26.52,10.36,0
+    .goto Eastern Plaguelands,26.52,10.36
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
     .complete 7642,4
     .complete 7642,3
     .complete 7642,2
@@ -3480,8 +3485,9 @@ step << Dwarf Paladin/Human Paladin
     .accept 7646 >>Accept The Divination Scryer (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Dwarf Paladin/Human Paladin
-    .goto Western Plaguelands,42.66,83.77,0
+    .goto Western Plaguelands,42.66,83.77
     >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (The Divination Scryer)
+    *The arrow points to your next stop
     .complete 7646,1
 step
     .goto Western Plaguelands,42.66,83.77
@@ -3562,7 +3568,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Stratholme (from level 52)
 
 step
-    .goto Stranglethorn Vale,28.52,75.86,0
+    .goto Stranglethorn Vale,28.52,75.86
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
@@ -3771,10 +3777,11 @@ step << Dwarf Paladin/Human Paladin
     .accept 7642 >>Accept Collection of Goods (level 60) << Human Paladin/Dwarf Paladin
     .target Grimand Elmore
 step << Dwarf Paladin/Human Paladin
-    .goto Arathi Highlands,29.30,64.90,0
+    .goto Arathi Highlands,29.30,64.90
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
     .complete 7642,4
     .complete 7642,3
     .complete 7642,2
@@ -3854,7 +3861,7 @@ RXPGuides.RegisterGuide([[
 #displayname Before Dire Maul (from level 54)
 
 step
-    .goto Moonglade,51.69,45.10,0
+    .goto Moonglade,51.69,45.10
     >>|cRXP_WARN_The quests for Dire Maul, and those before them, open between level 54 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     *Bring Bolt of Runecloth for The Gordok Ogre Suit
     *Bring Rugged Leather for The Gordok Ogre Suit
@@ -3911,14 +3918,16 @@ step << Warlock
     .accept 7627 >>Accept Wheel of the Black March (level 60) << Warlock
     .target Mor'zul Bloodbringer
 step << Warlock
-    .goto Burning Steppes,31.69,66.49,0
+    .goto Burning Steppes,31.69,66.49
     >>Bring |cRXP_LOOT_Dark Iron Ore|r: from the auction house, a vendor or a profession (Wheel of the Black March)
     >>Bring |cRXP_LOOT_Large Brilliant Shard|r: from the auction house, a vendor or a profession (Wheel of the Black March)
+    *The arrow points to your next stop
     .complete 7627,2
     .complete 7627,1
 step << Warlock
-    .goto Burning Steppes,31.69,66.49,0
+    .goto Burning Steppes,31.69,66.49
     >>Bring |cRXP_LOOT_Elixir of Shadow Power|r: from the auction house, a vendor or a profession (Bell of Dethmoora)
+    *The arrow points to your next stop
     .complete 7626,1
 step << Warlock
     .goto Burning Steppes,31.69,66.49
@@ -3970,8 +3979,9 @@ step << Warlock
     .accept 7630 >>Accept Arcanite (level 60) << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
-    .goto Burning Steppes,12.44,31.63,0
+    .goto Burning Steppes,12.44,31.63
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Arcanite)
+    *The arrow points to your next stop
     .complete 7630,1
 step << Warlock
     .goto Burning Steppes,12.44,31.63

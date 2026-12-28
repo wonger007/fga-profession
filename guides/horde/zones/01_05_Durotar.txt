@@ -83,7 +83,7 @@ step << Warlock
     .turnin 1499 >>Turn in Vile Familiars << Warlock
     .target Zureetha Fargaze
 step
-    .goto Durotar,42.85,69.15,0
+    .goto Durotar,42.85,69.15
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warrior
@@ -206,7 +206,7 @@ step
     .turnin 96821 >>Turn in Legging It
     .target Gar'Thok
 step
-    .goto Durotar,51.95,43.50,0
+    .goto Durotar,51.95,43.50
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step

@@ -8,7 +8,7 @@
 #next 51-55 Burning Steppes (H)
 
 step
-    .goto Burning Steppes,28.96,28.93,0
+    .goto Burning Steppes,28.96,28.93
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Dreadmaul Rock: from Thal'trak Proudtusk in Badlands
     +On my way
@@ -22,7 +22,7 @@ step
     *Stonewrought Design: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete 81953,1
 step
-    .goto Burning Steppes,28.96,28.93,0
+    .goto Burning Steppes,28.96,28.93
     >>|cRXP_WARN_The next quests are for level 49 and up. If you're lower, do another zone of your level first|r
     .xp 49
 step

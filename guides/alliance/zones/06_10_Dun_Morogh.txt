@@ -8,11 +8,11 @@
 #next 08-10 Loch Modan (A)
 
 step
-    .goto Dun Morogh,68.67,55.97,0
+    .goto Dun Morogh,68.67,55.97
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
-    .goto Dun Morogh,68.67,55.97,0
+    .goto Dun Morogh,68.67,55.97
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fishin' Time: level 9, from Gilbert Gray in Stormwind City
     +On my way
@@ -46,8 +46,9 @@ step
     .complete 432,1
     .mob Rockjaw Skullthumper
 step
-    .goto Dun Morogh,69.16,54.80,0
+    .goto Dun Morogh,69.16,54.80
     >>You already carry |cRXP_LOOT_Empty Powder Keg|r (Stolen Blasting Powder)
+    *The arrow points to your next stop
     .complete 95213,1
 step
     .goto Dun Morogh,69.16,54.80
@@ -219,7 +220,7 @@ step
     .turnin 95212 >>Turn in Never Saddle on Quality
     .target Rudra Amberstill
 step
-    .goto Dun Morogh,63.08,49.85,0
+    .goto Dun Morogh,63.08,49.85
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step

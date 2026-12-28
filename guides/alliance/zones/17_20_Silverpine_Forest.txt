@@ -26,7 +26,7 @@ step
     *The Dalaran Digest: keep it, you turn it in when you go to Garion Wendell in Stormwind City
     .complete 78127,1
 step
-    .goto Silverpine Forest,58.66,71.29,0
+    .goto Silverpine Forest,58.66,71.29
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -38,8 +38,9 @@ step
     .use 271343
     .accept 95884 >>Accept The Offering Stone
 step
-    .goto Silverpine Forest,58.12,69.77,0
+    .goto Silverpine Forest,58.12,69.77
     >>You already carry |cRXP_LOOT_Note Scrap|r (The Offering Stone)
+    *The arrow points to your next stop
     .complete 95884,1
 step
     .goto Silverpine Forest,58.12,69.77

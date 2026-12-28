@@ -7,7 +7,7 @@
 #displayname Before Krol'dok Stronghold (from level 37)
 
 step
-    .goto Alterac Mountains,17.80,65.95,0
+    .goto Alterac Mountains,17.80,65.95
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 37 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     +Start collecting the quests
 step

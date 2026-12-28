@@ -24,8 +24,9 @@ step
     .use 260347
     .accept 93644 >>Accept Tattered Journal
 step
-    .goto 2652,67.55,26.25,0
+    .goto 2652,67.55,26.25
     >>You already carry |cRXP_LOOT_Tattered Journal|r (Tattered Journal)
+    *The arrow points to your next stop
     .complete 93644,1
 step
     .goto 2652,67.55,26.25
@@ -35,8 +36,9 @@ step
     .use 259893
     .accept 93574 >>Accept Corpsefeeder's Carapace
 step
-    .goto 2652,73.62,23.07,0
+    .goto 2652,73.62,23.07
     >>You already carry |cRXP_LOOT_Corpsefeeder's Carapace|r (Corpsefeeder's Carapace)
+    *The arrow points to your next stop
     .complete 93574,1
 step
     .goto 2652,73.62,23.07
@@ -83,8 +85,9 @@ step
     .use 259461
     .accept 93568 >>Accept Partially Digested Collar
 step
-    .goto 2652,72.73,31.17,0
+    .goto 2652,72.73,31.17
     >>You already carry |cRXP_LOOT_Partially Digested Collar|r (Partially Digested Collar)
+    *The arrow points to your next stop
     .complete 93568,1
 step
     .goto 2652,72.73,31.17
@@ -100,8 +103,9 @@ step
     *Only if you have done Agamaggan's Blood (93604, done in The Barrens)
     .isQuestTurnedIn 93604
 step
-    .goto 2652,73.62,23.07,0
+    .goto 2652,73.62,23.07
     >>Get |cRXP_LOOT_Benevolent Bouquet|r. Check the quest log for where (Not on Squealing Terms)
+    *The arrow points to your next stop
     .complete 93606,1
     .isOnQuest 93606
 step
@@ -122,8 +126,9 @@ step
     .accept 93609 >>Accept Forlorn Necklace
     .isQuestTurnedIn 93606
 step
-    .goto 2652,43.68,34.74,0
+    .goto 2652,43.68,34.74
     >>You already carry |cRXP_LOOT_Forlorn Necklace|r (Forlorn Necklace)
+    *The arrow points to your next stop
     .complete 93609,1
     .isOnQuest 93609
 step

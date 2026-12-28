@@ -8,7 +8,7 @@
 #next 28-30 Desolace (H)
 
 step
-    .goto Stonetalon Mountains,45.94,60.42,0
+    .goto Stonetalon Mountains,45.94,60.42
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step

@@ -13,8 +13,9 @@ step
     .accept 97485 >>Accept Traditions of the Bluff
     .target Eylah Sunhorn
 step
-    .goto Thunder Bluff,53.02,87.84,0
+    .goto Thunder Bluff,53.02,87.84
     >>Get |cRXP_LOOT_Prepared Incense|r. Check the quest log for where (Traditions of the Bluff)
+    *The arrow points to your next stop
     +Traditions of the Bluff: part 1 done
 step
     .goto Thunder Bluff,53.02,87.84
@@ -27,7 +28,7 @@ step
     .turnin 97485 >>Turn in Traditions of the Bluff
     .target Eylah Sunhorn
 step
-    .goto Thunder Bluff,45.77,55.84,0
+    .goto Thunder Bluff,45.77,55.84
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step << Tauren

@@ -8,11 +8,11 @@
 #next 36-45 Stormwind City (A)
 
 step
-    .goto Stormwind City,40.14,85.31,0
+    .goto Stormwind City,40.14,85.31
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Stormwind City,40.14,85.31,0
+    .goto Stormwind City,40.14,85.31
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old History Book: from Flesh Eater in Duskwood
     *Seeking Wisdom: from Sven Yorgen in Duskwood
@@ -270,7 +270,7 @@ step
     .target Elling Trias
     .isOnQuest 1247
 step
-    .goto Stormwind City,66.03,74.10,0
+    .goto Stormwind City,66.03,74.10
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -318,7 +318,7 @@ step
     .target Angus Stern
     .isOnQuest 1271
 step
-    .goto Stormwind City,51.79,93.64,0
+    .goto Stormwind City,51.79,93.64
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step

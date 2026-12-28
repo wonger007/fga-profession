@@ -8,11 +8,11 @@
 #next 51-55 Winterspring (H)
 
 step
-    .goto Thunder Bluff,34.40,46.87,0
+    .goto Thunder Bluff,34.40,46.87
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
-    .goto Thunder Bluff,34.40,46.87,0
+    .goto Thunder Bluff,34.40,46.87
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Return to Thunder Bluff: from Uldum Pedestal in Tanaris
     +On my way
@@ -42,7 +42,7 @@ step
     .target Arch Druid Hamuul Runetotem
     .isOnQuest 3369
 step
-    .goto Thunder Bluff,78.62,28.56,0
+    .goto Thunder Bluff,78.62,28.56
     >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
@@ -97,8 +97,9 @@ step
     .target Bashana Runetotem
     .isQuestTurnedIn 3782
 step
-    .goto Thunder Bluff,71.06,34.19,0
+    .goto Thunder Bluff,71.06,34.19
     >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (Morrowgrain Research)
+    *The arrow points to your next stop
     .complete 3786,1
     .use 11020
     .isOnQuest 3786

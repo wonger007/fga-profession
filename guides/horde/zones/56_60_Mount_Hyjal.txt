@@ -7,7 +7,7 @@
 #displayname 56-60 Mount Hyjal
 
 step
-    .goto 2482,20.16,77.99,0
+    .goto 2482,20.16,77.99
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -81,8 +81,9 @@ step
     .accept 96561 >>Accept Last Wishes
     .isQuestTurnedIn 96558
 step
-    .goto 2482,32.12,60.75,0
+    .goto 2482,32.12,60.75
     >>You already carry |cRXP_LOOT_Fishing Trip|r (Last Wishes)
+    *The arrow points to your next stop
     .complete 96561,1
     .isOnQuest 96561
 step
@@ -323,8 +324,9 @@ step
     .target Tiala Whitemane
     .isQuestTurnedIn 90647
 step
-    .goto 2482,68.85,50.60,0
+    .goto 2482,68.85,50.60
     >>Do what the quest log asks (Paying Back the Pact)
+    *The arrow points to your next stop
     +Paying Back the Pact: done
     .isOnQuest 92169
 step
@@ -421,8 +423,9 @@ step
     .target Marn Euhorn
     .isQuestTurnedIn 93444
 step
-    .goto 2482,68.85,50.60,0
+    .goto 2482,68.85,50.60
     >>Get |cRXP_LOOT_Vacant Heart|r. Check the quest log for where (Power Wash)
+    *The arrow points to your next stop
     +Power Wash: part 1 done
     .isOnQuest 96301
 step

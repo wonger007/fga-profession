@@ -8,7 +8,7 @@
 #next 21-25 Hillsbrad Foothills (H)
 
 step
-    .goto Hillsbrad Foothills,20.79,47.40,0
+    .goto Hillsbrad Foothills,20.79,47.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Journey to Tarren Mill: from Apothecary Zamah in Thunder Bluff
     +On my way

@@ -8,11 +8,11 @@
 #next 41-50 Thousand Needles (A)
 
 step
-    .goto Thousand Needles,78.06,77.13,0
+    .goto Thousand Needles,78.06,77.13
     >>|cRXP_WARN_The quests in this guide are for level 38 and up. If you're lower, do another zone of your level first|r
     .xp 38
 step
-    .goto Thousand Needles,78.06,77.13,0
+    .goto Thousand Needles,78.06,77.13
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rumors for Kravel: from Krazek in Stranglethorn Vale
     *News for Fizzle: from Martek the Exiled in Badlands

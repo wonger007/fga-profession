@@ -132,8 +132,9 @@ step
     .accept 96376 >>Accept State Secrets
     .target Nazgrel
 step
-    .goto Orgrimmar,32.30,35.75,0
+    .goto Orgrimmar,32.30,35.75
     >>You already carry |cRXP_LOOT_Document Box|r (State Secrets)
+    *The arrow points to your next stop
     .complete 96376,1
 step
     .goto Orgrimmar,32.30,35.75

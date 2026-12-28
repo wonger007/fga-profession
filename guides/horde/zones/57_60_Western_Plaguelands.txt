@@ -7,11 +7,11 @@
 #displayname 57-60 Western Plaguelands
 
 step
-    .goto Western Plaguelands,70.22,73.71,0
+    .goto Western Plaguelands,70.22,73.71
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
-    .goto Western Plaguelands,70.22,73.71,0
+    .goto Western Plaguelands,70.22,73.71
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Last Barov: level 57, from Alexi Barov in Tirisfal Glades
     *Araj's Scarab: level 57, from Apothecary Dithers in Tirisfal Glades

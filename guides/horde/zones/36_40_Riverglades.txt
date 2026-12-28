@@ -8,7 +8,7 @@
 #next 41-45 Riverglades (H)
 
 step
-    .goto 2548,68.15,48.57,0
+    .goto 2548,68.15,48.57
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Armory of Sunnyglade: level 37, from Mirelle Tremayne in Undercity
     +On my way
@@ -120,8 +120,9 @@ step
     .accept 95951 >>Accept Fetch 'n' Fletch
     .target Tan'jani
 step
-    .goto 2548,58.13,45.32,0
+    .goto 2548,58.13,45.32
     >>Get |cRXP_LOOT_Makeshift Stickin' Spear|r. Check the quest log for where (Fetch 'n' Fletch)
+    *The arrow points to your next stop
     .complete 95951,1
 step
     .goto 2548,58.13,45.32
@@ -281,8 +282,9 @@ step
     .accept 95982 >>Accept Not My Circus
     .target Jasper Geartoggle
 step
-    .goto 2548,75.99,52.65,0
+    .goto 2548,75.99,52.65
     >>Bring |cRXP_LOOT_Briny Seafood Stew|r: from the auction house, a vendor or a profession (Not My Circus)
+    *The arrow points to your next stop
     .complete 95982,1
 step
     .goto 2548,75.99,52.65
@@ -300,7 +302,7 @@ step
     .turnin 93976 >>Turn in The Goblin Trader
     .target Friz Frazzlespark
 step
-    .goto 2548,77.10,52.90,0
+    .goto 2548,77.10,52.90
     >>|cRXP_WARN_The next quests are for level 38 and up. If you're lower, do another zone of your level first|r
     .xp 38
 step
@@ -350,9 +352,10 @@ step
     *Only if you have done Krol'dok Moulding (94973)
     .isQuestTurnedIn 94973
 step
-    .goto 2548,59.92,45.97,0
+    .goto 2548,59.92,45.97
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    *The arrow points to your next stop
     .complete 94974,2
     .complete 94974,1
     .isOnQuest 94974
@@ -730,8 +733,9 @@ step
     .accept 96026 >>Accept Step Two: More Rock
     .target Hamur
 step
-    .goto 2548,67.24,21.75,0
+    .goto 2548,67.24,21.75
     >>Bring |cRXP_LOOT_Heavy Weightstone|r: from the auction house, a vendor or a profession (Step Two: More Rock)
+    *The arrow points to your next stop
     .complete 96026,1
 step
     .goto 2548,67.24,21.75
@@ -779,8 +783,9 @@ step
     .use 271613
     .accept 95936 >>Accept Hail the Dragonslayer
 step
-    .goto 2548,30.09,73.29,0
+    .goto 2548,30.09,73.29
     >>You already carry |cRXP_LOOT_Head of Scaldaron|r (Hail the Dragonslayer)
+    *The arrow points to your next stop
     .complete 95936,1
 step
     .goto 2548,30.09,73.29

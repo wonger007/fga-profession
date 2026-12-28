@@ -8,11 +8,11 @@
 #next 47-50 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,27.78,77.07,0
+    .goto Stranglethorn Vale,27.78,77.07
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Stranglethorn Vale,27.78,77.07,0
+    .goto Stranglethorn Vale,27.78,77.07
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Back to Booty Bay: from Kravel Koalbeard in Thousand Needles
     +On my way
@@ -216,7 +216,7 @@ step
     .target "Sea Wolf" MacKinley
     .isOnQuest 613
 step
-    .goto Stranglethorn Vale,36.11,80.47,0
+    .goto Stranglethorn Vale,36.11,80.47
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step

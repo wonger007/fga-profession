@@ -7,7 +7,7 @@
 #displayname Before Shadowfang Keep (from level 15)
 
 step
-    .goto Undercity,53.74,54.46,0
+    .goto Undercity,53.74,54.46
     >>|cRXP_WARN_The quests for Shadowfang Keep, and those before them, open between level 15 and 19. This guide picks them all up before you go in, so at level 19 one trip does the most|r
     +Start collecting the quests
 step << Rogue

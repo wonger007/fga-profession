@@ -8,11 +8,11 @@
 #next 39-40 Feralas (A)
 
 step
-    .goto Desolace,66.52,7.91,0
+    .goto Desolace,66.52,7.91
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Desolace,66.52,7.91,0
+    .goto Desolace,66.52,7.91
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shadowshard Fragments: level 39, from Archmage Tervosh in Dustwallow Marsh
     *Reclaimers' Business in Desolace: from Roetten Stonehammer in Ironforge

@@ -8,7 +8,7 @@
 #next 41-45 Tanaris (H)
 
 step
-    .goto Tanaris,67.60,23.15,0
+    .goto Tanaris,67.60,23.15
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shipping and Handling: from Friz Frazzlespark in Riverglades
     *Safety First: from Razzeric in Thousand Needles
@@ -90,7 +90,7 @@ step
     *Consolation Prize: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
     .isQuestTurnedIn 95321
 step
-    .goto Tanaris,52.46,28.51,0
+    .goto Tanaris,52.46,28.51
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step

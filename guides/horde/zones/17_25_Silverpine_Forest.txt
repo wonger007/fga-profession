@@ -8,11 +8,11 @@
 #next 27-30 Hillsbrad Foothills (H)
 
 step
-    .goto Silverpine Forest,44.20,39.81,0
+    .goto Silverpine Forest,44.20,39.81
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Silverpine Forest,44.20,39.81,0
+    .goto Silverpine Forest,44.20,39.81
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Husband's Revenge: level 17, from Raleigh Andrean in Undercity
     +On my way
@@ -138,7 +138,7 @@ step
     .target Apothecary Renferrel
     *Journey to Hillsbrad Foothills: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
 step
-    .goto Silverpine Forest,43.42,40.86,0
+    .goto Silverpine Forest,43.42,40.86
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -182,8 +182,9 @@ step
     .use 271343
     .accept 95884 >>Accept The Offering Stone
 step
-    .goto Silverpine Forest,58.12,69.77,0
+    .goto Silverpine Forest,58.12,69.77
     >>You already carry |cRXP_LOOT_Note Scrap|r (The Offering Stone)
+    *The arrow points to your next stop
     .complete 95884,1
 step
     .goto Silverpine Forest,58.12,69.77

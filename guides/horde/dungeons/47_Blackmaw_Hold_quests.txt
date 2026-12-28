@@ -7,7 +7,7 @@
 #displayname Blackmaw Hold (from level 47)
 
 step
-    .goto Azshara,42.40,42.62,0
+    .goto Azshara,42.40,42.62
     >>|cRXP_WARN_The quests for Blackmaw Hold, and those before them, open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
     +Start collecting the quests
 step << Paladin
@@ -99,8 +99,9 @@ step
     .use 249698
     .accept 92070 >>Accept A Lost Memento
 step
-    .goto Azshara,35.80,26.50,0
+    .goto Azshara,35.80,26.50
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    *The arrow points to your next stop
     .complete 92070,1
 step
     .goto Azshara,35.80,26.50

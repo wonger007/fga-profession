@@ -64,8 +64,9 @@ step
     .accept 1218 >>Accept Soothing Spices
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,55.44,26.27,0
+    .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Soothing Spices|r: from the auction house, a vendor or a profession (Soothing Spices)
+    *The arrow points to your next stop
     .complete 1218,1
 step
     .goto Dustwallow Marsh,55.44,26.27
@@ -136,8 +137,9 @@ step
     .accept 1203 >>Accept Jarl Needs a Blade
     .target "Swamp Eye" Jarl
 step
-    .goto Dustwallow Marsh,55.44,26.27,0
+    .goto Dustwallow Marsh,55.44,26.27
     >>Bring |cRXP_LOOT_Moonsteel Broadsword|r: from the auction house, a vendor or a profession (Jarl Needs a Blade)
+    *The arrow points to your next stop
     .complete 1203,1
 step
     .goto Dustwallow Marsh,55.44,26.27

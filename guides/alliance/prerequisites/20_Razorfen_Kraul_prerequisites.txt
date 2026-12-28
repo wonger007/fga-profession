@@ -7,7 +7,7 @@
 #displayname Before Razorfen Kraul (from level 20)
 
 step
-    .goto The Barrens,62.37,37.62,0
+    .goto The Barrens,62.37,37.62
     >>|cRXP_WARN_The quests for Razorfen Kraul, and those before them, open between level 20 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
     +Start collecting the quests
 step << Warrior

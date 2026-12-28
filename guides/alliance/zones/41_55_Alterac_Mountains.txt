@@ -8,11 +8,11 @@
 #next 50-55 Western Plaguelands (A)
 
 step
-    .goto Alterac Mountains,35.58,54.42,0
+    .goto Alterac Mountains,35.58,54.42
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Alterac Mountains,35.58,54.42,0
+    .goto Alterac Mountains,35.58,54.42
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Star, the Hand and the Heart: level 41, from Gerrig Bonegrip in Ironforge
     +On my way
@@ -36,7 +36,7 @@ step
     .target Archmage Lan'dalock
     *The Witch Doctor's Head: done inside Zul'Farrak. Pick it up now, finish it with a group
 step
-    .goto Alterac Mountains,15.30,73.93,0
+    .goto Alterac Mountains,15.30,73.93
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
     .xp 50
 step

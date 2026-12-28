@@ -7,7 +7,7 @@
 #displayname 54-60 Moonglade
 
 step
-    .goto Moonglade,56.21,30.64,0
+    .goto Moonglade,56.21,30.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rabine Saturna: from Arch Druid Hamuul Runetotem in Thunder Bluff
     *Umber, Archivist: from Layo Starstrike in Silithus

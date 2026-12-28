@@ -8,11 +8,11 @@
 #next 36-40 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,38.04,3.01,0
+    .goto Stranglethorn Vale,38.04,3.01
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Stranglethorn Vale,38.04,3.01,0
+    .goto Stranglethorn Vale,38.04,3.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Goblin Sponsorship: from Gazlowe in The Barrens
     +On my way
@@ -30,8 +30,9 @@ step
     .target Sergeant Yohwa
     *Bad Medicine: needed for quests in The Drowned City
 step
-    .goto Stranglethorn Vale,37.74,3.30,0
+    .goto Stranglethorn Vale,37.74,3.30
     >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    *The arrow points to your next stop
     .complete 204,1
 step
     .goto Stranglethorn Vale,37.74,3.30
@@ -387,7 +388,7 @@ step
     .turnin 204 >>Turn in Bad Medicine
     .target Sergeant Yohwa
 step
-    .goto Stranglethorn Vale,38.02,3.33,0
+    .goto Stranglethorn Vale,38.02,3.33
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step

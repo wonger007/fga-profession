@@ -7,7 +7,7 @@
 #displayname Before Blackrock Depths (from level 47)
 
 step
-    .goto Mulgore,33.35,22.54,0
+    .goto Mulgore,33.35,22.54
     >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     *Bring Gromsblood for The Love Potion
     +Start collecting the quests

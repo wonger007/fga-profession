@@ -7,7 +7,7 @@
 #displayname Before The Stockade (from level 21)
 
 step
-    .goto Wetlands,49.67,18.23,0
+    .goto Wetlands,49.67,18.23
     >>|cRXP_WARN_The quests for The Stockade, and those before them, open between level 21 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step

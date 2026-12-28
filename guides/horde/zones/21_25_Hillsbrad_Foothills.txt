@@ -8,7 +8,7 @@
 #next 27-30 Hillsbrad Foothills (H)
 
 step
-    .goto Hillsbrad Foothills,62.33,20.45,0
+    .goto Hillsbrad Foothills,62.33,20.45
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -151,7 +151,7 @@ step
     .turnin 532 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
-    .goto Hillsbrad Foothills,62.33,20.45,0
+    .goto Hillsbrad Foothills,62.33,20.45
     >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
     .xp 25
 step

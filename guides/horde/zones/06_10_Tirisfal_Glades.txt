@@ -8,7 +8,7 @@
 #next 09-10 Silverpine Forest (H)
 
 step
-    .goto Tirisfal Glades,57.44,48.85,0
+    .goto Tirisfal Glades,57.44,48.85
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -298,7 +298,7 @@ step
     .turnin 355 >>Turn in Speak with Sevren
     .target Magistrate Sevren
 step
-    .goto Tirisfal Glades,61.26,50.84,0
+    .goto Tirisfal Glades,61.26,50.84
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
@@ -429,8 +429,9 @@ step
     .use 268812
     .accept 95328 >>Accept Whispering Horror Residue
 step
-    .goto Tirisfal Glades,9.38,61.99,0
+    .goto Tirisfal Glades,9.38,61.99
     >>You already carry |cRXP_LOOT_Whispering Horror Residue|r (Whispering Horror Residue)
+    *The arrow points to your next stop
     .complete 95328,1
 step
     .goto Tirisfal Glades,9.38,61.99

@@ -8,11 +8,11 @@
 #next 36-40 Tanaris (A)
 
 step
-    .goto Thousand Needles,31.30,28.10,0
+    .goto Thousand Needles,31.30,28.10
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Thousand Needles,31.30,28.10,0
+    .goto Thousand Needles,31.30,28.10
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Parts for Kravel: from Wharfmaster Dizzywig in The Barrens
     *Goblin Sponsorship: from Baron Revilgaz in Stranglethorn Vale

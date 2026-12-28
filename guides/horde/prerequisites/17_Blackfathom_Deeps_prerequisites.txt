@@ -7,7 +7,7 @@
 #displayname Before Blackfathom Deeps (from level 17)
 
 step
-    .goto Ashenvale,13.55,12.06,0
+    .goto Ashenvale,13.55,12.06
     >>|cRXP_WARN_The quests for Blackfathom Deeps, and those before them, open between level 17 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step << Warlock

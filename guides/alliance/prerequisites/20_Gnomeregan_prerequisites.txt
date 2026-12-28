@@ -7,7 +7,7 @@
 #displayname Before Gnomeregan (from level 20)
 
 step
-    .goto Stormwind City,51.05,48.39,0
+    .goto Stormwind City,51.05,48.39
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     +Start collecting the quests
 step

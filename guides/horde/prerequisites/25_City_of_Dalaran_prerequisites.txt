@@ -7,7 +7,7 @@
 #displayname Before City of Dalaran (from level 25)
 
 step
-    .goto Hillsbrad Foothills,62.63,20.65,0
+    .goto Hillsbrad Foothills,62.63,20.65
     >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
     +Start collecting the quests
 step

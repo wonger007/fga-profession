@@ -8,11 +8,11 @@
 #next 47-50 Un'Goro Crater (A)
 
 step
-    .goto Thousand Needles,77.79,77.27,0
+    .goto Thousand Needles,77.79,77.27
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Thousand Needles,77.79,77.27,0
+    .goto Thousand Needles,77.79,77.27
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Zanzil's Mixture and a Fool's Stout: from Crank Fizzlebub in Stranglethorn Vale
     *The Brassbolts Brothers: from Klockmort Spannerspan in Ironforge
@@ -58,8 +58,9 @@ step
     *Only if you have done An Orphan Looking For a Home (3841, starts in Feralas)
     .isQuestTurnedIn 3841
 step
-    .goto Thousand Needles,78.35,74.72,0
+    .goto Thousand Needles,78.35,74.72
     >>Bring |cRXP_LOOT_Elixir of Lesser Fortitude|r: from the auction house, a vendor or a profession (A Short Incubation)
+    *The arrow points to your next stop
     .complete 3842,1
     .isOnQuest 3842
 step

@@ -8,11 +8,11 @@
 #next 41-55 Alterac Mountains (A)
 
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Baron's Demise: level 37, from Magistrate Henry Maleb in Hillsbrad Foothills
     *Dark Council: level 37, from Magistrate Henry Maleb in Hillsbrad Foothills

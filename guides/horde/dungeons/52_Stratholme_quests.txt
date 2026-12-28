@@ -7,7 +7,7 @@
 #displayname Stratholme (from level 52)
 
 step
-    .goto Stranglethorn Vale,28.52,75.86,0
+    .goto Stranglethorn Vale,28.52,75.86
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
@@ -94,8 +94,9 @@ step
     .accept 6022 >>Accept To Kill With Purpose (level 54)
     .target Nathanos Blightcaller
 step
-    .goto Eastern Plaguelands,22.23,63.51,0
+    .goto Eastern Plaguelands,22.23,63.51
     >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where. You need |cRXP_LOOT_Mortar and Pestle|r for this, which the quest gives you (To Kill With Purpose)
+    *The arrow points to your next stop
     .complete 6022,1
     .use 15454
 step
@@ -248,10 +249,11 @@ step << Paladin
     .accept 97179 >>Accept Collection of Goods (level 60) << Paladin
     .target Ott
 step << Paladin
-    .goto Western Plaguelands,65.77,75.37,0
+    .goto Western Plaguelands,65.77,75.37
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
     .complete 97179,4
     .complete 97179,3
     .complete 97179,2

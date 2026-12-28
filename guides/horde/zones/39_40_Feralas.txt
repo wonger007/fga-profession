@@ -8,7 +8,7 @@
 #next 41-45 Feralas (H)
 
 step
-    .goto Feralas,74.91,42.46,0
+    .goto Feralas,74.91,42.46
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Threat in Feralas: from Belgrom Rockmaul in Orgrimmar
     +On my way

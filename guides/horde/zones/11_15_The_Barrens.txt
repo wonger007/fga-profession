@@ -8,11 +8,11 @@
 #next 16-20 The Barrens (H)
 
 step
-    .goto The Barrens,51.50,30.87,0
+    .goto The Barrens,51.50,30.87
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto The Barrens,51.50,30.87,0
+    .goto The Barrens,51.50,30.87
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Serpentbloom: level 15, from Apothecary Zamah in Thunder Bluff
     *Ak'Zeloth: from Neeru Fireblade in Orgrimmar
@@ -400,7 +400,7 @@ step
     .target Sergra Darkthorn
     .isOnQuest 881
 step
-    .goto The Barrens,52.23,31.01,0
+    .goto The Barrens,52.23,31.01
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step

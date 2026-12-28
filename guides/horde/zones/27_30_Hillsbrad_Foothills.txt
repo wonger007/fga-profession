@@ -8,7 +8,7 @@
 #next 31-35 Alterac Mountains (H)
 
 step
-    .goto Hillsbrad Foothills,43.36,68.20,0
+    .goto Hillsbrad Foothills,43.36,68.20
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -25,8 +25,9 @@ step
     *Only if you have done Elixir of Agony (513, in the 21-25 guide)
     .isQuestTurnedIn 513
 step
-    .goto Hillsbrad Foothills,43.36,68.20,0
+    .goto Hillsbrad Foothills,43.36,68.20
     >>Bring |cRXP_LOOT_Strong Troll's Blood Potion|r: from the auction house, a vendor or a profession (Elixir of Agony)
+    *The arrow points to your next stop
     .complete 515,1
     .isOnQuest 515
 step
@@ -133,7 +134,7 @@ step
     .turnin 524 >>Turn in Elixir of Agony
     .isOnQuest 524
 step
-    .goto Hillsbrad Foothills,63.88,19.66,0
+    .goto Hillsbrad Foothills,63.88,19.66
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step

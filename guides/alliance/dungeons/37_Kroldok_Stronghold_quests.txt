@@ -7,7 +7,7 @@
 #displayname Krol'dok Stronghold (from level 37)
 
 step
-    .goto Alterac Mountains,17.80,65.95,0
+    .goto Alterac Mountains,17.80,65.95
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 37 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Thick Leather for Key Ingredients
     *Bring Iron Bar for Key Ingredients
@@ -137,9 +137,10 @@ step
     .accept 94981 >>Accept Key Ingredients (level 38)
     .target Alphonse Dumas
 step
-    .goto 2548,64.46,82.03,0
+    .goto 2548,64.46,82.03
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    *The arrow points to your next stop
     .complete 94981,2
     .complete 94981,1
 step

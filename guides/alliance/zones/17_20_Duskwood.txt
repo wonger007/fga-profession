@@ -8,7 +8,7 @@
 #next 21-25 Duskwood (A)
 
 step
-    .goto Duskwood,75.34,48.75,0
+    .goto Duskwood,75.34,48.75
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Darkshire: from Magistrate Solomon in Redridge Mountains
     +On my way

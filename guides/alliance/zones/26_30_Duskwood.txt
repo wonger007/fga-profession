@@ -8,11 +8,11 @@
 #next 31-35 Swamp of Sorrows (A)
 
 step
-    .goto Duskwood,28.11,31.46,0
+    .goto Duskwood,28.11,31.46
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Duskwood,28.11,31.46,0
+    .goto Duskwood,28.11,31.46
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Noble Brew: level 27, from Zardeth of the Black Claw in Stormwind City
     *Armed and Ready: from Grimand Elmore in Stormwind City

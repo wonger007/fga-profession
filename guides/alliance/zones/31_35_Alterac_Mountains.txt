@@ -8,7 +8,7 @@
 #next 37-40 Alterac Mountains (A)
 
 step
-    .goto Alterac Mountains,12.30,56.30,0
+    .goto Alterac Mountains,12.30,56.30
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Syndicate Assassins: level 30, from Magistrate Henry Maleb in Hillsbrad Foothills
     *Crushridge Bounty: level 33, from Marshal Redpath in Hillsbrad Foothills
@@ -42,7 +42,7 @@ step
     .mob Syndicate Thief
     .isOnQuest 505
 step
-    .goto Alterac Mountains,58.32,67.92,0
+    .goto Alterac Mountains,58.32,67.92
     >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step

@@ -7,7 +7,7 @@
 #displayname Before Scarlet Monastery (from level 27)
 
 step
-    .goto Desolace,66.52,7.91,0
+    .goto Desolace,66.52,7.91
     >>|cRXP_WARN_The quests for Scarlet Monastery, and those before them, open between level 27 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step

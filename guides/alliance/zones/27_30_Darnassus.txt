@@ -8,11 +8,11 @@
 #next 30-35 Desolace (A)
 
 step
-    .goto Darnassus,61.77,39.18,0
+    .goto Darnassus,61.77,39.18
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Darnassus,61.77,39.18,0
+    .goto Darnassus,61.77,39.18
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Velinde Starsong: from Sentinel Melyria Frostshadow in Ashenvale
     +On my way
@@ -61,7 +61,7 @@ step
     *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
     *Klockmort's Essentials: a quest of Gnomeregan, done there or close by
 step
-    .goto Darnassus,38.69,15.84,0
+    .goto Darnassus,38.69,15.84
     >>|cRXP_WARN_The rest of this guide is for level 40 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step << NightElf

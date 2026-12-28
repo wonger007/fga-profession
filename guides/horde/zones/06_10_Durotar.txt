@@ -8,7 +8,7 @@
 #next 09-10 The Barrens (H)
 
 step
-    .goto Durotar,55.28,75.49,0
+    .goto Durotar,55.28,75.49
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -220,7 +220,7 @@ step
     .turnin 99052 >>Turn in Threat from Below
     .target Orgnil Soulscar
 step
-    .goto Durotar,52.24,43.15,0
+    .goto Durotar,52.24,43.15
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step

@@ -8,7 +8,7 @@
 #next 36-40 Arathi Highlands (H)
 
 step
-    .goto Alterac Mountains,16.30,89.31,0
+    .goto Alterac Mountains,16.30,89.31
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Key to the City: level 30, from Magus Wordeen Voidglare in Hillsbrad Foothills
     *Frostmaw: level 34, from Melor Stonehoof in Thunder Bluff

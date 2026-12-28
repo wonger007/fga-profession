@@ -8,7 +8,7 @@
 #next 51-60 Blasted Lands (A)
 
 step
-    .goto Blasted Lands,55.40,32.20,0
+    .goto Blasted Lands,55.40,32.20
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Thadius Grimshade: from Gryphon Master Talonaxe in The Hinterlands
     +On my way
@@ -61,7 +61,7 @@ step
     *Return to the Hinterlands: keep it, you turn it in when you go to Gryphon Master Talonaxe in The Hinterlands
     .isQuestTurnedIn 2992
 step
-    .goto Blasted Lands,63.51,17.01,0
+    .goto Blasted Lands,63.51,17.01
     >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step

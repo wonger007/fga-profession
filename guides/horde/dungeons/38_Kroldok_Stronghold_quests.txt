@@ -7,7 +7,7 @@
 #displayname Krol'dok Stronghold (from level 38)
 
 step
-    .goto 2548,59.39,45.63,0
+    .goto 2548,59.39,45.63
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Thick Leather for Key Ingredients
     *Bring Iron Bar for Key Ingredients
@@ -252,9 +252,10 @@ step
     .accept 94974 >>Accept Key Ingredients
     .target Kreza Darkthorn
 step
-    .goto 2548,59.92,45.97,0
+    .goto 2548,59.92,45.97
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    *The arrow points to your next stop
     .complete 94974,2
     .complete 94974,1
 step

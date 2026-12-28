@@ -8,7 +8,7 @@
 #next 57-60 Western Plaguelands (A)
 
 step
-    .goto Western Plaguelands,42.70,84.03,0
+    .goto Western Plaguelands,42.70,84.03
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Good Luck Charm: from Ol' Emma in Stormwind City
     *A Call to Arms: The Plaguelands!: from Crier Goodman in Stormwind City
@@ -50,8 +50,9 @@ step
     *Only if you have done Good Luck Charm (5050, starts in Stormwind City)
     .isQuestTurnedIn 5050
 step
-    .goto Western Plaguelands,38.40,54.05,0
+    .goto Western Plaguelands,38.40,54.05
     >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
+    *The arrow points to your next stop
     .complete 5051,1
     .isOnQuest 5051
 step
@@ -197,7 +198,7 @@ step
     .turnin 5223 >>Turn in Return to Chillwind Camp
     .target High Priestess MacDonnell
 step
-    .goto Western Plaguelands,42.97,84.50,0
+    .goto Western Plaguelands,42.97,84.50
     >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
     .xp 53
 step

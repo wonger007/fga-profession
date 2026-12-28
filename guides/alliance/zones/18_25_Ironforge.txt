@@ -8,11 +8,11 @@
 #next 27-30 Ironforge (A)
 
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_The quests in this guide are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
 step
-    .goto Ironforge,50.83,5.62,0
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old Colleague: from Gaxim Rustfizzle in Stonetalon Mountains
     +On my way
@@ -43,9 +43,10 @@ step
     *Only if you have done An Old Colleague (1072, starts in Stonetalon Mountains)
     .isQuestTurnedIn 1072
 step
-    .goto Ironforge,72.08,51.88,0
+    .goto Ironforge,72.08,51.88
     >>Bring |cRXP_LOOT_Elixir of Minor Fortitude|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
     >>Bring |cRXP_LOOT_Minor Mana Potion|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
+    *The arrow points to your next stop
     .complete 1073,2
     .complete 1073,1
     .isOnQuest 1073

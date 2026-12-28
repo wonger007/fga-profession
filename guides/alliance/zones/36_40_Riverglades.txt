@@ -98,8 +98,9 @@ step
     .use 266427
     .accept 94885 >>Accept Field Marshal's Log
 step
-    .goto 2548,47.70,47.30,0
+    .goto 2548,47.70,47.30
     >>You already carry |cRXP_LOOT_Field Marshal's Log|r (Field Marshal's Log)
+    *The arrow points to your next stop
     .complete 94885,1
 step
     .goto 2548,47.70,47.30
@@ -332,8 +333,9 @@ step
     .accept 95184 >>Accept The Sharpest of Blades
     .target Ember Bladewhisper
 step
-    .goto 2548,66.15,79.62,0
+    .goto 2548,66.15,79.62
     >>Bring |cRXP_LOOT_Solid Sharpening Stone|r: from the auction house, a vendor or a profession (The Sharpest of Blades)
+    *The arrow points to your next stop
     .complete 95184,1
 step
     .goto 2548,66.15,79.62
@@ -346,8 +348,9 @@ step
     .accept 96081 >>Accept Wound Dressings
     .target Brother Lowley
 step
-    .goto 2548,65.55,78.97,0
+    .goto 2548,65.55,78.97
     >>Bring |cRXP_LOOT_Mageweave Cloth|r: from the auction house, a vendor or a profession (Wound Dressings)
+    *The arrow points to your next stop
     .complete 96081,1
 step
     .goto 2548,65.55,78.97
@@ -666,9 +669,10 @@ step
     *Only if you have done Krol'dok Moulding (94980)
     .isQuestTurnedIn 94980
 step
-    .goto 2548,64.46,82.03,0
+    .goto 2548,64.46,82.03
     >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    *The arrow points to your next stop
     .complete 94981,2
     .complete 94981,1
     .isOnQuest 94981
@@ -751,8 +755,9 @@ step
     .accept 95982 >>Accept Not My Circus
     .target Jasper Geartoggle
 step
-    .goto 2548,75.99,52.65,0
+    .goto 2548,75.99,52.65
     >>Bring |cRXP_LOOT_Briny Seafood Stew|r: from the auction house, a vendor or a profession (Not My Circus)
+    *The arrow points to your next stop
     .complete 95982,1
 step
     .goto 2548,75.99,52.65
@@ -808,7 +813,7 @@ step
     .turnin 94999 >>Turn in Eyes for the Watchman
     .target Watcher Fredericks
 step
-    .goto 2548,31.48,73.20,0
+    .goto 2548,31.48,73.20
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step
@@ -819,8 +824,9 @@ step
     .use 271612
     .accept 95935 >>Accept Hail the Dragonslayer
 step
-    .goto 2548,39.57,74.67,0
+    .goto 2548,39.57,74.67
     >>You already carry |cRXP_LOOT_Head of Scaldaron|r (Hail the Dragonslayer)
+    *The arrow points to your next stop
     .complete 95935,1
 step
     .goto 2548,39.57,74.67

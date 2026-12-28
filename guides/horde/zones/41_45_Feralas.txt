@@ -8,11 +8,11 @@
 #next 47-50 Feralas (H)
 
 step
-    .goto Feralas,75.94,42.74,0
+    .goto Feralas,75.94,42.74
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Feralas,75.94,42.74,0
+    .goto Feralas,75.94,42.74
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Return to Witch Doctor Uzer'i: from Neeru Fireblade in Orgrimmar
     +On my way
@@ -253,7 +253,7 @@ step
     .turnin 2822 >>Turn in The Mark of Quality
     .target Jangdor Swiftstrider
 step
-    .goto Feralas,74.43,42.91,0
+    .goto Feralas,74.43,42.91
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step

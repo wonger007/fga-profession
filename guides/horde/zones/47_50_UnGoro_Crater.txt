@@ -8,7 +8,7 @@
 #next 51-55 Un'Goro Crater (H)
 
 step
-    .goto Un'Goro Crater,71.64,75.96,0
+    .goto Un'Goro Crater,71.64,75.96
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Un'Goro Soil: level 47, from Arch Druid Hamuul Runetotem in Thunder Bluff
     *Bone-Bladed Weapons: level 49, from Jes'rimon in Orgrimmar
@@ -39,10 +39,11 @@ step
     .turnin 3844 >>Turn in It's a Secret to Everybody
     .accept 3845 >>Accept It's a Secret to Everybody
 step
-    .goto Un'Goro Crater,49.46,48.48,0
+    .goto Un'Goro Crater,49.46,48.48
     >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Lion-headed Key|r is in it (It's a Secret to Everybody)
     >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Curled Map Parchment|r is in it (It's a Secret to Everybody)
     >>Open |cRXP_LOOT_A Small Pack|r, which the quest gives you: |cRXP_LOOT_Large Compass|r is in it (It's a Secret to Everybody)
+    *The arrow points to your next stop
     .complete 3845,3
     .complete 3845,2
     .complete 3845,1
@@ -178,8 +179,9 @@ step
     .accept 4244 >>Accept Chasing A-Me 01 (level 48)
     .target A-Me 01
 step
-    .goto Un'Goro Crater,67.66,16.76,0
+    .goto Un'Goro Crater,67.66,16.76
     >>Bring |cRXP_LOOT_Mithril Casing|r: from the auction house, a vendor or a profession (Chasing A-Me 01)
+    *The arrow points to your next stop
     .complete 4244,1
 step
     .goto Un'Goro Crater,67.66,16.76

@@ -31,8 +31,9 @@ step
     .use 268535
     .accept 95195 >>Accept Bloodied Insignia
 step
-    .goto Stormwind City,68.00,28.90,0
+    .goto Stormwind City,68.00,28.90
     >>You already carry |cRXP_LOOT_Bloodied Insignia|r (Bloodied Insignia)
+    *The arrow points to your next stop
     .complete 95195,1
 step
     .goto Stormwind City,68.00,28.90

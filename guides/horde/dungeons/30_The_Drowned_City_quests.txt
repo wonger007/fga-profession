@@ -7,7 +7,7 @@
 #displayname The Drowned City (from level 30)
 
 step
-    .goto Mulgore,32.50,20.66,0
+    .goto Mulgore,32.50,20.66
     >>|cRXP_WARN_The quests for The Drowned City, and those before them, open between level 30 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step

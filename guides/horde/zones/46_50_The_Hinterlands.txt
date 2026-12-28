@@ -8,11 +8,11 @@
 #next 50-55 Western Plaguelands (H)
 
 step
-    .goto The Hinterlands,80.33,81.54,0
+    .goto The Hinterlands,80.33,81.54
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto The Hinterlands,80.33,81.54,0
+    .goto The Hinterlands,80.33,81.54
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Ancient Egg: level 47, from Yeh'kinya in Tanaris
     *Summoning Shadra: level 52, from Master Gadrin in Durotar

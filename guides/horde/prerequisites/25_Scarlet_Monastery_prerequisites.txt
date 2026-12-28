@@ -7,7 +7,7 @@
 #displayname Before Scarlet Monastery (from level 25)
 
 step
-    .goto Undercity,56.25,92.20,0
+    .goto Undercity,56.25,92.20
     >>|cRXP_WARN_The quests for Scarlet Monastery, and those before them, open between level 25 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
     +Start collecting the quests
 step << Rogue

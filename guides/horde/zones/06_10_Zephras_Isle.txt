@@ -8,7 +8,7 @@
 #next 09-10 The Barrens (H)
 
 step
-    .goto 2521,43.38,45.81,0
+    .goto 2521,43.38,45.81
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -540,7 +540,7 @@ step
     .target Valennia Stormfist
     .isOnQuest 92640
 step
-    .goto 2521,66.14,76.67,0
+    .goto 2521,66.14,76.67
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step

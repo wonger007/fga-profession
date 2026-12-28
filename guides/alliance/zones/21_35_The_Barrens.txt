@@ -8,11 +8,11 @@
 #next 32-35 Dustwallow Marsh (A)
 
 step
-    .goto The Barrens,62.98,37.22,0
+    .goto The Barrens,62.98,37.22
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto The Barrens,62.98,37.22,0
+    .goto The Barrens,62.98,37.22
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
     *... and that note you found: from Burned-Out Remains in Westfall
@@ -66,7 +66,7 @@ step
     *Only if you have done ... and that note you found (79008, starts in Westfall)
     .isQuestTurnedIn 79008
 step
-    .goto The Barrens,49.01,94.94,0
+    .goto The Barrens,49.01,94.94
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -108,7 +108,7 @@ step
     *Only if you have done The Barrens Port (1039, starts in Darnassus)
     .isQuestTurnedIn 1039
 step
-    .goto The Barrens,63.35,38.45,0
+    .goto The Barrens,63.35,38.45
     >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
     .xp 33
 step

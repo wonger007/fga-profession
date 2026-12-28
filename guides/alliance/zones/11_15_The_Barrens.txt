@@ -114,7 +114,7 @@ step
     .turnin 902 >>Turn in Samophlange
     .target Sputtervalve
 step
-    .goto The Barrens,63.09,37.61,0
+    .goto The Barrens,63.09,37.61
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step

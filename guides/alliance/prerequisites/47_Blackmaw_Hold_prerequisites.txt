@@ -7,7 +7,7 @@
 #displayname Before Blackmaw Hold (from level 47)
 
 step
-    .goto Alterac Mountains,15.37,74.09,0
+    .goto Alterac Mountains,15.37,74.09
     >>|cRXP_WARN_The quests for Blackmaw Hold, and those before them, open between level 47 and 55. This guide picks them all up before you go in, so at level 55 one trip does the most|r
     +Start collecting the quests
 step

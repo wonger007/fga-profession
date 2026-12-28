@@ -8,11 +8,11 @@
 #next 17-25 Silverpine Forest (H)
 
 step
-    .goto Silverpine Forest,44.20,39.81,0
+    .goto Silverpine Forest,44.20,39.81
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto Silverpine Forest,44.20,39.81,0
+    .goto Silverpine Forest,44.20,39.81
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Thule Ravenclaw: from Bethor Iceshard in Undercity
     +On my way
@@ -234,7 +234,7 @@ step
     .target Apothecary Renferrel
     .isOnQuest 450
 step
-    .goto Silverpine Forest,42.80,40.86,0
+    .goto Silverpine Forest,42.80,40.86
     >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step

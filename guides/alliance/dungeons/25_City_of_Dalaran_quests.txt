@@ -7,7 +7,7 @@
 #displayname City of Dalaran (from level 25)
 
 step
-    .goto Stormwind City,48.71,87.62,0
+    .goto Stormwind City,48.71,87.62
     >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
     +Start collecting the quests
 step

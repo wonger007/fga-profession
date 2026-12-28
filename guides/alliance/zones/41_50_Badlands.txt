@@ -8,11 +8,11 @@
 #next 49-50 Burning Steppes (A)
 
 step
-    .goto Badlands,53.80,43.30,0
+    .goto Badlands,53.80,43.30
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Badlands,53.80,43.30,0
+    .goto Badlands,53.80,43.30
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Ambassador of Evil: level 41, from Historian Karnik in Ironforge
     +On my way

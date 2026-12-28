@@ -8,11 +8,11 @@
 #next 16-20 Loch Modan (A)
 
 step
-    .goto Loch Modan,23.54,76.40,0
+    .goto Loch Modan,23.54,76.40
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Loch Modan,23.54,76.40,0
+    .goto Loch Modan,23.54,76.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Powder to Ironband: from Prospector Stormpike in Ironforge
     *Find Bingles: from Gnoarn in Ironforge
@@ -132,8 +132,9 @@ step
     .use 278049
     .accept 86613 >>Accept Excavation Tools (level 13)
 step
-    .goto Loch Modan,83.47,65.46,0
+    .goto Loch Modan,83.47,65.46
     >>You already carry |cRXP_LOOT_Excavation Tools|r (Excavation Tools)
+    *The arrow points to your next stop
     .complete 86613,1
 step
     .goto Loch Modan,83.47,65.46

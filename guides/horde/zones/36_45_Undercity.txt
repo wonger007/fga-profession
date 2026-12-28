@@ -8,11 +8,11 @@
 #next 47-50 Undercity (H)
 
 step
-    .goto Undercity,50.14,67.97,0
+    .goto Undercity,50.14,67.97
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Undercity,50.14,67.97,0
+    .goto Undercity,50.14,67.97
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rin'ji's Secret: from Rin'ji's Secret in The Hinterlands
     +On my way
@@ -75,7 +75,7 @@ step
     .target Oran Snakewrithe
     .isOnQuest 95204
 step
-    .goto Undercity,73.06,32.85,0
+    .goto Undercity,73.06,32.85
     >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
     .xp 43
 step

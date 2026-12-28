@@ -8,7 +8,7 @@
 #next 56-60 Winterspring (H)
 
 step
-    .goto Winterspring,61.63,38.61,0
+    .goto Winterspring,61.63,38.61
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Felnok Steelspring: from Tinkee Steamboil in Burning Steppes
     *The New Springs: from Krakle in Un'Goro Crater
@@ -81,7 +81,7 @@ step
     .target Salfa
     .isOnQuest 8465
 step
-    .goto Winterspring,27.73,34.50,0
+    .goto Winterspring,27.73,34.50
     >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
     .xp 53
 step

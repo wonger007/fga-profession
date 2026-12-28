@@ -8,7 +8,7 @@
 #next 09-10 Westfall (A)
 
 step
-    .goto Elwynn Forest,24.57,78.23,0
+    .goto Elwynn Forest,24.57,78.23
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -218,8 +218,9 @@ step
     .accept 91738 >>Accept An Apple Treat (level 7)
     .target Sergeant De Vries
 step
-    .goto Elwynn Forest,24.08,73.20,0
+    .goto Elwynn Forest,24.08,73.20
     >>Get |cRXP_LOOT_Thunder Applejack|r. Check the quest log for where (An Apple Treat)
+    *The arrow points to your next stop
     .complete 91738,1
 step
     .goto Elwynn Forest,24.08,73.20
@@ -311,7 +312,7 @@ step
     .turnin 46 >>Turn in Bounty on Murlocs
     .target Guard Thomas
 step
-    .goto Elwynn Forest,83.38,84.46,0
+    .goto Elwynn Forest,83.38,84.46
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step

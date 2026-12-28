@@ -8,7 +8,7 @@
 #next 56-60 Burning Steppes (H)
 
 step
-    .goto Badlands,2.91,45.60,0
+    .goto Badlands,2.91,45.60
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
@@ -62,7 +62,7 @@ step
     .target Gorn
     .isOnQuest 793
 step
-    .goto Badlands,2.90,47.76,0
+    .goto Badlands,2.90,47.76
     >>|cRXP_WARN_The next quests are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step

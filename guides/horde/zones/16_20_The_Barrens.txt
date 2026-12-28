@@ -8,11 +8,11 @@
 #next 21-25 The Barrens (H)
 
 step
-    .goto The Barrens,45.34,28.41,0
+    .goto The Barrens,45.34,28.41
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto The Barrens,45.34,28.41,0
+    .goto The Barrens,45.34,28.41
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Kadrak: from Darn Talongrip in Stonetalon Mountains
     +On my way
@@ -362,7 +362,7 @@ step
     *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
     .isQuestTurnedIn 876
 step
-    .goto The Barrens,51.07,29.63,0
+    .goto The Barrens,51.07,29.63
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
 step

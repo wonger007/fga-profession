@@ -8,11 +8,11 @@
 #next 47-55 Badlands (H)
 
 step
-    .goto Badlands,15.70,74.40,0
+    .goto Badlands,15.70,74.40
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Badlands,15.70,74.40,0
+    .goto Badlands,15.70,74.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Necklace Recovery: level 38, from Dran Droffers in Orgrimmar
     *Reclaimed Treasures: level 40, from Patrick Garrett in Undercity
@@ -28,8 +28,9 @@ step
     .use 278744
     .accept 97821 >>Accept Mirage Mirror (level 37)
 step
-    .goto Badlands,2.42,46.06,0
+    .goto Badlands,2.42,46.06
     >>You already carry |cRXP_LOOT_Mirage Mirror|r (Mirage Mirror)
+    *The arrow points to your next stop
     .complete 97821,1
 step
     .goto Badlands,2.42,46.06
@@ -171,8 +172,9 @@ step
     .use 211269
     .accept 78823 >>Accept Terror of the Desert Skies
 step
-    .goto Badlands,4.11,79.91,0
+    .goto Badlands,4.11,79.91
     >>You already carry |cRXP_LOOT_Primitive Drawing|r (Terror of the Desert Skies)
+    *The arrow points to your next stop
     .complete 78823,1
 step
     .goto Badlands,4.11,79.91
@@ -235,8 +237,9 @@ step
     .target Lucien Tosselwrench
     .isQuestTurnedIn 712
 step
-    .goto Badlands,25.82,44.24,0
+    .goto Badlands,25.82,44.24
     >>Bring |cRXP_LOOT_Patterned Bronze Bracers|r: from the auction house, a vendor or a profession (Stone Is Better than Cloth)
+    *The arrow points to your next stop
     .complete 716,1
     .isOnQuest 716
 step
@@ -322,7 +325,7 @@ step
     .turnin 2202 >>Turn in Uldaman Reagent Run
     .target Jarkal Mossmeld
 step
-    .goto Badlands,2.42,46.06,0
+    .goto Badlands,2.42,46.06
     >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
     .xp 40
 step

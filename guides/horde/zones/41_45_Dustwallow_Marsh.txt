@@ -8,11 +8,11 @@
 #next 48-50 Dustwallow Marsh (H)
 
 step
-    .goto Dustwallow Marsh,37.15,33.09,0
+    .goto Dustwallow Marsh,37.15,33.09
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Dustwallow Marsh,37.15,33.09,0
+    .goto Dustwallow Marsh,37.15,33.09
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Deadmire: level 42, from Melor Stonehoof in Thunder Bluff
     +On my way

@@ -14,7 +14,7 @@ step
     .target Tom "Half-fish" Wilson
     *A Lack of Virtue: keep it, you turn it in when you go to Bart Tidewater in Wetlands
 step
-    .goto Hillsbrad Foothills,52.13,58.74,0
+    .goto Hillsbrad Foothills,52.13,58.74
     >>|cRXP_WARN_The next quests are for level 24 and up. If you're lower, do another zone of your level first|r
     .xp 24
 step

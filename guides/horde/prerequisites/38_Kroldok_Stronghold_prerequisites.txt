@@ -7,7 +7,7 @@
 #displayname Before Krol'dok Stronghold (from level 38)
 
 step
-    .goto 2548,59.39,45.63,0
+    .goto 2548,59.39,45.63
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     +Start collecting the quests
 step

@@ -8,11 +8,11 @@
 #next 21-25 The Barrens (H)
 
 step
-    .goto Thunder Bluff,78.62,28.56,0
+    .goto Thunder Bluff,78.62,28.56
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Thunder Bluff,78.62,28.56,0
+    .goto Thunder Bluff,78.62,28.56
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Elder Crone: from Seereth Stonebreak in The Barrens
     +On my way
@@ -92,7 +92,7 @@ step
     *Journey to Tarren Mill: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
     .isQuestTurnedIn 1064
 step
-    .goto Thunder Bluff,22.81,20.89,0
+    .goto Thunder Bluff,22.81,20.89
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step

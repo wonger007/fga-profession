@@ -8,7 +8,7 @@
 #next 42-50 Blasted Lands (A)
 
 step
-    .goto 2548,79.45,52.71,0
+    .goto 2548,79.45,52.71
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -80,8 +80,9 @@ step
     .use 266889
     .accept 94926 >>Accept Drop the Hammer
 step
-    .goto 2548,79.45,52.71,0
+    .goto 2548,79.45,52.71
     >>You already carry |cRXP_LOOT_Komuk's Warmaul|r (Drop the Hammer)
+    *The arrow points to your next stop
     .complete 94926,1
 step
     .goto 2548,79.45,52.71

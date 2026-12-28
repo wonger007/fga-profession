@@ -7,11 +7,11 @@
 #displayname 51-60 Blasted Lands
 
 step
-    .goto Blasted Lands,63.33,40.83,0
+    .goto Blasted Lands,63.33,40.83
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Blasted Lands,63.33,40.83,0
+    .goto Blasted Lands,63.33,40.83
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Stones That Bind Us: level 54, from Fallen Hero of the Horde in Swamp of Sorrows
     *Uniting the Shattered Amulet: level 57, from Fallen Hero of the Horde in Swamp of Sorrows
@@ -210,7 +210,7 @@ step
     .target Servant of Grol
     .isOnQuest 2681
 step
-    .goto Blasted Lands,42.57,13.01,0
+    .goto Blasted Lands,42.57,13.01
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step

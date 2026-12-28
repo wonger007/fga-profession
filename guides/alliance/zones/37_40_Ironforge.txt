@@ -8,11 +8,11 @@
 #next 41-45 Ironforge (A)
 
 step
-    .goto Ironforge,77.54,11.82,0
+    .goto Ironforge,77.54,11.82
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Ironforge,77.54,11.82,0
+    .goto Ironforge,77.54,11.82
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Myzrael's Allies: from Keystone in Arathi Highlands
     *Prospect of Faith: from Prospector Ryedol in Badlands
@@ -117,8 +117,9 @@ step
     *Only if you have done The Shattered Necklace (2198, starts in Badlands)
     .isQuestTurnedIn 2198
 step
-    .goto Ironforge,36.38,3.61,0
+    .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    *The arrow points to your next stop
     .complete 2199,1
     .isOnQuest 2199
 step

@@ -8,11 +8,11 @@
 #next 54-55 Silithus (H)
 
 step
-    .goto Un'Goro Crater,30.93,50.44,0
+    .goto Un'Goro Crater,30.93,50.44
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Un'Goro Crater,30.93,50.44,0
+    .goto Un'Goro Crater,30.93,50.44
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Aquementas: level 51, from Eridan Bluewind in Felwood
     *Volcanic Activity: level 52, from Liv Rizzlefix in The Barrens
@@ -32,8 +32,9 @@ step
     .use 280459
     .accept 87494 >>Accept Microcrystal Contamination
 step
-    .goto Un'Goro Crater,49.69,45.64,0
+    .goto Un'Goro Crater,49.69,45.64
     >>You already carry |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
+    *The arrow points to your next stop
     .complete 87494,1
 step
     .goto Un'Goro Crater,49.69,45.64
@@ -216,7 +217,7 @@ step
     .target Linken
     .isOnQuest 3962
 step
-    .goto Un'Goro Crater,43.89,7.24,0
+    .goto Un'Goro Crater,43.89,7.24
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step

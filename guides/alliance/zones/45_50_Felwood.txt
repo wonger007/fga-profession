@@ -8,7 +8,7 @@
 #next 51-55 Felwood (A)
 
 step
-    .goto Felwood,50.93,85.01,0
+    .goto Felwood,50.93,85.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Little Slime Goes a Long Way: level 49, from Laris Geardawdle in Ironforge
     +On my way
@@ -36,7 +36,7 @@ step
     .turnin 8460 >>Turn in Timbermaw Ally
     .target Grazle
 step
-    .goto Felwood,51.21,82.11,0
+    .goto Felwood,51.21,82.11
     >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step

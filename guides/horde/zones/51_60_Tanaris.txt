@@ -7,11 +7,11 @@
 #displayname 51-60 Tanaris
 
 step
-    .goto Tanaris,51.57,26.76,0
+    .goto Tanaris,51.57,26.76
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Tanaris,51.57,26.76,0
+    .goto Tanaris,51.57,26.76
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Mold Rhymes With...: from Apothecary Dithers in Tirisfal Glades
     +On my way
@@ -65,7 +65,7 @@ step
     .target Krinkle Goodsteel
     .isOnQuest 4450
 step
-    .goto Tanaris,51.46,28.81,0
+    .goto Tanaris,51.46,28.81
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step

@@ -1878,7 +1878,7 @@ class Writer:
         if at and node.level > self.g.high:  # a few quests above the guide's levels: they don't hold up who goes on
             self.above = node.level
             self.steps.append([
-                "step", f".goto {coords(at)},0",
+                "step", f".goto {coords(at)}",
                 f">>|cRXP_WARN_The rest of this guide is for level {node.level} and up. It's skipped if you're lower: come back for it then|r",
                 "+Go on",
             ])
@@ -1887,7 +1887,7 @@ class Writer:
             head = " << " + "/".join(sorted({t for ts in tags for t in ts})) if tags and all(tags) else ""
             self.steps.append([
                 "step" + head,
-                f".goto {coords(at)},0",
+                f".goto {coords(at)}",
                 f">>|cRXP_WARN_The next quests are for level {node.level} and up. If you're lower, do another zone of your level first|r",
                 f".xp {node.level}",
             ])
@@ -1976,7 +1976,7 @@ class Writer:
         lines = []
         at = first.at or self.next_spot(self.nodes.index(first))
         if at:
-            lines.append(f".goto {coords(at)}" + ("" if first.at else ",0"))
+            lines.append(f".goto {coords(at)}")
         if first.dungeon:
             lines.append(self.dungeon_line(first.dungeon, first.quest))
         elif first.at and not self.tags(first.quest) and first.quest not in self.g.outside:
@@ -2067,6 +2067,8 @@ class Writer:
         for q in dict.fromkeys(n.quest for n in group):
             if q in self.g.carry and self.last_part_of(q) in group:
                 extra.append(f"*{self.name(q)}: keep it, you turn it in when you go to {self.destination(q)}")
+        if at and not first.at:
+            lines.append("*The arrow points to your next stop")
         lines += dict.fromkeys(extra)
         for q, i in dict.fromkeys(done):
             lines.append(f".complete {q},{i}")
@@ -2444,7 +2446,7 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
             f"The quests for {DUNGEONS[guide.dungeon][0]}, and those before them, open between level {levels[0]} and {levels[-1]}. This guide "
             f"picks them all up before you go in, so at level {levels[-1]} one trip does the most"
         )
-    return ["step", f".goto {coords(first)},0", f">>|cRXP_WARN_{text}|r", *dict.fromkeys(bring), "+Start collecting the quests"]
+    return ["step", f".goto {coords(first)}", f">>|cRXP_WARN_{text}|r", *dict.fromkeys(bring), "+Start collecting the quests"]
 
 
 def first_spot(guide: Guide, order: list[int]):
@@ -2465,7 +2467,7 @@ def lead_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     if not rows or not first:
         return None
     return [
-        "step", f".goto {coords(first)},0",
+        "step", f".goto {coords(first)}",
         ">>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r",
         *rows[:15], "+On my way",
     ]
@@ -2480,7 +2482,7 @@ def level_step(guide: Guide, order: list[int]) -> list[str] | None:
     """A later part of a zone starts with what level it is for."""
     first = first_spot(guide, order)
     return first and [
-        "step", f".goto {coords(first)},0",
+        "step", f".goto {coords(first)}",
         f">>|cRXP_WARN_The quests in this guide are for level {guide.low} and up. If you're lower, do another zone of your level first|r",
         f".xp {guide.low}",
     ]

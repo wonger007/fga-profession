@@ -8,11 +8,11 @@
 #next 17-20 Duskwood (A)
 
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,30.01,86.02
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,30.01,86.02
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Oh Brother...: level 17, from Wilder Thistlenettle in Stormwind City
     *Devils in Westfall: level 18, from Collin Mauren in Stormwind City
@@ -99,7 +99,7 @@ step
     .turnin 152 >>Turn in The Coast Isn't Clear
     .target Captain Grayson
 step
-    .goto Westfall,41.51,66.73,0
+    .goto Westfall,41.51,66.73
     >>|cRXP_WARN_The rest of this guide is for level 25 and up. It's skipped if you're lower: come back for it then|r
     +Go on
 step

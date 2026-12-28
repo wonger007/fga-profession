@@ -8,7 +8,7 @@
 #next 41-45 Dustwallow Marsh (H)
 
 step
-    .goto Dustwallow Marsh,36.29,31.41,0
+    .goto Dustwallow Marsh,36.29,31.41
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step

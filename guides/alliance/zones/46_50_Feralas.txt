@@ -8,11 +8,11 @@
 #next 47-50 Un'Goro Crater (A)
 
 step
-    .goto Feralas,31.78,45.50,0
+    .goto Feralas,31.78,45.50
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Feralas,31.78,45.50,0
+    .goto Feralas,31.78,45.50
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Videre Elixir: level 49, from Donova Snowden in Winterspring
     *Return to Troyas: from Daryn Lightwind in Teldrassil
@@ -61,8 +61,9 @@ step
     .accept 2942 >>Accept The Morrow Stone
     .isQuestTurnedIn 2879
 step
-    .goto Feralas,38.22,10.30,0
+    .goto Feralas,38.22,10.30
     >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
+    *The arrow points to your next stop
     .complete 2942,1
     .isOnQuest 2942
 step
@@ -127,8 +128,9 @@ step
     *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
     .isQuestTurnedIn 3781
 step
-    .goto Feralas,32.45,43.79,0
+    .goto Feralas,32.45,43.79
     >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (The Mystery of Morrowgrain)
+    *The arrow points to your next stop
     .complete 3791,1
     .use 11020
     .isOnQuest 3791

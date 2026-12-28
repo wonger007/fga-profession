@@ -7,7 +7,7 @@
 #displayname Razorfen Downs (from level 28)
 
 step
-    .goto Stormwind City,50.31,45.47,0
+    .goto Stormwind City,50.31,45.47
     >>|cRXP_WARN_The quests for Razorfen Downs, and those before them, open between level 28 and 39. This guide picks them all up before you go in, so at level 39 one trip does the most|r
     +Start collecting the quests
 step

@@ -17,7 +17,7 @@ step
     *Conjurer's Codex: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete 81956,1
 step
-    .goto Blasted Lands,50.64,14.30,0
+    .goto Blasted Lands,50.64,14.30
     >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step

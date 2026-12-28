@@ -8,11 +8,11 @@
 #next 51-60 Tanaris (H)
 
 step
-    .goto Tanaris,53.82,29.07,0
+    .goto Tanaris,53.82,29.07
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Tanaris,53.82,29.07,0
+    .goto Tanaris,53.82,29.07
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Meet at the Grave: level 49, from Donova Snowden in Winterspring
     *Seeing What Happens: from Nara Wildmane in Thunder Bluff
@@ -216,7 +216,7 @@ step
     .turnin 2662 >>Turn in Noggenfogger Elixir
     .target Marin Noggenfogger
 step
-    .goto Tanaris,50.89,26.96,0
+    .goto Tanaris,50.89,26.96
     >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
     .xp 50
 step

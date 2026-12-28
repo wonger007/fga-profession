@@ -8,7 +8,7 @@
 #next 21-25 Wetlands (A)
 
 step
-    .goto Wetlands,50.05,18.17,0
+    .goto Wetlands,50.05,18.17
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Algaz Gauntlet: level 19, from Mountaineer Rockgar in Loch Modan
     *A Dark Threat Looms: from Chief Engineer Hinderweir VII in Loch Modan
@@ -98,7 +98,7 @@ step
     .turnin 484 >>Turn in Young Crocolisk Skins
     .target James Halloran
 step
-    .goto Wetlands,8.32,58.57,0
+    .goto Wetlands,8.32,58.57
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step

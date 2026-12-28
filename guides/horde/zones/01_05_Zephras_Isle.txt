@@ -42,7 +42,7 @@ step
     .turnin 92462 >>Turn in Infestation Investigation
     .target Elatrell Featherlight
 step
-    .goto 2521,43.44,24.79,0
+    .goto 2521,43.44,24.79
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
@@ -71,8 +71,9 @@ step << Skyborne
     .accept 92474 >>Accept Falling With Style << Skyborne
     .target Myriaal Mistwake
 step << Skyborne
-    .goto 2521,43.76,24.06,0
+    .goto 2521,43.76,24.06
     >>Do what the quest log asks (Falling With Style)
+    *The arrow points to your next stop
     .complete 92474,1
 step
     .goto 2521,43.76,24.06
@@ -165,7 +166,7 @@ step
     .turnin 92474 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
 step
-    .goto 2521,42.05,23.49,0
+    .goto 2521,42.05,23.49
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step

@@ -7,11 +7,11 @@
 #displayname 56-60 Winterspring
 
 step
-    .goto Winterspring,31.27,45.16,0
+    .goto Winterspring,31.27,45.16
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
-    .goto Winterspring,31.27,45.16,0
+    .goto Winterspring,31.27,45.16
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Find Ranshalla: from Erelas Ambersky in Teldrassil
     *Mending Communications: from Sebelia in Mount Hyjal

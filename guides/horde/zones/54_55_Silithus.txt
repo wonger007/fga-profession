@@ -8,7 +8,7 @@
 #next 56-60 Silithus (H)
 
 step
-    .goto Silithus,81.87,18.93,0
+    .goto Silithus,81.87,18.93
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Wasteland: from Rabine Saturna in Moonglade
     *Taking Back Silithus: from Cenarion Emissary Blackhoof in Orgrimmar

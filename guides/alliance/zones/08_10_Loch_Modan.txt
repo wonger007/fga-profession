@@ -44,8 +44,9 @@ step
     .accept 86667 >>Accept Snowbound (level 10)
     .target Grenhild Darktalon
 step
-    .goto Loch Modan,34.83,49.28,0
+    .goto Loch Modan,34.83,49.28
     >>Get |cRXP_LOOT_Jar of Snow|r. Check the quest log for where (Snowbound)
+    *The arrow points to your next stop
     .complete 86667,1
 step
     .goto Loch Modan,34.83,49.28

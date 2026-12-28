@@ -8,7 +8,7 @@
 #next 57-60 Western Plaguelands (H)
 
 step
-    .goto Western Plaguelands,53.73,64.66,0
+    .goto Western Plaguelands,53.73,64.66
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Scarlet Diversions: level 50, from High Executor Derrington in Tirisfal Glades
     *Target: Felstone Field: level 50, from Shadow Priestess Vandis in Tirisfal Glades
@@ -64,8 +64,9 @@ step
     *Only if you have done Good Luck Charm (5050, starts in Undercity)
     .isQuestTurnedIn 5050
 step
-    .goto Western Plaguelands,38.40,54.05,0
+    .goto Western Plaguelands,38.40,54.05
     >>Get |cRXP_LOOT_Good Luck Charm|r. Check the quest log for where (Two Halves Become One)
+    *The arrow points to your next stop
     .complete 5051,1
     .isOnQuest 5051
 step
@@ -195,7 +196,7 @@ step
     .target Shadow Priestess Vandis
     .isOnQuest 5234
 step
-    .goto Tirisfal Glades,83.04,71.91,0
+    .goto Tirisfal Glades,83.04,71.91
     >>|cRXP_WARN_The next quests are for level 53 and up. If you're lower, do another zone of your level first|r
     .xp 53
 step

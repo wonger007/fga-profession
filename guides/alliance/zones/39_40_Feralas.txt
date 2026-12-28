@@ -8,7 +8,7 @@
 #next 41-45 Feralas (A)
 
 step
-    .goto Feralas,89.42,45.99,0
+    .goto Feralas,89.42,45.99
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Lonebrow's Journal: from Henrig Lonebrow's Journal in Thousand Needles
     +On my way
@@ -33,7 +33,7 @@ step
     .target Falfindel Waywarder
     .isOnQuest 1059
 step
-    .goto Feralas,89.64,46.57,0
+    .goto Feralas,89.64,46.57
     >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -51,7 +51,7 @@ step
     *Only if you have done Lonebrow's Journal (1100, starts in Thousand Needles)
     .isQuestTurnedIn 1100
 step
-    .goto Feralas,76.61,47.97,0
+    .goto Feralas,76.61,47.97
     >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
     .xp 39
 step

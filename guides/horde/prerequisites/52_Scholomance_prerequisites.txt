@@ -7,7 +7,7 @@
 #displayname Before Scholomance (from level 52)
 
 step
-    .goto Tirisfal Glades,83.13,68.94,0
+    .goto Tirisfal Glades,83.13,68.94
     >>|cRXP_WARN_The quests for Scholomance, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
 step
@@ -118,8 +118,9 @@ step << Shaman
     .accept 7667 >>Accept Material Assistance (level 58) << Shaman
     .target Sagorne Creststrider
 step << Shaman
-    .goto Tanaris,51.46,28.81,0
+    .goto Tanaris,51.46,28.81
     >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    *The arrow points to your next stop
     .complete 7667,1
 step
     .goto Tanaris,51.46,28.81

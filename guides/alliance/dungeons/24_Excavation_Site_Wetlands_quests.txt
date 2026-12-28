@@ -125,8 +125,9 @@ step
     .mob Thicket Lurker
     .mob Thicket Hunter
 step
-    .goto Wetlands,38.81,52.39,0
+    .goto Wetlands,38.81,52.39
     >>You already carry |cRXP_LOOT_Titan Relic|r (Lost Relic Carry)
+    *The arrow points to your next stop
     .complete 95810,1
 step
     .goto Wetlands,38.81,52.39
@@ -135,8 +136,9 @@ step
     .accept 98824 >>Accept Prehistoric Prism
     .target Prospector Whelgar
 step
-    .goto Wetlands,8.55,55.74,0
+    .goto Wetlands,8.55,55.74
     >>You already carry |cRXP_LOOT_Titan Relic|r (Prehistoric Prism)
+    *The arrow points to your next stop
     .complete 98824,1
 step
     .goto Wetlands,8.55,55.74

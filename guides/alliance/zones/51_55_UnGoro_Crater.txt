@@ -8,11 +8,11 @@
 #next 54-55 Silithus (A)
 
 step
-    .goto Un'Goro Crater,41.92,2.70,0
+    .goto Un'Goro Crater,41.92,2.70
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Un'Goro Crater,41.92,2.70,0
+    .goto Un'Goro Crater,41.92,2.70
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Aquementas: level 51, from Eridan Bluewind in Felwood
     *A Little Slime Goes a Long Way: level 51, from Laris Geardawdle in Ironforge
@@ -68,8 +68,9 @@ step
     .use 280459
     .accept 87494 >>Accept Microcrystal Contamination
 step
-    .goto Un'Goro Crater,29.20,42.40,0
+    .goto Un'Goro Crater,29.20,42.40
     >>You already carry |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
+    *The arrow points to your next stop
     .complete 87494,1
 step
     .goto Un'Goro Crater,29.20,42.40
@@ -214,7 +215,7 @@ step
     .target Linken
     .isOnQuest 3962
 step
-    .goto Un'Goro Crater,43.89,7.24,0
+    .goto Un'Goro Crater,43.89,7.24
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step

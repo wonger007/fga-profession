@@ -8,7 +8,7 @@
 #next 17-20 Undercity (H)
 
 step
-    .goto Undercity,84.07,17.45,0
+    .goto Undercity,84.07,17.45
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Zinge's Delivery: from Apothecary Renferrel in Silverpine Forest
     *Rot Hide Origins: from Apothecary Renferrel in Silverpine Forest
@@ -33,7 +33,7 @@ step
     .target Gunther Arcanus
     .isOnQuest 366
 step
-    .goto Undercity,84.07,17.45,0
+    .goto Undercity,84.07,17.45
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step

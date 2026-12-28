@@ -8,7 +8,7 @@
 #next 09-10 The Barrens (H)
 
 step
-    .goto Mulgore,46.68,63.83,0
+    .goto Mulgore,46.68,63.83
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -186,7 +186,7 @@ step
     .accept 99082 >>Accept The High Chieftain
     .target Baine Bloodhoof
 step
-    .goto Mulgore,46.03,63.44,0
+    .goto Mulgore,46.03,63.44
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step

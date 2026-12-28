@@ -7,7 +7,7 @@
 #displayname Uldaman (from level 30)
 
 step
-    .goto Loch Modan,37.07,49.38,0
+    .goto Loch Modan,37.07,49.38
     >>|cRXP_WARN_The quests for Uldaman, and those before them, open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
     *Bring Silver Bar for Lore for a Price
     +Start collecting the quests
@@ -169,8 +169,9 @@ step
     .accept 2199 >>Accept Lore for a Price (level 37)
     .target Talvash del Kissel
 step
-    .goto Ironforge,36.38,3.61,0
+    .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    *The arrow points to your next stop
     .complete 2199,1
 step
     .goto Ironforge,36.38,3.61

@@ -8,7 +8,7 @@
 #next 36-40 Swamp of Sorrows (A)
 
 step
-    .goto Swamp of Sorrows,14.31,61.27,0
+    .goto Swamp of Sorrows,14.31,61.27
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Dream Dust in the Swamp: level 33, from Krazek in Stranglethorn Vale
     +On my way

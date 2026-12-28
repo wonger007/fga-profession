@@ -70,7 +70,7 @@ step
     .turnin 457 >>Turn in The Balance of Nature
     .target Conservator Ilthalaine
 step
-    .goto Teldrassil,60.90,41.96,0
+    .goto Teldrassil,60.90,41.96
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
@@ -204,7 +204,7 @@ step
     .turnin 2438 >>Turn in The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
 step
-    .goto Teldrassil,55.57,56.95,0
+    .goto Teldrassil,55.57,56.95
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step

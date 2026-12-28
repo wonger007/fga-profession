@@ -8,11 +8,11 @@
 #next 28-30 Stranglethorn Vale (H)
 
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,30.01,86.02
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Westfall,30.01,86.02,0
+    .goto Westfall,30.01,86.02
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *... and that note you found: from Burned-Out Remains in The Barrens
     +On my way

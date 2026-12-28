@@ -8,7 +8,7 @@
 #next 47-50 Un'Goro Crater (H)
 
 step
-    .goto 2548,33.47,37.93,0
+    .goto 2548,33.47,37.93
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
