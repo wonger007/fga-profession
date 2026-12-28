@@ -26,7 +26,7 @@ step
 step
     .goto Durotar,43.29,68.53
     >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Kaltunk|r
     .accept 4641 >>Accept Your Place in the World
     .target Kaltunk
@@ -1669,7 +1669,7 @@ step
 step
     .goto Durotar,55.28,75.49
     >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -21201,7 +21201,7 @@ step
 step
     .goto Western Plaguelands,53.73,64.66
     >>Start in: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Scarlet Diversions: level 50, from High Executor Derrington in Tirisfal Glades
     *Target: Felstone Field: level 50, from Shadow Priestess Vandis in Tirisfal Glades
@@ -21372,7 +21372,7 @@ step
 step
     .goto Western Plaguelands,42.97,83.55
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r
     .accept 5401 >>Accept Argent Dawn Commission
     .turnin 5401 >>Turn in Argent Dawn Commission
@@ -21434,7 +21434,7 @@ step
 step
     .goto Western Plaguelands,39.46,66.76
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .turnin -5941,1 >>Turn in Return to Chromie if you have it
     .accept 4971 >>Accept A Matter of Time
@@ -21442,7 +21442,7 @@ step
 step
     .goto Western Plaguelands,44.60,68.54
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
     *Skeletal Fragments: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
     .complete 964,1
@@ -21453,7 +21453,7 @@ step
 step
     .goto Western Plaguelands,48.26,65.77
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Kill |cRXP_ENEMY_Temporal Parasite|r. You need |cRXP_LOOT_Temporal Displacer|r for this, which the quest gives you (A Matter of Time)
     .complete 4971,1
     .use 12627
@@ -23493,7 +23493,7 @@ step
 step
     .goto Western Plaguelands,63.79,57.19
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Open |cRXP_PICK_Redpath's Shield|r. Loot |cRXP_LOOT_Redpath's Shield|r (Heroes of Darrowshire)
     .complete 5168,2
     .isOnQuest 5168
@@ -24857,21 +24857,21 @@ step << Undead
 step << Undead
     .goto Redridge Mountains,30.32,56.28
     >>Next stop: |cRXP_PICK_Redridge Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Flame Crest, Burning Steppes|r
     >>Tobin's spot on Lake Everstill visited (Wake Memories)
     .complete 93510,1
     .use 274795
 step << Undead
     .goto Redridge Mountains,30.44,56.98
     >>Next stop: |cRXP_PICK_Redridge Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Flame Crest, Burning Steppes|r
     >>Click |cRXP_PICK_Weathered Anchor|r
     .turnin 93510 >>Turn in Wake Memories << Undead
 step << Undead
     #label travel3
     .goto Redridge Mountains,30.46,56.97
     >>Next stop: |cRXP_PICK_Redridge Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Stonard, Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Flame Crest, Burning Steppes|r
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .accept 93551 >>Accept Praise << Undead
     .target Veteran of the Third War
@@ -27179,7 +27179,7 @@ step
 step
     .goto Western Plaguelands,39.46,66.76
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .turnin 5941 >>Turn in Return to Chromie
     .target Chromie
@@ -27187,7 +27187,7 @@ step
 step
     .goto Western Plaguelands,39.46,66.76
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .accept 5721 >>Accept The Battle of Darrowshire
     .target Chromie
@@ -27424,7 +27424,7 @@ step
 step
     .goto Western Plaguelands,70.22,73.71
     >>Start in: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step

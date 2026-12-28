@@ -837,6 +837,16 @@ class Travel(unittest.TestCase):
         self.assertEqual("Camp Taurajo, The Barrens", travel.flight_point("Horde", "The Barrens", 44, 62))
         self.assertEqual("Freewind Post, Thousand Needles", travel.flight_point("Horde", "The Barrens", 42.9, 90.2))
         self.assertEqual("Darkshire, Duskwood", travel.flight_point("Alliance", "Stranglethorn Vale", 38, 3))
+        for faction, zone, x, y, point in (  # by road, not over mountains or water
+            ("Horde", "Western Plaguelands", 70.22, 73.71, "Undercity"), ("Horde", "Durotar", 43.29, 68.53, "Orgrimmar"),
+            ("Horde", "Redridge Mountains", 25.5, 59.41, "Flame Crest, Burning Steppes"),
+            ("Alliance", "The Barrens", 42.9, 90.2, "Theramore, Dustwallow Marsh"), ("Alliance", "The Barrens", 62, 38, "Ratchet, The Barrens"),
+            ("Alliance", "Alterac Mountains", 86.02, 78.88, "Aerie Peak, The Hinterlands"),  # Ravenholdt, from Hillsbrad
+            ("Alliance", "Badlands", 15, 65, "Thorium Point, Searing Gorge"),  # the road south of Kargath
+            ("Alliance", "Duskwood", 16.6, 28.5, "Sentinel Hill, Westfall"),
+            ("Alliance", "Eastern Plaguelands", 5.16, 35.57, "Chillwind Camp, Western Plaguelands"),
+        ):
+            self.assertEqual(point, travel.flight_point(faction, zone, x, y), (faction, zone))
 
     def test_knows_a_flight_point_for_every_zone_on_the_guides_way(self):
         for faction in ("Horde", "Alliance"):

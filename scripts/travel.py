@@ -207,15 +207,15 @@ FLIGHT_POINTS = {
 FLY_TO = {
     "Horde": {
         "Alterac Mountains": ("Tarren Mill",), "Blasted Lands": ("Stonard",), "Darkshore": ("Zoram'gar Outpost",), "Deadwind Pass": ("Stonard",),
-        "Dun Morogh": ("Kargath",), "Durotar": ("Orgrimmar", "Ratchet"), "Duskwood": ("Grom'gol", "Stonard"),
+        "Dun Morogh": ("Kargath",), "Durotar": ("Orgrimmar",), "Duskwood": ("Grom'gol", "Stonard"),
         "Elwynn Forest": ("Flame Crest", "Grom'gol"), "Ironforge": ("Kargath",), "Loch Modan": ("Kargath",), "Mulgore": ("Thunder Bluff",),
-        "Redridge Mountains": ("Flame Crest", "Stonard"), "Stormwind City": ("Flame Crest", "Grom'gol"), "Tirisfal Glades": ("Undercity",),
-        "Western Plaguelands": ("Undercity", "Tarren Mill", "Light's Hope Chapel"), "Westfall": ("Grom'gol",), "Wetlands": ("Hammerfall",),
+        "Redridge Mountains": ("Flame Crest",), "Stormwind City": ("Flame Crest", "Grom'gol"), "Tirisfal Glades": ("Undercity",),
+        "Western Plaguelands": ("Undercity", "Light's Hope Chapel"), "Westfall": ("Grom'gol",), "Wetlands": ("Hammerfall",),
     },
     "Alliance": {
-        "Alterac Mountains": ("Southshore", "Chillwind Camp"), "Badlands": ("Thelsamar", "Thorium Point"), "Darnassus": ("Rut'theran Village",),
+        "Alterac Mountains": ("Southshore", "Chillwind Camp", "Aerie Peak"), "Badlands": ("Thelsamar", "Thorium Point"), "Darnassus": ("Rut'theran Village",),
         "Deadwind Pass": ("Darkshire",), "Dun Morogh": ("Ironforge", "Thelsamar"), "Durotar": ("Ratchet",),
-        "Elwynn Forest": ("Stormwind City", "Lakeshire"), "Mulgore": ("Ratchet",), "Orgrimmar": ("Ratchet",), "Silverpine Forest": ("Southshore",),
+        "Elwynn Forest": ("Stormwind City", "Lakeshire"), "Mulgore": ("Ratchet",), "Orgrimmar": ("Talrendis Point",), "Silverpine Forest": ("Southshore",),
         "Swamp of Sorrows": ("Nethergarde Keep", "Darkshire"), "Thousand Needles": ("Thalanaar", "Gadgetzan"), "Thunder Bluff": ("Ratchet",),
         "Tirisfal Glades": ("Chillwind Camp",), "Undercity": ("Chillwind Camp",),
     },
@@ -223,7 +223,9 @@ FLY_TO = {
 ALSO_NEAR = {
     "Horde": {"The Barrens": ("Freewind Post",), "Thousand Needles": ("Gadgetzan",)},
     "Alliance": {
-        "Felwood": ("Astranaar",), "Stonetalon Mountains": ("Astranaar",), "Stranglethorn Vale": ("Darkshire",), "Winterspring": ("Talonbranch Glade",),
+        "Duskwood": ("Sentinel Hill",), "Eastern Plaguelands": ("Chillwind Camp",), "Felwood": ("Astranaar",),
+        "Stonetalon Mountains": ("Astranaar",), "Stranglethorn Vale": ("Darkshire",), "The Barrens": ("Theramore",),
+        "Winterspring": ("Talonbranch Glade",),
     },
 }
 AREA_OF = {zone[1]: area for area, zone in ZONES.items()}

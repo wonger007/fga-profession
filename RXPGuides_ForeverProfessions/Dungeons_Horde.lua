@@ -3366,7 +3366,7 @@ step
 step
     .goto Durotar,55.95,74.72
     >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
     .turnin 2935 >>Turn in Consult Master Gadrin
     .accept 2936 >>Accept The Spider God
@@ -3487,7 +3487,7 @@ step
 step
     .goto Durotar,55.95,74.72
     >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
     .turnin 2936 >>Turn in The Spider God
     .target Master Gadrin
@@ -3964,7 +3964,7 @@ step << Shaman
 step << Shaman
     .goto Western Plaguelands,63.73,49.75
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Kill |cRXP_ENEMY_Plague Lurker|r. Loot |cRXP_LOOT_Bloodshot Spider Eye|r (Spirit Totem)
     >>Kill |cRXP_ENEMY_Diseased Grizzly|r. Loot |cRXP_LOOT_Thick Black Claw|r (Spirit Totem)
     .complete 8412,1
@@ -5996,7 +5996,7 @@ step
 step
     .goto Western Plaguelands,39.37,66.78
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
     .turnin 5162 >>Turn in Wrath of the Blue Flight
     .accept 5164 >>Accept Catalogue of the Wayward (level 57)
@@ -6098,7 +6098,7 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_Skin of Shadow|r. Loot |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
     .complete 5167,4
@@ -6121,7 +6121,7 @@ step
 step
     .goto Western Plaguelands,50.79,77.85
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .turnin 6569 >>Turn in Oculus Illusions
     .accept 6570 >>Accept Emberstrife (level 55)
@@ -6355,7 +6355,7 @@ step
 step
     .goto Western Plaguelands,42.33,66.24
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
     .complete 5098,2
     .use 12815
@@ -6616,7 +6616,7 @@ step
 step
     .goto Western Plaguelands,45.27,69.21
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
     .complete 5804,1
 step << Shaman
@@ -6687,7 +6687,7 @@ step << Warlock
 step
     .goto Western Plaguelands,70.22,73.71
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher (level 55)
     .target Eva Sarkhoff
@@ -6786,7 +6786,7 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
     .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
@@ -6820,7 +6820,7 @@ step
 step
     .goto Western Plaguelands,70.57,74.11
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin 5465 >>Turn in Soulbound Keepsake
     .accept 5466 >>Accept The Lich, Ras Frostwhisper (level 57)
@@ -6960,7 +6960,7 @@ step << Paladin
 step
     .goto Western Plaguelands,70.22,73.71
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher (level 55)
     .target Eva Sarkhoff
@@ -7189,7 +7189,7 @@ step << Paladin
 step << Paladin
     .goto Western Plaguelands,65.77,75.37
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
@@ -7200,7 +7200,7 @@ step << Paladin
 step
     .goto Western Plaguelands,65.77,75.37
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
     .turnin 5846 >>Turn in Of Love and Family
     .accept 5848 >>Accept Of Love and Family
@@ -7689,7 +7689,7 @@ step << Warlock
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
     .complete 7629,1

@@ -1782,7 +1782,7 @@ step
 step
     .goto Durotar,44.0,62.0
     >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Skin Mottled Boars in the Valley of Trials, Durotar (or any starting zone beasts — in Forever, starting-area mobs give skillups all the way to 75)
     .mob Mottled Boar
     .skill skinning,75 >>Level Skinning to 75
@@ -2034,7 +2034,7 @@ step
 step
     .goto Durotar,53.2,81.6
     >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Lau'Tiki|r on the coast south of Sen'jin Village
     .maxskill fishing,75 >>Learn Apprentice Fishing from Lau'Tiki
     .target Lau'Tiki
@@ -2042,7 +2042,7 @@ step
 step
     .goto Durotar,56.1,73.4
     >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Zansoa|r in Sen'jin Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2056,7 +2056,7 @@ step
 step
     .goto Durotar,53.2,81.6
     >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish on the coast next to |cRXP_FRIENDLY_Lau'Tiki|r until Fishing reaches 75
     *You will catch about 70 Raw Slitherskin Mackerel — keep all fish for Cooking
     .use 6529

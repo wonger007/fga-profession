@@ -10808,7 +10808,7 @@ step
 step
     .goto Duskwood,28.11,31.46
     >>Start in: |cRXP_PICK_Duskwood|r
-    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
+    >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -14858,7 +14858,7 @@ step
 step
     .goto Duskwood,17.73,29.08
     >>Start in: |cRXP_PICK_Duskwood|r
-    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
+    >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
     >>|cRXP_WARN_The quests in this guide are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
 step
@@ -26575,7 +26575,7 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5544 >>Accept Carrion Grubbage
     .accept 5542 >>Accept Demon Dogs
@@ -30342,7 +30342,7 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .turnin -5848,1 >>Turn in Of Love and Family if you have it
     .target Tirion Fordring
@@ -30350,7 +30350,7 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5861 >>Accept Find Myranda
     .target Tirion Fordring
@@ -30360,7 +30360,7 @@ step
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Egan|r
     .turnin 5281 >>Turn in The Restless Souls
     .accept 5282 >>Accept The Restless Souls

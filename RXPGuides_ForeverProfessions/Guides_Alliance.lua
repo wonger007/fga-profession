@@ -113,7 +113,7 @@ step
     +Book 3/40: Bewitchments and Glamours
 step
     .goto Duskwood,16.6,28.5
-    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
+    >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
     >>Loot |cRXP_LOOT_Crimes Against Anatomy|r (Spellbook) inside Raven Hill Crypt, Duskwood — take the westernmost crypt entrance and follow the stairs all the way down
     +Book 4/40: Crimes Against Anatomy
 step
@@ -257,7 +257,7 @@ step
     +Book 30/40: Everyday Etiquette
 step
     .goto Orgrimmar,38.7,78.4
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Talrendis Point, Azshara|r
     >>Loot |cRXP_LOOT_The Lessons of Ta'zo|r (207972) in Orgrimmar (hostile Horde city — stealth/corpse-run or skip if you already have enough books)
     +Book 31/40: The Lessons of Ta'zo
 step
@@ -2312,7 +2312,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,46.36,73.90
-    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Travel to The Barrens. Click the |cRXP_PICK_Burned-Out Remains|r at the burned tower south of Camp Taurajo, or the plank beside them
     *Way there: boat from Menethil Harbor (Wetlands) to Theramore, then the road west through Dustwallow Marsh
     *Keep away from Camp Taurajo, which belongs to the Horde
