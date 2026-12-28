@@ -758,7 +758,7 @@ class KillOrder(unittest.TestCase):
             self.assertNotRegex("".join(steps), r"\.complete \d", path)
 
     def test_a_step_has_one_label(self):
-        for path in (gen.ROOT / "fga-forever-guides").glob("*.lua"):
+        for path in (gen.ROOT / "fga-guides").glob("*.lua"):
             for step in re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8")):
                 self.assertLessEqual(step.count("#label "), 1, (path, step))
 
@@ -1046,7 +1046,7 @@ class Travel(unittest.TestCase):
     def test_every_step_on_a_continent_has_one_travel_step_beside_it(self):
         """As RestedXP runs them: from where a travel step stands up to its label, for the players who have both."""
         checked = 0
-        for path in (gen.ROOT / "fga-forever-guides").glob("*.lua"):
+        for path in (gen.ROOT / "fga-guides").glob("*.lua"):
             for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
                 active = {}  # label: [(head, continent)]
                 for step in re.split(r"(?m)^(?=step\b)", guide)[1:]:
@@ -1070,7 +1070,7 @@ class Travel(unittest.TestCase):
         self.assertEqual(2, travel.add_travel(body, "Horde").count("step << Rogue"))
 
     def test_places_in_the_addon_are_a_zone_and_percentages(self):
-        for path in (gen.ROOT / "fga-forever-guides").glob("*.lua"):
+        for path in (gen.ROOT / "fga-guides").glob("*.lua"):
             for zone, x, y in set(re.findall(r"(?m)^\s*\.goto ([^,\n]+),([^,\n]+),([^,\n]+)", path.read_text(encoding="utf-8"))):
                 self.assertTrue(zone in travel.CONTINENT_OF or re.fullmatch(r"2\d{3}", zone), (path, zone))
                 self.assertTrue(0 <= float(x) <= 100 and 0 <= float(y) <= 100, (path, zone, x, y))
@@ -1202,7 +1202,7 @@ class Travel(unittest.TestCase):
         self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))
 
     def test_every_guide_names_a_zone_in_its_first_step(self):
-        for path in (gen.ROOT / "fga-forever-guides").glob("*.lua"):
+        for path in (gen.ROOT / "fga-guides").glob("*.lua"):
             for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
                 first = next(s for s in re.split(r"(?m)^(?=step\b)", guide)[1:] if "#completewith" not in s)  # not what shows beside it
                 if ".goto" in guide:

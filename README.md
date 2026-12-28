@@ -1,9 +1,9 @@
-# FGA AuctionMaster and FGA Forever Guides (WoW: Forever)
+# FGA AuctionMaster and FGA Guides (WoW: Forever)
 
-Two World of Warcraft: Forever addons that work on their own or together:
+Two World of Warcraft: Forever addons that work on their own or together (FGA is short for Forever Guide Assistance):
 
 - **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from the AuctionMaster addon's prices. Open it with `/fga`.
-- **FGA Forever Guides** (`fga-forever-guides/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
+- **FGA Guides** (`fga-guides/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
 
 ## FGA AuctionMaster
 
@@ -47,15 +47,15 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
 
 **Where this comes from:** the daily prices of common materials in AuctionMaster's US and EU data, 16 auction houses, 5 to 23 December 2026, each day compared with the week around it. That covers only two weekends, so treat it as a hint and check it again once there is more data. A day there runs from 22:00 to 22:00 UTC, so "Saturday" starts on Friday evening.
 
-## FGA Forever Guides
+## FGA Guides
 
 ### Installation
 
 1. Make sure [RestedXP Guides (`RXPGuides`)](https://github.com/RestedXP/RXPGuides) is installed in `Interface/AddOns/RXPGuides/`.
-2. Copy (or symlink) the `fga-forever-guides/` folder into your WoW `Interface/AddOns/` directory:
+2. Copy (or symlink) the `fga-guides/` folder into your WoW `Interface/AddOns/` directory:
    ```text
-   Interface/AddOns/fga-forever-guides/
-     fga-forever-guides.toc
+   Interface/AddOns/fga-guides/
+     fga-guides.toc
      Guides_Horde.lua
      Guides_Alliance.lua
      Zones_Horde.lua
@@ -63,8 +63,8 @@ The price itself matters more than the day. With AuctionMaster installed, hover 
      Dungeons_Horde.lua
      Dungeons_Alliance.lua
    ```
-   Before version 1.14.5 the folder was called `RXPGuides_ForeverProfessions/`: delete that one, or both load the same guides.
-3. Restart WoW (or run `/reload` if the folder already existed), ensure **FGA Forever Guides** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
+   Before version 1.14.6 the folder was called `RXPGuides_ForeverProfessions/`: delete that one, or both load the same guides.
+3. Restart WoW (or run `/reload` if the folder already existed), ensure **FGA Guides** is enabled in AddOns, and open **Forever Zone Leveling**, **Forever Dungeon Quests** or **Forever Professions** in the RestedXP guide menu (under **Available Guides**).
 
 ### Zone leveling and dungeon quests
 
@@ -87,7 +87,7 @@ The routes are calculated, not played through. A spot or an objective can be off
 
 ### Included profession guides (42 total: 21 Horde, 21 Alliance)
 
-Their plain-text source files live directly under `guides/horde/` and `guides/alliance/` and compile into `fga-forever-guides/Guides_Horde.lua` and `Guides_Alliance.lua` (faction-guarded so each character only loads its own faction).
+Their plain-text source files live directly under `guides/horde/` and `guides/alliance/` and compile into `fga-guides/Guides_Horde.lua` and `Guides_Alliance.lua` (faction-guarded so each character only loads its own faction).
 
 - **Fishing & Cooking (1–300 combined):**
   - 4 starter 1–75 Fishing guides per faction (Horde: Mulgore, Durotar, Tirisfal Glades, Zephras Isle; Alliance: Elwynn Forest, Dun Morogh, Teldrassil, Zephras Isle on map `2521`) chaining via `#next` into `75-300 Fishing & Cooking (H)` / `(A)`.
@@ -112,7 +112,7 @@ If WoW flags the addon as **Out of Date** after a client update:
    /run print((select(4, GetBuildInfo())))
    ```
    *(Or check the `## Interface:` line at the top of `Interface/AddOns/RXPGuides/RXPGuides.toc` after updating `RXPGuides`.)*
-2. Update `## Interface:` (and `## Interface-Classic:` if applicable) in `fga-forever-guides/fga-forever-guides.toc`:
+2. Update `## Interface:` (and `## Interface-Classic:` if applicable) in `fga-guides/fga-guides.toc`:
    ```ini
    ## Interface: 11509, 16001
    ## Interface-Classic: 11509
@@ -135,7 +135,7 @@ Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RX
    python3 scripts/build_plugin.py
    python3 scripts/validate_guides.py
    ```
-4. Copy the updated `fga-forever-guides/` folder to `Interface/AddOns/` (or `/reload` if symlinked).
+4. Copy the updated `fga-guides/` folder to `Interface/AddOns/` (or `/reload` if symlinked).
 
 #### 4. When quest data changes
 The files in `guides/*/zones/` and `guides/*/dungeons/` are generated: don't edit them by hand. Quest facts (IDs, places, prerequisites) come from [QuestieDB](https://github.com/Questie/QuestieDB), which is read as text and not copied into this repository.
@@ -150,7 +150,7 @@ The files in `guides/*/zones/` and `guides/*/dungeons/` are generated: don't edi
 
 ## Development
 
-Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), that escorts come right after accepting them, that no dungeon guide goes into its dungeon or the caves before it more often than needed (the limits are `RUNS` and `CAVES` in the script), that items to use go with the right objective, checks `fga-forever-guides.toc` and `fga-auctionmaster.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
+Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), that escorts come right after accepting them, that no dungeon guide goes into its dungeon or the caves before it more often than needed (the limits are `RUNS` and `CAVES` in the script), that items to use go with the right objective, checks `fga-guides.toc` and `fga-auctionmaster.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
 
 ```bash
 python3 scripts/validate_guides.py

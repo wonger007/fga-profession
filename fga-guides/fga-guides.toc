@@ -1,9 +1,9 @@
 ## Interface: 11509, 16001
 ## Interface-Classic: 11509
-## Title: FGA Forever Guides
-## Notes: RestedXP guides for WoW: Forever: zone leveling, dungeon quest, 1-300 profession, Lockpicking, Camping, and Library Book guides
+## Title: FGA Guides
+## Notes: Forever Guide Assistance: RestedXP guides for WoW: Forever: zone leveling, dungeon quest, 1-300 profession, Lockpicking, Camping, and Library Book guides
 ## Author: wonger007
-## Version: 1.14.5
+## Version: 1.14.6
 ## Dependencies: RXPGuides
 
 Guides_Horde.lua
