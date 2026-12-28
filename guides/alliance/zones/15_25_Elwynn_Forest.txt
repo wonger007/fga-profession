@@ -68,8 +68,9 @@ step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
     .turnin -344,1 >>Turn in Brother Paxton if you have it
+    .turnin -347,1 >>Turn in Rethban Ore if you have it
     .target Brother Paxton
-    .isOnQuest 344
+    .isOnQuest 344,347
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
@@ -78,12 +79,6 @@ step
     *Ink Supplies: keep it, you turn it in when you go to Foreman Oslow in Redridge Mountains
     *Only if you have done Brother Paxton (344, starts in Stormwind City)
     .isQuestTurnedIn 344
-step
-    .goto Elwynn Forest,49.61,40.41
-    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
-    .turnin -347,1 >>Turn in Rethban Ore if you have it
-    .target Brother Paxton
-    .isOnQuest 347
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r

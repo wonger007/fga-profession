@@ -51,7 +51,7 @@ step
     .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
     *A Taste of Flame: done inside Blackrock Depths. Pick it up now, finish it with a group
-    .isQuestTurnedIn 4022
+    .isQuestTurnedIn 4022,4023
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r

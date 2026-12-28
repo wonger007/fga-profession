@@ -211,16 +211,18 @@ step
     .accept 1447 >>Accept The Missing Diplomat (level 28)
     .target Dashel Stonefist
     .isQuestTurnedIn 1246
+    .maxlevel 38
 step
     .goto Stormwind City,74.26,59.17
     >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r again (The Missing Diplomat)
-    .complete 1447,1
+    .complete -1447,1
     .target Dashel Stonefist
     .isOnQuest 1447
+    .maxlevel 38
 step
     .goto Stormwind City,74.26,59.17
     >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r
-    .turnin 1447 >>Turn in The Missing Diplomat
+    .turnin -1447,1 >>Turn in The Missing Diplomat
     .target Dashel Stonefist
     .isOnQuest 1447
 step
@@ -269,7 +271,7 @@ step
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r
-    .turnin 1247 >>Turn in The Missing Diplomat
+    .turnin -1247 >>Turn in The Missing Diplomat
     .target Elling Trias
     .isOnQuest 1247
 step
@@ -342,8 +344,9 @@ step
     .goto Stormwind City,77.07,30.21
     >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
     .turnin -337,1 >>Turn in An Old History Book if you have it
+    .turnin -542,1 >>Turn in Return to Milton if you have it
     .target Milton Sheaf
-    .isOnQuest 337
+    .isOnQuest 337,542
 step
     .goto Stormwind City,77.07,30.21
     >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
@@ -352,9 +355,3 @@ step
     *Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
     *Only if you have done An Old History Book (337, starts in Duskwood)
     .isQuestTurnedIn 337
-step
-    .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
-    .turnin -542,1 >>Turn in Return to Milton if you have it
-    .target Milton Sheaf
-    .isOnQuest 542

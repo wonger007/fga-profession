@@ -21,8 +21,10 @@ step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
+    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
+    .turnin -98313,1 >>Turn in For Further Study if you have it
     .target Historian Karnik
-    .isOnQuest 724
+    .isOnQuest 724,95799,98313
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
@@ -31,13 +33,6 @@ step
     *Passing Word of a Threat: needed for quests in Uldaman
     *Only if you have done Prospect of Faith (724, starts in Badlands)
     .isQuestTurnedIn 724
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
-    .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
-    .turnin -98313,1 >>Turn in For Further Study if you have it
-    .target Historian Karnik
-    .isOnQuest 95799,98313
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
@@ -77,8 +72,10 @@ step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
     .turnin -653,1 >>Turn in Myzrael's Allies if you have it
+    .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
+    .turnin -735,1 >>Turn in The Star, the Hand and the Heart if you have it
     .target Gerrig Bonegrip
-    .isOnQuest 653
+    .isOnQuest 653,727,735
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
@@ -87,13 +84,6 @@ step
     *Theldurin the Lost: keep it, you turn it in when you go to Theldurin the Lost in Badlands
     *Only if you have done Myzrael's Allies (653, starts in Arathi Highlands)
     .isQuestTurnedIn 653
-step
-    .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
-    .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
-    .turnin -735,1 >>Turn in The Star, the Hand and the Heart if you have it
-    .target Gerrig Bonegrip
-    .isOnQuest 727,735
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r

@@ -210,6 +210,10 @@ step
     .goto The Hinterlands,49.35,37.66
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
     .turnin 485 >>Turn in Find OOX-09/HL!
+    .target Homing Robot OOX-09/HL
+step
+    .goto The Hinterlands,49.35,37.66
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
     .accept 836 >>Accept Rescue OOX-09/HL!
     .target Homing Robot OOX-09/HL
 step

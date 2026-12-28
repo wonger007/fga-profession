@@ -21,6 +21,7 @@ step
     .use 4433
     .accept 637 >>Accept Sully Balloo's Letter
     *Sully Balloo's Letter: keep it, you turn it in when you go to Sara Balloo in Ironforge
+    .maxlevel 37
 step
     .goto Arathi Highlands,43.24,92.64
     >>Talk to |cRXP_FRIENDLY_Foggy MacKreel|r

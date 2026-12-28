@@ -10,16 +10,16 @@
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .accept 705 >>Accept Pearl Diving
-    .target Rigglefuzz
-    .maxlevel 46
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
     .accept 2418 >>Accept Power Stones
     .target Rigglefuzz
     *Power Stones: a quest of Uldaman, done there or close by
     .maxlevel 45
+step
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .accept 705 >>Accept Pearl Diving
+    .target Rigglefuzz
+    .maxlevel 46
 step
     .goto Badlands,56.70,39.90
     >>Click |cRXP_PICK_Scrolls|r

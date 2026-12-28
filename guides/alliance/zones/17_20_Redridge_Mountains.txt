@@ -44,8 +44,9 @@ step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
     .turnin -144,1 >>Turn in Messenger to Westfall if you have it
+    .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
     .target Magistrate Solomon
-    .isOnQuest 144
+    .isOnQuest 144,146
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
@@ -54,12 +55,6 @@ step
     *Messenger to Darkshire: keep it, you turn it in when you go to Lord Ello Ebonlocke in Duskwood
     *Only if you have done Messenger to Westfall (144, starts in Westfall)
     .isQuestTurnedIn 144
-step
-    .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
-    .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
-    .target Magistrate Solomon
-    .isOnQuest 146
 step
     .goto Redridge Mountains,23.38,27.93
     >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot |cRXP_LOOT_Iron Pike|r (The Everstill Bridge)

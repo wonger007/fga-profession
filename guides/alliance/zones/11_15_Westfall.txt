@@ -294,12 +294,6 @@ step
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin -132,1 >>Turn in The Defias Brotherhood if you have it
-    .target Gryan Stoutmantle
-    .isOnQuest 132
-step
-    .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .accept 14 >>Accept The People's Militia
     .target Gryan Stoutmantle
     .isQuestTurnedIn 13
@@ -307,25 +301,13 @@ step
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .turnin -132,1 >>Turn in The Defias Brotherhood if you have it
+    .turnin -141,1 >>Turn in The Defias Brotherhood if you have it
+    .turnin -143,1 >>Turn in Messenger to Westfall if you have it
     .accept 65 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
     *The Defias Brotherhood: keep it, you turn it in when you go to Wiley the Black in Redridge Mountains
     *The Defias Brotherhood: needed for quests in The Deadmines
-step
-    .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .accept 135 >>Accept The Defias Brotherhood
-    .target Gryan Stoutmantle
-    *The Defias Brotherhood: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
-    *The Defias Brotherhood: needed for quests in The Deadmines
-    *Only if you have done The Defias Brotherhood (132, starts in Redridge Mountains)
-    .isQuestTurnedIn 132
-step
-    .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin -141,1 >>Turn in The Defias Brotherhood if you have it
-    .target Gryan Stoutmantle
-    .isOnQuest 141
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -338,9 +320,12 @@ step
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin -143,1 >>Turn in Messenger to Westfall if you have it
+    .accept 135 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
-    .isOnQuest 143
+    *The Defias Brotherhood: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
+    *The Defias Brotherhood: needed for quests in The Deadmines
+    *Only if you have done The Defias Brotherhood (132, starts in Redridge Mountains)
+    .isQuestTurnedIn 132
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r

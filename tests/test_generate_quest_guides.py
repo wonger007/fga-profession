@@ -919,6 +919,50 @@ class GrayQuests(unittest.TestCase):
         self.assertLessEqual({".complete -11,1", ".xp <18,1", ".maxlevel 20"}, set(rest))
         self.assertNotIn(".complete -10,1", rest)
 
+    def test_a_fight_with_who_gives_the_quest_is_not_only_talking(self):
+        fight = {"objectives": {1: table(table(1))}, "objectivesText": table("Defeat Near Giver.")}
+        self.assertIn(".maxlevel 17", zone({10: quest("Duel", 1, **fight)}, gray=True))
+        for text, skipped in (("Escort him home.", True), ("Speak with him.", False), ("See the destroyed tower.", False)):
+            self.assertEqual(skipped, ".maxlevel" in zone({10: quest("Walk", 1, 2, objectivesText=table(text))}, gray=True), text)
+
+    def test_what_is_picked_out_of_a_chest_is_not_only_talking(self):
+        with unittest.mock.patch.dict(ITEMS, {7: {"name": "Envelope", "objectDrops": table(2)}}):
+            with unittest.mock.patch.dict(OBJECTS, {2: npc("Near Chest", WESTFALL, (50, 50))}):
+                out = zone({10: quest("Orders", 1) | {"startedBy": {3: table(7)}}}, gray=True)
+        self.assertIn(".accept 10 ", out)
+        self.assertIn(".maxlevel 17", out)
+
+    def test_a_quest_given_and_taken_by_the_same_person_is_accepted_first(self):
+        out = zone({10: quest("Wolves", 1, kill=[3]), 11: quest("Good News", 1, preQuestSingle=table(10))}, gray=True)
+        self.assertLess(out.index(".turnin -10,1"), out.index(".accept 11"))
+        self.assertLess(out.index(".accept 11"), out.index(".turnin -11 "))
+
+    def test_what_turns_gray_first_comes_first(self):
+        # RestedXP accepts the quests of the step after the current one as well
+        out = zone({
+            10: quest("A Letter", 1, 2), 11: quest("More Wolves", 1, kill=[3], questLevel=14), 12: quest("Wolves", 1, kill=[3]),
+        }, gray=True)
+        self.assertLess(out.index(".accept 12"), out.index(".accept 11"))
+        self.assertLess(out.index(".accept 11"), out.index(".accept 10"))
+
+    def test_either_way_to_a_quest_counts(self):
+        out = zone({
+            10: quest("By Force", 1, kill=[3], exclusiveTo=table(11)), 11: quest("By Stealth", 1, kill=[3], exclusiveTo=table(10)),
+            12: quest("A Letter", 1, 2, preQuestSingle=table(10, 11)),
+        }, gray=True)
+        self.assertEqual([".isQuestTurnedIn 10,11"], re.findall(r"\.isQuestTurnedIn .*", out))
+
+    def test_in_between_levels_do_all_that_is_left_at_once(self):
+        steps = self.steps({
+            10: quest("One", 1, kill=[3]), 11: quest("Two", 1, kill=[3], questLevel=14), 12: quest("Three", 1, kill=[3], questLevel=16),
+        })
+        found = [[line for line in s if line.startswith((".complete", ".xp", ".maxlevel"))] for s in steps if any(".complete" in line for line in s)]
+        self.assertEqual([
+            [".complete -10,1", ".complete -11,1", ".complete -12,1", ".maxlevel 17"],
+            [".complete -11,1", ".complete -12,1", ".xp <18,1", ".maxlevel 20"],
+            [".complete -12,1", ".xp <21,1", ".maxlevel 22"],
+        ], found)
+
     def test_only_zone_guides_skip_gray_quests(self):
         for path in gen.GUIDES_DIR.glob("*/*/*.txt"):
             skips = ".maxlevel" in path.read_text(encoding="utf-8")
@@ -931,7 +975,7 @@ class GrayQuests(unittest.TestCase):
             unsure = set()
             for step in re.split(r"(?m)^step\b.*\n", path.read_text(encoding="utf-8"))[1:]:
                 skipped = re.search(r"(?m)^\s*\.(?:maxlevel|isOnQuest|isQuestTurnedIn) ", step)
-                if ".maxlevel " in step:
+                if skipped:
                     unsure |= set(re.findall(r"\.accept (\d+)", step))
                 for q in re.findall(r"\.(?:complete|turnin) (\d+)", step):
                     self.assertFalse(q in unsure and not skipped, (path, q))

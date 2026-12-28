@@ -15,18 +15,18 @@ step
     *Preserving Knowledge: level 35, from Loremaster Dibbs in Hillsbrad Foothills
     *Magical Analysis: from Baron Revilgaz in Stranglethorn Vale
     +On my way
-step
-    .goto Alterac Mountains,12.30,56.30
-    >>Talk to |cRXP_FRIENDLY_Denaaris Stargale|r
-    .turnin -94946,1 >>Turn in The Magical City of Dalaran if you have it
-    .target Denaaris Stargale
-    .isOnQuest 94946
 step << Skyborne
     .goto Alterac Mountains,12.30,56.30
     >>Talk to |cRXP_FRIENDLY_Denaaris Stargale|r
     .accept 94947 >>Accept Welcome to Azeroth << Skyborne
     .target Denaaris Stargale
     .maxlevel 18
+step
+    .goto Alterac Mountains,12.30,56.30
+    >>Talk to |cRXP_FRIENDLY_Denaaris Stargale|r
+    .turnin -94946,1 >>Turn in The Magical City of Dalaran if you have it
+    .target Denaaris Stargale
+    .isOnQuest 94946
 step << Skyborne
     .goto Alterac Mountains,12.04,56.21
     >>Go to |cRXP_PICK_Skyborne Portal to Stormwind|r and do what the quest asks (Welcome to Azeroth)

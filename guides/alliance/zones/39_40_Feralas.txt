@@ -61,10 +61,11 @@ step
     .collect 221497,1,95599
     .use 221497
     .accept 95599 >>Accept The Old Key
+    .maxlevel 52
 step
     .goto Feralas,79.21,49.41
     >>Click |cRXP_PICK_Old Chest|r
-    .turnin 95599 >>Turn in The Old Key
+    .turnin -95599 >>Turn in The Old Key
 step
     .goto Feralas,30.28,46.17
     >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r

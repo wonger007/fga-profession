@@ -51,18 +51,18 @@ step
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
-    .accept 2768 >>Accept Divino-matic Rod
-    .target Chief Engineer Bilgewhizzle
-    *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
-    .maxlevel 58
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .accept 1691 >>Accept More Wastewander Justice
     .target Chief Engineer Bilgewhizzle
     *Only if you have done Wastewander Justice (1690, in the 36-40 guide)
     .isQuestTurnedIn 1690
     .maxlevel 55
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    .accept 2768 >>Accept Divino-matic Rod
+    .target Chief Engineer Bilgewhizzle
+    *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 58
 step
     .goto Tanaris,52.49,28.45
     >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
@@ -84,15 +84,15 @@ step
 step
     .goto Tanaris,67.06,23.89
     >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
-    .accept 97530 >>Accept Dunemaul Dues
-    .target Security Chief Bilgewhizzle
-    .maxlevel 58
-step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
     .accept 8366 >>Accept Southsea Shakedown
     .target Security Chief Bilgewhizzle
     .maxlevel 56
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
+    .accept 97530 >>Accept Dunemaul Dues
+    .target Security Chief Bilgewhizzle
+    .maxlevel 58
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -103,13 +103,13 @@ step
 step
     .goto Tanaris,66.82,22.29
     >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 2781 >>Accept WANTED: Caliph Scorpidsting
-    .maxlevel 57
+    .accept 2875 >>Accept WANTED: Andre Firebeard
+    .maxlevel 56
 step
     .goto Tanaris,66.82,22.29
     >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 2875 >>Accept WANTED: Andre Firebeard
-    .maxlevel 56
+    .accept 2781 >>Accept WANTED: Caliph Scorpidsting
+    .maxlevel 57
 step
     .goto Tanaris,66.56,22.27
     >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r
@@ -340,6 +340,10 @@ step
     .goto Tanaris,60.23,64.72
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-17/TN|r
     .turnin 351 >>Turn in Find OOX-17/TN!
+    .target Homing Robot OOX-17/TN
+step
+    .goto Tanaris,60.23,64.72
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-17/TN|r
     .accept 648 >>Accept Rescue OOX-17/TN!
     .target Homing Robot OOX-17/TN
 step

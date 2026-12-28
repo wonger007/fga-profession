@@ -419,14 +419,14 @@ step
 step
     .goto Elwynn Forest,42.14,67.26
     >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
-    .turnin -99129 >>Turn in A Man About a Murloc
-    .target Remy "Two Times"
-step
-    .goto Elwynn Forest,42.14,67.26
-    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
     .accept 47 >>Accept Gold Dust Exchange
     .target Remy "Two Times"
     .maxlevel 12
+step
+    .goto Elwynn Forest,42.14,67.26
+    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
+    .turnin -99129 >>Turn in A Man About a Murloc
+    .target Remy "Two Times"
 step
     .goto Elwynn Forest,42.14,67.26
     >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
@@ -539,15 +539,15 @@ step
 step
     .goto Elwynn Forest,43.32,65.70
     >>Talk to |cRXP_FRIENDLY_William Pestle|r
-    .accept 61 >>Accept Shipment to Stormwind
-    .target William Pestle
-    .isQuestTurnedIn 60
-step
-    .goto Elwynn Forest,43.32,65.70
-    >>Talk to |cRXP_FRIENDLY_William Pestle|r
     .accept 112 >>Accept Collecting Kelp (level 5)
     .target William Pestle
     .maxlevel 12
+step
+    .goto Elwynn Forest,43.32,65.70
+    >>Talk to |cRXP_FRIENDLY_William Pestle|r
+    .accept 61 >>Accept Shipment to Stormwind
+    .target William Pestle
+    .isQuestTurnedIn 60
 step
     .goto Elwynn Forest,47.46,62.18
     >>Talk to |cRXP_FRIENDLY_Jason Mathers|r

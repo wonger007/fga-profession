@@ -21,8 +21,9 @@ step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
     .turnin -506,1 >>Turn in Blackmoore's Legacy if you have it
+    .turnin -508,1 >>Turn in Taretha's Gift if you have it
     .target Krusk
-    .isOnQuest 506
+    .isOnQuest 506,508
 step
     .goto Hillsbrad Foothills,63.24,20.66
     >>Talk to |cRXP_FRIENDLY_Krusk|r
@@ -33,12 +34,6 @@ step
     *Only if you have done Blackmoore's Legacy (506, starts in Alterac Mountains)
     .isQuestTurnedIn 506
     .maxlevel 52
-step
-    .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
-    .turnin -508,1 >>Turn in Taretha's Gift if you have it
-    .target Krusk
-    .isOnQuest 508
 step
     .goto Hillsbrad Foothills,62.63,20.75
     >>Click |cRXP_PICK_WANTED|r

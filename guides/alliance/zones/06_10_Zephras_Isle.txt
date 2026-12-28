@@ -156,6 +156,13 @@ step
 step
     .goto 2521,66.14,76.67
     >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    .accept 93949 >>Accept Bugged
+    .target Valennia Stormfist
+    .isQuestTurnedIn 93948
+    .maxlevel 13
+step
+    .goto 2521,66.14,76.67
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
     .turnin 92701 >>Turn in To Valanaar
     .target Valennia Stormfist
     .isOnQuest 92701
@@ -165,13 +172,6 @@ step
     .accept 92699 >>Accept The Supreme Magister
     .target Valennia Stormfist
     .isQuestTurnedIn 92701
-step
-    .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
-    .accept 93949 >>Accept Bugged
-    .target Valennia Stormfist
-    .isQuestTurnedIn 93948
-    .maxlevel 13
 step
     .goto 2521,66.63,79.94
     >>Talk to |cRXP_FRIENDLY_Elaadrin Evengale|r

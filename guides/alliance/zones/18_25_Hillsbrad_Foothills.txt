@@ -20,15 +20,15 @@ step
 step
     .goto Hillsbrad Foothills,52.13,58.74
     >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
-    .turnin -647,1 >>Turn in MacKreel's Moonshine if you have it
-    .target Brewmeister Bilger
-    .isOnQuest 647
-step
-    .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
     .accept 98071 >>Accept Brewer's Trade
     .target Brewmeister Bilger
     .maxlevel 34
+step
+    .goto Hillsbrad Foothills,52.13,58.74
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r
+    .turnin -647,1 >>Turn in MacKreel's Moonshine if you have it
+    .target Brewmeister Bilger
+    .isOnQuest 647
 step
     .goto Hillsbrad Foothills,71.66,79.78
     >>Fallrook Varietal delivered to Dun Garok (Brewer's Trade)

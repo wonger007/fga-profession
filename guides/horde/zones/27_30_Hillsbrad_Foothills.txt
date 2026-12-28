@@ -179,16 +179,16 @@ step
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
-    .turnin -96984,1 >>Turn in Heart of Disruption if you have it
-    .target Magus Wordeen Voidglare
-    .isOnQuest 96984
-step
-    .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
     .accept 544 >>Accept Prison Break In
     .target Magus Wordeen Voidglare
     *Prison Break In: needed for quests in City of Dalaran
     .maxlevel 41
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    .turnin -96984,1 >>Turn in Heart of Disruption if you have it
+    .target Magus Wordeen Voidglare
+    .isOnQuest 96984
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r

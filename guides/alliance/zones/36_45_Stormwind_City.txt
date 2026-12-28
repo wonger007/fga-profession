@@ -48,8 +48,9 @@ step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
     .turnin -1448,1 >>Turn in In Search of The Temple if you have it
+    .turnin -1469,1 >>Turn in Rhapsody's Tale if you have it
     .target Brohann Caskbelly
-    .isOnQuest 1448
+    .isOnQuest 1448,1469
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
@@ -59,12 +60,6 @@ step
     *To The Hinterlands: needed for quests in The Temple of Atal'Hakkar
     *Only if you have done In Search of The Temple (1448, done in Swamp of Sorrows)
     .isQuestTurnedIn 1448
-step
-    .goto Stormwind City,69.45,40.40
-    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .turnin -1469,1 >>Turn in Rhapsody's Tale if you have it
-    .target Brohann Caskbelly
-    .isOnQuest 1469
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r

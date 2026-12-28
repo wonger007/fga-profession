@@ -428,8 +428,10 @@ step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
     .turnin -68,1 >>Turn in The Legend of Stalvan if you have it
+    .turnin 66 >>Turn in The Legend of Stalvan
+    .accept 67 >>Accept The Legend of Stalvan
     .target Clerk Daltry
-    .isOnQuest 68
+    *The Legend of Stalvan: keep it, you turn it in when you go to Old Footlocker in Westfall
 step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
@@ -450,13 +452,6 @@ step
     .accept 97 >>Accept The Legend of Stalvan
     .target Clerk Daltry
     .isQuestTurnedIn 80
-step
-    .goto Duskwood,72.54,46.87
-    >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r
-    .turnin 66 >>Turn in The Legend of Stalvan
-    .accept 67 >>Accept The Legend of Stalvan
-    .target Clerk Daltry
-    *The Legend of Stalvan: keep it, you turn it in when you go to Old Footlocker in Westfall
 step
     .goto Duskwood,63.39,44.21
     >>Kill |cRXP_ENEMY_Nightbane Shadow Weaver|r (Worgen in the Woods)

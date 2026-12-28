@@ -330,7 +330,6 @@ step
     .accept 990 >>Accept Trek to Ashenvale
     .target Sentinel Selarin
     *Trek to Ashenvale: keep it, you turn it in when you go to Raene Wolfrunner in Ashenvale
-    .isQuestTurnedIn 994
     .isQuestTurnedIn 994,995
 step
     .goto Darkshore,37.40,40.13

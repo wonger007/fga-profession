@@ -335,13 +335,13 @@ step
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
-    .turnin -6922,1 >>Turn in Baron Aquanis if you have it
-    .turnin -824 >>Turn in Je'neu of the Earthen Ring
-    .target Je'neu Sancrea
-step
-    .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
     .accept 6921 >>Accept Amongst the Ruins
     .target Je'neu Sancrea
     *Amongst the Ruins: done inside Blackfathom Deeps. Pick it up now, finish it with a group
     .maxlevel 34
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    .turnin -6922,1 >>Turn in Baron Aquanis if you have it
+    .turnin -824 >>Turn in Je'neu of the Earthen Ring
+    .target Je'neu Sancrea

@@ -2060,8 +2060,6 @@ step
     .skill fishing,75,1
 step
     .goto Dun Morogh,31.5,44.6
-    >>Start in: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r at Iceflow Lake
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2119,8 +2117,6 @@ step
     .skill fishing,75,1
 step
     .goto Elwynn Forest,41.8,67.2
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Tharynn Bouden|r in Goldshire
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2179,8 +2175,6 @@ step
     .skill fishing,75,1
 step
     .goto Teldrassil,57.2,61.2
-    >>Start in: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Nyoma|r in Dolanaar
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
     .buy 6328,1 >>Buy Recipe: Longjaw Mud Snapper
@@ -2189,8 +2183,6 @@ step
     .skill fishing,75,1
 step
     .goto Teldrassil,57.2,60.8
-    >>Start in: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Narret Shadowgrove|r in Dolanaar
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2241,7 +2233,6 @@ step
 step
     .goto 2521,44.78,45.05,-1
     .goto 2521,63.2,75.7,-1
-    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Belandiel Farflight::254360|r in Shen'dar Village or |cRXP_FRIENDLY_Baelann Swiftcurrent|r in Valanaar
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2300,6 +2291,8 @@ step
 step
     #label travel1
     .goto Westfall,37.41,50.70
+    >>Start in: |cRXP_PICK_Westfall|r
+    >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
     >>Click the |cRXP_PICK_Burned-Out Remains|r at the Alexston Farmstead
     .accept 79008 >>Accept ... and that note you found
 step

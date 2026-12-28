@@ -21,17 +21,17 @@ step
 step
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r
+    .accept 5041 >>Accept Supplies for the Crossroads
+    .target Thork
+    .maxlevel 20
+step
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r
     .accept 872 >>Accept The Disruption Ends
     .target Thork
     *Only if you have done Disrupt the Attacks (871, in the 9-10 guide)
     .isQuestTurnedIn 871
     .maxlevel 21
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
-    .accept 5041 >>Accept Supplies for the Crossroads
-    .target Thork
-    .maxlevel 20
 step
     .goto The Barrens,51.62,30.90
     >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
@@ -61,6 +61,7 @@ step
     .collect 4926,1,819
     .use 4926
     .accept 819 >>Accept Chen's Empty Keg
+    .maxlevel 21
 step
     .goto The Barrens,55.61,42.75
     >>Go to |cRXP_PICK_Bubbling Fissure|r and do what the quest asks (The Stagnant Oasis)
@@ -116,13 +117,14 @@ step
 step
     .goto The Barrens,62.26,38.39
     >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
-    .turnin 819 >>Turn in Chen's Empty Keg
+    .turnin -819 >>Turn in Chen's Empty Keg
     .target Brewmaster Drohn
 step
     .goto The Barrens,62.26,38.39
     >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
     .accept 821 >>Accept Chen's Empty Keg
     .target Brewmaster Drohn
+    .isQuestTurnedIn 819
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
@@ -296,15 +298,15 @@ step
 step
     .goto The Barrens,51.44,30.15
     >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
-    .turnin -1358,1 >>Turn in Sample for Helbrim if you have it
-    .target Apothecary Helbrim
-    .isOnQuest 1358
-step
-    .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
     .accept 848 >>Accept Fungal Spores
     .target Apothecary Helbrim
     .maxlevel 21
+step
+    .goto The Barrens,51.44,30.15
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    .turnin -1358,1 >>Turn in Sample for Helbrim if you have it
+    .target Apothecary Helbrim
+    .isOnQuest 1358
 step
     .goto The Barrens,51.62,30.90
     >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
@@ -555,8 +557,9 @@ step
     .goto The Barrens,35.26,27.88
     >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
     .turnin -1062,1 >>Turn in Goblin Invaders if you have it
+    .turnin -1061,1 >>Turn in The Spirits of Stonetalon if you have it
     .target Seereth Stonebreak
-    .isOnQuest 1062
+    .isOnQuest 1062,1061
 step
     .goto The Barrens,35.26,27.88
     >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
@@ -565,12 +568,6 @@ step
     *The Elder Crone: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
     *Only if you have done Goblin Invaders (1062, done in Stonetalon Mountains)
     .isQuestTurnedIn 1062
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .turnin -1061,1 >>Turn in The Spirits of Stonetalon if you have it
-    .target Seereth Stonebreak
-    .isOnQuest 1061
 step
     .goto The Barrens,35.19,27.76
     >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r

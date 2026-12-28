@@ -49,14 +49,14 @@ step
 step
     .goto Dun Morogh,22.60,71.43
     >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin -233 >>Turn in Coldridge Valley Mail Delivery
-    .target Talin Keeneye
-step
-    .goto Dun Morogh,22.60,71.43
-    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
     .accept 183 >>Accept The Boar Hunter
     .target Talin Keeneye
     .maxlevel 7
+step
+    .goto Dun Morogh,22.60,71.43
+    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
+    .turnin -233 >>Turn in Coldridge Valley Mail Delivery
+    .target Talin Keeneye
 step
     .goto Dun Morogh,22.60,71.43
     >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
@@ -78,14 +78,14 @@ step
 step
     .goto Dun Morogh,25.08,75.71
     >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .turnin -234 >>Turn in Coldridge Valley Mail Delivery
-    .target Grelin Whitebeard
-step
-    .goto Dun Morogh,25.08,75.71
-    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
     .accept 182 >>Accept The Troll Cave
     .target Grelin Whitebeard
     .maxlevel 8
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .turnin -234 >>Turn in Coldridge Valley Mail Delivery
+    .target Grelin Whitebeard
 step
     .goto Dun Morogh,28.76,80.09
     >>Kill |cRXP_ENEMY_Frostmane Troll Whelp|r (The Troll Cave)

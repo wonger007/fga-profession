@@ -90,6 +90,7 @@ step
     .collect 9370,1,2978
     .use 9370
     .accept 2978 >>Accept The Gordunni Scroll
+    .maxlevel 53
 step
     .goto Feralas,76.22,29.81
     >>Kill |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
@@ -122,7 +123,7 @@ step
     .goto Feralas,75.80,43.58
     >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
     .turnin -2975,1 >>Turn in The Ogres of Feralas
-    .turnin 2978 >>Turn in The Gordunni Scroll
+    .turnin -2978 >>Turn in The Gordunni Scroll
     .target Rok Orhan
 step
     .goto Feralas,75.70,44.31
@@ -135,10 +136,11 @@ step
     .collect 221497,1,95599
     .use 221497
     .accept 95599 >>Accept The Old Key
+    .maxlevel 52
 step
     .goto Feralas,79.21,49.41
     >>Click |cRXP_PICK_Old Chest|r
-    .turnin 95599 >>Turn in The Old Key
+    .turnin -95599 >>Turn in The Old Key
 step
     .goto Feralas,71.63,55.92
     >>Click |cRXP_PICK_Woodpaw Battle Map|r

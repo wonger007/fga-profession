@@ -47,14 +47,14 @@ step
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
-    .turnin 99101 >>Turn in Our Ancient Enemy
-    .target Baine Bloodhoof
-step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
     .accept 746 >>Accept Dwarven Digging
     .target Baine Bloodhoof
     .maxlevel 13
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    .turnin 99101 >>Turn in Our Ancient Enemy
+    .target Baine Bloodhoof
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r

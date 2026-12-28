@@ -22,22 +22,9 @@ step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
     .turnin -551,1 >>Turn in The Ensorcelled Parchment if you have it
-    .target Loremaster Dibbs
-    .isOnQuest 551
-step
-    .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
-    .accept 554 >>Accept Stormpike's Deciphering
-    .target Loremaster Dibbs
-    *Stormpike's Deciphering: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
-    *Only if you have done The Ensorcelled Parchment (551, starts in Alterac Mountains)
-    .isQuestTurnedIn 551
-step
-    .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
     .turnin -95786,1 >>Turn in An Acquaintance in Southshore if you have it
     .target Loremaster Dibbs
-    .isOnQuest 95786
+    .isOnQuest 551,95786
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -56,6 +43,14 @@ step
     *Only if you have done An Acquaintance in Southshore (95786, starts in Stranglethorn Vale)
     .isQuestTurnedIn 95786
     .maxlevel 50
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    .accept 554 >>Accept Stormpike's Deciphering
+    .target Loremaster Dibbs
+    *Stormpike's Deciphering: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+    *Only if you have done The Ensorcelled Parchment (551, starts in Alterac Mountains)
+    .isQuestTurnedIn 551
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r

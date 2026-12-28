@@ -64,14 +64,14 @@ step
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
-    .turnin 96103 >>Turn in A Feast for Buzzards
-    .target Neza Bloodsnout
-step
-    .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
     .accept 96107 >>Accept Feathers for Fletching
     .target Neza Bloodsnout
     .maxlevel 50
+step
+    .goto 2548,60.46,47.86
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    .turnin 96103 >>Turn in A Feast for Buzzards
+    .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
@@ -171,18 +171,18 @@ step
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
-    .turnin -95141,1 >>Turn in Report to Rog'mar if you have it
-    .target Krom'rosh
-    .isOnQuest 95141
-step
-    .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
     .accept 93786 >>Accept A Message in Blood
     .accept 93787 >>Accept Food for the Taking
     .target Krom'rosh
     *A Message in Blood: needed for quests in Krol'dok Stronghold
     *Food for the Taking: needed for quests in Krol'dok Stronghold
     .maxlevel 45
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .turnin -95141,1 >>Turn in Report to Rog'mar if you have it
+    .target Krom'rosh
+    .isOnQuest 95141
 step
     .goto 2548,58.13,45.32
     >>Talk to |cRXP_FRIENDLY_Tan'jani|r
@@ -314,18 +314,18 @@ step
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
-    .accept 94480 >>Accept A Gift From Our Enemies
-    .target Krom'rosh
-    .isQuestTurnedIn 93787
-step
-    .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
     .accept 94483 >>Accept Show Them How It's Done
     .target Krom'rosh
     *Show Them How It's Done: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 93786
     .isQuestTurnedIn 93787
     .maxlevel 48
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    .accept 94480 >>Accept A Gift From Our Enemies
+    .target Krom'rosh
+    .isQuestTurnedIn 93787
 step
     .goto 2548,58.58,44.61
     >>Talk to |cRXP_FRIENDLY_Gorg|r
@@ -465,12 +465,6 @@ step
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
-    .target Wharfmaster Whizzbuzz
-    .isOnQuest 97332
-step
-    .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .accept 95118 >>Accept Saltwater Savages
     .target Wharfmaster Whizzbuzz
     .maxlevel 51
@@ -480,6 +474,12 @@ step
     .accept 95119 >>Accept Unfriendly Competition
     .target Wharfmaster Whizzbuzz
     .maxlevel 53
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 97332
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
@@ -614,18 +614,18 @@ step
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r
-    .accept 95417 >>Accept The Purple Ones
-    .target Clubtoe
-    *The Purple Ones: needed for quests in Krol'dok Stronghold
-    .isQuestTurnedIn 94727
-step
-    .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
     .accept 95602 >>Accept Sickening Lights
     .target Clubtoe
     *Sickening Lights: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 94727
     .maxlevel 50
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    .accept 95417 >>Accept The Purple Ones
+    .target Clubtoe
+    *The Purple Ones: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94727
 step
     .goto 2548,47.95,48.02
     >>Talk to |cRXP_FRIENDLY_Twilight Brute|r
@@ -724,15 +724,15 @@ step
 step
     .goto 2548,70.73,28.09
     >>Talk to |cRXP_FRIENDLY_Na'zok|r
-    .accept 95162 >>Accept Paletusk Harvesting
-    .target Na'zok
-    .maxlevel 51
-step
-    .goto 2548,70.73,28.09
-    >>Talk to |cRXP_FRIENDLY_Na'zok|r
     .accept 95163 >>Accept Drive Them Back
     .target Na'zok
     .maxlevel 50
+step
+    .goto 2548,70.73,28.09
+    >>Talk to |cRXP_FRIENDLY_Na'zok|r
+    .accept 95162 >>Accept Paletusk Harvesting
+    .target Na'zok
+    .maxlevel 51
 step
     .goto 2548,75.51,34.37
     >>Kill |cRXP_ENEMY_Scoutmaster Vargas|r (elite, bring help). Loot |cRXP_LOOT_Scoutmaster's Eye|r (WANTED: Scoutmaster Vargas)
@@ -790,7 +790,6 @@ step
     .goto 2548,65.59,21.32
     >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
     .turnin -94668 >>Turn in Bloodmaster's Ring
-    .turnin -94669 >>Turn in Pay to Play
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
@@ -798,6 +797,11 @@ step
     .accept 94669 >>Accept Pay to Play
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94668
+step
+    .goto 2548,65.59,21.32
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    .turnin -94669 >>Turn in Pay to Play
+    .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
     >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r

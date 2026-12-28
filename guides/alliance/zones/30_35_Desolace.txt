@@ -105,15 +105,15 @@ step
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin -93464,1 >>Turn in The Visiting Mage if you have it
-    .target Azore Aldamort
-    .isOnQuest 93464
-step
-    .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
     .accept 5741 >>Accept Sceptre of Light
     .target Azore Aldamort
     .maxlevel 41
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    .turnin -93464,1 >>Turn in The Visiting Mage if you have it
+    .target Azore Aldamort
+    .isOnQuest 93464
 step
     .goto Desolace,53.17,27.35
     >>Kill |cRXP_ENEMY_Burning Blade Adept|r (Vahlarriel's Vengeance)
@@ -176,14 +176,14 @@ step
 step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
-    .turnin -5821,1 >>Turn in Bodyguard for Hire
-    .target Smeed Scrabblescrew
-step
-    .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
     .accept 5561 >>Accept Kodo Roundup
     .target Smeed Scrabblescrew
     .maxlevel 42
+step
+    .goto Desolace,60.86,61.86
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    .turnin -5821,1 >>Turn in Bodyguard for Hire
+    .target Smeed Scrabblescrew
 step
     .goto Desolace,52.61,57.46
     >>Kill |cRXP_ENEMY_Aged Kodo|r. Loot |cRXP_LOOT_Aged Kodo Hide|r (Reagents for Reclaimers Inc.)

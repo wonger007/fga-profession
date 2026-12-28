@@ -19,16 +19,16 @@ step
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
-    .turnin -2949,1 >>Turn in Return of the Ring if you have it
-    .target Nogg
-    .isOnQuest 2949
-step
-    .goto Orgrimmar,75.99,25.41
-    >>Talk to |cRXP_FRIENDLY_Nogg|r
     .accept 2841 >>Accept Rig Wars
     .target Nogg
     *Rig Wars: done inside Gnomeregan. Pick it up now, finish it with a group
     .maxlevel 43
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .turnin -2949,1 >>Turn in Return of the Ring if you have it
+    .target Nogg
+    .isOnQuest 2949
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
@@ -63,8 +63,9 @@ step
     .goto Orgrimmar,75.23,34.24
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
     .turnin -1145,1 >>Turn in The Swarm Grows if you have it
+    .turnin -1184,1 >>Turn in Parts of the Swarm if you have it
     .target Belgrom Rockmaul
-    .isOnQuest 1145
+    .isOnQuest 1145,1184
 step
     .goto Orgrimmar,75.23,34.24
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
@@ -73,12 +74,6 @@ step
     *The Swarm Grows: keep it, you turn it in when you go to Moktar Krin in Thousand Needles
     *Only if you have done The Swarm Grows (1145, starts in The Barrens)
     .isQuestTurnedIn 1145
-step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -1184,1 >>Turn in Parts of the Swarm if you have it
-    .target Belgrom Rockmaul
-    .isOnQuest 1184
 step
     .goto Orgrimmar,57.20,53.32
     >>Talk to |cRXP_FRIENDLY_Borstan|r

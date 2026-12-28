@@ -38,16 +38,16 @@ step
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
-    .turnin -2318,1 >>Turn in Translating the Journal if you have it
-    .target Jarkal Mossmeld
-    .isOnQuest 2318
-step
-    .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .accept 2258 >>Accept Badlands Reagent Run
     .target Jarkal Mossmeld
     *Badlands Reagent Run: needed for quests in Uldaman
     .maxlevel 48
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    .turnin -2318,1 >>Turn in Translating the Journal if you have it
+    .target Jarkal Mossmeld
+    .isOnQuest 2318
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
@@ -65,13 +65,19 @@ step
 step
     .goto Badlands,4.09,46.22
     >>Talk to |cRXP_FRIENDLY_Mus'hale|r
-    .turnin -97821 >>Turn in Mirage Mirror
+    .accept 97663 >>Accept Supplies and Studies
     .target Mus'hale
+    .maxlevel 50
 step
     .goto Badlands,4.09,46.22
     >>Talk to |cRXP_FRIENDLY_Mus'hale|r
-    .accept 97663 >>Accept Supplies and Studies
+    .turnin -97821 >>Turn in Mirage Mirror
     .target Mus'hale
+step
+    .goto Badlands,6.49,47.20
+    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r
+    .accept 1419 >>Accept Coyote Thieves
+    .target Neeka Bloodscar
     .maxlevel 50
 step
     .goto Badlands,6.49,47.20
@@ -80,12 +86,6 @@ step
     .accept 1420 >>Accept Report to Helgrum
     .target Neeka Bloodscar
     *Report to Helgrum: keep it, you turn it in when you go to Helgrum the Swift in Swamp of Sorrows
-step
-    .goto Badlands,6.49,47.20
-    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r
-    .accept 1419 >>Accept Coyote Thieves
-    .target Neeka Bloodscar
-    .maxlevel 50
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
@@ -134,17 +134,17 @@ step
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin -737,1 >>Turn in Forbidden Knowledge if you have it
-    .turnin -687,1 >>Turn in Theldurin the Lost if you have it
-    .target Theldurin the Lost
-    .isOnQuest 737,687
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
     .accept 709 >>Accept Solution to Doom
     .target Theldurin the Lost
     *Solution to Doom: a quest of Uldaman, done there or close by
     .maxlevel 50
+step
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .turnin -737,1 >>Turn in Forbidden Knowledge if you have it
+    .turnin -687,1 >>Turn in Theldurin the Lost if you have it
+    .target Theldurin the Lost
+    .isOnQuest 737,687
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
@@ -302,16 +302,16 @@ step
 step
     .goto Badlands,25.82,44.24
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
-    .turnin -734 >>Turn in This Is Going to Be Hard
-    .target Lucien Tosselwrench
-    .isOnQuest 734
-step
-    .goto Badlands,25.82,44.24
-    >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
     .accept 716 >>Accept Stone Is Better than Cloth
     .target Lucien Tosselwrench
     .isQuestTurnedIn 712
     .maxlevel 52
+step
+    .goto Badlands,25.82,44.24
+    >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
+    .turnin -734 >>Turn in This Is Going to Be Hard
+    .target Lucien Tosselwrench
+    .isOnQuest 734
 step
     .goto Badlands,25.82,44.24
     >>Bring |cRXP_LOOT_Patterned Bronze Bracers|r: from the auction house, a vendor or a profession (Stone Is Better than Cloth)
@@ -426,17 +426,17 @@ step
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
-    .turnin -2341,1 >>Turn in Necklace Recovery, Take 3 if you have it
-    .target Jarkal Mossmeld
-    .isOnQuest 2341
-step
-    .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .accept 2339 >>Accept Find the Gems and Power Source
     .target Jarkal Mossmeld
     *Find the Gems and Power Source: done inside Uldaman. Pick it up now, finish it with a group
     .isQuestTurnedIn 2338
     .maxlevel 55
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    .turnin -2341,1 >>Turn in Necklace Recovery, Take 3 if you have it
+    .target Jarkal Mossmeld
+    .isOnQuest 2341
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r

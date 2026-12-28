@@ -22,8 +22,9 @@ step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
+    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
     .target Kravel Koalbeard
-    .isOnQuest 1117
+    .isOnQuest 1117,1119
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -32,12 +33,6 @@ step
     *Back to Booty Bay: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
     *Only if you have done Rumors for Kravel (1117, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1117
-step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .turnin -1119,1 >>Turn in Zanzil's Mixture and a Fool's Stout if you have it
-    .target Kravel Koalbeard
-    .isOnQuest 1119
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
@@ -90,7 +85,7 @@ step
     .accept 1122 >>Accept Report Back to Fizzlebub
     .target Kravel Koalbeard
     *Report Back to Fizzlebub: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
-    .isQuestTurnedIn 1120
+    .isQuestTurnedIn 1120,1121
 step
     .goto Thousand Needles,77.21,77.39
     >>Click |cRXP_PICK_Rizzle's Unguarded Plans|r

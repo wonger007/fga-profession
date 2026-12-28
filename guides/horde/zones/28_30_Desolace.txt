@@ -50,18 +50,18 @@ step
 step
     .goto Desolace,52.57,54.39
     >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
-    .accept 1433 >>Accept Alliance Relations (level 30)
-    .target Takata Steelblade
-    *Only if you have done Alliance Relations (1432, starts in Orgrimmar)
-    .isQuestTurnedIn 1432
-step
-    .goto Desolace,52.57,54.39
-    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
     .accept 1434 >>Accept Befouled by Satyr
     .target Takata Steelblade
     *Only if you have done Alliance Relations (1432, starts in Orgrimmar)
     .isQuestTurnedIn 1432
     .maxlevel 41
+step
+    .goto Desolace,52.57,54.39
+    >>Talk to |cRXP_FRIENDLY_Takata Steelblade|r
+    .accept 1433 >>Accept Alliance Relations (level 30)
+    .target Takata Steelblade
+    *Only if you have done Alliance Relations (1432, starts in Orgrimmar)
+    .isQuestTurnedIn 1432
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r

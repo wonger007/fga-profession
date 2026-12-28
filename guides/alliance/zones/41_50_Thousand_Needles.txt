@@ -90,4 +90,4 @@ step
     .accept 1122 >>Accept Report Back to Fizzlebub
     .target Kravel Koalbeard
     *Report Back to Fizzlebub: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
-    .isQuestTurnedIn 1120
+    .isQuestTurnedIn 1120,1121

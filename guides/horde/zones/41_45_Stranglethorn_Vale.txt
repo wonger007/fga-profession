@@ -33,22 +33,16 @@ step
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
-    .turnin -1118,1 >>Turn in Back to Booty Bay if you have it
-    .turnin -1122,1 >>Turn in Report Back to Fizzlebub if you have it
-    .target Crank Fizzlebub
-    .isOnQuest 1118,1122
-step
-    .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
     .accept 621 >>Accept Zanzil's Secret
     .target Crank Fizzlebub
     .maxlevel 55
 step
-    .goto Stranglethorn Vale,27.78,77.07
-    >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
-    .turnin -2874,1 >>Turn in Deliver to MacKinley if you have it
-    .target "Sea Wolf" MacKinley
-    .isOnQuest 2874
+    .goto Stranglethorn Vale,27.12,77.21
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    .turnin -1118,1 >>Turn in Back to Booty Bay if you have it
+    .turnin -1122,1 >>Turn in Report Back to Fizzlebub if you have it
+    .target Crank Fizzlebub
+    .isOnQuest 1118,1122
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
@@ -60,6 +54,7 @@ step
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
+    .turnin -2874,1 >>Turn in Deliver to MacKinley if you have it
     .accept 2872 >>Accept Stoley's Debt
     .target "Sea Wolf" MacKinley
     *Stoley's Debt: keep it, you turn it in when you go to Stoley in Tanaris
@@ -375,8 +370,9 @@ step
     .collect 4098,1,594
     .use 4098
     .accept 594 >>Accept Message in a Bottle
+    .maxlevel 56
 step
     .goto Stranglethorn Vale,38.53,80.58
     >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
-    .turnin 594 >>Turn in Message in a Bottle
+    .turnin -594 >>Turn in Message in a Bottle
     .target Princess Poobah

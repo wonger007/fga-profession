@@ -19,15 +19,15 @@ step
 step
     .goto Westfall,30.01,86.02
     >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
-    .accept 104 >>Accept The Coastal Menace
-    .target Captain Grayson
-    .maxlevel 26
-step
-    .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
     .accept 152 >>Accept The Coast Isn't Clear
     .target Captain Grayson
     .maxlevel 25
+step
+    .goto Westfall,30.01,86.02
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    .accept 104 >>Accept The Coastal Menace
+    .target Captain Grayson
+    .maxlevel 26
 step
     .goto Westfall,45.40,70.40
     >>Click |cRXP_PICK_Spellbook|r

@@ -23,9 +23,17 @@ step
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin -687,1 >>Turn in Theldurin the Lost if you have it
+    .accept 709 >>Accept Solution to Doom
     .target Theldurin the Lost
-    .isOnQuest 687
+    *Solution to Doom: a quest of Uldaman, done there or close by
+    .maxlevel 50
+step
+    .goto Badlands,51.22,76.78
+    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
+    .turnin -687,1 >>Turn in Theldurin the Lost if you have it
+    .turnin -737,1 >>Turn in Forbidden Knowledge if you have it
+    .target Theldurin the Lost
+    .isOnQuest 687,737
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
@@ -34,19 +42,6 @@ step
     *Only if you have done Theldurin the Lost (687, starts in Ironforge)
     .isQuestTurnedIn 687
     .maxlevel 51
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin -737,1 >>Turn in Forbidden Knowledge if you have it
-    .target Theldurin the Lost
-    .isOnQuest 737
-step
-    .goto Badlands,51.22,76.78
-    >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .accept 709 >>Accept Solution to Doom
-    .target Theldurin the Lost
-    *Solution to Doom: a quest of Uldaman, done there or close by
-    .maxlevel 50
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r

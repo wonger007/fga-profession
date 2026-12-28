@@ -117,14 +117,14 @@ step
 step
     .goto 2521,47.25,21.98
     >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
-    .turnin 92464 >>Turn in Elemental Unrest
-    .target Yala Windwatcher
-step
-    .goto 2521,47.25,21.98
-    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
     .accept 92465 >>Accept Agitators
     .target Yala Windwatcher
     .maxlevel 7
+step
+    .goto 2521,47.25,21.98
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    .turnin 92464 >>Turn in Elemental Unrest
+    .target Yala Windwatcher
 step
     .goto 2521,47.01,20.27
     >>Kill |cRXP_ENEMY_Roiling Winds|r (Agitators)
@@ -272,14 +272,14 @@ step
 step
     .goto 2521,45.67,45.50
     >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin -92472 >>Turn in The Next Step
-    .target Constable Aonda
-step
-    .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
     .accept 92514 >>Accept Welcome to Shen'dar Village
     .target Constable Aonda
     .maxlevel 11
+step
+    .goto 2521,45.67,45.50
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin -92472 >>Turn in The Next Step
+    .target Constable Aonda
 step
     .goto 2521,43.51,44.77
     >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r

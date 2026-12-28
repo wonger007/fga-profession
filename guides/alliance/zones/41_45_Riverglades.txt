@@ -111,17 +111,17 @@ step
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .accept 95124 >>Accept Admiral Lamora
-    .target Wharfmaster Whizzbuzz
-    .isQuestTurnedIn 95123
-    .maxlevel 56
-step
-    .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .accept 95165 >>Accept See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
     .maxlevel 55
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .accept 95124 >>Accept Admiral Lamora
+    .target Wharfmaster Whizzbuzz
+    .isQuestTurnedIn 95123
+    .maxlevel 56
 step
     .goto 2548,90.87,39.35
     >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
@@ -213,6 +213,13 @@ step
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 96015 >>Accept A Miner Problem
+    .target Sergeant Riftan
+    .isQuestTurnedIn 94886
+    .maxlevel 53
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94888 >>Accept No Soldier Left Behind
     .target Sergeant Riftan
     *No Soldier Left Behind: needed for quests in Krol'dok Stronghold
@@ -226,13 +233,6 @@ step
     *Carving a Path: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 94886
     .maxlevel 55
-step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .accept 96015 >>Accept A Miner Problem
-    .target Sergeant Riftan
-    .isQuestTurnedIn 94886
-    .maxlevel 53
 step
     .goto 2548,28.58,44.24
     >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
@@ -337,17 +337,17 @@ step
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .accept 94891 >>Accept News to Farholde
-    .target Sergeant Riftan
-    .isQuestTurnedIn 94890
-step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94983 >>Accept Twilight Mementos
     .target Sergeant Riftan
     *Twilight Mementos: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
     .isQuestTurnedIn 94890
     .maxlevel 52
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94891 >>Accept News to Farholde
+    .target Sergeant Riftan
+    .isQuestTurnedIn 94890
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
@@ -391,6 +391,14 @@ step
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94982 >>Accept Eye of Mugg
+    .target Demar Brant
+    *Eye of Mugg: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
+    .isQuestTurnedIn 94890
+    .maxlevel 56
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .turnin 94892 >>Turn in Dying Wish
     .target Demar Brant
     .isOnQuest 94892
@@ -401,14 +409,6 @@ step
     .target Demar Brant
     *Delivering Closure: keep it, you turn it in when you go to Abigail Lawson in Stormwind City
     .isQuestTurnedIn 94892
-step
-    .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
-    .accept 94982 >>Accept Eye of Mugg
-    .target Demar Brant
-    *Eye of Mugg: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
-    .isQuestTurnedIn 94890
-    .maxlevel 56
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r

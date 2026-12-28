@@ -150,6 +150,7 @@ step
     .use 11463
     .accept 4281 >>Accept Thalanaar Delivery
     .isQuestTurnedIn 4131
+    .maxlevel 55
 step
     .goto Feralas,72.07,63.72
     >>Click |cRXP_PICK_Zukk'ash Pod|r
@@ -170,7 +171,7 @@ step
 step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
-    .turnin 4281 >>Turn in Thalanaar Delivery
+    .turnin -4281 >>Turn in Thalanaar Delivery
     .target Falfindel Waywarder
     .isOnQuest 4281
 step

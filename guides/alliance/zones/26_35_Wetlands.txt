@@ -75,6 +75,7 @@ step
     *Only if you have done War Banners (464, in the 21-25 guide); From the Ashes (98221, in the 21-25 guide)
     .isQuestTurnedIn 464
     .isQuestTurnedIn 98221
+    .maxlevel 38
 step
     .goto Wetlands,10.90,59.64
     >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
@@ -128,17 +129,17 @@ step
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
-    .turnin -95810,1 >>Turn in Lost Relic Carry if you have it
-    .target Prospector Whelgar
-    .isOnQuest 95810
-step
-    .goto Wetlands,38.81,52.39
-    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
     .accept 98216 >>Accept Understanding Our Present
     .target Prospector Whelgar
     *Only if you have done Uncovering the Past (299, in the 21-25 guide)
     .isQuestTurnedIn 299
     .maxlevel 38
+step
+    .goto Wetlands,38.81,52.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
+    .turnin -95810,1 >>Turn in Lost Relic Carry if you have it
+    .target Prospector Whelgar
+    .isOnQuest 95810
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -180,7 +181,7 @@ step
 step
     .goto Wetlands,47.46,47.01
     >>Click |cRXP_PICK_Dragonmaw Catapult|r
-    .turnin 465 >>Turn in Nek'rosh's Gambit
+    .turnin -465 >>Turn in Nek'rosh's Gambit
     .isOnQuest 465
 step
     .goto Wetlands,47.46,47.01
@@ -209,20 +210,20 @@ step
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .accept 98283 >>Accept Carnage
+    .target Rethiel the Greenwarden
+    *Only if you have done Blisters on the Land (275, in the 21-25 guide)
+    .isQuestTurnedIn 275
+    .maxlevel 37
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
     *Horrors in the Highland: a quest of Excavation Site: Wetlands, done there or close by
     *Only if you have done Blisters on the Land (275, in the 21-25 guide)
     .isQuestTurnedIn 275
     .maxlevel 38
-step
-    .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .accept 98283 >>Accept Carnage
-    .target Rethiel the Greenwarden
-    *Only if you have done Blisters on the Land (275, in the 21-25 guide)
-    .isQuestTurnedIn 275
-    .maxlevel 37
 step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
@@ -264,6 +265,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Renegade Fire Elemental|r
     .accept 87491 >>Accept Spark of Freedom
     .target Renegade Fire Elemental
+    .maxlevel 37
 step
     .goto Wetlands,37.60,20.11
     >>Open |cRXP_PICK_Razormaw Egg|r or |cRXP_PICK_Razormaw Eggs|r. Loot |cRXP_LOOT_Perfect Razormaw Egg|r (Trying Times)
@@ -300,7 +302,7 @@ step
 step
     .goto Wetlands,49.85,18.09
     >>Talk to |cRXP_FRIENDLY_Roggo Harlbarrow|r
-    .turnin 87491 >>Turn in Spark of Freedom
+    .turnin -87491 >>Turn in Spark of Freedom
     .target Roggo Harlbarrow
 step
     .goto Arathi Highlands,48.79,88.05
@@ -660,16 +662,18 @@ step
     .target Mikhail
     *Only if you have done The Missing Diplomat (1248, starts in Stormwind City)
     .isQuestTurnedIn 1248
+    .maxlevel 41
 step
     .goto Wetlands,10.54,60.26
     >>Talk to |cRXP_FRIENDLY_Tapoke "Slim" Jahn|r or do what the quest asks there (The Missing Diplomat)
-    .complete 1249,1
+    .complete -1249,1
     .target Tapoke "Slim" Jahn
     .isOnQuest 1249
+    .maxlevel 41
 step
     .goto Wetlands,10.60,60.77
     >>Talk to |cRXP_FRIENDLY_Mikhail|r
-    .turnin 1249 >>Turn in The Missing Diplomat
+    .turnin -1249,1 >>Turn in The Missing Diplomat
     .target Mikhail
     .isOnQuest 1249
 step
@@ -681,7 +685,7 @@ step
 step
     .goto Wetlands,10.60,60.77
     >>Talk to |cRXP_FRIENDLY_Mikhail|r
-    .turnin 1250 >>Turn in The Missing Diplomat
+    .turnin -1250 >>Turn in The Missing Diplomat
     .target Mikhail
     .isOnQuest 1250
 step

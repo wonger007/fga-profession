@@ -10,15 +10,15 @@
 step
     .goto Westfall,59.95,19.36
     >>Talk to |cRXP_FRIENDLY_Farmer Furlbrow|r
-    .turnin -184,1 >>Turn in Furlbrow's Deed if you have it
-    .target Farmer Furlbrow
-    .isOnQuest 184
-step
-    .goto Westfall,59.95,19.36
-    >>Talk to |cRXP_FRIENDLY_Farmer Furlbrow|r
     .accept 64 >>Accept The Forgotten Heirloom
     .target Farmer Furlbrow
     .maxlevel 17
+step
+    .goto Westfall,59.95,19.36
+    >>Talk to |cRXP_FRIENDLY_Farmer Furlbrow|r
+    .turnin -184,1 >>Turn in Furlbrow's Deed if you have it
+    .target Farmer Furlbrow
+    .isOnQuest 184
 step
     .goto Westfall,59.92,19.42
     >>Talk to |cRXP_FRIENDLY_Verna Furlbrow|r
@@ -27,14 +27,14 @@ step
 step
     .goto Westfall,56.42,30.52
     >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
-    .turnin 36 >>Turn in Westfall Stew
-    .target Salma Saldean
-step
-    .goto Westfall,56.42,30.52
-    >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
     .accept 22 >>Accept Goretusk Liver Pie
     .target Salma Saldean
     .maxlevel 17
+step
+    .goto Westfall,56.42,30.52
+    >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
+    .turnin 36 >>Turn in Westfall Stew
+    .target Salma Saldean
 step
     .goto Westfall,56.42,30.52
     >>Talk to |cRXP_FRIENDLY_Salma Saldean|r

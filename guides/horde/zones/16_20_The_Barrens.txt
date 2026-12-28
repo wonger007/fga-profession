@@ -40,14 +40,14 @@ step
 step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r
-    .accept 4921 >>Accept Lost in Battle
-    .target Mankrik
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
     .accept 899 >>Accept Consumed by Hatred
     .target Mankrik
     .maxlevel 26
+step
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    .accept 4921 >>Accept Lost in Battle
+    .target Mankrik
 step
     .goto The Barrens,49.30,33.04
     >>Click |cRXP_PICK_Scrolls|r

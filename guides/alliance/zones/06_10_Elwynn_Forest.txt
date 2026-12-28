@@ -119,15 +119,15 @@ step
 step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .turnin 35 >>Turn in Further Concerns
-    .accept 37 >>Accept Find the Lost Guards (level 7)
-    .target Guard Thomas
-step
-    .goto Elwynn Forest,73.97,72.18
-    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .accept 52 >>Accept Protect the Frontier (level 7)
     .target Guard Thomas
     .maxlevel 15
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
+    .turnin 35 >>Turn in Further Concerns
+    .accept 37 >>Accept Find the Lost Guards (level 7)
+    .target Guard Thomas
 step
     .goto Elwynn Forest,72.66,60.34
     >>Click |cRXP_PICK_A half-eaten body|r
@@ -344,14 +344,14 @@ step
 step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .turnin -52,1 >>Turn in Protect the Frontier
-    .target Guard Thomas
-step
-    .goto Elwynn Forest,73.97,72.18
-    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .accept 46 >>Accept Bounty on Murlocs (level 7)
     .target Guard Thomas
     .maxlevel 15
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
+    .turnin -52,1 >>Turn in Protect the Frontier
+    .target Guard Thomas
 step
     .goto Elwynn Forest,79.08,55.79
     >>Kill |cRXP_ENEMY_Elder Finseer|r, |cRXP_ENEMY_Murloc Lurker|r or |cRXP_ENEMY_Murloc Forager|r. Loot |cRXP_LOOT_Torn Murloc Fin|r (Bounty on Murlocs)

@@ -100,17 +100,17 @@ step
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
-    .turnin -445,1 >>Turn in Delivery to Silverpine Forest if you have it
-    .turnin -429,1 >>Turn in Wild Hearts
-    .turnin -3221 >>Turn in Speak with Renferrel
-    .target Apothecary Renferrel
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
     .accept 447 >>Accept A Recipe For Death
     .target Apothecary Renferrel
     *A Recipe For Death: needed for quests in Ruins of Lordaeron
     .maxlevel 17
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    .turnin -445,1 >>Turn in Delivery to Silverpine Forest if you have it
+    .turnin -429,1 >>Turn in Wild Hearts
+    .turnin -3221 >>Turn in Speak with Renferrel
+    .target Apothecary Renferrel
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r

@@ -81,17 +81,17 @@ step
 step
     .goto Loch Modan,23.23,73.68
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
-    .turnin -86585,1 >>Turn in Banner of the Fallen
-    .target Captain Rugelfuss
-step
-    .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
     .accept 217 >>Accept In Defense of the King's Lands
     .target Captain Rugelfuss
     *Only if you have done The Trogg Threat (267, in the 8-10 guide)
     .isQuestTurnedIn 267
     .isQuestTurnedIn 263
     .maxlevel 23
+step
+    .goto Loch Modan,23.23,73.68
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
+    .turnin -86585,1 >>Turn in Banner of the Fallen
+    .target Captain Rugelfuss
 step
     .goto Loch Modan,34.64,90.55
     >>Kill |cRXP_ENEMY_Brawler|r (In Defense of the King's Lands)
@@ -147,11 +147,14 @@ step
     .collect 278049,1,86613
     .use 278049
     .accept 86613 >>Accept Excavation Tools (level 13)
+    .maxlevel 24
 step
     .goto Loch Modan,83.47,65.46
     >>You already carry |cRXP_LOOT_Excavation Tools|r (Excavation Tools)
     *The arrow points to your next stop
-    .complete 86613,1
+    .complete -86613,1
+    .isOnQuest 86613
+    .maxlevel 24
 step
     .goto Loch Modan,83.47,65.46
     >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
@@ -321,7 +324,7 @@ step
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
-    .turnin 86613 >>Turn in Excavation Tools
+    .turnin -86613 >>Turn in Excavation Tools
     .accept 298 >>Accept Excavation Progress Report
     .target Prospector Ironband
 step
@@ -340,17 +343,17 @@ step
 step
     .goto Loch Modan,24.76,18.40
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
+    .accept 307 >>Accept Filthy Paws
+    .target Mountaineer Stormpike
+    .maxlevel 21
+step
+    .goto Loch Modan,24.76,18.40
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
     .turnin 1339 >>Turn in Mountaineer Stormpike's Task
     .turnin -353,1 >>Turn in Stormpike's Delivery if you have it
     .accept 1338 >>Accept Stormpike's Order
     .target Mountaineer Stormpike
     *Stormpike's Order: keep it, you turn it in when you go to Furen Longbeard in Stormwind City
-step
-    .goto Loch Modan,24.76,18.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
-    .accept 307 >>Accept Filthy Paws
-    .target Mountaineer Stormpike
-    .maxlevel 21
 step
     .goto Loch Modan,35.30,24.38
     >>Open |cRXP_PICK_Miners' League Crates|r. Loot |cRXP_LOOT_Miners' Gear|r (Filthy Paws)

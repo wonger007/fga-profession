@@ -25,6 +25,7 @@ step
     .accept 1100 >>Accept Lonebrow's Journal
     *Lonebrow's Journal: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
     *Lonebrow's Journal: needed for quests in Razorfen Kraul
+    .maxlevel 42
 step
     .goto Thousand Needles,34.40,40.10
     >>Click |cRXP_PICK_Scrolls|r
@@ -41,6 +42,7 @@ step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .turnin -1112,1 >>Turn in Parts for Kravel if you have it
+    .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
     .accept 1111 >>Accept Wharfmaster Dizzywig
     .target Kravel Koalbeard
     *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
@@ -51,12 +53,6 @@ step
     .target Kravel Koalbeard
     *Only if you have done Parts for Kravel (1112, starts in The Barrens)
     .isQuestTurnedIn 1112
-step
-    .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
-    .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
-    .target Kravel Koalbeard
-    .isOnQuest 1117
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r

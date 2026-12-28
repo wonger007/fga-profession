@@ -173,6 +173,8 @@ ESCORT = re.compile(
     r"escort|protect|defend|escape|rescue|break|march$|must reach|help .*\b(find|reach|get|to)\b|lead .* safely|^(take|free|save) ", re.I
 )
 ESCORTS = {452, 1273, 1560, 1699, 4121, 4901, 4966, 5944, 93585, 94927, 95753, 98252}  # they, or a clock, start on accepting
+# A quest whose listed objective is a person, or nothing at all, while its text asks for a fight or an escort.
+FIGHT = re.compile(r"\b(kill|slay|defeat|subdue|destroy|escort)\b", re.I)
 # Quests that want an item used on animals that live on: roundups, cures and tests.
 USE_ON = {2926, 2944, 4729, 2118, 4506, 5561, 6124, 6129, 6661, 9051}
 GIVEN = {8523}  # items the quest hands over although the data doesn't say so: the Field Testing Kit
@@ -1754,7 +1756,8 @@ class Writer:
     def last_level(self, q: int) -> int | None:
         """The last level to do a quest at. None: always, as it is only talking, or is never gray."""
         only_talk = all(goal["verb"] in ("talk", "have") for goal in self.w.goals(q))
-        if only_talk and not any(row[0] == "drop-npc" for row in self.w.givers(q, "startedBy")):
+        looted = any(row[0] in ("drop-npc", "drop-object", "drop-somewhere") for row in self.w.givers(q, "startedBy"))
+        if only_talk and not looted and q not in ESCORTS and not FIGHT.search(self.w.text(q)):
             return None
         return last_green(self.w.quests[q].get("questLevel") or 0)
 
@@ -1789,7 +1792,8 @@ class Writer:
         """Skip the step when the quests it needs, done in another guide, aren't turned in."""
         out = []
         for alternatives in self.g.outside.get(q, ()):
-            out.append(".isQuestTurnedIn " + ",".join(str(p) for p in alternatives))
+            whole = next((a for a in self.w.prereqs(q) if set(alternatives) <= set(a)), alternatives)
+            out.append(".isQuestTurnedIn " + ",".join(str(p) for p in whole))
         out += [".isQuestTurnedIn " + ",".join(str(p) for p in alternatives) for alternatives in self.after_unsure(q)]
         if self.w.quests[q].get("parentQuest") in self.unsure:
             out.append(f".isOnQuest {self.w.quests[q]['parentQuest']}")
@@ -1919,9 +1923,13 @@ class Writer:
                 i = j
             else:
                 j = i + 1
-                while j < len(self.nodes) and self.same_npc(node, self.nodes[j]):
+                together = self.same_place if self.unsure else self.same_npc
+                while j < len(self.nodes) and together(node, self.nodes[j]):
                     j += 1
-                self.talk(self.nodes[i:j])
+                if self.unsure:
+                    self.visit(self.nodes[i:j], self.nodes[j] if j < len(self.nodes) else None)
+                else:
+                    self.talk(self.nodes[i:j])
                 i = j
             self.end_keys(self.nodes[begin:i], first)
             if above:
@@ -2162,16 +2170,45 @@ class Writer:
         name = DUNGEONS[area][0]
         return f">>|cRXP_WARN_{'Enter ' + name + ' with a group' if entering else 'Still inside ' + name}|r"
 
-    def talk(self, group: list[Node]) -> None:
-        """What can be left out for being gray, or for what was, has a step of its own."""
-        apart: dict[tuple, list[Node]] = {}
-        for n in group:
-            alone = n.kind == "A" and n.quest in self.unsure
-            apart.setdefault((self.until.get(n.quest), *self.conditions(n.quest)) if alone else (), []).append(n)
-        for key in sorted(apart, key=bool):
-            self.talk_once(apart[key])
+    def same_place(self, a: Node, b: Node) -> bool:
+        """Whether two stops are with the same person or object, who starts no quest by what is looted there."""
+        return b.kind in "ATO" and None not in (a.at, b.at) and a.at[:3] == b.at[:3] and a.at[3][1] == b.at[3][1] and not any(
+            n.at[3][0].startswith("drop") for n in (a, b)
+        )
 
-    def talk_once(self, group: list[Node]) -> None:
+    def visit(self, group: list[Node], then: Node | None) -> None:
+        """All there is to do with one person. What can be left out for being gray, or for what was, has a step of its
+        own. RestedXP accepts the quests of the next step too, so what turns gray first comes first: it is passed over
+        before the player talks. An escort begins on accepting, so it comes last."""
+        index = {id(n): i for i, n in enumerate(self.g.nodes)}
+        left = list(group)
+
+        def ready(n: Node, among: list[Node]) -> bool:
+            return not any(index[id(n)] in self.g.after[index[id(m)]] for m in among if m is not n)
+
+        def key(n: Node) -> tuple:
+            if n.kind != "A" or n.quest not in self.unsure:
+                return ()
+            return (self.until.get(n.quest), *self.conditions(n.quest))
+
+        def turn(n: Node) -> int:
+            escort = n.kind == "A" and then is not None and (then.kind, then.quest) == ("D", n.quest) and self.g.is_escort(then)
+            return MAX_LEVEL + 1 if escort else (self.until.get(n.quest) if n.kind == "A" else None) or MAX_LEVEL
+
+        while left:
+            first = min((n for n in left if ready(n, left)), key=turn)
+            now, grown = [first], True
+            while grown:  # what this step opens joins it where it can
+                grown = False
+                for n in left:
+                    others = [m for m in left if m not in now]
+                    if n not in now and key(n) == key(first) and turn(n) == turn(first) and ready(n, others) and self.same_npc(first, n):
+                        now.append(n)
+                        grown = True
+            self.talk([n for n in left if n in now])
+            left = [n for n in left if n not in now]
+
+    def talk(self, group: list[Node]) -> None:
         node = group[0]
         kind, names, item = node.at[3][:3]
         inside = node.at[3][3] if len(node.at[3]) > 3 else 0
@@ -2259,15 +2296,14 @@ class Writer:
         return ZONES[area][0] if area in ZONES else DUNGEONS[area][0] if area in DUNGEONS else "another zone"
 
     def objectives(self, group: list[Node], note: str = "") -> None:
-        """All in one step while none of it is gray. From then on what is left has steps of its own."""
-        lasts = {self.until.get(n.quest) for n in group}
-        first = min(lasts - {None}, default=None)
-        self.objectives_once(group, note, [f".maxlevel {first}"] if first else [])
-        for last in sorted(lasts - {first, None}) + [None] * (first is not None and None in lasts):
+        """All in one step while none of it is gray. For the levels after that, a step with what isn't gray yet."""
+        before = 0
+        for last in sorted({self.until.get(n.quest) or MAX_LEVEL for n in group}):
             self.objectives_once(
-                [n for n in group if self.until.get(n.quest) == last], note,
-                [f".xp <{first + 1},1"] + ([f".maxlevel {last}"] if last else []),
+                [n for n in group if (self.until.get(n.quest) or MAX_LEVEL) >= last], note,
+                ([f".xp <{before + 1},1"] if before else []) + ([f".maxlevel {last}"] if last < MAX_LEVEL else []),
             )
+            before = last
 
     def objectives_once(self, group: list[Node], note: str, levels: list[str]) -> None:
         first = group[0]

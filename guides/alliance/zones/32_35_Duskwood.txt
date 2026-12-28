@@ -24,6 +24,14 @@ step
 step
     .goto Duskwood,73.54,46.82
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
+    .accept 98 >>Accept The Legend of Stalvan
+    .target Commander Althea Ebonlocke
+    *Only if you have done The Legend of Stalvan (97, in the 21-25 guide)
+    .isQuestTurnedIn 97
+    .maxlevel 43
+step
+    .goto Duskwood,73.54,46.82
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .turnin 227 >>Turn in Morgan Ladimore
     .target Commander Althea Ebonlocke
 step
@@ -31,14 +39,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
     .accept 228 >>Accept Mor'Ladim
     .target Commander Althea Ebonlocke
-    .maxlevel 43
-step
-    .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
-    .accept 98 >>Accept The Legend of Stalvan
-    .target Commander Althea Ebonlocke
-    *Only if you have done The Legend of Stalvan (97, in the 21-25 guide)
-    .isQuestTurnedIn 97
     .maxlevel 43
 step
     .goto Duskwood,77.35,36.19

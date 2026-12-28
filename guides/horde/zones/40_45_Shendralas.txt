@@ -248,17 +248,17 @@ step
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r
-    .turnin -93609 >>Turn in Forlorn Necklace
-    .target Mithera
-    .isOnQuest 93609
-step
-    .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
     .accept 93341 >>Accept Forlorn Gardens
     .target Mithera
     *Forlorn Gardens: needed for quests in Maraudon
     .isQuestTurnedIn 93394
     .maxlevel 53
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    .turnin -93609 >>Turn in Forlorn Necklace
+    .target Mithera
+    .isOnQuest 93609
 step
     .goto 2652,54.07,76.77
     >>Open |cRXP_PICK_Spectral Iron Deposit|r. Loot |cRXP_LOOT_Spectral Iron Ore|r (Spectral Iron Ore)

@@ -19,16 +19,16 @@ step
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
-    .turnin -968,1 >>Turn in The Powers Below if you have it
-    .target Gerrig Bonegrip
-    .isOnQuest 968
-step
-    .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
     .accept 971 >>Accept Knowledge in the Deeps
     .target Gerrig Bonegrip
     *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
     .maxlevel 30
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    .turnin -968,1 >>Turn in The Powers Below if you have it
+    .target Gerrig Bonegrip
+    .isOnQuest 968
 step
     .goto Ironforge,69.18,50.55
     >>Talk to |cRXP_FRIENDLY_Gnoarn|r

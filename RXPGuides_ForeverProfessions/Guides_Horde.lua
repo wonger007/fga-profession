@@ -2041,8 +2041,6 @@ step
     .skill fishing,75,1
 step
     .goto Durotar,56.1,73.4
-    >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Zansoa|r in Sen'jin Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2100,8 +2098,6 @@ step
     .skill fishing,75,1
 step
     .goto Mulgore,46.7,59.1
-    >>Start in: |cRXP_PICK_Mulgore|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Harn Longcast|r in Bloodhoof Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2159,8 +2155,6 @@ step
     .skill fishing,75,1
 step
     .goto Tirisfal Glades,65.9,59.6
-    >>Start in: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Martine Tramblay|r at Death's Watch Waystation, south-east of Brill
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2212,7 +2206,6 @@ step
 step
     .goto 2521,44.78,45.05,-1
     .goto 2521,63.2,75.7,-1
-    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Belandiel Farflight::254360|r in Shen'dar Village or |cRXP_FRIENDLY_Baelann Swiftcurrent|r in Valanaar
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2271,6 +2264,8 @@ step
 step
     #label travel1
     .goto The Barrens,46.36,73.90
+    >>Start in: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Camp Taurajo, The Barrens|r
     >>Click the |cRXP_PICK_Burned-Out Remains|r at the burned tower south of Camp Taurajo
     .accept 79007 >>Accept ... and that note you found
 step

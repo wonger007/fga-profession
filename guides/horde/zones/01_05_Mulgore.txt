@@ -135,6 +135,7 @@ step
     .collect 4851,1,781
     .use 4851
     .accept 781 >>Accept Attack on Camp Narache
+    .maxlevel 8
 step
     .goto Mulgore,56.61,88.70
     >>Click |cRXP_PICK_Ritual Fire|r
@@ -148,7 +149,7 @@ step
     .goto Mulgore,43.89,76.66
     >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r
     .turnin -757,1 >>Turn in Rite of Strength
-    .turnin 781 >>Turn in Attack on Camp Narache
+    .turnin -781 >>Turn in Attack on Camp Narache
     .target Chief Hawkwind
 step
     .goto Mulgore,43.89,76.66

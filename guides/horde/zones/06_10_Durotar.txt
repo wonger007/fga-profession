@@ -225,17 +225,17 @@ step
 step
     .goto Durotar,46.37,22.94
     >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .accept 835 >>Accept Securing the Lines (level 7)
-    .target Rezlak
-    .isQuestTurnedIn 834
-    .maxlevel 16
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
     .accept 97282 >>Accept Stormy Potential
     .target Rezlak
     .isQuestTurnedIn 97281
     .maxlevel 15
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .accept 835 >>Accept Securing the Lines (level 7)
+    .target Rezlak
+    .isQuestTurnedIn 834
+    .maxlevel 16
 step
     .goto Durotar,41.54,18.60
     >>Talk to |cRXP_FRIENDLY_Rhinag|r

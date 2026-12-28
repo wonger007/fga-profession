@@ -26,8 +26,10 @@ step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
     .turnin -511,1 >>Turn in Encrypted Letter if you have it
+    .turnin -538,1 >>Turn in Southshore if you have it
+    .turnin -540,1 >>Turn in Preserving Knowledge if you have it
     .target Loremaster Dibbs
-    .isOnQuest 511
+    .isOnQuest 511,538,540
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
@@ -36,13 +38,6 @@ step
     *Letter to Stormpike: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
     *Only if you have done Encrypted Letter (511, starts in Alterac Mountains)
     .isQuestTurnedIn 511
-step
-    .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
-    .turnin -538,1 >>Turn in Southshore if you have it
-    .turnin -540,1 >>Turn in Preserving Knowledge if you have it
-    .target Loremaster Dibbs
-    .isOnQuest 538,540
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r

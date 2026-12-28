@@ -109,15 +109,17 @@ step
     .accept 1173 >>Accept Challenge Overlord Mok'Morokk
     .target Overlord Mok'Morokk
     .isQuestTurnedIn 1172
+    .maxlevel 56
 step
     .goto Dustwallow Marsh,36.29,31.41
     >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r again (Challenge Overlord Mok'Morokk)
     .complete -1173,1
     .target Overlord Mok'Morokk
     .isOnQuest 1173
+    .maxlevel 56
 step
     .goto Dustwallow Marsh,37.15,33.09
     >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
-    .turnin -1173 >>Turn in Challenge Overlord Mok'Morokk
+    .turnin -1173,1 >>Turn in Challenge Overlord Mok'Morokk
     .target Draz'Zilb
     .isOnQuest 1173

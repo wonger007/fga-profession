@@ -64,15 +64,15 @@ step
 step
     .goto Loch Modan,32.63,49.74
     >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
-    .turnin -414,1 >>Turn in Stout to Kadrell if you have it
-    .target Mountaineer Kadrell
-    .isOnQuest 414
-step
-    .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
     .accept 416 >>Accept Rat Catching (level 10)
     .target Mountaineer Kadrell
     .maxlevel 16
+step
+    .goto Loch Modan,32.63,49.74
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
+    .turnin -414,1 >>Turn in Stout to Kadrell if you have it
+    .target Mountaineer Kadrell
+    .isOnQuest 414
 step
     .goto Loch Modan,29.58,46.82
     >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Spider Ichor|r (Thelsamar Blood Sausages)

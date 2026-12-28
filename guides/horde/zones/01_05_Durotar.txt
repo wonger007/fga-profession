@@ -21,13 +21,18 @@ step << Warlock
 step
     .goto Durotar,42.06,68.33
     >>Talk to |cRXP_FRIENDLY_Gornek|r
+    .accept 97279 >>Accept Wayward Weapons
+    .target Gornek
+    .maxlevel 6
+step
+    .goto Durotar,42.06,68.33
+    >>Talk to |cRXP_FRIENDLY_Gornek|r
     .turnin 4641 >>Turn in Your Place in the World
     .target Gornek
 step
     .goto Durotar,42.06,68.33
     >>Talk to |cRXP_FRIENDLY_Gornek|r
     .accept 788 >>Accept Cutting Teeth
-    .accept 97279 >>Accept Wayward Weapons
     .target Gornek
     .maxlevel 6
 step
@@ -345,6 +350,7 @@ step
     .collect 4881,1,830
     .use 4881
     .accept 830 >>Accept The Admiral's Orders
+    .maxlevel 12
 step
     .goto Durotar,59.20,56.74
     >>Kill |cRXP_ENEMY_Kul Tiras Marine|r (Vanquish the Betrayers)
@@ -449,9 +455,8 @@ step
 step
     .goto Durotar,51.95,43.50
     >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
-    .turnin 830 >>Turn in The Admiral's Orders
+    .turnin -830 >>Turn in The Admiral's Orders
     .turnin -784,1 >>Turn in Vanquish the Betrayers
-    .accept 831 >>Accept The Admiral's Orders
     .target Gar'Thok
 step
     .goto Durotar,51.95,43.50
@@ -460,6 +465,12 @@ step
     .target Gar'Thok
     .isQuestTurnedIn 784
     .maxlevel 13
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    .accept 831 >>Accept The Admiral's Orders
+    .target Gar'Thok
+    .isQuestTurnedIn 830
 step
     .goto Durotar,62.17,42.54
     >>Open |cRXP_PICK_Gnomish Toolbox|r. Loot |cRXP_LOOT_Gnomish Tools|r (From The Wreckage....)
@@ -489,5 +500,5 @@ step
 step
     .goto Orgrimmar,32.30,35.75
     >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .turnin 831 >>Turn in The Admiral's Orders
+    .turnin -831 >>Turn in The Admiral's Orders
     .target Nazgrel

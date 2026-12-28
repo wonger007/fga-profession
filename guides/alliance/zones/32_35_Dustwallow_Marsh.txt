@@ -145,12 +145,14 @@ step
     .accept 1324 >>Accept The Missing Diplomat
     .target Private Hendel
     .isQuestTurnedIn 1266
+    .maxlevel 47
 step
     .goto Dustwallow Marsh,45.24,24.65
     >>Talk to |cRXP_FRIENDLY_Private Hendel|r again (The Missing Diplomat)
     .complete -1324,1
     .target Private Hendel
     .isOnQuest 1324
+    .maxlevel 47
 step
     .goto Dustwallow Marsh,46.88,17.52
     >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
@@ -217,7 +219,7 @@ step
 step
     .goto Dustwallow Marsh,66.42,49.26
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r
-    .turnin -1324 >>Turn in The Missing Diplomat
+    .turnin -1324,1 >>Turn in The Missing Diplomat
     .target Archmage Tervosh
     .isOnQuest 1324
 step

@@ -359,8 +359,8 @@ step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
     .turnin -669,1 >>Turn in Sunken Treasure if you have it
+    .turnin 599 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
-    .isOnQuest 669
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
@@ -369,11 +369,6 @@ step
     *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
     *Only if you have done Sunken Treasure (669, starts in Arathi Highlands)
     .isQuestTurnedIn 669
-step
-    .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
-    .turnin 599 >>Turn in The Bloodsail Buccaneers
-    .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.00,77.13
     >>Talk to |cRXP_FRIENDLY_Kebok|r
@@ -667,6 +662,7 @@ step
     .use 4056
     .accept 624 >>Accept Cortello's Riddle
     *Cortello's Riddle: keep it, you turn it in when you go to A Soggy Scroll in Swamp of Sorrows
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,28.23,82.40
     >>Kill |cRXP_ENEMY_Bloodsail Swashbuckler|r (The Bloodsail Buccaneers)

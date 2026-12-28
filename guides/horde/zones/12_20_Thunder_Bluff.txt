@@ -47,18 +47,18 @@ step
 step
     .goto Thunder Bluff,70.14,29.52
     >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .accept 5723 >>Accept Testing an Enemy's Strength
+    .target Rahauro
+    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
+    .maxlevel 21
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
     .turnin -5724,1 >>Turn in Returning the Lost Satchel if you have it
     .accept 5722 >>Accept Searching for the Lost Satchel
     .target Rahauro
     *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
     *Searching for the Lost Satchel: done inside Ragefire Chasm. Pick it up now, finish it with a group
-step
-    .goto Thunder Bluff,70.14,29.52
-    >>Talk to |cRXP_FRIENDLY_Rahauro|r
-    .accept 5723 >>Accept Testing an Enemy's Strength
-    .target Rahauro
-    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
-    .maxlevel 21
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r

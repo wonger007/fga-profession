@@ -401,7 +401,6 @@ step
     .goto Arathi Highlands,57.68,74.65
     >>Talk to |cRXP_FRIENDLY_Skonk|r
     .turnin -79677,1 >>Turn in A Quick Grocery Run
-    .turnin -79678 >>Turn in Taste Testing
     .target Skonk
 step
     .goto Arathi Highlands,57.68,74.65
@@ -409,6 +408,11 @@ step
     .accept 79678 >>Accept Taste Testing
     .target Skonk
     .isQuestTurnedIn 79677
+step
+    .goto Arathi Highlands,57.68,74.65
+    >>Talk to |cRXP_FRIENDLY_Skonk|r
+    .turnin -79678 >>Turn in Taste Testing
+    .target Skonk
 step
     .goto Arathi Highlands,93.83,71.43
     >>Go to |cRXP_PICK_Illari Duskfeather|r and do what the quest asks (No Honor Among Thieves)

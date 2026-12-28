@@ -29,6 +29,7 @@ step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
     .turnin -121,1 >>Turn in Messenger to Stormwind if you have it
+    .turnin -144,1 >>Turn in Messenger to Westfall if you have it
     .accept 120 >>Accept Messenger to Stormwind (level 14)
     .target Magistrate Solomon
     *Messenger to Stormwind: keep it, you turn it in when you go to General Marcus Jonathan in Stormwind City
@@ -40,12 +41,6 @@ step
     *Messenger to Westfall: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
     *Only if you have done Messenger to Stormwind (121, starts in Stormwind City)
     .isQuestTurnedIn 121
-step
-    .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
-    .turnin -144,1 >>Turn in Messenger to Westfall if you have it
-    .target Magistrate Solomon
-    .isOnQuest 144
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r

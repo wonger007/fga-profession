@@ -134,8 +134,9 @@ step
     .goto Stormwind City,69.17,82.72
     >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
     .turnin -120,1 >>Turn in Messenger to Stormwind if you have it
+    .turnin -95195,1 >>Turn in Bloodied Insignia if you have it
     .target General Marcus Jonathan
-    .isOnQuest 120
+    .isOnQuest 120,95195
 step
     .goto Stormwind City,69.17,82.72
     >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
@@ -144,12 +145,6 @@ step
     *Messenger to Stormwind: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
     *Only if you have done Messenger to Stormwind (120, starts in Redridge Mountains)
     .isQuestTurnedIn 120
-step
-    .goto Stormwind City,69.17,82.72
-    >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
-    .turnin -95195,1 >>Turn in Bloodied Insignia if you have it
-    .target General Marcus Jonathan
-    .isOnQuest 95195
 step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r

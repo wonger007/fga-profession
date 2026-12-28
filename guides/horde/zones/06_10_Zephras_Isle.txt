@@ -84,6 +84,13 @@ step
 step
     .goto 2521,66.14,76.67
     >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    .accept 93949 >>Accept Bugged
+    .target Valennia Stormfist
+    .isQuestTurnedIn 93948
+    .maxlevel 13
+step
+    .goto 2521,66.14,76.67
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
     .turnin 92579 >>Turn in To Valanaar
     .target Valennia Stormfist
     .isOnQuest 92579
@@ -93,13 +100,6 @@ step
     .accept 92700 >>Accept The Grand Skyseer
     .target Valennia Stormfist
     .isQuestTurnedIn 92579
-step
-    .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
-    .accept 93949 >>Accept Bugged
-    .target Valennia Stormfist
-    .isQuestTurnedIn 93948
-    .maxlevel 13
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
@@ -392,16 +392,16 @@ step
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
-    .accept 92871 >>Accept In Service of Zephras
-    .target Ayessa Dawnsinger
-    .isQuestTurnedIn 93746
-step
-    .goto 2521,59.15,79.78
-    >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
     .accept 93740 >>Accept Blood for Blood
     .target Ayessa Dawnsinger
     .isQuestTurnedIn 93746
     .maxlevel 16
+step
+    .goto 2521,59.15,79.78
+    >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .accept 92871 >>Accept In Service of Zephras
+    .target Ayessa Dawnsinger
+    .isQuestTurnedIn 93746
 step
     .goto 2521,66.14,76.67
     >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r

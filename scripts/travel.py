@@ -247,7 +247,7 @@ def flight_point(faction: str, zone: str, x: float, y: float) -> str | None:
 
 
 # A step with one of these is skipped by some players, so the step after it can't count on them having been there.
-SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|maxlevel|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$)")
+SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|maxlevel|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$|xp \d+$)")
 
 
 def for_all_readers(step: str, intro: str) -> bool:
@@ -283,8 +283,10 @@ def name_zones(body: str, faction: str) -> str:
             here = here | set(zones)  # they know where to go
         names = [NEW_ZONES.get(zone, zone) for zone in zones]
         lines = ""
-        if zones and (not begun or len(zones) == 1 and here != set(zones)):
-            if not begun or not names_zone(step, names[0]):
+        skippable = SKIPPABLE.search(step) or not for_all_readers(step, intro)
+        start = not begun and (not here or not skippable)  # the first step, and the first one that nobody skips
+        if zones and (start or begun and len(zones) == 1 and here != set(zones)):
+            if start or not names_zone(step, names[0]):
                 lines = f"    >>{'Next stop' if begun else 'Start in'}: |cRXP_PICK_{'|r or |cRXP_PICK_'.join(names)}|r\n"
             x, y = re.search(rf"(?m)^\s*\.goto {re.escape(zones[0])},([\d.]+),([\d.]+)", at).groups()
             if len(zones) == 1 and (point := flight_point(faction, zones[0], float(x), float(y))):
@@ -293,7 +295,6 @@ def name_zones(body: str, faction: str) -> str:
             head = re.match(r"step[^\n]*\n(?:\s*(?:#|\.goto )[^\n]*\n)*", step + "\n" * (not step.endswith("\n")))[0]
             step = head + lines + step[len(head):]
         out.append(step)
-        skippable = SKIPPABLE.search(step) or not for_all_readers(step, intro)
         if places[n]:
             here = here | set(places[n]) if skippable else set(places[n])
         begun = begun or not skippable

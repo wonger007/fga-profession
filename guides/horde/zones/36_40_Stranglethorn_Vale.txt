@@ -47,17 +47,17 @@ step
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -78823,1 >>Turn in Terror of the Desert Skies if you have it
-    .target Hemet Nesingwary
-    .isOnQuest 78823
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
     .accept 196 >>Accept Raptor Mastery
     .target Hemet Nesingwary
     *Only if you have done Raptor Mastery (195, in the 31-35 guide)
     .isQuestTurnedIn 195
     .maxlevel 51
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .turnin -78823,1 >>Turn in Terror of the Desert Skies if you have it
+    .target Hemet Nesingwary
+    .isOnQuest 78823
 step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
@@ -143,17 +143,17 @@ step
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
-    .accept 95141 >>Accept Report to Rog'mar
-    .target Commander Aggro'gosh
-    *Report to Rog'mar: keep it, you turn it in when you go to Krom'rosh in Riverglades
-step
-    .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
     .accept 95773 >>Accept Enemies in the Water
     .target Commander Aggro'gosh
     *Enemies in the Water: needed for quests in The Drowned City
     .isQuestTurnedIn 95748
     .maxlevel 46
+step
+    .goto Stranglethorn Vale,32.17,28.90
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    .accept 95141 >>Accept Report to Rog'mar
+    .target Commander Aggro'gosh
+    *Report to Rog'mar: keep it, you turn it in when you go to Krom'rosh in Riverglades
 step
     .goto Stranglethorn Vale,32.12,29.24
     >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
@@ -435,8 +435,8 @@ step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
     .turnin -669,1 >>Turn in Sunken Treasure if you have it
+    .turnin 599 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
-    .isOnQuest 669
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
@@ -445,11 +445,6 @@ step
     *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
     *Only if you have done Sunken Treasure (669, starts in Arathi Highlands)
     .isQuestTurnedIn 669
-step
-    .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
-    .turnin 599 >>Turn in The Bloodsail Buccaneers
-    .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
@@ -746,6 +741,7 @@ step
     .use 4056
     .accept 624 >>Accept Cortello's Riddle
     *Cortello's Riddle: keep it, you turn it in when you go to A Soggy Scroll in Swamp of Sorrows
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,28.23,82.40
     >>Kill |cRXP_ENEMY_Bloodsail Swashbuckler|r (The Bloodsail Buccaneers)

@@ -56,15 +56,15 @@ step
 step
     .goto Tirisfal Glades,61.72,52.29
     >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
-    .accept 354 >>Accept Deaths in the Family (level 7)
-    .target Coleman Farthing
-    .maxlevel 16
-step
-    .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
     .accept 362 >>Accept The Haunted Mills (level 7)
     .target Coleman Farthing
     .maxlevel 15
+step
+    .goto Tirisfal Glades,61.72,52.29
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
+    .accept 354 >>Accept Deaths in the Family (level 7)
+    .target Coleman Farthing
+    .maxlevel 16
 step
     .goto Tirisfal Glades,61.89,52.73
     >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r
@@ -80,16 +80,16 @@ step
 step
     .goto Tirisfal Glades,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin 359 >>Turn in Forsaken Duties
-    .target Deathguard Linnea
-    .isOnQuest 359
-step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
     .accept 356 >>Accept Rear Guard Patrol
     .target Deathguard Linnea
     *Rear Guard Patrol: needed for quests in Ruins of Lordaeron
     .maxlevel 16
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin 359 >>Turn in Forsaken Duties
+    .target Deathguard Linnea
+    .isOnQuest 359
 step
     .goto Tirisfal Glades,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
@@ -520,7 +520,6 @@ step
     .goto Tirisfal Glades,22.03,44.73
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin -96899 >>Turn in Bandarion Keep
-    .turnin -96896 >>Turn in A Righteous Cause
     .target Leonid Barthalomew the Revered
 step
     .goto Tirisfal Glades,22.03,44.73
@@ -528,6 +527,11 @@ step
     .accept 96896 >>Accept A Righteous Cause (level 10)
     .target Leonid Barthalomew the Revered
     .isQuestTurnedIn 96899
+step
+    .goto Tirisfal Glades,22.03,44.73
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .turnin -96896 >>Turn in A Righteous Cause
+    .target Leonid Barthalomew the Revered
 step
     .goto Tirisfal Glades,22.03,44.73
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r

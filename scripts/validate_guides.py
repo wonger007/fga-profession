@@ -323,17 +323,19 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
             for command, form in ARGUMENTS.items():
                 if line.startswith(command + " ") and not re.fullmatch(form, line[len(command) + 1 :]):
                     errors.append(f"{path}: step {idx}: malformed {line!r}")
-            match = re.match(r"\.(accept|complete(?= -?\d)|turnin) (?:(?<=complete )-)?(\d+)", line)
+            match = re.match(r"\.(accept|complete(?= -?\d)|turnin(?= -?\d)) (-?)(\d+)", line)
             if not match:
                 continue
-            command, quest = match.group(1), int(match.group(2))
+            command, maybe, quest = match.group(1), match.group(2), int(match.group(3))
             where = f"{path}: step {idx}: quest {quest}"
             if command == "accept":
                 if quest in accepted:
                     errors.append(f"{where} is accepted twice")
+                if quest in turned_in:
+                    errors.append(f"{where} is accepted after its turn-in")
                 accepted.add(quest)
                 continue
-            if quest not in accepted and quest not in brought:
+            if quest not in accepted and quest not in brought and not (command == "turnin" and maybe):
                 errors.append(f"{where} has .{command} before .accept, and no .isOnQuest")
             if quest in turned_in:
                 errors.append(f"{where} has .{command} after it was turned in")

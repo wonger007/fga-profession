@@ -361,17 +361,17 @@ step
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
-    .turnin -97926,1 >>Turn in Making Do if you have it
-    .accept 97914 >>Accept Expanding Horizons
-    .target Thundris Windweaver
-    *Expanding Horizons: keep it, you turn it in when you go to Baros Alexston in Stormwind City
-step
-    .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
     .accept 4763 >>Accept The Blackwood Corrupted (level 15)
     .target Thundris Windweaver
     .isQuestTurnedIn 4762
     .maxlevel 24
+step
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    .turnin -97926,1 >>Turn in Making Do if you have it
+    .accept 97914 >>Accept Expanding Horizons
+    .target Thundris Windweaver
+    *Expanding Horizons: keep it, you turn it in when you go to Baros Alexston in Stormwind City
 step
     .goto Darkshore,38.11,41.17
     >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r
@@ -525,14 +525,14 @@ step
 step
     .goto Darkshore,38.54,86.05
     >>Click |cRXP_PICK_Twilight Tome|r
-    .accept 950 >>Accept Return to Onu
-    .isQuestTurnedIn 949
-step
-    .goto Darkshore,38.54,86.05
-    >>Click |cRXP_PICK_Twilight Tome|r
     .accept 98042 >>Accept It's All Fun and Games Until...
     .isQuestTurnedIn 949
     .maxlevel 23
+step
+    .goto Darkshore,38.54,86.05
+    >>Click |cRXP_PICK_Twilight Tome|r
+    .accept 950 >>Accept Return to Onu
+    .isQuestTurnedIn 949
 step
     .goto Darkshore,38.55,86.28
     >>Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r until you get |cRXP_LOOT_Book: The Powers Below|r, then use it to start the quest

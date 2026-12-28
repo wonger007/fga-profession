@@ -69,6 +69,7 @@ step
     .use 3706
     .accept 551 >>Accept The Ensorcelled Parchment
     *The Ensorcelled Parchment: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
+    .maxlevel 50
 step
     .goto Alterac Mountains,39.22,14.31
     >>Kill |cRXP_ENEMY_Nagaz|r. Loot |cRXP_LOOT_Head of Nagaz|r (Dark Council)

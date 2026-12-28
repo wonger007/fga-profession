@@ -228,15 +228,18 @@ step
     >>Talk to |cRXP_FRIENDLY_Calvin Montague|r
     .accept 590 >>Accept A Rogue's Deal
     .target Calvin Montague
+    .maxlevel 10
 step
     .goto Tirisfal Glades,38.23,56.79
     >>Talk to |cRXP_FRIENDLY_Calvin Montague|r again (A Rogue's Deal)
-    .complete 590,1
+    .complete -590,1
     .target Calvin Montague
+    .isOnQuest 590
+    .maxlevel 10
 step
     .goto Tirisfal Glades,38.23,56.79
     >>Talk to |cRXP_FRIENDLY_Calvin Montague|r
-    .turnin 590 >>Turn in A Rogue's Deal
+    .turnin -590,1 >>Turn in A Rogue's Deal
     .target Calvin Montague
 step
     .goto Tirisfal Glades,43.06,54.69
@@ -275,16 +278,16 @@ step
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
-    .accept 427 >>Accept At War With The Scarlet Crusade (level 5)
-    .target Executor Zygand
-    .maxlevel 13
-step
-    .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
     .accept 99134 >>Accept Discipline
     .accept 99141 >>Accept Patience
     .target Executor Zygand
     .maxlevel 11
+step
+    .goto Tirisfal Glades,60.59,51.76
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    .accept 427 >>Accept At War With The Scarlet Crusade (level 5)
+    .target Executor Zygand
+    .maxlevel 13
 step
     .goto Tirisfal Glades,58.47,51.39
     >>Talk to |cRXP_FRIENDLY_Deathguard Bartholomew|r

@@ -35,8 +35,9 @@ step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .turnin -3182,1 >>Turn in Proof of Deed if you have it
+    .turnin -3368,1 >>Turn in Suntara Stones if you have it
     .target Curator Thorius
-    .isOnQuest 3182
+    .isOnQuest 3182,3368
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
@@ -45,12 +46,6 @@ step
     *At Last!: keep it, you turn it in when you go to Mountaineer Pebblebitty in Loch Modan
     *Only if you have done Proof of Deed (3182, starts in Loch Modan)
     .isQuestTurnedIn 3182
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -3368,1 >>Turn in Suntara Stones if you have it
-    .target Curator Thorius
-    .isOnQuest 3368
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r

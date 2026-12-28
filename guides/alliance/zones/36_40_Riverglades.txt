@@ -30,16 +30,16 @@ step
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94877 >>Accept Saving Sunnyglade
+    .target Demar Brant
+    .maxlevel 50
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .turnin -94929,1 >>Turn in Deliver the Second Shipment if you have it
     .turnin -95315,1 >>Turn in The Riverglades Report if you have it
     .accept 94613 >>Accept My Kingdom for a Horse
     .target Demar Brant
-step
-    .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
-    .accept 94877 >>Accept Saving Sunnyglade
-    .target Demar Brant
-    .maxlevel 50
 step
     .goto 2548,65.90,81.11
     >>Click |cRXP_PICK_Wanted|r
@@ -59,12 +59,17 @@ step
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
+    .accept 94614 >>Accept Freshwater Fiends
+    .target Benjy Wheeler
+    .maxlevel 47
+step
+    .goto 2548,54.89,73.00
+    >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .turnin 94613 >>Turn in My Kingdom for a Horse
     .target Benjy Wheeler
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
-    .accept 94614 >>Accept Freshwater Fiends
     .accept 94615 >>Accept Foal Play
     .target Benjy Wheeler
     .maxlevel 47
@@ -109,13 +114,18 @@ step
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
+    .accept 94925 >>Accept A Fur Trade
+    .accept 94924 >>Accept Hunting the Hunters
+    .target Watcher Cornelius
+    .maxlevel 48
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .turnin 95983 >>Turn in A Feast for Buzzards
     .target Watcher Cornelius
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
-    .accept 94925 >>Accept A Fur Trade
-    .accept 94924 >>Accept Hunting the Hunters
     .accept 95984 >>Accept Song of the Strider
     .target Watcher Cornelius
     .maxlevel 48
@@ -223,11 +233,16 @@ step
 step
     .goto 2548,46.12,49.44
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
+    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
+    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
     >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete -94877,2
+    .complete -95562,1
+    .complete -95562,2
     .complete -94879,1
     .mob Twilight Shadowmancer
-    .isOnQuest 94877,94879
+    .mob Chogg'Zac
+    .isOnQuest 94877,95562,94879
     .xp <48,1
     .maxlevel 50
 step
@@ -238,7 +253,7 @@ step
     .complete -95562,2
     .mob Chogg'Zac
     .isOnQuest 95562
-    .xp <48,1
+    .xp <51,1
     .maxlevel 51
 step
     .goto 2548,47.70,47.30
@@ -330,15 +345,15 @@ step
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
-    .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
-    .target Wharfmaster Whizzbuzz
-    .isOnQuest 97332
-step
-    .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
     .accept 95118 >>Accept Saltwater Savages
     .target Wharfmaster Whizzbuzz
     .maxlevel 51
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 97332
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
@@ -360,14 +375,14 @@ step
 step
     .goto 2548,79.02,54.20
     >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
-    .turnin -95254,1 >>Turn in WANTED: Trapclaw
-    .target Fimbo Greasemitz
-step
-    .goto 2548,79.02,54.20
-    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
     .accept 95121 >>Accept A Taste of the Sea
     .target Fimbo Greasemitz
     .maxlevel 50
+step
+    .goto 2548,79.02,54.20
+    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
+    .turnin -95254,1 >>Turn in WANTED: Trapclaw
+    .target Fimbo Greasemitz
 step
     .goto 2548,73.72,63.15
     >>Kill |cRXP_ENEMY_Sand Crawler|r. Loot |cRXP_LOOT_Sand Crawler Meat|r (A Taste of the Sea)
@@ -632,10 +647,15 @@ step
 step
     .goto 2548,59.41,53.89
     >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
+    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
     .complete -95986,1
+    .complete -95261,1
     .use 271779
     .mob Ombassa
-    .isOnQuest 95986
+    .mob Wildplains Huntress
+    .mob Wildplains Patriarch
+    .mob Glade Viper
+    .isOnQuest 95986,95261
     .xp <49,1
     .maxlevel 51
 step
@@ -646,7 +666,7 @@ step
     .mob Wildplains Patriarch
     .mob Glade Viper
     .isOnQuest 95261
-    .xp <49,1
+    .xp <52,1
     .maxlevel 52
 step
     .goto 2548,59.53,63.97
@@ -658,17 +678,17 @@ step
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
-    .accept 94928 >>Accept A Few Furs for Friz
-    .target Watcher Cornelius
-    .isQuestTurnedIn 94925
-step
-    .goto 2548,59.53,63.97
-    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
     .accept 95064 >>Accept Preventative Measures
     .accept 95426 >>Accept Rog'mar Supplies
     .target Watcher Cornelius
     .isQuestTurnedIn 94924
     .maxlevel 48
+step
+    .goto 2548,59.53,63.97
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
+    .accept 94928 >>Accept A Few Furs for Friz
+    .target Watcher Cornelius
+    .isQuestTurnedIn 94925
 step
     .goto 2548,53.67,66.27
     >>Talk to |cRXP_FRIENDLY_Lost Horse|r
@@ -735,15 +755,15 @@ step
 step
     .goto 2548,41.18,62.92
     >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
-    .turnin 95330 >>Turn in Love Thy Neighbor
-    .target Halligan Turner
-step
-    .goto 2548,41.18,62.92
-    >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
     .accept 94842 >>Accept Unsavory Plant Food
     .accept 94931 >>Accept Stolen Saws
     .target Halligan Turner
     .maxlevel 47
+step
+    .goto 2548,41.18,62.92
+    >>Talk to |cRXP_FRIENDLY_Halligan Turner|r
+    .turnin 95330 >>Turn in Love Thy Neighbor
+    .target Halligan Turner
 step
     .goto 2548,41.41,64.46
     >>Talk to |cRXP_FRIENDLY_Hurley|r
@@ -753,15 +773,15 @@ step
 step
     .goto 2548,39.57,74.67
     >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
-    .accept 94679 >>Accept Snargl's Snout
-    .target Cedric Dalton
-    .maxlevel 50
-step
-    .goto 2548,39.57,74.67
-    >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
     .accept 94678 >>Accept Gnoll Infestation
     .target Cedric Dalton
     .maxlevel 47
+step
+    .goto 2548,39.57,74.67
+    >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r
+    .accept 94679 >>Accept Snargl's Snout
+    .target Cedric Dalton
+    .maxlevel 50
 step
     .goto 2548,43.33,82.68
     >>Talk to |cRXP_FRIENDLY_Robbie Holmsby|r
@@ -1224,16 +1244,16 @@ step
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
-    .accept 95219 >>Accept From Port to Port
-    .target Friz Frazzlespark
-    *From Port to Port: keep it, you turn it in when you go to Mardrack Greenwell in Feralas
-step
-    .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
     .accept 95288 >>Accept Smuggler's Paradise
     .target Friz Frazzlespark
     .isQuestTurnedIn 94928
     .maxlevel 53
+step
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    .accept 95219 >>Accept From Port to Port
+    .target Friz Frazzlespark
+    *From Port to Port: keep it, you turn it in when you go to Mardrack Greenwell in Feralas
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r

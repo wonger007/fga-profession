@@ -27,17 +27,17 @@ step
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
-    .accept 516 >>Accept Beren's Peril
-    .target Shadow Priest Allister
-    .maxlevel 27
-step
-    .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
     .accept 95981 >>Accept Watching the Roads
     .target Shadow Priest Allister
     *Only if you have done Dalaran's Intentions (482, in the 11-15 guide)
     .isQuestTurnedIn 482
     .maxlevel 26
+step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    .accept 516 >>Accept Beren's Peril
+    .target Shadow Priest Allister
+    .maxlevel 27
 step
     .goto Silverpine Forest,44.52,43.02
     >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r

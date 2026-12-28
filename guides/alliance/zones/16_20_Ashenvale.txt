@@ -21,15 +21,15 @@ step
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
-    .turnin -1133,1 >>Turn in Journey to Astranaar if you have it
-    .target Shindrell Swiftfire
-    .isOnQuest 1133
-step
-    .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .accept 1008 >>Accept The Zoram Strand
     .target Shindrell Swiftfire
     .maxlevel 25
+step
+    .goto Ashenvale,34.67,48.84
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    .turnin -1133,1 >>Turn in Journey to Astranaar if you have it
+    .target Shindrell Swiftfire
+    .isOnQuest 1133
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r

@@ -26,6 +26,7 @@ step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
     .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
+    .turnin -95033,1 >>Turn in On the Other Side if you have it
     .accept 3121 >>Accept A Strange Request
     .target Witch Doctor Uzer'i
     *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
@@ -37,12 +38,6 @@ step
     *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
     .isQuestTurnedIn 3122
     .maxlevel 58
-step
-    .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
-    .turnin -95033,1 >>Turn in On the Other Side if you have it
-    .target Witch Doctor Uzer'i
-    .isOnQuest 95033
 step
     .goto Feralas,66.99,47.23
     >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
