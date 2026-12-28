@@ -157,7 +157,7 @@ step
     .accept 7481 >>Accept Elven Legends
     .target Sage Korolusk
 step
-    #completewith inside1
+    #completewith inside3
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
@@ -166,7 +166,7 @@ step
     .complete -7481,1
     .use 18539
 step << Warlock
-    #completewith inside2
+    #completewith inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
@@ -175,12 +175,19 @@ step << Warlock
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
 step << Warlock
-    #completewith inside1
+    #completewith inside3
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
     .complete -7631,1
     .mob Xorothian Dreadsteed
+step
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>Chase |cRXP_ENEMY_Pusillin|r through the east wing and kill him. Loot the |cRXP_LOOT_Crescent Key|r: it opens the west and north wings. One in the group is enough
+    .itemcount 18249,<1
+    .collect 18249,1
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Enter Dire Maul with a group|r
@@ -206,6 +213,7 @@ step
     .complete -7489,1
     .mob Lethtendris
 step
+    #label inside1
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Shen'dralar Ancient|r
@@ -214,6 +222,7 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     .complete -7461,1
     .mob Immol'thar
@@ -231,6 +240,21 @@ step
     .accept 7877 >>Accept The Treasure of the Shen'dralar (level 56)
     .target Shen'dralar Ancient
 step
+    #completewith inside2
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>The ogres of the north wing drop the |cRXP_LOOT_Gordok Courtyard Key|r: it opens the door to the courtyard
+    .itemcount 18266,<1
+    .collect 18266,1
+step
+    #completewith inside2
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>|cRXP_ENEMY_Guard Mol'dar|r drops the |cRXP_LOOT_Gordok Inner Door Key|r. If you leave the guards alive for the tribute, a Rogue can pick the lock
+    .itemcount 18268,<1
+    .collect 18268,1
+step
+    #label inside2
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
@@ -441,7 +465,7 @@ step
     .turnin 7703 >>Turn in Unfinished Gordok Business
     .target Captain Kromcrush
 step
-    #label inside1
+    #label inside3
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
@@ -453,7 +477,7 @@ step << Warlock
     .complete -7631,1
     .mob Xorothian Dreadsteed
 step << Warlock
-    #label inside2
+    #label inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r

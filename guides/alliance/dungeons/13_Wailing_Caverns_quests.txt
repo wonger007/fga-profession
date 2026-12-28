@@ -82,6 +82,7 @@ step
     #label inside1
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
+    >>Once Lord Cobrahn, Lady Anacondra, Lord Pythas and Lord Serpentis are dead, talk to the Disciple of Naralex by the entrance and protect him: Mutanus comes at the end
     >>Kill |cRXP_ENEMY_Mutanus the Devourer|r (elite, bring help) until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981

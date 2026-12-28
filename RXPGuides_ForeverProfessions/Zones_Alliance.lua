@@ -30566,6 +30566,7 @@ step
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    *The Skeleton Key opens the gate of Scholomance
     .turnin 5505 >>Turn in The Key to Scholomance
     .target Alchemist Arbington
     .isOnQuest 5505

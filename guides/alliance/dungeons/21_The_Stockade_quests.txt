@@ -46,6 +46,14 @@ step
     .accept 377 >>Accept Crime and Punishment (level 22)
     .target Councilman Millstipe
 step
+    #completewith inside1
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_On the way in The Deadmines|r
+    >>Open |cRXP_PICK_Defias Gunpowder|r. Loot |cRXP_LOOT_Defias Gunpowder|r and use it on the |cRXP_PICK_Defias Cannon|r: it blows open the door to the ship
+    .itemcount 5397,<1
+    .collect 5397,1
+step
+    #label inside1
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
     >>Kill |cRXP_ENEMY_Edwin VanCleef|r (elite, bring help) until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
@@ -72,7 +80,7 @@ step
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
 step
-    #completewith inside1
+    #completewith inside2
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Along the way in The Stockade|r
     >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
@@ -107,7 +115,7 @@ step
     .complete -391,1
     .mob Bazil Thredd
 step
-    #label inside1
+    #label inside2
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Still inside The Stockade|r
     >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)

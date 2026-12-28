@@ -56,19 +56,26 @@ step
     .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .target Sully McCleary
 step
-    #completewith inside1
+    #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Do what the quest log asks here (A Bit of Wet Work)
     +A Bit of Wet Work: done
 step
-    #completewith inside2
+    #completewith inside3
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r or do what the quest asks there (The Secret Prison)
     .complete -95262,2
     .target Mason Connery
 step
+    #completewith inside1
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_On the way in Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Overseer Wrex|r: his keyring opens the gate to the next level
+    +Done
+step
+    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
@@ -81,7 +88,7 @@ step
     .complete -96335,1
     .mob The Questioner
 step
-    #label inside2
+    #label inside3
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Blazeroar|r (The Secret Prison)
@@ -102,7 +109,7 @@ step
     .turnin 95262 >>Turn in The Secret Prison
     .accept 95263 >>Accept Somber News (level 48)
 step
-    #label inside1
+    #label inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r

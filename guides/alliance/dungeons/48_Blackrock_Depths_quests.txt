@@ -292,7 +292,7 @@ step
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
-    #completewith inside1
+    #completewith inside3
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
@@ -301,6 +301,21 @@ step
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
 step
+    #completewith inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #completewith inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Collect 12 |cRXP_LOOT_Relic Coffer Keys|r in the whole group, from the Dark Iron dwarves in here. Open all the |cRXP_PICK_Relic Coffers|r in the Black Vault with them, then kill |cRXP_ENEMY_Watchman Doomgrip|r, who shows up: the Heart of the Mountain is in the safe he guards
+    .itemcount 11078,<12
+    .collect 11078,12
+step
+    #label inside1
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
@@ -328,6 +343,12 @@ step
     .accept 4242 >>Accept Abandoned Hope
     .target Marshal Windsor
 step
+    #label inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
+    .complete -4123,1
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Fineous Darkvire|r. Loot |cRXP_LOOT_Ironfel|r (Dark Iron Legacy)
@@ -337,12 +358,8 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Click |cRXP_PICK_Monument of Franclorn Forgewright|r
+    *The Shadowforge Key opens shortcuts in Blackrock Depths
     .turnin 3802 >>Turn in Dark Iron Legacy
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
-    .complete -4123,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -376,7 +393,7 @@ step
     .complete -4136,1
     .mob Ribbly Screwspigot
 step
-    #label inside1
+    #label inside3
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
@@ -445,6 +462,14 @@ step
     .turnin 4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
 step
+    #completewith inside4
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #label inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
@@ -492,6 +517,15 @@ step
     .turnin 4201 >>Turn in The Love Potion
     .target Mistress Nagmara
 step
+    #completewith inside5
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>To leave the Grim Guzzler by the back door, buy |cRXP_LOOT_Dark Iron Ale Mugs|r at the bar and give them to Private Rocknot until |cRXP_ENEMY_Phalanx|r breaks it open, or do Mistress Nagmara's quest for a love potion and she opens it
+    >>In the Lyceum, kill the two |cRXP_ENEMY_Shadowforge Flame Keepers|r, loot a |cRXP_LOOT_Shadowforge Torch|r from each and light both braziers: that opens the way to |cRXP_ENEMY_Magmus|r and the Emperor
+    .itemcount 11885,<2
+    .collect 11885,2
+step
+    #label inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)

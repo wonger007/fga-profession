@@ -284,6 +284,13 @@ step
     .complete -2040,1
     .mob Sneed's Shredder
 step
+    #completewith inside1
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_On the way in The Deadmines|r
+    >>Open |cRXP_PICK_Defias Gunpowder|r. Loot |cRXP_LOOT_Defias Gunpowder|r and use it on the |cRXP_PICK_Defias Cannon|r: it blows open the door to the ship
+    .itemcount 5397,<1
+    .collect 5397,1
+step
     #label inside1
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Still inside The Deadmines|r

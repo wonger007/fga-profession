@@ -166,12 +166,42 @@ step
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
 step
+    .goto Desolace,28.15,62.39
+    >>Kill |cRXP_ENEMY_The Nameless Prophet|r in the cave before the portals of Maraudon. Loot the |cRXP_LOOT_Amulet of Spirits|r (The Pariah's Instructions)
+    .collect 17757,1
+    .mob The Nameless Prophet
+    .isOnQuest 7067
+step
+    .goto Desolace,29.66,60.48
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Kolk|r, then kill |cRXP_ENEMY_Kolk|r. Loot the |cRXP_LOOT_Gem of the First Khan|r (The Pariah's Instructions)
+    .collect 17761,1
+    .use 17757
+    .mob Spirit of Kolk
+    .mob Kolk
+    .isOnQuest 7067
+step
+    .goto Desolace,29.43,56.93
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Gelk|r, then kill |cRXP_ENEMY_Gelk|r. Loot the |cRXP_LOOT_Gem of the Second Khan|r (The Pariah's Instructions)
+    .collect 17762,1
+    .use 17757
+    .mob Spirit of Gelk
+    .mob Gelk
+    .isOnQuest 7067
+step
+    .goto Desolace,35.79,60.43
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Magra|r, then kill |cRXP_ENEMY_Magra|r. Loot the |cRXP_LOOT_Gem of the Third Khan|r (The Pariah's Instructions)
+    .collect 17763,1
+    .use 17757
+    .mob Spirit of Magra
+    .mob Magra
+    .isOnQuest 7067
+step
     #completewith inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Along the way in Maraudon|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
-    >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete -7028,1
     .complete -7041,1
@@ -219,6 +249,7 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
+    *The Scepter of Celebras opens a portal near the entrance on later runs, straight to the inner part of Maraudon
     .turnin 7046 >>Turn in The Scepter of Celebras
     .target Celebras the Redeemed
 step
@@ -239,7 +270,7 @@ step
     >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
-    >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete -7028,1
     .complete -7041,1

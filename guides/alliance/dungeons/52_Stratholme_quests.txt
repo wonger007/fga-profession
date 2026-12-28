@@ -64,6 +64,11 @@ step
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
+    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
+    .itemcount 13704,<1
+    +I have it, or somebody in my group can open it
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
     +Doctor Theolen Krastinov, the Butcher: part 1 done
@@ -97,8 +102,10 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Put the |cRXP_LOOT_Blood of Innocents|r, which the quest gives you, in the |cRXP_PICK_brazier|r on the porch to summon him
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
     .complete -5384,1
+    .use 13523
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -273,6 +280,11 @@ step
     .accept 5282 >>Accept The Restless Souls (level 55)
     .target Egan
 step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>The Scarlet Bastion in Stratholme is locked. Somebody in the group needs |cRXP_LOOT_The Scarlet Key|r, from |cRXP_PICK_Doan's Strongbox|r in the Library of the Scarlet Monastery, or a high Lockpicking skill
+    .itemcount 7146,<1
+    +I have it, or somebody in my group can open it
+step
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
@@ -321,6 +333,13 @@ step
     >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
     .complete -5214,1
     .mob Ezra Grimm
+step
+    #completewith next
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_On the way in Stratholme|r
+    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
+    .itemcount 12382,<1
+    .collect 12382,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -508,6 +527,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
     .turnin 5213 >>Turn in The Active Agent
     .target Betina Bigglezink
+step
+    #completewith next
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_On the way in Stratholme|r
+    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
+    .itemcount 12382,<1
+    .collect 12382,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r

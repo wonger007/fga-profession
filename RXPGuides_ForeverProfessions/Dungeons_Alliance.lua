@@ -438,6 +438,13 @@ step
     .complete -2040,1
     .mob Sneed's Shredder
 step
+    #completewith inside1
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_On the way in The Deadmines|r
+    >>Open |cRXP_PICK_Defias Gunpowder|r. Loot |cRXP_LOOT_Defias Gunpowder|r and use it on the |cRXP_PICK_Defias Cannon|r: it blows open the door to the ship
+    .itemcount 5397,<1
+    .collect 5397,1
+step
     #label inside1
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Still inside The Deadmines|r
@@ -620,6 +627,7 @@ step
     #label inside1
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Enter Wailing Caverns with a group|r
+    >>Once Lord Cobrahn, Lady Anacondra, Lord Pythas and Lord Serpentis are dead, talk to the Disciple of Naralex by the entrance and protect him: Mutanus comes at the end
     >>Kill |cRXP_ENEMY_Mutanus the Devourer|r (elite, bring help) until you get |cRXP_LOOT_Glowing Shard|r, then use it to start the quest
     .mob Mutanus the Devourer
     .collect 10441,1,6981
@@ -1152,6 +1160,13 @@ step
     >>Kernobee Rescue (A Fine Mess)
     .complete -2904,1
 step
+    #completewith next
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_On the way in Gnomeregan|r
+    >>|cRXP_ENEMY_Electrocutioner 6000|r drops the |cRXP_LOOT_Workshop Key|r. It opens the back door, a shortcut on later runs
+    .itemcount 6893,<1
+    .collect 6893,1
+step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Open |cRXP_PICK_Matrix Punchograph 3005-D|r. Loot |cRXP_LOOT_Prismatic Punch Card|r (Data Rescue)
@@ -1575,6 +1590,14 @@ step
     .accept 377 >>Accept Crime and Punishment (level 22)
     .target Councilman Millstipe
 step
+    #completewith inside1
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_On the way in The Deadmines|r
+    >>Open |cRXP_PICK_Defias Gunpowder|r. Loot |cRXP_LOOT_Defias Gunpowder|r and use it on the |cRXP_PICK_Defias Cannon|r: it blows open the door to the ship
+    .itemcount 5397,<1
+    .collect 5397,1
+step
+    #label inside1
     .goto Westfall,42.50,71.70
     >>Next stop: |cRXP_PICK_Westfall|r
     >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
@@ -1605,7 +1628,7 @@ step
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
 step
-    #completewith inside1
+    #completewith inside2
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Along the way in The Stockade|r
     >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
@@ -1640,7 +1663,7 @@ step
     .complete -391,1
     .mob Bazil Thredd
 step
-    #label inside1
+    #label inside2
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Still inside The Stockade|r
     >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)
@@ -2214,7 +2237,7 @@ step << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
 step << Rogue
-    #completewith inside1
+    #completewith inside2
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Along the way in Scarlet Monastery|r
     >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
@@ -2240,6 +2263,14 @@ step << Mage
     >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
     .complete -1951,1
 step
+    #completewith inside1
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_On the way in Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_Arcanist Doan|r in the Library, then open |cRXP_PICK_Doan's Strongbox|r behind him. Loot |cRXP_LOOT_The Scarlet Key|r: it opens the doors of the Armory and the Cathedral. One in the group is enough
+    .itemcount 7146,<1
+    .collect 7146,1
+step
+    #label inside1
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_Herod|r (In the Name of the Light)
@@ -2252,7 +2283,7 @@ step
     .complete -1053,2
     .mob Scarlet Commander Mograine
 step
-    #label inside1
+    #label inside2
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (In the Name of the Light)
@@ -2730,6 +2761,15 @@ step
     *Reclaimed Treasures: outside the instance, before you go in
     .complete 1360,1
 step
+    #completewith inside1
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_On the way in Uldaman|r
+    >>Open |cRXP_PICK_Baelog's Chest|r. Loot |cRXP_LOOT_Gni'kiv Medallion|r
+    >>Kill |cRXP_ENEMY_Revelosh|r. Loot |cRXP_LOOT_The Shaft of Tsol|r
+    >>Combine the two to the |cRXP_LOOT_Staff of Prehistoria|r and use it in the Map Chamber: it opens the door to |cRXP_ENEMY_Ironaya|r. One in the group is enough
+    .itemcount 7733,<1
+    .collect 7733,1
+step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Talk to |cRXP_FRIENDLY_Baelog|r
@@ -2749,6 +2789,7 @@ step
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems)
     .complete -2201,3
 step
+    #label inside1
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Explore the Hidden Chamber (The Hidden Chamber)
@@ -3468,12 +3509,42 @@ step
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
 step
+    .goto Desolace,28.15,62.39
+    >>Kill |cRXP_ENEMY_The Nameless Prophet|r in the cave before the portals of Maraudon. Loot the |cRXP_LOOT_Amulet of Spirits|r (The Pariah's Instructions)
+    .collect 17757,1
+    .mob The Nameless Prophet
+    .isOnQuest 7067
+step
+    .goto Desolace,29.66,60.48
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Kolk|r, then kill |cRXP_ENEMY_Kolk|r. Loot the |cRXP_LOOT_Gem of the First Khan|r (The Pariah's Instructions)
+    .collect 17761,1
+    .use 17757
+    .mob Spirit of Kolk
+    .mob Kolk
+    .isOnQuest 7067
+step
+    .goto Desolace,29.43,56.93
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Gelk|r, then kill |cRXP_ENEMY_Gelk|r. Loot the |cRXP_LOOT_Gem of the Second Khan|r (The Pariah's Instructions)
+    .collect 17762,1
+    .use 17757
+    .mob Spirit of Gelk
+    .mob Gelk
+    .isOnQuest 7067
+step
+    .goto Desolace,35.79,60.43
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Magra|r, then kill |cRXP_ENEMY_Magra|r. Loot the |cRXP_LOOT_Gem of the Third Khan|r (The Pariah's Instructions)
+    .collect 17763,1
+    .use 17757
+    .mob Spirit of Magra
+    .mob Magra
+    .isOnQuest 7067
+step
     #completewith inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Along the way in Maraudon|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
-    >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete -7028,1
     .complete -7041,1
@@ -3521,6 +3592,7 @@ step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
+    *The Scepter of Celebras opens a portal near the entrance on later runs, straight to the inner part of Maraudon
     .turnin 7046 >>Turn in The Scepter of Celebras
     .target Celebras the Redeemed
 step
@@ -3541,7 +3613,7 @@ step
     >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
-    >>Get |cRXP_LOOT_Amulet of Union|r. Check the quest log for where (The Pariah's Instructions)
+    >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete -7028,1
     .complete -7041,1
@@ -3692,6 +3764,19 @@ step
     .goto The Hinterlands,48.98,68.66
     >>Search the Altar of Zul (The Altar of Zul)
     .complete 2989,1
+step
+    .goto The Hinterlands,48.64,68.24
+    >>|cRXP_WARN_Needed inside Zul'Farrak, to summon Gahz'rilla. One in the group is enough, and it works on every later run|r
+    >>Kill |cRXP_ENEMY_Qiaga the Keeper|r (elite, bring help) at the top of the Altar of Zul. Loot the |cRXP_LOOT_Sacred Mallet|r (Gahz'rilla)
+    .itemcount 9240,<1
+    .collect 9241,1
+    .mob Qiaga the Keeper
+step
+    .goto The Hinterlands,59.68,77.83
+    >>Use the |cRXP_LOOT_Sacred Mallet|r at the |cRXP_PICK_altar|r at the very top of Jintha'Alor. It becomes the |cRXP_LOOT_Mallet of Zul'Farrak|r. The way up is full of elites, bring help (Gahz'rilla)
+    .itemcount 9240,<1
+    .collect 9240,1
+    .use 9241
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
@@ -3866,8 +3951,10 @@ step
     #label inside1
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Use the |cRXP_LOOT_Mallet of Zul'Farrak|r at the |cRXP_PICK_Gong of Zul'Farrak|r by the pool to summon |cRXP_ENEMY_Gahz'rilla|r. One in the group is enough
     >>Kill |cRXP_ENEMY_Gahz'rilla|r. Loot |cRXP_LOOT_Gahz'rilla's Electrified Scale|r (Gahz'rilla)
     .complete -2770,1
+    .use 9240
     .mob Gahz'rilla
 step
     .goto Tanaris,38.70,20.10
@@ -4681,6 +4768,7 @@ step
 step << Druid
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>Click the serpent statues on the balconies above in this order to summon him: south, north, southwest, southeast, northwest, northeast
     >>Kill |cRXP_ENEMY_Atal'alarion|r. Loot |cRXP_LOOT_Putrid Vine|r (A Better Ingredient)
     .complete -9053,1
     .mob Atal'alarion
@@ -4737,12 +4825,13 @@ step << Warrior
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
+    >>Use the |cRXP_LOOT_Egg of Hakkar|r in the Sanctum of the Fallen God. Kill the |cRXP_ENEMY_Hakkari Bloodkeepers|r and put out the four Eternal Flames with their |cRXP_LOOT_Hakkari Blood|r. Then kill the |cRXP_ENEMY_Avatar of Hakkar|r and use his |cRXP_LOOT_Essence of Hakkar|r on the egg (The God Hakkar)
     .complete -3528,1
     .use 10465
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
+    >>The way to him opens once the six trolls on the balconies are dead: Gasher, Zul'Lor, Hukku, Mijan, Zolo and Loro
     >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
     .complete -1446,1
     .mob Jammal'an the Prophet
@@ -5021,19 +5110,26 @@ step
     .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .target Sully McCleary
 step
-    #completewith inside1
+    #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Do what the quest log asks here (A Bit of Wet Work)
     +A Bit of Wet Work: done
 step
-    #completewith inside2
+    #completewith inside3
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r or do what the quest asks there (The Secret Prison)
     .complete -95262,2
     .target Mason Connery
 step
+    #completewith inside1
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_On the way in Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Overseer Wrex|r: his keyring opens the gate to the next level
+    +Done
+step
+    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
@@ -5046,7 +5142,7 @@ step
     .complete -96335,1
     .mob The Questioner
 step
-    #label inside2
+    #label inside3
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Blazeroar|r (The Secret Prison)
@@ -5067,7 +5163,7 @@ step
     .turnin 95262 >>Turn in The Secret Prison
     .accept 95263 >>Accept Somber News (level 48)
 step
-    #label inside1
+    #label inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
@@ -5735,7 +5831,7 @@ step
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
-    #completewith inside1
+    #completewith inside3
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
@@ -5744,6 +5840,21 @@ step
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
 step
+    #completewith inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #completewith inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Collect 12 |cRXP_LOOT_Relic Coffer Keys|r in the whole group, from the Dark Iron dwarves in here. Open all the |cRXP_PICK_Relic Coffers|r in the Black Vault with them, then kill |cRXP_ENEMY_Watchman Doomgrip|r, who shows up: the Heart of the Mountain is in the safe he guards
+    .itemcount 11078,<12
+    .collect 11078,12
+step
+    #label inside1
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
@@ -5773,6 +5884,12 @@ step
     .accept 4242 >>Accept Abandoned Hope
     .target Marshal Windsor
 step
+    #label inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
+    .complete -4123,1
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Fineous Darkvire|r. Loot |cRXP_LOOT_Ironfel|r (Dark Iron Legacy)
@@ -5782,12 +5899,8 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Click |cRXP_PICK_Monument of Franclorn Forgewright|r
+    *The Shadowforge Key opens shortcuts in Blackrock Depths
     .turnin 3802 >>Turn in Dark Iron Legacy
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Depths|r
-    >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
-    .complete -4123,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -5821,7 +5934,7 @@ step
     .complete -4136,1
     .mob Ribbly Screwspigot
 step
-    #label inside1
+    #label inside3
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
@@ -5918,6 +6031,14 @@ step
     .turnin 4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
 step
+    #completewith inside4
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #label inside4
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
@@ -5967,6 +6088,15 @@ step
     .turnin 4201 >>Turn in The Love Potion
     .target Mistress Nagmara
 step
+    #completewith inside5
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>To leave the Grim Guzzler by the back door, buy |cRXP_LOOT_Dark Iron Ale Mugs|r at the bar and give them to Private Rocknot until |cRXP_ENEMY_Phalanx|r breaks it open, or do Mistress Nagmara's quest for a love potion and she opens it
+    >>In the Lyceum, kill the two |cRXP_ENEMY_Shadowforge Flame Keepers|r, loot a |cRXP_LOOT_Shadowforge Torch|r from each and light both braziers: that opens the way to |cRXP_ENEMY_Magmus|r and the Emperor
+    .itemcount 11885,<2
+    .collect 11885,2
+step
+    #label inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)
@@ -6111,7 +6241,7 @@ step
     >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
+    >>Use the |cRXP_LOOT_Egg of Hakkar|r in the Sanctum of the Fallen God. Kill the |cRXP_ENEMY_Hakkari Bloodkeepers|r and put out the four Eternal Flames with their |cRXP_LOOT_Hakkari Blood|r. Then kill the |cRXP_ENEMY_Avatar of Hakkar|r and use his |cRXP_LOOT_Essence of Hakkar|r on the egg (The God Hakkar)
     .complete -3528,1
     .use 10465
 step
@@ -6235,6 +6365,14 @@ step
     .accept 4241 >>Accept Marshal Windsor
     .target Marshal Maxwell
 step
+    #completewith inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #label inside1
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
@@ -6251,6 +6389,14 @@ step
     .turnin 4242 >>Turn in Abandoned Hope
     .target Marshal Maxwell
 step
+    #completewith inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #label inside2
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
@@ -6435,7 +6581,7 @@ step
     .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
-    #completewith inside1
+    #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
@@ -6448,23 +6594,30 @@ step
     .use 12286
     .target Bloodaxe Worg Pup
 step << Shaman/Warlock/Warrior
-    #completewith inside2
+    #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98969,1
 step << Druid/Hunter/Mage
-    #completewith inside2
+    #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98970,3
 step << Paladin/Priest/Rogue
-    #completewith inside2
+    #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98974,1
+step
+    #completewith inside4
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>Take a |cRXP_LOOT_Roughshod Pike|r from the wall near the entrance, where two orcs sleep, before you get to the ogres: you need it to summon |cRXP_ENEMY_Urok Doomhowl|r
+    .itemcount 12533,<1
+    .collect 12533,1
 step
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
@@ -6474,17 +6627,12 @@ step
     .accept 4867 >>Accept Urok Doomhowl (level 55)
     .target Warosh
 step
+    #completewith inside4
     .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
-    .complete -4867,1
-    .mob Urok Doomhowl
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Warosh|r
-    .turnin 4867 >>Turn in Urok Doomhowl
-    .target Warosh
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Omokk's Head|r: you need it to summon |cRXP_ENEMY_Urok Doomhowl|r
+    .itemcount 12534,<1
+    .collect 12534,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -6511,18 +6659,6 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
-    .complete -5001,1
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Bijou|r
-    .turnin 5001 >>Turn in Bijou's Belongings
-    .accept 5002 >>Accept Message to Maxwell (level 55)
-    .target Bijou
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_War Master Voone|r. Loot |cRXP_LOOT_Gemstone of Smolderthorn|r (Seal of Ascension)
     .complete -4742,2
     .mob War Master Voone
@@ -6534,9 +6670,22 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Halycon|r (Put Her Down)
-    .complete -4701,1
-    .mob Halycon
+    >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
+    .complete -5001,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Bijou|r
+    .turnin 5001 >>Turn in Bijou's Belongings
+    .accept 5002 >>Accept Message to Maxwell (level 55)
+    .target Bijou
+step
+    #completewith inside3
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>The door to the upper part opens with a |cRXP_LOOT_Seal of Ascension|r, from the quests of the same name. One in the group is enough
+    .itemcount 12344,<1
+    .collect 12344,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -6546,11 +6695,91 @@ step
     .use 12780
     .accept 5089 >>Accept General Drakkisath's Command (level 55)
 step
+    #label inside3
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Awbee|r
+    .accept 5160 >>Accept The Matron Protectorate (level 57)
+    .target Awbee
+step
+    #label inside5
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
+    .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
+    .target Pip Quickwit
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
+    .complete -4729,1
+    .complete -4734,1
+    .use 12262
+    .use 12286
+    .target Bloodaxe Worg Pup
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Scarshield Grunt|r, |cRXP_ENEMY_Scarshield Sentry|r or |cRXP_ENEMY_Scarshield Acolyte|r. Loot |cRXP_LOOT_Unadorned Seal of Ascension|r (Seal of Ascension)
+    .complete -4742,4
+    .mob Scarshield Grunt
+    .mob Scarshield Sentry
+    .mob Scarshield Acolyte
+step
+    #label inside6
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
+    .complete -4862,1
+step << Shaman/Warlock/Warrior
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
+    .complete -98969,1
+step << Druid/Hunter/Mage
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
+    .complete -98970,3
+step << Paladin/Priest/Rogue
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
+    .complete -98974,1
+step
+    #label inside4
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Put |cRXP_LOOT_Omokk's Head|r on the |cRXP_LOOT_Roughshod Pike|r at |cRXP_PICK_Urok's Tribute Pile|r, past the spiders. He comes after waves of ogres
+    >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
+    .complete -4867,1
+    .mob Urok Doomhowl
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Warosh|r
+    .turnin 4867 >>Turn in Urok Doomhowl
+    .target Warosh
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Halycon|r (Put Her Down)
+    .complete -4701,1
+    .mob Halycon
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r. Loot |cRXP_LOOT_Gemstone of Bloodaxe|r (Seal of Ascension)
     .complete -4742,3
     .mob Overlord Wyrmthalak
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    .turnin 4742 >>Turn in Seal of Ascension
+    .accept 4743 >>Accept Seal of Ascension (level 57)
+    .target Scarshield Infiltrator
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -6577,12 +6806,6 @@ step << Paladin/Priest/Rogue
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Awbee|r
-    .accept 5160 >>Accept The Matron Protectorate (level 57)
-    .target Awbee
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Blood of the Black Dragon Champion|r (Drakefire Amulet)
     .complete -6502,1
     .mob General Drakkisath
@@ -6604,59 +6827,6 @@ step << Paladin/Priest/Rogue
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98974,3
     .mob General Drakkisath
-step
-    #label inside1
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
-    .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
-    .target Pip Quickwit
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
-    .complete -4729,1
-    .complete -4734,1
-    .use 12262
-    .use 12286
-    .target Bloodaxe Worg Pup
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Scarshield Grunt|r, |cRXP_ENEMY_Scarshield Sentry|r or |cRXP_ENEMY_Scarshield Acolyte|r. Loot |cRXP_LOOT_Unadorned Seal of Ascension|r (Seal of Ascension)
-    .complete -4742,4
-    .mob Scarshield Grunt
-    .mob Scarshield Sentry
-    .mob Scarshield Acolyte
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
-    .turnin 4742 >>Turn in Seal of Ascension
-    .accept 4743 >>Accept Seal of Ascension (level 57)
-    .target Scarshield Infiltrator
-step
-    #label inside2
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
-    .complete -4862,1
-step << Shaman/Warlock/Warrior
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
-    .complete -98969,1
-step << Druid/Hunter/Mage
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
-    .complete -98970,3
-step << Paladin/Priest/Rogue
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
-    .complete -98974,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -6788,7 +6958,7 @@ step
     .turnin 4765 >>Turn in Delivery to Ridgewell
     .target Count Remington Ridgewell
 step
-    #completewith inside3
+    #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
@@ -6815,12 +6985,20 @@ step
     .complete -5081,1
     .mob War Master Voone
 step
+    #completewith inside7
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>The door to the upper part opens with a |cRXP_LOOT_Seal of Ascension|r, from the quests of the same name. One in the group is enough
+    .itemcount 12344,<1
+    .collect 12344,1
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (Maxwell's Mission)
     .complete -5081,3
     .mob Overlord Wyrmthalak
 step
+    #label inside7
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Chromatic Carapace|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
@@ -6834,10 +7012,11 @@ step
     .complete -5102,1
     .mob General Drakkisath
 step
-    #label inside3
+    #label inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    *The Seal of Ascension opens the door to the upper part of Blackrock Spire
     .turnin 4743 >>Turn in Seal of Ascension
     .target Scarshield Infiltrator
 step
@@ -7342,7 +7521,7 @@ step << Dwarf Paladin/Human Paladin
     .complete 7643,1
     .target Merideth Carlson
 step << Dwarf Paladin/Human Paladin
-    #completewith travel11
+    #completewith inside1
     .goto Wetlands,4.24,57.21,-1
     .goto Stormwind City,22.61,56.08,-1
     .goto Stranglethorn Vale,25.90,73.10,-1
@@ -7350,7 +7529,14 @@ step << Dwarf Paladin/Human Paladin
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step << Dwarf Paladin/Human Paladin
-    #label travel11
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>Chase |cRXP_ENEMY_Pusillin|r through the east wing and kill him. Loot the |cRXP_LOOT_Crescent Key|r: it opens the west and north wings. One in the group is enough
+    .itemcount 18249,<1
+    .collect 18249,1
+step << Dwarf Paladin/Human Paladin
+    #label inside1
     .goto Feralas,59.20,45.10
     >>Next stop: |cRXP_PICK_Feralas|r
     >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
@@ -7432,6 +7618,7 @@ step << Shaman
 step
     .goto Western Plaguelands,42.66,83.77
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    *The Skeleton Key opens the gate of Scholomance
     .turnin 5803 >>Turn in Araj's Scarab
     .accept 5505 >>Accept The Key to Scholomance (level 55)
     .turnin 5505 >>Turn in The Key to Scholomance
@@ -7461,14 +7648,21 @@ step << Shaman
     .accept 97169 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Eldrun Stormbreaker
 step
-    #completewith inside1
+    .goto Western Plaguelands,69.70,73.20
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
+    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
+    .itemcount 13704,<1
+    +I have it, or somebody in my group can open it
+step
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock
-    #completewith inside1
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
@@ -7476,21 +7670,19 @@ step << Warlock
     .use 18688
     .target J'eevee
 step << Paladin/Priest/Rogue
-    #completewith inside2
+    #completewith inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
 step << Dwarf Paladin/Human Paladin
-    #completewith inside1
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
     .complete -7647,1
 step
     .goto Western Plaguelands,69.70,73.20
-    >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
     .complete -5343,3
@@ -7499,6 +7691,13 @@ step
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
     .complete -5343,4
+step
+    #completewith inside2
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_On the way in Scholomance|r
+    >>Kill |cRXP_ENEMY_Rattlegore|r. Loot the |cRXP_LOOT_Viewing Room Key|r: it opens the room for |cRXP_LOOT_Dawn's Gambit|r. One in the group is enough
+    .itemcount 13873,<1
+    .collect 13873,1
 step << Shaman
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
@@ -7506,6 +7705,7 @@ step << Shaman
     .complete -97169,1
     .mob Death Knight Darkreaver
 step
+    #label inside2
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Place Dawn's Gambit (Dawn's Gambit)
@@ -7545,15 +7745,16 @@ step
     .complete -5382,2
     .complete -5382,3
 step
-    #label inside1
+    #label inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     .complete -5343,2
 step << Paladin/Priest/Rogue
-    #label inside2
+    #label inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
+    >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
     >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
     .complete -99039,3
     .mob Darkmaster Gandling
@@ -7607,8 +7808,10 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Put the |cRXP_LOOT_Blood of Innocents|r, which the quest gives you, in the |cRXP_PICK_brazier|r on the porch to summon him
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
     .complete -5384,1
+    .use 13523
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -7848,6 +8051,11 @@ step
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
+    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
+    .itemcount 13704,<1
+    +I have it, or somebody in my group can open it
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
     +Doctor Theolen Krastinov, the Butcher: part 1 done
@@ -7881,8 +8089,10 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Put the |cRXP_LOOT_Blood of Innocents|r, which the quest gives you, in the |cRXP_PICK_brazier|r on the porch to summon him
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
     .complete -5384,1
+    .use 13523
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71
@@ -8077,6 +8287,11 @@ step
     .accept 5282 >>Accept The Restless Souls (level 55)
     .target Egan
 step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>The Scarlet Bastion in Stratholme is locked. Somebody in the group needs |cRXP_LOOT_The Scarlet Key|r, from |cRXP_PICK_Doan's Strongbox|r in the Library of the Scarlet Monastery, or a high Lockpicking skill
+    .itemcount 7146,<1
+    +I have it, or somebody in my group can open it
+step
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
@@ -8125,6 +8340,13 @@ step
     >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
     .complete -5214,1
     .mob Ezra Grimm
+step
+    #completewith next
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_On the way in Stratholme|r
+    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
+    .itemcount 12382,<1
+    .collect 12382,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -8312,6 +8534,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
     .turnin 5213 >>Turn in The Active Agent
     .target Betina Bigglezink
+step
+    #completewith next
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_On the way in Stratholme|r
+    >>|cRXP_ENEMY_Magistrate Barthilas|r drops the |cRXP_LOOT_Key to the City|r. It opens the Service Entrance, a shortcut on later runs
+    .itemcount 12382,<1
+    .collect 12382,1
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -8640,7 +8869,7 @@ step
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
 step
-    #completewith inside1
+    #completewith inside3
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
@@ -8649,7 +8878,7 @@ step
     .complete -7482,1
     .use 18539
 step << Warlock
-    #completewith inside2
+    #completewith inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
@@ -8658,12 +8887,19 @@ step << Warlock
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
 step << Warlock
-    #completewith inside1
+    #completewith inside3
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
     >>Kill |cRXP_ENEMY_Xorothian Dreadsteed|r (Dreadsteed of Xoroth)
     .complete -7631,1
     .mob Xorothian Dreadsteed
+step
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>Chase |cRXP_ENEMY_Pusillin|r through the east wing and kill him. Loot the |cRXP_LOOT_Crescent Key|r: it opens the west and north wings. One in the group is enough
+    .itemcount 18249,<1
+    .collect 18249,1
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Enter Dire Maul with a group|r
@@ -8689,6 +8925,7 @@ step
     .complete -7488,1
     .mob Lethtendris
 step
+    #label inside1
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Shen'dralar Ancient|r
@@ -8697,6 +8934,7 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     .complete -7461,1
     .mob Immol'thar
@@ -8714,6 +8952,21 @@ step
     .accept 7877 >>Accept The Treasure of the Shen'dralar (level 56)
     .target Shen'dralar Ancient
 step
+    #completewith inside2
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>The ogres of the north wing drop the |cRXP_LOOT_Gordok Courtyard Key|r: it opens the door to the courtyard
+    .itemcount 18266,<1
+    .collect 18266,1
+step
+    #completewith inside2
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>|cRXP_ENEMY_Guard Mol'dar|r drops the |cRXP_LOOT_Gordok Inner Door Key|r. If you leave the guards alive for the tribute, a Rogue can pick the lock
+    .itemcount 18268,<1
+    .collect 18268,1
+step
+    #label inside2
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
@@ -8924,7 +9177,7 @@ step
     .turnin 7703 >>Turn in Unfinished Gordok Business
     .target Captain Kromcrush
 step
-    #label inside1
+    #label inside3
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Click |cRXP_PICK_Treasure of the Shen'dralar|r
@@ -8936,7 +9189,7 @@ step << Warlock
     .complete -7631,1
     .mob Xorothian Dreadsteed
 step << Warlock
-    #label inside2
+    #label inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Dreadsteed Spirit|r

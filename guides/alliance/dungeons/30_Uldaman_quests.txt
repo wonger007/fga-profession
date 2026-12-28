@@ -231,6 +231,15 @@ step
     *Reclaimed Treasures: outside the instance, before you go in
     .complete 1360,1
 step
+    #completewith inside1
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_On the way in Uldaman|r
+    >>Open |cRXP_PICK_Baelog's Chest|r. Loot |cRXP_LOOT_Gni'kiv Medallion|r
+    >>Kill |cRXP_ENEMY_Revelosh|r. Loot |cRXP_LOOT_The Shaft of Tsol|r
+    >>Combine the two to the |cRXP_LOOT_Staff of Prehistoria|r and use it in the Map Chamber: it opens the door to |cRXP_ENEMY_Ironaya|r. One in the group is enough
+    .itemcount 7733,<1
+    .collect 7733,1
+step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Talk to |cRXP_FRIENDLY_Baelog|r
@@ -250,6 +259,7 @@ step
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems)
     .complete -2201,3
 step
+    #label inside1
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Explore the Hidden Chamber (The Hidden Chamber)

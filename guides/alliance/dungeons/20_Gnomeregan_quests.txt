@@ -134,6 +134,13 @@ step
     >>Kernobee Rescue (A Fine Mess)
     .complete -2904,1
 step
+    #completewith next
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_On the way in Gnomeregan|r
+    >>|cRXP_ENEMY_Electrocutioner 6000|r drops the |cRXP_LOOT_Workshop Key|r. It opens the back door, a shortcut on later runs
+    .itemcount 6893,<1
+    .collect 6893,1
+step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Open |cRXP_PICK_Matrix Punchograph 3005-D|r. Loot |cRXP_LOOT_Prismatic Punch Card|r (Data Rescue)

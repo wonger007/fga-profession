@@ -277,7 +277,7 @@ def check_trips(path, lines: list[str]) -> list[str]:
         close = at and any(at[0] == c[0] and max(abs(float(at[i]) - float(c[i])) for i in (1, 2)) < 5 for c in caves if c)
         return None if close else False  # by the door: neither a visit nor the end of one
 
-    inside = lambda body: any(line.startswith((f">>|cRXP_WARN_Enter {title} with", f">>|cRXP_WARN_Still inside {title}|r")) for line in body)
+    inside = lambda body: None if any(line.startswith("#completewith") for line in body) else any(line.startswith((f">>|cRXP_WARN_Enter {title} with", f">>|cRXP_WARN_Still inside {title}|r")) for line in body)
     for what, there, limits in ((title, inside, RUNS), (f"the caves before {title}", in_caves, CAVES)):
         count, limit = trips(steps, there), limits.get(key, 1)
         if count > limit:

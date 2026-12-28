@@ -59,7 +59,7 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
-    >>Get |cRXP_LOOT_Filled Egg of Hakkar|r. Check the quest log for where. You need |cRXP_LOOT_Egg of Hakkar|r for this, which the quest gives you (The God Hakkar)
+    >>Use the |cRXP_LOOT_Egg of Hakkar|r in the Sanctum of the Fallen God. Kill the |cRXP_ENEMY_Hakkari Bloodkeepers|r and put out the four Eternal Flames with their |cRXP_LOOT_Hakkari Blood|r. Then kill the |cRXP_ENEMY_Avatar of Hakkar|r and use his |cRXP_LOOT_Essence of Hakkar|r on the egg (The God Hakkar)
     .complete -3528,1
     .use 10465
 step
@@ -173,6 +173,14 @@ step
     .accept 4241 >>Accept Marshal Windsor
     .target Marshal Maxwell
 step
+    #completewith inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #label inside1
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
@@ -185,6 +193,14 @@ step
     .turnin 4242 >>Turn in Abandoned Hope
     .target Marshal Maxwell
 step
+    #completewith inside2
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Depths|r
+    >>Kill |cRXP_ENEMY_High Interrogator Gerstahn|r first. Loot the |cRXP_LOOT_Prison Cell Key|r: it opens the cells of Kharan Mighthammer, Commander Gor'shak and Marshal Windsor. One in the group is enough
+    .itemcount 11140,<1
+    .collect 11140,1
+step
+    #label inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
@@ -306,7 +322,7 @@ step
     .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
-    #completewith inside1
+    #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
@@ -319,23 +335,30 @@ step
     .use 12286
     .target Bloodaxe Worg Pup
 step << Shaman/Warlock/Warrior
-    #completewith inside2
+    #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98969,1
 step << Druid/Hunter/Mage
-    #completewith inside2
+    #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98970,3
 step << Paladin/Priest/Rogue
-    #completewith inside2
+    #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98974,1
+step
+    #completewith inside4
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>Take a |cRXP_LOOT_Roughshod Pike|r from the wall near the entrance, where two orcs sleep, before you get to the ogres: you need it to summon |cRXP_ENEMY_Urok Doomhowl|r
+    .itemcount 12533,<1
+    .collect 12533,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
@@ -343,17 +366,12 @@ step
     .accept 4867 >>Accept Urok Doomhowl (level 55)
     .target Warosh
 step
+    #completewith inside4
     .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
-    .complete -4867,1
-    .mob Urok Doomhowl
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Warosh|r
-    .turnin 4867 >>Turn in Urok Doomhowl
-    .target Warosh
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Omokk's Head|r: you need it to summon |cRXP_ENEMY_Urok Doomhowl|r
+    .itemcount 12534,<1
+    .collect 12534,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -380,18 +398,6 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
-    .complete -5001,1
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Bijou|r
-    .turnin 5001 >>Turn in Bijou's Belongings
-    .accept 5002 >>Accept Message to Maxwell (level 55)
-    .target Bijou
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_War Master Voone|r. Loot |cRXP_LOOT_Gemstone of Smolderthorn|r (Seal of Ascension)
     .complete -4742,2
     .mob War Master Voone
@@ -403,9 +409,22 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Halycon|r (Put Her Down)
-    .complete -4701,1
-    .mob Halycon
+    >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
+    .complete -5001,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Bijou|r
+    .turnin 5001 >>Turn in Bijou's Belongings
+    .accept 5002 >>Accept Message to Maxwell (level 55)
+    .target Bijou
+step
+    #completewith inside3
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>The door to the upper part opens with a |cRXP_LOOT_Seal of Ascension|r, from the quests of the same name. One in the group is enough
+    .itemcount 12344,<1
+    .collect 12344,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -415,11 +434,91 @@ step
     .use 12780
     .accept 5089 >>Accept General Drakkisath's Command (level 55)
 step
+    #label inside3
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Awbee|r
+    .accept 5160 >>Accept The Matron Protectorate (level 57)
+    .target Awbee
+step
+    #label inside5
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
+    .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
+    .target Pip Quickwit
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
+    .complete -4729,1
+    .complete -4734,1
+    .use 12262
+    .use 12286
+    .target Bloodaxe Worg Pup
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Scarshield Grunt|r, |cRXP_ENEMY_Scarshield Sentry|r or |cRXP_ENEMY_Scarshield Acolyte|r. Loot |cRXP_LOOT_Unadorned Seal of Ascension|r (Seal of Ascension)
+    .complete -4742,4
+    .mob Scarshield Grunt
+    .mob Scarshield Sentry
+    .mob Scarshield Acolyte
+step
+    #label inside6
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
+    .complete -4862,1
+step << Shaman/Warlock/Warrior
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
+    .complete -98969,1
+step << Druid/Hunter/Mage
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
+    .complete -98970,3
+step << Paladin/Priest/Rogue
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
+    .complete -98974,1
+step
+    #label inside4
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Put |cRXP_LOOT_Omokk's Head|r on the |cRXP_LOOT_Roughshod Pike|r at |cRXP_PICK_Urok's Tribute Pile|r, past the spiders. He comes after waves of ogres
+    >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
+    .complete -4867,1
+    .mob Urok Doomhowl
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Warosh|r
+    .turnin 4867 >>Turn in Urok Doomhowl
+    .target Warosh
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Halycon|r (Put Her Down)
+    .complete -4701,1
+    .mob Halycon
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r. Loot |cRXP_LOOT_Gemstone of Bloodaxe|r (Seal of Ascension)
     .complete -4742,3
     .mob Overlord Wyrmthalak
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    .turnin 4742 >>Turn in Seal of Ascension
+    .accept 4743 >>Accept Seal of Ascension (level 57)
+    .target Scarshield Infiltrator
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -446,12 +545,6 @@ step << Paladin/Priest/Rogue
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Awbee|r
-    .accept 5160 >>Accept The Matron Protectorate (level 57)
-    .target Awbee
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Blood of the Black Dragon Champion|r (Drakefire Amulet)
     .complete -6502,1
     .mob General Drakkisath
@@ -473,59 +566,6 @@ step << Paladin/Priest/Rogue
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98974,3
     .mob General Drakkisath
-step
-    #label inside1
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Pip Quickwit|r
-    .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
-    .target Pip Quickwit
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
-    .complete -4729,1
-    .complete -4734,1
-    .use 12262
-    .use 12286
-    .target Bloodaxe Worg Pup
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Kill |cRXP_ENEMY_Scarshield Grunt|r, |cRXP_ENEMY_Scarshield Sentry|r or |cRXP_ENEMY_Scarshield Acolyte|r. Loot |cRXP_LOOT_Unadorned Seal of Ascension|r (Seal of Ascension)
-    .complete -4742,4
-    .mob Scarshield Grunt
-    .mob Scarshield Sentry
-    .mob Scarshield Acolyte
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
-    .turnin 4742 >>Turn in Seal of Ascension
-    .accept 4743 >>Accept Seal of Ascension (level 57)
-    .target Scarshield Infiltrator
-step
-    #label inside2
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
-    .complete -4862,1
-step << Shaman/Warlock/Warrior
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
-    .complete -98969,1
-step << Druid/Hunter/Mage
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
-    .complete -98970,3
-step << Paladin/Priest/Rogue
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
-    .complete -98974,1
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -625,7 +665,7 @@ step
     .turnin 4765 >>Turn in Delivery to Ridgewell
     .target Count Remington Ridgewell
 step
-    #completewith inside3
+    #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
@@ -650,12 +690,20 @@ step
     .complete -5081,1
     .mob War Master Voone
 step
+    #completewith inside7
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_On the way in Blackrock Spire|r
+    >>The door to the upper part opens with a |cRXP_LOOT_Seal of Ascension|r, from the quests of the same name. One in the group is enough
+    .itemcount 12344,<1
+    .collect 12344,1
+step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (Maxwell's Mission)
     .complete -5081,3
     .mob Overlord Wyrmthalak
 step
+    #label inside7
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Chromatic Carapace|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
@@ -669,10 +717,11 @@ step
     .complete -5102,1
     .mob General Drakkisath
 step
-    #label inside3
+    #label inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
+    *The Seal of Ascension opens the door to the upper part of Blackrock Spire
     .turnin 4743 >>Turn in Seal of Ascension
     .target Scarshield Infiltrator
 step

@@ -36,6 +36,19 @@ step
     >>Search the Altar of Zul (The Altar of Zul)
     .complete 2989,1
 step
+    .goto The Hinterlands,48.64,68.24
+    >>|cRXP_WARN_Needed inside Zul'Farrak, to summon Gahz'rilla. One in the group is enough, and it works on every later run|r
+    >>Kill |cRXP_ENEMY_Qiaga the Keeper|r (elite, bring help) at the top of the Altar of Zul. Loot the |cRXP_LOOT_Sacred Mallet|r (Gahz'rilla)
+    .itemcount 9240,<1
+    .collect 9241,1
+    .mob Qiaga the Keeper
+step
+    .goto The Hinterlands,59.68,77.83
+    >>Use the |cRXP_LOOT_Sacred Mallet|r at the |cRXP_PICK_altar|r at the very top of Jintha'Alor. It becomes the |cRXP_LOOT_Mallet of Zul'Farrak|r. The way up is full of elites, bring help (Gahz'rilla)
+    .itemcount 9240,<1
+    .collect 9240,1
+    .use 9241
+step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin 2989 >>Turn in The Altar of Zul
@@ -178,8 +191,10 @@ step
     #label inside1
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
+    >>Use the |cRXP_LOOT_Mallet of Zul'Farrak|r at the |cRXP_PICK_Gong of Zul'Farrak|r by the pool to summon |cRXP_ENEMY_Gahz'rilla|r. One in the group is enough
     >>Kill |cRXP_ENEMY_Gahz'rilla|r. Loot |cRXP_LOOT_Gahz'rilla's Electrified Scale|r (Gahz'rilla)
     .complete -2770,1
+    .use 9240
     .mob Gahz'rilla
 step
     .goto Tanaris,38.70,20.10

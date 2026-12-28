@@ -160,7 +160,7 @@ step
     .mob Scarlet Magician
     .mob Scarlet Preserver
 step << Rogue
-    #completewith inside1
+    #completewith inside2
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Along the way in Scarlet Monastery|r
     >>Open |cRXP_PICK_Padlocked Reliquary|r. Loot |cRXP_LOOT_Eye of Bhossca|r (The Eye of Bhossca)
@@ -193,6 +193,14 @@ step << Mage
     >>Open |cRXP_PICK_Rituals of Power|r. Loot |cRXP_LOOT_Rituals of Power|r (Rituals of Power)
     .complete -1951,1
 step
+    #completewith inside1
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_On the way in Scarlet Monastery|r
+    >>Kill |cRXP_ENEMY_Arcanist Doan|r in the Library, then open |cRXP_PICK_Doan's Strongbox|r behind him. Loot |cRXP_LOOT_The Scarlet Key|r: it opens the doors of the Armory and the Cathedral. One in the group is enough
+    .itemcount 7146,<1
+    .collect 7146,1
+step
+    #label inside1
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_Herod|r (Into The Scarlet Monastery)
@@ -205,7 +213,7 @@ step
     .complete -1048,2
     .mob Scarlet Commander Mograine
 step
-    #label inside1
+    #label inside2
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Still inside Scarlet Monastery|r
     >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (Into The Scarlet Monastery)

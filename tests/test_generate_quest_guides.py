@@ -14,6 +14,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts
 
 import generate_quest_guides as gen  # noqa: E402
 import questiedb  # noqa: E402
+import dungeon_items  # noqa: E402
 import kill_order  # noqa: E402
 import travel  # noqa: E402
 import validate_guides as val  # noqa: E402
@@ -695,7 +696,7 @@ class KillOrder(unittest.TestCase):
         for path in sorted(gen.GUIDES_DIR.glob("*/dungeons/*.txt")):
             here, steps = "", []
             for step in re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8"))[1:]:
-                m = re.search(r"\|cRXP_WARN_(Enter|Still inside|Along the way in|Before you leave) (.*?)(?: with a group|: get what is still missing)?\|r", step)
+                m = re.search(r"\|cRXP_WARN_(Enter|Still inside|Along the way in|On the way in|Before you leave) (.*?)(?: with a group|: get what is still missing)?\|r", step)
                 if steps and (not m or m[2] != here or m[1] == "Enter" and any("WARN_Enter" in s and s.startswith("step\n") for s in steps)):
                     yield path, here, steps
                     steps = []
@@ -710,7 +711,7 @@ class KillOrder(unittest.TestCase):
         """The places in the kill order of what is killed in the step."""
         rank = kill_order.RANK[dungeon]
         kills = [re.findall(r"\|cRXP_ENEMY_([^|]*)\|r", line.split(". Loot")[0]) for line in re.findall(r">>Kill (.*)", step)]
-        return {rank[names[0]] for names in kills if all(name in rank for name in names)}
+        return {rank[names[0]] for names in kills if names and all(name in rank for name in names)}
 
     def test_knows_every_dungeon(self):
         self.assertEqual({name for name, _ in gen.DUNGEONS.values()}, set(kill_order.ORDER))
@@ -722,6 +723,8 @@ class KillOrder(unittest.TestCase):
         checked = 0
         for path, dungeon, steps in self.visits():
             for step in steps:
+                if "#completewith" in step:  # beside the others: where a key is found
+                    continue
                 self.assertLessEqual(len(self.stops(dungeon, step)), 1, (path, step))
                 checked += len(self.stops(dungeon, step))
         self.assertGreater(checked, 200)
@@ -755,6 +758,54 @@ class KillOrder(unittest.TestCase):
         for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
             for step in re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8")):
                 self.assertLessEqual(step.count("#label "), 1, (path, step))
+
+
+class DungeonItems(unittest.TestCase):
+    """Keys, summoning items and what else a dungeon asks for without a quest telling so."""
+
+    def test_the_mallet_is_fetched_before_zulfarrak_and_used_for_gahzrilla(self):
+        for faction in ("horde", "alliance"):
+            out = next((gen.GUIDES_DIR / faction / "dungeons").glob("*ZulFarrak*")).read_text(encoding="utf-8")
+            marks = [".collect 9241,1", ".collect 9240,1", "Enter Zul'Farrak", ">>Use the |cRXP_LOOT_Mallet of Zul'Farrak|r", ".complete -2770,1"]
+            self.assertEqual(sorted(marks, key=out.index), marks)
+            hinterlands = [m.start() for m in re.finditer(r"\.goto The Hinterlands", out)]
+            between = out[max(at for at in hinterlands if at < out.index("Qiaga")):out.index("Qiaga")]
+            self.assertEqual(1, between.count(".goto"), "no second trip to the Hinterlands")
+
+    def test_what_is_found_inside_is_not_asked_for_at_the_door(self):
+        items = {str(key.item): key.outside for keys in dungeon_items.KEYS.values() for key in keys if key.item}
+        checked = 0
+        for path in gen.GUIDES_DIR.glob("*/dungeons/*.txt"):
+            for step in re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8")):
+                for item in re.findall(r"\.itemcount (\d+),<", step):
+                    if item in items and not (item == "7146" and "Scarlet Bastion" not in step):
+                        checked += 1
+                        self.assertEqual("#completewith" not in step, items[item], (path, step))
+                if "WARN_On the way in" in step:
+                    self.assertIn("#completewith", step, (path, step))
+        self.assertGreater(checked, 30)
+
+    def test_a_key_shows_until_the_stop_it_is_for(self):
+        for path, dungeon, steps in KillOrder.visits():
+            for n, step in enumerate(steps):
+                if "WARN_On the way in" in step and (m := re.search(r"#completewith (inside\d+)", step)):
+                    head = step.split("\n", 1)[0]
+                    self.assertTrue(any(f"#label {m[1]}\n" in other and other.split("\n", 1)[0] in ("step", head) for other in steps[n + 1:]), (path, step))
+
+    def test_urok_comes_after_the_head_he_is_summoned_with(self):
+        for path in gen.GUIDES_DIR.glob("*/dungeons/*Blackrock_Spire*"):
+            out = path.read_text(encoding="utf-8")
+            marks = [".collect 12533,1", ".collect 12534,1", ".complete -4867,1"]
+            self.assertEqual(sorted(marks, key=out.index), marks, path)
+
+    def test_names_only_stops_that_the_kill_order_knows(self):
+        for dungeon, keys in dungeon_items.KEYS.items():
+            known = kill_order.RANK[dungeon]
+            for key in keys:
+                self.assertLessEqual({*key.opens, *filter(None, (key.at, key.beyond))}, set(known), dungeon)
+                self.assertTrue(not key.outside or key.item)
+        for dungeon, ways in dungeon_items.HOW.items():
+            self.assertLessEqual(set(ways), set(kill_order.RANK[dungeon]), dungeon)
 
 
 class Travel(unittest.TestCase):
@@ -808,17 +859,19 @@ class Travel(unittest.TestCase):
         checked = 0
         for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
             for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
-                active = {}  # label: (head, continent)
+                active = {}  # label: [(head, continent)]
                 for step in re.split(r"(?m)^(?=step\b)", guide)[1:]:
                     head = step.split("\n", 1)[0]
-                    if m := re.search(r"#completewith (travel\d+)", step):
-                        active[m[1]] = head, re.search(r"The next steps are in (.*?):", step)[1]
+                    if "The next steps are in" in step:
+                        label = re.search(r"#completewith (\w+)", step)[1]
+                        self.assertNotIn(label, active, (path, step))
+                        active[label] = head, re.search(r"The next steps are in (.*?):", step)[1]
                         continue
                     sides = {travel.CONTINENT_OF.get(z) for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", step)}
                     if len(sides) == 1 and sides != {None} and "#completewith" not in step:
                         self.assertEqual([(c, True) for c in sides], [(c, h in ("step", head)) for h, c in active.values()], (path, step))
                         checked += 1
-                    if m := re.search(r"#label (travel\d+)", step):
+                    if (m := re.search(r"#label (\w+)", step)) and m[1] in active:
                         self.assertEqual(head, active.pop(m[1])[0], (path, step))
                 self.assertEqual({}, active, path)
         self.assertGreater(checked, 5000)
@@ -945,7 +998,7 @@ class Travel(unittest.TestCase):
             for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt"):
                 body = path.read_text(encoding="utf-8").strip()
                 out = travel.add_travel(travel.name_zones(body, faction), faction)
-                left = re.sub(r"(?m)^step[^\n]*\n    #completewith travel\d+\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next steps are in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
+                left = re.sub(r"(?m)^step[^\n]*\n    #completewith (?:travel|inside)\d+\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next steps are in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
                 left = re.sub(r"(?m)^    #label travel\d+\n", "", left)
                 left = re.sub(r"(?m)^    >>(?:Start in|Next stop|Nearest flight point): [^\n]*\n", "", left)
                 self.assertEqual(body, left, path)

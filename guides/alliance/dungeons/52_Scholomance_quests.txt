@@ -286,6 +286,14 @@ step << Dwarf Paladin/Human Paladin
     .complete 7643,1
     .target Merideth Carlson
 step << Dwarf Paladin/Human Paladin
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>Chase |cRXP_ENEMY_Pusillin|r through the east wing and kill him. Loot the |cRXP_LOOT_Crescent Key|r: it opens the west and north wings. One in the group is enough
+    .itemcount 18249,<1
+    .collect 18249,1
+step << Dwarf Paladin/Human Paladin
+    #label inside1
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Enter Dire Maul with a group|r
     >>Talk to |cRXP_FRIENDLY_Ancient Equine Spirit|r
@@ -340,6 +348,7 @@ step << Shaman
 step
     .goto Western Plaguelands,42.66,83.77
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    *The Skeleton Key opens the gate of Scholomance
     .turnin 5803 >>Turn in Araj's Scarab
     .accept 5505 >>Accept The Key to Scholomance (level 55)
     .turnin 5505 >>Turn in The Key to Scholomance
@@ -363,14 +372,19 @@ step << Shaman
     .accept 97169 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Eldrun Stormbreaker
 step
-    #completewith inside1
+    .goto Western Plaguelands,69.70,73.20
+    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
+    .itemcount 13704,<1
+    +I have it, or somebody in my group can open it
+step
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock
-    #completewith inside1
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
@@ -378,13 +392,13 @@ step << Warlock
     .use 18688
     .target J'eevee
 step << Paladin/Priest/Rogue
-    #completewith inside2
+    #completewith inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
 step << Dwarf Paladin/Human Paladin
-    #completewith inside1
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Charger's Redeemed Soul|r. Check the quest log for where (Judgment and Redemption)
@@ -399,6 +413,13 @@ step
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
     .complete -5343,4
+step
+    #completewith inside2
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_On the way in Scholomance|r
+    >>Kill |cRXP_ENEMY_Rattlegore|r. Loot the |cRXP_LOOT_Viewing Room Key|r: it opens the room for |cRXP_LOOT_Dawn's Gambit|r. One in the group is enough
+    .itemcount 13873,<1
+    .collect 13873,1
 step << Shaman
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
@@ -406,6 +427,7 @@ step << Shaman
     .complete -97169,1
     .mob Death Knight Darkreaver
 step
+    #label inside2
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Place Dawn's Gambit (Dawn's Gambit)
@@ -445,15 +467,16 @@ step
     .complete -5382,2
     .complete -5382,3
 step
-    #label inside1
+    #label inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     .complete -5343,2
 step << Paladin/Priest/Rogue
-    #label inside2
+    #label inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
+    >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
     >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
     .complete -99039,3
     .mob Darkmaster Gandling
@@ -507,8 +530,10 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Put the |cRXP_LOOT_Blood of Innocents|r, which the quest gives you, in the |cRXP_PICK_brazier|r on the porch to summon him
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r (Kirtonos the Herald)
     .complete -5384,1
+    .use 13523
     .mob Kirtonos the Herald
 step
     .goto Western Plaguelands,70.22,73.71

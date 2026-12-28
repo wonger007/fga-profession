@@ -30,11 +30,17 @@ step << Rogue
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
 step << Rogue
-    #completewith inside1
+    #completewith inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Along the way in Shadowfang Keep|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
     +The Horn of Xelthos: part 2 done
+step
+    #completewith inside1
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_On the way in Shadowfang Keep|r
+    >>After |cRXP_ENEMY_Rethilgore|r, free the prisoner in the cell beside him: he opens the door to the courtyard
+    +Done
 step
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
@@ -42,12 +48,13 @@ step
     .turnin 1098 >>Turn in Deathstalkers in Shadowfang
     .target Deathstalker Vincent
 step
+    #label inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Still inside Shadowfang Keep|r
     >>Open |cRXP_PICK_The Book of Ur|r. Loot |cRXP_LOOT_The Book of Ur|r (The Book of Ur)
     .complete -1013,1
 step
-    #label inside1
+    #label inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Still inside Shadowfang Keep|r
     >>Kill |cRXP_ENEMY_Archmage Arugal|r or |cRXP_ENEMY_Arugal|r. Loot |cRXP_LOOT_Head of Arugal|r (Arugal Must Die)

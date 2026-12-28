@@ -31,7 +31,7 @@ step
     .accept 96334 >>Accept Blood Red Bandanas
     .target Sergeant Ulka
 step
-    #completewith inside1
+    #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
@@ -47,6 +47,13 @@ step
     .mob Defias Truthfinder
     .mob Defias Mercenary
 step
+    #completewith inside1
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_On the way in Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Overseer Wrex|r: his keyring opens the gate to the next level
+    +Done
+step
+    #label inside1
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Enter Alcaz Prison with a group|r
     >>Talk to |cRXP_FRIENDLY_Mason Connery|r
@@ -96,7 +103,7 @@ step
     .turnin 95454 >>Turn in The Honor of the Kor'kron
     .accept 96369 >>Accept Bad News for Folkar
 step
-    #label inside1
+    #label inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Talk to |cRXP_FRIENDLY_Commander Folkar|r

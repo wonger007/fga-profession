@@ -68,6 +68,7 @@ step
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Click the |cRXP_PICK_Fathom Stone|r under water: he shows up when you do
     >>Kill |cRXP_ENEMY_Baron Aquanis|r until you get |cRXP_LOOT_Strange Water Globe|r, then use it to start the quest
     .mob Baron Aquanis
     .collect 16782,1,6922
