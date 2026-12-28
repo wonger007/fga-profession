@@ -2175,6 +2175,8 @@ step
     .skill fishing,75,1
 step
     .goto Teldrassil,57.2,61.2
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Nyoma|r in Dolanaar
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
     .buy 6328,1 >>Buy Recipe: Longjaw Mud Snapper
@@ -2422,8 +2424,6 @@ step
     .maxskill cooking,300,1
 step
     .goto Stormwind City,78.2,53.1
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Stephen Ryback|r in the Pig and Whistle Tavern (Old Town)
     .maxskill cooking,75 >>Learn Apprentice Cooking from Stephen Ryback
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
@@ -2467,8 +2467,6 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,28.2,74.3
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Kelsey Yance|r in Booty Bay
     .buy 17062,1 >>Buy Recipe: Mithril Head Trout
     .buy 13941,1 >>Buy Recipe: Filet of Redgill
@@ -2493,7 +2491,6 @@ step
     .maxskill cooking,225,1
 step
     .goto Ashenvale,50.5,67.2
-    >>Nearest flight point: |cRXP_PICK_Astranaar, Ashenvale|r
     >>At Mystral Lake in Ashenvale (boat Booty Bay to Ratchet, fly to Astranaar, ride south-east), buy 7 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Shandrina|r (2 until Fishing 150, keep 5 for Dustwallow Marsh)
     .buy 6530,7 >>Buy 7 Nightcrawlers
     .collect 6530,7 >>Buy 7 Nightcrawlers from Shandrina

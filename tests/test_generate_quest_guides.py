@@ -925,6 +925,12 @@ class GrayQuests(unittest.TestCase):
         for text, skipped in (("Escort him home.", True), ("Speak with him.", False), ("See the destroyed tower.", False)):
             self.assertEqual(skipped, ".maxlevel" in zone({10: quest("Walk", 1, 2, objectivesText=table(text))}, gray=True), text)
 
+    def test_a_fight_left_undone_does_not_hold_up_the_guide(self):
+        out = zone({10: quest("Walk", 1, 2, objectivesText=table("Escort him home."))}, gray=True)
+        self.assertIn(".turnin -10,1 ", out)
+        out = zone({10: quest("Walk", 1, 2, objectivesText=table("Destroy it."))}, gray=True)
+        self.assertIn(".turnin -10 ", out)  # nothing the quest log could call finished
+
     def test_what_is_picked_out_of_a_chest_is_not_only_talking(self):
         with unittest.mock.patch.dict(ITEMS, {7: {"name": "Envelope", "objectDrops": table(2)}}):
             with unittest.mock.patch.dict(OBJECTS, {2: npc("Near Chest", WESTFALL, (50, 50))}):
@@ -1165,6 +1171,25 @@ class Travel(unittest.TestCase):
             used = {z for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt")
                     for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", path.read_text(encoding="utf-8"))}
             self.assertLessEqual({z for z in used if not travel.flight_point(faction, z, 50, 50)}, {"2521", "2524", "2652"}, faction)
+
+    def test_a_trip_before_the_first_step_for_everyone_is_named(self):
+        step = "step\n    .goto {},50,50\n    >>Talk\n    .accept {} >>Accept\n    .maxlevel 55\n"
+        places = ("Feralas", "Feralas", "Darnassus", "Feralas")
+        body = "#name Test\n\n" + "".join(step.format(z, n) for n, z in enumerate(places, 1)) + "step\n    .goto Feralas,50,50\n    +Go on\n"
+        out = re.split(r"(?m)^(?=step\b)", travel.name_zones(body, "Alliance"))[1:]
+        said = [(re.findall(r">>(Start in|Next stop): \|cRXP_PICK_([^|]+)", s), "Nearest flight point" in s) for s in out]
+        self.assertEqual(([("Start in", "Feralas")], True), said[0])
+        self.assertEqual(([], False), said[1])
+        self.assertEqual([("Next stop", "Darnassus")], said[2][0])
+        self.assertEqual(([("Next stop", "Feralas")], True), said[3])
+
+    def test_a_zone_is_not_named_on_every_step_that_can_be_skipped(self):
+        step = "\nstep\n    .goto {},50,50\n    >>Talk\n    .accept {} >>Accept\n    .maxlevel {}"
+        body = self.guide("Westfall", "Duskwood") + "".join(
+            step.format("Westfall", n, last) for n, last in enumerate((20, 18, 20, 25), 1)
+        ) + "\nstep\n    .goto Westfall,50,50\n    +Go on" * 2
+        # again only for who was too high a level for the steps that named it, and for whoever skipped them all
+        self.assertEqual(["Westfall", "Duskwood", "Westfall", None, None, "Westfall", "Westfall", None], self.stops(body))
 
     def test_a_first_step_without_a_place_names_the_first_zone(self):
         self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))

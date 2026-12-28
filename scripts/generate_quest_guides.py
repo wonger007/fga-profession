@@ -1757,9 +1757,13 @@ class Writer:
         """The last level to do a quest at. None: always, as it is only talking, or is never gray."""
         only_talk = all(goal["verb"] in ("talk", "have") for goal in self.w.goals(q))
         looted = any(row[0] in ("drop-npc", "drop-object", "drop-somewhere") for row in self.w.givers(q, "startedBy"))
-        if only_talk and not looted and q not in ESCORTS and not FIGHT.search(self.w.text(q)):
+        if only_talk and not looted and not self.fights(q):
             return None
         return last_green(self.w.quests[q].get("questLevel") or 0)
+
+    def fights(self, q: int) -> bool:
+        """Whether there is a fight or an escort in a quest, also where its objectives don't show it."""
+        return q in ESCORTS or bool(FIGHT.search(self.w.text(q)))
 
     def after_unsure(self, q: int) -> list[list[int]]:
         """What must be done before a quest, but may have been left out because it was gray."""
@@ -2253,7 +2257,8 @@ class Writer:
         for n in sorted(group, key=lambda n: n.kind == "A" or n.quest in taken):
             name, tag = self.name(n.quest), self.suffix(n.quest)
             if n.kind == "T" and n.quest in self.unsure:  # nothing to do without it, or when its objectives were left undone
-                undone = n.quest in self.until and any(goal["verb"] != "have" for goal in self.w.goals(n.quest))
+                escort = n.quest in ESCORTS or re.search(r"\bescort\b", self.w.text(n.quest), re.I)  # it may have no objective in the data
+                undone = n.quest in self.until and (escort or any(goal["verb"] != "have" for goal in self.w.goals(n.quest)))
                 lines.append(f".turnin -{n.quest}{',1' if undone else ''} >>Turn in {name}{tag}")
             elif n.kind == "T":
                 lines.append(f".turnin {n.quest} >>Turn in {name}{tag}")

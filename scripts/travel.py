@@ -250,6 +250,12 @@ def flight_point(faction: str, zone: str, x: float, y: float) -> str | None:
 SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|maxlevel|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$|xp \d+$)")
 
 
+def seen_until(step: str) -> int:
+    """The last level at which players see a step: 0 where that takes more than a level, such as having a quest."""
+    last = re.search(r"(?m)^\s*\.maxlevel (\d+)", step)
+    return int(last[1]) if last else 0 if SKIPPABLE.search(step) else 99
+
+
 def for_all_readers(step: str, intro: str) -> bool:
     """Whether the class and race tags of the step fit everyone the guide itself is for."""
     tags = re.match(r"step *<<(.*)", step)
@@ -273,21 +279,27 @@ def name_zones(body: str, faction: str) -> str:
     out = [intro]
     begun = False  # whether every player has had a step by now
     here: set[str] = set()  # the zones the player can be in by now
+    before: set[str] = set()  # the zones of the last step with a place
+    told = 0  # up to which level players have seen the zone they are in named
     for n, step in enumerate(steps):
         if "#completewith inside" in step or "WARN_On the way in " in step:  # beside the steps for the bosses, which say where to go
             out.append(step)
             continue
         zones, at = places[n], step
+        first = not here
         if not begun and not zones:
             zones, at = next(((later, there) for later, there in zip(places[n:], steps[n:]) if later), ([], step))
             here = here | set(zones)  # they know where to go
         names = [NEW_ZONES.get(zone, zone) for zone in zones]
         lines = ""
         skippable = SKIPPABLE.search(step) or not for_all_readers(step, intro)
-        start = not begun and (not here or not skippable)  # the first step, and the first one that nobody skips
-        if zones and (start or begun and len(zones) == 1 and here != set(zones)):
+        start = not begun and (first or not skippable)  # the first step, and the first one that nobody skips
+        moved = before != set(zones)
+        seen = seen_until(step) if for_all_readers(step, intro) else 0
+        if zones and (start or here and len(zones) == 1 and here != set(zones) and (moved or seen > told)):
+            told = max(seen, 0 if moved else told)
             if start or not names_zone(step, names[0]):
-                lines = f"    >>{'Next stop' if begun else 'Start in'}: |cRXP_PICK_{'|r or |cRXP_PICK_'.join(names)}|r\n"
+                lines = f"    >>{'Start in' if start else 'Next stop'}: |cRXP_PICK_{'|r or |cRXP_PICK_'.join(names)}|r\n"
             x, y = re.search(rf"(?m)^\s*\.goto {re.escape(zones[0])},([\d.]+),([\d.]+)", at).groups()
             if len(zones) == 1 and (point := flight_point(faction, zones[0], float(x), float(y))):
                 lines += f"    >>Nearest flight point: |cRXP_PICK_{point}|r\n"
@@ -296,6 +308,7 @@ def name_zones(body: str, faction: str) -> str:
             step = head + lines + step[len(head):]
         out.append(step)
         if places[n]:
+            before = set(places[n])
             here = here | set(places[n]) if skippable else set(places[n])
         begun = begun or not skippable
     return "".join(out)

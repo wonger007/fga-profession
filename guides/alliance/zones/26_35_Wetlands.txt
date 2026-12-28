@@ -302,7 +302,7 @@ step
 step
     .goto Wetlands,49.85,18.09
     >>Talk to |cRXP_FRIENDLY_Roggo Harlbarrow|r
-    .turnin -87491 >>Turn in Spark of Freedom
+    .turnin -87491,1 >>Turn in Spark of Freedom
     .target Roggo Harlbarrow
 step
     .goto Arathi Highlands,48.79,88.05
