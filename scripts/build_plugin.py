@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate RXPGuides_ForeverProfessions Lua guide files from guides/**/*.txt."""
+"""Generate fga-forever-guides Lua guide files from guides/**/*.txt."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from travel import add_travel, name_zones
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
-ADDON_DIR = ROOT / "RXPGuides_ForeverProfessions"
+ADDON_DIR = ROOT / "fga-forever-guides"
 
 
 # (faction, folder under guides/, generated file)

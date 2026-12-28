@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate plain-text RestedXP (#forever) guide files, the RXPGuides_ForeverProfessions plugin and the fga-auctionmaster addon."""
+"""Validate plain-text RestedXP (#forever) guide files, the fga-forever-guides plugin and the fga-auctionmaster addon."""
 
 from __future__ import annotations
 
@@ -13,8 +13,8 @@ sys.dont_write_bytecode = True
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
-ADDON_DIR = ROOT / "RXPGuides_ForeverProfessions"
-TOC_FILE = ADDON_DIR / "RXPGuides_ForeverProfessions.toc"
+ADDON_DIR = ROOT / "fga-forever-guides"
+TOC_FILE = ADDON_DIR / "fga-forever-guides.toc"
 FGA_DIR = ROOT / "fga-auctionmaster"
 FGA_TOC = FGA_DIR / "fga-auctionmaster.toc"
 
@@ -607,7 +607,7 @@ def main() -> int:
         lua_note = "Lua syntax not checked (no luac5.1 or luac found)"
     print(
         f"OK: validated {len(files)} guides (Horde: {len(guides_by_faction['Horde'])}, "
-        f"Alliance: {len(guides_by_faction['Alliance'])}), RXPGuides_ForeverProfessions and "
+        f"Alliance: {len(guides_by_faction['Alliance'])}), fga-forever-guides and "
         f"fga-auctionmaster. {lua_note}."
     )
     return 0

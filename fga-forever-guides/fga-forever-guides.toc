@@ -3,7 +3,7 @@
 ## Title: FGA Forever Guides
 ## Notes: RestedXP guides for WoW: Forever: zone leveling, dungeon quest, 1-300 profession, Lockpicking, Camping, and Library Book guides
 ## Author: wonger007
-## Version: 1.14.4
+## Version: 1.14.5
 ## Dependencies: RXPGuides
 
 Guides_Horde.lua
