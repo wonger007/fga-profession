@@ -1193,10 +1193,31 @@ class Travel(unittest.TestCase):
 
     def test_a_step_for_who_has_a_quest_does_not_name_the_zone_for_the_others(self):
         step = "\nstep\n    .goto Westfall,50,50\n    +Go on\n    {}.maxlevel 47"
-        for gate in (".isOnQuest 1", ".isQuestTurnedIn 1", ".turnin -1 >>Turn in", ".xp <40,1"):
+        for gate in (".isOnQuest 1", ".isQuestTurnedIn 1", ".xp <40,1"):
             gated = step.format(gate + "\n    ")
             body = self.guide("Westfall", "Duskwood") + gated * 2 + step.format("") * 2
             self.assertEqual(["Westfall", "Duskwood", "Westfall", None, "Westfall", None], self.stops(body), gate)
+
+    def test_who_missed_the_name_of_a_zone_gets_it_in_their_next_step(self):
+        def back(*steps):
+            return self.stops(self.guide("Westfall", "Duskwood") + "".join(
+                f"\nstep{tag}\n    .goto Westfall,50,50\n    {lines}" for tag, lines in steps))[2:]
+        turn_in = ".turnin -{0},1 >>Turn in\n    .isOnQuest {0}"
+        self.assertEqual(["Westfall", "Westfall", None], back(  # too high a level for the first, on the quest of the others
+            ("", ".accept 1 >>Accept\n    .maxlevel 43"), ("", ".complete -2,1\n    .isOnQuest 2\n    .maxlevel 45"),
+            ("", ".complete -2,2\n    .isOnQuest 2\n    .maxlevel 45")))
+        self.assertEqual(["Westfall", "Westfall", None], back(  # on either quest, or on both
+            ("", turn_in.format(1)), ("", turn_in.format(2)), ("", turn_in.format(2))))
+        self.assertEqual(["Westfall", "Westfall", None], back(  # past the level that the first waits for
+            ("", ".xp 31"), (" << Orc/Troll", ".accept 1 >>Accept\n    .maxlevel 47"), (" << Troll", ".accept 2 >>Accept\n    .maxlevel 47")))
+        self.assertEqual(["Westfall", None], back(  # on it only from the step before
+            ("", ".accept 1 >>Accept\n    .maxlevel 43"), ("", ".complete -1,1\n    .isOnQuest 1\n    .maxlevel 45")))
+
+    def test_a_step_with_something_for_everyone_is_seen_by_all(self):
+        step = "\nstep\n    .goto Westfall,50,50\n    {}.turnin -1,1 >>Turn in Letter if you have it"
+        for more, last in (("", "Westfall"), (".accept 2 >>Accept\n    ", None), (".accept 2 >>Accept << Rogue\n    ", "Westfall")):
+            body = self.guide("Westfall", "Duskwood") + step.format(more) + "\nstep\n    .goto Westfall,50,50\n    +Go on"
+            self.assertEqual(["Westfall", "Duskwood", "Westfall", last], self.stops(body), more)
 
     def test_a_first_step_without_a_place_names_the_first_zone(self):
         self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))

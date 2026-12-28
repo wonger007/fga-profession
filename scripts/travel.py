@@ -11,6 +11,7 @@ With it comes the flight point to go to.
 from __future__ import annotations
 
 import re
+from typing import NamedTuple
 
 from generate_quest_guides import ZONES, distance, world_xy
 
@@ -247,15 +248,42 @@ def flight_point(faction: str, zone: str, x: float, y: float) -> str | None:
 
 
 # A step with one of these is skipped by some players, so the step after it can't count on them having been there.
-SKIPPABLE = re.compile(r"(?m)^\s*\.(?:isOnQuest|itemcount|isQuestTurnedIn|zoneskip|maxlevel|turnin -|(?:skill|maxskill|xp) [^\n>]*,1$|xp \d+$)")
+class Viewers(NamedTuple):
+    """The players who get to see a step: of these levels, who meet every condition by any one of its options."""
+
+    first: int = 1
+    last: int = 99
+    conditions: frozenset[tuple[str, frozenset[str]]] = frozenset()
+
+    def include(self, other: Viewers) -> bool:
+        """Whether all of the others see this step too."""
+        return self.first <= other.first and self.last >= other.last and all(
+            any(kind == same and all(any(set(a.split()) <= set(b.split()) for a in options) for b in fewer) for same, fewer in other.conditions)
+            for kind, options in self.conditions
+        )
 
 
-def seen_until(step: str) -> int:
-    """The last level at which players see a step: 0 where that takes more than a level, such as having a quest."""
-    last = re.search(r"(?m)^\s*\.maxlevel (\d+)", step)
-    if SKIPPABLE.search(re.sub(r"(?m)^\s*\.maxlevel .*", "", step)):
-        return 0
-    return int(last[1]) if last else 99
+def viewers(step: str, intro: str) -> Viewers:
+    first, last, conditions = 1, 99, set()
+    if not for_all_readers(step, intro):
+        conditions.add(("tag", frozenset(tag.strip() for tag in step.split("\n")[0].partition("<<")[2].split("/"))))
+    for command, value in re.findall(r"(?m)^\s*\.(\w+) ([^\n>]*)", step):
+        value = value.strip()
+        if command == "maxlevel":
+            last = min(last, int(value))
+        elif command == "xp" and value.isdigit():  # done at once from that level on
+            last = min(last, int(value) - 1)
+        elif command == "xp" and (least := re.fullmatch(r"<(\d+),1", value)):
+            first = max(first, int(least[1]))
+        elif command in ("isOnQuest", "isQuestTurnedIn"):
+            conditions.add(("on" if command == "isOnQuest" else "after", frozenset(value.split(","))))
+        elif command in ("itemcount", "zoneskip") or command in ("skill", "maxskill", "xp") and value.endswith(",1"):
+            conditions.add((command, frozenset([value.replace(" ", "")])))
+    # a turn-in that goes away without the quest, unless there is something else to do in the step
+    maybe = re.findall(r"(?m)^\s*\.turnin -(\d+)", step)
+    if maybe and not re.search(r"(?m)^\s*(?:\+|\.(?:accept|turnin|complete|collect) \d)(?!.*<<)", step):
+        conditions.add(("on", frozenset(maybe)))
+    return Viewers(first, last, frozenset(conditions))
 
 
 def for_all_readers(step: str, intro: str) -> bool:
@@ -282,7 +310,8 @@ def name_zones(body: str, faction: str) -> str:
     begun = False  # whether every player has had a step by now
     here: set[str] = set()  # the zones the player can be in by now
     before: set[str] = set()  # the zones of the last step with a place
-    told = 0  # up to which level players have seen the zone they are in named
+    told: list[Viewers] = []  # who has seen the zone of that step named
+    quests: set[tuple[str, str]] = set()  # what players are on or have turned in only by a step in that zone
     for n, step in enumerate(steps):
         if "#completewith inside" in step or "WARN_On the way in " in step:  # beside the steps for the bosses, which say where to go
             out.append(step)
@@ -294,12 +323,16 @@ def name_zones(body: str, faction: str) -> str:
             here = here | set(zones)  # they know where to go
         names = [NEW_ZONES.get(zone, zone) for zone in zones]
         lines = ""
-        skippable = SKIPPABLE.search(step) or not for_all_readers(step, intro)
+        seen = viewers(step, intro)
+        skippable = seen != Viewers()
         start = not begun and (first or not skippable)  # the first step, and the first one that nobody skips
-        moved = before != set(zones)
-        seen = seen_until(step) if for_all_readers(step, intro) else 0
-        if zones and (start or here and len(zones) == 1 and here != set(zones) and (moved or seen > told)):
-            told = max(seen, 0 if moved else told)
+        if places[n] and before != set(places[n]):
+            told, quests = [], set()
+        know = any(who.include(seen) for who in told) or any(
+            {(kind, quest) for quest in options} <= quests for kind, options in seen.conditions
+        )
+        if zones and (start or here and len(zones) == 1 and here != set(zones) and not know):
+            told.append(seen)
             if start or not names_zone(step, names[0]):
                 lines = f"    >>{'Start in' if start else 'Next stop'}: |cRXP_PICK_{'|r or |cRXP_PICK_'.join(names)}|r\n"
             x, y = re.search(rf"(?m)^\s*\.goto {re.escape(zones[0])},([\d.]+),([\d.]+)", at).groups()
@@ -311,6 +344,8 @@ def name_zones(body: str, faction: str) -> str:
         out.append(step)
         if places[n]:
             before = set(places[n])
+            quests |= {("on", quest) for quest in re.findall(r"(?m)^\s*\.accept (\d+)", step)}
+            quests |= {("after", quest) for quest in re.findall(r"(?m)^\s*\.turnin -?(\d+)", step)}
             here = here | set(places[n]) if skippable else set(places[n])
         begun = begun or not skippable
     return "".join(out)

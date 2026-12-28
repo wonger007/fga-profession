@@ -4451,6 +4451,8 @@ step << Hunter/Priest
 step << Hunter/Priest
     #label travel7
     .goto Azshara,42.40,42.62
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Talrendis Point, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8151 >>Turn in The Hunter's Charm << Hunter
     .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
@@ -4467,6 +4469,8 @@ step << Rogue
 step << Rogue
     #label travel8
     .goto Azshara,47.37,29.62
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Talrendis Point, Azshara|r
     >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
     .complete 8234,1
     .mob Blackmaw Shaman
@@ -4542,6 +4546,8 @@ step << Mage/Rogue
 step << Mage/Rogue
     #label travel13
     .goto Azshara,29.25,40.21
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Talrendis Point, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
     .turnin 8251 >>Turn in Magic Dust << Mage
@@ -4993,6 +4999,8 @@ step << Mage
 step << Mage
     #label travel27
     .goto Azshara,29.25,40.21
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Talrendis Point, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .turnin 8253 >>Turn in Destroy Morphaz << Mage
     .target Archmage Xylem
@@ -5023,6 +5031,8 @@ step << Warlock
 step << Warlock
     #label travel29
     .goto Felwood,41.36,45.02
+    >>Next stop: |cRXP_PICK_Felwood|r
+    >>Nearest flight point: |cRXP_PICK_Talonbranch Glade, Felwood|r
     >>Talk to |cRXP_FRIENDLY_Impsy|r
     .turnin 8422 >>Turn in Trolls of a Feather << Warlock
     .target Impsy
@@ -7365,6 +7375,8 @@ step << Dwarf Paladin/Human Paladin
     +I'm in the Eastern Kingdoms
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,24.73,8.16
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
     .turnin 7637 >>Turn in Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
     .accept 7639 >>Accept To Show Due Judgment (level 60) << Dwarf Paladin/Human Paladin
@@ -7655,6 +7667,8 @@ step << Dwarf Paladin/Human Paladin
     .use 18804
 step << Shaman
     .goto Ironforge,47.10,13.79
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
     .turnin 97168 >>Turn in Material Assistance << Shaman
     .accept 97169 >>Accept The Darkreaver Menace (level 58) << Shaman
@@ -8284,6 +8298,8 @@ step << Dwarf Paladin/Human Paladin
     .complete 7642,2
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
@@ -8836,6 +8852,8 @@ step << Warlock
     +I have it, or somebody in my group can open it
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
     .complete -7629,1

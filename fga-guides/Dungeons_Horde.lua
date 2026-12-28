@@ -1111,6 +1111,8 @@ step << Warrior
     .complete 1838,3
 step << Shaman
     .goto Orgrimmar,37.96,37.73
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
     .accept 1531 >>Accept Call of Air (level 30) << Shaman
     .target Searn Firewarder
@@ -1982,6 +1984,8 @@ step << Orc/Skyborne/Tauren/Troll
     .target Sage Truthseeker
 step << Mage
     .goto Thunder Bluff,25.70,14.19
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Ursyn Ghull|r
     .accept 1947 >>Accept Journey to the Marsh (level 30) << Mage
     .target Ursyn Ghull
@@ -3961,6 +3965,8 @@ step << Hunter
     .target Holt Thunderhorn
 step << Shaman
     .goto Thunder Bluff,21.99,18.80
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Beram Skychaser|r
     .accept 8410 >>Accept Elemental Mastery (level 50) << Shaman
     .target Beram Skychaser
@@ -4118,6 +4124,8 @@ step << Hunter/Priest
 step << Hunter/Priest
     #label travel3
     .goto Azshara,42.40,42.62
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8151 >>Turn in The Hunter's Charm << Hunter
     .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
@@ -4229,6 +4237,8 @@ step << Shaman
 step << Shaman
     #label travel9
     .goto Felwood,42.46,41.17
+    >>Next stop: |cRXP_PICK_Felwood|r
+    >>Nearest flight point: |cRXP_PICK_Bloodvenom Post, Felwood|r
     >>Kill |cRXP_ENEMY_Entropic Beast|r or |cRXP_ENEMY_Entropic Horror|r. Loot |cRXP_LOOT_Elemental Fire|r (Elemental Mastery)
     .complete 8410,2
     .mob Entropic Beast
@@ -4347,6 +4357,8 @@ step << Rogue
 step << Rogue
     #label travel13
     .goto Alterac Mountains,86.02,78.88
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
     .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
     .target Lord Jorach Ravenholdt
@@ -4402,6 +4414,8 @@ step << Rogue
 step << Rogue
     #label travel16
     .goto Azshara,47.37,29.62
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
     .complete 8234,1
     .mob Blackmaw Shaman
@@ -4417,6 +4431,8 @@ step << Hunter/Priest
 step << Hunter/Priest
     #label travel17
     .goto Azshara,42.40,42.62
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8153 >>Turn in Courser Antlers << Hunter
     .turnin 8255 >>Turn in Of Coursers We Know << Priest
@@ -4434,6 +4450,8 @@ step << Mage/Rogue
 step << Mage/Rogue
     #label travel18
     .goto Azshara,29.25,40.21
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
     .turnin 8251 >>Turn in Magic Dust << Mage
@@ -4766,6 +4784,8 @@ step << Shaman
 step << Shaman
     #label travel27
     .goto Alterac Mountains,80.50,66.92
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Tarren Mill, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
     .turnin 8413 >>Turn in Da Voodoo << Shaman
     .target Bath'rah the Windwatcher
@@ -4786,6 +4806,8 @@ step << Warlock
     .target Impsy
 step << Priest
     .goto Felwood,51.21,82.11
+    >>Next stop: |cRXP_PICK_Felwood|r
+    >>Nearest flight point: |cRXP_PICK_Bloodvenom Post, Felwood|r
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
     .turnin 8257 >>Turn in Blood of Morphaz << Priest
     .target Greta Mosshoof
@@ -4798,6 +4820,8 @@ step << Mage
     .target Archmage Xylem
 step << Hunter
     .goto Azshara,42.40,42.62
+    >>Next stop: |cRXP_PICK_Azshara|r
+    >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .turnin 8232 >>Turn in The Green Drake << Hunter
     .target Ogtinc
@@ -8551,6 +8575,8 @@ step << Warlock
     +I have it, or somebody in my group can open it
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
     .complete -7629,1

@@ -2556,6 +2556,8 @@ step << Skyborne
 step << Skyborne
     #label travel6
     .goto Stormwind City,80.21,38.35
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
     .turnin -93963,1 >>Turn in Exploring the Alliance << Skyborne
     .target Highlord Bolvar Fordragon
@@ -2605,6 +2607,8 @@ step
     .maxlevel 17
 step
     .goto Darnassus,28.94,45.80
+    >>Start in: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
     .turnin -98391,1 >>Turn in The Sisterhood of Elune if you have it
     .accept 2519 >>Accept The Temple of the Moon
@@ -2695,8 +2699,6 @@ step
     .isOnQuest 2520
 step
     .goto Darnassus,36.65,85.93
-    >>Start in: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
     .turnin 2519 >>Turn in The Temple of the Moon
     .target Priestess A'moora
@@ -2731,6 +2733,8 @@ step << NightElf
     .xp 10
 step << NightElf
     .goto Darnassus,70.68,45.38
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Mydrannul|r
     .accept 6344 >>Accept Nessa Shadowsong << NightElf
     .target Mydrannul
@@ -2959,6 +2963,8 @@ step
     .isOnQuest 291
 step
     .goto Ironforge,67.66,44.21
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
     .turnin -95041,1 >>Turn in Data Hoarders
     .target Jemma Quikswitch
@@ -3981,6 +3987,8 @@ step
     .maxlevel 17
 step << NightElf
     .goto Teldrassil,56.26,92.44
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
     .turnin -6344,1 >>Turn in Nessa Shadowsong if you have it << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
@@ -3988,6 +3996,8 @@ step << NightElf
     .target Nessa Shadowsong
 step << NightElf
     .goto Teldrassil,58.40,94.02
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Vesprystus|r
     .turnin 6341 >>Turn in The Bounty of Teldrassil << NightElf
     .accept 6342 >>Accept Flight to Auberdine (level 10) << NightElf
@@ -3995,6 +4005,8 @@ step << NightElf
     *Flight to Auberdine: keep it, you turn it in when you go to Laird in Darkshore
 step
     .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Denalan|r
     .turnin -927 >>Turn in The Moss-twined Heart
     .target Denalan
@@ -4010,18 +4022,24 @@ step
     .turnin -941 >>Turn in Planting the Heart
 step
     .goto Teldrassil,55.96,57.27
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
     .turnin -486,1 >>Turn in Ursal the Mauler
     .target Athridas Bearmantle
     .isOnQuest 486
 step
     .goto Teldrassil,55.57,56.95
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
     .turnin -98403,1 >>Turn in Twisted Hatred
     .target Tallonkai Swiftroot
     .isOnQuest 98403
 step
     .goto Teldrassil,43.19,30.12
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot |cRXP_LOOT_Mossy Tumor|r (Tumors)
     .complete -923,1
     .mob Elder Timberling
@@ -4030,6 +4048,8 @@ step
     .maxlevel 14
 step
     .goto Teldrassil,41.00,25.60
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
     .complete -2518,1
     .mob Lady Sathrah
@@ -4037,6 +4057,8 @@ step
     .maxlevel 17
 step
     .goto Teldrassil,36.97,34.04
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Click |cRXP_PICK_Oracle Tree Bark|r
     .turnin -98398 >>Turn in The Oracle Tree
 step
@@ -4053,12 +4075,16 @@ step
     .target Arch Druid Fandral Staghelm
 step
     .goto Darnassus,34.81,9.26
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
     .turnin -935 >>Turn in Crown of the Earth
     .target Arch Druid Fandral Staghelm
     .isOnQuest 935
 step
     .goto Darnassus,38.18,21.64
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
     .turnin -923,1 >>Turn in Tumors
     .target Rellian Greenspyre
@@ -4066,6 +4092,8 @@ step
 step
     #label travel1
     .goto Darnassus,36.65,85.93
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
     .turnin -2518,1 >>Turn in Tears of the Moon
     .target Priestess A'moora
@@ -7539,18 +7567,24 @@ step
     .maxlevel 23
 step
     .goto Redridge Mountains,25.64,60.00
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Lakeshire, Redridge Mountains|r
     >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
     .turnin -98407,1 >>Turn in Show of Force
     .turnin -246,1 >>Turn in Assessing the Threat
     .target Deputy Feldon
 step
     .goto Redridge Mountains,25.71,54.30
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Lakeshire, Redridge Mountains|r
     >>Open |cRXP_PICK_Glinting Mud|r. Loot |cRXP_LOOT_Hilary's Necklace|r (Hilary's Necklace)
     .complete -3741,1
     .isOnQuest 3741
     .maxlevel 21
 step
     .goto Redridge Mountains,24.15,53.63
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Lakeshire, Redridge Mountains|r
     >>Talk to |cRXP_FRIENDLY_Hilary|r
     .turnin -3741,1 >>Turn in Hilary's Necklace
     .target Hilary
@@ -8128,16 +8162,22 @@ step
     .isQuestTurnedIn 118
 step
     .goto Elwynn Forest,43.77,65.80
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
     .goto Elwynn Forest,43.77,65.80
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r
     .turnin -69,1 >>Turn in The Legend of Stalvan if you have it
     .target Innkeeper Farley
     .isOnQuest 69
 step
     .goto Elwynn Forest,65.22,69.71
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Theocritus|r
     .turnin -178,1 >>Turn in Theocritus' Retrieval if you have it
     .accept 94 >>Accept A Watchful Eye
@@ -10339,6 +10379,8 @@ step
 step
     #label travel1
     .goto Stormwind City,48.94,86.54
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
     .turnin -79091,1 >>Turn in Archmage Antonidas: The Unabridged Autobiography
     .target Garion Wendell
@@ -10395,6 +10437,8 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.98,37.22
+    >>Start in: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
     .turnin -1094,1 >>Turn in Further Instructions if you have it
     .accept 1483 >>Accept Ziz Fizziks
@@ -10467,12 +10511,16 @@ step
     .maxlevel 26
 step
     .goto The Barrens,61.88,39.44
+    >>Next stop: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Bainham|r
     .turnin -97005,1 >>Turn in Chol'aruk the Ravener
     .target Bainham
 step
     #label travel1
     .goto The Barrens,62.37,37.62
+    >>Next stop: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin -1069,1 >>Turn in Deepmoss Spider Eggs
     .target Mebok Mizzyrix
@@ -14174,12 +14222,16 @@ step
     .maxlevel 40
 step
     .goto Wetlands,61.89,26.05
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Open |cRXP_PICK_Stolen Explosives|r. Loot |cRXP_LOOT_Stolen Explosives|r (Bring Back a Bang)
     .complete -88756,1
     .isOnQuest 88756
     .maxlevel 38
 step
     .goto Wetlands,69.59,29.00
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Kill |cRXP_ENEMY_Carnage|r (elite, bring help). Loot |cRXP_LOOT_Carnage's Head|r (Carnage)
     .complete -98283,2
     .mob Carnage
@@ -14187,6 +14239,8 @@ step
     .maxlevel 37
 step
     .goto Wetlands,68.68,31.29
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Kill |cRXP_ENEMY_Highland Razormaw|r or |cRXP_ENEMY_Elder Razormaw|r. Loot |cRXP_LOOT_Razormaw Incisor|r (Razormaw Needling)
     .complete -98245,1
     .mob Highland Razormaw
@@ -14202,6 +14256,8 @@ step
     .maxlevel 37
 step
     .goto Wetlands,49.36,42.13
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
     .turnin -98245,1 >>Turn in Razormaw Needling
     .turnin -98246,1 >>Turn in Trying Times
@@ -14266,6 +14322,8 @@ step
     .maxlevel 40
 step
     .goto Wetlands,49.20,60.54
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
     .complete -95646,1
     .mob Highland Horror
@@ -14273,6 +14331,8 @@ step
     .maxlevel 38
 step
     .goto Wetlands,53.51,54.67
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Kill |cRXP_ENEMY_Chieftain Nek'rosh|r (elite, bring help). Loot |cRXP_LOOT_Nek'rosh's Head|r (Defeat Nek'rosh)
     .complete -474,1
     .mob Chieftain Nek'rosh
@@ -14280,29 +14340,39 @@ step
     .maxlevel 40
 step
     .goto Wetlands,53.49,54.53
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Click |cRXP_PICK_Tattered Spellbook|r
     .accept 98223 >>Accept Old Habits
     *Only if you have done From the Ashes (98221, in the 21-25 guide)
     .isQuestTurnedIn 98221
 step
     .goto Wetlands,56.37,40.40
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .turnin -95646,1 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
     .isOnQuest 95646
 step
     .goto Wetlands,56.37,40.40
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .turnin -98283,1 >>Turn in Carnage
     .target Rethiel the Greenwarden
     .isOnQuest 98283
 step
     .goto Wetlands,50.05,18.17
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Ashlan Stonesmirk|r
     .turnin -88756,1 >>Turn in Bring Back a Bang
     .target Ashlan Stonesmirk
 step
     .goto Wetlands,49.90,18.24
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
     .turnin -633,1 >>Turn in The Thandol Span
     .target Rhag Garmason
@@ -14315,6 +14385,8 @@ step
     .isQuestTurnedIn 633
 step
     .goto Wetlands,49.67,18.23
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
     .turnin -303,1 >>Turn in The Dark Iron War
     .target Motley Garmason
@@ -14335,6 +14407,8 @@ step
     .maxlevel 37
 step
     .goto Wetlands,14.38,24.04
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Click |cRXP_PICK_Intrepid's Locked Strongbox|r
     .turnin -290,1 >>Turn in Lifting the Curse
     .isOnQuest 290
@@ -14345,6 +14419,8 @@ step
     .isQuestTurnedIn 290
 step
     .goto Wetlands,7.92,55.80
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
     .turnin -98208,1 >>Turn in Bloom of the Heavens
     .target Sylessa Duskwhisper
@@ -14363,6 +14439,8 @@ step
     .isOnQuest 98223
 step
     .goto Wetlands,9.86,57.49
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
     .turnin -474,1 >>Turn in Defeat Nek'rosh
     .target Captain Stoutfist
@@ -14380,6 +14458,8 @@ step
     .target Captain Stoutfist
 step
     .goto Wetlands,10.58,60.59
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
     .turnin -324,1 >>Turn in The Lost Ingots
     .target Glorin Steelbrow
@@ -14406,6 +14486,8 @@ step
     .isQuestTurnedIn 292
 step
     .goto Wetlands,11.88,58.82
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
     .turnin -95737,1 >>Turn in Seeking Caitlin if you have it
     .turnin -95809,1 >>Turn in Heartwoven if you have it
@@ -14463,8 +14545,6 @@ step
     .maxlevel 42
 step
     .goto Wetlands,49.80,18.26
-    >>Next stop: |cRXP_PICK_Wetlands|r
-    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
     .accept 304 >>Accept A Grim Task
     .target Longbraid the Grim
@@ -14556,8 +14636,6 @@ step
 step
     #label travel1
     .goto Wetlands,9.96,57.96
-    >>Next stop: |cRXP_PICK_Wetlands|r
-    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Red Jack Flint|r
     .accept 1132 >>Accept Fiora Longears
     .target Red Jack Flint
@@ -16009,6 +16087,8 @@ step
     .maxlevel 43
 step
     .goto Alterac Mountains,61.38,43.36
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Kill |cRXP_ENEMY_Syndicate Spy|r or |cRXP_ENEMY_Syndicate Wizard|r. Loot |cRXP_LOOT_Alterac Signet Ring|r (Noble Deaths)
     *Noble Deaths: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     .complete -512,1
@@ -16046,6 +16126,8 @@ step
     .maxlevel 45
 step
     .goto Alterac Mountains,51.10,40.31
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
     .complete -540,1
     .mob Crushridge Ogre
@@ -16061,6 +16143,8 @@ step
     .maxlevel 47
 step
     .goto Alterac Mountains,14.16,59.73
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r
     .turnin -602,1 >>Turn in Magical Analysis if you have it
     .target Archmage Ansirem Runeweaver
@@ -16212,12 +16296,16 @@ step
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,49.43,55.53
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
     .turnin -565,1 >>Turn in Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
 step
     #label travel1
     .goto Hillsbrad Foothills,52.42,55.96
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
     .turnin -564,1 >>Turn in Costly Menace
     .target Darren Malvew
@@ -16693,6 +16781,8 @@ step
     .isQuestTurnedIn 601
 step
     .goto Stranglethorn Vale,27.23,76.87
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
     .turnin -1182,1 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
@@ -16706,12 +16796,16 @@ step
     .isQuestTurnedIn 1182
 step
     .goto Stranglethorn Vale,27.00,77.13
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Kebok|r
     .turnin -189,1 >>Turn in Bloodscalp Ears
     .turnin -213,1 >>Turn in Hostile Takeover
     .target Kebok
 step
     .goto Stranglethorn Vale,26.95,77.21
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Krazek|r
     .turnin -627,1 >>Turn in Favor for Krazek
     .target Krazek
@@ -16723,22 +16817,30 @@ step
     .isQuestTurnedIn 627
 step
     .goto Stranglethorn Vale,27.12,77.21
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
     .turnin -605,1 >>Turn in Singing Blue Shards
     .target Crank Fizzlebub
 step
     .goto Stranglethorn Vale,28.29,77.59
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Drizzlik|r
     .turnin -577,1 >>Turn in Some Assembly Required
     .target Drizzlik
     .isOnQuest 577
 step
     .goto Stranglethorn Vale,50.98,35.21
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Talk to |cRXP_FRIENDLY_Gnaz Blunderflame|r
     .turnin -97420,1 >>Turn in Reduce, Reuse, Reconcile
     .target Gnaz Blunderflame
 step
     .goto Stranglethorn Vale,43.67,9.37
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Click |cRXP_PICK_Bookie Herod's Records|r
     .turnin 200 >>Turn in Bookie Herod
     .isOnQuest 200
@@ -16749,6 +16851,8 @@ step
     .isQuestTurnedIn 200
 step
     .goto Stranglethorn Vale,44.10,9.54
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
     .complete -204,2
     .isOnQuest 204
@@ -16800,11 +16904,15 @@ step
     .isOnQuest 331
 step
     .goto Stranglethorn Vale,38.02,3.33
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
     .turnin -204,1 >>Turn in Bad Medicine
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,38.02,3.33
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
     .xp 35
 step
@@ -16828,6 +16936,8 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,35.55,10.55
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Darkshire, Duskwood|r
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
     .accept 192 >>Accept Panther Mastery
     .target Sir S. J. Erlgadin
@@ -17132,6 +17242,8 @@ step
     .maxlevel 43
 step
     .goto Swamp of Sorrows,64.46,18.30
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>Open |cRXP_PICK_Caravan Chest|r. Loot |cRXP_LOOT_Wizards' Reagents|r (The Lost Caravan)
     .complete -1421,1
     .isOnQuest 1421
@@ -17166,11 +17278,15 @@ step
     .turnin -1393,1 >>Turn in Galen's Escape
 step
     .goto Swamp of Sorrows,26.51,30.35
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>Talk to |cRXP_FRIENDLY_Pelluk|r
     .turnin -93430,1 >>Turn in Taking the Bait Back
     .target Pelluk
 step
     .goto Swamp of Sorrows,25.98,31.40
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>Talk to |cRXP_FRIENDLY_Magtoor|r
     .turnin -1389,1 >>Turn in Draenethyst Crystals
     .target Magtoor
@@ -17183,17 +17299,23 @@ step
     .isQuestTurnedIn 1389
 step
     .goto Swamp of Sorrows,24.72,32.64
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>Talk to |cRXP_FRIENDLY_Karana|r
     .turnin -93429,1 >>Turn in Blood of My Blood
     .target Karana
 step
     .goto Swamp of Sorrows,25.16,54.03
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>Talk to |cRXP_FRIENDLY_Amaryllis Webb|r
     .turnin -93176,1 >>Turn in My Little Friends
     .target Amaryllis Webb
 step
     #label travel3
     .goto Swamp of Sorrows,26.74,59.83
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
+    >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
     >>Talk to |cRXP_FRIENDLY_Watcher Biggs|r
     .turnin -1421,1 >>Turn in The Lost Caravan
     .target Watcher Biggs
@@ -17343,6 +17465,8 @@ step
     .isOnQuest 1107
 step
     .goto Thousand Needles,78.06,77.13
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .accept 1106 >>Accept Martek the Exiled
     .target Fizzle Brassbolts
@@ -17352,12 +17476,16 @@ step
     .isQuestTurnedIn 1105
 step
     .goto Thousand Needles,78.06,77.13
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .turnin 1114 >>Turn in Delivery to the Gnomes
     .target Fizzle Brassbolts
     .isOnQuest 1114
 step
     .goto Thousand Needles,78.06,77.13
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .turnin -1137,1 >>Turn in News for Fizzle if you have it
     .target Fizzle Brassbolts
@@ -17749,10 +17877,14 @@ step
     .target Fiora Longears
 step
     .goto Dustwallow Marsh,66.34,45.47
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
 step
     .goto Dustwallow Marsh,66.34,45.47
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
     .turnin -1260,1 >>Turn in Morgan Stern if you have it
     .target Morgan Stern
@@ -18371,6 +18503,8 @@ step
     .maxlevel 48
 step
     .goto Arathi Highlands,36.08,58.09
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
+    >>Nearest flight point: |cRXP_PICK_Refuge Pointe, Arathi Highlands|r
     >>Click |cRXP_PICK_Keystone|r
     .turnin -652,1 >>Turn in Breaking the Keystone
     .isOnQuest 652
@@ -18382,6 +18516,8 @@ step
     .isQuestTurnedIn 652
 step
     .goto Arathi Highlands,46.20,47.75
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
+    >>Nearest flight point: |cRXP_PICK_Refuge Pointe, Arathi Highlands|r
     >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
     .turnin -694,1 >>Turn in Trelane's Defenses
     .target Apprentice Kryten
@@ -18435,6 +18571,8 @@ step
     .isQuestTurnedIn 696
 step
     .goto Arathi Highlands,57.68,74.65
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
+    >>Nearest flight point: |cRXP_PICK_Refuge Pointe, Arathi Highlands|r
     >>Talk to |cRXP_FRIENDLY_Skonk|r
     .turnin -79677,1 >>Turn in A Quick Grocery Run
     .target Skonk
@@ -18451,6 +18589,8 @@ step
     .target Skonk
 step
     .goto Arathi Highlands,93.83,71.43
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
+    >>Nearest flight point: |cRXP_PICK_Refuge Pointe, Arathi Highlands|r
     >>Go to |cRXP_PICK_Illari Duskfeather|r and do what the quest asks (No Honor Among Thieves)
     .complete -79242,1
     .target Illari Duskfeather
@@ -18459,6 +18599,8 @@ step
 step
     #label travel1
     .goto Arathi Highlands,94.07,69.44
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
+    >>Nearest flight point: |cRXP_PICK_Refuge Pointe, Arathi Highlands|r
     >>Click |cRXP_PICK_Illari's Loot Cache|r
     .turnin -79242,1 >>Turn in No Honor Among Thieves
     .isOnQuest 79242
@@ -18806,6 +18948,8 @@ step
     .maxlevel 51
 step
     .goto Badlands,37.90,10.59
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
     .turnin -722,1 >>Turn in Amulet of Secrets
     .target Hammertoe Grez
@@ -18826,6 +18970,8 @@ step
     .maxlevel 47
 step
     .goto Badlands,25.95,44.87
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin -712,1 >>Turn in Study of the Elements: Rock
     .target Lotwil Veriatus
@@ -18886,6 +19032,8 @@ step
     .maxlevel 50
 step
     .goto Badlands,42.22,52.69
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Martek the Exiled|r
     .turnin -1108,1 >>Turn in Indurium
     .target Martek the Exiled
@@ -18899,6 +19047,8 @@ step
     .isQuestTurnedIn 1108
 step
     .goto Badlands,42.39,52.93
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
     .turnin -703,1 >>Turn in Barbecued Buzzard Wings
     .target Rigglefuzz
@@ -18918,6 +19068,8 @@ step
     .isQuestTurnedIn 723
 step
     .goto Badlands,53.80,43.30
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
     .turnin -733,1 >>Turn in Scrounging
     .target Sigrun Ironhew
@@ -18928,6 +19080,8 @@ step
     .xp 40
 step
     .goto Badlands,61.94,54.26
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Garek|r
     .accept 732 >>Accept Tremors of the Earth
     .target Garek
@@ -18936,6 +19090,8 @@ step
     .maxlevel 53
 step
     .goto Badlands,35.56,23.51
+    >>Next stop: |cRXP_PICK_Badlands|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Open |cRXP_PICK_Krom Stoutarm's Chest|r. Loot |cRXP_LOOT_Krom Stoutarm's Treasure|r (Reclaimed Treasures)
     *Reclaimed Treasures: keep it, you turn it in when you go to Krom Stoutarm in Ironforge
     .complete -1360,1
@@ -19312,6 +19468,8 @@ step
     .maxlevel 50
 step
     .goto 2548,66.67,81.01
+    >>Start in: |cRXP_PICK_Riverglades|r
+    >>Nearest flight point: |cRXP_PICK_Farhold Keep, Riverglades|r
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .turnin -94929,1 >>Turn in Deliver the Second Shipment if you have it
     .turnin -95315,1 >>Turn in The Riverglades Report if you have it
@@ -19341,8 +19499,6 @@ step
     .maxlevel 47
 step
     .goto 2548,54.89,73.00
-    >>Start in: |cRXP_PICK_Riverglades|r
-    >>Nearest flight point: |cRXP_PICK_Farhold Keep, Riverglades|r
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .turnin 94613 >>Turn in My Kingdom for a Horse
     .target Benjy Wheeler
@@ -22161,6 +22317,8 @@ step
     .isQuestTurnedIn 1285
 step
     .goto Dustwallow Marsh,51.81,54.62
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
     .complete -98233,1
     .mob Corrosive Swamp Ooze
@@ -22186,21 +22344,29 @@ step
     .isOnQuest 1287
 step
     .goto Dustwallow Marsh,66.34,45.47
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Morgan Stern|r
     .turnin -1258,1 >>Turn in ... and Bugs
     .target Morgan Stern
     .isOnQuest 1258
 step
     .goto Dustwallow Marsh,65.50,45.39
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Guard Jameson|r
     .turnin -98233,1 >>Turn in Sword in the Slime
     .target Guard Jameson
 step
     .goto Dustwallow Marsh,46.06,57.09
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>|cRXP_WARN_The next quests are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
     .goto Dustwallow Marsh,46.06,57.09
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin -2861,1 >>Turn in Tabetha's Task if you have it
     .target Tabetha
@@ -22365,6 +22531,8 @@ step
     .isOnQuest 1194
 step
     .goto Thousand Needles,80.33,76.09
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
     .turnin -1187,1 >>Turn in Razzeric's Tweaking
     .target Razzeric
@@ -22669,6 +22837,7 @@ step
     .maxlevel 56
 step
     .goto 2652,72.73,31.17
+    >>Next stop: |cRXP_PICK_Shen'dralas|r
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
     .turnin -93574 >>Turn in Corpsefeeder's Carapace
     .turnin -93604,1 >>Turn in Agamaggan's Blood if you have it
@@ -22868,6 +23037,7 @@ step
     .isQuestTurnedIn 93594
 step
     .goto 2652,69.66,71.78
+    >>Next stop: |cRXP_PICK_Shen'dralas|r
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
     .accept 93601 >>Accept Passing the Blame
     .target Woodwyrd
@@ -23116,6 +23286,8 @@ step
     .maxlevel 56
 step
     .goto The Hinterlands,26.94,48.59
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
+    >>Nearest flight point: |cRXP_PICK_Aerie Peak, The Hinterlands|r
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
     .turnin -1452,1 >>Turn in Rhapsody's Kalimdor Kocktail
     .target Rhapsody Shindigger
@@ -23130,11 +23302,15 @@ step
     .isQuestTurnedIn 1452
 step
     .goto The Hinterlands,14.83,44.57
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
+    >>Nearest flight point: |cRXP_PICK_Aerie Peak, The Hinterlands|r
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r
     .turnin -2880,1 >>Turn in Troll Necklace Bounty
     .target Fraggar Thundermantle
 step
     .goto The Hinterlands,9.75,44.47
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
+    >>Nearest flight point: |cRXP_PICK_Aerie Peak, The Hinterlands|r
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin -2988,1 >>Turn in Witherbark Cages
     .target Gryphon Master Talonaxe
@@ -23144,6 +23320,8 @@ step
     .xp 44
 step
     .goto The Hinterlands,9.75,44.47
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
+    >>Nearest flight point: |cRXP_PICK_Aerie Peak, The Hinterlands|r
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
     .target Gryphon Master Talonaxe
@@ -23487,6 +23665,8 @@ step
     .isQuestTurnedIn 2972
 step
     .goto Feralas,60.38,57.09
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Thalanaar, Feralas|r
     >>Kill |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
     .complete -2982,3
     .mob Gordunni Brute
@@ -23520,6 +23700,8 @@ step
     .maxlevel 55
 step
     .goto Feralas,52.69,57.24
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
     .complete -2821,1
     .mob Feral Scar Yeti
@@ -23548,6 +23730,8 @@ step
     .maxlevel 56
 step
     .goto Feralas,31.86,45.13
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
     .turnin -4265,1 >>Turn in Freed from the Hive
     .target Ginro Hearthkindle
@@ -23560,6 +23744,8 @@ step
     .isQuestTurnedIn 4265
 step
     .goto Feralas,30.38,46.17
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin -2870,1 >>Turn in Against Lord Shalzaru
     .target Latronicus Moonspear
@@ -23591,11 +23777,15 @@ step
     .isOnQuest 2871
 step
     .goto Feralas,30.63,42.71
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
     .turnin -2821,1 >>Turn in The Mark of Quality
     .target Pratt McGrubben
 step
     .goto Feralas,31.83,45.61
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
     .turnin -2982,1 >>Turn in The High Wilderness
     .target Angelas Moonbreeze
@@ -24651,6 +24841,8 @@ step
     .maxlevel 58
 step
     .goto Tanaris,41.21,55.16
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Kill |cRXP_ENEMY_Dunemaul Brute|r, |cRXP_ENEMY_Dunemaul Enforcer|r or |cRXP_ENEMY_Dunemaul Warlock|r. Loot |cRXP_LOOT_Brilliantly Polished Bangle|r (Dunemaul Dues)
     .complete -97530,1
     .mob Dunemaul Brute
@@ -24660,6 +24852,8 @@ step
     .maxlevel 58
 step
     .goto Tanaris,58.53,37.45
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Kill |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
     >>Kill |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
     .complete -1691,2
@@ -24670,6 +24864,8 @@ step
     .maxlevel 55
 step
     .goto Tanaris,61.77,38.17
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Kill |cRXP_ENEMY_Caliph Scorpidsting|r. Loot |cRXP_LOOT_Caliph Scorpidsting's Head|r (WANTED: Caliph Scorpidsting)
     .complete -2781,1
     .mob Caliph Scorpidsting
@@ -24677,6 +24873,8 @@ step
     .maxlevel 57
 step
     .goto Tanaris,63.71,38.62
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
     .complete -1707,1
     .mob Wastewander Rogue
@@ -24693,6 +24891,8 @@ step
     .maxlevel 55
 step
     .goto Tanaris,72.17,46.76
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Open |cRXP_PICK_Stolen Cargo|r. Loot |cRXP_LOOT_Stoley's Shipment|r (Stoley's Shipment)
     .complete -2873,1
     .isOnQuest 2873
@@ -24734,6 +24934,8 @@ step
     .maxlevel 56
 step
     .goto Tanaris,67.11,23.98
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Stoley|r
     .turnin -2873,1 >>Turn in Stoley's Shipment
     .target Stoley
@@ -24746,6 +24948,8 @@ step
     .isQuestTurnedIn 2873
 step
     .goto Tanaris,67.06,23.89
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
     .turnin -8366,1 >>Turn in Southsea Shakedown
     .turnin -2875,1 >>Turn in WANTED: Andre Firebeard
@@ -24753,6 +24957,8 @@ step
     .target Security Chief Bilgewhizzle
 step
     .goto Tanaris,66.99,22.36
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .turnin -3520,1 >>Turn in Screecher Spirits
     .target Yeh'kinya
@@ -24766,32 +24972,44 @@ step
     .maxlevel 58
 step
     .goto Tanaris,66.56,22.27
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r
     .turnin -8365,1 >>Turn in Pirate Hats Ahoy!
     .target Haughty Modiste
 step
     .goto Tanaris,52.49,28.45
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
     .turnin -1707,1 >>Turn in Water Pouch Bounty
     .target Spigot Operator Luglunket
 step
     .goto Tanaris,52.46,28.51
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .turnin -1691,1 >>Turn in More Wastewander Justice
     .target Chief Engineer Bilgewhizzle
     .isOnQuest 1691
 step
     .goto Tanaris,52.46,28.51
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
     .turnin -2781,1 >>Turn in WANTED: Caliph Scorpidsting
     .target Chief Engineer Bilgewhizzle
 step
     .goto Tanaris,50.89,26.96
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
     .turnin -82,1 >>Turn in Noxious Lair Investigation
     .target Alchemist Pestlezugg
 step
     .goto Tanaris,51.57,26.76
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r
     .turnin -2864,1 >>Turn in Tran'rek if you have it
     .target Tran'rek
@@ -26533,6 +26751,8 @@ step
     .isQuestTurnedIn 2954
 step
     .goto Tanaris,52.71,45.92
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .turnin 3444 >>Turn in The Stone Circle
     .target Marvon Rivetseeker
@@ -26555,6 +26775,8 @@ step
     .isQuestTurnedIn 3444
 step
     .goto Tanaris,50.21,27.48
+    >>Next stop: |cRXP_PICK_Tanaris|r
+    >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
     .accept 162 >>Accept Rise of the Silithid
     .target Senior Surveyor Fizzledowser
@@ -30562,6 +30784,8 @@ step
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,71.70,50.04
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
     .turnin 5168 >>Turn in Heroes of Darrowshire
     .target Carlin Redpath
@@ -30753,12 +30977,16 @@ step
     .isQuestTurnedIn 98109
 step
     .goto Eastern Plaguelands,46.49,16.03
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
     .turnin 5247 >>Turn in Fragments of the Past
     .target Aurora Skycaller
     .isOnQuest 5247
 step
     .goto Eastern Plaguelands,46.49,16.03
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -30770,6 +30998,8 @@ step
     .isQuestTurnedIn 5247
 step
     .goto Eastern Plaguelands,63.43,7.84
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     *The Lost Tablets of Mosh'aru: keep it, you turn it in when you go to Prospector Ironboot in Tanaris
@@ -34493,18 +34723,24 @@ step
     .isOnQuest 5505
 step
     .goto Western Plaguelands,42.70,84.03
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
     .turnin 211 >>Turn in Alas, Andorhal
     .target Commander Ashlam Valorfist
     .isOnQuest 211
 step
     .goto Western Plaguelands,43.45,83.73
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
     .turnin 5344 >>Turn in The Last Barov
     .target Weldon Barov
     .isOnQuest 5344
 step
     .goto Western Plaguelands,43.61,84.51
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
     .turnin -6184,1 >>Turn in Flint Shadowmore if you have it
     .turnin -6185,1 >>Turn in The Eastern Plagues if you have it
@@ -34520,6 +34756,8 @@ step
     .isQuestTurnedIn 6185
 step
     .goto Western Plaguelands,50.79,77.85
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .turnin -5861,1 >>Turn in Find Myranda if you have it
     .target Myranda the Hag
@@ -34533,6 +34771,8 @@ step
     .isQuestTurnedIn 5861
 step
     .goto Western Plaguelands,65.77,75.37
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
     .turnin -5846,1 >>Turn in Of Love and Family if you have it
     .target Artist Renfray

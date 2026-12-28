@@ -2448,6 +2448,8 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,28.2,74.3
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Kelsey Yance|r in Booty Bay
     .buy 17062,1 >>Buy Recipe: Mithril Head Trout
     .buy 13941,1 >>Buy Recipe: Filet of Redgill
@@ -2489,6 +2491,8 @@ step
     .maxskill cooking,225,1
 step
     .goto Desolace,24.1,68.2
+    >>Next stop: |cRXP_PICK_Desolace|r
+    >>Nearest flight point: |cRXP_PICK_Shadowprey Village, Desolace|r
     >>Talk to |cRXP_FRIENDLY_Innkeeper Sikewa|r in Shadowprey Village and buy 20 |cRXP_LOOT_Alterac Swiss|r for the Artisan Cooking quest later
     .buy 8932,20 >>Buy 20 Alterac Swiss
     .collect 8932,20 >>Buy 20 Alterac Swiss from Innkeeper Sikewa
