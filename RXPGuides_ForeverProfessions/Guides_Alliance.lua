@@ -19,6 +19,7 @@ step
     .goto Stormwind City,78.2,53.1,-1
     .goto Ironforge,60.0,36.6,-1
     .goto Darnassus,49.8,36.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Learn Apprentice Cooking from any Cooking trainer — it teaches |cRXP_LOOT_Basic Campfire Kit|r (holds 3 camp items) at skill 1
     *Buy Simple Wood (4470) and Flint and Tinder (4471) from the nearby Cooking/Trade Supply vendor (Erika Tate / Emrul Riknussun / Fyldan)
     *Tip: craft a stack of Basic Campfire Kits (279981) and leave Flint and Tinder in your bank
@@ -44,6 +45,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,78.2,53.1
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Tier 1 Camp Items (learned from your profession trainer at skill 20):
     *Alchemy: Mana Well (MP5) | Blacksmithing: Sharpening Wheel (Str) | Enchanting: Enchanted Lute (Armor/Stats/Res)
     *Engineering: Reagent Bot (vendor) | Leatherworking: Camp Tent (5% rested XP/hr) | Tailoring: Faction Banner (Spirit)
@@ -94,6 +96,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Elwynn Forest,65.4,70.1
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Library Book) on the 3rd-floor table inside the Tower of Azora in Elwynn Forest
     +Book 1/40: Archmage Theocritus' Research Journal
 step
@@ -175,6 +178,7 @@ step
     +Book 20/40: Ataeric: On Arcane Curiosities
 step
     .goto Tirisfal Glades,59.4,52.3
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
     >>Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (Apothecary Society Primer) in Brill — on the Alchemy Shop shelf as you enter (Horde town — watch for guards)
     +Book 21/40: The Apothecary's Metaphysical Primer
 step
@@ -233,6 +237,7 @@ step
     +Book 31/40: The Lessons of Ta'zo
 step
     .goto The Barrens,56.3,8.8
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Loot |cRXP_LOOT_Arcanic Systems Manual|r (Manual) at the Sludge Fen Oil Rig in northern Barrens — in the control room at the very top of the rig
     +Book 32/40: Arcanic Systems Manual
 step
@@ -308,6 +313,7 @@ step
     .goto Stormwind City,55.6,85.9,-1
     .goto Ironforge,66.6,55.2,-1
     .goto Darnassus,54.8,24.2,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Tel'Athir|r (Stormwind City), |cRXP_FRIENDLY_Vosur Brakthel|r (Ironforge), or |cRXP_FRIENDLY_Milla Fairancora|r (Darnassus)
     *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday, or on Friday evening in the US.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -321,6 +327,7 @@ step
     .goto Stormwind City,55.6,85.9,-1
     .goto Ironforge,66.6,55.2,-1
     .goto Darnassus,54.8,24.2,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Buy |cRXP_LOOT_Empty Vials|r from the nearby Alchemy Supply vendor and craft:
     *1-11: 10x Elixir of Minor Force (10 Silverleaf, 10 Empty Vial)
     *11-56: 45x Elixir of Minor Defense (45 Silverleaf, 45 Peacebloom, 45 Empty Vial)
@@ -393,6 +400,7 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,50.8,27.0
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Craft 36x Nature Protection Potion (36 Liferoot, 36 Stranglekelp, 36 Leaded Vial)
     .use 6057
     .skill alchemy,225 >>Level Alchemy to 225
@@ -433,6 +441,7 @@ step
 step
     #label travel3
     .goto Ironforge,66.6,55.2
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Craft 44x Elixir of Greater Defense (88 Stonescale Oil, 44 Sungrass, 44 Crystal Vial) — learn |cRXP_LOOT_Recipe: Transmute Arcanite|r at 275 if you bought it
     .use 13478
     .skill alchemy,300 >>Level Alchemy to 300
@@ -460,6 +469,7 @@ step
 step
     .goto Ironforge,51.6,42.8,-1
     .goto Stormwind City,63.5,37.2,-1
+    >>Start in: |cRXP_PICK_Ironforge|r or |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Groum Stonebeard|r (Ironforge) or |cRXP_FRIENDLY_Dane Lindgren|r (Stormwind City)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -474,6 +484,7 @@ step
 step
     .goto Ironforge,51.6,42.8,-1
     .goto Stormwind City,63.5,37.2,-1
+    >>Start in: |cRXP_PICK_Ironforge|r or |cRXP_PICK_Stormwind City|r
     >>Craft Apprentice Blacksmithing recipes:
     *1-25: 30x Rough Sharpening Stone (30 Rough Stone)
     *25-75: 84x Rough Grinding Stone (168 Rough Stone)
@@ -507,6 +518,7 @@ step
     .skill blacksmithing,210,1
 step
     .goto Ironforge,52.6,40.8
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Craft Expert Blacksmithing recipes:
     *140-175: 40x Green Iron Bracers (240 Iron Bar, 40 Green Dye)
     *175-180: 8x Solid Grinding Stone (32 Solid Stone) — keep (if you have Plans: Mithril Spurs, craft 129 total to 185 and skip next)
@@ -547,6 +559,7 @@ step
     .skill blacksmithing,270,1
 step
     .goto Tanaris,51.4,28.7
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Craft 27x Imperial Plate Bracers (540 Thorium Bar, 27 Star Ruby) from 245 to 270
     *Alt: Thorium Belt (245-255) or dungeon-drop Officer's Gloves (250-255)
     .skill blacksmithing,270 >>Level Blacksmithing to 270
@@ -575,6 +588,7 @@ step
     .goto Stormwind City,78.2,53.1,-1
     .goto Ironforge,60.0,36.6,-1
     .goto Darnassus,49.8,36.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Stephen Ryback|r (Stormwind City), |cRXP_FRIENDLY_Daryl Riknussun|r (Ironforge), or |cRXP_FRIENDLY_Alegorn|r (Darnassus)
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -596,6 +610,7 @@ step
 step
     #label travel1
     .goto Stormwind City,55.1,69.8
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Buy |cRXP_LOOT_Recipe: Brilliant Smallfish|r (6325), |cRXP_LOOT_Recipe: Rainbow Fin Albacore|r (6368), and |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r (6330) from |cRXP_FRIENDLY_Catherine Leland|r in Stormwind City
     *Cook 55x Brilliant Smallfish (55 Raw Brilliant Smallfish) — or 55x Slitherskin Mackerel — until Cooking reaches 50
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
@@ -635,6 +650,7 @@ step
 step
     #label travel2
     .goto Ashenvale,50.5,67.2
+    >>Next stop: |cRXP_PICK_Ashenvale|r
     >>Cook 28x Goblin Deviled Clams (28 Tangy Clam Meat, 28 Hot Spices) until Cooking reaches 175
     .skill cooking,175 >>Level Cooking to 175
 step
@@ -656,6 +672,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,66.5,51.0
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Cook 55x Roast Raptor (55 Raptor Flesh, 55 Hot Spices) — or 55x Mithril Headed Trout — until Cooking reaches 225
     .use 12228
     .skill cooking,225 >>Level Cooking to 225
@@ -699,6 +716,7 @@ step
     .goto Stormwind City,42.8,64.4,-1
     .goto Ironforge,60.6,45.2,-1
     .goto Darnassus,58.6,15.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Betty Quin|r (Stormwind City), |cRXP_FRIENDLY_Thonys Pillarstone|r (Ironforge), or |cRXP_FRIENDLY_Lalina Summermoon|r (Darnassus)
     *When to buy materials: no day of the week is reliably cheaper for dust and essences, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -715,6 +733,7 @@ step
     .goto Stormwind City,42.8,64.4,-1
     .goto Ironforge,60.6,45.2,-1
     .goto Darnassus,58.6,15.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Craft Apprentice Enchanting recipes (disenchant any spare green gear first for free skillups up to 60):
     *1-2: 1x Runed Copper Rod (1 Copper Rod, 1 Mote of Magic)
     *2-21: 19x Enchant Bracer - Inferior Stamina (19 Mote of Magic)
@@ -762,6 +781,7 @@ step
     .skill enchanting,225,1
 step
     .goto Elwynn Forest,64.9,70.7
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Craft Expert Enchanting recipes:
     *150-151: 1x Runed Golden Rod (1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Soul Dust)
     *151-165: 16x Minor Mana Oil (16 Soul Dust, 32 Maple Seed, 16 Leaded Vial)
@@ -799,6 +819,7 @@ step
     .skill enchanting,270,1
 step
     .goto Silithus,52.0,39.0
+    >>Next stop: |cRXP_PICK_Silithus|r
     >>Craft 26x Lesser Mana Oil (26 Dream Dust, 26 Purple Lotus, 26 Crystal Vial) — alt: 23x Enchant Bracer - Greater Strength
     .use 20754
     .skill enchanting,270 >>Level Enchanting to 270
@@ -811,6 +832,7 @@ step
     .skill enchanting,299,1
 step
     .goto Darnassus,61.0,18.6
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Craft from 270 to 299:
     *270-275: 5x Enchant Shield - Greater Stamina (30 Dream Dust)
     *275-295: 26x Wizard Oil (78 Illusion Dust, 52 Firebloom, 26 Crystal Vial) — alt: 23x Enchant Shield - Greater Stamina
@@ -851,6 +873,7 @@ step
 step
     .goto Ironforge,68.6,43.8,-1
     .goto Stormwind City,61.6,32.2,-1
+    >>Start in: |cRXP_PICK_Ironforge|r or |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r (Ironforge, recommended — Expert trainer is here too) or |cRXP_FRIENDLY_Sprite Jumpsprocket|r (Stormwind City)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -865,6 +888,7 @@ step
 step
     .goto Ironforge,68.6,43.8,-1
     .goto Stormwind City,61.6,32.2,-1
+    >>Start in: |cRXP_PICK_Ironforge|r or |cRXP_PICK_Stormwind City|r
     >>Craft Apprentice Engineering recipes:
     *1-35: 56x Rough Blasting Powder (56 Rough Stone) — keep all
     *35-55: 28x Handful of Copper Bolts (28 Copper Bar) — keep all
@@ -899,6 +923,7 @@ step
     .skill engineering,200,1
 step
     .goto Ironforge,68.8,45.2
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Craft Expert Engineering recipes:
     *150-160: 15x Bronze Framework (30 Bronze Bar, 15 Medium Leather, 15 Wool Cloth) — keep all
     *160-175: 15x Explosive Sheep (30 Heavy Blasting Powder, 15 Whirring Bronze Gizmo, 15 Bronze Framework, 30 Wool Cloth) — keep 5 if choosing Goblin
@@ -948,6 +973,7 @@ step
 step
     #label travel2
     .goto Winterspring,60.8,38.6
+    >>Next stop: |cRXP_PICK_Winterspring|r
     >>Craft 15x Thorium Tube (90 Thorium Bar) — alt if you have the world-drop schematic: 14x Thorium Shells
     .use 16047
     .skill engineering,300 >>Level Engineering to 300
@@ -968,6 +994,7 @@ step
     .goto Stormwind City,43.0,26.2,-1
     .goto Ironforge,54.8,58.6,-1
     .goto Darnassus,51.8,12.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Shaina Fuller|r (Stormwind City), |cRXP_FRIENDLY_Nissa Firestone|r (Ironforge), or |cRXP_FRIENDLY_Dannelor|r (Darnassus)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -982,6 +1009,7 @@ step
     .goto Stormwind City,43.0,26.2,-1
     .goto Ironforge,54.8,58.6,-1
     .goto Darnassus,51.8,12.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Craft Apprentice First Aid (Bandages path — or 86x Minor Healing Potion with Peacebloom, Mild Spices, Empty Vial):
     *1-40: 50x Linen Bandage (50 Linen Cloth)
     *40-75: 49x Heavy Linen Bandage (98 Linen Cloth)
@@ -1028,6 +1056,7 @@ step
 step
     #label travel1
     .goto Arathi Highlands,27.0,58.8
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Craft Expert First Aid bandages:
     *150-180: 47x Silk Bandage (47 Silk Cloth)
     *180-210: Use Manual: Heavy Silk Bandage (16112) and craft 47x Heavy Silk Bandage (94 Silk Cloth)
@@ -1045,6 +1074,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,67.8,49.0
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Bring ~90 Mageweave Cloth and ~70 Runecloth to |cRXP_FRIENDLY_Doctor Gustaf VanHowzen|r inside Foothold Citadel, Theramore Isle (requires level 35 and First Aid 225)
     *Put the Triage Bandages on your action bar, press CTRL+V for health bars, heal critically injured patients first, save 15, and turn in immediately
     .accept 6624 >>Accept Triage
@@ -1078,6 +1108,7 @@ step
     .goto Dun Morogh,35.5,40.2,-1
     .goto Darnassus,47.6,56.6,-1
     .goto 2521,45.0,48.4,-1
+    >>Start in: |cRXP_PICK_Elwynn Forest|r or |cRXP_PICK_Dun Morogh|r or |cRXP_PICK_Darnassus|r or |cRXP_PICK_Zephras Isle|r
     >>Learn Apprentice Fishing from a starting-zone trainer (Lee Brown in Elwynn Forest, Paxton Ganter in Dun Morogh, Androl Oakhand in Rut'theran Village / Astaia in Darnassus, or Fenn Fairweather / Baelann Swiftcurrent on Zephras Isle)
     *Buy a Fishing Pole (6256) and Shiny Baubles (6529) from the nearby Fishing Supply vendor
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1090,6 +1121,7 @@ step
     .goto Dun Morogh,35.5,40.2,-1
     .goto Teldrassil,56.0,67.5,-1
     .goto 2521,45.0,48.4,-1
+    >>Start in: |cRXP_PICK_Elwynn Forest|r or |cRXP_PICK_Dun Morogh|r or |cRXP_PICK_Teldrassil|r or |cRXP_PICK_Zephras Isle|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in any starting zone (NOT a capital city) until Fishing reaches 75
     .use 6529
     .skill fishing,75 >>Level Fishing to 75 in a starting zone
@@ -1120,6 +1152,7 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,27.4,77.2
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy/read |cRXP_LOOT_Expert Fishing - The Bass and You|r (requires level 20 and Fishing 125), and buy plenty of |cRXP_LOOT_Bright Baubles|r
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .buy 6532,10 >>Buy Bright Baubles
@@ -1229,6 +1262,7 @@ step
     .goto Stormwind City,45.2,78.4,-1
     .goto Ironforge,55.6,58.6,-1
     .goto Darnassus,48.6,68.4,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Tannysa|r (Stormwind City), |cRXP_FRIENDLY_Reyna Stonebranch|r (Ironforge), or |cRXP_FRIENDLY_Firodren Mooncaller|r (Darnassus)
     *Skyborne tip: pick Wild Harvest (247841) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
     *Turn on Find Herbs from the Professions window and drag it to your action bar (it resets when you die)
@@ -1242,6 +1276,7 @@ step
     .goto Dun Morogh,48.0,46.0,-1
     .goto Teldrassil,56.0,58.0,-1
     .goto 2521,45.0,45.0,-1
+    >>Start in: |cRXP_PICK_Elwynn Forest|r or |cRXP_PICK_Dun Morogh|r or |cRXP_PICK_Teldrassil|r or |cRXP_PICK_Zephras Isle|r
     >>Gather Peacebloom, Silverleaf, and Earthroot (requires 15) in Elwynn Forest, Dun Morogh, Teldrassil, or Zephras Isle until Herbalism reaches 70
     .skill herbalism,70 >>Level Herbalism to 70 in a starting zone
 step
@@ -1350,6 +1385,7 @@ step
     .goto Stormwind City,67.6,49.4,-1
     .goto Ironforge,40.2,33.4,-1
     .goto Darnassus,64.4,21.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Randal Worth|r (Stormwind City), |cRXP_FRIENDLY_Gretta Finespindle|r (Ironforge), or |cRXP_FRIENDLY_Darianna|r (Darnassus)
     *When to buy materials: leather is usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -1363,6 +1399,7 @@ step
     .goto Stormwind City,67.6,49.4,-1
     .goto Ironforge,40.2,33.4,-1
     .goto Darnassus,64.4,21.6,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Craft Apprentice Leatherworking recipes (buy Salt and Coarse Thread from the nearby Leatherworking Supply vendor):
     *1-30: 35x Light Leather (105 Ruined Leather Scraps)
     *30-40: 10x Cured Light Hide (10 Light Hide, 10 Salt) — keep all 10 (alt: 14x Light Armor Kit)
@@ -1409,6 +1446,7 @@ step
 step
     #label travel1
     .goto Darnassus,64.4,21.6
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Craft Expert Leatherworking recipes:
     *150-165: 15x Barbaric Shoulders (120 Heavy Leather, 15 Cured Heavy Hide, 30 Fine Thread) — alt without hides: Pattern: Barbaric Leggings from Lardan in Ashenvale
     *165-175: 10x Guardian Gloves (40 Heavy Leather, 10 Cured Heavy Hide, 10 Silken Thread)
@@ -1442,6 +1480,7 @@ step
     .skill leatherworking,265,1
 step
     .goto Western Plaguelands,43.0,84.2
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Craft 36x Wicked Leather Gauntlets (288 Rugged Leather, 36 Black Dye, 36 Rune Thread) from 235 to 265
     *Alt if you have the pattern: Blue Suede Shoes, Wicked Leather Headband (255-265), or Charged Scorpid Bracers (255-265)
     .use 15725
@@ -1456,6 +1495,7 @@ step
 step
     #label travel2
     .goto Eastern Plaguelands,81.5,59.8
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Craft 49x Runic Leather Headband (686 Rugged Leather, 490 Runecloth, 49 Rune Thread) from 265 to 300
     *Cheaper AH pattern alternatives: Tooled Leather Bracers (270-300), Blue Suede Bracers (275-300), Blue Suede Shoulders (265-290), Wicked Leather Belt (295-300)
     .use 15756
@@ -1484,6 +1524,7 @@ step
 step
     #label travel1
     .goto Redridge Mountains,52.0,44.5
+    >>Start in: |cRXP_PICK_Redridge Mountains|r
     >>Pick the fast-respawning |cRXP_LOOT_Practice Lockboxes|r north of Lake Everstill in Redridge Mountains until Lockpicking reaches 100 (requires character level 20)
     .skill lockpicking,100 >>Level Lockpicking to 100 north of Lake Everstill
 step
@@ -1543,6 +1584,7 @@ step
     #label travel1
     .goto Stormwind City,59.4,37.8,-1
     .goto Ironforge,50.4,26.0,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Gelman Stonehand|r (Stormwind City) or |cRXP_FRIENDLY_Geofram Bouldertoe|r (Ironforge) (Darnassus has no Mining trainer — use Kurdram Stonehammer in Auberdine, Darkshore)
     *Buy a Mining Pick (2901) from the Mining Supplier near your trainer — keep it in your bags
     *Skyborne tip: pick Mining for Dummies (247840) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
@@ -1559,6 +1601,7 @@ step
     .goto Dun Morogh,48.0,46.0,-1
     .goto Teldrassil,56.0,58.0,-1
     .goto 2521,45.0,45.0,-1
+    >>Start in: |cRXP_PICK_Elwynn Forest|r or |cRXP_PICK_Dun Morogh|r or |cRXP_PICK_Teldrassil|r or |cRXP_PICK_Zephras Isle|r
     >>Mine Copper Veins in Elwynn Forest (recommended), Dun Morogh, Teldrassil, or Zephras Isle (and smelt Copper Ore at a forge) until Mining reaches 65
     .skill mining,65 >>Level Mining to 65
 step
@@ -1665,6 +1708,7 @@ step
     .goto Stormwind City,72.2,62.2,-1
     .goto Ironforge,39.8,32.6,-1
     .goto Darnassus,64.4,21.0,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Maris Granger|r (Stormwind City), |cRXP_FRIENDLY_Balthus Stoneflayer|r (Ironforge), or |cRXP_FRIENDLY_Eladriel|r (Darnassus)
     *Buy a Skinning Knife (7005) from the Leatherworking Supply / General Goods vendor — keep it in your bags
     *Skyborne tip: pick Pelt Collecting for Beginners (247846) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
@@ -1685,6 +1729,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Elwynn Forest,48.0,40.0
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>Skin Young Wolves and Timber Wolves in Northshire Valley, Elwynn Forest (or any starting zone beasts — in Forever, starting-area mobs give skillups all the way to 75)
     .mob Young Wolf
     .mob Timber Wolf
@@ -1777,6 +1822,7 @@ step
     .goto Stormwind City,43.6,73.6,-1
     .goto Ironforge,43.8,29.2,-1
     .goto Darnassus,61.2,21.4,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Lawrence Schneider|r (Stormwind City), |cRXP_FRIENDLY_Uthrar Threx|r (Ironforge), or |cRXP_FRIENDLY_Trianna|r (Darnassus)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -1790,6 +1836,7 @@ step
     .goto Stormwind City,43.6,73.6,-1
     .goto Ironforge,43.8,29.2,-1
     .goto Darnassus,61.2,21.4,-1
+    >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Craft Apprentice Tailoring recipes (buy 28 Coarse Thread from Tailoring Supply vendor):
     *1-30: 30x Bolt of Linen Cloth (60 Linen Cloth) — keep all
     *30-55: 28x Linen Belt (28 Bolt of Linen Cloth, 28 Coarse Thread)
@@ -1835,6 +1882,7 @@ step
 step
     #label travel1
     .goto Stormwind City,43.6,73.6
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Craft Expert Tailoring recipes:
     *140-150: 23x Bolt of Mageweave (115 Mageweave Cloth) — keep all (144 total needed by 225)
     *150-171: 21x Crimson Silk Vest (84 Bolt of Silk Cloth, 42 Red Dye, 42 Fine Thread)
@@ -1872,6 +1920,7 @@ step
     .skill tailoring,250,1
 step
     .goto Winterspring,61.2,37.2
+    >>Next stop: |cRXP_PICK_Winterspring|r
     >>Craft 11x Runecloth Gloves (44 Bolt of Runecloth, 44 Rugged Leather, 11 Rune Thread) from 240 to 250
     .use 14481
     .skill tailoring,250 >>Level Tailoring to 250
@@ -1913,12 +1962,14 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Dun Morogh,35.5,40.2
+    >>Start in: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Paxton Ganter|r at Iceflow Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Paxton Ganter
     .target Paxton Ganter
     .skill fishing,75,1
 step
     .goto Dun Morogh,31.5,44.6
+    >>Start in: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r at Iceflow Lake
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1931,6 +1982,7 @@ step
     .skill fishing,75,1
 step
     .goto Dun Morogh,35.5,40.2
+    >>Start in: |cRXP_PICK_Dun Morogh|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Iceflow Lake until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all fish for Cooking
     .use 6529
@@ -1966,12 +2018,14 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Elwynn Forest,47.6,62.3
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Lee Brown|r at Crystal Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Lee Brown
     .target Lee Brown
     .skill fishing,75,1
 step
     .goto Elwynn Forest,41.8,67.2
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Tharynn Bouden|r in Goldshire
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1985,6 +2039,7 @@ step
     .skill fishing,75,1
 step
     .goto Elwynn Forest,47.6,62.3
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Crystal Lake (east of Goldshire) until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all fish for Cooking
     .use 6529
@@ -2020,12 +2075,14 @@ step
     +I'm in Kalimdor
 step
     .goto Darnassus,47.6,56.6
+    >>Start in: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Astaia|r in Darnassus (there is no Fishing trainer in Dolanaar)
     .maxskill fishing,75 >>Learn Apprentice Fishing from Astaia
     .target Astaia
     .skill fishing,75,1
 step
     .goto Teldrassil,57.2,61.2
+    >>Start in: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Nyoma|r in Dolanaar
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
     .buy 6328,1 >>Buy Recipe: Longjaw Mud Snapper
@@ -2034,6 +2091,7 @@ step
     .skill fishing,75,1
 step
     .goto Teldrassil,57.2,60.8
+    >>Start in: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Narret Shadowgrove|r in Dolanaar
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2044,6 +2102,7 @@ step
     .skill fishing,75,1
 step
     .goto Teldrassil,56.0,67.5
+    >>Start in: |cRXP_PICK_Teldrassil|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Lake Al'Ameth (south of Dolanaar) until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all fish for Cooking
     .use 6529
@@ -2072,6 +2131,7 @@ RXPGuides.RegisterGuide([[
 step
     .goto 2521,45.0,48.4,-1
     .goto 2521,63.2,75.7,-1
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Fenn Fairweather|r in Shen'dar Village or |cRXP_FRIENDLY_Baelann Swiftcurrent|r in Valanaar
     .maxskill fishing,75 >>Learn Apprentice Fishing
     .target Fenn Fairweather
@@ -2080,6 +2140,7 @@ step
 step
     .goto 2521,44.78,45.05,-1
     .goto 2521,63.2,75.7,-1
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Belandiel Farflight::254360|r in Shen'dar Village or |cRXP_FRIENDLY_Baelann Swiftcurrent|r in Valanaar
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2092,6 +2153,7 @@ step
 step
     .goto 2521,45.0,48.4,-1
     .goto 2521,63.2,75.7,-1
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish next to the trainer in Shen'dar Village or Valanaar (any lake or river on Zephras Isle works) until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all the fish you catch
     .use 6529
@@ -2129,6 +2191,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Westfall,37.41,50.70
+    >>Start in: |cRXP_PICK_Westfall|r
     >>|cRXP_WARN_You need level 14 for every quest of this chain|r
     *There is nothing to kill, but it crosses both continents, and Dustwallow Marsh and Arathi Highlands are for levels 20 to 45: stay on the roads
     .xp 14
@@ -2183,6 +2246,7 @@ step
     .accept 79975 >>Accept Eagle's Fist
 step
     .goto Arathi Highlands,22.48,24.14
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Go north through Wetlands and over the Thandol Span. Click the |cRXP_PICK_Messenger Bag|r at Thoradin's Wall, on the border with Hillsbrad Foothills
     .turnin 79975 >>Turn in Eagle's Fist
     .accept 79976 >>Accept This Must Be The Place
@@ -2226,6 +2290,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,55.1,69.8
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Fish in the canals of Stormwind City until Fishing reaches 130
     *Expected catch: ~20 Raw Brilliant Smallfish, ~60 Raw Longjaw Mud Snapper, ~30 Raw Bristle Whisker Catfish
     .skill fishing,130 >>Level Fishing to 130 in the Stormwind City canals
@@ -2240,12 +2305,14 @@ step
 step
     #completewith next
     .goto Elwynn Forest,41.8,67.2
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>If you don't have |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r yet (e.g., from Dun Morogh or Zephras Isle), buy it from |cRXP_FRIENDLY_Tharynn Bouden|r in Goldshire
     .buy 6328,1 >>Buy Recipe: Longjaw Mud Snapper
     .target Tharynn Bouden
     .skill cooking,100,1
 step
     .goto Stormwind City,63.8,72.0
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Ben Trias|r in the Trade District and buy 20 |cRXP_LOOT_Alterac Swiss|r for the Artisan Cooking quest later
     .buy 8932,20 >>Buy 20 Alterac Swiss
     .collect 8932,20 >>Buy 20 Alterac Swiss from Ben Trias
@@ -2293,6 +2360,7 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,28.2,74.3
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Kelsey Yance|r in Booty Bay
     .buy 17062,1 >>Buy Recipe: Mithril Head Trout
     .buy 13941,1 >>Buy Recipe: Filet of Redgill
@@ -2345,6 +2413,7 @@ step
 
 step
     .goto Dustwallow Marsh,66.5,51.0
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>If you have no |cRXP_LOOT_Nightcrawlers|r left, buy 5 from |cRXP_FRIENDLY_Helenia Olden|r in Theramore Isle (or Kilxx in Ratchet)
     .buy 6530,5 >>Buy 5 Nightcrawlers
     .collect 6530,5 >>Have 5 Nightcrawlers for Dustwallow Marsh

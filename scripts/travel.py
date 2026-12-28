@@ -1,8 +1,10 @@
-"""Travel steps for the RestedXP guides.
+"""Travel steps and zone names for the RestedXP guides.
 
 RestedXP shows no arrow while the place of a step is on the other continent. Before a step that may need a crossing,
 build_plugin.py puts one that points to the nearest dock or zeppelin. It runs beside the steps on that continent, so it
 is there too when a guide is opened again halfway. It goes away as soon as the player is on that continent.
+
+The steps also say which zone to go to: the first one always, the others when it isn't the zone of the step before.
 """
 
 from __future__ import annotations
@@ -22,6 +24,7 @@ CONTINENTS = {
         "Thunder Bluff", "Un'Goro Crater", "Winterspring",
     ),
 }
+NEW_ZONES = {"2482": "Mount Hyjal", "2521": "Zephras Isle", "2524": "Darkspear Islands", "2548": "Riverglades", "2652": "Shen'dralas"}
 CONTINENT_OF = {zone: continent for continent, zones in CONTINENTS.items() for zone in zones}
 
 # (faction, continent to go to): how to get there, and where that leaves from
@@ -89,4 +92,35 @@ def add_travel(body: str, faction: str) -> str:
     for n, step in enumerate(steps):
         out += travel.get(n, [])
         out.append(step.replace(heads[n], f"{heads[n]}\n    #label {labels[n]}", 1) if n in labels else step)
+    return "".join(out)
+
+
+# A step with one of these is skipped by some players, so the step after it can't count on them having been there.
+SKIPPABLE = re.compile(r"(?m)^step *<<|^\s*\.(?:isOnQuest|isQuestTurnedIn|zoneskip|turnin -|(?:skill|xp) [^\n>]*,1$)")
+
+
+def name_zones(body: str) -> str:
+    """The guide with the zone named in its first step, and in each step that may be in another zone than the one before."""
+    intro, *steps = re.split(r"(?m)^(?=step\b)", body)
+    places = [list(dict.fromkeys(re.findall(r"(?m)^\s*\.goto ([^,\n]+),", step))) for step in steps]
+    out = [intro]
+    begun = False  # whether every player has had a step by now
+    here: set[str] = set()  # the zones the player can be in by now
+    for n, step in enumerate(steps):
+        zones = places[n]
+        if not begun and not zones:
+            zones = next((later for later in places[n:] if later), [])
+            here = here | set(zones)  # they know where to go
+        names = [NEW_ZONES.get(zone, zone) for zone in zones]
+        said = " ".join(re.findall(r"(?m)^\s*>>(.*)", step))
+        moved = len(zones) == 1 and here != set(zones) and names[0].removesuffix(" City") not in said
+        if zones and (not begun or moved):
+            line = f"    >>{'Next stop' if begun else 'Start in'}: |cRXP_PICK_{'|r or |cRXP_PICK_'.join(names)}|r\n"
+            head = re.match(r"step[^\n]*\n(?:\s*(?:#|\.goto )[^\n]*\n)*", step + "\n" * (not step.endswith("\n")))[0]
+            step = head + line + step[len(head):]
+        out.append(step)
+        skippable = SKIPPABLE.search(step)
+        if places[n]:
+            here = here | set(places[n]) if skippable else set(places[n])
+        begun = begun or not skippable
     return "".join(out)

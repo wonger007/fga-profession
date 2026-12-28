@@ -25,6 +25,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Dun Morogh,29.93,71.20
+    >>Start in: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Sten Stoutarm|r
     .accept 179 >>Accept Dwarven Outfitters
     .target Sten Stoutarm
@@ -429,6 +430,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Elwynn Forest,48.17,42.94
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Deputy Willem|r
     .accept 783 >>Accept A Threat Within
     .target Deputy Willem
@@ -843,6 +845,7 @@ step
 step
     #label travel1
     .goto Stormwind City,63.16,74.41
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Morgan Pestle|r
     .turnin 61 >>Turn in Shipment to Stormwind
     .target Morgan Pestle
@@ -869,6 +872,7 @@ step
     +I'm in Kalimdor
 step
     .goto Teldrassil,59.92,42.47
+    >>Start in: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Melithar Staghelm|r
     .accept 458 >>Accept The Woodland Protector
     .target Melithar Staghelm
@@ -1236,6 +1240,7 @@ step
 step
     #label travel1
     .goto Darnassus,38.18,21.64
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
     .turnin 922 >>Turn in Rellian Greenspyre
     .target Rellian Greenspyre
@@ -1254,6 +1259,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2521,42.82,23.35
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Ailee Farheart|r
     .accept 92460 >>Accept Coming of Age
     .target Ailee Farheart
@@ -1690,6 +1696,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,72.30,48.53
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>Click |cRXP_PICK_Misplaced Packages|r
     .accept 97263 >>Accept Your Package Has Arrived
 step
@@ -1751,6 +1758,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,63.76,73.59
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Renato Gallina|r
     .accept 332 >>Accept Wine Shop Advert
     .target Renato Gallina
@@ -1829,12 +1837,14 @@ step << Skyborne
     .isQuestTurnedIn 94947
 step << Skyborne
     .goto Ironforge,39.09,56.20
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r or do what the quest asks there (Exploring the Alliance)
     .complete 93963,3
     .target King Magni Bronzebeard
     .isOnQuest 93963
 step << Skyborne
     .goto Ironforge,68.75,48.97
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r or do what the quest asks there (Exploring the Alliance)
     .complete 93963,2
     .target High Tinker Mekkatorque
@@ -1850,6 +1860,7 @@ step << Skyborne
 step << Skyborne
     #label travel2
     .goto Darnassus,39.10,81.59
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r or do what the quest asks there (Exploring the Alliance)
     .complete 93963,4
     .target Tyrande Whisperwind
@@ -1864,6 +1875,7 @@ step << Skyborne
     +I'm in the Eastern Kingdoms
 step << Skyborne
     .goto Stormwind City,78.98,45.00
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Go to |cRXP_PICK_Randal Emerson|r and do what the quest asks (Exploring the Alliance)
     .complete 93963,1
     .target Randal Emerson
@@ -1871,6 +1883,7 @@ step << Skyborne
 step << Skyborne
     #label travel3
     .goto Stormwind City,80.21,38.35
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
     .turnin 93963 >>Turn in Exploring the Alliance << Skyborne
     .target Highlord Bolvar Fordragon
@@ -1898,6 +1911,7 @@ step
     +I'm in Kalimdor
 step
     .goto Darnassus,39.65,89.54
+    >>Start in: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
     .accept 98067 >>Accept Eyes of the Sentinels
     .target Sentinel Dalia Sunblade
@@ -2009,21 +2023,25 @@ step
 step
     #label travel1
     .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Denalan|r
     .turnin 2498 >>Turn in Return to Denalan
     .target Denalan
     .isOnQuest 2498
 step << NightElf
     .goto Darnassus,70.68,45.38
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step << NightElf
     .goto Darnassus,70.68,45.38
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Mydrannul|r
     .accept 6344 >>Accept Nessa Shadowsong << NightElf
     .target Mydrannul
 step << NightElf
     .goto Teldrassil,56.26,92.44
+    >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
     .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
@@ -2051,6 +2069,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Dun Morogh,68.67,55.97
+    >>Start in: |cRXP_PICK_Dun Morogh|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -2060,11 +2079,13 @@ step
     +On my way
 step
     .goto Ironforge,67.66,44.21
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
     .accept 95041 >>Accept Data Hoarders (level 7)
     .target Jemma Quikswitch
 step
     .goto Dun Morogh,68.67,55.97
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Senator Mehr Stonehallow|r
     .accept 433 >>Accept The Public Servant
     .target Senator Mehr Stonehallow
@@ -2192,17 +2213,20 @@ step
     .target Gretta Ganter
 step
     .goto Ironforge,39.55,57.49
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Senator Barin Redstone|r
     .turnin 291 >>Turn in The Reports
     .target Senator Barin Redstone
     .isOnQuest 291
 step
     .goto Ironforge,67.66,44.21
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
     .turnin 95041 >>Turn in Data Hoarders
     .target Jemma Quikswitch
 step
     .goto Dun Morogh,83.89,39.19
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Pilot Hammerfoot|r
     .accept 419 >>Accept The Lost Pilot (level 8)
     .target Pilot Hammerfoot
@@ -2359,6 +2383,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Elwynn Forest,24.57,78.23
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -2707,6 +2732,7 @@ step
     +I'm in Kalimdor
 step
     .goto Teldrassil,55.96,57.27
+    >>Start in: |cRXP_PICK_Teldrassil|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -3012,6 +3038,7 @@ step
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Darnassus,38.18,21.64
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
     .accept 923 >>Accept Tumors
     .target Rellian Greenspyre
@@ -3019,6 +3046,7 @@ step
     .isQuestTurnedIn 922
 step
     .goto Darnassus,28.94,45.80
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
     .turnin 98391 >>Turn in The Sisterhood of Elune
     .target Sister Aquinne
@@ -3029,12 +3057,14 @@ step
     .target Priestess A'moora
 step
     .goto Teldrassil,38.83,79.81
+    >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Kill |cRXP_ENEMY_Ursal the Mauler|r (Ursal the Mauler)
     .complete 486,1
     .mob Ursal the Mauler
     .isOnQuest 486
 step << NightElf
     .goto Teldrassil,56.26,92.44
+    >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
     .turnin -6344,1 >>Turn in Nessa Shadowsong if you have it << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
@@ -3042,6 +3072,7 @@ step << NightElf
     .target Nessa Shadowsong
 step << NightElf
     .goto Teldrassil,58.40,94.02
+    >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Vesprystus|r
     .turnin 6341 >>Turn in The Bounty of Teldrassil << NightElf
     .accept 6342 >>Accept Flight to Auberdine (level 10) << NightElf
@@ -3049,6 +3080,7 @@ step << NightElf
     *Flight to Auberdine: keep it, you turn it in when you go to Laird in Darkshore
 step
     .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Denalan|r
     .turnin 927 >>Turn in The Moss-twined Heart
     .accept 941 >>Accept Planting the Heart
@@ -3088,6 +3120,7 @@ step
     .accept 940 >>Accept Teldrassil
 step
     .goto Darnassus,34.81,9.26
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
     .turnin 940 >>Turn in Teldrassil
     .target Arch Druid Fandral Staghelm
@@ -3124,6 +3157,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2521,65.96,74.31
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
 step
@@ -3912,6 +3946,7 @@ step
     +I'm in Kalimdor
 step
     .goto Darkshore,37.40,40.13
+    >>Start in: |cRXP_PICK_Darkshore|r
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
     .accept 958 >>Accept Tools of the Highborne (level 9)
     .accept 954 >>Accept Bashal'Aran
@@ -4072,6 +4107,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Loch Modan,22.07,73.13
+    >>Start in: |cRXP_PICK_Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
     .accept 224 >>Accept In Defense of the King's Lands (level 10)
     .target Mountaineer Cobbleflint
@@ -4198,12 +4234,14 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Westfall,59.95,19.36
+    >>Start in: |cRXP_PICK_Westfall|r
     >>Talk to |cRXP_FRIENDLY_Farmer Furlbrow|r
     .turnin -184,1 >>Turn in Furlbrow's Deed if you have it
     .accept 64 >>Accept The Forgotten Heirloom
     .target Farmer Furlbrow
 step
     .goto Westfall,59.92,19.42
+    >>Start in: |cRXP_PICK_Westfall|r
     >>Talk to |cRXP_FRIENDLY_Verna Furlbrow|r
     .accept 36 >>Accept Westfall Stew
     .target Verna Furlbrow
@@ -4345,6 +4383,7 @@ step
     +I'm in Kalimdor
 step
     .goto Darkshore,41.96,28.62
+    >>Start in: |cRXP_PICK_Darkshore|r
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
@@ -4790,6 +4829,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,63.07,36.32
+    >>Start in: |cRXP_PICK_The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
     .accept 97253 >>Accept Parts and Pieces
     .target Wrenix the Wretched
@@ -5027,6 +5067,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Westfall,59.92,19.42
+    >>Start in: |cRXP_PICK_Westfall|r
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
@@ -5441,6 +5482,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,33.01,48.23
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
@@ -5514,6 +5556,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Loch Modan,23.54,76.40
+    >>Start in: |cRXP_PICK_Loch Modan|r
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
@@ -5824,6 +5867,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Redridge Mountains,21.39,43.96
+    >>Start in: |cRXP_PICK_Redridge Mountains|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Stormwind: from General Marcus Jonathan in Stormwind City
     *The Defias Brotherhood: from Gryan Stoutmantle in Westfall
@@ -5895,26 +5939,31 @@ step
     .mob Redridge Thrasher
 step
     .goto Elwynn Forest,44.00,65.69
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Get |cRXP_LOOT_Skin of Sweet Rum|r from |cRXP_FRIENDLY_Barkeep Dobbins|r. You may have to buy it or do something for it (Dry Times)
     .complete 116,4
     .target Barkeep Dobbins
 step
     .goto Stormwind City,60.03,76.86
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Get |cRXP_LOOT_Cask of Merlot|r from |cRXP_FRIENDLY_Roberto Pupellyverbos|r. You may have to buy it or do something for it (Dry Times)
     .complete 116,2
     .target Roberto Pupellyverbos
 step
     .goto Westfall,44.62,80.25
+    >>Next stop: |cRXP_PICK_Westfall|r
     >>Buy |cRXP_LOOT_Keg of Thunderbrew|r from |cRXP_FRIENDLY_Grimbooze Thunderbrew|r (Dry Times)
     .complete 116,1
     .target Grimbooze Thunderbrew
 step
     .goto Duskwood,73.66,44.05
+    >>Next stop: |cRXP_PICK_Duskwood|r
     >>Get |cRXP_LOOT_Bottle of Moonshine|r from |cRXP_FRIENDLY_Barkeep Hann|r. You may have to buy it or do something for it (Dry Times)
     .complete 116,3
     .target Barkeep Hann
 step
     .goto Redridge Mountains,26.92,82.73
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
     >>Kill |cRXP_ENEMY_Redridge Poacher|r (Assessing the Threat)
     .complete 246,2
     .mob Redridge Poacher
@@ -6058,6 +6107,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,30.49,28.75
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
@@ -6262,6 +6312,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Dun Morogh,77.36,61.31
+    >>Start in: |cRXP_PICK_Dun Morogh|r
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
@@ -6292,11 +6343,13 @@ step
     .target Pilot Stonegear
 step
     .goto Wetlands,48.40,62.15
+    >>Next stop: |cRXP_PICK_Wetlands|r
     >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
     .complete 466,1
 step
     #label travel1
     .goto Dun Morogh,49.62,48.61
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
     .turnin 466 >>Turn in Search for Incendicite
     .target Pilot Stonegear
@@ -6323,6 +6376,7 @@ step
     +I'm in Kalimdor
 step
     .goto Darnassus,31.24,84.51
+    >>Start in: |cRXP_PICK_Darnassus|r
     >>|cRXP_WARN_The quests in this guide are for level 14 and up. If you're lower, do another zone of your level first|r
     .xp 14
 step
@@ -6406,6 +6460,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Elwynn Forest,65.40,70.10
+    >>Start in: |cRXP_PICK_Elwynn Forest|r
     >>|cRXP_WARN_The quests in this guide are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
 step
@@ -6424,17 +6479,20 @@ step
     .complete 79092,1
 step
     .goto Stormwind City,48.94,86.54
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
     .turnin 79092 >>Turn in Archmage Theocritus' Research Journal
     .target Garion Wendell
 step
     .goto Elwynn Forest,41.71,65.54
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Smith Argus|r
     .turnin -118,1 >>Turn in The Price of Shoes if you have it
     .target Smith Argus
     .isOnQuest 118
 step
     .goto Elwynn Forest,41.71,65.54
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Smith Argus|r
     .accept 119 >>Accept Return to Verner
     .target Smith Argus
@@ -6443,6 +6501,7 @@ step
     .isQuestTurnedIn 118
 step
     .goto Elwynn Forest,43.77,65.80
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
     .xp 20
 step
@@ -6488,6 +6547,7 @@ step
 step
     #label travel1
     .goto Stormwind City,55.04,54.16
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r
     .turnin 346 >>Turn in Return to Kristoff
     .target Brother Kristoff
@@ -6515,6 +6575,7 @@ step
     +I'm in Kalimdor
 step
     .goto Ashenvale,36.62,49.58
+    >>Start in: |cRXP_PICK_Ashenvale|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Tower of Althalaxx: from Balthule Shadowstrike in Darkshore
     +On my way
@@ -6577,6 +6638,7 @@ step
     *On Guard in Stonetalon: keep it, you turn it in when you go to Kaela Shadowspear in Stonetalon Mountains
 step
     .goto Stonetalon Mountains,53.03,39.69
+    >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
     >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
     .complete 1134,1
     .mob Pridewing Skyhunter
@@ -6584,6 +6646,7 @@ step
     .mob Pridewing Consort
 step
     .goto Ashenvale,34.67,48.84
+    >>Next stop: |cRXP_PICK_Ashenvale|r
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .turnin 1134 >>Turn in Pridewings of Stonetalon
     .target Shindrell Swiftfire
@@ -6706,6 +6769,7 @@ step
     +I'm in Kalimdor
 step
     .goto Darkshore,43.55,76.29
+    >>Start in: |cRXP_PICK_Darkshore|r
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
@@ -7044,6 +7108,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Loch Modan,46.05,13.61
+    >>Start in: |cRXP_PICK_Loch Modan|r
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
@@ -7273,6 +7338,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Westfall,30.01,86.02
+    >>Start in: |cRXP_PICK_Westfall|r
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
@@ -7404,6 +7470,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Wetlands,50.05,18.17
+    >>Start in: |cRXP_PICK_Wetlands|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Algaz Gauntlet: level 19, from Mountaineer Rockgar in Loch Modan
     *A Dark Threat Looms: from Chief Engineer Hinderweir VII in Loch Modan
@@ -7595,6 +7662,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Duskwood,75.34,48.75
+    >>Start in: |cRXP_PICK_Duskwood|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Messenger to Darkshire: from Magistrate Solomon in Redridge Mountains
     +On my way
@@ -7735,6 +7803,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Redridge Mountains,27.05,48.64
+    >>Start in: |cRXP_PICK_Redridge Mountains|r
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
@@ -7980,6 +8049,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Silverpine Forest,43.40,41.20
+    >>Start in: |cRXP_PICK_Silverpine Forest|r
     >>Click |cRXP_PICK_Arcane Secrets|r
     .accept 79096 >>Accept Ataeric: On Arcane Curiosities
 step
@@ -8065,6 +8135,7 @@ step
     +I'm in Kalimdor
 step
     .goto Stonetalon Mountains,74.40,85.70
+    >>Start in: |cRXP_PICK_Stonetalon Mountains|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *On Guard in Stonetalon: from Sentinel Thenysil in Ashenvale
     *Ineptitude + Chemicals = Fun: from Lomac Gearstrip in Ironforge
@@ -8253,6 +8324,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,48.94,86.54
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
@@ -8317,10 +8389,12 @@ step
     *Underground Assault: done inside The Deadmines. Pick it up now, finish it with a group
 step
     .goto Ironforge,76.00,10.40
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Archmage Antonidas: The Unabridged Autobiography)
     .complete 79091,1
 step
     .goto Stormwind City,51.49,69.38
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
     .turnin 389 >>Turn in Bazil Thredd
     .target Warden Thelwater
@@ -8328,6 +8402,7 @@ step
 step
     #label travel1
     .goto Stormwind City,48.94,86.54
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
     .turnin 79091 >>Turn in Archmage Antonidas: The Unabridged Autobiography
     .target Garion Wendell
@@ -8354,6 +8429,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,61.88,39.44
+    >>Start in: |cRXP_PICK_The Barrens|r
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
@@ -8412,10 +8488,12 @@ step
     .complete 78145,1
 step
     .goto Stonetalon Mountains,76.35,43.65
+    >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
     >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
     .complete 1069,1
 step
     .goto The Barrens,46.01,35.74
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Talk to |cRXP_FRIENDLY_Ebru|r
     .accept 1487 >>Accept Deviate Eradication
     .target Ebru
@@ -8463,6 +8541,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Hillsbrad Foothills,51.19,66.45
+    >>Start in: |cRXP_PICK_Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Tom "Half-fish" Wilson|r
     .accept 98459 >>Accept A Lack of Virtue
     .target Tom "Half-fish" Wilson
@@ -8528,6 +8607,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,50.83,5.62
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
 step
@@ -8585,6 +8665,7 @@ step
 step
     #label travel1
     .goto Dun Morogh,45.89,49.39
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
     .turnin 2927 >>Turn in The Day After
     .target Ozzie Togglevolt
@@ -8611,6 +8692,7 @@ step
     +I'm in Kalimdor
 step
     .goto Ashenvale,14.79,31.29
+    >>Start in: |cRXP_PICK_Ashenvale|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -8729,11 +8811,13 @@ step
     .accept 98027 >>Accept Gleaming Crescent Necklace (level 22)
 step
     .goto The Barrens,48.22,19.15
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Kill |cRXP_ENEMY_Sarilus Foulborne|r. Loot |cRXP_LOOT_Sarilus Foulborne's Head|r (Mage Summoner)
     .complete 1017,1
     .mob Sarilus Foulborne
 step
     .goto Ashenvale,49.80,67.21
+    >>Next stop: |cRXP_PICK_Ashenvale|r
     >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
     .turnin 1017 >>Turn in Mage Summoner
     .target Sentinel Velene Starstrike
@@ -8936,6 +9020,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Duskwood,73.54,46.82
+    >>Start in: |cRXP_PICK_Duskwood|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -9341,6 +9426,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Redridge Mountains,26.45,57.85
+    >>Start in: |cRXP_PICK_Redridge Mountains|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -9541,6 +9627,7 @@ step
     +I'm in Kalimdor
 step
     .goto Stonetalon Mountains,59.90,66.85
+    >>Start in: |cRXP_PICK_Stonetalon Mountains|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -9736,6 +9823,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,36.24,67.61
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -9824,6 +9912,7 @@ step
     *The Color of Blood: done inside The Stockade. Pick it up now, finish it with a group
 step
     .goto Elwynn Forest,49.61,40.41
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
     .turnin 344 >>Turn in Brother Paxton
     .turnin -347,1 >>Turn in Rethban Ore if you have it
@@ -9831,6 +9920,7 @@ step
 step
     #label travel1
     .goto Elwynn Forest,84.61,69.38
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Talk to |cRXP_FRIENDLY_Marshal Haggard|r
     .turnin 74 >>Turn in The Legend of Stalvan
     .target Marshal Haggard
@@ -9858,6 +9948,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Wetlands,56.37,40.40
+    >>Start in: |cRXP_PICK_Wetlands|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -10203,6 +10294,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,62.98,37.22
+    >>Start in: |cRXP_PICK_The Barrens|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
@@ -10349,6 +10441,7 @@ step
     +I'm in Kalimdor
 step
     .goto Ashenvale,50.84,75.08
+    >>Start in: |cRXP_PICK_Ashenvale|r
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -10578,6 +10671,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Duskwood,28.11,31.46
+    >>Start in: |cRXP_PICK_Duskwood|r
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -10925,6 +11019,7 @@ step
     +I'm in Kalimdor
 step
     .goto Thousand Needles,77.79,77.27
+    >>Start in: |cRXP_PICK_Thousand Needles|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Pristine Pesterhide Pelts: level 26, from Kristy Grant in Feralas
     +On my way
@@ -11042,6 +11137,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,40.14,85.31
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -11410,6 +11506,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Wetlands,10.90,59.64
+    >>Start in: |cRXP_PICK_Wetlands|r
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
@@ -11674,10 +11771,12 @@ step
     .target Roggo Harlbarrow
 step
     .goto Arathi Highlands,48.79,88.05
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Go to |cRXP_PICK_Cache of Explosives|r and do what the quest asks (The Thandol Span)
     .complete 633,1
 step
     .goto Wetlands,60.21,23.57
+    >>Next stop: |cRXP_PICK_Wetlands|r
     >>Kill |cRXP_ENEMY_Neru|r (elite, bring help). Loot |cRXP_LOOT_Heart of Neru|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete 98310,4
     .use 280394
@@ -11685,6 +11784,7 @@ step
     .isOnQuest 98310
 step
     .goto Wetlands,61.89,26.05
+    >>Next stop: |cRXP_PICK_Wetlands|r
     >>Open |cRXP_PICK_Stolen Explosives|r. Loot |cRXP_LOOT_Stolen Explosives|r (Bring Back a Bang)
     .complete 88756,1
 step
@@ -12032,6 +12132,7 @@ step
     +I'm in Kalimdor
 step
     .goto Darnassus,61.77,39.18
+    >>Start in: |cRXP_PICK_Darnassus|r
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -12136,6 +12237,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Hillsbrad Foothills,43.54,30.19
+    >>Start in: |cRXP_PICK_Hillsbrad Foothills|r
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -12279,6 +12381,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,72.73,94.01
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
@@ -12402,6 +12505,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stranglethorn Vale,28.29,77.59
+    >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Passage to Booty Bay: from Wharfmaster Dizzywig in The Barrens
     +On my way
@@ -12579,6 +12683,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Arathi Highlands,44.29,92.88
+    >>Start in: |cRXP_PICK_Arathi Highlands|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Eagle's Fist: from Carved Figurine in Loch Modan
     *Hints of a New Plague?: from Phin Odelic in Hillsbrad Foothills
@@ -12858,6 +12963,7 @@ step
     +I'm in Kalimdor
 step
     .goto Desolace,66.20,9.63
+    >>Start in: |cRXP_PICK_Desolace|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Reclaimers' Business in Desolace: from Roetten Stonehammer in Ironforge
     +On my way
@@ -13109,6 +13215,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Silverpine Forest,68.62,45.13
+    >>Start in: |cRXP_PICK_Silverpine Forest|r
     >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
 step
@@ -13169,6 +13276,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Alterac Mountains,12.30,56.30
+    >>Start in: |cRXP_PICK_Alterac Mountains|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Syndicate Assassins: level 30, from Magistrate Henry Maleb in Hillsbrad Foothills
     *Crushridge Bounty: level 33, from Marshal Redpath in Hillsbrad Foothills
@@ -13213,12 +13321,14 @@ step
     *Encrypted Letter: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
 step
     .goto Hillsbrad Foothills,48.14,59.11
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
     .turnin 510 >>Turn in Foreboding Plans
     .accept 512 >>Accept Noble Deaths
     .target Magistrate Henry Maleb
 step
     .goto Alterac Mountains,48.40,57.60
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
     >>Click |cRXP_PICK_Manual|r
     .accept 79948 >>Accept Defensive Magics 101
 step
@@ -13312,6 +13422,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Hillsbrad Foothills,52.42,55.96
+    >>Start in: |cRXP_PICK_Hillsbrad Foothills|r
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -13391,11 +13502,13 @@ step
     .mob Mountain Lion
 step
     .goto Alterac Mountains,37.12,90.07
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
     >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
     .complete 564,2
     .mob Hulking Mountain Lion
 step
     .goto Hillsbrad Foothills,44.55,29.36
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
     >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
     .complete 565,4
     .mob Cave Yeti
@@ -13434,6 +13547,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,68.75,48.97
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -13519,6 +13633,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stranglethorn Vale,38.04,3.01
+    >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -13772,10 +13887,12 @@ step
     .use 3898
 step
     .goto Arathi Highlands,84.59,31.28
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Open |cRXP_PICK_Lesser Bloodstone Deposit|r. Loot |cRXP_LOOT_Lesser Bloodstone Ore|r (Favor for Krazek)
     .complete 627,1
 step
     .goto Stranglethorn Vale,27.23,76.87
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
     .turnin 578 >>Turn in The Stone of the Tides
     .accept 601 >>Accept Water Elementals (level 32)
@@ -14047,6 +14164,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Swamp of Sorrows,14.31,61.27
+    >>Start in: |cRXP_PICK_Swamp of Sorrows|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Dream Dust in the Swamp: level 33, from Krazek in Stranglethorn Vale
     +On my way
@@ -14115,6 +14233,7 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,45.15,19.54
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Kill |cRXP_ENEMY_Arbor Tarantula|r. Loot |cRXP_LOOT_Arbor Tarantula Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,1
     .use 213565
@@ -14130,6 +14249,7 @@ step
 step
     #label travel2
     .goto Desolace,50.99,58.18
+    >>Next stop: |cRXP_PICK_Desolace|r
     >>Kill |cRXP_ENEMY_Flesh Picker|r. Loot |cRXP_LOOT_Flesh Picker Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,3
     .use 213565
@@ -14144,12 +14264,14 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Arathi Highlands,61.17,55.34
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Kill |cRXP_ENEMY_Hay Weevil|r. Loot |cRXP_LOOT_Hay Weevil Specimen|r. You need |cRXP_LOOT_Entomology Starter Kit|r for this, which the quest gives you (My Little Friends)
     .complete 93176,2
     .use 213565
     .mob Hay Weevil
 step
     .goto Swamp of Sorrows,57.41,24.94
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
     >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
     .complete 1389,1
@@ -14228,6 +14350,7 @@ step
     +I'm in Kalimdor
 step
     .goto Thousand Needles,31.30,28.10
+    >>Start in: |cRXP_PICK_Thousand Needles|r
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
@@ -14320,6 +14443,7 @@ step
 step
     #label travel2
     .goto Stranglethorn Vale,25.00,25.20
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
     .complete 1107,1
     .mob Saltscale Warrior
@@ -14336,12 +14460,14 @@ step
     +I'm in Kalimdor
 step
     .goto Thousand Needles,78.14,77.12
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
     .turnin 1107 >>Turn in Encrusted Tail Fins
     .target Wizzle Brassbolts
     .isOnQuest 1107
 step
     .goto Thousand Needles,78.06,77.13
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .accept 1106 >>Accept Martek the Exiled
     .target Fizzle Brassbolts
@@ -14351,12 +14477,14 @@ step
     .isQuestTurnedIn 1105
 step
     .goto Thousand Needles,78.06,77.13
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .turnin 1114 >>Turn in Delivery to the Gnomes
     .target Fizzle Brassbolts
     .isOnQuest 1114
 step
     .goto Thousand Needles,78.06,77.13
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .turnin -1137,1 >>Turn in News for Fizzle if you have it
     .target Fizzle Brassbolts
@@ -14364,6 +14492,7 @@ step
 step
     #label travel3
     .goto Thousand Needles,77.79,77.27
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
     .accept 1115 >>Accept The Rumormonger
     .target Kravel Koalbeard
@@ -14392,6 +14521,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Badlands,42.39,52.93
+    >>Start in: |cRXP_PICK_Badlands|r
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
     .accept 705 >>Accept Pearl Diving
     .accept 2418 >>Accept Power Stones
@@ -14408,10 +14538,12 @@ step
     .mob Shadowforge Ruffian
 step
     .goto Stranglethorn Vale,25.30,27.50
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Open |cRXP_PICK_Giant Clam|r. Loot |cRXP_LOOT_Blue Pearl|r (Pearl Diving)
     .complete 705,1
 step
     .goto Badlands,42.39,52.93
+    >>Next stop: |cRXP_PICK_Badlands|r
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
     .turnin 2418 >>Turn in Power Stones
     .turnin 705 >>Turn in Pearl Diving
@@ -14550,6 +14682,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Duskwood,17.73,29.08
+    >>Start in: |cRXP_PICK_Duskwood|r
     >>|cRXP_WARN_The quests in this guide are for level 32 and up. If you're lower, do another zone of your level first|r
     .xp 32
 step
@@ -14632,6 +14765,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,66.46,45.15
+    >>Start in: |cRXP_PICK_Dustwallow Marsh|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fiora Longears: from Red Jack Flint in Wetlands
     *The Missing Diplomat: from Mikhail in Wetlands
@@ -14656,6 +14790,7 @@ step
     .target Fiora Longears
 step
     .goto Thousand Needles,16.21,41.61
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Kill |cRXP_ENEMY_Highperch Wyvern|r, |cRXP_ENEMY_Highperch Consort|r or |cRXP_ENEMY_Heartrazor|r (elite, bring help). Loot |cRXP_LOOT_Highperch Venom Sac|r (Highperch Venom)
     .complete 1135,1
     .mob Highperch Wyvern
@@ -14663,6 +14798,7 @@ step
     .mob Heartrazor
 step
     .goto Dustwallow Marsh,66.46,45.15
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Fiora Longears|r
     .turnin 1135 >>Turn in Highperch Venom
     .target Fiora Longears
@@ -14904,6 +15040,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Arathi Highlands,46.65,47.01
+    >>Start in: |cRXP_PICK_Arathi Highlands|r
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -15149,11 +15286,13 @@ step
     .isOnQuest 652
 step
     .goto Hillsbrad Foothills,87.30,41.70
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
     >>Kill |cRXP_ENEMY_Wild Gryphon|r. Loot |cRXP_LOOT_Hybrid Haunch|r (A Quick Grocery Run)
     .complete 79677,1
     .mob Wild Gryphon
 step
     .goto Arathi Highlands,27.00,57.20
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Talk to |cRXP_FRIENDLY_Groundskeeper Lomar|r
     .accept 92867 >>Accept Ground to Keep
     .target Groundskeeper Lomar
@@ -15285,6 +15424,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Badlands,51.22,76.78
+    >>Start in: |cRXP_PICK_Badlands|r
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -15510,18 +15650,21 @@ step
     .isOnQuest 712
 step
     .goto Stranglethorn Vale,35.66,10.81
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
     .turnin 78823 >>Turn in Terror of the Desert Skies
     .accept 78830 >>Accept Terror of the Desert Skies
     .target Hemet Nesingwary
 step
     .goto Loch Modan,65.93,65.62
+    >>Next stop: |cRXP_PICK_Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
     .turnin 739 >>Turn in Murdaloc
     .target Prospector Ironband
     .isOnQuest 739
 step
     .goto Loch Modan,65.93,65.62
+    >>Next stop: |cRXP_PICK_Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
     .accept 704 >>Accept Agmond's Fate
     .target Prospector Ironband
@@ -15529,6 +15672,7 @@ step
     .isQuestTurnedIn 739
 step
     .goto Badlands,54.63,12.87
+    >>Next stop: |cRXP_PICK_Badlands|r
     >>Talk to |cRXP_FRIENDLY_Dorgaron|r
     .turnin 97821 >>Turn in Mirage Mirror
     .turnin 97617 >>Turn in Safety Checks
@@ -15709,6 +15853,7 @@ step
     +I'm in Kalimdor
 step
     .goto Desolace,66.52,7.91
+    >>Start in: |cRXP_PICK_Desolace|r
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -15969,6 +16114,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2548,66.15,79.62
+    >>Start in: |cRXP_PICK_Riverglades|r
     >>Talk to |cRXP_FRIENDLY_Ember Bladewhisper|r
     .accept 95156 >>Accept Stuff 'Em and Stick 'Em
     .target Ember Bladewhisper
@@ -16878,6 +17024,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stranglethorn Vale,38.04,3.01
+    >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -17512,6 +17659,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Swamp of Sorrows,26.74,59.83
+    >>Start in: |cRXP_PICK_Swamp of Sorrows|r
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -17633,6 +17781,7 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,67.60,23.15
+    >>Start in: |cRXP_PICK_Tanaris|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Shipping and Handling: from Friz Frazzlespark in Riverglades
     *Safety First: from Razzeric in Thousand Needles
@@ -17759,6 +17908,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stormwind City,51.80,74.24
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
@@ -17850,6 +18000,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Alterac Mountains,15.37,74.09
+    >>Start in: |cRXP_PICK_Alterac Mountains|r
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
@@ -17861,12 +18012,14 @@ step
     +On my way
 step
     .goto Hillsbrad Foothills,49.47,58.73
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
     .turnin -500,1 >>Turn in Crushridge Bounty if you have it
     .target Marshal Redpath
     .isOnQuest 500
 step
     .goto Hillsbrad Foothills,49.47,58.73
+    >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
     >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
     .accept 504 >>Accept Crushridge Warmongers
     .target Marshal Redpath
@@ -17874,6 +18027,7 @@ step
     .isQuestTurnedIn 500
 step
     .goto Alterac Mountains,15.37,74.09
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
     >>Talk to |cRXP_FRIENDLY_Archmage Timear|r
     .accept 97130 >>Accept Ancient Gurubashi Secrets
     .target Archmage Timear
@@ -17950,6 +18104,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Hillsbrad Foothills,50.57,57.09
+    >>Start in: |cRXP_PICK_Hillsbrad Foothills|r
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
@@ -18047,6 +18202,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,77.54,11.82
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
@@ -18198,6 +18354,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,67.88,48.24
+    >>Start in: |cRXP_PICK_Dustwallow Marsh|r
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
@@ -18241,6 +18398,7 @@ step
 step
     #label travel2
     .goto Swamp of Sorrows,91.20,89.80
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
     .complete 1258,1
     .mob Monstrous Crawler
@@ -18256,42 +18414,49 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,68.21,48.62
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .turnin 1252 >>Turn in Lieutenant Paval Reethe
     .target Captain Garran Vimes
     .isOnQuest 1252
 step
     .goto Dustwallow Marsh,68.21,48.62
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .accept 1259 >>Accept Lieutenant Paval Reethe
     .target Captain Garran Vimes
     .isQuestTurnedIn 1252
 step
     .goto Dustwallow Marsh,68.05,48.11
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r
     .turnin 1259 >>Turn in Lieutenant Paval Reethe
     .target Adjutant Tesoran
     .isOnQuest 1259
 step
     .goto Dustwallow Marsh,68.05,48.11
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r
     .accept 1285 >>Accept Daelin's Men
     .target Adjutant Tesoran
     .isQuestTurnedIn 1259
 step
     .goto Dustwallow Marsh,68.21,48.62
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .turnin 1285 >>Turn in Daelin's Men
     .target Captain Garran Vimes
     .isOnQuest 1285
 step
     .goto Dustwallow Marsh,68.21,48.62
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r
     .accept 1286 >>Accept The Deserters
     .target Captain Garran Vimes
     .isQuestTurnedIn 1285
 step
     .goto Dustwallow Marsh,51.81,54.62
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Kill |cRXP_ENEMY_Corrosive Swamp Ooze|r. Loot |cRXP_LOOT_Jameson's Training Sword|r (Sword in the Slime)
     .complete 98233,1
     .mob Corrosive Swamp Ooze
@@ -18397,6 +18562,7 @@ step
     +I'm in Kalimdor
 step
     .goto Thousand Needles,78.06,77.13
+    >>Start in: |cRXP_PICK_Thousand Needles|r
     >>|cRXP_WARN_The quests in this guide are for level 38 and up. If you're lower, do another zone of your level first|r
     .xp 38
 step
@@ -18457,17 +18623,20 @@ step
     .isQuestTurnedIn 1190
 step
     .goto Dustwallow Marsh,54.07,56.49
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Open |cRXP_PICK_Gizmorium Shipping Crate|r. Loot |cRXP_LOOT_Seaforium Booster|r (Razzeric's Tweaking)
     .complete 1187,1
     .isOnQuest 1187
 step
     .goto Thousand Needles,80.18,75.88
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Pozzik|r
     .turnin 1194 >>Turn in Rizzle's Schematics
     .target Pozzik
     .isOnQuest 1194
 step
     .goto Thousand Needles,80.33,76.09
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
     .turnin 1187 >>Turn in Razzeric's Tweaking
     .target Razzeric
@@ -18475,6 +18644,7 @@ step
 step
     #label travel1
     .goto Thousand Needles,80.33,76.09
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Razzeric|r
     .accept 1188 >>Accept Safety First
     .target Razzeric
@@ -18503,6 +18673,7 @@ step
     +I'm in Kalimdor
 step
     .goto Feralas,89.42,45.99
+    >>Start in: |cRXP_PICK_Feralas|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Lonebrow's Journal: from Henrig Lonebrow's Journal in Thousand Needles
     +On my way
@@ -18629,6 +18800,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2652,43.68,34.74
+    >>Start in: |cRXP_PICK_Shen'dralas|r
     >>Click |cRXP_PICK_Shen'dralar Pylon|r
     .accept 92914 >>Accept Strange Pylons
     *Strange Pylons: needed for quests in Maraudon
@@ -18680,6 +18852,7 @@ step
     *Fragments of the Pylons: needed for quests in Maraudon
 step
     .goto Desolace,68.07,79.04
+    >>Next stop: |cRXP_PICK_Desolace|r
     >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
     .complete 96010,1
 step
@@ -18688,6 +18861,7 @@ step
     .complete 96010,2
 step
     .goto 2652,35.17,46.61
+    >>Next stop: |cRXP_PICK_Shen'dralas|r
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .turnin 96010 >>Turn in Fragments of the Pylons
     .accept 96018 >>Accept Powering the Pylons
@@ -18939,6 +19113,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto The Hinterlands,11.81,46.76
+    >>Start in: |cRXP_PICK_The Hinterlands|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Super Snapper FX: level 45, from Curgle Cranklehop in Tanaris
     *To The Hinterlands: from Brohann Caskbelly in Stormwind City
@@ -19012,12 +19187,14 @@ step
     +I'm in Kalimdor
 step
     .goto Feralas,57.79,57.94
+    >>Next stop: |cRXP_PICK_Feralas|r
     >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
     .complete 1452,3
     .mob Groddoc Ape
     .isOnQuest 1452
 step
     .goto Feralas,69.78,60.97
+    >>Next stop: |cRXP_PICK_Feralas|r
     >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
     .complete 1452,2
     .mob Grizzled Ironfur Bear
@@ -19025,6 +19202,7 @@ step
 step
     #label travel2
     .goto Tanaris,44.38,40.05
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
     .complete 1452,1
     .mob Fire Roc
@@ -19039,6 +19217,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto The Hinterlands,46.28,66.93
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
     >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
     .complete 2880,1
     .mob Vilebranch Soothsayer
@@ -19225,6 +19404,7 @@ step
     +I'm in Kalimdor
 step
     .goto Feralas,45.44,64.96
+    >>Start in: |cRXP_PICK_Feralas|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -19371,11 +19551,13 @@ step
     .isOnQuest 4281
 step
     .goto Darnassus,39.10,81.59
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
     .turnin 2972 >>Turn in Doling Justice
     .target Tyrande Whisperwind
 step
     .goto Feralas,65.94,45.65
+    >>Next stop: |cRXP_PICK_Feralas|r
     >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
     .accept 3841 >>Accept An Orphan Looking For a Home
     .target Kindal Moonweaver
@@ -19558,6 +19740,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,77.34,9.71
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -19668,6 +19851,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2548,79.45,52.71
+    >>Start in: |cRXP_PICK_Riverglades|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -20070,6 +20254,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stranglethorn Vale,27.78,77.07
+    >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -20315,6 +20500,7 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,50.21,27.48
+    >>Start in: |cRXP_PICK_Tanaris|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -20392,12 +20578,14 @@ step
     .target Haughty Modiste
 step
     .goto Feralas,58.19,57.76
+    >>Next stop: |cRXP_PICK_Feralas|r
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
     .complete 3520,1
     .use 10699
     .target Screecher Spirit
 step
     .goto Tanaris,34.79,43.70
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
     .complete 82,1
     .mob Centipaar Stinger
@@ -20629,6 +20817,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Badlands,53.80,43.30
+    >>Start in: |cRXP_PICK_Badlands|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -20725,6 +20914,7 @@ step
     +I'm in Kalimdor
 step
     .goto Thousand Needles,77.79,77.27
+    >>Start in: |cRXP_PICK_Thousand Needles|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -20829,6 +21019,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Alterac Mountains,35.58,54.42
+    >>Start in: |cRXP_PICK_Alterac Mountains|r
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
@@ -20896,6 +21087,7 @@ step
     +I'm in Kalimdor
 step
     .goto Azshara,20.70,62.00
+    >>Start in: |cRXP_PICK_Azshara|r
     >>Click |cRXP_PICK_Book|r
     .accept 81952 >>Accept Everyday Etiquette
 step
@@ -21018,6 +21210,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Searing Gorge,37.80,49.30
+    >>Start in: |cRXP_PICK_Searing Gorge|r
     >>Click |cRXP_PICK_Book|r
     .accept 81955 >>Accept A Mind of Metal
 step
@@ -21187,6 +21380,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Blasted Lands,55.40,32.20
+    >>Start in: |cRXP_PICK_Blasted Lands|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Thadius Grimshade: from Gryphon Master Talonaxe in The Hinterlands
     +On my way
@@ -21340,6 +21534,7 @@ step
     +I'm in Kalimdor
 step
     .goto Desolace,68.50,8.88
+    >>Start in: |cRXP_PICK_Desolace|r
     >>|cRXP_WARN_The quests in this guide are for level 44 and up. If you're lower, do another zone of your level first|r
     .xp 44
 step
@@ -21409,6 +21604,7 @@ step
     +I'm in Kalimdor
 step
     .goto Felwood,50.93,85.01
+    >>Start in: |cRXP_PICK_Felwood|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Little Slime Goes a Long Way: level 49, from Laris Geardawdle in Ironforge
     +On my way
@@ -21515,6 +21711,7 @@ step
     +I'm in Kalimdor
 step
     .goto Feralas,31.78,45.50
+    >>Start in: |cRXP_PICK_Feralas|r
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
@@ -21683,6 +21880,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Searing Gorge,37.65,26.47
+    >>Start in: |cRXP_PICK_Searing Gorge|r
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
@@ -21951,6 +22149,7 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,53.82,29.07
+    >>Start in: |cRXP_PICK_Tanaris|r
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
@@ -22087,6 +22286,7 @@ step
 step
     #label travel1
     .goto The Barrens,62.50,38.54
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
     .complete 3444,1
     .isOnQuest 3444
@@ -22101,6 +22301,7 @@ step
 step
     #label travel2
     .goto The Hinterlands,41.01,59.79
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
     >>Open |cRXP_PICK_Violet Tragan|r. Loot |cRXP_LOOT_Violet Tragan|r (Sprinkle's Secret Ingredient)
     .complete 2641,1
 step
@@ -22113,11 +22314,13 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,37.63,81.40
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Click |cRXP_PICK_Uldum Pedestal|r
     .turnin -2946,1 >>Turn in Seeing What Happens if you have it
     .isOnQuest 2946
 step
     .goto Tanaris,37.60,81.40
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Stone Watcher of Norgannon|r
     .accept 2954 >>Accept The Stone Watcher
     .target Stone Watcher of Norgannon
@@ -22125,29 +22328,34 @@ step
     .isQuestTurnedIn 2946
 step
     .goto Tanaris,37.60,81.40
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Stone Watcher of Norgannon|r again (The Stone Watcher)
     .complete 2954,1
     .target Stone Watcher of Norgannon
     .isOnQuest 2954
 step
     .goto Tanaris,37.63,81.40
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Click |cRXP_PICK_Uldum Pedestal|r
     .turnin 2954 >>Turn in The Stone Watcher
     .isOnQuest 2954
 step
     .goto Tanaris,37.63,81.40
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Click |cRXP_PICK_Uldum Pedestal|r
     .accept 2977 >>Accept Return to Ironforge
     *Return to Ironforge: keep it, you turn it in when you go to Historian Karnik in Ironforge
     .isQuestTurnedIn 2954
 step
     .goto Tanaris,52.71,45.92
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .turnin 3444 >>Turn in The Stone Circle
     .target Marvon Rivetseeker
     .isOnQuest 3444
 step
     .goto Tanaris,52.71,45.92
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .accept 3446 >>Accept Into the Depths
     .target Marvon Rivetseeker
@@ -22156,6 +22364,7 @@ step
     .isQuestTurnedIn 3444
 step
     .goto Tanaris,52.71,45.92
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .accept 3447 >>Accept Secret of the Circle
     .target Marvon Rivetseeker
@@ -22164,6 +22373,7 @@ step
     .isQuestTurnedIn 3444
 step
     .goto Tanaris,50.21,27.48
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
     .accept 162 >>Accept Rise of the Silithid
     .target Senior Surveyor Fizzledowser
@@ -22172,6 +22382,7 @@ step
     .isQuestTurnedIn 113
 step
     .goto Tanaris,51.06,26.87
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Sprinkle|r
     .turnin 2641 >>Turn in Sprinkle's Secret Ingredient
     .accept 2661 >>Accept Delivery for Marin
@@ -22202,6 +22413,7 @@ step
     .isQuestTurnedIn 4493
 step
     .goto Un'Goro Crater,48.39,82.02
+    >>Next stop: |cRXP_PICK_Un'Goro Crater|r
     >>Kill |cRXP_ENEMY_Gorishi Worker|r, |cRXP_ENEMY_Gorishi Reaver|r or |cRXP_ENEMY_Gorishi Tunneler|r. Loot |cRXP_LOOT_Gorishi Scent Gland|r (Bungle in the Jungle)
     .complete 4496,1
     .mob Gorishi Worker
@@ -22210,17 +22422,20 @@ step
     .isOnQuest 4496
 step
     .goto Un'Goro Crater,52.83,55.91
+    >>Next stop: |cRXP_PICK_Un'Goro Crater|r
     >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Bungle in the Jungle)
     .complete 4496,2
     .isOnQuest 4496
 step
     .goto Tanaris,50.89,26.96
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
     .turnin 4496 >>Turn in Bungle in the Jungle
     .target Alchemist Pestlezugg
     .isOnQuest 4496
 step
     .goto Tanaris,67.04,24.01
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Yorba Screwspigot|r
     .accept 4324 >>Accept Yuka Screwspigot
     .target Yorba Screwspigot
@@ -22264,6 +22479,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Stranglethorn Vale,23.25,72.10
+    >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
@@ -22360,10 +22576,12 @@ step
     .isOnQuest 630
 step
     .goto The Hinterlands,77.35,83.27
+    >>Next stop: |cRXP_PICK_The Hinterlands|r
     >>Open |cRXP_PICK_Pupellyverbos Port|r. Loot |cRXP_LOOT_Pupellyverbos Port|r (Whiskey Slim's Lost Grog)
     .complete 580,1
 step
     .goto Stranglethorn Vale,30.52,47.87
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Open |cRXP_PICK_Arena Treasure Chest|r until you get |cRXP_LOOT_Arena Master|r, then use it to start the quest
     .collect 18706,1,7810
     .use 18706
@@ -22407,6 +22625,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto The Hinterlands,9.75,44.47
+    >>Start in: |cRXP_PICK_The Hinterlands|r
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
@@ -22498,6 +22717,7 @@ step
     +I'm in Kalimdor
 step
     .goto Un'Goro Crater,71.64,75.96
+    >>Start in: |cRXP_PICK_Un'Goro Crater|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Un'Goro Soil: level 47, from Arch Druid Fandral Staghelm in Darnassus
     *Linken's Sword: from A Conspicuous Gravestone in Tanaris
@@ -22790,6 +23010,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Ironforge,69.93,18.55
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
     .xp 47
 step
@@ -22934,6 +23155,7 @@ step
     +I'm in Kalimdor
 step
     .goto Azshara,11.81,78.36
+    >>Start in: |cRXP_PICK_Azshara|r
     >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
@@ -23287,6 +23509,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,66.21,45.08
+    >>Start in: |cRXP_PICK_Dustwallow Marsh|r
     >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
@@ -23411,6 +23634,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Burning Steppes,28.96,28.93
+    >>Start in: |cRXP_PICK_Burning Steppes|r
     >>Click |cRXP_PICK_Book|r
     .accept 81953 >>Accept Stonewrought Design
 step
@@ -23494,11 +23718,13 @@ step
     .mob Gor'tesh
 step
     .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Overmaster Pyron)
     .complete 4262,1
     .mob Overmaster Pyron
 step
     .goto Burning Steppes,65.15,23.91
+    >>Next stop: |cRXP_PICK_Burning Steppes|r
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
     .turnin 4296 >>Turn in Tablet of the Seven
     .target Maxwort Uberglint
@@ -23552,6 +23778,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Western Plaguelands,42.70,84.03
+    >>Start in: |cRXP_PICK_Western Plaguelands|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Good Luck Charm: from Ol' Emma in Stormwind City
     *A Call to Arms: The Plaguelands!: from Crier Goodman in Stormwind City
@@ -23655,11 +23882,13 @@ step
     .target Mulgris Deepriver
 step
     .goto Eastern Plaguelands,21.54,28.78
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Open |cRXP_PICK_Large Termite Mound|r. Loot |cRXP_LOOT_Plagueland Termites|r. You need |cRXP_LOOT_Empty Termite Jar|r for this, which the quest gives you (A Plague Upon Thee)
     .complete 5903,1
     .use 15042
 step
     .goto Western Plaguelands,46.52,44.91
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Kill |cRXP_ENEMY_Diseased Wolf|r (The Wildlife Suffers Too)
     .complete 4984,1
     .mob Diseased Wolf
@@ -24014,6 +24243,7 @@ step
     +I'm in Kalimdor
 step
     .goto Azshara,11.81,78.36
+    >>Start in: |cRXP_PICK_Azshara|r
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
@@ -24252,6 +24482,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Burning Steppes,95.09,31.56
+    >>Start in: |cRXP_PICK_Burning Steppes|r
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
@@ -24453,6 +24684,7 @@ step
     +I'm in Kalimdor
 step
     .goto Felwood,54.15,86.83
+    >>Start in: |cRXP_PICK_Felwood|r
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
@@ -24767,11 +24999,13 @@ step
     .target Arathandris Silversky
 step
     .goto Darnassus,39.18,85.59
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Open |cRXP_PICK_Temple of the Moon Fountain|r. Loot |cRXP_LOOT_Vial of Blessed Water|r. You need |cRXP_LOOT_Eridan's Vial|r for this, which the quest gives you (Felbound Ancients)
     .complete 4441,1
     .use 11682
 step
     .goto Felwood,51.35,81.51
+    >>Next stop: |cRXP_PICK_Felwood|r
     >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
     .turnin 4906 >>Turn in Further Corruption
     .target Eridan Bluewind
@@ -24889,6 +25123,7 @@ step
     +I'm in Kalimdor
 step
     .goto Un'Goro Crater,41.92,2.70
+    >>Start in: |cRXP_PICK_Un'Goro Crater|r
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
@@ -25128,6 +25363,7 @@ step
     +I'm in Kalimdor
 step
     .goto Winterspring,61.63,38.61
+    >>Start in: |cRXP_PICK_Winterspring|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Felnok Steelspring: from Tinkee Steamboil in Burning Steppes
     *The New Springs: from Krakle in Un'Goro Crater
@@ -25339,24 +25575,28 @@ step
     .isOnQuest 4842
 step
     .goto Tanaris,51.06,26.87
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Sprinkle|r or do what the quest asks there (Are We There, Yeti?)
     .complete 5163,2
     .use 12928
     .target Sprinkle
 step
     .goto Un'Goro Crater,43.66,9.37
+    >>Next stop: |cRXP_PICK_Un'Goro Crater|r
     >>Go to |cRXP_PICK_Quixxil|r and do what the quest asks (Are We There, Yeti?)
     .complete 5163,3
     .use 12928
     .target Quixxil
 step
     .goto Felwood,48.91,24.66
+    >>Next stop: |cRXP_PICK_Felwood|r
     >>Kill |cRXP_ENEMY_Toxic Horror|r. Loot |cRXP_LOOT_Toxic Horror Droplet|r (Toxic Horrors)
     .complete 5086,1
     .mob Toxic Horror
     .isOnQuest 5086
 step
     .goto Winterspring,27.69,44.06
+    >>Next stop: |cRXP_PICK_Winterspring|r
     >>Talk to |cRXP_FRIENDLY_Wennzut Togglespring|r
     .accept 92094 >>Accept Rocket Gnomes
     .target Wennzut Togglespring
@@ -25474,6 +25714,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Blasted Lands,63.33,40.83
+    >>Start in: |cRXP_PICK_Blasted Lands|r
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
@@ -25719,12 +25960,14 @@ step
     *The Grand Alliance: keep it, you turn it in when you go to Sefira Everbright in Mount Hyjal
 step
     .goto Swamp of Sorrows,34.29,66.14
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .turnin 3627 >>Turn in Uniting the Shattered Amulet
     .target Fallen Hero of the Horde
     .isOnQuest 3627
 step
     .goto Swamp of Sorrows,34.29,66.14
+    >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 3628 >>Accept You Are Rakh'likh, Demon
     .target Fallen Hero of the Horde
@@ -25732,6 +25975,7 @@ step
 step
     #label travel1
     .goto Blasted Lands,47.64,29.83
+    >>Next stop: |cRXP_PICK_Blasted Lands|r
     >>Kill |cRXP_ENEMY_Razelikh the Defiler|r (elite, bring help). Loot |cRXP_LOOT_Severed Horn of the Defiler|r (You Are Rakh'likh, Demon)
     *You Are Rakh'likh, Demon: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
     .complete 3628,1
@@ -25759,6 +26003,7 @@ step
     +I'm in Kalimdor
 step
     .goto Tanaris,51.57,26.76
+    >>Start in: |cRXP_PICK_Tanaris|r
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
@@ -25780,6 +26025,7 @@ step
     .isQuestTurnedIn 4496
 step
     .goto Un'Goro Crater,59.91,30.32
+    >>Next stop: |cRXP_PICK_Un'Goro Crater|r
     >>Kill |cRXP_ENEMY_Tar Creeper|r or |cRXP_ENEMY_Tar Beast|r. Loot |cRXP_LOOT_Super Sticky Tar|r (Super Sticky)
     .complete 4504,1
     .mob Tar Creeper
@@ -25793,12 +26039,14 @@ step
     .isOnQuest 4507
 step
     .goto Tanaris,50.89,26.96
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
     .turnin 4507 >>Turn in Pawn Captures Queen
     .target Alchemist Pestlezugg
     .isOnQuest 4507
 step
     .goto Tanaris,50.89,26.96
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
     .accept 4508 >>Accept Calm Before the Storm
     .target Alchemist Pestlezugg
@@ -25806,6 +26054,7 @@ step
     .isQuestTurnedIn 4507
 step
     .goto Tanaris,51.57,26.76
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r
     .turnin 4504 >>Turn in Super Sticky
     .target Tran'rek
@@ -25841,10 +26090,12 @@ step
     .accept 2741 >>Accept The Super Egg-O-Matic
 step
     .goto Feralas,57.31,77.35
+    >>Next stop: |cRXP_PICK_Feralas|r
     >>Open |cRXP_PICK_Hippogryph Egg|r. Loot |cRXP_LOOT_Hippogryph Egg|r (The Super Egg-O-Matic)
     .complete 2741,1
 step
     .goto Tanaris,52.39,26.97
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Click |cRXP_PICK_Egg-O-Matic|r
     .turnin 2741 >>Turn in The Super Egg-O-Matic
 step
@@ -25912,6 +26163,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Eastern Plaguelands,69.93,53.72
+    >>Start in: |cRXP_PICK_Eastern Plaguelands|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Lost Tablets of Mosh'aru: level 55, from Prospector Ironboot in Tanaris
     *Little Pamela: from Marlene Redpath in Western Plaguelands
@@ -25995,11 +26247,13 @@ step
     .mob Zaeldarr the Outcast
 step
     .goto Western Plaguelands,63.79,57.19
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Open |cRXP_PICK_Redpath's Shield|r. Loot |cRXP_LOOT_Redpath's Shield|r (Heroes of Darrowshire)
     .complete 5168,2
     .isOnQuest 5168
 step
     .goto Eastern Plaguelands,5.16,35.57
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5544 >>Accept Carrion Grubbage
     .accept 5542 >>Accept Demon Dogs
@@ -26022,6 +26276,7 @@ step
 step
     #label travel1
     .goto Western Plaguelands,42.52,18.99
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Open |cRXP_PICK_Chair|r. Loot |cRXP_LOOT_Davil's Libram|r (Heroes of Darrowshire)
     .complete 5168,1
     .isOnQuest 5168
@@ -26036,6 +26291,7 @@ step
 step
     #label travel2
     .goto Azshara,41.51,52.54
+    >>Next stop: |cRXP_PICK_Azshara|r
     >>Open |cRXP_PICK_Sacred Highborne Writings|r. Loot |cRXP_LOOT_Sacred Highborne Writings|r (Fragments of the Past)
     .complete 5246,1
     .isOnQuest 5246
@@ -26049,18 +26305,21 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Eastern Plaguelands,71.70,50.04
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
     .turnin 5181 >>Turn in Villains of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,71.70,50.04
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
     .turnin 5168 >>Turn in Heroes of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5168
 step
     .goto Eastern Plaguelands,71.70,50.04
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
     .turnin 5241 >>Turn in Uncle Carlin
     .accept 5211 >>Accept Defenders of Darrowshire
@@ -26213,6 +26472,7 @@ step
 step
     #label travel4
     .goto Feralas,58.94,35.97
+    >>Next stop: |cRXP_PICK_Feralas|r
     >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r. You need |cRXP_LOOT_Empty Water Vial|r for this, which the quest gives you (Fragments of the Past)
     .complete 5247,3
     .use 16974
@@ -26227,12 +26487,14 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Eastern Plaguelands,50.92,11.48
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Adon|r
     .turnin 98109 >>Turn in Bleeding Edge
     .target Adon
     .isOnQuest 98109
 step
     .goto Eastern Plaguelands,50.92,11.48
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Adon|r
     .accept 97987 >>Accept Stormwind's High Order (level 53)
     .target Adon
@@ -26240,12 +26502,14 @@ step
     .isQuestTurnedIn 98109
 step
     .goto Eastern Plaguelands,46.49,16.03
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
     .turnin 5247 >>Turn in Fragments of the Past
     .target Aurora Skycaller
     .isOnQuest 5247
 step
     .goto Eastern Plaguelands,46.49,16.03
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>|cRXP_WARN_The next quests are for level 55 and up. If you're lower, do another zone of your level first|r
     .xp 55
 step
@@ -26344,6 +26608,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Swamp of Sorrows,13.67,71.72
+    >>Start in: |cRXP_PICK_Swamp of Sorrows|r
     >>|cRXP_WARN_The quests in this guide are for level 52 and up. If you're lower, do another zone of your level first|r
     .xp 52
 step
@@ -26496,6 +26761,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2482,22.51,48.64
+    >>Start in: |cRXP_PICK_Mount Hyjal|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Pact: from Dendrite Starblaze in Moonglade
     +On my way
@@ -27354,21 +27620,25 @@ step
     .target Elder Pinespeaker
 step
     .goto Winterspring,61.32,36.90
+    >>Next stop: |cRXP_PICK_Winterspring|r
     >>Talk to |cRXP_FRIENDLY_Nami|r
     .turnin 92008 >>Turn in Premiere Parts
     .accept 92009 >>Accept Crate Expectations
     .target Nami
 step << NightElf
     .goto Thousand Needles,31.93,24.11
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Tobin's spot visited (Lifted by Legacy)
     .complete 92101,1
     .use 274795
 step << NightElf
     .goto Thousand Needles,31.93,24.00
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Click |cRXP_PICK_Carving|r
     .turnin 92101 >>Turn in Lifted by Legacy << NightElf
 step << NightElf
     .goto Thousand Needles,31.91,24.48
+    >>Next stop: |cRXP_PICK_Thousand Needles|r
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .accept 92102 >>Accept Praise << NightElf
     .target Veteran of the Third War
@@ -27382,21 +27652,25 @@ step << Dwarf/Gnome/Human/Skyborne
     +I'm in the Eastern Kingdoms
 step << Dwarf/Gnome/Human/Skyborne
     .goto Redridge Mountains,30.32,56.28
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
     >>Tobin's spot on Lake Everstill visited (Wake Memories)
     .complete 93510,1
     .use 274795
 step << Dwarf/Gnome/Human/Skyborne
     .goto Redridge Mountains,30.44,56.98
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
     >>Click |cRXP_PICK_Weathered Anchor|r
     .turnin 93510 >>Turn in Wake Memories << Human/Dwarf/Gnome/Skyborne
 step << Dwarf/Gnome/Human/Skyborne
     #label travel1
     .goto Redridge Mountains,30.46,56.97
+    >>Next stop: |cRXP_PICK_Redridge Mountains|r
     >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
     .accept 93551 >>Accept Praise << Human/Dwarf/Gnome/Skyborne
     .target Veteran of the Third War
 step
     .goto 2482,73.34,81.88
+    >>Next stop: |cRXP_PICK_Mount Hyjal|r
     >>Talk to |cRXP_FRIENDLY_Ketharas|r
     .turnin 93759 >>Turn in The Bounty of Nature
     .target Ketharas
@@ -27525,6 +27799,7 @@ step
     +I'm in Kalimdor
 step
     .goto Silithus,81.87,18.93
+    >>Start in: |cRXP_PICK_Silithus|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Wasteland: from Rabine Saturna in Moonglade
     *Taking Back Silithus: from Cenarion Emissary Jademoon in Ironforge
@@ -27701,6 +27976,7 @@ step
     +I'm in Kalimdor
 step
     .goto Feralas,76.91,37.35
+    >>Start in: |cRXP_PICK_Feralas|r
     >>|cRXP_WARN_The quests in this guide are for level 54 and up. If you're lower, do another zone of your level first|r
     .xp 54
 step
@@ -27792,6 +28068,7 @@ step
     +I'm in Kalimdor
 step
     .goto Moonglade,56.21,30.64
+    >>Start in: |cRXP_PICK_Moonglade|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rabine Saturna: from Mathrengyl Bearwalker in Darnassus
     *Umber, Archivist: from Layo Starstrike in Silithus
@@ -27875,10 +28152,12 @@ step
     .isOnQuest 95006
 step
     .goto Silithus,63.23,55.35
+    >>Next stop: |cRXP_PICK_Silithus|r
     >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
     .complete 5527,1
 step
     .goto Moonglade,51.69,45.10
+    >>Next stop: |cRXP_PICK_Moonglade|r
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
     .turnin 5527 >>Turn in A Reliquary of Purity
     .accept 5526 >>Accept Shards of the Felvine (level 56)
@@ -27920,6 +28199,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Burning Steppes,85.82,68.95
+    >>Start in: |cRXP_PICK_Burning Steppes|r
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -28073,6 +28353,7 @@ RXPGuides.RegisterGuide([[
 
 step
     .goto 2482,54.31,63.95
+    >>Start in: |cRXP_PICK_Mount Hyjal|r
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -28692,6 +28973,7 @@ step
     +I'm in Kalimdor
 step
     .goto Silithus,49.20,34.18
+    >>Start in: |cRXP_PICK_Silithus|r
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -28968,6 +29250,7 @@ step
     +I'm in Kalimdor
 step
     .goto Winterspring,31.27,45.16
+    >>Start in: |cRXP_PICK_Winterspring|r
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
@@ -29261,6 +29544,7 @@ step
     +I'm in Kalimdor
 step
     .goto Azshara,42.00,38.88
+    >>Start in: |cRXP_PICK_Azshara|r
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
@@ -29429,6 +29713,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Eastern Plaguelands,71.63,50.09
+    >>Start in: |cRXP_PICK_Eastern Plaguelands|r
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
@@ -29633,24 +29918,28 @@ step
     .accept 6024 >>Accept Hameya's Plea
 step
     .goto Western Plaguelands,39.46,66.76
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .turnin 5941 >>Turn in Return to Chromie
     .target Chromie
     .isOnQuest 5941
 step
     .goto Western Plaguelands,39.46,66.76
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Chromie|r
     .accept 5721 >>Accept The Battle of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5941
 step
     .goto Eastern Plaguelands,5.16,35.57
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .turnin -5848,1 >>Turn in Of Love and Family if you have it
     .target Tirion Fordring
     .isOnQuest 5848
 step
     .goto Eastern Plaguelands,5.16,35.57
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5861 >>Accept Find Myranda
     .target Tirion Fordring
@@ -29659,6 +29948,7 @@ step
     .isQuestTurnedIn 5848
 step
     .goto Eastern Plaguelands,11.36,26.60
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Egan|r
     .turnin 5281 >>Turn in The Restless Souls
     .accept 5282 >>Accept The Restless Souls
@@ -29738,6 +30028,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Western Plaguelands,42.66,83.77
+    >>Start in: |cRXP_PICK_Western Plaguelands|r
     >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
     .xp 57
 step
@@ -29834,18 +30125,21 @@ step
     .complete 84395,1
 step
     .goto Tirisfal Glades,83.06,71.60
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
     >>Kill |cRXP_ENEMY_Alexi Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Alexi Barov|r (The Last Barov)
     .complete 5344,1
     .mob Alexi Barov
     .isOnQuest 5344
 step
     .goto Western Plaguelands,42.66,83.77
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
     .turnin 5803 >>Turn in Araj's Scarab
     .target Alchemist Arbington
     .isOnQuest 5803
 step
     .goto Western Plaguelands,42.66,83.77
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
     .accept 5505 >>Accept The Key to Scholomance
     .target Alchemist Arbington
@@ -29853,24 +30147,28 @@ step
     .isQuestTurnedIn 5803
 step
     .goto Western Plaguelands,42.66,83.77
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
     .turnin 5505 >>Turn in The Key to Scholomance
     .target Alchemist Arbington
     .isOnQuest 5505
 step
     .goto Western Plaguelands,42.70,84.03
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
     .turnin 211 >>Turn in Alas, Andorhal
     .target Commander Ashlam Valorfist
     .isOnQuest 211
 step
     .goto Western Plaguelands,43.45,83.73
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
     .turnin 5344 >>Turn in The Last Barov
     .target Weldon Barov
     .isOnQuest 5344
 step
     .goto Western Plaguelands,43.61,84.51
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
     .turnin -6184,1 >>Turn in Flint Shadowmore if you have it
     .turnin -6185,1 >>Turn in The Eastern Plagues if you have it
@@ -29878,6 +30176,7 @@ step
     .isOnQuest 6184,6185
 step
     .goto Western Plaguelands,43.61,84.51
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
     .accept 6186 >>Accept The Blightcaller Cometh
     .target Flint Shadowmore
@@ -29886,12 +30185,14 @@ step
     .isQuestTurnedIn 6185
 step
     .goto Western Plaguelands,50.79,77.85
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .turnin -5861,1 >>Turn in Find Myranda if you have it
     .target Myranda the Hag
     .isOnQuest 5861
 step
     .goto Western Plaguelands,50.79,77.85
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .accept 5862 >>Accept Scarlet Subterfuge
     .target Myranda the Hag
@@ -29899,12 +30200,14 @@ step
     .isQuestTurnedIn 5861
 step
     .goto Western Plaguelands,65.77,75.37
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
     .turnin -5846,1 >>Turn in Of Love and Family if you have it
     .target Artist Renfray
     .isOnQuest 5846
 step
     .goto Western Plaguelands,65.77,75.37
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
     .accept 5848 >>Accept Of Love and Family
     .target Artist Renfray
@@ -29914,6 +30217,7 @@ step
     .isQuestTurnedIn 5846
 step
     .goto Western Plaguelands,70.22,73.71
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
     .target Eva Sarkhoff
@@ -29955,17 +30259,20 @@ step
     .isQuestTurnedIn 5465
 step
     .goto Arathi Highlands,29.30,64.90
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
     .complete 5461,1
     .isOnQuest 5461
 step
     .goto Western Plaguelands,70.57,74.11
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
     .target Magistrate Marduke
     .isOnQuest 5461
 step
     .goto Western Plaguelands,70.57,74.11
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .accept 5462 >>Accept The Dying, Ras Frostwhisper
     .target Magistrate Marduke
@@ -29974,6 +30281,7 @@ step
     .isQuestTurnedIn 5461
 step
     .goto Western Plaguelands,69.41,72.84
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Click |cRXP_PICK_Book|r
     .accept 84402 >>Accept Necromancy 101
 step

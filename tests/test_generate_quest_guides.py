@@ -748,13 +748,47 @@ class Travel(unittest.TestCase):
         out = travel.add_travel(self.guide("2482", "Tanaris"), "Horde")
         self.assertNotIn("The next step", out)
 
+    def stops(self, body):
+        """Per step, the zone named in it."""
+        steps = travel.name_zones(body).split("\nstep")[1:]
+        return [(re.findall(r">>(?:Start in|Next stop): \|cRXP_PICK_(.*)\|r", step) or [None])[0] for step in steps]
+
+    def test_names_the_zone_in_the_first_step_and_when_it_changes(self):
+        self.assertEqual(["Westfall", None, "Duskwood", None, "Westfall"],
+                         self.stops(self.guide("Westfall", "Westfall", "Duskwood", "Duskwood", "Westfall")))
+        self.assertEqual(["Mount Hyjal"], self.stops(self.guide("2482")))
+
+    def test_names_the_zone_once(self):
+        there = "\nstep\n    .goto Stormwind City,50,50\n    >>Go to {}\n    +Done"
+        self.assertEqual(["Westfall", None], self.stops(self.guide("Westfall") + there.format("the bank in Stormwind")))
+        first = "\n" + there.format("the bank in Stormwind")
+        self.assertEqual(["Stormwind City"], self.stops(first))  # the first step always names it
+
+    def test_names_the_zone_for_players_who_skip_a_step(self):
+        for skipped in ("step << Rogue\n    .goto Duskwood,50,50", "step\n    .goto Duskwood,50,50\n    .isOnQuest 1"):
+            body = self.guide("Westfall") + f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
+            self.assertEqual(["Westfall", "Duskwood", "Duskwood"], self.stops(body))
+            body = f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
+            self.assertEqual(["Duskwood", "Duskwood"], self.stops(body))  # either may be a player's first step
+
+    def test_a_first_step_without_a_place_names_the_first_zone(self):
+        self.assertEqual(["Westfall", None], self.stops("\nstep\n    +Ready" + self.guide("Westfall")[len("#name Test\n"):]))
+
+    def test_every_guide_names_a_zone_in_its_first_step(self):
+        for path in (gen.ROOT / "RXPGuides_ForeverProfessions").glob("*.lua"):
+            for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
+                first = next(s for s in re.split(r"(?m)^(?=step\b)", guide)[1:] if "#completewith travel" not in s)
+                if ".goto" in guide:
+                    self.assertIn(">>Start in: |cRXP_PICK_", first, path)
+
     def test_changes_nothing_else_in_the_guides(self):
         for faction in ("Horde", "Alliance"):
             for path in (gen.GUIDES_DIR / faction.lower()).glob("**/*.txt"):
                 body = path.read_text(encoding="utf-8").strip()
-                out = travel.add_travel(body, faction)
+                out = travel.add_travel(travel.name_zones(body), faction)
                 left = re.sub(r"(?m)^step[^\n]*\n    #completewith travel\d+\n(?:    \.goto [^\n]*,-1\n)+    >>\|cRXP_WARN_The next steps are in [^\n]*\n    \.zoneskip [^\n]*\n    \+I'm in [^\n]*\n", "", out)
                 left = re.sub(r"(?m)^    #label travel\d+\n", "", left)
+                left = re.sub(r"(?m)^    >>(?:Start in|Next stop): [^\n]*\n", "", left)
                 self.assertEqual(body, left, path)
 
 

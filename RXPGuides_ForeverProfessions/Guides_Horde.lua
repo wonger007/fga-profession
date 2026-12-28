@@ -19,6 +19,7 @@ step
     .goto Orgrimmar,57.4,54.0,-1
     .goto Thunder Bluff,50.7,53.1,-1
     .goto Undercity,62.1,44.9,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Thunder Bluff|r or |cRXP_PICK_Undercity|r
     >>Learn Apprentice Cooking from any Cooking trainer — it teaches |cRXP_LOOT_Basic Campfire Kit|r (holds 3 camp items) at skill 1
     *Buy Simple Wood (4470) and Flint and Tinder (4471) from the nearby Cooking/Trade Supply vendor (Xen'to / Naal Mistrunner / Ronald Burch)
     *Tip: craft a stack of Basic Campfire Kits (279981) and leave Flint and Tinder in your bank
@@ -35,6 +36,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,46.0,36.0
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Upgrade Campfire Kits (optional):
     *Journeyman Campfire Kit (Cooking 90, holds 5 items): Blueprint: Journeyman Campfire (273087) drops from Lord Serpentis in Wailing Caverns
     *Expert Campfire Kit (learn at Cooking 200, use at 220, holds 10 items): Blueprint: Expert Campfire (273101) drops from Slavecrusher Grox in Krol'dok Stronghold
@@ -42,6 +44,7 @@ step
     +Click Next once you've reviewed Campfire Kit upgrades
 step
     .goto Orgrimmar,57.4,54.0
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
     >>Tier 1 Camp Items (learned from your profession trainer at skill 20):
     *Alchemy: Mana Well (MP5) | Blacksmithing: Sharpening Wheel (Str) | Enchanting: Enchanted Lute (Armor/Stats/Res)
     *Engineering: Reagent Bot (vendor) | Leatherworking: Camp Tent (5% rested XP/hr) | Tailoring: Faction Banner (Spirit)
@@ -92,6 +95,7 @@ step
     +I'm in Kalimdor
 step
     .goto Winterspring,60.7,37.7
+    >>Start in: |cRXP_PICK_Winterspring|r
     >>Loot |cRXP_LOOT_Ka-Boom!|r (228136) in Everlook, Winterspring
     +Book 1/40: Ka-Boom!
 step
@@ -112,6 +116,7 @@ step
     +Book 5/40: The Lessons of Ta'zo
 step
     .goto The Barrens,56.3,8.8
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Loot |cRXP_LOOT_Arcanic Systems Manual|r (Manual) at the Sludge Fen Oil Rig in northern Barrens — in the control room at the very top of the rig
     +Book 6/40: Arcanic Systems Manual
 step
@@ -161,6 +166,7 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Tirisfal Glades,59.4,52.3
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
     >>Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (Apothecary Society Primer) in Brill — on the Alchemy Shop shelf as you enter
     +Book 15/40: The Apothecary's Metaphysical Primer
 step
@@ -296,6 +302,7 @@ step
     .goto Orgrimmar,56.6,33.4,-1
     .goto Undercity,47.8,73.4,-1
     .goto Thunder Bluff,46.8,33.6,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Whuut|r (Orgrimmar), |cRXP_FRIENDLY_Doctor Martin Felben|r (Undercity), or |cRXP_FRIENDLY_Kray|r (Thunder Bluff)
     *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday, or on Friday evening in the US.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -309,6 +316,7 @@ step
     .goto Orgrimmar,56.6,33.4,-1
     .goto Undercity,47.8,73.4,-1
     .goto Thunder Bluff,46.8,33.6,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Buy |cRXP_LOOT_Empty Vials|r from the nearby Alchemy Supply vendor and craft:
     *1-11: 10x Elixir of Minor Force (10 Silverleaf, 10 Empty Vial)
     *11-56: 45x Elixir of Minor Defense (45 Silverleaf, 45 Peacebloom, 45 Empty Vial)
@@ -373,6 +381,7 @@ step
 step
     #label travel1
     .goto Tanaris,50.8,27.0
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Craft 36x Nature Protection Potion (36 Liferoot, 36 Stranglekelp, 36 Leaded Vial)
     .use 6057
     .skill alchemy,225 >>Level Alchemy to 225
@@ -412,6 +421,7 @@ step
 step
     #label travel2
     .goto Orgrimmar,56.1,34.4
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
     >>Craft 44x Elixir of Greater Defense (88 Stonescale Oil, 44 Sungrass, 44 Crystal Vial) — learn |cRXP_LOOT_Recipe: Transmute Arcanite|r at 275 if you bought it
     .use 13478
     .skill alchemy,300 >>Level Alchemy to 300
@@ -432,6 +442,7 @@ step
     .goto Orgrimmar,81.4,23.2,-1
     .goto Undercity,61.6,29.4,-1
     .goto Thunder Bluff,39.4,55.4,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Ug'thok|r (Orgrimmar), |cRXP_FRIENDLY_Basil Frye|r (Undercity), or |cRXP_FRIENDLY_Thrag Stonehoof|r (Thunder Bluff)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -448,6 +459,7 @@ step
     .goto Orgrimmar,81.4,23.2,-1
     .goto Undercity,61.6,29.4,-1
     .goto Thunder Bluff,39.4,55.4,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Craft Apprentice Blacksmithing recipes:
     *1-25: 30x Rough Sharpening Stone (30 Rough Stone)
     *25-75: 84x Rough Grinding Stone (168 Rough Stone)
@@ -493,6 +505,7 @@ step
 step
     #label travel1
     .goto Orgrimmar,82.0,23.2
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
     >>Craft Expert Blacksmithing recipes:
     *140-175: 40x Green Iron Bracers (240 Iron Bar, 40 Green Dye)
     *175-180: 8x Solid Grinding Stone (32 Solid Stone) — keep (if you have Plans: Mithril Spurs, craft 129 total to 185 and skip next)
@@ -540,6 +553,7 @@ step
     .skill blacksmithing,270,1
 step
     .goto Tanaris,51.4,28.7
+    >>Next stop: |cRXP_PICK_Tanaris|r
     >>Craft 27x Imperial Plate Bracers (540 Thorium Bar, 27 Star Ruby) from 245 to 270
     *Alt: Thorium Belt (245-255) or dungeon-drop Officer's Gloves (250-255)
     .skill blacksmithing,270 >>Level Blacksmithing to 270
@@ -568,6 +582,7 @@ step
     .goto Thunder Bluff,50.7,53.1,-1
     .goto Undercity,62.1,44.9,-1
     .goto Orgrimmar,57.4,54.0,-1
+    >>Start in: |cRXP_PICK_Thunder Bluff|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Aska Mistrunner|r (Thunder Bluff), |cRXP_FRIENDLY_Eunice Burch|r (Undercity), or |cRXP_FRIENDLY_Zamja|r (Orgrimmar)
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -582,6 +597,7 @@ step
     .goto Thunder Bluff,51.0,52.5,-1
     .goto Undercity,62.3,43.1,-1
     .goto Undercity,81.0,30.0,-1
+    >>Start in: |cRXP_PICK_Thunder Bluff|r or |cRXP_PICK_Undercity|r
     >>Buy |cRXP_LOOT_Recipe: Brilliant Smallfish|r (6325, Sewa Mistrunner in Thunder Bluff), |cRXP_LOOT_Recipe: Longjaw Mud Snapper|r (6328, Naal Mistrunner / Lizbeth Cromwell by the Undercity Fishing trainer), and |cRXP_LOOT_Recipe: Bristle Whisker Catfish|r (6330, Naal Mistrunner / Ronald Burch)
     *Cook 55x Brilliant Smallfish (55 Raw Brilliant Smallfish) — or 55x Slitherskin Mackerel — until Cooking reaches 50
     .buy 6325,1 >>Buy Recipe: Brilliant Smallfish
@@ -625,6 +641,7 @@ step
 step
     #label travel1
     .goto Desolace,26.2,69.8
+    >>Next stop: |cRXP_PICK_Desolace|r
     >>Cook 28x Goblin Deviled Clams (28 Tangy Clam Meat, 28 Hot Spices) until Cooking reaches 175
     .skill cooking,175 >>Level Cooking to 175
 step
@@ -648,6 +665,7 @@ step
     +I'm in Kalimdor
 step
     .goto Dustwallow Marsh,36.7,31.0
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Cook 55x Roast Raptor (55 Raptor Flesh, 55 Hot Spices) — or 55x Mithril Headed Trout — until Cooking reaches 225
     .use 12228
     .skill cooking,225 >>Level Cooking to 225
@@ -691,6 +709,7 @@ step
     .goto Orgrimmar,53.8,38.4,-1
     .goto Undercity,61.6,61.6,-1
     .goto Thunder Bluff,45.2,38.0,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Jhag|r (Orgrimmar), |cRXP_FRIENDLY_Malcomb Wynn|r (Undercity), or |cRXP_FRIENDLY_Mot Dawnstrider|r (Thunder Bluff)
     *When to buy materials: no day of the week is reliably cheaper for dust and essences, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -707,6 +726,7 @@ step
     .goto Orgrimmar,53.8,38.4,-1
     .goto Undercity,61.6,61.6,-1
     .goto Thunder Bluff,45.2,38.0,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Craft Apprentice Enchanting recipes (disenchant any spare green gear first for free skillups up to 60):
     *1-2: 1x Runed Copper Rod (1 Copper Rod, 1 Mote of Magic)
     *2-21: 19x Enchant Bracer - Inferior Stamina (19 Mote of Magic)
@@ -755,6 +775,7 @@ step
 step
     #label travel1
     .goto Stonetalon Mountains,49.2,57.2
+    >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
     >>Craft Expert Enchanting recipes:
     *150-151: 1x Runed Golden Rod (1 Golden Rod, 1 Iridescent Pearl, 1 Greater Astral Essence, 1 Soul Dust)
     *151-165: 16x Minor Mana Oil (16 Soul Dust, 32 Maple Seed, 16 Leaded Vial)
@@ -800,6 +821,7 @@ step
 step
     #label travel3
     .goto Silithus,52.0,39.0
+    >>Next stop: |cRXP_PICK_Silithus|r
     >>Craft 26x Lesser Mana Oil (26 Dream Dust, 26 Purple Lotus, 26 Crystal Vial) — alt: 23x Enchant Bracer - Greater Strength
     .use 20754
     .skill enchanting,270 >>Level Enchanting to 270
@@ -820,6 +842,7 @@ step
 step
     #label travel4
     .goto Undercity,64.2,38.0
+    >>Next stop: |cRXP_PICK_Undercity|r
     >>Craft from 270 to 299:
     *270-275: 5x Enchant Shield - Greater Stamina (30 Dream Dust)
     *275-295: 26x Wizard Oil (78 Illusion Dust, 52 Firebloom, 26 Crystal Vial) — alt: 23x Enchant Shield - Greater Stamina
@@ -860,6 +883,7 @@ RXPGuides.RegisterGuide([[
 step
     .goto Orgrimmar,75.8,25.2,-1
     .goto Undercity,76.0,74.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Thund|r (Orgrimmar, recommended — Expert trainer is here too) or |cRXP_FRIENDLY_Graham Van Talen|r (Undercity)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -874,6 +898,7 @@ step
 step
     .goto Orgrimmar,75.8,25.2,-1
     .goto Undercity,76.0,74.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r
     >>Craft Apprentice Engineering recipes:
     *1-35: 56x Rough Blasting Powder (56 Rough Stone) — keep all
     *35-55: 28x Handful of Copper Bolts (28 Copper Bar) — keep all
@@ -916,6 +941,7 @@ step
     .skill engineering,200,1
 step
     .goto Orgrimmar,75.8,25.2
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
     >>Craft Expert Engineering recipes:
     *150-160: 15x Bronze Framework (30 Bronze Bar, 15 Medium Leather, 15 Wool Cloth) — keep all
     *160-175: 15x Explosive Sheep (30 Heavy Blasting Powder, 15 Whirring Bronze Gizmo, 15 Bronze Framework, 30 Wool Cloth) — keep 5 if choosing Goblin
@@ -956,6 +982,7 @@ step
 step
     #label travel1
     .goto Winterspring,60.8,38.6
+    >>Next stop: |cRXP_PICK_Winterspring|r
     >>Craft 15x Thorium Tube (90 Thorium Bar) — alt if you have the world-drop schematic: 14x Thorium Shells
     .use 16047
     .skill engineering,300 >>Level Engineering to 300
@@ -976,6 +1003,7 @@ step
     .goto Orgrimmar,34.2,84.4,-1
     .goto Undercity,73.4,55.2,-1
     .goto Thunder Bluff,29.6,21.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Arnok|r (Orgrimmar), |cRXP_FRIENDLY_Mary Edras|r (Undercity), or |cRXP_FRIENDLY_Pand Stonebinder|r (Thunder Bluff)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -990,6 +1018,7 @@ step
     .goto Orgrimmar,34.2,84.4,-1
     .goto Undercity,73.4,55.2,-1
     .goto Thunder Bluff,29.6,21.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Craft Apprentice First Aid (Bandages path — or 86x Minor Healing Potion with Peacebloom, Mild Spices, Empty Vial):
     *1-40: 50x Linen Bandage (50 Linen Cloth)
     *40-75: 49x Heavy Linen Bandage (98 Linen Cloth)
@@ -1036,6 +1065,7 @@ step
 step
     #label travel1
     .goto Dustwallow Marsh,36.5,30.4
+    >>Next stop: |cRXP_PICK_Dustwallow Marsh|r
     >>Craft Expert First Aid bandages:
     *150-180: 47x Silk Bandage (47 Silk Cloth)
     *180-210: Use Manual: Heavy Silk Bandage (16112) and craft 47x Heavy Silk Bandage (94 Silk Cloth)
@@ -1085,6 +1115,7 @@ step
     .goto Durotar,53.2,81.6,-1
     .goto Tirisfal Glades,67.2,51.0,-1
     .goto 2521,45.0,48.4,-1
+    >>Start in: |cRXP_PICK_Mulgore|r or |cRXP_PICK_Durotar|r or |cRXP_PICK_Tirisfal Glades|r or |cRXP_PICK_Zephras Isle|r
     >>Learn Apprentice Fishing from a starting-zone trainer (Uthan Stillwater in Mulgore, Lau'Tiki in Durotar, Clyde Kellen in Tirisfal Glades, or Fenn Fairweather / Baelann Swiftcurrent on Zephras Isle)
     *Buy a Fishing Pole (6256) and Shiny Baubles (6529) from the nearby Fishing Supply vendor
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1097,6 +1128,7 @@ step
     .goto Durotar,53.2,81.6,-1
     .goto Tirisfal Glades,67.2,51.0,-1
     .goto 2521,45.0,48.4,-1
+    >>Start in: |cRXP_PICK_Mulgore|r or |cRXP_PICK_Durotar|r or |cRXP_PICK_Tirisfal Glades|r or |cRXP_PICK_Zephras Isle|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in any starting zone (NOT a capital city) until Fishing reaches 75
     .use 6529
     .skill fishing,75 >>Level Fishing to 75 in a starting zone
@@ -1126,6 +1158,7 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,27.4,77.2
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy/read |cRXP_LOOT_Expert Fishing - The Bass and You|r (requires level 20 and Fishing 125), and buy plenty of |cRXP_LOOT_Bright Baubles|r
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .buy 6532,10 >>Buy Bright Baubles
@@ -1233,6 +1266,7 @@ step
     .goto Orgrimmar,55.6,39.6,-1
     .goto Undercity,54.0,49.5,-1
     .goto Thunder Bluff,49.8,40.4,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Jandi|r (Orgrimmar), |cRXP_FRIENDLY_Martha Alliestar|r (Undercity), or |cRXP_FRIENDLY_Komin Winterhoof|r (Thunder Bluff)
     *Skyborne tip: pick Wild Harvest (247841) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
     *Turn on Find Herbs from the Professions window and drag it to your action bar (it resets when you die)
@@ -1246,6 +1280,7 @@ step
     .goto Mulgore,46.0,55.0,-1
     .goto Tirisfal Glades,56.0,48.0,-1
     .goto 2521,45.0,45.0,-1
+    >>Start in: |cRXP_PICK_Durotar|r or |cRXP_PICK_Mulgore|r or |cRXP_PICK_Tirisfal Glades|r or |cRXP_PICK_Zephras Isle|r
     >>Gather Peacebloom, Silverleaf, and Earthroot (requires 15) in Durotar, Mulgore, Tirisfal Glades, or Zephras Isle until Herbalism reaches 70
     .skill herbalism,70 >>Level Herbalism to 70 in a starting zone
 step
@@ -1359,6 +1394,7 @@ step
     .goto Orgrimmar,63.2,45.0,-1
     .goto Undercity,70.2,57.8,-1
     .goto Thunder Bluff,42.6,43.4,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Kamari|r (Orgrimmar), |cRXP_FRIENDLY_Dan Golthas|r (Undercity), or |cRXP_FRIENDLY_Mak|r (Thunder Bluff)
     *When to buy materials: leather is usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -1372,6 +1408,7 @@ step
     .goto Orgrimmar,63.2,45.0,-1
     .goto Undercity,70.2,57.8,-1
     .goto Thunder Bluff,42.6,43.4,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Craft Apprentice Leatherworking recipes (buy Salt and Coarse Thread from the nearby Leatherworking Supply vendor):
     *1-30: 35x Light Leather (105 Ruined Leather Scraps)
     *30-40: 10x Cured Light Hide (10 Light Hide, 10 Salt) — keep all 10 (alt: 14x Light Armor Kit)
@@ -1417,6 +1454,7 @@ step
     .skill leatherworking,205,1
 step
     .goto Thunder Bluff,41.8,42.6
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
     >>Craft Expert Leatherworking recipes:
     *150-165: 15x Barbaric Shoulders (120 Heavy Leather, 15 Cured Heavy Hide, 30 Fine Thread) — alt without hides: Pattern: Barbaric Leggings from Jandia in Thousand Needles
     *165-175: 10x Guardian Gloves (40 Heavy Leather, 10 Cured Heavy Hide, 10 Silken Thread)
@@ -1450,6 +1488,7 @@ step
     .skill leatherworking,265,1
 step
     .goto Tirisfal Glades,83.2,69.6
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
     >>Craft 36x Wicked Leather Gauntlets (288 Rugged Leather, 36 Black Dye, 36 Rune Thread) from 235 to 265
     *Alt if you have the pattern: Blue Suede Shoes, Wicked Leather Headband (255-265), or Charged Scorpid Bracers (255-265)
     .use 15725
@@ -1464,6 +1503,7 @@ step
 step
     #label travel2
     .goto Eastern Plaguelands,81.5,59.8
+    >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Craft 49x Runic Leather Headband (686 Rugged Leather, 490 Runecloth, 49 Rune Thread) from 265 to 300
     *Cheaper AH pattern alternatives: Tooled Leather Bracers (270-300), Blue Suede Bracers (275-300), Blue Suede Shoulders (265-290), Wicked Leather Belt (295-300)
     .use 15756
@@ -1491,6 +1531,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,65.0,45.5
+    >>Start in: |cRXP_PICK_The Barrens|r
     >>Board the ship near Ratchet in The Barrens and pick the |cRXP_LOOT_Buccaneer's Strongboxes|r inside until Lockpicking reaches 100 (requires character level 20)
     *|cRXP_WARN_Do NOT open The Jewel of the Southsea|r at the bottom of the ship at low level — it spawns a hostile mob
     .skill lockpicking,100 >>Level Lockpicking to 100 at the ship near Ratchet
@@ -1534,6 +1575,7 @@ step
     .goto Orgrimmar,73.0,27.0,-1
     .goto Undercity,56.2,37.4,-1
     .goto Thunder Bluff,34.4,57.8,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Makaru|r (Orgrimmar), |cRXP_FRIENDLY_Brom Killian|r (Undercity), or |cRXP_FRIENDLY_Brek Stonehoof|r (Thunder Bluff)
     *Buy a Mining Pick (2901) from the Mining Supplier near your trainer — keep it in your bags
     *Skyborne tip: pick Mining for Dummies (247840) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
@@ -1551,6 +1593,7 @@ step
     .goto Mulgore,46.0,55.0,-1
     .goto Tirisfal Glades,64.0,45.0,-1
     .goto 2521,45.0,45.0,-1
+    >>Start in: |cRXP_PICK_Durotar|r or |cRXP_PICK_Mulgore|r or |cRXP_PICK_Tirisfal Glades|r or |cRXP_PICK_Zephras Isle|r
     >>Mine Copper Veins in Durotar (recommended), Mulgore, Tirisfal Glades, or Zephras Isle (and smelt Copper Ore at a forge) until Mining reaches 65
     .skill mining,65 >>Level Mining to 65
 step
@@ -1636,6 +1679,7 @@ step
     .goto Orgrimmar,63.2,45.2,-1
     .goto Undercity,70.6,58.6,-1
     .goto Thunder Bluff,44.4,43.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Thuwd|r (Orgrimmar), |cRXP_FRIENDLY_Killian Hagey|r (Undercity), or |cRXP_FRIENDLY_Mooranta|r (Thunder Bluff)
     *Buy a Skinning Knife (7005) from the Leatherworking Supply / General Goods vendor — keep it in your bags
     *Skyborne tip: pick Pelt Collecting for Beginners (247846) from Harvesting Windstones (93552) in Thendal Village, Zephras Isle
@@ -1656,6 +1700,7 @@ step
     +I'm in Kalimdor
 step
     .goto Durotar,44.0,62.0
+    >>Start in: |cRXP_PICK_Durotar|r
     >>Skin Mottled Boars in the Valley of Trials, Durotar (or any starting zone beasts — in Forever, starting-area mobs give skillups all the way to 75)
     .mob Mottled Boar
     .skill skinning,75 >>Level Skinning to 75
@@ -1687,6 +1732,7 @@ step
 step
     #label travel1
     .goto The Barrens,58.0,54.0
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>Finish skinning around the raptor camp west of Northwatch Hold until Skinning reaches 150
     .skill skinning,150 >>Level Skinning to 150 in The Barrens
 step
@@ -1757,6 +1803,7 @@ step
     .goto Orgrimmar,63.2,49.8,-1
     .goto Undercity,70.2,29.8,-1
     .goto Thunder Bluff,44.6,45.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Snang|r (Orgrimmar), |cRXP_FRIENDLY_Victor Ward|r (Undercity), or |cRXP_FRIENDLY_Vhan|r (Thunder Bluff)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
     *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
@@ -1770,6 +1817,7 @@ step
     .goto Orgrimmar,63.2,49.8,-1
     .goto Undercity,70.2,29.8,-1
     .goto Thunder Bluff,44.6,45.2,-1
+    >>Start in: |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r or |cRXP_PICK_Thunder Bluff|r
     >>Craft Apprentice Tailoring recipes (buy 28 Coarse Thread from Tailoring Supply vendor):
     *1-30: 30x Bolt of Linen Cloth (60 Linen Cloth) — keep all
     *30-55: 28x Linen Belt (28 Bolt of Linen Cloth, 28 Coarse Thread)
@@ -1812,6 +1860,7 @@ step
     .skill tailoring,200,1
 step
     .goto Undercity,70.2,29.8
+    >>Next stop: |cRXP_PICK_Undercity|r
     >>Craft Expert Tailoring recipes:
     *140-150: 23x Bolt of Mageweave (115 Mageweave Cloth) — keep all (144 total needed by 225)
     *150-171: 21x Crimson Silk Vest (84 Bolt of Silk Cloth, 42 Red Dye, 42 Fine Thread)
@@ -1850,6 +1899,7 @@ step
     .skill tailoring,250,1
 step
     .goto Winterspring,61.2,37.2
+    >>Next stop: |cRXP_PICK_Winterspring|r
     >>Craft 11x Runecloth Gloves (44 Bolt of Runecloth, 44 Rugged Leather, 11 Rune Thread) from 240 to 250
     .use 14481
     .skill tailoring,250 >>Level Tailoring to 250
@@ -1891,12 +1941,14 @@ step
     +I'm in Kalimdor
 step
     .goto Durotar,53.2,81.6
+    >>Start in: |cRXP_PICK_Durotar|r
     >>Talk to |cRXP_FRIENDLY_Lau'Tiki|r on the coast south of Sen'jin Village
     .maxskill fishing,75 >>Learn Apprentice Fishing from Lau'Tiki
     .target Lau'Tiki
     .skill fishing,75,1
 step
     .goto Durotar,56.1,73.4
+    >>Start in: |cRXP_PICK_Durotar|r
     >>Talk to |cRXP_FRIENDLY_Zansoa|r in Sen'jin Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1909,6 +1961,7 @@ step
     .skill fishing,75,1
 step
     .goto Durotar,53.2,81.6
+    >>Start in: |cRXP_PICK_Durotar|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish on the coast next to |cRXP_FRIENDLY_Lau'Tiki|r until Fishing reaches 75
     *You will catch about 70 Raw Slitherskin Mackerel — keep all fish for Cooking
     .use 6529
@@ -1944,12 +1997,14 @@ step
     +I'm in Kalimdor
 step
     .goto Mulgore,44.2,63.8
+    >>Start in: |cRXP_PICK_Mulgore|r
     >>Talk to |cRXP_FRIENDLY_Uthan Stillwater|r at Stonebull Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Uthan Stillwater
     .target Uthan Stillwater
     .skill fishing,75,1
 step
     .goto Mulgore,46.7,59.1
+    >>Start in: |cRXP_PICK_Mulgore|r
     >>Talk to |cRXP_FRIENDLY_Harn Longcast|r in Bloodhoof Village
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -1963,6 +2018,7 @@ step
     .skill fishing,75,1
 step
     .goto Mulgore,44.6,60.6
+    >>Start in: |cRXP_PICK_Mulgore|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Stonebull Lake until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all fish for Cooking
     .use 6529
@@ -1997,12 +2053,14 @@ step
     +I'm in the Eastern Kingdoms
 step
     .goto Tirisfal Glades,67.2,51.0
+    >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Talk to |cRXP_FRIENDLY_Clyde Kellen|r at Brightwater Lake
     .maxskill fishing,75 >>Learn Apprentice Fishing from Clyde Kellen
     .target Clyde Kellen
     .skill fishing,75,1
 step
     .goto Tirisfal Glades,65.9,59.6
+    >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Talk to |cRXP_FRIENDLY_Martine Tramblay|r at Death's Watch Waystation, south-east of Brill
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2015,6 +2073,7 @@ step
     .skill fishing,75,1
 step
     .goto Tirisfal Glades,67.2,51.0
+    >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish in Brightwater Lake until Fishing reaches 75
     *You will catch about 30 Raw Brilliant Smallfish and 20 Raw Longjaw Mud Snapper, plus some Sickly Looking Fish and junk — keep your cooking fish
     .use 6529
@@ -2043,6 +2102,7 @@ RXPGuides.RegisterGuide([[
 step
     .goto 2521,45.0,48.4,-1
     .goto 2521,63.2,75.7,-1
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Fenn Fairweather|r in Shen'dar Village or |cRXP_FRIENDLY_Baelann Swiftcurrent|r in Valanaar
     .maxskill fishing,75 >>Learn Apprentice Fishing
     .target Fenn Fairweather
@@ -2051,6 +2111,7 @@ step
 step
     .goto 2521,44.78,45.05,-1
     .goto 2521,63.2,75.7,-1
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Talk to |cRXP_FRIENDLY_Belandiel Farflight::254360|r in Shen'dar Village or |cRXP_FRIENDLY_Baelann Swiftcurrent|r in Valanaar
     *Also buy any |cRXP_LOOT_Aquadynamic Fish Attractor|r you see and keep it for later (Artisan Fishing quest in Feralas)
     .buy 6256,1 >>Buy a Fishing Pole
@@ -2063,6 +2124,7 @@ step
 step
     .goto 2521,45.0,48.4,-1
     .goto 2521,63.2,75.7,-1
+    >>Start in: |cRXP_PICK_Zephras Isle|r
     >>Equip your Fishing Pole, attach a |cRXP_LOOT_Shiny Bauble|r, and fish next to the trainer in Shen'dar Village or Valanaar (any lake or river on Zephras Isle works) until Fishing reaches 75
     *You will catch about 45 Raw Brilliant Smallfish and 30 Raw Longjaw Mud Snapper — keep all the fish you catch
     .use 6529
@@ -2100,6 +2162,7 @@ step
     +I'm in Kalimdor
 step
     .goto The Barrens,46.36,73.90
+    >>Start in: |cRXP_PICK_The Barrens|r
     >>|cRXP_WARN_You need level 14 for every quest of this chain|r
     *There is nothing to kill, but it crosses both continents, and Stranglethorn Vale, Duskwood and Arathi Highlands are for levels 20 to 45: stay on the roads
     .xp 14
@@ -2161,6 +2224,7 @@ step
     .accept 79975 >>Accept Eagle's Fist
 step
     .goto Arathi Highlands,22.48,24.14
+    >>Next stop: |cRXP_PICK_Arathi Highlands|r
     >>Go north through Wetlands and over the Thandol Span. Click the |cRXP_PICK_Messenger Bag|r at Thoradin's Wall, on the border with Hillsbrad Foothills
     .turnin 79975 >>Turn in Eagle's Fist
     .accept 79976 >>Accept This Must Be The Place
@@ -2198,6 +2262,7 @@ step
     .goto Thunder Bluff,55.5,77.0,-1
     .goto Orgrimmar,68.8,41.6,-1
     .goto Undercity,81.0,30.0,-1
+    >>Start in: |cRXP_PICK_Thunder Bluff|r or |cRXP_PICK_Orgrimmar|r or |cRXP_PICK_Undercity|r
     >>Fish in your closest Horde capital city until Fishing reaches 130:
     *Thunder Bluff (recommended): pond near the Auction House
     *Orgrimmar: pond in the Valley of Honor by the Fishing trainer
@@ -2270,6 +2335,7 @@ step
     .skill fishing,205,1
 step
     .goto Stranglethorn Vale,27.4,77.2
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy |cRXP_LOOT_Expert Fishing - The Bass and You|r, and read it (requires level 20 and Fishing 125)
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .use 16083
@@ -2278,6 +2344,7 @@ step
     .skill fishing,205,1
 step
     .goto Stranglethorn Vale,28.2,74.3
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Kelsey Yance|r in Booty Bay
     .buy 17062,1 >>Buy Recipe: Mithril Head Trout
     .buy 13941,1 >>Buy Recipe: Filet of Redgill
@@ -2302,6 +2369,7 @@ step
     .skill fishing,205,1
 step
     .goto Stonetalon Mountains,48.5,57.5
+    >>Next stop: |cRXP_PICK_Stonetalon Mountains|r
     >>Attach a |cRXP_LOOT_Nightcrawler|r and fish in the open water at Sun Rock Retreat until Fishing reaches 205
     *You will catch about 95 Raw Longjaw Mud Snapper and 145 Raw Bristle Whisker Catfish
     .use 6530
@@ -2338,6 +2406,7 @@ step
 
 step
     .goto The Barrens,62.6,38.0
+    >>Next stop: |cRXP_PICK_The Barrens|r
     >>If you have no |cRXP_LOOT_Nightcrawlers|r left, buy 5 from |cRXP_FRIENDLY_Kilxx|r in Ratchet
     .buy 6530,5 >>Buy 5 Nightcrawlers
     .collect 6530,5 >>Have 5 Nightcrawlers for Dustwallow Marsh
