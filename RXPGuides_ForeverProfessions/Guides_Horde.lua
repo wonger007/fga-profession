@@ -2333,16 +2333,10 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    #completewith next
-    .goto The Barrens,63.7,38.6,30
-    >>Check the Auction House first for |cRXP_LOOT_Expert Fishing - The Bass and You|r (vendor 1g), |cRXP_LOOT_Recipe: Mithril Head Trout|r (vendor 22s), and |cRXP_LOOT_Recipe: Filet of Redgill|r (vendor 1g 60s). If you buy all three on the AH, skip Booty Bay and go straight to Stonetalon Mountains.
-    >>Otherwise, travel to Ratchet in The Barrens and take the boat to Booty Bay
-    .zoneskip Stranglethorn Vale
-    .skill fishing,205,1
-step
     .goto Stranglethorn Vale,27.4,77.2
     >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Talk to |cRXP_FRIENDLY_Old Man Heming|r in Booty Bay, buy |cRXP_LOOT_Expert Fishing - The Bass and You|r, and read it (requires level 20 and Fishing 125)
+    *Check the Auction House before you leave for |cRXP_LOOT_Expert Fishing - The Bass and You|r (vendor 1g), |cRXP_LOOT_Recipe: Mithril Head Trout|r (vendor 22s), and |cRXP_LOOT_Recipe: Filet of Redgill|r (vendor 1g 60s). If you buy all three there, skip Booty Bay and go straight to Stonetalon Mountains.
     .buy 16083,1 >>Buy Expert Fishing - The Bass and You
     .use 16083
     .maxskill fishing,225 >>Learn Expert Fishing (cap 225)

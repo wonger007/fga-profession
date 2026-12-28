@@ -771,6 +771,15 @@ class Travel(unittest.TestCase):
         out = travel.add_travel(self.guide("2521", "Tanaris"), "Horde")  # for a player who skipped the island
         self.assertRegex(out, r"The next steps are in Kalimdor.*\n    \.zoneskip .*/1414/2521\n")
 
+    def test_a_step_beside_the_next_one_is_on_the_same_side(self):
+        """Its arrow goes first: across the sea it would hide the arrow of the next step."""
+        for path in gen.GUIDES_DIR.glob("**/*.txt"):
+            steps = re.split(r"(?m)^(?=step\b)", path.read_text(encoding="utf-8"))[1:]
+            for step, after in zip(steps, steps[1:]):
+                if "#completewith next" in step:
+                    here, there = ({travel.CONTINENT_OF.get(z, z) for z in re.findall(r"(?m)^\s*\.goto ([^,\n]+),", s)} for s in (step, after))
+                    self.assertLessEqual(here, there, (path, step))
+
     def test_a_step_beside_the_next_one_stays_before_it(self):
         beside = "\nstep\n    #completewith next\n    .goto The Barrens,63,38,30\n    +Take the boat\n"
         out = travel.add_travel(self.guide("Tanaris") + beside + self.guide("Westfall").split("\n\n")[1], "Horde")
