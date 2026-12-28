@@ -1,8 +1,8 @@
 """Places and travel steps for the RestedXP guides, as build_plugin.py puts them in the addon.
 
-A place in the .txt files is a zone and a percentage. In WoW: Forever, RestedXP showed no arrow for those: it asks the
-game for the continent then, and hides the arrow if that isn't the one the player is on. So in the addon each place says its continent itself:
-"1425/0,-1950.38,325.52" is map 1425, continent 0, and yards in the world, as in RestedXP's own guides.
+A place in the .txt files is a zone and a percentage. The addon gets it as RestedXP's own Forever guides write it:
+"1425/0,-1950.38,325.46" is map 1425, continent 0, and yards in the world. RestedXP then needn't ask the game for the
+continent.
 
 RestedXP shows no arrow while the place of a step is on the other continent. Before a step that may need a crossing,
 build_plugin.py puts one that points to the nearest dock or zeppelin. It runs beside the step it leads to, so it goes
