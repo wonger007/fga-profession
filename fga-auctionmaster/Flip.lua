@@ -11,6 +11,7 @@ local RETRY = 0.3          -- seconds between tries while the auction house is b
 local TRIES = 40           -- of them, then give up
 local ANSWER = 6           -- seconds for the listings to come; an item nobody sells may get no answer
 local RESULT = 12          -- seconds for a purchase or listing to be confirmed
+local PAGES = 20           -- times to ask for more listings of one item
 local LATE = 30            -- seconds more in which a late answer is still taken for ours
 local SETTLE = 0.6         -- seconds a new offer can't be clicked, so that a double click doesn't take it unseen
 Flip.HINT = "Flip looks up the live price of an item. A second click buys it, and later List puts it up for sale."
@@ -85,7 +86,7 @@ local OnListings
 -- Ask for the live listings of the job's item.
 local function Search(prefix)
     serial = serial + 1
-    job.offer, job.prefix, job.asked, job.found = nil, prefix or "", false, nil
+    job.offer, job.prefix, job.asked, job.found, job.pages = nil, prefix or "", false, nil, 0
     Show("search", job.prefix .. "Looking up the live price...")
     local tries = 0
     local function try()
@@ -248,17 +249,22 @@ function OnListings(found, commodity, complete, more)
     local make = job.kind == "buy" and BuyOffer or SellOffer
     if #found == 0 and job.kind == "sell" then commodity = job.commodity end
     local offer, why, unsure = make(found, commodity, complete)
-    if unsure and not complete then
-        job.found, job.foundCommodity = found, commodity -- to go by if no more come in time
+    if unsure and not complete and job.pages < PAGES then
+        job.found, job.foundCommodity, job.pages = found, commodity, job.pages + 1
+        serial = serial + 1 -- the time to answer starts anew
         if job.step == "ready" then
-            serial = serial + 1
             job.offer = nil
             Show("search", job.prefix .. "Looking up the live price...")
-            After(ANSWER, function()
-                if job.step == "search" then OnListings(job.found or {}, job.foundCommodity, true) end
-            end)
         end
-        if more then more() end
+        local tries = 0
+        local function ask() -- as soon as the auction house takes another request
+            tries = tries + 1
+            local ready = C_AuctionHouse.IsThrottledMessageSystemReady()
+            if not ready and tries < TRIES then After(RETRY, ask) return end
+            if ready and more then more() end
+            After(ANSWER, function() OnListings(job.found, job.foundCommodity, true) end) -- go by these if no more come
+        end
+        ask()
         return
     end
     if not offer then Over(job.prefix .. why) return end
@@ -520,7 +526,10 @@ function handlers.AUCTION_HOUSE_SHOW_ERROR()
     end
 end
 handlers.AUCTION_HOUSE_POST_ERROR = function()
-    if Waiting("sell") then handlers.AUCTION_HOUSE_SHOW_ERROR() end
+    if Waiting("sell") then
+        serial = serial + 1
+        Over("The auction house refused the listing. Try again, or use its own window.")
+    end
 end
 
 function handlers.AUCTION_HOUSE_AUCTION_CREATED()

@@ -512,9 +512,18 @@ Test("listings that are still coming in are waited for", function()
     Answer()
     assert(Button("Buy 5"))
     live[2] = nil
-    Press("Flip") Answer()
+    Press("Flip")
+    ready = false
+    Answer()
+    assert(more == 1) -- not while the house is busy: it would drop the request
+    ready = true
+    pump(0.3)
+    assert(more == 2 and Shows("Looking up"))
     pump(6)
     assert(Shows("Nobody else"))
+    Press("Flip")
+    for _ = 1, 30 do Answer() end
+    assert(more == 22 and Shows("Nobody else")) -- it doesn't ask for ever
     C_AuctionHouse.HasFullCommoditySearchResults = full
 end)
 
@@ -595,6 +604,17 @@ Test("the next piece of gear follows, and can be stopped", function()
             assert(Note().listed.count == 2)
         end
     end
+end)
+
+Test("a listing refused late isn't mixed up with one of your own", function()
+    AtTheHouse({ bags = BAG, live = { { 950, 5 } }, bought = { [100] = { price = 600, count = 20, at = now } } }, "sell")
+    Press("List") Answer() Press("List 20 at")
+    pump(12)
+    assert(Shows("Look at your auctions"))
+    Fire("AUCTION_HOUSE_POST_ERROR")
+    assert(Shows("refused the listing"))
+    Fire("AUCTION_HOUSE_AUCTION_CREATED")
+    assert(not Note().listed)
 end)
 
 Test("gear waits for its own kind among the listings", function()
