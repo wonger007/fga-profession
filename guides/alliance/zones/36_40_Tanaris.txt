@@ -101,8 +101,8 @@ step
     .maxlevel 53
 step
     .goto Tanaris,63.76,31.40
-    >>Kill |cRXP_ENEMY_Wastewander Thief|r (Wastewander Justice)
-    >>Kill 10 |cRXP_ENEMY_Wastewander Bandit|r (Wastewander Justice)
+    >>East of Gadgetzan: Kill |cRXP_ENEMY_Wastewander Thief|r (Wastewander Justice)
+    >>East of Gadgetzan: Kill 10 |cRXP_ENEMY_Wastewander Bandit|r (Wastewander Justice)
     .complete -1690,2
     .complete -1690,1
     .mob Wastewander Thief

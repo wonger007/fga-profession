@@ -163,7 +163,7 @@ step
     .target Ragged John
 step
     .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
+    >>In a cave: Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
     .complete 4224,1
     .target Ragged John
 step

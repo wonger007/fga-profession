@@ -92,7 +92,7 @@ step
     .maxlevel 37
 step
     .goto Ashenvale,50.49,39.13
-    >>Go to |cRXP_PICK_Tome of Mel'Thandris|r and do what the quest asks (The Howling Vale)
+    >>In the Howling Vale: Go to |cRXP_PICK_Tome of Mel'Thandris|r and do what the quest asks (The Howling Vale)
     .complete -1022,1
     .isOnQuest 1022
     .maxlevel 37

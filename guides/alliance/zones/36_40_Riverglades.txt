@@ -76,14 +76,14 @@ step
 step
     .goto 2548,54.72,75.29
     >>Open |cRXP_PICK_Hay Bale|r. Loot 3 |cRXP_LOOT_Bundle of Hay|r (Stuff 'Em and Stick 'Em)
-    >>Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
+    >>Near the stables at Wheeler's Grange: Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
     .complete -95156,1
     .complete -94615,1
     .isOnQuest 95156,94615
     .maxlevel 46
 step
     .goto 2548,54.55,78.15
-    >>Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
+    >>Near the stables at Wheeler's Grange: Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
     .complete -94615,1
     .isOnQuest 94615
     .xp <47,1
@@ -174,11 +174,11 @@ step
     .maxlevel 50
 step
     .goto 2548,47.93,47.97
-    >>Kill 8 |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot 20 |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
-    >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r (Abominable Magics)
-    >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
-    >>Kill 5 |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
+    >>In the cave underneath Sunnyglade: Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r (Abominable Magics)
+    >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
+    >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
     .complete -94877,1
     .complete -94961,1
     .complete -95642,1
@@ -194,7 +194,7 @@ step
     .maxlevel 50
 step
     .goto 2548,47.37,48.42
-    >>Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Saving Sunnyglade)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Saving Sunnyglade)
     .complete -94877,3
     .mob Twilight Neophyte
     .isOnQuest 94877
@@ -215,11 +215,11 @@ step
     .maxlevel 51
 step
     .goto 2548,46.12,49.44
-    >>Kill 8 |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
+    >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
+    >>In the caves beneath Sunnyglade: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
+    >>In the caves beneath Sunnyglade: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
+    >>In Sunnyglade: Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete -94877,2
     .complete -94881,1
     .complete -95562,1
@@ -232,10 +232,10 @@ step
     .maxlevel 47
 step
     .goto 2548,46.12,49.44
-    >>Kill 8 |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
+    >>In the caves beneath Sunnyglade: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
+    >>In the caves beneath Sunnyglade: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
+    >>In Sunnyglade: Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete -94877,2
     .complete -95562,1
     .complete -95562,2
@@ -247,8 +247,8 @@ step
     .maxlevel 50
 step
     .goto 2548,44.85,51.20
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
+    >>In the caves beneath Sunnyglade: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
+    >>In the caves beneath Sunnyglade: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
     .complete -95562,1
     .complete -95562,2
     .mob Chogg'Zac
@@ -274,7 +274,7 @@ step
     .maxlevel 50
 step
     .goto 2548,48.40,44.10
-    >>Go to |cRXP_PICK_Loose Soil|r and do what the quest asks, 5 times (What We Lost)
+    >>At the graves west of Elbrim's Farm: Go to |cRXP_PICK_Loose Soil|r and do what the quest asks, 5 times (What We Lost)
     .complete -94829,1
     .isOnQuest 94829
     .maxlevel 50
@@ -397,8 +397,8 @@ step
     .maxlevel 50
 step
     .goto 2548,73.23,67.01
-    >>Kill 8 |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
-    >>Kill 8 |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
+    >>Along the Eastwind Shore: Kill 8 |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
+    >>Along the Eastwind Shore: Kill 8 |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
     .complete -95118,2
     .complete -95118,1
     .mob Murloc Oracle
@@ -721,7 +721,7 @@ step
     .maxlevel 52
 step
     .goto 2548,61.89,83.69
-    >>Go to |cRXP_PICK_Burned Memorial Candle|r and do what the quest asks, 3 times (In Memoriam)
+    >>In the chapel graveyard: Go to |cRXP_PICK_Burned Memorial Candle|r and do what the quest asks, 3 times (In Memoriam)
     .complete -95615,1
     .use 269997
     .isOnQuest 95615
@@ -742,7 +742,7 @@ step
     .maxlevel 47
 step
     .goto 2548,49.99,79.18
-    >>Kill 8 |cRXP_ENEMY_Mudfin Oracle|r (Freshwater Fiends)
+    >>Along the river near Wheeler's Grange: Kill 8 |cRXP_ENEMY_Mudfin Oracle|r (Freshwater Fiends)
     .complete -94614,2
     .mob Mudfin Oracle
     .isOnQuest 94614
@@ -801,8 +801,8 @@ step
     .maxlevel 47
 step
     .goto 2548,49.27,78.71
-    >>Open |cRXP_PICK_Hollow Clam Shell|r. Loot |cRXP_LOOT_Robbie's Hat|r (Hats Off)
-    >>Kill 8 |cRXP_ENEMY_Mudfin Warrior|r (Freshwater Fiends)
+    >>Along the river near the murlocs: Open |cRXP_PICK_Hollow Clam Shell|r. Loot |cRXP_LOOT_Robbie's Hat|r (Hats Off)
+    >>Along the river near Wheeler's Grange: Kill 8 |cRXP_ENEMY_Mudfin Warrior|r (Freshwater Fiends)
     >>Kill |cRXP_ENEMY_Mudfin Warrior|r or |cRXP_ENEMY_Mudfin Oracle|r. Loot 8 |cRXP_LOOT_Mudfin Murloc Head|r (Unsavory Plant Food)
     .complete -94923,1
     .complete -94614,1
@@ -841,8 +841,8 @@ step
     .maxlevel 47
 step
     .goto 2548,38.73,62.50
-    >>Open |cRXP_PICK_Bundle of Wood|r. Loot 10 |cRXP_LOOT_Wood Bundle|r (High Stakes)
-    >>Go to |cRXP_PICK_Loamy Soil|r and do what the quest asks, 5 times (From Seed to Sprout)
+    >>At Turner's Logging Camp: Open |cRXP_PICK_Bundle of Wood|r. Loot 10 |cRXP_LOOT_Wood Bundle|r (High Stakes)
+    >>Around the lumber camp: Go to |cRXP_PICK_Loamy Soil|r and do what the quest asks, 5 times (From Seed to Sprout)
     .complete -96009,1
     .complete -94843,1
     .use 266161
@@ -866,7 +866,7 @@ step
 step
     .goto 2548,19.33,70.39
     >>Kill 8 |cRXP_ENEMY_Redridge Trapper|r (Gnoll Infestation)
-    >>Open |cRXP_PICK_Stolen Tools|r. Loot 8 |cRXP_LOOT_Saw Blade|r (Stolen Saws)
+    >>In the gnoll camps in Bristle Hills: Open |cRXP_PICK_Stolen Tools|r. Loot 8 |cRXP_LOOT_Saw Blade|r (Stolen Saws)
     .complete -94678,2
     .complete -94931,1
     .mob Redridge Trapper
@@ -874,7 +874,7 @@ step
     .maxlevel 47
 step
     .goto 2548,16.00,73.20
-    >>Kill |cRXP_ENEMY_Snargl|r (elite, bring help). Loot |cRXP_LOOT_Snargl's Snout|r (Snargl's Snout)
+    >>In the Bristle Hills: Kill |cRXP_ENEMY_Snargl|r (elite, bring help). Loot |cRXP_LOOT_Snargl's Snout|r (Snargl's Snout)
     .complete -94679,1
     .mob Snargl
     .isOnQuest 94679
@@ -948,7 +948,7 @@ step
 step
     .goto 2548,59.69,37.18
     >>Kill 12 |cRXP_ENEMY_Rog'mar Trainee|r (Preventative Measures)
-    >>Open |cRXP_PICK_Rog'mar Supply Crate|r. Loot 8 |cRXP_LOOT_Rog'mar Supply Crate|r (Rog'mar Supplies)
+    >>In the training camps north of Rog'mar: Open |cRXP_PICK_Rog'mar Supply Crate|r. Loot 8 |cRXP_LOOT_Rog'mar Supply Crate|r (Rog'mar Supplies)
     .complete -95064,1
     .complete -95426,1
     .mob Rog'mar Trainee
@@ -1262,8 +1262,8 @@ step
     .maxlevel 53
 step
     .goto 2548,86.36,36.98
-    >>Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
-    >>Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
+    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
+    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
     >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot 8 |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
     .complete -95119,2
     .complete -95119,1

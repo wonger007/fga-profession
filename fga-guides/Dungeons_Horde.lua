@@ -549,7 +549,7 @@ step
     .goto Silverpine Forest,42.98,73.18
     >>Next stop: |cRXP_PICK_Silverpine Forest|r
     >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
-    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
+    >>In Pyrewood Village: Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
     .complete 450,1
 step
     .goto Silverpine Forest,42.80,40.86
@@ -2968,7 +2968,7 @@ step
 step
     .goto 2548,45.89,80.66
     >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
-    >>Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
+    >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
     .complete 93786,1
     .complete 93787,1
     .mob Meadowsbrook Farmhand
@@ -2981,8 +2981,8 @@ step
     .target Krom'rosh
 step
     .goto 2548,47.84,66.53
-    >>Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
-    >>Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
+    >>South of the river: Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
+    >>South of the river: Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
     .complete 94483,1
     .complete 94483,2
     .mob Farholde Priest
@@ -3000,10 +3000,10 @@ step
     .target Tran'gul
 step
     .goto 2548,47.93,47.97
-    >>Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
-    >>Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
+    >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
+    >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
     .complete 94672,1
     .complete 94672,3
     .complete 94672,2
@@ -3020,7 +3020,7 @@ step
     .target Tran'gul
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
+    >>In Sunnyglade: Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
     .complete 94727,1
     .target Clubtoe
 step
@@ -3038,7 +3038,7 @@ step
     .target Twilight Brute
 step
     .goto 2548,47.19,49.20
-    >>Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
+    >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
     >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
     .complete 95602,1
@@ -3056,8 +3056,8 @@ step
     .target Clubtoe
 step
     .goto 2548,44.85,51.20
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Twilight No More!)
+    >>In the Sunnyglade cave: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
+    >>In the Sunnyglade cave: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Twilight No More!)
     .complete 95427,1
     .complete 95427,2
     .mob Chogg'Zac
@@ -3113,10 +3113,10 @@ step
     .target Da'grosh
 step
     .goto 2548,29.53,43.40
-    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
-    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>In the Twilight's Shroud: Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
     .complete 94745,1
     .complete 94745,3
     .complete 94745,2
@@ -3134,7 +3134,7 @@ step
     .target Da'grosh
 step
     .goto 2548,25.95,44.24
-    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
     .complete 94768,1
     .mob Overlord Kilgar
 step
@@ -3299,7 +3299,7 @@ step
     .target Willow
 step
     .goto Desolace,68.07,79.04
-    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
+    >>At the Magram and Gelkis villages: Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
     .complete 96010,1
 step
     .goto Desolace,50.42,86.65
@@ -3308,7 +3308,7 @@ step
     .target Centaur Pariah
 step
     .goto Desolace,36.38,85.69
-    >>Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
+    >>At the Magram and Gelkis villages: Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
     .complete 96010,2
 step
     .goto 2652,35.17,46.61
@@ -3319,7 +3319,7 @@ step
     .target Mordent Evenshade
 step
     .goto 2652,46.03,78.06
-    >>Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
+    >>In the temple in Shen'dralas: Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
     +Powering the Pylons: part 1 done
 step
     .goto 2652,73.62,23.07
@@ -4097,7 +4097,7 @@ step
 step
     #label travel1
     .goto The Barrens,62.50,38.54
-    >>Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
+    >>In Marvon Rivetseeker's workshop in Ratchet: Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
     .complete 3444,1
 step << Mage
     #completewith travel2
@@ -4991,7 +4991,7 @@ step
     .complete 92070,1
 step
     .goto Azshara,35.80,26.50
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot 5 |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    >>In Blackmaw Hold: Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot 5 |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
     *Blackmaw Pouches: outside the instance, before you go in. There is more of it inside
     .complete 97327,1
     .mob Legashi Slayer
@@ -5324,7 +5324,7 @@ step
     .turnin 3481 >>Turn in Trinkets...
 step
     .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
+    >>At the quarry in Blackrock Mountain: Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
     .complete 3906,1
     .mob Overmaster Pyron
 step
@@ -7043,7 +7043,7 @@ step
     .goto Western Plaguelands,40.71,52.73
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
+    >>At the base camp between Felstone Field and Dalson's Tears: Go to |cRXP_PICK_Command Tent|r and do what the quest asks (Scarlet Diversions)
     .complete 5096,1
     .use 12807
 step
@@ -7058,25 +7058,25 @@ step
     .goto Western Plaguelands,42.33,66.24
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
     .complete 5098,2
     .use 12815
     .target Andorhal Tower Two
 step
     .goto Western Plaguelands,44.30,63.25
-    >>Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
     .complete 5098,3
     .use 12815
     .target Andorhal Tower Three
 step
     .goto Western Plaguelands,46.62,71.05
-    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
     .complete 5098,4
     .use 12815
     .target Andorhal Tower Four
 step
     .goto Western Plaguelands,40.05,71.60
-    >>Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
     .complete 5098,1
     .use 12815
     .target Andorhal Tower One
@@ -7924,12 +7924,12 @@ step
     .target Nathanos Blightcaller
 step
     .goto Eastern Plaguelands,23.85,74.22
-    >>Kill |cRXP_ENEMY_Mercutio Filthgorger|r. Loot |cRXP_LOOT_Taelan's Hammer|r (Of Forgotten Memories)
+    >>At the Undercroft: Kill |cRXP_ENEMY_Mercutio Filthgorger|r. Loot |cRXP_LOOT_Taelan's Hammer|r (Of Forgotten Memories)
     .complete 5781,1
     .mob Mercutio Filthgorger
 step
     .goto Eastern Plaguelands,26.08,59.03
-    >>Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
+    >>To the north of Marris Stead: Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
     .complete 6135,1
     .mob Duskwing
 step
@@ -7946,7 +7946,7 @@ step
     .target Egan
 step << Paladin
     .goto Eastern Plaguelands,27.47,23.15
-    >>Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
+    >>In Plaguewood: Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
     .complete 84319,1
     .mob Stitched Horror
 step
@@ -8439,7 +8439,7 @@ step
     .goto Silithus,63.23,55.35
     >>Next stop: |cRXP_PICK_Silithus|r
     >>Nearest flight point: |cRXP_PICK_Cenarion Hold, Silithus|r
-    >>Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
+    >>In the ruins of Southwind Village: Open |cRXP_PICK_Dusty Reliquary|r. Loot |cRXP_LOOT_Reliquary of Purity|r (A Reliquary of Purity)
     .complete 5527,1
 step << Warlock
     #completewith travel4

@@ -37,13 +37,13 @@ step
     .maxlevel 15
 step
     .goto Durotar,65.56,84.74
-    >>Open |cRXP_PICK_Forgotten Loa Idol|r. Loot 8 |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
+    >>In the Echo Isles: Open |cRXP_PICK_Forgotten Loa Idol|r. Loot 8 |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
     .complete -97225,1
     .isOnQuest 97225
     .maxlevel 14
 step
     .goto Durotar,67.44,87.82
-    >>Open |cRXP_PICK_Imprisoned Darkspear|r. Loot |cRXP_LOOT_Minshina's Skull|r (Minshina's Skull)
+    >>In the circle of power on the Echo Isles: Open |cRXP_PICK_Imprisoned Darkspear|r. Loot |cRXP_LOOT_Minshina's Skull|r (Minshina's Skull)
     .complete -808,1
     .isOnQuest 808
     .maxlevel 14
@@ -272,7 +272,7 @@ step
     .maxlevel 16
 step
     .goto Durotar,59.22,17.60
-    >>Kill |cRXP_ENEMY_Aggor the Young|r (elite, bring help). Loot |cRXP_LOOT_Aggor's Belt|r (Threat from Below)
+    >>Along Durotar's north coast: Kill |cRXP_ENEMY_Aggor the Young|r (elite, bring help). Loot |cRXP_LOOT_Aggor's Belt|r (Threat from Below)
     .complete -99052,1
     .mob Aggor the Young
     .isOnQuest 99052
@@ -365,7 +365,7 @@ step
     .maxlevel 17
 step
     .goto Durotar,52.41,26.80
-    >>Kill |cRXP_ENEMY_Burning Blade Thug|r, |cRXP_ENEMY_Burning Blade Neophyte|r or |cRXP_ENEMY_Burning Blade Cultist|r. Loot |cRXP_LOOT_Searing Collar|r (Skull Rock)
+    >>In Skull Rock: Kill |cRXP_ENEMY_Burning Blade Thug|r, |cRXP_ENEMY_Burning Blade Neophyte|r or |cRXP_ENEMY_Burning Blade Cultist|r. Loot |cRXP_LOOT_Searing Collar|r (Skull Rock)
     .complete -827,1
     .mob Burning Blade Thug
     .mob Burning Blade Neophyte

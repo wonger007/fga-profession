@@ -81,7 +81,7 @@ step
     .maxlevel 28
 step
     .goto Wetlands,14.05,52.68
-    >>Open |cRXP_PICK_Khaz Modan Iron|r. Loot 30 |cRXP_LOOT_Khaz Modan Iron|r (Spoils of War)
+    >>In Menethil Harbor: Open |cRXP_PICK_Khaz Modan Iron|r. Loot 30 |cRXP_LOOT_Khaz Modan Iron|r (Spoils of War)
     .complete -98197,2
     .isOnQuest 98197
     .maxlevel 28
@@ -94,7 +94,7 @@ step
     .maxlevel 28
 step
     .goto Wetlands,14.02,53.73
-    >>Open |cRXP_PICK_Khaz Modan Timber|r. Loot 6 |cRXP_LOOT_Khaz Modan Timber|r (Spoils of War)
+    >>In Menethil Harbor: Open |cRXP_PICK_Khaz Modan Timber|r. Loot 6 |cRXP_LOOT_Khaz Modan Timber|r (Spoils of War)
     .complete -98197,1
     .isOnQuest 98197
     .maxlevel 28
@@ -137,7 +137,7 @@ step
     .maxlevel 28
 step
     .goto Wetlands,49.26,60.37
-    >>Kill |cRXP_ENEMY_Leech Stalker|r or |cRXP_ENEMY_Cave Stalker|r. Loot |cRXP_LOOT_Unruptured Stalker Gland|r (Alchemical Hazards)
+    >>In Thelgen Rock: Kill |cRXP_ENEMY_Leech Stalker|r or |cRXP_ENEMY_Cave Stalker|r. Loot |cRXP_LOOT_Unruptured Stalker Gland|r (Alchemical Hazards)
     .complete -98282,1
     .mob Leech Stalker
     .mob Cave Stalker

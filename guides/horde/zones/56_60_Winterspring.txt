@@ -186,7 +186,7 @@ step
     .mob Hailspite
 step
     .goto Winterspring,67.08,43.39
-    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot 4 |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
+    >>In the hills north of Everlook: Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot 4 |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
     .complete 93406,1
     .mob Ice Thistle Yeti
     .isOnQuest 93406

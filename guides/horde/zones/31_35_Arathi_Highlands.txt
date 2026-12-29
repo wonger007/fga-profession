@@ -183,7 +183,7 @@ step
     .maxlevel 46
 step
     .goto Arathi Highlands,60.22,58.93
-    >>Open |cRXP_PICK_Packaged Tonics|r. Loot |cRXP_LOOT_Packaged Tonics|r (Ward Restocking)
+    >>In Jorell's lab in Go'shek Farm: Open |cRXP_PICK_Packaged Tonics|r. Loot |cRXP_LOOT_Packaged Tonics|r (Ward Restocking)
     .complete -92519,1
     .isOnQuest 92519
     .maxlevel 45

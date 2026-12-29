@@ -25,8 +25,8 @@ step
     .target Ashe Amberhall
 step
     .goto 2548,46.12,49.44
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
+    >>In Sunnyglade: Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete 94881,1
     .complete 94879,1
     .mob Twilight Neophyte
@@ -52,10 +52,10 @@ step
     .target Sergeant Riftan
 step
     .goto 2548,28.58,44.24
-    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
-    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>In the Twilight's Shroud: Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete 94889,3
     .complete 94889,2
     .complete 94888,1
@@ -79,7 +79,7 @@ step
     .target Twilight Thrall
 step
     .goto 2548,25.95,44.24
-    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
     .complete 94890,1
     .mob Overlord Kilgar
 step

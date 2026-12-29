@@ -105,7 +105,7 @@ step
     .maxlevel 43
 step
     .goto Stranglethorn Vale,24.81,10.73
-    >>Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
+    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
     .complete -97328,1
     .complete -97329,1
@@ -285,7 +285,7 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,42.16,18.66
-    >>Open |cRXP_PICK_Drum of Crude Oil|r. Loot 4 |cRXP_LOOT_Drum of Crude Oil|r (Reduce, Reuse, Reconcile)
+    >>At Lake Nazferiti: Open |cRXP_PICK_Drum of Crude Oil|r. Loot 4 |cRXP_LOOT_Drum of Crude Oil|r (Reduce, Reuse, Reconcile)
     .complete -97420,1
     .isOnQuest 97420
     .maxlevel 45

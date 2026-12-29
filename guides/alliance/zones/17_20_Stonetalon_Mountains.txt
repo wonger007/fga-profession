@@ -115,7 +115,7 @@ step
     .maxlevel 27
 step
     .goto Stonetalon Mountains,66.09,51.33
-    >>Open |cRXP_PICK_Venture Co. Engineering Plans|r. Loot |cRXP_LOOT_Venture Co. Engineering Plans|r (Covert Ops - Alpha)
+    >>In the lumber mill in Windshear Crag: Open |cRXP_PICK_Venture Co. Engineering Plans|r. Loot |cRXP_LOOT_Venture Co. Engineering Plans|r (Covert Ops - Alpha)
     .complete -1079,1
     .isOnQuest 1079
     .maxlevel 28
@@ -135,7 +135,7 @@ step
     .maxlevel 27
 step
     .goto Stonetalon Mountains,74.46,59.30
-    >>Open |cRXP_PICK_Venture Co. Documents|r. Loot |cRXP_LOOT_Venture Co. Letters|r (Covert Ops - Beta)
+    >>In Windshear Mine, at the east end of Windshear Crag: Open |cRXP_PICK_Venture Co. Documents|r. Loot |cRXP_LOOT_Venture Co. Letters|r (Covert Ops - Beta)
     .complete -1080,1
     .isOnQuest 1080
     .maxlevel 28

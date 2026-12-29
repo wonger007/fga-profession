@@ -180,7 +180,7 @@ step
     .maxlevel 50
 step
     .goto Badlands,29.39,56.79
-    >>Kill |cRXP_ENEMY_Dustbelcher Ogre|r or |cRXP_ENEMY_Dustbelcher Brute|r. Loot |cRXP_LOOT_Mus'hale's Stolen Supplies|r (Supplies and Studies)
+    >>In the Dustbowl: Kill |cRXP_ENEMY_Dustbelcher Ogre|r or |cRXP_ENEMY_Dustbelcher Brute|r. Loot |cRXP_LOOT_Mus'hale's Stolen Supplies|r (Supplies and Studies)
     .complete -97663,1
     .complete -97663,2
     .complete -97663,3

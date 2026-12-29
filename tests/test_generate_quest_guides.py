@@ -17,6 +17,7 @@ import generate_quest_guides as gen  # noqa: E402
 import questiedb  # noqa: E402
 import dungeon_items  # noqa: E402
 import kill_order  # noqa: E402
+import quest_places  # noqa: E402
 import travel  # noqa: E402
 import validate_guides as val  # noqa: E402
 
@@ -985,6 +986,42 @@ class GrayQuests(unittest.TestCase):
                     unsure |= set(re.findall(r"\.accept (\d+)", step))
                 for q in re.findall(r"\.(?:complete|turnin) (\d+)", step):
                     self.assertFalse(q in unsure and not skipped, (path, q))
+
+
+class Places(unittest.TestCase):
+    """Steps name the cave, building or landmark the quest's text puts the objective at."""
+
+    def test_the_steps_name_a_cave_a_building_and_a_landmark(self):
+        text = "".join(path.read_text(encoding="utf-8") for path in gen.GUIDES_DIR.glob("*/zones/*.txt"))
+        for line in (
+            ">>In the Jangolode Mine: Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)",
+            ">>In the Gold Coast Quarry: Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)",
+            ">>In a cave west of Hiri'watha: Kill |cRXP_ENEMY_Witch Doctor Ti'ik|r.",
+            ">>In the farmhouse at the pumpkin farm: Open |cRXP_PICK_Furlbrow's Wardrobe|r.",
+            ">>At the bottom of Lake Everstill: Open |cRXP_PICK_Sunken Chest|r.",
+        ):
+            self.assertIn(line, text)
+
+    def test_every_place_is_shown_somewhere(self):
+        text = "".join(path.read_text(encoding="utf-8") for path in gen.GUIDES_DIR.glob("*/*/*.txt"))
+        for quest, found in quest_places.PLACES.items():
+            for where in found.values() if isinstance(found, dict) else [found]:
+                self.assertIn(f">>{where[0].upper()}{where[1:]}: ", text, quest)
+
+    def test_an_objective_gets_only_its_own_place(self):
+        self.assertEqual("in the Jangolode Mine", quest_places.place(92745, 1))
+        self.assertEqual("in the Gold Coast Quarry", quest_places.place(92745, 2))
+        self.assertEqual("", quest_places.place(287, 2))  # its line says it already
+        self.assertEqual("", quest_places.place(1, 1))
+
+    def test_a_place_the_text_does_not_name_is_found(self):
+        self.assertEqual([], quest_places.unknown(82, "Bring five parts from the Noxious Lair to Pestlezugg."))
+        self.assertEqual(["noxious"], quest_places.unknown(82, "Bring five parts from the Lair to Pestlezugg."))
+        self.assertEqual(["gold", "coast", "quarry"], quest_places.unknown(92745, "Slay 4 Kobold Diggers in the Jangolode Mine."))
+
+    def test_the_name_leaves_out_what_links_it(self):
+        self.assertEqual("jangolode mine", quest_places.name("in the Jangolode Mine"))
+        self.assertEqual("sorrow hill", quest_places.name("in Sorrow Hill, near the crypt"))
 
 
 class Amounts(unittest.TestCase):

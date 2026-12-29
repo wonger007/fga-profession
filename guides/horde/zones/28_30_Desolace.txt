@@ -96,7 +96,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,74.44,24.35
-    >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Hate the Hatefury)
+    >>At Sargeron: Kill |cRXP_ENEMY_Hatefury Felsworn|r (Hate the Hatefury)
     .complete -97265,4
     .mob Hatefury Felsworn
     .isOnQuest 97265
@@ -104,7 +104,7 @@ step
 step
     .goto Desolace,76.47,23.63
     >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot |cRXP_LOOT_Shadowstalker Scalp|r (The Corrupter)
-    >>Kill |cRXP_ENEMY_Hatefury Shadowstalker|r (Hate the Hatefury)
+    >>At Sargeron: Kill |cRXP_ENEMY_Hatefury Shadowstalker|r (Hate the Hatefury)
     .complete -1481,1
     .complete -97265,3
     .mob Hatefury Shadowstalker
@@ -119,7 +119,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,78.21,18.90
-    >>Kill |cRXP_ENEMY_Hatefury Trickster|r (Hate the Hatefury)
+    >>At Sargeron: Kill |cRXP_ENEMY_Hatefury Trickster|r (Hate the Hatefury)
     .complete -97265,1
     .mob Hatefury Trickster
     .isOnQuest 97265
@@ -133,7 +133,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,76.02,19.85
-    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r (Hate the Hatefury)
+    >>At Sargeron: Kill |cRXP_ENEMY_Hatefury Hellcaller|r (Hate the Hatefury)
     .complete -97265,2
     .mob Hatefury Hellcaller
     .isOnQuest 97265
@@ -147,7 +147,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,73.55,19.11
-    >>Kill |cRXP_ENEMY_Hatefury Rogue|r (Hate the Hatefury)
+    >>At Sargeron: Kill |cRXP_ENEMY_Hatefury Rogue|r (Hate the Hatefury)
     .complete -97265,5
     .mob Hatefury Rogue
     .isOnQuest 97265

@@ -620,7 +620,7 @@ step
     .maxlevel 42
 step
     .goto Wetlands,76.08,45.44
-    >>Kill |cRXP_ENEMY_Subdued Dragonspawn|r (elite, bring help) (Stopping the Cycle)
+    >>At the Dragonmaw Gates: Kill |cRXP_ENEMY_Subdued Dragonspawn|r (elite, bring help) (Stopping the Cycle)
     .complete -98297,1
     .mob Subdued Dragonspawn
     .isOnQuest 98297

@@ -28,8 +28,8 @@ step
     .isQuestTurnedIn 1124
 step
     .goto Silithus,62.65,52.84
-    >>Kill 8 |cRXP_ENEMY_Tortured Druid|r (The Spirits of Southwind)
-    >>Kill 8 |cRXP_ENEMY_Tortured Sentinel|r (The Spirits of Southwind)
+    >>In Southwind Village: Kill 8 |cRXP_ENEMY_Tortured Druid|r (The Spirits of Southwind)
+    >>In Southwind Village: Kill 8 |cRXP_ENEMY_Tortured Sentinel|r (The Spirits of Southwind)
     .complete 1125,1
     .complete 1125,2
     .mob Tortured Druid
@@ -136,7 +136,7 @@ step
     .target Noggle Ficklespragg
 step
     .goto Silithus,60.20,52.60
-    >>Kill |cRXP_ENEMY_Hive'Ashi Ambusher|r. Loot |cRXP_LOOT_Encrusted Silithid Object|r (Hive in the Tower)
+    >>In the tower of Southwind Village: Kill |cRXP_ENEMY_Hive'Ashi Ambusher|r. Loot |cRXP_LOOT_Encrusted Silithid Object|r (Hive in the Tower)
     .complete 1126,1
     .mob Hive'Ashi Ambusher
     .isOnQuest 1126

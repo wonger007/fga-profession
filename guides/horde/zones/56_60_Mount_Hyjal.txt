@@ -88,7 +88,7 @@ step
     .isOnQuest 96561
 step
     .goto 2482,32.12,60.75
-    >>Secrets of the depths discovered (Water of Hyjal)
+    >>At the bottom of Deadwood Den: Secrets of the depths discovered (Water of Hyjal)
     .complete 95273,1
     .use 274373
     .isOnQuest 95273
@@ -237,7 +237,7 @@ step
     .isOnQuest 96971
 step
     .goto 2482,49.20,34.23
-    >>Open |cRXP_PICK_Azgalor's Remains|r. Loot |cRXP_LOOT_Azgalor's Ashes|r (Ashes of the Legion Ascent)
+    >>In the ruins of Dae'gun: Open |cRXP_PICK_Azgalor's Remains|r. Loot |cRXP_LOOT_Azgalor's Ashes|r (Ashes of the Legion Ascent)
     .complete 92335,1
     .isOnQuest 92335
 step
@@ -257,7 +257,7 @@ step
 step
     .goto 2482,53.72,37.12
     >>Kill |cRXP_ENEMY_Felguard Sentinel|r, |cRXP_ENEMY_Doomguard|r or |cRXP_ENEMY_Mazzogore|r (elite, bring help). Loot 3 |cRXP_LOOT_Scrap of Horde Heraldry|r (Flags of Our Forebears)
-    >>Kill 12 |cRXP_ENEMY_Felguard Sentinel|r (Stemming the Demon Tide)
+    >>In Dae'gun: Kill 12 |cRXP_ENEMY_Felguard Sentinel|r (Stemming the Demon Tide)
     .complete 91794,2
     .complete 95793,1
     .mob Felguard Sentinel
@@ -538,7 +538,7 @@ step
     .target Yashiro
 step
     .goto 2482,53.32,33.44
-    >>Explosive Runeshards detonated (Blind Vengeance)
+    >>At the top of the Horde Mage Tower: Explosive Runeshards detonated (Blind Vengeance)
     .complete 97010,1
     .use 276145
 step

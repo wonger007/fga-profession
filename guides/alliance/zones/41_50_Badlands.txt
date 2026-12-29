@@ -60,7 +60,7 @@ step
     .target Sigrun Ironhew
 step
     .goto Badlands,42.10,28.88
-    >>Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
+    >>In Angor Fortress: Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
     *An Ambassador of Evil: keep it, you turn it in when you go to Advisor Belgrum in Ironforge
     .complete -762,1
     .mob Ambassador Infernus

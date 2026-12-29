@@ -123,7 +123,7 @@ step
     .maxlevel 8
 step
     .goto Mulgore,58.40,80.88
-    >>Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot 12 |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
+    >>In Brambleblade Ravine: Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot 12 |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
     .complete -757,1
     .mob Bristleback Quilboar
     .mob Bristleback Shaman

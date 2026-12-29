@@ -323,7 +323,7 @@ step
 step
     .goto Dun Morogh,27.37,62.86
     >>Kill |cRXP_ENEMY_Snow Leopard Prowler|r (Grund and Gozwin)
-    >>Open |cRXP_PICK_Gozwin's Mechanic's Log|r. Loot |cRXP_LOOT_Gozwin's Mechanic's Log|r (Grund and Gozwin)
+    >>At Grund and Gozwin's camp in the hills: Open |cRXP_PICK_Gozwin's Mechanic's Log|r. Loot |cRXP_LOOT_Gozwin's Mechanic's Log|r (Grund and Gozwin)
     .complete -97277,1
     .complete -97277,2
     .mob Snow Leopard Prowler
@@ -365,7 +365,7 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,40.56,46.76
-    >>Open |cRXP_PICK_Flintfire's Shipment|r. Loot 8 |cRXP_LOOT_Flintfire's Shipment|r (Flintfire's Shipment)
+    >>In the Grizzled Den: Open |cRXP_PICK_Flintfire's Shipment|r. Loot 8 |cRXP_LOOT_Flintfire's Shipment|r (Flintfire's Shipment)
     .complete -98321,1
     .isOnQuest 98321
     .maxlevel 12
@@ -432,7 +432,7 @@ step
     .target Tognus Flintfire
 step
     .goto Dun Morogh,43.03,49.62
-    >>Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
+    >>In the Grizzled Den: Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
     >>Kill |cRXP_ENEMY_Wendigo|r, |cRXP_ENEMY_Elder Wendigo|r or |cRXP_ENEMY_Wendigo Shaman|r. Loot 8 |cRXP_LOOT_Wendigo Mane|r (The Grizzled Den)
     .complete -98319,1
     .complete -313,1
@@ -444,7 +444,7 @@ step
     .maxlevel 12
 step
     .goto Dun Morogh,43.03,49.62
-    >>Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
+    >>In the Grizzled Den: Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
     .complete -98319,1
     .target Mountaineer Cornelius
     .isOnQuest 98319

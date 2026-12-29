@@ -89,7 +89,7 @@ step
     .maxlevel 34
 step
     .goto Stonetalon Mountains,32.64,73.51
-    >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot 8 |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
+    >>In the Charred Vale: Kill |cRXP_ENEMY_Burning Destroyer|r. Loot 8 |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
     .complete -1083,1
     .mob Burning Destroyer
     .isOnQuest 1083

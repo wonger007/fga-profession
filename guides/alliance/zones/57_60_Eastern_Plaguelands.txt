@@ -268,7 +268,7 @@ step
     .complete 84400,1
 step
     .goto Eastern Plaguelands,33.62,78.46
-    >>Go to |cRXP_PICK_Joseph Redpath|r and do what the quest asks (The Battle of Darrowshire)
+    >>At the Darrowshire town square: Go to |cRXP_PICK_Joseph Redpath|r and do what the quest asks (The Battle of Darrowshire)
     .complete 5721,1
     .use 15209
     .target Joseph Redpath

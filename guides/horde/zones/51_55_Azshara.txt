@@ -166,7 +166,7 @@ step
     .isQuestTurnedIn 91569
 step
     .goto Azshara,40.54,79.87
-    >>Kill |cRXP_ENEMY_Celegosa|r (elite, bring help). Loot |cRXP_LOOT_Tear of Mennar|r. You need |cRXP_LOOT_Mana-Siphoning Wand|r for this, which the quest gives you (Ley of the Land)
+    >>In Lake Mennar: Kill |cRXP_ENEMY_Celegosa|r (elite, bring help). Loot |cRXP_LOOT_Tear of Mennar|r. You need |cRXP_LOOT_Mana-Siphoning Wand|r for this, which the quest gives you (Ley of the Land)
     .complete 91685,1
     .use 247238
     .mob Celegosa

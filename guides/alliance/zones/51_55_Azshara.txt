@@ -64,7 +64,7 @@ step
     .isQuestTurnedIn 89037
 step
     .goto Azshara,71.20,89.47
-    >>Open |cRXP_PICK_Mark of the Queen|r. Loot |cRXP_LOOT_Mark of the Queen|r (A Monumental Task)
+    >>In the ruins of the Ravencrest Monument: Open |cRXP_PICK_Mark of the Queen|r. Loot |cRXP_LOOT_Mark of the Queen|r (A Monumental Task)
     .complete 89038,1
     .isOnQuest 89038
 step

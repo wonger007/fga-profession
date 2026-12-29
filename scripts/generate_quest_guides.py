@@ -27,6 +27,7 @@ sys.dont_write_bytecode = True
 import questiedb  # noqa: E402
 from dungeon_items import ERRANDS, FROM, HOW, KEYS, MEET, OPENS, USED
 from kill_order import IN_THEIR_TURN, RANK, rank  # noqa: E402
+import quest_places  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
@@ -2427,6 +2428,7 @@ class Writer:
             self.inside = 0
         mobs, targets, done, use = [], [], [], []
         told: dict[str, list[str]] = {}  # what to do -> the quests it is for
+        where: dict[str, str] = {}  # what to do -> the cave, building or landmark it is at
         extra = []
         for n in group:
             goal, q = n.goal, n.quest
@@ -2492,6 +2494,9 @@ class Writer:
                     text += f": {clean(self.w.text(q)).rstrip('.')}"
             if title not in told.setdefault(text, []):
                 told[text].append(title)
+            spot = quest_places.place(q, goal["index"]) if n.at and not n.dungeon else ""
+            if spot and quest_places.name(spot) not in text.lower():
+                where.setdefault(text, spot)
             source = self.w.quests[q].get("sourceItemId")
             if source and verb in ("use", "extra", "event", "cast", "talk", "unpack") or tool:
                 use.append(source)
@@ -2508,7 +2513,8 @@ class Writer:
             elif self.last_part_of(q) not in group:
                 extra.append(f"+{title}: part {goal['index']} done" if len(group) == 1 else f"*{title} has more parts after this")
         each = lambda text, titles: ", for each" if len(titles) > 1 and re.search(r"\b\d+ \|cRXP_LOOT", text) else ""  # noqa: E731
-        texts = [f"{text} ({', '.join(titles)}{each(text, titles)})" for text, titles in told.items()]
+        at_place = lambda text: f"{where[text][0].upper()}{where[text][1:]}: " if text in where else ""  # noqa: E731
+        texts = [f"{at_place(text)}{text} ({', '.join(titles)}{each(text, titles)})" for text, titles in told.items()]
         if first.dungeon:  # all that one enemy drops in one line
             loot: dict[str, list[str]] = {}
             for text in texts:
@@ -3119,6 +3125,9 @@ def main() -> int:
         for row in w.npcs.values():
             if row.get("name"):
                 w.elite[clean(row["name"])] = w.elite.get(clean(row["name"]), True) and row.get("rank") in (1, 2, 3)
+        for q in quest_places.PLACES:
+            if q in w.quests and (wrong := quest_places.unknown(q, clean(w.text(q)))):
+                sys.exit(f"quest_places.py: the text of quest {q} no longer has {', '.join(wrong)}: {clean(w.text(q))}")
         letter = faction[0]
         plans = {zone: split_levels(w, zone, plan["quests"]) for zone, plan in zone_plan(w).items()}
         onward = plan_next(plans, faction)

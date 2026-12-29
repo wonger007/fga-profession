@@ -217,7 +217,7 @@ step
     .maxlevel 24
 step
     .goto Redridge Mountains,36.43,54.66
-    >>Open |cRXP_PICK_Sunken Chest|r. Loot |cRXP_LOOT_Oslow's Toolbox|r (The Lost Tools)
+    >>At the bottom of Lake Everstill: Open |cRXP_PICK_Sunken Chest|r. Loot |cRXP_LOOT_Oslow's Toolbox|r (The Lost Tools)
     .complete -125,1
     .isOnQuest 125
     .maxlevel 22

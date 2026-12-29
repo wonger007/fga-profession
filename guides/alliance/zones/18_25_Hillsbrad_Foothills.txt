@@ -51,7 +51,7 @@ step
     .maxlevel 34
 step
     .goto Hillsbrad Foothills,29.57,42.63
-    >>Sealed Company Request delivered to Hillsbrad council (Hillsbrad's Hoard)
+    >>In Hillsbrad's town hall: Sealed Company Request delivered to Hillsbrad council (Hillsbrad's Hoard)
     .complete -98059,1
     .use 279386
     .isOnQuest 98059

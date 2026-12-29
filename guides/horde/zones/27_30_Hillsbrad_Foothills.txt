@@ -77,7 +77,7 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,72.53,79.65
-    >>Kill |cRXP_ENEMY_Captain Ironhill|r (elite, bring help) (Battle of Hillsbrad)
+    >>In Dun Garok: Kill |cRXP_ENEMY_Captain Ironhill|r (elite, bring help) (Battle of Hillsbrad)
     >>Kill 4 |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help) (Battle of Hillsbrad)
     .complete -541,4
     .complete -541,3
@@ -319,7 +319,7 @@ step
     .maxlevel 41
 step
     .goto Alterac Mountains,37.55,66.24
-    >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
+    >>In Southshore: Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
     .complete -553,3
     .use 3710
     .isOnQuest 553

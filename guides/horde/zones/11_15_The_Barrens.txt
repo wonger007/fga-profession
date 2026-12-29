@@ -110,7 +110,7 @@ step
     .maxlevel 22
 step
     .goto The Barrens,61.97,45.15
-    >>Open |cRXP_PICK_Pile of Complicated Parts|r. Loot 5 |cRXP_LOOT_Handful of Complicated Parts|r (Parts and Pieces)
+    >>In the upper pirate camp south of Ratchet: Open |cRXP_PICK_Pile of Complicated Parts|r. Loot 5 |cRXP_LOOT_Handful of Complicated Parts|r (Parts and Pieces)
     .complete -97253,1
     .isOnQuest 97253
     .maxlevel 21

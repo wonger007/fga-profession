@@ -255,7 +255,7 @@ step
     .turnin -94963,1 >>Turn in Biting the Hand
 step
     .goto 2548,39.58,62.07
-    >>Kill |cRXP_ENEMY_Turner's Mill Lumberjack|r. Loot 10 |cRXP_LOOT_Woodworker's Axe|r (Borrowed Blades)
+    >>At Turner's Logging Camp: Kill |cRXP_ENEMY_Turner's Mill Lumberjack|r. Loot 10 |cRXP_LOOT_Woodworker's Axe|r (Borrowed Blades)
     .complete -93788,1
     .mob Turner's Mill Lumberjack
     .isOnQuest 93788
@@ -264,7 +264,7 @@ step
     .goto 2548,30.02,59.79
     >>Kill 6 |cRXP_ENEMY_Redridge Brute|r (Gnoll Infestation)
     >>Kill 8 |cRXP_ENEMY_Redridge Mystic|r (Gnoll Infestation)
-    >>Kill |cRXP_ENEMY_Redridge Brute|r, |cRXP_ENEMY_Redridge Scout|r or |cRXP_ENEMY_Redridge Mystic|r. Loot 40 |cRXP_LOOT_Stolen Ore|r (Bristle Hills Bandits)
+    >>In the Bristle Hills: Kill |cRXP_ENEMY_Redridge Brute|r, |cRXP_ENEMY_Redridge Scout|r or |cRXP_ENEMY_Redridge Mystic|r. Loot 40 |cRXP_LOOT_Stolen Ore|r (Bristle Hills Bandits)
     .complete -94532,3
     .complete -94532,1
     .complete -94535,1
@@ -282,14 +282,14 @@ step
     .maxlevel 47
 step
     .goto 2548,16.00,73.20
-    >>Kill |cRXP_ENEMY_Snargl|r (elite, bring help). Loot |cRXP_LOOT_Snargl's Snout|r (Snargl's Snout)
+    >>In the Bristle Hills: Kill |cRXP_ENEMY_Snargl|r (elite, bring help). Loot |cRXP_LOOT_Snargl's Snout|r (Snargl's Snout)
     .complete -94533,1
     .mob Snargl
     .isOnQuest 94533
     .maxlevel 50
 step
     .goto 2548,46.26,81.77
-    >>Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
+    >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
     >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
     .complete -93787,1
     .complete -93786,1
@@ -358,8 +358,8 @@ step
     .target Tan'jani
 step
     .goto 2548,47.84,66.53
-    >>Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
-    >>Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
+    >>South of the river: Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
+    >>South of the river: Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
     .complete -94483,1
     .complete -94483,2
     .mob Farholde Priest
@@ -573,10 +573,10 @@ step
     .maxlevel 52
 step
     .goto 2548,46.12,49.44
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
-    >>Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
-    >>Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
+    >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
     .complete -94672,2
     .complete -94680,1
     .complete -94672,3
@@ -602,7 +602,7 @@ step
     .isQuestTurnedIn 94680
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
+    >>In Sunnyglade: Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
     .complete -94727,1
     .target Clubtoe
     .isOnQuest 94727
@@ -641,7 +641,7 @@ step
     .maxlevel 50
 step
     .goto 2548,47.19,49.20
-    >>Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
+    >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
     >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
     .complete -95602,1
@@ -669,8 +669,8 @@ step
     .maxlevel 51
 step
     .goto 2548,44.85,51.20
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Twilight No More!)
-    >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
+    >>In the Sunnyglade cave: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Twilight No More!)
+    >>In the Sunnyglade cave: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
     .complete -95427,2
     .complete -95427,1
     .mob Chogg'Zac
@@ -742,8 +742,8 @@ step
     .maxlevel 53
 step
     .goto 2548,86.36,36.98
-    >>Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
-    >>Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
+    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
+    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
     >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot 8 |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
     .complete -95119,2
     .complete -95119,1
@@ -1005,8 +1005,8 @@ step
     .isQuestTurnedIn 95294
 step
     .goto 2548,73.23,67.01
-    >>Kill 8 |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
-    >>Kill 8 |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
+    >>Along the Eastwind Shore: Kill 8 |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
+    >>Along the Eastwind Shore: Kill 8 |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
     .complete -95118,2
     .complete -95118,1
     .mob Murloc Oracle

@@ -125,7 +125,7 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,23.42,51.40
-    >>Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
+    >>In Frostmane Hold: Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
     +Frostmane Hold: part 1 done
     .mob Frostmane Headhunter
     .isOnQuest 287
@@ -242,7 +242,7 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,72.58,53.85
-    >>Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
+    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
     >>Kill 10 |cRXP_ENEMY_Rockjaw Bonesnapper|r (The Public Servant)
     .complete -95214,1
     .complete -433,1
@@ -301,7 +301,7 @@ step
     .maxlevel 17
 step
     .goto Dun Morogh,38.51,53.93
-    >>Open |cRXP_PICK_MacGrann's Meat Locker|r. Loot |cRXP_LOOT_MacGrann's Dried Meats|r (Tundra MacGrann's Stolen Stash)
+    >>In Old Icebeard's cave: Open |cRXP_PICK_MacGrann's Meat Locker|r. Loot |cRXP_LOOT_MacGrann's Dried Meats|r (Tundra MacGrann's Stolen Stash)
     .complete -312,1
     .isOnQuest 312
     .maxlevel 17

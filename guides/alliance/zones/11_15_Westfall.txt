@@ -135,7 +135,7 @@ step
     .maxlevel 20
 step
     .goto Westfall,30.18,49.86
-    >>Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
+    >>In the Gold Coast Quarry: Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
     .complete -92745,2
     .mob Riverpaw Miner
     .isOnQuest 92745
@@ -181,7 +181,7 @@ step
     .turnin -140 >>Turn in Captain Sander's Hidden Treasure
 step
     .goto Westfall,45.32,20.46
-    >>Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
+    >>In the Jangolode Mine: Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
     .complete -92745,1
     .mob Kobold Digger
     .isOnQuest 92745
@@ -249,7 +249,7 @@ step
     .maxlevel 21
 step
     .goto Westfall,43.42,68.19
-    >>Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
+    >>In Moonbrook: Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
     .complete -92747,1
     .isOnQuest 92747
     .maxlevel 21

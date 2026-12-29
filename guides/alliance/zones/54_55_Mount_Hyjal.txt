@@ -558,7 +558,7 @@ step
     .mob Deadwood Fel-Tender
 step
     .goto 2482,40.83,80.24
-    >>Go to |cRXP_PICK_Bone Pile|r and do what the quest asks (A Fitting End)
+    >>Near the slime pools: Go to |cRXP_PICK_Bone Pile|r and do what the quest asks (A Fitting End)
     .complete 96435,1
     .use 273296
 step
@@ -710,7 +710,7 @@ step
     .target Solstice
 step
     .goto 2482,33.63,47.87
-    >>Open |cRXP_PICK_Pile of Nails|r. Loot 30 |cRXP_LOOT_Nail|r (Resupply)
+    >>In the burned buildings in the Cradle of Tranquility: Open |cRXP_PICK_Pile of Nails|r. Loot 30 |cRXP_LOOT_Nail|r (Resupply)
     .complete 96992,1
 step
     .goto 2482,32.89,54.44
@@ -765,7 +765,7 @@ step
     .isQuestTurnedIn 96978
 step
     .goto 2482,31.40,44.71
-    >>Open |cRXP_PICK_Bracket|r. Loot 6 |cRXP_LOOT_Metal Bracket|r (Resupply)
+    >>In the burned buildings in the Cradle of Tranquility: Open |cRXP_PICK_Bracket|r. Loot 6 |cRXP_LOOT_Metal Bracket|r (Resupply)
     .complete 96992,2
 step
     .goto 2482,33.82,44.54

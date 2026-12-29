@@ -83,6 +83,8 @@ What a dungeon asks for without a quest telling so is in `scripts/dungeon_items.
 
 Steps say how many of something you need ("Bring 10 Rough Dynamite"), as far as the quest's text tells. Without a number it is one, or the text doesn't say; the quest log always has the real count. What a quest needs without counting it, such as gold, is noted where you accept it ("you also need 15 gold"). Dungeon guides list what to bring from the auction house in their first step.
 
+Where a quest's own text names a cave, mine, building or landmark, the step starts with it ("In the Jangolode Mine: Kill 4 Kobold Digger"), as the arrow can't show that a spot is inside something. A step without one is not always in the open: the quest's text may simply not say.
+
 RestedXP shows no arrow to a place on the other continent, or while you are inside a dungeon. Where the next step may be across the sea, a travel step points to the nearest boat or zeppelin instead. It stays for all the steps over there, so also when you open a guide again halfway, and goes away once you are there. The first step of every guide names its zone ("Start in: Westfall"), and so does each step that goes on in another zone ("Next stop: Duskwood"). `scripts/travel.py` adds all this to every guide when the plugin is built, so it isn't in the `.txt` files. Where a step names the next zone, it also names the nearest flight point, with its zone (`Camp Mojache, Feralas`). That is the nearest in a straight line within the zone, or in a neighboring zone with a road in; the guides don't know which flight points your character has. For Zephras Isle, the Darkspear Islands and Shen'dralas none is known yet.
 
 The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
@@ -143,7 +145,7 @@ Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RX
 The files in `guides/*/zones/` and `guides/*/dungeons/` are generated: don't edit them by hand. Quest facts (IDs, places, prerequisites) come from [QuestieDB](https://github.com/Questie/QuestieDB), which is read as text and not copied into this repository.
 1. Get or update a QuestieDB checkout outside this repository.
 2. Raise `VERSION` in `scripts/generate_quest_guides.py`, which becomes `#version` in every generated guide.
-3. Generate (about a minute), then rebuild and validate. The generator ends with an error if a quest gives an item to use and no step has it:
+3. Generate (about a minute), then rebuild and validate. The generator ends with an error if a quest gives an item to use and no step has it, or if a quest's text no longer names the place written for it in `scripts/quest_places.py`:
    ```bash
    python3 scripts/generate_quest_guides.py --questiedb /path/to/QuestieDB
    python3 scripts/build_plugin.py

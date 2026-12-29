@@ -214,7 +214,7 @@ step
     .target Franclorn Forgewright
 step
     .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Overmaster Pyron)
+    >>At the quarry: Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Overmaster Pyron)
     .complete 4262,1
     .mob Overmaster Pyron
 step
@@ -264,7 +264,7 @@ step
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
+    >>In a cave: Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
     .complete 4224,1
     .target Ragged John
 step

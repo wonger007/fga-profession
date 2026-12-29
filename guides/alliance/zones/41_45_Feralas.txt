@@ -164,7 +164,7 @@ step
     .maxlevel 57
 step
     .goto Feralas,72.13,63.84
-    >>Free Raschal. (Freed from the Hive)
+    >>In the Zukk'ash hive: Free Raschal. (Freed from the Hive)
     .complete -4265,1
     .isOnQuest 4265
     .maxlevel 57
@@ -328,7 +328,7 @@ step
     .target Zorbin Fandazzle
 step
     .goto Feralas,42.10,38.61
-    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot 10 |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
+    >>Along the Forgotten Coast: Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot 10 |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
     .complete 7721,1
     .mob Sea Elemental
     .mob Sea Spray

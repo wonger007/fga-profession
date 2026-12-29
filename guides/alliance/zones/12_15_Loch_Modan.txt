@@ -356,7 +356,7 @@ step
     *Stormpike's Order: keep it, you turn it in when you go to Furen Longbeard in Stormwind City
 step
     .goto Loch Modan,35.30,24.38
-    >>Open |cRXP_PICK_Miners' League Crates|r. Loot 4 |cRXP_LOOT_Miners' Gear|r (Filthy Paws)
+    >>In the Silver Stream Mine: Open |cRXP_PICK_Miners' League Crates|r. Loot 4 |cRXP_LOOT_Miners' Gear|r (Filthy Paws)
     .complete -307,1
     .isOnQuest 307
     .maxlevel 21

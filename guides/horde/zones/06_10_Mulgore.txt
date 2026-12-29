@@ -94,7 +94,7 @@ step
     .isQuestTurnedIn 773
 step
     .goto Mulgore,57.96,30.92
-    >>Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
+    >>At Red Rocks: Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
     .complete -833,1
     .mob Bristleback Interloper
     .isOnQuest 833
@@ -121,7 +121,7 @@ step
     .maxlevel 15
 step
     .goto Mulgore,61.67,47.31
-    >>Open |cRXP_PICK_Barrens Operations Best Practices|r. Loot |cRXP_LOOT_Barrens Operations Best Practices|r (Fizsprocket's Notes)
+    >>Inside The Venture Co. Mine: Open |cRXP_PICK_Barrens Operations Best Practices|r. Loot |cRXP_LOOT_Barrens Operations Best Practices|r (Fizsprocket's Notes)
     .complete -98424,2
     .isOnQuest 98424
     .maxlevel 15
@@ -134,8 +134,8 @@ step
     .maxlevel 15
 step
     .goto Mulgore,59.02,46.41
-    >>Open |cRXP_PICK_One "Gerenzo", of Stonetalon|r. Loot |cRXP_LOOT_One "Gerenzo", of Stonetalon|r (Fizsprocket's Notes)
-    >>Open |cRXP_PICK_Shredder Operation Instructions|r. Loot |cRXP_LOOT_Shredder Operation Instructions|r (Fizsprocket's Notes)
+    >>Inside The Venture Co. Mine: Open |cRXP_PICK_One "Gerenzo", of Stonetalon|r. Loot |cRXP_LOOT_One "Gerenzo", of Stonetalon|r (Fizsprocket's Notes)
+    >>Inside The Venture Co. Mine: Open |cRXP_PICK_Shredder Operation Instructions|r. Loot |cRXP_LOOT_Shredder Operation Instructions|r (Fizsprocket's Notes)
     .complete -98424,3
     .complete -98424,1
     .isOnQuest 98424

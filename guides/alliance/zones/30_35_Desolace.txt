@@ -91,8 +91,8 @@ step
     .maxlevel 41
 step
     .goto Desolace,54.80,27.79
-    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r (Vahlarriel's Vengeance)
-    >>Kill |cRXP_ENEMY_Burning Blade Augur|r (Vahlarriel's Vengeance)
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Felsworn|r (Vahlarriel's Vengeance)
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Augur|r (Vahlarriel's Vengeance)
     >>Kill |cRXP_ENEMY_Tyranis Malem|r. Loot |cRXP_LOOT_Tyranis' Pendant|r (Search for Tyranis)
     .complete -97284,4
     .complete -97284,1
@@ -116,7 +116,7 @@ step
     .isOnQuest 93464
 step
     .goto Desolace,53.17,27.35
-    >>Kill |cRXP_ENEMY_Burning Blade Adept|r (Vahlarriel's Vengeance)
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Adept|r (Vahlarriel's Vengeance)
     .complete -97284,3
     .mob Burning Blade Adept
     .isOnQuest 97284
@@ -124,7 +124,7 @@ step
 step
     .goto Desolace,55.17,30.15
     >>Kill |cRXP_ENEMY_Burning Blade Seer|r. Loot |cRXP_LOOT_Sceptre of Light|r (Sceptre of Light)
-    >>Kill |cRXP_ENEMY_Burning Blade Reaver|r (Vahlarriel's Vengeance)
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Reaver|r (Vahlarriel's Vengeance)
     .complete -5741,1
     .complete -97284,2
     .mob Burning Blade Seer

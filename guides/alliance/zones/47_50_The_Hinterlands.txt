@@ -37,7 +37,7 @@ step
     .target Tove Redstone
 step
     .goto The Hinterlands,13.52,42.60
-    >>Open |cRXP_PICK_Diplomatic Satchel|r. Loot |cRXP_LOOT_Diplomatic Satchel|r (Treaty Obligations)
+    >>In Wildhammer Keep: Open |cRXP_PICK_Diplomatic Satchel|r. Loot |cRXP_LOOT_Diplomatic Satchel|r (Treaty Obligations)
     .complete 86615,1
 step
     .goto The Hinterlands,53.38,67.11

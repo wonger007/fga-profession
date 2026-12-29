@@ -93,13 +93,13 @@ step
     .maxlevel 35
 step
     .goto Thousand Needles,33.76,39.99
-    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
+    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
     .complete -5064,2
     .isOnQuest 5064
     .maxlevel 35
 step
     .goto Thousand Needles,31.79,32.58
-    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #1|r (Grimtotem Spying)
+    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #1|r (Grimtotem Spying)
     .complete -5064,1
     .isOnQuest 5064
     .maxlevel 35
@@ -111,7 +111,7 @@ step
     .maxlevel 34
 step
     .goto Thousand Needles,39.34,41.53
-    >>Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
+    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
     .complete -5064,3
     .isOnQuest 5064
     .maxlevel 35

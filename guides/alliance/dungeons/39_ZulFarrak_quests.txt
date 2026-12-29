@@ -17,13 +17,13 @@ step
     .target Gryphon Master Talonaxe
 step
     .goto The Hinterlands,23.13,58.82
-    >>Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    >>Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>At the two Witherbark villages: Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>At the two Witherbark villages: Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
     .complete 2988,2
     .complete 2988,1
 step
     .goto The Hinterlands,31.99,57.31
-    >>Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>At the two Witherbark villages: Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
     .complete 2988,3
 step
     .goto The Hinterlands,9.75,44.47

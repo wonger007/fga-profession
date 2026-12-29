@@ -78,7 +78,7 @@ step
     .maxlevel 20
 step
     .goto Silverpine Forest,45.34,21.18
-    >>Kill |cRXP_ENEMY_Nightlash|r. Loot |cRXP_LOOT_Essence of Nightlash|r (The Dead Fields)
+    >>At the Dead Fields: Kill |cRXP_ENEMY_Nightlash|r. Loot |cRXP_LOOT_Essence of Nightlash|r (The Dead Fields)
     >>Enter the Dead Fields (The Dead Fields)
     .complete -437,1
     .complete -437,2
@@ -159,7 +159,7 @@ step
     .maxlevel 21
 step
     .goto Silverpine Forest,42.98,73.18
-    >>Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
+    >>In Pyrewood Village: Open |cRXP_PICK_Berard's Bookshelf|r. Loot |cRXP_LOOT_Berard's Journal|r (A Recipe For Death)
     .complete -450,1
     .isOnQuest 450
     .maxlevel 21

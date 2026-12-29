@@ -235,8 +235,8 @@ step
     .maxlevel 55
 step
     .goto 2548,28.58,44.24
-    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     .complete -94889,3
     .complete -94889,2
     .mob Twilight Champion
@@ -245,7 +245,7 @@ step
     .maxlevel 55
 step
     .goto 2548,26.15,40.80
-    >>Talk to |cRXP_FRIENDLY_Marshal Ryan|r or do what the quest asks there (Saving Marshal Ryan)
+    >>In the Twilight's Shroud: Talk to |cRXP_FRIENDLY_Marshal Ryan|r or do what the quest asks there (Saving Marshal Ryan)
     .complete 94887,1
     .use 267256
     .target Marshal Ryan
@@ -264,8 +264,8 @@ step
     .isQuestTurnedIn 94887
 step
     .goto 2548,26.47,35.58
-    >>Kill 5 |cRXP_ENEMY_Ogre Miner|r (A Miner Problem)
-    >>Kill 5 |cRXP_ENEMY_Twilight Subjugator|r (A Miner Problem)
+    >>In the cave near the Twilight's Shroud: Kill 5 |cRXP_ENEMY_Ogre Miner|r (A Miner Problem)
+    >>In the cave near the Twilight's Shroud: Kill 5 |cRXP_ENEMY_Twilight Subjugator|r (A Miner Problem)
     .complete -96015,1
     .complete -96015,2
     .mob Ogre Miner
@@ -274,14 +274,14 @@ step
     .maxlevel 53
 step
     .goto 2548,28.19,41.51
-    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
+    >>In the Twilight's Shroud: Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
     .complete -94888,1
     .target Twilight Enforcer
     .isOnQuest 94888
     .maxlevel 55
 step
     .goto 2548,29.53,43.40
-    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete -94889,1
     .mob Twilight Fanatic
     .isOnQuest 94889
@@ -323,7 +323,7 @@ step
     .maxlevel 55
 step
     .goto 2548,25.95,44.24
-    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
     .complete -94890,1
     .mob Overlord Kilgar
     .isOnQuest 94890

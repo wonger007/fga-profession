@@ -311,22 +311,22 @@ step
     .maxlevel 48
 step
     .goto Arathi Highlands,21.59,66.70
-    >>Kill |cRXP_ENEMY_Boulderfist Mauler|r (elite, bring help) (Ground to Keep)
+    >>In Stromgarde Keep: Kill |cRXP_ENEMY_Boulderfist Mauler|r (elite, bring help) (Ground to Keep)
     .complete -92867,1
     .mob Boulderfist Mauler
     .isOnQuest 92867
     .maxlevel 48
 step
     .goto Arathi Highlands,24.04,65.18
-    >>Kill |cRXP_ENEMY_Witherbark Berserker|r (elite, bring help) (Ground to Keep)
+    >>In Stromgarde Keep: Kill |cRXP_ENEMY_Witherbark Berserker|r (elite, bring help) (Ground to Keep)
     .complete -92867,4
     .mob Witherbark Berserker
     .isOnQuest 92867
     .maxlevel 48
 step
     .goto Arathi Highlands,26.80,62.16
-    >>Kill |cRXP_ENEMY_Syndicate Conjuror|r (elite, bring help) (Ground to Keep)
-    >>Kill |cRXP_ENEMY_Syndicate Prowler|r (elite, bring help) (Ground to Keep)
+    >>In Stromgarde Keep: Kill |cRXP_ENEMY_Syndicate Conjuror|r (elite, bring help) (Ground to Keep)
+    >>In Stromgarde Keep: Kill |cRXP_ENEMY_Syndicate Prowler|r (elite, bring help) (Ground to Keep)
     .complete -92867,2
     .complete -92867,3
     .mob Syndicate Conjuror

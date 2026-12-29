@@ -70,7 +70,7 @@ step
     .maxlevel 40
 step
     .goto Hillsbrad Foothills,41.02,69.49
-    >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot 10 |cRXP_LOOT_Murloc Head|r (Farren's Proof)
+    >>On the Western Strand: Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot 10 |cRXP_LOOT_Murloc Head|r (Farren's Proof)
     .complete -559,1
     .mob Torn Fin Tidehunter
     .mob Torn Fin Oracle

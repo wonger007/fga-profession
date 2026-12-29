@@ -31,8 +31,8 @@ step
     .maxlevel 6
 step
     .goto 2521,44.58,25.55
-    >>Go to |cRXP_PICK_Juvenile Vuldren|r and do what the quest asks, 8 times (Harmony in Balance)
-    >>Kill 8 |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
+    >>In Thendal Grove: Go to |cRXP_PICK_Juvenile Vuldren|r and do what the quest asks, 8 times (Harmony in Balance)
+    >>In Thendal Grove: Kill 8 |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
     .complete -92461,1
     .complete -92462,1
     .mob Pesky Cirrusfly
@@ -41,7 +41,7 @@ step
     .maxlevel 5
 step
     .goto 2521,45.32,26.88
-    >>Kill 8 |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
+    >>In Thendal Grove: Kill 8 |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
     .complete -92462,1
     .mob Pesky Cirrusfly
     .isOnQuest 92462
@@ -127,8 +127,8 @@ step
     .target Yala Windwatcher
 step
     .goto 2521,47.01,20.27
-    >>Kill 6 |cRXP_ENEMY_Roiling Winds|r (Agitators)
-    >>Kill 7 |cRXP_ENEMY_Al'Aketh Convert|r (Agitators)
+    >>In Thendal Grove: Kill 6 |cRXP_ENEMY_Roiling Winds|r (Agitators)
+    >>In Thendal Grove: Kill 7 |cRXP_ENEMY_Al'Aketh Convert|r (Agitators)
     .complete -92465,2
     .complete -92465,1
     .mob Roiling Winds
@@ -154,13 +154,13 @@ step
     .isQuestTurnedIn 92465
 step
     .goto 2521,46.61,24.60
-    >>Open |cRXP_PICK_Raw Windstone|r. Loot 15 |cRXP_LOOT_Windstone Cluster|r (Harvesting Windstones)
+    >>In Thendal Grove: Open |cRXP_PICK_Raw Windstone|r. Loot 15 |cRXP_LOOT_Windstone Cluster|r (Harvesting Windstones)
     .complete -93552,1
     .isOnQuest 93552
     .maxlevel 8
 step
     .goto 2521,48.41,28.53
-    >>Kill |cRXP_ENEMY_Cirrusfly Queen|r (The Cirrusfly Queen)
+    >>In Thendal Grove: Kill |cRXP_ENEMY_Cirrusfly Queen|r (The Cirrusfly Queen)
     .complete -92463,1
     .mob Cirrusfly Queen
     .isOnQuest 92463
@@ -173,9 +173,9 @@ step
     .maxlevel 10
 step
     .goto 2521,36.81,33.09
-    >>Kill 4 |cRXP_ENEMY_Al'Aketh Neophyte|r (Al'Aketh Thugs)
-    >>Kill 6 |cRXP_ENEMY_Al'Aketh Brute|r (Al'Aketh Thugs)
-    >>Go to |cRXP_PICK_Malduko Cloudcrush|r and do what the quest asks (Al'Aketh Thugs)
+    >>In Thendal Grove: Kill 4 |cRXP_ENEMY_Al'Aketh Neophyte|r (Al'Aketh Thugs)
+    >>In Thendal Grove: Kill 6 |cRXP_ENEMY_Al'Aketh Brute|r (Al'Aketh Thugs)
+    >>In Thendal Grove: Go to |cRXP_PICK_Malduko Cloudcrush|r and do what the quest asks (Al'Aketh Thugs)
     .complete -92544,2
     .complete -92544,1
     .complete -92544,3
@@ -238,15 +238,15 @@ step
     .maxlevel 8
 step
     .goto 2521,39.85,27.76
-    >>Kill |cRXP_ENEMY_Scrawny Ursera|r. Loot 6 |cRXP_LOOT_Scrawny Ursera Claw|r (Aggressive Encroachment)
+    >>In Thendal Grove: Kill |cRXP_ENEMY_Scrawny Ursera|r. Loot 6 |cRXP_LOOT_Scrawny Ursera Claw|r (Aggressive Encroachment)
     .complete -92473,1
     .mob Scrawny Ursera
     .isOnQuest 92473
     .maxlevel 8
 step
     .goto 2521,35.65,26.07
-    >>Kill |cRXP_ENEMY_Urs'anah|r. Loot |cRXP_LOOT_Head of Urs'anah|r (Foul Matriarch)
-    >>Kill 8 |cRXP_ENEMY_Ursera Scavenger|r (Foul Matriarch)
+    >>In Thendal Grove: Kill |cRXP_ENEMY_Urs'anah|r. Loot |cRXP_LOOT_Head of Urs'anah|r (Foul Matriarch)
+    >>In Thendal Grove: Kill 8 |cRXP_ENEMY_Ursera Scavenger|r (Foul Matriarch)
     .complete -92470,1
     .complete -92470,2
     .mob Urs'anah
@@ -457,8 +457,8 @@ step
     .maxlevel 13
 step
     .goto 2521,49.02,53.82
-    >>Kill 6 |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
-    >>Go to |cRXP_PICK_Living Lightning|r and do what the quest asks, 4 times (Havoc in the Highlands)
+    >>In the ruins of Falaath Village: Kill 6 |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
+    >>In the ruins of Falaath Village: Go to |cRXP_PICK_Living Lightning|r and do what the quest asks, 4 times (Havoc in the Highlands)
     *Havoc in the Highlands has more parts after this
     +Done here
     .mob Al'Aketh Stormcaller
@@ -473,7 +473,7 @@ step
     .maxlevel 13
 step
     .goto 2521,50.39,56.96
-    >>Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
+    >>In the ruins of Falaath Village: Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
     .complete -92550,1
     .complete -92550,2
     .complete -92550,3

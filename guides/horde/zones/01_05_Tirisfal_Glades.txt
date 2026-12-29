@@ -127,7 +127,7 @@ step
     .maxlevel 8
 step
     .goto Tirisfal Glades,24.71,59.37
-    >>Go to |cRXP_PICK_Webbed Forsaken|r or |cRXP_PICK_Forsaken Adventurer|r and do what the quest asks, 6 times (A Light in the Darkness)
+    >>In Night's Web Hollow: Go to |cRXP_PICK_Webbed Forsaken|r or |cRXP_PICK_Forsaken Adventurer|r and do what the quest asks, 6 times (A Light in the Darkness)
     >>Kill 8 |cRXP_ENEMY_Night Web Spider|r (Night Web's Hollow)
     .complete -98389,1
     .complete -380,2
@@ -192,7 +192,7 @@ step
     .maxlevel 10
 step
     .goto Tirisfal Glades,37.62,67.49
-    >>Kill |cRXP_ENEMY_Meven Korgal|r. Loot |cRXP_LOOT_Scarlet Crusade Documents|r (The Red Messenger)
+    >>At the Crusader camp: Kill |cRXP_ENEMY_Meven Korgal|r. Loot |cRXP_LOOT_Scarlet Crusade Documents|r (The Red Messenger)
     .complete -382,1
     .mob Meven Korgal
     .isOnQuest 382
@@ -231,7 +231,7 @@ step
     .maxlevel 10
 step
     .goto Tirisfal Glades,38.23,56.79
-    >>Talk to |cRXP_FRIENDLY_Calvin Montague|r again (A Rogue's Deal)
+    >>In Deathknell: Talk to |cRXP_FRIENDLY_Calvin Montague|r again (A Rogue's Deal)
     .complete -590,1
     .target Calvin Montague
     .isOnQuest 590
@@ -348,7 +348,7 @@ step
     .maxlevel 11
 step
     .goto Tirisfal Glades,35.86,50.49
-    >>Open |cRXP_PICK_Tirisfal Pumpkin|r. Loot 10 |cRXP_LOOT_Tirisfal Pumpkin|r (Fields of Grief)
+    >>At the farm just north of Deathknell: Open |cRXP_PICK_Tirisfal Pumpkin|r. Loot 10 |cRXP_LOOT_Tirisfal Pumpkin|r (Fields of Grief)
     .complete -365,1
     .isOnQuest 365
     .maxlevel 12

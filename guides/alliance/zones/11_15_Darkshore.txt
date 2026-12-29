@@ -74,7 +74,7 @@ step
 step
     .goto Darkshore,47.24,48.68
     >>Locate the large, red crystal on Darkshore's eastern mountain range (The Red Crystal)
-    >>Go to |cRXP_PICK_Mysterious Red Crystal|r and do what the quest asks (The Red Crystal)
+    >>Along Darkshore's eastern mountain range: Go to |cRXP_PICK_Mysterious Red Crystal|r and do what the quest asks (The Red Crystal)
     .complete -4811,1
     .complete -4811,2
     .isOnQuest 4811
@@ -106,7 +106,7 @@ step
     .maxlevel 20
 step
     .goto Darkshore,36.37,50.92
-    >>Open |cRXP_PICK_Beached Sea Creature|r. Loot |cRXP_LOOT_Sea Creature Bones|r (Washed Ashore)
+    >>Just south of Auberdine: Open |cRXP_PICK_Beached Sea Creature|r. Loot |cRXP_LOOT_Sea Creature Bones|r (Washed Ashore)
     .complete -3524,1
     .isOnQuest 3524
     .maxlevel 18
@@ -136,7 +136,7 @@ step
     .maxlevel 20
 step
     .goto Darkshore,31.82,46.31
-    >>Open |cRXP_PICK_Skeletal Sea Turtle|r. Loot |cRXP_LOOT_Sea Turtle Remains|r (Washed Ashore)
+    >>In the waters west of Auberdine: Open |cRXP_PICK_Skeletal Sea Turtle|r. Loot |cRXP_LOOT_Sea Turtle Remains|r (Washed Ashore)
     .complete -4681,1
     .isOnQuest 4681
     .maxlevel 20
@@ -204,7 +204,7 @@ step
     .isQuestTurnedIn 4812
 step
     .goto Darkshore,50.84,25.63
-    >>Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r. You need |cRXP_LOOT_Empty Sampling Tube|r for this, which the quest gives you (The Cliffspring River)
+    >>At the first waterfall along the Cliffspring River: Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r. You need |cRXP_LOOT_Empty Sampling Tube|r for this, which the quest gives you (The Cliffspring River)
     .complete -4762,1
     .use 12350
     .isOnQuest 4762
@@ -446,13 +446,13 @@ step
     .maxlevel 23
 step
     .goto Darkshore,39.63,27.46
-    >>Open |cRXP_PICK_Mist Veil's Lockbox|r. Loot |cRXP_LOOT_Mist Veil's Lockbox|r (Deep Ocean, Vast Sea)
+    >>Aboard the wreckage of the ships: Open |cRXP_PICK_Mist Veil's Lockbox|r. Loot |cRXP_LOOT_Mist Veil's Lockbox|r (Deep Ocean, Vast Sea)
     .complete -982,2
     .isOnQuest 982
     .maxlevel 23
 step
     .goto Darkshore,38.24,28.80
-    >>Open |cRXP_PICK_Silver Dawning's Lockbox|r. Loot |cRXP_LOOT_Silver Dawning's Lockbox|r (Deep Ocean, Vast Sea)
+    >>Aboard the wreckage of the ships: Open |cRXP_PICK_Silver Dawning's Lockbox|r. Loot |cRXP_LOOT_Silver Dawning's Lockbox|r (Deep Ocean, Vast Sea)
     .complete -982,1
     .isOnQuest 982
     .maxlevel 23
@@ -497,7 +497,7 @@ step
     .maxlevel 23
 step
     .goto Darkshore,36.44,76.51
-    >>Kill |cRXP_ENEMY_Murkdeep|r (WANTED: Murkdeep!)
+    >>At the murloc huts south of Auberdine along the water: Kill |cRXP_ENEMY_Murkdeep|r (WANTED: Murkdeep!)
     .complete -4740,1
     .mob Murkdeep
     .isOnQuest 4740
@@ -545,7 +545,7 @@ step
     .maxlevel 24
 step
     .goto Darkshore,38.55,86.28
-    >>Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r. Loot |cRXP_LOOT_Peerless Eye|r (It's All Fun and Games Until...)
+    >>At the Master's Glaive: Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r. Loot |cRXP_LOOT_Peerless Eye|r (It's All Fun and Games Until...)
     .complete -98042,1
     .mob Twilight Thug
     .mob Twilight Disciple

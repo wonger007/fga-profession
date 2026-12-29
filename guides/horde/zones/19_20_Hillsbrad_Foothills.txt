@@ -51,7 +51,7 @@ step
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,79.79,39.65
-    >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
+    >>In Durnholde Keep: Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
     .complete -498,2
     .isOnQuest 498
     .maxlevel 28
@@ -74,7 +74,7 @@ step
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,75.33,41.50
-    >>Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
+    >>In Durnholde Keep: Go to |cRXP_PICK_Locked ball and chain|r and do what the quest asks (The Rescue)
     .complete -498,1
     .isOnQuest 498
     .maxlevel 28

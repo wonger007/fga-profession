@@ -81,7 +81,7 @@ step
     .maxlevel 13
 step
     .goto Elwynn Forest,62.20,55.74
-    >>Kill 8 |cRXP_ENEMY_Kobold Geomancer|r (Delicate Instruments)
+    >>In Jasperlode Mine: Kill 8 |cRXP_ENEMY_Kobold Geomancer|r (Delicate Instruments)
     .complete -91723,1
     .mob Kobold Geomancer
     .isOnQuest 91723
@@ -214,20 +214,20 @@ step
     .maxlevel 14
 step
     .goto Elwynn Forest,74.16,50.94
-    >>Kill 8 |cRXP_ENEMY_Defias Rogue Wizard|r (Delicate Instruments)
+    >>At Stone Cairn Lake: Kill 8 |cRXP_ENEMY_Defias Rogue Wizard|r (Delicate Instruments)
     .complete -91724,1
     .mob Defias Rogue Wizard
     .isOnQuest 91724
     .maxlevel 15
 step
     .goto Elwynn Forest,67.99,41.53
-    >>Open |cRXP_PICK_Stolen Enchanting Supplies|r. Loot 5 |cRXP_LOOT_Stolen Enchanting Supplies|r (Stolen Enchanting Supplies)
+    >>In the gnoll camps around Stone Cairn Lake: Open |cRXP_PICK_Stolen Enchanting Supplies|r. Loot 5 |cRXP_LOOT_Stolen Enchanting Supplies|r (Stolen Enchanting Supplies)
     .complete -91725,1
     .isOnQuest 91725
     .maxlevel 15
 step
     .goto Elwynn Forest,61.46,51.43
-    >>Open |cRXP_PICK_Mining Tools|r. Loot 4 |cRXP_LOOT_Mining Tools|r (Good Steel)
+    >>In Jasperlode Mine: Open |cRXP_PICK_Mining Tools|r. Loot 4 |cRXP_LOOT_Mining Tools|r (Good Steel)
     .complete -91732,1
     .isOnQuest 91732
     .maxlevel 12

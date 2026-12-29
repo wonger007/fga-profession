@@ -233,7 +233,7 @@ step
     .maxlevel 35
 step
     .goto Ashenvale,66.62,57.00
-    >>Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
+    >>In Night Run: Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
     .complete -1140,1
     .isOnQuest 1140
     .maxlevel 35
@@ -251,13 +251,13 @@ step
     .maxlevel 35
 step
     .goto Ashenvale,81.60,48.57
-    >>Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
+    >>In Satyrnaar: Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
     .complete -1140,2
     .isOnQuest 1140
     .maxlevel 35
 step
     .goto Ashenvale,81.13,49.08
-    >>Open |cRXP_PICK_Kurothel's Knapsack|r. Loot |cRXP_LOOT_Vine-Wrapped Scroll|r (Vengeful Trail)
+    >>West of Forest Song: Open |cRXP_PICK_Kurothel's Knapsack|r. Loot |cRXP_LOOT_Vine-Wrapped Scroll|r (Vengeful Trail)
     .complete -98417,1
     .isOnQuest 98417
     .maxlevel 35

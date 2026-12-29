@@ -115,7 +115,7 @@ step
     .maxlevel 32
 step
     .goto Ashenvale,49.80,71.10
-    >>Kill 12 |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
+    >>At Mystral Lake: Kill 12 |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
     >>Scout the gazebo on Mystral Lake that overlooks the nearby Alliance outpost. (Stonetalon Standstill)
     .complete -25,1
     .complete -25,2
@@ -154,9 +154,9 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,37.42,34.27
-    >>Kill 12 |cRXP_ENEMY_Thistlefur Avenger|r (Between a Rock and a Thistlefur)
+    >>In Thistlefur Village: Kill 12 |cRXP_ENEMY_Thistlefur Avenger|r (Between a Rock and a Thistlefur)
     >>Kill |cRXP_ENEMY_Thistlefur Totemic|r, |cRXP_ENEMY_Thistlefur Ursa|r or |cRXP_ENEMY_Thistlefur Shaman|r. Loot |cRXP_LOOT_Logging Rope|r (Warsong Supplies)
-    >>Kill 12 |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
+    >>In Thistlefur Village: Kill 12 |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
     .complete -216,1
     .complete -6571,4
     .complete -216,2

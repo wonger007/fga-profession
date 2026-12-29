@@ -35,7 +35,7 @@ step
     .target Commander Ashlam Valorfist
 step
     .goto Western Plaguelands,38.47,55.65
-    >>Kill 10 |cRXP_ENEMY_Slavering Ghoul|r (Clear the Way)
+    >>In Sorrow Hill: Kill 10 |cRXP_ENEMY_Slavering Ghoul|r (Clear the Way)
     >>Kill 10 |cRXP_ENEMY_Skeletal Flayer|r (Clear the Way)
     .complete 5092,2
     .complete 5092,1
@@ -49,25 +49,25 @@ step
     .target Commander Ashlam Valorfist
 step
     .goto Western Plaguelands,46.62,71.05
-    >>Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
     .complete 5097,4
     .use 12815
     .target Andorhal Tower Four
 step
     .goto Western Plaguelands,44.30,63.25
-    >>Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
     .complete 5097,3
     .use 12815
     .target Andorhal Tower Three
 step
     .goto Western Plaguelands,42.33,66.24
-    >>Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
     .complete 5097,2
     .use 12815
     .target Andorhal Tower Two
 step
     .goto Western Plaguelands,40.05,71.60
-    >>Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
     .complete 5097,1
     .use 12815
     .target Andorhal Tower One

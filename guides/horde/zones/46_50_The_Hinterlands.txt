@@ -79,12 +79,12 @@ step
     .target Elder Torntusk
 step
     .goto The Hinterlands,59.47,78.26
-    >>Kill |cRXP_ENEMY_Vile Priestess Hexx|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
+    >>Atop Jintha'alor: Kill |cRXP_ENEMY_Vile Priestess Hexx|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
     .complete 7861,1
     .mob Vile Priestess Hexx
 step
     .goto The Hinterlands,57.66,81.51
-    >>Kill 20 |cRXP_ENEMY_Vilebranch Aman'zasi Guard|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
+    >>Atop Jintha'alor: Kill 20 |cRXP_ENEMY_Vilebranch Aman'zasi Guard|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
     .complete 7861,2
     .mob Vilebranch Aman'zasi Guard
 step
@@ -114,7 +114,7 @@ step
     .isOnQuest 2937
 step
     .goto The Hinterlands,24.49,65.32
-    >>Kill |cRXP_ENEMY_Witch Doctor Ti'ik|r. Loot |cRXP_LOOT_Ti'ik's Head|r (Witch Doctor Ti'ik)
+    >>In a cave west of Hiri'watha: Kill |cRXP_ENEMY_Witch Doctor Ti'ik|r. Loot |cRXP_LOOT_Ti'ik's Head|r (Witch Doctor Ti'ik)
     .complete 98203,1
     .mob Witch Doctor Ti'ik
 step
@@ -125,7 +125,7 @@ step
     .isOnQuest 7843
 step
     .goto The Hinterlands,58.56,64.76
-    >>Open |cRXP_PICK_Pile of Skulls|r. Loot |cRXP_LOOT_Huntsman Malkhor's Skull|r (Separation Anxiety)
+    >>In Jintha'alor, near the top of the temple: Open |cRXP_PICK_Pile of Skulls|r. Loot |cRXP_LOOT_Huntsman Malkhor's Skull|r (Separation Anxiety)
     .complete 7849,1
 step
     .goto The Hinterlands,60.55,67.59
@@ -140,26 +140,26 @@ step
     .target Elder Torntusk
 step
     .goto The Hinterlands,62.11,75.35
-    >>Open |cRXP_PICK_Pile of Bones|r. Loot |cRXP_LOOT_Huntsman Malkhor's Bones|r (Separation Anxiety)
+    >>In Jintha'alor, near the top of the temple: Open |cRXP_PICK_Pile of Bones|r. Loot |cRXP_LOOT_Huntsman Malkhor's Bones|r (Separation Anxiety)
     >>Kill 20 |cRXP_ENEMY_Vilebranch Shadow Hunter|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7849,2
     .complete 7862,2
     .mob Vilebranch Shadow Hunter
 step
     .goto The Hinterlands,65.34,73.36
-    >>Open |cRXP_PICK_Vessel of Tainted Blood|r. Loot 10 |cRXP_LOOT_Vessel of Tainted Blood|r (Dark Vessels)
+    >>In Jintha'alor: Open |cRXP_PICK_Vessel of Tainted Blood|r. Loot 10 |cRXP_LOOT_Vessel of Tainted Blood|r (Dark Vessels)
     >>Kill 20 |cRXP_ENEMY_Vilebranch Berserker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7850,1
     .complete 7862,1
     .mob Vilebranch Berserker
 step
     .goto The Hinterlands,84.60,41.20
-    >>Kill |cRXP_ENEMY_Vilebranch Kidnapper|r. Loot |cRXP_LOOT_Lard's Lunch|r (Lard Lost His Lunch)
+    >>On the island: Kill |cRXP_ENEMY_Vilebranch Kidnapper|r. Loot |cRXP_LOOT_Lard's Lunch|r (Lard Lost His Lunch)
     .complete 7840,1
     .mob Vilebranch Kidnapper
 step
     .goto The Hinterlands,80.40,58.23
-    >>Kill |cRXP_ENEMY_Gammerita|r (elite, bring help). Loot |cRXP_LOOT_Katoom's Best Lure|r (Gammerita, Mon!)
+    >>On the coast: Kill |cRXP_ENEMY_Gammerita|r (elite, bring help). Loot |cRXP_LOOT_Katoom's Best Lure|r (Gammerita, Mon!)
     .complete 7816,1
     .mob Gammerita
 step

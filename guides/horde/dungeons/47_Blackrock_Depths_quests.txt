@@ -141,7 +141,7 @@ step
     .turnin 3481 >>Turn in Trinkets...
 step
     .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
+    >>At the quarry in Blackrock Mountain: Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
     .complete 3906,1
     .mob Overmaster Pyron
 step

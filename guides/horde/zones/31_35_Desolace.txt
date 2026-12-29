@@ -259,7 +259,7 @@ step
     .target Smeed Scrabblescrew
 step
     .goto Desolace,55.00,26.60
-    >>Kill |cRXP_ENEMY_Demon Spirit|r. Loot |cRXP_LOOT_Demon Box|r. You need |cRXP_LOOT_Demon Pick|r for this, which the quest gives you (Hand of Iruxos)
+    >>In Thunder Axe Fortress: Kill |cRXP_ENEMY_Demon Spirit|r. Loot |cRXP_LOOT_Demon Box|r. You need |cRXP_LOOT_Demon Pick|r for this, which the quest gives you (Hand of Iruxos)
     .complete -5381,1
     .use 14523
     .mob Demon Spirit
@@ -307,7 +307,7 @@ step
     .maxlevel 47
 step
     .goto Desolace,51.40,71.60
-    >>Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks, 6 times (Portals of the Legion)
+    >>At Mannoroc Coven: Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks, 6 times (Portals of the Legion)
     .complete -5581,1
     .use 14547
     .target Demon Portal Guardian

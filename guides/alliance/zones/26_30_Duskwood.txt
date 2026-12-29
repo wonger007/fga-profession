@@ -217,7 +217,7 @@ step
     .isOnQuest 55
 step
     .goto Duskwood,23.71,34.07
-    >>Kill 20 |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
+    >>In the eastern Raven Hill mausoleum: Kill 20 |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
     .complete -58,1
     .mob Plague Spreader
     .isOnQuest 58

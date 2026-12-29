@@ -39,16 +39,16 @@ step
     .maxlevel 57
 step
     .goto 2548,27.82,43.37
-    >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
+    >>In the Twilight's Shroud: Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
     .complete -94748,1
     .target Rog'mar Scout
     .isOnQuest 94748
     .maxlevel 55
 step
     .goto 2548,27.54,43.70
-    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete -94745,2
     .complete -94745,3
     .complete -94745,1
@@ -87,7 +87,7 @@ step
     .maxlevel 57
 step
     .goto 2548,25.95,44.24
-    >>Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
     .complete -94768,1
     .mob Overlord Kilgar
     .isOnQuest 94768
@@ -178,7 +178,7 @@ step
     .maxlevel 56
 step
     .goto 2548,65.56,21.47
-    >>Kill |cRXP_ENEMY_Chub'chob|r (elite, bring help) (Bloodmaster's Ring)
+    >>In the Bloodmaster's Ring: Kill |cRXP_ENEMY_Chub'chob|r (elite, bring help) (Bloodmaster's Ring)
     .complete -95063,1
     .mob Chub'chob
     .isOnQuest 95063

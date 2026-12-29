@@ -100,8 +100,8 @@ step
     .accept 5202 >>Accept A Strange Red Key
 step
     .goto Felwood,37.68,52.69
-    >>Go to |cRXP_PICK_Brazier of Malice|r and do what the quest asks (Dousing the Flames of Protection)
-    >>Go to |cRXP_PICK_Brazier of Suffering|r and do what the quest asks (Dousing the Flames of Protection)
+    >>In Shadow Hold: Go to |cRXP_PICK_Brazier of Malice|r and do what the quest asks (Dousing the Flames of Protection)
+    >>In Shadow Hold: Go to |cRXP_PICK_Brazier of Suffering|r and do what the quest asks (Dousing the Flames of Protection)
     .complete 5165,2
     .complete 5165,3
     .use 12906
@@ -119,8 +119,8 @@ step
     .use 12566
 step
     .goto Felwood,36.27,56.30
-    >>Go to |cRXP_PICK_Brazier of Pain|r and do what the quest asks (Dousing the Flames of Protection)
-    >>Go to |cRXP_PICK_Brazier of Hatred|r and do what the quest asks (Dousing the Flames of Protection)
+    >>In Shadow Hold: Go to |cRXP_PICK_Brazier of Pain|r and do what the quest asks (Dousing the Flames of Protection)
+    >>In Shadow Hold: Go to |cRXP_PICK_Brazier of Hatred|r and do what the quest asks (Dousing the Flames of Protection)
     .complete 5165,1
     .complete 5165,4
     .use 12906
@@ -161,8 +161,8 @@ step
 step
     .goto Felwood,41.03,41.96
     >>Explore the craters in Shatter Scar Vale (Verifying the Corruption)
-    >>Kill 2 |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
-    >>Kill 2 |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
+    >>In Shatter Scar Vale: Kill 2 |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
+    >>In Shatter Scar Vale: Kill 2 |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
     .complete 5156,1
     .complete 5156,2
     .complete 5156,3

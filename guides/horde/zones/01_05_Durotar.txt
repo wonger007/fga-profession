@@ -265,7 +265,7 @@ step
     .maxlevel 11
 step
     .goto Durotar,46.92,49.58
-    >>Open |cRXP_PICK_Prickly Pear Fruit|r. Loot 8 |cRXP_LOOT_Prickly Pear Fruit|r (This Fruit Could Bite Back)
+    >>In the Razormane Grounds: Open |cRXP_PICK_Prickly Pear Fruit|r. Loot 8 |cRXP_LOOT_Prickly Pear Fruit|r (This Fruit Could Bite Back)
     .complete -96825,1
     .isOnQuest 96825
     .maxlevel 11
@@ -354,7 +354,7 @@ step
 step
     .goto Durotar,59.20,56.74
     >>Kill 8 |cRXP_ENEMY_Kul Tiras Marine|r (Vanquish the Betrayers)
-    >>Open |cRXP_PICK_Raider's Bow|r. Loot |cRXP_LOOT_Raider's Bow|r (For Honor)
+    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Bow|r. Loot |cRXP_LOOT_Raider's Bow|r (For Honor)
     .complete -784,2
     .complete -96822,1
     .mob Kul Tiras Marine
@@ -385,19 +385,19 @@ step
     .maxlevel 12
 step
     .goto Durotar,49.81,81.29
-    >>Go to |cRXP_PICK_Attack Plan: Valley of Trials|r and do what the quest asks (Thwarting Kolkar Aggression)
+    >>In Kolkar Crag: Go to |cRXP_PICK_Attack Plan: Valley of Trials|r and do what the quest asks (Thwarting Kolkar Aggression)
     .complete -786,1
     .isOnQuest 786
     .maxlevel 13
 step
     .goto Durotar,47.66,77.34
-    >>Go to |cRXP_PICK_Attack Plan: Sen'jin Village|r and do what the quest asks (Thwarting Kolkar Aggression)
+    >>In Kolkar Crag: Go to |cRXP_PICK_Attack Plan: Sen'jin Village|r and do what the quest asks (Thwarting Kolkar Aggression)
     .complete -786,2
     .isOnQuest 786
     .maxlevel 13
 step
     .goto Durotar,46.23,78.94
-    >>Go to |cRXP_PICK_Attack Plan: Orgrimmar|r and do what the quest asks (Thwarting Kolkar Aggression)
+    >>In Kolkar Crag: Go to |cRXP_PICK_Attack Plan: Orgrimmar|r and do what the quest asks (Thwarting Kolkar Aggression)
     .complete -786,3
     .isOnQuest 786
     .maxlevel 13
@@ -436,7 +436,7 @@ step
     .target Vel'rin Fang
 step
     .goto Durotar,57.37,56.43
-    >>Open |cRXP_PICK_Raider's Battleaxe|r. Loot |cRXP_LOOT_Raider's Battleaxe|r (For Honor)
+    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Battleaxe|r. Loot |cRXP_LOOT_Raider's Battleaxe|r (For Honor)
     >>Kill 10 |cRXP_ENEMY_Kul Tiras Sailor|r (Vanquish the Betrayers)
     >>Kill |cRXP_ENEMY_Kul Tiras Sailor|r or |cRXP_ENEMY_Kul Tiras Marine|r. Loot 8 |cRXP_LOOT_Canvas Scraps|r (Carry Your Weight)
     .complete -96822,2
@@ -448,7 +448,7 @@ step
     .maxlevel 12
 step
     .goto Durotar,56.54,53.00
-    >>Open |cRXP_PICK_Raider's Shield|r. Loot |cRXP_LOOT_Raider's Shield|r (For Honor)
+    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Shield|r. Loot |cRXP_LOOT_Raider's Shield|r (For Honor)
     .complete -96822,3
     .isOnQuest 96822
     .maxlevel 12
@@ -473,7 +473,7 @@ step
     .isQuestTurnedIn 830
 step
     .goto Durotar,62.17,42.54
-    >>Open |cRXP_PICK_Gnomish Toolbox|r. Loot 3 |cRXP_LOOT_Gnomish Tools|r (From The Wreckage....)
+    >>At the wreckage off the coast: Open |cRXP_PICK_Gnomish Toolbox|r. Loot 3 |cRXP_LOOT_Gnomish Tools|r (From The Wreckage....)
     .complete -825,1
     .isOnQuest 825
     .maxlevel 13

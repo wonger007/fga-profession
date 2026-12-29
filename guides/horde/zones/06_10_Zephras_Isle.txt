@@ -159,7 +159,7 @@ step
     .maxlevel 14
 step
     .goto 2521,46.60,80.70
-    >>Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
+    >>At the Windfield Orchard: Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
     +Make Yourself Useful: part 1 done
     .isOnQuest 92682
     .maxlevel 14
@@ -170,8 +170,8 @@ step
     .target Malfunctioning Cyclone Construct
 step
     .goto 2521,50.40,77.60
-    >>Open |cRXP_PICK_Flutterfly Dust|r. Loot 5 |cRXP_LOOT_Flutterfly Dust|r (Flutterfly Dust)
-    >>Kill |cRXP_ENEMY_Ornery Galestrider|r. Loot 7 |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (Ornery Ornery Galestriders)
+    >>In the Gustberry Lowlands: Open |cRXP_PICK_Flutterfly Dust|r. Loot 5 |cRXP_LOOT_Flutterfly Dust|r (Flutterfly Dust)
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Ornery Galestrider|r. Loot 7 |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (Ornery Ornery Galestriders)
     .complete -92683,1
     .complete -92684,1
     .mob Ornery Galestrider
@@ -179,7 +179,7 @@ step
     .maxlevel 14
 step
     .goto 2521,47.68,80.95
-    >>Kill 5 |cRXP_ENEMY_Hungry Bandit|r (Make Yourself Useful)
+    >>At the Windfield Orchard: Kill 5 |cRXP_ENEMY_Hungry Bandit|r (Make Yourself Useful)
     .complete -92682,1
     .complete -92682,2
     .mob Hungry Bandit
@@ -204,7 +204,7 @@ step
     .maxlevel 14
 step
     .goto 2521,47.89,74.95
-    >>Kill |cRXP_ENEMY_Bandit Highwayman|r. Loot 7 |cRXP_LOOT_Blood-Stained Bandit Mask|r (The Hills Have Eyes)
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Bandit Highwayman|r. Loot 7 |cRXP_LOOT_Blood-Stained Bandit Mask|r (The Hills Have Eyes)
     .complete -92685,1
     .mob Bandit Highwayman
     .isOnQuest 92685
@@ -289,7 +289,7 @@ step
     .maxlevel 16
 step
     .goto 2521,63.00,37.30
-    >>Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
+    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
     .complete -94487,1
     .mob Al'Aketh Stormchaser
     .mob Al'Aketh Footsoldier
@@ -297,27 +297,27 @@ step
     .maxlevel 16
 step
     .goto 2521,58.36,32.70
-    >>Open |cRXP_PICK_Abandoned Belongings|r. Loot 8 |cRXP_LOOT_Abandoned Belongings|r (Aid For The Refugees)
+    >>In the ruins of Ban'aethal: Open |cRXP_PICK_Abandoned Belongings|r. Loot 8 |cRXP_LOOT_Abandoned Belongings|r (Aid For The Refugees)
     .complete -94896,1
     .isOnQuest 94896
     .maxlevel 16
 step
     .goto 2521,57.95,32.19
-    >>Kill |cRXP_ENEMY_Wind Hollow|r. Loot 10 |cRXP_LOOT_Wind Hollow Essence|r (Unwelcome Spirits)
+    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Wind Hollow|r. Loot 10 |cRXP_LOOT_Wind Hollow Essence|r (Unwelcome Spirits)
     .complete -93736,1
     .mob Wind Hollow
     .isOnQuest 93736
     .maxlevel 14
 step
     .goto 2521,57.05,29.35
-    >>Kill |cRXP_ENEMY_Resaan Nimbuswalker|r. Loot |cRXP_LOOT_Resaan's Heirloom|r (The Fate of a Loved One)
+    >>In the Ruins of Ban'aethal: Kill |cRXP_ENEMY_Resaan Nimbuswalker|r. Loot |cRXP_LOOT_Resaan's Heirloom|r (The Fate of a Loved One)
     .complete -94897,1
     .mob Resaan Nimbuswalker
     .isOnQuest 94897
     .maxlevel 16
 step
     .goto 2521,57.08,39.59
-    >>Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
+    >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
     .complete -94486,1
     .mob Shadowgale Shriekling
     .isOnQuest 94486
@@ -442,7 +442,7 @@ step
     .maxlevel 16
 step
     .goto 2521,65.49,67.52
-    >>Kill |cRXP_ENEMY_Al'Aketh Pillager|r, |cRXP_ENEMY_Al'Aketh Preacher|r or |cRXP_ENEMY_Al'Aketh Brawler|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Pillager|r, |cRXP_ENEMY_Al'Aketh Preacher|r or |cRXP_ENEMY_Al'Aketh Brawler|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
     .complete -93740,1
     .mob Al'Aketh Pillager
     .mob Al'Aketh Preacher
@@ -451,8 +451,8 @@ step
     .maxlevel 16
 step
     .goto 2521,65.49,67.52
-    >>Kill 8 |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
-    >>Kill 4 |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
+    >>In the Gustberry Lowlands: Kill 8 |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
+    >>In the Gustberry Lowlands: Kill 4 |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
     .complete -92642,2
     .complete -92642,1
     .mob Al'Aketh Brawler
@@ -461,7 +461,7 @@ step
     .maxlevel 16
 step
     .goto 2521,65.75,66.93
-    >>Kill |cRXP_ENEMY_Al'Aketh Brawler|r, |cRXP_ENEMY_Al'Aketh Healer|r or |cRXP_ENEMY_Commander Belguilos|r (Breaking the Breaker)
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Brawler|r, |cRXP_ENEMY_Al'Aketh Healer|r or |cRXP_ENEMY_Commander Belguilos|r (Breaking the Breaker)
     .complete -92645,1
     .mob Al'Aketh Brawler
     .mob Al'Aketh Healer
@@ -520,7 +520,7 @@ step
     .maxlevel 16
 step
     .goto 2521,56.16,60.59
-    >>Do what the quest log asks here (The Turncoat)
+    >>At the house just inside the highlands northwest of Valanaar: Do what the quest log asks here (The Turncoat)
     .complete -92643,1
     .isOnQuest 92643
     .maxlevel 16
@@ -533,7 +533,7 @@ step
     .maxlevel 16
 step
     .goto 2521,56.29,59.20
-    >>Talk to |cRXP_FRIENDLY_Dead Cultist|r or do what the quest asks there (The Turncoat)
+    >>At the house just inside the highlands northwest of Valanaar: Talk to |cRXP_FRIENDLY_Dead Cultist|r or do what the quest asks there (The Turncoat)
     .complete -92643,2
     .target Dead Cultist
     .isOnQuest 92643
@@ -743,7 +743,7 @@ step
     .maxlevel 16
 step
     .goto 2521,64.96,34.95
-    >>Kill 7 |cRXP_ENEMY_Naaleos Leafwhisper|r, |cRXP_ENEMY_Telenos Leafwhisper|r or |cRXP_ENEMY_Nayeela Snarlfang|r (The Wounds of Betrayal)
+    >>In the Nightfang Den: Kill 7 |cRXP_ENEMY_Naaleos Leafwhisper|r, |cRXP_ENEMY_Telenos Leafwhisper|r or |cRXP_ENEMY_Nayeela Snarlfang|r (The Wounds of Betrayal)
     >>Go to |cRXP_PICK_Jorel Windsinger|r and do what the quest asks (The Wounds of Betrayal)
     .complete -94489,1
     .complete -94489,2
@@ -766,7 +766,7 @@ step
     .target Strange Hermit
 step
     .goto 2521,53.96,38.90
-    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r again (The Strange Hermit)
+    >>In the Shadowgale Forest: Talk to |cRXP_FRIENDLY_Strange Hermit|r again (The Strange Hermit)
     .complete 93159,1
     .target Strange Hermit
 step
@@ -783,13 +783,13 @@ step
     .maxlevel 18
 step
     .goto 2521,58.85,38.67
-    >>Open |cRXP_PICK_Zephyrseed Cone|r. Loot 8 |cRXP_LOOT_Zephyrseed|r (The Forest's Bounty)
+    >>In Shadowgale Forest: Open |cRXP_PICK_Zephyrseed Cone|r. Loot 8 |cRXP_LOOT_Zephyrseed|r (The Forest's Bounty)
     .complete -93160,1
     .isOnQuest 93160
     .maxlevel 18
 step
     .goto 2521,57.95,32.19
-    >>Kill 10 |cRXP_ENEMY_Wind Hollow|r (Free the Hollows)
+    >>In Shadowgale Forest: Kill 10 |cRXP_ENEMY_Wind Hollow|r (Free the Hollows)
     .complete -93172,1
     .mob Wind Hollow
     .isOnQuest 93172

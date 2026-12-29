@@ -106,7 +106,7 @@ step
     .target Sentinel Dalia Sunblade
 step
     .goto Darnassus,39.18,85.59
-    >>Go to |cRXP_PICK_Temple of the Moon Fountain|r and do what the quest asks (Sathrah's Sacrifice)
+    >>At the fountain inside the temple: Go to |cRXP_PICK_Temple of the Moon Fountain|r and do what the quest asks (Sathrah's Sacrifice)
     .complete -2520,1
     .use 8155
     .isOnQuest 2520

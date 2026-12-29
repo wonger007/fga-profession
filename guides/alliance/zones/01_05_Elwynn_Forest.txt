@@ -82,7 +82,7 @@ step
     .maxlevel 6
 step
     .goto Elwynn Forest,49.17,36.55
-    >>Kill |cRXP_ENEMY_Kobold Worker|r, |cRXP_ENEMY_Kobold Vermin|r or |cRXP_ENEMY_Kobold Laborer|r. Loot 8 |cRXP_LOOT_Stolen Book|r (Rascally Rodents)
+    >>In Northshire Valley: Kill |cRXP_ENEMY_Kobold Worker|r, |cRXP_ENEMY_Kobold Vermin|r or |cRXP_ENEMY_Kobold Laborer|r. Loot 8 |cRXP_LOOT_Stolen Book|r (Rascally Rodents)
     >>Kill 10 |cRXP_ENEMY_Kobold Vermin|r (Kobold Camp Cleanup)
     .complete -91743,1
     .complete -7,1
@@ -352,7 +352,7 @@ step
     .maxlevel 12
 step
     .goto Elwynn Forest,48.56,63.77
-    >>Open |cRXP_PICK_Fishing Trap|r. Loot |cRXP_LOOT_Half-Eaten Fish|r (A Net Disaster)
+    >>In Crystal Lake: Open |cRXP_PICK_Fishing Trap|r. Loot |cRXP_LOOT_Half-Eaten Fish|r (A Net Disaster)
     .complete -99127,1
     .isOnQuest 99127
     .maxlevel 12
@@ -370,9 +370,9 @@ step
     .maxlevel 12
 step
     .goto Elwynn Forest,53.97,66.36
-    >>Kill 7 |cRXP_ENEMY_Murloc|r (Slimy Menace)
-    >>Kill 4 |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
-    >>Open |cRXP_PICK_Junk Pile|r. Loot 6 |cRXP_LOOT_Shiny Junk|r (Bottles and Baubles)
+    >>At Crystal Lake: Kill 7 |cRXP_ENEMY_Murloc|r (Slimy Menace)
+    >>At Crystal Lake: Kill 4 |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
+    >>In the nearby Murloc camp: Open |cRXP_PICK_Junk Pile|r. Loot 6 |cRXP_LOOT_Shiny Junk|r (Bottles and Baubles)
     .complete -99128,1
     .complete -99128,2
     .complete -99143,1

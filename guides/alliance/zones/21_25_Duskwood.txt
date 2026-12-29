@@ -175,7 +175,7 @@ step
     .goto Duskwood,22.39,43.04
     >>Kill 15 |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
     >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot 10 |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
-    >>Kill |cRXP_ENEMY_Skeletal Horror|r, |cRXP_ENEMY_Skeletal Fiend|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Grant's Mace|r (Grant's Shield)
+    >>In Raven Hill Cemetery: Kill |cRXP_ENEMY_Skeletal Horror|r, |cRXP_ENEMY_Skeletal Fiend|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Grant's Mace|r (Grant's Shield)
     .complete -57,1
     .complete -101,3
     .complete -79362,1
@@ -204,8 +204,8 @@ step
     .maxlevel 34
 step
     .goto Duskwood,21.81,71.94
-    >>Kill 7 |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
-    >>Kill 7 |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
+    >>In Addle's Stead: Kill 7 |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
+    >>In Addle's Stead: Kill 7 |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
     .complete -79363,1
     .complete -79363,2
     .mob Defias Night Blade

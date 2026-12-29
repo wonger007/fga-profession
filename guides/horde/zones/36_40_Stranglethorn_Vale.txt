@@ -382,7 +382,7 @@ step
     .maxlevel 51
 step
     .goto Stranglethorn Vale,29.85,71.00
-    >>Go to |cRXP_PICK_Bloodsail Trunk|r and do what the quest asks (Get the Goods)
+    >>Outside of Booty Bay: Go to |cRXP_PICK_Bloodsail Trunk|r and do what the quest asks (Get the Goods)
     .complete -95322,1
     .isOnQuest 95322
     .maxlevel 50

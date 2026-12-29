@@ -63,7 +63,7 @@ step
     .maxlevel 30
 step
     .goto Silverpine Forest,58.66,71.29
-    >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Tortured Soul|r (The Tortured Soul)
+    >>In Beren's Peril: Kill |cRXP_ENEMY_Ravenclaw Guardian|r or |cRXP_ENEMY_Ravenclaw Drudger|r. Loot |cRXP_LOOT_Tortured Soul|r (The Tortured Soul)
     .complete -95883,1
     .mob Ravenclaw Guardian
     .mob Ravenclaw Drudger
@@ -81,8 +81,8 @@ step
     .maxlevel 30
 step
     .goto Silverpine Forest,58.12,69.77
-    >>Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
-    >>Go to |cRXP_PICK_Tortured Soul|r and do what the quest asks (The Offering of Blood)
+    >>In Beren's Peril: Go to |cRXP_PICK_Offering Stone|r and do what the quest asks (The Offering of Blood)
+    >>In Beren's Peril: Go to |cRXP_PICK_Tortured Soul|r and do what the quest asks (The Offering of Blood)
     .complete -95885,1
     .complete -95885,2
     .use 210713

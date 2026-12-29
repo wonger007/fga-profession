@@ -498,7 +498,7 @@ step
     .isQuestTurnedIn 96930
 step
     .goto 2482,40.83,80.24
-    >>Go to |cRXP_PICK_Bone Pile|r and do what the quest asks (A Fitting End)
+    >>Near the slime pools: Go to |cRXP_PICK_Bone Pile|r and do what the quest asks (A Fitting End)
     .complete 96435,1
     .use 273296
 step

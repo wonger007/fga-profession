@@ -105,13 +105,13 @@ step
     .maxlevel 25
 step
     .goto Stonetalon Mountains,59.63,91.49
-    >>Open |cRXP_PICK_Resonite Crystal|r. Loot 10 |cRXP_LOOT_Resonite Crystal|r (Boulderslide Ravine)
+    >>Deep in the cave at Boulderslide Ravine: Open |cRXP_PICK_Resonite Crystal|r. Loot 10 |cRXP_LOOT_Resonite Crystal|r (Boulderslide Ravine)
     +Boulderslide Ravine: part 1 done
     .isOnQuest 6421
     .maxlevel 24
 step
     .goto Stonetalon Mountains,58.22,89.51
-    >>Investigate Cave in Boulderslide Ravine (Boulderslide Ravine)
+    >>Deep in the cave at Boulderslide Ravine: Investigate Cave in Boulderslide Ravine (Boulderslide Ravine)
     .complete -6421,1
     .complete -6421,2
     .isOnQuest 6421

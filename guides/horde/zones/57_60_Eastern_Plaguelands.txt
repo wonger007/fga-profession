@@ -247,7 +247,7 @@ step
     .isQuestTurnedIn 6042
 step
     .goto Eastern Plaguelands,26.08,59.03
-    >>Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
+    >>To the north of Marris Stead: Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
     .complete 6135,1
     .mob Duskwing
     .isOnQuest 6135
@@ -363,7 +363,7 @@ step
     .isQuestTurnedIn 6146
 step
     .goto Eastern Plaguelands,33.62,78.46
-    >>Go to |cRXP_PICK_Joseph Redpath|r and do what the quest asks (The Battle of Darrowshire)
+    >>At the Darrowshire town square: Go to |cRXP_PICK_Joseph Redpath|r and do what the quest asks (The Battle of Darrowshire)
     .complete 5721,1
     .use 15209
     .target Joseph Redpath

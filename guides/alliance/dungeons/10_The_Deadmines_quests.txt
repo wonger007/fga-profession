@@ -35,7 +35,7 @@ step
     .use 254545
 step
     .goto Westfall,34.67,18.42
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
+    >>Along the shoreline of Westfall: Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
     >>|cRXP_WARN_Optional|r: |cRXP_LOOT_Captain Sander's Treasure Map|r may drop here. Its quest, Captain Sander's Hidden Treasure, is not needed for The Deadmines
     .complete 92744,1
     .mob Murloc Netter
@@ -55,12 +55,12 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,30.26,47.55
-    >>Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
+    >>In the Gold Coast Quarry: Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
     .complete 92745,2
     .mob Riverpaw Miner
 step
     .goto Westfall,45.32,20.46
-    >>Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
+    >>In the Jangolode Mine: Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
     .complete 92745,1
     .mob Kobold Digger
 step
@@ -71,7 +71,7 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,43.42,68.19
-    >>Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
+    >>In Moonbrook: Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
     .complete 92747,1
 step
     .goto Westfall,52.48,52.97

@@ -104,7 +104,7 @@ step
     .complete 84395,1
 step
     .goto Tirisfal Glades,83.06,71.60
-    >>Kill |cRXP_ENEMY_Alexi Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Alexi Barov|r (The Last Barov)
+    >>At the Bulwark: Kill |cRXP_ENEMY_Alexi Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Alexi Barov|r (The Last Barov)
     .complete 5344,1
     .mob Alexi Barov
     .isOnQuest 5344
