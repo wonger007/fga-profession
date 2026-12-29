@@ -290,7 +290,7 @@ step
     .maxlevel 17
 step
     .goto Dun Morogh,50.44,49.09
-    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r in Kharanos
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r at Steelgrill's Depot
     .accept 96408 >>Accept A Visitor to Dun Morogh
     .target Beldin Steelgrill
 step

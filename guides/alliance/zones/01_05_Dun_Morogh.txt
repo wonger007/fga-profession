@@ -231,7 +231,7 @@ step
     .maxlevel 11
 step
     .goto Dun Morogh,50.44,49.09
-    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r in Kharanos
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r at Steelgrill's Depot
     .turnin 400 >>Turn in Tools for Steelgrill
     .target Beldin Steelgrill
 step
@@ -257,7 +257,7 @@ step
     .maxlevel 12
 step
     .goto Dun Morogh,50.08,49.42
-    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r in Kharanos
+    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r at Steelgrill's Depot
     .accept 5541 >>Accept Ammo for Rumbleshot (level 5)
     .target Loslor Rudge
     .maxlevel 11

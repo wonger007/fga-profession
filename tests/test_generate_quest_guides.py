@@ -1058,6 +1058,21 @@ class Givers(unittest.TestCase):
         self.assertEqual("", self.stands("Someone", "Westfall", 40, 20))
         self.assertEqual("", self.stands("Someone", "Durotar", 1, 1))
 
+    def test_a_spot_far_from_the_town_or_in_a_building_is_only_that_persons(self):
+        towns = {"Somewhere": {"in Town": ((10, 10), (11, 10), (40, 40)), "in the Hall": ((20, 10), (21, 10))}}
+        with unittest.mock.patch.object(quest_givers, "TOWNS", towns), unittest.mock.patch.object(quest_givers, "BUILDINGS", {"in the Hall"}):
+            for x, y, said in ((10, 11.5, "in Town"), (40, 40, "in Town"), (40, 41.5, ""), (20, 10, "in the Hall"), (20, 11.5, "")):
+                self.assertEqual(said, self.stands("Someone", "Somewhere", x, y), (x, y))
+
+    def test_neighbours_are_not_put_in_the_next_place(self):
+        guides = self.guides()
+        for who, where in (
+            ("Beldin Steelgrill", "at Steelgrill's Depot"), ("Loslor Rudge", "at Steelgrill's Depot"), ("Galgar", "in the Valley of Trials"),
+            ("Bainham", "in Ratchet, in or next to the inn"), ("Greta Mosshoof", "in the Emerald Sanctuary"),
+        ):
+            self.assertEqual({where}, set(re.findall(rf">>Talk to \|cRXP_FRIENDLY_{who}\|r ?(.*)", guides)), who)
+        self.assertNotRegex(guides, r"FRIENDLY_Gregory\|r in the Emerald")
+
     def test_a_building_only_counts_where_it_is(self):
         self.assertEqual("in Sentinel Hill, in the inn", self.stands("Alba Fairmoon", "Westfall", 56.4, 47.5))
         self.assertEqual("", self.stands("Alba Fairmoon", "Westfall", 38.68, 83.7))  # at the Deadmines later on

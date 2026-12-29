@@ -251,7 +251,7 @@ step
     .maxlevel 11
 step
     .goto Dun Morogh,50.44,49.09
-    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r in Kharanos
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r at Steelgrill's Depot
     .turnin 400 >>Turn in Tools for Steelgrill
     .target Beldin Steelgrill
 step
@@ -277,7 +277,7 @@ step
     .maxlevel 12
 step
     .goto Dun Morogh,50.08,49.42
-    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r in Kharanos
+    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r at Steelgrill's Depot
     .accept 5541 >>Accept Ammo for Rumbleshot (level 5)
     .target Loslor Rudge
     .maxlevel 11
@@ -1395,12 +1395,12 @@ step
     .isQuestTurnedIn 3521
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .turnin -920 >>Turn in Tenaron's Summons
     .target Tenaron Stormgrip
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .accept 921 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
     .isQuestTurnedIn 920
@@ -1419,12 +1419,12 @@ step
     .target Iverron
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .turnin -921,1 >>Turn in Crown of the Earth
     .target Tenaron Stormgrip
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .accept 928 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
     .isQuestTurnedIn 921
@@ -3065,7 +3065,7 @@ step
     .maxlevel 17
 step
     .goto Dun Morogh,50.44,49.09
-    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r in Kharanos
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r at Steelgrill's Depot
     .accept 96408 >>Accept A Visitor to Dun Morogh
     .target Beldin Steelgrill
 step
@@ -10413,7 +10413,7 @@ step
     .xp 17
 step
     .goto The Barrens,61.88,39.44
-    >>Talk to |cRXP_FRIENDLY_Bainham|r in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Bainham|r in Ratchet, in or next to the inn
     .accept 97005 >>Accept Chol'aruk the Ravener
     .target Bainham
     .maxlevel 27
@@ -10513,7 +10513,7 @@ step
     .goto The Barrens,61.88,39.44
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Bainham|r in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Bainham|r in Ratchet, in or next to the inn
     .turnin -97005,1 >>Turn in Chol'aruk the Ravener
     .target Bainham
 step

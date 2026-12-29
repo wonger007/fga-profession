@@ -13,7 +13,7 @@ step
     .xp 17
 step
     .goto The Barrens,61.88,39.44
-    >>Talk to |cRXP_FRIENDLY_Bainham|r in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Bainham|r in Ratchet, in or next to the inn
     .accept 97005 >>Accept Chol'aruk the Ravener
     .target Bainham
     .maxlevel 27
@@ -105,7 +105,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,61.88,39.44
-    >>Talk to |cRXP_FRIENDLY_Bainham|r in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Bainham|r in Ratchet, in or next to the inn
     .turnin -97005,1 >>Turn in Chol'aruk the Ravener
     .target Bainham
 step

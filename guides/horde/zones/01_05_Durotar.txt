@@ -58,7 +58,7 @@ step
     .maxlevel 7
 step
     .goto Durotar,42.73,67.23
-    >>Talk to |cRXP_FRIENDLY_Galgar|r in the Den
+    >>Talk to |cRXP_FRIENDLY_Galgar|r in the Valley of Trials
     .accept 4402 >>Accept Galgar's Cactus Apple Surprise
     .target Galgar
     .isQuestTurnedIn 788
@@ -95,7 +95,7 @@ step
     .target Gornek
 step
     .goto Durotar,42.73,67.23
-    >>Talk to |cRXP_FRIENDLY_Galgar|r in the Den
+    >>Talk to |cRXP_FRIENDLY_Galgar|r in the Valley of Trials
     .turnin -4402,1 >>Turn in Galgar's Cactus Apple Surprise
     .target Galgar
 step << Warlock

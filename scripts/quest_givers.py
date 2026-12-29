@@ -2,6 +2,7 @@
 
 TOWNS holds spots (in percent of the zone's map) of people whom a quest's own text puts in that place ("Deputy Rainer in
 Goldshire"), and of its flight point. Whoever stands close to one of them is in the same place; anyone else gets none.
+A spot far from the others of its place, or in a building, only counts for the person on it.
 INSIDE holds what a quest's text or a public guide says about a building, and the floor where one says it. Nobody's floor
 is guessed: the data has no heights.
 """
@@ -9,7 +10,9 @@ is guessed: the data has no heights.
 import math
 
 NEAR = 60  # yards from someone known to be in the town
-ALONE = 15  # where only one spot is known, it is that person's own
+ALONE = 15  # where the spot is that person's own
+TOGETHER = 175  # yards between spots of one town
+BUILDINGS = {"at Aldrassil", "in Anvilmar", "in Menethil Keep", "in the Den"}  # with others standing around them
 IN_INN, BY_INN = 12, 27  # yards from the innkeeper
 
 TOWNS = {
@@ -63,22 +66,22 @@ TOWNS = {
         "in Magram Village": ((70.47, 70.42),),
         "at Nijel's Point": ((66.74, 10.87), (63.83, 10.67), (66.52, 7.91), (66.44, 11.82), (68.5, 8.88), (64.66, 10.54),),
         "at Scrabblescrew's Camp": ((60.86, 61.86),),
-        "in Shadowprey Village": ((22.45, 73.12), (22.64, 71.97), (25.82, 68.21), (25.32, 67.05), (23.22, 70.33), (21.6, 74.13),),
+        "in Shadowprey Village": ((24.09, 68.21), (22.45, 73.12), (22.64, 71.97), (25.82, 68.21), (25.32, 67.05), (23.22, 70.33), (21.6, 74.13),),
     },
     "Dun Morogh": {
         "in Anvilmar": ((28.79, 66.18), (28.55, 67.64),),
         "in Brewnall Village": ((30.19, 45.53), (31.53, 44.65),),
         "in Coldridge Valley": ((29.18, 67.45), (28.37, 67.51), (28.83, 67.24), (28.83, 68.33),),
         "at Gol'Bolar Quarry": ((69.16, 54.8),),
-        "in Kharanos": ((46.83, 52.36), (47.67, 52.31), (45.81, 53.04), (47.34, 52.19), (47.18, 52.61), (45.89, 49.39), (50.01, 50.31), (46.73, 53.83), (45.34, 51.94),),
+        "in Kharanos": ((46.83, 52.36), (47.67, 52.31), (45.81, 53.04), (47.34, 52.19), (47.18, 52.61), (45.89, 49.39), (46.73, 53.83), (45.34, 51.94),),
         "at the Misty Pine Refuge": ((57.73, 44.88),),
-        "at Steelgrill's Depot": ((49.43, 48.41),),
+        "at Steelgrill's Depot": ((49.43, 48.41), (50.08, 49.42)),
     },
     "Durotar": {
         "in Razor Hill": ((53.95, 42.59), (54.26, 42.93), (52.24, 43.15), (51.11, 42.45), (51.85, 43.49), (49.88, 40.39), (52.18, 40.8), (51.51, 41.64), (51.81, 40.88), (54.17, 41.93),),
         "in Sen'jin Village": ((56.69, 73.74), (55.95, 74.72), (55.96, 73.93), (55.28, 75.49), (56.31, 74.33),),
         "in the Den": ((42.06, 68.33), (40.47, 68.0),),
-        "in the Valley of Trials": ((41.28, 68.0), (42.4, 69.17), (42.89, 69.44), (44.63, 68.65),),
+        "in the Valley of Trials": ((42.06, 68.33), (41.28, 68.0), (42.4, 69.17), (42.89, 69.44), (44.63, 68.65),),
     },
     "Duskwood": {
         "at Sven's Camp": ((7.71, 33.2),),
@@ -105,7 +108,7 @@ TOWNS = {
     },
     "Felwood": {
         "at Bloodvenom Post": ((34.73, 52.79), (34.21, 52.34), (34.44, 53.96),),
-        "in the Emerald Sanctuary": ((51.21, 82.11), (45.06, 52.08),),
+        "in the Emerald Sanctuary": ((51.21, 82.11), (50.89, 81.62),),
         "in Talonbranch Glade": ((62.49, 24.24),),
         "at Timbermaw Hold": ((65.18, 2.68), (65.69, 2.81),),
     },
@@ -183,7 +186,7 @@ TOWNS = {
     },
     "Stranglethorn Vale": {
         "in Booty Bay": ((27.12, 77.21), (28.36, 76.35), (27.23, 76.87), (27.6, 77.48), (28.52, 75.86), (27.69, 76.66), (28.29, 77.59), (26.76, 76.38), (28.87, 75.42), (26.35, 73.56), (28.1, 76.22),),
-        "at Grom'gol Base Camp": ((32.54, 29.35), (32.27, 27.71),),
+        "at Grom'gol Base Camp": ((31.49, 29.75), (32.54, 29.35), (32.27, 27.71),),
         "at the Rebel Camp": ((38.04, 3.01), (37.83, 3.56),),
         "on Yojamba Isle": ((15.04, 15.13), (15.26, 15.5),),
     },
@@ -207,16 +210,16 @@ TOWNS = {
         "in the Oracle Glade": ((38.32, 34.36), (36.71, 34.16),),
     },
     "The Barrens": {
-        "at Camp Taurajo": ((44.86, 59.14), (44.62, 59.27), (45.1, 57.68), (44.45, 59.15),),
+        "at Camp Taurajo": ((45.58, 59.04), (44.86, 59.14), (44.62, 59.27), (45.1, 57.68), (44.45, 59.15),),
         "at Far Watch Post": ((61.38, 21.12),),
         "on Fray Island": ((68.62, 49.16),),
         "at Northwatch Hold": ((63.34, 58.75),),
-        "in Ratchet": ((62.68, 36.23), (62.37, 37.62), (63.35, 38.45), (62.63, 35.5), (62.26, 38.39), (63.07, 36.32), (63.09, 37.61), (62.98, 37.22), (62.45, 38.73),),
+        "in Ratchet": ((62.05, 39.41), (62.68, 36.23), (62.37, 37.62), (63.35, 38.45), (62.63, 35.5), (62.26, 38.39), (63.07, 36.32), (63.09, 37.61), (62.98, 37.22), (62.45, 38.73),),
         "at the Crossroads": ((52.26, 31.93), (51.62, 30.9), (51.07, 29.63), (51.5, 30.34), (52.23, 31.01), (51.93, 30.32), (51.95, 31.58), (52.2, 31.7), (52.62, 29.84),),
         "on the Merchant Coast": ((65.04, 34.91),),
     },
     "The Hinterlands": {
-        "in Aerie Peak": ((14.83, 44.57), (11.81, 46.76), (11.07, 46.15),),
+        "in Aerie Peak": ((14.15, 41.57), (14.83, 44.57), (11.81, 46.76), (11.07, 46.15),),
         "in Revantusk Village": ((79.16, 79.53), (78.8, 78.25), (78.2, 81.18), (80.33, 81.54), (77.23, 80.13), (81.7, 81.76),),
     },
     "Thousand Needles": {
@@ -351,11 +354,13 @@ def apart(a, b) -> float:
 
 def town(zone: str, x: float, y: float, xy) -> str:
     """The town someone stands in ("in Sentinel Hill"), or "". xy(x, y) gives (continent, yards, yards)."""
-    here = xy(x, y)
-    found = [
-        (far, place) for place, spots in TOWNS.get(zone, {}).items() for spot in spots
-        if (far := apart(here, xy(*spot))) <= (NEAR if len(spots) > 1 else ALONE)
-    ]
+    here, found = xy(x, y), []
+    for place, percents in TOWNS.get(zone, {}).items():
+        spots = [xy(*spot) for spot in percents]
+        for spot in spots:
+            shared = place not in BUILDINGS and any(0 < apart(spot, other) <= TOGETHER for other in spots)
+            if (far := apart(here, spot)) <= (NEAR if shared else ALONE):
+                found.append((far, place))
     return min(found)[1] if found else ""
 
 

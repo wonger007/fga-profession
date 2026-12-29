@@ -203,12 +203,12 @@ step
     .isQuestTurnedIn 3521
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .turnin -920 >>Turn in Tenaron's Summons
     .target Tenaron Stormgrip
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .accept 921 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
     .isQuestTurnedIn 920
@@ -227,12 +227,12 @@ step
     .target Iverron
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .turnin -921,1 >>Turn in Crown of the Earth
     .target Tenaron Stormgrip
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r in Shadowglen, at the top of Aldrassil
     .accept 928 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
     .isQuestTurnedIn 921

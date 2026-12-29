@@ -3499,7 +3499,7 @@ step << Paladin
     .goto Felwood,44.66,51.95
     >>Next stop: |cRXP_PICK_Felwood|r
     >>Nearest flight point: |cRXP_PICK_Talonbranch Glade, Felwood|r
-    >>Talk to |cRXP_FRIENDLY_Gregory|r in the Emerald Sanctuary
+    >>Talk to |cRXP_FRIENDLY_Gregory|r
     .accept 81790 >>Accept Materials of Significance (level 45) << Paladin
     .target Gregory
 step << Paladin
@@ -3751,7 +3751,7 @@ step << Paladin
     .mob Infernal Bodyguard
 step << Paladin
     .goto Felwood,44.66,51.95
-    >>Talk to |cRXP_FRIENDLY_Gregory|r in the Emerald Sanctuary
+    >>Talk to |cRXP_FRIENDLY_Gregory|r
     .turnin 81790 >>Turn in Materials of Significance << Paladin
     .target Gregory
 step
