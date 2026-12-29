@@ -46,7 +46,7 @@ step
     .maxlevel 27
 step
     .goto Ashenvale,11.18,29.25
-    >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot |cRXP_LOOT_Wrathtail Head|r (The Zoram Strand)
+    >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot 20 |cRXP_LOOT_Wrathtail Head|r (The Zoram Strand)
     .complete -1008,1
     .mob Wrathtail Razortail
     .mob Wrathtail Sea Witch
@@ -93,7 +93,7 @@ step
     *On Guard in Stonetalon: keep it, you turn it in when you go to Kaela Shadowspear in Stonetalon Mountains
 step
     .goto Stonetalon Mountains,53.03,39.69
-    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
+    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot 12 |cRXP_LOOT_Pridewing Venom Sac|r (Pridewings of Stonetalon)
     .complete -1134,1
     .mob Pridewing Skyhunter
     .mob Pridewing Wyvern
@@ -171,7 +171,7 @@ step
     .target Talen
 step
     .goto Ashenvale,31.86,22.94
-    >>Open |cRXP_PICK_Plant Bundle|r. Loot |cRXP_LOOT_Bathran's Hair|r (Bathran's Hair)
+    >>Open |cRXP_PICK_Plant Bundle|r. Loot 5 |cRXP_LOOT_Bathran's Hair|r (Bathran's Hair)
     .complete -1010,1
     .isOnQuest 1010
     .maxlevel 26
@@ -224,7 +224,7 @@ step
     .maxlevel 30
 step
     .goto Ashenvale,33.33,67.98
-    >>Open |cRXP_PICK_Stardust Covered Bush|r. Loot |cRXP_LOOT_Handful of Stardust|r (The Ruins of Stardust)
+    >>Open |cRXP_PICK_Stardust Covered Bush|r. Loot 5 |cRXP_LOOT_Handful of Stardust|r (The Ruins of Stardust)
     .complete -1034,1
     .isOnQuest 1034
     .maxlevel 30

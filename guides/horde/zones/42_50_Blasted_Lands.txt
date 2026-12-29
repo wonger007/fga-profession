@@ -38,8 +38,10 @@ step
     .target Bloodmage Drazial
 step
     .goto Blasted Lands,46.80,19.40
-    >>Kill |cRXP_ENEMY_Black Slayer|r. Loot |cRXP_LOOT_Vulture Gizzard|r (The Decisive Striker, The Basilisk's Bite, Vulture's Vigor)
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (Snickerfang Jowls, A Boar's Vitality)
+    >>Kill |cRXP_ENEMY_Black Slayer|r. Loot 2 |cRXP_LOOT_Vulture Gizzard|r (The Decisive Striker, The Basilisk's Bite, for each)
+    >>Kill |cRXP_ENEMY_Black Slayer|r. Loot 10 |cRXP_LOOT_Vulture Gizzard|r (Vulture's Vigor)
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (Snickerfang Jowls)
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot 2 |cRXP_LOOT_Scorpok Pincer|r (A Boar's Vitality)
     .complete 2585,2
     .complete 2601,2
     .complete 2603,1
@@ -49,8 +51,9 @@ step
     .mob Scorpok Stinger
 step
     .goto Blasted Lands,46.60,20.60
-    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot |cRXP_LOOT_Scorpok Pincer|r (The Decisive Striker)
-    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (A Boar's Vitality, The Basilisk's Bite)
+    >>Kill |cRXP_ENEMY_Scorpok Stinger|r. Loot 3 |cRXP_LOOT_Scorpok Pincer|r (The Decisive Striker)
+    >>Kill |cRXP_ENEMY_Deatheye|r. Loot |cRXP_LOOT_Basilisk Brain|r (A Boar's Vitality)
+    >>Kill |cRXP_ENEMY_Deatheye|r. Loot 10 |cRXP_LOOT_Basilisk Brain|r (The Basilisk's Bite)
     .complete 2585,1
     .complete 2583,3
     .complete 2601,1
@@ -58,8 +61,11 @@ step
     .mob Deatheye
 step
     .goto Blasted Lands,50.22,36.86
-    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls, Vulture's Vigor)
-    >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls, A Boar's Vitality, The Decisive Striker)
+    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot 3 |cRXP_LOOT_Snickerfang Jowl|r (Snickerfang Jowls)
+    >>Kill |cRXP_ENEMY_Snickerfang Hyena|r or |cRXP_ENEMY_Ravage|r. Loot 2 |cRXP_LOOT_Snickerfang Jowl|r (Vulture's Vigor)
+    >>Kill |cRXP_ENEMY_Helboar|r. Loot 2 |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls)
+    >>Kill |cRXP_ENEMY_Helboar|r. Loot 3 |cRXP_LOOT_Blasted Boar Lung|r (A Boar's Vitality)
+    >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (The Decisive Striker)
     .complete 2581,1
     .complete 2603,2
     .complete 2581,2

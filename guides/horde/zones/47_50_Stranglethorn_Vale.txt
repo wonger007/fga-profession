@@ -37,6 +37,7 @@ step
     .turnin 8553 >>Turn in The Captain's Cutlass
     .accept 8554 >>Accept Facing Negolash
     .target Sprogger
+    *Facing Negolash: you also need 10 Barbecued Buzzard Wing and 5 Junglevine Wine
 step
     .goto Stranglethorn Vale,27.14,77.45
     >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r

@@ -29,7 +29,7 @@ step
     .isQuestTurnedIn 4496
 step
     .goto Un'Goro Crater,59.91,30.32
-    >>Kill |cRXP_ENEMY_Tar Creeper|r or |cRXP_ENEMY_Tar Beast|r. Loot |cRXP_LOOT_Super Sticky Tar|r (Super Sticky)
+    >>Kill |cRXP_ENEMY_Tar Creeper|r or |cRXP_ENEMY_Tar Beast|r. Loot 12 |cRXP_LOOT_Super Sticky Tar|r (Super Sticky)
     .complete 4504,1
     .mob Tar Creeper
     .mob Tar Beast
@@ -81,6 +81,7 @@ step
     .target Krinkle Goodsteel
     *Fire Plume Forged: keep it, you turn it in when you go to Alchemist Arbington in Western Plaguelands
     *Fire Plume Forged: also to do elsewhere: Unfinished Skeleton Key from Fire Plume Ridge Lava Lake in Un'Goro Crater (49, 47)
+    *Fire Plume Forged: you also need 2 Thorium Bar
     *Fire Plume Forged: needed for quests in Scholomance
     *Only if you have done Mold Rhymes With... (5538, starts in Western Plaguelands)
     .isQuestTurnedIn 5538

@@ -13,14 +13,14 @@ step
     .target Apothecary Renferrel
 step
     .goto Silverpine Forest,35.34,10.38
-    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot 6 |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
     .complete 447,2
     .mob Mist Creeper
     .mob Moss Stalker
     .mob Krethis Shadowspinner
 step
     .goto Silverpine Forest,50.41,18.50
-    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot 6 |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
     .complete 447,1
     .mob Ferocious Grizzled Bear
     .mob Giant Grizzled Bear
@@ -37,8 +37,8 @@ step
     .target Deathguard Linnea
 step
     .goto Tirisfal Glades,75.81,60.48
-    >>Kill |cRXP_ENEMY_Wandering Spirit|r (Rear Guard Patrol)
-    >>Kill |cRXP_ENEMY_Bleeding Horror|r (Rear Guard Patrol)
+    >>Kill 8 |cRXP_ENEMY_Wandering Spirit|r (Rear Guard Patrol)
+    >>Kill 8 |cRXP_ENEMY_Bleeding Horror|r (Rear Guard Patrol)
     .complete 356,2
     .complete 356,1
     .mob Wandering Spirit
@@ -81,7 +81,7 @@ step
     .target Tabitha Heartweaver
 step
     .goto Silverpine Forest,72.00,36.80
-    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot 6 |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
     .complete 451,1
     .mob Lake Skulker
     .mob Elder Lake Skulker
@@ -93,7 +93,7 @@ step
     .mob Vile Fin Shorecreeper
 step
     .goto Silverpine Forest,76.96,24.73
-    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot 6 |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
     .complete 451,2
     .mob Lake Creeper
     .mob Elder Lake Creeper
@@ -117,7 +117,7 @@ step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Along the way in Ruins of Lordaeron|r
     >>Investigate the disappearance of Edward Heartweaver in the Ruins of Lordaeron. (A Frightened Request)
-    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot |cRXP_LOOT_Intact Limbs|r (Light's Justice)
+    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot 25 |cRXP_LOOT_Intact Limbs|r (Light's Justice)
     .complete -92401,1
     .complete -92421,1
     .mob Skeleton
@@ -155,7 +155,7 @@ step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Before you leave Ruins of Lordaeron: get what is still missing|r
     >>Investigate the disappearance of Edward Heartweaver in the Ruins of Lordaeron. (A Frightened Request)
-    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot |cRXP_LOOT_Intact Limbs|r (Light's Justice)
+    >>Kill |cRXP_ENEMY_Skeleton|r, |cRXP_ENEMY_Cadaver|r or |cRXP_ENEMY_Ragged Ghoul|r. Loot 25 |cRXP_LOOT_Intact Limbs|r (Light's Justice)
     .complete -92401,1
     .complete -92421,1
     .mob Skeleton

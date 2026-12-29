@@ -109,7 +109,7 @@ step
     .maxlevel 51
 step
     .goto Ironforge,36.38,3.61
-    >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    >>Bring 5 |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
     *The arrow points to your next stop
     .complete -2199,1
     .isOnQuest 2199

@@ -81,7 +81,7 @@ step
     .maxlevel 20
 step
     .goto Darkshore,44.59,55.68
-    >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
+    >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot 6 |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
     .complete -1002,1
     .mob Moonstalker Runt
     .isOnQuest 1002
@@ -96,8 +96,8 @@ step
     .maxlevel 20
 step
     .goto Darkshore,39.94,54.61
-    >>Kill |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
-    >>Kill |cRXP_ENEMY_Blackwood Pathfinder|r (How Big a Threat?)
+    >>Kill 5 |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
+    >>Kill 8 |cRXP_ENEMY_Blackwood Pathfinder|r (How Big a Threat?)
     .complete -985,2
     .complete -985,1
     .mob Blackwood Windtalker
@@ -130,7 +130,7 @@ step
     .maxlevel 20
 step
     .goto Darkshore,35.71,44.68
-    >>Bring |cRXP_LOOT_Darkshore Grouper|r: from the auction house, a vendor or a profession (The Family and the Fishing Pole)
+    >>Bring 6 |cRXP_LOOT_Darkshore Grouper|r: from the auction house, a vendor or a profession (The Family and the Fishing Pole)
     .complete -1141,1
     .isOnQuest 1141
     .maxlevel 20
@@ -268,7 +268,7 @@ step
     .isQuestTurnedIn 4681
 step
     .goto Darkshore,39.30,81.36
-    >>Kill |cRXP_ENEMY_Grizzled Thistle Bear|r. Loot |cRXP_LOOT_Grizzled Scalp|r (Buzzbox 525)
+    >>Kill |cRXP_ENEMY_Grizzled Thistle Bear|r. Loot 4 |cRXP_LOOT_Grizzled Scalp|r (Buzzbox 525)
     .complete -1003,1
     .mob Grizzled Thistle Bear
     .isOnQuest 1003
@@ -293,7 +293,7 @@ step
     .isOnQuest 1003
 step
     .goto Darkshore,38.66,72.84
-    >>Kill |cRXP_ENEMY_Rabid Thistle Bear|r (Cleansing of the Infected)
+    >>Kill 20 |cRXP_ENEMY_Rabid Thistle Bear|r (Cleansing of the Infected)
     .complete -2138,1
     .mob Rabid Thistle Bear
     .isOnQuest 2138
@@ -401,7 +401,7 @@ step
 step
     .goto Darkshore,55.58,36.05
     >>Open |cRXP_PICK_Death Cap|r. Loot |cRXP_LOOT_Death Cap|r (Cave Mushrooms)
-    >>Open |cRXP_PICK_Scaber Stalk|r. Loot |cRXP_LOOT_Scaber Stalk|r (Cave Mushrooms)
+    >>Open |cRXP_PICK_Scaber Stalk|r. Loot 5 |cRXP_LOOT_Scaber Stalk|r (Cave Mushrooms)
     .complete -947,2
     .complete -947,1
     .isOnQuest 947
@@ -419,7 +419,7 @@ step
     .maxlevel 24
 step
     .goto Darkshore,56.52,26.87
-    >>Kill |cRXP_ENEMY_Dark Strand Fanatic|r. Loot |cRXP_LOOT_Worn Parchment|r (The Tower of Althalaxx)
+    >>Kill |cRXP_ENEMY_Dark Strand Fanatic|r. Loot 4 |cRXP_LOOT_Worn Parchment|r (The Tower of Althalaxx)
     .complete -966,1
     .mob Dark Strand Fanatic
     .isOnQuest 966
@@ -438,7 +438,7 @@ step
     .isQuestTurnedIn 966
 step
     .goto Darkshore,52.24,20.89
-    >>Kill |cRXP_ENEMY_Encrusted Tide Crawler|r or |cRXP_ENEMY_Reef Crawler|r. Loot |cRXP_LOOT_Fine Crab Chunks|r (Fruit of the Sea)
+    >>Kill |cRXP_ENEMY_Encrusted Tide Crawler|r or |cRXP_ENEMY_Reef Crawler|r. Loot 6 |cRXP_LOOT_Fine Crab Chunks|r (Fruit of the Sea)
     .complete -1138,1
     .mob Encrusted Tide Crawler
     .mob Reef Crawler

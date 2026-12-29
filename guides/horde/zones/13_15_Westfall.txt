@@ -34,7 +34,7 @@ step
     .isQuestTurnedIn 136
 step
     .goto Westfall,38.14,50.79
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Foe Reaper 4000|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Foe Reaper 4000|r or |cRXP_ENEMY_Harvest Golem|r. Loot 5 |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
     .complete -103,1
     .mob Harvest Watcher
     .mob Foe Reaper 4000

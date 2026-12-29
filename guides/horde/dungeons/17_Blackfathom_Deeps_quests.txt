@@ -45,14 +45,14 @@ step
     .target Je'neu Sancrea
 step
     .goto Ashenvale,13.45,12.56
-    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot 20 |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
     *The Essence of Aku'Mai: outside the instance, before you go in
     .complete 6563,1
 step << Warlock
     #completewith inside2
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
 step
@@ -91,7 +91,7 @@ step
 step << Warlock
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
 step

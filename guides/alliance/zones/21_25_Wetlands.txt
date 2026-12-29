@@ -40,14 +40,14 @@ step
     .maxlevel 31
 step
     .goto Wetlands,24.16,48.27
-    >>Kill |cRXP_ENEMY_Mottled Raptor|r (Ormer's Revenge)
+    >>Kill 10 |cRXP_ENEMY_Mottled Raptor|r (Ormer's Revenge)
     .complete -294,1
     .mob Mottled Raptor
     .isOnQuest 294
     .maxlevel 31
 step
     .goto Wetlands,24.22,52.53
-    >>Kill |cRXP_ENEMY_Mottled Screecher|r (Ormer's Revenge)
+    >>Kill 10 |cRXP_ENEMY_Mottled Screecher|r (Ormer's Revenge)
     .complete -294,2
     .mob Mottled Screecher
     .isOnQuest 294
@@ -138,14 +138,14 @@ step
     .isQuestTurnedIn 285
 step
     .goto Wetlands,19.03,24.79
-    >>Kill |cRXP_ENEMY_Giant Wetlands Crocolisk|r. Loot |cRXP_LOOT_Giant Crocolisk Skin|r (Apprentice's Duties)
+    >>Kill |cRXP_ENEMY_Giant Wetlands Crocolisk|r. Loot 6 |cRXP_LOOT_Giant Crocolisk Skin|r (Apprentice's Duties)
     .complete -471,1
     .mob Giant Wetlands Crocolisk
     .isOnQuest 471
     .maxlevel 33
 step
     .goto Wetlands,23.58,32.00
-    >>Kill |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
+    >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
     .complete -275,1
     .mob Fen Creeper
     .isOnQuest 275
@@ -202,8 +202,8 @@ step
     .maxlevel 31
 step
     .goto Wetlands,35.30,49.49
-    >>Kill |cRXP_ENEMY_Mottled Scytheclaw|r (Ormer's Revenge)
-    >>Kill |cRXP_ENEMY_Mottled Razormaw|r (Ormer's Revenge)
+    >>Kill 10 |cRXP_ENEMY_Mottled Scytheclaw|r (Ormer's Revenge)
+    >>Kill 10 |cRXP_ENEMY_Mottled Razormaw|r (Ormer's Revenge)
     .complete -295,1
     .complete -295,2
     .mob Mottled Scytheclaw
@@ -262,7 +262,7 @@ step
     .maxlevel 31
 step
     .goto Wetlands,61.79,40.10
-    >>Kill |cRXP_ENEMY_Lost Whelp|r, |cRXP_ENEMY_Red Whelp|r or |cRXP_ENEMY_Crimson Whelp|r. Loot |cRXP_LOOT_Pristine Crimson Scale|r (Crocs of the Sky)
+    >>Kill |cRXP_ENEMY_Lost Whelp|r, |cRXP_ENEMY_Red Whelp|r or |cRXP_ENEMY_Crimson Whelp|r. Loot 8 |cRXP_LOOT_Pristine Crimson Scale|r (Crocs of the Sky)
     .complete -98072,1
     .mob Lost Whelp
     .mob Red Whelp
@@ -344,7 +344,7 @@ step
     .maxlevel 35
 step
     .goto Wetlands,9.86,57.49
-    >>Do what the quest log asks (From the Ashes)
+    >>Do what the quest log asks: Captain Stoutfist in Menethil Keep wants you to destroy the 4 sets of Attack Plans in the Angerfang Encampment (From the Ashes)
     *The arrow points to your next stop
     +From the Ashes: done
     .isOnQuest 98221
@@ -356,7 +356,7 @@ step
     .target Captain Stoutfist
 step
     .goto Wetlands,46.79,45.31
-    >>Kill |cRXP_ENEMY_Dragonmaw Raider|r, |cRXP_ENEMY_Dragonmaw Bonewarder|r or |cRXP_ENEMY_Dragonmaw Swamprunner|r. Loot |cRXP_LOOT_Dragonmaw War Banner|r (War Banners)
+    >>Kill |cRXP_ENEMY_Dragonmaw Raider|r, |cRXP_ENEMY_Dragonmaw Bonewarder|r or |cRXP_ENEMY_Dragonmaw Swamprunner|r. Loot 8 |cRXP_LOOT_Dragonmaw War Banner|r (War Banners)
     .complete -464,1
     .mob Dragonmaw Raider
     .mob Dragonmaw Bonewarder

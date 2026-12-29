@@ -119,7 +119,7 @@ step
     .isQuestTurnedIn 3462
 step
     .goto Searing Gorge,43.26,44.02
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
+    >>Kill 20 |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
     .complete 7723,1
     .mob Heavy War Golem
 step
@@ -136,7 +136,7 @@ step
     .isOnQuest 3463
 step
     .goto Searing Gorge,27.91,66.88
-    >>Kill |cRXP_ENEMY_Searing Lava Spider|r (Fiery Menace!)
+    >>Kill 20 |cRXP_ENEMY_Searing Lava Spider|r (Fiery Menace!)
     .complete 7724,1
     .mob Searing Lava Spider
 step
@@ -172,7 +172,7 @@ step
     .isQuestTurnedIn 3906
 step
     .goto Searing Gorge,48.46,26.48
-    >>Kill |cRXP_ENEMY_Incendosaur|r (Incendosaurs? Whateverosaur is More Like It)
+    >>Kill 20 |cRXP_ENEMY_Incendosaur|r (Incendosaurs? Whateverosaur is More Like It)
     .complete 7727,1
     .mob Incendosaur
 step
@@ -211,7 +211,7 @@ step
     .isOnQuest 3481
 step
     .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help). Loot |cRXP_LOOT_Essence of the Elements|r (The Last Element)
+    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help). Loot 10 |cRXP_LOOT_Essence of the Elements|r (The Last Element)
     *The Last Element: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands
     .complete 7201,1
     .mob Overmaster Pyron

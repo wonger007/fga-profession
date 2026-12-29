@@ -34,6 +34,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Nogg|r
     .accept 2950 >>Accept Nogg's Ring Redo
     .target Nogg
+    *Nogg's Ring Redo: you also need 30 silver
     *Only if you have done Return of the Ring (2949)
     .isQuestTurnedIn 2949
     .maxlevel 43

@@ -97,12 +97,12 @@ step
     *The Good Stuff: a quest of Blackrock Depths, done there or close by
 step
     .goto Burning Steppes,91.86,38.48
-    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
+    >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
     .complete 4182,1
     .mob Black Broodling
 step
     .goto Burning Steppes,85.41,27.20
-    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
     .complete 4182,2
     .complete 4182,4
@@ -137,12 +137,12 @@ step
     .isOnQuest 4224
 step
     .goto Burning Steppes,36.00,22.20
-    >>Kill |cRXP_ENEMY_Ragged Traveler|r (elite, bring help). Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
+    >>Kill |cRXP_ENEMY_Ragged Traveler|r (elite, bring help). Loot 20 |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
     .complete 4286,1
     .mob Ragged Traveler
 step
     .goto Burning Steppes,41.14,34.92
-    >>Kill |cRXP_ENEMY_Blackrock Warlock|r, |cRXP_ENEMY_Blackrock Slayer|r or |cRXP_ENEMY_Blackrock Battlemaster|r. Loot |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
+    >>Kill |cRXP_ENEMY_Blackrock Warlock|r, |cRXP_ENEMY_Blackrock Slayer|r or |cRXP_ENEMY_Blackrock Battlemaster|r. Loot 50 |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
     .complete 4283,1
     .mob Blackrock Warlock
     .mob Blackrock Slayer
@@ -155,7 +155,7 @@ step
     .isOnQuest 3701
 step
     .goto Burning Steppes,77.32,61.90
-    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
     .complete 4182,3
     .mob Black Wyrmkin
 step

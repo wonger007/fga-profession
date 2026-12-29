@@ -71,7 +71,7 @@ step
     .isOnQuest 3568
 step
     .goto Azshara,46.61,56.78
-    >>Open |cRXP_PICK_Loose Sand|r. Loot |cRXP_LOOT_Highborne Treasure Fragment|r (Long Walks on the Beach)
+    >>Open |cRXP_PICK_Loose Sand|r. Loot 10 |cRXP_LOOT_Highborne Treasure Fragment|r (Long Walks on the Beach)
     .complete 91568,1
 step
     .goto Azshara,47.84,51.39
@@ -118,7 +118,7 @@ step
     .accept 86925 >>Accept Toil and Trouble
 step
     .goto Azshara,58.46,20.90
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
     .complete 86746,1
     .mob Legashi Satyr
 step
@@ -130,7 +130,7 @@ step
     .mob Legashi Blackguard
 step
     .goto Azshara,58.35,20.75
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
     .complete 86746,3
     .mob Legashi Hellcaller
 step
@@ -140,12 +140,12 @@ step
     .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
 step
     .goto Azshara,57.79,21.17
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
     .complete 86746,2
     .mob Legashi Rogue
 step
     .goto Azshara,59.62,22.75
-    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
+    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot 5 |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
     .complete 86926,1
 step
     .goto Azshara,61.45,25.10
@@ -153,8 +153,8 @@ step
     .complete 86926,2
 step
     .goto Azshara,58.02,28.18
-    >>Kill |cRXP_ENEMY_Blood Elf Surveyor|r (Betrayed)
-    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r (Betrayed)
+    >>Kill 6 |cRXP_ENEMY_Blood Elf Surveyor|r (Betrayed)
+    >>Kill 6 |cRXP_ENEMY_Blood Elf Reclaimer|r (Betrayed)
     *Betrayed has more parts after this
     +Done here
     .mob Blood Elf Surveyor
@@ -263,7 +263,7 @@ step
     .target Sin'dorei Tome of Summoning
 step
     .goto Azshara,51.23,26.37
-    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
+    >>Kill 3 |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
     .complete 86812,1
     .use 235509
     .mob Thunderhead Skystormer

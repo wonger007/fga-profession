@@ -17,10 +17,10 @@ step
     .target Motley Garmason
 step
     .goto Wetlands,48.01,16.61
-    >>Kill |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
+    >>Kill 15 |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
     .complete 303,1
     .complete 303,3
     .complete 303,2
@@ -83,10 +83,10 @@ step
     #completewith inside2
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Along the way in The Stockade|r
-    >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
+    >>Kill 10 |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot 10 |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
     .complete -387,1
     .complete -387,2
     .complete -387,3
@@ -124,10 +124,10 @@ step
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Before you leave The Stockade: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
+    >>Kill 10 |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot 10 |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
     .complete -387,1
     .complete -387,2
     .complete -387,3

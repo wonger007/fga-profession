@@ -98,7 +98,7 @@ step
     .isQuestTurnedIn 3782
 step
     .goto Thunder Bluff,71.06,34.19
-    >>Get |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (Morrowgrain Research)
+    >>Get 10 |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (Morrowgrain Research)
     *The arrow points to your next stop
     .complete 3786,1
     .use 11020

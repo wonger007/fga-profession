@@ -78,7 +78,7 @@ step
     .accept 86925 >>Accept Toil and Trouble
 step
     .goto Azshara,58.35,20.75
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
     .complete 86746,3
     .mob Legashi Hellcaller
 step
@@ -90,7 +90,7 @@ step
     .mob Legashi Blackguard
 step
     .goto Azshara,58.46,20.90
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
     .complete 86746,1
     .mob Legashi Satyr
 step
@@ -100,12 +100,12 @@ step
     .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
 step
     .goto Azshara,57.79,21.17
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
     .complete 86746,2
     .mob Legashi Rogue
 step
     .goto Azshara,59.62,22.75
-    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
+    >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot 5 |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
     .complete 86926,1
 step
     .goto Azshara,61.45,25.10
@@ -170,7 +170,7 @@ step
     .isQuestTurnedIn 88917
 step
     .goto Azshara,51.23,26.37
-    >>Kill |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
+    >>Kill 3 |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
     .complete 86812,1
     .use 235509
     .mob Thunderhead Skystormer
@@ -268,7 +268,7 @@ step
     .target Korsa
 step
     .goto Azshara,68.10,29.38
-    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
+    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot 10 |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
     *A Taste of Home: keep it, you turn it in when you go to Arille Azuregaze in Alterac Mountains
     .complete 96609,1
     .mob Blood Elf Arcanist
@@ -315,7 +315,7 @@ step
     .isOnQuest 89037
 step
     .goto Azshara,38.12,53.04
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Serpent Guard|r or |cRXP_ENEMY_Spitelash Myrmidon|r. Loot |cRXP_LOOT_Eldarath Relic|r (Preserving Eldarath)
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Serpent Guard|r or |cRXP_ENEMY_Spitelash Myrmidon|r. Loot 12 |cRXP_LOOT_Eldarath Relic|r (Preserving Eldarath)
     .complete 88809,1
     .mob Spitelash Siren
     .mob Spitelash Serpent Guard

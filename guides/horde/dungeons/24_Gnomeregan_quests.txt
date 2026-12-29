@@ -9,6 +9,7 @@
 step
     .goto Orgrimmar,75.99,25.41
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    *Bring 3 silver for The Sparklematic 5200!
     +Start collecting the quests
 step
     .goto Orgrimmar,75.99,25.41
@@ -41,6 +42,7 @@ step
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2951 >>Accept The Sparklematic 5200! (level 25)
+    *The Sparklematic 5200!: you also need 3 silver
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r

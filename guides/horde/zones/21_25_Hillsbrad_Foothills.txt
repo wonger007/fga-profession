@@ -20,7 +20,7 @@ step
 step
     .goto Hillsbrad Foothills,36.40,39.40
     >>Kill |cRXP_ENEMY_Farmer Getz|r (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Hillsbrad Farmhand|r (Battle of Hillsbrad)
+    >>Kill 6 |cRXP_ENEMY_Hillsbrad Farmhand|r (Battle of Hillsbrad)
     .complete -527,4
     .complete -527,2
     .mob Farmer Getz
@@ -29,7 +29,7 @@ step
     .maxlevel 31
 step
     .goto Hillsbrad Foothills,33.88,42.42
-    >>Kill |cRXP_ENEMY_Hillsbrad Farmer|r (Battle of Hillsbrad)
+    >>Kill 6 |cRXP_ENEMY_Hillsbrad Farmer|r (Battle of Hillsbrad)
     .complete -527,1
     .mob Hillsbrad Farmer
     .isOnQuest 527
@@ -61,14 +61,14 @@ step
     .maxlevel 32
 step
     .goto Hillsbrad Foothills,39.76,40.56
-    >>Kill |cRXP_ENEMY_Starving Mountain Lion|r. Loot |cRXP_LOOT_Mountain Lion Blood|r (Elixir of Pain)
+    >>Kill |cRXP_ENEMY_Starving Mountain Lion|r. Loot 10 |cRXP_LOOT_Mountain Lion Blood|r (Elixir of Pain)
     .complete -501,1
     .mob Starving Mountain Lion
     .isOnQuest 501
     .maxlevel 31
 step
     .goto Hillsbrad Foothills,34.76,46.11
-    >>Kill |cRXP_ENEMY_Hillsbrad Peasant|r (Battle of Hillsbrad)
+    >>Kill 15 |cRXP_ENEMY_Hillsbrad Peasant|r (Battle of Hillsbrad)
     .complete -528,1
     .mob Hillsbrad Peasant
     .isOnQuest 528
@@ -100,7 +100,7 @@ step
     .maxlevel 32
 step
     .goto Hillsbrad Foothills,33.88,42.42
-    >>Kill |cRXP_ENEMY_Hillsbrad Peasant|r, |cRXP_ENEMY_Hillsbrad Footman|r or |cRXP_ENEMY_Hillsbrad Farmhand|r. Loot |cRXP_LOOT_Hillsbrad Human Skull|r (Souvenirs of Death)
+    >>Kill |cRXP_ENEMY_Hillsbrad Peasant|r, |cRXP_ENEMY_Hillsbrad Footman|r or |cRXP_ENEMY_Hillsbrad Farmhand|r. Loot 30 |cRXP_LOOT_Hillsbrad Human Skull|r (Souvenirs of Death)
     .complete -546,1
     .mob Hillsbrad Peasant
     .mob Hillsbrad Footman
@@ -111,7 +111,7 @@ step
     .goto Hillsbrad Foothills,32.11,44.42
     >>Kill |cRXP_ENEMY_Blacksmith Verringtan|r (Battle of Hillsbrad)
     >>Open |cRXP_PICK_Shipment of Iron|r. Loot |cRXP_LOOT_Shipment of Iron|r (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Hillsbrad Apprentice Blacksmith|r (Battle of Hillsbrad)
+    >>Kill 4 |cRXP_ENEMY_Hillsbrad Apprentice Blacksmith|r (Battle of Hillsbrad)
     .complete -529,1
     .complete -529,2
     .complete -529,3
@@ -190,7 +190,7 @@ step
     >>Open |cRXP_PICK_Hillsbrad Town Registry|r. Loot |cRXP_LOOT_Hillsbrad Town Registry|r (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Magistrate Burnside|r (Battle of Hillsbrad)
     >>Go to |cRXP_PICK_Hillsbrad Proclamation|r and do what the quest asks (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Hillsbrad Councilman|r (Battle of Hillsbrad)
+    >>Kill 5 |cRXP_ENEMY_Hillsbrad Councilman|r (Battle of Hillsbrad)
     .complete -532,1
     .complete -532,2
     .complete -532,3
@@ -247,7 +247,7 @@ step
     .maxlevel 35
 step
     .goto Hillsbrad Foothills,29.67,54.99
-    >>Kill |cRXP_ENEMY_Hillsbrad Miner|r (Battle of Hillsbrad)
+    >>Kill 10 |cRXP_ENEMY_Hillsbrad Miner|r (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Foreman Bonds|r (Battle of Hillsbrad)
     >>Kill |cRXP_ENEMY_Miner Hackett|r (Dangerous!)
     .complete -539,2
@@ -267,7 +267,7 @@ step
     .maxlevel 35
 step
     .goto Hillsbrad Foothills,64.56,61.25
-    >>Open |cRXP_PICK_Mudsnout Blossom|r. Loot |cRXP_LOOT_Mudsnout Blossoms|r (Elixir of Agony)
+    >>Open |cRXP_PICK_Mudsnout Blossom|r. Loot 6 |cRXP_LOOT_Mudsnout Blossoms|r (Elixir of Agony)
     .complete -509,1
     .isOnQuest 509
     .maxlevel 35

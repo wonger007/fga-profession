@@ -164,6 +164,66 @@ INSIDE_FIRST = {
     4866: (1583, "Mother Smolderweb", "Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts"),
     5125: (2017, "Baron Rivendare", "Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle"),
 }
+# How many of something a quest asks for, where its text says it in other words than the name: quest -> name -> amount.
+AMOUNTS = {
+    569: {"Mosh'Ogg Brute": 10, "Mosh'Ogg Witch Doctor": 5},
+    654: {"Acceptable Basilisk Sample": 8, "Acceptable Hyena Sample": 8, "Acceptable Scorpid Sample": 8},
+    1168: {"Firemane Scalebane": 5},
+    1275: {"Corrupted Brain Stem": 8},
+    1824: {"Twitching Antenna": 5},
+    3124: {"Hippogryph Muisek": 10},
+    3125: {"Faerie Dragon Muisek": 8},
+    3126: {"Treant Muisek": 3},
+    3127: {"Mountain Giant Muisek": 7},
+    3520: {"Screecher Spirit": 3},
+    3823: {"Firegut Brute": 7},
+    4284: {f"{colour} Power Crystal": 7 for colour in ("Red", "Blue", "Yellow", "Green")},
+    4735: {"Rookery Egg": 8},
+    5155: {"Jaedenar Guardian": 4},
+    5561: {"Aged Kodo": 5},
+    5581: {"Demon Portal Guardian": 6},
+    6381: {"Gaea Dirt Mound": 10},
+    7029: {"Noxxious Scion": 8},
+    7041: {"Noxxious Scion": 8},
+    86574: {"Stonetalon Supply Bundle": 6},
+    86757: {"Jagged Orcish Sword": 6, "Curved Orcish Dagger": 4},
+    92461: {"Juvenile Vuldren": 8},
+    92859: {"Chillwind Chimaera Fur": 5},
+    93160: {"Zephyrseed": 8},
+    93429: {"Lost One Hunter": 10},
+    93584: {"Blackthorne Cultist": 10},
+    93949: {"Skyhopper": 8},
+    94487: {"Bloody Heirloom": 10},
+    94489: {"Naaleos Leafwhisper": 7},
+    94829: {"Loose Soil": 5},
+    94843: {"Loamy Soil": 5},
+    94888: {"Twilight Enforcer": 5},
+    94983: {"Twilight Bangle": 8},
+    95426: {"Rog'mar Supply Crate": 8},
+    95789: {"Voodoo-Infused Artifact": 10},
+    96060: {"Blind Screecher": 8},
+    96296: {"Corrupted Growth": 6},
+    96303: {"Nightsaber Guardian": 5},
+    96332: {"Strashaz Soldier": 15},
+    98321: {"Flintfire's Shipment": 8},
+    98389: {"Webbed Forsaken": 6},
+    99108: {"Novice Warrior": 3},
+    99134: {"Deathguard Linnea": 5},
+}
+# What a quest needs, by its text, that isn't among its objectives: nothing in the quest log counts it.
+BESIDES = {
+    1016: ["5 Intact Elemental Bracers"], 6022: ["7 Living Rot"],
+    2948: ["30 silver"], 2950: ["30 silver"], 2951: ["3 silver"], 5514: ["15 gold"], 5538: ["15 gold"],
+    7637: ["150 gold"], 7642: ["150 gold"], 97179: ["150 gold"],
+    5801: ["2 Thorium Bar"], 5802: ["2 Thorium Bar"], 8554: ["10 Barbecued Buzzard Wing", "5 Junglevine Wine"],
+}
+NUMBERS = {"a": 1, "an": 1} | {
+    word: n for n, word in enumerate(
+        "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(), 1
+    )
+}
+PLURALS = (("y", "ies"), ("f", "ves"), ("fe", "ves"), ("man", "men"), ("us", "i"), ("tooth", "teeth"), ("mage", "magi"), ("s", ""))
+
 # Items that start a quest of no use to the dungeon, but drop from what its guide has the player kill: item -> quest.
 OPTIONAL_DROPS = {1357: 136}
 CANT_WAIT = {4866}  # what follows is outside, and against the clock
@@ -608,6 +668,23 @@ class World:
     def text(self, q: int) -> str:
         return " ".join(t for t in (self.quests[q].get("objectivesText") or {}).values() if isinstance(t, str))
 
+    def amount(self, q: int, goal: dict) -> int | None:
+        """How many of its item or enemies an objective asks for, by the quest's text. None if that doesn't say."""
+        names = lambda g: [clean(g["item"])] if g["item"] else [clean(n) for n in g["names"]]  # noqa: E731
+        text = clean(self.text(q))
+        for name in names(goal):
+            if name in AMOUNTS.get(q, {}):
+                return AMOUNTS[q][name]
+        found = {number_before(text, name) for name in names(goal)} - {None}
+        if not found:  # "7 Tidehunters, 7 Warriors" for Murloc Tidehunter and Murloc Warrior
+            others = [name for g in self.goals(q) if g["index"] != goal["index"] for name in names(g)]
+            for name in names(goal):
+                words = name.split()
+                ends = [" ".join(words[k:]) for k in range(1, len(words)) if not re.search(r"\d", " ".join(words[:k]))]
+                ends = [end for end in ends if not any(other.endswith(end) for other in others)]
+                found |= {next((n for n in (number_before(text, end) for end in ends) if n and n > 1), None)} - {None}
+        return found.pop() if len(found) == 1 else None
+
     def tool(self, q: int, goal: dict) -> str:
         """The name of the item the quest gives to use for this objective, as opposed to something to read or deliver."""
         item = self.items.get(self.quests[q].get("sourceItemId"), {})
@@ -633,15 +710,15 @@ class World:
             for i in ids((self.quests[p].get("finishedBy") or {}).get(1)) if self._approach(i) == "talk"
         ]
 
-    def traded_for(self, q: int, name: str) -> list[str]:
-        """What to bring to whoever hands an item of this quest out, when a small quest on the side says so."""
+    def traded_for(self, q: int, name: str) -> list[tuple[str, int | None]]:
+        """What to bring, and how many, to whoever hands an item of this quest out, when a small quest on the side says so."""
         for row in ((self.quests[q].get("objectives") or {}).get(3) or {}).values():
             item = self.items.get(row.get(1), {})
             for p in ids(item.get("questRewards")) if item.get("name") == name else ():
                 if self.quests.get(p, {}).get("parentQuest") == q:
                     goals = self.goals(p)
                     if goals and all(g["verb"] == "bring" for g in goals):
-                        return [g["item"] for g in goals]
+                        return [(g["item"], self.amount(p, g)) for g in goals]
         return []
 
     @staticmethod
@@ -1719,8 +1796,30 @@ def clean(text: str) -> str:
     return re.sub(r"\s+", " ", text.replace("(DND)", "").replace("|", "").replace("]]", "] ]").replace(">>", ">").replace("<<", "<")).strip()
 
 
+def number_before(text: str, name: str) -> int | None:
+    """The number a quest's text puts before a name: 7 in "collect 7 Longshore Murloc Gills". None without one, or with several."""
+    words = [
+        "(?:" + "|".join([re.escape(word)] + [re.escape(word[: -len(end)]) + ends for end, ends in PLURALS if word.lower().endswith(end)]) + ")(?:e?s)?"
+        for word in name.split()
+    ]
+    found = re.finditer(
+        rf"(?<![\w-])(\d+|{'|'.join(sorted(NUMBERS, key=len, reverse=True))})\s+(?:(?:[a-z]+\s+){{0,3}}?of\s+(?:the\s+)?|(?:more|intact|fresh)\s+)?"
+        + r"[\s-]+".join(words) + r"(?!\w)", text, re.I,
+    )
+    # "20 Plaguehound Runts" is not about Plaguehounds
+    amounts = {int(NUMBERS.get(m[1].lower(), 0) or m[1]) for m in found if not re.match(r"[\s-][A-Z]", text[m.end():])}
+    if len(amounts) > 1:
+        amounts.discard(1)  # "8 Goretusk livers to make a Goretusk Liver Pie"
+    return amounts.pop() if len(amounts) == 1 else None
+
+
 def coords(at) -> str:
     return f"{ZONES[at[0]][1]},{at[1]:.2f},{at[2]:.2f}"
+
+
+def some(amount: int | None) -> str:
+    """An amount to put before a name. One isn't worth a word."""
+    return f"{amount} " if amount and amount > 1 else ""
 
 
 def listing(names: list[str], limit: int = 3) -> list[str]:
@@ -1824,6 +1923,8 @@ class Writer:
         places = clusters(self.w.near(q, [p for p in goal["points"] if p[2] is not None]))
         names = ", ".join((places[0][3] if places else goal["names"])[:3])
         what = f"{clean(goal['item'])} from {names}" if goal["item"] and names else clean(goal["item"] or names)
+        if goal["verb"] in ("kill", "loot", "open", "get", "ask", "bring", "buy"):
+            what = some(self.w.amount(q, goal)) + what
         what = {"kill": "kill ", "talk": "talk to "}.get(goal["verb"], "") + what
         if goal["verb"] == "bring" or not places:
             return what
@@ -2275,6 +2376,7 @@ class Writer:
             if q in self.g.carry and not any(n.kind == "D" and n.quest == q for n in self.nodes):
                 lines.append(f"*{self.name(q)}: keep it, you turn it in when you go to {self.destination(q)}")
             lines += [f"*{self.name(q)}: also to do elsewhere: {self.left_over(q, goal)}" for goal in self.g.undone.get(q, ())]
+        lines += [f"*{self.name(q)}: you also need {' and '.join(BESIDES[q])}" for q in accepted if q in BESIDES]
         lines += self.dungeon_note(accepted)
         if node.quest in self.g.outside and node.kind != "O":
             if node.kind == "A":
@@ -2334,37 +2436,38 @@ class Writer:
             title = self.name(q)
             elite = self.elite(names) if goal["verb"] in ("kill", "loot") and not n.dungeon else ""
             verb = goal["verb"]
+            many = some(self.w.amount(q, goal))
             tool = self.w.tool(q, goal) if verb in ("kill", "loot", "open", "get") else ""
             need = f". You need |cRXP_LOOT_{tool}|r for this, which the quest gives you" if tool else ""
             if verb == "kill" and names:
-                text = f"Kill {coloured(names, 'ENEMY')}{elite}{need}"
+                text = f"Kill {many}{coloured(names, 'ENEMY')}{elite}{need}"
                 mobs += names
             elif verb == "loot" and names and q in USE_ON and tool:
-                text = f"Use |cRXP_LOOT_{tool}|r on {coloured(names, 'ENEMY')}{elite} to get |cRXP_LOOT_{item}|r"
+                text = f"Use |cRXP_LOOT_{tool}|r on {coloured(names, 'ENEMY')}{elite} to get {many}|cRXP_LOOT_{item}|r"
                 targets += names
             elif verb == "loot" and names:
-                text = f"Kill {coloured(names, 'ENEMY')}{elite}. Loot |cRXP_LOOT_{item}|r{need}"
+                text = f"Kill {coloured(names, 'ENEMY')}{elite}. Loot {many}|cRXP_LOOT_{item}|r{need}"
                 mobs += names
             elif verb == "talk" and names:
                 again = {g[1] for g in self.w.givers(q, "startedBy")} & set(names)
                 text = f"Talk to {coloured(names, 'FRIENDLY')}{' again' if again else ' or do what the quest asks there'}"
                 targets += names
             elif verb == "open" and names:
-                text = f"Open {coloured(names, 'PICK')}. Loot |cRXP_LOOT_{item}|r{need}"
+                text = f"Open {coloured(names, 'PICK')}. Loot {many}|cRXP_LOOT_{item}|r{need}"
             elif verb == "ask" and names:
-                price = self.w.traded_for(q, goal["item"])
-                how = f"In return, bring {coloured(price, 'LOOT', ' and ')}: from the auction house, a vendor or a profession" if price else (
+                price = [f"{some(n)}{coloured([clean(what)], 'LOOT')}" for what, n in self.w.traded_for(q, goal["item"])]
+                how = f"In return, bring {' and '.join(price)}: from the auction house, a vendor or a profession" if price else (
                     "You may have to buy it or do something for it"
                 )
-                text = f"Get |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}. {how}"
+                text = f"Get {many}|cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}. {how}"
                 targets += names
             elif verb == "bring":
-                text = f"Bring |cRXP_LOOT_{item}|r: from the auction house, a vendor or a profession"
+                text = f"Bring {many}|cRXP_LOOT_{item}|r: from the auction house, a vendor or a profession"
             elif verb == "buy" and names:
-                text = f"Buy |cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}"
+                text = f"Buy {many}|cRXP_LOOT_{item}|r from {coloured(names, 'FRIENDLY')}"
                 targets += names
             elif verb in ("use", "extra") and names:
-                text = f"Go to {coloured(names, 'PICK')} and do what the quest asks"
+                text = f"Go to {coloured(names, 'PICK')} and do what the quest asks{f', {many}times' if many else ''}"
                 if goal["kind"] in ("creature", "kill"):
                     targets += names
             elif verb == "event":
@@ -2381,9 +2484,11 @@ class Writer:
                 text = FROM[item]
                 use += [USED[item]] if item in USED else []
             elif item:
-                text = f"Get |cRXP_LOOT_{item}|r. Check the quest log for where{need}"
+                text = f"Get {many}|cRXP_LOOT_{item}|r. Check the quest log for where{need}"
             else:
                 text = "Do what the quest log asks here" if n.at else "Do what the quest log asks"
+                if verb == "log":  # all there is to say what, and how many
+                    text += f": {clean(self.w.text(q)).rstrip('.')}"
             if title not in told.setdefault(text, []):
                 told[text].append(title)
             source = self.w.quests[q].get("sourceItemId")
@@ -2401,7 +2506,8 @@ class Writer:
                 done += [(q, g["index"]) for g in self.w.goals(q)]
             elif self.last_part_of(q) not in group:
                 extra.append(f"+{title}: part {goal['index']} done" if len(group) == 1 else f"*{title} has more parts after this")
-        texts = [f"{text} ({', '.join(titles)})" for text, titles in told.items()]
+        each = lambda text, titles: ", for each" if len(titles) > 1 and re.search(r"\b\d+ \|cRXP_LOOT", text) else ""  # noqa: E731
+        texts = [f"{text} ({', '.join(titles)}{each(text, titles)})" for text, titles in told.items()]
         if first.dungeon:  # all that one enemy drops in one line
             loot: dict[str, list[str]] = {}
             for text in texts:
@@ -2809,10 +2915,11 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
     spots = [guide.nodes[i] for i in order if guide.nodes[i].at and guide.nodes[i].quest]
     first = next((n.at for n in [n for n in spots if not guide.tags(n.quest)] + spots), None)
     bring = [
-        f"*Bring {clean(goal['item'])} for {clean(w.quests[q]['name'])}"
+        f"*Bring {some(w.amount(q, goal))}{clean(goal['item'])} for {clean(w.quests[q]['name'])}"
         for q in sorted(guide.quests) for goal in w.goals(q) if goal["verb"] == "bring" and not w.tags(q)
         and (not guide.to_the_door or q in guide.first_visit | {n.quest for n in guide.nodes})
     ]
+    bring += [f"*Bring {what} for {clean(w.quests[q]['name'])}" for q in sorted(guide.quests & BESIDES.keys()) if not w.tags(q) for what in BESIDES[q]]
     if not first or (levels[0] == levels[-1] and not bring):
         return None
     if levels[0] == levels[-1]:

@@ -118,7 +118,7 @@ step
     .maxlevel 56
 step
     .goto Feralas,58.19,57.76
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
     .complete -3520,1
     .use 10699
     .target Screecher Spirit
@@ -126,7 +126,7 @@ step
     .maxlevel 55
 step
     .goto Tanaris,34.79,43.70
-    >>Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
+    >>Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot 5 |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
     .complete -82,1
     .mob Centipaar Stinger
     .mob Centipaar Wasp
@@ -144,8 +144,8 @@ step
     .maxlevel 58
 step
     .goto Tanaris,58.53,37.45
-    >>Kill |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
-    >>Kill |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
+    >>Kill 6 |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
+    >>Kill 10 |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
     .complete -1691,2
     .complete -1691,3
     .mob Wastewander Assassin
@@ -161,7 +161,7 @@ step
     .maxlevel 57
 step
     .goto Tanaris,63.71,38.62
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
+    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
     .complete -1707,1
     .mob Wastewander Rogue
     .mob Wastewander Thief
@@ -170,7 +170,7 @@ step
     .maxlevel 55
 step
     .goto Tanaris,63.71,38.62
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
+    >>Kill 8 |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
     .complete -1691,1
     .mob Wastewander Rogue
     .isOnQuest 1691
@@ -198,11 +198,11 @@ step
     .maxlevel 56
 step
     .goto Tanaris,74.31,46.49
-    >>Kill |cRXP_ENEMY_Southsea Freebooter|r (Southsea Shakedown)
-    >>Kill |cRXP_ENEMY_Southsea Swashbuckler|r, |cRXP_ENEMY_Southsea Dock Worker|r or |cRXP_ENEMY_Southsea Freebooter|r. Loot |cRXP_LOOT_Southsea Pirate Hat|r (Pirate Hats Ahoy!)
-    >>Kill |cRXP_ENEMY_Southsea Pirate|r (Southsea Shakedown)
-    >>Kill |cRXP_ENEMY_Southsea Dock Worker|r (Southsea Shakedown)
-    >>Kill |cRXP_ENEMY_Southsea Swashbuckler|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Freebooter|r (Southsea Shakedown)
+    >>Kill |cRXP_ENEMY_Southsea Swashbuckler|r, |cRXP_ENEMY_Southsea Dock Worker|r or |cRXP_ENEMY_Southsea Freebooter|r. Loot 20 |cRXP_LOOT_Southsea Pirate Hat|r (Pirate Hats Ahoy!)
+    >>Kill 10 |cRXP_ENEMY_Southsea Pirate|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Dock Worker|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Swashbuckler|r (Southsea Shakedown)
     .complete -8366,2
     .complete -8365,1
     .complete -8366,1
@@ -320,7 +320,7 @@ step
     .target Marvon Rivetseeker
 step
     .goto Tanaris,46.50,64.20
-    >>Open |cRXP_PICK_Gahz'ridian|r. Loot |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
+    >>Open |cRXP_PICK_Gahz'ridian|r. Loot 30 |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
     .complete 3161,1
 step
     .goto Tanaris,55.96,71.17

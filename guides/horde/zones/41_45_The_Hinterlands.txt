@@ -140,12 +140,12 @@ step
     .target Smith Slagtree
 step
     .goto The Hinterlands,69.22,53.89
-    >>Kill |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
+    >>Kill 15 |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
     .complete 7828,1
     .mob Silvermane Stalker
 step
     .goto The Hinterlands,70.45,47.49
-    >>Kill |cRXP_ENEMY_Vilebranch Scalper|r (Cannibalistic Cousins)
+    >>Kill 30 |cRXP_ENEMY_Vilebranch Scalper|r (Cannibalistic Cousins)
     .complete 7844,1
     .mob Vilebranch Scalper
 step
@@ -154,7 +154,7 @@ step
     .complete 7839,1
 step
     .goto The Hinterlands,53.60,49.20
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r (Hunt the Savages)
+    >>Kill 20 |cRXP_ENEMY_Savage Owlbeast|r (Hunt the Savages)
     .complete 7829,1
     .mob Savage Owlbeast
 step
@@ -168,17 +168,17 @@ step
     .accept 485 >>Accept Find OOX-09/HL!
 step
     .goto The Hinterlands,47.56,66.49
-    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
+    >>Kill 15 |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
     .complete 7844,2
     .mob Vilebranch Soothsayer
 step
     .goto The Hinterlands,39.86,50.59
-    >>Kill |cRXP_ENEMY_Silvermane Howler|r (Stalking the Stalkers)
+    >>Kill 15 |cRXP_ENEMY_Silvermane Howler|r (Stalking the Stalkers)
     .complete 7828,2
     .mob Silvermane Howler
 step
     .goto The Hinterlands,31.83,48.34
-    >>Kill |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
+    >>Kill 15 |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
     .complete 7841,1
     .mob Highvale Scout
 step
@@ -196,20 +196,20 @@ step
     .isQuestTurnedIn 650
 step
     .goto The Hinterlands,31.08,47.87
-    >>Kill |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
-    >>Kill |cRXP_ENEMY_Highvale Outrunner|r (Message to the Wildhammer)
+    >>Kill 15 |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
+    >>Kill 15 |cRXP_ENEMY_Highvale Outrunner|r (Message to the Wildhammer)
     .complete 7841,4
     .complete 7841,2
     .mob Highvale Marksman
     .mob Highvale Outrunner
 step
     .goto The Hinterlands,47.17,40.35
-    >>Open |cRXP_PICK_Horde Supply Crate|r. Loot |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
+    >>Open |cRXP_PICK_Horde Supply Crate|r. Loot 10 |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
     .complete 77,1
     .isOnQuest 77
 step
     .goto The Hinterlands,30.80,47.61
-    >>Kill |cRXP_ENEMY_Highvale Ranger|r (Message to the Wildhammer)
+    >>Kill 15 |cRXP_ENEMY_Highvale Ranger|r (Message to the Wildhammer)
     .complete 7841,3
     .mob Highvale Ranger
 step
@@ -254,7 +254,7 @@ step
 step
     .goto The Hinterlands,60.60,52.20
     >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot 10 |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
     .complete 7830,1
     .complete 7842,1
     .mob Razorbeak Skylord

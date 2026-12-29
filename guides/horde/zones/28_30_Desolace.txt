@@ -89,7 +89,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,74.44,24.35
-    >>Kill |cRXP_ENEMY_Hatefury Felsworn|r (Befouled by Satyr)
+    >>Kill 7 |cRXP_ENEMY_Hatefury Felsworn|r (Befouled by Satyr)
     .complete -1434,2
     .mob Hatefury Felsworn
     .isOnQuest 1434
@@ -112,7 +112,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,77.57,22.22
-    >>Kill |cRXP_ENEMY_Hatefury Betrayer|r (Befouled by Satyr)
+    >>Kill 7 |cRXP_ENEMY_Hatefury Betrayer|r (Befouled by Satyr)
     .complete -1434,3
     .mob Hatefury Betrayer
     .isOnQuest 1434
@@ -126,7 +126,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,76.02,19.85
-    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r (Befouled by Satyr)
+    >>Kill 7 |cRXP_ENEMY_Hatefury Hellcaller|r (Befouled by Satyr)
     .complete -1434,4
     .mob Hatefury Hellcaller
     .isOnQuest 1434
@@ -140,7 +140,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,73.55,19.11
-    >>Kill |cRXP_ENEMY_Hatefury Rogue|r (Befouled by Satyr)
+    >>Kill 7 |cRXP_ENEMY_Hatefury Rogue|r (Befouled by Satyr)
     .complete -1434,1
     .mob Hatefury Rogue
     .isOnQuest 1434
@@ -154,7 +154,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,54.80,27.79
-    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r. Loot |cRXP_LOOT_Infused Burning Gem|r. You need |cRXP_LOOT_Burning Gem|r for this, which the quest gives you (The Burning of Spirits)
+    >>Kill |cRXP_ENEMY_Burning Blade Felsworn|r, |cRXP_ENEMY_Burning Blade Augur|r or |cRXP_ENEMY_Burning Blade Adept|r. Loot 15 |cRXP_LOOT_Infused Burning Gem|r. You need |cRXP_LOOT_Burning Gem|r for this, which the quest gives you (The Burning of Spirits)
     .complete -1435,1
     .use 6436
     .mob Burning Blade Felsworn

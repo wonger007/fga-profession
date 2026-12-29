@@ -116,8 +116,8 @@ step
     .maxlevel 50
 step
     .goto Badlands,56.66,60.97
-    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Coyote Jawbone|r (Coyote Thieves)
-    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
+    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot 30 |cRXP_LOOT_Coyote Jawbone|r (Coyote Thieves)
+    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot 10 |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
     .complete -1419,1
     .complete -2258,2
     .mob Feral Crag Coyote
@@ -125,7 +125,7 @@ step
     .maxlevel 48
 step
     .goto Badlands,56.66,60.97
-    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Coyote Jawbone|r (Coyote Thieves)
+    >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot 30 |cRXP_LOOT_Coyote Jawbone|r (Coyote Thieves)
     .complete -1419,1
     .mob Feral Crag Coyote
     .isOnQuest 1419
@@ -166,7 +166,7 @@ step
     .maxlevel 51
 step
     .goto Badlands,42.92,82.01
-    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Large Stone Slab|r (Study of the Elements: Rock)
+    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot 3 |cRXP_LOOT_Large Stone Slab|r (Study of the Elements: Rock)
     .complete -711,1
     .mob Rock Elemental
     .isOnQuest 711
@@ -203,8 +203,8 @@ step
     .maxlevel 52
 step
     .goto Badlands,15.04,61.82
-    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot |cRXP_LOOT_Buzzard Wing|r (Barbecued Buzzard Wings)
-    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot |cRXP_LOOT_Buzzard Gizzard|r (Badlands Reagent Run)
+    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot 4 |cRXP_LOOT_Buzzard Wing|r (Barbecued Buzzard Wings)
+    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot 5 |cRXP_LOOT_Buzzard Gizzard|r (Badlands Reagent Run)
     .complete -703,1
     .complete -2258,1
     .mob Giant Buzzard
@@ -212,7 +212,7 @@ step
     .maxlevel 48
 step
     .goto Badlands,15.04,61.82
-    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot |cRXP_LOOT_Buzzard Wing|r (Barbecued Buzzard Wings)
+    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot 4 |cRXP_LOOT_Buzzard Wing|r (Barbecued Buzzard Wings)
     .complete -703,1
     .mob Giant Buzzard
     .isOnQuest 703
@@ -237,14 +237,14 @@ step
     .maxlevel 50
 step
     .goto Badlands,4.11,79.91
-    >>Kill |cRXP_ENEMY_Greater Rock Elemental|r. Loot |cRXP_LOOT_Bracers of Rock Binding|r (Study of the Elements: Rock)
+    >>Kill |cRXP_ENEMY_Greater Rock Elemental|r. Loot 5 |cRXP_LOOT_Bracers of Rock Binding|r (Study of the Elements: Rock)
     .complete -712,1
     .mob Greater Rock Elemental
     .isOnQuest 712
     .maxlevel 52
 step
     .goto Badlands,4.11,79.91
-    >>Kill |cRXP_ENEMY_Greater Rock Elemental|r or |cRXP_ENEMY_Rumbler|r. Loot |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
+    >>Kill |cRXP_ENEMY_Greater Rock Elemental|r or |cRXP_ENEMY_Rumbler|r. Loot 5 |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
     .complete -2258,3
     .mob Greater Rock Elemental
     .mob Rumbler
@@ -340,14 +340,14 @@ step
 step
     .goto Badlands,39.34,18.82
     >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot 12 |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     .complete -709,1
     .complete -2202,1
     .isOnQuest 709,2202
     .maxlevel 50
 step
     .goto Badlands,37.57,15.26
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot 12 |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     .complete -2202,1
     .isOnQuest 2202
     .xp <51,1
@@ -364,7 +364,7 @@ step
     .maxlevel 51
 step
     .goto Badlands,49.89,68.38
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Indurium Flake|r (Indurium)
+    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot 10 |cRXP_LOOT_Indurium Flake|r (Indurium)
     .complete -1108,1
     .mob Stonevault Bonesnapper
     .mob Stonevault Shaman

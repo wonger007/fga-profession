@@ -86,9 +86,9 @@ step
     .maxlevel 33
 step
     .goto The Barrens,49.18,84.13
-    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Nitroglycerin|r (Revenge of Gann)
-    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Wood Pulp|r (Revenge of Gann)
-    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot |cRXP_LOOT_Sodium Nitrate|r (Revenge of Gann)
+    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot 6 |cRXP_LOOT_Nitroglycerin|r (Revenge of Gann)
+    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot 6 |cRXP_LOOT_Wood Pulp|r (Revenge of Gann)
+    >>Kill |cRXP_ENEMY_Bael'dun Soldier|r, |cRXP_ENEMY_Bael'dun Rifleman|r or |cRXP_ENEMY_Bael'dun Officer|r. Loot 6 |cRXP_LOOT_Sodium Nitrate|r (Revenge of Gann)
     .complete -846,1
     .complete -846,2
     .complete -846,3

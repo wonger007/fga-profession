@@ -37,7 +37,7 @@ step
     .maxlevel 15
 step
     .goto Durotar,65.56,84.74
-    >>Open |cRXP_PICK_Forgotten Loa Idol|r. Loot |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
+    >>Open |cRXP_PICK_Forgotten Loa Idol|r. Loot 8 |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
     .complete -97225,1
     .isOnQuest 97225
     .maxlevel 14
@@ -50,7 +50,7 @@ step
 step
     .goto Durotar,67.55,87.81
     >>Kill |cRXP_ENEMY_Zalazane|r. Loot |cRXP_LOOT_Zalazane's Head|r (Zalazane)
-    >>Kill |cRXP_ENEMY_Voodoo Troll|r (Zalazane)
+    >>Kill 8 |cRXP_ENEMY_Voodoo Troll|r (Zalazane)
     *Zalazane has more parts after this
     +Done here
     .mob Zalazane
@@ -59,7 +59,7 @@ step
     .maxlevel 15
 step
     .goto Durotar,67.14,84.99
-    >>Kill |cRXP_ENEMY_Hexed Troll|r (Zalazane)
+    >>Kill 8 |cRXP_ENEMY_Hexed Troll|r (Zalazane)
     .complete -826,1
     .complete -826,2
     .complete -826,3
@@ -122,7 +122,7 @@ step
     .maxlevel 13
 step
     .goto Durotar,58.38,26.21
-    >>Kill |cRXP_ENEMY_Spitelash Scout|r or |cRXP_ENEMY_Spitelash Attendant|r. Loot |cRXP_LOOT_Naga Spinefin|r (Threat from Below)
+    >>Kill |cRXP_ENEMY_Spitelash Scout|r or |cRXP_ENEMY_Spitelash Attendant|r. Loot 9 |cRXP_LOOT_Naga Spinefin|r (Threat from Below)
     .complete -99051,1
     .mob Spitelash Scout
     .mob Spitelash Attendant
@@ -143,7 +143,7 @@ step
 step
     .goto Durotar,68.81,71.78
     >>Kill |cRXP_ENEMY_Bloodtalon Matriarch|r. Loot |cRXP_LOOT_Bloodtalon Matriarch Eggs|r (Bloodtalon Matriarch)
-    >>Open |cRXP_PICK_Taillasher Eggs|r. Loot |cRXP_LOOT_Taillasher Egg|r (Break a Few Eggs)
+    >>Open |cRXP_PICK_Taillasher Eggs|r. Loot 3 |cRXP_LOOT_Taillasher Egg|r (Break a Few Eggs)
     .complete -97223,1
     .complete -815,1
     .mob Bloodtalon Matriarch
@@ -171,8 +171,8 @@ step
     .target Xar'Ti
 step
     .goto Durotar,46.40,49.00
-    >>Kill |cRXP_ENEMY_Razormane Scout|r (Encroachment)
-    >>Kill |cRXP_ENEMY_Razormane Quilboar|r (Encroachment)
+    >>Kill 4 |cRXP_ENEMY_Razormane Scout|r (Encroachment)
+    >>Kill 4 |cRXP_ENEMY_Razormane Quilboar|r (Encroachment)
     .complete -837,2
     .complete -837,1
     .mob Razormane Scout
@@ -181,8 +181,8 @@ step
     .maxlevel 15
 step
     .goto Durotar,43.20,39.40
-    >>Kill |cRXP_ENEMY_Razormane Battleguard|r (Encroachment)
-    >>Kill |cRXP_ENEMY_Razormane Dustrunner|r (Encroachment)
+    >>Kill 4 |cRXP_ENEMY_Razormane Battleguard|r (Encroachment)
+    >>Kill 4 |cRXP_ENEMY_Razormane Dustrunner|r (Encroachment)
     .complete -837,4
     .complete -837,3
     .mob Razormane Battleguard
@@ -212,7 +212,7 @@ step
     .maxlevel 16
 step
     .goto Durotar,50.09,25.75
-    >>Open |cRXP_PICK_Stolen Supply Sack|r. Loot |cRXP_LOOT_Sack of Supplies|r (Winds in the Desert)
+    >>Open |cRXP_PICK_Stolen Supply Sack|r. Loot 5 |cRXP_LOOT_Sack of Supplies|r (Winds in the Desert)
     .complete -834,1
     .isOnQuest 834
     .maxlevel 14
@@ -251,7 +251,7 @@ step
     .maxlevel 16
 step
     .goto Durotar,39.63,28.11
-    >>Kill |cRXP_ENEMY_Thunder Lizard|r, |cRXP_ENEMY_Lightning Hide|r or |cRXP_ENEMY_Halikor|r (elite, bring help). Loot |cRXP_LOOT_Charged Thunder Lizard Organ|r (Stormy Potential)
+    >>Kill |cRXP_ENEMY_Thunder Lizard|r, |cRXP_ENEMY_Lightning Hide|r or |cRXP_ENEMY_Halikor|r (elite, bring help). Loot 5 |cRXP_LOOT_Charged Thunder Lizard Organ|r (Stormy Potential)
     .complete -97282,1
     .mob Thunder Lizard
     .mob Lightning Hide
@@ -265,7 +265,7 @@ step
     .target Misha Tor'kren
 step
     .goto Durotar,52.81,24.29
-    >>Kill |cRXP_ENEMY_Dustwind Savage|r (Securing the Lines)
+    >>Kill 12 |cRXP_ENEMY_Dustwind Savage|r (Securing the Lines)
     .complete -835,1
     .mob Dustwind Savage
     .isOnQuest 835
@@ -279,7 +279,7 @@ step
     .maxlevel 16
 step
     .goto Durotar,52.01,21.41
-    >>Kill |cRXP_ENEMY_Dustwind Storm Witch|r (Securing the Lines)
+    >>Kill 8 |cRXP_ENEMY_Dustwind Storm Witch|r (Securing the Lines)
     .complete -835,2
     .mob Dustwind Storm Witch
     .isOnQuest 835

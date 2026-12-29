@@ -67,7 +67,7 @@ step
     .maxlevel 48
 step
     .goto Desolace,52.18,58.57
-    >>Open |cRXP_PICK_Kodo Bones|r. Loot |cRXP_LOOT_Kodo Bone|r (Bone Collector)
+    >>Open |cRXP_PICK_Kodo Bones|r. Loot 10 |cRXP_LOOT_Kodo Bone|r (Bone Collector)
     .complete -5501,1
     .isOnQuest 5501
     .maxlevel 48
@@ -120,7 +120,7 @@ step
     .maxlevel 52
 step
     .goto Desolace,28.13,55.59
-    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot 10 |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
     *Shadowshard Fragments: keep it, you turn it in when you go to Archmage Tervosh in Dustwallow Marsh
     .complete -7070,1
     .mob Shadowshard Smasher
@@ -146,8 +146,8 @@ step
     .target Umarak
 step
     .goto Desolace,51.79,83.52
-    >>Kill |cRXP_ENEMY_Doomwarder Captain|r or |cRXP_ENEMY_Kaskk|r. Loot |cRXP_LOOT_Doomwarder Blood|r (Reagents for Reclaimers Inc.)
-    >>Kill |cRXP_ENEMY_Nether Sorceress|r or |cRXP_ENEMY_Nether Sister|r. Loot |cRXP_LOOT_Nether Wing|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Doomwarder Captain|r or |cRXP_ENEMY_Kaskk|r. Loot 10 |cRXP_LOOT_Doomwarder Blood|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Nether Sorceress|r or |cRXP_ENEMY_Nether Sister|r. Loot 10 |cRXP_LOOT_Nether Wing|r (Reagents for Reclaimers Inc.)
     .complete -1466,3
     .complete -1466,2
     .mob Doomwarder Captain
@@ -158,8 +158,8 @@ step
     .maxlevel 50
 step
     .goto Desolace,63.86,88.83
-    >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
-    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
+    >>Kill 30 |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
+    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot 8 |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
     .complete -261,1
     .complete -6134,1
     .use 15848
@@ -176,7 +176,7 @@ step
     .maxlevel 50
 step
     .goto Desolace,69.28,76.40
-    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
+    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot 5 |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
     .complete -93224,1
     .mob Magram Guardian
     .mob Magram Stormer
@@ -185,7 +185,7 @@ step
     .maxlevel 50
 step
     .goto Desolace,56.88,75.49
-    >>Kill |cRXP_ENEMY_Mage Hunter|r. Loot |cRXP_LOOT_Felhound Brain|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Mage Hunter|r. Loot 10 |cRXP_LOOT_Felhound Brain|r (Reagents for Reclaimers Inc.)
     .complete -1466,1
     .mob Mage Hunter
     .isOnQuest 1466

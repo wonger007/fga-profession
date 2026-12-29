@@ -52,7 +52,7 @@ step
     .maxlevel 28
 step
     .goto Wetlands,48.40,62.15
-    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
+    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot 6 |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
     .complete -466,1
     .isOnQuest 466
     .maxlevel 28

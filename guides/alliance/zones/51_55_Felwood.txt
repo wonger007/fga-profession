@@ -69,19 +69,19 @@ step
     .isQuestTurnedIn 8460
 step
     .goto Felwood,49.64,84.69
-    >>Kill |cRXP_ENEMY_Felpaw Wolf|r. Loot |cRXP_LOOT_Putrescent Wolf Organs|r (A Sampling of Putrescence)
+    >>Kill |cRXP_ENEMY_Felpaw Wolf|r. Loot 10 |cRXP_LOOT_Putrescent Wolf Organs|r (A Sampling of Putrescence)
     .complete 86577,2
     .mob Felpaw Wolf
 step
     .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot |cRXP_LOOT_Silvery Claws|r (Silver Heart)
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot 11 |cRXP_LOOT_Silvery Claws|r (Silver Heart)
     .complete 4084,1
     .mob Angerclaw Mauler
     .mob Felpaw Scavenger
     .isOnQuest 4084
 step
     .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot 8 |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
     .complete 86577,1
     .mob Angerclaw Mauler
 step
@@ -126,9 +126,9 @@ step
     .mob Xavathras
 step
     .goto Felwood,36.90,66.85
-    >>Kill |cRXP_ENEMY_Jadefire Rogue|r (The Corruption of the Jadefire)
-    >>Kill |cRXP_ENEMY_Jadefire Felsworn|r (The Corruption of the Jadefire)
-    >>Kill |cRXP_ENEMY_Jadefire Shadowstalker|r (The Corruption of the Jadefire)
+    >>Kill 9 |cRXP_ENEMY_Jadefire Rogue|r (The Corruption of the Jadefire)
+    >>Kill 11 |cRXP_ENEMY_Jadefire Felsworn|r (The Corruption of the Jadefire)
+    >>Kill 9 |cRXP_ENEMY_Jadefire Shadowstalker|r (The Corruption of the Jadefire)
     .complete 4421,3
     .complete 4421,1
     .complete 4421,2
@@ -181,8 +181,8 @@ step
 step
     .goto Felwood,41.03,41.96
     >>Explore the craters in Shatter Scar Vale (Verifying the Corruption)
-    >>Kill |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
-    >>Kill |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
+    >>Kill 2 |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
+    >>Kill 2 |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
     .complete 5156,1
     .complete 5156,2
     .complete 5156,3
@@ -202,9 +202,9 @@ step
     .mob Xavaric
 step
     .goto Felwood,41.63,19.60
-    >>Kill |cRXP_ENEMY_Jadefire Betrayer|r (Further Corruption)
-    >>Kill |cRXP_ENEMY_Jadefire Hellcaller|r (Further Corruption)
-    >>Kill |cRXP_ENEMY_Jadefire Trickster|r (Further Corruption)
+    >>Kill 8 |cRXP_ENEMY_Jadefire Betrayer|r (Further Corruption)
+    >>Kill 8 |cRXP_ENEMY_Jadefire Hellcaller|r (Further Corruption)
+    >>Kill 8 |cRXP_ENEMY_Jadefire Trickster|r (Further Corruption)
     .complete 4906,2
     .complete 4906,1
     .complete 4906,3
@@ -220,7 +220,7 @@ step
     .isOnQuest 4084
 step
     .goto Felwood,58.06,20.35
-    >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
+    >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot 15 |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
     .complete 4101,1
     .mob Warpwood Moss Flayer
     .mob Warpwood Shredder
@@ -263,9 +263,9 @@ step
     .isOnQuest 87346
 step
     .goto Felwood,62.67,9.94
-    >>Kill |cRXP_ENEMY_Deadwood Den Watcher|r (Deadwood of the North)
-    >>Kill |cRXP_ENEMY_Deadwood Avenger|r (Deadwood of the North)
-    >>Kill |cRXP_ENEMY_Deadwood Shaman|r (Deadwood of the North)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Den Watcher|r (Deadwood of the North)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Avenger|r (Deadwood of the North)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Shaman|r (Deadwood of the North)
     .complete 8461,1
     .complete 8461,2
     .complete 8461,3
@@ -288,7 +288,7 @@ step
 step
     .goto Felwood,40.66,85.54
     >>Kill |cRXP_ENEMY_Jadefire Satyr|r, |cRXP_ENEMY_Felpaw Wolf|r or |cRXP_ENEMY_Jadefire Felsworn|r. Loot |cRXP_LOOT_Corrupted Soul Shard|r (Salve via Hunting)
-    >>Kill |cRXP_ENEMY_Jadefire Satyr|r or |cRXP_ENEMY_Jadefire Felsworn|r. Loot |cRXP_LOOT_Jadefire Felbind|r (Flute of Xavaric)
+    >>Kill |cRXP_ENEMY_Jadefire Satyr|r or |cRXP_ENEMY_Jadefire Felsworn|r. Loot 5 |cRXP_LOOT_Jadefire Felbind|r (Flute of Xavaric)
     .complete 5882,1
     .complete 939,1
     .mob Jadefire Satyr

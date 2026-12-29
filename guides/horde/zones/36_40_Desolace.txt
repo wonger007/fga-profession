@@ -77,7 +77,7 @@ step
     .maxlevel 50
 step
     .goto Desolace,69.28,76.40
-    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
+    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot 5 |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
     .complete -93225,1
     .mob Magram Guardian
     .mob Magram Stormer
@@ -86,7 +86,7 @@ step
     .maxlevel 50
 step
     .goto Desolace,64.18,91.63
-    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
+    >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot 8 |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
     .complete -6134,1
     .use 15848
     .mob Centaur Spectre
@@ -115,7 +115,7 @@ step
     *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
 step
     .goto Desolace,28.13,55.59
-    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot 10 |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
     *Shadowshard Fragments: keep it, you turn it in when you go to Uthel'nay in Orgrimmar
     .complete -7068,1
     .mob Shadowshard Smasher
@@ -154,7 +154,7 @@ step
     .target Hornizz Brimbuzzle
 step
     .goto Desolace,52.18,58.57
-    >>Open |cRXP_PICK_Kodo Bones|r. Loot |cRXP_LOOT_Kodo Bone|r (Bone Collector)
+    >>Open |cRXP_PICK_Kodo Bones|r. Loot 10 |cRXP_LOOT_Kodo Bone|r (Bone Collector)
     .complete -5501,1
     .isOnQuest 5501
     .maxlevel 48

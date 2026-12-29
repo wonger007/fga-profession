@@ -29,15 +29,15 @@ step
     .isOnQuest 6401
 step
     .goto Stonetalon Mountains,66.84,51.26
-    >>Kill |cRXP_ENEMY_Venture Co. Logger|r (Goblin Invaders)
+    >>Kill 15 |cRXP_ENEMY_Venture Co. Logger|r (Goblin Invaders)
     .complete -1062,1
     .mob Venture Co. Logger
     .isOnQuest 1062
     .maxlevel 25
 step
     .goto Stonetalon Mountains,82.80,86.18
-    >>Kill |cRXP_ENEMY_Grimtotem Ruffian|r (Avenge My Village)
-    >>Kill |cRXP_ENEMY_Grimtotem Mercenary|r (Avenge My Village)
+    >>Kill 8 |cRXP_ENEMY_Grimtotem Ruffian|r (Avenge My Village)
+    >>Kill 6 |cRXP_ENEMY_Grimtotem Mercenary|r (Avenge My Village)
     .complete -6548,1
     .complete -6548,2
     .mob Grimtotem Ruffian
@@ -59,7 +59,7 @@ step
     .maxlevel 24
 step
     .goto Stonetalon Mountains,76.34,86.67
-    >>Kill |cRXP_ENEMY_Grimtotem Brute|r (Kill Grundig Darkcloud)
+    >>Kill 6 |cRXP_ENEMY_Grimtotem Brute|r (Kill Grundig Darkcloud)
     .complete -6629,2
     .mob Grimtotem Brute
     .isOnQuest 6629
@@ -105,7 +105,7 @@ step
     .maxlevel 25
 step
     .goto Stonetalon Mountains,59.63,91.49
-    >>Open |cRXP_PICK_Resonite Crystal|r. Loot |cRXP_LOOT_Resonite Crystal|r (Boulderslide Ravine)
+    >>Open |cRXP_PICK_Resonite Crystal|r. Loot 10 |cRXP_LOOT_Resonite Crystal|r (Boulderslide Ravine)
     +Boulderslide Ravine: part 1 done
     .isOnQuest 6421
     .maxlevel 24
@@ -143,8 +143,8 @@ step
     .target Mor'rogal
 step
     .goto Stonetalon Mountains,53.70,74.14
-    >>Kill |cRXP_ENEMY_Deepmoss Venomspitter|r (Blood Feeders)
-    >>Kill |cRXP_ENEMY_Deepmoss Creeper|r (Blood Feeders)
+    >>Kill 7 |cRXP_ENEMY_Deepmoss Venomspitter|r (Blood Feeders)
+    >>Kill 10 |cRXP_ENEMY_Deepmoss Creeper|r (Blood Feeders)
     .complete -6461,2
     .complete -6461,1
     .mob Deepmoss Venomspitter
@@ -211,7 +211,7 @@ step
     .maxlevel 30
 step
     .goto Stonetalon Mountains,48.05,39.76
-    >>Open |cRXP_PICK_Gaea Seed|r. Loot |cRXP_LOOT_Gaea Seed|r (Cycle of Rebirth)
+    >>Open |cRXP_PICK_Gaea Seed|r. Loot 10 |cRXP_LOOT_Gaea Seed|r (Cycle of Rebirth)
     .complete -6301,1
     .isOnQuest 6301
     .maxlevel 30

@@ -121,14 +121,14 @@ step
     .maxlevel 28
 step
     .goto Stonetalon Mountains,66.84,51.26
-    >>Kill |cRXP_ENEMY_Venture Co. Logger|r (A Gnome's Respite)
+    >>Kill 10 |cRXP_ENEMY_Venture Co. Logger|r (A Gnome's Respite)
     .complete -1071,1
     .mob Venture Co. Logger
     .isOnQuest 1071
     .maxlevel 27
 step
     .goto Stonetalon Mountains,68.11,55.31
-    >>Kill |cRXP_ENEMY_Venture Co. Deforester|r (A Gnome's Respite)
+    >>Kill 10 |cRXP_ENEMY_Venture Co. Deforester|r (A Gnome's Respite)
     .complete -1071,2
     .mob Venture Co. Deforester
     .isOnQuest 1071

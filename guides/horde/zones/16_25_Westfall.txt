@@ -54,14 +54,14 @@ step
     .maxlevel 26
 step
     .goto Westfall,44.47,8.75
-    >>Kill |cRXP_ENEMY_Murloc Coastrunner|r (The Coast Isn't Clear)
+    >>Kill 7 |cRXP_ENEMY_Murloc Coastrunner|r (The Coast Isn't Clear)
     .complete -152,1
     .mob Murloc Coastrunner
     .isOnQuest 152
     .maxlevel 25
 step
     .goto Westfall,28.44,32.85
-    >>Kill |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
+    >>Kill 7 |cRXP_ENEMY_Murloc Warrior|r (The Coast Isn't Clear)
     .complete -152,2
     .mob Murloc Warrior
     .isOnQuest 152
@@ -80,8 +80,8 @@ step
     .isQuestTurnedIn 79007
 step
     .goto Westfall,26.77,72.12
-    >>Kill |cRXP_ENEMY_Murloc Tidehunter|r (The Coast Isn't Clear)
-    >>Kill |cRXP_ENEMY_Murloc Oracle|r (The Coast Isn't Clear)
+    >>Kill 7 |cRXP_ENEMY_Murloc Tidehunter|r (The Coast Isn't Clear)
+    >>Kill 7 |cRXP_ENEMY_Murloc Oracle|r (The Coast Isn't Clear)
     .complete -152,3
     .complete -152,4
     .mob Murloc Tidehunter

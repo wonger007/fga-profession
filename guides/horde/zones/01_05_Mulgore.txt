@@ -32,8 +32,8 @@ step
 step
     .goto Mulgore,48.93,81.10
     >>Open |cRXP_PICK_Water Pitcher|r. Loot |cRXP_LOOT_Water Pitcher|r (A Humble Task)
-    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Feather|r (The Hunt Begins)
-    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Meat|r (The Hunt Begins)
+    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot 7 |cRXP_LOOT_Plainstrider Feather|r (The Hunt Begins)
+    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot 7 |cRXP_LOOT_Plainstrider Meat|r (The Hunt Begins)
     .complete -753,1
     .complete -747,2
     .complete -747,1
@@ -95,7 +95,7 @@ step
     .isQuestTurnedIn 755
 step
     .goto Mulgore,44.41,89.56
-    >>Kill |cRXP_ENEMY_Mountain Cougar|r. Loot |cRXP_LOOT_Mountain Cougar Pelt|r (The Hunt Continues)
+    >>Kill |cRXP_ENEMY_Mountain Cougar|r. Loot 10 |cRXP_LOOT_Mountain Cougar Pelt|r (The Hunt Continues)
     .complete -750,1
     .mob Mountain Cougar
     .isOnQuest 750
@@ -114,8 +114,8 @@ step
     .maxlevel 8
 step
     .goto Mulgore,51.49,79.36
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot 8 |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot 8 |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
     .complete -780,1
     .complete -780,2
     .mob Battleboar
@@ -123,7 +123,7 @@ step
     .maxlevel 8
 step
     .goto Mulgore,58.40,80.88
-    >>Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
+    >>Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot 12 |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
     .complete -757,1
     .mob Bristleback Quilboar
     .mob Bristleback Shaman
@@ -208,20 +208,20 @@ step
     .maxlevel 10
 step
     .goto Mulgore,43.81,50.80
-    >>Open |cRXP_PICK_Well Stone|r. Loot |cRXP_LOOT_Well Stone|r (Rite of Vision)
+    >>Open |cRXP_PICK_Well Stone|r. Loot 2 |cRXP_LOOT_Well Stone|r (Rite of Vision)
     .complete -771,1
     .isOnQuest 771
     .maxlevel 12
 step
     .goto Mulgore,38.69,68.60
-    >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot |cRXP_LOOT_Trophy Swoop Quill|r (Swoop Hunting)
+    >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot 8 |cRXP_LOOT_Trophy Swoop Quill|r (Swoop Hunting)
     .complete -761,1
     .mob Wiry Swoop
     .isOnQuest 761
     .maxlevel 11
 step << Tauren
     .goto Mulgore,39.99,69.50
-    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Prairie Wolf Paw|r (Poison Water)
+    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot 6 |cRXP_LOOT_Prairie Wolf Paw|r (Poison Water)
     .complete -748,1
     .mob Prairie Wolf
     .mob Chakuyak
@@ -242,7 +242,7 @@ step
     .maxlevel 10
 step << Tauren
     .goto Mulgore,48.42,81.40
-    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Talon|r (Poison Water)
+    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot 4 |cRXP_LOOT_Plainstrider Talon|r (Poison Water)
     .complete -748,2
     .mob Plainstrider
     .isOnQuest 748
@@ -261,7 +261,7 @@ step
     .target Brave Windfeather
 step
     .goto Mulgore,48.74,68.60
-    >>Open |cRXP_PICK_Ambercorn|r. Loot |cRXP_LOOT_Ambercorn|r (Rite of Vision)
+    >>Open |cRXP_PICK_Ambercorn|r. Loot 2 |cRXP_LOOT_Ambercorn|r (Rite of Vision)
     .complete -771,2
     .isOnQuest 771
     .maxlevel 12
@@ -292,7 +292,7 @@ step << Tauren
     .maxlevel 11
 step
     .goto Mulgore,48.78,63.43
-    >>Go to |cRXP_PICK_Novice Warrior|r and do what the quest asks (Sparring Match)
+    >>Go to |cRXP_PICK_Novice Warrior|r and do what the quest asks, 3 times (Sparring Match)
     .complete -99108,1
     .target Novice Warrior
     .isOnQuest 99108
@@ -342,14 +342,14 @@ step
     .target Seer Wiserunner
 step << Tauren
     .goto Mulgore,51.06,44.92
-    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Cougar Claws|r (Thunderhorn Totem)
+    >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot 6 |cRXP_LOOT_Cougar Claws|r (Thunderhorn Totem)
     .complete -756,2
     .mob Flatland Cougar
     .isOnQuest 756
     .maxlevel 12
 step << Tauren
     .goto Mulgore,50.93,49.24
-    >>Kill |cRXP_ENEMY_Prairie Stalker|r. Loot |cRXP_LOOT_Stalker Claws|r (Thunderhorn Totem)
+    >>Kill |cRXP_ENEMY_Prairie Stalker|r. Loot 6 |cRXP_LOOT_Stalker Claws|r (Thunderhorn Totem)
     .complete -756,1
     .mob Prairie Stalker
     .isOnQuest 756
@@ -432,7 +432,7 @@ step
     .target Morin Cloudstalker
 step
     .goto Mulgore,61.73,71.98
-    >>Kill |cRXP_ENEMY_Windfury Harpy|r or |cRXP_ENEMY_Windfury Wind Witch|r. Loot |cRXP_LOOT_Windfury Talon|r (Dangers of the Windfury)
+    >>Kill |cRXP_ENEMY_Windfury Harpy|r or |cRXP_ENEMY_Windfury Wind Witch|r. Loot 8 |cRXP_LOOT_Windfury Talon|r (Dangers of the Windfury)
     .complete -743,1
     .mob Windfury Harpy
     .mob Windfury Wind Witch
@@ -451,15 +451,15 @@ step
     .maxlevel 13
 step
     .goto Mulgore,36.21,65.50
-    >>Kill |cRXP_ENEMY_Palemane Tanner|r (Sharing the Land)
+    >>Kill 10 |cRXP_ENEMY_Palemane Tanner|r (Sharing the Land)
     .complete -745,1
     .mob Palemane Tanner
     .isOnQuest 745
     .maxlevel 13
 step
     .goto Mulgore,34.06,64.19
-    >>Kill |cRXP_ENEMY_Palemane Skinner|r (Sharing the Land)
-    >>Kill |cRXP_ENEMY_Palemane Poacher|r (Sharing the Land)
+    >>Kill 8 |cRXP_ENEMY_Palemane Skinner|r (Sharing the Land)
+    >>Kill 5 |cRXP_ENEMY_Palemane Poacher|r (Sharing the Land)
     .complete -745,2
     .complete -745,3
     .mob Palemane Skinner

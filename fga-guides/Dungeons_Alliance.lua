@@ -58,9 +58,9 @@ step
     #completewith inside1
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Along the way in The Hall of Thanes|r
-    >>Kill |cRXP_ENEMY_Enraged Apparition|r (The Restless Dead)
-    >>Kill |cRXP_ENEMY_Tormented Soul|r (The Restless Dead)
-    >>Open |cRXP_PICK_Dwarven Heirloom|r. Loot |cRXP_LOOT_Dwarven Heirloom|r (Important Heirlooms)
+    >>Kill 15 |cRXP_ENEMY_Enraged Apparition|r (The Restless Dead)
+    >>Kill 10 |cRXP_ENEMY_Tormented Soul|r (The Restless Dead)
+    >>Open |cRXP_PICK_Dwarven Heirloom|r. Loot 8 |cRXP_LOOT_Dwarven Heirloom|r (Important Heirlooms)
     .complete -96394,1
     .complete -96394,2
     .complete -96403,1
@@ -94,9 +94,9 @@ step
 step
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Before you leave The Hall of Thanes: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Enraged Apparition|r (The Restless Dead)
-    >>Kill |cRXP_ENEMY_Tormented Soul|r (The Restless Dead)
-    >>Open |cRXP_PICK_Dwarven Heirloom|r. Loot |cRXP_LOOT_Dwarven Heirloom|r (Important Heirlooms)
+    >>Kill 15 |cRXP_ENEMY_Enraged Apparition|r (The Restless Dead)
+    >>Kill 10 |cRXP_ENEMY_Tormented Soul|r (The Restless Dead)
+    >>Open |cRXP_PICK_Dwarven Heirloom|r. Loot 8 |cRXP_LOOT_Dwarven Heirloom|r (Important Heirlooms)
     .complete -96394,1
     .complete -96394,2
     .complete -96403,1
@@ -143,7 +143,7 @@ step
     >>Start in: |cRXP_PICK_Westfall|r
     >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
     >>|cRXP_WARN_The quests for The Deadmines, and those before them, open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
-    *Bring Rough Dynamite for A Dynamite Plan
+    *Bring 10 Rough Dynamite for A Dynamite Plan
     +Start collecting the quests
 step
     .goto Westfall,52.48,52.97
@@ -173,7 +173,7 @@ step
     .use 254545
 step
     .goto Westfall,34.67,18.42
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
     >>|cRXP_WARN_Optional|r: |cRXP_LOOT_Captain Sander's Treasure Map|r may drop here. Its quest, Captain Sander's Hidden Treasure, is not needed for The Deadmines
     .complete 92744,1
     .mob Murloc Netter
@@ -193,12 +193,12 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,30.26,47.55
-    >>Kill |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
+    >>Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
     .complete 92745,2
     .mob Riverpaw Miner
 step
     .goto Westfall,45.32,20.46
-    >>Kill |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
+    >>Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
     .complete 92745,1
     .mob Kobold Digger
 step
@@ -209,7 +209,7 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,43.42,68.19
-    >>Open |cRXP_PICK_Suspicious Crate|r. Loot |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
+    >>Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
     .complete 92747,1
 step
     .goto Westfall,52.48,52.97
@@ -233,7 +233,7 @@ step
     .target Sprite Jumpsprocket
 step
     .goto Stormwind City,61.88,30.56
-    >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    >>Bring 10 |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
     *The arrow points to your next stop
     .complete 92749,1
 step
@@ -396,7 +396,7 @@ step
     .goto Westfall,42.19,76.83
     >>Next stop: |cRXP_PICK_Westfall|r
     >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
-    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
+    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot 10 |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
     *Red Silk Bandanas: outside the instance, before you go in. There is more of it inside
     .complete 214,1
     .mob Defias Digger
@@ -405,7 +405,7 @@ step
 step
     .goto Westfall,42.22,82.61
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
-    >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
+    >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot 4 |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
     *Oh Brother..., Collecting Memories: outside the instance, before you go in
     .complete 167,1
     .complete 168,1
@@ -571,7 +571,7 @@ step
     .target Mebok Mizzyrix
 step
     .goto The Barrens,60.25,32.21
-    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r or |cRXP_ENEMY_Ishamuhale|r. Loot |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
+    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r or |cRXP_ENEMY_Ishamuhale|r. Loot 5 |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
     .complete 865,1
     .mob Sunscale Scytheclaw
     .mob Ishamuhale
@@ -599,7 +599,7 @@ step
     .mob Mad Magglish
 step
     .goto The Barrens,47.41,33.39
-    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot 20 |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     *Deviate Hides: outside the instance, before you go in. There is more of it inside
     .complete 1486,1
     .mob Deviate Creeper
@@ -607,7 +607,7 @@ step
     .mob Deviate Lurker
 step
     .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot 6 |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
     *Smart Drinks: outside the instance, before you go in. There is more of it inside
     .complete 1491,1
     .mob Devouring Ectoplasm
@@ -615,10 +615,10 @@ step
     #completewith inside1
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Along the way in Wailing Caverns|r
-    >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
     .complete -1487,1
     .complete -1487,2
     .complete -1487,3
@@ -640,10 +640,10 @@ step
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Before you leave Wailing Caverns: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
     .complete -1487,1
     .complete -1487,2
     .complete -1487,3
@@ -893,7 +893,7 @@ step
     .goto Ashenvale,13.55,12.06
     >>Next stop: |cRXP_PICK_Ashenvale|r
     >>Nearest flight point: |cRXP_PICK_Astranaar, Ashenvale|r
-    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
+    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot 8 |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
     *Researching the Corruption: outside the instance, before you go in. There is more of it inside
     .complete 1275,1
     .mob Fallenroot Satyr
@@ -902,7 +902,7 @@ step
     #completewith inside1
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot 10 |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
     .complete -1199,1
     .mob Twilight Acolyte
     .mob Twilight Reaver
@@ -911,7 +911,7 @@ step << Warlock
     #completewith inside1
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
 step
@@ -936,7 +936,7 @@ step
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r, |cRXP_ENEMY_Twilight Reaver|r or |cRXP_ENEMY_Twilight Aquamancer|r. Loot 10 |cRXP_LOOT_Twilight Pendant|r (Twilight Falls)
     .complete -1199,1
     .mob Twilight Acolyte
     .mob Twilight Reaver
@@ -944,7 +944,7 @@ step
 step << Warlock
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
 step
@@ -1047,6 +1047,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    *Bring 3 silver for The Sparklematic 5200!
     +Start collecting the quests
 step
     .goto Stormwind City,51.05,48.39
@@ -1128,7 +1129,7 @@ step
     #completewith inside2
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Along the way in Gnomeregan|r
-    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
+    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot 12 |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
     >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
     >>Kill |cRXP_ENEMY_Irradiated Slime|r, |cRXP_ENEMY_Corrosive Lurker|r or |cRXP_ENEMY_Irradiated Horror|r. Loot |cRXP_LOOT_High Potency Radioactive Fallout|r. You need |cRXP_LOOT_Heavy Leaden Collection Phial|r for this, which the quest gives you (The Only Cure is More Green Glow)
     .complete -2924,1
@@ -1153,6 +1154,7 @@ step
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2951 >>Accept The Sparklematic 5200! (level 25)
+    *The Sparklematic 5200!: you also need 3 silver
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -1223,7 +1225,7 @@ step
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Before you leave Gnomeregan: get what is still missing|r
-    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
+    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot 12 |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
     >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
     >>Kill |cRXP_ENEMY_Irradiated Slime|r, |cRXP_ENEMY_Corrosive Lurker|r or |cRXP_ENEMY_Irradiated Horror|r. Loot |cRXP_LOOT_High Potency Radioactive Fallout|r. You need |cRXP_LOOT_Heavy Leaden Collection Phial|r for this, which the quest gives you (The Only Cure is More Green Glow)
     .complete -2924,1
@@ -1435,7 +1437,7 @@ step
     #completewith inside1
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Along the way in Razorfen Kraul|r
-    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot 6 |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
     .complete -1221,1
     .use 6684
 step << Warrior
@@ -1495,7 +1497,7 @@ step
 step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Before you leave Razorfen Kraul: get what is still missing|r
-    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot 6 |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
     .complete -1221,1
     .use 6684
 step
@@ -1595,10 +1597,10 @@ step
     .target Motley Garmason
 step
     .goto Wetlands,48.01,16.61
-    >>Kill |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
+    >>Kill 15 |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
     .complete 303,1
     .complete 303,3
     .complete 303,2
@@ -1669,10 +1671,10 @@ step
     #completewith inside2
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Along the way in The Stockade|r
-    >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
+    >>Kill 10 |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot 10 |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
     .complete -387,1
     .complete -387,2
     .complete -387,3
@@ -1710,10 +1712,10 @@ step
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Before you leave The Stockade: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
-    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
+    >>Kill 10 |cRXP_ENEMY_Defias Prisoner|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Convict|r (Quell the Uprising)
+    >>Kill 8 |cRXP_ENEMY_Defias Insurgent|r (Quell the Uprising)
+    >>Kill |cRXP_ENEMY_Dextren Ward|r, |cRXP_ENEMY_Defias Prisoner|r or |cRXP_ENEMY_Defias Captive|r. Loot 10 |cRXP_LOOT_Red Wool Bandana|r (The Color of Blood)
     .complete -387,1
     .complete -387,2
     .complete -387,3
@@ -1797,12 +1799,12 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,62.55,69.85
-    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
+    >>Kill 15 |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
     .complete 276,1
     .mob Mosshide Gnoll
 step
     .goto Wetlands,63.79,63.21
-    >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
+    >>Kill 10 |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
     .complete 276,2
     .mob Mosshide Mongrel
 step
@@ -1813,14 +1815,14 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,43.06,32.88
-    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
+    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot 9 |cRXP_LOOT_Crude Flint|r (Fire Taboo)
     .complete 277,1
     .mob Mosshide Fenrunner
     .mob Mosshide Trapper
     .mob Mosshide Brute
 step
     .goto Wetlands,52.20,36.23
-    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
+    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot 6 |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
     .complete 484,1
     .mob Young Wetlands Crocolisk
 step
@@ -1831,7 +1833,7 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,54.98,37.16
-    >>Kill |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
+    >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
     .complete 275,1
     .mob Fen Creeper
 step
@@ -1866,7 +1868,7 @@ step
     #completewith inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot 4 |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
     .complete -98815,1
     .mob Shadetooth
     .mob Thicket Lurker
@@ -1911,7 +1913,7 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Before you leave Excavation Site: Wetlands: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot 4 |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
     .complete -98815,1
     .mob Shadetooth
     .mob Thicket Lurker
@@ -2021,10 +2023,10 @@ step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Along the way in City of Dalaran|r
     >>Open |cRXP_PICK_Fel Plant|r. Loot |cRXP_LOOT_Fel Infused Blossom|r (A Green Sample)
-    >>Kill |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
-    >>Kill |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
-    >>Kill |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
-    >>Get |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
+    >>Kill 8 |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
+    >>Kill 8 |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
+    >>Kill 8 |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
+    >>Get 10 |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
     .complete -92456,1
     .complete -92457,1
     .complete -92457,2
@@ -2052,10 +2054,10 @@ step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Before you leave City of Dalaran: get what is still missing|r
     >>Open |cRXP_PICK_Fel Plant|r. Loot |cRXP_LOOT_Fel Infused Blossom|r (A Green Sample)
-    >>Kill |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
-    >>Kill |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
-    >>Kill |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
-    >>Get |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
+    >>Kill 8 |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
+    >>Kill 8 |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
+    >>Kill 8 |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
+    >>Get 10 |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
     .complete -92456,1
     .complete -92457,1
     .complete -92457,2
@@ -2123,7 +2125,7 @@ step
     .target Brother Anton
 step
     .goto Desolace,63.86,88.83
-    >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
+    >>Kill 30 |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
     .complete 261,1
     .mob Undead Ravager
 step
@@ -2432,8 +2434,8 @@ step
     .target Myriam Moonsinger
 step
     .goto The Barrens,47.30,89.89
-    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
-    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
+    >>Kill 8 |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
+    >>Kill 8 |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
     .complete 6626,1
     .complete 6626,3
@@ -2441,7 +2443,7 @@ step
     .mob Death's Head Cultist
 step
     .goto The Barrens,47.05,91.74
-    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    >>Kill 8 |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
     .complete 6626,2
     .mob Razorfen Thornweaver
@@ -2536,7 +2538,7 @@ step
     >>Start in: |cRXP_PICK_Loch Modan|r
     >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>|cRXP_WARN_The quests for Uldaman, and those before them, open between level 30 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
-    *Bring Silver Bar for Lore for a Price
+    *Bring 5 Silver Bar for Lore for a Price
     +Start collecting the quests
 step << Mage
     #completewith travel2
@@ -2659,7 +2661,7 @@ step
     .accept 739 >>Accept Murdaloc
 step
     .goto Badlands,50.93,67.70
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
+    >>Kill 12 |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
     .complete 739,2
     .mob Stonevault Bonesnapper
 step
@@ -2726,7 +2728,7 @@ step
     .target Talvash del Kissel
 step
     .goto Ironforge,36.38,3.61
-    >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
+    >>Bring 5 |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
     *The arrow points to your next stop
     .complete 2199,1
 step
@@ -2768,8 +2770,8 @@ step
     .goto Badlands,47.40,10.80
     >>Next stop: |cRXP_PICK_Badlands|r
     >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     *Power Stones: outside the instance, before you go in. There is more of it inside
     .complete 2418,1
     .complete 2418,2
@@ -2779,14 +2781,14 @@ step
 step
     .goto Badlands,39.34,18.82
     >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot 12 |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     *Solution to Doom: outside the instance, before you go in
     *Uldaman Reagent Run: outside the instance, before you go in. There is more of it inside
     .complete 709,1
     .complete 17,1
 step
     .goto Badlands,35.52,16.36
-    >>Open |cRXP_PICK_Carved Stone Urn|r. Loot |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
+    >>Open |cRXP_PICK_Carved Stone Urn|r. Loot 4 |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
     *Agmond's Fate: outside the instance, before you go in
     .complete 704,1
 step
@@ -2969,7 +2971,7 @@ step
     >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>|cRXP_WARN_The quests for The Drowned City, and those before them, open between level 32 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
-    *Bring Jungle Remedy for Bad Medicine
+    *Bring 7 Jungle Remedy for Bad Medicine
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,26.95,77.21
@@ -2985,13 +2987,13 @@ step
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,44.10,9.54
-    >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    >>Bring 7 |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
     *The arrow points to your next stop
     .complete 204,1
 step
     .goto Stranglethorn Vale,44.10,9.54
     >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
-    >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
+    >>Kill 15 |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
     .complete 204,2
     .complete 203,1
     .mob Kurzen Jungle Fighter
@@ -3030,7 +3032,7 @@ step
     .target Brother Nimetz
 step
     .goto Stranglethorn Vale,46.48,39.09
-    >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
+    >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot 4 |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
     .complete 205,1
     .mob Skullsplitter Mystic
 step
@@ -3063,9 +3065,9 @@ step
     >>Open |cRXP_PICK_The Second Tablet of I'lalai|r. Loot |cRXP_LOOT_The Second Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Third Tablet of I'lalai|r. Loot |cRXP_LOOT_The Third Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Fourth Tablet of I'lalai|r. Loot |cRXP_LOOT_The Fourth Tablet of I'lalai|r (Take Two With Water)
-    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
-    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
-    >>Kill |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
+    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot 5 |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
+    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot 10 |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
+    >>Kill 3 |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
     .complete -95787,1
     .complete -95787,2
     .complete -95787,3
@@ -3102,9 +3104,9 @@ step
     >>Open |cRXP_PICK_The Second Tablet of I'lalai|r. Loot |cRXP_LOOT_The Second Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Third Tablet of I'lalai|r. Loot |cRXP_LOOT_The Third Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Fourth Tablet of I'lalai|r. Loot |cRXP_LOOT_The Fourth Tablet of I'lalai|r (Take Two With Water)
-    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
-    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
-    >>Kill |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
+    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot 5 |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
+    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot 10 |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
+    >>Kill 3 |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
     .complete -95787,1
     .complete -95787,2
     .complete -95787,3
@@ -3166,8 +3168,8 @@ step
     >>Start in: |cRXP_PICK_Alterac Mountains|r
     >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 37 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
-    *Bring Thick Leather for Key Ingredients
-    *Bring Iron Bar for Key Ingredients
+    *Bring 4 Thick Leather for Key Ingredients
+    *Bring 12 Iron Bar for Key Ingredients
     +Start collecting the quests
 step
     .goto Alterac Mountains,17.80,65.95
@@ -3184,8 +3186,8 @@ step
     .target Ashe Amberhall
 step
     .goto 2548,46.12,49.44
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
+    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete 94881,1
     .complete 94879,1
     .mob Twilight Neophyte
@@ -3211,10 +3213,10 @@ step
     .target Sergeant Riftan
 step
     .goto 2548,28.58,44.24
-    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
-    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
+    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete 94889,3
     .complete 94889,2
     .complete 94888,1
@@ -3262,7 +3264,7 @@ step
     #completewith inside1
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Along the way in Krol'dok Stronghold|r
-    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot 8 |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
     >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
     .complete -94983,1
     .complete -96771,1
@@ -3294,7 +3296,7 @@ step
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Before you leave Krol'dok Stronghold: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot 8 |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
     >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
     .complete -94983,1
     .complete -96771,1
@@ -3316,8 +3318,8 @@ step
     .target Alphonse Dumas
 step
     .goto 2548,64.46,82.03
-    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
-    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 12 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 4 |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
     .complete 94981,2
     .complete 94981,1
@@ -3537,7 +3539,7 @@ step
     .use 17693
 step
     .goto Desolace,28.13,55.59
-    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
+    >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot 10 |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
     *Shadowshard Fragments: outside the instance, before you go in
     .complete 7070,1
     .mob Shadowshard Smasher
@@ -3580,8 +3582,8 @@ step
     #completewith inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Along the way in Maraudon|r
-    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
-    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
+    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot 25 |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks, 8 times (Vyletongue Corruption)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete -7028,1
@@ -3651,8 +3653,8 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
-    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks (Vyletongue Corruption)
+    >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot 25 |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks, 8 times (Vyletongue Corruption)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
     .complete -7028,1
@@ -3896,7 +3898,7 @@ step
     .goto Feralas,58.19,57.76
     >>Next stop: |cRXP_PICK_Feralas|r
     >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
     .complete 3520,1
     .use 10699
     .target Screecher Spirit
@@ -3942,8 +3944,8 @@ step
     #completewith inside1
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Along the way in Zul'Farrak|r
-    >>Kill |cRXP_ENEMY_Scarab|r. Loot |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
-    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot |cRXP_LOOT_Troll Temper|r (Troll Temper)
+    >>Kill |cRXP_ENEMY_Scarab|r. Loot 5 |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
+    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot 20 |cRXP_LOOT_Troll Temper|r (Troll Temper)
     .complete -2865,1
     .complete -3042,1
     .mob Scarab
@@ -4005,8 +4007,8 @@ step
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Scarab|r. Loot |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
-    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot |cRXP_LOOT_Troll Temper|r (Troll Temper)
+    >>Kill |cRXP_ENEMY_Scarab|r. Loot 5 |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
+    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot 20 |cRXP_LOOT_Troll Temper|r (Troll Temper)
     .complete -2865,1
     .complete -3042,1
     .mob Scarab
@@ -4166,7 +4168,7 @@ step << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,44.60,68.54
-    >>Kill |cRXP_ENEMY_Searing Ghoul|r, |cRXP_ENEMY_Skeletal Acolyte|r or |cRXP_ENEMY_Skeletal Executioner|r. Loot |cRXP_LOOT_Minion's Scourgestone|r (Dispelling Evil)
+    >>Kill |cRXP_ENEMY_Searing Ghoul|r, |cRXP_ENEMY_Skeletal Acolyte|r or |cRXP_ENEMY_Skeletal Executioner|r. Loot 20 |cRXP_LOOT_Minion's Scourgestone|r (Dispelling Evil)
     .complete 8414,1
     .mob Searing Ghoul
     .mob Skeletal Acolyte
@@ -4235,7 +4237,7 @@ step << Druid
     .target Torwa Pathfinder
 step << Druid
     .goto Un'Goro Crater,48.33,81.52
-    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
+    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot 8 |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
     .complete 9052,1
     .mob Gorishi Wasp
     .mob Gorishi Stinger
@@ -4248,11 +4250,11 @@ step
     .target Muigin
 step << Druid
     .goto Un'Goro Crater,61.93,23.73
-    >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
+    >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot 8 |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
     .complete 9052,2
 step
     .goto Un'Goro Crater,65.54,27.82
-    >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Thresher|r. Loot |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
+    >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Thresher|r. Loot 15 |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
     .complete 4141,1
     .mob Bloodpetal Lasher
     .mob Bloodpetal Thresher
@@ -4283,7 +4285,7 @@ step
     .target Angelas Moonbreeze
 step
     .goto Feralas,43.97,36.36
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
     .complete 3520,1
     .use 10699
     .target Screecher Spirit
@@ -4295,8 +4297,8 @@ step
     .target Gregan Brewspewer
 step
     .goto Feralas,49.49,31.33
-    >>Kill |cRXP_ENEMY_Ironfur Patriarch|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
-    >>Kill |cRXP_ENEMY_Groddoc Thunderer|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Ironfur Patriarch|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Groddoc Thunderer|r. Loot 3 |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
     .complete 1452,2
     .complete 1452,3
     .mob Ironfur Patriarch
@@ -4317,7 +4319,7 @@ step
     .target Marvon Rivetseeker
 step
     .goto Tanaris,44.38,40.05
-    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot 3 |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
     .complete 1452,1
     .mob Fire Roc
 step << Druid
@@ -4486,7 +4488,7 @@ step << Mage
 step << Mage
     #label travel9
     .goto Azshara,58.02,28.18
-    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot |cRXP_LOOT_Glittering Dust|r (Magic Dust)
+    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot 10 |cRXP_LOOT_Glittering Dust|r (Magic Dust)
     .complete 8251,1
     .mob Blood Elf Reclaimer
     .mob Blood Elf Surveyor
@@ -4515,7 +4517,7 @@ step << Priest
 step << Priest
     #label travel11
     .goto Azshara,48.04,82.53
-    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
+    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot 4 |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
     .complete 8255,1
     .mob Mosshoof Courser
 step << Hunter/Priest
@@ -4580,7 +4582,7 @@ step << Hunter
 step << Hunter
     #label travel15
     .goto Azshara,85.54,11.69
-    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
+    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot 6 |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
     .complete 8231,1
     .mob Young Wavethrasher
 step << Rogue
@@ -4594,7 +4596,7 @@ step << Rogue
 step << Rogue
     #label travel16
     .goto Azshara,69.16,27.22
-    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
+    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot 10 |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
     .complete 8235,1
     .mob Forest Ooze
 step << Hunter/Priest
@@ -4625,7 +4627,7 @@ step << Mage
 step << Mage
     #label travel18
     .goto Azshara,38.12,53.04
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot 6 |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
     .complete 8252,1
     .mob Spitelash Siren
 step << Mage/Rogue
@@ -4694,12 +4696,12 @@ step << Warlock
     .target Impsy
 step << Warlock
     .goto Felwood,41.74,48.88
-    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
+    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot 4 |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
     .complete 8421,2
     .mob Tainted Ooze
 step << Warlock
     .goto Felwood,47.84,26.45
-    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
+    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot 10 |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
     .complete 8421,1
     .mob Irontree Stomper
     .mob Irontree Wanderer
@@ -4722,7 +4724,7 @@ step << Warrior
     .goto Blasted Lands,51.40,38.60
     >>Next stop: |cRXP_PICK_Blasted Lands|r
     >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
-    >>Kill |cRXP_ENEMY_Helboar|r (Warrior Kinship)
+    >>Kill 7 |cRXP_ENEMY_Helboar|r (Warrior Kinship)
     .complete 8423,1
     .mob Helboar
 step << Warrior
@@ -4758,14 +4760,14 @@ step
     .goto Swamp of Sorrows,74.77,46.71
     >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
-    >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
+    >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot 10 |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
     *Into The Temple of Atal'Hakkar: outside the instance, before you go in. There is more of it inside
     .complete 1475,1
 step
     #completewith inside1
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Along the way in The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Haze of Evil)
+    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot 5 |cRXP_LOOT_Atal'ai Haze|r (Haze of Evil)
     .complete -4143,1
     .mob Murk Worm
     .mob Saturated Ooze
@@ -4887,7 +4889,7 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Before you leave The Temple of Atal'Hakkar: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Haze of Evil)
+    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot 5 |cRXP_LOOT_Atal'ai Haze|r (Haze of Evil)
     .complete -4143,1
     .mob Murk Worm
     .mob Saturated Ooze
@@ -5124,7 +5126,7 @@ step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
-    >>Do what the quest log asks here (A Bit of Wet Work)
+    >>Do what the quest log asks here: Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary (A Bit of Wet Work)
     +A Bit of Wet Work: done
 step
     #completewith inside3
@@ -5184,7 +5186,7 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
-    >>Do what the quest log asks here (A Bit of Wet Work)
+    >>Do what the quest log asks here: Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary (A Bit of Wet Work)
     +A Bit of Wet Work: done
 step
     #label travel2
@@ -5297,9 +5299,9 @@ step
     .target Ekkal
 step
     .goto Azshara,58.46,20.90
-    >>Kill |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
-    >>Kill |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    >>Kill 5 |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
     .complete 86746,1
     .complete 86746,3
     .complete 86746,2
@@ -5345,9 +5347,9 @@ step
     .target Korsa
 step
     .goto Azshara,64.22,17.72
-    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
-    >>Kill |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
-    >>Kill |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
+    >>Kill 6 |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
+    >>Kill 4 |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
+    >>Kill 2 |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
     .complete 86792,1
     .complete 86792,2
     .complete 86792,3
@@ -5420,7 +5422,7 @@ step
     .target Gatekeeper Rageroar
 step
     .goto Azshara,35.80,26.50
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot 5 |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
     *Blackmaw Pouches: outside the instance, before you go in. There is more of it inside
     .complete 97327,1
     .mob Legashi Slayer
@@ -5432,7 +5434,7 @@ step
     >>|cRXP_WARN_Along the way in Blackmaw Hold|r
     >>Open |cRXP_PICK_Totem of Ursoc|r. Loot |cRXP_LOOT_Totem of Ursoc|r (The Twin Bears)
     >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
-    >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
+    >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot 10 |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
     .complete -92066,1
     .complete -92066,2
     .complete -92344,1
@@ -5466,7 +5468,7 @@ step
     >>|cRXP_WARN_Before you leave Blackmaw Hold: get what is still missing|r
     >>Open |cRXP_PICK_Totem of Ursoc|r. Loot |cRXP_LOOT_Totem of Ursoc|r (The Twin Bears)
     >>Open |cRXP_PICK_Totem of Ursol|r. Loot |cRXP_LOOT_Totem of Ursol|r (The Twin Bears)
-    >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
+    >>Open |cRXP_PICK_Nordrassil Root Cap|r. Loot 10 |cRXP_LOOT_Nordrassil Root Cap|r (Get to the Roots of It)
     .complete -92066,1
     .complete -92066,2
     .complete -92344,1
@@ -5539,7 +5541,7 @@ step
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 48 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
-    *Bring Gromsblood for The Love Potion
+    *Bring 4 Gromsblood for The Love Potion
     +Start collecting the quests
 step
     .goto Ironforge,38.37,55.31
@@ -5577,8 +5579,8 @@ step
     .target Velarok Windblade
 step
     .goto Searing Gorge,52.24,50.37
-    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot 4 |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot 4 |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
     .complete 3442,1
     .complete 3442,2
     .mob Magma Elemental
@@ -5592,7 +5594,7 @@ step
     .target Velarok Windblade
 step
     .goto Searing Gorge,40.01,48.33
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot 8 |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
     .complete 3443,1
     .mob Slave Worker
     .mob Dark Iron Slaver
@@ -5686,13 +5688,13 @@ step
     .target Helendis Riverhorn
 step
     .goto Burning Steppes,88.93,37.64
-    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
     .complete 4182,3
     .mob Black Wyrmkin
 step
     .goto Burning Steppes,84.90,28.47
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
-    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
     .complete 4182,4
     .complete 4182,2
     .mob Black Drake
@@ -5718,7 +5720,7 @@ step
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,91.86,38.48
-    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
+    >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
     .complete 4182,1
     .mob Black Broodling
 step
@@ -5846,7 +5848,7 @@ step
     #completewith inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot 20 |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
     .complete -4286,1
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
@@ -5964,7 +5966,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Depths: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
+    >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r. Loot 20 |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
     .complete -4286,1
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
@@ -5973,7 +5975,7 @@ step
     .goto Burning Steppes,65.15,23.91
     >>Next stop: |cRXP_PICK_Burning Steppes|r
     >>Nearest flight point: |cRXP_PICK_Morgan's Vigil, Burning Steppes|r
-    >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
+    >>Bring 4 |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
     *The arrow points to your next stop
     .complete 4201,1
 step
@@ -6014,7 +6016,7 @@ step
     .goto Azshara,50.04,81.70
     >>Next stop: |cRXP_PICK_Azshara|r
     >>Nearest flight point: |cRXP_PICK_Talrendis Point, Azshara|r
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot 10 |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
     .complete 4201,2
     .mob Cliff Thunderer
     .mob Cliff Breaker
@@ -6197,7 +6199,7 @@ step
     .goto Feralas,58.19,57.76
     >>Next stop: |cRXP_PICK_Feralas|r
     >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
     .complete 3520,1
     .use 10699
     .target Screecher Spirit
@@ -6298,7 +6300,7 @@ step
     .target Kibler
 step
     .goto Burning Steppes,85.41,27.20
-    >>Kill |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
     .complete 4182,2
     .complete 4182,4
@@ -6306,9 +6308,9 @@ step
     .mob Black Drake
 step
     .goto Burning Steppes,88.93,37.64
-    >>Kill |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
-    >>Kill |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
+    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot 8 |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
+    >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
     .complete 4182,3
     .complete 4726,1
     .complete 4182,1
@@ -6525,7 +6527,7 @@ step
     .target Felnok Steelspring
 step
     .goto Winterspring,66.52,51.22
-    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
     .complete 4809,1
     .mob Chillwind Chimaera
 step
@@ -6627,7 +6629,7 @@ step
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
-    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
+    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot 15 |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
     .complete -4729,1
     .complete -4734,1
     .complete -4862,1
@@ -6847,7 +6849,7 @@ step
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
     >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
-    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
+    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot 15 |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
     .complete -4729,1
     .complete -4734,1
     .complete -4862,1
@@ -6969,7 +6971,7 @@ step
     .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
 step
     .goto Western Plaguelands,43.60,70.40
-    >>Open |cRXP_PICK_Blood of Heroes|r. Loot |cRXP_LOOT_Blood of Heroes|r (Legplates of the Chromatic Defier, Breastplate of the Chromatic Flight)
+    >>Open |cRXP_PICK_Blood of Heroes|r. Loot 10 |cRXP_LOOT_Blood of Heroes|r (Legplates of the Chromatic Defier, Breastplate of the Chromatic Flight, for each)
     .complete 5167,3
     .complete 5166,3
 step
@@ -6980,14 +6982,14 @@ step
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Open |cRXP_PICK_Skin of Shadow|r. Loot |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
+    >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
     .complete -5167,4
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
+    >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot 10 |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
     .complete -5166,4
     .mob Patchwork Horror
     .mob Bile Spewer
@@ -7003,8 +7005,8 @@ step
     #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
-    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot 10 |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
     .complete -4735,1
     .complete -5166,2
     .complete -5167,2
@@ -7064,8 +7066,8 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
-    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot 10 |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
     .complete -4735,1
     .complete -5166,2
     .complete -5167,2
@@ -7144,6 +7146,8 @@ step
     >>Start in: |cRXP_PICK_Burning Steppes|r
     >>Nearest flight point: |cRXP_PICK_Morgan's Vigil, Burning Steppes|r
     >>|cRXP_WARN_The quests for Scholomance, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    *Bring 15 gold for Mold Rhymes With...
+    *Bring 2 Thorium Bar for Fire Plume Forged
     +Start collecting the quests
 step
     .goto Burning Steppes,65.24,24.00
@@ -7152,7 +7156,7 @@ step
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,59.19,32.29
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot 8 |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
     .use 12284
 step
@@ -7170,8 +7174,8 @@ step
     .target Commander Ashlam Valorfist
 step
     .goto Western Plaguelands,38.47,55.65
-    >>Kill |cRXP_ENEMY_Slavering Ghoul|r (Clear the Way)
-    >>Kill |cRXP_ENEMY_Skeletal Flayer|r (Clear the Way)
+    >>Kill 10 |cRXP_ENEMY_Slavering Ghoul|r (Clear the Way)
+    >>Kill 10 |cRXP_ENEMY_Skeletal Flayer|r (Clear the Way)
     .complete 5092,2
     .complete 5092,1
     .mob Slavering Ghoul
@@ -7220,7 +7224,7 @@ step
     .target Alchemist Arbington
 step
     .goto Western Plaguelands,44.60,68.54
-    >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
+    >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot 15 |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
     .complete 5537,1
     .mob Skeletal Acolyte
     .mob Skeletal Executioner
@@ -7232,6 +7236,7 @@ step
     .turnin 5537 >>Turn in Skeletal Fragments
     .accept 5538 >>Accept Mold Rhymes With... (level 55)
     .target Alchemist Arbington
+    *Mold Rhymes With...: you also need 15 gold
 step
     #completewith travel2
     .goto Wetlands,4.24,57.21,-1
@@ -7250,7 +7255,7 @@ step
     .target Felnok Steelspring
 step
     .goto Winterspring,66.52,51.22
-    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
     .complete 4809,1
     .mob Chillwind Chimaera
 step
@@ -7267,6 +7272,7 @@ step
     .turnin 5538 >>Turn in Mold Rhymes With...
     .accept 5801 >>Accept Fire Plume Forged (level 55)
     .target Krinkle Goodsteel
+    *Fire Plume Forged: you also need 2 Thorium Bar
 step
     #label travel2
     .goto Un'Goro Crater,48.86,47.01
@@ -7296,6 +7302,7 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
     .accept 7637 >>Accept Emphasis on Sacrifice (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
+    *Emphasis on Sacrifice: you also need 150 gold
 step
     .goto Burning Steppes,65.24,24.00
     >>Next stop: |cRXP_PICK_Burning Steppes|r
@@ -7325,7 +7332,7 @@ step
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
     .complete -4735,1
     .use 12287
 step << Warlock
@@ -7448,7 +7455,7 @@ step
     .target Betina Bigglezink
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,11.23,21.10
-    >>Kill |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
+    >>Kill 25 |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
     .complete 7640,1
     .use 18752
     .mob Terrordale Spirit
@@ -7482,13 +7489,14 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
     .accept 7642 >>Accept Collection of Goods (level 60) << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
+    *Collection of Goods: you also need 150 gold
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
-    >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
-    >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
-    >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
     *The arrow points to your next stop
     .complete 7642,4
     .complete 7642,3
@@ -7497,7 +7505,7 @@ step << Dwarf Paladin/Human Paladin
     #label travel8
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
     .complete -7642,1
 step << Warlock
     #completewith travel9
@@ -7543,7 +7551,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Hillsbrad Foothills,52.19,55.48
     >>Next stop: |cRXP_PICK_Hillsbrad Foothills|r
     >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
-    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. In return, bring |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (Ancient Equine Spirit)
+    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. In return, bring 20 |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (Ancient Equine Spirit)
     .complete 7643,1
     .target Merideth Carlson
 step << Dwarf Paladin/Human Paladin
@@ -7684,7 +7692,7 @@ step
     #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
-    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock
@@ -7795,7 +7803,7 @@ step << Paladin/Priest/Rogue
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock
@@ -8042,6 +8050,7 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
     .accept 7637 >>Accept Emphasis on Sacrifice (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
+    *Emphasis on Sacrifice: you also need 150 gold
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,24.73,8.16
     >>Next stop: |cRXP_PICK_Ironforge|r
@@ -8069,27 +8078,27 @@ step
     .target Tirion Fordring
 step
     .goto Eastern Plaguelands,27.40,32.90
-    >>Kill |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
+    >>Kill 5 |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
     .complete 5542,3
     .mob Frenzied Plaguehound
 step
     .goto Eastern Plaguelands,50.97,45.73
-    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
+    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot 15 |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
     .complete 5544,1
     .mob Carrion Grub
 step
     .goto Eastern Plaguelands,48.06,49.08
-    >>Kill |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
+    >>Kill 5 |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
     .complete 5542,2
     .mob Plaguehound
 step
     .goto Eastern Plaguelands,24.71,57.47
-    >>Kill |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
+    >>Kill 30 |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
     .complete 5543,1
     .mob Plaguebat
 step
     .goto Eastern Plaguelands,17.81,56.01
-    >>Kill |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
+    >>Kill 20 |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
     .complete 5542,1
     .mob Plaguehound Runt
 step
@@ -8253,7 +8262,7 @@ step << Paladin
     .mob Stitched Horror
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,11.23,21.10
-    >>Kill |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
+    >>Kill 25 |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
     .complete 7640,1
     .use 18752
     .mob Terrordale Spirit
@@ -8285,13 +8294,14 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
     .accept 7642 >>Accept Collection of Goods (level 60) << Human Paladin/Dwarf Paladin
     .target Grimand Elmore
+    *Collection of Goods: you also need 150 gold
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
-    >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
-    >>Bring |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
-    >>Bring |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
     *The arrow points to your next stop
     .complete 7642,4
     .complete 7642,3
@@ -8321,9 +8331,9 @@ step
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
-    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
-    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
+    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot 20 |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
+    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks, 15 times (The Restless Souls)
     >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
     .complete -5212,1
@@ -8340,7 +8350,7 @@ step << Dwarf Paladin/Human Paladin
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
     .complete -7642,1
 step << Paladin/Priest/Rogue
     #completewith inside1
@@ -8470,9 +8480,9 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
-    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks (The Restless Souls)
+    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot 20 |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
+    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks, 15 times (The Restless Souls)
     >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
     >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
     .complete -5212,1
@@ -8488,7 +8498,7 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
     .complete -7642,1
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
@@ -8650,9 +8660,9 @@ step
     >>Start in: |cRXP_PICK_Moonglade|r
     >>Nearest flight point: |cRXP_PICK_Nighthaven, Moonglade|r
     >>|cRXP_WARN_The quests for Dire Maul, and those before them, open between level 54 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
-    *Bring Bolt of Runecloth for The Gordok Ogre Suit
-    *Bring Rugged Leather for The Gordok Ogre Suit
-    *Bring Rune Thread for The Gordok Ogre Suit
+    *Bring 4 Bolt of Runecloth for The Gordok Ogre Suit
+    *Bring 8 Rugged Leather for The Gordok Ogre Suit
+    *Bring 2 Rune Thread for The Gordok Ogre Suit
     +Start collecting the quests
 step << Warlock
     #completewith travel2
@@ -8682,7 +8692,7 @@ step << Warlock
     .goto Winterspring,64.77,20.84
     >>Next stop: |cRXP_PICK_Winterspring|r
     >>Nearest flight point: |cRXP_PICK_Everlook, Winterspring|r
-    >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r, |cRXP_ENEMY_Berserk Owlbeast|r or |cRXP_ENEMY_Crazed Owlbeast|r. Loot |cRXP_LOOT_Raging Beast's Blood|r (Rage of Blood)
+    >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r, |cRXP_ENEMY_Berserk Owlbeast|r or |cRXP_ENEMY_Crazed Owlbeast|r. Loot 30 |cRXP_LOOT_Raging Beast's Blood|r (Rage of Blood)
     .complete 7563,1
     .mob Moontouched Owlbeast
     .mob Berserk Owlbeast
@@ -8739,19 +8749,19 @@ step << Warlock
     .target Mor'zul Bloodbringer
 step << Warlock
     .goto Burning Steppes,31.69,66.49
-    >>Bring |cRXP_LOOT_Dark Iron Ore|r: from the auction house, a vendor or a profession (Wheel of the Black March)
-    >>Bring |cRXP_LOOT_Large Brilliant Shard|r: from the auction house, a vendor or a profession (Wheel of the Black March)
+    >>Bring 25 |cRXP_LOOT_Dark Iron Ore|r: from the auction house, a vendor or a profession (Wheel of the Black March)
+    >>Bring 6 |cRXP_LOOT_Large Brilliant Shard|r: from the auction house, a vendor or a profession (Wheel of the Black March)
     *The arrow points to your next stop
     .complete 7627,2
     .complete 7627,1
 step << Warlock
     .goto Burning Steppes,31.69,66.49
-    >>Bring |cRXP_LOOT_Elixir of Shadow Power|r: from the auction house, a vendor or a profession (Bell of Dethmoora)
+    >>Bring 10 |cRXP_LOOT_Elixir of Shadow Power|r: from the auction house, a vendor or a profession (Bell of Dethmoora)
     *The arrow points to your next stop
     .complete 7626,1
 step << Warlock
     .goto Burning Steppes,31.69,66.49
-    >>Kill |cRXP_ENEMY_Flamescale Wyrmkin|r or |cRXP_ENEMY_Flamescale Dragonspawn|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonscale|r (Doomsday Candle)
+    >>Kill |cRXP_ENEMY_Flamescale Wyrmkin|r or |cRXP_ENEMY_Flamescale Dragonspawn|r (elite, bring help). Loot 35 |cRXP_LOOT_Black Dragonscale|r (Doomsday Candle)
     .complete 7628,1
     .mob Flamescale Wyrmkin
     .mob Flamescale Dragonspawn
@@ -8835,7 +8845,7 @@ step << Warlock
     .target Gorzeeki Wildeyes
 step << Warlock
     .goto Burning Steppes,12.44,31.63
-    >>Bring |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Arcanite)
+    >>Bring 3 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Arcanite)
     *The arrow points to your next stop
     .complete 7630,1
 step << Warlock
@@ -8913,7 +8923,7 @@ step << Warlock
     #completewith inside4
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Along the way in Dire Maul|r
-    >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
+    >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot 15 |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
     .complete -7581,1
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
@@ -9167,9 +9177,9 @@ step
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
-    >>Bring |cRXP_LOOT_Bolt of Runecloth|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
-    >>Bring |cRXP_LOOT_Rugged Leather|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
-    >>Bring |cRXP_LOOT_Rune Thread|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
+    >>Bring 4 |cRXP_LOOT_Bolt of Runecloth|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
+    >>Bring 8 |cRXP_LOOT_Rugged Leather|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
+    >>Bring 2 |cRXP_LOOT_Rune Thread|r: from the auction house, a vendor or a profession (The Gordok Ogre Suit)
     >>Open |cRXP_PICK_Ogre Tannin Basket|r. Loot |cRXP_LOOT_Ogre Tannin|r (The Gordok Ogre Suit)
     .complete -5518,1
     .complete -5518,2
@@ -9234,7 +9244,7 @@ step
 step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
+    >>Kill |cRXP_ENEMY_Wildspawn Satyr|r, |cRXP_ENEMY_Wildspawn Rogue|r or |cRXP_ENEMY_Wildspawn Trickster|r. Loot 15 |cRXP_LOOT_Satyr Blood|r (The Prison's Bindings)
     .complete -7581,1
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
@@ -9319,8 +9329,8 @@ step
     #completewith inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
-    >>Kill |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
-    >>Kill |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
+    >>Kill 6 |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
+    >>Kill 9 |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
     >>Do what the quest log asks here (Mapping the Way Forward)
     .complete -95924,2
     .complete -95924,3
@@ -9345,8 +9355,8 @@ step
     #label travel2
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
-    >>Kill |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
+    >>Kill 6 |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
+    >>Kill 9 |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
     >>Do what the quest log asks here (Mapping the Way Forward)
     .complete -95924,2
     .complete -95924,3

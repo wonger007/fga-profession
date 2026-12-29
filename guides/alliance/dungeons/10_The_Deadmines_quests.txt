@@ -9,7 +9,7 @@
 step
     .goto Westfall,52.48,52.97
     >>|cRXP_WARN_The quests for The Deadmines, and those before them, open between level 10 and 20. This guide picks them all up before you go in, so at level 20 one trip does the most|r
-    *Bring Rough Dynamite for A Dynamite Plan
+    *Bring 10 Rough Dynamite for A Dynamite Plan
     +Start collecting the quests
 step
     .goto Westfall,52.48,52.97
@@ -35,7 +35,7 @@ step
     .use 254545
 step
     .goto Westfall,34.67,18.42
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
     >>|cRXP_WARN_Optional|r: |cRXP_LOOT_Captain Sander's Treasure Map|r may drop here. Its quest, Captain Sander's Hidden Treasure, is not needed for The Deadmines
     .complete 92744,1
     .mob Murloc Netter
@@ -55,12 +55,12 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,30.26,47.55
-    >>Kill |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
+    >>Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
     .complete 92745,2
     .mob Riverpaw Miner
 step
     .goto Westfall,45.32,20.46
-    >>Kill |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
+    >>Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
     .complete 92745,1
     .mob Kobold Digger
 step
@@ -71,7 +71,7 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,43.42,68.19
-    >>Open |cRXP_PICK_Suspicious Crate|r. Loot |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
+    >>Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
     .complete 92747,1
 step
     .goto Westfall,52.48,52.97
@@ -93,7 +93,7 @@ step
     .target Sprite Jumpsprocket
 step
     .goto Stormwind City,61.88,30.56
-    >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    >>Bring 10 |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
     *The arrow points to your next stop
     .complete 92749,1
 step
@@ -246,7 +246,7 @@ step << Dwarf Paladin/Human Paladin
     .isOnQuest 1654
 step
     .goto Westfall,42.19,76.83
-    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
+    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot 10 |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
     *Red Silk Bandanas: outside the instance, before you go in. There is more of it inside
     .complete 214,1
     .mob Defias Digger
@@ -255,7 +255,7 @@ step
 step
     .goto Westfall,42.22,82.61
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
-    >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
+    >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot 4 |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
     *Oh Brother..., Collecting Memories: outside the instance, before you go in
     .complete 167,1
     .complete 168,1

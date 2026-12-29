@@ -20,7 +20,7 @@ step
     .maxlevel 52
 step
     .goto Feralas,72.48,37.77
-    >>Kill |cRXP_ENEMY_Woodpaw Trapper|r, |cRXP_ENEMY_Woodpaw Mongrel|r or |cRXP_ENEMY_Woodpaw Brute|r. Loot |cRXP_LOOT_Woodpaw Gnoll Mane|r (War on the Woodpaw)
+    >>Kill |cRXP_ENEMY_Woodpaw Trapper|r, |cRXP_ENEMY_Woodpaw Mongrel|r or |cRXP_ENEMY_Woodpaw Brute|r. Loot 10 |cRXP_LOOT_Woodpaw Gnoll Mane|r (War on the Woodpaw)
     .complete -2862,1
     .mob Woodpaw Trapper
     .mob Woodpaw Mongrel
@@ -65,14 +65,14 @@ step
     .maxlevel 53
 step
     .goto Feralas,65.74,52.63
-    >>Kill |cRXP_ENEMY_Woodpaw Alpha|r (Alpha Strike)
+    >>Kill 5 |cRXP_ENEMY_Woodpaw Alpha|r (Alpha Strike)
     .complete -2863,1
     .mob Woodpaw Alpha
     .isOnQuest 2863
     .maxlevel 53
 step
     .goto Feralas,60.38,57.09
-    >>Kill |cRXP_ENEMY_Gordunni Brute|r (The Ogres of Feralas)
+    >>Kill 5 |cRXP_ENEMY_Gordunni Brute|r (The Ogres of Feralas)
     .complete -2975,3
     .mob Gordunni Brute
     .isOnQuest 2975
@@ -93,15 +93,15 @@ step
     .maxlevel 53
 step
     .goto Feralas,76.22,29.81
-    >>Kill |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
+    >>Kill 10 |cRXP_ENEMY_Gordunni Ogre Mage|r (The Ogres of Feralas)
     .complete -2975,2
     .mob Gordunni Ogre Mage
     .isOnQuest 2975
     .maxlevel 53
 step
     .goto Feralas,76.40,33.10
-    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot |cRXP_LOOT_Gordunni Cobalt|r. You need |cRXP_LOOT_Orwin's Shovel|r for this, which the quest gives you (Gordunni Cobalt)
-    >>Kill |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
+    >>Open |cRXP_PICK_Gordunni Dirt Mound|r. Loot 12 |cRXP_LOOT_Gordunni Cobalt|r. You need |cRXP_LOOT_Orwin's Shovel|r for this, which the quest gives you (Gordunni Cobalt)
+    >>Kill 10 |cRXP_ENEMY_Gordunni Ogre|r (The Ogres of Feralas)
     .complete -2987,1
     .complete -2975,1
     .use 9466

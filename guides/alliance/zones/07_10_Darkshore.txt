@@ -29,7 +29,7 @@ step
 step
     .goto Darkshore,43.30,58.68
     >>Go to |cRXP_PICK_The Lay of Ameth'Aran|r and do what the quest asks (The Fall of Ameth'Aran)
-    >>Kill |cRXP_ENEMY_Writhing Highborne|r, |cRXP_ENEMY_Wailing Highborne|r or |cRXP_ENEMY_Cursed Highborne|r. Loot |cRXP_LOOT_Highborne Relic|r (Tools of the Highborne)
+    >>Kill |cRXP_ENEMY_Writhing Highborne|r, |cRXP_ENEMY_Wailing Highborne|r or |cRXP_ENEMY_Cursed Highborne|r. Loot 7 |cRXP_LOOT_Highborne Relic|r (Tools of the Highborne)
     .complete -953,1
     .complete -958,1
     .mob Writhing Highborne
@@ -50,7 +50,7 @@ step
     .target Sentinel Tysha Moonblade
 step
     .goto Darkshore,35.56,50.73
-    >>Kill |cRXP_ENEMY_Pygmy Tide Crawler|r or |cRXP_ENEMY_Young Reef Crawler|r. Loot |cRXP_LOOT_Crawler Leg|r (Buzzbox 827)
+    >>Kill |cRXP_ENEMY_Pygmy Tide Crawler|r or |cRXP_ENEMY_Young Reef Crawler|r. Loot 6 |cRXP_LOOT_Crawler Leg|r (Buzzbox 827)
     .complete -983,1
     .mob Pygmy Tide Crawler
     .mob Young Reef Crawler
@@ -73,7 +73,7 @@ step
     .target Thundris Windweaver
 step
     .goto Darkshore,33.64,35.74
-    >>Kill |cRXP_ENEMY_Darkshore Thresher|r. Loot |cRXP_LOOT_Thresher Eye|r (Buzzbox 411)
+    >>Kill |cRXP_ENEMY_Darkshore Thresher|r. Loot 3 |cRXP_LOOT_Thresher Eye|r (Buzzbox 411)
     .complete -1001,1
     .mob Darkshore Thresher
     .isOnQuest 1001
@@ -102,7 +102,7 @@ step
     .maxlevel 17
 step
     .goto Darkshore,46.00,38.32
-    >>Kill |cRXP_ENEMY_Wild Grell|r or |cRXP_ENEMY_Vile Sprite|r. Loot |cRXP_LOOT_Grell Earring|r (Bashal'Aran)
+    >>Kill |cRXP_ENEMY_Wild Grell|r or |cRXP_ENEMY_Vile Sprite|r. Loot 8 |cRXP_LOOT_Grell Earring|r (Bashal'Aran)
     .complete -955,1
     .mob Wild Grell
     .mob Vile Sprite

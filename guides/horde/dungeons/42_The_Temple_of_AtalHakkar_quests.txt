@@ -32,7 +32,7 @@ step
     .target Witch Doctor Uzer'i
 step
     .goto Feralas,58.19,57.76
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
     .complete 3520,1
     .use 10699
     .target Screecher Spirit
@@ -43,12 +43,12 @@ step
     .target Larion
 step
     .goto Un'Goro Crater,36.38,23.46
-    >>Kill |cRXP_ENEMY_Bloodpetal Trapper|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Trapper|r (Larion and Muigin)
     .complete 4145,2
     .mob Bloodpetal Trapper
 step
     .goto Un'Goro Crater,44.59,27.01
-    >>Kill |cRXP_ENEMY_Bloodpetal Flayer|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Flayer|r (Larion and Muigin)
     .complete 4145,3
     .mob Bloodpetal Flayer
 step << Druid
@@ -58,13 +58,13 @@ step << Druid
     .target Torwa Pathfinder
 step << Druid
     .goto Un'Goro Crater,48.33,81.52
-    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
+    >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot 8 |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
     .complete 9052,1
     .mob Gorishi Wasp
     .mob Gorishi Stinger
 step << Druid
     .goto Un'Goro Crater,44.59,73.76
-    >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
+    >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot 8 |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
     .complete 9052,2
 step << Druid
     .goto Un'Goro Crater,71.64,75.96
@@ -74,8 +74,8 @@ step << Druid
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,59.90,36.61
-    >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r (Larion and Muigin)
-    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Lasher|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Thresher|r (Larion and Muigin)
     .complete 4145,1
     .complete 4145,4
     .mob Bloodpetal Lasher
@@ -158,7 +158,7 @@ step << Hunter
     .mob Mosshoof Courser
 step << Priest
     .goto Azshara,48.04,82.53
-    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
+    >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot 4 |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
     .complete 8255,1
     .mob Mosshoof Courser
 step << Warlock
@@ -186,12 +186,12 @@ step << Warlock
     .target Impsy
 step << Warlock
     .goto Felwood,41.74,48.88
-    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
+    >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot 4 |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
     .complete 8421,2
     .mob Tainted Ooze
 step << Warlock
     .goto Felwood,47.84,26.45
-    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
+    >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot 10 |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
     .complete 8421,1
     .mob Irontree Stomper
     .mob Irontree Wanderer
@@ -219,7 +219,7 @@ step
     .target Fel'zerul
 step
     .goto Swamp of Sorrows,68.04,52.84
-    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
+    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot 10 |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
     .complete 1424,1
 step
     .goto Swamp of Sorrows,47.93,54.78
@@ -288,7 +288,7 @@ step
     .target Yeh'kinya
 step << Mage
     .goto Azshara,58.02,28.18
-    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot |cRXP_LOOT_Glittering Dust|r (Magic Dust)
+    >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot 10 |cRXP_LOOT_Glittering Dust|r (Magic Dust)
     .complete 8251,1
     .mob Blood Elf Reclaimer
     .mob Blood Elf Surveyor
@@ -322,12 +322,12 @@ step << Priest
     .mob Highborne Lichling
 step << Hunter
     .goto Azshara,85.54,11.69
-    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
+    >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot 6 |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
     .complete 8231,1
     .mob Young Wavethrasher
 step << Rogue
     .goto Azshara,69.16,27.22
-    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
+    >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot 10 |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
     .complete 8235,1
     .mob Forest Ooze
 step << Hunter/Priest
@@ -340,7 +340,7 @@ step << Hunter/Priest
     .target Ogtinc
 step << Mage
     .goto Azshara,38.12,53.04
-    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
+    >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot 6 |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
     .complete 8252,1
     .mob Spitelash Siren
 step << Mage/Rogue
@@ -353,7 +353,7 @@ step << Mage/Rogue
     .target Archmage Xylem
 step << Warrior
     .goto Blasted Lands,51.40,38.60
-    >>Kill |cRXP_ENEMY_Helboar|r (Warrior Kinship)
+    >>Kill 7 |cRXP_ENEMY_Helboar|r (Warrior Kinship)
     .complete 8423,1
     .mob Helboar
 step << Warrior
@@ -389,8 +389,8 @@ step
     #completewith inside1
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Along the way in The Temple of Atal'Hakkar|r
-    >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
-    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
+    >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot 20 |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
+    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot 5 |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
     .complete -1445,1
     .complete -4146,1
     .mob Cursed Atal'ai
@@ -516,8 +516,8 @@ step
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Before you leave The Temple of Atal'Hakkar: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
-    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
+    >>Kill |cRXP_ENEMY_Cursed Atal'ai|r, |cRXP_ENEMY_Atal'ai Warrior|r or |cRXP_ENEMY_Atal'ai Witch Doctor|r. Loot 20 |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
+    >>Kill |cRXP_ENEMY_Murk Worm|r, |cRXP_ENEMY_Saturated Ooze|r or |cRXP_ENEMY_Deep Lurker|r. Loot 5 |cRXP_LOOT_Atal'ai Haze|r (Zapper Fuel)
     .complete -1445,1
     .complete -4146,1
     .mob Cursed Atal'ai

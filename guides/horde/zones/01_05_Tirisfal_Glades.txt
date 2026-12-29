@@ -25,8 +25,8 @@ step
     .maxlevel 6
 step
     .goto Tirisfal Glades,32.87,63.55
-    >>Kill |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
-    >>Kill |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
+    >>Kill 8 |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
+    >>Kill 8 |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
     .complete -364,2
     .complete -364,1
     .mob Wretched Zombie
@@ -47,7 +47,7 @@ step
     .maxlevel 7
 step
     .goto Tirisfal Glades,33.29,61.66
-    >>Kill |cRXP_ENEMY_Rattlecage Skeleton|r (Rattling the Rattlecages)
+    >>Kill 12 |cRXP_ENEMY_Rattlecage Skeleton|r (Rattling the Rattlecages)
     .complete -3901,1
     .mob Rattlecage Skeleton
     .isOnQuest 3901
@@ -69,8 +69,8 @@ step
     .maxlevel 6
 step
     .goto Tirisfal Glades,34.03,58.23
-    >>Kill |cRXP_ENEMY_Mangy Duskbat|r or |cRXP_ENEMY_Duskbat|r. Loot |cRXP_LOOT_Duskbat Wing|r (The Damned)
-    >>Kill |cRXP_ENEMY_Ragged Scavenger|r or |cRXP_ENEMY_Young Scavenger|r. Loot |cRXP_LOOT_Scavenger Paw|r (The Damned)
+    >>Kill |cRXP_ENEMY_Mangy Duskbat|r or |cRXP_ENEMY_Duskbat|r. Loot 6 |cRXP_LOOT_Duskbat Wing|r (The Damned)
+    >>Kill |cRXP_ENEMY_Ragged Scavenger|r or |cRXP_ENEMY_Young Scavenger|r. Loot 6 |cRXP_LOOT_Scavenger Paw|r (The Damned)
     .complete -376,2
     .complete -376,1
     .mob Mangy Duskbat
@@ -114,21 +114,21 @@ step
     .maxlevel 8
 step
     .goto Tirisfal Glades,32.87,64.60
-    >>Open |cRXP_PICK_Equipment Boxes|r. Loot |cRXP_LOOT_Scavenged Goods|r (Scavenging Deathknell)
+    >>Open |cRXP_PICK_Equipment Boxes|r. Loot 6 |cRXP_LOOT_Scavenged Goods|r (Scavenging Deathknell)
     .complete -3902,1
     .isOnQuest 3902
     .maxlevel 7
 step
     .goto Tirisfal Glades,28.32,57.43
-    >>Kill |cRXP_ENEMY_Young Night Web Spider|r (Night Web's Hollow)
+    >>Kill 10 |cRXP_ENEMY_Young Night Web Spider|r (Night Web's Hollow)
     .complete -380,1
     .mob Young Night Web Spider
     .isOnQuest 380
     .maxlevel 8
 step
     .goto Tirisfal Glades,24.71,59.37
-    >>Go to |cRXP_PICK_Webbed Forsaken|r or |cRXP_PICK_Forsaken Adventurer|r and do what the quest asks (A Light in the Darkness)
-    >>Kill |cRXP_ENEMY_Night Web Spider|r (Night Web's Hollow)
+    >>Go to |cRXP_PICK_Webbed Forsaken|r or |cRXP_PICK_Forsaken Adventurer|r and do what the quest asks, 6 times (A Light in the Darkness)
+    >>Kill 8 |cRXP_ENEMY_Night Web Spider|r (Night Web's Hollow)
     .complete -98389,1
     .complete -380,2
     .mob Night Web Spider
@@ -171,7 +171,7 @@ step
     .maxlevel 8
 step
     .goto Tirisfal Glades,37.62,67.49
-    >>Kill |cRXP_ENEMY_Scarlet Convert|r, |cRXP_ENEMY_Scarlet Initiate|r or |cRXP_ENEMY_Meven Korgal|r. Loot |cRXP_LOOT_Scarlet Armband|r (The Scarlet Crusade)
+    >>Kill |cRXP_ENEMY_Scarlet Convert|r, |cRXP_ENEMY_Scarlet Initiate|r or |cRXP_ENEMY_Meven Korgal|r. Loot 12 |cRXP_LOOT_Scarlet Armband|r (The Scarlet Crusade)
     .complete -381,1
     .mob Scarlet Convert
     .mob Scarlet Initiate
@@ -253,7 +253,7 @@ step
     .maxlevel 10
 step
     .goto Tirisfal Glades,43.38,55.03
-    >>Open |cRXP_PICK_Gloom Weed|r. Loot |cRXP_LOOT_Gloom Weed|r (Gordo's Task)
+    >>Open |cRXP_PICK_Gloom Weed|r. Loot 3 |cRXP_LOOT_Gloom Weed|r (Gordo's Task)
     .complete -5481,1
     .isOnQuest 5481
     .maxlevel 10
@@ -309,8 +309,8 @@ step
     .maxlevel 11
 step
     .goto Tirisfal Glades,55.20,53.58
-    >>Open |cRXP_PICK_Dry Branch|r. Loot |cRXP_LOOT_Dry Branch|r (Sticks and Bones)
-    >>Kill |cRXP_ENEMY_Rotting Dead|r or |cRXP_ENEMY_Ravaged Corpse|r. Loot |cRXP_LOOT_Putrid Claw|r (A Putrid Task)
+    >>Open |cRXP_PICK_Dry Branch|r. Loot 6 |cRXP_LOOT_Dry Branch|r (Sticks and Bones)
+    >>Kill |cRXP_ENEMY_Rotting Dead|r or |cRXP_ENEMY_Ravaged Corpse|r. Loot 7 |cRXP_LOOT_Putrid Claw|r (A Putrid Task)
     .complete -86784,1
     .complete -404,1
     .mob Rotting Dead
@@ -319,7 +319,7 @@ step
     .maxlevel 11
 step
     .goto Tirisfal Glades,55.20,53.58
-    >>Open |cRXP_PICK_Dry Branch|r. Loot |cRXP_LOOT_Dry Branch|r (Sticks and Bones)
+    >>Open |cRXP_PICK_Dry Branch|r. Loot 6 |cRXP_LOOT_Dry Branch|r (Sticks and Bones)
     .complete -86784,1
     .isOnQuest 86784
     .xp <12,1
@@ -339,7 +339,7 @@ step
     .maxlevel 12
 step
     .goto Tirisfal Glades,39.43,55.28
-    >>Go to |cRXP_PICK_Deathguard Veteran|r or |cRXP_PICK_Deathguard Simmer|r and do what the quest asks (Discipline)
+    >>Go to |cRXP_PICK_Deathguard Veteran|r or |cRXP_PICK_Deathguard Simmer|r and do what the quest asks, 5 times (Discipline)
     .complete -99134,1
     .use 286176
     .target Deathguard Veteran
@@ -348,13 +348,13 @@ step
     .maxlevel 11
 step
     .goto Tirisfal Glades,35.86,50.49
-    >>Open |cRXP_PICK_Tirisfal Pumpkin|r. Loot |cRXP_LOOT_Tirisfal Pumpkin|r (Fields of Grief)
+    >>Open |cRXP_PICK_Tirisfal Pumpkin|r. Loot 10 |cRXP_LOOT_Tirisfal Pumpkin|r (Fields of Grief)
     .complete -365,1
     .isOnQuest 365
     .maxlevel 12
 step
     .goto Tirisfal Glades,32.08,47.40
-    >>Kill |cRXP_ENEMY_Scarlet Warrior|r (At War With The Scarlet Crusade)
+    >>Kill 10 |cRXP_ENEMY_Scarlet Warrior|r (At War With The Scarlet Crusade)
     .complete -427,1
     .mob Scarlet Warrior
     .isOnQuest 427
@@ -390,14 +390,14 @@ step
     .maxlevel 13
 step
     .goto Tirisfal Glades,57.04,37.86
-    >>Open |cRXP_PICK_Doom Weed|r. Loot |cRXP_LOOT_Doom Weed|r (Doom Weed)
+    >>Open |cRXP_PICK_Doom Weed|r. Loot 10 |cRXP_LOOT_Doom Weed|r (Doom Weed)
     .complete -5482,1
     .isOnQuest 5482
     .maxlevel 11
 step
     .goto Tirisfal Glades,55.78,42.27
     >>Kill |cRXP_ENEMY_Rot Hide Graverobber|r (Graverobbers)
-    >>Kill |cRXP_ENEMY_Rot Hide Graverobber|r, |cRXP_ENEMY_Rot Hide Gnoll|r or |cRXP_ENEMY_Rot Hide Mongrel|r. Loot |cRXP_LOOT_Embalming Ichor|r (Graverobbers)
+    >>Kill |cRXP_ENEMY_Rot Hide Graverobber|r, |cRXP_ENEMY_Rot Hide Gnoll|r or |cRXP_ENEMY_Rot Hide Mongrel|r. Loot 8 |cRXP_LOOT_Embalming Ichor|r (Graverobbers)
     .complete -358,1
     .complete -358,2
     .complete -358,3
@@ -487,7 +487,7 @@ step
     .target Eleanor Shackleton
 step
     .goto Tirisfal Glades,51.19,67.60
-    >>Kill |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Missionary|r or |cRXP_ENEMY_Captain Perrine|r. Loot |cRXP_LOOT_Scarlet Insignia Ring|r (Proof of Demise)
+    >>Kill |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Missionary|r or |cRXP_ENEMY_Captain Perrine|r. Loot 10 |cRXP_LOOT_Scarlet Insignia Ring|r (Proof of Demise)
     .complete -374,1
     .mob Scarlet Zealot
     .mob Scarlet Missionary

@@ -98,7 +98,7 @@ step
     .isOnQuest 84211,92008
 step
     .goto Winterspring,58.58,21.52
-    >>Kill |cRXP_ENEMY_Chillwind Ravager|r. Loot |cRXP_LOOT_Chillwind Chimaera Fur|r (Shroud of the Winter Wilds)
+    >>Kill |cRXP_ENEMY_Chillwind Ravager|r. Loot 5 |cRXP_LOOT_Chillwind Chimaera Fur|r (Shroud of the Winter Wilds)
     .complete 92859,1
     .mob Chillwind Ravager
 step
@@ -156,7 +156,7 @@ step
     .accept 4863 >>Accept Enraged Wildkin
 step
     .goto Winterspring,60.28,58.80
-    >>Kill |cRXP_ENEMY_Winterspring Screecher|r. Loot |cRXP_LOOT_Winterspring Owl Feather|r (Shroud of the Winter Wilds)
+    >>Kill |cRXP_ENEMY_Winterspring Screecher|r. Loot 5 |cRXP_LOOT_Winterspring Owl Feather|r (Shroud of the Winter Wilds)
     .complete 92859,2
     .mob Winterspring Screecher
 step
@@ -189,7 +189,7 @@ step
     .isOnQuest 4901
 step
     .goto Winterspring,62.78,68.28
-    >>Open |cRXP_PICK_Frostmaul Shards|r. Loot |cRXP_LOOT_Frostmaul Shards|r (Luck Be With You)
+    >>Open |cRXP_PICK_Frostmaul Shards|r. Loot 10 |cRXP_LOOT_Frostmaul Shards|r (Luck Be With You)
     .complete 969,1
 step
     .goto Winterspring,68.34,58.53
@@ -198,7 +198,7 @@ step
     .mob Hailspite
 step
     .goto Winterspring,67.08,43.39
-    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
+    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot 4 |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
     .complete 93406,1
     .mob Ice Thistle Yeti
     .isOnQuest 93406

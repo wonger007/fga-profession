@@ -9,7 +9,7 @@
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>|cRXP_WARN_The quests for The Drowned City, and those before them, open between level 32 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
-    *Bring Jungle Remedy for Bad Medicine
+    *Bring 7 Jungle Remedy for Bad Medicine
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,26.95,77.21
@@ -25,13 +25,13 @@ step
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,44.10,9.54
-    >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    >>Bring 7 |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
     *The arrow points to your next stop
     .complete 204,1
 step
     .goto Stranglethorn Vale,44.10,9.54
     >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
-    >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
+    >>Kill 15 |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
     .complete 204,2
     .complete 203,1
     .mob Kurzen Jungle Fighter
@@ -70,7 +70,7 @@ step
     .target Brother Nimetz
 step
     .goto Stranglethorn Vale,46.48,39.09
-    >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
+    >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot 4 |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
     .complete 205,1
     .mob Skullsplitter Mystic
 step
@@ -99,9 +99,9 @@ step
     >>Open |cRXP_PICK_The Second Tablet of I'lalai|r. Loot |cRXP_LOOT_The Second Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Third Tablet of I'lalai|r. Loot |cRXP_LOOT_The Third Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Fourth Tablet of I'lalai|r. Loot |cRXP_LOOT_The Fourth Tablet of I'lalai|r (Take Two With Water)
-    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
-    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
-    >>Kill |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
+    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot 5 |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
+    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot 10 |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
+    >>Kill 3 |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
     .complete -95787,1
     .complete -95787,2
     .complete -95787,3
@@ -136,9 +136,9 @@ step
     >>Open |cRXP_PICK_The Second Tablet of I'lalai|r. Loot |cRXP_LOOT_The Second Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Third Tablet of I'lalai|r. Loot |cRXP_LOOT_The Third Tablet of I'lalai|r (Take Two With Water)
     >>Open |cRXP_PICK_The Fourth Tablet of I'lalai|r. Loot |cRXP_LOOT_The Fourth Tablet of I'lalai|r (Take Two With Water)
-    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
-    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
-    >>Kill |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
+    >>Kill |cRXP_ENEMY_Risen Sentry|r, |cRXP_ENEMY_Profane Necromancer|r or |cRXP_ENEMY_Undying Offering|r. Loot 5 |cRXP_LOOT_I'lalai Fetish|r (Magics of the Drowned City)
+    >>Kill |cRXP_ENEMY_Saltseer Manhunter|r, |cRXP_ENEMY_Saltseer Murderer|r or |cRXP_ENEMY_Saltseer Cultist|r. Loot 10 |cRXP_LOOT_Voodoo-Infused Artifact|r (Shady Saltseers)
+    >>Kill 3 |cRXP_ENEMY_Saltseer Coroner|r (The Saltseer Captain)
     .complete -95787,1
     .complete -95787,2
     .complete -95787,3

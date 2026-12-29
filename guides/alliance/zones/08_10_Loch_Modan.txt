@@ -21,9 +21,9 @@ step
     .maxlevel 17
 step
     .goto Loch Modan,31.65,75.35
-    >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r, |cRXP_ENEMY_Stonesplinter Seer|r or |cRXP_ENEMY_Stonesplinter Scout|r. Loot |cRXP_LOOT_Trogg Stone Tooth|r (The Trogg Threat)
-    >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Stonesplinter Scout|r (In Defense of the King's Lands)
+    >>Kill |cRXP_ENEMY_Stonesplinter Trogg|r, |cRXP_ENEMY_Stonesplinter Seer|r or |cRXP_ENEMY_Stonesplinter Scout|r. Loot 8 |cRXP_LOOT_Trogg Stone Tooth|r (The Trogg Threat)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Trogg|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Scout|r (In Defense of the King's Lands)
     .complete -267,1
     .complete -224,1
     .complete -224,2
@@ -75,14 +75,14 @@ step
     .isOnQuest 414
 step
     .goto Loch Modan,29.58,46.82
-    >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Spider Ichor|r (Thelsamar Blood Sausages)
+    >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot 3 |cRXP_LOOT_Spider Ichor|r (Thelsamar Blood Sausages)
     .complete -418,3
     .mob Forest Lurker
     .isOnQuest 418
     .maxlevel 16
 step
     .goto Loch Modan,36.42,20.53
-    >>Kill |cRXP_ENEMY_Tunnel Rat Vermin|r, |cRXP_ENEMY_Tunnel Rat Digger|r or |cRXP_ENEMY_Tunnel Rat Geomancer|r. Loot |cRXP_LOOT_Tunnel Rat Ear|r (Rat Catching)
+    >>Kill |cRXP_ENEMY_Tunnel Rat Vermin|r, |cRXP_ENEMY_Tunnel Rat Digger|r or |cRXP_ENEMY_Tunnel Rat Geomancer|r. Loot 12 |cRXP_LOOT_Tunnel Rat Ear|r (Rat Catching)
     .complete -416,1
     .mob Tunnel Rat Vermin
     .mob Tunnel Rat Digger
@@ -96,7 +96,7 @@ step
     .target Norric Lochthane
 step
     .goto Loch Modan,62.98,39.95
-    >>Kill |cRXP_ENEMY_Elder Mountain Boar|r or |cRXP_ENEMY_Mangy Mountain Boar|r. Loot |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
+    >>Kill |cRXP_ENEMY_Elder Mountain Boar|r or |cRXP_ENEMY_Mangy Mountain Boar|r. Loot 3 |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
     .complete -418,1
     .mob Elder Mountain Boar
     .mob Mangy Mountain Boar
@@ -104,7 +104,7 @@ step
     .maxlevel 16
 step
     .goto Loch Modan,68.29,42.79
-    >>Kill |cRXP_ENEMY_Black Bear Patriarch|r or |cRXP_ENEMY_Grizzled Black Bear|r. Loot |cRXP_LOOT_Bear Meat|r (Thelsamar Blood Sausages)
+    >>Kill |cRXP_ENEMY_Black Bear Patriarch|r or |cRXP_ENEMY_Grizzled Black Bear|r. Loot 3 |cRXP_LOOT_Bear Meat|r (Thelsamar Blood Sausages)
     .complete -418,2
     .mob Black Bear Patriarch
     .mob Grizzled Black Bear

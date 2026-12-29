@@ -27,8 +27,8 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,34.63,84.87
-    >>Kill |cRXP_ENEMY_Stonesplinter Seer|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Stonesplinter Skullthumper|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Seer|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Skullthumper|r (In Defense of the King's Lands)
     .complete -237,2
     .complete -237,1
     .mob Stonesplinter Seer
@@ -64,8 +64,8 @@ step
     .maxlevel 23
 step
     .goto Loch Modan,36.10,92.53
-    >>Kill |cRXP_ENEMY_Stonesplinter Shaman|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Shaman|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
     .complete -263,1
     .complete -263,2
     .mob Stonesplinter Shaman
@@ -163,7 +163,7 @@ step
     .maxlevel 22
 step
     .goto Loch Modan,75.79,70.46
-    >>Kill |cRXP_ENEMY_Mountain Buzzard|r (A Hunter's Boast)
+    >>Kill 6 |cRXP_ENEMY_Mountain Buzzard|r (A Hunter's Boast)
     .complete -257,1
     .mob Mountain Buzzard
     .isOnQuest 257
@@ -206,7 +206,7 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,64.94,38.83
-    >>Kill |cRXP_ENEMY_Elder Mountain Boar|r (A Hunter's Challenge)
+    >>Kill 5 |cRXP_ENEMY_Elder Mountain Boar|r (A Hunter's Challenge)
     .complete -258,1
     .mob Elder Mountain Boar
     .isOnQuest 258
@@ -234,8 +234,8 @@ step
 step
     .goto Loch Modan,61.93,44.39
     >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
-    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot |cRXP_LOOT_Crocolisk Meat|r (Crocolisk Hunting)
-    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot |cRXP_LOOT_Crocolisk Skin|r (Crocolisk Hunting)
+    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 5 |cRXP_LOOT_Crocolisk Meat|r (Crocolisk Hunting)
+    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 6 |cRXP_LOOT_Crocolisk Skin|r (Crocolisk Hunting)
     .complete -86758,1
     .complete -385,1
     .complete -385,2
@@ -270,7 +270,7 @@ step
     .target Daryl the Youngling
 step
     .goto Loch Modan,70.63,64.78
-    >>Kill |cRXP_ENEMY_Stonesplinter Digger|r, |cRXP_ENEMY_Stonesplinter Geomancer|r or |cRXP_ENEMY_Berserk Trogg|r. Loot |cRXP_LOOT_Carved Stone Idol|r (Gathering Idols)
+    >>Kill |cRXP_ENEMY_Stonesplinter Digger|r, |cRXP_ENEMY_Stonesplinter Geomancer|r or |cRXP_ENEMY_Berserk Trogg|r. Loot 8 |cRXP_LOOT_Carved Stone Idol|r (Gathering Idols)
     .complete -297,1
     .mob Stonesplinter Digger
     .mob Stonesplinter Geomancer
@@ -356,7 +356,7 @@ step
     *Stormpike's Order: keep it, you turn it in when you go to Furen Longbeard in Stormwind City
 step
     .goto Loch Modan,35.30,24.38
-    >>Open |cRXP_PICK_Miners' League Crates|r. Loot |cRXP_LOOT_Miners' Gear|r (Filthy Paws)
+    >>Open |cRXP_PICK_Miners' League Crates|r. Loot 4 |cRXP_LOOT_Miners' Gear|r (Filthy Paws)
     .complete -307,1
     .isOnQuest 307
     .maxlevel 21

@@ -60,7 +60,7 @@ step
     .maxlevel 22
 step
     .goto Stormwind City,61.88,30.56
-    >>Bring |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
+    >>Bring 10 |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
     *The arrow points to your next stop
     .complete -92749,1
     .isOnQuest 92749

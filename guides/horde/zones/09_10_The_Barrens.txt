@@ -57,7 +57,7 @@ step << Orc/Troll
     .target Zargh
 step
     .goto The Barrens,52.76,28.20
-    >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
+    >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot 7 |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
     .complete -844,1
     .mob Greater Plainstrider
     .isOnQuest 844
@@ -105,9 +105,9 @@ step
     .maxlevel 18
 step
     .goto The Barrens,54.38,25.90
-    >>Kill |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
-    >>Kill |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
-    >>Kill |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
+    >>Kill 8 |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
+    >>Kill 8 |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
+    >>Kill 3 |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
     .complete -871,1
     .complete -871,2
     .complete -871,3
@@ -136,14 +136,14 @@ step
     .target Wharfmaster Dizzywig
 step
     .goto The Barrens,59.27,44.30
-    >>Kill |cRXP_ENEMY_Sunscale Screecher|r. Loot |cRXP_LOOT_Raptor Head|r (Raptor Thieves)
+    >>Kill |cRXP_ENEMY_Sunscale Screecher|r. Loot 12 |cRXP_LOOT_Raptor Head|r (Raptor Thieves)
     .complete -869,1
     .mob Sunscale Screecher
     .isOnQuest 869
     .maxlevel 18
 step
     .goto The Barrens,53.35,36.78
-    >>Kill |cRXP_ENEMY_Zhevra Runner|r. Loot |cRXP_LOOT_Zhevra Hooves|r (The Zhevra)
+    >>Kill |cRXP_ENEMY_Zhevra Runner|r. Loot 4 |cRXP_LOOT_Zhevra Hooves|r (The Zhevra)
     .complete -845,1
     .mob Zhevra Runner
     .isOnQuest 845

@@ -40,14 +40,14 @@ step
     .maxlevel 41
 step
     .goto Arathi Highlands,70.87,61.66
-    >>Kill |cRXP_ENEMY_Witherbark Axe Thrower|r (Call to Arms)
+    >>Kill 10 |cRXP_ENEMY_Witherbark Axe Thrower|r (Call to Arms)
     .complete -677,1
     .mob Witherbark Axe Thrower
     .isOnQuest 677
     .maxlevel 40
 step
     .goto Arathi Highlands,71.56,67.11
-    >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r (Call to Arms)
+    >>Kill 8 |cRXP_ENEMY_Witherbark Witch Doctor|r (Call to Arms)
     .complete -677,3
     .mob Witherbark Witch Doctor
     .isOnQuest 677
@@ -69,7 +69,7 @@ step
     .maxlevel 41
 step
     .goto Arathi Highlands,68.17,79.50
-    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
+    >>Kill 10 |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
     .complete -677,2
     .mob Witherbark Headhunter
     .isOnQuest 677
@@ -92,7 +92,7 @@ step
     .isOnQuest 79976
 step
     .goto Arathi Highlands,32.27,28.30
-    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r. Loot |cRXP_LOOT_Bloodstone Amulet|r (Foul Magics)
+    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r. Loot 10 |cRXP_LOOT_Bloodstone Amulet|r (Foul Magics)
     .complete -671,1
     .mob Syndicate Highwayman
     .mob Syndicate Mercenary

@@ -40,14 +40,14 @@ step
     .maxlevel 36
 step
     .goto Wetlands,14.07,24.90
-    >>Kill |cRXP_ENEMY_Cursed Marine|r (The Cursed Crew)
+    >>Kill 5 |cRXP_ENEMY_Cursed Marine|r (The Cursed Crew)
     +The Cursed Crew: part 2 done
     .mob Cursed Marine
     .isOnQuest 289
     .maxlevel 36
 step
     .goto Wetlands,13.99,30.18
-    >>Kill |cRXP_ENEMY_Cursed Sailor|r (The Cursed Crew)
+    >>Kill 13 |cRXP_ENEMY_Cursed Sailor|r (The Cursed Crew)
     .complete -289,1
     .complete -289,2
     .complete -289,3
@@ -121,7 +121,7 @@ step
     .maxlevel 36
 step
     .goto Wetlands,10.22,66.31
-    >>Kill |cRXP_ENEMY_Bluegill Raider|r. Loot |cRXP_LOOT_Lightforge Ingot|r (The Lost Ingots)
+    >>Kill |cRXP_ENEMY_Bluegill Raider|r. Loot 5 |cRXP_LOOT_Lightforge Ingot|r (The Lost Ingots)
     .complete -324,1
     .mob Bluegill Raider
     .isOnQuest 324
@@ -268,16 +268,16 @@ step
     .maxlevel 37
 step
     .goto Wetlands,37.60,20.11
-    >>Open |cRXP_PICK_Razormaw Egg|r or |cRXP_PICK_Razormaw Eggs|r. Loot |cRXP_LOOT_Perfect Razormaw Egg|r (Trying Times)
+    >>Open |cRXP_PICK_Razormaw Egg|r or |cRXP_PICK_Razormaw Eggs|r. Loot 12 |cRXP_LOOT_Perfect Razormaw Egg|r (Trying Times)
     .complete -98246,1
     .isOnQuest 98246
     .maxlevel 36
 step
     .goto Wetlands,46.69,18.63
-    >>Kill |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
-    >>Kill |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
+    >>Kill 5 |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
+    >>Kill 15 |cRXP_ENEMY_Dark Iron Dwarf|r (elite, bring help) (The Dark Iron War)
     .complete -303,4
     .complete -303,2
     .complete -303,3
@@ -320,7 +320,7 @@ step
     .maxlevel 40
 step
     .goto Wetlands,61.89,26.05
-    >>Open |cRXP_PICK_Stolen Explosives|r. Loot |cRXP_LOOT_Stolen Explosives|r (Bring Back a Bang)
+    >>Open |cRXP_PICK_Stolen Explosives|r. Loot 3 |cRXP_LOOT_Stolen Explosives|r (Bring Back a Bang)
     .complete -88756,1
     .isOnQuest 88756
     .maxlevel 38
@@ -333,7 +333,7 @@ step
     .maxlevel 37
 step
     .goto Wetlands,68.68,31.29
-    >>Kill |cRXP_ENEMY_Highland Razormaw|r or |cRXP_ENEMY_Elder Razormaw|r. Loot |cRXP_LOOT_Razormaw Incisor|r (Razormaw Needling)
+    >>Kill |cRXP_ENEMY_Highland Razormaw|r or |cRXP_ENEMY_Elder Razormaw|r. Loot 10 |cRXP_LOOT_Razormaw Incisor|r (Razormaw Needling)
     .complete -98245,1
     .mob Highland Razormaw
     .mob Elder Razormaw
@@ -367,28 +367,28 @@ step
     .maxlevel 37
 step
     .goto Wetlands,60.17,44.96
-    >>Kill |cRXP_ENEMY_Dragonmaw Soulbinder|r (elite, bring help) (Death to the Dragonmaw)
+    >>Kill 5 |cRXP_ENEMY_Dragonmaw Soulbinder|r (elite, bring help) (Death to the Dragonmaw)
     .complete -98291,2
     .mob Dragonmaw Soulbinder
     .isOnQuest 98291
     .maxlevel 37
 step
     .goto Wetlands,63.09,45.76
-    >>Kill |cRXP_ENEMY_Dragonmaw Reclaimer|r (elite, bring help) (Death to the Dragonmaw)
+    >>Kill 8 |cRXP_ENEMY_Dragonmaw Reclaimer|r (elite, bring help) (Death to the Dragonmaw)
     .complete -98291,1
     .mob Dragonmaw Reclaimer
     .isOnQuest 98291
     .maxlevel 37
 step
     .goto Wetlands,65.89,46.74
-    >>Kill |cRXP_ENEMY_Dragonmaw Infiltrator|r (elite, bring help) (Death to the Dragonmaw)
+    >>Kill 3 |cRXP_ENEMY_Dragonmaw Infiltrator|r (elite, bring help) (Death to the Dragonmaw)
     .complete -98291,3
     .mob Dragonmaw Infiltrator
     .isOnQuest 98291
     .maxlevel 37
 step
     .goto Wetlands,71.44,47.35
-    >>Open |cRXP_PICK_Dragonmaw Armaments|r. Loot |cRXP_LOOT_Dragonmaw Armaments|r (Forced Disarmament)
+    >>Open |cRXP_PICK_Dragonmaw Armaments|r. Loot 30 |cRXP_LOOT_Dragonmaw Armaments|r (Forced Disarmament)
     .complete -98293,1
     .isOnQuest 98293
     .maxlevel 37

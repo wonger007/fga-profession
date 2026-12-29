@@ -50,7 +50,7 @@ step
     .maxlevel 53
 step
     .goto Dustwallow Marsh,34.16,69.01
-    >>Kill |cRXP_ENEMY_Bloodfen Razormaw|r or |cRXP_ENEMY_Bloodfen Lashtail|r. Loot |cRXP_LOOT_Intact Raptor Hide|r (Skin Careful, Skin Sharp)
+    >>Kill |cRXP_ENEMY_Bloodfen Razormaw|r or |cRXP_ENEMY_Bloodfen Lashtail|r. Loot 8 |cRXP_LOOT_Intact Raptor Hide|r (Skin Careful, Skin Sharp)
     .complete -98192,1
     .mob Bloodfen Razormaw
     .mob Bloodfen Lashtail
@@ -59,7 +59,7 @@ step
 step
     .goto Dustwallow Marsh,36.64,69.57
     >>Open |cRXP_PICK_Mok'Morokk's Strongbox|r. Loot |cRXP_LOOT_Mok'Morokk's Strongbox|r (Overlord Mok'Morokk's Concern)
-    >>Kill |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
+    >>Kill 5 |cRXP_ENEMY_Firemane Scalebane|r (Army of the Black Dragon)
     .complete -1166,3
     .complete -1168,3
     .mob Firemane Scalebane
@@ -73,14 +73,14 @@ step
     .maxlevel 53
 step
     .goto Dustwallow Marsh,40.60,66.00
-    >>Kill |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
+    >>Kill 15 |cRXP_ENEMY_Firemane Scout|r (Army of the Black Dragon)
     .complete -1168,1
     .mob Firemane Scout
     .isOnQuest 1168
     .maxlevel 53
 step
     .goto Dustwallow Marsh,43.80,66.20
-    >>Kill |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
+    >>Kill 10 |cRXP_ENEMY_Firemane Ash Tail|r (Army of the Black Dragon)
     >>Open |cRXP_PICK_Mok'Morokk's Snuff|r. Loot |cRXP_LOOT_Mok'Morokk's Snuff|r (Overlord Mok'Morokk's Concern)
     .complete -1168,2
     .complete -1166,1
@@ -89,8 +89,8 @@ step
     .maxlevel 53
 step
     .goto Dustwallow Marsh,44.40,78.40
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Heart|r (Identifying the Brood)
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot |cRXP_LOOT_Searing Tongue|r (Identifying the Brood)
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot 15 |cRXP_LOOT_Searing Heart|r (Identifying the Brood)
+    >>Kill |cRXP_ENEMY_Searing Hatchling|r or |cRXP_ENEMY_Searing Whelp|r. Loot 15 |cRXP_LOOT_Searing Tongue|r (Identifying the Brood)
     .complete -1169,2
     .complete -1169,1
     .mob Searing Hatchling

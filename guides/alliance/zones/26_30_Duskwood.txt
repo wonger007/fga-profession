@@ -66,7 +66,7 @@ step
     .maxlevel 37
 step
     .goto Duskwood,63.98,49.83
-    >>Kill |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
+    >>Kill 12 |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
     .complete -221,1
     .mob Nightbane Dark Runner
     .isOnQuest 221
@@ -120,7 +120,7 @@ step
     .maxlevel 37
 step
     .goto Duskwood,72.32,70.19
-    >>Kill |cRXP_ENEMY_Nightbane Vile Fang|r (Worgen in the Woods)
+    >>Kill 8 |cRXP_ENEMY_Nightbane Vile Fang|r (Worgen in the Woods)
     .complete -222,1
     .mob Nightbane Vile Fang
     .isOnQuest 222
@@ -133,7 +133,7 @@ step
     .maxlevel 37
 step
     .goto Duskwood,62.33,82.20
-    >>Kill |cRXP_ENEMY_Nightbane Tainted One|r (Worgen in the Woods)
+    >>Kill 8 |cRXP_ENEMY_Nightbane Tainted One|r (Worgen in the Woods)
     .complete -222,2
     .mob Nightbane Tainted One
     .isOnQuest 222
@@ -148,7 +148,7 @@ step
     .maxlevel 37
 step
     .goto Duskwood,36.57,72.44
-    >>Kill |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
+    >>Kill 4 |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
     .complete -96138,2
     .mob Splinter Fist Taskmaster
     .isOnQuest 96138
@@ -162,7 +162,7 @@ step
     .maxlevel 37
 step
     .goto Duskwood,34.68,75.65
-    >>Kill |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
+    >>Kill 8 |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
     .complete -96138,1
     .mob Splinter Fist Warrior
     .isOnQuest 96138
@@ -217,7 +217,7 @@ step
     .isOnQuest 55
 step
     .goto Duskwood,23.71,34.07
-    >>Kill |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
+    >>Kill 20 |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
     .complete -58,1
     .mob Plague Spreader
     .isOnQuest 58

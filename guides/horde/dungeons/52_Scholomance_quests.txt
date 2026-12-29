@@ -9,6 +9,8 @@
 step
     .goto Tirisfal Glades,83.13,68.94
     >>|cRXP_WARN_The quests for Scholomance, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    *Bring 15 gold for Mold Rhymes With...
+    *Bring 2 Thorium Bar for Fire Plume Forged
     +Start collecting the quests
 step
     .goto Tirisfal Glades,83.13,68.94
@@ -69,7 +71,7 @@ step
     .target Apothecary Dithers
 step
     .goto Western Plaguelands,37.36,56.33
-    >>Kill |cRXP_ENEMY_Skeletal Flayer|r or |cRXP_ENEMY_Skeletal Sorcerer|r. Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
+    >>Kill |cRXP_ENEMY_Skeletal Flayer|r or |cRXP_ENEMY_Skeletal Sorcerer|r. Loot 15 |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
     .complete 964,1
     .mob Skeletal Flayer
     .mob Skeletal Sorcerer
@@ -79,6 +81,7 @@ step
     .turnin 964 >>Turn in Skeletal Fragments
     .accept 5514 >>Accept Mold Rhymes With... (level 55)
     .target Apothecary Dithers
+    *Mold Rhymes With...: you also need 15 gold
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -86,7 +89,7 @@ step
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,59.19,32.29
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot 8 |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
     .use 12284
 step
@@ -103,7 +106,7 @@ step
     .target Felnok Steelspring
 step
     .goto Winterspring,66.52,51.22
-    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
     .complete 4809,1
     .mob Chillwind Chimaera
 step
@@ -128,6 +131,7 @@ step
     .turnin 5514 >>Turn in Mold Rhymes With...
     .accept 5802 >>Accept Fire Plume Forged (level 55)
     .target Krinkle Goodsteel
+    *Fire Plume Forged: you also need 2 Thorium Bar
 step
     .goto Un'Goro Crater,48.86,47.01
     >>Open |cRXP_PICK_Fire Plume Ridge Lava Lake|r. Loot |cRXP_LOOT_Unfinished Skeleton Key|r. You need |cRXP_LOOT_Skeleton Key Mold|r for this, which the quest gives you (Fire Plume Forged)
@@ -154,7 +158,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Collection)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
     .complete -4735,1
     .use 12287
 step << Warlock
@@ -259,7 +263,7 @@ step
     #completewith inside2
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
-    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock
@@ -357,7 +361,7 @@ step << Paladin/Priest/Rogue
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock

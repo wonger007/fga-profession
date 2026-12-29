@@ -52,7 +52,7 @@ step
     .maxlevel 46
 step
     .goto Dustwallow Marsh,40.94,25.52
-    >>Kill |cRXP_ENEMY_Theramore Infiltrator|r (Theramore Spies)
+    >>Kill 9 |cRXP_ENEMY_Theramore Infiltrator|r (Theramore Spies)
     .complete -1201,1
     .mob Theramore Infiltrator
     .isOnQuest 1201
@@ -78,7 +78,7 @@ step
     .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
-    >>Bring |cRXP_LOOT_Soothing Spices|r: from the auction house, a vendor or a profession (Soothing Spices)
+    >>Bring 3 |cRXP_LOOT_Soothing Spices|r: from the auction house, a vendor or a profession (Soothing Spices)
     *The arrow points to your next stop
     .complete -1218,1
     .isOnQuest 1218
@@ -107,7 +107,7 @@ step
 step
     .goto Dustwallow Marsh,57.20,20.80
     >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
-    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot 12 |cRXP_LOOT_Mirefin Head|r (Hungry!)
     *RwlRwlRwlRwl!: keep it, you turn it in when you go to Owen Thadd in Undercity
     .complete -79952,1
     .complete -1177,1
@@ -118,7 +118,7 @@ step
     .maxlevel 43
 step
     .goto Dustwallow Marsh,57.40,20.20
-    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot 12 |cRXP_LOOT_Mirefin Head|r (Hungry!)
     .complete -1177,1
     .mob Mirefin Murloc
     .mob Mirefin Puddlejumper
@@ -128,7 +128,7 @@ step
     .maxlevel 45
 step
     .goto Dustwallow Marsh,32.32,22.29
-    >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
+    >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot 40 |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
     .complete -1206,1
     .mob Darkmist Silkspinner
     .mob Darkmist Spider
@@ -168,7 +168,7 @@ step
     .maxlevel 46
 step
     .goto Dustwallow Marsh,45.97,41.29
-    >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
+    >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot 6 |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
     .complete -1322,1
     .mob Darkfang Creeper
     .isOnQuest 1322

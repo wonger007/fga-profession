@@ -34,7 +34,7 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,43.36,68.20
-    >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot |cRXP_LOOT_Torn Fin Eye|r (Elixir of Agony)
+    >>Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot 5 |cRXP_LOOT_Torn Fin Eye|r (Elixir of Agony)
     .complete -515,3
     .mob Torn Fin Tidehunter
     .mob Torn Fin Oracle
@@ -42,7 +42,7 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,55.87,66.59
-    >>Kill |cRXP_ENEMY_Daggerspine Siren|r or |cRXP_ENEMY_Daggerspine Shorehunter|r. Loot |cRXP_LOOT_Daggerspine Scale|r (Elixir of Agony)
+    >>Kill |cRXP_ENEMY_Daggerspine Siren|r or |cRXP_ENEMY_Daggerspine Shorehunter|r. Loot 5 |cRXP_LOOT_Daggerspine Scale|r (Elixir of Agony)
     .complete -515,2
     .mob Daggerspine Siren
     .mob Daggerspine Shorehunter
@@ -78,7 +78,7 @@ step
 step
     .goto Hillsbrad Foothills,72.53,79.65
     >>Kill |cRXP_ENEMY_Captain Ironhill|r (elite, bring help) (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help) (Battle of Hillsbrad)
+    >>Kill 4 |cRXP_ENEMY_Dun Garok Priest|r (elite, bring help) (Battle of Hillsbrad)
     .complete -541,4
     .complete -541,3
     .mob Captain Ironhill
@@ -102,8 +102,8 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,71.58,79.57
-    >>Kill |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
-    >>Kill |cRXP_ENEMY_Dun Garok Rifleman|r (elite, bring help) (Battle of Hillsbrad)
+    >>Kill 10 |cRXP_ENEMY_Dun Garok Mountaineer|r (elite, bring help) (Battle of Hillsbrad)
+    >>Kill 8 |cRXP_ENEMY_Dun Garok Rifleman|r (elite, bring help) (Battle of Hillsbrad)
     .complete -541,1
     .complete -541,2
     .mob Dun Garok Mountaineer
@@ -213,7 +213,7 @@ step
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,26.98,31.50
-    >>Kill |cRXP_ENEMY_Dalaran Theurgist|r. Loot |cRXP_LOOT_Worn Stone Token|r (Stone Tokens)
+    >>Kill |cRXP_ENEMY_Dalaran Theurgist|r. Loot 10 |cRXP_LOOT_Worn Stone Token|r (Stone Tokens)
     .complete -556,1
     .mob Dalaran Theurgist
     .isOnQuest 556
@@ -298,8 +298,8 @@ step
     .accept 676 >>Accept The Hammer May Fall
     .target Tallow
     *The Hammer May Fall: keep it, you turn it in when you go to Drum Fel in Arathi Highlands
-    *The Hammer May Fall: also to do elsewhere: kill Boulderfist Ogre in Arathi Highlands (36, 45)
-    *The Hammer May Fall: also to do elsewhere: kill Boulderfist Enforcer in Arathi Highlands (32, 45)
+    *The Hammer May Fall: also to do elsewhere: kill 8 Boulderfist Ogre in Arathi Highlands (36, 45)
+    *The Hammer May Fall: also to do elsewhere: kill 10 Boulderfist Enforcer in Arathi Highlands (32, 45)
     .maxlevel 40
 step
     .goto Hillsbrad Foothills,43.89,28.06
@@ -312,7 +312,7 @@ step
     .maxlevel 41
 step
     .goto Alterac Mountains,23.31,54.14
-    >>Kill |cRXP_ENEMY_Elemental Slave|r. Loot |cRXP_LOOT_Bracers of Earth Binding|r (Bracers of Binding)
+    >>Kill |cRXP_ENEMY_Elemental Slave|r. Loot 4 |cRXP_LOOT_Bracers of Earth Binding|r (Bracers of Binding)
     .complete -557,1
     .mob Elemental Slave
     .isOnQuest 557

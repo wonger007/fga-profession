@@ -59,7 +59,7 @@ step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
-    >>Do what the quest log asks here (A Bit of Wet Work)
+    >>Do what the quest log asks here: Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary (A Bit of Wet Work)
     +A Bit of Wet Work: done
 step
     #completewith inside3
@@ -119,7 +119,7 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
-    >>Do what the quest log asks here (A Bit of Wet Work)
+    >>Do what the quest log asks here: Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary (A Bit of Wet Work)
     +A Bit of Wet Work: done
 step
     .goto Dustwallow Marsh,63.45,42.33

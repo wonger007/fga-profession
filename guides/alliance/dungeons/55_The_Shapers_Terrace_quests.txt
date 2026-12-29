@@ -16,8 +16,8 @@ step
     #completewith inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
-    >>Kill |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
-    >>Kill |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
+    >>Kill 6 |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
+    >>Kill 9 |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
     >>Do what the quest log asks here (Mapping the Way Forward)
     .complete -95924,2
     .complete -95924,3
@@ -39,8 +39,8 @@ step
 step
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
-    >>Kill |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
+    >>Kill 6 |cRXP_ENEMY_Ravasaur Matriarch|r (Panic at the Digsite)
+    >>Kill 9 |cRXP_ENEMY_Ironhide Ravasaur|r (Panic at the Digsite)
     >>Do what the quest log asks here (Mapping the Way Forward)
     .complete -95924,2
     .complete -95924,3

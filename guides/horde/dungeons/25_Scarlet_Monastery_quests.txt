@@ -160,7 +160,7 @@ step
     .target Parqual Fintallas
 step
     .goto Tirisfal Glades,83.81,32.53
-    >>Kill |cRXP_ENEMY_Scarlet Scout|r, |cRXP_ENEMY_Scarlet Magician|r or |cRXP_ENEMY_Scarlet Preserver|r (elite, bring help). Loot |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
+    >>Kill |cRXP_ENEMY_Scarlet Scout|r, |cRXP_ENEMY_Scarlet Magician|r or |cRXP_ENEMY_Scarlet Preserver|r (elite, bring help). Loot 20 |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
     *Hearts of Zeal: outside the instance, before you go in. There is more of it inside
     .complete 1113,1
     .mob Scarlet Scout

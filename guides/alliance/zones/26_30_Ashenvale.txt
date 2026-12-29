@@ -21,7 +21,7 @@ step
     .maxlevel 37
 step
     .goto Ashenvale,54.76,77.69
-    >>Kill |cRXP_ENEMY_Bloodtooth Guard|r (Raene's Cleansing)
+    >>Kill 4 |cRXP_ENEMY_Bloodtooth Guard|r (Raene's Cleansing)
     >>Kill |cRXP_ENEMY_Ran Bloodtooth|r. Loot |cRXP_LOOT_Ran Bloodtooth's Skull|r (Raene's Cleansing)
     .complete -1045,1
     .complete -1045,2
@@ -136,10 +136,10 @@ step
     .maxlevel 36
 step
     .goto Ashenvale,78.27,46.40
-    >>Kill |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
-    >>Kill |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
+    >>Kill 5 |cRXP_ENEMY_Xavian Betrayer|r (Shared Fury)
+    >>Kill 5 |cRXP_ENEMY_Xavian Hellcaller|r (Shared Fury)
+    >>Kill 5 |cRXP_ENEMY_Xavian Felsworn|r (Shared Fury)
+    >>Kill 5 |cRXP_ENEMY_Xavian Rogue|r (Shared Fury)
     .complete -98418,1
     .complete -98418,3
     .complete -98418,2
@@ -171,14 +171,14 @@ step
     .isOnQuest 98418
 step
     .goto Ashenvale,89.17,57.67
-    >>Kill |cRXP_ENEMY_Horde Grunt|r. Loot |cRXP_LOOT_Jagged Orcish Sword|r (Slowing the Orc Advance)
+    >>Kill |cRXP_ENEMY_Horde Grunt|r. Loot 6 |cRXP_LOOT_Jagged Orcish Sword|r (Slowing the Orc Advance)
     .complete -86757,1
     .mob Horde Grunt
     .isOnQuest 86757
     .maxlevel 37
 step
     .goto Ashenvale,86.98,59.38
-    >>Kill |cRXP_ENEMY_Horde Scout|r. Loot |cRXP_LOOT_Curved Orcish Dagger|r (Slowing the Orc Advance)
+    >>Kill |cRXP_ENEMY_Horde Scout|r. Loot 4 |cRXP_LOOT_Curved Orcish Dagger|r (Slowing the Orc Advance)
     .complete -86757,2
     .mob Horde Scout
     .isOnQuest 86757
@@ -244,7 +244,7 @@ step
     .maxlevel 40
 step
     .goto Ashenvale,79.29,47.35
-    >>Kill |cRXP_ENEMY_Bleakheart Shadowstalker|r, |cRXP_ENEMY_Xavian Felsworn|r or |cRXP_ENEMY_Xavian Rogue|r. Loot |cRXP_LOOT_Satyr Horns|r (Satyr Slaying!)
+    >>Kill |cRXP_ENEMY_Bleakheart Shadowstalker|r, |cRXP_ENEMY_Xavian Felsworn|r or |cRXP_ENEMY_Xavian Rogue|r. Loot 16 |cRXP_LOOT_Satyr Horns|r (Satyr Slaying!)
     .complete -1032,1
     .mob Bleakheart Shadowstalker
     .mob Xavian Felsworn

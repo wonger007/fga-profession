@@ -32,7 +32,7 @@ step
     .target Ortak Lomgok
 step
     .goto 2482,12.93,52.85
-    >>Bring |cRXP_LOOT_Savory Stag Sliders|r: from the auction house, a vendor or a profession (Now We're Cooking)
+    >>Bring 6 |cRXP_LOOT_Savory Stag Sliders|r: from the auction house, a vendor or a profession (Now We're Cooking)
     *The arrow points to your next stop
     .complete 97119,1
 step
@@ -56,7 +56,7 @@ step
     .target Wild Chicken
 step
     .goto 2482,23.93,52.72
-    >>Kill |cRXP_ENEMY_Eternal Sentry|r. Loot |cRXP_LOOT_Watcher's Eye|r (Eyes of the Watchers)
+    >>Kill |cRXP_ENEMY_Eternal Sentry|r. Loot 8 |cRXP_LOOT_Watcher's Eye|r (Eyes of the Watchers)
     .complete 90865,1
     .mob Eternal Sentry
 step
@@ -98,7 +98,7 @@ step
     .target Brerufa
 step
     .goto 2482,23.30,67.53
-    >>Kill |cRXP_ENEMY_Deadwood Den Guardian|r (Balance Through Strength)
+    >>Kill 9 |cRXP_ENEMY_Deadwood Den Guardian|r (Balance Through Strength)
     .complete 93952,1
     .mob Deadwood Den Guardian
 step
@@ -114,7 +114,7 @@ step
     .target Fennar Mossmane
 step
     .goto 2482,20.16,77.99
-    >>Do what the quest log asks (Herbs of the Hollow)
+    >>Do what the quest log asks: Collect 10 Dried Hanging Herbs from around Barkskin Burrow and return them to Fennar Mossmane (Herbs of the Hollow)
     *The arrow points to your next stop
     +Herbs of the Hollow: done
 step
@@ -146,7 +146,7 @@ step
     .target Osi Mistpaw
 step
     .goto 2482,26.27,76.83
-    >>Open |cRXP_PICK_Bear Berries|r. Loot |cRXP_LOOT_Bear Berries|r (Sweetpaw Jam)
+    >>Open |cRXP_PICK_Bear Berries|r. Loot 30 |cRXP_LOOT_Bear Berries|r (Sweetpaw Jam)
     .complete 93831,1
 step
     .goto 2482,21.08,80.19
@@ -167,7 +167,7 @@ step
     .target Elder Pinespeaker
 step
     .goto 2482,21.77,78.98
-    >>Do what the quest log asks (Mystic Mix)
+    >>Do what the quest log asks: Kill two Deadwood Death Mystics and destroy two Deadwood Cauldrons within Deadwood Den (Mystic Mix)
     *The arrow points to your next stop
     +Mystic Mix: done
 step
@@ -192,7 +192,7 @@ step
     .target Elder Mistpaw
 step
     .goto 2482,21.71,78.85
-    >>Kill |cRXP_ENEMY_Burrow Beetle|r. Loot |cRXP_LOOT_Burrow Beetle Bits|r (Burrow Beetles)
+    >>Kill |cRXP_ENEMY_Burrow Beetle|r. Loot 10 |cRXP_LOOT_Burrow Beetle Bits|r (Burrow Beetles)
     .complete 93834,1
     .mob Burrow Beetle
 step
@@ -233,19 +233,19 @@ step
     .mob Chieftain Deeproar
 step
     .goto 2482,34.78,68.36
-    >>Kill |cRXP_ENEMY_Deadwood Totemic|r (Deal Dread to Deadwood)
-    >>Kill |cRXP_ENEMY_Deadwood Fel-Tender|r (Deal Dread to Deadwood)
+    >>Kill 8 |cRXP_ENEMY_Deadwood Totemic|r (Deal Dread to Deadwood)
+    >>Kill 8 |cRXP_ENEMY_Deadwood Fel-Tender|r (Deal Dread to Deadwood)
     .complete 93826,1
     .complete 93826,2
     .mob Deadwood Totemic
     .mob Deadwood Fel-Tender
 step
     .goto 2482,33.70,76.69
-    >>Open |cRXP_PICK_Moonveil Moss|r. Loot |cRXP_LOOT_Moonveil Moss|r (Barkbound Blessings)
+    >>Open |cRXP_PICK_Moonveil Moss|r. Loot 12 |cRXP_LOOT_Moonveil Moss|r (Barkbound Blessings)
     .complete 93825,1
 step
     .goto 2482,32.85,81.12
-    >>Open |cRXP_PICK_Hyjal Owl Nest|r. Loot |cRXP_LOOT_Hyjal Owl Feather|r (Feathers in Flight)
+    >>Open |cRXP_PICK_Hyjal Owl Nest|r. Loot 9 |cRXP_LOOT_Hyjal Owl Feather|r (Feathers in Flight)
     .complete 92609,1
 step
     .goto 2482,36.73,78.34
@@ -279,8 +279,8 @@ step
     .target Felflick
 step
     .goto 2482,45.75,71.08
-    >>Kill |cRXP_ENEMY_Ashen Acolyte|r. Loot |cRXP_LOOT_Fel Ash Experimentation Notes|r (Notation, Notation, Notation)
-    >>Kill |cRXP_ENEMY_Ashen Acolyte|r (Taste of Ash)
+    >>Kill |cRXP_ENEMY_Ashen Acolyte|r. Loot 12 |cRXP_LOOT_Fel Ash Experimentation Notes|r (Notation, Notation, Notation)
+    >>Kill 12 |cRXP_ENEMY_Ashen Acolyte|r (Taste of Ash)
     .complete 95317,1
     .complete 95318,1
     .mob Ashen Acolyte
@@ -292,7 +292,7 @@ step
     .target Felflick
 step
     .goto 2482,47.48,77.13
-    >>Open |cRXP_PICK_Crystallized Fel-Slime|r. Loot |cRXP_LOOT_Fel-Slime Crystal|r (Crystalline Collection)
+    >>Open |cRXP_PICK_Crystallized Fel-Slime|r. Loot 8 |cRXP_LOOT_Fel-Slime Crystal|r (Crystalline Collection)
     .complete 95319,1
 step
     .goto 2482,48.04,82.61
@@ -307,11 +307,11 @@ step
     .target Curious Crow
 step
     .goto 2482,48.25,88.38
-    >>Open |cRXP_PICK_Prickly Pinecone|r. Loot |cRXP_LOOT_Prickly Pinecone|r (Prickly Pinecones)
+    >>Open |cRXP_PICK_Prickly Pinecone|r. Loot 10 |cRXP_LOOT_Prickly Pinecone|r (Prickly Pinecones)
     .complete 96262,1
 step
     .goto 2482,46.10,82.59
-    >>Kill |cRXP_ENEMY_Noxious Slime|r. Loot |cRXP_LOOT_Fel-Slime Ooze|r (A Prolific Source)
+    >>Kill |cRXP_ENEMY_Noxious Slime|r. Loot 8 |cRXP_LOOT_Fel-Slime Ooze|r (A Prolific Source)
     .complete 95380,1
     .mob Noxious Slime
 step
@@ -323,7 +323,7 @@ step
     .target Curious Crow
 step
     .goto 2482,48.26,85.72
-    >>Do what the quest log asks (The Experimental Method)
+    >>Do what the quest log asks: Use the pinecones to destroy the Ashen Reign workstations (The Experimental Method)
     *The arrow points to your next stop
     +The Experimental Method: done
 step
@@ -383,8 +383,8 @@ step
     .target Kaylaena Springwhisper
 step
     .goto 2482,64.33,68.91
-    >>Kill |cRXP_ENEMY_Tainted Shrubbery|r. Loot |cRXP_LOOT_Verdant Leaves|r (Leaves to Ligatures)
-    >>Kill |cRXP_ENEMY_Tainted Shrubbery|r (Kindling, Kinda)
+    >>Kill |cRXP_ENEMY_Tainted Shrubbery|r. Loot 12 |cRXP_LOOT_Verdant Leaves|r (Leaves to Ligatures)
+    >>Kill 15 |cRXP_ENEMY_Tainted Shrubbery|r (Kindling, Kinda)
     .complete 91755,1
     .complete 92594,1
     .mob Tainted Shrubbery
@@ -422,8 +422,8 @@ step
     .isQuestTurnedIn 93773
 step
     .goto 2482,76.80,73.75
-    >>Open |cRXP_PICK_Hyjal Owl Egg|r. Loot |cRXP_LOOT_Hyjal Owl Egg|r (Hope for Hatchlings)
-    >>Open |cRXP_PICK_Untainted Flower|r. Loot |cRXP_LOOT_Untainted Seed|r (Seeds for a New Season)
+    >>Open |cRXP_PICK_Hyjal Owl Egg|r. Loot 12 |cRXP_LOOT_Hyjal Owl Egg|r (Hope for Hatchlings)
+    >>Open |cRXP_PICK_Untainted Flower|r. Loot 10 |cRXP_LOOT_Untainted Seed|r (Seeds for a New Season)
     .complete 95569,1
     .complete 95568,1
 step
@@ -434,7 +434,7 @@ step
     .target Thark Gorax
 step
     .goto 2482,78.05,72.90
-    >>Kill |cRXP_ENEMY_Tainted Hyjal Owl|r or |cRXP_ENEMY_Hyjal Owl|r. Loot |cRXP_LOOT_Intact Owl Body|r (Wicked Wisdom)
+    >>Kill |cRXP_ENEMY_Tainted Hyjal Owl|r or |cRXP_ENEMY_Hyjal Owl|r. Loot 5 |cRXP_LOOT_Intact Owl Body|r (Wicked Wisdom)
     .complete 93833,1
     .mob Tainted Hyjal Owl
     .mob Hyjal Owl
@@ -449,11 +449,11 @@ step
     .target Ketharas
 step
     .goto 2482,67.63,77.78
-    >>Open |cRXP_PICK_Scarlet Dart Tuber|r. Loot |cRXP_LOOT_Scarlet Dart Tuber|r (The Bounty of Nature)
+    >>Open |cRXP_PICK_Scarlet Dart Tuber|r. Loot 6 |cRXP_LOOT_Scarlet Dart Tuber|r (The Bounty of Nature)
     .complete 93759,2
 step
     .goto 2482,59.67,86.49
-    >>Open |cRXP_PICK_Untainted Soil|r. Loot |cRXP_LOOT_Untainted Soil|r (Rub Some Dirt In It)
+    >>Open |cRXP_PICK_Untainted Soil|r. Loot 6 |cRXP_LOOT_Untainted Soil|r (Rub Some Dirt In It)
     .complete 91754,1
 step
     .goto 2482,54.83,84.56
@@ -537,7 +537,7 @@ step
 step
     .goto 2482,51.34,58.32
     >>Kill |cRXP_ENEMY_Wormwing Harpy|r, |cRXP_ENEMY_Wormwing Windwitch|r or |cRXP_ENEMY_Zarrat Wormwing|r. Loot |cRXP_LOOT_Wormwing Pinfeather|r (Highfeather Helper)
-    >>Kill |cRXP_ENEMY_Wormwing Harpy|r, |cRXP_ENEMY_Wormwing Windwitch|r or |cRXP_ENEMY_Zarrat Wormwing|r. Loot |cRXP_LOOT_Enchanted Harpy Amulet|r (Windswept Wards)
+    >>Kill |cRXP_ENEMY_Wormwing Harpy|r, |cRXP_ENEMY_Wormwing Windwitch|r or |cRXP_ENEMY_Zarrat Wormwing|r. Loot 16 |cRXP_LOOT_Enchanted Harpy Amulet|r (Windswept Wards)
     .complete 92147,1
     .complete 93827,1
     .mob Wormwing Harpy
@@ -549,7 +549,7 @@ step
     .accept 96296 >>Accept Fetid Corruption (level 55)
 step
     .goto 2482,48.55,56.29
-    >>Go to |cRXP_PICK_Corrupted Growth|r and do what the quest asks (Fetid Corruption)
+    >>Go to |cRXP_PICK_Corrupted Growth|r and do what the quest asks, 6 times (Fetid Corruption)
     .complete 96296,1
 step
     .goto 2482,47.74,59.43
@@ -558,7 +558,7 @@ step
     .isOnQuest 92500
 step
     .goto 2482,47.72,59.38
-    >>Open |cRXP_PICK_Tarnished Highfeather Bangle|r. Loot |cRXP_LOOT_Tarnished Highfeather Bangle|r (Tarnished Treasures)
+    >>Open |cRXP_PICK_Tarnished Highfeather Bangle|r. Loot 8 |cRXP_LOOT_Tarnished Highfeather Bangle|r (Tarnished Treasures)
     .complete 96252,1
 step
     .goto 2482,42.07,52.08
@@ -622,7 +622,7 @@ step
     .isQuestTurnedIn 96978
 step
     .goto 2482,31.40,45.24
-    >>Open |cRXP_PICK_Hyjal Silphium|r. Loot |cRXP_LOOT_Hyjal Silphium|r (Herbs for the Bruised and Weary)
+    >>Open |cRXP_PICK_Hyjal Silphium|r. Loot 12 |cRXP_LOOT_Hyjal Silphium|r (Herbs for the Bruised and Weary)
     .complete 96616,1
 step
     .goto 2482,33.82,44.54
@@ -632,7 +632,7 @@ step
     .isOnQuest 93617
 step
     .goto 2482,33.82,44.54
-    >>Kill |cRXP_ENEMY_Predatory Hyjal Stag|r. Loot |cRXP_LOOT_Hyjal Venison Cut|r (The Bounty of Nature)
+    >>Kill |cRXP_ENEMY_Predatory Hyjal Stag|r. Loot 2 |cRXP_LOOT_Hyjal Venison Cut|r (The Bounty of Nature)
     .complete 93759,1
     .mob Predatory Hyjal Stag
 step
@@ -673,7 +673,7 @@ step
     .isQuestTurnedIn 96939
 step
     .goto 2482,24.66,50.90
-    >>Open |cRXP_PICK_Sun-Bleached Bonepile|r. Loot |cRXP_LOOT_Sun-Bleached Bone|r (Bone Sweet Bone)
+    >>Open |cRXP_PICK_Sun-Bleached Bonepile|r. Loot 20 |cRXP_LOOT_Sun-Bleached Bone|r (Bone Sweet Bone)
     .complete 96957,1
     .isOnQuest 96957
 step
@@ -684,9 +684,9 @@ step
     .isOnQuest 96957
 step
     .goto 2482,23.93,52.72
-    >>Kill |cRXP_ENEMY_Eternal Sentry|r (Shatter the Stonewatchers)
-    >>Kill |cRXP_ENEMY_Forgotten Soldier|r (Blight No More)
-    >>Kill |cRXP_ENEMY_Fleshflay Ravener|r (Blight No More)
+    >>Kill 6 |cRXP_ENEMY_Eternal Sentry|r (Shatter the Stonewatchers)
+    >>Kill 3 |cRXP_ENEMY_Forgotten Soldier|r (Blight No More)
+    >>Kill 12 |cRXP_ENEMY_Fleshflay Ravener|r (Blight No More)
     .complete 93832,1
     .complete 95026,1
     .complete 95026,2
@@ -879,8 +879,8 @@ step
     .complete 92011,3
 step
     .goto 2482,59.75,44.03
-    >>Open |cRXP_PICK_Calcified Excrement|r. Loot |cRXP_LOOT_Calcified Excrement|r (Rubble Rummage)
-    >>Open |cRXP_PICK_Tangle of Wire|r. Loot |cRXP_LOOT_Frayed Wire|r (Rubble Rummage)
+    >>Open |cRXP_PICK_Calcified Excrement|r. Loot 5 |cRXP_LOOT_Calcified Excrement|r (Rubble Rummage)
+    >>Open |cRXP_PICK_Tangle of Wire|r. Loot 5 |cRXP_LOOT_Frayed Wire|r (Rubble Rummage)
     .complete 92011,2
     .complete 92011,1
 step

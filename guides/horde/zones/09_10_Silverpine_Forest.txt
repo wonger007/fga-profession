@@ -26,7 +26,7 @@ step
     .maxlevel 15
 step
     .goto Silverpine Forest,54.53,23.78
-    >>Kill |cRXP_ENEMY_Moonrage Whitescalp|r (Prove Your Worth)
+    >>Kill 5 |cRXP_ENEMY_Moonrage Whitescalp|r (Prove Your Worth)
     .complete -421,1
     .mob Moonrage Whitescalp
     .isOnQuest 421
@@ -44,7 +44,7 @@ step
     .maxlevel 16
 step
     .goto Silverpine Forest,61.01,9.04
-    >>Kill |cRXP_ENEMY_Mottled Worg|r, |cRXP_ENEMY_Worg|r or |cRXP_ENEMY_Gorefang|r. Loot |cRXP_LOOT_Discolored Worg Heart|r (Wild Hearts)
+    >>Kill |cRXP_ENEMY_Mottled Worg|r, |cRXP_ENEMY_Worg|r or |cRXP_ENEMY_Gorefang|r. Loot 3 |cRXP_LOOT_Discolored Worg Heart|r (Wild Hearts)
     .complete -429,1
     .mob Mottled Worg
     .mob Worg
@@ -119,7 +119,7 @@ step
     .isQuestTurnedIn 429
 step
     .goto Silverpine Forest,50.41,18.50
-    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot 6 |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
     .complete -447,1
     .mob Ferocious Grizzled Bear
     .mob Giant Grizzled Bear
@@ -139,7 +139,7 @@ step
     .maxlevel 16
 step
     .goto Silverpine Forest,58.94,18.02
-    >>Kill |cRXP_ENEMY_Vile Fin Shredder|r. Loot |cRXP_LOOT_Murloc Eye|r (Wild Eyes)
+    >>Kill |cRXP_ENEMY_Vile Fin Shredder|r. Loot 3 |cRXP_LOOT_Murloc Eye|r (Wild Eyes)
     .complete -91920,1
     .mob Vile Fin Shredder
     .isOnQuest 91920
@@ -175,7 +175,7 @@ step
     .isQuestTurnedIn 91920
 step
     .goto Silverpine Forest,35.34,10.38
-    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot 6 |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
     *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
     .complete -447,2
     .mob Mist Creeper

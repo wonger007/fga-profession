@@ -175,15 +175,15 @@ step
     .target Rhylin Stonethorn
 step
     .goto 2482,74.65,41.65
-    >>Kill |cRXP_ENEMY_Blackthorne Adept|r (Cult Closure)
+    >>Kill 10 |cRXP_ENEMY_Blackthorne Adept|r (Cult Closure)
     >>Open |cRXP_PICK_Thorn Bush|r. Loot |cRXP_LOOT_Thorn Seed|r (A Thorn in the Paw)
     .complete 93584,2
     .complete 93407,1
     .mob Blackthorne Adept
 step
     .goto 2482,79.08,31.83
-    >>Kill |cRXP_ENEMY_Blackthorne Cultist|r (Cult Closure)
-    >>Kill |cRXP_ENEMY_Wildbreath Chimaerok|r. Loot |cRXP_LOOT_Oily Chimaera Hair|r (Cleansing Winds)
+    >>Kill 10 |cRXP_ENEMY_Blackthorne Cultist|r (Cult Closure)
+    >>Kill |cRXP_ENEMY_Wildbreath Chimaerok|r. Loot 3 |cRXP_LOOT_Oily Chimaera Hair|r (Cleansing Winds)
     .complete 93584,1
     .complete 92017,2
     .mob Blackthorne Cultist
@@ -203,7 +203,7 @@ step
     .mob Blackthorne Outrunner
 step
     .goto 2482,73.02,25.43
-    >>Kill |cRXP_ENEMY_Mountain Squallclimber|r. Loot |cRXP_LOOT_Grand Hippogryph Feather|r (Cleansing Winds)
+    >>Kill |cRXP_ENEMY_Mountain Squallclimber|r. Loot 5 |cRXP_LOOT_Grand Hippogryph Feather|r (Cleansing Winds)
     .complete 92017,1
     .mob Mountain Squallclimber
 step
@@ -225,14 +225,14 @@ step
     .mob Doomguard Xarkul
 step
     .goto 2482,53.27,39.09
-    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot |cRXP_LOOT_Ephemeral Essence|r (Siphoned Ephemeral Essence)
-    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot |cRXP_LOOT_Felhound Spike|r (Maerion's Misery)
+    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot 6 |cRXP_LOOT_Ephemeral Essence|r (Siphoned Ephemeral Essence)
+    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot 12 |cRXP_LOOT_Felhound Spike|r (Maerion's Misery)
     .complete 92960,1
     .complete 97009,1
     .mob Defiling Hound
 step
     .goto 2482,50.54,36.69
-    >>Open |cRXP_PICK_Abandoned Supplies|r. Loot |cRXP_LOOT_Abandoned Supplies|r (To Outfox a Demon)
+    >>Open |cRXP_PICK_Abandoned Supplies|r. Loot 8 |cRXP_LOOT_Abandoned Supplies|r (To Outfox a Demon)
     .complete 96971,1
     .isOnQuest 96971
 step
@@ -256,8 +256,8 @@ step
     .target Mazzogore
 step
     .goto 2482,53.72,37.12
-    >>Kill |cRXP_ENEMY_Felguard Sentinel|r, |cRXP_ENEMY_Doomguard|r or |cRXP_ENEMY_Mazzogore|r (elite, bring help). Loot |cRXP_LOOT_Scrap of Horde Heraldry|r (Flags of Our Forebears)
-    >>Kill |cRXP_ENEMY_Felguard Sentinel|r (Stemming the Demon Tide)
+    >>Kill |cRXP_ENEMY_Felguard Sentinel|r, |cRXP_ENEMY_Doomguard|r or |cRXP_ENEMY_Mazzogore|r (elite, bring help). Loot 3 |cRXP_LOOT_Scrap of Horde Heraldry|r (Flags of Our Forebears)
+    >>Kill 12 |cRXP_ENEMY_Felguard Sentinel|r (Stemming the Demon Tide)
     .complete 91794,2
     .complete 95793,1
     .mob Felguard Sentinel
@@ -325,7 +325,7 @@ step
     .isQuestTurnedIn 90647
 step
     .goto 2482,68.85,50.60
-    >>Do what the quest log asks (Paying Back the Pact)
+    >>Do what the quest log asks: Use the Staff of the Mountain on 10 members of the Blackthorne Pact on the Summit of Eternity to remove their wards and then kill them (Paying Back the Pact)
     *The arrow points to your next stop
     +Paying Back the Pact: done
     .isOnQuest 92169
@@ -386,7 +386,7 @@ step
     .isOnQuest 92833
 step
     .goto 2482,72.80,29.48
-    >>Go to |cRXP_PICK_Nightsaber Guardian|r and do what the quest asks (Memory Mist)
+    >>Go to |cRXP_PICK_Nightsaber Guardian|r and do what the quest asks, 5 times (Memory Mist)
     .complete 96303,1
     .use 273857
     .target Nightsaber Guardian

@@ -175,7 +175,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,20.65,85.00
-    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
+    >>Kill 3 |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
     .complete -664,2
     .mob Daggerspine Sorceress
     .isOnQuest 664
@@ -190,14 +190,14 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,22.57,86.91
-    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
+    >>Kill 10 |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
     .complete -664,1
     .mob Daggerspine Raider
     .isOnQuest 664
     .maxlevel 50
 step
     .goto Arathi Highlands,23.00,88.00
-    >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
+    >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot 10 |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
     .complete -666,1
     .isOnQuest 666
     .maxlevel 50
@@ -246,8 +246,8 @@ step
     .isQuestTurnedIn 668
 step
     .goto Arathi Highlands,19.97,67.51
-    >>Kill |cRXP_ENEMY_Boulderfist Shaman|r (elite, bring help) (Call to Arms)
-    >>Kill |cRXP_ENEMY_Boulderfist Lord|r (elite, bring help) (Call to Arms)
+    >>Kill 15 |cRXP_ENEMY_Boulderfist Shaman|r (elite, bring help) (Call to Arms)
+    >>Kill 10 |cRXP_ENEMY_Boulderfist Lord|r (elite, bring help) (Call to Arms)
     .complete -679,1
     .complete -679,2
     .mob Boulderfist Shaman
@@ -263,7 +263,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,24.39,58.82
-    >>Kill |cRXP_ENEMY_Stromgarde Troll Hunter|r, |cRXP_ENEMY_Stromgarde Defender|r or |cRXP_ENEMY_Stromgarde Vindicator|r (elite, bring help). Loot |cRXP_LOOT_Sigil Fragment|r (The Broken Sigil)
+    >>Kill |cRXP_ENEMY_Stromgarde Troll Hunter|r, |cRXP_ENEMY_Stromgarde Defender|r or |cRXP_ENEMY_Stromgarde Vindicator|r (elite, bring help). Loot 11 |cRXP_LOOT_Sigil Fragment|r (The Broken Sigil)
     .complete -640,1
     .mob Stromgarde Troll Hunter
     .mob Stromgarde Defender

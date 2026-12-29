@@ -9,6 +9,7 @@
 step
     .goto Stormwind City,51.05,48.39
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    *Bring 3 silver for The Sparklematic 5200!
     +Start collecting the quests
 step
     .goto Stormwind City,51.05,48.39
@@ -86,7 +87,7 @@ step
     #completewith inside2
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Along the way in Gnomeregan|r
-    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
+    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot 12 |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
     >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
     >>Kill |cRXP_ENEMY_Irradiated Slime|r, |cRXP_ENEMY_Corrosive Lurker|r or |cRXP_ENEMY_Irradiated Horror|r. Loot |cRXP_LOOT_High Potency Radioactive Fallout|r. You need |cRXP_LOOT_Heavy Leaden Collection Phial|r for this, which the quest gives you (The Only Cure is More Green Glow)
     .complete -2924,1
@@ -111,6 +112,7 @@ step
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2951 >>Accept The Sparklematic 5200! (level 25)
+    *The Sparklematic 5200!: you also need 3 silver
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -181,7 +183,7 @@ step
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Before you leave Gnomeregan: get what is still missing|r
-    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
+    >>Open |cRXP_PICK_Artificial Extrapolator|r. Loot 12 |cRXP_LOOT_Essential Artificial|r (Essential Artificials)
     >>Kill |cRXP_ENEMY_Caverndeep Burrower|r, |cRXP_ENEMY_Caverndeep Ambusher|r or |cRXP_ENEMY_Caverndeep Invader|r. Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
     >>Kill |cRXP_ENEMY_Irradiated Slime|r, |cRXP_ENEMY_Corrosive Lurker|r or |cRXP_ENEMY_Irradiated Horror|r. Loot |cRXP_LOOT_High Potency Radioactive Fallout|r. You need |cRXP_LOOT_Heavy Leaden Collection Phial|r for this, which the quest gives you (The Only Cure is More Green Glow)
     .complete -2924,1

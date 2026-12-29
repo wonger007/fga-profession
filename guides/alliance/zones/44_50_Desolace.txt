@@ -33,7 +33,7 @@ step
     .maxlevel 58
 step
     .goto Desolace,29.66,60.48
-    >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
+    >>Kill |cRXP_ENEMY_The Nameless Prophet|r, |cRXP_ENEMY_Cursed Centaur|r or |cRXP_ENEMY_Spirit of Gelk|r (elite, bring help). Loot 25 |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     .complete -7028,1
     .mob The Nameless Prophet
     .mob Cursed Centaur

@@ -63,7 +63,7 @@ step
     .maxlevel 16
 step
     .goto Mulgore,33.10,54.80
-    >>Open |cRXP_PICK_Forge|r. Loot |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
+    >>Open |cRXP_PICK_Forge|r. Loot 5 |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
     .complete -746,1
     .isOnQuest 746
     .maxlevel 13
@@ -94,7 +94,7 @@ step
     .isQuestTurnedIn 773
 step
     .goto Mulgore,57.96,30.92
-    >>Kill |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
+    >>Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
     .complete -833,1
     .mob Bristleback Interloper
     .isOnQuest 833
@@ -106,7 +106,7 @@ step
     .target Lorekeeper Raintotem
 step
     .goto Mulgore,60.63,48.47
-    >>Kill |cRXP_ENEMY_Venture Co. Worker|r (The Venture Co.)
+    >>Kill 14 |cRXP_ENEMY_Venture Co. Worker|r (The Venture Co.)
     .complete -764,1
     .mob Venture Co. Worker
     .isOnQuest 764
@@ -127,7 +127,7 @@ step
     .maxlevel 15
 step
     .goto Mulgore,59.31,47.14
-    >>Kill |cRXP_ENEMY_Venture Co. Supervisor|r (The Venture Co.)
+    >>Kill 6 |cRXP_ENEMY_Venture Co. Supervisor|r (The Venture Co.)
     .complete -764,2
     .mob Venture Co. Supervisor
     .isOnQuest 764
@@ -142,8 +142,8 @@ step
     .maxlevel 15
 step
     .goto Mulgore,62.92,60.80
-    >>Kill |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
-    >>Kill |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
+    >>Kill 4 |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
+    >>Kill 6 |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
     *Drive Them Out has more parts after this
     +Done here
     .mob Galak Outrunner
@@ -152,7 +152,7 @@ step
     .maxlevel 16
 step << Tauren
     .goto Mulgore,60.88,62.45
-    >>Kill |cRXP_ENEMY_Prairie Wolf Alpha|r. Loot |cRXP_LOOT_Prairie Alpha Tooth|r (Wildmane Totem)
+    >>Kill |cRXP_ENEMY_Prairie Wolf Alpha|r. Loot 8 |cRXP_LOOT_Prairie Alpha Tooth|r (Wildmane Totem)
     .complete -759,1
     .mob Prairie Wolf Alpha
     .isOnQuest 759
@@ -262,7 +262,7 @@ step
     .maxlevel 17
 step
     .goto Mulgore,51.08,33.13
-    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
+    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
     .complete -861,1
     .mob Flatland Prowler
     .isOnQuest 861
@@ -301,8 +301,8 @@ step
     .maxlevel 17
 step
     .goto Mulgore,32.83,33.63
-    >>Kill |cRXP_ENEMY_Windfury Matriarch|r. Loot |cRXP_LOOT_Bronze Feather|r (Preparation for Ceremony)
-    >>Kill |cRXP_ENEMY_Windfury Sorceress|r. Loot |cRXP_LOOT_Azure Feather|r (Preparation for Ceremony)
+    >>Kill |cRXP_ENEMY_Windfury Matriarch|r. Loot 6 |cRXP_LOOT_Bronze Feather|r (Preparation for Ceremony)
+    >>Kill |cRXP_ENEMY_Windfury Sorceress|r. Loot 6 |cRXP_LOOT_Azure Feather|r (Preparation for Ceremony)
     .complete -744,2
     .complete -744,1
     .mob Windfury Matriarch

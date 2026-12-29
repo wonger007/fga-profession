@@ -67,7 +67,7 @@ step
     .maxlevel 26
 step
     .goto Loch Modan,69.67,25.54
-    >>Kill |cRXP_ENEMY_Mo'grosh Ogre|r (elite, bring help) (Mercenaries)
+    >>Kill 4 |cRXP_ENEMY_Mo'grosh Ogre|r (elite, bring help) (Mercenaries)
     .complete -255,1
     .mob Mo'grosh Ogre
     .isOnQuest 255
@@ -83,14 +83,14 @@ step
     .maxlevel 24
 step
     .goto Loch Modan,70.83,23.85
-    >>Kill |cRXP_ENEMY_Mo'grosh Enforcer|r (elite, bring help) (Mercenaries)
+    >>Kill 4 |cRXP_ENEMY_Mo'grosh Enforcer|r (elite, bring help) (Mercenaries)
     .complete -255,3
     .mob Mo'grosh Enforcer
     .isOnQuest 255
     .maxlevel 25
 step
     .goto Loch Modan,75.84,17.51
-    >>Kill |cRXP_ENEMY_Mo'grosh Brute|r (elite, bring help) (Mercenaries)
+    >>Kill 4 |cRXP_ENEMY_Mo'grosh Brute|r (elite, bring help) (Mercenaries)
     .complete -255,2
     .mob Mo'grosh Brute
     .isOnQuest 255

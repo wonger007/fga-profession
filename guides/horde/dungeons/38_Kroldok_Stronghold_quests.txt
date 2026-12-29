@@ -9,8 +9,8 @@
 step
     .goto 2548,59.39,45.63
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 38 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
-    *Bring Thick Leather for Key Ingredients
-    *Bring Iron Bar for Key Ingredients
+    *Bring 4 Thick Leather for Key Ingredients
+    *Bring 12 Iron Bar for Key Ingredients
     +Start collecting the quests
 step
     .goto 2548,59.39,45.63
@@ -20,8 +20,8 @@ step
     .target Krom'rosh
 step
     .goto 2548,45.89,80.66
-    >>Kill |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
-    >>Open |cRXP_PICK_Feed Satchel|r. Loot |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
+    >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
+    >>Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
     .complete 93786,1
     .complete 93787,1
     .mob Meadowsbrook Farmhand
@@ -34,8 +34,8 @@ step
     .target Krom'rosh
 step
     .goto 2548,47.84,66.53
-    >>Kill |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
-    >>Kill |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
+    >>Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
+    >>Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
     .complete 94483,1
     .complete 94483,2
     .mob Farholde Priest
@@ -53,10 +53,10 @@ step
     .target Tran'gul
 step
     .goto 2548,47.93,47.97
-    >>Kill |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
+    >>Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    >>Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
+    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
     .complete 94672,1
     .complete 94672,3
     .complete 94672,2
@@ -91,9 +91,9 @@ step
     .target Twilight Brute
 step
     .goto 2548,47.19,49.20
-    >>Kill |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
-    >>Kill |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
-    >>Kill |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
+    >>Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
+    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
+    >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
     .complete 95602,1
     .complete 95601,2
     .complete 95601,1
@@ -135,8 +135,8 @@ step
     .target Clugfist
 step
     .goto 2548,75.38,27.41
-    >>Kill |cRXP_ENEMY_Twilight Firecaller|r (Might Makes Right)
-    >>Kill |cRXP_ENEMY_Twilight Mauler|r (Might Makes Right)
+    >>Kill 7 |cRXP_ENEMY_Twilight Firecaller|r (Might Makes Right)
+    >>Kill 7 |cRXP_ENEMY_Twilight Mauler|r (Might Makes Right)
     >>Kill |cRXP_ENEMY_Klunk|r. Loot |cRXP_LOOT_Skullbasher|r (Unworthy Champion)
     .complete 95424,2
     .complete 95424,1
@@ -166,10 +166,10 @@ step
     .target Da'grosh
 step
     .goto 2548,29.53,43.40
-    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
-    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks (Break Their Chains)
+    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
     .complete 94745,1
     .complete 94745,3
     .complete 94745,2
@@ -212,7 +212,7 @@ step
     #completewith inside1
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Along the way in Krol'dok Stronghold|r
-    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Cultist Ear|r (A Token of Vengeance)
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot 15 |cRXP_LOOT_Cultist Ear|r (A Token of Vengeance)
     .complete -94975,1
     .mob Twilight Grunt
     .mob Twilight Warlock
@@ -241,7 +241,7 @@ step
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Before you leave Krol'dok Stronghold: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Cultist Ear|r (A Token of Vengeance)
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot 15 |cRXP_LOOT_Cultist Ear|r (A Token of Vengeance)
     .complete -94975,1
     .mob Twilight Grunt
     .mob Twilight Warlock
@@ -269,8 +269,8 @@ step
     .target Kreza Darkthorn
 step
     .goto 2548,59.92,45.97
-    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
-    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 12 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 4 |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
     .complete 94974,2
     .complete 94974,1

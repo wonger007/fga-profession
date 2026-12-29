@@ -36,8 +36,8 @@ step << Skyborne
     .maxlevel 18
 step
     .goto Alterac Mountains,58.35,66.70
-    >>Kill |cRXP_ENEMY_Syndicate Footpad|r (Syndicate Assassins)
-    >>Kill |cRXP_ENEMY_Syndicate Thief|r (Syndicate Assassins)
+    >>Kill 12 |cRXP_ENEMY_Syndicate Footpad|r (Syndicate Assassins)
+    >>Kill 8 |cRXP_ENEMY_Syndicate Thief|r (Syndicate Assassins)
     *Syndicate Assassins: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     .complete -505,1
     .complete -505,2
@@ -80,7 +80,7 @@ step
     .maxlevel 43
 step
     .goto Alterac Mountains,61.38,43.36
-    >>Kill |cRXP_ENEMY_Syndicate Spy|r or |cRXP_ENEMY_Syndicate Wizard|r. Loot |cRXP_LOOT_Alterac Signet Ring|r (Noble Deaths)
+    >>Kill |cRXP_ENEMY_Syndicate Spy|r or |cRXP_ENEMY_Syndicate Wizard|r. Loot 7 |cRXP_LOOT_Alterac Signet Ring|r (Noble Deaths)
     *Noble Deaths: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     .complete -512,1
     .mob Syndicate Spy
@@ -106,7 +106,7 @@ step
     .maxlevel 45
 step
     .goto Alterac Mountains,51.10,40.31
-    >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Dirty Knucklebones|r (Crushridge Bounty)
+    >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot 9 |cRXP_LOOT_Dirty Knucklebones|r (Crushridge Bounty)
     *Crushridge Bounty: keep it, you turn it in when you go to Marshal Redpath in Hillsbrad Foothills
     .complete -500,1
     .mob Crushridge Ogre
@@ -115,7 +115,7 @@ step
     .maxlevel 45
 step
     .goto Alterac Mountains,51.10,40.31
-    >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
+    >>Kill |cRXP_ENEMY_Crushridge Ogre|r or |cRXP_ENEMY_Crushridge Brute|r. Loot 5 |cRXP_LOOT_Recovered Tome|r (Preserving Knowledge)
     .complete -540,1
     .mob Crushridge Ogre
     .mob Crushridge Brute

@@ -17,7 +17,7 @@ step
     .target Brother Anton
 step
     .goto Desolace,63.86,88.83
-    >>Kill |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
+    >>Kill 30 |cRXP_ENEMY_Undead Ravager|r (Down the Scarlet Path)
     .complete 261,1
     .mob Undead Ravager
 step

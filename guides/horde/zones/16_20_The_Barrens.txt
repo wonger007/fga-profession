@@ -88,8 +88,8 @@ step
     .maxlevel 25
 step
     .goto The Barrens,51.33,55.16
-    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Bristleback Quilboar Tusk|r (Consumed by Hatred)
-    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot 60 |cRXP_LOOT_Bristleback Quilboar Tusk|r (Consumed by Hatred)
+    >>Kill 12 |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
     .complete -899,1
     .complete -878,2
     .mob Bristleback Thornweaver
@@ -99,7 +99,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,51.33,55.16
-    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
+    >>Kill 12 |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
     .complete -878,2
     .mob Bristleback Thornweaver
     .isOnQuest 878
@@ -107,7 +107,7 @@ step
     .maxlevel 27
 step
     .goto The Barrens,53.32,53.19
-    >>Kill |cRXP_ENEMY_Bristleback Geomancer|r (Tribes at War)
+    >>Kill 12 |cRXP_ENEMY_Bristleback Geomancer|r (Tribes at War)
     .complete -878,3
     .mob Bristleback Geomancer
     .isOnQuest 878
@@ -232,7 +232,7 @@ step
     .maxlevel 25
 step
     .goto Stonetalon Mountains,76.35,43.65
-    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
+    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot 15 |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
     .complete -1069,1
     .isOnQuest 1069
     .maxlevel 26
@@ -282,7 +282,7 @@ step
     .maxlevel 27
 step
     .goto The Barrens,45.51,53.76
-    >>Kill |cRXP_ENEMY_Bristleback Water Seeker|r (Tribes at War)
+    >>Kill 6 |cRXP_ENEMY_Bristleback Water Seeker|r (Tribes at War)
     .complete -878,1
     .mob Bristleback Water Seeker
     .isOnQuest 878
@@ -323,7 +323,7 @@ step
     .maxlevel 27
 step
     .goto The Barrens,48.95,59.71
-    >>Kill |cRXP_ENEMY_Thunderhead|r or |cRXP_ENEMY_Stormsnout|r. Loot |cRXP_LOOT_Thunder Lizard Blood|r (Enraged Thunder Lizards)
+    >>Kill |cRXP_ENEMY_Thunderhead|r or |cRXP_ENEMY_Stormsnout|r. Loot 3 |cRXP_LOOT_Thunder Lizard Blood|r (Enraged Thunder Lizards)
     .complete -907,1
     .mob Thunderhead
     .mob Stormsnout
@@ -362,7 +362,7 @@ step
     .isOnQuest 913
 step
     .goto The Barrens,48.75,51.77
-    >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
+    >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot 4 |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
     .complete -95774,1
     .mob Razormane Raider
     .isOnQuest 95774
@@ -376,7 +376,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,61.85,54.65
-    >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
+    >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot 10 |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
     >>Kill |cRXP_ENEMY_Captain Fairmount|r (The Guns of Northwatch)
     *The Guns of Northwatch has more parts after this
     +Done here
@@ -474,7 +474,7 @@ step
     .maxlevel 30
 step
     .goto The Barrens,47.87,70.86
-    >>Open |cRXP_PICK_Silithid Mound|r. Loot |cRXP_LOOT_Silithid Egg|r. You need |cRXP_LOOT_Digging Claw|r for this, which the quest gives you (Egg Hunt)
+    >>Open |cRXP_PICK_Silithid Mound|r. Loot 12 |cRXP_LOOT_Silithid Egg|r. You need |cRXP_LOOT_Digging Claw|r for this, which the quest gives you (Egg Hunt)
     .complete -868,1
     .use 5059
     .isOnQuest 868
@@ -497,14 +497,14 @@ step
     .maxlevel 30
 step
     .goto The Barrens,48.44,75.43
-    >>Kill |cRXP_ENEMY_Stormhide|r (Field to Clear)
+    >>Kill 7 |cRXP_ENEMY_Stormhide|r (Field to Clear)
     .complete -98093,2
     .mob Stormhide
     .isOnQuest 98093
     .maxlevel 30
 step
     .goto The Barrens,45.42,75.98
-    >>Kill |cRXP_ENEMY_Hecklefang Stalker|r (Field to Clear)
+    >>Kill 7 |cRXP_ENEMY_Hecklefang Stalker|r (Field to Clear)
     .complete -98093,1
     .mob Hecklefang Stalker
     .isOnQuest 98093
@@ -523,8 +523,8 @@ step
 step
     .goto The Barrens,47.94,85.68
     >>Kill |cRXP_ENEMY_Prospector Khazgorm|r. Loot |cRXP_LOOT_Khazgorm's Journal|r (Gann's Reclamation)
-    >>Kill |cRXP_ENEMY_Bael'dun Excavator|r (Gann's Reclamation)
-    >>Kill |cRXP_ENEMY_Bael'dun Foreman|r (Gann's Reclamation)
+    >>Kill 15 |cRXP_ENEMY_Bael'dun Excavator|r (Gann's Reclamation)
+    >>Kill 5 |cRXP_ENEMY_Bael'dun Foreman|r (Gann's Reclamation)
     .complete -843,1
     .complete -843,2
     .complete -843,3

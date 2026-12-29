@@ -50,8 +50,8 @@ step
     .target Magus Wordeen Voidglare
 step
     .goto Alterac Mountains,25.10,57.50
-    >>Kill |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
-    >>Kill |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
+    >>Kill 6 |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
+    >>Kill 8 |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
     .complete 545,1
     .complete 545,2
     .mob Dalaran Summoner
@@ -83,7 +83,7 @@ step
     #completewith inside1
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Along the way in City of Dalaran|r
-    >>Open |cRXP_PICK_Fragmented Sentry|r. Loot |cRXP_LOOT_Cracked Sentry Core|r (Source of Power)
+    >>Open |cRXP_PICK_Fragmented Sentry|r. Loot 6 |cRXP_LOOT_Cracked Sentry Core|r (Source of Power)
     .complete -96988,1
 step
     .goto Alterac Mountains,8.46,59.21
@@ -118,7 +118,7 @@ step
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Before you leave City of Dalaran: get what is still missing|r
-    >>Open |cRXP_PICK_Fragmented Sentry|r. Loot |cRXP_LOOT_Cracked Sentry Core|r (Source of Power)
+    >>Open |cRXP_PICK_Fragmented Sentry|r. Loot 6 |cRXP_LOOT_Cracked Sentry Core|r (Source of Power)
     .complete -96988,1
 step
     .goto Undercity,46.61,74.09

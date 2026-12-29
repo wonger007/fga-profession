@@ -36,14 +36,14 @@ step
     .maxlevel 56
 step
     .goto Searing Gorge,63.14,61.34
-    >>Bring |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
+    >>Bring 15 |cRXP_LOOT_Silk Cloth|r: from the auction house, a vendor or a profession (Caught!)
     *The arrow points to your next stop
     +Caught!: part 2 done
     .isOnQuest 4449
     .maxlevel 56
 step
     .goto Searing Gorge,63.14,61.34
-    >>Kill |cRXP_ENEMY_Dark Iron Geologist|r (Caught!)
+    >>Kill 8 |cRXP_ENEMY_Dark Iron Geologist|r (Caught!)
     .complete -4449,1
     .complete -4449,2
     .mob Dark Iron Geologist
@@ -105,8 +105,8 @@ step
     *The Flawless Flame: needed for quests in Blackrock Depths
 step
     .goto Searing Gorge,52.24,50.37
-    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot 4 |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot 4 |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
     .complete 3442,1
     .complete 3442,2
     .mob Magma Elemental
@@ -127,9 +127,9 @@ step
 step
     .goto Searing Gorge,40.01,48.33
     >>Kill |cRXP_ENEMY_Dark Iron Steamsmith|r. Loot |cRXP_LOOT_Smithing Tuyere|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
-    >>Kill |cRXP_ENEMY_Dark Iron Taskmaster|r (JOB OPPORTUNITY: Culling the Competition)
-    >>Kill |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    >>Kill 15 |cRXP_ENEMY_Dark Iron Taskmaster|r (JOB OPPORTUNITY: Culling the Competition)
+    >>Kill 15 |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot 8 |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
     .complete 7728,1
     .complete 7729,1
     .complete 7729,2

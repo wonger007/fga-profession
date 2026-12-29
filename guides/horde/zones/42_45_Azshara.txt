@@ -32,7 +32,7 @@ step
     .maxlevel 58
 step
     .goto Azshara,19.24,60.89
-    >>Kill |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
+    >>Kill 2 |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
     .complete -5536,3
     .mob Haldarr Felsworn
     .isOnQuest 5536
@@ -44,7 +44,7 @@ step
     .target Kurll
 step
     .goto Azshara,21.78,55.20
-    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
+    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot 5 |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
     .complete 91488,1
     .mob Mosshoof Runner
 step
@@ -55,7 +55,7 @@ step
     .target Kurll
 step
     .goto Azshara,18.43,56.45
-    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
+    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot 5 |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
     .complete 91608,1
     .use 238501
     .mob Honey Wasp
@@ -66,8 +66,8 @@ step
     .target Kurll
 step
     .goto Azshara,20.27,62.23
-    >>Kill |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
-    >>Kill |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
+    >>Kill 2 |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
+    >>Kill 6 |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
     .complete -5536,2
     .complete -5536,1
     .mob Haldarr Trickster
@@ -76,8 +76,8 @@ step
     .maxlevel 58
 step
     .goto Azshara,17.28,68.55
-    >>Kill |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
-    >>Kill |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
+    >>Kill 6 |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    >>Kill 6 |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
     .complete -5535,2
     .complete -5535,1
     .mob Highborne Lichling

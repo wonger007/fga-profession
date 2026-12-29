@@ -95,7 +95,7 @@ step
     .maxlevel 55
 step
     .goto Stranglethorn Vale,40.00,58.24
-    >>Kill |cRXP_ENEMY_Zanzil Naga|r, |cRXP_ENEMY_Zanzil Zombie|r or |cRXP_ENEMY_Zanzil Witch Doctor|r. Loot |cRXP_LOOT_Zanzil's Mixture|r (Zanzil's Secret)
+    >>Kill |cRXP_ENEMY_Zanzil Naga|r, |cRXP_ENEMY_Zanzil Zombie|r or |cRXP_ENEMY_Zanzil Witch Doctor|r. Loot 12 |cRXP_LOOT_Zanzil's Mixture|r (Zanzil's Secret)
     .complete -621,1
     .mob Zanzil Naga
     .mob Zanzil Zombie
@@ -121,15 +121,15 @@ step
     .maxlevel 57
 step
     .goto Stranglethorn Vale,45.93,42.40
-    >>Kill |cRXP_ENEMY_Skullsplitter Hunter|r (Speaking with Gan'zulah)
+    >>Kill 8 |cRXP_ENEMY_Skullsplitter Hunter|r (Speaking with Gan'zulah)
     +Speaking with Gan'zulah: part 1 done
     .mob Skullsplitter Hunter
     .isOnQuest 586
     .maxlevel 57
 step
     .goto Stranglethorn Vale,47.58,42.90
-    >>Kill |cRXP_ENEMY_Skullsplitter Headhunter|r (Speaking with Gan'zulah)
-    >>Kill |cRXP_ENEMY_Skullsplitter Berserker|r (Speaking with Gan'zulah)
+    >>Kill 6 |cRXP_ENEMY_Skullsplitter Headhunter|r (Speaking with Gan'zulah)
+    >>Kill 4 |cRXP_ENEMY_Skullsplitter Berserker|r (Speaking with Gan'zulah)
     *Speaking with Gan'zulah has more parts after this
     +Done here
     .mob Skullsplitter Headhunter
@@ -195,7 +195,7 @@ step
     .maxlevel 55
 step
     .goto Stranglethorn Vale,27.05,62.46
-    >>Kill |cRXP_ENEMY_Naga Explorer|r (Mok'thardin's Enchantment)
+    >>Kill 10 |cRXP_ENEMY_Naga Explorer|r (Mok'thardin's Enchantment)
     .complete -573,1
     .complete -573,2
     .mob Naga Explorer
@@ -261,7 +261,7 @@ step
     .maxlevel 56
 step
     .goto Stranglethorn Vale,43.39,47.90
-    >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r. Loot |cRXP_LOOT_Pulsing Blue Shard|r (The Singing Crystals)
+    >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r. Loot 3 |cRXP_LOOT_Pulsing Blue Shard|r (The Singing Crystals)
     .complete -589,1
     .mob Ironjaw Basilisk
     .isOnQuest 589

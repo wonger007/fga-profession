@@ -32,7 +32,7 @@ step
     .maxlevel 42
 step
     .goto Stranglethorn Vale,37.74,3.30
-    >>Bring |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
+    >>Bring 7 |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
     *The arrow points to your next stop
     .complete -204,1
     .isOnQuest 204
@@ -52,7 +52,7 @@ step
     .maxlevel 43
 step
     .goto Stranglethorn Vale,33.53,18.31
-    >>Kill |cRXP_ENEMY_Elder Stranglethorn Tiger|r (Tiger Mastery)
+    >>Kill 10 |cRXP_ENEMY_Elder Stranglethorn Tiger|r (Tiger Mastery)
     .complete -187,1
     .mob Elder Stranglethorn Tiger
     .isOnQuest 187
@@ -92,7 +92,7 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,24.76,16.07
-    >>Kill |cRXP_ENEMY_Stranglethorn Raptor|r (Raptor Mastery)
+    >>Kill 10 |cRXP_ENEMY_Stranglethorn Raptor|r (Raptor Mastery)
     .complete -194,1
     .mob Stranglethorn Raptor
     .isOnQuest 194
@@ -105,7 +105,7 @@ step
     .maxlevel 43
 step
     .goto Stranglethorn Vale,24.81,10.73
-    >>Open |cRXP_PICK_Stolen Shipment|r. Loot |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
+    >>Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
     .complete -97328,1
     .complete -97329,1
@@ -153,7 +153,7 @@ step
     .maxlevel 45
 step
     .goto Stranglethorn Vale,32.06,23.79
-    >>Kill |cRXP_ENEMY_Lashtail Raptor|r (Raptor Mastery)
+    >>Kill 10 |cRXP_ENEMY_Lashtail Raptor|r (Raptor Mastery)
     .complete -195,1
     .mob Lashtail Raptor
     .isOnQuest 195
@@ -258,7 +258,7 @@ step
     .maxlevel 43
 step
     .goto Stranglethorn Vale,42.67,47.82
-    >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
+    >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot 10 |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
     .complete -605,1
     .mob Ironjaw Basilisk
     .mob Thrashtail Basilisk
@@ -272,7 +272,7 @@ step
     .maxlevel 45
 step
     .goto Stranglethorn Vale,44.23,20.09
-    >>Kill |cRXP_ENEMY_Venture Co. Geologist|r. Loot |cRXP_LOOT_Tumbled Crystal|r (Hostile Takeover)
+    >>Kill |cRXP_ENEMY_Venture Co. Geologist|r. Loot 8 |cRXP_LOOT_Tumbled Crystal|r (Hostile Takeover)
     .complete -213,1
     .mob Venture Co. Geologist
     .isOnQuest 213
@@ -285,13 +285,13 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,42.16,18.66
-    >>Open |cRXP_PICK_Drum of Crude Oil|r. Loot |cRXP_LOOT_Drum of Crude Oil|r (Reduce, Reuse, Reconcile)
+    >>Open |cRXP_PICK_Drum of Crude Oil|r. Loot 4 |cRXP_LOOT_Drum of Crude Oil|r (Reduce, Reuse, Reconcile)
     .complete -97420,1
     .isOnQuest 97420
     .maxlevel 45
 step
     .goto Stranglethorn Vale,41.35,19.11
-    >>Kill |cRXP_ENEMY_Snapjaw Crocolisk|r. Loot |cRXP_LOOT_Snapjaw Crocolisk Skin|r (Some Assembly Required)
+    >>Kill |cRXP_ENEMY_Snapjaw Crocolisk|r. Loot 5 |cRXP_LOOT_Snapjaw Crocolisk Skin|r (Some Assembly Required)
     .complete -577,1
     .mob Snapjaw Crocolisk
     .isOnQuest 577
@@ -304,7 +304,7 @@ step
     .isOnQuest 195
 step
     .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 15 |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
     .complete -189,1
     .mob Bloodscalp Mystic
     .mob Bloodscalp Scout
@@ -320,7 +320,7 @@ step
     .maxlevel 46
 step
     .goto Arathi Highlands,84.59,31.28
-    >>Open |cRXP_PICK_Lesser Bloodstone Deposit|r. Loot |cRXP_LOOT_Lesser Bloodstone Ore|r (Favor for Krazek)
+    >>Open |cRXP_PICK_Lesser Bloodstone Deposit|r. Loot 4 |cRXP_LOOT_Lesser Bloodstone Ore|r (Favor for Krazek)
     .complete -627,1
     .isOnQuest 627
     .maxlevel 46
@@ -338,7 +338,7 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,21.01,23.32
-    >>Kill |cRXP_ENEMY_Lesser Water Elemental|r. Loot |cRXP_LOOT_Water Elemental Bracers|r (Water Elementals)
+    >>Kill |cRXP_ENEMY_Lesser Water Elemental|r. Loot 6 |cRXP_LOOT_Water Elemental Bracers|r (Water Elementals)
     .complete -601,1
     .mob Lesser Water Elemental
     .isOnQuest 601
@@ -531,7 +531,7 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,38.67,38.61
-    >>Kill |cRXP_ENEMY_Shadowmaw Panther|r (Panther Mastery)
+    >>Kill 10 |cRXP_ENEMY_Shadowmaw Panther|r (Panther Mastery)
     .complete -192,1
     .mob Shadowmaw Panther
     .isOnQuest 192
@@ -544,7 +544,7 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,46.94,7.29
-    >>Kill |cRXP_ENEMY_Kurzen Headshrinker|r (Special Forces)
+    >>Kill 6 |cRXP_ENEMY_Kurzen Headshrinker|r (Special Forces)
     .complete -574,2
     .mob Kurzen Headshrinker
     .isOnQuest 574
@@ -565,7 +565,7 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,45.73,8.10
-    >>Kill |cRXP_ENEMY_Kurzen Commando|r (Special Forces)
+    >>Kill 10 |cRXP_ENEMY_Kurzen Commando|r (Special Forces)
     .complete -574,1
     .mob Kurzen Commando
     .isOnQuest 574

@@ -22,7 +22,7 @@ step << Warrior
     .target Ruga Ragetotem
 step << Warrior
     .goto The Barrens,43.74,71.06
-    >>Kill |cRXP_ENEMY_Silithid Grub|r, |cRXP_ENEMY_Silithid Swarmer|r or |cRXP_ENEMY_Silithid Creeper|r. Loot |cRXP_LOOT_Twitching Antenna|r (Trial at the Field of Giants)
+    >>Kill |cRXP_ENEMY_Silithid Grub|r, |cRXP_ENEMY_Silithid Swarmer|r or |cRXP_ENEMY_Silithid Creeper|r. Loot 5 |cRXP_LOOT_Twitching Antenna|r (Trial at the Field of Giants)
     .complete 1824,1
     .mob Silithid Grub
     .mob Silithid Swarmer
@@ -50,7 +50,7 @@ step << Warrior
     .target Thun'grim Firegaze
 step << Warrior
     .goto Orgrimmar,37.96,37.73
-    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
+    >>Bring 10 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
     *The arrow points to your next stop
     .complete 1838,3
 step << Shaman
@@ -60,7 +60,7 @@ step << Shaman
     .target Searn Firewarder
 step << Warrior
     .goto Stonetalon Mountains,73.30,60.53
-    >>Kill |cRXP_ENEMY_Windshear Digger|r, |cRXP_ENEMY_Windshear Overlord|r or |cRXP_ENEMY_Windshear Geomancer|r. Loot |cRXP_LOOT_Smoky Iron Ingot|r (Brutal Armor)
+    >>Kill |cRXP_ENEMY_Windshear Digger|r, |cRXP_ENEMY_Windshear Overlord|r or |cRXP_ENEMY_Windshear Geomancer|r. Loot 15 |cRXP_LOOT_Smoky Iron Ingot|r (Brutal Armor)
     .complete 1838,1
     .mob Windshear Digger
     .mob Windshear Overlord
@@ -81,7 +81,7 @@ step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Along the way in Razorfen Kraul|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
-    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot 6 |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
     .complete -1109,1
     .complete -1221,1
     .use 6684
@@ -128,7 +128,7 @@ step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Before you leave Razorfen Kraul: get what is still missing|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
-    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
+    >>Open |cRXP_PICK_Blueleaf Tuber|r. Loot 6 |cRXP_LOOT_Blueleaf Tuber|r. You need |cRXP_LOOT_Snufflenose Command Stick|r for this, which the quest gives you (Blueleaf Tubers)
     .complete -1109,1
     .complete -1221,1
     .use 6684
@@ -157,7 +157,7 @@ step
     .target Master Apothecary Faranell
 step << Warrior
     .goto Hillsbrad Foothills,29.67,54.99
-    >>Kill |cRXP_ENEMY_Hillsbrad Miner|r. Loot |cRXP_LOOT_Powdered Azurite|r (Brutal Armor)
+    >>Kill |cRXP_ENEMY_Hillsbrad Miner|r. Loot 10 |cRXP_LOOT_Powdered Azurite|r (Brutal Armor)
     .complete 1838,2
     .mob Hillsbrad Miner
 step << Warrior

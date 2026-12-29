@@ -81,7 +81,7 @@ step
     .maxlevel 50
 step
     .goto Badlands,37.57,15.26
-    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
+    >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot 12 |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     *Uldaman Reagent Run: keep it, you turn it in when you go to Ghak Healtouch in Loch Modan
     .complete -17,1
     .isOnQuest 17
@@ -147,7 +147,7 @@ step
     .maxlevel 50
 step
     .goto Badlands,50.93,67.70
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Indurium Flake|r (Indurium)
+    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot 10 |cRXP_LOOT_Indurium Flake|r (Indurium)
     .complete -1108,1
     .mob Stonevault Bonesnapper
     .mob Stonevault Shaman
@@ -155,14 +155,14 @@ step
     .maxlevel 48
 step
     .goto Badlands,50.93,67.70
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
+    >>Kill 12 |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
     .complete -739,2
     .mob Stonevault Bonesnapper
     .isOnQuest 739
     .maxlevel 52
 step
     .goto Badlands,50.93,67.70
-    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot |cRXP_LOOT_Unstudied Artifact|r (Safety Checks)
+    >>Kill |cRXP_ENEMY_Stonevault Bonesnapper|r or |cRXP_ENEMY_Stonevault Shaman|r. Loot 8 |cRXP_LOOT_Unstudied Artifact|r (Safety Checks)
     .complete -97617,1
     .mob Stonevault Bonesnapper
     .mob Stonevault Shaman
@@ -199,7 +199,7 @@ step
     .isQuestTurnedIn 709
 step
     .goto Badlands,42.92,82.01
-    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Large Stone Slab|r (Study of the Elements: Rock)
+    >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot 3 |cRXP_LOOT_Large Stone Slab|r (Study of the Elements: Rock)
     .complete -711,1
     .mob Rock Elemental
     .isOnQuest 711
@@ -219,7 +219,7 @@ step
     .maxlevel 52
 step
     .goto Badlands,15.04,61.82
-    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot |cRXP_LOOT_Buzzard Wing|r (Barbecued Buzzard Wings)
+    >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot 4 |cRXP_LOOT_Buzzard Wing|r (Barbecued Buzzard Wings)
     .complete -703,1
     .mob Giant Buzzard
     .isOnQuest 703
@@ -241,7 +241,7 @@ step
     .maxlevel 52
 step
     .goto Badlands,10.74,75.86
-    >>Kill |cRXP_ENEMY_Dustbelcher Mauler|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r or |cRXP_ENEMY_Dustbelcher Shaman|r. Loot |cRXP_LOOT_Scrap Metal|r (Scrounging)
+    >>Kill |cRXP_ENEMY_Dustbelcher Mauler|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r or |cRXP_ENEMY_Dustbelcher Shaman|r. Loot 7 |cRXP_LOOT_Scrap Metal|r (Scrounging)
     .complete -733,1
     .mob Dustbelcher Mauler
     .mob Dustbelcher Wyrmhunter
@@ -267,7 +267,7 @@ step
     .maxlevel 50
 step
     .goto Badlands,4.11,79.91
-    >>Kill |cRXP_ENEMY_Greater Rock Elemental|r. Loot |cRXP_LOOT_Bracers of Rock Binding|r (Study of the Elements: Rock)
+    >>Kill |cRXP_ENEMY_Greater Rock Elemental|r. Loot 5 |cRXP_LOOT_Bracers of Rock Binding|r (Study of the Elements: Rock)
     .complete -712,1
     .mob Greater Rock Elemental
     .isOnQuest 712
@@ -331,7 +331,7 @@ step
     .isQuestTurnedIn 722
 step
     .goto Badlands,35.52,16.36
-    >>Open |cRXP_PICK_Carved Stone Urn|r. Loot |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
+    >>Open |cRXP_PICK_Carved Stone Urn|r. Loot 4 |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
     *Agmond's Fate: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
     .complete -704,1
     .isOnQuest 704

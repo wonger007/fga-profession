@@ -62,7 +62,7 @@ step
     .maxlevel 38
 step
     .goto Arathi Highlands,32.47,26.75
-    >>Kill |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
+    >>Kill 6 |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
     .complete -681,2
     .mob Syndicate Mercenary
     .isOnQuest 681
@@ -79,7 +79,7 @@ step
     .maxlevel 43
 step
     .goto Arathi Highlands,30.97,29.79
-    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
+    >>Kill 10 |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
     .complete -681,1
     .mob Syndicate Highwayman
     .isOnQuest 681
@@ -117,7 +117,7 @@ step
     .maxlevel 45
 step
     .goto Arathi Highlands,71.20,65.91
-    >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r. Loot |cRXP_LOOT_Witherbark Medicine Pouch|r (Worth Its Weight in Gold)
+    >>Kill |cRXP_ENEMY_Witherbark Witch Doctor|r. Loot 4 |cRXP_LOOT_Witherbark Medicine Pouch|r (Worth Its Weight in Gold)
     .complete -691,2
     .mob Witherbark Witch Doctor
     .isOnQuest 691
@@ -137,7 +137,7 @@ step
 step
     .goto Arathi Highlands,68.29,80.06
     >>Kill |cRXP_ENEMY_Witherbark Shadow Hunter|r. Loot |cRXP_LOOT_Shadow Hunter Knife|r (Worth Its Weight in Gold)
-    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Shadow Hunter|r or |cRXP_ENEMY_Zalas Witherbark|r. Loot |cRXP_LOOT_Witherbark Tusk|r (Worth Its Weight in Gold)
+    >>Kill |cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Shadow Hunter|r or |cRXP_ENEMY_Zalas Witherbark|r. Loot 10 |cRXP_LOOT_Witherbark Tusk|r (Worth Its Weight in Gold)
     .complete -691,3
     .complete -691,1
     .mob Witherbark Shadow Hunter
@@ -190,7 +190,7 @@ step
     .maxlevel 46
 step
     .goto Arathi Highlands,81.82,35.85
-    >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
+    >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot 12 |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
     .complete -642,1
     .mob Drywhisker Kobold
     .mob Drywhisker Digger

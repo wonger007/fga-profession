@@ -81,7 +81,7 @@ step
     .maxlevel 13
 step
     .goto Elwynn Forest,62.20,55.74
-    >>Kill |cRXP_ENEMY_Kobold Geomancer|r (Delicate Instruments)
+    >>Kill 8 |cRXP_ENEMY_Kobold Geomancer|r (Delicate Instruments)
     .complete -91723,1
     .mob Kobold Geomancer
     .isOnQuest 91723
@@ -184,7 +184,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,82.06,83.82
-    >>Kill |cRXP_ENEMY_Prowler|r (Protect the Frontier)
+    >>Kill 8 |cRXP_ENEMY_Prowler|r (Protect the Frontier)
     .complete -52,1
     .mob Prowler
     .isOnQuest 52
@@ -208,26 +208,26 @@ step
     .maxlevel 12
 step
     .goto Elwynn Forest,80.15,60.03
-    >>Open |cRXP_PICK_Bundle of Wood|r. Loot |cRXP_LOOT_Bundle of Wood|r (A Bundle of Trouble)
+    >>Open |cRXP_PICK_Bundle of Wood|r. Loot 8 |cRXP_LOOT_Bundle of Wood|r (A Bundle of Trouble)
     .complete -5545,1
     .isOnQuest 5545
     .maxlevel 14
 step
     .goto Elwynn Forest,74.16,50.94
-    >>Kill |cRXP_ENEMY_Defias Rogue Wizard|r (Delicate Instruments)
+    >>Kill 8 |cRXP_ENEMY_Defias Rogue Wizard|r (Delicate Instruments)
     .complete -91724,1
     .mob Defias Rogue Wizard
     .isOnQuest 91724
     .maxlevel 15
 step
     .goto Elwynn Forest,67.99,41.53
-    >>Open |cRXP_PICK_Stolen Enchanting Supplies|r. Loot |cRXP_LOOT_Stolen Enchanting Supplies|r (Stolen Enchanting Supplies)
+    >>Open |cRXP_PICK_Stolen Enchanting Supplies|r. Loot 5 |cRXP_LOOT_Stolen Enchanting Supplies|r (Stolen Enchanting Supplies)
     .complete -91725,1
     .isOnQuest 91725
     .maxlevel 15
 step
     .goto Elwynn Forest,61.46,51.43
-    >>Open |cRXP_PICK_Mining Tools|r. Loot |cRXP_LOOT_Mining Tools|r (Good Steel)
+    >>Open |cRXP_PICK_Mining Tools|r. Loot 4 |cRXP_LOOT_Mining Tools|r (Good Steel)
     .complete -91732,1
     .isOnQuest 91732
     .maxlevel 12
@@ -268,7 +268,7 @@ step
     .maxlevel 14
 step
     .goto Elwynn Forest,26.22,58.72
-    >>Kill |cRXP_ENEMY_Defias Bandit|r or |cRXP_ENEMY_Defias Rogue Wizard|r. Loot |cRXP_LOOT_Red Linen Bandana|r (Red Linen Goods)
+    >>Kill |cRXP_ENEMY_Defias Bandit|r or |cRXP_ENEMY_Defias Rogue Wizard|r. Loot 6 |cRXP_LOOT_Red Linen Bandana|r (Red Linen Goods)
     .complete -83,1
     .mob Defias Bandit
     .mob Defias Rogue Wizard
@@ -307,7 +307,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,26.50,86.84
-    >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r or |cRXP_ENEMY_Riverpaw Runt|r. Loot |cRXP_LOOT_Painted Gnoll Armband|r (Riverpaw Gnoll Bounty)
+    >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r or |cRXP_ENEMY_Riverpaw Runt|r. Loot 8 |cRXP_LOOT_Painted Gnoll Armband|r (Riverpaw Gnoll Bounty)
     .complete -11,1
     .mob Riverpaw Outrunner
     .mob Riverpaw Runt
@@ -315,7 +315,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,25.80,85.20
-    >>Kill |cRXP_ENEMY_Young Forest Bear|r (Protect the Frontier)
+    >>Kill 5 |cRXP_ENEMY_Young Forest Bear|r (Protect the Frontier)
     .complete -52,2
     .mob Young Forest Bear
     .isOnQuest 52
@@ -354,7 +354,7 @@ step
     .target Guard Thomas
 step
     .goto Elwynn Forest,79.08,55.79
-    >>Kill |cRXP_ENEMY_Elder Finseer|r, |cRXP_ENEMY_Murloc Lurker|r or |cRXP_ENEMY_Murloc Forager|r. Loot |cRXP_LOOT_Torn Murloc Fin|r (Bounty on Murlocs)
+    >>Kill |cRXP_ENEMY_Elder Finseer|r, |cRXP_ENEMY_Murloc Lurker|r or |cRXP_ENEMY_Murloc Forager|r. Loot 8 |cRXP_LOOT_Torn Murloc Fin|r (Bounty on Murlocs)
     .complete -46,1
     .mob Elder Finseer
     .mob Murloc Lurker

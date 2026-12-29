@@ -47,8 +47,8 @@ step
     .maxlevel 28
 step
     .goto Silverpine Forest,58.66,71.29
-    >>Kill |cRXP_ENEMY_Ravenclaw Guardian|r (Beren's Peril)
-    >>Kill |cRXP_ENEMY_Ravenclaw Drudger|r (Beren's Peril)
+    >>Kill 6 |cRXP_ENEMY_Ravenclaw Guardian|r (Beren's Peril)
+    >>Kill 6 |cRXP_ENEMY_Ravenclaw Drudger|r (Beren's Peril)
     .complete -516,2
     .complete -516,1
     .mob Ravenclaw Guardian
@@ -57,22 +57,22 @@ step
     .maxlevel 27
 step
     .goto Silverpine Forest,64.56,75.45
-    >>Kill |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
+    >>Kill 8 |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
     .complete -95981,2
     .mob Dalaran Wizard
     .isOnQuest 95981
     .maxlevel 26
 step
     .goto Silverpine Forest,61.92,77.05
-    >>Kill |cRXP_ENEMY_Dalaran Watcher|r (Watching the Roads)
+    >>Kill 8 |cRXP_ENEMY_Dalaran Watcher|r (Watching the Roads)
     .complete -95981,1
     .mob Dalaran Watcher
     .isOnQuest 95981
     .maxlevel 26
 step
     .goto Silverpine Forest,46.08,85.63
-    >>Kill |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
-    >>Kill |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
+    >>Kill 5 |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
+    >>Kill 5 |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
     .complete -98299,1
     .complete -98299,2
     .mob Haggard Refugee

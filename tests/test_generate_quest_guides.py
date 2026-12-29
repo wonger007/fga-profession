@@ -987,6 +987,71 @@ class GrayQuests(unittest.TestCase):
                     self.assertFalse(q in unsure and not skipped, (path, q))
 
 
+class Amounts(unittest.TestCase):
+    def test_the_number_before_a_name_is_found_however_it_is_written(self):
+        for text, name, amount in (
+            ("Obtain 10 Rough Dynamite from crafting.", "Rough Dynamite", 10),
+            ("Collect 7 Longshore Murloc Gills along the shoreline.", "Longshore Murloc Gill", 7),
+            ("Bring five silver bars to Talvash.", "Silver Bar", 5),
+            ("Bring 20 pieces of Resilient Sinew.", "Resilient Sinew", 20),
+            ("Bring 4 Bolts of Runecloth and 2 Rune Threads.", "Bolt of Runecloth", 4),
+            ("Kill 8 Dun Garok Riflemen and 2 Scarlet Magi.", "Dun Garok Rifleman", 8),
+            ("Kill 8 Dun Garok Riflemen and 2 Scarlet Magi.", "Scarlet Mage", 2),
+            ("Bring 8 Prairie Alpha Teeth.", "Prairie Alpha Tooth", 8),
+            ("Bring a Hillman's Cloak.", "Hillman's Cloak", 1),
+        ):
+            self.assertEqual(amount, gen.number_before(text, name), text)
+
+    def test_a_number_that_is_about_something_else_is_not_used(self):
+        for text, name in (
+            ("Slay 20 Plaguehound Runts.", "Plaguehound"),
+            ("Slay 15 Firegut Ogre-Mages.", "Firegut Ogre"),
+            ("Get the Super Reaper 6000 Blueprints.", "Super Reaper 6000 Blueprints"),
+            ("Bring some Coarse Thread within 10 minutes.", "Coarse Thread"),
+            ("Kill 5 Wolves, then 8 Wolves.", "Wolf"),
+        ):
+            self.assertIsNone(gen.number_before(text, name), text)
+        self.assertEqual(5, gen.number_before("Slay 20 Plaguehound Runts, 5 Plaguehounds.", "Plaguehound"))
+        self.assertEqual(8, gen.number_before("Salma needs 8 Goretusk livers to make a Goretusk Liver Pie.", "Goretusk Liver"))
+
+    def test_short_names_count_but_not_for_two_objectives_at_once(self):
+        npcs = {30: npc("Murloc Warrior", WESTFALL, (50, 50)), 31: npc("Murloc Oracle", WESTFALL, (50, 50)), 32: npc("Tide Warrior", WESTFALL, (50, 50))}
+        text = {1: "Kill 7 Warriors and 6 Oracles."}
+        quests = {60: quest("Two", 1, kill=(30, 31), objectivesText=text), 61: quest("Three", 1, kill=(30, 31, 32), objectivesText=text)}
+        with unittest.mock.patch.dict(NPCS, npcs):
+            w = world(quests)
+            self.assertEqual([7, 6], [w.amount(60, goal) for goal in w.goals(60)])
+            self.assertEqual([None, 6, None], [w.amount(61, goal) for goal in w.goals(61)])
+
+    @staticmethod
+    def guide(path):
+        return (gen.GUIDES_DIR / path).read_text(encoding="utf-8")
+
+    def test_the_deadmines_guide_says_how_much_dynamite_to_bring(self):
+        text = self.guide("alliance/dungeons/10_The_Deadmines_quests.txt")
+        self.assertIn("*Bring 10 Rough Dynamite for A Dynamite Plan", text)
+        self.assertIn(">>Bring 10 |cRXP_LOOT_Rough Dynamite|r: ", text)
+        self.assertIn("Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r", text)
+
+    def test_what_no_objective_counts_is_told_when_the_quest_is_accepted(self):
+        for faction, q in (("horde", 5514), ("alliance", 5538)):
+            text = next((gen.GUIDES_DIR / faction / "dungeons").glob("*_Scholomance_quests.txt")).read_text(encoding="utf-8")
+            step = next(s for s in re.split(r"(?m)^(?=step\b)", text) if f".accept {q} " in s)
+            self.assertIn("*Mold Rhymes With...: you also need 15 gold", step)
+            self.assertIn("*Bring 2 Thorium Bar for Fire Plume Forged", text)
+
+    def test_items_to_bring_have_an_amount_unless_it_is_one_or_not_known(self):
+        single = {
+            "Arcanite Bar", "Azerothian Diamond", "Bolt of Woolen Cloth", "Enchanted Thorium Bar", "Frost Oil", "Golden Rod", "Gyrochronatom",
+            "Healing Potion", "Hillman's Cloak", "Lesser Invisibility Potion", "Mithril Casing", "Moonsteel Broadsword", "Moss Agate",
+            "Patterned Bronze Bracers", "Silver Bar", "Strong Troll's Blood Potion",
+        }
+        bare = set()
+        for path in gen.GUIDES_DIR.glob("*/*/*_*.txt"):
+            bare |= set(re.findall(r"(?m)^    >>Bring \|cRXP_LOOT_([^|]+)\|r: from", path.read_text(encoding="utf-8")))
+        self.assertLessEqual(bare, single)
+
+
 class OptionalDrops(unittest.TestCase):
     def test_the_deadmines_guide_says_the_treasure_map_is_optional(self):
         text = (gen.GUIDES_DIR / "alliance/dungeons/10_The_Deadmines_quests.txt").read_text(encoding="utf-8")

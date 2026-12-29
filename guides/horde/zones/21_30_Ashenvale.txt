@@ -67,7 +67,7 @@ step
     .maxlevel 37
 step
     .goto Ashenvale,73.64,70.79
-    >>Kill |cRXP_ENEMY_Ashenvale Outrunner|r (Ashenvale Outrunners)
+    >>Kill 9 |cRXP_ENEMY_Ashenvale Outrunner|r (Ashenvale Outrunners)
     .complete -6503,1
     .mob Ashenvale Outrunner
     .isOnQuest 6503
@@ -115,7 +115,7 @@ step
     .maxlevel 32
 step
     .goto Ashenvale,49.80,71.10
-    >>Kill |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
+    >>Kill 12 |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
     >>Scout the gazebo on Mystral Lake that overlooks the nearby Alliance outpost. (Stonetalon Standstill)
     .complete -25,1
     .complete -25,2
@@ -154,9 +154,9 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,37.42,34.27
-    >>Kill |cRXP_ENEMY_Thistlefur Avenger|r (Between a Rock and a Thistlefur)
+    >>Kill 12 |cRXP_ENEMY_Thistlefur Avenger|r (Between a Rock and a Thistlefur)
     >>Kill |cRXP_ENEMY_Thistlefur Totemic|r, |cRXP_ENEMY_Thistlefur Ursa|r or |cRXP_ENEMY_Thistlefur Shaman|r. Loot |cRXP_LOOT_Logging Rope|r (Warsong Supplies)
-    >>Kill |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
+    >>Kill 12 |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
     .complete -216,1
     .complete -6571,4
     .complete -216,2
@@ -178,7 +178,7 @@ step
     .maxlevel 34
 step
     .goto Ashenvale,40.86,33.64
-    >>Open |cRXP_PICK_Troll Chest|r. Loot |cRXP_LOOT_Troll Charm|r (Troll Charm)
+    >>Open |cRXP_PICK_Troll Chest|r. Loot 8 |cRXP_LOOT_Troll Charm|r (Troll Charm)
     .complete -6462,1
     .isOnQuest 6462
     .maxlevel 31
@@ -242,7 +242,7 @@ step
     .maxlevel 34
 step
     .goto Ashenvale,67.31,54.63
-    >>Kill |cRXP_ENEMY_Felmusk Felsworn|r, |cRXP_ENEMY_Felmusk Shadowstalker|r or |cRXP_ENEMY_Felmusk Satyr|r. Loot |cRXP_LOOT_Satyr Horns|r (Satyr Horns)
+    >>Kill |cRXP_ENEMY_Felmusk Felsworn|r, |cRXP_ENEMY_Felmusk Shadowstalker|r or |cRXP_ENEMY_Felmusk Satyr|r. Loot 16 |cRXP_LOOT_Satyr Horns|r (Satyr Horns)
     .complete -6441,1
     .mob Felmusk Felsworn
     .mob Felmusk Shadowstalker

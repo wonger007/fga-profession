@@ -67,8 +67,8 @@ step
     .maxlevel 32
 step
     .goto Duskwood,78.96,69.68
-    >>Kill |cRXP_ENEMY_Skeletal Warrior|r (The Night Watch)
-    >>Kill |cRXP_ENEMY_Skeletal Mage|r (The Night Watch)
+    >>Kill 8 |cRXP_ENEMY_Skeletal Warrior|r (The Night Watch)
+    >>Kill 6 |cRXP_ENEMY_Skeletal Mage|r (The Night Watch)
     >>Kill |cRXP_ENEMY_Insane Ghoul|r. Loot |cRXP_LOOT_Mary's Looking Glass|r (Look to the Stars)
     .complete -56,1
     .complete -56,2
@@ -120,7 +120,7 @@ step
     .maxlevel 32
 step
     .goto Duskwood,32.82,51.72
-    >>Kill |cRXP_ENEMY_Black Widow Hatchling|r. Loot |cRXP_LOOT_Vial of Spider Venom|r (The Totem of Infliction)
+    >>Kill |cRXP_ENEMY_Black Widow Hatchling|r. Loot 5 |cRXP_LOOT_Vial of Spider Venom|r (The Totem of Infliction)
     .complete -101,2
     .mob Black Widow Hatchling
     .isOnQuest 101
@@ -144,7 +144,7 @@ step
     .maxlevel 32
 step
     .goto Duskwood,23.22,32.79
-    >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r. Loot |cRXP_LOOT_Ghoul Fang|r (The Totem of Infliction)
+    >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r. Loot 10 |cRXP_LOOT_Ghoul Fang|r (The Totem of Infliction)
     .complete -101,1
     .mob Plague Spreader
     .mob Brain Eater
@@ -166,15 +166,15 @@ step
     .target Sven Yorgen
 step
     .goto Duskwood,17.65,47.14
-    >>Kill |cRXP_ENEMY_Skeletal Horror|r (The Night Watch)
+    >>Kill 15 |cRXP_ENEMY_Skeletal Horror|r (The Night Watch)
     .complete -57,2
     .mob Skeletal Horror
     .isOnQuest 57
     .maxlevel 33
 step
     .goto Duskwood,22.39,43.04
-    >>Kill |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
-    >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
+    >>Kill 15 |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
+    >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot 10 |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
     >>Kill |cRXP_ENEMY_Skeletal Horror|r, |cRXP_ENEMY_Skeletal Fiend|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Grant's Mace|r (Grant's Shield)
     .complete -57,1
     .complete -101,3
@@ -188,7 +188,7 @@ step
     .maxlevel 32
 step
     .goto Duskwood,22.39,43.04
-    >>Kill |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
+    >>Kill 15 |cRXP_ENEMY_Skeletal Fiend|r (The Night Watch)
     .complete -57,1
     .mob Skeletal Fiend
     .isOnQuest 57
@@ -204,8 +204,8 @@ step
     .maxlevel 34
 step
     .goto Duskwood,21.81,71.94
-    >>Kill |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
-    >>Kill |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
+    >>Kill 7 |cRXP_ENEMY_Defias Night Blade|r (Silvia's Sword)
+    >>Kill 7 |cRXP_ENEMY_Defias Enchanter|r (Silvia's Sword)
     .complete -79363,1
     .complete -79363,2
     .mob Defias Night Blade
@@ -219,7 +219,7 @@ step
     .accept 230 >>Accept Sven's Camp
 step
     .goto Duskwood,49.97,69.14
-    >>Kill |cRXP_ENEMY_Young Black Ravager|r (Ira's Dagger)
+    >>Kill 10 |cRXP_ENEMY_Young Black Ravager|r (Ira's Dagger)
     .complete -96137,1
     .mob Young Black Ravager
     .isOnQuest 96137
@@ -255,7 +255,7 @@ step
     .target Madame Eva
 step
     .goto Duskwood,67.34,31.79
-    >>Kill |cRXP_ENEMY_Black Ravager|r (Ira's Dagger)
+    >>Kill 7 |cRXP_ENEMY_Black Ravager|r (Ira's Dagger)
     .complete -96137,2
     .mob Black Ravager
     .isOnQuest 96137
@@ -312,7 +312,7 @@ step
     .target Jitters
 step
     .goto Duskwood,22.39,43.04
-    >>Kill |cRXP_ENEMY_Skeletal Horror|r or |cRXP_ENEMY_Skeletal Fiend|r. Loot |cRXP_LOOT_Rot Blossom|r (Gather Rot Blossoms)
+    >>Kill |cRXP_ENEMY_Skeletal Horror|r or |cRXP_ENEMY_Skeletal Fiend|r. Loot 8 |cRXP_LOOT_Rot Blossom|r (Gather Rot Blossoms)
     .complete -156,1
     .mob Skeletal Horror
     .mob Skeletal Fiend
@@ -343,7 +343,7 @@ step
     .maxlevel 34
 step
     .goto Duskwood,23.22,32.79
-    >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r. Loot |cRXP_LOOT_Ghoul Rib|r (Ghoulish Effigy)
+    >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r. Loot 7 |cRXP_LOOT_Ghoul Rib|r (Ghoulish Effigy)
     .complete -133,1
     .mob Plague Spreader
     .mob Brain Eater
@@ -372,9 +372,9 @@ step
     .maxlevel 35
 step
     .goto Duskwood,15.96,34.65
-    >>Kill |cRXP_ENEMY_Skeletal Warder|r (Proving Your Worth)
-    >>Kill |cRXP_ENEMY_Skeletal Raider|r (Proving Your Worth)
-    >>Kill |cRXP_ENEMY_Skeletal Healer|r (Proving Your Worth)
+    >>Kill 3 |cRXP_ENEMY_Skeletal Warder|r (Proving Your Worth)
+    >>Kill 15 |cRXP_ENEMY_Skeletal Raider|r (Proving Your Worth)
+    >>Kill 3 |cRXP_ENEMY_Skeletal Healer|r (Proving Your Worth)
     .complete -323,3
     .complete -323,1
     .complete -323,2
@@ -454,7 +454,7 @@ step
     .isQuestTurnedIn 80
 step
     .goto Duskwood,63.39,44.21
-    >>Kill |cRXP_ENEMY_Nightbane Shadow Weaver|r (Worgen in the Woods)
+    >>Kill 6 |cRXP_ENEMY_Nightbane Shadow Weaver|r (Worgen in the Woods)
     .complete -173,1
     .mob Nightbane Shadow Weaver
     .isOnQuest 173

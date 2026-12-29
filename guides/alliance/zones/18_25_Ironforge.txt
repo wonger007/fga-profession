@@ -51,8 +51,8 @@ step
     .maxlevel 27
 step
     .goto Ironforge,72.08,51.88
-    >>Bring |cRXP_LOOT_Elixir of Minor Fortitude|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
-    >>Bring |cRXP_LOOT_Minor Mana Potion|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
+    >>Bring 2 |cRXP_LOOT_Elixir of Minor Fortitude|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
+    >>Bring 4 |cRXP_LOOT_Minor Mana Potion|r: from the auction house, a vendor or a profession (Ineptitude + Chemicals = Fun)
     *The arrow points to your next stop
     .complete -1073,2
     .complete -1073,1

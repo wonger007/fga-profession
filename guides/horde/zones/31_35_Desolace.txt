@@ -36,7 +36,7 @@ step
     .maxlevel 43
 step
     .goto Desolace,51.47,59.16
-    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks (Kodo Roundup)
+    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks, 5 times (Kodo Roundup)
     .complete -5561,1
     .use 13892
     .target Aged Kodo
@@ -108,7 +108,7 @@ step
     .maxlevel 45
 step
     .goto Desolace,30.76,55.71
-    >>Kill |cRXP_ENEMY_Maraudine Mauler|r, |cRXP_ENEMY_Maraudine Windchaser|r or |cRXP_ENEMY_Maraudine Scout|r. Loot |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
+    >>Kill |cRXP_ENEMY_Maraudine Mauler|r, |cRXP_ENEMY_Maraudine Windchaser|r or |cRXP_ENEMY_Maraudine Scout|r. Loot 15 |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
     .complete -1366,1
     .mob Maraudine Mauler
     .mob Maraudine Windchaser
@@ -131,7 +131,7 @@ step
     .maxlevel 45
 step
     .goto Desolace,22.45,73.12
-    >>Get |cRXP_LOOT_Bloodbelly Fish|r from |cRXP_FRIENDLY_Jinar'Zillen|r. You may have to buy it or do something for it (Catch of the Day)
+    >>Get 2 |cRXP_LOOT_Bloodbelly Fish|r from |cRXP_FRIENDLY_Jinar'Zillen|r. You may have to buy it or do something for it (Catch of the Day)
     .complete -5386,1
     .target Jinar'Zillen
     .isOnQuest 5386
@@ -144,14 +144,14 @@ step
     .maxlevel 43
 step
     .goto Desolace,30.60,31.90
-    >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
+    >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot 10 |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
     .complete -6142,1
     .isOnQuest 6142
     .maxlevel 43
 step
     .goto Desolace,31.97,18.97
     >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
-    >>Kill |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
+    >>Kill 7 |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
     .complete -6161,2
     .complete -6143,1
     .mob Slitherblade Naga
@@ -172,8 +172,8 @@ step
     .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!
 step
     .goto Desolace,36.25,23.14
-    >>Kill |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
-    >>Kill |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
+    >>Kill 7 |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
+    >>Kill 5 |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
     .complete -6143,2
     .complete -6143,3
     .mob Slitherblade Naga
@@ -307,7 +307,7 @@ step
     .maxlevel 47
 step
     .goto Desolace,51.40,71.60
-    >>Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks (Portals of the Legion)
+    >>Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks, 6 times (Portals of the Legion)
     .complete -5581,1
     .use 14547
     .target Demon Portal Guardian

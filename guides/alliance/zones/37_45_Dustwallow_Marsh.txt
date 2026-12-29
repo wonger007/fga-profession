@@ -44,7 +44,7 @@ step
     .isQuestTurnedIn 1302,1282
 step
     .goto Swamp of Sorrows,91.20,89.80
-    >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
+    >>Kill |cRXP_ENEMY_Monstrous Crawler|r or |cRXP_ENEMY_Silt Crawler|r. Loot 12 |cRXP_LOOT_Pristine Crawler Leg|r (... and Bugs)
     .complete -1258,1
     .mob Monstrous Crawler
     .mob Silt Crawler
@@ -154,20 +154,20 @@ step
     .maxlevel 55
 step
     .goto Dustwallow Marsh,43.17,76.10
-    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
+    >>Open |cRXP_PICK_Shed Dark Dragonscale|r. Loot 20 |cRXP_LOOT_Shed Dark Dragonscale|r (Dragon Scales, Post Burnt Tails)
     .complete -98215,1
     .isOnQuest 98215
     .maxlevel 55
 step
     .goto Dustwallow Marsh,45.90,76.97
-    >>Open |cRXP_PICK_Wyrmtail|r. Loot |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
+    >>Open |cRXP_PICK_Wyrmtail|r. Loot 10 |cRXP_LOOT_Wyrmtail|r (Active Ingredient)
     .complete -98231,1
     .isOnQuest 98231
     .maxlevel 55
 step
     .goto Dustwallow Marsh,44.80,79.00
-    >>Kill |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
-    >>Kill |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
+    >>Kill 8 |cRXP_ENEMY_Searing Whelp|r (Whelps are the Worst!)
+    >>Kill 8 |cRXP_ENEMY_Searing Hatchling|r (Whelps are the Worst!)
     .complete -98205,2
     .complete -98205,1
     .mob Searing Whelp

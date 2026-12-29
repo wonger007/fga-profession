@@ -31,7 +31,7 @@ step
     .maxlevel 53
 step
     .goto Swamp of Sorrows,53.50,42.39
-    >>Kill |cRXP_ENEMY_Sawtooth Crocolisk|r. Loot |cRXP_LOOT_Unprepared Sawtooth Flank|r (Lack of Surplus)
+    >>Kill |cRXP_ENEMY_Sawtooth Crocolisk|r. Loot 8 |cRXP_LOOT_Unprepared Sawtooth Flank|r (Lack of Surplus)
     .complete -698,1
     .mob Sawtooth Crocolisk
     .isOnQuest 698
@@ -46,7 +46,7 @@ step
     .maxlevel 48
 step
     .goto Swamp of Sorrows,68.04,52.84
-    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
+    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot 10 |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
     .complete -1424,1
     .isOnQuest 1424
     .maxlevel 53
@@ -64,7 +64,7 @@ step
     .maxlevel 52
 step
     .goto Swamp of Sorrows,78.03,19.92
-    >>Kill |cRXP_ENEMY_Sawtooth Snapper|r. Loot |cRXP_LOOT_Sawtooth Snapper Claw|r (Lack of Surplus)
+    >>Kill |cRXP_ENEMY_Sawtooth Snapper|r. Loot 6 |cRXP_LOOT_Sawtooth Snapper Claw|r (Lack of Surplus)
     .complete -699,1
     .mob Sawtooth Snapper
     .isOnQuest 699

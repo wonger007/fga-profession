@@ -29,20 +29,20 @@ step
     .maxlevel 55
 step
     .goto 2548,78.74,35.67
-    >>Kill |cRXP_ENEMY_Eastsea Bombardier|r (Unchecked Expansion)
+    >>Kill 8 |cRXP_ENEMY_Eastsea Bombardier|r (Unchecked Expansion)
     .complete -95122,2
     .mob Eastsea Bombardier
     .isOnQuest 95122
     .maxlevel 55
 step
     .goto 2548,78.24,34.79
-    >>Open |cRXP_PICK_Powder Keg|r. Loot |cRXP_LOOT_Eastsea Powder Keg|r (A Blast Ye Scurvy Dogs!)
+    >>Open |cRXP_PICK_Powder Keg|r. Loot 5 |cRXP_LOOT_Eastsea Powder Keg|r (A Blast Ye Scurvy Dogs!)
     .complete -95123,1
     .isOnQuest 95123
     .maxlevel 55
 step
     .goto 2548,78.74,33.16
-    >>Kill |cRXP_ENEMY_Eastsea Raider|r (Unchecked Expansion)
+    >>Kill 8 |cRXP_ENEMY_Eastsea Raider|r (Unchecked Expansion)
     .complete -95122,1
     .mob Eastsea Raider
     .isOnQuest 95122
@@ -235,8 +235,8 @@ step
     .maxlevel 55
 step
     .goto 2548,28.58,44.24
-    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     .complete -94889,3
     .complete -94889,2
     .mob Twilight Champion
@@ -264,8 +264,8 @@ step
     .isQuestTurnedIn 94887
 step
     .goto 2548,26.47,35.58
-    >>Kill |cRXP_ENEMY_Ogre Miner|r (A Miner Problem)
-    >>Kill |cRXP_ENEMY_Twilight Subjugator|r (A Miner Problem)
+    >>Kill 5 |cRXP_ENEMY_Ogre Miner|r (A Miner Problem)
+    >>Kill 5 |cRXP_ENEMY_Twilight Subjugator|r (A Miner Problem)
     .complete -96015,1
     .complete -96015,2
     .mob Ogre Miner
@@ -274,14 +274,14 @@ step
     .maxlevel 53
 step
     .goto 2548,28.19,41.51
-    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
+    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
     .complete -94888,1
     .target Twilight Enforcer
     .isOnQuest 94888
     .maxlevel 55
 step
     .goto 2548,29.53,43.40
-    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete -94889,1
     .mob Twilight Fanatic
     .isOnQuest 94889

@@ -9,7 +9,7 @@
 step
     .goto Mulgore,33.35,22.54
     >>|cRXP_WARN_The quests for Blackrock Depths, and those before them, open between level 47 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
-    *Bring Gromsblood for The Love Potion
+    *Bring 4 Gromsblood for The Love Potion
     +Start collecting the quests
 step
     .goto Mulgore,33.35,22.54
@@ -44,8 +44,8 @@ step
     .target Velarok Windblade
 step
     .goto Searing Gorge,52.24,50.37
-    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
-    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot 4 |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
+    >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot 4 |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
     .complete 3442,1
     .complete 3442,2
     .mob Magma Elemental
@@ -59,7 +59,7 @@ step
     .target Velarok Windblade
 step
     .goto Searing Gorge,40.01,48.33
-    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
+    >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot 8 |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
     .complete 3443,1
     .mob Slave Worker
     .mob Dark Iron Slaver
@@ -154,7 +154,7 @@ step
     .target Franclorn Forgewright
 step
     .goto Burning Steppes,62.77,34.99
-    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
+    >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot 10 |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
     .complete 4061,1
     .mob War Reaver
     .mob Greater Obsidian Elemental
@@ -224,11 +224,11 @@ step
     #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
-    >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
-    >>Kill |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
-    >>Kill |cRXP_ENEMY_Anvilrage Warden|r (KILL ON SIGHT: Dark Iron Dwarves)
-    >>Kill |cRXP_ENEMY_Anvilrage Footman|r (KILL ON SIGHT: Dark Iron Dwarves)
-    >>Kill |cRXP_ENEMY_Molten War Golem|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Warbringer Construct|r. Loot |cRXP_LOOT_Essence of the Elements|r (The Last Element)
+    >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot 10 |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
+    >>Kill 15 |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Warden|r (KILL ON SIGHT: Dark Iron Dwarves)
+    >>Kill 5 |cRXP_ENEMY_Anvilrage Footman|r (KILL ON SIGHT: Dark Iron Dwarves)
+    >>Kill |cRXP_ENEMY_Molten War Golem|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Warbringer Construct|r. Loot 10 |cRXP_LOOT_Essence of the Elements|r (The Last Element)
     .complete -4063,2
     .complete -4081,1
     .complete -4081,2
@@ -379,11 +379,11 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Depths: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
-    >>Kill |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
-    >>Kill |cRXP_ENEMY_Anvilrage Warden|r (KILL ON SIGHT: Dark Iron Dwarves)
-    >>Kill |cRXP_ENEMY_Anvilrage Footman|r (KILL ON SIGHT: Dark Iron Dwarves)
-    >>Kill |cRXP_ENEMY_Molten War Golem|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Warbringer Construct|r. Loot |cRXP_LOOT_Essence of the Elements|r (The Last Element)
+    >>Kill |cRXP_ENEMY_Warbringer Construct|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Wrath Hammer Construct|r. Loot 10 |cRXP_LOOT_Intact Elemental Core|r (The Rise of the Machines)
+    >>Kill 15 |cRXP_ENEMY_Anvilrage Guardsman|r (KILL ON SIGHT: Dark Iron Dwarves)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Warden|r (KILL ON SIGHT: Dark Iron Dwarves)
+    >>Kill 5 |cRXP_ENEMY_Anvilrage Footman|r (KILL ON SIGHT: Dark Iron Dwarves)
+    >>Kill |cRXP_ENEMY_Molten War Golem|r, |cRXP_ENEMY_Ragereaver Golem|r or |cRXP_ENEMY_Warbringer Construct|r. Loot 10 |cRXP_LOOT_Essence of the Elements|r (The Last Element)
     .complete -4063,2
     .complete -4081,1
     .complete -4081,2
@@ -398,7 +398,7 @@ step
     .mob Molten War Golem
 step
     .goto Badlands,2.90,47.76
-    >>Bring |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
+    >>Bring 4 |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
     *The arrow points to your next stop
     .complete 4201,1
 step
@@ -418,7 +418,7 @@ step
     .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials (level 50)
 step
     .goto Azshara,50.04,81.70
-    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
+    >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot 10 |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
     .complete 4201,2
     .mob Cliff Thunderer
     .mob Cliff Breaker
@@ -445,9 +445,9 @@ step
     #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
-    >>Kill |cRXP_ENEMY_Anvilrage Medic|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    >>Kill |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    >>Kill |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Medic|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
     .complete -4082,1
     .complete -4082,2
     .complete -4082,3
@@ -499,9 +499,9 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Depths: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Anvilrage Medic|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    >>Kill |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
-    >>Kill |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Medic|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Soldier|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
+    >>Kill 10 |cRXP_ENEMY_Anvilrage Officer|r (KILL ON SIGHT: High Ranking Dark Iron Officials)
     .complete -4082,1
     .complete -4082,2
     .complete -4082,3

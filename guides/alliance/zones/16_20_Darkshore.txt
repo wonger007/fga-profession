@@ -139,14 +139,14 @@ step
     .maxlevel 26
 step
     .goto Darkshore,59.93,19.86
-    >>Kill |cRXP_ENEMY_Stormscale Sorceress|r (Swelling Forces)
+    >>Kill 8 |cRXP_ENEMY_Stormscale Sorceress|r (Swelling Forces)
     .complete -98013,2
     .mob Stormscale Sorceress
     .isOnQuest 98013
     .maxlevel 26
 step
     .goto Darkshore,61.28,20.81
-    >>Kill |cRXP_ENEMY_Stormscale Warrior|r (Swelling Forces)
+    >>Kill 6 |cRXP_ENEMY_Stormscale Warrior|r (Swelling Forces)
     .complete -98013,3
     .mob Stormscale Warrior
     .isOnQuest 98013
@@ -173,14 +173,14 @@ step
     .maxlevel 27
 step
     .goto Darkshore,58.24,22.65
-    >>Kill |cRXP_ENEMY_Stormscale Myrmidon|r (Swelling Forces)
+    >>Kill 12 |cRXP_ENEMY_Stormscale Myrmidon|r (Swelling Forces)
     .complete -98013,1
     .mob Stormscale Myrmidon
     .isOnQuest 98013
     .maxlevel 26
 step
     .goto Darkshore,58.53,24.25
-    >>Open |cRXP_PICK_Mathystra Relic|r. Loot |cRXP_LOOT_Mathystra Relic|r (Mathystra Relics)
+    >>Open |cRXP_PICK_Mathystra Relic|r. Loot 6 |cRXP_LOOT_Mathystra Relic|r (Mathystra Relics)
     .complete -951,1
     .isOnQuest 951
     .maxlevel 26
@@ -203,7 +203,7 @@ step
     .isOnQuest 98013
 step
     .goto Darkshore,41.67,83.34
-    >>Kill |cRXP_ENEMY_Moonstalker Sire|r. Loot |cRXP_LOOT_Fine Moonstalker Pelt|r (A Lost Master)
+    >>Kill |cRXP_ENEMY_Moonstalker Sire|r. Loot 5 |cRXP_LOOT_Fine Moonstalker Pelt|r (A Lost Master)
     .complete -986,1
     .mob Moonstalker Sire
     .isOnQuest 986

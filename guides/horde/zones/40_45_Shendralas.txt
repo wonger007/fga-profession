@@ -261,7 +261,7 @@ step
     .isOnQuest 93609
 step
     .goto 2652,54.07,76.77
-    >>Open |cRXP_PICK_Spectral Iron Deposit|r. Loot |cRXP_LOOT_Spectral Iron Ore|r (Spectral Iron Ore)
+    >>Open |cRXP_PICK_Spectral Iron Deposit|r. Loot 10 |cRXP_LOOT_Spectral Iron Ore|r (Spectral Iron Ore)
     .complete -93546,1
     .isOnQuest 93546
     .maxlevel 52
@@ -380,7 +380,7 @@ step
     .maxlevel 53
 step
     .goto 2652,48.00,55.26
-    >>Kill |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. You need |cRXP_LOOT_Phantasmal Blade|r for this, which the quest gives you (Tempered Expectations)
+    >>Kill 8 |cRXP_ENEMY_Blind Screecher|r, |cRXP_ENEMY_Bear|r or |cRXP_ENEMY_Prowler|r. You need |cRXP_LOOT_Phantasmal Blade|r for this, which the quest gives you (Tempered Expectations)
     .complete -96060,1
     .use 271992
     .mob Blind Screecher

@@ -107,7 +107,7 @@ step
     .target Ginro Hearthkindle
 step
     .goto Feralas,28.62,54.40
-    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
+    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot 10 |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
     .complete -2869,1
     .mob Hatecrest Screamer
     .mob Hatecrest Warrior

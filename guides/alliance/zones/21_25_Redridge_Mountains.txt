@@ -86,7 +86,7 @@ step
     .target Martie Jainrose
 step
     .goto Redridge Mountains,15.20,21.05
-    >>Kill |cRXP_ENEMY_Redridge Drudger|r. Loot |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
+    >>Kill |cRXP_ENEMY_Redridge Drudger|r. Loot 5 |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
     *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
     .complete -347,1
     .mob Redridge Drudger
@@ -101,7 +101,7 @@ step
     .maxlevel 32
 step
     .goto Redridge Mountains,24.51,11.22
-    >>Kill |cRXP_ENEMY_Blackrock Champion|r (Blackrock Bounty)
+    >>Kill 15 |cRXP_ENEMY_Blackrock Champion|r (Blackrock Bounty)
     .complete -128,1
     .mob Blackrock Champion
     .isOnQuest 128

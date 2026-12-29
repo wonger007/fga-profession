@@ -55,8 +55,8 @@ step
     #completewith inside1
     .goto Orgrimmar,52.60,49.00
     >>|cRXP_WARN_Along the way in Ragefire Chasm|r
-    >>Kill |cRXP_ENEMY_Ragefire Trogg|r (Testing an Enemy's Strength)
-    >>Kill |cRXP_ENEMY_Ragefire Shaman|r (Testing an Enemy's Strength)
+    >>Kill 8 |cRXP_ENEMY_Ragefire Trogg|r (Testing an Enemy's Strength)
+    >>Kill 8 |cRXP_ENEMY_Ragefire Shaman|r (Testing an Enemy's Strength)
     >>Kill |cRXP_ENEMY_Searing Blade Cultist|r or |cRXP_ENEMY_Searing Blade Warlock|r. Loot |cRXP_LOOT_Spells of Shadow|r (The Power to Destroy...) and |cRXP_LOOT_Incantations from the Nether|r (The Power to Destroy...)
     .complete -5723,1
     .complete -5723,2
@@ -95,8 +95,8 @@ step
 step
     .goto Orgrimmar,52.60,49.00
     >>|cRXP_WARN_Before you leave Ragefire Chasm: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Ragefire Trogg|r (Testing an Enemy's Strength)
-    >>Kill |cRXP_ENEMY_Ragefire Shaman|r (Testing an Enemy's Strength)
+    >>Kill 8 |cRXP_ENEMY_Ragefire Trogg|r (Testing an Enemy's Strength)
+    >>Kill 8 |cRXP_ENEMY_Ragefire Shaman|r (Testing an Enemy's Strength)
     >>Kill |cRXP_ENEMY_Searing Blade Cultist|r or |cRXP_ENEMY_Searing Blade Warlock|r. Loot |cRXP_LOOT_Spells of Shadow|r (The Power to Destroy...) and |cRXP_LOOT_Incantations from the Nether|r (The Power to Destroy...)
     .complete -5723,1
     .complete -5723,2

@@ -39,7 +39,7 @@ step
     .use 11107
 step
     .goto Un'Goro Crater,49.46,48.48
-    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)
+    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot 20 |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)
     *Un'Goro Soil: keep it, you turn it in when you go to Jenal in Darnassus
     .complete 3764,1
     .isOnQuest 3764
@@ -115,7 +115,7 @@ step
     .isOnQuest 4144
 step
     .goto Un'Goro Crater,62.66,38.64
-    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r, |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Flayer|r. Loot |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
+    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r, |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Flayer|r. Loot 15 |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
     .complete 4141,1
     .mob Bloodpetal Thresher
     .mob Bloodpetal Lasher
@@ -126,10 +126,10 @@ step
     .complete 4290,1
 step
     .goto Un'Goro Crater,71.80,63.40
-    >>Open |cRXP_PICK_Red Power Crystal|r. Loot |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Green Power Crystal|r. Loot |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Blue Power Crystal|r. Loot |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Red Power Crystal|r. Loot 7 |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot 7 |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Green Power Crystal|r. Loot 7 |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Blue Power Crystal|r. Loot 7 |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
     .complete 4284,1
     .complete 4284,2
     .complete 4284,3
@@ -142,7 +142,7 @@ step
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,63.00,77.00
-    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
+    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot 2 |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
     .complete 4291,1
     .mob Lar'korwi Mate
 step
@@ -157,13 +157,13 @@ step
     .use 11132
 step
     .goto Un'Goro Crater,42.48,73.55
-    >>Kill |cRXP_ENEMY_Elder Diemetradon|r or |cRXP_ENEMY_Diemetradon|r. Loot |cRXP_LOOT_Webbed Diemetradon Scale|r (Shizzle's Flyer)
+    >>Kill |cRXP_ENEMY_Elder Diemetradon|r or |cRXP_ENEMY_Diemetradon|r. Loot 8 |cRXP_LOOT_Webbed Diemetradon Scale|r (Shizzle's Flyer)
     .complete 4503,1
     .mob Elder Diemetradon
     .mob Diemetradon
 step
     .goto Un'Goro Crater,32.66,73.52
-    >>Open |cRXP_PICK_Dinosaur Bone|r. Loot |cRXP_LOOT_Dinosaur Bone|r (Roll the Bones)
+    >>Open |cRXP_PICK_Dinosaur Bone|r. Loot 8 |cRXP_LOOT_Dinosaur Bone|r (Roll the Bones)
     .complete 3882,1
 step
     .goto Un'Goro Crater,38.45,66.06
@@ -198,7 +198,7 @@ step
     .target J.D. Collie
 step
     .goto Un'Goro Crater,29.20,42.40
-    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot 8 |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
     .complete 4503,2
     .mob Frenzied Pterrordax
 step

@@ -50,7 +50,7 @@ step
     .use 11107
 step
     .goto Un'Goro Crater,49.46,48.48
-    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)
+    >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot 20 |cRXP_LOOT_Un'Goro Soil|r (Un'Goro Soil)
     *Un'Goro Soil: keep it, you turn it in when you go to Ghede in Thunder Bluff
     .complete 3761,1
     .isOnQuest 3761
@@ -116,35 +116,35 @@ step
     .isOnQuest 3941
 step
     .goto Un'Goro Crater,36.38,23.46
-    >>Kill |cRXP_ENEMY_Bloodpetal Trapper|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Trapper|r (Larion and Muigin)
     .complete 4145,2
     .mob Bloodpetal Trapper
 step
     .goto Un'Goro Crater,33.20,32.00
-    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
+    >>Kill |cRXP_ENEMY_Frenzied Pterrordax|r. Loot 8 |cRXP_LOOT_Webbed Pterrordax Scale|r (Shizzle's Flyer)
     .complete 4503,2
     .mob Frenzied Pterrordax
 step
     .goto Un'Goro Crater,48.93,65.03
-    >>Kill |cRXP_ENEMY_Diemetradon|r. Loot |cRXP_LOOT_Webbed Diemetradon Scale|r (Shizzle's Flyer)
+    >>Kill |cRXP_ENEMY_Diemetradon|r. Loot 8 |cRXP_LOOT_Webbed Diemetradon Scale|r (Shizzle's Flyer)
     .complete 4503,1
     .mob Diemetradon
 step
     .goto Un'Goro Crater,51.55,68.50
-    >>Kill |cRXP_ENEMY_Bloodpetal Flayer|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Flayer|r (Larion and Muigin)
     .complete 4145,3
     .mob Bloodpetal Flayer
 step
     .goto Un'Goro Crater,66.00,62.00
-    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
+    >>Kill |cRXP_ENEMY_Lar'korwi Mate|r. Loot 2 |cRXP_LOOT_Ravasaur Pheromone Gland|r (The Scent of Lar'korwi)
     .complete 4291,1
     .mob Lar'korwi Mate
 step
     .goto Un'Goro Crater,71.80,63.40
-    >>Open |cRXP_PICK_Red Power Crystal|r. Loot |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Green Power Crystal|r. Loot |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
-    >>Open |cRXP_PICK_Blue Power Crystal|r. Loot |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Red Power Crystal|r. Loot 7 |cRXP_LOOT_Red Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Yellow Power Crystal|r. Loot 7 |cRXP_LOOT_Yellow Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Green Power Crystal|r. Loot 7 |cRXP_LOOT_Green Power Crystal|r (Crystals of Power)
+    >>Open |cRXP_PICK_Blue Power Crystal|r. Loot 7 |cRXP_LOOT_Blue Power Crystal|r (Crystals of Power)
     .complete 4284,1
     .complete 4284,2
     .complete 4284,3
@@ -155,7 +155,7 @@ step
     .complete 3881,1
 step
     .goto Un'Goro Crater,65.54,27.82
-    >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Lasher|r (Larion and Muigin)
     .complete 4145,1
     .mob Bloodpetal Lasher
 step
@@ -222,7 +222,7 @@ step
     .complete 4288,1
 step
     .goto Un'Goro Crater,32.66,73.52
-    >>Open |cRXP_PICK_Dinosaur Bone|r. Loot |cRXP_LOOT_Dinosaur Bone|r (Roll the Bones)
+    >>Open |cRXP_PICK_Dinosaur Bone|r. Loot 8 |cRXP_LOOT_Dinosaur Bone|r (Roll the Bones)
     .complete 3882,1
 step
     .goto Un'Goro Crater,38.45,66.06
@@ -235,7 +235,7 @@ step
     .use 11132
 step
     .goto Un'Goro Crater,63.00,77.00
-    >>Kill |cRXP_ENEMY_Ravasaur|r, |cRXP_ENEMY_Ravasaur Runner|r or |cRXP_ENEMY_Lar'korwi Mate|r. Loot |cRXP_LOOT_White Ravasaur Claw|r (Bone-Bladed Weapons)
+    >>Kill |cRXP_ENEMY_Ravasaur|r, |cRXP_ENEMY_Ravasaur Runner|r or |cRXP_ENEMY_Lar'korwi Mate|r. Loot 8 |cRXP_LOOT_White Ravasaur Claw|r (Bone-Bladed Weapons)
     *Bone-Bladed Weapons: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
     .complete 4300,1
     .mob Ravasaur
@@ -253,7 +253,7 @@ step
     .complete 4287,1
 step
     .goto Un'Goro Crater,69.25,31.91
-    >>Kill |cRXP_ENEMY_Bloodpetal Thresher|r (Larion and Muigin)
+    >>Kill 5 |cRXP_ENEMY_Bloodpetal Thresher|r (Larion and Muigin)
     .complete 4145,4
     .mob Bloodpetal Thresher
 step

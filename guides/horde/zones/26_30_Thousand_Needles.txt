@@ -44,8 +44,8 @@ step
     *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
 step
     .goto Thousand Needles,73.50,57.70
-    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
-    >>Kill |cRXP_ENEMY_Scorpid Reaver|r. Loot |cRXP_LOOT_Salty Scorpid Venom|r (Salt Flat Venom)
+    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot 30 |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    >>Kill |cRXP_ENEMY_Scorpid Reaver|r. Loot 6 |cRXP_LOOT_Salty Scorpid Venom|r (Salt Flat Venom)
     .complete -1110,1
     .complete -1104,1
     .mob Scorpid Reaver
@@ -53,14 +53,14 @@ step
     .maxlevel 37
 step
     .goto Thousand Needles,73.50,57.70
-    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot 30 |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
     .complete -1110,1
     .isOnQuest 1110
     .xp <38,1
     .maxlevel 38
 step
     .goto Thousand Needles,76.20,58.61
-    >>Kill |cRXP_ENEMY_Sparkleshell Tortoise|r. Loot |cRXP_LOOT_Hardened Tortoise Shell|r (Hardened Shells)
+    >>Kill |cRXP_ENEMY_Sparkleshell Tortoise|r. Loot 9 |cRXP_LOOT_Hardened Tortoise Shell|r (Hardened Shells)
     .complete -1105,1
     .mob Sparkleshell Tortoise
     .isOnQuest 1105
@@ -155,15 +155,15 @@ step
     .maxlevel 37
 step
     .goto Thousand Needles,18.02,41.68
-    >>Open |cRXP_PICK_Highperch Wyvern Egg|r. Loot |cRXP_LOOT_Highperch Wyvern Egg|r (Wind Rider)
+    >>Open |cRXP_PICK_Highperch Wyvern Egg|r. Loot 10 |cRXP_LOOT_Highperch Wyvern Egg|r (Wind Rider)
     .complete -4767,1
     .isOnQuest 4767
     .maxlevel 36
 step
     .goto Thousand Needles,27.35,51.00
     >>Kill |cRXP_ENEMY_Screeching Roguefeather|r (Stop the Screeching)
-    >>Open |cRXP_PICK_Stolen Freewind Supplies|r. Loot |cRXP_LOOT_Stolen Freewind Supplies|r (Stolen Freewind Supplies)
-    >>Kill |cRXP_ENEMY_Screeching Harpy|r (Stop the Screeching)
+    >>Open |cRXP_PICK_Stolen Freewind Supplies|r. Loot 8 |cRXP_LOOT_Stolen Freewind Supplies|r (Stolen Freewind Supplies)
+    >>Kill 5 |cRXP_ENEMY_Screeching Harpy|r (Stop the Screeching)
     .complete -98070,2
     .complete -98069,1
     .complete -98070,1
@@ -317,14 +317,14 @@ step
     .maxlevel 41
 step
     .goto Thousand Needles,84.20,70.73
-    >>Kill |cRXP_ENEMY_Salt Flats Vulture|r. Loot |cRXP_LOOT_Hollow Vulture Bone|r (Load Lightening)
+    >>Kill |cRXP_ENEMY_Salt Flats Vulture|r. Loot 10 |cRXP_LOOT_Hollow Vulture Bone|r (Load Lightening)
     .complete -1176,1
     .mob Salt Flats Vulture
     .isOnQuest 1176
     .maxlevel 37
 step
     .goto Thousand Needles,75.49,57.37
-    >>Kill |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
     .complete -1175,1
     .mob Saltstone Basilisk
     .isOnQuest 1175
@@ -336,8 +336,8 @@ step
     .target Pozzik
 step
     .goto Thousand Needles,77.95,89.18
-    >>Kill |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
-    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
+    >>Kill 6 |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
     .complete -1175,3
     .complete -1175,2
     .mob Saltstone Gazer

@@ -60,7 +60,7 @@ step
     .maxlevel 58
 step
     .goto Thousand Needles,78.35,74.72
-    >>Bring |cRXP_LOOT_Elixir of Lesser Fortitude|r: from the auction house, a vendor or a profession (A Short Incubation)
+    >>Bring 2 |cRXP_LOOT_Elixir of Lesser Fortitude|r: from the auction house, a vendor or a profession (A Short Incubation)
     *The arrow points to your next stop
     .complete -3842,1
     .isOnQuest 3842

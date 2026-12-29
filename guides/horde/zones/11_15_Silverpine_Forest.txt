@@ -68,8 +68,8 @@ step
     .isQuestTurnedIn 3221
 step
     .goto Silverpine Forest,38.32,27.13
-    >>Kill |cRXP_ENEMY_Moonrage Darksoul|r. Loot |cRXP_LOOT_Darksoul Shackle|r (Arugal's Folly)
-    >>Kill |cRXP_ENEMY_Moonrage Glutton|r. Loot |cRXP_LOOT_Glutton Shackle|r (Arugal's Folly)
+    >>Kill |cRXP_ENEMY_Moonrage Darksoul|r. Loot 3 |cRXP_LOOT_Darksoul Shackle|r (Arugal's Folly)
+    >>Kill |cRXP_ENEMY_Moonrage Glutton|r. Loot 6 |cRXP_LOOT_Glutton Shackle|r (Arugal's Folly)
     .complete -423,2
     .complete -423,1
     .mob Moonrage Darksoul
@@ -150,7 +150,7 @@ step
     .target Deathstalker Faerleia
 step
     .goto Silverpine Forest,45.35,73.06
-    >>Kill |cRXP_ENEMY_Pyrewood Sentry|r, |cRXP_ENEMY_Pyrewood Watcher|r or |cRXP_ENEMY_Pyrewood Elder|r (elite, bring help). Loot |cRXP_LOOT_Pyrewood Shackle|r (Arugal's Folly)
+    >>Kill |cRXP_ENEMY_Pyrewood Sentry|r, |cRXP_ENEMY_Pyrewood Watcher|r or |cRXP_ENEMY_Pyrewood Elder|r (elite, bring help). Loot 6 |cRXP_LOOT_Pyrewood Shackle|r (Arugal's Folly)
     .complete -99,1
     .mob Pyrewood Sentry
     .mob Pyrewood Watcher
@@ -218,7 +218,7 @@ step
     .maxlevel 22
 step
     .goto Silverpine Forest,60.18,65.25
-    >>Kill |cRXP_ENEMY_Dalaran Protector|r, |cRXP_ENEMY_Dalaran Mage|r or |cRXP_ENEMY_Dalaran Conjuror|r. Loot |cRXP_LOOT_Dalaran Pendant|r (Ambermill Investigations)
+    >>Kill |cRXP_ENEMY_Dalaran Protector|r, |cRXP_ENEMY_Dalaran Mage|r or |cRXP_ENEMY_Dalaran Conjuror|r. Loot 8 |cRXP_LOOT_Dalaran Pendant|r (Ambermill Investigations)
     .complete -479,1
     .mob Dalaran Protector
     .mob Dalaran Mage
@@ -227,7 +227,7 @@ step
     .maxlevel 22
 step
     .goto Silverpine Forest,59.58,40.99
-    >>Kill |cRXP_ENEMY_Moonrage Bloodhowler|r. Loot |cRXP_LOOT_Worgen Bits|r (Arugal's Folly)
+    >>Kill |cRXP_ENEMY_Moonrage Bloodhowler|r. Loot 6 |cRXP_LOOT_Worgen Bits|r (Arugal's Folly)
     .complete -98298,1
     .mob Moonrage Bloodhowler
     .isOnQuest 98298
@@ -301,7 +301,7 @@ step
     .maxlevel 23
 step
     .goto Silverpine Forest,65.71,24.03
-    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Plague Weaver|r. Loot |cRXP_LOOT_Rot Hide Ichor|r (Rot Hide Ichor)
+    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Plague Weaver|r. Loot 8 |cRXP_LOOT_Rot Hide Ichor|r (Rot Hide Ichor)
     .complete -443,1
     .mob Raging Rot Hide
     .mob Rot Hide Savage
@@ -329,7 +329,7 @@ step
     .isQuestTurnedIn 461
 step
     .goto Silverpine Forest,76.96,24.73
-    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot 6 |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
     .complete -451,2
     .mob Lake Creeper
     .mob Elder Lake Creeper
@@ -345,7 +345,7 @@ step
     .maxlevel 24
 step
     .goto Silverpine Forest,72.00,36.80
-    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
+    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot 6 |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
     *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
     .complete -451,1
     .mob Lake Skulker

@@ -9,8 +9,8 @@
 step
     .goto Alterac Mountains,17.80,65.95
     >>|cRXP_WARN_The quests for Krol'dok Stronghold, and those before them, open between level 37 and 40. This guide picks them all up before you go in, so at level 40 one trip does the most|r
-    *Bring Thick Leather for Key Ingredients
-    *Bring Iron Bar for Key Ingredients
+    *Bring 4 Thick Leather for Key Ingredients
+    *Bring 12 Iron Bar for Key Ingredients
     +Start collecting the quests
 step
     .goto Alterac Mountains,17.80,65.95
@@ -25,8 +25,8 @@ step
     .target Ashe Amberhall
 step
     .goto 2548,46.12,49.44
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
+    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete 94881,1
     .complete 94879,1
     .mob Twilight Neophyte
@@ -52,10 +52,10 @@ step
     .target Sergeant Riftan
 step
     .goto 2548,28.58,44.24
-    >>Kill |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>Kill |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks (No Soldier Left Behind)
-    >>Kill |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
+    >>Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
+    >>Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete 94889,3
     .complete 94889,2
     .complete 94888,1
@@ -103,7 +103,7 @@ step
     #completewith inside1
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Along the way in Krol'dok Stronghold|r
-    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot 8 |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
     >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
     .complete -94983,1
     .complete -96771,1
@@ -135,7 +135,7 @@ step
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Before you leave Krol'dok Stronghold: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
+    >>Kill |cRXP_ENEMY_Twilight Grunt|r, |cRXP_ENEMY_Twilight Warlock|r or |cRXP_ENEMY_Twilight Outrider|r. Loot 8 |cRXP_LOOT_Twilight Bangle|r (Twilight Mementos)
     >>Kill |cRXP_ENEMY_Zalfan Moonshadow|r (Vengeance of the Highborne)
     .complete -94983,1
     .complete -96771,1
@@ -157,8 +157,8 @@ step
     .target Alphonse Dumas
 step
     .goto 2548,64.46,82.03
-    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
-    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 12 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 4 |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
     .complete 94981,2
     .complete 94981,1

@@ -117,8 +117,8 @@ step
     .maxlevel 55
 step
     .goto Alterac Mountains,25.10,57.50
-    >>Kill |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
-    >>Kill |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
+    >>Kill 6 |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
+    >>Kill 8 |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
     *Dalaran Patrols: keep it, you turn it in when you go to Magus Wordeen Voidglare in Hillsbrad Foothills
     .complete -545,1
     .complete -545,2

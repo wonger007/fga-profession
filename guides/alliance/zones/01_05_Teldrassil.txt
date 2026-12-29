@@ -32,15 +32,15 @@ step
     .maxlevel 7
 step
     .goto Teldrassil,56.68,44.25
-    >>Kill |cRXP_ENEMY_Young Thistle Boar|r (The Balance of Nature)
+    >>Kill 4 |cRXP_ENEMY_Young Thistle Boar|r (The Balance of Nature)
     .complete -456,2
     .mob Young Thistle Boar
     .isOnQuest 456
     .maxlevel 6
 step
     .goto Teldrassil,54.87,43.51
-    >>Kill |cRXP_ENEMY_Grellkin|r or |cRXP_ENEMY_Grell|r. Loot |cRXP_LOOT_Fel Moss|r (The Woodland Protector)
-    >>Open |cRXP_PICK_Gnarlpine Totem|r. Loot |cRXP_LOOT_Gnarlpine Totem|r (Nature's Call)
+    >>Kill |cRXP_ENEMY_Grellkin|r or |cRXP_ENEMY_Grell|r. Loot 8 |cRXP_LOOT_Fel Moss|r (The Woodland Protector)
+    >>Open |cRXP_PICK_Gnarlpine Totem|r. Loot 4 |cRXP_LOOT_Gnarlpine Totem|r (Nature's Call)
     .complete -459,1
     .complete -97977,1
     .mob Grellkin
@@ -55,7 +55,7 @@ step
     .target Tarindrella
 step
     .goto Teldrassil,62.02,42.89
-    >>Kill |cRXP_ENEMY_Young Nightsaber|r (The Balance of Nature)
+    >>Kill 7 |cRXP_ENEMY_Young Nightsaber|r (The Balance of Nature)
     .complete -456,1
     .mob Young Nightsaber
     .isOnQuest 456
@@ -74,14 +74,14 @@ step
     .maxlevel 7
 step
     .goto Teldrassil,62.04,36.87
-    >>Kill |cRXP_ENEMY_Mangy Nightsaber|r (The Balance of Nature)
+    >>Kill 7 |cRXP_ENEMY_Mangy Nightsaber|r (The Balance of Nature)
     .complete -457,1
     .mob Mangy Nightsaber
     .isOnQuest 457
     .maxlevel 7
 step
     .goto Teldrassil,58.24,34.84
-    >>Kill |cRXP_ENEMY_Thistle Boar|r (The Balance of Nature)
+    >>Kill 7 |cRXP_ENEMY_Thistle Boar|r (The Balance of Nature)
     .complete -457,2
     .mob Thistle Boar
     .isOnQuest 457
@@ -122,7 +122,7 @@ step
     .maxlevel 10
 step
     .goto Teldrassil,56.89,28.20
-    >>Kill |cRXP_ENEMY_Webwood Spider|r. Loot |cRXP_LOOT_Webwood Venom Sac|r (Webwood Venom)
+    >>Kill |cRXP_ENEMY_Webwood Spider|r. Loot 10 |cRXP_LOOT_Webwood Venom Sac|r (Webwood Venom)
     .complete -916,1
     .mob Webwood Spider
     .isOnQuest 916
@@ -153,7 +153,7 @@ step
     .maxlevel 10
 step
     .goto Teldrassil,54.39,39.74
-    >>Open |cRXP_PICK_Hyacinth Mushroom|r. Loot |cRXP_LOOT_Hyacinth Mushroom|r (Iverron's Antidote)
+    >>Open |cRXP_PICK_Hyacinth Mushroom|r. Loot 7 |cRXP_LOOT_Hyacinth Mushroom|r (Iverron's Antidote)
     .complete -3521,1
     .isOnQuest 3521
     .maxlevel 8
@@ -175,7 +175,7 @@ step
     .maxlevel 10
 step
     .goto Teldrassil,57.73,37.53
-    >>Open |cRXP_PICK_Moonpetal Lily|r. Loot |cRXP_LOOT_Moonpetal Lily|r (Iverron's Antidote)
+    >>Open |cRXP_PICK_Moonpetal Lily|r. Loot 4 |cRXP_LOOT_Moonpetal Lily|r (Iverron's Antidote)
     .complete -3521,2
     .isOnQuest 3521
     .maxlevel 8
@@ -335,7 +335,7 @@ step
     .maxlevel 13
 step
     .goto Teldrassil,67.40,55.41
-    >>Kill |cRXP_ENEMY_Gnarlpine Mystic|r (Ferocitas the Dream Eater)
+    >>Kill 7 |cRXP_ENEMY_Gnarlpine Mystic|r (Ferocitas the Dream Eater)
     .complete -2459,1
     .complete -2459,2
     .mob Gnarlpine Mystic
@@ -361,8 +361,8 @@ step
     .target Denalan
 step
     .goto Teldrassil,61.53,69.35
-    >>Kill |cRXP_ENEMY_Timberling|r. Loot |cRXP_LOOT_Timberling Seed|r (Timberling Seeds)
-    >>Open |cRXP_PICK_Timberling Sprout|r. Loot |cRXP_LOOT_Timberling Sprout|r (Timberling Sprouts)
+    >>Kill |cRXP_ENEMY_Timberling|r. Loot 8 |cRXP_LOOT_Timberling Seed|r (Timberling Seeds)
+    >>Open |cRXP_PICK_Timberling Sprout|r. Loot 12 |cRXP_LOOT_Timberling Sprout|r (Timberling Sprouts)
     .complete -918,1
     .complete -919,1
     .mob Timberling
@@ -388,9 +388,9 @@ step
     .maxlevel 13
 step
     .goto Teldrassil,52.21,59.33
-    >>Kill |cRXP_ENEMY_Strigid Owl|r. Loot |cRXP_LOOT_Strigid Owl Feather|r (Zenn's Bidding)
-    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Nightsaber Fang|r (Zenn's Bidding)
-    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
+    >>Kill |cRXP_ENEMY_Strigid Owl|r. Loot 3 |cRXP_LOOT_Strigid Owl Feather|r (Zenn's Bidding)
+    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot 3 |cRXP_LOOT_Nightsaber Fang|r (Zenn's Bidding)
+    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot 6 |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
     .complete -488,2
     .complete -488,1
     .complete -87288,1
@@ -400,7 +400,7 @@ step
     .maxlevel 10
 step
     .goto Teldrassil,51.64,60.23
-    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
+    >>Kill |cRXP_ENEMY_Nightsaber|r. Loot 6 |cRXP_LOOT_Soft Nightsaber Pelt|r (Soft Saber Pelts)
     .complete -87288,1
     .mob Nightsaber
     .isOnQuest 87288
@@ -432,8 +432,8 @@ step
     .maxlevel 13
 step
     .goto Teldrassil,46.47,53.42
-    >>Kill |cRXP_ENEMY_Gnarlpine Ambusher|r (The Road to Darnassus)
-    >>Kill |cRXP_ENEMY_Gnarlpine Defender|r, |cRXP_ENEMY_Gnarlpine Shaman|r or |cRXP_ENEMY_Gnarlpine Augur|r. Loot |cRXP_LOOT_Gnarlpine Fang|r (Bounty: Gnarlpine Furbolg)
+    >>Kill 6 |cRXP_ENEMY_Gnarlpine Ambusher|r (The Road to Darnassus)
+    >>Kill |cRXP_ENEMY_Gnarlpine Defender|r, |cRXP_ENEMY_Gnarlpine Shaman|r or |cRXP_ENEMY_Gnarlpine Augur|r. Loot 15 |cRXP_LOOT_Gnarlpine Fang|r (Bounty: Gnarlpine Furbolg)
     .complete -487,1
     .complete -490,1
     .mob Gnarlpine Ambusher
@@ -444,7 +444,7 @@ step
     .maxlevel 13
 step
     .goto Teldrassil,49.71,44.59
-    >>Kill |cRXP_ENEMY_Befouled Webwood|r, |cRXP_ENEMY_Webwood Silkspinner|r or |cRXP_ENEMY_Webwood Lurker|r. Loot |cRXP_LOOT_Webwood Spider Silk|r (Zenn's Bidding)
+    >>Kill |cRXP_ENEMY_Befouled Webwood|r, |cRXP_ENEMY_Webwood Silkspinner|r or |cRXP_ENEMY_Webwood Lurker|r. Loot 3 |cRXP_LOOT_Webwood Spider Silk|r (Zenn's Bidding)
     .complete -488,3
     .mob Befouled Webwood
     .mob Webwood Silkspinner
@@ -472,7 +472,7 @@ step
     .maxlevel 12
 step
     .goto Teldrassil,59.04,62.23
-    >>Open |cRXP_PICK_Fel Cone|r. Loot |cRXP_LOOT_Fel Cone|r (Seek Redemption!)
+    >>Open |cRXP_PICK_Fel Cone|r. Loot 3 |cRXP_LOOT_Fel Cone|r (Seek Redemption!)
     .complete -489,1
     .isOnQuest 489
     .maxlevel 12

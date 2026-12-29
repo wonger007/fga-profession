@@ -134,7 +134,7 @@ step
     .isQuestTurnedIn 918
 step
     .goto Teldrassil,34.33,34.08
-    >>Kill |cRXP_ENEMY_Bloodfeather Rogue|r, |cRXP_ENEMY_Bloodfeather Matriarch|r or |cRXP_ENEMY_Bloodfeather Wind Witch|r. Loot |cRXP_LOOT_Bloodfeather Belt|r (The Enchanted Glade)
+    >>Kill |cRXP_ENEMY_Bloodfeather Rogue|r, |cRXP_ENEMY_Bloodfeather Matriarch|r or |cRXP_ENEMY_Bloodfeather Wind Witch|r. Loot 6 |cRXP_LOOT_Bloodfeather Belt|r (The Enchanted Glade)
     .complete -937,1
     .mob Bloodfeather Rogue
     .mob Bloodfeather Matriarch
@@ -193,7 +193,7 @@ step
     .isOnQuest 2399
 step
     .goto Teldrassil,59.92,69.66
-    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
+    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
     .complete -99050,1
     .mob Lasher Sproutling
     .mob Wrathvine
@@ -297,7 +297,7 @@ step
 step
     .goto Teldrassil,51.18,43.14
     >>Kill |cRXP_ENEMY_Xethorr the Wicked|r (elite, bring help). Loot |cRXP_LOOT_Mature Fel Moss|r (Twisted Hatred)
-    >>Kill |cRXP_ENEMY_Befouled Webwood|r (Twisted Hatred)
+    >>Kill 8 |cRXP_ENEMY_Befouled Webwood|r (Twisted Hatred)
     .complete -98403,1
     .complete -98403,2
     .mob Xethorr the Wicked
@@ -433,7 +433,7 @@ step
     .isOnQuest 98403
 step
     .goto Teldrassil,43.19,30.12
-    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot |cRXP_LOOT_Mossy Tumor|r (Tumors)
+    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
     .complete -923,1
     .mob Elder Timberling
     .mob Timberling Mire Beast

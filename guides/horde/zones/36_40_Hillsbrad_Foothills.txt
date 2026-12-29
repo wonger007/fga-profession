@@ -55,7 +55,7 @@ step
     .maxlevel 48
 step
     .goto Alterac Mountains,43.11,46.89
-    >>Kill |cRXP_ENEMY_Crushridge Mauler|r (elite, bring help) (The Crown of Will)
+    >>Kill 14 |cRXP_ENEMY_Crushridge Mauler|r (elite, bring help) (The Crown of Will)
     .complete -518,1
     .mob Crushridge Mauler
     .isOnQuest 518

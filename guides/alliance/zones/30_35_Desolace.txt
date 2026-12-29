@@ -39,8 +39,8 @@ step
     .target Vahlarriel Demonslayer
 step
     .goto Desolace,77.34,20.35
-    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot |cRXP_LOOT_Hatefury Claw|r (Reagents for Reclaimers Inc.)
-    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot |cRXP_LOOT_Hatefury Horn|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot 10 |cRXP_LOOT_Hatefury Claw|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot 10 |cRXP_LOOT_Hatefury Horn|r (Reagents for Reclaimers Inc.)
     .complete -1458,1
     .complete -1458,2
     .mob Hatefury Hellcaller
@@ -186,14 +186,14 @@ step
     .target Smeed Scrabblescrew
 step
     .goto Desolace,52.61,57.46
-    >>Kill |cRXP_ENEMY_Aged Kodo|r. Loot |cRXP_LOOT_Aged Kodo Hide|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Aged Kodo|r. Loot 3 |cRXP_LOOT_Aged Kodo Hide|r (Reagents for Reclaimers Inc.)
     .complete -1459,2
     .mob Aged Kodo
     .isOnQuest 1459
     .maxlevel 43
 step
     .goto Desolace,51.47,59.16
-    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks (Kodo Roundup)
+    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks, 5 times (Kodo Roundup)
     .complete -5561,1
     .use 13892
     .target Aged Kodo
@@ -221,7 +221,7 @@ step
     .target Smeed Scrabblescrew
 step
     .goto Desolace,70.06,45.53
-    >>Kill |cRXP_ENEMY_Kolkar Mauler|r, |cRXP_ENEMY_Kolkar Scout|r or |cRXP_ENEMY_Kolkar Windchaser|r. Loot |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
+    >>Kill |cRXP_ENEMY_Kolkar Mauler|r, |cRXP_ENEMY_Kolkar Scout|r or |cRXP_ENEMY_Kolkar Windchaser|r. Loot 15 |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
     .complete -1387,1
     .mob Kolkar Mauler
     .mob Kolkar Scout
@@ -230,7 +230,7 @@ step
     .maxlevel 38
 step
     .goto Desolace,67.84,25.63
-    >>Kill |cRXP_ENEMY_Scorpashi Snapper|r. Loot |cRXP_LOOT_Scorpashi Venom|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Scorpashi Snapper|r. Loot 7 |cRXP_LOOT_Scorpashi Venom|r (Reagents for Reclaimers Inc.)
     .complete -1459,1
     .mob Scorpashi Snapper
     .isOnQuest 1459

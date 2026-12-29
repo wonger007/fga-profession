@@ -98,14 +98,14 @@ step
     .isQuestTurnedIn 359
 step
     .goto Tirisfal Glades,75.78,61.10
-    >>Open |cRXP_PICK_Tomb Weed|r. Loot |cRXP_LOOT_Tomb Weed|r (Tomb Weed)
+    >>Open |cRXP_PICK_Tomb Weed|r. Loot 5 |cRXP_LOOT_Tomb Weed|r (Tomb Weed)
     .complete -99142,1
     .isOnQuest 99142
     .maxlevel 16
 step
     .goto Tirisfal Glades,76.14,61.08
-    >>Kill |cRXP_ENEMY_Bleeding Horror|r (Rear Guard Patrol)
-    >>Kill |cRXP_ENEMY_Wandering Spirit|r (Rear Guard Patrol)
+    >>Kill 8 |cRXP_ENEMY_Bleeding Horror|r (Rear Guard Patrol)
+    >>Kill 8 |cRXP_ENEMY_Wandering Spirit|r (Rear Guard Patrol)
     .complete -356,1
     .complete -356,2
     .mob Bleeding Horror
@@ -114,7 +114,7 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,66.72,28.12
-    >>Kill |cRXP_ENEMY_Vile Fin Muckdweller|r or |cRXP_ENEMY_Vile Fin Minor Oracle|r. Loot |cRXP_LOOT_Vile Fin Murloc Skin|r (Hides for the Forsaken)
+    >>Kill |cRXP_ENEMY_Vile Fin Muckdweller|r or |cRXP_ENEMY_Vile Fin Minor Oracle|r. Loot 3 |cRXP_LOOT_Vile Fin Murloc Skin|r (Hides for the Forsaken)
     .complete -97558,3
     .mob Vile Fin Muckdweller
     .mob Vile Fin Minor Oracle
@@ -136,8 +136,8 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,46.11,34.26
-    >>Kill |cRXP_ENEMY_Cracked Skull Soldier|r or |cRXP_ENEMY_Rattlecage Soldier|r. Loot |cRXP_LOOT_Notched Rib|r (The Mills Overrun)
-    >>Kill |cRXP_ENEMY_Darkeye Bonecaster|r. Loot |cRXP_LOOT_Blackened Skull|r (The Mills Overrun)
+    >>Kill |cRXP_ENEMY_Cracked Skull Soldier|r or |cRXP_ENEMY_Rattlecage Soldier|r. Loot 5 |cRXP_LOOT_Notched Rib|r (The Mills Overrun)
+    >>Kill |cRXP_ENEMY_Darkeye Bonecaster|r. Loot 3 |cRXP_LOOT_Blackened Skull|r (The Mills Overrun)
     .complete -426,1
     .complete -426,2
     .mob Cracked Skull Soldier
@@ -161,8 +161,8 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,40.75,44.96
-    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot |cRXP_LOOT_Darkhound Blood|r (A New Plague)
-    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot |cRXP_LOOT_Darkhound Hide|r (Hides for the Forsaken)
+    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot 5 |cRXP_LOOT_Darkhound Blood|r (A New Plague)
+    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot 6 |cRXP_LOOT_Darkhound Hide|r (Hides for the Forsaken)
     .complete -367,1
     .complete -97558,2
     .mob Decrepit Darkhound
@@ -171,7 +171,7 @@ step
     .maxlevel 11
 step
     .goto Tirisfal Glades,40.75,44.96
-    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot |cRXP_LOOT_Darkhound Hide|r (Hides for the Forsaken)
+    >>Kill |cRXP_ENEMY_Decrepit Darkhound|r or |cRXP_ENEMY_Cursed Darkhound|r. Loot 6 |cRXP_LOOT_Darkhound Hide|r (Hides for the Forsaken)
     .complete -97558,2
     .mob Decrepit Darkhound
     .mob Cursed Darkhound
@@ -217,8 +217,8 @@ step
     .maxlevel 14
 step
     .goto Tirisfal Glades,46.67,60.16
-    >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot |cRXP_LOOT_Duskbat Pelt|r (The Chill of Death)
-    >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
+    >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 5 |cRXP_LOOT_Duskbat Pelt|r (The Chill of Death)
+    >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 8 |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
     .complete -375,1
     .complete -97558,1
     .mob Vampiric Duskbat
@@ -227,7 +227,7 @@ step
     .maxlevel 13
 step
     .goto Tirisfal Glades,46.67,60.16
-    >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
+    >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 8 |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
     .complete -97558,1
     .mob Vampiric Duskbat
     .mob Greater Duskbat
@@ -236,7 +236,7 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,16.25,55.86
-    >>Kill |cRXP_ENEMY_Vile Fin Seer|r or |cRXP_ENEMY_Vile Fin Attacker|r. Loot |cRXP_LOOT_Vile Fin Scale|r (A New Plague)
+    >>Kill |cRXP_ENEMY_Vile Fin Seer|r or |cRXP_ENEMY_Vile Fin Attacker|r. Loot 5 |cRXP_LOOT_Vile Fin Scale|r (A New Plague)
     .complete -368,1
     .mob Vile Fin Seer
     .mob Vile Fin Attacker
@@ -244,7 +244,7 @@ step
     .maxlevel 14
 step
     .goto Tirisfal Glades,9.60,63.00
-    >>Open |cRXP_PICK_Bottle|r. Loot |cRXP_LOOT_Bottle of Whispering Elixir|r (That Shadowvale Green Elixir)
+    >>Open |cRXP_PICK_Bottle|r. Loot 8 |cRXP_LOOT_Bottle of Whispering Elixir|r (That Shadowvale Green Elixir)
     .complete -95314,1
     .isOnQuest 95314
     .maxlevel 15
@@ -257,7 +257,7 @@ step
     .maxlevel 13
 step
     .goto Tirisfal Glades,48.85,66.77
-    >>Kill |cRXP_ENEMY_Scarlet Missionary|r (At War With The Scarlet Crusade)
+    >>Kill 3 |cRXP_ENEMY_Scarlet Missionary|r (At War With The Scarlet Crusade)
     .complete -370,3
     .mob Scarlet Missionary
     .isOnQuest 370
@@ -265,7 +265,7 @@ step
 step
     .goto Tirisfal Glades,51.14,67.80
     >>Kill |cRXP_ENEMY_Captain Perrine|r (At War With The Scarlet Crusade)
-    >>Kill |cRXP_ENEMY_Scarlet Zealot|r (At War With The Scarlet Crusade)
+    >>Kill 3 |cRXP_ENEMY_Scarlet Zealot|r (At War With The Scarlet Crusade)
     .complete -370,1
     .complete -370,2
     .mob Captain Perrine
@@ -322,7 +322,7 @@ step
     .target Gretchen Dedmar
 step
     .goto Tirisfal Glades,86.74,53.20
-    >>Kill |cRXP_ENEMY_Vicious Night Web Spider|r. Loot |cRXP_LOOT_Vicious Night Web Spider Venom|r (A New Plague)
+    >>Kill |cRXP_ENEMY_Vicious Night Web Spider|r. Loot 4 |cRXP_LOOT_Vicious Night Web Spider Venom|r (A New Plague)
     .complete -369,1
     .mob Vicious Night Web Spider
     .isOnQuest 369
@@ -330,7 +330,7 @@ step
 step
     .goto Tirisfal Glades,78.82,56.13
     >>Kill |cRXP_ENEMY_Captain Vachon|r (At War With The Scarlet Crusade)
-    >>Kill |cRXP_ENEMY_Scarlet Friar|r (At War With The Scarlet Crusade)
+    >>Kill 5 |cRXP_ENEMY_Scarlet Friar|r (At War With The Scarlet Crusade)
     .complete -371,1
     .complete -371,2
     .mob Captain Vachon
@@ -430,9 +430,9 @@ step
     .maxlevel 17
 step
     .goto Tirisfal Glades,67.59,64.01
-    >>Kill |cRXP_ENEMY_Dark Neophyte|r (The Cult of the Damned)
-    >>Kill |cRXP_ENEMY_Dark Enforcer|r (The Cult of the Damned)
-    >>Open |cRXP_PICK_Naxxramas Crystal Fragment|r. Loot |cRXP_LOOT_Necrotic Crystal Fragment|r (Remnants of War)
+    >>Kill 8 |cRXP_ENEMY_Dark Neophyte|r (The Cult of the Damned)
+    >>Kill 8 |cRXP_ENEMY_Dark Enforcer|r (The Cult of the Damned)
+    >>Open |cRXP_PICK_Naxxramas Crystal Fragment|r. Loot 12 |cRXP_LOOT_Necrotic Crystal Fragment|r (Remnants of War)
     .complete -96897,1
     .complete -96897,2
     .complete -96898,1
@@ -496,7 +496,7 @@ step
 step
     .goto Tirisfal Glades,79.52,25.15
     >>Kill |cRXP_ENEMY_Captain Melrache|r (At War With The Scarlet Crusade)
-    >>Kill |cRXP_ENEMY_Scarlet Bodyguard|r (At War With The Scarlet Crusade)
+    >>Kill 2 |cRXP_ENEMY_Scarlet Bodyguard|r (At War With The Scarlet Crusade)
     .complete -372,1
     .complete -372,2
     .mob Captain Melrache
@@ -506,8 +506,8 @@ step
 step
     .goto Tirisfal Glades,52.81,26.35
     >>Kill |cRXP_ENEMY_Captain Dargol|r. Loot |cRXP_LOOT_Dargol's Skull|r (The Family Crypt)
-    >>Kill |cRXP_ENEMY_Wailing Ancestor|r (The Family Crypt)
-    >>Kill |cRXP_ENEMY_Rotting Ancestor|r (The Family Crypt)
+    >>Kill 8 |cRXP_ENEMY_Wailing Ancestor|r (The Family Crypt)
+    >>Kill 8 |cRXP_ENEMY_Rotting Ancestor|r (The Family Crypt)
     .complete -408,1
     .complete -408,2
     .complete -408,3
@@ -569,7 +569,7 @@ step
     .maxlevel 18
 step
     .goto Tirisfal Glades,9.38,61.99
-    >>Kill |cRXP_ENEMY_Shadowvale Mystic|r or |cRXP_ENEMY_Shadowvale Lurcher|r. Loot |cRXP_LOOT_Faintly Glowing Bone|r (As Above, So Below)
+    >>Kill |cRXP_ENEMY_Shadowvale Mystic|r or |cRXP_ENEMY_Shadowvale Lurcher|r. Loot 6 |cRXP_LOOT_Faintly Glowing Bone|r (As Above, So Below)
     .complete -99152,1
     .mob Shadowvale Mystic
     .mob Shadowvale Lurcher

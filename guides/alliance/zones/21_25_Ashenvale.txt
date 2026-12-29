@@ -27,7 +27,7 @@ step
     .maxlevel 32
 step
     .goto Ashenvale,13.55,12.06
-    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
+    >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot 8 |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
     *Researching the Corruption: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
     .complete -1275,1
     .mob Fallenroot Satyr
@@ -98,7 +98,7 @@ step
     .isOnQuest 1026
 step
     .goto Ashenvale,50.24,60.07
-    >>Kill |cRXP_ENEMY_Foulweald Ursa|r (An Aggressive Defense)
+    >>Kill 2 |cRXP_ENEMY_Foulweald Ursa|r (An Aggressive Defense)
     >>Kill |cRXP_ENEMY_Foulweald Den Watcher|r (An Aggressive Defense)
     .complete -1025,2
     .complete -1025,1
@@ -111,6 +111,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
     .accept 1016 >>Accept Elemental Bracers
     .target Sentinel Velene Starstrike
+    *Elemental Bracers: you also need 5 Intact Elemental Bracers
     .maxlevel 31
 step
     .goto Ashenvale,49.80,67.21
@@ -134,8 +135,8 @@ step
     .maxlevel 32
 step
     .goto Ashenvale,53.98,64.19
-    >>Kill |cRXP_ENEMY_Foulweald Totemic|r (An Aggressive Defense)
-    >>Kill |cRXP_ENEMY_Foulweald Warrior|r (An Aggressive Defense)
+    >>Kill 10 |cRXP_ENEMY_Foulweald Totemic|r (An Aggressive Defense)
+    >>Kill 12 |cRXP_ENEMY_Foulweald Warrior|r (An Aggressive Defense)
     .complete -1025,3
     .complete -1025,4
     .mob Foulweald Totemic

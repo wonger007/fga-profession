@@ -29,7 +29,7 @@ step
     .maxlevel 20
 step
     .goto Westfall,57.44,17.34
-    >>Open |cRXP_PICK_Sack of Oats|r. Loot |cRXP_LOOT_Handful of Oats|r (Poor Old Blanchy)
+    >>Open |cRXP_PICK_Sack of Oats|r. Loot 8 |cRXP_LOOT_Handful of Oats|r (Poor Old Blanchy)
     .complete -151,1
     .isOnQuest 151
     .maxlevel 20
@@ -82,8 +82,8 @@ step
     .maxlevel 20
 step
     .goto Westfall,44.04,69.24
-    >>Kill |cRXP_ENEMY_Defias Looter|r (The People's Militia)
-    >>Kill |cRXP_ENEMY_Defias Pillager|r (The People's Militia)
+    >>Kill 15 |cRXP_ENEMY_Defias Looter|r (The People's Militia)
+    >>Kill 15 |cRXP_ENEMY_Defias Pillager|r (The People's Militia)
     .complete -13,2
     .complete -13,1
     .mob Defias Looter
@@ -92,7 +92,7 @@ step
     .maxlevel 20
 step
     .goto Westfall,43.39,68.83
-    >>Kill |cRXP_ENEMY_Defias Pillager|r, |cRXP_ENEMY_Defias Looter|r or |cRXP_ENEMY_Defias Pathstalker|r. Loot |cRXP_LOOT_Red Leather Bandana|r (Red Leather Bandanas)
+    >>Kill |cRXP_ENEMY_Defias Pillager|r, |cRXP_ENEMY_Defias Looter|r or |cRXP_ENEMY_Defias Pathstalker|r. Loot 15 |cRXP_LOOT_Red Leather Bandana|r (Red Leather Bandanas)
     .complete -153,1
     .mob Defias Pillager
     .mob Defias Looter
@@ -126,7 +126,7 @@ step
     .isQuestTurnedIn 136
 step
     .goto Westfall,30.18,49.86
-    >>Kill |cRXP_ENEMY_Riverpaw Mongrel|r, |cRXP_ENEMY_Riverpaw Herbalist|r or |cRXP_ENEMY_Riverpaw Miner|r. Loot |cRXP_LOOT_Gnoll Paw|r (Patrolling Westfall)
+    >>Kill |cRXP_ENEMY_Riverpaw Mongrel|r, |cRXP_ENEMY_Riverpaw Herbalist|r or |cRXP_ENEMY_Riverpaw Miner|r. Loot 8 |cRXP_LOOT_Gnoll Paw|r (Patrolling Westfall)
     .complete -102,1
     .mob Riverpaw Mongrel
     .mob Riverpaw Herbalist
@@ -135,7 +135,7 @@ step
     .maxlevel 20
 step
     .goto Westfall,30.18,49.86
-    >>Kill |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
+    >>Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
     .complete -92745,2
     .mob Riverpaw Miner
     .isOnQuest 92745
@@ -149,8 +149,8 @@ step
     .maxlevel 21
 step
     .goto Westfall,39.14,52.09
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Harvester Gyrostabilizer|r (Harvesting the Harvesters)
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r (The Killing Fields)
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r or |cRXP_ENEMY_Harvest Golem|r. Loot 5 |cRXP_LOOT_Harvester Gyrostabilizer|r (Harvesting the Harvesters)
+    >>Kill 20 |cRXP_ENEMY_Harvest Watcher|r (The Killing Fields)
     .complete -92909,2
     .complete -9,1
     .mob Harvest Watcher
@@ -181,7 +181,7 @@ step
     .turnin -140 >>Turn in Captain Sander's Hidden Treasure
 step
     .goto Westfall,45.32,20.46
-    >>Kill |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
+    >>Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
     .complete -92745,1
     .mob Kobold Digger
     .isOnQuest 92745
@@ -193,8 +193,8 @@ step
     .target Farmer Saldean
 step
     .goto Westfall,54.01,30.98
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Golem Isospring|r (Harvesting the Harvesters)
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot 14 |cRXP_LOOT_Golem Isospring|r (Harvesting the Harvesters)
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot 5 |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
     .complete -92909,1
     .complete -103,1
     .mob Harvest Watcher
@@ -204,7 +204,7 @@ step
     .maxlevel 21
 step
     .goto Westfall,54.01,30.98
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot 5 |cRXP_LOOT_Flask of Oil|r (Keeper of the Flame)
     .complete -103,1
     .mob Harvest Watcher
     .mob Rusty Harvest Golem
@@ -249,7 +249,7 @@ step
     .maxlevel 21
 step
     .goto Westfall,43.42,68.19
-    >>Open |cRXP_PICK_Suspicious Crate|r. Loot |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
+    >>Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
     .complete -92747,1
     .isOnQuest 92747
     .maxlevel 21
@@ -377,7 +377,7 @@ step
     .maxlevel 23
 step
     .goto Westfall,42.19,76.83
-    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
+    >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot 10 |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
     .complete -214,1
     .mob Defias Digger
     .mob Defias Worker
@@ -386,14 +386,14 @@ step
     .maxlevel 23
 step
     .goto Westfall,41.01,79.47
-    >>Kill |cRXP_ENEMY_Defias Highwayman|r (The People's Militia)
+    >>Kill 15 |cRXP_ENEMY_Defias Highwayman|r (The People's Militia)
     .complete -14,1
     .mob Defias Highwayman
     .isOnQuest 14
     .maxlevel 23
 step
     .goto Westfall,41.55,82.54
-    >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
+    >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot 4 |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
     *Collecting Memories: keep it, you turn it in when you go to Wilder Thistlenettle in Stormwind City
     .complete -168,1
     .mob Skeletal Miner
@@ -424,8 +424,8 @@ step
     .isOnQuest 92819
 step
     .goto Westfall,37.23,75.33
-    >>Kill |cRXP_ENEMY_Defias Knuckleduster|r (The People's Militia)
-    >>Kill |cRXP_ENEMY_Defias Pathstalker|r (The People's Militia)
+    >>Kill 5 |cRXP_ENEMY_Defias Knuckleduster|r (The People's Militia)
+    >>Kill 5 |cRXP_ENEMY_Defias Pathstalker|r (The People's Militia)
     .complete -14,3
     .complete -14,2
     .mob Defias Knuckleduster

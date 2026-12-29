@@ -39,7 +39,7 @@ step
     .target Qujo
 step
     .goto The Hinterlands,80.68,61.84
-    >>Kill |cRXP_ENEMY_Saltwater Snapjaw|r (Snapjaws, Mon!)
+    >>Kill 15 |cRXP_ENEMY_Saltwater Snapjaw|r (Snapjaws, Mon!)
     .complete 7815,1
     .mob Saltwater Snapjaw
 step
@@ -68,7 +68,7 @@ step
     .target Lard
 step
     .goto The Hinterlands,65.89,80.40
-    >>Kill |cRXP_ENEMY_Vilebranch Blood Drinker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
+    >>Kill 20 |cRXP_ENEMY_Vilebranch Blood Drinker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7862,3
     .mob Vilebranch Blood Drinker
 step
@@ -84,7 +84,7 @@ step
     .mob Vile Priestess Hexx
 step
     .goto The Hinterlands,57.66,81.51
-    >>Kill |cRXP_ENEMY_Vilebranch Aman'zasi Guard|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
+    >>Kill 20 |cRXP_ENEMY_Vilebranch Aman'zasi Guard|r (elite, bring help) (WANTED: Vile Priestess Hexx and Her Minions)
     .complete 7861,2
     .mob Vilebranch Aman'zasi Guard
 step
@@ -129,7 +129,7 @@ step
     .complete 7849,1
 step
     .goto The Hinterlands,60.55,67.59
-    >>Kill |cRXP_ENEMY_Vilebranch Soul Eater|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
+    >>Kill 20 |cRXP_ENEMY_Vilebranch Soul Eater|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7862,4
     .mob Vilebranch Soul Eater
 step
@@ -141,14 +141,14 @@ step
 step
     .goto The Hinterlands,62.11,75.35
     >>Open |cRXP_PICK_Pile of Bones|r. Loot |cRXP_LOOT_Huntsman Malkhor's Bones|r (Separation Anxiety)
-    >>Kill |cRXP_ENEMY_Vilebranch Shadow Hunter|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
+    >>Kill 20 |cRXP_ENEMY_Vilebranch Shadow Hunter|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7849,2
     .complete 7862,2
     .mob Vilebranch Shadow Hunter
 step
     .goto The Hinterlands,65.34,73.36
-    >>Open |cRXP_PICK_Vessel of Tainted Blood|r. Loot |cRXP_LOOT_Vessel of Tainted Blood|r (Dark Vessels)
-    >>Kill |cRXP_ENEMY_Vilebranch Berserker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
+    >>Open |cRXP_PICK_Vessel of Tainted Blood|r. Loot 10 |cRXP_LOOT_Vessel of Tainted Blood|r (Dark Vessels)
+    >>Kill 20 |cRXP_ENEMY_Vilebranch Berserker|r (elite, bring help) (Job Opening: Guard Captain of Revantusk Village)
     .complete 7850,1
     .complete 7862,1
     .mob Vilebranch Berserker

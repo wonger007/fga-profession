@@ -96,7 +96,7 @@ step << Mage
     .mob Zukk'ash Wasp
 step
     .goto Feralas,58.19,57.76
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks (Screecher Spirits)
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
     .complete 3520,1
     .use 10699
     .target Screecher Spirit
@@ -136,8 +136,8 @@ step
     #completewith inside1
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Along the way in Zul'Farrak|r
-    >>Kill |cRXP_ENEMY_Scarab|r. Loot |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
-    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot |cRXP_LOOT_Troll Temper|r (Troll Temper)
+    >>Kill |cRXP_ENEMY_Scarab|r. Loot 5 |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
+    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot 20 |cRXP_LOOT_Troll Temper|r (Troll Temper)
     .complete -2865,1
     .complete -3042,1
     .mob Scarab
@@ -199,8 +199,8 @@ step
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Scarab|r. Loot |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
-    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot |cRXP_LOOT_Troll Temper|r (Troll Temper)
+    >>Kill |cRXP_ENEMY_Scarab|r. Loot 5 |cRXP_LOOT_Uncracked Scarab Shell|r (Scarab Shells)
+    >>Kill |cRXP_ENEMY_Sandfury Shadowcaster|r, |cRXP_ENEMY_Sandfury Blood Drinker|r or |cRXP_ENEMY_Sandfury Witch Doctor|r. Loot 20 |cRXP_LOOT_Troll Temper|r (Troll Temper)
     .complete -2865,1
     .complete -3042,1
     .mob Scarab

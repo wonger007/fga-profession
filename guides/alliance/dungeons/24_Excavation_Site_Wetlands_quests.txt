@@ -23,12 +23,12 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,62.55,69.85
-    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
+    >>Kill 15 |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
     .complete 276,1
     .mob Mosshide Gnoll
 step
     .goto Wetlands,63.79,63.21
-    >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
+    >>Kill 10 |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
     .complete 276,2
     .mob Mosshide Mongrel
 step
@@ -39,14 +39,14 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,43.06,32.88
-    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
+    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot 9 |cRXP_LOOT_Crude Flint|r (Fire Taboo)
     .complete 277,1
     .mob Mosshide Fenrunner
     .mob Mosshide Trapper
     .mob Mosshide Brute
 step
     .goto Wetlands,52.20,36.23
-    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
+    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot 6 |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
     .complete 484,1
     .mob Young Wetlands Crocolisk
 step
@@ -57,7 +57,7 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,54.98,37.16
-    >>Kill |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
+    >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
     .complete 275,1
     .mob Fen Creeper
 step
@@ -92,7 +92,7 @@ step
     #completewith inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r
-    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot 4 |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
     .complete -98815,1
     .mob Shadetooth
     .mob Thicket Lurker
@@ -137,7 +137,7 @@ step
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Before you leave Excavation Site: Wetlands: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
+    >>Kill |cRXP_ENEMY_Shadetooth|r, |cRXP_ENEMY_Thicket Lurker|r or |cRXP_ENEMY_Thicket Hunter|r. Loot 4 |cRXP_LOOT_Thicket Raptor Hide|r (Highland Hides)
     .complete -98815,1
     .mob Shadetooth
     .mob Thicket Lurker

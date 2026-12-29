@@ -61,14 +61,14 @@ step
     .isOnQuest 3909
 step
     .goto Feralas,44.01,23.00
-    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot |cRXP_LOOT_Treant Muisek|r. You need |cRXP_LOOT_Treant Muisek Vessel|r for this, which the quest gives you (Treant Muisek)
+    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot 3 |cRXP_LOOT_Treant Muisek|r. You need |cRXP_LOOT_Treant Muisek Vessel|r for this, which the quest gives you (Treant Muisek)
     .complete 3126,1
     .use 9606
     .mob Wandering Forest Walker
     .isOnQuest 3126
 step
     .goto Feralas,44.01,23.00
-    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot |cRXP_LOOT_Splintered Log|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Wandering Forest Walker|r. Loot 2 |cRXP_LOOT_Splintered Log|r (Natural Materials)
     .complete 3128,1
     .mob Wandering Forest Walker
     .isOnQuest 3128
@@ -86,7 +86,7 @@ step
     .isQuestTurnedIn 3126
 step
     .goto Feralas,55.29,64.79
-    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Resilient Sinew|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot 20 |cRXP_LOOT_Resilient Sinew|r (Natural Materials)
     .complete 3128,3
     .mob Frayfeather Stagwing
     .mob Frayfeather Hippogryph
@@ -101,7 +101,7 @@ step
     .isOnQuest 97378
 step
     .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Mountain Giant Muisek|r. You need |cRXP_LOOT_Mountain Giant Muisek Vessel|r for this, which the quest gives you (Mountain Giant Muisek)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot 7 |cRXP_LOOT_Mountain Giant Muisek|r. You need |cRXP_LOOT_Mountain Giant Muisek Vessel|r for this, which the quest gives you (Mountain Giant Muisek)
     .complete 3127,1
     .use 9621
     .mob Land Walker
@@ -110,8 +110,8 @@ step
     .isOnQuest 3127
 step
     .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot 6 |cRXP_LOOT_Encrusted Minerals|r (Natural Materials)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot 40 |cRXP_LOOT_Metallic Fragments|r (Natural Materials)
     .complete 3128,2
     .complete 3128,4
     .mob Land Walker
@@ -120,20 +120,20 @@ step
     .isOnQuest 3128
 step
     .goto Feralas,37.44,15.62
-    >>Kill |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
+    >>Kill 4 |cRXP_ENEMY_Northspring Roguefeather|r (Vengeance on the Northspring)
     .complete 3063,2
     .mob Northspring Roguefeather
 step
     .goto Feralas,38.86,14.63
-    >>Kill |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
-    >>Kill |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
+    >>Kill 4 |cRXP_ENEMY_Northspring Slayer|r (Vengeance on the Northspring)
+    >>Kill 4 |cRXP_ENEMY_Northspring Windcaller|r (Vengeance on the Northspring)
     .complete 3063,3
     .complete 3063,4
     .mob Northspring Slayer
     .mob Northspring Windcaller
 step
     .goto Feralas,40.18,13.38
-    >>Kill |cRXP_ENEMY_Northspring Harpy|r (Vengeance on the Northspring)
+    >>Kill 4 |cRXP_ENEMY_Northspring Harpy|r (Vengeance on the Northspring)
     .complete 3063,1
     .mob Northspring Harpy
 step
@@ -143,12 +143,12 @@ step
     .mob Edana Hatetalon
 step
     .goto Felwood,53.81,27.74
-    >>Kill |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
+    >>Kill 12 |cRXP_ENEMY_Felpaw Ravager|r (The Strength of Corruption)
     .complete 4120,2
     .mob Felpaw Ravager
 step
     .goto Felwood,55.10,24.09
-    >>Kill |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
+    >>Kill 12 |cRXP_ENEMY_Angerclaw Grizzly|r (The Strength of Corruption)
     .complete 4120,1
     .mob Angerclaw Grizzly
 step

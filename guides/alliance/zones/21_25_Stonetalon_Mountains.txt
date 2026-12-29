@@ -68,35 +68,35 @@ step
     .maxlevel 34
 step
     .goto Stonetalon Mountains,30.80,61.32
-    >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
+    >>Kill 6 |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
     .complete -1057,2
     .mob Bloodfury Ambusher
     .isOnQuest 1057
     .maxlevel 34
 step
     .goto Stonetalon Mountains,32.84,64.18
-    >>Kill |cRXP_ENEMY_Bloodfury Harpy|r (Reclaiming the Charred Vale)
+    >>Kill 6 |cRXP_ENEMY_Bloodfury Harpy|r (Reclaiming the Charred Vale)
     .complete -1057,1
     .mob Bloodfury Harpy
     .isOnQuest 1057
     .maxlevel 34
 step
     .goto Stonetalon Mountains,35.33,67.64
-    >>Kill |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
+    >>Kill 6 |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
     .complete -1057,4
     .mob Bloodfury Roguefeather
     .isOnQuest 1057
     .maxlevel 34
 step
     .goto Stonetalon Mountains,32.64,73.51
-    >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
+    >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot 8 |cRXP_LOOT_Smoldering Embers|r (Enraged Spirits)
     .complete -1083,1
     .mob Burning Destroyer
     .isOnQuest 1083
     .maxlevel 33
 step
     .goto Stonetalon Mountains,34.64,72.55
-    >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
+    >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot 8 |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
     *Retrieval for Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
     .complete -1078,1
     .mob Scorched Basilisk
@@ -104,7 +104,7 @@ step
     .maxlevel 33
 step
     .goto Stonetalon Mountains,36.98,69.00
-    >>Kill |cRXP_ENEMY_Bloodfury Slayer|r (Reclaiming the Charred Vale)
+    >>Kill 6 |cRXP_ENEMY_Bloodfury Slayer|r (Reclaiming the Charred Vale)
     .complete -1057,3
     .mob Bloodfury Slayer
     .isOnQuest 1057
@@ -123,7 +123,7 @@ step
     .isOnQuest 1096
 step
     .goto Stonetalon Mountains,53.03,39.69
-    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot |cRXP_LOOT_Stonetalon Supply Bundle|r (Stonetalon Supply Run)
+    >>Kill |cRXP_ENEMY_Pridewing Skyhunter|r, |cRXP_ENEMY_Pridewing Wyvern|r or |cRXP_ENEMY_Pridewing Consort|r. Loot 6 |cRXP_LOOT_Stonetalon Supply Bundle|r (Stonetalon Supply Run)
     .complete -86574,1
     .mob Pridewing Skyhunter
     .mob Pridewing Wyvern

@@ -123,7 +123,7 @@ step
     .turnin 5060 >>Turn in Locked Away
 step
     .goto Western Plaguelands,46.52,44.91
-    >>Kill |cRXP_ENEMY_Diseased Wolf|r (The Wildlife Suffers Too)
+    >>Kill 8 |cRXP_ENEMY_Diseased Wolf|r (The Wildlife Suffers Too)
     .complete 4984,1
     .mob Diseased Wolf
 step
@@ -220,7 +220,7 @@ step
     .target Chromie
 step
     .goto Western Plaguelands,44.60,68.54
-    >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
+    >>Kill |cRXP_ENEMY_Skeletal Acolyte|r, |cRXP_ENEMY_Skeletal Executioner|r or |cRXP_ENEMY_Skeletal Warlord|r (elite, bring help). Loot 15 |cRXP_LOOT_Skeletal Fragments|r (Skeletal Fragments)
     *Skeletal Fragments: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
     .complete 964,1
     .mob Skeletal Acolyte
@@ -229,7 +229,7 @@ step
     .isOnQuest 964
 step
     .goto Western Plaguelands,48.26,65.77
-    >>Kill |cRXP_ENEMY_Temporal Parasite|r. You need |cRXP_LOOT_Temporal Displacer|r for this, which the quest gives you (A Matter of Time)
+    >>Kill 15 |cRXP_ENEMY_Temporal Parasite|r. You need |cRXP_LOOT_Temporal Displacer|r for this, which the quest gives you (A Matter of Time)
     .complete 4971,1
     .use 12627
     .mob Temporal Parasite
@@ -263,7 +263,7 @@ step
     *River Ends: keep it, you turn it in when you go to Argent Wayfinder in Eastern Plaguelands
 step
     .goto Western Plaguelands,63.73,49.75
-    >>Kill |cRXP_ENEMY_Diseased Grizzly|r (The Wildlife Suffers Too)
+    >>Kill 8 |cRXP_ENEMY_Diseased Grizzly|r (The Wildlife Suffers Too)
     .complete 4985,1
     .mob Diseased Grizzly
 step
@@ -330,7 +330,7 @@ step
     .isOnQuest 5154
 step
     .goto Western Plaguelands,42.69,69.60
-    >>Open |cRXP_PICK_Small Lockbox|r. Loot |cRXP_LOOT_Andorhal Watch|r (Counting Out Time)
+    >>Open |cRXP_PICK_Small Lockbox|r. Loot 5 |cRXP_LOOT_Andorhal Watch|r (Counting Out Time)
     .complete 4972,1
 step
     .goto Western Plaguelands,39.46,66.76
@@ -372,20 +372,20 @@ step
     .target Kirsta Deepshadow
 step
     .goto Western Plaguelands,52.77,37.56
-    >>Kill |cRXP_ENEMY_Scarlet Mage|r (Unfinished Business)
+    >>Kill 2 |cRXP_ENEMY_Scarlet Mage|r (Unfinished Business)
     .complete 6004,3
     .mob Scarlet Mage
 step
     .goto Western Plaguelands,51.89,44.61
-    >>Kill |cRXP_ENEMY_Scarlet Medic|r (Unfinished Business)
-    >>Kill |cRXP_ENEMY_Scarlet Hunter|r (Unfinished Business)
+    >>Kill 2 |cRXP_ENEMY_Scarlet Medic|r (Unfinished Business)
+    >>Kill 2 |cRXP_ENEMY_Scarlet Hunter|r (Unfinished Business)
     .complete 6004,1
     .complete 6004,2
     .mob Scarlet Medic
     .mob Scarlet Hunter
 step
     .goto Western Plaguelands,50.76,40.47
-    >>Kill |cRXP_ENEMY_Scarlet Knight|r (Unfinished Business)
+    >>Kill 2 |cRXP_ENEMY_Scarlet Knight|r (Unfinished Business)
     .complete 6004,4
     .mob Scarlet Knight
 step

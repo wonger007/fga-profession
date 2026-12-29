@@ -34,7 +34,7 @@ step
     .maxlevel 28
 step
     .goto Ashenvale,11.18,29.25
-    >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot |cRXP_LOOT_Wrathtail Head|r (Naga at the Zoram Strand)
+    >>Kill |cRXP_ENEMY_Wrathtail Razortail|r, |cRXP_ENEMY_Wrathtail Sea Witch|r or |cRXP_ENEMY_Wrathtail Sorceress|r. Loot 20 |cRXP_LOOT_Wrathtail Head|r (Naga at the Zoram Strand)
     .complete -6442,1
     .mob Wrathtail Razortail
     .mob Wrathtail Sea Witch
@@ -52,7 +52,7 @@ step
     .maxlevel 28
 step
     .goto Ashenvale,13.45,12.56
-    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot 20 |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
     .complete -6563,1
     .isOnQuest 6563
     .maxlevel 28
@@ -97,8 +97,8 @@ step
     .maxlevel 30
 step
     .goto Ashenvale,38.61,67.57
-    >>Kill |cRXP_ENEMY_Shadowhorn Stag|r (Never Coming Back)
-    >>Kill |cRXP_ENEMY_Ashenvale Bear|r (Never Coming Back)
+    >>Kill 6 |cRXP_ENEMY_Shadowhorn Stag|r (Never Coming Back)
+    >>Kill 6 |cRXP_ENEMY_Ashenvale Bear|r (Never Coming Back)
     .complete -98251,1
     .complete -98251,2
     .mob Shadowhorn Stag

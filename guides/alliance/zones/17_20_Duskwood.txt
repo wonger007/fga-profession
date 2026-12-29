@@ -44,7 +44,7 @@ step
     .target Jitters
 step
     .goto Duskwood,10.76,46.63
-    >>Kill |cRXP_ENEMY_Pygmy Venom Web Spider|r (Eight-Legged Menaces)
+    >>Kill 15 |cRXP_ENEMY_Pygmy Venom Web Spider|r (Eight-Legged Menaces)
     .complete -245,1
     .mob Pygmy Venom Web Spider
     .isOnQuest 245
@@ -62,7 +62,7 @@ step
     .maxlevel 27
 step
     .goto Duskwood,16.14,29.69
-    >>Kill |cRXP_ENEMY_Rabid Dire Wolf|r (Wolves at Our Heels)
+    >>Kill 8 |cRXP_ENEMY_Rabid Dire Wolf|r (Wolves at Our Heels)
     .complete -226,2
     .mob Rabid Dire Wolf
     .isOnQuest 226
@@ -81,7 +81,7 @@ step
     .maxlevel 26
 step
     .goto Duskwood,31.55,24.37
-    >>Kill |cRXP_ENEMY_Starving Dire Wolf|r (Wolves at Our Heels)
+    >>Kill 12 |cRXP_ENEMY_Starving Dire Wolf|r (Wolves at Our Heels)
     .complete -226,1
     .mob Starving Dire Wolf
     .isOnQuest 226
@@ -99,7 +99,7 @@ step
     .maxlevel 26
 step
     .goto Duskwood,66.70,20.77
-    >>Kill |cRXP_ENEMY_Green Recluse|r, |cRXP_ENEMY_Venom Web Spider|r or |cRXP_ENEMY_Pygmy Venom Web Spider|r. Loot |cRXP_LOOT_Gooey Spider Leg|r (Dusky Crab Cakes)
+    >>Kill |cRXP_ENEMY_Green Recluse|r, |cRXP_ENEMY_Venom Web Spider|r or |cRXP_ENEMY_Pygmy Venom Web Spider|r. Loot 6 |cRXP_LOOT_Gooey Spider Leg|r (Dusky Crab Cakes)
     .complete -93,1
     .mob Green Recluse
     .mob Venom Web Spider

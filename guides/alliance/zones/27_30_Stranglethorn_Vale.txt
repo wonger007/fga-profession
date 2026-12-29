@@ -63,21 +63,21 @@ step
     .maxlevel 38
 step
     .goto Stranglethorn Vale,37.60,13.20
-    >>Kill |cRXP_ENEMY_Young Stranglethorn Tiger|r (Tiger Mastery)
+    >>Kill 10 |cRXP_ENEMY_Young Stranglethorn Tiger|r (Tiger Mastery)
     .complete -185,1
     .mob Young Stranglethorn Tiger
     .isOnQuest 185
     .maxlevel 38
 step
     .goto Stranglethorn Vale,41.78,12.75
-    >>Kill |cRXP_ENEMY_Young Panther|r (Panther Mastery)
+    >>Kill 10 |cRXP_ENEMY_Young Panther|r (Panther Mastery)
     .complete -190,1
     .mob Young Panther
     .isOnQuest 190
     .maxlevel 38
 step
     .goto Stranglethorn Vale,40.39,12.26
-    >>Kill |cRXP_ENEMY_River Crocolisk|r. Loot |cRXP_LOOT_Large River Crocolisk Skin|r (Supply and Demand)
+    >>Kill |cRXP_ENEMY_River Crocolisk|r. Loot 2 |cRXP_LOOT_Large River Crocolisk Skin|r (Supply and Demand)
     .complete -575,1
     .mob River Crocolisk
     .isOnQuest 575
@@ -133,7 +133,7 @@ step
     .maxlevel 41
 step
     .goto Stranglethorn Vale,28.60,11.80
-    >>Kill |cRXP_ENEMY_Panther|r (Panther Mastery)
+    >>Kill 10 |cRXP_ENEMY_Panther|r (Panther Mastery)
     .complete -191,1
     .mob Panther
     .isOnQuest 191
@@ -153,14 +153,14 @@ step
     .target Private Thorsen
 step
     .goto Stranglethorn Vale,44.64,9.98
-    >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
+    >>Kill 15 |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
     .complete -203,1
     .mob Kurzen Jungle Fighter
     .isOnQuest 203
     .maxlevel 41
 step
     .goto Stranglethorn Vale,46.08,15.32
-    >>Kill |cRXP_ENEMY_Stranglethorn Tiger|r (Tiger Mastery)
+    >>Kill 10 |cRXP_ENEMY_Stranglethorn Tiger|r (Tiger Mastery)
     .complete -186,1
     .mob Stranglethorn Tiger
     .isOnQuest 186

@@ -75,7 +75,7 @@ step
     .maxlevel 47
 step
     .goto 2548,54.72,75.29
-    >>Open |cRXP_PICK_Hay Bale|r. Loot |cRXP_LOOT_Bundle of Hay|r (Stuff 'Em and Stick 'Em)
+    >>Open |cRXP_PICK_Hay Bale|r. Loot 3 |cRXP_LOOT_Bundle of Hay|r (Stuff 'Em and Stick 'Em)
     >>Open |cRXP_PICK_Track|r. Loot |cRXP_LOOT_Pawprint Tracing|r (Foal Play)
     .complete -95156,1
     .complete -94615,1
@@ -131,7 +131,7 @@ step
     .maxlevel 48
 step
     .goto 2548,56.25,55.20
-    >>Kill |cRXP_ENEMY_Rog'mar Poacher|r (Hunting the Hunters)
+    >>Kill 12 |cRXP_ENEMY_Rog'mar Poacher|r (Hunting the Hunters)
     .complete -94924,1
     .mob Rog'mar Poacher
     .isOnQuest 94924
@@ -174,11 +174,11 @@ step
     .maxlevel 50
 step
     .goto 2548,47.93,47.97
-    >>Kill |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
+    >>Kill 8 |cRXP_ENEMY_Twilight Raider|r (Saving Sunnyglade)
+    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot 20 |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
     >>Kill |cRXP_ENEMY_Twilight Ritualist|r, |cRXP_ENEMY_Empowered Brute|r or |cRXP_ENEMY_Twilight Ritual Circle|r (Abominable Magics)
-    >>Kill |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
-    >>Kill |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
+    >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (Indiscriminate Purge)
+    >>Kill 5 |cRXP_ENEMY_Twilight Ritualist|r (Indiscriminate Purge)
     .complete -94877,1
     .complete -94961,1
     .complete -95642,1
@@ -194,7 +194,7 @@ step
     .maxlevel 50
 step
     .goto 2548,47.37,48.42
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r (Saving Sunnyglade)
+    >>Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Saving Sunnyglade)
     .complete -94877,3
     .mob Twilight Neophyte
     .isOnQuest 94877
@@ -215,11 +215,11 @@ step
     .maxlevel 51
 step
     .goto 2548,46.12,49.44
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
-    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
+    >>Kill 8 |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
+    >>Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete -94877,2
     .complete -94881,1
     .complete -95562,1
@@ -232,10 +232,10 @@ step
     .maxlevel 47
 step
     .goto 2548,46.12,49.44
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
+    >>Kill 8 |cRXP_ENEMY_Twilight Shadowmancer|r (Saving Sunnyglade)
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Cut Off the Heads)
     >>Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Cut Off the Heads)
-    >>Open |cRXP_PICK_Twilight Page|r. Loot |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
+    >>Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete -94877,2
     .complete -95562,1
     .complete -95562,2
@@ -274,7 +274,7 @@ step
     .maxlevel 50
 step
     .goto 2548,48.40,44.10
-    >>Go to |cRXP_PICK_Loose Soil|r and do what the quest asks (What We Lost)
+    >>Go to |cRXP_PICK_Loose Soil|r and do what the quest asks, 5 times (What We Lost)
     .complete -94829,1
     .isOnQuest 94829
     .maxlevel 50
@@ -385,8 +385,8 @@ step
     .target Fimbo Greasemitz
 step
     .goto 2548,73.72,63.15
-    >>Kill |cRXP_ENEMY_Sand Crawler|r. Loot |cRXP_LOOT_Sand Crawler Meat|r (A Taste of the Sea)
-    >>Kill |cRXP_ENEMY_Murloc Oracle|r, |cRXP_ENEMY_Murloc Warrior|r or |cRXP_ENEMY_Murloc Tideskimmer|r. Loot |cRXP_LOOT_Saltwater Murloc Eye|r (A Taste of the Sea)
+    >>Kill |cRXP_ENEMY_Sand Crawler|r. Loot 6 |cRXP_LOOT_Sand Crawler Meat|r (A Taste of the Sea)
+    >>Kill |cRXP_ENEMY_Murloc Oracle|r, |cRXP_ENEMY_Murloc Warrior|r or |cRXP_ENEMY_Murloc Tideskimmer|r. Loot 12 |cRXP_LOOT_Saltwater Murloc Eye|r (A Taste of the Sea)
     .complete -95121,2
     .complete -95121,1
     .mob Sand Crawler
@@ -397,8 +397,8 @@ step
     .maxlevel 50
 step
     .goto 2548,73.23,67.01
-    >>Kill |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
-    >>Kill |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
+    >>Kill 8 |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
+    >>Kill 8 |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
     .complete -95118,2
     .complete -95118,1
     .mob Murloc Oracle
@@ -446,7 +446,7 @@ step
     .maxlevel 47
 step
     .goto 2548,62.80,83.87
-    >>Open |cRXP_PICK_Fresh Apple|r. Loot |cRXP_LOOT_Fresh Apple|r (Apple of My Eye)
+    >>Open |cRXP_PICK_Fresh Apple|r. Loot 6 |cRXP_LOOT_Fresh Apple|r (Apple of My Eye)
     .complete -95561,1
     .isOnQuest 95561
     .maxlevel 47
@@ -458,7 +458,7 @@ step
     .maxlevel 47
 step
     .goto 2548,60.77,85.29
-    >>Kill |cRXP_ENEMY_Roosting Duskbat|r (Bats in the Belfry)
+    >>Kill 5 |cRXP_ENEMY_Roosting Duskbat|r (Bats in the Belfry)
     .complete -95603,1
     .mob Roosting Duskbat
     .isOnQuest 95603
@@ -477,7 +477,7 @@ step
     .maxlevel 47
 step
     .goto 2548,62.21,85.95
-    >>Buy |cRXP_LOOT_Holy Candle|r from |cRXP_FRIENDLY_Marla Bell|r (Keeping the Light On)
+    >>Buy 5 |cRXP_LOOT_Holy Candle|r from |cRXP_FRIENDLY_Marla Bell|r (Keeping the Light On)
     .complete -95613,1
     .target Marla Bell
     .isOnQuest 95613
@@ -514,7 +514,7 @@ step
     .maxlevel 47
 step
     .goto 2548,66.15,79.62
-    >>Bring |cRXP_LOOT_Solid Sharpening Stone|r: from the auction house, a vendor or a profession (The Sharpest of Blades)
+    >>Bring 8 |cRXP_LOOT_Solid Sharpening Stone|r: from the auction house, a vendor or a profession (The Sharpest of Blades)
     *The arrow points to your next stop
     .complete -95184,1
     .isOnQuest 95184
@@ -533,7 +533,7 @@ step
     .maxlevel 50
 step
     .goto 2548,65.55,78.97
-    >>Bring |cRXP_LOOT_Mageweave Cloth|r: from the auction house, a vendor or a profession (Wound Dressings)
+    >>Bring 20 |cRXP_LOOT_Mageweave Cloth|r: from the auction house, a vendor or a profession (Wound Dressings)
     *The arrow points to your next stop
     .complete -96081,1
     .isOnQuest 96081
@@ -552,7 +552,7 @@ step
     .maxlevel 50
 step
     .goto 2548,65.43,79.19
-    >>Go to |cRXP_PICK_Wounded Soldier|r and do what the quest asks (Doctor's Orderly)
+    >>Go to |cRXP_PICK_Wounded Soldier|r and do what the quest asks, 3 times (Doctor's Orderly)
     .complete -96082,1
     .use 272126
     .target Wounded Soldier
@@ -616,7 +616,7 @@ step
     .maxlevel 51
 step
     .goto 2548,62.33,58.99
-    >>Open |cRXP_PICK_Marsh Gas Vent|r. Loot |cRXP_LOOT_Marsh Gas Vial|r (Gaseous Gold)
+    >>Open |cRXP_PICK_Marsh Gas Vent|r. Loot 8 |cRXP_LOOT_Marsh Gas Vial|r (Gaseous Gold)
     >>Open |cRXP_PICK_Freshwater Spout|r. Loot |cRXP_LOOT_Filled Freshwater Phial|r (Something's in the Water)
     .complete -96063,1
     .complete -96084,1
@@ -632,8 +632,8 @@ step
 step
     .goto 2548,59.41,53.89
     >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
-    >>Kill |cRXP_ENEMY_Wildplains Huntress|r or |cRXP_ENEMY_Wildplains Patriarch|r. Loot |cRXP_LOOT_Prized Lion Hide|r (A Fur Trade)
-    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
+    >>Kill |cRXP_ENEMY_Wildplains Huntress|r or |cRXP_ENEMY_Wildplains Patriarch|r. Loot 8 |cRXP_LOOT_Prized Lion Hide|r (A Fur Trade)
+    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
     .complete -95986,1
     .complete -94925,1
     .complete -95261,1
@@ -647,7 +647,7 @@ step
 step
     .goto 2548,59.41,53.89
     >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
-    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
+    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
     .complete -95986,1
     .complete -95261,1
     .use 271779
@@ -660,7 +660,7 @@ step
     .maxlevel 51
 step
     .goto 2548,58.98,53.58
-    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
+    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
     .complete -95261,1
     .mob Wildplains Huntress
     .mob Wildplains Patriarch
@@ -721,7 +721,7 @@ step
     .maxlevel 52
 step
     .goto 2548,61.89,83.69
-    >>Go to |cRXP_PICK_Burned Memorial Candle|r and do what the quest asks (In Memoriam)
+    >>Go to |cRXP_PICK_Burned Memorial Candle|r and do what the quest asks, 3 times (In Memoriam)
     .complete -95615,1
     .use 269997
     .isOnQuest 95615
@@ -735,14 +735,14 @@ step
     .maxlevel 47
 step
     .goto 2548,51.75,82.82
-    >>Kill |cRXP_ENEMY_Plains Coyote|r. Loot |cRXP_LOOT_Coyote Pelt|r (Fit for a Princess)
+    >>Kill |cRXP_ENEMY_Plains Coyote|r. Loot 3 |cRXP_LOOT_Coyote Pelt|r (Fit for a Princess)
     .complete -95913,1
     .mob Plains Coyote
     .isOnQuest 95913
     .maxlevel 47
 step
     .goto 2548,49.99,79.18
-    >>Kill |cRXP_ENEMY_Mudfin Oracle|r (Freshwater Fiends)
+    >>Kill 8 |cRXP_ENEMY_Mudfin Oracle|r (Freshwater Fiends)
     .complete -94614,2
     .mob Mudfin Oracle
     .isOnQuest 94614
@@ -795,15 +795,15 @@ step
     .target Eleanor Holmsby
 step
     .goto 2548,45.32,80.17
-    >>Open |cRXP_PICK_Fresh Manure|r. Loot |cRXP_LOOT_Fresh Manure|r (Unsavory Plant Food)
+    >>Open |cRXP_PICK_Fresh Manure|r. Loot 4 |cRXP_LOOT_Fresh Manure|r (Unsavory Plant Food)
     .complete -94842,2
     .isOnQuest 94842
     .maxlevel 47
 step
     .goto 2548,49.27,78.71
     >>Open |cRXP_PICK_Hollow Clam Shell|r. Loot |cRXP_LOOT_Robbie's Hat|r (Hats Off)
-    >>Kill |cRXP_ENEMY_Mudfin Warrior|r (Freshwater Fiends)
-    >>Kill |cRXP_ENEMY_Mudfin Warrior|r or |cRXP_ENEMY_Mudfin Oracle|r. Loot |cRXP_LOOT_Mudfin Murloc Head|r (Unsavory Plant Food)
+    >>Kill 8 |cRXP_ENEMY_Mudfin Warrior|r (Freshwater Fiends)
+    >>Kill |cRXP_ENEMY_Mudfin Warrior|r or |cRXP_ENEMY_Mudfin Oracle|r. Loot 8 |cRXP_LOOT_Mudfin Murloc Head|r (Unsavory Plant Food)
     .complete -94923,1
     .complete -94614,1
     .complete -94842,3
@@ -814,7 +814,7 @@ step
 step
     .goto 2548,46.10,71.02
     >>Talk to |cRXP_FRIENDLY_Curly|r or do what the quest asks there (Helping Hands)
-    >>Kill |cRXP_ENEMY_Jumbo Crawfish|r. Loot |cRXP_LOOT_Jumbo Crawfish Shell|r (Unsavory Plant Food)
+    >>Kill |cRXP_ENEMY_Jumbo Crawfish|r. Loot 4 |cRXP_LOOT_Jumbo Crawfish Shell|r (Unsavory Plant Food)
     .complete 94861,1
     .complete -94842,1
     .mob Jumbo Crawfish
@@ -841,8 +841,8 @@ step
     .maxlevel 47
 step
     .goto 2548,38.73,62.50
-    >>Open |cRXP_PICK_Bundle of Wood|r. Loot |cRXP_LOOT_Wood Bundle|r (High Stakes)
-    >>Go to |cRXP_PICK_Loamy Soil|r and do what the quest asks (From Seed to Sprout)
+    >>Open |cRXP_PICK_Bundle of Wood|r. Loot 10 |cRXP_LOOT_Wood Bundle|r (High Stakes)
+    >>Go to |cRXP_PICK_Loamy Soil|r and do what the quest asks, 5 times (From Seed to Sprout)
     .complete -96009,1
     .complete -94843,1
     .use 266161
@@ -850,8 +850,8 @@ step
     .maxlevel 47
 step
     .goto 2548,30.02,59.79
-    >>Kill |cRXP_ENEMY_Redridge Brute|r (Gnoll Infestation)
-    >>Kill |cRXP_ENEMY_Redridge Mystic|r (Gnoll Infestation)
+    >>Kill 6 |cRXP_ENEMY_Redridge Brute|r (Gnoll Infestation)
+    >>Kill 8 |cRXP_ENEMY_Redridge Mystic|r (Gnoll Infestation)
     .complete -94678,3
     .complete -94678,1
     .mob Redridge Brute
@@ -865,8 +865,8 @@ step
     .target Scout Bolain
 step
     .goto 2548,19.33,70.39
-    >>Kill |cRXP_ENEMY_Redridge Trapper|r (Gnoll Infestation)
-    >>Open |cRXP_PICK_Stolen Tools|r. Loot |cRXP_LOOT_Saw Blade|r (Stolen Saws)
+    >>Kill 8 |cRXP_ENEMY_Redridge Trapper|r (Gnoll Infestation)
+    >>Open |cRXP_PICK_Stolen Tools|r. Loot 8 |cRXP_LOOT_Saw Blade|r (Stolen Saws)
     .complete -94678,2
     .complete -94931,1
     .mob Redridge Trapper
@@ -888,8 +888,8 @@ step
     .maxlevel 52
 step
     .goto 2548,29.99,72.96
-    >>Kill |cRXP_ENEMY_Cinderscale Warrior|r (Clear 'em Out)
-    >>Kill |cRXP_ENEMY_Cinderscale Whelp|r (Clear 'em Out)
+    >>Kill 4 |cRXP_ENEMY_Cinderscale Warrior|r (Clear 'em Out)
+    >>Kill 8 |cRXP_ENEMY_Cinderscale Whelp|r (Clear 'em Out)
     >>Open |cRXP_PICK_Cubic Draconia|r. Loot |cRXP_LOOT_Cubic Draconia|r (Proof of Profit)
     .complete -95792,2
     .complete -95792,1
@@ -947,8 +947,8 @@ step
     .target Farmer Elbrim
 step
     .goto 2548,59.69,37.18
-    >>Kill |cRXP_ENEMY_Rog'mar Trainee|r (Preventative Measures)
-    >>Open |cRXP_PICK_Rog'mar Supply Crate|r. Loot |cRXP_LOOT_Rog'mar Supply Crate|r (Rog'mar Supplies)
+    >>Kill 12 |cRXP_ENEMY_Rog'mar Trainee|r (Preventative Measures)
+    >>Open |cRXP_PICK_Rog'mar Supply Crate|r. Loot 8 |cRXP_LOOT_Rog'mar Supply Crate|r (Rog'mar Supplies)
     .complete -95064,1
     .complete -95426,1
     .mob Rog'mar Trainee
@@ -965,7 +965,7 @@ step
     .maxlevel 52
 step
     .goto 2548,74.78,25.64
-    >>Open |cRXP_PICK_Rotflesh Mushroom|r. Loot |cRXP_LOOT_Rotflesh Mushroom|r (It Takes Guts)
+    >>Open |cRXP_PICK_Rotflesh Mushroom|r. Loot 8 |cRXP_LOOT_Rotflesh Mushroom|r (It Takes Guts)
     .complete -95261,2
     .isOnQuest 95261
     .maxlevel 52
@@ -1033,8 +1033,8 @@ step
     .maxlevel 51
 step
     .goto 2548,64.46,82.03
-    >>Bring |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
-    >>Bring |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 12 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
+    >>Bring 4 |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
     .complete -94981,2
     .complete -94981,1
@@ -1091,7 +1091,7 @@ step
     .maxlevel 47
 step
     .goto 2548,84.39,44.54
-    >>Kill |cRXP_ENEMY_Shore Crawler|r. Loot |cRXP_LOOT_Crawler Spittle|r (Goes Down Smooth)
+    >>Kill |cRXP_ENEMY_Shore Crawler|r. Loot 3 |cRXP_LOOT_Crawler Spittle|r (Goes Down Smooth)
     .complete -95988,1
     .mob Shore Crawler
     .isOnQuest 95988
@@ -1142,7 +1142,7 @@ step
     .maxlevel 47
 step
     .goto 2548,75.99,52.65
-    >>Bring |cRXP_LOOT_Briny Seafood Stew|r: from the auction house, a vendor or a profession (Not My Circus)
+    >>Bring 10 |cRXP_LOOT_Briny Seafood Stew|r: from the auction house, a vendor or a profession (Not My Circus)
     *The arrow points to your next stop
     .complete -95982,1
     .isOnQuest 95982
@@ -1178,7 +1178,7 @@ step
     .target Sleebo Fizzlespout
 step
     .goto 2548,65.38,53.66
-    >>Open |cRXP_PICK_Wildflower|r. Loot |cRXP_LOOT_Wildflower|r (Her World)
+    >>Open |cRXP_PICK_Wildflower|r. Loot 20 |cRXP_LOOT_Wildflower|r (Her World)
     .complete -95975,1
     .isOnQuest 95975
     .maxlevel 51
@@ -1262,9 +1262,9 @@ step
     .maxlevel 53
 step
     .goto 2548,86.36,36.98
-    >>Kill |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
-    >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
-    >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
+    >>Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
+    >>Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
+    >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot 8 |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
     .complete -95119,2
     .complete -95119,1
     .complete -95288,1

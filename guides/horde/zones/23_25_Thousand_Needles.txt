@@ -68,9 +68,9 @@ step
     .maxlevel 32
 step
     .goto Thousand Needles,44.53,39.60
-    >>Kill |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
-    >>Kill |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
-    >>Kill |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
+    >>Kill 10 |cRXP_ENEMY_Galak Wrangler|r (Pacify the Centaur)
+    >>Kill 12 |cRXP_ENEMY_Galak Scout|r (Pacify the Centaur)
+    >>Kill 6 |cRXP_ENEMY_Galak Windchaser|r (Pacify the Centaur)
     .complete -4841,2
     .complete -4841,1
     .complete -4841,3
@@ -105,7 +105,7 @@ step
     .maxlevel 35
 step
     .goto Thousand Needles,35.62,36.20
-    >>Open |cRXP_PICK_Incendia Agave|r. Loot |cRXP_LOOT_Incendia Agave|r (Sacred Fire)
+    >>Open |cRXP_PICK_Incendia Agave|r. Loot 10 |cRXP_LOOT_Incendia Agave|r (Sacred Fire)
     .complete -5062,1
     .isOnQuest 5062
     .maxlevel 34

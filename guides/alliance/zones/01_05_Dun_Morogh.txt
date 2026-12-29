@@ -15,7 +15,7 @@ step
     .maxlevel 5
 step
     .goto Dun Morogh,28.48,75.06
-    >>Kill |cRXP_ENEMY_Ragged Young Wolf|r or |cRXP_ENEMY_Ragged Timber Wolf|r. Loot |cRXP_LOOT_Tough Wolf Meat|r (Dwarven Outfitters)
+    >>Kill |cRXP_ENEMY_Ragged Young Wolf|r or |cRXP_ENEMY_Ragged Timber Wolf|r. Loot 8 |cRXP_LOOT_Tough Wolf Meat|r (Dwarven Outfitters)
     .complete -179,1
     .mob Ragged Young Wolf
     .mob Ragged Timber Wolf
@@ -41,7 +41,7 @@ step
     .maxlevel 6
 step
     .goto Dun Morogh,25.37,73.10
-    >>Kill |cRXP_ENEMY_Burly Rockjaw Trogg|r (A New Threat)
+    >>Kill 6 |cRXP_ENEMY_Burly Rockjaw Trogg|r (A New Threat)
     .complete -170,2
     .mob Burly Rockjaw Trogg
     .isOnQuest 170
@@ -65,7 +65,7 @@ step
     .isQuestTurnedIn 233
 step
     .goto Dun Morogh,21.92,70.12
-    >>Kill |cRXP_ENEMY_Small Crag Boar|r (The Boar Hunter)
+    >>Kill 12 |cRXP_ENEMY_Small Crag Boar|r (The Boar Hunter)
     .complete -183,1
     .mob Small Crag Boar
     .isOnQuest 183
@@ -88,14 +88,14 @@ step
     .target Grelin Whitebeard
 step
     .goto Dun Morogh,28.76,80.09
-    >>Kill |cRXP_ENEMY_Frostmane Troll Whelp|r (The Troll Cave)
+    >>Kill 14 |cRXP_ENEMY_Frostmane Troll Whelp|r (The Troll Cave)
     .complete -182,1
     .mob Frostmane Troll Whelp
     .isOnQuest 182
     .maxlevel 8
 step
     .goto Dun Morogh,30.68,75.71
-    >>Kill |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
+    >>Kill 6 |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
     .complete -170,1
     .mob Rockjaw Trogg
     .isOnQuest 170
@@ -197,7 +197,7 @@ step
     .maxlevel 11
 step
     .goto Dun Morogh,45.39,49.35
-    >>Kill |cRXP_ENEMY_Young Black Bear|r. Loot |cRXP_LOOT_Thick Bear Fur|r (Stocking Jetsteam)
+    >>Kill |cRXP_ENEMY_Young Black Bear|r. Loot 2 |cRXP_LOOT_Thick Bear Fur|r (Stocking Jetsteam)
     .complete -317,2
     .mob Young Black Bear
     .isOnQuest 317
@@ -223,7 +223,7 @@ step
     .target Senir Whitebeard
 step
     .goto Dun Morogh,47.38,61.23
-    >>Kill |cRXP_ENEMY_Crag Boar|r or |cRXP_ENEMY_Large Crag Boar|r. Loot |cRXP_LOOT_Chunk of Boar Meat|r (Stocking Jetsteam)
+    >>Kill |cRXP_ENEMY_Crag Boar|r or |cRXP_ENEMY_Large Crag Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Stocking Jetsteam)
     .complete -317,1
     .mob Crag Boar
     .mob Large Crag Boar
@@ -358,14 +358,14 @@ step
     .target Marleth Barleybrew
 step
     .goto Dun Morogh,38.12,42.91
-    >>Kill |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
+    >>Kill 6 |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
     .complete -319,1
     .mob Ice Claw Bear
     .isOnQuest 319
     .maxlevel 13
 step
     .goto Dun Morogh,40.56,46.76
-    >>Open |cRXP_PICK_Flintfire's Shipment|r. Loot |cRXP_LOOT_Flintfire's Shipment|r (Flintfire's Shipment)
+    >>Open |cRXP_PICK_Flintfire's Shipment|r. Loot 8 |cRXP_LOOT_Flintfire's Shipment|r (Flintfire's Shipment)
     .complete -98321,1
     .isOnQuest 98321
     .maxlevel 12
@@ -382,7 +382,7 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,54.04,47.00
-    >>Open |cRXP_PICK_Fallen Log|r. Loot |cRXP_LOOT_Mostly Dry Firewood|r (Finding Warmth)
+    >>Open |cRXP_PICK_Fallen Log|r. Loot 14 |cRXP_LOOT_Mostly Dry Firewood|r (Finding Warmth)
     .complete -99159,1
     .isOnQuest 99159
     .maxlevel 13
@@ -407,14 +407,14 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,58.72,54.08
-    >>Kill |cRXP_ENEMY_Elder Crag Boar|r (A Favor for Evershine)
+    >>Kill 8 |cRXP_ENEMY_Elder Crag Boar|r (A Favor for Evershine)
     .complete -319,2
     .mob Elder Crag Boar
     .isOnQuest 319
     .maxlevel 13
 step
     .goto Dun Morogh,57.07,56.26
-    >>Kill |cRXP_ENEMY_Snow Leopard|r (A Favor for Evershine)
+    >>Kill 8 |cRXP_ENEMY_Snow Leopard|r (A Favor for Evershine)
     .complete -319,3
     .mob Snow Leopard
     .isOnQuest 319
@@ -433,7 +433,7 @@ step
 step
     .goto Dun Morogh,43.03,49.62
     >>Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
-    >>Kill |cRXP_ENEMY_Wendigo|r, |cRXP_ENEMY_Elder Wendigo|r or |cRXP_ENEMY_Wendigo Shaman|r. Loot |cRXP_LOOT_Wendigo Mane|r (The Grizzled Den)
+    >>Kill |cRXP_ENEMY_Wendigo|r, |cRXP_ENEMY_Elder Wendigo|r or |cRXP_ENEMY_Wendigo Shaman|r. Loot 8 |cRXP_LOOT_Wendigo Mane|r (The Grizzled Den)
     .complete -98319,1
     .complete -313,1
     .mob Wendigo
@@ -495,7 +495,7 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,54.83,44.76
-    >>Kill |cRXP_ENEMY_Minor Ice Elemental|r (Rime's Wrath)
+    >>Kill 10 |cRXP_ENEMY_Minor Ice Elemental|r (Rime's Wrath)
     .complete -99160,1
     .mob Minor Ice Elemental
     .isOnQuest 99160

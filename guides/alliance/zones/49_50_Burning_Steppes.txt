@@ -54,7 +54,7 @@ step
     *Ribbly Screwspigot: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,81.01,28.20
-    >>Open |cRXP_PICK_Broodling Essence|r. Loot |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
+    >>Open |cRXP_PICK_Broodling Essence|r. Loot 8 |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     .complete 4726,1
     .use 12284
 step
@@ -70,9 +70,9 @@ step
     .target Oralius
 step
     .goto Burning Steppes,79.16,45.08
-    >>Kill |cRXP_ENEMY_Firegut Ogre|r (Extinguish the Firegut)
-    >>Kill |cRXP_ENEMY_Firegut Ogre Mage|r (Extinguish the Firegut)
-    >>Kill |cRXP_ENEMY_Firegut Brute|r (Extinguish the Firegut)
+    >>Kill 7 |cRXP_ENEMY_Firegut Ogre|r (Extinguish the Firegut)
+    >>Kill 15 |cRXP_ENEMY_Firegut Ogre Mage|r (Extinguish the Firegut)
+    >>Kill 7 |cRXP_ENEMY_Firegut Brute|r (Extinguish the Firegut)
     .complete 3823,2
     .complete 3823,1
     .complete 3823,3

@@ -56,8 +56,8 @@ step
     .maxlevel 41
 step
     .goto Thousand Needles,79.34,86.64
-    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
-    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
+    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot 30 |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
     .complete -1110,1
     .complete -1175,2
     .mob Saltstone Crystalhide
@@ -65,7 +65,7 @@ step
     .maxlevel 38
 step
     .goto Thousand Needles,78.52,89.00
-    >>Kill |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
     .complete -1175,2
     .mob Saltstone Crystalhide
     .isOnQuest 1175
@@ -73,14 +73,14 @@ step
     .maxlevel 41
 step
     .goto Thousand Needles,77.95,89.18
-    >>Kill |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
+    >>Kill 6 |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
     .complete -1175,3
     .mob Saltstone Gazer
     .isOnQuest 1175
     .maxlevel 41
 step
     .goto Thousand Needles,66.31,62.09
-    >>Kill |cRXP_ENEMY_Pesterhide Snarler|r. Loot |cRXP_LOOT_Pristine Pesterhide Pelt|r (Pristine Pesterhide Pelts)
+    >>Kill |cRXP_ENEMY_Pesterhide Snarler|r. Loot 5 |cRXP_LOOT_Pristine Pesterhide Pelt|r (Pristine Pesterhide Pelts)
     *Pristine Pesterhide Pelts: keep it, you turn it in when you go to Kristy Grant in Feralas
     .complete -98155,1
     .mob Pesterhide Snarler
@@ -88,15 +88,15 @@ step
     .maxlevel 36
 step
     .goto Thousand Needles,73.89,55.23
-    >>Kill |cRXP_ENEMY_Scorpid Reaver|r. Loot |cRXP_LOOT_Salty Scorpid Venom|r (Salt Flat Venom)
+    >>Kill |cRXP_ENEMY_Scorpid Reaver|r. Loot 6 |cRXP_LOOT_Salty Scorpid Venom|r (Salt Flat Venom)
     .complete -1104,1
     .mob Scorpid Reaver
     .isOnQuest 1104
     .maxlevel 37
 step
     .goto Thousand Needles,75.49,57.37
-    >>Kill |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
-    >>Kill |cRXP_ENEMY_Sparkleshell Tortoise|r. Loot |cRXP_LOOT_Hardened Tortoise Shell|r (Hardened Shells)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
+    >>Kill |cRXP_ENEMY_Sparkleshell Tortoise|r. Loot 9 |cRXP_LOOT_Hardened Tortoise Shell|r (Hardened Shells)
     .complete -1175,1
     .complete -1105,1
     .mob Saltstone Basilisk
@@ -105,7 +105,7 @@ step
     .maxlevel 37
 step
     .goto Thousand Needles,75.49,57.37
-    >>Kill |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
     .complete -1175,1
     .mob Saltstone Basilisk
     .isOnQuest 1175
@@ -113,7 +113,7 @@ step
     .maxlevel 41
 step
     .goto Thousand Needles,84.20,70.73
-    >>Kill |cRXP_ENEMY_Salt Flats Vulture|r. Loot |cRXP_LOOT_Hollow Vulture Bone|r (Load Lightening)
+    >>Kill |cRXP_ENEMY_Salt Flats Vulture|r. Loot 10 |cRXP_LOOT_Hollow Vulture Bone|r (Load Lightening)
     .complete -1176,1
     .mob Salt Flats Vulture
     .isOnQuest 1176

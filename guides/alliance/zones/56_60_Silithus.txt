@@ -82,7 +82,7 @@ step
     .target Bor Wildmane
 step
     .goto Silithus,40.86,42.22
-    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (Secret Communication)
+    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot 10 |cRXP_LOOT_Encrypted Twilight Text|r (Secret Communication)
     .complete 8318,1
     .mob Twilight Avenger
     .mob Twilight Geolord
@@ -174,7 +174,7 @@ step
     .mob Hive'Ashi Stinger
 step
     .goto Silithus,40.86,42.22
-    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
+    >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot 10 |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
     .complete 8323,1
     .mob Twilight Avenger
     .mob Twilight Geolord
@@ -242,7 +242,7 @@ step
     .target Huum Wildmane
 step
     .goto Silithus,39.55,42.86
-    >>Kill |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
+    >>Kill 10 |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
     .complete 8320,1
     .mob Twilight Geolord
 step

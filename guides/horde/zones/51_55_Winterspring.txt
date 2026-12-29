@@ -30,7 +30,7 @@ step
     .isQuestTurnedIn 4808
 step
     .goto Winterspring,66.52,51.22
-    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
     .complete 4809,1
     .mob Chillwind Chimaera
     .isOnQuest 4809
@@ -127,7 +127,7 @@ step
     .target Umi Rumplesnicker
 step
     .goto Winterspring,67.08,43.39
-    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot |cRXP_LOOT_Thick Yeti Fur|r (Are We There, Yeti?)
+    >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot 10 |cRXP_LOOT_Thick Yeti Fur|r (Are We There, Yeti?)
     .complete 3783,1
     .mob Ice Thistle Yeti
 step
@@ -157,18 +157,18 @@ step
     .accept 5083 >>Accept Winterfall Firewater
 step
     .goto Winterspring,68.23,36.92
-    >>Kill |cRXP_ENEMY_Winterfall Shaman|r (Winterfall Activity)
+    >>Kill 8 |cRXP_ENEMY_Winterfall Shaman|r (Winterfall Activity)
     .complete 8464,1
     .mob Winterfall Shaman
 step
     .goto Winterspring,69.96,39.77
-    >>Kill |cRXP_ENEMY_Ice Thistle Matriarch|r or |cRXP_ENEMY_Ice Thistle Patriarch|r. Loot |cRXP_LOOT_Pristine Yeti Horn|r (Are We There, Yeti?)
+    >>Kill |cRXP_ENEMY_Ice Thistle Matriarch|r or |cRXP_ENEMY_Ice Thistle Patriarch|r. Loot 2 |cRXP_LOOT_Pristine Yeti Horn|r (Are We There, Yeti?)
     .complete 977,1
     .mob Ice Thistle Matriarch
     .mob Ice Thistle Patriarch
 step
     .goto Winterspring,66.64,38.86
-    >>Kill |cRXP_ENEMY_Winterfall Ursa|r (Winterfall Activity)
+    >>Kill 8 |cRXP_ENEMY_Winterfall Ursa|r (Winterfall Activity)
     .complete 8464,3
     .mob Winterfall Ursa
 step
@@ -213,7 +213,7 @@ step
     .target Quixxil
 step
     .goto Felwood,48.91,24.66
-    >>Kill |cRXP_ENEMY_Toxic Horror|r. Loot |cRXP_LOOT_Toxic Horror Droplet|r (Toxic Horrors)
+    >>Kill |cRXP_ENEMY_Toxic Horror|r. Loot 3 |cRXP_LOOT_Toxic Horror Droplet|r (Toxic Horrors)
     .complete 5086,1
     .mob Toxic Horror
     .isOnQuest 5086
@@ -250,8 +250,8 @@ step
     *Falling to Corruption: keep it, you turn it in when you go to Deadwood Cauldron in Felwood
 step
     .goto Winterspring,40.07,43.41
-    >>Kill |cRXP_ENEMY_Winterfall Totemic|r (Threat of the Winterfall)
-    >>Kill |cRXP_ENEMY_Winterfall Pathfinder|r (Threat of the Winterfall)
+    >>Kill 8 |cRXP_ENEMY_Winterfall Totemic|r (Threat of the Winterfall)
+    >>Kill 8 |cRXP_ENEMY_Winterfall Pathfinder|r (Threat of the Winterfall)
     .complete 5082,3
     .complete 5082,1
     .mob Winterfall Totemic
@@ -268,7 +268,7 @@ step
     .target Storm Shadowhoof
 step
     .goto Winterspring,66.97,34.49
-    >>Kill |cRXP_ENEMY_Winterfall Den Watcher|r (Winterfall Activity, Threat of the Winterfall)
+    >>Kill 8 |cRXP_ENEMY_Winterfall Den Watcher|r (Winterfall Activity, Threat of the Winterfall)
     .complete 8464,2
     .complete 5082,2
     .mob Winterfall Den Watcher
@@ -279,7 +279,7 @@ step
     .target Sarna Brownhorn
 step
     .goto Winterspring,59.50,15.05
-    >>Kill |cRXP_ENEMY_Elder Shardtooth|r (Shardtooth Pulling)
+    >>Kill 12 |cRXP_ENEMY_Elder Shardtooth|r (Shardtooth Pulling)
     .complete 97264,1
     .mob Elder Shardtooth
 step

@@ -137,7 +137,7 @@ step
     .maxlevel 21
 step
     .goto Orgrimmar,43.57,32.11
-    >>Open |cRXP_PICK_Smooth Boulder|r. Loot |cRXP_LOOT_Smooth Boulder|r (Rocks to Rests)
+    >>Open |cRXP_PICK_Smooth Boulder|r. Loot 8 |cRXP_LOOT_Smooth Boulder|r (Rocks to Rests)
     .complete -97326,1
     .isOnQuest 97326
     .maxlevel 21

@@ -40,7 +40,7 @@ step
     .maxlevel 58
 step
     .goto Feralas,66.99,47.23
-    >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
+    >>Kill |cRXP_ENEMY_Sprite Darter|r or |cRXP_ENEMY_Captured Sprite Darter|r. Loot 10 |cRXP_LOOT_Iridescent Sprite Darter Wing|r (A New Cloak's Sheen)
     .complete -2973,1
     .mob Sprite Darter
     .mob Captured Sprite Darter
@@ -48,7 +48,7 @@ step
     .maxlevel 56
 step
     .goto The Hinterlands,53.60,49.20
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Wildkin Muisek|r. You need |cRXP_LOOT_Wildkin Muisek Vessel|r for this, which the quest gives you (Testing the Vessel)
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot 10 |cRXP_LOOT_Wildkin Muisek|r. You need |cRXP_LOOT_Wildkin Muisek Vessel|r for this, which the quest gives you (Testing the Vessel)
     .complete -3123,1
     .use 9618
     .mob Savage Owlbeast
@@ -127,7 +127,7 @@ step
     .maxlevel 58
 step
     .goto Feralas,75.90,61.59
-    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Carapace|r (Zukk'ash Infestation)
+    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot 20 |cRXP_LOOT_Zukk'ash Carapace|r (Zukk'ash Infestation)
     .complete -7730,1
     .mob Zukk'ash Worker
     .mob Zukk'ash Tunneler
@@ -153,15 +153,15 @@ step
     .maxlevel 56
 step
     .goto Feralas,60.03,66.38
-    >>Kill |cRXP_ENEMY_Gordunni Shaman|r (The Ogres of Feralas)
+    >>Kill 10 |cRXP_ENEMY_Gordunni Shaman|r (The Ogres of Feralas)
     .complete -2980,1
     .mob Gordunni Shaman
     .isOnQuest 2980
     .maxlevel 55
 step
     .goto Feralas,59.33,64.41
-    >>Kill |cRXP_ENEMY_Gordunni Mauler|r (The Ogres of Feralas)
-    >>Kill |cRXP_ENEMY_Gordunni Warlock|r (The Ogres of Feralas)
+    >>Kill 5 |cRXP_ENEMY_Gordunni Mauler|r (The Ogres of Feralas)
+    >>Kill 10 |cRXP_ENEMY_Gordunni Warlock|r (The Ogres of Feralas)
     .complete -2980,3
     .complete -2980,2
     .mob Gordunni Mauler
@@ -170,7 +170,7 @@ step
     .maxlevel 55
 step
     .goto Feralas,55.29,64.79
-    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot |cRXP_LOOT_Hippogryph Muisek|r. You need |cRXP_LOOT_Hippogryph Muisek Vessel|r for this, which the quest gives you (Hippogryph Muisek)
+    >>Kill |cRXP_ENEMY_Frayfeather Stagwing|r, |cRXP_ENEMY_Frayfeather Hippogryph|r or |cRXP_ENEMY_Frayfeather Skystormer|r. Loot 10 |cRXP_LOOT_Hippogryph Muisek|r. You need |cRXP_LOOT_Hippogryph Muisek Vessel|r for this, which the quest gives you (Hippogryph Muisek)
     .complete -3124,1
     .use 9619
     .mob Frayfeather Stagwing
@@ -180,7 +180,7 @@ step
     .maxlevel 58
 step
     .goto Feralas,52.69,57.24
-    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
+    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot 10 |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
     .complete -2822,1
     .mob Feral Scar Yeti
     .mob Enraged Feral Scar
@@ -221,7 +221,7 @@ step
     .maxlevel 56
 step
     .goto Feralas,67.40,46.47
-    >>Kill |cRXP_ENEMY_Grimtotem Raider|r, |cRXP_ENEMY_Grimtotem Shaman|r or |cRXP_ENEMY_Grimtotem Naturalist|r. Loot |cRXP_LOOT_Grimtotem Horn|r (A Grim Discovery)
+    >>Kill |cRXP_ENEMY_Grimtotem Raider|r, |cRXP_ENEMY_Grimtotem Shaman|r or |cRXP_ENEMY_Grimtotem Naturalist|r. Loot 20 |cRXP_LOOT_Grimtotem Horn|r (A Grim Discovery)
     .complete -2974,1
     .mob Grimtotem Raider
     .mob Grimtotem Shaman
@@ -230,7 +230,7 @@ step
     .maxlevel 56
 step
     .goto Feralas,66.99,47.23
-    >>Kill |cRXP_ENEMY_Sprite Darter|r. Loot |cRXP_LOOT_Faerie Dragon Muisek|r. You need |cRXP_LOOT_Faerie Dragon Muisek Vessel|r for this, which the quest gives you (Faerie Dragon Muisek)
+    >>Kill |cRXP_ENEMY_Sprite Darter|r. Loot 8 |cRXP_LOOT_Faerie Dragon Muisek|r. You need |cRXP_LOOT_Faerie Dragon Muisek Vessel|r for this, which the quest gives you (Faerie Dragon Muisek)
     .complete -3125,1
     .use 9620
     .mob Sprite Darter
@@ -302,7 +302,7 @@ step
     .isQuestTurnedIn 2822
 step
     .goto Feralas,54.05,32.51
-    >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
+    >>Kill |cRXP_ENEMY_Rage Scar Yeti|r, |cRXP_ENEMY_Elder Rage Scar|r or |cRXP_ENEMY_Ferocious Rage Scar|r. Loot 10 |cRXP_LOOT_Rage Scar Yeti Hide|r (Improved Quality)
     .complete -7734,1
     .mob Rage Scar Yeti
     .mob Elder Rage Scar
@@ -316,13 +316,13 @@ step
     .target Zorbin Fandazzle
 step
     .goto Feralas,42.10,38.61
-    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
+    >>Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot 10 |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
     .complete 7721,1
     .mob Sea Elemental
     .mob Sea Spray
 step
     .goto Feralas,39.62,22.23
-    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot |cRXP_LOOT_Miniaturization Residue|r. You need |cRXP_LOOT_Zorbin's Ultra-Shrinker|r for this, which the quest gives you (Zapped Giants)
+    >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot 15 |cRXP_LOOT_Miniaturization Residue|r. You need |cRXP_LOOT_Zorbin's Ultra-Shrinker|r for this, which the quest gives you (Zapped Giants)
     .complete 7003,1
     .use 18904
     .mob Land Walker

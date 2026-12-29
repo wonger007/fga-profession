@@ -89,15 +89,15 @@ step
     .isOnQuest 79980
 step
     .goto Stonetalon Mountains,30.80,61.32
-    >>Kill |cRXP_ENEMY_Bloodfury Ambusher|r (Harpies Threaten)
+    >>Kill 7 |cRXP_ENEMY_Bloodfury Ambusher|r (Harpies Threaten)
     .complete -6282,2
     .mob Bloodfury Ambusher
     .isOnQuest 6282
     .maxlevel 33
 step
     .goto Stonetalon Mountains,32.84,64.18
-    >>Kill |cRXP_ENEMY_Bloodfury Harpy|r (Harpies Threaten)
-    >>Kill |cRXP_ENEMY_Bloodfury Windcaller|r, |cRXP_ENEMY_Bloodfury Harpy|r or |cRXP_ENEMY_Bloodfury Ambusher|r. Loot |cRXP_LOOT_Glittering Sunstone|r (Bloodfury Trinkets)
+    >>Kill 7 |cRXP_ENEMY_Bloodfury Harpy|r (Harpies Threaten)
+    >>Kill |cRXP_ENEMY_Bloodfury Windcaller|r, |cRXP_ENEMY_Bloodfury Harpy|r or |cRXP_ENEMY_Bloodfury Ambusher|r. Loot 15 |cRXP_LOOT_Glittering Sunstone|r (Bloodfury Trinkets)
     .complete -6282,1
     .complete -86576,1
     .mob Bloodfury Harpy
@@ -107,28 +107,28 @@ step
     .maxlevel 33
 step
     .goto Stonetalon Mountains,33.61,68.96
-    >>Go to |cRXP_PICK_Gaea Dirt Mound|r and do what the quest asks (New Life)
+    >>Go to |cRXP_PICK_Gaea Dirt Mound|r and do what the quest asks, 10 times (New Life)
     .complete -6381,1
     .use 16208
     .isOnQuest 6381
     .maxlevel 32
 step
     .goto Stonetalon Mountains,32.64,73.51
-    >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot |cRXP_LOOT_Incendrites|r (Elemental War)
+    >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot 10 |cRXP_LOOT_Incendrites|r (Elemental War)
     .complete -6393,1
     .mob Burning Destroyer
     .isOnQuest 6393
     .maxlevel 32
 step
     .goto Stonetalon Mountains,35.33,67.64
-    >>Kill |cRXP_ENEMY_Bloodfury Roguefeather|r (Harpies Threaten)
+    >>Kill 7 |cRXP_ENEMY_Bloodfury Roguefeather|r (Harpies Threaten)
     .complete -6282,4
     .mob Bloodfury Roguefeather
     .isOnQuest 6282
     .maxlevel 33
 step
     .goto Stonetalon Mountains,36.98,69.00
-    >>Kill |cRXP_ENEMY_Bloodfury Slayer|r (Harpies Threaten)
+    >>Kill 7 |cRXP_ENEMY_Bloodfury Slayer|r (Harpies Threaten)
     .complete -6282,3
     .mob Bloodfury Slayer
     .isOnQuest 6282
@@ -166,23 +166,23 @@ step
     .maxlevel 34
 step
     .goto Stonetalon Mountains,47.79,40.17
-    >>Open |cRXP_PICK_Mirkweed|r or |cRXP_PICK_Dried Mirkweed Pile|r. Loot |cRXP_LOOT_Mirkweed Pods|r (Pigments for Paints)
+    >>Open |cRXP_PICK_Mirkweed|r or |cRXP_PICK_Dried Mirkweed Pile|r. Loot 30 |cRXP_LOOT_Mirkweed Pods|r (Pigments for Paints)
     *Pigments for Paints: keep it, you turn it in when you go to Tah Winterhoof in Thunder Bluff
     .complete -97538,1
     .isOnQuest 97538
     .maxlevel 33
 step
     .goto Stonetalon Mountains,44.86,22.56
-    >>Kill |cRXP_ENEMY_Antlered Courser|r. Loot |cRXP_LOOT_Courser Eye|r (Jin'Zil's Forest Magic)
+    >>Kill |cRXP_ENEMY_Antlered Courser|r. Loot 30 |cRXP_LOOT_Courser Eye|r (Jin'Zil's Forest Magic)
     .complete -1058,3
     .mob Antlered Courser
     .isOnQuest 1058
     .maxlevel 33
 step
     .goto Stonetalon Mountains,35.96,14.57
-    >>Kill |cRXP_ENEMY_Cenarion Botanist|r (Cenarius' Legacy)
-    >>Kill |cRXP_ENEMY_Daughter of Cenarius|r (Cenarius' Legacy)
-    >>Kill |cRXP_ENEMY_Son of Cenarius|r (Cenarius' Legacy)
+    >>Kill 4 |cRXP_ENEMY_Cenarion Botanist|r (Cenarius' Legacy)
+    >>Kill 4 |cRXP_ENEMY_Daughter of Cenarius|r (Cenarius' Legacy)
+    >>Kill 4 |cRXP_ENEMY_Son of Cenarius|r (Cenarius' Legacy)
     .complete -1087,3
     .complete -1087,2
     .complete -1087,1
@@ -193,7 +193,7 @@ step
     .maxlevel 32
 step
     .goto Stonetalon Mountains,32.17,10.36
-    >>Kill |cRXP_ENEMY_Twilight Runner|r. Loot |cRXP_LOOT_Twilight Whisker|r (Jin'Zil's Forest Magic)
+    >>Kill |cRXP_ENEMY_Twilight Runner|r. Loot 5 |cRXP_LOOT_Twilight Whisker|r (Jin'Zil's Forest Magic)
     .complete -1058,2
     .mob Twilight Runner
     .isOnQuest 1058
@@ -207,7 +207,7 @@ step
     .maxlevel 33
 step
     .goto Stonetalon Mountains,35.71,18.34
-    >>Kill |cRXP_ENEMY_Sap Beast|r. Loot |cRXP_LOOT_Stonetalon Sap|r (Jin'Zil's Forest Magic)
+    >>Kill |cRXP_ENEMY_Sap Beast|r. Loot 5 |cRXP_LOOT_Stonetalon Sap|r (Jin'Zil's Forest Magic)
     .complete -1058,1
     .mob Sap Beast
     .isOnQuest 1058

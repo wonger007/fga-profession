@@ -22,7 +22,7 @@ step
     .target Mebok Mizzyrix
 step
     .goto The Barrens,60.25,32.21
-    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r or |cRXP_ENEMY_Ishamuhale|r. Loot |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
+    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r or |cRXP_ENEMY_Ishamuhale|r. Loot 5 |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
     .complete 865,1
     .mob Sunscale Scytheclaw
     .mob Ishamuhale
@@ -60,7 +60,7 @@ step
     .target Tonga Runetotem
 step
     .goto The Barrens,46.78,39.94
-    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
+    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot 8 |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
     .complete 880,1
     .mob Oasis Snapjaw
     .mob Oasis Snapjaw Hatchling
@@ -105,7 +105,7 @@ step
     .mob Mad Magglish
 step
     .goto The Barrens,47.41,33.39
-    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot 20 |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     *Deviate Hides: outside the instance, before you go in. There is more of it inside
     .complete 1486,1
     .mob Deviate Creeper
@@ -113,8 +113,8 @@ step
     .mob Deviate Lurker
 step
     .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
-    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot 6 |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    >>Open |cRXP_PICK_Serpentbloom|r. Loot 10 |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
     *Smart Drinks, Serpentbloom: outside the instance, before you go in. There is more of it inside
     .complete 1491,1
     .complete 962,1
@@ -123,10 +123,10 @@ step
     #completewith inside1
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Along the way in Wailing Caverns|r
-    >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
     .complete -1487,1
     .complete -1487,2
     .complete -1487,3
@@ -172,10 +172,10 @@ step
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Before you leave Wailing Caverns: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
-    >>Kill |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Ravager|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Viper|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Shambler|r (Deviate Eradication)
+    >>Kill 7 |cRXP_ENEMY_Deviate Dreadfang|r (Deviate Eradication)
     .complete -1487,1
     .complete -1487,2
     .complete -1487,3

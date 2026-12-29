@@ -58,7 +58,7 @@ step
     *Jammal'an the Prophet: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
 step
     .goto The Hinterlands,16.96,51.23
-    >>Open |cRXP_PICK_Lost Gryphon Egg|r. Loot |cRXP_LOOT_Lost Gryphon Egg|r (Fledgling Rescue)
+    >>Open |cRXP_PICK_Lost Gryphon Egg|r. Loot 6 |cRXP_LOOT_Lost Gryphon Egg|r (Fledgling Rescue)
     .complete 86620,1
 step
     .goto The Hinterlands,11.84,46.70

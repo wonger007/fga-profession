@@ -43,7 +43,7 @@ step
     .maxlevel 18
 step
     .goto Westfall,53.15,30.63
-    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot |cRXP_LOOT_Okra|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Rusty Harvest Golem|r or |cRXP_ENEMY_Harvest Golem|r. Loot 3 |cRXP_LOOT_Okra|r (Westfall Stew)
     .complete -38,4
     .mob Harvest Watcher
     .mob Rusty Harvest Golem
@@ -52,8 +52,8 @@ step
     .maxlevel 18
 step
     .goto Westfall,55.22,43.72
-    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Liver|r (Goretusk Liver Pie)
-    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Snout|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot 8 |cRXP_LOOT_Goretusk Liver|r (Goretusk Liver Pie)
+    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot 3 |cRXP_LOOT_Goretusk Snout|r (Westfall Stew)
     .complete -22,1
     .complete -38,3
     .mob Young Goretusk
@@ -62,7 +62,7 @@ step
     .maxlevel 17
 step
     .goto Westfall,55.22,43.72
-    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot |cRXP_LOOT_Goretusk Snout|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Young Goretusk|r or |cRXP_ENEMY_Goretusk|r. Loot 3 |cRXP_LOOT_Goretusk Snout|r (Westfall Stew)
     .complete -38,3
     .mob Young Goretusk
     .mob Goretusk
@@ -86,8 +86,8 @@ step
     .maxlevel 17
 step
     .goto Westfall,45.88,45.42
-    >>Kill |cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Vultros|r or |cRXP_ENEMY_Young Fleshripper|r. Loot |cRXP_LOOT_Stringy Vulture Meat|r (Westfall Stew)
-    >>Kill |cRXP_ENEMY_Defias Trapper|r (The People's Militia)
+    >>Kill |cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Vultros|r or |cRXP_ENEMY_Young Fleshripper|r. Loot 3 |cRXP_LOOT_Stringy Vulture Meat|r (Westfall Stew)
+    >>Kill 15 |cRXP_ENEMY_Defias Trapper|r (The People's Militia)
     .complete -38,1
     .complete -12,1
     .mob Fleshripper
@@ -98,7 +98,7 @@ step
     .maxlevel 17
 step
     .goto Westfall,45.88,45.42
-    >>Kill |cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Vultros|r or |cRXP_ENEMY_Young Fleshripper|r. Loot |cRXP_LOOT_Stringy Vulture Meat|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Vultros|r or |cRXP_ENEMY_Young Fleshripper|r. Loot 3 |cRXP_LOOT_Stringy Vulture Meat|r (Westfall Stew)
     .complete -38,1
     .mob Fleshripper
     .mob Vultros
@@ -115,8 +115,8 @@ step
     .maxlevel 17
 step
     .goto Westfall,34.67,18.42
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Murloc Eye|r (Westfall Stew)
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 3 |cRXP_LOOT_Murloc Eye|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
     .complete -38,2
     .complete -92744,1
     .mob Murloc Netter
@@ -126,7 +126,7 @@ step
     .maxlevel 17
 step
     .goto Westfall,34.67,18.42
-    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot |cRXP_LOOT_Murloc Eye|r (Westfall Stew)
+    >>Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 3 |cRXP_LOOT_Murloc Eye|r (Westfall Stew)
     .complete -38,2
     .mob Murloc Netter
     .mob Murloc Minor Oracle
@@ -136,7 +136,7 @@ step
     .maxlevel 18
 step
     .goto Westfall,45.49,21.72
-    >>Kill |cRXP_ENEMY_Defias Smuggler|r (The People's Militia)
+    >>Kill 15 |cRXP_ENEMY_Defias Smuggler|r (The People's Militia)
     .complete -12,2
     .mob Defias Smuggler
     .isOnQuest 12

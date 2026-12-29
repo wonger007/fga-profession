@@ -57,8 +57,8 @@ step
     .isQuestTurnedIn 144
 step
     .goto Redridge Mountains,23.38,27.93
-    >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot |cRXP_LOOT_Iron Pike|r (The Everstill Bridge)
-    >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot |cRXP_LOOT_Iron Rivet|r (The Everstill Bridge)
+    >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot 5 |cRXP_LOOT_Iron Pike|r (The Everstill Bridge)
+    >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot 5 |cRXP_LOOT_Iron Rivet|r (The Everstill Bridge)
     .complete -89,1
     .complete -89,2
     .mob Redridge Basher
@@ -68,8 +68,8 @@ step
     .maxlevel 26
 step
     .goto Redridge Mountains,23.38,27.93
-    >>Kill |cRXP_ENEMY_Redridge Brute|r (A Baying of Gnolls)
-    >>Kill |cRXP_ENEMY_Redridge Mystic|r (A Baying of Gnolls)
+    >>Kill 10 |cRXP_ENEMY_Redridge Brute|r (A Baying of Gnolls)
+    >>Kill 8 |cRXP_ENEMY_Redridge Mystic|r (A Baying of Gnolls)
     .complete -124,1
     .complete -124,2
     .mob Redridge Brute
@@ -110,8 +110,8 @@ step
     .maxlevel 27
 step
     .goto Redridge Mountains,47.81,41.45
-    >>Kill |cRXP_ENEMY_Greater Tarantula|r (Alther's Mill)
-    >>Go to |cRXP_PICK_Tarantula Egg|r and do what the quest asks (Alther's Mill)
+    >>Kill 12 |cRXP_ENEMY_Greater Tarantula|r (Alther's Mill)
+    >>Go to |cRXP_PICK_Tarantula Egg|r and do what the quest asks, 6 times (Alther's Mill)
     .complete -98386,1
     .complete -98386,2
     .mob Greater Tarantula
@@ -119,7 +119,7 @@ step
     .maxlevel 27
 step
     .goto Redridge Mountains,61.99,54.10
-    >>Kill |cRXP_ENEMY_Blackrock Sentry|r, |cRXP_ENEMY_Blackrock Shadowcaster|r or |cRXP_ENEMY_Blackrock Scout|r (elite, bring help). Loot |cRXP_LOOT_Battleworn Axe|r (Blackrock Menace)
+    >>Kill |cRXP_ENEMY_Blackrock Sentry|r, |cRXP_ENEMY_Blackrock Shadowcaster|r or |cRXP_ENEMY_Blackrock Scout|r (elite, bring help). Loot 10 |cRXP_LOOT_Battleworn Axe|r (Blackrock Menace)
     .complete -20,1
     .mob Blackrock Sentry
     .mob Blackrock Shadowcaster
@@ -128,15 +128,15 @@ step
     .maxlevel 27
 step
     .goto Redridge Mountains,69.70,80.90
-    >>Open |cRXP_PICK_Blackrock Supplies|r, |cRXP_PICK_Water Barrel|r or |cRXP_PICK_Meat Haunch|r. Loot |cRXP_LOOT_Blackrock Supplies|r (Blackrock Blockade)
-    >>Open |cRXP_PICK_Stolen Weapon|r or |cRXP_PICK_Weapon Rack|r. Loot |cRXP_LOOT_Stolen Weapon|r (Blackrock Blockade)
+    >>Open |cRXP_PICK_Blackrock Supplies|r, |cRXP_PICK_Water Barrel|r or |cRXP_PICK_Meat Haunch|r. Loot 10 |cRXP_LOOT_Blackrock Supplies|r (Blackrock Blockade)
+    >>Open |cRXP_PICK_Stolen Weapon|r or |cRXP_PICK_Weapon Rack|r. Loot 8 |cRXP_LOOT_Stolen Weapon|r (Blackrock Blockade)
     .complete -98387,2
     .complete -98387,1
     .isOnQuest 98387
     .maxlevel 27
 step
     .goto Redridge Mountains,53.42,59.45
-    >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Spotted Sunfish|r (Selling Fish)
+    >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot 10 |cRXP_LOOT_Spotted Sunfish|r (Selling Fish)
     .complete -127,1
     .mob Murloc Flesheater
     .mob Murloc Minor Tidecaller
@@ -186,7 +186,7 @@ step
     .maxlevel 30
 step
     .goto Redridge Mountains,53.42,59.45
-    >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot |cRXP_LOOT_Murloc Fin|r (Murloc Poachers)
+    >>Kill |cRXP_ENEMY_Murloc Flesheater|r, |cRXP_ENEMY_Murloc Minor Tidecaller|r or |cRXP_ENEMY_Murloc Tidecaller|r. Loot 8 |cRXP_LOOT_Murloc Fin|r (Murloc Poachers)
     .complete -150,1
     .mob Murloc Flesheater
     .mob Murloc Minor Tidecaller
@@ -195,7 +195,7 @@ step
     .maxlevel 26
 step
     .goto Redridge Mountains,61.99,54.10
-    >>Kill |cRXP_ENEMY_Blackrock Shadowcaster|r (elite, bring help). Loot |cRXP_LOOT_Midnight Orb|r (Shadow Magic)
+    >>Kill |cRXP_ENEMY_Blackrock Shadowcaster|r (elite, bring help). Loot 3 |cRXP_LOOT_Midnight Orb|r (Shadow Magic)
     .complete -115,1
     .mob Blackrock Shadowcaster
     .isOnQuest 115
@@ -213,7 +213,7 @@ step
     .maxlevel 30
 step
     .goto Redridge Mountains,73.96,48.69
-    >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r. Loot |cRXP_LOOT_Shadowhide Pendant|r (Solomon's Law)
+    >>Kill |cRXP_ENEMY_Shadowhide Darkweaver|r, |cRXP_ENEMY_Shadowhide Gnoll|r or |cRXP_ENEMY_Shadowhide Warrior|r. Loot 10 |cRXP_LOOT_Shadowhide Pendant|r (Solomon's Law)
     .complete -91,1
     .mob Shadowhide Darkweaver
     .mob Shadowhide Gnoll

@@ -74,8 +74,8 @@ step
     .maxlevel 23
 step
     .goto Redridge Mountains,10.21,63.92
-    >>Kill |cRXP_ENEMY_Redridge Mongrel|r (Assessing the Threat)
-    >>Kill |cRXP_ENEMY_Redridge Thrasher|r. Loot |cRXP_LOOT_Spiked Collar|r (Show of Force)
+    >>Kill 10 |cRXP_ENEMY_Redridge Mongrel|r (Assessing the Threat)
+    >>Kill |cRXP_ENEMY_Redridge Thrasher|r. Loot 5 |cRXP_LOOT_Spiked Collar|r (Show of Force)
     .complete -246,1
     .complete -98407,1
     .mob Redridge Mongrel
@@ -112,7 +112,7 @@ step
     .maxlevel 21
 step
     .goto Redridge Mountains,26.92,82.73
-    >>Kill |cRXP_ENEMY_Redridge Poacher|r (Assessing the Threat)
+    >>Kill 6 |cRXP_ENEMY_Redridge Poacher|r (Assessing the Threat)
     .complete -246,2
     .mob Redridge Poacher
     .isOnQuest 246
@@ -198,7 +198,7 @@ step
     .maxlevel 22
 step
     .goto Redridge Mountains,39.14,33.34
-    >>Kill |cRXP_ENEMY_Snarlflare|r or |cRXP_ENEMY_Black Dragon Whelp|r. Loot |cRXP_LOOT_Underbelly Whelp Scale|r (Underbelly Scales)
+    >>Kill |cRXP_ENEMY_Snarlflare|r or |cRXP_ENEMY_Black Dragon Whelp|r. Loot 6 |cRXP_LOOT_Underbelly Whelp Scale|r (Underbelly Scales)
     .complete -122,1
     .mob Snarlflare
     .mob Black Dragon Whelp
@@ -206,8 +206,8 @@ step
     .maxlevel 24
 step
     .goto Redridge Mountains,47.32,38.79
-    >>Kill |cRXP_ENEMY_Dire Condor|r. Loot |cRXP_LOOT_Tough Condor Meat|r (Redridge Goulash)
-    >>Kill |cRXP_ENEMY_Greater Tarantula|r or |cRXP_ENEMY_Chatter|r. Loot |cRXP_LOOT_Crisp Spider Meat|r (Redridge Goulash)
+    >>Kill |cRXP_ENEMY_Dire Condor|r. Loot 5 |cRXP_LOOT_Tough Condor Meat|r (Redridge Goulash)
+    >>Kill |cRXP_ENEMY_Greater Tarantula|r or |cRXP_ENEMY_Chatter|r. Loot 5 |cRXP_LOOT_Crisp Spider Meat|r (Redridge Goulash)
     .complete -92,2
     .complete -92,3
     .mob Dire Condor
@@ -234,7 +234,7 @@ step
     .isOnQuest 122
 step
     .goto Redridge Mountains,11.72,52.30
-    >>Kill |cRXP_ENEMY_Great Goretusk|r or |cRXP_ENEMY_Bellygrub|r. Loot |cRXP_LOOT_Great Goretusk Snout|r (Redridge Goulash)
+    >>Kill |cRXP_ENEMY_Great Goretusk|r or |cRXP_ENEMY_Bellygrub|r. Loot 5 |cRXP_LOOT_Great Goretusk Snout|r (Redridge Goulash)
     .complete -92,1
     .mob Great Goretusk
     .mob Bellygrub

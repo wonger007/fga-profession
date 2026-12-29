@@ -93,8 +93,8 @@ step
     .maxlevel 22
 step
     .goto The Barrens,63.83,45.85
-    >>Kill |cRXP_ENEMY_Southsea Brigand|r (Southsea Freebooters)
-    >>Kill |cRXP_ENEMY_Southsea Cannoneer|r (Southsea Freebooters)
+    >>Kill 12 |cRXP_ENEMY_Southsea Brigand|r (Southsea Freebooters)
+    >>Kill 6 |cRXP_ENEMY_Southsea Cannoneer|r (Southsea Freebooters)
     .complete -887,1
     .complete -887,2
     .mob Southsea Brigand
@@ -110,7 +110,7 @@ step
     .maxlevel 22
 step
     .goto The Barrens,61.97,45.15
-    >>Open |cRXP_PICK_Pile of Complicated Parts|r. Loot |cRXP_LOOT_Handful of Complicated Parts|r (Parts and Pieces)
+    >>Open |cRXP_PICK_Pile of Complicated Parts|r. Loot 5 |cRXP_LOOT_Handful of Complicated Parts|r (Parts and Pieces)
     .complete -97253,1
     .isOnQuest 97253
     .maxlevel 21
@@ -140,7 +140,7 @@ step
     .isQuestTurnedIn 887
 step
     .goto The Barrens,56.95,30.47
-    >>Kill |cRXP_ENEMY_Fleeting Plainstrider|r. Loot |cRXP_LOOT_Plainstrider Kidney|r (Chen's Empty Keg)
+    >>Kill |cRXP_ENEMY_Fleeting Plainstrider|r. Loot 5 |cRXP_LOOT_Plainstrider Kidney|r (Chen's Empty Keg)
     .complete -821,2
     .mob Fleeting Plainstrider
     .isOnQuest 821
@@ -154,7 +154,7 @@ step
 step
     .goto The Barrens,58.52,27.04
     >>Kill |cRXP_ENEMY_Kreenig Snarlsnout|r. Loot |cRXP_LOOT_Kreenig Snarlsnout's Tusk|r (The Disruption Ends)
-    >>Kill |cRXP_ENEMY_Razormane Defender|r (The Disruption Ends)
+    >>Kill 8 |cRXP_ENEMY_Razormane Defender|r (The Disruption Ends)
     *The Disruption Ends has more parts after this
     +Done here
     .mob Kreenig Snarlsnout
@@ -163,7 +163,7 @@ step
     .maxlevel 21
 step
     .goto The Barrens,56.91,25.08
-    >>Kill |cRXP_ENEMY_Razormane Geomancer|r (The Disruption Ends)
+    >>Kill 8 |cRXP_ENEMY_Razormane Geomancer|r (The Disruption Ends)
     .complete -872,1
     .complete -872,2
     .complete -872,3
@@ -186,14 +186,14 @@ step
     .maxlevel 20
 step
     .goto The Barrens,54.20,15.08
-    >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot |cRXP_LOOT_Prowler Claws|r (Prowlers of the Barrens)
+    >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot 7 |cRXP_LOOT_Prowler Claws|r (Prowlers of the Barrens)
     .complete -903,1
     .mob Savannah Prowler
     .isOnQuest 903
     .maxlevel 21
 step
     .goto The Barrens,54.20,15.08
-    >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot |cRXP_LOOT_Savannah Lion Tusk|r (Chen's Empty Keg)
+    >>Kill |cRXP_ENEMY_Savannah Prowler|r. Loot 5 |cRXP_LOOT_Savannah Lion Tusk|r (Chen's Empty Keg)
     .complete -821,1
     .mob Savannah Prowler
     .isOnQuest 821
@@ -264,7 +264,7 @@ step
 step
     .goto The Barrens,42.80,23.52
     >>Kill |cRXP_ENEMY_Barak Kodobane|r. Loot |cRXP_LOOT_Kodobane's Head|r (Kolkar Leaders)
-    >>Kill |cRXP_ENEMY_Kolkar Wrangler|r, |cRXP_ENEMY_Kolkar Stormer|r or |cRXP_ENEMY_Barak Kodobane|r. Loot |cRXP_LOOT_Centaur Bracers|r (Centaur Bracers)
+    >>Kill |cRXP_ENEMY_Kolkar Wrangler|r, |cRXP_ENEMY_Kolkar Stormer|r or |cRXP_ENEMY_Barak Kodobane|r. Loot 15 |cRXP_LOOT_Centaur Bracers|r (Centaur Bracers)
     .complete -850,1
     .complete -855,1
     .mob Barak Kodobane
@@ -282,7 +282,7 @@ step
     .maxlevel 22
 step
     .goto The Barrens,40.38,18.17
-    >>Kill |cRXP_ENEMY_Witchwing Roguefeather|r, |cRXP_ENEMY_Witchwing Harpy|r or |cRXP_ENEMY_Witchwing Slayer|r. Loot |cRXP_LOOT_Witchwing Talon|r (Harpy Raiders)
+    >>Kill |cRXP_ENEMY_Witchwing Roguefeather|r, |cRXP_ENEMY_Witchwing Harpy|r or |cRXP_ENEMY_Witchwing Slayer|r. Loot 8 |cRXP_LOOT_Witchwing Talon|r (Harpy Raiders)
     .complete -867,1
     .mob Witchwing Roguefeather
     .mob Witchwing Harpy
@@ -348,13 +348,13 @@ step
     .maxlevel 22
 step
     .goto The Barrens,46.68,38.76
-    >>Open |cRXP_PICK_Laden Mushroom|r. Loot |cRXP_LOOT_Fungal Spores|r (Fungal Spores)
+    >>Open |cRXP_PICK_Laden Mushroom|r. Loot 4 |cRXP_LOOT_Fungal Spores|r (Fungal Spores)
     .complete -848,1
     .isOnQuest 848
     .maxlevel 21
 step
     .goto The Barrens,46.78,39.94
-    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
+    >>Kill |cRXP_ENEMY_Oasis Snapjaw|r or |cRXP_ENEMY_Oasis Snapjaw Hatchling|r. Loot 8 |cRXP_LOOT_Altered Snapjaw Shell|r (Altered Beings)
     .complete -880,1
     .mob Oasis Snapjaw
     .mob Oasis Snapjaw Hatchling
@@ -456,7 +456,7 @@ step
     .maxlevel 21
 step
     .goto The Barrens,56.21,8.54
-    >>Open |cRXP_PICK_Tool Bucket|r. Loot |cRXP_LOOT_Nugget Slug|r (Nugget Slugs)
+    >>Open |cRXP_PICK_Tool Bucket|r. Loot 15 |cRXP_LOOT_Nugget Slug|r (Nugget Slugs)
     .complete -3922,1
     .isOnQuest 3922
     .maxlevel 21
@@ -467,7 +467,7 @@ step
     .target Wenikee Boltbucket
 step
     .goto The Barrens,39.48,14.67
-    >>Kill |cRXP_ENEMY_Witchwing Slayer|r. Loot |cRXP_LOOT_Harpy Lieutenant Ring|r (Harpy Lieutenants)
+    >>Kill |cRXP_ENEMY_Witchwing Slayer|r. Loot 6 |cRXP_LOOT_Harpy Lieutenant Ring|r (Harpy Lieutenants)
     .complete -875,1
     .mob Witchwing Slayer
     .isOnQuest 875
@@ -629,7 +629,7 @@ step
     .maxlevel 24
 step
     .goto The Barrens,61.72,33.07
-    >>Kill |cRXP_ENEMY_Savannah Matriarch|r or |cRXP_ENEMY_Savannah Patriarch|r. Loot |cRXP_LOOT_Savannah Lion Hide|r (Bruised Pride and Lion Hides)
+    >>Kill |cRXP_ENEMY_Savannah Matriarch|r or |cRXP_ENEMY_Savannah Patriarch|r. Loot 6 |cRXP_LOOT_Savannah Lion Hide|r (Bruised Pride and Lion Hides)
     .complete -95494,1
     .mob Savannah Matriarch
     .mob Savannah Patriarch
@@ -679,7 +679,7 @@ step
     .maxlevel 23
 step
     .goto The Barrens,57.28,53.67
-    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r. Loot |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
+    >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r. Loot 5 |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
     .complete -865,1
     .mob Sunscale Scytheclaw
     .isOnQuest 865
@@ -723,14 +723,14 @@ step
     .isOnQuest 3281
 step
     .goto The Barrens,48.25,32.24
-    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
+    >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot 6 |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
     .complete -1491,1
     .mob Devouring Ectoplasm
     .isOnQuest 1491
     .maxlevel 24
 step
     .goto The Barrens,47.49,32.92
-    >>Open |cRXP_PICK_Serpentbloom|r. Loot |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
+    >>Open |cRXP_PICK_Serpentbloom|r. Loot 10 |cRXP_LOOT_Serpentbloom|r (Serpentbloom)
     *Serpentbloom: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
     .complete -962,1
     .isOnQuest 962
@@ -744,7 +744,7 @@ step
     .maxlevel 23
 step
     .goto The Barrens,47.41,33.39
-    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
+    >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot 20 |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     .complete -1486,1
     .mob Deviate Creeper
     .mob Deviate Slayer
@@ -770,7 +770,7 @@ step
     .target Regthar Deathgate
 step
     .goto The Barrens,43.36,14.27
-    >>Open |cRXP_PICK_Sprung Trap|r. Loot |cRXP_LOOT_Trapped Game|r (Vrang's Game)
+    >>Open |cRXP_PICK_Sprung Trap|r. Loot 8 |cRXP_LOOT_Trapped Game|r (Vrang's Game)
     .complete -95507,1
     .isOnQuest 95507
     .maxlevel 24

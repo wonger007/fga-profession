@@ -80,7 +80,7 @@ step
     .maxlevel 26
 step
     .goto Stonetalon Mountains,76.35,43.65
-    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
+    >>Open |cRXP_PICK_Deepmoss Eggs|r. Loot 15 |cRXP_LOOT_Deepmoss Egg|r (Deepmoss Spider Eggs)
     .complete -1069,1
     .isOnQuest 1069
     .maxlevel 26

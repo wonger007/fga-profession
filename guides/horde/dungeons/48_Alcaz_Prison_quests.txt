@@ -34,9 +34,9 @@ step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
-    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
-    >>Kill |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
-    >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
+    >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
+    >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
+    >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot 8 |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
     *A Little Payback has more parts after this
     .complete -96334,1
     .mob Strashaz Soldier
@@ -125,9 +125,9 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
-    >>Kill |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
-    >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
+    >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Little Payback)
+    >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Little Payback)
+    >>Kill |cRXP_ENEMY_Alcaz Chaplain|r, |cRXP_ENEMY_Defias Truthfinder|r or |cRXP_ENEMY_Defias Mercenary|r. Loot 8 |cRXP_LOOT_Blood Red Bandana|r (Blood Red Bandanas)
     *A Little Payback has more parts after this
     .complete -96334,1
     .mob Strashaz Soldier

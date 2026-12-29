@@ -156,7 +156,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,20.65,85.00
-    >>Kill |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
+    >>Kill 3 |cRXP_ENEMY_Daggerspine Sorceress|r (Drowned Sorrows)
     .complete -664,2
     .mob Daggerspine Sorceress
     .isOnQuest 664
@@ -171,14 +171,14 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,22.57,86.91
-    >>Kill |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
+    >>Kill 10 |cRXP_ENEMY_Daggerspine Raider|r (Drowned Sorrows)
     .complete -664,1
     .mob Daggerspine Raider
     .isOnQuest 664
     .maxlevel 50
 step
     .goto Arathi Highlands,23.00,88.00
-    >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
+    >>Open |cRXP_PICK_Calcified Elven Gem|r. Loot 10 |cRXP_LOOT_Elven Gem|r (Sunken Treasure)
     .complete -666,1
     .isOnQuest 666
     .maxlevel 50

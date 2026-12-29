@@ -57,15 +57,15 @@ step
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,79.61,41.71
-    >>Kill |cRXP_ENEMY_Syndicate Shadow Mage|r. Loot |cRXP_LOOT_Vial of Innocent Blood|r (Blood of Innocents)
+    >>Kill |cRXP_ENEMY_Syndicate Shadow Mage|r. Loot 5 |cRXP_LOOT_Vial of Innocent Blood|r (Blood of Innocents)
     .complete -1066,1
     .mob Syndicate Shadow Mage
     .isOnQuest 1066
     .maxlevel 30
 step
     .goto Hillsbrad Foothills,79.71,43.17
-    >>Kill |cRXP_ENEMY_Syndicate Watchman|r (WANTED: Syndicate Personnel)
-    >>Kill |cRXP_ENEMY_Syndicate Rogue|r (WANTED: Syndicate Personnel)
+    >>Kill 10 |cRXP_ENEMY_Syndicate Watchman|r (WANTED: Syndicate Personnel)
+    >>Kill 10 |cRXP_ENEMY_Syndicate Rogue|r (WANTED: Syndicate Personnel)
     .complete -549,2
     .complete -549,1
     .mob Syndicate Watchman
@@ -88,7 +88,7 @@ step
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,64.35,33.97
-    >>Kill |cRXP_ENEMY_Gray Bear|r or |cRXP_ENEMY_Vicious Gray Bear|r. Loot |cRXP_LOOT_Gray Bear Tongue|r (Elixir of Suffering)
+    >>Kill |cRXP_ENEMY_Gray Bear|r or |cRXP_ENEMY_Vicious Gray Bear|r. Loot 10 |cRXP_LOOT_Gray Bear Tongue|r (Elixir of Suffering)
     .complete -496,1
     .mob Gray Bear
     .mob Vicious Gray Bear

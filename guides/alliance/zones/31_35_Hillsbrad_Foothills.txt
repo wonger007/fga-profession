@@ -85,21 +85,21 @@ step
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,38.80,24.62
-    >>Kill |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
+    >>Kill 8 |cRXP_ENEMY_Mountain Lion|r (Costly Menace)
     .complete -564,1
     .mob Mountain Lion
     .isOnQuest 564
     .maxlevel 42
 step
     .goto Alterac Mountains,37.12,90.07
-    >>Kill |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
+    >>Kill 10 |cRXP_ENEMY_Hulking Mountain Lion|r (Costly Menace)
     .complete -564,2
     .mob Hulking Mountain Lion
     .isOnQuest 564
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,44.55,29.36
-    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
+    >>Kill |cRXP_ENEMY_Cave Yeti|r or |cRXP_ENEMY_Ferocious Yeti|r. Loot 10 |cRXP_LOOT_Yeti Fur|r (Bartolo's Yeti Fur Cloak)
     .complete -565,4
     .mob Cave Yeti
     .mob Ferocious Yeti

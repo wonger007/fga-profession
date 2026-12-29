@@ -41,14 +41,14 @@ step
     .target Myriam Moonsinger
 step
     .goto The Barrens,47.05,91.74
-    >>Kill |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
+    >>Kill 8 |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
     .complete 6626,2
     .mob Razorfen Thornweaver
 step
     .goto The Barrens,47.30,89.89
-    >>Kill |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
-    >>Kill |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
+    >>Kill 8 |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
+    >>Kill 8 |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
     .complete 6626,1
     .complete 6626,3

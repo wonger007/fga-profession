@@ -44,15 +44,15 @@ step
     .maxlevel 53
 step
     .goto Swamp of Sorrows,63.22,84.91
-    >>Kill |cRXP_ENEMY_Marsh Flesheater|r (Threat From the Sea)
+    >>Kill 10 |cRXP_ENEMY_Marsh Flesheater|r (Threat From the Sea)
     .complete -1426,3
     .mob Marsh Flesheater
     .isOnQuest 1426
     .maxlevel 53
 step
     .goto Swamp of Sorrows,85.93,84.97
-    >>Kill |cRXP_ENEMY_Marsh Murloc|r (Threat From the Sea)
-    >>Kill |cRXP_ENEMY_Marsh Inkspewer|r (Threat From the Sea)
+    >>Kill 10 |cRXP_ENEMY_Marsh Murloc|r (Threat From the Sea)
+    >>Kill 10 |cRXP_ENEMY_Marsh Inkspewer|r (Threat From the Sea)
     .complete -1426,1
     .complete -1426,2
     .mob Marsh Murloc
@@ -86,9 +86,9 @@ step
     .maxlevel 56
 step
     .goto Swamp of Sorrows,63.22,84.91
-    >>Kill |cRXP_ENEMY_Marsh Flesheater|r (Continued Threat)
-    >>Kill |cRXP_ENEMY_Marsh Oracle|r (Continued Threat)
-    >>Kill |cRXP_ENEMY_Marsh Inkspewer|r (Continued Threat)
+    >>Kill 10 |cRXP_ENEMY_Marsh Flesheater|r (Continued Threat)
+    >>Kill 10 |cRXP_ENEMY_Marsh Oracle|r (Continued Threat)
+    >>Kill 10 |cRXP_ENEMY_Marsh Inkspewer|r (Continued Threat)
     .complete -1428,2
     .complete -1428,3
     .complete -1428,1
@@ -105,7 +105,7 @@ step
     .isOnQuest 1428
 step
     .goto Swamp of Sorrows,94.60,68.40
-    >>Kill |cRXP_ENEMY_Monstrous Crawler|r. Loot |cRXP_LOOT_Monstrous Crawler Leg|r (Fresh Meat)
+    >>Kill |cRXP_ENEMY_Monstrous Crawler|r. Loot 10 |cRXP_LOOT_Monstrous Crawler Leg|r (Fresh Meat)
     .complete -1430,1
     .mob Monstrous Crawler
     .isOnQuest 1430
@@ -179,7 +179,7 @@ step
     .isQuestTurnedIn 1444
 step
     .goto Swamp of Sorrows,80.58,47.49
-    >>Kill |cRXP_ENEMY_Enthralled Atal'ai|r (elite, bring help). Loot |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
+    >>Kill |cRXP_ENEMY_Enthralled Atal'ai|r (elite, bring help). Loot 20 |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
     .complete 1445,1
     .mob Enthralled Atal'ai
     .isOnQuest 1445

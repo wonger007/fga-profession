@@ -22,13 +22,13 @@ step
     +On my way
 step
     .goto Blasted Lands,63.33,40.83
-    >>Go to |cRXP_PICK_Servant of Allistarj|r and do what the quest asks (The Stones That Bind Us)
+    >>Go to |cRXP_PICK_Servant of Allistarj|r and do what the quest asks, 3 times (The Stones That Bind Us)
     .complete 2681,3
     .target Servant of Allistarj
     .isOnQuest 2681
 step
     .goto Blasted Lands,54.09,52.49
-    >>Go to |cRXP_PICK_Servant of Razelikh|r and do what the quest asks (The Stones That Bind Us)
+    >>Go to |cRXP_PICK_Servant of Razelikh|r and do what the quest asks, 9 times (The Stones That Bind Us)
     .complete 2681,1
     .target Servant of Razelikh
     .isOnQuest 2681
@@ -98,7 +98,7 @@ step
     .isQuestTurnedIn 96798
 step
     .goto Blasted Lands,66.02,31.69
-    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r, |cRXP_ENEMY_Shadowsworn Thug|r or |cRXP_ENEMY_Shadowsworn Adept|r. Loot |cRXP_LOOT_Infernal Chain Link|r (Chains That Bind)
+    >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r, |cRXP_ENEMY_Shadowsworn Thug|r or |cRXP_ENEMY_Shadowsworn Adept|r. Loot 5 |cRXP_LOOT_Infernal Chain Link|r (Chains That Bind)
     .complete 81917,1
     .mob Shadowsworn Cultist
     .mob Shadowsworn Thug
@@ -158,7 +158,7 @@ step
     .isOnQuest 93685
 step
     .goto Blasted Lands,40.99,40.09
-    >>Go to |cRXP_PICK_Servant of Sevine|r and do what the quest asks (The Stones That Bind Us)
+    >>Go to |cRXP_PICK_Servant of Sevine|r and do what the quest asks, 3 times (The Stones That Bind Us)
     .complete 2681,4
     .target Servant of Sevine
     .isOnQuest 2681
@@ -204,7 +204,7 @@ step
     .isOnQuest 81919
 step
     .goto Blasted Lands,43.38,10.64
-    >>Go to |cRXP_PICK_Servant of Grol|r and do what the quest asks (The Stones That Bind Us)
+    >>Go to |cRXP_PICK_Servant of Grol|r and do what the quest asks, 3 times (The Stones That Bind Us)
     *The Stones That Bind Us: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
     .complete 2681,2
     .target Servant of Grol

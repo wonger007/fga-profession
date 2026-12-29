@@ -91,7 +91,7 @@ step
     .isOnQuest 1186
 step
     .goto Stranglethorn Vale,25.00,25.20
-    >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
+    >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot 10 |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
     .complete -1107,1
     .mob Saltscale Warrior
     .mob Saltscale Forager

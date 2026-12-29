@@ -14,7 +14,7 @@ step
     +On my way
 step
     .goto Swamp of Sorrows,14.31,61.27
-    >>Kill |cRXP_ENEMY_Adolescent Whelp|r or |cRXP_ENEMY_Dreaming Whelp|r. Loot |cRXP_LOOT_Speck of Dream Dust|r (Dream Dust in the Swamp)
+    >>Kill |cRXP_ENEMY_Adolescent Whelp|r or |cRXP_ENEMY_Dreaming Whelp|r. Loot 10 |cRXP_LOOT_Speck of Dream Dust|r (Dream Dust in the Swamp)
     *Dream Dust in the Swamp: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
     .complete -1116,1
     .mob Adolescent Whelp
@@ -29,8 +29,8 @@ step
     .maxlevel 46
 step
     .goto Swamp of Sorrows,30.44,38.94
-    >>Kill |cRXP_ENEMY_Young Sawtooth Crocolisk|r (Encroaching Wildlife)
-    >>Kill |cRXP_ENEMY_Swamp Jaguar|r (Encroaching Wildlife)
+    >>Kill 8 |cRXP_ENEMY_Young Sawtooth Crocolisk|r (Encroaching Wildlife)
+    >>Kill 10 |cRXP_ENEMY_Swamp Jaguar|r (Encroaching Wildlife)
     .complete -1396,1
     .complete -1396,3
     .mob Young Sawtooth Crocolisk
@@ -39,7 +39,7 @@ step
     .maxlevel 46
 step
     .goto Swamp of Sorrows,25.38,59.33
-    >>Kill |cRXP_ENEMY_Sorrow Spinner|r (Encroaching Wildlife)
+    >>Kill 10 |cRXP_ENEMY_Sorrow Spinner|r (Encroaching Wildlife)
     .complete -1396,2
     .mob Sorrow Spinner
     .isOnQuest 1396
@@ -123,8 +123,8 @@ step
     .maxlevel 43
 step
     .goto Swamp of Sorrows,57.41,24.94
-    >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
-    >>Kill |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
+    >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot 6 |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
+    >>Kill 10 |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
     .complete -1389,1
     .complete -93429,1
     .mob Lost One Muckdweller

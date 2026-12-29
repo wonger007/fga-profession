@@ -40,8 +40,8 @@ step
     .maxlevel 27
 step
     .goto Wetlands,49.30,76.95
-    >>Kill |cRXP_ENEMY_Dragonmaw Scout|r (The Algaz Gauntlet)
-    >>Kill |cRXP_ENEMY_Dragonmaw Grunt|r (The Algaz Gauntlet)
+    >>Kill 8 |cRXP_ENEMY_Dragonmaw Scout|r (The Algaz Gauntlet)
+    >>Kill 6 |cRXP_ENEMY_Dragonmaw Grunt|r (The Algaz Gauntlet)
     .complete -455,1
     .complete -455,2
     .complete -455,3
@@ -81,20 +81,20 @@ step
     .maxlevel 28
 step
     .goto Wetlands,14.05,52.68
-    >>Open |cRXP_PICK_Khaz Modan Iron|r. Loot |cRXP_LOOT_Khaz Modan Iron|r (Spoils of War)
+    >>Open |cRXP_PICK_Khaz Modan Iron|r. Loot 30 |cRXP_LOOT_Khaz Modan Iron|r (Spoils of War)
     .complete -98197,2
     .isOnQuest 98197
     .maxlevel 28
 step
     .goto Wetlands,19.15,47.12
-    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
+    >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot 6 |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
     .complete -484,1
     .mob Young Wetlands Crocolisk
     .isOnQuest 484
     .maxlevel 28
 step
     .goto Wetlands,14.02,53.73
-    >>Open |cRXP_PICK_Khaz Modan Timber|r. Loot |cRXP_LOOT_Khaz Modan Timber|r (Spoils of War)
+    >>Open |cRXP_PICK_Khaz Modan Timber|r. Loot 6 |cRXP_LOOT_Khaz Modan Timber|r (Spoils of War)
     .complete -98197,1
     .isOnQuest 98197
     .maxlevel 28
@@ -157,14 +157,14 @@ step
     .maxlevel 27
 step
     .goto Wetlands,62.55,69.85
-    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
+    >>Kill 15 |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
     .complete -276,1
     .mob Mosshide Gnoll
     .isOnQuest 276
     .maxlevel 27
 step
     .goto Wetlands,63.79,63.21
-    >>Kill |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
+    >>Kill 10 |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
     .complete -276,2
     .mob Mosshide Mongrel
     .isOnQuest 276
@@ -184,7 +184,7 @@ step
     .maxlevel 30
 step
     .goto Wetlands,43.06,32.88
-    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot |cRXP_LOOT_Crude Flint|r (Fire Taboo)
+    >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot 9 |cRXP_LOOT_Crude Flint|r (Fire Taboo)
     .complete -277,1
     .mob Mosshide Fenrunner
     .mob Mosshide Trapper
@@ -199,7 +199,7 @@ step
 step
     .goto Wetlands,18.07,39.84
     >>Kill |cRXP_ENEMY_Gobbler|r. Loot |cRXP_LOOT_Gobbler's Head|r (Claws from the Deep)
-    >>Kill |cRXP_ENEMY_Bluegill Murloc|r (Claws from the Deep)
+    >>Kill 12 |cRXP_ENEMY_Bluegill Murloc|r (Claws from the Deep)
     .complete -279,1
     .complete -279,2
     .mob Gobbler

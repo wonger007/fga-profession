@@ -56,7 +56,7 @@ step
     .maxlevel 50
 step
     .goto Alterac Mountains,36.37,53.93
-    >>Kill |cRXP_ENEMY_Crushridge Warmonger|r (elite, bring help) (Crushridge Warmongers)
+    >>Kill 15 |cRXP_ENEMY_Crushridge Warmonger|r (elite, bring help) (Crushridge Warmongers)
     *Crushridge Warmongers: keep it, you turn it in when you go to Marshal Redpath in Hillsbrad Foothills
     .complete -504,1
     .mob Crushridge Warmonger
@@ -87,7 +87,7 @@ step
     .maxlevel 50
 step
     .goto Alterac Mountains,56.11,27.30
-    >>Kill |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
+    >>Kill 4 |cRXP_ENEMY_Argus Shadow Mage|r (Dark Council)
     *Dark Council: keep it, you turn it in when you go to Magistrate Henry Maleb in Hillsbrad Foothills
     .complete -537,1
     .complete -537,2

@@ -106,7 +106,7 @@ step
     .isOnQuest 1186
 step
     .goto Stranglethorn Vale,25.00,25.20
-    >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
+    >>Kill |cRXP_ENEMY_Saltscale Warrior|r, |cRXP_ENEMY_Saltscale Forager|r or |cRXP_ENEMY_Saltscale Hunter|r (elite, bring help). Loot 10 |cRXP_LOOT_Encrusted Tail Fin|r (Encrusted Tail Fins)
     .complete -1107,1
     .mob Saltscale Warrior
     .mob Saltscale Forager
@@ -115,7 +115,7 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,65.14,85.12
-    >>Kill |cRXP_ENEMY_Silithid Invader|r (The Swarm Grows)
+    >>Kill 5 |cRXP_ENEMY_Silithid Invader|r (The Swarm Grows)
     .complete -1147,3
     .mob Silithid Invader
     .isOnQuest 1147
@@ -132,7 +132,7 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,69.37,85.35
-    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r (The Swarm Grows)
+    >>Kill 5 |cRXP_ENEMY_Silithid Hive Drone|r (The Swarm Grows)
     .complete -1147,2
     .mob Silithid Hive Drone
     .isOnQuest 1147
@@ -140,8 +140,8 @@ step
 step
     .goto Thousand Needles,71.74,83.32
     >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Silithid Heart|r (Parts of the Swarm)
-    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Silithid Talon|r (Parts of the Swarm)
-    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot |cRXP_LOOT_Intact Silithid Carapace|r (Parts of the Swarm)
+    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot 5 |cRXP_LOOT_Silithid Talon|r (Parts of the Swarm)
+    >>Kill |cRXP_ENEMY_Silithid Hive Drone|r, |cRXP_ENEMY_Silithid Invader|r or |cRXP_ENEMY_Silithid Searcher|r. Loot 3 |cRXP_LOOT_Intact Silithid Carapace|r (Parts of the Swarm)
     *Parts of the Swarm: keep it, you turn it in when you go to Korran in The Barrens
     .complete -1148,1
     .complete -1148,2
@@ -153,7 +153,7 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,71.74,83.32
-    >>Kill |cRXP_ENEMY_Silithid Searcher|r (The Swarm Grows)
+    >>Kill 5 |cRXP_ENEMY_Silithid Searcher|r (The Swarm Grows)
     .complete -1147,1
     .mob Silithid Searcher
     .isOnQuest 1147

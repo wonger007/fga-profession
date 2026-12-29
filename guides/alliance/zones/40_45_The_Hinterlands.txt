@@ -78,28 +78,28 @@ step
     .maxlevel 56
 step
     .goto Feralas,57.79,57.94
-    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot 3 |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
     .complete -1452,3
     .mob Groddoc Ape
     .isOnQuest 1452
     .maxlevel 53
 step
     .goto Feralas,69.78,60.97
-    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
     .complete -1452,2
     .mob Grizzled Ironfur Bear
     .isOnQuest 1452
     .maxlevel 53
 step
     .goto Tanaris,44.38,40.05
-    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
+    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot 3 |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
     .complete -1452,1
     .mob Fire Roc
     .isOnQuest 1452
     .maxlevel 53
 step
     .goto The Hinterlands,46.28,66.93
-    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
+    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot 5 |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
     .complete -2880,1
     .mob Vilebranch Soothsayer
     .mob Vilebranch Axe Thrower
@@ -200,8 +200,8 @@ step
     .accept 485 >>Accept Find OOX-09/HL!
 step
     .goto The Hinterlands,57.83,42.72
-    >>Kill |cRXP_ENEMY_Jade Ooze|r (Skulk Rock Clean-up)
-    >>Kill |cRXP_ENEMY_Green Sludge|r (Skulk Rock Clean-up)
+    >>Kill 10 |cRXP_ENEMY_Jade Ooze|r (Skulk Rock Clean-up)
+    >>Kill 10 |cRXP_ENEMY_Green Sludge|r (Skulk Rock Clean-up)
     .complete 2877,2
     .complete 2877,1
     .mob Jade Ooze
@@ -231,7 +231,7 @@ step
     .isOnQuest 2944
 step
     .goto The Hinterlands,69.22,53.89
-    >>Kill |cRXP_ENEMY_Silvermane Stalker|r. Loot |cRXP_LOOT_Silvermane Stalker Flank|r (Food for Baby)
+    >>Kill |cRXP_ENEMY_Silvermane Stalker|r. Loot 5 |cRXP_LOOT_Silvermane Stalker Flank|r (Food for Baby)
     .complete -4297,1
     .mob Silvermane Stalker
     .isOnQuest 4297
@@ -243,7 +243,7 @@ step
     .isOnQuest 2989
 step
     .goto The Hinterlands,47.58,65.41
-    >>Open |cRXP_PICK_Vilebranch Totem|r. Loot |cRXP_LOOT_Vilebranch Totem|r (Repurposed Totems)
+    >>Open |cRXP_PICK_Vilebranch Totem|r. Loot 12 |cRXP_LOOT_Vilebranch Totem|r (Repurposed Totems)
     .complete 86616,1
 step
     .goto The Hinterlands,14.83,44.57

@@ -46,7 +46,7 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,71.14,53.90
-    >>Kill |cRXP_ENEMY_Rockjaw Skullthumper|r (Those Blasted Troggs!)
+    >>Kill 6 |cRXP_ENEMY_Rockjaw Skullthumper|r (Those Blasted Troggs!)
     .complete -432,1
     .mob Rockjaw Skullthumper
     .isOnQuest 432
@@ -102,7 +102,7 @@ step
     .maxlevel 14
 step
     .goto Dun Morogh,41.40,44.22
-    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
+    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
     .complete -315,1
     .isOnQuest 315
     .maxlevel 14
@@ -113,9 +113,9 @@ step
     .target Rejold Barleybrew
 step
     .goto Dun Morogh,26.35,41.21
-    >>Open |cRXP_PICK_Snowdrift|r. Loot |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
+    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
     .complete -95041,1
     .complete -412,2
     .complete -412,1
@@ -125,7 +125,7 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,23.42,51.40
-    >>Kill |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
+    >>Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
     +Frostmane Hold: part 1 done
     .mob Frostmane Headhunter
     .isOnQuest 287
@@ -235,15 +235,15 @@ step
     .isQuestTurnedIn 413
 step
     .goto Dun Morogh,74.87,56.74
-    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
+    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
     .complete -95212,1
     .mob Elder Snow Leopard
     .isOnQuest 95212
     .maxlevel 15
 step
     .goto Dun Morogh,72.58,53.85
-    >>Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
-    >>Kill |cRXP_ENEMY_Rockjaw Bonesnapper|r (The Public Servant)
+    >>Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
+    >>Kill 10 |cRXP_ENEMY_Rockjaw Bonesnapper|r (The Public Servant)
     .complete -95214,1
     .complete -433,1
     .mob Rockjaw Ambusher
@@ -252,7 +252,7 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,71.80,52.36
-    >>Kill |cRXP_ENEMY_Rockjaw Bonesnapper|r (The Public Servant)
+    >>Kill 10 |cRXP_ENEMY_Rockjaw Bonesnapper|r (The Public Servant)
     .complete -433,1
     .mob Rockjaw Bonesnapper
     .isOnQuest 433
@@ -312,7 +312,7 @@ step
     .target Tundra MacGrann
 step
     .goto Dun Morogh,31.53,44.65
-    >>Buy |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
+    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     >>Buy |cRXP_LOOT_Shiny Bauble|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     *Fishin' Time: keep it, you turn it in when you go to Gilbert Gray in Stormwind City
     .complete -95065,2
@@ -356,7 +356,7 @@ step
     .maxlevel 18
 step
     .goto Dun Morogh,77.36,61.31
-    >>Kill |cRXP_ENEMY_Dark Iron Spy|r (Nip 'Em in the Bud)
+    >>Kill 10 |cRXP_ENEMY_Dark Iron Spy|r (Nip 'Em in the Bud)
     .complete -96390,1
     .mob Dark Iron Spy
     .isOnQuest 96390

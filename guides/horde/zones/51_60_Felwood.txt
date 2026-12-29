@@ -65,7 +65,7 @@ step
     .isQuestTurnedIn 8460
 step
     .goto Felwood,49.64,84.69
-    >>Kill |cRXP_ENEMY_Felpaw Wolf|r. Loot |cRXP_LOOT_Putrescent Wolf Organs|r (A Sampling of Putrescence)
+    >>Kill |cRXP_ENEMY_Felpaw Wolf|r. Loot 10 |cRXP_LOOT_Putrescent Wolf Organs|r (A Sampling of Putrescence)
     .complete 86577,2
     .mob Felpaw Wolf
 step
@@ -75,12 +75,12 @@ step
     .target Maybess Riverbreeze
 step
     .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r. Loot 8 |cRXP_LOOT_Putrescent Bear Organs|r (A Sampling of Putrescence)
     .complete 86577,1
     .mob Angerclaw Mauler
 step
     .goto Felwood,44.20,65.29
-    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot |cRXP_LOOT_Silvery Claws|r (Silver Heart)
+    >>Kill |cRXP_ENEMY_Angerclaw Mauler|r or |cRXP_ENEMY_Felpaw Scavenger|r. Loot 11 |cRXP_LOOT_Silvery Claws|r (Silver Heart)
     .complete 4084,1
     .mob Angerclaw Mauler
     .mob Felpaw Scavenger
@@ -161,8 +161,8 @@ step
 step
     .goto Felwood,41.03,41.96
     >>Explore the craters in Shatter Scar Vale (Verifying the Corruption)
-    >>Kill |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
-    >>Kill |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
+    >>Kill 2 |cRXP_ENEMY_Entropic Beast|r (Verifying the Corruption)
+    >>Kill 2 |cRXP_ENEMY_Entropic Horror|r (Verifying the Corruption)
     .complete 5156,1
     .complete 5156,2
     .complete 5156,3
@@ -177,7 +177,7 @@ step
     .isOnQuest 4084
 step
     .goto Felwood,58.06,20.35
-    >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
+    >>Kill |cRXP_ENEMY_Warpwood Moss Flayer|r, |cRXP_ENEMY_Warpwood Shredder|r or |cRXP_ENEMY_Dessecus|r (elite, bring help). Loot 15 |cRXP_LOOT_Blood Amber|r (Cleansing Felwood)
     .complete 4102,1
     .mob Warpwood Moss Flayer
     .mob Warpwood Shredder
@@ -227,9 +227,9 @@ step
     .isOnQuest 87346
 step
     .goto Felwood,62.67,9.94
-    >>Kill |cRXP_ENEMY_Deadwood Den Watcher|r (Deadwood of the North)
-    >>Kill |cRXP_ENEMY_Deadwood Avenger|r (Deadwood of the North)
-    >>Kill |cRXP_ENEMY_Deadwood Shaman|r (Deadwood of the North)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Den Watcher|r (Deadwood of the North)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Avenger|r (Deadwood of the North)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Shaman|r (Deadwood of the North)
     .complete 8461,1
     .complete 8461,2
     .complete 8461,3
@@ -251,12 +251,12 @@ step
     .isOnQuest 87346
 step
     .goto Winterspring,38.94,36.31
-    >>Kill |cRXP_ENEMY_Ragged Owlbeast|r (Wild Guardians)
+    >>Kill 15 |cRXP_ENEMY_Ragged Owlbeast|r (Wild Guardians)
     .complete 4521,2
     .mob Ragged Owlbeast
 step
     .goto Winterspring,55.54,28.59
-    >>Kill |cRXP_ENEMY_Raging Owlbeast|r (Wild Guardians)
+    >>Kill 15 |cRXP_ENEMY_Raging Owlbeast|r (Wild Guardians)
     .complete 4521,1
     .mob Raging Owlbeast
 step
@@ -376,7 +376,7 @@ step
     .isOnQuest 5242
 step
     .goto Winterspring,64.95,60.29
-    >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r (Wild Guardians)
+    >>Kill 13 |cRXP_ENEMY_Moontouched Owlbeast|r (Wild Guardians)
     .complete 4741,1
     .mob Moontouched Owlbeast
 step
@@ -402,7 +402,7 @@ step
     .complete 84397,1
 step
     .goto Winterspring,64.77,20.84
-    >>Kill |cRXP_ENEMY_Berserk Owlbeast|r (Wild Guardians)
+    >>Kill 10 |cRXP_ENEMY_Berserk Owlbeast|r (Wild Guardians)
     .complete 4721,1
     .mob Berserk Owlbeast
 step

@@ -48,7 +48,7 @@ step
     .maxlevel 52
 step
     .goto Swamp of Sorrows,71.20,12.00
-    >>Kill |cRXP_ENEMY_Shadow Panther|r. Loot |cRXP_LOOT_Shadow Panther Heart|r (Nothing But The Truth)
+    >>Kill |cRXP_ENEMY_Shadow Panther|r. Loot 5 |cRXP_LOOT_Shadow Panther Heart|r (Nothing But The Truth)
     .complete -1383,1
     .mob Shadow Panther
     .isOnQuest 1383
