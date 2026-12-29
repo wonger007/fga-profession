@@ -62,7 +62,7 @@ step
     .isQuestTurnedIn 1448
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin -94894,1 >>Turn in The Twilight Threat if you have it
     .target Highlord Bolvar Fordragon
     .isOnQuest 94894

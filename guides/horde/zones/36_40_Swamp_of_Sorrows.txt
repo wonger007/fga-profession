@@ -18,13 +18,13 @@ step
     +On my way
 step
     .goto Swamp of Sorrows,44.70,57.21
-    >>Talk to |cRXP_FRIENDLY_Dar|r
+    >>Talk to |cRXP_FRIENDLY_Dar|r in Stonard, in or next to the inn
     .accept 698 >>Accept Lack of Surplus
     .target Dar
     .maxlevel 50
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .accept 1424 >>Accept Pool of Tears (level 38)
     .target Fel'zerul
     *Pool of Tears: needed for quests in The Temple of Atal'Hakkar
@@ -76,7 +76,7 @@ step
     .target Tok'Kar
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .turnin -1424,1 >>Turn in Pool of Tears
     .target Fel'zerul
 step
@@ -93,7 +93,7 @@ step
     .isQuestTurnedIn 624
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
     .turnin -1392 >>Turn in Noboru the Cudgel
     .target Magtoor

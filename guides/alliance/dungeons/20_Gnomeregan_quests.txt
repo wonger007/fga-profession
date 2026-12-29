@@ -49,7 +49,7 @@ step
     .target Gnoarn
 step
     .goto Dun Morogh,45.89,49.39
-    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
     .turnin 2927 >>Turn in The Day After
     .accept 2926 >>Accept Gnogaine
     .target Ozzie Togglevolt
@@ -62,7 +62,7 @@ step
     .target Irradiated Invader
 step
     .goto Dun Morogh,45.89,49.39
-    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
     .turnin 2926 >>Turn in Gnogaine
     .accept 2962 >>Accept The Only Cure is More Green Glow
     .target Ozzie Togglevolt
@@ -198,7 +198,7 @@ step
     .mob Irradiated Horror
 step
     .goto Dun Morogh,45.89,49.39
-    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
     .turnin 2962 >>Turn in The Only Cure is More Green Glow
     .target Ozzie Togglevolt
 step
@@ -233,6 +233,6 @@ step
     .target Shoni the Shilent
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .turnin 2904 >>Turn in A Fine Mess
     .target Scooty

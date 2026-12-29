@@ -17,24 +17,24 @@ step
     +On my way
 step
     .goto Winterspring,61.86,38.23
-    >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r
+    >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r in Everlook
     .accept 97490 >>Accept Halt the Hail
     .target Umaron Stragarelm
 step
     .goto Winterspring,61.92,38.30
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r in Everlook
     .accept 969 >>Accept Luck Be With You
     .target Witch Doctor Mau'ari
 step
     .goto Winterspring,61.93,38.38
-    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
+    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r in Everlook
     .accept 5056 >>Accept Shy-Rotam
     .target Storm Shadowhoof
     *Only if you have done Brumeran of the Chillwind (5055, in the 51-55 guide)
     .isQuestTurnedIn 5055
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .accept 4907 >>Accept Tinkee Steamboil (level 57)
     .target Felnok Steelspring
     *Tinkee Steamboil: keep it, you turn it in when you go to Tinkee Steamboil in Burning Steppes
@@ -43,32 +43,32 @@ step
     .isQuestTurnedIn 4810
 step
     .goto Winterspring,61.36,38.83
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r in Everlook
     .turnin -93197,1 >>Turn in Mending Communications if you have it
     .target Innkeeper Vizzie
     .isOnQuest 93197
 step
     .goto Winterspring,61.36,38.83
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r in Everlook
     .accept 93406 >>Accept Unfrozen Deliveries
     .target Innkeeper Vizzie
     *Only if you have done Mending Communications (93197, starts in Mount Hyjal)
     .isQuestTurnedIn 93197
 step
     .goto Winterspring,60.75,37.78
-    >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r
+    >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r in Everlook
     .accept 92859 >>Accept Shroud of the Winter Wilds
     .target Evie Whirlbrew
 step
     .goto Winterspring,61.32,36.90
-    >>Talk to |cRXP_FRIENDLY_Nami|r
+    >>Talk to |cRXP_FRIENDLY_Nami|r in Everlook
     .turnin -84211,1 >>Turn in Poacher's Den if you have it
     .turnin -84138,1 >>Turn in Frosty Favors if you have it
     .target Nami
     .isOnQuest 84211,84138
 step
     .goto Winterspring,61.32,36.90
-    >>Talk to |cRXP_FRIENDLY_Nami|r
+    >>Talk to |cRXP_FRIENDLY_Nami|r in Everlook
     .accept 84146 >>Accept Red Bag Blues
     .target Nami
     *Red Bag Blues: keep it, you turn it in when you go to Red Bag in Burning Steppes
@@ -76,7 +76,7 @@ step
     .isQuestTurnedIn 84138
 step
     .goto Winterspring,61.32,36.90
-    >>Talk to |cRXP_FRIENDLY_Nami|r
+    >>Talk to |cRXP_FRIENDLY_Nami|r in Everlook
     .turnin -92008,1 >>Turn in Premiere Parts if you have it
     .target Nami
     .isOnQuest 92008
@@ -207,50 +207,50 @@ step
     .isQuestTurnedIn 5087
 step
     .goto Winterspring,61.93,38.38
-    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
+    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r in Everlook
     .turnin 5056 >>Turn in Shy-Rotam
     .target Storm Shadowhoof
     .isOnQuest 5056
 step
     .goto Winterspring,61.93,38.38
-    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
+    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r in Everlook
     .accept 5057 >>Accept Past Endeavors
     .target Storm Shadowhoof
     .isQuestTurnedIn 5056
 step
     .goto Winterspring,61.93,38.38
-    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r
+    >>Talk to |cRXP_FRIENDLY_Storm Shadowhoof|r in Everlook
     .turnin 5057 >>Turn in Past Endeavors
     .target Storm Shadowhoof
     .isOnQuest 5057
 step
     .goto Winterspring,61.92,38.30
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r in Everlook
     .turnin 969 >>Turn in Luck Be With You
     .accept 975 >>Accept Cache of Mau'ari
     .turnin 975 >>Turn in Cache of Mau'ari
     .target Witch Doctor Mau'ari
 step
     .goto Winterspring,61.86,38.23
-    >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r
+    >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r in Everlook
     .turnin 97490 >>Turn in Halt the Hail
     .target Umaron Stragarelm
 step
     .goto Winterspring,61.36,38.83
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r in Everlook
     .turnin 93406 >>Turn in Unfrozen Deliveries
     .target Innkeeper Vizzie
     .isOnQuest 93406
 step
     .goto Winterspring,61.36,38.83
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r in Everlook
     .accept 93269 >>Accept Top of the Post
     .target Innkeeper Vizzie
     *Top of the Post: keep it, you turn it in when you go to Sebelia in Mount Hyjal
     .isQuestTurnedIn 93406
 step
     .goto Winterspring,60.75,37.78
-    >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r
+    >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r in Everlook
     .turnin 92859 >>Turn in Shroud of the Winter Wilds
     .target Evie Whirlbrew
 step

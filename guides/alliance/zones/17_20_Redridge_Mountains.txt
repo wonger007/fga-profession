@@ -20,7 +20,7 @@ step
     +On my way
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .accept 89 >>Accept The Everstill Bridge
     .target Foreman Oslow
     *Only if you have done The Lost Tools (125, in the 12-15 guide)
@@ -28,13 +28,13 @@ step
     .maxlevel 26
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .turnin -119,1 >>Turn in Return to Verner if you have it
     .target Verner Osgood
     .isOnQuest 119
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .accept 124 >>Accept A Baying of Gnolls
     .target Verner Osgood
     *Only if you have done Return to Verner (119, starts in Elwynn Forest)
@@ -42,14 +42,14 @@ step
     .maxlevel 26
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin -144,1 >>Turn in Messenger to Westfall if you have it
     .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
     .target Magistrate Solomon
     .isOnQuest 144,146
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .accept 145 >>Accept Messenger to Darkshire (level 18)
     .target Magistrate Solomon
     *Messenger to Darkshire: keep it, you turn it in when you go to Lord Ello Ebonlocke in Duskwood
@@ -78,32 +78,32 @@ step
     .maxlevel 26
 step
     .goto Redridge Mountains,22.63,47.38
-    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
+    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r in Lakeshire
     .accept 127 >>Accept Selling Fish
     .target Dockmaster Baren
     .maxlevel 27
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .turnin -124,1 >>Turn in A Baying of Gnolls
     .target Verner Osgood
     .isOnQuest 124
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .turnin -89,1 >>Turn in The Everstill Bridge
     .target Foreman Oslow
     .isOnQuest 89
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .accept 98386 >>Accept Alther's Mill
     .target Foreman Oslow
     .isQuestTurnedIn 89
     .maxlevel 27
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .accept 20 >>Accept Blackrock Menace (level 18)
     .accept 98387 >>Accept Blackrock Blockade (level 18)
     .target Marshal Marris
@@ -145,19 +145,19 @@ step
     .maxlevel 27
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .turnin -20,1 >>Turn in Blackrock Menace
     .turnin -98387,1 >>Turn in Blackrock Blockade
     .target Marshal Marris
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .turnin -98386,1 >>Turn in Alther's Mill
     .target Foreman Oslow
     .isOnQuest 98386
 step
     .goto Redridge Mountains,22.63,47.38
-    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
+    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r in Lakeshire
     .turnin -127,1 >>Turn in Selling Fish
     .target Dockmaster Baren
 step
@@ -166,19 +166,19 @@ step
     .xp 20
 step
     .goto Redridge Mountains,22.63,47.38
-    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
+    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r in Lakeshire
     .accept 150 >>Accept Murloc Poachers
     .target Dockmaster Baren
     .maxlevel 26
 step
     .goto Redridge Mountains,24.63,44.26
-    >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r
+    >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r in Lakeshire, in the town hall
     .accept 91 >>Accept Solomon's Law
     .target Bailiff Conacher
     .maxlevel 30
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .accept 115 >>Accept Shadow Magic
     .target Marshal Marris
     .isQuestTurnedIn 20
@@ -238,16 +238,16 @@ step
     .isOnQuest 248
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .turnin -115,1 >>Turn in Shadow Magic
     .target Marshal Marris
 step
     .goto Redridge Mountains,24.63,44.26
-    >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r
+    >>Talk to |cRXP_FRIENDLY_Bailiff Conacher|r in Lakeshire, in the town hall
     .turnin -91,1 >>Turn in Solomon's Law
     .target Bailiff Conacher
 step
     .goto Redridge Mountains,22.63,47.38
-    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r
+    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r in Lakeshire
     .turnin -150,1 >>Turn in Murloc Poachers
     .target Dockmaster Baren

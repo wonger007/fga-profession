@@ -13,7 +13,7 @@ step
     .xp 37
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin -1240,1 >>Turn in The Troll Witchdoctor if you have it
     .target Kin'weelay
     .isOnQuest 1240
@@ -26,25 +26,25 @@ step
     .maxlevel 50
 step
     .goto Dustwallow Marsh,36.29,31.41
-    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
+    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r in Brackenwall Village
     .accept 1166 >>Accept Overlord Mok'Morokk's Concern (level 38)
     .target Overlord Mok'Morokk
     .maxlevel 53
 step
     .goto Dustwallow Marsh,36.40,30.85
-    >>Talk to |cRXP_FRIENDLY_Krak|r
+    >>Talk to |cRXP_FRIENDLY_Krak|r in Brackenwall Village
     .accept 98192 >>Accept Skin Careful, Skin Sharp (level 38)
     .target Krak
     .maxlevel 53
 step
     .goto Dustwallow Marsh,37.37,31.39
-    >>Talk to |cRXP_FRIENDLY_Tharg|r
+    >>Talk to |cRXP_FRIENDLY_Tharg|r in Brackenwall Village
     .accept 1168 >>Accept Army of the Black Dragon (level 38)
     .target Tharg
     .maxlevel 53
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .accept 1169 >>Accept Identifying the Brood (level 38)
     .target Draz'Zilb
     .maxlevel 53
@@ -108,52 +108,52 @@ step
     .maxlevel 50
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .turnin -1169,1 >>Turn in Identifying the Brood
     .target Draz'Zilb
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .accept 1170 >>Accept The Brood of Onyxia (level 38)
     .target Draz'Zilb
     .isQuestTurnedIn 1169
 step
     .goto Dustwallow Marsh,37.37,31.39
-    >>Talk to |cRXP_FRIENDLY_Tharg|r
+    >>Talk to |cRXP_FRIENDLY_Tharg|r in Brackenwall Village
     .turnin -1168,1 >>Turn in Army of the Black Dragon
     .target Tharg
 step
     .goto Dustwallow Marsh,36.40,30.85
-    >>Talk to |cRXP_FRIENDLY_Krak|r
+    >>Talk to |cRXP_FRIENDLY_Krak|r in Brackenwall Village
     .turnin -98192,1 >>Turn in Skin Careful, Skin Sharp
     .target Krak
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .turnin -1261,1 >>Turn in Marg Speaks
     .target Nazeer Bloodpike
     .isOnQuest 1261
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .accept 1262 >>Accept Report to Zor
     .target Nazeer Bloodpike
     *Report to Zor: keep it, you turn it in when you go to Zor Lonetree in Orgrimmar
     .isQuestTurnedIn 1261
 step
     .goto Dustwallow Marsh,36.29,31.41
-    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
+    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r in Brackenwall Village
     .turnin -1166,1 >>Turn in Overlord Mok'Morokk's Concern
     .turnin -1170 >>Turn in The Brood of Onyxia
     .target Overlord Mok'Morokk
 step
     .goto Dustwallow Marsh,36.29,31.41
-    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
+    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r in Brackenwall Village
     .accept 1171 >>Accept The Brood of Onyxia (level 38)
     .target Overlord Mok'Morokk
     .isQuestTurnedIn 1170
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .turnin -1171 >>Turn in The Brood of Onyxia
     .target Draz'Zilb

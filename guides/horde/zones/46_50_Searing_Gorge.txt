@@ -159,13 +159,13 @@ step
     .isOnQuest 3463
 step
     .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .turnin 3906 >>Turn in Disharmony of Flame
     .target Thunderheart
     .isOnQuest 3906
 step
     .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .accept 7201 >>Accept The Last Element (level 48)
     .target Shadowmage Vivian Lagrave
     *The Last Element: a quest of Blackrock Depths, done there or close by

@@ -18,13 +18,13 @@ step
     +On my way
 step
     .goto Feralas,75.94,42.74
-    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r at Camp Mojache
     .accept 2973 >>Accept A New Cloak's Sheen
     .target Krueg Skullsplitter
     .maxlevel 56
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
     .turnin -95033,1 >>Turn in On the Other Side if you have it
     .accept 3121 >>Accept A Strange Request
@@ -32,7 +32,7 @@ step
     *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3123 >>Accept Testing the Vessel
     .target Witch Doctor Uzer'i
     *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
@@ -57,26 +57,26 @@ step
     .maxlevel 58
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin -3123,1 >>Turn in Testing the Vessel
     .target Witch Doctor Uzer'i
     .isOnQuest 3123
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3124 >>Accept Hippogryph Muisek
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3123
     .maxlevel 58
 step
     .goto Feralas,74.43,42.91
-    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r at Camp Mojache
     .accept 2822 >>Accept The Mark of Quality
     .target Jangdor Swiftstrider
     .maxlevel 57
 step
     .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r at Camp Mojache
     .accept 7730 >>Accept Zukk'ash Infestation
     .target Hadoken Swiftstrider
     *Only if you have done The Battle Plans (2903, in the 39-40 guide)
@@ -84,7 +84,7 @@ step
     .maxlevel 56
 step
     .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r at Camp Mojache
     .accept 7731 >>Accept Stinglasher
     .target Hadoken Swiftstrider
     *Only if you have done The Battle Plans (2903, in the 39-40 guide)
@@ -92,19 +92,19 @@ step
     .maxlevel 58
 step
     .goto Feralas,75.94,42.74
-    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r at Camp Mojache
     .turnin -2973,1 >>Turn in A New Cloak's Sheen
     .target Krueg Skullsplitter
 step
     .goto Feralas,75.94,42.74
-    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r at Camp Mojache
     .accept 2974 >>Accept A Grim Discovery
     .target Krueg Skullsplitter
     .isQuestTurnedIn 2973
     .maxlevel 56
 step
     .goto Feralas,75.80,43.58
-    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r at Camp Mojache
     .accept 2980 >>Accept The Ogres of Feralas
     .target Rok Orhan
     *Only if you have done The Ogres of Feralas (2975, in the 39-40 guide)
@@ -112,7 +112,7 @@ step
     .maxlevel 55
 step
     .goto Feralas,75.80,43.58
-    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r at Camp Mojache
     .accept 2979 >>Accept Dark Ceremony
     .target Rok Orhan
     *Only if you have done The Gordunni Scroll (2978, in the 39-40 guide)
@@ -208,13 +208,13 @@ step
     .maxlevel 56
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin -3124,1 >>Turn in Hippogryph Muisek
     .target Witch Doctor Uzer'i
     .isOnQuest 3124
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3125 >>Accept Faerie Dragon Muisek
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3124
@@ -238,56 +238,56 @@ step
     .maxlevel 56
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin -3125,1 >>Turn in Faerie Dragon Muisek
     .target Witch Doctor Uzer'i
     .isOnQuest 3125
 step
     .goto Feralas,75.80,43.58
-    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r at Camp Mojache
     .turnin -2980,1 >>Turn in The Ogres of Feralas
     .target Rok Orhan
     .isOnQuest 2980
 step
     .goto Feralas,75.80,43.58
-    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r at Camp Mojache
     .turnin -2979,1 >>Turn in Dark Ceremony
     .target Rok Orhan
     .isOnQuest 2979
 step
     .goto Feralas,75.80,43.58
-    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r
+    >>Talk to |cRXP_FRIENDLY_Rok Orhan|r at Camp Mojache
     .accept 3002 >>Accept The Gordunni Orb
     .target Rok Orhan
     *The Gordunni Orb: keep it, you turn it in when you go to Uthel'nay in Orgrimmar
     .isQuestTurnedIn 2979
 step
     .goto Feralas,75.94,42.74
-    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r at Camp Mojache
     .turnin -2974,1 >>Turn in A Grim Discovery
     .target Krueg Skullsplitter
 step
     .goto Feralas,75.94,42.74
-    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r
+    >>Talk to |cRXP_FRIENDLY_Krueg Skullsplitter|r at Camp Mojache
     .accept 2976 >>Accept A Grim Discovery
     .target Krueg Skullsplitter
     *A Grim Discovery: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
     .isQuestTurnedIn 2974
 step
     .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r at Camp Mojache
     .turnin -7730,1 >>Turn in Zukk'ash Infestation
     .target Hadoken Swiftstrider
     .isOnQuest 7730
 step
     .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r at Camp Mojache
     .turnin -7731,1 >>Turn in Stinglasher
     .target Hadoken Swiftstrider
     .isOnQuest 7731
 step
     .goto Feralas,74.43,42.91
-    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r at Camp Mojache
     .turnin -2822,1 >>Turn in The Mark of Quality
     .target Jangdor Swiftstrider
 step
@@ -296,7 +296,7 @@ step
     .xp 45
 step
     .goto Feralas,74.43,42.91
-    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r at Camp Mojache
     .accept 7734 >>Accept Improved Quality
     .target Jangdor Swiftstrider
     .isQuestTurnedIn 2822
@@ -336,12 +336,12 @@ step
     .target Zorbin Fandazzle
 step
     .goto Feralas,74.43,42.91
-    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Jangdor Swiftstrider|r at Camp Mojache
     .turnin -7734 >>Turn in Improved Quality
     .target Jangdor Swiftstrider
 step
     .goto Feralas,74.91,42.46
-    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r
+    >>Talk to |cRXP_FRIENDLY_Hadoken Swiftstrider|r at Camp Mojache
     .accept 7732 >>Accept Zukk'ash Report
     .target Hadoken Swiftstrider
     *Zukk'ash Report: keep it, you turn it in when you go to Zilzibin Drumlore in Orgrimmar

@@ -46,13 +46,13 @@ step
     .maxlevel 21
 step
     .goto Westfall,51.53,32.31
-    >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r at Saldean's Farm
     .accept 92909 >>Accept Harvesting the Harvesters
     .target Ozwin Ironsprocket
     .maxlevel 21
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 13 >>Accept The People's Militia
     .target Gryan Stoutmantle
     *Only if you have done The People's Militia (12, in the 9-10 guide)
@@ -60,19 +60,19 @@ step
     .maxlevel 20
 step
     .goto Westfall,56.42,47.62
-    >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r
+    >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r in Sentinel Hill
     .accept 102 >>Accept Patrolling Westfall
     .target Captain Danuvin
     .maxlevel 20
 step
     .goto Westfall,53.98,52.98
-    >>Talk to |cRXP_FRIENDLY_Scout Galiaan|r
+    >>Talk to |cRXP_FRIENDLY_Scout Galiaan|r in Sentinel Hill
     .accept 153 >>Accept Red Leather Bandanas
     .target Scout Galiaan
     .maxlevel 21
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92745 >>Accept The State of the Mines
     .target Alba Fairmoon
     *The State of the Mines: needed for quests in The Deadmines
@@ -101,7 +101,7 @@ step
     .maxlevel 21
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .accept 103 >>Accept Keeper of the Flame
     .target Captain Grayson
     .maxlevel 22
@@ -214,34 +214,34 @@ step
     .maxlevel 22
 step
     .goto Westfall,51.53,32.31
-    >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Ozwin Ironsprocket|r at Saldean's Farm
     .turnin -92909,1 >>Turn in Harvesting the Harvesters
     .target Ozwin Ironsprocket
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -13,1 >>Turn in The People's Militia
     .target Gryan Stoutmantle
     .isOnQuest 13
 step
     .goto Westfall,56.42,47.62
-    >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r
+    >>Talk to |cRXP_FRIENDLY_Captain Danuvin|r in Sentinel Hill
     .turnin -102,1 >>Turn in Patrolling Westfall
     .target Captain Danuvin
 step
     .goto Westfall,53.98,52.98
-    >>Talk to |cRXP_FRIENDLY_Scout Galiaan|r
+    >>Talk to |cRXP_FRIENDLY_Scout Galiaan|r in Sentinel Hill
     .turnin -153,1 >>Turn in Red Leather Bandanas
     .target Scout Galiaan
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin -92745,1 >>Turn in The State of the Mines
     .target Alba Fairmoon
     .isOnQuest 92745
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92747 >>Accept Moonbrook Espionage
     .target Alba Fairmoon
     *Moonbrook Espionage: needed for quests in The Deadmines
@@ -255,18 +255,18 @@ step
     .maxlevel 21
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .turnin -103,1 >>Turn in Keeper of the Flame
     .target Captain Grayson
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin -92747,1 >>Turn in Moonbrook Espionage
     .target Alba Fairmoon
     .isOnQuest 92747
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92748 >>Accept Explosive Consultation
     .target Alba Fairmoon
     *Explosive Consultation: keep it, you turn it in when you go to Sprite Jumpsprocket in Stormwind City
@@ -278,13 +278,13 @@ step
     .xp 14
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin -92752,1 >>Turn in Explosive Consultation if you have it
     .target Alba Fairmoon
     .isOnQuest 92752
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92753 >>Accept Destruction in Deadmines
     .target Alba Fairmoon
     *Destruction in Deadmines: done inside The Deadmines. Pick it up now, finish it with a group
@@ -293,14 +293,14 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 14 >>Accept The People's Militia
     .target Gryan Stoutmantle
     .isQuestTurnedIn 13
     .maxlevel 23
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -132,1 >>Turn in The Defias Brotherhood if you have it
     .turnin -141,1 >>Turn in The Defias Brotherhood if you have it
     .turnin -143,1 >>Turn in Messenger to Westfall if you have it
@@ -310,7 +310,7 @@ step
     *The Defias Brotherhood: needed for quests in The Deadmines
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 142 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
     *The Defias Brotherhood: needed for quests in The Deadmines
@@ -319,7 +319,7 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 135 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
     *The Defias Brotherhood: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
@@ -328,7 +328,7 @@ step
     .isQuestTurnedIn 132
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 144 >>Accept Messenger to Westfall
     .target Gryan Stoutmantle
     *Messenger to Westfall: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
@@ -343,13 +343,13 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -142,1 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
     .isOnQuest 142
 step
     .goto Westfall,55.68,47.50
-    >>Talk to |cRXP_FRIENDLY_The Defias Traitor|r
+    >>Talk to |cRXP_FRIENDLY_The Defias Traitor|r in Sentinel Hill
     .accept 155 >>Accept The Defias Brotherhood
     .target The Defias Traitor
     *The Defias Brotherhood: needed for quests in The Deadmines
@@ -363,13 +363,13 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -155,1 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
     .isOnQuest 155
 step
     .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the tower
     .accept 214 >>Accept Red Silk Bandanas
     .target Scout Riell
     *Red Silk Bandanas: a quest of The Deadmines, done there or close by
@@ -434,13 +434,13 @@ step
     .maxlevel 23
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -14,1 >>Turn in The People's Militia
     .target Gryan Stoutmantle
     .isOnQuest 14
 step
     .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the tower
     .turnin -214,1 >>Turn in Red Silk Bandanas
     .target Scout Riell
     .isOnQuest 214

@@ -22,12 +22,12 @@ step
     .target Shylamiir
 step
     .goto Hillsbrad Foothills,48.33,60.03
-    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
+    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r in Southshore
     .accept 92432 >>Accept An Alarming Request (level 30)
     .target Emissary Jacques
 step
     .goto Alterac Mountains,14.15,60.05
-    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r in the City of Dalaran
     .accept 96603 >>Accept Unstable Magic (level 48)
     .target Archmage Celindra
 step
@@ -85,7 +85,7 @@ step
     .mob Mana Echo
 step
     .goto Alterac Mountains,14.15,60.05
-    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r in the City of Dalaran
     .turnin 96603 >>Turn in Unstable Magic
     .target Archmage Celindra
 step

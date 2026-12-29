@@ -91,7 +91,7 @@ step
     .isOnQuest 97292
 step
     .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .accept 1013 >>Accept The Book of Ur
     .target Keeper Bel'dugur
     *The Book of Ur: done inside Shadowfang Keep. Pick it up now, finish it with a group

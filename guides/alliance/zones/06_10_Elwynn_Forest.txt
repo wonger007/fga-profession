@@ -35,18 +35,18 @@ step
     .maxlevel 16
 step
     .goto Elwynn Forest,34.66,84.48
-    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r
+    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r at the Stonefield Farm
     .accept 88 >>Accept Princess Must Die!
     .target Ma Stonefield
     .maxlevel 14
 step
     .goto Elwynn Forest,42.14,67.26
-    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r
+    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r in Goldshire
     .accept 40 >>Accept A Fishy Peril (level 7)
     .target Remy "Two Times"
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 76 >>Accept The Jasperlode Mine
     .target Marshal Dughan
     *Only if you have done The Fargodeep Mine (62, in the 1-5 guide)
@@ -54,7 +54,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin 40 >>Turn in A Fishy Peril
     .turnin -176,1 >>Turn in WANTED: "Hogger"
     .turnin -123 >>Turn in The Collector
@@ -62,7 +62,7 @@ step
     .target Marshal Dughan
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 147 >>Accept Manhunt (level 7)
     .target Marshal Dughan
     .isQuestTurnedIn 123
@@ -75,7 +75,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
     .accept 91723 >>Accept Delicate Instruments
     .target Hamish Bergwort
     .maxlevel 13
@@ -88,12 +88,12 @@ step
     .maxlevel 13
 step
     .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
     .turnin -91723,1 >>Turn in Delicate Instruments
     .target Hamish Bergwort
 step
     .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
     .accept 91724 >>Accept Delicate Instruments (level 7)
     .target Hamish Bergwort
     .isQuestTurnedIn 91723
@@ -140,7 +140,7 @@ step
     .accept 71 >>Accept Report to Thomas (level 7)
 step
     .goto Elwynn Forest,79.46,68.79
-    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r
+    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
     .accept 83 >>Accept Red Linen Goods
     .target Sara Timberlain
     .maxlevel 14
@@ -191,7 +191,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,84.75,79.30
-    >>Talk to |cRXP_FRIENDLY_Merell Ross|r
+    >>Talk to |cRXP_FRIENDLY_Merell Ross|r at Ridgepoint Tower
     .turnin -91740 >>Turn in Croaky's Head
     .target Merell Ross
 step
@@ -202,7 +202,7 @@ step
     .maxlevel 14
 step
     .goto Elwynn Forest,82.47,63.83
-    >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r
+    >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r at the Eastvale Logging Camp
     .accept 91732 >>Accept Good Steel
     .target Hagar Lowe
     .maxlevel 12
@@ -239,20 +239,20 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -147,1 >>Turn in Manhunt
     .turnin 39 >>Turn in Deliver Thomas' Report
     .accept 59 >>Accept Cloth and Leather Armor (level 7)
     .target Marshal Dughan
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -76,1 >>Turn in The Jasperlode Mine
     .target Marshal Dughan
     .isOnQuest 76
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 239 >>Accept Westbrook Garrison Needs Help!
     .target Marshal Dughan
     .isQuestTurnedIn 76
@@ -294,13 +294,13 @@ step
     .target Sergeant De Vries
 step
     .goto Elwynn Forest,24.23,74.45
-    >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r
+    >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r at the barracks
     .turnin -239 >>Turn in Westbrook Garrison Needs Help!
     .target Deputy Rainer
     .isOnQuest 239
 step
     .goto Elwynn Forest,24.23,74.45
-    >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r
+    >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r at the barracks
     .accept 11 >>Accept Riverpaw Gnoll Bounty
     .target Deputy Rainer
     .isQuestTurnedIn 76
@@ -322,13 +322,13 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,24.23,74.45
-    >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r
+    >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r at the barracks
     .turnin -11,1 >>Turn in Riverpaw Gnoll Bounty
     .target Deputy Rainer
     .isOnQuest 11
 step
     .goto Elwynn Forest,34.66,84.48
-    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r
+    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r at the Stonefield Farm
     .turnin -88,1 >>Turn in Princess Must Die!
     .target Ma Stonefield
 step
@@ -338,7 +338,7 @@ step
     .target Blixie Fitzwink
 step
     .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
     .turnin -91724,1 >>Turn in Delicate Instruments
     .target Hamish Bergwort
 step
@@ -363,7 +363,7 @@ step
     .maxlevel 15
 step
     .goto Elwynn Forest,82.47,63.83
-    >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r
+    >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r at the Eastvale Logging Camp
     .turnin -91732,1 >>Turn in Good Steel
     .target Hagar Lowe
 step
@@ -373,7 +373,7 @@ step
     .target Supervisor Raelen
 step
     .goto Elwynn Forest,79.46,68.79
-    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r
+    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
     .turnin -83,1 >>Turn in Red Linen Goods
     .turnin 59 >>Turn in Cloth and Leather Armor
     .target Sara Timberlain
@@ -401,12 +401,12 @@ step
     .maxlevel 17
 step
     .goto Elwynn Forest,46.24,62.24
-    >>Talk to |cRXP_FRIENDLY_Helene Peltskinner|r
+    >>Talk to |cRXP_FRIENDLY_Helene Peltskinner|r in Goldshire
     .turnin -91746 >>Turn in Elmpaw's Head
     .target Helene Peltskinner
 step
     .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 109 >>Accept Report to Gryan Stoutmantle
     .target Marshal Dughan
     *Report to Gryan Stoutmantle: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall

@@ -18,19 +18,19 @@ step
     +On my way
 step
     .goto Redridge Mountains,26.45,57.85
-    >>Talk to |cRXP_FRIENDLY_Guard Howe|r
+    >>Talk to |cRXP_FRIENDLY_Guard Howe|r in Lakeshire
     .accept 128 >>Accept Blackrock Bounty
     .target Guard Howe
     .maxlevel 32
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .turnin -345,1 >>Turn in Ink Supplies if you have it
     .target Foreman Oslow
     .isOnQuest 345
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .accept 347 >>Accept Rethban Ore
     .target Foreman Oslow
     *Only if you have done Ink Supplies (345, starts in Elwynn Forest)
@@ -38,7 +38,7 @@ step
     .maxlevel 31
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .accept 126 >>Accept Howling in the Hills
     .target Verner Osgood
     *Only if you have done A Baying of Gnolls (124, in the 17-20 guide)
@@ -61,7 +61,7 @@ step
     .maxlevel 33
 step
     .goto Redridge Mountains,21.17,46.58
-    >>Talk to |cRXP_FRIENDLY_Guard Berton|r
+    >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
     .accept 386 >>Accept What Comes Around... (level 22)
     .target Guard Berton
     *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
@@ -120,7 +120,7 @@ step
     .maxlevel 32
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .accept 19 >>Accept Tharil'zun
     .target Marshal Marris
     *Only if you have done Blackrock Menace (20, in the 17-20 guide); Blackrock Blockade (98387, in the 17-20 guide)
@@ -129,7 +129,7 @@ step
     .maxlevel 32
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .turnin -219,1 >>Turn in Missing In Action
     .target Marshal Marris
 step
@@ -177,24 +177,24 @@ step
     .maxlevel 32
 step
     .goto Redridge Mountains,26.45,57.85
-    >>Talk to |cRXP_FRIENDLY_Guard Howe|r
+    >>Talk to |cRXP_FRIENDLY_Guard Howe|r in Lakeshire
     .turnin -128,1 >>Turn in Blackrock Bounty
     .target Guard Howe
 step
     .goto Redridge Mountains,28.41,48.97
-    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
     .turnin -19,1 >>Turn in Tharil'zun
     .target Marshal Marris
     .isOnQuest 19
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .turnin -126,1 >>Turn in Howling in the Hills
     .target Verner Osgood
     .isOnQuest 126
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin -169,1 >>Turn in WANTED: Gath'Ilzogg
     .turnin -180,1 >>Turn in WANTED: Lieutenant Fangore
     .turnin -95999,1 >>Turn in WANTED: Incinerator Gar'im
@@ -205,7 +205,7 @@ step
     +Go on
 step
     .goto Redridge Mountains,25.79,46.44
-    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
+    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r in Lakeshire
     .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
     .accept 95772 >>Accept Songblade Search
     .target Dorin Songblade

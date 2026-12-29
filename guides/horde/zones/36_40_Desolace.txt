@@ -19,13 +19,13 @@ step
     +On my way
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -93464,1 >>Turn in The Visiting Mage if you have it
     .target Azore Aldamort
     .isOnQuest 93464
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 93465 >>Accept Notes on Draenethyst
     .target Azore Aldamort
     *Only if you have done The Visiting Mage (93464, starts in Swamp of Sorrows)
@@ -37,7 +37,7 @@ step
     .accept 79229 >>Accept Highway Robbery
 step
     .goto Desolace,47.83,61.83
-    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
+    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r at the Kodo Graveyard
     .accept 6134 >>Accept Ghost-o-plasm Round Up
     .target Hornizz Brimbuzzle
     .maxlevel 48
@@ -51,19 +51,19 @@ step
     .maxlevel 50
 step
     .goto Desolace,56.29,59.68
-    >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r at Ghost Walker Post
     .accept 93225 >>Accept Carved Centaur Totems
     .target Gurda Wildmane
     .maxlevel 50
 step
     .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .accept 5501 >>Accept Bone Collector
     .target Bibbly F'utzbuckle
     .maxlevel 48
 step
     .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .turnin 79229 >>Turn in Highway Robbery
     .accept 79235 >>Accept On the Lam
     .target Bibbly F'utzbuckle
@@ -148,7 +148,7 @@ step
     .target Umarak
 step
     .goto Desolace,47.83,61.83
-    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
+    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r at the Kodo Graveyard
     .turnin -6134,1 >>Turn in Ghost-o-plasm Round Up
     .turnin -6132,1 >>Turn in Get Me Out of Here!
     .target Hornizz Brimbuzzle
@@ -166,23 +166,23 @@ step
     .isOnQuest 1488
 step
     .goto Desolace,56.29,59.68
-    >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Gurda Wildmane|r at Ghost Walker Post
     .turnin -93225,1 >>Turn in Carved Centaur Totems
     .target Gurda Wildmane
 step
     .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .turnin -5501,1 >>Turn in Bone Collector
     .target Bibbly F'utzbuckle
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -93465,1 >>Turn in Notes on Draenethyst
     .target Azore Aldamort
     .isOnQuest 93465
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 93678 >>Accept Abridged Notes on Draenethyst
     .target Azore Aldamort
     *Abridged Notes on Draenethyst: keep it, you turn it in when you go to Magtoor in Swamp of Sorrows

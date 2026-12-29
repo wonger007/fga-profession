@@ -36,7 +36,7 @@ step
     .xp 48
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .accept 5155 >>Accept Forces of Jaedenar
     .target Greta Mosshoof
 step
@@ -52,7 +52,7 @@ step
     .mob Jaedenar Adept
 step
     .goto Felwood,34.80,52.73
-    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r
+    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r at Bloodvenom Post
     .accept 6162 >>Accept A Husband's Last Battle
     .target Dreka'Sur
 step
@@ -62,7 +62,7 @@ step
     .mob Jaedenar Hound
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .turnin 5155 >>Turn in Forces of Jaedenar
     .accept 5157 >>Accept Collection of the Corrupt Water
     .target Greta Mosshoof
@@ -78,12 +78,12 @@ step
     .use 12922
 step
     .goto Felwood,34.80,52.73
-    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r
+    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r at Bloodvenom Post
     .turnin 6162 >>Turn in A Husband's Last Battle
     .target Dreka'Sur
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .turnin 5157 >>Turn in Collection of the Corrupt Water
     .accept 5158 >>Accept Seeking Spiritual Aid
     .target Greta Mosshoof

@@ -25,25 +25,25 @@ step
     .maxlevel 20
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .accept 984 >>Accept How Big a Threat?
     .target Terenthis
     .maxlevel 20
 step
     .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .accept 2118 >>Accept Plagued Lands
     .target Tharnariun Treetender
     .maxlevel 20
 step
     .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .accept 4811 >>Accept The Red Crystal (level 12)
     .target Sentinel Glynda Nal'Shea
     .maxlevel 20
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .accept 3524 >>Accept Washed Ashore
     .target Gwennyth Bly'Leggonde
     .maxlevel 18
@@ -55,19 +55,19 @@ step
     .maxlevel 20
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .turnin -984,1 >>Turn in How Big a Threat?
     .target Terenthis
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .accept 985 >>Accept How Big a Threat?
     .target Terenthis
     .isQuestTurnedIn 984
     .maxlevel 20
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .accept 4761 >>Accept Thundris Windweaver
     .target Terenthis
     .isQuestTurnedIn 984
@@ -112,19 +112,19 @@ step
     .maxlevel 18
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin -3524,1 >>Turn in Washed Ashore
     .target Gwennyth Bly'Leggonde
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .accept 4681 >>Accept Washed Ashore
     .target Gwennyth Bly'Leggonde
     .isQuestTurnedIn 3524
     .maxlevel 20
 step
     .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
     .accept 1141 >>Accept The Family and the Fishing Pole
     .target Gubber Blump
     .maxlevel 20
@@ -142,17 +142,17 @@ step
     .maxlevel 20
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin -4681,1 >>Turn in Washed Ashore
     .target Gwennyth Bly'Leggonde
 step
     .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .turnin -4811,1 >>Turn in The Red Crystal
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .accept 4812 >>Accept As Water Cascades (level 12)
     .target Sentinel Glynda Nal'Shea
     .isQuestTurnedIn 4811
@@ -166,31 +166,31 @@ step
     .maxlevel 20
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .turnin -4761 >>Turn in Thundris Windweaver
     .target Thundris Windweaver
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .accept 4762 >>Accept The Cliffspring River
     .target Thundris Windweaver
     .isQuestTurnedIn 4761
     .maxlevel 21
 step
     .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .turnin -2118,1 >>Turn in Plagued Lands
     .target Tharnariun Treetender
 step
     .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .accept 2138 >>Accept Cleansing of the Infected
     .target Tharnariun Treetender
     .isQuestTurnedIn 2118
     .maxlevel 22
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .turnin -985,1 >>Turn in How Big a Threat?
     .target Terenthis
 step
@@ -237,18 +237,18 @@ step
     .isQuestTurnedIn 4681
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .turnin -4762,1 >>Turn in The Cliffspring River
     .target Thundris Windweaver
 step
     .goto Darkshore,35.74,43.71
-    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r
+    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r in Auberdine
     .accept 963 >>Accept For Love Eternal
     .target Cerellean Whiteclaw
     .maxlevel 22
 step
     .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
     .turnin -1141,1 >>Turn in The Family and the Fishing Pole
     .target Gubber Blump
 step
@@ -307,7 +307,7 @@ step
     .maxlevel 22
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin -4725 >>Turn in Beached Sea Turtle
     .turnin -4723 >>Turn in Beached Sea Creature
     .turnin -4727 >>Turn in Beached Sea Turtle
@@ -317,17 +317,17 @@ step
     .target Gwennyth Bly'Leggonde
 step
     .goto Darkshore,35.74,43.71
-    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r
+    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r in Auberdine
     .turnin -963,1 >>Turn in For Love Eternal
     .target Cerellean Whiteclaw
 step
     .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .turnin -4813 >>Turn in The Fragments Within
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .turnin -2138,1 >>Turn in Cleansing of the Infected
     .target Tharnariun Treetender
 step
@@ -336,51 +336,51 @@ step
     .xp 14
 step
     .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .accept 2139 >>Accept Tharnariun's Hope
     .target Tharnariun Treetender
     .isQuestTurnedIn 2138
     .maxlevel 24
 step
     .goto Darkshore,39.05,43.55
-    >>Talk to |cRXP_FRIENDLY_Sentinel Elissa Starbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Elissa Starbreeze|r in Auberdine
     .accept 965 >>Accept The Tower of Althalaxx
     .target Sentinel Elissa Starbreeze
 step
     .goto Darkshore,37.32,43.64
-    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r
+    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
     .accept 947 >>Accept Cave Mushrooms
     .target Barithras Moonshade
     .maxlevel 23
 step
     .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
     .accept 1138 >>Accept Fruit of the Sea (level 15)
     .target Gubber Blump
     .maxlevel 23
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .accept 4763 >>Accept The Blackwood Corrupted (level 15)
     .target Thundris Windweaver
     .isQuestTurnedIn 4762
     .maxlevel 24
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .turnin -97926,1 >>Turn in Making Do if you have it
     .accept 97914 >>Accept Expanding Horizons
     .target Thundris Windweaver
     *Expanding Horizons: keep it, you turn it in when you go to Baros Alexston in Stormwind City
 step
     .goto Darkshore,38.11,41.17
-    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r
+    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r in Auberdine
     .turnin -97894,1 >>Turn in Business in Auberdine if you have it
     .target Gorbold Steelhand
     .isOnQuest 97894
 step
     .goto Darkshore,38.11,41.17
-    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r
+    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r in Auberdine
     .accept 982 >>Accept Deep Ocean, Vast Sea
     .target Gorbold Steelhand
     .maxlevel 23
@@ -408,12 +408,12 @@ step
     .maxlevel 23
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .turnin 965 >>Turn in The Tower of Althalaxx
     .target Balthule Shadowstrike
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .accept 966 >>Accept The Tower of Althalaxx
     .target Balthule Shadowstrike
     .maxlevel 24
@@ -426,12 +426,12 @@ step
     .maxlevel 24
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .turnin -966,1 >>Turn in The Tower of Althalaxx
     .target Balthule Shadowstrike
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .accept 967 >>Accept The Tower of Althalaxx
     .target Balthule Shadowstrike
     *The Tower of Althalaxx: keep it, you turn it in when you go to Delgren the Purifier in Ashenvale
@@ -458,17 +458,17 @@ step
     .maxlevel 23
 step
     .goto Darkshore,38.11,41.17
-    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r
+    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r in Auberdine
     .turnin -982,1 >>Turn in Deep Ocean, Vast Sea
     .target Gorbold Steelhand
 step
     .goto Darkshore,37.32,43.64
-    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r
+    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
     .turnin -947,1 >>Turn in Cave Mushrooms
     .target Barithras Moonshade
 step
     .goto Darkshore,37.32,43.64
-    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r
+    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
     .accept 948 >>Accept Onu
     .target Barithras Moonshade
     .isQuestTurnedIn 947
@@ -479,18 +479,18 @@ step
     .maxlevel 24
 step
     .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
     .turnin -1138,1 >>Turn in Fruit of the Sea
     .target Gubber Blump
 step
     .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
     .turnin -952,1 >>Turn in Grove of the Ancients if you have it
     .turnin -948 >>Turn in Onu
     .target Onu
 step
     .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
     .accept 944 >>Accept The Master's Glaive
     .target Onu
     .isQuestTurnedIn 948
@@ -566,22 +566,22 @@ step
     .maxlevel 24
 step
     .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
     .turnin -950 >>Turn in Return to Onu
     .target Onu
 step
     .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .turnin -2139,1 >>Turn in Tharnariun's Hope
     .target Tharnariun Treetender
 step
     .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .turnin -4740,1 >>Turn in WANTED: Murkdeep!
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .turnin -4763,1 >>Turn in The Blackwood Corrupted
     .turnin -98042,1 >>Turn in It's All Fun and Games Until...
     .target Thundris Windweaver

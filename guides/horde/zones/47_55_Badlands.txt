@@ -13,21 +13,21 @@ step
     .xp 47
 step
     .goto Badlands,2.91,45.60
-    >>Talk to |cRXP_FRIENDLY_Gorn|r
+    >>Talk to |cRXP_FRIENDLY_Gorn|r in Kargath, in the inn
     .accept 793 >>Accept Broken Alliances
     .target Gorn
     *Only if you have done Broken Alliances (782, in the 36-45 guide)
     .isQuestTurnedIn 782
 step
     .goto Badlands,3.36,48.06
-    >>Talk to |cRXP_FRIENDLY_Thal'trak Proudtusk|r
+    >>Talk to |cRXP_FRIENDLY_Thal'trak Proudtusk|r in Kargath
     .turnin -3822,1 >>Turn in Krom'Grul if you have it
     .accept 3821 >>Accept Dreadmaul Rock (level 48)
     .target Thal'trak Proudtusk
     *Dreadmaul Rock: keep it, you turn it in when you go to Sha'ni Proudtusk in Burning Steppes
 step
     .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .turnin -3906,1 >>Turn in Disharmony of Flame if you have it
     .target Thunderheart
     .isOnQuest 3906
@@ -38,7 +38,7 @@ step
     *KILL ON SIGHT: Dark Iron Dwarves: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
     *Commander Gor'shak: keep it, you turn it in when you go to Commander Gor'shak in Blackrock Depths
@@ -57,7 +57,7 @@ step
     .isOnQuest 793
 step
     .goto Badlands,2.91,45.60
-    >>Talk to |cRXP_FRIENDLY_Gorn|r
+    >>Talk to |cRXP_FRIENDLY_Gorn|r in Kargath, in the inn
     .turnin 793 >>Turn in Broken Alliances
     .target Gorn
     .isOnQuest 793
@@ -67,7 +67,7 @@ step
     .xp 51
 step
     .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .turnin -4133,1 >>Turn in Vivian Lagrave if you have it
     .turnin -4769,1 >>Turn in Vivian Lagrave and the Darkstone Tablet if you have it
     .accept 4134 >>Accept Lost Thunderbrew Recipe
@@ -75,13 +75,13 @@ step
     *Lost Thunderbrew Recipe: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
     .turnin -4061,1 >>Turn in The Rise of the Machines if you have it
     .target Hierophant Theodora Mulvadania
     .isOnQuest 4061
 step
     .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
     .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
     *The Rise of the Machines: needed for quests in Blackrock Depths
@@ -89,7 +89,7 @@ step
     .isQuestTurnedIn 4061
 step
     .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .accept 3907 >>Accept Disharmony of Fire
     .target Thunderheart
     *Disharmony of Fire: done inside Blackrock Depths. Pick it up now, finish it with a group
@@ -103,7 +103,7 @@ step
     .isQuestTurnedIn 4081
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
     .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
     *Grark Lorkrub: keep it, you turn it in when you go to Grark Lorkrub in Burning Steppes
@@ -111,14 +111,14 @@ step
     .isQuestTurnedIn 4082
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
     .turnin -4121,1 >>Turn in Precarious Predicament if you have it
     .turnin -4983,1 >>Turn in Bijou's Reconnaissance Report if you have it
     .target Lexlort
     .isOnQuest 4121,4983
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
     *Operation: Death to Angerforge: done inside Blackrock Depths. Pick it up now, finish it with a group

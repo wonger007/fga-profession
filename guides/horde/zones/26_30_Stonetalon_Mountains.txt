@@ -13,7 +13,7 @@ step
     .xp 26
 step
     .goto Stonetalon Mountains,45.94,60.42
-    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
+    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r at Sun Rock Retreat
     .accept 1088 >>Accept Ordanus
     .target Braelyn Firehand
     *Only if you have done Cenarius' Legacy (1087, in the 21-25 guide)
@@ -63,13 +63,13 @@ step
     .maxlevel 36
 step
     .goto Stonetalon Mountains,45.94,60.42
-    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
+    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r at Sun Rock Retreat
     .turnin -1088,1 >>Turn in Ordanus
     .target Braelyn Firehand
     .isOnQuest 1088
 step
     .goto Stonetalon Mountains,45.94,60.42
-    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r
+    >>Talk to |cRXP_FRIENDLY_Braelyn Firehand|r at Sun Rock Retreat
     .accept 1089 >>Accept The Den
     .target Braelyn Firehand
     .isQuestTurnedIn 1088

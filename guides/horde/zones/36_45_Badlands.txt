@@ -37,20 +37,20 @@ step
     .maxlevel 52
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .accept 2258 >>Accept Badlands Reagent Run
     .target Jarkal Mossmeld
     *Badlands Reagent Run: needed for quests in Uldaman
     .maxlevel 48
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .turnin -2318,1 >>Turn in Translating the Journal if you have it
     .target Jarkal Mossmeld
     .isOnQuest 2318
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .accept 2338 >>Accept Translating the Journal (level 37)
     .target Jarkal Mossmeld
     *Translating the Journal: needed for quests in Uldaman
@@ -58,30 +58,30 @@ step
     .isQuestTurnedIn 2318
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .turnin 2338 >>Turn in Translating the Journal
     .target Jarkal Mossmeld
     .isOnQuest 2338
 step
     .goto Badlands,4.09,46.22
-    >>Talk to |cRXP_FRIENDLY_Mus'hale|r
+    >>Talk to |cRXP_FRIENDLY_Mus'hale|r in Kargath
     .accept 97663 >>Accept Supplies and Studies
     .target Mus'hale
     .maxlevel 50
 step
     .goto Badlands,4.09,46.22
-    >>Talk to |cRXP_FRIENDLY_Mus'hale|r
+    >>Talk to |cRXP_FRIENDLY_Mus'hale|r in Kargath
     .turnin -97821 >>Turn in Mirage Mirror
     .target Mus'hale
 step
     .goto Badlands,6.49,47.20
-    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r
+    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r in Kargath
     .accept 1419 >>Accept Coyote Thieves
     .target Neeka Bloodscar
     .maxlevel 50
 step
     .goto Badlands,6.49,47.20
-    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r
+    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r in Kargath
     .turnin -1418,1 >>Turn in Neeka Bloodscar if you have it
     .accept 1420 >>Accept Report to Helgrum
     .target Neeka Bloodscar
@@ -264,12 +264,12 @@ step
     .maxlevel 50
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .turnin -2258,1 >>Turn in Badlands Reagent Run
     .target Jarkal Mossmeld
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .accept 2202 >>Accept Uldaman Reagent Run
     .target Jarkal Mossmeld
     *Uldaman Reagent Run: a quest of Uldaman, done there or close by
@@ -277,12 +277,12 @@ step
     .maxlevel 52
 step
     .goto Badlands,4.09,46.22
-    >>Talk to |cRXP_FRIENDLY_Mus'hale|r
+    >>Talk to |cRXP_FRIENDLY_Mus'hale|r in Kargath
     .turnin -97663,1 >>Turn in Supplies and Studies
     .target Mus'hale
 step
     .goto Badlands,6.49,47.20
-    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r
+    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r in Kargath
     .turnin -1419,1 >>Turn in Coyote Thieves
     .target Neeka Bloodscar
 step
@@ -416,7 +416,7 @@ step
     .maxlevel 50
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .turnin -2202,1 >>Turn in Uldaman Reagent Run
     .target Jarkal Mossmeld
 step
@@ -425,7 +425,7 @@ step
     .xp 40
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .accept 2339 >>Accept Find the Gems and Power Source
     .target Jarkal Mossmeld
     *Find the Gems and Power Source: done inside Uldaman. Pick it up now, finish it with a group
@@ -433,13 +433,13 @@ step
     .maxlevel 55
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .turnin -2341,1 >>Turn in Necklace Recovery, Take 3 if you have it
     .target Jarkal Mossmeld
     .isOnQuest 2341
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
     .accept 2340 >>Accept Deliver the Gems
     .target Jarkal Mossmeld
     *Deliver the Gems: keep it, you turn it in when you go to Dran Droffers in Orgrimmar
@@ -447,7 +447,7 @@ step
     .isQuestTurnedIn 2339
 step
     .goto Badlands,2.91,45.60
-    >>Talk to |cRXP_FRIENDLY_Gorn|r
+    >>Talk to |cRXP_FRIENDLY_Gorn|r in Kargath, in the inn
     .accept 782 >>Accept Broken Alliances
     .target Gorn
     .maxlevel 53
@@ -460,7 +460,7 @@ step
     .maxlevel 53
 step
     .goto Badlands,2.91,45.60
-    >>Talk to |cRXP_FRIENDLY_Gorn|r
+    >>Talk to |cRXP_FRIENDLY_Gorn|r in Kargath, in the inn
     .turnin -782,1 >>Turn in Broken Alliances
     .target Gorn
 step

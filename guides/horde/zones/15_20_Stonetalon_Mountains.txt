@@ -17,13 +17,13 @@ step
     +On my way
 step
     .goto Stonetalon Mountains,47.22,64.04
-    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
+    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
     .accept 6421 >>Accept Boulderslide Ravine
     .target Mor'rogal
     .maxlevel 24
 step
     .goto Stonetalon Mountains,47.46,58.38
-    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r at Sun Rock Retreat
     .turnin -6401,1 >>Turn in Kaya's Alive if you have it
     .target Tammra Windfield
     .isOnQuest 6401
@@ -111,19 +111,19 @@ step
     .maxlevel 24
 step
     .goto Stonetalon Mountains,58.22,89.51
-    >>Deep in the cave at Boulderslide Ravine: Investigate Cave in Boulderslide Ravine (Boulderslide Ravine)
+    >>Investigate Cave in Boulderslide Ravine (Boulderslide Ravine)
     .complete -6421,1
     .complete -6421,2
     .isOnQuest 6421
     .maxlevel 24
 step
     .goto Stonetalon Mountains,47.22,64.04
-    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
+    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
     .turnin -6421,1 >>Turn in Boulderslide Ravine
     .target Mor'rogal
 step
     .goto Stonetalon Mountains,47.22,64.04
-    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
+    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
     .accept 6481 >>Accept Earthen Arise
     .target Mor'rogal
     .isQuestTurnedIn 6421
@@ -138,7 +138,7 @@ step
     .maxlevel 26
 step
     .goto Stonetalon Mountains,47.22,64.04
-    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r
+    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
     .turnin -6481,1 >>Turn in Earthen Arise
     .target Mor'rogal
 step
@@ -158,7 +158,7 @@ step
     .target Xen'Zilla
 step
     .goto Stonetalon Mountains,73.25,94.89
-    >>Talk to |cRXP_FRIENDLY_Darn Talongrip|r
+    >>Talk to |cRXP_FRIENDLY_Darn Talongrip|r at Malaka'jin
     .accept 6542 >>Accept Report to Kadrak (level 17)
     .target Darn Talongrip
     *Report to Kadrak: keep it, you turn it in when you go to Kadrak in The Barrens
@@ -193,19 +193,19 @@ step
     .maxlevel 27
 step
     .goto Stonetalon Mountains,47.36,64.25
-    >>Talk to |cRXP_FRIENDLY_Tsunaman|r
+    >>Talk to |cRXP_FRIENDLY_Tsunaman|r at Sun Rock Retreat
     .accept 6562 >>Accept Trouble in the Deeps
     .target Tsunaman
     *Trouble in the Deeps: keep it, you turn it in when you go to Je'neu Sancrea in Ashenvale
     *Trouble in the Deeps: a quest of Blackfathom Deeps, done there or close by
 step
     .goto Stonetalon Mountains,47.20,61.16
-    >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r
+    >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r at Sun Rock Retreat
     .turnin -6284,1 >>Turn in Arachnophobia
     .target Maggran Earthbinder
 step
     .goto Stonetalon Mountains,47.46,58.38
-    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r at Sun Rock Retreat
     .accept 6301 >>Accept Cycle of Rebirth
     .target Tammra Windfield
     .maxlevel 30
@@ -217,18 +217,18 @@ step
     .maxlevel 30
 step
     .goto Stonetalon Mountains,47.46,58.38
-    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r at Sun Rock Retreat
     .turnin -6301,1 >>Turn in Cycle of Rebirth
     .target Tammra Windfield
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
     .target Ziz Fizziks
     .isOnQuest 1483
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
     .maxlevel 27
@@ -280,13 +280,13 @@ step
     .maxlevel 30
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1093,1 >>Turn in Super Reaper 6000
     .turnin 1092 >>Turn in Gerenzo's Orders
     .target Ziz Fizziks
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .accept 1094 >>Accept Further Instructions
     .target Ziz Fizziks
     *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens

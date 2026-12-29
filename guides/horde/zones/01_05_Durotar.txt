@@ -9,29 +9,29 @@
 
 step
     .goto Durotar,43.29,68.53
-    >>Talk to |cRXP_FRIENDLY_Kaltunk|r
+    >>Talk to |cRXP_FRIENDLY_Kaltunk|r in the Valley of Trials
     .accept 4641 >>Accept Your Place in the World
     .target Kaltunk
 step << Warlock
     .goto Durotar,42.59,69.00
-    >>Talk to |cRXP_FRIENDLY_Ruzan|r
+    >>Talk to |cRXP_FRIENDLY_Ruzan|r in the Valley of Trials
     .accept 1485 >>Accept Vile Familiars << Warlock
     .target Ruzan
     .maxlevel 8
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .accept 97279 >>Accept Wayward Weapons
     .target Gornek
     .maxlevel 6
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .turnin 4641 >>Turn in Your Place in the World
     .target Gornek
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .accept 788 >>Accept Cutting Teeth
     .target Gornek
     .maxlevel 6
@@ -46,19 +46,19 @@ step
     .maxlevel 6
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .turnin -788,1 >>Turn in Cutting Teeth
     .target Gornek
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .accept 789 >>Accept Sting of the Scorpid
     .target Gornek
     .isQuestTurnedIn 788
     .maxlevel 7
 step
     .goto Durotar,42.73,67.23
-    >>Talk to |cRXP_FRIENDLY_Galgar|r
+    >>Talk to |cRXP_FRIENDLY_Galgar|r in the Den
     .accept 4402 >>Accept Galgar's Cactus Apple Surprise
     .target Galgar
     .isQuestTurnedIn 788
@@ -85,33 +85,33 @@ step
     .maxlevel 7
 step
     .goto Durotar,40.47,68.00
-    >>Talk to |cRXP_FRIENDLY_Kzan Thornslash|r
+    >>Talk to |cRXP_FRIENDLY_Kzan Thornslash|r in the Den
     .turnin -97279,1 >>Turn in Wayward Weapons
     .target Kzan Thornslash
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .turnin -789,1 >>Turn in Sting of the Scorpid
     .target Gornek
 step
     .goto Durotar,42.73,67.23
-    >>Talk to |cRXP_FRIENDLY_Galgar|r
+    >>Talk to |cRXP_FRIENDLY_Galgar|r in the Den
     .turnin -4402,1 >>Turn in Galgar's Cactus Apple Surprise
     .target Galgar
 step << Warlock
     .goto Durotar,42.59,69.00
-    >>Talk to |cRXP_FRIENDLY_Ruzan|r
+    >>Talk to |cRXP_FRIENDLY_Ruzan|r in the Valley of Trials
     .turnin -1485,1 >>Turn in Vile Familiars << Warlock
     .target Ruzan
 step << Warlock
     .goto Durotar,42.59,69.00
-    >>Talk to |cRXP_FRIENDLY_Ruzan|r
+    >>Talk to |cRXP_FRIENDLY_Ruzan|r in the Valley of Trials
     .accept 1499 >>Accept Vile Familiars << Warlock
     .target Ruzan
     .isQuestTurnedIn 1470,1485
 step << Warlock
     .goto Durotar,42.85,69.15
-    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
+    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r in the Valley of Trials
     .turnin -1499 >>Turn in Vile Familiars << Warlock
     .target Zureetha Fargaze
 step
@@ -120,13 +120,13 @@ step
     .xp 2
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warrior
     .goto Durotar,42.85,69.15
-    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
+    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r in the Valley of Trials
     .accept 792 >>Accept Vile Familiars << Warrior/Paladin/Hunter/Rogue/Priest/Shaman/Mage/Druid
     .target Zureetha Fargaze
     .maxlevel 8
 step
     .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
     .accept 5441 >>Accept Lazy Peons (level 3)
     .target Foreman Thazz'ril
     .maxlevel 8
@@ -160,24 +160,24 @@ step
     .maxlevel 10
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warrior
     .goto Durotar,42.85,69.15
-    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
+    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r in the Valley of Trials
     .turnin -792,1 >>Turn in Vile Familiars << Warrior/Paladin/Hunter/Rogue/Priest/Shaman/Mage/Druid
     .target Zureetha Fargaze
 step
     .goto Durotar,42.85,69.15
-    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
+    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r in the Valley of Trials
     .accept 794 >>Accept Burning Blade Medallion
     .target Zureetha Fargaze
     .isQuestTurnedIn 792,1499
     .maxlevel 10
 step
     .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
     .turnin -5441,1 >>Turn in Lazy Peons
     .target Foreman Thazz'ril
 step
     .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
     .accept 6394 >>Accept Thazz'ril's Pick (level 3)
     .target Foreman Thazz'ril
     .isQuestTurnedIn 5441
@@ -212,33 +212,33 @@ step
     .isQuestTurnedIn 790
 step
     .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
     .turnin -804 >>Turn in Sarkoth
     .target Gornek
 step
     .goto Durotar,42.85,69.15
-    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
+    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r in the Valley of Trials
     .turnin -794,1 >>Turn in Burning Blade Medallion
     .target Zureetha Fargaze
 step
     .goto Durotar,42.85,69.15
-    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r
+    >>Talk to |cRXP_FRIENDLY_Zureetha Fargaze|r in the Valley of Trials
     .accept 805 >>Accept Report to Sen'jin Village
     .target Zureetha Fargaze
     .isQuestTurnedIn 794
 step
     .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
     .turnin -6394,1 >>Turn in Thazz'ril's Pick
     .target Foreman Thazz'ril
 step
     .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .turnin -805 >>Turn in Report to Sen'jin Village
     .target Master Gadrin
 step
     .goto Durotar,55.96,73.93
-    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r
+    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r in Sen'jin Village
     .accept 96821 >>Accept Legging It
     .target Vel'rin Fang
     .maxlevel 11
@@ -259,7 +259,7 @@ step
     .maxlevel 11
 step
     .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
     .accept 96825 >>Accept This Fruit Could Bite Back (level 3)
     .target Cook Torka
     .maxlevel 11
@@ -271,17 +271,17 @@ step
     .maxlevel 11
 step
     .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
     .turnin -96825,1 >>Turn in This Fruit Could Bite Back
     .target Cook Torka
 step
     .goto Durotar,51.51,41.64
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Grosk|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Grosk|r in Razor Hill
     .turnin 2161 >>Turn in A Peon's Burden
     .target Innkeeper Grosk
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .turnin -96821,1 >>Turn in Legging It
     .target Gar'Thok
 step
@@ -290,19 +290,19 @@ step
     .xp 4
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .accept 784 >>Accept Vanquish the Betrayers
     .target Gar'Thok
     .maxlevel 12
 step
     .goto Durotar,49.88,40.39
-    >>Talk to |cRXP_FRIENDLY_Furl Scornbrow|r
+    >>Talk to |cRXP_FRIENDLY_Furl Scornbrow|r at the top of the watchtower on the hill northwest of Razor Hill
     .accept 791 >>Accept Carry Your Weight
     .target Furl Scornbrow
     .maxlevel 12
 step
     .goto Durotar,53.95,42.59
-    >>Talk to |cRXP_FRIENDLY_Turroc|r
+    >>Talk to |cRXP_FRIENDLY_Turroc|r in Razor Hill
     .accept 96822 >>Accept For Honor
     .target Turroc
     .maxlevel 12
@@ -321,19 +321,19 @@ step
     .target Ukor
 step
     .goto Durotar,54.44,74.35
-    >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r
+    >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r in Sen'jin Village
     .accept 786 >>Accept Thwarting Kolkar Aggression (level 5)
     .target Lar Prowltusk
     .maxlevel 13
 step
     .goto Durotar,55.94,74.39
-    >>Talk to |cRXP_FRIENDLY_Master Vornal|r
+    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
     .accept 818 >>Accept A Solvent Spirit (level 5)
     .target Master Vornal
     .maxlevel 12
 step
     .goto Durotar,55.96,73.93
-    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r
+    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r in Sen'jin Village
     .accept 817 >>Accept Practical Prey (level 5)
     .target Vel'rin Fang
     .maxlevel 13
@@ -415,23 +415,23 @@ step
     .maxlevel 13
 step
     .goto Durotar,54.44,74.35
-    >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r
+    >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r in Sen'jin Village
     .turnin -786,1 >>Turn in Thwarting Kolkar Aggression
     .target Lar Prowltusk
 step
     .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .accept 823 >>Accept Report to Orgnil
     .target Master Gadrin
 step
     .goto Durotar,55.94,74.39
-    >>Talk to |cRXP_FRIENDLY_Master Vornal|r
+    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
     .turnin -99123,1 >>Turn in Lost in the Shadows
     .turnin -818,1 >>Turn in A Solvent Spirit
     .target Master Vornal
 step
     .goto Durotar,55.96,73.93
-    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r
+    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r in Sen'jin Village
     .turnin -817,1 >>Turn in Practical Prey
     .target Vel'rin Fang
 step
@@ -454,20 +454,20 @@ step
     .maxlevel 12
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .turnin -830 >>Turn in The Admiral's Orders
     .turnin -784,1 >>Turn in Vanquish the Betrayers
     .target Gar'Thok
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .accept 825 >>Accept From The Wreckage....
     .target Gar'Thok
     .isQuestTurnedIn 784
     .maxlevel 13
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .accept 831 >>Accept The Admiral's Orders
     .target Gar'Thok
     .isQuestTurnedIn 830
@@ -479,22 +479,22 @@ step
     .maxlevel 13
 step
     .goto Durotar,53.95,42.59
-    >>Talk to |cRXP_FRIENDLY_Turroc|r
+    >>Talk to |cRXP_FRIENDLY_Turroc|r in Razor Hill
     .turnin -96822,1 >>Turn in For Honor
     .target Turroc
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .turnin 823 >>Turn in Report to Orgnil
     .target Orgnil Soulscar
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .turnin -825,1 >>Turn in From The Wreckage....
     .target Gar'Thok
 step
     .goto Durotar,49.88,40.39
-    >>Talk to |cRXP_FRIENDLY_Furl Scornbrow|r
+    >>Talk to |cRXP_FRIENDLY_Furl Scornbrow|r at the top of the watchtower on the hill northwest of Razor Hill
     .turnin -791,1 >>Turn in Carry Your Weight
     .target Furl Scornbrow
 step

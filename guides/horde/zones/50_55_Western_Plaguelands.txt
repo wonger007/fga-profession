@@ -19,7 +19,7 @@ step
     +On my way
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .accept 4984 >>Accept The Wildlife Suffers Too (level 51)
     .target Mulgris Deepriver
 step
@@ -40,25 +40,25 @@ step
     .isQuestTurnedIn 5229
 step
     .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r at the Bulwark
     .turnin 5230 >>Turn in Return to the Bulwark
     .target Shadow Priestess Vandis
     .isOnQuest 5230
 step
     .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r at the Bulwark
     .accept 5231 >>Accept Target: Dalson's Tears
     .target Shadow Priestess Vandis
     .isQuestTurnedIn 5230
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
     .turnin -5050,1 >>Turn in Good Luck Charm if you have it
     .accept 5021 >>Accept Better Late Than Never
     .target Janice Felstone
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
     .accept 5051 >>Accept Two Halves Become One
     .target Janice Felstone
     *Only if you have done Good Luck Charm (5050, starts in Undercity)
@@ -71,7 +71,7 @@ step
     .isOnQuest 5051
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
     .turnin 5051 >>Turn in Two Halves Become One
     .target Janice Felstone
     .isOnQuest 5051
@@ -140,25 +140,25 @@ step
     .isQuestTurnedIn 5902
 step
     .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .turnin 5096 >>Turn in Scarlet Diversions
     .target High Executor Derrington
     .isOnQuest 5096
 step
     .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r at the Bulwark
     .turnin 5232 >>Turn in Return to the Bulwark
     .target Shadow Priestess Vandis
     .isOnQuest 5232
 step
     .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r at the Bulwark
     .accept 5233 >>Accept Target: Writhing Haunt
     .target Shadow Priestess Vandis
     .isQuestTurnedIn 5232
 step
     .goto Western Plaguelands,42.97,83.55
-    >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r
+    >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r at Chillwind Camp
     .accept 5401 >>Accept Argent Dawn Commission
     .turnin 5401 >>Turn in Argent Dawn Commission
     .target Argent Officer Pureheart
@@ -186,12 +186,12 @@ step
     .isQuestTurnedIn 5233
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .turnin 4984 >>Turn in The Wildlife Suffers Too
     .target Mulgris Deepriver
 step
     .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r at the Bulwark
     .turnin 5234 >>Turn in Return to the Bulwark
     .target Shadow Priestess Vandis
     .isOnQuest 5234
@@ -201,20 +201,20 @@ step
     .xp 53
 step
     .goto Tirisfal Glades,83.04,71.91
-    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priestess Vandis|r at the Bulwark
     .accept 5235 >>Accept Target: Gahrron's Withering
     .target Shadow Priestess Vandis
     .isQuestTurnedIn 5234
 step
     .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .accept 5098 >>Accept All Along the Watchtowers
     .target High Executor Derrington
     *All Along the Watchtowers: needed for quests in Scholomance
     .isQuestTurnedIn 5096
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin -5941,1 >>Turn in Return to Chromie if you have it
     .accept 4971 >>Accept A Matter of Time
     .target Chromie
@@ -235,7 +235,7 @@ step
     .mob Temporal Parasite
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .accept 4985 >>Accept The Wildlife Suffers Too
     .target Mulgris Deepriver
 step
@@ -268,7 +268,7 @@ step
     .mob Diseased Grizzly
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .turnin 4985 >>Turn in The Wildlife Suffers Too
     .accept 4987 >>Accept Glyphed Oaken Branch
     .target Mulgris Deepriver
@@ -307,19 +307,19 @@ step
     .isOnQuest 5098
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 4971 >>Turn in A Matter of Time
     .accept 4972 >>Accept Counting Out Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 5153 >>Turn in A Strange Historian
     .target Chromie
     .isOnQuest 5153
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .accept 5154 >>Accept The Annals of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5153
@@ -334,18 +334,18 @@ step
     .complete 4972,1
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 4972 >>Turn in Counting Out Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 5154 >>Turn in The Annals of Darrowshire
     .target Chromie
     .isOnQuest 5154
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .accept 5210 >>Accept Brother Carlin
     .target Chromie
     *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands

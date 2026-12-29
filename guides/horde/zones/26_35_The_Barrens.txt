@@ -19,7 +19,7 @@ step
     +On my way
 step
     .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r at Camp Taurajo
     .accept 1153 >>Accept A New Ore Sample
     .target Tatternack Steelforge
     *Only if you have done Weapons of Choice (893, in the 21-25 guide)
@@ -27,7 +27,7 @@ step
     .maxlevel 36
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .accept 1130 >>Accept Melor Sends Word
     .target Jorn Skyseer
     *Melor Sends Word: keep it, you turn it in when you go to Melor Stonehoof in Thunder Bluff
@@ -58,13 +58,13 @@ step
     .target Feegly the Exiled
 step
     .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r at Camp Taurajo
     .turnin -1153,1 >>Turn in A New Ore Sample
     .target Tatternack Steelforge
     .isOnQuest 1153
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
     .accept 3514 >>Accept Horde Presence
     .target Kadrak
     *Only if you have done The Runed Scroll (3513, in the 21-25 guide)
@@ -80,7 +80,7 @@ step
     .maxlevel 36
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
     .turnin -3514,1 >>Turn in Horde Presence
     .target Kadrak
     .isOnQuest 3514
@@ -97,14 +97,14 @@ step
     *The Kolkar of Desolace: keep it, you turn it in when you go to Felgur Twocuts in Desolace
 step
     .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r
+    >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
     .turnin -1148,1 >>Turn in Parts of the Swarm if you have it
     .accept 1145 >>Accept The Swarm Grows
     .target Korran
     *The Swarm Grows: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
 step
     .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r
+    >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
     .accept 1184 >>Accept Parts of the Swarm
     .target Korran
     *Parts of the Swarm: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
@@ -112,19 +112,19 @@ step
     .isQuestTurnedIn 1148
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
     .target Gazlowe
     .isOnQuest 1178
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -1270,1 >>Turn in Stinky's Escape if you have it
     .target Mebok Mizzyrix
     .isOnQuest 1270
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
     .target Wharfmaster Dizzywig
     .isOnQuest 1111

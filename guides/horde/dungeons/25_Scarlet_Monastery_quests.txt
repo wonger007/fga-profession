@@ -16,7 +16,7 @@ step << Rogue
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .accept 1048 >>Accept Into The Scarlet Monastery (level 33)
     .target Varimathras
 step
@@ -111,7 +111,7 @@ step << Mage
     .target Tabetha
 step << Mage
     .goto Thousand Needles,78.29,75.70
-    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r in the Shimmering Flats
     .turnin 1949 >>Turn in Hidden Secrets << Mage
     .accept 1950 >>Accept Get the Scoop (level 30) << Mage
     .target Magus Tirth
@@ -122,7 +122,7 @@ step << Mage
     .target "Plucky" Johnson
 step << Mage
     .goto Thousand Needles,78.29,75.70
-    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r in the Shimmering Flats
     .turnin 1950 >>Turn in Get the Scoop << Mage
     .accept 1951 >>Accept Rituals of Power (level 30) << Mage
     .target Magus Tirth
@@ -243,7 +243,7 @@ step
     .target Master Apothecary Faranell
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin 1048 >>Turn in Into The Scarlet Monastery
     .target Varimathras
 step
@@ -253,7 +253,7 @@ step
     .mob Nancy Vishas
 step
     .goto Hillsbrad Foothills,62.67,18.88
-    >>Talk to |cRXP_FRIENDLY_Monika Sengutz|r
+    >>Talk to |cRXP_FRIENDLY_Monika Sengutz|r in Tarren Mill, in the inn
     .turnin 1051 >>Turn in Vorrel's Revenge
     .target Monika Sengutz
 step << Rogue

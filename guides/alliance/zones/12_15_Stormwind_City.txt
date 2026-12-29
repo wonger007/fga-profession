@@ -26,7 +26,7 @@ step
     .target Manifest Clerk Philmor
 step
     .goto Stormwind City,38.84,62.35
-    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r
+    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
     .accept 97234 >>Accept Reading Room (level 13)
     .target Roy Lewells
 step
@@ -45,13 +45,13 @@ step
     .isQuestTurnedIn 97914
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .turnin -92748,1 >>Turn in Explosive Consultation if you have it
     .target Sprite Jumpsprocket
     .isOnQuest 92748
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .accept 92749 >>Accept A Dynamite Plan
     .target Sprite Jumpsprocket
     *A Dynamite Plan: needed for quests in The Deadmines
@@ -67,13 +67,13 @@ step
     .maxlevel 22
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .turnin -92749,1 >>Turn in A Dynamite Plan
     .target Sprite Jumpsprocket
     .isOnQuest 92749
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .accept 92750 >>Accept Detonation at a Distance
     .target Sprite Jumpsprocket
     *Detonation at a Distance: needed for quests in The Deadmines
@@ -117,13 +117,13 @@ step
     .isQuestTurnedIn 92750
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .turnin -135,1 >>Turn in The Defias Brotherhood if you have it
     .target Master Mathias Shaw
     .isOnQuest 135
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .accept 141 >>Accept The Defias Brotherhood (level 14)
     .target Master Mathias Shaw
     *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
@@ -170,7 +170,7 @@ step
     .target Elaine Trias
 step
     .goto Stormwind City,38.84,62.35
-    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r
+    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
     .turnin -97237,1 >>Turn in Shelf Picked
     .target Roy Lewells
 step
@@ -181,20 +181,20 @@ step
     *Business in Auberdine: keep it, you turn it in when you go to Gorbold Steelhand in Darkshore
 step
     .goto Stormwind City,59.73,33.78
-    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin -1097,1 >>Turn in Elmore's Task if you have it
     .accept 353 >>Accept Stormpike's Delivery
     .target Grimand Elmore
     *Stormpike's Delivery: keep it, you turn it in when you go to Mountaineer Stormpike in Loch Modan
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .turnin 92751 >>Turn in Detonation at a Distance
     .target Sprite Jumpsprocket
     .isOnQuest 92751
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .accept 92752 >>Accept Explosive Consultation
     .target Sprite Jumpsprocket
     *Explosive Consultation: keep it, you turn it in when you go to Alba Fairmoon in Westfall

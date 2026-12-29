@@ -26,19 +26,19 @@ step
     .maxlevel 38
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .turnin -98219,1 >>Turn in The Shamed Lieutenant if you have it
     .target Lieutenant Farren Orinelle
     .isOnQuest 98219
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .accept 536 >>Accept Down the Coast
     .target Lieutenant Farren Orinelle
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,51.89,58.68
-    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r
+    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r in Southshore, in or next to the inn
     .accept 555 >>Accept Soothing Turtle Bisque (level 28)
     .target Chef Jessen
     .maxlevel 38
@@ -58,12 +58,12 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .turnin -536,1 >>Turn in Down the Coast
     .target Lieutenant Farren Orinelle
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .accept 559 >>Accept Farren's Proof
     .target Lieutenant Farren Orinelle
     .isQuestTurnedIn 536
@@ -85,34 +85,34 @@ step
     .maxlevel 38
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .turnin -559,1 >>Turn in Farren's Proof
     .target Lieutenant Farren Orinelle
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .accept 560 >>Accept Farren's Proof
     .target Lieutenant Farren Orinelle
     .isQuestTurnedIn 559
 step
     .goto Hillsbrad Foothills,49.47,58.73
-    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r in Southshore
     .turnin -560 >>Turn in Farren's Proof
     .target Marshal Redpath
 step
     .goto Hillsbrad Foothills,49.47,58.73
-    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r in Southshore
     .accept 561 >>Accept Farren's Proof
     .target Marshal Redpath
     .isQuestTurnedIn 560
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .turnin -561 >>Turn in Farren's Proof
     .target Lieutenant Farren Orinelle
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .accept 562 >>Accept Stormwind Ho!
     .target Lieutenant Farren Orinelle
     .isQuestTurnedIn 561
@@ -136,17 +136,17 @@ step
     .maxlevel 40
 step
     .goto Hillsbrad Foothills,51.89,58.68
-    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r
+    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r in Southshore, in or next to the inn
     .turnin -555,1 >>Turn in Soothing Turtle Bisque
     .target Chef Jessen
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .turnin -562,1 >>Turn in Stormwind Ho!
     .target Lieutenant Farren Orinelle
 step
     .goto Hillsbrad Foothills,51.46,58.39
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
     .accept 563 >>Accept Reassignment
     .target Lieutenant Farren Orinelle
     *Reassignment: keep it, you turn it in when you go to Major Samuelson in Stormwind City
@@ -157,20 +157,20 @@ step
     .xp 30
 step
     .goto Hillsbrad Foothills,51.57,58.57
-    >>Talk to |cRXP_FRIENDLY_Barkeep Kelly|r
+    >>Talk to |cRXP_FRIENDLY_Barkeep Kelly|r in Southshore, in or next to the inn
     .accept 98463 >>Accept Talk of the Town
     .target Barkeep Kelly
     *Talk of the Town: keep it, you turn it in when you go to Nixxrax Fillamug in Stranglethorn Vale
 step
     .goto Hillsbrad Foothills,50.35,59.05
-    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r
+    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r in Southshore, in or next to the inn
     .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
     .accept 659 >>Accept Hints of a New Plague?
     .target Phin Odelic
     *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
 step
     .goto Hillsbrad Foothills,48.33,60.03
-    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
+    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r in Southshore
     .accept 92432 >>Accept An Alarming Request
     .target Emissary Jacques
     *An Alarming Request: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest

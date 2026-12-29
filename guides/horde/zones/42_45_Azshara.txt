@@ -25,7 +25,7 @@ step
     .xp 45
 step
     .goto Azshara,11.37,78.17
-    >>Talk to |cRXP_FRIENDLY_Loh'atu|r
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
     .accept 5535 >>Accept Spiritual Unrest
     .accept 5536 >>Accept A Land Filled with Hatred
     .target Loh'atu
@@ -39,7 +39,7 @@ step
     .maxlevel 58
 step
     .goto Azshara,21.82,52.10
-    >>Talk to |cRXP_FRIENDLY_Kurll|r
+    >>Talk to |cRXP_FRIENDLY_Kurll|r in Valormok
     .accept 91488 >>Accept Home on the Range
     .target Kurll
 step
@@ -49,7 +49,7 @@ step
     .mob Mosshoof Runner
 step
     .goto Azshara,21.82,52.10
-    >>Talk to |cRXP_FRIENDLY_Kurll|r
+    >>Talk to |cRXP_FRIENDLY_Kurll|r in Valormok
     .turnin 91488 >>Turn in Home on the Range
     .accept 91608 >>Accept Gettin' Buzzed
     .target Kurll
@@ -61,7 +61,7 @@ step
     .mob Honey Wasp
 step
     .goto Azshara,21.82,52.10
-    >>Talk to |cRXP_FRIENDLY_Kurll|r
+    >>Talk to |cRXP_FRIENDLY_Kurll|r in Valormok
     .turnin 91608 >>Turn in Gettin' Buzzed
     .target Kurll
 step
@@ -86,7 +86,7 @@ step
     .maxlevel 58
 step
     .goto Azshara,11.37,78.17
-    >>Talk to |cRXP_FRIENDLY_Loh'atu|r
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
     .turnin -5535,1 >>Turn in Spiritual Unrest
     .turnin -5536,1 >>Turn in A Land Filled with Hatred
     .target Loh'atu

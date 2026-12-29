@@ -29,13 +29,13 @@ step
     .maxlevel 33
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1095,1 >>Turn in Further Instructions if you have it
     .target Ziz Fizziks
     .isOnQuest 1095
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .accept 1096 >>Accept Gerenzo Wrenchwhistle
     .target Ziz Fizziks
     *Only if you have done Further Instructions (1095, starts in The Barrens)
@@ -56,13 +56,13 @@ step
     .maxlevel 31
 step
     .goto Stonetalon Mountains,37.10,8.10
-    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r on Stonetalon Peak
     .turnin -1056,1 >>Turn in Journey to Stonetalon Peak if you have it
     .target Keeper Albagorm
     .isOnQuest 1056
 step
     .goto Stonetalon Mountains,37.10,8.10
-    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r on Stonetalon Peak
     .accept 1057 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
     .maxlevel 34
@@ -117,7 +117,7 @@ step
     .isOnQuest 1083
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1096,1 >>Turn in Gerenzo Wrenchwhistle
     .target Ziz Fizziks
     .isOnQuest 1096
@@ -132,19 +132,19 @@ step
     .maxlevel 31
 step
     .goto Stonetalon Mountains,37.10,8.10
-    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r on Stonetalon Peak
     .turnin -1057,1 >>Turn in Reclaiming the Charred Vale
     .target Keeper Albagorm
 step
     .goto Stonetalon Mountains,37.10,8.10
-    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Albagorm|r on Stonetalon Peak
     .accept 1059 >>Accept Reclaiming the Charred Vale
     .target Keeper Albagorm
     *Reclaiming the Charred Vale: keep it, you turn it in when you go to Falfindel Waywarder in Feralas
     .isQuestTurnedIn 1057
 step
     .goto Stonetalon Mountains,35.79,5.74
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r on Stonetalon Peak
     .turnin -86574,1 >>Turn in Stonetalon Supply Run
     .target Innkeeper Faralia
 step

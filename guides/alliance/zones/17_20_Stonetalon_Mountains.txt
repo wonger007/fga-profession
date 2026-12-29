@@ -96,13 +96,13 @@ step
     .maxlevel 28
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin 1092 >>Turn in Gerenzo's Orders
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
     .target Ziz Fizziks
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
     .maxlevel 27
@@ -141,12 +141,12 @@ step
     .maxlevel 28
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1093,1 >>Turn in Super Reaper 6000
     .target Ziz Fizziks
 step
     .goto Stonetalon Mountains,58.99,62.60
-    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r
+    >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .accept 1094 >>Accept Further Instructions
     .target Ziz Fizziks
     *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens

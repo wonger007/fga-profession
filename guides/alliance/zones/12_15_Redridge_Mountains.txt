@@ -16,18 +16,18 @@ step
     +On my way
 step
     .goto Redridge Mountains,21.39,43.96
-    >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
+    >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r in Lakeshire, in or next to the inn
     .accept 116 >>Accept Dry Times
     .target Barkeep Daniels
     .maxlevel 21
 step
     .goto Redridge Mountains,21.53,44.30
-    >>Talk to |cRXP_FRIENDLY_Darcy|r
+    >>Talk to |cRXP_FRIENDLY_Darcy|r in Lakeshire, in the inn
     .accept 129 >>Accept A Free Lunch
     .target Darcy
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin -121,1 >>Turn in Messenger to Stormwind if you have it
     .turnin -144,1 >>Turn in Messenger to Westfall if you have it
     .accept 120 >>Accept Messenger to Stormwind (level 14)
@@ -35,7 +35,7 @@ step
     *Messenger to Stormwind: keep it, you turn it in when you go to General Marcus Jonathan in Stormwind City
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .accept 143 >>Accept Messenger to Westfall (level 14)
     .target Magistrate Solomon
     *Messenger to Westfall: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
@@ -43,13 +43,13 @@ step
     .isQuestTurnedIn 121
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .accept 1097 >>Accept Elmore's Task
     .target Verner Osgood
     *Elmore's Task: keep it, you turn it in when you go to Grimand Elmore in Stormwind City
 step
     .goto Redridge Mountains,24.23,53.64
-    >>Talk to |cRXP_FRIENDLY_Shawn|r
+    >>Talk to |cRXP_FRIENDLY_Shawn|r in Lakeshire
     .accept 3741 >>Accept Hilary's Necklace
     .target Shawn
     .maxlevel 21
@@ -62,12 +62,12 @@ step
     .target Guard Parker
 step
     .goto Redridge Mountains,25.64,60.00
-    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
+    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r in Lakeshire
     .turnin 244 >>Turn in Encroaching Gnolls
     .target Deputy Feldon
 step
     .goto Redridge Mountains,25.64,60.00
-    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
+    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r in Lakeshire
     .accept 246 >>Accept Assessing the Threat
     .accept 98407 >>Accept Show of Force
     .target Deputy Feldon
@@ -119,7 +119,7 @@ step
     .maxlevel 23
 step
     .goto Redridge Mountains,25.64,60.00
-    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r
+    >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r in Lakeshire
     .turnin -98407,1 >>Turn in Show of Force
     .turnin -246,1 >>Turn in Assessing the Threat
     .target Deputy Feldon
@@ -131,7 +131,7 @@ step
     .maxlevel 21
 step
     .goto Redridge Mountains,24.15,53.63
-    >>Talk to |cRXP_FRIENDLY_Hilary|r
+    >>Talk to |cRXP_FRIENDLY_Hilary|r in Lakeshire
     .turnin -3741,1 >>Turn in Hilary's Necklace
     .target Hilary
 step
@@ -142,12 +142,12 @@ step
     .target Martie Jainrose
 step
     .goto Redridge Mountains,21.53,44.30
-    >>Talk to |cRXP_FRIENDLY_Darcy|r
+    >>Talk to |cRXP_FRIENDLY_Darcy|r in Lakeshire, in the inn
     .turnin 131 >>Turn in Delivering Daffodils
     .target Darcy
 step
     .goto Redridge Mountains,21.39,43.96
-    >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r
+    >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r in Lakeshire, in or next to the inn
     .turnin -116,1 >>Turn in Dry Times
     .target Barkeep Daniels
 step
@@ -162,13 +162,13 @@ step
     .maxlevel 24
 step
     .goto Redridge Mountains,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, in or next to the inn
     .turnin -65,1 >>Turn in The Defias Brotherhood if you have it
     .target Wiley the Black
     .isOnQuest 65
 step
     .goto Redridge Mountains,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, in or next to the inn
     .accept 132 >>Accept The Defias Brotherhood
     .target Wiley the Black
     *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
@@ -177,14 +177,14 @@ step
     .isQuestTurnedIn 65
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .turnin -119,1 >>Turn in Return to Verner if you have it
     .accept 118 >>Accept The Price of Shoes
     .target Verner Osgood
     *The Price of Shoes: keep it, you turn it in when you go to Smith Argus in Elwynn Forest
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .accept 122 >>Accept Underbelly Scales
     .target Verner Osgood
     *Only if you have done Return to Verner (119, starts in Elwynn Forest)
@@ -192,7 +192,7 @@ step
     .maxlevel 24
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .accept 125 >>Accept The Lost Tools
     .target Foreman Oslow
     .maxlevel 22
@@ -223,12 +223,12 @@ step
     .maxlevel 22
 step
     .goto Redridge Mountains,27.05,48.64
-    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r
+    >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .turnin -125,1 >>Turn in The Lost Tools
     .target Foreman Oslow
 step
     .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .turnin -122,1 >>Turn in Underbelly Scales
     .target Verner Osgood
     .isOnQuest 122

@@ -36,12 +36,12 @@ step
     *Dark Iron Legacy: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .accept 4296 >>Accept Tablet of the Seven (level 50)
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .accept 4726 >>Accept Broodling Essence (level 50)
     .target Tinkee Steamboil
     *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
@@ -65,7 +65,7 @@ step
     *Overmaster Pyron: needed for quests in Blackrock Depths
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .accept 3823 >>Accept Extinguish the Firegut
     .target Oralius
 step
@@ -81,7 +81,7 @@ step
     .mob Firegut Brute
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .turnin 3823 >>Turn in Extinguish the Firegut
     .accept 3824 >>Accept Gor'tesh the Brute Lord
     .target Oralius
@@ -101,17 +101,17 @@ step
     .mob Overmaster Pyron
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .turnin 4296 >>Turn in Tablet of the Seven
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4726 >>Turn in Broodling Essence
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .turnin 3824 >>Turn in Gor'tesh the Brute Lord
     .accept 3825 >>Accept Ogre Head On A Stick = Party
     .target Oralius
@@ -122,7 +122,7 @@ step
     .use 11079
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .turnin 3825 >>Turn in Ogre Head On A Stick = Party
     .target Oralius
 step

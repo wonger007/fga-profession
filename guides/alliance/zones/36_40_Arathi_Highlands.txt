@@ -20,7 +20,7 @@ step
     +On my way
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .accept 693 >>Accept Wand over Fist
     .target Skuerto
     *Only if you have done Worth Its Weight in Gold (691, in the 27-35 guide)
@@ -28,7 +28,7 @@ step
     .maxlevel 48
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .turnin -690,1 >>Turn in Malin's Request if you have it
     .target Skuerto
     .isOnQuest 690
@@ -79,7 +79,7 @@ step
     .maxlevel 48
 step
     .goto Arathi Highlands,34.00,80.80
-    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r in Faldir's Cove
     .accept 664 >>Accept Drowned Sorrows
     .target Captain Steelgut
     *Only if you have done Land Ho! (663, in the 27-35 guide)
@@ -87,7 +87,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,33.87,80.55
-    >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r
+    >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r in Faldir's Cove
     .accept 665 >>Accept Sunken Treasure
     .target Professor Phizzlethorpe
     *Only if you have done Land Ho! (663, in the 27-35 guide)
@@ -101,13 +101,13 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .turnin -665,1 >>Turn in Sunken Treasure
     .target Doctor Draxlegauge
     .isOnQuest 665
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .accept 666 >>Accept Sunken Treasure
     .target Doctor Draxlegauge
     .isQuestTurnedIn 665
@@ -190,19 +190,19 @@ step
     .isOnQuest 662
 step
     .goto Arathi Highlands,34.00,80.80
-    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r in Faldir's Cove
     .turnin -664,1 >>Turn in Drowned Sorrows
     .target Captain Steelgut
     .isOnQuest 664
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .turnin -666,1 >>Turn in Sunken Treasure
     .target Doctor Draxlegauge
     .isOnQuest 666
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .accept 668 >>Accept Sunken Treasure
     .target Doctor Draxlegauge
     .isQuestTurnedIn 666
@@ -251,7 +251,7 @@ step
     .maxlevel 52
 step
     .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
     .turnin -684,1 >>Turn in WANTED: Marez Cowl
     .turnin -685,1 >>Turn in WANTED: Otto and Falconcrest
     .accept 95315 >>Accept The Riverglades Report
@@ -259,13 +259,13 @@ step
     *The Riverglades Report: keep it, you turn it in when you go to Demar Brant in Riverglades
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .turnin -693,1 >>Turn in Wand over Fist
     .target Skuerto
     .isOnQuest 693
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .accept 694 >>Accept Trelane's Defenses
     .target Skuerto
     .isQuestTurnedIn 693
@@ -346,25 +346,25 @@ step
     .isQuestTurnedIn 652
 step
     .goto Arathi Highlands,46.20,47.75
-    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
     .turnin -694,1 >>Turn in Trelane's Defenses
     .target Apprentice Kryten
     .isOnQuest 694
 step
     .goto Arathi Highlands,46.20,47.75
-    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
     .accept 695 >>Accept An Apprentice's Enchantment
     .target Apprentice Kryten
     .isQuestTurnedIn 694
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .turnin -695 >>Turn in An Apprentice's Enchantment
     .target Skuerto
     .isOnQuest 695
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .accept 696 >>Accept Attack on the Tower
     .target Skuerto
     .isQuestTurnedIn 695
@@ -386,13 +386,13 @@ step
     .maxlevel 48
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .turnin -696,1 >>Turn in Attack on the Tower
     .target Skuerto
     .isOnQuest 696
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .accept 697 >>Accept Malin's Request
     .target Skuerto
     *Malin's Request: keep it, you turn it in when you go to Archmage Malin in Stormwind City

@@ -14,12 +14,12 @@ step << Undead
     .target Undertaker Mordo
 step << Undead
     .goto Tirisfal Glades,30.84,66.20
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r in Deathknell
     .turnin 363 >>Turn in Rude Awakening << Undead
     .target Shadow Priest Sarvis
 step
     .goto Tirisfal Glades,30.84,66.20
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r in Deathknell
     .accept 364 >>Accept The Mindless Ones
     .target Shadow Priest Sarvis
     .maxlevel 6
@@ -35,12 +35,12 @@ step
     .maxlevel 6
 step
     .goto Tirisfal Glades,30.84,66.20
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r in Deathknell
     .turnin -364,1 >>Turn in The Mindless Ones
     .target Shadow Priest Sarvis
 step
     .goto Tirisfal Glades,30.84,66.20
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r in Deathknell
     .accept 3901 >>Accept Rattling the Rattlecages
     .target Shadow Priest Sarvis
     .isQuestTurnedIn 364
@@ -54,7 +54,7 @@ step
     .maxlevel 7
 step
     .goto Tirisfal Glades,30.84,66.20
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r in Deathknell
     .turnin -3901,1 >>Turn in Rattling the Rattlecages
     .target Shadow Priest Sarvis
 step
@@ -63,7 +63,7 @@ step
     .xp 2
 step
     .goto Tirisfal Glades,30.86,66.05
-    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
+    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r in Deathknell
     .accept 376 >>Accept The Damned
     .target Novice Elreth
     .maxlevel 6
@@ -81,33 +81,33 @@ step
     .maxlevel 6
 step
     .goto Tirisfal Glades,30.86,66.05
-    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
+    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r in Deathknell
     .turnin -376,1 >>Turn in The Damned
     .target Novice Elreth
 step
     .goto Tirisfal Glades,30.86,66.05
-    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
+    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r in Deathknell
     .accept 6395 >>Accept Marla's Last Wish (level 3)
     .target Novice Elreth
     .isQuestTurnedIn 376
     .maxlevel 10
 step
     .goto Tirisfal Glades,31.10,66.41
-    >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
+    >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r in Deathknell
     .accept 98389 >>Accept A Light in the Darkness
     .target Aramis Hammerhand
     .isQuestTurnedIn 376
     .maxlevel 8
 step
     .goto Tirisfal Glades,31.61,65.60
-    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r in Deathknell
     .accept 3902 >>Accept Scavenging Deathknell
     .target Deathguard Saltain
     .isQuestTurnedIn 376
     .maxlevel 7
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .accept 380 >>Accept Night Web's Hollow
     .target Executor Arren
     .isQuestTurnedIn 376
@@ -144,27 +144,27 @@ step
     .maxlevel 10
 step
     .goto Tirisfal Glades,30.86,66.05
-    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r
+    >>Talk to |cRXP_FRIENDLY_Novice Elreth|r in Deathknell
     .turnin -6395,1 >>Turn in Marla's Last Wish
     .target Novice Elreth
 step
     .goto Tirisfal Glades,31.10,66.41
-    >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
+    >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r in Deathknell
     .turnin -98389,1 >>Turn in A Light in the Darkness
     .target Aramis Hammerhand
 step
     .goto Tirisfal Glades,31.61,65.60
-    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Saltain|r in Deathknell
     .turnin -3902,1 >>Turn in Scavenging Deathknell
     .target Deathguard Saltain
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .turnin -380,1 >>Turn in Night Web's Hollow
     .target Executor Arren
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .accept 381 >>Accept The Scarlet Crusade
     .target Executor Arren
     .isQuestTurnedIn 380
@@ -180,12 +180,12 @@ step
     .maxlevel 8
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .turnin -381,1 >>Turn in The Scarlet Crusade
     .target Executor Arren
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .accept 382 >>Accept The Red Messenger
     .target Executor Arren
     .isQuestTurnedIn 381
@@ -199,12 +199,12 @@ step
     .maxlevel 10
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .turnin -382,1 >>Turn in The Red Messenger
     .target Executor Arren
 step
     .goto Tirisfal Glades,32.15,66.01
-    >>Talk to |cRXP_FRIENDLY_Executor Arren|r
+    >>Talk to |cRXP_FRIENDLY_Executor Arren|r in Deathknell
     .accept 383 >>Accept Vital Intelligence
     .target Executor Arren
     .isQuestTurnedIn 382
@@ -215,12 +215,12 @@ step
     .target Calvin Montague
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -383 >>Turn in Vital Intelligence
     .target Executor Zygand
 step
     .goto Tirisfal Glades,61.72,52.05
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Renee|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Renee|r in Brill
     .turnin 8 >>Turn in A Rogue's Deal
     .target Innkeeper Renee
 step
@@ -259,44 +259,44 @@ step
     .maxlevel 10
 step
     .goto Tirisfal Glades,57.44,48.85
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
     .turnin -5481,1 >>Turn in Gordo's Task
     .target Junior Apothecary Holland
 step
     .goto Tirisfal Glades,57.44,48.85
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
     .accept 5482 >>Accept Doom Weed (level 5)
     .target Junior Apothecary Holland
     .isQuestTurnedIn 5481
     .maxlevel 11
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .accept 358 >>Accept Graverobbers
     .target Magistrate Sevren
     .maxlevel 13
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .accept 99134 >>Accept Discipline
     .accept 99141 >>Accept Patience
     .target Executor Zygand
     .maxlevel 11
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .accept 427 >>Accept At War With The Scarlet Crusade (level 5)
     .target Executor Zygand
     .maxlevel 13
 step
     .goto Tirisfal Glades,58.47,51.39
-    >>Talk to |cRXP_FRIENDLY_Deathguard Bartholomew|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Bartholomew|r in Brill
     .accept 86784 >>Accept Sticks and Bones
     .target Deathguard Bartholomew
     .maxlevel 12
 step
     .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
     .accept 404 >>Accept A Putrid Task
     .target Deathguard Dillinger
     .maxlevel 11
@@ -408,34 +408,34 @@ step
     .maxlevel 13
 step
     .goto Tirisfal Glades,57.44,48.85
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
     .turnin -5482,1 >>Turn in Doom Weed
     .target Junior Apothecary Holland
 step
     .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
     .turnin -404,1 >>Turn in A Putrid Task
     .target Deathguard Dillinger
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -427,1 >>Turn in At War With The Scarlet Crusade
     .turnin -99134,1 >>Turn in Discipline
     .target Executor Zygand
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .turnin -358,1 >>Turn in Graverobbers
     .target Magistrate Sevren
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .accept 405 >>Accept The Prodigal Lich (level 5)
     .target Magistrate Sevren
     .isQuestTurnedIn 358
 step
     .goto Tirisfal Glades,61.58,52.60
-    >>Talk to |cRXP_FRIENDLY_Yvette Farthing|r
+    >>Talk to |cRXP_FRIENDLY_Yvette Farthing|r in Brill, in or next to the inn
     .turnin -361 >>Turn in A Letter Undelivered
     .target Yvette Farthing
 step
@@ -447,36 +447,36 @@ step
     .maxlevel 11
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -405 >>Turn in The Prodigal Lich
     .target Bethor Iceshard
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .accept 357 >>Accept The Lich's Identity (level 5)
     .target Bethor Iceshard
     .isQuestTurnedIn 405
     .maxlevel 13
 step
     .goto Tirisfal Glades,60.93,52.01
-    >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r in Brill
     .accept 374 >>Accept Proof of Demise (level 5)
     .target Deathguard Burgess
     .isQuestTurnedIn 427
     .maxlevel 12
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -99141,1 >>Turn in Patience
     .target Executor Zygand
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .turnin -365,1 >>Turn in Fields of Grief
     .target Apothecary Johaan
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 407 >>Accept Fields of Grief
     .target Apothecary Johaan
     .isQuestTurnedIn 365
@@ -496,17 +496,17 @@ step
     .maxlevel 12
 step
     .goto Tirisfal Glades,60.22,52.66
-    >>Talk to |cRXP_FRIENDLY_Shari Stilwell|r
+    >>Talk to |cRXP_FRIENDLY_Shari Stilwell|r in Brill
     .turnin -99144,1 >>Turn in Seeking Refuge
     .target Shari Stilwell
 step
     .goto Tirisfal Glades,60.93,52.01
-    >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r in Brill
     .turnin -374,1 >>Turn in Proof of Demise
     .target Deathguard Burgess
 step
     .goto Tirisfal Glades,61.97,51.29
-    >>Talk to |cRXP_FRIENDLY_Captured Scarlet Zealot|r
+    >>Talk to |cRXP_FRIENDLY_Captured Scarlet Zealot|r in Brill, in the cellar of the tavern
     .turnin -407 >>Turn in Fields of Grief
     .target Captured Scarlet Zealot
 step
@@ -517,6 +517,6 @@ step
     .maxlevel 13
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -357,1 >>Turn in The Lich's Identity
     .target Bethor Iceshard

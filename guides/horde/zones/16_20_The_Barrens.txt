@@ -26,12 +26,12 @@ step
     .maxlevel 25
 step
     .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
     .accept 6541 >>Accept Report to Kadrak (level 17)
     .target Thork
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .accept 876 >>Accept Serena Bloodfeather
     .target Darsok Swiftdagger
     *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
@@ -39,13 +39,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
     .accept 899 >>Accept Consumed by Hatred
     .target Mankrik
     .maxlevel 26
 step
     .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
     .accept 4921 >>Accept Lost in Battle
     .target Mankrik
 step
@@ -74,13 +74,13 @@ step
     .target Beaten Corpse
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .accept 878 >>Accept Tribes at War
     .target Mangletooth
     .maxlevel 27
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .accept 882 >>Accept Ishamuhale
     .target Jorn Skyseer
     *Only if you have done Jorn Skyseer (3261, in the 11-15 guide)
@@ -114,13 +114,13 @@ step
     .maxlevel 27
 step
     .goto The Barrens,62.29,39.03
-    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r
+    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r in Ratchet
     .accept 891 >>Accept The Guns of Northwatch
     .target Captain Thalo'thas Brightsun
     .maxlevel 26
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1069 >>Accept Deepmoss Spider Eggs
     .target Mebok Mizzyrix
     .maxlevel 26
@@ -138,7 +138,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -1094,1 >>Turn in Further Instructions if you have it
     .accept 1483 >>Accept Ziz Fizziks
     .target Sputtervalve
@@ -157,7 +157,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -92706,1 >>Turn in WANTED: Bruuz
     .target Gazlowe
 step
@@ -169,19 +169,19 @@ step
     .maxlevel 25
 step
     .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
     .turnin -899,1 >>Turn in Consumed by Hatred
     .turnin 4921 >>Turn in Lost in Battle
     .target Mankrik
 step
     .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
     .accept 95774 >>Accept Her Name Is Olgra
     .target Mankrik
     .maxlevel 26
 step
     .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r at the Crossroads
     .accept 97003 >>Accept Chol'aruk the Ravener
     .target Gur'ak
     .maxlevel 27
@@ -199,13 +199,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
     .turnin 6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
     .target Kadrak
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
     .accept 6543 >>Accept The Warsong Reports (level 17)
     .target Kadrak
     .maxlevel 25
@@ -245,7 +245,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
     .turnin -6543,1 >>Turn in The Warsong Reports
     .target Kadrak
 step
@@ -289,25 +289,25 @@ step
     .maxlevel 27
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .turnin -882,1 >>Turn in Ishamuhale
     .target Jorn Skyseer
     .isOnQuest 882
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .accept 907 >>Accept Enraged Thunder Lizards
     .target Jorn Skyseer
     .isQuestTurnedIn 882
     .maxlevel 24
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .turnin -878,1 >>Turn in Tribes at War
     .target Mangletooth
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .accept 5052 >>Accept Blood Shards of Agamaggan
     .target Mangletooth
     .isQuestTurnedIn 878
@@ -331,20 +331,20 @@ step
     .maxlevel 24
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .turnin -907,1 >>Turn in Enraged Thunder Lizards
     .target Jorn Skyseer
     .isOnQuest 907
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .accept 913 >>Accept Cry of the Thunderhawk
     .target Jorn Skyseer
     .isQuestTurnedIn 907
     .maxlevel 26
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .turnin -5052,1 >>Turn in Blood Shards of Agamaggan
     .target Mangletooth
 step
@@ -356,7 +356,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .turnin -913,1 >>Turn in Cry of the Thunderhawk
     .target Jorn Skyseer
     .isOnQuest 913
@@ -409,13 +409,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.29,39.03
-    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r
+    >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r in Ratchet
     .turnin -898,1 >>Turn in Free From the Hold
     .turnin -891,1 >>Turn in The Guns of Northwatch
     .target Captain Thalo'thas Brightsun
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -1069,1 >>Turn in Deepmoss Spider Eggs
     .target Mebok Mizzyrix
 step
@@ -427,23 +427,23 @@ step
     .maxlevel 27
 step
     .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r at the Crossroads
     .turnin -97003,1 >>Turn in Chol'aruk the Ravener
     .target Gur'ak
 step
     .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
     .turnin -95774,1 >>Turn in Her Name Is Olgra
     .target Mankrik
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .turnin -876,1 >>Turn in Serena Bloodfeather
     .target Darsok Swiftdagger
     .isOnQuest 876
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .accept 1060 >>Accept Letter to Jin'Zil
     .target Darsok Swiftdagger
     *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
@@ -454,7 +454,7 @@ step
     .xp 19
 step
     .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r
+    >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
     .accept 868 >>Accept Egg Hunt
     .target Korran
     .maxlevel 28
@@ -468,7 +468,7 @@ step
     .maxlevel 28
 step
     .goto The Barrens,44.62,59.27
-    >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r
+    >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r at Camp Taurajo
     .accept 97250 >>Accept Wrongly Blamed, Justly Corrected
     .target Grunt Logmar
     .maxlevel 30
@@ -545,23 +545,23 @@ step
     *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in Westfall
 step
     .goto The Barrens,44.62,59.27
-    >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r
+    >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r at Camp Taurajo
     .turnin -97250,1 >>Turn in Wrongly Blamed, Justly Corrected
     .target Grunt Logmar
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .turnin -883 >>Turn in Lakota'mani
     .target Jorn Skyseer
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .accept 6382 >>Accept The Ashenvale Hunt (level 20)
     .target Jorn Skyseer
     *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
     .isQuestTurnedIn 882
 step
     .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r
+    >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
     .turnin -868,1 >>Turn in Egg Hunt
     .target Korran

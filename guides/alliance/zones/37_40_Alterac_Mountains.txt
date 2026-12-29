@@ -20,13 +20,13 @@ step
     +On my way
 step
     .goto Hillsbrad Foothills,49.47,58.73
-    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r in Southshore
     .turnin -500,1 >>Turn in Crushridge Bounty if you have it
     .target Marshal Redpath
     .isOnQuest 500
 step
     .goto Hillsbrad Foothills,49.47,58.73
-    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Redpath|r in Southshore
     .accept 504 >>Accept Crushridge Warmongers
     .target Marshal Redpath
     *Only if you have done Crushridge Bounty (500, in the 31-35 guide)
@@ -34,14 +34,14 @@ step
     .maxlevel 50
 step
     .goto Alterac Mountains,15.37,74.09
-    >>Talk to |cRXP_FRIENDLY_Archmage Timear|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Timear|r in the City of Dalaran
     .accept 97130 >>Accept Ancient Gurubashi Secrets
     .target Archmage Timear
     *Ancient Gurubashi Secrets: done inside The Drowned City. Pick it up now, finish it with a group
     .maxlevel 50
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96773 >>Accept The Coldbringer's Eye
     .target Archmage Lan'dalock
     *The Coldbringer's Eye: done inside Razorfen Downs. Pick it up now, finish it with a group

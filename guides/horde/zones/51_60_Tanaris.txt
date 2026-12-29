@@ -17,12 +17,12 @@ step
     +On my way
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 4504 >>Accept Super Sticky
     .target Tran'rek
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .accept 4507 >>Accept Pawn Captures Queen
     .target Alchemist Pestlezugg
     *Only if you have done Bungle in the Jungle (4496, in the 46-50 guide)
@@ -42,25 +42,25 @@ step
     .isOnQuest 4507
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .turnin 4507 >>Turn in Pawn Captures Queen
     .target Alchemist Pestlezugg
     .isOnQuest 4507
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .accept 4509 >>Accept Calm Before the Storm
     .target Alchemist Pestlezugg
     *Calm Before the Storm: keep it, you turn it in when you go to Zilzibin Drumlore in Orgrimmar
     .isQuestTurnedIn 4507
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .turnin 4504 >>Turn in Super Sticky
     .target Tran'rek
 step
     .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r in Gadgetzan
     .turnin -4450,1 >>Turn in Ledger from Tanaris if you have it
     .target Krinkle Goodsteel
     .isOnQuest 4450
@@ -70,13 +70,13 @@ step
     .xp 55
 step
     .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r in Gadgetzan
     .turnin -5514,1 >>Turn in Mold Rhymes With... if you have it
     .target Krinkle Goodsteel
     .isOnQuest 5514
 step
     .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r in Gadgetzan
     .accept 5802 >>Accept Fire Plume Forged
     .target Krinkle Goodsteel
     *Fire Plume Forged: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
@@ -99,13 +99,13 @@ step
     .turnin 2741 >>Turn in The Super Egg-O-Matic
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .turnin -5065,1 >>Turn in The Lost Tablets of Mosh'aru if you have it
     .target Prospector Ironboot
     .isOnQuest 5065
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .accept 4788 >>Accept The Final Tablets
     .target Prospector Ironboot
     *The Final Tablets: done inside Blackrock Spire. Pick it up now, finish it with a group
@@ -113,19 +113,19 @@ step
     .isQuestTurnedIn 5065
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .accept 8181 >>Accept Confront Yeh'kinya
     .target Prospector Ironboot
     .isQuestTurnedIn 4788
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 8181 >>Turn in Confront Yeh'kinya
     .target Yeh'kinya
     .isOnQuest 8181
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .accept 8182 >>Accept The Hand of Rastakhan
     .target Prospector Ironboot
     *The Hand of Rastakhan: keep it, you turn it in when you go to Molthor in Stranglethorn Vale

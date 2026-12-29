@@ -9,13 +9,13 @@
 
 step
     .goto The Barrens,63.07,36.32
-    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r in Ratchet
     .accept 97253 >>Accept Parts and Pieces
     .target Wrenix the Wretched
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .accept 887 >>Accept Southsea Freebooters
     .target Gazlowe
     .maxlevel 20
@@ -49,45 +49,45 @@ step
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -887,1 >>Turn in Southsea Freebooters
     .turnin -895,1 >>Turn in WANTED: Baron Longshore
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .accept 890 >>Accept The Missing Shipment
     .target Gazlowe
     .isQuestTurnedIn 887
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .accept 894 >>Accept Samophlange
     .target Sputtervalve
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .turnin -890 >>Turn in The Missing Shipment
     .target Wharfmaster Dizzywig
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .accept 892 >>Accept The Missing Shipment
     .target Wharfmaster Dizzywig
     .isQuestTurnedIn 890
 step
     .goto The Barrens,63.07,36.32
-    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r in Ratchet
     .turnin -97253,1 >>Turn in Parts and Pieces
     .target Wrenix the Wretched
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -892 >>Turn in The Missing Shipment
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .accept 888 >>Accept Stolen Booty
     .target Gazlowe
     .isQuestTurnedIn 892
@@ -151,12 +151,12 @@ step
     .isQuestTurnedIn 901
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -888,1 >>Turn in Stolen Booty
     .target Gazlowe
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -902 >>Turn in Samophlange
     .target Sputtervalve
 step
@@ -165,20 +165,20 @@ step
     .xp 14
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .accept 959 >>Accept Trouble at the Docks
     .target Crane Operator Bigglefuzz
     *Trouble at the Docks: a quest of Wailing Caverns, done there or close by
     .maxlevel 24
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .accept 896 >>Accept Miner's Fortune
     .target Wharfmaster Dizzywig
     .maxlevel 24
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 865 >>Accept Raptor Horns
     .target Mebok Mizzyrix
     *Raptor Horns: needed for quests in Wailing Caverns
@@ -193,12 +193,12 @@ step
     .maxlevel 24
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -865,1 >>Turn in Raptor Horns
     .target Mebok Mizzyrix
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
     *Smart Drinks: a quest of Wailing Caverns, done there or close by
@@ -281,21 +281,21 @@ step
     .target Nalpak
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -1491,1 >>Turn in Smart Drinks
     .target Mebok Mizzyrix
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -863,1 >>Turn in The Escape
     .target Sputtervalve
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .turnin -959,1 >>Turn in Trouble at the Docks
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .turnin -896,1 >>Turn in Miner's Fortune
     .target Wharfmaster Dizzywig

@@ -13,7 +13,7 @@ step
     .xp 21
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 527 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     .maxlevel 31
@@ -43,18 +43,18 @@ step
     .maxlevel 31
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 501 >>Accept Elixir of Pain
     .target Apothecary Lydon
     .maxlevel 31
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin -527,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 528 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     .isQuestTurnedIn 527
@@ -75,25 +75,25 @@ step
     .maxlevel 32
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin -528,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 529 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     .isQuestTurnedIn 528
     .maxlevel 33
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 98094 >>Accept Scout Support
     .target High Executor Darthalia
     .isQuestTurnedIn 528
 step
     .goto Hillsbrad Foothills,62.11,19.70
-    >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r in Tarren Mill, in or next to the inn
     .accept 546 >>Accept Souvenirs of Death
     .target Deathguard Samsa
     .isQuestTurnedIn 527
@@ -147,29 +147,29 @@ step
     .maxlevel 32
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin -529,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 532 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     .isQuestTurnedIn 529
     .maxlevel 33
 step
     .goto Hillsbrad Foothills,62.11,19.70
-    >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Samsa|r in Tarren Mill, in or next to the inn
     .turnin -546,1 >>Turn in Souvenirs of Death
     .target Deathguard Samsa
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -501,1 >>Turn in Elixir of Pain
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 502 >>Accept Elixir of Pain
     .target Apothecary Lydon
     .isQuestTurnedIn 501
@@ -206,7 +206,7 @@ step
     .target Deathstalker Masoj
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin -532,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
@@ -215,7 +215,7 @@ step
     .xp 25
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 539 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     .isQuestTurnedIn 532
@@ -227,7 +227,7 @@ step
     .maxlevel 35
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 509 >>Accept Elixir of Agony
     .target Apothecary Lydon
     .maxlevel 35
@@ -273,18 +273,18 @@ step
     .maxlevel 35
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin -567,1 >>Turn in Dangerous!
     .turnin -539,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -509,1 >>Turn in Elixir of Agony
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 513 >>Accept Elixir of Agony
     .target Apothecary Lydon
     *Elixir of Agony: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity

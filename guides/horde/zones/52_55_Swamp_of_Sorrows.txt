@@ -18,13 +18,13 @@ step
     +On my way
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
     .target Magtoor
     .isOnQuest 93678
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .accept 93679 >>Accept Visions of Another
     .target Magtoor
     *Only if you have done Abridged Notes on Draenethyst (93678, starts in Desolace)
@@ -36,20 +36,20 @@ step
     .isOnQuest 93679
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .turnin 93679 >>Turn in Visions of Another
     .target Magtoor
     .isOnQuest 93679
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .accept 93684 >>Accept The Found One
     .target Magtoor
     *The Found One: keep it, you turn it in when you go to Kum'isha the Collector in Blasted Lands
     .isQuestTurnedIn 93679
 step
     .goto Swamp of Sorrows,44.97,57.37
-    >>Talk to |cRXP_FRIENDLY_Bengor|r
+    >>Talk to |cRXP_FRIENDLY_Bengor|r in Stonard, in the inn
     .accept 2623 >>Accept The Swamp Talker
     .target Bengor
     *Only if you have done The Missing Orders (2622, in the 41-50 guide)

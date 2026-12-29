@@ -13,7 +13,7 @@ step
     .xp 6
 step
     .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .accept 483 >>Accept The Relics of Wakening
     .target Athridas Bearmantle
     *Only if you have done Gnarlpine Corruption (476, in the 1-5 guide)
@@ -21,12 +21,12 @@ step
     .maxlevel 14
 step
     .goto Teldrassil,56.00,59.52
-    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
     .accept 99046 >>Accept The Lost Runner
     .target Sentinel Kyra Starsong
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .accept 933 >>Accept Crown of the Earth
     .target Corithras Moonrage
     *Only if you have done Crown of the Earth (929, in the 1-5 guide)
@@ -34,13 +34,13 @@ step
     .maxlevel 14
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin -2498,1 >>Turn in Return to Denalan if you have it
     .target Denalan
     .isOnQuest 2498
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .accept 2499 >>Accept Oakenscowl
     .target Denalan
     *Only if you have done Return to Denalan (2498, starts in Darnassus)
@@ -74,7 +74,7 @@ step
     .maxlevel 14
 step
     .goto Teldrassil,44.94,61.59
-    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
+    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
     .accept 2561 >>Accept Druid of the Claw
     .target Oben Rageclaw
     *Only if you have done The Sleeping Druid (2541, in the 1-5 guide)
@@ -96,7 +96,7 @@ step
     .maxlevel 14
 step
     .goto Teldrassil,44.94,61.59
-    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
+    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
     .turnin -2561,1 >>Turn in Druid of the Claw
     .target Oben Rageclaw
     .isOnQuest 2561
@@ -122,7 +122,7 @@ step
     .maxlevel 15
 step
     .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .accept 937 >>Accept The Enchanted Glade
     .target Sentinel Arynia Cloudsbreak
     .maxlevel 16
@@ -149,35 +149,35 @@ step
     .target Sentinel Eralya Leafshadow
 step
     .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
     .turnin 99047 >>Turn in Not Dead Yet
     .target Byancie
 step
     .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
     .accept 99050 >>Accept The Great Tree Provides
     .target Byancie
     .maxlevel 15
 step
     .goto Teldrassil,55.56,56.75
-    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r
+    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
     .accept 98391 >>Accept The Sisterhood of Elune
     .target Laurna Morninglight
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin -2499,1 >>Turn in Oakenscowl
     .target Denalan
     .isOnQuest 2499
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 931 >>Turn in The Shimmering Frond
     .target Denalan
     .isOnQuest 931
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 930 >>Turn in The Glowing Fruit
     .target Denalan
     .isOnQuest 930
@@ -201,13 +201,13 @@ step
     .maxlevel 15
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .turnin -933,1 >>Turn in Crown of the Earth
     .target Corithras Moonrage
     .isOnQuest 933
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .accept 7383 >>Accept Crown of the Earth
     .target Corithras Moonrage
     .isQuestTurnedIn 933
@@ -226,12 +226,12 @@ step
     .maxlevel 15
 step
     .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
     .turnin -99050,1 >>Turn in The Great Tree Provides
     .target Byancie
 step
     .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
     .accept 99073 >>Accept Easing Suffering
     .target Byancie
     .isQuestTurnedIn 99050
@@ -244,7 +244,7 @@ step
     .maxlevel 16
 step
     .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .turnin -937,1 >>Turn in The Enchanted Glade
     .target Sentinel Arynia Cloudsbreak
 step
@@ -254,24 +254,24 @@ step
     .target Sentinel Eralya Leafshadow
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .turnin -7383,1 >>Turn in Crown of the Earth
     .target Corithras Moonrage
     .isOnQuest 7383
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .accept 935 >>Accept Crown of the Earth
     .target Corithras Moonrage
     .isQuestTurnedIn 7383
 step
     .goto Teldrassil,56.00,59.52
-    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
     .turnin -99053,1 >>Turn in Escaping Ban'ethil
     .target Sentinel Kyra Starsong
 step
     .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .turnin -483,1 >>Turn in The Relics of Wakening
     .target Athridas Bearmantle
     .isOnQuest 483
@@ -281,14 +281,14 @@ step
     .xp 9
 step
     .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .accept 486 >>Accept Ursal the Mauler
     .target Athridas Bearmantle
     .isQuestTurnedIn 483
     .maxlevel 17
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .accept 98403 >>Accept Twisted Hatred
     .target Tallonkai Swiftroot
     *Only if you have done Twisted Hatred (932, in the 1-5 guide)
@@ -314,7 +314,7 @@ step
     .maxlevel 17
 step
     .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .accept 98392 >>Accept Darkness in the Glade
     .target Sentinel Arynia Cloudsbreak
     .isQuestTurnedIn 937
@@ -354,13 +354,13 @@ step
     .maxlevel 17
 step
     .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .turnin -98392,1 >>Turn in Darkness in the Glade
     .turnin -938,1 >>Turn in Mist
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .accept 98398 >>Accept The Oracle Tree
     .target Sentinel Arynia Cloudsbreak
     .isQuestTurnedIn 98392
@@ -379,7 +379,7 @@ step
     .target Sister Aquinne
 step
     .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .accept 2518 >>Accept Tears of the Moon
     .target Priestess A'moora
     .maxlevel 17
@@ -392,26 +392,26 @@ step
     .maxlevel 17
 step << NightElf
     .goto Teldrassil,56.26,92.44
-    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r in Rut'theran Village
     .turnin -6344,1 >>Turn in Nessa Shadowsong if you have it << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
     .accept 6341 >>Accept The Bounty of Teldrassil (level 10) << NightElf
     .target Nessa Shadowsong
 step << NightElf
     .goto Teldrassil,58.40,94.02
-    >>Talk to |cRXP_FRIENDLY_Vesprystus|r
+    >>Talk to |cRXP_FRIENDLY_Vesprystus|r in Rut'theran Village
     .turnin 6341 >>Turn in The Bounty of Teldrassil << NightElf
     .accept 6342 >>Accept Flight to Auberdine (level 10) << NightElf
     .target Vesprystus
     *Flight to Auberdine: keep it, you turn it in when you go to Laird in Darkshore
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin -927 >>Turn in The Moss-twined Heart
     .target Denalan
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .accept 941 >>Accept Planting the Heart
     .target Denalan
     .isQuestTurnedIn 927
@@ -421,13 +421,13 @@ step
     .turnin -941 >>Turn in Planting the Heart
 step
     .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .turnin -486,1 >>Turn in Ursal the Mauler
     .target Athridas Bearmantle
     .isOnQuest 486
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .turnin -98403,1 >>Turn in Twisted Hatred
     .target Tallonkai Swiftroot
     .isOnQuest 98403
@@ -474,6 +474,6 @@ step
     .isOnQuest 923
 step
     .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin -2518,1 >>Turn in Tears of the Moon
     .target Priestess A'moora

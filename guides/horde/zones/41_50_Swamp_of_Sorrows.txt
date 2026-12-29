@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Swamp of Sorrows,44.70,57.21
-    >>Talk to |cRXP_FRIENDLY_Dar|r
+    >>Talk to |cRXP_FRIENDLY_Dar|r in Stonard, in or next to the inn
     .accept 1430 >>Accept Fresh Meat
     .target Dar
     .maxlevel 55
@@ -124,7 +124,7 @@ step
     .maxlevel 56
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .accept 1429 >>Accept The Atal'ai Exile
     .target Fel'zerul
     *The Atal'ai Exile: keep it, you turn it in when you go to Atal'ai Exile in The Hinterlands
@@ -133,7 +133,7 @@ step
     .isQuestTurnedIn 1424
 step
     .goto Swamp of Sorrows,44.70,57.21
-    >>Talk to |cRXP_FRIENDLY_Dar|r
+    >>Talk to |cRXP_FRIENDLY_Dar|r in Stonard, in or next to the inn
     .turnin -1430,1 >>Turn in Fresh Meat
     .target Dar
 step
@@ -158,20 +158,20 @@ step
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,47.79,54.94
-    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard
     .turnin -87451,1 >>Turn in Memories of Rockard if you have it
     .turnin 2621 >>Turn in The Disgraced One
     .accept 2622 >>Accept The Missing Orders
     .target Dispatch Commander Ruag
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
     .target Fel'zerul
     .isOnQuest 1444
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
     *The Temple of Atal'Hakkar: a quest of The Temple of Atal'Hakkar, done there or close by
@@ -185,12 +185,12 @@ step
     .isOnQuest 1445
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .turnin 1445 >>Turn in The Temple of Atal'Hakkar
     .target Fel'zerul
     .isOnQuest 1445
 step
     .goto Swamp of Sorrows,44.97,57.37
-    >>Talk to |cRXP_FRIENDLY_Bengor|r
+    >>Talk to |cRXP_FRIENDLY_Bengor|r in Stonard, in the inn
     .turnin 2622 >>Turn in The Missing Orders
     .target Bengor

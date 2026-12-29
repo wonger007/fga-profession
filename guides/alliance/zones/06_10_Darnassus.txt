@@ -9,19 +9,19 @@
 
 step
     .goto Darnassus,39.65,89.54
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
     .accept 98067 >>Accept Eyes of the Sentinels
     .target Sentinel Dalia Sunblade
     .maxlevel 16
 step
     .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin -2518,1 >>Turn in Tears of the Moon if you have it
     .target Priestess A'moora
     .isOnQuest 2518
 step
     .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .accept 2520 >>Accept Sathrah's Sacrifice
     .target Priestess A'moora
     *Only if you have done Tears of the Moon (2518, done in Teldrassil)
@@ -89,19 +89,19 @@ step
     .maxlevel 16
 step
     .goto Darnassus,40.35,88.68
-    >>Talk to |cRXP_FRIENDLY_Lariia|r
+    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
     .turnin 98046 >>Turn in Crown of the Earth
     .target Lariia
     .isOnQuest 98046
 step
     .goto Darnassus,40.35,88.68
-    >>Talk to |cRXP_FRIENDLY_Lariia|r
+    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
     .accept 98065 >>Accept Crown of the Earth
     .target Lariia
     .isQuestTurnedIn 98046
 step
     .goto Darnassus,39.65,89.54
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
     .turnin -98067,1 >>Turn in Eyes of the Sentinels
     .target Sentinel Dalia Sunblade
 step
@@ -113,24 +113,24 @@ step
     .maxlevel 17
 step
     .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin -2520,1 >>Turn in Sathrah's Sacrifice
     .target Priestess A'moora
     .isOnQuest 2520
 step
     .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin 2519 >>Turn in The Temple of the Moon
     .target Priestess A'moora
 step
     .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r in the Temple of the Moon
     .turnin 98065 >>Turn in Crown of the Earth
     .target Tyrande Whisperwind
     .isOnQuest 98065
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 2498 >>Turn in Return to Denalan
     .target Denalan
     .isOnQuest 2498
@@ -145,7 +145,7 @@ step << NightElf
     .target Mydrannul
 step << NightElf
     .goto Teldrassil,56.26,92.44
-    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r in Rut'theran Village
     .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
     .target Nessa Shadowsong

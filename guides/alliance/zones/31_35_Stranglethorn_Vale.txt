@@ -18,14 +18,14 @@ step
     +On my way
 step
     .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .accept 200 >>Accept Bookie Herod
     .target Lieutenant Doren
     *Only if you have done Jungle Secrets (215, in the 27-30 guide)
     .isQuestTurnedIn 215
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .accept 204 >>Accept Bad Medicine
     .target Sergeant Yohwa
     *Bad Medicine: needed for quests in The Drowned City
@@ -39,7 +39,7 @@ step
     .maxlevel 42
 step
     .goto Stranglethorn Vale,37.74,3.30
-    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r
+    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r at the Rebel Camp
     .accept 210 >>Accept Krazek's Cookery (level 32)
     .target Corporal Kaleb
 step
@@ -160,21 +160,21 @@ step
     .maxlevel 45
 step
     .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
     .turnin -97331,1 >>Turn in Zimmix's Great Escape
     .turnin -97328,1 >>Turn in Anything of Value
     .turnin -1180,1 >>Turn in Goblin Sponsorship if you have it
     .target Wharfmaster Lozgil
 step
     .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
     .accept 1181 >>Accept Goblin Sponsorship
     .target Wharfmaster Lozgil
     *Only if you have done Goblin Sponsorship (1180, starts in The Barrens)
     .isQuestTurnedIn 1180
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .turnin 210 >>Turn in Krazek's Cookery
     .turnin -1115,1 >>Turn in The Rumormonger if you have it
     .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
@@ -182,13 +182,13 @@ step
     .target Krazek
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 627 >>Accept Favor for Krazek (level 32)
     .target Krazek
     .maxlevel 46
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 1117 >>Accept Rumors for Kravel
     .target Krazek
     *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
@@ -196,49 +196,49 @@ step
     .isQuestTurnedIn 1116
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .accept 189 >>Accept Bloodscalp Ears
     .target Kebok
     .maxlevel 43
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .accept 213 >>Accept Hostile Takeover
     .target Kebok
     .maxlevel 45
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .accept 605 >>Accept Singing Blue Shards
     .target Crank Fizzlebub
     .maxlevel 43
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin 616 >>Turn in The Haunted Isle
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 578 >>Accept The Stone of the Tides (level 32)
     .target Baron Revilgaz
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin 1181 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
     .isOnQuest 1181
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 1182 >>Accept Goblin Sponsorship
     .target Baron Revilgaz
     .isQuestTurnedIn 1181
     .maxlevel 46
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .accept 577 >>Accept Some Assembly Required
     .target Drizzlik
     *Only if you have done Supply and Demand (575, in the 27-30 guide)
@@ -326,12 +326,12 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin -578,1 >>Turn in The Stone of the Tides
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 601 >>Accept Water Elementals (level 32)
     .target Baron Revilgaz
     .isQuestTurnedIn 578
@@ -345,54 +345,54 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin -601,1 >>Turn in Water Elementals
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 602 >>Accept Magical Analysis (level 32)
     .target Baron Revilgaz
     *Magical Analysis: keep it, you turn it in when you go to Archmage Ansirem Runeweaver in Alterac Mountains
     .isQuestTurnedIn 601
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin -1182,1 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
     .isOnQuest 1182
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 1183 >>Accept Goblin Sponsorship
     .target Baron Revilgaz
     *Goblin Sponsorship: keep it, you turn it in when you go to Pozzik in Thousand Needles
     .isQuestTurnedIn 1182
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .turnin -189,1 >>Turn in Bloodscalp Ears
     .turnin -213,1 >>Turn in Hostile Takeover
     .target Kebok
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .turnin -627,1 >>Turn in Favor for Krazek
     .target Krazek
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 622 >>Accept Return to Corporal Kaleb (level 32)
     .target Krazek
     .isQuestTurnedIn 627
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .turnin -605,1 >>Turn in Singing Blue Shards
     .target Crank Fizzlebub
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .turnin -577,1 >>Turn in Some Assembly Required
     .target Drizzlik
     .isOnQuest 577
@@ -429,42 +429,42 @@ step
     .isQuestTurnedIn 328
 step
     .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .turnin 329 >>Turn in The Spy Revealed!
     .target Lieutenant Doren
     .isOnQuest 329
 step
     .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .accept 330 >>Accept Patrol Schedules
     .target Lieutenant Doren
     .isQuestTurnedIn 329
 step
     .goto Stranglethorn Vale,37.66,3.39
-    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r
+    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
     .turnin 330 >>Turn in Patrol Schedules
     .target Corporal Sethman
     .isOnQuest 330
 step
     .goto Stranglethorn Vale,37.66,3.39
-    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r
+    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
     .accept 331 >>Accept Report to Doren
     .target Corporal Sethman
     .isQuestTurnedIn 330
 step
     .goto Stranglethorn Vale,37.74,3.30
-    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r
+    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r at the Rebel Camp
     .turnin -622 >>Turn in Return to Corporal Kaleb
     .target Corporal Kaleb
 step
     .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .turnin 331 >>Turn in Report to Doren
     .target Lieutenant Doren
     .isOnQuest 331
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .turnin -204,1 >>Turn in Bad Medicine
     .target Sergeant Yohwa
 step
@@ -473,7 +473,7 @@ step
     .xp 35
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .accept 574 >>Accept Special Forces
     .target Sergeant Yohwa
     *Only if you have done The Second Rebellion (203, in the 27-30 guide)
@@ -482,7 +482,7 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .accept 207 >>Accept Kurzen's Mystery
     .target Brother Nimetz
     *Kurzen's Mystery: needed for quests in The Drowned City
@@ -524,7 +524,7 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .accept 628 >>Accept Excelsior
     .target Drizzlik
     .isQuestTurnedIn 577
@@ -583,13 +583,13 @@ step
     .isQuestTurnedIn 97047
 step
     .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .turnin -574,1 >>Turn in Special Forces
     .target Lieutenant Doren
     .isOnQuest 574
 step
     .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .turnin -207,1 >>Turn in Kurzen's Mystery
     .target Brother Nimetz
     .isOnQuest 207
@@ -608,12 +608,12 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,27.69,76.66
-    >>Talk to |cRXP_FRIENDLY_Captain Aransas|r
+    >>Talk to |cRXP_FRIENDLY_Captain Aransas|r in Booty Bay
     .turnin -97048 >>Turn in Returning to Port
     .target Captain Aransas
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .turnin -628,1 >>Turn in Excelsior
     .target Drizzlik
     .isOnQuest 628

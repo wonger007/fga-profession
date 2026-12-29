@@ -27,17 +27,17 @@ step
     .isOnQuest 3912
 step
     .goto Tanaris,52.82,27.40
-    >>Talk to |cRXP_FRIENDLY_Andi Lynn|r
+    >>Talk to |cRXP_FRIENDLY_Andi Lynn|r in Gadgetzan
     .accept 5863 >>Accept The Dunemaul Compound
     .target Andi Lynn
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 3362 >>Accept Thistleshrub Valley
     .target Tran'rek
 step
     .goto Tanaris,51.81,28.66
-    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
     .accept 2605 >>Accept The Thirsty Goblin
     .target Marin Noggenfogger
 step
@@ -111,7 +111,7 @@ step
     .isQuestTurnedIn 3912
 step
     .goto Tanaris,52.82,27.40
-    >>Talk to |cRXP_FRIENDLY_Andi Lynn|r
+    >>Talk to |cRXP_FRIENDLY_Andi Lynn|r in Gadgetzan
     .turnin 5863 >>Turn in The Dunemaul Compound
     .target Andi Lynn
 step
@@ -127,18 +127,18 @@ step
     .isQuestTurnedIn 3913
 step
     .goto Tanaris,51.81,28.66
-    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
     .turnin 2605 >>Turn in The Thirsty Goblin
     .accept 2606 >>Accept In Good Taste
     .target Marin Noggenfogger
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .turnin 3362 >>Turn in Thistleshrub Valley
     .target Tran'rek
 step
     .goto Tanaris,51.06,26.87
-    >>Talk to |cRXP_FRIENDLY_Sprinkle|r
+    >>Talk to |cRXP_FRIENDLY_Sprinkle|r in Gadgetzan
     .turnin 2606 >>Turn in In Good Taste
     .accept 2641 >>Accept Sprinkle's Secret Ingredient
     .target Sprinkle
@@ -204,7 +204,7 @@ step
     .isQuestTurnedIn 3444
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .accept 162 >>Accept Rise of the Silithid
     .target Senior Surveyor Fizzledowser
     *Rise of the Silithid: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
@@ -212,13 +212,13 @@ step
     .isQuestTurnedIn 113
 step
     .goto Tanaris,51.06,26.87
-    >>Talk to |cRXP_FRIENDLY_Sprinkle|r
+    >>Talk to |cRXP_FRIENDLY_Sprinkle|r in Gadgetzan
     .turnin 2641 >>Turn in Sprinkle's Secret Ingredient
     .accept 2661 >>Accept Delivery for Marin
     .target Sprinkle
 step
     .goto Tanaris,51.81,28.66
-    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
     .turnin 2661 >>Turn in Delivery for Marin
     .accept 2662 >>Accept Noggenfogger Elixir
     .turnin 2662 >>Turn in Noggenfogger Elixir
@@ -229,13 +229,13 @@ step
     .xp 50
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .turnin -4493,1 >>Turn in March of the Silithid if you have it
     .target Alchemist Pestlezugg
     .isOnQuest 4493
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .accept 4496 >>Accept Bungle in the Jungle
     .target Alchemist Pestlezugg
     *Only if you have done March of the Silithid (4493, starts in Darnassus)
@@ -255,26 +255,26 @@ step
     .isOnQuest 4496
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .turnin 4496 >>Turn in Bungle in the Jungle
     .target Alchemist Pestlezugg
     .isOnQuest 4496
 step
     .goto Tanaris,67.04,24.01
-    >>Talk to |cRXP_FRIENDLY_Yorba Screwspigot|r
+    >>Talk to |cRXP_FRIENDLY_Yorba Screwspigot|r in Steamwheedle Port
     .accept 4324 >>Accept Yuka Screwspigot
     .target Yorba Screwspigot
     *Yuka Screwspigot: keep it, you turn it in when you go to Yuka Screwspigot in Burning Steppes
     *Yuka Screwspigot: a quest of Blackrock Depths, done there or close by
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin -4787,1 >>Turn in The Ancient Egg if you have it
     .target Yeh'kinya
     .isOnQuest 4787
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
     *The God Hakkar: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group

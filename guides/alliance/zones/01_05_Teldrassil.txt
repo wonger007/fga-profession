@@ -9,7 +9,7 @@
 
 step
     .goto Teldrassil,59.92,42.47
-    >>Talk to |cRXP_FRIENDLY_Melithar Staghelm|r
+    >>Talk to |cRXP_FRIENDLY_Melithar Staghelm|r in Shadowglen
     .accept 458 >>Accept The Woodland Protector
     .target Melithar Staghelm
 step
@@ -97,12 +97,12 @@ step
     .xp 2
 step
     .goto Teldrassil,60.90,41.96
-    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
     .accept 4495 >>Accept A Good Friend
     .target Dirania Silvershine
 step
     .goto Teldrassil,57.81,41.65
-    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r at Aldrassil
     .accept 916 >>Accept Webwood Venom (level 3)
     .target Gilshalan Windwalker
     .maxlevel 8
@@ -129,24 +129,24 @@ step
     .maxlevel 8
 step
     .goto Teldrassil,60.90,41.96
-    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
     .turnin 3519 >>Turn in A Friend in Need
     .target Dirania Silvershine
 step
     .goto Teldrassil,60.90,41.96
-    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
     .accept 3521 >>Accept Iverron's Antidote
     .target Dirania Silvershine
     .maxlevel 8
 step
     .goto Teldrassil,57.81,41.65
-    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r at Aldrassil
     .turnin -97236 >>Turn in Fang of Githyiss
     .turnin -916,1 >>Turn in Webwood Venom
     .target Gilshalan Windwalker
 step
     .goto Teldrassil,57.81,41.65
-    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r at Aldrassil
     .accept 917 >>Accept Webwood Egg
     .target Gilshalan Windwalker
     .isQuestTurnedIn 916
@@ -181,34 +181,34 @@ step
     .maxlevel 8
 step
     .goto Teldrassil,57.81,41.65
-    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r at Aldrassil
     .turnin -917,1 >>Turn in Webwood Egg
     .target Gilshalan Windwalker
 step
     .goto Teldrassil,57.81,41.65
-    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r
+    >>Talk to |cRXP_FRIENDLY_Gilshalan Windwalker|r at Aldrassil
     .accept 920 >>Accept Tenaron's Summons
     .target Gilshalan Windwalker
     .isQuestTurnedIn 917
 step
     .goto Teldrassil,60.90,41.96
-    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
     .turnin -3521,1 >>Turn in Iverron's Antidote
     .target Dirania Silvershine
 step
     .goto Teldrassil,60.90,41.96
-    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r
+    >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
     .accept 3522 >>Accept Iverron's Antidote
     .target Dirania Silvershine
     .isQuestTurnedIn 3521
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
     .turnin -920 >>Turn in Tenaron's Summons
     .target Tenaron Stormgrip
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
     .accept 921 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
     .isQuestTurnedIn 920
@@ -227,12 +227,12 @@ step
     .target Iverron
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
     .turnin -921,1 >>Turn in Crown of the Earth
     .target Tenaron Stormgrip
 step
     .goto Teldrassil,59.06,39.45
-    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
+    >>Talk to |cRXP_FRIENDLY_Tenaron Stormgrip|r at the top of Aldrassil
     .accept 928 >>Accept Crown of the Earth
     .target Tenaron Stormgrip
     .isQuestTurnedIn 921
@@ -243,18 +243,18 @@ step
     .target Porthannius
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .accept 2438 >>Accept The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
     .maxlevel 11
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .turnin -928 >>Turn in Crown of the Earth
     .target Corithras Moonrage
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .accept 929 >>Accept Crown of the Earth
     .target Corithras Moonrage
     .isQuestTurnedIn 928
@@ -274,17 +274,17 @@ step
     .maxlevel 11
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .turnin -929,1 >>Turn in Crown of the Earth
     .target Corithras Moonrage
 step
     .goto Teldrassil,55.62,59.79
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Keldamyr|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Keldamyr|r in Dolanaar
     .turnin 2159 >>Turn in Dolanaar Delivery
     .target Innkeeper Keldamyr
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .turnin -2438,1 >>Turn in The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
 step
@@ -293,31 +293,31 @@ step
     .xp 4
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .accept 932 >>Accept Twisted Hatred
     .target Tallonkai Swiftroot
     .maxlevel 13
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .accept 2459 >>Accept Ferocitas the Dream Eater
     .target Tallonkai Swiftroot
     .isQuestTurnedIn 2438
     .maxlevel 13
 step
     .goto Teldrassil,55.51,57.15
-    >>Talk to |cRXP_FRIENDLY_Aldia|r
+    >>Talk to |cRXP_FRIENDLY_Aldia|r in Dolanaar
     .accept 87288 >>Accept Soft Saber Pelts
     .target Aldia
     .maxlevel 12
 step
     .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .accept 475 >>Accept A Troubling Breeze
     .target Athridas Bearmantle
 step
     .goto Teldrassil,56.08,57.72
-    >>Talk to |cRXP_FRIENDLY_Syral Bladeleaf|r
+    >>Talk to |cRXP_FRIENDLY_Syral Bladeleaf|r in Dolanaar
     .accept 997 >>Accept Denalan's Earth
     .target Syral Bladeleaf
 step
@@ -343,20 +343,20 @@ step
     .maxlevel 13
 step
     .goto Teldrassil,66.26,58.52
-    >>Talk to |cRXP_FRIENDLY_Gaerolas Talvethren|r
+    >>Talk to |cRXP_FRIENDLY_Gaerolas Talvethren|r in Starbreeze Village
     .turnin 475 >>Turn in A Troubling Breeze
     .accept 476 >>Accept Gnarlpine Corruption
     .target Gaerolas Talvethren
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .accept 918 >>Accept Timberling Seeds
     .accept 919 >>Accept Timberling Sprouts
     .target Denalan
     .maxlevel 12
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 997 >>Turn in Denalan's Earth
     .target Denalan
 step
@@ -370,13 +370,13 @@ step
     .maxlevel 12
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin -918,1 >>Turn in Timberling Seeds
     .turnin -919,1 >>Turn in Timberling Sprouts
     .target Denalan
 step
     .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .accept 922 >>Accept Rellian Greenspyre
     .target Denalan
     .isQuestTurnedIn 918
@@ -408,7 +408,7 @@ step
     .maxlevel 12
 step
     .goto Teldrassil,44.94,61.59
-    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
+    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
     .accept 2541 >>Accept The Sleeping Druid
     .target Oben Rageclaw
     .maxlevel 13
@@ -421,7 +421,7 @@ step
     .maxlevel 13
 step
     .goto Teldrassil,44.94,61.59
-    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r
+    >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
     .turnin -2541,1 >>Turn in The Sleeping Druid
     .target Oben Rageclaw
 step
@@ -465,7 +465,7 @@ step
     .target Zenn Foulhoof
 step
     .goto Teldrassil,56.00,59.52
-    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
     .accept 489 >>Accept Seek Redemption!
     .target Sentinel Kyra Starsong
     .isQuestTurnedIn 488
@@ -483,18 +483,18 @@ step
     .target Zenn Foulhoof
 step
     .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .turnin 476 >>Turn in Gnarlpine Corruption
     .target Athridas Bearmantle
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
     .turnin -2459,1 >>Turn in Ferocitas the Dream Eater
     .turnin -932,1 >>Turn in Twisted Hatred
     .target Tallonkai Swiftroot
 step
     .goto Teldrassil,55.51,57.15
-    >>Talk to |cRXP_FRIENDLY_Aldia|r
+    >>Talk to |cRXP_FRIENDLY_Aldia|r in Dolanaar
     .turnin -87288,1 >>Turn in Soft Saber Pelts
     .target Aldia
 step

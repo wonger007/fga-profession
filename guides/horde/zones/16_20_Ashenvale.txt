@@ -15,19 +15,19 @@ step
     +On my way
 step
     .goto Ashenvale,11.69,34.91
-    >>Talk to |cRXP_FRIENDLY_Marukai|r
+    >>Talk to |cRXP_FRIENDLY_Marukai|r at Zoram'gar Outpost
     .accept 6442 >>Accept Naga at the Zoram Strand
     .target Marukai
     .maxlevel 25
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .turnin -6562,1 >>Turn in Trouble in the Deeps if you have it
     .target Je'neu Sancrea
     .isOnQuest 6562
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .accept 6563 >>Accept The Essence of Aku'Mai (level 17)
     .target Je'neu Sancrea
     *The Essence of Aku'Mai: a quest of Blackfathom Deeps, done there or close by
@@ -58,13 +58,13 @@ step
     .maxlevel 28
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .turnin -6563,1 >>Turn in The Essence of Aku'Mai
     .turnin -6564 >>Turn in Allegiance to the Old Gods
     .target Je'neu Sancrea
 step
     .goto Ashenvale,11.69,34.91
-    >>Talk to |cRXP_FRIENDLY_Marukai|r
+    >>Talk to |cRXP_FRIENDLY_Marukai|r at Zoram'gar Outpost
     .turnin -6442,1 >>Turn in Naga at the Zoram Strand
     .target Marukai
 step
@@ -73,7 +73,7 @@ step
     .xp 20
 step
     .goto Ashenvale,12.06,34.63
-    >>Talk to |cRXP_FRIENDLY_Muglash|r
+    >>Talk to |cRXP_FRIENDLY_Muglash|r at Zoram'gar Outpost
     .accept 6641 >>Accept Vorsha the Lasher
     .target Muglash
     .maxlevel 30
@@ -86,7 +86,7 @@ step
     .maxlevel 30
 step
     .goto Ashenvale,12.22,34.22
-    >>Talk to |cRXP_FRIENDLY_Warsong Runner|r
+    >>Talk to |cRXP_FRIENDLY_Warsong Runner|r at Zoram'gar Outpost
     .turnin -6641,1 >>Turn in Vorsha the Lasher
     .target Warsong Runner
 step
@@ -130,7 +130,7 @@ step
     .target Eye of Kilrogg
 step
     .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it

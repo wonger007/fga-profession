@@ -15,13 +15,13 @@ step
     +On my way
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
     .turnin -92612,1 >>Turn in Aid from Moonglade if you have it
     .target Dendrite Starblaze
     .isOnQuest 92612
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
     .accept 96209 >>Accept The Ancient, Orokai
     .target Dendrite Starblaze
     *Only if you have done Aid from Moonglade (92612, starts in Mount Hyjal)
@@ -41,14 +41,14 @@ step
     .isQuestTurnedIn 6844
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin -6762,1 >>Turn in Rabine Saturna if you have it
     .accept 5527 >>Accept A Reliquary of Purity (level 56)
     .target Rabine Saturna
     *A Reliquary of Purity: needed for quests in Dire Maul
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .accept 1124 >>Accept Wasteland
     .target Rabine Saturna
     *Wasteland: keep it, you turn it in when you go to Layo Starstrike in Silithus
@@ -56,7 +56,7 @@ step
     .isQuestTurnedIn 6762
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin 6845 >>Turn in Uncovering Past Secrets
     .target Rabine Saturna
     .isOnQuest 6845
@@ -95,20 +95,20 @@ step
     .complete 5527,1
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin 5527 >>Turn in A Reliquary of Purity
     .accept 5526 >>Accept Shards of the Felvine (level 56)
     .target Rabine Saturna
     *Shards of the Felvine: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
     .turnin 95006 >>Turn in Stolen Power
     .target Dendrite Starblaze
     .isOnQuest 95006
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
     .accept 93773 >>Accept The Pact
     .target Dendrite Starblaze
     *The Pact: keep it, you turn it in when you go to Ketharas in Mount Hyjal

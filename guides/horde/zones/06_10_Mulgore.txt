@@ -13,7 +13,7 @@ step
     .xp 6
 step
     .goto Mulgore,46.68,63.83
-    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r
+    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r in Bloodhoof Village
     .accept 99079 >>Accept Longwalker Malah
     .target Brave Wildrunner
 step
@@ -32,7 +32,7 @@ step
     .target Malah Longwind
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 759 >>Accept Wildmane Totem << Tauren
     .target Mull Thunderhorn
     *Only if you have done Thunderhorn Cleansing (758, in the 1-5 guide)
@@ -40,24 +40,24 @@ step << Tauren
     .maxlevel 15
 step
     .goto Mulgore,46.68,63.83
-    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r
+    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r in Bloodhoof Village
     .turnin 99081 >>Turn in Grim Tidings
     .accept 99101 >>Accept Our Ancient Enemy
     .target Brave Wildrunner
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .accept 746 >>Accept Dwarven Digging
     .target Baine Bloodhoof
     .maxlevel 13
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .turnin 99101 >>Turn in Our Ancient Enemy
     .target Baine Bloodhoof
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .accept 99080 >>Accept Drive Them Out
     .target Baine Bloodhoof
     .maxlevel 16
@@ -179,13 +179,13 @@ step
     .target Morin Cloudstalker
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .turnin -759,1 >>Turn in Wildmane Totem << Tauren
     .target Mull Thunderhorn
     .isOnQuest 759
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 760 >>Accept Wildmane Cleansing << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 759
@@ -199,25 +199,25 @@ step << Tauren
     .maxlevel 15
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .turnin -760,1 >>Turn in Wildmane Cleansing << Tauren
     .target Mull Thunderhorn
     .isOnQuest 760
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 98435 >>Accept Thunderhorn's Report << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 760
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .turnin -746,1 >>Turn in Dwarven Digging
     .turnin -99080,1 >>Turn in Drive Them Out
     .target Baine Bloodhoof
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .accept 99082 >>Accept The High Chieftain
     .target Baine Bloodhoof
     .isQuestTurnedIn 99080
@@ -227,7 +227,7 @@ step
     .xp 9
 step
     .goto Mulgore,46.03,63.44
-    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r
+    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
     .accept 861 >>Accept The Hunter's Way (level 10)
     .target Skorn Whitecloud
     .maxlevel 15
@@ -311,13 +311,13 @@ step
     .maxlevel 16
 step
     .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
     .turnin -95349,1 >>Turn in The Earthen Ring if you have it
     .target Alaana Stormwalker
     .isOnQuest 95349
 step << Skyborne
     .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
     .accept 95350 >>Accept Welcome to Azeroth << Skyborne
     .target Alaana Stormwalker
     *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar
@@ -358,7 +358,7 @@ step
     .target Melor Stonehoof
 step
     .goto Mulgore,46.03,63.44
-    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r
+    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
     .turnin -770 >>Turn in The Demon Scarred Cloak
     .target Skorn Whitecloud
 step

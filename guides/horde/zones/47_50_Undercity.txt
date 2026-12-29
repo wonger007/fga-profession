@@ -106,7 +106,7 @@ step
     .isQuestTurnedIn 5049
 step
     .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
     .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it

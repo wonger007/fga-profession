@@ -14,13 +14,13 @@ step
     +On my way
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 201 >>Accept Investigate the Camp
     .target Krazek
     .maxlevel 40
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .accept 575 >>Accept Supply and Demand
     .target Drizzlik
     .maxlevel 38
@@ -133,11 +133,11 @@ step
     .target Ajeck Rouack
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .turnin -575,1 >>Turn in Supply and Demand
     .target Drizzlik
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .turnin -201,1 >>Turn in Investigate the Camp
     .target Krazek

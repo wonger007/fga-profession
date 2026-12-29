@@ -24,7 +24,7 @@ step
     .mob Fleshflayer Ravener
 step
     .goto 2482,15.64,49.99
-    >>Talk to |cRXP_FRIENDLY_Hnaz Blunderflame|r
+    >>Talk to |cRXP_FRIENDLY_Hnaz Blunderflame|r in Elderwild
     .accept 92433 >>Accept Now We're Cooking
     .target Hnaz Blunderflame
 step
@@ -34,13 +34,13 @@ step
     .complete 92433,1
 step
     .goto 2482,15.64,49.99
-    >>Talk to |cRXP_FRIENDLY_Hnaz Blunderflame|r
+    >>Talk to |cRXP_FRIENDLY_Hnaz Blunderflame|r in Elderwild
     .turnin 92433 >>Turn in Now We're Cooking
     .accept 95027 >>Accept Feathers in Flight
     .target Hnaz Blunderflame
 step
     .goto 2482,15.93,52.72
-    >>Talk to |cRXP_FRIENDLY_Mirt|r
+    >>Talk to |cRXP_FRIENDLY_Mirt|r in Elderwild
     .accept 96674 >>Accept Ewe Wandered Off
     .target Mirt
 step
@@ -81,13 +81,13 @@ step
     .mob Burrow Beetle
 step
     .goto 2482,21.77,78.98
-    >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r in Barkskin Burrow
     .accept 95107 >>Accept Deeproar Down
     .accept 93832 >>Accept Shatter the Stonewatchers
     .target Elder Mistpaw
 step
     .goto 2482,21.77,79.37
-    >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r
+    >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r in Barkskin Burrow
     .accept 93833 >>Accept Wicked Wisdom
     .accept 95108 >>Accept Mystic Mix
     .target Elder Pinespeaker
@@ -328,7 +328,7 @@ step
     .complete 93759,2
 step
     .goto 2482,54.48,63.91
-    >>Talk to |cRXP_FRIENDLY_Phoebe Highfeather|r
+    >>Talk to |cRXP_FRIENDLY_Phoebe Highfeather|r at the Shrine of Aviana
     .accept 92147 >>Accept Highfeather Helper (level 55)
     .accept 96252 >>Accept Tarnished Treasures (level 55)
     .target Phoebe Highfeather
@@ -420,7 +420,7 @@ step
     .target Peasant
 step
     .goto 2482,15.55,52.07
-    >>Talk to |cRXP_FRIENDLY_Daythor Brellan|r
+    >>Talk to |cRXP_FRIENDLY_Daythor Brellan|r in Elderwild
     .turnin 90750 >>Turn in More Work?
     .accept 95218 >>Accept More of the Same
     .target Daythor Brellan
@@ -465,7 +465,7 @@ step
     .target Osi Mistpaw
 step
     .goto 2482,21.77,79.37
-    >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r
+    >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r in Barkskin Burrow
     .turnin 95107 >>Turn in Deeproar Down
     .turnin 93833 >>Turn in Wicked Wisdom
     .target Elder Pinespeaker
@@ -476,7 +476,7 @@ step
     .target Elder Pinespeaker
 step
     .goto 2482,21.77,78.98
-    >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r in Barkskin Burrow
     .turnin 95108 >>Turn in Mystic Mix
     .turnin 93832 >>Turn in Shatter the Stonewatchers
     .accept 94504 >>Accept Barkskin Beginnings
@@ -489,7 +489,7 @@ step
     .target Elder Mistpaw
 step
     .goto 2482,21.77,78.98
-    >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elder Mistpaw|r in Barkskin Burrow
     .turnin 91697 >>Turn in Meet the Elders
     .accept 93826 >>Accept Deal Dread to Deadwood
     .target Elder Mistpaw
@@ -620,7 +620,7 @@ step
     .target Fraxinus
 step
     .goto 2482,54.48,63.91
-    >>Talk to |cRXP_FRIENDLY_Phoebe Highfeather|r
+    >>Talk to |cRXP_FRIENDLY_Phoebe Highfeather|r at the Shrine of Aviana
     .turnin 96252 >>Turn in Tarnished Treasures
     .turnin 92147 >>Turn in Highfeather Helper
     .turnin 96145 >>Turn in Past Wing and Claw
@@ -628,13 +628,13 @@ step
     .target Phoebe Highfeather
 step
     .goto 2482,54.31,63.95
-    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r
+    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r at the Shrine of Aviana
     .turnin 92171 >>Turn in Taking to New Heights
     .target Skylord Omnuron
     .isOnQuest 92171
 step
     .goto 2482,54.31,63.95
-    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r
+    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r at the Shrine of Aviana
     .accept 92500 >>Accept A Bit of the Sky
     .target Skylord Omnuron
     .isQuestTurnedIn 92171
@@ -687,19 +687,19 @@ step
     .use 275991
 step
     .goto 2482,41.15,45.16
-    >>Talk to |cRXP_FRIENDLY_Jereman|r
+    >>Talk to |cRXP_FRIENDLY_Jereman|r in the Cradle of Tranquility
     .turnin 96931 >>Turn in Heading Up the Mountain
     .target Jereman
     .isOnQuest 96931
 step
     .goto 2482,41.15,45.16
-    >>Talk to |cRXP_FRIENDLY_Jereman|r
+    >>Talk to |cRXP_FRIENDLY_Jereman|r in the Cradle of Tranquility
     .accept 96939 >>Accept The Balance of Life and Death
     .target Jereman
     .isQuestTurnedIn 96931
 step
     .goto 2482,41.15,45.16
-    >>Talk to |cRXP_FRIENDLY_Jereman|r
+    >>Talk to |cRXP_FRIENDLY_Jereman|r in the Cradle of Tranquility
     .accept 96978 >>Accept Violent Venison
     .target Jereman
     .isQuestTurnedIn 96931
@@ -835,19 +835,19 @@ step
     .target Wild Chicken
 step
     .goto 2482,15.64,49.99
-    >>Talk to |cRXP_FRIENDLY_Hnaz Blunderflame|r
+    >>Talk to |cRXP_FRIENDLY_Hnaz Blunderflame|r in Elderwild
     .turnin 95027 >>Turn in Feathers in Flight
     .target Hnaz Blunderflame
 step
     .goto 2482,15.55,52.07
-    >>Talk to |cRXP_FRIENDLY_Daythor Brellan|r
+    >>Talk to |cRXP_FRIENDLY_Daythor Brellan|r in Elderwild
     .turnin 94832 >>Turn in Belle's Ring
     .accept 96077 >>Accept Belle's Ring
     .target Daythor Brellan
     *Belle's Ring: keep it, you turn it in when you go to Michelle Belle in Elwynn Forest
 step
     .goto 2482,15.93,52.72
-    >>Talk to |cRXP_FRIENDLY_Mirt|r
+    >>Talk to |cRXP_FRIENDLY_Mirt|r in Elderwild
     .turnin 96674 >>Turn in Ewe Wandered Off
     .target Mirt
 step
@@ -862,12 +862,12 @@ step
     .target Suma Mossmane
 step
     .goto 2482,21.77,79.37
-    >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r
+    >>Talk to |cRXP_FRIENDLY_Elder Pinespeaker|r in Barkskin Burrow
     .turnin 93826 >>Turn in Deal Dread to Deadwood
     .target Elder Pinespeaker
 step
     .goto Winterspring,61.32,36.90
-    >>Talk to |cRXP_FRIENDLY_Nami|r
+    >>Talk to |cRXP_FRIENDLY_Nami|r in Everlook
     .turnin 92008 >>Turn in Premiere Parts
     .accept 92009 >>Accept Crate Expectations
     .target Nami

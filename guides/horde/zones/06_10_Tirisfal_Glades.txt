@@ -13,7 +13,7 @@ step
     .xp 6
 step
     .goto Tirisfal Glades,57.44,48.85
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
     .accept 99142 >>Accept Tomb Weed
     .target Junior Apothecary Holland
     *Only if you have done Doom Weed (5482, in the 1-5 guide)
@@ -21,7 +21,7 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
     .accept 426 >>Accept The Mills Overrun
     .target Deathguard Dillinger
     *Only if you have done A Putrid Task (404, in the 1-5 guide)
@@ -29,13 +29,13 @@ step
     .maxlevel 13
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 367 >>Accept A New Plague
     .target Apothecary Johaan
     .maxlevel 11
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .accept 370 >>Accept At War With The Scarlet Crusade
     .target Executor Zygand
     *Only if you have done At War With The Scarlet Crusade (427, in the 1-5 guide)
@@ -48,26 +48,26 @@ step
     .maxlevel 15
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .accept 359 >>Accept Forsaken Duties
     .target Magistrate Sevren
     *Only if you have done Graverobbers (358, in the 1-5 guide)
     .isQuestTurnedIn 358
 step
     .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
     .accept 362 >>Accept The Haunted Mills (level 7)
     .target Coleman Farthing
     .maxlevel 15
 step
     .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
     .accept 354 >>Accept Deaths in the Family (level 7)
     .target Coleman Farthing
     .maxlevel 16
 step
     .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, in or next to the inn
     .accept 375 >>Accept The Chill of Death (level 7)
     .target Gretchen Dedmar
     .maxlevel 13
@@ -187,30 +187,30 @@ step
     .maxlevel 15
 step
     .goto Tirisfal Glades,57.44,48.85
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
     .turnin -99142,1 >>Turn in Tomb Weed
     .target Junior Apothecary Holland
     .isOnQuest 99142
 step
     .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
     .turnin -426,1 >>Turn in The Mills Overrun
     .target Deathguard Dillinger
     .isOnQuest 426
 step
     .goto Tirisfal Glades,59.43,52.19
-    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r
+    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r in Brill
     .accept 95314 >>Accept That Shadowvale Green Elixir (level 7)
     .target Carolai Anise
     .maxlevel 15
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .turnin -367,1 >>Turn in A New Plague
     .target Apothecary Johaan
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 368 >>Accept A New Plague
     .target Apothecary Johaan
     .isQuestTurnedIn 367
@@ -274,50 +274,50 @@ step
     .maxlevel 14
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .turnin -368,1 >>Turn in A New Plague
     .target Apothecary Johaan
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 369 >>Accept A New Plague
     .target Apothecary Johaan
     .isQuestTurnedIn 368
     .maxlevel 16
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -398,1 >>Turn in WANTED: Maggot Eye
     .target Executor Zygand
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -370,1 >>Turn in At War With The Scarlet Crusade
     .target Executor Zygand
     .isOnQuest 370
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .accept 371 >>Accept At War With The Scarlet Crusade
     .target Executor Zygand
     .isQuestTurnedIn 370
     .maxlevel 15
 step
     .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
     .turnin -354,1 >>Turn in Deaths in the Family
     .turnin -362,1 >>Turn in The Haunted Mills
     .target Coleman Farthing
 step
     .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
     .accept 355 >>Accept Speak with Sevren (level 7)
     .target Coleman Farthing
     .isQuestTurnedIn 354
     .isQuestTurnedIn 362
 step
     .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, in or next to the inn
     .turnin -375,1 >>Turn in The Chill of Death
     .target Gretchen Dedmar
 step
@@ -349,40 +349,40 @@ step
     .target Shelene Rhobart
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .turnin -369,1 >>Turn in A New Plague
     .target Apothecary Johaan
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 492 >>Accept A New Plague
     .target Apothecary Johaan
     .isQuestTurnedIn 369
 step
     .goto Tirisfal Glades,59.43,52.19
-    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r
+    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r in Brill
     .turnin -95314,1 >>Turn in That Shadowvale Green Elixir
     .target Carolai Anise
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -371,1 >>Turn in At War With The Scarlet Crusade
     .target Executor Zygand
     .isOnQuest 371
 step
     .goto Tirisfal Glades,61.94,51.40
-    >>Talk to |cRXP_FRIENDLY_Captured Mountaineer|r
+    >>Talk to |cRXP_FRIENDLY_Captured Mountaineer|r in Brill, in the cellar of the tavern
     .turnin -492 >>Turn in A New Plague
     .target Captured Mountaineer
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .turnin 360 >>Turn in Return to the Magistrate
     .target Magistrate Sevren
     .isOnQuest 360
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .turnin -355 >>Turn in Speak with Sevren
     .target Magistrate Sevren
 step
@@ -391,21 +391,21 @@ step
     .xp 9
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .accept 408 >>Accept The Family Crypt
     .target Magistrate Sevren
     .isQuestTurnedIn 355
     .maxlevel 18
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .accept 372 >>Accept At War With The Scarlet Crusade
     .target Executor Zygand
     .isQuestTurnedIn 371
     .maxlevel 17
 step
     .goto Tirisfal Glades,61.50,53.50
-    >>Talk to |cRXP_FRIENDLY_Deathguard Terrence|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Terrence|r in Brill
     .accept 96895 >>Accept The Argent Emissary (level 10)
     .target Deathguard Terrence
 step
@@ -518,23 +518,23 @@ step
     .maxlevel 18
 step
     .goto Tirisfal Glades,22.03,44.73
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Bandarion Keep
     .turnin -96899 >>Turn in Bandarion Keep
     .target Leonid Barthalomew the Revered
 step
     .goto Tirisfal Glades,22.03,44.73
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Bandarion Keep
     .accept 96896 >>Accept A Righteous Cause (level 10)
     .target Leonid Barthalomew the Revered
     .isQuestTurnedIn 96899
 step
     .goto Tirisfal Glades,22.03,44.73
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Bandarion Keep
     .turnin -96896 >>Turn in A Righteous Cause
     .target Leonid Barthalomew the Revered
 step
     .goto Tirisfal Glades,22.03,44.73
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Bandarion Keep
     .accept 98545 >>Accept Leonid's Letter (level 10)
     .target Leonid Barthalomew the Revered
     .isQuestTurnedIn 96896
@@ -593,19 +593,19 @@ step
     .target Hilda the Breaker
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 445 >>Accept Delivery to Silverpine Forest
     .target Apothecary Johaan
     *Delivery to Silverpine Forest: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
 step
     .goto Tirisfal Glades,60.59,51.76
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -372,1 >>Turn in At War With The Scarlet Crusade
     .target Executor Zygand
     .isOnQuest 372
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .turnin -408,1 >>Turn in The Family Crypt
     .target Magistrate Sevren
 step
@@ -615,14 +615,14 @@ step
     .target Deathguard Linnea
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -491,1 >>Turn in Wand to Bethor if you have it
     .turnin -444,1 >>Turn in Rot Hide Origins if you have it
     .target Bethor Iceshard
     .isOnQuest 491,444
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -411 >>Turn in The Prodigal Lich Returns
     .target Bethor Iceshard
     .isOnQuest 411

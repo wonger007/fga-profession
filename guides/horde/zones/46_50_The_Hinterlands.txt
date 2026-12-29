@@ -19,12 +19,12 @@ step
     +On my way
 step
     .goto The Hinterlands,80.33,81.54
-    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r
+    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r in Revantusk Village
     .accept 7815 >>Accept Snapjaws, Mon!
     .target Katoom the Angler
 step
     .goto The Hinterlands,79.16,79.53
-    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
+    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
     .accept 7849 >>Accept Separation Anxiety
     .target Huntsman Markhor
 step
@@ -34,7 +34,7 @@ step
     .accept 7861 >>Accept WANTED: Vile Priestess Hexx and Her Minions
 step
     .goto The Hinterlands,77.95,77.83
-    >>Talk to |cRXP_FRIENDLY_Qujo|r
+    >>Talk to |cRXP_FRIENDLY_Qujo|r in Revantusk Village
     .accept 98203 >>Accept Witch Doctor Ti'ik
     .target Qujo
 step
@@ -44,26 +44,26 @@ step
     .mob Saltwater Snapjaw
 step
     .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .accept 7843 >>Accept The Final Message to the Wildhammer
     .target Otho Moji'ko
     *Only if you have done Another Message to the Wildhammer (7842, in the 41-45 guide)
     .isQuestTurnedIn 7842
 step
     .goto The Hinterlands,80.33,81.54
-    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r
+    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r in Revantusk Village
     .turnin 7815 >>Turn in Snapjaws, Mon!
     .accept 7816 >>Accept Gammerita, Mon!
     .target Katoom the Angler
 step
     .goto The Hinterlands,78.20,81.18
-    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r
+    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r in Revantusk Village
     .accept 7845 >>Accept Kidnapped Elder Torntusk!
     .accept 7850 >>Accept Dark Vessels
     .target Primal Torntusk
 step
     .goto The Hinterlands,78.14,81.38
-    >>Talk to |cRXP_FRIENDLY_Lard|r
+    >>Talk to |cRXP_FRIENDLY_Lard|r in Revantusk Village
     .accept 7840 >>Accept Lard Lost His Lunch
     .target Lard
 step
@@ -164,23 +164,23 @@ step
     .mob Gammerita
 step
     .goto The Hinterlands,77.95,77.83
-    >>Talk to |cRXP_FRIENDLY_Qujo|r
+    >>Talk to |cRXP_FRIENDLY_Qujo|r in Revantusk Village
     .turnin 98203 >>Turn in Witch Doctor Ti'ik
     .target Qujo
 step
     .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .turnin 7843 >>Turn in The Final Message to the Wildhammer
     .target Otho Moji'ko
     .isOnQuest 7843
 step
     .goto The Hinterlands,79.16,79.53
-    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
+    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
     .turnin 7849 >>Turn in Separation Anxiety
     .target Huntsman Markhor
 step
     .goto The Hinterlands,78.20,81.18
-    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r
+    >>Talk to |cRXP_FRIENDLY_Primal Torntusk|r in Revantusk Village
     .turnin 7861 >>Turn in WANTED: Vile Priestess Hexx and Her Minions
     .turnin 7847 >>Turn in Return to Primal Torntusk
     .turnin 7850 >>Turn in Dark Vessels
@@ -188,11 +188,11 @@ step
     .target Primal Torntusk
 step
     .goto The Hinterlands,78.14,81.38
-    >>Talk to |cRXP_FRIENDLY_Lard|r
+    >>Talk to |cRXP_FRIENDLY_Lard|r in Revantusk Village
     .turnin 7840 >>Turn in Lard Lost His Lunch
     .target Lard
 step
     .goto The Hinterlands,80.33,81.54
-    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r
+    >>Talk to |cRXP_FRIENDLY_Katoom the Angler|r in Revantusk Village
     .turnin 7816 >>Turn in Gammerita, Mon!
     .target Katoom the Angler

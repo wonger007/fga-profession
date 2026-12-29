@@ -26,14 +26,14 @@ step
     .maxlevel 55
 step
     .goto Alterac Mountains,17.80,65.95
-    >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r
+    >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r in the City of Dalaran
     .accept 96771 >>Accept Vengeance of the Highborne
     .target Ranath Nightstride
     *Vengeance of the Highborne: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
     .maxlevel 56
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96770 >>Accept The Witch Doctor's Head
     .target Archmage Lan'dalock
     *The Witch Doctor's Head: done inside Zul'Farrak. Pick it up now, finish it with a group
@@ -44,13 +44,13 @@ step
     .xp 50
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96772 >>Accept The Dragon's Journal
     .target Archmage Lan'dalock
     *The Dragon's Journal: done inside Alcaz Prison. Pick it up now, finish it with a group
 step
     .goto Alterac Mountains,21.62,73.18
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r in the City of Dalaran
     .turnin -96812,1 >>Turn in Thicker Than Water if you have it
     .accept 96797 >>Accept The Orphan
     .target Orphan Matron Aria

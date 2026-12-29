@@ -42,7 +42,7 @@ step
     .target Lady Dena Kennedy
 step
     .goto Stormwind City,56.31,53.99
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
     .turnin 92415 >>Turn in Remember That I Love You
     .target Orphan Matron Nightingale
 step

@@ -13,7 +13,7 @@ step
     .target Borstan
 step
     .goto Arathi Highlands,74.54,35.64
-    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r in Hammerfall
     .accept 95663 >>Accept Dragonmaw Rumors
     .target Zaruk
 step
@@ -89,6 +89,6 @@ step
     .target Bashana Runetotem
 step
     .goto Mulgore,33.40,22.58
-    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r on Skywatcher Plateau
     .turnin 98823 >>Turn in Earthen Echo
     .target Muln Earthfury

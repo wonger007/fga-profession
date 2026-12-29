@@ -8,18 +8,18 @@
 
 step << Undead Paladin
     .goto Tirisfal Glades,22.09,44.66
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep
     .accept 91858 >>Accept Diplomatic Incident << Undead Paladin
     .target Danitha Morr
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
-    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .turnin 91858 >>Turn in Diplomatic Incident << Undead Paladin
     .accept 91859 >>Accept A Curious Pair << Undead Paladin
     .target Trevan Rol
 step << Undead Paladin
     .goto Silverpine Forest,45.81,41.88
-    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r at the Sepulcher
     .turnin 91859 >>Turn in A Curious Pair << Undead Paladin
     .accept 91860 >>Accept A Grim Fate << Undead Paladin
     .target Deathguard Baldren
@@ -63,7 +63,7 @@ step << Undead Paladin
     .complete 96204,2
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
-    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
     .turnin 96204 >>Turn in The Windshaper's Wrath << Undead Paladin
     .accept 95034 >>Accept The Debt << Undead Paladin
     .target Lumina Windsinger
@@ -74,7 +74,7 @@ step << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
-    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
     .turnin 95034 >>Turn in The Debt << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
     .target Lumina Windsinger
@@ -108,6 +108,6 @@ step << Undead Paladin
     .target Ulric Frostveil
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
-    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
     .target Trevan Rol

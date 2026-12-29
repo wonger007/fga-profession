@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .accept 1172 >>Accept The Brood of Onyxia
     .target Draz'Zilb
     *Only if you have done The Brood of Onyxia (1171, in the 37-40 guide)
@@ -99,13 +99,13 @@ step
     .target Gizzix Grimegurgle
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .turnin -1172,1 >>Turn in The Brood of Onyxia
     .target Draz'Zilb
     .isOnQuest 1172
 step
     .goto Dustwallow Marsh,36.29,31.41
-    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r
+    >>Talk to |cRXP_FRIENDLY_Overlord Mok'Morokk|r in Brackenwall Village
     .accept 1173 >>Accept Challenge Overlord Mok'Morokk
     .target Overlord Mok'Morokk
     .isQuestTurnedIn 1172
@@ -119,7 +119,7 @@ step
     .maxlevel 56
 step
     .goto Dustwallow Marsh,37.15,33.09
-    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r
+    >>Talk to |cRXP_FRIENDLY_Draz'Zilb|r in Brackenwall Village
     .turnin -1173,1 >>Turn in Challenge Overlord Mok'Morokk
     .target Draz'Zilb
     .isOnQuest 1173

@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
 step << Hunter
@@ -27,7 +27,7 @@ step << Shaman
     .target Beram Skychaser
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3380 >>Accept The Sunken Temple (level 46)
     .target Witch Doctor Uzer'i
 step
@@ -38,7 +38,7 @@ step
     .target Screecher Spirit
 step
     .goto Un'Goro Crater,45.54,8.72
-    >>Talk to |cRXP_FRIENDLY_Larion|r
+    >>Talk to |cRXP_FRIENDLY_Larion|r at Marshal's Refuge
     .accept 4145 >>Accept Larion and Muigin (level 47)
     .target Larion
 step
@@ -88,13 +88,13 @@ step << Druid
     .target Devilsaur
 step
     .goto Un'Goro Crater,45.54,8.72
-    >>Talk to |cRXP_FRIENDLY_Larion|r
+    >>Talk to |cRXP_FRIENDLY_Larion|r at Marshal's Refuge
     .turnin 4145 >>Turn in Larion and Muigin
     .accept 4147 >>Accept Marvon's Workshop (level 47)
     .target Larion
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3520 >>Turn in Screecher Spirits
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
@@ -125,13 +125,13 @@ step
     .mob Hydromancer Velratha
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3527 >>Turn in The Prophecy of Mosh'aru
     .accept 4787 >>Accept The Ancient Egg
     .target Yeh'kinya
 step
     .goto The Barrens,62.45,38.73
-    >>Talk to |cRXP_FRIENDLY_Liv Rizzlefix|r
+    >>Talk to |cRXP_FRIENDLY_Liv Rizzlefix|r in Ratchet
     .turnin 4147 >>Turn in Marvon's Workshop
     .accept 4146 >>Accept Zapper Fuel (level 47)
     .target Liv Rizzlefix
@@ -214,7 +214,7 @@ step << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .accept 1424 >>Accept Pool of Tears
     .target Fel'zerul
 step
@@ -223,7 +223,7 @@ step
     .complete 1424,1
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .turnin 1424 >>Turn in Pool of Tears
     .accept 1429 >>Accept The Atal'ai Exile
     .target Fel'zerul
@@ -270,7 +270,7 @@ step << Shaman
     .target Bath'rah the Windwatcher
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor
     .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
     .target Lord Jorach Ravenholdt
 step
@@ -282,7 +282,7 @@ step
     .target Marvon Rivetseeker
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 4787 >>Turn in The Ancient Egg
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
@@ -381,7 +381,7 @@ step << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .turnin 1444 >>Turn in Return to Fel'Zerul
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
@@ -528,7 +528,7 @@ step
     .mob Deep Lurker
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
     .turnin 1445 >>Turn in The Temple of Atal'Hakkar
     .target Fel'zerul
 step << Warrior
@@ -543,7 +543,7 @@ step
     .target Atal'ai Exile
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor
     .turnin 8236 >>Turn in The Azure Key << Rogue
     .target Lord Jorach Ravenholdt
 step << Shaman
@@ -558,7 +558,7 @@ step << Warlock
     .target Impsy
 step << Priest
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .turnin 8257 >>Turn in Blood of Morphaz << Priest
     .target Greta Mosshoof
 step << Mage
@@ -573,7 +573,7 @@ step << Hunter
     .target Ogtinc
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3528 >>Turn in The God Hakkar
     .target Yeh'kinya
 step << Druid
@@ -583,6 +583,6 @@ step << Druid
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,45.54,8.72
-    >>Talk to |cRXP_FRIENDLY_Larion|r
+    >>Talk to |cRXP_FRIENDLY_Larion|r at Marshal's Refuge
     .turnin 4146 >>Turn in Zapper Fuel
     .target Larion

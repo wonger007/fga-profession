@@ -12,12 +12,12 @@ step
     +Start collecting the quests
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .accept 959 >>Accept Trouble at the Docks (level 14)
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 865 >>Accept Raptor Horns
     .target Mebok Mizzyrix
 step
@@ -28,7 +28,7 @@ step
     .mob Ishamuhale
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 865 >>Turn in Raptor Horns
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
@@ -115,12 +115,12 @@ step
     .target Ebru
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 1491 >>Turn in Smart Drinks
     .target Mebok Mizzyrix
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .turnin 959 >>Turn in Trouble at the Docks
     .target Crane Operator Bigglefuzz
 step

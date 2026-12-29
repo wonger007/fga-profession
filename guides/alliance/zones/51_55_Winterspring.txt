@@ -19,13 +19,13 @@ step
     +On my way
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .turnin -4808,1 >>Turn in Felnok Steelspring if you have it
     .target Felnok Steelspring
     .isOnQuest 4808
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .accept 4809 >>Accept Chillwind Horns
     .target Felnok Steelspring
     *Chillwind Horns: needed for quests in Blackrock Spire, Scholomance
@@ -39,13 +39,13 @@ step
     .isOnQuest 4809
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .turnin 4809 >>Turn in Chillwind Horns
     .target Felnok Steelspring
     .isOnQuest 4809
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
     *Return to Tinkee: keep it, you turn it in when you go to Tinkee Steamboil in Burning Steppes
@@ -53,7 +53,7 @@ step
     .isQuestTurnedIn 4809
 step
     .goto Winterspring,61.35,38.97
-    >>Talk to |cRXP_FRIENDLY_Gregor Greystone|r
+    >>Talk to |cRXP_FRIENDLY_Gregor Greystone|r in Everlook, in the inn
     .accept 6030 >>Accept Duke Nicholas Zverenhoff
     .accept 6028 >>Accept The Everlook Report
     .target Gregor Greystone
@@ -61,7 +61,7 @@ step
     *The Everlook Report: keep it, you turn it in when you go to Argent Officer Pureheart in Western Plaguelands
 step
     .goto Winterspring,61.28,38.98
-    >>Talk to |cRXP_FRIENDLY_Jessica Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Jessica Redpath|r in Everlook, in the inn
     .accept 5601 >>Accept Sister Pamela
     .target Jessica Redpath
     *Sister Pamela: keep it, you turn it in when you go to Pamela Redpath in Eastern Plaguelands
@@ -127,12 +127,12 @@ step
     .isQuestTurnedIn 5248
 step
     .goto Winterspring,60.66,38.17
-    >>Talk to |cRXP_FRIENDLY_Meggi Peppinrocker|r
+    >>Talk to |cRXP_FRIENDLY_Meggi Peppinrocker|r in Everlook
     .accept 6603 >>Accept Trouble in Winterspring!
     .target Meggi Peppinrocker
 step
     .goto Winterspring,60.88,37.62
-    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
     .accept 3783 >>Accept Are We There, Yeti?
     .target Umi Rumplesnicker
 step
@@ -142,7 +142,7 @@ step
     .mob Ice Thistle Yeti
 step
     .goto Winterspring,60.88,37.62
-    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
     .turnin 3783 >>Turn in Are We There, Yeti?
     .accept 977 >>Accept Are We There, Yeti?
     .target Umi Rumplesnicker
@@ -173,38 +173,38 @@ step
     .mob Winterfall Ursa
 step
     .goto Winterspring,60.88,37.62
-    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
     .turnin 977 >>Turn in Are We There, Yeti?
     .accept 5163 >>Accept Are We There, Yeti?
     .target Umi Rumplesnicker
 step
     .goto Winterspring,51.97,30.39
-    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r
+    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
     .turnin -5250,1 >>Turn in Starfall if you have it
     .turnin -5249,1 >>Turn in To Winterspring! if you have it
     .target Wynd Nightchaser
     .isOnQuest 5250,5249
 step
     .goto Winterspring,51.97,30.39
-    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r
+    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
     .turnin 5252 >>Turn in Remorseful Highborne
     .target Wynd Nightchaser
     .isOnQuest 5252
 step
     .goto Winterspring,51.97,30.39
-    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r
+    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
     .accept 5253 >>Accept The Crystal of Zin-Malor
     .target Wynd Nightchaser
     *The Crystal of Zin-Malor: keep it, you turn it in when you go to Arch Druid Fandral Staghelm in Darnassus
     .isQuestTurnedIn 5252
 step
     .goto Winterspring,51.97,30.39
-    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r
+    >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
     .accept 5244 >>Accept The Ruins of Kel'Theril
     .target Wynd Nightchaser
 step
     .goto Winterspring,52.14,30.43
-    >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r
+    >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r in Starfall Village
     .turnin 5244 >>Turn in The Ruins of Kel'Theril
     .accept 5245 >>Accept Troubled Spirits of Kel'Theril
     .target Jaron Stoneshaper
@@ -295,7 +295,7 @@ step
     .target Legacki
 step
     .goto Winterspring,60.88,37.62
-    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
     .turnin 5163 >>Turn in Are We There, Yeti?
     .target Umi Rumplesnicker
 step

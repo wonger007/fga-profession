@@ -21,13 +21,13 @@ step
     +On my way
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     .turnin -5801,1 >>Turn in Fire Plume Forged if you have it
     .target Alchemist Arbington
     .isOnQuest 5801
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     .accept 5803 >>Accept Araj's Scarab
     .target Alchemist Arbington
     *Araj's Scarab: needed for quests in Scholomance
@@ -35,20 +35,20 @@ step
     .isQuestTurnedIn 5801
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .accept 211 >>Accept Alas, Andorhal
     .target Commander Ashlam Valorfist
     *Only if you have done All Along the Watchtowers (5097, in the 50-55 guide)
     .isQuestTurnedIn 5097
 step
     .goto Western Plaguelands,43.45,83.73
-    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r at Chillwind Camp
     .accept 5343 >>Accept Barov Family Fortune
     .target Weldon Barov
     *Barov Family Fortune: done inside Scholomance. Pick it up now, finish it with a group
 step
     .goto Western Plaguelands,43.45,83.73
-    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r at Chillwind Camp
     .accept 5344 >>Accept The Last Barov
     .target Weldon Barov
     .isQuestTurnedIn 5343
@@ -110,46 +110,46 @@ step
     .isOnQuest 5344
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     .turnin 5803 >>Turn in Araj's Scarab
     .target Alchemist Arbington
     .isOnQuest 5803
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     .accept 5505 >>Accept The Key to Scholomance
     .target Alchemist Arbington
     *The Key to Scholomance: a quest of Scholomance, done there or close by
     .isQuestTurnedIn 5803
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     *The Skeleton Key opens the gate of Scholomance
     .turnin 5505 >>Turn in The Key to Scholomance
     .target Alchemist Arbington
     .isOnQuest 5505
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin 211 >>Turn in Alas, Andorhal
     .target Commander Ashlam Valorfist
     .isOnQuest 211
 step
     .goto Western Plaguelands,43.45,83.73
-    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r
+    >>Talk to |cRXP_FRIENDLY_Weldon Barov|r at Chillwind Camp
     .turnin 5344 >>Turn in The Last Barov
     .target Weldon Barov
     .isOnQuest 5344
 step
     .goto Western Plaguelands,43.61,84.51
-    >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
+    >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r at Chillwind Camp
     .turnin -6184,1 >>Turn in Flint Shadowmore if you have it
     .turnin -6185,1 >>Turn in The Eastern Plagues if you have it
     .target Flint Shadowmore
     .isOnQuest 6184,6185
 step
     .goto Western Plaguelands,43.61,84.51
-    >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r
+    >>Talk to |cRXP_FRIENDLY_Flint Shadowmore|r at Chillwind Camp
     .accept 6186 >>Accept The Blightcaller Cometh
     .target Flint Shadowmore
     *The Blightcaller Cometh: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
@@ -205,20 +205,20 @@ step
     .isQuestTurnedIn 5515
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .accept 5461 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
     *The Human, Ras Frostwhisper: needed for quests in Scholomance, Stratholme
     .isQuestTurnedIn 5384
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .turnin -5465,1 >>Turn in Soulbound Keepsake if you have it
     .target Magistrate Marduke
     .isOnQuest 5465
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .accept 5466 >>Accept The Lich, Ras Frostwhisper
     .target Magistrate Marduke
     *The Lich, Ras Frostwhisper: done inside Scholomance. Pick it up now, finish it with a group
@@ -231,13 +231,13 @@ step
     .isOnQuest 5461
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
     .target Magistrate Marduke
     .isOnQuest 5461
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .accept 5462 >>Accept The Dying, Ras Frostwhisper
     .target Magistrate Marduke
     *The Dying, Ras Frostwhisper: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands

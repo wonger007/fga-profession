@@ -27,6 +27,7 @@ sys.dont_write_bytecode = True
 import questiedb  # noqa: E402
 from dungeon_items import ERRANDS, FROM, HOW, KEYS, MEET, OPENS, USED
 from kill_order import IN_THEIR_TURN, RANK, rank  # noqa: E402
+import quest_givers  # noqa: E402
 import quest_places  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -267,6 +268,7 @@ class World:
     """One faction's view of the data."""
 
     def __init__(self, data: dict, faction: str):
+        self._inns = None
         self.faction = faction
         self.quests = data[faction]["quest"]
         self.npcs = data[faction]["npc"]
@@ -774,6 +776,14 @@ class World:
                 if score < best[0]:
                     best = (score, verb)
         return best[1], best[0] > 0
+
+    def innkeepers(self) -> list[tuple]:
+        if self._inns is None:
+            self._inns = [
+                world_xy(area, x, y) for n, row in self.npcs.items() if clean(row.get("name") or "").startswith("Innkeeper ")
+                for area, x, y in self.spawns("npc", n) if area in ZONES and x is not None
+            ]
+        return self._inns
 
     def near(self, q: int, points: list[tuple]) -> list[tuple]:
         """The spawn points (name, area, x, y) that make sense for the quest: its own zones, else its continent."""
@@ -2315,6 +2325,11 @@ class Writer:
             self.talk([n for n in left if n in now])
             left = [n for n in left if n not in now]
 
+    def stands(self, name: str, at: tuple) -> str:
+        """The town, and the building in it, a quest giver stands in."""
+        area, x, y = at[:3]
+        return quest_givers.stands(name, ZONES[area][0], x, y, lambda px, py: world_xy(area, px, py), self.w.innkeepers())
+
     def talk(self, group: list[Node]) -> None:
         node = group[0]
         kind, names, item = node.at[3][:3]
@@ -2333,7 +2348,8 @@ class Writer:
                 self.told.update(hint)
         lines += [f">>{MEET[name]}" for name in shown if name in MEET]
         if kind == "npc":
-            lines.append(f">>Talk to {coloured(shown, 'FRIENDLY')}")
+            where = "" if inside or len(shown) != 1 else self.stands(shown[0], node.at)
+            lines.append(f">>Talk to {coloured(shown, 'FRIENDLY')}{where and ' ' + where}")
         elif kind == "object":
             lines.append(f">>Click {coloured(shown, 'PICK')}")
         elif kind in ("drop-reward", "drop-somewhere"):

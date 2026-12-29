@@ -15,13 +15,13 @@ step
     +On my way
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -357,1 >>Turn in The Lich's Identity if you have it
     .target Bethor Iceshard
     .isOnQuest 357
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .accept 366 >>Accept Return the Book
     .target Bethor Iceshard
     *Only if you have done The Lich's Identity (357, done in Tirisfal Glades)
@@ -38,14 +38,14 @@ step
     .xp 10
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -444,1 >>Turn in Rot Hide Origins if you have it
     .turnin -491,1 >>Turn in Wand to Bethor if you have it
     .target Bethor Iceshard
     .isOnQuest 444,491
 step
     .goto Undercity,84.07,17.45
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .accept 446 >>Accept Thule Ravenclaw
     .target Bethor Iceshard
     *Thule Ravenclaw: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
@@ -84,13 +84,13 @@ step
     .target Alessandro Luca
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .turnin -1359,1 >>Turn in Zinge's Delivery if you have it
     .target Apothecary Zinge
     .isOnQuest 1359
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .accept 1358 >>Accept Sample for Helbrim
     .target Apothecary Zinge
     *Sample for Helbrim: keep it, you turn it in when you go to Apothecary Helbrim in The Barrens
@@ -104,12 +104,12 @@ step
     .target Doctor Martin Felben
 step
     .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
     .turnin 97891 >>Turn in Prompt Potion Runner
     .target Doctor Martin Felben
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .accept 5725 >>Accept The Power to Destroy...
     .target Varimathras
     *The Power to Destroy...: done inside Ragefire Chasm. Pick it up now, finish it with a group

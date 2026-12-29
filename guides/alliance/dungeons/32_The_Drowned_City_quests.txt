@@ -13,13 +13,13 @@ step
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 95789 >>Accept Shady Saltseers (level 34)
     .accept 95791 >>Accept The Saltseer Captain (level 34)
     .target Krazek
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .accept 203 >>Accept The Second Rebellion
     .accept 204 >>Accept Bad Medicine
     .target Sergeant Yohwa
@@ -37,13 +37,13 @@ step
     .mob Kurzen Jungle Fighter
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .turnin 203 >>Turn in The Second Rebellion
     .turnin 204 >>Turn in Bad Medicine
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .accept 207 >>Accept Kurzen's Mystery
     .target Brother Nimetz
 step
@@ -64,7 +64,7 @@ step
     .complete 207,4
 step
     .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .turnin 207 >>Turn in Kurzen's Mystery
     .accept 205 >>Accept Troll Witchery
     .target Brother Nimetz
@@ -75,20 +75,20 @@ step
     .mob Skullsplitter Mystic
 step
     .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .turnin 205 >>Turn in Troll Witchery
     .accept 95786 >>Accept An Acquaintance in Southshore
     .target Brother Nimetz
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .turnin 95786 >>Turn in An Acquaintance in Southshore
     .accept 95787 >>Accept Take Two With Water
     .accept 95788 >>Accept Magics of the Drowned City
     .target Loremaster Dibbs
 step
     .goto Alterac Mountains,15.37,74.09
-    >>Talk to |cRXP_FRIENDLY_Archmage Timear|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Timear|r in the City of Dalaran
     .accept 97130 >>Accept Ancient Gurubashi Secrets (level 34)
     .target Archmage Timear
 step
@@ -155,18 +155,18 @@ step
     .mob Saltseer Coroner
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .turnin 95789 >>Turn in Shady Saltseers
     .turnin 95791 >>Turn in The Saltseer Captain
     .target Krazek
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .turnin 95787 >>Turn in Take Two With Water
     .turnin 95788 >>Turn in Magics of the Drowned City
     .target Loremaster Dibbs
 step
     .goto Alterac Mountains,15.37,74.09
-    >>Talk to |cRXP_FRIENDLY_Archmage Timear|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Timear|r in the City of Dalaran
     .turnin 97130 >>Turn in Ancient Gurubashi Secrets
     .target Archmage Timear

@@ -12,12 +12,12 @@ step
     +Start collecting the quests
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .accept 959 >>Accept Trouble at the Docks (level 14)
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 865 >>Accept Raptor Horns (level 13)
     .target Mebok Mizzyrix
 step
@@ -28,13 +28,13 @@ step
     .mob Ishamuhale
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 865 >>Turn in Raptor Horns
     .accept 1491 >>Accept Smart Drinks (level 13)
     .target Mebok Mizzyrix
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .accept 870 >>Accept The Forgotten Pools
     .target Tonga Runetotem
 step
@@ -43,7 +43,7 @@ step
     .complete 870,1
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .turnin 870 >>Turn in The Forgotten Pools
     .accept 877 >>Accept The Stagnant Oasis
     .target Tonga Runetotem
@@ -54,7 +54,7 @@ step
     .use 5068
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .turnin 877 >>Turn in The Stagnant Oasis
     .accept 880 >>Accept Altered Beings
     .target Tonga Runetotem
@@ -66,7 +66,7 @@ step
     .mob Oasis Snapjaw Hatchling
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .turnin 880 >>Turn in Altered Beings
     .accept 1489 >>Accept Hamuul Runetotem
     .target Tonga Runetotem
@@ -196,12 +196,12 @@ step
     .target Ebru
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 1491 >>Turn in Smart Drinks
     .target Mebok Mizzyrix
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .turnin 959 >>Turn in Trouble at the Docks
     .target Crane Operator Bigglefuzz
 step

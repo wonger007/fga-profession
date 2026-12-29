@@ -14,31 +14,31 @@ step
     +On my way
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .turnin -990,1 >>Turn in Trek to Ashenvale if you have it
     .accept 991 >>Accept Raene's Cleansing (level 18)
     .target Raene Wolfrunner
 step
     .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
     .accept 1008 >>Accept The Zoram Strand
     .target Shindrell Swiftfire
     .maxlevel 25
 step
     .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
     .turnin -1133,1 >>Turn in Journey to Astranaar if you have it
     .target Shindrell Swiftfire
     .isOnQuest 1133
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .turnin -967,1 >>Turn in The Tower of Althalaxx if you have it
     .target Delgren the Purifier
     .isOnQuest 967
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .accept 970 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
     *Only if you have done The Tower of Althalaxx (967, starts in Darkshore)
@@ -75,19 +75,19 @@ step
     .maxlevel 27
 step
     .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
     .turnin -1008,1 >>Turn in The Zoram Strand
     .target Shindrell Swiftfire
 step
     .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
     .accept 1134 >>Accept Pridewings of Stonetalon (level 18)
     .target Shindrell Swiftfire
     .isQuestTurnedIn 1008
     .maxlevel 27
 step
     .goto Ashenvale,34.89,49.79
-    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r in Astranaar
     .accept 1070 >>Accept On Guard in Stonetalon (level 17)
     .target Sentinel Thenysil
     *On Guard in Stonetalon: keep it, you turn it in when you go to Kaela Shadowspear in Stonetalon Mountains
@@ -102,23 +102,23 @@ step
     .maxlevel 27
 step
     .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
     .turnin -1134,1 >>Turn in Pridewings of Stonetalon
     .target Shindrell Swiftfire
 step
     .goto Ashenvale,35.77,49.10
-    >>Talk to |cRXP_FRIENDLY_Faldreas Goeth'Shael|r
+    >>Talk to |cRXP_FRIENDLY_Faldreas Goeth'Shael|r in Astranaar
     .accept 1056 >>Accept Journey to Stonetalon Peak (level 18)
     .target Faldreas Goeth'Shael
     *Journey to Stonetalon Peak: keep it, you turn it in when you go to Keeper Albagorm in Stonetalon Mountains
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .turnin -1023,1 >>Turn in Raene's Cleansing
     .target Raene Wolfrunner
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .accept 1024 >>Accept Raene's Cleansing (level 18)
     .target Raene Wolfrunner
     .isQuestTurnedIn 1023
@@ -138,7 +138,7 @@ step
     .maxlevel 27
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .turnin -970,1 >>Turn in The Tower of Althalaxx
     .target Delgren the Purifier
     .isOnQuest 970
@@ -148,7 +148,7 @@ step
     .xp 19
 step
     .goto Ashenvale,26.44,38.59
-    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r at Maestra's Post
     .accept 1010 >>Accept Bathran's Hair (level 20)
     .target Orendil Broadleaf
     .maxlevel 26
@@ -177,29 +177,29 @@ step
     .maxlevel 26
 step
     .goto Ashenvale,26.44,38.59
-    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r at Maestra's Post
     .turnin -1010,1 >>Turn in Bathran's Hair
     .target Orendil Broadleaf
 step
     .goto Ashenvale,26.44,38.59
-    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r
+    >>Talk to |cRXP_FRIENDLY_Orendil Broadleaf|r at Maestra's Post
     .accept 1020 >>Accept Orendil's Cure (level 20)
     .target Orendil Broadleaf
     .isQuestTurnedIn 1010
 step
     .goto Ashenvale,34.89,49.79
-    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r in Astranaar
     .turnin -1082,1 >>Turn in Update for Sentinel Thenysil if you have it
     .target Sentinel Thenysil
     .isOnQuest 1082
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .turnin -1020 >>Turn in Orendil's Cure
     .target Pelturas Whitemoon
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .accept 1033 >>Accept Elune's Tear (level 20)
     .target Pelturas Whitemoon
     .isQuestTurnedIn 1020
@@ -212,12 +212,12 @@ step
     .maxlevel 28
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .turnin -1033,1 >>Turn in Elune's Tear
     .target Pelturas Whitemoon
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .accept 1034 >>Accept The Ruins of Stardust (level 20)
     .target Pelturas Whitemoon
     .isQuestTurnedIn 1033
@@ -230,6 +230,6 @@ step
     .maxlevel 30
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .turnin -1034,1 >>Turn in The Ruins of Stardust
     .target Pelturas Whitemoon

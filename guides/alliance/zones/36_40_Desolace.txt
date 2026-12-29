@@ -21,20 +21,20 @@ step
     +On my way
 step
     .goto Desolace,66.52,7.91
-    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r at Nijel's Point
     .turnin -6141,1 >>Turn in Brother Anton if you have it
     .target Brother Anton
     .isOnQuest 6141
 step
     .goto Desolace,66.52,7.91
-    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r at Nijel's Point
     .accept 261 >>Accept Down the Scarlet Path
     .target Brother Anton
     *Down the Scarlet Path: needed for quests in Scarlet Monastery
     .maxlevel 48
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1466 >>Accept Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     *Only if you have done Reagents for Reclaimers Inc. (1459, in the 30-35 guide)
@@ -42,26 +42,26 @@ step
     .maxlevel 50
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin -1453,1 >>Turn in Reclaimers' Business in Desolace if you have it
     .target Kreldig Ungor
     .isOnQuest 1453
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1454 >>Accept The Karnitol Shipwreck
     .target Kreldig Ungor
     *Only if you have done Reclaimers' Business in Desolace (1453, starts in Ironforge)
     .isQuestTurnedIn 1453
 step
     .goto Desolace,66.66,10.93
-    >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r
+    >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r at Nijel's Point
     .accept 93224 >>Accept Carved Centaur Totems
     .target Captain Pentigast
     .maxlevel 50
 step
     .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .accept 5501 >>Accept Bone Collector
     .target Bibbly F'utzbuckle
     .maxlevel 48
@@ -79,7 +79,7 @@ step
     .maxlevel 52
 step
     .goto Desolace,47.83,61.83
-    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
+    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r at the Kodo Graveyard
     .accept 6134 >>Accept Ghost-o-plasm Round Up
     .target Hornizz Brimbuzzle
     .maxlevel 48
@@ -89,13 +89,13 @@ step
     .accept 79229 >>Accept Highway Robbery
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -93464,1 >>Turn in The Visiting Mage if you have it
     .target Azore Aldamort
     .isOnQuest 93464
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 93465 >>Accept Notes on Draenethyst
     .target Azore Aldamort
     *Only if you have done The Visiting Mage (93464, starts in Swamp of Sorrows)
@@ -192,13 +192,13 @@ step
     .maxlevel 50
 step
     .goto Desolace,47.83,61.83
-    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r
+    >>Talk to |cRXP_FRIENDLY_Hornizz Brimbuzzle|r at the Kodo Graveyard
     .turnin -6132,1 >>Turn in Get Me Out of Here!
     .turnin -6134,1 >>Turn in Ghost-o-plasm Round Up
     .target Hornizz Brimbuzzle
 step
     .goto Desolace,62.33,38.99
-    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .turnin 79229 >>Turn in Highway Robbery
     .turnin -5501,1 >>Turn in Bone Collector
     .accept 79235 >>Accept On the Lam
@@ -206,31 +206,31 @@ step
     *On the Lam: keep it, you turn it in when you go to Tokal in Stranglethorn Vale
 step
     .goto Desolace,66.66,10.93
-    >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r
+    >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r at Nijel's Point
     .turnin -93224,1 >>Turn in Carved Centaur Totems
     .target Captain Pentigast
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin -1466,1 >>Turn in Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     .isOnQuest 1466
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1467 >>Accept Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     *Reagents for Reclaimers Inc.: keep it, you turn it in when you go to Roetten Stonehammer in Ironforge
     .isQuestTurnedIn 1466
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin 1455 >>Turn in The Karnitol Shipwreck
     .target Kreldig Ungor
     .isOnQuest 1455
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1456 >>Accept The Karnitol Shipwreck
     .target Kreldig Ungor
     .isQuestTurnedIn 1455
@@ -242,13 +242,13 @@ step
     *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -93465,1 >>Turn in Notes on Draenethyst
     .target Azore Aldamort
     .isOnQuest 93465
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 93678 >>Accept Abridged Notes on Draenethyst
     .target Azore Aldamort
     *Abridged Notes on Draenethyst: keep it, you turn it in when you go to Magtoor in Swamp of Sorrows
@@ -263,25 +263,25 @@ step
     .maxlevel 48
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin -1456,1 >>Turn in The Karnitol Shipwreck
     .target Kreldig Ungor
     .isOnQuest 1456
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1457 >>Accept The Karnitol Shipwreck
     .target Kreldig Ungor
     *The Karnitol Shipwreck: keep it, you turn it in when you go to Roetten Stonehammer in Ironforge
     .isQuestTurnedIn 1456
 step
     .goto Desolace,66.52,7.91
-    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r at Nijel's Point
     .turnin -261,1 >>Turn in Down the Scarlet Path
     .target Brother Anton
 step
     .goto Desolace,66.52,7.91
-    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r at Nijel's Point
     .accept 1052 >>Accept Down the Scarlet Path
     .target Brother Anton
     *Down the Scarlet Path: keep it, you turn it in when you go to Raleigh the Devout in Hillsbrad Foothills

@@ -9,23 +9,23 @@
 
 step
     .goto 2521,42.82,23.35
-    >>Talk to |cRXP_FRIENDLY_Ailee Farheart|r
+    >>Talk to |cRXP_FRIENDLY_Ailee Farheart|r in Thendal Grove
     .accept 92460 >>Accept Coming of Age
     .target Ailee Farheart
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
     .turnin 92460 >>Turn in Coming of Age
     .target Rorian the Dayseeker
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
     .maxlevel 5
 step
     .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
     .accept 92462 >>Accept Infestation Investigation
     .target Elatrell Featherlight
     .maxlevel 6
@@ -49,12 +49,12 @@ step
     .maxlevel 6
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
     .turnin -92461,1 >>Turn in Harmony in Balance
     .target Rorian the Dayseeker
 step
     .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
     .turnin -92462,1 >>Turn in Infestation Investigation
     .target Elatrell Featherlight
 step
@@ -63,26 +63,26 @@ step
     .xp 2
 step
     .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
     .accept 92463 >>Accept The Cirrusfly Queen
     .target Elatrell Featherlight
     .isQuestTurnedIn 92462
     .maxlevel 7
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
     .accept 92464 >>Accept Elemental Unrest
     .target Rorian the Dayseeker
 step
     .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove
     .accept 93552 >>Accept Harvesting Windstones
     .target Dalia the Collector
     .isQuestTurnedIn 92461
     .maxlevel 8
 step
     .goto 2521,43.76,24.06
-    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
     .accept 94414 >>Accept The Anchors of Zephras
     .target Halaan Hawk-Eye
 step
@@ -92,18 +92,18 @@ step
     .target Halaan Hawk-Eye
 step
     .goto 2521,43.76,24.06
-    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
     .turnin 94414 >>Turn in The Anchors of Zephras
     .target Halaan Hawk-Eye
 step
     .goto 2521,47.25,21.98
-    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
     .accept 92465 >>Accept Agitators
     .target Yala Windwatcher
     .maxlevel 7
 step
     .goto 2521,47.25,21.98
-    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
     .turnin 92464 >>Turn in Elemental Unrest
     .target Yala Windwatcher
 step
@@ -118,12 +118,12 @@ step
     .maxlevel 7
 step
     .goto 2521,47.25,21.98
-    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
     .turnin -92465,1 >>Turn in Agitators
     .target Yala Windwatcher
 step
     .goto 2521,47.25,21.98
-    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r
+    >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
     .accept 92469 >>Accept Return to Rorian (level 3)
     .target Yala Windwatcher
     .isQuestTurnedIn 92465
@@ -166,19 +166,19 @@ step
     .target Hanaa Nightwind
 step << Skyborne
     .goto 2521,43.33,24.92
-    >>Talk to |cRXP_FRIENDLY_Falorne Fallwind|r
+    >>Talk to |cRXP_FRIENDLY_Falorne Fallwind|r in Thendal Grove
     .accept 92597 >>Accept Reading the Leylines << Skyborne
     .target Falorne Fallwind
     .isQuestTurnedIn 92461
     .maxlevel 8
 step
     .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
     .turnin -92463,1 >>Turn in The Cirrusfly Queen
     .target Elatrell Featherlight
 step
     .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove
     .turnin -93552,1 >>Turn in Harvesting Windstones
     .target Dalia the Collector
 step << Skyborne
@@ -189,7 +189,7 @@ step << Skyborne
     .maxlevel 8
 step << Skyborne
     .goto 2521,43.68,24.10
-    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r
+    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r in Thendal Grove
     .accept 92474 >>Accept Falling With Style << Skyborne
     .target Myriaal Mistwake
     .maxlevel 6
@@ -202,12 +202,12 @@ step << Skyborne
     .maxlevel 6
 step << Skyborne
     .goto 2521,43.33,24.92
-    >>Talk to |cRXP_FRIENDLY_Falorne Fallwind|r
+    >>Talk to |cRXP_FRIENDLY_Falorne Fallwind|r in Thendal Grove
     .turnin -92597,1 >>Turn in Reading the Leylines << Skyborne
     .target Falorne Fallwind
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
     .turnin -92469 >>Turn in Return to Rorian
     .turnin -92474,1 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
@@ -217,23 +217,23 @@ step
     .xp 4
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
     .accept 92471 >>Accept Aetheen of the Gales
     .target Rorian the Dayseeker
 step
     .goto 2521,42.76,23.66
-    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r
+    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r in Thendal Grove
     .turnin 92471 >>Turn in Aetheen of the Gales
     .target Aetheen of the Gales
 step
     .goto 2521,42.76,23.66
-    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r
+    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r in Thendal Grove
     .accept 92470 >>Accept Foul Matriarch
     .target Aetheen of the Gales
     .maxlevel 10
 step
     .goto 2521,42.41,25.17
-    >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r
+    >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r in Thendal Grove
     .accept 92473 >>Accept Aggressive Encroachment
     .target Valreaa Valewind
     .maxlevel 8
@@ -256,34 +256,34 @@ step
     .maxlevel 10
 step
     .goto 2521,42.76,23.66
-    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r
+    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r in Thendal Grove
     .turnin -92470,1 >>Turn in Foul Matriarch
     .target Aetheen of the Gales
 step
     .goto 2521,42.76,23.66
-    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r
+    >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r in Thendal Grove
     .accept 92472 >>Accept The Next Step
     .target Aetheen of the Gales
     .isQuestTurnedIn 92470
 step
     .goto 2521,42.41,25.17
-    >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r
+    >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r in Thendal Grove
     .turnin -92473,1 >>Turn in Aggressive Encroachment
     .target Valreaa Valewind
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 93461 >>Accept Welcome to Shen'dar Village
     .target Constable Aonda
     .maxlevel 11
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .turnin -92472 >>Turn in The Next Step
     .target Constable Aonda
 step
     .goto 2521,44.98,46.36
-    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r in Shen'dar Village
     .accept 92596 >>Accept The High Order
     .target Rathiril Sunlance
 step
@@ -302,12 +302,12 @@ step
     .xp <12,1
 step
     .goto 2521,44.98,46.36
-    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r in Shen'dar Village
     .turnin 92596 >>Turn in The High Order
     .target Rathiril Sunlance
 step
     .goto 2521,44.98,46.36
-    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r in Shen'dar Village
     .accept 94413 >>Accept A Magical Affront
     .target Rathiril Sunlance
     .maxlevel 11
@@ -320,33 +320,33 @@ step
     .maxlevel 11
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .turnin -93461,1 >>Turn in Welcome to Shen'dar Village
     .target Constable Aonda
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 92517 >>Accept The Criminal Element
     .target Constable Aonda
     .isQuestTurnedIn 93461
     .maxlevel 12
 step
     .goto 2521,44.88,44.18
-    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r in Shen'dar Village
     .accept 93951 >>Accept A Little Beauty
     .target Taleen Shimmerthread
     .isQuestTurnedIn 93461
     .maxlevel 12
 step
     .goto 2521,44.68,44.52
-    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
+    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r in Shen'dar Village
     .accept 92515 >>Accept The Problem With Prideclaws
     .target Indari Sunseam
     .isQuestTurnedIn 93461
     .maxlevel 11
 step
     .goto 2521,44.46,44.96
-    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
+    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r in Shen'dar Village
     .accept 92516 >>Accept Hippogryph Harassment
     .accept 93319 >>Accept Pilfered Windstones
     .target Teeri Wellwind
@@ -354,7 +354,7 @@ step
     .maxlevel 12
 step
     .goto 2521,43.85,43.84
-    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r in Shen'dar Village
     .accept 92553 >>Accept Restocking the Larders
     .target Zerril Softbreeze
     .isQuestTurnedIn 93461
@@ -385,23 +385,23 @@ step
     .maxlevel 12
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .turnin -92517,1 >>Turn in The Criminal Element
     .target Constable Aonda
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 93036 >>Accept Infiltrating the Cult (level 5)
     .target Constable Aonda
     .isQuestTurnedIn 92517
 step
     .goto 2521,44.88,45.53
-    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r
+    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r in Shen'dar Village
     .turnin -93036 >>Turn in Infiltrating the Cult
     .target Sania Silverstream
 step
     .goto 2521,44.88,45.53
-    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r
+    >>Talk to |cRXP_FRIENDLY_Sania Silverstream|r in Shen'dar Village
     .accept 92529 >>Accept Falaath Village (level 5)
     .target Sania Silverstream
     .isQuestTurnedIn 93036
@@ -426,25 +426,25 @@ step
     .maxlevel 13
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .turnin -92528,1 >>Turn in Among the Faithful
     .target Constable Aonda
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 92550 >>Accept Havoc in the Highlands (level 5)
     .target Constable Aonda
     .isQuestTurnedIn 92528
     .maxlevel 13
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 93926 >>Accept The Western Watch (level 5)
     .target Constable Aonda
     .isQuestTurnedIn 92528
 step
     .goto 2521,45.24,45.18
-    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
+    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r in Shen'dar Village
     .accept 92551 >>Accept Stolen Supplies (level 5)
     .target Danarii Bellowveil
     .isQuestTurnedIn 92528
@@ -482,12 +482,12 @@ step
     .isOnQuest 93926
 step
     .goto 2521,42.34,61.98
-    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r at the western watchtower
     .turnin -93926 >>Turn in The Western Watch
     .target Peacekeeper Vaaniel
 step
     .goto 2521,42.34,61.98
-    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r at the western watchtower
     .accept 93927 >>Accept A Last Request (level 5)
     .target Peacekeeper Vaaniel
     .isQuestTurnedIn 93926
@@ -552,38 +552,38 @@ step
     .maxlevel 11
 step
     .goto 2521,43.85,43.84
-    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Zerril Softbreeze|r in Shen'dar Village
     .turnin -92553,1 >>Turn in Restocking the Larders
     .target Zerril Softbreeze
 step
     .goto 2521,44.88,44.18
-    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r in Shen'dar Village
     .turnin -93951,1 >>Turn in A Little Beauty
     .target Taleen Shimmerthread
 step
     .goto 2521,44.68,44.52
-    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r
+    >>Talk to |cRXP_FRIENDLY_Indari Sunseam|r in Shen'dar Village
     .turnin -92515,1 >>Turn in The Problem With Prideclaws
     .target Indari Sunseam
 step
     .goto 2521,44.46,44.96
-    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r
+    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r in Shen'dar Village
     .turnin -93319,1 >>Turn in Pilfered Windstones
     .turnin -92516,1 >>Turn in Hippogryph Harassment
     .target Teeri Wellwind
 step
     .goto 2521,45.24,45.18
-    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
+    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r in Shen'dar Village
     .turnin -92551,1 >>Turn in Stolen Supplies
     .target Danarii Bellowveil
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .turnin -92550,1 >>Turn in Havoc in the Highlands
     .turnin -93927,1 >>Turn in A Last Request
     .target Constable Aonda
 step
     .goto 2521,44.98,46.36
-    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r
+    >>Talk to |cRXP_FRIENDLY_Rathiril Sunlance|r in Shen'dar Village
     .turnin -94413,1 >>Turn in A Magical Affront
     .target Rathiril Sunlance

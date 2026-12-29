@@ -30,12 +30,12 @@ step
     *Venom Bottles: needed for quests in Zul'Farrak
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin 2933 >>Turn in Venom Bottles
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 2934 >>Accept Undamaged Venom Sac
     .target Apothecary Lydon
     *Undamaged Venom Sac: needed for quests in Zul'Farrak
@@ -118,24 +118,24 @@ step
     .xp 45
 step
     .goto The Hinterlands,78.80,78.25
-    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r
+    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
     .accept 7844 >>Accept Cannibalistic Cousins
     .target Mystic Yayo'jin
 step
     .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .accept 7841 >>Accept Message to the Wildhammer
     .target Otho Moji'ko
 step
     .goto The Hinterlands,79.16,79.53
-    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
+    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
     .accept 7829 >>Accept Hunt the Savages
     .accept 7828 >>Accept Stalking the Stalkers
     .accept 7830 >>Accept Avenging the Fallen
     .target Huntsman Markhor
 step
     .goto The Hinterlands,77.23,80.13
-    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
+    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r in Revantusk Village
     .accept 7839 >>Accept Vilebranch Hooligans
     .target Smith Slagtree
 step
@@ -242,13 +242,13 @@ step
     .complete 836,1
 step
     .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .turnin 7841 >>Turn in Message to the Wildhammer
     .accept 7842 >>Accept Another Message to the Wildhammer
     .target Otho Moji'ko
 step
     .goto The Hinterlands,78.80,78.25
-    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r
+    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
     .turnin 7844 >>Turn in Cannibalistic Cousins
     .target Mystic Yayo'jin
 step
@@ -260,18 +260,18 @@ step
     .mob Razorbeak Skylord
 step
     .goto The Hinterlands,77.23,80.13
-    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r
+    >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r in Revantusk Village
     .turnin 7839 >>Turn in Vilebranch Hooligans
     .target Smith Slagtree
 step
     .goto The Hinterlands,79.16,79.53
-    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r
+    >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
     .turnin 7829 >>Turn in Hunt the Savages
     .turnin 7828 >>Turn in Stalking the Stalkers
     .turnin 7830 >>Turn in Avenging the Fallen
     .target Huntsman Markhor
 step
     .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .turnin 7842 >>Turn in Another Message to the Wildhammer
     .target Otho Moji'ko

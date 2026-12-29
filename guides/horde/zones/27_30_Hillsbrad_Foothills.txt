@@ -50,20 +50,20 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -515,1 >>Turn in Elixir of Agony
     .target Apothecary Lydon
     .isOnQuest 515
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 517 >>Accept Elixir of Agony
     .target Apothecary Lydon
     .isQuestTurnedIn 515
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 541 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     *Only if you have done Battle of Hillsbrad (539, in the 21-25 guide)
@@ -71,7 +71,7 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.76,20.21
-    >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r in Tarren Mill, in or next to the inn
     .accept 547 >>Accept Humbert's Sword
     .target Deathguard Humbert
     .maxlevel 37
@@ -112,31 +112,31 @@ step
     .maxlevel 37
 step
     .goto Hillsbrad Foothills,62.76,20.21
-    >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Humbert|r in Tarren Mill, in or next to the inn
     .turnin -547,1 >>Turn in Humbert's Sword
     .target Deathguard Humbert
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin -541,1 >>Turn in Battle of Hillsbrad
     .target High Executor Darthalia
     .isOnQuest 541
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .accept 550 >>Accept Battle of Hillsbrad
     .target High Executor Darthalia
     *Battle of Hillsbrad: keep it, you turn it in when you go to Varimathras in Undercity
     .isQuestTurnedIn 541
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -517,1 >>Turn in Elixir of Agony
     .target Apothecary Lydon
     .isOnQuest 517
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 524 >>Accept Elixir of Agony
     .target Apothecary Lydon
     .isQuestTurnedIn 517
@@ -151,13 +151,13 @@ step
     .xp 30
 step
     .goto Hillsbrad Foothills,63.88,19.66
-    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
+    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r in Tarren Mill
     .accept 552 >>Accept Helcular's Revenge
     .target Novice Thaivand
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
+    >>Talk to |cRXP_FRIENDLY_Krusk|r in Tarren Mill
     .accept 533 >>Accept Infiltration
     .target Krusk
     *Only if you have done The Rescue (498, in the 19-20 guide)
@@ -165,33 +165,33 @@ step
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
+    >>Talk to |cRXP_FRIENDLY_Krusk|r in Tarren Mill
     .accept 1361 >>Accept Regthar Deathgate
     .target Krusk
     *Regthar Deathgate: keep it, you turn it in when you go to Regthar Deathgate in The Barrens
 step
     .goto Hillsbrad Foothills,62.63,20.65
-    >>Talk to |cRXP_FRIENDLY_Melisara|r
+    >>Talk to |cRXP_FRIENDLY_Melisara|r in Tarren Mill
     .accept 96986 >>Accept The Grave Knight
     .target Melisara
     *The Grave Knight: done inside City of Dalaran. Pick it up now, finish it with a group
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .accept 544 >>Accept Prison Break In
     .target Magus Wordeen Voidglare
     *Prison Break In: needed for quests in City of Dalaran
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .turnin -96984,1 >>Turn in Heart of Disruption if you have it
     .target Magus Wordeen Voidglare
     .isOnQuest 96984
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .accept 97287 >>Accept Shrewd Negotiations
     .target Magus Wordeen Voidglare
     *Shrewd Negotiations: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
@@ -199,7 +199,7 @@ step
     .isQuestTurnedIn 96984
 step
     .goto Hillsbrad Foothills,61.50,20.93
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r in Tarren Mill
     .accept 556 >>Accept Stone Tokens
     .target Keeper Bel'varil
     .maxlevel 41
@@ -248,30 +248,30 @@ step
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,61.50,20.93
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r in Tarren Mill
     .turnin -556,1 >>Turn in Stone Tokens
     .target Keeper Bel'varil
 step
     .goto Hillsbrad Foothills,61.50,20.93
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r in Tarren Mill
     .accept 557 >>Accept Bracers of Binding
     .target Keeper Bel'varil
     .isQuestTurnedIn 556
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .turnin -544,1 >>Turn in Prison Break In
     .target Magus Wordeen Voidglare
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
+    >>Talk to |cRXP_FRIENDLY_Krusk|r in Tarren Mill
     .turnin -533,1 >>Turn in Infiltration
     .target Krusk
     .isOnQuest 533
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
+    >>Talk to |cRXP_FRIENDLY_Krusk|r in Tarren Mill
     .accept 503 >>Accept Gol'dir
     .target Krusk
     *Gol'dir: keep it, you turn it in when you go to Gol'dir in Alterac Mountains
@@ -282,19 +282,19 @@ step
     .maxlevel 45
 step
     .goto Hillsbrad Foothills,63.88,19.66
-    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
+    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r in Tarren Mill
     .turnin -552,1 >>Turn in Helcular's Revenge
     .target Novice Thaivand
 step
     .goto Hillsbrad Foothills,63.88,19.66
-    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r
+    >>Talk to |cRXP_FRIENDLY_Novice Thaivand|r in Tarren Mill
     .accept 553 >>Accept Helcular's Revenge
     .target Novice Thaivand
     .isQuestTurnedIn 552
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.87,19.57
-    >>Talk to |cRXP_FRIENDLY_Tallow|r
+    >>Talk to |cRXP_FRIENDLY_Tallow|r in Tarren Mill
     .accept 676 >>Accept The Hammer May Fall
     .target Tallow
     *The Hammer May Fall: keep it, you turn it in when you go to Drum Fel in Arathi Highlands
@@ -319,14 +319,14 @@ step
     .maxlevel 41
 step
     .goto Alterac Mountains,37.55,66.24
-    >>In Southshore: Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
+    >>Go to |cRXP_PICK_Flame of Uzel|r and do what the quest asks (Helcular's Revenge)
     .complete -553,3
     .use 3710
     .isOnQuest 553
     .maxlevel 41
 step
     .goto Hillsbrad Foothills,61.50,20.93
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'varil|r in Tarren Mill
     .turnin -557,1 >>Turn in Bracers of Binding
     .target Keeper Bel'varil
 step

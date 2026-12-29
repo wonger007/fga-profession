@@ -200,7 +200,7 @@ step
     .target Jalinda Sprig
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin 4183 >>Turn in The True Masters
     .accept 4184 >>Accept The True Masters
     .target Magistrate Solomon
@@ -219,7 +219,7 @@ step
     .mob Overmaster Pyron
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin 4184 >>Turn in The True Masters
     .accept 4185 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
@@ -230,13 +230,13 @@ step
     .target Lady Katrana Prestor
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin 4185 >>Turn in The True Masters
     .accept 4186 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin 4186 >>Turn in The True Masters
     .accept 4223 >>Accept The True Masters
     .target Magistrate Solomon
@@ -254,12 +254,12 @@ step
     .target Marshal Maxwell
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .accept 4286 >>Accept The Good Stuff (level 50)
     .target Oralius
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .accept 4123 >>Accept The Heart of the Mountain (level 50)
     .target Maxwort Uberglint
 step
@@ -289,7 +289,7 @@ step
     .target King Magni Bronzebeard
 step
     .goto Dun Morogh,46.83,52.36
-    >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r
+    >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r in Kharanos
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
@@ -424,7 +424,7 @@ step
     .complete 4201,1
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .turnin 4123 >>Turn in The Heart of the Mountain
     .target Maxwort Uberglint
 step
@@ -467,7 +467,7 @@ step
     .target King Magni Bronzebeard
 step
     .goto Dun Morogh,46.83,52.36
-    >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r
+    >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r in Kharanos
     .turnin 4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
 step
@@ -562,7 +562,7 @@ step
     .target Princess Moira Bronzebeard
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .turnin 4286 >>Turn in The Good Stuff
     .target Oralius
 step

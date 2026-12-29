@@ -12,12 +12,12 @@ step
     +Start collecting the quests
 step
     .goto Hillsbrad Foothills,62.63,20.65
-    >>Talk to |cRXP_FRIENDLY_Melisara|r
+    >>Talk to |cRXP_FRIENDLY_Melisara|r in Tarren Mill
     .accept 96986 >>Accept The Grave Knight
     .target Melisara
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .accept 544 >>Accept Prison Break In (level 30)
     .accept 93680 >>Accept Key to the City (level 30)
     .target Magus Wordeen Voidglare
@@ -43,7 +43,7 @@ step
     .mob Ricter
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .turnin 544 >>Turn in Prison Break In
     .turnin 93680 >>Turn in Key to the City
     .accept 545 >>Accept Dalaran Patrols (level 30)
@@ -58,13 +58,13 @@ step
     .mob Elemental Slave
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .turnin 545 >>Turn in Dalaran Patrols
     .accept 92434 >>Accept Blood in the Streets (level 30)
     .target Magus Wordeen Voidglare
 step
     .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
     .accept 96988 >>Accept Source of Power
     .target Doctor Martin Felben
 step
@@ -122,16 +122,16 @@ step
     .complete -96988,1
 step
     .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
     .turnin 96988 >>Turn in Source of Power
     .target Doctor Martin Felben
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .turnin 96984 >>Turn in Heart of Disruption
     .target Magus Wordeen Voidglare
 step
     .goto Hillsbrad Foothills,62.63,20.65
-    >>Talk to |cRXP_FRIENDLY_Melisara|r
+    >>Talk to |cRXP_FRIENDLY_Melisara|r in Tarren Mill
     .turnin 96986 >>Turn in The Grave Knight
     .target Melisara

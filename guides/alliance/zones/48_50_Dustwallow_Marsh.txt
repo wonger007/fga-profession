@@ -25,13 +25,13 @@ step
     .isOnQuest 95194
 step
     .goto Dustwallow Marsh,66.21,45.08
-    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r in Theramore, in or next to the inn
     .turnin 95194 >>Turn in Our Man in Theramore
     .target Sully McCleary
     .isOnQuest 95194
 step
     .goto Dustwallow Marsh,66.21,45.08
-    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r in Theramore, in or next to the inn
     .accept 95196 >>Accept Watch Yer Back
     .target Sully McCleary
     *Watch Yer Back: needed for quests in Alcaz Prison

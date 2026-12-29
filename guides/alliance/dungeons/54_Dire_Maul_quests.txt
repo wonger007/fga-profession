@@ -27,12 +27,12 @@ step << Warlock
     .mob Crazed Owlbeast
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .accept 5527 >>Accept A Reliquary of Purity (level 56)
     .target Rabine Saturna
 step
     .goto Feralas,76.91,37.35
-    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r at the Lariss Pavilion
     .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
 step
@@ -83,7 +83,7 @@ step << Warlock
     .target Daio the Decrepit
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin 5527 >>Turn in A Reliquary of Purity
     .accept 5526 >>Accept Shards of the Felvine (level 56)
     .target Rabine Saturna
@@ -161,12 +161,12 @@ step << Warlock
     .isOnQuest 7631
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .accept 7488 >>Accept Lethtendris's Web
     .target Latronicus Moonspear
 step
     .goto Feralas,31.65,43.45
-    >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r
+    >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
 step
@@ -510,22 +510,22 @@ step << Warlock
     .mob Wildspawn Trickster
 step
     .goto Feralas,31.65,43.45
-    >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r
+    >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .turnin 7482 >>Turn in Elven Legends
     .target Scholar Runethorn
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .turnin 7488 >>Turn in Lethtendris's Web
     .target Latronicus Moonspear
 step
     .goto Feralas,76.91,37.35
-    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r at the Lariss Pavilion
     .turnin 7441 >>Turn in Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
 step
     .goto Moonglade,51.69,45.10
-    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r
+    >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin 5526 >>Turn in Shards of the Felvine
     .target Rabine Saturna
 step << Warlock

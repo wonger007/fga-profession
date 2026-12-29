@@ -20,7 +20,7 @@ step
     +On my way
 step
     .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
     .accept 584 >>Accept Bloodscalp Clan Heads
     .target Nimboya
     *Only if you have done Headhunting (582, in the 31-35 guide)
@@ -28,7 +28,7 @@ step
     .maxlevel 51
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 95748 >>Accept The Gurubashi Legends of Old
     .target Kin'weelay
     *The Gurubashi Legends of Old: needed for quests in The Drowned City
@@ -37,7 +37,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 598 >>Accept Split Bone Necklace
     .target Kin'weelay
     *Only if you have done Bloody Bone Necklaces (596, in the 31-35 guide); The Vile Reef (629, in the 31-35 guide)
@@ -128,13 +128,13 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin -95748,1 >>Turn in The Gurubashi Legends of Old
     .target Kin'weelay
     .isOnQuest 95748
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 95770 >>Accept Locating the Lost City
     .target Kin'weelay
     *Locating the Lost City: needed for quests in The Drowned City
@@ -142,7 +142,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 95773 >>Accept Enemies in the Water
     .target Commander Aggro'gosh
     *Enemies in the Water: needed for quests in The Drowned City
@@ -150,13 +150,13 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 95141 >>Accept Report to Rog'mar
     .target Commander Aggro'gosh
     *Report to Rog'mar: keep it, you turn it in when you go to Krom'rosh in Riverglades
 step
     .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
     .accept 572 >>Accept Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
     *Only if you have done Mok'thardin's Enchantment (570, in the 31-35 guide)
@@ -303,13 +303,13 @@ step
     .isOnQuest 193
 step
     .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
     .turnin -572,1 >>Turn in Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
     .isOnQuest 572
 step
     .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
     .accept 571 >>Accept Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
     .isQuestTurnedIn 572
@@ -329,7 +329,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
     .accept 97332 >>Accept Twice Misplaced Trust
     .target Wharfmaster Lozgil
     *Twice Misplaced Trust: keep it, you turn it in when you go to Wharfmaster Whizzbuzz in Riverglades
@@ -338,13 +338,13 @@ step
     .isQuestTurnedIn 97331
 step
     .goto Stranglethorn Vale,27.78,77.07
-    >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
+    >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r in Booty Bay
     .accept 606 >>Accept Scaring Shaky
     .target "Sea Wolf" MacKinley
     .maxlevel 51
 step
     .goto Stranglethorn Vale,28.10,76.22
-    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r
+    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
     .accept 595 >>Accept The Bloodsail Buccaneers (level 37)
     .target First Mate Crazz
 step
@@ -388,12 +388,12 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,26.90,73.59
-    >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r
+    >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r in Booty Bay
     .turnin -606,1 >>Turn in Scaring Shaky
     .target "Shaky" Phillipe
 step
     .goto Stranglethorn Vale,26.90,73.59
-    >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r
+    >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r in Booty Bay
     .accept 607 >>Accept Return to MacKinley
     .target "Shaky" Phillipe
     .isQuestTurnedIn 606
@@ -411,35 +411,35 @@ step
     .isQuestTurnedIn 95322
 step
     .goto Stranglethorn Vale,28.10,76.22
-    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r
+    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
     .turnin 597 >>Turn in The Bloodsail Buccaneers
     .accept 599 >>Accept The Bloodsail Buccaneers (level 37)
     .target First Mate Crazz
 step
     .goto Stranglethorn Vale,28.59,75.90
-    >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r
+    >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r in Booty Bay
     .accept 576 >>Accept Keep An Eye Out (level 37)
     .target Dizzy One-Eye
     .maxlevel 52
 step
     .goto Stranglethorn Vale,28.38,76.25
-    >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r
+    >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r in Booty Bay
     .turnin -95384 >>Turn in Partial Mystical Notes
     .target Dudd Fizzlescroll
 step
     .goto Stranglethorn Vale,27.78,77.07
-    >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
+    >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r in Booty Bay
     .turnin -607 >>Turn in Return to MacKinley
     .target "Sea Wolf" MacKinley
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
     .turnin -669,1 >>Turn in Sunken Treasure if you have it
     .turnin 599 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
     .accept 670 >>Accept Sunken Treasure
     .target Fleet Master Seahorn
     *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
@@ -447,7 +447,7 @@ step
     .isQuestTurnedIn 669
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .accept 600 >>Accept Venture Company Mining
     .target Crank Fizzlebub
     *Only if you have done Singing Blue Shards (605, in the 31-35 guide)
@@ -455,13 +455,13 @@ step
     .maxlevel 51
 step
     .goto Stranglethorn Vale,26.98,77.29
-    >>Talk to |cRXP_FRIENDLY_Tokal|r
+    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
     .turnin -79235,1 >>Turn in On the Lam if you have it
     .target Tokal
     .isOnQuest 79235
 step
     .goto Stranglethorn Vale,26.98,77.29
-    >>Talk to |cRXP_FRIENDLY_Tokal|r
+    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
     .accept 79236 >>Accept Cherry for Your Thoughts?
     .target Tokal
     *Only if you have done On the Lam (79235, starts in Desolace)
@@ -469,7 +469,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .accept 209 >>Accept Skullsplitter Tusks (level 37)
     .target Kebok
     *Only if you have done Bloodscalp Ears (189, in the 31-35 guide)
@@ -484,13 +484,13 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,26.98,77.29
-    >>Talk to |cRXP_FRIENDLY_Tokal|r
+    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
     .turnin -79236,1 >>Turn in Cherry for Your Thoughts?
     .target Tokal
     .isOnQuest 79236
 step
     .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, in the inn
     .accept 587 >>Accept Up to Snuff (level 37)
     .target Deeg
     .maxlevel 51
@@ -517,7 +517,7 @@ step
     .maxlevel 52
 step
     .goto Stranglethorn Vale,28.59,75.90
-    >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r
+    >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r in Booty Bay
     .turnin -576,1 >>Turn in Keep An Eye Out
     .target Dizzy One-Eye
 step
@@ -569,13 +569,13 @@ step
     .isOnQuest 585
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin -95770,1 >>Turn in Locating the Lost City
     .target Kin'weelay
     .isOnQuest 95770
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 95775 >>Accept The Drowned City
     .target Kin'weelay
     *The Drowned City: done inside The Drowned City. Pick it up now, finish it with a group
@@ -583,26 +583,26 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 96078 >>Accept A Tale Spun Around the Fire
     .target Kin'weelay
     *A Tale Spun Around the Fire: keep it, you turn it in when you go to Master Gadrin in Durotar
     .isQuestTurnedIn 95775
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin -598,1 >>Turn in Split Bone Necklace
     .target Kin'weelay
     .isOnQuest 598
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .turnin -95773,1 >>Turn in Enemies in the Water
     .target Commander Aggro'gosh
     .isOnQuest 95773
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 95776 >>Accept The Only Good Brinescale...
     .target Commander Aggro'gosh
     *The Only Good Brinescale...: done inside The Drowned City. Pick it up now, finish it with a group
@@ -611,7 +611,7 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
     .turnin -571,1 >>Turn in Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
     .isOnQuest 571
@@ -630,13 +630,13 @@ step
     .isQuestTurnedIn 95326
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .turnin -209,1 >>Turn in Skullsplitter Tusks
     .target Kebok
     .isOnQuest 209
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 95789 >>Accept Shady Saltseers
     .accept 95791 >>Accept The Saltseer Captain
     .target Krazek
@@ -645,12 +645,12 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, in the inn
     .turnin -587,1 >>Turn in Up to Snuff
     .target Deeg
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .turnin -600,1 >>Turn in Venture Company Mining
     .target Crank Fizzlebub
     .isOnQuest 600
@@ -660,19 +660,19 @@ step
     .xp 40
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .turnin -1118,1 >>Turn in Back to Booty Bay if you have it
     .target Crank Fizzlebub
     .isOnQuest 1118
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
     .accept 604 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     .maxlevel 53
 step
     .goto Stranglethorn Vale,26.76,76.38
-    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r
+    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
     .accept 617 >>Accept Akiris by the Bundle
     .target Privateer Bloads
     .maxlevel 53
@@ -755,16 +755,16 @@ step
     .maxlevel 53
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
     .turnin -604,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,26.76,76.38
-    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r
+    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
     .turnin -617,1 >>Turn in Akiris by the Bundle
     .target Privateer Bloads
 step
     .goto Stranglethorn Vale,28.38,76.25
-    >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r
+    >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r in Booty Bay
     .turnin -95385 >>Turn in Torn Mystical Scroll
     .target Dudd Fizzlescroll

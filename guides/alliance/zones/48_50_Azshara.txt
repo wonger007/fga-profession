@@ -19,14 +19,14 @@ step
     +On my way
 step
     .goto Azshara,11.81,78.36
-    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .accept 88809 >>Accept Preserving Eldarath
     .target Commander Truesong
     *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
     .isQuestTurnedIn 88807
 step
     .goto Azshara,11.81,78.36
-    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .accept 88821 >>Accept Making Contact
     .target Commander Truesong
     *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
@@ -39,7 +39,7 @@ step
     .isOnQuest 3449
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .accept 86746 >>Accept The Legashi Threat
     .target Ekkal
     *The Legashi Threat: needed for quests in Blackmaw Hold
@@ -62,7 +62,7 @@ step
     .target Furze
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86799 >>Turn in Encroaching Corruption
     .accept 86804 >>Accept An Unlikely Source
     .target Elder Bramblesnap
@@ -134,13 +134,13 @@ step
     .target Kim'jael
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86927 >>Turn in Running Firewater
     .accept 86812 >>Accept Transmuted Tincture
     .target Elder Bramblesnap
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .turnin 86746 >>Turn in The Legashi Threat
     .accept 86752 >>Accept Report to Rageroar
     .target Ekkal
@@ -177,13 +177,13 @@ step
     .mob Mosshoof Courser
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86812 >>Turn in Transmuted Tincture
     .accept 86813 >>Accept Potential Panacea
     .target Elder Bramblesnap
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86752 >>Turn in Report to Rageroar
     .accept 86791 >>Accept Missing Blackmaw Scouts
     .target Gatekeeper Rageroar
@@ -196,7 +196,7 @@ step
     .target Furze
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86813 >>Turn in Potential Panacea
     .target Elder Bramblesnap
 step
@@ -329,12 +329,12 @@ step
     .isOnQuest 88809
 step
     .goto Azshara,12.60,77.36
-    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r at Talrendis Point
     .turnin 90813 >>Turn in Pay Dirt!
     .target Berdun Cliffbrew
 step
     .goto Azshara,11.81,78.36
-    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .turnin 88809 >>Turn in Preserving Eldarath
     .target Commander Truesong
     .isOnQuest 88809

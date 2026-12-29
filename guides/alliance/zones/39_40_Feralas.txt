@@ -14,13 +14,13 @@ step
     +On my way
 step
     .goto Feralas,89.42,45.99
-    >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
+    >>Talk to |cRXP_FRIENDLY_Kristy Grant|r in Thalanaar
     .turnin -98155,1 >>Turn in Pristine Pesterhide Pelts if you have it
     .target Kristy Grant
     .isOnQuest 98155
 step
     .goto Feralas,89.42,45.99
-    >>Talk to |cRXP_FRIENDLY_Kristy Grant|r
+    >>Talk to |cRXP_FRIENDLY_Kristy Grant|r in Thalanaar
     .accept 98156 >>Accept Packaged Pristine Pelts
     .target Kristy Grant
     *Packaged Pristine Pelts: keep it, you turn it in when you go to Kimberly Grant in Stormwind City
@@ -28,7 +28,7 @@ step
     .isQuestTurnedIn 98155
 step
     .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
     .turnin -1059,1 >>Turn in Reclaiming the Charred Vale if you have it
     .target Falfindel Waywarder
     .isOnQuest 1059
@@ -38,13 +38,13 @@ step
     .xp 31
 step
     .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
     .turnin -1100,1 >>Turn in Lonebrow's Journal if you have it
     .target Falfindel Waywarder
     .isOnQuest 1100
 step
     .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
     .accept 1101 >>Accept The Crone of the Kraul
     .target Falfindel Waywarder
     *The Crone of the Kraul: done inside Razorfen Kraul. Pick it up now, finish it with a group
@@ -68,7 +68,7 @@ step
     .turnin -95599 >>Turn in The Old Key
 step
     .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
     .accept 2866 >>Accept The Ruins of Solarsal (level 40)
     .target Shandris Feathermoon
 step
@@ -78,19 +78,19 @@ step
     .accept 2867 >>Accept Return to Feathermoon Stronghold (level 40)
 step
     .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
     .turnin 2867 >>Turn in Return to Feathermoon Stronghold
     .accept 3130 >>Accept Against the Hatecrest (level 40)
     .target Shandris Feathermoon
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .turnin 3130 >>Turn in Against the Hatecrest
     .accept 4124 >>Accept The Missing Courier (level 40)
     .target Latronicus Moonspear
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .accept 2869 >>Accept Against the Hatecrest (level 40)
     .target Latronicus Moonspear
     .maxlevel 53
@@ -101,7 +101,7 @@ step
     .maxlevel 53
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .turnin 4124 >>Turn in The Missing Courier
     .accept 4125 >>Accept The Missing Courier (level 40)
     .target Ginro Hearthkindle
@@ -127,7 +127,7 @@ step
     .maxlevel 53
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .turnin -2869,1 >>Turn in Against the Hatecrest
     .turnin -92858,1 >>Turn in WANTED: Ohk'zi
     .target Latronicus Moonspear

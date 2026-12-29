@@ -39,13 +39,13 @@ step
     .isQuestTurnedIn 1076
 step
     .goto Stormwind City,56.31,53.99
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
     .turnin -92415,1 >>Turn in Remember That I Love You if you have it
     .target Orphan Matron Nightingale
     .isOnQuest 92415
 step
     .goto Stormwind City,56.31,53.99
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
     .accept 95161 >>Accept Remember That I Love You
     .target Orphan Matron Nightingale
     *Remember That I Love You: keep it, you turn it in when you go to Avette Fellwood in Duskwood
@@ -86,7 +86,7 @@ step
     .maxlevel 26
 step
     .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .turnin 389 >>Turn in Bazil Thredd
     .target Warden Thelwater
     .isOnQuest 389

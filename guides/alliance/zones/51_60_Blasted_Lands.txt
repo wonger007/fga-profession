@@ -67,20 +67,20 @@ step
     *Ragnar Thunderbrew: a quest of Blackrock Depths, done there or close by
 step
     .goto Blasted Lands,66.07,19.40
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r in Nethergarde Keep
     .turnin -96797,1 >>Turn in The Orphan if you have it
     .target Lieutenant Connar
     .isOnQuest 96797
 step
     .goto Blasted Lands,66.07,19.40
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r in Nethergarde Keep
     .accept 96798 >>Accept Into the Darkness
     .target Lieutenant Connar
     *Only if you have done The Orphan (96797, starts in Alterac Mountains)
     .isQuestTurnedIn 96797
 step
     .goto Blasted Lands,67.57,19.29
-    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r
+    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r in Nethergarde Keep
     .accept 2783 >>Accept Petty Squabbles
     .target Ambassador Ardalan
     *Petty Squabbles: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
@@ -106,25 +106,25 @@ step
     .isOnQuest 81917
 step
     .goto Blasted Lands,66.07,19.40
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r in Nethergarde Keep
     .turnin 96811 >>Turn in Escaping the Shadows
     .target Lieutenant Connar
     .isOnQuest 96811
 step
     .goto Blasted Lands,66.07,19.40
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r in Nethergarde Keep
     .accept 96799 >>Accept A Heavy Responsibility
     .target Lieutenant Connar
     .isQuestTurnedIn 96811
 step
     .goto Blasted Lands,65.23,15.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r in Nethergarde Keep
     .turnin 96799 >>Turn in A Heavy Responsibility
     .target Sergeant Danneth
     .isOnQuest 96799
 step
     .goto Blasted Lands,65.23,15.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r in Nethergarde Keep
     .accept 96812 >>Accept Thicker Than Water
     .target Sergeant Danneth
     *Thicker Than Water: keep it, you turn it in when you go to Orphan Matron Aria in Alterac Mountains
@@ -247,7 +247,7 @@ step
     .isQuestTurnedIn 2721
 step
     .goto Blasted Lands,67.57,19.29
-    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r
+    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r in Nethergarde Keep
     .accept 91882 >>Accept The Grand Alliance
     .target Ambassador Ardalan
     *The Grand Alliance: keep it, you turn it in when you go to Sefira Everbright in Mount Hyjal

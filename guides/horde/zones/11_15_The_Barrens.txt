@@ -20,13 +20,13 @@ step
     +On my way
 step
     .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
     .accept 5041 >>Accept Supplies for the Crossroads
     .target Thork
     .maxlevel 20
 step
     .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
     .accept 872 >>Accept The Disruption Ends
     .target Thork
     *Only if you have done Disrupt the Attacks (871, in the 9-10 guide)
@@ -34,13 +34,13 @@ step
     .maxlevel 21
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .accept 867 >>Accept Harpy Raiders (level 12)
     .target Darsok Swiftdagger
     .maxlevel 21
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .accept 903 >>Accept Prowlers of the Barrens
     .target Sergra Darkthorn
     *Only if you have done The Zhevra (845, in the 9-10 guide)
@@ -48,7 +48,7 @@ step
     .maxlevel 21
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .accept 877 >>Accept The Stagnant Oasis
     .target Tonga Runetotem
     *The Stagnant Oasis: needed for quests in Wailing Caverns
@@ -71,19 +71,19 @@ step
     .maxlevel 22
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .accept 887 >>Accept Southsea Freebooters
     .target Gazlowe
     .maxlevel 20
 step
     .goto The Barrens,63.07,36.32
-    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r in Ratchet
     .accept 97253 >>Accept Parts and Pieces
     .target Wrenix the Wretched
     .maxlevel 21
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .accept 894 >>Accept Samophlange
     .target Sputtervalve
 step
@@ -116,25 +116,25 @@ step
     .maxlevel 21
 step
     .goto The Barrens,62.26,38.39
-    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
+    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r in Ratchet
     .turnin -819 >>Turn in Chen's Empty Keg
     .target Brewmaster Drohn
 step
     .goto The Barrens,62.26,38.39
-    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
+    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r in Ratchet
     .accept 821 >>Accept Chen's Empty Keg
     .target Brewmaster Drohn
     .isQuestTurnedIn 819
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -895,1 >>Turn in WANTED: Baron Longshore
     .turnin -887,1 >>Turn in Southsea Freebooters
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .accept 890 >>Accept The Missing Shipment
     .target Gazlowe
     .isQuestTurnedIn 887
@@ -297,50 +297,50 @@ step
     .target Regthar Deathgate
 step
     .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r at the Crossroads
     .accept 848 >>Accept Fungal Spores
     .target Apothecary Helbrim
     .maxlevel 21
 step
     .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r at the Crossroads
     .turnin -1358,1 >>Turn in Sample for Helbrim if you have it
     .target Apothecary Helbrim
     .isOnQuest 1358
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .turnin -867,1 >>Turn in Harpy Raiders
     .target Darsok Swiftdagger
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .accept 875 >>Accept Harpy Lieutenants (level 12)
     .target Darsok Swiftdagger
     .isQuestTurnedIn 867
     .maxlevel 22
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .turnin -903,1 >>Turn in Prowlers of the Barrens
     .target Sergra Darkthorn
     .isOnQuest 903
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .accept 881 >>Accept Echeyakee
     .target Sergra Darkthorn
     .isQuestTurnedIn 903
     .maxlevel 22
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .turnin -877,1 >>Turn in The Stagnant Oasis
     .target Tonga Runetotem
     .isOnQuest 877
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .accept 880 >>Accept Altered Beings
     .target Tonga Runetotem
     *Altered Beings: needed for quests in Wailing Caverns
@@ -369,40 +369,40 @@ step
     .maxlevel 21
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .turnin -890 >>Turn in The Missing Shipment
     .target Wharfmaster Dizzywig
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .accept 892 >>Accept The Missing Shipment
     .target Wharfmaster Dizzywig
     .isQuestTurnedIn 890
 step
     .goto The Barrens,63.07,36.32
-    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r
+    >>Talk to |cRXP_FRIENDLY_Wrenix the Wretched|r in Ratchet
     .turnin -97253,1 >>Turn in Parts and Pieces
     .target Wrenix the Wretched
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -892 >>Turn in The Missing Shipment
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .accept 888 >>Accept Stolen Booty
     .target Gazlowe
     .isQuestTurnedIn 892
     .maxlevel 22
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -902 >>Turn in Samophlange
     .target Sputtervalve
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .accept 3921 >>Accept Wenikee Boltbucket
     .target Sputtervalve
     .isQuestTurnedIn 902
@@ -420,12 +420,12 @@ step
     .maxlevel 22
 step
     .goto The Barrens,62.26,38.39
-    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r
+    >>Talk to |cRXP_FRIENDLY_Brewmaster Drohn|r in Ratchet
     .turnin -821,1 >>Turn in Chen's Empty Keg
     .target Brewmaster Drohn
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -888,1 >>Turn in Stolen Booty
     .target Gazlowe
 step
@@ -474,41 +474,41 @@ step
     .maxlevel 22
 step
     .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r at the Crossroads
     .turnin -848,1 >>Turn in Fungal Spores
     .target Apothecary Helbrim
 step
     .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r at the Crossroads
     .accept 853 >>Accept Apothecary Zamah
     .target Apothecary Helbrim
     *Apothecary Zamah: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
     .isQuestTurnedIn 848
 step
     .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
     .turnin -872,1 >>Turn in The Disruption Ends
     .target Thork
     .isOnQuest 872
 step
     .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
     .turnin -5041,1 >>Turn in Supplies for the Crossroads
     .target Thork
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
     .turnin -875,1 >>Turn in Harpy Lieutenants
     .target Darsok Swiftdagger
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .turnin -880,1 >>Turn in Altered Beings
     .target Tonga Runetotem
     .isOnQuest 880
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .accept 1489 >>Accept Hamuul Runetotem (level 12)
     .target Tonga Runetotem
     *Hamuul Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
@@ -516,14 +516,14 @@ step
     .isQuestTurnedIn 880
 step
     .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .accept 3301 >>Accept Mura Runetotem
     .target Tonga Runetotem
     *Mura Runetotem: keep it, you turn it in when you go to Mura Runetotem in Silverpine Forest
     .isQuestTurnedIn 880
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .turnin -881,1 >>Turn in Echeyakee
     .target Sergra Darkthorn
     .isOnQuest 881
@@ -533,14 +533,14 @@ step
     .xp 14
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .accept 905 >>Accept The Angry Scytheclaws
     .target Sergra Darkthorn
     .isQuestTurnedIn 881
     .maxlevel 23
 step
     .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r at the Crossroads
     .accept 3281 >>Accept Stolen Silver
     .target Gazrog
     *Only if you have done Raptor Thieves (869, in the 9-10 guide)
@@ -637,25 +637,25 @@ step
     .maxlevel 24
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -863,1 >>Turn in The Escape
     .target Sputtervalve
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .accept 959 >>Accept Trouble at the Docks
     .target Crane Operator Bigglefuzz
     *Trouble at the Docks: a quest of Wailing Caverns, done there or close by
     .maxlevel 24
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .accept 896 >>Accept Miner's Fortune
     .target Wharfmaster Dizzywig
     .maxlevel 24
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 865 >>Accept Raptor Horns
     .target Mebok Mizzyrix
     *Raptor Horns: needed for quests in Wailing Caverns
@@ -692,12 +692,12 @@ step
     .maxlevel 24
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -865,1 >>Turn in Raptor Horns
     .target Mebok Mizzyrix
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1491 >>Accept Smart Drinks
     .target Mebok Mizzyrix
     *Smart Drinks: a quest of Wailing Caverns, done there or close by
@@ -705,19 +705,19 @@ step
     .maxlevel 24
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .turnin -905,1 >>Turn in The Angry Scytheclaws
     .target Sergra Darkthorn
     .isOnQuest 905
 step
     .goto The Barrens,52.23,31.01
-    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
     .accept 3261 >>Accept Jorn Skyseer
     .target Sergra Darkthorn
     .isQuestTurnedIn 905
 step
     .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r at the Crossroads
     .turnin -3281,1 >>Turn in Stolen Silver
     .target Gazrog
     .isOnQuest 3281
@@ -841,22 +841,22 @@ step
     .maxlevel 24
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -1491,1 >>Turn in Smart Drinks
     .target Mebok Mizzyrix
 step
     .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
     .turnin -959,1 >>Turn in Trouble at the Docks
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
     .turnin -896,1 >>Turn in Miner's Fortune
     .target Wharfmaster Dizzywig
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .turnin -3261 >>Turn in Jorn Skyseer
     .target Jorn Skyseer
     .isOnQuest 3261

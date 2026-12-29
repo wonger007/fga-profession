@@ -13,7 +13,7 @@ step
     .xp 41
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95122 >>Accept Unchecked Expansion
     .target Wharfmaster Whizzbuzz
     *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
@@ -21,7 +21,7 @@ step
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95123 >>Accept A Blast Ye Scurvy Dogs!
     .target Wharfmaster Whizzbuzz
     *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
@@ -98,26 +98,26 @@ step
     .maxlevel 56
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95122,1 >>Turn in Unchecked Expansion
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95122
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95123,1 >>Turn in A Blast Ye Scurvy Dogs!
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95123
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95165 >>Accept See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95124 >>Accept Admiral Lamora
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
@@ -159,19 +159,19 @@ step
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95124,1 >>Turn in Admiral Lamora
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95124
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95165,1 >>Turn in See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95165
 step
     .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .accept 94907 >>Accept A Small Favor
     .target Ashe Amberhall
     *A Small Favor: needed for quests in Krol'dok Stronghold
@@ -180,7 +180,7 @@ step
     .maxlevel 55
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94886 >>Accept The Western Front
     .target Demar Brant
     *The Western Front: needed for quests in Krol'dok Stronghold
@@ -188,19 +188,19 @@ step
     .isQuestTurnedIn 94879
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94887 >>Accept Saving Marshal Ryan
     .target Demar Brant
     *Only if you have done Field Marshal's Log (94885, in the 36-40 guide)
     .isQuestTurnedIn 94885
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .turnin -94926 >>Turn in Drop the Hammer
     .target Demar Brant
 step
     .goto 2548,59.53,63.97
-    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r
+    >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r at Terral's Watch
     .turnin -94927,1 >>Turn in Dunston Checks Out
     .target Watcher Cornelius
     .isOnQuest 94927
@@ -357,19 +357,19 @@ step
     .isQuestTurnedIn 94983
 step
     .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .turnin -94891 >>Turn in News to Farholde
     .target Ashe Amberhall
     .isOnQuest 94891
 step
     .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .turnin -94907,1 >>Turn in A Small Favor
     .target Ashe Amberhall
     .isOnQuest 94907
 step
     .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .accept 94984 >>Accept Tome of Twilight
     .target Ashe Amberhall
     *Tome of Twilight: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
@@ -377,20 +377,20 @@ step
     .maxlevel 55
 step
     .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .turnin -94997 >>Turn in Lingering Essence
     .target Ashe Amberhall
     .isOnQuest 94997
 step
     .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .accept 94998 >>Accept Curios of Curiosity
     .target Ashe Amberhall
     *Curios of Curiosity: a quest of Krol'dok Stronghold, done there or close by
     .isQuestTurnedIn 94997
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94982 >>Accept Eye of Mugg
     .target Demar Brant
     *Eye of Mugg: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
@@ -398,20 +398,20 @@ step
     .maxlevel 56
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .turnin 94892 >>Turn in Dying Wish
     .target Demar Brant
     .isOnQuest 94892
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94893 >>Accept Delivering Closure
     .target Demar Brant
     *Delivering Closure: keep it, you turn it in when you go to Abigail Lawson in Stormwind City
     .isQuestTurnedIn 94892
 step
     .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94894 >>Accept The Twilight Threat
     .target Demar Brant
     *The Twilight Threat: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City

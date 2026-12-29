@@ -14,43 +14,43 @@ step
     +On my way
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .accept 1110 >>Accept Rocket Car Parts (level 28)
     .target Kravel Koalbeard
     .maxlevel 38
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .accept 5762 >>Accept Hemet Nesingwary (level 28)
     .target Kravel Koalbeard
     *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
 step
     .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
     .accept 1104 >>Accept Salt Flat Venom (level 28)
     .target Fizzle Brassbolts
     .maxlevel 37
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .accept 1105 >>Accept Hardened Shells (level 28)
     .target Wizzle Brassbolts
     .maxlevel 37
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .turnin -1179,1 >>Turn in The Brassbolts Brothers if you have it
     .target Wizzle Brassbolts
     .isOnQuest 1179
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .accept 1176 >>Accept Load Lightening (level 29)
     .target Pozzik
     .maxlevel 37
 step
     .goto Thousand Needles,81.63,77.95
-    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
+    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r in the Shimmering Flats
     .accept 1175 >>Accept A Bump in the Road (level 28)
     .target Trackmaster Zherin
     .maxlevel 41
@@ -120,26 +120,26 @@ step
     .maxlevel 37
 step
     .goto Thousand Needles,81.63,77.95
-    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r
+    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r in the Shimmering Flats
     .turnin -1175,1 >>Turn in A Bump in the Road
     .target Trackmaster Zherin
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .turnin -1176,1 >>Turn in Load Lightening
     .target Pozzik
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .turnin -1105,1 >>Turn in Hardened Shells
     .target Wizzle Brassbolts
 step
     .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
     .turnin -1104,1 >>Turn in Salt Flat Venom
     .target Fizzle Brassbolts
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .turnin -1110,1 >>Turn in Rocket Car Parts
     .target Kravel Koalbeard

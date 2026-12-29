@@ -60,12 +60,12 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,69.16,54.80
-    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r
+    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
     .turnin -95213 >>Turn in Stolen Blasting Powder
     .target Quarrymaster Thesten
 step
     .goto Dun Morogh,69.16,54.80
-    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r
+    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
     .accept 95214 >>Accept Stolen Blasting Powder (level 7)
     .target Quarrymaster Thesten
     .isQuestTurnedIn 95213
@@ -78,25 +78,25 @@ step
     .maxlevel 15
 step
     .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .accept 287 >>Accept Frostmane Hold (level 7)
     .target Senir Whitebeard
     .maxlevel 14
 step
     .goto Dun Morogh,45.85,49.37
-    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
+    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r in Kharanos
     .accept 412 >>Accept Operation Recombobulation (level 7)
     .target Razzle Sprysprocket
     .maxlevel 15
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .accept 315 >>Accept The Perfect Stout
     .target Rejold Barleybrew
     .maxlevel 14
 step
     .goto Dun Morogh,31.53,44.65
-    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
+    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r in Brewnall Village
     .accept 98326 >>Accept Frosthowl
     .target Gretta Ganter
     .maxlevel 14
@@ -108,7 +108,7 @@ step
     .maxlevel 14
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .turnin -315,1 >>Turn in The Perfect Stout
     .target Rejold Barleybrew
 step
@@ -139,12 +139,12 @@ step
     .maxlevel 14
 step
     .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .turnin -287,1 >>Turn in Frostmane Hold
     .target Senir Whitebeard
 step
     .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .accept 291 >>Accept The Reports
     .target Senir Whitebeard
     *Only if you have done Secure the Mountain (98323, in the 1-5 guide)
@@ -152,13 +152,13 @@ step
     .isQuestTurnedIn 287
 step
     .goto Dun Morogh,46.02,51.68
-    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
+    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r in Kharanos
     .accept 415 >>Accept Rejold's New Brew (level 8)
     .target Tharek Blackstone
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,45.85,49.37
-    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r
+    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r in Kharanos
     .turnin -412,1 >>Turn in Operation Recombobulation
     .target Razzle Sprysprocket
 step
@@ -170,18 +170,18 @@ step
     .maxlevel 14
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .turnin -415 >>Turn in Rejold's New Brew
     .target Rejold Barleybrew
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .accept 413 >>Accept Shimmer Stout (level 8)
     .target Rejold Barleybrew
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,31.53,44.65
-    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r
+    >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r in Brewnall Village
     .turnin -98326,1 >>Turn in Frosthowl
     .target Gretta Ganter
 step
@@ -260,7 +260,7 @@ step
     .maxlevel 16
 step
     .goto Dun Morogh,69.16,54.80
-    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r
+    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
     .turnin -95214,1 >>Turn in Stolen Blasting Powder
     .target Quarrymaster Thesten
 step
@@ -290,7 +290,7 @@ step
     .maxlevel 17
 step
     .goto Dun Morogh,50.44,49.09
-    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r in Kharanos
     .accept 96408 >>Accept A Visitor to Dun Morogh
     .target Beldin Steelgrill
 step

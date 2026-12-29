@@ -8,7 +8,7 @@
 
 step
     .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
     .accept 447 >>Accept A Recipe For Death
     .target Apothecary Renferrel
 step
@@ -70,13 +70,13 @@ step
     .complete 450,1
 step
     .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
     .turnin 450 >>Turn in A Recipe For Death
     .accept 451 >>Accept A Recipe For Death
     .target Apothecary Renferrel
 step
     .goto Silverpine Forest,44.52,43.02
-    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r
+    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r at the Sepulcher
     .accept 92401 >>Accept A Frightened Request
     .target Tabitha Heartweaver
 step
@@ -231,6 +231,6 @@ step
     .target Theodore Griffs
 step
     .goto Silverpine Forest,44.52,43.02
-    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r
+    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r at the Sepulcher
     .turnin 92401 >>Turn in A Frightened Request
     .target Tabitha Heartweaver

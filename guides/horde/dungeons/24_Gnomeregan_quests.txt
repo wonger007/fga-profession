@@ -23,7 +23,7 @@ step
     .target Sovik
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .turnin 2842 >>Turn in Chief Engineer Scooty
     .accept 2843 >>Accept Gnomer-gooooone!
     .target Scooty
@@ -34,7 +34,7 @@ step
     .target Scooty
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .turnin 2843 >>Turn in Gnomer-gooooone!
     .target Scooty
 step
@@ -103,7 +103,7 @@ step
     .complete -2841,1
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .turnin 2904 >>Turn in A Fine Mess
     .target Scooty
 step

@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Desolace,66.52,7.91
-    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r at Nijel's Point
     .accept 261 >>Accept Down the Scarlet Path (level 34)
     .target Brother Anton
 step
@@ -22,7 +22,7 @@ step
     .mob Undead Ravager
 step
     .goto Desolace,66.52,7.91
-    >>Talk to |cRXP_FRIENDLY_Brother Anton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Anton|r at Nijel's Point
     .turnin 261 >>Turn in Down the Scarlet Path
     .accept 1052 >>Accept Down the Scarlet Path (level 34)
     .target Brother Anton
@@ -66,7 +66,7 @@ step << Mage
     .target Tabetha
 step << Mage
     .goto Thousand Needles,78.29,75.70
-    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r in the Shimmering Flats
     .turnin 1949 >>Turn in Hidden Secrets << Mage
     .accept 1950 >>Accept Get the Scoop (level 30) << Mage
     .target Magus Tirth
@@ -77,13 +77,13 @@ step << Mage
     .target "Plucky" Johnson
 step << Mage
     .goto Thousand Needles,78.29,75.70
-    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r
+    >>Talk to |cRXP_FRIENDLY_Magus Tirth|r in the Shimmering Flats
     .turnin 1950 >>Turn in Get the Scoop << Mage
     .accept 1951 >>Accept Rituals of Power (level 30) << Mage
     .target Magus Tirth
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
     .turnin 1052 >>Turn in Down the Scarlet Path
     .accept 1053 >>Accept In the Name of the Light (level 34)
     .target Raleigh the Devout
@@ -166,7 +166,7 @@ step
     .target Magus Olvek
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
     .turnin 1053 >>Turn in In the Name of the Light
     .target Raleigh the Devout
 step

@@ -81,7 +81,7 @@ step << NightElf
     .xp <40,1
 step
     .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r in the Temple of the Moon
     .turnin -2972,1 >>Turn in Doling Justice if you have it
     .target Tyrande Whisperwind
     .isOnQuest 2972

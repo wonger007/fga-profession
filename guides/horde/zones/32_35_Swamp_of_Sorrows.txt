@@ -20,7 +20,7 @@ step
     .maxlevel 43
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .accept 1389 >>Accept Draenethyst Crystals
     .target Magtoor
     .maxlevel 43
@@ -66,14 +66,14 @@ step
     .turnin -1393,1 >>Turn in Galen's Escape
 step
     .goto Swamp of Sorrows,47.74,55.20
-    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r
+    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r in Stonard
     .turnin -1420,1 >>Turn in Report to Helgrum if you have it
     .accept 1418 >>Accept Neeka Bloodscar
     .target Helgrum the Swift
     *Neeka Bloodscar: keep it, you turn it in when you go to Neeka Bloodscar in Badlands
 step
     .goto Swamp of Sorrows,44.70,57.21
-    >>Talk to |cRXP_FRIENDLY_Dar|r
+    >>Talk to |cRXP_FRIENDLY_Dar|r in Stonard, in or next to the inn
     .accept 93663 >>Accept Lost in Transit
     .target Dar
     .maxlevel 43
@@ -97,13 +97,13 @@ step
     .target Karana
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .turnin -1389,1 >>Turn in Draenethyst Crystals
     .turnin -93663,1 >>Turn in Lost in Transit
     .target Magtoor
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .accept 93464 >>Accept The Visiting Mage
     .target Magtoor
     *The Visiting Mage: keep it, you turn it in when you go to Azore Aldamort in Desolace

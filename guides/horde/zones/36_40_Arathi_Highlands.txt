@@ -32,7 +32,7 @@ step
     .isOnQuest 79242
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 673 >>Accept Foul Magics
     .target Tor'gan
     *Only if you have done Foul Magics (671, in the 28-30 guide)
@@ -40,13 +40,13 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 95143 >>Accept Finding Tan'jani
     .target Tor'gan
     *Finding Tan'jani: keep it, you turn it in when you go to Tan'jani in Riverglades
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .accept 679 >>Accept Call to Arms
     .target Drum Fel
     *Only if you have done Call to Arms (678, in the 31-35 guide)
@@ -54,7 +54,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,74.04,33.07
-    >>Talk to |cRXP_FRIENDLY_Korin Fel|r
+    >>Talk to |cRXP_FRIENDLY_Korin Fel|r in Hammerfall, in or next to the inn
     .accept 680 >>Accept The Real Threat
     .target Korin Fel
     *Only if you have done Call to Arms (678, in the 31-35 guide)
@@ -62,7 +62,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .accept 640 >>Accept The Broken Sigil
     .target Zengu
     *Only if you have done Sigil of Strom (639, in the 31-35 guide)
@@ -98,7 +98,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,34.00,80.80
-    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r in Faldir's Cove
     .accept 664 >>Accept Drowned Sorrows
     .target Captain Steelgut
     *Only if you have done Land Ho! (663, in the 31-35 guide)
@@ -106,7 +106,7 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,33.87,80.55
-    >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r
+    >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r in Faldir's Cove
     .accept 665 >>Accept Sunken Treasure
     .target Professor Phizzlethorpe
     *Only if you have done Land Ho! (663, in the 31-35 guide)
@@ -120,13 +120,13 @@ step
     .maxlevel 50
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .turnin -665,1 >>Turn in Sunken Treasure
     .target Doctor Draxlegauge
     .isOnQuest 665
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .accept 666 >>Accept Sunken Treasure
     .target Doctor Draxlegauge
     .isQuestTurnedIn 665
@@ -209,19 +209,19 @@ step
     .isOnQuest 662
 step
     .goto Arathi Highlands,34.00,80.80
-    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r
+    >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r in Faldir's Cove
     .turnin -664,1 >>Turn in Drowned Sorrows
     .target Captain Steelgut
     .isOnQuest 664
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .turnin -666,1 >>Turn in Sunken Treasure
     .target Doctor Draxlegauge
     .isOnQuest 666
 step
     .goto Arathi Highlands,33.86,80.45
-    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Draxlegauge|r in Faldir's Cove
     .accept 668 >>Accept Sunken Treasure
     .target Doctor Draxlegauge
     .isQuestTurnedIn 666
@@ -286,37 +286,37 @@ step
     .maxlevel 52
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -640,1 >>Turn in The Broken Sigil
     .target Tor'gan
     .isOnQuest 640
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 641 >>Accept Sigil of Thoradin
     .target Tor'gan
     .isQuestTurnedIn 640
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -673,1 >>Turn in Foul Magics
     .target Tor'gan
     .isOnQuest 673
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .turnin -679,1 >>Turn in Call to Arms
     .target Drum Fel
     .isOnQuest 679
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .turnin -641 >>Turn in Sigil of Thoradin
     .target Zengu
     .isOnQuest 641
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .accept 643 >>Accept Sigil of Arathor
     .target Zengu
     .isQuestTurnedIn 641
@@ -342,13 +342,13 @@ step
     .maxlevel 51
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .turnin -643,1 >>Turn in Sigil of Arathor
     .target Zengu
     .isOnQuest 643
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .accept 644 >>Accept Sigil of Trollbane
     .target Zengu
     .isQuestTurnedIn 643
@@ -376,13 +376,13 @@ step
     .maxlevel 52
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .turnin -644,1 >>Turn in Sigil of Trollbane
     .target Zengu
     .isOnQuest 644
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .accept 645 >>Accept Trol'kalar
     .target Zengu
     .isQuestTurnedIn 644
@@ -424,26 +424,26 @@ step
     .target Skonk
 step
     .goto Arathi Highlands,74.54,35.64
-    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r in Hammerfall
     .turnin -688 >>Turn in Myzrael's Allies
     .target Zaruk
     .isOnQuest 688
 step
     .goto Arathi Highlands,74.54,35.64
-    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r in Hammerfall
     .accept 687 >>Accept Theldurin the Lost
     .target Zaruk
     *Theldurin the Lost: keep it, you turn it in when you go to Theldurin the Lost in Badlands
     .isQuestTurnedIn 688
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .turnin -646 >>Turn in Trol'kalar
     .target Zengu
     .isOnQuest 646
 step
     .goto Arathi Highlands,74.04,33.07
-    >>Talk to |cRXP_FRIENDLY_Korin Fel|r
+    >>Talk to |cRXP_FRIENDLY_Korin Fel|r in Hammerfall, in or next to the inn
     .turnin -680,1 >>Turn in The Real Threat
     .target Korin Fel
     .isOnQuest 680

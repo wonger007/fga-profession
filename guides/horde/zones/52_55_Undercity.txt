@@ -29,7 +29,7 @@ step
     *Grain of Memory: keep it, you turn it in when you go to Old Wardrobe in Mount Hyjal
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .accept 4133 >>Accept Vivian Lagrave
     .target Apothecary Zinge
     *Vivian Lagrave: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands

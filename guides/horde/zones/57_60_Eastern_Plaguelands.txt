@@ -18,14 +18,14 @@ step
     +On my way
 step
     .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
     .turnin -5262,1 >>Turn in The Truth Comes Crashing Down if you have it
     .accept 5251 >>Accept The Archivist
     .target Duke Nicholas Zverenhoff
     *The Archivist: done inside Stratholme. Pick it up now, finish it with a group
 step
     .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
     .accept 5263 >>Accept Above and Beyond
     .target Duke Nicholas Zverenhoff
     *Above and Beyond: done inside Stratholme. Pick it up now, finish it with a group
@@ -33,13 +33,13 @@ step
     .isQuestTurnedIn 5262
 step
     .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
     .accept 5264 >>Accept Lord Maxwell Tyrosus
     .target Duke Nicholas Zverenhoff
     .isQuestTurnedIn 5263
 step
     .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
     .accept 5214 >>Accept The Great Ezra Grimm
     .target Smokey LaRue
     *The Great Ezra Grimm: done inside Stratholme. Pick it up now, finish it with a group
@@ -54,14 +54,14 @@ step
     .complete 84398,1
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin -5464,1 >>Turn in Menethil's Gift if you have it
     .accept 5243 >>Accept Houses of the Holy
     .target Leonid Barthalomew the Revered
     *Houses of the Holy: done inside Stratholme. Pick it up now, finish it with a group
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .accept 5465 >>Accept Soulbound Keepsake
     .target Leonid Barthalomew the Revered
     *Soulbound Keepsake: keep it, you turn it in when you go to Magistrate Marduke in Western Plaguelands
@@ -70,13 +70,13 @@ step
     .isQuestTurnedIn 5464
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin -5462,1 >>Turn in The Dying, Ras Frostwhisper if you have it
     .target Leonid Barthalomew the Revered
     .isOnQuest 5462
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .accept 5463 >>Accept Menethil's Gift
     .target Leonid Barthalomew the Revered
     *Menethil's Gift: keep it, you turn it in when you go to Menethil's Gift in Stratholme
@@ -85,13 +85,13 @@ step
     .isQuestTurnedIn 5462
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin -5522,1 >>Turn in Leonid Barthalomew if you have it
     .target Leonid Barthalomew the Revered
     .isOnQuest 5522
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .accept 5531 >>Accept Betina Bigglezink
     .target Leonid Barthalomew the Revered
     *Betina Bigglezink: needed for quests in Scholomance
@@ -99,13 +99,13 @@ step
     .isQuestTurnedIn 5522
 step
     .goto Eastern Plaguelands,71.90,48.41
-    >>Talk to |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
+    >>Talk to |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r at Light's Hope Chapel
     .turnin 5264 >>Turn in Lord Maxwell Tyrosus
     .target Lord Maxwell Tyrosus
     .isOnQuest 5264
 step
     .goto Eastern Plaguelands,71.90,48.41
-    >>Talk to |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r
+    >>Talk to |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r at Light's Hope Chapel
     .accept 5265 >>Accept The Argent Hold
     .target Lord Maxwell Tyrosus
     .isQuestTurnedIn 5264
@@ -116,33 +116,33 @@ step
     .isOnQuest 5265
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .accept 5212 >>Accept The Flesh Does Not Lie
     .target Betina Bigglezink
     *The Flesh Does Not Lie: done inside Stratholme. Pick it up now, finish it with a group
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .accept 5213 >>Accept The Active Agent
     .target Betina Bigglezink
     *The Active Agent: done inside Stratholme. Pick it up now, finish it with a group
     .isQuestTurnedIn 5212
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .turnin 5531 >>Turn in Betina Bigglezink
     .target Betina Bigglezink
     .isOnQuest 5531
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .accept 4771 >>Accept Dawn's Gambit
     .target Betina Bigglezink
     *Dawn's Gambit: done inside Scholomance. Pick it up now, finish it with a group
     .isQuestTurnedIn 5531
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .accept 5206 >>Accept Marauders of Darrowshire
     .target Carlin Redpath
     *Only if you have done Heroes of Darrowshire (5168, in the 52-55 guide); Villains of Darrowshire (5181, in the 52-55 guide)
@@ -157,19 +157,19 @@ step
     .isOnQuest 5206
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin 5206 >>Turn in Marauders of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5206
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .accept 5941 >>Accept Return to Chromie
     .target Carlin Redpath
     .isQuestTurnedIn 5206
 step
     .goto Eastern Plaguelands,69.93,53.72
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r at Light's Hope Chapel
     .accept 5281 >>Accept The Restless Souls
     .target Caretaker Alen
     *The Restless Souls: needed for quests in Stratholme
@@ -195,7 +195,7 @@ step
     .isQuestTurnedIn 5848
 step
     .goto Eastern Plaguelands,11.36,26.60
-    >>Talk to |cRXP_FRIENDLY_Egan|r
+    >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
     .turnin 5281 >>Turn in The Restless Souls
     .accept 5282 >>Accept The Restless Souls
     .target Egan
@@ -288,25 +288,25 @@ step
     .accept 6024 >>Accept Hameya's Plea
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 5941 >>Turn in Return to Chromie
     .target Chromie
     .isOnQuest 5941
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .accept 5721 >>Accept The Battle of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5941
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin 6144 >>Turn in The Call to Command
     .target Varimathras
     .isOnQuest 6144
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .accept 6145 >>Accept The Crimson Courier
     .target Varimathras
     .isQuestTurnedIn 6144
@@ -370,13 +370,13 @@ step
     .isOnQuest 5721
 step
     .goto Eastern Plaguelands,31.15,77.98
-    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
     .turnin 5721 >>Turn in The Battle of Darrowshire
     .target Pamela Redpath
     .isOnQuest 5721
 step
     .goto Eastern Plaguelands,31.15,77.98
-    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
     .accept 5942 >>Accept Hidden Treasures
     .target Pamela Redpath
     .isQuestTurnedIn 5721

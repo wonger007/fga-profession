@@ -30,19 +30,19 @@ step
     .target Sentinel Keldara Sunblade
 step
     .goto Azshara,12.60,77.36
-    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r at Talrendis Point
     .accept 89001 >>Accept Home on the Range
     .target Berdun Cliffbrew
 step
     .goto Azshara,11.81,78.36
-    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .turnin 88857 >>Turn in Saving a Sentinel
     .turnin -98096,1 >>Turn in Sisters In Duty if you have it
     .accept 88807 >>Accept Slay the Spitelash
     .target Commander Truesong
 step
     .goto Azshara,11.37,78.17
-    >>Talk to |cRXP_FRIENDLY_Loh'atu|r
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
     .accept 5535 >>Accept Spiritual Unrest
     .accept 5536 >>Accept A Land Filled with Hatred
     .target Loh'atu
@@ -91,7 +91,7 @@ step
     .maxlevel 58
 step
     .goto Azshara,12.60,77.36
-    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r at Talrendis Point
     .turnin 89001 >>Turn in Home on the Range
     .accept 89013 >>Accept Gettin' Buzzed
     .target Berdun Cliffbrew
@@ -103,17 +103,17 @@ step
     .mob Honey Wasp
 step
     .goto Azshara,12.60,77.36
-    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r at Talrendis Point
     .turnin 89013 >>Turn in Gettin' Buzzed
     .target Berdun Cliffbrew
 step
     .goto Azshara,11.81,78.36
-    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .turnin 88807 >>Turn in Slay the Spitelash
     .target Commander Truesong
 step
     .goto Azshara,11.37,78.17
-    >>Talk to |cRXP_FRIENDLY_Loh'atu|r
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
     .turnin -5535,1 >>Turn in Spiritual Unrest
     .turnin -5536,1 >>Turn in A Land Filled with Hatred
     .target Loh'atu

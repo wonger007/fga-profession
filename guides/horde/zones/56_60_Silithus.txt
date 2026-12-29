@@ -12,12 +12,12 @@ step
     .xp 56
 step
     .goto Silithus,49.20,34.18
-    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
     .accept 8304 >>Accept Dearest Natalia (level 58)
     .target Commander Mar'alith
 step
     .goto Silithus,49.67,37.46
-    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
     .accept 8285 >>Accept The Deserter
     .target Geologist Larksbane
     *Only if you have done The Twilight Mystery (8284, in the 54-55 guide)
@@ -60,7 +60,7 @@ step
     .isOnQuest 8279
 step
     .goto Silithus,49.20,34.18
-    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
     .turnin 8304 >>Turn in Dearest Natalia
     .accept 8306 >>Accept Into The Maw of Madness (level 58)
     .target Commander Mar'alith
@@ -72,12 +72,12 @@ step
     .target Mistress Natalia Mar'alith
 step
     .goto Silithus,49.20,34.18
-    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
     .turnin 8306 >>Turn in Into The Maw of Madness
     .target Commander Mar'alith
 step
     .goto Silithus,48.57,37.78
-    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r at Cenarion Hold
     .accept 8318 >>Accept Secret Communication (level 57)
     .target Bor Wildmane
 step
@@ -104,12 +104,12 @@ step
     .accept 8308 >>Accept Brann Bronzebeard's Lost Letter (level 58)
 step
     .goto Silithus,40.81,88.86
-    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
+    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r in Bronzebeard's Encampment
     .accept 8310 >>Accept Breaking the Code (level 58)
     .target Frankal Stonebridge
 step
     .goto Silithus,41.28,88.45
-    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r in Bronzebeard's Encampment
     .turnin 8308 >>Turn in Brann Bronzebeard's Lost Letter
     .accept 8309 >>Accept Glyph Chasing (level 58)
     .target Rutgar Glyphshaper
@@ -151,13 +151,13 @@ step
     .isQuestTurnedIn 8279
 step
     .goto Silithus,49.20,34.18
-    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
     .turnin 8287 >>Turn in A Terrible Purpose
     .target Commander Mar'alith
     .isOnQuest 8287
 step
     .goto Silithus,50.75,33.65
-    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r
+    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r at Cenarion Hold
     .turnin 8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
     .target Vish Kozus
 step
@@ -194,12 +194,12 @@ step
     .mob Hive'Zora Hive Sister
 step
     .goto Silithus,40.81,88.86
-    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r
+    >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r in Bronzebeard's Encampment
     .turnin 8310 >>Turn in Breaking the Code
     .target Frankal Stonebridge
 step
     .goto Silithus,41.28,88.45
-    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r in Bronzebeard's Encampment
     .turnin 8309 >>Turn in Glyph Chasing
     .accept 8314 >>Accept Unraveling the Mystery (level 58)
     .target Rutgar Glyphshaper
@@ -211,7 +211,7 @@ step
     .isOnQuest 8323
 step
     .goto Silithus,49.67,37.46
-    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
     .turnin 8314 >>Turn in Unraveling the Mystery
     .accept 8315 >>Accept The Calling (level 58)
     .target Geologist Larksbane
@@ -223,12 +223,12 @@ step
     .mob Emissary Roman'khan
 step
     .goto Silithus,49.67,37.46
-    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
     .turnin 8315 >>Turn in The Calling
     .target Geologist Larksbane
 step
     .goto Silithus,48.57,37.78
-    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r at Cenarion Hold
     .turnin 8318 >>Turn in Secret Communication
     .target Bor Wildmane
 step
@@ -237,7 +237,7 @@ step
     .xp 60
 step
     .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r at Cenarion Hold
     .accept 8320 >>Accept Twilight Geolords
     .target Huum Wildmane
 step
@@ -247,7 +247,7 @@ step
     .mob Twilight Geolord
 step
     .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r at Cenarion Hold
     .turnin 8320 >>Turn in Twilight Geolords
     .accept 8321 >>Accept Vyral the Vile
     .target Huum Wildmane
@@ -258,6 +258,6 @@ step
     .mob Vyral the Vile
 step
     .goto Silithus,48.62,37.87
-    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r at Cenarion Hold
     .turnin 8321 >>Turn in Vyral the Vile
     .target Huum Wildmane

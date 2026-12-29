@@ -20,7 +20,7 @@ step
     .maxlevel 47
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .turnin -94895,1 >>Turn in Lost Shipping Crate if you have it
     .turnin -94930,1 >>Turn in Lost Shipping Crate if you have it
     .turnin -95144,1 >>Turn in Overseas Delivery if you have it
@@ -30,7 +30,7 @@ step
     .target Friz Frazzlespark
 step
     .goto 2548,79.02,54.20
-    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
+    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r in Powderfuse Port, in the inn
     .accept 95121 >>Accept A Taste of the Sea
     .target Fimbo Greasemitz
     .maxlevel 50
@@ -63,18 +63,18 @@ step
     .target Picked Carcass
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 96107 >>Accept Feathers for Fletching
     .target Neza Bloodsnout
     .maxlevel 50
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin 96103 >>Turn in A Feast for Buzzards
     .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 96104 >>Accept Song of the Strider
     .target Neza Bloodsnout
     .maxlevel 48
@@ -98,13 +98,13 @@ step
     .maxlevel 50
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -96107,1 >>Turn in Feathers for Fletching
     .turnin -96104,1 >>Turn in Song of the Strider
     .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 96108 >>Accept Poison Tips
     .target Neza Bloodsnout
     .isQuestTurnedIn 96107
@@ -118,12 +118,12 @@ step
     .maxlevel 50
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -96108,1 >>Turn in Poison Tips
     .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 96109 >>Accept A Hunter's Quiver
     .target Neza Bloodsnout
     .isQuestTurnedIn 96108
@@ -138,39 +138,39 @@ step
     .maxlevel 50
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -96109,1 >>Turn in A Hunter's Quiver
     .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 94532 >>Accept Gnoll Infestation
     .target Neza Bloodsnout
     .isQuestTurnedIn 96109
     .maxlevel 47
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 94533 >>Accept Snargl's Snout
     .target Neza Bloodsnout
     .isQuestTurnedIn 96109
     .maxlevel 50
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .accept 93788 >>Accept Borrowed Blades
     .target Kreza Darkthorn
     .maxlevel 47
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .accept 94535 >>Accept Bristle Hills Bandits
     .target Kreza Darkthorn
     .isQuestTurnedIn 96109
     .maxlevel 47
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 93786 >>Accept A Message in Blood
     .accept 93787 >>Accept Food for the Taking
     .target Krom'rosh
@@ -179,13 +179,13 @@ step
     .maxlevel 45
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin -95141,1 >>Turn in Report to Rog'mar if you have it
     .target Krom'rosh
     .isOnQuest 95141
 step
     .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
     .accept 95951 >>Accept Fetch 'n' Fletch
     .target Tan'jani
     .maxlevel 47
@@ -198,13 +198,13 @@ step
     .maxlevel 47
 step
     .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
     .turnin -95951,1 >>Turn in Fetch 'n' Fletch
     .turnin -95143,1 >>Turn in Finding Tan'jani if you have it
     .target Tan'jani
 step
     .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
     .accept 95955 >>Accept Stick 'Em
     .target Tan'jani
     .isQuestTurnedIn 95951
@@ -306,14 +306,14 @@ step
     .maxlevel 48
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin 95062 >>Turn in Frazzlespark's Crate
     .turnin -93787,1 >>Turn in Food for the Taking
     .turnin -93786,1 >>Turn in A Message in Blood
     .target Krom'rosh
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94483 >>Accept Show Them How It's Done
     .target Krom'rosh
     *Show Them How It's Done: needed for quests in Krol'dok Stronghold
@@ -322,18 +322,18 @@ step
     .maxlevel 48
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94480 >>Accept A Gift From Our Enemies
     .target Krom'rosh
     .isQuestTurnedIn 93787
 step
     .goto 2548,58.58,44.61
-    >>Talk to |cRXP_FRIENDLY_Gorg|r
+    >>Talk to |cRXP_FRIENDLY_Gorg|r in Rog'mar, in or next to the inn
     .turnin -94480 >>Turn in A Gift From Our Enemies
     .target Gorg
 step
     .goto 2548,58.58,44.61
-    >>Talk to |cRXP_FRIENDLY_Gorg|r
+    >>Talk to |cRXP_FRIENDLY_Gorg|r in Rog'mar, in or next to the inn
     .accept 94481 >>Accept A Serving of Strength
     .target Gorg
     .isQuestTurnedIn 94480
@@ -348,12 +348,12 @@ step
     .maxlevel 47
 step
     .goto 2548,58.58,44.61
-    >>Talk to |cRXP_FRIENDLY_Gorg|r
+    >>Talk to |cRXP_FRIENDLY_Gorg|r in Rog'mar, in or next to the inn
     .turnin -94481,1 >>Turn in A Serving of Strength
     .target Gorg
 step
     .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
     .turnin -95955,1 >>Turn in Stick 'Em
     .target Tan'jani
 step
@@ -368,24 +368,24 @@ step
     .maxlevel 48
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin -94483,1 >>Turn in Show Them How It's Done
     .target Krom'rosh
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .turnin -93788,1 >>Turn in Borrowed Blades
     .turnin -94535,1 >>Turn in Bristle Hills Bandits
     .target Kreza Darkthorn
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .accept 93976 >>Accept The Goblin Trader
     .target Kreza Darkthorn
     .isQuestTurnedIn 93788
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -94532,1 >>Turn in Gnoll Infestation
     .turnin -94533,1 >>Turn in Snargl's Snout
     .target Neza Bloodsnout
@@ -415,7 +415,7 @@ step
     .target Sleebo Fizzlespout
 step
     .goto 2548,75.99,52.65
-    >>Talk to |cRXP_FRIENDLY_Jasper Geartoggle|r
+    >>Talk to |cRXP_FRIENDLY_Jasper Geartoggle|r in Powderfuse Port
     .accept 95982 >>Accept Not My Circus
     .target Jasper Geartoggle
     .maxlevel 47
@@ -428,17 +428,17 @@ step
     .maxlevel 47
 step
     .goto 2548,75.99,52.65
-    >>Talk to |cRXP_FRIENDLY_Jasper Geartoggle|r
+    >>Talk to |cRXP_FRIENDLY_Jasper Geartoggle|r in Powderfuse Port
     .turnin -95982,1 >>Turn in Not My Circus
     .target Jasper Geartoggle
 step
     .goto 2548,79.02,54.20
-    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
+    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r in Powderfuse Port, in the inn
     .turnin -95121,1 >>Turn in A Taste of the Sea
     .target Fimbo Greasemitz
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .turnin -93976 >>Turn in The Goblin Trader
     .target Friz Frazzlespark
 step
@@ -447,7 +447,7 @@ step
     .xp 38
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .accept 95288 >>Accept Smuggler's Paradise
     .target Friz Frazzlespark
     .isQuestTurnedIn 93976
@@ -464,49 +464,49 @@ step
     .maxlevel 52
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95118 >>Accept Saltwater Savages
     .target Wharfmaster Whizzbuzz
     .maxlevel 51
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95119 >>Accept Unfriendly Competition
     .target Wharfmaster Whizzbuzz
     .maxlevel 53
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
     .target Wharfmaster Whizzbuzz
     .isOnQuest 97332
 step
     .goto 2548,79.95,52.49
-    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .turnin 95260 >>Turn in Terrors From the Deep
     .target Argo Brinewhistle
 step
     .goto 2548,79.95,52.49
-    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .accept 95261 >>Accept It Takes Guts
     .target Argo Brinewhistle
     .maxlevel 52
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 96105 >>Accept King of the Wild Plains
     .target Neza Bloodsnout
     .isQuestTurnedIn 96104
     .maxlevel 51
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .turnin -94973,1 >>Turn in Krol'dok Moulding if you have it
     .target Kreza Darkthorn
     .isOnQuest 94973
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .accept 94974 >>Accept Key Ingredients
     .target Kreza Darkthorn
     *Key Ingredients: a quest of Krol'dok Stronghold, done there or close by
@@ -524,13 +524,13 @@ step
     .maxlevel 51
 step
     .goto 2548,59.92,45.97
-    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .turnin -94974,1 >>Turn in Key Ingredients
     .target Kreza Darkthorn
     .isOnQuest 94974
 step
     .goto 2548,59.51,43.96
-    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 94680 >>Accept Twilight Missives
     .accept 94672 >>Accept Encroaching Twilight
     .target Tran'gul
@@ -588,13 +588,13 @@ step
     .maxlevel 51
 step
     .goto 2548,59.51,43.96
-    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .turnin -94672,1 >>Turn in Encroaching Twilight
     .turnin -94680,1 >>Turn in Twilight Missives
     .target Tran'gul
 step
     .goto 2548,59.51,43.96
-    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 94727 >>Accept Digging for Answers
     .target Tran'gul
     *Digging for Answers: needed for quests in Krol'dok Stronghold
@@ -608,12 +608,12 @@ step
     .isOnQuest 94727
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .turnin -94727 >>Turn in Digging for Answers
     .target Clubtoe
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .accept 95602 >>Accept Sickening Lights
     .target Clubtoe
     *Sickening Lights: needed for quests in Krol'dok Stronghold
@@ -621,7 +621,7 @@ step
     .maxlevel 50
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .accept 95417 >>Accept The Purple Ones
     .target Clubtoe
     *The Purple Ones: needed for quests in Krol'dok Stronghold
@@ -654,13 +654,13 @@ step
     .maxlevel 50
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .turnin -95602,1 >>Turn in Sickening Lights
     .turnin -95601,1 >>Turn in The Purple Ones
     .target Clubtoe
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .accept 95427 >>Accept Twilight No More!
     .target Clubtoe
     *Twilight No More!: needed for quests in Krol'dok Stronghold
@@ -678,36 +678,36 @@ step
     .maxlevel 51
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .turnin -95427,1 >>Turn in Twilight No More!
     .target Clubtoe
 step
     .goto 2548,49.95,46.99
-    >>Talk to |cRXP_FRIENDLY_Clubtoe|r
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .accept 95418 >>Accept Spread the Word
     .target Clubtoe
     *Spread the Word: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 95427
 step
     .goto 2548,59.51,43.96
-    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .turnin -95418 >>Turn in Spread the Word
     .target Tran'gul
 step
     .goto 2548,59.51,43.96
-    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 95420 >>Accept Land of Giants
     .target Tran'gul
     *Land of Giants: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 95418
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .turnin -95420 >>Turn in Land of Giants
     .target Clugfist
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .accept 95424 >>Accept Might Makes Right
     .target Clugfist
     *Might Makes Right: needed for quests in Krol'dok Stronghold
@@ -715,7 +715,7 @@ step
     .maxlevel 51
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .accept 95425 >>Accept Unworthy Champion
     .target Clugfist
     *Unworthy Champion: needed for quests in Krol'dok Stronghold
@@ -773,13 +773,13 @@ step
     .maxlevel 52
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .turnin -95425,1 >>Turn in Unworthy Champion
     .turnin -95424,1 >>Turn in Might Makes Right
     .target Clugfist
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .accept 94668 >>Accept Bloodmaster's Ring
     .accept 95428 >>Accept Clugfist's Decree
     .target Clugfist
@@ -788,23 +788,23 @@ step
     .isQuestTurnedIn 95425
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94668 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94669 >>Accept Pay to Play
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94668
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94669 >>Turn in Pay to Play
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94670 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94669
@@ -818,12 +818,12 @@ step
     .maxlevel 51
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94670,1 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94739 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94670
@@ -837,12 +837,12 @@ step
     .maxlevel 52
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94739,1 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94962 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94739
@@ -856,12 +856,12 @@ step
     .maxlevel 52
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94962,1 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94964 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94962
@@ -875,30 +875,30 @@ step
     .maxlevel 53
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94964,1 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94733 >>Accept Our Ogre Friend
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94964
 step
     .goto 2548,67.00,17.18
-    >>Talk to |cRXP_FRIENDLY_Gobam|r
+    >>Talk to |cRXP_FRIENDLY_Gobam|r in Bolder'ok
     .turnin -94733 >>Turn in Our Ogre Friend
     .target Gobam
 step
     .goto 2548,67.00,17.18
-    >>Talk to |cRXP_FRIENDLY_Gobam|r
+    >>Talk to |cRXP_FRIENDLY_Gobam|r in Bolder'ok
     .accept 94734 >>Accept A Boar's Delight
     .target Gobam
     .isQuestTurnedIn 94733
     .maxlevel 51
 step
     .goto 2548,67.24,21.75
-    >>Talk to |cRXP_FRIENDLY_Hamur|r
+    >>Talk to |cRXP_FRIENDLY_Hamur|r in Bolder'ok
     .accept 95183 >>Accept Step One: Rock
     .target Hamur
     .isQuestTurnedIn 95424
@@ -932,41 +932,41 @@ step
     .maxlevel 52
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin -95428 >>Turn in Clugfist's Decree
     .target Krom'rosh
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94744 >>Accept The Wayward Warrior
     .target Krom'rosh
     *The Wayward Warrior: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 95428
 step
     .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -96105,1 >>Turn in King of the Wild Plains
     .turnin -95882,1 >>Turn in WANTED: Scoutmaster Vargas
     .target Neza Bloodsnout
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .turnin -95288,1 >>Turn in Smuggler's Paradise
     .target Friz Frazzlespark
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .accept 95293 >>Accept Smuggler's Special
     .target Friz Frazzlespark
     .isQuestTurnedIn 95288
 step
     .goto 2548,79.95,52.49
-    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .turnin -95261,1 >>Turn in It Takes Guts
     .target Argo Brinewhistle
 step
     .goto 2548,79.95,52.49
-    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .accept 95267 >>Accept The Monster Surfaces
     .target Argo Brinewhistle
     .isQuestTurnedIn 95261
@@ -980,23 +980,23 @@ step
     .maxlevel 52
 step
     .goto 2548,91.26,39.72
-    >>Talk to |cRXP_FRIENDLY_Captain Bentcoin|r
+    >>Talk to |cRXP_FRIENDLY_Captain Bentcoin|r on the Eastwind Shore
     .turnin -95293 >>Turn in Smuggler's Special
     .target Captain Bentcoin
 step
     .goto 2548,91.20,39.75
-    >>Talk to |cRXP_FRIENDLY_Captain Haynes|r
+    >>Talk to |cRXP_FRIENDLY_Captain Haynes|r on the Eastwind Shore
     .accept 95294 >>Accept Smuggler's Bargain
     .target Captain Haynes
     .isQuestTurnedIn 95293
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .turnin -95294 >>Turn in Smuggler's Bargain
     .target Friz Frazzlespark
 step
     .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .accept 95295 >>Accept I Know a Guy
     .accept 95296 >>Accept Shipping and Handling
     .target Friz Frazzlespark
@@ -1030,19 +1030,19 @@ step
     .maxlevel 52
 step
     .goto 2548,79.02,54.20
-    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r
+    >>Talk to |cRXP_FRIENDLY_Fimbo Greasemitz|r in Powderfuse Port, in the inn
     .turnin -95254,1 >>Turn in WANTED: Trapclaw
     .target Fimbo Greasemitz
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95120,1 >>Turn in WANTED: Old Rot-Chum
     .turnin -95118,1 >>Turn in Saltwater Savages
     .turnin -95119,1 >>Turn in Unfriendly Competition
     .target Wharfmaster Whizzbuzz
 step
     .goto 2548,79.95,52.49
-    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r
+    >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .turnin -95267,1 >>Turn in The Monster Surfaces
     .target Argo Brinewhistle
 step
@@ -1079,28 +1079,28 @@ step
     .maxlevel 52
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .turnin -94556,1 >>Turn in Jom-jom's Escape
     .target Clugfist
 step
     .goto 2548,67.00,17.18
-    >>Talk to |cRXP_FRIENDLY_Gobam|r
+    >>Talk to |cRXP_FRIENDLY_Gobam|r in Bolder'ok
     .turnin -94734,1 >>Turn in A Boar's Delight
     .target Gobam
 step
     .goto 2548,67.00,17.18
-    >>Talk to |cRXP_FRIENDLY_Gobam|r
+    >>Talk to |cRXP_FRIENDLY_Gobam|r in Bolder'ok
     .accept 94737 >>Accept A Treat for a Friend
     .target Gobam
     .isQuestTurnedIn 94734
 step
     .goto 2548,67.24,21.75
-    >>Talk to |cRXP_FRIENDLY_Hamur|r
+    >>Talk to |cRXP_FRIENDLY_Hamur|r in Bolder'ok
     .turnin -95183,1 >>Turn in Step One: Rock
     .target Hamur
 step
     .goto 2548,67.24,21.75
-    >>Talk to |cRXP_FRIENDLY_Hamur|r
+    >>Talk to |cRXP_FRIENDLY_Hamur|r in Bolder'ok
     .accept 96026 >>Accept Step Two: More Rock
     .target Hamur
     .isQuestTurnedIn 95183
@@ -1114,12 +1114,12 @@ step
     .maxlevel 51
 step
     .goto 2548,67.24,21.75
-    >>Talk to |cRXP_FRIENDLY_Hamur|r
+    >>Talk to |cRXP_FRIENDLY_Hamur|r in Bolder'ok
     .turnin -96026,1 >>Turn in Step Two: More Rock
     .target Hamur
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94737 >>Turn in A Treat for a Friend
     .target Jezap Jinglesprocket
 step
@@ -1199,13 +1199,13 @@ step
     .target Gelinda Coppergleam
 step
     .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
     .turnin -95992,1 >>Turn in WANTED: Ghostmaw
     .accept 95033 >>Accept On the Other Side (level 40)
     .target Tan'jani
     *On the Other Side: keep it, you turn it in when you go to Witch Doctor Uzer'i in Feralas
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin -95936 >>Turn in Hail the Dragonslayer
     .target Krom'rosh

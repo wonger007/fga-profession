@@ -9,7 +9,7 @@
 
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .accept 103 >>Accept Keeper of the Flame
     .target Captain Grayson
     .maxlevel 22
@@ -65,6 +65,6 @@ step
     .turnin -140 >>Turn in Captain Sander's Hidden Treasure
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .turnin -103,1 >>Turn in Keeper of the Flame
     .target Captain Grayson

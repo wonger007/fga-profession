@@ -72,13 +72,13 @@ step
     .mob Un'Goro Thunderer
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .turnin -4005,1 >>Turn in Aquementas if you have it
     .target J.D. Collie
     .isOnQuest 4005
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .accept 3942 >>Accept Linken's Memory
     .target J.D. Collie
     *Linken's Memory: keep it, you turn it in when you go to Eridan Bluewind in Felwood
@@ -86,25 +86,25 @@ step
     .isQuestTurnedIn 3941
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .accept 3961 >>Accept Linken's Adventure
     .target J.D. Collie
     .isQuestTurnedIn 4005
 step
     .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
+    >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
     .turnin 3961 >>Turn in Linken's Adventure
     .target Linken
     .isOnQuest 3961
 step
     .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
+    >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
     .accept 3962 >>Accept It's Dangerous to Go Alone
     .target Linken
     .isQuestTurnedIn 3961
 step
     .goto Un'Goro Crater,43.62,8.50
-    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
+    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r at Marshal's Refuge
     .accept 4492 >>Accept Lost!
     .target Spraggle Frock
 step
@@ -195,7 +195,7 @@ step
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,51.90,49.85
-    >>Talk to |cRXP_FRIENDLY_Ringo|r
+    >>Talk to |cRXP_FRIENDLY_Ringo|r at Fire Plume Ridge
     .turnin 4492 >>Turn in Lost!
     .accept 4491 >>Accept A Little Help From My Friends
     .target Ringo
@@ -206,13 +206,13 @@ step
     .use 11804
 step
     .goto Un'Goro Crater,43.62,8.50
-    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r
+    >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r at Marshal's Refuge
     .turnin 4501 >>Turn in Beware of Pterrordax
     .turnin 4491 >>Turn in A Little Help From My Friends
     .target Spraggle Frock
 step
     .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
+    >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
     .turnin 3962 >>Turn in It's Dangerous to Go Alone
     .target Linken
     .isOnQuest 3962
@@ -222,7 +222,7 @@ step
     .xp 55
 step
     .goto Un'Goro Crater,43.89,7.24
-    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r at Marshal's Refuge
     .accept 92020 >>Accept Hol'anyee's Big Book of Big Lizards
     .target Hol'anyee Marshal
     *Hol'anyee's Big Book of Big Lizards: keep it, you turn it in when you go to Tiala Whitemane in Mount Hyjal

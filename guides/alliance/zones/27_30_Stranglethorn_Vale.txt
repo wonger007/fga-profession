@@ -14,13 +14,13 @@ step
     +On my way
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .accept 575 >>Accept Supply and Demand
     .target Drizzlik
     .maxlevel 38
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 201 >>Accept Investigate the Camp (level 28)
     .target Krazek
     .maxlevel 40
@@ -100,12 +100,12 @@ step
     .target Sir S. J. Erlgadin
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .turnin -575,1 >>Turn in Supply and Demand
     .target Drizzlik
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .turnin -201,1 >>Turn in Investigate the Camp
     .target Krazek
 step
@@ -114,7 +114,7 @@ step
     .xp 30
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 198 >>Accept Supplies to Private Thorsen
     .target Krazek
 step
@@ -140,7 +140,7 @@ step
     .maxlevel 41
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .accept 203 >>Accept The Second Rebellion
     .target Sergeant Yohwa
     *The Second Rebellion: needed for quests in The Drowned City
@@ -177,11 +177,11 @@ step
     .target Sir S. J. Erlgadin
 step
     .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
     .turnin -203,1 >>Turn in The Second Rebellion
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .turnin 215 >>Turn in Jungle Secrets
     .target Lieutenant Doren

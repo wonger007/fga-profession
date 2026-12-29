@@ -22,36 +22,36 @@ step
     +On my way
 step
     .goto Felwood,51.35,81.51
-    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
+    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r in the Emerald Sanctuary
     .turnin -3942,1 >>Turn in Linken's Memory if you have it
     .target Eridan Bluewind
     .isOnQuest 3942
 step
     .goto Felwood,51.35,81.51
-    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
+    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r in the Emerald Sanctuary
     .accept 4084 >>Accept Silver Heart
     .target Eridan Bluewind
     *Only if you have done Linken's Memory (3942, starts in Un'Goro Crater)
     .isQuestTurnedIn 3942
 step
     .goto Felwood,51.14,81.75
-    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
+    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r in the Emerald Sanctuary
     .accept 86577 >>Accept A Sampling of Putrescence
     .target Kelek Skykeeper
 step
     .goto Felwood,50.89,81.62
-    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
+    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r in the Emerald Sanctuary
     .accept 5156 >>Accept Verifying the Corruption
     .target Taronn Redfeather
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .turnin -5159,1 >>Turn in Cleansed Water Returns to Felwood if you have it
     .target Greta Mosshoof
     .isOnQuest 5159
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .accept 5165 >>Accept Dousing the Flames of Protection
     .target Greta Mosshoof
     *Only if you have done Cleansed Water Returns to Felwood (5159, starts in The Barrens)
@@ -108,7 +108,7 @@ step
     .isOnQuest 5165
 step
     .goto Felwood,34.21,52.34
-    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r at Bloodvenom Post
     .turnin -6605,1 >>Turn in A Strange One if you have it
     .accept 4505 >>Accept Well of Corruption
     .target Winna Hazzard
@@ -127,12 +127,12 @@ step
     .isOnQuest 5165
 step
     .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r at Bloodvenom Post
     .accept 4521 >>Accept Wild Guardians (level 52)
     .target Trull Failbane
 step
     .goto Felwood,34.21,52.34
-    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r at Bloodvenom Post
     .turnin 86612 >>Turn in Stag Lord's Bauble
     .turnin 4505 >>Turn in Well of Corruption
     .accept 4506 >>Accept Corrupted Sabers
@@ -145,7 +145,7 @@ step
     .target Common Kitten
 step
     .goto Felwood,34.21,52.34
-    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r
+    >>Talk to |cRXP_FRIENDLY_Winna Hazzard|r at Bloodvenom Post
     .turnin 4506 >>Turn in Corrupted Sabers
     .target Winna Hazzard
 step
@@ -195,13 +195,13 @@ step
     .isOnQuest 8462
 step
     .goto Felwood,65.18,2.68
-    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
+    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r at Timbermaw Hold
     .turnin -86798,1 >>Turn in Timbermaw Reinforcements if you have it
     .target Gorn One Eye
     .isOnQuest 86798
 step
     .goto Felwood,65.18,2.68
-    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
+    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r at Timbermaw Hold
     .accept 87346 >>Accept Chieftain Bloodmaw
     .target Gorn One Eye
     *Chieftain Bloodmaw: needed for quests in Blackmaw Hold
@@ -245,7 +245,7 @@ step
     *Speak to Salfa: keep it, you turn it in when you go to Salfa in Winterspring
 step
     .goto Felwood,65.18,2.68
-    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
+    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r at Timbermaw Hold
     .turnin 87346 >>Turn in Chieftain Bloodmaw
     .target Gorn One Eye
     .isOnQuest 87346
@@ -261,24 +261,24 @@ step
     .mob Raging Owlbeast
 step
     .goto Felwood,51.35,81.51
-    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r
+    >>Talk to |cRXP_FRIENDLY_Eridan Bluewind|r in the Emerald Sanctuary
     .turnin 4084 >>Turn in Silver Heart
     .target Eridan Bluewind
     .isOnQuest 4084
 step
     .goto Felwood,51.35,82.01
-    >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r
+    >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r in the Emerald Sanctuary
     .turnin 5203 >>Turn in Rescue From Jaedenar
     .accept 5204 >>Accept Retribution of the Light
     .target Jessir Moonbow
 step
     .goto Felwood,51.14,81.75
-    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
+    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r in the Emerald Sanctuary
     .turnin 86577 >>Turn in A Sampling of Putrescence
     .target Kelek Skykeeper
 step
     .goto Felwood,50.89,81.62
-    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r
+    >>Talk to |cRXP_FRIENDLY_Taronn Redfeather|r in the Emerald Sanctuary
     .turnin 5156 >>Turn in Verifying the Corruption
     .target Taronn Redfeather
 step
@@ -296,7 +296,7 @@ step
     .mob Jaedenar Adept
 step
     .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r at Bloodvenom Post
     .turnin 4521 >>Turn in Wild Guardians
     .target Trull Failbane
 step
@@ -317,12 +317,12 @@ step
     .target Maybess Riverbreeze
 step
     .goto Felwood,51.35,82.01
-    >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r
+    >>Talk to |cRXP_FRIENDLY_Jessir Moonbow|r in the Emerald Sanctuary
     .turnin 5385 >>Turn in The Remains of Trey Lightforge
     .target Jessir Moonbow
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .turnin 5165 >>Turn in Dousing the Flames of Protection
     .target Greta Mosshoof
     .isOnQuest 5165
@@ -332,31 +332,31 @@ step
     .xp 55
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .accept 91952 >>Accept The Source of the Corruption
     .target Greta Mosshoof
     *The Source of the Corruption: keep it, you turn it in when you go to Ketharas in Mount Hyjal
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .accept 5242 >>Accept A Final Blow
     .target Greta Mosshoof
     .isQuestTurnedIn 5165
 step
     .goto Felwood,51.14,81.75
-    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r
+    >>Talk to |cRXP_FRIENDLY_Kelek Skykeeper|r in the Emerald Sanctuary
     .turnin -5128,1 >>Turn in Words of the High Chief if you have it
     .target Kelek Skykeeper
     .isOnQuest 5128
 step
     .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r at Bloodvenom Post
     .turnin -4882,1 >>Turn in Guarding Secrets if you have it
     .accept 4741 >>Accept Wild Guardians
     .target Trull Failbane
 step
     .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r at Bloodvenom Post
     .accept 4883 >>Accept Guarding Secrets
     .target Trull Failbane
     *Guarding Secrets: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
@@ -381,13 +381,13 @@ step
     .mob Moontouched Owlbeast
 step
     .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .turnin 5242 >>Turn in A Final Blow
     .target Greta Mosshoof
     .isOnQuest 5242
 step
     .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r at Bloodvenom Post
     .turnin 4741 >>Turn in Wild Guardians
     .accept 4721 >>Accept Wild Guardians
     .target Trull Failbane
@@ -407,6 +407,6 @@ step
     .mob Berserk Owlbeast
 step
     .goto Felwood,34.73,52.79
-    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r
+    >>Talk to |cRXP_FRIENDLY_Trull Failbane|r at Bloodvenom Post
     .turnin 4721 >>Turn in Wild Guardians
     .target Trull Failbane

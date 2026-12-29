@@ -71,13 +71,13 @@ step
     .maxlevel 18
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 12 >>Accept The People's Militia
     .target Gryan Stoutmantle
     .maxlevel 17
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92744 >>Accept Murloc Gills
     .accept 92742 >>Accept Testing the Wells
     .target Alba Fairmoon
@@ -167,31 +167,31 @@ step
     .target Salma Saldean
 step << Human
     .goto Westfall,57.00,47.17
-    >>Talk to |cRXP_FRIENDLY_Quartermaster Lewis|r
+    >>Talk to |cRXP_FRIENDLY_Quartermaster Lewis|r in Sentinel Hill
     .turnin -6285,1 >>Turn in Return to Lewis if you have it << Human
     .accept 6181 >>Accept A Swift Message (level 10) << Human
     .target Quartermaster Lewis
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -12,1 >>Turn in The People's Militia
     .target Gryan Stoutmantle
 step << Skyborne
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin -98021,1 >>Turn in Journey to Sentinel Hill if you have it << Skyborne
     .target Gryan Stoutmantle
     .isOnQuest 98021
 step << Human
     .goto Westfall,56.55,52.64
-    >>Talk to |cRXP_FRIENDLY_Thor|r
+    >>Talk to |cRXP_FRIENDLY_Thor|r in Sentinel Hill
     .turnin 6181 >>Turn in A Swift Message << Human
     .accept 6281 >>Accept Continue to Stormwind (level 10) << Human
     .target Thor
     *Continue to Stormwind: keep it, you turn it in when you go to Osric Strang in Stormwind City
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin -92742,1 >>Turn in Testing the Wells
     .turnin -92744,1 >>Turn in Murloc Gills
     .target Alba Fairmoon

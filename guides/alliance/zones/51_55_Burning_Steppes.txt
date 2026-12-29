@@ -90,7 +90,7 @@ step
     .isOnQuest 4242,4322
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .accept 4283 >>Accept FIFTY! YEP!
     .accept 4286 >>Accept The Good Stuff
     .target Oralius
@@ -110,7 +110,7 @@ step
     .mob Black Drake
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .accept 4808 >>Accept Felnok Steelspring
     .target Tinkee Steamboil
     *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
@@ -119,13 +119,13 @@ step
     .isQuestTurnedIn 4726
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin -4810,1 >>Turn in Return to Tinkee if you have it
     .target Tinkee Steamboil
     .isOnQuest 4810
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .accept 4123 >>Accept The Heart of the Mountain
     .target Maxwort Uberglint
     *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
@@ -160,7 +160,7 @@ step
     .mob Black Wyrmkin
 step
     .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
     .turnin 4283 >>Turn in FIFTY! YEP!
     .turnin 4286 >>Turn in The Good Stuff
     .target Oralius

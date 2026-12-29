@@ -37,7 +37,7 @@ step
     .accept 6564 >>Accept Allegiance to the Old Gods
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .turnin 6564 >>Turn in Allegiance to the Old Gods
     .accept 6563 >>Accept The Essence of Aku'Mai
     .accept 6921 >>Accept Amongst the Ruins (level 21)
@@ -96,7 +96,7 @@ step << Warlock
     .mob Twilight Acolyte
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .turnin 6563 >>Turn in The Essence of Aku'Mai
     .turnin 6565 >>Turn in Allegiance to the Old Gods
     .turnin 6921 >>Turn in Amongst the Ruins

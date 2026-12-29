@@ -12,20 +12,20 @@ step
     .xp 54
 step
     .goto Feralas,76.91,37.35
-    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r at the Lariss Pavilion
     .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
     *Pusillin and the Elder Azj'Tordin: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Feralas,76.18,43.83
-    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r at Camp Mojache
     .turnin -7492,1 >>Turn in Camp Mojache if you have it
     .accept 7489 >>Accept Lethtendris's Web
     .target Talo Thornhoof
     *Lethtendris's Web: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Feralas,74.40,44.00
-    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r
+    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r at Camp Mojache
     .accept 7481 >>Accept Elven Legends
     .target Sage Korolusk
     *Elven Legends: done inside Dire Maul. Pick it up now, finish it with a group

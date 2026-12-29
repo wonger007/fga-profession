@@ -36,7 +36,7 @@ step
     .maxlevel 58
 step
     .goto Desolace,23.22,70.33
-    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
+    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r in Shadowprey Village
     .accept 7029 >>Accept Vyletongue Corruption
     .target Vark Battlescar
     *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group

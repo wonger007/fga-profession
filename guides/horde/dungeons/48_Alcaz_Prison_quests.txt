@@ -8,7 +8,7 @@
 
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .accept 95284 >>Accept The Elite of the Elite
     .target Nazeer Bloodpike
 step

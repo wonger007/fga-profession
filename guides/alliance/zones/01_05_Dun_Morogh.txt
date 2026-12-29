@@ -123,7 +123,7 @@ step
     .maxlevel 10
 step
     .goto Dun Morogh,28.55,67.64
-    >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
+    >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r in Anvilmar
     .accept 3361 >>Accept A Refugee's Quandary (level 3)
     .target Felix Whindlebolt
     .maxlevel 7
@@ -181,17 +181,17 @@ step
     .isQuestTurnedIn 282
 step
     .goto Dun Morogh,28.55,67.64
-    >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r
+    >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r in Anvilmar
     .turnin -3361,1 >>Turn in A Refugee's Quandary
     .target Felix Whindlebolt
 step
     .goto Dun Morogh,30.19,45.53
-    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r in Brewnall Village
     .accept 310 >>Accept Bitter Rivals
     .target Marleth Barleybrew
 step
     .goto Dun Morogh,49.43,48.41
-    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
     .accept 317 >>Accept Stocking Jetsteam
     .target Pilot Bellowfiz
     .maxlevel 11
@@ -204,12 +204,12 @@ step
     .maxlevel 11
 step
     .goto Dun Morogh,46.02,51.68
-    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r
+    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r in Kharanos
     .accept 400 >>Accept Tools for Steelgrill
     .target Tharek Blackstone
 step
     .goto Dun Morogh,47.22,52.19
-    >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r
+    >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r in Kharanos, in or next to the inn
     .turnin 2160 >>Turn in Supplies to Tannok
     .target Tannok Frosthammer
 step
@@ -218,7 +218,7 @@ step
     .turnin 310 >>Turn in Bitter Rivals
 step
     .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .turnin -420 >>Turn in Senir's Observations
     .target Senir Whitebeard
 step
@@ -231,12 +231,12 @@ step
     .maxlevel 11
 step
     .goto Dun Morogh,50.44,49.09
-    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r
+    >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r in Kharanos
     .turnin 400 >>Turn in Tools for Steelgrill
     .target Beldin Steelgrill
 step
     .goto Dun Morogh,49.43,48.41
-    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
     .turnin -317,1 >>Turn in Stocking Jetsteam
     .target Pilot Bellowfiz
 step
@@ -245,19 +245,19 @@ step
     .xp 4
 step
     .goto Dun Morogh,49.43,48.41
-    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
     .accept 318 >>Accept Evershine
     .target Pilot Bellowfiz
     .isQuestTurnedIn 317
 step
     .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
     .accept 313 >>Accept The Grizzled Den
     .target Pilot Stonegear
     .maxlevel 12
 step
     .goto Dun Morogh,50.08,49.42
-    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r
+    >>Talk to |cRXP_FRIENDLY_Loslor Rudge|r in Kharanos
     .accept 5541 >>Accept Ammo for Rumbleshot (level 5)
     .target Loslor Rudge
     .maxlevel 11
@@ -267,17 +267,17 @@ step
     .accept 311 >>Accept Return to Marleth
 step
     .goto Dun Morogh,47.34,52.19
-    >>Talk to |cRXP_FRIENDLY_Maxan Anvol|r
+    >>Talk to |cRXP_FRIENDLY_Maxan Anvol|r in Kharanos, in the inn
     .accept 99158 >>Accept Dawn in the Mountains (level 5)
     .target Maxan Anvol
 step
     .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .accept 98322 >>Accept Secure the Mountain
     .target Senir Whitebeard
 step
     .goto Dun Morogh,45.34,51.94
-    >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r
+    >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r in Kharanos
     .accept 98321 >>Accept Flintfire's Shipment
     .target Tognus Flintfire
     .maxlevel 12
@@ -310,13 +310,13 @@ step
     .target Nori Pridedrift
 step
     .goto Dun Morogh,28.67,67.52
-    >>Talk to |cRXP_FRIENDLY_Grund Drokda|r
+    >>Talk to |cRXP_FRIENDLY_Grund Drokda|r in Anvilmar
     .accept 97277 >>Accept Grund and Gozwin
     .target Grund Drokda
     .maxlevel 11
 step
     .goto Dun Morogh,28.77,66.37
-    >>Talk to |cRXP_FRIENDLY_Durnan Furcutter|r
+    >>Talk to |cRXP_FRIENDLY_Durnan Furcutter|r in Anvilmar
     .turnin 3364 >>Turn in Scalding Mornbrew Delivery
     .accept 3365 >>Accept Bring Back the Mug
     .target Durnan Furcutter
@@ -336,24 +336,24 @@ step
     .target Nori Pridedrift
 step
     .goto Dun Morogh,28.67,67.52
-    >>Talk to |cRXP_FRIENDLY_Grund Drokda|r
+    >>Talk to |cRXP_FRIENDLY_Grund Drokda|r in Anvilmar
     .turnin -97277,1 >>Turn in Grund and Gozwin
     .target Grund Drokda
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .turnin -318 >>Turn in Evershine
     .target Rejold Barleybrew
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .accept 319 >>Accept A Favor for Evershine
     .target Rejold Barleybrew
     .isQuestTurnedIn 318
     .maxlevel 13
 step
     .goto Dun Morogh,30.19,45.53
-    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r in Brewnall Village
     .turnin 311 >>Turn in Return to Marleth
     .target Marleth Barleybrew
 step
@@ -371,12 +371,12 @@ step
     .maxlevel 12
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .turnin 99158 >>Turn in Dawn in the Mountains
     .target Father Gavin
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .accept 99159 >>Accept Finding Warmth (level 5)
     .target Father Gavin
     .maxlevel 13
@@ -388,12 +388,12 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .turnin -99159,1 >>Turn in Finding Warmth
     .target Father Gavin
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .accept 99160 >>Accept Rime's Wrath (level 5)
     .accept 99162 >>Accept Treacherous Cold (level 5)
     .target Father Gavin
@@ -427,7 +427,7 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,45.34,51.94
-    >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r
+    >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r in Kharanos
     .turnin -98321,1 >>Turn in Flintfire's Shipment
     .target Tognus Flintfire
 step
@@ -452,12 +452,12 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .turnin -319,1 >>Turn in A Favor for Evershine
     .target Rejold Barleybrew
 step
     .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .accept 320 >>Accept Return to Bellowfiz
     .target Rejold Barleybrew
     .isQuestTurnedIn 319
@@ -474,17 +474,17 @@ step
     .isQuestTurnedIn 98319
 step
     .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .turnin -98323 >>Turn in Secure the Mountain
     .target Senir Whitebeard
 step
     .goto Dun Morogh,49.43,48.41
-    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
     .turnin -320 >>Turn in Return to Bellowfiz
     .target Pilot Bellowfiz
 step
     .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
     .turnin -313,1 >>Turn in The Grizzled Den
     .target Pilot Stonegear
 step
@@ -502,12 +502,12 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .turnin -99160,1 >>Turn in Rime's Wrath
     .target Father Gavin
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .accept 99161 >>Accept Rime's Wrath (level 5)
     .target Father Gavin
     .isQuestTurnedIn 99160
@@ -521,7 +521,7 @@ step
     .maxlevel 13
 step
     .goto Dun Morogh,57.73,44.88
-    >>Talk to |cRXP_FRIENDLY_Father Gavin|r
+    >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .turnin -99161,1 >>Turn in Rime's Wrath
     .turnin -99162,1 >>Turn in Treacherous Cold
     .target Father Gavin

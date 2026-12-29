@@ -45,7 +45,7 @@ step
     .isOnQuest 3764
 step
     .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
+    >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
     .turnin -3914,1 >>Turn in Linken's Sword if you have it
     .turnin 3845 >>Turn in It's a Secret to Everybody
     .accept 3908 >>Accept It's a Secret to Everybody
@@ -53,54 +53,54 @@ step
     *It's a Secret to Everybody: keep it, you turn it in when you go to Donova Snowden in Winterspring
 step
     .goto Un'Goro Crater,44.66,8.10
-    >>Talk to |cRXP_FRIENDLY_Linken|r
+    >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
     .accept 3941 >>Accept A Gnome's Assistance
     .target Linken
     *Only if you have done Linken's Sword (3914, starts in Tanaris)
     .isQuestTurnedIn 3914
 step
     .goto Un'Goro Crater,43.89,7.24
-    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r at Marshal's Refuge
     .accept 3883 >>Accept Alien Ecology (level 48)
     .target Hol'anyee Marshal
 step
     .goto Un'Goro Crater,43.95,7.14
-    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r
+    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r at Marshal's Refuge
     .accept 3881 >>Accept Expedition Salvation (level 48)
     .target Williden Marshal
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .turnin 3941 >>Turn in A Gnome's Assistance
     .target J.D. Collie
     .isOnQuest 3941
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .accept 4284 >>Accept Crystals of Power
     .target J.D. Collie
 step
     .goto Un'Goro Crater,43.50,7.42
-    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
+    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r at Marshal's Refuge
     .accept 3882 >>Accept Roll the Bones (level 49)
     .target Spark Nilminer
 step
     .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r
+    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
     .turnin -4143,1 >>Turn in Haze of Evil if you have it
     .accept 4141 >>Accept Muigin and Larion
     .target Muigin
     *Muigin and Larion: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r
+    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
     .accept 4144 >>Accept Bloodpetal Sprouts
     .target Muigin
     *Only if you have done Haze of Evil (4143, starts in Feralas)
     .isQuestTurnedIn 4143
 step
     .goto Un'Goro Crater,44.23,11.59
-    >>Talk to |cRXP_FRIENDLY_Shizzle|r
+    >>Talk to |cRXP_FRIENDLY_Shizzle|r at Marshal's Refuge
     .accept 4503 >>Accept Shizzle's Flyer (level 49)
     .target Shizzle
 step
@@ -171,7 +171,7 @@ step
     .complete 3881,2
 step
     .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r
+    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
     .turnin 4141 >>Turn in Muigin and Larion
     .accept 4142 >>Accept A Visit to Gregan
     .target Muigin
@@ -179,18 +179,18 @@ step
     *A Visit to Gregan: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r
+    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
     .turnin 4144 >>Turn in Bloodpetal Sprouts
     .target Muigin
     .isOnQuest 4144
 step
     .goto Un'Goro Crater,43.50,7.42
-    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r
+    >>Talk to |cRXP_FRIENDLY_Spark Nilminer|r at Marshal's Refuge
     .turnin 3882 >>Turn in Roll the Bones
     .target Spark Nilminer
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .turnin 4284 >>Turn in Crystals of Power
     .accept 4285 >>Accept The Northern Pylon
     .accept 4287 >>Accept The Eastern Pylon
@@ -254,23 +254,23 @@ step
     .target Karna Remtravel
 step
     .goto Un'Goro Crater,44.23,11.59
-    >>Talk to |cRXP_FRIENDLY_Shizzle|r
+    >>Talk to |cRXP_FRIENDLY_Shizzle|r at Marshal's Refuge
     .turnin 4503 >>Turn in Shizzle's Flyer
     .target Shizzle
 step
     .goto Un'Goro Crater,43.89,7.24
-    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r
+    >>Talk to |cRXP_FRIENDLY_Hol'anyee Marshal|r at Marshal's Refuge
     .turnin 3883 >>Turn in Alien Ecology
     .target Hol'anyee Marshal
 step
     .goto Un'Goro Crater,43.95,7.14
-    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r
+    >>Talk to |cRXP_FRIENDLY_Williden Marshal|r at Marshal's Refuge
     .turnin 3881 >>Turn in Expedition Salvation
     .turnin 3884 >>Turn in Williden's Journal
     .target Williden Marshal
 step
     .goto Un'Goro Crater,41.92,2.70
-    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r
+    >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
     .turnin 4285 >>Turn in The Northern Pylon
     .turnin 4288 >>Turn in The Western Pylon
     .turnin 4287 >>Turn in The Eastern Pylon

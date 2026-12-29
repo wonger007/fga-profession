@@ -12,7 +12,7 @@ step
     .xp 56
 step
     .goto 2482,54.31,63.95
-    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r
+    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r at the Shrine of Aviana
     .accept 91883 >>Accept Spear of the Skylord
     .target Skylord Omnuron
 step
@@ -41,7 +41,7 @@ step
     .target Rhylin Stonethorn
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .turnin -92020,1 >>Turn in Hol'anyee's Big Book of Big Lizards if you have it
     .accept 93407 >>Accept A Thorn in the Paw (level 57)
     .target Tiala Whitemane
@@ -108,7 +108,7 @@ step
     .target Marn Euhorn
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .turnin 93407 >>Turn in A Thorn in the Paw
     .accept 93127 >>Accept Summit Sentries
     .turnin 93127 >>Turn in Summit Sentries
@@ -152,7 +152,7 @@ step
     .isOnQuest 93444
 step
     .goto 2482,63.32,25.82
-    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r
+    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
     .turnin -91877,1 >>Turn in Demon Hunter's Hunter if you have it
     .accept 97009 >>Accept Maerion's Misery
     .target Maerion Thaelemaches
@@ -163,7 +163,7 @@ step
     .mob Defiling Hound
 step
     .goto 2482,63.32,25.82
-    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r
+    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
     .turnin 97009 >>Turn in Maerion's Misery
     .accept 97010 >>Accept Blind Vengeance
     .target Maerion Thaelemaches
@@ -199,7 +199,7 @@ step
     .isOnQuest 96676
 step
     .goto 2482,41.15,45.16
-    >>Talk to |cRXP_FRIENDLY_Jereman|r
+    >>Talk to |cRXP_FRIENDLY_Jereman|r in the Cradle of Tranquility
     .accept 96964 >>Accept A Clever Creature
     .target Jereman
     *Only if you have done Heading Up the Mountain (96931, in the 54-55 guide)
@@ -306,7 +306,7 @@ step
     .mob Zarrat Wormwing
 step
     .goto 2482,54.31,63.95
-    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r
+    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r at the Shrine of Aviana
     .turnin 91883 >>Turn in Spear of the Skylord
     .target Skylord Omnuron
 step
@@ -430,13 +430,13 @@ step
     .isQuestTurnedIn 92500
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .turnin 90647 >>Turn in The Staff of the Mountain
     .target Tiala Whitemane
     .isOnQuest 90647
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .accept 92169 >>Accept Paying Back the Pact
     .target Tiala Whitemane
     .isQuestTurnedIn 90647
@@ -448,13 +448,13 @@ step
     .isOnQuest 92169
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .turnin 92169 >>Turn in Paying Back the Pact
     .target Tiala Whitemane
     .isOnQuest 92169
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .accept 92833 >>Accept Ve'han's Fall
     .target Tiala Whitemane
     .isQuestTurnedIn 92169
@@ -486,25 +486,25 @@ step
     .isOnQuest 96301
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .turnin 93521 >>Turn in Challenger of the Gods
     .target Tiala Whitemane
     .isOnQuest 93521
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .turnin 92833 >>Turn in Ve'han's Fall
     .target Tiala Whitemane
     .isOnQuest 92833
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .accept 93848 >>Accept Work Well Done
     .target Tiala Whitemane
     .isQuestTurnedIn 92833
 step
     .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .accept 99670 >>Accept Return to Jereman
     .target Tiala Whitemane
     .isQuestTurnedIn 92833
@@ -527,7 +527,7 @@ step
     .isOnQuest 96991
 step
     .goto 2482,63.32,25.82
-    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r
+    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
     .turnin 97010 >>Turn in Blind Vengeance
     .target Maerion Thaelemaches
 step
@@ -577,7 +577,7 @@ step
     .isOnQuest 96561
 step
     .goto 2482,41.15,45.16
-    >>Talk to |cRXP_FRIENDLY_Jereman|r
+    >>Talk to |cRXP_FRIENDLY_Jereman|r in the Cradle of Tranquility
     .turnin 99670 >>Turn in Return to Jereman
     .target Jereman
     .isOnQuest 99670

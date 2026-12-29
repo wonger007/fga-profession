@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
 step
@@ -23,7 +23,7 @@ step
     .target Screecher Spirit
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3520 >>Turn in Screecher Spirits
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
@@ -42,7 +42,7 @@ step
     .mob Hydromancer Velratha
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3527 >>Turn in The Prophecy of Mosh'aru
     .accept 4787 >>Accept The Ancient Egg
     .target Yeh'kinya
@@ -52,7 +52,7 @@ step
     .complete 4787,1
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 4787 >>Turn in The Ancient Egg
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
@@ -70,7 +70,7 @@ step
     .target Helendis Riverhorn
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
 step
@@ -106,7 +106,7 @@ step
     .target Helendis Riverhorn
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin 4183 >>Turn in The True Masters
     .accept 4184 >>Accept The True Masters
     .target Magistrate Solomon
@@ -117,7 +117,7 @@ step
     .target Count Remington Ridgewell
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin 4184 >>Turn in The True Masters
     .accept 4185 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
@@ -128,13 +128,13 @@ step
     .target Lady Katrana Prestor
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin 4185 >>Turn in The True Masters
     .accept 4186 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
 step
     .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin 4186 >>Turn in The True Masters
     .accept 4223 >>Accept The True Masters
     .target Magistrate Solomon
@@ -152,13 +152,13 @@ step
     .target Marshal Maxwell
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4726 >>Turn in Broodling Essence
     .accept 4808 >>Accept Felnok Steelspring
     .target Tinkee Steamboil
 step
     .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r at Flame Crest
     .accept 4866 >>Accept Mother's Milk (level 55)
     .target Ragged John
 step
@@ -267,13 +267,13 @@ step
     .complete 6403,1
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin 6403 >>Turn in The Great Masquerade
     .accept 6501 >>Accept The Dragon's Eye
     .target Highlord Bolvar Fordragon
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .turnin 4808 >>Turn in Felnok Steelspring
     .accept 4809 >>Accept Chillwind Horns
     .target Felnok Steelspring
@@ -284,7 +284,7 @@ step
     .mob Chillwind Chimaera
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
@@ -296,12 +296,12 @@ step
     .target Haleh
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3528 >>Turn in The God Hakkar
     .target Yeh'kinya
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .accept 5065 >>Accept The Lost Tablets of Mosh'aru
     .target Prospector Ironboot
 step
@@ -312,7 +312,7 @@ step
     .complete 5065,2
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .turnin 5065 >>Turn in The Lost Tablets of Mosh'aru
     .accept 4788 >>Accept The Final Tablets
     .target Prospector Ironboot
@@ -325,7 +325,7 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .target Loren Ravenlock
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4810 >>Turn in Return to Tinkee
     .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
@@ -582,12 +582,12 @@ step
     .target Ragged John
 step
     .goto Burning Steppes,65.01,23.76
-    >>Talk to |cRXP_FRIENDLY_Ragged John|r
+    >>Talk to |cRXP_FRIENDLY_Ragged John|r at Flame Crest
     .turnin 4866 >>Turn in Mother's Milk
     .target Ragged John
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4734 >>Turn in Egg Freezing
     .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
@@ -612,7 +612,7 @@ step
     .target Helendis Riverhorn
 step
     .goto Winterspring,60.99,38.78
-    >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r
+    >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r in Everlook, in or next to the inn
     .turnin 5047 >>Turn in Pip Quickwit, At Your Service!
     .target Malyfous Darkhammer
 step
@@ -630,7 +630,7 @@ step
     .complete 4743,1
 step
     .goto Tanaris,66.89,24.03
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .turnin 4788 >>Turn in The Final Tablets
     .target Prospector Ironboot
 step
@@ -753,7 +753,7 @@ step
     .target Kibler
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4735 >>Turn in Egg Collection
     .target Tinkee Steamboil
 step

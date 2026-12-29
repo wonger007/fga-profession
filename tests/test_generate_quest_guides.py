@@ -17,6 +17,7 @@ import generate_quest_guides as gen  # noqa: E402
 import questiedb  # noqa: E402
 import dungeon_items  # noqa: E402
 import kill_order  # noqa: E402
+import quest_givers  # noqa: E402
 import quest_places  # noqa: E402
 import travel  # noqa: E402
 import validate_guides as val  # noqa: E402
@@ -1022,6 +1023,55 @@ class Places(unittest.TestCase):
     def test_the_name_leaves_out_what_links_it(self):
         self.assertEqual("jangolode mine", quest_places.name("in the Jangolode Mine"))
         self.assertEqual("sorrow hill", quest_places.name("in Sorrow Hill, near the crypt"))
+
+
+class Givers(unittest.TestCase):
+    """Who gives or takes a quest is placed in a town, and in the building or on the floor that is known."""
+
+    @staticmethod
+    def stands(name, zone, x, y, innkeepers=()):
+        return quest_givers.stands(name, zone, x, y, lambda px, py: (0, px * 30, py * 30), innkeepers)
+
+    @staticmethod
+    def guides():
+        return "".join(path.read_text(encoding="utf-8") for path in gen.GUIDES_DIR.glob("*/*/*.txt"))
+
+    def test_the_guides_name_the_town_the_inn_a_tower_and_a_cellar(self):
+        guides = self.guides()
+        for who, where in (
+            ("Alba Fairmoon", "in Sentinel Hill, in the inn"),
+            ("Theocritus", "in the Tower of Azora, on the top floor"),
+            ("Captured Mountaineer", "in Brill, in the cellar of the tavern"),
+            ("Marshal Dughan", "in Goldshire"),
+            ("Captain Garran Vimes", "in Theramore"),
+        ):
+            self.assertIn(f">>Talk to |cRXP_FRIENDLY_{who}|r {where}\n", guides)
+
+    def test_everyone_in_the_list_is_shown_in_their_building(self):
+        guides = self.guides()
+        for name, (_, inside) in quest_givers.INSIDE.items():
+            if f">>Talk to |cRXP_FRIENDLY_{name}|r" in guides:
+                self.assertRegex(guides, rf">>Talk to \|cRXP_FRIENDLY_{re.escape(name)}\|r .*{re.escape(inside)}\n")
+
+    def test_someone_away_from_a_town_gets_none(self):
+        self.assertEqual("in Sentinel Hill", self.stands("Someone", "Westfall", 56.4, 47.5))
+        self.assertEqual("", self.stands("Someone", "Westfall", 40, 20))
+        self.assertEqual("", self.stands("Someone", "Durotar", 1, 1))
+
+    def test_a_building_only_counts_where_it_is(self):
+        self.assertEqual("in Sentinel Hill, in the inn", self.stands("Alba Fairmoon", "Westfall", 56.4, 47.5))
+        self.assertEqual("", self.stands("Alba Fairmoon", "Westfall", 38.68, 83.7))  # at the Deadmines later on
+
+    def test_the_inn_is_named_by_the_distance_to_the_innkeeper(self):
+        inn = [(0, 90, 90)]
+        for x, said in ((3, "in the inn"), (3.7, "in or next to the inn"), (4.5, "")):
+            self.assertEqual(said, self.stands("Someone", "Durotar", x, 3, inn))
+        self.assertEqual("", self.stands("Innkeeper Grosk", "Durotar", 3, 3, inn))
+
+    def test_a_building_named_after_a_city_does_not_stand_in_for_the_zone(self):
+        step = "step\n    .goto Stormwind City,80.21,38.35\n    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep\n"
+        self.assertFalse(travel.names_zone(step, "Stormwind City"))
+        self.assertTrue(travel.names_zone(step + "    >>Fly to Stormwind City\n", "Stormwind City"))
 
 
 class Amounts(unittest.TestCase):

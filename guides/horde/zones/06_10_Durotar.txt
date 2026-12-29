@@ -13,25 +13,25 @@ step
     .xp 6
 step
     .goto Durotar,55.28,75.49
-    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r
+    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r in Sen'jin Village
     .accept 97223 >>Accept Bloodtalon Matriarch
     .target Xar'Ti
     .maxlevel 14
 step
     .goto Durotar,55.94,74.39
-    >>Talk to |cRXP_FRIENDLY_Master Vornal|r
+    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
     .accept 97225 >>Accept Forgotten Loa Idols
     .target Master Vornal
     .maxlevel 14
 step
     .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .accept 808 >>Accept Minshina's Skull
     .target Master Gadrin
     .maxlevel 14
 step
     .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .accept 826 >>Accept Zalazane
     .target Master Gadrin
     .maxlevel 15
@@ -68,7 +68,7 @@ step
     .maxlevel 15
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .accept 99048 >>Accept A Missing Hand (level 8)
     .target Orgnil Soulscar
 step
@@ -98,25 +98,25 @@ step
     .maxlevel 14
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .turnin -99049,1 >>Turn in Threat from Below
     .target Orgnil Soulscar
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .accept 99051 >>Accept Threat from Below (level 8)
     .target Orgnil Soulscar
     .isQuestTurnedIn 99049
     .maxlevel 16
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .accept 837 >>Accept Encroachment
     .target Gar'Thok
     .maxlevel 15
 step
     .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
     .accept 815 >>Accept Break a Few Eggs
     .target Cook Torka
     .maxlevel 13
@@ -130,12 +130,12 @@ step
     .maxlevel 16
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .turnin -99051,1 >>Turn in Threat from Below
     .target Orgnil Soulscar
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .accept 99052 >>Accept Threat from Below (level 8)
     .target Orgnil Soulscar
     .isQuestTurnedIn 99051
@@ -159,14 +159,14 @@ step
     .maxlevel 14
 step
     .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .turnin -97225,1 >>Turn in Forgotten Loa Idols
     .turnin -808,1 >>Turn in Minshina's Skull
     .turnin -826,1 >>Turn in Zalazane
     .target Master Gadrin
 step
     .goto Durotar,55.28,75.49
-    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r
+    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r in Sen'jin Village
     .turnin -97223,1 >>Turn in Bloodtalon Matriarch
     .target Xar'Ti
 step
@@ -292,17 +292,17 @@ step
     .target Rezlak
 step
     .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
     .turnin -815,1 >>Turn in Break a Few Eggs
     .target Cook Torka
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
     .turnin -837,1 >>Turn in Encroachment
     .target Gar'Thok
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .turnin -99052,1 >>Turn in Threat from Below
     .target Orgnil Soulscar
 step
@@ -311,7 +311,7 @@ step
     .xp 9
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .accept 806 >>Accept Dark Storms
     .target Orgnil Soulscar
     *Only if you have done Report to Orgnil (823, in the 1-5 guide)
@@ -319,7 +319,7 @@ step
     .maxlevel 17
 step
     .goto Durotar,50.84,43.59
-    >>Talk to |cRXP_FRIENDLY_Takrin Pathseeker|r
+    >>Talk to |cRXP_FRIENDLY_Takrin Pathseeker|r in Razor Hill
     .accept 840 >>Accept Conscript of the Horde (level 10)
     .target Takrin Pathseeker
     *Conscript of the Horde: keep it, you turn it in when you go to Kargal Battlescar in The Barrens
@@ -340,13 +340,13 @@ step
     .maxlevel 17
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .turnin -806,1 >>Turn in Dark Storms
     .target Orgnil Soulscar
     .isOnQuest 806
 step
     .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
     .accept 828 >>Accept Margoz
     .target Orgnil Soulscar
     .isQuestTurnedIn 806

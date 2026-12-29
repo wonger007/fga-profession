@@ -17,13 +17,13 @@ step
     .accept 225 >>Accept The Weathered Grave
 step
     .goto Duskwood,72.62,47.62
-    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
+    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r in Darkshire
     .turnin 225 >>Turn in The Weathered Grave
     .accept 227 >>Accept Morgan Ladimore
     .target Sirra Von'Indi
 step
     .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
     .accept 98 >>Accept The Legend of Stalvan
     .target Commander Althea Ebonlocke
     *Only if you have done The Legend of Stalvan (97, in the 21-25 guide)
@@ -31,12 +31,12 @@ step
     .maxlevel 43
 step
     .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
     .turnin 227 >>Turn in Morgan Ladimore
     .target Commander Althea Ebonlocke
 step
     .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
     .accept 228 >>Accept Mor'Ladim
     .target Commander Althea Ebonlocke
     .maxlevel 43
@@ -56,29 +56,29 @@ step
     .maxlevel 43
 step
     .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
     .turnin -228,1 >>Turn in Mor'Ladim
     .target Commander Althea Ebonlocke
 step
     .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
     .accept 229 >>Accept The Daughter Who Lived
     .target Commander Althea Ebonlocke
     .isQuestTurnedIn 228
 step
     .goto Duskwood,74.02,47.82
-    >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r
+    >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r in Darkshire
     .turnin -229 >>Turn in The Daughter Who Lived
     .target Watcher Ladimore
 step
     .goto Duskwood,74.02,47.82
-    >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r
+    >>Talk to |cRXP_FRIENDLY_Watcher Ladimore|r in Darkshire
     .accept 231 >>Accept A Daughter's Love
     .target Watcher Ladimore
     .isQuestTurnedIn 229
 step
     .goto Duskwood,75.79,45.32
-    >>Talk to |cRXP_FRIENDLY_Madame Eva|r
+    >>Talk to |cRXP_FRIENDLY_Madame Eva|r in Darkshire
     .turnin -98,1 >>Turn in The Legend of Stalvan
     .target Madame Eva
     .isOnQuest 98

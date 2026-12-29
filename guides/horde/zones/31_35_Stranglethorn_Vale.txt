@@ -46,7 +46,7 @@ step
     .maxlevel 43
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 596 >>Accept Bloody Bone Necklaces
     .accept 629 >>Accept The Vile Reef
     .target Kin'weelay
@@ -54,19 +54,19 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin -1240,1 >>Turn in The Troll Witchdoctor if you have it
     .target Kin'weelay
     .isOnQuest 1240
 step
     .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
     .accept 581 >>Accept Hunt for Yenniku
     .target Nimboya
     .maxlevel 42
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 568 >>Accept The Defense of Grom'gol (level 33)
     .target Commander Aggro'gosh
     .maxlevel 45
@@ -195,85 +195,85 @@ step
     .maxlevel 45
 step
     .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
     .turnin -581,1 >>Turn in Hunt for Yenniku
     .accept 638 >>Accept Trollbane (level 32)
     .target Nimboya
     *Trollbane: keep it, you turn it in when you go to Zengu in Arathi Highlands
 step
     .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
     .accept 582 >>Accept Headhunting
     .target Nimboya
     .isQuestTurnedIn 581
     .maxlevel 46
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .turnin -568,1 >>Turn in The Defense of Grom'gol
     .target Commander Aggro'gosh
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 569 >>Accept The Defense of Grom'gol (level 33)
     .target Commander Aggro'gosh
     .isQuestTurnedIn 568
     .maxlevel 46
 step
     .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
     .turnin -97331,1 >>Turn in Zimmix's Great Escape
     .turnin -97328,1 >>Turn in Anything of Value
     .turnin -1180,1 >>Turn in Goblin Sponsorship if you have it
     .target Wharfmaster Lozgil
 step
     .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
     .accept 1181 >>Accept Goblin Sponsorship
     .target Wharfmaster Lozgil
     *Only if you have done Goblin Sponsorship (1180, starts in The Barrens)
     .isQuestTurnedIn 1180
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin 1181 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
     .isOnQuest 1181
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 1182 >>Accept Goblin Sponsorship
     .target Baron Revilgaz
     .isQuestTurnedIn 1181
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .accept 189 >>Accept Bloodscalp Ears
     .target Kebok
     .maxlevel 43
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .accept 213 >>Accept Hostile Takeover
     .target Kebok
     .maxlevel 45
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .accept 605 >>Accept Singing Blue Shards
     .target Crank Fizzlebub
     .maxlevel 43
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .turnin -2904,1 >>Turn in A Fine Mess if you have it
     .turnin -2842,1 >>Turn in Chief Engineer Scooty if you have it
     .target Scooty
     .isOnQuest 2904,2842
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .accept 2843 >>Accept Gnomer-gooooone!
     .target Scooty
     *Gnomer-gooooone!: a quest of Gnomeregan, done there or close by
@@ -287,13 +287,13 @@ step
     .isOnQuest 2843
 step
     .goto Stranglethorn Vale,27.60,77.48
-    >>Talk to |cRXP_FRIENDLY_Scooty|r
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
     .turnin 2843 >>Turn in Gnomer-gooooone!
     .target Scooty
     .isOnQuest 2843
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .accept 577 >>Accept Some Assembly Required
     .target Drizzlik
     *Only if you have done Supply and Demand (575, in the 28-30 guide)
@@ -383,49 +383,49 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
     .turnin -582,1 >>Turn in Headhunting
     .target Nimboya
 step
     .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin -596,1 >>Turn in Bloody Bone Necklaces
     .turnin -629,1 >>Turn in The Vile Reef
     .target Kin'weelay
 step
     .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .turnin -569,1 >>Turn in The Defense of Grom'gol
     .target Commander Aggro'gosh
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin -1182,1 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
     .isOnQuest 1182
 step
     .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 1183 >>Accept Goblin Sponsorship
     .target Baron Revilgaz
     *Goblin Sponsorship: keep it, you turn it in when you go to Pozzik in Thousand Needles
     .isQuestTurnedIn 1182
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
     .turnin -189,1 >>Turn in Bloodscalp Ears
     .turnin -213,1 >>Turn in Hostile Takeover
     .target Kebok
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .turnin -1115,1 >>Turn in The Rumormonger if you have it
     .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
     .target Krazek
     .isOnQuest 1115,1116
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
     .accept 1117 >>Accept Rumors for Kravel
     .target Krazek
     *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
@@ -433,12 +433,12 @@ step
     .isQuestTurnedIn 1116
 step
     .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
     .turnin -605,1 >>Turn in Singing Blue Shards
     .target Crank Fizzlebub
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .turnin -577,1 >>Turn in Some Assembly Required
     .target Drizzlik
     .isOnQuest 577
@@ -448,7 +448,7 @@ step
     .xp 35
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .accept 628 >>Accept Excelsior
     .target Drizzlik
     .isQuestTurnedIn 577
@@ -494,13 +494,13 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,32.77,28.45
-    >>Talk to |cRXP_FRIENDLY_Gemmil|r
+    >>Talk to |cRXP_FRIENDLY_Gemmil|r at Grom'gol Base Camp
     .accept 97453 >>Accept Weed Whacked
     .target Gemmil
     .maxlevel 47
 step
     .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
     .accept 570 >>Accept Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
     .maxlevel 47
@@ -534,12 +534,12 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,32.70,29.23
-    >>Talk to |cRXP_FRIENDLY_Nerrist|r
+    >>Talk to |cRXP_FRIENDLY_Nerrist|r at Grom'gol Base Camp
     .turnin -97453,1 >>Turn in Weed Whacked
     .target Nerrist
 step
     .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
     .turnin -570,1 >>Turn in Mok'thardin's Enchantment
     .target Far Seer Mok'thardin
 step
@@ -557,12 +557,12 @@ step
     .isOnQuest 192
 step
     .goto Stranglethorn Vale,27.69,76.66
-    >>Talk to |cRXP_FRIENDLY_Captain Aransas|r
+    >>Talk to |cRXP_FRIENDLY_Captain Aransas|r in Booty Bay
     .turnin -97048 >>Turn in Returning to Port
     .target Captain Aransas
 step
     .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
     .turnin -628,1 >>Turn in Excelsior
     .target Drizzlik
     .isOnQuest 628

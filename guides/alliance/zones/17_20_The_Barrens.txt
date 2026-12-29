@@ -13,13 +13,13 @@ step
     .xp 17
 step
     .goto The Barrens,61.88,39.44
-    >>Talk to |cRXP_FRIENDLY_Bainham|r
+    >>Talk to |cRXP_FRIENDLY_Bainham|r in or next to the inn
     .accept 97005 >>Accept Chol'aruk the Ravener
     .target Bainham
     .maxlevel 27
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1069 >>Accept Deepmoss Spider Eggs
     .target Mebok Mizzyrix
     .maxlevel 26
@@ -37,7 +37,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -1094,1 >>Turn in Further Instructions if you have it
     .accept 1483 >>Accept Ziz Fizziks
     .target Sputtervalve
@@ -56,7 +56,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
     .turnin -92706,1 >>Turn in WANTED: Bruuz
     .target Gazlowe
 step
@@ -105,11 +105,11 @@ step
     .maxlevel 26
 step
     .goto The Barrens,61.88,39.44
-    >>Talk to |cRXP_FRIENDLY_Bainham|r
+    >>Talk to |cRXP_FRIENDLY_Bainham|r in or next to the inn
     .turnin -97005,1 >>Turn in Chol'aruk the Ravener
     .target Bainham
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin -1069,1 >>Turn in Deepmoss Spider Eggs
     .target Mebok Mizzyrix

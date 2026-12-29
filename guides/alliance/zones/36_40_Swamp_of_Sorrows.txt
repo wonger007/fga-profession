@@ -68,7 +68,7 @@ step
     .maxlevel 48
 step
     .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
     .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
     .turnin -1392 >>Turn in Noboru the Cudgel
     .target Magtoor

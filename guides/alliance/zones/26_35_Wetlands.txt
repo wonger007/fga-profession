@@ -20,7 +20,7 @@ step
     +On my way
 step
     .goto Wetlands,10.90,59.64
-    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
     .accept 289 >>Accept The Cursed Crew
     .target First Mate Fitzsimmons
     *Only if you have done The Third Fleet (288, in the 21-25 guide)
@@ -28,7 +28,7 @@ step
     .maxlevel 36
 step
     .goto Wetlands,10.85,55.90
-    >>Talk to |cRXP_FRIENDLY_Harlo Barnaby|r
+    >>Talk to |cRXP_FRIENDLY_Harlo Barnaby|r in Menethil Harbor
     .accept 472 >>Accept Fall of Dun Modr
     .target Harlo Barnaby
 step
@@ -56,20 +56,20 @@ step
     .maxlevel 36
 step
     .goto Wetlands,7.92,55.80
-    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
+    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r in Menethil Harbor
     .accept 98208 >>Accept Bloom of the Heavens
     .target Sylessa Duskwhisper
     .maxlevel 36
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .accept 98240 >>Accept Crimson Crate Delivery
     .target James Halloran
     *Only if you have done Crocs of the Sky (98072, in the 21-25 guide)
     .isQuestTurnedIn 98072
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
     .accept 465 >>Accept Nek'rosh's Gambit
     .target Captain Stoutfist
     *Only if you have done War Banners (464, in the 21-25 guide); From the Ashes (98221, in the 21-25 guide)
@@ -78,26 +78,26 @@ step
     .maxlevel 38
 step
     .goto Wetlands,10.90,59.64
-    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
     .turnin -289,1 >>Turn in The Cursed Crew
     .target First Mate Fitzsimmons
     .isOnQuest 289
 step
     .goto Wetlands,10.90,59.64
-    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
     .accept 290 >>Accept Lifting the Curse
     .target First Mate Fitzsimmons
     .isQuestTurnedIn 289
     .maxlevel 37
 step
     .goto Wetlands,10.58,60.59
-    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
+    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r in Menethil Harbor, in the inn
     .turnin -270,1 >>Turn in The Doomed Fleet if you have it
     .target Glorin Steelbrow
     .isOnQuest 270
 step
     .goto Wetlands,10.58,60.59
-    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
+    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r in Menethil Harbor, in the inn
     .accept 321 >>Accept Lightforge Iron
     .target Glorin Steelbrow
     *Only if you have done The Doomed Fleet (270, starts in Stormwind City)
@@ -151,7 +151,7 @@ step
     .isQuestTurnedIn 95810
 step
     .goto Wetlands,38.18,50.89
-    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
     .accept 296 >>Accept Ormer's Revenge
     .target Ormer Ironbraid
     *Only if you have done Ormer's Revenge (295, in the 21-25 guide)
@@ -209,7 +209,7 @@ step
     .maxlevel 36
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 98283 >>Accept Carnage
     .target Rethiel the Greenwarden
     *Only if you have done Blisters on the Land (275, in the 21-25 guide)
@@ -217,7 +217,7 @@ step
     .maxlevel 37
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
     *Horrors in the Highland: a quest of Excavation Site: Wetlands, done there or close by
@@ -226,19 +226,19 @@ step
     .maxlevel 38
 step
     .goto Wetlands,49.67,18.23
-    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .accept 303 >>Accept The Dark Iron War
     .target Motley Garmason
     *The Dark Iron War: needed for quests in The Stockade
     .maxlevel 37
 step
     .goto Wetlands,49.80,18.26
-    >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
+    >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r at Dun Modr
     .turnin 472 >>Turn in Fall of Dun Modr
     .target Longbraid the Grim
 step
     .goto Wetlands,49.90,18.24
-    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
     .accept 631 >>Accept The Thandol Span
     .target Rhag Garmason
 step
@@ -290,18 +290,18 @@ step
     .maxlevel 37
 step
     .goto Wetlands,49.90,18.24
-    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
     .turnin 632 >>Turn in The Thandol Span
     .target Rhag Garmason
 step
     .goto Wetlands,49.90,18.24
-    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
     .accept 633 >>Accept The Thandol Span
     .target Rhag Garmason
     .maxlevel 38
 step
     .goto Wetlands,49.85,18.09
-    >>Talk to |cRXP_FRIENDLY_Roggo Harlbarrow|r
+    >>Talk to |cRXP_FRIENDLY_Roggo Harlbarrow|r at Dun Modr
     .turnin -87491,1 >>Turn in Spark of Freedom
     .target Roggo Harlbarrow
 step
@@ -430,13 +430,13 @@ step
     .isQuestTurnedIn 98221
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin -95646,1 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
     .isOnQuest 95646
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin -98283,1 >>Turn in Carnage
     .target Rethiel the Greenwarden
     .isOnQuest 98283
@@ -447,24 +447,24 @@ step
     .target Ashlan Stonesmirk
 step
     .goto Wetlands,49.90,18.24
-    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
     .turnin -633,1 >>Turn in The Thandol Span
     .target Rhag Garmason
 step
     .goto Wetlands,49.90,18.24
-    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
     .accept 634 >>Accept Plea to the Alliance (level 28)
     .target Rhag Garmason
     *Plea to the Alliance: keep it, you turn it in when you go to Captain Nials in Arathi Highlands
     .isQuestTurnedIn 633
 step
     .goto Wetlands,49.67,18.23
-    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .turnin -303,1 >>Turn in The Dark Iron War
     .target Motley Garmason
 step
     .goto Wetlands,49.67,18.23
-    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .accept 378 >>Accept The Fury Runs Deep
     .target Motley Garmason
     *The Fury Runs Deep: done inside The Stockade. Pick it up now, finish it with a group
@@ -489,68 +489,68 @@ step
     .isQuestTurnedIn 290
 step
     .goto Wetlands,7.92,55.80
-    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
+    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r in Menethil Harbor
     .turnin -98208,1 >>Turn in Bloom of the Heavens
     .target Sylessa Duskwhisper
 step
     .goto Wetlands,7.92,55.80
-    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r
+    >>Talk to |cRXP_FRIENDLY_Sylessa Duskwhisper|r in Menethil Harbor
     .accept 98209 >>Accept Bloom of the Heavens
     .target Sylessa Duskwhisper
     *Bloom of the Heavens: keep it, you turn it in when you go to Thundris Windweaver in Darkshore
     .isQuestTurnedIn 98208
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
     .turnin 98223 >>Turn in Old Habits
     .target Captain Stoutfist
     .isOnQuest 98223
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
     .turnin -474,1 >>Turn in Defeat Nek'rosh
     .target Captain Stoutfist
     .isOnQuest 474
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
     .accept 98230 >>Accept This Land Was Their Land
     .target Captain Stoutfist
     .isQuestTurnedIn 474
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
     .turnin -98293,1 >>Turn in Forced Disarmament
     .target Captain Stoutfist
 step
     .goto Wetlands,10.58,60.59
-    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
+    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r in Menethil Harbor, in the inn
     .turnin -324,1 >>Turn in The Lost Ingots
     .target Glorin Steelbrow
     .isOnQuest 324
 step
     .goto Wetlands,10.58,60.59
-    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
+    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r in Menethil Harbor, in the inn
     .accept 322 >>Accept Blessed Arm
     .target Glorin Steelbrow
     *Blessed Arm: keep it, you turn it in when you go to Grimand Elmore in Stormwind City
     .isQuestTurnedIn 324
 step
     .goto Wetlands,10.58,60.59
-    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
+    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r in Menethil Harbor, in the inn
     .turnin -292 >>Turn in The Eye of Paleth
     .target Glorin Steelbrow
     .isOnQuest 292
 step
     .goto Wetlands,10.58,60.59
-    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r
+    >>Talk to |cRXP_FRIENDLY_Glorin Steelbrow|r in Menethil Harbor, in the inn
     .accept 293 >>Accept Cleansing the Eye
     .target Glorin Steelbrow
     *Cleansing the Eye: keep it, you turn it in when you go to Archbishop Benedictus in Stormwind City
     .isQuestTurnedIn 292
 step
     .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .turnin -95737,1 >>Turn in Seeking Caitlin if you have it
     .turnin -95809,1 >>Turn in Heartwoven if you have it
     .accept 95647 >>Accept Lost in the Thicket Things
@@ -566,7 +566,7 @@ step
     .maxlevel 36
 step
     .goto Wetlands,38.18,50.89
-    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
     .turnin -296,1 >>Turn in Ormer's Revenge
     .target Ormer Ironbraid
     .isOnQuest 296
@@ -607,7 +607,7 @@ step
     .maxlevel 42
 step
     .goto Wetlands,49.80,18.26
-    >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
+    >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r at Dun Modr
     .accept 304 >>Accept A Grim Task
     .target Longbraid the Grim
     .maxlevel 42
@@ -627,7 +627,7 @@ step
     .maxlevel 42
 step
     .goto Wetlands,49.80,18.26
-    >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r
+    >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r at Dun Modr
     .turnin -304,1 >>Turn in A Grim Task
     .target Longbraid the Grim
 step
@@ -644,20 +644,20 @@ step
     .isQuestTurnedIn 98297
 step
     .goto Wetlands,10.80,60.40
-    >>Talk to |cRXP_FRIENDLY_Vincent Hyal|r
+    >>Talk to |cRXP_FRIENDLY_Vincent Hyal|r in Menethil Harbor, in or next to the inn
     .turnin -1301,1 >>Turn in James Hyal if you have it
     .accept 1302 >>Accept James Hyal
     .target Vincent Hyal
     *James Hyal: keep it, you turn it in when you go to Clerk Lendry in Dustwallow Marsh
 step
     .goto Wetlands,10.60,60.77
-    >>Talk to |cRXP_FRIENDLY_Mikhail|r
+    >>Talk to |cRXP_FRIENDLY_Mikhail|r in Menethil Harbor, in the inn
     .turnin -1248,1 >>Turn in The Missing Diplomat if you have it
     .target Mikhail
     .isOnQuest 1248
 step
     .goto Wetlands,10.60,60.77
-    >>Talk to |cRXP_FRIENDLY_Mikhail|r
+    >>Talk to |cRXP_FRIENDLY_Mikhail|r in Menethil Harbor, in the inn
     .accept 1249 >>Accept The Missing Diplomat
     .target Mikhail
     *Only if you have done The Missing Diplomat (1248, starts in Stormwind City)
@@ -672,32 +672,32 @@ step
     .maxlevel 41
 step
     .goto Wetlands,10.60,60.77
-    >>Talk to |cRXP_FRIENDLY_Mikhail|r
+    >>Talk to |cRXP_FRIENDLY_Mikhail|r in Menethil Harbor, in the inn
     .turnin -1249,1 >>Turn in The Missing Diplomat
     .target Mikhail
     .isOnQuest 1249
 step
     .goto Wetlands,10.54,60.26
-    >>Talk to |cRXP_FRIENDLY_Tapoke "Slim" Jahn|r
+    >>Talk to |cRXP_FRIENDLY_Tapoke "Slim" Jahn|r in Menethil Harbor, in or next to the inn
     .accept 1250 >>Accept The Missing Diplomat
     .target Tapoke "Slim" Jahn
     .isQuestTurnedIn 1249
 step
     .goto Wetlands,10.60,60.77
-    >>Talk to |cRXP_FRIENDLY_Mikhail|r
+    >>Talk to |cRXP_FRIENDLY_Mikhail|r in Menethil Harbor, in the inn
     .turnin -1250 >>Turn in The Missing Diplomat
     .target Mikhail
     .isOnQuest 1250
 step
     .goto Wetlands,10.60,60.77
-    >>Talk to |cRXP_FRIENDLY_Mikhail|r
+    >>Talk to |cRXP_FRIENDLY_Mikhail|r in Menethil Harbor, in the inn
     .accept 1264 >>Accept The Missing Diplomat
     .target Mikhail
     *The Missing Diplomat: keep it, you turn it in when you go to Commander Samaul in Dustwallow Marsh
     .isQuestTurnedIn 1250
 step
     .goto Wetlands,9.96,57.96
-    >>Talk to |cRXP_FRIENDLY_Red Jack Flint|r
+    >>Talk to |cRXP_FRIENDLY_Red Jack Flint|r in Menethil Harbor
     .accept 1132 >>Accept Fiora Longears
     .target Red Jack Flint
     *Fiora Longears: keep it, you turn it in when you go to Fiora Longears in Dustwallow Marsh

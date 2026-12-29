@@ -123,18 +123,18 @@ step
     .maxlevel 56
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin -93971 >>Turn in Farholde Scouting Report
     .target Krom'rosh
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .turnin -95278 >>Turn in It Is Time, Brother...
     .target Krom'rosh
     .isOnQuest 95278
 step
     .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94968 >>Accept Eye of Mugg
     .target Krom'rosh
     *Eye of Mugg: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
@@ -142,7 +142,7 @@ step
     .maxlevel 56
 step
     .goto 2548,59.51,43.96
-    >>Talk to |cRXP_FRIENDLY_Tran'gul|r
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 94972 >>Accept Tome of Twilight
     .target Tran'gul
     *Tome of Twilight: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
@@ -150,7 +150,7 @@ step
     .maxlevel 55
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 94965 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     *Only if you have done A Treat for a Friend (94737, in the 36-40 guide)
@@ -165,13 +165,13 @@ step
     .maxlevel 55
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .turnin -94965,1 >>Turn in Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isOnQuest 94965
 step
     .goto 2548,65.59,21.32
-    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r
+    >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
     .accept 95063 >>Accept Bloodmaster's Ring
     .target Jezap Jinglesprocket
     .isQuestTurnedIn 94965
@@ -185,19 +185,19 @@ step
     .maxlevel 56
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .turnin -95063,1 >>Turn in Bloodmaster's Ring
     .target Clugfist
     .isOnQuest 95063
 step
     .goto 2548,64.50,14.69
-    >>Talk to |cRXP_FRIENDLY_Clugfist|r
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .turnin -95433,1 >>Turn in Death to the Executioner
     .target Clugfist
     .isOnQuest 95433
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95122 >>Accept Unchecked Expansion
     .target Wharfmaster Whizzbuzz
     *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
@@ -205,7 +205,7 @@ step
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95123 >>Accept A Blast Ye Scurvy Dogs!
     .target Wharfmaster Whizzbuzz
     *Only if you have done Unfriendly Competition (95119, in the 36-40 guide)
@@ -229,26 +229,26 @@ step
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95122,1 >>Turn in Unchecked Expansion
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95122
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95123,1 >>Turn in A Blast Ye Scurvy Dogs!
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95123
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95165 >>Accept See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .accept 95124 >>Accept Admiral Lamora
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
@@ -290,13 +290,13 @@ step
     .maxlevel 55
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95165,1 >>Turn in See Ya, Scallywags!
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95165
 step
     .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95124,1 >>Turn in Admiral Lamora
     .target Wharfmaster Whizzbuzz
     .isOnQuest 95124

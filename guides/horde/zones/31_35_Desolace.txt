@@ -18,19 +18,19 @@ step
     +On my way
 step
     .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .accept 5561 >>Accept Kodo Roundup
     .target Smeed Scrabblescrew
     .maxlevel 42
 step
     .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
     .turnin -1362,1 >>Turn in The Kolkar of Desolace if you have it
     .target Felgur Twocuts
     .isOnQuest 1362
 step
     .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
     .accept 1365 >>Accept Khan Dez'hepah
     .target Felgur Twocuts
     .maxlevel 43
@@ -46,13 +46,13 @@ step
     .maxlevel 42
 step
     .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
     .accept 5386 >>Accept Catch of the Day (level 32)
     .target Nataka Longhorn
     .maxlevel 46
 step
     .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
     .turnin -5361,1 >>Turn in Family Tree if you have it
     .target Nataka Longhorn
     .isOnQuest 5361
@@ -77,18 +77,18 @@ step
     .maxlevel 43
 step
     .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .turnin -5561,1 >>Turn in Kodo Roundup
     .turnin -5821,1 >>Turn in Bodyguard for Hire
     .target Smeed Scrabblescrew
 step
     .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
     .turnin -1365,1 >>Turn in Khan Dez'hepah
     .target Felgur Twocuts
 step
     .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
     .accept 1366 >>Accept Centaur Bounty
     .target Felgur Twocuts
     .isQuestTurnedIn 1365
@@ -117,7 +117,7 @@ step
     .maxlevel 38
 step
     .goto Desolace,23.32,72.87
-    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r
+    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r in Shadowprey Village
     .accept 6143 >>Accept Other Fish to Fry (level 32)
     .target Drulzegar Skraghook
     .maxlevel 45
@@ -138,7 +138,7 @@ step
     .maxlevel 46
 step
     .goto Desolace,22.64,71.97
-    >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r
+    >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r in Shadowprey Village
     .accept 6142 >>Accept Clam Bait
     .target Mai'Lahii
     .maxlevel 43
@@ -212,22 +212,22 @@ step
     .isOnQuest 1484
 step
     .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
     .turnin -5386,1 >>Turn in Catch of the Day
     .target Nataka Longhorn
 step
     .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
     .turnin -1366,1 >>Turn in Centaur Bounty
     .target Felgur Twocuts
 step
     .goto Desolace,23.32,72.87
-    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r
+    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r in Shadowprey Village
     .turnin -6143,1 >>Turn in Other Fish to Fry
     .target Drulzegar Skraghook
 step
     .goto Desolace,22.64,71.97
-    >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r
+    >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r in Shadowprey Village
     .turnin -6142,1 >>Turn in Clam Bait
     .target Mai'Lahii
 step
@@ -236,7 +236,7 @@ step
     .xp 35
 step
     .goto Desolace,25.82,68.21
-    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
+    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
     .accept 5381 >>Accept Hand of Iruxos
     .target Taiga Wisemane
     .maxlevel 47
@@ -254,7 +254,7 @@ step
     .maxlevel 47
 step
     .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .turnin -5943,1 >>Turn in Gizelton Caravan
     .target Smeed Scrabblescrew
 step
@@ -267,7 +267,7 @@ step
     .maxlevel 47
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 6027 >>Accept Book of the Ancients
     .target Azore Aldamort
     *Only if you have done Sceptre of Light (5741, in the 28-30 guide)
@@ -275,7 +275,7 @@ step
     .maxlevel 47
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -93464,1 >>Turn in The Visiting Mage if you have it
     .target Azore Aldamort
     .isOnQuest 93464
@@ -289,18 +289,18 @@ step
     .maxlevel 47
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -6027,1 >>Turn in Book of the Ancients
     .target Azore Aldamort
     .isOnQuest 6027
 step
     .goto Desolace,25.82,68.21
-    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
+    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
     .turnin -5381,1 >>Turn in Hand of Iruxos
     .target Taiga Wisemane
 step
     .goto Desolace,25.82,68.21
-    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
+    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
     .accept 5581 >>Accept Portals of the Legion
     .target Taiga Wisemane
     .isQuestTurnedIn 5381
@@ -315,6 +315,6 @@ step
     .maxlevel 47
 step
     .goto Desolace,25.82,68.21
-    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r
+    >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
     .turnin -5581,1 >>Turn in Portals of the Legion
     .target Taiga Wisemane

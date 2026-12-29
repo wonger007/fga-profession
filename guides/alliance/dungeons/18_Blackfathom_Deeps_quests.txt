@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .accept 971 >>Accept Knowledge in the Deeps
     .target Gerrig Bonegrip
 step << Warlock
@@ -32,7 +32,7 @@ step
     .target Dawnwatcher Shaedlass
 step
     .goto Darkshore,38.33,43.04
-    >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r
+    >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r in Auberdine
     .accept 1275 >>Accept Researching the Corruption
     .target Gershala Nightwhisper
 step
@@ -93,7 +93,7 @@ step << Warlock
     .mob Twilight Acolyte
 step
     .goto Darkshore,38.33,43.04
-    >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r
+    >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r in Auberdine
     .turnin 1275 >>Turn in Researching the Corruption
     .target Gershala Nightwhisper
 step
@@ -108,7 +108,7 @@ step
     .target Argent Guard Manados
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .turnin 971 >>Turn in Knowledge in the Deeps
     .target Gerrig Bonegrip
 step << Warlock

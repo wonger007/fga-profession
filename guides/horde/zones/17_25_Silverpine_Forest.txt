@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .accept 98299 >>Accept Stop the Spread
     .target Dalar Dawnweaver
     *Only if you have done Arugal's Folly (99, in the 11-15 guide)
@@ -26,7 +26,7 @@ step
     .maxlevel 26
 step
     .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .accept 95981 >>Accept Watching the Roads
     .target Shadow Priest Allister
     *Only if you have done Dalaran's Intentions (482, in the 11-15 guide)
@@ -34,13 +34,13 @@ step
     .maxlevel 26
 step
     .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .accept 516 >>Accept Beren's Peril
     .target Shadow Priest Allister
     .maxlevel 27
 step
     .goto Silverpine Forest,44.52,43.02
-    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r
+    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r at the Sepulcher
     .accept 92401 >>Accept A Frightened Request
     .target Tabitha Heartweaver
     *A Frightened Request: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
@@ -89,18 +89,18 @@ step
     .maxlevel 26
 step
     .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .turnin -516,1 >>Turn in Beren's Peril
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .turnin -95981,1 >>Turn in Watching the Roads
     .target Shadow Priest Allister
     .isOnQuest 95981
 step
     .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .accept 480 >>Accept The Weaver
     .target Shadow Priest Allister
     *Only if you have done Ambermill Investigations (479, in the 11-15 guide)
@@ -109,7 +109,7 @@ step
     .maxlevel 28
 step
     .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .turnin -98299,1 >>Turn in Stop the Spread
     .target Dalar Dawnweaver
     .isOnQuest 98299
@@ -134,7 +134,7 @@ step
     .maxlevel 28
 step
     .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .turnin -480,1 >>Turn in The Weaver
     .target Shadow Priest Allister
     .isOnQuest 480
@@ -152,7 +152,7 @@ step
     .maxlevel 26
 step
     .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
     .accept 493 >>Accept Journey to Hillsbrad Foothills (level 19)
     .target Apothecary Renferrel
     *Journey to Hillsbrad Foothills: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
@@ -162,7 +162,7 @@ step
     .xp 20
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
     .accept 442 >>Accept Assault on Fenris Isle
     .target High Executor Hadrec
     *Only if you have done Report to Hadrec (448, in the 11-15 guide)
@@ -170,7 +170,7 @@ step
     .maxlevel 31
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
     .accept 1098 >>Accept Deathstalkers in Shadowfang
     .target High Executor Hadrec
     *Deathstalkers in Shadowfang: keep it, you turn it in when you go to Deathstalker Vincent in Shadowfang Keep
@@ -184,14 +184,14 @@ step
     .maxlevel 31
 step
     .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .accept 1014 >>Accept Arugal Must Die
     .target Dalar Dawnweaver
     *Arugal Must Die: done inside Shadowfang Keep. Pick it up now, finish it with a group
     .maxlevel 34
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
     .turnin -442,1 >>Turn in Assault on Fenris Isle
     .target High Executor Hadrec
     .isOnQuest 442

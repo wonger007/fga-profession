@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step << Warrior
     .goto Redridge Mountains,21.49,44.72
-    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r in Lakeshire, in the inn
     .accept 1699 >>Accept The Rethban Gauntlet << Warrior
     .target Yorus Barleybrew
 step << Warrior
@@ -21,7 +21,7 @@ step << Warrior
     .complete 1699,1
 step << Warrior
     .goto Redridge Mountains,21.49,44.72
-    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r
+    >>Talk to |cRXP_FRIENDLY_Yorus Barleybrew|r in Lakeshire, in the inn
     .turnin 1699 >>Turn in The Rethban Gauntlet << Warrior
     .accept 1702 >>Accept The Shieldsmith << Warrior
     .target Yorus Barleybrew
@@ -50,7 +50,7 @@ step << Shaman
     .target Veyric Thunderhame
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
@@ -67,7 +67,7 @@ step
     .accept 1100 >>Accept Lonebrow's Journal (level 29)
 step
     .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
     .turnin 1100 >>Turn in Lonebrow's Journal
     .accept 1101 >>Accept The Crone of the Kraul (level 29)
     .target Falfindel Waywarder
@@ -136,12 +136,12 @@ step
     .use 6684
 step
     .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
     .turnin 1101 >>Turn in The Crone of the Kraul
     .target Falfindel Waywarder
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 1221 >>Turn in Blueleaf Tubers
     .target Mebok Mizzyrix
 step << Warrior

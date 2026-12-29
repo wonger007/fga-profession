@@ -17,7 +17,7 @@ step
     .target Master Apothecary Faranell
 step << Warrior
     .goto The Barrens,44.67,59.42
-    >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r
+    >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r at Camp Taurajo
     .accept 1824 >>Accept Trial at the Field of Giants << Warrior
     .target Ruga Ragetotem
 step << Warrior
@@ -29,12 +29,12 @@ step << Warrior
     .mob Silithid Creeper
 step << Warrior
     .goto The Barrens,44.67,59.42
-    >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r
+    >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r at Camp Taurajo
     .turnin 1824 >>Turn in Trial at the Field of Giants << Warrior
     .target Ruga Ragetotem
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
 step
@@ -137,7 +137,7 @@ step
     .mob Blind Hunter
 step << Shaman
     .goto Thousand Needles,46.14,51.71
-    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r at Freewind Post, in the inn
     .turnin 79360 >>Turn in Elemental Aid << Shaman
     .target Rau Cliffrunner
 step
@@ -147,7 +147,7 @@ step
     .target Auld Stonespire
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 1221 >>Turn in Blueleaf Tubers
     .target Mebok Mizzyrix
 step

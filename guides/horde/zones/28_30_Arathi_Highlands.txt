@@ -15,26 +15,26 @@ step
     +On my way
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .turnin -676,1 >>Turn in The Hammer May Fall if you have it
     .target Drum Fel
     .isOnQuest 676
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .accept 677 >>Accept Call to Arms (level 30)
     .target Drum Fel
     .maxlevel 40
 step
     .goto Arathi Highlands,74.54,35.64
-    >>Talk to |cRXP_FRIENDLY_Zaruk|r
+    >>Talk to |cRXP_FRIENDLY_Zaruk|r in Hammerfall
     .accept 95663 >>Accept Dragonmaw Rumors
     .target Zaruk
     *Dragonmaw Rumors: keep it, you turn it in when you go to Deathstalker Agent in Wetlands
     *Dragonmaw Rumors: needed for quests in Excavation Site: Wetlands
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 671 >>Accept Foul Magics (level 30)
     .target Tor'gan
     .maxlevel 41
@@ -101,12 +101,12 @@ step
     .maxlevel 41
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .turnin -92707 >>Turn in The Giant in the Den
     .turnin -677,1 >>Turn in Call to Arms
     .target Drum Fel
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -671,1 >>Turn in Foul Magics
     .target Tor'gan

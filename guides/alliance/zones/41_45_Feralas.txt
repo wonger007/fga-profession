@@ -19,55 +19,55 @@ step
     .isQuestTurnedIn 4125
 step
     .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r in Feathermoon Stronghold
     .accept 2982 >>Accept The High Wilderness
     .target Angelas Moonbreeze
     .maxlevel 55
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .turnin 4127 >>Turn in Boat Wreckage
     .target Ginro Hearthkindle
     .isOnQuest 4127
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .accept 4129 >>Accept The Knife Revealed
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4127
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
     .turnin 4129 >>Turn in The Knife Revealed
     .target Quintis Jonespyre
     .isOnQuest 4129
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
     .accept 4130 >>Accept Psychometric Reading
     .target Quintis Jonespyre
     .isQuestTurnedIn 4129
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .turnin 4130 >>Turn in Psychometric Reading
     .target Ginro Hearthkindle
     .isOnQuest 4130
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .accept 4131 >>Accept The Woodpaw Gnolls
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4130
 step
     .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold
     .accept 2821 >>Accept The Mark of Quality
     .target Pratt McGrubben
     .maxlevel 57
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .accept 2870 >>Accept Against Lord Shalzaru
     .target Latronicus Moonspear
     *Only if you have done Against the Hatecrest (2869, in the 39-40 guide)
@@ -170,13 +170,13 @@ step
     .maxlevel 57
 step
     .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
     .turnin -4281 >>Turn in Thalanaar Delivery
     .target Falfindel Waywarder
     .isOnQuest 4281
 step
     .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r in the Temple of the Moon
     .turnin -2972 >>Turn in Doling Justice
     .target Tyrande Whisperwind
 step
@@ -247,60 +247,60 @@ step
     .maxlevel 56
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .turnin -4265,1 >>Turn in Freed from the Hive
     .target Ginro Hearthkindle
     .isOnQuest 4265
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
     .accept 4266 >>Accept A Hero's Welcome
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4265
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .turnin -2870,1 >>Turn in Against Lord Shalzaru
     .target Latronicus Moonspear
     .isOnQuest 2870
 step
     .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .accept 2871 >>Accept Delivering the Relic
     .target Latronicus Moonspear
     .isQuestTurnedIn 2870
 step
     .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
     .turnin -4266 >>Turn in A Hero's Welcome
     .target Shandris Feathermoon
     .isOnQuest 4266
 step
     .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
     .accept 4267 >>Accept Rise of the Silithid
     .target Shandris Feathermoon
     *Rise of the Silithid: keep it, you turn it in when you go to Gracina Spiritmight in Darnassus
     .isQuestTurnedIn 4266
 step
     .goto Feralas,30.08,45.06
-    >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r
+    >>Talk to |cRXP_FRIENDLY_Vestia Moonspear|r in Feathermoon Stronghold
     .turnin -2871 >>Turn in Delivering the Relic
     .target Vestia Moonspear
     .isOnQuest 2871
 step
     .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold
     .turnin -2821,1 >>Turn in The Mark of Quality
     .target Pratt McGrubben
 step
     .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r in Feathermoon Stronghold
     .turnin -2982,1 >>Turn in The High Wilderness
     .target Angelas Moonbreeze
 step
     .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
     .accept 2939 >>Accept In Search of Knowledge (level 42)
     .target Troyas Moonbreeze
     *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
@@ -310,13 +310,13 @@ step
     .xp 45
 step
     .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
     .turnin -2943,1 >>Turn in Return to Troyas if you have it
     .target Troyas Moonbreeze
     .isOnQuest 2943
 step
     .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold
     .accept 7733 >>Accept Improved Quality
     .target Pratt McGrubben
     .isQuestTurnedIn 2821
@@ -356,6 +356,6 @@ step
     .target Zorbin Fandazzle
 step
     .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold
     .turnin -7733 >>Turn in Improved Quality
     .target Pratt McGrubben

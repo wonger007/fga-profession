@@ -27,7 +27,7 @@ step
     .maxlevel 45
 step
     .goto Dustwallow Marsh,36.42,31.88
-    >>Talk to |cRXP_FRIENDLY_Krog|r
+    >>Talk to |cRXP_FRIENDLY_Krog|r in Brackenwall Village
     .turnin 1251 >>Turn in The Black Shield
     .turnin 1268 >>Turn in Suspicious Hoofprints
     .turnin 1269 >>Turn in Lieutenant Paval Reethe
@@ -35,18 +35,18 @@ step
     .target Krog
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .accept 1201 >>Accept Theramore Spies
     .target Nazeer Bloodpike
     .maxlevel 43
 step
     .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
     .turnin 1321 >>Turn in The Black Shield
     .target Do'gol
 step
     .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
     .accept 1322 >>Accept The Black Shield
     .target Do'gol
     .maxlevel 46
@@ -137,13 +137,13 @@ step
     .maxlevel 43
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .turnin -1201,1 >>Turn in Theramore Spies
     .turnin 1238 >>Turn in The Lost Report
     .target Nazeer Bloodpike
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .accept 1202 >>Accept The Theramore Docks
     .target Nazeer Bloodpike
     .isQuestTurnedIn 1201
@@ -209,24 +209,24 @@ step
     .accept 1239 >>Accept The Severed Head
 step
     .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
     .turnin -1322,1 >>Turn in The Black Shield
     .target Do'gol
 step
     .goto Dustwallow Marsh,36.53,30.79
-    >>Talk to |cRXP_FRIENDLY_Do'gol|r
+    >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
     .accept 1323 >>Accept The Black Shield
     .target Do'gol
     .isQuestTurnedIn 1322
 step
     .goto Dustwallow Marsh,36.42,31.88
-    >>Talk to |cRXP_FRIENDLY_Krog|r
+    >>Talk to |cRXP_FRIENDLY_Krog|r in Brackenwall Village
     .turnin -1273,1 >>Turn in Questioning Reethe
     .turnin -1323 >>Turn in The Black Shield
     .target Krog
 step
     .goto Dustwallow Marsh,36.42,31.88
-    >>Talk to |cRXP_FRIENDLY_Krog|r
+    >>Talk to |cRXP_FRIENDLY_Krog|r in Brackenwall Village
     .accept 1276 >>Accept The Black Shield
     .target Krog
     *The Black Shield: keep it, you turn it in when you go to Mosarn in Thunder Bluff
@@ -234,7 +234,7 @@ step
     .isQuestTurnedIn 1323
 step
     .goto Dustwallow Marsh,35.21,30.66
-    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .turnin 1239 >>Turn in The Severed Head
     .turnin -1202,1 >>Turn in The Theramore Docks
     .accept 1240 >>Accept The Troll Witchdoctor

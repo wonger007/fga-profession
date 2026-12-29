@@ -32,7 +32,7 @@ step
     .isQuestTurnedIn 2993
 step
     .goto The Hinterlands,11.84,46.70
-    >>Talk to |cRXP_FRIENDLY_Tove Redstone|r
+    >>Talk to |cRXP_FRIENDLY_Tove Redstone|r in Aerie Peak
     .accept 86615 >>Accept Treaty Obligations
     .target Tove Redstone
 step
@@ -62,7 +62,7 @@ step
     .complete 86620,1
 step
     .goto The Hinterlands,11.84,46.70
-    >>Talk to |cRXP_FRIENDLY_Tove Redstone|r
+    >>Talk to |cRXP_FRIENDLY_Tove Redstone|r in Aerie Peak
     .turnin 86615 >>Turn in Treaty Obligations
     .target Tove Redstone
 step

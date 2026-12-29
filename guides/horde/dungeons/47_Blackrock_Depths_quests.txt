@@ -13,17 +13,17 @@ step
     +Start collecting the quests
 step
     .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
     .accept 97197 >>Accept Fragment of the Firelands
     .target Alaana Stormwalker
 step
     .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .accept 3906 >>Accept Disharmony of Flame (level 48)
     .target Thunderheart
 step
     .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
     .accept 4061 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
 step
@@ -160,7 +160,7 @@ step
     .mob Greater Obsidian Elemental
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .accept 4123 >>Accept The Heart of the Mountain (level 50)
     .target Maxwort Uberglint
 step
@@ -189,19 +189,19 @@ step
     .target Cyrus Therepentous
 step
     .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .turnin 3906 >>Turn in Disharmony of Flame
     .accept 3907 >>Accept Disharmony of Fire (level 48)
     .target Thunderheart
 step
     .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
     .accept 7201 >>Accept The Last Element (level 48)
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,3.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
     .turnin 4061 >>Turn in The Rise of the Machines
     .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
@@ -211,7 +211,7 @@ step
     .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves (level 48)
 step
     .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
 step
@@ -403,13 +403,13 @@ step
     .complete 4201,1
 step
     .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .turnin 7201 >>Turn in The Last Element
     .turnin 4134 >>Turn in Lost Thunderbrew Recipe
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
     .turnin 4081 >>Turn in KILL ON SIGHT: Dark Iron Dwarves
     .target Warlord Goretooth
 step
@@ -433,7 +433,7 @@ step
     .target Thrall
 step
     .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
     .turnin 97197 >>Turn in Fragment of the Firelands
     .target Alaana Stormwalker
 step
@@ -510,17 +510,17 @@ step
     .mob Anvilrage Officer
 step
     .goto Badlands,3.33,48.26
-    >>Talk to |cRXP_FRIENDLY_Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .turnin 3907 >>Turn in Disharmony of Fire
     .target Thunderheart
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
     .turnin 4082 >>Turn in KILL ON SIGHT: High Ranking Dark Iron Officials
     .target Warlord Goretooth
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
     .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
 step
@@ -540,7 +540,7 @@ step
     .target Yuka Screwspigot
 step
     .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .turnin 4123 >>Turn in The Heart of the Mountain
     .target Maxwort Uberglint
 step
@@ -556,12 +556,12 @@ step
     .complete 4121,2
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
     .turnin 4121 >>Turn in Precarious Predicament
     .target Lexlort
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
 step
@@ -580,7 +580,7 @@ step
     .mob General Angerforge
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
     .turnin 4132 >>Turn in Operation: Death to Angerforge
     .target Warlord Goretooth
 step

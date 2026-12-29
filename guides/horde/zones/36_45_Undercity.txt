@@ -18,19 +18,19 @@ step
     +On my way
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .accept 232 >>Accept Errand for Apothecary Zinge (level 38)
     .target Apothecary Zinge
 step
     .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .turnin -728,1 >>Turn in To the Undercity for Yagyin's Digest if you have it
     .turnin -736,1 >>Turn in The Star, the Hand and the Heart if you have it
     .target Keeper Bel'dugur
     .isOnQuest 728,736
 step
     .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .accept 737 >>Accept Forbidden Knowledge
     .target Keeper Bel'dugur
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
@@ -44,19 +44,19 @@ step
     .target Alessandro Luca
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .turnin 238 >>Turn in Errand for Apothecary Zinge
     .target Apothecary Zinge
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .accept 1048 >>Accept Into The Scarlet Monastery
     .target Varimathras
     *Into The Scarlet Monastery: done inside Scarlet Monastery. Pick it up now, finish it with a group
     .maxlevel 52
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin -550,1 >>Turn in Battle of Hillsbrad if you have it
     .turnin -6522,1 >>Turn in An Unholy Alliance if you have it
     .target Varimathras
@@ -113,7 +113,7 @@ step
     *Tabetha's Task: a quest of Zul'Farrak, done there or close by
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .turnin -864,1 >>Turn in Return to Apothecary Zinge if you have it
     .accept 243 >>Accept Into the Field
     .target Apothecary Zinge

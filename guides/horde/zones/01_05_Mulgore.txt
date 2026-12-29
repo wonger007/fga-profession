@@ -9,13 +9,13 @@
 
 step
     .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
     .accept 747 >>Accept The Hunt Begins
     .target Grull Hawkwind
     .maxlevel 6
 step
     .goto Mulgore,43.89,76.66
-    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r at Camp Narache
     .accept 752 >>Accept A Humble Task
     .target Chief Hawkwind
 step
@@ -49,24 +49,24 @@ step
     .maxlevel 7
 step
     .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
     .turnin -747,1 >>Turn in The Hunt Begins
     .target Grull Hawkwind
 step
     .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
     .accept 750 >>Accept The Hunt Continues
     .target Grull Hawkwind
     .isQuestTurnedIn 747
     .maxlevel 7
 step
     .goto Mulgore,43.89,76.66
-    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r at Camp Narache
     .turnin -753,1 >>Turn in A Humble Task
     .target Chief Hawkwind
 step
     .goto Mulgore,43.89,76.66
-    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r at Camp Narache
     .accept 755 >>Accept Rites of the Earthmother
     .target Chief Hawkwind
     .isQuestTurnedIn 753
@@ -102,12 +102,12 @@ step
     .maxlevel 7
 step
     .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
     .turnin -750,1 >>Turn in The Hunt Continues
     .target Grull Hawkwind
 step
     .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
     .accept 780 >>Accept The Battleboars
     .target Grull Hawkwind
     .isQuestTurnedIn 750
@@ -142,29 +142,29 @@ step
     .turnin -95805 >>Turn in Grace of An'she and Mu'sha
 step
     .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
     .turnin -780,1 >>Turn in The Battleboars
     .target Grull Hawkwind
 step
     .goto Mulgore,43.89,76.66
-    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r at Camp Narache
     .turnin -757,1 >>Turn in Rite of Strength
     .turnin -781 >>Turn in Attack on Camp Narache
     .target Chief Hawkwind
 step
     .goto Mulgore,43.89,76.66
-    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r
+    >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r at Camp Narache
     .accept 763 >>Accept Rites of the Earthmother
     .target Chief Hawkwind
     .isQuestTurnedIn 757
 step
     .goto Mulgore,45.93,64.16
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Kauth|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Kauth|r in Bloodhoof Village
     .turnin 1656 >>Turn in A Task Unfinished
     .target Innkeeper Kauth
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .turnin -763 >>Turn in Rites of the Earthmother
     .target Baine Bloodhoof
 step
@@ -173,35 +173,35 @@ step
     .xp 3
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .accept 767 >>Accept Rite of Vision
     .target Baine Bloodhoof
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 748 >>Accept Poison Water (level 4) << Tauren
     .target Mull Thunderhorn
     .maxlevel 10
 step
     .goto Mulgore,47.67,62.68
-    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r
+    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r in Bloodhoof Village
     .accept 761 >>Accept Swoop Hunting (level 4)
     .target Harken Windtotem
     .maxlevel 11
 step
     .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
     .turnin 767 >>Turn in Rite of Vision
     .target Zarlman Two-Moons
 step
     .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
     .accept 771 >>Accept Rite of Vision
     .target Zarlman Two-Moons
     .maxlevel 12
 step
     .goto Mulgore,46.93,59.65
-    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r
+    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r in Bloodhoof Village
     .accept 96130 >>Accept Chakuyak (level 4)
     .target Yaw Sharpmane
     .isQuestTurnedIn 757
@@ -236,7 +236,7 @@ step
     .maxlevel 10
 step
     .goto Mulgore,44.18,77.03
-    >>Talk to |cRXP_FRIENDLY_Brave Windfeather|r
+    >>Talk to |cRXP_FRIENDLY_Brave Windfeather|r on Red Cloud Mesa
     .accept 3376 >>Accept Break Sharptusk!
     .target Brave Windfeather
     .maxlevel 10
@@ -256,7 +256,7 @@ step
     .maxlevel 10
 step
     .goto Mulgore,44.18,77.03
-    >>Talk to |cRXP_FRIENDLY_Brave Windfeather|r
+    >>Talk to |cRXP_FRIENDLY_Brave Windfeather|r on Red Cloud Mesa
     .turnin -3376,1 >>Turn in Break Sharptusk!
     .target Brave Windfeather
 step
@@ -267,19 +267,19 @@ step
     .maxlevel 12
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .turnin -748,1 >>Turn in Poison Water << Tauren
     .target Mull Thunderhorn
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 754 >>Accept Winterhoof Cleansing (level 4) << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 748
     .maxlevel 11
 step
     .goto Mulgore,48.35,63.74
-    >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r
+    >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r in Bloodhoof Village
     .accept 99108 >>Accept Sparring Match (level 4)
     .target Krang Stonehoof
     .maxlevel 11
@@ -299,40 +299,40 @@ step
     .maxlevel 11
 step
     .goto Mulgore,48.35,63.74
-    >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r
+    >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r in Bloodhoof Village
     .turnin -99108,1 >>Turn in Sparring Match
     .target Krang Stonehoof
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .turnin -754,1 >>Turn in Winterhoof Cleansing << Tauren
     .target Mull Thunderhorn
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 756 >>Accept Thunderhorn Totem (level 4) << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 754
     .maxlevel 12
 step
     .goto Mulgore,47.67,62.68
-    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r
+    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r in Bloodhoof Village
     .turnin -761,1 >>Turn in Swoop Hunting
     .target Harken Windtotem
 step
     .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
     .turnin -771,1 >>Turn in Rite of Vision
     .target Zarlman Two-Moons
 step
     .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
     .accept 772 >>Accept Rite of Vision
     .target Zarlman Two-Moons
     .isQuestTurnedIn 771
 step
     .goto Mulgore,46.93,59.65
-    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r
+    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r in Bloodhoof Village
     .turnin -96130,1 >>Turn in Chakuyak
     .target Yaw Sharpmane
 step
@@ -356,7 +356,7 @@ step << Tauren
     .maxlevel 12
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .turnin -756,1 >>Turn in Thunderhorn Totem << Tauren
     .target Mull Thunderhorn
 step
@@ -365,7 +365,7 @@ step
     .xp 5
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .accept 758 >>Accept Thunderhorn Cleansing << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 756
@@ -378,7 +378,7 @@ step
     .maxlevel 12
 step
     .goto Mulgore,46.23,60.80
-    >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
+    >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r in Bloodhoof Village
     .accept 766 >>Accept Mazzranache
     .target Maur Raincaller
     .maxlevel 13
@@ -391,13 +391,13 @@ step
     .maxlevel 12
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .accept 745 >>Accept Sharing the Land
     .target Baine Bloodhoof
     .maxlevel 13
 step
     .goto Mulgore,46.54,64.94
-    >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
+    >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r in Bloodhoof Village
     .accept 743 >>Accept Dangers of the Windfury
     .target Ruul Eagletalon
     .maxlevel 13
@@ -487,22 +487,22 @@ step
     .maxlevel 13
 step
     .goto Mulgore,46.54,64.94
-    >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r
+    >>Talk to |cRXP_FRIENDLY_Ruul Eagletalon|r in Bloodhoof Village
     .turnin -743,1 >>Turn in Dangers of the Windfury
     .target Ruul Eagletalon
 step << Tauren
     .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
     .turnin -758,1 >>Turn in Thunderhorn Cleansing << Tauren
     .target Mull Thunderhorn
 step
     .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .turnin -745,1 >>Turn in Sharing the Land
     .target Baine Bloodhoof
 step
     .goto Mulgore,46.23,60.80
-    >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r
+    >>Talk to |cRXP_FRIENDLY_Maur Raincaller|r in Bloodhoof Village
     .turnin -766,1 >>Turn in Mazzranache
     .target Maur Raincaller
 step

@@ -29,13 +29,13 @@ step
     .maxlevel 26
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .turnin -440,1 >>Turn in The Engraved Ring if you have it
     .target Magistrate Sevren
     .isOnQuest 440
 step
     .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
     .accept 441 >>Accept Raleigh and the Undercity
     .target Magistrate Sevren
     *Only if you have done The Engraved Ring (440, starts in Silverpine Forest)

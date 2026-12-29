@@ -49,7 +49,7 @@ step
     .isOnQuest 1009
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .accept 973 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
     *Only if you have done The Tower of Althalaxx (970, in the 16-20 guide)
@@ -57,7 +57,7 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .accept 1025 >>Accept An Aggressive Defense
     .target Raene Wolfrunner
     *Only if you have done Raene's Cleansing (1023, in the 16-20 guide)
@@ -65,7 +65,7 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .accept 1054 >>Accept Culling the Threat
     .target Raene Wolfrunner
     .maxlevel 32
@@ -108,7 +108,7 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r at Silverwind Refuge
     .accept 1016 >>Accept Elemental Bracers
     .target Sentinel Velene Starstrike
     *Elemental Bracers: you also need 5 Intact Elemental Bracers
@@ -123,12 +123,12 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r at Silverwind Refuge
     .turnin -1016,1 >>Turn in Elemental Bracers
     .target Sentinel Velene Starstrike
 step
     .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r at Silverwind Refuge
     .accept 1017 >>Accept Mage Summoner
     .target Sentinel Velene Starstrike
     .isQuestTurnedIn 1016
@@ -156,22 +156,22 @@ step
     .maxlevel 32
 step
     .goto Ashenvale,49.80,67.21
-    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r at Silverwind Refuge
     .turnin -1017,1 >>Turn in Mage Summoner
     .target Sentinel Velene Starstrike
 step
     .goto Ashenvale,36.62,49.98
-    >>Talk to |cRXP_FRIENDLY_Maliynn|r
+    >>Talk to |cRXP_FRIENDLY_Maliynn|r in Astranaar
     .turnin 98027 >>Turn in Gleaming Crescent Necklace
     .target Maliynn
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .turnin -1054,1 >>Turn in Culling the Threat
     .target Raene Wolfrunner
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .turnin -1025,1 >>Turn in An Aggressive Defense
     .target Raene Wolfrunner
     .isOnQuest 1025
@@ -184,13 +184,13 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .turnin -973,1 >>Turn in The Tower of Althalaxx
     .target Delgren the Purifier
     .isOnQuest 973
 step
     .goto Ashenvale,26.21,38.88
-    >>Talk to |cRXP_FRIENDLY_Feero Ironhand|r
+    >>Talk to |cRXP_FRIENDLY_Feero Ironhand|r at Maestra's Post
     .accept 976 >>Accept Supplies to Auberdine
     .target Feero Ironhand
     .isQuestTurnedIn 973
@@ -203,7 +203,7 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .turnin -976,1 >>Turn in Supplies to Auberdine
     .target Delgren the Purifier
     .isOnQuest 976
@@ -213,14 +213,14 @@ step
     .xp 25
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .accept 1140 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
     .isQuestTurnedIn 973
     .maxlevel 35
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .turnin -981,1 >>Turn in The Tower of Althalaxx if you have it
     .target Delgren the Purifier
     .isOnQuest 981
@@ -245,7 +245,7 @@ step
     .maxlevel 35
 step
     .goto Ashenvale,86.24,45.86
-    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
+    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r at Forest Song
     .accept 98417 >>Accept Vengeful Trail
     .target Maseara Autumnmoon
     .maxlevel 35
@@ -263,7 +263,7 @@ step
     .maxlevel 35
 step
     .goto Ashenvale,86.24,45.86
-    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
+    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r at Forest Song
     .turnin -98417,1 >>Turn in Vengeful Trail
     .target Maseara Autumnmoon
 step
@@ -302,26 +302,26 @@ step
     .isQuestTurnedIn 1055
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .turnin -1140,1 >>Turn in The Tower of Althalaxx
     .target Delgren the Purifier
     .isOnQuest 1140
 step
     .goto Ashenvale,26.20,38.70
-    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r
+    >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .accept 1167 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
     *The Tower of Althalaxx: keep it, you turn it in when you go to Balthule Shadowstrike in Darkshore
     .isQuestTurnedIn 1140
 step
     .goto Ashenvale,34.89,49.79
-    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r in Astranaar
     .turnin -1082,1 >>Turn in Update for Sentinel Thenysil if you have it
     .target Sentinel Thenysil
     .isOnQuest 1082
 step
     .goto Ashenvale,34.89,49.79
-    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Thenysil|r in Astranaar
     .accept 1081 >>Accept Reception from Tyrande
     .target Sentinel Thenysil
     *Reception from Tyrande: keep it, you turn it in when you go to Tyrande Whisperwind in Darnassus
@@ -329,13 +329,13 @@ step
     .isQuestTurnedIn 1082
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .turnin -1029 >>Turn in Raene's Cleansing
     .target Raene Wolfrunner
     .isOnQuest 1029
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .accept 1030 >>Accept Raene's Cleansing
     .target Raene Wolfrunner
     .isQuestTurnedIn 1029

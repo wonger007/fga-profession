@@ -15,13 +15,13 @@ step
     +On my way
 step
     .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r at Valor's Rest
     .turnin -1124,1 >>Turn in Wasteland if you have it
     .target Layo Starstrike
     .isOnQuest 1124
 step
     .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r at Valor's Rest
     .accept 1125 >>Accept The Spirits of Southwind
     .target Layo Starstrike
     *Only if you have done Wasteland (1124, starts in Moonglade)
@@ -37,12 +37,12 @@ step
     .isOnQuest 1125
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
     .accept 8277 >>Accept Deadly Desert Venom
     .target Beetix Ficklespragg
 step
     .goto Silithus,51.15,38.29
-    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r at Cenarion Hold
     .turnin -8276,1 >>Turn in Taking Back Silithus if you have it
     .accept 8280 >>Accept Securing the Supply Lines
     .target Windcaller Proudhorn
@@ -58,13 +58,13 @@ step
     .mob Stonelash Scorpid
 step
     .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r at Valor's Rest
     .turnin 1125 >>Turn in The Spirits of Southwind
     .target Layo Starstrike
     .isOnQuest 1125
 step
     .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r at Valor's Rest
     .accept 1126 >>Accept Hive in the Tower
     .target Layo Starstrike
     .isQuestTurnedIn 1125
@@ -75,19 +75,19 @@ step
     .mob Dredge Striker
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
     .turnin 8277 >>Turn in Deadly Desert Venom
     .accept 8278 >>Accept Noggle's Last Hope
     .target Beetix Ficklespragg
 step
     .goto Silithus,51.15,38.29
-    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r at Cenarion Hold
     .turnin 8280 >>Turn in Securing the Supply Lines
     .accept 8281 >>Accept Stepping Up Security
     .target Windcaller Proudhorn
 step
     .goto Silithus,49.67,37.46
-    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
     .accept 8284 >>Accept The Twilight Mystery
     .target Geologist Larksbane
 step
@@ -116,22 +116,22 @@ step
     .complete 8284,1
 step
     .goto Silithus,49.67,37.46
-    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
     .turnin 8284 >>Turn in The Twilight Mystery
     .target Geologist Larksbane
 step
     .goto Silithus,51.15,38.29
-    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    >>Talk to |cRXP_FRIENDLY_Windcaller Proudhorn|r at Cenarion Hold
     .turnin 8281 >>Turn in Stepping Up Security
     .target Windcaller Proudhorn
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
     .turnin 8278 >>Turn in Noggle's Last Hope
     .target Beetix Ficklespragg
 step
     .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold
     .accept 8282 >>Accept Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step
@@ -146,18 +146,18 @@ step
     .complete 8282,1
 step
     .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold
     .turnin 8282 >>Turn in Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step
     .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r at Valor's Rest
     .turnin 1126 >>Turn in Hive in the Tower
     .target Layo Starstrike
     .isOnQuest 1126
 step
     .goto Silithus,81.87,18.93
-    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r
+    >>Talk to |cRXP_FRIENDLY_Layo Starstrike|r at Valor's Rest
     .accept 6844 >>Accept Umber, Archivist
     .target Layo Starstrike
     *Umber, Archivist: keep it, you turn it in when you go to Umber in Moonglade

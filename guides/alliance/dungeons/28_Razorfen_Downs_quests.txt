@@ -17,7 +17,7 @@ step
     .target Archbishop Benedictus
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96773 >>Accept The Coldbringer's Eye (level 34)
     .target Archmage Lan'dalock
 step
@@ -88,6 +88,6 @@ step
     .target Archbishop Benedictus
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .turnin 96773 >>Turn in The Coldbringer's Eye
     .target Archmage Lan'dalock

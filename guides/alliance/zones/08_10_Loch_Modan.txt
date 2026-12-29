@@ -9,13 +9,13 @@
 
 step
     .goto Loch Modan,22.07,73.13
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r at the southern guard tower
     .accept 224 >>Accept In Defense of the King's Lands (level 10)
     .target Mountaineer Cobbleflint
     .maxlevel 17
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
     .accept 267 >>Accept The Trogg Threat (level 10)
     .target Captain Rugelfuss
     .maxlevel 17
@@ -34,17 +34,17 @@ step
     .maxlevel 17
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
     .turnin -267,1 >>Turn in The Trogg Threat
     .target Captain Rugelfuss
 step
     .goto Loch Modan,22.07,73.13
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Cobbleflint|r at the southern guard tower
     .turnin -224,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Cobbleflint
 step
     .goto Loch Modan,36.50,48.30
-    >>Talk to |cRXP_FRIENDLY_Grenhild Darktalon|r
+    >>Talk to |cRXP_FRIENDLY_Grenhild Darktalon|r in Thelsamar, in or next to the inn
     .accept 86667 >>Accept Snowbound (level 10)
     .target Grenhild Darktalon
     .maxlevel 15
@@ -57,19 +57,19 @@ step
     .maxlevel 15
 step
     .goto Loch Modan,34.83,49.28
-    >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r
+    >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r in Thelsamar, in or next to the inn
     .accept 418 >>Accept Thelsamar Blood Sausages
     .target Vidra Hearthstove
     .maxlevel 16
 step
     .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
     .accept 416 >>Accept Rat Catching (level 10)
     .target Mountaineer Kadrell
     .maxlevel 16
 step
     .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
     .turnin -414,1 >>Turn in Stout to Kadrell if you have it
     .target Mountaineer Kadrell
     .isOnQuest 414
@@ -91,7 +91,7 @@ step
     .maxlevel 16
 step
     .goto Loch Modan,41.77,19.05
-    >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
+    >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r at his house on the northwest coast of the Loch
     .turnin -86667,1 >>Turn in Snowbound
     .target Norric Lochthane
 step
@@ -112,24 +112,24 @@ step
     .maxlevel 16
 step << Dwarf/Gnome
     .goto Loch Modan,37.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r
+    >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r in Thelsamar
     .turnin -6392,1 >>Turn in Return to Brock if you have it << Dwarf/Gnome
     .accept 6387 >>Accept Honor Students (level 10) << Dwarf/Gnome
     .target Brock Stoneseeker
 step
     .goto Loch Modan,34.83,49.28
-    >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r
+    >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r in Thelsamar, in or next to the inn
     .turnin -418,1 >>Turn in Thelsamar Blood Sausages
     .target Vidra Hearthstove
 step << Dwarf/Gnome
     .goto Loch Modan,33.94,50.95
-    >>Talk to |cRXP_FRIENDLY_Thorgrum Borrelson|r
+    >>Talk to |cRXP_FRIENDLY_Thorgrum Borrelson|r in Thelsamar
     .turnin 6387 >>Turn in Honor Students << Dwarf/Gnome
     .accept 6391 >>Accept Ride to Ironforge (level 10) << Dwarf/Gnome
     .target Thorgrum Borrelson
     *Ride to Ironforge: keep it, you turn it in when you go to Golnir Bouldertoe in Ironforge
 step
     .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
     .turnin -416,1 >>Turn in Rat Catching
     .target Mountaineer Kadrell

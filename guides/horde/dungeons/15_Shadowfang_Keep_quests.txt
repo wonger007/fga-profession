@@ -12,17 +12,17 @@ step
     +Start collecting the quests
 step
     .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .accept 1013 >>Accept The Book of Ur (level 16)
     .target Keeper Bel'dugur
 step
     .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .accept 1014 >>Accept Arugal Must Die (level 18)
     .target Dalar Dawnweaver
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
     .accept 1098 >>Accept Deathstalkers in Shadowfang (level 18)
     .target High Executor Hadrec
 step << Rogue
@@ -68,12 +68,12 @@ step << Rogue
     +The Horn of Xelthos: part 2 done
 step
     .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .turnin 1014 >>Turn in Arugal Must Die
     .target Dalar Dawnweaver
 step
     .goto Undercity,53.74,54.46
-    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .turnin 1013 >>Turn in The Book of Ur
     .target Keeper Bel'dugur
 step << Rogue

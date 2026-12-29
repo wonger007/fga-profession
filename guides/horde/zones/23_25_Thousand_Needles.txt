@@ -9,7 +9,7 @@
 
 step
     .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
     .accept 4821 >>Accept Alien Egg (level 24)
     .target Hagar Lightninghoof
     .maxlevel 33
@@ -21,12 +21,12 @@ step
     .maxlevel 33
 step
     .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
     .turnin -4821,1 >>Turn in Alien Egg
     .target Hagar Lightninghoof
 step
     .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
     .accept 4865 >>Accept Serpent Wild (level 24)
     .target Hagar Lightninghoof
     .isQuestTurnedIn 4821
@@ -45,24 +45,24 @@ step
     .target Brave Moonhorn
 step
     .goto Thousand Needles,21.54,32.35
-    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
     .turnin -4865 >>Turn in Serpent Wild
     .target Motega Firemane
 step
     .goto Thousand Needles,21.54,32.35
-    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
     .accept 5062 >>Accept Sacred Fire (level 24)
     .target Motega Firemane
     .isQuestTurnedIn 4865
     .maxlevel 34
 step
     .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
     .turnin 4542 >>Turn in Message to Freewind Post
     .target Cliffwatcher Longhorn
 step
     .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
     .accept 4841 >>Accept Pacify the Centaur
     .target Cliffwatcher Longhorn
     .maxlevel 32
@@ -81,12 +81,12 @@ step
     .maxlevel 32
 step
     .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
     .turnin -4841,1 >>Turn in Pacify the Centaur
     .target Cliffwatcher Longhorn
 step
     .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
     .accept 5064 >>Accept Grimtotem Spying (level 24)
     .target Cliffwatcher Longhorn
     .isQuestTurnedIn 4841
@@ -117,7 +117,7 @@ step
     .maxlevel 35
 step
     .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
     .turnin -5064,1 >>Turn in Grimtotem Spying
     .target Cliffwatcher Longhorn
 step
@@ -151,7 +151,7 @@ step
     .maxlevel 35
 step
     .goto Thousand Needles,21.54,32.35
-    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
     .turnin -5088,1 >>Turn in Arikara
     .target Motega Firemane
 step

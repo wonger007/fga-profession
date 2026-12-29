@@ -19,13 +19,13 @@ step
     +On my way
 step
     .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
     .turnin -1137,1 >>Turn in News for Fizzle if you have it
     .target Fizzle Brassbolts
     .isOnQuest 1137
 step
     .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r in the Shimmering Flats
     .accept 1187 >>Accept Razzeric's Tweaking
     .target Razzeric
     *Only if you have done The Eighteenth Pilot (1186, in the 31-35 guide)
@@ -33,26 +33,26 @@ step
     .maxlevel 51
 step
     .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r in the Shimmering Flats
     .turnin -1189,1 >>Turn in Safety First if you have it
     .target Razzeric
     .isOnQuest 1189
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .accept 1190 >>Accept Keeping Pace
     .target Pozzik
     *Only if you have done News for Fizzle (1137, starts in Badlands)
     .isQuestTurnedIn 1137
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
     .target Kravel Koalbeard
     .isOnQuest 1117
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .accept 1118 >>Accept Back to Booty Bay
     .target Kravel Koalbeard
     *Back to Booty Bay: keep it, you turn it in when you go to Crank Fizzlebub in Stranglethorn Vale
@@ -76,19 +76,19 @@ step
     .maxlevel 51
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .turnin 1194 >>Turn in Rizzle's Schematics
     .target Pozzik
     .isOnQuest 1194
 step
     .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r in the Shimmering Flats
     .turnin -1187,1 >>Turn in Razzeric's Tweaking
     .target Razzeric
     .isOnQuest 1187
 step
     .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r in the Shimmering Flats
     .accept 1188 >>Accept Safety First
     .target Razzeric
     *Safety First: keep it, you turn it in when you go to Shreev in Tanaris

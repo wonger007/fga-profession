@@ -8,17 +8,17 @@
 
 step
     .goto Redridge Mountains,25.79,46.44
-    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
+    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r in Lakeshire
     .accept 95772 >>Accept Songblade Search
     .target Dorin Songblade
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .accept 484 >>Accept Young Crocolisk Skins
     .target James Halloran
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
 step
@@ -33,7 +33,7 @@ step
     .mob Mosshide Mongrel
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin 276 >>Turn in Tramping Paws
     .accept 277 >>Accept Fire Taboo
     .target Rethiel the Greenwarden
@@ -51,7 +51,7 @@ step
     .mob Young Wetlands Crocolisk
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin 277 >>Turn in Fire Taboo
     .accept 275 >>Accept Blisters on the Land
     .target Rethiel the Greenwarden
@@ -62,7 +62,7 @@ step
     .mob Fen Creeper
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin 275 >>Turn in Blisters on the Land
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
@@ -74,18 +74,18 @@ step
     .mob Highland Horror
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin 95646 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .turnin 484 >>Turn in Young Crocolisk Skins
     .accept 98815 >>Accept Highland Hides
     .target James Halloran
 step
     .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .accept 95647 >>Accept Lost in the Thicket Things
     .target Caitlin Grassman
 step
@@ -160,21 +160,21 @@ step
     .complete 98824,1
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .turnin 98815 >>Turn in Highland Hides
     .target James Halloran
 step
     .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .turnin 95809 >>Turn in Heartwoven
     .target Caitlin Grassman
 step
     .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
     .turnin 98824 >>Turn in Prehistoric Prism
     .target High Explorer Magellas
 step
     .goto Redridge Mountains,25.79,46.44
-    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r
+    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r in Lakeshire
     .turnin 95795 >>Turn in Fallen in the Fen
     .target Dorin Songblade

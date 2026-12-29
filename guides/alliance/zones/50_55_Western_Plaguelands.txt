@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin -5091,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .turnin -5066,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .turnin -5090,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
@@ -33,18 +33,18 @@ step
     *Little Pamela: keep it, you turn it in when you go to Pamela Redpath in Eastern Plaguelands
 step
     .goto Western Plaguelands,49.89,78.04
-    >>In Sorrow Hill: Kill 10 |cRXP_ENEMY_Slavering Ghoul|r (Clear the Way)
+    >>Kill 10 |cRXP_ENEMY_Slavering Ghoul|r (Clear the Way)
     .complete 5092,2
     .mob Slavering Ghoul
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
     .turnin -5050,1 >>Turn in Good Luck Charm if you have it
     .accept 5021 >>Accept Better Late Than Never
     .target Janice Felstone
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
     .accept 5051 >>Accept Two Halves Become One
     .target Janice Felstone
     *Only if you have done Good Luck Charm (5050, starts in Stormwind City)
@@ -57,7 +57,7 @@ step
     .isOnQuest 5051
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
     .turnin 5051 >>Turn in Two Halves Become One
     .target Janice Felstone
     .isOnQuest 5051
@@ -74,13 +74,13 @@ step
     .mob Skeletal Flayer
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin 5092 >>Turn in Clear the Way
     .accept 5215 >>Accept The Scourge Cauldrons
     .target Commander Ashlam Valorfist
 step
     .goto Western Plaguelands,42.97,84.50
-    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r
+    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r at Chillwind Camp
     .turnin 5215 >>Turn in The Scourge Cauldrons
     .accept 5216 >>Accept Target: Felstone Field
     .target High Priestess MacDonnell
@@ -96,18 +96,18 @@ step
     .accept 5217 >>Accept Return to Chillwind Camp
 step
     .goto Western Plaguelands,42.97,84.50
-    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r
+    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r at Chillwind Camp
     .turnin 5217 >>Turn in Return to Chillwind Camp
     .accept 5219 >>Accept Target: Dalson's Tears
     .target High Priestess MacDonnell
 step
     .goto Western Plaguelands,43.42,84.83
-    >>Talk to |cRXP_FRIENDLY_Nathaniel Dumah|r
+    >>Talk to |cRXP_FRIENDLY_Nathaniel Dumah|r at Chillwind Camp
     .accept 5903 >>Accept A Plague Upon Thee
     .target Nathaniel Dumah
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .accept 4984 >>Accept The Wildlife Suffers Too (level 51)
     .target Mulgris Deepriver
 step
@@ -136,20 +136,20 @@ step
     .accept 5220 >>Accept Return to Chillwind Camp
 step
     .goto Western Plaguelands,42.97,83.55
-    >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r
+    >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r at Chillwind Camp
     .turnin -6028,1 >>Turn in The Everlook Report if you have it
     .accept 5401 >>Accept Argent Dawn Commission
     .turnin 5401 >>Turn in Argent Dawn Commission
     .target Argent Officer Pureheart
 step
     .goto Western Plaguelands,42.97,84.50
-    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r
+    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r at Chillwind Camp
     .turnin 5220 >>Turn in Return to Chillwind Camp
     .accept 5222 >>Accept Target: Writhing Haunt
     .target High Priestess MacDonnell
 step
     .goto Western Plaguelands,43.42,84.83
-    >>Talk to |cRXP_FRIENDLY_Nathaniel Dumah|r
+    >>Talk to |cRXP_FRIENDLY_Nathaniel Dumah|r at Chillwind Camp
     .turnin 5903 >>Turn in A Plague Upon Thee
     .accept 5904 >>Accept A Plague Upon Thee
     .target Nathaniel Dumah
@@ -165,7 +165,7 @@ step
     .accept 5223 >>Accept Return to Chillwind Camp
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .turnin 4984 >>Turn in The Wildlife Suffers Too
     .target Mulgris Deepriver
 step
@@ -189,12 +189,12 @@ step
     .turnin 5058 >>Turn in Mrs. Dalson's Diary
 step
     .goto Western Plaguelands,43.42,84.83
-    >>Talk to |cRXP_FRIENDLY_Nathaniel Dumah|r
+    >>Talk to |cRXP_FRIENDLY_Nathaniel Dumah|r at Chillwind Camp
     .turnin 6389 >>Turn in A Plague Upon Thee
     .target Nathaniel Dumah
 step
     .goto Western Plaguelands,42.97,84.50
-    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r
+    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r at Chillwind Camp
     .turnin 5223 >>Turn in Return to Chillwind Camp
     .target High Priestess MacDonnell
 step
@@ -203,18 +203,18 @@ step
     .xp 53
 step
     .goto Western Plaguelands,42.97,84.50
-    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r
+    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r at Chillwind Camp
     .accept 5225 >>Accept Target: Gahrron's Withering
     .target High Priestess MacDonnell
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .accept 5097 >>Accept All Along the Watchtowers
     .target Commander Ashlam Valorfist
     *All Along the Watchtowers: needed for quests in Scholomance
 step
     .goto Western Plaguelands,42.97,83.55
-    >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r
+    >>Talk to |cRXP_FRIENDLY_Argent Officer Pureheart|r at Chillwind Camp
     .accept 92842 >>Accept A Cousin Abroad (level 55)
     .target Argent Officer Pureheart
     *A Cousin Abroad: keep it, you turn it in when you go to Quintus Wainworth in Mount Hyjal
@@ -256,19 +256,19 @@ step
     .target Andorhal Tower Two
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin -5941,1 >>Turn in Return to Chromie if you have it
     .accept 4971 >>Accept A Matter of Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 5153 >>Turn in A Strange Historian
     .target Chromie
     .isOnQuest 5153
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .accept 5154 >>Accept The Annals of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5153
@@ -280,14 +280,14 @@ step
     .target Andorhal Tower One
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin 5097 >>Turn in All Along the Watchtowers
     .accept 5533 >>Accept Scholomance (level 55)
     .target Commander Ashlam Valorfist
     *Scholomance: needed for quests in Scholomance
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     .turnin -5801,1 >>Turn in Fire Plume Forged if you have it
     .turnin 5533 >>Turn in Scholomance
     .accept 5537 >>Accept Skeletal Fragments (level 55)
@@ -313,7 +313,7 @@ step
     .mob Temporal Parasite
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .accept 4985 >>Accept The Wildlife Suffers Too
     .target Mulgris Deepriver
 step
@@ -359,25 +359,25 @@ step
     .mob Scarlet Hunter
 step
     .goto Western Plaguelands,53.73,64.66
-    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r
+    >>Talk to |cRXP_FRIENDLY_Mulgris Deepriver|r at the Writhing Haunt
     .turnin 4985 >>Turn in The Wildlife Suffers Too
     .accept 4986 >>Accept Glyphed Oaken Branch
     .target Mulgris Deepriver
     *Glyphed Oaken Branch: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
 step
     .goto Western Plaguelands,42.97,84.50
-    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r
+    >>Talk to |cRXP_FRIENDLY_High Priestess MacDonnell|r at Chillwind Camp
     .turnin 5226 >>Turn in Return to Chillwind Camp
     .target High Priestess MacDonnell
 step
     .goto Western Plaguelands,42.70,84.03
-    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .accept 5237 >>Accept Mission Accomplished!
     .turnin 5237 >>Turn in Mission Accomplished!
     .target Commander Ashlam Valorfist
 step
     .goto Western Plaguelands,42.66,83.77
-    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Arbington|r at Chillwind Camp
     .turnin 5537 >>Turn in Skeletal Fragments
     .accept 5538 >>Accept Mold Rhymes With... (level 55)
     .target Alchemist Arbington
@@ -386,20 +386,20 @@ step
     *Mold Rhymes With...: needed for quests in Scholomance
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 5154 >>Turn in The Annals of Darrowshire
     .target Chromie
     .isOnQuest 5154
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .accept 5210 >>Accept Brother Carlin
     .target Chromie
     *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands
     .isQuestTurnedIn 5154
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 4971 >>Turn in A Matter of Time
     .accept 4972 >>Accept Counting Out Time
     .target Chromie
@@ -409,7 +409,7 @@ step
     .complete 4972,1
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r
+    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
     .turnin 4972 >>Turn in Counting Out Time
     .target Chromie
 step

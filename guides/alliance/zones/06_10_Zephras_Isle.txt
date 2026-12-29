@@ -13,7 +13,7 @@ step
     .xp 6
 step
     .goto 2521,65.96,74.31
-    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r
+    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
     .accept 94896 >>Accept Aid For The Refugees (level 8)
     .accept 94897 >>Accept The Fate of a Loved One (level 8)
     .target Ealaane Nimbuswalker
@@ -25,7 +25,7 @@ step
     .target Lotheluum Starbreeze
 step
     .goto 2521,62.10,73.34
-    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r in Valanaar
     .accept 92679 >>Accept Blood Tithe
     .target Alvarion Windfield
 step
@@ -35,7 +35,7 @@ step
     .target Alvarion Windfield
 step
     .goto 2521,60.64,72.66
-    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r
+    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r in Valanaar
     .accept 93317 >>Accept Crab Season
     .target Nyalah Brightfire
     .maxlevel 14
@@ -80,13 +80,13 @@ step
     .maxlevel 14
 step
     .goto 2521,45.24,45.18
-    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r
+    >>Talk to |cRXP_FRIENDLY_Danarii Bellowveil|r in Shen'dar Village
     .turnin -93318,1 >>Turn in WANTED: Vulgara the Insatiable
     .target Danarii Bellowveil
     .isOnQuest 93318
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 93948 >>Accept Deliver the Signet
     .target Constable Aonda
     *Only if you have done Havoc in the Highlands (92550, in the 1-5 guide); A Last Request (93927, in the 1-5 guide)
@@ -94,7 +94,7 @@ step
     .isQuestTurnedIn 93927
 step
     .goto 2521,45.67,45.50
-    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r
+    >>Talk to |cRXP_FRIENDLY_Constable Aonda|r in Shen'dar Village
     .accept 92701 >>Accept To Valanaar
     .target Constable Aonda
     *Only if you have done Havoc in the Highlands (92550, in the 1-5 guide); A Last Request (93927, in the 1-5 guide)
@@ -115,13 +115,13 @@ step
     .maxlevel 16
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
     .turnin 94484 >>Turn in Unnerving Silence
     .target Elegael Thornpaw
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .accept 94486 >>Accept Feathers for Binding (level 8)
     .accept 94487 >>Accept Unwanted and Unworthy (level 8)
     .target Elegael Thornpaw
@@ -143,32 +143,32 @@ step
     .maxlevel 16
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .turnin -94487,1 >>Turn in Unwanted and Unworthy
     .turnin -94486,1 >>Turn in Feathers for Binding
     .target Elegael Thornpaw
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .turnin 93948 >>Turn in Deliver the Signet
     .target Talaanis Shadowsong
     .isOnQuest 93948
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .accept 93949 >>Accept Bugged
     .target Valennia Stormfist
     .isQuestTurnedIn 93948
     .maxlevel 13
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .turnin 92701 >>Turn in To Valanaar
     .target Valennia Stormfist
     .isOnQuest 92701
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .accept 92699 >>Accept The Supreme Magister
     .target Valennia Stormfist
     .isQuestTurnedIn 92701
@@ -268,12 +268,12 @@ step
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .turnin 92679 >>Turn in Blood Tithe
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .accept 92682 >>Accept Make Yourself Useful
     .accept 92683 >>Accept Flutterfly Dust
     .accept 92684 >>Accept Ornery Ornery Galestriders
@@ -309,7 +309,7 @@ step
     .maxlevel 14
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .turnin 92698 >>Turn in What Is My Purpose?
     .turnin -92682,1 >>Turn in Make Yourself Useful
     .turnin -92683,1 >>Turn in Flutterfly Dust
@@ -317,7 +317,7 @@ step
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .accept 92685 >>Accept The Hills Have Eyes
     .target Aamelia Windfield
     .isQuestTurnedIn 92682
@@ -333,12 +333,12 @@ step
     .maxlevel 14
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .turnin -92685,1 >>Turn in The Hills Have Eyes
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .accept 92693 >>Accept Standing Our Ground
     .target Aamelia Windfield
     .isQuestTurnedIn 92685
@@ -359,12 +359,12 @@ step
     .maxlevel 14
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .turnin -92693,1 >>Turn in Standing Our Ground
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .accept 92703 >>Accept Deliver the News
     .target Aamelia Windfield
     .isQuestTurnedIn 92693
@@ -377,12 +377,12 @@ step
     .maxlevel 16
 step
     .goto 2521,60.64,72.66
-    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r
+    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r in Valanaar
     .turnin -93317,1 >>Turn in Crab Season
     .target Nyalah Brightfire
 step
     .goto 2521,62.10,73.34
-    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r
+    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r in Valanaar
     .turnin -92703 >>Turn in Deliver the News
     .target Alvarion Windfield
 step
@@ -400,13 +400,13 @@ step
     .maxlevel 16
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .turnin -93949,1 >>Turn in Bugged
     .target Valennia Stormfist
     .isOnQuest 93949
 step
     .goto 2521,65.96,74.31
-    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r
+    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
     .turnin -94897,1 >>Turn in The Fate of a Loved One
     .turnin -94896,1 >>Turn in Aid For The Refugees
     .target Ealaane Nimbuswalker
@@ -462,32 +462,32 @@ step
     .maxlevel 18
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .turnin -92860 >>Turn in In Service of Zephras
     .target Valennia Stormfist
     .isOnQuest 92860
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .accept 93320 >>Accept Tower Defense
     .target Valennia Stormfist
     .isQuestTurnedIn 92860
 step
     .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .turnin -93320 >>Turn in Tower Defense
     .target Yorana Windyreed
     .isOnQuest 93320
 step
     .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .accept 92642 >>Accept Disrupting Logistics
     .target Yorana Windyreed
     .isQuestTurnedIn 93320
     .maxlevel 16
 step
     .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .accept 92645 >>Accept Breaking the Breaker
     .target Yorana Windyreed
     .isQuestTurnedIn 93320
@@ -513,44 +513,44 @@ step
     .maxlevel 16
 step
     .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .turnin -92645,1 >>Turn in Breaking the Breaker
     .target Yorana Windyreed
     .isOnQuest 92645
 step
     .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .turnin -92642,1 >>Turn in Disrupting Logistics
     .target Yorana Windyreed
     .isOnQuest 92642
 step
     .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .accept 92880 >>Accept Return to Valanaar
     .target Yorana Windyreed
     .isQuestTurnedIn 92642
     .isQuestTurnedIn 92645
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .turnin -92880 >>Turn in Return to Valanaar
     .target Valennia Stormfist
     .isOnQuest 92880
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .accept 92881 >>Accept The High Elder's Request
     .target Valennia Stormfist
     .isQuestTurnedIn 92880
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .turnin -92881 >>Turn in The High Elder's Request
     .target Talaanis Shadowsong
     .isOnQuest 92881
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .accept 92643 >>Accept The Turncoat
     .target Talaanis Shadowsong
     .isQuestTurnedIn 92881
@@ -578,7 +578,7 @@ step
     .isQuestTurnedIn 92643
 step
     .goto 2521,53.96,38.90
-    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r
+    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r in Shadowgale Forest
     .accept 93159 >>Accept The Strange Hermit
     .target Strange Hermit
 step
@@ -588,12 +588,12 @@ step
     .target Strange Hermit
 step
     .goto 2521,53.96,38.90
-    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r
+    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r in Shadowgale Forest
     .turnin 93159 >>Turn in The Strange Hermit
     .target Strange Hermit
 step
     .goto 2521,53.96,38.90
-    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r
+    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r in Shadowgale Forest
     .accept 93160 >>Accept The Forest's Bounty
     .accept 93172 >>Accept Free the Hollows
     .target Strange Hermit
@@ -607,7 +607,7 @@ step
     .maxlevel 18
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .accept 94485 >>Accept Tears of the Lady
     .target Elegael Thornpaw
     .maxlevel 17
@@ -619,12 +619,12 @@ step
     .maxlevel 17
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .turnin -94485,1 >>Turn in Tears of the Lady
     .target Elegael Thornpaw
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .accept 94488 >>Accept The Ties That Bind
     .target Elegael Thornpaw
     .isQuestTurnedIn 94485
@@ -633,7 +633,7 @@ step
     .maxlevel 16
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .accept 94489 >>Accept The Wounds of Betrayal
     .target Elegael Thornpaw
     .isQuestTurnedIn 94485
@@ -678,14 +678,14 @@ step
     .maxlevel 18
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .turnin -94488,1 >>Turn in The Ties That Bind
     .turnin -94490 >>Turn in Ripped Missive
     .turnin -94489,1 >>Turn in The Wounds of Betrayal
     .target Elegael Thornpaw
 step
     .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .accept 94491 >>Accept The Fate of the Den
     .target Elegael Thornpaw
     .isQuestTurnedIn 94490
@@ -704,19 +704,19 @@ step
     .maxlevel 18
 step
     .goto 2521,53.96,38.90
-    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r
+    >>Talk to |cRXP_FRIENDLY_Strange Hermit|r in Shadowgale Forest
     .turnin -93160,1 >>Turn in The Forest's Bounty
     .turnin -93172,1 >>Turn in Free the Hollows
     .target Strange Hermit
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .turnin -92644 >>Turn in Unfortunate News
     .target Talaanis Shadowsong
     .isOnQuest 92644
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .accept 94568 >>Accept The Cult's True Plans
     .target Talaanis Shadowsong
     .isQuestTurnedIn 92644
@@ -728,13 +728,13 @@ step
     .isOnQuest 94568
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .turnin -94568 >>Turn in The Cult's True Plans
     .target Talaanis Shadowsong
     .isOnQuest 94568
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .accept 92640 >>Accept Desperate Times
     .target Talaanis Shadowsong
     .isQuestTurnedIn 94568
@@ -764,13 +764,13 @@ step
     .isOnQuest 92640
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .turnin -92640 >>Turn in Desperate Times
     .target Valennia Stormfist
     .isOnQuest 92640
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
     .accept 93065 >>Accept Prepare for Battle
     .target Valennia Stormfist
     .isQuestTurnedIn 92640
@@ -825,25 +825,25 @@ step
     .maxlevel 17
 step
     .goto 2521,63.79,50.54
-    >>Talk to |cRXP_FRIENDLY_Hyusaa Quickbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Hyusaa Quickbreeze|r at the Shrine of Akir
     .turnin -92947,1 >>Turn in Making Our Move
     .target Hyusaa Quickbreeze
     .isOnQuest 92947
 step
     .goto 2521,63.79,50.54
-    >>Talk to |cRXP_FRIENDLY_Hyusaa Quickbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Hyusaa Quickbreeze|r at the Shrine of Akir
     .accept 93958 >>Accept The Inner Sanctum
     .target Hyusaa Quickbreeze
     .isQuestTurnedIn 92947
 step
     .goto 2521,65.19,50.35
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in the Gustberry Lowlands
     .turnin -93958 >>Turn in The Inner Sanctum
     .target Valennia Stormfist
     .isOnQuest 93958
 step
     .goto 2521,65.19,50.35
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in the Gustberry Lowlands
     .accept 93835 >>Accept Confront Lorthuna
     .target Valennia Stormfist
     .isQuestTurnedIn 93958
@@ -879,13 +879,13 @@ step
     .isOnQuest 94369
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .turnin -94369 >>Turn in The Fate of Zephras
     .target Talaanis Shadowsong
     .isOnQuest 94369
 step
     .goto 2521,66.17,76.51
-    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .accept 93089 >>Accept What Comes Next
     .target Talaanis Shadowsong
     .isQuestTurnedIn 94369

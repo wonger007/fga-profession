@@ -56,14 +56,14 @@ step
     .target Gryphon Master Talonaxe
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
-    >>Talk to |cRXP_FRIENDLY_Fahrad|r
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor
     .accept 80526 >>Accept Fool Me Twice (level 45) << Rogue
     .turnin 80526 >>Turn in Fool Me Twice << Rogue
     .accept 80411 >>Accept The Talisman of Kazdor (level 45) << Rogue
     .target Fahrad
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96770 >>Accept The Witch Doctor's Head
     .target Archmage Lan'dalock
 step
@@ -78,13 +78,13 @@ step << Mage
     .target Garion Wendell
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
     .turnin 2990 >>Turn in Thadius Grimshade
     .accept 2991 >>Accept Nekrum's Medallion (level 40)
     .target Thadius Grimshade
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3520 >>Accept Screecher Spirits (level 40)
     .target Yeh'kinya
 step << Mage
@@ -108,28 +108,28 @@ step
     .target Tabetha
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .accept 2770 >>Accept Gahz'rilla (level 40)
     .target Wizzle Brassbolts
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3520 >>Turn in Screecher Spirits
     .accept 3527 >>Accept The Prophecy of Mosh'aru (level 40)
     .target Yeh'kinya
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .accept 2768 >>Accept Divino-matic Rod (level 40)
     .target Chief Engineer Bilgewhizzle
 step
     .goto Tanaris,51.41,28.75
-    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
     .accept 3042 >>Accept Troll Temper (level 40)
     .target Trenton Lighthammer
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 2865 >>Accept Scarab Shells (level 40)
     .target Tran'rek
 step
@@ -214,27 +214,27 @@ step << Rogue
     .complete -80411,1
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .turnin 2865 >>Turn in Scarab Shells
     .target Tran'rek
 step
     .goto Tanaris,51.41,28.75
-    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
     .turnin 3042 >>Turn in Troll Temper
     .target Trenton Lighthammer
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .turnin 2768 >>Turn in Divino-matic Rod
     .target Chief Engineer Bilgewhizzle
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3527 >>Turn in The Prophecy of Mosh'aru
     .target Yeh'kinya
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .turnin 2770 >>Turn in Gahz'rilla
     .target Wizzle Brassbolts
 step
@@ -244,7 +244,7 @@ step
     .target Tabetha
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
     .turnin 2991 >>Turn in Nekrum's Medallion
     .target Thadius Grimshade
 step << Mage
@@ -255,12 +255,12 @@ step << Mage
     .mob Primitive Owlbeast
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
-    >>Talk to |cRXP_FRIENDLY_Fahrad|r
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor
     .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
     .target Fahrad
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .turnin 96770 >>Turn in The Witch Doctor's Head
     .target Archmage Lan'dalock
 step << Mage

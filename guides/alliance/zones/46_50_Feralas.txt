@@ -21,20 +21,20 @@ step
     +On my way
 step
     .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
     .turnin -2943,1 >>Turn in Return to Troyas if you have it
     .target Troyas Moonbreeze
     .isOnQuest 2943
 step
     .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
     .accept 2879 >>Accept The Stave of Equinex
     .target Troyas Moonbreeze
     *Only if you have done Return to Troyas (2943, starts in Teldrassil)
     .isQuestTurnedIn 2943
 step
     .goto Feralas,30.97,43.49
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r in Feathermoon Stronghold
     .accept 3788 >>Accept Jonespyre's Request (level 47)
     .target Innkeeper Shyria
     *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
@@ -110,19 +110,19 @@ step
     .isOnQuest 3909
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
     .turnin -3787,1 >>Turn in Jonespyre's Request if you have it
     .target Quintis Jonespyre
     .isOnQuest 3787
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
     .turnin 3788 >>Turn in Jonespyre's Request
     .target Quintis Jonespyre
     .isOnQuest 3788
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
     .accept 3791 >>Accept The Mystery of Morrowgrain (level 47)
     .target Quintis Jonespyre
     *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
@@ -136,19 +136,19 @@ step
     .isOnQuest 3791
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
     .turnin 3791 >>Turn in The Mystery of Morrowgrain
     .target Quintis Jonespyre
     .isOnQuest 3791
 step
     .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
     .turnin 2942 >>Turn in The Morrow Stone
     .target Troyas Moonbreeze
     .isOnQuest 2942
 step
     .goto Feralas,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r in Feathermoon Stronghold
     .accept 3445 >>Accept The Sunken Temple
     .target Angelas Moonbreeze
     *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris

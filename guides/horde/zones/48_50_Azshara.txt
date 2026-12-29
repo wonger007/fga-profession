@@ -18,12 +18,12 @@ step
     +On my way
 step
     .goto Azshara,22.26,51.48
-    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r in Valormok
     .accept 3505 >>Accept Betrayed
     .target Ag'tor Bloodfist
 step
     .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .turnin -3564,1 >>Turn in Andron's Payment to Jediga if you have it
     .turnin -3562,1 >>Turn in Magatha's Payment to Jediga if you have it
     .turnin -3563,1 >>Turn in Jes'rimon's Payment to Jediga if you have it
@@ -34,7 +34,7 @@ step
     .target Jediga
 step
     .goto Azshara,22.46,51.89
-    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
     .accept 91568 >>Accept Long Walks on the Beach
     .accept 91569 >>Accept Blue Gold
     .target Izvi Gildfizz
@@ -91,7 +91,7 @@ step
     .isOnQuest 3568
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .accept 86746 >>Accept The Legashi Threat
     .target Ekkal
     *The Legashi Threat: needed for quests in Blackmaw Hold
@@ -102,7 +102,7 @@ step
     .target Furze
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86799 >>Turn in Encroaching Corruption
     .accept 86804 >>Accept An Unlikely Source
     .target Elder Bramblesnap
@@ -203,20 +203,20 @@ step
     .mob Spitelash Siren
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .turnin 86746 >>Turn in The Legashi Threat
     .accept 86752 >>Accept Report to Rageroar
     .target Ekkal
     *Report to Rageroar: needed for quests in Blackmaw Hold
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86927 >>Turn in Running Firewater
     .accept 86812 >>Accept Transmuted Tincture
     .target Elder Bramblesnap
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86752 >>Turn in Report to Rageroar
     .accept 86791 >>Accept Missing Blackmaw Scouts
     .target Gatekeeper Rageroar
@@ -270,7 +270,7 @@ step
     .mob Mosshoof Courser
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86812 >>Turn in Transmuted Tincture
     .accept 86813 >>Accept Potential Panacea
     .target Elder Bramblesnap
@@ -282,12 +282,12 @@ step
     .target Furze
 step
     .goto Azshara,41.67,19.54
-    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86813 >>Turn in Potential Panacea
     .target Elder Bramblesnap
 step
     .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .turnin 3517 >>Turn in Stealing Knowledge
     .accept 3518 >>Accept Delivery to Magatha Grimtotem
     .accept 3541 >>Accept Delivery to Jes'rimon
@@ -305,12 +305,12 @@ step
     .target Archmage Xylem
 step
     .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .turnin 3565 >>Turn in Xylem's Payment to Jediga
     .target Jediga
 step
     .goto Azshara,22.46,51.89
-    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
     .turnin 91569 >>Turn in Blue Gold
     .turnin 91568 >>Turn in Long Walks on the Beach
     .turnin 91607 >>Turn in Pay Dirt!

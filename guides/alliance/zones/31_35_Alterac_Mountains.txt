@@ -57,12 +57,12 @@ step
     *Encrypted Letter: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
 step
     .goto Hillsbrad Foothills,48.14,59.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r in Southshore
     .turnin 510 >>Turn in Foreboding Plans
     .target Magistrate Henry Maleb
 step
     .goto Hillsbrad Foothills,48.14,59.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r in Southshore
     .accept 512 >>Accept Noble Deaths
     .target Magistrate Henry Maleb
     .maxlevel 45
@@ -130,13 +130,13 @@ step
     .maxlevel 47
 step
     .goto Alterac Mountains,14.16,59.73
-    >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r in the City of Dalaran
     .turnin -602,1 >>Turn in Magical Analysis if you have it
     .target Archmage Ansirem Runeweaver
     .isOnQuest 602
 step
     .goto Alterac Mountains,14.16,59.73
-    >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Ansirem Runeweaver|r in the City of Dalaran
     .accept 603 >>Accept Ansirem's Key (level 32)
     .target Archmage Ansirem Runeweaver
     *Ansirem's Key: keep it, you turn it in when you go to Catelyn the Blade in Stranglethorn Vale

@@ -34,7 +34,7 @@ step
     .isQuestTurnedIn 335
 step
     .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
     *The Stockade Riots: done inside The Stockade. Pick it up now, finish it with a group
@@ -43,13 +43,13 @@ step
     .maxlevel 36
 step
     .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .accept 392 >>Accept The Curious Visitor
     .target Warden Thelwater
     .isQuestTurnedIn 391
 step
     .goto Stormwind City,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .accept 98219 >>Accept The Shamed Lieutenant
     .target Lord Grayson Shadowbreaker
     *The Shamed Lieutenant: keep it, you turn it in when you go to Lieutenant Farren Orinelle in Hillsbrad Foothills
@@ -88,13 +88,13 @@ step
     .isQuestTurnedIn 392
 step
     .goto Stormwind City,59.73,33.78
-    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin -322,1 >>Turn in Blessed Arm if you have it
     .target Grimand Elmore
     .isOnQuest 322
 step
     .goto Stormwind City,59.73,33.78
-    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .accept 325 >>Accept Armed and Ready
     .target Grimand Elmore
     *Armed and Ready: keep it, you turn it in when you go to Sven Yorgen in Duskwood
@@ -128,19 +128,19 @@ step
     .maxlevel 38
 step
     .goto Stormwind City,80.24,44.07
-    >>Talk to |cRXP_FRIENDLY_Bishop DeLavey|r
+    >>Talk to |cRXP_FRIENDLY_Bishop DeLavey|r in Stormwind Keep
     .turnin 1274 >>Turn in The Missing Diplomat
     .accept 1241 >>Accept The Missing Diplomat (level 28)
     .target Bishop DeLavey
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .turnin -393 >>Turn in Shadow of the Past
     .target Master Mathias Shaw
     .isOnQuest 393
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .accept 350 >>Accept Look to an Old Friend
     .target Master Mathias Shaw
     .isQuestTurnedIn 393
@@ -189,13 +189,13 @@ step
     .target Jorgen
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .turnin -394 >>Turn in The Head of the Beast
     .target Master Mathias Shaw
     .isOnQuest 394
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .accept 395 >>Accept Brotherhood's End
     .target Master Mathias Shaw
     .isQuestTurnedIn 394
@@ -301,7 +301,7 @@ step
     .maxlevel 41
 step
     .goto Stormwind City,50.50,87.47
-    >>Talk to |cRXP_FRIENDLY_Archmage Malin|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Malin|r in the Mage Quarter
     .accept 690 >>Accept Malin's Request
     .target Archmage Malin
     *Malin's Request: keep it, you turn it in when you go to Skuerto in Arathi Highlands
@@ -313,14 +313,14 @@ step
     *James Hyal: keep it, you turn it in when you go to Vincent Hyal in Wetlands
 step
     .goto Stormwind City,51.79,93.64
-    >>Talk to |cRXP_FRIENDLY_Angus Stern|r
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
     .accept 1271 >>Accept Feast at the Blue Recluse
     .target Angus Stern
     *Only if you have done Stinky's Escape (1222, starts in Dustwallow Marsh)
     .isQuestTurnedIn 1222
 step
     .goto Stormwind City,51.79,93.64
-    >>Talk to |cRXP_FRIENDLY_Angus Stern|r
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
     .turnin 1271 >>Turn in Feast at the Blue Recluse
     .target Angus Stern
     .isOnQuest 1271
@@ -330,26 +330,26 @@ step
     .xp 35
 step
     .goto Stormwind City,51.79,93.64
-    >>Talk to |cRXP_FRIENDLY_Angus Stern|r
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
     .accept 1260 >>Accept Morgan Stern
     .target Angus Stern
     *Morgan Stern: keep it, you turn it in when you go to Morgan Stern in Dustwallow Marsh
 step
     .goto Stormwind City,50.50,87.47
-    >>Talk to |cRXP_FRIENDLY_Archmage Malin|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Malin|r in the Mage Quarter
     .turnin -697,1 >>Turn in Malin's Request if you have it
     .target Archmage Malin
     .isOnQuest 697
 step
     .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
     .turnin -337,1 >>Turn in An Old History Book if you have it
     .turnin -542,1 >>Turn in Return to Milton if you have it
     .target Milton Sheaf
     .isOnQuest 337,542
 step
     .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
     .accept 538 >>Accept Southshore
     .target Milton Sheaf
     *Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills

@@ -9,14 +9,14 @@
 
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .accept 958 >>Accept Tools of the Highborne (level 9)
     .accept 954 >>Accept Bashal'Aran
     .target Thundris Windweaver
     .maxlevel 17
 step
     .goto Darkshore,36.97,44.13
-    >>Talk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r
+    >>Talk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r in Auberdine, in the inn
     .accept 983 >>Accept Buzzbox 827
     .target Wizbang Cranktoggle
     .maxlevel 15
@@ -68,7 +68,7 @@ step
     .maxlevel 17
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .turnin -958,1 >>Turn in Tools of the Highborne
     .target Thundris Windweaver
 step
@@ -90,12 +90,12 @@ step
     .maxlevel 17
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .turnin -954,1 >>Turn in Bashal'Aran
     .target Asterion
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .accept 955 >>Accept Bashal'Aran
     .target Asterion
     .isQuestTurnedIn 954
@@ -110,7 +110,7 @@ step
     .maxlevel 17
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .turnin -955,1 >>Turn in Bashal'Aran
     .target Asterion
 step
@@ -119,7 +119,7 @@ step
     .xp 10
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .accept 956 >>Accept Bashal'Aran
     .target Asterion
     .isQuestTurnedIn 955
@@ -133,12 +133,12 @@ step
     .maxlevel 18
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .turnin -956,1 >>Turn in Bashal'Aran
     .target Asterion
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .accept 957 >>Accept Bashal'Aran
     .target Asterion
     .isQuestTurnedIn 956
@@ -150,13 +150,13 @@ step
     .maxlevel 18
 step << NightElf
     .goto Darkshore,36.77,44.28
-    >>Talk to |cRXP_FRIENDLY_Laird|r
+    >>Talk to |cRXP_FRIENDLY_Laird|r in Auberdine, in or next to the inn
     .turnin -6342,1 >>Turn in Flight to Auberdine if you have it << NightElf
     .target Laird
     .isOnQuest 6342
 step << NightElf
     .goto Darkshore,36.77,44.28
-    >>Talk to |cRXP_FRIENDLY_Laird|r
+    >>Talk to |cRXP_FRIENDLY_Laird|r in Auberdine, in or next to the inn
     .accept 6343 >>Accept Return to Nessa << NightElf
     .target Laird
     *Return to Nessa: keep it, you turn it in when you go to Nessa Shadowsong in Teldrassil
@@ -178,11 +178,11 @@ step
     .maxlevel 18
 step
     .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .turnin -98025,1 >>Turn in WANTED: Jai'vhanel
     .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,44.17,36.29
-    >>Talk to |cRXP_FRIENDLY_Asterion|r
+    >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .turnin -957,1 >>Turn in Bashal'Aran
     .target Asterion

@@ -46,7 +46,7 @@ step
     .isOnQuest 79976
 step
     .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
     .turnin -634,1 >>Turn in Plea to the Alliance if you have it
     .target Captain Nials
     .isOnQuest 634
@@ -56,7 +56,7 @@ step
     .xp 30
 step
     .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
     .accept 681 >>Accept Northfold Manor
     .target Captain Nials
     .maxlevel 38
@@ -86,18 +86,18 @@ step
     .maxlevel 38
 step
     .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
     .turnin -681,1 >>Turn in Northfold Manor
     .target Captain Nials
 step
     .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .turnin -690,1 >>Turn in Malin's Request if you have it
     .target Skuerto
     .isOnQuest 690
 step
     .goto Arathi Highlands,46.20,47.75
-    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
     .accept 691 >>Accept Worth Its Weight in Gold
     .target Apprentice Kryten
     .maxlevel 45
@@ -154,7 +154,7 @@ step
     .maxlevel 45
 step
     .goto Arathi Highlands,46.20,47.75
-    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
     .turnin -691,1 >>Turn in Worth Its Weight in Gold
     .target Apprentice Kryten
 step
@@ -247,7 +247,7 @@ step
     .maxlevel 47
 step
     .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
     .accept 682 >>Accept Stromgarde Badges
     .target Captain Nials
     .isQuestTurnedIn 681
@@ -260,7 +260,7 @@ step
     .maxlevel 47
 step
     .goto Arathi Highlands,28.98,59.68
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r in Stromgarde Keep, in the crypt
     .accept 92872 >>Accept Dutiful Steps
     .target Caretaker Alaric
     .maxlevel 47
@@ -292,7 +292,7 @@ step
     .maxlevel 47
 step
     .goto Arathi Highlands,28.98,59.68
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r in Stromgarde Keep, in the crypt
     .turnin -92872,1 >>Turn in Dutiful Steps
     .target Caretaker Alaric
 step
@@ -301,6 +301,6 @@ step
     .turnin -651,1 >>Turn in Stones of Binding
 step
     .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
     .turnin -682,1 >>Turn in Stromgarde Badges
     .target Captain Nials

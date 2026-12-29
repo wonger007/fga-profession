@@ -299,7 +299,7 @@ def names_zone(step: str, zone: str) -> bool:
     """Whether the text of the step names the zone, not only as part of what a person or thing is called."""
     text = " ".join(re.findall(r"(?m)^\s*>>(.*)", step))
     text = re.sub(r"\|cRXP_(?:LOOT|ENEMY|FRIENDLY|PICK)_[^|]*\|r", "", text)
-    return bool(re.search(rf"\b{re.escape(zone.removesuffix(' City').removeprefix('The '))}\b", text))
+    return bool(re.search(rf"\b{re.escape(zone.removesuffix(' City').removeprefix('The '))}\b(?! (?:Keep|Lighthouse)\b)", text))
 
 
 def name_zones(body: str, faction: str) -> str:

@@ -18,14 +18,14 @@ step
     +On my way
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .accept 971 >>Accept Knowledge in the Deeps
     .target Gerrig Bonegrip
     *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
     .maxlevel 30
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .turnin -968,1 >>Turn in The Powers Below if you have it
     .target Gerrig Bonegrip
     .isOnQuest 968
@@ -73,6 +73,6 @@ step
     .isQuestTurnedIn 1073
 step
     .goto Dun Morogh,45.89,49.39
-    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
     .turnin 2927 >>Turn in The Day After
     .target Ozzie Togglevolt

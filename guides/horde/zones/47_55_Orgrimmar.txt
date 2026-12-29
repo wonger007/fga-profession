@@ -80,7 +80,7 @@ step
     .isQuestTurnedIn 32,7732
 step
     .goto Orgrimmar,49.58,69.12
-    >>Talk to |cRXP_FRIENDLY_Karus|r
+    >>Talk to |cRXP_FRIENDLY_Karus|r in the bank
     .turnin 4511 >>Turn in Calm Before the Storm
     .target Karus
     .isOnQuest 4511

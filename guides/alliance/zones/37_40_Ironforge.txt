@@ -19,7 +19,7 @@ step
     +On my way
 step
     .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
     .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
     .turnin -98313,1 >>Turn in For Further Study if you have it
@@ -27,7 +27,7 @@ step
     .isOnQuest 724,95799,98313
 step
     .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .accept 725 >>Accept Passing Word of a Threat
     .target Historian Karnik
     *Passing Word of a Threat: needed for quests in Uldaman
@@ -48,7 +48,7 @@ step
     .isQuestTurnedIn 725
 step
     .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin 726 >>Turn in Passing Word of a Threat
     .target Historian Karnik
     .isOnQuest 726
@@ -70,7 +70,7 @@ step
     .isOnQuest 1457,1467
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .turnin -653,1 >>Turn in Myzrael's Allies if you have it
     .turnin -727,1 >>Turn in To Ironforge for Yagyin's Digest if you have it
     .turnin -735,1 >>Turn in The Star, the Hand and the Heart if you have it
@@ -78,7 +78,7 @@ step
     .isOnQuest 653,727,735
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .accept 687 >>Accept Theldurin the Lost
     .target Gerrig Bonegrip
     *Theldurin the Lost: keep it, you turn it in when you go to Theldurin the Lost in Badlands
@@ -86,7 +86,7 @@ step
     .isQuestTurnedIn 653
 step
     .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .accept 737 >>Accept Forbidden Knowledge
     .target Gerrig Bonegrip
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands

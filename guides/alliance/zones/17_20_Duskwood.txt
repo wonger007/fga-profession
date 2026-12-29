@@ -14,13 +14,13 @@ step
     +On my way
 step
     .goto Duskwood,75.34,48.75
-    >>Talk to |cRXP_FRIENDLY_Elaine Carevin|r
+    >>Talk to |cRXP_FRIENDLY_Elaine Carevin|r in Darkshire
     .accept 163 >>Accept Raven Hill
     .accept 164 >>Accept Deliveries to Sven
     .target Elaine Carevin
 step
     .goto Duskwood,72.62,47.62
-    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
+    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r in Darkshire
     .accept 96139 >>Accept The Valor Family (level 18)
     .target Sirra Von'Indi
     .maxlevel 30
@@ -56,7 +56,7 @@ step
     .target Sven Yorgen
 step
     .goto Duskwood,7.71,33.20
-    >>Talk to |cRXP_FRIENDLY_Lars|r
+    >>Talk to |cRXP_FRIENDLY_Lars|r at Sven's Camp
     .accept 226 >>Accept Wolves at Our Heels (level 19)
     .target Lars
     .maxlevel 27
@@ -88,12 +88,12 @@ step
     .maxlevel 27
 step
     .goto Duskwood,73.75,43.48
-    >>Talk to |cRXP_FRIENDLY_Chef Grual|r
+    >>Talk to |cRXP_FRIENDLY_Chef Grual|r in Darkshire, in or next to the inn
     .turnin 5 >>Turn in Jitters' Growling Gut
     .target Chef Grual
 step
     .goto Duskwood,73.75,43.48
-    >>Talk to |cRXP_FRIENDLY_Chef Grual|r
+    >>Talk to |cRXP_FRIENDLY_Chef Grual|r in Darkshire, in or next to the inn
     .accept 93 >>Accept Dusky Crab Cakes
     .target Chef Grual
     .maxlevel 26
@@ -108,24 +108,24 @@ step
     .maxlevel 26
 step
     .goto Duskwood,73.75,43.48
-    >>Talk to |cRXP_FRIENDLY_Chef Grual|r
+    >>Talk to |cRXP_FRIENDLY_Chef Grual|r in Darkshire, in or next to the inn
     .turnin -93,1 >>Turn in Dusky Crab Cakes
     .target Chef Grual
 step
     .goto Duskwood,73.75,43.48
-    >>Talk to |cRXP_FRIENDLY_Chef Grual|r
+    >>Talk to |cRXP_FRIENDLY_Chef Grual|r in Darkshire, in or next to the inn
     .accept 240 >>Accept Return to Jitters
     .target Chef Grual
     .isQuestTurnedIn 93
 step
     .goto Duskwood,71.93,46.42
-    >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r in Darkshire
     .turnin -145,1 >>Turn in Messenger to Darkshire if you have it
     .target Lord Ello Ebonlocke
     .isOnQuest 145
 step
     .goto Duskwood,71.93,46.42
-    >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r
+    >>Talk to |cRXP_FRIENDLY_Lord Ello Ebonlocke|r in Darkshire
     .accept 146 >>Accept Messenger to Darkshire (level 18)
     .target Lord Ello Ebonlocke
     *Messenger to Darkshire: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
@@ -133,7 +133,7 @@ step
     .isQuestTurnedIn 145
 step
     .goto Duskwood,72.62,47.62
-    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r
+    >>Talk to |cRXP_FRIENDLY_Sirra Von'Indi|r in Darkshire
     .turnin -96139,1 >>Turn in The Valor Family
     .target Sirra Von'Indi
 step
@@ -148,6 +148,6 @@ step
     .target Jitters
 step
     .goto Duskwood,7.71,33.20
-    >>Talk to |cRXP_FRIENDLY_Lars|r
+    >>Talk to |cRXP_FRIENDLY_Lars|r at Sven's Camp
     .turnin -226,1 >>Turn in Wolves at Our Heels
     .target Lars

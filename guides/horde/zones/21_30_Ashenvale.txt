@@ -31,7 +31,7 @@ step
     .maxlevel 34
 step
     .goto Ashenvale,73.06,61.48
-    >>Talk to |cRXP_FRIENDLY_Pixel|r
+    >>Talk to |cRXP_FRIENDLY_Pixel|r at Splintertree Post
     .accept 6441 >>Accept Satyr Horns
     .target Pixel
     .maxlevel 33
@@ -44,7 +44,7 @@ step
     .maxlevel 34
 step
     .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
     .accept 25 >>Accept Stonetalon Standstill (level 23)
     .target Mastok Wrilehiss
     .maxlevel 32
@@ -142,13 +142,13 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,11.65,34.85
-    >>Talk to |cRXP_FRIENDLY_Mitsuwa|r
+    >>Talk to |cRXP_FRIENDLY_Mitsuwa|r at Zoram'gar Outpost
     .accept 6462 >>Accept Troll Charm
     .target Mitsuwa
     .maxlevel 31
 step
     .goto Ashenvale,11.90,34.54
-    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
+    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost
     .accept 216 >>Accept Between a Rock and a Thistlefur
     .target Karang Amakkar
     .maxlevel 31
@@ -196,19 +196,19 @@ step
     .maxlevel 31
 step
     .goto Ashenvale,11.90,34.54
-    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
+    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost
     .turnin -216,1 >>Turn in Between a Rock and a Thistlefur
     .target Karang Amakkar
 step
     .goto Ashenvale,11.90,34.54
-    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
+    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost
     .accept 6621 >>Accept King of the Foulweald
     .target Karang Amakkar
     .isQuestTurnedIn 216
     .maxlevel 33
 step
     .goto Ashenvale,11.65,34.85
-    >>Talk to |cRXP_FRIENDLY_Mitsuwa|r
+    >>Talk to |cRXP_FRIENDLY_Mitsuwa|r at Zoram'gar Outpost
     .turnin -6462,1 >>Turn in Troll Charm
     .target Mitsuwa
 step
@@ -251,42 +251,42 @@ step
     .maxlevel 33
 step
     .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
     .turnin -25,1 >>Turn in Stonetalon Standstill
     .turnin -1918 >>Turn in The Befouled Element
     .target Mastok Wrilehiss
 step
     .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
     .accept 824 >>Accept Je'neu of the Earthen Ring (level 23)
     .target Mastok Wrilehiss
     .isQuestTurnedIn 1918
 step
     .goto Ashenvale,74.11,60.92
-    >>Talk to |cRXP_FRIENDLY_Yama Snowhoof|r
+    >>Talk to |cRXP_FRIENDLY_Yama Snowhoof|r at Splintertree Post, in or next to the inn
     .turnin -6482,1 >>Turn in Freedom to Ruul
     .target Yama Snowhoof
 step
     .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .turnin -2 >>Turn in Sharptalon's Claw
     .target Senani Thunderheart
     .isOnQuest 2
 step
     .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .turnin -24 >>Turn in Shadumbra's Head
     .target Senani Thunderheart
     .isOnQuest 24
 step
     .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .turnin -23 >>Turn in Ursangous's Paw
     .target Senani Thunderheart
     .isOnQuest 23
 step
     .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .accept 247 >>Accept The Hunt Completed
     .target Senani Thunderheart
     .isQuestTurnedIn 2
@@ -294,18 +294,18 @@ step
     .isQuestTurnedIn 24
 step
     .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .turnin -247 >>Turn in The Hunt Completed
     .target Senani Thunderheart
     .isOnQuest 247
 step
     .goto Ashenvale,73.06,61.48
-    >>Talk to |cRXP_FRIENDLY_Pixel|r
+    >>Talk to |cRXP_FRIENDLY_Pixel|r at Splintertree Post
     .turnin -6441,1 >>Turn in Satyr Horns
     .target Pixel
 step
     .goto Ashenvale,73.03,62.47
-    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r
+    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r at Splintertree Post
     .turnin -6544,1 >>Turn in Torek's Assault
     .target Ertog Ragetusk
 step
@@ -320,12 +320,12 @@ step
     .target Kuray'bin
 step
     .goto Ashenvale,11.90,34.54
-    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r
+    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost
     .turnin -6621,1 >>Turn in King of the Foulweald
     .target Karang Amakkar
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
     *Allegiance to the Old Gods: done inside Blackfathom Deeps. Pick it up now, finish it with a group
@@ -334,14 +334,14 @@ step
     .maxlevel 33
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .accept 6921 >>Accept Amongst the Ruins
     .target Je'neu Sancrea
     *Amongst the Ruins: done inside Blackfathom Deeps. Pick it up now, finish it with a group
     .maxlevel 34
 step
     .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .turnin -6922,1 >>Turn in Baron Aquanis if you have it
     .turnin -824 >>Turn in Je'neu of the Earthen Ring
     .target Je'neu Sancrea

@@ -19,7 +19,7 @@ step
     +On my way
 step
     .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
     .accept 951 >>Accept Mathystra Relics
     .target Onu
     *Only if you have done Return to Onu (950, in the 11-15 guide)
@@ -27,7 +27,7 @@ step
     .maxlevel 26
 step
     .goto Darkshore,43.75,76.50
-    >>Talk to |cRXP_FRIENDLY_Arbal|r
+    >>Talk to |cRXP_FRIENDLY_Arbal|r at the Grove of the Ancients
     .accept 98013 >>Accept Swelling Forces
     .target Arbal
     *Only if you have done Return to Onu (950, in the 11-15 guide)
@@ -35,7 +35,7 @@ step
     .maxlevel 26
 step
     .goto Darkshore,44.40,76.43
-    >>Talk to |cRXP_FRIENDLY_Kerlonian Evershade|r
+    >>Talk to |cRXP_FRIENDLY_Kerlonian Evershade|r at the Grove of the Ancients
     .accept 5321 >>Accept The Sleeper Has Awakened (level 17)
     .target Kerlonian Evershade
     .maxlevel 26
@@ -66,25 +66,25 @@ step
     .isQuestTurnedIn 4681
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin 4731 >>Turn in Beached Sea Turtle
     .target Gwennyth Bly'Leggonde
     .isOnQuest 4731
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin 4732 >>Turn in Beached Sea Turtle
     .target Gwennyth Bly'Leggonde
     .isOnQuest 4732
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin 4733 >>Turn in Beached Sea Creature
     .target Gwennyth Bly'Leggonde
     .isOnQuest 4733
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .accept 87760 >>Accept Holy Diver
     .target Gwennyth Bly'Leggonde
     *Only if you have done Beached Sea Turtle (4722, in the 11-15 guide); Beached Sea Creature (4723, in the 11-15 guide); Beached Sea Turtle (4725, in the 11-15 guide); Beached Sea Turtle (4727, in the 11-15 guide); Beached Sea Creature (4728, in the 11-15 guide); Beached Sea Creature (4730, in the 11-15 guide)
@@ -97,7 +97,7 @@ step
     .maxlevel 26
 step
     .goto Darkshore,37.44,41.84
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r in Auberdine
     .turnin -730,1 >>Turn in Trouble In Darkshore? if you have it
     .accept 98461 >>Accept Unrequited Love (level 18)
     .accept 729 >>Accept The Absent Minded Prospector
@@ -105,7 +105,7 @@ step
     *Unrequited Love: keep it, you turn it in when you go to Tarrel Rockweaver in Wetlands
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .accept 986 >>Accept A Lost Master
     .target Terenthis
     *Only if you have done How Big a Threat? (985, in the 11-15 guide)
@@ -113,7 +113,7 @@ step
     .maxlevel 26
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .turnin -995,1 >>Turn in Escape Through Stealth if you have it
     .target Terenthis
     .isOnQuest 995
@@ -186,18 +186,18 @@ step
     .maxlevel 26
 step
     .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
     .turnin -951,1 >>Turn in Mathystra Relics
     .target Onu
     .isOnQuest 951
 step
     .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
     .turnin -98028 >>Turn in Baron Marinous
     .target Onu
 step
     .goto Darkshore,43.75,76.50
-    >>Talk to |cRXP_FRIENDLY_Arbal|r
+    >>Talk to |cRXP_FRIENDLY_Arbal|r at the Grove of the Ancients
     .turnin -98013,1 >>Turn in Swelling Forces
     .target Arbal
     .isOnQuest 98013
@@ -234,30 +234,30 @@ step
     .maxlevel 26
 step
     .goto Darkshore,36.62,45.59
-    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin -87760,1 >>Turn in Holy Diver
     .target Gwennyth Bly'Leggonde
     .isOnQuest 87760
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .turnin -986,1 >>Turn in A Lost Master
     .target Terenthis
     .isOnQuest 986
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .accept 993 >>Accept A Lost Master
     .target Terenthis
     .isQuestTurnedIn 986
 step
     .goto Darkshore,37.44,41.84
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r in Auberdine
     .turnin -731,1 >>Turn in The Absent Minded Prospector
     .target Archaeologist Hollee
 step
     .goto Darkshore,37.44,41.84
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Hollee|r in Auberdine
     .accept 741 >>Accept The Absent Minded Prospector
     .target Archaeologist Hollee
     *The Absent Minded Prospector: keep it, you turn it in when you go to Chief Archaeologist Greywhisker in Darnassus
@@ -320,32 +320,32 @@ step
     .maxlevel 28
 step
     .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
     .turnin -994,1 >>Turn in Escape Through Force
     .target Terenthis
     .isOnQuest 994
 step
     .goto Darkshore,39.28,43.46
-    >>Talk to |cRXP_FRIENDLY_Sentinel Selarin|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Selarin|r in Auberdine
     .accept 990 >>Accept Trek to Ashenvale
     .target Sentinel Selarin
     *Trek to Ashenvale: keep it, you turn it in when you go to Raene Wolfrunner in Ashenvale
     .isQuestTurnedIn 994,995
 step
     .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
     .turnin -98209,1 >>Turn in Bloom of the Heavens if you have it
     .target Thundris Windweaver
     .isOnQuest 98209
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .turnin -1167,1 >>Turn in The Tower of Althalaxx if you have it
     .target Balthule Shadowstrike
     .isOnQuest 1167
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .accept 1143 >>Accept The Tower of Althalaxx
     .target Balthule Shadowstrike
     *Only if you have done The Tower of Althalaxx (1167, starts in Ashenvale)
@@ -360,13 +360,13 @@ step
     .maxlevel 38
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .turnin -1143,1 >>Turn in The Tower of Althalaxx
     .target Balthule Shadowstrike
     .isOnQuest 1143
 step
     .goto Darkshore,54.97,24.89
-    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r
+    >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .accept 981 >>Accept The Tower of Althalaxx
     .target Balthule Shadowstrike
     *The Tower of Althalaxx: keep it, you turn it in when you go to Delgren the Purifier in Ashenvale

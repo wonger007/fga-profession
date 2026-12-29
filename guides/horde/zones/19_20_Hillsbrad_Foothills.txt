@@ -19,20 +19,20 @@ step
     .target Deathstalker Lesh
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 496 >>Accept Elixir of Suffering
     .target Apothecary Lydon
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -493,1 >>Turn in Journey to Hillsbrad Foothills if you have it
     .turnin -1065,1 >>Turn in Journey to Tarren Mill if you have it
     .target Apothecary Lydon
     .isOnQuest 493,1065
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 1066 >>Accept Blood of Innocents
     .target Apothecary Lydon
     *Only if you have done Journey to Tarren Mill (1065, starts in Thunder Bluff)
@@ -45,7 +45,7 @@ step
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
+    >>Talk to |cRXP_FRIENDLY_Krusk|r in Tarren Mill
     .accept 498 >>Accept The Rescue
     .target Krusk
     .maxlevel 28
@@ -96,41 +96,41 @@ step
     .maxlevel 28
 step
     .goto Hillsbrad Foothills,63.24,20.66
-    >>Talk to |cRXP_FRIENDLY_Krusk|r
+    >>Talk to |cRXP_FRIENDLY_Krusk|r in Tarren Mill
     .turnin -498,1 >>Turn in The Rescue
     .target Krusk
 step
     .goto Hillsbrad Foothills,62.33,20.45
-    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
     .turnin 494 >>Turn in Time To Strike
     .turnin -549,1 >>Turn in WANTED: Syndicate Personnel
     .target High Executor Darthalia
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -1066,1 >>Turn in Blood of Innocents
     .target Apothecary Lydon
     .isOnQuest 1066
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 1067 >>Accept Return to Thunder Bluff
     .target Apothecary Lydon
     *Return to Thunder Bluff: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
     .isQuestTurnedIn 1066
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .turnin -496,1 >>Turn in Elixir of Suffering
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 499 >>Accept Elixir of Suffering
     .target Apothecary Lydon
     .isQuestTurnedIn 496
 step
     .goto Hillsbrad Foothills,61.55,19.14
-    >>Talk to |cRXP_FRIENDLY_Umpi|r
+    >>Talk to |cRXP_FRIENDLY_Umpi|r in Tarren Mill
     .turnin -499 >>Turn in Elixir of Suffering
     .target Umpi

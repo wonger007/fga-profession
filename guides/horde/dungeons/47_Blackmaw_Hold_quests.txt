@@ -22,7 +22,7 @@ step
     .target Ogtinc
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .accept 86746 >>Accept The Legashi Threat
     .accept 97327 >>Accept Blackmaw Pouches (level 55)
     .target Ekkal
@@ -39,13 +39,13 @@ step
     .mob Legashi Satyr
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .turnin 86746 >>Turn in The Legashi Threat
     .accept 86752 >>Accept Report to Rageroar
     .target Ekkal
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86752 >>Turn in Report to Rageroar
     .accept 86791 >>Accept Missing Blackmaw Scouts
     .target Gatekeeper Rageroar
@@ -81,13 +81,13 @@ step
     .target Korsa
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86797 >>Turn in Return to Rageroar
     .accept 86798 >>Accept Timbermaw Reinforcements
     .target Gatekeeper Rageroar
 step
     .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
     .accept 92066 >>Accept The Twin Bears
     .target Lorekeeper Nok
 step
@@ -113,7 +113,7 @@ step
     .mob Legashi Satyr
 step
     .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .accept 92346 >>Accept Beneath Nordrassil
     .target Jediga
 step
@@ -124,12 +124,12 @@ step
     .target Nara Wildmane
 step
     .goto Mulgore,33.40,22.58
-    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r on Skywatcher Plateau
     .accept 97198 >>Accept Blackmaw Magic (level 52)
     .target Muln Earthfury
 step
     .goto Felwood,65.18,2.68
-    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
+    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r at Timbermaw Hold
     .turnin 86798 >>Turn in Timbermaw Reinforcements
     .accept 87346 >>Accept Chieftain Bloodmaw
     .target Gorn One Eye
@@ -140,7 +140,7 @@ step
     .mob Chieftain Bloodmaw
 step
     .goto Felwood,65.18,2.68
-    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r
+    >>Talk to |cRXP_FRIENDLY_Gorn One Eye|r at Timbermaw Hold
     .turnin 87346 >>Turn in Chieftain Bloodmaw
     .accept 86814 >>Accept Blackmaw Counter-Offensive
     .target Gorn One Eye
@@ -157,7 +157,7 @@ step
     .target Unele
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86814 >>Turn in Blackmaw Counter-Offensive
     .accept 92065 >>Accept Blackmaw Reclamation
     .target Gatekeeper Rageroar
@@ -213,17 +213,17 @@ step
     .complete -92343,1
 step
     .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
     .turnin 92066 >>Turn in The Twin Bears
     .target Lorekeeper Nok
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 92065 >>Turn in Blackmaw Reclamation
     .target Gatekeeper Rageroar
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .turnin 97327 >>Turn in Blackmaw Pouches
     .target Ekkal
 step
@@ -238,7 +238,7 @@ step
     .target Nara Wildmane
 step
     .goto Mulgore,33.40,22.58
-    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r
+    >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r on Skywatcher Plateau
     .turnin 97198 >>Turn in Blackmaw Magic
     .target Muln Earthfury
 step << Paladin

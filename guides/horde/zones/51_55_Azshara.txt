@@ -105,7 +105,7 @@ step
     .complete 92070,1
 step
     .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
     .accept 92066 >>Accept The Twin Bears
     .target Lorekeeper Nok
     *The Twin Bears: done inside Blackmaw Hold. Pick it up now, finish it with a group
@@ -116,13 +116,13 @@ step
     .target Unele
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86797 >>Turn in Return to Rageroar
     .target Gatekeeper Rageroar
     .isOnQuest 86797
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .accept 86798 >>Accept Timbermaw Reinforcements
     .target Gatekeeper Rageroar
     *Timbermaw Reinforcements: keep it, you turn it in when you go to Gorn One Eye in Felwood
@@ -130,13 +130,13 @@ step
     .isQuestTurnedIn 86797
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86814 >>Turn in Blackmaw Counter-Offensive
     .target Gatekeeper Rageroar
     .isOnQuest 86814
 step
     .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .turnin 91538 >>Turn in Sin'dorei Tome of Summoning
     .accept 91547 >>Accept Sin'dorei Tome of Summoning
     .accept 92346 >>Accept Beneath Nordrassil
@@ -146,20 +146,20 @@ step
     *Beneath Nordrassil: needed for quests in Blackmaw Hold
 step
     .goto Azshara,22.26,51.48
-    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r in Valormok
     .turnin 91500 >>Turn in An Explosive Gambit
     .target Ag'tor Bloodfist
     .isOnQuest 91500
 step
     .goto Azshara,22.26,51.48
-    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r in Valormok
     .accept 91531 >>Accept Revenge Exacted
     .target Ag'tor Bloodfist
     *Revenge Exacted: keep it, you turn it in when you go to Belgrom Rockmaul in Orgrimmar
     .isQuestTurnedIn 91500
 step
     .goto Azshara,22.46,51.89
-    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
     .accept 91685 >>Accept Ley of the Land
     .target Izvi Gildfizz
     *Only if you have done Blue Gold (91569, in the 48-50 guide)
@@ -173,7 +173,7 @@ step
     .isOnQuest 91685
 step
     .goto Azshara,22.46,51.89
-    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
     .turnin 91685 >>Turn in Ley of the Land
     .target Izvi Gildfizz
     .isOnQuest 91685

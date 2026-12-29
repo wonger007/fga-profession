@@ -32,13 +32,13 @@ step
     .maxlevel 46
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .turnin -93680,1 >>Turn in Key to the City
     .target Magus Wordeen Voidglare
     .isOnQuest 93680
 step
     .goto Hillsbrad Foothills,61.60,20.85
-    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .accept 545 >>Accept Dalaran Patrols
     .target Magus Wordeen Voidglare
     *Dalaran Patrols: needed for quests in City of Dalaran

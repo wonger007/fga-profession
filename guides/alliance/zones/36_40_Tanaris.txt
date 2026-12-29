@@ -15,56 +15,56 @@ step
     +On my way
 step
     .goto Tanaris,67.60,23.15
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Steamfizzle|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Steamfizzle|r in Steamwheedle Port
     .turnin -95296,1 >>Turn in Shipping and Handling if you have it
     .target Wharfmaster Steamfizzle
     .isOnQuest 95296
 step
     .goto Tanaris,67.60,23.15
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Steamfizzle|r
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Steamfizzle|r in Steamwheedle Port
     .accept 95383 >>Accept Shipping and Handling
     .target Wharfmaster Steamfizzle
     *Only if you have done Shipping and Handling (95296, starts in Riverglades)
     .isQuestTurnedIn 95296
 step
     .goto Tanaris,67.35,23.98
-    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r in Steamwheedle Port
     .turnin 95383 >>Turn in Shipping and Handling
     .target Tazzik
     .isOnQuest 95383
 step
     .goto Tanaris,67.35,23.98
-    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r in Steamwheedle Port
     .accept 95312 >>Accept Coming to Collect
     .target Tazzik
     .isQuestTurnedIn 95383
 step
     .goto Tanaris,52.51,27.91
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Fizzgrimble|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Fizzgrimble|r in Gadgetzan
     .accept 95144 >>Accept Overseas Delivery
     .target Innkeeper Fizzgrimble
     *Overseas Delivery: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
 step
     .goto Tanaris,51.66,27.83
-    >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r
+    >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r in Gadgetzan
     .turnin 95312 >>Turn in Coming to Collect
     .target Fizbuz Mithril
     .isOnQuest 95312
 step
     .goto Tanaris,51.66,27.83
-    >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r
+    >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r in Gadgetzan
     .accept 95321 >>Accept Tazzik's Dues
     .target Fizbuz Mithril
     .isQuestTurnedIn 95312
 step
     .goto Tanaris,50.96,27.24
-    >>Talk to |cRXP_FRIENDLY_Shreev|r
+    >>Talk to |cRXP_FRIENDLY_Shreev|r in Gadgetzan
     .turnin -1188,1 >>Turn in Safety First if you have it
     .target Shreev
     .isOnQuest 1188
 step
     .goto Tanaris,50.96,27.24
-    >>Talk to |cRXP_FRIENDLY_Shreev|r
+    >>Talk to |cRXP_FRIENDLY_Shreev|r in Gadgetzan
     .accept 1189 >>Accept Safety First
     .target Shreev
     *Safety First: keep it, you turn it in when you go to Razzeric in Thousand Needles
@@ -78,13 +78,13 @@ step
     .isOnQuest 95321
 step
     .goto Tanaris,67.35,23.98
-    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r in Steamwheedle Port
     .turnin 95321 >>Turn in Tazzik's Dues
     .target Tazzik
     .isOnQuest 95321
 step
     .goto Tanaris,67.35,23.98
-    >>Talk to |cRXP_FRIENDLY_Tazzik|r
+    >>Talk to |cRXP_FRIENDLY_Tazzik|r in Steamwheedle Port
     .accept 95472 >>Accept Consolation Prize
     .target Tazzik
     *Consolation Prize: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
@@ -95,7 +95,7 @@ step
     .xp 40
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .accept 1690 >>Accept Wastewander Justice
     .target Chief Engineer Bilgewhizzle
     .maxlevel 53
@@ -111,6 +111,6 @@ step
     .maxlevel 53
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .turnin -1690,1 >>Turn in Wastewander Justice
     .target Chief Engineer Bilgewhizzle

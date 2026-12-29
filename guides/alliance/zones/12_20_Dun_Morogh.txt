@@ -40,13 +40,13 @@ step
     .xp 20
 step
     .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
     .turnin -467,1 >>Turn in Stonegear's Search if you have it
     .target Pilot Stonegear
     .isOnQuest 467
 step
     .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
     .accept 466 >>Accept Search for Incendicite
     .target Pilot Stonegear
     .maxlevel 28
@@ -58,6 +58,6 @@ step
     .maxlevel 28
 step
     .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
     .turnin -466,1 >>Turn in Search for Incendicite
     .target Pilot Stonegear

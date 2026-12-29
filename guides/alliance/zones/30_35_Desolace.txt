@@ -14,13 +14,13 @@ step
     +On my way
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin -1453,1 >>Turn in Reclaimers' Business in Desolace if you have it
     .target Kreldig Ungor
     .isOnQuest 1453
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1458 >>Accept Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     *Only if you have done Reclaimers' Business in Desolace (1453, starts in Ironforge)
@@ -28,13 +28,13 @@ step
     .maxlevel 41
 step
     .goto Desolace,66.74,10.87
-    >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r
+    >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r at Nijel's Point
     .accept 1387 >>Accept Centaur Bounty
     .target Corporal Melkins
     .maxlevel 38
 step
     .goto Desolace,66.44,11.82
-    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
     .accept 1437 >>Accept Vahlarriel's Search
     .target Vahlarriel Demonslayer
 step
@@ -55,26 +55,26 @@ step
     .accept 1465 >>Accept Vahlarriel's Search
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin -1458,1 >>Turn in Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     .isOnQuest 1458
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .accept 1459 >>Accept Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     .isQuestTurnedIn 1458
     .maxlevel 43
 step
     .goto Desolace,66.44,11.82
-    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
     .turnin 1465 >>Turn in Vahlarriel's Search
     .accept 1438 >>Accept Vahlarriel's Search
     .target Vahlarriel Demonslayer
 step
     .goto Desolace,66.44,11.82
-    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
     .accept 97284 >>Accept Vahlarriel's Vengeance
     .target Vahlarriel Demonslayer
     .maxlevel 41
@@ -104,13 +104,13 @@ step
     .maxlevel 41
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 5741 >>Accept Sceptre of Light
     .target Azore Aldamort
     .maxlevel 41
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -93464,1 >>Turn in The Visiting Mage if you have it
     .target Azore Aldamort
     .isOnQuest 93464
@@ -175,13 +175,13 @@ step
     .maxlevel 43
 step
     .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .accept 5561 >>Accept Kodo Roundup
     .target Smeed Scrabblescrew
     .maxlevel 42
 step
     .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .turnin -5821,1 >>Turn in Bodyguard for Hire
     .target Smeed Scrabblescrew
 step
@@ -215,7 +215,7 @@ step
     .maxlevel 47
 step
     .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .turnin -5561,1 >>Turn in Kodo Roundup
     .turnin -5943,1 >>Turn in Gizelton Caravan
     .target Smeed Scrabblescrew
@@ -237,29 +237,29 @@ step
     .maxlevel 43
 step
     .goto Desolace,66.44,11.82
-    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
     .turnin -97284,1 >>Turn in Vahlarriel's Vengeance
     .turnin -1440,1 >>Turn in Return to Vahlarriel
     .target Vahlarriel Demonslayer
 step
     .goto Desolace,66.74,10.87
-    >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r
+    >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r at Nijel's Point
     .turnin -1387,1 >>Turn in Centaur Bounty
     .target Corporal Melkins
 step
     .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
     .turnin -1459,1 >>Turn in Reagents for Reclaimers Inc.
     .target Kreldig Ungor
     .isOnQuest 1459
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -5741,1 >>Turn in Sceptre of Light
     .target Azore Aldamort
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 6027 >>Accept Book of the Ancients
     .target Azore Aldamort
     .isQuestTurnedIn 5741
@@ -300,6 +300,6 @@ step
     .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -6027,1 >>Turn in Book of the Ancients
     .target Azore Aldamort

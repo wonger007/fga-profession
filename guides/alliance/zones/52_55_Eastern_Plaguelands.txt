@@ -19,38 +19,38 @@ step
     +On my way
 step
     .goto Eastern Plaguelands,69.93,53.72
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r at Light's Hope Chapel
     .accept 6021 >>Accept Zaeldarr the Outcast
     .target Caretaker Alen
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin -5210,1 >>Turn in Brother Carlin if you have it
     .target Carlin Redpath
     .isOnQuest 5210
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .accept 5168 >>Accept Heroes of Darrowshire
     .target Carlin Redpath
     *Only if you have done Brother Carlin (5210, starts in Western Plaguelands)
     .isQuestTurnedIn 5210
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .accept 5181 >>Accept Villains of Darrowshire
     .target Carlin Redpath
     *Only if you have done Brother Carlin (5210, starts in Western Plaguelands)
     .isQuestTurnedIn 5210
 step
     .goto Eastern Plaguelands,46.49,16.03
-    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
+    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
     .turnin -5245,1 >>Turn in Troubled Spirits of Kel'Theril if you have it
     .target Aurora Skycaller
     .isOnQuest 5245
 step
     .goto Eastern Plaguelands,46.49,16.03
-    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
+    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
     .accept 5246 >>Accept Fragments of the Past (level 53)
     .target Aurora Skycaller
     *Only if you have done Troubled Spirits of Kel'Theril (5245, starts in Winterspring)
@@ -67,7 +67,7 @@ step
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,31.15,77.98
-    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
     .turnin -5601,1 >>Turn in Sister Pamela if you have it
     .turnin -5142,1 >>Turn in Little Pamela if you have it
     .accept 5149 >>Accept Pamela's Doll
@@ -79,7 +79,7 @@ step
     .complete 5149,1
 step
     .goto Eastern Plaguelands,31.15,77.98
-    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
     .turnin 5149 >>Turn in Pamela's Doll
     .accept 5152 >>Accept Auntie Marlene
     .accept 5241 >>Accept Uncle Carlin
@@ -128,19 +128,19 @@ step
     .isOnQuest 5246
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin 5181 >>Turn in Villains of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin 5168 >>Turn in Heroes of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5168
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin 5241 >>Turn in Uncle Carlin
     .accept 5211 >>Accept Defenders of Darrowshire
     .target Carlin Redpath
@@ -156,30 +156,30 @@ step
     .target Darrowshire Spirit
 step
     .goto Eastern Plaguelands,69.93,53.72
-    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r
+    >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r at Light's Hope Chapel
     .turnin 6021 >>Turn in Zaeldarr the Outcast
     .target Caretaker Alen
 step
     .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
     .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
     .accept 5503 >>Accept Argent Dawn Commission
     .turnin 5503 >>Turn in Argent Dawn Commission
     .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,71.70,50.04
-    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r
+    >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin 5211 >>Turn in Defenders of Darrowshire
     .target Carlin Redpath
 step
     .goto Eastern Plaguelands,70.88,48.21
-    >>Talk to |cRXP_FRIENDLY_Argent Medic|r
+    >>Talk to |cRXP_FRIENDLY_Argent Medic|r at Light's Hope Chapel
     .turnin 8152 >>Turn in Rapid Escape
     .target Argent Medic
     .isOnQuest 8152
 step
     .goto Eastern Plaguelands,70.88,48.21
-    >>Talk to |cRXP_FRIENDLY_Argent Medic|r
+    >>Talk to |cRXP_FRIENDLY_Argent Medic|r at Light's Hope Chapel
     .accept 97986 >>Accept Argent Arbiter (level 53)
     .target Argent Medic
     .isQuestTurnedIn 8152
@@ -190,13 +190,13 @@ step
     .mob Carrion Devourer
 step
     .goto Eastern Plaguelands,46.49,16.03
-    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
+    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
     .turnin 5246 >>Turn in Fragments of the Past
     .target Aurora Skycaller
     .isOnQuest 5246
 step
     .goto Eastern Plaguelands,46.49,16.03
-    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
+    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
     .accept 5247 >>Accept Fragments of the Past (level 53)
     .target Aurora Skycaller
     .isQuestTurnedIn 5246
@@ -268,7 +268,7 @@ step
     .target Tirion Fordring
 step
     .goto Eastern Plaguelands,11.36,26.37
-    >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r
+    >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r in Terrordale
     .accept 6164 >>Accept Augustus' Receipt Book
     .target Augustus the Touched
 step
@@ -277,7 +277,7 @@ step
     .complete 6164,1
 step
     .goto Eastern Plaguelands,11.36,26.37
-    >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r
+    >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r in Terrordale
     .turnin 6164 >>Turn in Augustus' Receipt Book
     .target Augustus the Touched
 step
@@ -301,7 +301,7 @@ step
     .isQuestTurnedIn 98109
 step
     .goto Eastern Plaguelands,46.49,16.03
-    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
+    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
     .turnin 5247 >>Turn in Fragments of the Past
     .target Aurora Skycaller
     .isOnQuest 5247
@@ -311,7 +311,7 @@ step
     .xp 55
 step
     .goto Eastern Plaguelands,46.49,16.03
-    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r
+    >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
     .accept 5248 >>Accept Tormented By the Past
     .target Aurora Skycaller
     *Tormented By the Past: keep it, you turn it in when you go to Remorseful Highborne in Winterspring
@@ -326,7 +326,7 @@ step
     .isOnQuest 5065
 step
     .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
     .accept 6026 >>Accept That's Asking A Lot
     .target Smokey LaRue
 step
@@ -342,7 +342,7 @@ step
     .complete 6026,1
 step
     .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
     .turnin 6026 >>Turn in That's Asking A Lot
     .accept 6041 >>Accept When Smokey Sings, I Get Violent
     .target Smokey LaRue
@@ -364,12 +364,12 @@ step
     .complete 5845,1
 step
     .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
     .turnin 6041 >>Turn in When Smokey Sings, I Get Violent
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .accept 5529 >>Accept Plagued Hatchlings
     .target Betina Bigglezink
     *Plagued Hatchlings: done inside Scholomance. Pick it up now, finish it with a group

@@ -17,13 +17,13 @@ step
     +On my way
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .accept 97327 >>Accept Blackmaw Pouches
     .target Ekkal
     *Blackmaw Pouches: a quest of Blackmaw Hold, done there or close by
 step
     .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .accept 92065 >>Accept Blackmaw Reclamation
     .target Gatekeeper Rageroar
     *Blackmaw Reclamation: done inside Blackmaw Hold. Pick it up now, finish it with a group
@@ -38,7 +38,7 @@ step
     .mob Legashi Satyr
 step
     .goto Azshara,42.00,38.88
-    >>Talk to |cRXP_FRIENDLY_Ekkal|r
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .turnin 97327 >>Turn in Blackmaw Pouches
     .target Ekkal
 step

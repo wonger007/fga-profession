@@ -19,7 +19,7 @@ step
     +On my way
 step
     .goto Loch Modan,23.54,76.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
     .accept 237 >>Accept In Defense of the King's Lands
     .target Mountaineer Gravelgaw
     *Only if you have done In Defense of the King's Lands (224, in the 8-10 guide)
@@ -37,13 +37,13 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,23.54,76.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
     .turnin -237,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Gravelgaw
     .isOnQuest 237
 step
     .goto Loch Modan,23.47,74.51
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower
     .accept 263 >>Accept In Defense of the King's Lands
     .target Mountaineer Wallbang
     .isQuestTurnedIn 237
@@ -74,13 +74,13 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,23.47,74.51
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower
     .turnin -263,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Wallbang
     .isOnQuest 263
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
     .accept 217 >>Accept In Defense of the King's Lands
     .target Captain Rugelfuss
     *Only if you have done The Trogg Threat (267, in the 8-10 guide)
@@ -89,7 +89,7 @@ step
     .maxlevel 23
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
     .turnin -86585,1 >>Turn in Banner of the Fallen
     .target Captain Rugelfuss
 step
@@ -107,24 +107,24 @@ step
     .maxlevel 23
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
     .turnin -217,1 >>Turn in In Defense of the King's Lands
     .target Captain Rugelfuss
     .isOnQuest 217
 step
     .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
     .accept 1339 >>Accept Mountaineer Stormpike's Task
     .target Mountaineer Kadrell
 step
     .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar
     .turnin -302,1 >>Turn in Powder to Ironband if you have it
     .accept 436 >>Accept Ironband's Excavation (level 13)
     .target Jern Hornhelm
 step
     .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar
     .accept 273 >>Accept Resupplying the Excavation
     .target Jern Hornhelm
     *Only if you have done Powder to Ironband (302, starts in Ironforge)
@@ -157,7 +157,7 @@ step
     .maxlevel 24
 step
     .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
     .accept 257 >>Accept A Hunter's Boast
     .target Daryl the Youngling
     .maxlevel 22
@@ -170,25 +170,25 @@ step
     .maxlevel 22
 step
     .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
     .turnin -257,1 >>Turn in A Hunter's Boast
     .target Daryl the Youngling
 step
     .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
     .accept 258 >>Accept A Hunter's Challenge
     .target Daryl the Youngling
     .isQuestTurnedIn 257
     .maxlevel 23
 step
     .goto Loch Modan,81.76,61.66
-    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
+    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r at the Farstrider Lodge
     .accept 385 >>Accept Crocolisk Hunting
     .target Marek Ironheart
     .maxlevel 21
 step
     .goto Loch Modan,81.76,61.66
-    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
+    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r at the Farstrider Lodge
     .accept 86758 >>Accept Twisting the Knife
     .target Marek Ironheart
     .maxlevel 22
@@ -259,13 +259,13 @@ step
     .target Bingles Blastenheimer
 step
     .goto Loch Modan,81.76,61.66
-    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r
+    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r at the Farstrider Lodge
     .turnin -385,1 >>Turn in Crocolisk Hunting
     .turnin -86758,1 >>Turn in Twisting the Knife
     .target Marek Ironheart
 step
     .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
     .turnin -258,1 >>Turn in A Hunter's Challenge
     .target Daryl the Youngling
 step
@@ -323,19 +323,19 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
     .turnin -86613 >>Turn in Excavation Tools
     .accept 298 >>Accept Excavation Progress Report
     .target Prospector Ironband
 step
     .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
     .turnin -309,1 >>Turn in Protecting the Shipment
     .target Prospector Ironband
     .isOnQuest 309
 step
     .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar
     .turnin 298 >>Turn in Excavation Progress Report
     .accept 301 >>Accept Report to Ironforge
     .target Jern Hornhelm

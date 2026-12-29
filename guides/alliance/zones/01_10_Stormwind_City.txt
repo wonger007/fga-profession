@@ -25,7 +25,7 @@ step
     .target Rema Schneider
 step
     .goto Stormwind City,60.28,76.75
-    >>Talk to |cRXP_FRIENDLY_Suzetta Gallina|r
+    >>Talk to |cRXP_FRIENDLY_Suzetta Gallina|r in or next to the inn
     .turnin 332 >>Turn in Wine Shop Advert
     .target Suzetta Gallina
 step
@@ -65,13 +65,13 @@ step << Human
     .isQuestTurnedIn 6261
 step << Skyborne
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin -94947,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
     .target Highlord Bolvar Fordragon
     .isOnQuest 94947
 step << Skyborne
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .accept 93963 >>Accept Exploring the Alliance << Skyborne
     .target Highlord Bolvar Fordragon
     *Only if you have done Welcome to Azeroth (94947, starts in Alterac Mountains)
@@ -79,7 +79,7 @@ step << Skyborne
     .maxlevel 18
 step << Skyborne
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .accept 98021 >>Accept Journey to Sentinel Hill << Skyborne
     .target Highlord Bolvar Fordragon
     *Journey to Sentinel Hill: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
@@ -115,7 +115,7 @@ step << Skyborne
     .maxlevel 18
 step << Skyborne
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin -93963,1 >>Turn in Exploring the Alliance << Skyborne
     .target Highlord Bolvar Fordragon
     .isOnQuest 93963

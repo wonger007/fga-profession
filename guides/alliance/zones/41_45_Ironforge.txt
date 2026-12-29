@@ -48,14 +48,14 @@ step
     .isQuestTurnedIn 3182
 step
     .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
     .turnin -98824,1 >>Turn in Prehistoric Prism if you have it
     .turnin -2279,1 >>Turn in The Platinum Discs if you have it
     .target High Explorer Magellas
     .isOnQuest 98824,2279
 step
     .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
     .accept 2439 >>Accept The Platinum Discs
     .target High Explorer Magellas
     *Only if you have done The Platinum Discs (2279)

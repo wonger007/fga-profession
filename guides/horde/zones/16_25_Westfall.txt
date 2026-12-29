@@ -18,13 +18,13 @@ step
     +On my way
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .accept 152 >>Accept The Coast Isn't Clear
     .target Captain Grayson
     .maxlevel 25
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .accept 104 >>Accept The Coastal Menace
     .target Captain Grayson
     .maxlevel 26
@@ -97,7 +97,7 @@ step
     .maxlevel 26
 step
     .goto Westfall,30.01,86.02
-    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r
+    >>Talk to |cRXP_FRIENDLY_Captain Grayson|r at the Westfall Lighthouse
     .turnin -104,1 >>Turn in The Coastal Menace
     .turnin -152,1 >>Turn in The Coast Isn't Clear
     .target Captain Grayson

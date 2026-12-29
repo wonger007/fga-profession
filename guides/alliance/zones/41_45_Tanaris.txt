@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .accept 992 >>Accept Gadgetzan Water Survey
     .target Senior Surveyor Fizzledowser
     .maxlevel 57
@@ -31,26 +31,26 @@ step
     .maxlevel 57
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .turnin -992,1 >>Turn in Gadgetzan Water Survey
     .target Senior Surveyor Fizzledowser
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .accept 82 >>Accept Noxious Lair Investigation
     .target Senior Surveyor Fizzledowser
     .isQuestTurnedIn 992
     .maxlevel 58
 step
     .goto Tanaris,51.41,28.75
-    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
     .accept 3042 >>Accept Troll Temper
     .target Trenton Lighthammer
     *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
     .maxlevel 56
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .accept 1691 >>Accept More Wastewander Justice
     .target Chief Engineer Bilgewhizzle
     *Only if you have done Wastewander Justice (1690, in the 36-40 guide)
@@ -58,44 +58,44 @@ step
     .maxlevel 55
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .accept 2768 >>Accept Divino-matic Rod
     .target Chief Engineer Bilgewhizzle
     *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
     .maxlevel 58
 step
     .goto Tanaris,52.49,28.45
-    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
+    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r in Gadgetzan, in or next to the inn
     .accept 1707 >>Accept Water Pouch Bounty
     .target Spigot Operator Luglunket
     .maxlevel 55
 step
     .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
     .turnin -2872,1 >>Turn in Stoley's Debt if you have it
     .target Stoley
     .isOnQuest 2872
 step
     .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
     .accept 2873 >>Accept Stoley's Shipment
     .target Stoley
     .maxlevel 56
 step
     .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
     .accept 8366 >>Accept Southsea Shakedown
     .target Security Chief Bilgewhizzle
     .maxlevel 56
 step
     .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
     .accept 97530 >>Accept Dunemaul Dues
     .target Security Chief Bilgewhizzle
     .maxlevel 58
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
     *Screecher Spirits: needed for quests in Blackrock Spire, The Temple of Atal'Hakkar, Zul'Farrak
@@ -112,7 +112,7 @@ step
     .maxlevel 57
 step
     .goto Tanaris,66.56,22.27
-    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r
+    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
     .accept 8365 >>Accept Pirate Hats Ahoy!
     .target Haughty Modiste
     .maxlevel 56
@@ -216,31 +216,31 @@ step
     .maxlevel 56
 step
     .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
     .turnin -2873,1 >>Turn in Stoley's Shipment
     .target Stoley
 step
     .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
     .accept 2874 >>Accept Deliver to MacKinley
     .target Stoley
     *Deliver to MacKinley: keep it, you turn it in when you go to "Sea Wolf" MacKinley in Stranglethorn Vale
     .isQuestTurnedIn 2873
 step
     .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
     .turnin -8366,1 >>Turn in Southsea Shakedown
     .turnin -2875,1 >>Turn in WANTED: Andre Firebeard
     .turnin -97530,1 >>Turn in Dunemaul Dues
     .target Security Chief Bilgewhizzle
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin -3520,1 >>Turn in Screecher Spirits
     .target Yeh'kinya
 step
     .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
     *The Prophecy of Mosh'aru: done inside Zul'Farrak. Pick it up now, finish it with a group
@@ -248,52 +248,52 @@ step
     .maxlevel 58
 step
     .goto Tanaris,66.56,22.27
-    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r
+    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
     .turnin -8365,1 >>Turn in Pirate Hats Ahoy!
     .target Haughty Modiste
 step
     .goto Tanaris,52.49,28.45
-    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r
+    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r in Gadgetzan, in or next to the inn
     .turnin -1707,1 >>Turn in Water Pouch Bounty
     .target Spigot Operator Luglunket
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .turnin -1691,1 >>Turn in More Wastewander Justice
     .target Chief Engineer Bilgewhizzle
     .isOnQuest 1691
 step
     .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .turnin -2781,1 >>Turn in WANTED: Caliph Scorpidsting
     .target Chief Engineer Bilgewhizzle
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .turnin -82,1 >>Turn in Noxious Lair Investigation
     .target Alchemist Pestlezugg
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .turnin -2864,1 >>Turn in Tran'rek if you have it
     .target Tran'rek
     .isOnQuest 2864
 step
     .goto Tanaris,51.57,26.76
-    >>Talk to |cRXP_FRIENDLY_Tran'rek|r
+    >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 2865 >>Accept Scarab Shells
     .target Tran'rek
     *Scarab Shells: done inside Zul'Farrak. Pick it up now, finish it with a group
     .maxlevel 56
 step
     .goto Tanaris,52.30,26.89
-    >>Talk to |cRXP_FRIENDLY_Jhordy Lapforge|r
+    >>Talk to |cRXP_FRIENDLY_Jhordy Lapforge|r in Gadgetzan
     .accept 97536 >>Accept Gnomish Garbage
     .turnin 97536 >>Turn in Gnomish Garbage
     .target Jhordy Lapforge
 step
     .goto Tanaris,52.36,26.91
-    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r
+    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r in Gadgetzan
     .accept 3022 >>Accept Handle With Care (level 42)
     .target Curgle Cranklehop
     *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
@@ -303,13 +303,13 @@ step
     .xp 45
 step
     .goto Tanaris,52.36,26.91
-    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r
+    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r in Gadgetzan
     .turnin -2941,1 >>Turn in The Borrower if you have it
     .target Curgle Cranklehop
     .isOnQuest 2941
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .accept 10 >>Accept The Scrimshank Redemption
     .target Senior Surveyor Fizzledowser
     .isQuestTurnedIn 82
@@ -353,29 +353,29 @@ step
     .complete 648,1
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .turnin -10 >>Turn in The Scrimshank Redemption
     .target Senior Surveyor Fizzledowser
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .accept 110 >>Accept Insect Part Analysis
     .target Senior Surveyor Fizzledowser
     .isQuestTurnedIn 10
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .turnin -110 >>Turn in Insect Part Analysis
     .target Alchemist Pestlezugg
 step
     .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
     .accept 113 >>Accept Insect Part Analysis
     .target Alchemist Pestlezugg
     .isQuestTurnedIn 110
 step
     .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .turnin -113 >>Turn in Insect Part Analysis
     .target Senior Surveyor Fizzledowser
 step

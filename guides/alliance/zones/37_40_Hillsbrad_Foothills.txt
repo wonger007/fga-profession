@@ -20,14 +20,14 @@ step
     +On my way
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .turnin -551,1 >>Turn in The Ensorcelled Parchment if you have it
     .turnin -95786,1 >>Turn in An Acquaintance in Southshore if you have it
     .target Loremaster Dibbs
     .isOnQuest 551,95786
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95787 >>Accept Take Two With Water
     .target Loremaster Dibbs
     *Take Two With Water: done inside The Drowned City. Pick it up now, finish it with a group
@@ -36,7 +36,7 @@ step
     .maxlevel 50
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95788 >>Accept Magics of the Drowned City
     .target Loremaster Dibbs
     *Magics of the Drowned City: done inside The Drowned City. Pick it up now, finish it with a group
@@ -45,7 +45,7 @@ step
     .maxlevel 50
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 554 >>Accept Stormpike's Deciphering
     .target Loremaster Dibbs
     *Stormpike's Deciphering: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
@@ -53,27 +53,27 @@ step
     .isQuestTurnedIn 551
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95798 >>Accept The Web of Magic
     .target Loremaster Dibbs
     *The Web of Magic: keep it, you turn it in when you go to Abra Cadabra in Alterac Mountains
     .isQuestTurnedIn 95788
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95799 >>Accept Findings for the Explorer's League
     .target Loremaster Dibbs
     *Findings for the Explorer's League: keep it, you turn it in when you go to Historian Karnik in Ironforge
     .isQuestTurnedIn 95787
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
     .turnin -1052,1 >>Turn in Down the Scarlet Path if you have it
     .target Raleigh the Devout
     .isOnQuest 1052
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
     .accept 1053 >>Accept In the Name of the Light
     .target Raleigh the Devout
     *In the Name of the Light: done inside Scarlet Monastery. Pick it up now, finish it with a group

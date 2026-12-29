@@ -47,32 +47,32 @@ step
     .isQuestTurnedIn 72
 step
     .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .accept 387 >>Accept Quell the Uprising (level 22)
     .target Warden Thelwater
     *Quell the Uprising: done inside The Stockade. Pick it up now, finish it with a group
     .maxlevel 33
 step
     .goto Stormwind City,55.04,54.16
-    >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r
+    >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r in Cathedral Square
     .accept 343 >>Accept Speaking of Fortitude
     .target Brother Kristoff
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin -98190,1 >>Turn in A Friend of the Family if you have it
     .target Highlord Bolvar Fordragon
     .isOnQuest 98190
 step
     .goto Stormwind City,80.21,38.35
-    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .accept 98191 >>Accept A Friend of the Family
     .target Highlord Bolvar Fordragon
     *Only if you have done A Friend of the Family (98190, starts in Wetlands)
     .isQuestTurnedIn 98190
 step
     .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
     .turnin 343 >>Turn in Speaking of Fortitude
     .turnin -337,1 >>Turn in An Old History Book if you have it
     .accept 344 >>Accept Brother Paxton
@@ -86,7 +86,7 @@ step
     *Tinkmaster Overspark: a quest of Gnomeregan, done there or close by
 step
     .goto Stormwind City,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .turnin 98191 >>Turn in A Friend of the Family
     .target Lord Grayson Shadowbreaker
     .isOnQuest 98191
@@ -99,7 +99,7 @@ step
     .maxlevel 33
 step
     .goto Elwynn Forest,49.61,40.41
-    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
     .turnin 344 >>Turn in Brother Paxton
     .turnin -347,1 >>Turn in Rethban Ore if you have it
     .target Brother Paxton

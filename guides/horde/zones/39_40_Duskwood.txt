@@ -25,17 +25,17 @@ step
     .xp 39
 step
     .goto Duskwood,87.81,35.63
-    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r at the Beggar's Haunt
     .accept 1372 >>Accept Nothing But The Truth
     .target Deathstalker Zraedus
 step
     .goto Duskwood,87.45,35.25
-    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt
     .turnin 1372 >>Turn in Nothing But The Truth
     .target Apothecary Faustin
 step
     .goto Duskwood,87.45,35.25
-    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt
     .accept 1383 >>Accept Nothing But The Truth
     .target Apothecary Faustin
     .maxlevel 52
@@ -62,23 +62,23 @@ step
     .maxlevel 52
 step
     .goto Duskwood,87.45,35.25
-    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt
     .turnin -1383,1 >>Turn in Nothing But The Truth
     .target Apothecary Faustin
 step
     .goto Duskwood,87.45,35.25
-    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt
     .accept 1388 >>Accept Nothing But The Truth
     .target Apothecary Faustin
     .isQuestTurnedIn 1383
 step
     .goto Duskwood,87.81,35.63
-    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r at the Beggar's Haunt
     .turnin -1388 >>Turn in Nothing But The Truth
     .target Deathstalker Zraedus
 step
     .goto Duskwood,87.81,35.63
-    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r at the Beggar's Haunt
     .accept 1391 >>Accept Nothing But The Truth
     .target Deathstalker Zraedus
     *Nothing But The Truth: keep it, you turn it in when you go to Infiltrator Marksen in Swamp of Sorrows

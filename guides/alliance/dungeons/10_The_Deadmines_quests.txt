@@ -13,18 +13,18 @@ step
     +Start collecting the quests
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92742 >>Accept Testing the Wells
     .accept 92744 >>Accept Murloc Gills
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .accept 65 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Redridge Mountains,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, in or next to the inn
     .turnin 65 >>Turn in The Defias Brotherhood
     .accept 132 >>Accept The Defias Brotherhood (level 14)
     .target Wiley the Black
@@ -48,7 +48,7 @@ step
     .use 254545
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin 92742 >>Turn in Testing the Wells
     .turnin 92744 >>Turn in Murloc Gills
     .accept 92745 >>Accept The State of the Mines
@@ -65,7 +65,7 @@ step
     .mob Kobold Digger
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin 92745 >>Turn in The State of the Mines
     .accept 92747 >>Accept Moonbrook Espionage
     .target Alba Fairmoon
@@ -75,19 +75,19 @@ step
     .complete 92747,1
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin 92747 >>Turn in Moonbrook Espionage
     .accept 92748 >>Accept Explosive Consultation
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin 132 >>Turn in The Defias Brotherhood
     .accept 135 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .turnin 92748 >>Turn in Explosive Consultation
     .accept 92749 >>Accept A Dynamite Plan
     .target Sprite Jumpsprocket
@@ -98,7 +98,7 @@ step
     .complete 92749,1
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .turnin 92749 >>Turn in A Dynamite Plan
     .accept 92750 >>Accept Detonation at a Distance
     .target Sprite Jumpsprocket
@@ -109,7 +109,7 @@ step
     .target Shoni the Shilent
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .turnin 135 >>Turn in The Defias Brotherhood
     .accept 141 >>Accept The Defias Brotherhood (level 14)
     .target Master Mathias Shaw
@@ -127,7 +127,7 @@ step
     .target Wilder Thistlenettle
 step
     .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .turnin 92751 >>Turn in Detonation at a Distance
     .accept 92752 >>Accept Explosive Consultation
     .target Sprite Jumpsprocket
@@ -140,13 +140,13 @@ step << Dwarf Paladin/Human Paladin
     .isQuestTurnedIn 1649
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin 141 >>Turn in The Defias Brotherhood
     .accept 142 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .turnin 92752 >>Turn in Explosive Consultation
     .accept 92753 >>Accept Destruction in Deadmines
     .target Alba Fairmoon
@@ -162,12 +162,12 @@ step
     .use 254553
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin 142 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
 step
     .goto Westfall,55.68,47.50
-    >>Talk to |cRXP_FRIENDLY_The Defias Traitor|r
+    >>Talk to |cRXP_FRIENDLY_The Defias Traitor|r in Sentinel Hill
     .accept 155 >>Accept The Defias Brotherhood (level 14)
     .target The Defias Traitor
 step
@@ -205,13 +205,13 @@ step << Dwarf Paladin/Human Paladin
     .isQuestTurnedIn 1651
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin 155 >>Turn in The Defias Brotherhood
     .accept 166 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the tower
     .accept 214 >>Accept Red Silk Bandanas (level 14)
     .target Scout Riell
 step << Dwarf Paladin/Human Paladin
@@ -312,12 +312,12 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin 166 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
 step
     .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the tower
     .turnin 214 >>Turn in Red Silk Bandanas
     .target Scout Riell
 step

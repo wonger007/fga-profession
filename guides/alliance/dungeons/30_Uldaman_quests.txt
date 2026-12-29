@@ -42,12 +42,12 @@ step << Mage
     .target Tabetha
 step
     .goto Loch Modan,37.07,49.38
-    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
+    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
     .accept 2500 >>Accept Badlands Reagent Run (level 36)
     .target Ghak Healtouch
 step
     .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
     .accept 738 >>Accept Find Agmond
     .target Prospector Ironband
 step
@@ -136,7 +136,7 @@ step
     .mob Rock Elemental
 step
     .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin 724 >>Turn in Prospect of Faith
     .accept 725 >>Accept Passing Word of a Threat (level 35)
     .target Historian Karnik
@@ -148,7 +148,7 @@ step
     .target Advisor Belgrum
 step
     .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin 726 >>Turn in Passing Word of a Threat
     .accept 762 >>Accept An Ambassador of Evil (level 35)
     .target Historian Karnik
@@ -192,13 +192,13 @@ step
     .target Advisor Belgrum
 step
     .goto Loch Modan,37.07,49.38
-    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
+    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
     .turnin 2500 >>Turn in Badlands Reagent Run
     .accept 17 >>Accept Uldaman Reagent Run (level 38)
     .target Ghak Healtouch
 step
     .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
     .turnin 739 >>Turn in Murdaloc
     .accept 704 >>Accept Agmond's Fate
     .target Prospector Ironband
@@ -324,12 +324,12 @@ step
     .target Theldurin the Lost
 step
     .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
     .turnin 704 >>Turn in Agmond's Fate
     .target Prospector Ironband
 step
     .goto Loch Modan,37.07,49.38
-    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r
+    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
     .turnin 17 >>Turn in Uldaman Reagent Run
     .target Ghak Healtouch
 step
@@ -349,7 +349,7 @@ step
     .target Prospector Stormpike
 step
     .goto Ironforge,69.93,18.55
-    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
     .turnin 2279 >>Turn in The Platinum Discs
     .target High Explorer Magellas
 step

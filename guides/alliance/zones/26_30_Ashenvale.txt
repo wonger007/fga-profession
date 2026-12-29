@@ -55,36 +55,36 @@ step
     .maxlevel 37
 step
     .goto Ashenvale,21.73,53.34
-    >>Talk to |cRXP_FRIENDLY_Illiyana|r
+    >>Talk to |cRXP_FRIENDLY_Illiyana|r at the Shrine of Aessina
     .accept 1021 >>Accept Vile Satyr! Dryads in Danger!
     .target Illiyana
 step
     .goto Ashenvale,22.23,52.98
-    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r at the Shrine of Aessina
     .accept 1022 >>Accept The Howling Vale
     .target Sentinel Melyria Frostshadow
     .maxlevel 37
 step
     .goto Ashenvale,34.67,48.84
-    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r
+    >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
     .accept 4581 >>Accept Kayneth Stillwind
     .target Shindrell Swiftfire
 step
     .goto Ashenvale,34.98,48.46
-    >>Talk to |cRXP_FRIENDLY_Llana|r
+    >>Talk to |cRXP_FRIENDLY_Llana|r in Astranaar
     .accept 95737 >>Accept Seeking Caitlin
     .target Llana
     *Seeking Caitlin: keep it, you turn it in when you go to Caitlin Grassman in Wetlands
     *Seeking Caitlin: a quest of Excavation Site: Wetlands, done there or close by
 step
     .goto Ashenvale,36.62,49.58
-    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .turnin -1046 >>Turn in Raene's Cleansing
     .target Raene Wolfrunner
     .isOnQuest 1046
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .accept 1035 >>Accept Fallen Sky Lake
     .target Pelturas Whitemoon
     *Only if you have done The Ruins of Stardust (1034, in the 16-20 guide)
@@ -98,12 +98,12 @@ step
     .maxlevel 37
 step
     .goto Ashenvale,78.33,44.82
-    >>Talk to |cRXP_FRIENDLY_Anilia|r
+    >>Talk to |cRXP_FRIENDLY_Anilia|r at Xavian
     .turnin 1021 >>Turn in Vile Satyr! Dryads in Danger!
     .target Anilia
 step
     .goto Ashenvale,78.33,44.82
-    >>Talk to |cRXP_FRIENDLY_Anilia|r
+    >>Talk to |cRXP_FRIENDLY_Anilia|r at Xavian
     .accept 1031 >>Accept The Branch of Cenarius
     .target Anilia
     .maxlevel 40
@@ -116,13 +116,13 @@ step
     .maxlevel 40
 step
     .goto Ashenvale,85.24,44.71
-    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r at Forest Song
     .accept 1011 >>Accept Forsaken Diseases
     .target Kayneth Stillwind
     .maxlevel 36
 step
     .goto Ashenvale,86.24,45.86
-    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
+    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r at Forest Song
     .accept 98418 >>Accept Shared Fury
     .target Maseara Autumnmoon
     *Only if you have done Vengeful Trail (98417, in the 21-25 guide)
@@ -152,20 +152,20 @@ step
     .maxlevel 37
 step
     .goto Ashenvale,85.24,44.71
-    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r at Forest Song
     .turnin 4581 >>Turn in Kayneth Stillwind
     .turnin -1011,1 >>Turn in Forsaken Diseases
     .target Kayneth Stillwind
 step
     .goto Ashenvale,85.24,44.71
-    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r at Forest Song
     .accept 1012 >>Accept Insane Druids
     .target Kayneth Stillwind
     .isQuestTurnedIn 1011
     .maxlevel 40
 step
     .goto Ashenvale,86.24,45.86
-    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r
+    >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r at Forest Song
     .turnin -98418,1 >>Turn in Shared Fury
     .target Maseara Autumnmoon
     .isOnQuest 98418
@@ -214,30 +214,30 @@ step
     .target Shandrina
 step
     .goto Ashenvale,37.37,51.79
-    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r
+    >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .turnin -1035,1 >>Turn in Fallen Sky Lake
     .target Pelturas Whitemoon
     .isOnQuest 1035
 step
     .goto Ashenvale,22.23,52.98
-    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r at the Shrine of Aessina
     .turnin -1022,1 >>Turn in The Howling Vale
     .target Sentinel Melyria Frostshadow
 step
     .goto Ashenvale,22.23,52.98
-    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Melyria Frostshadow|r at the Shrine of Aessina
     .accept 1037 >>Accept Velinde Starsong
     .target Sentinel Melyria Frostshadow
     *Velinde Starsong: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
     .isQuestTurnedIn 1022
 step
     .goto Ashenvale,21.73,53.34
-    >>Talk to |cRXP_FRIENDLY_Illiyana|r
+    >>Talk to |cRXP_FRIENDLY_Illiyana|r at the Shrine of Aessina
     .turnin -1031,1 >>Turn in The Branch of Cenarius
     .target Illiyana
 step
     .goto Ashenvale,21.73,53.34
-    >>Talk to |cRXP_FRIENDLY_Illiyana|r
+    >>Talk to |cRXP_FRIENDLY_Illiyana|r at the Shrine of Aessina
     .accept 1032 >>Accept Satyr Slaying!
     .target Illiyana
     .isQuestTurnedIn 1031
@@ -253,11 +253,11 @@ step
     .maxlevel 40
 step
     .goto Ashenvale,85.24,44.71
-    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r
+    >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r at Forest Song
     .turnin -1012,1 >>Turn in Insane Druids
     .target Kayneth Stillwind
 step
     .goto Ashenvale,21.73,53.34
-    >>Talk to |cRXP_FRIENDLY_Illiyana|r
+    >>Talk to |cRXP_FRIENDLY_Illiyana|r at the Shrine of Aessina
     .turnin -1032,1 >>Turn in Satyr Slaying!
     .target Illiyana

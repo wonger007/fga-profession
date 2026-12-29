@@ -27,25 +27,25 @@ step
     .accept 8552 >>Accept The Monogrammed Sash
 step
     .goto Stranglethorn Vale,26.69,73.61
-    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r
+    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
     .turnin 8552 >>Turn in The Monogrammed Sash
     .accept 8553 >>Accept The Captain's Cutlass
     .target Captain Hecklebury Smotts
 step
     .goto Stranglethorn Vale,26.66,73.64
-    >>Talk to |cRXP_FRIENDLY_Sprogger|r
+    >>Talk to |cRXP_FRIENDLY_Sprogger|r in Booty Bay
     .turnin 8553 >>Turn in The Captain's Cutlass
     .accept 8554 >>Accept Facing Negolash
     .target Sprogger
     *Facing Negolash: you also need 10 Barbecued Buzzard Wing and 5 Junglevine Wine
 step
     .goto Stranglethorn Vale,27.14,77.45
-    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r
+    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r in Booty Bay, in the inn
     .accept 580 >>Accept Whiskey Slim's Lost Grog
     .target Whiskey Slim
 step
     .goto Stranglethorn Vale,28.36,76.35
-    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
+    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r in Booty Bay
     .turnin -648,1 >>Turn in Rescue OOX-17/TN! if you have it
     .turnin -836,1 >>Turn in Rescue OOX-09/HL! if you have it
     .turnin -2767,1 >>Turn in Rescue OOX-22/FE! if you have it
@@ -53,7 +53,7 @@ step
     .isOnQuest 648,836,2767
 step
     .goto Stranglethorn Vale,28.36,76.35
-    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
+    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r in Booty Bay
     .accept 3721 >>Accept An OOX of Your Own
     .target Oglethorpe Obnoticus
     *Only if you have done Rescue OOX-17/TN! (648, starts in Tanaris); Rescue OOX-09/HL! (836, starts in The Hinterlands); Rescue OOX-22/FE! (2767, starts in Feralas)
@@ -62,13 +62,13 @@ step
     .isQuestTurnedIn 2767
 step
     .goto Stranglethorn Vale,28.36,76.35
-    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r
+    >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r in Booty Bay
     .turnin 3721 >>Turn in An OOX of Your Own
     .target Oglethorpe Obnoticus
     .isOnQuest 3721
 step
     .goto Stranglethorn Vale,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
     .accept 96379 >>Accept State Secrets (level 48)
     .target Rix Xizzix
     *State Secrets: a quest of Alcaz Prison, done there or close by
@@ -76,7 +76,7 @@ step
     .isQuestTurnedIn 96337
 step
     .goto Stranglethorn Vale,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
     .turnin 96379 >>Turn in State Secrets
     .target Rix Xizzix
     .isOnQuest 96379
@@ -121,11 +121,11 @@ step
     .target Short John Mithril
 step
     .goto Stranglethorn Vale,26.69,73.61
-    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r
+    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
     .turnin 8554 >>Turn in Facing Negolash
     .target Captain Hecklebury Smotts
 step
     .goto Stranglethorn Vale,27.14,77.45
-    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r
+    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r in Booty Bay, in the inn
     .turnin 580 >>Turn in Whiskey Slim's Lost Grog
     .target Whiskey Slim

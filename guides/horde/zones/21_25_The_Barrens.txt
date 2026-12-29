@@ -42,7 +42,7 @@ step
     .maxlevel 31
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .accept 879 >>Accept Betrayal from Within
     .target Mangletooth
     *Only if you have done Blood Shards of Agamaggan (5052, in the 16-20 guide)
@@ -50,20 +50,20 @@ step
     .maxlevel 32
 step
     .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r at Camp Taurajo
     .accept 893 >>Accept Weapons of Choice
     .target Tatternack Steelforge
     .maxlevel 31
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .accept 874 >>Accept Mahren Skyseer
     .target Jorn Skyseer
     *Only if you have done Cry of the Thunderhawk (913, in the 16-20 guide)
     .isQuestTurnedIn 913
 step
     .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
     .turnin -884 >>Turn in Owatanka
     .turnin -885 >>Turn in Washte Pawne
     .turnin -897 >>Turn in The Harvester
@@ -168,19 +168,19 @@ step
     .isOnQuest 849
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .turnin -879,1 >>Turn in Betrayal from Within
     .target Mangletooth
     .isOnQuest 879
 step
     .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
     .accept 906 >>Accept Betrayal from Within
     .target Mangletooth
     .isQuestTurnedIn 879
 step
     .goto The Barrens,45.10,57.68
-    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r
+    >>Talk to |cRXP_FRIENDLY_Tatternack Steelforge|r at Camp Taurajo
     .turnin -893,1 >>Turn in Weapons of Choice
     .target Tatternack Steelforge
 step
@@ -199,26 +199,26 @@ step
     .isQuestTurnedIn 6981
 step
     .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
     .turnin -906 >>Turn in Betrayal from Within
     .target Thork
     .isOnQuest 906
 step
     .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
     *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
     .maxlevel 33
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .turnin -1094,1 >>Turn in Further Instructions if you have it
     .target Sputtervalve
     .isOnQuest 1094
 step
     .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
     .accept 1095 >>Accept Further Instructions
     .target Sputtervalve
     *Further Instructions: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
@@ -252,6 +252,6 @@ step
     .isOnQuest 873
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
     .turnin -3513 >>Turn in The Runed Scroll
     .target Kadrak

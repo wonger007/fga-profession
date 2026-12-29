@@ -19,35 +19,35 @@ step
     +On my way
 step
     .goto Arathi Highlands,72.64,33.93
-    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall
     .accept 655 >>Accept Hammerfall
     .target Gor'mul
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .turnin -638,1 >>Turn in Trollbane if you have it
     .target Zengu
     .isOnQuest 638
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .accept 639 >>Accept Sigil of Strom (level 32)
     .target Zengu
     .maxlevel 46
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin 655 >>Turn in Hammerfall
     .target Tor'gan
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 672 >>Accept Raising Spirits
     .target Tor'gan
     .maxlevel 42
 step
     .goto Arathi Highlands,73.41,36.89
-    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
     .accept 97539 >>Accept Silky Sutures
     .target Doctor Gregory Victor
     .maxlevel 45
@@ -113,51 +113,51 @@ step
     .turnin -635 >>Turn in Crystal in the Mountains
 step
     .goto Arathi Highlands,73.41,36.89
-    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
     .turnin -97539,1 >>Turn in Silky Sutures
     .target Doctor Gregory Victor
 step
     .goto Arathi Highlands,73.41,36.89
-    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
     .accept 92519 >>Accept Ward Restocking
     .target Doctor Gregory Victor
     .isQuestTurnedIn 97539
     .maxlevel 45
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -672,1 >>Turn in Raising Spirits
     .target Tor'gan
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 674 >>Accept Raising Spirits
     .target Tor'gan
     .isQuestTurnedIn 672
 step
     .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
     .turnin -639,1 >>Turn in Sigil of Strom
     .target Zengu
 step
     .goto Arathi Highlands,72.64,33.93
-    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall
     .turnin -674 >>Turn in Raising Spirits
     .target Gor'mul
 step
     .goto Arathi Highlands,72.64,33.93
-    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall
     .accept 675 >>Accept Raising Spirits
     .target Gor'mul
     .isQuestTurnedIn 674
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -675 >>Turn in Raising Spirits
     .target Tor'gan
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 701 >>Accept Guile of the Raptor
     .target Tor'gan
     .isQuestTurnedIn 675
@@ -189,34 +189,34 @@ step
     .maxlevel 45
 step
     .goto Arathi Highlands,73.41,36.89
-    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
     .turnin -92519,1 >>Turn in Ward Restocking
     .target Doctor Gregory Victor
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -701,1 >>Turn in Guile of the Raptor
     .target Tor'gan
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 702 >>Accept Guile of the Raptor
     .target Tor'gan
     .isQuestTurnedIn 701
 step
     .goto Arathi Highlands,72.64,33.93
-    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall
     .turnin -702 >>Turn in Guile of the Raptor
     .target Gor'mul
 step
     .goto Arathi Highlands,72.64,33.93
-    >>Talk to |cRXP_FRIENDLY_Gor'mul|r
+    >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall
     .accept 847 >>Accept Guile of the Raptor
     .target Gor'mul
     .isQuestTurnedIn 702
 step
     .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -847 >>Turn in Guile of the Raptor
     .target Tor'gan
 step
@@ -244,7 +244,7 @@ step
     .maxlevel 47
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .accept 678 >>Accept Call to Arms
     .target Drum Fel
     *Only if you have done Call to Arms (677, in the 28-30 guide)
@@ -294,7 +294,7 @@ step
     .turnin -651,1 >>Turn in Stones of Binding
 step
     .goto Arathi Highlands,74.24,33.92
-    >>Talk to |cRXP_FRIENDLY_Drum Fel|r
+    >>Talk to |cRXP_FRIENDLY_Drum Fel|r in Hammerfall
     .turnin -678,1 >>Turn in Call to Arms
     .target Drum Fel
     .isOnQuest 678

@@ -17,7 +17,7 @@ step
     +On my way
 step
     .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin -6144,1 >>Turn in The Call to Command if you have it
     .target Varimathras
     .isOnQuest 6144
@@ -36,7 +36,7 @@ step
     *The Dark Crystal: done inside The Shaper's Terrace. Pick it up now, finish it with a group
 step
     .goto Undercity,50.14,67.97
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .accept 4769 >>Accept Vivian Lagrave and the Darkstone Tablet
     .target Apothecary Zinge
     *Vivian Lagrave and the Darkstone Tablet: keep it, you turn it in when you go to Shadowmage Vivian Lagrave in Badlands

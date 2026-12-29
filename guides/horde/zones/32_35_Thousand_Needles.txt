@@ -34,7 +34,7 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .turnin -1112,1 >>Turn in Parts for Kravel if you have it
     .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
     .accept 1111 >>Accept Wharfmaster Dizzywig
@@ -42,14 +42,14 @@ step
     *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .accept 1114 >>Accept Delivery to the Gnomes
     .target Kravel Koalbeard
     *Only if you have done Parts for Kravel (1112, starts in The Barrens)
     .isQuestTurnedIn 1112
 step
     .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
     .accept 1106 >>Accept Martek the Exiled
     .target Fizzle Brassbolts
     *Martek the Exiled: keep it, you turn it in when you go to Martek the Exiled in Badlands
@@ -58,19 +58,19 @@ step
     .isQuestTurnedIn 1105
 step
     .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
     .turnin -1137,1 >>Turn in News for Fizzle if you have it
     .target Fizzle Brassbolts
     .isOnQuest 1137
 step
     .goto Thousand Needles,78.06,77.13
-    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
     .turnin 1114 >>Turn in Delivery to the Gnomes
     .target Fizzle Brassbolts
     .isOnQuest 1114
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .accept 1107 >>Accept Encrusted Tail Fins
     .target Wizzle Brassbolts
     *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
@@ -79,7 +79,7 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .accept 1178 >>Accept Goblin Sponsorship
     .target Pozzik
     *Goblin Sponsorship: keep it, you turn it in when you go to Gazlowe in The Barrens
@@ -87,20 +87,20 @@ step
     .isQuestTurnedIn 1176
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .turnin -1183,1 >>Turn in Goblin Sponsorship if you have it
     .target Pozzik
     .isOnQuest 1183
 step
     .goto Thousand Needles,80.18,75.88
-    >>Talk to |cRXP_FRIENDLY_Pozzik|r
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
     .accept 1186 >>Accept The Eighteenth Pilot
     .target Pozzik
     *Only if you have done Goblin Sponsorship (1183, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1183
 step
     .goto Thousand Needles,80.33,76.09
-    >>Talk to |cRXP_FRIENDLY_Razzeric|r
+    >>Talk to |cRXP_FRIENDLY_Razzeric|r in the Shimmering Flats
     .turnin 1186 >>Turn in The Eighteenth Pilot
     .target Razzeric
     .isOnQuest 1186
@@ -160,14 +160,14 @@ step
     .maxlevel 43
 step
     .goto Thousand Needles,77.79,77.27
-    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
     .accept 1115 >>Accept The Rumormonger
     .target Kravel Koalbeard
     *The Rumormonger: keep it, you turn it in when you go to Krazek in Stranglethorn Vale
     .isQuestTurnedIn 1114
 step
     .goto Thousand Needles,78.14,77.12
-    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .turnin -1107,1 >>Turn in Encrusted Tail Fins
     .target Wizzle Brassbolts
     .isOnQuest 1107
@@ -179,7 +179,7 @@ step
     .isOnQuest 1147
 step
     .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
     .accept 5361 >>Accept Family Tree
     .target Cliffwatcher Longhorn
     *Family Tree: keep it, you turn it in when you go to Nataka Longhorn in Desolace

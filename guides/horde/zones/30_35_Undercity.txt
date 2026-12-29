@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Undercity,46.61,74.09
-    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
     .accept 96988 >>Accept Source of Power
     .target Doctor Martin Felben
     *Source of Power: done inside City of Dalaran. Pick it up now, finish it with a group

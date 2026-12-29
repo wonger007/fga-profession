@@ -18,13 +18,13 @@ step
     +On my way
 step
     .goto Hillsbrad Foothills,52.42,55.96
-    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r in Southshore
     .accept 564 >>Accept Costly Menace
     .target Darren Malvew
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .turnin -511,1 >>Turn in Encrypted Letter if you have it
     .turnin -538,1 >>Turn in Southshore if you have it
     .turnin -540,1 >>Turn in Preserving Knowledge if you have it
@@ -32,7 +32,7 @@ step
     .isOnQuest 511,538,540
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 514 >>Accept Letter to Stormpike
     .target Loremaster Dibbs
     *Letter to Stormpike: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
@@ -40,7 +40,7 @@ step
     .isQuestTurnedIn 511
 step
     .goto Hillsbrad Foothills,50.57,57.09
-    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 542 >>Accept Return to Milton
     .target Loremaster Dibbs
     *Return to Milton: keep it, you turn it in when you go to Milton Sheaf in Stormwind City
@@ -56,14 +56,14 @@ step
     .maxlevel 47
 step
     .goto Hillsbrad Foothills,48.14,59.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r in Southshore
     .turnin -522 >>Turn in Assassin's Contract
     .turnin -510,1 >>Turn in Foreboding Plans if you have it
     .turnin -525,1 >>Turn in Further Mysteries if you have it
     .target Magistrate Henry Maleb
 step
     .goto Hillsbrad Foothills,49.43,55.53
-    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r in Southshore
     .accept 565 >>Accept Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
     .maxlevel 42
@@ -107,11 +107,11 @@ step
     .maxlevel 42
 step
     .goto Hillsbrad Foothills,49.43,55.53
-    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r
+    >>Talk to |cRXP_FRIENDLY_Bartolo Ginsetti|r in Southshore
     .turnin -565,1 >>Turn in Bartolo's Yeti Fur Cloak
     .target Bartolo Ginsetti
 step
     .goto Hillsbrad Foothills,52.42,55.96
-    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r
+    >>Talk to |cRXP_FRIENDLY_Darren Malvew|r in Southshore
     .turnin -564,1 >>Turn in Costly Menace
     .target Darren Malvew

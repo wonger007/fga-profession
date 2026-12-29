@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Wetlands,49.67,18.23
-    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .accept 303 >>Accept The Dark Iron War (level 22)
     .target Motley Garmason
 step
@@ -31,18 +31,18 @@ step
     .mob Dark Iron Demolitionist
 step
     .goto Wetlands,49.67,18.23
-    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .turnin 303 >>Turn in The Dark Iron War
     .accept 378 >>Accept The Fury Runs Deep (level 22)
     .target Motley Garmason
 step
     .goto Redridge Mountains,21.17,46.58
-    >>Talk to |cRXP_FRIENDLY_Guard Berton|r
+    >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
     .accept 386 >>Accept What Comes Around... (level 22)
     .target Guard Berton
 step
     .goto Duskwood,71.92,47.79
-    >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r
+    >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r in Darkshire
     .accept 377 >>Accept Crime and Punishment (level 22)
     .target Councilman Millstipe
 step
@@ -74,7 +74,7 @@ step
     .target Baros Alexston
 step
     .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .turnin 389 >>Turn in Bazil Thredd
     .accept 387 >>Accept Quell the Uprising (level 22)
     .accept 391 >>Accept The Stockade Riots
@@ -139,7 +139,7 @@ step
     .mob Defias Captive
 step
     .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .turnin 387 >>Turn in Quell the Uprising
     .turnin 391 >>Turn in The Stockade Riots
     .target Warden Thelwater
@@ -150,16 +150,16 @@ step
     .target Nikova Raskol
 step
     .goto Duskwood,71.92,47.79
-    >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r
+    >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r in Darkshire
     .turnin 377 >>Turn in Crime and Punishment
     .target Councilman Millstipe
 step
     .goto Redridge Mountains,21.17,46.58
-    >>Talk to |cRXP_FRIENDLY_Guard Berton|r
+    >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
     .turnin 386 >>Turn in What Comes Around...
     .target Guard Berton
 step
     .goto Wetlands,49.67,18.23
-    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .turnin 378 >>Turn in The Fury Runs Deep
     .target Motley Garmason

@@ -125,13 +125,13 @@ step
     .maxlevel 56
 step
     .goto 2652,72.73,31.17
-    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
     .turnin -93574 >>Turn in Corpsefeeder's Carapace
     .turnin -93604,1 >>Turn in Agamaggan's Blood if you have it
     .target Kog'thug the Brave
 step
     .goto 2652,72.73,31.17
-    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
     .accept 93606 >>Accept Not on Squealing Terms
     .target Kog'thug the Brave
     *Only if you have done Agamaggan's Blood (93604, done in The Barrens)
@@ -210,12 +210,12 @@ step
     .isQuestTurnedIn 93016
 step
     .goto 2652,47.37,76.46
-    >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r
+    >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r in the temple
     .turnin -93394 >>Turn in Meeting the Magister
     .target Magister Kirandis
 step
     .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    >>Talk to |cRXP_FRIENDLY_Vindael|r at the temple
     .accept 93450 >>Accept Phantasmal Problems
     .target Vindael
     .isQuestTurnedIn 93394
@@ -228,26 +228,26 @@ step
     .maxlevel 52
 step
     .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    >>Talk to |cRXP_FRIENDLY_Vindael|r at the temple
     .turnin -93450,1 >>Turn in Phantasmal Problems
     .target Vindael
 step
     .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    >>Talk to |cRXP_FRIENDLY_Vindael|r at the temple
     .accept 93546 >>Accept Spectral Iron Ore
     .target Vindael
     .isQuestTurnedIn 93450
     .maxlevel 52
 step
     .goto 2652,46.00,78.22
-    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r in the temple
     .accept 99257 >>Accept A Heart of Crystal
     .target Historian Biraxas
     .isQuestTurnedIn 93394
     .maxlevel 53
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .accept 93341 >>Accept Forlorn Gardens
     .target Mithera
     *Forlorn Gardens: needed for quests in Maraudon
@@ -255,7 +255,7 @@ step
     .maxlevel 53
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .turnin -93609 >>Turn in Forlorn Necklace
     .target Mithera
     .isOnQuest 93609
@@ -273,19 +273,19 @@ step
     .maxlevel 53
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .turnin -93341,1 >>Turn in Forlorn Gardens
     .target Mithera
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .accept 93362 >>Accept What They've Done to My Peonies
     .target Mithera
     .isQuestTurnedIn 93341
     .maxlevel 53
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .accept 93594 >>Accept Word of the Woods
     .target Mithera
     *Word of the Woods: needed for quests in Maraudon
@@ -312,25 +312,25 @@ step
     .maxlevel 53
 step
     .goto 2652,69.66,71.78
-    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
     .turnin -93594 >>Turn in Word of the Woods
     .target Woodwyrd
 step
     .goto 2652,69.66,71.78
-    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
     .accept 93404 >>Accept Rot and Regret
     .target Woodwyrd
     *Rot and Regret: done inside Maraudon. Pick it up now, finish it with a group
     .isQuestTurnedIn 93594
 step
     .goto 2652,69.66,71.78
-    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
     .accept 93601 >>Accept Passing the Blame
     .target Woodwyrd
     .isQuestTurnedIn 93404
 step
     .goto 2652,72.73,31.17
-    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
     .turnin -93601 >>Turn in Passing the Blame
     .target Kog'thug the Brave
     .isOnQuest 93601
@@ -343,29 +343,29 @@ step
     .maxlevel 53
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .turnin -93362,1 >>Turn in What They've Done to My Peonies
     .target Mithera
 step
     .goto 2652,46.00,78.22
-    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r in the temple
     .turnin -99257,1 >>Turn in A Heart of Crystal
     .target Historian Biraxas
 step
     .goto 2652,46.00,78.22
-    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r in the temple
     .accept 99258 >>Accept Mana Mania
     .target Historian Biraxas
     .isQuestTurnedIn 99257
     .maxlevel 53
 step
     .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    >>Talk to |cRXP_FRIENDLY_Vindael|r at the temple
     .turnin -93546,1 >>Turn in Spectral Iron Ore
     .target Vindael
 step
     .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    >>Talk to |cRXP_FRIENDLY_Vindael|r at the temple
     .accept 96060 >>Accept Tempered Expectations
     .target Vindael
     .isQuestTurnedIn 93546
@@ -395,11 +395,11 @@ step
     .target Liranne
 step
     .goto 2652,46.00,78.22
-    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r
+    >>Talk to |cRXP_FRIENDLY_Historian Biraxas|r in the temple
     .turnin -99258,1 >>Turn in Mana Mania
     .target Historian Biraxas
 step
     .goto 2652,42.00,79.02
-    >>Talk to |cRXP_FRIENDLY_Vindael|r
+    >>Talk to |cRXP_FRIENDLY_Vindael|r at the temple
     .turnin -96060,1 >>Turn in Tempered Expectations
     .target Vindael

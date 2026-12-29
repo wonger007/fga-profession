@@ -20,34 +20,34 @@ step
     +On my way
 step
     .goto Feralas,76.18,43.83
-    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r at Camp Mojache
     .accept 3062 >>Accept Dark Heart
     .accept 3063 >>Accept Vengeance on the Northspring
     .accept 4120 >>Accept The Strength of Corruption
     .target Talo Thornhoof
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3380 >>Accept The Sunken Temple
     .target Witch Doctor Uzer'i
     *The Sunken Temple: keep it, you turn it in when you go to Marvon Rivetseeker in Tanaris
     *The Sunken Temple: needed for quests in The Temple of Atal'Hakkar
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3126 >>Accept Treant Muisek
     .target Witch Doctor Uzer'i
     *Only if you have done Faerie Dragon Muisek (3125, in the 41-45 guide)
     .isQuestTurnedIn 3125
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
     .target Witch Doctor Uzer'i
     .isOnQuest 3122
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3128 >>Accept Natural Materials
     .target Witch Doctor Uzer'i
     *Only if you have done Return to Witch Doctor Uzer'i (3122, starts in Orgrimmar)
@@ -74,13 +74,13 @@ step
     .isOnQuest 3128
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin 3126 >>Turn in Treant Muisek
     .target Witch Doctor Uzer'i
     .isOnQuest 3126
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3127 >>Accept Mountain Giant Muisek
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3126
@@ -153,31 +153,31 @@ step
     .mob Angerclaw Grizzly
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin 3128 >>Turn in Natural Materials
     .target Witch Doctor Uzer'i
     .isOnQuest 3128
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin 3127 >>Turn in Mountain Giant Muisek
     .target Witch Doctor Uzer'i
     .isOnQuest 3127
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .accept 3129 >>Accept Weapons of Spirit
     .target Witch Doctor Uzer'i
     .isQuestTurnedIn 3127
 step
     .goto Feralas,74.42,43.36
-    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
     .turnin 3129 >>Turn in Weapons of Spirit
     .target Witch Doctor Uzer'i
     .isOnQuest 3129
 step
     .goto Feralas,76.18,43.83
-    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r at Camp Mojache
     .turnin 3062 >>Turn in Dark Heart
     .turnin 3063 >>Turn in Vengeance on the Northspring
     .turnin 4120 >>Turn in The Strength of Corruption

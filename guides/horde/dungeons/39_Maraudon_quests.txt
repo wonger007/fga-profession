@@ -36,7 +36,7 @@ step
     .target Mordent Evenshade
 step
     .goto Orgrimmar,39.16,86.27
-    >>Talk to |cRXP_FRIENDLY_Uthel'nay|r
+    >>Talk to |cRXP_FRIENDLY_Uthel'nay|r in the Darkbriar Lodge
     .accept 7068 >>Accept Shadowshard Fragments
     .target Uthel'nay
 step
@@ -103,12 +103,12 @@ step
     .target Mordent Evenshade
 step
     .goto 2652,47.37,76.46
-    >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r
+    >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r in the temple
     .turnin 93394 >>Turn in Meeting the Magister
     .target Magister Kirandis
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .accept 93341 >>Accept Forlorn Gardens
     .target Mithera
 step
@@ -117,13 +117,13 @@ step
     .complete 93341,1
 step
     .goto 2652,53.32,76.02
-    >>Talk to |cRXP_FRIENDLY_Mithera|r
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .turnin 93341 >>Turn in Forlorn Gardens
     .accept 93594 >>Accept Word of the Woods
     .target Mithera
 step
     .goto 2652,69.66,71.78
-    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
     .turnin 93594 >>Turn in Word of the Woods
     .accept 93404 >>Accept Rot and Regret
     .target Woodwyrd
@@ -139,7 +139,7 @@ step
     .target Selendra
 step
     .goto Desolace,23.22,70.33
-    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
+    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r in Shadowprey Village
     .accept 7029 >>Accept Vyletongue Corruption (level 41)
     .target Vark Battlescar
 step
@@ -285,7 +285,7 @@ step
     .target Noxxious Scion
 step
     .goto Desolace,23.22,70.33
-    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r
+    >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r in Shadowprey Village
     .turnin 7029 >>Turn in Vyletongue Corruption
     .target Vark Battlescar
 step
@@ -310,7 +310,7 @@ step
     .target Olana Brighthoof
 step
     .goto Orgrimmar,39.16,86.27
-    >>Talk to |cRXP_FRIENDLY_Uthel'nay|r
+    >>Talk to |cRXP_FRIENDLY_Uthel'nay|r in the Darkbriar Lodge
     .turnin 7068 >>Turn in Shadowshard Fragments
     .target Uthel'nay
 step
@@ -320,6 +320,6 @@ step
     .target Keeper Remulos
 step
     .goto 2652,69.66,71.78
-    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
     .turnin 93404 >>Turn in Rot and Regret
     .target Woodwyrd

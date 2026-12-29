@@ -63,18 +63,18 @@ step
     .maxlevel 26
 step
     .goto Wetlands,10.10,56.90
-    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r
+    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r in Menethil Harbor
     .accept 98197 >>Accept Spoils of War (level 18)
     .target Valstag Ironjaw
     .maxlevel 28
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .turnin 469 >>Turn in Daily Delivery
     .target James Halloran
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .accept 484 >>Accept Young Crocolisk Skins (level 18)
     .target James Halloran
     *Young Crocolisk Skins: needed for quests in Excavation Site: Wetlands
@@ -100,18 +100,18 @@ step
     .maxlevel 28
 step
     .goto Wetlands,10.10,56.90
-    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r
+    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r in Menethil Harbor
     .turnin -98197,1 >>Turn in Spoils of War
     .target Valstag Ironjaw
 step
     .goto Wetlands,10.10,56.90
-    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r
+    >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r in Menethil Harbor
     .turnin -455,1 >>Turn in The Algaz Gauntlet
     .target Valstag Ironjaw
     .isOnQuest 455
 step
     .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .turnin -484,1 >>Turn in Young Crocolisk Skins
     .target James Halloran
 step
@@ -120,18 +120,18 @@ step
     .xp 20
 step
     .goto Wetlands,8.32,58.57
-    >>Talk to |cRXP_FRIENDLY_Karl Boran|r
+    >>Talk to |cRXP_FRIENDLY_Karl Boran|r in Menethil Harbor
     .accept 279 >>Accept Claws from the Deep
     .target Karl Boran
     .maxlevel 28
 step
     .goto Wetlands,10.90,59.64
-    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
     .accept 463 >>Accept The Greenwarden
     .target First Mate Fitzsimmons
 step
     .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .accept 98282 >>Accept Alchemical Hazards
     .target Caitlin Grassman
     .maxlevel 28
@@ -145,12 +145,12 @@ step
     .maxlevel 28
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin 463 >>Turn in The Greenwarden
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
     *Tramping Paws: needed for quests in Excavation Site: Wetlands
@@ -171,12 +171,12 @@ step
     .maxlevel 27
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin -276,1 >>Turn in Tramping Paws
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 277 >>Accept Fire Taboo
     .target Rethiel the Greenwarden
     *Fire Taboo: needed for quests in Excavation Site: Wetlands
@@ -193,7 +193,7 @@ step
     .maxlevel 30
 step
     .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin -277,1 >>Turn in Fire Taboo
     .target Rethiel the Greenwarden
 step
@@ -208,11 +208,11 @@ step
     .maxlevel 28
 step
     .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .turnin -98282,1 >>Turn in Alchemical Hazards
     .target Caitlin Grassman
 step
     .goto Wetlands,8.32,58.57
-    >>Talk to |cRXP_FRIENDLY_Karl Boran|r
+    >>Talk to |cRXP_FRIENDLY_Karl Boran|r in Menethil Harbor
     .turnin -279,1 >>Turn in Claws from the Deep
     .target Karl Boran

@@ -12,12 +12,12 @@ step
     +Start collecting the quests
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
     .accept 95194 >>Accept Our Man in Theramore (level 48)
     .target Master Mathias Shaw
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96772 >>Accept The Dragon's Journal
     .target Archmage Lan'dalock
 step
@@ -27,7 +27,7 @@ step
     .target Sully McCleary
 step
     .goto Dustwallow Marsh,66.21,45.08
-    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
+    >>Talk to |cRXP_FRIENDLY_Sully McCleary|r in Theramore, in or next to the inn
     .turnin 95194 >>Turn in Our Man in Theramore
     .accept 95196 >>Accept Watch Yer Back (level 48)
     .target Sully McCleary
@@ -153,6 +153,6 @@ step
     .target Renzik "The Shiv"
 step
     .goto Alterac Mountains,15.30,73.93
-    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .turnin 96772 >>Turn in The Dragon's Journal
     .target Archmage Lan'dalock

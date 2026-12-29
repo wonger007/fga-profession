@@ -14,13 +14,13 @@ step
     +On my way
 step
     .goto Desolace,25.32,67.05
-    >>Talk to |cRXP_FRIENDLY_Aka'rai|r
+    >>Talk to |cRXP_FRIENDLY_Aka'rai|r in Shadowprey Village
     .accept 97265 >>Accept Hate the Hatefury
     .target Aka'rai
     .maxlevel 41
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 5741 >>Accept Sceptre of Light (level 30)
     .target Azore Aldamort
     .maxlevel 41
@@ -164,7 +164,7 @@ step
     .maxlevel 41
 step
     .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .turnin -5741,1 >>Turn in Sceptre of Light
     .target Azore Aldamort
 step
@@ -194,7 +194,7 @@ step
     .isQuestTurnedIn 1435
 step
     .goto Desolace,25.32,67.05
-    >>Talk to |cRXP_FRIENDLY_Aka'rai|r
+    >>Talk to |cRXP_FRIENDLY_Aka'rai|r in Shadowprey Village
     .turnin -97265,1 >>Turn in Hate the Hatefury
     .target Aka'rai
 step

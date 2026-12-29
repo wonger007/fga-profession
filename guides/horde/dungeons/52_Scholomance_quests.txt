@@ -14,7 +14,7 @@ step
     +Start collecting the quests
 step
     .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .accept 5096 >>Accept Scarlet Diversions
     .target High Executor Derrington
 step
@@ -24,7 +24,7 @@ step
     .use 12807
 step
     .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .turnin 5096 >>Turn in Scarlet Diversions
     .accept 5098 >>Accept All Along the Watchtowers
     .target High Executor Derrington
@@ -54,18 +54,18 @@ step
     .target Andorhal Tower One
 step
     .goto Tirisfal Glades,83.06,71.60
-    >>Talk to |cRXP_FRIENDLY_Alexi Barov|r
+    >>Talk to |cRXP_FRIENDLY_Alexi Barov|r at the Bulwark
     .accept 5341 >>Accept Barov Family Fortune
     .target Alexi Barov
 step
     .goto Tirisfal Glades,83.13,68.94
-    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .turnin 5098 >>Turn in All Along the Watchtowers
     .accept 838 >>Accept Scholomance (level 55)
     .target High Executor Derrington
 step
     .goto Tirisfal Glades,83.28,69.23
-    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
     .turnin 838 >>Turn in Scholomance
     .accept 964 >>Accept Skeletal Fragments (level 55)
     .target Apothecary Dithers
@@ -77,14 +77,14 @@ step
     .mob Skeletal Sorcerer
 step
     .goto Tirisfal Glades,83.28,69.23
-    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
     .turnin 964 >>Turn in Skeletal Fragments
     .accept 5514 >>Accept Mold Rhymes With... (level 55)
     .target Apothecary Dithers
     *Mold Rhymes With...: you also need 15 gold
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
 step
@@ -94,13 +94,13 @@ step
     .use 12284
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4726 >>Turn in Broodling Essence
     .accept 4808 >>Accept Felnok Steelspring
     .target Tinkee Steamboil
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .turnin 4808 >>Turn in Felnok Steelspring
     .accept 4809 >>Accept Chillwind Horns
     .target Felnok Steelspring
@@ -111,7 +111,7 @@ step
     .mob Chillwind Chimaera
 step
     .goto Winterspring,61.63,38.61
-    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
@@ -127,7 +127,7 @@ step << Shaman
     .complete 7667,1
 step
     .goto Tanaris,51.46,28.81
-    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r
+    >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r in Gadgetzan
     .turnin 5514 >>Turn in Mold Rhymes With...
     .accept 5802 >>Accept Fire Plume Forged (level 55)
     .target Krinkle Goodsteel
@@ -139,7 +139,7 @@ step
     .use 14644
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4810 >>Turn in Return to Tinkee
     .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
@@ -151,7 +151,7 @@ step
     .use 12286
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4734 >>Turn in Egg Freezing
     .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
@@ -168,7 +168,7 @@ step << Warlock
     .target Gorzeeki Wildeyes
 step
     .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4735 >>Turn in Egg Collection
     .accept 5522 >>Accept Leonid Barthalomew (level 57)
     .target Tinkee Steamboil
@@ -196,20 +196,20 @@ step << Warlock
     .target Ur'dan
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin 5522 >>Turn in Leonid Barthalomew
     .accept 5531 >>Accept Betina Bigglezink (level 57)
     .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .turnin 5531 >>Turn in Betina Bigglezink
     .accept 5529 >>Accept Plagued Hatchlings (level 55)
     .accept 4771 >>Accept Dawn's Gambit (level 57)
     .target Betina Bigglezink
 step
     .goto Tirisfal Glades,83.28,69.23
-    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
     .turnin 5802 >>Turn in Fire Plume Forged
     .accept 5804 >>Accept Araj's Scarab (level 55)
     .target Apothecary Dithers
@@ -226,7 +226,7 @@ step << Shaman
     .mob Flesh Golem
 step
     .goto Tirisfal Glades,83.28,69.23
-    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
     *The Skeleton Key opens the gate of Scholomance
     .turnin 5804 >>Turn in Araj's Scarab
     .accept 5511 >>Accept The Key to Scholomance (level 55)
@@ -409,7 +409,7 @@ step
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
@@ -418,19 +418,19 @@ step
     .complete 5461,1
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .turnin 5461 >>Turn in The Human, Ras Frostwhisper
     .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
     .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .turnin 4771 >>Turn in Dawn's Gambit
     .turnin 5529 >>Turn in Plagued Hatchlings
     .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin 5462 >>Turn in The Dying, Ras Frostwhisper
     .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
@@ -451,13 +451,13 @@ step
     .accept 5464 >>Accept Menethil's Gift (level 57)
 step
     .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin 5464 >>Turn in Menethil's Gift
     .accept 5465 >>Accept Soulbound Keepsake (level 57)
     .target Leonid Barthalomew the Revered
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .turnin 5465 >>Turn in Soulbound Keepsake
     .accept 5466 >>Accept The Lich, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
@@ -470,12 +470,12 @@ step
     .mob Ras Frostwhisper
 step
     .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .turnin 5466 >>Turn in The Lich, Ras Frostwhisper
     .target Magistrate Marduke
 step
     .goto Tirisfal Glades,83.06,71.60
-    >>Talk to |cRXP_FRIENDLY_Alexi Barov|r
+    >>Talk to |cRXP_FRIENDLY_Alexi Barov|r at the Bulwark
     .turnin 5341 >>Turn in Barov Family Fortune
     .target Alexi Barov
 step << Warlock
