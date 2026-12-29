@@ -8,7 +8,7 @@ if not RXPGuides or not RXPGuides.RegisterGuide then return end
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Camping
 #guideKind profession
 << Horde
@@ -71,7 +71,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Library Books
 #guideKind profession
 << Horde
@@ -324,7 +324,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Alchemy
 #guideKind profession
 << Horde
@@ -467,7 +467,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Blacksmithing
 #guideKind profession
 << Horde
@@ -612,7 +612,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Cooking
 #guideKind profession
 << Horde
@@ -743,7 +743,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Enchanting
 #guideKind profession
 << Horde
@@ -926,7 +926,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Engineering
 #guideKind profession
 << Horde
@@ -1050,7 +1050,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup First Aid
 #guideKind profession
 << Horde
@@ -1164,7 +1164,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing
 #guideKind profession
 << Horde
@@ -1323,7 +1323,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Herbalism
 #guideKind profession
 << Horde
@@ -1454,7 +1454,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Leatherworking
 #guideKind profession
 << Horde
@@ -1592,7 +1592,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Lockpicking
 #guideKind profession
 << Horde Rogue
@@ -1645,7 +1645,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Mining
 #guideKind profession
 << Horde
@@ -1749,7 +1749,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Skinning
 #guideKind profession
 << Horde
@@ -1879,7 +1879,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Tailoring
 #guideKind profession
 << Horde
@@ -2014,7 +2014,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
 << Horde
@@ -2071,7 +2071,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
 << Horde
@@ -2129,7 +2129,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
 << Horde
@@ -2185,7 +2185,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
 << Horde
@@ -2237,7 +2237,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Professions
+#group FGA Professions
 #subgroup Camping
 #guideKind profession
 << Horde
@@ -2348,7 +2348,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 5
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
 << Horde

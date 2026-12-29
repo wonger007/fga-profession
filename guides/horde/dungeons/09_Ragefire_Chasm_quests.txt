@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 1-10
 << Horde
 #name 09 Ragefire Chasm quests (H)

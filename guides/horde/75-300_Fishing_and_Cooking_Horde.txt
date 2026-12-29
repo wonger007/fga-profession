@@ -1,6 +1,6 @@
 #forever
 #version 5
-#group Forever Professions
+#group FGA Professions
 #subgroup Fishing & Cooking (H)
 #guideKind profession
 << Horde

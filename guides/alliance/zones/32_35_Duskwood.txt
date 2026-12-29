@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 32-35 Duskwood (A)

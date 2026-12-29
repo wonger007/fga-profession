@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 46-50 Searing Gorge (H)

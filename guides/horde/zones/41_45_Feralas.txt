@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 Feralas (H)

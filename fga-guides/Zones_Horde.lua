@@ -8,7 +8,7 @@ if not RXPGuides or not RXPGuides.RegisterGuide then return end
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Horde
 #name 01-05 Durotar (H)
@@ -529,7 +529,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Horde
 #name 01-05 Mulgore (H)
@@ -1065,7 +1065,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Horde
 #name 01-05 Tirisfal Glades (H)
@@ -1619,7 +1619,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Horde
 #name 01-05 Zephras Isle (H)
@@ -2216,7 +2216,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 06-10 Durotar (H)
@@ -2708,7 +2708,7 @@ step << Skyborne
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 06-10 Mulgore (H)
@@ -3129,7 +3129,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 06-10 Tirisfal Glades (H)
@@ -3791,7 +3791,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 06-10 Zephras Isle (H)
@@ -4698,7 +4698,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 07-10 Thunder Bluff (H)
@@ -4799,7 +4799,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 09-10 Orgrimmar (H)
@@ -4970,7 +4970,7 @@ step << Skyborne
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 09-10 Silverpine Forest (H)
@@ -5195,7 +5195,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 09-10 The Barrens (H)
@@ -5411,7 +5411,7 @@ step << Skyborne
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 10-15 Undercity (H)
@@ -5551,7 +5551,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 11-15 Silverpine Forest (H)
@@ -5945,7 +5945,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 11-15 The Barrens (H)
@@ -6824,7 +6824,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 12-20 Orgrimmar (H)
@@ -7005,7 +7005,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 12-20 Thunder Bluff (H)
@@ -7143,7 +7143,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 13-15 Westfall (H)
@@ -7227,7 +7227,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 13-20 Tirisfal Glades (H)
@@ -7309,7 +7309,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Horde
 #name 15-20 Stonetalon Mountains (H)
@@ -7635,7 +7635,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Horde
 #name 16-20 Ashenvale (H)
@@ -7789,7 +7789,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Horde
 #name 16-20 The Barrens (H)
@@ -8405,7 +8405,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Horde
 #name 16-25 Westfall (H)
@@ -8524,7 +8524,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Horde
 #name 17-20 Undercity (H)
@@ -8676,7 +8676,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Horde
 #name 17-25 Silverpine Forest (H)
@@ -8947,7 +8947,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Horde
 #name 19-20 Hillsbrad Foothills (H)
@@ -9097,7 +9097,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Horde
 #name 21-25 Hillsbrad Foothills (H)
@@ -9416,7 +9416,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Horde
 #name 21-25 Stonetalon Mountains (H)
@@ -9685,7 +9685,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Horde
 #name 21-25 The Barrens (H)
@@ -9959,7 +9959,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Horde
 #name 21-30 Ashenvale (H)
@@ -10374,7 +10374,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Horde
 #name 23-25 Thousand Needles (H)
@@ -10579,7 +10579,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 26-30 Stonetalon Mountains (H)
@@ -10706,7 +10706,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 26-30 Thousand Needles (H)
@@ -11074,7 +11074,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 26-35 The Barrens (H)
@@ -11264,7 +11264,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 26-35 Thunder Bluff (H)
@@ -11359,7 +11359,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 27-30 Hillsbrad Foothills (H)
@@ -11746,7 +11746,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 28-30 Arathi Highlands (H)
@@ -11872,7 +11872,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 28-30 Desolace (H)
@@ -12092,7 +12092,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 28-30 Stranglethorn Vale (H)
@@ -12249,7 +12249,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 28-35 Orgrimmar (H)
@@ -12362,7 +12362,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Horde
 #name 30-35 Undercity (H)
@@ -12456,7 +12456,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 31-35 Alterac Mountains (H)
@@ -12624,7 +12624,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 31-35 Arathi Highlands (H)
@@ -12940,7 +12940,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 31-35 Desolace (H)
@@ -13277,7 +13277,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 31-35 Stranglethorn Vale (H)
@@ -13861,7 +13861,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 32-35 Badlands (H)
@@ -14015,7 +14015,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 32-35 Dustwallow Marsh (H)
@@ -14272,7 +14272,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 32-35 Swamp of Sorrows (H)
@@ -14466,7 +14466,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Horde
 #name 32-35 Thousand Needles (H)
@@ -14711,7 +14711,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Arathi Highlands (H)
@@ -15188,7 +15188,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Desolace (H)
@@ -15394,7 +15394,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Hillsbrad Foothills (H)
@@ -15598,7 +15598,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Riverglades (H)
@@ -16823,7 +16823,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Stranglethorn Vale (H)
@@ -17609,7 +17609,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Swamp of Sorrows (H)
@@ -17724,7 +17724,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-40 Tanaris (H)
@@ -17855,7 +17855,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-45 Badlands (H)
@@ -18399,7 +18399,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-45 Thousand Needles (H)
@@ -18550,7 +18550,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 36-45 Undercity (H)
@@ -18686,7 +18686,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 37-40 Dustwallow Marsh (H)
@@ -18883,7 +18883,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 37-45 Orgrimmar (H)
@@ -19019,7 +19019,7 @@ step << Orc
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 39-40 Duskwood (H)
@@ -19143,7 +19143,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 39-40 Feralas (H)
@@ -19320,7 +19320,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Horde
 #name 40-45 Shen'dralas (H)
@@ -19745,7 +19745,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 Dustwallow Marsh (H)
@@ -19887,7 +19887,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 Feralas (H)
@@ -20282,7 +20282,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 Riverglades (H)
@@ -20598,7 +20598,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 Stranglethorn Vale (H)
@@ -20992,7 +20992,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 Tanaris (H)
@@ -21503,7 +21503,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-45 The Hinterlands (H)
@@ -21804,7 +21804,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 41-50 Swamp of Sorrows (H)
@@ -22016,7 +22016,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 42-45 Azshara (H)
@@ -22125,7 +22125,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 42-45 Searing Gorge (H)
@@ -22292,7 +22292,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 42-50 Blasted Lands (H)
@@ -22391,7 +22391,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 44-50 Desolace (H)
@@ -22468,7 +22468,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Horde
 #name 45-50 Felwood (H)
@@ -22573,7 +22573,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 46-50 Searing Gorge (H)
@@ -22811,7 +22811,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 46-50 Tanaris (H)
@@ -23133,7 +23133,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 46-50 The Hinterlands (H)
@@ -23347,7 +23347,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-50 Feralas (H)
@@ -23556,7 +23556,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-50 Stranglethorn Vale (H)
@@ -23706,7 +23706,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-50 Thunder Bluff (H)
@@ -23875,7 +23875,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-50 Un'Goro Crater (H)
@@ -24191,7 +24191,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-50 Undercity (H)
@@ -24322,7 +24322,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-55 Badlands (H)
@@ -24477,7 +24477,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 47-55 Orgrimmar (H)
@@ -24639,7 +24639,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 48-50 Azshara (H)
@@ -24973,7 +24973,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 48-50 Dustwallow Marsh (H)
@@ -25061,7 +25061,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 49-50 Burning Steppes (H)
@@ -25173,7 +25173,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Horde
 #name 50-55 Western Plaguelands (H)
@@ -25626,7 +25626,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-55 Azshara (H)
@@ -25838,7 +25838,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-55 Burning Steppes (H)
@@ -25958,7 +25958,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-55 Un'Goro Crater (H)
@@ -26203,7 +26203,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-55 Winterspring (H)
@@ -26541,7 +26541,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-60 Blasted Lands (H)
@@ -26780,7 +26780,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-60 Felwood (H)
@@ -27225,7 +27225,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 51-60 Tanaris (H)
@@ -27391,7 +27391,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 52-55 Eastern Plaguelands (H)
@@ -27776,7 +27776,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 52-55 Swamp of Sorrows (H)
@@ -27950,7 +27950,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 52-55 Undercity (H)
@@ -28008,7 +28008,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 54-55 Mount Hyjal (H)
@@ -28993,7 +28993,7 @@ step << Undead
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 54-55 Silithus (H)
@@ -29172,7 +29172,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 54-60 Feralas (H)
@@ -29267,7 +29267,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Horde
 #name 54-60 Moonglade (H)
@@ -29401,7 +29401,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 56-60 Burning Steppes (H)
@@ -29507,7 +29507,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 56-60 Mount Hyjal (H)
@@ -30114,7 +30114,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 56-60 Silithus (H)
@@ -30394,7 +30394,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 56-60 Winterspring (H)
@@ -30694,7 +30694,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 57-60 Azshara (H)
@@ -30866,7 +30866,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 57-60 Eastern Plaguelands (H)
@@ -31303,7 +31303,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 57-60 Undercity (H)
@@ -31393,7 +31393,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Horde
 #name 57-60 Western Plaguelands (H)

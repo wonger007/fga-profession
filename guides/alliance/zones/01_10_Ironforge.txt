@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-10 Ironforge (A)

@@ -8,7 +8,7 @@ if not RXPGuides or not RXPGuides.RegisterGuide then return end
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-05 Dun Morogh (A)
@@ -552,7 +552,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-05 Elwynn Forest (A)
@@ -1182,7 +1182,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-05 Teldrassil (A)
@@ -1713,7 +1713,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-05 Zephras Isle (A)
@@ -2307,7 +2307,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-10 Ironforge (A)
@@ -2379,7 +2379,7 @@ step << Dwarf/Gnome
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Alliance
 #name 01-10 Stormwind City (A)
@@ -2568,7 +2568,7 @@ step << Skyborne
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 06-10 Darnassus (A)
@@ -2753,7 +2753,7 @@ step << NightElf
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 06-10 Dun Morogh (A)
@@ -3148,7 +3148,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 06-10 Elwynn Forest (A)
@@ -3577,7 +3577,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 06-10 Teldrassil (A)
@@ -4103,7 +4103,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 06-10 Zephras Isle (A)
@@ -5013,7 +5013,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 07-10 Darkshore (A)
@@ -5216,7 +5216,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 08-10 Loch Modan (A)
@@ -5366,7 +5366,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Alliance
 #name 09-10 Westfall (A)
@@ -5580,7 +5580,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 11-15 Darkshore (A)
@@ -6184,7 +6184,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 11-15 The Barrens (A)
@@ -6502,7 +6502,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 11-15 Westfall (A)
@@ -6965,7 +6965,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 12-15 Ironforge (A)
@@ -7044,7 +7044,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 12-15 Loch Modan (A)
@@ -7428,7 +7428,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 12-15 Redridge Mountains (A)
@@ -7708,7 +7708,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 12-15 Stormwind City (A)
@@ -7927,7 +7927,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 12-20 Dun Morogh (A)
@@ -8009,7 +8009,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 14-25 Darnassus (A)
@@ -8097,7 +8097,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 15-25 Elwynn Forest (A)
@@ -8220,7 +8220,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 16-20 Ashenvale (A)
@@ -8476,7 +8476,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 16-20 Darkshore (A)
@@ -8866,7 +8866,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 16-20 Loch Modan (A)
@@ -9118,7 +9118,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 16-20 Westfall (A)
@@ -9276,7 +9276,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 16-20 Wetlands (A)
@@ -9509,7 +9509,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 17-20 Duskwood (A)
@@ -9677,7 +9677,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 17-20 Redridge Mountains (A)
@@ -9947,7 +9947,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 17-20 Silverpine Forest (A)
@@ -10057,7 +10057,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 17-20 Stonetalon Mountains (A)
@@ -10270,7 +10270,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 17-20 Stormwind City (A)
@@ -10390,7 +10390,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 17-20 The Barrens (A)
@@ -10530,7 +10530,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 18-25 Hillsbrad Foothills (A)
@@ -10608,7 +10608,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 16-20
 << Alliance
 #name 18-25 Ironforge (A)
@@ -10705,7 +10705,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-25 Ashenvale (A)
@@ -11074,7 +11074,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-25 Duskwood (A)
@@ -11563,7 +11563,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-25 Redridge Mountains (A)
@@ -11794,7 +11794,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-25 Stonetalon Mountains (A)
@@ -12023,7 +12023,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-25 Stormwind City (A)
@@ -12153,7 +12153,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-25 Wetlands (A)
@@ -12540,7 +12540,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 21-25
 << Alliance
 #name 21-35 The Barrens (A)
@@ -12696,7 +12696,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 26-30 Ashenvale (A)
@@ -12976,7 +12976,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 26-30 Duskwood (A)
@@ -13352,7 +13352,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 26-30 Thousand Needles (A)
@@ -13512,7 +13512,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 26-35 Stormwind City (A)
@@ -13886,7 +13886,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 26-35 Wetlands (A)
@@ -14646,7 +14646,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 27-30 Darnassus (A)
@@ -14751,7 +14751,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 27-30 Hillsbrad Foothills (A)
@@ -14945,7 +14945,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 27-30 Ironforge (A)
@@ -15084,7 +15084,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 27-30 Stranglethorn Vale (A)
@@ -15286,7 +15286,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 27-35 Arathi Highlands (A)
@@ -15607,7 +15607,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 30-35 Desolace (A)
@@ -15927,7 +15927,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 26-30
 << Alliance
 #name 30 Silverpine Forest (A)
@@ -15993,7 +15993,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 31-35 Alterac Mountains (A)
@@ -16173,7 +16173,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 31-35 Hillsbrad Foothills (A)
@@ -16315,7 +16315,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 31-35 Ironforge (A)
@@ -16408,7 +16408,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 31-35 Stranglethorn Vale (A)
@@ -17072,7 +17072,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 31-35 Swamp of Sorrows (A)
@@ -17325,7 +17325,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 31-35 Thousand Needles (A)
@@ -17504,7 +17504,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 32-35 Badlands (A)
@@ -17710,7 +17710,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 32-35 Duskwood (A)
@@ -17815,7 +17815,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 31-35
 << Alliance
 #name 32-35 Dustwallow Marsh (A)
@@ -18152,7 +18152,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Arathi Highlands (A)
@@ -18610,7 +18610,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Badlands (A)
@@ -19117,7 +19117,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Desolace (A)
@@ -19423,7 +19423,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Riverglades (A)
@@ -20760,7 +20760,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Stranglethorn Vale (A)
@@ -21475,7 +21475,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Swamp of Sorrows (A)
@@ -21608,7 +21608,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-40 Tanaris (A)
@@ -21739,7 +21739,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 36-45 Stormwind City (A)
@@ -21830,7 +21830,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 37-40 Alterac Mountains (A)
@@ -21949,7 +21949,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 37-40 Hillsbrad Foothills (A)
@@ -22048,7 +22048,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 37-40 Ironforge (A)
@@ -22195,7 +22195,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 37-45 Dustwallow Marsh (A)
@@ -22433,7 +22433,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 38-40 Thousand Needles (A)
@@ -22551,7 +22551,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 39-40 Feralas (A)
@@ -22699,7 +22699,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 40-45 Shen'dralas (A)
@@ -23124,7 +23124,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 40-45 The Hinterlands (A)
@@ -23463,7 +23463,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-45 Feralas (A)
@@ -23859,7 +23859,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-45 Ironforge (A)
@@ -23977,7 +23977,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-45 Riverglades (A)
@@ -24416,7 +24416,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-45 Stranglethorn Vale (A)
@@ -24690,7 +24690,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-45 Tanaris (A)
@@ -25128,7 +25128,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-50 Badlands (A)
@@ -25234,7 +25234,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-50 Thousand Needles (A)
@@ -25344,7 +25344,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 41-55 Alterac Mountains (A)
@@ -25418,7 +25418,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 42-45 Azshara (A)
@@ -25554,7 +25554,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 42-45 Searing Gorge (A)
@@ -25745,7 +25745,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 42-50 Blasted Lands (A)
@@ -25904,7 +25904,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 44-50 Desolace (A)
@@ -25981,7 +25981,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 41-45
 << Alliance
 #name 45-50 Felwood (A)
@@ -26089,7 +26089,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 46-50 Feralas (A)
@@ -26261,7 +26261,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 46-50 Searing Gorge (A)
@@ -26533,7 +26533,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 46-50 Tanaris (A)
@@ -26868,7 +26868,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 47-50 Stranglethorn Vale (A)
@@ -27019,7 +27019,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 47-50 The Hinterlands (A)
@@ -27114,7 +27114,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 47-50 Un'Goro Crater (A)
@@ -27408,7 +27408,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 47-55 Ironforge (A)
@@ -27556,7 +27556,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 48-50 Azshara (A)
@@ -27913,7 +27913,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 48-50 Dustwallow Marsh (A)
@@ -28041,7 +28041,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 49-50 Burning Steppes (A)
@@ -28194,7 +28194,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 46-50
 << Alliance
 #name 50-55 Western Plaguelands (A)
@@ -28662,7 +28662,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-55 Azshara (A)
@@ -28904,7 +28904,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-55 Burning Steppes (A)
@@ -29109,7 +29109,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-55 Felwood (A)
@@ -29553,7 +29553,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-55 Un'Goro Crater (A)
@@ -29796,7 +29796,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-55 Winterspring (A)
@@ -30153,7 +30153,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-60 Blasted Lands (A)
@@ -30446,7 +30446,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-60 Tanaris (A)
@@ -30612,7 +30612,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 52-55 Eastern Plaguelands (A)
@@ -31072,7 +31072,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 52-55 Swamp of Sorrows (A)
@@ -31236,7 +31236,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 54-55 Mount Hyjal (A)
@@ -32312,7 +32312,7 @@ step << Dwarf/Gnome/Human/Skyborne
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 54-55 Silithus (A)
@@ -32491,7 +32491,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 54-60 Feralas (A)
@@ -32586,7 +32586,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 54-60 Moonglade (A)
@@ -32720,7 +32720,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 56-60 Burning Steppes (A)
@@ -32885,7 +32885,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 56-60 Mount Hyjal (A)
@@ -33509,7 +33509,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 56-60 Silithus (A)
@@ -33789,7 +33789,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 56-60 Winterspring (A)
@@ -34086,7 +34086,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 57-60 Azshara (A)
@@ -34258,7 +34258,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 57-60 Eastern Plaguelands (A)
@@ -34577,7 +34577,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 56-60
 << Alliance
 #name 57-60 Western Plaguelands (A)

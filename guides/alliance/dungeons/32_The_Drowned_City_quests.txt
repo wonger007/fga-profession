@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 31-40
 << Alliance
 #name 32 The Drowned City quests (A)

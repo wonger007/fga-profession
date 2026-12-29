@@ -2900,7 +2900,7 @@ def make(job):
     w = WORLDS[faction]
     if kind == "zone":
         guide, order = zone_guide(w, area, quests, parts)
-        lines = header(faction, name, "Forever Zone Leveling", subgroup(low, BRACKET), display, nxt)
+        lines = header(faction, name, "FGA Zone Leveling", subgroup(low, BRACKET), display, nxt)
         first = [lead_step(w, guide, order)]
         if quests != parts[0].quests:
             first.insert(0, level_step(guide, order))
@@ -2911,7 +2911,7 @@ def make(job):
         tags = [guide.tags(n.quest) for n in guide.nodes if n.quest]
         if all(tags):  # nothing in here for anybody else
             faction_tag = "/".join(f"{faction} {t}" for t in sorted({t for ts in tags for t in ts}))
-        group = "Forever Dungeon Prerequisites" if guide.to_the_door else "Forever Dungeon Quests"
+        group = "FGA Dungeon Prerequisites" if guide.to_the_door else "FGA Dungeon Quests"
         lines = header(faction_tag, name, group, subgroup(low), display)
         first = [unlock_step(w, guide, order)]
     steps = Writer(guide, order).write()

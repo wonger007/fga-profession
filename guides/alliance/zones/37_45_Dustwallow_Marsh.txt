@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 36-40
 << Alliance
 #name 37-45 Dustwallow Marsh (A)

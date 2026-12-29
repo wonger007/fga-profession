@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 06-10
 << Horde
 #name 07-10 Thunder Bluff (H)

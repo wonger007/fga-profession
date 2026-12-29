@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 24 Gnomeregan quests (H)

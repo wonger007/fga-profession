@@ -1,6 +1,6 @@
 #forever
 #version 4
-#group Forever Professions
+#group FGA Professions
 #subgroup Alchemy
 #guideKind profession
 << Alliance

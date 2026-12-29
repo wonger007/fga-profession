@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 11-15
 << Alliance
 #name 12-15 Loch Modan (A)

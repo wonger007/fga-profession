@@ -8,7 +8,7 @@ if not RXPGuides or not RXPGuides.RegisterGuide then return end
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 1-10
 << Horde
 #name 09 Ragefire Chasm quests (H)
@@ -180,7 +180,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 1-10
 << Horde
 #name 10 The Hall of Thanes quests (H)
@@ -220,7 +220,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Horde
 #name 12 Wailing Caverns quests (H)
@@ -468,7 +468,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Horde
 #name 15 Ruins of Lordaeron quests (H)
@@ -732,7 +732,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Horde
 #name 15 Shadowfang Keep quests (H)
@@ -859,7 +859,7 @@ step << Rogue
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Horde
 #name 17 Blackfathom Deeps quests (H)
@@ -1032,7 +1032,7 @@ step << Warlock
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Horde
 #name 20 Razorfen Kraul quests (H)
@@ -1277,7 +1277,7 @@ step << Warrior
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Horde Undead Paladin
 #name 20 The Deadmines quests (H)
@@ -1429,7 +1429,7 @@ step << Undead Paladin
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 24 Excavation Site: Wetlands quests (H)
@@ -1565,7 +1565,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 24 Gnomeregan quests (H)
@@ -1717,7 +1717,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 25 City of Dalaran quests (H)
@@ -1886,7 +1886,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 25 Scarlet Monastery quests (H)
@@ -2268,7 +2268,7 @@ step << Mage
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 28 Razorfen Downs quests (H)
@@ -2436,7 +2436,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 30 The Drowned City quests (H)
@@ -2625,7 +2625,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 21-30
 << Horde
 #name 30 Uldaman quests (H)
@@ -2936,7 +2936,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 31-40
 << Horde
 #name 38 Krol'dok Stronghold quests (H)
@@ -3231,7 +3231,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 31-40
 << Horde
 #name 39 Maraudon quests (H)
@@ -3586,7 +3586,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 31-40
 << Horde
 #name 40 Zul'Farrak quests (H)
@@ -3931,7 +3931,7 @@ step << Mage
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 41-50
 << Horde
 #name 42 The Temple of Atal'Hakkar quests (H)
@@ -4853,7 +4853,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 41-50
 << Horde
 #name 47 Blackmaw Hold quests (H)
@@ -5159,7 +5159,7 @@ step << Paladin
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 41-50
 << Horde
 #name 47 Blackrock Depths quests (H)
@@ -5832,7 +5832,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 41-50
 << Horde
 #name 48 Alcaz Prison quests (H)
@@ -6044,7 +6044,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 41-50
 << Horde
 #name 50 Blackrock Spire quests (H)
@@ -7011,7 +7011,7 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 51-60
 << Horde
 #name 52 Scholomance quests (H)
@@ -7672,7 +7672,7 @@ step << Paladin/Priest/Rogue
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 51-60
 << Horde
 #name 52 Stratholme quests (H)
@@ -8363,7 +8363,7 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 51-60
 << Horde
 #name 54 Dire Maul quests (H)
@@ -9011,7 +9011,7 @@ step << Warlock
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 51-60
 << Horde
 #name 55 The Shaper's Terrace quests (H)

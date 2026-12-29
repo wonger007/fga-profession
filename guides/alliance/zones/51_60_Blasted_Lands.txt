@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 51-55
 << Alliance
 #name 51-60 Blasted Lands (A)

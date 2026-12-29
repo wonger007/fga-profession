@@ -1,6 +1,6 @@
 #forever
 #version 2
-#group Forever Professions
+#group FGA Professions
 #subgroup Library Books
 #guideKind profession
 << Alliance

@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 11-20
 << Alliance
 #name 18 Blackfathom Deeps quests (A)

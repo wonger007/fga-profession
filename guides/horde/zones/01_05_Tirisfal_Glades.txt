@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Zone Leveling
+#group FGA Zone Leveling
 #subgroup Level 01-05
 << Horde
 #name 01-05 Tirisfal Glades (H)

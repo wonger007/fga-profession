@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 51-60
 << Horde
 #name 55 The Shaper's Terrace quests (H)

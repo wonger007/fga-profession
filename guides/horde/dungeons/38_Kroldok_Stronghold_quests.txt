@@ -1,6 +1,6 @@
 #forever
 #version 1
-#group Forever Dungeon Quests
+#group FGA Dungeon Quests
 #subgroup Level 31-40
 << Horde
 #name 38 Krol'dok Stronghold quests (H)
