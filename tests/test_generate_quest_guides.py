@@ -1064,6 +1064,13 @@ class Givers(unittest.TestCase):
             for x, y, said in ((10, 11.5, "in Town"), (40, 40, "in Town"), (40, 41.5, ""), (20, 10, "in the Hall"), (20, 11.5, "")):
                 self.assertEqual(said, self.stands("Someone", "Somewhere", x, y), (x, y))
 
+    def test_every_place_in_the_list_is_somebodys(self):
+        areas = {name: area for area, (name, *_) in gen.ZONES.items()}
+        for zone, places in quest_givers.TOWNS.items():
+            for place, spots in places.items():
+                named = {quest_givers.town(zone, x, y, lambda px, py: gen.world_xy(areas[zone], px, py)) for x, y in spots}
+                self.assertIn(place, named, zone)
+
     def test_neighbours_are_not_put_in_the_next_place(self):
         guides = self.guides()
         for who, where in (

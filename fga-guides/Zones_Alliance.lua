@@ -12453,13 +12453,13 @@ step
     .target Sida
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin 98189 >>Turn in Return the Statuette
     .target Captain Stoutfist
     .isOnQuest 98189
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .accept 98190 >>Accept A Friend of the Family
     .target Captain Stoutfist
     *A Friend of the Family: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
@@ -12492,19 +12492,19 @@ step
     .isQuestTurnedIn 455
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .accept 98221 >>Accept From the Ashes
     .target Captain Stoutfist
     .maxlevel 35
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin 473 >>Turn in Report to Captain Stoutfist
     .target Captain Stoutfist
     .isOnQuest 473
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .accept 464 >>Accept War Banners
     .target Captain Stoutfist
     .maxlevel 35
@@ -12517,7 +12517,7 @@ step
     .maxlevel 35
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin -98221,1 >>Turn in From the Ashes
     .target Captain Stoutfist
 step
@@ -12532,7 +12532,7 @@ step
 step
     #label travel1
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin -464,1 >>Turn in War Banners
     .target Captain Stoutfist
 ]])
@@ -13968,7 +13968,7 @@ step
     .isQuestTurnedIn 98072
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .accept 465 >>Accept Nek'rosh's Gambit
     .target Captain Stoutfist
     *Only if you have done War Banners (464, in the 21-25 guide); From the Ashes (98221, in the 21-25 guide)
@@ -14434,7 +14434,7 @@ step
     .isQuestTurnedIn 98208
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin 98223 >>Turn in Old Habits
     .target Captain Stoutfist
     .isOnQuest 98223
@@ -14442,19 +14442,19 @@ step
     .goto Wetlands,9.86,57.49
     >>Next stop: |cRXP_PICK_Wetlands|r
     >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin -474,1 >>Turn in Defeat Nek'rosh
     .target Captain Stoutfist
     .isOnQuest 474
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .accept 98230 >>Accept This Land Was Their Land
     .target Captain Stoutfist
     .isQuestTurnedIn 474
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
     .turnin -98293,1 >>Turn in Forced Disarmament
     .target Captain Stoutfist
 step

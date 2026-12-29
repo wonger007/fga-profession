@@ -12,7 +12,7 @@ import math
 NEAR = 60  # yards from someone known to be in the town
 ALONE = 15  # where the spot is that person's own
 TOGETHER = 175  # yards between spots of one town
-BUILDINGS = {"at Aldrassil", "in Anvilmar", "in Menethil Keep", "in the Den"}  # with others standing around them
+BUILDINGS = {"at Aldrassil", "in Anvilmar", "in the Den"}  # with others standing around them
 IN_INN, BY_INN = 12, 27  # yards from the innkeeper
 
 TOWNS = {
@@ -254,7 +254,6 @@ TOWNS = {
         "at the Whelgar Excavation Site": ((38.18, 50.89),),
         "at Dun Modr": ((49.67, 18.23),),
         "in Menethil Harbor": ((9.86, 57.49), (10.84, 60.43), (11.88, 58.82), (8.66, 58.12), (10.1, 56.9), (7.92, 55.8), (8.55, 55.74), (8.32, 58.57), (10.9, 59.64), (9.49, 59.69),),
-        "in Menethil Keep": ((9.86, 57.49),),
         "in the Green Belt": ((56.37, 40.4),),
     },
     "Winterspring": {
@@ -277,6 +276,7 @@ TOWNS = {
 INSIDE = {
     # Up or down, from public guides and quest texts
     "Baron Revilgaz": ("Booty Bay", "on the top floor of the tavern"),
+    "Captain Stoutfist": ("Menethil Harbor", "in the keep"),
     "Captured Mountaineer": ("Brill", "in the cellar of the tavern"),
     "Captured Scarlet Zealot": ("Brill", "in the cellar of the tavern"),
     "Furl Scornbrow": ("Durotar", "at the top of the watchtower on the hill northwest of Razor Hill"),
