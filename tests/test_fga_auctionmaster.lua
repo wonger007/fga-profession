@@ -9,13 +9,18 @@ time = function() return now end
 
 -- Timers run when a test calls pump.
 local timers = {}
-C_Timer = { After = function(_, fn) timers[#timers + 1] = fn end }
-local function pump()
+C_Timer = { After = function(seconds, fn) timers[#timers + 1] = { seconds = seconds, fn = fn } end }
+-- Run what is waiting, and what that starts; with upTo only the timers of at most so many seconds.
+local function pump(upTo)
     for _ = 1, 200 do
-        if #timers == 0 then return end
-        local due = timers
-        timers = {}
-        for _, fn in ipairs(due) do fn() end
+        local due, kept = {}, {}
+        for _, timer in ipairs(timers) do
+            local list = timer.seconds <= (upTo or math.huge) and due or kept
+            list[#list + 1] = timer
+        end
+        if #due == 0 then return end
+        timers = kept
+        for _, timer in ipairs(due) do timer.fn() end
     end
     error("timers never stop")
 end
@@ -27,7 +32,8 @@ function Methods:HookScript(event, fn) self.scripts[event] = fn end
 function Methods:RegisterEvent(event) self.events[event] = true end
 function Methods:SetText(text) self.text = text end
 function Methods:GetText() return self.text end
-function Methods:ClearFocus() if self.scripts.OnEditFocusLost then self.scripts.OnEditFocusLost(self) end end
+function Methods:HasFocus() return self.focus end
+function Methods:ClearFocus() self.focus = false if self.scripts.OnEditFocusLost then self.scripts.OnEditFocusLost(self) end end
 function Methods:SetEnabled(enabled) self.enabled = enabled end
 function Methods:AddLine(text) self.lines[#self.lines + 1] = text end
 function Methods:IsShown() return self.shown end
@@ -436,7 +442,7 @@ Test("without an answer to a purchase, Flip says to look in the mail and still c
     AtTheHouse({})
     Press("Flip") Answer() Press("Buy 8")
     Fire("COMMODITY_PRICE_UPDATED", 638, 5100)
-    pump()
+    pump(12)
     assert(Shows("Look in your mail") and not Note())
     Fire("COMMODITY_PURCHASE_SUCCEEDED")
     assert(Note().count == 8)
@@ -454,6 +460,83 @@ Test("Flip needs the auction house, and leaving it cancels what isn't confirmed"
     calls = {}
     Press("Flip")
     assert(Shows("Open the auction house first") and Count("search") == 0)
+end)
+
+local function Unanswered()
+    AtTheHouse({})
+    Press("Flip") Answer() Press("Buy 8")
+    Fire("COMMODITY_PRICE_UPDATED", 638, 5100)
+    pump(12)
+end
+
+Test("what you buy elsewhere after an unanswered purchase isn't counted for Flip", function()
+    for _, between in ipairs({ function() pump() end, function() Fire("COMMODITY_PURCHASE_FAILED") end,
+            function() Fire("COMMODITY_PRICE_UPDATED", 5, 5) end,
+            function() Fire("AUCTION_HOUSE_CLOSED") Fire("AUCTION_HOUSE_SHOW") end }) do
+        Unanswered()
+        between()
+        Fire("COMMODITY_PURCHASE_SUCCEEDED")
+        assert(not Note() and not FGAAuctionMasterDB.flipSpent.us114)
+    end
+end)
+
+Test("the price to pay is shown to the copper", function()
+    local addon = AtTheHouse({})
+    local function Plain(copper) return (addon.ExactMoney(copper):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")) end
+    assert(Plain(1059999) == "105g 99s 99c" and Plain(10001) == "1g 1c" and Plain(0) == "0c" and Plain(300) == "3s")
+    local real = addon.ExactMoney
+    addon.ExactMoney = function(copper) return "<" .. copper .. ">" end
+    Press("Flip") Answer()
+    assert(Button("Buy 8 for <5100>"))
+    addon.ExactMoney = real
+end)
+
+Test("a limit typed but not entered counts when you click", function()
+    AtTheHouse({})
+    Press("Flip") Answer()
+    for _, frame in ipairs(frames) do
+        if frame.scripts.OnEnterPressed then frame.text, frame.focus = "1s", true end
+    end
+    Press("Buy 8")
+    assert(FGAAuctionMasterDB.flipLimit == 100 and Count("start") == 0)
+end)
+
+Test("listings that are still coming in are waited for", function()
+    AtTheHouse({ live = { { 500, 5, own = true } } })
+    local more, full = 0, C_AuctionHouse.HasFullCommoditySearchResults
+    C_AuctionHouse.HasFullCommoditySearchResults = function() return #live > 1 end
+    C_AuctionHouse.RequestMoreCommoditySearchResults = function() more = more + 1 end
+    Press("Flip") Answer()
+    assert(more == 1 and Shows("Looking up") and not Shows("Nobody else"))
+    live[2] = { 600, 5 }
+    Answer()
+    assert(Button("Buy 5"))
+    live[2] = nil
+    Press("Flip") Answer()
+    pump(6)
+    assert(Shows("Nobody else"))
+    C_AuctionHouse.HasFullCommoditySearchResults = full
+end)
+
+Test("a purchase the game doesn't take leaves nothing stuck", function()
+    AtTheHouse({})
+    Press("Flip") Answer()
+    local start = C_AuctionHouse.StartCommoditiesPurchase
+    C_AuctionHouse.StartCommoditiesPurchase = function() error("no") end
+    Press("Buy 8")
+    C_AuctionHouse.StartCommoditiesPurchase = start
+    assert(Shows("Nothing was bought"))
+    Press("Flip")
+    assert(Shows("Looking up"))
+end)
+
+Test("gear is bought for a vendor only at what a vendor pays for that very version", function()
+    AtTheHouse({ gear = true, vendor = { [100] = 2000 }, live = { { 600, 11 }, { 700, 12, link = "poor" }, { 800, 13, link = "good" } } })
+    vendor.poor, vendor.good = 500, 900
+    Press("Flip") Answer()
+    assert(Button("Buy 1") and Shows("A vendor pays 9"))
+    Press("Buy 1")
+    assert(select(2, Count("bid"))[2] == 13)
 end)
 
 local BAG = { { itemID = 100, stackCount = 20 } }
@@ -484,6 +567,53 @@ Test("gear is listed one at a time, with the price as the buyout", function()
     Press("List") Answer() Press("List 1 at")
     local _, call = Count("post")
     assert(call[4] == 1 and call[5] == nil and call[6] == 950)
+end)
+
+Test("listings of the item that come while the game still loads it don't raise an error", function()
+    AtTheHouse({ bags = BAG, live = { { 950, 5 } } }, "sell")
+    local status = C_AuctionHouse.GetItemCommodityStatus
+    C_AuctionHouse.GetItemCommodityStatus = function() return 0 end
+    Press("List") Answer()
+    assert(Shows("Looking up the item") and not Button("List 20"))
+    C_AuctionHouse.GetItemCommodityStatus = status
+    pump(0.3) Answer()
+    assert(Button("List 20 at") and Count("search") == 1)
+end)
+
+Test("the next piece of gear follows, and can be stopped", function()
+    local two = { { itemID = 100 }, { itemID = 100 } }
+    for _, stop in ipairs({ false, true }) do
+        AtTheHouse({ gear = true, bags = two, live = { { 950, 5 } }, bought = { [100] = { price = 600, count = 2, at = now } } }, "sell")
+        Press("List") Answer() Press("List 1 at")
+        Fire("AUCTION_HOUSE_AUCTION_CREATED")
+        if stop then Press("Close") end
+        pump(1)
+        assert(Count("search") == (stop and 1 or 2))
+        if not stop then
+            Answer() Press("List 1 at")
+            Fire("AUCTION_HOUSE_AUCTION_CREATED")
+            assert(Note().listed.count == 2)
+        end
+    end
+end)
+
+Test("gear waits for its own kind among the listings", function()
+    AtTheHouse({ gear = true, bags = { { itemID = 100 } }, live = { { 500, 5, link = "[other]" } } }, "sell")
+    local full = C_AuctionHouse.HasFullItemSearchResults
+    C_AuctionHouse.HasFullItemSearchResults = function() return false end
+    Press("List") Answer()
+    assert(Shows("Looking up"))
+    live[2] = { 950, 6, link = "[item100]" }
+    Answer()
+    assert(Shows("List 1 at") )
+    C_AuctionHouse.HasFullItemSearchResults = full
+end)
+
+Test("the limit is only shown where it is used", function()
+    local addon = AtTheHouse({})
+    assert(Shows("Flip limit"))
+    Open(addon, "sell")
+    assert(not Shows("Flip limit"))
 end)
 
 if failed > 0 then

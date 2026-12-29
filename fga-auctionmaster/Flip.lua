@@ -11,6 +11,7 @@ local RETRY = 0.3          -- seconds between tries while the auction house is b
 local TRIES = 40           -- of them, then give up
 local ANSWER = 6           -- seconds for the listings to come; an item nobody sells may get no answer
 local RESULT = 12          -- seconds for a purchase or listing to be confirmed
+local LATE = 30            -- seconds more in which a late answer is still taken for ours
 local SETTLE = 0.6         -- seconds a new offer can't be clicked, so that a double click doesn't take it unseen
 Flip.HINT = "Flip looks up the live price of an item. A second click buys it, and later List puts it up for sale."
 
@@ -23,7 +24,7 @@ function Flip.OnBought() end          -- (id, count, total): a purchase went thr
 function Flip.OnListed() end          -- (id, count, price each): a listing went through
 function Flip.Left() end              -- set by the window: what your limit for Flip leaves to spend, nil without one
 
-local function Money(copper) return AMT.Money(copper) end
+local function Money(copper) return AMT.ExactMoney(copper) end -- what is paid, to the copper
 
 -- Show a step: "search", "ready" (there is an offer to click), "sent" (clicked, no answer yet), "lost" (clicked,
 -- and the answer never came or was a failure) or "over".
@@ -84,7 +85,7 @@ local OnListings
 -- Ask for the live listings of the job's item.
 local function Search(prefix)
     serial = serial + 1
-    job.offer, job.prefix = nil, prefix or ""
+    job.offer, job.prefix, job.asked, job.found = nil, prefix or "", false, nil
     Show("search", job.prefix .. "Looking up the live price...")
     local tries = 0
     local function try()
@@ -102,13 +103,14 @@ local function Search(prefix)
         local order = Enum and Enum.AuctionHouseSortOrder
         local sorts = {}
         if order and not (info and info.isCommodity) then sorts[1] = { sortOrder = order.Buyout, reverseSort = false } end
+        job.asked = true
         if IsGear(job.id) then
             C_AuctionHouse.SendSellSearchQuery(key, sorts, false) -- the search that finds every version of it
         else
             C_AuctionHouse.SendSearchQuery(key, sorts, false)
         end
         After(ANSWER, function()
-            if job.step == "search" then OnListings({}, false, true) end
+            if job.step == "search" then OnListings(job.found or {}, job.foundCommodity, true) end
         end)
     end
     try()
@@ -116,17 +118,19 @@ end
 
 -- Offers --------------------------------------------------------------------------------------
 
--- What one click buys of the listings, or nil and why not.
+-- What one click buys of the listings, or nil and why not. The third value is true when listings that
+-- haven't come in yet could change that.
 local function BuyOffer(found, commodity)
     local left = Flip.Left()
     local funds = math.min(job.budget, GetMoney() or 0, left or math.huge)
     local cheapest, dear
     local count, total = 0, 0
     for _, listing in ipairs(found) do
-        local worth = true
-        if job.vendor and listing.link then -- another version of the item can be worth less to a vendor
+        local worth, vendor = true, nil
+        if job.vendor and not commodity then -- another version of the item can be worth less to a vendor
             local getInfo = C_Item.GetItemInfo or GetItemInfo
-            worth = (select(11, getInfo(listing.link)) or 0) > listing.price
+            vendor = listing.link and select(11, getInfo(listing.link)) or 0
+            worth = vendor > listing.price
         end
         if not listing.own and worth then
             cheapest = cheapest or listing.price
@@ -134,7 +138,7 @@ local function BuyOffer(found, commodity)
             local take = math.min(listing.count, job.want - count, math.floor((funds - total) / listing.price))
             if take < 1 then dear = true break end
             if not commodity then
-                return { count = 1, total = listing.price, auctionID = listing.auctionID, link = listing.link }
+                return { count = 1, total = listing.price, auctionID = listing.auctionID, link = listing.link, back = vendor }
             end
             count, total = count + take, total + take * listing.price
             if count >= job.want then break end
@@ -148,11 +152,11 @@ local function BuyOffer(found, commodity)
     if cheapest then
         return nil, string.format("The cheapest is now %s, over the %s to pay at most. Don't buy.", Money(cheapest), Money(job.buyMax))
     end
-    return nil, "Nobody else is selling it right now."
+    return nil, "Nobody else is selling it right now.", true
 end
 
 local function BuyText(offer)
-    local back = job.sellAt * (job.vendor and 1 or 1 - Advice.CUT) * offer.count
+    local back = (offer.back or job.sellAt) * (job.vendor and 1 or 1 - Advice.CUT) * offer.count
     local text = string.format("%s: %d for %s. ", offer.link or job.name, offer.count, Money(offer.total))
     if job.vendor then
         text = text .. string.format("A vendor pays %s for that.", Money(back))
@@ -189,7 +193,7 @@ local function Duration()
 end
 
 -- What one click lists, given the live listings, or nil and why not.
-local function SellOffer(found, commodity)
+local function SellOffer(found, commodity, complete)
     local location = FindInBags(job.id, job.link)
     if not location then return nil, "It isn't in your bags any more." end
     job.link = C_Item.GetItemLink(location)
@@ -199,6 +203,7 @@ local function SellOffer(found, commodity)
         cheapest = cheapest or listing.price
         if name and NameIn(listing.link) == name then same = same or listing.price end
     end
+    if not commodity and name and not same and not complete then return nil, "", true end
     local row = Advice.Sell(job.id, job.count, job.bought, same or cheapest or false)
     if not row then return nil, "No price is known for it, so list it yourself." end
     if row.action == "vendor" then return nil, string.format("Sell it to a vendor for %s: that is more than you'd get here.", Money(row.price)) end
@@ -236,13 +241,26 @@ local function SellText(offer)
     return text
 end
 
--- Live listings came in. complete: there are no more to come.
-function OnListings(found, commodity, complete)
-    if not job or (job.step ~= "search" and job.step ~= "ready") or (#found == 0 and not complete) then return end
+-- Live listings came in. complete: there are no more to come; else more() asks for them.
+function OnListings(found, commodity, complete, more)
+    if not job or not job.asked or (job.step ~= "search" and job.step ~= "ready") or (#found == 0 and not complete) then return end
     table.sort(found, function(a, b) return a.price < b.price end)
     local make = job.kind == "buy" and BuyOffer or SellOffer
     if #found == 0 and job.kind == "sell" then commodity = job.commodity end
-    local offer, why = make(found, commodity)
+    local offer, why, unsure = make(found, commodity, complete)
+    if unsure and not complete then
+        job.found, job.foundCommodity = found, commodity -- to go by if no more come in time
+        if job.step == "ready" then
+            serial = serial + 1
+            job.offer = nil
+            Show("search", job.prefix .. "Looking up the live price...")
+            After(ANSWER, function()
+                if job.step == "search" then OnListings(job.found or {}, job.foundCommodity, true) end
+            end)
+        end
+        if more then more() end
+        return
+    end
     if not offer then Over(job.prefix .. why) return end
     local old = job.offer
     if not old or old.count ~= offer.count or old.total ~= offer.total or old.price ~= offer.price or old.auctionID ~= offer.auctionID then
@@ -316,8 +334,11 @@ end
 
 -- The click ------------------------------------------------------------------------------------
 
+-- Whether it went through isn't known. The game doesn't say what a late answer is about, unless it is for
+-- one auction, so after a while it isn't taken for ours any more.
 local function Failed(text)
     Show("lost", text)
+    if job.offer and not job.offer.auctionID then After(LATE, function() job.offer = nil end) end
 end
 
 -- Take the offer shown. Has to run in a click of the player.
@@ -334,11 +355,14 @@ function Flip.Click()
         if left and offer.total > left then Over("That is over your Flip limit. Nothing was bought.") return end
         if (GetMoney() or 0) < offer.total then Over("You don't have enough gold for it any more.") return end
         Show("sent", "Buying...")
+        local ok
         if offer.auctionID then
-            C_AuctionHouse.PlaceBid(offer.auctionID, offer.total)
+            ok = pcall(C_AuctionHouse.PlaceBid, offer.auctionID, offer.total)
         else
-            C_AuctionHouse.StartCommoditiesPurchase(job.id, offer.count)
+            ok = pcall(C_AuctionHouse.StartCommoditiesPurchase, job.id, offer.count)
         end
+        if job.step ~= "sent" then return end -- answered within the call
+        if not ok then Over("The game didn't take the purchase. Nothing was bought.") return end
         After(RESULT, function()
             if job.step ~= "sent" then return end
             if not offer.auctionID and not offer.confirmed then
@@ -397,12 +421,9 @@ local function Listed()
     end
     serial = serial + 1
     local id, bought = job.id, job.bought
-    Show("sent", text)
-    After(1, function() -- the bags need a moment
-        job.step = "over"
-        Flip.Sell({ id = id, count = left, bought = bought }, text)
-    end)
-    job.offer = nil
+    job.offer, job.asked = nil, false
+    Show("search", text)
+    After(1, function() Flip.Sell({ id = id, count = left, bought = bought }, text) end) -- the bags need a moment
 end
 
 -- Whether a click of ours still waits for its answer. A late one counts too.
@@ -414,7 +435,12 @@ local handlers = {}
 
 function handlers.AUCTION_HOUSE_SHOW()
     open = true
-    if job and job.step == "over" then Flip.Stop() end
+    if job and job.step == "over" then
+        Flip.Stop()
+    elseif job and job.step == "lost" then -- still worth reading, but no answer comes any more
+        serial = serial + 1
+        Over(job.text)
+    end
 end
 
 function handlers.AUCTION_HOUSE_CLOSED()
@@ -432,12 +458,18 @@ function handlers.AUCTION_HOUSE_CLOSED()
 end
 
 function handlers.COMMODITY_SEARCH_RESULTS_UPDATED(id)
-    if job and id == job.id then OnListings(ReadCommodity(id), true, C_AuctionHouse.HasFullCommoditySearchResults(id)) end
+    if job and id == job.id then 
+        OnListings(ReadCommodity(id), true, C_AuctionHouse.HasFullCommoditySearchResults(id), function()
+            if C_AuctionHouse.RequestMoreCommoditySearchResults then C_AuctionHouse.RequestMoreCommoditySearchResults(id) end
+        end)
+    end
 end
 
 function handlers.ITEM_SEARCH_RESULTS_UPDATED(key)
     if job and type(key) == "table" and key.itemID == job.id then
-        OnListings(ReadItem(key), false, C_AuctionHouse.HasFullItemSearchResults(key))
+        OnListings(ReadItem(key), false, C_AuctionHouse.HasFullItemSearchResults(key), function()
+            if C_AuctionHouse.RequestMoreItemSearchResults then C_AuctionHouse.RequestMoreItemSearchResults(key) end
+        end)
     end
 end
 
@@ -445,6 +477,7 @@ end
 function handlers.COMMODITY_PRICE_UPDATED(_, total)
     if not Waiting("buy") then return end
     local offer = job.offer
+    if offer.confirmed and job.step == "lost" then job.offer = nil return end -- somebody buys something else now
     if offer.auctionID or offer.confirmed or offer.cancelled then return end
     if job.step == "sent" and total <= offer.total then
         offer.confirmed, offer.total = true, total
@@ -465,26 +498,29 @@ function handlers.AUCTION_HOUSE_PURCHASE_COMPLETED(auctionID)
 end
 
 local function NotBought()
-    if Waiting("buy") and job.step == "sent" and not job.offer.auctionID then
+    if Waiting("buy") and not job.offer.auctionID then
+        serial = serial + 1
         Over("Someone else was faster, or the price changed. Nothing was bought. Click Flip to look again.")
     end
 end
 handlers.COMMODITY_PURCHASE_FAILED, handlers.COMMODITY_PRICE_UNAVAILABLE = NotBought, NotBought
 
--- Any error the auction house shows. It doesn't say of what, so a late success still counts.
+-- Any error the auction house shows. It doesn't say of what, so a late success of what was paid for still counts.
 function handlers.AUCTION_HOUSE_SHOW_ERROR()
     if Waiting("buy") and job.step == "sent" then
         if not job.offer.auctionID and not job.offer.confirmed then
             job.offer.cancelled = true
             C_AuctionHouse.CancelCommoditiesPurchase()
+            Over("The auction house refused. Nothing was bought. Click Flip to look again.")
+            return
         end
         Failed("The auction house refused; it may be sold already. Click Flip to look again.")
     elseif Waiting("sell") and job.step == "sent" then
-        Failed("The auction house refused the listing. Try again, or use its own window.")
+        Over("The auction house refused the listing. Try again, or use its own window.")
     end
 end
 handlers.AUCTION_HOUSE_POST_ERROR = function()
-    if Waiting("sell") and job.step == "sent" then handlers.AUCTION_HOUSE_SHOW_ERROR() end
+    if Waiting("sell") then handlers.AUCTION_HOUSE_SHOW_ERROR() end
 end
 
 function handlers.AUCTION_HOUSE_AUCTION_CREATED()

@@ -7,7 +7,7 @@ local SHARES = { 10, 25, 50, 100 } -- percent of your gold to spend on one item
 local PREFIX = "|cffffd100FGA AuctionMaster:|r "
 
 local db
-local frame, rowFrames, status, footer, empty, headers, tabs, budgetButton, panel, limitBox
+local frame, rowFrames, status, footer, empty, headers, tabs, budgetButton, panel, limitBox, limitParts
 local tab, rows, message, tooDear, unknown, offset = "buy", {}, nil, 0, 0, 0
 
 -- Texts ---------------------------------------------------------------------------------------
@@ -21,7 +21,17 @@ local function Money(copper)
     if s > 0 then return string.format("%d|cffc7c7cfs|r %02d|cffeda55fc|r", s, c) end
     return string.format("%d|cffeda55fc|r", c)
 end
-AMT.Money = Money
+
+-- Every copper of it, for what is about to be paid or asked; Money leaves the small coins of big sums out.
+function AMT.ExactMoney(copper)
+    copper = math.floor(copper or 0)
+    local g, s, c = math.floor(copper / 10000), math.floor(copper / 100) % 100, copper % 100
+    local parts = {}
+    if g > 0 then parts[1] = string.format("%d|cffffd700g|r", g) end
+    if s > 0 then parts[#parts + 1] = string.format("%d|cffc7c7cfs|r", s) end
+    if c > 0 or #parts == 0 then parts[#parts + 1] = string.format("%d|cffeda55fc|r", c) end
+    return table.concat(parts, " ")
+end
 
 local function Ago(seconds)
     if not seconds then return "?" end
@@ -97,6 +107,8 @@ end
 
 function Flip.OnListed(id, count, price)
     local note = Bought()[id]
+    local before = note and note.listed
+    if before and before.price == price then count = count + before.count end
     if note then note.listed = { count = count, price = price, at = AMT.Now() } end
 end
 
@@ -194,12 +206,15 @@ local function Render()
     end
     if tab == "buy" and tooDear > 0 then parts[#parts + 1] = string.format("%d cost more than your limit per item", tooDear) end
     if tab == "buy" and (db.flipLimit or Spent() > 0) then
-        parts[#parts + 1] = "Flip spent " .. Money(Spent()) .. (db.flipLimit and " of " .. Money(db.flipLimit) or "")
+        parts[#parts + 1] = "Flip spent " .. AMT.ExactMoney(Spent()) .. (db.flipLimit and " of " .. AMT.ExactMoney(db.flipLimit) or "")
     end
     if tab == "sell" and unknown > 0 then parts[#parts + 1] = string.format("%d items without price data left out", unknown) end
     footer:SetText(table.concat(parts, ".  "))
     budgetButton:SetText(string.format("Spend up to %d%% per item", db.share))
     if tab == "buy" then budgetButton:Show() else budgetButton:Hide() end
+    for _, part in ipairs(limitParts) do
+        if tab == "buy" then part:Show() else part:Hide() end
+    end
     for key, button in pairs(tabs) do
         if key == tab then button:LockHighlight() else button:UnlockHighlight() end
     end
@@ -275,6 +290,11 @@ local function RenderSoon()
         rendering = false
         Render()
     end)
+end
+
+-- A limit typed but not entered yet counts too.
+local function TakeLimit()
+    if limitBox and limitBox:HasFocus() then limitBox:ClearFocus() end
 end
 
 local function Tooltip(self)
@@ -358,6 +378,7 @@ local function CreateRow(i)
     f.flip:SetSize(66, 20)
     f.flip:SetPoint("RIGHT", f.button, "LEFT", -4, 0)
     f.flip:SetScript("OnClick", function()
+        TakeLimit()
         local row = f.row
         if not row then return end
         if tab == "sell" then
@@ -476,6 +497,7 @@ local function CreateWindow()
         GameTooltip:Show()
     end)
     reset:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    limitParts = { limitLabel, limitBox, reset }
 
     status = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     status:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -16, -38)
@@ -515,7 +537,10 @@ local function CreateWindow()
     panel.button = CreateFrame("Button", nil, frame, "UIPanelButtonTemplate")
     panel.button:SetSize(200, 26)
     panel.button:SetPoint("RIGHT", panel.stop, "LEFT", -6, 0)
-    panel.button:SetScript("OnClick", function() Flip.Click() end)
+    panel.button:SetScript("OnClick", function()
+        TakeLimit()
+        Flip.Click()
+    end)
     Flip.OnChange = function()
         RenderFlip()
         Render()
