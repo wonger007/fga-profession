@@ -7697,7 +7697,6 @@ step
     >>Start in: |cRXP_PICK_Stranglethorn Vale|r
     >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
-    *Bring 7 Living Rot for To Kill With Purpose
     +Start collecting the quests
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     #completewith travel2

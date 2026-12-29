@@ -1040,6 +1040,13 @@ class Amounts(unittest.TestCase):
             self.assertIn("*Mold Rhymes With...: you also need 15 gold", step)
             self.assertIn("*Bring 2 Thorium Bar for Fire Plume Forged", text)
 
+    def test_what_only_drops_during_the_quest_is_not_on_the_list_of_what_to_bring(self):
+        text = self.guide("horde/dungeons/52_Stratholme_quests.txt")
+        self.assertIn("*To Kill With Purpose: you also need 7 Living Rot", text)
+        self.assertLessEqual(gen.GATHERED, gen.BESIDES.keys())
+        for path in gen.GUIDES_DIR.glob("*/dungeons/*.txt"):
+            self.assertNotRegex(path.read_text(encoding="utf-8"), r"\*Bring \d+ (Living Rot|Intact Elemental Bracers)", path.name)
+
     def test_items_to_bring_have_an_amount_unless_it_is_one_or_not_known(self):
         single = {
             "Arcanite Bar", "Azerothian Diamond", "Bolt of Woolen Cloth", "Enchanted Thorium Bar", "Frost Oil", "Golden Rod", "Gyrochronatom",

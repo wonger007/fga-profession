@@ -212,11 +212,12 @@ AMOUNTS = {
 }
 # What a quest needs, by its text, that isn't among its objectives: nothing in the quest log counts it.
 BESIDES = {
-    1016: ["5 Intact Elemental Bracers"], 6022: ["7 Living Rot"],
+    1016: ["5 Intact Elemental Bracers"], 6022: ["7 Living Rot"],  # GATHERED
     2948: ["30 silver"], 2950: ["30 silver"], 2951: ["3 silver"], 5514: ["15 gold"], 5538: ["15 gold"],
     7637: ["150 gold"], 7642: ["150 gold"], 97179: ["150 gold"],
     5801: ["2 Thorium Bar"], 5802: ["2 Thorium Bar"], 8554: ["10 Barbecued Buzzard Wing", "5 Junglevine Wine"],
 }
+GATHERED = {1016, 6022}  # those that only drop while you have the quest: nothing to bring along
 NUMBERS = {"a": 1, "an": 1} | {
     word: n for n, word in enumerate(
         "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(), 1
@@ -2919,7 +2920,7 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
         for q in sorted(guide.quests) for goal in w.goals(q) if goal["verb"] == "bring" and not w.tags(q)
         and (not guide.to_the_door or q in guide.first_visit | {n.quest for n in guide.nodes})
     ]
-    bring += [f"*Bring {what} for {clean(w.quests[q]['name'])}" for q in sorted(guide.quests & BESIDES.keys()) if not w.tags(q) for what in BESIDES[q]]
+    bring += [f"*Bring {what} for {clean(w.quests[q]['name'])}" for q in sorted(guide.quests & BESIDES.keys() - GATHERED) if not w.tags(q) for what in BESIDES[q]]
     if not first or (levels[0] == levels[-1] and not bring):
         return None
     if levels[0] == levels[-1]:
