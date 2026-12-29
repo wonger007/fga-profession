@@ -26,6 +26,8 @@ function Methods:SetScript(event, fn) self.scripts[event] = fn end
 function Methods:HookScript(event, fn) self.scripts[event] = fn end
 function Methods:RegisterEvent(event) self.events[event] = true end
 function Methods:SetText(text) self.text = text end
+function Methods:GetText() return self.text end
+function Methods:ClearFocus() if self.scripts.OnEditFocusLost then self.scripts.OnEditFocusLost(self) end end
 function Methods:SetEnabled(enabled) self.enabled = enabled end
 function Methods:AddLine(text) self.lines[#self.lines + 1] = text end
 function Methods:IsShown() return self.shown end
@@ -37,7 +39,7 @@ function Methods:Show()
 end
 for _, name in ipairs({ "SetSize", "SetPoint", "SetWidth", "SetHeight", "SetJustifyH", "SetTexture", "SetHighlightTexture",
         "SetFrameStrata", "SetClampedToScreen", "SetMovable", "EnableMouse", "RegisterForDrag", "EnableMouseWheel",
-        "SetChecked", "LockHighlight", "UnlockHighlight", "SetOwner", "SetHyperlink", "StartMoving" }) do
+        "SetChecked", "LockHighlight", "UnlockHighlight", "SetOwner", "SetHyperlink", "StartMoving", "SetAutoFocus" }) do
     Methods[name] = function() end
 end
 function CreateFrame(_, name)
@@ -116,7 +118,7 @@ local function Login(options)
     vendor, bags, gold = options.vendor or {}, options.bags or {}, options.gold or 10000000
     FGAAuctionMasterDB = { bought = { us114 = options.bought } }
     local addon = {}
-    for _, name in ipairs({ "Data", "Advice", "UI" }) do
+    for _, name in ipairs({ "Data", "Advice", "Flip", "UI" }) do
         assert(loadfile(root .. "/" .. name .. ".lua"))("fga-auctionmaster", addon)
     end
     AuctionMasterData = MarketData(options.items or HERB, options.age)
@@ -267,6 +269,221 @@ Test("/fga with anything unknown prints the commands", function()
     print = original
     assert(ok, problem)
     assert(SLASH_FGAAUCTIONMASTER1 == "/fga" and printed and printed:find("/fga buy", 1, true))
+end)
+
+-- Flip: a made-up auction house that notes what it is asked to do and answers only when a test says so. ----------
+
+local clock, calls, live, ready, isCommodity, addonFlip
+GetTime = function() return clock end
+Enum = { AuctionHouseSortOrder = { Buyout = 1 }, ItemCommodityStatus = { Unknown = 0, Item = 1, Commodity = 2 } }
+ItemLocation = { CreateFromBagAndSlot = function(_, bag, slot) return { bag = bag, slot = slot } end }
+local function Call(name) return function(...) calls[#calls + 1] = { name, ... } end end
+C_AuctionHouse = {
+    MakeItemKey = function(id) return { itemID = id } end,
+    GetItemKeyInfo = function() return { isCommodity = isCommodity } end,
+    IsThrottledMessageSystemReady = function() return ready end,
+    SupportsCopperValues = function() return true end,
+    SendSearchQuery = Call("search"), SendSellSearchQuery = Call("search"),
+    GetNumCommoditySearchResults = function() return #live end,
+    GetCommoditySearchResultInfo = function(_, i) return { unitPrice = live[i][1], quantity = live[i][2], numOwnerItems = live[i].own and live[i][2] or 0 } end,
+    HasFullCommoditySearchResults = function() return true end,
+    GetNumItemSearchResults = function() return #live end,
+    GetItemSearchResultInfo = function(_, i) return { buyoutAmount = live[i][1], auctionID = live[i][2], itemLink = live[i].link, containsOwnerItem = live[i].own } end,
+    HasFullItemSearchResults = function() return true end,
+    PlaceBid = Call("bid"), StartCommoditiesPurchase = Call("start"),
+    ConfirmCommoditiesPurchase = Call("confirm"), CancelCommoditiesPurchase = Call("cancel"),
+    IsSellItemValid = function() return true end,
+    GetItemCommodityStatus = function() return isCommodity and 2 or 1 end,
+    GetAvailablePostCount = function(location) return bags[location.slot].stackCount or 1 end,
+    CalculateCommodityDeposit = function() return 25 end, CalculateItemDeposit = function() return 25 end,
+    PostCommodity = Call("post"), PostItem = Call("post"),
+}
+C_Item.GetItemLink = function() return "[item100]" end
+
+local function Count(name)
+    local count, last = 0, nil
+    for _, call in ipairs(calls) do if call[1] == name then count, last = count + 1, call end end
+    return count, last
+end
+local function Button(label)
+    for _, frame in ipairs(frames) do
+        if frame.shown and frame.scripts.OnClick and tostring(frame.text or ""):find(label, 1, true) then return frame end
+    end
+end
+local function Press(label)
+    local button = assert(Button(label), "no button " .. label)
+    assert(button.enabled ~= false, label .. " is disabled")
+    button.scripts.OnClick(button)
+end
+-- Only the timers that are due at once: the search goes out, its time-out doesn't run.
+local function Answer()
+    clock = clock + 1
+    if isCommodity then Fire("COMMODITY_SEARCH_RESULTS_UPDATED", 100) else Fire("ITEM_SEARCH_RESULTS_UPDATED", { itemID = 100 }) end
+    clock = clock + 1
+    addonFlip.OnChange()
+end
+local function AtTheHouse(options, tab)
+    clock, calls, ready, isCommodity = 100, {}, true, not options.gear
+    live = options.live or { { 600, 5 }, { 700, 3 }, { 2000, 9 } }
+    local addon = Login(options)
+    addonFlip = addon.Flip
+    FGAAuctionMasterDB.flipLimit = options.limit
+    Fire("AUCTION_HOUSE_SHOW")
+    pump()
+    addon.Open(tab or "buy")
+    pump()
+    timers = {}
+    return addon
+end
+local function Note() return FGAAuctionMasterDB.bought.us114 and FGAAuctionMasterDB.bought.us114[100] end
+
+Test("Flip buys only after a second click, and only up to the price to pay", function()
+    AtTheHouse({})
+    Press("Flip")
+    assert(Count("search") == 1)
+    Answer()
+    assert(Shows("Buy 8 for") and Count("start") == 0) -- 5 at 600 and 3 at 700, none at 2000
+    Press("Buy 8")
+    Fire("COMMODITY_PURCHASE_SUCCEEDED") -- of something bought elsewhere: ours isn't confirmed yet
+    assert(not Note())
+    local starts, call = Count("start")
+    assert(starts == 1 and call[2] == 100 and call[3] == 8 and Count("confirm") == 0)
+    Fire("COMMODITY_PRICE_UPDATED", 638, 5100)
+    assert(Count("confirm") == 1 and not Note())
+    Fire("COMMODITY_PURCHASE_SUCCEEDED")
+    assert(Note().count == 8 and Note().price == 638)
+    Fire("COMMODITY_PURCHASE_SUCCEEDED") -- not counted twice
+    assert(Note().count == 8)
+end)
+
+Test("Flip buys nothing when the total went up", function()
+    AtTheHouse({})
+    Press("Flip") Answer() Press("Buy 8")
+    Fire("COMMODITY_PRICE_UPDATED", 700, 5101)
+    assert(Count("confirm") == 0 and Count("cancel") == 1 and Shows("nothing was bought") and not Note())
+    Fire("COMMODITY_PURCHASE_SUCCEEDED") -- somebody else's
+    assert(not Note())
+end)
+
+Test("Flip offers nothing over the price to pay, of your own, or when nobody sells", function()
+    for _, case in ipairs({ { { { 744, 5 } }, "Don't buy" }, { { { 600, 5, own = true } }, "Nobody else" }, { {}, "Nobody else" } }) do
+        AtTheHouse({ live = case[1] })
+        Press("Flip") Answer()
+        assert(Shows(case[2]) and not Button("Buy "), case[2])
+    end
+end)
+
+Test("Flip takes one auction of gear for each click", function()
+    AtTheHouse({ gear = true, live = { { 700, 12 }, { 600, 11 } } })
+    Press("Flip") Answer() Press("Buy 1")
+    local _, call = Count("bid")
+    assert(call[2] == 11 and call[3] == 600)
+    Fire("AUCTION_HOUSE_PURCHASE_COMPLETED", 99)
+    assert(not Note())
+    Fire("AUCTION_HOUSE_PURCHASE_COMPLETED", 11)
+    assert(Note().count == 1 and Note().price == 600 and Count("bid") == 1 and Count("search") == 2)
+end)
+
+Test("a double click does not buy, nor does a click while the house is busy", function()
+    local addon = AtTheHouse({})
+    Press("Flip")
+    Fire("COMMODITY_SEARCH_RESULTS_UPDATED", 100)
+    addon.Flip.Click()
+    assert(Count("start") == 0 and Button("Buy ").enabled == false)
+    clock, ready = clock + 1, false
+    addon.Flip.Click()
+    assert(Count("start") == 0 and Shows("busy"))
+    ready = true
+    addon.Flip.Click()
+    addon.Flip.Click()
+    assert(Count("start") == 1)
+end)
+
+Test("the limit holds back what Flip buys, and counts what it spent", function()
+    AtTheHouse({ limit = 1300 })
+    Press("Flip") Answer() Press("Buy 2")
+    Fire("COMMODITY_PRICE_UPDATED", 600, 1200)
+    Fire("COMMODITY_PURCHASE_SUCCEEDED")
+    assert(FGAAuctionMasterDB.flipSpent.us114 == 1200 and Shows("Flip spent"))
+    Answer()
+    assert(Shows("Your Flip limit has") and not Button("Buy "))
+    Press("Reset")
+    Press("Flip") Answer()
+    assert(Button("Buy 2"))
+end)
+
+Test("a limit lowered while an offer is shown stops the purchase", function()
+    AtTheHouse({})
+    Press("Flip") Answer()
+    FGAAuctionMasterDB.flipLimit = 100
+    Press("Buy 8")
+    assert(Count("start") == 0 and Shows("over your Flip limit"))
+end)
+
+Test("the limit is read as gold, or as gold, silver and copper; nonsense keeps the old one", function()
+    AtTheHouse({})
+    local box
+    for _, frame in ipairs(frames) do if frame.scripts.OnEnterPressed then box = frame end end
+    for _, case in ipairs({ { "5", 50000, "5g" }, { "1.5", 15000, "1g 50s" }, { "2g 50s", 25000, "2g 50s" }, { "40s", 4000, "40s" },
+            { "lots", 4000, "40s" }, { "5,000", 4000, "40s" }, { "0", 0, "0" }, { "", nil, "none" } }) do
+        box.text = case[1]
+        box.scripts.OnEnterPressed(box)
+        assert(FGAAuctionMasterDB.flipLimit == case[2] and box.text == case[3], case[1])
+    end
+end)
+
+Test("without an answer to a purchase, Flip says to look in the mail and still counts a late one", function()
+    AtTheHouse({})
+    Press("Flip") Answer() Press("Buy 8")
+    Fire("COMMODITY_PRICE_UPDATED", 638, 5100)
+    pump()
+    assert(Shows("Look in your mail") and not Note())
+    Fire("COMMODITY_PURCHASE_SUCCEEDED")
+    assert(Note().count == 8)
+end)
+
+Test("Flip needs the auction house, and leaving it cancels what isn't confirmed", function()
+    AtTheHouse({})
+    Press("Flip") Answer() Press("Buy 8")
+    Fire("AUCTION_HOUSE_CLOSED")
+    assert(Count("cancel") == 1)
+    Fire("COMMODITY_PRICE_UPDATED", 600, 5100)
+    assert(Count("confirm") == 0)
+    local addon = Login()
+    Open(addon)
+    calls = {}
+    Press("Flip")
+    assert(Shows("Open the auction house first") and Count("search") == 0)
+end)
+
+local BAG = { { itemID = 100, stackCount = 20 } }
+
+Test("List puts it up at the live price after a second click", function()
+    AtTheHouse({ bags = BAG, live = { { 950, 5 } }, bought = { [100] = { price = 600, count = 20, at = now } } }, "sell")
+    Press("List") Answer()
+    assert(Shows("Deposit") and Count("post") == 0)
+    Press("List 20 at")
+    local posts, call = Count("post")
+    assert(posts == 1 and call[3] == 2 and call[4] == 20 and call[5] == 950)
+    assert(not Note().listed)
+    Fire("AUCTION_HOUSE_AUCTION_CREATED")
+    assert(Note().listed.count == 20 and Shows("Listed 20"))
+end)
+
+Test("List waits when the live price is low, and warns of a loss", function()
+    AtTheHouse({ bags = BAG, live = { { 500, 5 } } }, "sell")
+    Press("List") Answer()
+    assert(Shows("Wait: the cheapest is") and not Button("List 20"))
+    AtTheHouse({ bags = BAG, live = { { 950, 5 } }, bought = { [100] = { price = 940, count = 20, at = now } } }, "sell")
+    Press("List") Answer()
+    assert(Shows("That is a loss"))
+end)
+
+Test("gear is listed one at a time, with the price as the buyout", function()
+    AtTheHouse({ gear = true, bags = { { itemID = 100 }, { itemID = 100 } }, live = { { 950, 5 } } }, "sell")
+    Press("List") Answer() Press("List 1 at")
+    local _, call = Count("post")
+    assert(call[4] == 1 and call[5] == nil and call[6] == 950)
 end)
 
 if failed > 0 then

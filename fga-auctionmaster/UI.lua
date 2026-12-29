@@ -1,5 +1,5 @@
 local ADDON_NAME, AMT = ...
-local Data, Advice = AMT.Data, AMT.Advice
+local Data, Advice, Flip = AMT.Data, AMT.Advice, AMT.Flip
 
 local VISIBLE = 14
 local ROW_HEIGHT = 24
@@ -7,7 +7,7 @@ local SHARES = { 10, 25, 50, 100 } -- percent of your gold to spend on one item
 local PREFIX = "|cffffd100FGA AuctionMaster:|r "
 
 local db
-local frame, rowFrames, status, footer, empty, headers, tabs, budgetButton
+local frame, rowFrames, status, footer, empty, headers, tabs, budgetButton, panel, limitBox
 local tab, rows, message, tooDear, unknown, offset = "buy", {}, nil, 0, 0, 0
 
 -- Texts ---------------------------------------------------------------------------------------
@@ -57,6 +57,59 @@ local function Bought()
     return db.bought[key]
 end
 
+-- The most Flip may spend, in copper, nil for no limit. It counts what was spent since you last clicked Reset.
+local function Spent() return db.flipSpent[Data.house or "?"] or 0 end
+function Flip.Left() return db.flipLimit and db.flipLimit - Spent() end
+
+-- "5" and "1.5" are gold, "2g 50s" is what it says. Copper, nil for no limit; false when it can't be read.
+local function ParseMoney(text)
+    text = text:lower():gsub("%s+", "")
+    if text == "" or text == "none" or text == "nolimit" then return nil end
+    local number = text:match("^%d+%.?%d*$")
+    if number then return math.floor(tonumber(number) * 10000 + 0.5) end
+    local rest, copper = text, 0
+    for _, unit in ipairs({ { "g", 10000 }, { "s", 100 }, { "c", 1 } }) do
+        local amount, after = rest:match("^(%d+)" .. unit[1] .. "(.*)$")
+        if amount then copper, rest = copper + tonumber(amount) * unit[2], after end
+    end
+    return rest == "" and copper or false
+end
+
+local function LimitText()
+    local limit = db.flipLimit
+    if not limit then return "none" end
+    local parts = {}
+    for _, unit in ipairs({ { "g", 10000 }, { "s", 100 }, { "c", 1 } }) do
+        local amount = math.floor(limit / unit[2])
+        if amount > 0 then parts[#parts + 1] = string.format("%d%s", amount, unit[1]) end
+        limit = limit - amount * unit[2]
+    end
+    return #parts > 0 and table.concat(parts, " ") or "0"
+end
+
+-- Add a purchase of Flip to the note, at the average price of all of them.
+function Flip.OnBought(id, count, total)
+    db.flipSpent[Data.house or "?"] = Spent() + total
+    local note = Bought()[id]
+    if note then total, count = total + note.price * note.count, count + note.count end
+    Bought()[id] = { price = math.ceil(total / count), count = count, at = AMT.Now() }
+end
+
+function Flip.OnListed(id, count, price)
+    local note = Bought()[id]
+    if note then note.listed = { count = count, price = price, at = AMT.Now() } end
+end
+
+-- How many more of a row to buy, after those you noted lately, and what is left to spend on it.
+local function StillToBuy(row)
+    local note, budget = Bought()[row.id], (GetMoney() or 0) * db.share / 100
+    local want = row.vendor and math.floor(budget / row.price) or row.count -- a vendor takes any number
+    if note and not row.vendor and AMT.Now() - note.at < Advice.HOLD_DAYS * 86400 then
+        want, budget = want - note.count, budget - note.price * note.count
+    end
+    return want, budget
+end
+
 -- What is in the bags and can be sold: { [itemId] = count }.
 local function BagItems()
     local counts = {}
@@ -76,6 +129,20 @@ end
 
 local BUY_COLUMNS = { { "Cheapest", 96 }, { "Pay up to", 96 }, { "Buy", 56 }, { "Sell at", 96 }, { "Profit", 96 } }
 local SELL_COLUMNS = { { "Cheapest", 96 }, { "List at", 96 }, { "Have", 56 }, { "Worth", 96 }, { "Do this", 96 } }
+
+local function RenderFlip()
+    if not frame then return end
+    local text, label, usable, stoppable = Flip.State()
+    panel.text:SetText(text)
+    if label then
+        panel.button:SetText(label)
+        panel.button:SetEnabled(usable)
+        panel.button:Show()
+    else
+        panel.button:Hide()
+    end
+    if stoppable then panel.stop:Show() else panel.stop:Hide() end
+end
 
 local function Render()
     if not frame then return end
@@ -97,12 +164,18 @@ local function Render()
                 f.button:SetText(bought[row.id] and "Noted" or "Bought")
                 f.button:SetEnabled(not bought[row.id])
                 f.button:Show()
+                f.flip:SetText("Flip")
+                f.flip:SetEnabled(StillToBuy(row) > 0)
+                f.flip:Show()
             else
                 cells = { Money(row.now), Money(row.price), tostring(row.count),
                     Money(row.action ~= "unknown" and row.worth or nil), ACTIONS[row.action] }
                 f.button:SetText("Sold")
                 f.button:SetEnabled(true)
                 if row.bought then f.button:Show() else f.button:Hide() end
+                f.flip:SetText("List")
+                f.flip:SetEnabled(true)
+                if row.away or row.action == "vendor" or row.action == "unknown" then f.flip:Hide() else f.flip:Show() end
             end
             for c, text in ipairs(cells) do f.cells[c]:SetText(text) end
             f:Show()
@@ -120,6 +193,9 @@ local function Render()
             .. (#rows > VISIBLE and ", scroll for more" or "")
     end
     if tab == "buy" and tooDear > 0 then parts[#parts + 1] = string.format("%d cost more than your limit per item", tooDear) end
+    if tab == "buy" and (db.flipLimit or Spent() > 0) then
+        parts[#parts + 1] = "Flip spent " .. Money(Spent()) .. (db.flipLimit and " of " .. Money(db.flipLimit) or "")
+    end
     if tab == "sell" and unknown > 0 then parts[#parts + 1] = string.format("%d items without price data left out", unknown) end
     footer:SetText(table.concat(parts, ".  "))
     budgetButton:SetText(string.format("Spend up to %d%% per item", db.share))
@@ -220,13 +296,15 @@ local function Tooltip(self)
             GameTooltip:AddLine(string.format("3. Not sold after %d days? Take the going price.", Advice.HOLD_DAYS), 1, 0.82, 0, true)
         end
         GameTooltip:AddLine(string.format("The cheapest was %s, seen %s; %s listed in all. Not every one is at that price.", Money(row.price), Ago(row.age), row.listed or "?"), 1, 1, 1, true)
-        GameTooltip:AddLine("Click Bought and When to sell keeps track of it.", 0.6, 0.6, 0.6, true)
+        GameTooltip:AddLine("At the auction house, Flip looks up the live price, then buys with one more click. Bought it yourself? Click Bought, and When to sell keeps track of it.", 0.6, 0.6, 0.6, true)
     else
         GameTooltip:AddLine(row.why, 1, 0.82, 0, true)
         if row.bought then
             GameTooltip:AddLine(string.format("Bought %s for about %s each; you break even at %s.", Ago(AMT.Now() - row.bought.at),
                 Money(row.bought.price), Money(math.ceil(row.bought.price / (row.action == "vendor" and 1 or 1 - Advice.CUT)))), 1, 1, 1, true)
         end
+        local listed = row.bought and row.bought.listed
+        if listed then GameTooltip:AddLine(string.format("You listed %d at %s each, %s.", listed.count, Money(listed.price), Ago(AMT.Now() - listed.at)), 1, 1, 1, true) end
         if row.away then GameTooltip:AddLine("Not in your bags: check your mail, bank and auctions.", 1, 1, 1, true) end
         if row.slow then GameTooltip:AddLine("It sells slowly, so list only a few at a time.", 1, 0.6, 0.2, true) end
     end
@@ -248,7 +326,7 @@ end
 
 local function CreateRow(i)
     local f = CreateFrame("Button", nil, frame)
-    f:SetSize(756, ROW_HEIGHT)
+    f:SetSize(826, ROW_HEIGHT)
     f:SetPoint("TOPLEFT", frame, "TOPLEFT", 12, -84 - (i - 1) * ROW_HEIGHT)
     f:SetHighlightTexture("Interface\\QuestFrame\\UI-QuestTitleHighlight", "ADD")
     f.icon = f:CreateTexture(nil, "ARTWORK")
@@ -276,6 +354,20 @@ local function CreateRow(i)
             AMT.Refresh()
         end
     end)
+    f.flip = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+    f.flip:SetSize(66, 20)
+    f.flip:SetPoint("RIGHT", f.button, "LEFT", -4, 0)
+    f.flip:SetScript("OnClick", function()
+        local row = f.row
+        if not row then return end
+        if tab == "sell" then
+            Flip.Sell({ id = row.id, count = row.count, bought = row.bought })
+            return
+        end
+        local want, budget = StillToBuy(row)
+        if want < 1 then return end
+        Flip.Buy({ id = row.id, buyMax = row.buyMax, want = want, budget = budget, sellAt = row.sellAt, vendor = row.vendor })
+    end)
     f:SetScript("OnEnter", Tooltip)
     f:SetScript("OnLeave", function() GameTooltip:Hide() end)
     f:SetScript("OnClick", function(self)
@@ -286,7 +378,7 @@ end
 
 local function CreateWindow()
     frame = CreateFrame("Frame", "FGAAuctionMasterFrame", UIParent, "BasicFrameTemplateWithInset")
-    frame:SetSize(780, 450)
+    frame:SetSize(850, 496)
     if db.point then
         frame:SetPoint(db.point, UIParent, db.relPoint, db.x, db.y)
     else
@@ -343,6 +435,48 @@ local function CreateWindow()
     end)
     budgetButton:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
+    local limitLabel = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    limitLabel:SetPoint("LEFT", budgetButton, "RIGHT", 12, 0)
+    limitLabel:SetText("Flip limit:")
+    limitBox = CreateFrame("EditBox", nil, frame, "InputBoxTemplate")
+    limitBox:SetSize(76, 20)
+    limitBox:SetPoint("LEFT", limitLabel, "RIGHT", 10, 0)
+    limitBox:SetAutoFocus(false)
+    limitBox:SetText(LimitText())
+    local function save(self)
+        local limit = ParseMoney(self:GetText() or "")
+        if limit ~= false then db.flipLimit = limit end
+        self:SetText(LimitText()) -- back to the old one if it can't be read
+        Render()
+    end
+    limitBox:SetScript("OnEnterPressed", function(self) self:ClearFocus() end)
+    limitBox:SetScript("OnEditFocusLost", save)
+    limitBox:SetScript("OnEscapePressed", function(self)
+        self:SetText(LimitText())
+        self:ClearFocus()
+    end)
+    limitBox:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+        GameTooltip:SetText("The most Flip may spend in all")
+        GameTooltip:AddLine("Type 5 for 5 gold, or 2g 50s, and press Enter. Leave it empty for no limit. It counts what Flip bought, not deposits, until you click Reset. Sales don't raise it.", 1, 1, 1, true)
+        GameTooltip:Show()
+    end)
+    limitBox:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    local reset = CreateFrame("Button", nil, frame, "UIPanelButtonTemplate")
+    reset:SetSize(56, 22)
+    reset:SetPoint("LEFT", limitBox, "RIGHT", 6, 0)
+    reset:SetText("Reset")
+    reset:SetScript("OnClick", function()
+        db.flipSpent[Data.house or "?"] = nil
+        Render()
+    end)
+    reset:SetScript("OnEnter", function(self)
+        GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+        GameTooltip:SetText("Count what Flip spends from zero again")
+        GameTooltip:Show()
+    end)
+    reset:SetScript("OnLeave", function() GameTooltip:Hide() end)
+
     status = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     status:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -16, -38)
 
@@ -366,6 +500,27 @@ local function CreateWindow()
     empty = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
     empty:SetPoint("CENTER", frame, "CENTER", 0, 0)
     empty:SetWidth(640)
+
+    -- What Flip is doing, with the one button that buys or lists.
+    panel = {}
+    panel.text = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+    panel.text:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -426)
+    panel.text:SetSize(530, 36)
+    panel.text:SetJustifyH("LEFT")
+    panel.stop = CreateFrame("Button", nil, frame, "UIPanelButtonTemplate")
+    panel.stop:SetSize(60, 26)
+    panel.stop:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -16, -430)
+    panel.stop:SetText("Close")
+    panel.stop:SetScript("OnClick", function() Flip.Stop() end)
+    panel.button = CreateFrame("Button", nil, frame, "UIPanelButtonTemplate")
+    panel.button:SetSize(200, 26)
+    panel.button:SetPoint("RIGHT", panel.stop, "LEFT", -6, 0)
+    panel.button:SetScript("OnClick", function() Flip.Click() end)
+    Flip.OnChange = function()
+        RenderFlip()
+        Render()
+    end
+    RenderFlip()
 
     footer = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     footer:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", 16, 10)
@@ -443,6 +598,8 @@ events:SetScript("OnEvent", function(_, event, name, success)
         db.share = tonumber(db.share) or 25
         if db.auto == nil then db.auto = true end
         db.bought = type(db.bought) == "table" and db.bought or {}
+        db.flipLimit = tonumber(db.flipLimit)
+        db.flipSpent = type(db.flipSpent) == "table" and db.flipSpent or {}
         HookTooltips()
         local api = AuctionMaster and AuctionMaster.API
         if api and api.AddDataChangeListener then api.AddDataChangeListener(RefreshSoon) end

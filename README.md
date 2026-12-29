@@ -19,10 +19,15 @@ Prices come from AuctionMaster's data addon and from your own AuctionMaster scan
 
 The window opens by itself at the auction house (untick **Open at the auction house** to stop that).
 
-- **What to buy:** items cheap enough to resell, with the most to pay, how many to buy, what to sell them at and the expected profit after the auction house's 5% cut. Hover over a row for the steps. Click **Bought** to keep track of a purchase.
+- **What to buy:** items cheap enough to resell, with the most to pay, how many to buy, what to sell them at and the expected profit after the auction house's 5% cut. Hover over a row for the steps. Click **Bought** to keep track of something you bought without Flip.
 - **When to sell:** what to do with the items in your bags and the ones you marked as bought: sell now, sell, wait or vendor.
+- **Flip** (on What to buy, at the auction house): looks up the live price and shows what it would buy, never for more than **Pay up to**. A second click buys it and notes what you paid. Stackable goods are bought together, gear and patterns one auction for each click. If the price went up in between, nothing is bought.
+- **List** (on When to sell): looks up the live price and shows the price to list at and the deposit. A second click lists it, for as long as you last chose in the game's own sell window (24 hours if you never did). When the price is low it says to wait instead. Take what you bought from your mail first.
+- **Flip limit:** the most Flip may spend in all. Type `5` for 5 gold or `2g 50s` and press Enter; empty is no limit. The bottom line shows what it spent so far, **Reset** starts from zero. Deposits aren't counted, and sales don't raise it.
 - **Spend up to 25% per item:** how much of your gold to put into one item. Click it to change it.
 - **Item tooltips** add "FGA: pay up to ..., sell at ...", or say so when a vendor pays more. That price is for reselling at a profit. For materials you will use yourself, go by AuctionMaster's own "Vs. usual price" line instead.
+
+Flip never buys or lists by itself: the game and its rules want a click for each. The profit is an estimate from past prices, and the deposit of what doesn't sell is lost.
 
 | Command | Does |
 |---|---|

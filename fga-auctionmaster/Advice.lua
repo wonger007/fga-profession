@@ -106,11 +106,13 @@ end
 local ORDER = { now = 1, sell = 2, vendor = 3, wait = 4, unknown = 5 }
 
 -- What to do with an item you have: action "now", "sell", "vendor" or "wait", the price to list it
--- for, and why. bought is your note of buying it ({ price, at }) or nil. Nil without price data.
-function Advice.Sell(id, count, bought)
+-- for, and why. bought is your note of buying it ({ price, at }) or nil. live is the cheapest listing if it was just
+-- looked up, false when there is none. Nil without price data.
+function Advice.Sell(id, count, bought, live)
     local plan = Advice.Plan(id)
     local vendor = Advice.VendorPrice(id)
-    local price, _, age = Data.Current(id)
+    local price, _, age
+    if live == nil then price, _, age = Data.Current(id) elseif live then price, age = live, 0 end
     local row = { id = id, count = count, now = price, age = age, plan = plan, bought = bought }
     if not plan then
         if not price then return nil end
