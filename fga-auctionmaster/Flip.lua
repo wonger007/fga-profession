@@ -16,6 +16,8 @@ local LATE = 30            -- seconds more in which a late answer is still taken
 local SETTLE = 0.6         -- seconds a new offer can't be clicked, so that a double click doesn't take it unseen
 Flip.HINT = "Flip looks up the live price of an item. A second click buys it, and later List puts it up for sale."
 
+local BUSY = "The auction house is busy, maybe with a scan. Try again when it is done."
+
 local open = false         -- whether the auction house is
 local job                  -- what is being bought or listed; see Flip.Buy and Flip.Sell
 local serial = 0           -- counts the jobs and searches, so that a late timer knows it is out of date
@@ -95,7 +97,7 @@ local function Search(prefix)
         tries = tries + 1
         local ready = C_AuctionHouse.IsThrottledMessageSystemReady()
         if not ready and tries >= TRIES then
-            Over("The auction house is busy, maybe with a scan. Try again when it is done.")
+            Over(BUSY)
             return
         elseif not ready or (not info and tries < TRIES / 4) then
             After(RETRY, try)
@@ -248,10 +250,11 @@ function OnListings(found, commodity, complete, more)
     table.sort(found, function(a, b) return a.price < b.price end)
     local make = job.kind == "buy" and BuyOffer or SellOffer
     if #found == 0 and job.kind == "sell" then commodity = job.commodity end
+    complete = complete or job.pages >= PAGES
     local offer, why, unsure = make(found, commodity, complete)
-    if unsure and not complete and job.pages < PAGES then
+    serial = serial + 1 -- whatever still waited for listings is answered; the time for the next ones starts anew
+    if unsure and not complete then
         job.found, job.foundCommodity, job.pages = found, commodity, job.pages + 1
-        serial = serial + 1 -- the time to answer starts anew
         if job.step == "ready" then
             job.offer = nil
             Show("search", job.prefix .. "Looking up the live price...")
@@ -261,8 +264,9 @@ function OnListings(found, commodity, complete, more)
             tries = tries + 1
             local ready = C_AuctionHouse.IsThrottledMessageSystemReady()
             if not ready and tries < TRIES then After(RETRY, ask) return end
-            if ready and more then more() end
+            if not ready then Over(BUSY) return end
             After(ANSWER, function() OnListings(job.found, job.foundCommodity, true) end) -- go by these if no more come
+            if more then more() end
         end
         ask()
         return

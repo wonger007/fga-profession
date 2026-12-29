@@ -511,6 +511,8 @@ Test("listings that are still coming in are waited for", function()
     live[2] = { 600, 5 }
     Answer()
     assert(Button("Buy 5"))
+    pump(12)
+    assert(Button("Buy 5")) -- no timer of the first part takes the offer away
     live[2] = nil
     Press("Flip")
     ready = false
@@ -524,6 +526,12 @@ Test("listings that are still coming in are waited for", function()
     Press("Flip")
     for _ = 1, 30 do Answer() end
     assert(more == 22 and Shows("Nobody else")) -- it doesn't ask for ever
+    Press("Flip")
+    ready = false
+    Answer()
+    pump(0.3)
+    assert(more == 22 and Shows("The auction house is busy"))
+    ready = true
     C_AuctionHouse.HasFullCommoditySearchResults = full
 end)
 
@@ -625,7 +633,13 @@ Test("gear waits for its own kind among the listings", function()
     assert(Shows("Looking up"))
     live[2] = { 950, 6, link = "[item100]" }
     Answer()
-    assert(Shows("List 1 at") )
+    assert(Shows("List 1 at"))
+    pump(12)
+    assert(Shows("List 1 at"))
+    live[2] = nil
+    Press("List")
+    for _ = 1, 30 do Answer() end
+    assert(Shows("Wait: the cheapest is")) -- none of its kind: by the others then
     C_AuctionHouse.HasFullItemSearchResults = full
 end)
 
@@ -634,6 +648,98 @@ Test("the limit is only shown where it is used", function()
     assert(Shows("Flip limit"))
     Open(addon, "sell")
     assert(not Shows("Flip limit"))
+end)
+
+Test("in any order of events, Flip buys only what was clicked, keeps the limit and never gets stuck", function()
+    math.randomseed(7)
+    local random = math.random
+    local hasFull, hasFullItems = C_AuctionHouse.HasFullCommoditySearchResults, C_AuctionHouse.HasFullItemSearchResults
+    local full = true
+    C_AuctionHouse.HasFullCommoditySearchResults = function() return full end
+    C_AuctionHouse.HasFullItemSearchResults = function() return full end
+    C_AuctionHouse.RequestMoreCommoditySearchResults, C_AuctionHouse.RequestMoreItemSearchResults = function() end, function() end
+    local bought, listed, waited = 0, 0, 0
+    for _ = 1, 1500 do
+        local limit = random(2) == 1 and random(500, 6000) or nil
+        local gear = random(2) == 1
+        local addon = AtTheHouse({ gear = gear, limit = limit, gold = 100000,
+            bags = { { itemID = 100, stackCount = gear and 1 or 20 }, gear and { itemID = 100 } or nil } })
+        local shown, paid, log = nil, 0, {}
+        local function Orders() return Count("start") + Count("bid") + Count("post") end
+        for _ = 1, 25 do
+            local did, before = random(14), Orders()
+            -- Half of the time something that fits, so that purchases and listings get to their end.
+            local said, button = addon.Flip.State()
+            if random(2) == 1 then
+                if button then did = random(3) == 1 and 13 or 6
+                elseif said:find("Buying", 1, true) then did = paid > 0 and 9 or gear and 10 or 8
+                elseif said:find("Listing", 1, true) then did = 12
+                elseif said:find("Looking up", 1, true) then did = 3
+                else did = random(2) end
+            end
+            log[#log + 1] = did
+            local offered = select(2, addon.Flip.State())
+            local confirms = Count("confirm")
+            if did == 1 then addon.Flip.Buy({ id = 100, buyMax = 743, want = 8, budget = 50000, sellAt = 900 })
+            elseif did == 2 then addon.Flip.Sell({ id = 100, count = 2 })
+            elseif did <= 5 then
+                live, full = {}, random(3) > 1
+                for i = 1, random(0, 4) do
+                    live[i] = { random(300, 1100), gear and i or random(5), own = random(4) == 1, link = random(2) == 1 and "[item100]" or "[other]" }
+                end
+                if gear then Fire("ITEM_SEARCH_RESULTS_UPDATED", { itemID = 100 }) else Fire("COMMODITY_SEARCH_RESULTS_UPDATED", 100) end
+            elseif did <= 7 then
+                clock = clock + 1
+                addon.ExactMoney = function(copper) return tostring(copper) end
+                local label = select(2, addon.Flip.State())
+                addon.Flip.Click()
+                if Orders() > before then
+                    assert(label and Orders() == before + 1, "one click, one order")
+                    shown = tonumber(label:match("(%d+)$"))
+                    local bid = select(2, Count("bid"))
+                    if Count("bid") > 0 and label:match("^Buy") then assert(bid[3] == shown) end
+                end
+            elseif did == 8 then
+                local quote = random(300, 6000)
+                Fire("COMMODITY_PRICE_UPDATED", 1, quote)
+                if Count("confirm") > confirms then assert(quote <= shown, "paid more than shown") paid = quote end
+            elseif did == 9 then
+                -- The game reports a purchase only when one was made: ours, if it was confirmed.
+                local spent = FGAAuctionMasterDB.flipSpent.us114 or 0
+                if paid > 0 then
+                    Fire("COMMODITY_PURCHASE_SUCCEEDED")
+                    local more = (FGAAuctionMasterDB.flipSpent.us114 or 0) - spent
+                    assert(more == 0 or more == paid, "counted what it didn't pay")
+                    if more > 0 then bought = bought + 1 end
+                    paid = 0
+                end
+            elseif did == 10 then
+                local bid = select(2, Count("bid"))
+                if bid then Fire("AUCTION_HOUSE_PURCHASE_COMPLETED", bid[2]) end
+            elseif did == 11 then Fire(({ "AUCTION_HOUSE_SHOW_ERROR", "COMMODITY_PURCHASE_FAILED", "AUCTION_HOUSE_POST_ERROR" })[random(3)])
+            elseif did == 12 then
+                Fire("AUCTION_HOUSE_AUCTION_CREATED")
+                if addon.Flip.State():find("^Listed") then listed = listed + 1 end
+            elseif did == 13 then
+                ready = random(3) > 1
+                pump(({ 0.3, 1, 6, 12 })[random(4)])
+                ready = true
+                local now = select(2, addon.Flip.State())
+                if offered then assert(now == offered, "an offer changed by itself") waited = waited + 1 end
+            elseif random(4) == 1 then Fire("AUCTION_HOUSE_CLOSED") Fire("AUCTION_HOUSE_SHOW") end
+            assert(did == 6 or did == 7 or Orders() == before, "ordered without a click")
+            local spent = FGAAuctionMasterDB.flipSpent.us114 or 0
+            assert(not limit or spent <= limit, "over the limit")
+            assert(addon.Flip.State() ~= "", "nothing said")
+        end
+        pump()
+        local text, label, _, stoppable = addon.Flip.State()
+        assert(text == addon.Flip.HINT or stoppable, "stuck: " .. tostring(text) .. table.concat(log, " "))
+        addon.Flip.Stop()
+        assert(addon.Flip.State() == addon.Flip.HINT)
+    end
+    assert(bought > 100 and listed > 100 and waited > 100, string.format("too little tried: %d, %d, %d", bought, listed, waited)) -- else this test proves nothing
+    C_AuctionHouse.HasFullCommoditySearchResults, C_AuctionHouse.HasFullItemSearchResults = hasFull, hasFullItems
 end)
 
 if failed > 0 then
