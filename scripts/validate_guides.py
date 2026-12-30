@@ -371,8 +371,10 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
             if ".isOnQuest" not in step:
                 for q in sorted({int(q) for q in re.findall(r"^\s*\.(?:complete|turnin) -?(\d+)", step, re.MULTILINE)} & accepted - asked):
                     errors.append(f"{where}: needs quest {q}, which the step before going in doesn't ask for")
-        elif "<<" not in step.split("\n")[0]:
-            here = ""
+        else:
+            ready = ""
+            if "<<" not in step.split("\n")[0]:
+                here = ""
         new = {int(q) for q in re.findall(r"^\s*\.accept (\d+) ", step, re.MULTILINE)}
         accepted |= new
         if inside:
@@ -489,8 +491,7 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
             errors.append(f"{path}: step {idx} has no autocompleting objective")
 
     errors += check_audience(path, lines)
-    if "dungeons" in pathlib.Path(path).parts:
-        errors += check_ready(path, "\n".join(lines))
+    errors += check_ready(path, "\n".join(lines))
     errors += check_capitals(pathlib.Path(path), lines)
     if path.parent.name in ROUTED:
         errors += check_escorts(path, lines) + check_trips(path, lines) + check_tools(path, lines)
