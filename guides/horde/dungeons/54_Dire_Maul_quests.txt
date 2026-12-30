@@ -104,6 +104,39 @@ step << Warlock
     >>Get |cRXP_LOOT_Xorothian Stardust|r from |cRXP_FRIENDLY_Ur'dan|r. You may have to buy it or do something for it (Xorothian Stardust)
     .complete 7625,1
     .target Ur'dan
+step << Paladin
+    .goto Thunder Bluff,25.37,14.65
+    >>Talk to |cRXP_FRIENDLY_Alodan the Hopeful|r
+    .accept 97174 >>Accept A Worthy Endeavor (level 60) << Paladin
+    .target Alodan the Hopeful
+step
+    .goto Thunder Bluff,44.33,58.76
+    >>Talk to |cRXP_FRIENDLY_Bluff Runner Windstrider|r
+    .accept 7492 >>Accept Camp Mojache
+    .target Bluff Runner Windstrider
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97174 >>Turn in A Worthy Endeavor << Paladin
+    .accept 97175 >>Accept Due Sacrifice (level 60) << Paladin
+    .accept 97178 >>Accept Ott of Tarren Mill (level 60) << Paladin
+    .target Danitha Morr
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 97178 >>Turn in Ott of Tarren Mill << Paladin
+    .accept 97179 >>Accept Collection of Goods (level 60) << Paladin
+    .target Ott
+    *Collection of Goods: you also need 150 gold
+step << Paladin
+    .goto Burning Steppes,12.44,31.63
+    >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
+    .complete 97179,4
+    .complete 97179,3
+    .complete 97179,2
 step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
@@ -124,6 +157,34 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
     .turnin 7630 >>Turn in Arcanite << Warlock
     .target Gorzeeki Wildeyes
+step << Paladin
+    .goto Orgrimmar,35.72,86.90
+    >>Talk to |cRXP_FRIENDLY_Zayus|r
+    .turnin 97175 >>Turn in Due Sacrifice << Paladin
+    .accept 97177 >>Accept Acts of Mercy (level 60) << Paladin
+    .target Zayus
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97177 >>Turn in Acts of Mercy << Paladin
+    .accept 97176 >>Accept Exorcising Terrordale (level 60) << Paladin
+    .target Danitha Morr
+step << Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 97179,1 >>Collection of Goods << Paladin
+    +Ready to enter Stratholme
+step << Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    .complete -97179,1
+step << Paladin
+    .goto Eastern Plaguelands,11.23,21.10
+    >>Kill 25 |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
+    .complete 97176,1
+    .use 18752
+    .mob Terrordale Spirit
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
@@ -141,6 +202,35 @@ step << Warlock
     .complete -7629,1
     .use 18688
     .target J'eevee
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 97179 >>Turn in Collection of Goods << Paladin
+    .accept 97180 >>Accept Ott's Finest Work (level 60) << Paladin
+    .target Ott
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97176 >>Turn in Exorcising Terrordale << Paladin
+    .turnin 97180 >>Turn in Ott's Finest Work << Paladin
+    .accept 97182 >>Accept An Offering of Vengeance (level 60) << Paladin
+    .target Danitha Morr
+step
+    .goto Feralas,76.91,37.35
+    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r at the Lariss Pavilion
+    .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
+    .target Azj'Tordin
+step
+    .goto Feralas,76.18,43.83
+    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r at Camp Mojache
+    .turnin 7492 >>Turn in Camp Mojache
+    .accept 7489 >>Accept Lethtendris's Web
+    .target Talo Thornhoof
+step
+    .goto Feralas,74.40,44.00
+    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r at Camp Mojache
+    .accept 7481 >>Accept Elven Legends
+    .target Sage Korolusk
 step << Warlock
     .goto Burning Steppes,12.44,31.63
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
@@ -160,20 +250,21 @@ step << Warlock
     .target Gorzeeki Wildeyes
     .isOnQuest 7631
 step
-    .goto Feralas,76.91,37.35
-    >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r at the Lariss Pavilion
-    .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
-    .target Azj'Tordin
-step
-    .goto Feralas,76.18,43.83
-    >>Talk to |cRXP_FRIENDLY_Talo Thornhoof|r at Camp Mojache
-    .accept 7489 >>Accept Lethtendris's Web
-    .target Talo Thornhoof
-step
-    .goto Feralas,74.40,44.00
-    >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r at Camp Mojache
-    .accept 7481 >>Accept Elven Legends
-    .target Sage Korolusk
+    >>|cRXP_WARN_You now have every quest for Dire Maul that starts outside. If one isn't ticked, go back and get it|r
+    .accept 7489,1 >>Lethtendris's Web
+    .accept 7441,1 >>Pusillin and the Elder Azj'Tordin
+    .accept 5526,1 >>Shards of the Felvine
+    .accept 7481,1 >>Elven Legends
+    .accept 7581,1 >>The Prison's Bindings << Warlock
+    .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
+    .accept 97182,1 >>An Offering of Vengeance << Paladin
+    *Next, outside the instance: An Offering of Vengeance << Paladin
+    +I have all the quests for Dire Maul
+step << Paladin
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Nathanos Blightcaller|r. In return, bring 20 |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (An Offering of Vengeance)
+    .complete 97182,1
+    .target Nathanos Blightcaller
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Before you enter Dire Maul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -183,7 +274,8 @@ step
     .accept 7481,1 >>Elven Legends
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
-    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Warrior/Paladin only)
+    .accept 97182,1 >>An Offering of Vengeance << Paladin
+    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Paladin/Warrior only), Blessed Arcanite Barding (Paladin only)
     +Ready to enter Dire Maul
 step
     #completewith inside4
@@ -241,6 +333,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Shen'dralar Ancient|r
     .accept 7461 >>Accept The Madness Within (level 56)
     .target Shen'dralar Ancient
+step << Paladin
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Talk to |cRXP_FRIENDLY_Ancient Equine Spirit|r
+    .turnin 97182 >>Turn in An Offering of Vengeance << Paladin
+    .accept 97183 >>Accept Blessed Arcanite Barding (level 60) << Paladin
+    .target Ancient Equine Spirit
 step
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
@@ -298,12 +397,12 @@ step << Paladin/Warrior
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
     .use 18513
-    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Warrior/Paladin
+    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Paladin/Warrior
 step << Paladin/Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
-    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
+    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Paladin/Warrior
     .target Lorekeeper Lydros
 step << Priest
     .goto Feralas,59.20,45.10
@@ -549,3 +648,8 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Daio the Decrepit|r
     .turnin 7581 >>Turn in The Prison's Bindings << Warlock
     .target Daio the Decrepit
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97183 >>Turn in Blessed Arcanite Barding << Paladin
+    .target Danitha Morr

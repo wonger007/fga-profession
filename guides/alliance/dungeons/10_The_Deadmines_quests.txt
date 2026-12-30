@@ -230,14 +230,15 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1654 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1654 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1653
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1654
 step
     >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
     .accept 214,1 >>Red Silk Bandanas
@@ -246,19 +247,21 @@ step
     .accept 167,1 >>Oh Brother...
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
-    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
-    *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
     .complete 1655,1
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.19,76.83
     >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
@@ -293,7 +296,7 @@ step
     .accept 167,1 >>Oh Brother...
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
-    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *You get these inside: The Unsent Letter
     +Ready to enter The Deadmines
 step << Dwarf Paladin/Human Paladin
@@ -372,18 +375,21 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,31.72,92.14
     >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     .complete 1442,1
     .mob Blackfathom Oracle
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
@@ -393,7 +399,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: get your group together|r
-    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     +Ready to enter Shadowfang Keep
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
@@ -412,18 +418,18 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1654 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1654
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806

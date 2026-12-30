@@ -272,7 +272,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin 7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
-    .accept 7642 >>Accept Collection of Goods (level 60) << Human Paladin/Dwarf Paladin
+    .accept 7642 >>Accept Collection of Goods (level 60) << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
     *Collection of Goods: you also need 150 gold
 step << Paladin
@@ -298,11 +298,11 @@ step
     .accept 5848,1 >>Of Love and Family
     .accept 83934,1 >>Show Me the Money!
     .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
-    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
     .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
-    *Next, outside the instance: Collection of Goods << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Collection of Goods << Dwarf Paladin/Human Paladin
     +I have all the quests for Stratholme
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
@@ -330,7 +330,7 @@ step
     .accept 5848,1 >>Of Love and Family
     .accept 83934,1 >>Show Me the Money!
     .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
-    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
     .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
@@ -626,7 +626,7 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
-    .turnin 7642 >>Turn in Collection of Goods << Human Paladin/Dwarf Paladin
+    .turnin 7642 >>Turn in Collection of Goods << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
 step
     .goto Stranglethorn Vale,28.52,75.86

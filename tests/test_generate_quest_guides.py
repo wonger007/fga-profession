@@ -689,6 +689,38 @@ class Dungeons(unittest.TestCase):
         finally:
             del ITEMS[51], ITEMS[52]
 
+    def test_a_part_of_a_quest_is_only_for_who_could_take_that_quest(self):
+        quests = {
+            10: quest("Weapon", 2, kill=[5], zoneOrSort=DEADMINES, requiredClasses=2, preQuestSingle=table(99)),
+            11: quest("Seeking the Gem", 1, kill=[3], specialFlags=1, parentQuest=10), 99: quest("Elsewhere", 1),
+        }
+        with unittest.mock.patch.object(gen, "PARTS", {11: DEADMINES}):
+            w = world(quests)
+            guide, order = gen.dungeon_guide(w, DEADMINES, {10, 11})
+            self.assertEqual(guide.audience[11], guide.audience[10])
+            steps = [s for s in gen.Writer(guide, order).write() if any(re.match(r"\.(accept|turnin|complete) -?11\b", line) for line in s)]
+        self.assertGreaterEqual(len(steps), 3)
+        for step in steps:
+            self.assertTrue(any(line in (".isOnQuest 10", ".isOnQuest 11") for line in step), step)
+
+    def test_another_dungeon_on_the_way_is_only_for_who_has_something_there(self):
+        for side in ("alliance", "horde"):
+            path, = (gen.GUIDES_DIR / side / "dungeons").glob("[0-9][0-9]_Shadowfang_Keep_quests.txt")
+            door = next(s for s in path.read_text(encoding="utf-8").split("\nstep") if "+Ready to enter Blackfathom Deeps" in s)
+            self.assertEqual(" << Warlock", door.split("\n")[0], side)  # paladins have a part near it, not in it
+
+    def test_what_is_done_outside_waits_for_the_pick_up_of_every_quest(self):
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        NPCS[60], NPCS[61] = npc("Wolf over there", 12, (44, 60)), npc("Bear", 12, (56, 50))
+        try:
+            with unittest.mock.patch.object(gen, "PARTS", {11: DEADMINES}), unittest.mock.patch.object(gen, "FILED_ELSEWHERE", {11: DEADMINES}):
+                out = dungeon({
+                    10: quest("Wolves", 1, kill=[60, 5], zoneOrSort=DEADMINES), 11: quest("Bears", 9, taker=1, kill=[61], parentQuest=10),
+                })
+        finally:
+            del NPCS[60], NPCS[61]
+        self.assertLess(max(out.index(".accept 10 "), out.index(".accept 11 ")), min(out.index(".complete 10,1"), out.index(".complete 11,1")), out)
+
     def test_prerequisites_stop_at_the_door(self):
         out = dungeon({
             10: quest("First Step", 1, kill=[3]), 11: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(10)),
@@ -1188,7 +1220,7 @@ class Givers(unittest.TestCase):
             ("Captured Mountaineer", "in Brill, in the cellar of the tavern"),
             ("Marshal Dughan", "in Goldshire"),
             ("Captain Garran Vimes", "in Theramore, upstairs in the keep"),
-            ("Kadrak", "at the top of the northern watch tower"),
+            ("Kadrak", "up in the northern watch tower"),
             ("Brewmeister Bilger", "in Southshore, in the cellar of the inn"),
             ("Raleigh the Devout", "in Southshore, upstairs in the inn"),
             ("Scout Riell", "in Sentinel Hill, at the top of the tower"),
@@ -1215,6 +1247,7 @@ class Givers(unittest.TestCase):
             ("alliance", "Razorfen_Downs", (93604,)), ("horde", "Shadowfang_Keep", (95036, 95042, 95140, 1740)),
             ("horde", "Blackfathom_Deeps", (95036, 95042)), ("horde", "Razorfen_Downs", (93604,)),
             ("horde", "Razorfen_Kraul", (6522,)), ("horde", "Scholomance", (97185,)),
+            ("horde", "Dire_Maul", (97182, 97183)),
         ):
             path, = (gen.GUIDES_DIR / side / "dungeons").glob(f"[0-9][0-9]_{name}_quests.txt")
             out = path.read_text(encoding="utf-8")

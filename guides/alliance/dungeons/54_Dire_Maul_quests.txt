@@ -241,7 +241,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .turnin 7648 >>Turn in Grimand's Finest Work << Dwarf Paladin/Human Paladin
-    .accept 7643 >>Accept Ancient Equine Spirit (level 60) << Human Paladin/Dwarf Paladin
+    .accept 7643 >>Accept Ancient Equine Spirit (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step
     .goto Feralas,30.38,46.17
@@ -262,8 +262,8 @@ step
     .accept 7482,1 >>Elven Legends
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
-    .accept 7643,1 >>Ancient Equine Spirit << Human Paladin/Dwarf Paladin
-    *Next, outside the instance: Ancient Equine Spirit << Human Paladin/Dwarf Paladin
+    .accept 7643,1 >>Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    *Next, outside the instance: Ancient Equine Spirit << Dwarf Paladin/Human Paladin
     +I have all the quests for Dire Maul
 step << Dwarf Paladin/Human Paladin
     .goto Hillsbrad Foothills,52.19,55.48
@@ -279,8 +279,8 @@ step
     .accept 7482,1 >>Elven Legends
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
-    .accept 7643,1 >>Ancient Equine Spirit << Human Paladin/Dwarf Paladin
-    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Warrior/Paladin only), Blessed Arcanite Barding (Human Paladin/Dwarf Paladin only)
+    .accept 7643,1 >>Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Paladin/Warrior only), Blessed Arcanite Barding (Dwarf Paladin/Human Paladin only)
     +Ready to enter Dire Maul
 step
     #completewith inside4
@@ -342,8 +342,8 @@ step << Dwarf Paladin/Human Paladin
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Ancient Equine Spirit|r
-    .turnin 7643 >>Turn in Ancient Equine Spirit << Human Paladin/Dwarf Paladin
-    .accept 7644 >>Accept Blessed Arcanite Barding (level 60) << Human Paladin/Dwarf Paladin
+    .turnin 7643 >>Turn in Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    .accept 7644 >>Accept Blessed Arcanite Barding (level 60) << Dwarf Paladin/Human Paladin
     .target Ancient Equine Spirit
 step
     .goto Feralas,59.20,45.10
@@ -402,12 +402,12 @@ step << Paladin/Warrior
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
     .use 18513
-    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Warrior/Paladin
+    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Paladin/Warrior
 step << Paladin/Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
-    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
+    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Paladin/Warrior
     .target Lorekeeper Lydros
 step << Priest
     .goto Feralas,59.20,45.10
@@ -656,5 +656,5 @@ step << Warlock
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 7644 >>Turn in Blessed Arcanite Barding << Human Paladin/Dwarf Paladin
+    .turnin 7644 >>Turn in Blessed Arcanite Barding << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker

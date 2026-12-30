@@ -327,7 +327,7 @@ INSIDE = {
     "Janice Felstone": ("Felstone Farm", "upstairs in the house"),
     "Jarkal Mossmeld": ("Kargath", "upstairs in the inn"),
     "Jern Hornhelm": ("Thelsamar", "downstairs in the house"),
-    "Kadrak": ("The Barrens", "at the top of the northern watch tower"),
+    "Kadrak": ("The Barrens", "up in the northern watch tower"),
     "Kebok": ("Booty Bay", "upstairs in the inn"),
     "Krazek": ("Booty Bay", "upstairs in the inn"),
     "Lady Jaina Proudmoore": ("Theramore", "at the top of the tower"),

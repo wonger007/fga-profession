@@ -52,7 +52,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin 8416 >>Turn in Inert Scourgestones << Dwarf Paladin/Human Paladin
-    .accept 8418 >>Accept Forging the Mightstone (level 50) << Human Paladin/Dwarf Paladin
+    .accept 8418 >>Accept Forging the Mightstone (level 50) << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
@@ -404,7 +404,7 @@ step
     .accept 8236,1 >>The Azure Key << Rogue
     .accept 8253,1 >>Destroy Morphaz << Mage
     .accept 8257,1 >>Blood of Morphaz << Priest
-    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8418,1 >>Forging the Mightstone << Dwarf Paladin/Human Paladin
     .accept 8422,1 >>Trolls of a Feather << Warlock
     .accept 8425,1 >>Voodoo Feathers << Warrior
     .accept 9053,1 >>A Better Ingredient << Druid
@@ -428,7 +428,7 @@ step
     .accept 8236,1 >>The Azure Key << Rogue
     .accept 8253,1 >>Destroy Morphaz << Mage
     .accept 8257,1 >>Blood of Morphaz << Priest
-    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8418,1 >>Forging the Mightstone << Dwarf Paladin/Human Paladin
     .accept 8422,1 >>Trolls of a Feather << Warlock
     .accept 8425,1 >>Voodoo Feathers << Warrior
     .accept 9053,1 >>A Better Ingredient << Druid
@@ -588,7 +588,7 @@ step << Rogue
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
-    .turnin 8418 >>Turn in Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .turnin 8418 >>Turn in Forging the Mightstone << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Warlock
     .goto Felwood,41.36,45.02

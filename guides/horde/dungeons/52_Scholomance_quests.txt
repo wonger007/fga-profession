@@ -12,19 +12,6 @@ step
     *Bring 15 gold for Mold Rhymes With...
     *Bring 2 Thorium Bar for Fire Plume Forged
     +Start collecting the quests
-step << Paladin
-    .goto Tirisfal Glades,22.09,44.66
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
-    .accept 97184 >>Accept The Divination Scryer (level 60) << Paladin
-    .target Danitha Morr
-    *Only if you have done Blessed Arcanite Barding (97183)
-    .isQuestTurnedIn 97183
-step << Paladin
-    .goto Tirisfal Glades,83.13,68.94
-    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (The Divination Scryer)
-    *The arrow points to your next stop
-    .complete 97184,1
-    .isOnQuest 97184
 step
     .goto Tirisfal Glades,83.13,68.94
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
@@ -128,16 +115,11 @@ step
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
-step << Shaman
-    .goto Orgrimmar,38.66,35.92
-    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
-    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
-    .target Sagorne Creststrider
-step << Shaman
-    .goto Tanaris,51.46,28.81
-    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
-    *The arrow points to your next stop
-    .complete 7667,1
+step << Paladin
+    .goto Thunder Bluff,25.37,14.65
+    >>Talk to |cRXP_FRIENDLY_Alodan the Hopeful|r
+    .accept 97174 >>Accept A Worthy Endeavor (level 60) << Paladin
+    .target Alodan the Hopeful
 step
     .goto Tanaris,51.46,28.81
     >>Talk to |cRXP_FRIENDLY_Krinkle Goodsteel|r in Gadgetzan
@@ -195,6 +177,42 @@ step
     .turnin 4735 >>Turn in Egg Collection
     .accept 5522 >>Accept Leonid Barthalomew (level 57)
     .target Tinkee Steamboil
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
+    .turnin 5522 >>Turn in Leonid Barthalomew
+    .accept 5531 >>Accept Betina Bigglezink (level 57)
+    .target Leonid Barthalomew the Revered
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
+    .turnin 5531 >>Turn in Betina Bigglezink
+    .accept 5529 >>Accept Plagued Hatchlings (level 55)
+    .accept 4771 >>Accept Dawn's Gambit (level 57)
+    .target Betina Bigglezink
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97174 >>Turn in A Worthy Endeavor << Paladin
+    .accept 97175 >>Accept Due Sacrifice (level 60) << Paladin
+    .accept 97178 >>Accept Ott of Tarren Mill (level 60) << Paladin
+    .target Danitha Morr
+step << Paladin
+    .goto Orgrimmar,35.72,86.90
+    >>Talk to |cRXP_FRIENDLY_Zayus|r
+    .turnin 97175 >>Turn in Due Sacrifice << Paladin
+    .accept 97177 >>Accept Acts of Mercy (level 60) << Paladin
+    .target Zayus
+step << Shaman
+    .goto Orgrimmar,38.66,35.92
+    >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
+    .accept 7667 >>Accept Material Assistance (level 58) << Shaman
+    .target Sagorne Creststrider
+step << Shaman
+    .goto Felwood,35.93,44.42
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (Material Assistance)
+    *The arrow points to your next stop
+    .complete 7667,1
 step << Warlock
     .goto Felwood,35.93,44.42
     >>Talk to |cRXP_FRIENDLY_Lord Banehollow|r
@@ -217,19 +235,12 @@ step << Warlock
     >>Get |cRXP_LOOT_Xorothian Stardust|r from |cRXP_FRIENDLY_Ur'dan|r. You may have to buy it or do something for it (Xorothian Stardust)
     .complete 7625,1
     .target Ur'dan
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin 5522 >>Turn in Leonid Barthalomew
-    .accept 5531 >>Accept Betina Bigglezink (level 57)
-    .target Leonid Barthalomew the Revered
-step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5531 >>Turn in Betina Bigglezink
-    .accept 5529 >>Accept Plagued Hatchlings (level 55)
-    .accept 4771 >>Accept Dawn's Gambit (level 57)
-    .target Betina Bigglezink
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97177 >>Turn in Acts of Mercy << Paladin
+    .accept 97176 >>Accept Exorcising Terrordale (level 60) << Paladin
+    .target Danitha Morr
 step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
@@ -247,14 +258,6 @@ step << Shaman
     .mob Fallen Hero
     .mob Skeletal Warlord
     .mob Flesh Golem
-step << Paladin
-    .goto Western Plaguelands,44.60,68.54
-    >>Kill |cRXP_ENEMY_Fallen Hero|r, |cRXP_ENEMY_Skeletal Warlord|r or |cRXP_ENEMY_Flesh Golem|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (The Divination Scryer)
-    .complete 97184,2
-    .mob Fallen Hero
-    .mob Skeletal Warlord
-    .mob Flesh Golem
-    .isOnQuest 97184
 step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
@@ -264,17 +267,82 @@ step
     .turnin 5511 >>Turn in The Key to Scholomance
     .target Apothecary Dithers
 step << Paladin
-    .goto Tirisfal Glades,22.09,44.66
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
-    .turnin 97184 >>Turn in The Divination Scryer << Paladin
-    .target Danitha Morr
-    .isOnQuest 97184
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 97178 >>Turn in Ott of Tarren Mill << Paladin
+    .accept 97179 >>Accept Collection of Goods (level 60) << Paladin
+    .target Ott
+    *Collection of Goods: you also need 150 gold
+step << Paladin
+    .goto Eastern Plaguelands,11.23,21.10
+    >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
+    .complete 97179,4
+    .complete 97179,3
+    .complete 97179,2
+step << Paladin
+    .goto Eastern Plaguelands,11.23,21.10
+    >>Kill 25 |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
+    .complete 97176,1
+    .use 18752
+    .mob Terrordale Spirit
+step << Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 97179,1 >>Collection of Goods << Paladin
+    +Ready to enter Stratholme
+step << Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
+    .complete -97179,1
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 97179 >>Turn in Collection of Goods << Paladin
+    .accept 97180 >>Accept Ott's Finest Work (level 60) << Paladin
+    .target Ott
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
-    .accept 97185 >>Accept Justice and Retribution (level 60) << Paladin
+    .turnin 97176 >>Turn in Exorcising Terrordale << Paladin
+    .turnin 97180 >>Turn in Ott's Finest Work << Paladin
+    .accept 97182 >>Accept An Offering of Vengeance (level 60) << Paladin
     .target Danitha Morr
-    .isQuestTurnedIn 97184
+step << Paladin
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Nathanos Blightcaller|r. In return, bring 20 |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (An Offering of Vengeance)
+    .complete 97182,1
+    .target Nathanos Blightcaller
+step << Warlock
+    .goto Burning Steppes,12.44,31.63
+    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
+    .turnin 7625 >>Turn in Xorothian Stardust << Warlock
+    .accept 7629 >>Accept Imp Delivery (level 60) << Warlock
+    .target Gorzeeki Wildeyes
+step << Paladin
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you enter Dire Maul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 97182,1 >>An Offering of Vengeance << Paladin
+    *You get these inside: Blessed Arcanite Barding (Paladin only)
+    +Ready to enter Dire Maul
+step << Paladin
+    #completewith inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_On the way in Dire Maul|r
+    >>Chase |cRXP_ENEMY_Pusillin|r through the east wing and kill him. Loot the |cRXP_LOOT_Crescent Key|r: it opens the west and north wings. One in the group is enough
+    .itemcount 18249,<1
+    .collect 18249,1
+step << Paladin
+    #label inside1
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Enter Dire Maul with a group|r
+    >>Talk to |cRXP_FRIENDLY_Ancient Equine Spirit|r
+    .turnin 97182 >>Turn in An Offering of Vengeance << Paladin
+    .accept 97183 >>Accept Blessed Arcanite Barding (level 60) << Paladin
+    .target Ancient Equine Spirit
 step << Shaman
     .goto Orgrimmar,38.66,35.92
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
@@ -286,12 +354,30 @@ step << Paladin/Priest/Rogue
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
     .target Loren Ravenlock
-step << Warlock
-    .goto Burning Steppes,12.44,31.63
-    >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
-    .turnin 7625 >>Turn in Xorothian Stardust << Warlock
-    .accept 7629 >>Accept Imp Delivery (level 60) << Warlock
-    .target Gorzeeki Wildeyes
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97183 >>Turn in Blessed Arcanite Barding << Paladin
+    .accept 97184 >>Accept The Divination Scryer (level 60) << Paladin
+    .target Danitha Morr
+step << Paladin
+    .goto Western Plaguelands,44.84,15.25
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (The Divination Scryer)
+    *The arrow points to your next stop
+    .complete 97184,1
+step << Paladin
+    .goto Western Plaguelands,44.84,15.25
+    >>Kill |cRXP_ENEMY_Scarlet Magus|r, |cRXP_ENEMY_Scarlet Cavalier|r or |cRXP_ENEMY_High Protector Lorik|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (The Divination Scryer)
+    .complete 97184,2
+    .mob Scarlet Magus
+    .mob Scarlet Cavalier
+    .mob High Protector Lorik
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97184 >>Turn in The Divination Scryer << Paladin
+    .accept 97185 >>Accept Justice and Retribution (level 60) << Paladin
+    .target Danitha Morr
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -311,18 +397,18 @@ step
     .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
     .accept 7668,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
+    .accept 97185,1 >>Justice and Retribution << Paladin
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
-    *Also Justice and Retribution (Paladin only), if you could take it
     +Ready to enter Scholomance
 step
-    #completewith inside2
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
     .complete -5529,1
     .mob Plagued Hatchling
 step << Warlock
-    #completewith inside2
+    #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
@@ -330,13 +416,13 @@ step << Warlock
     .use 18688
     .target J'eevee
 step << Paladin/Priest/Rogue
-    #completewith inside3
+    #completewith inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
 step << Paladin
-    #completewith inside4
+    #completewith inside5
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Spirit of Retribution|r. Check the quest log for where (Justice and Retribution)
@@ -345,20 +431,19 @@ step << Paladin
     .complete -97185,2
     .mob Risen Construct
     .mob Petrified Treant
-    .isOnQuest 97185
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
     .complete -5341,3
 step
-    #label inside4
+    #label inside5
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
     .complete -5341,4
 step
-    #completewith inside1
+    #completewith inside2
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_On the way in Scholomance|r
     >>Kill |cRXP_ENEMY_Rattlegore|r. Loot the |cRXP_LOOT_Viewing Room Key|r: it opens the room for |cRXP_LOOT_Dawn's Gambit|r. One in the group is enough
@@ -380,16 +465,14 @@ step << Paladin
     .complete -97185,2
     .mob Risen Construct
     .mob Petrified Treant
-    .isOnQuest 97185
 step << Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
     .turnin 97185 >>Turn in Justice and Retribution << Paladin
     .target Darkreaver's Fallen Charger
-    .isOnQuest 97185
 step
-    #label inside1
+    #label inside2
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Place Dawn's Gambit (Dawn's Gambit)
@@ -429,13 +512,13 @@ step
     .complete -5382,2
     .complete -5382,3
 step
-    #label inside2
+    #label inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     .complete -5341,2
 step << Paladin/Priest/Rogue
-    #label inside3
+    #label inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov

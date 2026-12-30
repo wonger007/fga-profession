@@ -93,8 +93,9 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1654
 step
     .goto Darkshore,38.33,43.04
     >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r in Auberdine
@@ -109,8 +110,7 @@ step
     .accept 1199,1 >>Twilight Falls
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
     *Next, outside the instance: Researching the Corruption
-    *Next, outside the instance: The Test of Righteousness << Dwarf Paladin/Human Paladin
-    *Next, outside the instance: Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Seeking the Kor Gem, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for Blackfathom Deeps
 step
     .goto Ashenvale,13.55,12.06
@@ -125,11 +125,13 @@ step << Dwarf Paladin/Human Paladin
     *Seeking the Kor Gem: outside the instance, before you go in. There is more of it inside
     .complete 1442,1
     .mob Blackfathom Tide Priestess
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Ashenvale,14.50,14.20
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
@@ -251,17 +253,20 @@ step << Warlock
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
     .complete 1655,1
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,50.83,5.62
     >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
@@ -282,13 +287,13 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1654
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806
 step << Warlock

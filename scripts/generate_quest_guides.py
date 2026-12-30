@@ -178,7 +178,13 @@ GIVEN_BY = {
     95790: {"startedBy": (2, -95790, "Partially Digested Journal", 16667)},
     79946: {"finishedBy": (1, 217996, "Aeonas", 796)},
     97185: {"finishedBy": (1, 14568, "Darkreaver's Fallen Charger", 2057)},
+    97182: {"finishedBy": (1, 14566, "Ancient Equine Spirit", 2557)},
+    97183: {"startedBy": (1, 14566, "Ancient Equine Spirit", 2557)},
 }
+# A prerequisite the data lacks, from the same list: quest -> the quest before it.
+COMES_AFTER = {97183: 97182}
+# An item that a quest on the side hands out, which the data doesn't say: that quest -> the item, the quest that needs it.
+HANDS_OUT = {97186: (18775, 97182)}
 # Who starts the quest shows up once these have been done.
 SHOWS_UP_AFTER = {7066: (7064, 7065)}
 INSIDE_FIRST = {
@@ -756,7 +762,7 @@ class World:
             for p in ids(item.get("questRewards")) if item.get("name") == name else ():
                 if self.quests.get(p, {}).get("parentQuest") == q:
                     goals = self.goals(p)
-                    if goals and all(g["verb"] == "bring" for g in goals):
+                    if goals and all(g["verb"] in ("bring", "buy") for g in goals):
                         return [(g["item"], self.amount(p, g)) for g in goals]
         return []
 
@@ -1269,9 +1275,12 @@ class Guide:
             for alternatives in w.prereqs(q):
                 if not any(p in quests for p in alternatives):
                     self.outside.setdefault(q, []).append(alternatives)
-        while True:  # a quest that follows one with outside prerequisites depends on them as well
+        while True:  # a quest that follows one with outside prerequisites, or is a part of it, depends on them as well
             grown = False
             for q in sorted(quests):
+                if q in w.parts and w.quests[q].get("parentQuest") in self.outside and q not in self.outside:
+                    self.outside[q] = []
+                    grown = True
                 for alternatives in w.prereqs(q):
                     inside = [p for p in alternatives if p in quests]
                     if inside and all(p in self.outside for p in inside) and q not in self.outside:
@@ -1761,6 +1770,8 @@ class Guide:
         after_inside |= {j for j in range(len(self.nodes)) if any(_reaches(self.after, i, j) for i in after_inside)}
         own = {i for i, n in enumerate(self.nodes) if n.kind == "D" and n.quest in mine and i not in after_inside and i not in inside and not n.dungeon}
         chains = {i for i in self.before_door - own if self.nodes[i].kind == "A" or self.nodes[i].quest not in mine}
+        chains |= {j for j in range(len(self.nodes)) if j not in own and j not in after_inside and j not in inside
+                   and any(_reaches(self.after, j, i) for i in own)}  # the pick-ups of what is done outside
         chains |= {i for i in own if any(_reaches(self.after, i, j) for j in chains)}
         camps = [self.nodes[j].place for j in chains if self.nodes[j].kind == "D" and self.nodes[j].place]
         caves = any(j in self.before_portal for j in chains)  # one trip into the caves is enough
@@ -1976,7 +1987,8 @@ class Writer:
             whole = next((a for a in self.w.prereqs(q) if set(alternatives) <= set(a)), alternatives)
             out.append(".isQuestTurnedIn " + ",".join(str(p) for p in whole))
         out += [".isQuestTurnedIn " + ",".join(str(p) for p in alternatives) for alternatives in self.after_unsure(q)]
-        if self.w.quests[q].get("parentQuest") in self.unsure:
+        parent = self.w.quests[q].get("parentQuest")
+        if parent in self.unsure or (q in self.w.parts and parent in self.g.outside):
             out.append(f".isOnQuest {self.w.quests[q]['parentQuest']}")
         return list(dict.fromkeys(out))
 
@@ -2167,7 +2179,7 @@ class Writer:
         again = any(self.area_of(n) == area for n in self.nodes[:i])
         taken = {n.quest for n in self.nodes[:i] if n.kind == "A"} - {n.quest for n in self.nodes[:i] if n.kind in "TO"}
         here = {n.quest for n in self.nodes[i:end] if n.quest}
-        needed = {q for q in taken if q in here or (not again and self.w.dungeon_of.get(q) == area)}
+        needed = {q for q in taken if q in here or (not again and self.w.dungeon_of.get(q) == area == self.g.dungeon)}
         order = lambda q: (bool(self.tags(q)), self.w.level(q), q)  # noqa: E731
         sure = sorted((q for q in needed if q not in self.g.outside), key=order)
         maybe = sorted(needed - set(sure), key=order)  # only for who did something in another guide
@@ -3021,6 +3033,15 @@ def dungeon_quests(w: World, dungeon: int) -> set[int]:
     return with_prerequisites(w, own - detours) | {q for q in IF_OPEN.get(dungeon, ()) if q in w.usable}
 
 
+def narrower(own: tuple[str, ...], theirs: list[str]) -> tuple[str, ...]:
+    """Who is in both groups of tags; no tags of its own means everybody."""
+    if not own:
+        return tuple(theirs)
+    return tuple(sorted({
+        max(a, b, key=len) for a in own for b in theirs if set(a.split()) <= set(b.split()) or set(b.split()) <= set(a.split())
+    }))
+
+
 def audiences(w: World, quests: set[int], dungeon: int) -> dict[int, tuple[str, ...]]:
     """Who needs each quest: a step towards a quest that only some can take is for them alone."""
     leads_to = collections.defaultdict(set)
@@ -3039,16 +3060,21 @@ def audiences(w: World, quests: set[int], dungeon: int) -> dict[int, tuple[str, 
         if w.dungeon_of.get(q) == dungeon or not after or not all(after):
             out[q] = own
         else:
-            theirs = sorted({t for tags in after for t in tags})
-            if own:
-                both = {max(a, b, key=len) for a in own for b in theirs if set(a.split()) <= set(b.split()) or set(b.split()) <= set(a.split())}
-                theirs = sorted(both)
-            out[q] = tuple(theirs) or own
+            out[q] = narrower(own, sorted({t for tags in after for t in tags})) or own
         return out[q]
 
     for q in sorted(quests):
         find(q, frozenset())
-    return out
+    while True:  # nor can anybody take what follows, or is a part of, a quest they can't take
+        grown = False
+        for q in sorted(quests):
+            for before in [*w.prereqs(q), [w.quests[q].get("parentQuest")]]:
+                if all(out.get(p) for p in before):
+                    theirs = narrower(out[q], sorted({t for p in before for t in out[p]}))
+                    if theirs and theirs != out[q]:
+                        out[q], grown = theirs, True
+        if not grown:
+            return out
 
 
 def dungeon_guide(w: World, dungeon: int, quests: set[int], to_the_door: bool = False) -> tuple[Guide, list[int]]:
@@ -3259,7 +3285,14 @@ def load(path: pathlib.Path, cache: pathlib.Path | None) -> dict:
 
 
 def add_givers(side: dict) -> None:
-    """Fill in who gives and takes the quests of GIVEN_BY, and that they are inside."""
+    """Fill in who gives and takes the quests of GIVEN_BY, that they are inside, and what COMES_AFTER what."""
+    for q, before in COMES_AFTER.items():
+        if q in side["quest"]:
+            side["quest"][q]["preQuestSingle"] = {1: before}
+    for q, (item, needed_for) in HANDS_OUT.items():
+        if q in side["quest"] and item in side["item"]:
+            side["quest"][q]["parentQuest"] = needed_for
+            side["item"][item]["questRewards"] = dict(enumerate([*ids(side["item"][item].get("questRewards")), q], 1))
     for q, ends in GIVEN_BY.items():
         for field, (kind, eid, name, dungeon) in ends.items():
             if q in side["quest"]:

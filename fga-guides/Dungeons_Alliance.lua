@@ -392,7 +392,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1654 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1654 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1653
 step << Dwarf Paladin/Human Paladin
@@ -400,8 +400,9 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Loch Modan|r
     >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1654
 step
     >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
     .accept 214,1 >>Red Silk Bandanas
@@ -410,19 +411,21 @@ step
     .accept 167,1 >>Oh Brother...
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
-    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
-    *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
     .complete 1655,1
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.19,76.83
     >>Next stop: |cRXP_PICK_Westfall|r
@@ -461,7 +464,7 @@ step
     .accept 167,1 >>Oh Brother...
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
-    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *You get these inside: The Unsent Letter
     +Ready to enter The Deadmines
 step << Dwarf Paladin/Human Paladin
@@ -553,19 +556,22 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Darkshore|r
     >>Nearest flight point: |cRXP_PICK_Auberdine, Darkshore|r
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,31.72,92.14
     >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     .complete 1442,1
     .mob Blackfathom Oracle
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     #label travel2
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     #completewith travel3
     .goto Darkshore,32.43,43.75,-1
@@ -585,7 +591,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: get your group together|r
-    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     +Ready to enter Shadowfang Keep
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
@@ -606,20 +612,20 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1654 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1654
 step << Dwarf Paladin/Human Paladin
     #label travel3
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806
 ]])
@@ -1116,15 +1122,17 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Darkshore|r
     >>Nearest flight point: |cRXP_PICK_Auberdine, Darkshore|r
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     #label travel9
     .goto Darkshore,31.72,92.14
     >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     .complete 1442,1
     .mob Blackfathom Oracle
-step << Dwarf Paladin/Human Paladin/Warlock
+    .isOnQuest 1442
+step << Warlock
     #completewith travel10
     .goto Wetlands,4.24,57.21,-1
     .goto Stormwind City,22.61,56.08,-1
@@ -1132,32 +1140,22 @@ step << Dwarf Paladin/Human Paladin/Warlock
     >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
-step << Dwarf Paladin/Human Paladin/Warlock
-    #label travel10
+step << Warlock
     .goto Ashenvale,14.50,14.20
     >>Next stop: |cRXP_PICK_Ashenvale|r
     >>Nearest flight point: |cRXP_PICK_Astranaar, Ashenvale|r
     >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
-    .accept 1442,1 >>Seeking the Kor Gem << Human Paladin/Dwarf Paladin
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
     +Ready to enter Blackfathom Deeps
 step << Warlock
-    #completewith travel11
-    .goto Wetlands,4.24,57.21,-1
-    .goto Stormwind City,22.61,56.08,-1
-    .goto Stranglethorn Vale,25.90,73.10,-1
-    >>|cRXP_WARN_The next steps are in Kalimdor: take a boat from Menethil Harbor (Wetlands), Stormwind City or Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
-    +I'm in Kalimdor
-step << Warlock
-    #label travel11
+    #label travel10
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
 step << Dwarf Paladin/Human Paladin
-    #completewith travel12
+    #completewith travel11
     .goto Wetlands,4.24,57.21,-1
     .goto Stormwind City,22.61,56.08,-1
     .goto Stranglethorn Vale,25.90,73.10,-1
@@ -1169,10 +1167,11 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Darkshore|r
     >>Nearest flight point: |cRXP_PICK_Auberdine, Darkshore|r
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
-    #label travel12
+    #label travel11
     .goto The Barrens,49.31,57.21
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
@@ -1181,7 +1180,7 @@ step << Dwarf Paladin/Human Paladin
     .complete 1654,4
     .isOnQuest 1654
 step << Warlock
-    #completewith travel13
+    #completewith travel12
     .goto Wetlands,4.24,57.21,-1
     .goto Stormwind City,22.61,56.08,-1
     .goto Stranglethorn Vale,25.90,73.10,-1
@@ -1189,7 +1188,7 @@ step << Warlock
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step << Warlock
-    #label travel13
+    #label travel12
     .goto The Barrens,49.31,57.21
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_Ratchet, The Barrens|r
@@ -1197,7 +1196,7 @@ step << Warlock
     .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
     .target Doan Karhan
 step << Dwarf Paladin/Human Paladin
-    #completewith travel14
+    #completewith travel13
     .goto Darkshore,32.43,43.75,-1
     .goto Dustwallow Marsh,71.60,56.30,-1
     .goto The Barrens,63.70,38.60,-1
@@ -1224,17 +1223,20 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Loch Modan|r
     >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
     .complete 1655,1
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Next stop: |cRXP_PICK_Dun Morogh|r
@@ -1252,14 +1254,14 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1654
 step << Dwarf Paladin/Human Paladin
-    #label travel14
+    #label travel13
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806
 ]])
@@ -1403,8 +1405,9 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Darkshore|r
     >>Nearest flight point: |cRXP_PICK_Auberdine, Darkshore|r
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1654
 step
     .goto Darkshore,38.33,43.04
     >>Next stop: |cRXP_PICK_Darkshore|r
@@ -1423,8 +1426,7 @@ step
     .accept 1199,1 >>Twilight Falls
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
     *Next, outside the instance: Researching the Corruption
-    *Next, outside the instance: The Test of Righteousness << Dwarf Paladin/Human Paladin
-    *Next, outside the instance: Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Seeking the Kor Gem, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for Blackfathom Deeps
 step
     .goto Ashenvale,13.55,12.06
@@ -1439,13 +1441,15 @@ step << Dwarf Paladin/Human Paladin
     *Seeking the Kor Gem: outside the instance, before you go in. There is more of it inside
     .complete 1442,1
     .mob Blackfathom Tide Priestess
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Next stop: |cRXP_PICK_Darkshore|r
     >>Nearest flight point: |cRXP_PICK_Auberdine, Darkshore|r
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
+    .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Ashenvale,14.50,14.20
     >>Next stop: |cRXP_PICK_Ashenvale|r
@@ -1590,17 +1594,20 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Loch Modan|r
     >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
     .complete 1655,1
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
+    .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,50.83,5.62
     >>Next stop: |cRXP_PICK_Ironforge|r
@@ -1636,14 +1643,14 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isQuestTurnedIn 1654
 step << Dwarf Paladin/Human Paladin
     #label travel5
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806
 step << Warlock
@@ -5298,7 +5305,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin 8416 >>Turn in Inert Scourgestones << Dwarf Paladin/Human Paladin
-    .accept 8418 >>Accept Forging the Mightstone (level 50) << Human Paladin/Dwarf Paladin
+    .accept 8418 >>Accept Forging the Mightstone (level 50) << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
@@ -5891,7 +5898,7 @@ step
     .accept 8236,1 >>The Azure Key << Rogue
     .accept 8253,1 >>Destroy Morphaz << Mage
     .accept 8257,1 >>Blood of Morphaz << Priest
-    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8418,1 >>Forging the Mightstone << Dwarf Paladin/Human Paladin
     .accept 8422,1 >>Trolls of a Feather << Warlock
     .accept 8425,1 >>Voodoo Feathers << Warrior
     .accept 9053,1 >>A Better Ingredient << Druid
@@ -5915,7 +5922,7 @@ step
     .accept 8236,1 >>The Azure Key << Rogue
     .accept 8253,1 >>Destroy Morphaz << Mage
     .accept 8257,1 >>Blood of Morphaz << Priest
-    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8418,1 >>Forging the Mightstone << Dwarf Paladin/Human Paladin
     .accept 8422,1 >>Trolls of a Feather << Warlock
     .accept 8425,1 >>Voodoo Feathers << Warrior
     .accept 9053,1 >>A Better Ingredient << Druid
@@ -6102,7 +6109,7 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
-    .turnin 8418 >>Turn in Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .turnin 8418 >>Turn in Forging the Mightstone << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step
     #completewith travel25
@@ -8934,7 +8941,7 @@ step << Dwarf Paladin/Human Paladin
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .turnin 7646 >>Turn in The Divination Scryer << Dwarf Paladin/Human Paladin
-    .accept 7647 >>Accept Judgment and Redemption (level 60) << Human Paladin/Dwarf Paladin
+    .accept 7647 >>Accept Judgment and Redemption (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Shaman
     .goto Ironforge,47.10,13.79
@@ -8952,9 +8959,9 @@ step
     .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
     .accept 97169,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
-    .accept 7647,1 >>Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .accept 7647,1 >>Judgment and Redemption << Dwarf Paladin/Human Paladin
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
-    *Next, outside the instance: Judgment and Redemption << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Judgment and Redemption << Dwarf Paladin/Human Paladin
     +I have all the quests for Scholomance
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
@@ -8982,7 +8989,7 @@ step
     .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
     .accept 97169,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
-    .accept 7647,1 >>Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .accept 7647,1 >>Judgment and Redemption << Dwarf Paladin/Human Paladin
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
     +Ready to enter Scholomance
 step
@@ -9039,7 +9046,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
-    .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .turnin 7647 >>Turn in Judgment and Redemption << Dwarf Paladin/Human Paladin
     .target Darkreaver's Fallen Charger
 step
     #label inside2
@@ -9623,7 +9630,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin 7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
-    .accept 7642 >>Accept Collection of Goods (level 60) << Human Paladin/Dwarf Paladin
+    .accept 7642 >>Accept Collection of Goods (level 60) << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
     *Collection of Goods: you also need 150 gold
 step << Paladin
@@ -9653,11 +9660,11 @@ step
     .accept 5848,1 >>Of Love and Family
     .accept 83934,1 >>Show Me the Money!
     .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
-    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
     .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
-    *Next, outside the instance: Collection of Goods << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Collection of Goods << Dwarf Paladin/Human Paladin
     +I have all the quests for Stratholme
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
@@ -9685,7 +9692,7 @@ step
     .accept 5848,1 >>Of Love and Family
     .accept 83934,1 >>Show Me the Money!
     .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
-    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
     .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
@@ -9983,7 +9990,7 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
-    .turnin 7642 >>Turn in Collection of Goods << Human Paladin/Dwarf Paladin
+    .turnin 7642 >>Turn in Collection of Goods << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
 step
     #label travel3
@@ -10459,7 +10466,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .turnin 7648 >>Turn in Grimand's Finest Work << Dwarf Paladin/Human Paladin
-    .accept 7643 >>Accept Ancient Equine Spirit (level 60) << Human Paladin/Dwarf Paladin
+    .accept 7643 >>Accept Ancient Equine Spirit (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step
     #completewith travel18
@@ -10491,8 +10498,8 @@ step
     .accept 7482,1 >>Elven Legends
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
-    .accept 7643,1 >>Ancient Equine Spirit << Human Paladin/Dwarf Paladin
-    *Next, outside the instance: Ancient Equine Spirit << Human Paladin/Dwarf Paladin
+    .accept 7643,1 >>Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    *Next, outside the instance: Ancient Equine Spirit << Dwarf Paladin/Human Paladin
     +I have all the quests for Dire Maul
 step << Dwarf Paladin/Human Paladin
     #completewith travel19
@@ -10529,8 +10536,8 @@ step
     .accept 7482,1 >>Elven Legends
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
-    .accept 7643,1 >>Ancient Equine Spirit << Human Paladin/Dwarf Paladin
-    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Warrior/Paladin only), Blessed Arcanite Barding (Human Paladin/Dwarf Paladin only)
+    .accept 7643,1 >>Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Paladin/Warrior only), Blessed Arcanite Barding (Dwarf Paladin/Human Paladin only)
     +Ready to enter Dire Maul
 step
     #completewith inside4
@@ -10592,8 +10599,8 @@ step << Dwarf Paladin/Human Paladin
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Ancient Equine Spirit|r
-    .turnin 7643 >>Turn in Ancient Equine Spirit << Human Paladin/Dwarf Paladin
-    .accept 7644 >>Accept Blessed Arcanite Barding (level 60) << Human Paladin/Dwarf Paladin
+    .turnin 7643 >>Turn in Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    .accept 7644 >>Accept Blessed Arcanite Barding (level 60) << Dwarf Paladin/Human Paladin
     .target Ancient Equine Spirit
 step
     .goto Feralas,59.20,45.10
@@ -10652,12 +10659,12 @@ step << Paladin/Warrior
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Use |cRXP_LOOT_A Dull and Flat Elven Blade|r from the quest before to start the next one
     .use 18513
-    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Warrior/Paladin
+    .accept 7508 >>Accept The Forging of Quel'Serrar (level 60) << Paladin/Warrior
 step << Paladin/Warrior
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Still inside Dire Maul|r
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Lydros|r
-    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Warrior/Paladin
+    .turnin 7508 >>Turn in The Forging of Quel'Serrar << Paladin/Warrior
     .target Lorekeeper Lydros
 step << Priest
     .goto Feralas,59.20,45.10
@@ -10931,7 +10938,7 @@ step << Dwarf Paladin/Human Paladin
     >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 7644 >>Turn in Blessed Arcanite Barding << Human Paladin/Dwarf Paladin
+    .turnin 7644 >>Turn in Blessed Arcanite Barding << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 ]])
 

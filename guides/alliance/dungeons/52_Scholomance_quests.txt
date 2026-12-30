@@ -384,7 +384,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .turnin 7646 >>Turn in The Divination Scryer << Dwarf Paladin/Human Paladin
-    .accept 7647 >>Accept Judgment and Redemption (level 60) << Human Paladin/Dwarf Paladin
+    .accept 7647 >>Accept Judgment and Redemption (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
 step << Shaman
     .goto Ironforge,47.10,13.79
@@ -400,9 +400,9 @@ step
     .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
     .accept 97169,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
-    .accept 7647,1 >>Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .accept 7647,1 >>Judgment and Redemption << Dwarf Paladin/Human Paladin
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
-    *Next, outside the instance: Judgment and Redemption << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Judgment and Redemption << Dwarf Paladin/Human Paladin
     +I have all the quests for Scholomance
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
@@ -424,7 +424,7 @@ step
     .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
     .accept 97169,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
-    .accept 7647,1 >>Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .accept 7647,1 >>Judgment and Redemption << Dwarf Paladin/Human Paladin
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
     +Ready to enter Scholomance
 step
@@ -481,7 +481,7 @@ step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
-    .turnin 7647 >>Turn in Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .turnin 7647 >>Turn in Judgment and Redemption << Dwarf Paladin/Human Paladin
     .target Darkreaver's Fallen Charger
 step
     #label inside2

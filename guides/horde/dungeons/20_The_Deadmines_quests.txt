@@ -2,7 +2,7 @@
 #version 1
 #group FGA Dungeon Quests
 #subgroup Level 11-20
-<< Horde Paladin/Horde Undead Paladin
+<< Horde Undead Paladin
 #name 20 The Deadmines quests (H)
 #displayname The Deadmines (from level 20)
 
@@ -99,20 +99,20 @@ step << Undead Paladin
     >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (A Moon-Kissed Blade)
     .complete -95036,2
     .mob Goblin Woodcarver
-step << Paladin
+step << Undead Paladin
     .goto Ashenvale,11.84,34.47
     >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .accept 95042 >>Accept Seeking the Kor Gem << Paladin
+    .accept 95042 >>Accept Seeking the Kor Gem << Undead Paladin
     .target Ulric Frostveil
-step << Paladin
+step << Undead Paladin
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     .complete 95042,1
     .mob Blackfathom Tide Priestess
-step << Paladin
+step << Undead Paladin
     .goto Ashenvale,11.84,34.47
     >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .turnin 95042 >>Turn in Seeking the Kor Gem << Paladin
+    .turnin 95042 >>Turn in Seeking the Kor Gem << Undead Paladin
     .target Ulric Frostveil
 step << Undead Paladin
     .goto Silverpine Forest,44.80,67.80
@@ -136,47 +136,47 @@ step << Undead Paladin
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
     .complete -95036,3
-step << Paladin/Undead Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
-    .accept 95111 >>Accept An Underrated Talent << Paladin
+    .accept 95111 >>Accept An Underrated Talent << Undead Paladin
     .target Trevan Rol
-step << Paladin
+step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95111 >>Turn in An Underrated Talent << Paladin
-    .accept 95125 >>Accept Ott's Masterwork << Paladin
+    .turnin 95111 >>Turn in An Underrated Talent << Undead Paladin
+    .accept 95125 >>Accept Ott's Masterwork << Undead Paladin
     .target Ott
-step << Paladin
+step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r again (Ott's Masterwork)
     .complete 95125,1
     .target Ott
-step << Paladin
+step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95125 >>Turn in Ott's Masterwork << Paladin
-    .accept 95126 >>Accept The Moonsilver Blade << Paladin
+    .turnin 95125 >>Turn in Ott's Masterwork << Undead Paladin
+    .accept 95126 >>Accept The Moonsilver Blade << Undead Paladin
     .target Ott
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 95126 >>Turn in The Moonsilver Blade << Paladin
+    .turnin 95126 >>Turn in The Moonsilver Blade << Undead Paladin
     .target Trevan Rol
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .accept 95140 >>Accept Old Fire-Eye << Paladin
+    .accept 95140 >>Accept Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,49.20,86.53
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
     .complete 95140,1
     .complete 95140,2
     .mob Old Fire-Eye
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 95140 >>Turn in Old Fire-Eye << Paladin
+    .turnin 95140 >>Turn in Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger

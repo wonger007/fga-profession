@@ -8000,13 +8000,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .turnin 6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
     .target Kadrak
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .accept 6543 >>Accept The Warsong Reports (level 17)
     .target Kadrak
     .maxlevel 25
@@ -8054,7 +8054,7 @@ step
     .goto The Barrens,48.12,5.42
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .turnin -6543,1 >>Turn in The Warsong Reports
     .target Kadrak
 step
@@ -9950,7 +9950,7 @@ step
 step
     #label travel1
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .turnin -3513 >>Turn in The Runed Scroll
     .target Kadrak
 ]])
@@ -11156,7 +11156,7 @@ step
     .isOnQuest 1153
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .accept 3514 >>Accept Horde Presence
     .target Kadrak
     *Only if you have done The Runed Scroll (3513, in the 21-25 guide)
@@ -11176,7 +11176,7 @@ step
     .goto The Barrens,48.12,5.42
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .turnin -3514,1 >>Turn in Horde Presence
     .target Kadrak
     .isOnQuest 3514

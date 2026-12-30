@@ -7,7 +7,7 @@
 #displayname Blackfathom Deeps (from level 17)
 
 step
-    .goto Ashenvale,13.55,12.06
+    .goto Ashenvale,11.56,34.29
     >>|cRXP_WARN_The quests for Blackfathom Deeps, and those before them, open between level 17 and 22. This guide picks them all up before you go in, so at level 22 one trip does the most|r
     +Start collecting the quests
 step << Undead Paladin
@@ -87,6 +87,17 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
+step << Undead Paladin
+    .goto Ashenvale,11.84,34.47
+    >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
+    .accept 95042 >>Accept Seeking the Kor Gem (level 20) << Undead Paladin
+    .target Ulric Frostveil
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
+    .accept 6563 >>Accept The Essence of Aku'Mai
+    .accept 6921 >>Accept Amongst the Ruins (level 21)
+    .target Je'neu Sancrea
 step
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help) until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
@@ -94,59 +105,46 @@ step
     .collect 16790,1,6564
     .use 16790
     .accept 6564 >>Accept Allegiance to the Old Gods
-step << Paladin
-    .goto Ashenvale,11.84,34.47
-    >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .accept 95042 >>Accept Seeking the Kor Gem (level 20) << Paladin
-    .target Ulric Frostveil
-step
-    .goto Ashenvale,11.56,34.29
-    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
-    .turnin 6564 >>Turn in Allegiance to the Old Gods
-    .accept 6563 >>Accept The Essence of Aku'Mai
-    .accept 6921 >>Accept Amongst the Ruins (level 21)
-    .accept 6565 >>Accept Allegiance to the Old Gods
-    .target Je'neu Sancrea
-step
-    >>|cRXP_WARN_You now have every quest for Blackfathom Deeps that starts outside. If one isn't ticked, go back and get it|r
-    .accept 6563,1 >>The Essence of Aku'Mai
-    .accept 6565,1 >>Allegiance to the Old Gods
-    .accept 6921,1 >>Amongst the Ruins
-    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
-    *Next, outside the instance: The Essence of Aku'Mai
-    *Next, outside the instance: Seeking the Kor Gem << Paladin
-    *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
-    +I have all the quests for Blackfathom Deeps
 step << Undead Paladin
-    .goto Ashenvale,13.45,12.56
-    >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
-    *The arrow points to your next stop
-    .complete 95036,1
-step
-    .goto Ashenvale,13.45,12.56
-    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot 20 |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
-    *The Essence of Aku'Mai: outside the instance, before you go in
-    .complete 6563,1
-step << Paladin
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     *Seeking the Kor Gem: outside the instance, before you go in. There is more of it inside
     .complete 95042,1
     .mob Blackfathom Tide Priestess
-step << Paladin
+step
+    .goto Ashenvale,13.45,12.56
+    >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot 20 |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
+    *The Essence of Aku'Mai: outside the instance, before you go in
+    .complete 6563,1
+step << Undead Paladin
     .goto Ashenvale,11.84,34.47
     >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .turnin 95042 >>Turn in Seeking the Kor Gem << Paladin
+    .turnin 95042 >>Turn in Seeking the Kor Gem << Undead Paladin
     .target Ulric Frostveil
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
+    .turnin 6563 >>Turn in The Essence of Aku'Mai
+    .turnin 6564 >>Turn in Allegiance to the Old Gods
+    .accept 6565 >>Accept Allegiance to the Old Gods
+    .target Je'neu Sancrea
+step
+    >>|cRXP_WARN_You now have every quest for Blackfathom Deeps that starts outside. If one isn't ticked, go back and get it|r
+    .accept 6565,1 >>Allegiance to the Old Gods
+    .accept 6921,1 >>Amongst the Ruins
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
+    +I have all the quests for Blackfathom Deeps
 step << Undead Paladin
     .goto Ashenvale,14.50,14.20
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (A Moon-Kissed Blade)
+    >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
     *The arrow points to your next stop
     .complete 95036,4
+    .complete 95036,1
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
-    .accept 6563,1 >>The Essence of Aku'Mai
     .accept 6565,1 >>Allegiance to the Old Gods
     .accept 6921,1 >>Amongst the Ruins
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
@@ -201,7 +199,6 @@ step << Warlock
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
-    .turnin 6563 >>Turn in The Essence of Aku'Mai
     .turnin 6565 >>Turn in Allegiance to the Old Gods
     .turnin 6921 >>Turn in Amongst the Ruins
     .turnin 6922 >>Turn in Baron Aquanis
@@ -246,49 +243,49 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,2
     .mob Shadowfang Darksoul
-step << Paladin/Undead Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
-    .accept 95111 >>Accept An Underrated Talent (level 20) << Paladin
+    .accept 95111 >>Accept An Underrated Talent (level 20) << Undead Paladin
     .target Trevan Rol
-step << Paladin
+step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95111 >>Turn in An Underrated Talent << Paladin
-    .accept 95125 >>Accept Ott's Masterwork (level 20) << Paladin
+    .turnin 95111 >>Turn in An Underrated Talent << Undead Paladin
+    .accept 95125 >>Accept Ott's Masterwork (level 20) << Undead Paladin
     .target Ott
-step << Paladin
+step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r again (Ott's Masterwork)
     .complete 95125,1
     .target Ott
-step << Paladin
+step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95125 >>Turn in Ott's Masterwork << Paladin
-    .accept 95126 >>Accept The Moonsilver Blade (level 20) << Paladin
+    .turnin 95125 >>Turn in Ott's Masterwork << Undead Paladin
+    .accept 95126 >>Accept The Moonsilver Blade (level 20) << Undead Paladin
     .target Ott
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 95126 >>Turn in The Moonsilver Blade << Paladin
+    .turnin 95126 >>Turn in The Moonsilver Blade << Undead Paladin
     .target Trevan Rol
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .accept 95140 >>Accept Old Fire-Eye (level 20) << Paladin
+    .accept 95140 >>Accept Old Fire-Eye (level 20) << Undead Paladin
     .target Lumina Windsinger
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,49.20,86.53
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
     .complete 95140,1
     .complete 95140,2
     .mob Old Fire-Eye
-step << Paladin
+step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 95140 >>Turn in Old Fire-Eye << Paladin
+    .turnin 95140 >>Turn in Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger
 step << Warlock
     .goto The Barrens,49.31,57.21

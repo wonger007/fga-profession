@@ -252,6 +252,6 @@ step
     .isOnQuest 873
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
     .turnin -3513 >>Turn in The Runed Scroll
     .target Kadrak
