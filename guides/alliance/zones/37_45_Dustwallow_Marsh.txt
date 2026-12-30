@@ -5,7 +5,7 @@
 << Alliance
 #name 37-45 Dustwallow Marsh (A)
 #displayname 37-45 Dustwallow Marsh
-#next 48-50 Dustwallow Marsh (A)
+#next 46-50 Tanaris (A)
 
 step
     .goto Dustwallow Marsh,67.88,48.24

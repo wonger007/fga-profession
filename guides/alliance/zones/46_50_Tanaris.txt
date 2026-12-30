@@ -5,7 +5,7 @@
 << Alliance
 #name 46-50 Tanaris (A)
 #displayname 46-50 Tanaris
-#next 51-60 Tanaris (A)
+#next 49-50 Un'Goro Crater (A)
 
 step
     .goto Tanaris,53.82,29.07

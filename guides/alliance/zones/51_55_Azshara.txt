@@ -21,7 +21,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .accept 88812 >>Accept Reclaiming Ravencrest
     .target Commander Truesong
-    *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
+    *Only if you have done Slay the Spitelash (88807, in the 45 guide)
     .isQuestTurnedIn 88807
 step
     .goto Azshara,11.81,78.36

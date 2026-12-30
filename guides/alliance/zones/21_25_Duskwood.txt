@@ -70,6 +70,7 @@ step
     >>Kill 8 |cRXP_ENEMY_Skeletal Warrior|r (The Night Watch)
     >>Kill 6 |cRXP_ENEMY_Skeletal Mage|r (The Night Watch)
     >>Kill |cRXP_ENEMY_Insane Ghoul|r. Loot |cRXP_LOOT_Mary's Looking Glass|r (Look to the Stars)
+    *Look to the Stars: Insane Ghoul is level 26. Bring help, or come back at level 24
     .complete -56,1
     .complete -56,2
     .complete -177,1
@@ -81,6 +82,7 @@ step
 step
     .goto Duskwood,80.90,71.96
     >>Kill |cRXP_ENEMY_Insane Ghoul|r. Loot |cRXP_LOOT_Mary's Looking Glass|r (Look to the Stars)
+    *Look to the Stars: Insane Ghoul is level 26. Bring help, or come back at level 24
     .complete -177,1
     .mob Insane Ghoul
     .isOnQuest 177

@@ -98,7 +98,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
     .accept 1482 >>Accept The Corrupter
     .target Maurin Bonesplitter
-    *Only if you have done The Corrupter (1481, in the 28-30 guide)
+    *Only if you have done The Corrupter (1481, in the 30 guide)
     .isQuestTurnedIn 1481
     .maxlevel 43
 step
@@ -270,7 +270,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
     .accept 6027 >>Accept Book of the Ancients
     .target Azore Aldamort
-    *Only if you have done Sceptre of Light (5741, in the 28-30 guide)
+    *Only if you have done Sceptre of Light (5741, in the 30 guide)
     .isQuestTurnedIn 5741
     .maxlevel 47
 step

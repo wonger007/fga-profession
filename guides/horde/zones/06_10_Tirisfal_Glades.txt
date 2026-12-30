@@ -123,6 +123,7 @@ step
 step
     .goto Tirisfal Glades,58.66,30.77
     >>Kill |cRXP_ENEMY_Maggot Eye|r. Loot |cRXP_LOOT_Maggot Eye's Paw|r (WANTED: Maggot Eye)
+    *WANTED: Maggot Eye: Maggot Eye is level 11. Bring help, or come back at level 9
     .complete -398,1
     .mob Maggot Eye
     .isOnQuest 398
@@ -331,6 +332,7 @@ step
     .goto Tirisfal Glades,78.82,56.13
     >>Kill |cRXP_ENEMY_Captain Vachon|r (At War With The Scarlet Crusade)
     >>Kill 5 |cRXP_ENEMY_Scarlet Friar|r (At War With The Scarlet Crusade)
+    *At War With The Scarlet Crusade: Captain Vachon is level 11. Bring help, or come back at level 9
     .complete -371,1
     .complete -371,2
     .mob Captain Vachon

@@ -22,14 +22,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .accept 88809 >>Accept Preserving Eldarath
     .target Commander Truesong
-    *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
+    *Only if you have done Slay the Spitelash (88807, in the 45 guide)
     .isQuestTurnedIn 88807
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .accept 88821 >>Accept Making Contact
     .target Commander Truesong
-    *Only if you have done Slay the Spitelash (88807, in the 42-45 guide)
+    *Only if you have done Slay the Spitelash (88807, in the 45 guide)
     .isQuestTurnedIn 88807
 step
     .goto Azshara,36.91,53.17

@@ -5,7 +5,7 @@
 << Horde
 #name 47-50 Feralas (H)
 #displayname 47-50 Feralas
-#next 51-55 Un'Goro Crater (H)
+#next 49-50 Un'Goro Crater (H)
 
 step
     .goto Feralas,76.18,43.83

@@ -5,7 +5,7 @@
 << Horde
 #name 12-20 Orgrimmar (H)
 #displayname 12-20 Orgrimmar
-#next 21-30 Ashenvale (H)
+#next 19-20 Ashenvale (H)
 
 step
     .goto Orgrimmar,31.73,37.82

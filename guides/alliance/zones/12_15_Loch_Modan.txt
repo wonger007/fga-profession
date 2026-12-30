@@ -22,7 +22,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
     .accept 237 >>Accept In Defense of the King's Lands
     .target Mountaineer Gravelgaw
-    *Only if you have done In Defense of the King's Lands (224, in the 8-10 guide)
+    *Only if you have done In Defense of the King's Lands (224, in the 10 guide)
     .isQuestTurnedIn 224
     .maxlevel 21
 step
@@ -83,7 +83,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
     .accept 217 >>Accept In Defense of the King's Lands
     .target Captain Rugelfuss
-    *Only if you have done The Trogg Threat (267, in the 8-10 guide)
+    *Only if you have done The Trogg Threat (267, in the 10 guide)
     .isQuestTurnedIn 267
     .isQuestTurnedIn 263
     .maxlevel 23

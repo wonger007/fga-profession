@@ -1,0 +1,113 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 46-50
+<< Horde
+#name 49-50 Undercity (H)
+#displayname 49-50 Undercity
+#next 52-55 Western Plaguelands (H)
+
+step
+    .goto Undercity,48.71,71.39
+    >>|cRXP_WARN_The quests in this guide are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
+step
+    .goto Undercity,48.71,71.39
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Delivery to Andron Gant: from Jediga in Azshara
+    *Better Late Than Never: from Janice's Parcel in Western Plaguelands
+    +On my way
+step
+    .goto Undercity,48.71,71.39
+    >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
+    .turnin -3568,1 >>Turn in Seeping Corruption if you have it
+    .target Chemist Cuely
+    .isOnQuest 3568
+step
+    .goto Undercity,48.71,71.39
+    >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
+    .accept 3569 >>Accept Seeping Corruption
+    .target Chemist Cuely
+    *Only if you have done Seeping Corruption (3568, done in Azshara)
+    .isQuestTurnedIn 3568
+step
+    .goto Undercity,49.04,70.80
+    >>Talk to |cRXP_FRIENDLY_Thersa Windsong|r
+    .turnin 3569 >>Turn in Seeping Corruption
+    .target Thersa Windsong
+    .isOnQuest 3569
+step
+    .goto Undercity,48.71,71.39
+    >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
+    .accept 3570 >>Accept Seeping Corruption
+    .target Chemist Cuely
+    .isQuestTurnedIn 3569
+step
+    .goto Undercity,48.71,71.39
+    >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
+    .turnin 3570 >>Turn in Seeping Corruption
+    .target Chemist Cuely
+    .isOnQuest 3570
+step
+    .goto Undercity,54.81,76.33
+    >>Talk to |cRXP_FRIENDLY_Andron Gant|r
+    .turnin -3542,1 >>Turn in Delivery to Andron Gant if you have it
+    .accept 91734 >>Accept Remote Contact
+    .target Andron Gant
+    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
+step
+    .goto Undercity,54.81,76.33
+    >>Talk to |cRXP_FRIENDLY_Andron Gant|r
+    .accept 3564 >>Accept Andron's Payment to Jediga
+    .target Andron Gant
+    *Andron's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
+    *Only if you have done Delivery to Andron Gant (3542, starts in Azshara)
+    .isQuestTurnedIn 3542
+step
+    .goto Undercity,67.74,37.89
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Norman|r
+    .accept 3784 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Norman
+    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
+step
+    .goto Undercity,69.79,43.16
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Undercity,69.79,43.16
+    >>Talk to |cRXP_FRIENDLY_Royal Overseer Bauhaus|r
+    .turnin -5023,1 >>Turn in Better Late Than Never if you have it
+    .target Royal Overseer Bauhaus
+    .isOnQuest 5023
+step
+    .goto Undercity,69.79,43.16
+    >>Talk to |cRXP_FRIENDLY_Royal Overseer Bauhaus|r
+    .accept 5049 >>Accept The Jeremiah Blues
+    .target Royal Overseer Bauhaus
+    *Only if you have done Better Late Than Never (5023, starts in Western Plaguelands)
+    .isQuestTurnedIn 5023
+step
+    .goto Undercity,63.90,44.08
+    >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
+    .accept 5094 >>Accept A Call to Arms: The Plaguelands!
+    .target Harbinger Balthazad
+step
+    .goto Undercity,67.60,44.16
+    >>Talk to |cRXP_FRIENDLY_Jeremiah Payson|r
+    .turnin 5049 >>Turn in The Jeremiah Blues
+    .target Jeremiah Payson
+    .isOnQuest 5049
+step
+    .goto Undercity,67.60,44.16
+    >>Talk to |cRXP_FRIENDLY_Jeremiah Payson|r
+    .accept 5050 >>Accept Good Luck Charm
+    .target Jeremiah Payson
+    *Good Luck Charm: keep it, you turn it in when you go to Janice Felstone in Western Plaguelands
+    .isQuestTurnedIn 5049
+step
+    .goto Tirisfal Glades,83.13,68.94
+    >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
+    .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
+    .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
+    .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
+    .target High Executor Derrington

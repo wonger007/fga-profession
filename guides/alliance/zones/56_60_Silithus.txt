@@ -218,6 +218,7 @@ step
 step
     .goto Silithus,48.77,58.14
     >>At the Bones of Grakkarond, south of Cenarion Hold: Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r. You need |cRXP_LOOT_Glyphs of Calling|r for this, which the quest gives you (The Calling)
+    *The Calling: Emissary Roman'khan is level 63. Bring help, or come back at level 60
     .complete 8315,1
     .use 20464
     .mob Emissary Roman'khan

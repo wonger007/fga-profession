@@ -61,7 +61,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Grazle|r
     .accept 8462 >>Accept Speak to Nafien
     .target Grazle
-    *Only if you have done Timbermaw Ally (8460, in the 45-50 guide)
+    *Only if you have done Timbermaw Ally (8460, in the 49-50 guide)
     .isQuestTurnedIn 8460
 step
     .goto Felwood,49.64,84.69
@@ -222,6 +222,7 @@ step
 step
     .goto Felwood,62.75,7.74
     >>Kill |cRXP_ENEMY_Chieftain Bloodmaw|r. Loot |cRXP_LOOT_Bloodmaw's Basher|r (Chieftain Bloodmaw)
+    *Chieftain Bloodmaw: Chieftain Bloodmaw is level 56. Bring help, or come back at level 54
     .complete 87346,1
     .mob Chieftain Bloodmaw
     .isOnQuest 87346

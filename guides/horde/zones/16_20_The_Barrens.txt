@@ -525,6 +525,7 @@ step
     >>Kill |cRXP_ENEMY_Prospector Khazgorm|r. Loot |cRXP_LOOT_Khazgorm's Journal|r (Gann's Reclamation)
     >>Kill 15 |cRXP_ENEMY_Bael'dun Excavator|r (Gann's Reclamation)
     >>Kill 5 |cRXP_ENEMY_Bael'dun Foreman|r (Gann's Reclamation)
+    *Gann's Reclamation: Prospector Khazgorm is level 26. Bring help, or come back at level 24
     .complete -843,1
     .complete -843,2
     .complete -843,3

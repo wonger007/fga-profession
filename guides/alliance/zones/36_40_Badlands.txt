@@ -5,7 +5,7 @@
 << Alliance
 #name 36-40 Badlands (A)
 #displayname 36-40 Badlands
-#next 42-45 Searing Gorge (A)
+#next 40-45 The Hinterlands (A)
 
 step
     .goto Badlands,51.22,76.78
@@ -67,7 +67,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .accept 711 >>Accept Study of the Elements: Rock
     .target Lotwil Veriatus
-    *Only if you have done Study of the Elements: Rock (710, in the 32-35 guide)
+    *Only if you have done Study of the Elements: Rock (710, in the 34-35 guide)
     .isQuestTurnedIn 710
     .maxlevel 48
 step
@@ -76,7 +76,7 @@ step
     .accept 722 >>Accept Amulet of Secrets
     .target Hammertoe Grez
     *Amulet of Secrets: needed for quests in Uldaman
-    *Only if you have done A Sign of Hope (721, in the 32-35 guide)
+    *Only if you have done A Sign of Hope (721, in the 34-35 guide)
     .isQuestTurnedIn 721
     .maxlevel 50
 step
@@ -116,7 +116,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
     .accept 733 >>Accept Scrounging
     .target Sigrun Ironhew
-    *Only if you have done Mirages (718, in the 32-35 guide)
+    *Only if you have done Mirages (718, in the 34-35 guide)
     .isQuestTurnedIn 718
     .maxlevel 50
 step
@@ -173,6 +173,7 @@ step
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Singed Scroll Fragment|r (The Lost Fragments)
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Torn Scroll Fragment|r (The Lost Fragments)
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Crumpled Scroll Fragment|r (The Lost Fragments)
+    *The Lost Fragments: Enraged Rock Elemental is level 42. Bring help, or come back at level 40
     .complete -692,3
     .complete -692,1
     .complete -692,2
@@ -347,7 +348,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .accept 734 >>Accept This Is Going to Be Hard
     .target Lotwil Veriatus
-    *Only if you have done Gyro... What? (714, in the 32-35 guide)
+    *Only if you have done Gyro... What? (714, in the 34-35 guide)
     .isQuestTurnedIn 714
     .isQuestTurnedIn 712
 step
@@ -443,7 +444,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Garek|r
     .accept 732 >>Accept Tremors of the Earth
     .target Garek
-    *Only if you have done Mirages (718, in the 32-35 guide)
+    *Only if you have done Mirages (718, in the 34-35 guide)
     .isQuestTurnedIn 718
     .maxlevel 53
 step

@@ -304,6 +304,7 @@ step
 step
     .goto 2521,57.95,32.19
     >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Wind Hollow|r. Loot 10 |cRXP_LOOT_Wind Hollow Essence|r (Unwelcome Spirits)
+    *Unwelcome Spirits: Wind Hollow is level 10. Bring help, or come back at level 8
     .complete -93736,1
     .mob Wind Hollow
     .isOnQuest 93736
@@ -367,6 +368,7 @@ step
 step
     .goto 2521,59.94,56.93
     >>Kill |cRXP_ENEMY_Belathaan Brightwish|r (A Firm Response)
+    *A Firm Response: Belathaan Brightwish is level 10. Bring help, or come back at level 8
     .complete -93746,1
     .mob Belathaan Brightwish
     .isOnQuest 93746

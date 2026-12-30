@@ -5,7 +5,7 @@
 << Horde
 #name 46-50 The Hinterlands (H)
 #displayname 46-50 The Hinterlands
-#next 50-55 Western Plaguelands (H)
+#next 52-55 Eastern Plaguelands (H)
 
 step
     .goto The Hinterlands,80.33,81.54

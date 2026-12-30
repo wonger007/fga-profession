@@ -356,6 +356,7 @@ step
 step
     .goto Arathi Highlands,28.36,58.11
     >>Kill |cRXP_ENEMY_Prince Galen Trollbane|r (elite, bring help). Loot |cRXP_LOOT_Sigil of Trollbane|r (Sigil of Trollbane)
+    *Sigil of Trollbane: Prince Galen Trollbane is level 44. Bring help, or come back at level 42
     .complete -644,1
     .mob Prince Galen Trollbane
     .isOnQuest 644

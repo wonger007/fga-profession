@@ -58,7 +58,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .accept 1107 >>Accept Encrusted Tail Fins
     .target Wizzle Brassbolts
-    *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
+    *Only if you have done Salt Flat Venom (1104, in the 28-30 guide); Hardened Shells (1105, in the 28-30 guide)
     .isQuestTurnedIn 1104
     .isQuestTurnedIn 1105
     .maxlevel 43
@@ -68,7 +68,7 @@ step
     .accept 1178 >>Accept Goblin Sponsorship
     .target Pozzik
     *Goblin Sponsorship: keep it, you turn it in when you go to Gazlowe in The Barrens
-    *Only if you have done Load Lightening (1176, in the 26-30 guide)
+    *Only if you have done Load Lightening (1176, in the 28-30 guide)
     .isQuestTurnedIn 1176
 step
     .goto Thousand Needles,80.18,75.88
@@ -110,7 +110,7 @@ step
     .accept 1106 >>Accept Martek the Exiled
     .target Fizzle Brassbolts
     *Martek the Exiled: keep it, you turn it in when you go to Martek the Exiled in Badlands
-    *Only if you have done Salt Flat Venom (1104, in the 26-30 guide); Hardened Shells (1105, in the 26-30 guide)
+    *Only if you have done Salt Flat Venom (1104, in the 28-30 guide); Hardened Shells (1105, in the 28-30 guide)
     .isQuestTurnedIn 1104
     .isQuestTurnedIn 1105
 step

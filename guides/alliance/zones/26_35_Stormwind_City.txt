@@ -5,7 +5,7 @@
 << Alliance
 #name 26-35 Stormwind City (A)
 #displayname 26-35 Stormwind City
-#next 36-45 Stormwind City (A)
+#next 34-35 Badlands (A)
 
 step
     .goto Stormwind City,40.14,85.31

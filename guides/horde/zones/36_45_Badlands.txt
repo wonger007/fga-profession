@@ -5,7 +5,7 @@
 << Horde
 #name 36-45 Badlands (H)
 #displayname 36-45 Badlands
-#next 47-55 Badlands (H)
+#next 44-45 Searing Gorge (H)
 
 step
     .goto Badlands,15.70,74.40
@@ -158,6 +158,7 @@ step
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Singed Scroll Fragment|r (The Lost Fragments)
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Torn Scroll Fragment|r (The Lost Fragments)
     >>Kill |cRXP_ENEMY_Enraged Rock Elemental|r. Loot |cRXP_LOOT_Crumpled Scroll Fragment|r (The Lost Fragments)
+    *The Lost Fragments: Enraged Rock Elemental is level 42. Bring help, or come back at level 40
     .complete -692,3
     .complete -692,1
     .complete -692,2

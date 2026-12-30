@@ -115,6 +115,7 @@ step
 step
     .goto 2482,25.27,76.30
     >>Kill |cRXP_ENEMY_Tree Branch|r (Tree Free)
+    *Tree Free: Tree Branch is level 60. Bring help, or come back at level 58
     .complete 92064,1
     .mob Tree Branch
 step

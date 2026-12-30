@@ -291,6 +291,7 @@ step
 step
     .goto Duskwood,28.82,30.91
     >>Kill |cRXP_ENEMY_Eliza|r (elite, bring help). Loot |cRXP_LOOT_The Embalmer's Heart|r (Bride of the Embalmer)
+    *Bride of the Embalmer: Eliza is level 31. Bring help, or come back at level 29
     .complete -253,1
     .mob Eliza
     .isOnQuest 253

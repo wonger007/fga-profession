@@ -61,6 +61,7 @@ step
 step
     .goto Stranglethorn Vale,29.32,88.29
     >>Kill |cRXP_ENEMY_Captain Keelhaul|r (The Bloodsail Buccaneers)
+    *The Bloodsail Buccaneers: Captain Keelhaul is level 46. Bring help, or come back at level 44
     .complete -608,2
     .mob Captain Keelhaul
     .isOnQuest 608
@@ -68,6 +69,7 @@ step
 step
     .goto Stranglethorn Vale,30.58,90.63
     >>Kill |cRXP_ENEMY_Fleet Master Firallon|r (The Bloodsail Buccaneers)
+    *The Bloodsail Buccaneers: Fleet Master Firallon is level 48. Bring help, or come back at level 46
     .complete -608,3
     .mob Fleet Master Firallon
     .isOnQuest 608
@@ -307,6 +309,7 @@ step
 step
     .goto Stranglethorn Vale,52.93,27.60
     >>Kill |cRXP_ENEMY_Mai'Zoth|r (elite, bring help). Loot |cRXP_LOOT_Mind's Eye|r (The Mind's Eye)
+    *The Mind's Eye: Mai'Zoth is level 47. Bring help, or come back at level 45
     .complete -591,1
     .mob Mai'Zoth
     .isOnQuest 591

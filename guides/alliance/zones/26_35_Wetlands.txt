@@ -5,7 +5,7 @@
 << Alliance
 #name 26-35 Wetlands (A)
 #displayname 26-35 Wetlands
-#next 32-35 Badlands (A)
+#next 34-35 Badlands (A)
 
 step
     .goto Wetlands,10.90,59.64
@@ -160,6 +160,7 @@ step
 step
     .goto Wetlands,34.36,50.06
     >>Kill |cRXP_ENEMY_Goaz Warder|r (elite, bring help). Loot |cRXP_LOOT_Titanic Keystone|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Understanding Our Present)
+    *Understanding Our Present: Goaz Warder is level 32. Bring help, or come back at level 30
     .complete -98216,1
     .use 279996
     .mob Goaz Warder

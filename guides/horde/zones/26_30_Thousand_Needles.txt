@@ -181,6 +181,7 @@ step
 step
     .goto Thousand Needles,26.60,55.80
     >>Kill |cRXP_ENEMY_Grenka Bloodscreech|r. Loot |cRXP_LOOT_Grenka's Claw|r (Test of Endurance)
+    *Test of Endurance: Grenka Bloodscreech is level 31. Bring help, or come back at level 29
     .complete -1150,1
     .mob Grenka Bloodscreech
     .isOnQuest 1150
@@ -338,6 +339,7 @@ step
     .goto Thousand Needles,77.95,89.18
     >>Kill 6 |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
     >>Kill 10 |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
+    *A Bump in the Road: Saltstone Gazer is level 34. Bring help, or come back at level 32
     .complete -1175,3
     .complete -1175,2
     .mob Saltstone Gazer

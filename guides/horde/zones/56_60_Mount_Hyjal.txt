@@ -221,6 +221,7 @@ step
 step
     .goto 2482,61.26,31.08
     >>Kill |cRXP_ENEMY_Doomguard Xarkul|r (elite, bring help) (Yashiro's Windwalk)
+    *Yashiro's Windwalk: Doomguard Xarkul is level 61. Bring help, or come back at level 59
     .complete 96983,1
     .mob Doomguard Xarkul
 step
@@ -302,6 +303,7 @@ step
 step
     .goto 2482,60.29,62.11
     >>Kill |cRXP_ENEMY_Ghansurok|r (Drum Up Trouble)
+    *Drum Up Trouble: Ghansurok is level 61. Bring help, or come back at level 59
     .complete 92329,1
     .mob Ghansurok
     .isOnQuest 92329
@@ -394,6 +396,7 @@ step
     .goto 2482,69.24,22.90
     >>Kill |cRXP_ENEMY_Ghansurok|r. Loot |cRXP_LOOT_Venom-dripping Heart|r (Bait the Beast)
     >>Kill |cRXP_ENEMY_Ghansurok|r (Bait the Beast)
+    *Bait the Beast: Ghansurok is level 61. Bring help, or come back at level 59
     .complete 93444,1
     .complete 93444,2
     .mob Ghansurok

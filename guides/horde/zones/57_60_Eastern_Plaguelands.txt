@@ -254,6 +254,7 @@ step
 step
     .goto Eastern Plaguelands,47.69,24.87
     >>Kill |cRXP_ENEMY_Borelgore|r (elite, bring help) (The Corpulent One)
+    *The Corpulent One: Borelgore is level 61. Bring help, or come back at level 59
     .complete 6136,1
     .mob Borelgore
     .isOnQuest 6136
@@ -404,6 +405,7 @@ step
 step
     .goto Eastern Plaguelands,63.30,67.22
     >>Kill |cRXP_ENEMY_Demetria|r (elite, bring help) (The Scarlet Oracle, Demetria)
+    *The Scarlet Oracle, Demetria: Demetria is level 61. Bring help, or come back at level 59
     .complete 6148,1
     .mob Demetria
     .isOnQuest 6148

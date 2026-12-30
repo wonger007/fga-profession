@@ -92,6 +92,7 @@ step
 step
     .goto Burning Steppes,39.33,55.30
     >>To the west of Dreadmaul Rock: Kill |cRXP_ENEMY_Gor'tesh|r. Loot |cRXP_LOOT_Gor'tesh's Lopped Off Head|r (Gor'tesh the Brute Lord)
+    *Gor'tesh the Brute Lord: Gor'tesh is level 54. Bring help, or come back at level 52
     .complete 3824,1
     .mob Gor'tesh
 step

@@ -112,7 +112,7 @@ step
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
     .accept 105 >>Accept Alas, Andorhal
     .target High Executor Derrington
-    *Only if you have done All Along the Watchtowers (5098, in the 50-55 guide)
+    *Only if you have done All Along the Watchtowers (5098, in the 52-55 guide)
     .isQuestTurnedIn 5098
 step
     .goto Western Plaguelands,42.02,14.79

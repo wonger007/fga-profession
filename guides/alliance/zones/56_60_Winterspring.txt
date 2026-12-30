@@ -22,7 +22,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .accept 5121 >>Accept High Chief Winterfall
     .target Donova Snowden
-    *Only if you have done Winterfall Runners (5087, in the 51-55 guide)
+    *Only if you have done Winterfall Runners (5087, in the 53-55 guide)
     .isQuestTurnedIn 5087
 step
     .goto Winterspring,60.70,37.70
@@ -63,7 +63,7 @@ step
     .target Felnok Steelspring
     *Tinkee Steamboil: keep it, you turn it in when you go to Tinkee Steamboil in Burning Steppes
     *Tinkee Steamboil: a quest of Blackrock Spire, done there or close by
-    *Only if you have done Return to Tinkee (4810, in the 51-55 guide)
+    *Only if you have done Return to Tinkee (4810, in the 53-55 guide)
     .isQuestTurnedIn 4810
 step
     .goto Winterspring,61.92,38.30
@@ -215,7 +215,7 @@ step
     .collect 12842,1,5123
     .use 12842
     .accept 5123 >>Accept The Final Piece
-    *Only if you have done Winterfall Runners (5087, in the 51-55 guide)
+    *Only if you have done Winterfall Runners (5087, in the 53-55 guide)
     .isQuestTurnedIn 5087
 step
     .goto Winterspring,61.92,38.30

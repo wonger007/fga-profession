@@ -5,7 +5,7 @@
 << Alliance
 #name 40-45 Shen'dralas (A)
 #displayname 40-45 Shen'dralas
-#next 42-50 Blasted Lands (A)
+#next 44-50 Blasted Lands (A)
 
 step
     .goto 2652,43.68,34.74

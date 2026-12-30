@@ -5,7 +5,7 @@
 << Alliance
 #name 01-10 Ironforge (A)
 #displayname 1-10 Ironforge
-#next 12-15 Ironforge (A)
+#next 10 Loch Modan (A)
 
 step
     .goto Ironforge,72.30,48.53

@@ -5,7 +5,7 @@
 << Alliance
 #name 17-20 Stonetalon Mountains (A)
 #displayname 17-20 Stonetalon Mountains
-#next 21-25 Stonetalon Mountains (A)
+#next 18-20 Ashenvale (A)
 
 step
     .goto Stonetalon Mountains,74.40,85.70

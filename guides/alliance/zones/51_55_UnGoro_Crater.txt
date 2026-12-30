@@ -24,7 +24,7 @@ step
     .accept 3942 >>Accept Linken's Memory
     .target J.D. Collie
     *Linken's Memory: keep it, you turn it in when you go to Eridan Bluewind in Felwood
-    *Only if you have done A Gnome's Assistance (3941, in the 47-50 guide)
+    *Only if you have done A Gnome's Assistance (3941, in the 49-50 guide)
     .isQuestTurnedIn 3941
 step
     .goto Un'Goro Crater,41.92,2.70
@@ -115,7 +115,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .accept 4292 >>Accept The Bait for Lar'korwi
     .target Torwa Pathfinder
-    *Only if you have done The Scent of Lar'korwi (4291, in the 47-50 guide)
+    *Only if you have done The Scent of Lar'korwi (4291, in the 49-50 guide)
     .isQuestTurnedIn 4291
 step
     .goto Un'Goro Crater,71.64,75.96

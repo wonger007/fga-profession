@@ -87,7 +87,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Pelturas Whitemoon|r in Astranaar
     .accept 1035 >>Accept Fallen Sky Lake
     .target Pelturas Whitemoon
-    *Only if you have done The Ruins of Stardust (1034, in the 16-20 guide)
+    *Only if you have done The Ruins of Stardust (1034, in the 18-20 guide)
     .isQuestTurnedIn 1034
     .maxlevel 37
 step

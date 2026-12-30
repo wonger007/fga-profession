@@ -1,0 +1,90 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 46-50
+<< Horde
+#name 49-50 Felwood (H)
+#displayname 49-50 Felwood
+#next 51-60 Felwood (H)
+
+step
+    .goto Felwood,50.93,85.01
+    >>Talk to |cRXP_FRIENDLY_Grazle|r
+    .accept 8460 >>Accept Timbermaw Ally
+    .target Grazle
+step
+    .goto Felwood,47.68,88.76
+    >>Kill 6 |cRXP_ENEMY_Deadwood Gardener|r (Timbermaw Ally)
+    >>Kill 6 |cRXP_ENEMY_Deadwood Pathfinder|r (Timbermaw Ally)
+    .complete 8460,3
+    .complete 8460,2
+    .mob Deadwood Gardener
+    .mob Deadwood Pathfinder
+step
+    .goto Felwood,48.39,91.40
+    >>Kill 6 |cRXP_ENEMY_Deadwood Warrior|r (Timbermaw Ally)
+    .complete 8460,1
+    .mob Deadwood Warrior
+step
+    .goto Felwood,50.93,85.01
+    >>Talk to |cRXP_FRIENDLY_Grazle|r
+    .turnin 8460 >>Turn in Timbermaw Ally
+    .target Grazle
+step
+    .goto Felwood,51.21,82.11
+    >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
+    .xp 48
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
+    .accept 5155 >>Accept Forces of Jaedenar
+    .target Greta Mosshoof
+step
+    .goto Felwood,37.72,61.33
+    >>Kill 6 |cRXP_ENEMY_Jaedenar Cultist|r (Forces of Jaedenar)
+    >>Kill 4 |cRXP_ENEMY_Jaedenar Guardian|r (Forces of Jaedenar)
+    >>Kill 6 |cRXP_ENEMY_Jaedenar Adept|r (Forces of Jaedenar)
+    .complete 5155,4
+    .complete 5155,2
+    .complete 5155,3
+    .mob Jaedenar Cultist
+    .mob Jaedenar Guardian
+    .mob Jaedenar Adept
+step
+    .goto Felwood,34.80,52.73
+    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r at Bloodvenom Post
+    .accept 6162 >>Accept A Husband's Last Battle
+    .target Dreka'Sur
+step
+    .goto Felwood,36.46,61.85
+    >>Kill 4 |cRXP_ENEMY_Jaedenar Hound|r (Forces of Jaedenar)
+    .complete 5155,1
+    .mob Jaedenar Hound
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
+    .turnin 5155 >>Turn in Forces of Jaedenar
+    .accept 5157 >>Accept Collection of the Corrupt Water
+    .target Greta Mosshoof
+step
+    .goto Felwood,48.23,94.28
+    >>Kill |cRXP_ENEMY_Overlord Ror|r. Loot |cRXP_LOOT_Overlord Ror's Claw|r (A Husband's Last Battle)
+    .complete 6162,1
+    .mob Overlord Ror
+step
+    .goto Felwood,35.17,59.79
+    >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r. You need |cRXP_LOOT_Empty Canteen|r for this, which the quest gives you (Collection of the Corrupt Water)
+    .complete 5157,1
+    .use 12922
+step
+    .goto Felwood,34.80,52.73
+    >>Talk to |cRXP_FRIENDLY_Dreka'Sur|r at Bloodvenom Post
+    .turnin 6162 >>Turn in A Husband's Last Battle
+    .target Dreka'Sur
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
+    .turnin 5157 >>Turn in Collection of the Corrupt Water
+    .accept 5158 >>Accept Seeking Spiritual Aid
+    .target Greta Mosshoof
+    *Seeking Spiritual Aid: keep it, you turn it in when you go to Islen Waterseer in The Barrens

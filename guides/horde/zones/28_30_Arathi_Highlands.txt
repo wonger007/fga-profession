@@ -70,6 +70,7 @@ step
 step
     .goto Arathi Highlands,68.17,79.50
     >>Kill 10 |cRXP_ENEMY_Witherbark Headhunter|r (Call to Arms)
+    *Call to Arms: Witherbark Headhunter is level 34. Bring help, or come back at level 32
     .complete -677,2
     .mob Witherbark Headhunter
     .isOnQuest 677

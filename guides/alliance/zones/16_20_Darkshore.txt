@@ -5,7 +5,7 @@
 << Alliance
 #name 16-20 Darkshore (A)
 #displayname 16-20 Darkshore
-#next 17-20 Stonetalon Mountains (A)
+#next 18-20 Ashenvale (A)
 
 step
     .goto Darkshore,43.55,76.29

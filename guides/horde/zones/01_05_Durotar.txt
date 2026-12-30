@@ -340,6 +340,7 @@ step
 step
     .goto Durotar,59.72,58.27
     >>Kill |cRXP_ENEMY_Lieutenant Benedict|r (Vanquish the Betrayers)
+    *Vanquish the Betrayers: Lieutenant Benedict is level 8. Bring help, or come back at level 6
     .complete -784,3
     .mob Lieutenant Benedict
     .isOnQuest 784

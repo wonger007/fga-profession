@@ -23,7 +23,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
     .accept 693 >>Accept Wand over Fist
     .target Skuerto
-    *Only if you have done Worth Its Weight in Gold (691, in the 27-35 guide)
+    *Only if you have done Worth Its Weight in Gold (691, in the 30-35 guide)
     .isQuestTurnedIn 691
     .maxlevel 48
 step
@@ -82,7 +82,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Steelgut|r in Faldir's Cove
     .accept 664 >>Accept Drowned Sorrows
     .target Captain Steelgut
-    *Only if you have done Land Ho! (663, in the 27-35 guide)
+    *Only if you have done Land Ho! (663, in the 30-35 guide)
     .isQuestTurnedIn 663
     .maxlevel 50
 step
@@ -90,7 +90,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Professor Phizzlethorpe|r in Faldir's Cove
     .accept 665 >>Accept Sunken Treasure
     .target Professor Phizzlethorpe
-    *Only if you have done Land Ho! (663, in the 27-35 guide)
+    *Only if you have done Land Ho! (663, in the 30-35 guide)
     .isQuestTurnedIn 663
     .maxlevel 50
 step
@@ -117,7 +117,7 @@ step
     >>Talk to |cRXP_FRIENDLY_First Mate Nilzlix|r
     .accept 662 >>Accept Deep Sea Salvage
     .target First Mate Nilzlix
-    *Only if you have done Land Ho! (663, in the 27-35 guide)
+    *Only if you have done Land Ho! (663, in the 30-35 guide)
     .isQuestTurnedIn 663
     .maxlevel 50
 step
@@ -238,6 +238,7 @@ step
 step
     .goto Arathi Highlands,29.62,62.97
     >>Kill |cRXP_ENEMY_Marez Cowl|r (elite, bring help). Loot |cRXP_LOOT_Marez's Head|r (WANTED: Marez Cowl)
+    *WANTED: Marez Cowl: Marez Cowl is level 40. Bring help, or come back at level 38
     .complete -684,1
     .mob Marez Cowl
     .isOnQuest 684
@@ -246,7 +247,7 @@ step
     .goto Arathi Highlands,36.23,57.38
     >>Click |cRXP_PICK_Stone of Inner Binding|r
     .accept 652 >>Accept Breaking the Keystone
-    *Only if you have done Stones of Binding (651, in the 27-35 guide)
+    *Only if you have done Stones of Binding (651, in the 30-35 guide)
     .isQuestTurnedIn 651
     .maxlevel 52
 step

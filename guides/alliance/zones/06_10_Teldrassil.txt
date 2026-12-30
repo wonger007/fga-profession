@@ -5,7 +5,7 @@
 << Alliance
 #name 06-10 Teldrassil (A)
 #displayname 6-10 Teldrassil
-#next 07-10 Darkshore (A)
+#next 09-10 Darkshore (A)
 
 step
     .goto Teldrassil,55.96,57.27

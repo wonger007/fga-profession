@@ -118,6 +118,8 @@ BRACKET = 5  # levels in one part of a zone's quests: 1-5, 6-10 and so on, the s
 FEW = 5  # quests: a part with less joins the one beside it
 APART = 10  # levels: a part with three quests or more stays alone rather than join one so far off
 WIDEST = 7  # levels two parts may span together, to join one that holds a single level
+BEARABLE = 2  # levels a mob may be above the player
+HARD = 4  # levels a mob is above what its quest asks for, from which a step says so
 STRAY = 0.15  # the share of a part's quests, two at most, that its name may leave out: they wait behind a level check
 STOP = 35  # yards each separate stop costs, so stops close together are done together
 
@@ -314,6 +316,7 @@ class World:
             abs(p) for q in self.seen & self.quests.keys() for key in ("preQuestSingle", "preQuestGroup")
             for p in ids(self.quests[q].get(key))
         }
+        self.mob_level: dict[str, int] = {}  # the lowest level of whoever has a name
         self.parts = {q: self.quests[q]["parentQuest"] for q in PARTS if q in self.quests}
         self.usable = {q for q in self.quests if self._usable(q)}
         self._places: dict = {}
@@ -405,6 +408,12 @@ class World:
         x = self.quests[q]
         quest_level = x.get("questLevel") or 0
         return min(MAX_LEVEL, max(1, x.get("requiredLevel") or 1, quest_level - 3))
+
+    def foes(self, goal: dict) -> int:
+        """The level of the easiest mob an objective outside dungeons can be done with; 0 if it takes none, or unknown."""
+        if goal["verb"] not in ("kill", "loot") or (goal["points"] and all(p[1] not in ZONES for p in goal["points"])):
+            return 0
+        return min((self.mob_level[n] for n in goal["names"] if self.mob_level.get(n)), default=0)
 
     def prereqs(self, q: int) -> list[list[int]]:
         """Each inner list is a set of alternatives: one of them must be turned in."""
@@ -2706,6 +2715,11 @@ class Writer:
             if titles:
                 more = ". There is more of it inside" if also_inside else ""
                 extra.append(f"*{', '.join(titles)}: outside the instance, before you go in{more}")
+        for n in group if not self.g.dungeon and not first.dungeon else ():
+            foe = self.w.foes(n.goal)
+            if foe - max(self.asked, self.w.level(n.quest)) >= HARD:
+                who = listing(n.at[3] if n.at else n.goal["names"])
+                extra.append(f"*{self.name(n.quest)}: {who[0] + ' is' if len(who) == 1 else 'the enemies are'} level {foe}{'' if len(who) == 1 else ' and up'}. Bring help, or come back at level {min(MAX_LEVEL, foe - BEARABLE)}")
         for q in dict.fromkeys(n.quest for n in group):
             if q in self.g.carry and self.last_part_of(q) in group:
                 extra.append(f"*{self.name(q)}: keep it, you turn it in when you go to {self.destination(q)}")
@@ -2850,7 +2864,14 @@ def split_levels(w: World, zone: int, quests: set[int]) -> list[Part]:
             beside = [k for k in beside if (s := span(groups[k] | groups[k + 1]))[1] - s[0] < WIDEST]
             if beside:
                 join(min(beside, key=width))
-    return [Part(group, *span(group)) for group in groups]
+    parts = []
+    for group in groups:
+        low, high = span(group)
+        # a quarter of the quests can be done at the level it starts with, mobs included; one level less is close enough
+        ready = sorted(max([level[q], *(w.foes(goal) - BEARABLE for goal in w.goals(q))]) for q in group)
+        start = min(ready[(len(ready) + 3) // 4 - 1], high)
+        parts.append(Part(group, start if low > 1 and start - low >= 2 else low, high))
+    return parts
 
 
 def zone_plan(w: World) -> dict[int, dict]:
@@ -3329,6 +3350,10 @@ def main() -> int:
     for faction in ("Horde", "Alliance"):
         w = WORLDS[faction] = World(data, faction)
         w.elite = {}
+        for row in w.npcs.values():
+            if row.get("name") and row.get("minLevel"):
+                name = clean(row["name"])
+                w.mob_level[name] = min(row["minLevel"], w.mob_level.get(name, row["minLevel"]))
         for row in w.npcs.values():
             if row.get("name"):
                 w.elite[clean(row["name"])] = w.elite.get(clean(row["name"]), True) and row.get("rank") in (1, 2, 3)

@@ -5,7 +5,7 @@
 << Alliance
 #name 31-35 Swamp of Sorrows (A)
 #displayname 31-35 Swamp of Sorrows
-#next 36-40 Swamp of Sorrows (A)
+#next 34-35 Badlands (A)
 
 step
     .goto Swamp of Sorrows,14.31,61.27
@@ -125,6 +125,7 @@ step
     .goto Swamp of Sorrows,57.41,24.94
     >>Open |cRXP_PICK_Draenethyst Crystals|r. Loot 6 |cRXP_LOOT_Draenethyst Crystal|r (Draenethyst Crystals)
     >>In the Fallow Sanctuary: Kill 10 |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r or |cRXP_ENEMY_Lost One Chieftain|r (Blood of My Blood)
+    *Blood of My Blood: the enemies are level 36 and up. Bring help, or come back at level 34
     .complete -1389,1
     .complete -93429,1
     .mob Lost One Muckdweller

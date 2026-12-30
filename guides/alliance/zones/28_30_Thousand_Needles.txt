@@ -1,0 +1,146 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 26-30
+<< Alliance
+#name 28-30 Thousand Needles (A)
+#displayname 28-30 Thousand Needles
+#next 31-35 Thousand Needles (A)
+
+step
+    .goto Thousand Needles,77.79,77.27
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Pristine Pesterhide Pelts: level 26, from Kristy Grant in Feralas
+    +On my way
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
+    .accept 1110 >>Accept Rocket Car Parts
+    .target Kravel Koalbeard
+    .maxlevel 38
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
+    .accept 5762 >>Accept Hemet Nesingwary
+    .target Kravel Koalbeard
+    *Hemet Nesingwary: keep it, you turn it in when you go to Hemet Nesingwary in Stranglethorn Vale
+step
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
+    .accept 1104 >>Accept Salt Flat Venom
+    .target Fizzle Brassbolts
+    .maxlevel 37
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
+    .accept 1105 >>Accept Hardened Shells
+    .target Wizzle Brassbolts
+    .maxlevel 37
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
+    .turnin -1179,1 >>Turn in The Brassbolts Brothers if you have it
+    .target Wizzle Brassbolts
+    .isOnQuest 1179
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
+    .accept 1176 >>Accept Load Lightening (level 29)
+    .target Pozzik
+    .maxlevel 37
+step
+    .goto Thousand Needles,81.63,77.95
+    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r in the Shimmering Flats
+    .accept 1175 >>Accept A Bump in the Road
+    .target Trackmaster Zherin
+    .maxlevel 41
+step
+    .goto Thousand Needles,79.34,86.64
+    >>Open |cRXP_PICK_Rocket Car Rubble|r. Loot 30 |cRXP_LOOT_Rocket Car Parts|r (Rocket Car Parts)
+    >>Kill 10 |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
+    .complete -1110,1
+    .complete -1175,2
+    .mob Saltstone Crystalhide
+    .isOnQuest 1110,1175
+    .maxlevel 38
+step
+    .goto Thousand Needles,78.52,89.00
+    >>Kill 10 |cRXP_ENEMY_Saltstone Crystalhide|r (A Bump in the Road)
+    .complete -1175,2
+    .mob Saltstone Crystalhide
+    .isOnQuest 1175
+    .xp <39,1
+    .maxlevel 41
+step
+    .goto Thousand Needles,77.95,89.18
+    >>Kill 6 |cRXP_ENEMY_Saltstone Gazer|r (A Bump in the Road)
+    *A Bump in the Road: Saltstone Gazer is level 34. Bring help, or come back at level 32
+    .complete -1175,3
+    .mob Saltstone Gazer
+    .isOnQuest 1175
+    .maxlevel 41
+step
+    .goto Thousand Needles,66.31,62.09
+    >>Kill |cRXP_ENEMY_Pesterhide Snarler|r. Loot 5 |cRXP_LOOT_Pristine Pesterhide Pelt|r (Pristine Pesterhide Pelts)
+    *Pristine Pesterhide Pelts: keep it, you turn it in when you go to Kristy Grant in Feralas
+    .complete -98155,1
+    .mob Pesterhide Snarler
+    .isOnQuest 98155
+    .maxlevel 36
+step
+    .goto Thousand Needles,73.89,55.23
+    >>Kill |cRXP_ENEMY_Scorpid Reaver|r. Loot 6 |cRXP_LOOT_Salty Scorpid Venom|r (Salt Flat Venom)
+    .complete -1104,1
+    .mob Scorpid Reaver
+    .isOnQuest 1104
+    .maxlevel 37
+step
+    .goto Thousand Needles,75.49,57.37
+    >>Kill 10 |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
+    >>Kill |cRXP_ENEMY_Sparkleshell Tortoise|r. Loot 9 |cRXP_LOOT_Hardened Tortoise Shell|r (Hardened Shells)
+    .complete -1175,1
+    .complete -1105,1
+    .mob Saltstone Basilisk
+    .mob Sparkleshell Tortoise
+    .isOnQuest 1175,1105
+    .maxlevel 37
+step
+    .goto Thousand Needles,75.49,57.37
+    >>Kill 10 |cRXP_ENEMY_Saltstone Basilisk|r (A Bump in the Road)
+    .complete -1175,1
+    .mob Saltstone Basilisk
+    .isOnQuest 1175
+    .xp <38,1
+    .maxlevel 41
+step
+    .goto Thousand Needles,84.20,70.73
+    >>Kill |cRXP_ENEMY_Salt Flats Vulture|r. Loot 10 |cRXP_LOOT_Hollow Vulture Bone|r (Load Lightening)
+    .complete -1176,1
+    .mob Salt Flats Vulture
+    .isOnQuest 1176
+    .maxlevel 37
+step
+    .goto Thousand Needles,81.63,77.95
+    >>Talk to |cRXP_FRIENDLY_Trackmaster Zherin|r in the Shimmering Flats
+    .turnin -1175,1 >>Turn in A Bump in the Road
+    .target Trackmaster Zherin
+step
+    .goto Thousand Needles,80.18,75.88
+    >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
+    .turnin -1176,1 >>Turn in Load Lightening
+    .target Pozzik
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
+    .turnin -1105,1 >>Turn in Hardened Shells
+    .target Wizzle Brassbolts
+step
+    .goto Thousand Needles,78.06,77.13
+    >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
+    .turnin -1104,1 >>Turn in Salt Flat Venom
+    .target Fizzle Brassbolts
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
+    .turnin -1110,1 >>Turn in Rocket Car Parts
+    .target Kravel Koalbeard

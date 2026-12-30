@@ -38,7 +38,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .accept 211 >>Accept Alas, Andorhal
     .target Commander Ashlam Valorfist
-    *Only if you have done All Along the Watchtowers (5097, in the 50-55 guide)
+    *Only if you have done All Along the Watchtowers (5097, in the 52-55 guide)
     .isQuestTurnedIn 5097
 step
     .goto Western Plaguelands,43.45,83.73

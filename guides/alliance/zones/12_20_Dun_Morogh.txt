@@ -5,7 +5,7 @@
 << Alliance
 #name 12-20 Dun Morogh (A)
 #displayname 12-20 Dun Morogh
-#next 16-20 Wetlands (A)
+#next 18-20 Wetlands (A)
 
 step
     .goto Dun Morogh,77.36,61.31

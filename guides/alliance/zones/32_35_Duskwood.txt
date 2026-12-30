@@ -5,7 +5,7 @@
 << Alliance
 #name 32-35 Duskwood (A)
 #displayname 32-35 Duskwood
-#next 36-40 Stranglethorn Vale (A)
+#next 34-35 Badlands (A)
 
 step
     .goto Duskwood,17.73,29.08

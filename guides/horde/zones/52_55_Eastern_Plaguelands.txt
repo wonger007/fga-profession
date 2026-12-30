@@ -194,6 +194,7 @@ step
 step
     .goto Eastern Plaguelands,44.45,28.28
     >>Kill 5 |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
+    *Demon Dogs: Frenzied Plaguehound is level 57. Bring help, or come back at level 55
     .complete 5542,3
     .mob Frenzied Plaguehound
 step

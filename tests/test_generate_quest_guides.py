@@ -381,6 +381,28 @@ class Zones(unittest.TestCase):
     def of_levels(*levels, start=10, **more):
         return {start + i: quest(f"Quest {start + i}", 1, kill=[3], requiredLevel=n, questLevel=n, **more) for i, n in enumerate(levels)}
 
+    def test_a_part_starts_at_the_level_a_quarter_of_it_can_be_done_at(self):
+        def levels(quests, mobs=None):
+            w = world(quests)
+            w.mob_level = mobs or {}
+            return [p.levels() for p in gen.split_levels(w, WESTFALL, set(quests))]
+
+        at = lambda *of: {i: quest(f"Q{i}", 1, kill=[3], requiredLevel=n, questLevel=n) for i, n in enumerate(of, 10)}  # noqa: E731
+        self.assertEqual(["9-10"], levels(at(7, 9, 9, 9, 9, 9, 10, 10, 10, 10)))  # one quest at 7 isn't a guide for 7
+        self.assertEqual(["7-10"], levels(at(7, 8, 8, 9, 9, 9, 10, 10)))  # a level less is close enough
+        self.assertEqual(["7-10"], levels(at(7, 7, 7, 9, 9, 9, 10, 10, 10, 10)))
+        wolf = gen.clean(NPCS[3]["name"])
+        self.assertEqual(["6-10"], levels(at(6, 6, 6, 6, 6), {wolf: 8}))
+        self.assertEqual(["9-10"], levels(at(6, 6, 6, 6, 6), {wolf: 11}))  # nobody can kill them earlier
+
+    def test_mobs_far_above_the_quest_are_named_with_their_level(self):
+        quests = {10: quest("Wolves", 1, kill=[3], requiredLevel=10, questLevel=10)}
+        for foe, said in ((13, False), (14, True)):
+            w = world(quests)
+            w.mob_level = {gen.clean(NPCS[3]["name"]): foe}
+            out = text(*gen.zone_guide(w, WESTFALL, {10}))
+            self.assertEqual("is level 14. Bring help, or come back at level 12" in out, said, out)
+
     def test_zones_are_split_into_parts_of_five_levels(self):
         quests = self.of_levels(9, 9, 10, 10, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20)
         parts = gen.split_levels(world(quests), WESTFALL, set(quests))

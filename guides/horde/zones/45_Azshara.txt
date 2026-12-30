@@ -1,0 +1,92 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 41-45
+<< Horde
+#name 45 Azshara (H)
+#displayname 45 Azshara
+#next 48-50 Azshara (H)
+
+step
+    .goto Azshara,20.70,62.00
+    >>Click |cRXP_PICK_Book|r
+    .accept 81952 >>Accept Everyday Etiquette
+    .maxlevel 56
+step
+    .goto Azshara,20.70,62.00
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Everyday Etiquette|r (Everyday Etiquette)
+    *Everyday Etiquette: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -81952,1
+    .isOnQuest 81952
+    .maxlevel 56
+step
+    .goto Azshara,11.37,78.17
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
+    .goto Azshara,11.37,78.17
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
+    .accept 5535 >>Accept Spiritual Unrest
+    .accept 5536 >>Accept A Land Filled with Hatred
+    .target Loh'atu
+    .maxlevel 58
+step
+    .goto Azshara,19.24,60.89
+    >>Kill 2 |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
+    .complete -5536,3
+    .mob Haldarr Felsworn
+    .isOnQuest 5536
+    .maxlevel 58
+step
+    .goto Azshara,21.82,52.10
+    >>Talk to |cRXP_FRIENDLY_Kurll|r in Valormok
+    .accept 91488 >>Accept Home on the Range
+    .target Kurll
+step
+    .goto Azshara,21.78,55.20
+    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot 5 |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
+    .complete 91488,1
+    .mob Mosshoof Runner
+step
+    .goto Azshara,21.82,52.10
+    >>Talk to |cRXP_FRIENDLY_Kurll|r in Valormok
+    .turnin 91488 >>Turn in Home on the Range
+    .accept 91608 >>Accept Gettin' Buzzed
+    .target Kurll
+step
+    .goto Azshara,18.43,56.45
+    >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot 5 |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
+    .complete 91608,1
+    .use 238501
+    .mob Honey Wasp
+step
+    .goto Azshara,21.82,52.10
+    >>Talk to |cRXP_FRIENDLY_Kurll|r in Valormok
+    .turnin 91608 >>Turn in Gettin' Buzzed
+    .target Kurll
+step
+    .goto Azshara,20.27,62.23
+    >>Kill 2 |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
+    >>Kill 6 |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
+    .complete -5536,2
+    .complete -5536,1
+    .mob Haldarr Trickster
+    .mob Haldarr Satyr
+    .isOnQuest 5536
+    .maxlevel 58
+step
+    .goto Azshara,17.28,68.55
+    >>Kill 6 |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    >>Kill 6 |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
+    .complete -5535,2
+    .complete -5535,1
+    .mob Highborne Lichling
+    .mob Highborne Apparition
+    .isOnQuest 5535
+    .maxlevel 58
+step
+    .goto Azshara,11.37,78.17
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
+    .turnin -5535,1 >>Turn in Spiritual Unrest
+    .turnin -5536,1 >>Turn in A Land Filled with Hatred
+    .target Loh'atu

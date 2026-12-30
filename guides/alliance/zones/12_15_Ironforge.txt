@@ -5,7 +5,7 @@
 << Alliance
 #name 12-15 Ironforge (A)
 #displayname 12-15 Ironforge
-#next 16-20 Wetlands (A)
+#next 16-20 Loch Modan (A)
 
 step
     .goto Ironforge,33.01,48.23

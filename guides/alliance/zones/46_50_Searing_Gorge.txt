@@ -38,7 +38,7 @@ step
     .accept 3452 >>Accept The Flame's Casing
     .target Velarok Windblade
     *The Flame's Casing: needed for quests in Blackrock Depths
-    *Only if you have done Forging the Shaft (3443, in the 42-45 guide)
+    *Only if you have done Forging the Shaft (3443, in the 44-45 guide)
     .isQuestTurnedIn 3443
 step
     .goto Searing Gorge,40.45,35.74

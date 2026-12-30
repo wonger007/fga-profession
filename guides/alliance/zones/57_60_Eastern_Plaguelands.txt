@@ -186,6 +186,7 @@ step
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Kill |cRXP_ENEMY_Nathanos Blightcaller|r (elite, bring help) (Order Must Be Restored)
+    *Order Must Be Restored: Nathanos Blightcaller is level 62. Bring help, or come back at level 60
     *Order Must Be Restored: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
     .complete 6187,1
     .mob Nathanos Blightcaller
@@ -194,6 +195,7 @@ step
     .goto Eastern Plaguelands,22.23,63.51
     >>Kill |cRXP_ENEMY_Nathanos Blightcaller|r (elite, bring help) (The Eastern Plagues)
     +The Eastern Plagues: part 4 done
+    *The Eastern Plagues: Nathanos Blightcaller is level 62. Bring help, or come back at level 60
     .mob Nathanos Blightcaller
     .isOnQuest 6185
 step

@@ -23,7 +23,7 @@ step
     .accept 275 >>Accept Blisters on the Land
     .target Rethiel the Greenwarden
     *Blisters on the Land: needed for quests in Excavation Site: Wetlands
-    *Only if you have done Fire Taboo (277, in the 16-20 guide)
+    *Only if you have done Fire Taboo (277, in the 18-20 guide)
     .isQuestTurnedIn 277
     .maxlevel 33
 step
@@ -90,14 +90,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Karl Boran|r in Menethil Harbor
     .accept 281 >>Accept Reclaiming Goods
     .target Karl Boran
-    *Only if you have done Claws from the Deep (279, in the 16-20 guide)
+    *Only if you have done Claws from the Deep (279, in the 18-20 guide)
     .isQuestTurnedIn 279
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .accept 471 >>Accept Apprentice's Duties
     .target James Halloran
-    *Only if you have done Young Crocolisk Skins (484, in the 16-20 guide)
+    *Only if you have done Young Crocolisk Skins (484, in the 18-20 guide)
     .isQuestTurnedIn 484
     .maxlevel 33
 step
@@ -314,7 +314,7 @@ step
     .accept 98815 >>Accept Highland Hides
     .target James Halloran
     *Highland Hides: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
-    *Only if you have done Young Crocolisk Skins (484, in the 16-20 guide)
+    *Only if you have done Young Crocolisk Skins (484, in the 18-20 guide)
     .isQuestTurnedIn 484
     .maxlevel 35
 step
@@ -322,7 +322,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Valstag Ironjaw|r in Menethil Harbor
     .accept 473 >>Accept Report to Captain Stoutfist
     .target Valstag Ironjaw
-    *Only if you have done The Algaz Gauntlet (455, in the 16-20 guide)
+    *Only if you have done The Algaz Gauntlet (455, in the 18-20 guide)
     .isQuestTurnedIn 455
 step
     .goto Wetlands,9.86,57.49

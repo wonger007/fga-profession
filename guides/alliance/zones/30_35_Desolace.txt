@@ -94,6 +94,7 @@ step
     >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Felsworn|r (Vahlarriel's Vengeance)
     >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Augur|r (Vahlarriel's Vengeance)
     >>Kill |cRXP_ENEMY_Tyranis Malem|r. Loot |cRXP_LOOT_Tyranis' Pendant|r (Search for Tyranis)
+    *Search for Tyranis: Tyranis Malem is level 35. Bring help, or come back at level 33
     .complete -97284,4
     .complete -97284,1
     .complete -1439,1

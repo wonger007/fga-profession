@@ -5,7 +5,7 @@
 << Horde
 #name 37-45 Orgrimmar (H)
 #displayname 37-45 Orgrimmar
-#next 47-55 Orgrimmar (H)
+#next 45 Azshara (H)
 
 step
     .goto Orgrimmar,59.49,36.57

@@ -22,7 +22,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Talen|r
     .accept 1009 >>Accept Ruuzel
     .target Talen
-    *Only if you have done The Ancient Statuette (1007, in the 16-20 guide)
+    *Only if you have done The Ancient Statuette (1007, in the 18-20 guide)
     .isQuestTurnedIn 1007
     .maxlevel 32
 step
@@ -52,7 +52,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
     .accept 973 >>Accept The Tower of Althalaxx
     .target Delgren the Purifier
-    *Only if you have done The Tower of Althalaxx (970, in the 16-20 guide)
+    *Only if you have done The Tower of Althalaxx (970, in the 18-20 guide)
     .isQuestTurnedIn 970
     .maxlevel 31
 step
@@ -60,7 +60,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
     .accept 1025 >>Accept An Aggressive Defense
     .target Raene Wolfrunner
-    *Only if you have done Raene's Cleansing (1023, in the 16-20 guide)
+    *Only if you have done Raene's Cleansing (1023, in the 18-20 guide)
     .isQuestTurnedIn 1023
     .maxlevel 31
 step
@@ -81,7 +81,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
     .accept 1026 >>Accept Raene's Cleansing
     .target Shael'dryn
-    *Only if you have done Raene's Cleansing (1024, in the 16-20 guide)
+    *Only if you have done Raene's Cleansing (1024, in the 18-20 guide)
     .isQuestTurnedIn 1024
     .maxlevel 34
 step

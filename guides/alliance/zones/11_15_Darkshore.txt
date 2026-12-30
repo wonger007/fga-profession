@@ -20,7 +20,7 @@ step
     .goto Darkshore,41.96,28.62
     >>Click |cRXP_PICK_Buzzbox 411|r
     .accept 1002 >>Accept Buzzbox 323
-    *Only if you have done Buzzbox 411 (1001, in the 7-10 guide)
+    *Only if you have done Buzzbox 411 (1001, in the 9-10 guide)
     .isQuestTurnedIn 1001
     .maxlevel 20
 step
@@ -498,6 +498,7 @@ step
 step
     .goto Darkshore,36.44,76.51
     >>At the murloc huts south of Auberdine along the water: Kill |cRXP_ENEMY_Murkdeep|r (WANTED: Murkdeep!)
+    *WANTED: Murkdeep!: Murkdeep is level 19. Bring help, or come back at level 17
     .complete -4740,1
     .mob Murkdeep
     .isOnQuest 4740

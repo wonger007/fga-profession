@@ -5,7 +5,7 @@
 << Horde
 #name 46-50 Tanaris (H)
 #displayname 46-50 Tanaris
-#next 51-60 Tanaris (H)
+#next 49-50 Un'Goro Crater (H)
 
 step
     .goto Tanaris,53.82,29.07

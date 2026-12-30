@@ -5,7 +5,7 @@
 << Horde
 #name 41-45 Riverglades (H)
 #displayname 41-45 Riverglades
-#next 47-50 Un'Goro Crater (H)
+#next 44-45 Searing Gorge (H)
 
 step
     .goto 2548,33.47,37.93

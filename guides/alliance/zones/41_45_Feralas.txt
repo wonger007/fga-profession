@@ -76,6 +76,7 @@ step
 step
     .goto Feralas,28.50,70.46
     >>Kill |cRXP_ENEMY_Lord Shalzaru|r. Loot |cRXP_LOOT_Mysterious Relic|r (Against Lord Shalzaru)
+    *Against Lord Shalzaru: Lord Shalzaru is level 47. Bring help, or come back at level 45
     .complete -2870,1
     .mob Lord Shalzaru
     .isOnQuest 2870

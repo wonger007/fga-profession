@@ -5,7 +5,7 @@
 << Alliance
 #name 16-20 Loch Modan (A)
 #displayname 16-20 Loch Modan
-#next 21-25 Wetlands (A)
+#next 18-20 Wetlands (A)
 
 step
     .goto Loch Modan,46.05,13.61

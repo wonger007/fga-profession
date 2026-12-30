@@ -136,6 +136,7 @@ step
 step
     .goto The Barrens,52.84,10.39
     >>Kill |cRXP_ENEMY_Tinkerer Sniggles|r. Loot |cRXP_LOOT_Console Key|r (Samophlange)
+    *Samophlange: Tinkerer Sniggles is level 16. Bring help, or come back at level 14
     .complete -901,1
     .mob Tinkerer Sniggles
     .isOnQuest 901

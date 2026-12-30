@@ -5,7 +5,7 @@
 << Alliance
 #name 06-10 Dun Morogh (A)
 #displayname 6-10 Dun Morogh
-#next 08-10 Loch Modan (A)
+#next 10 Loch Modan (A)
 
 step
     .goto Dun Morogh,68.67,55.97

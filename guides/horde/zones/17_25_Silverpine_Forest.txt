@@ -5,7 +5,7 @@
 << Horde
 #name 17-25 Silverpine Forest (H)
 #displayname 17-25 Silverpine Forest
-#next 27-30 Hillsbrad Foothills (H)
+#next 21-25 Hillsbrad Foothills (H)
 
 step
     .goto Silverpine Forest,44.20,39.81
@@ -82,6 +82,7 @@ step
 step
     .goto Silverpine Forest,45.05,84.86
     >>Kill |cRXP_ENEMY_Valdred Moray|r. Loot |cRXP_LOOT_Valdred's Hands|r (A Husband's Revenge)
+    *A Husband's Revenge: Valdred Moray is level 21. Bring help, or come back at level 19
     *A Husband's Revenge: keep it, you turn it in when you go to Raleigh Andrean in Undercity
     .complete -530,1
     .mob Valdred Moray

@@ -230,6 +230,7 @@ step
 step
     .goto The Barrens,52.84,10.39
     >>Kill |cRXP_ENEMY_Tinkerer Sniggles|r. Loot |cRXP_LOOT_Console Key|r (Samophlange)
+    *Samophlange: Tinkerer Sniggles is level 16. Bring help, or come back at level 14
     .complete -901,1
     .mob Tinkerer Sniggles
     .isOnQuest 901
@@ -363,6 +364,7 @@ step
 step
     .goto The Barrens,46.44,48.48
     >>Kill |cRXP_ENEMY_Stormsnout|r. Loot |cRXP_LOOT_Thunder Lizard Horn|r (Chen's Empty Keg)
+    *Chen's Empty Keg: Stormsnout is level 18. Bring help, or come back at level 16
     .complete -821,3
     .mob Stormsnout
     .isOnQuest 821
@@ -821,6 +823,7 @@ step
 step
     .goto The Barrens,41.89,11.40
     >>Kill |cRXP_ENEMY_Terry Longdrink|r (Unwelcome Guests)
+    *Unwelcome Guests: Terry Longdrink is level 19. Bring help, or come back at level 17
     .complete -95508,1
     .mob Terry Longdrink
     .isOnQuest 95508

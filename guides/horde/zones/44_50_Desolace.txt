@@ -5,7 +5,7 @@
 << Horde
 #name 44-50 Desolace (H)
 #displayname 44-50 Desolace
-#next 51-55 Winterspring (H)
+#next 49-50 Un'Goro Crater (H)
 
 step
     .goto Desolace,62.20,39.63

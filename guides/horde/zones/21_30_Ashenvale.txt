@@ -5,7 +5,7 @@
 << Horde
 #name 21-30 Ashenvale (H)
 #displayname 21-30 Ashenvale
-#next 28-30 Desolace (H)
+#next 30 Desolace (H)
 
 step
     .goto Ashenvale,71.11,68.12
@@ -55,7 +55,7 @@ step
     .collect 16305,1,2
     .use 16305
     .accept 2 >>Accept Sharptalon's Claw
-    *Only if you have done The Ashenvale Hunt (6383, in the 16-20 guide)
+    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
     .isQuestTurnedIn 6383
     .maxlevel 37
 step
@@ -137,7 +137,7 @@ step
     .collect 16303,1,23
     .use 16303
     .accept 23 >>Accept Ursangous's Paw
-    *Only if you have done The Ashenvale Hunt (6383, in the 16-20 guide)
+    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
     .isQuestTurnedIn 6383
     .maxlevel 31
 step
@@ -231,7 +231,7 @@ step
     .collect 16304,1,24
     .use 16304
     .accept 24 >>Accept Shadumbra's Head
-    *Only if you have done The Ashenvale Hunt (6383, in the 16-20 guide)
+    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
     .isQuestTurnedIn 6383
     .maxlevel 34
 step
@@ -329,7 +329,7 @@ step
     .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
     *Allegiance to the Old Gods: done inside Blackfathom Deeps. Pick it up now, finish it with a group
-    *Only if you have done Allegiance to the Old Gods (6564, in the 16-20 guide)
+    *Only if you have done Allegiance to the Old Gods (6564, in the 19-20 guide)
     .isQuestTurnedIn 6564
     .maxlevel 33
 step

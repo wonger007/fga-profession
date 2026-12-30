@@ -294,6 +294,7 @@ step
     .goto 2548,53.03,44.76
     >>Kill |cRXP_ENEMY_Converted Farmer|r. Loot |cRXP_LOOT_Damaged Locket|r (All That's Left)
     >>Open |cRXP_PICK_Discarded Doll|r. Loot |cRXP_LOOT_Discarded Doll|r (All That's Left)
+    *All That's Left: Converted Farmer is level 41. Bring help, or come back at level 39
     .complete -94858,2
     .complete -94858,1
     .mob Converted Farmer

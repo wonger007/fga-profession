@@ -5,7 +5,7 @@
 << Alliance
 #name 47-50 The Hinterlands (A)
 #displayname 47-50 The Hinterlands
-#next 50-55 Western Plaguelands (A)
+#next 52-55 Eastern Plaguelands (A)
 
 step
     .goto The Hinterlands,9.75,44.47

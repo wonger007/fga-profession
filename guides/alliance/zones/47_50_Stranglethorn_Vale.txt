@@ -83,6 +83,7 @@ step
 step
     .goto Stranglethorn Vale,32.45,81.57
     >>Kill |cRXP_ENEMY_Negolash|r (elite, bring help). Loot |cRXP_LOOT_Smotts' Cutlass|r (Facing Negolash)
+    *Facing Negolash: Negolash is level 52. Bring help, or come back at level 50
     .complete 8554,1
     .mob Negolash
 step

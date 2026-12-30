@@ -5,7 +5,7 @@
 << Horde
 #name 41-45 Dustwallow Marsh (H)
 #displayname 41-45 Dustwallow Marsh
-#next 48-50 Dustwallow Marsh (H)
+#next 46-50 Tanaris (H)
 
 step
     .goto Dustwallow Marsh,37.15,33.09
