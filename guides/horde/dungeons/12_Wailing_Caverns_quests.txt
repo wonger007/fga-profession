@@ -120,6 +120,17 @@ step
     .complete 962,1
     .mob Devouring Ectoplasm
 step
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Before you enter Wailing Caverns: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1486,1 >>Deviate Hides
+    .accept 959,1 >>Trouble at the Docks
+    .accept 962,1 >>Serpentbloom
+    .accept 1491,1 >>Smart Drinks
+    .accept 1487,1 >>Deviate Eradication
+    .accept 914,1 >>Leaders of the Fang
+    *You get these inside: The Glowing Shard
+    +Ready to enter Wailing Caverns
+step
     #completewith inside1
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Along the way in Wailing Caverns|r

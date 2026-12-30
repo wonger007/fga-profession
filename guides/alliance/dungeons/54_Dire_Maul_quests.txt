@@ -136,6 +136,11 @@ step << Warlock
     +I have it, or somebody in my group can open it
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7629,1 >>Imp Delivery << Warlock
+    +Ready to enter Scholomance
+step << Warlock
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
     .complete -7629,1
@@ -169,6 +174,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you enter Dire Maul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7488,1 >>Lethtendris's Web
+    .accept 7441,1 >>Pusillin and the Elder Azj'Tordin
+    .accept 5526,1 >>Shards of the Felvine
+    .accept 7482,1 >>Elven Legends
+    .accept 7581,1 >>The Prison's Bindings << Warlock
+    .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
+    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Warrior/Paladin only)
+    +Ready to enter Dire Maul
 step
     #completewith inside4
     .goto Feralas,59.20,45.10

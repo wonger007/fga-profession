@@ -221,6 +221,22 @@ step
     .accept 4063 >>Accept The Rise of the Machines (level 52)
     .target Lotwil Veriatus
 step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3802,1 >>Dark Iron Legacy
+    .accept 3981,1 >>Commander Gor'shak
+    .accept 4081,1 >>KILL ON SIGHT: Dark Iron Dwarves
+    .accept 4136,1 >>Ribbly Screwspigot
+    .accept 7201,1 >>The Last Element
+    .accept 4123,1 >>The Heart of the Mountain
+    .accept 4134,1 >>Lost Thunderbrew Recipe
+    .accept 97197,1 >>Fragment of the Firelands
+    .accept 3907,1 >>Disharmony of Fire
+    .accept 4024,1 >>A Taste of Flame
+    .accept 4063,1 >>The Rise of the Machines
+    *You get these inside: What Is Going On?, The Love Potion, Ever After
+    +Ready to enter Blackrock Depths
+step
     #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
@@ -442,6 +458,14 @@ step
     .complete 4201,3
     .use 11412
 step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4082,1 >>KILL ON SIGHT: High Ranking Dark Iron Officials
+    .accept 4201,1 >>The Love Potion
+    .accept 4003,1 >>The Royal Rescue
+    *You get these inside: The Princess Saved?
+    +Ready to enter Blackrock Depths
+step
     #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
@@ -564,6 +588,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4132,1 >>Operation: Death to Angerforge
+    +Ready to enter Blackrock Depths
 step
     #completewith inside9
     .goto Searing Gorge,34.80,85.30

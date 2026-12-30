@@ -16,6 +16,11 @@ step << Warlock
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
 step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    +Ready to enter Shadowfang Keep
+step << Warlock
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -48,6 +53,15 @@ step
     >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot 20 |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
     *The Essence of Aku'Mai: outside the instance, before you go in
     .complete 6563,1
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 6563,1 >>The Essence of Aku'Mai
+    .accept 6565,1 >>Allegiance to the Old Gods
+    .accept 6921,1 >>Amongst the Ruins
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *You get these inside: Blackfathom Villainy, Baron Aquanis
+    +Ready to enter Blackfathom Deeps
 step << Warlock
     #completewith inside2
     .goto Ashenvale,14.50,14.20

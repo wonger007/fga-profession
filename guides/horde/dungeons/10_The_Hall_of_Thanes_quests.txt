@@ -8,6 +8,11 @@
 
 step
     .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Before you enter The Hall of Thanes: get your group together|r
+    *You get these inside: An Ancient Grudge
+    +Ready to enter The Hall of Thanes
+step
+    .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Enter The Hall of Thanes with a group|r
     >>Talk to |cRXP_FRIENDLY_Ghostly Attendant|r
     .accept 96395 >>Accept An Ancient Grudge

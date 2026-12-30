@@ -123,6 +123,20 @@ step
     .accept 2865 >>Accept Scarab Shells
     .target Tran'rek
 step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2865,1 >>Scarab Shells
+    .accept 2936,1 >>The Spider God
+    .accept 3042,1 >>Troll Temper
+    .accept 2846,1 >>Tiara of the Deep
+    .accept 96775,1 >>Zum'rah's Head
+    .accept 2768,1 >>Divino-matic Rod
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    .accept 2770,1 >>Gahz'rilla
+    .accept 82084,1 >>A Lesson in Literacy << Mage
+    .accept 80411,1 >>The Talisman of Kazdor << Rogue
+    +Ready to enter Zul'Farrak
+step
     #completewith inside1
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Along the way in Zul'Farrak|r

@@ -145,6 +145,11 @@ step
     .target Tinkee Steamboil
 step
     .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4734,1 >>Egg Freezing
+    +Ready to enter Blackrock Spire
+step
+    .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
     .complete -4734,1
@@ -155,6 +160,11 @@ step
     .turnin 4734 >>Turn in Egg Freezing
     .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4735,1 >>Egg Collection
+    +Ready to enter Blackrock Spire
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
@@ -259,6 +269,17 @@ step
     >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
     .itemcount 13704,<1
     +I have it, or somebody in my group can open it
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5529,1 >>Plagued Hatchlings
+    .accept 4771,1 >>Dawn's Gambit
+    .accept 5341,1 >>Barov Family Fortune
+    .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
+    .accept 7668,1 >>The Darkreaver Menace << Shaman
+    .accept 7629,1 >>Imp Delivery << Warlock
+    .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    +Ready to enter Scholomance
 step
     #completewith inside2
     .goto Western Plaguelands,69.70,73.20
@@ -384,6 +405,11 @@ step
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5515,1 >>Krastinov's Bag of Horrors
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Jandice Barov|r. Loot |cRXP_LOOT_Krastinov's Bag of Horrors|r (Krastinov's Bag of Horrors)
     .complete -5515,1
@@ -394,6 +420,11 @@ step
     .turnin 5515 >>Turn in Krastinov's Bag of Horrors
     .accept 5384 >>Accept Kirtonos the Herald (level 55)
     .target Eva Sarkhoff
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5384,1 >>Kirtonos the Herald
+    +Ready to enter Scholomance
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -435,6 +466,12 @@ step
     .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
 step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5463,1 >>Menethil's Gift
+    *You get these inside: Menethil's Gift
+    +Ready to enter Stratholme
+step
     #completewith next
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_On the way in Stratholme|r
@@ -461,6 +498,11 @@ step
     .turnin 5465 >>Turn in Soulbound Keepsake
     .accept 5466 >>Accept The Lich, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5466,1 >>The Lich, Ras Frostwhisper
+    +Ready to enter Scholomance
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r

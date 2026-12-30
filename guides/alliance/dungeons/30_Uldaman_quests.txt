@@ -231,6 +231,20 @@ step
     *Reclaimed Treasures: outside the instance, before you go in
     .complete 1360,1
 step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2418,1 >>Power Stones
+    .accept 704,1 >>Agmond's Fate
+    .accept 709,1 >>Solution to Doom
+    .accept 2398,1 >>The Lost Dwarves
+    .accept 17,1 >>Uldaman Reagent Run
+    .accept 2200,1 >>Back to Uldaman
+    .accept 1360,1 >>Reclaimed Treasures
+    .accept 1139,1 >>The Lost Tablets of Will
+    .accept 1956,1 >>Power in Uldaman << Mage
+    *You get these inside: The Hidden Chamber, Find the Gems, Restoring the Necklace, The Platinum Discs
+    +Ready to enter Uldaman
+step
     #completewith inside1
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_On the way in Uldaman|r

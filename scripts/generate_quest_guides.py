@@ -2016,6 +2016,8 @@ class Writer:
                 self.leave(visit)
             if self.area_of(node) and (not i or self.area_of(self.nodes[i - 1]) != self.area_of(node)):
                 self.plan_keys(i)
+                if self.g.dungeon:
+                    self.ready_to_enter(i)
                 done = len(self.steps)
             if node in self.along:
                 if not self.beside:
@@ -2060,6 +2062,36 @@ class Writer:
                     step.append(f".xp <{above},1")
         self.leave(visit)
         return self.steps
+
+    def ready_to_enter(self, i: int) -> None:
+        """Right before a visit to a dungeon: a step that waits until all its quests are in the log. RestedXP ticks each
+        off by itself; the "1" keeps it from accepting one here."""
+        area = self.area_of(self.nodes[i])
+        end = next((k for k in range(i, len(self.nodes)) if self.area_of(self.nodes[k]) != area), len(self.nodes))
+        again = any(self.area_of(n) == area for n in self.nodes[:i])
+        name = DUNGEONS[area][0]
+        taken = {n.quest for n in self.nodes[:i] if n.kind == "A"} - {n.quest for n in self.nodes[:i] if n.kind in "TO"}
+        here = {n.quest for n in self.nodes[i:end] if n.quest}
+        needed = {q for q in taken if q in here or (not again and self.w.dungeon_of.get(q) == area)}
+        order = lambda q: (bool(self.tags(q)), self.w.level(q), q)  # noqa: E731
+        sure = sorted((q for q in needed if q not in self.g.outside), key=order)
+        maybe = sorted(needed - set(sure), key=order)  # only for who did something in another guide
+        inside = sorted({n.quest for n in self.nodes[i:end] if n.kind == "A"}, key=order)
+        lines = [f".goto {coords(self.nodes[i].at or self.next_spot(i))}"]
+        if sure:
+            lines.append(f">>|cRXP_WARN_Before you enter {name}: you need all of these quests in your log. If one isn't ticked, go back and get it|r")
+        else:
+            lines.append(f">>|cRXP_WARN_Before you enter {name}: get your group together|r")
+        lines += [f".accept {q},1 >>{self.name(q)}{self.suffix(q)}" for q in sure]
+        lines += dict.fromkeys(f"*Also {self.name(q)}{self.only(q)}, if {'you have done ' + self.needs(q) if self.needs(q) else 'you could take it'}" for q in maybe)
+        if inside:
+            lines.append("*You get these inside: " + ", ".join(dict.fromkeys(self.name(q) + self.only(q) for q in inside)))
+        lines.append(f"+Ready to enter {name}")
+        if self.above:
+            lines.append(f".xp <{self.above},1")
+        if not sure and not inside:
+            lines.append(".isOnQuest " + ",".join(str(q) for q in maybe))
+        self.step([*sure, *maybe, *inside], lines)
 
     def plan_keys(self, i: int) -> None:
         """At the start of a visit: which keys and summoning items it takes, from which stop to which."""
@@ -3017,6 +3049,8 @@ def run_errands(steps: list[list[str]]) -> None:
             continue
         door = goal
         while door > taken + 1 and any(line.startswith(">>|cRXP_WARN_") and line.endswith((f"{inside}|r", f"{inside} with a group|r")) for line in steps[door - 1]):
+            door -= 1
+        if f"+Ready to enter {inside}" in steps[door - 1]:
             door -= 1
         at = door
         if errand.near:

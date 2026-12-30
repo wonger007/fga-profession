@@ -29,6 +29,11 @@ step
     .target Yeh'kinya
 step
     .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    +Ready to enter Zul'Farrak
+step
+    .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,1
@@ -56,6 +61,11 @@ step
     .turnin 4787 >>Turn in The Ancient Egg
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3528,1 >>The God Hakkar
+    +Ready to enter The Temple of Atal'Hakkar
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
@@ -173,6 +183,12 @@ step
     .accept 4241 >>Accept Marshal Windsor
     .target Marshal Maxwell
 step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4241,1 >>Marshal Windsor
+    *You get these inside: Abandoned Hope
+    +Ready to enter Blackrock Depths
+step
     #completewith inside1
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
@@ -192,6 +208,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
     .turnin 4242 >>Turn in Abandoned Hope
     .target Marshal Maxwell
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: get your group together|r
+    *You get these inside: A Crumpled Up Note, A Shred of Hope, Jail Break!
+    +Ready to enter Blackrock Depths
 step
     #completewith inside2
     .goto Searing Gorge,34.80,85.30
@@ -329,6 +350,22 @@ step
     .turnin 4810 >>Turn in Return to Tinkee
     .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4788,1 >>The Final Tablets
+    .accept 4701,1 >>Put Her Down
+    .accept 4729,1 >>Kibler's Exotic Pets
+    .accept 4862,1 >>En-Ay-Es-Tee-Why
+    .accept 4734,1 >>Egg Freezing
+    .accept 4764,1 >>Doomrigger's Clasp
+    .accept 4866,1 >>Mother's Milk
+    .accept 6502,1 >>Drakefire Amulet
+    .accept 98969,1 >>The Eyes of the Spire << Warrior/Shaman/Warlock
+    .accept 98970,1 >>The Eyes of the Spire << Hunter/Mage/Druid
+    .accept 98974,1 >>The Eyes of the Spire << Paladin/Rogue/Priest
+    *You get these inside: Bijou's Belongings, Message to Maxwell, Seal of Ascension, Urok Doomhowl, Pip Quickwit, At Your Service!, General Drakkisath's Command, The Matron Protectorate
+    +Ready to enter Blackrock Spire
 step
     #completewith inside6
     .goto Searing Gorge,34.80,85.30
@@ -657,9 +694,19 @@ step
     +I have it, or somebody in my group can open it
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
     .complete -5167,4
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    +Ready to enter Stratholme
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -673,6 +720,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
     .turnin 4765 >>Turn in Delivery to Ridgewell
     .target Count Remington Ridgewell
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4735,1 >>Egg Collection
+    .accept 4743,1 >>Seal of Ascension
+    .accept 5081,1 >>Maxwell's Mission
+    .accept 5102,1 >>General Drakkisath's Demise
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Blackrock Spire
 step
     #completewith inside8
     .goto Searing Gorge,34.80,85.30

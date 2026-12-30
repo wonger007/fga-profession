@@ -157,6 +157,16 @@ step
     .mob Blackmaw Headhunter
     .mob Legashi Satyr
 step
+    .goto Azshara,38.58,33.22
+    >>|cRXP_WARN_Before you enter Blackmaw Hold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 92066,1 >>The Twin Bears
+    .accept 92344,1 >>Get to the Roots of It
+    .accept 92069,1 >>Claws That Rend, Tusks that Gore
+    .accept 97173,1 >>Blackmaw Magic
+    .accept 92065,1 >>Blackmaw Reclamation
+    .accept 97327,1 >>Blackmaw Pouches
+    +Ready to enter Blackmaw Hold
+step
     #completewith inside1
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Along the way in Blackmaw Hold|r

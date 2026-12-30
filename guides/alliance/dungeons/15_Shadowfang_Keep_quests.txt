@@ -11,6 +11,11 @@ step << Rogue
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
 step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    +Ready to enter Shadowfang Keep
+step << Rogue
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r

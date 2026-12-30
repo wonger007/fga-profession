@@ -49,6 +49,11 @@ step
     .mob Rok'Alim the Pounder
 step
     .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Before you enter Razorfen Kraul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1109,1 >>Going, Going, Guano!
+    +Ready to enter Razorfen Kraul
+step
+    .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Kill |cRXP_ENEMY_Kraul Bat|r, |cRXP_ENEMY_Greater Kraul Bat|r or |cRXP_ENEMY_Blind Hunter|r. Loot |cRXP_LOOT_Kraul Guano|r (Going, Going, Guano!)
     .complete -1109,1
@@ -127,6 +132,11 @@ step << Mage
     .accept 1951 >>Accept Rituals of Power (level 30) << Mage
     .target Magus Tirth
 step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    +Ready to enter Shadowfang Keep
+step << Rogue
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -166,6 +176,17 @@ step
     .mob Scarlet Scout
     .mob Scarlet Magician
     .mob Scarlet Preserver
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Before you enter Scarlet Monastery: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1113,1 >>Hearts of Zeal
+    .accept 1160,1 >>Test of Lore
+    .accept 1048,1 >>Into The Scarlet Monastery
+    .accept 78676,1 >>The Eye of Bhossca << Rogue
+    .accept 1049,1 >>Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .accept 1951,1 >>Rituals of Power << Mage
+    *You get these inside: Vorrel's Revenge
+    +Ready to enter Scarlet Monastery
 step << Rogue
     #completewith inside3
     .goto Tirisfal Glades,82.60,33.80

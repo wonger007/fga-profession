@@ -133,6 +133,14 @@ step
     .target Patrick Garrett
 step
     .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2284,1 >>Necklace Recovery, Take 2
+    .accept 2202,1 >>Uldaman Reagent Run
+    .accept 1956,1 >>Power in Uldaman << Mage
+    *You get these inside: Translating the Journal, The Platinum Discs
+    +Ready to enter Uldaman
+step
+    .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
     .turnin 2284 >>Turn in Necklace Recovery, Take 2
@@ -170,6 +178,11 @@ step
     .turnin 2338 >>Turn in Translating the Journal
     .accept 2339 >>Accept Find the Gems and Power Source (level 37)
     .target Jarkal Mossmeld
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2339,1 >>Find the Gems and Power Source
+    +Ready to enter Uldaman
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r

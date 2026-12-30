@@ -41,6 +41,14 @@ step
     .complete 6626,2
     .mob Razorfen Thornweaver
 step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Before you enter Razorfen Downs: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 6626,1 >>A Host of Evil
+    .accept 96773,1 >>The Coldbringer's Eye
+    .accept 3636,1 >>Bring the Light
+    *You get these inside: Scourge of the Downs, Extinguishing the Idol
+    +Ready to enter Razorfen Downs
+step
     #completewith inside1
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Along the way in Razorfen Downs|r

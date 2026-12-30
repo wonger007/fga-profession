@@ -55,6 +55,14 @@ step
     .accept 96403 >>Accept Important Heirlooms (level 10)
     .target Thom Filch
 step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Before you enter The Hall of Thanes: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 96394,1 >>The Restless Dead
+    .accept 96403,1 >>Important Heirlooms
+    .accept 96393,1 >>Old Ironforge Incursion
+    *You get these inside: An Ancient Grudge
+    +Ready to enter The Hall of Thanes
+step
     #completewith inside1
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Along the way in The Hall of Thanes|r
@@ -408,6 +416,17 @@ step
     .mob Skeletal Miner
     .mob Undead Dynamiter
     .mob Undead Excavator
+step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you enter The Deadmines: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 214,1 >>Red Silk Bandanas
+    .accept 168,1 >>Collecting Memories
+    .accept 92753,1 >>Destruction in Deadmines
+    .accept 167,1 >>Oh Brother...
+    .accept 2040,1 >>Underground Assault
+    .accept 166,1 >>The Defias Brotherhood
+    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    +Ready to enter The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
@@ -497,6 +516,14 @@ step << Dwarf Paladin/Human Paladin
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step << Dwarf Paladin/Human Paladin
+    .goto Silverpine Forest,44.80,67.80
+    >>Next stop: |cRXP_PICK_Silverpine Forest|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: get your group together|r
+    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    +Ready to enter Shadowfang Keep
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
     #completewith inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -505,8 +532,6 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     #label inside2
     .goto Silverpine Forest,44.80,67.80
-    >>Next stop: |cRXP_PICK_Silverpine Forest|r
-    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Jordan's Hammer|r. Loot |cRXP_LOOT_Jordan's Smithing Hammer|r (The Test of Righteousness)
     .complete -1654,3
@@ -598,6 +623,15 @@ step
     *Smart Drinks: outside the instance, before you go in. There is more of it inside
     .complete 1491,1
     .mob Devouring Ectoplasm
+step
+    .goto The Barrens,46.00,36.50
+    >>|cRXP_WARN_Before you enter Wailing Caverns: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1486,1 >>Deviate Hides
+    .accept 959,1 >>Trouble at the Docks
+    .accept 1491,1 >>Smart Drinks
+    .accept 1487,1 >>Deviate Eradication
+    *You get these inside: The Glowing Shard
+    +Ready to enter Wailing Caverns
 step
     #completewith inside1
     .goto The Barrens,46.00,36.50
@@ -695,6 +729,11 @@ step
     .goto Undercity,72.41,11.37
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
+    >>|cRXP_WARN_Before you enter Ruins of Lordaeron: get your group together|r
+    *You get these inside: Remember That I Love You, Crest of Lordaeron, Bloodied Insignia
+    +Ready to enter Ruins of Lordaeron
+step
+    .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Enter Ruins of Lordaeron with a group|r
     >>Look out for |cRXP_LOOT_Blood-Stained Parchment|r in here and use it to start the quest. Where it drops isn't known yet
     .collect 251270,1,92415
@@ -766,6 +805,11 @@ step << Rogue
     >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    +Ready to enter Shadowfang Keep
 step << Rogue
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
@@ -886,6 +930,16 @@ step
     .mob Fallenroot Satyr
     .mob Blackfathom Tide Priestess
 step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 971,1 >>Knowledge in the Deeps
+    .accept 1198,1 >>In Search of Thaelrid
+    .accept 1275,1 >>Researching the Corruption
+    .accept 1199,1 >>Twilight Falls
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *You get these inside: Blackfathom Villainy
+    +Ready to enter Blackfathom Deeps
+step
     #completewith inside1
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
@@ -979,6 +1033,13 @@ step << Warlock
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>Next stop: |cRXP_PICK_Silverpine Forest|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    +Ready to enter Shadowfang Keep
+step << Warlock
     #completewith inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -987,8 +1048,6 @@ step << Warlock
 step << Warlock
     #label inside2
     .goto Silverpine Forest,44.80,67.80
-    >>Next stop: |cRXP_PICK_Silverpine Forest|r
-    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,2
@@ -1112,6 +1171,17 @@ step
     >>Outside the instance, use the |cRXP_PICK_Matrix Punchograph 3005-A|r in the Train Depot with the card: you get a |cRXP_LOOT_Yellow Punch Card|r (Data Rescue)
     .collect 9280,1
     .isOnQuest 2930
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Before you enter Gnomeregan: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2922,1 >>Save Techbot's Brain!
+    .accept 2924,1 >>Essential Artificials
+    .accept 2928,1 >>Gyrodrillmatic Excavationators
+    .accept 2930,1 >>Data Rescue
+    .accept 2962,1 >>The Only Cure is More Green Glow
+    .accept 2929,1 >>The Grand Betrayal
+    *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
+    +Ready to enter Gnomeregan
 step
     #completewith inside2
     .goto Dun Morogh,24.30,39.80
@@ -1421,6 +1491,17 @@ step
     .accept 1101 >>Accept The Crone of the Kraul (level 29)
     .target Falfindel Waywarder
 step
+    .goto The Barrens,42.90,90.20
+    >>Next stop: |cRXP_PICK_The Barrens|r
+    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
+    >>|cRXP_WARN_Before you enter Razorfen Kraul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1221,1 >>Blueleaf Tubers
+    .accept 1101,1 >>The Crone of the Kraul
+    .accept 1701,1 >>Fire Hardened Mail << Warrior
+    .accept 96264,1 >>Elemental Aid << Shaman
+    *You get these inside: Mortality Wanes, Willix the Importer
+    +Ready to enter Razorfen Kraul
+step
     #completewith inside1
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Along the way in Razorfen Kraul|r
@@ -1429,16 +1510,12 @@ step
     .use 6684
 step << Warrior
     .goto The Barrens,42.90,90.20
-    >>Next stop: |cRXP_PICK_The Barrens|r
-    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Kill |cRXP_ENEMY_Roogug|r. Loot |cRXP_LOOT_Vial of Phlogiston|r (Fire Hardened Mail)
     .complete -1701,4
     .mob Roogug
 step
     .goto The Barrens,42.90,90.20
-    >>Next stop: |cRXP_PICK_The Barrens|r
-    >>Nearest flight point: |cRXP_PICK_Theramore, Dustwallow Marsh|r
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
     >>Talk to |cRXP_FRIENDLY_Heralath Fallowbrook|r
     .accept 1142 >>Accept Mortality Wanes (level 25)
@@ -1617,6 +1694,13 @@ step
     .accept 377 >>Accept Crime and Punishment (level 22)
     .target Councilman Millstipe
 step
+    .goto Westfall,42.50,71.70
+    >>Next stop: |cRXP_PICK_Westfall|r
+    >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
+    >>|cRXP_WARN_Before you enter The Deadmines: get your group together|r
+    *You get these inside: The Unsent Letter
+    +Ready to enter The Deadmines
+step
     #completewith inside1
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_On the way in The Deadmines|r
@@ -1626,8 +1710,6 @@ step
 step
     #label inside1
     .goto Westfall,42.50,71.70
-    >>Next stop: |cRXP_PICK_Westfall|r
-    >>Nearest flight point: |cRXP_PICK_Sentinel Hill, Westfall|r
     >>|cRXP_WARN_Enter The Deadmines with a group|r
     >>Kill |cRXP_ENEMY_Edwin VanCleef|r (elite, bring help) until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
     .mob Edwin VanCleef
@@ -1654,6 +1736,16 @@ step
     .accept 387 >>Accept Quell the Uprising (level 22)
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
+step
+    .goto Stormwind City,52.41,70.01
+    >>|cRXP_WARN_Before you enter The Stockade: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 386,1 >>What Comes Around...
+    .accept 377,1 >>Crime and Punishment
+    .accept 387,1 >>Quell the Uprising
+    .accept 388,1 >>The Color of Blood
+    .accept 378,1 >>The Fury Runs Deep
+    .accept 391,1 >>The Stockade Riots
+    +Ready to enter The Stockade
 step
     #completewith inside2
     .goto Stormwind City,52.41,70.01
@@ -1852,6 +1944,14 @@ step
     .accept 95647 >>Accept Lost in the Thicket Things
     .target Caitlin Grassman
 step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Before you enter Excavation Site: Wetlands: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 98815,1 >>Highland Hides
+    .accept 95647,1 >>Lost in the Thicket Things
+    .accept 95772,1 >>Songblade Search
+    *You get these inside: Fallen in the Fen, Heartwoven, Lost Relic Carry
+    +Ready to enter Excavation Site: Wetlands
+step
     #completewith inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r
@@ -2006,6 +2106,17 @@ step
     .accept 92458 >>Accept Heart of Disruption
     .target Image of Archmage Modera
 step
+    .goto Alterac Mountains,8.46,59.21
+    >>Next stop: |cRXP_PICK_Alterac Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
+    >>|cRXP_WARN_Before you enter City of Dalaran: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 92456,1 >>A Green Sample
+    .accept 92457,1 >>Starving Arcane
+    .accept 92458,1 >>Heart of Disruption
+    .accept 92489,1 >>Power Overwhelming
+    .accept 96603,1 >>Unstable Magic
+    +Ready to enter City of Dalaran
+step
     #completewith inside1
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Along the way in City of Dalaran|r
@@ -2024,8 +2135,6 @@ step
     .mob Mana Echo
 step
     .goto Alterac Mountains,8.46,59.21
-    >>Next stop: |cRXP_PICK_Alterac Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>|cRXP_WARN_Enter City of Dalaran with a group|r
     >>Kill |cRXP_ENEMY_Arcanic Enigma|r (Power Overwhelming)
     .complete -92489,1
@@ -2167,6 +2276,11 @@ step << Rogue
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
 step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    +Ready to enter Shadowfang Keep
+step << Rogue
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -2263,6 +2377,17 @@ step << Rogue
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
+    >>|cRXP_WARN_Before you enter Scarlet Monastery: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1050,1 >>Mythology of the Titans
+    .accept 96800,1 >>Past Due
+    .accept 1053,1 >>In the Name of the Light
+    .accept 78676,1 >>The Eye of Bhossca << Rogue
+    .accept 1951,1 >>Rituals of Power << Mage
+    +Ready to enter Scarlet Monastery
 step << Rogue
     #completewith inside3
     .goto Tirisfal Glades,82.60,33.80
@@ -2271,8 +2396,6 @@ step << Rogue
     .complete -78676,1
 step
     .goto Tirisfal Glades,82.60,33.80
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>|cRXP_WARN_Enter Scarlet Monastery with a group|r
     >>Kill |cRXP_ENEMY_Houndmaster Loksey|r (In the Name of the Light)
     .complete -1053,4
@@ -2434,6 +2557,14 @@ step
     *A Host of Evil: outside the instance, before you go in
     .complete 6626,2
     .mob Razorfen Thornweaver
+step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Before you enter Razorfen Downs: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 6626,1 >>A Host of Evil
+    .accept 96773,1 >>The Coldbringer's Eye
+    .accept 3636,1 >>Bring the Light
+    *You get these inside: Scourge of the Downs, Extinguishing the Idol
+    +Ready to enter Razorfen Downs
 step
     #completewith inside1
     .goto The Barrens,49.00,93.90
@@ -2784,6 +2915,20 @@ step
     *Reclaimed Treasures: outside the instance, before you go in
     .complete 1360,1
 step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2418,1 >>Power Stones
+    .accept 704,1 >>Agmond's Fate
+    .accept 709,1 >>Solution to Doom
+    .accept 2398,1 >>The Lost Dwarves
+    .accept 17,1 >>Uldaman Reagent Run
+    .accept 2200,1 >>Back to Uldaman
+    .accept 1360,1 >>Reclaimed Treasures
+    .accept 1139,1 >>The Lost Tablets of Will
+    .accept 1956,1 >>Power in Uldaman << Mage
+    *You get these inside: The Hidden Chamber, Find the Gems, Restoring the Necklace, The Platinum Discs
+    +Ready to enter Uldaman
+step
     #completewith inside1
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_On the way in Uldaman|r
@@ -3045,6 +3190,17 @@ step
     .accept 97130 >>Accept Ancient Gurubashi Secrets (level 34)
     .target Archmage Timear
 step
+    .goto Stranglethorn Vale,21.24,27.81
+    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
+    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
+    >>|cRXP_WARN_Before you enter The Drowned City: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95787,1 >>Take Two With Water
+    .accept 95788,1 >>Magics of the Drowned City
+    .accept 95789,1 >>Shady Saltseers
+    .accept 95791,1 >>The Saltseer Captain
+    .accept 97130,1 >>Ancient Gurubashi Secrets
+    +Ready to enter The Drowned City
+step
     #completewith inside1
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Along the way in The Drowned City|r
@@ -3071,8 +3227,6 @@ step
     .mob Saltseer Coroner
 step
     .goto Stranglethorn Vale,21.24,27.81
-    >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
     >>|cRXP_WARN_Enter The Drowned City with a group|r
     >>Kill |cRXP_ENEMY_Captain Dreadrise|r (The Saltseer Captain)
     .complete -95791,1
@@ -3247,6 +3401,15 @@ step
     .turnin 94907 >>Turn in A Small Favor
     .accept 94984 >>Accept Tome of Twilight (level 39)
     .target Ashe Amberhall
+step
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_Before you enter Krol'dok Stronghold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 94983,1 >>Twilight Mementos
+    .accept 94984,1 >>Tome of Twilight
+    .accept 94982,1 >>Eye of Mugg
+    .accept 96771,1 >>Vengeance of the Highborne
+    *You get these inside: Krol'dok Moulding
+    +Ready to enter Krol'dok Stronghold
 step
     #completewith inside1
     .goto 2548,37.45,37.30
@@ -3566,6 +3729,19 @@ step
     .mob Magra
     .isOnQuest 7067
 step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Before you enter Maraudon: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7070,1 >>Shadowshard Fragments
+    .accept 7028,1 >>Twisted Evils
+    .accept 7041,1 >>Vyletongue Corruption
+    .accept 7067,1 >>The Pariah's Instructions
+    .accept 7044,1 >>Legends of Maraudon
+    .accept 93404,1 >>Rot and Regret
+    .accept 7065,1 >>Corruption of Earth and Seed
+    .accept 81790,1 >>Materials of Significance << Paladin
+    *You get these inside: The Scepter of Celebras, Seed of Life
+    +Ready to enter Maraudon
+step
     #completewith inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Along the way in Maraudon|r
@@ -3698,6 +3874,13 @@ step << Paladin
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step << Paladin
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 81790,1 >>Materials of Significance << Paladin
+    +Ready to enter Blackrock Depths
+step << Paladin
     #completewith inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
@@ -3707,8 +3890,6 @@ step << Paladin
 step << Paladin
     #label inside2
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Get |cRXP_LOOT_Triple-Brewed Molten Lager|r from |cRXP_FRIENDLY_Plugger Spazzring|r. You may have to buy it or do something for it (Materials of Significance)
     .complete -81790,3
@@ -3927,6 +4108,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 2865 >>Accept Scarab Shells (level 40)
     .target Tran'rek
+step
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2865,1 >>Scarab Shells
+    .accept 3042,1 >>Troll Temper
+    .accept 2846,1 >>Tiara of the Deep
+    .accept 96770,1 >>The Witch Doctor's Head
+    .accept 2768,1 >>Divino-matic Rod
+    .accept 2991,1 >>Nekrum's Medallion
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    .accept 2770,1 >>Gahz'rilla
+    .accept 82084,1 >>A Lesson in Literacy << Mage
+    .accept 80411,1 >>The Talisman of Kazdor << Rogue
+    +Ready to enter Zul'Farrak
 step
     #completewith inside1
     .goto Tanaris,38.70,20.10
@@ -4321,6 +4516,11 @@ step
     .goto Tanaris,38.70,20.10
     >>Next stop: |cRXP_PICK_Tanaris|r
     >>Nearest flight point: |cRXP_PICK_Gadgetzan, Tanaris|r
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    +Ready to enter Zul'Farrak
+step
+    .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,1
@@ -4751,6 +4951,25 @@ step
     *Into The Temple of Atal'Hakkar: outside the instance, before you go in. There is more of it inside
     .complete 1475,1
 step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1475,1 >>Into The Temple of Atal'Hakkar
+    .accept 3446,1 >>Into the Depths
+    .accept 3447,1 >>Secret of the Circle
+    .accept 4143,1 >>Haze of Evil
+    .accept 1446,1 >>Jammal'an the Prophet
+    .accept 3528,1 >>The God Hakkar
+    .accept 8232,1 >>The Green Drake << Hunter
+    .accept 8236,1 >>The Azure Key << Rogue
+    .accept 8253,1 >>Destroy Morphaz << Mage
+    .accept 8257,1 >>Blood of Morphaz << Priest
+    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8422,1 >>Trolls of a Feather << Warlock
+    .accept 8425,1 >>Voodoo Feathers << Warrior
+    .accept 9053,1 >>A Better Ingredient << Druid
+    *You get these inside: The Essence of Eranikus
+    +Ready to enter The Temple of Atal'Hakkar
+step
     #completewith inside1
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Along the way in The Temple of Atal'Hakkar|r
@@ -5110,6 +5329,14 @@ step
     .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .target Sully McCleary
 step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Before you enter Alcaz Prison: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95262,1 >>The Secret Prison
+    .accept 96381,1 >>A Bit of Wet Work
+    .accept 96772,1 >>The Dragon's Journal
+    *You get these inside: Somber News, The Man in the Iron Chains, More Valuable Than Gold
+    +Ready to enter Alcaz Prison
+step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
@@ -5415,6 +5642,16 @@ step
     .mob Legashi Slayer
     .mob Blackmaw Headhunter
     .mob Legashi Satyr
+step
+    .goto Azshara,38.58,33.22
+    >>|cRXP_WARN_Before you enter Blackmaw Hold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 92066,1 >>The Twin Bears
+    .accept 92344,1 >>Get to the Roots of It
+    .accept 92069,1 >>Claws That Rend, Tusks that Gore
+    .accept 97173,1 >>Blackmaw Magic
+    .accept 92065,1 >>Blackmaw Reclamation
+    .accept 97327,1 >>Blackmaw Pouches
+    +Ready to enter Blackmaw Hold
 step
     #completewith inside1
     .goto Azshara,38.58,33.22
@@ -5832,6 +6069,22 @@ step
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3802,1 >>Dark Iron Legacy
+    .accept 4136,1 >>Ribbly Screwspigot
+    .accept 4241,1 >>Marshal Windsor
+    .accept 4123,1 >>The Heart of the Mountain
+    .accept 4126,1 >>Hurley Blackbreath
+    .accept 4263,1 >>Incendius!
+    .accept 4286,1 >>The Good Stuff
+    .accept 4024,1 >>A Taste of Flame
+    .accept 4341,1 >>Kharan Mighthammer
+    *You get these inside: The Love Potion, Abandoned Hope, Ever After, Kharan's Tale, The Bearer of Bad News
+    +Ready to enter Blackrock Depths
+step
     #completewith inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
@@ -5857,8 +6110,6 @@ step
 step
     #label inside1
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
     .turnin 4341 >>Turn in Kharan Mighthammer
@@ -6040,6 +6291,15 @@ step
     .turnin 4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
 step
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4201,1 >>The Love Potion
+    .accept 4362,1 >>The Fate of the Kingdom
+    *You get these inside: A Crumpled Up Note, A Shred of Hope, Jail Break!, The Princess's Surprise
+    +Ready to enter Blackrock Depths
+step
     #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
@@ -6048,8 +6308,6 @@ step
     .collect 11140,1
 step
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
@@ -6200,6 +6458,11 @@ step
     .target Yeh'kinya
 step
     .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    +Ready to enter Zul'Farrak
+step
+    .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,1
@@ -6262,6 +6525,11 @@ step
     .goto Swamp of Sorrows,69.90,53.50
     >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
+    >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3528,1 >>The God Hakkar
+    +Ready to enter The Temple of Atal'Hakkar
+step
+    .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
     >>Use the |cRXP_LOOT_Egg of Hakkar|r in the Sanctum of the Fallen God. Kill the |cRXP_ENEMY_Hakkari Bloodkeepers|r and put out the four Eternal Flames with their |cRXP_LOOT_Hakkari Blood|r. Then kill the |cRXP_ENEMY_Avatar of Hakkar|r and use his |cRXP_LOOT_Essence of Hakkar|r on the egg (The God Hakkar)
     .complete -3528,1
@@ -6387,6 +6655,14 @@ step
     .accept 4241 >>Accept Marshal Windsor
     .target Marshal Maxwell
 step
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4241,1 >>Marshal Windsor
+    *You get these inside: Abandoned Hope
+    +Ready to enter Blackrock Depths
+step
     #completewith inside1
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
@@ -6396,8 +6672,6 @@ step
 step
     #label inside1
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
     .turnin 4241 >>Turn in Marshal Windsor
@@ -6411,6 +6685,13 @@ step
     .turnin 4242 >>Turn in Abandoned Hope
     .target Marshal Maxwell
 step
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Depths: get your group together|r
+    *You get these inside: A Crumpled Up Note, A Shred of Hope, Jail Break!
+    +Ready to enter Blackrock Depths
+step
     #completewith inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Depths|r
@@ -6419,8 +6700,6 @@ step
     .collect 11140,1
 step
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Kill |cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r or |cRXP_ENEMY_Anvilrage Guardsman|r (elite, bring help) until you get |cRXP_LOOT_A Crumpled Up Note|r, then use it to start the quest
     .mob Anvilrage Overseer
@@ -6611,6 +6890,24 @@ step
     .accept 4734 >>Accept Egg Freezing (level 57)
     .target Tinkee Steamboil
 step
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4788,1 >>The Final Tablets
+    .accept 4701,1 >>Put Her Down
+    .accept 4729,1 >>Kibler's Exotic Pets
+    .accept 4862,1 >>En-Ay-Es-Tee-Why
+    .accept 4734,1 >>Egg Freezing
+    .accept 4764,1 >>Doomrigger's Clasp
+    .accept 4866,1 >>Mother's Milk
+    .accept 6502,1 >>Drakefire Amulet
+    .accept 98969,1 >>The Eyes of the Spire << Warrior/Shaman/Warlock
+    .accept 98970,1 >>The Eyes of the Spire << Hunter/Mage/Druid
+    .accept 98974,1 >>The Eyes of the Spire << Paladin/Rogue/Priest
+    *You get these inside: Bijou's Belongings, Message to Maxwell, Seal of Ascension, Urok Doomhowl, Pip Quickwit, At Your Service!, General Drakkisath's Command, The Matron Protectorate
+    +Ready to enter Blackrock Spire
+step
     #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
@@ -6650,8 +6947,6 @@ step
     .collect 12533,1
 step
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .accept 4742 >>Accept Seal of Ascension (level 57)
@@ -6968,6 +7263,11 @@ step
     +I have it, or somebody in my group can open it
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
     .complete -5167,4
@@ -6975,6 +7275,11 @@ step
     .goto Eastern Plaguelands,26.52,10.36
     >>Next stop: |cRXP_PICK_Eastern Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    +Ready to enter Stratholme
+step
+    .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot 10 |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
     .complete -5166,4
@@ -6988,6 +7293,18 @@ step
     >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
     .turnin 4765 >>Turn in Delivery to Ridgewell
     .target Count Remington Ridgewell
+step
+    .goto Searing Gorge,34.80,85.30
+    >>Next stop: |cRXP_PICK_Searing Gorge|r
+    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4735,1 >>Egg Collection
+    .accept 4743,1 >>Seal of Ascension
+    .accept 5081,1 >>Maxwell's Mission
+    .accept 5102,1 >>General Drakkisath's Demise
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Blackrock Spire
 step
     #completewith inside8
     .goto Searing Gorge,34.80,85.30
@@ -7003,8 +7320,6 @@ step
     .mob Chromatic Elite Guard
 step
     .goto Searing Gorge,34.80,85.30
-    >>Next stop: |cRXP_PICK_Searing Gorge|r
-    >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     *The Seal of Ascension opens the door to the upper part of Blackrock Spire
@@ -7302,6 +7617,11 @@ step
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4734,1 >>Egg Freezing
+    +Ready to enter Blackrock Spire
+step
+    .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
     .complete -4734,1
@@ -7318,6 +7638,11 @@ step
     .goto Searing Gorge,34.80,85.30
     >>Next stop: |cRXP_PICK_Searing Gorge|r
     >>Nearest flight point: |cRXP_PICK_Thorium Point, Searing Gorge|r
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4735,1 >>Egg Collection
+    +Ready to enter Blackrock Spire
+step
+    .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
     .complete -4735,1
@@ -7489,6 +7814,11 @@ step << Dwarf Paladin/Human Paladin
     .complete 7642,3
     .complete 7642,2
 step << Dwarf Paladin/Human Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
+    +Ready to enter Stratholme
+step << Dwarf Paladin/Human Paladin
     #label travel8
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
@@ -7550,6 +7880,14 @@ step << Dwarf Paladin/Human Paladin
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step << Dwarf Paladin/Human Paladin
+    .goto Feralas,59.20,45.10
+    >>Next stop: |cRXP_PICK_Feralas|r
+    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
+    >>|cRXP_WARN_Before you enter Dire Maul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7643,1 >>Ancient Equine Spirit << Dwarf Paladin/Human Paladin
+    *You get these inside: Blessed Arcanite Barding (Dwarf Paladin/Human Paladin only)
+    +Ready to enter Dire Maul
+step << Dwarf Paladin/Human Paladin
     #completewith inside1
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_On the way in Dire Maul|r
@@ -7559,8 +7897,6 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     #label inside1
     .goto Feralas,59.20,45.10
-    >>Next stop: |cRXP_PICK_Feralas|r
-    >>Nearest flight point: |cRXP_PICK_Feathermoon, Feralas|r
     >>|cRXP_WARN_Enter Dire Maul with a group|r
     >>Talk to |cRXP_FRIENDLY_Ancient Equine Spirit|r
     .turnin 7643 >>Turn in Ancient Equine Spirit << Dwarf Paladin/Human Paladin
@@ -7676,6 +8012,20 @@ step
     .itemcount 13704,<1
     +I have it, or somebody in my group can open it
 step
+    .goto Western Plaguelands,69.70,73.20
+    >>Next stop: |cRXP_PICK_Western Plaguelands|r
+    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5529,1 >>Plagued Hatchlings
+    .accept 4771,1 >>Dawn's Gambit
+    .accept 5343,1 >>Barov Family Fortune
+    .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
+    .accept 97169,1 >>The Darkreaver Menace << Shaman
+    .accept 7629,1 >>Imp Delivery << Warlock
+    .accept 7647,1 >>Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    +Ready to enter Scholomance
+step
     #completewith inside3
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
@@ -7698,8 +8048,6 @@ step << Paladin/Priest/Rogue
     .complete -99039,1
 step
     .goto Western Plaguelands,69.70,73.20
-    >>Next stop: |cRXP_PICK_Western Plaguelands|r
-    >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
     .complete -5343,3
@@ -7813,6 +8161,11 @@ step
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5515,1 >>Krastinov's Bag of Horrors
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Jandice Barov|r. Loot |cRXP_LOOT_Krastinov's Bag of Horrors|r (Krastinov's Bag of Horrors)
     .complete -5515,1
@@ -7823,6 +8176,11 @@ step
     .turnin 5515 >>Turn in Krastinov's Bag of Horrors
     .accept 5384 >>Accept Kirtonos the Herald (level 55)
     .target Eva Sarkhoff
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5384,1 >>Kirtonos the Herald
+    +Ready to enter Scholomance
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -7875,6 +8233,12 @@ step
     .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
 step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5463,1 >>Menethil's Gift
+    *You get these inside: Menethil's Gift
+    +Ready to enter Stratholme
+step
     #completewith next
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_On the way in Stratholme|r
@@ -7903,6 +8267,11 @@ step
     .turnin 5465 >>Turn in Soulbound Keepsake
     .accept 5466 >>Accept The Lich, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5466,1 >>The Lich, Ras Frostwhisper
+    +Ready to enter Scholomance
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -8121,6 +8490,11 @@ step
     +I have it, or somebody in my group can open it
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
     +Doctor Theolen Krastinov, the Butcher: part 1 done
@@ -8141,6 +8515,11 @@ step
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5515,1 >>Krastinov's Bag of Horrors
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Kill |cRXP_ENEMY_Jandice Barov|r. Loot |cRXP_LOOT_Krastinov's Bag of Horrors|r (Krastinov's Bag of Horrors)
     .complete -5515,1
@@ -8151,6 +8530,11 @@ step
     .turnin 5515 >>Turn in Krastinov's Bag of Horrors
     .accept 5384 >>Accept Kirtonos the Herald (level 55)
     .target Eva Sarkhoff
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5384,1 >>Kirtonos the Herald
+    +Ready to enter Scholomance
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -8314,6 +8698,24 @@ step
     >>The Scarlet Bastion in Stratholme is locked. Somebody in the group needs |cRXP_LOOT_The Scarlet Key|r, from |cRXP_PICK_Doan's Strongbox|r in the Library of the Scarlet Monastery, or a high Lockpicking skill
     .itemcount 7146,<1
     +I have it, or somebody in my group can open it
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5212,1 >>The Flesh Does Not Lie
+    .accept 5214,1 >>The Great Ezra Grimm
+    .accept 5243,1 >>Houses of the Holy
+    .accept 5251,1 >>The Archivist
+    .accept 5282,1 >>The Restless Souls
+    .accept 5463,1 >>Menethil's Gift
+    .accept 5848,1 >>Of Love and Family
+    .accept 83934,1 >>Show Me the Money!
+    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
+    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
+    .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
+    .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
+    *You get these inside: The Medallion of Faith, Aurius' Reckoning
+    +Ready to enter Stratholme
 step
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
@@ -8539,6 +8941,12 @@ step
     .turnin 5214 >>Turn in The Great Ezra Grimm
     .target Smokey LaRue
 step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5213,1 >>The Active Agent
+    *You get these inside: The Truth Comes Crashing Down
+    +Ready to enter Stratholme
+step
     #completewith inside2
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
@@ -8569,6 +8977,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .turnin 5213 >>Turn in The Active Agent
     .target Betina Bigglezink
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5263,1 >>Above and Beyond
+    +Ready to enter Stratholme
 step
     #completewith next
     .goto Eastern Plaguelands,26.52,10.36
@@ -8851,6 +9264,11 @@ step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Chillwind Camp, Western Plaguelands|r
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7629,1 >>Imp Delivery << Warlock
+    +Ready to enter Scholomance
+step << Warlock
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Go to |cRXP_PICK_J'eevee|r and do what the quest asks (Imp Delivery)
     .complete -7629,1
@@ -8897,6 +9315,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
+step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you enter Dire Maul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7488,1 >>Lethtendris's Web
+    .accept 7441,1 >>Pusillin and the Elder Azj'Tordin
+    .accept 5526,1 >>Shards of the Felvine
+    .accept 7482,1 >>Elven Legends
+    .accept 7581,1 >>The Prison's Bindings << Warlock
+    .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
+    *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Warrior/Paladin only)
+    +Ready to enter Dire Maul
 step
     #completewith inside4
     .goto Feralas,59.20,45.10
@@ -9313,6 +9742,14 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
+    .goto Un'Goro Crater,48.00,6.03
+    >>Next stop: |cRXP_PICK_Un'Goro Crater|r
+    >>Nearest flight point: |cRXP_PICK_Marshal's Refuge, Un'Goro Crater|r
+    >>|cRXP_WARN_Before you enter The Shaper's Terrace: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95924,1 >>Panic at the Digsite
+    .accept 95925,1 >>Mapping the Way Forward
+    +Ready to enter The Shaper's Terrace
+step
     #completewith inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
@@ -9332,8 +9769,6 @@ step
 step
     #label inside1
     .goto Un'Goro Crater,48.00,6.03
-    >>Next stop: |cRXP_PICK_Un'Goro Crater|r
-    >>Nearest flight point: |cRXP_PICK_Marshal's Refuge, Un'Goro Crater|r
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Venomridge|r (Panic at the Digsite)
     .complete -95924,1

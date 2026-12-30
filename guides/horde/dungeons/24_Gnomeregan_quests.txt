@@ -39,6 +39,12 @@ step
     .target Scooty
 step
     .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Before you enter Gnomeregan: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2841,1 >>Rig Wars
+    *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
+    +Ready to enter Gnomeregan
+step
+    .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Enter Gnomeregan with a group|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2951 >>Accept The Sparklematic 5200! (level 25)

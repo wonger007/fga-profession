@@ -578,6 +578,26 @@ class Dungeons(unittest.TestCase):
         out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig", 7, kill=[9])})
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
 
+    def test_all_quests_are_asked_for_right_before_going_in(self):
+        out = dungeon({
+            10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig Outside", 1, kill=[3], zoneOrSort=DEADMINES),
+            12: quest("Rescue", 7, taker=1, kill=[6]), 13: quest("First Step", 1, kill=[3]),
+            14: quest("Other Hunt", 1, kill=[6], preQuestSingle=table(13)), 15: quest("For Paladins", 1, kill=[5], requiredClasses=2),
+        })
+        steps = out.split("\nstep")
+        k = next(k for k, step in enumerate(steps) if "+Ready to enter The Deadmines" in step)
+        self.assertEqual(set(re.findall(r"\.accept (\d+),1 >>", steps[k])), {"10", "14", "15"}, out)
+        self.assertIn(".turnin 11", "".join(steps[:k]))  # done and handed in on the way, so not in the log any more
+        self.assertIn(".accept 15,1 >>For Paladins << Paladin", steps[k])
+        self.assertIn("*You get these inside: Rescue", steps[k])
+        self.assertIn("Enter The Deadmines", steps[k + 1])
+        self.assertNotIn("WARN_Enter", "".join(steps[:k]))
+
+    def test_every_visit_is_asked_for_apart(self):
+        out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Again", 1, kill=[6], preQuestSingle=table(10))})
+        checks = [re.findall(r"\.accept (\d+),1 ", step) for step in out.split("\nstep") if "+Ready to enter" in step]
+        self.assertEqual(checks, [["10"], ["11"]], out)
+
     def test_an_objective_listed_twice_is_done_once_and_inside(self):
         NPCS[9] = npc("[DNT] Kill Credit: Place Bomb", DEADMINES, (-1, -1))
         trigger = {1: "Bomb placed", 2: {WESTFALL: table(table(52, 49))}}
@@ -600,6 +620,7 @@ class Dungeons(unittest.TestCase):
         self.assertEqual(len(steps), 1, steps)
         for part in ("The Deadmines|r", "by the forge", "Gilnid", ".use 254553", ".complete -92753,1"):
             self.assertIn(part, steps[0])
+        self.assertLess(text.index("+Ready to enter The Deadmines"), text.index(steps[0]))
         self.assertIn("the exit at the back", next(s for s in text.split("\nstep") if ".turnin 92753" in s))
 
     def test_plenty_outside_the_instance_is_done_on_the_way_in(self):
@@ -691,6 +712,18 @@ class Checks(unittest.TestCase):
         ambush = ".goto A,9,9\n>>Kill |cRXP_ENEMY_Y|r (Pyrewood Ambush)\n.complete 452,1"  # listed as one that starts on accepting
         accept = ".goto A,1,1\n.accept 452 >>Accept Pyrewood Ambush"
         self.assertEqual(len(val.check_escorts(self.PATH, self.steps(accept, other, ambush))), 1)
+
+    def test_a_dungeon_needs_its_quests_first(self):
+        take = "step\n.accept 8 >>Accept Boars\nstep\n.accept 9 >>Accept Wolves\n"
+        door = "step\n.accept 8,1 >>Boars\n.accept 9,1 >>Wolves\n+Ready to enter Cave\n"
+        inside = "step\n>>|cRXP_WARN_Enter Cave with a group|r\n.complete -8,1\nstep\n>>|cRXP_WARN_Still inside Cave|r\n.complete -9,1\n"
+        check = lambda text: val.check_ready(self.PATH, text)  # noqa: E731
+        self.assertEqual(check(take + door + inside), [])
+        self.assertEqual(len(check(take + inside)), 3)  # no such step, so neither quest is asked for
+        self.assertEqual(len(check(take + door.replace(".accept 9,1 >>Wolves\n", "") + inside)), 1)
+        self.assertEqual(len(check(take.replace(".accept 9 >>", ".turnin 9 >>") + door + inside)), 1)
+        self.assertEqual(len(check(take + door + inside + "step\n.turnin 8 >>Turn in Boars\n" + inside)), 1)  # the second visit needs a step of its own
+        self.assertEqual(len(check(take + "step\n.accept 8,1 >>Boars\n")), 1)
 
     def test_trips_into_a_dungeon_and_its_caves(self):
         inside = ".goto A,1,1\n>>|cRXP_WARN_Enter Cave with a group|r"

@@ -112,6 +112,11 @@ step << Druid
     .target Torwa Pathfinder
 step
     .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    +Ready to enter Zul'Farrak
+step
+    .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,1
@@ -385,6 +390,25 @@ step
     .turnin 1444 >>Turn in Return to Fel'Zerul
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1445,1 >>The Temple of Atal'Hakkar
+    .accept 3446,1 >>Into the Depths
+    .accept 3447,1 >>Secret of the Circle
+    .accept 4146,1 >>Zapper Fuel
+    .accept 1446,1 >>Jammal'an the Prophet
+    .accept 3528,1 >>The God Hakkar
+    .accept 8232,1 >>The Green Drake << Hunter
+    .accept 8236,1 >>The Azure Key << Rogue
+    .accept 8253,1 >>Destroy Morphaz << Mage
+    .accept 8257,1 >>Blood of Morphaz << Priest
+    .accept 8413,1 >>Da Voodoo << Shaman
+    .accept 8422,1 >>Trolls of a Feather << Warlock
+    .accept 8425,1 >>Voodoo Feathers << Warrior
+    .accept 9053,1 >>A Better Ingredient << Druid
+    *You get these inside: The Essence of Eranikus
+    +Ready to enter The Temple of Atal'Hakkar
 step
     #completewith inside1
     .goto Swamp of Sorrows,69.90,53.50

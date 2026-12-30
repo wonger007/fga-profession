@@ -41,6 +41,11 @@ step << Rogue
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
 step << Rogue
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    +Ready to enter Shadowfang Keep
+step << Rogue
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -99,6 +104,15 @@ step << Rogue
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
     .accept 78676 >>Accept The Eye of Bhossca << Rogue
+step
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Before you enter Scarlet Monastery: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1050,1 >>Mythology of the Titans
+    .accept 96800,1 >>Past Due
+    .accept 1053,1 >>In the Name of the Light
+    .accept 78676,1 >>The Eye of Bhossca << Rogue
+    .accept 1951,1 >>Rituals of Power << Mage
+    +Ready to enter Scarlet Monastery
 step << Rogue
     #completewith inside3
     .goto Tirisfal Glades,82.60,33.80

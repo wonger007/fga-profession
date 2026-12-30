@@ -56,6 +56,14 @@ step
     .accept 96381 >>Accept A Bit of Wet Work (level 48)
     .target Sully McCleary
 step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Before you enter Alcaz Prison: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95262,1 >>The Secret Prison
+    .accept 96381,1 >>A Bit of Wet Work
+    .accept 96772,1 >>The Dragon's Journal
+    *You get these inside: Somber News, The Man in the Iron Chains, More Valuable Than Gold
+    +Ready to enter Alcaz Prison
+step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r

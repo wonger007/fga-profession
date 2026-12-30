@@ -84,6 +84,17 @@ step
     .collect 9280,1
     .isOnQuest 2930
 step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Before you enter Gnomeregan: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 2922,1 >>Save Techbot's Brain!
+    .accept 2924,1 >>Essential Artificials
+    .accept 2928,1 >>Gyrodrillmatic Excavationators
+    .accept 2930,1 >>Data Rescue
+    .accept 2962,1 >>The Only Cure is More Green Glow
+    .accept 2929,1 >>The Grand Betrayal
+    *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
+    +Ready to enter Gnomeregan
+step
     #completewith inside2
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Along the way in Gnomeregan|r

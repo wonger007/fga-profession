@@ -84,6 +84,11 @@ step << Undead Paladin
     *The arrow points to your next stop
     .complete 95036,1
 step << Undead Paladin
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
+    +Ready to enter Shadowfang Keep
+step << Undead Paladin
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
@@ -95,6 +100,11 @@ step << Undead Paladin
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
     .complete -95036,3
+step << Undead Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you enter The Deadmines: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
+    +Ready to enter The Deadmines
 step << Undead Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r

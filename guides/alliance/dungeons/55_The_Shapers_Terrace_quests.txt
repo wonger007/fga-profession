@@ -13,6 +13,12 @@ step
     .accept 95925 >>Accept Mapping the Way Forward
     .target Curator Thorius
 step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you enter The Shaper's Terrace: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95924,1 >>Panic at the Digsite
+    .accept 95925,1 >>Mapping the Way Forward
+    +Ready to enter The Shaper's Terrace
+step
     #completewith inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r

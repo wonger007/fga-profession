@@ -92,6 +92,15 @@ step
     .accept 97130 >>Accept Ancient Gurubashi Secrets (level 34)
     .target Archmage Timear
 step
+    .goto Stranglethorn Vale,21.24,27.81
+    >>|cRXP_WARN_Before you enter The Drowned City: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95787,1 >>Take Two With Water
+    .accept 95788,1 >>Magics of the Drowned City
+    .accept 95789,1 >>Shady Saltseers
+    .accept 95791,1 >>The Saltseer Captain
+    .accept 97130,1 >>Ancient Gurubashi Secrets
+    +Ready to enter The Drowned City
+step
     #completewith inside1
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Along the way in The Drowned City|r

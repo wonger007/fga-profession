@@ -293,6 +293,20 @@ step
     .accept 4126 >>Accept Hurley Blackbreath (level 50)
     .target Ragnar Thunderbrew
 step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3802,1 >>Dark Iron Legacy
+    .accept 4136,1 >>Ribbly Screwspigot
+    .accept 4241,1 >>Marshal Windsor
+    .accept 4123,1 >>The Heart of the Mountain
+    .accept 4126,1 >>Hurley Blackbreath
+    .accept 4263,1 >>Incendius!
+    .accept 4286,1 >>The Good Stuff
+    .accept 4024,1 >>A Taste of Flame
+    .accept 4341,1 >>Kharan Mighthammer
+    *You get these inside: The Love Potion, Abandoned Hope, Ever After, Kharan's Tale, The Bearer of Bad News
+    +Ready to enter Blackrock Depths
+step
     #completewith inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Depths|r
@@ -470,6 +484,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r in Kharanos
     .turnin 4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4201,1 >>The Love Potion
+    .accept 4362,1 >>The Fate of the Kingdom
+    *You get these inside: A Crumpled Up Note, A Shred of Hope, Jail Break!, The Princess's Surprise
+    +Ready to enter Blackrock Depths
 step
     #completewith inside5
     .goto Searing Gorge,34.80,85.30

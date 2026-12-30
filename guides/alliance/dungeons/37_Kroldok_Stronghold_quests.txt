@@ -100,6 +100,15 @@ step
     .accept 94984 >>Accept Tome of Twilight (level 39)
     .target Ashe Amberhall
 step
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_Before you enter Krol'dok Stronghold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 94983,1 >>Twilight Mementos
+    .accept 94984,1 >>Tome of Twilight
+    .accept 94982,1 >>Eye of Mugg
+    .accept 96771,1 >>Vengeance of the Highborne
+    *You get these inside: Krol'dok Moulding
+    +Ready to enter Krol'dok Stronghold
+step
     #completewith inside1
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Along the way in Krol'dok Stronghold|r

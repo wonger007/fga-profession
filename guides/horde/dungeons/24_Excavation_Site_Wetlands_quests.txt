@@ -23,6 +23,13 @@ step
     .accept 95682 >>Accept Open the Maw
     .target Deathstalker Agent
 step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Before you enter Excavation Site: Wetlands: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95682,1 >>Open the Maw
+    .accept 95697,1 >>Changing Tastes
+    *You get these inside: Elder Knowledge
+    +Ready to enter Excavation Site: Wetlands
+step
     #completewith inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r

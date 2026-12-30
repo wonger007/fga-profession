@@ -200,6 +200,19 @@ step
     .mob Magra
     .isOnQuest 7067
 step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Before you enter Maraudon: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7070,1 >>Shadowshard Fragments
+    .accept 7028,1 >>Twisted Evils
+    .accept 7041,1 >>Vyletongue Corruption
+    .accept 7067,1 >>The Pariah's Instructions
+    .accept 7044,1 >>Legends of Maraudon
+    .accept 93404,1 >>Rot and Regret
+    .accept 7065,1 >>Corruption of Earth and Seed
+    .accept 81790,1 >>Materials of Significance << Paladin
+    *You get these inside: The Scepter of Celebras, Seed of Life
+    +Ready to enter Maraudon
+step
     #completewith inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Along the way in Maraudon|r
@@ -320,6 +333,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore
     .turnin 7070 >>Turn in Shadowshard Fragments
     .target Archmage Tervosh
+step << Paladin
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 81790,1 >>Materials of Significance << Paladin
+    +Ready to enter Blackrock Depths
 step << Paladin
     #completewith inside2
     .goto Searing Gorge,34.80,85.30

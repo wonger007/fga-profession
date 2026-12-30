@@ -80,6 +80,14 @@ step
     .accept 96984 >>Accept Heart of Disruption
     .target Image of Archmage Modera
 step
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_Before you enter City of Dalaran: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 96984,1 >>Heart of Disruption
+    .accept 96986,1 >>The Grave Knight
+    .accept 96988,1 >>Source of Power
+    *You get these inside: Opportunistic Education
+    +Ready to enter City of Dalaran
+step
     #completewith inside1
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Along the way in City of Dalaran|r

@@ -29,6 +29,11 @@ step
     .target Yeh'kinya
 step
     .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    +Ready to enter Zul'Farrak
+step
+    .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
     >>Kill |cRXP_ENEMY_Theka the Martyr|r or |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Loot |cRXP_LOOT_First Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,1
@@ -72,6 +77,11 @@ step
     .turnin 4726 >>Turn in Broodling Essence
     .accept 4808 >>Accept Felnok Steelspring
     .target Tinkee Steamboil
+step
+    .goto Swamp of Sorrows,69.90,53.50
+    >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 3528,1 >>The God Hakkar
+    +Ready to enter The Temple of Atal'Hakkar
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
@@ -161,6 +171,23 @@ step
     >>Talk to |cRXP_FRIENDLY_Ragged John|r at Flame Crest
     .accept 4866 >>Accept Mother's Milk (level 55)
     .target Ragged John
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4788,1 >>The Final Tablets
+    .accept 4724,1 >>The Pack Mistress
+    .accept 4729,1 >>Kibler's Exotic Pets
+    .accept 4862,1 >>En-Ay-Es-Tee-Why
+    .accept 4981,1 >>Operative Bijou
+    .accept 4734,1 >>Egg Freezing
+    .accept 4768,1 >>The Darkstone Tablet
+    .accept 4866,1 >>Mother's Milk
+    .accept 4903,1 >>Warlord's Command
+    .accept 98969,1 >>The Eyes of the Spire << Warrior/Shaman/Warlock
+    .accept 98970,1 >>The Eyes of the Spire << Hunter/Mage/Druid
+    .accept 98974,1 >>The Eyes of the Spire << Paladin/Rogue/Priest
+    *You get these inside: Bijou's Belongings, Bijou's Reconnaissance Report, Seal of Ascension, Urok Doomhowl, Pip Quickwit, At Your Service!, The Matron Protectorate
+    +Ready to enter Blackrock Spire
 step
     #completewith inside3
     .goto Searing Gorge,34.80,85.30
@@ -491,6 +518,15 @@ step
     .accept 5166 >>Accept Breastplate of the Chromatic Flight (level 57)
     .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
 step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4735,1 >>Egg Collection
+    .accept 4743,1 >>Seal of Ascension
+    .accept 4974,1 >>For The Horde!
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Blackrock Spire
+step
     #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
@@ -569,6 +605,11 @@ step
     .target Rexxar
 step
     .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    +Ready to enter Stratholme
+step
+    .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot 10 |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
     .complete -5166,4
@@ -582,6 +623,11 @@ step
     +I have it, or somebody in my group can open it
 step
     .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
     .complete -5167,4
@@ -591,6 +637,11 @@ step
     .turnin 6568 >>Turn in The Testament of Rexxar
     .accept 6569 >>Accept Oculus Illusions (level 55)
     .target Myranda the Hag
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 6569,1 >>Oculus Illusions
+    +Ready to enter Blackrock Spire
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
@@ -674,6 +725,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin 4735 >>Turn in Egg Collection
     .target Tinkee Steamboil
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 6602,1 >>Blood of the Black Dragon Champion
+    +Ready to enter Blackrock Spire
 step
     #completewith inside6
     .goto Searing Gorge,34.80,85.30

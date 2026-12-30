@@ -258,6 +258,17 @@ step
     .mob Skeletal Miner
     .mob Undead Dynamiter
     .mob Undead Excavator
+step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you enter The Deadmines: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 214,1 >>Red Silk Bandanas
+    .accept 168,1 >>Collecting Memories
+    .accept 92753,1 >>Destruction in Deadmines
+    .accept 167,1 >>Oh Brother...
+    .accept 2040,1 >>Underground Assault
+    .accept 166,1 >>The Defias Brotherhood
+    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    +Ready to enter The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
@@ -323,6 +334,12 @@ step << Dwarf Paladin/Human Paladin
     >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Thundris Windweaver|r. You may have to buy it or do something for it (The Test of Righteousness)
     .complete 1654,4
     .target Thundris Windweaver
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: get your group together|r
+    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    +Ready to enter Shadowfang Keep
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     #completewith inside2

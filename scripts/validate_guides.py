@@ -93,7 +93,7 @@ VALID_SKILLS = {
 ROUTED = ("zones", "dungeons")
 
 ARGUMENTS = {
-    ".accept": r"\d+ >>.+",
+    ".accept": r"\d+(,1)? >>.+",  # with ",1" it only looks whether the quest is in the log: check_ready
     ".complete": r"-?\d+,[1-9]\d*",
     ".turnin": r"(\d+|-\d+(,1)?) >>.+",
     ".xp": r"[1-9]\d?|<[1-9]\d?,1",
@@ -328,6 +328,8 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
                 continue
             command, maybe, quest = match.group(1), match.group(2), int(match.group(3))
             where = f"{path}: step {idx}: quest {quest}"
+            if command == "accept" and re.match(r"\.accept \d+,1 ", line):
+                continue
             if command == "accept":
                 if quest in accepted:
                     errors.append(f"{where} is accepted twice")
@@ -341,6 +343,41 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
                 errors.append(f"{where} has .{command} after it was turned in")
             if command == "turnin":
                 turned_in.add(quest)
+    return errors
+
+
+def check_ready(path: pathlib.Path, text: str) -> list[str]:
+    """Before each visit to a dungeon, a step that asks for all the quests it takes, each picked up before it."""
+    errors: list[str] = []
+    accepted: set[int] = set()
+    turned_in: set[int] = set()
+    asked: set[int] = set()
+    ready = here = ""
+    for idx, step in enumerate(re.split(r"^(?=step\b)", text, flags=re.MULTILINE)[1:], 1):
+        where = f"{path}: step {idx}"
+        checks = {int(q) for q in re.findall(r"^\s*\.accept (\d+),1 ", step, re.MULTILINE)}
+        door = re.search(r"^\s*\+Ready to enter (.+)$", step, re.MULTILINE)
+        if door:
+            ready, here, asked = door[1], "", checks
+            errors += [f"{where}: asks for quest {q}, which can't be in the log here" for q in sorted(checks - accepted | checks & turned_in)]
+            continue
+        if checks:
+            errors.append(f"{where}: .accept with ,1 outside a step that says ready to enter")
+        inside = re.search(r"WARN_(?:Enter|Still inside|Along the way in|On the way in|Before you leave) (.+?)(?: with a group|: get what is still missing)?\|r", step)
+        if inside:
+            if inside[1] != here and inside[1] != ready:
+                errors.append(f"{where}: goes into {inside[1]} without a step before it that says ready to enter")
+            here, ready = inside[1], ""
+            if ".isOnQuest" not in step:
+                for q in sorted({int(q) for q in re.findall(r"^\s*\.(?:complete|turnin) -?(\d+)", step, re.MULTILINE)} & accepted - asked):
+                    errors.append(f"{where}: needs quest {q}, which the step before going in doesn't ask for")
+        elif "<<" not in step.split("\n")[0]:
+            here = ""
+        new = {int(q) for q in re.findall(r"^\s*\.accept (\d+) ", step, re.MULTILINE)}
+        accepted |= new
+        if inside:
+            asked |= new
+        turned_in |= {int(q) for q in re.findall(r"^\s*\.turnin -?(\d+)", step, re.MULTILINE)}
     return errors
 
 
@@ -452,6 +489,8 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
             errors.append(f"{path}: step {idx} has no autocompleting objective")
 
     errors += check_audience(path, lines)
+    if "dungeons" in pathlib.Path(path).parts:
+        errors += check_ready(path, "\n".join(lines))
     errors += check_capitals(pathlib.Path(path), lines)
     if path.parent.name in ROUTED:
         errors += check_escorts(path, lines) + check_trips(path, lines) + check_tools(path, lines)

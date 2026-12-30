@@ -209,6 +209,14 @@ step
     .accept 94972 >>Accept Tome of Twilight (level 39)
     .target Tran'gul
 step
+    .goto 2548,37.45,37.30
+    >>|cRXP_WARN_Before you enter Krol'dok Stronghold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 94975,1 >>A Token of Vengeance
+    .accept 94972,1 >>Tome of Twilight
+    .accept 94968,1 >>Eye of Mugg
+    *You get these inside: Krol'dok Moulding
+    +Ready to enter Krol'dok Stronghold
+step
     #completewith inside1
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Along the way in Krol'dok Stronghold|r

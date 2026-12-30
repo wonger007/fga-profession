@@ -72,6 +72,15 @@ step
     .accept 1101 >>Accept The Crone of the Kraul (level 29)
     .target Falfindel Waywarder
 step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Before you enter Razorfen Kraul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1221,1 >>Blueleaf Tubers
+    .accept 1101,1 >>The Crone of the Kraul
+    .accept 1701,1 >>Fire Hardened Mail << Warrior
+    .accept 96264,1 >>Elemental Aid << Shaman
+    *You get these inside: Mortality Wanes, Willix the Importer
+    +Ready to enter Razorfen Kraul
+step
     #completewith inside1
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Along the way in Razorfen Kraul|r

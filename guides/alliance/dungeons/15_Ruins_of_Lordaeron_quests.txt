@@ -8,6 +8,11 @@
 
 step
     .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Before you enter Ruins of Lordaeron: get your group together|r
+    *You get these inside: Remember That I Love You, Crest of Lordaeron, Bloodied Insignia
+    +Ready to enter Ruins of Lordaeron
+step
+    .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Enter Ruins of Lordaeron with a group|r
     >>Look out for |cRXP_LOOT_Blood-Stained Parchment|r in here and use it to start the quest. Where it drops isn't known yet
     .collect 251270,1,92415

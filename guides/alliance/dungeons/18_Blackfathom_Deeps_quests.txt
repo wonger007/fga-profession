@@ -43,6 +43,16 @@ step
     .mob Fallenroot Satyr
     .mob Blackfathom Tide Priestess
 step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 971,1 >>Knowledge in the Deeps
+    .accept 1198,1 >>In Search of Thaelrid
+    .accept 1275,1 >>Researching the Corruption
+    .accept 1199,1 >>Twilight Falls
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *You get these inside: Blackfathom Villainy
+    +Ready to enter Blackfathom Deeps
+step
     #completewith inside1
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Along the way in Blackfathom Deeps|r
@@ -111,6 +121,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .turnin 971 >>Turn in Knowledge in the Deeps
     .target Gerrig Bonegrip
+step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    +Ready to enter Shadowfang Keep
 step << Warlock
     #completewith inside2
     .goto Silverpine Forest,44.80,67.80

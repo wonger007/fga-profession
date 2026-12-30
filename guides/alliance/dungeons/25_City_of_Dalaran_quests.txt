@@ -38,6 +38,15 @@ step
     .accept 92458 >>Accept Heart of Disruption
     .target Image of Archmage Modera
 step
+    .goto Alterac Mountains,8.46,59.21
+    >>|cRXP_WARN_Before you enter City of Dalaran: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 92456,1 >>A Green Sample
+    .accept 92457,1 >>Starving Arcane
+    .accept 92458,1 >>Heart of Disruption
+    .accept 92489,1 >>Power Overwhelming
+    .accept 96603,1 >>Unstable Magic
+    +Ready to enter City of Dalaran
+step
     #completewith inside1
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Along the way in City of Dalaran|r

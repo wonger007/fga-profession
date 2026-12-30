@@ -23,6 +23,13 @@ step
     .target Mayena Earthseeker
 step
     .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you enter The Shaper's Terrace: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95926,1 >>The Dark Crystal
+    .accept 95928,1 >>Crystalline Elements
+    .accept 97049,1 >>Essence of Seeping Slimes
+    +Ready to enter The Shaper's Terrace
+step
+    .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Open |cRXP_PICK_Drained Crystal Fragment|r. Loot |cRXP_LOOT_Drained Crystal Fragment|r (The Dark Crystal)
     >>Open |cRXP_PICK_Fiery Crystal Fragment|r. Loot |cRXP_LOOT_Fiery Crystal|r (Crystalline Elements)

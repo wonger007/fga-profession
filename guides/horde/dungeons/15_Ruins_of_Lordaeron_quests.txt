@@ -113,6 +113,15 @@ step
     .accept 95216 >>Accept The New Plague
     .target Theodore Griffs
 step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Before you enter Ruins of Lordaeron: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 92401,1 >>A Frightened Request
+    .accept 92421,1 >>Light's Justice
+    .accept 92422,1 >>The Wrath of Rath'mael
+    .accept 95216,1 >>The New Plague
+    *You get these inside: Unending Torment, Crest of Lordaeron
+    +Ready to enter Ruins of Lordaeron
+step
     #completewith inside1
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Along the way in Ruins of Lordaeron|r

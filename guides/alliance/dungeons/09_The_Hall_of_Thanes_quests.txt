@@ -35,6 +35,14 @@ step
     .accept 96403 >>Accept Important Heirlooms (level 10)
     .target Thom Filch
 step
+    .goto Ironforge,27.63,47.83
+    >>|cRXP_WARN_Before you enter The Hall of Thanes: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 96394,1 >>The Restless Dead
+    .accept 96403,1 >>Important Heirlooms
+    .accept 96393,1 >>Old Ironforge Incursion
+    *You get these inside: An Ancient Grudge
+    +Ready to enter The Hall of Thanes
+step
     #completewith inside1
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Along the way in The Hall of Thanes|r

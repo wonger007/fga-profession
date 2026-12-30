@@ -52,6 +52,16 @@ step
     .accept 5728 >>Accept Hidden Enemies
     .target Thrall
 step
+    .goto Orgrimmar,52.60,49.00
+    >>|cRXP_WARN_Before you enter Ragefire Chasm: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5723,1 >>Testing an Enemy's Strength
+    .accept 5722,1 >>Searching for the Lost Satchel
+    .accept 5725,1 >>The Power to Destroy...
+    .accept 5728,1 >>Hidden Enemies
+    .accept 5761,1 >>Slaying the Beast
+    *You get these inside: Returning the Lost Satchel
+    +Ready to enter Ragefire Chasm
+step
     #completewith inside1
     .goto Orgrimmar,52.60,49.00
     >>|cRXP_WARN_Along the way in Ragefire Chasm|r

@@ -89,6 +89,14 @@ step
     .accept 95647 >>Accept Lost in the Thicket Things
     .target Caitlin Grassman
 step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Before you enter Excavation Site: Wetlands: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 98815,1 >>Highland Hides
+    .accept 95647,1 >>Lost in the Thicket Things
+    .accept 95772,1 >>Songblade Search
+    *You get these inside: Fallen in the Fen, Heartwoven, Lost Relic Carry
+    +Ready to enter Excavation Site: Wetlands
+step
     #completewith inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Along the way in Excavation Site: Wetlands|r

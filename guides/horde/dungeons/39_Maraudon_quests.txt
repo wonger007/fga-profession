@@ -195,6 +195,19 @@ step
     .mob Magra
     .isOnQuest 7067
 step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Before you enter Maraudon: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 7068,1 >>Shadowshard Fragments
+    .accept 7028,1 >>Twisted Evils
+    .accept 7029,1 >>Vyletongue Corruption
+    .accept 7067,1 >>The Pariah's Instructions
+    .accept 7044,1 >>Legends of Maraudon
+    .accept 93404,1 >>Rot and Regret
+    .accept 7064,1 >>Corruption of Earth and Seed
+    .accept 96776,1 >>An'she's Radiance
+    *You get these inside: The Scepter of Celebras, Seed of Life
+    +Ready to enter Maraudon
+step
     #completewith inside1
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Along the way in Maraudon|r
