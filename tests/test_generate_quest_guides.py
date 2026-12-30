@@ -729,15 +729,17 @@ class Checks(unittest.TestCase):
             self.assertEqual(len(check(take + door + head + "\n>>Kill |cRXP_ENEMY_X|r (Boars)\n" + inside)), 1, head)
 
     def test_only_a_dungeon_guide_looks_for_quests_in_the_log(self):
-        text = "#displayname 1-5 Durotar\nstep\n    .goto Durotar,43.00,68.00\n    .accept 8{} >>Boars\n"
+        take = "#displayname 1-5 Durotar\nstep\n    .goto Durotar,43.00,68.00\n    .accept 8 >>Accept Boars\n"
+        look, ready = "step\n    .goto Durotar,43.00,68.00\n    .accept 8,1 >>Boars\n", "    +Ready to enter Cave\n"
+        alone = "step\n    .goto Durotar,43.00,68.00\n" + ready
         with tempfile.TemporaryDirectory() as folder:
-            path = pathlib.Path(folder, "zones", "01_05_Durotar.txt")
-            path.parent.mkdir()
-            found = []
-            for flag in ("", ",1"):
-                path.write_text(text.format(flag), encoding="utf-8")
-                found.append([e for e in val.parse_guide(path)[1] if "ready to enter" in e])
-        self.assertEqual([len(errors) for errors in found], [0, 1], found)
+            for kind, wrong in (("zones", (look, look + ready, alone)), ("professions", (look, look + ready, alone)), ("dungeons", (look,))):
+                path = pathlib.Path(folder, kind, "01_05_Durotar.txt")
+                path.parent.mkdir()
+                for text, count in ((take, 0), *((take + step, 1) for step in wrong), *([(take + look + ready, 0)] if kind == "dungeons" else [])):
+                    path.write_text(text, encoding="utf-8")
+                    errors = [e for e in val.parse_guide(path)[1] if "ready to enter" in e]
+                    self.assertEqual(len(errors), count, (kind, text, errors))
 
     def test_trips_into_a_dungeon_and_its_caves(self):
         inside = ".goto A,1,1\n>>|cRXP_WARN_Enter Cave with a group|r"

@@ -358,6 +358,8 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
         checks = {int(q) for q in re.findall(r"^\s*\.accept (\d+),1 ", step, re.MULTILINE)}
         door = re.search(r"^\s*\+Ready to enter (.+)$", step, re.MULTILINE)
         if door:
+            if "dungeons" not in pathlib.Path(path).parts:
+                errors.append(f"{where}: says ready to enter in a guide that isn't for a dungeon")
             ready, here, asked = door[1], "", checks
             errors += [f"{where}: asks for quest {q}, which can't be in the log here" for q in sorted(checks - accepted | checks & turned_in)]
             continue
