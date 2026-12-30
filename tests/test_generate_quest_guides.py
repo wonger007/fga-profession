@@ -395,6 +395,19 @@ class Zones(unittest.TestCase):
         self.assertEqual(["6-10"], levels(at(6, 6, 6, 6, 6), {wolf: 8}))
         self.assertEqual(["9-10"], levels(at(6, 6, 6, 6, 6), {wolf: 11}))  # nobody can kill them earlier
 
+    def test_no_level_check_at_or_below_the_level_a_part_starts_with(self):
+        quests = self.of_levels(20, 20, 24, 24, 24, 24, 24, 24, 28, 28, 28, 28, 28, 28)
+        for low, checks in ((20, ["24", "28"]), (24, ["28"]), (25, ["28"]), (28, [])):
+            out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests), [gen.Part(set(quests), low, 30)]))
+            self.assertEqual(checks, re.findall(r"(?m)^\.xp (\d+)$", out), low)
+
+    def test_the_zone_guides_ask_only_for_levels_above_their_start(self):
+        for path in gen.GUIDES_DIR.glob("*/zones/*.txt"):
+            body = path.read_text(encoding="utf-8")
+            low = int(re.search(r"(?m)^#displayname (\d+)", body)[1])
+            later = re.findall(r"The next quests are for level (\d+)", body)  # not the first step, which asks for the start level
+            self.assertEqual([], [n for n in later if int(n) <= low], path)
+
     def test_mobs_far_above_the_quest_are_named_with_their_level(self):
         quests = {10: quest("Wolves", 1, kill=[3], requiredLevel=10, questLevel=10)}
         for foe, said in ((13, False), (14, True)):
@@ -836,12 +849,13 @@ class Checks(unittest.TestCase):
         near = "step\n.complete 8,1\n"
         door = "step\n.accept 8,1 >>Boars\n.accept 9,1 >>Wolves\n+Ready to enter Cave\n"
         inside = "step\n>>|cRXP_WARN_Enter Cave with a group|r\n.complete -9,1\n"
-        check = lambda text, path=self.PATH: val.check_ready(path, text)  # noqa: E731
-        self.assertEqual(check(take + have + near + door + inside), [])
-        self.assertEqual(check(take + door + inside), [])  # nothing to do outside: the step before going in says it
-        self.assertEqual(len(check(take + near + door + inside)), 1)
-        self.assertEqual(len(check(take[:take.index("step", 4)] + have.replace(".accept 9,1 >>Wolves\n", "") + near + take[take.index("step", 4):] + near + door + inside)), 2)
-        self.assertEqual(len(check(take + have.replace(".accept 9,1 >>Wolves\n", "") + near + door + inside)), 1)
+        for head in ("", "#name 10 Cave quests (A)\n#displayname Cave (from level 10)\n"):  # as the guides have it
+            check = lambda text: val.check_ready(self.PATH, head + text)  # noqa: E731, B023
+            self.assertEqual(check(take + have + near + door + inside), [])
+            self.assertEqual(check(take + door + inside), [])  # nothing to do outside: the step before going in says it
+            self.assertEqual(len(check(take + near + door + inside)), 1)
+            self.assertEqual(len(check(take[:take.index("step", 4)] + have.replace(".accept 9,1 >>Wolves\n", "") + near + take[take.index("step", 4):] + near + door + inside)), 2)
+            self.assertEqual(len(check(take + have.replace(".accept 9,1 >>Wolves\n", "") + near + door + inside)), 1)
 
     def test_the_step_with_all_quests_sends_nobody_to_a_stop_of_one_class(self):
         for tags in ({}, {"requiredClasses": 2}):
@@ -1532,6 +1546,19 @@ class Travel(unittest.TestCase):
             self.assertEqual(["Westfall", "Duskwood", "Duskwood"], self.stops(body))
             body = f"\n{skipped}\n    +Done\nstep\n    .goto Duskwood,40,40\n    +Done"
             self.assertEqual(["Duskwood", "Duskwood"], self.stops(body))  # either may be a player's first step
+
+    def test_a_step_without_a_place_does_not_name_the_zone_of_one_class(self):
+        rogue = "\nstep << Rogue\n    .goto {},50,50\n    +Done"
+        body = "#name Test\n" + rogue.format("Westfall") + "\nstep\n    +I have all" + rogue.format("Duskwood")
+        body += "\nstep\n    .goto Redridge Mountains,50,50\n    +Done"
+        self.assertEqual(["Westfall", None, "Duskwood", "Redridge Mountains"], self.stops(body))
+
+    def test_only_the_first_step_names_a_zone_it_has_no_place_in(self):
+        for path in (gen.ROOT / "fga-guides").glob("*.lua"):
+            for guide in path.read_text(encoding="utf-8").split("RXPGuides.RegisterGuide([[")[1:]:
+                own = [s for s in re.split(r"(?m)^(?=step\b)", guide)[1:] if "#completewith" not in s]
+                for step in own[1:]:
+                    self.assertFalse(re.search(r">>(?:Start in|Next stop):", step) and ".goto" not in step, (path, step))
 
     def test_a_guide_for_one_class_starts_once(self):
         body = "<< Alliance Rogue\n#name Test\n" + "".join(f"\nstep << Rogue\n    .goto {z},50,50\n    +Done" for z in ("Westfall", "Westfall", "Duskwood"))

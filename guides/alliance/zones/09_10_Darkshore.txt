@@ -8,12 +8,10 @@
 #next 11-15 Darkshore (A)
 
 step
-    .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 958 >>Accept Tools of the Highborne
-    .accept 954 >>Accept Bashal'Aran
-    .target Thundris Windweaver
-    .maxlevel 17
+    .goto Darkshore,37.22,44.22
+    >>Click |cRXP_PICK_WANTED: Murkdeep!|r
+    .accept 98025 >>Accept WANTED: Jai'vhanel (level 10)
+    .maxlevel 18
 step
     .goto Darkshore,36.97,44.13
     >>Talk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r in Auberdine, upstairs in the inn
@@ -21,67 +19,12 @@ step
     .target Wizbang Cranktoggle
     .maxlevel 15
 step
-    .goto Darkshore,40.30,59.73
-    >>Talk to |cRXP_FRIENDLY_Sentinel Tysha Moonblade|r
-    .accept 953 >>Accept The Fall of Ameth'Aran
-    .target Sentinel Tysha Moonblade
-    .maxlevel 17
-step
-    .goto Darkshore,43.30,58.68
-    >>Go to |cRXP_PICK_The Lay of Ameth'Aran|r and do what the quest asks (The Fall of Ameth'Aran)
-    >>Kill |cRXP_ENEMY_Writhing Highborne|r, |cRXP_ENEMY_Wailing Highborne|r or |cRXP_ENEMY_Cursed Highborne|r. Loot 7 |cRXP_LOOT_Highborne Relic|r (Tools of the Highborne)
-    .complete -953,1
-    .complete -958,1
-    .mob Writhing Highborne
-    .mob Wailing Highborne
-    .mob Cursed Highborne
-    .isOnQuest 953,958
-    .maxlevel 17
-step
-    .goto Darkshore,42.65,63.14
-    >>Go to |cRXP_PICK_The Fall of Ameth'Aran|r and do what the quest asks (The Fall of Ameth'Aran)
-    .complete -953,2
-    .isOnQuest 953
-    .maxlevel 17
-step
-    .goto Darkshore,40.30,59.73
-    >>Talk to |cRXP_FRIENDLY_Sentinel Tysha Moonblade|r
-    .turnin -953,1 >>Turn in The Fall of Ameth'Aran
-    .target Sentinel Tysha Moonblade
-step
-    .goto Darkshore,35.56,50.73
-    >>Kill |cRXP_ENEMY_Pygmy Tide Crawler|r or |cRXP_ENEMY_Young Reef Crawler|r. Loot 6 |cRXP_LOOT_Crawler Leg|r (Buzzbox 827)
-    .complete -983,1
-    .mob Pygmy Tide Crawler
-    .mob Young Reef Crawler
-    .isOnQuest 983
-    .maxlevel 15
-step
-    .goto Darkshore,36.64,46.26
-    >>Click |cRXP_PICK_Buzzbox 827|r
-    .turnin -983,1 >>Turn in Buzzbox 827
-step
-    .goto Darkshore,36.64,46.26
-    >>Click |cRXP_PICK_Buzzbox 827|r
-    .accept 1001 >>Accept Buzzbox 411
-    .isQuestTurnedIn 983
-    .maxlevel 17
-step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin -958,1 >>Turn in Tools of the Highborne
+    .accept 958 >>Accept Tools of the Highborne
+    .accept 954 >>Accept Bashal'Aran
     .target Thundris Windweaver
-step
-    .goto Darkshore,33.64,35.74
-    >>Kill |cRXP_ENEMY_Darkshore Thresher|r. Loot 3 |cRXP_LOOT_Thresher Eye|r (Buzzbox 411)
-    .complete -1001,1
-    .mob Darkshore Thresher
-    .isOnQuest 1001
     .maxlevel 17
-step
-    .goto Darkshore,41.96,28.62
-    >>Click |cRXP_PICK_Buzzbox 411|r
-    .turnin -1001,1 >>Turn in Buzzbox 411
 step
     .goto Darkshore,44.28,36.37
     >>Find the source of the strange blue aura in the ruins of Bashal'Aran. (Bashal'Aran)
@@ -115,10 +58,6 @@ step
     .target Asterion
 step
     .goto Darkshore,44.17,36.29
-    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
-    .xp 10
-step
-    .goto Darkshore,44.17,36.29
     >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran
     .accept 956 >>Accept Bashal'Aran
     .target Asterion
@@ -144,10 +83,73 @@ step
     .isQuestTurnedIn 956
     .maxlevel 18
 step
-    .goto Darkshore,37.22,44.22
-    >>Click |cRXP_PICK_WANTED: Murkdeep!|r
-    .accept 98025 >>Accept WANTED: Jai'vhanel
+    .goto Darkshore,40.30,59.73
+    >>Talk to |cRXP_FRIENDLY_Sentinel Tysha Moonblade|r
+    .accept 953 >>Accept The Fall of Ameth'Aran
+    .target Sentinel Tysha Moonblade
+    .maxlevel 17
+step
+    .goto Darkshore,43.30,58.68
+    >>Go to |cRXP_PICK_The Lay of Ameth'Aran|r and do what the quest asks (The Fall of Ameth'Aran)
+    >>North of the Ameth'Aran ruins near the mountain base: Kill |cRXP_ENEMY_Jai'vhanel|r. Loot |cRXP_LOOT_Feather of Jai'vhanel|r (WANTED: Jai'vhanel)
+    >>Kill |cRXP_ENEMY_Writhing Highborne|r, |cRXP_ENEMY_Wailing Highborne|r or |cRXP_ENEMY_Cursed Highborne|r. Loot 7 |cRXP_LOOT_Highborne Relic|r (Tools of the Highborne)
+    .complete -953,1
+    .complete -98025,1
+    .complete -958,1
+    .mob Jai'vhanel
+    .mob Writhing Highborne
+    .mob Wailing Highborne
+    .mob Cursed Highborne
+    .isOnQuest 953,98025,958
+    .maxlevel 17
+step
+    .goto Darkshore,44.64,58.61
+    >>North of the Ameth'Aran ruins near the mountain base: Kill |cRXP_ENEMY_Jai'vhanel|r. Loot |cRXP_LOOT_Feather of Jai'vhanel|r (WANTED: Jai'vhanel)
+    .complete -98025,1
+    .mob Jai'vhanel
+    .isOnQuest 98025
+    .xp <18,1
     .maxlevel 18
+step
+    .goto Darkshore,42.37,61.82
+    >>In Ameth'Aran: Go to |cRXP_PICK_Ancient Flame|r and do what the quest asks (Bashal'Aran)
+    >>Go to |cRXP_PICK_The Fall of Ameth'Aran|r and do what the quest asks (The Fall of Ameth'Aran)
+    .complete -957,1
+    .complete -953,2
+    .use 5338
+    .isOnQuest 957,953
+    .maxlevel 17
+step
+    .goto Darkshore,42.37,61.82
+    >>In Ameth'Aran: Go to |cRXP_PICK_Ancient Flame|r and do what the quest asks (Bashal'Aran)
+    .complete -957,1
+    .use 5338
+    .isOnQuest 957
+    .xp <18,1
+    .maxlevel 18
+step
+    .goto Darkshore,40.30,59.73
+    >>Talk to |cRXP_FRIENDLY_Sentinel Tysha Moonblade|r
+    .turnin -953,1 >>Turn in The Fall of Ameth'Aran
+    .target Sentinel Tysha Moonblade
+step
+    .goto Darkshore,35.56,50.73
+    >>Kill |cRXP_ENEMY_Pygmy Tide Crawler|r or |cRXP_ENEMY_Young Reef Crawler|r. Loot 6 |cRXP_LOOT_Crawler Leg|r (Buzzbox 827)
+    .complete -983,1
+    .mob Pygmy Tide Crawler
+    .mob Young Reef Crawler
+    .isOnQuest 983
+    .maxlevel 15
+step
+    .goto Darkshore,36.64,46.26
+    >>Click |cRXP_PICK_Buzzbox 827|r
+    .turnin -983,1 >>Turn in Buzzbox 827
+step
+    .goto Darkshore,36.64,46.26
+    >>Click |cRXP_PICK_Buzzbox 827|r
+    .accept 1001 >>Accept Buzzbox 411
+    .isQuestTurnedIn 983
+    .maxlevel 17
 step << NightElf
     .goto Darkshore,36.77,44.28
     >>Talk to |cRXP_FRIENDLY_Laird|r in Auberdine, in or next to the inn
@@ -157,30 +159,32 @@ step << NightElf
 step << NightElf
     .goto Darkshore,36.77,44.28
     >>Talk to |cRXP_FRIENDLY_Laird|r in Auberdine, in or next to the inn
-    .accept 6343 >>Accept Return to Nessa << NightElf
+    .accept 6343 >>Accept Return to Nessa (level 10) << NightElf
     .target Laird
     *Return to Nessa: keep it, you turn it in when you go to Nessa Shadowsong in Teldrassil
     *Only if you have done Flight to Auberdine (6342, starts in Teldrassil)
     .isQuestTurnedIn 6342
 step
-    .goto Darkshore,42.37,61.82
-    >>In Ameth'Aran: Go to |cRXP_PICK_Ancient Flame|r and do what the quest asks (Bashal'Aran)
-    .complete -957,1
-    .use 5338
-    .isOnQuest 957
-    .maxlevel 18
-step
-    .goto Darkshore,44.64,58.61
-    >>North of the Ameth'Aran ruins near the mountain base: Kill |cRXP_ENEMY_Jai'vhanel|r. Loot |cRXP_LOOT_Feather of Jai'vhanel|r (WANTED: Jai'vhanel)
-    .complete -98025,1
-    .mob Jai'vhanel
-    .isOnQuest 98025
-    .maxlevel 18
-step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
     .turnin -98025,1 >>Turn in WANTED: Jai'vhanel
     .target Sentinel Glynda Nal'Shea
+step
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin -958,1 >>Turn in Tools of the Highborne
+    .target Thundris Windweaver
+step
+    .goto Darkshore,33.64,35.74
+    >>Kill |cRXP_ENEMY_Darkshore Thresher|r. Loot 3 |cRXP_LOOT_Thresher Eye|r (Buzzbox 411)
+    .complete -1001,1
+    .mob Darkshore Thresher
+    .isOnQuest 1001
+    .maxlevel 17
+step
+    .goto Darkshore,41.96,28.62
+    >>Click |cRXP_PICK_Buzzbox 411|r
+    .turnin -1001,1 >>Turn in Buzzbox 411
 step
     .goto Darkshore,44.17,36.29
     >>Talk to |cRXP_FRIENDLY_Asterion|r in Bashal'Aran

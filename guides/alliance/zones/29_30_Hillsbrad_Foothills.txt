@@ -8,22 +8,27 @@
 #next 31-35 Alterac Mountains (A)
 
 step
-    .goto Hillsbrad Foothills,43.54,30.19
+    .goto Hillsbrad Foothills,51.89,58.68
     >>|cRXP_WARN_The quests in this guide are for level 29 and up. If you're lower, do another zone of your level first|r
     .xp 29
 step
-    .goto Hillsbrad Foothills,43.54,30.19
+    .goto Hillsbrad Foothills,51.89,58.68
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A King's Tribute: level 28, from Grand Mason Marblesten in Ironforge
     *The Shamed Lieutenant: from Lord Grayson Shadowbreaker in Stormwind City
     +On my way
 step
-    .goto Hillsbrad Foothills,43.54,30.19
-    >>Open |cRXP_PICK_Alterac Granite|r. Loot 5 |cRXP_LOOT_Alterac Granite|r (A King's Tribute)
-    *A King's Tribute: keep it, you turn it in when you go to Grand Mason Marblesten in Ironforge
-    .complete -689,1
-    .isOnQuest 689
+    .goto Hillsbrad Foothills,51.89,58.68
+    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r in Southshore, in or next to the inn
+    .accept 555 >>Accept Soothing Turtle Bisque
+    .target Chef Jessen
     .maxlevel 38
+step
+    .goto Hillsbrad Foothills,51.57,58.57
+    >>Talk to |cRXP_FRIENDLY_Barkeep Kelly|r in Southshore, in or next to the inn
+    .accept 98463 >>Accept Talk of the Town
+    .target Barkeep Kelly
+    *Talk of the Town: keep it, you turn it in when you go to Nixxrax Fillamug in Stranglethorn Vale
 step
     .goto Hillsbrad Foothills,51.46,58.39
     >>Talk to |cRXP_FRIENDLY_Lieutenant Farren Orinelle|r in Southshore, in or next to the inn
@@ -37,23 +42,17 @@ step
     .target Lieutenant Farren Orinelle
     .maxlevel 37
 step
-    .goto Hillsbrad Foothills,51.89,58.68
-    >>Talk to |cRXP_FRIENDLY_Chef Jessen|r in Southshore, in or next to the inn
-    .accept 555 >>Accept Soothing Turtle Bisque
-    .target Chef Jessen
-    .maxlevel 38
+    .goto Hillsbrad Foothills,41.02,69.49
+    >>Kill 10 |cRXP_ENEMY_Torn Fin Tidehunter|r (Down the Coast)
+    .complete -536,1
+    .mob Torn Fin Tidehunter
+    .isOnQuest 536
+    .maxlevel 37
 step
     .goto Hillsbrad Foothills,43.95,68.65
     >>Kill 10 |cRXP_ENEMY_Torn Fin Oracle|r (Down the Coast)
     .complete -536,2
     .mob Torn Fin Oracle
-    .isOnQuest 536
-    .maxlevel 37
-step
-    .goto Hillsbrad Foothills,41.02,69.49
-    >>Kill 10 |cRXP_ENEMY_Torn Fin Tidehunter|r (Down the Coast)
-    .complete -536,1
-    .mob Torn Fin Tidehunter
     .isOnQuest 536
     .maxlevel 37
 step
@@ -68,6 +67,20 @@ step
     .target Lieutenant Farren Orinelle
     .isQuestTurnedIn 536
     .maxlevel 40
+step
+    .goto Hillsbrad Foothills,50.35,59.05
+    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r in Southshore, in or next to the inn
+    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
+    .accept 659 >>Accept Hints of a New Plague? (level 30)
+    .target Phin Odelic
+    *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
+step
+    .goto Hillsbrad Foothills,48.33,60.03
+    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r in Southshore
+    .accept 92432 >>Accept An Alarming Request (level 30)
+    .target Emissary Jacques
+    *An Alarming Request: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
+    *An Alarming Request: needed for quests in City of Dalaran
 step
     .goto Hillsbrad Foothills,41.02,69.49
     >>On the Western Strand: Kill |cRXP_ENEMY_Torn Fin Tidehunter|r or |cRXP_ENEMY_Torn Fin Oracle|r. Loot 10 |cRXP_LOOT_Murloc Head|r (Farren's Proof)
@@ -152,26 +165,9 @@ step
     *Reassignment: keep it, you turn it in when you go to Major Samuelson in Stormwind City
     .isQuestTurnedIn 562
 step
-    .goto Hillsbrad Foothills,51.57,58.57
-    >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
-    .xp 30
-step
-    .goto Hillsbrad Foothills,51.57,58.57
-    >>Talk to |cRXP_FRIENDLY_Barkeep Kelly|r in Southshore, in or next to the inn
-    .accept 98463 >>Accept Talk of the Town
-    .target Barkeep Kelly
-    *Talk of the Town: keep it, you turn it in when you go to Nixxrax Fillamug in Stranglethorn Vale
-step
-    .goto Hillsbrad Foothills,50.35,59.05
-    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r in Southshore, in or next to the inn
-    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
-    .accept 659 >>Accept Hints of a New Plague?
-    .target Phin Odelic
-    *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
-step
-    .goto Hillsbrad Foothills,48.33,60.03
-    >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r in Southshore
-    .accept 92432 >>Accept An Alarming Request
-    .target Emissary Jacques
-    *An Alarming Request: keep it, you turn it in when you go to Image of Archmage Modera in Silverpine Forest
-    *An Alarming Request: needed for quests in City of Dalaran
+    .goto Hillsbrad Foothills,43.54,30.19
+    >>Open |cRXP_PICK_Alterac Granite|r. Loot 5 |cRXP_LOOT_Alterac Granite|r (A King's Tribute)
+    *A King's Tribute: keep it, you turn it in when you go to Grand Mason Marblesten in Ironforge
+    .complete -689,1
+    .isOnQuest 689
+    .maxlevel 38

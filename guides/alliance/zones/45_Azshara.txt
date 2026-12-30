@@ -8,6 +8,46 @@
 #next 48-50 Azshara (A)
 
 step
+    .goto Azshara,11.37,78.17
+    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
+    .accept 5535 >>Accept Spiritual Unrest
+    .accept 5536 >>Accept A Land Filled with Hatred
+    .target Loh'atu
+    .maxlevel 58
+step
+    .goto Azshara,11.81,78.36
+    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
+    .turnin -98096,1 >>Turn in Sisters In Duty if you have it
+    .accept 88807 >>Accept Slay the Spitelash
+    .target Commander Truesong
+step
+    .goto Azshara,12.60,77.36
+    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r at Talrendis Point
+    .accept 89001 >>Accept Home on the Range
+    .target Berdun Cliffbrew
+step
+    .goto Azshara,17.27,70.71
+    >>Kill 6 |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
+    .complete -5535,1
+    .mob Highborne Apparition
+    .isOnQuest 5535
+    .maxlevel 58
+step
+    .goto Azshara,19.76,62.16
+    >>Kill 6 |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
+    >>Kill 2 |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
+    .complete -5536,1
+    .complete -5536,2
+    .mob Haldarr Satyr
+    .mob Haldarr Trickster
+    .isOnQuest 5536
+    .maxlevel 58
+step
+    .goto Azshara,20.62,61.91
+    >>Talk to |cRXP_FRIENDLY_Sentinel Keldara Sunblade|r
+    .accept 88857 >>Accept Saving a Sentinel
+    .target Sentinel Keldara Sunblade
+step
     .goto Azshara,20.70,62.00
     >>Click |cRXP_PICK_Book|r
     .accept 81952 >>Accept Everyday Etiquette
@@ -20,73 +60,32 @@ step
     .isOnQuest 81952
     .maxlevel 56
 step
-    .goto Azshara,20.62,61.91
-    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
-    .xp 45
-step
-    .goto Azshara,20.62,61.91
-    >>Talk to |cRXP_FRIENDLY_Sentinel Keldara Sunblade|r
-    .accept 88857 >>Accept Saving a Sentinel
-    .target Sentinel Keldara Sunblade
-step
-    .goto Azshara,12.60,77.36
-    >>Talk to |cRXP_FRIENDLY_Berdun Cliffbrew|r at Talrendis Point
-    .accept 89001 >>Accept Home on the Range
-    .target Berdun Cliffbrew
-step
-    .goto Azshara,11.81,78.36
-    >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
-    .turnin 88857 >>Turn in Saving a Sentinel
-    .turnin -98096,1 >>Turn in Sisters In Duty if you have it
-    .accept 88807 >>Accept Slay the Spitelash
-    .target Commander Truesong
-step
-    .goto Azshara,11.37,78.17
-    >>Talk to |cRXP_FRIENDLY_Loh'atu|r at Talrendis Point
-    .accept 5535 >>Accept Spiritual Unrest
-    .accept 5536 >>Accept A Land Filled with Hatred
-    .target Loh'atu
-    .maxlevel 58
-step
-    .goto Azshara,17.28,68.55
-    >>Kill 6 |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
-    .complete -5535,2
-    .mob Highborne Lichling
-    .isOnQuest 5535
-    .maxlevel 58
-step
-    .goto Azshara,20.27,62.23
-    >>Kill 2 |cRXP_ENEMY_Haldarr Trickster|r (A Land Filled with Hatred)
-    >>Kill 6 |cRXP_ENEMY_Haldarr Satyr|r (A Land Filled with Hatred)
-    >>Kill 2 |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
-    .complete -5536,2
-    .complete -5536,1
-    .complete -5536,3
-    .mob Haldarr Trickster
-    .mob Haldarr Satyr
-    .mob Haldarr Felsworn
-    .isOnQuest 5536
-    .maxlevel 58
-step
-    .goto Azshara,21.78,55.20
-    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot 5 |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
-    .complete 89001,1
-    .mob Mosshoof Runner
+    .goto Azshara,30.99,55.09
+    >>Kill 8 |cRXP_ENEMY_Spitelash Warrior|r (Slay the Spitelash)
+    .complete 88807,1
+    .mob Spitelash Warrior
 step
     .goto Azshara,26.37,56.12
     >>Kill 8 |cRXP_ENEMY_Spitelash Screamer|r (Slay the Spitelash)
     .complete 88807,2
     .mob Spitelash Screamer
 step
-    .goto Azshara,30.99,55.09
-    >>Kill 8 |cRXP_ENEMY_Spitelash Warrior|r (Slay the Spitelash)
-    .complete 88807,1
-    .mob Spitelash Warrior
+    .goto Azshara,21.78,55.20
+    >>Kill |cRXP_ENEMY_Mosshoof Runner|r. Loot 5 |cRXP_LOOT_Mosshoof Hide|r (Home on the Range)
+    .complete 89001,1
+    .mob Mosshoof Runner
 step
-    .goto Azshara,17.27,70.71
-    >>Kill 6 |cRXP_ENEMY_Highborne Apparition|r (Spiritual Unrest)
-    .complete -5535,1
-    .mob Highborne Apparition
+    .goto Azshara,19.24,60.89
+    >>Kill 2 |cRXP_ENEMY_Haldarr Felsworn|r (A Land Filled with Hatred)
+    .complete -5536,3
+    .mob Haldarr Felsworn
+    .isOnQuest 5536
+    .maxlevel 58
+step
+    .goto Azshara,17.28,68.55
+    >>Kill 6 |cRXP_ENEMY_Highborne Lichling|r (Spiritual Unrest)
+    .complete -5535,2
+    .mob Highborne Lichling
     .isOnQuest 5535
     .maxlevel 58
 step
@@ -109,6 +108,7 @@ step
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
+    .turnin 88857 >>Turn in Saving a Sentinel
     .turnin 88807 >>Turn in Slay the Spitelash
     .target Commander Truesong
 step

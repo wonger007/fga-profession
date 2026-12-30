@@ -21,28 +21,17 @@ step
     .target Rigglefuzz
     .maxlevel 46
 step
-    .goto Badlands,47.40,10.80
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
-    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
-    .complete -2418,2
-    .complete -2418,1
-    .mob Shadowforge Digger
-    .mob Shadowforge Surveyor
-    .mob Shadowforge Ruffian
-    .isOnQuest 2418
-    .maxlevel 45
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
+    .accept 719 >>Accept A Dwarf and His Tools (level 35)
+    .target Prospector Ryedol
+    .maxlevel 43
 step
-    .goto Stranglethorn Vale,25.30,27.50
-    >>Open |cRXP_PICK_Giant Clam|r. Loot 9 |cRXP_LOOT_Blue Pearl|r (Pearl Diving)
-    .complete -705,1
-    .isOnQuest 705
-    .maxlevel 46
-step
-    .goto Badlands,42.39,52.93
-    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin -2418,1 >>Turn in Power Stones
-    .turnin -705,1 >>Turn in Pearl Diving
-    .target Rigglefuzz
+    .goto Badlands,53.80,43.30
+    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
+    .accept 718 >>Accept Mirages (level 35)
+    .target Sigrun Ironhew
+    .maxlevel 47
 step
     .goto Badlands,56.70,39.90
     >>Click |cRXP_PICK_Scrolls|r
@@ -56,26 +45,11 @@ step
     .isOnQuest 79951
     .maxlevel 43
 step
-    .goto Badlands,53.80,43.30
-    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
-    .xp 35
-step
-    .goto Badlands,53.80,43.30
-    >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
-    .accept 718 >>Accept Mirages
-    .target Sigrun Ironhew
+    .goto Badlands,66.60,22.00
+    >>Open |cRXP_PICK_Excavation Supply Crate|r. Loot |cRXP_LOOT_Supply Crate|r (Mirages)
+    .complete -718,1
+    .isOnQuest 718
     .maxlevel 47
-step
-    .goto Badlands,53.42,43.39
-    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .accept 719 >>Accept A Dwarf and His Tools
-    .target Prospector Ryedol
-    .maxlevel 43
-step
-    .goto Badlands,53.03,33.94
-    >>Click |cRXP_PICK_Crumpled Map|r
-    .accept 720 >>Accept A Sign of Hope
-    *A Sign of Hope: needed for quests in Uldaman
 step
     .goto Badlands,53.33,32.70
     >>Kill |cRXP_ENEMY_Shadowforge Tunneler|r or |cRXP_ENEMY_Shadowforge Darkweaver|r. Loot |cRXP_LOOT_Ryedol's Lucky Pick|r (A Dwarf and His Tools)
@@ -85,11 +59,10 @@ step
     .isOnQuest 719
     .maxlevel 43
 step
-    .goto Badlands,66.60,22.00
-    >>Open |cRXP_PICK_Excavation Supply Crate|r. Loot |cRXP_LOOT_Supply Crate|r (Mirages)
-    .complete -718,1
-    .isOnQuest 718
-    .maxlevel 47
+    .goto Badlands,53.03,33.94
+    >>Click |cRXP_PICK_Crumpled Map|r
+    .accept 720 >>Accept A Sign of Hope (level 35)
+    *A Sign of Hope: needed for quests in Uldaman
 step
     .goto Badlands,53.80,43.30
     >>Talk to |cRXP_FRIENDLY_Sigrun Ironhew|r
@@ -98,11 +71,22 @@ step
 step
     .goto Badlands,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .turnin 720 >>Turn in A Sign of Hope
     .turnin -719,1 >>Turn in A Dwarf and His Tools
-    .accept 721 >>Accept A Sign of Hope
+    .turnin 720 >>Turn in A Sign of Hope
+    .accept 721 >>Accept A Sign of Hope (level 35)
     .target Prospector Ryedol
     *A Sign of Hope: needed for quests in Uldaman
+step
+    .goto Badlands,47.40,10.80
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
+    >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
+    .complete -2418,1
+    .complete -2418,2
+    .mob Shadowforge Digger
+    .mob Shadowforge Surveyor
+    .mob Shadowforge Ruffian
+    .isOnQuest 2418
+    .maxlevel 45
 step
     .goto Badlands,37.90,10.59
     >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
@@ -111,8 +95,8 @@ step
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .accept 710 >>Accept Study of the Elements: Rock
-    .accept 713 >>Accept Coolant Heads Prevail
+    .accept 710 >>Accept Study of the Elements: Rock (level 35)
+    .accept 713 >>Accept Coolant Heads Prevail (level 35)
     .target Lotwil Veriatus
     .maxlevel 46
 step
@@ -130,7 +114,7 @@ step
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .accept 714 >>Accept Gyro... What?
+    .accept 714 >>Accept Gyro... What? (level 35)
     .target Lotwil Veriatus
     .isQuestTurnedIn 713
     .maxlevel 46
@@ -149,7 +133,7 @@ step
 step
     .goto Badlands,25.82,44.24
     >>Talk to |cRXP_FRIENDLY_Lucien Tosselwrench|r
-    .accept 715 >>Accept Liquid Stone
+    .accept 715 >>Accept Liquid Stone (level 35)
     .target Lucien Tosselwrench
     .isQuestTurnedIn 714
     .maxlevel 46
@@ -179,3 +163,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .turnin -710,1 >>Turn in Study of the Elements: Rock
     .target Lotwil Veriatus
+step
+    .goto Stranglethorn Vale,25.30,27.50
+    >>Open |cRXP_PICK_Giant Clam|r. Loot 9 |cRXP_LOOT_Blue Pearl|r (Pearl Diving)
+    .complete -705,1
+    .isOnQuest 705
+    .maxlevel 46
+step
+    .goto Badlands,42.39,52.93
+    >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
+    .turnin -2418,1 >>Turn in Power Stones
+    .turnin -705,1 >>Turn in Pearl Diving
+    .target Rigglefuzz

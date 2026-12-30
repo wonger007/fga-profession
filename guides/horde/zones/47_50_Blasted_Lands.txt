@@ -8,34 +8,18 @@
 #next 51-60 Blasted Lands (H)
 
 step
-    .goto Blasted Lands,55.40,32.20
-    >>Click |cRXP_PICK_Book|r
-    .accept 81956 >>Accept Conjurer's Codex
-    .maxlevel 56
-step
-    .goto Blasted Lands,55.40,32.20
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Conjurer's Codex|r (Conjurer's Codex)
-    *Conjurer's Codex: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -81956,1
-    .isOnQuest 81956
-    .maxlevel 56
-step
-    .goto Blasted Lands,50.64,14.30
-    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
-    .xp 47
-step
-    .goto Blasted Lands,50.64,14.30
-    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
-    .accept 2601 >>Accept The Basilisk's Bite
-    .accept 2603 >>Accept Vulture's Vigor
-    .target Bloodmage Lynnore
-step
     .goto Blasted Lands,50.55,14.20
     >>Talk to |cRXP_FRIENDLY_Bloodmage Drazial|r
     .accept 2581 >>Accept Snickerfang Jowls
     .accept 2583 >>Accept A Boar's Vitality
     .accept 2585 >>Accept The Decisive Striker
     .target Bloodmage Drazial
+step
+    .goto Blasted Lands,50.64,14.30
+    >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r
+    .accept 2601 >>Accept The Basilisk's Bite
+    .accept 2603 >>Accept Vulture's Vigor
+    .target Bloodmage Lynnore
 step
     .goto Blasted Lands,46.80,19.40
     >>Kill |cRXP_ENEMY_Black Slayer|r. Loot 2 |cRXP_LOOT_Vulture Gizzard|r (The Decisive Striker, The Basilisk's Bite, for each)
@@ -74,6 +58,18 @@ step
     .mob Snickerfang Hyena
     .mob Ravage
     .mob Helboar
+step
+    .goto Blasted Lands,55.40,32.20
+    >>Click |cRXP_PICK_Book|r
+    .accept 81956 >>Accept Conjurer's Codex
+    .maxlevel 56
+step
+    .goto Blasted Lands,55.40,32.20
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Conjurer's Codex|r (Conjurer's Codex)
+    *Conjurer's Codex: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -81956,1
+    .isOnQuest 81956
+    .maxlevel 56
 step
     .goto Blasted Lands,50.64,14.30
     >>Talk to |cRXP_FRIENDLY_Bloodmage Lynnore|r

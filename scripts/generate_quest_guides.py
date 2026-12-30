@@ -1835,7 +1835,7 @@ class Guide:
         for i, n in enumerate(self.nodes):
             if n.kind == "A":
                 asked[level[i]] = max(asked[level[i]], self.w.quests[n.quest].get("requiredLevel") or 1)
-        bounds, start, size = [], counted[0], 0
+        bounds, start, size = [], max(counted[0], self.low), 0  # the player has the level the guide starts with
         for value in sorted(set(counted)):
             width = 3 if start < 20 else 4 if start < 50 else 5
             here = counted.count(value)

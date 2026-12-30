@@ -1010,8 +1010,6 @@ step << Warlock
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
 step << Dwarf Paladin/Human Paladin/Rogue/Warlock
-    >>Start in: |cRXP_PICK_Stonetalon Mountains|r
-    >>Nearest flight point: |cRXP_PICK_Astranaar, Ashenvale|r
     >>|cRXP_WARN_You now have every quest for Shadowfang Keep that starts outside. If one isn't ticked, go back and get it|r
     .accept 78261,1 >>The Horn of Xelthos << Rogue
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock

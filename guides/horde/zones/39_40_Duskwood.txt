@@ -8,22 +8,6 @@
 #next 41-45 Stranglethorn Vale (H)
 
 step
-    .goto Duskwood,16.70,28.40
-    >>Click |cRXP_PICK_Spellbook|r
-    .accept 78147 >>Accept Crimes Against Anatomy
-    .maxlevel 26
-step
-    .goto Duskwood,16.70,28.40
-    >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Crimes Against Anatomy|r (Crimes Against Anatomy)
-    *Crimes Against Anatomy: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -78147,1
-    .isOnQuest 78147
-    .maxlevel 26
-step
-    .goto Duskwood,87.81,35.63
-    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
-    .xp 39
-step
     .goto Duskwood,87.81,35.63
     >>Talk to |cRXP_FRIENDLY_Deathstalker Zraedus|r at the Beggar's Haunt
     .accept 1372 >>Accept Nothing But The Truth
@@ -60,6 +44,18 @@ step
     .mob Deepstrider Searcher
     .isOnQuest 1383
     .maxlevel 52
+step
+    .goto Duskwood,16.70,28.40
+    >>Click |cRXP_PICK_Spellbook|r
+    .accept 78147 >>Accept Crimes Against Anatomy
+    .maxlevel 26
+step
+    .goto Duskwood,16.70,28.40
+    >>Open |cRXP_PICK_Spellbook|r. Loot |cRXP_LOOT_Crimes Against Anatomy|r (Crimes Against Anatomy)
+    *Crimes Against Anatomy: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -78147,1
+    .isOnQuest 78147
+    .maxlevel 26
 step
     .goto Duskwood,87.45,35.25
     >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt

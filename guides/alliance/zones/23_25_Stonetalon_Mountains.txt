@@ -28,6 +28,14 @@ step
     .isQuestTurnedIn 1091
     .maxlevel 33
 step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .accept 1084 >>Accept Wounded Ancients
+    .target Kaela Shadowspear
+    *Only if you have done Kaela's Update (1091, in the 17-20 guide)
+    .isQuestTurnedIn 1091
+    .maxlevel 35
+step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1095,1 >>Turn in Further Instructions if you have it
@@ -67,6 +75,28 @@ step
     .target Keeper Albagorm
     .maxlevel 34
 step
+    .goto Stonetalon Mountains,40.75,52.57
+    >>Click |cRXP_PICK_Pocket Litter|r
+    .turnin -79192,1 >>Turn in Stepping Stones if you have it
+    .isOnQuest 79192
+step
+    .goto Stonetalon Mountains,40.75,52.57
+    >>Click |cRXP_PICK_Pocket Litter|r
+    .accept 79980 >>Accept Scramble
+    *Only if you have done Stepping Stones (79192, starts in The Barrens)
+    .isQuestTurnedIn 79192
+step
+    .goto Stonetalon Mountains,39.62,49.82
+    >>Click |cRXP_PICK_Mound of Dirt|r
+    .turnin 79980 >>Turn in Scramble
+    .isOnQuest 79980
+step
+    .goto Stonetalon Mountains,39.62,49.82
+    >>Click |cRXP_PICK_Mound of Dirt|r
+    .accept 79974 >>Accept Wet Job
+    *Wet Job: keep it, you turn it in when you go to Carved Figurine in Loch Modan
+    .isQuestTurnedIn 79980
+step
     .goto Stonetalon Mountains,30.80,61.32
     >>Kill 6 |cRXP_ENEMY_Bloodfury Ambusher|r (Reclaiming the Charred Vale)
     .complete -1057,2
@@ -74,17 +104,18 @@ step
     .isOnQuest 1057
     .maxlevel 34
 step
+    .goto Stonetalon Mountains,32.80,63.45
+    >>Kill |cRXP_ENEMY_Charred Ancient|r or |cRXP_ENEMY_Blackened Ancient|r. Loot |cRXP_LOOT_Corroded Shrapnel|r (Wounded Ancients)
+    .complete -1084,1
+    .mob Charred Ancient
+    .mob Blackened Ancient
+    .isOnQuest 1084
+    .maxlevel 35
+step
     .goto Stonetalon Mountains,32.84,64.18
     >>Kill 6 |cRXP_ENEMY_Bloodfury Harpy|r (Reclaiming the Charred Vale)
     .complete -1057,1
     .mob Bloodfury Harpy
-    .isOnQuest 1057
-    .maxlevel 34
-step
-    .goto Stonetalon Mountains,35.33,67.64
-    >>Kill 6 |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
-    .complete -1057,4
-    .mob Bloodfury Roguefeather
     .isOnQuest 1057
     .maxlevel 34
 step
@@ -103,6 +134,13 @@ step
     .isOnQuest 1078
     .maxlevel 33
 step
+    .goto Stonetalon Mountains,35.33,67.64
+    >>Kill 6 |cRXP_ENEMY_Bloodfury Roguefeather|r (Reclaiming the Charred Vale)
+    .complete -1057,4
+    .mob Bloodfury Roguefeather
+    .isOnQuest 1057
+    .maxlevel 34
+step
     .goto Stonetalon Mountains,36.98,69.00
     >>Kill 6 |cRXP_ENEMY_Bloodfury Slayer|r (Reclaiming the Charred Vale)
     .complete -1057,3
@@ -110,11 +148,32 @@ step
     .isOnQuest 1057
     .maxlevel 34
 step
+    .goto Stonetalon Mountains,59.52,67.15
+    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
+    .accept 2931 >>Accept Castpipe's Task (level 25)
+    .target Gaxim Rustfizzle
+    *Castpipe's Task: keep it, you turn it in when you go to Master Mechanic Castpipe in Ironforge
+    *Castpipe's Task: a quest of Gnomeregan, done there or close by
+step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
     .turnin -1083,1 >>Turn in Enraged Spirits
     .target Kaela Shadowspear
     .isOnQuest 1083
+step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .turnin -1084,1 >>Turn in Wounded Ancients
+    .target Kaela Shadowspear
+    .isOnQuest 1084
+step
+    .goto Stonetalon Mountains,59.90,66.85
+    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
+    .accept 1082 >>Accept Update for Sentinel Thenysil
+    .target Kaela Shadowspear
+    *Update for Sentinel Thenysil: keep it, you turn it in when you go to Sentinel Thenysil in Ashenvale
+    .isQuestTurnedIn 1083
+    .isQuestTurnedIn 1084
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
@@ -147,66 +206,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Innkeeper Faralia|r on Stonetalon Peak
     .turnin -86574,1 >>Turn in Stonetalon Supply Run
     .target Innkeeper Faralia
-step
-    .goto Stonetalon Mountains,40.75,52.57
-    >>Click |cRXP_PICK_Pocket Litter|r
-    .turnin -79192,1 >>Turn in Stepping Stones if you have it
-    .isOnQuest 79192
-step
-    .goto Stonetalon Mountains,40.75,52.57
-    >>Click |cRXP_PICK_Pocket Litter|r
-    .accept 79980 >>Accept Scramble
-    *Only if you have done Stepping Stones (79192, starts in The Barrens)
-    .isQuestTurnedIn 79192
-step
-    .goto Stonetalon Mountains,39.62,49.82
-    >>Click |cRXP_PICK_Mound of Dirt|r
-    .turnin 79980 >>Turn in Scramble
-    .isOnQuest 79980
-step
-    .goto Stonetalon Mountains,39.62,49.82
-    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
-    .xp 25
-step
-    .goto Stonetalon Mountains,39.62,49.82
-    >>Click |cRXP_PICK_Mound of Dirt|r
-    .accept 79974 >>Accept Wet Job
-    *Wet Job: keep it, you turn it in when you go to Carved Figurine in Loch Modan
-    .isQuestTurnedIn 79980
-step
-    .goto Stonetalon Mountains,59.90,66.85
-    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
-    .accept 1084 >>Accept Wounded Ancients
-    .target Kaela Shadowspear
-    *Only if you have done Kaela's Update (1091, in the 17-20 guide)
-    .isQuestTurnedIn 1091
-    .maxlevel 35
-step
-    .goto Stonetalon Mountains,59.52,67.15
-    >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .accept 2931 >>Accept Castpipe's Task
-    .target Gaxim Rustfizzle
-    *Castpipe's Task: keep it, you turn it in when you go to Master Mechanic Castpipe in Ironforge
-    *Castpipe's Task: a quest of Gnomeregan, done there or close by
-step
-    .goto Stonetalon Mountains,32.80,63.45
-    >>Kill |cRXP_ENEMY_Charred Ancient|r or |cRXP_ENEMY_Blackened Ancient|r. Loot |cRXP_LOOT_Corroded Shrapnel|r (Wounded Ancients)
-    .complete -1084,1
-    .mob Charred Ancient
-    .mob Blackened Ancient
-    .isOnQuest 1084
-    .maxlevel 35
-step
-    .goto Stonetalon Mountains,59.90,66.85
-    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
-    .turnin -1084,1 >>Turn in Wounded Ancients
-    .target Kaela Shadowspear
-    .isOnQuest 1084
-step
-    .goto Stonetalon Mountains,59.90,66.85
-    >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
-    .accept 1082 >>Accept Update for Sentinel Thenysil
-    .target Kaela Shadowspear
-    *Update for Sentinel Thenysil: keep it, you turn it in when you go to Sentinel Thenysil in Ashenvale
-    .isQuestTurnedIn 1083
-    .isQuestTurnedIn 1084

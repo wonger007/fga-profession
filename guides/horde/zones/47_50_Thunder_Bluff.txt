@@ -36,28 +36,36 @@ step
     .target Bena Winterhoof
     .isOnQuest 2440
 step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -3369,1 >>Turn in In Nightmares if you have it
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 3369
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 2965 >>Accept Portents of Uldum
+    .target Sage Truthseeker
+    .isQuestTurnedIn 2440
 step
-    .goto Thunder Bluff,78.62,28.56
-    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
-    .xp 47
+    .goto Thunder Bluff,45.81,64.71
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
+    .accept 3762 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Pala
 step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 936,3784
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
+    .turnin -3518,1 >>Turn in Delivery to Magatha Grimtotem if you have it
+    .target Magatha Grimtotem
+    .isOnQuest 3518
 step
     .goto Thunder Bluff,77.46,21.97
     >>Talk to |cRXP_FRIENDLY_Ghede|r
     .turnin -3761,1 >>Turn in Un'Goro Soil if you have it
     .target Ghede
     .isOnQuest 3761
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -3784,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
+    .turnin -936,1 >>Turn in Assisting Arch Druid Runetotem if you have it
+    .turnin -3369,1 >>Turn in In Nightmares if you have it
+    .target Arch Druid Hamuul Runetotem
 step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
@@ -71,6 +79,19 @@ step
     .turnin -2967,1 >>Turn in Return to Thunder Bluff if you have it
     .target Nara Wildmane
     .isOnQuest 2967
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .turnin 2965 >>Turn in Portents of Uldum
+    .target Nara Wildmane
+    .isOnQuest 2965
+step
+    .goto Thunder Bluff,75.65,31.61
+    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
+    .accept 2966 >>Accept Seeing What Happens
+    .target Nara Wildmane
+    *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
+    .isQuestTurnedIn 2965
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
@@ -110,43 +131,8 @@ step
     .target Bashana Runetotem
     .isOnQuest 3786
 step
-    .goto Thunder Bluff,45.81,64.71
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
-    .accept 3762 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Pala
-step
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 2965 >>Accept Portents of Uldum
-    .target Sage Truthseeker
-    .isQuestTurnedIn 2440
-step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .turnin 2968 >>Turn in A Future Task
     .target Sage Truthseeker
     .isOnQuest 2968
-step
-    .goto Thunder Bluff,69.85,30.91
-    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .turnin -3518,1 >>Turn in Delivery to Magatha Grimtotem if you have it
-    .target Magatha Grimtotem
-    .isOnQuest 3518
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .turnin 2965 >>Turn in Portents of Uldum
-    .target Nara Wildmane
-    .isOnQuest 2965
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
-    .accept 2966 >>Accept Seeing What Happens
-    .target Nara Wildmane
-    *Seeing What Happens: keep it, you turn it in when you go to Uldum Pedestal in Tanaris
-    .isQuestTurnedIn 2965
-step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin 3762 >>Turn in Assisting Arch Druid Runetotem
-    .target Arch Druid Hamuul Runetotem

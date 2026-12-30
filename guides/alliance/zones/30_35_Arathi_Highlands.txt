@@ -8,52 +8,18 @@
 #next 36-40 Arathi Highlands (A)
 
 step
-    .goto Arathi Highlands,44.29,92.88
+    .goto Arathi Highlands,46.65,47.01
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Eagle's Fist: from Carved Figurine in Loch Modan
     *Hints of a New Plague?: from Phin Odelic in Hillsbrad Foothills
     *Malin's Request: from Archmage Malin in Stormwind City
     +On my way
 step
-    .goto Arathi Highlands,44.29,92.88
-    >>Open |cRXP_PICK_Waterlogged Letter|r until you get |cRXP_LOOT_Waterlogged Envelope|r, then use it to start the quest
-    .collect 4433,1,637
-    .use 4433
-    .accept 637 >>Accept Sully Balloo's Letter
-    *Sully Balloo's Letter: keep it, you turn it in when you go to Sara Balloo in Ironforge
-    .maxlevel 37
-step
-    .goto Arathi Highlands,43.24,92.64
-    >>Talk to |cRXP_FRIENDLY_Foggy MacKreel|r
-    .accept 647 >>Accept MacKreel's Moonshine
-    .target Foggy MacKreel
-    *MacKreel's Moonshine: keep it, you turn it in when you go to Brewmeister Bilger in Hillsbrad Foothills
-step
-    .goto Arathi Highlands,22.48,24.14
-    >>Click |cRXP_PICK_Messenger Bag|r
-    .turnin -79975,1 >>Turn in Eagle's Fist if you have it
-    .isOnQuest 79975
-step
-    .goto Arathi Highlands,22.48,24.14
-    >>Click |cRXP_PICK_Messenger Bag|r
-    .accept 79976 >>Accept This Must Be The Place
-    *Only if you have done Eagle's Fist (79975, starts in Loch Modan)
-    .isQuestTurnedIn 79975
-step
-    .goto Arathi Highlands,22.48,24.15
-    >>Click |cRXP_PICK_Hastily Rolled-Up Satchel|r
-    .turnin 79976 >>Turn in This Must Be The Place
-    .isOnQuest 79976
-step
-    .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
-    .turnin -634,1 >>Turn in Plea to the Alliance if you have it
-    .target Captain Nials
-    .isOnQuest 634
-step
-    .goto Arathi Highlands,45.83,47.56
-    >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
-    .xp 30
+    .goto Arathi Highlands,46.65,47.01
+    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
+    .turnin -690,1 >>Turn in Malin's Request if you have it
+    .target Skuerto
+    .isOnQuest 690
 step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
@@ -61,40 +27,11 @@ step
     .target Captain Nials
     .maxlevel 38
 step
-    .goto Arathi Highlands,32.47,26.75
-    >>Kill 6 |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
-    .complete -681,2
-    .mob Syndicate Mercenary
-    .isOnQuest 681
-    .maxlevel 38
-step
-    .goto Arathi Highlands,32.27,28.30
-    >>Kill |cRXP_ENEMY_Syndicate Highwayman|r, |cRXP_ENEMY_Syndicate Mercenary|r or |cRXP_ENEMY_Syndicate Pathstalker|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
-    .mob Syndicate Highwayman
-    .mob Syndicate Mercenary
-    .mob Syndicate Pathstalker
-    .collect 4614,1,635
-    .use 4614
-    .accept 635 >>Accept Crystal in the Mountains
-    .maxlevel 43
-step
-    .goto Arathi Highlands,30.97,29.79
-    >>Kill 10 |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
-    .complete -681,1
-    .mob Syndicate Highwayman
-    .isOnQuest 681
-    .maxlevel 38
-step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
-    .turnin -681,1 >>Turn in Northfold Manor
+    .turnin -634,1 >>Turn in Plea to the Alliance if you have it
     .target Captain Nials
-step
-    .goto Arathi Highlands,46.65,47.01
-    >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
-    .turnin -690,1 >>Turn in Malin's Request if you have it
-    .target Skuerto
-    .isOnQuest 690
+    .isOnQuest 634
 step
     .goto Arathi Highlands,46.20,47.75
     >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
@@ -146,17 +83,76 @@ step
     .isOnQuest 691
     .maxlevel 45
 step
+    .goto Arathi Highlands,44.29,92.88
+    >>Open |cRXP_PICK_Waterlogged Letter|r until you get |cRXP_LOOT_Waterlogged Envelope|r, then use it to start the quest
+    .collect 4433,1,637
+    .use 4433
+    .accept 637 >>Accept Sully Balloo's Letter
+    *Sully Balloo's Letter: keep it, you turn it in when you go to Sara Balloo in Ironforge
+    .maxlevel 37
+step
+    .goto Arathi Highlands,43.24,92.64
+    >>Talk to |cRXP_FRIENDLY_Foggy MacKreel|r
+    .accept 647 >>Accept MacKreel's Moonshine
+    .target Foggy MacKreel
+    *MacKreel's Moonshine: keep it, you turn it in when you go to Brewmeister Bilger in Hillsbrad Foothills
+step
+    .goto Arathi Highlands,33.09,46.08
+    >>Kill |cRXP_ENEMY_Boulderfist Ogre|r, |cRXP_ENEMY_Boulderfist Enforcer|r or |cRXP_ENEMY_Witherbark Troll|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
+    .mob Boulderfist Ogre
+    .mob Boulderfist Enforcer
+    .mob Witherbark Troll
+    .collect 4614,1,635
+    .use 4614
+    .accept 635 >>Accept Crystal in the Mountains
+    .maxlevel 43
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Click |cRXP_PICK_Messenger Bag|r
+    .turnin -79975,1 >>Turn in Eagle's Fist if you have it
+    .isOnQuest 79975
+step
+    .goto Arathi Highlands,22.48,24.14
+    >>Click |cRXP_PICK_Messenger Bag|r
+    .accept 79976 >>Accept This Must Be The Place
+    *Only if you have done Eagle's Fist (79975, starts in Loch Modan)
+    .isQuestTurnedIn 79975
+step
+    .goto Arathi Highlands,22.48,24.15
+    >>Click |cRXP_PICK_Hastily Rolled-Up Satchel|r
+    .turnin 79976 >>Turn in This Must Be The Place
+    .isOnQuest 79976
+step
+    .goto Arathi Highlands,30.97,29.79
+    >>Kill 10 |cRXP_ENEMY_Syndicate Highwayman|r (Northfold Manor)
+    .complete -681,1
+    .mob Syndicate Highwayman
+    .isOnQuest 681
+    .maxlevel 38
+step
+    .goto Arathi Highlands,32.47,26.75
+    >>Kill 6 |cRXP_ENEMY_Syndicate Mercenary|r (Northfold Manor)
+    .complete -681,2
+    .mob Syndicate Mercenary
+    .isOnQuest 681
+    .maxlevel 38
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
+    .turnin -681,1 >>Turn in Northfold Manor
+    .target Captain Nials
+step
+    .goto Arathi Highlands,46.20,47.75
+    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
+    .turnin -691,1 >>Turn in Worth Its Weight in Gold
+    .target Apprentice Kryten
+step
     .goto Arathi Highlands,52.47,61.53
     >>Kill |cRXP_ENEMY_Forsaken Courier|r. Loot |cRXP_LOOT_Sealed Folder|r (Hints of a New Plague?)
     .complete -658,1
     .mob Forsaken Courier
     .isOnQuest 658
     .maxlevel 45
-step
-    .goto Arathi Highlands,46.20,47.75
-    >>Talk to |cRXP_FRIENDLY_Apprentice Kryten|r at Refuge Pointe
-    .turnin -691,1 >>Turn in Worth Its Weight in Gold
-    .target Apprentice Kryten
 step
     .goto Arathi Highlands,60.18,53.85
     >>Talk to |cRXP_FRIENDLY_Quae|r

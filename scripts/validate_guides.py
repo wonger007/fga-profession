@@ -353,7 +353,7 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
     turned_in: set[int] = set()
     asked: set[int] = set()
     ready = here = ""
-    about = re.search(r"^#name (.+?)(?: \(from level \d+\))?$", text, re.MULTILINE)  # the guide's own dungeon
+    about = re.search(r"^#displayname (.+?)(?: \(from level \d+\))?$", text, re.MULTILINE)  # the guide's own dungeon
     entered: set[str] = set()
     last = 0  # the last step that accepts a quest
     done: list[int] = []  # the steps with an objective

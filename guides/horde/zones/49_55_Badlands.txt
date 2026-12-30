@@ -56,6 +56,12 @@ step
     .mob Hematus
     .isOnQuest 793
 step
+    .goto Badlands,3.94,46.73
+    >>Click |cRXP_PICK_KILL ON SIGHT|r
+    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials (level 50)
+    *KILL ON SIGHT: High Ranking Dark Iron Officials: done inside Blackrock Depths. Pick it up now, finish it with a group
+    .isQuestTurnedIn 4081
+step
     .goto Badlands,2.91,45.60
     >>Talk to |cRXP_FRIENDLY_Gorn|r in Kargath, in the inn
     .turnin 793 >>Turn in Broken Alliances
@@ -63,8 +69,8 @@ step
     .isOnQuest 793
 step
     .goto Badlands,2.90,47.76
-    >>|cRXP_WARN_The next quests are for level 51 and up. If you're lower, do another zone of your level first|r
-    .xp 51
+    >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
+    .xp 52
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
@@ -82,7 +88,7 @@ step
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
-    .accept 4062 >>Accept The Rise of the Machines (level 52)
+    .accept 4062 >>Accept The Rise of the Machines
     .target Hierophant Theodora Mulvadania
     *The Rise of the Machines: needed for quests in Blackrock Depths
     *Only if you have done The Rise of the Machines (4061, done in Burning Steppes)
@@ -96,15 +102,9 @@ step
     *Only if you have done Disharmony of Flame (3906, done in Searing Gorge)
     .isQuestTurnedIn 3906
 step
-    .goto Badlands,3.94,46.73
-    >>Click |cRXP_PICK_KILL ON SIGHT|r
-    .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials
-    *KILL ON SIGHT: High Ranking Dark Iron Officials: done inside Blackrock Depths. Pick it up now, finish it with a group
-    .isQuestTurnedIn 4081
-step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
-    .accept 4122 >>Accept Grark Lorkrub (level 52)
+    .accept 4122 >>Accept Grark Lorkrub
     .target Lexlort
     *Grark Lorkrub: keep it, you turn it in when you go to Grark Lorkrub in Burning Steppes
     *Grark Lorkrub: needed for quests in Blackrock Depths
@@ -119,7 +119,7 @@ step
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
-    .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
+    .accept 4132 >>Accept Operation: Death to Angerforge
     .target Warlord Goretooth
     *Operation: Death to Angerforge: done inside Blackrock Depths. Pick it up now, finish it with a group
     *Only if you have done Precarious Predicament (4121, starts in Burning Steppes)
@@ -133,7 +133,7 @@ step
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .accept 4063 >>Accept The Rise of the Machines (level 52)
+    .accept 4063 >>Accept The Rise of the Machines
     .target Lotwil Veriatus
     *The Rise of the Machines: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4062

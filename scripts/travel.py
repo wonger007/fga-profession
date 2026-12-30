@@ -318,7 +318,7 @@ def name_zones(body: str, faction: str) -> str:
             continue
         zones, at = places[n], step
         first = not here
-        if not begun and not zones:
+        if first and not zones:  # later on, the next place may be for one class only: that step names it itself
             zones, at = next(((later, there) for later, there in zip(places[n:], steps[n:]) if later), ([], step))
             here = here | set(zones)  # they know where to go
         names = [NEW_ZONES.get(zone, zone) for zone in zones]
