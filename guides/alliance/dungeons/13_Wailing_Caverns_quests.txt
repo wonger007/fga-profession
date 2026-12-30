@@ -44,6 +44,15 @@ step
     .target Nalpak
 step
     .goto The Barrens,46.83,34.66
+    >>|cRXP_WARN_You now have every quest for Wailing Caverns that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1486,1 >>Deviate Hides
+    .accept 959,1 >>Trouble at the Docks
+    .accept 1491,1 >>Smart Drinks
+    .accept 1487,1 >>Deviate Eradication
+    *Next, outside the instance: Trouble at the Docks, Deviate Hides, Smart Drinks
+    +I have all the quests for Wailing Caverns
+step
+    .goto The Barrens,46.83,34.66
     >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
     *Trouble at the Docks: outside the instance, before you go in
     .complete 959,1

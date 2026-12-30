@@ -61,6 +61,16 @@ step
     .target Mebok Mizzyrix
 step
     .goto The Barrens,62.33,37.62
+    >>|cRXP_WARN_You now have every quest for Razorfen Kraul that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1221,1 >>Blueleaf Tubers
+    .accept 1101,1 >>The Crone of the Kraul
+    .accept 1701,1 >>Fire Hardened Mail << Warrior
+    .accept 96264,1 >>Elemental Aid << Shaman
+    *Next, outside the instance: Blueleaf Tubers
+    *Next, outside the instance: Fire Hardened Mail << Warrior
+    +I have all the quests for Razorfen Kraul
+step
+    .goto The Barrens,62.33,37.62
     >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
     >>Open |cRXP_PICK_Crate with Holes|r. Loot |cRXP_LOOT_Crate With Holes|r (Blueleaf Tubers)
     .complete 1221,3

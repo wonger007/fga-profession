@@ -254,6 +254,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
+step
+    >>|cRXP_WARN_You now have every quest for Dire Maul that starts outside. If one isn't ticked, go back and get it|r
+    .accept 7488,1 >>Lethtendris's Web
+    .accept 7441,1 >>Pusillin and the Elder Azj'Tordin
+    .accept 5526,1 >>Shards of the Felvine
+    .accept 7482,1 >>Elven Legends
+    .accept 7581,1 >>The Prison's Bindings << Warlock
+    .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
+    .accept 7643,1 >>Ancient Equine Spirit << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Ancient Equine Spirit << Human Paladin/Dwarf Paladin
+    +I have all the quests for Dire Maul
 step << Dwarf Paladin/Human Paladin
     .goto Hillsbrad Foothills,52.19,55.48
     >>Get |cRXP_LOOT_Manna-Enriched Horse Feed|r from |cRXP_FRIENDLY_Merideth Carlson|r. In return, bring 20 |cRXP_LOOT_Enriched Manna Biscuit|r: from the auction house, a vendor or a profession (Ancient Equine Spirit)

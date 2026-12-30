@@ -653,6 +653,11 @@ class Dungeons(unittest.TestCase):
             order = [".turnin 11", ".accept 12 ", ".complete 10,1", "+Ready to enter"]
             out = dungeon(quests)
             self.assertEqual(order, sorted(order, key=out.index), out)
+            banner = out.split("+I have all the quests for The Deadmines")[0].split("\nstep")[-1]
+            self.assertLess(out.index(".accept 12 "), out.index("+I have all"), out)
+            self.assertLess(out.index("+I have all"), out.index(".complete 10,1"), out)
+            self.assertEqual({"10", "12"}, set(re.findall(r"\.accept (\d+),1 ", banner)), out)
+            self.assertIn("*Next, outside the instance: Wolves\n", banner + "\n")
             with unittest.mock.patch.object(gen.Guide, "_chains_first", lambda guide: None):
                 out = dungeon(quests)  # shorter, and what the rule is there to prevent
             self.assertLess(out.index(".complete 10,1"), out.index(".accept 12 "), out)
@@ -770,6 +775,29 @@ class Checks(unittest.TestCase):
         self.assertEqual(len(check(take + "step\n.accept 8,1 >>Boars\n")), 1)
         for head in ("step", "step << Paladin"):  # nothing comes between it and going in
             self.assertEqual(len(check(take + door + head + "\n>>Kill |cRXP_ENEMY_X|r (Boars)\n" + inside)), 1, head)
+
+    def test_a_step_says_when_all_quests_are_picked_up(self):
+        take = "step\n.accept 8 >>Accept Boars\nstep\n.accept 9 >>Accept Wolves\n"
+        have = "step\n.accept 8,1 >>Boars\n.accept 9,1 >>Wolves\n+I have all the quests for Cave\n"
+        near = "step\n.complete 8,1\n"
+        door = "step\n.accept 8,1 >>Boars\n.accept 9,1 >>Wolves\n+Ready to enter Cave\n"
+        inside = "step\n>>|cRXP_WARN_Enter Cave with a group|r\n.complete -9,1\n"
+        check = lambda text, path=self.PATH: val.check_ready(path, text)  # noqa: E731
+        self.assertEqual(check(take + have + near + door + inside), [])
+        self.assertEqual(check(take + door + inside), [])  # nothing to do outside: the step before going in says it
+        self.assertEqual(len(check(take + near + door + inside)), 1)
+        self.assertEqual(len(check(take[:take.index("step", 4)] + have.replace(".accept 9,1 >>Wolves\n", "") + near + take[take.index("step", 4):] + near + door + inside)), 2)
+        self.assertEqual(len(check(take + have.replace(".accept 9,1 >>Wolves\n", "") + near + door + inside)), 1)
+
+    def test_the_step_with_all_quests_sends_nobody_to_a_stop_of_one_class(self):
+        for tags in ({}, {"requiredClasses": 2}):
+            NPCS[60] = npc("Wolf over there", 12, (56, 50))
+            try:
+                out = dungeon({10: quest("Wolves", 1, kill=[60, 5], zoneOrSort=DEADMINES, **tags), 12: quest("Boss Hunt", 1, kill=[5])})
+            finally:
+                del NPCS[60]
+            banner = out.split("+I have all the quests for The Deadmines")[0].split("\nstep")[-1]
+            self.assertEqual(".goto" in banner, not tags, out)
 
     def test_only_a_dungeon_guide_looks_for_quests_in_the_log(self):
         take = "#displayname 1-5 Durotar\nstep\n    .goto Durotar,43.00,68.00\n    .accept 8 >>Accept Boars\n"

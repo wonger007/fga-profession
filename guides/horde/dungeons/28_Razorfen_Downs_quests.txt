@@ -53,6 +53,14 @@ step
     .target Myriam Moonsinger
 step
     .goto The Barrens,47.05,91.74
+    >>|cRXP_WARN_You now have every quest for Razorfen Downs that starts outside. If one isn't ticked, go back and get it|r
+    .accept 6521,1 >>An Unholy Alliance
+    .accept 97196,1 >>The Coldbringer's Eye
+    .accept 3341,1 >>Bring the End
+    *Next, outside the instance: A Host of Evil, Agamaggan's Blood, An Unholy Alliance
+    +I have all the quests for Razorfen Downs
+step
+    .goto The Barrens,47.05,91.74
     >>Kill 8 |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
     .complete 6626,2

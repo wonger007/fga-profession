@@ -393,6 +393,25 @@ step << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,74.77,46.71
+    >>|cRXP_WARN_You now have every quest for The Temple of Atal'Hakkar that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1475,1 >>Into The Temple of Atal'Hakkar
+    .accept 3446,1 >>Into the Depths
+    .accept 3447,1 >>Secret of the Circle
+    .accept 4143,1 >>Haze of Evil
+    .accept 1446,1 >>Jammal'an the Prophet
+    .accept 3528,1 >>The God Hakkar
+    .accept 8232,1 >>The Green Drake << Hunter
+    .accept 8236,1 >>The Azure Key << Rogue
+    .accept 8253,1 >>Destroy Morphaz << Mage
+    .accept 8257,1 >>Blood of Morphaz << Priest
+    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8422,1 >>Trolls of a Feather << Warlock
+    .accept 8425,1 >>Voodoo Feathers << Warrior
+    .accept 9053,1 >>A Better Ingredient << Druid
+    *Next, outside the instance: Into The Temple of Atal'Hakkar
+    +I have all the quests for The Temple of Atal'Hakkar
+step
+    .goto Swamp of Sorrows,74.77,46.71
     >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot 10 |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
     *Into The Temple of Atal'Hakkar: outside the instance, before you go in. There is more of it inside
     .complete 1475,1

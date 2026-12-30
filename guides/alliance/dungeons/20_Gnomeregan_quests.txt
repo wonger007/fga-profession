@@ -71,6 +71,17 @@ step
     .target Ozzie Togglevolt
 step
     .goto Dun Morogh,19.78,31.93
+    >>|cRXP_WARN_You now have every quest for Gnomeregan that starts outside. If one isn't ticked, go back and get it|r
+    .accept 2922,1 >>Save Techbot's Brain!
+    .accept 2924,1 >>Essential Artificials
+    .accept 2928,1 >>Gyrodrillmatic Excavationators
+    .accept 2930,1 >>Data Rescue
+    .accept 2962,1 >>The Only Cure is More Green Glow
+    .accept 2929,1 >>The Grand Betrayal
+    *Next, outside the instance: Save Techbot's Brain!
+    +I have all the quests for Gnomeregan
+step
+    .goto Dun Morogh,19.78,31.93
     >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
     *Save Techbot's Brain!: outside the instance, before you go in
     .complete 2922,1

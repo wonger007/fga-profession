@@ -145,6 +145,19 @@ step
     .accept 92070 >>Accept A Lost Memento
 step
     .goto Azshara,35.80,26.50
+    >>|cRXP_WARN_You now have every quest for Blackmaw Hold that starts outside. If one isn't ticked, go back and get it|r
+    .accept 92066,1 >>The Twin Bears
+    .accept 92070,1 >>A Lost Memento
+    .accept 92343,1 >>Get to the Roots of It
+    .accept 92069,1 >>Claws That Rend, Tusks that Gore
+    .accept 97198,1 >>Blackmaw Magic
+    .accept 92065,1 >>Blackmaw Reclamation
+    .accept 97327,1 >>Blackmaw Pouches
+    .accept 99187,1 >>The Reliquary of Tyr << Paladin
+    *Next, outside the instance: A Lost Memento, Blackmaw Pouches
+    +I have all the quests for Blackmaw Hold
+step
+    .goto Azshara,35.80,26.50
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
     *The arrow points to your next stop
     .complete 92070,1

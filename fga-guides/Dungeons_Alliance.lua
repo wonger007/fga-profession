@@ -402,6 +402,18 @@ step << Dwarf Paladin/Human Paladin
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
     .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
     .target Bailor Stonehand
+step
+    >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
+    .accept 214,1 >>Red Silk Bandanas
+    .accept 168,1 >>Collecting Memories
+    .accept 92753,1 >>Destruction in Deadmines
+    .accept 167,1 >>Oh Brother...
+    .accept 2040,1 >>Underground Assault
+    .accept 166,1 >>The Defias Brotherhood
+    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
+    *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Human Paladin/Dwarf Paladin
+    +I have all the quests for The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
@@ -668,6 +680,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
+step
+    .goto The Barrens,46.83,34.66
+    >>|cRXP_WARN_You now have every quest for Wailing Caverns that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1486,1 >>Deviate Hides
+    .accept 959,1 >>Trouble at the Docks
+    .accept 1491,1 >>Smart Drinks
+    .accept 1487,1 >>Deviate Eradication
+    *Next, outside the instance: Trouble at the Docks, Deviate Hides, Smart Drinks
+    +I have all the quests for Wailing Caverns
 step
     .goto The Barrens,46.83,34.66
     >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
@@ -982,6 +1003,15 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
+step << Dwarf Paladin/Human Paladin/Rogue/Warlock
+    >>Start in: |cRXP_PICK_Stonetalon Mountains|r
+    >>Nearest flight point: |cRXP_PICK_Astranaar, Ashenvale|r
+    >>|cRXP_WARN_You now have every quest for Shadowfang Keep that starts outside. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
+    *Next, outside the instance: The Horn of Xelthos << Rogue
+    +I have all the quests for Shadowfang Keep
 step << Rogue
     #completewith travel4
     .goto Wetlands,4.24,57.21,-1
@@ -1009,7 +1039,7 @@ step << Dwarf Paladin/Human Paladin/Rogue/Warlock
 step << Dwarf Paladin/Human Paladin/Rogue/Warlock
     #label travel5
     .goto Silverpine Forest,44.80,67.80
-    >>Start in: |cRXP_PICK_Silverpine Forest|r
+    >>Next stop: |cRXP_PICK_Silverpine Forest|r
     >>Nearest flight point: |cRXP_PICK_Southshore, Hillsbrad Foothills|r
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 78261,1 >>The Horn of Xelthos << Rogue
@@ -1386,6 +1416,18 @@ step
     .goto Ashenvale,13.55,12.06
     >>Next stop: |cRXP_PICK_Ashenvale|r
     >>Nearest flight point: |cRXP_PICK_Astranaar, Ashenvale|r
+    >>|cRXP_WARN_You now have every quest for Blackfathom Deeps that starts outside. If one isn't ticked, go back and get it|r
+    .accept 971,1 >>Knowledge in the Deeps
+    .accept 1198,1 >>In Search of Thaelrid
+    .accept 1275,1 >>Researching the Corruption
+    .accept 1199,1 >>Twilight Falls
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Next, outside the instance: Researching the Corruption
+    *Next, outside the instance: The Test of Righteousness << Dwarf Paladin/Human Paladin
+    *Next, outside the instance: Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    +I have all the quests for Blackfathom Deeps
+step
+    .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot 8 |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
     *Researching the Corruption: outside the instance, before you go in. There is more of it inside
     .complete 1275,1
@@ -1711,6 +1753,17 @@ step
     .target Ozzie Togglevolt
 step
     .goto Dun Morogh,19.78,31.93
+    >>|cRXP_WARN_You now have every quest for Gnomeregan that starts outside. If one isn't ticked, go back and get it|r
+    .accept 2922,1 >>Save Techbot's Brain!
+    .accept 2924,1 >>Essential Artificials
+    .accept 2928,1 >>Gyrodrillmatic Excavationators
+    .accept 2930,1 >>Data Rescue
+    .accept 2962,1 >>The Only Cure is More Green Glow
+    .accept 2929,1 >>The Grand Betrayal
+    *Next, outside the instance: Save Techbot's Brain!
+    +I have all the quests for Gnomeregan
+step
+    .goto Dun Morogh,19.78,31.93
     >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
     *Save Techbot's Brain!: outside the instance, before you go in
     .complete 2922,1
@@ -2027,6 +2080,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
+step
+    .goto The Barrens,62.33,37.62
+    >>|cRXP_WARN_You now have every quest for Razorfen Kraul that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1221,1 >>Blueleaf Tubers
+    .accept 1101,1 >>The Crone of the Kraul
+    .accept 1701,1 >>Fire Hardened Mail << Warrior
+    .accept 96264,1 >>Elemental Aid << Shaman
+    *Next, outside the instance: Blueleaf Tubers
+    *Next, outside the instance: Fire Hardened Mail << Warrior
+    +I have all the quests for Razorfen Kraul
 step
     #label travel4
     .goto The Barrens,62.33,37.62
@@ -2615,6 +2678,14 @@ step
     .turnin 275 >>Turn in Blisters on the Land
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
+step
+    .goto Wetlands,49.20,60.54
+    >>|cRXP_WARN_You now have every quest for Excavation Site: Wetlands that starts outside. If one isn't ticked, go back and get it|r
+    .accept 98815,1 >>Highland Hides
+    .accept 95647,1 >>Lost in the Thicket Things
+    .accept 95772,1 >>Songblade Search
+    *Next, outside the instance: Horrors in the Highland
+    +I have all the quests for Excavation Site: Wetlands
 step
     .goto Wetlands,49.20,60.54
     >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
@@ -3305,6 +3376,14 @@ step
     .target Myriam Moonsinger
 step
     .goto The Barrens,49.12,93.47
+    >>|cRXP_WARN_You now have every quest for Razorfen Downs that starts outside. If one isn't ticked, go back and get it|r
+    .accept 6626,1 >>A Host of Evil
+    .accept 96773,1 >>The Coldbringer's Eye
+    .accept 3636,1 >>Bring the Light
+    *Next, outside the instance: Agamaggan's Blood, A Host of Evil
+    +I have all the quests for Razorfen Downs
+step
+    .goto The Barrens,49.12,93.47
     >>Kill |cRXP_ENEMY_Virulent Blood of Agamaggan|r (elite, bring help). Loot |cRXP_LOOT_Virulent Blood of Agamaggan|r (Agamaggan's Blood)
     .complete 93604,1
     .mob Virulent Blood of Agamaggan
@@ -3662,6 +3741,20 @@ step
     .goto Badlands,47.40,10.80
     >>Next stop: |cRXP_PICK_Badlands|r
     >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
+    >>|cRXP_WARN_You now have every quest for Uldaman that starts outside. If one isn't ticked, go back and get it|r
+    .accept 2418,1 >>Power Stones
+    .accept 704,1 >>Agmond's Fate
+    .accept 709,1 >>Solution to Doom
+    .accept 2398,1 >>The Lost Dwarves
+    .accept 17,1 >>Uldaman Reagent Run
+    .accept 2200,1 >>Back to Uldaman
+    .accept 1360,1 >>Reclaimed Treasures
+    .accept 1139,1 >>The Lost Tablets of Will
+    .accept 1956,1 >>Power in Uldaman << Mage
+    *Next, outside the instance: Power Stones, Solution to Doom, Uldaman Reagent Run, Agmond's Fate, Reclaimed Treasures
+    +I have all the quests for Uldaman
+step
+    .goto Badlands,47.40,10.80
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     *Power Stones: outside the instance, before you go in. There is more of it inside
@@ -4463,6 +4556,20 @@ step
     .target Woodwyrd
 step
     .goto 2652,69.66,71.78
+    >>|cRXP_WARN_You now have every quest for Maraudon that starts outside. If one isn't ticked, go back and get it|r
+    .accept 7070,1 >>Shadowshard Fragments
+    .accept 7028,1 >>Twisted Evils
+    .accept 7041,1 >>Vyletongue Corruption
+    .accept 7067,1 >>The Pariah's Instructions
+    .accept 7044,1 >>Legends of Maraudon
+    .accept 93404,1 >>Rot and Regret
+    .accept 7065,1 >>Corruption of Earth and Seed
+    .accept 81790,1 >>Materials of Significance << Paladin
+    *Next, outside the instance: Rot and Regret, Vyletongue Corruption, Shadowshard Fragments
+    *Next, outside the instance: Materials of Significance << Paladin
+    +I have all the quests for Maraudon
+step
+    .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r again (Rot and Regret)
     +Rot and Regret: part 2 done
     .target Woodwyrd
@@ -4894,6 +5001,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 2865 >>Accept Scarab Shells (level 40)
     .target Tran'rek
+step
+    >>|cRXP_WARN_You now have every quest for Zul'Farrak that starts outside. If one isn't ticked, go back and get it|r
+    .accept 2865,1 >>Scarab Shells
+    .accept 3042,1 >>Troll Temper
+    .accept 2846,1 >>Tiara of the Deep
+    .accept 96770,1 >>The Witch Doctor's Head
+    .accept 2768,1 >>Divino-matic Rod
+    .accept 2991,1 >>Nekrum's Medallion
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    .accept 2770,1 >>Gahz'rilla
+    .accept 82084,1 >>A Lesson in Literacy << Mage
+    .accept 80411,1 >>The Talisman of Kazdor << Rogue
+    *Next, outside the instance: A Lesson in Literacy << Mage
+    +I have all the quests for Zul'Farrak
 step << Mage
     #completewith travel3
     .goto Darkshore,32.43,43.75,-1
@@ -5759,6 +5880,25 @@ step
     .goto Swamp of Sorrows,74.77,46.71
     >>Next stop: |cRXP_PICK_Swamp of Sorrows|r
     >>Nearest flight point: |cRXP_PICK_Nethergarde Keep, Blasted Lands|r
+    >>|cRXP_WARN_You now have every quest for The Temple of Atal'Hakkar that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1475,1 >>Into The Temple of Atal'Hakkar
+    .accept 3446,1 >>Into the Depths
+    .accept 3447,1 >>Secret of the Circle
+    .accept 4143,1 >>Haze of Evil
+    .accept 1446,1 >>Jammal'an the Prophet
+    .accept 3528,1 >>The God Hakkar
+    .accept 8232,1 >>The Green Drake << Hunter
+    .accept 8236,1 >>The Azure Key << Rogue
+    .accept 8253,1 >>Destroy Morphaz << Mage
+    .accept 8257,1 >>Blood of Morphaz << Priest
+    .accept 8418,1 >>Forging the Mightstone << Human Paladin/Dwarf Paladin
+    .accept 8422,1 >>Trolls of a Feather << Warlock
+    .accept 8425,1 >>Voodoo Feathers << Warrior
+    .accept 9053,1 >>A Better Ingredient << Druid
+    *Next, outside the instance: Into The Temple of Atal'Hakkar
+    +I have all the quests for The Temple of Atal'Hakkar
+step
+    .goto Swamp of Sorrows,74.77,46.71
     >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot 10 |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
     *Into The Temple of Atal'Hakkar: outside the instance, before you go in. There is more of it inside
     .complete 1475,1
@@ -6402,6 +6542,18 @@ step
     .collect 249698,1,92070
     .use 249698
     .accept 92070 >>Accept A Lost Memento
+step
+    .goto Azshara,35.80,26.50
+    >>|cRXP_WARN_You now have every quest for Blackmaw Hold that starts outside. If one isn't ticked, go back and get it|r
+    .accept 92066,1 >>The Twin Bears
+    .accept 92070,1 >>A Lost Memento
+    .accept 92344,1 >>Get to the Roots of It
+    .accept 92069,1 >>Claws That Rend, Tusks that Gore
+    .accept 97173,1 >>Blackmaw Magic
+    .accept 92065,1 >>Blackmaw Reclamation
+    .accept 97327,1 >>Blackmaw Pouches
+    *Next, outside the instance: A Lost Memento, Blackmaw Pouches
+    +I have all the quests for Blackmaw Hold
 step
     .goto Azshara,35.80,26.50
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
@@ -8792,6 +8944,18 @@ step << Shaman
     .turnin 97168 >>Turn in Material Assistance << Shaman
     .accept 97169 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Eldrun Stormbreaker
+step
+    >>|cRXP_WARN_You now have every quest for Scholomance that starts outside. If one isn't ticked, go back and get it|r
+    .accept 5529,1 >>Plagued Hatchlings
+    .accept 4771,1 >>Dawn's Gambit
+    .accept 5343,1 >>Barov Family Fortune
+    .accept 5382,1 >>Doctor Theolen Krastinov, the Butcher
+    .accept 97169,1 >>The Darkreaver Menace << Shaman
+    .accept 7629,1 >>Imp Delivery << Warlock
+    .accept 7647,1 >>Judgment and Redemption << Human Paladin/Dwarf Paladin
+    .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    *Next, outside the instance: Judgment and Redemption << Human Paladin/Dwarf Paladin
+    +I have all the quests for Scholomance
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,69.70,73.20
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
@@ -9478,6 +9642,23 @@ step
     .turnin 5281 >>Turn in The Restless Souls
     .accept 5282 >>Accept The Restless Souls (level 55)
     .target Egan
+step
+    >>|cRXP_WARN_You now have every quest for Stratholme that starts outside. If one isn't ticked, go back and get it|r
+    .accept 5212,1 >>The Flesh Does Not Lie
+    .accept 5214,1 >>The Great Ezra Grimm
+    .accept 5243,1 >>Houses of the Holy
+    .accept 5251,1 >>The Archivist
+    .accept 5282,1 >>The Restless Souls
+    .accept 5463,1 >>Menethil's Gift
+    .accept 5848,1 >>Of Love and Family
+    .accept 83934,1 >>Show Me the Money!
+    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
+    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
+    .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
+    .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
+    *Next, outside the instance: Collection of Goods << Human Paladin/Dwarf Paladin
+    +I have all the quests for Stratholme
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
@@ -10302,6 +10483,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .accept 7482 >>Accept Elven Legends
     .target Scholar Runethorn
+step
+    >>|cRXP_WARN_You now have every quest for Dire Maul that starts outside. If one isn't ticked, go back and get it|r
+    .accept 7488,1 >>Lethtendris's Web
+    .accept 7441,1 >>Pusillin and the Elder Azj'Tordin
+    .accept 5526,1 >>Shards of the Felvine
+    .accept 7482,1 >>Elven Legends
+    .accept 7581,1 >>The Prison's Bindings << Warlock
+    .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
+    .accept 7643,1 >>Ancient Equine Spirit << Human Paladin/Dwarf Paladin
+    *Next, outside the instance: Ancient Equine Spirit << Human Paladin/Dwarf Paladin
+    +I have all the quests for Dire Maul
 step << Dwarf Paladin/Human Paladin
     #completewith travel19
     .goto Darkshore,32.43,43.75,-1

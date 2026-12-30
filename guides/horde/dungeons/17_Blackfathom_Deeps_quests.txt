@@ -107,6 +107,16 @@ step
     .accept 6921 >>Accept Amongst the Ruins (level 21)
     .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
+step
+    >>|cRXP_WARN_You now have every quest for Blackfathom Deeps that starts outside. If one isn't ticked, go back and get it|r
+    .accept 6563,1 >>The Essence of Aku'Mai
+    .accept 6565,1 >>Allegiance to the Old Gods
+    .accept 6921,1 >>Amongst the Ruins
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Next, outside the instance: The Essence of Aku'Mai
+    *Next, outside the instance: Seeking the Kor Gem << Paladin
+    *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
+    +I have all the quests for Blackfathom Deeps
 step << Undead Paladin
     .goto Ashenvale,13.45,12.56
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)

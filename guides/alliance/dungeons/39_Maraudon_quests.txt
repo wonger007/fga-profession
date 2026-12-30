@@ -144,6 +144,20 @@ step
     .target Woodwyrd
 step
     .goto 2652,69.66,71.78
+    >>|cRXP_WARN_You now have every quest for Maraudon that starts outside. If one isn't ticked, go back and get it|r
+    .accept 7070,1 >>Shadowshard Fragments
+    .accept 7028,1 >>Twisted Evils
+    .accept 7041,1 >>Vyletongue Corruption
+    .accept 7067,1 >>The Pariah's Instructions
+    .accept 7044,1 >>Legends of Maraudon
+    .accept 93404,1 >>Rot and Regret
+    .accept 7065,1 >>Corruption of Earth and Seed
+    .accept 81790,1 >>Materials of Significance << Paladin
+    *Next, outside the instance: Rot and Regret, Vyletongue Corruption, Shadowshard Fragments
+    *Next, outside the instance: Materials of Significance << Paladin
+    +I have all the quests for Maraudon
+step
+    .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r again (Rot and Regret)
     +Rot and Regret: part 2 done
     .target Woodwyrd

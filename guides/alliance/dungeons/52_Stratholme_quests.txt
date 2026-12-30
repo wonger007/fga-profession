@@ -287,6 +287,23 @@ step
     .turnin 5281 >>Turn in The Restless Souls
     .accept 5282 >>Accept The Restless Souls (level 55)
     .target Egan
+step
+    >>|cRXP_WARN_You now have every quest for Stratholme that starts outside. If one isn't ticked, go back and get it|r
+    .accept 5212,1 >>The Flesh Does Not Lie
+    .accept 5214,1 >>The Great Ezra Grimm
+    .accept 5243,1 >>Houses of the Holy
+    .accept 5251,1 >>The Archivist
+    .accept 5282,1 >>The Restless Souls
+    .accept 5463,1 >>Menethil's Gift
+    .accept 5848,1 >>Of Love and Family
+    .accept 83934,1 >>Show Me the Money!
+    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
+    .accept 7642,1 >>Collection of Goods << Human Paladin/Dwarf Paladin
+    .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
+    .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
+    .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
+    *Next, outside the instance: Collection of Goods << Human Paladin/Dwarf Paladin
+    +I have all the quests for Stratholme
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)

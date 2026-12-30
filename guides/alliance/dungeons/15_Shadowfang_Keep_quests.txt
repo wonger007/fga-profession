@@ -75,6 +75,13 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
+step << Dwarf Paladin/Human Paladin/Rogue/Warlock
+    >>|cRXP_WARN_You now have every quest for Shadowfang Keep that starts outside. If one isn't ticked, go back and get it|r
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
+    *Next, outside the instance: The Horn of Xelthos << Rogue
+    +I have all the quests for Shadowfang Keep
 step << Rogue
     .goto Stonetalon Mountains,58.22,51.74
     >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)

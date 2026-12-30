@@ -238,6 +238,18 @@ step << Dwarf Paladin/Human Paladin
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
     .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
     .target Bailor Stonehand
+step
+    >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
+    .accept 214,1 >>Red Silk Bandanas
+    .accept 168,1 >>Collecting Memories
+    .accept 92753,1 >>Destruction in Deadmines
+    .accept 167,1 >>Oh Brother...
+    .accept 2040,1 >>Underground Assault
+    .accept 166,1 >>The Defias Brotherhood
+    *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
+    *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Human Paladin/Dwarf Paladin
+    +I have all the quests for The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)

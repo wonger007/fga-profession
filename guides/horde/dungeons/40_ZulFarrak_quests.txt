@@ -115,6 +115,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 2865 >>Accept Scarab Shells
     .target Tran'rek
+step
+    >>|cRXP_WARN_You now have every quest for Zul'Farrak that starts outside. If one isn't ticked, go back and get it|r
+    .accept 2865,1 >>Scarab Shells
+    .accept 2936,1 >>The Spider God
+    .accept 3042,1 >>Troll Temper
+    .accept 2846,1 >>Tiara of the Deep
+    .accept 96775,1 >>Zum'rah's Head
+    .accept 2768,1 >>Divino-matic Rod
+    .accept 3527,1 >>The Prophecy of Mosh'aru
+    .accept 2770,1 >>Gahz'rilla
+    .accept 82084,1 >>A Lesson in Literacy << Mage
+    .accept 80411,1 >>The Talisman of Kazdor << Rogue
+    *Next, outside the instance: A Lesson in Literacy << Mage
+    +I have all the quests for Zul'Farrak
 step << Mage
     .goto The Hinterlands,53.60,49.20
     >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)

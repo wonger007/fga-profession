@@ -353,14 +353,31 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
     turned_in: set[int] = set()
     asked: set[int] = set()
     ready = here = ""
+    about = re.search(r"^#name (.+?)(?: \(from level \d+\))?$", text, re.MULTILINE)  # the guide's own dungeon
+    entered: set[str] = set()
+    last = 0  # the last step that accepts a quest
+    done: list[int] = []  # the steps with an objective
+    banner, banner_asks = 0, set()
     for idx, step in enumerate(re.split(r"^(?=step\b)", text, flags=re.MULTILINE)[1:], 1):
         where = f"{path}: step {idx}"
         checks = {int(q) for q in re.findall(r"^\s*\.accept (\d+),1 ", step, re.MULTILINE)}
+        have_all = re.search(r"^\s*\+I have all the quests for (.+)$", step, re.MULTILINE)
+        if have_all:
+            if "dungeons" not in pathlib.Path(path).parts:
+                errors.append(f"{where}: says you have all the quests in a guide that isn't for a dungeon")
+            banner, banner_asks = idx, checks
+            errors += [f"{where}: asks for quest {q}, which can't be in the log here" for q in sorted(checks - accepted | checks & turned_in)]
+            continue
         door = re.search(r"^\s*\+Ready to enter (.+)$", step, re.MULTILINE)
         if door:
             if "dungeons" not in pathlib.Path(path).parts:
                 errors.append(f"{where}: says ready to enter in a guide that isn't for a dungeon")
             ready, here, asked = door[1], "", checks
+            first = ready not in entered and (not about or about[1] == ready)
+            if first and checks and banner < last and any(k > last for k in done):
+                errors.append(f"{where}: no step after the last pick-up (step {last}) says that you have all the quests")
+            if first and banner:
+                errors += [f"{where}: asks for quest {q}, which step {banner} (all quests) doesn't" for q in sorted(checks - banner_asks)]
             errors += [f"{where}: asks for quest {q}, which can't be in the log here" for q in sorted(checks - accepted | checks & turned_in)]
             continue
         if checks:
@@ -370,6 +387,7 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
             if inside[1] != here and inside[1] != ready:
                 errors.append(f"{where}: goes into {inside[1]} without a step before it that says ready to enter")
             here, ready = inside[1], ""
+            entered.add(here)
             if ".isOnQuest" not in step:
                 for q in sorted({int(q) for q in re.findall(r"^\s*\.(?:complete|turnin) -?(\d+)", step, re.MULTILINE)} & accepted - asked):
                     errors.append(f"{where}: needs quest {q}, which the step before going in doesn't ask for")
@@ -379,6 +397,9 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
                 here = ""
         new = {int(q) for q in re.findall(r"^\s*\.accept (\d+) ", step, re.MULTILINE)}
         accepted |= new
+        last = idx if new else last
+        if re.search(r"^\s*(?:\.complete |\+.+ done$)", step, re.MULTILINE):
+            done.append(idx)
         if inside:
             asked |= new
         turned_in |= {int(q) for q in re.findall(r"^\s*\.turnin -?(\d+)", step, re.MULTILINE)}
@@ -487,7 +508,7 @@ def parse_guide(path: pathlib.Path) -> tuple[dict[str, str], list[str]]:
             elif any(s.startswith(prefix) for prefix in AUTOCOMPLETE_CMDS):
                 has_autocomplete = True
 
-        if not has_goto:
+        if not has_goto and not any(raw.strip().startswith("+I have all the quests for ") for _, raw in slines):
             errors.append(f"{path}: step {idx} has no .goto waypoint")
         if not has_autocomplete:
             errors.append(f"{path}: step {idx} has no autocompleting objective")

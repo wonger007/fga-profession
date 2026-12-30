@@ -170,6 +170,17 @@ step
     .target Parqual Fintallas
 step
     .goto Tirisfal Glades,83.81,32.53
+    >>|cRXP_WARN_You now have every quest for Scarlet Monastery that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1113,1 >>Hearts of Zeal
+    .accept 1160,1 >>Test of Lore
+    .accept 1048,1 >>Into The Scarlet Monastery
+    .accept 78676,1 >>The Eye of Bhossca << Rogue
+    .accept 1049,1 >>Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .accept 1951,1 >>Rituals of Power << Mage
+    *Next, outside the instance: Hearts of Zeal
+    +I have all the quests for Scarlet Monastery
+step
+    .goto Tirisfal Glades,83.81,32.53
     >>Kill |cRXP_ENEMY_Scarlet Scout|r, |cRXP_ENEMY_Scarlet Magician|r or |cRXP_ENEMY_Scarlet Preserver|r (elite, bring help). Loot 20 |cRXP_LOOT_Heart of Zeal|r (Hearts of Zeal)
     *Hearts of Zeal: outside the instance, before you go in. There is more of it inside
     .complete 1113,1

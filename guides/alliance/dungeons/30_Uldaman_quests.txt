@@ -204,6 +204,20 @@ step
     .target Advisor Belgrum
 step
     .goto Badlands,47.40,10.80
+    >>|cRXP_WARN_You now have every quest for Uldaman that starts outside. If one isn't ticked, go back and get it|r
+    .accept 2418,1 >>Power Stones
+    .accept 704,1 >>Agmond's Fate
+    .accept 709,1 >>Solution to Doom
+    .accept 2398,1 >>The Lost Dwarves
+    .accept 17,1 >>Uldaman Reagent Run
+    .accept 2200,1 >>Back to Uldaman
+    .accept 1360,1 >>Reclaimed Treasures
+    .accept 1139,1 >>The Lost Tablets of Will
+    .accept 1956,1 >>Power in Uldaman << Mage
+    *Next, outside the instance: Power Stones, Solution to Doom, Uldaman Reagent Run, Agmond's Fate, Reclaimed Treasures
+    +I have all the quests for Uldaman
+step
+    .goto Badlands,47.40,10.80
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     *Power Stones: outside the instance, before you go in. There is more of it inside

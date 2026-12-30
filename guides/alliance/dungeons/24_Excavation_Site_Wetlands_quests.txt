@@ -79,6 +79,14 @@ step
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,49.20,60.54
+    >>|cRXP_WARN_You now have every quest for Excavation Site: Wetlands that starts outside. If one isn't ticked, go back and get it|r
+    .accept 98815,1 >>Highland Hides
+    .accept 95647,1 >>Lost in the Thicket Things
+    .accept 95772,1 >>Songblade Search
+    *Next, outside the instance: Horrors in the Highland
+    +I have all the quests for Excavation Site: Wetlands
+step
+    .goto Wetlands,49.20,60.54
     >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
     *Horrors in the Highland: outside the instance, before you go in. There is more of it inside
     .complete 95646,1

@@ -102,6 +102,18 @@ step
     .target Gershala Nightwhisper
 step
     .goto Ashenvale,13.55,12.06
+    >>|cRXP_WARN_You now have every quest for Blackfathom Deeps that starts outside. If one isn't ticked, go back and get it|r
+    .accept 971,1 >>Knowledge in the Deeps
+    .accept 1198,1 >>In Search of Thaelrid
+    .accept 1275,1 >>Researching the Corruption
+    .accept 1199,1 >>Twilight Falls
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Next, outside the instance: Researching the Corruption
+    *Next, outside the instance: The Test of Righteousness << Dwarf Paladin/Human Paladin
+    *Next, outside the instance: Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    +I have all the quests for Blackfathom Deeps
+step
+    .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot 8 |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
     *Researching the Corruption: outside the instance, before you go in. There is more of it inside
     .complete 1275,1

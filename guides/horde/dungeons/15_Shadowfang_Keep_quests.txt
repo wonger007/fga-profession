@@ -106,6 +106,17 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
+step
+    >>|cRXP_WARN_You now have every quest for Shadowfang Keep that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1098,1 >>Deathstalkers in Shadowfang
+    .accept 1013,1 >>The Book of Ur
+    .accept 1014,1 >>Arugal Must Die
+    .accept 78261,1 >>The Horn of Xelthos << Rogue
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
+    *Next, outside the instance: The Horn of Xelthos << Rogue
+    *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
+    +I have all the quests for Shadowfang Keep
 step << Undead Paladin
     .goto Stonetalon Mountains,58.22,51.74
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)

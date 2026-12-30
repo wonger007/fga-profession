@@ -58,6 +58,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
+step
+    >>|cRXP_WARN_You now have every quest for Razorfen Kraul that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1221,1 >>Blueleaf Tubers
+    .accept 1109,1 >>Going, Going, Guano!
+    .accept 1102,1 >>A Vengeful Fate
+    .accept 1838,1 >>Brutal Armor << Warrior
+    .accept 79360,1 >>Elemental Aid << Shaman
+    *Next, outside the instance: Blueleaf Tubers
+    *Next, outside the instance: Brutal Armor << Warrior
+    +I have all the quests for Razorfen Kraul
 step << Warrior
     .goto The Barrens,62.33,37.62
     >>Bring 10 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)

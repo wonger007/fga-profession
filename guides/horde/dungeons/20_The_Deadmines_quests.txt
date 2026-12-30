@@ -79,6 +79,11 @@ step << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
+    >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
+    *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
+    +I have all the quests for The Deadmines
+step << Undead Paladin
     .goto Westfall,42.50,71.70
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
     *The arrow points to your next stop
