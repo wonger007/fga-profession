@@ -219,7 +219,7 @@ step << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .accept 1424 >>Accept Pool of Tears
     .target Fel'zerul
 step
@@ -228,7 +228,7 @@ step
     .complete 1424,1
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin 1424 >>Turn in Pool of Tears
     .accept 1429 >>Accept The Atal'ai Exile
     .target Fel'zerul
@@ -275,7 +275,7 @@ step << Shaman
     .target Bath'rah the Windwatcher
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor, upstairs
     .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
     .target Lord Jorach Ravenholdt
 step
@@ -386,7 +386,7 @@ step << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin 1444 >>Turn in Return to Fel'Zerul
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
@@ -552,7 +552,7 @@ step
     .mob Deep Lurker
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin 1445 >>Turn in The Temple of Atal'Hakkar
     .target Fel'zerul
 step << Warrior
@@ -567,7 +567,7 @@ step
     .target Atal'ai Exile
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor, upstairs
     .turnin 8236 >>Turn in The Azure Key << Rogue
     .target Lord Jorach Ravenholdt
 step << Shaman

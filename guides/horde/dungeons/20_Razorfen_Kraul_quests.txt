@@ -15,6 +15,22 @@ step
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 1109 >>Accept Going, Going, Guano! (level 30)
     .target Master Apothecary Faranell
+step << Shaman
+    .goto Orgrimmar,37.96,37.73
+    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
+    .accept 1531 >>Accept Call of Air (level 30) << Shaman
+    .target Searn Firewarder
+step
+    .goto Thunder Bluff,35.97,59.92
+    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
+    .accept 1102 >>Accept A Vengeful Fate (level 29)
+    .target Auld Stonespire
+step << Shaman
+    .goto Thousand Needles,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 1531 >>Turn in Call of Air << Shaman
+    .accept 79360 >>Accept Elemental Aid (level 30) << Shaman
+    .target Prate Cloudseer
 step << Warrior
     .goto The Barrens,44.67,59.42
     >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r at Camp Taurajo
@@ -32,11 +48,21 @@ step << Warrior
     >>Talk to |cRXP_FRIENDLY_Ruga Ragetotem|r at Camp Taurajo
     .turnin 1824 >>Turn in Trial at the Field of Giants << Warrior
     .target Ruga Ragetotem
+step << Warrior
+    .goto The Barrens,57.23,30.34
+    >>Talk to |cRXP_FRIENDLY_Thun'grim Firegaze|r
+    .accept 1838 >>Accept Brutal Armor << Warrior
+    .target Thun'grim Firegaze
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 1221 >>Accept Blueleaf Tubers
     .target Mebok Mizzyrix
+step << Warrior
+    .goto The Barrens,62.33,37.62
+    >>Bring 10 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
+    *The arrow points to your next stop
+    .complete 1838,3
 step
     .goto The Barrens,62.33,37.62
     >>Open |cRXP_PICK_Snufflenose Owner's Manual|r. Loot |cRXP_LOOT_Snufflenose Owner's Manual|r (Blueleaf Tubers)
@@ -44,38 +70,17 @@ step
     .complete 1221,3
     .complete 1221,2
 step << Warrior
-    .goto The Barrens,57.23,30.34
-    >>Talk to |cRXP_FRIENDLY_Thun'grim Firegaze|r
-    .accept 1838 >>Accept Brutal Armor << Warrior
-    .target Thun'grim Firegaze
-step << Warrior
-    .goto Orgrimmar,37.96,37.73
-    >>Bring 10 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Brutal Armor)
-    *The arrow points to your next stop
-    .complete 1838,3
-step << Shaman
-    .goto Orgrimmar,37.96,37.73
-    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
-    .accept 1531 >>Accept Call of Air (level 30) << Shaman
-    .target Searn Firewarder
-step << Warrior
     .goto Stonetalon Mountains,73.30,60.53
     >>Kill |cRXP_ENEMY_Windshear Digger|r, |cRXP_ENEMY_Windshear Overlord|r or |cRXP_ENEMY_Windshear Geomancer|r. Loot 15 |cRXP_LOOT_Smoky Iron Ingot|r (Brutal Armor)
     .complete 1838,1
     .mob Windshear Digger
     .mob Windshear Overlord
     .mob Windshear Geomancer
-step
-    .goto Thunder Bluff,35.97,59.92
-    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
-    .accept 1102 >>Accept A Vengeful Fate (level 29)
-    .target Auld Stonespire
-step << Shaman
-    .goto Thousand Needles,53.54,42.65
-    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
-    .turnin 1531 >>Turn in Call of Air << Shaman
-    .accept 79360 >>Accept Elemental Aid (level 30) << Shaman
-    .target Prate Cloudseer
+step << Warrior
+    .goto Hillsbrad Foothills,29.67,54.99
+    >>Kill |cRXP_ENEMY_Hillsbrad Miner|r. Loot 10 |cRXP_LOOT_Powdered Azurite|r (Brutal Armor)
+    .complete 1838,2
+    .mob Hillsbrad Miner
 step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Before you enter Razorfen Kraul: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -84,7 +89,7 @@ step
     .accept 1102,1 >>A Vengeful Fate
     .accept 1838,1 >>Brutal Armor << Warrior
     .accept 79360,1 >>Elemental Aid << Shaman
-    *You get these inside: Willix the Importer
+    *You get these inside: Willix the Importer, An Unholy Alliance
     +Ready to enter Razorfen Kraul
 step
     #completewith inside1
@@ -107,6 +112,14 @@ step << Warrior
 step
     .goto The Barrens,42.90,90.20
     >>|cRXP_WARN_Enter Razorfen Kraul with a group|r
+    >>Kill |cRXP_ENEMY_Charlga Razorflank|r (elite, bring help) until you get |cRXP_LOOT_Small Scroll|r, then use it to start the quest
+    .mob Charlga Razorflank
+    .collect 17008,1,6522
+    .use 17008
+    .accept 6522 >>Accept An Unholy Alliance (level 28)
+step
+    .goto The Barrens,42.90,90.20
+    >>|cRXP_WARN_Still inside Razorfen Kraul|r
     >>Kill |cRXP_ENEMY_Charlga Razorflank|r. Loot |cRXP_LOOT_Razorflank's Heart|r (A Vengeful Fate)
     .complete -1102,1
     .mob Charlga Razorflank
@@ -149,29 +162,88 @@ step << Shaman
     .goto Thousand Needles,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r at Freewind Post, in the inn
     .turnin 79360 >>Turn in Elemental Aid << Shaman
+    .accept 79364 >>Accept Eyes on the Sky (level 30) << Shaman
     .target Rau Cliffrunner
+step << Shaman
+    .goto Thousand Needles,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 79364 >>Turn in Eyes on the Sky << Shaman
+    .accept 79361 >>Accept Storm, Earth, and Fire (level 30) << Shaman
+    .target Prate Cloudseer
+step << Shaman
+    .goto Desolace,32.17,55.50
+    >>Kill |cRXP_ENEMY_Maraudine Mauler|r, |cRXP_ENEMY_Maraudine Windchaser|r or |cRXP_ENEMY_Maraudine Wrangler|r. Loot 5 |cRXP_LOOT_Twisted Air Totem|r (Storm, Earth, and Fire)
+    .complete 79361,4
+    .mob Maraudine Mauler
+    .mob Maraudine Windchaser
+    .mob Maraudine Wrangler
 step
     .goto Thunder Bluff,35.97,59.92
     >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
     .turnin 1102 >>Turn in A Vengeful Fate
     .target Auld Stonespire
+step << Warrior
+    .goto The Barrens,57.23,30.34
+    >>Talk to |cRXP_FRIENDLY_Thun'grim Firegaze|r
+    .turnin 1838 >>Turn in Brutal Armor << Warrior
+    .accept 1848 >>Accept Brutal Hauberk << Warrior
+    .turnin 1848 >>Turn in Brutal Hauberk << Warrior
+    .target Thun'grim Firegaze
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .turnin 1221 >>Turn in Blueleaf Tubers
     .target Mebok Mizzyrix
+step << Shaman
+    .goto Dustwallow Marsh,57.80,11.60
+    >>Kill |cRXP_ENEMY_Mirefin Warrior|r, |cRXP_ENEMY_Mirefin Murloc|r or |cRXP_ENEMY_Mirefin Muckdweller|r. Loot 5 |cRXP_LOOT_Twisted Water Totem|r (Storm, Earth, and Fire)
+    .complete 79361,1
+    .mob Mirefin Warrior
+    .mob Mirefin Murloc
+    .mob Mirefin Muckdweller
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .turnin 1109 >>Turn in Going, Going, Guano!
     .target Master Apothecary Faranell
-step << Warrior
-    .goto Hillsbrad Foothills,29.67,54.99
-    >>Kill |cRXP_ENEMY_Hillsbrad Miner|r. Loot 10 |cRXP_LOOT_Powdered Azurite|r (Brutal Armor)
-    .complete 1838,2
-    .mob Hillsbrad Miner
-step << Warrior
-    .goto The Barrens,57.23,30.34
-    >>Talk to |cRXP_FRIENDLY_Thun'grim Firegaze|r
-    .turnin 1838 >>Turn in Brutal Armor << Warrior
-    .target Thun'grim Firegaze
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
+    .turnin 6522 >>Turn in An Unholy Alliance
+    .target Varimathras
+step << Shaman
+    .goto Badlands,10.74,75.86
+    >>Kill |cRXP_ENEMY_Dustbelcher Mauler|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r or |cRXP_ENEMY_Dustbelcher Shaman|r. Loot 5 |cRXP_LOOT_Twisted Fire Totem|r (Storm, Earth, and Fire)
+    .complete 79361,3
+    .mob Dustbelcher Mauler
+    .mob Dustbelcher Wyrmhunter
+    .mob Dustbelcher Shaman
+step << Shaman
+    .goto Swamp of Sorrows,60.93,24.28
+    >>Kill |cRXP_ENEMY_Lost One Hunter|r, |cRXP_ENEMY_Lost One Muckdweller|r or |cRXP_ENEMY_Lost One Cook|r. Loot 5 |cRXP_LOOT_Twisted Earth Totem|r (Storm, Earth, and Fire)
+    .complete 79361,2
+    .mob Lost One Hunter
+    .mob Lost One Muckdweller
+    .mob Lost One Cook
+step << Shaman
+    .goto Thousand Needles,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 79361 >>Turn in Storm, Earth, and Fire << Shaman
+    .accept 79366 >>Accept Heed My Call (level 30) << Shaman
+    .target Prate Cloudseer
+step << Shaman
+    .goto Thousand Needles,36.71,39.17
+    >>Kill |cRXP_ENEMY_Ravaging Tempest|r (elite, bring help). Loot |cRXP_LOOT_Eye of the Tempest|r (Heed My Call)
+    .complete 79366,1
+    .mob Ravaging Tempest
+step << Shaman
+    .goto Thousand Needles,46.14,51.71
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r at Freewind Post, in the inn
+    .turnin 79366 >>Turn in Heed My Call << Shaman
+    .accept 79442 >>Accept The Tempest's Weapons (level 30) << Shaman
+    .target Rau Cliffrunner
+step << Shaman
+    .goto Alterac Mountains,80.50,66.92
+    >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
+    .turnin 79442 >>Turn in The Tempest's Weapons << Shaman
+    .target Bath'rah the Windwatcher

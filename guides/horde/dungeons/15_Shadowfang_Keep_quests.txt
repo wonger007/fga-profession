@@ -10,6 +10,11 @@ step
     .goto Undercity,53.74,54.46
     >>|cRXP_WARN_The quests for Shadowfang Keep, and those before them, open between level 15 and 19. This guide picks them all up before you go in, so at level 19 one trip does the most|r
     +Start collecting the quests
+step << Undead Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .accept 91858 >>Accept Diplomatic Incident (level 18) << Undead Paladin
+    .target Danitha Morr
 step
     .goto Undercity,53.74,54.46
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
@@ -22,13 +27,95 @@ step
     .target Dalar Dawnweaver
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 1098 >>Accept Deathstalkers in Shadowfang (level 18)
     .target High Executor Hadrec
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
+    .turnin 91858 >>Turn in Diplomatic Incident << Undead Paladin
+    .accept 91859 >>Accept A Curious Pair (level 18) << Undead Paladin
+    .target Trevan Rol
+step << Undead Paladin
+    .goto Silverpine Forest,45.81,41.88
+    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r at the Sepulcher
+    .turnin 91859 >>Turn in A Curious Pair << Undead Paladin
+    .accept 91860 >>Accept A Grim Fate (level 18) << Undead Paladin
+    .target Deathguard Baldren
+step << Undead Paladin
+    .goto Silverpine Forest,65.02,34.10
+    >>Go to |cRXP_PICK_Charred Remains|r and do what the quest asks (A Grim Fate)
+    .complete 91860,1
+step << Undead Paladin
+    .goto Silverpine Forest,65.02,34.10
+    >>Click |cRXP_PICK_Charred Remains|r
+    .turnin 91860 >>Turn in A Grim Fate << Undead Paladin
+    .accept 91861 >>Accept Into Fenris Keep (level 18) << Undead Paladin
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    .turnin 91861 >>Turn in Into Fenris Keep << Undead Paladin
+    .accept 91862 >>Accept Lumina Windsinger (level 18) << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.71,24.03
+    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Bruiser|r. Loot |cRXP_LOOT_Fenris Isle Key|r (Lumina Windsinger)
+    .complete 91862,1
+    .mob Raging Rot Hide
+    .mob Rot Hide Savage
+    .mob Rot Hide Bruiser
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
+    .turnin 91862 >>Turn in Lumina Windsinger << Undead Paladin
+    .accept 96204 >>Accept The Windshaper's Wrath (level 18) << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Windshaper's Wrath)
+    +The Windshaper's Wrath: part 1 done
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.70,29.70
+    >>Escort Lumina Windsinger to safety (The Windshaper's Wrath)
+    .complete 96204,1
+    .complete 96204,2
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
+    .turnin 96204 >>Turn in The Windshaper's Wrath << Undead Paladin
+    .accept 95034 >>Accept The Debt (level 18) << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Debt)
+    .complete 95034,1
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
+    .turnin 95034 >>Turn in The Debt << Undead Paladin
+    .accept 95036 >>Accept A Moon-Kissed Blade (level 20) << Undead Paladin
+    .target Lumina Windsinger
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
+    .target Doan Karhan
+step << Undead Paladin
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
+    *The arrow points to your next stop
+    .complete 95036,1
+step << Rogue
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    +The Horn of Xelthos: part 1 done
+    .target Veenix
 step
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -36,13 +123,23 @@ step
     .accept 1013,1 >>The Book of Ur
     .accept 1014,1 >>Arugal Must Die
     .accept 78261,1 >>The Horn of Xelthos << Rogue
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
     +Ready to enter Shadowfang Keep
+step << Warlock
+    #completewith inside2
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Along the way in Shadowfang Keep|r
+    >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,2
+    .mob Shadowfang Darksoul
 step << Rogue
     #completewith inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Along the way in Shadowfang Keep|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    +The Horn of Xelthos: part 2 done
+    .complete -78261,1
+    .complete -78261,2
 step
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
@@ -69,11 +166,23 @@ step
     .complete -1014,1
     .mob Archmage Arugal
     .mob Arugal
+step << Undead Paladin
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Still inside Shadowfang Keep|r
+    >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
+    .complete -95036,3
+step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,2
+    .mob Shadowfang Darksoul
 step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    +The Horn of Xelthos: part 2 done
+    .complete -78261,1
+    .complete -78261,2
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
@@ -84,13 +193,101 @@ step
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .turnin 1013 >>Turn in The Book of Ur
     .target Keeper Bel'dugur
-step << Rogue
-    .goto Stonetalon Mountains,58.22,51.74
-    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
-    .complete 78261,1
-    .complete 78261,2
-    .target Veenix
+step << Paladin
+    .goto Ashenvale,11.84,34.47
+    >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
+    .accept 95042 >>Accept Seeking the Kor Gem (level 20) << Paladin
+    .target Ulric Frostveil
+step << Paladin
+    .goto Ashenvale,13.55,12.06
+    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
+    .complete 95042,1
+    .mob Blackfathom Tide Priestess
+step << Paladin/Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    .accept 95042,1 >>Seeking the Kor Gem << Paladin
+    +Ready to enter Blackfathom Deeps
+step << Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,1
+    .mob Twilight Acolyte
+step << Paladin
+    .goto Ashenvale,11.84,34.47
+    >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
+    .turnin 95042 >>Turn in Seeking the Kor Gem << Paladin
+    .target Ulric Frostveil
+step << Undead Paladin
+    .goto The Barrens,49.31,57.21
+    >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (A Moon-Kissed Blade)
+    *The arrow points to your next stop
+    .complete 95036,4
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .target Doan Karhan
+step << Undead Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you enter The Deadmines: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
+    +Ready to enter The Deadmines
+step << Undead Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Enter The Deadmines with a group|r
+    >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (A Moon-Kissed Blade)
+    .complete -95036,2
+    .mob Goblin Woodcarver
+step << Paladin/Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
+    .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
+    .accept 95111 >>Accept An Underrated Talent (level 20) << Paladin
+    .target Trevan Rol
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 95111 >>Turn in An Underrated Talent << Paladin
+    .accept 95125 >>Accept Ott's Masterwork (level 20) << Paladin
+    .target Ott
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r again (Ott's Masterwork)
+    .complete 95125,1
+    .target Ott
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 95125 >>Turn in Ott's Masterwork << Paladin
+    .accept 95126 >>Accept The Moonsilver Blade (level 20) << Paladin
+    .target Ott
+step << Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
+    .turnin 95126 >>Turn in The Moonsilver Blade << Paladin
+    .target Trevan Rol
+step << Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
+    .accept 95140 >>Accept Old Fire-Eye (level 20) << Paladin
+    .target Lumina Windsinger
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .turnin 78261 >>Turn in The Horn of Xelthos << Rogue
+    .accept 78307 >>Accept The Horn of Xelthos << Rogue
+    .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
+step << Paladin
+    .goto Silverpine Forest,49.20,86.53
+    >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
+    .complete 95140,1
+    .complete 95140,2
+    .mob Old Fire-Eye
+step << Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
+    .turnin 95140 >>Turn in Old Fire-Eye << Paladin
+    .target Lumina Windsinger

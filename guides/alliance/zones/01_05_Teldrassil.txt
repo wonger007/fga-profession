@@ -243,7 +243,7 @@ step
     .target Porthannius
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .accept 2438 >>Accept The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
     .maxlevel 11
@@ -284,7 +284,7 @@ step
     .target Innkeeper Keldamyr
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .turnin -2438,1 >>Turn in The Emerald Dreamcatcher
     .target Tallonkai Swiftroot
 step
@@ -293,20 +293,20 @@ step
     .xp 4
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .accept 932 >>Accept Twisted Hatred
     .target Tallonkai Swiftroot
     .maxlevel 13
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .accept 2459 >>Accept Ferocitas the Dream Eater
     .target Tallonkai Swiftroot
     .isQuestTurnedIn 2438
     .maxlevel 13
 step
     .goto Teldrassil,55.51,57.15
-    >>Talk to |cRXP_FRIENDLY_Aldia|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Aldia|r in Dolanaar, upstairs
     .accept 87288 >>Accept Soft Saber Pelts
     .target Aldia
     .maxlevel 12
@@ -488,13 +488,13 @@ step
     .target Athridas Bearmantle
 step
     .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .turnin -2459,1 >>Turn in Ferocitas the Dream Eater
     .turnin -932,1 >>Turn in Twisted Hatred
     .target Tallonkai Swiftroot
 step
     .goto Teldrassil,55.51,57.15
-    >>Talk to |cRXP_FRIENDLY_Aldia|r in Dolanaar
+    >>Talk to |cRXP_FRIENDLY_Aldia|r in Dolanaar, upstairs
     .turnin -87288,1 >>Turn in Soft Saber Pelts
     .target Aldia
 step

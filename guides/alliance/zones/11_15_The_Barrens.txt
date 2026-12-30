@@ -15,7 +15,7 @@ step
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .accept 887 >>Accept Southsea Freebooters
     .target Gazlowe
     .maxlevel 20
@@ -49,13 +49,13 @@ step
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -887,1 >>Turn in Southsea Freebooters
     .turnin -895,1 >>Turn in WANTED: Baron Longshore
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .accept 890 >>Accept The Missing Shipment
     .target Gazlowe
     .isQuestTurnedIn 887
@@ -82,12 +82,12 @@ step
     .target Wrenix the Wretched
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -892 >>Turn in The Missing Shipment
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .accept 888 >>Accept Stolen Booty
     .target Gazlowe
     .isQuestTurnedIn 892
@@ -151,7 +151,7 @@ step
     .isQuestTurnedIn 901
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -888,1 >>Turn in Stolen Booty
     .target Gazlowe
 step
@@ -260,7 +260,7 @@ step
     .maxlevel 24
 step
     .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
     *Deviate Hides: a quest of Wailing Caverns, done there or close by
@@ -276,7 +276,7 @@ step
     .maxlevel 23
 step
     .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .turnin -1486,1 >>Turn in Deviate Hides
     .target Nalpak
 step

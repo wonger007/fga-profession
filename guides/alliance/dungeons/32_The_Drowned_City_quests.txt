@@ -13,7 +13,7 @@ step
     +Start collecting the quests
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 95789 >>Accept Shady Saltseers (level 34)
     .accept 95791 >>Accept The Saltseer Captain (level 34)
     .target Krazek
@@ -164,7 +164,7 @@ step
     .mob Saltseer Coroner
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .turnin 95789 >>Turn in Shady Saltseers
     .turnin 95791 >>Turn in The Saltseer Captain
     .target Krazek
@@ -173,9 +173,21 @@ step
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .turnin 95787 >>Turn in Take Two With Water
     .turnin 95788 >>Turn in Magics of the Drowned City
+    .accept 95798 >>Accept The Web of Magic
+    .accept 95799 >>Accept Findings for the Explorer's League
     .target Loremaster Dibbs
 step
     .goto Alterac Mountains,15.37,74.09
     >>Talk to |cRXP_FRIENDLY_Archmage Timear|r in the City of Dalaran
     .turnin 97130 >>Turn in Ancient Gurubashi Secrets
     .target Archmage Timear
+step
+    .goto Alterac Mountains,12.01,70.45
+    >>Talk to |cRXP_FRIENDLY_Abra Cadabra|r in the City of Dalaran
+    .turnin 95798 >>Turn in The Web of Magic
+    .target Abra Cadabra
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
+    .turnin 95799 >>Turn in Findings for the Explorer's League
+    .target Historian Karnik

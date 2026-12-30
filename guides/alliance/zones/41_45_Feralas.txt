@@ -25,37 +25,37 @@ step
     .maxlevel 55
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .turnin 4127 >>Turn in Boat Wreckage
     .target Ginro Hearthkindle
     .isOnQuest 4127
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .accept 4129 >>Accept The Knife Revealed
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4127
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
     .turnin 4129 >>Turn in The Knife Revealed
     .target Quintis Jonespyre
     .isOnQuest 4129
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
     .accept 4130 >>Accept Psychometric Reading
     .target Quintis Jonespyre
     .isQuestTurnedIn 4129
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .turnin 4130 >>Turn in Psychometric Reading
     .target Ginro Hearthkindle
     .isOnQuest 4130
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .accept 4131 >>Accept The Woodpaw Gnolls
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4130
@@ -176,7 +176,7 @@ step
     .isOnQuest 4281
 step
     .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r in the Temple of the Moon
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
     .turnin -2972 >>Turn in Doling Justice
     .target Tyrande Whisperwind
 step
@@ -247,13 +247,13 @@ step
     .maxlevel 56
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .turnin -4265,1 >>Turn in Freed from the Hive
     .target Ginro Hearthkindle
     .isOnQuest 4265
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .accept 4266 >>Accept A Hero's Welcome
     .target Ginro Hearthkindle
     .isQuestTurnedIn 4265

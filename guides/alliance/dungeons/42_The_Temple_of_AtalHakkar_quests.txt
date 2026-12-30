@@ -56,7 +56,7 @@ step << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor, upstairs
     .accept 8234 >>Accept Sealed Azure Bag (level 50) << Rogue
     .target Lord Jorach Ravenholdt
 step
@@ -563,7 +563,7 @@ step
     .target Atal'ai Exile
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
-    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor
+    >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor, upstairs
     .turnin 8236 >>Turn in The Azure Key << Rogue
     .target Lord Jorach Ravenholdt
 step << Dwarf Paladin/Human Paladin
@@ -571,38 +571,38 @@ step << Dwarf Paladin/Human Paladin
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .turnin 8418 >>Turn in Forging the Mightstone << Human Paladin/Dwarf Paladin
     .target Commander Ashlam Valorfist
+step << Warlock
+    .goto Felwood,41.36,45.02
+    >>Talk to |cRXP_FRIENDLY_Impsy|r
+    .turnin 8422 >>Turn in Trolls of a Feather << Warlock
+    .target Impsy
+step << Priest
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
+    .turnin 8257 >>Turn in Blood of Morphaz << Priest
+    .target Greta Mosshoof
+step << Mage
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .turnin 8253 >>Turn in Destroy Morphaz << Mage
+    .target Archmage Xylem
+step << Hunter
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
+    .turnin 8232 >>Turn in The Green Drake << Hunter
+    .target Ogtinc
 step
-    .goto Un'Goro Crater,42.94,9.64
-    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
-    .turnin 4143 >>Turn in Haze of Evil
-    .target Muigin
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
+    .turnin 3528 >>Turn in The God Hakkar
+    .target Yeh'kinya
 step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .turnin 9053 >>Turn in A Better Ingredient << Druid
     .target Torwa Pathfinder
 step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3528 >>Turn in The God Hakkar
-    .target Yeh'kinya
-step << Hunter
-    .goto Azshara,42.40,42.62
-    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8232 >>Turn in The Green Drake << Hunter
-    .target Ogtinc
-step << Mage
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8253 >>Turn in Destroy Morphaz << Mage
-    .target Archmage Xylem
-step << Priest
-    .goto Felwood,51.21,82.11
-    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
-    .turnin 8257 >>Turn in Blood of Morphaz << Priest
-    .target Greta Mosshoof
-step << Warlock
-    .goto Felwood,41.36,45.02
-    >>Talk to |cRXP_FRIENDLY_Impsy|r
-    .turnin 8422 >>Turn in Trolls of a Feather << Warlock
-    .target Impsy
+    .goto Un'Goro Crater,42.94,9.64
+    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
+    .turnin 4143 >>Turn in Haze of Evil
+    .target Muigin

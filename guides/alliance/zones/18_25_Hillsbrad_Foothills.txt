@@ -19,13 +19,13 @@ step
     .xp 24
 step
     .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r in Southshore
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r in Southshore, in the cellar of the inn
     .accept 98071 >>Accept Brewer's Trade
     .target Brewmeister Bilger
     .maxlevel 34
 step
     .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r in Southshore
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r in Southshore, in the cellar of the inn
     .turnin -647,1 >>Turn in MacKreel's Moonshine if you have it
     .target Brewmeister Bilger
     .isOnQuest 647
@@ -40,7 +40,7 @@ step
     .maxlevel 34
 step
     .goto Hillsbrad Foothills,52.13,58.74
-    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r in Southshore
+    >>Talk to |cRXP_FRIENDLY_Brewmeister Bilger|r in Southshore, in the cellar of the inn
     .turnin -98071,1 >>Turn in Brewer's Trade
     .target Brewmeister Bilger
 step

@@ -101,7 +101,7 @@ step
     .maxlevel 53
 step
     .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
     .turnin 4124 >>Turn in The Missing Courier
     .accept 4125 >>Accept The Missing Courier (level 40)
     .target Ginro Hearthkindle

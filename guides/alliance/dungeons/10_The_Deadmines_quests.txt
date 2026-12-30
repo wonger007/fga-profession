@@ -19,12 +19,12 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 65 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
 step
     .goto Redridge Mountains,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, upstairs in the inn
     .turnin 65 >>Turn in The Defias Brotherhood
     .accept 132 >>Accept The Defias Brotherhood (level 14)
     .target Wiley the Black
@@ -81,7 +81,7 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin 132 >>Turn in The Defias Brotherhood
     .accept 135 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
@@ -109,7 +109,7 @@ step
     .target Shoni the Shilent
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .turnin 135 >>Turn in The Defias Brotherhood
     .accept 141 >>Accept The Defias Brotherhood (level 14)
     .target Master Mathias Shaw
@@ -140,7 +140,7 @@ step << Dwarf Paladin/Human Paladin
     .isQuestTurnedIn 1649
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin 141 >>Turn in The Defias Brotherhood
     .accept 142 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
@@ -157,7 +157,7 @@ step
     .mob Defias Messenger
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin 142 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
 step
@@ -200,7 +200,7 @@ step << Dwarf Paladin/Human Paladin
     .isQuestTurnedIn 1651
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin 155 >>Turn in The Defias Brotherhood
     .accept 166 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
@@ -235,9 +235,23 @@ step << Dwarf Paladin/Human Paladin
     .isQuestTurnedIn 1653
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
-    >>Get |cRXP_LOOT_Jordan's Refined Ore Shipment|r from |cRXP_FRIENDLY_Bailor Stonehand|r. You may have to buy it or do something for it (The Test of Righteousness)
-    .complete 1654,2
+    >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
     .target Bailor Stonehand
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,71.60,21.61
+    >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
+    .complete 1655,1
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,35.95,44.91
+    >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .target Bailor Stonehand
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.19,76.83
+    >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
+    *The arrow points to your next stop
+    .complete 1654,2
     .isOnQuest 1654
 step
     .goto Westfall,42.19,76.83
@@ -268,6 +282,7 @@ step
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
     *Also The Test of Righteousness (Human Paladin/Dwarf Paladin only), if you could take it
+    *You get these inside: The Unsent Letter
     +Ready to enter The Deadmines
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
@@ -299,6 +314,14 @@ step
     #label inside1
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Still inside The Deadmines|r
+    >>Kill |cRXP_ENEMY_Edwin VanCleef|r (elite, bring help) until you get |cRXP_LOOT_An Unsent Letter|r, then use it to start the quest
+    .mob Edwin VanCleef
+    .collect 2874,1,373
+    .use 2874
+    .accept 373 >>Accept The Unsent Letter (level 16)
+step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Still inside The Deadmines|r
     >>Kill |cRXP_ENEMY_Edwin VanCleef|r. Loot |cRXP_LOOT_Head of VanCleef|r (The Defias Brotherhood)
     .complete -166,1
     .mob Edwin VanCleef
@@ -310,7 +333,7 @@ step
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin 166 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
 step
@@ -319,21 +342,41 @@ step
     .turnin 214 >>Turn in Red Silk Bandanas
     .target Scout Riell
 step
-    .goto Stormwind City,70.31,40.82
-    >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
-    .turnin 167 >>Turn in Oh Brother...
-    .turnin 168 >>Turn in Collecting Memories
-    .target Wilder Thistlenettle
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin 373 >>Turn in The Unsent Letter
+    .target Baros Alexston
 step
     .goto Stormwind City,62.63,34.11
     >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
     .turnin 2040 >>Turn in Underground Assault
     .target Shoni the Shilent
+step
+    .goto Stormwind City,70.31,40.82
+    >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
+    .turnin 167 >>Turn in Oh Brother...
+    .turnin 168 >>Turn in Collecting Memories
+    .target Wilder Thistlenettle
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
-    >>Get |cRXP_LOOT_Purified Kor Gem|r from |cRXP_FRIENDLY_Thundris Windweaver|r. You may have to buy it or do something for it (The Test of Righteousness)
-    .complete 1654,4
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
     .target Thundris Windweaver
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,31.72,92.14
+    >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
+    .complete 1442,1
+    .mob Blackfathom Oracle
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .target Thundris Windweaver
+step << Dwarf Paladin/Human Paladin
+    .goto Silverpine Forest,44.80,67.80
+    >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
+    *The arrow points to your next stop
+    .complete 1654,4
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
@@ -360,3 +403,15 @@ step << Dwarf Paladin/Human Paladin
     .turnin 1654 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
     .target Jordan Stilwell
     .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .target Jordan Stilwell
+    .isQuestTurnedIn 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1806

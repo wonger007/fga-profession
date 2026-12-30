@@ -49,24 +49,6 @@ step
     .accept 86752 >>Accept Report to Rageroar
     .target Ekkal
 step
-    .goto Azshara,35.80,26.40
-    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
-    .mob Legashi Slayer
-    .mob Legashi Satyr
-    .collect 249698,1,92070
-    .use 249698
-    .accept 92070 >>Accept A Lost Memento
-step
-    .goto Azshara,41.31,20.10
-    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
-    *The arrow points to your next stop
-    .complete 92070,1
-step
-    .goto Azshara,41.31,20.10
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
-    .accept 92066 >>Accept The Twin Bears
-    .target Lorekeeper Nok
-step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86752 >>Turn in Report to Rageroar
@@ -127,7 +109,7 @@ step
     .target Gorn One Eye
 step
     .goto Darnassus,35.37,8.40
-    >>Talk to |cRXP_FRIENDLY_Mathrengyl Bearwalker|r
+    >>Talk to |cRXP_FRIENDLY_Mathrengyl Bearwalker|r on the middle floor of the tree in the Cenarion Enclave
     .turnin 92345 >>Turn in Beneath Nordrassil
     .accept 92344 >>Accept Get to the Roots of It
     .target Mathrengyl Bearwalker
@@ -138,16 +120,29 @@ step
     .use 235518
     .target Prince Halanox
 step
-    .goto Azshara,43.17,18.09
-    >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
-    .target Unele
-step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .turnin 86814 >>Turn in Blackmaw Counter-Offensive
     .accept 92065 >>Accept Blackmaw Reclamation
     .target Gatekeeper Rageroar
+step
+    .goto Azshara,41.31,20.10
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
+    .accept 92066 >>Accept The Twin Bears
+    .target Lorekeeper Nok
+step
+    .goto Azshara,35.80,26.40
+    >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
+    .mob Legashi Slayer
+    .mob Legashi Satyr
+    .collect 249698,1,92070
+    .use 249698
+    .accept 92070 >>Accept A Lost Memento
+step
+    .goto Azshara,35.80,26.50
+    >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
+    *The arrow points to your next stop
+    .complete 92070,1
 step
     .goto Azshara,35.80,26.50
     >>In Blackmaw Hold: Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot 5 |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
@@ -160,6 +155,7 @@ step
     .goto Azshara,38.58,33.22
     >>|cRXP_WARN_Before you enter Blackmaw Hold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 92066,1 >>The Twin Bears
+    .accept 92070,1 >>A Lost Memento
     .accept 92344,1 >>Get to the Roots of It
     .accept 92069,1 >>Claws That Rend, Tusks that Gore
     .accept 97173,1 >>Blackmaw Magic
@@ -221,18 +217,23 @@ step
     .turnin 97327 >>Turn in Blackmaw Pouches
     .target Ekkal
 step
-    .goto Azshara,42.28,20.13
-    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
-    .turnin 92065 >>Turn in Blackmaw Reclamation
-    .target Gatekeeper Rageroar
-step
     .goto Azshara,41.31,20.10
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
     .turnin 92066 >>Turn in The Twin Bears
     .target Lorekeeper Nok
 step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
+    .turnin 92065 >>Turn in Blackmaw Reclamation
+    .target Gatekeeper Rageroar
+step
+    .goto Azshara,43.17,18.09
+    >>Talk to |cRXP_FRIENDLY_Unele|r
+    .turnin 92070 >>Turn in A Lost Memento
+    .target Unele
+step
     .goto Darnassus,35.37,8.40
-    >>Talk to |cRXP_FRIENDLY_Mathrengyl Bearwalker|r
+    >>Talk to |cRXP_FRIENDLY_Mathrengyl Bearwalker|r on the middle floor of the tree in the Cenarion Enclave
     .turnin 92344 >>Turn in Get to the Roots of It
     .target Mathrengyl Bearwalker
 step

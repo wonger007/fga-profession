@@ -185,13 +185,13 @@ step
     .target Tatternack Steelforge
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .turnin -6981,1 >>Turn in The Glowing Shard if you have it
     .target Falla Sagewind
     .isOnQuest 6981
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .accept 3369 >>Accept In Nightmares
     .target Falla Sagewind
     *In Nightmares: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
@@ -252,6 +252,6 @@ step
     .isOnQuest 873
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin -3513 >>Turn in The Runed Scroll
     .target Kadrak

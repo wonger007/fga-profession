@@ -52,13 +52,13 @@ step
     .isQuestTurnedIn 5230
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm, upstairs in the house
     .turnin -5050,1 >>Turn in Good Luck Charm if you have it
     .accept 5021 >>Accept Better Late Than Never
     .target Janice Felstone
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm, upstairs in the house
     .accept 5051 >>Accept Two Halves Become One
     .target Janice Felstone
     *Only if you have done Good Luck Charm (5050, starts in Undercity)
@@ -71,7 +71,7 @@ step
     .isOnQuest 5051
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm, upstairs in the house
     .turnin 5051 >>Turn in Two Halves Become One
     .target Janice Felstone
     .isOnQuest 5051
@@ -214,7 +214,7 @@ step
     .isQuestTurnedIn 5096
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin -5941,1 >>Turn in Return to Chromie if you have it
     .accept 4971 >>Accept A Matter of Time
     .target Chromie
@@ -307,19 +307,19 @@ step
     .isOnQuest 5098
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 4971 >>Turn in A Matter of Time
     .accept 4972 >>Accept Counting Out Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 5153 >>Turn in A Strange Historian
     .target Chromie
     .isOnQuest 5153
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .accept 5154 >>Accept The Annals of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5153
@@ -334,18 +334,18 @@ step
     .complete 4972,1
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 4972 >>Turn in Counting Out Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 5154 >>Turn in The Annals of Darrowshire
     .target Chromie
     .isOnQuest 5154
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .accept 5210 >>Accept Brother Carlin
     .target Chromie
     *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands

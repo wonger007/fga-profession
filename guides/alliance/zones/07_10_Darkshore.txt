@@ -16,7 +16,7 @@ step
     .maxlevel 17
 step
     .goto Darkshore,36.97,44.13
-    >>Talk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r in Auberdine, in the inn
+    >>Talk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r in Auberdine, upstairs in the inn
     .accept 983 >>Accept Buzzbox 827
     .target Wizbang Cranktoggle
     .maxlevel 15

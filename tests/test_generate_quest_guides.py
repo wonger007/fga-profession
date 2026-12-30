@@ -641,6 +641,49 @@ class Dungeons(unittest.TestCase):
         self.assertIn(".accept 11 >>Accept Step (level 14)", out)
         self.assertNotIn("Boss Hunt (level", out)
 
+    def test_chains_then_what_is_outside_then_inside(self):
+        """However far the walk: what a quest of the dungeon asks for outside waits for the last pick-up."""
+        NPCS[9] = npc("Far Away", 12, (50, 50), side="A")
+        NPCS[60] = npc("Wolf over there", 12, (56, 50))
+        quests = {
+            10: quest("Wolves", 9, taker=9, kill=[60, 5], zoneOrSort=DEADMINES), 11: quest("First Step", 9, taker=1, kill=[4]),
+            12: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(11)),
+        }
+        try:
+            order = [".turnin 11", ".accept 12 ", ".complete 10,1", "+Ready to enter"]
+            out = dungeon(quests)
+            self.assertEqual(order, sorted(order, key=out.index), out)
+            with unittest.mock.patch.object(gen.Guide, "_chains_first", lambda guide: None):
+                out = dungeon(quests)  # shorter, and what the rule is there to prevent
+            self.assertLess(out.index(".complete 10,1"), out.index(".accept 12 "), out)
+        finally:
+            del NPCS[60]
+
+    def test_a_quest_that_drops_inside_belongs_to_the_dungeon(self):
+        ITEMS[50] = {"name": "Letter", "class": 12, "npcDrops": table(5)}
+        try:
+            letter = quest("Unsent Letter", 1) | {"startedBy": {3: table(50)}}
+            w = world({10: quest("Boss Hunt", 1, kill=[5]), 11: letter})
+            self.assertEqual({10, 11}, gen.dungeon_quests(w, DEADMINES))
+        finally:
+            del ITEMS[50]
+
+    def test_a_small_quest_gives_a_part_of_a_bigger_one(self):
+        ITEMS[51] = {"name": "Clean Gem", "class": 12, "npcDrops": table(1), "questRewards": table(11)}
+        ITEMS[52] = {"name": "Dirty Gem", "class": 12, "npcDrops": table(3)}
+        quests = {
+            10: quest("Weapon", 2, zoneOrSort=DEADMINES) | wants(51),
+            11: quest("Seeking the Gem", 1, specialFlags=1, parentQuest=10) | wants(52),
+        }
+        try:
+            self.assertNotIn(11, world(quests).usable)  # one that can be done again and again
+            with unittest.mock.patch.object(gen, "PARTS", {11: DEADMINES}):
+                w = world(quests)
+                self.assertIn(11, w.usable)
+                self.assertEqual([11], w.goals(10)[0]["earned"])
+        finally:
+            del ITEMS[51], ITEMS[52]
+
     def test_prerequisites_stop_at_the_door(self):
         out = dungeon({
             10: quest("First Step", 1, kill=[3]), 11: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(10)),
@@ -1116,7 +1159,10 @@ class Givers(unittest.TestCase):
             ("Theocritus", "in the Tower of Azora, on the top floor"),
             ("Captured Mountaineer", "in Brill, in the cellar of the tavern"),
             ("Marshal Dughan", "in Goldshire"),
-            ("Captain Garran Vimes", "in Theramore"),
+            ("Captain Garran Vimes", "in Theramore, upstairs in the keep"),
+            ("Kadrak", "at the top of the northern watch tower"),
+            ("Brewmeister Bilger", "in Southshore, in the cellar of the inn"),
+            ("Raleigh the Devout", "in Southshore, upstairs in the inn"),
             ("Scout Riell", "in Sentinel Hill, at the top of the tower"),
             ("Brother Neals", "at Northshire Abbey, at the very top, in the bell tower"),
             ("Valennia Stormfist", "in Valanaar, in the top room of the tower"),
@@ -1129,6 +1175,24 @@ class Givers(unittest.TestCase):
         for name, (_, inside) in quest_givers.INSIDE.items():
             if f">>Talk to |cRXP_FRIENDLY_{name}|r" in guides:
                 self.assertRegex(guides, rf">>Talk to \|cRXP_FRIENDLY_{re.escape(name)}\|r .*{re.escape(inside)}\n")
+
+    def test_quests_the_data_files_under_one_dungeon_only(self):
+        """Each is in every dungeon's guide that has a part of it, or that it starts in."""
+        for side, name, quests in (
+            ("alliance", "The_Deadmines", (373, 1654, 1655, 1442, 1806)), ("alliance", "Shadowfang_Keep", (1654, 1740)),
+            ("alliance", "Blackfathom_Deeps", (1654, 1442, 1740)), ("alliance", "The_Hall_of_Thanes", (98423,)),
+            ("alliance", "Ruins_of_Lordaeron", (95250,)), ("alliance", "The_Shapers_Terrace", (95790,)),
+            ("alliance", "Scarlet_Monastery", (79946, 79963, 79970)), ("alliance", "Dire_Maul", (7643, 7644)),
+            ("alliance", "Blackrock_Spire", (84377,)), ("alliance", "Stratholme", (5464,)),
+            ("alliance", "Razorfen_Downs", (93604,)), ("horde", "Shadowfang_Keep", (95036, 95042, 95140, 1740)),
+            ("horde", "Blackfathom_Deeps", (95036, 95042)), ("horde", "Razorfen_Downs", (93604,)),
+            ("horde", "Razorfen_Kraul", (6522,)), ("horde", "Scholomance", (97185,)),
+        ):
+            path, = (gen.GUIDES_DIR / side / "dungeons").glob(f"[0-9][0-9]_{name}_quests.txt")
+            out = path.read_text(encoding="utf-8")
+            for q in quests:
+                self.assertIn(f".accept {q} >>", out, (side, name))
+                self.assertRegex(out, rf"\.turnin -?{q}\b", (side, name))
 
     def test_someone_away_from_a_town_gets_none(self):
         self.assertEqual("in Sentinel Hill", self.stands("Someone", "Westfall", 56.4, 47.5))

@@ -18,12 +18,12 @@ step
     .target Mazen Mac'Nadir
 step
     .goto Stormwind City,51.40,73.81
-    >>Talk to |cRXP_FRIENDLY_Acolyte Dellis|r
+    >>Talk to |cRXP_FRIENDLY_Acolyte Dellis|r upstairs
     .turnin 1363 >>Turn in Mazen's Behest
     .target Acolyte Dellis
 step
     .goto Stormwind City,52.62,43.18
-    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r
+    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r in the crypt under the Cathedral of Light
     .accept 6141 >>Accept Brother Anton
     .target Brother Crowley
     *Brother Anton: keep it, you turn it in when you go to Brother Anton in Desolace
@@ -68,7 +68,7 @@ step
     .isOnQuest 94894
 step
     .goto Stormwind City,48.71,87.62
-    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
     .accept 1477 >>Accept Vital Supplies (level 40)
     .target High Sorcerer Andromath
     *Vital Supplies: keep it, you turn it in when you go to Watchmaster Sorigal in Duskwood

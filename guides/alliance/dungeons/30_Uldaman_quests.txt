@@ -185,11 +185,11 @@ step
     .complete 762,1
     .mob Ambassador Infernus
 step
-    .goto Ironforge,77.34,9.71
-    >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
-    .turnin 762 >>Turn in An Ambassador of Evil
-    .accept 1139 >>Accept The Lost Tablets of Will (level 35)
-    .target Advisor Belgrum
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
+    .turnin 739 >>Turn in Murdaloc
+    .accept 704 >>Accept Agmond's Fate
+    .target Prospector Ironband
 step
     .goto Loch Modan,37.07,49.38
     >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
@@ -197,11 +197,11 @@ step
     .accept 17 >>Accept Uldaman Reagent Run (level 38)
     .target Ghak Healtouch
 step
-    .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
-    .turnin 739 >>Turn in Murdaloc
-    .accept 704 >>Accept Agmond's Fate
-    .target Prospector Ironband
+    .goto Ironforge,77.34,9.71
+    >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
+    .turnin 762 >>Turn in An Ambassador of Evil
+    .accept 1139 >>Accept The Lost Tablets of Will (level 35)
+    .target Advisor Belgrum
 step
     .goto Badlands,47.40,10.80
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
@@ -365,6 +365,7 @@ step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
     .turnin 2279 >>Turn in The Platinum Discs
+    .accept 2439 >>Accept The Platinum Discs (level 40)
     .target High Explorer Magellas
 step
     .goto Ironforge,36.38,3.61
@@ -373,6 +374,11 @@ step
     .accept 2361 >>Accept Restoring the Necklace (level 37)
     .turnin 2361 >>Turn in Restoring the Necklace
     .target Talvash del Kissel
+step
+    .goto Ironforge,33.88,59.15
+    >>Talk to |cRXP_FRIENDLY_Dinita Stonemantle|r
+    .turnin 2439 >>Turn in The Platinum Discs
+    .target Dinita Stonemantle
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r

@@ -62,13 +62,13 @@ step
     .maxlevel 16
 step
     .goto Darnassus,34.81,9.26
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
     .turnin -935,1 >>Turn in Crown of the Earth if you have it
     .target Arch Druid Fandral Staghelm
     .isOnQuest 935
 step
     .goto Darnassus,34.81,9.26
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
     .accept 98046 >>Accept Crown of the Earth
     .target Arch Druid Fandral Staghelm
     *Only if you have done Crown of the Earth (935, starts in Teldrassil)
@@ -124,7 +124,7 @@ step
     .target Priestess A'moora
 step
     .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r in the Temple of the Moon
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
     .turnin 98065 >>Turn in Crown of the Earth
     .target Tyrande Whisperwind
     .isOnQuest 98065

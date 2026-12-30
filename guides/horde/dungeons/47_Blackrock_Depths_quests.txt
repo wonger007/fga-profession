@@ -211,7 +211,7 @@ step
     .accept 4081 >>Accept KILL ON SIGHT: Dark Iron Dwarves (level 48)
 step
     .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath, at the top of the tower
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
 step
@@ -425,7 +425,7 @@ step
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .turnin 4081 >>Turn in KILL ON SIGHT: Dark Iron Dwarves
     .target Warlord Goretooth
 step
@@ -539,12 +539,12 @@ step
     .target Thunderheart
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .turnin 4082 >>Turn in KILL ON SIGHT: High Ranking Dark Iron Officials
     .target Warlord Goretooth
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
 step
@@ -580,12 +580,12 @@ step
     .complete 4121,2
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .turnin 4121 >>Turn in Precarious Predicament
     .target Lexlort
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
 step
@@ -609,7 +609,7 @@ step
     .mob General Angerforge
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .turnin 4132 >>Turn in Operation: Death to Angerforge
     .target Warlord Goretooth
 step

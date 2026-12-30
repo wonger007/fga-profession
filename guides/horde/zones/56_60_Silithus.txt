@@ -157,7 +157,7 @@ step
     .isOnQuest 8287
 step
     .goto Silithus,50.75,33.65
-    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r at Cenarion Hold, at the very top
     .turnin 8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
     .target Vish Kozus
 step

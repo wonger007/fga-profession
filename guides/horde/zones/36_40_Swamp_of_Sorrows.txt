@@ -24,7 +24,7 @@ step
     .maxlevel 50
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .accept 1424 >>Accept Pool of Tears (level 38)
     .target Fel'zerul
     *Pool of Tears: needed for quests in The Temple of Atal'Hakkar
@@ -76,7 +76,7 @@ step
     .target Tok'Kar
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin -1424,1 >>Turn in Pool of Tears
     .target Fel'zerul
 step

@@ -158,13 +158,33 @@ HIDDEN = re.compile(r"DNT|\bCredit\b|Bunny|Invisible|\[PH\]|TEST|UNUSED|Trigger\
 # NPCs the data marks for one faction although they stand on neutral ground and serve both: Loren Ravenlock, Mount Hyjal.
 BOTH_FACTIONS = {268044}
 # Objectives that take a step inside a dungeon the data doesn't know: quest -> (dungeon, where, what to do).
+# Small quests done during a bigger one, for something it asks for, and the dungeon of that part.
+PARTS = {1442: 719, 95042: 719, 1655: 1581}
 # Done inside a dungeon, which only the quest's text says.
-FILED_ELSEWHERE = {5526: 2557}
+FILED_ELSEWHERE = {5526: 2557, 79946: 796, 79963: 796, **PARTS}
+# Quests with a part in one more dungeon than the one they are filed under: in the guide of each.
+ALSO_FOR = {209: (1654, 1740, 95036), 719: (1654, 95036)}
+# Only for who did what comes before it, which takes another dungeon.
+IF_OPEN = {722: (93604,)}
+# What a dungeon's quests lead to: only talking and handing over, for the reward or the end of the story.
+AFTERWARDS = {
+    209: (1806, 78307, 95140), 491: (1782, 1848, 6522, 79442, 96016), 719: (1806, 95140), 721: (2948, 2950), 796: (1394, 78699, 79970),
+    1337: (2439, 2440), 1581: (1806, 95140), 16550: (95798, 95799, 96078),
+}
+# Who gives and takes a quest, where the data has the quest but not them: from the ForeverDungeonJournal addon.
+# Quest -> field -> (kind: 1 an NPC, 2 an object; ID, own numbers below 0; name; dungeon).
+GIVEN_BY = {
+    95250: {"startedBy": (1, 265701, "Captain Truman", 16611), "finishedBy": (1, 265701, "Captain Truman", 16611)},
+    95790: {"startedBy": (2, -95790, "Partially Digested Journal", 16667)},
+    79946: {"finishedBy": (1, 217996, "Aeonas", 796)},
+    97185: {"finishedBy": (1, 14568, "Darkreaver's Fallen Charger", 2057)},
+}
 # Who starts the quest shows up once these have been done.
 SHOWS_UP_AFTER = {7066: (7064, 7065)}
 INSIDE_FIRST = {
     4866: (1583, "Mother Smolderweb", "Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts"),
     5125: (2017, "Baron Rivendare", "Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle"),
+    79963: (796, "Aeonas", "Heal |cRXP_FRIENDLY_Aeonas|r to full health. He is in the chamber at the back of the Cathedral"),
 }
 # How many of something a quest asks for, where its text says it in other words than the name: quest -> name -> amount.
 AMOUNTS = {
@@ -288,6 +308,7 @@ class World:
             abs(p) for q in self.seen & self.quests.keys() for key in ("preQuestSingle", "preQuestGroup")
             for p in ids(self.quests[q].get(key))
         }
+        self.parts = {q: self.quests[q]["parentQuest"] for q in PARTS if q in self.quests}
         self.usable = {q for q in self.quests if self._usable(q)}
         self._places: dict = {}
         held = collections.Counter(i for item in self.items.values() for i in ids(item.get("objectDrops")))
@@ -315,7 +336,7 @@ class World:
             return False
         if not self._serves_us(x["startedBy"]) or not self._serves_us(x["finishedBy"]):
             return False
-        if (x.get("specialFlags") or 0) & 1 and q not in self.required or (x.get("questFlags") or 0) & DAILY_WEEKLY_MONTHLY:
+        if (x.get("specialFlags") or 0) & 1 and q not in self.required and q not in self.parts or (x.get("questFlags") or 0) & DAILY_WEEKLY_MONTHLY:
             return False
         if x.get("requiredSkill") or x.get("requiredSpell") or x.get("requiredSpecialization") or x.get("requiredRanks"):
             return False
@@ -453,6 +474,9 @@ class World:
             areas = {a for _, a, _, _ in goal["points"]}
             if areas and not areas & ZONES.keys():
                 return min(areas & DUNGEONS.keys(), default=0)
+        for field in ("startedBy", "finishedBy"):  # one that drops inside, or someone in there wants to see the player
+            if self._all_inside(q, field):
+                return min({row[2] for row in self.givers(q, field)} & DUNGEONS.keys(), default=0)
         return 0
 
     def _prune_dungeons(self) -> None:
@@ -574,6 +598,11 @@ class World:
             holders = ids(item.get("objectDrops"))
             if made or item.get("npcDrops") or item.get("vendors"):
                 holders = [i for i in holders if i not in self.random_loot]
+            parts = [p for p in ids(item.get("questRewards")) if self.parts.get(p) == q]
+            if parts:
+                add("item", named([npc(i) for p in parts for i in ids((self.quests[p].get("finishedBy") or {}).get(1))]), "ask", item.get("name"))
+                rows[-1]["earned"] = parts
+                continue
             sides = ("AH", self.faction[0], None) if item.get("class") == QUEST_ITEM else ("AH", self.faction[0])
             shops = [i for i in ids(item.get("vendors")) if self.npcs.get(i, {}).get("friendlyToFaction") in sides]
             friends = [i for i in ids(item.get("npcDrops")) if self._approach(i) == "talk" and i not in shops]
@@ -1427,6 +1456,7 @@ class Guide:
         elif self.dungeon:
             self._one_run()
             self._break_circles()
+            self._chains_first()
         else:
             self._stages()
         narrow = {i for i, n in enumerate(self.nodes) if n.quest and 0 < len(self.tags(n.quest)) < 5}
@@ -1713,6 +1743,36 @@ class Guide:
             elif self.nodes[i].place is not None or not state[i] % 2:
                 self.after[i].update(j for j in range(len(self.nodes)) if within[j] and run[j] >= first[i])
         self.before_door = {i for i in range(len(self.nodes)) if not within[i] and first[i] <= 0}
+
+    def _chains_first(self) -> None:
+        """Before the first time inside: all prerequisites and pick-ups, and only then what the dungeon's own quests ask for
+        outside. An objective that one of those waits for counts as a prerequisite, and one at the same spot is done with it.
+        Another dungeon that a quest has a part in comes after this one."""
+        mine = {q for q in self.quests if self.w.dungeon_of.get(q) == self.dungeon} | {*ALSO_FOR.get(self.dungeon, ())}
+        inside = [i for i, node in enumerate(self.nodes) if self._inside(node)]
+        after_inside = {j for j in range(len(self.nodes)) if any(_reaches(self.after, i, j) for i in inside)}
+        for i, node in enumerate(self.nodes):
+            other = node.dungeon or (self.w.dungeon_of.get(node.quest) if node.quest in self.w.parts else 0)
+            if other and other != self.dungeon:
+                if not any(_reaches(self.after, i, j) for j in inside):
+                    for j in inside:
+                        self.after[j].add(i)
+                    after_inside.add(i)
+        after_inside |= {j for j in range(len(self.nodes)) if any(_reaches(self.after, i, j) for i in after_inside)}
+        own = {i for i, n in enumerate(self.nodes) if n.kind == "D" and n.quest in mine and i not in after_inside and i not in inside and not n.dungeon}
+        chains = {i for i in self.before_door - own if self.nodes[i].kind == "A" or self.nodes[i].quest not in mine}
+        chains |= {i for i in own if any(_reaches(self.after, i, j) for j in chains)}
+        camps = [self.nodes[j].place for j in chains if self.nodes[j].kind == "D" and self.nodes[j].place]
+        caves = any(j in self.before_portal for j in chains)  # one trip into the caves is enough
+        for i in sorted(own - chains):
+            self.after[i].update(inside)
+            self.before_door.add(i)
+            at = self.nodes[i].place
+            if caves and i in self.before_portal:
+                continue
+            if not at or all(distance(at, camp) > SAME_STEP for camp in camps):
+                for j in chains:
+                    self.after[j].add(i)
 
     def _straight_after(self, note: int, within: list[bool], run: list[int], first: list[float]) -> None:
         """Make a stop the last one inside, and the same quest's next stop the first one outside."""
@@ -2900,6 +2960,9 @@ def with_prerequisites(w: World, quests: set[int]) -> set[int]:
 def dungeon_quests(w: World, dungeon: int) -> set[int]:
     """Every quest for a dungeon with its prerequisites, without optional lead-ins that would cost a trip of their own."""
     own = {q for q, d in w.dungeon_of.items() if d == dungeon}
+    own |= {q for q in (*ALSO_FOR.get(dungeon, ()), *AFTERWARDS.get(dungeon, ())) if q in w.usable}
+    while parts := {p for p, q in w.parts.items() if q in with_prerequisites(w, own) and p in w.usable} - own:
+        own |= parts
     quests = with_prerequisites(w, own)
     needed = {p for q in quests for alternatives in w.prereqs(q) for p in alternatives}
     detours = set()
@@ -2913,7 +2976,7 @@ def dungeon_quests(w: World, dungeon: int) -> set[int]:
         others = {g[2] for o in quests - {q} for f in ("startedBy", "finishedBy") for g in w.givers(o, f)}
         if ends & there or not starts & others:
             detours.add(q)
-    return with_prerequisites(w, own - detours)
+    return with_prerequisites(w, own - detours) | {q for q in IF_OPEN.get(dungeon, ()) if q in w.usable}
 
 
 def audiences(w: World, quests: set[int], dungeon: int) -> dict[int, tuple[str, ...]]:
@@ -3148,7 +3211,20 @@ def load(path: pathlib.Path, cache: pathlib.Path | None) -> dict:
         for kind, quest in re.findall(r"QuestieCorrections\.(\w+)ObjectiveFirst\[(\d+)\]", text):
             first[kind].add(int(quest))
     data["first"] = dict(first)
+    for faction in RACE_TAGS:
+        add_givers(data[faction])
     return data
+
+
+def add_givers(side: dict) -> None:
+    """Fill in who gives and takes the quests of GIVEN_BY, and that they are inside."""
+    for q, ends in GIVEN_BY.items():
+        for field, (kind, eid, name, dungeon) in ends.items():
+            if q in side["quest"]:
+                side["quest"][q][field] = {kind: {1: eid}}
+                row = side["npc" if kind == 1 else "object"].setdefault(eid, {})
+                row.setdefault("name", name)
+                row["spawns"] = row.get("spawns") or {dungeon: {1: {1: -1, 2: -1}}}
 
 
 def missing_tools(w: World, text: str) -> list[str]:

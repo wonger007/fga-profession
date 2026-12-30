@@ -8,7 +8,7 @@
 
 step
     .goto Desolace,66.52,7.91
-    >>|cRXP_WARN_The quests for Scarlet Monastery, and those before them, open between level 27 and 34. This guide picks them all up before you go in, so at level 34 one trip does the most|r
+    >>|cRXP_WARN_The quests for Scarlet Monastery, and those before them, open between level 27 and 35. This guide picks them all up before you go in, so at level 35 one trip does the most|r
     +Start collecting the quests
 step
     .goto Desolace,66.52,7.91
@@ -26,6 +26,13 @@ step
     .turnin 261 >>Turn in Down the Scarlet Path
     .accept 1052 >>Accept Down the Scarlet Path (level 34)
     .target Brother Anton
+step << Paladin
+    .goto Stormwind City,48.48,49.09
+    >>Talk to |cRXP_FRIENDLY_Katherine the Pure|r in the Cathedral of Light
+    .accept 79946 >>Accept A Brother In Need (level 35) << Paladin
+    .target Katherine the Pure
+    *Only if you have done Orders from the Grand Crusader (79945)
+    .isQuestTurnedIn 79945
 step
     .goto Ironforge,74.97,12.48
     >>Talk to |cRXP_FRIENDLY_Librarian Mae Paledust|r
@@ -88,7 +95,7 @@ step << Mage
     .target Magus Tirth
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, upstairs in the inn
     .turnin 1052 >>Turn in Down the Scarlet Path
     .accept 1053 >>Accept In the Name of the Light (level 34)
     .target Raleigh the Devout
@@ -112,6 +119,8 @@ step
     .accept 1053,1 >>In the Name of the Light
     .accept 78676,1 >>The Eye of Bhossca << Rogue
     .accept 1951,1 >>Rituals of Power << Mage
+    *Also A Brother In Need (Paladin only), if you have done Orders from the Grand Crusader (79945)
+    *You get these inside: By The Light's Grace (Paladin only), Aeonas the Vindicated (Paladin only)
     +Ready to enter Scarlet Monastery
 step << Rogue
     #completewith inside3
@@ -164,6 +173,40 @@ step
     >>Kill |cRXP_ENEMY_High Inquisitor Whitemane|r (In the Name of the Light)
     .complete -1053,1
     .mob High Inquisitor Whitemane
+step << Paladin
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Talk to |cRXP_FRIENDLY_Aeonas|r
+    .turnin 79946 >>Turn in A Brother In Need << Paladin
+    .target Aeonas
+    .isOnQuest 79946
+step << Paladin
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Talk to |cRXP_FRIENDLY_Aeonas|r
+    .accept 79963 >>Accept By The Light's Grace (level 35) << Paladin
+    .target Aeonas
+    .isQuestTurnedIn 79946
+step << Paladin
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Heal |cRXP_FRIENDLY_Aeonas|r to full health. He is in the chamber at the back of the Cathedral (By The Light's Grace)
+    +Done
+    .isOnQuest 79963
+step << Paladin
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Talk to |cRXP_FRIENDLY_Aeonas|r
+    .turnin 79963 >>Turn in By The Light's Grace << Paladin
+    .target Aeonas
+    .isOnQuest 79963
+step << Paladin
+    .goto Tirisfal Glades,82.60,33.80
+    >>|cRXP_WARN_Still inside Scarlet Monastery|r
+    >>Talk to |cRXP_FRIENDLY_Aeonas|r
+    .accept 79970 >>Accept Aeonas the Vindicated (level 35) << Paladin
+    .target Aeonas
+    .isQuestTurnedIn 79963
 step << Rogue
     .goto Tirisfal Glades,82.60,33.80
     >>|cRXP_WARN_Before you leave Scarlet Monastery: get what is still missing|r
@@ -173,6 +216,8 @@ step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .turnin 78676 >>Turn in The Eye of Bhossca << Rogue
+    .accept 78699 >>Accept The Eye of Bhossca << Rogue
+    .turnin 78699 >>Turn in The Eye of Bhossca << Rogue
 step
     .goto Alterac Mountains,9.51,62.25
     >>Talk to |cRXP_FRIENDLY_Magus Olvek|r
@@ -180,7 +225,7 @@ step
     .target Magus Olvek
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, upstairs in the inn
     .turnin 1053 >>Turn in In the Name of the Light
     .target Raleigh the Devout
 step
@@ -188,6 +233,18 @@ step
     >>Talk to |cRXP_FRIENDLY_Librarian Mae Paledust|r
     .turnin 1050 >>Turn in Mythology of the Titans
     .target Librarian Mae Paledust
+step << Paladin
+    .goto Stormwind City,48.65,49.12
+    >>Talk to |cRXP_FRIENDLY_Aeonas the Vindicated|r or do what the quest asks there (Aeonas the Vindicated)
+    .complete 79970,1
+    .target Aeonas the Vindicated
+    .isOnQuest 79970
+step << Paladin
+    .goto Stormwind City,48.65,49.12
+    >>Talk to |cRXP_FRIENDLY_Aeonas the Vindicated|r
+    .turnin 79970 >>Turn in Aeonas the Vindicated << Paladin
+    .target Aeonas the Vindicated
+    .isOnQuest 79970
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r

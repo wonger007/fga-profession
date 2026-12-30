@@ -9,6 +9,9 @@
 step
     .goto Stormwind City,51.05,48.39
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 20 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    *Bring Silver Bar for Gnome Improvement
+    *Bring Moss Agate for Gnome Improvement
+    *Bring 30 silver for Gnome Improvement
     *Bring 3 silver for The Sparklematic 5200!
     +Start collecting the quests
 step
@@ -216,6 +219,20 @@ step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .turnin 2947 >>Turn in Return of the Ring
+    .accept 2948 >>Accept Gnome Improvement (level 28)
+    .target Talvash del Kissel
+    *Gnome Improvement: you also need 30 silver
+step
+    .goto Ironforge,36.38,3.61
+    >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Gnome Improvement)
+    >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Gnome Improvement)
+    *The arrow points to your next stop
+    .complete 2948,2
+    .complete 2948,1
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
+    .turnin 2948 >>Turn in Gnome Improvement
     .target Talvash del Kissel
 step
     .goto Ironforge,67.92,46.10
@@ -223,15 +240,15 @@ step
     .turnin 2924 >>Turn in Essential Artificials
     .target Klockmort Spannerspan
 step
-    .goto Ironforge,69.83,48.10
-    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .turnin 2930 >>Turn in Data Rescue
-    .target Master Mechanic Castpipe
-step
     .goto Ironforge,68.75,48.97
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
     .turnin 2929 >>Turn in The Grand Betrayal
     .target High Tinker Mekkatorque
+step
+    .goto Ironforge,69.83,48.10
+    >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
+    .turnin 2930 >>Turn in Data Rescue
+    .target Master Mechanic Castpipe
 step
     .goto Ironforge,69.55,50.33
     >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r

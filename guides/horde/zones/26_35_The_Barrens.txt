@@ -64,7 +64,7 @@ step
     .isOnQuest 1153
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .accept 3514 >>Accept Horde Presence
     .target Kadrak
     *Only if you have done The Runed Scroll (3513, in the 21-25 guide)
@@ -80,7 +80,7 @@ step
     .maxlevel 36
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin -3514,1 >>Turn in Horde Presence
     .target Kadrak
     .isOnQuest 3514
@@ -112,7 +112,7 @@ step
     .isQuestTurnedIn 1148
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
     .target Gazlowe
     .isOnQuest 1178

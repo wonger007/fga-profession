@@ -134,50 +134,50 @@ step
     .target Bishop DeLavey
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .turnin -393 >>Turn in Shadow of the Past
     .target Master Mathias Shaw
     .isOnQuest 393
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .accept 350 >>Accept Look to an Old Friend
     .target Master Mathias Shaw
     .isQuestTurnedIn 393
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin -1245,1 >>Turn in The Missing Diplomat if you have it
     .target Elling Trias
     .isOnQuest 1245
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin -350 >>Turn in Look to an Old Friend
     .target Elling Trias
     .isOnQuest 350
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin -434,1 >>Turn in The Attack!
     .target Elling Trias
     .isOnQuest 434
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .accept 394 >>Accept The Head of the Beast
     .target Elling Trias
     .isQuestTurnedIn 434
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .accept 1246 >>Accept The Missing Diplomat (level 28)
     .target Elling Trias
     *Only if you have done The Missing Diplomat (1245, starts in Duskwood)
     .isQuestTurnedIn 1245
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .accept 2745 >>Accept Infiltrating the Castle
     .target Elling Trias
     .isQuestTurnedIn 350
@@ -189,13 +189,13 @@ step
     .target Jorgen
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .turnin -394 >>Turn in The Head of the Beast
     .target Master Mathias Shaw
     .isOnQuest 394
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .accept 395 >>Accept Brotherhood's End
     .target Master Mathias Shaw
     .isQuestTurnedIn 394
@@ -263,14 +263,14 @@ step
     .isOnQuest 336
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin 1242 >>Turn in The Missing Diplomat
     .accept 1243 >>Accept The Missing Diplomat (level 28)
     .target Elling Trias
     *The Missing Diplomat: keep it, you turn it in when you go to Watcher Backus in Duskwood
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin -1247 >>Turn in The Missing Diplomat
     .target Elling Trias
     .isOnQuest 1247
@@ -280,7 +280,7 @@ step
     .xp 30
 step
     .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .accept 1248 >>Accept The Missing Diplomat
     .target Elling Trias
     *The Missing Diplomat: keep it, you turn it in when you go to Mikhail in Wetlands
@@ -294,7 +294,7 @@ step
     .maxlevel 41
 step
     .goto Stormwind City,48.71,87.62
-    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
     .accept 92489 >>Accept Power Overwhelming
     .target High Sorcerer Andromath
     *Power Overwhelming: done inside City of Dalaran. Pick it up now, finish it with a group

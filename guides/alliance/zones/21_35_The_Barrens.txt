@@ -42,13 +42,13 @@ step
     .maxlevel 33
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .turnin -6981,1 >>Turn in The Glowing Shard if you have it
     .target Falla Sagewind
     .isOnQuest 6981
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .accept 3370 >>Accept In Nightmares
     .target Falla Sagewind
     *In Nightmares: keep it, you turn it in when you go to Mathrengyl Bearwalker in Darnassus
@@ -133,7 +133,7 @@ step
     .isQuestTurnedIn 1111
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
     .target Gazlowe
     .isOnQuest 1178

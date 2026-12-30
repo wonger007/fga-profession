@@ -12,6 +12,19 @@ step
     *Bring 15 gold for Mold Rhymes With...
     *Bring 2 Thorium Bar for Fire Plume Forged
     +Start collecting the quests
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .accept 97184 >>Accept The Divination Scryer (level 60) << Paladin
+    .target Danitha Morr
+    *Only if you have done Blessed Arcanite Barding (97183)
+    .isQuestTurnedIn 97183
+step << Paladin
+    .goto Tirisfal Glades,83.13,68.94
+    >>Bring |cRXP_LOOT_Azerothian Diamond|r: from the auction house, a vendor or a profession (The Divination Scryer)
+    *The arrow points to your next stop
+    .complete 97184,1
+    .isOnQuest 97184
 step
     .goto Tirisfal Glades,83.13,68.94
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
@@ -234,6 +247,14 @@ step << Shaman
     .mob Fallen Hero
     .mob Skeletal Warlord
     .mob Flesh Golem
+step << Paladin
+    .goto Western Plaguelands,44.60,68.54
+    >>Kill |cRXP_ENEMY_Fallen Hero|r, |cRXP_ENEMY_Skeletal Warlord|r or |cRXP_ENEMY_Flesh Golem|r (elite, bring help). Loot |cRXP_LOOT_Pristine Black Diamond|r (The Divination Scryer)
+    .complete 97184,2
+    .mob Fallen Hero
+    .mob Skeletal Warlord
+    .mob Flesh Golem
+    .isOnQuest 97184
 step
     .goto Tirisfal Glades,83.28,69.23
     >>Talk to |cRXP_FRIENDLY_Apothecary Dithers|r at the Bulwark
@@ -242,6 +263,18 @@ step
     .accept 5511 >>Accept The Key to Scholomance (level 55)
     .turnin 5511 >>Turn in The Key to Scholomance
     .target Apothecary Dithers
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .turnin 97184 >>Turn in The Divination Scryer << Paladin
+    .target Danitha Morr
+    .isOnQuest 97184
+step << Paladin
+    .goto Tirisfal Glades,22.09,44.66
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
+    .accept 97185 >>Accept Justice and Retribution (level 60) << Paladin
+    .target Danitha Morr
+    .isQuestTurnedIn 97184
 step << Shaman
     .goto Orgrimmar,38.66,35.92
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
@@ -279,6 +312,7 @@ step
     .accept 7668,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    *Also Justice and Retribution (Paladin only), if you could take it
     +Ready to enter Scholomance
 step
     #completewith inside2
@@ -301,12 +335,24 @@ step << Paladin/Priest/Rogue
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
+step << Paladin
+    #completewith inside4
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Spirit of Retribution|r. Check the quest log for where (Justice and Retribution)
+    >>Kill |cRXP_ENEMY_Risen Construct|r or |cRXP_ENEMY_Petrified Treant|r. Loot |cRXP_LOOT_Blessed Arcanite Barding|r (Justice and Retribution)
+    .complete -97185,1
+    .complete -97185,2
+    .mob Risen Construct
+    .mob Petrified Treant
+    .isOnQuest 97185
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
     .complete -5341,3
 step
+    #label inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
@@ -325,6 +371,23 @@ step << Shaman
     .complete -7668,1
     .use 18746
     .mob Death Knight Darkreaver
+step << Paladin
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Get |cRXP_LOOT_Spirit of Retribution|r. Check the quest log for where (Justice and Retribution)
+    >>Kill |cRXP_ENEMY_Risen Construct|r or |cRXP_ENEMY_Petrified Treant|r. Loot |cRXP_LOOT_Blessed Arcanite Barding|r (Justice and Retribution)
+    .complete -97185,1
+    .complete -97185,2
+    .mob Risen Construct
+    .mob Petrified Treant
+    .isOnQuest 97185
+step << Paladin
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Talk to |cRXP_FRIENDLY_Darkreaver's Fallen Charger|r
+    .turnin 97185 >>Turn in Justice and Retribution << Paladin
+    .target Darkreaver's Fallen Charger
+    .isOnQuest 97185
 step
     #label inside1
     .goto Western Plaguelands,69.70,73.20

@@ -2,38 +2,208 @@
 #version 1
 #group FGA Dungeon Quests
 #subgroup Level 11-20
-<< Alliance Rogue
+<< Alliance Dwarf Paladin/Alliance Human Paladin/Alliance Rogue/Alliance Warlock
 #name 15 Shadowfang Keep quests (A)
 #displayname Shadowfang Keep (from level 15)
 
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .accept 1650 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    *Only if you have done The Tome of Valor (1649)
+    .isQuestTurnedIn 1649
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .turnin 1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isOnQuest 1650
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .accept 1651 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isQuestTurnedIn 1650
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.15,88.44
+    >>Protect Daphne Stilwell (The Tome of Valor)
+    .complete 1651,1
+    .isOnQuest 1651
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .turnin 1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isOnQuest 1651
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .accept 1652 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isQuestTurnedIn 1651
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    .isOnQuest 1652
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .accept 1653 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    .isQuestTurnedIn 1652
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1653
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .accept 1654 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
+    .target Jordan Stilwell
+    .isQuestTurnedIn 1653
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos << Rogue
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
+    .target Doan Karhan
 step << Rogue
+    .goto Stonetalon Mountains,58.22,51.74
+    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
+    +The Horn of Xelthos: part 1 done
+    .target Veenix
+step << Dwarf Paladin/Human Paladin/Rogue/Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 78261,1 >>The Horn of Xelthos << Rogue
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     +Ready to enter Shadowfang Keep
-step << Rogue
+step << Dwarf Paladin/Human Paladin
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
     >>After |cRXP_ENEMY_Rethilgore|r, free the prisoner in the cell beside him: he opens the door to the courtyard
     +Done
-step << Rogue
+step << Dwarf Paladin/Human Paladin
     #label inside1
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
-    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    +The Horn of Xelthos: part 2 done
+    >>Open |cRXP_PICK_Jordan's Hammer|r. Loot |cRXP_LOOT_Jordan's Smithing Hammer|r (The Test of Righteousness)
+    .complete -1654,3
+    .isOnQuest 1654
+step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,2
+    .mob Shadowfang Darksoul
 step << Rogue
-    .goto Stonetalon Mountains,58.22,51.74
-    >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
-    .complete 78261,1
-    .complete 78261,2
-    .target Veenix
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
+    >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
+    .complete -78261,1
+    .complete -78261,2
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .turnin 78261 >>Turn in The Horn of Xelthos << Rogue
+    .accept 78307 >>Accept The Horn of Xelthos << Rogue
+    .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .target Thundris Windweaver
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,31.72,92.14
+    >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
+    .complete 1442,1
+    .mob Blackfathom Oracle
+step << Dwarf Paladin/Human Paladin/Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1442,1 >>Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    +Ready to enter Blackfathom Deeps
+step << Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,1
+    .mob Twilight Acolyte
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .target Thundris Windweaver
+step << Dwarf Paladin/Human Paladin
+    .goto The Barrens,49.31,57.21
+    >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
+    *The arrow points to your next stop
+    .complete 1654,4
+    .isOnQuest 1654
+step << Warlock
+    .goto The Barrens,49.31,57.21
+    >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
+    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .target Doan Karhan
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you enter The Deadmines: get your group together|r
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
+    +Ready to enter The Deadmines
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Enter The Deadmines with a group|r
+    >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (The Test of Righteousness)
+    .complete -1654,1
+    .mob Goblin Woodcarver
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,35.95,44.91
+    >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .target Bailor Stonehand
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,71.60,21.61
+    >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
+    .complete 1655,1
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,35.95,44.91
+    >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .target Bailor Stonehand
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
+    *The arrow points to your next stop
+    .complete 1654,2
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .target Jordan Stilwell
+    .isQuestTurnedIn 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1806

@@ -281,7 +281,7 @@ step
     .target Innkeeper Grosk
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -96821,1 >>Turn in Legging It
     .target Gar'Thok
 step
@@ -290,7 +290,7 @@ step
     .xp 4
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 784 >>Accept Vanquish the Betrayers
     .target Gar'Thok
     .maxlevel 12
@@ -454,20 +454,20 @@ step
     .maxlevel 12
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -830 >>Turn in The Admiral's Orders
     .turnin -784,1 >>Turn in Vanquish the Betrayers
     .target Gar'Thok
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 825 >>Accept From The Wreckage....
     .target Gar'Thok
     .isQuestTurnedIn 784
     .maxlevel 13
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 831 >>Accept The Admiral's Orders
     .target Gar'Thok
     .isQuestTurnedIn 830
@@ -489,7 +489,7 @@ step
     .target Orgnil Soulscar
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -825,1 >>Turn in From The Wreckage....
     .target Gar'Thok
 step

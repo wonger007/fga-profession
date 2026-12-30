@@ -41,7 +41,7 @@ step
     .maxlevel 20
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 437 >>Accept The Dead Fields
     .target High Executor Hadrec
     .maxlevel 20
@@ -165,18 +165,18 @@ step
     .maxlevel 21
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin 448 >>Turn in Report to Hadrec
     .target High Executor Hadrec
     .isOnQuest 448
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -437,1 >>Turn in The Dead Fields
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 438 >>Accept The Decrepit Ferry
     .target High Executor Hadrec
     .isQuestTurnedIn 437
@@ -254,12 +254,12 @@ step
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -439 >>Turn in Rot Hide Clues
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 440 >>Accept The Engraved Ring
     .target High Executor Hadrec
     *The Engraved Ring: keep it, you turn it in when you go to Magistrate Sevren in Tirisfal Glades
@@ -284,7 +284,7 @@ step
     .maxlevel 24
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 443 >>Accept Rot Hide Ichor
     .target High Executor Hadrec
     .isQuestTurnedIn 439

@@ -256,6 +256,18 @@ step
     .goto Undercity,57.80,65.42
     >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
     .turnin 1160 >>Turn in Test of Lore
+    .accept 6628 >>Accept Test of Lore
+    .target Parqual Fintallas
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r again (Test of Lore)
+    .complete 6628,1
+    .target Parqual Fintallas
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
+    .turnin 6628 >>Turn in Test of Lore
+    .accept 1394 >>Accept Final Passage
     .target Parqual Fintallas
 step
     .goto Undercity,48.82,69.28
@@ -281,13 +293,20 @@ step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
     .turnin 78676 >>Turn in The Eye of Bhossca << Rogue
-step << Orc/Skyborne/Tauren/Troll
-    .goto Thunder Bluff,34.40,46.87
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .turnin 1049 >>Turn in Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
-    .target Sage Truthseeker
+    .accept 78699 >>Accept The Eye of Bhossca << Rogue
+    .turnin 78699 >>Turn in The Eye of Bhossca << Rogue
+step
+    .goto Thousand Needles,53.95,41.49
+    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
+    .turnin 1394 >>Turn in Final Passage
+    .target Dorn Plainstalker
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .turnin 1951 >>Turn in Rituals of Power << Mage
     .target Tabetha
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .turnin 1049 >>Turn in Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker

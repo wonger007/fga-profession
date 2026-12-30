@@ -56,7 +56,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -92706,1 >>Turn in WANTED: Bruuz
     .target Gazlowe
 step
@@ -86,7 +86,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
     .accept 1487 >>Accept Deviate Eradication
     .target Ebru
     *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group

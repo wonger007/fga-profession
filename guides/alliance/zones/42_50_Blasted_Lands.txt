@@ -26,13 +26,13 @@ step
     .maxlevel 56
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep, at the top of the tower
     .turnin -2990,1 >>Turn in Thadius Grimshade if you have it
     .target Thadius Grimshade
     .isOnQuest 2990
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep, at the top of the tower
     .accept 2991 >>Accept Nekrum's Medallion
     .target Thadius Grimshade
     *Nekrum's Medallion: done inside Zul'Farrak. Pick it up now, finish it with a group
@@ -41,7 +41,7 @@ step
     .maxlevel 58
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep, at the top of the tower
     .accept 2992 >>Accept The Divination
     .target Thadius Grimshade
     .isQuestTurnedIn 2991
@@ -53,13 +53,13 @@ step
     .isOnQuest 2992
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep, at the top of the tower
     .turnin -2992 >>Turn in The Divination
     .target Thadius Grimshade
     .isOnQuest 2992
 step
     .goto Blasted Lands,66.90,19.47
-    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Thadius Grimshade|r in Nethergarde Keep, at the top of the tower
     .accept 2993 >>Accept Return to the Hinterlands
     .target Thadius Grimshade
     *Return to the Hinterlands: keep it, you turn it in when you go to Gryphon Master Talonaxe in The Hinterlands

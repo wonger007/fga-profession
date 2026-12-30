@@ -110,19 +110,19 @@ step
     .isOnQuest 3909
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
     .turnin -3787,1 >>Turn in Jonespyre's Request if you have it
     .target Quintis Jonespyre
     .isOnQuest 3787
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
     .turnin 3788 >>Turn in Jonespyre's Request
     .target Quintis Jonespyre
     .isOnQuest 3788
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
     .accept 3791 >>Accept The Mystery of Morrowgrain (level 47)
     .target Quintis Jonespyre
     *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
@@ -136,7 +136,7 @@ step
     .isOnQuest 3791
 step
     .goto Feralas,32.45,43.79
-    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold
+    >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
     .turnin 3791 >>Turn in The Mystery of Morrowgrain
     .target Quintis Jonespyre
     .isOnQuest 3791

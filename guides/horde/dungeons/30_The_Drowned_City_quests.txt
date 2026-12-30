@@ -17,7 +17,7 @@ step
     .target Mazu'kon
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 95789 >>Accept Shady Saltseers (level 34)
     .accept 95791 >>Accept The Saltseer Captain (level 34)
     .target Krazek
@@ -143,6 +143,7 @@ step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .turnin 95775 >>Turn in The Drowned City
+    .accept 96078 >>Accept A Tale Spun Around the Fire
     .target Kin'weelay
 step
     .goto Stranglethorn Vale,32.17,28.90
@@ -151,10 +152,15 @@ step
     .target Commander Aggro'gosh
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .turnin 95789 >>Turn in Shady Saltseers
     .turnin 95791 >>Turn in The Saltseer Captain
     .target Krazek
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin 96078 >>Turn in A Tale Spun Around the Fire
+    .target Master Gadrin
 step
     .goto Mulgore,32.50,20.66
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r

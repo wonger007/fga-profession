@@ -66,7 +66,7 @@ step
     .turnin -1393,1 >>Turn in Galen's Escape
 step
     .goto Swamp of Sorrows,47.74,55.20
-    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r in Stonard, upstairs
     .turnin -1420,1 >>Turn in Report to Helgrum if you have it
     .accept 1418 >>Accept Neeka Bloodscar
     .target Helgrum the Swift

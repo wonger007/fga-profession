@@ -75,9 +75,14 @@ step
 step
     .goto Burning Steppes,85.82,68.95
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .accept 4182 >>Accept Dragonkin Menace
     .accept 4701 >>Accept Put Her Down (level 55)
+    .accept 4182 >>Accept Dragonkin Menace
     .target Helendis Riverhorn
+step
+    .goto Burning Steppes,77.32,61.90
+    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,3
+    .mob Black Wyrmkin
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
@@ -90,23 +95,20 @@ step
     .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
     .target Kibler
 step
-    .goto Burning Steppes,85.41,27.20
-    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    .goto Burning Steppes,84.90,28.47
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,2
+    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
     .complete 4182,4
-    .mob Black Dragonspawn
+    .complete 4182,2
     .mob Black Drake
+    .mob Black Dragonspawn
 step
-    .goto Burning Steppes,88.93,37.64
-    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    .goto Burning Steppes,91.86,38.48
     >>Open |cRXP_PICK_Broodling Essence|r. Loot 8 |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
     >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    .complete 4182,3
     .complete 4726,1
     .complete 4182,1
     .use 12284
-    .mob Black Wyrmkin
     .mob Black Broodling
 step
     .goto Burning Steppes,85.82,68.95
@@ -120,11 +122,6 @@ step
     .turnin 4183 >>Turn in The True Masters
     .accept 4184 >>Accept The True Masters
     .target Magistrate Solomon
-step
-    .goto Stormwind City,76.94,47.83
-    >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
-    .accept 4766 >>Accept Mayara Brightwing (level 57)
-    .target Count Remington Ridgewell
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
@@ -142,6 +139,11 @@ step
     .turnin 4185 >>Turn in The True Masters
     .accept 4186 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
+step
+    .goto Stormwind City,76.94,47.83
+    >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
+    .accept 4766 >>Accept Mayara Brightwing (level 57)
+    .target Count Remington Ridgewell
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
@@ -311,7 +313,7 @@ step
     .target Felnok Steelspring
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin 6501 >>Turn in The Dragon's Eye
     .accept 6502 >>Accept Drakefire Amulet
     .target Haleh
@@ -326,11 +328,11 @@ step
     .accept 5065 >>Accept The Lost Tablets of Mosh'aru
     .target Prospector Ironboot
 step
-    .goto Eastern Plaguelands,63.43,7.84
-    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
+    .goto Eastern Plaguelands,63.76,10.22
     >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    .complete 5065,1
+    >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     .complete 5065,2
+    .complete 5065,1
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
@@ -364,7 +366,7 @@ step
     .accept 98969,1 >>The Eyes of the Spire << Warrior/Shaman/Warlock
     .accept 98970,1 >>The Eyes of the Spire << Hunter/Mage/Druid
     .accept 98974,1 >>The Eyes of the Spire << Paladin/Rogue/Priest
-    *You get these inside: Bijou's Belongings, Message to Maxwell, Seal of Ascension, Urok Doomhowl, Pip Quickwit, At Your Service!, General Drakkisath's Command, The Matron Protectorate
+    *You get these inside: Bijou's Belongings, Message to Maxwell, Seal of Ascension, Urok Doomhowl, Pip Quickwit, At Your Service!, General Drakkisath's Command, The Matron Protectorate, End of the Dark Horde
     +Ready to enter Blackrock Spire
 step
     #completewith inside6
@@ -525,6 +527,14 @@ step
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Open |cRXP_PICK_Doomrigger's Coffer|r. Loot |cRXP_LOOT_Doomrigger's Clasp|r (Doomrigger's Clasp)
     .complete -4764,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r (elite, bring help) until you get |cRXP_LOOT_Head of Rend Blackhand|r, then use it to start the quest
+    .mob Warchief Rend Blackhand
+    .collect 227911,1,84377
+    .use 227911
+    .accept 84377 >>Accept End of the Dark Horde (level 60)
 step << Shaman/Warlock/Warrior
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -631,8 +641,8 @@ step
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 5089 >>Turn in General Drakkisath's Command
     .turnin 5002 >>Turn in Message to Maxwell
+    .turnin 5089 >>Turn in General Drakkisath's Command
     .accept 5081 >>Accept Maxwell's Mission (level 55)
     .accept 5102 >>Accept General Drakkisath's Demise (level 55)
     .target Marshal Maxwell
@@ -654,9 +664,9 @@ step
     .target Malyfous Darkhammer
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
-    .turnin 5160 >>Turn in The Matron Protectorate
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin 6502 >>Turn in Drakefire Amulet
+    .turnin 5160 >>Turn in The Matron Protectorate
     .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
     .turnin 5161 >>Turn in Wrath of the Blue Flight
     .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
@@ -683,38 +693,10 @@ step
     .accept 5166 >>Accept Breastplate of the Chromatic Flight (level 57)
     .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
 step
-    .goto Western Plaguelands,43.60,70.40
-    >>Open |cRXP_PICK_Blood of Heroes|r. Loot 10 |cRXP_LOOT_Blood of Heroes|r (Legplates of the Chromatic Defier, Breastplate of the Chromatic Flight, for each)
-    .complete 5167,3
-    .complete 5166,3
-step
-    .goto Western Plaguelands,69.70,73.20
-    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
-    .itemcount 13704,<1
-    +I have it, or somebody in my group can open it
-step
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
-    .accept 5167,1 >>Legplates of the Chromatic Defier
-    +Ready to enter Scholomance
-step
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Enter Scholomance with a group|r
-    >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
-    .complete -5167,4
-step
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
-    .accept 5166,1 >>Breastplate of the Chromatic Flight
-    +Ready to enter Stratholme
-step
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Enter Stratholme with a group|r
-    >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot 10 |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
-    .complete -5166,4
-    .mob Patchwork Horror
-    .mob Bile Spewer
-    .mob Venom Belcher
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin 84377 >>Turn in End of the Dark Horde
+    .target Master Mathias Shaw
 step
     .goto Stormwind City,76.94,47.83
     >>Talk to |cRXP_FRIENDLY_Count Remington Ridgewell|r
@@ -820,10 +802,43 @@ step
     .turnin 5102 >>Turn in General Drakkisath's Demise
     .target Marshal Maxwell
 step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5166,1 >>Breastplate of the Chromatic Flight
+    +Ready to enter Stratholme
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Enter Stratholme with a group|r
+    >>Kill |cRXP_ENEMY_Patchwork Horror|r, |cRXP_ENEMY_Bile Spewer|r or |cRXP_ENEMY_Venom Belcher|r. Loot 10 |cRXP_LOOT_Frayed Abomination Stitching|r (Breastplate of the Chromatic Flight)
+    .complete -5166,4
+    .mob Patchwork Horror
+    .mob Bile Spewer
+    .mob Venom Belcher
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
+    .itemcount 13704,<1
+    +I have it, or somebody in my group can open it
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5167,1 >>Legplates of the Chromatic Defier
+    +Ready to enter Scholomance
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Enter Scholomance with a group|r
+    >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
+    .complete -5167,4
+step
+    .goto Western Plaguelands,43.60,70.40
+    >>Open |cRXP_PICK_Blood of Heroes|r. Loot 10 |cRXP_LOOT_Blood of Heroes|r (Legplates of the Chromatic Defier, Breastplate of the Chromatic Flight, for each)
+    .complete 5167,3
+    .complete 5166,3
+step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
-    .turnin 5167 >>Turn in Legplates of the Chromatic Defier
     .turnin 5166 >>Turn in Breastplate of the Chromatic Flight
+    .turnin 5167 >>Turn in Legplates of the Chromatic Defier
     .target Jeziba
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75

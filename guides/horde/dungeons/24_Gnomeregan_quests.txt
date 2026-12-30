@@ -9,6 +9,9 @@
 step
     .goto Orgrimmar,75.99,25.41
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
+    *Bring Silver Bar for Nogg's Ring Redo
+    *Bring Moss Agate for Nogg's Ring Redo
+    *Bring 30 silver for Nogg's Ring Redo
     *Bring 3 silver for The Sparklematic 5200!
     +Start collecting the quests
 step
@@ -117,4 +120,18 @@ step
     >>Talk to |cRXP_FRIENDLY_Nogg|r
     .turnin 2841 >>Turn in Rig Wars
     .turnin 2949 >>Turn in Return of the Ring
+    .accept 2950 >>Accept Nogg's Ring Redo (level 28)
+    .target Nogg
+    *Nogg's Ring Redo: you also need 30 silver
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
+    >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
+    *The arrow points to your next stop
+    .complete 2950,2
+    .complete 2950,1
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .turnin 2950 >>Turn in Nogg's Ring Redo
     .target Nogg

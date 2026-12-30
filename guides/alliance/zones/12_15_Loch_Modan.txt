@@ -43,7 +43,7 @@ step
     .isOnQuest 237
 step
     .goto Loch Modan,23.47,74.51
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower, on the ground floor
     .accept 263 >>Accept In Defense of the King's Lands
     .target Mountaineer Wallbang
     .isQuestTurnedIn 237
@@ -74,13 +74,13 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,23.47,74.51
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower, on the ground floor
     .turnin -263,1 >>Turn in In Defense of the King's Lands
     .target Mountaineer Wallbang
     .isOnQuest 263
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
     .accept 217 >>Accept In Defense of the King's Lands
     .target Captain Rugelfuss
     *Only if you have done The Trogg Threat (267, in the 8-10 guide)
@@ -89,7 +89,7 @@ step
     .maxlevel 23
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
     .turnin -86585,1 >>Turn in Banner of the Fallen
     .target Captain Rugelfuss
 step
@@ -107,7 +107,7 @@ step
     .maxlevel 23
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
     .turnin -217,1 >>Turn in In Defense of the King's Lands
     .target Captain Rugelfuss
     .isOnQuest 217
@@ -118,13 +118,13 @@ step
     .target Mountaineer Kadrell
 step
     .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
     .turnin -302,1 >>Turn in Powder to Ironband if you have it
     .accept 436 >>Accept Ironband's Excavation (level 13)
     .target Jern Hornhelm
 step
     .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
     .accept 273 >>Accept Resupplying the Excavation
     .target Jern Hornhelm
     *Only if you have done Powder to Ironband (302, starts in Ironforge)
@@ -335,20 +335,20 @@ step
     .isOnQuest 309
 step
     .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
     .turnin 298 >>Turn in Excavation Progress Report
     .accept 301 >>Accept Report to Ironforge
     .target Jern Hornhelm
     *Report to Ironforge: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
 step
     .goto Loch Modan,24.76,18.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
     .accept 307 >>Accept Filthy Paws
     .target Mountaineer Stormpike
     .maxlevel 21
 step
     .goto Loch Modan,24.76,18.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
     .turnin 1339 >>Turn in Mountaineer Stormpike's Task
     .turnin -353,1 >>Turn in Stormpike's Delivery if you have it
     .accept 1338 >>Accept Stormpike's Order
@@ -362,6 +362,6 @@ step
     .maxlevel 21
 step
     .goto Loch Modan,24.76,18.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
     .turnin -307,1 >>Turn in Filthy Paws
     .target Mountaineer Stormpike

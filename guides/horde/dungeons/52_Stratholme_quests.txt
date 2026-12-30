@@ -28,6 +28,110 @@ step << Paladin
     .accept 97178 >>Accept Ott of Tarren Mill (level 60) << Paladin
     .target Danitha Morr
 step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .accept 5542 >>Accept Demon Dogs
+    .accept 5543 >>Accept Blood Tinged Skies
+    .accept 5544 >>Accept Carrion Grubbage
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,17.81,56.01
+    >>Kill 20 |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
+    .complete 5542,1
+    .mob Plaguehound Runt
+step
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .accept 6133 >>Accept The Ranger Lord's Behest (level 54)
+    .accept 6022 >>Accept To Kill With Purpose (level 54)
+    .target Nathanos Blightcaller
+    *To Kill With Purpose: you also need 7 Living Rot
+step
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where. You need |cRXP_LOOT_Mortar and Pestle|r for this, which the quest gives you (To Kill With Purpose)
+    *The arrow points to your next stop
+    .complete 6022,1
+    .use 15454
+step
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin 6022 >>Turn in To Kill With Purpose
+    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
+    .target Nathanos Blightcaller
+step
+    .goto Eastern Plaguelands,44.45,28.28
+    >>Kill 5 |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
+    .complete 5542,3
+    .mob Frenzied Plaguehound
+step
+    .goto Eastern Plaguelands,44.66,18.62
+    >>Kill 10 |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,2
+    .mob Monstrous Plaguebat
+step
+    .goto Eastern Plaguelands,45.27,12.70
+    >>Open |cRXP_PICK_Quel'Thalas Registry|r. Loot |cRXP_LOOT_Quel'Thalas Registry|r (The Ranger Lord's Behest)
+    >>Kill 8 |cRXP_ENEMY_Ranger|r (The Ranger Lord's Behest)
+    >>Kill 8 |cRXP_ENEMY_Woodsman|r (The Ranger Lord's Behest)
+    >>Kill 8 |cRXP_ENEMY_Pathstrider|r (The Ranger Lord's Behest)
+    .complete 6133,1
+    .complete 6133,2
+    .complete 6133,3
+    .complete 6133,4
+    .mob Ranger
+    .mob Woodsman
+    .mob Pathstrider
+step
+    .goto Eastern Plaguelands,50.97,45.73
+    >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot 15 |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
+    .complete 5544,1
+    .mob Carrion Grub
+step
+    .goto Eastern Plaguelands,48.06,49.08
+    >>Kill 5 |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
+    .complete 5542,2
+    .mob Plaguehound
+step
+    .goto Eastern Plaguelands,43.46,51.71
+    >>Kill 20 |cRXP_ENEMY_Noxious Plaguebat|r (Un-Life's Little Annoyances)
+    .complete 6042,1
+    .mob Noxious Plaguebat
+step
+    .goto Eastern Plaguelands,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin 6042 >>Turn in Un-Life's Little Annoyances
+    .turnin 6133 >>Turn in The Ranger Lord's Behest
+    .accept 6135 >>Accept Duskwing, Oh How I Hate Thee... (level 56)
+    .accept 6136 >>Accept The Corpulent One (level 56)
+    .target Nathanos Blightcaller
+step
+    .goto Eastern Plaguelands,26.08,59.03
+    >>To the north of Marris Stead: Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
+    >>Kill 30 |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
+    .complete 6135,1
+    .complete 5543,1
+    .mob Duskwing
+    .mob Plaguebat
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin 5543 >>Turn in Blood Tinged Skies
+    .turnin 5542 >>Turn in Demon Dogs
+    .turnin 5544 >>Turn in Carrion Grubbage
+    .accept 5742 >>Accept Redemption
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r again (Redemption)
+    .complete 5742,1
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin 5742 >>Turn in Redemption
+    .accept 5781 >>Accept Of Forgotten Memories
+    .target Tirion Fordring
+step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher (level 55)
@@ -103,51 +207,33 @@ step
     .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
+    .goto Arathi Highlands,29.30,64.90
+    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
+    .complete 5461,1
+step << Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin 97178 >>Turn in Ott of Tarren Mill << Paladin
+    .accept 97179 >>Accept Collection of Goods (level 60) << Paladin
+    .target Ott
+    *Collection of Goods: you also need 150 gold
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
+    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
+    .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
+    .target Magistrate Marduke
+step
+    .goto Eastern Plaguelands,23.85,74.22
+    >>At the Undercroft: Kill |cRXP_ENEMY_Mercutio Filthgorger|r. Loot |cRXP_LOOT_Taelan's Hammer|r (Of Forgotten Memories)
+    .complete 5781,1
+    .mob Mercutio Filthgorger
+step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .accept 5543 >>Accept Blood Tinged Skies
-    .accept 5542 >>Accept Demon Dogs
-    .accept 5544 >>Accept Carrion Grubbage
+    .turnin 5781 >>Turn in Of Forgotten Memories
+    .accept 5845 >>Accept Of Lost Honor
     .target Tirion Fordring
-step
-    .goto Eastern Plaguelands,17.81,56.01
-    >>Kill 20 |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
-    .complete 5542,1
-    .mob Plaguehound Runt
-step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6042 >>Accept Un-Life's Little Annoyances (level 54)
-    .accept 6022 >>Accept To Kill With Purpose (level 54)
-    .target Nathanos Blightcaller
-    *To Kill With Purpose: you also need 7 Living Rot
-step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Get |cRXP_LOOT_Coagulated Rot|r. Check the quest log for where. You need |cRXP_LOOT_Mortar and Pestle|r for this, which the quest gives you (To Kill With Purpose)
-    *The arrow points to your next stop
-    .complete 6022,1
-    .use 15454
-step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin 6022 >>Turn in To Kill With Purpose
-    .accept 6133 >>Accept The Ranger Lord's Behest (level 54)
-    .target Nathanos Blightcaller
-step
-    .goto Eastern Plaguelands,24.71,57.47
-    >>Kill 30 |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
-    .complete 5543,1
-    .mob Plaguebat
-step
-    .goto Eastern Plaguelands,43.46,51.71
-    >>Kill 20 |cRXP_ENEMY_Noxious Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,1
-    .mob Noxious Plaguebat
-step
-    .goto Eastern Plaguelands,48.06,49.08
-    >>Kill 5 |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
-    .complete 5542,2
-    .mob Plaguehound
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.53
     >>Talk to |cRXP_FRIENDLY_Orthas|r
@@ -169,96 +255,47 @@ step
     .accept 5281 >>Accept The Restless Souls (level 55)
     .target Caretaker Alen
 step
-    .goto Eastern Plaguelands,58.57,24.59
-    >>Kill |cRXP_ENEMY_Carrion Devourer|r. Loot 15 |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
-    .complete 5544,1
-    .mob Carrion Devourer
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
+    .accept 5251 >>Accept The Archivist (level 55)
+    .target Duke Nicholas Zverenhoff
 step
-    .goto Eastern Plaguelands,46.74,13.01
-    >>Kill 8 |cRXP_ENEMY_Pathstrider|r (The Ranger Lord's Behest)
-    >>Kill 8 |cRXP_ENEMY_Woodsman|r (The Ranger Lord's Behest)
-    >>Kill 8 |cRXP_ENEMY_Ranger|r (The Ranger Lord's Behest)
-    >>Open |cRXP_PICK_Quel'Thalas Registry|r. Loot |cRXP_LOOT_Quel'Thalas Registry|r (The Ranger Lord's Behest)
-    .complete 6133,1
-    .complete 6133,2
-    .complete 6133,3
-    .complete 6133,4
-    .mob Pathstrider
-    .mob Woodsman
-    .mob Ranger
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
+    .accept 5212 >>Accept The Flesh Does Not Lie (level 55)
+    .target Betina Bigglezink
 step
-    .goto Eastern Plaguelands,44.66,18.62
-    >>Kill 10 |cRXP_ENEMY_Monstrous Plaguebat|r (Un-Life's Little Annoyances)
-    .complete 6042,2
-    .mob Monstrous Plaguebat
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
+    .turnin 5462 >>Turn in The Dying, Ras Frostwhisper
+    .accept 5243 >>Accept Houses of the Holy (level 55)
+    .accept 5463 >>Accept Menethil's Gift (level 57)
+    .target Leonid Barthalomew the Revered
 step
-    .goto Eastern Plaguelands,44.45,28.28
-    >>Kill 5 |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
-    .complete 5542,3
-    .mob Frenzied Plaguehound
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
+    .accept 5214 >>Accept The Great Ezra Grimm (level 55)
+    .target Smokey LaRue
 step
-    .goto Eastern Plaguelands,5.16,35.57
-    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5544 >>Turn in Carrion Grubbage
-    .turnin 5542 >>Turn in Demon Dogs
-    .turnin 5543 >>Turn in Blood Tinged Skies
-    .accept 5742 >>Accept Redemption
-    .target Tirion Fordring
+    .goto Eastern Plaguelands,62.53,26.81
+    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
+    .complete 5845,1
 step
-    .goto Eastern Plaguelands,5.16,35.57
-    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r again (Redemption)
-    .complete 5742,1
-    .target Tirion Fordring
-step
-    .goto Eastern Plaguelands,5.16,35.57
-    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5742 >>Turn in Redemption
-    .accept 5781 >>Accept Of Forgotten Memories
-    .target Tirion Fordring
-step
-    .goto Eastern Plaguelands,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin 6042 >>Turn in Un-Life's Little Annoyances
-    .turnin 6133 >>Turn in The Ranger Lord's Behest
-    .accept 6135 >>Accept Duskwing, Oh How I Hate Thee... (level 56)
-    .accept 6136 >>Accept The Corpulent One (level 56)
-    .target Nathanos Blightcaller
-step
-    .goto Eastern Plaguelands,23.85,74.22
-    >>At the Undercroft: Kill |cRXP_ENEMY_Mercutio Filthgorger|r. Loot |cRXP_LOOT_Taelan's Hammer|r (Of Forgotten Memories)
-    .complete 5781,1
-    .mob Mercutio Filthgorger
-step
-    .goto Eastern Plaguelands,26.08,59.03
-    >>To the north of Marris Stead: Kill |cRXP_ENEMY_Duskwing|r (elite, bring help). Loot |cRXP_LOOT_Patch of Duskwing's Fur|r (Duskwing, Oh How I Hate Thee...)
-    .complete 6135,1
-    .mob Duskwing
-step
-    .goto Eastern Plaguelands,5.16,35.57
-    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5781 >>Turn in Of Forgotten Memories
-    .accept 5845 >>Accept Of Lost Honor
-    .target Tirion Fordring
-step
-    .goto Eastern Plaguelands,11.36,26.60
-    >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
-    .turnin 5281 >>Turn in The Restless Souls
-    .accept 5282 >>Accept The Restless Souls (level 55)
-    .target Egan
+    .goto Eastern Plaguelands,47.69,24.87
+    >>Kill |cRXP_ENEMY_Borelgore|r (elite, bring help) (The Corpulent One)
+    .complete 6136,1
+    .mob Borelgore
 step << Paladin
     .goto Eastern Plaguelands,27.47,23.15
     >>In Plaguewood: Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
     .complete 84319,1
     .mob Stitched Horror
 step
-    .goto Eastern Plaguelands,47.69,24.87
-    >>Kill |cRXP_ENEMY_Borelgore|r (elite, bring help) (The Corpulent One)
-    .complete 6136,1
-    .mob Borelgore
-step
-    .goto Eastern Plaguelands,62.53,26.81
-    >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
-    .complete 5845,1
+    .goto Eastern Plaguelands,11.36,26.60
+    >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
+    .turnin 5281 >>Turn in The Restless Souls
+    .accept 5282 >>Accept The Restless Souls (level 55)
+    .target Egan
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -266,37 +303,11 @@ step
     .accept 5846 >>Accept Of Love and Family
     .target Tirion Fordring
 step
-    .goto Arathi Highlands,29.30,64.90
-    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
-    .complete 5461,1
-step << Paladin
-    .goto Hillsbrad Foothills,60.43,26.18
-    >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 97178 >>Turn in Ott of Tarren Mill << Paladin
-    .accept 97179 >>Accept Collection of Goods (level 60) << Paladin
-    .target Ott
-    *Collection of Goods: you also need 150 gold
-step << Paladin
-    .goto Western Plaguelands,65.77,75.37
-    >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
-    >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
-    >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
-    *The arrow points to your next stop
-    .complete 97179,4
-    .complete 97179,3
-    .complete 97179,2
-step
     .goto Western Plaguelands,65.77,75.37
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
     .turnin 5846 >>Turn in Of Love and Family
     .accept 5848 >>Accept Of Love and Family
     .target Artist Renfray
-step
-    .goto Western Plaguelands,70.57,74.11
-    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
-    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
-    .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
-    .target Magistrate Marduke
 step
     .goto Eastern Plaguelands,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
@@ -310,28 +321,15 @@ step << Paladin
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
     .target Orthas
-step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
-    .accept 5214 >>Accept The Great Ezra Grimm (level 55)
-    .target Smokey LaRue
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin 5462 >>Turn in The Dying, Ras Frostwhisper
-    .accept 5243 >>Accept Houses of the Holy (level 55)
-    .accept 5463 >>Accept Menethil's Gift (level 57)
-    .target Leonid Barthalomew the Revered
-step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .accept 5212 >>Accept The Flesh Does Not Lie (level 55)
-    .target Betina Bigglezink
-step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .accept 5251 >>Accept The Archivist (level 55)
-    .target Duke Nicholas Zverenhoff
+step << Paladin
+    .goto Eastern Plaguelands,26.52,10.36
+    >>Bring 6 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
+    >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
+    *The arrow points to your next stop
+    .complete 97179,4
+    .complete 97179,3
+    .complete 97179,2
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>The Scarlet Bastion in Stratholme is locked. Somebody in the group needs |cRXP_LOOT_The Scarlet Key|r, from |cRXP_PICK_Doan's Strongbox|r in the Library of the Scarlet Monastery, or a high Lockpicking skill
@@ -354,7 +352,7 @@ step
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
     .accept 99004,1 >>The Weight of the World << Hunter/Mage/Druid
-    *You get these inside: The Medallion of Faith, Aurius' Reckoning
+    *You get these inside: The Medallion of Faith, Aurius' Reckoning, Menethil's Gift
     +Ready to enter Stratholme
 step
     #completewith inside1
@@ -513,6 +511,7 @@ step
     >>It is the glowing rune on the floor of Baron Rivendare's room
     >>Click |cRXP_PICK_Menethil's Gift|r
     .turnin 5463 >>Turn in Menethil's Gift
+    .accept 5464 >>Accept Menethil's Gift (level 57)
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
@@ -572,10 +571,16 @@ step << Paladin
     .turnin 84330 >>Turn in A Wee Bit O' Necromancy << Paladin
     .target Rotting Dwarf Corpse
 step
-    .goto Eastern Plaguelands,71.63,50.09
-    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .turnin 5251 >>Turn in The Archivist
-    .target Duke Nicholas Zverenhoff
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
+    .turnin 5214 >>Turn in The Great Ezra Grimm
+    .target Smokey LaRue
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
+    .turnin 5243 >>Turn in Houses of the Holy
+    .turnin 5464 >>Turn in Menethil's Gift
+    .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
@@ -583,15 +588,10 @@ step
     .accept 5213 >>Accept The Active Agent (level 55)
     .target Betina Bigglezink
 step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin 5243 >>Turn in Houses of the Holy
-    .target Leonid Barthalomew the Revered
-step
-    .goto Eastern Plaguelands,70.88,48.43
-    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
-    .turnin 5214 >>Turn in The Great Ezra Grimm
-    .target Smokey LaRue
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
+    .turnin 5251 >>Turn in The Archivist
+    .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -619,16 +619,16 @@ step
     >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
     .complete -5213,1
 step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
+    .turnin 5213 >>Turn in The Active Agent
+    .target Betina Bigglezink
+step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
     .turnin 5262 >>Turn in The Truth Comes Crashing Down
     .accept 5263 >>Accept Above and Beyond (level 55)
     .target Duke Nicholas Zverenhoff
-step
-    .goto Eastern Plaguelands,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5213 >>Turn in The Active Agent
-    .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r

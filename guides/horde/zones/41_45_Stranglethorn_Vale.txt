@@ -24,7 +24,7 @@ step
     .maxlevel 58
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 608 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     *Only if you have done The Bloodsail Buccaneers (604, in the 36-40 guide)
@@ -208,7 +208,7 @@ step
     .target Captain Hecklebury Smotts
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 2864 >>Accept Tran'rek
     .target Krazek
     *Tran'rek: keep it, you turn it in when you go to Tran'rek in Tanaris
@@ -229,7 +229,7 @@ step
     .isQuestTurnedIn 621
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .turnin -608,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     .isOnQuest 608

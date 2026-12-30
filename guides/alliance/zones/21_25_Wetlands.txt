@@ -66,13 +66,13 @@ step
     .maxlevel 34
 step
     .goto Wetlands,10.84,60.43
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, upstairs in the inn
     .turnin -942,1 >>Turn in The Absent Minded Prospector if you have it
     .target Archaeologist Flagongut
     .isOnQuest 942
 step
     .goto Wetlands,10.84,60.43
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, upstairs in the inn
     .accept 943 >>Accept The Absent Minded Prospector
     .target Archaeologist Flagongut
     *Only if you have done The Absent Minded Prospector (942, starts in Darnassus)
@@ -217,7 +217,7 @@ step
     .target First Mate Fitzsimmons
 step
     .goto Wetlands,10.84,60.43
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, upstairs in the inn
     .turnin -943,1 >>Turn in The Absent Minded Prospector
     .target Archaeologist Flagongut
     .isOnQuest 943
@@ -287,13 +287,13 @@ step
     .target Sida
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .turnin 98189 >>Turn in Return the Statuette
     .target Captain Stoutfist
     .isOnQuest 98189
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .accept 98190 >>Accept A Friend of the Family
     .target Captain Stoutfist
     *A Friend of the Family: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
@@ -326,19 +326,19 @@ step
     .isQuestTurnedIn 455
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .accept 98221 >>Accept From the Ashes
     .target Captain Stoutfist
     .maxlevel 35
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .turnin 473 >>Turn in Report to Captain Stoutfist
     .target Captain Stoutfist
     .isOnQuest 473
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .accept 464 >>Accept War Banners
     .target Captain Stoutfist
     .maxlevel 35
@@ -351,7 +351,7 @@ step
     .maxlevel 35
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .turnin -98221,1 >>Turn in From the Ashes
     .target Captain Stoutfist
 step
@@ -365,6 +365,6 @@ step
     .maxlevel 35
 step
     .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, in the keep
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
     .turnin -464,1 >>Turn in War Banners
     .target Captain Stoutfist

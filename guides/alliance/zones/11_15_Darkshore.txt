@@ -343,7 +343,7 @@ step
     .maxlevel 24
 step
     .goto Darkshore,39.05,43.55
-    >>Talk to |cRXP_FRIENDLY_Sentinel Elissa Starbreeze|r in Auberdine
+    >>Talk to |cRXP_FRIENDLY_Sentinel Elissa Starbreeze|r in Auberdine, upstairs
     .accept 965 >>Accept The Tower of Althalaxx
     .target Sentinel Elissa Starbreeze
 step

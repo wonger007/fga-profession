@@ -129,3 +129,9 @@ step
     *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
     *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
     .isQuestTurnedIn 3368
+step
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -95790,1 >>Turn in Digestible Research if you have it
+    .target Curator Thorius
+    .isOnQuest 95790

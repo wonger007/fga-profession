@@ -248,13 +248,13 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 189 >>Accept Bloodscalp Ears
     .target Kebok
     .maxlevel 43
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 213 >>Accept Hostile Takeover
     .target Kebok
     .maxlevel 45
@@ -412,20 +412,20 @@ step
     .isQuestTurnedIn 1182
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .turnin -189,1 >>Turn in Bloodscalp Ears
     .turnin -213,1 >>Turn in Hostile Takeover
     .target Kebok
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .turnin -1115,1 >>Turn in The Rumormonger if you have it
     .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
     .target Krazek
     .isOnQuest 1115,1116
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 1117 >>Accept Rumors for Kravel
     .target Krazek
     *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles

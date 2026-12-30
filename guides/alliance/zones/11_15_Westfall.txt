@@ -52,7 +52,7 @@ step
     .maxlevel 21
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 13 >>Accept The People's Militia
     .target Gryan Stoutmantle
     *Only if you have done The People's Militia (12, in the 9-10 guide)
@@ -219,7 +219,7 @@ step
     .target Ozwin Ironsprocket
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -13,1 >>Turn in The People's Militia
     .target Gryan Stoutmantle
     .isOnQuest 13
@@ -293,14 +293,14 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 14 >>Accept The People's Militia
     .target Gryan Stoutmantle
     .isQuestTurnedIn 13
     .maxlevel 23
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -132,1 >>Turn in The Defias Brotherhood if you have it
     .turnin -141,1 >>Turn in The Defias Brotherhood if you have it
     .turnin -143,1 >>Turn in Messenger to Westfall if you have it
@@ -310,7 +310,7 @@ step
     *The Defias Brotherhood: needed for quests in The Deadmines
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 142 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
     *The Defias Brotherhood: needed for quests in The Deadmines
@@ -319,7 +319,7 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 135 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
     *The Defias Brotherhood: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
@@ -328,7 +328,7 @@ step
     .isQuestTurnedIn 132
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 144 >>Accept Messenger to Westfall
     .target Gryan Stoutmantle
     *Messenger to Westfall: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
@@ -343,7 +343,7 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -142,1 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
     .isOnQuest 142
@@ -363,7 +363,7 @@ step
     .maxlevel 24
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -155,1 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
     .isOnQuest 155
@@ -434,7 +434,7 @@ step
     .maxlevel 23
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -14,1 >>Turn in The People's Militia
     .target Gryan Stoutmantle
     .isOnQuest 14

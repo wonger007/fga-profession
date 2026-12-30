@@ -51,7 +51,7 @@ step
     .target Patrick Garrett
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2258 >>Accept Badlands Reagent Run (level 36)
     .target Jarkal Mossmeld
 step
@@ -81,7 +81,7 @@ step
     .target Rigglefuzz
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin 2258 >>Turn in Badlands Reagent Run
     .accept 2202 >>Accept Uldaman Reagent Run (level 36)
     .target Jarkal Mossmeld
@@ -171,7 +171,7 @@ step
     .accept 2280 >>Accept The Platinum Discs (level 40)
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin 2202 >>Turn in Uldaman Reagent Run
     .turnin 2318 >>Turn in Translating the Journal
     .accept 2338 >>Accept Translating the Journal (level 37)
@@ -207,7 +207,7 @@ step
     .mob Archaedas
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin 2339 >>Turn in Find the Gems and Power Source
     .accept 2340 >>Accept Deliver the Gems (level 37)
     .target Jarkal Mossmeld
@@ -220,7 +220,13 @@ step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .turnin 2280 >>Turn in The Platinum Discs
+    .accept 2440 >>Accept The Platinum Discs (level 40)
     .target Sage Truthseeker
+step
+    .goto Thunder Bluff,46.62,33.17
+    >>Talk to |cRXP_FRIENDLY_Bena Winterhoof|r
+    .turnin 2440 >>Turn in The Platinum Discs
+    .target Bena Winterhoof
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
@@ -229,6 +235,6 @@ step
     .target Dran Droffers
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin 2341 >>Turn in Necklace Recovery, Take 3
     .target Jarkal Mossmeld

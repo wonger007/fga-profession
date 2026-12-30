@@ -357,13 +357,13 @@ step
     .maxlevel 52
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .turnin -669,1 >>Turn in Sunken Treasure if you have it
     .turnin 599 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 670 >>Accept Sunken Treasure
     .target Fleet Master Seahorn
     *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
@@ -371,7 +371,7 @@ step
     .isQuestTurnedIn 669
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 209 >>Accept Skullsplitter Tusks (level 37)
     .target Kebok
     *Only if you have done Bloodscalp Ears (189, in the 31-35 guide)
@@ -379,7 +379,7 @@ step
     .maxlevel 52
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 95789 >>Accept Shady Saltseers
     .accept 95791 >>Accept The Saltseer Captain
     .target Krazek
@@ -388,7 +388,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
     .accept 587 >>Accept Up to Snuff (level 37)
     .target Deeg
     .maxlevel 51
@@ -554,13 +554,13 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .turnin -209,1 >>Turn in Skullsplitter Tusks
     .target Kebok
     .isOnQuest 209
 step
     .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
     .turnin -587,1 >>Turn in Up to Snuff
     .target Deeg
 step
@@ -587,7 +587,7 @@ step
     .isOnQuest 1118
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 604 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     .maxlevel 53
@@ -676,7 +676,7 @@ step
     .maxlevel 53
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .turnin -604,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step

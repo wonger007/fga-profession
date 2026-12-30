@@ -40,6 +40,13 @@ step
     .accept 6521 >>Accept An Unholy Alliance
     .target Varimathras
 step
+    .goto 2652,72.73,31.17
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
+    .accept 93604 >>Accept Agamaggan's Blood (level 35)
+    .target Kog'thug the Brave
+    *Only if you have done Passing the Blame (93601, starts in Shen'dralas)
+    .isQuestTurnedIn 93601
+step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .accept 6626 >>Accept A Host of Evil
@@ -59,6 +66,12 @@ step
     .complete 6626,3
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
+step
+    .goto The Barrens,49.12,93.47
+    >>Kill |cRXP_ENEMY_Virulent Blood of Agamaggan|r (elite, bring help). Loot |cRXP_LOOT_Virulent Blood of Agamaggan|r (Agamaggan's Blood)
+    .complete 93604,1
+    .mob Virulent Blood of Agamaggan
+    .isOnQuest 93604
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
@@ -129,3 +142,9 @@ step
     >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin 6521 >>Turn in An Unholy Alliance
     .target Varimathras
+step
+    .goto 2652,72.73,31.17
+    >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
+    .turnin 93604 >>Turn in Agamaggan's Blood
+    .target Kog'thug the Brave
+    .isOnQuest 93604

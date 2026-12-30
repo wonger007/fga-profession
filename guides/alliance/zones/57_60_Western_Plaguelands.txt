@@ -254,13 +254,13 @@ step
     .complete 84402,1
 step
     .goto Western Plaguelands,42.02,14.79
-    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r upstairs in the keep of Hearthglen
     .turnin 5862 >>Turn in Scarlet Subterfuge
     .target Highlord Taelan Fordring
     .isOnQuest 5862
 step
     .goto Western Plaguelands,42.02,14.79
-    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r upstairs in the keep of Hearthglen
     .accept 5944 >>Accept In Dreams
     .target Highlord Taelan Fordring
     .isQuestTurnedIn 5862

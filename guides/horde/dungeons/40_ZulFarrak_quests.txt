@@ -16,7 +16,7 @@ step
     .accept 2933 >>Accept Venom Bottles
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
-    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor, upstairs
     .accept 80526 >>Accept Fool Me Twice (level 45) << Rogue
     .turnin 80526 >>Turn in Fool Me Twice << Rogue
     .accept 80411 >>Accept The Talisman of Kazdor (level 45) << Rogue
@@ -66,13 +66,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
-step << Mage
-    .goto Feralas,75.90,61.59
-    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
-    .complete 82084,2
-    .mob Zukk'ash Worker
-    .mob Zukk'ash Tunneler
-    .mob Zukk'ash Wasp
 step
     .goto Feralas,58.19,57.76
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
@@ -122,6 +115,19 @@ step
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
     .accept 2865 >>Accept Scarab Shells
     .target Tran'rek
+step << Mage
+    .goto The Hinterlands,53.60,49.20
+    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
+    .complete 82084,1
+    .mob Savage Owlbeast
+    .mob Primitive Owlbeast
+step << Mage
+    .goto Feralas,75.90,61.59
+    >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
+    .complete 82084,2
+    .mob Zukk'ash Worker
+    .mob Zukk'ash Tunneler
+    .mob Zukk'ash Wasp
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -252,15 +258,9 @@ step
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
     .turnin 96775 >>Turn in Zum'rah's Head
     .target Mazu'kon
-step << Mage
-    .goto The Hinterlands,53.60,49.20
-    >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
-    .complete 82084,1
-    .mob Savage Owlbeast
-    .mob Primitive Owlbeast
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
-    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor, upstairs
     .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
     .target Fahrad
 step << Mage

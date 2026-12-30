@@ -144,13 +144,13 @@ step
     .isQuestTurnedIn 5087
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin -5160,1 >>Turn in The Matron Protectorate if you have it
     .target Haleh
     .isOnQuest 5160
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
     *Wrath of the Blue Flight: needed for quests in Blackrock Spire
@@ -158,13 +158,13 @@ step
     .isQuestTurnedIn 5160
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin 5161 >>Turn in Wrath of the Blue Flight
     .target Haleh
     .isOnQuest 5161
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
     *Wrath of the Blue Flight: keep it, you turn it in when you go to Jeziba in Western Plaguelands

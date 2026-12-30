@@ -15,7 +15,7 @@ step << Undead
     .target Deathguard Podrig
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 428 >>Accept Lost Deathstalkers (level 10)
     .target High Executor Hadrec
 step
@@ -88,12 +88,12 @@ step
     .maxlevel 16
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -449 >>Turn in The Deathstalkers' Report
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 3221 >>Accept Speak with Renferrel (level 10)
     .target High Executor Hadrec
     .isQuestTurnedIn 449

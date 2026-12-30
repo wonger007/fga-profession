@@ -15,7 +15,7 @@ step
     .maxlevel 17
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
     .accept 267 >>Accept The Trogg Threat (level 10)
     .target Captain Rugelfuss
     .maxlevel 17
@@ -34,7 +34,7 @@ step
     .maxlevel 17
 step
     .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r at the southern guard tower
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
     .turnin -267,1 >>Turn in The Trogg Threat
     .target Captain Rugelfuss
 step
@@ -112,7 +112,7 @@ step
     .maxlevel 16
 step << Dwarf/Gnome
     .goto Loch Modan,37.02,47.81
-    >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r in Thelsamar
+    >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r in Thelsamar, downstairs in the house
     .turnin -6392,1 >>Turn in Return to Brock if you have it << Dwarf/Gnome
     .accept 6387 >>Accept Honor Students (level 10) << Dwarf/Gnome
     .target Brock Stoneseeker

@@ -17,6 +17,7 @@ step
     >>|cRXP_WARN_Before you enter The Shaper's Terrace: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 95924,1 >>Panic at the Digsite
     .accept 95925,1 >>Mapping the Way Forward
+    *You get these inside: Digestible Research
     +Ready to enter The Shaper's Terrace
 step
     #completewith inside1
@@ -36,12 +37,25 @@ step
     .mob Ravasaur Matriarch
     .mob Ironhide Ravasaur
 step
-    #label inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Venomridge|r (Panic at the Digsite)
     .complete -95924,1
     .mob Venomridge
+step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
+    >>Click |cRXP_PICK_Partially Digested Journal|r
+    .accept 95790 >>Accept Digestible Research
+step
+    #label inside1
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
+    >>Kill |cRXP_ENEMY_Ravasaur Hunter|r, |cRXP_ENEMY_Ravasaur Matriarch|r or |cRXP_ENEMY_Ironhide Ravasaur|r. Loot 15 |cRXP_LOOT_Partially Digested Journal Page|r (Digestible Research)
+    .complete -95790,1
+    .mob Ravasaur Hunter
+    .mob Ravasaur Matriarch
+    .mob Ironhide Ravasaur
 step
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
@@ -61,6 +75,7 @@ step
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin 95790 >>Turn in Digestible Research
     .turnin 95924 >>Turn in Panic at the Digsite
     .turnin 95925 >>Turn in Mapping the Way Forward
     .target Curator Thorius

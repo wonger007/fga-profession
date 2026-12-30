@@ -31,7 +31,7 @@ step
     .target Thork
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .accept 876 >>Accept Serena Bloodfeather
     .target Darsok Swiftdagger
     *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
@@ -157,7 +157,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -92706,1 >>Turn in WANTED: Bruuz
     .target Gazlowe
 step
@@ -199,13 +199,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin 6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
     .target Kadrak
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .accept 6543 >>Accept The Warsong Reports (level 17)
     .target Kadrak
     .maxlevel 25
@@ -245,7 +245,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin -6543,1 >>Turn in The Warsong Reports
     .target Kadrak
 step
@@ -275,7 +275,7 @@ step
     .isOnQuest 4021
 step
     .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
     .accept 1487 >>Accept Deviate Eradication
     .target Ebru
     *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
@@ -437,13 +437,13 @@ step
     .target Mankrik
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .turnin -876,1 >>Turn in Serena Bloodfeather
     .target Darsok Swiftdagger
     .isOnQuest 876
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .accept 1060 >>Accept Letter to Jin'Zil
     .target Darsok Swiftdagger
     *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains

@@ -56,10 +56,21 @@ step
     .accept 275 >>Accept Blisters on the Land
     .target Rethiel the Greenwarden
 step
-    .goto Wetlands,54.98,37.16
+    .goto Wetlands,37.41,33.39
     >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
     .complete 275,1
     .mob Fen Creeper
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
+    .turnin 484 >>Turn in Young Crocolisk Skins
+    .accept 98815 >>Accept Highland Hides
+    .target James Halloran
+step
+    .goto Wetlands,11.88,58.82
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
+    .accept 95647 >>Accept Lost in the Thicket Things
+    .target Caitlin Grassman
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
@@ -77,17 +88,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .turnin 95646 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
-step
-    .goto Wetlands,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
-    .turnin 484 >>Turn in Young Crocolisk Skins
-    .accept 98815 >>Accept Highland Hides
-    .target James Halloran
-step
-    .goto Wetlands,11.88,58.82
-    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
-    .accept 95647 >>Accept Lost in the Thicket Things
-    .target Caitlin Grassman
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Before you enter Excavation Site: Wetlands: you need all of these quests in your log. If one isn't ticked, go back and get it|r

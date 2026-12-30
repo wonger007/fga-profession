@@ -37,7 +37,7 @@ step
     .isOnQuest 1125
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold, upstairs
     .accept 8277 >>Accept Deadly Desert Venom
     .target Beetix Ficklespragg
 step
@@ -75,7 +75,7 @@ step
     .mob Dredge Striker
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold, upstairs
     .turnin 8277 >>Turn in Deadly Desert Venom
     .accept 8278 >>Accept Noggle's Last Hope
     .target Beetix Ficklespragg
@@ -126,12 +126,12 @@ step
     .target Windcaller Proudhorn
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold, upstairs
     .turnin 8278 >>Turn in Noggle's Last Hope
     .target Beetix Ficklespragg
 step
     .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold, upstairs
     .accept 8282 >>Accept Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step
@@ -146,7 +146,7 @@ step
     .complete 8282,1
 step
     .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold, upstairs
     .turnin 8282 >>Turn in Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step

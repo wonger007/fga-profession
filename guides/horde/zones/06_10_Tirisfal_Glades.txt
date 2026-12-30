@@ -67,7 +67,7 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
     .accept 375 >>Accept The Chill of Death (level 7)
     .target Gretchen Dedmar
     .maxlevel 13
@@ -317,7 +317,7 @@ step
     .isQuestTurnedIn 362
 step
     .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
     .turnin -375,1 >>Turn in The Chill of Death
     .target Gretchen Dedmar
 step

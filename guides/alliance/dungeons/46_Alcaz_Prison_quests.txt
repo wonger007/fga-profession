@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .accept 95194 >>Accept Our Man in Theramore (level 48)
     .target Master Mathias Shaw
 step

@@ -38,7 +38,7 @@ step
     *KILL ON SIGHT: Dark Iron Dwarves: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath, at the top of the tower
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
     *Commander Gor'shak: keep it, you turn it in when you go to Commander Gor'shak in Blackrock Depths
@@ -103,7 +103,7 @@ step
     .isQuestTurnedIn 4081
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
     *Grark Lorkrub: keep it, you turn it in when you go to Grark Lorkrub in Burning Steppes
@@ -111,14 +111,14 @@ step
     .isQuestTurnedIn 4082
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .turnin -4121,1 >>Turn in Precarious Predicament if you have it
     .turnin -4983,1 >>Turn in Bijou's Reconnaissance Report if you have it
     .target Lexlort
     .isOnQuest 4121,4983
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
     *Operation: Death to Angerforge: done inside Blackrock Depths. Pick it up now, finish it with a group

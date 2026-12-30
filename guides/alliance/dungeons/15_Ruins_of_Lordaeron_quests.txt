@@ -9,11 +9,23 @@
 step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Before you enter Ruins of Lordaeron: get your group together|r
-    *You get these inside: Remember That I Love You, Crest of Lordaeron, Bloodied Insignia
+    *You get these inside: Abominable Creatures, Remember That I Love You, Crest of Lordaeron, Bloodied Insignia
     +Ready to enter Ruins of Lordaeron
 step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Enter Ruins of Lordaeron with a group|r
+    >>Talk to |cRXP_FRIENDLY_Captain Truman|r
+    .accept 95250 >>Accept Abominable Creatures
+    .target Captain Truman
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Kill |cRXP_ENEMY_The Baron|r. Loot |cRXP_LOOT_Head of the Baron|r (Abominable Creatures)
+    .complete -95250,1
+    .mob The Baron
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
     >>Look out for |cRXP_LOOT_Blood-Stained Parchment|r in here and use it to start the quest. Where it drops isn't known yet
     .collect 251270,1,92415
     .use 251270
@@ -35,6 +47,12 @@ step
     .collect 268535,1,95195
     .use 268535
     .accept 95195 >>Accept Bloodied Insignia
+step
+    .goto Undercity,72.41,11.37
+    >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
+    >>Talk to |cRXP_FRIENDLY_Captain Truman|r
+    .turnin 95250 >>Turn in Abominable Creatures
+    .target Captain Truman
 step
     .goto Stormwind City,68.00,28.90
     >>You already carry |cRXP_LOOT_Bloodied Insignia|r (Bloodied Insignia)

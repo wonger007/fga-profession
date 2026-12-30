@@ -80,7 +80,7 @@ step
     .isQuestTurnedIn 96797
 step
     .goto Blasted Lands,67.57,19.29
-    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r in Nethergarde Keep, at the top of the tower
     .accept 2783 >>Accept Petty Squabbles
     .target Ambassador Ardalan
     *Petty Squabbles: keep it, you turn it in when you go to Fallen Hero of the Horde in Swamp of Sorrows
@@ -247,7 +247,7 @@ step
     .isQuestTurnedIn 2721
 step
     .goto Blasted Lands,67.57,19.29
-    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r in Nethergarde Keep
+    >>Talk to |cRXP_FRIENDLY_Ambassador Ardalan|r in Nethergarde Keep, at the top of the tower
     .accept 91882 >>Accept The Grand Alliance
     .target Ambassador Ardalan
     *The Grand Alliance: keep it, you turn it in when you go to Sefira Everbright in Mount Hyjal

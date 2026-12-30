@@ -71,7 +71,7 @@ step
     .maxlevel 18
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 12 >>Accept The People's Militia
     .target Gryan Stoutmantle
     .maxlevel 17
@@ -173,12 +173,12 @@ step << Human
     .target Quartermaster Lewis
 step
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -12,1 >>Turn in The People's Militia
     .target Gryan Stoutmantle
 step << Skyborne
     .goto Westfall,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .turnin -98021,1 >>Turn in Journey to Sentinel Hill if you have it << Skyborne
     .target Gryan Stoutmantle
     .isOnQuest 98021

@@ -67,13 +67,13 @@ step
     .isQuestTurnedIn 95787
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, upstairs in the inn
     .turnin -1052,1 >>Turn in Down the Scarlet Path if you have it
     .target Raleigh the Devout
     .isOnQuest 1052
 step
     .goto Hillsbrad Foothills,51.47,58.35
-    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Raleigh the Devout|r in Southshore, upstairs in the inn
     .accept 1053 >>Accept In the Name of the Light
     .target Raleigh the Devout
     *In the Name of the Light: done inside Scarlet Monastery. Pick it up now, finish it with a group

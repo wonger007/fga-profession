@@ -18,7 +18,7 @@ step
     +On my way
 step
     .goto Dustwallow Marsh,67.88,48.24
-    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r in Theramore, upstairs in the keep
     .turnin -1302,1 >>Turn in James Hyal if you have it
     .target Clerk Lendry
     .isOnQuest 1302
@@ -52,37 +52,37 @@ step
     .maxlevel 50
 step
     .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .turnin 1252 >>Turn in Lieutenant Paval Reethe
     .target Captain Garran Vimes
     .isOnQuest 1252
 step
     .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .accept 1259 >>Accept Lieutenant Paval Reethe
     .target Captain Garran Vimes
     .isQuestTurnedIn 1252
 step
     .goto Dustwallow Marsh,68.05,48.11
-    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r in Theramore, upstairs in the keep
     .turnin 1259 >>Turn in Lieutenant Paval Reethe
     .target Adjutant Tesoran
     .isOnQuest 1259
 step
     .goto Dustwallow Marsh,68.05,48.11
-    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Adjutant Tesoran|r in Theramore, upstairs in the keep
     .accept 1285 >>Accept Daelin's Men
     .target Adjutant Tesoran
     .isQuestTurnedIn 1259
 step
     .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .turnin 1285 >>Turn in Daelin's Men
     .target Captain Garran Vimes
     .isOnQuest 1285
 step
     .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .accept 1286 >>Accept The Deserters
     .target Captain Garran Vimes
     .isQuestTurnedIn 1285
@@ -107,7 +107,7 @@ step
     .isQuestTurnedIn 1286
 step
     .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .turnin 1287 >>Turn in The Deserters
     .target Captain Garran Vimes
     .isOnQuest 1287

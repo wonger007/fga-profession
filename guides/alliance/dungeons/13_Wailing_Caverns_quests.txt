@@ -34,12 +34,12 @@ step
     .target Mebok Mizzyrix
 step
     .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
     .accept 1487 >>Accept Deviate Eradication (level 15)
     .target Ebru
 step
     .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
 step
@@ -114,12 +114,12 @@ step
     .mob Deviate Dreadfang
 step
     .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .turnin 1486 >>Turn in Deviate Hides
     .target Nalpak
 step
     .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
     .turnin 1487 >>Turn in Deviate Eradication
     .target Ebru
 step
@@ -140,6 +140,6 @@ step
     .target Sputtervalve
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .turnin 6981 >>Turn in The Glowing Shard
     .target Falla Sagewind

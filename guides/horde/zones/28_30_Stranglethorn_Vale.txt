@@ -14,7 +14,7 @@ step
     +On my way
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 201 >>Accept Investigate the Camp
     .target Krazek
     .maxlevel 40
@@ -138,6 +138,6 @@ step
     .target Drizzlik
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .turnin -201,1 >>Turn in Investigate the Camp
     .target Krazek

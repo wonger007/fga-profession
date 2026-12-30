@@ -288,13 +288,13 @@ step
     .accept 6024 >>Accept Hameya's Plea
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 5941 >>Turn in Return to Chromie
     .target Chromie
     .isOnQuest 5941
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .accept 5721 >>Accept The Battle of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5941

@@ -117,13 +117,13 @@ step
     .isQuestTurnedIn 92750
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .turnin -135,1 >>Turn in The Defias Brotherhood if you have it
     .target Master Mathias Shaw
     .isOnQuest 135
 step
     .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r at the barracks
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
     .accept 141 >>Accept The Defias Brotherhood (level 14)
     .target Master Mathias Shaw
     *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall

@@ -386,18 +386,18 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7646 >>Turn in The Divination Scryer << Dwarf Paladin/Human Paladin
     .accept 7647 >>Accept Judgment and Redemption (level 60) << Human Paladin/Dwarf Paladin
     .target Lord Grayson Shadowbreaker
-step << Dwarf Paladin/Human Paladin
-    .goto Ironforge,47.10,13.79
-    >>Open |cRXP_LOOT_Lord Grayson's Satchel|r, which the quest gives you: |cRXP_LOOT_Blessed Arcanite Barding|r is in it (Judgment and Redemption)
-    *The arrow points to your next stop
-    .complete 7647,2
-    .use 18804
 step << Shaman
     .goto Ironforge,47.10,13.79
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
     .turnin 97168 >>Turn in Material Assistance << Shaman
     .accept 97169 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Eldrun Stormbreaker
+step << Dwarf Paladin/Human Paladin
+    .goto Western Plaguelands,69.70,73.20
+    >>Open |cRXP_LOOT_Lord Grayson's Satchel|r, which the quest gives you: |cRXP_LOOT_Blessed Arcanite Barding|r is in it (Judgment and Redemption)
+    *The arrow points to your next stop
+    .complete 7647,2
+    .use 18804
 step
     .goto Western Plaguelands,69.70,73.20
     >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280

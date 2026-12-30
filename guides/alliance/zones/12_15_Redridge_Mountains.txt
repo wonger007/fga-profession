@@ -162,13 +162,13 @@ step
     .maxlevel 24
 step
     .goto Redridge Mountains,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, upstairs in the inn
     .turnin -65,1 >>Turn in The Defias Brotherhood if you have it
     .target Wiley the Black
     .isOnQuest 65
 step
     .goto Redridge Mountains,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, upstairs in the inn
     .accept 132 >>Accept The Defias Brotherhood
     .target Wiley the Black
     *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall

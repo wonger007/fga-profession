@@ -15,6 +15,66 @@ step
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .accept 971 >>Accept Knowledge in the Deeps
     .target Gerrig Bonegrip
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .accept 1650 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    *Only if you have done The Tome of Valor (1649)
+    .isQuestTurnedIn 1649
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .turnin 1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isOnQuest 1650
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .accept 1651 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isQuestTurnedIn 1650
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.15,88.44
+    >>Protect Daphne Stilwell (The Tome of Valor)
+    .complete 1651,1
+    .isOnQuest 1651
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .turnin 1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isOnQuest 1651
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,41.69,89.24
+    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
+    .accept 1652 >>Accept The Tome of Valor (level 20) << Dwarf Paladin/Human Paladin
+    .target Daphne Stilwell
+    .isQuestTurnedIn 1651
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    .isOnQuest 1652
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,50.48,47.49
+    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
+    .accept 1653 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
+    .target Duthorian Rall
+    .isQuestTurnedIn 1652
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1653
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .accept 1654 >>Accept The Test of Righteousness (level 20) << Dwarf Paladin/Human Paladin
+    .target Jordan Stilwell
+    .isQuestTurnedIn 1653
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
@@ -22,14 +82,19 @@ step << Warlock
     .target Doan Karhan
 step
     .goto Darnassus,55.24,23.99
-    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
     .accept 1199 >>Accept Twilight Falls (level 20)
     .target Argent Guard Manados
 step
     .goto Darnassus,55.36,25.03
-    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r
+    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r upstairs
     .accept 1198 >>Accept In Search of Thaelrid
     .target Dawnwatcher Shaedlass
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .accept 1442 >>Accept Seeking the Kor Gem (level 20) << Human Paladin/Dwarf Paladin
+    .target Thundris Windweaver
 step
     .goto Darkshore,38.33,43.04
     >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r in Auberdine
@@ -42,6 +107,23 @@ step
     .complete 1275,1
     .mob Fallenroot Satyr
     .mob Blackfathom Tide Priestess
+step << Dwarf Paladin/Human Paladin
+    .goto Ashenvale,13.55,12.06
+    >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
+    *Seeking the Kor Gem: outside the instance, before you go in. There is more of it inside
+    .complete 1442,1
+    .mob Blackfathom Tide Priestess
+step << Dwarf Paladin/Human Paladin
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin 1442 >>Turn in Seeking the Kor Gem << Human Paladin/Dwarf Paladin
+    .target Thundris Windweaver
+step << Dwarf Paladin/Human Paladin
+    .goto Ashenvale,14.50,14.20
+    >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
+    *The arrow points to your next stop
+    .complete 1654,4
+    .isOnQuest 1654
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -108,37 +190,95 @@ step
     .target Gershala Nightwhisper
 step
     .goto Darnassus,56.16,24.39
-    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Selgorm|r
+    >>Talk to |cRXP_FRIENDLY_Dawnwatcher Selgorm|r upstairs
     .turnin 1200 >>Turn in Blackfathom Villainy
     .target Dawnwatcher Selgorm
 step
     .goto Darnassus,55.24,23.99
-    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
     .turnin 1199 >>Turn in Twilight Falls
     .target Argent Guard Manados
-step
-    .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
-    .turnin 971 >>Turn in Knowledge in the Deeps
-    .target Gerrig Bonegrip
-step << Warlock
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Before you enter The Deadmines: get your group together|r
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
+    +Ready to enter The Deadmines
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Enter The Deadmines with a group|r
+    >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (The Test of Righteousness)
+    .complete -1654,1
+    .mob Goblin Woodcarver
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin/Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     +Ready to enter Shadowfang Keep
-step << Warlock
+step << Dwarf Paladin/Human Paladin
     #completewith inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_On the way in Shadowfang Keep|r
     >>After |cRXP_ENEMY_Rethilgore|r, free the prisoner in the cell beside him: he opens the door to the courtyard
     +Done
-step << Warlock
+step << Dwarf Paladin/Human Paladin
     #label inside2
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
+    >>Open |cRXP_PICK_Jordan's Hammer|r. Loot |cRXP_LOOT_Jordan's Smithing Hammer|r (The Test of Righteousness)
+    .complete -1654,3
+    .isOnQuest 1654
+step << Warlock
+    .goto Silverpine Forest,44.80,67.80
+    >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,2
     .mob Shadowfang Darksoul
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,35.95,44.91
+    >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
+    .accept 1655 >>Accept Bailor's Ore Shipment (level 20) << Human Paladin/Dwarf Paladin
+    .target Bailor Stonehand
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,71.60,21.61
+    >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
+    .complete 1655,1
+step << Dwarf Paladin/Human Paladin
+    .goto Loch Modan,35.95,44.91
+    >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
+    .turnin 1655 >>Turn in Bailor's Ore Shipment << Human Paladin/Dwarf Paladin
+    .target Bailor Stonehand
+step << Dwarf Paladin/Human Paladin
+    .goto Ironforge,50.83,5.62
+    >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
+    *The arrow points to your next stop
+    .complete 1654,2
+    .isOnQuest 1654
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
+    .turnin 971 >>Turn in Knowledge in the Deeps
+    .target Gerrig Bonegrip
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .accept 1806 >>Accept The Test of Righteousness (level 20) << Human Paladin/Dwarf Paladin
+    .target Jordan Stilwell
+    .isQuestTurnedIn 1654
+step << Dwarf Paladin/Human Paladin
+    .goto Dun Morogh,52.49,36.92
+    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
+    .turnin 1806 >>Turn in The Test of Righteousness << Human Paladin/Dwarf Paladin
+    .target Jordan Stilwell
+    .isOnQuest 1806
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r

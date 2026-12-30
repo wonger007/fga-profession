@@ -12,7 +12,7 @@ step
     +Start collecting the quests
 step
     .goto Stormwind City,48.71,87.62
-    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
     .accept 92489 >>Accept Power Overwhelming
     .target High Sorcerer Andromath
 step
@@ -110,6 +110,6 @@ step
     .target Shylamiir
 step
     .goto Stormwind City,48.71,87.62
-    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
     .turnin 92489 >>Turn in Power Overwhelming
     .target High Sorcerer Andromath

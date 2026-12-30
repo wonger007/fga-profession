@@ -299,7 +299,7 @@ step
     .target Innkeeper Grosk
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -96821,1 >>Turn in Legging It
     .target Gar'Thok
 step
@@ -308,7 +308,7 @@ step
     .xp 4
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 784 >>Accept Vanquish the Betrayers
     .target Gar'Thok
     .maxlevel 12
@@ -472,20 +472,20 @@ step
     .maxlevel 12
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -830 >>Turn in The Admiral's Orders
     .turnin -784,1 >>Turn in Vanquish the Betrayers
     .target Gar'Thok
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 825 >>Accept From The Wreckage....
     .target Gar'Thok
     .isQuestTurnedIn 784
     .maxlevel 13
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 831 >>Accept The Admiral's Orders
     .target Gar'Thok
     .isQuestTurnedIn 830
@@ -507,7 +507,7 @@ step
     .target Orgnil Soulscar
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -825,1 >>Turn in From The Wreckage....
     .target Gar'Thok
 step
@@ -2338,7 +2338,7 @@ step
     .maxlevel 16
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .accept 837 >>Accept Encroachment
     .target Gar'Thok
     .maxlevel 15
@@ -2525,7 +2525,7 @@ step
     .target Cook Torka
 step
     .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -837,1 >>Turn in Encroachment
     .target Gar'Thok
 step
@@ -3205,7 +3205,7 @@ step
     .maxlevel 16
 step
     .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
     .accept 375 >>Accept The Chill of Death (level 7)
     .target Gretchen Dedmar
     .maxlevel 13
@@ -3455,7 +3455,7 @@ step
     .isQuestTurnedIn 362
 step
     .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
     .turnin -375,1 >>Turn in The Chill of Death
     .target Gretchen Dedmar
 step
@@ -4996,7 +4996,7 @@ step
     .goto Silverpine Forest,43.42,40.86
     >>Start in: |cRXP_PICK_Silverpine Forest|r
     >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 428 >>Accept Lost Deathstalkers (level 10)
     .target High Executor Hadrec
 step
@@ -5069,12 +5069,12 @@ step
     .maxlevel 16
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -449 >>Turn in The Deathstalkers' Report
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 3221 >>Accept Speak with Renferrel (level 10)
     .target High Executor Hadrec
     .isQuestTurnedIn 449
@@ -5609,7 +5609,7 @@ step
     .goto Silverpine Forest,43.42,40.86
     >>Next stop: |cRXP_PICK_Silverpine Forest|r
     >>Nearest flight point: |cRXP_PICK_The Sepulcher, Silverpine Forest|r
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 437 >>Accept The Dead Fields
     .target High Executor Hadrec
     .maxlevel 20
@@ -5739,18 +5739,18 @@ step
     .maxlevel 21
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin 448 >>Turn in Report to Hadrec
     .target High Executor Hadrec
     .isOnQuest 448
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -437,1 >>Turn in The Dead Fields
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 438 >>Accept The Decrepit Ferry
     .target High Executor Hadrec
     .isQuestTurnedIn 437
@@ -5828,12 +5828,12 @@ step
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -439 >>Turn in Rot Hide Clues
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 440 >>Accept The Engraved Ring
     .target High Executor Hadrec
     *The Engraved Ring: keep it, you turn it in when you go to Magistrate Sevren in Tirisfal Glades
@@ -5858,7 +5858,7 @@ step
     .maxlevel 24
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 443 >>Accept Rot Hide Ichor
     .target High Executor Hadrec
     .isQuestTurnedIn 439
@@ -5991,7 +5991,7 @@ step
     .maxlevel 21
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .accept 867 >>Accept Harpy Raiders (level 12)
     .target Darsok Swiftdagger
     .maxlevel 21
@@ -6028,7 +6028,7 @@ step
     .maxlevel 22
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .accept 887 >>Accept Southsea Freebooters
     .target Gazlowe
     .maxlevel 20
@@ -6085,13 +6085,13 @@ step
     .maxlevel 21
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -895,1 >>Turn in WANTED: Baron Longshore
     .turnin -887,1 >>Turn in Southsea Freebooters
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .accept 890 >>Accept The Missing Shipment
     .target Gazlowe
     .isQuestTurnedIn 887
@@ -6266,12 +6266,12 @@ step
     .isOnQuest 1358
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .turnin -867,1 >>Turn in Harpy Raiders
     .target Darsok Swiftdagger
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .accept 875 >>Accept Harpy Lieutenants (level 12)
     .target Darsok Swiftdagger
     .isQuestTurnedIn 867
@@ -6342,12 +6342,12 @@ step
     .target Wrenix the Wretched
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -892 >>Turn in The Missing Shipment
     .target Gazlowe
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .accept 888 >>Accept Stolen Booty
     .target Gazlowe
     .isQuestTurnedIn 892
@@ -6382,7 +6382,7 @@ step
     .target Brewmaster Drohn
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -888,1 >>Turn in Stolen Booty
     .target Gazlowe
 step
@@ -6454,7 +6454,7 @@ step
     .target Thork
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .turnin -875,1 >>Turn in Harpy Lieutenants
     .target Darsok Swiftdagger
 step
@@ -6694,7 +6694,7 @@ step
     .maxlevel 24
 step
     .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
     *Deviate Hides: a quest of Wailing Caverns, done there or close by
@@ -6717,7 +6717,7 @@ step
     .maxlevel 24
 step
     .goto The Barrens,45.99,35.66
-    >>Talk to |cRXP_FRIENDLY_Nalpak|r
+    >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .turnin -1486,1 >>Turn in Deviate Hides
     .target Nalpak
 step
@@ -7832,7 +7832,7 @@ step
     .target Thork
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .accept 876 >>Accept Serena Bloodfeather
     .target Darsok Swiftdagger
     *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
@@ -7958,7 +7958,7 @@ step
     .maxlevel 26
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -92706,1 >>Turn in WANTED: Bruuz
     .target Gazlowe
 step
@@ -8000,13 +8000,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin 6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
     .target Kadrak
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .accept 6543 >>Accept The Warsong Reports (level 17)
     .target Kadrak
     .maxlevel 25
@@ -8054,7 +8054,7 @@ step
     .goto The Barrens,48.12,5.42
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin -6543,1 >>Turn in The Warsong Reports
     .target Kadrak
 step
@@ -8088,7 +8088,7 @@ step
     .goto The Barrens,46.01,35.74
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Ebru|r
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
     .accept 1487 >>Accept Deviate Eradication
     .target Ebru
     *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
@@ -8264,13 +8264,13 @@ step
     .goto The Barrens,51.62,30.90
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .turnin -876,1 >>Turn in Serena Bloodfeather
     .target Darsok Swiftdagger
     .isOnQuest 876
 step
     .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
     .accept 1060 >>Accept Letter to Jin'Zil
     .target Darsok Swiftdagger
     *Letter to Jin'Zil: keep it, you turn it in when you go to Witch Doctor Jin'Zil in Stonetalon Mountains
@@ -8849,7 +8849,7 @@ step
     .xp 20
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 442 >>Accept Assault on Fenris Isle
     .target High Executor Hadrec
     *Only if you have done Report to Hadrec (448, in the 11-15 guide)
@@ -8857,7 +8857,7 @@ step
     .maxlevel 31
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 1098 >>Accept Deathstalkers in Shadowfang
     .target High Executor Hadrec
     *Deathstalkers in Shadowfang: keep it, you turn it in when you go to Deathstalker Vincent in Shadowfang Keep
@@ -8878,7 +8878,7 @@ step
     .maxlevel 34
 step
     .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin -442,1 >>Turn in Assault on Fenris Isle
     .target High Executor Hadrec
     .isOnQuest 442
@@ -9882,13 +9882,13 @@ step
     .target Tatternack Steelforge
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .turnin -6981,1 >>Turn in The Glowing Shard if you have it
     .target Falla Sagewind
     .isOnQuest 6981
 step
     .goto The Barrens,48.18,32.78
-    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r
+    >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
     .accept 3369 >>Accept In Nightmares
     .target Falla Sagewind
     *In Nightmares: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
@@ -9950,7 +9950,7 @@ step
 step
     #label travel1
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin -3513 >>Turn in The Runed Scroll
     .target Kadrak
 ]])
@@ -11156,7 +11156,7 @@ step
     .isOnQuest 1153
 step
     .goto The Barrens,48.12,5.42
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .accept 3514 >>Accept Horde Presence
     .target Kadrak
     *Only if you have done The Runed Scroll (3513, in the 21-25 guide)
@@ -11176,7 +11176,7 @@ step
     .goto The Barrens,48.12,5.42
     >>Next stop: |cRXP_PICK_The Barrens|r
     >>Nearest flight point: |cRXP_PICK_The Crossroads, The Barrens|r
-    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the northern watch tower
+    >>Talk to |cRXP_FRIENDLY_Kadrak|r at the top of the northern watch tower
     .turnin -3514,1 >>Turn in Horde Presence
     .target Kadrak
     .isOnQuest 3514
@@ -11212,7 +11212,7 @@ step
     .isQuestTurnedIn 1148
 step
     .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
     .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
     .target Gazlowe
     .isOnQuest 1178
@@ -12115,7 +12115,7 @@ step
     +On my way
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 201 >>Accept Investigate the Camp
     .target Krazek
     .maxlevel 40
@@ -12240,7 +12240,7 @@ step
 step
     #label travel1
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .turnin -201,1 >>Turn in Investigate the Camp
     .target Krazek
 ]])
@@ -13537,13 +13537,13 @@ step
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 189 >>Accept Bloodscalp Ears
     .target Kebok
     .maxlevel 43
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 213 >>Accept Hostile Takeover
     .target Kebok
     .maxlevel 45
@@ -13701,20 +13701,20 @@ step
     .isQuestTurnedIn 1182
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .turnin -189,1 >>Turn in Bloodscalp Ears
     .turnin -213,1 >>Turn in Hostile Takeover
     .target Kebok
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .turnin -1115,1 >>Turn in The Rumormonger if you have it
     .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
     .target Krazek
     .isOnQuest 1115,1116
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 1117 >>Accept Rumors for Kravel
     .target Krazek
     *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
@@ -14348,7 +14348,7 @@ step
     .turnin -1393,1 >>Turn in Galen's Escape
 step
     .goto Swamp of Sorrows,47.74,55.20
-    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Helgrum the Swift|r in Stonard, upstairs
     .turnin -1420,1 >>Turn in Report to Helgrum if you have it
     .accept 1418 >>Accept Neeka Bloodscar
     .target Helgrum the Swift
@@ -17268,13 +17268,13 @@ step
     .target "Sea Wolf" MacKinley
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .turnin -669,1 >>Turn in Sunken Treasure if you have it
     .turnin 599 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 670 >>Accept Sunken Treasure
     .target Fleet Master Seahorn
     *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
@@ -17304,7 +17304,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 209 >>Accept Skullsplitter Tusks (level 37)
     .target Kebok
     *Only if you have done Bloodscalp Ears (189, in the 31-35 guide)
@@ -17325,7 +17325,7 @@ step
     .isOnQuest 79236
 step
     .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
     .accept 587 >>Accept Up to Snuff (level 37)
     .target Deeg
     .maxlevel 51
@@ -17465,13 +17465,13 @@ step
     .isQuestTurnedIn 95326
 step
     .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .turnin -209,1 >>Turn in Skullsplitter Tusks
     .target Kebok
     .isOnQuest 209
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 95789 >>Accept Shady Saltseers
     .accept 95791 >>Accept The Saltseer Captain
     .target Krazek
@@ -17480,7 +17480,7 @@ step
     .maxlevel 50
 step
     .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
     .turnin -587,1 >>Turn in Up to Snuff
     .target Deeg
 step
@@ -17501,7 +17501,7 @@ step
     .isOnQuest 1118
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 604 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     .maxlevel 53
@@ -17590,7 +17590,7 @@ step
     .maxlevel 53
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .turnin -604,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
@@ -17645,7 +17645,7 @@ step
     .maxlevel 50
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .accept 1424 >>Accept Pool of Tears (level 38)
     .target Fel'zerul
     *Pool of Tears: needed for quests in The Temple of Atal'Hakkar
@@ -17697,7 +17697,7 @@ step
     .target Tok'Kar
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin -1424,1 >>Turn in Pool of Tears
     .target Fel'zerul
 step
@@ -17904,20 +17904,20 @@ step
     .maxlevel 52
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2258 >>Accept Badlands Reagent Run
     .target Jarkal Mossmeld
     *Badlands Reagent Run: needed for quests in Uldaman
     .maxlevel 48
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin -2318,1 >>Turn in Translating the Journal if you have it
     .target Jarkal Mossmeld
     .isOnQuest 2318
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2338 >>Accept Translating the Journal (level 37)
     .target Jarkal Mossmeld
     *Translating the Journal: needed for quests in Uldaman
@@ -17925,7 +17925,7 @@ step
     .isQuestTurnedIn 2318
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin 2338 >>Turn in Translating the Journal
     .target Jarkal Mossmeld
     .isOnQuest 2338
@@ -18135,12 +18135,12 @@ step
     .goto Badlands,2.42,46.06
     >>Next stop: |cRXP_PICK_Badlands|r
     >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin -2258,1 >>Turn in Badlands Reagent Run
     .target Jarkal Mossmeld
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2202 >>Accept Uldaman Reagent Run
     .target Jarkal Mossmeld
     *Uldaman Reagent Run: a quest of Uldaman, done there or close by
@@ -18309,7 +18309,7 @@ step
     .maxlevel 50
 step
     .goto Badlands,2.42,46.06
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin -2202,1 >>Turn in Uldaman Reagent Run
     .target Jarkal Mossmeld
 step
@@ -18322,7 +18322,7 @@ step
     .goto Badlands,2.42,46.06
     >>Next stop: |cRXP_PICK_Badlands|r
     >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2339 >>Accept Find the Gems and Power Source
     .target Jarkal Mossmeld
     *Find the Gems and Power Source: done inside Uldaman. Pick it up now, finish it with a group
@@ -18332,7 +18332,7 @@ step
     .goto Badlands,2.42,46.06
     >>Next stop: |cRXP_PICK_Badlands|r
     >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .turnin -2341,1 >>Turn in Necklace Recovery, Take 3 if you have it
     .target Jarkal Mossmeld
     .isOnQuest 2341
@@ -18340,7 +18340,7 @@ step
     .goto Badlands,2.42,46.06
     >>Next stop: |cRXP_PICK_Badlands|r
     >>Nearest flight point: |cRXP_PICK_Kargath, Badlands|r
-    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, in the inn
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2340 >>Accept Deliver the Gems
     .target Jarkal Mossmeld
     *Deliver the Gems: keep it, you turn it in when you go to Dran Droffers in Orgrimmar
@@ -20634,7 +20634,7 @@ step
     .maxlevel 58
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 608 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     *Only if you have done The Bloodsail Buccaneers (604, in the 36-40 guide)
@@ -20818,7 +20818,7 @@ step
     .target Captain Hecklebury Smotts
 step
     .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, in the inn
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 2864 >>Accept Tran'rek
     .target Krazek
     *Tran'rek: keep it, you turn it in when you go to Tran'rek in Tanaris
@@ -20839,7 +20839,7 @@ step
     .isQuestTurnedIn 621
 step
     .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, in or next to the inn
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .turnin -608,1 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
     .isOnQuest 608
@@ -21940,7 +21940,7 @@ step
     .maxlevel 56
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .accept 1429 >>Accept The Atal'ai Exile
     .target Fel'zerul
     *The Atal'ai Exile: keep it, you turn it in when you go to Atal'ai Exile in The Hinterlands
@@ -21974,20 +21974,20 @@ step
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,47.79,54.94
-    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard, upstairs
     .turnin -87451,1 >>Turn in Memories of Rockard if you have it
     .turnin 2621 >>Turn in The Disgraced One
     .accept 2622 >>Accept The Missing Orders
     .target Dispatch Commander Ruag
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
     .target Fel'zerul
     .isOnQuest 1444
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
     *The Temple of Atal'Hakkar: a quest of The Temple of Atal'Hakkar, done there or close by
@@ -22001,7 +22001,7 @@ step
     .isOnQuest 1445
 step
     .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin 1445 >>Turn in The Temple of Atal'Hakkar
     .target Fel'zerul
     .isOnQuest 1445
@@ -24379,7 +24379,7 @@ step
     *KILL ON SIGHT: Dark Iron Dwarves: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
     .goto Badlands,5.96,47.73
-    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath, at the top of the tower
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
     *Commander Gor'shak: keep it, you turn it in when you go to Commander Gor'shak in Blackrock Depths
@@ -24444,7 +24444,7 @@ step
     .isQuestTurnedIn 4081
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
     *Grark Lorkrub: keep it, you turn it in when you go to Grark Lorkrub in Burning Steppes
@@ -24452,14 +24452,14 @@ step
     .isQuestTurnedIn 4082
 step
     .goto Badlands,5.88,47.63
-    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .turnin -4121,1 >>Turn in Precarious Predicament if you have it
     .turnin -4983,1 >>Turn in Bijou's Reconnaissance Report if you have it
     .target Lexlort
     .isOnQuest 4121,4983
 step
     .goto Badlands,5.81,47.52
-    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
     *Operation: Death to Angerforge: done inside Blackrock Depths. Pick it up now, finish it with a group
@@ -25246,13 +25246,13 @@ step
     .goto Western Plaguelands,38.40,54.05
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm, upstairs in the house
     .turnin -5050,1 >>Turn in Good Luck Charm if you have it
     .accept 5021 >>Accept Better Late Than Never
     .target Janice Felstone
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm, upstairs in the house
     .accept 5051 >>Accept Two Halves Become One
     .target Janice Felstone
     *Only if you have done Good Luck Charm (5050, starts in Undercity)
@@ -25265,7 +25265,7 @@ step
     .isOnQuest 5051
 step
     .goto Western Plaguelands,38.40,54.05
-    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm
+    >>Talk to |cRXP_FRIENDLY_Janice Felstone|r at Felstone Farm, upstairs in the house
     .turnin 5051 >>Turn in Two Halves Become One
     .target Janice Felstone
     .isOnQuest 5051
@@ -25422,7 +25422,7 @@ step
     .goto Western Plaguelands,39.46,66.76
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin -5941,1 >>Turn in Return to Chromie if you have it
     .accept 4971 >>Accept A Matter of Time
     .target Chromie
@@ -25515,19 +25515,19 @@ step
     .isOnQuest 5098
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 4971 >>Turn in A Matter of Time
     .accept 4972 >>Accept Counting Out Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 5153 >>Turn in A Strange Historian
     .target Chromie
     .isOnQuest 5153
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .accept 5154 >>Accept The Annals of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5153
@@ -25542,18 +25542,18 @@ step
     .complete 4972,1
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 4972 >>Turn in Counting Out Time
     .target Chromie
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 5154 >>Turn in The Annals of Darrowshire
     .target Chromie
     .isOnQuest 5154
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .accept 5210 >>Accept Brother Carlin
     .target Chromie
     *Brother Carlin: keep it, you turn it in when you go to Carlin Redpath in Eastern Plaguelands
@@ -29050,7 +29050,7 @@ step
     .isOnQuest 1125
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold, upstairs
     .accept 8277 >>Accept Deadly Desert Venom
     .target Beetix Ficklespragg
 step
@@ -29088,7 +29088,7 @@ step
     .mob Dredge Striker
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold, upstairs
     .turnin 8277 >>Turn in Deadly Desert Venom
     .accept 8278 >>Accept Noggle's Last Hope
     .target Beetix Ficklespragg
@@ -29139,12 +29139,12 @@ step
     .target Windcaller Proudhorn
 step
     .goto Silithus,51.61,38.63
-    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Beetix Ficklespragg|r at Cenarion Hold, upstairs
     .turnin 8278 >>Turn in Noggle's Last Hope
     .target Beetix Ficklespragg
 step
     .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold, upstairs
     .accept 8282 >>Accept Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step
@@ -29159,7 +29159,7 @@ step
     .complete 8282,1
 step
     .goto Silithus,51.63,38.50
-    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Noggle Ficklespragg|r at Cenarion Hold, upstairs
     .turnin 8282 >>Turn in Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step
@@ -29302,13 +29302,13 @@ step
     +On my way
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven, upstairs
     .turnin -92612,1 >>Turn in Aid from Moonglade if you have it
     .target Dendrite Starblaze
     .isOnQuest 92612
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven, upstairs
     .accept 96209 >>Accept The Ancient, Orokai
     .target Dendrite Starblaze
     *Only if you have done Aid from Moonglade (92612, starts in Mount Hyjal)
@@ -29393,14 +29393,14 @@ step
     *Shards of the Felvine: done inside Dire Maul. Pick it up now, finish it with a group
 step
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven, upstairs
     .turnin 95006 >>Turn in Stolen Power
     .target Dendrite Starblaze
     .isOnQuest 95006
 step
     #label travel1
     .goto Moonglade,56.21,30.64
-    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven
+    >>Talk to |cRXP_FRIENDLY_Dendrite Starblaze|r in Nighthaven, upstairs
     .accept 93773 >>Accept The Pact
     .target Dendrite Starblaze
     *The Pact: keep it, you turn it in when you go to Ketharas in Mount Hyjal
@@ -30293,7 +30293,7 @@ step
     .isOnQuest 8287
 step
     .goto Silithus,50.75,33.65
-    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r at Cenarion Hold
+    >>Talk to |cRXP_FRIENDLY_Vish Kozus|r at Cenarion Hold, at the very top
     .turnin 8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
     .target Vish Kozus
 step
@@ -30560,13 +30560,13 @@ step
     .isQuestTurnedIn 5087
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin -5160,1 >>Turn in The Matron Protectorate if you have it
     .target Haleh
     .isOnQuest 5160
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
     *Wrath of the Blue Flight: needed for quests in Blackrock Spire
@@ -30574,13 +30574,13 @@ step
     .isQuestTurnedIn 5160
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin 5161 >>Turn in Wrath of the Blue Flight
     .target Haleh
     .isOnQuest 5161
 step
     .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
     *Wrath of the Blue Flight: keep it, you turn it in when you go to Jeziba in Western Plaguelands
@@ -31177,13 +31177,13 @@ step
     .goto Western Plaguelands,39.46,66.76
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .turnin 5941 >>Turn in Return to Chromie
     .target Chromie
     .isOnQuest 5941
 step
     .goto Western Plaguelands,39.46,66.76
-    >>Talk to |cRXP_FRIENDLY_Chromie|r in the Andorhal Inn
+    >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
     .accept 5721 >>Accept The Battle of Darrowshire
     .target Chromie
     .isQuestTurnedIn 5941
@@ -31536,13 +31536,13 @@ step
     .goto Western Plaguelands,42.02,14.79
     >>Next stop: |cRXP_PICK_Western Plaguelands|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r upstairs in the keep of Hearthglen
     .turnin 5862 >>Turn in Scarlet Subterfuge
     .target Highlord Taelan Fordring
     .isOnQuest 5862
 step
     .goto Western Plaguelands,42.02,14.79
-    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r
+    >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r upstairs in the keep of Hearthglen
     .accept 5944 >>Accept In Dreams
     .target Highlord Taelan Fordring
     .isQuestTurnedIn 5862
