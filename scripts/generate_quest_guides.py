@@ -25,7 +25,7 @@ from typing import NamedTuple, Sequence
 sys.dont_write_bytecode = True
 
 import questiedb  # noqa: E402
-from dungeon_items import ERRANDS, FROM, HOW, KEYS, MEET, OPENS, USED
+from dungeon_items import DO, ERRANDS, FROM, HOW, KEYS, MEET, OPENS, USED, WAY_OUT
 from kill_order import IN_THEIR_TURN, RANK, rank  # noqa: E402
 import quest_givers  # noqa: E402
 import quest_places  # noqa: E402
@@ -625,6 +625,12 @@ class World:
                         places.append((home, None, None))
                     elif area in ZONES:
                         places.append((area, float(point.get(1)), float(point.get(2))))
+            home = self.area(x.get("zoneOrSort") or 0)
+            twin = next((row for row in rows if row["kind"] == "creature" and all(HIDDEN.search(n) for n in row["names"])
+                         and row["points"] and {p[1] for p in row["points"]} == {home} <= DUNGEONS.keys()), None)
+            if twin:  # the same objective twice: inside as a helper nobody sees, and with its name at a spot that may be anywhere
+                rows.remove(twin)
+                places = [tuple(place) for _, *place in twin["points"]]
             add("event", [(trigger.get(1) or "Go to the marked place", places)], "event")
 
         if not rows and q >= FIRST_NEW_QUEST and UNLISTED.search(self.text(q)):
@@ -2385,8 +2391,8 @@ class Writer:
                 lines.append(f".turnin -{n.quest},1 >>Turn in {name} if you have it{tag}")
             else:
                 lines.append(f".accept {n.quest} >>Accept {name}{self.from_level(n.quest)}{tag}")
-            if n.kind != "A" and n.quest in OPENS:
-                lines.insert(next(k for k, line in enumerate(lines) if line.startswith((".turnin", ".accept"))), f"*{OPENS[n.quest]}")
+            if n.kind != "A" and (more := OPENS.get(n.quest) or WAY_OUT.get(n.quest)):
+                lines.insert(next(k for k, line in enumerate(lines) if line.startswith((".turnin", ".accept"))), f"*{more}")
         if kind == "npc":
             lines += [f".target {n}" for n in shown]
         accepted = [n.quest for n in group if n.kind == "A"]
@@ -2490,7 +2496,7 @@ class Writer:
                 if goal["kind"] in ("creature", "kill"):
                     targets += names
             elif verb == "event":
-                text = clean(goal["names"][0]) if goal["names"] else "Go to the marked place"
+                text = DO.get(q) or (clean(goal["names"][0]) if goal["names"] else "Go to the marked place")
             elif verb == "note":
                 text = goal["text"]
             elif verb == "earn":

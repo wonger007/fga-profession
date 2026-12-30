@@ -578,6 +578,30 @@ class Dungeons(unittest.TestCase):
         out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Dig", 7, kill=[9])})
         self.assertEqual(out.count("Enter The Deadmines"), 1, out)
 
+    def test_an_objective_listed_twice_is_done_once_and_inside(self):
+        NPCS[9] = npc("[DNT] Kill Credit: Place Bomb", DEADMINES, (-1, -1))
+        trigger = {1: "Bomb placed", 2: {WESTFALL: table(table(52, 49))}}
+        out = dungeon({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Bomb", 1, kill=[9], zoneOrSort=DEADMINES, triggerEnd=trigger)})
+        self.assertEqual(out.count("Bomb placed"), 1, out)
+        self.assertLess(out.index("Enter The Deadmines"), out.index("Bomb placed"), out)
+        self.assertIn(".complete -11,1", out)
+        self.assertNotIn("Westfall,52", out)
+        self.assertNotIn("11,2", out)
+
+    def test_the_marked_spot_of_another_objective_stays(self):
+        trigger = {1: "Path found", 2: {WESTFALL: table(table(52, 49))}}
+        out = dungeon({10: quest("Boss Hunt", 1, kill=[5], zoneOrSort=DEADMINES, triggerEnd=trigger)})
+        self.assertIn("Path found", out)
+        self.assertIn("Westfall,52.00,49.00", out)
+
+    def test_the_explosives_are_planted_in_the_deadmines(self):
+        text = (gen.GUIDES_DIR / "alliance/dungeons/10_The_Deadmines_quests.txt").read_text(encoding="utf-8")
+        steps = [step for step in re.split(r"(?m)^(?=step\b)", text) if ".complete -92753" in step or "(Destruction in Deadmines)" in step]
+        self.assertEqual(len(steps), 1, steps)
+        for part in ("The Deadmines|r", "by the forge", "Gilnid", ".use 254553", ".complete -92753,1"):
+            self.assertIn(part, steps[0])
+        self.assertIn("the exit at the back", next(s for s in text.split("\nstep") if ".turnin 92753" in s))
+
     def test_plenty_outside_the_instance_is_done_on_the_way_in(self):
         miner = npc("Miner", WESTFALL, *((42.5 + i / 100, 71.5) for i in range(12)))
         miner["spawns"][DEADMINES] = table(table(-1, -1))

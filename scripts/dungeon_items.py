@@ -183,6 +183,16 @@ OPENS = {
     5511: "The Skeleton Key opens the gate of Scholomance",
 }
 
+# How to get from the dungeon to who takes the quest (the quest's text; public guides for the hearthstone).
+WAY_OUT = {
+    92753: "She waits outside, by the exit at the back of The Deadmines, past Edwin VanCleef. Walk out there: don't use your hearthstone first",
+}
+
+# What to do where the data only names an objective (the quest's text; public guides for the boss beside it).
+DO = {
+    92753: f"Plant the {loot('Extra-Destructive Explosives')} by the forge in the Goblin Foundry, the room of {enemy('Gilnid')}. The quest gives you the explosives",
+}
+
 
 @dataclass(frozen=True)
 class Errand:

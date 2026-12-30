@@ -33,7 +33,7 @@ ORDER = {
         "Heralath Fallowbrook", "Willix the Importer/Help Willix the Importer escape from Razorfen Kraul",
     ),
     "The Deadmines": (
-        "Rhahk'Zor", "Goblin Woodcarver", "Sneed's Shredder/Sneed", "Gilnid", "Mr. Smite", "Captain Greenskin", "Edwin VanCleef",
+        "Rhahk'Zor", "Goblin Woodcarver", "Sneed's Shredder/Sneed", "Gilnid/Explosives placed", "Mr. Smite", "Captain Greenskin", "Edwin VanCleef",
     ),
     "Excavation Site: Wetlands": ("Saltspine", "Shadetooth", "Relic Guardian", "Highland Horror"),
     "City of Dalaran": (

@@ -156,11 +156,6 @@ step
     .complete 142,1
     .mob Defias Messenger
 step
-    .goto Westfall,51.98,49.15
-    >>Explosives placed (Destruction in Deadmines)
-    +Destruction in Deadmines: part 2 done
-    .use 254553
-step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower
     .turnin 142 >>Turn in The Defias Brotherhood
@@ -263,14 +258,6 @@ step
     .mob Skeletal Miner
     .mob Undead Dynamiter
     .mob Undead Excavator
-step
-    #completewith inside1
-    .goto Westfall,42.50,71.70
-    >>|cRXP_WARN_Along the way in The Deadmines|r
-    >>Do what the quest log asks here (Destruction in Deadmines)
-    .complete -92753,1
-    .complete -92753,2
-    .use 254553
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Enter The Deadmines with a group|r
@@ -292,6 +279,12 @@ step
     .itemcount 5397,<1
     .collect 5397,1
 step
+    .goto Westfall,42.50,71.70
+    >>|cRXP_WARN_Still inside The Deadmines|r
+    >>Plant the |cRXP_LOOT_Extra-Destructive Explosives|r by the forge in the Goblin Foundry, the room of |cRXP_ENEMY_Gilnid|r. The quest gives you the explosives (Destruction in Deadmines)
+    .complete -92753,1
+    .use 254553
+step
     #label inside1
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Still inside The Deadmines|r
@@ -299,15 +292,9 @@ step
     .complete -166,1
     .mob Edwin VanCleef
 step
-    .goto Westfall,42.50,71.70
-    >>|cRXP_WARN_Before you leave The Deadmines: get what is still missing|r
-    >>Do what the quest log asks here (Destruction in Deadmines)
-    .complete -92753,1
-    .complete -92753,2
-    .use 254553
-step
     .goto Westfall,38.68,83.70
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    *She waits outside, by the exit at the back of The Deadmines, past Edwin VanCleef. Walk out there: don't use your hearthstone first
     .turnin 92753 >>Turn in Destruction in Deadmines
     .target Alba Fairmoon
 step
