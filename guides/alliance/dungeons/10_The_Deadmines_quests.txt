@@ -206,7 +206,7 @@ step
     .target Gryan Stoutmantle
 step
     .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the tower
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the top of the tower
     .accept 214 >>Accept Red Silk Bandanas (level 14)
     .target Scout Riell
 step << Dwarf Paladin/Human Paladin
@@ -315,7 +315,7 @@ step
     .target Gryan Stoutmantle
 step
     .goto Westfall,56.67,47.35
-    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the tower
+    >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the top of the tower
     .turnin 214 >>Turn in Red Silk Bandanas
     .target Scout Riell
 step

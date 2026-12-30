@@ -155,20 +155,20 @@ step
     .isOnQuest 93948
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 93949 >>Accept Bugged
     .target Valennia Stormfist
     .isQuestTurnedIn 93948
     .maxlevel 13
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin 92701 >>Turn in To Valanaar
     .target Valennia Stormfist
     .isOnQuest 92701
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 92699 >>Accept The Supreme Magister
     .target Valennia Stormfist
     .isQuestTurnedIn 92701
@@ -400,7 +400,7 @@ step
     .maxlevel 16
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -93949,1 >>Turn in Bugged
     .target Valennia Stormfist
     .isOnQuest 93949
@@ -462,13 +462,13 @@ step
     .maxlevel 18
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -92860 >>Turn in In Service of Zephras
     .target Valennia Stormfist
     .isOnQuest 92860
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 93320 >>Accept Tower Defense
     .target Valennia Stormfist
     .isQuestTurnedIn 92860
@@ -532,13 +532,13 @@ step
     .isQuestTurnedIn 92645
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -92880 >>Turn in Return to Valanaar
     .target Valennia Stormfist
     .isOnQuest 92880
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 92881 >>Accept The High Elder's Request
     .target Valennia Stormfist
     .isQuestTurnedIn 92880
@@ -764,13 +764,13 @@ step
     .isOnQuest 92640
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -92640 >>Turn in Desperate Times
     .target Valennia Stormfist
     .isOnQuest 92640
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 93065 >>Accept Prepare for Battle
     .target Valennia Stormfist
     .isQuestTurnedIn 92640

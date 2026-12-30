@@ -24,7 +24,7 @@ step
     .target Pix Xizzix
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
     .accept 97178 >>Accept Ott of Tarren Mill (level 60) << Paladin
     .target Danitha Morr
 step

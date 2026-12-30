@@ -14,12 +14,12 @@ step
     .target Ailee Farheart
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin 92460 >>Turn in Coming of Age
     .target Rorian the Dayseeker
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
     .maxlevel 5
@@ -49,7 +49,7 @@ step
     .maxlevel 6
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin -92461,1 >>Turn in Harmony in Balance
     .target Rorian the Dayseeker
 step
@@ -76,12 +76,12 @@ step << Skyborne
     .maxlevel 8
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92464 >>Accept Elemental Unrest
     .target Rorian the Dayseeker
 step
     .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
     .accept 93552 >>Accept Harvesting Windstones
     .target Dalia the Collector
     .isQuestTurnedIn 92461
@@ -196,7 +196,7 @@ step
     .target Elatrell Featherlight
 step
     .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
     .turnin -93552,1 >>Turn in Harvesting Windstones
     .target Dalia the Collector
 step << Skyborne
@@ -206,7 +206,7 @@ step << Skyborne
     .target Ventaari Brightwish
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin -92469 >>Turn in Return to Rorian
     .turnin -92474,1 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
@@ -216,7 +216,7 @@ step
     .xp 4
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92471 >>Accept Aetheen of the Gales
     .target Rorian the Dayseeker
 step
@@ -488,12 +488,12 @@ step
     .isOnQuest 93926
 step
     .goto 2521,42.34,61.98
-    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r at the western watchtower
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r on the ground beside the road, not at the watchtower
     .turnin -93926 >>Turn in The Western Watch
     .target Peacekeeper Vaaniel
 step
     .goto 2521,42.34,61.98
-    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r at the western watchtower
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r on the ground beside the road, not at the watchtower
     .accept 93927 >>Accept A Last Request (level 5)
     .target Peacekeeper Vaaniel
     .isQuestTurnedIn 93926

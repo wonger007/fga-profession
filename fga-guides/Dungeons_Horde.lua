@@ -1359,7 +1359,7 @@ step << Undead Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
     .accept 91858 >>Accept Diplomatic Incident << Undead Paladin
     .target Danitha Morr
 step << Undead Paladin
@@ -8091,7 +8091,7 @@ step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Next stop: |cRXP_PICK_Tirisfal Glades|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep
+    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
     .accept 97178 >>Accept Ott of Tarren Mill (level 60) << Paladin
     .target Danitha Morr
 step

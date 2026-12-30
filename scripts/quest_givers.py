@@ -274,14 +274,20 @@ TOWNS = {
 
 # Name -> (the town or zone this is about, where in it).
 INSIDE = {
-    # Up or down, from public guides and quest texts
+    # Up or down, from public guides, quest texts and seen in the game (Scout Riell)
     "Baron Revilgaz": ("Booty Bay", "on the top floor of the tavern"),
+    "Brother Neals": ("Northshire Abbey", "at the very top, in the bell tower"),
     "Captain Stoutfist": ("Menethil Harbor", "in the keep"),
     "Captured Mountaineer": ("Brill", "in the cellar of the tavern"),
     "Captured Scarlet Zealot": ("Brill", "in the cellar of the tavern"),
+    "Dalia the Collector": ("Thendal Grove", "at the west foot of the stone tower"),
+    "Danitha Morr": ("Bandarion Keep", "upstairs in the council room"),
     "Furl Scornbrow": ("Durotar", "at the top of the watchtower on the hill northwest of Razor Hill"),
+    "Rorian the Dayseeker": ("Thendal Grove", "up the ramp, on the platform of the great tree"),
+    "Scout Riell": ("Sentinel Hill", "at the top of the tower"),
     "Tenaron Stormgrip": ("Teldrassil", "at the top of Aldrassil"),
     "Theocritus": ("the Tower of Azora", "on the top floor"),
+    "Valennia Stormfist": ("Valanaar", "in the top room of the tower"),
     # In or at a building, from quest texts (Alba and Gryan: public guides)
     "Abercrombie": ("Duskwood", "in his shack north of the Raven Hill Cemetery"),
     "Alba Fairmoon": ("Sentinel Hill", "in the inn"),
@@ -332,10 +338,9 @@ INSIDE = {
     "Mountaineer Wallbang": ("Loch Modan", "at the southern guard tower"),
     "Norric Lochthane": ("Loch Modan", "at his house on the northwest coast of the Loch"),
     "Orphan Matron Nightingale": ("Stormwind City", "in the Cathedral District"),
-    "Peacekeeper Vaaniel": ("Zephras Isle", "at the western watchtower"),
+    "Peacekeeper Vaaniel": ("Zephras Isle", "on the ground beside the road, not at the watchtower"),
     "Priestess A'moora": ("Darnassus", "in the Temple of the Moon"),
     "Roy Lewells": ("Stormwind City", "in the Park"),
-    "Scout Riell": ("Sentinel Hill", "at the tower"),
     "Sentinel Dalia Sunblade": ("Darnassus", "in the Temple of the Moon"),
     "Sister Rowland": ("Farholde Keep", "in the chapel"),
     "Sprite Jumpsprocket": ("Stormwind City", "in the Dwarven District"),

@@ -1634,12 +1634,12 @@ step
     .target Ailee Farheart
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin 92460 >>Turn in Coming of Age
     .target Rorian the Dayseeker
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
     .maxlevel 5
@@ -1669,7 +1669,7 @@ step
     .maxlevel 6
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin -92461,1 >>Turn in Harmony in Balance
     .target Rorian the Dayseeker
 step
@@ -1696,12 +1696,12 @@ step << Skyborne
     .maxlevel 8
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92464 >>Accept Elemental Unrest
     .target Rorian the Dayseeker
 step
     .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
     .accept 93552 >>Accept Harvesting Windstones
     .target Dalia the Collector
     .isQuestTurnedIn 92461
@@ -1816,7 +1816,7 @@ step
     .target Elatrell Featherlight
 step
     .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
     .turnin -93552,1 >>Turn in Harvesting Windstones
     .target Dalia the Collector
 step << Skyborne
@@ -1826,7 +1826,7 @@ step << Skyborne
     .target Ventaari Brightwish
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin -92469 >>Turn in Return to Rorian
     .turnin -92474,1 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
@@ -1836,7 +1836,7 @@ step
     .xp 4
 step
     .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92471 >>Accept Aetheen of the Gales
     .target Rorian the Dayseeker
 step
@@ -2108,12 +2108,12 @@ step
     .isOnQuest 93926
 step
     .goto 2521,42.34,61.98
-    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r at the western watchtower
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r on the ground beside the road, not at the watchtower
     .turnin -93926 >>Turn in The Western Watch
     .target Peacekeeper Vaaniel
 step
     .goto 2521,42.34,61.98
-    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r at the western watchtower
+    >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r on the ground beside the road, not at the watchtower
     .accept 93927 >>Accept A Last Request (level 5)
     .target Peacekeeper Vaaniel
     .isQuestTurnedIn 93926
@@ -3876,20 +3876,20 @@ step
     .isOnQuest 93948
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 93949 >>Accept Bugged
     .target Valennia Stormfist
     .isQuestTurnedIn 93948
     .maxlevel 13
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin 92579 >>Turn in To Valanaar
     .target Valennia Stormfist
     .isOnQuest 92579
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 92700 >>Accept The Grand Skyseer
     .target Valennia Stormfist
     .isQuestTurnedIn 92579
@@ -4197,19 +4197,19 @@ step
     .isQuestTurnedIn 93746
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -93949,1 >>Turn in Bugged
     .target Valennia Stormfist
     .isOnQuest 93949
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -92871 >>Turn in In Service of Zephras
     .target Valennia Stormfist
     .isOnQuest 92871
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 93320 >>Accept Tower Defense
     .target Valennia Stormfist
     .isQuestTurnedIn 92871
@@ -4282,13 +4282,13 @@ step
     .isQuestTurnedIn 92645
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -92880 >>Turn in Return to Valanaar
     .target Valennia Stormfist
     .isOnQuest 92880
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 92881 >>Accept The High Elder's Request
     .target Valennia Stormfist
     .isQuestTurnedIn 92880
@@ -4407,7 +4407,7 @@ step
     .isOnQuest 92640
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .turnin -92640 >>Turn in Desperate Times
     .target Valennia Stormfist
     .isOnQuest 92640
@@ -4417,7 +4417,7 @@ step
     .xp 9
 step
     .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
     .accept 93065 >>Accept Prepare for Battle
     .target Valennia Stormfist
     .isQuestTurnedIn 92640

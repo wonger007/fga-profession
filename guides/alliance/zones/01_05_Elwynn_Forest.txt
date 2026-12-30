@@ -280,7 +280,7 @@ step
     .isQuestTurnedIn 3904
 step
     .goto Elwynn Forest,49.47,41.59
-    >>Talk to |cRXP_FRIENDLY_Brother Neals|r at Northshire Abbey
+    >>Talk to |cRXP_FRIENDLY_Brother Neals|r at Northshire Abbey, at the very top, in the bell tower
     .turnin -3905 >>Turn in Grape Manifest
     .target Brother Neals
 step

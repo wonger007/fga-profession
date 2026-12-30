@@ -1117,6 +1117,10 @@ class Givers(unittest.TestCase):
             ("Captured Mountaineer", "in Brill, in the cellar of the tavern"),
             ("Marshal Dughan", "in Goldshire"),
             ("Captain Garran Vimes", "in Theramore"),
+            ("Scout Riell", "in Sentinel Hill, at the top of the tower"),
+            ("Brother Neals", "at Northshire Abbey, at the very top, in the bell tower"),
+            ("Valennia Stormfist", "in Valanaar, in the top room of the tower"),
+            ("Peacekeeper Vaaniel", "on the ground beside the road, not at the watchtower"),
         ):
             self.assertIn(f">>Talk to |cRXP_FRIENDLY_{who}|r {where}\n", guides)
 
