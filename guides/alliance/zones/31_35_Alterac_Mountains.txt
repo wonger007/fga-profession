@@ -5,7 +5,7 @@
 << Alliance
 #name 31-35 Alterac Mountains (A)
 #displayname 31-35 Alterac Mountains
-#next 37-40 Alterac Mountains (A)
+#next 37-45 Alterac Mountains (A)
 
 step
     .goto Alterac Mountains,61.33,43.96

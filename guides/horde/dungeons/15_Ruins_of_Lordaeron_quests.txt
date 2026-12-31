@@ -50,7 +50,7 @@ step
     .accept 99156 >>Accept Rear Guard Patrol
     .target Deathguard Linnea
 step
-    .goto Tirisfal Glades,82.64,44.61
+    .goto Tirisfal Glades,82.67,44.69
     >>Kill |cRXP_ENEMY_Riptear|r (elite, bring help). Loot |cRXP_LOOT_Riptear's Heart|r (Rear Guard Patrol)
     .complete 99156,1
     .mob Riptear

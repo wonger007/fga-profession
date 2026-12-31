@@ -40,7 +40,7 @@ step
     .isOnQuest 92461,92462
     .maxlevel 5
 step
-    .goto 2521,45.32,26.88
+    .goto 2521,45.71,27.02
     >>In Thendal Grove: Kill 8 |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
     .complete -92462,1
     .mob Pesky Cirrusfly
@@ -190,7 +190,7 @@ step
     .turnin 92464 >>Turn in Elemental Unrest
     .target Yala Windwatcher
 step
-    .goto 2521,47.26,19.94
+    .goto 2521,47.21,19.99
     >>In Thendal Grove: Kill 7 |cRXP_ENEMY_Al'Aketh Convert|r (Agitators)
     >>In Thendal Grove: Kill 6 |cRXP_ENEMY_Roiling Winds|r (Agitators)
     .complete -92465,1
@@ -246,7 +246,7 @@ step
     .target Valreaa Valewind
     .maxlevel 8
 step
-    .goto 2521,39.85,27.76
+    .goto 2521,39.84,27.76
     >>In Thendal Grove: Kill |cRXP_ENEMY_Scrawny Ursera|r. Loot 6 |cRXP_LOOT_Scrawny Ursera Claw|r (Aggressive Encroachment)
     .complete -92473,1
     .mob Scrawny Ursera
@@ -337,11 +337,10 @@ step
     .isQuestTurnedIn 93461
     .maxlevel 12
 step
-    .goto 2521,44.46,44.96
-    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r in Shen'dar Village
-    .accept 93319 >>Accept Pilfered Windstones
-    .accept 92516 >>Accept Hippogryph Harassment
-    .target Teeri Wellwind
+    .goto 2521,44.88,44.18
+    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r in Shen'dar Village
+    .accept 93951 >>Accept A Little Beauty
+    .target Taleen Shimmerthread
     .isQuestTurnedIn 93461
     .maxlevel 12
 step
@@ -352,10 +351,11 @@ step
     .isQuestTurnedIn 93461
     .maxlevel 11
 step
-    .goto 2521,44.88,44.18
-    >>Talk to |cRXP_FRIENDLY_Taleen Shimmerthread|r in Shen'dar Village
-    .accept 93951 >>Accept A Little Beauty
-    .target Taleen Shimmerthread
+    .goto 2521,44.46,44.96
+    >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r in Shen'dar Village
+    .accept 92516 >>Accept Hippogryph Harassment
+    .accept 93319 >>Accept Pilfered Windstones
+    .target Teeri Wellwind
     .isQuestTurnedIn 93461
     .maxlevel 12
 step
@@ -366,18 +366,18 @@ step
     .isQuestTurnedIn 93461
     .maxlevel 11
 step
-    .goto 2521,38.27,52.51
-    >>Kill |cRXP_ENEMY_Hippogryph Youth|r, |cRXP_ENEMY_Hippogryph Protector|r or |cRXP_ENEMY_Galestrider|r. Loot 3 |cRXP_LOOT_Small Egg|r (Restocking the Larders)
+    .goto 2521,38.25,52.50
     >>Kill 8 |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
-    .complete -92553,1
+    >>Kill |cRXP_ENEMY_Hippogryph Youth|r, |cRXP_ENEMY_Hippogryph Protector|r or |cRXP_ENEMY_Galestrider|r. Loot 3 |cRXP_LOOT_Small Egg|r (Restocking the Larders)
     .complete -92516,1
+    .complete -92553,1
     .mob Hippogryph Youth
     .mob Hippogryph Protector
     .mob Galestrider
-    .isOnQuest 92553,92516
+    .isOnQuest 92516,92553
     .maxlevel 11
 step
-    .goto 2521,38.27,52.51
+    .goto 2521,38.25,52.50
     >>Kill 8 |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
     .complete -92516,1
     .mob Hippogryph Youth
@@ -401,7 +401,7 @@ step
     .isOnQuest 92516
     .maxlevel 12
 step
-    .goto 2521,38.73,46.88
+    .goto 2521,38.73,46.89
     >>Kill 6 |cRXP_ENEMY_Windshaper Novice Seer|r (A Magical Affront)
     >>Kill |cRXP_ENEMY_Prideclaw|r. Loot 10 |cRXP_LOOT_Prideclaw Pelt|r (The Problem With Prideclaws)
     .complete -94413,1
@@ -411,7 +411,7 @@ step
     .isOnQuest 94413,92515
     .maxlevel 11
 step
-    .goto 2521,42.54,40.08
+    .goto 2521,42.46,39.35
     >>Kill |cRXP_ENEMY_Galestrider|r. Loot 8 |cRXP_LOOT_Strider Meat|r (Restocking the Larders)
     .complete -92553,2
     .mob Galestrider

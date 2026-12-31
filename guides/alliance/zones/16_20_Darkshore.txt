@@ -190,7 +190,7 @@ step
     .target Gelkak Gyromast
     .maxlevel 26
 step
-    .goto Darkshore,49.24,12.73
+    .goto Darkshore,49.06,12.42
     >>Kill |cRXP_ENEMY_Stormscale Beastmistress|r. Loot |cRXP_LOOT_Rod of Deep Dominion|r (Holy Diver)
     .complete -87760,1
     .mob Stormscale Beastmistress

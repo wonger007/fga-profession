@@ -40,7 +40,7 @@ step
     .isOnQuest 92461,92462
     .maxlevel 5
 step
-    .goto 2521,45.32,26.88
+    .goto 2521,45.71,27.02
     >>In Thendal Grove: Kill 8 |cRXP_ENEMY_Pesky Cirrusfly|r (Infestation Investigation)
     .complete -92462,1
     .mob Pesky Cirrusfly
@@ -48,37 +48,19 @@ step
     .xp <6,1
     .maxlevel 6
 step
-    .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
-    .turnin -92462,1 >>Turn in Infestation Investigation
-    .target Elatrell Featherlight
-step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .turnin -92461,1 >>Turn in Harmony in Balance
     .target Rorian the Dayseeker
 step
-    .goto 2521,42.05,23.49
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
+    .turnin -92462,1 >>Turn in Infestation Investigation
+    .target Elatrell Featherlight
+step
+    .goto 2521,43.44,24.79
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
-step
-    .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
-    .accept 92464 >>Accept Elemental Unrest
-    .target Rorian the Dayseeker
-step << Skyborne
-    .goto 2521,42.61,24.38
-    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r in Thendal Grove
-    .accept 92598 >>Accept The Gift of Skysight << Skyborne
-    .target Ventaari Brightwish
-    .maxlevel 8
-step
-    .goto 2521,43.37,23.98
-    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
-    .accept 93552 >>Accept Harvesting Windstones
-    .target Dalia the Collector
-    .isQuestTurnedIn 92461
-    .maxlevel 8
 step
     .goto 2521,43.44,24.79
     >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
@@ -86,6 +68,41 @@ step
     .target Elatrell Featherlight
     .isQuestTurnedIn 92462
     .maxlevel 7
+step
+    .goto 2521,43.37,23.98
+    >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
+    .accept 93552 >>Accept Harvesting Windstones
+    .target Dalia the Collector
+    .isQuestTurnedIn 92461
+    .maxlevel 8
+step << Skyborne
+    .goto 2521,43.68,24.10
+    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r in Thendal Grove
+    .accept 92474 >>Accept Falling With Style << Skyborne
+    .target Myriaal Mistwake
+    .maxlevel 6
+step << Skyborne
+    .goto 2521,43.76,24.06
+    >>Do what the quest log asks (Falling With Style)
+    *The arrow points to your next stop
+    .complete -92474,1
+    .isOnQuest 92474
+    .maxlevel 6
+step
+    .goto 2521,43.76,24.06
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
+    .accept 94414 >>Accept The Anchors of Zephras
+    .target Halaan Hawk-Eye
+step
+    .goto 2521,43.76,24.06
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r again (The Anchors of Zephras)
+    .complete 94414,1
+    .target Halaan Hawk-Eye
+step
+    .goto 2521,43.76,24.06
+    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
+    .turnin 94414 >>Turn in The Anchors of Zephras
+    .target Halaan Hawk-Eye
 step
     .goto 2521,46.61,24.60
     >>In Thendal Grove: Open |cRXP_PICK_Raw Windstone|r. Loot 15 |cRXP_LOOT_Windstone Cluster|r (Harvesting Windstones)
@@ -124,49 +141,27 @@ step
     .turnin -92544,1 >>Turn in Al'Aketh Thugs
     .target Hanaa Nightwind
 step
-    .goto 2521,43.44,24.79
-    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
-    .turnin -92463,1 >>Turn in The Cirrusfly Queen
-    .target Elatrell Featherlight
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
+    .turnin -92474,1 >>Turn in Falling With Style << Skyborne
+    .accept 92464 >>Accept Elemental Unrest
+    .target Rorian the Dayseeker
+step << Skyborne
+    .goto 2521,42.61,24.38
+    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r in Thendal Grove
+    .accept 92598 >>Accept The Gift of Skysight << Skyborne
+    .target Ventaari Brightwish
+    .maxlevel 8
 step
     .goto 2521,43.37,23.98
     >>Talk to |cRXP_FRIENDLY_Dalia the Collector|r in Thendal Grove, at the west foot of the stone tower
     .turnin -93552,1 >>Turn in Harvesting Windstones
     .target Dalia the Collector
-step << Skyborne
-    .goto 2521,43.68,24.10
-    >>Talk to |cRXP_FRIENDLY_Myriaal Mistwake|r in Thendal Grove
-    .accept 92474 >>Accept Falling With Style << Skyborne
-    .target Myriaal Mistwake
-    .maxlevel 6
-step << Skyborne
-    .goto 2521,43.76,24.06
-    >>Do what the quest log asks (Falling With Style)
-    *The arrow points to your next stop
-    .complete -92474,1
-    .isOnQuest 92474
-    .maxlevel 6
 step
-    .goto 2521,43.76,24.06
-    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
-    .accept 94414 >>Accept The Anchors of Zephras
-    .target Halaan Hawk-Eye
-step
-    .goto 2521,43.76,24.06
-    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r again (The Anchors of Zephras)
-    .complete 94414,1
-    .target Halaan Hawk-Eye
-step
-    .goto 2521,43.76,24.06
-    >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
-    .turnin 94414 >>Turn in The Anchors of Zephras
-    .target Halaan Hawk-Eye
-step << Skyborne
-    .goto 2521,48.28,20.62
-    >>Go to |cRXP_PICK_Elemental Convergence|r and do what the quest asks (The Gift of Skysight)
-    .complete -92598,1
-    .isOnQuest 92598
-    .maxlevel 8
+    .goto 2521,43.44,24.79
+    >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
+    .turnin -92463,1 >>Turn in The Cirrusfly Queen
+    .target Elatrell Featherlight
 step
     .goto 2521,47.25,21.98
     >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
@@ -179,17 +174,13 @@ step
     .turnin 92464 >>Turn in Elemental Unrest
     .target Yala Windwatcher
 step << Skyborne
-    .goto 2521,42.61,24.38
-    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r in Thendal Grove
-    .turnin -92598,1 >>Turn in The Gift of Skysight << Skyborne
-    .target Ventaari Brightwish
-step << Skyborne
-    .goto 2521,42.05,23.49
-    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
-    .turnin -92474,1 >>Turn in Falling With Style << Skyborne
-    .target Rorian the Dayseeker
+    .goto 2521,48.28,20.62
+    >>Go to |cRXP_PICK_Elemental Convergence|r and do what the quest asks (The Gift of Skysight)
+    .complete -92598,1
+    .isOnQuest 92598
+    .maxlevel 8
 step
-    .goto 2521,47.01,20.27
+    .goto 2521,47.01,20.28
     >>In Thendal Grove: Kill 6 |cRXP_ENEMY_Roiling Winds|r (Agitators)
     >>In Thendal Grove: Kill 7 |cRXP_ENEMY_Al'Aketh Convert|r (Agitators)
     .complete -92465,2
@@ -198,6 +189,11 @@ step
     .mob Al'Aketh Convert
     .isOnQuest 92465
     .maxlevel 7
+step << Skyborne
+    .goto 2521,42.61,24.38
+    >>Talk to |cRXP_FRIENDLY_Ventaari Brightwish|r in Thendal Grove
+    .turnin -92598,1 >>Turn in The Gift of Skysight << Skyborne
+    .target Ventaari Brightwish
 step
     .goto 2521,47.25,21.98
     >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
@@ -245,7 +241,7 @@ step
     .target Valreaa Valewind
     .maxlevel 8
 step
-    .goto 2521,39.85,27.76
+    .goto 2521,39.84,27.76
     >>In Thendal Grove: Kill |cRXP_ENEMY_Scrawny Ursera|r. Loot 6 |cRXP_LOOT_Scrawny Ursera Claw|r (Aggressive Encroachment)
     .complete -92473,1
     .mob Scrawny Ursera
@@ -295,18 +291,9 @@ step
     .target Illaya Amberwind
 step
     .goto 2521,43.51,44.77
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r or do what the quest asks there (Welcome to Shen'dar Village)
-    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r again (The Windshapers)
-    .complete -92514,1
-    .complete 92595,1
-    .target Illaya Amberwind
-    .maxlevel 11
-step
-    .goto 2521,43.51,44.77
     >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r again (The Windshapers)
     .complete 92595,1
     .target Illaya Amberwind
-    .xp <12,1
 step
     .goto 2521,43.51,44.77
     >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r in Shen'dar Village
@@ -319,9 +306,12 @@ step
     .target Illaya Amberwind
     .maxlevel 11
 step
-    .goto 2521,43.01,43.23
+    .goto 2521,43.51,44.77
+    >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r or do what the quest asks there (Welcome to Shen'dar Village)
     >>Go to |cRXP_PICK_Coriella Calmbreeze|r and do what the quest asks (Welcome to Shen'dar Village)
+    .complete -92514,1
     .complete -92514,2
+    .target Illaya Amberwind
     .target Coriella Calmbreeze
     .isOnQuest 92514
     .maxlevel 11
@@ -340,8 +330,8 @@ step
 step
     .goto 2521,44.46,44.96
     >>Talk to |cRXP_FRIENDLY_Teeri Wellwind|r in Shen'dar Village
-    .accept 93319 >>Accept Pilfered Windstones
     .accept 92516 >>Accept Hippogryph Harassment
+    .accept 93319 >>Accept Pilfered Windstones
     .target Teeri Wellwind
     .isQuestTurnedIn 92514
     .maxlevel 12
@@ -384,21 +374,21 @@ step
     .isOnQuest 92517
     .maxlevel 12
 step
-    .goto 2521,46.10,39.39
+    .goto 2521,46.08,38.60
     >>Kill 6 |cRXP_ENEMY_High Order Apprentice|r (Meddlesome Mages)
     .complete -94411,1
     .mob High Order Apprentice
     .isOnQuest 94411
     .maxlevel 11
 step
-    .goto 2521,42.54,40.08
+    .goto 2521,42.46,39.35
     >>Kill |cRXP_ENEMY_Galestrider|r. Loot 8 |cRXP_LOOT_Strider Meat|r (Restocking the Larders)
     .complete -92553,2
     .mob Galestrider
     .isOnQuest 92553
     .maxlevel 11
 step
-    .goto 2521,39.96,44.69
+    .goto 2521,39.96,45.95
     >>Kill |cRXP_ENEMY_Prideclaw|r. Loot 10 |cRXP_LOOT_Prideclaw Pelt|r (The Problem With Prideclaws)
     .complete -92515,1
     .mob Prideclaw
@@ -412,7 +402,7 @@ step
     .isOnQuest 92516
     .maxlevel 12
 step
-    .goto 2521,35.62,53.65
+    .goto 2521,35.62,53.67
     >>Kill 6 |cRXP_ENEMY_Hippogryph Protector|r (Hippogryph Harassment)
     >>Open |cRXP_PICK_Hippogryph Down|r. Loot 8 |cRXP_LOOT_Hippogryph Down|r (A Little Beauty)
     .complete -92516,2
@@ -421,18 +411,18 @@ step
     .isOnQuest 92516,93951
     .maxlevel 12
 step
-    .goto 2521,38.27,52.51
-    >>Kill |cRXP_ENEMY_Hippogryph Youth|r, |cRXP_ENEMY_Hippogryph Protector|r or |cRXP_ENEMY_Galestrider|r. Loot 3 |cRXP_LOOT_Small Egg|r (Restocking the Larders)
+    .goto 2521,38.25,52.50
     >>Kill 8 |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
-    .complete -92553,1
+    >>Kill |cRXP_ENEMY_Hippogryph Youth|r, |cRXP_ENEMY_Hippogryph Protector|r or |cRXP_ENEMY_Galestrider|r. Loot 3 |cRXP_LOOT_Small Egg|r (Restocking the Larders)
     .complete -92516,1
+    .complete -92553,1
     .mob Hippogryph Youth
     .mob Hippogryph Protector
     .mob Galestrider
-    .isOnQuest 92553,92516
+    .isOnQuest 92516,92553
     .maxlevel 11
 step
-    .goto 2521,38.27,52.51
+    .goto 2521,38.25,52.50
     >>Kill 8 |cRXP_ENEMY_Hippogryph Youth|r (Hippogryph Harassment)
     .complete -92516,1
     .mob Hippogryph Youth
@@ -536,31 +526,6 @@ step
     .isQuestTurnedIn 92528
     .maxlevel 13
 step
-    .goto 2521,49.02,53.82
-    >>In the ruins of Falaath Village: Kill 6 |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
-    >>In the ruins of Falaath Village: Go to |cRXP_PICK_Living Lightning|r and do what the quest asks, 4 times (Havoc in the Highlands)
-    *Havoc in the Highlands has more parts after this
-    +Done here
-    .mob Al'Aketh Stormcaller
-    .target Living Lightning
-    .isOnQuest 92550
-    .maxlevel 13
-step
-    .goto 2521,49.90,56.00
-    >>Open |cRXP_PICK_Supply Cache|r. Loot 10 |cRXP_LOOT_Stolen Shen'dar Supplies|r (Stolen Supplies)
-    .complete -92551,1
-    .isOnQuest 92551
-    .maxlevel 13
-step
-    .goto 2521,50.39,56.96
-    >>In the ruins of Falaath Village: Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
-    .complete -92550,1
-    .complete -92550,2
-    .complete -92550,3
-    .mob Commander Cyclas
-    .isOnQuest 92550
-    .maxlevel 13
-step
     .goto 2521,42.34,61.98
     >>Talk to |cRXP_FRIENDLY_Peacekeeper Vaaniel|r or do what the quest asks there (The Western Watch)
     .complete -93926,1
@@ -590,6 +555,30 @@ step
     .complete -93927,4
     .target Skypriest Aanders
     .isOnQuest 93927
+    .maxlevel 13
+step
+    .goto 2521,50.39,56.96
+    >>In the ruins of Falaath Village: Kill |cRXP_ENEMY_Commander Cyclas|r. Loot |cRXP_LOOT_Commander Cyclas's Head|r (Havoc in the Highlands)
+    +Havoc in the Highlands: part 3 done
+    .mob Commander Cyclas
+    .isOnQuest 92550
+    .maxlevel 13
+step
+    .goto 2521,49.90,56.00
+    >>Open |cRXP_PICK_Supply Cache|r. Loot 10 |cRXP_LOOT_Stolen Shen'dar Supplies|r (Stolen Supplies)
+    .complete -92551,1
+    .isOnQuest 92551
+    .maxlevel 13
+step
+    .goto 2521,48.93,53.97
+    >>In the ruins of Falaath Village: Go to |cRXP_PICK_Living Lightning|r and do what the quest asks, 4 times (Havoc in the Highlands)
+    >>In the ruins of Falaath Village: Kill 6 |cRXP_ENEMY_Al'Aketh Stormcaller|r (Havoc in the Highlands)
+    .complete -92550,1
+    .complete -92550,2
+    .complete -92550,3
+    .mob Al'Aketh Stormcaller
+    .target Living Lightning
+    .isOnQuest 92550
     .maxlevel 13
 step
     .goto 2521,45.67,45.50

@@ -1,0 +1,43 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 46-50
+<< Alliance
+#name 49-55 Alterac Mountains (A)
+#displayname 49-55 Alterac Mountains
+#next 52-55 Western Plaguelands (A)
+
+step
+    .goto Alterac Mountains,18.51,65.68
+    >>|cRXP_WARN_The quests in this guide are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
+step
+    .goto Alterac Mountains,18.51,65.68
+    >>Talk to |cRXP_FRIENDLY_Arille Azuregaze|r in the City of Dalaran
+    .accept 96609 >>Accept A Taste of Home
+    .target Arille Azuregaze
+step
+    .goto Alterac Mountains,21.62,73.18
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r in the City of Dalaran
+    .turnin -96812,1 >>Turn in Thicker Than Water if you have it
+    .accept 96797 >>Accept The Orphan
+    .target Orphan Matron Aria
+    *The Orphan: keep it, you turn it in when you go to Lieutenant Connar in Blasted Lands
+step
+    .goto Alterac Mountains,15.30,73.93
+    >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
+    .accept 96772 >>Accept The Dragon's Journal
+    .target Archmage Lan'dalock
+    *The Dragon's Journal: done inside Alcaz Prison. Pick it up now, finish it with a group
+step
+    .goto Azshara,68.09,29.36
+    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Lieutenant Suncrest|r or |cRXP_ENEMY_Ranger Lydrea|r. Loot 10 |cRXP_LOOT_Silvermoon Shimmerwine|r (A Taste of Home)
+    .complete 96609,1
+    .mob Blood Elf Arcanist
+    .mob Lieutenant Suncrest
+    .mob Ranger Lydrea
+step
+    .goto Alterac Mountains,18.51,65.68
+    >>Talk to |cRXP_FRIENDLY_Arille Azuregaze|r in the City of Dalaran
+    .turnin 96609 >>Turn in A Taste of Home
+    .target Arille Azuregaze

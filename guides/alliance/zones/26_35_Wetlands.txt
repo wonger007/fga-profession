@@ -53,7 +53,7 @@ step
     *Only if you have done The Doomed Fleet (270, starts in Stormwind City)
     .isQuestTurnedIn 270
 step
-    .goto Wetlands,12.15,63.79
+    .goto Wetlands,12.16,63.79
     >>Open |cRXP_PICK_Nord'el|r. Loot |cRXP_LOOT_Nord'el|r (Bloom of the Heavens)
     .complete -98208,1
     .isOnQuest 98208
@@ -177,7 +177,7 @@ step
     .isQuestTurnedIn 275
     .maxlevel 37
 step
-    .goto Wetlands,59.85,36.32
+    .goto Wetlands,59.84,36.34
     >>Kill |cRXP_ENEMY_Maddened Rotclaw|r. Loot |cRXP_LOOT_Malignant Rotclaw Flesh|r (Carnage)
     .complete -98283,1
     .mob Maddened Rotclaw
@@ -222,9 +222,9 @@ step
     .maxlevel 37
 step
     .goto Wetlands,45.67,16.68
-    >>Talk to |cRXP_FRIENDLY_Renegade Fire Elemental|r
+    >>Talk to |cRXP_FRIENDLY_Captive Fire Elemental|r
     .accept 87491 >>Accept Spark of Freedom
-    .target Renegade Fire Elemental
+    .target Captive Fire Elemental
     .maxlevel 37
 step
     .goto Wetlands,47.67,16.13
@@ -280,7 +280,7 @@ step
     .accept 98293 >>Accept Forced Disarmament
     .maxlevel 37
 step
-    .goto Wetlands,59.34,45.53
+    .goto Wetlands,59.34,45.54
     >>Kill 3 |cRXP_ENEMY_Dragonmaw Infiltrator|r (elite, bring help) (Death to the Dragonmaw)
     >>Kill 5 |cRXP_ENEMY_Dragonmaw Soulbinder|r (elite, bring help) (Death to the Dragonmaw)
     .complete -98291,3
@@ -290,7 +290,7 @@ step
     .isOnQuest 98291
     .maxlevel 37
 step
-    .goto Wetlands,63.09,45.76
+    .goto Wetlands,62.54,45.69
     >>Kill 8 |cRXP_ENEMY_Dragonmaw Reclaimer|r (elite, bring help) (Death to the Dragonmaw)
     >>Open |cRXP_PICK_Dragonmaw Armaments|r. Loot 30 |cRXP_LOOT_Dragonmaw Armaments|r (Forced Disarmament)
     .complete -98291,1
@@ -403,7 +403,7 @@ step
     *Only if you have done Lost Relic Carry (95810)
     .isQuestTurnedIn 95810
 step
-    .goto Wetlands,34.36,50.06
+    .goto Wetlands,34.36,50.11
     >>Kill |cRXP_ENEMY_Goaz Warder|r (elite, bring help). Loot |cRXP_LOOT_Titanic Keystone|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Understanding Our Present)
     *Understanding Our Present: Goaz Warder is level 32. Bring help, or come back at level 30
     .complete -98216,1
@@ -445,7 +445,7 @@ step
     .isQuestTurnedIn 275
     .maxlevel 38
 step
-    .goto Wetlands,76.55,46.82
+    .goto Wetlands,76.57,46.82
     >>Kill |cRXP_ENEMY_Ados|r (elite, bring help). Loot |cRXP_LOOT_Heart of Ados|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete -98310,1
     .use 280394
@@ -514,7 +514,7 @@ step
     .target Ashlan Stonesmirk
     .maxlevel 38
 step
-    .goto Wetlands,50.44,17.19
+    .goto Wetlands,50.43,17.19
     >>Kill |cRXP_ENEMY_Modr|r (elite, bring help). Loot |cRXP_LOOT_Heart of Modr|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete -98310,2
     .use 280394
@@ -528,7 +528,7 @@ step
     .isOnQuest 633
     .maxlevel 38
 step
-    .goto Wetlands,60.21,23.57
+    .goto Wetlands,60.21,23.55
     >>Kill |cRXP_ENEMY_Neru|r (elite, bring help). Loot |cRXP_LOOT_Heart of Neru|r. You need |cRXP_LOOT_Goaz Stone|r for this, which the quest gives you (Gleaning Our Future)
     .complete -98310,4
     .use 280394
@@ -620,7 +620,7 @@ step
     .isOnQuest 304
     .maxlevel 42
 step
-    .goto Wetlands,76.08,45.44
+    .goto Wetlands,76.08,45.49
     >>At the Dragonmaw Gates: Kill |cRXP_ENEMY_Subdued Dragonspawn|r (elite, bring help) (Stopping the Cycle)
     .complete -98297,1
     .mob Subdued Dragonspawn

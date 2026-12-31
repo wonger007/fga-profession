@@ -138,7 +138,7 @@ step
     .accept 95599 >>Accept The Old Key
     .maxlevel 52
 step
-    .goto Feralas,79.21,49.41
+    .goto Feralas,79.21,49.42
     >>Click |cRXP_PICK_Old Chest|r
     .turnin -95599 >>Turn in The Old Key
 step

@@ -19,6 +19,44 @@ step
     .target Neza Bloodsnout
     .maxlevel 50
 step
+    .goto 2548,61.64,58.82
+    >>Talk to |cRXP_FRIENDLY_Picked Carcass|r
+    .accept 96103 >>Accept A Feast for Buzzards
+    .target Picked Carcass
+step
+    .goto 2548,59.43,56.07
+    >>Kill |cRXP_ENEMY_Low Plains Buzzard|r. Loot 6 |cRXP_LOOT_Plains Buzzard Feather|r (Feathers for Fletching)
+    .complete -96107,1
+    .mob Low Plains Buzzard
+    .isOnQuest 96107
+    .maxlevel 50
+step
+    .goto 2548,60.46,47.86
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
+    .turnin -96107,1 >>Turn in Feathers for Fletching
+    .turnin 96103 >>Turn in A Feast for Buzzards
+    .target Neza Bloodsnout
+step
+    .goto 2548,60.46,47.86
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
+    .accept 96104 >>Accept Song of the Strider
+    .target Neza Bloodsnout
+    .maxlevel 48
+step
+    .goto 2548,60.46,47.86
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
+    .accept 96108 >>Accept Poison Tips
+    .target Neza Bloodsnout
+    .isQuestTurnedIn 96107
+    .maxlevel 50
+step
+    .goto 2548,65.80,53.04
+    >>Kill |cRXP_ENEMY_Roving Tallstrider|r. Loot |cRXP_LOOT_Intact Tallstrider Beak|r (Song of the Strider)
+    .complete -96104,1
+    .mob Roving Tallstrider
+    .isOnQuest 96104
+    .maxlevel 48
+step
     .goto 2548,68.15,48.57
     >>Talk to |cRXP_FRIENDLY_Sleebo Fizzlespout|r
     .accept 96063 >>Accept Gaseous Gold
@@ -45,11 +83,11 @@ step
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
-    .turnin -95472,1 >>Turn in Consolation Prize if you have it
     .turnin -94895,1 >>Turn in Lost Shipping Crate if you have it
     .turnin -94930,1 >>Turn in Lost Shipping Crate if you have it
     .turnin -95144,1 >>Turn in Overseas Delivery if you have it
     .turnin -95327,1 >>Turn in All's Well That Ends Well if you have it
+    .turnin -95472,1 >>Turn in Consolation Prize if you have it
     .accept 95062 >>Accept Frazzlespark's Crate
     .target Friz Frazzlespark
 step
@@ -59,18 +97,18 @@ step
     .target Fimbo Greasemitz
     .maxlevel 50
 step
-    .goto 2548,73.72,63.15
+    .goto 2548,74.58,65.47
     >>Kill |cRXP_ENEMY_Sand Crawler|r. Loot 6 |cRXP_LOOT_Sand Crawler Meat|r (A Taste of the Sea)
     .complete -95121,2
     .mob Sand Crawler
     .isOnQuest 95121
     .maxlevel 50
 step
-    .goto 2548,72.76,68.44
-    >>Kill |cRXP_ENEMY_Murloc Oracle|r, |cRXP_ENEMY_Murloc Warrior|r or |cRXP_ENEMY_Murloc Tideskimmer|r. Loot 12 |cRXP_LOOT_Saltwater Murloc Eye|r (A Taste of the Sea)
+    .goto 2548,72.27,67.67
+    >>Kill |cRXP_ENEMY_Murloc Warrior|r, |cRXP_ENEMY_Murloc Oracle|r or |cRXP_ENEMY_Murloc Tideskimmer|r. Loot 12 |cRXP_LOOT_Saltwater Murloc Eye|r (A Taste of the Sea)
     .complete -95121,1
-    .mob Murloc Oracle
     .mob Murloc Warrior
+    .mob Murloc Oracle
     .mob Murloc Tideskimmer
     .isOnQuest 95121
     .maxlevel 50
@@ -81,59 +119,16 @@ step
     .isOnQuest 96063
     .maxlevel 47
 step
-    .goto 2548,61.64,58.82
-    >>Talk to |cRXP_FRIENDLY_Picked Carcass|r
-    .accept 96103 >>Accept A Feast for Buzzards
-    .target Picked Carcass
-step
-    .goto 2548,58.94,56.75
-    >>Kill |cRXP_ENEMY_Low Plains Buzzard|r. Loot 6 |cRXP_LOOT_Plains Buzzard Feather|r (Feathers for Fletching)
-    .complete -96107,1
-    .mob Low Plains Buzzard
-    .isOnQuest 96107
-    .maxlevel 50
-step
-    .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
-    .turnin -96107,1 >>Turn in Feathers for Fletching
-    .turnin 96103 >>Turn in A Feast for Buzzards
-    .target Neza Bloodsnout
-step
-    .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
-    .accept 96104 >>Accept Song of the Strider
-    .target Neza Bloodsnout
-    .maxlevel 48
-step
-    .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
-    .accept 96108 >>Accept Poison Tips
-    .target Neza Bloodsnout
-    .isQuestTurnedIn 96107
-    .maxlevel 50
-step
-    .goto 2548,58.94,56.75
-    >>Kill |cRXP_ENEMY_Glade Viper|r. Loot 4 |cRXP_LOOT_Glade Viper Venom|r (Poison Tips)
-    >>Kill |cRXP_ENEMY_Roving Tallstrider|r. Loot |cRXP_LOOT_Intact Tallstrider Beak|r (Song of the Strider)
-    .complete -96108,1
-    .complete -96104,1
-    .mob Glade Viper
-    .mob Roving Tallstrider
-    .isOnQuest 96108,96104
-    .maxlevel 48
-step
-    .goto 2548,58.94,56.75
+    .goto 2548,59.43,56.07
     >>Kill |cRXP_ENEMY_Glade Viper|r. Loot 4 |cRXP_LOOT_Glade Viper Venom|r (Poison Tips)
     .complete -96108,1
     .mob Glade Viper
     .isOnQuest 96108
-    .xp <49,1
     .maxlevel 50
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -96108,1 >>Turn in Poison Tips
-    .turnin -96104,1 >>Turn in Song of the Strider
     .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
@@ -143,7 +138,7 @@ step
     .isQuestTurnedIn 96108
     .maxlevel 50
 step
-    .goto 2548,58.94,56.75
+    .goto 2548,59.43,56.07
     >>Kill |cRXP_ENEMY_Wildplains Huntress|r or |cRXP_ENEMY_Wildplains Patriarch|r. Loot 6 |cRXP_LOOT_Prized Lion Hide|r (A Hunter's Quiver)
     .complete -96109,1
     .mob Wildplains Huntress
@@ -153,6 +148,7 @@ step
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
+    .turnin -96104,1 >>Turn in Song of the Strider
     .turnin -96109,1 >>Turn in A Hunter's Quiver
     .target Neza Bloodsnout
 step
@@ -242,11 +238,11 @@ step
     .isOnQuest 97884
     .maxlevel 50
 step
-    .goto 2548,47.93,47.97
-    >>Kill |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Raider|r. Loot 20 |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
+    .goto 2548,47.94,47.97
+    >>Kill |cRXP_ENEMY_Twilight Neophyte|r, |cRXP_ENEMY_Twilight Shadowmancer|r or |cRXP_ENEMY_Twilight Raider|r. Loot 20 |cRXP_LOOT_Twilight Finger Bone|r (Biting the Hand)
     .complete -94961,1
-    .mob Twilight Shadowmancer
     .mob Twilight Neophyte
+    .mob Twilight Shadowmancer
     .mob Twilight Raider
     .isOnQuest 94961
     .maxlevel 50
@@ -273,27 +269,28 @@ step
     >>Click |cRXP_PICK_Fuzzle's Treasure|r
     .turnin -94963,1 >>Turn in Biting the Hand
 step
-    .goto 2548,39.58,62.07
+    .goto 2548,39.58,62.06
     >>At Turner's Logging Camp: Kill |cRXP_ENEMY_Turner's Mill Lumberjack|r. Loot 10 |cRXP_LOOT_Woodworker's Axe|r (Borrowed Blades)
     .complete -93788,1
     .mob Turner's Mill Lumberjack
     .isOnQuest 93788
     .maxlevel 47
 step
-    .goto 2548,30.02,59.79
+    .goto 2548,30.03,59.81
     >>Kill 6 |cRXP_ENEMY_Redridge Brute|r (Gnoll Infestation)
     >>Kill 8 |cRXP_ENEMY_Redridge Mystic|r (Gnoll Infestation)
-    >>In the Bristle Hills: Kill |cRXP_ENEMY_Redridge Brute|r, |cRXP_ENEMY_Redridge Scout|r or |cRXP_ENEMY_Redridge Mystic|r. Loot 40 |cRXP_LOOT_Stolen Ore|r (Bristle Hills Bandits)
+    >>In the Bristle Hills: Kill |cRXP_ENEMY_Redridge Brute|r, |cRXP_ENEMY_Redridge Trapper|r or |cRXP_ENEMY_Redridge Scout|r. Loot 40 |cRXP_LOOT_Stolen Ore|r (Bristle Hills Bandits)
     .complete -94532,3
     .complete -94532,1
     .complete -94535,1
     .mob Redridge Brute
     .mob Redridge Mystic
+    .mob Redridge Trapper
     .mob Redridge Scout
     .isOnQuest 94532,94535
     .maxlevel 47
 step
-    .goto 2548,19.33,70.39
+    .goto 2548,19.32,70.39
     >>Kill 8 |cRXP_ENEMY_Redridge Trapper|r (Gnoll Infestation)
     .complete -94532,2
     .mob Redridge Trapper
@@ -307,16 +304,16 @@ step
     .isOnQuest 94533
     .maxlevel 50
 step
-    .goto 2548,46.26,81.77
-    >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
+    .goto 2548,45.56,81.34
     >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
-    .complete -93787,1
+    >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
     .complete -93786,1
+    .complete -93787,1
     .mob Meadowsbrook Farmhand
-    .isOnQuest 93787,93786
+    .isOnQuest 93786,93787
     .maxlevel 45
 step
-    .goto 2548,47.53,68.55
+    .goto 2548,47.54,68.61
     >>Go to |cRXP_PICK_Freshwater Crocolisk|r and do what the quest asks, 10 times (Stick 'Em)
     .complete -95955,1
     .use 271639
@@ -346,6 +343,21 @@ step
     .target Krom'rosh
     .isQuestTurnedIn 93787
 step
+    .goto 2548,48.22,67.23
+    >>South of the river: Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
+    >>South of the river: Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
+    .complete -94483,2
+    .complete -94483,1
+    .mob Farholde Scout
+    .mob Farholde Priest
+    .isOnQuest 94483
+    .maxlevel 48
+step
+    .goto 2548,58.13,45.32
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
+    .turnin -95955,1 >>Turn in Stick 'Em
+    .target Tan'jani
+step
     .goto 2548,58.58,44.61
     >>Talk to |cRXP_FRIENDLY_Gorg|r in Rog'mar, in or next to the inn
     .turnin -94480 >>Turn in A Gift From Our Enemies
@@ -358,7 +370,7 @@ step
     .isQuestTurnedIn 94480
     .maxlevel 47
 step
-    .goto 2548,59.69,37.18
+    .goto 2548,59.65,37.16
     >>Go to |cRXP_PICK_Rog'mar Trainee|r and do what the quest asks, 8 times (A Serving of Strength)
     .complete -94481,1
     .use 265066
@@ -370,21 +382,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Gorg|r in Rog'mar, in or next to the inn
     .turnin -94481,1 >>Turn in A Serving of Strength
     .target Gorg
-step
-    .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
-    .turnin -95955,1 >>Turn in Stick 'Em
-    .target Tan'jani
-step
-    .goto 2548,47.84,66.53
-    >>South of the river: Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
-    >>South of the river: Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
-    .complete -94483,1
-    .complete -94483,2
-    .mob Farholde Priest
-    .mob Farholde Scout
-    .isOnQuest 94483
-    .maxlevel 48
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
@@ -405,8 +402,8 @@ step
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
-    .turnin -94532,1 >>Turn in Gnoll Infestation
     .turnin -94533,1 >>Turn in Snargl's Snout
+    .turnin -94532,1 >>Turn in Gnoll Infestation
     .target Neza Bloodsnout
 step
     .goto 2548,68.15,48.57
@@ -443,18 +440,18 @@ step
     .turnin -95121,1 >>Turn in A Taste of the Sea
     .target Fimbo Greasemitz
 step
-    .goto 2548,72.33,61.86
+    .goto 2548,72.33,61.87
     >>|cRXP_WARN_The next quests are for level 38 and up. If you're lower, do another zone of your level first|r
     .xp 38
 step
-    .goto 2548,72.33,61.86
+    .goto 2548,72.33,61.87
     >>Click |cRXP_PICK_Painted Hide|r
     .accept 95260 >>Accept Terrors From the Deep
 step
     .goto 2548,78.48,53.94
     >>Click |cRXP_PICK_WANTED!|r
-    .accept 95120 >>Accept WANTED: Old Rot-Chum
     .accept 95254 >>Accept WANTED: Trapclaw
+    .accept 95120 >>Accept WANTED: Old Rot-Chum
     .maxlevel 52
 step
     .goto 2548,79.45,52.71
@@ -462,6 +459,12 @@ step
     .accept 95118 >>Accept Saltwater Savages
     .target Wharfmaster Whizzbuzz
     .maxlevel 51
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
+    .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 97332
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
@@ -474,6 +477,18 @@ step
     .target Argo Brinewhistle
     .maxlevel 52
 step
+    .goto 2548,60.46,47.86
+    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
+    .accept 96105 >>Accept King of the Wild Plains
+    .target Neza Bloodsnout
+    .isQuestTurnedIn 96104
+    .maxlevel 51
+step
+    .goto 2548,59.46,47.02
+    >>Click |cRXP_PICK_WANTED!|r
+    .accept 95992 >>Accept WANTED: Ghostmaw
+    .maxlevel 52
+step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 94680 >>Accept Twilight Missives
@@ -484,60 +499,37 @@ step
     .isQuestTurnedIn 94483
     .maxlevel 51
 step
-    .goto 2548,59.46,47.02
-    >>Click |cRXP_PICK_WANTED!|r
-    .accept 95992 >>Accept WANTED: Ghostmaw
+    .goto 2548,58.92,42.99
+    >>Kill |cRXP_ENEMY_Ghostmaw|r (elite, bring help). Loot |cRXP_LOOT_Ghostmaw's Fang|r (WANTED: Ghostmaw)
+    .complete -95992,1
+    .mob Ghostmaw
+    .isOnQuest 95992
     .maxlevel 52
 step
-    .goto 2548,60.46,47.86
-    >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
-    .accept 96105 >>Accept King of the Wild Plains
-    .target Neza Bloodsnout
-    .isQuestTurnedIn 96104
-    .maxlevel 51
-step
-    .goto 2548,59.41,53.89
-    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
-    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
-    .complete -96105,1
-    .complete -95261,1
-    .use 271779
-    .mob Ombassa
-    .mob Wildplains Huntress
-    .mob Wildplains Patriarch
-    .mob Glade Viper
-    .isOnQuest 96105,95261
-    .maxlevel 51
-step
-    .goto 2548,58.94,56.75
-    >>Kill |cRXP_ENEMY_Wildplains Huntress|r, |cRXP_ENEMY_Wildplains Patriarch|r or |cRXP_ENEMY_Glade Viper|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
-    .complete -95261,1
-    .mob Wildplains Huntress
-    .mob Wildplains Patriarch
-    .mob Glade Viper
-    .isOnQuest 95261
-    .xp <52,1
-    .maxlevel 52
-step
-    .goto 2548,46.12,49.44
+    .goto 2548,47.77,47.62
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
-    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    .complete -94672,3
     .complete -94680,1
     .complete -94672,2
-    .complete -94672,3
     .complete -94672,1
-    .mob Twilight Shadowmancer
     .mob Twilight Neophyte
+    .mob Twilight Shadowmancer
     .mob Twilight Raider
-    .isOnQuest 94680,94672
+    .isOnQuest 94672,94680
     .maxlevel 51
+step
+    .goto 2548,58.13,45.32
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
+    .turnin -95992,1 >>Turn in WANTED: Ghostmaw
+    .target Tan'jani
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
-    .turnin -94672,1 >>Turn in Encroaching Twilight
     .turnin -94680,1 >>Turn in Twilight Missives
+    .turnin -94672,1 >>Turn in Encroaching Twilight
     .target Tran'gul
 step
     .goto 2548,59.51,43.96
@@ -589,21 +581,21 @@ step
 step
     .goto 2548,47.19,49.20
     >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
-    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
+    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     .complete -95602,1
-    .complete -95601,2
     .complete -95601,1
+    .complete -95601,2
     .mob Twilight Ritual Circle
-    .mob Twilight Ritualist
     .mob Empowered Brute
+    .mob Twilight Ritualist
     .isOnQuest 95602,95601
     .maxlevel 50
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
-    .turnin -95602,1 >>Turn in Sickening Lights
     .turnin -95601,1 >>Turn in The Purple Ones
+    .turnin -95602,1 >>Turn in Sickening Lights
     .target Clubtoe
 step
     .goto 2548,49.95,46.99
@@ -648,13 +640,6 @@ step
     *Land of Giants: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 95418
 step
-    .goto 2548,58.53,42.17
-    >>Kill |cRXP_ENEMY_Ghostmaw|r (elite, bring help). Loot |cRXP_LOOT_Ghostmaw's Fang|r (WANTED: Ghostmaw)
-    .complete -95992,1
-    .mob Ghostmaw
-    .isOnQuest 95992
-    .maxlevel 52
-step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .turnin -95420 >>Turn in Land of Giants
@@ -676,6 +661,36 @@ step
     .isQuestTurnedIn 95420
     .maxlevel 52
 step
+    .goto 2548,74.78,25.64
+    >>Open |cRXP_PICK_Rotflesh Mushroom|r. Loot 8 |cRXP_LOOT_Rotflesh Mushroom|r (It Takes Guts)
+    >>Kill 7 |cRXP_ENEMY_Twilight Firecaller|r (Might Makes Right)
+    .complete -95261,2
+    .complete -95424,2
+    .mob Twilight Firecaller
+    .isOnQuest 95261,95424
+    .maxlevel 51
+step
+    .goto 2548,74.78,25.64
+    >>Open |cRXP_PICK_Rotflesh Mushroom|r. Loot 8 |cRXP_LOOT_Rotflesh Mushroom|r (It Takes Guts)
+    .complete -95261,2
+    .isOnQuest 95261
+    .xp <52,1
+    .maxlevel 52
+step
+    .goto 2548,76.12,28.65
+    >>Kill 7 |cRXP_ENEMY_Twilight Mauler|r (Might Makes Right)
+    .complete -95424,1
+    .mob Twilight Mauler
+    .isOnQuest 95424
+    .maxlevel 51
+step
+    .goto 2548,73.86,26.67
+    >>Kill |cRXP_ENEMY_Klunk|r. Loot |cRXP_LOOT_Skullbasher|r (Unworthy Champion)
+    .complete -95425,1
+    .mob Klunk
+    .isOnQuest 95425
+    .maxlevel 52
+step
     .goto 2548,70.73,28.09
     >>Talk to |cRXP_FRIENDLY_Na'zok|r
     .accept 95163 >>Accept Drive Them Back
@@ -687,33 +702,6 @@ step
     .accept 95162 >>Accept Paletusk Harvesting
     .target Na'zok
     .maxlevel 51
-step
-    .goto 2548,72.26,38.46
-    >>Go to |cRXP_PICK_Young Paletusk|r and do what the quest asks, 10 times (Drive Them Back)
-    .complete -95163,1
-    .use 268521
-    .target Young Paletusk
-    .isOnQuest 95163
-    .maxlevel 50
-step
-    .goto 2548,76.12,28.63
-    >>Kill 7 |cRXP_ENEMY_Twilight Mauler|r (Might Makes Right)
-    >>Kill 7 |cRXP_ENEMY_Twilight Firecaller|r (Might Makes Right)
-    .complete -95424,1
-    .complete -95424,2
-    .mob Twilight Mauler
-    .mob Twilight Firecaller
-    .isOnQuest 95424
-    .maxlevel 51
-step
-    .goto 2548,74.78,25.64
-    >>Open |cRXP_PICK_Rotflesh Mushroom|r. Loot 8 |cRXP_LOOT_Rotflesh Mushroom|r (It Takes Guts)
-    >>Kill |cRXP_ENEMY_Klunk|r. Loot |cRXP_LOOT_Skullbasher|r (Unworthy Champion)
-    .complete -95261,2
-    .complete -95425,1
-    .mob Klunk
-    .isOnQuest 95261,95425
-    .maxlevel 52
 step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
@@ -801,12 +789,38 @@ step
 step
     .goto 2548,66.40,25.50
     >>Open |cRXP_PICK_Rock Pile|r. Loot 10 |cRXP_LOOT_Good Rock|r (Step One: Rock)
-    >>Kill |cRXP_ENEMY_Mature Paletusk|r. Loot 10 |cRXP_LOOT_Chunk of Boar Meat|r (Paletusk Harvesting)
     .complete -95183,1
+    .isOnQuest 95183
+    .maxlevel 51
+step
+    .goto 2548,67.75,28.20
+    >>Kill |cRXP_ENEMY_Mature Paletusk|r, |cRXP_ENEMY_Plains Prowler|r or |cRXP_ENEMY_Young Paletusk|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
+    >>Kill |cRXP_ENEMY_Mature Paletusk|r. Loot 10 |cRXP_LOOT_Chunk of Boar Meat|r (Paletusk Harvesting)
+    .complete -95261,1
     .complete -95162,1
     .mob Mature Paletusk
-    .isOnQuest 95183,95162
+    .mob Plains Prowler
+    .mob Young Paletusk
+    .isOnQuest 95261,95162
     .maxlevel 51
+step
+    .goto 2548,67.75,28.20
+    >>Kill |cRXP_ENEMY_Mature Paletusk|r, |cRXP_ENEMY_Plains Prowler|r or |cRXP_ENEMY_Young Paletusk|r. Loot 15 |cRXP_LOOT_Beast Entrails|r (It Takes Guts)
+    .complete -95261,1
+    .mob Mature Paletusk
+    .mob Plains Prowler
+    .mob Young Paletusk
+    .isOnQuest 95261
+    .xp <52,1
+    .maxlevel 52
+step
+    .goto 2548,72.26,38.47
+    >>Go to |cRXP_PICK_Young Paletusk|r and do what the quest asks, 10 times (Drive Them Back)
+    .complete -95163,1
+    .use 268521
+    .target Young Paletusk
+    .isOnQuest 95163
+    .maxlevel 50
 step
     .goto 2548,70.73,28.09
     >>Talk to |cRXP_FRIENDLY_Na'zok|r
@@ -891,7 +905,7 @@ step
     .turnin -95254,1 >>Turn in WANTED: Trapclaw
     .target Fimbo Greasemitz
 step
-    .goto 2548,73.23,67.01
+    .goto 2548,73.24,67.03
     >>Along the Eastwind Shore: Kill 8 |cRXP_ENEMY_Murloc Oracle|r (Saltwater Savages)
     >>Along the Eastwind Shore: Kill 8 |cRXP_ENEMY_Murloc Warrior|r (Saltwater Savages)
     .complete -95118,2
@@ -925,8 +939,15 @@ step
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
     .turnin -95120,1 >>Turn in WANTED: Old Rot-Chum
     .turnin -95118,1 >>Turn in Saltwater Savages
-    .turnin -97332,1 >>Turn in Twice Misplaced Trust if you have it
     .target Wharfmaster Whizzbuzz
+step
+    .goto 2548,59.41,53.89
+    >>Kill |cRXP_ENEMY_Ombassa|r (elite, bring help). Loot |cRXP_LOOT_Ombassa's Hide|r. You need |cRXP_LOOT_Tallstrider Call|r for this, which the quest gives you (King of the Wild Plains)
+    .complete -96105,1
+    .use 271779
+    .mob Ombassa
+    .isOnQuest 96105
+    .maxlevel 51
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
@@ -968,11 +989,6 @@ step
     .turnin -95428 >>Turn in Clugfist's Decree
     .target Krom'rosh
 step
-    .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
-    .turnin -95992,1 >>Turn in WANTED: Ghostmaw
-    .target Tan'jani
-step
     .goto 2548,30.21,69.07
     >>Talk to |cRXP_FRIENDLY_Gelinda Coppergleam|r
     .accept 95934 >>Accept Proof of Profit
@@ -980,15 +996,15 @@ step
     .target Gelinda Coppergleam
     .maxlevel 52
 step
-    .goto 2548,29.99,72.96
-    >>Kill 4 |cRXP_ENEMY_Cinderscale Warrior|r (Clear 'em Out)
+    .goto 2548,29.95,72.98
     >>Kill 8 |cRXP_ENEMY_Cinderscale Whelp|r (Clear 'em Out)
+    >>Kill 4 |cRXP_ENEMY_Cinderscale Warrior|r (Clear 'em Out)
     >>Open |cRXP_PICK_Cubic Draconia|r. Loot |cRXP_LOOT_Cubic Draconia|r (Proof of Profit)
-    .complete -95792,2
     .complete -95792,1
+    .complete -95792,2
     .complete -95934,1
-    .mob Cinderscale Warrior
     .mob Cinderscale Whelp
+    .mob Cinderscale Warrior
     .isOnQuest 95792,95934
     .maxlevel 52
 step
@@ -1010,29 +1026,48 @@ step
     .accept 95936 >>Accept Hail the Dragonslayer
     .maxlevel 53
 step
-    .goto 2548,59.60,47.00
+    .goto 2548,58.13,45.32
     >>You already carry |cRXP_LOOT_Head of Scaldaron|r (Hail the Dragonslayer)
     *The arrow points to your next stop
     .complete -95936,1
     .isOnQuest 95936
     .maxlevel 53
 step
-    .goto 2548,59.60,47.00
+    .goto 2548,58.13,45.32
+    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
+    .accept 95033 >>Accept On the Other Side
+    .target Tan'jani
+    *On the Other Side: keep it, you turn it in when you go to Witch Doctor Uzer'i in Feralas
+step
+    .goto 2548,59.61,47.00
     >>Click |cRXP_PICK_Wanted|r
     .accept 95882 >>Accept WANTED: Scoutmaster Vargas
     .maxlevel 53
 step
-    .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .accept 94744 >>Accept The Wayward Warrior
-    .target Krom'rosh
-    *The Wayward Warrior: needed for quests in Krol'dok Stronghold
-    .isQuestTurnedIn 95428
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
+    .accept 95288 >>Accept Smuggler's Paradise
+    .target Friz Frazzlespark
+    .isQuestTurnedIn 93976
+    .maxlevel 53
 step
-    .goto 2548,59.39,45.63
-    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin -95936 >>Turn in Hail the Dragonslayer
-    .target Krom'rosh
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
+    .accept 95119 >>Accept Unfriendly Competition
+    .target Wharfmaster Whizzbuzz
+    .maxlevel 53
+step
+    .goto 2548,86.60,35.27
+    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
+    >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot 8 |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
+    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
+    .complete -95119,1
+    .complete -95288,1
+    .complete -95119,2
+    .mob Eastsea Buccaneer
+    .mob Eastsea Musketeer
+    .isOnQuest 95119,95288
+    .maxlevel 53
 step
     .goto 2548,65.59,21.32
     >>Talk to |cRXP_FRIENDLY_Jezap Jinglesprocket|r in Bolder'ok
@@ -1086,31 +1121,6 @@ step
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
-    .accept 95288 >>Accept Smuggler's Paradise
-    .target Friz Frazzlespark
-    .isQuestTurnedIn 93976
-    .maxlevel 53
-step
-    .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
-    .accept 95119 >>Accept Unfriendly Competition
-    .target Wharfmaster Whizzbuzz
-    .maxlevel 53
-step
-    .goto 2548,86.36,36.98
-    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Musketeer|r (Unfriendly Competition)
-    >>Along the Eastwind Shore, north of Powderfuse Port: Kill 10 |cRXP_ENEMY_Eastsea Buccaneer|r (Unfriendly Competition)
-    >>Kill |cRXP_ENEMY_Eastsea Buccaneer|r or |cRXP_ENEMY_Eastsea Musketeer|r. Loot 8 |cRXP_LOOT_Smuggled Goods|r (Smuggler's Paradise)
-    .complete -95119,2
-    .complete -95119,1
-    .complete -95288,1
-    .mob Eastsea Musketeer
-    .mob Eastsea Buccaneer
-    .isOnQuest 95119,95288
-    .maxlevel 53
-step
-    .goto 2548,77.10,52.90
-    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .turnin -95288,1 >>Turn in Smuggler's Paradise
     .target Friz Frazzlespark
 step
@@ -1119,11 +1129,6 @@ step
     .accept 95293 >>Accept Smuggler's Special
     .target Friz Frazzlespark
     .isQuestTurnedIn 95288
-step
-    .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
-    .turnin -95119,1 >>Turn in Unfriendly Competition
-    .target Wharfmaster Whizzbuzz
 step
     .goto 2548,91.26,39.72
     >>Talk to |cRXP_FRIENDLY_Captain Bentcoin|r on the Eastwind Shore
@@ -1135,6 +1140,11 @@ step
     .accept 95294 >>Accept Smuggler's Bargain
     .target Captain Haynes
     .isQuestTurnedIn 95293
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
+    .turnin -95119,1 >>Turn in Unfriendly Competition
+    .target Wharfmaster Whizzbuzz
 step
     .goto 2548,77.10,52.90
     >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
@@ -1155,13 +1165,19 @@ step
     .turnin -95882,1 >>Turn in WANTED: Scoutmaster Vargas
     .target Neza Bloodsnout
 step
-    .goto 2548,58.13,45.32
-    >>Talk to |cRXP_FRIENDLY_Tan'jani|r in Rog'mar, in the inn
-    .accept 95033 >>Accept On the Other Side
-    .target Tan'jani
-    *On the Other Side: keep it, you turn it in when you go to Witch Doctor Uzer'i in Feralas
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
+    .accept 94744 >>Accept The Wayward Warrior
+    .target Krom'rosh
+    *The Wayward Warrior: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 95428
 step
-    .goto 2548,59.20,41.69
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
+    .turnin -95936 >>Turn in Hail the Dragonslayer
+    .target Krom'rosh
+step
+    .goto 2548,59.19,41.69
     >>Open |cRXP_PICK_Riverweed|r. Loot 12 |cRXP_LOOT_Riverweed|r (A Boar's Delight)
     .complete -94734,2
     .isOnQuest 94734

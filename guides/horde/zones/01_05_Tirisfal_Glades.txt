@@ -106,7 +106,7 @@ step
     .isOnQuest 380
     .maxlevel 8
 step
-    .goto Tirisfal Glades,24.71,59.37
+    .goto Tirisfal Glades,24.67,59.39
     >>In Night's Web Hollow: Go to |cRXP_PICK_Webbed Forsaken|r or |cRXP_PICK_Forsaken Adventurer|r and do what the quest asks, 6 times (A Light in the Darkness)
     >>Kill 8 |cRXP_ENEMY_Night Web Spider|r (Night Web's Hollow)
     .complete -98389,1
@@ -343,7 +343,7 @@ step
     .isOnQuest 99141
     .maxlevel 11
 step
-    .goto Tirisfal Glades,39.43,55.28
+    .goto Tirisfal Glades,39.42,55.28
     >>Go to |cRXP_PICK_Deathguard Veteran|r or |cRXP_PICK_Deathguard Simmer|r and do what the quest asks, 5 times (Discipline)
     .complete -99134,1
     .use 286176

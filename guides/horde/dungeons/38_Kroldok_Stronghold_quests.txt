@@ -19,11 +19,11 @@ step
     .accept 93787 >>Accept Food for the Taking
     .target Krom'rosh
 step
-    .goto 2548,45.89,80.66
-    >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
+    .goto 2548,46.26,81.77
     >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
-    .complete 93786,1
+    >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
     .complete 93787,1
+    .complete 93786,1
     .mob Meadowsbrook Farmhand
 step
     .goto 2548,59.39,45.63
@@ -52,18 +52,18 @@ step
     .accept 94680 >>Accept Twilight Missives
     .target Tran'gul
 step
-    .goto 2548,47.93,47.97
-    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    .goto 2548,47.77,47.62
     >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
-    .complete 94672,1
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
     .complete 94672,3
     .complete 94672,2
     .complete 94680,1
-    .mob Twilight Raider
+    .complete 94672,1
     .mob Twilight Neophyte
     .mob Twilight Shadowmancer
+    .mob Twilight Raider
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
@@ -92,14 +92,14 @@ step
 step
     .goto 2548,47.19,49.20
     >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
-    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
+    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     .complete 95602,1
-    .complete 95601,2
     .complete 95601,1
+    .complete 95601,2
     .mob Twilight Ritual Circle
-    .mob Twilight Ritualist
     .mob Empowered Brute
+    .mob Twilight Ritualist
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
@@ -165,18 +165,18 @@ step
     .accept 94748 >>Accept Break Their Chains
     .target Da'grosh
 step
-    .goto 2548,29.53,43.40
-    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    .goto 2548,28.05,43.30
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     >>In the Twilight's Shroud: Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
-    .complete 94745,1
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete 94745,3
-    .complete 94745,2
     .complete 94748,1
-    .mob Twilight Fanatic
+    .complete 94745,2
+    .complete 94745,1
     .mob Twilight Champion
     .mob Twilight Corrupter
+    .mob Twilight Fanatic
     .target Rog'mar Scout
 step
     .goto 2548,33.47,37.93

@@ -113,7 +113,7 @@ step
     .target Marshal Marris
     .maxlevel 27
 step
-    .goto Redridge Mountains,47.81,41.45
+    .goto Redridge Mountains,48.83,42.98
     >>In Alther's Mill: Kill 12 |cRXP_ENEMY_Greater Tarantula|r (Alther's Mill)
     >>In Alther's Mill: Go to |cRXP_PICK_Tarantula Egg|r and do what the quest asks, 6 times (Alther's Mill)
     .complete -98386,1

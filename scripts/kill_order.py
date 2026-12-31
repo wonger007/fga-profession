@@ -100,7 +100,7 @@ ORDER = {
         "Shen'dralar Ancient", "Tendris Warpwood", "Ancient Equine Spirit", "Illyanna Ravenoak", "Magister Kalendris", "Immol'thar",
         "Xorothian Dreadsteed", "Dreadsteed Spirit",
         "Prince Tortheldrin", "The Prince's Chest", "Lorekeeper Lydros", "Lorekeeper Javon", "Lorekeeper Kildrath", "Lorekeeper Mykos", "Treasure of the Shen'dralar",
-        "Guard Mol'dar", "Guard Fengus", "Knot Thimblejack", "Guard Slip'kik", "Captain Kromcrush", "King Gordok", "Stomper Kreeg",
+        "Guard Mol'dar", "Guard Fengus", "Knot Thimblejack", "Guard Slip'kik", "Captain Kromcrush", "King Gordok", "Gordok Tribute", "Stomper Kreeg",
     ),
     "The Shaper's Terrace": ("Titanosaur", "Venomridge", "Thunderhoof", "Direhorn Matriarch"),
 }

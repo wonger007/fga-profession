@@ -108,7 +108,7 @@ step
     .mob Twilight Dark Shaman
     .isOnQuest 3452
 step
-    .goto Searing Gorge,14.55,36.39
+    .goto Searing Gorge,14.55,36.40
     >>Click |cRXP_PICK_Weathered Etching|r
     .accept 81900 >>Accept The Burning Beast
     *The Burning Beast: keep it, you turn it in when you go to Bloodmage Lynnore in Blasted Lands

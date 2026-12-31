@@ -67,8 +67,12 @@ step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
-    >>Do what the quest log asks here: Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary (A Bit of Wet Work)
-    +A Bit of Wet Work: done
+    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
+    >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
+    *A Bit of Wet Work has more parts after this
+    +Done here
+    .mob Strashaz Soldier
+    .mob Strashaz Enchantress
 step
     #completewith inside3
     .goto Dustwallow Marsh,75.27,14.09
@@ -95,6 +99,14 @@ step
     >>Kill |cRXP_ENEMY_The Questioner|r. Loot |cRXP_LOOT_Ornate Shackle Key|r (The Man in the Iron Chains)
     .complete -96335,1
     .mob The Questioner
+step
+    .goto Dustwallow Marsh,75.27,14.09
+    >>|cRXP_WARN_Still inside Alcaz Prison|r
+    >>Kill |cRXP_ENEMY_Tidemistress Ca'zass|r. Loot |cRXP_LOOT_Ca'zass's Head|r (A Bit of Wet Work)
+    .complete -96381,1
+    .complete -96381,2
+    .complete -96381,3
+    .mob Tidemistress Ca'zass
 step
     #label inside3
     .goto Dustwallow Marsh,75.27,14.09
@@ -127,8 +139,12 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
-    >>Do what the quest log asks here: Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary (A Bit of Wet Work)
-    +A Bit of Wet Work: done
+    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
+    >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
+    *A Bit of Wet Work has more parts after this
+    +Done here
+    .mob Strashaz Soldier
+    .mob Strashaz Enchantress
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r

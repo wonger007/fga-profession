@@ -389,7 +389,7 @@ step
     .isQuestTurnedIn 99159
     .maxlevel 13
 step
-    .goto Dun Morogh,59.87,50.12
+    .goto Dun Morogh,59.92,50.10
     >>Open |cRXP_PICK_Sunhammer's Rifle|r. Loot |cRXP_LOOT_Sunhammer's Rifle|r (Treacherous Cold)
     .complete -99162,2
     .isOnQuest 99162
@@ -514,7 +514,7 @@ step
     .turnin -99162,1 >>Turn in Treacherous Cold
     .target Father Gavin
 step
-    .goto Ironforge,72.30,48.53
+    .goto Ironforge,72.29,48.53
     >>Click |cRXP_PICK_Misplaced Packages|r
     .accept 97263 >>Accept Your Package Has Arrived
 step

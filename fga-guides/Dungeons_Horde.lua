@@ -568,7 +568,7 @@ step
     .accept 99156 >>Accept Rear Guard Patrol
     .target Deathguard Linnea
 step
-    .goto Tirisfal Glades,82.64,44.61
+    .goto Tirisfal Glades,82.67,44.69
     >>Kill |cRXP_ENEMY_Riptear|r (elite, bring help). Loot |cRXP_LOOT_Riptear's Heart|r (Rear Guard Patrol)
     .complete 99156,1
     .mob Riptear
@@ -1223,7 +1223,7 @@ step << Undead Paladin
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step << Undead Paladin
-    .goto Silverpine Forest,49.20,86.53
+    .goto Silverpine Forest,49.22,86.54
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
     .complete 95140,1
     .complete 95140,2
@@ -1604,7 +1604,7 @@ step << Undead Paladin
     .accept 95140 >>Accept Old Fire-Eye (level 20) << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
-    .goto Silverpine Forest,49.20,86.53
+    .goto Silverpine Forest,49.22,86.54
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
     .complete 95140,1
     .complete 95140,2
@@ -2233,7 +2233,7 @@ step << Undead Paladin
     .accept 95140 >>Accept Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
-    .goto Silverpine Forest,49.20,86.53
+    .goto Silverpine Forest,49.22,86.54
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
     .complete 95140,1
     .complete 95140,2
@@ -3495,7 +3495,7 @@ step
     >>Find the Drowned City Entrance (Locating the Lost City)
     .complete 95770,1
 step
-    .goto Stranglethorn Vale,23.09,25.96
+    .goto Stranglethorn Vale,23.09,25.97
     >>Kill |cRXP_ENEMY_Brinescale Skirmisher|r. Loot 10 |cRXP_LOOT_Brinescale Trident|r (Enemies in the Water)
     .complete 95773,1
     .mob Brinescale Skirmisher
@@ -3983,11 +3983,11 @@ step
     .accept 93787 >>Accept Food for the Taking
     .target Krom'rosh
 step
-    .goto 2548,45.89,80.66
-    >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
+    .goto 2548,46.26,81.77
     >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
-    .complete 93786,1
+    >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
     .complete 93787,1
+    .complete 93786,1
     .mob Meadowsbrook Farmhand
 step
     .goto 2548,59.39,45.63
@@ -4016,18 +4016,18 @@ step
     .accept 94680 >>Accept Twilight Missives
     .target Tran'gul
 step
-    .goto 2548,47.93,47.97
-    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
+    .goto 2548,47.77,47.62
     >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
-    .complete 94672,1
+    >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
     .complete 94672,3
     .complete 94672,2
     .complete 94680,1
-    .mob Twilight Raider
+    .complete 94672,1
     .mob Twilight Neophyte
     .mob Twilight Shadowmancer
+    .mob Twilight Raider
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
@@ -4056,14 +4056,14 @@ step
 step
     .goto 2548,47.19,49.20
     >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
-    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
+    >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
     .complete 95602,1
-    .complete 95601,2
     .complete 95601,1
+    .complete 95601,2
     .mob Twilight Ritual Circle
-    .mob Twilight Ritualist
     .mob Empowered Brute
+    .mob Twilight Ritualist
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
@@ -4129,18 +4129,18 @@ step
     .accept 94748 >>Accept Break Their Chains
     .target Da'grosh
 step
-    .goto 2548,29.53,43.40
-    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    .goto 2548,28.05,43.30
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
-    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     >>In the Twilight's Shroud: Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
-    .complete 94745,1
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     .complete 94745,3
-    .complete 94745,2
     .complete 94748,1
-    .mob Twilight Fanatic
+    .complete 94745,2
+    .complete 94745,1
     .mob Twilight Champion
     .mob Twilight Corrupter
+    .mob Twilight Fanatic
     .target Rog'mar Scout
 step
     .goto 2548,33.47,37.93
@@ -5510,7 +5510,7 @@ step << Rogue
     +I'm in Kalimdor
 step << Rogue
     #label travel16
-    .goto Azshara,47.37,29.62
+    .goto Azshara,47.58,30.33
     >>Next stop: |cRXP_PICK_Azshara|r
     >>Nearest flight point: |cRXP_PICK_Valormok, Azshara|r
     >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
@@ -6057,7 +6057,7 @@ step
     .accept 86792 >>Accept Thinning Their Forces
     .target Korsa
 step
-    .goto Azshara,64.22,17.72
+    .goto Azshara,64.28,17.73
     >>Kill 6 |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
     >>Kill 4 |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
     >>Kill 2 |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
@@ -7889,7 +7889,7 @@ step
     #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
     >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot 10 |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
     .complete -4735,1
     .complete -5166,2
@@ -7931,7 +7931,7 @@ step
     #label travel11
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
     >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot 10 |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
     .complete -4735,1
     .complete -5166,2
@@ -8398,7 +8398,7 @@ step
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
 step << Paladin
-    .goto Thunder Bluff,25.37,14.65
+    .goto Thunder Bluff,25.37,14.66
     >>Next stop: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Alodan the Hopeful|r
@@ -8467,7 +8467,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
     .complete -4735,1
     .use 12287
 step << Warlock
@@ -8491,13 +8491,11 @@ step
     >>Nearest flight point: |cRXP_PICK_Light's Hope Chapel, Eastern Plaguelands|r
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin 5522 >>Turn in Leonid Barthalomew
-    .accept 5531 >>Accept Betina Bigglezink (level 57)
     .target Leonid Barthalomew the Revered
 step
     #label travel3
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5531 >>Turn in Betina Bigglezink
     .accept 5529 >>Accept Plagued Hatchlings (level 55)
     .accept 4771 >>Accept Dawn's Gambit (level 57)
     .target Betina Bigglezink
@@ -8770,7 +8768,7 @@ step << Shaman
     .turnin 7667 >>Turn in Material Assistance << Shaman
     .accept 7668 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Sagorne Creststrider
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     #completewith travel13
     .goto Tirisfal Glades,61.78,59.18,-1
     .goto Stranglethorn Vale,31.43,29.91,-1
@@ -8778,13 +8776,15 @@ step << Paladin/Priest/Rogue
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     #label travel13
     .goto 2482,68.50,47.75
     >>Next stop: |cRXP_PICK_Mount Hyjal|r
     >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99036 >>Accept The Path of Frost (level 60) << Warrior/Shaman/Warlock
     .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
+    .accept 99042 >>Accept The Path of Frost (level 60) << Hunter/Mage/Druid
     .target Loren Ravenlock
 step
     #completewith travel14
@@ -8845,7 +8845,9 @@ step
     .accept 7668,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
     .accept 97185,1 >>Justice and Retribution << Paladin
+    .accept 99036,1 >>The Path of Frost << Warrior/Shaman/Warlock
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    .accept 99042,1 >>The Path of Frost << Hunter/Mage/Druid
     +Ready to enter Scholomance
 step
     #completewith inside3
@@ -8862,14 +8864,26 @@ step << Warlock
     .complete -7629,1
     .use 18688
     .target J'eevee
-step << Paladin/Priest/Rogue
+step << Shaman/Warlock/Warrior
     #completewith inside4
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Harbinger|r. Check the quest log for where (The Path of Frost)
+    .complete -99036,1
+step << Paladin/Priest/Rogue
+    #completewith inside5
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
+step << Druid/Hunter/Mage
+    #completewith inside6
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Warden|r. Check the quest log for where (The Path of Frost)
+    .complete -99042,1
 step << Paladin
-    #completewith inside5
+    #completewith inside7
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Spirit of Retribution|r. Check the quest log for where (Justice and Retribution)
@@ -8884,7 +8898,7 @@ step
     >>Open |cRXP_PICK_The Deed to Southshore|r. Loot |cRXP_LOOT_The Deed to Southshore|r (Barov Family Fortune)
     .complete -5341,3
 step
-    #label inside5
+    #label inside7
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Tarren Mill|r. Loot |cRXP_LOOT_The Deed to Tarren Mill|r (Barov Family Fortune)
@@ -8933,11 +8947,23 @@ step
     .complete -4771,2
     .use 12368
     .mob Vectus
+step << Shaman/Warlock/Warrior
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
+    .complete -99036,2
+    .mob Ras Frostwhisper
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
     .complete -99039,2
+    .mob Ras Frostwhisper
+step << Druid/Hunter/Mage
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
+    .complete -99042,2
     .mob Ras Frostwhisper
 step
     .goto Western Plaguelands,69.70,73.20
@@ -8964,13 +8990,29 @@ step
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     .complete -5341,2
-step << Paladin/Priest/Rogue
+step << Shaman/Warlock/Warrior
     #label inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
     >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
+    .complete -99036,3
+    .mob Darkmaster Gandling
+step << Paladin/Priest/Rogue
+    #label inside5
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
+    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
     .complete -99039,3
+    .mob Darkmaster Gandling
+step << Druid/Hunter/Mage
+    #label inside6
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
+    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
+    .complete -99042,3
     .mob Darkmaster Gandling
 step
     .goto Western Plaguelands,69.70,73.20
@@ -8985,11 +9027,21 @@ step << Warlock
     .complete -7629,1
     .use 18688
     .target J'eevee
+step << Shaman/Warlock/Warrior
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Harbinger|r. Check the quest log for where (The Path of Frost)
+    .complete -99036,1
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
+step << Druid/Hunter/Mage
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Warden|r. Check the quest log for where (The Path of Frost)
+    .complete -99042,1
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -9155,7 +9207,7 @@ step << Shaman
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
     .turnin 7668 >>Turn in The Darkreaver Menace << Shaman
     .target Sagorne Creststrider
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     #completewith travel17
     .goto Tirisfal Glades,61.78,59.18,-1
     .goto Stranglethorn Vale,31.43,29.91,-1
@@ -9163,13 +9215,15 @@ step << Paladin/Priest/Rogue
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     #label travel17
     .goto 2482,68.50,47.75
     >>Next stop: |cRXP_PICK_Mount Hyjal|r
     >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99036 >>Turn in The Path of Frost << Warrior/Shaman/Warlock
     .turnin 99039 >>Turn in The Path of Frost << Paladin/Rogue/Priest
+    .turnin 99042 >>Turn in The Path of Frost << Hunter/Mage/Druid
     .target Loren Ravenlock
 ]])
 
@@ -9456,7 +9510,7 @@ step
     .accept 5845 >>Accept Of Lost Honor
     .target Tirion Fordring
 step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
+    .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .accept 84318 >>Accept Oi! (level 54) << Paladin
     .target Orthas
@@ -9465,7 +9519,7 @@ step << Paladin
     >>Open |cRXP_PICK_Orthas's Hammer|r. Loot |cRXP_LOOT_Ornate Warhammer|r (Oi!)
     .complete 84318,1
 step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
+    .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84318 >>Turn in Oi! << Paladin
     .accept 84319 >>Accept Oh No Ye Don't! (level 54) << Paladin
@@ -9541,7 +9595,7 @@ step
     .accept 6163 >>Accept Ramstein (level 56)
     .target Nathanos Blightcaller
 step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
+    .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
@@ -10100,7 +10154,7 @@ step << Warlock
     .complete 7625,1
     .target Ur'dan
 step << Paladin
-    .goto Thunder Bluff,25.37,14.65
+    .goto Thunder Bluff,25.37,14.66
     >>Next stop: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Alodan the Hopeful|r
@@ -10294,6 +10348,18 @@ step
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Next stop: |cRXP_PICK_Mount Hyjal|r
+    >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99008 >>Accept Blood Pact (level 60) << Hunter/Mage/Druid
+    .accept 99010 >>Accept Blood Pact (level 60) << Paladin/Rogue/Priest
+    .accept 99015 >>Accept Blood Pact (level 60) << Warrior/Shaman/Warlock
+    .accept 99027 >>Accept A Kingly Tribute (level 60) << Warrior/Shaman/Warlock
+    .accept 99030 >>Accept A Kingly Tribute (level 60) << Paladin/Rogue/Priest
+    .accept 99033 >>Accept A Kingly Tribute (level 60) << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step
     .goto Feralas,76.91,37.35
     >>Next stop: |cRXP_PICK_Feralas|r
@@ -10350,6 +10416,12 @@ step
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
     .accept 97182,1 >>An Offering of Vengeance << Paladin
+    .accept 99008,1 >>Blood Pact << Hunter/Mage/Druid
+    .accept 99010,1 >>Blood Pact << Paladin/Rogue/Priest
+    .accept 99015,1 >>Blood Pact << Warrior/Shaman/Warlock
+    .accept 99027,1 >>A Kingly Tribute << Warrior/Shaman/Warlock
+    .accept 99030,1 >>A Kingly Tribute << Paladin/Rogue/Priest
+    .accept 99033,1 >>A Kingly Tribute << Hunter/Mage/Druid
     *Next, outside the instance: An Offering of Vengeance << Paladin
     +I have all the quests for Dire Maul
 step << Paladin
@@ -10387,6 +10459,12 @@ step
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
     .accept 97182,1 >>An Offering of Vengeance << Paladin
+    .accept 99008,1 >>Blood Pact << Hunter/Mage/Druid
+    .accept 99010,1 >>Blood Pact << Paladin/Rogue/Priest
+    .accept 99015,1 >>Blood Pact << Warrior/Shaman/Warlock
+    .accept 99027,1 >>A Kingly Tribute << Warrior/Shaman/Warlock
+    .accept 99030,1 >>A Kingly Tribute << Paladin/Rogue/Priest
+    .accept 99033,1 >>A Kingly Tribute << Hunter/Mage/Druid
     *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Paladin/Warrior only), Blessed Arcanite Barding (Paladin only)
     +Ready to enter Dire Maul
 step
@@ -10407,6 +10485,38 @@ step << Warlock
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
+step << Druid/Hunter/Mage
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Warden|r. Check the quest log for where (Blood Pact)
+    .complete -99008,1
+step << Paladin/Priest/Rogue
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Sentinel|r. Check the quest log for where (Blood Pact)
+    .complete -99010,1
+step << Shaman/Warlock/Warrior
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Harbinger|r. Check the quest log for where (Blood Pact)
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Harbinger|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99015,1
+    .complete -99027,1
+step << Paladin/Priest/Rogue
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Sentinel|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99030,1
+step << Druid/Hunter/Mage
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Warden|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99033,1
 step
     #completewith inside1
     .goto Feralas,59.20,45.10
@@ -10458,6 +10568,27 @@ step
     >>Kill the guardians of all five pylons first: that takes down the force field around him
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     .complete -7461,1
+    .mob Immol'thar
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
+    >>Kill |cRXP_ENEMY_Immol'thar|r. Loot |cRXP_LOOT_Blood of Immol'thar|r (Blood Pact)
+    .complete -99008,2
+    .mob Immol'thar
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
+    >>Kill |cRXP_ENEMY_Immol'thar|r. Loot |cRXP_LOOT_Blood of Immol'thar|r (Blood Pact)
+    .complete -99010,2
+    .mob Immol'thar
+step << Shaman/Warlock/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
+    >>Kill |cRXP_ENEMY_Immol'thar|r. Loot |cRXP_LOOT_Blood of Immol'thar|r (Blood Pact)
+    .complete -99015,2
     .mob Immol'thar
 step << Warlock
     .goto Feralas,59.20,45.10
@@ -10710,6 +10841,24 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
     .turnin 7703 >>Turn in Unfinished Gordok Business
     .target Captain Kromcrush
+step << Shaman/Warlock/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>The chest appears once King Gordok is dead
+    >>Open |cRXP_PICK_Gordok Tribute|r. Loot |cRXP_LOOT_Crown Jewels of Eldre'Thalas|r (A Kingly Tribute)
+    .complete -99027,2
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>The chest appears once King Gordok is dead
+    >>Open |cRXP_PICK_Gordok Tribute|r. Loot |cRXP_LOOT_Crown Jewels of Eldre'Thalas|r (A Kingly Tribute)
+    .complete -99030,2
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>The chest appears once King Gordok is dead
+    >>Open |cRXP_PICK_Gordok Tribute|r. Loot |cRXP_LOOT_Crown Jewels of Eldre'Thalas|r (A Kingly Tribute)
+    .complete -99033,2
 step
     #label inside4
     .goto Feralas,59.20,45.10
@@ -10735,6 +10884,33 @@ step << Warlock
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Warden|r. Check the quest log for where (Blood Pact)
+    .complete -99008,1
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Sentinel|r. Check the quest log for where (Blood Pact)
+    .complete -99010,1
+step << Shaman/Warlock/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Harbinger|r. Check the quest log for where (Blood Pact)
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Harbinger|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99015,1
+    .complete -99027,1
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Sentinel|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99030,1
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Warden|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99033,1
 step
     .goto Feralas,74.40,44.00
     >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r at Camp Mojache
@@ -10788,6 +10964,27 @@ step << Paladin
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
     .turnin 97183 >>Turn in Blessed Arcanite Barding << Paladin
     .target Danitha Morr
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    #completewith travel18
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
+    +I'm in Kalimdor
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    #label travel18
+    .goto 2482,68.50,47.75
+    >>Next stop: |cRXP_PICK_Mount Hyjal|r
+    >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99008 >>Turn in Blood Pact << Hunter/Mage/Druid
+    .turnin 99010 >>Turn in Blood Pact << Paladin/Rogue/Priest
+    .turnin 99015 >>Turn in Blood Pact << Warrior/Shaman/Warlock
+    .turnin 99027 >>Turn in A Kingly Tribute << Warrior/Shaman/Warlock
+    .turnin 99030 >>Turn in A Kingly Tribute << Paladin/Rogue/Priest
+    .turnin 99033 >>Turn in A Kingly Tribute << Hunter/Mage/Druid
+    .target Loren Ravenlock
 ]])
 
 -- Source: guides/horde/dungeons/55_The_Shapers_Terrace_quests.txt
@@ -10811,6 +11008,10 @@ step
     .goto Undercity,48.82,69.28
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_The quests for The Shaper's Terrace, and those before them, open between level 55 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 95926 >>Accept The Dark Crystal
     .target Master Apothecary Faranell
@@ -10828,6 +11029,15 @@ step
     >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Next stop: |cRXP_PICK_Mount Hyjal|r
+    >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99019 >>Accept Heart of Flesh, Heart of Stone (level 60) << Warrior/Shaman/Warlock
+    .accept 99020 >>Accept Heart of Flesh, Heart of Stone (level 60) << Hunter/Mage/Druid
+    .accept 99025 >>Accept Heart of Flesh, Heart of Stone (level 60) << Paladin/Rogue/Priest
+    .target Loren Ravenlock
 step
     .goto Mulgore,34.97,22.08
     >>Next stop: |cRXP_PICK_Mulgore|r
@@ -10843,10 +11053,61 @@ step
     .accept 95926,1 >>The Dark Crystal
     .accept 95928,1 >>Crystalline Elements
     .accept 97049,1 >>Essence of Seeping Slimes
+    .accept 99019,1 >>Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
+    .accept 99020,1 >>Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
+    .accept 99025,1 >>Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
     +Ready to enter The Shaper's Terrace
-step
+step << Shaman/Warlock/Warrior
+    #completewith inside1
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,1
+    .complete -99019,3
+    .mob Nanaya
+step << Druid/Hunter/Mage
+    #completewith inside2
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,1
+    .complete -99020,3
+    .mob Nanaya
+step << Paladin/Priest/Rogue
+    #completewith inside3
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,1
+    .complete -99025,3
+    .mob Nanaya
+step << Shaman/Warlock/Warrior
+    #label inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,2
+    .mob Direhorn Matriarch
+step << Druid/Hunter/Mage
+    #label inside2
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,2
+    .mob Direhorn Matriarch
+step << Paladin/Priest/Rogue
+    #label inside3
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,2
+    .mob Direhorn Matriarch
+step
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
     >>Open |cRXP_PICK_Drained Crystal Fragment|r. Loot |cRXP_LOOT_Drained Crystal Fragment|r (The Dark Crystal)
     >>Open |cRXP_PICK_Fiery Crystal Fragment|r. Loot |cRXP_LOOT_Fiery Crystal|r (Crystalline Elements)
     >>Open |cRXP_PICK_Charged Crystal Fragment|r. Loot |cRXP_LOOT_Charged Crystal|r (Crystalline Elements)
@@ -10860,6 +11121,30 @@ step
     .complete -95928,4
     .complete -97049,1
     .mob Seeping Slime
+step << Shaman/Warlock/Warrior
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,1
+    .complete -99019,3
+    .mob Nanaya
+step << Druid/Hunter/Mage
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,1
+    .complete -99020,3
+    .mob Nanaya
+step << Paladin/Priest/Rogue
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,1
+    .complete -99025,3
+    .mob Nanaya
 step
     #label travel2
     .goto Mulgore,34.97,22.08
@@ -10888,4 +11173,22 @@ step
     >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
     .turnin 97049 >>Turn in Essence of Seeping Slimes
     .target Chemist Fuely
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    #completewith travel4
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
+    +I'm in Kalimdor
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    #label travel4
+    .goto 2482,68.50,47.75
+    >>Next stop: |cRXP_PICK_Mount Hyjal|r
+    >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99019 >>Turn in Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
+    .turnin 99020 >>Turn in Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
+    .turnin 99025 >>Turn in Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
+    .target Loren Ravenlock
 ]])

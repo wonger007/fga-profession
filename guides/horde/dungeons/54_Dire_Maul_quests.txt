@@ -105,7 +105,7 @@ step << Warlock
     .complete 7625,1
     .target Ur'dan
 step << Paladin
-    .goto Thunder Bluff,25.37,14.65
+    .goto Thunder Bluff,25.37,14.66
     >>Talk to |cRXP_FRIENDLY_Alodan the Hopeful|r
     .accept 97174 >>Accept A Worthy Endeavor (level 60) << Paladin
     .target Alodan the Hopeful
@@ -215,6 +215,16 @@ step << Paladin
     .turnin 97180 >>Turn in Ott's Finest Work << Paladin
     .accept 97182 >>Accept An Offering of Vengeance (level 60) << Paladin
     .target Danitha Morr
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99008 >>Accept Blood Pact (level 60) << Hunter/Mage/Druid
+    .accept 99010 >>Accept Blood Pact (level 60) << Paladin/Rogue/Priest
+    .accept 99015 >>Accept Blood Pact (level 60) << Warrior/Shaman/Warlock
+    .accept 99027 >>Accept A Kingly Tribute (level 60) << Warrior/Shaman/Warlock
+    .accept 99030 >>Accept A Kingly Tribute (level 60) << Paladin/Rogue/Priest
+    .accept 99033 >>Accept A Kingly Tribute (level 60) << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step
     .goto Feralas,76.91,37.35
     >>Talk to |cRXP_FRIENDLY_Azj'Tordin|r at the Lariss Pavilion
@@ -258,6 +268,12 @@ step
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
     .accept 97182,1 >>An Offering of Vengeance << Paladin
+    .accept 99008,1 >>Blood Pact << Hunter/Mage/Druid
+    .accept 99010,1 >>Blood Pact << Paladin/Rogue/Priest
+    .accept 99015,1 >>Blood Pact << Warrior/Shaman/Warlock
+    .accept 99027,1 >>A Kingly Tribute << Warrior/Shaman/Warlock
+    .accept 99030,1 >>A Kingly Tribute << Paladin/Rogue/Priest
+    .accept 99033,1 >>A Kingly Tribute << Hunter/Mage/Druid
     *Next, outside the instance: An Offering of Vengeance << Paladin
     +I have all the quests for Dire Maul
 step << Paladin
@@ -275,6 +291,12 @@ step
     .accept 7581,1 >>The Prison's Bindings << Warlock
     .accept 7631,1 >>Dreadsteed of Xoroth << Warlock
     .accept 97182,1 >>An Offering of Vengeance << Paladin
+    .accept 99008,1 >>Blood Pact << Hunter/Mage/Druid
+    .accept 99010,1 >>Blood Pact << Paladin/Rogue/Priest
+    .accept 99015,1 >>Blood Pact << Warrior/Shaman/Warlock
+    .accept 99027,1 >>A Kingly Tribute << Warrior/Shaman/Warlock
+    .accept 99030,1 >>A Kingly Tribute << Paladin/Rogue/Priest
+    .accept 99033,1 >>A Kingly Tribute << Hunter/Mage/Druid
     *You get these inside: The Gordok Ogre Suit, Free Knot!, The Gordok Taste Test, The Madness Within, Unfinished Gordok Business, The Treasure of the Shen'dralar, Garona: A Study on Stealth and Treachery (Rogue only), Codex of Defense (Warrior only), The Arcanist's Cookbook (Mage only), The Light and How To Swing It (Paladin only), Harnessing Shadows (Warlock only), The Greatest Race of Hunters (Hunter only), Holy Bologna: What the Light Won't Tell You (Priest only), Frost Shock and You (Shaman only), The Emerald Dream... (Druid only), Arcane Refreshment (Mage only), Nostro's Compendium (Warrior/Paladin only), The Forging of Quel'Serrar (Paladin/Warrior only), Blessed Arcanite Barding (Paladin only)
     +Ready to enter Dire Maul
 step
@@ -295,6 +317,38 @@ step << Warlock
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
+step << Druid/Hunter/Mage
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Warden|r. Check the quest log for where (Blood Pact)
+    .complete -99008,1
+step << Paladin/Priest/Rogue
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Sentinel|r. Check the quest log for where (Blood Pact)
+    .complete -99010,1
+step << Shaman/Warlock/Warrior
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Harbinger|r. Check the quest log for where (Blood Pact)
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Harbinger|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99015,1
+    .complete -99027,1
+step << Paladin/Priest/Rogue
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Sentinel|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99030,1
+step << Druid/Hunter/Mage
+    #completewith inside4
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Along the way in Dire Maul|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Warden|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99033,1
 step
     #completewith inside1
     .goto Feralas,59.20,45.10
@@ -346,6 +400,27 @@ step
     >>Kill the guardians of all five pylons first: that takes down the force field around him
     >>Kill |cRXP_ENEMY_Immol'thar|r (The Madness Within)
     .complete -7461,1
+    .mob Immol'thar
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
+    >>Kill |cRXP_ENEMY_Immol'thar|r. Loot |cRXP_LOOT_Blood of Immol'thar|r (Blood Pact)
+    .complete -99008,2
+    .mob Immol'thar
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
+    >>Kill |cRXP_ENEMY_Immol'thar|r. Loot |cRXP_LOOT_Blood of Immol'thar|r (Blood Pact)
+    .complete -99010,2
+    .mob Immol'thar
+step << Shaman/Warlock/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>Kill the guardians of all five pylons first: that takes down the force field around him
+    >>Kill |cRXP_ENEMY_Immol'thar|r. Loot |cRXP_LOOT_Blood of Immol'thar|r (Blood Pact)
+    .complete -99015,2
     .mob Immol'thar
 step << Warlock
     .goto Feralas,59.20,45.10
@@ -598,6 +673,24 @@ step
     >>Talk to |cRXP_FRIENDLY_Captain Kromcrush|r
     .turnin 7703 >>Turn in Unfinished Gordok Business
     .target Captain Kromcrush
+step << Shaman/Warlock/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>The chest appears once King Gordok is dead
+    >>Open |cRXP_PICK_Gordok Tribute|r. Loot |cRXP_LOOT_Crown Jewels of Eldre'Thalas|r (A Kingly Tribute)
+    .complete -99027,2
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>The chest appears once King Gordok is dead
+    >>Open |cRXP_PICK_Gordok Tribute|r. Loot |cRXP_LOOT_Crown Jewels of Eldre'Thalas|r (A Kingly Tribute)
+    .complete -99030,2
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Still inside Dire Maul|r
+    >>The chest appears once King Gordok is dead
+    >>Open |cRXP_PICK_Gordok Tribute|r. Loot |cRXP_LOOT_Crown Jewels of Eldre'Thalas|r (A Kingly Tribute)
+    .complete -99033,2
 step
     #label inside4
     .goto Feralas,59.20,45.10
@@ -623,6 +716,33 @@ step << Warlock
     .mob Wildspawn Satyr
     .mob Wildspawn Rogue
     .mob Wildspawn Trickster
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Warden|r. Check the quest log for where (Blood Pact)
+    .complete -99008,1
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Sentinel|r. Check the quest log for where (Blood Pact)
+    .complete -99010,1
+step << Shaman/Warlock/Warrior
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Gloves of the Harbinger|r. Check the quest log for where (Blood Pact)
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Harbinger|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99015,1
+    .complete -99027,1
+step << Paladin/Priest/Rogue
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Sentinel|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99030,1
+step << Druid/Hunter/Mage
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Leggings of the Warden|r. Check the quest log for where (A Kingly Tribute)
+    .complete -99033,1
 step
     .goto Feralas,74.40,44.00
     >>Talk to |cRXP_FRIENDLY_Sage Korolusk|r at Camp Mojache
@@ -653,3 +773,13 @@ step << Paladin
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
     .turnin 97183 >>Turn in Blessed Arcanite Barding << Paladin
     .target Danitha Morr
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99008 >>Turn in Blood Pact << Hunter/Mage/Druid
+    .turnin 99010 >>Turn in Blood Pact << Paladin/Rogue/Priest
+    .turnin 99015 >>Turn in Blood Pact << Warrior/Shaman/Warlock
+    .turnin 99027 >>Turn in A Kingly Tribute << Warrior/Shaman/Warlock
+    .turnin 99030 >>Turn in A Kingly Tribute << Paladin/Rogue/Priest
+    .turnin 99033 >>Turn in A Kingly Tribute << Hunter/Mage/Druid
+    .target Loren Ravenlock

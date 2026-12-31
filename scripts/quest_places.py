@@ -40,7 +40,6 @@ PLACES = {
     92745: {1: "in the Jangolode Mine", 2: "in the Gold Coast Quarry"},
     92850: "in the Shriekling Den",
     94489: {1: "in the Nightfang Den"},
-    95273: "at the bottom of Deadwood Den",
     95427: "in the Sunnyglade cave",
     95562: "in the caves beneath Sunnyglade",
     95602: "in the caves underneath Sunnyglade",

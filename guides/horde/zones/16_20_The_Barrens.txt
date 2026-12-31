@@ -436,7 +436,7 @@ step
     .target Mankrik
     .maxlevel 26
 step
-    .goto The Barrens,50.92,49.65
+    .goto The Barrens,50.93,49.53
     >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot 4 |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
     .complete -95774,1
     .mob Razormane Raider

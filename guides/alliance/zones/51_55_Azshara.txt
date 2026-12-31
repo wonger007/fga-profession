@@ -40,7 +40,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
     .accept 88813 >>Accept The Head of the Serpent
     .target Commander Truesong
-    *Only if you have done Preserving Eldarath (88809, in the 48-50 guide)
+    *Only if you have done Preserving Eldarath (88809, in the 50 guide)
     .isQuestTurnedIn 88809
 step
     .goto Azshara,11.81,78.36
@@ -60,7 +60,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
     .accept 89038 >>Accept A Monumental Task
     .target Saria Fairmoon
-    *Only if you have done Murloc Thieves (89037, in the 48-50 guide)
+    *Only if you have done Murloc Thieves (89037, in the 50 guide)
     .isQuestTurnedIn 89037
 step
     .goto Azshara,71.20,89.47
@@ -73,19 +73,16 @@ step
     .accept 86792 >>Accept Thinning Their Forces
     .target Korsa
     *Thinning Their Forces: needed for quests in Blackmaw Hold
-    *Only if you have done Missing Blackmaw Scouts (86791, in the 48-50 guide)
+    *Only if you have done Missing Blackmaw Scouts (86791, in the 50 guide)
     .isQuestTurnedIn 86791
 step
-    .goto Azshara,64.22,17.72
+    .goto Azshara,64.28,17.73
     >>Kill 6 |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
     >>Kill 4 |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
-    >>Kill 2 |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
     .complete 86792,1
     .complete 86792,2
-    .complete 86792,3
     .mob Legashi Hellraiser
     .mob Legashi Soulstealer
-    .mob Legashi Blackguard
     .isOnQuest 86792
 step
     .goto Azshara,66.75,18.80
@@ -94,6 +91,12 @@ step
     .use 235518
     .target Prince Halanox
     .isOnQuest 86814
+step
+    .goto Azshara,65.90,16.83
+    >>Kill 2 |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
+    .complete 86792,3
+    .mob Legashi Blackguard
+    .isOnQuest 86792
 step
     .goto Azshara,66.58,14.58
     >>Talk to |cRXP_FRIENDLY_Graal|r
@@ -106,21 +109,21 @@ step
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86796 >>Turn in Later, Satyr
-    .target Korsa
-step
-    .goto Azshara,63.01,21.43
-    >>Talk to |cRXP_FRIENDLY_Korsa|r
     .turnin 86792 >>Turn in Thinning Their Forces
     .target Korsa
     .isOnQuest 86792
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
+    .turnin 86796 >>Turn in Later, Satyr
+    .target Korsa
+step
+    .goto Azshara,63.01,21.43
+    >>Talk to |cRXP_FRIENDLY_Korsa|r
     .accept 86797 >>Accept Return to Rageroar
     .target Korsa
     *Return to Rageroar: needed for quests in Blackmaw Hold
-    *Only if you have done Master Feardred (86777, in the 48-50 guide)
+    *Only if you have done Master Feardred (86777, in the 50 guide)
     .isQuestTurnedIn 86777
 step
     .goto Azshara,35.80,26.40

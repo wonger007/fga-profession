@@ -135,7 +135,7 @@ step
     .isOnQuest 93737
     .maxlevel 14
 step
-    .goto 2521,57.95,32.19
+    .goto 2521,57.95,32.18
     >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Wind Hollow|r. Loot 10 |cRXP_LOOT_Wind Hollow Essence|r (Unwelcome Spirits)
     *Unwelcome Spirits: Wind Hollow is level 10. Bring help, or come back at level 8
     .complete -93736,1
@@ -149,7 +149,7 @@ step
     .isOnQuest 93737
     .maxlevel 14
 step
-    .goto 2521,51.99,58.21
+    .goto 2521,51.98,58.23
     >>Kill |cRXP_ENEMY_Windsong Crawler|r. Loot 6 |cRXP_LOOT_Windsong Crawler Meat|r (Crab Season)
     .complete -93317,1
     .mob Windsong Crawler
@@ -189,10 +189,20 @@ step
     .target Aamelia Windfield
     .maxlevel 14
 step
-    .goto 2521,46.60,80.70
-    >>At the Windfield Orchard: Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
-    +Make Yourself Useful: part 1 done
+    .goto 2521,47.14,81.05
+    >>At the Windfield Orchard: Kill 5 |cRXP_ENEMY_Hungry Bandit|r (Make Yourself Useful)
+    +Make Yourself Useful: part 2 done
+    .mob Hungry Bandit
     .isOnQuest 92682
+    .maxlevel 14
+step
+    .goto 2521,50.72,77.55
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Ornery Galestrider|r. Loot 7 |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (Ornery Ornery Galestriders)
+    >>In the Gustberry Lowlands: Open |cRXP_PICK_Flutterfly Dust|r. Loot 5 |cRXP_LOOT_Flutterfly Dust|r (Flutterfly Dust)
+    .complete -92684,1
+    .complete -92683,1
+    .mob Ornery Galestrider
+    .isOnQuest 92684,92683
     .maxlevel 14
 step
     .goto 2521,48.87,78.25
@@ -200,20 +210,10 @@ step
     .accept 92698 >>Accept What Is My Purpose?
     .target Malfunctioning Cyclone Construct
 step
-    .goto 2521,50.40,77.60
-    >>In the Gustberry Lowlands: Open |cRXP_PICK_Flutterfly Dust|r. Loot 5 |cRXP_LOOT_Flutterfly Dust|r (Flutterfly Dust)
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Ornery Galestrider|r. Loot 7 |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (Ornery Ornery Galestriders)
-    .complete -92683,1
-    .complete -92684,1
-    .mob Ornery Galestrider
-    .isOnQuest 92683,92684
-    .maxlevel 14
-step
-    .goto 2521,47.68,80.95
-    >>At the Windfield Orchard: Kill 5 |cRXP_ENEMY_Hungry Bandit|r (Make Yourself Useful)
+    .goto 2521,46.60,80.70
+    >>At the Windfield Orchard: Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
     .complete -92682,1
     .complete -92682,2
-    .mob Hungry Bandit
     .isOnQuest 92682
     .maxlevel 14
 step
@@ -393,7 +393,7 @@ step
     .isQuestTurnedIn 93320
     .maxlevel 16
 step
-    .goto 2521,65.49,67.52
+    .goto 2521,65.48,67.49
     >>In the Gustberry Lowlands: Kill 8 |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
     >>In the Gustberry Lowlands: Kill 4 |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
     .complete -92642,2
@@ -403,12 +403,10 @@ step
     .isOnQuest 92642
     .maxlevel 16
 step
-    .goto 2521,65.75,66.93
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Brawler|r, |cRXP_ENEMY_Al'Aketh Healer|r or |cRXP_ENEMY_Commander Belguilos|r (Breaking the Breaker)
+    .goto 2521,65.58,65.62
+    >>In the Gustberry Lowlands: Go to |cRXP_PICK_Commander Belguilos|r and do what the quest asks (Breaking the Breaker)
     .complete -92645,1
-    .mob Al'Aketh Brawler
-    .mob Al'Aketh Healer
-    .mob Commander Belguilos
+    .target Commander Belguilos
     .isOnQuest 92645
     .maxlevel 16
 step
@@ -519,7 +517,7 @@ step
     .target Elegael Thornpaw
     .maxlevel 16
 step
-    .goto 2521,57.08,39.59
+    .goto 2521,57.10,39.77
     >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
     .complete -94486,1
     .mob Shadowgale Shriekling
@@ -539,7 +537,7 @@ step
     .isOnQuest 94896
     .maxlevel 16
 step
-    .goto 2521,63.00,37.30
+    .goto 2521,63.52,37.68
     >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
     .complete -94487,1
     .mob Al'Aketh Stormchaser
@@ -553,11 +551,11 @@ step
     .turnin -94486,1 >>Turn in Feathers for Binding
     .target Elegael Thornpaw
 step
-    .goto 2521,61.85,49.58
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
+    .goto 2521,61.86,49.59
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Spiritcaller|r, |cRXP_ENEMY_Al'Aketh Guardian|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
     .complete -93740,1
-    .mob Al'Aketh Guardian
     .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Guardian
     .mob Al'Aketh Blademaster
     .isOnQuest 93740
     .maxlevel 16
@@ -656,16 +654,16 @@ step
 step
     .goto 2521,61.70,50.05
     >>Kill 7 |cRXP_ENEMY_Al'Aketh Spiritcaller|r (Making Our Move)
-    >>Kill 7 |cRXP_ENEMY_Al'Aketh Guardian|r (Making Our Move)
     >>Kill 7 |cRXP_ENEMY_Al'Aketh Blademaster|r (Making Our Move)
+    >>Kill 7 |cRXP_ENEMY_Al'Aketh Guardian|r (Making Our Move)
     >>Talk to |cRXP_FRIENDLY_Hyusaa Quickbreeze|r or do what the quest asks there (Making Our Move)
     .complete -92947,2
-    .complete -92947,1
     .complete -92947,3
+    .complete -92947,1
     .complete -92947,4
     .mob Al'Aketh Spiritcaller
-    .mob Al'Aketh Guardian
     .mob Al'Aketh Blademaster
+    .mob Al'Aketh Guardian
     .target Hyusaa Quickbreeze
     .isOnQuest 92947
     .maxlevel 17
@@ -766,11 +764,11 @@ step
     .isOnQuest 94488
     .maxlevel 16
 step
-    .goto 2521,61.85,49.58
-    >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 5 |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
+    .goto 2521,61.86,49.59
+    >>Kill |cRXP_ENEMY_Al'Aketh Spiritcaller|r, |cRXP_ENEMY_Al'Aketh Guardian|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 5 |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
     .complete -93165,1
-    .mob Al'Aketh Guardian
     .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Guardian
     .mob Al'Aketh Blademaster
     .isOnQuest 93165
     .maxlevel 18
@@ -803,7 +801,7 @@ step
     .isOnQuest 93160
     .maxlevel 18
 step
-    .goto 2521,57.95,32.19
+    .goto 2521,57.95,32.18
     >>In Shadowgale Forest: Kill 10 |cRXP_ENEMY_Wind Hollow|r (Free the Hollows)
     .complete -93172,1
     .mob Wind Hollow

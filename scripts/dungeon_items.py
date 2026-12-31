@@ -163,6 +163,7 @@ HOW = {
         "Immol'thar": ("Kill the guardians of all five pylons first: that takes down the force field around him", 0),
         "Xorothian Dreadsteed": (f"Do the ritual where {enemy(IMMOLTHAR)} was, once he is dead, with the {loot(JEEVEES_JAR)}, the {loot('Black Lodestone')} and the {loot('Xorothian Glyphs')}. Bring Soul Shards", 0),
         "Captain Kromcrush": ("Leave him alive. He talks to you once you wear the Gordok Ogre Suit from Knot Thimblejack", 0),
+        "Gordok Tribute": ("The chest appears once King Gordok is dead", 0),
         "Stomper Kreeg": ("Leave him alive. He talks to you once King Gordok is dead and you have become the new king", 0),
     },
     "Maraudon": {"Celebras the Redeemed": (f"Kill {enemy('Celebras the Cursed')} first: he turns into Celebras the Redeemed", 0)},

@@ -869,6 +869,17 @@ class Dungeons(unittest.TestCase):
         out = "\n".join("\n".join(step) for step in writer.write())
         self.assertLess(out.index("Before you leave The Deadmines"), out.index("+All quests"), out)
 
+    def test_a_stray_mob_far_off_does_not_move_a_dungeon_quest(self):
+        """It stays in the guide of the zone where it is picked up."""
+        for spots, home in ((1, WESTFALL), (12, 11)):
+            NPCS[60] = npc("Ghoul", 11, *((50, 50 + k / 10) for k in range(spots)))
+            NPCS[60]["spawns"][DEADMINES] = table(table(-1, -1))
+            try:
+                w = world({10: quest("Samples", 1, kill=[60], zoneOrSort=DEADMINES)})
+                self.assertEqual(home, gen.home_zone(w, 10))
+            finally:
+                del NPCS[60]
+
     def test_a_quest_that_drops_inside_belongs_to_the_dungeon(self):
         ITEMS[50] = {"name": "Letter", "class": 12, "npcDrops": table(5)}
         try:
@@ -1231,6 +1242,17 @@ class DungeonItems(unittest.TestCase):
         for faction, name in (("horde", "The_Deadmines"), ("alliance", "The_Deadmines"), ("alliance", "Shadowfang_Keep")):
             self.assertIn("free the prisoner", self.quests_guide(faction, name), (faction, name))
 
+    def test_the_gordok_tribute_comes_after_king_gordok(self):
+        order = kill_order.RANK["Dire Maul"]
+        self.assertGreater(order["Gordok Tribute"], order["King Gordok"])
+        for faction in ("horde", "alliance"):
+            text = self.quests_guide(faction, "Dire_Maul")
+            for q in (99027, 99030, 99033):
+                steps = [s for s in re.split(r"(?m)^(?=step\b)", text) if f".complete -{q},2" in s]
+                self.assertTrue(steps)
+                self.assertTrue(all("The chest appears once King Gordok is dead" in s for s in steps))
+                self.assertNotIn("#completewith", steps[0])
+
     def test_the_gordok_keys_show_in_the_north_wing(self):
         for faction in ("horde", "alliance"):
             out = self.quests_guide(faction, "Dire_Maul")
@@ -1580,8 +1602,8 @@ class Amounts(unittest.TestCase):
 
     def test_items_to_bring_have_an_amount_unless_it_is_one_or_not_known(self):
         single = {
-            "Arcanite Bar", "Azerothian Diamond", "Bolt of Woolen Cloth", "Enchanted Thorium Bar", "Frost Oil", "Golden Rod", "Gyrochronatom",
-            "Healing Potion", "Hillman's Cloak", "Lesser Invisibility Potion", "Mithril Casing", "Moonsteel Broadsword", "Moss Agate",
+            "Arcanite Bar", "Azerothian Diamond", "Bolt of Woolen Cloth", "Enchanted Thorium Bar", "Frost Oil", "Golden Rod", "Greater Eternal Essence",
+            "Gyrochronatom", "Healing Potion", "Hillman's Cloak", "Lesser Invisibility Potion", "Mithril Casing", "Moonsteel Broadsword", "Moss Agate",
             "Patterned Bronze Bracers", "Silver Bar", "Strong Troll's Blood Potion",
         }
         bare = set()

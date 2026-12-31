@@ -27,6 +27,72 @@ step
     .isQuestTurnedIn 1453
     .maxlevel 41
 step
+    .goto Desolace,66.44,11.82
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
+    .accept 1437 >>Accept Vahlarriel's Search
+    .target Vahlarriel Demonslayer
+step
+    .goto Desolace,77.34,20.35
+    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot 10 |cRXP_LOOT_Hatefury Claw|r (Reagents for Reclaimers Inc.)
+    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot 10 |cRXP_LOOT_Hatefury Horn|r (Reagents for Reclaimers Inc.)
+    .complete -1458,1
+    .complete -1458,2
+    .mob Hatefury Hellcaller
+    .mob Hatefury Rogue
+    .mob Hatefury Shadowstalker
+    .isOnQuest 1458
+    .maxlevel 41
+step
+    .goto Desolace,56.52,17.84
+    >>Click |cRXP_PICK_Malem Chest|r
+    .turnin 1437 >>Turn in Vahlarriel's Search
+    .accept 1465 >>Accept Vahlarriel's Search
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
+    .accept 5741 >>Accept Sceptre of Light
+    .target Azore Aldamort
+    .maxlevel 41
+step
+    .goto Desolace,36.07,30.41
+    >>Click |cRXP_PICK_Rackmore's Log|r
+    .accept 6161 >>Accept Claim Rackmore's Treasure!
+    .maxlevel 45
+step
+    .goto Desolace,33.02,31.10
+    >>Kill |cRXP_ENEMY_Drysnap Crawler|r or |cRXP_ENEMY_Drysnap Pincer|r. Loot |cRXP_LOOT_Rackmore's Silver Key|r (Claim Rackmore's Treasure!)
+    .complete -6161,1
+    .mob Drysnap Crawler
+    .mob Drysnap Pincer
+    .isOnQuest 6161
+    .maxlevel 45
+step
+    .goto Desolace,34.55,23.24
+    >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
+    .complete -6161,2
+    .mob Slitherblade Naga
+    .mob Slitherblade Warrior
+    .mob Slitherblade Myrmidon
+    .isOnQuest 6161
+    .maxlevel 45
+step
+    .goto Desolace,30.00,8.71
+    >>Click |cRXP_PICK_Rackmore's Chest|r
+    .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!
+step
+    .goto Desolace,66.20,9.63
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
+    .turnin -1458,1 >>Turn in Reagents for Reclaimers Inc.
+    .target Kreldig Ungor
+    .isOnQuest 1458
+step
+    .goto Desolace,66.20,9.63
+    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
+    .accept 1459 >>Accept Reagents for Reclaimers Inc.
+    .target Kreldig Ungor
+    .isQuestTurnedIn 1458
+    .maxlevel 43
+step
     .goto Desolace,66.74,10.87
     >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r at Nijel's Point
     .accept 1387 >>Accept Centaur Bounty
@@ -35,13 +101,83 @@ step
 step
     .goto Desolace,66.44,11.82
     >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
-    .accept 1437 >>Accept Vahlarriel's Search
+    .turnin 1465 >>Turn in Vahlarriel's Search
+    .accept 1438 >>Accept Vahlarriel's Search
     .target Vahlarriel Demonslayer
 step
-    .goto Desolace,56.52,17.84
-    >>Click |cRXP_PICK_Malem Chest|r
-    .turnin 1437 >>Turn in Vahlarriel's Search
-    .accept 1465 >>Accept Vahlarriel's Search
+    .goto Desolace,66.44,11.82
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
+    .accept 97284 >>Accept Vahlarriel's Vengeance
+    .target Vahlarriel Demonslayer
+    .maxlevel 41
+step
+    .goto Desolace,56.09,29.16
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Reaver|r (Vahlarriel's Vengeance)
+    >>Kill |cRXP_ENEMY_Burning Blade Seer|r. Loot |cRXP_LOOT_Sceptre of Light|r (Sceptre of Light)
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Felsworn|r (Vahlarriel's Vengeance)
+    .complete -97284,2
+    .complete -5741,1
+    .complete -97284,4
+    .mob Burning Blade Reaver
+    .mob Burning Blade Seer
+    .mob Burning Blade Felsworn
+    .isOnQuest 97284,5741
+    .maxlevel 41
+step
+    .goto Desolace,55.00,26.20
+    >>Click |cRXP_PICK_Mysterious Book|r
+    .accept 79950 >>Accept Demons and You
+    .maxlevel 43
+step
+    .goto Desolace,55.00,26.20
+    >>Open |cRXP_PICK_Mysterious Book|r. Loot |cRXP_LOOT_Demons and You|r (Demons and You)
+    *Demons and You: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete -79950,1
+    .isOnQuest 79950
+    .maxlevel 43
+step
+    .goto Desolace,54.86,26.13
+    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
+    .turnin 1438 >>Turn in Vahlarriel's Search
+    .target Dalinda Malem
+step
+    .goto Desolace,54.86,26.13
+    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
+    .accept 1439 >>Accept Search for Tyranis
+    .target Dalinda Malem
+    .maxlevel 41
+step
+    .goto Desolace,53.17,27.35
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Adept|r (Vahlarriel's Vengeance)
+    >>Kill |cRXP_ENEMY_Tyranis Malem|r. Loot |cRXP_LOOT_Tyranis' Pendant|r (Search for Tyranis)
+    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Augur|r (Vahlarriel's Vengeance)
+    *Search for Tyranis: Tyranis Malem is level 36. Bring help, or come back at level 34
+    .complete -97284,3
+    .complete -1439,1
+    .complete -97284,1
+    .mob Burning Blade Adept
+    .mob Tyranis Malem
+    .mob Burning Blade Augur
+    .isOnQuest 97284,1439
+    .maxlevel 41
+step
+    .goto Desolace,54.86,26.13
+    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
+    .turnin -1439,1 >>Turn in Search for Tyranis
+    .target Dalinda Malem
+step
+    .goto Desolace,54.86,26.13
+    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
+    .accept 1440 >>Accept Return to Vahlarriel
+    .target Dalinda Malem
+    .isQuestTurnedIn 1439
+    .maxlevel 41
+step
+    .goto Desolace,58.27,30.91
+    >>Rescue Dalinda Malem (Return to Vahlarriel)
+    .complete -1440,1
+    .isOnQuest 1440
+    .maxlevel 41
 step
     .goto Desolace,66.54,37.51
     >>Talk to |cRXP_FRIENDLY_Cork Gizelton|r
@@ -76,6 +212,13 @@ step
     .isOnQuest 5561
     .maxlevel 42
 step
+    .goto Desolace,52.61,57.46
+    >>Kill |cRXP_ENEMY_Aged Kodo|r. Loot 3 |cRXP_LOOT_Aged Kodo Hide|r (Reagents for Reclaimers Inc.)
+    .complete -1459,2
+    .mob Aged Kodo
+    .isOnQuest 1459
+    .maxlevel 43
+step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
     .turnin -5561,1 >>Turn in Kodo Roundup
@@ -90,158 +233,6 @@ step
     .isOnQuest 1387
     .maxlevel 38
 step
-    .goto Desolace,77.34,20.35
-    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot 10 |cRXP_LOOT_Hatefury Claw|r (Reagents for Reclaimers Inc.)
-    >>Kill |cRXP_ENEMY_Hatefury Hellcaller|r, |cRXP_ENEMY_Hatefury Rogue|r or |cRXP_ENEMY_Hatefury Shadowstalker|r. Loot 10 |cRXP_LOOT_Hatefury Horn|r (Reagents for Reclaimers Inc.)
-    .complete -1458,1
-    .complete -1458,2
-    .mob Hatefury Hellcaller
-    .mob Hatefury Rogue
-    .mob Hatefury Shadowstalker
-    .isOnQuest 1458
-    .maxlevel 41
-step
-    .goto Desolace,66.44,11.82
-    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
-    .turnin 1465 >>Turn in Vahlarriel's Search
-    .accept 1438 >>Accept Vahlarriel's Search
-    .target Vahlarriel Demonslayer
-step
-    .goto Desolace,66.44,11.82
-    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
-    .accept 97284 >>Accept Vahlarriel's Vengeance
-    .target Vahlarriel Demonslayer
-    .maxlevel 41
-step
-    .goto Desolace,66.74,10.87
-    >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r at Nijel's Point
-    .turnin -1387,1 >>Turn in Centaur Bounty
-    .target Corporal Melkins
-step
-    .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
-    .turnin -1458,1 >>Turn in Reagents for Reclaimers Inc.
-    .target Kreldig Ungor
-    .isOnQuest 1458
-step
-    .goto Desolace,66.20,9.63
-    >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
-    .accept 1459 >>Accept Reagents for Reclaimers Inc.
-    .target Kreldig Ungor
-    .isQuestTurnedIn 1458
-    .maxlevel 43
-step
-    .goto Desolace,54.86,26.13
-    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
-    .turnin 1438 >>Turn in Vahlarriel's Search
-    .target Dalinda Malem
-step
-    .goto Desolace,54.86,26.13
-    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
-    .accept 1439 >>Accept Search for Tyranis
-    .target Dalinda Malem
-    .maxlevel 41
-step
-    .goto Desolace,54.80,27.79
-    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Felsworn|r (Vahlarriel's Vengeance)
-    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Augur|r (Vahlarriel's Vengeance)
-    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Adept|r (Vahlarriel's Vengeance)
-    .complete -97284,4
-    .complete -97284,1
-    .complete -97284,3
-    .mob Burning Blade Felsworn
-    .mob Burning Blade Augur
-    .mob Burning Blade Adept
-    .isOnQuest 97284
-    .maxlevel 41
-step
-    .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
-    .accept 5741 >>Accept Sceptre of Light
-    .target Azore Aldamort
-    .maxlevel 41
-step
-    .goto Desolace,36.07,30.41
-    >>Click |cRXP_PICK_Rackmore's Log|r
-    .accept 6161 >>Accept Claim Rackmore's Treasure!
-    .maxlevel 45
-step
-    .goto Desolace,33.02,31.10
-    >>Kill |cRXP_ENEMY_Drysnap Crawler|r or |cRXP_ENEMY_Drysnap Pincer|r. Loot |cRXP_LOOT_Rackmore's Silver Key|r (Claim Rackmore's Treasure!)
-    .complete -6161,1
-    .mob Drysnap Crawler
-    .mob Drysnap Pincer
-    .isOnQuest 6161
-    .maxlevel 45
-step
-    .goto Desolace,34.55,23.24
-    >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
-    .complete -6161,2
-    .mob Slitherblade Naga
-    .mob Slitherblade Warrior
-    .mob Slitherblade Myrmidon
-    .isOnQuest 6161
-    .maxlevel 45
-step
-    .goto Desolace,30.00,8.71
-    >>Click |cRXP_PICK_Rackmore's Chest|r
-    .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!
-step
-    .goto Desolace,44.92,19.65
-    >>Kill |cRXP_ENEMY_Aged Kodo|r. Loot 3 |cRXP_LOOT_Aged Kodo Hide|r (Reagents for Reclaimers Inc.)
-    .complete -1459,2
-    .mob Aged Kodo
-    .isOnQuest 1459
-    .maxlevel 43
-step
-    .goto Desolace,53.01,29.08
-    >>Kill |cRXP_ENEMY_Tyranis Malem|r. Loot |cRXP_LOOT_Tyranis' Pendant|r (Search for Tyranis)
-    *Search for Tyranis: Tyranis Malem is level 36. Bring help, or come back at level 34
-    .complete -1439,1
-    .mob Tyranis Malem
-    .isOnQuest 1439
-    .maxlevel 41
-step
-    .goto Desolace,55.17,30.15
-    >>Kill |cRXP_ENEMY_Burning Blade Seer|r. Loot |cRXP_LOOT_Sceptre of Light|r (Sceptre of Light)
-    >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Reaver|r (Vahlarriel's Vengeance)
-    .complete -5741,1
-    .complete -97284,2
-    .mob Burning Blade Seer
-    .mob Burning Blade Reaver
-    .isOnQuest 5741,97284
-    .maxlevel 41
-step
-    .goto Desolace,55.00,26.20
-    >>Click |cRXP_PICK_Mysterious Book|r
-    .accept 79950 >>Accept Demons and You
-    .maxlevel 43
-step
-    .goto Desolace,55.00,26.20
-    >>Open |cRXP_PICK_Mysterious Book|r. Loot |cRXP_LOOT_Demons and You|r (Demons and You)
-    *Demons and You: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete -79950,1
-    .isOnQuest 79950
-    .maxlevel 43
-step
-    .goto Desolace,54.86,26.13
-    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
-    .turnin -1439,1 >>Turn in Search for Tyranis
-    .target Dalinda Malem
-step
-    .goto Desolace,54.86,26.13
-    >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
-    .accept 1440 >>Accept Return to Vahlarriel
-    .target Dalinda Malem
-    .isQuestTurnedIn 1439
-    .maxlevel 41
-step
-    .goto Desolace,58.27,30.91
-    >>Rescue Dalinda Malem (Return to Vahlarriel)
-    .complete -1440,1
-    .isOnQuest 1440
-    .maxlevel 41
-step
     .goto Desolace,67.84,25.63
     >>Kill |cRXP_ENEMY_Scorpashi Snapper|r. Loot 7 |cRXP_LOOT_Scorpashi Venom|r (Reagents for Reclaimers Inc.)
     .complete -1459,1
@@ -254,6 +245,11 @@ step
     .turnin -97284,1 >>Turn in Vahlarriel's Vengeance
     .turnin -1440,1 >>Turn in Return to Vahlarriel
     .target Vahlarriel Demonslayer
+step
+    .goto Desolace,66.74,10.87
+    >>Talk to |cRXP_FRIENDLY_Corporal Melkins|r at Nijel's Point
+    .turnin -1387,1 >>Turn in Centaur Bounty
+    .target Corporal Melkins
 step
     .goto Desolace,66.20,9.63
     >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point

@@ -72,9 +72,10 @@ step
     .target Orokai
     .isQuestTurnedIn 96209
 step
-    .goto Moonglade,41.07,43.29
-    >>Events Observed (Stolen Power)
+    .goto Moonglade,41.45,43.63
+    >>Talk to |cRXP_FRIENDLY_Orokai|r again (Stolen Power)
     .complete 95006,1
+    .target Orokai
     .isOnQuest 95006
 step
     .goto Moonglade,44.88,35.60

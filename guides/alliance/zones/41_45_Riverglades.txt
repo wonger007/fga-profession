@@ -28,80 +28,21 @@ step
     .isQuestTurnedIn 95119
     .maxlevel 55
 step
-    .goto 2548,78.74,35.67
+    .goto 2548,78.83,35.71
+    >>Kill 8 |cRXP_ENEMY_Eastsea Raider|r (Unchecked Expansion)
     >>Kill 8 |cRXP_ENEMY_Eastsea Bombardier|r (Unchecked Expansion)
+    .complete -95122,1
     .complete -95122,2
+    .mob Eastsea Raider
     .mob Eastsea Bombardier
     .isOnQuest 95122
     .maxlevel 55
 step
-    .goto 2548,78.24,34.79
+    .goto 2548,78.24,34.80
     >>Open |cRXP_PICK_Powder Keg|r. Loot 5 |cRXP_LOOT_Eastsea Powder Keg|r (A Blast Ye Scurvy Dogs!)
     .complete -95123,1
     .isOnQuest 95123
     .maxlevel 55
-step
-    .goto 2548,78.74,33.16
-    >>Kill 8 |cRXP_ENEMY_Eastsea Raider|r (Unchecked Expansion)
-    .complete -95122,1
-    .mob Eastsea Raider
-    .isOnQuest 95122
-    .maxlevel 55
-step
-    .goto 2548,68.50,12.85
-    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
-    .accept 96126 >>Accept An Ogre's Captive
-    .target Dunston Willis
-    *Only if you have done In Need of Relief (96125, in the 36-40 guide)
-    .isQuestTurnedIn 96125
-    .maxlevel 55
-step
-    .goto 2548,67.18,18.65
-    >>Kill |cRXP_ENEMY_Gronok the Butcher|r. Loot |cRXP_LOOT_Gronok's Key|r (An Ogre's Captive)
-    .complete -96126,1
-    .mob Gronok the Butcher
-    .isOnQuest 96126
-    .maxlevel 55
-step
-    .goto 2548,68.50,12.85
-    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
-    .turnin -96126,1 >>Turn in An Ogre's Captive
-    .target Dunston Willis
-    .isOnQuest 96126
-step
-    .goto 2548,68.50,12.85
-    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
-    .accept 94927 >>Accept Dunston Checks Out
-    .target Dunston Willis
-    .isQuestTurnedIn 96126
-    .maxlevel 55
-step
-    .goto 2548,66.96,29.74
-    >>Pedestal examined (Dunston Checks Out)
-    .complete -94927,1
-    .isOnQuest 94927
-    .maxlevel 55
-step
-    .goto 2548,70.31,31.68
-    >>Kill |cRXP_ENEMY_Komuk|r (elite, bring help) until you get |cRXP_LOOT_Komuk's Warmaul|r, then use it to start the quest
-    .mob Komuk
-    .collect 266889,1,94926
-    .use 266889
-    .accept 94926 >>Accept Drop the Hammer
-    .maxlevel 56
-step
-    .goto 2548,79.45,52.71
-    >>You already carry |cRXP_LOOT_Komuk's Warmaul|r (Drop the Hammer)
-    *The arrow points to your next stop
-    .complete -94926,1
-    .isOnQuest 94926
-    .maxlevel 56
-step
-    .goto 2548,79.45,52.71
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
-    .turnin -95122,1 >>Turn in Unchecked Expansion
-    .target Wharfmaster Whizzbuzz
-    .isOnQuest 95122
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
@@ -122,6 +63,12 @@ step
     .target Wharfmaster Whizzbuzz
     .isQuestTurnedIn 95123
     .maxlevel 56
+step
+    .goto 2548,79.45,52.71
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
+    .turnin -95122,1 >>Turn in Unchecked Expansion
+    .target Wharfmaster Whizzbuzz
+    .isOnQuest 95122
 step
     .goto 2548,90.87,39.35
     >>Go to |cRXP_PICK_Cannon Ammunition|r and do what the quest asks (See Ya, Scallywags!)
@@ -157,6 +104,55 @@ step
     .use 268505
     .isOnQuest 95165
     .maxlevel 55
+step
+    .goto 2548,68.50,12.85
+    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
+    .accept 96126 >>Accept An Ogre's Captive
+    .target Dunston Willis
+    *Only if you have done In Need of Relief (96125, in the 36-40 guide)
+    .isQuestTurnedIn 96125
+    .maxlevel 55
+step
+    .goto 2548,67.18,18.66
+    >>Kill |cRXP_ENEMY_Gronok the Butcher|r. Loot |cRXP_LOOT_Gronok's Key|r (An Ogre's Captive)
+    .complete -96126,1
+    .mob Gronok the Butcher
+    .isOnQuest 96126
+    .maxlevel 55
+step
+    .goto 2548,68.50,12.85
+    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
+    .turnin -96126,1 >>Turn in An Ogre's Captive
+    .target Dunston Willis
+    .isOnQuest 96126
+step
+    .goto 2548,68.50,12.85
+    >>Talk to |cRXP_FRIENDLY_Dunston Willis|r
+    .accept 94927 >>Accept Dunston Checks Out
+    .target Dunston Willis
+    .isQuestTurnedIn 96126
+    .maxlevel 55
+step
+    .goto 2548,66.96,29.74
+    >>Pedestal examined (Dunston Checks Out)
+    .complete -94927,1
+    .isOnQuest 94927
+    .maxlevel 55
+step
+    .goto 2548,70.07,31.76
+    >>Kill |cRXP_ENEMY_Komuk|r (elite, bring help) until you get |cRXP_LOOT_Komuk's Warmaul|r, then use it to start the quest
+    .mob Komuk
+    .collect 266889,1,94926
+    .use 266889
+    .accept 94926 >>Accept Drop the Hammer
+    .maxlevel 56
+step
+    .goto 2548,79.45,52.71
+    >>You already carry |cRXP_LOOT_Komuk's Warmaul|r (Drop the Hammer)
+    *The arrow points to your next stop
+    .complete -94926,1
+    .isOnQuest 94926
+    .maxlevel 56
 step
     .goto 2548,79.45,52.71
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Whizzbuzz|r in Powderfuse Port
@@ -234,7 +230,21 @@ step
     .isQuestTurnedIn 94886
     .maxlevel 55
 step
-    .goto 2548,28.58,44.24
+    .goto 2548,29.53,43.40
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    .complete -94889,1
+    .mob Twilight Fanatic
+    .isOnQuest 94889
+    .maxlevel 55
+step
+    .goto 2548,28.01,42.71
+    >>In the Twilight's Shroud: Go to |cRXP_PICK_Farholde Scout|r and do what the quest asks, 5 times (No Soldier Left Behind)
+    .complete -94888,1
+    .target Farholde Scout
+    .isOnQuest 94888
+    .maxlevel 55
+step
+    .goto 2548,28.05,43.30
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     .complete -94889,3
@@ -243,6 +253,42 @@ step
     .mob Twilight Corrupter
     .isOnQuest 94889
     .maxlevel 55
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin -94888,1 >>Turn in No Soldier Left Behind
+    .target Sergeant Riftan
+    .isOnQuest 94888
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin -94889,1 >>Turn in Carving a Path
+    .target Sergeant Riftan
+    .isOnQuest 94889
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94890 >>Accept Bring Me His Head
+    .target Sergeant Riftan
+    *Bring Me His Head: needed for quests in Krol'dok Stronghold
+    .isQuestTurnedIn 94888
+    .isQuestTurnedIn 94889
+    .maxlevel 57
+step
+    .goto 2548,26.61,47.77
+    >>Go to |cRXP_PICK_Twilight Thrall|r and do what the quest asks (A Small Favor)
+    .complete -94907,1
+    .use 268646
+    .target Twilight Thrall
+    .isOnQuest 94907
+    .maxlevel 55
+step
+    .goto 2548,25.95,44.24
+    >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
+    .complete -94890,1
+    .mob Overlord Kilgar
+    .isOnQuest 94890
+    .maxlevel 57
 step
     .goto 2548,26.15,40.80
     >>In the Twilight's Shroud: Talk to |cRXP_FRIENDLY_Marshal Ryan|r or do what the quest asks there (Saving Marshal Ryan)
@@ -273,62 +319,6 @@ step
     .isOnQuest 96015
     .maxlevel 53
 step
-    .goto 2548,28.19,41.51
-    >>In the Twilight's Shroud: Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
-    .complete -94888,1
-    .target Twilight Enforcer
-    .isOnQuest 94888
-    .maxlevel 55
-step
-    .goto 2548,29.53,43.40
-    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
-    .complete -94889,1
-    .mob Twilight Fanatic
-    .isOnQuest 94889
-    .maxlevel 55
-step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin -94889,1 >>Turn in Carving a Path
-    .target Sergeant Riftan
-    .isOnQuest 94889
-step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin -94888,1 >>Turn in No Soldier Left Behind
-    .target Sergeant Riftan
-    .isOnQuest 94888
-step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .accept 94890 >>Accept Bring Me His Head
-    .target Sergeant Riftan
-    *Bring Me His Head: needed for quests in Krol'dok Stronghold
-    .isQuestTurnedIn 94888
-    .isQuestTurnedIn 94889
-    .maxlevel 57
-step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin -96015,1 >>Turn in A Miner Problem
-    .target Sergeant Riftan
-    .isOnQuest 96015
-step
-    .goto 2548,26.61,47.77
-    >>Go to |cRXP_PICK_Twilight Thrall|r and do what the quest asks (A Small Favor)
-    .complete -94907,1
-    .use 268646
-    .target Twilight Thrall
-    .isOnQuest 94907
-    .maxlevel 55
-step
-    .goto 2548,25.95,44.24
-    >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
-    .complete -94890,1
-    .mob Overlord Kilgar
-    .isOnQuest 94890
-    .maxlevel 57
-step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .turnin -94890,1 >>Turn in Bring Me His Head
@@ -356,11 +346,11 @@ step
     *Lingering Essence: needed for quests in Krol'dok Stronghold
     .isQuestTurnedIn 94983
 step
-    .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
-    .turnin -94891 >>Turn in News to Farholde
-    .target Ashe Amberhall
-    .isOnQuest 94891
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin -96015,1 >>Turn in A Miner Problem
+    .target Sergeant Riftan
+    .isOnQuest 96015
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
@@ -375,6 +365,12 @@ step
     *Tome of Twilight: done inside Krol'dok Stronghold. Pick it up now, finish it with a group
     .isQuestTurnedIn 94907
     .maxlevel 55
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
+    .turnin -94891 >>Turn in News to Farholde
+    .target Ashe Amberhall
+    .isOnQuest 94891
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep

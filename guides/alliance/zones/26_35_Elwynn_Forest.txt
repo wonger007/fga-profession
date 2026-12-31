@@ -70,6 +70,18 @@ step
     *Only if you have done Seeking Wisdom (269, starts in Duskwood)
     .isQuestTurnedIn 269
 step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -392 >>Turn in The Curious Visitor
+    .target Baros Alexston
+    .isOnQuest 392
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 393 >>Accept Shadow of the Past
+    .target Baros Alexston
+    .isQuestTurnedIn 392
+step
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin -322,1 >>Turn in Blessed Arm if you have it
@@ -84,17 +96,21 @@ step
     *Only if you have done Blessed Arm (322, starts in Wetlands)
     .isQuestTurnedIn 322
 step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin -392 >>Turn in The Curious Visitor
-    .target Baros Alexston
-    .isOnQuest 392
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
+    .accept 2928 >>Accept Gyrodrillmatic Excavationators
+    .target Shoni the Shilent
+    *Gyrodrillmatic Excavationators: a quest of Gnomeregan, done there or close by
+    .maxlevel 37
 step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 393 >>Accept Shadow of the Past
-    .target Baros Alexston
-    .isQuestTurnedIn 392
+    .goto Dun Morogh,21.73,34.04
+    >>Kill |cRXP_ENEMY_Irradiated Invader|r, |cRXP_ENEMY_Caverndeep Invader|r or |cRXP_ENEMY_Techbot|r (elite, bring help). Loot |cRXP_LOOT_Robo-mechanical Guts|r (Gyrodrillmatic Excavationators)
+    .complete -2928,1
+    .mob Irradiated Invader
+    .mob Caverndeep Invader
+    .mob Techbot
+    .isOnQuest 2928
+    .maxlevel 37
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
@@ -107,6 +123,11 @@ step
     .turnin 336 >>Turn in A Noble Brew
     .target Lord Baurles K. Wishock
     .isOnQuest 336
+step
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
+    .turnin -2928,1 >>Turn in Gyrodrillmatic Excavationators
+    .target Shoni the Shilent
 step
     .goto Stormwind City,73.23,35.58
     >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
@@ -138,6 +159,18 @@ step
     .isOnQuest 434
     .maxlevel 38
 step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 350 >>Accept Look to an Old Friend
+    .target Master Mathias Shaw
+    .isQuestTurnedIn 393
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -350 >>Turn in Look to an Old Friend
+    .target Elling Trias
+    .isOnQuest 350
+step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin -434,1 >>Turn in The Attack!
@@ -152,6 +185,12 @@ step
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .accept 2745 >>Accept Infiltrating the Castle
+    .target Elling Trias
+    .isQuestTurnedIn 350
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .turnin -1245,1 >>Turn in The Missing Diplomat if you have it
     .target Elling Trias
     .isOnQuest 1245
@@ -162,12 +201,6 @@ step
     .target Elling Trias
     *Only if you have done The Missing Diplomat (1245, starts in Duskwood)
     .isQuestTurnedIn 1245
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .accept 350 >>Accept Look to an Old Friend
-    .target Master Mathias Shaw
-    .isQuestTurnedIn 393
 step
     .goto Stormwind City,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
@@ -213,29 +246,6 @@ step
     .target Dashel Stonefist
     .isQuestTurnedIn 1447
 step
-    .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
-    .turnin -1247 >>Turn in The Missing Diplomat
-    .target Elling Trias
-    .isOnQuest 1247
-step
-    .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
-    .turnin -350 >>Turn in Look to an Old Friend
-    .target Elling Trias
-    .isOnQuest 350
-step
-    .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
-    .accept 2745 >>Accept Infiltrating the Castle
-    .target Elling Trias
-    .isQuestTurnedIn 350
-step
-    .goto Stormwind City,49.64,44.48
-    >>Talk to |cRXP_FRIENDLY_Thomas|r
-    .accept 1274 >>Accept The Missing Diplomat
-    .target Thomas
-step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
     .turnin -395 >>Turn in Brotherhood's End
@@ -247,6 +257,11 @@ step
     .accept 396 >>Accept An Audience with the King
     .target Baros Alexston
     .isQuestTurnedIn 395
+step
+    .goto Stormwind City,49.64,44.48
+    >>Talk to |cRXP_FRIENDLY_Thomas|r
+    .accept 1274 >>Accept The Missing Diplomat
+    .target Thomas
 step
     .goto Stormwind City,73.23,35.58
     >>Talk to |cRXP_FRIENDLY_Tyrion|r
@@ -271,6 +286,12 @@ step
     .turnin 1241 >>Turn in The Missing Diplomat
     .accept 1242 >>Accept The Missing Diplomat
     .target Jorgen
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -1247 >>Turn in The Missing Diplomat
+    .target Elling Trias
+    .isOnQuest 1247
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
@@ -347,10 +368,10 @@ step
 step
     .goto Stormwind City,77.07,30.21
     >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
-    .turnin -542,1 >>Turn in Return to Milton if you have it
     .turnin -337,1 >>Turn in An Old History Book if you have it
+    .turnin -542,1 >>Turn in Return to Milton if you have it
     .target Milton Sheaf
-    .isOnQuest 542,337
+    .isOnQuest 337,542
 step
     .goto Stormwind City,77.07,30.21
     >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep

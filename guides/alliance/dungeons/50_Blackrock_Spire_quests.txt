@@ -716,7 +716,7 @@ step
     #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
     >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot 10 |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
     .complete -4735,1
     .complete -5166,2
@@ -775,7 +775,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
     >>Kill |cRXP_ENEMY_Chromatic Whelp|r, |cRXP_ENEMY_Chromatic Dragonspawn|r or |cRXP_ENEMY_Chromatic Elite Guard|r. Loot 10 |cRXP_LOOT_Brilliant Chromatic Scale|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
     .complete -4735,1
     .complete -5166,2

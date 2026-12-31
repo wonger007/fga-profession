@@ -343,7 +343,7 @@ step
     .turnin 59 >>Turn in Cloth and Leather Armor
     .target Sara Timberlain
 step
-    .goto Elwynn Forest,79.08,55.79
+    .goto Elwynn Forest,79.07,55.85
     >>Kill |cRXP_ENEMY_Elder Finseer|r, |cRXP_ENEMY_Murloc Lurker|r or |cRXP_ENEMY_Murloc Forager|r. Loot 8 |cRXP_LOOT_Torn Murloc Fin|r (Bounty on Murlocs)
     .complete -46,1
     .mob Elder Finseer
@@ -357,11 +357,11 @@ step
     .turnin -46,1 >>Turn in Bounty on Murlocs
     .target Guard Thomas
 step
-    .goto Elwynn Forest,76.41,84.80
+    .goto Elwynn Forest,76.41,84.81
     >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
     .xp 8
 step
-    .goto Elwynn Forest,76.41,84.80
+    .goto Elwynn Forest,76.41,84.81
     >>Kill |cRXP_ENEMY_Croaky|r (elite, bring help) until you get |cRXP_LOOT_Croaky's Head|r, then use it to start the quest
     .mob Croaky
     .collect 247826,1,91740
@@ -412,7 +412,7 @@ step
     .target Marshal Dughan
     *Report to Gryan Stoutmantle: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
 step
-    .goto Elwynn Forest,73.55,39.90
+    .goto Elwynn Forest,73.67,39.76
     >>Kill |cRXP_ENEMY_Elmpaw|r (elite, bring help) until you get |cRXP_LOOT_Elmpaw's Head|r, then use it to start the quest
     .mob Elmpaw
     .collect 247862,1,91746

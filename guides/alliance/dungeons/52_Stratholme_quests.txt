@@ -64,7 +64,7 @@ step
     .complete 5543,1
     .mob Plaguebat
 step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
+    .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .accept 84318 >>Accept Oi! (level 54) << Paladin
     .target Orthas
@@ -73,7 +73,7 @@ step << Paladin
     >>Open |cRXP_PICK_Orthas's Hammer|r. Loot |cRXP_LOOT_Ornate Warhammer|r (Oi!)
     .complete 84318,1
 step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
+    .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84318 >>Turn in Oi! << Paladin
     .accept 84319 >>Accept Oh No Ye Don't! (level 54) << Paladin
@@ -276,7 +276,7 @@ step << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
     *Collection of Goods: you also need 150 gold
 step << Paladin
-    .goto Eastern Plaguelands,53.44,58.53
+    .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin

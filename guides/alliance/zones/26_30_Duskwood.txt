@@ -90,7 +90,7 @@ step
     .isOnQuest 221
     .maxlevel 36
 step
-    .goto Duskwood,41.61,68.88
+    .goto Duskwood,41.90,68.65
     >>Kill |cRXP_ENEMY_Lost Watcher|r until you get |cRXP_LOOT_Merrick's Bow|r, then use it to start the quest
     .mob Lost Watcher
     .collect 281142,1,96138

@@ -8,15 +8,29 @@
 
 step
     .goto Ironforge,71.50,15.74
+    >>|cRXP_WARN_The quests for The Shaper's Terrace, and those before them, open between level 55 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    +Start collecting the quests
+step
+    .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .accept 95924 >>Accept Panic at the Digsite
     .accept 95925 >>Accept Mapping the Way Forward
     .target Curator Thorius
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99019 >>Accept Heart of Flesh, Heart of Stone (level 60) << Warrior/Shaman/Warlock
+    .accept 99020 >>Accept Heart of Flesh, Heart of Stone (level 60) << Hunter/Mage/Druid
+    .accept 99025 >>Accept Heart of Flesh, Heart of Stone (level 60) << Paladin/Rogue/Priest
+    .target Loren Ravenlock
 step
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you enter The Shaper's Terrace: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 95924,1 >>Panic at the Digsite
     .accept 95925,1 >>Mapping the Way Forward
+    .accept 99019,1 >>Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
+    .accept 99020,1 >>Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
+    .accept 99025,1 >>Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
     *You get these inside: Digestible Research
     +Ready to enter The Shaper's Terrace
 step
@@ -36,12 +50,57 @@ step
     .use 271770
     .mob Ravasaur Matriarch
     .mob Ironhide Ravasaur
+step << Shaman/Warlock/Warrior
+    #completewith inside1
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,1
+    .complete -99019,3
+    .mob Nanaya
+step << Druid/Hunter/Mage
+    #completewith inside1
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,1
+    .complete -99020,3
+    .mob Nanaya
+step << Paladin/Priest/Rogue
+    #completewith inside1
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,1
+    .complete -99025,3
+    .mob Nanaya
 step
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Venomridge|r (Panic at the Digsite)
     .complete -95924,1
     .mob Venomridge
+step << Shaman/Warlock/Warrior
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
+    >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,2
+    .mob Direhorn Matriarch
+step << Druid/Hunter/Mage
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
+    >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,2
+    .mob Direhorn Matriarch
+step << Paladin/Priest/Rogue
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
+    >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,2
+    .mob Direhorn Matriarch
 step
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Still inside The Shaper's Terrace|r
@@ -72,6 +131,30 @@ step
     .use 271770
     .mob Ravasaur Matriarch
     .mob Ironhide Ravasaur
+step << Shaman/Warlock/Warrior
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,1
+    .complete -99019,3
+    .mob Nanaya
+step << Druid/Hunter/Mage
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,1
+    .complete -99020,3
+    .mob Nanaya
+step << Paladin/Priest/Rogue
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,1
+    .complete -99025,3
+    .mob Nanaya
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
@@ -79,3 +162,10 @@ step
     .turnin 95924 >>Turn in Panic at the Digsite
     .turnin 95925 >>Turn in Mapping the Way Forward
     .target Curator Thorius
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99019 >>Turn in Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
+    .turnin 99020 >>Turn in Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
+    .turnin 99025 >>Turn in Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
+    .target Loren Ravenlock

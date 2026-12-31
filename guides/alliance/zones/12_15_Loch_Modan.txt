@@ -67,7 +67,7 @@ step
     .target Bingles Blastenheimer
     .maxlevel 21
 step
-    .goto Loch Modan,61.93,44.39
+    .goto Loch Modan,61.92,44.38
     >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 6 |cRXP_LOOT_Crocolisk Skin|r (Crocolisk Hunting)
     >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 5 |cRXP_LOOT_Crocolisk Meat|r (Crocolisk Hunting)
     >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
@@ -80,7 +80,7 @@ step
     .isOnQuest 385,86758
     .maxlevel 21
 step
-    .goto Loch Modan,61.93,44.39
+    .goto Loch Modan,61.92,44.38
     >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
     .complete -86758,1
     .mob Daggerfang

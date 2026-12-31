@@ -91,7 +91,7 @@ step
     *Only if you have done Red Bag Blues (84146, starts in Winterspring)
     .isQuestTurnedIn 84146
 step
-    .goto Burning Steppes,52.82,24.77
+    .goto Burning Steppes,52.82,24.78
     >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
     *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
     .complete 84211,2

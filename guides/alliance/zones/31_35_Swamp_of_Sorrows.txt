@@ -134,6 +134,18 @@ step
     .isOnQuest 1389,93429
     .maxlevel 43
 step
+    .goto Swamp of Sorrows,61.50,22.50
+    >>Click |cRXP_PICK_Book|r
+    .accept 79953 >>Accept A Ludite's Guide to Caring for Your Demonic Pet
+    .maxlevel 43
+step
+    .goto Swamp of Sorrows,61.50,22.50
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_A Luddite's Guide to Caring for Your Demonic Pet|r (A Ludite's Guide to Caring for Your Demonic Pet)
+    *A Ludite's Guide to Caring for Your Demonic Pet: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete -79953,1
+    .isOnQuest 79953
+    .maxlevel 43
+step
     .goto Swamp of Sorrows,64.46,18.30
     >>In the Fallow Sanctuary: Open |cRXP_PICK_Caravan Chest|r. Loot |cRXP_LOOT_Wizards' Reagents|r (The Lost Caravan)
     .complete -1421,1

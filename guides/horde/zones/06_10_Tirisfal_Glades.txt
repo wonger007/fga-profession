@@ -89,7 +89,7 @@ step
     .isOnQuest 370
     .maxlevel 14
 step
-    .goto Tirisfal Glades,16.25,55.86
+    .goto Tirisfal Glades,16.11,56.11
     >>Kill |cRXP_ENEMY_Vile Fin Seer|r or |cRXP_ENEMY_Vile Fin Attacker|r. Loot 5 |cRXP_LOOT_Vile Fin Scale|r (A New Plague)
     .complete -368,1
     .mob Vile Fin Seer
@@ -483,7 +483,7 @@ step
     .target Hadric Harlson
     .maxlevel 17
 step
-    .goto Tirisfal Glades,67.59,64.01
+    .goto Tirisfal Glades,67.60,64.00
     >>Kill 8 |cRXP_ENEMY_Dark Neophyte|r (The Cult of the Damned)
     >>Kill 8 |cRXP_ENEMY_Dark Enforcer|r (The Cult of the Damned)
     >>Open |cRXP_PICK_Naxxramas Crystal Fragment|r. Loot 12 |cRXP_LOOT_Necrotic Crystal Fragment|r (Remnants of War)
@@ -495,7 +495,7 @@ step
     .isOnQuest 96897,96898
     .maxlevel 17
 step
-    .goto Tirisfal Glades,82.64,44.61
+    .goto Tirisfal Glades,82.67,44.69
     >>Kill |cRXP_ENEMY_Riptear|r (elite, bring help). Loot |cRXP_LOOT_Riptear's Heart|r (Rear Guard Patrol)
     .complete -99156,1
     .mob Riptear
@@ -584,14 +584,14 @@ step
     .accept 95328 >>Accept Whispering Horror Residue
     .maxlevel 18
 step
-    .goto Tirisfal Glades,9.38,61.99
+    .goto Tirisfal Glades,9.39,61.99
     >>You already carry |cRXP_LOOT_Whispering Horror Residue|r (Whispering Horror Residue)
     *The arrow points to your next stop
     .complete -95328,1
     .isOnQuest 95328
     .maxlevel 18
 step
-    .goto Tirisfal Glades,9.38,61.99
+    .goto Tirisfal Glades,9.39,61.99
     >>Kill |cRXP_ENEMY_Shadowvale Mystic|r or |cRXP_ENEMY_Shadowvale Lurcher|r. Loot 6 |cRXP_LOOT_Faintly Glowing Bone|r (As Above, So Below)
     .complete -99152,1
     .mob Shadowvale Mystic

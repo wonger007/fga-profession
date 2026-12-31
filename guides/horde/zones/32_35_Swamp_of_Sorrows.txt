@@ -50,6 +50,18 @@ step
     .isOnQuest 1389,93429
     .maxlevel 43
 step
+    .goto Swamp of Sorrows,61.50,22.50
+    >>Click |cRXP_PICK_Book|r
+    .accept 79953 >>Accept A Ludite's Guide to Caring for Your Demonic Pet
+    .maxlevel 43
+step
+    .goto Swamp of Sorrows,61.50,22.50
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_A Luddite's Guide to Caring for Your Demonic Pet|r (A Ludite's Guide to Caring for Your Demonic Pet)
+    *A Ludite's Guide to Caring for Your Demonic Pet: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -79953,1
+    .isOnQuest 79953
+    .maxlevel 43
+step
     .goto Swamp of Sorrows,65.47,18.16
     >>Talk to |cRXP_FRIENDLY_Galen Goodward|r
     .accept 1393 >>Accept Galen's Escape

@@ -2787,7 +2787,11 @@ def home_zone(w: World, q: int) -> int:
     area = w.area(sort) if sort > 0 else 0
     starts = [g[2] for g in w.givers(q, "startedBy") if g[2] in ZONES]
     ends = [g[2] for g in w.givers(q, "finishedBy") if g[2] in ZONES]
-    goals = [a for goal in w.goals(q) for a in {p[1] for p in goal["points"]} if a in ZONES]
+    goals = []
+    for goal in w.goals(q):
+        spots = [p[1] for p in goal["points"] if p[1] in ZONES]
+        if len(spots) == len(goal["points"]) or len(spots) >= PLENTY:  # a stray one outside: it is meant to be done inside
+            goals += set(spots)
     if area in ZONES and area not in CITIES:
         if goals and area not in goals and area not in starts and area not in ends:
             return collections.Counter(goals).most_common(1)[0][0]

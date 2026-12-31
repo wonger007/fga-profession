@@ -201,7 +201,7 @@ step
     .isOnQuest 1058
     .maxlevel 33
 step
-    .goto Stonetalon Mountains,47.79,40.17
+    .goto Stonetalon Mountains,47.79,40.16
     >>Open |cRXP_PICK_Mirkweed|r or |cRXP_PICK_Dried Mirkweed Pile|r. Loot 30 |cRXP_LOOT_Mirkweed Pods|r (Pigments for Paints)
     *Pigments for Paints: keep it, you turn it in when you go to Tah Winterhoof in Thunder Bluff
     .complete -97538,1

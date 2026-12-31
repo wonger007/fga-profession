@@ -327,7 +327,7 @@ step
     .target Gemmil
     .maxlevel 47
 step
-    .goto Stranglethorn Vale,33.82,28.54
+    .goto Stranglethorn Vale,33.89,28.51
     >>Kill 6 |cRXP_ENEMY_Carnivorous Weed|r (Weed Whacked)
     .complete -97453,1
     .mob Carnivorous Weed

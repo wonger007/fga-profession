@@ -48,17 +48,11 @@ step
     .accept 5097 >>Accept All Along the Watchtowers
     .target Commander Ashlam Valorfist
 step
-    .goto Western Plaguelands,46.62,71.05
-    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5097,4
+    .goto Western Plaguelands,40.05,71.60
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5097,1
     .use 12815
-    .target Andorhal Tower Four
-step
-    .goto Western Plaguelands,44.30,63.25
-    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5097,3
-    .use 12815
-    .target Andorhal Tower Three
+    .target Andorhal Tower One
 step
     .goto Western Plaguelands,42.33,66.24
     >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Two|r and do what the quest asks (All Along the Watchtowers)
@@ -66,11 +60,17 @@ step
     .use 12815
     .target Andorhal Tower Two
 step
-    .goto Western Plaguelands,40.05,71.60
-    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower One|r and do what the quest asks (All Along the Watchtowers)
-    .complete 5097,1
+    .goto Western Plaguelands,44.30,63.25
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Three|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5097,3
     .use 12815
-    .target Andorhal Tower One
+    .target Andorhal Tower Three
+step
+    .goto Western Plaguelands,46.62,71.05
+    >>In the doorway of the tower: Go to |cRXP_PICK_Andorhal Tower Four|r and do what the quest asks (All Along the Watchtowers)
+    .complete 5097,4
+    .use 12815
+    .target Andorhal Tower Four
 step
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
@@ -169,7 +169,7 @@ step
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks, 8 times (Egg Collection)
+    >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
     .complete -4735,1
     .use 12287
 step << Warlock
@@ -231,12 +231,10 @@ step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin 5522 >>Turn in Leonid Barthalomew
-    .accept 5531 >>Accept Betina Bigglezink (level 57)
     .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5531 >>Turn in Betina Bigglezink
     .accept 5529 >>Accept Plagued Hatchlings (level 55)
     .accept 4771 >>Accept Dawn's Gambit (level 57)
     .target Betina Bigglezink
@@ -327,10 +325,12 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7643 >>Turn in Ancient Equine Spirit << Dwarf Paladin/Human Paladin
     .accept 7644 >>Accept Blessed Arcanite Barding (level 60) << Dwarf Paladin/Human Paladin
     .target Ancient Equine Spirit
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99036 >>Accept The Path of Frost (level 60) << Warrior/Shaman/Warlock
     .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
+    .accept 99042 >>Accept The Path of Frost (level 60) << Hunter/Mage/Druid
     .target Loren Ravenlock
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
@@ -401,7 +401,9 @@ step
     .accept 97169,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
     .accept 7647,1 >>Judgment and Redemption << Dwarf Paladin/Human Paladin
+    .accept 99036,1 >>The Path of Frost << Warrior/Shaman/Warlock
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    .accept 99042,1 >>The Path of Frost << Hunter/Mage/Druid
     *Next, outside the instance: Judgment and Redemption << Dwarf Paladin/Human Paladin
     +I have all the quests for Scholomance
 step << Dwarf Paladin/Human Paladin
@@ -425,7 +427,9 @@ step
     .accept 97169,1 >>The Darkreaver Menace << Shaman
     .accept 7629,1 >>Imp Delivery << Warlock
     .accept 7647,1 >>Judgment and Redemption << Dwarf Paladin/Human Paladin
+    .accept 99036,1 >>The Path of Frost << Warrior/Shaman/Warlock
     .accept 99039,1 >>The Path of Frost << Paladin/Rogue/Priest
+    .accept 99042,1 >>The Path of Frost << Hunter/Mage/Druid
     +Ready to enter Scholomance
 step
     #completewith inside3
@@ -442,12 +446,24 @@ step << Warlock
     .complete -7629,1
     .use 18688
     .target J'eevee
-step << Paladin/Priest/Rogue
+step << Shaman/Warlock/Warrior
     #completewith inside4
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Harbinger|r. Check the quest log for where (The Path of Frost)
+    .complete -99036,1
+step << Paladin/Priest/Rogue
+    #completewith inside5
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Along the way in Scholomance|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
+step << Druid/Hunter/Mage
+    #completewith inside6
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Along the way in Scholomance|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Warden|r. Check the quest log for where (The Path of Frost)
+    .complete -99042,1
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Enter Scholomance with a group|r
@@ -498,11 +514,23 @@ step
     .complete -4771,2
     .use 12368
     .mob Vectus
+step << Shaman/Warlock/Warrior
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
+    .complete -99036,2
+    .mob Ras Frostwhisper
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
     .complete -99039,2
+    .mob Ras Frostwhisper
+step << Druid/Hunter/Mage
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>Kill |cRXP_ENEMY_Ras Frostwhisper|r. Loot |cRXP_LOOT_Everfrost Sample|r (The Path of Frost)
+    .complete -99042,2
     .mob Ras Frostwhisper
 step
     .goto Western Plaguelands,69.70,73.20
@@ -529,13 +557,29 @@ step
     >>|cRXP_WARN_Still inside Scholomance|r
     >>Open |cRXP_PICK_The Deed to Caer Darrow|r. Loot |cRXP_LOOT_The Deed to Caer Darrow|r (Barov Family Fortune)
     .complete -5343,2
-step << Paladin/Priest/Rogue
+step << Shaman/Warlock/Warrior
     #label inside4
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
     >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
     >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
+    .complete -99036,3
+    .mob Darkmaster Gandling
+step << Paladin/Priest/Rogue
+    #label inside5
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
+    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
     .complete -99039,3
+    .mob Darkmaster Gandling
+step << Druid/Hunter/Mage
+    #label inside6
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Still inside Scholomance|r
+    >>He comes once the six bosses in the rooms around his are dead: Instructor Malicia, Doctor Theolen Krastinov, Lorekeeper Polkelt, The Ravenian, Lord Alexei Barov and Lady Illucia Barov
+    >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
+    .complete -99042,3
     .mob Darkmaster Gandling
 step
     .goto Western Plaguelands,69.70,73.20
@@ -550,11 +594,21 @@ step << Warlock
     .complete -7629,1
     .use 18688
     .target J'eevee
+step << Shaman/Warlock/Warrior
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Harbinger|r. Check the quest log for where (The Path of Frost)
+    .complete -99036,1
 step << Paladin/Priest/Rogue
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Sentinel|r. Check the quest log for where (The Path of Frost)
     .complete -99039,1
+step << Druid/Hunter/Mage
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Boots of the Warden|r. Check the quest log for where (The Path of Frost)
+    .complete -99042,1
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -602,14 +656,14 @@ step
     .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
 step
-    .goto Arathi Highlands,18.50,66.20
-    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
-    .complete 5461,1
-step
     .goto Western Plaguelands,43.45,83.73
     >>Talk to |cRXP_FRIENDLY_Weldon Barov|r at Chillwind Camp
     .turnin 5343 >>Turn in Barov Family Fortune
     .target Weldon Barov
+step
+    .goto Arathi Highlands,18.50,66.20
+    >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
+    .complete 5461,1
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
@@ -619,8 +673,8 @@ step
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5529 >>Turn in Plagued Hatchlings
     .turnin 4771 >>Turn in Dawn's Gambit
+    .turnin 5529 >>Turn in Plagued Hatchlings
     .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,71.89,48.29
@@ -688,8 +742,10 @@ step << Warlock
     >>Talk to |cRXP_FRIENDLY_Gorzeeki Wildeyes|r
     .turnin 7629 >>Turn in Imp Delivery << Warlock
     .target Gorzeeki Wildeyes
-step << Paladin/Priest/Rogue
+step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99036 >>Turn in The Path of Frost << Warrior/Shaman/Warlock
     .turnin 99039 >>Turn in The Path of Frost << Paladin/Rogue/Priest
+    .turnin 99042 >>Turn in The Path of Frost << Hunter/Mage/Druid
     .target Loren Ravenlock

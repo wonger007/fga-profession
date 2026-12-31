@@ -404,7 +404,7 @@ step
     .isQuestTurnedIn 483
     .maxlevel 17
 step
-    .goto Teldrassil,51.18,43.14
+    .goto Teldrassil,51.21,43.16
     >>Kill |cRXP_ENEMY_Xethorr the Wicked|r (elite, bring help). Loot |cRXP_LOOT_Mature Fel Moss|r (Twisted Hatred)
     >>Kill 8 |cRXP_ENEMY_Befouled Webwood|r (Twisted Hatred)
     .complete -98403,1

@@ -78,7 +78,7 @@ step
     *Carrion Grubbage: needed for quests in Stratholme
 step
     .goto Western Plaguelands,42.52,18.99
-    >>Open |cRXP_PICK_Chair|r. Loot |cRXP_LOOT_Davil's Libram|r (Heroes of Darrowshire)
+    >>Open |cRXP_PICK_Davil's Libram|r. Loot |cRXP_LOOT_Davil's Libram|r (Heroes of Darrowshire)
     .complete 5168,1
     .isOnQuest 5168
 step

@@ -97,7 +97,7 @@ step
     .accept 1194 >>Accept Rizzle's Schematics
     .isQuestTurnedIn 1190
 step
-    .goto Thousand Needles,45.34,49.18
+    .goto Thousand Needles,45.34,49.17
     >>Click |cRXP_PICK_Lost Shipping Crate|r
     .accept 94930 >>Accept Lost Shipping Crate
     *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades

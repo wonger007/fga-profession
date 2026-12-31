@@ -144,7 +144,7 @@ step
     .complete 86746,1
     .mob Legashi Satyr
 step
-    .goto Azshara,64.46,17.68
+    .goto Azshara,64.43,17.67
     >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
     .complete 86925,1
     .mob Legashi Hellraiser
@@ -166,7 +166,7 @@ step
     .complete 86746,2
     .mob Legashi Rogue
 step
-    .goto Azshara,59.62,22.75
+    .goto Azshara,59.62,22.74
     >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot 5 |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
     .complete 86926,1
 step

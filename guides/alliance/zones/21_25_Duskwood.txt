@@ -94,7 +94,7 @@ step
     .xp <32,1
     .maxlevel 32
 step
-    .goto Duskwood,53.25,62.08
+    .goto Duskwood,53.28,62.14
     >>Kill |cRXP_ENEMY_Lost Stalker|r until you get |cRXP_LOOT_Ira's Dagger|r, then use it to start the quest
     .mob Lost Stalker
     .collect 281143,1,96137
@@ -129,18 +129,18 @@ step
     .isOnQuest 101
     .maxlevel 32
 step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .accept 95 >>Accept Sven's Revenge
-    .target Sven Yorgen
-step
-    .goto Duskwood,19.67,37.19
+    .goto Duskwood,20.45,35.63
     >>Kill |cRXP_ENEMY_Lost Knight|r until you get |cRXP_LOOT_Grant's Shield|r, then use it to start the quest
     .mob Lost Knight
     .collect 281147,1,79362
     .use 281147
     .accept 79362 >>Accept Grant's Shield
     .maxlevel 32
+step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .accept 95 >>Accept Sven's Revenge
+    .target Sven Yorgen
 step
     .goto Duskwood,22.39,43.04
     >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot 10 |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
@@ -182,16 +182,16 @@ step
     .accept 149 >>Accept Ghost Hair Thread
     .target Madame Eva
 step
-    .goto Duskwood,79.80,48.02
-    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .turnin -177,1 >>Turn in Look to the Stars
-    .target Viktori Prism'Antras
-step
     .goto Duskwood,81.99,59.09
     >>Talk to |cRXP_FRIENDLY_Blind Mary|r
     .turnin 149 >>Turn in Ghost Hair Thread
     .accept 154 >>Accept Return the Comb
     .target Blind Mary
+step
+    .goto Duskwood,79.80,48.02
+    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
+    .turnin -177,1 >>Turn in Look to the Stars
+    .target Viktori Prism'Antras
 step
     .goto Duskwood,75.79,45.32
     >>Talk to |cRXP_FRIENDLY_Madame Eva|r in Darkshire
@@ -315,16 +315,16 @@ step
     .target Sven Yorgen
     .maxlevel 35
 step
-    .goto Duskwood,16.66,37.75
-    >>Kill 3 |cRXP_ENEMY_Skeletal Healer|r (Proving Your Worth)
-    >>Kill 15 |cRXP_ENEMY_Skeletal Raider|r (Proving Your Worth)
+    .goto Duskwood,15.96,34.65
     >>Kill 3 |cRXP_ENEMY_Skeletal Warder|r (Proving Your Worth)
-    .complete -323,2
-    .complete -323,1
+    >>Kill 15 |cRXP_ENEMY_Skeletal Raider|r (Proving Your Worth)
+    >>Kill 3 |cRXP_ENEMY_Skeletal Healer|r (Proving Your Worth)
     .complete -323,3
-    .mob Skeletal Healer
-    .mob Skeletal Raider
+    .complete -323,1
+    .complete -323,2
     .mob Skeletal Warder
+    .mob Skeletal Raider
+    .mob Skeletal Healer
     .isOnQuest 323
     .maxlevel 35
 step
@@ -430,7 +430,7 @@ step
     .isOnQuest 57
     .maxlevel 33
 step
-    .goto Duskwood,21.52,67.75
+    .goto Duskwood,21.40,67.75
     >>Kill |cRXP_ENEMY_Lost Defender|r until you get |cRXP_LOOT_Silvia's Sword|r, then use it to start the quest
     .mob Lost Defender
     .collect 281145,1,79363

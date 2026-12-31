@@ -77,7 +77,7 @@ step
     .isQuestTurnedIn 751
     .maxlevel 17
 step
-    .goto Mulgore,60.33,60.49
+    .goto Mulgore,60.34,60.48
     >>Kill |cRXP_ENEMY_Herak the Pillager|r. Loot |cRXP_LOOT_Herak's Head|r (Drive Them Out)
     +Drive Them Out: part 3 done
     .mob Herak the Pillager

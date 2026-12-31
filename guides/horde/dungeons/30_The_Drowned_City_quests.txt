@@ -56,7 +56,7 @@ step
     >>Find the Drowned City Entrance (Locating the Lost City)
     .complete 95770,1
 step
-    .goto Stranglethorn Vale,23.09,25.96
+    .goto Stranglethorn Vale,23.09,25.97
     >>Kill |cRXP_ENEMY_Brinescale Skirmisher|r. Loot 10 |cRXP_LOOT_Brinescale Trident|r (Enemies in the Water)
     .complete 95773,1
     .mob Brinescale Skirmisher

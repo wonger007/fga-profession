@@ -8,7 +8,7 @@
 
 step
     .goto Stormwind City,48.71,87.62
-    >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 52. This guide picks them all up before you go in, so at level 52 one trip does the most|r
+    >>|cRXP_WARN_The quests for City of Dalaran, and those before them, open between level 25 and 30. This guide picks them all up before you go in, so at level 30 one trip does the most|r
     +Start collecting the quests
 step
     .goto Stormwind City,48.71,87.62
@@ -26,11 +26,6 @@ step
     .accept 92432 >>Accept An Alarming Request (level 30)
     .target Emissary Jacques
 step
-    .goto Alterac Mountains,14.15,60.05
-    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r in the City of Dalaran
-    .accept 96603 >>Accept Unstable Magic (level 48)
-    .target Archmage Celindra
-step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
     .turnin 92432 >>Turn in An Alarming Request
@@ -44,7 +39,6 @@ step
     .accept 92457,1 >>Starving Arcane
     .accept 92458,1 >>Heart of Disruption
     .accept 92489,1 >>Power Overwhelming
-    .accept 96603,1 >>Unstable Magic
     +Ready to enter City of Dalaran
 step
     #completewith inside1
@@ -54,12 +48,10 @@ step
     >>Kill 8 |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
     >>Kill 8 |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
     >>Kill 8 |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
-    >>Get 10 |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
     .complete -92456,1
     .complete -92457,1
     .complete -92457,2
     .complete -92457,3
-    .complete -96603,1
     .mob Seeking Remnant
     .mob Saturated Remnant
     .mob Mana Echo
@@ -83,20 +75,13 @@ step
     >>Kill 8 |cRXP_ENEMY_Seeking Remnant|r (Starving Arcane)
     >>Kill 8 |cRXP_ENEMY_Saturated Remnant|r (Starving Arcane)
     >>Kill 8 |cRXP_ENEMY_Mana Echo|r (Starving Arcane)
-    >>Get 10 |cRXP_LOOT_Mote of Unstable Magic|r. Check the quest log for where (Unstable Magic)
     .complete -92456,1
     .complete -92457,1
     .complete -92457,2
     .complete -92457,3
-    .complete -96603,1
     .mob Seeking Remnant
     .mob Saturated Remnant
     .mob Mana Echo
-step
-    .goto Alterac Mountains,14.15,60.05
-    >>Talk to |cRXP_FRIENDLY_Archmage Celindra|r in the City of Dalaran
-    .turnin 96603 >>Turn in Unstable Magic
-    .target Archmage Celindra
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r

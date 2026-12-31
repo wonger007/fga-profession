@@ -124,7 +124,7 @@ step
     .accept 87492 >>Accept Uncanny Crystal
     .target Torwa Pathfinder
 step
-    .goto Un'Goro Crater,66.26,75.15
+    .goto Un'Goro Crater,66.26,75.16
     >>Open |cRXP_PICK_Damaged Blue Crystal|r. Loot |cRXP_LOOT_Damaged Blue Crystal|r (Uncanny Crystal)
     .complete 87492,1
 step

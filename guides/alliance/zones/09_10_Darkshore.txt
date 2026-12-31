@@ -170,7 +170,7 @@ step
     .isOnQuest 957
     .maxlevel 18
 step
-    .goto Darkshore,44.64,58.61
+    .goto Darkshore,44.64,58.60
     >>North of the Ameth'Aran ruins near the mountain base: Kill |cRXP_ENEMY_Jai'vhanel|r. Loot |cRXP_LOOT_Feather of Jai'vhanel|r (WANTED: Jai'vhanel)
     .complete -98025,1
     .mob Jai'vhanel

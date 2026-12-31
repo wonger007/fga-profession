@@ -85,15 +85,15 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5121 >>Turn in High Chief Winterfall
-    .target Donova Snowden
-    .isOnQuest 5121
-step
-    .goto Winterspring,31.27,45.16
-    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .turnin 5123 >>Turn in The Final Piece
     .target Donova Snowden
     .isOnQuest 5123
+step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .turnin 5121 >>Turn in High Chief Winterfall
+    .target Donova Snowden
+    .isOnQuest 5121
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
@@ -171,15 +171,6 @@ step
     *Red Bag Blues: keep it, you turn it in when you go to Red Bag in Burning Steppes
     *Only if you have done Frosty Favors (84138)
     .isQuestTurnedIn 84138
-step
-    .goto Winterspring,60.70,37.70
-    >>Click |cRXP_PICK_Book|r
-    .accept 84399 >>Accept Ka-Boom!
-step
-    .goto Winterspring,60.70,37.70
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Ka-Boom!|r (Ka-Boom!)
-    *Ka-Boom!: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84399,1
 step
     .goto Winterspring,60.75,37.78
     >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r in Everlook
@@ -282,3 +273,51 @@ step
     >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r in Everlook
     .turnin 92859 >>Turn in Shroud of the Winter Wilds
     .target Evie Whirlbrew
+step
+    .goto Winterspring,60.70,37.70
+    >>Click |cRXP_PICK_Book|r
+    .accept 84399 >>Accept Ka-Boom!
+step
+    .goto Winterspring,60.70,37.70
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Ka-Boom!|r (Ka-Boom!)
+    *Ka-Boom!: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
+    .complete 84399,1
+step
+    .goto Winterspring,52.96,40.42
+    >>|cRXP_WARN_The next quests are for level 60 and up. If you're lower, do another zone of your level first|r
+    .xp 60
+step
+    .goto Winterspring,52.96,40.42
+    >>Talk to |cRXP_FRIENDLY_Thera Duskwhisper|r
+    .accept 96266 >>Accept Secret of the Barrow Deeps
+    .target Thera Duskwhisper
+    *Only if you have done Secret of the Barrow Deeps (96265)
+    .isQuestTurnedIn 96265
+step
+    .goto Winterspring,52.96,40.42
+    >>Get |cRXP_LOOT_Intricate Filigree|r. Check the quest log for where (Secret of the Barrow Deeps)
+    >>Bring |cRXP_LOOT_Greater Eternal Essence|r: from the auction house, a vendor or a profession (Secret of the Barrow Deeps)
+    >>Bring 2 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Secret of the Barrow Deeps)
+    *The arrow points to your next stop
+    .complete 96266,3
+    .complete 96266,2
+    .complete 96266,1
+    .isOnQuest 96266
+step
+    .goto Winterspring,52.96,40.42
+    >>Talk to |cRXP_FRIENDLY_Thera Duskwhisper|r
+    .turnin 96266 >>Turn in Secret of the Barrow Deeps
+    .target Thera Duskwhisper
+    .isOnQuest 96266
+step
+    .goto Winterspring,52.96,40.42
+    >>Talk to |cRXP_FRIENDLY_Thera Duskwhisper|r
+    .accept 97252 >>Accept Secret of the Barrow Deeps
+    .target Thera Duskwhisper
+    .isQuestTurnedIn 96266
+step
+    .goto Winterspring,52.96,40.42
+    >>Talk to |cRXP_FRIENDLY_Thera Duskwhisper|r
+    .turnin 97252 >>Turn in Secret of the Barrow Deeps
+    .target Thera Duskwhisper
+    .isOnQuest 97252

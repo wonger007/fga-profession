@@ -29,6 +29,37 @@ step
     .target Felgur Twocuts
     .maxlevel 43
 step
+    .goto Desolace,72.94,46.68
+    >>Kill |cRXP_ENEMY_Khan Dez'hepah|r. Loot |cRXP_LOOT_Khan Dez'hepah's Head|r (Khan Dez'hepah)
+    .complete -1365,1
+    .mob Khan Dez'hepah
+    .isOnQuest 1365
+    .maxlevel 43
+step
+    .goto Desolace,60.86,61.86
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
+    .accept 5561 >>Accept Kodo Roundup
+    .target Smeed Scrabblescrew
+    .maxlevel 42
+step
+    .goto Desolace,56.19,59.57
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
+    .turnin -1365,1 >>Turn in Khan Dez'hepah
+    .target Felgur Twocuts
+step
+    .goto Desolace,56.19,59.57
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
+    .accept 1366 >>Accept Centaur Bounty
+    .target Felgur Twocuts
+    .isQuestTurnedIn 1365
+    .maxlevel 38
+step
+    .goto Desolace,55.41,55.81
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
+    .turnin -5361,1 >>Turn in Family Tree if you have it
+    .target Nataka Longhorn
+    .isOnQuest 5361
+step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
     .accept 1482 >>Accept The Corrupter
@@ -37,11 +68,31 @@ step
     .isQuestTurnedIn 1481
     .maxlevel 43
 step
+    .goto Desolace,51.47,59.16
+    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks, 5 times (Kodo Roundup)
+    .complete -5561,1
+    .use 13892
+    .target Aged Kodo
+    .target Dying Kodo
+    .target Ancient Kodo
+    .isOnQuest 5561
+    .maxlevel 42
+step
     .goto Desolace,22.64,71.97
     >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r in Shadowprey Village
     .accept 6142 >>Accept Clam Bait
     .target Mai'Lahii
     .maxlevel 43
+step
+    .goto Desolace,30.76,55.71
+    >>Kill |cRXP_ENEMY_Maraudine Mauler|r, |cRXP_ENEMY_Maraudine Windchaser|r or |cRXP_ENEMY_Maraudine Scout|r. Loot 15 |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
+    *Centaur Bounty: the enemies are level 37 and up. Bring help, or come back at level 35
+    .complete -1366,1
+    .mob Maraudine Mauler
+    .mob Maraudine Windchaser
+    .mob Maraudine Scout
+    .isOnQuest 1366
+    .maxlevel 38
 step
     .goto Desolace,30.60,31.90
     >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot 10 |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
@@ -80,66 +131,16 @@ step
     .isOnQuest 5821
     .maxlevel 43
 step
-    .goto Desolace,72.94,46.68
-    >>Kill |cRXP_ENEMY_Khan Dez'hepah|r. Loot |cRXP_LOOT_Khan Dez'hepah's Head|r (Khan Dez'hepah)
-    .complete -1365,1
-    .mob Khan Dez'hepah
-    .isOnQuest 1365
-    .maxlevel 43
-step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
-    .accept 5561 >>Accept Kodo Roundup
-    .target Smeed Scrabblescrew
-    .maxlevel 42
-step
-    .goto Desolace,51.47,59.16
-    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks, 5 times (Kodo Roundup)
-    .complete -5561,1
-    .use 13892
-    .target Aged Kodo
-    .target Dying Kodo
-    .target Ancient Kodo
-    .isOnQuest 5561
-    .maxlevel 42
-step
-    .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
-    .turnin -1365,1 >>Turn in Khan Dez'hepah
-    .target Felgur Twocuts
-step
-    .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
-    .accept 1366 >>Accept Centaur Bounty
-    .target Felgur Twocuts
-    .isQuestTurnedIn 1365
-    .maxlevel 38
-step
-    .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
-    .turnin -5561,1 >>Turn in Kodo Roundup
     .turnin -5821,1 >>Turn in Bodyguard for Hire
+    .turnin -5561,1 >>Turn in Kodo Roundup
     .target Smeed Scrabblescrew
-step
-    .goto Desolace,69.28,76.40
-    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot 15 |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
-    .complete -1366,1
-    .mob Magram Guardian
-    .mob Magram Stormer
-    .mob Magram Wrangler
-    .isOnQuest 1366
-    .maxlevel 38
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
     .turnin -1366,1 >>Turn in Centaur Bounty
     .target Felgur Twocuts
-step
-    .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
-    .turnin -5361,1 >>Turn in Family Tree if you have it
-    .target Nataka Longhorn
-    .isOnQuest 5361
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
@@ -230,15 +231,25 @@ step
     .accept 6161 >>Accept Claim Rackmore's Treasure!
     .maxlevel 45
 step
+    .goto Desolace,36.05,24.78
+    >>Kill 5 |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
+    >>Kill 7 |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
+    .complete -6143,3
+    .complete -6143,2
+    .mob Slitherblade Sorceress
+    .mob Slitherblade Naga
+    .isOnQuest 6143
+    .maxlevel 45
+step
     .goto Desolace,31.97,18.97
-    >>Kill 7 |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
     >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
-    .complete -6143,1
+    >>Kill 7 |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
     .complete -6161,2
-    .mob Slitherblade Myrmidon
+    .complete -6143,1
     .mob Slitherblade Naga
     .mob Slitherblade Warrior
-    .isOnQuest 6143,6161
+    .mob Slitherblade Myrmidon
+    .isOnQuest 6161,6143
     .maxlevel 45
 step
     .goto Desolace,28.24,6.67
@@ -248,22 +259,6 @@ step
     .mob Lord Kragaru
     .isOnQuest 6027
     .maxlevel 47
-step
-    .goto Desolace,36.25,23.14
-    >>Kill 7 |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
-    >>Kill 5 |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
-    .complete -6143,2
-    .complete -6143,3
-    .mob Slitherblade Naga
-    .mob Slitherblade Sorceress
-    .isOnQuest 6143
-    .maxlevel 45
-step
-    .goto Desolace,38.88,27.16
-    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
-    .turnin -6027,1 >>Turn in Book of the Ancients
-    .target Azore Aldamort
-    .isOnQuest 6027
 step
     .goto Desolace,25.82,68.21
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
@@ -314,6 +309,12 @@ step
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
     .turnin -5581,1 >>Turn in Portals of the Legion
     .target Taiga Wisemane
+step
+    .goto Desolace,38.88,27.16
+    >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
+    .turnin -6027,1 >>Turn in Book of the Ancients
+    .target Azore Aldamort
+    .isOnQuest 6027
 step
     .goto Desolace,30.00,8.71
     >>Click |cRXP_PICK_Rackmore's Chest|r

@@ -24,7 +24,7 @@ step
     .accept 94881 >>Accept Curious Trinkets
     .target Ashe Amberhall
 step
-    .goto 2548,46.12,49.44
+    .goto 2548,46.27,48.49
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
     >>In Sunnyglade: Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
     .complete 94881,1
@@ -51,19 +51,19 @@ step
     .accept 94889 >>Accept Carving a Path (level 38)
     .target Sergeant Riftan
 step
-    .goto 2548,28.58,44.24
+    .goto 2548,29.53,43.40
+    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    >>In the Twilight's Shroud: Go to |cRXP_PICK_Farholde Scout|r and do what the quest asks, 5 times (No Soldier Left Behind)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    >>In the Twilight's Shroud: Go to |cRXP_PICK_Twilight Enforcer|r and do what the quest asks, 5 times (No Soldier Left Behind)
-    >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
+    .complete 94889,1
+    .complete 94888,1
     .complete 94889,3
     .complete 94889,2
-    .complete 94888,1
-    .complete 94889,1
+    .mob Twilight Fanatic
     .mob Twilight Champion
     .mob Twilight Corrupter
-    .mob Twilight Fanatic
-    .target Twilight Enforcer
+    .target Farholde Scout
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r

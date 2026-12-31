@@ -76,7 +76,7 @@ step
     *Only if you have done Dreadmaul Rock (3821, starts in Badlands)
     .isQuestTurnedIn 3821
 step
-    .goto Burning Steppes,79.66,47.43
+    .goto Burning Steppes,80.49,42.51
     >>In the caves and mines in Dreadmaul Rock: Kill |cRXP_ENEMY_Krom'Grul|r. Loot |cRXP_LOOT_Sha'ni's Nose-Ring|r (Krom'Grul)
     *Krom'Grul: Krom'Grul is level 54. Bring help, or come back at level 52
     *Krom'Grul: keep it, you turn it in when you go to Thal'trak Proudtusk in Badlands

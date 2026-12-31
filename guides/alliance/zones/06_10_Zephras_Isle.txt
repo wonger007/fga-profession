@@ -8,9 +8,132 @@
 #next 09-10 Westfall (A)
 
 step
-    .goto 2521,43.38,45.81
+    .goto 2521,62.10,73.34
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
+step
+    .goto 2521,62.10,73.34
+    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r in Valanaar
+    .accept 92679 >>Accept Blood Tithe
+    .target Alvarion Windfield
+step
+    .goto 2521,62.10,73.34
+    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r again (Blood Tithe)
+    .complete 92679,2
+    .target Alvarion Windfield
+step
+    .goto 2521,60.64,72.66
+    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r in Valanaar
+    .accept 93317 >>Accept Crab Season
+    .target Nyalah Brightfire
+    .maxlevel 14
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r or do what the quest asks there (Blood Tithe)
+    .complete 92679,1
+    .target Aamelia Windfield
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .turnin 92679 >>Turn in Blood Tithe
+    .target Aamelia Windfield
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .accept 92682 >>Accept Make Yourself Useful
+    .accept 92683 >>Accept Flutterfly Dust
+    .accept 92684 >>Accept Ornery Ornery Galestriders
+    .target Aamelia Windfield
+    .maxlevel 14
+step
+    .goto 2521,47.14,81.05
+    >>At the Windfield Orchard: Kill 5 |cRXP_ENEMY_Hungry Bandit|r (Make Yourself Useful)
+    +Make Yourself Useful: part 2 done
+    .mob Hungry Bandit
+    .isOnQuest 92682
+    .maxlevel 14
+step
+    .goto 2521,50.72,77.55
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Ornery Galestrider|r. Loot 7 |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (Ornery Ornery Galestriders)
+    >>In the Gustberry Lowlands: Open |cRXP_PICK_Flutterfly Dust|r. Loot 5 |cRXP_LOOT_Flutterfly Dust|r (Flutterfly Dust)
+    .complete -92684,1
+    .complete -92683,1
+    .mob Ornery Galestrider
+    .isOnQuest 92684,92683
+    .maxlevel 14
+step
+    .goto 2521,48.87,78.25
+    >>Talk to |cRXP_FRIENDLY_Malfunctioning Cyclone Construct|r
+    .accept 92698 >>Accept What Is My Purpose?
+    .target Malfunctioning Cyclone Construct
+step
+    .goto 2521,46.60,80.70
+    >>At the Windfield Orchard: Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
+    .complete -92682,1
+    .complete -92682,2
+    .isOnQuest 92682
+    .maxlevel 14
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .turnin 92698 >>Turn in What Is My Purpose?
+    .turnin -92682,1 >>Turn in Make Yourself Useful
+    .turnin -92683,1 >>Turn in Flutterfly Dust
+    .turnin -92684,1 >>Turn in Ornery Ornery Galestriders
+    .target Aamelia Windfield
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .accept 92685 >>Accept The Hills Have Eyes
+    .target Aamelia Windfield
+    .isQuestTurnedIn 92682
+    .isQuestTurnedIn 92683
+    .isQuestTurnedIn 92684
+    .maxlevel 14
+step
+    .goto 2521,47.89,74.95
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Bandit Highwayman|r. Loot 7 |cRXP_LOOT_Blood-Stained Bandit Mask|r (The Hills Have Eyes)
+    .complete -92685,1
+    .mob Bandit Highwayman
+    .isOnQuest 92685
+    .maxlevel 14
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .turnin -92685,1 >>Turn in The Hills Have Eyes
+    .target Aamelia Windfield
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .accept 92693 >>Accept Standing Our Ground
+    .target Aamelia Windfield
+    .isQuestTurnedIn 92685
+    .maxlevel 14
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r again (Standing Our Ground)
+    .complete -92693,1
+    .target Aamelia Windfield
+    .isOnQuest 92693
+    .maxlevel 14
+step
+    .goto 2521,47.82,77.81
+    >>Kill |cRXP_ENEMY_Ferauu the Bludgeon|r (Standing Our Ground)
+    .complete -92693,2
+    .mob Ferauu the Bludgeon
+    .isOnQuest 92693
+    .maxlevel 14
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .turnin -92693,1 >>Turn in Standing Our Ground
+    .target Aamelia Windfield
+step
+    .goto 2521,46.70,81.95
+    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
+    .accept 92703 >>Accept Deliver the News
+    .target Aamelia Windfield
+    .isQuestTurnedIn 92693
 step
     .goto 2521,43.38,45.81
     >>Click |cRXP_PICK_Bounty Available: Vulgara the Insatiable!|r
@@ -48,21 +171,12 @@ step
     .isQuestTurnedIn 92550
     .isQuestTurnedIn 93927
 step
-    .goto 2521,60.64,72.66
-    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r in Valanaar
-    .accept 93317 >>Accept Crab Season
-    .target Nyalah Brightfire
+    .goto 2521,51.98,58.23
+    >>Kill |cRXP_ENEMY_Windsong Crawler|r. Loot 6 |cRXP_LOOT_Windsong Crawler Meat|r (Crab Season)
+    .complete -93317,1
+    .mob Windsong Crawler
+    .isOnQuest 93317
     .maxlevel 14
-step
-    .goto 2521,62.10,73.34
-    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r in Valanaar
-    .accept 92679 >>Accept Blood Tithe
-    .target Alvarion Windfield
-step
-    .goto 2521,62.10,73.34
-    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r again (Blood Tithe)
-    .complete 92679,2
-    .target Alvarion Windfield
 step
     .goto 2521,66.17,76.51
     >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
@@ -119,131 +233,17 @@ step
     .isQuestTurnedIn 92727
     .maxlevel 15
 step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r or do what the quest asks there (Blood Tithe)
-    .complete 92679,1
-    .target Aamelia Windfield
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .turnin 92679 >>Turn in Blood Tithe
-    .target Aamelia Windfield
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .accept 92682 >>Accept Make Yourself Useful
-    .accept 92683 >>Accept Flutterfly Dust
-    .accept 92684 >>Accept Ornery Ornery Galestriders
-    .target Aamelia Windfield
-    .maxlevel 14
-step
-    .goto 2521,46.60,80.70
-    >>At the Windfield Orchard: Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
-    +Make Yourself Useful: part 1 done
-    .isOnQuest 92682
-    .maxlevel 14
-step
-    .goto 2521,48.87,78.25
-    >>Talk to |cRXP_FRIENDLY_Malfunctioning Cyclone Construct|r
-    .accept 92698 >>Accept What Is My Purpose?
-    .target Malfunctioning Cyclone Construct
-step
-    .goto 2521,50.40,77.60
-    >>In the Gustberry Lowlands: Open |cRXP_PICK_Flutterfly Dust|r. Loot 5 |cRXP_LOOT_Flutterfly Dust|r (Flutterfly Dust)
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Ornery Galestrider|r. Loot 7 |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (Ornery Ornery Galestriders)
-    .complete -92683,1
-    .complete -92684,1
-    .mob Ornery Galestrider
-    .isOnQuest 92683,92684
-    .maxlevel 14
-step
-    .goto 2521,47.68,80.95
-    >>At the Windfield Orchard: Kill 5 |cRXP_ENEMY_Hungry Bandit|r (Make Yourself Useful)
-    .complete -92682,1
-    .complete -92682,2
-    .mob Hungry Bandit
-    .isOnQuest 92682
-    .maxlevel 14
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .turnin 92698 >>Turn in What Is My Purpose?
-    .turnin -92682,1 >>Turn in Make Yourself Useful
-    .turnin -92684,1 >>Turn in Ornery Ornery Galestriders
-    .turnin -92683,1 >>Turn in Flutterfly Dust
-    .target Aamelia Windfield
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .accept 92685 >>Accept The Hills Have Eyes
-    .target Aamelia Windfield
-    .isQuestTurnedIn 92682
-    .isQuestTurnedIn 92683
-    .isQuestTurnedIn 92684
-    .maxlevel 14
-step
-    .goto 2521,47.89,74.95
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Bandit Highwayman|r. Loot 7 |cRXP_LOOT_Blood-Stained Bandit Mask|r (The Hills Have Eyes)
-    .complete -92685,1
-    .mob Bandit Highwayman
-    .isOnQuest 92685
-    .maxlevel 14
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .turnin -92685,1 >>Turn in The Hills Have Eyes
-    .target Aamelia Windfield
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .accept 92693 >>Accept Standing Our Ground
-    .target Aamelia Windfield
-    .isQuestTurnedIn 92685
-    .maxlevel 14
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r again (Standing Our Ground)
-    .complete -92693,1
-    .target Aamelia Windfield
-    .isOnQuest 92693
-    .maxlevel 14
-step
-    .goto 2521,47.82,77.81
-    >>Kill |cRXP_ENEMY_Ferauu the Bludgeon|r (Standing Our Ground)
-    .complete -92693,2
-    .mob Ferauu the Bludgeon
-    .isOnQuest 92693
-    .maxlevel 14
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .turnin -92693,1 >>Turn in Standing Our Ground
-    .target Aamelia Windfield
-step
-    .goto 2521,46.70,81.95
-    >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .accept 92703 >>Accept Deliver the News
-    .target Aamelia Windfield
-    .isQuestTurnedIn 92693
-step
-    .goto 2521,51.13,71.05
-    >>Kill |cRXP_ENEMY_Windsong Crawler|r. Loot 6 |cRXP_LOOT_Windsong Crawler Meat|r (Crab Season)
-    .complete -93317,1
-    .mob Windsong Crawler
-    .isOnQuest 93317
-    .maxlevel 14
-step
-    .goto 2521,50.63,65.40
-    >>Go to |cRXP_PICK_Fillion Flamebreeze|r and do what the quest asks (The Missing Scholar)
-    +The Missing Scholar: part 1 done
-    .target Fillion Flamebreeze
+    .goto 2521,52.08,69.40
+    >>Go to |cRXP_PICK_Dusty Bedroll|r and do what the quest asks (The Missing Scholar)
+    +The Missing Scholar: part 2 done
     .isOnQuest 92849
     .maxlevel 15
 step
-    .goto 2521,52.08,69.40
-    >>Go to |cRXP_PICK_Dusty Bedroll|r and do what the quest asks (The Missing Scholar)
+    .goto 2521,50.63,65.40
+    >>Go to |cRXP_PICK_Fillion Flamebreeze|r and do what the quest asks (The Missing Scholar)
     .complete -92849,1
     .complete -92849,2
+    .target Fillion Flamebreeze
     .isOnQuest 92849
     .maxlevel 15
 step
@@ -260,7 +260,7 @@ step
     .isQuestTurnedIn 92849
     .maxlevel 15
 step
-    .goto 2521,52.16,65.80
+    .goto 2521,52.52,65.47
     >>In the Shriekling Den: Kill |cRXP_ENEMY_Shriekling Matriarch|r. Loot |cRXP_LOOT_Shriekling Matriarch's Head|r (The Missing Scholar)
     .complete -92850,1
     .mob Shriekling Matriarch
@@ -312,10 +312,82 @@ step
     .isQuestTurnedIn 99260
     .maxlevel 16
 step
+    .goto 2521,65.96,74.31
+    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
+    .accept 94896 >>Accept Aid For The Refugees
+    .accept 94897 >>Accept The Fate of a Loved One
+    .target Ealaane Nimbuswalker
+    .maxlevel 16
+step
     .goto 2521,63.99,75.08
     >>Talk to |cRXP_FRIENDLY_Lotheluum Starbreeze|r
     .accept 94484 >>Accept Unnerving Silence
     .target Lotheluum Starbreeze
+step
+    .goto 2521,61.76,39.13
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
+    .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
+    .turnin 94484 >>Turn in Unnerving Silence
+    .target Elegael Thornpaw
+step
+    .goto 2521,61.76,39.13
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
+    .accept 94486 >>Accept Feathers for Binding
+    .accept 94487 >>Accept Unwanted and Unworthy
+    .target Elegael Thornpaw
+    .maxlevel 16
+step
+    .goto 2521,57.10,39.77
+    >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
+    .complete -94486,1
+    .mob Shadowgale Shriekling
+    .isOnQuest 94486
+    .maxlevel 16
+step
+    .goto 2521,57.05,29.35
+    >>In the Ruins of Ban'aethal: Kill |cRXP_ENEMY_Resaan Nimbuswalker|r. Loot |cRXP_LOOT_Resaan's Heirloom|r (The Fate of a Loved One)
+    .complete -94897,1
+    .mob Resaan Nimbuswalker
+    .isOnQuest 94897
+    .maxlevel 16
+step
+    .goto 2521,58.36,32.70
+    >>In the ruins of Ban'aethal: Open |cRXP_PICK_Abandoned Belongings|r. Loot 8 |cRXP_LOOT_Abandoned Belongings|r (Aid For The Refugees)
+    .complete -94896,1
+    .isOnQuest 94896
+    .maxlevel 16
+step
+    .goto 2521,63.52,37.68
+    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
+    .complete -94487,1
+    .mob Al'Aketh Stormchaser
+    .mob Al'Aketh Footsoldier
+    .isOnQuest 94487
+    .maxlevel 16
+step
+    .goto 2521,61.76,39.13
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
+    .turnin -94487,1 >>Turn in Unwanted and Unworthy
+    .turnin -94486,1 >>Turn in Feathers for Binding
+    .target Elegael Thornpaw
+step
+    .goto 2521,56.81,61.11
+    >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
+    .accept 98512 >>Accept Al'Aketh Assassins
+    .target Fendaal Windstone
+    .maxlevel 16
+step
+    .goto 2521,55.54,60.22
+    >>Kill 10 |cRXP_ENEMY_Al'Aketh Assassin|r (Al'Aketh Assassins)
+    .complete -98512,1
+    .mob Al'Aketh Assassin
+    .isOnQuest 98512
+    .maxlevel 16
+step
+    .goto 2521,56.81,61.11
+    >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
+    .turnin -98512,1 >>Turn in Al'Aketh Assassins
+    .target Fendaal Windstone
 step
     .goto 2521,47.50,68.60
     >>Go to |cRXP_PICK_Windstone Formation|r and do what the quest asks (Catching Wind)
@@ -339,90 +411,18 @@ step
 step
     .goto 2521,65.96,74.31
     >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
-    .accept 94897 >>Accept The Fate of a Loved One
-    .accept 94896 >>Accept Aid For The Refugees
-    .target Ealaane Nimbuswalker
-    .maxlevel 16
-step
-    .goto 2521,56.81,61.11
-    >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
-    .accept 98512 >>Accept Al'Aketh Assassins
-    .target Fendaal Windstone
-    .maxlevel 16
-step
-    .goto 2521,55.54,60.22
-    >>Kill 10 |cRXP_ENEMY_Al'Aketh Assassin|r (Al'Aketh Assassins)
-    .complete -98512,1
-    .mob Al'Aketh Assassin
-    .isOnQuest 98512
-    .maxlevel 16
-step
-    .goto 2521,56.81,61.11
-    >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
-    .turnin -98512,1 >>Turn in Al'Aketh Assassins
-    .target Fendaal Windstone
-step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
-    .turnin 94484 >>Turn in Unnerving Silence
-    .target Elegael Thornpaw
-step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .accept 94486 >>Accept Feathers for Binding
-    .accept 94487 >>Accept Unwanted and Unworthy
-    .target Elegael Thornpaw
-    .maxlevel 16
-step
-    .goto 2521,57.08,39.59
-    >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
-    .complete -94486,1
-    .mob Shadowgale Shriekling
-    .isOnQuest 94486
-    .maxlevel 16
-step
-    .goto 2521,57.05,29.35
-    >>In the Ruins of Ban'aethal: Kill |cRXP_ENEMY_Resaan Nimbuswalker|r. Loot |cRXP_LOOT_Resaan's Heirloom|r (The Fate of a Loved One)
-    .complete -94897,1
-    .mob Resaan Nimbuswalker
-    .isOnQuest 94897
-    .maxlevel 16
-step
-    .goto 2521,58.36,32.70
-    >>In the ruins of Ban'aethal: Open |cRXP_PICK_Abandoned Belongings|r. Loot 8 |cRXP_LOOT_Abandoned Belongings|r (Aid For The Refugees)
-    .complete -94896,1
-    .isOnQuest 94896
-    .maxlevel 16
-step
-    .goto 2521,63.00,37.30
-    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
-    .complete -94487,1
-    .mob Al'Aketh Stormchaser
-    .mob Al'Aketh Footsoldier
-    .isOnQuest 94487
-    .maxlevel 16
-step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .turnin -94487,1 >>Turn in Unwanted and Unworthy
-    .turnin -94486,1 >>Turn in Feathers for Binding
-    .target Elegael Thornpaw
-step
-    .goto 2521,62.27,51.10
-    >>At the Gustberry Fields or Shrine of Akir, north of Valanaar: Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Avenged Tenfold)
-    .complete -92834,1
-    .mob Al'Aketh Guardian
-    .mob Al'Aketh Spiritcaller
-    .mob Al'Aketh Blademaster
-    .isOnQuest 92834
-    .maxlevel 16
-step
-    .goto 2521,65.96,74.31
-    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
     .turnin -94897,1 >>Turn in The Fate of a Loved One
     .turnin -94896,1 >>Turn in Aid For The Refugees
     .target Ealaane Nimbuswalker
+step
+    .goto 2521,65.48,67.49
+    >>At the Gustberry Fields or Shrine of Akir, north of Valanaar: Kill |cRXP_ENEMY_Al'Aketh Preacher|r, |cRXP_ENEMY_Al'Aketh Pillager|r or |cRXP_ENEMY_Al'Aketh Brawler|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Avenged Tenfold)
+    .complete -92834,1
+    .mob Al'Aketh Preacher
+    .mob Al'Aketh Pillager
+    .mob Al'Aketh Brawler
+    .isOnQuest 92834
+    .maxlevel 16
 step
     .goto 2521,66.63,79.94
     >>Talk to |cRXP_FRIENDLY_Elaadrin Evengale|r
@@ -497,27 +497,21 @@ step
     .isQuestTurnedIn 93320
     .maxlevel 16
 step
-    .goto 2521,65.75,66.93
-    >>In the Gustberry Lowlands: Kill 4 |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
-    .complete -92642,1
-    .mob Al'Aketh Healer
-    .isOnQuest 92642
-    .maxlevel 16
-step
-    .goto 2521,65.75,66.93
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Brawler|r, |cRXP_ENEMY_Al'Aketh Healer|r or |cRXP_ENEMY_Commander Belguilos|r (Breaking the Breaker)
-    .complete -92645,1
-    .mob Al'Aketh Brawler
-    .mob Al'Aketh Healer
-    .mob Commander Belguilos
-    .isOnQuest 92645
-    .maxlevel 16
-step
-    .goto 2521,65.49,67.52
+    .goto 2521,65.48,67.49
     >>In the Gustberry Lowlands: Kill 8 |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
+    >>In the Gustberry Lowlands: Kill 4 |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
     .complete -92642,2
+    .complete -92642,1
     .mob Al'Aketh Brawler
+    .mob Al'Aketh Healer
     .isOnQuest 92642
+    .maxlevel 16
+step
+    .goto 2521,65.58,65.62
+    >>In the Gustberry Lowlands: Go to |cRXP_PICK_Commander Belguilos|r and do what the quest asks (Breaking the Breaker)
+    .complete -92645,1
+    .target Commander Belguilos
+    .isOnQuest 92645
     .maxlevel 16
 step
     .goto 2521,69.65,67.07
@@ -607,7 +601,7 @@ step
     .target Strange Hermit
     .maxlevel 18
 step
-    .goto 2521,57.95,32.19
+    .goto 2521,57.95,32.18
     >>In Shadowgale Forest: Kill 10 |cRXP_ENEMY_Wind Hollow|r (Free the Hollows)
     .complete -93172,1
     .mob Wind Hollow
@@ -626,7 +620,7 @@ step
     .turnin -93172,1 >>Turn in Free the Hollows
     .target Strange Hermit
 step
-    .goto 2521,57.08,39.59
+    .goto 2521,57.10,39.77
     >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 8 |cRXP_LOOT_Shriekling Talons|r (Unwelcome Visitors)
     .complete -92741,1
     .mob Shadowgale Shriekling
@@ -706,9 +700,9 @@ step
 step
     .goto 2521,61.76,39.13
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .turnin -94489,1 >>Turn in The Wounds of Betrayal
-    .turnin -94488,1 >>Turn in The Ties That Bind
     .turnin -94490 >>Turn in Ripped Missive
+    .turnin -94488,1 >>Turn in The Ties That Bind
+    .turnin -94489,1 >>Turn in The Wounds of Betrayal
     .target Elegael Thornpaw
 step
     .goto 2521,61.76,39.13
@@ -807,16 +801,16 @@ step
     .isQuestTurnedIn 93065
     .maxlevel 17
 step
-    .goto 2521,62.27,51.10
-    >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 5 |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
+    .goto 2521,62.29,51.05
+    >>Kill |cRXP_ENEMY_Al'Aketh Spiritcaller|r, |cRXP_ENEMY_Al'Aketh Guardian|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 5 |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
     .complete -93165,1
-    .mob Al'Aketh Guardian
     .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Guardian
     .mob Al'Aketh Blademaster
     .isOnQuest 93165
     .maxlevel 18
 step
-    .goto 2521,62.27,51.10
+    .goto 2521,62.29,51.05
     >>Kill 7 |cRXP_ENEMY_Al'Aketh Guardian|r (Making Our Move)
     >>Kill 7 |cRXP_ENEMY_Al'Aketh Spiritcaller|r (Making Our Move)
     >>Kill 7 |cRXP_ENEMY_Al'Aketh Blademaster|r (Making Our Move)

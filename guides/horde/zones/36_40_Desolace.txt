@@ -76,15 +76,6 @@ step
     .isOnQuest 93465
     .maxlevel 50
 step
-    .goto Desolace,69.28,76.40
-    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot 5 |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
-    .complete -93225,1
-    .mob Magram Guardian
-    .mob Magram Stormer
-    .mob Magram Wrangler
-    .isOnQuest 93225
-    .maxlevel 50
-step
     .goto Desolace,64.18,91.63
     >>Kill |cRXP_ENEMY_Centaur Spectre|r. Loot 8 |cRXP_LOOT_Ghost-o-plasm|r. You need |cRXP_LOOT_Crate of Ghost Magnets|r for this, which the quest gives you (Ghost-o-plasm Round Up)
     .complete -6134,1
@@ -108,6 +99,15 @@ step
     .accept 96222 >>Accept Khan Hratha
     .target Umarak
     .maxlevel 52
+step
+    .goto Desolace,35.91,85.62
+    >>Kill |cRXP_ENEMY_Gelkis Guardian|r, |cRXP_ENEMY_Gelkis Windchaser|r or |cRXP_ENEMY_Gelkis Stamper|r. Loot 5 |cRXP_LOOT_Carved Centaur Totem|r (Carved Centaur Totems)
+    .complete -93225,1
+    .mob Gelkis Guardian
+    .mob Gelkis Windchaser
+    .mob Gelkis Stamper
+    .isOnQuest 93225
+    .maxlevel 50
 step
     .goto Desolace,23.41,72.58
     >>Click |cRXP_PICK_Lost Shipping Crate|r

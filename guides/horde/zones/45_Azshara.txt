@@ -63,7 +63,7 @@ step
     .accept 91608 >>Accept Gettin' Buzzed
     .target Kurll
 step
-    .goto Azshara,18.43,56.45
+    .goto Azshara,18.90,55.22
     >>Kill |cRXP_ENEMY_Honey Wasp|r. Loot 5 |cRXP_LOOT_Wild Honey|r. You need |cRXP_LOOT_Pellet Gun|r for this, which the quest gives you (Gettin' Buzzed)
     .complete 91608,1
     .use 238501

@@ -291,7 +291,7 @@ step << Rogue
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
     .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
 step << Undead Paladin
-    .goto Silverpine Forest,49.20,86.53
+    .goto Silverpine Forest,49.22,86.54
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
     .complete 95140,1
     .complete 95140,2

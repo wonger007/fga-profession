@@ -49,6 +49,13 @@ step
     .target Quinn
     .maxlevel 56
 step
+    .goto Tanaris,51.41,28.75
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
+    .accept 3042 >>Accept Troll Temper
+    .target Trenton Lighthammer
+    *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 56
+step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
     .accept 1691 >>Accept More Wastewander Justice
@@ -131,43 +138,105 @@ step
     .target Stoley
     .maxlevel 56
 step
-    .goto Tanaris,74.31,46.49
-    >>Kill 10 |cRXP_ENEMY_Southsea Swashbuckler|r (Southsea Shakedown)
-    >>Kill |cRXP_ENEMY_Southsea Swashbuckler|r, |cRXP_ENEMY_Southsea Dock Worker|r or |cRXP_ENEMY_Southsea Freebooter|r. Loot 20 |cRXP_LOOT_Southsea Pirate Hat|r (Pirate Hats Ahoy!)
-    >>Kill 10 |cRXP_ENEMY_Southsea Pirate|r (Southsea Shakedown)
-    >>Kill 10 |cRXP_ENEMY_Southsea Freebooter|r (Southsea Shakedown)
-    >>Kill 10 |cRXP_ENEMY_Southsea Dock Worker|r (Southsea Shakedown)
-    .complete -8366,4
-    .complete -8365,1
-    .complete -8366,1
-    .complete -8366,2
-    .complete -8366,3
-    .mob Southsea Swashbuckler
-    .mob Southsea Dock Worker
-    .mob Southsea Freebooter
-    .mob Southsea Pirate
-    .isOnQuest 8366,8365
-    .maxlevel 56
+    .goto Tanaris,62.25,35.00
+    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
+    .complete -1707,1
+    .mob Wastewander Rogue
+    .mob Wastewander Thief
+    .mob Wastewander Shadow Mage
+    .isOnQuest 1707
+    .maxlevel 55
 step
-    .goto Tanaris,73.37,47.14
-    >>Kill |cRXP_ENEMY_Andre Firebeard|r. Loot |cRXP_LOOT_Firebeard's Head|r (WANTED: Andre Firebeard)
-    .complete -2875,1
-    .mob Andre Firebeard
-    .isOnQuest 2875
-    .maxlevel 56
+    .goto Tanaris,62.25,35.00
+    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Slake That Thirst)
+    .complete -379,1
+    .mob Wastewander Rogue
+    .mob Wastewander Thief
+    .mob Wastewander Shadow Mage
+    .isOnQuest 379
+    .maxlevel 57
 step
-    .goto Tanaris,72.66,47.82
-    >>Click |cRXP_PICK_Book|r
-    .accept 81949 >>Accept Legends of the Tidesages
-    .maxlevel 56
+    .goto Tanaris,62.25,35.00
+    >>Kill 8 |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
+    >>Kill 10 |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
+    .complete -1691,1
+    .complete -1691,3
+    .mob Wastewander Rogue
+    .mob Wastewander Shadow Mage
+    .isOnQuest 1691
+    .maxlevel 55
 step
-    .goto Tanaris,72.66,47.82
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Legends of the Tidesages|r (Legends of the Tidesages)
-    >>Open |cRXP_PICK_Stolen Cargo|r. Loot |cRXP_LOOT_Stoley's Shipment|r (Stoley's Shipment)
-    *Legends of the Tidesages: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -81949,1
-    .complete -2873,1
-    .isOnQuest 81949,2873
+    .goto Tanaris,61.77,38.17
+    >>Kill |cRXP_ENEMY_Caliph Scorpidsting|r. Loot |cRXP_LOOT_Caliph Scorpidsting's Head|r (WANTED: Caliph Scorpidsting)
+    .complete -2781,1
+    .mob Caliph Scorpidsting
+    .isOnQuest 2781
+    .maxlevel 57
+step
+    .goto Tanaris,58.98,38.51
+    >>Kill 6 |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
+    .complete -1691,2
+    .mob Wastewander Assassin
+    .isOnQuest 1691
+    .maxlevel 55
+step
+    .goto Tanaris,52.49,28.45
+    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r in Gadgetzan, in or next to the inn
+    .turnin -1707,1 >>Turn in Water Pouch Bounty
+    .target Spigot Operator Luglunket
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
+    .turnin -2781,1 >>Turn in WANTED: Caliph Scorpidsting
+    .target Chief Engineer Bilgewhizzle
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
+    .turnin -379,1 >>Turn in Slake That Thirst
+    .target Chief Engineer Bilgewhizzle
+    .isOnQuest 379
+step
+    .goto Tanaris,52.46,28.51
+    >>Use |cRXP_LOOT_Model 4711-FTZ Power Source|r from the quest before to start the next one
+    .use 8524
+    .accept 654 >>Accept Tanaris Field Sampling
+    .isQuestTurnedIn 379
+    .maxlevel 57
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
+    .turnin -1691,1 >>Turn in More Wastewander Justice
+    .target Chief Engineer Bilgewhizzle
+    .isOnQuest 1691
+step
+    .goto Tanaris,52.46,28.51
+    >>Get 8 |cRXP_LOOT_Acceptable Scorpid Sample|r. Check the quest log for where (Tanaris Field Sampling)
+    >>Get 8 |cRXP_LOOT_Acceptable Hyena Sample|r. Check the quest log for where (Tanaris Field Sampling)
+    >>Get 8 |cRXP_LOOT_Acceptable Basilisk Sample|r. Check the quest log for where (Tanaris Field Sampling)
+    *The arrow points to your next stop
+    .complete -654,3
+    .complete -654,2
+    .complete -654,1
+    .isOnQuest 654
+    .maxlevel 57
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
+    .turnin -654,1 >>Turn in Tanaris Field Sampling
+    .target Chief Engineer Bilgewhizzle
+    .isOnQuest 654
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
+    .accept 864 >>Accept Return to Apothecary Zinge
+    .target Chief Engineer Bilgewhizzle
+    *Return to Apothecary Zinge: keep it, you turn it in when you go to Apothecary Zinge in Undercity
+    .isQuestTurnedIn 654
+step
+    .goto Tanaris,51.37,30.57
+    >>Open |cRXP_PICK_Gnomish Garbage|r. Loot 7 |cRXP_LOOT_Desert Debris|r (Gritty Business)
+    .complete -97534,1
+    .isOnQuest 97534
     .maxlevel 56
 step
     .goto Tanaris,41.21,55.16
@@ -196,10 +265,63 @@ step
     .isOnQuest 3520
     .maxlevel 55
 step
-    .goto Tanaris,66.56,22.27
-    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
-    .turnin -8365,1 >>Turn in Pirate Hats Ahoy!
-    .target Haughty Modiste
+    .goto Tanaris,72.17,46.76
+    >>Open |cRXP_PICK_Stolen Cargo|r. Loot |cRXP_LOOT_Stoley's Shipment|r (Stoley's Shipment)
+    .complete -2873,1
+    .isOnQuest 2873
+    .maxlevel 56
+step
+    .goto Tanaris,72.66,47.82
+    >>Click |cRXP_PICK_Book|r
+    .accept 81949 >>Accept Legends of the Tidesages
+    .maxlevel 56
+step
+    .goto Tanaris,72.66,47.82
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Legends of the Tidesages|r (Legends of the Tidesages)
+    >>Kill |cRXP_ENEMY_Andre Firebeard|r. Loot |cRXP_LOOT_Firebeard's Head|r (WANTED: Andre Firebeard)
+    *Legends of the Tidesages: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -81949,1
+    .complete -2875,1
+    .mob Andre Firebeard
+    .isOnQuest 81949,2875
+    .maxlevel 56
+step
+    .goto Tanaris,74.31,46.49
+    >>Kill |cRXP_ENEMY_Southsea Swashbuckler|r, |cRXP_ENEMY_Southsea Dock Worker|r or |cRXP_ENEMY_Southsea Freebooter|r. Loot 20 |cRXP_LOOT_Southsea Pirate Hat|r (Pirate Hats Ahoy!)
+    >>Kill 10 |cRXP_ENEMY_Southsea Pirate|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Freebooter|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Dock Worker|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Swashbuckler|r (Southsea Shakedown)
+    .complete -8365,1
+    .complete -8366,1
+    .complete -8366,2
+    .complete -8366,3
+    .complete -8366,4
+    .mob Southsea Swashbuckler
+    .mob Southsea Dock Worker
+    .mob Southsea Freebooter
+    .mob Southsea Pirate
+    .isOnQuest 8365,8366
+    .maxlevel 56
+step
+    .goto Tanaris,67.11,23.98
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
+    .turnin -2873,1 >>Turn in Stoley's Shipment
+    .target Stoley
+step
+    .goto Tanaris,67.11,23.98
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
+    .accept 2874 >>Accept Deliver to MacKinley
+    .target Stoley
+    *Deliver to MacKinley: keep it, you turn it in when you go to "Sea Wolf" MacKinley in Stranglethorn Vale
+    .isQuestTurnedIn 2873
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
+    .turnin -2875,1 >>Turn in WANTED: Andre Firebeard
+    .turnin -8366,1 >>Turn in Southsea Shakedown
+    .turnin -97530,1 >>Turn in Dunemaul Dues
+    .target Security Chief Bilgewhizzle
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
@@ -214,141 +336,10 @@ step
     .isQuestTurnedIn 3520
     .maxlevel 58
 step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
-    .turnin -8366,1 >>Turn in Southsea Shakedown
-    .turnin -2875,1 >>Turn in WANTED: Andre Firebeard
-    .turnin -97530,1 >>Turn in Dunemaul Dues
-    .target Security Chief Bilgewhizzle
-step
-    .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
-    .turnin -2873,1 >>Turn in Stoley's Shipment
-    .target Stoley
-step
-    .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
-    .accept 2874 >>Accept Deliver to MacKinley
-    .target Stoley
-    *Deliver to MacKinley: keep it, you turn it in when you go to "Sea Wolf" MacKinley in Stranglethorn Vale
-    .isQuestTurnedIn 2873
-step
-    .goto Tanaris,62.25,35.00
-    >>Kill 8 |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
-    .complete -1691,1
-    .mob Wastewander Rogue
-    .isOnQuest 1691
-    .maxlevel 55
-step
-    .goto Tanaris,62.25,35.00
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Slake That Thirst)
-    .complete -379,1
-    .mob Wastewander Rogue
-    .mob Wastewander Thief
-    .mob Wastewander Shadow Mage
-    .isOnQuest 379
-    .maxlevel 57
-step
-    .goto Tanaris,62.25,35.00
-    >>Kill 10 |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
-    .complete -1691,3
-    .mob Wastewander Shadow Mage
-    .isOnQuest 1691
-    .maxlevel 55
-step
-    .goto Tanaris,62.25,35.00
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
-    .complete -1707,1
-    .mob Wastewander Rogue
-    .mob Wastewander Thief
-    .mob Wastewander Shadow Mage
-    .isOnQuest 1707
-    .maxlevel 55
-step
-    .goto Tanaris,61.77,38.17
-    >>Kill |cRXP_ENEMY_Caliph Scorpidsting|r. Loot |cRXP_LOOT_Caliph Scorpidsting's Head|r (WANTED: Caliph Scorpidsting)
-    .complete -2781,1
-    .mob Caliph Scorpidsting
-    .isOnQuest 2781
-    .maxlevel 57
-step
-    .goto Tanaris,58.98,38.51
-    >>Kill 6 |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
-    .complete -1691,2
-    .mob Wastewander Assassin
-    .isOnQuest 1691
-    .maxlevel 55
-step
-    .goto Tanaris,51.21,30.73
-    >>Open |cRXP_PICK_Gnomish Garbage|r. Loot 7 |cRXP_LOOT_Desert Debris|r (Gritty Business)
-    .complete -97534,1
-    .isOnQuest 97534
-    .maxlevel 56
-step
-    .goto Tanaris,52.49,28.45
-    >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r in Gadgetzan, in or next to the inn
-    .turnin -1707,1 >>Turn in Water Pouch Bounty
-    .target Spigot Operator Luglunket
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .turnin -1691,1 >>Turn in More Wastewander Justice
-    .target Chief Engineer Bilgewhizzle
-    .isOnQuest 1691
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .turnin -379,1 >>Turn in Slake That Thirst
-    .target Chief Engineer Bilgewhizzle
-    .isOnQuest 379
-step
-    .goto Tanaris,52.46,28.51
-    >>Use |cRXP_LOOT_Model 4711-FTZ Power Source|r from the quest before to start the next one
-    .use 8524
-    .accept 654 >>Accept Tanaris Field Sampling
-    .isQuestTurnedIn 379
-    .maxlevel 57
-step
-    .goto Tanaris,52.46,28.51
-    >>Get 8 |cRXP_LOOT_Acceptable Scorpid Sample|r. Check the quest log for where (Tanaris Field Sampling)
-    >>Get 8 |cRXP_LOOT_Acceptable Hyena Sample|r. Check the quest log for where (Tanaris Field Sampling)
-    >>Get 8 |cRXP_LOOT_Acceptable Basilisk Sample|r. Check the quest log for where (Tanaris Field Sampling)
-    *The arrow points to your next stop
-    .complete -654,3
-    .complete -654,2
-    .complete -654,1
-    .isOnQuest 654
-    .maxlevel 57
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .turnin -654,1 >>Turn in Tanaris Field Sampling
-    .target Chief Engineer Bilgewhizzle
-    .isOnQuest 654
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .turnin -2781,1 >>Turn in WANTED: Caliph Scorpidsting
-    .target Chief Engineer Bilgewhizzle
-step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .accept 864 >>Accept Return to Apothecary Zinge
-    .target Chief Engineer Bilgewhizzle
-    *Return to Apothecary Zinge: keep it, you turn it in when you go to Apothecary Zinge in Undercity
-    .isQuestTurnedIn 654
-step
-    .goto Tanaris,51.41,28.75
-    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
-    .accept 3042 >>Accept Troll Temper
-    .target Trenton Lighthammer
-    *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
-    .maxlevel 56
-step
-    .goto Tanaris,51.12,27.88
-    >>Talk to |cRXP_FRIENDLY_Quinn|r in Gadgetzan
-    .turnin -97534,1 >>Turn in Gritty Business
-    .target Quinn
+    .goto Tanaris,66.56,22.27
+    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
+    .turnin -8365,1 >>Turn in Pirate Hats Ahoy!
+    .target Haughty Modiste
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
@@ -362,6 +353,11 @@ step
     .target Tran'rek
     *Scarab Shells: done inside Zul'Farrak. Pick it up now, finish it with a group
     .maxlevel 56
+step
+    .goto Tanaris,51.12,27.88
+    >>Talk to |cRXP_FRIENDLY_Quinn|r in Gadgetzan
+    .turnin -97534,1 >>Turn in Gritty Business
+    .target Quinn
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan

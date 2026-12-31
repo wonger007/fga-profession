@@ -64,7 +64,7 @@ step
     >>Click |cRXP_PICK_Discarded Fishing Toolbox|r
     .accept 86614 >>Accept Silver of the Waves
 step
-    .goto Loch Modan,61.93,44.39
+    .goto Loch Modan,61.92,44.38
     >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot |cRXP_LOOT_Crocolisk Tear|r (A Dark Threat Looms)
     .complete -278,3
     .mob Daggerfang

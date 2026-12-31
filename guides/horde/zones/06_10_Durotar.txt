@@ -223,7 +223,7 @@ step
     .isQuestTurnedIn 99049
     .maxlevel 16
 step
-    .goto Durotar,58.38,26.21
+    .goto Durotar,58.38,26.20
     >>Kill |cRXP_ENEMY_Spitelash Scout|r or |cRXP_ENEMY_Spitelash Attendant|r. Loot 9 |cRXP_LOOT_Naga Spinefin|r (Threat from Below)
     .complete -99051,1
     .mob Spitelash Scout
