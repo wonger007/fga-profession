@@ -5,7 +5,7 @@
 << Horde
 #name 01-05 Durotar (H)
 #displayname 1-5 Durotar
-#next 06-10 Durotar (H)
+#next 08-10 Durotar (H)
 
 step
     .goto Durotar,43.29,68.53

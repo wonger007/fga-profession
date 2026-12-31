@@ -1,0 +1,344 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 26-30
+<< Alliance
+#name 26-35 Elwynn Forest (A)
+#displayname 26-35 Elwynn Forest
+#next 34-35 Badlands (A)
+
+step
+    .goto Stormwind City,40.14,85.31
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
+    .goto Stormwind City,40.14,85.31
+    >>Talk to |cRXP_FRIENDLY_Zardeth of the Black Claw|r
+    .turnin -335,1 >>Turn in A Noble Brew if you have it
+    .target Zardeth of the Black Claw
+    .isOnQuest 335
+step
+    .goto Stormwind City,40.14,85.31
+    >>Talk to |cRXP_FRIENDLY_Zardeth of the Black Claw|r
+    .accept 336 >>Accept A Noble Brew
+    .target Zardeth of the Black Claw
+    *Only if you have done A Noble Brew (335, starts in Stormwind City)
+    .isQuestTurnedIn 335
+step
+    .goto Stormwind City,51.49,69.38
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
+    .accept 391 >>Accept The Stockade Riots
+    .target Warden Thelwater
+    *The Stockade Riots: done inside The Stockade. Pick it up now, finish it with a group
+    *Only if you have done Bazil Thredd (389, in the 17-20 guide)
+    .isQuestTurnedIn 389
+    .maxlevel 36
+step
+    .goto Stormwind City,51.49,69.38
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
+    .accept 392 >>Accept The Curious Visitor
+    .target Warden Thelwater
+    .isQuestTurnedIn 391
+step
+    .goto Stormwind City,48.43,50.22
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
+    .accept 98219 >>Accept The Shamed Lieutenant
+    .target Lord Grayson Shadowbreaker
+    *The Shamed Lieutenant: keep it, you turn it in when you go to Lieutenant Farren Orinelle in Hillsbrad Foothills
+    *Only if you have done A Friend of the Family (98191, in the 21-25 guide)
+    .isQuestTurnedIn 98191
+step
+    .goto Stormwind City,49.93,45.99
+    >>Talk to |cRXP_FRIENDLY_Bishop Farthing|r
+    .turnin -269,1 >>Turn in Seeking Wisdom if you have it
+    .target Bishop Farthing
+    .isOnQuest 269
+step
+    .goto Stormwind City,49.93,45.99
+    >>Talk to |cRXP_FRIENDLY_Bishop Farthing|r
+    .accept 270 >>Accept The Doomed Fleet
+    .target Bishop Farthing
+    *The Doomed Fleet: keep it, you turn it in when you go to Glorin Steelbrow in Wetlands
+    *Only if you have done Seeking Wisdom (269, starts in Duskwood)
+    .isQuestTurnedIn 269
+step
+    .goto Stormwind City,49.64,44.48
+    >>Talk to |cRXP_FRIENDLY_Thomas|r
+    .accept 1274 >>Accept The Missing Diplomat
+    .target Thomas
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -392 >>Turn in The Curious Visitor
+    .target Baros Alexston
+    .isOnQuest 392
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 393 >>Accept Shadow of the Past
+    .target Baros Alexston
+    .isQuestTurnedIn 392
+step
+    .goto Stormwind City,59.73,33.78
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
+    .turnin -322,1 >>Turn in Blessed Arm if you have it
+    .target Grimand Elmore
+    .isOnQuest 322
+step
+    .goto Stormwind City,59.73,33.78
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
+    .accept 325 >>Accept Armed and Ready
+    .target Grimand Elmore
+    *Armed and Ready: keep it, you turn it in when you go to Sven Yorgen in Duskwood
+    *Only if you have done Blessed Arm (322, starts in Wetlands)
+    .isQuestTurnedIn 322
+step
+    .goto Stormwind City,73.23,35.58
+    >>Talk to |cRXP_FRIENDLY_Tyrion|r
+    .turnin -2746,1 >>Turn in Items of Some Consequence if you have it
+    .target Tyrion
+    .isOnQuest 2746
+step
+    .goto Stormwind City,73.23,35.58
+    >>Talk to |cRXP_FRIENDLY_Tyrion|r
+    .accept 434 >>Accept The Attack!
+    .target Tyrion
+    *Only if you have done Items of Some Consequence (2746, starts in Stormwind City)
+    .isQuestTurnedIn 2746
+    .maxlevel 38
+step
+    .goto Stormwind City,72.80,35.61
+    >>Overhear Lescovar and Marzon's Conversation (The Attack!)
+    >>Go to |cRXP_PICK_Marzon the Silent Blade|r and do what the quest asks (The Attack!)
+    >>Go to |cRXP_PICK_Lord Gregor Lescovar|r and do what the quest asks (The Attack!)
+    .complete -434,1
+    .complete -434,2
+    .complete -434,3
+    .target Marzon the Silent Blade
+    .target Lord Gregor Lescovar
+    .isOnQuest 434
+    .maxlevel 38
+step
+    .goto Stormwind City,80.24,44.07
+    >>Talk to |cRXP_FRIENDLY_Bishop DeLavey|r in Stormwind Keep
+    .turnin 1274 >>Turn in The Missing Diplomat
+    .accept 1241 >>Accept The Missing Diplomat
+    .target Bishop DeLavey
+step
+    .goto Stormwind City,77.88,48.95
+    >>Talk to |cRXP_FRIENDLY_Lord Baurles K. Wishock|r
+    .turnin 336 >>Turn in A Noble Brew
+    .target Lord Baurles K. Wishock
+    .isOnQuest 336
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -1245,1 >>Turn in The Missing Diplomat if you have it
+    .target Elling Trias
+    .isOnQuest 1245
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -434,1 >>Turn in The Attack!
+    .target Elling Trias
+    .isOnQuest 434
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .accept 394 >>Accept The Head of the Beast
+    .target Elling Trias
+    .isQuestTurnedIn 434
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .accept 1246 >>Accept The Missing Diplomat
+    .target Elling Trias
+    *Only if you have done The Missing Diplomat (1245, starts in Duskwood)
+    .isQuestTurnedIn 1245
+step
+    .goto Stormwind City,74.26,59.17
+    >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r
+    .turnin 1246 >>Turn in The Missing Diplomat
+    .target Dashel Stonefist
+    .isOnQuest 1246
+step
+    .goto Stormwind City,74.26,59.17
+    >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r
+    .accept 1447 >>Accept The Missing Diplomat
+    .target Dashel Stonefist
+    .isQuestTurnedIn 1246
+    .maxlevel 38
+step
+    .goto Stormwind City,74.26,59.17
+    >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r again (The Missing Diplomat)
+    .complete -1447,1
+    .target Dashel Stonefist
+    .isOnQuest 1447
+    .maxlevel 38
+step
+    .goto Stormwind City,74.26,59.17
+    >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r
+    .turnin -1447,1 >>Turn in The Missing Diplomat
+    .target Dashel Stonefist
+    .isOnQuest 1447
+step
+    .goto Stormwind City,74.26,59.17
+    >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r
+    .accept 1247 >>Accept The Missing Diplomat
+    .target Dashel Stonefist
+    .isQuestTurnedIn 1447
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -393 >>Turn in Shadow of the Past
+    .target Master Mathias Shaw
+    .isOnQuest 393
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 350 >>Accept Look to an Old Friend
+    .target Master Mathias Shaw
+    .isQuestTurnedIn 393
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -394 >>Turn in The Head of the Beast
+    .target Master Mathias Shaw
+    .isOnQuest 394
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 395 >>Accept Brotherhood's End
+    .target Master Mathias Shaw
+    .isQuestTurnedIn 394
+step
+    .goto Stormwind City,76.29,85.12
+    >>Talk to |cRXP_FRIENDLY_Jorgen|r
+    .turnin 1241 >>Turn in The Missing Diplomat
+    .accept 1242 >>Accept The Missing Diplomat
+    .target Jorgen
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -350 >>Turn in Look to an Old Friend
+    .target Elling Trias
+    .isOnQuest 350
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -1247 >>Turn in The Missing Diplomat
+    .target Elling Trias
+    .isOnQuest 1247
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .accept 2745 >>Accept Infiltrating the Castle
+    .target Elling Trias
+    .isQuestTurnedIn 350
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin 1242 >>Turn in The Missing Diplomat
+    .accept 1243 >>Accept The Missing Diplomat
+    .target Elling Trias
+    *The Missing Diplomat: keep it, you turn it in when you go to Watcher Backus in Duskwood
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -395 >>Turn in Brotherhood's End
+    .target Baros Alexston
+    .isOnQuest 395
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 396 >>Accept An Audience with the King
+    .target Baros Alexston
+    .isQuestTurnedIn 395
+step
+    .goto Stormwind City,73.23,35.58
+    >>Talk to |cRXP_FRIENDLY_Tyrion|r
+    .turnin -2745 >>Turn in Infiltrating the Castle
+    .target Tyrion
+    .isOnQuest 2745
+step
+    .goto Stormwind City,80.10,38.17
+    >>Talk to |cRXP_FRIENDLY_Lady Katrana Prestor|r
+    .turnin -396 >>Turn in An Audience with the King
+    .target Lady Katrana Prestor
+    .isOnQuest 396
+step
+    .goto Stormwind City,77.07,30.21
+    >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
+step
+    .goto Stormwind City,77.07,30.21
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
+step
+    .goto Stormwind City,77.07,30.21
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
+    .turnin -337,1 >>Turn in An Old History Book if you have it
+    .turnin -542,1 >>Turn in Return to Milton if you have it
+    .target Milton Sheaf
+    .isOnQuest 337,542
+step
+    .goto Stormwind City,77.07,30.21
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
+    .accept 538 >>Accept Southshore
+    .target Milton Sheaf
+    *Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
+    *Only if you have done An Old History Book (337, starts in Duskwood)
+    .isQuestTurnedIn 337
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .accept 1248 >>Accept The Missing Diplomat
+    .target Elling Trias
+    *The Missing Diplomat: keep it, you turn it in when you go to Mikhail in Wetlands
+    .isQuestTurnedIn 1247
+step
+    .goto Stormwind City,51.79,93.64
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
+    .accept 1271 >>Accept Feast at the Blue Recluse
+    .target Angus Stern
+    *Only if you have done Stinky's Escape (1222, starts in Dustwallow Marsh)
+    .isQuestTurnedIn 1222
+step
+    .goto Stormwind City,51.79,93.64
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
+    .accept 1260 >>Accept Morgan Stern
+    .target Angus Stern
+    *Morgan Stern: keep it, you turn it in when you go to Morgan Stern in Dustwallow Marsh
+step
+    .goto Stormwind City,51.79,93.64
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
+    .turnin 1271 >>Turn in Feast at the Blue Recluse
+    .target Angus Stern
+    .isOnQuest 1271
+step
+    .goto Stormwind City,51.12,95.52
+    >>Talk to |cRXP_FRIENDLY_Connor Rivers|r
+    .accept 1301 >>Accept James Hyal
+    .target Connor Rivers
+    *James Hyal: keep it, you turn it in when you go to Vincent Hyal in Wetlands
+step
+    .goto Stormwind City,50.50,87.47
+    >>Talk to |cRXP_FRIENDLY_Archmage Malin|r in the Mage Quarter
+    .turnin -697,1 >>Turn in Malin's Request if you have it
+    .accept 690 >>Accept Malin's Request
+    .target Archmage Malin
+    *Malin's Request: keep it, you turn it in when you go to Skuerto in Arathi Highlands
+step
+    .goto Stormwind City,48.71,87.62
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
+    .accept 92489 >>Accept Power Overwhelming
+    .target High Sorcerer Andromath
+    *Power Overwhelming: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
+step
+    .goto Stormwind City,31.50,62.61
+    >>Talk to |cRXP_FRIENDLY_Shylamiir|r
+    .accept 92456 >>Accept A Green Sample
+    .target Shylamiir
+    *A Green Sample: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41

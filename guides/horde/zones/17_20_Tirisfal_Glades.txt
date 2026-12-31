@@ -1,0 +1,140 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 16-20
+<< Horde
+#name 17-20 Tirisfal Glades (H)
+#displayname 17-20 Tirisfal Glades
+#next 19-20 Hillsbrad Foothills (H)
+
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
+    .xp 17
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *A Recipe For Death: from Apothecary Renferrel in Silverpine Forest
+    +On my way
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>Click |cRXP_PICK_Apothecary Society Primer|r
+    .accept 79095 >>Accept The Apothecary's Metaphysical Primer
+    .maxlevel 26
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
+    .complete -79095,1
+    .isOnQuest 79095
+    .maxlevel 26
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .accept 92422 >>Accept The Wrath of Rath'mael
+    .target Deathguard Kristof
+    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
+    .isQuestTurnedIn 99156
+    .maxlevel 28
+step
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 79094 >>Accept The Lessons of Ta'zo
+    .target Owen Thadd
+    .maxlevel 26
+step
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin -79095,1 >>Turn in The Apothecary's Metaphysical Primer
+    .target Owen Thadd
+step
+    .goto Orgrimmar,38.70,78.40
+    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
+    .complete -79094,1
+    .isOnQuest 79094
+    .maxlevel 26
+step
+    .goto Undercity,58.08,89.51
+    >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
+    .accept 92421 >>Accept Light's Justice
+    .target Morbin Lightbane
+    *Light's Justice: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    .maxlevel 28
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 97292 >>Accept Unending Torment
+    .target Master Apothecary Faranell
+    *Unending Torment: a quest of Ruins of Lordaeron, done there or close by
+    *Only if you have done Unending Torment (97291, starts in Undercity)
+    .isQuestTurnedIn 97291
+    .maxlevel 27
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -447,1 >>Turn in A Recipe For Death if you have it
+    .turnin -451,1 >>Turn in A Recipe For Death if you have it
+    .turnin -97288,1 >>Turn in Unending Torment if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 447,451,97288
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 97289 >>Accept Unending Torment
+    .target Master Apothecary Faranell
+    *Unending Torment: needed for quests in Ruins of Lordaeron
+    *Only if you have done Unending Torment (97288)
+    .isQuestTurnedIn 97288
+step
+    .goto Undercity,46.31,71.91
+    >>Talk to |cRXP_FRIENDLY_Theodore Griffs|r
+    .accept 95216 >>Accept The New Plague
+    .target Theodore Griffs
+    *The New Plague: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    *Only if you have done A Recipe For Death (451, starts in Silverpine Forest)
+    .isQuestTurnedIn 451
+    .maxlevel 28
+step
+    .goto Undercity,45.88,61.70
+    >>Talk to |cRXP_FRIENDLY_Unfinished Abomination|r
+    .turnin 97289 >>Turn in Unending Torment
+    .target Unfinished Abomination
+    .isOnQuest 97289
+step
+    .goto Undercity,45.88,61.70
+    >>Talk to |cRXP_FRIENDLY_Unfinished Abomination|r
+    .accept 97290 >>Accept Unending Torment
+    .target Unfinished Abomination
+    *Unending Torment: needed for quests in Ruins of Lordaeron
+    .isQuestTurnedIn 97289
+step
+    .goto Undercity,45.98,61.92
+    >>Go to |cRXP_PICK_Othmar's Head|r and do what the quest asks (Unending Torment)
+    .complete -97292,1
+    .use 281327
+    .isOnQuest 97292
+    .maxlevel 27
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin 97290 >>Turn in Unending Torment
+    .target Master Apothecary Faranell
+    .isOnQuest 97290
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -97292,1 >>Turn in Unending Torment
+    .target Master Apothecary Faranell
+    .isOnQuest 97292
+step
+    .goto Undercity,53.74,54.46
+    >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
+    .accept 1013 >>Accept The Book of Ur
+    .target Keeper Bel'dugur
+    *The Book of Ur: done inside Shadowfang Keep. Pick it up now, finish it with a group
+    .maxlevel 33
+step
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin -79094,1 >>Turn in The Lessons of Ta'zo
+    .target Owen Thadd

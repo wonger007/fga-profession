@@ -586,6 +586,33 @@ class Zones(unittest.TestCase):
         isle = {16593: [part(set(range(20)), 6, 10)], WESTFALL: [part(set(range(20)), 9, 10)], 17: [part(set(range(20)), 11, 15)]}
         self.assertEqual((WESTFALL, 0), gen.plan_next(isle, "Alliance")[16593, 0])
 
+    def test_a_guide_goes_on_to_the_city_only_from_the_city(self):
+        part = lambda low, high: gen.Part(set(range(20)), low, high)  # noqa: E731
+        plans = {12: [part(6, 10), part(11, 15), part(16, 20)], WESTFALL: [part(11, 15)]}
+        self.assertEqual((12, 1), gen.plan_next(plans)[12, 0])
+        onward = gen.plan_next(plans, "Alliance", {(12, 1), (12, 2)})
+        self.assertEqual((WESTFALL, 0), onward[12, 0])
+        self.assertEqual((12, 2), onward[12, 1])
+        self.assertNotIn((WESTFALL, 0), onward)
+
+    def test_the_quests_of_a_capital_are_in_the_guides_of_the_zone_beside_it(self):
+        """Those of a high level too, in a part of their own level."""
+        NPCS[60], NPCS[61] = npc("Farmer", 12, (50, 50), side="A"), npc("Citizen", 1519, (50, 50), side="A")
+        try:
+            quests = {n: quest(f"Farm {n}", 60, zoneOrSort=12, requiredLevel=6, questLevel=8) for n in range(100, 110)}
+            quests |= {n: quest(f"City {n}", 61, zoneOrSort=1519, requiredLevel=40, questLevel=42) for n in range(200, 206)}
+            w = world(quests)
+            plans = gen.zone_plan(w)
+            self.assertEqual({12: {"quests": set(quests)}}, plans)
+            parts = gen.split_levels(w, 12, plans[12]["quests"])
+            self.assertEqual([set(range(100, 110)), set(range(200, 206))], [part.quests for part in parts])
+            self.assertEqual([False, True], [gen.in_the_city(w, part) for part in parts])
+            out = text(*gen.zone_guide(w, 12, parts[1].quests, parts))
+            self.assertIn(".accept 200 ", out)
+            self.assertIn(".turnin 200", out)
+        finally:
+            del NPCS[60], NPCS[61]
+
     def test_starting_zones_begin_at_the_lowest_quest(self):
         out = zone({
             10: quest("Later", 2, requiredLevel=1, questLevel=6), 11: quest("First", 1, requiredLevel=1, questLevel=1),

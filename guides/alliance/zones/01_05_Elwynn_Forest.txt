@@ -182,21 +182,35 @@ step
     .turnin -91772,1 >>Turn in Shhh! We're Hunting Kobolds
     .target Marshal Dughan
 step
-    .goto Elwynn Forest,42.11,65.93
+    .goto Stormwind City,63.76,73.59
+    >>Talk to |cRXP_FRIENDLY_Renato Gallina|r
+    .accept 332 >>Accept Wine Shop Advert
+    .target Renato Gallina
+step
+    .goto Stormwind City,62.32,67.95
+    >>Talk to |cRXP_FRIENDLY_Harlan Bagley|r
+    .accept 333 >>Accept Harlan Needs a Resupply
+    .target Harlan Bagley
+step
+    .goto Stormwind City,58.09,67.49
+    >>Talk to |cRXP_FRIENDLY_Rema Schneider|r
+    .turnin 333 >>Turn in Harlan Needs a Resupply
+    .accept 334 >>Accept Package for Thurman
+    .target Rema Schneider
+step
+    .goto Stormwind City,52.59,83.40
+    >>Talk to |cRXP_FRIENDLY_Thurman Schneider|r
+    .turnin 334 >>Turn in Package for Thurman
+    .target Thurman Schneider
+step
+    .goto Stormwind City,60.28,76.75
+    >>Talk to |cRXP_FRIENDLY_Suzetta Gallina|r in or next to the inn
+    .turnin 332 >>Turn in Wine Shop Advert
+    .target Suzetta Gallina
+step
+    .goto Elwynn Forest,48.17,42.94
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 91775 >>Accept Book Return
-    .target Marshal Dughan
-    .isQuestTurnedIn 91772
-    .maxlevel 11
-step
-    .goto Elwynn Forest,45.56,47.74
-    >>Talk to |cRXP_FRIENDLY_Falkhaan Isenstrider|r
-    .accept 2158 >>Accept Rest and Relaxation
-    .target Falkhaan Isenstrider
 step
     .goto Elwynn Forest,48.17,42.94
     >>Talk to |cRXP_FRIENDLY_Deputy Willem|r at Northshire Abbey
@@ -300,25 +314,41 @@ step
     .turnin -6,1 >>Turn in Bounty on Garrick Padfoot
     .target Deputy Willem
 step
+    .goto Elwynn Forest,45.56,47.74
+    >>Talk to |cRXP_FRIENDLY_Falkhaan Isenstrider|r
+    .accept 2158 >>Accept Rest and Relaxation
+    .target Falkhaan Isenstrider
+step
     .goto Elwynn Forest,43.77,65.80
     >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r in Goldshire
     .turnin 2158 >>Turn in Rest and Relaxation
     .target Innkeeper Farley
 step
-    .goto Elwynn Forest,39.85,81.06
-    >>Kill |cRXP_ENEMY_Nimsy|r (elite, bring help). Loot |cRXP_LOOT_Picture Book: Fun with Elementals|r (Book Return)
-    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot 6 |cRXP_LOOT_Lost Book|r (Book Return)
-    .complete -91775,1
-    .complete -91775,2
-    .mob Nimsy
-    .mob Kobold Tunneler
-    .mob Kobold Miner
-    .isOnQuest 91775
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 91775 >>Accept Book Return
+    .target Marshal Dughan
+    .isQuestTurnedIn 91772
     .maxlevel 11
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -54 >>Turn in Report to Goldshire
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,39.85,81.06
+    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot 6 |cRXP_LOOT_Lost Book|r (Book Return)
+    >>Kill |cRXP_ENEMY_Nimsy|r (elite, bring help). Loot |cRXP_LOOT_Picture Book: Fun with Elementals|r (Book Return)
+    .complete -91775,2
+    .complete -91775,1
+    .mob Kobold Tunneler
+    .mob Kobold Miner
+    .mob Nimsy
+    .isOnQuest 91775
+    .maxlevel 11
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -91775,1 >>Turn in Book Return
     .target Marshal Dughan
 step
@@ -330,13 +360,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 62 >>Accept The Fargodeep Mine
     .target Marshal Dughan
-    .maxlevel 12
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 91777 >>Accept Rare Books
-    .target Marshal Dughan
-    .isQuestTurnedIn 91775
     .maxlevel 12
 step
     .goto Elwynn Forest,47.46,62.18
@@ -370,14 +393,14 @@ step
     .maxlevel 12
 step
     .goto Elwynn Forest,53.97,66.36
-    >>At Crystal Lake: Kill 7 |cRXP_ENEMY_Murloc|r (Slimy Menace)
     >>At Crystal Lake: Kill 4 |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
+    >>At Crystal Lake: Kill 7 |cRXP_ENEMY_Murloc|r (Slimy Menace)
     >>In the nearby Murloc camp: Open |cRXP_PICK_Junk Pile|r. Loot 6 |cRXP_LOOT_Shiny Junk|r (Bottles and Baubles)
-    .complete -99128,1
     .complete -99128,2
+    .complete -99128,1
     .complete -99143,1
-    .mob Murloc
     .mob Murloc Streamrunner
+    .mob Murloc
     .isOnQuest 99128,99143
     .maxlevel 12
 step
@@ -462,6 +485,13 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 91777 >>Accept Rare Books
+    .target Marshal Dughan
+    .isQuestTurnedIn 91775
+    .maxlevel 12
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -62,1 >>Turn in The Fargodeep Mine
     .target Marshal Dughan
 step
@@ -525,6 +555,14 @@ step
     .target Billy Maclure
     .maxlevel 11
 step
+    .goto Elwynn Forest,44.50,83.76
+    >>Kill |cRXP_ENEMY_Rockhide Boar|r or |cRXP_ENEMY_Stonetusk Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
+    .complete -86,1
+    .mob Rockhide Boar
+    .mob Stonetusk Boar
+    .isOnQuest 86
+    .maxlevel 11
+step
     .goto Elwynn Forest,43.15,89.62
     >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
     .accept 106 >>Accept Young Lovers
@@ -535,6 +573,17 @@ step
     .turnin 106 >>Turn in Young Lovers
     .accept 111 >>Accept Speak with Gramma
     .target Tommy Joe Stonefield
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
+    .turnin -86,1 >>Turn in Pie for Billy
+    .target "Auntie" Bernice Stonefield
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
+    .accept 84 >>Accept Back to Billy
+    .target "Auntie" Bernice Stonefield
+    .isQuestTurnedIn 86
 step
     .goto Elwynn Forest,34.94,83.86
     >>Talk to |cRXP_FRIENDLY_Gramma Stonefield|r
@@ -561,13 +610,6 @@ step
     .isOnQuest 112
     .maxlevel 12
 step
-    .goto Elwynn Forest,57.17,76.38
-    >>Kill |cRXP_ENEMY_Rockhide Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
-    .complete -86,1
-    .mob Rockhide Boar
-    .isOnQuest 86
-    .maxlevel 11
-step
     .goto Elwynn Forest,43.32,65.70
     >>Talk to |cRXP_FRIENDLY_William Pestle|r in Goldshire, in or next to the inn
     .turnin -112,1 >>Turn in Collecting Kelp
@@ -578,22 +620,6 @@ step
     .accept 114 >>Accept The Escape
     .target William Pestle
     .isQuestTurnedIn 112
-step
-    .goto Elwynn Forest,34.49,84.25
-    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
-    .turnin -86,1 >>Turn in Pie for Billy
-    .target "Auntie" Bernice Stonefield
-step
-    .goto Elwynn Forest,34.49,84.25
-    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
-    .accept 84 >>Accept Back to Billy
-    .target "Auntie" Bernice Stonefield
-    .isQuestTurnedIn 86
-step
-    .goto Elwynn Forest,43.15,89.62
-    >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
-    .turnin -114 >>Turn in The Escape
-    .target Maybell Maclure
 step
     .goto Elwynn Forest,43.13,85.72
     >>Talk to |cRXP_FRIENDLY_Billy Maclure|r at the Maclure Vineyards
@@ -606,6 +632,11 @@ step
     .target Billy Maclure
     .isQuestTurnedIn 84
     .maxlevel 13
+step
+    .goto Elwynn Forest,43.15,89.62
+    >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
+    .turnin -114 >>Turn in The Escape
+    .target Maybell Maclure
 step
     .goto Elwynn Forest,39.85,81.06
     >>Kill |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Bernice's Necklace|r (Goldtooth)

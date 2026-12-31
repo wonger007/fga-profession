@@ -1,0 +1,79 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 26-30
+<< Alliance
+#name 27-30 Teldrassil (A)
+#displayname 27-30 Teldrassil
+#next 30-35 Desolace (A)
+
+step
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .turnin -1037,1 >>Turn in Velinde Starsong if you have it
+    .turnin -1044,1 >>Turn in Answered Questions if you have it
+    .target Thyn'tel Bladeweaver
+    .isOnQuest 1037,1044
+step
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .accept 1038 >>Accept Velinde's Effects
+    .target Thyn'tel Bladeweaver
+    *Only if you have done Velinde Starsong (1037, starts in Ashenvale)
+    .isQuestTurnedIn 1037
+    .maxlevel 37
+step
+    .goto Darnassus,62.29,83.29
+    >>Open |cRXP_PICK_Velinde's Locker|r. Loot |cRXP_LOOT_Velinde's Journal|r (Velinde's Effects)
+    .complete -1038,1
+    .isOnQuest 1038
+    .maxlevel 37
+step
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .turnin -1038,1 >>Turn in Velinde's Effects
+    .target Thyn'tel Bladeweaver
+    .isOnQuest 1038
+step
+    .goto Darnassus,61.77,39.18
+    >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
+    .accept 1039 >>Accept The Barrens Port
+    .target Thyn'tel Bladeweaver
+    *The Barrens Port: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
+    .isQuestTurnedIn 1038
+step
+    .goto Darnassus,59.51,45.38
+    >>Talk to |cRXP_FRIENDLY_Mathiel|r
+    .accept 2925 >>Accept Klockmort's Essentials
+    .target Mathiel
+    *Klockmort's Essentials: keep it, you turn it in when you go to Klockmort Spannerspan in Ironforge
+    *Klockmort's Essentials: a quest of Gnomeregan, done there or close by
+step
+    .goto Darnassus,38.69,15.84
+    >>|cRXP_WARN_The rest of this guide is for level 40 and up. It's skipped if you're lower: come back for it then|r
+    +Go on
+step << NightElf
+    .goto Darnassus,38.69,15.84
+    >>Talk to |cRXP_FRIENDLY_Jartsam|r
+    .accept 97074 >>Accept Learning to Ride << NightElf
+    .target Jartsam
+    .xp <40,1
+step << NightElf
+    .goto Darnassus,38.69,15.84
+    >>Talk to |cRXP_FRIENDLY_Jartsam|r again (Learning to Ride)
+    .complete 97074,1
+    .target Jartsam
+    .xp <40,1
+step << NightElf
+    .goto Darnassus,38.28,15.36
+    >>Talk to |cRXP_FRIENDLY_Lelanai|r
+    .turnin 97074 >>Turn in Learning to Ride << NightElf
+    .target Lelanai
+    .xp <40,1
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
+    .turnin -2972,1 >>Turn in Doling Justice if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 2972
+    .xp <40,1

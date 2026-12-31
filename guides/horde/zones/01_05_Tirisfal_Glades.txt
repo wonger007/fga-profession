@@ -24,13 +24,13 @@ step
     .target Shadow Priest Sarvis
     .maxlevel 6
 step
-    .goto Tirisfal Glades,32.87,63.55
-    >>Kill 8 |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
+    .goto Tirisfal Glades,33.19,63.84
     >>Kill 8 |cRXP_ENEMY_Mindless Zombie|r (The Mindless Ones)
-    .complete -364,2
+    >>Kill 8 |cRXP_ENEMY_Wretched Zombie|r (The Mindless Ones)
     .complete -364,1
-    .mob Wretched Zombie
+    .complete -364,2
     .mob Mindless Zombie
+    .mob Wretched Zombie
     .isOnQuest 364
     .maxlevel 6
 step
@@ -435,8 +435,8 @@ step
     .maxlevel 11
 step
     .goto Tirisfal Glades,55.78,42.27
-    >>Kill |cRXP_ENEMY_Rot Hide Graverobber|r, |cRXP_ENEMY_Rot Hide Gnoll|r or |cRXP_ENEMY_Rot Hide Mongrel|r. Loot 8 |cRXP_LOOT_Embalming Ichor|r (Graverobbers)
     >>Kill |cRXP_ENEMY_Rot Hide Graverobber|r (Graverobbers)
+    >>Kill |cRXP_ENEMY_Rot Hide Graverobber|r, |cRXP_ENEMY_Rot Hide Gnoll|r or |cRXP_ENEMY_Rot Hide Mongrel|r. Loot 8 |cRXP_LOOT_Embalming Ichor|r (Graverobbers)
     *Graverobbers has more parts after this
     +Done here
     .mob Rot Hide Graverobber
@@ -488,20 +488,6 @@ step
     .isQuestTurnedIn 427
     .maxlevel 12
 step
-    .goto Tirisfal Glades,60.22,52.66
-    >>Talk to |cRXP_FRIENDLY_Shari Stilwell|r in Brill
-    .turnin -99144,1 >>Turn in Seeking Refuge
-    .target Shari Stilwell
-step
-    .goto Tirisfal Glades,51.19,67.60
-    >>Kill |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Missionary|r or |cRXP_ENEMY_Captain Perrine|r. Loot 10 |cRXP_LOOT_Scarlet Insignia Ring|r (Proof of Demise)
-    .complete -374,1
-    .mob Scarlet Zealot
-    .mob Scarlet Missionary
-    .mob Captain Perrine
-    .isOnQuest 374
-    .maxlevel 12
-step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -405 >>Turn in The Prodigal Lich
@@ -514,18 +500,43 @@ step
     .isQuestTurnedIn 405
     .maxlevel 13
 step
-    .goto Tirisfal Glades,67.96,42.09
-    >>Open |cRXP_PICK_Gunther's Books|r. Loot |cRXP_LOOT_The Lich's Spellbook|r (The Lich's Identity)
-    .complete -357,1
-    .isOnQuest 357
-    .maxlevel 13
+    .goto Tirisfal Glades,51.19,67.60
+    >>Kill |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Missionary|r or |cRXP_ENEMY_Captain Perrine|r. Loot 10 |cRXP_LOOT_Scarlet Insignia Ring|r (Proof of Demise)
+    .complete -374,1
+    .mob Scarlet Zealot
+    .mob Scarlet Missionary
+    .mob Captain Perrine
+    .isOnQuest 374
+    .maxlevel 12
+step
+    .goto Tirisfal Glades,60.22,52.66
+    >>Talk to |cRXP_FRIENDLY_Shari Stilwell|r in Brill
+    .turnin -99144,1 >>Turn in Seeking Refuge
+    .target Shari Stilwell
 step
     .goto Tirisfal Glades,60.93,52.01
     >>Talk to |cRXP_FRIENDLY_Deathguard Burgess|r in Brill
     .turnin -374,1 >>Turn in Proof of Demise
     .target Deathguard Burgess
 step
+    .goto Tirisfal Glades,67.96,42.09
+    >>Open |cRXP_PICK_Gunther's Books|r. Loot |cRXP_LOOT_The Lich's Spellbook|r (The Lich's Identity)
+    .complete -357,1
+    .isOnQuest 357
+    .maxlevel 13
+step
     .goto Undercity,84.07,17.45
     >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
     .turnin -357,1 >>Turn in The Lich's Identity
     .target Bethor Iceshard
+step
+    .goto Undercity,84.07,17.45
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
+    .accept 366 >>Accept Return the Book
+    .target Bethor Iceshard
+    .isQuestTurnedIn 357
+step
+    .goto Tirisfal Glades,68.20,41.92
+    >>Talk to |cRXP_FRIENDLY_Gunther Arcanus|r
+    .turnin -366 >>Turn in Return the Book
+    .target Gunther Arcanus

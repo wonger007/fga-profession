@@ -100,13 +100,13 @@ step << Tauren
     .maxlevel 15
 step
     .goto Mulgore,62.92,60.80
-    >>Kill 4 |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
     >>Kill 6 |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
+    >>Kill 4 |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
     .complete -99080,1
     .complete -99080,2
     .complete -99080,3
-    .mob Galak Outrunner
     .mob Galak Centaur
+    .mob Galak Outrunner
     .isOnQuest 99080
     .maxlevel 16
 step
@@ -155,18 +155,6 @@ step
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin -98424,1 >>Turn in Fizsprocket's Notes
-    .target Morin Cloudstalker
-step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .accept 98427 >>Accept Ceasing Operations
-    .target Morin Cloudstalker
-    .isQuestTurnedIn 98424
-    .maxlevel 17
-step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
     .turnin -764,1 >>Turn in The Venture Co.
     .target Morin Cloudstalker
     .isOnQuest 764
@@ -176,6 +164,18 @@ step
     .turnin -765,1 >>Turn in Supervisor Fizsprocket
     .target Morin Cloudstalker
     .isOnQuest 765
+step
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin -98424,1 >>Turn in Fizsprocket's Notes
+    .target Morin Cloudstalker
+step
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .accept 98427 >>Accept Ceasing Operations
+    .target Morin Cloudstalker
+    .isQuestTurnedIn 98424
+    .maxlevel 17
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
@@ -202,6 +202,19 @@ step
     .accept 744 >>Accept Preparation for Ceremony
     .target Eyahn Eagletalon
     .maxlevel 16
+step
+    .goto Thunder Bluff,38.00,55.90
+    >>Talk to |cRXP_FRIENDLY_Eylah Sunhorn|r
+    .accept 97485 >>Accept Traditions of the Bluff
+    .target Eylah Sunhorn
+    .maxlevel 15
+step
+    .goto Mulgore,34.70,34.23
+    >>Get |cRXP_LOOT_Prepared Incense|r. Check the quest log for where (Traditions of the Bluff)
+    *The arrow points to your next stop
+    +Traditions of the Bluff: part 1 done
+    .isOnQuest 97485
+    .maxlevel 15
 step
     .goto Mulgore,34.70,34.23
     >>Kill |cRXP_ENEMY_Ghost Howl|r until you get |cRXP_LOOT_Demon Scarred Cloak|r, then use it to start the quest
@@ -234,13 +247,6 @@ step
     .target Lorekeeper Raintotem
     .maxlevel 15
 step
-    .goto Mulgore,57.96,30.92
-    >>At Red Rocks: Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
-    .complete -833,1
-    .mob Bristleback Interloper
-    .isOnQuest 833
-    .maxlevel 15
-step
     .goto Mulgore,58.31,30.70
     >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
     .turnin 773 >>Turn in Rite of Wisdom
@@ -252,6 +258,13 @@ step
     .accept 775 >>Accept Journey into Thunder Bluff
     .target Ancestral Spirit
     .isQuestTurnedIn 773
+step
+    .goto Mulgore,57.96,30.92
+    >>At Red Rocks: Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
+    .complete -833,1
+    .mob Bristleback Interloper
+    .isOnQuest 833
+    .maxlevel 15
 step
     .goto Mulgore,56.98,34.55
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Raintotem|r
@@ -308,6 +321,25 @@ step
     .target Skorn Whitecloud
     .maxlevel 15
 step
+    .goto Mulgore,51.08,33.13
+    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
+    .complete -861,1
+    .mob Flatland Prowler
+    .isOnQuest 861
+    .maxlevel 15
+step
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .accept 886 >>Accept The Barrens Oases
+    .target Arch Druid Hamuul Runetotem
+    *The Barrens Oases: keep it, you turn it in when you go to Tonga Runetotem in The Barrens
+step << Tauren
+    .goto Thunder Bluff,78.62,28.56
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -98435 >>Turn in Thunderhorn's Report << Tauren
+    .target Arch Druid Hamuul Runetotem
+    .isOnQuest 98435
+step
     .goto Thunder Bluff,60.30,51.68
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
     .turnin -99082 >>Turn in The High Chieftain
@@ -319,54 +351,60 @@ step
     .target Cairne Bloodhoof
     .isOnQuest 775
 step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .accept 776 >>Accept Rites of the Earthmother
-    .target Cairne Bloodhoof
-    .isQuestTurnedIn 775
-    .maxlevel 20
-step
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -1489,1 >>Turn in Hamuul Runetotem if you have it
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 1489
-step << Tauren
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -98435 >>Turn in Thunderhorn's Report << Tauren
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 98435
-step
-    .goto Mulgore,51.25,24.82
-    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
-    .complete -776,1
-    .mob Arra'chea
-    .isOnQuest 776
-    .maxlevel 20
-step
-    .goto Mulgore,51.08,33.13
-    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
-    .complete -861,1
-    .mob Flatland Prowler
-    .isOnQuest 861
-    .maxlevel 15
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin -776,1 >>Turn in Rites of the Earthmother
-    .target Cairne Bloodhoof
-    .isOnQuest 776
-step
     .goto Thunder Bluff,61.54,80.92
     >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
     .turnin -861,1 >>Turn in The Hunter's Way
     .target Melor Stonehoof
 step
+    .goto Thunder Bluff,61.54,80.92
+    >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
+    .accept 860 >>Accept Sergra Darkthorn
+    .target Melor Stonehoof
+    *Sergra Darkthorn: keep it, you turn it in when you go to Sergra Darkthorn in The Barrens
+    .isQuestTurnedIn 861
+step
+    .goto Thunder Bluff,53.02,87.84
+    >>Go to |cRXP_PICK_Incense Burner|r and do what the quest asks (Traditions of the Bluff)
+    .complete -97485,1
+    .complete -97485,2
+    .isOnQuest 97485
+    .maxlevel 15
+step
     .goto Thunder Bluff,37.75,59.57
     >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
     .turnin -744,1 >>Turn in Preparation for Ceremony
     .target Eyahn Eagletalon
+step
+    .goto Thunder Bluff,38.00,55.90
+    >>Talk to |cRXP_FRIENDLY_Eylah Sunhorn|r
+    .turnin -97485,1 >>Turn in Traditions of the Bluff
+    .target Eylah Sunhorn
+step << Tauren
+    .goto Thunder Bluff,45.77,55.84
+    >>Talk to |cRXP_FRIENDLY_Ahanu|r
+    .turnin -6362,1 >>Turn in Ride to Thunder Bluff if you have it << Tauren
+    .target Ahanu
+    .isOnQuest 6362
+step << Tauren
+    .goto Thunder Bluff,45.77,55.84
+    >>Talk to |cRXP_FRIENDLY_Ahanu|r
+    .accept 6363 >>Accept Tal the Wind Rider Master << Tauren
+    .target Ahanu
+    *Only if you have done Ride to Thunder Bluff (6362, starts in The Barrens)
+    .isQuestTurnedIn 6362
+step << Tauren
+    .goto Thunder Bluff,47.00,49.83
+    >>Talk to |cRXP_FRIENDLY_Tal|r
+    .turnin 6363 >>Turn in Tal the Wind Rider Master << Tauren
+    .target Tal
+    .isOnQuest 6363
+step << Tauren
+    .goto Thunder Bluff,47.00,49.83
+    >>Talk to |cRXP_FRIENDLY_Tal|r
+    .accept 6364 >>Accept Return to Jahan << Tauren
+    .target Tal
+    *Return to Jahan: keep it, you turn it in when you go to Jahan Hawkwing in The Barrens
+    .isQuestTurnedIn 6363
 step
     .goto Mulgore,33.35,22.54
     >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau

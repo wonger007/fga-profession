@@ -370,3 +370,29 @@ step
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
     .turnin -96390,1 >>Turn in Nip 'Em in the Bud
     .target Earthseer Farsen
+step << Dwarf/Gnome
+    .goto Ironforge,51.52,26.31
+    >>Talk to |cRXP_FRIENDLY_Golnir Bouldertoe|r
+    .turnin -6391,1 >>Turn in Ride to Ironforge if you have it << Dwarf/Gnome
+    .target Golnir Bouldertoe
+    .isOnQuest 6391
+step << Dwarf/Gnome
+    .goto Ironforge,51.52,26.31
+    >>Talk to |cRXP_FRIENDLY_Golnir Bouldertoe|r
+    .accept 6388 >>Accept Gryth Thurden << Dwarf/Gnome
+    .target Golnir Bouldertoe
+    *Only if you have done Ride to Ironforge (6391, starts in Loch Modan)
+    .isQuestTurnedIn 6391
+step << Dwarf/Gnome
+    .goto Ironforge,55.50,47.74
+    >>Talk to |cRXP_FRIENDLY_Gryth Thurden|r
+    .turnin 6388 >>Turn in Gryth Thurden << Dwarf/Gnome
+    .target Gryth Thurden
+    .isOnQuest 6388
+step << Dwarf/Gnome
+    .goto Ironforge,55.50,47.74
+    >>Talk to |cRXP_FRIENDLY_Gryth Thurden|r
+    .accept 6392 >>Accept Return to Brock << Dwarf/Gnome
+    .target Gryth Thurden
+    *Return to Brock: keep it, you turn it in when you go to Brock Stoneseeker in Loch Modan
+    .isQuestTurnedIn 6388

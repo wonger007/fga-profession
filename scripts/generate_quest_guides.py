@@ -2922,6 +2922,8 @@ def zone_plan(w: World) -> dict[int, dict]:
                             grown = True
         if len(whole) >= 5:
             plans[zone] = {"quests": whole}
+    for city in sorted(CITIES & plans.keys()):  # a capital has no guides of its own: its quests are in those of the zone beside it
+        plans.setdefault(NEIGHBOURS[city], {"quests": set()})["quests"] |= plans.pop(city)["quests"]
     return plans
 
 
@@ -2996,7 +2998,7 @@ def zone_guide(w: World, zone: int, quests: set[int], parts: Sequence[Part] = ()
     for q in guide.quests:
         lead_ins = [p for alternatives in w.prereqs(q) for p in alternatives] + ids(w.quests[q].get("breadcrumbs"))
         for p in lead_ins:
-            if p in w.usable and p not in whole and zone in {g[2] for g in w.givers(p, "finishedBy")}:
+            if p in w.usable and p not in whole and near & {g[2] for g in w.givers(p, "finishedBy")}:
                 if w._same_people(p, q) and not w.dungeon_of.get(p) and (not class_quest(w, p) or class_quest(w, q)):
                     guide.arriving.add(p)
                     guide.lead_ins.setdefault(p, set()).add(q)
@@ -3018,7 +3020,7 @@ def zone_guide(w: World, zone: int, quests: set[int], parts: Sequence[Part] = ()
             continue
         known = [k for k in range(len(parts)) if len(rows) == 1 and rows[0][:5] in stops[k]]
         passing = [k for k in known if w.level(q) <= top[k] + 5]
-        if known and not passing and rows[0][2] == zone and w.level(q) <= max(top) + 5:
+        if known and not passing and rows[0][2] in near and w.level(q) <= max(top) + 5:
             passing = [k for k in range(len(parts)) if w.level(q) <= top[k] + 5]  # only parts for lower levels pass there
         if passing and not {g[2] for g in w.givers(q, "startedBy")} & near:
             if here == next((k for k in passing if parts[k].high >= w.level(q)), passing[-1]):
@@ -3278,9 +3280,16 @@ def gap(levels: float) -> float:
     return levels * 2 if levels > 0 else -levels * 0.5
 
 
-def plan_next(plans: dict[int, list[Part]], faction: str = "") -> dict[tuple[int, int], tuple[int, int]]:
+def in_the_city(w: World, part: Part) -> bool:
+    """Whether most quests of a part are picked up in a capital."""
+    starts = [{g[2] for g in w.givers(q, "startedBy")} for q in part.quests]
+    return 2 * sum(bool(areas & CITIES) for areas in starts) > len(starts)
+
+
+def plan_next(plans: dict[int, list[Part]], faction: str = "", city=frozenset()) -> dict[tuple[int, int], tuple[int, int]]:
     """The part to go on with, as (zone, number): the zone's own next one, unless a zone close by fits the level
-    better. At the highest level there is none."""
+    better. At the highest level there is none. The parts that are mostly in a capital, given by `city`, only follow on
+    each other."""
     out = {}
     for zone, parts in plans.items():
         leave = LEADS_TO.get((faction, zone), zone)
@@ -3289,9 +3298,9 @@ def plan_next(plans: dict[int, list[Part]], faction: str = "") -> dict[tuple[int
                 continue
             options = []
             for z, others in plans.items():
-                if z in CITIES and z != zone:
-                    continue
                 for i, other in enumerate(others):
+                    if (z, i) in city and (z != zone or (zone, k) not in city):
+                        continue
                     if other.low <= part.low or other.high < part.high or (z == zone and i <= k):
                         continue
                     far = 0 if z == zone else 1 + away(z, leave) / 1800 if ZONES[z][2] == ZONES[leave][2] else 9
@@ -3375,7 +3384,7 @@ def main() -> int:
                 sys.exit(f"quest_places.py: the text of quest {q} no longer has {', '.join(wrong)}: {clean(w.text(q))}")
         letter = faction[0]
         plans = {zone: split_levels(w, zone, plan["quests"]) for zone, plan in zone_plan(w).items()}
-        onward = plan_next(plans, faction)
+        onward = plan_next(plans, faction, {(zone, k) for zone, parts in plans.items() for k, part in enumerate(parts) if in_the_city(w, part)})
 
         def title_of(zone: int, k: int) -> str:
             return f"{plans[zone][k].levels('02d')} {ZONES[zone][0]} ({letter})"

@@ -1,0 +1,88 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 26-30
+<< Horde
+#name 30-35 Durotar (H)
+#displayname 30-35 Durotar
+#next 37-45 Durotar (H)
+
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .accept 2841 >>Accept Rig Wars
+    .target Nogg
+    *Rig Wars: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 43
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .turnin -2949,1 >>Turn in Return of the Ring if you have it
+    .target Nogg
+    .isOnQuest 2949
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .accept 2950 >>Accept Nogg's Ring Redo
+    .target Nogg
+    *Nogg's Ring Redo: you also need 30 silver
+    *Only if you have done Return of the Ring (2949)
+    .isQuestTurnedIn 2949
+    .maxlevel 43
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
+    >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
+    *The arrow points to your next stop
+    .complete -2950,2
+    .complete -2950,1
+    .isOnQuest 2950
+    .maxlevel 43
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .turnin -2950,1 >>Turn in Nogg's Ring Redo
+    .target Nogg
+    .isOnQuest 2950
+step
+    .goto Orgrimmar,75.49,25.36
+    >>Talk to |cRXP_FRIENDLY_Sovik|r
+    .accept 2842 >>Accept Chief Engineer Scooty
+    .target Sovik
+    *Chief Engineer Scooty: keep it, you turn it in when you go to Scooty in Stranglethorn Vale
+    *Chief Engineer Scooty: needed for quests in Gnomeregan
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .turnin -1145,1 >>Turn in The Swarm Grows if you have it
+    .turnin -1184,1 >>Turn in Parts of the Swarm if you have it
+    .target Belgrom Rockmaul
+    .isOnQuest 1145,1184
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .accept 1146 >>Accept The Swarm Grows
+    .target Belgrom Rockmaul
+    *The Swarm Grows: keep it, you turn it in when you go to Moktar Krin in Thousand Needles
+    *Only if you have done The Swarm Grows (1145, starts in The Barrens)
+    .isQuestTurnedIn 1145
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
+    .accept 95697 >>Accept Changing Tastes
+    .target Borstan
+    *Changing Tastes: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    .maxlevel 38
+step
+    .goto Orgrimmar,51.30,45.90
+    >>Talk to |cRXP_FRIENDLY_Craven Drok|r
+    .accept 1431 >>Accept Alliance Relations
+    .target Craven Drok
+step
+    .goto Orgrimmar,22.56,52.63
+    >>Talk to |cRXP_FRIENDLY_Keldran|r
+    .turnin 1431 >>Turn in Alliance Relations
+    .turnin -1436,1 >>Turn in Alliance Relations if you have it
+    .accept 1432 >>Accept Alliance Relations
+    .target Keldran
+    *Alliance Relations: keep it, you turn it in when you go to Takata Steelblade in Desolace

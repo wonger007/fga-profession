@@ -424,3 +424,89 @@ step
     >>Talk to |cRXP_FRIENDLY_Helene Peltskinner|r in Goldshire
     .turnin -91746 >>Turn in Elmpaw's Head
     .target Helene Peltskinner
+step << Human/Skyborne
+    .goto Stormwind City,77.17,60.99
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step << Human
+    .goto Stormwind City,77.17,60.99
+    >>Talk to |cRXP_FRIENDLY_Osric Strang|r
+    .turnin -6281,1 >>Turn in Continue to Stormwind if you have it << Human
+    .target Osric Strang
+    .isOnQuest 6281
+step << Human
+    .goto Stormwind City,77.17,60.99
+    >>Talk to |cRXP_FRIENDLY_Osric Strang|r
+    .accept 6261 >>Accept Dungar Longdrink << Human
+    .target Osric Strang
+    *Only if you have done Continue to Stormwind (6281, starts in Westfall)
+    .isQuestTurnedIn 6281
+step << Human
+    .goto Stormwind City,71.29,72.23
+    >>Talk to |cRXP_FRIENDLY_Dungar Longdrink|r
+    .turnin 6261 >>Turn in Dungar Longdrink << Human
+    .target Dungar Longdrink
+    .isOnQuest 6261
+step << Human
+    .goto Stormwind City,71.29,72.23
+    >>Talk to |cRXP_FRIENDLY_Dungar Longdrink|r
+    .accept 6285 >>Accept Return to Lewis << Human
+    .target Dungar Longdrink
+    *Return to Lewis: keep it, you turn it in when you go to Quartermaster Lewis in Westfall
+    .isQuestTurnedIn 6261
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
+    .turnin -94947,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
+    .target Highlord Bolvar Fordragon
+    .isOnQuest 94947
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
+    .accept 93963 >>Accept Exploring the Alliance << Skyborne
+    .target Highlord Bolvar Fordragon
+    *Only if you have done Welcome to Azeroth (94947, starts in Alterac Mountains)
+    .isQuestTurnedIn 94947
+    .maxlevel 18
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
+    .accept 98021 >>Accept Journey to Sentinel Hill << Skyborne
+    .target Highlord Bolvar Fordragon
+    *Journey to Sentinel Hill: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+    *Only if you have done Welcome to Azeroth (94947, starts in Alterac Mountains)
+    .isQuestTurnedIn 94947
+step << Skyborne
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r or do what the quest asks there (Exploring the Alliance)
+    .complete -93963,3
+    .target King Magni Bronzebeard
+    .isOnQuest 93963
+    .maxlevel 18
+step << Skyborne
+    .goto Ironforge,68.75,48.97
+    >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r or do what the quest asks there (Exploring the Alliance)
+    .complete -93963,2
+    .target High Tinker Mekkatorque
+    .isOnQuest 93963
+    .maxlevel 18
+step << Skyborne
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r or do what the quest asks there (Exploring the Alliance)
+    .complete -93963,4
+    .target Tyrande Whisperwind
+    .isOnQuest 93963
+    .maxlevel 18
+step << Skyborne
+    .goto Stormwind City,78.98,45.00
+    >>Go to |cRXP_PICK_Randal Emerson|r and do what the quest asks (Exploring the Alliance)
+    .complete -93963,1
+    .target Randal Emerson
+    .isOnQuest 93963
+    .maxlevel 18
+step << Skyborne
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
+    .turnin -93963,1 >>Turn in Exploring the Alliance << Skyborne
+    .target Highlord Bolvar Fordragon
+    .isOnQuest 93963

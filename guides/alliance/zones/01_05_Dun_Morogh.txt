@@ -40,20 +40,12 @@ step
     .isQuestTurnedIn 179
     .maxlevel 6
 step
-    .goto Dun Morogh,30.68,75.71
-    >>Kill 6 |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
+    .goto Dun Morogh,25.37,73.10
     >>Kill 6 |cRXP_ENEMY_Burly Rockjaw Trogg|r (A New Threat)
-    .complete -170,1
     .complete -170,2
-    .mob Rockjaw Trogg
     .mob Burly Rockjaw Trogg
     .isOnQuest 170
     .maxlevel 6
-step
-    .goto Dun Morogh,29.71,71.25
-    >>Talk to |cRXP_FRIENDLY_Balir Frosthammer|r
-    .turnin -170,1 >>Turn in A New Threat
-    .target Balir Frosthammer
 step
     .goto Dun Morogh,22.60,71.43
     >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
@@ -66,12 +58,6 @@ step
     .turnin -233 >>Turn in Coldridge Valley Mail Delivery
     .target Talin Keeneye
 step
-    .goto Dun Morogh,22.60,71.43
-    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
-    .accept 234 >>Accept Coldridge Valley Mail Delivery
-    .target Talin Keeneye
-    .isQuestTurnedIn 233
-step
     .goto Dun Morogh,21.92,70.12
     >>Kill 12 |cRXP_ENEMY_Small Crag Boar|r (The Boar Hunter)
     .complete -183,1
@@ -83,6 +69,12 @@ step
     >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
     .turnin -183,1 >>Turn in The Boar Hunter
     .target Talin Keeneye
+step
+    .goto Dun Morogh,22.60,71.43
+    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
+    .accept 234 >>Accept Coldridge Valley Mail Delivery
+    .target Talin Keeneye
+    .isQuestTurnedIn 233
 step
     .goto Dun Morogh,25.08,75.71
     >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
@@ -107,9 +99,35 @@ step
     .turnin -182,1 >>Turn in The Troll Cave
     .target Grelin Whitebeard
 step
-    .goto Dun Morogh,25.08,75.71
+    .goto Dun Morogh,30.68,75.71
+    >>Kill 6 |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
+    .complete -170,1
+    .mob Rockjaw Trogg
+    .isOnQuest 170
+    .maxlevel 6
+step
+    .goto Dun Morogh,29.71,71.25
+    >>Talk to |cRXP_FRIENDLY_Balir Frosthammer|r
+    .turnin -170,1 >>Turn in A New Threat
+    .target Balir Frosthammer
+step
+    .goto Ironforge,72.30,48.53
+    >>Click |cRXP_PICK_Misplaced Packages|r
+    .accept 97263 >>Accept Your Package Has Arrived
+step
+    .goto Ironforge,47.10,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .turnin 97263 >>Turn in Your Package Has Arrived
+    .target Eldrun Stormbreaker
+step
+    .goto Dun Morogh,46.02,51.68
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
+step
+    .goto Dun Morogh,46.02,51.68
+    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r in Kharanos
+    .accept 400 >>Accept Tools for Steelgrill
+    .target Tharek Blackstone
 step
     .goto Dun Morogh,25.08,75.71
     >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
@@ -156,11 +174,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .turnin -420 >>Turn in Senir's Observations
     .target Senir Whitebeard
-step
-    .goto Dun Morogh,46.02,51.68
-    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r in Kharanos
-    .accept 400 >>Accept Tools for Steelgrill
-    .target Tharek Blackstone
 step
     .goto Dun Morogh,47.22,52.19
     >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r in Kharanos, in or next to the inn
@@ -344,13 +357,6 @@ step
     .isQuestTurnedIn 318
     .maxlevel 13
 step
-    .goto Dun Morogh,38.12,42.91
-    >>Kill 6 |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
-    .complete -319,1
-    .mob Ice Claw Bear
-    .isOnQuest 319
-    .maxlevel 13
-step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .accept 98322 >>Accept Secure the Mountain
@@ -423,12 +429,6 @@ step
     .isOnQuest 99162
     .maxlevel 13
 step
-    .goto Dun Morogh,44.13,56.95
-    >>Open |cRXP_PICK_Ammo Crate|r. Loot |cRXP_LOOT_Rumbleshot's Ammo|r (Ammo for Rumbleshot)
-    .complete -5541,1
-    .isOnQuest 5541
-    .maxlevel 11
-step
     .goto Dun Morogh,44.10,57.07
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r
     .turnin 98322 >>Turn in Secure the Mountain
@@ -440,10 +440,25 @@ step
     .target Mountaineer Gretchen
     .maxlevel 13
 step
-    .goto Dun Morogh,40.68,65.13
-    >>Talk to |cRXP_FRIENDLY_Hegnar Rumbleshot|r
-    .turnin -5541,1 >>Turn in Ammo for Rumbleshot
-    .target Hegnar Rumbleshot
+    .goto Dun Morogh,44.13,56.95
+    >>Open |cRXP_PICK_Ammo Crate|r. Loot |cRXP_LOOT_Rumbleshot's Ammo|r (Ammo for Rumbleshot)
+    .complete -5541,1
+    .isOnQuest 5541
+    .maxlevel 11
+step
+    .goto Dun Morogh,43.03,49.62
+    >>In the Grizzled Den: Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
+    .complete -98319,1
+    .target Mountaineer Cornelius
+    .isOnQuest 98319
+    .maxlevel 13
+step
+    .goto Dun Morogh,38.12,42.91
+    >>Kill 6 |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
+    .complete -319,1
+    .mob Ice Claw Bear
+    .isOnQuest 319
+    .maxlevel 13
 step
     .goto Dun Morogh,30.19,45.73
     >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
@@ -456,12 +471,10 @@ step
     .target Rejold Barleybrew
     .isQuestTurnedIn 319
 step
-    .goto Dun Morogh,43.03,49.62
-    >>In the Grizzled Den: Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
-    .complete -98319,1
-    .target Mountaineer Cornelius
-    .isOnQuest 98319
-    .maxlevel 13
+    .goto Dun Morogh,40.68,65.13
+    >>Talk to |cRXP_FRIENDLY_Hegnar Rumbleshot|r
+    .turnin -5541,1 >>Turn in Ammo for Rumbleshot
+    .target Hegnar Rumbleshot
 step
     .goto Dun Morogh,44.10,57.07
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r

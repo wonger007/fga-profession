@@ -33,27 +33,6 @@ step
     .isQuestTurnedIn 929
     .maxlevel 14
 step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin -2498,1 >>Turn in Return to Denalan if you have it
-    .target Denalan
-    .isOnQuest 2498
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .accept 2499 >>Accept Oakenscowl
-    .target Denalan
-    *Only if you have done Return to Denalan (2498, starts in Darnassus)
-    .isQuestTurnedIn 2498
-    .maxlevel 14
-step
-    .goto Teldrassil,53.76,75.12
-    >>Kill |cRXP_ENEMY_Oakenscowl|r (elite, bring help). Loot |cRXP_LOOT_Gargantuan Tumor|r (Oakenscowl)
-    .complete -2499,1
-    .mob Oakenscowl
-    .isOnQuest 2499
-    .maxlevel 14
-step
     .goto Teldrassil,42.61,76.19
     >>Click |cRXP_PICK_Strange Fruited Plant|r
     .accept 930 >>Accept The Glowing Fruit
@@ -81,6 +60,12 @@ step
     .isQuestTurnedIn 2541
     .maxlevel 15
 step
+    .goto Teldrassil,45.65,57.44
+    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
+    .complete -483,1
+    .isOnQuest 483
+    .maxlevel 14
+step
     .goto Teldrassil,45.53,58.58
     >>Kill |cRXP_ENEMY_Rageclaw|r. You need |cRXP_LOOT_Voodoo Charm|r for this, which the quest gives you (Druid of the Claw)
     .complete -2561,1
@@ -88,12 +73,6 @@ step
     .mob Rageclaw
     .isOnQuest 2561
     .maxlevel 15
-step
-    .goto Teldrassil,45.65,57.44
-    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
-    .complete -483,1
-    .isOnQuest 483
-    .maxlevel 14
 step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
@@ -121,17 +100,17 @@ step
     .isOnQuest 99053
     .maxlevel 15
 step
+    .goto Teldrassil,37.54,36.81
+    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
+    .turnin 99046 >>Turn in The Lost Runner
+    .accept 99047 >>Accept Not Dead Yet
+    .target Sentinel Eralya Leafshadow
+step
     .goto Teldrassil,38.32,34.36
     >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .accept 937 >>Accept The Enchanted Glade
     .target Sentinel Arynia Cloudsbreak
     .maxlevel 16
-step
-    .goto Teldrassil,34.61,28.76
-    >>Click |cRXP_PICK_Strange Fronded Plant|r
-    .accept 931 >>Accept The Shimmering Frond
-    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
-    .isQuestTurnedIn 918
 step
     .goto Teldrassil,34.33,34.08
     >>Kill |cRXP_ENEMY_Bloodfeather Rogue|r, |cRXP_ENEMY_Bloodfeather Matriarch|r or |cRXP_ENEMY_Bloodfeather Wind Witch|r. Loot 6 |cRXP_LOOT_Bloodfeather Belt|r (The Enchanted Glade)
@@ -142,11 +121,16 @@ step
     .isOnQuest 937
     .maxlevel 16
 step
-    .goto Teldrassil,37.54,36.81
-    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
-    .turnin 99046 >>Turn in The Lost Runner
-    .accept 99047 >>Accept Not Dead Yet
-    .target Sentinel Eralya Leafshadow
+    .goto Teldrassil,34.61,28.76
+    >>Click |cRXP_PICK_Strange Fronded Plant|r
+    .accept 931 >>Accept The Shimmering Frond
+    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
+    .isQuestTurnedIn 918
+step
+    .goto Teldrassil,38.32,34.36
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
+    .turnin -937,1 >>Turn in The Enchanted Glade
+    .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,55.29,56.82
     >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
@@ -166,21 +150,15 @@ step
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin -2499,1 >>Turn in Oakenscowl
+    .turnin 930 >>Turn in The Glowing Fruit
     .target Denalan
-    .isOnQuest 2499
+    .isOnQuest 930
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 931 >>Turn in The Shimmering Frond
     .target Denalan
     .isOnQuest 931
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 930 >>Turn in The Glowing Fruit
-    .target Denalan
-    .isOnQuest 930
 step
     .goto Teldrassil,60.75,68.56
     >>Click |cRXP_PICK_Sprouted Frond|r
@@ -243,11 +221,6 @@ step
     .isOnQuest 7383
     .maxlevel 16
 step
-    .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
-    .turnin -937,1 >>Turn in The Enchanted Glade
-    .target Sentinel Arynia Cloudsbreak
-step
     .goto Teldrassil,37.54,36.81
     >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
     .turnin -99073 >>Turn in Easing Suffering
@@ -305,14 +278,6 @@ step
     .isOnQuest 98403
     .maxlevel 17
 step
-    .goto Teldrassil,42.81,28.39
-    >>Kill |cRXP_ENEMY_Blackmoss the Fetid|r until you get |cRXP_LOOT_Moss-twined Heart|r, then use it to start the quest
-    .mob Blackmoss the Fetid
-    .collect 5179,1,927
-    .use 5179
-    .accept 927 >>Accept The Moss-twined Heart
-    .maxlevel 17
-step
     .goto Teldrassil,38.32,34.36
     >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
     .accept 98392 >>Accept Darkness in the Glade
@@ -365,74 +330,6 @@ step
     .target Sentinel Arynia Cloudsbreak
     .isQuestTurnedIn 98392
 step
-    .goto Darnassus,38.18,21.64
-    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
-    .accept 923 >>Accept Tumors
-    .target Rellian Greenspyre
-    *Only if you have done Rellian Greenspyre (922, in the 1-5 guide)
-    .isQuestTurnedIn 922
-    .maxlevel 14
-step
-    .goto Darnassus,28.94,45.80
-    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
-    .turnin 98391 >>Turn in The Sisterhood of Elune
-    .target Sister Aquinne
-step
-    .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
-    .accept 2518 >>Accept Tears of the Moon
-    .target Priestess A'moora
-    .maxlevel 17
-step
-    .goto Teldrassil,38.83,79.81
-    >>Kill |cRXP_ENEMY_Ursal the Mauler|r (Ursal the Mauler)
-    .complete -486,1
-    .mob Ursal the Mauler
-    .isOnQuest 486
-    .maxlevel 17
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin -927 >>Turn in The Moss-twined Heart
-    .target Denalan
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .accept 941 >>Accept Planting the Heart
-    .target Denalan
-    .isQuestTurnedIn 927
-step
-    .goto Teldrassil,60.77,68.63
-    >>Click |cRXP_PICK_Denalan's Planter|r
-    .turnin -941 >>Turn in Planting the Heart
-step
-    .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
-    .turnin -486,1 >>Turn in Ursal the Mauler
-    .target Athridas Bearmantle
-    .isOnQuest 486
-step
-    .goto Teldrassil,55.57,56.95
-    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
-    .turnin -98403,1 >>Turn in Twisted Hatred
-    .target Tallonkai Swiftroot
-    .isOnQuest 98403
-step
-    .goto Teldrassil,43.19,30.12
-    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
-    .complete -923,1
-    .mob Elder Timberling
-    .mob Timberling Mire Beast
-    .isOnQuest 923
-    .maxlevel 14
-step
-    .goto Teldrassil,41.00,25.60
-    >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
-    .complete -2518,1
-    .mob Lady Sathrah
-    .isOnQuest 2518
-    .maxlevel 17
-step
     .goto Teldrassil,36.97,34.04
     >>Click |cRXP_PICK_Oracle Tree Bark|r
     .turnin -98398 >>Turn in The Oracle Tree
@@ -453,24 +350,225 @@ step
     .target Arch Druid Fandral Staghelm
     .isOnQuest 935
 step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
+    .accept 98046 >>Accept Crown of the Earth
+    .target Arch Druid Fandral Staghelm
+    .isQuestTurnedIn 935
+step
+    .goto Darnassus,38.18,21.64
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .accept 923 >>Accept Tumors
+    .target Rellian Greenspyre
+    *Only if you have done Rellian Greenspyre (922, in the 1-5 guide)
+    .isQuestTurnedIn 922
+    .maxlevel 14
+step
+    .goto Darnassus,28.94,45.80
+    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
+    .turnin 98391 >>Turn in The Sisterhood of Elune
+    .accept 2519 >>Accept The Temple of the Moon
+    .target Sister Aquinne
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
+    .turnin 2519 >>Turn in The Temple of the Moon
+    .target Priestess A'moora
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
+    .accept 2518 >>Accept Tears of the Moon
+    .target Priestess A'moora
+    .maxlevel 17
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .accept 98067 >>Accept Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+    .maxlevel 16
+step
+    .goto Darnassus,40.35,88.68
+    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
+    .turnin -98046 >>Turn in Crown of the Earth
+    .target Lariia
+    .isOnQuest 98046
+step
+    .goto Darnassus,40.35,88.68
+    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
+    .accept 98065 >>Accept Crown of the Earth
+    .target Lariia
+    .isQuestTurnedIn 98046
+step
+    .goto Darnassus,89.14,34.76
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,4
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Teldrassil,43.19,30.12
+    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
+    .complete -923,1
+    .mob Elder Timberling
+    .mob Timberling Mire Beast
+    .isOnQuest 923
+    .maxlevel 14
+step
+    .goto Teldrassil,42.81,28.39
+    >>Kill |cRXP_ENEMY_Blackmoss the Fetid|r until you get |cRXP_LOOT_Moss-twined Heart|r, then use it to start the quest
+    .mob Blackmoss the Fetid
+    .collect 5179,1,927
+    .use 5179
+    .accept 927 >>Accept The Moss-twined Heart
+    .maxlevel 17
+step
+    .goto Teldrassil,41.00,25.60
+    >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
+    .complete -2518,1
+    .mob Lady Sathrah
+    .isOnQuest 2518
+    .maxlevel 17
+step
+    .goto Darnassus,66.46,15.35
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,3
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Darnassus,33.39,16.77
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,1
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
     .goto Darnassus,38.18,21.64
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
     .turnin -923,1 >>Turn in Tumors
     .target Rellian Greenspyre
     .isOnQuest 923
 step
+    .goto Darnassus,38.18,21.64
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .accept 2498 >>Accept Return to Denalan
+    .target Rellian Greenspyre
+    .isQuestTurnedIn 923
+step
+    .goto Darnassus,41.04,43.55
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,2
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
+    .turnin -98065 >>Turn in Crown of the Earth
+    .target Tyrande Whisperwind
+    .isOnQuest 98065
+step
     .goto Darnassus,36.65,85.93
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin -2518,1 >>Turn in Tears of the Moon
     .target Priestess A'moora
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
+    .accept 2520 >>Accept Sathrah's Sacrifice
+    .target Priestess A'moora
+    .isQuestTurnedIn 2518
+    .maxlevel 17
+step
+    .goto Darnassus,39.18,85.59
+    >>At the fountain inside the temple: Go to |cRXP_PICK_Temple of the Moon Fountain|r and do what the quest asks (Sathrah's Sacrifice)
+    .complete -2520,1
+    .use 8155
+    .isOnQuest 2520
+    .maxlevel 17
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
+    .turnin -2520,1 >>Turn in Sathrah's Sacrifice
+    .target Priestess A'moora
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .turnin -98067,1 >>Turn in Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+step
+    .goto Teldrassil,38.83,79.81
+    >>Kill |cRXP_ENEMY_Ursal the Mauler|r (Ursal the Mauler)
+    .complete -486,1
+    .mob Ursal the Mauler
+    .isOnQuest 486
+    .maxlevel 17
+step
+    .goto Teldrassil,55.57,56.95
+    >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
+    .turnin -98403,1 >>Turn in Twisted Hatred
+    .target Tallonkai Swiftroot
+    .isOnQuest 98403
+step
+    .goto Teldrassil,55.96,57.27
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
+    .turnin -486,1 >>Turn in Ursal the Mauler
+    .target Athridas Bearmantle
+    .isOnQuest 486
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin -927 >>Turn in The Moss-twined Heart
+    .target Denalan
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .accept 941 >>Accept Planting the Heart
+    .target Denalan
+    .isQuestTurnedIn 927
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin -2498 >>Turn in Return to Denalan
+    .target Denalan
+    .isOnQuest 2498
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .accept 2499 >>Accept Oakenscowl
+    .target Denalan
+    .isQuestTurnedIn 2498
+    .maxlevel 14
+step
+    .goto Teldrassil,60.77,68.63
+    >>Click |cRXP_PICK_Denalan's Planter|r
+    .turnin -941 >>Turn in Planting the Heart
+step
+    .goto Teldrassil,53.76,75.12
+    >>Kill |cRXP_ENEMY_Oakenscowl|r (elite, bring help). Loot |cRXP_LOOT_Gargantuan Tumor|r (Oakenscowl)
+    .complete -2499,1
+    .mob Oakenscowl
+    .isOnQuest 2499
+    .maxlevel 14
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin -2499,1 >>Turn in Oakenscowl
+    .target Denalan
+    .isOnQuest 2499
 step << NightElf
-    .goto Teldrassil,56.26,92.44
+    .goto Darnassus,70.68,45.38
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step << NightElf
+    .goto Darnassus,70.68,45.38
+    >>Talk to |cRXP_FRIENDLY_Mydrannul|r
+    .accept 6344 >>Accept Nessa Shadowsong << NightElf
+    .target Mydrannul
+step << NightElf
     .goto Teldrassil,56.26,92.44
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r in Rut'theran Village
-    .turnin -6344,1 >>Turn in Nessa Shadowsong if you have it << NightElf
+    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
     .accept 6341 >>Accept The Bounty of Teldrassil << NightElf
     .target Nessa Shadowsong

@@ -1,0 +1,69 @@
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 26-30
+<< Horde
+#name 30-35 Tirisfal Glades (H)
+#displayname 30-35 Tirisfal Glades
+#next 31-35 Alterac Mountains (H)
+
+step
+    .goto Undercity,46.61,74.09
+    >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
+    .accept 96988 >>Accept Source of Power
+    .target Doctor Martin Felben
+    *Source of Power: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 1109 >>Accept Going, Going, Guano!
+    .target Master Apothecary Faranell
+    *Going, Going, Guano!: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .maxlevel 41
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -513,1 >>Turn in Elixir of Agony if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 513
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
+    .turnin -1159,1 >>Turn in Test of Lore if you have it
+    .target Parqual Fintallas
+    .isOnQuest 1159
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
+    .accept 1160 >>Accept Test of Lore
+    .target Parqual Fintallas
+    *Test of Lore: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    *Only if you have done Test of Lore (1159, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 1159
+    .maxlevel 45
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
+    .accept 6628 >>Accept Test of Lore
+    .target Parqual Fintallas
+    .isQuestTurnedIn 1160
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r again (Test of Lore)
+    .complete -6628,1
+    .target Parqual Fintallas
+    .isOnQuest 6628
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
+    .turnin -6628 >>Turn in Test of Lore
+    .target Parqual Fintallas
+    .isOnQuest 6628
+step
+    .goto Undercity,57.80,65.42
+    >>Talk to |cRXP_FRIENDLY_Parqual Fintallas|r
+    .accept 1394 >>Accept Final Passage
+    .target Parqual Fintallas
+    *Final Passage: keep it, you turn it in when you go to Dorn Plainstalker in Thousand Needles
+    .isQuestTurnedIn 6628
