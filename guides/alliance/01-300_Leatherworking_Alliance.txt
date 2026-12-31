@@ -13,7 +13,7 @@ step
     .goto Darnassus,64.4,21.6,-1
     >>Talk to |cRXP_FRIENDLY_Randal Worth|r (Stormwind City), |cRXP_FRIENDLY_Gretta Finespindle|r (Ironforge), or |cRXP_FRIENDLY_Darianna|r (Darnassus)
     *When to buy materials: leather is usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
-    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Market, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 105 Ruined Leather Scraps, 247 Light Leather, 10 Light Hide, 152 Medium Leather, 20 Medium Hide, 25 Heavy Hide, 105 Salt, 124 Coarse Thread, 72 Fine Thread, 20 Gray Dye
     .maxskill leatherworking,75 >>Learn Apprentice Leatherworking
     .target Randal Worth

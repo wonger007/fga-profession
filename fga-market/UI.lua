@@ -4,7 +4,7 @@ local Data, Advice, Flip = AMT.Data, AMT.Advice, AMT.Flip
 local VISIBLE = 14
 local ROW_HEIGHT = 24
 local SHARES = { 10, 25, 50, 100 } -- percent of your gold to spend on one item
-local PREFIX = "|cffffd100FGA Auction:|r "
+local PREFIX = "|cffffd100FGA Market:|r "
 
 local db
 local frame, rowFrames, status, footer, empty, headers, tsmHeader, tabs, budgetButton, panel, limitBox, limitParts
@@ -475,7 +475,7 @@ local function CreateRow(i)
 end
 
 local function CreateWindow()
-    frame = CreateFrame("Frame", "FGAAuctionFrame", UIParent, "BasicFrameTemplateWithInset")
+    frame = CreateFrame("Frame", "FGAMarketFrame", UIParent, "BasicFrameTemplateWithInset")
     frame:SetSize(850 + TSM_WIDTH, 496)
     if db.point then
         frame:SetPoint(db.point, UIParent, db.relPoint, db.x, db.y)
@@ -500,8 +500,8 @@ local function CreateWindow()
     end)
     frame:Hide()
     frame:SetScript("OnShow", AMT.Refresh)
-    table.insert(UISpecialFrames, "FGAAuctionFrame") -- Escape closes it
-    if frame.TitleText then frame.TitleText:SetText("FGA Auction") end
+    table.insert(UISpecialFrames, "FGAMarketFrame") -- Escape closes it
+    if frame.TitleText then frame.TitleText:SetText("FGA Market") end
 
     tabs = {}
     for i, info in ipairs({ { "buy", "What to buy" }, { "sell", "When to sell" } }) do
@@ -651,7 +651,7 @@ function AMT.Open(which)
 end
 
 -- Global for the game's addon menu (AddonCompartmentFunc in the .toc).
-function FGAAuction_Toggle()
+function FGAMarket_Toggle()
     if frame and frame:IsShown() then frame:Hide() else AMT.Open() end
 end
 
@@ -721,8 +721,8 @@ end
 local openedHere = false
 events:SetScript("OnEvent", function(_, event, name, success)
     if event == "ADDON_LOADED" and name == ADDON_NAME then
-        FGAAuctionDB = type(FGAAuctionDB) == "table" and FGAAuctionDB or {}
-        db = FGAAuctionDB
+        FGAMarketDB = type(FGAMarketDB) == "table" and FGAMarketDB or {}
+        db = FGAMarketDB
         db.share = tonumber(db.share) or 25
         if db.auto == nil then db.auto = true end
         db.bought = type(db.bought) == "table" and db.bought or {}
@@ -748,11 +748,11 @@ events:SetScript("OnEvent", function(_, event, name, success)
     end
 end)
 
-SLASH_FGAAUCTION1 = "/fga"
-SlashCmdList["FGAAUCTION"] = function(text)
+SLASH_FGAMARKET1 = "/fga"
+SlashCmdList["FGAMARKET"] = function(text)
     local command = (text or ""):lower():match("^%s*(%S*)")
     if command == "" then
-        FGAAuction_Toggle()
+        FGAMarket_Toggle()
     elseif command == "buy" or command == "sell" then
         AMT.Open(command)
     else

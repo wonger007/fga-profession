@@ -13,7 +13,7 @@ step
     .goto Darnassus,54.8,24.2,-1
     >>Talk to |cRXP_FRIENDLY_Tel'Athir|r (Stormwind City), |cRXP_FRIENDLY_Vosur Brakthel|r (Ironforge), or |cRXP_FRIENDLY_Milla Fairancora|r (Darnassus)
     *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday, or on Friday evening in the US.
-    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Market, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 82 Peacebloom, 55 Silverleaf, 50 Mageroyal, 54 Earthroot, 60 Briarthorn, 10 Stranglekelp, 40 Firefin Snapper, 155 Empty Vial
     .maxskill alchemy,75 >>Learn Apprentice Alchemy
     .target Tel'Athir

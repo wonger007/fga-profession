@@ -1,12 +1,12 @@
 ## Interface: 16001
-## Title: FGA Auction
+## Title: FGA Market
 ## Notes: What to buy, the most to pay, and when to sell it, with one-click Flip, from Better Price Tracker's prices, with TSM as a second opinion (/fga)
 ## Author: wonger007
-## Version: 1.4.0
+## Version: 1.4.1
 ## Category: Auctions
 ## OptionalDeps: Darnast_BPTData, TradeSkillMaster
-## SavedVariables: FGAAuctionDB
-## AddonCompartmentFunc: FGAAuction_Toggle
+## SavedVariables: FGAMarketDB
+## AddonCompartmentFunc: FGAMarket_Toggle
 
 Data.lua
 Second.lua

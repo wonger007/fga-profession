@@ -1,17 +1,17 @@
-# FGA Auction and FGA Guides (WoW: Forever)
+# FGA Market and FGA Guides (WoW: Forever)
 
 Two World of Warcraft: Forever addons that work on their own or together (FGA is short for Forever Guide Assistance):
 
-- **FGA Auction** (`fga-auction/`): what to buy at the auction house, the most to pay, and when to sell it, from Better Price Tracker's prices, with TSM as a second opinion. Open it with `/fga`.
+- **FGA Market** (`fga-market/`): what to buy at the auction house, the most to pay, and when to sell it, from Better Price Tracker's prices, with TSM as a second opinion. Open it with `/fga`.
 - **FGA Guides** (`fga-guides/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
 
-## FGA Auction
+## FGA Market
 
 ### Install
 
 1. Install and enable **Better Price Tracker** and its Windows recorder. In the recorder, choose your own auction house (region, realm type and faction), start recording, and enable the addon it makes, **Better Price Tracker - Local Data**.
 2. Optional, for a second opinion: **TradeSkillMaster** (TSM) and **TradeSkillMaster_AppHelper**, kept up to date by the TSM desktop app.
-3. Copy the `fga-auction/` folder into your WoW `Interface/AddOns/` directory.
+3. Copy the `fga-market/` folder into your WoW `Interface/AddOns/` directory.
 4. Restart WoW and type `/fga`.
 
 **Better Price Tracker decides.** Its recorder gets new prices about every hour while it runs; the game reads them at login and after `/reload`. The price now is the average of the cheapest 15% of the units listed, and the usual price comes from its daily prices.
@@ -133,7 +133,7 @@ If WoW flags the addon as **Out of Date** after a client update:
    ## Interface-Classic: 11509
    ```
    Replace or append the new 5-digit interface number, and bump `## Version:` (e.g., `1.5.1`).
-3. Do the same in `fga-auction/fga-auction.toc`, which has only an `## Interface:` line.
+3. Do the same in `fga-market/fga-market.toc`, which has only an `## Interface:` line.
 4. Re-copy both addon folders into `Interface/AddOns/` (not needed if symlinked) and restart WoW.
 
 #### 2. When `RXPGuides` updates
@@ -165,16 +165,16 @@ The files in `guides/*/zones/` and `guides/*/dungeons/` are generated: don't edi
 
 ## Development
 
-Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), that escorts come right after accepting them, that no dungeon guide goes into its dungeon or the caves before it more often than needed (the limits are `RUNS` and `CAVES` in the script), that items to use go with the right objective, checks `fga-guides.toc` and `fga-auction.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
+Validates every `.txt` guide file (headers, the order of accepting, doing and turning in quests, `#next` chaining, zones/coordinates, autocompleting objectives, IDs, skills, color codes), that escorts come right after accepting them, that no dungeon guide goes into its dungeon or the caves before it more often than needed (the limits are `RUNS` and `CAVES` in the script), that items to use go with the right objective, checks `fga-guides.toc` and `fga-market.toc`, verifies the generated `.lua` files match `guides/`, and runs `luac -p` on every addon `.lua` file. It prefers `luac5.1`, since WoW runs Lua 5.1; with a newer `luac` the output says so, because newer syntax would pass there and still fail in game:
 
 ```bash
 python3 scripts/validate_guides.py
 ```
 
-Tests of FGA Auction's advice and window, outside the game with stand-ins for WoW's functions (any Lua from 5.1 on):
+Tests of FGA Market's advice and window, outside the game with stand-ins for WoW's functions (any Lua from 5.1 on):
 
 ```bash
-lua tests/test_fga_auction.lua
+lua tests/test_fga_market.lua
 ```
 
 Tests of the route generator with a small made-up set of quests:
