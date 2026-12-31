@@ -115,6 +115,13 @@ step
     .turnin 4809 >>Turn in Chillwind Horns
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
+step
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99036 >>Accept The Path of Frost (level 60) << Warrior/Shaman/Warlock
+    .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
+    .accept 99042 >>Accept The Path of Frost (level 60) << Hunter/Mage/Druid
+    .target Loren Ravenlock
 step << Paladin
     .goto Thunder Bluff,25.37,14.66
     >>Talk to |cRXP_FRIENDLY_Alodan the Hopeful|r
@@ -347,13 +354,6 @@ step << Shaman
     .turnin 7667 >>Turn in Material Assistance << Shaman
     .accept 7668 >>Accept The Darkreaver Menace (level 58) << Shaman
     .target Sagorne Creststrider
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 99036 >>Accept The Path of Frost (level 60) << Warrior/Shaman/Warlock
-    .accept 99039 >>Accept The Path of Frost (level 60) << Paladin/Rogue/Priest
-    .accept 99042 >>Accept The Path of Frost (level 60) << Hunter/Mage/Druid
-    .target Loren Ravenlock
 step << Paladin
     .goto Tirisfal Glades,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r at Bandarion Keep, upstairs in the council room
@@ -567,12 +567,6 @@ step << Druid/Hunter/Mage
     >>Kill |cRXP_ENEMY_Darkmaster Gandling|r. Loot |cRXP_LOOT_Gandling's Signet Ring|r (The Path of Frost)
     .complete -99042,3
     .mob Darkmaster Gandling
-step
-    .goto Western Plaguelands,69.70,73.20
-    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
-    >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
-    .complete -5529,1
-    .mob Plagued Hatchling
 step << Warlock
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
@@ -595,6 +589,12 @@ step << Druid/Hunter/Mage
     >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Boots of the Warden|r. Check the quest log for where (The Path of Frost)
     .complete -99042,1
+step
+    .goto Western Plaguelands,69.70,73.20
+    >>|cRXP_WARN_Before you leave Scholomance: get what is still missing|r
+    >>Kill 20 |cRXP_ENEMY_Plagued Hatchling|r (Plagued Hatchlings)
+    .complete -5529,1
+    .mob Plagued Hatchling
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -728,7 +728,7 @@ step << Shaman
     >>Talk to |cRXP_FRIENDLY_Sagorne Creststrider|r
     .turnin 7668 >>Turn in The Darkreaver Menace << Shaman
     .target Sagorne Creststrider
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .turnin 99036 >>Turn in The Path of Frost << Warrior/Shaman/Warlock

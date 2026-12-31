@@ -157,13 +157,6 @@ step
     .accept 2621 >>Accept The Disgraced One
     .target Fallen Hero of the Horde
 step
-    .goto Swamp of Sorrows,47.79,54.94
-    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard, upstairs
-    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
-    .turnin 2621 >>Turn in The Disgraced One
-    .accept 2622 >>Accept The Missing Orders
-    .target Dispatch Commander Ruag
-step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .turnin -1444,1 >>Turn in Return to Fel'Zerul if you have it
@@ -174,21 +167,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
     .accept 1445 >>Accept The Temple of Atal'Hakkar
     .target Fel'zerul
-    *The Temple of Atal'Hakkar: a quest of The Temple of Atal'Hakkar, done there or close by
+    *The Temple of Atal'Hakkar: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
     *Only if you have done Return to Fel'Zerul (1444, starts in The Hinterlands)
     .isQuestTurnedIn 1444
 step
-    .goto Swamp of Sorrows,80.58,47.49
-    >>Kill |cRXP_ENEMY_Enthralled Atal'ai|r (elite, bring help). Loot 20 |cRXP_LOOT_Fetish of Hakkar|r (The Temple of Atal'Hakkar)
-    .complete 1445,1
-    .mob Enthralled Atal'ai
-    .isOnQuest 1445
-step
-    .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
-    .turnin 1445 >>Turn in The Temple of Atal'Hakkar
-    .target Fel'zerul
-    .isOnQuest 1445
+    .goto Swamp of Sorrows,47.79,54.94
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard, upstairs
+    .turnin -87451,1 >>Turn in Memories of Rockard if you have it
+    .turnin 2621 >>Turn in The Disgraced One
+    .accept 2622 >>Accept The Missing Orders
+    .target Dispatch Commander Ruag
 step
     .goto Swamp of Sorrows,44.97,57.37
     >>Talk to |cRXP_FRIENDLY_Bengor|r in Stonard, in the inn

@@ -185,6 +185,12 @@ step
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
     .complete -1200,1
     .mob Twilight Lord Kelris
+step << Warlock
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
+    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
+    .complete -1740,1
+    .mob Twilight Acolyte
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
@@ -193,12 +199,6 @@ step
     .mob Twilight Acolyte
     .mob Twilight Reaver
     .mob Twilight Aquamancer
-step << Warlock
-    .goto Ashenvale,14.50,14.20
-    >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
-    .complete -1740,1
-    .mob Twilight Acolyte
 step
     .goto Darkshore,38.33,43.04
     >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r in Auberdine

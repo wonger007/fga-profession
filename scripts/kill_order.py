@@ -102,7 +102,7 @@ ORDER = {
         "Prince Tortheldrin", "The Prince's Chest", "Lorekeeper Lydros", "Lorekeeper Javon", "Lorekeeper Kildrath", "Lorekeeper Mykos", "Treasure of the Shen'dralar",
         "Guard Mol'dar", "Guard Fengus", "Knot Thimblejack", "Guard Slip'kik", "Captain Kromcrush", "King Gordok", "Gordok Tribute", "Stomper Kreeg",
     ),
-    "The Shaper's Terrace": ("Titanosaur", "Venomridge", "Thunderhoof", "Direhorn Matriarch"),
+    "The Shaper's Terrace": ("Titanosaur", "Venomridge", "Thunderhoof", "Direhorn Matriarch", "Nanaya"),
 }
 # People who only talk to a group that has got as far as them: never put forward for what they send it back to.
 IN_THEIR_TURN = {"Captain Kromcrush", "Stomper Kreeg"}

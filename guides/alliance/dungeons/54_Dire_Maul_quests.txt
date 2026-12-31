@@ -106,6 +106,16 @@ step
     .accept 7441 >>Accept Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
 step
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 99008 >>Accept Blood Pact (level 60) << Hunter/Mage/Druid
+    .accept 99010 >>Accept Blood Pact (level 60) << Paladin/Rogue/Priest
+    .accept 99015 >>Accept Blood Pact (level 60) << Warrior/Shaman/Warlock
+    .accept 99027 >>Accept A Kingly Tribute (level 60) << Warrior/Shaman/Warlock
+    .accept 99030 >>Accept A Kingly Tribute (level 60) << Paladin/Rogue/Priest
+    .accept 99033 >>Accept A Kingly Tribute (level 60) << Hunter/Mage/Druid
+    .target Loren Ravenlock
+step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin 5527 >>Turn in A Reliquary of Purity
@@ -243,16 +253,6 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7648 >>Turn in Grimand's Finest Work << Dwarf Paladin/Human Paladin
     .accept 7643 >>Accept Ancient Equine Spirit (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 99008 >>Accept Blood Pact (level 60) << Hunter/Mage/Druid
-    .accept 99010 >>Accept Blood Pact (level 60) << Paladin/Rogue/Priest
-    .accept 99015 >>Accept Blood Pact (level 60) << Warrior/Shaman/Warlock
-    .accept 99027 >>Accept A Kingly Tribute (level 60) << Warrior/Shaman/Warlock
-    .accept 99030 >>Accept A Kingly Tribute (level 60) << Paladin/Rogue/Priest
-    .accept 99033 >>Accept A Kingly Tribute (level 60) << Hunter/Mage/Druid
-    .target Loren Ravenlock
 step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
@@ -705,14 +705,6 @@ step
     .accept 5528 >>Accept The Gordok Taste Test (level 57)
     .turnin 5528 >>Turn in The Gordok Taste Test
     .target Stomper Kreeg
-step
-    .goto Feralas,59.20,45.10
-    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
-    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
-    >>Go to |cRXP_PICK_Skeletal Remains of Telmius Dreamseeker|r and do what the quest asks (Elven Legends)
-    .complete -5526,1
-    .complete -7482,1
-    .use 18539
 step << Warlock
     .goto Feralas,59.20,45.10
     >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
@@ -749,6 +741,14 @@ step << Druid/Hunter/Mage
     >>Get |cRXP_LOOT_Corrupted Leggings of the Warden|r. Check the quest log for where (A Kingly Tribute)
     .complete -99033,1
 step
+    .goto Feralas,59.20,45.10
+    >>|cRXP_WARN_Before you leave Dire Maul: get what is still missing|r
+    >>Get |cRXP_LOOT_Sealed Reliquary of Purity|r. Check the quest log for where. You need |cRXP_LOOT_Reliquary of Purity|r for this, which the quest gives you (Shards of the Felvine)
+    >>Go to |cRXP_PICK_Skeletal Remains of Telmius Dreamseeker|r and do what the quest asks (Elven Legends)
+    .complete -5526,1
+    .complete -7482,1
+    .use 18539
+step
     .goto Feralas,31.65,43.45
     >>Talk to |cRXP_FRIENDLY_Scholar Runethorn|r in Feathermoon Stronghold
     .turnin 7482 >>Turn in Elven Legends
@@ -764,6 +764,16 @@ step
     .turnin 7441 >>Turn in Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
 step
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99008 >>Turn in Blood Pact << Hunter/Mage/Druid
+    .turnin 99010 >>Turn in Blood Pact << Paladin/Rogue/Priest
+    .turnin 99015 >>Turn in Blood Pact << Warrior/Shaman/Warlock
+    .turnin 99027 >>Turn in A Kingly Tribute << Warrior/Shaman/Warlock
+    .turnin 99030 >>Turn in A Kingly Tribute << Paladin/Rogue/Priest
+    .turnin 99033 >>Turn in A Kingly Tribute << Hunter/Mage/Druid
+    .target Loren Ravenlock
+step
     .goto Moonglade,51.69,45.10
     >>Talk to |cRXP_FRIENDLY_Rabine Saturna|r in Nighthaven
     .turnin 5526 >>Turn in Shards of the Felvine
@@ -778,13 +788,3 @@ step << Dwarf Paladin/Human Paladin
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .turnin 7644 >>Turn in Blessed Arcanite Barding << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 99008 >>Turn in Blood Pact << Hunter/Mage/Druid
-    .turnin 99010 >>Turn in Blood Pact << Paladin/Rogue/Priest
-    .turnin 99015 >>Turn in Blood Pact << Warrior/Shaman/Warlock
-    .turnin 99027 >>Turn in A Kingly Tribute << Warrior/Shaman/Warlock
-    .turnin 99030 >>Turn in A Kingly Tribute << Paladin/Rogue/Priest
-    .turnin 99033 >>Turn in A Kingly Tribute << Hunter/Mage/Druid
-    .target Loren Ravenlock

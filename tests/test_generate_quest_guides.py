@@ -869,16 +869,40 @@ class Dungeons(unittest.TestCase):
         out = "\n".join("\n".join(step) for step in writer.write())
         self.assertLess(out.index("Before you leave The Deadmines"), out.index("+All quests"), out)
 
+    def test_a_mob_on_the_edge_of_the_capital_is_killed_in_its_camp_in_the_zone(self):
+        text = (gen.GUIDES_DIR / "horde/zones/06_10_Mulgore.txt").read_text(encoding="utf-8")
+        step = next(s for s in re.split(r"(?m)^(?=step\b)", text) if ".complete -861,1" in s)
+        self.assertIn(".goto Mulgore,", step)
+
     def test_a_stray_mob_far_off_does_not_move_a_dungeon_quest(self):
         """It stays in the guide of the zone where it is picked up."""
         for spots, home in ((1, WESTFALL), (12, 11)):
             NPCS[60] = npc("Ghoul", 11, *((50, 50 + k / 10) for k in range(spots)))
-            NPCS[60]["spawns"][DEADMINES] = table(table(-1, -1))
+            for n in range(61, 80):
+                NPCS[n] = npc("Ghoul", DEADMINES, (-1, -1))
+            ITEMS[50] = {"name": "Sample", "class": 12, "npcDrops": table(*range(60, 80))}
             try:
-                w = world({10: quest("Samples", 1, kill=[60], zoneOrSort=DEADMINES)})
-                self.assertEqual(home, gen.home_zone(w, 10))
+                w = world({10: quest("Samples", 1, objectives={3: table(table(50))}, zoneOrSort=DEADMINES)})
+                self.assertEqual((home, spots == 1), (gen.home_zone(w, 10), w.inside(10)))
             finally:
-                del NPCS[60]
+                del ITEMS[50]
+                for n in range(60, 80):
+                    del NPCS[n]
+
+    def test_a_dungeon_quest_with_a_stray_mob_is_only_picked_up_in_the_zone_guides(self):
+        for faction in ("horde", "alliance"):
+            text = "".join(p.read_text(encoding="utf-8") for p in (gen.GUIDES_DIR / faction / "zones").glob("*.txt"))
+            self.assertIn("*The Flesh Does Not Lie: done inside Stratholme.", text)
+            self.assertNotRegex(text, r"\.(complete|turnin) -?5212\b")
+
+    def test_a_quest_for_a_profession_skill_is_left_out(self):
+        text = "".join(p.read_text(encoding="utf-8") for p in gen.GUIDES_DIR.glob("*/zones/*.txt"))
+        self.assertNotRegex(text, r"Skill to \d")
+
+    def test_a_step_for_all_classes_has_no_tag(self):
+        for path in gen.GUIDES_DIR.glob("*/*/*.txt"):
+            for head in re.findall(r"(?m)^step << (.*)", path.read_text(encoding="utf-8")):
+                self.assertFalse(gen.CLASSES <= set(head.split("/")), path)
 
     def test_a_quest_that_drops_inside_belongs_to_the_dungeon(self):
         ITEMS[50] = {"name": "Letter", "class": 12, "npcDrops": table(5)}
@@ -1158,8 +1182,9 @@ class KillOrder(unittest.TestCase):
                     last = next(k for k, other in enumerate(steps) if f"#label {m[1]}\n" in other)
                     self.assertGreater(last, n, (path, step))
                     self.assertIn(steps[last].split("\n", 1)[0], ("step", head), (path, step))  # else RestedXP doesn't know the label
+                    back = last if "Before you leave" in steps[last] else last + 1  # where the bosses are for some of its players only
                     for goal in re.findall(r"\.complete \S+", step):  # and it comes back for who still misses some
-                        self.assertTrue(any(goal in other for other in steps[last + 1:]), (path, goal))
+                        self.assertTrue(any(goal in other for other in steps[back:]), (path, goal))
         self.assertGreater(beside, 60)
 
     def test_an_objective_inside_is_skipped_without_its_quest(self):
@@ -1252,6 +1277,35 @@ class DungeonItems(unittest.TestCase):
                 self.assertTrue(steps)
                 self.assertTrue(all("The chest appears once King Gordok is dead" in s for s in steps))
                 self.assertNotIn("#completewith", steps[0])
+
+    def test_the_shapers_terrace_shows_what_is_for_everybody_from_the_start(self):
+        """Its bosses are for the level 60 class quests only, so no boss step is for all."""
+        for faction in ("horde", "alliance"):
+            steps = re.split(r"(?m)^(?=step\b)", self.quests_guide(faction, "The_Shapers_Terrace"))
+            along = next(n for n, s in enumerate(steps) if s.startswith("step\n") and "Along the way" in s)
+            boss = next(n for n, s in enumerate(steps) if "Kill |cRXP_ENEMY_Direhorn Matriarch|r" in s)
+            self.assertLess(along, boss)
+            label = re.search(r"#completewith (\w+)", steps[along])[1]
+            last = next(n for n, s in enumerate(steps) if f"#label {label}\n" in s)
+            self.assertGreater(last, boss)
+            kills = [m[1] for s in steps if "#completewith" not in s and (m := re.search(r"Kill \|cRXP_ENEMY_(Direhorn Matriarch|Nanaya)\|", s))]
+            self.assertEqual(kills, sorted(kills))
+
+    def test_no_boat_inside_the_shapers_terrace(self):
+        for path in (gen.ROOT / "fga-guides").glob("Dungeons_*.lua"):
+            for guide in path.read_text(encoding="utf-8").split("#name ")[1:]:
+                if "The Shaper's Terrace" in guide.split("\n", 1)[0]:
+                    steps = re.split(r"(?m)^(?=step\b)", guide)
+                    for one, after in zip(steps, steps[1:]):
+                        self.assertFalse("The next steps are in" in one and "Before you leave" in after, path)
+
+    def test_what_is_killed_along_the_way_is_not_ticked_off_at_a_boss(self):
+        for faction, name, q in (("alliance", "Alcaz_Prison", 96381), ("horde", "Alcaz_Prison", 96332)):
+            text = self.quests_guide(faction, name)
+            self.assertIn("Kill 15 |cRXP_ENEMY_Strashaz Soldier|r", text)
+            for step in re.split(r"(?m)^(?=step\b)", text):
+                if f".complete -{q},1" in step:
+                    self.assertRegex(step, "Along the way|Before you leave")
 
     def test_the_gordok_keys_show_in_the_north_wing(self):
         for faction in ("horde", "alliance"):
@@ -1630,10 +1684,10 @@ class Travel(unittest.TestCase):
         return "#name Test\n\n" + "\n".join(f"step\n    .goto {zone},50,50\n    +Done" for zone in zones)
 
     def test_knows_every_zone_of_the_two_continents(self):
-        new = {"the Eastern Kingdoms": {"2548"}, "Kalimdor": {"2482", "2652"}}
+        new = {"the Eastern Kingdoms": {"2548"}, "Kalimdor": {"2652"}}
         for number, name in enumerate(("the Eastern Kingdoms", "Kalimdor")):
-            self.assertEqual({z[0] for z in gen.ZONES.values() if z[2] == number} | new[name], set(travel.CONTINENTS[name]))
-        self.assertEqual({z[1]: z[0] for z in gen.ZONES.values() if z[2] > 1}, travel.NEW_ZONES)
+            self.assertEqual({z[1] for z in gen.ZONES.values() if z[2] == number} | new[name], set(travel.CONTINENTS[name]))
+        self.assertEqual({z[1]: z[0] for z in gen.ZONES.values() if z[1].isdigit()}, travel.NEW_ZONES)
 
     def test_leaves_from_the_continent_the_player_is_on(self):
         for (_, there), (_, docks) in travel.CROSSINGS.items():

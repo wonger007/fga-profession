@@ -216,6 +216,11 @@ step
     .complete -2770,1
     .use 9240
     .mob Gahz'rilla
+step << Rogue
+    .goto Tanaris,38.70,20.10
+    >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
+    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
+    .complete -80411,1
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
@@ -227,11 +232,6 @@ step
     .mob Sandfury Shadowcaster
     .mob Sandfury Blood Drinker
     .mob Sandfury Witch Doctor
-step << Rogue
-    .goto Tanaris,38.70,20.10
-    >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
-    >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
-    .complete -80411,1
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan

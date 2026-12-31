@@ -5,7 +5,7 @@
 << Alliance
 #name 51-55 Felwood (A)
 #displayname 51-55 Felwood
-#next 53-55 Winterspring (A)
+#next 54-55 Mount Hyjal (A)
 
 step
     .goto Felwood,54.15,86.83

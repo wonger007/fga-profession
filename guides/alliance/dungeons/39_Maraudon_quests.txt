@@ -304,6 +304,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Zaetar's Spirit|r
     .accept 7066 >>Accept Seed of Life (level 45)
     .target Zaetar's Spirit
+step << Paladin
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
+    >>Open |cRXP_PICK_Grave Mound|r. Loot |cRXP_LOOT_Shimmering Grave Dust|r (Materials of Significance)
+    .complete -81790,2
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
@@ -323,11 +328,6 @@ step
     .mob Putridus Satyr
     .mob Putridus Trickster
     .target Noxxious Scion
-step << Paladin
-    .goto Desolace,29.10,62.50
-    >>|cRXP_WARN_Before you leave Maraudon: get what is still missing|r
-    >>Open |cRXP_PICK_Grave Mound|r. Loot |cRXP_LOOT_Shimmering Grave Dust|r (Materials of Significance)
-    .complete -81790,2
 step
     .goto Desolace,50.42,86.65
     >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r

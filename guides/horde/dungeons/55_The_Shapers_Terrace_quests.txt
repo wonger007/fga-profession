@@ -20,7 +20,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
     .accept 97049 >>Accept Essence of Seeping Slimes
     .target Chemist Fuely
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .accept 99019 >>Accept Heart of Flesh, Heart of Stone (level 60) << Warrior/Shaman/Warlock
@@ -42,55 +42,100 @@ step
     .accept 99020,1 >>Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
     .accept 99025,1 >>Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
     +Ready to enter The Shaper's Terrace
-step << Shaman/Warlock/Warrior
+step
     #completewith inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
-    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
-    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
-    .complete -99019,1
-    .complete -99019,3
-    .mob Nanaya
-step << Druid/Hunter/Mage
+    >>Open |cRXP_PICK_Drained Crystal Fragment|r. Loot |cRXP_LOOT_Drained Crystal Fragment|r (The Dark Crystal)
+    >>Open |cRXP_PICK_Fiery Crystal Fragment|r. Loot |cRXP_LOOT_Fiery Crystal|r (Crystalline Elements)
+    >>Open |cRXP_PICK_Charged Crystal Fragment|r. Loot |cRXP_LOOT_Charged Crystal|r (Crystalline Elements)
+    >>Open |cRXP_PICK_Noxious Crystal Fragment|r. Loot |cRXP_LOOT_Noxious Crystal|r (Crystalline Elements)
+    >>Open |cRXP_PICK_Moist Crystal Fragment|r. Loot |cRXP_LOOT_Moist Crystal|r (Crystalline Elements)
+    >>Kill |cRXP_ENEMY_Seeping Slime|r. Loot 8 |cRXP_LOOT_Seeping Slime Essence|r (Essence of Seeping Slimes)
+    .complete -95926,1
+    .complete -95928,1
+    .complete -95928,2
+    .complete -95928,3
+    .complete -95928,4
+    .complete -97049,1
+    .mob Seeping Slime
+step << Shaman/Warlock/Warrior
     #completewith inside2
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
-    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
-    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
-    .complete -99020,1
-    .complete -99020,3
-    .mob Nanaya
-step << Paladin/Priest/Rogue
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    .complete -99019,1
+step << Druid/Hunter/Mage
     #completewith inside3
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    .complete -99020,1
+step << Paladin/Priest/Rogue
+    #completewith inside4
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
-    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99025,1
-    .complete -99025,3
-    .mob Nanaya
 step << Shaman/Warlock/Warrior
-    #label inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
     .complete -99019,2
     .mob Direhorn Matriarch
 step << Druid/Hunter/Mage
-    #label inside2
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
     .complete -99020,2
     .mob Direhorn Matriarch
 step << Paladin/Priest/Rogue
-    #label inside3
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
     .complete -99025,2
     .mob Direhorn Matriarch
+step << Shaman/Warlock/Warrior
+    #label inside2
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99019,3
+    .mob Nanaya
+step << Druid/Hunter/Mage
+    #label inside3
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99020,3
+    .mob Nanaya
+step << Paladin/Priest/Rogue
+    #label inside4
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater
+    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
+    .complete -99025,3
+    .mob Nanaya
+step << Shaman/Warlock/Warrior
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    .complete -99019,1
+step << Druid/Hunter/Mage
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    .complete -99020,1
+step << Paladin/Priest/Rogue
+    .goto Un'Goro Crater,48.00,6.03
+    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
+    >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
+    .complete -99025,1
 step
+    #label inside1
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
     >>Open |cRXP_PICK_Drained Crystal Fragment|r. Loot |cRXP_LOOT_Drained Crystal Fragment|r (The Dark Crystal)
@@ -106,35 +151,18 @@ step
     .complete -95928,4
     .complete -97049,1
     .mob Seeping Slime
-step << Shaman/Warlock/Warrior
-    .goto Un'Goro Crater,48.00,6.03
-    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
-    >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
-    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
-    .complete -99019,1
-    .complete -99019,3
-    .mob Nanaya
-step << Druid/Hunter/Mage
-    .goto Un'Goro Crater,48.00,6.03
-    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
-    >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
-    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
-    .complete -99020,1
-    .complete -99020,3
-    .mob Nanaya
-step << Paladin/Priest/Rogue
-    .goto Un'Goro Crater,48.00,6.03
-    >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
-    >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
-    >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
-    .complete -99025,1
-    .complete -99025,3
-    .mob Nanaya
 step
     .goto Mulgore,34.97,22.08
     >>Talk to |cRXP_FRIENDLY_Mayena Earthseeker|r
     .turnin 95928 >>Turn in Crystalline Elements
     .target Mayena Earthseeker
+step
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 99019 >>Turn in Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
+    .turnin 99020 >>Turn in Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
+    .turnin 99025 >>Turn in Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
+    .target Loren Ravenlock
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
@@ -145,10 +173,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
     .turnin 97049 >>Turn in Essence of Seeping Slimes
     .target Chemist Fuely
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 99019 >>Turn in Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
-    .turnin 99020 >>Turn in Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
-    .turnin 99025 >>Turn in Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
-    .target Loren Ravenlock

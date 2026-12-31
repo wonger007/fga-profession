@@ -10,7 +10,7 @@ step
     .goto Stranglethorn Vale,28.52,75.86
     >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
     +Start collecting the quests
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
@@ -487,24 +487,6 @@ step
     >>Click |cRXP_PICK_Menethil's Gift|r
     .turnin 5463 >>Turn in Menethil's Gift
     .accept 5464 >>Accept Menethil's Gift (level 57)
-step
-    .goto Eastern Plaguelands,26.52,10.36
-    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
-    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
-    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot 20 |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
-    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
-    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks, 15 times (The Restless Souls)
-    >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
-    .complete -5848,1
-    .complete -5212,1
-    .complete -5243,1
-    .complete -5282,1
-    .complete -83934,1
-    .use 13289
-    .mob Ravaged Cadaver
-    .mob Mangled Cadaver
-    .mob Plague Ghoul
-    .target Restless Soul
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
@@ -525,6 +507,24 @@ step << Druid/Hunter/Mage
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
     .complete -99004,1
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
+    >>Open |cRXP_PICK_Unfinished Painting|r. Loot |cRXP_LOOT_Of Love and Family|r (Of Love and Family)
+    >>Kill |cRXP_ENEMY_Ravaged Cadaver|r, |cRXP_ENEMY_Mangled Cadaver|r or |cRXP_ENEMY_Plague Ghoul|r. Loot 20 |cRXP_LOOT_Plagued Flesh Sample|r (The Flesh Does Not Lie)
+    >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Houses of the Holy)
+    >>Go to |cRXP_PICK_Restless Soul|r and do what the quest asks, 15 times (The Restless Souls)
+    >>Open |cRXP_PICK_Cannonball Stack|r, |cRXP_PICK_Cache of the Firelord|r or |cRXP_PICK_Remnant|r. Loot |cRXP_LOOT_Tarnished Undermine Real|r (Show Me the Money!)
+    .complete -5848,1
+    .complete -5212,1
+    .complete -5243,1
+    .complete -5282,1
+    .complete -83934,1
+    .use 13289
+    .mob Ravaged Cadaver
+    .mob Mangled Cadaver
+    .mob Plague Ghoul
+    .target Restless Soul
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
@@ -633,7 +633,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay
     .turnin 83934 >>Turn in Show Me the Money!
     .target Pix Xizzix
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
+step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .turnin 98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest

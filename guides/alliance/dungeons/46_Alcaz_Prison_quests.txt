@@ -67,10 +67,11 @@ step
     #completewith inside2
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
-    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
+    >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
     >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
-    *A Bit of Wet Work has more parts after this
-    +Done here
+    .complete -96381,1
+    .complete -96381,2
+    .complete -96381,3
     .mob Strashaz Soldier
     .mob Strashaz Enchantress
 step
@@ -103,9 +104,7 @@ step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Still inside Alcaz Prison|r
     >>Kill |cRXP_ENEMY_Tidemistress Ca'zass|r. Loot |cRXP_LOOT_Ca'zass's Head|r (A Bit of Wet Work)
-    .complete -96381,1
-    .complete -96381,2
-    .complete -96381,3
+    +A Bit of Wet Work: part 3 done
     .mob Tidemistress Ca'zass
 step
     #label inside3
@@ -139,10 +138,11 @@ step
 step
     .goto Dustwallow Marsh,75.27,14.09
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
-    >>Kill |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
+    >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
     >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
-    *A Bit of Wet Work has more parts after this
-    +Done here
+    .complete -96381,1
+    .complete -96381,2
+    .complete -96381,3
     .mob Strashaz Soldier
     .mob Strashaz Enchantress
 step

@@ -166,6 +166,9 @@ HOW = {
         "Gordok Tribute": ("The chest appears once King Gordok is dead", 0),
         "Stomper Kreeg": ("Leave him alive. He talks to you once King Gordok is dead and you have become the new king", 0),
     },
+    "The Shaper's Terrace": {
+        "Nanaya": ("The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater", 0),
+    },
     "Maraudon": {"Celebras the Redeemed": (f"Kill {enemy('Celebras the Cursed')} first: he turns into Celebras the Redeemed", 0)},
 }
 

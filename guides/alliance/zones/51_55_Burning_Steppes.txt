@@ -123,10 +123,16 @@ step
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
-    .accept 4286 >>Accept The Good Stuff
     .accept 4283 >>Accept FIFTY! YEP!
+    .accept 4286 >>Accept The Good Stuff
     .target Oralius
-    *The Good Stuff: a quest of Blackrock Depths, done there or close by
+    *The Good Stuff: done inside Blackrock Depths. Pick it up now, finish it with a group
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin -4023,1 >>Turn in A Taste of Flame if you have it
+    .target Cyrus Therepentous
+    .isOnQuest 4023
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
@@ -135,12 +141,6 @@ step
     *A Taste of Flame: needed for quests in Blackrock Depths
     *Only if you have done Trinkets... (3481, starts in Searing Gorge)
     .isQuestTurnedIn 3481
-step
-    .goto Burning Steppes,95.09,31.56
-    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin -4023,1 >>Turn in A Taste of Flame if you have it
-    .target Cyrus Therepentous
-    .isOnQuest 4023
 step
     .goto Burning Steppes,95.09,31.56
     >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
@@ -170,21 +170,15 @@ step
     .target Maxwort Uberglint
     *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
 step
-    .goto Burning Steppes,36.00,22.20
-    >>Kill |cRXP_ENEMY_Ragged Traveler|r (elite, bring help). Loot 20 |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
-    .complete 4286,1
-    .mob Ragged Traveler
-step
-    .goto Burning Steppes,41.14,34.92
-    >>Kill |cRXP_ENEMY_Blackrock Warlock|r, |cRXP_ENEMY_Blackrock Slayer|r or |cRXP_ENEMY_Blackrock Battlemaster|r. Loot 50 |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
+    .goto Burning Steppes,53.55,52.78
+    >>Kill |cRXP_ENEMY_Blackrock Slayer|r, |cRXP_ENEMY_Blackrock Sorcerer|r or |cRXP_ENEMY_Blackrock Soldier|r. Loot 50 |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
     .complete 4283,1
-    .mob Blackrock Warlock
     .mob Blackrock Slayer
-    .mob Blackrock Battlemaster
+    .mob Blackrock Sorcerer
+    .mob Blackrock Soldier
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
-    .turnin 4286 >>Turn in The Good Stuff
     .turnin 4283 >>Turn in FIFTY! YEP!
     .target Oralius
 step

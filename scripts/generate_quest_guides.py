@@ -88,7 +88,8 @@ ZONES = {
     16591: ("Riverglades", "2548", 11, 4000, 0, 2667, 0),
     16606: ("Darkspear Islands", "2524", 12, 4000, 0, 2667, 0),
     16651: ("Shen'dralas", "2652", 13, 4000, 0, 2667, 0),
-    616: ("Mount Hyjal", "2482", 14, 4000, 0, 2667, 0),
+    # In Kalimdor, between Felwood and Winterspring. About where it is: enough to tell near from far.
+    616: ("Mount Hyjal", "2482", 1, -929, -5175, 6196, 3365),
 }
 CAPITALS = {"Alliance": {1519, 1537, 1657}, "Horde": {1637, 1638, 1497}}
 CITIES = {1519, 1637, 1537, 1638, 1657, 1497}
@@ -143,10 +144,10 @@ SET_CHAIN = {*range(8905, 9033), *range(84147, 84211), *range(97411, 97415), *ra
 # Rewards for ten and more library books, which have a guide of their own, and Undercity's slime tests, which need a trip
 # to Felwood and Un'Goro Crater that the data leaves out.
 ELSEWHERE = {78150, 79536, 82208, 84394, 4293, 4294}
-# Quests that open after another one for some races than the data says: Ends Meet after either Praise.
-ALSO_AFTER = {93567: 93551}
 # Quests that other quest lists put after another one: done in that order where both are in a guide.
 BETTER_AFTER = {5041: 871, 7816: 7815, 3903: 33}
+SKILL_TO_REACH = re.compile(r" Skill to \d+$")  # of a profession
+CLASSES = {"Druid", "Hunter", "Mage", "Paladin", "Priest", "Rogue", "Shaman", "Warlock", "Warrior"}
 USABLE = 64  # the flag of items with a use
 READABLE = re.compile(r"\b(Notes?|Parchment|Letter|Journal|List|Instructions)\b")
 # Given with a quest but not needed for its objectives, and objectives that need nothing.
@@ -234,7 +235,7 @@ AMOUNTS = {
     96060: {"Blind Screecher": 8},
     96296: {"Corrupted Growth": 6},
     96303: {"Nightsaber Guardian": 5},
-    96332: {"Strashaz Soldier": 15},
+    96332: {"Strashaz Soldier": 15}, 96381: {"Strashaz Soldier": 15},
     98321: {"Flintfire's Shipment": 8},
     98389: {"Webbed Forsaken": 6},
     99108: {"Novice Warrior": 3},
@@ -359,6 +360,8 @@ class World:
         wanted = [self.items.get(row.get(1), {}).get("name") or "" for row in ((x.get("objectives") or {}).get(3) or {}).values()]
         if NOT_FOR_US.search(x["name"]) or (x.get("objectives") or {}).get(4):  # 4: a reputation to reach
             return False
+        if SKILL_TO_REACH.search((x.get("triggerEnd") or {}).get(1) or ""):
+            return False
         if x["name"].startswith("A Donation of ") or any("Mark of Honor" in name for name in wanted):
             return False  # cloth donations and battleground marks
         return not (area in RAIDS or area in BATTLEGROUNDS or area == 16941) and (x.get("questLevel") or 0) > -1
@@ -420,7 +423,7 @@ class World:
         """Each inner list is a set of alternatives: one of them must be turned in."""
         x = self.quests[q]
         out = []
-        single = [abs(p) for p in ids(x.get("preQuestSingle")) + ([ALSO_AFTER[q]] if q in ALSO_AFTER else [])]
+        single = [abs(p) for p in ids(x.get("preQuestSingle"))]
         single = [p for p in single if p in self.quests]
         single = [p for p in single if self._same_people(p, q)]
         if single:
@@ -553,8 +556,14 @@ class World:
     def inside(self, q: int) -> bool:
         """Whether part of the quest is done inside a dungeon, its start and its end included."""
         return self._all_inside(q, "startedBy") or self._all_inside(q, "finishedBy") or any(
-            g["points"] and all(p[2] is None for p in g["points"]) for g in self.goals(q)
+            self.indoors(g) for g in self.goals(q)
         )
+
+    @staticmethod
+    def indoors(goal: dict) -> bool:
+        """Whether it is done inside a dungeon: a stray mob elsewhere, one for ten inside, isn't where to go for it."""
+        outside = sum(p[2] is not None for p in goal["points"])
+        return bool(goal["points"]) and outside * 10 <= len(goal["points"]) - outside
 
     def _all_inside(self, q: int, field: str) -> bool:
         rows = self.givers(q, field)
@@ -1404,8 +1413,9 @@ class Guide:
                         self.undone.setdefault(q, []).append(goal)
                     continue
                 if outdoor:
-                    # the zone and its capital apart: many vendors in one don't rule out the only one in the other
-                    own = [spot for area in sorted(self.near) for spot in clusters([p for p in outdoor if p[1] == area])]
+                    # vendors of the zone and of its capital apart: many in one don't rule out the only one in the other
+                    groups = [{area} for area in sorted(self.near)] if goal["verb"] == "buy" else [self.near]
+                    own = [spot for areas in groups for spot in clusters([p for p in outdoor if p[1] in areas])]
                     places = own or clusters(w.near(q, outdoor))
                     index["D", q].append(new(Node("D", q, goal, places, level)))
                     if self.dungeon and w.dungeon_of[q] == self.dungeon and goal["verb"] in ("kill", "loot", "open") and self._by_the_door([("", *p[:3]) for p in places]):
@@ -1992,7 +2002,8 @@ class Writer:
         head = "step"
         if tags and all(tags):
             union = sorted({t for ts in tags for t in ts})
-            head += " << " + "/".join(union)
+            if not CLASSES <= set(union):
+                head += " << " + "/".join(union)
         self.steps.append([head, *lines])
 
     def conditions(self, q: int) -> list[str]:
@@ -2085,12 +2096,20 @@ class Writer:
             own = next((k for k, other in enumerate(self.steps) if k >= start and "#completewith" not in other[1] and other[1] and goals & set(other)), None)
             shown = [other for other in self.steps[start:own] if other[0] in ("step", step[0]) and other[1] and "#completewith" not in other[1]]
             last = shown[-1] if shown else None
+            if last is None and again and any(self.overlap(step[0], other[0]) for other in self.steps[start:] if other[1] and "#completewith" not in other[1]):
+                last = again  # what else there is here is for some of these players only
             if last is None:  # these players have nothing else here
                 self.steps.remove(step)
             else:
                 step[1] = self.label(last).replace("#label", "#completewith")
-        self.steps += [again for _, again in self.beside if again]
+        self.steps += sorted((again for _, again in self.beside if again), key=lambda step: step[0] == "step")  # what everybody has last
         self.beside = []
+
+    @staticmethod
+    def overlap(one: str, other: str) -> bool:
+        """Whether the heads of two steps let some of the same players see both."""
+        tags = [set(head.partition(" << ")[2].split("/")) - {""} for head in (one, other)]
+        return not all(tags) or bool(tags[0] & tags[1])
 
     def write(self) -> list[list[str]]:
         i = visit = 0
@@ -2771,7 +2790,9 @@ class Writer:
         return lines
 
     def last_part_of(self, q: int) -> Node:
-        return [n for n in self.nodes if n.kind == "D" and n.quest == q][-1]
+        """What is done along the way ends with the step before leaving, after the bosses."""
+        parts = [n for n in self.nodes if n.kind == "D" and n.quest == q]
+        return ([n for n in parts if n in self.along] or parts)[-1]
 
     def elite(self, names: list[str]) -> str:
         return " (elite, bring help)" if any(self.w.elite.get(n) for n in names) else ""
@@ -2787,11 +2808,7 @@ def home_zone(w: World, q: int) -> int:
     area = w.area(sort) if sort > 0 else 0
     starts = [g[2] for g in w.givers(q, "startedBy") if g[2] in ZONES]
     ends = [g[2] for g in w.givers(q, "finishedBy") if g[2] in ZONES]
-    goals = []
-    for goal in w.goals(q):
-        spots = [p[1] for p in goal["points"] if p[1] in ZONES]
-        if len(spots) == len(goal["points"]) or len(spots) >= PLENTY:  # a stray one outside: it is meant to be done inside
-            goals += set(spots)
+    goals = [a for goal in w.goals(q) if not w.indoors(goal) for a in {p[1] for p in goal["points"]} if a in ZONES]
     if area in ZONES and area not in CITIES:
         if goals and area not in goals and area not in starts and area not in ends:
             return collections.Counter(goals).most_common(1)[0][0]

@@ -318,6 +318,13 @@ step
     .accept 6502 >>Accept Drakefire Amulet
     .target Haleh
 step
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
+    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
+    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
+    .target Loren Ravenlock
+step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .turnin 3528 >>Turn in The God Hakkar
@@ -339,13 +346,6 @@ step
     .turnin 5065 >>Turn in The Lost Tablets of Mosh'aru
     .accept 4788 >>Accept The Final Tablets
     .target Prospector Ironboot
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .accept 98969 >>Accept The Eyes of the Spire (level 60) << Warrior/Shaman/Warlock
-    .accept 98970 >>Accept The Eyes of the Spire (level 60) << Hunter/Mage/Druid
-    .accept 98974 >>Accept The Eyes of the Spire (level 60) << Paladin/Rogue/Priest
-    .target Loren Ravenlock
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
@@ -595,18 +595,6 @@ step
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
     +Done, going there now
-step
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
-    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
-    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
-    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot 15 |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
-    .complete -4729,1
-    .complete -4734,1
-    .complete -4862,1
-    .use 12262
-    .use 12286
-    .target Bloodaxe Worg Pup
 step << Shaman/Warlock/Warrior
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
@@ -622,6 +610,18 @@ step << Paladin/Priest/Rogue
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98974,1
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
+    >>Use |cRXP_LOOT_Empty Worg Pup Cage|r on |cRXP_ENEMY_Bloodaxe Worg Pup|r to get |cRXP_LOOT_Caged Worg Pup|r (Kibler's Exotic Pets)
+    >>Go to |cRXP_PICK_Rookery Egg|r and do what the quest asks (Egg Freezing)
+    >>Open |cRXP_PICK_Spire Spider Egg|r. Loot 15 |cRXP_LOOT_Spire Spider Egg|r (En-Ay-Es-Tee-Why)
+    .complete -4729,1
+    .complete -4734,1
+    .complete -4862,1
+    .use 12262
+    .use 12286
+    .target Bloodaxe Worg Pup
 step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r again (Mother's Milk)
@@ -671,6 +671,13 @@ step
     .turnin 5161 >>Turn in Wrath of the Blue Flight
     .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
+step
+    .goto 2482,68.50,47.75
+    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
+    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
+    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
+    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
+    .target Loren Ravenlock
 step
     .goto Dustwallow Marsh,56.37,87.83
     >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
@@ -840,10 +847,3 @@ step
     .turnin 5166 >>Turn in Breastplate of the Chromatic Flight
     .turnin 5167 >>Turn in Legplates of the Chromatic Defier
     .target Jeziba
-step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warlock/Warrior
-    .goto 2482,68.50,47.75
-    >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
-    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
-    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
-    .target Loren Ravenlock

@@ -76,21 +76,9 @@ step
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .accept 7201 >>Accept The Last Element
     .target Shadowmage Vivian Lagrave
-    *The Last Element: a quest of Blackrock Depths, done there or close by
+    *The Last Element: done inside Blackrock Depths. Pick it up now, finish it with a group
     *Only if you have done Disharmony of Flame (3906, done in Searing Gorge)
     .isQuestTurnedIn 3906
-step
-    .goto Searing Gorge,34.80,85.30
-    >>Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help). Loot 10 |cRXP_LOOT_Essence of the Elements|r (The Last Element)
-    .complete 7201,1
-    .mob Overmaster Pyron
-    .isOnQuest 7201
-step
-    .goto Badlands,2.90,47.76
-    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
-    .turnin 7201 >>Turn in The Last Element
-    .target Shadowmage Vivian Lagrave
-    .isOnQuest 7201
 step
     .goto Badlands,2.90,47.76
     >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
