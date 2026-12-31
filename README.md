@@ -12,6 +12,7 @@ Two World of Warcraft: Forever addons that work on their own or together (FGA is
 1. Install and enable **Better Price Tracker** and its Windows recorder. In the recorder, choose your own auction house (region, realm type and faction), start recording, and enable the addon it makes, **Better Price Tracker - Local Data**.
 2. Optional, for a second opinion: **TradeSkillMaster** (TSM) and **TradeSkillMaster_AppHelper**, kept up to date by the TSM desktop app.
 3. Copy the `fga-market/` folder into your WoW `Interface/AddOns/` directory.
+   Before version 1.4.0 the folder was called `fga-auctionmaster/`: delete that one, or both use `/fga`.
 4. Restart WoW and type `/fga`.
 
 **Better Price Tracker decides.** Its recorder gets new prices about every hour while it runs; the game reads them at login and after `/reload`. The price now is the average of the cheapest 15% of the units listed, and the usual price comes from its daily prices.

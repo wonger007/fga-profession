@@ -664,7 +664,7 @@ local function AddItemLines(tooltip, id)
     if not (plan or price) then return end
     shown[tooltip] = true
     local verdict, vendor = Advice.Verdict(id), Advice.VendorPrice(id)
-    Line(tooltip, "FGA market data",
+    Line(tooltip, "FGA Market",
         price and string.format("%s in AH", Thousands(listed)) or "None in AH", WHITE, YELLOW)
     if plan then Line(tooltip, "Usual price, each:", Money(plan.usual)) end
     if price then Line(tooltip, "Price now, each:", Money(price)) end

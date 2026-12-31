@@ -331,7 +331,7 @@ Test("the tooltip shows the market data and whether TSM agrees", function()
     local function Has(lines, part) assert(lines:find(part, 1, true), part .. " not in:\n" .. lines) end
     local cheap = { [100] = { DBMinBuyout = 600, DBMarket = 1000 } }
     local text = Lines(1400, 2000, cheap)
-    for _, part in ipairs({ "FGA market data 1,234 in AH", "Usual price, each: 20s 00c", "Price now, each: 14s 00c",
+    for _, part in ipairs({ "FGA Market 1,234 in AH", "Usual price, each: 20s 00c", "Price now, each: 14s 00c",
             "Sells: about 1,440 a day", "Vs. usual price: 30% lower", "Pay up to, sell at: 14s 86c, 18s 00c", "Advice: Buy",
             "TSM: agrees on the advice, disagrees on the price (6s 00c)" }) do
         Has(text, part)
