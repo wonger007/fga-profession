@@ -353,6 +353,65 @@ Test("the tooltip calls nothing risky because its sales aren't known yet", funct
     assert(unknown:find("Sells: not known yet", 1, true) and unknown:find("Sell at: 9s 00c", 1, true), unknown)
 end)
 
+Test("TSM's list price follows the item's operation, else its market value", function()
+    local function Price(values) return Login({ tsm = { [100] = values } }).Second.ListPrice(100) end
+    local function Operation(lowest) return { DBMinBuyout = lowest, DBMarket = 1000, AuctioningOpMin = 250, AuctioningOpNormal = 2000, AuctioningOpMax = 5000 } end
+    for lowest, price in pairs({ [900] = 900, [250] = 250, [6000] = 5000 }) do assert(Price(Operation(lowest)) == price, lowest) end
+    assert(Price(Operation(nil)) == 2000) -- none listed: its normal price
+    local price, how = Price(Operation(249))
+    assert(price == nil and how == "minimum")
+    price, how = Price({ DBMinBuyout = 900, DBMarket = 1000 })
+    assert(price == 1000 and how == "market")
+    assert(Price({}) == nil and Login().Second.ListPrice(100) == nil)
+end)
+
+Test("confidence in a price comes from Better Price Tracker", function()
+    local addon = Login({ items = { { id = 100, price = 1000, usual = 1000 } } })
+    local function Level(price) return (addon.Advice.Confidence(100, price)) end
+    assert(Level(1000) == "high" and Level(900) == "high")
+    assert(Level(1100) == "low" and Level(2000) == "low") -- never seen that high
+    local level, reached, known, why = addon.Advice.Confidence(100, 500)
+    assert(level == "low" and why == "cheap" and reached == 30 and known == 30) -- it's worth more
+    -- down for the moment: its usual price is well possible, twice that isn't
+    addon = Login({ items = { { id = 100, price = 850, usual = 1000 } } })
+    assert(Level(1000) == "medium" or Level(1000) == "high")
+    assert(Level(2000) == "low")
+    -- slow sellers are one level lower, and unknown items have none
+    addon = Login({ items = { { id = 100, price = 1000, usual = 1000, sold = 0 } } })
+    level, reached, known, why = addon.Advice.Confidence(100, 1000)
+    assert(level == "medium" and why == "slow", level)
+    assert(Login({ items = { { id = 100, price = 1000, usual = 1000, days = 3 } } }).Advice.Confidence(100, 1000) == nil)
+    assert(addon.Advice.Confidence(7, 1000) == nil)
+end)
+
+Test("TSM's price shows with its confidence for what is in your bags only", function()
+    local function Lines(values, inBags)
+        return (ItemTooltip({ items = { { id = 100, price = 1000, usual = 1000 } }, tsm = { [100] = values }, bags = inBags and { { itemID = 100 } } or nil }))
+    end
+    local market = { DBMinBuyout = 990, DBMarket = 1000 }
+    local text = Lines(market, true)
+    assert(text:find("TSM market value: 10s 00c", 1, true) and text:find("Confidence: high: that price or more on 30 of 30 days", 1, true), text)
+    assert(text:match("[^\n]*$"):find("^TSM: agrees")) -- whether it agrees stays the last line
+    assert(not Lines(market, false):find("Confidence", 1, true))
+    text = Lines({ DBMinBuyout = 990, DBMarket = 500 }, true)
+    assert(text:find("Confidence: low: Better Price Tracker says it's worth more", 1, true), text)
+    local operation = { DBMinBuyout = 990, DBMarket = 1000, AuctioningOpMin = 250, AuctioningOpNormal = 2000, AuctioningOpMax = 5000 }
+    assert(Lines(operation, true):find("TSM would list at: 9s 90c", 1, true))
+    operation.DBMinBuyout = 100
+    assert(Lines(operation, true):find("under your TSM minimum", 1, true))
+    assert(not Lines({}, true):find("Confidence", 1, true))
+end)
+
+Test("When to sell has TSM's price and its confidence, What to buy doesn't", function()
+    local addon = Login({ items = { { id = 100, price = 600, usual = 1000 } }, bags = { { itemID = 100 }, { itemID = 101 } },
+        tsm = { [100] = { DBMinBuyout = 600, DBMarket = 3000 } } })
+    Open(addon, "sell")
+    HoverEveryRow()
+    assert(Shows("TSM price") and Shows("low|r"))
+    Open(addon, "buy")
+    assert(not Shows("TSM price") and not Shows("low|r"))
+end)
+
 Test("TSM never changes the advice", function()
     for _, tsm in ipairs({ { DBMinBuyout = 1, DBMarket = 1 }, { DBMinBuyout = 1e9, DBMarket = 1e9 }, {} }) do
         local with, without = Login({ tsm = { [100] = tsm } }), Login()

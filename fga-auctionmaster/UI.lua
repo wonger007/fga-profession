@@ -7,7 +7,7 @@ local SHARES = { 10, 25, 50, 100 } -- percent of your gold to spend on one item
 local PREFIX = "|cffffd100FGA AuctionMaster:|r "
 
 local db
-local frame, rowFrames, status, footer, empty, headers, tabs, budgetButton, panel, limitBox, limitParts
+local frame, rowFrames, status, footer, empty, headers, tsmHeader, tabs, budgetButton, panel, limitBox, limitParts
 local tab, rows, message, tooDear, unknown, offset = "buy", {}, nil, 0, 0, 0
 
 -- Texts ---------------------------------------------------------------------------------------
@@ -148,6 +148,17 @@ end
 local BUY_COLUMNS = { { "Price now", 96 }, { "Pay up to", 96 }, { "Buy", 56 }, { "Sell at", 96 }, { "Profit", 96 } }
 local SELL_COLUMNS = { { "Price now", 96 }, { "List at", 96 }, { "Have", 56 }, { "Worth", 96 }, { "Do this", 96 } }
 
+local TSM_WIDTH = 116 -- its column on When to sell; on What to buy the names get that room
+
+local CONFIDENCE = { high = "|cff44ff44high|r", medium = "|cffffff66medium|r", low = "|cffff5555low|r" }
+
+-- What TSM would list an item at, with how far Better Price Tracker backs that, for the column.
+local function TSMPrice(id)
+    local price, how = AMT.Second.ListPrice(id)
+    if not price then return how == "minimum" and "|cff888888won't list|r" or "|cff888888-|r" end
+    return Money(price) .. " " .. (CONFIDENCE[Advice.Confidence(id, price)] or "|cff888888?|r")
+end
+
 local function RenderFlip()
     if not frame then return end
     local text, label, usable, stoppable = Flip.State()
@@ -173,6 +184,7 @@ local function Render()
     if not frame then return end
     offset = math.max(0, math.min(offset, #rows - VISIBLE))
     for i, column in ipairs(tab == "buy" and BUY_COLUMNS or SELL_COLUMNS) do headers[i]:SetText(column[1]) end
+    if tab == "sell" then tsmHeader:Show() else tsmHeader:Hide() end
     local bought = Bought()
     for i, f in ipairs(rowFrames) do
         local row = rows[i + offset]
@@ -183,6 +195,8 @@ local function Render()
             f.icon:SetTexture(Icon(row.id))
             f.name:SetText(link and link:gsub("[%[%]]", "") or name or ("item " .. row.id .. " (loading)"))
             local cells
+            f.name:SetWidth(tab == "buy" and 200 + TSM_WIDTH or 200)
+            f.tsm:SetText(tab == "sell" and TSMPrice(row.id) or "")
             if tab == "buy" then
                 cells = { Money(row.price), Money(row.buyMax), tostring(row.count),
                     Money(row.sellAt) .. (row.vendor and " |cffffff66vendor|r" or ""), "|cff44ff44+|r" .. Money(row.profit) }
@@ -319,6 +333,24 @@ local function Line(tooltip, left, right, color, leftColor)
     tooltip:AddDoubleLine(left, right, l[1], l[2], l[3], r[1], r[2], r[3])
 end
 
+-- For an item you have: what TSM would list it at, and how far Better Price Tracker backs that.
+local function AddConfidence(tooltip, id)
+    local price, how = AMT.Second.ListPrice(id)
+    if not price then
+        if how == "minimum" then Line(tooltip, "TSM would list at:", "nothing, it's under your TSM minimum", GREY) end
+        return
+    end
+    Line(tooltip, how == "market" and "TSM market value:" or "TSM would list at:", Money(price))
+    local level, reached, known, why = Advice.Confidence(id, price)
+    if not level then
+        Line(tooltip, "Confidence:", "not known, too few days of prices", GREY)
+        return
+    end
+    local reason = why == "cheap" and "Better Price Tracker says it's worth more"
+        or string.format("that price or more on %d of %d days%s", reached, known, why == "slow" and ", but it sells slowly" or "")
+    Line(tooltip, "Confidence:", CONFIDENCE[level]:gsub("|r", "") .. ": " .. reason .. "|r")
+end
+
 -- Whether TSM agrees with the advice and with the price, on one line.
 local function AddOpinion(tooltip, id)
     local other = Advice.Opinion(id)
@@ -374,6 +406,7 @@ local function Tooltip(self)
         GameTooltip:AddLine(string.format("Its price was at %s or more on %d of the %d days known. About %.0f sell per day.",
             Money(plan.sellAt), plan.reached, plan.known, plan.sold), 1, 1, 1, true)
     end
+    if tab == "sell" then AddConfidence(GameTooltip, row.id) end
     AddOpinion(GameTooltip, row.id)
     GameTooltip:AddLine("Shift-click links the item.", 0.6, 0.6, 0.6)
     GameTooltip:Show()
@@ -389,7 +422,7 @@ end
 
 local function CreateRow(i)
     local f = CreateFrame("Button", nil, frame)
-    f:SetSize(826, ROW_HEIGHT)
+    f:SetSize(826 + TSM_WIDTH, ROW_HEIGHT)
     f:SetPoint("TOPLEFT", frame, "TOPLEFT", 12, -84 - (i - 1) * ROW_HEIGHT)
     f:SetHighlightTexture("Interface\\QuestFrame\\UI-QuestTitleHighlight", "ADD")
     f.icon = f:CreateTexture(nil, "ARTWORK")
@@ -397,8 +430,9 @@ local function CreateRow(i)
     f.icon:SetPoint("LEFT", f, "LEFT", 4, 0)
     f.name = Cell(f, 200, 28)
     f.name:SetJustifyH("LEFT")
+    f.tsm = Cell(f, TSM_WIDTH - 6, 228)
     f.cells = {}
-    local x = 228
+    local x = 228 + TSM_WIDTH
     for c, column in ipairs(BUY_COLUMNS) do
         f.cells[c] = Cell(f, column[2] - 6, x)
         x = x + column[2]
@@ -442,7 +476,7 @@ end
 
 local function CreateWindow()
     frame = CreateFrame("Frame", "FGAAuctionMasterFrame", UIParent, "BasicFrameTemplateWithInset")
-    frame:SetSize(850, 496)
+    frame:SetSize(850 + TSM_WIDTH, 496)
     if db.point then
         frame:SetPoint(db.point, UIParent, db.relPoint, db.x, db.y)
     else
@@ -550,7 +584,12 @@ local function CreateWindow()
     local itemHeader = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
     itemHeader:SetPoint("TOPLEFT", frame, "TOPLEFT", 40, -66)
     itemHeader:SetText("Item")
-    local x = 240
+    tsmHeader = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+    tsmHeader:SetPoint("TOPLEFT", frame, "TOPLEFT", 240, -66)
+    tsmHeader:SetWidth(TSM_WIDTH - 6)
+    tsmHeader:SetJustifyH("RIGHT")
+    tsmHeader:SetText("TSM price")
+    local x = 240 + TSM_WIDTH
     for c, column in ipairs(BUY_COLUMNS) do
         local header = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
         header:SetPoint("TOPLEFT", frame, "TOPLEFT", x, -66)
@@ -651,6 +690,7 @@ local function AddItemLines(tooltip, id)
     if verdict then
         Line(tooltip, "Advice:", (VERDICTS[verdict]:gsub("^%l", string.upper)), verdict == "wait" and YELLOW or GREEN)
     end
+    if BagItems()[id] then AddConfidence(tooltip, id) end
     AddOpinion(tooltip, id)
     tooltip:Show()
 end

@@ -128,6 +128,42 @@ function Advice.Opinion(id)
     return opinion
 end
 
+Advice.CONFIDENCE_DAYS = 30
+-- How often a price was reached within a week, in percent, by the share of the last 30 days it was at that or more
+-- (rows, in fifths) and by how far it is over the price now (columns: not at all, up to 15%, up to 30%, more). From
+-- the recorder's daily prices of 5,980 items at one auction house, 2026-12-30.
+local REACHED = {
+    { 73, 58, 45, 29 },
+    { 88, 77, 68, 57 },
+    { 93, 84, 77, 67 },
+    { 94, 87, 81, 72 },
+    { 97, 87, 83, 77 },
+}
+
+-- How far Better Price Tracker backs a price to sell at: "high", "medium" or "low"; on how many of how many days it was
+-- at that or more; and what lowered it: "cheap" (you would give it away) or "slow" (it sells slowly). Nil when it
+-- doesn't know the item well enough.
+function Advice.Confidence(id, price)
+    local plan = Advice.Plan(id)
+    if not plan then return nil end
+    local now = Data.Current(id) or plan.usual
+    local days, last = Data.Days(id)
+    local reached, known = 0, 0
+    for day = 1, math.min(last, Advice.CONFIDENCE_DAYS) do
+        if days[day] then
+            known = known + 1
+            if days[day] >= price then reached = reached + 1 end
+        end
+    end
+    if known < Advice.MIN_DAYS then return nil end
+    if price < math.min(now, plan.usual) * (1 - Advice.SAME_PRICE) then return "low", reached, known, "cheap" end
+    local over = price / now
+    local chance = REACHED[math.min(5, math.floor(reached / known * 5) + 1)][over <= 1 and 1 or over <= 1.15 and 2 or over <= 1.3 and 3 or 4]
+    local slow = Data.SoldPerDay(id) ~= nil and not plan.sells
+    if slow then chance = chance - 20 end -- one level lower
+    return chance >= 84 and "high" or chance >= 64 and "medium" or "low", reached, known, slow and "slow" or nil
+end
+
 -- A row of What to buy, or nil. budget is the most to spend on one item, in copper. The second
 -- value is true when only the budget rules it out.
 function Advice.Buy(id, budget)

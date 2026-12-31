@@ -16,3 +16,16 @@ end
 function Second.Prices(id)
     return Value("DBMinBuyout", id), Value("DBMarket", id)
 end
+
+-- What TSM would list an item at, and how it gets there: "operation" by the Auctioning operation of the item's TSM
+-- group, "market" the market value for an item without one. Nil and "minimum" when the cheapest listing is under the
+-- operation's minimum, where TSM doesn't list by default; nil alone when it knows no price. The undercut, and other
+-- choices for under the minimum or over the maximum, can't be asked for, so it is about that price.
+function Second.ListPrice(id)
+    local lowest, market = Second.Prices(id)
+    local min, normal, max = Value("AuctioningOpMin", id), Value("AuctioningOpNormal", id), Value("AuctioningOpMax", id)
+    if not (min and normal and max) then return market, market and "market" or nil end
+    if not lowest then return math.max(normal, min), "operation" end
+    if lowest < min then return nil, "minimum" end
+    return math.max(math.min(lowest, max), min), "operation"
+end

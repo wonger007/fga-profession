@@ -18,7 +18,7 @@ Two World of Warcraft: Forever addons that work on their own or together (FGA is
 
 How many sell in a day comes from the recorder too. Nothing is called a good seller before the recorder has 6 hours of sales, so leave it running for the first 6 hours. An item with more listed than sells in 3 days isn't one either.
 
-**TSM is a second, less accurate opinion.** It only shows in tooltips and never changes the advice.
+**TSM is a second, less accurate opinion.** It only shows beside the advice and never changes it.
 
 ### Use it
 
@@ -31,6 +31,7 @@ The window opens by itself at the auction house (untick **Open at the auction ho
 - **Flip limit:** the most Flip may spend in all. Type `5` for 5 gold or `2g 50s` and press Enter; empty is no limit. The bottom line shows what it spent so far, **Reset** starts from zero. Deposits aren't counted, and sales don't raise it.
 - **Spend up to 25% per item:** how much of your gold to put into one item. Click it to change it.
 - **Item tooltips** show the usual price, the price now, how many sell, the most to pay, what to sell at and the advice (buy, sell now, sell, wait or vendor). The last line says whether TSM agrees with the advice and with the price; prices within 15% of each other count as agreeing. The most to pay is for reselling at a profit. For materials you will use yourself, go by **Vs. usual price** instead.
+- **Confidence in TSM's price:** for items in your bags, the tooltip and **When to sell** also show what TSM would list them at, and how far Better Price Tracker backs that: high, medium or low. It counts on how many of the last 30 days the item was at that price or more, and how far the price is above the one now. A price well under what the item is worth is low too, and an item that sells slowly is one level lower. TSM's price comes from the Auctioning operation of the item's TSM group; without one, it is TSM's market value.
 
 Flip never buys or lists by itself: the game and its rules want a click for each. The profit is an estimate from past prices, and the deposit of what doesn't sell is lost.
 
