@@ -810,8 +810,10 @@ Test("List offers all of a stack while its sales aren't known, and what sells in
     end
     assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesHours = 5 }) == 20)
     -- an item the recorder doesn't follow, while it has the sales of others
-    assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesMarket = {} }) == 20)
-    local hour, sales = math.floor(now / 3600), {}
+    local hour, others, sales = math.floor(now / 3600), {}, {}
+    for h = hour - 23, hour do others[h] = { [100 % 64 + 1] = ",164:10," } end
+    assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesMarket = others }) == 20)
+    assert(Login({ recorded = { salesMarket = others } }).Data.SalesHours() == 6)
     for h = hour - 23, hour do sales[h] = { [100 % 64 + 1] = h > hour - 7 and ",100:1," or ",100:0," } end
     assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesMarket = sales }) == 7)
     assert(Listed({ { id = 100, price = 950, usual = 1000, sold = 0 } }) == 1)
@@ -822,8 +824,11 @@ Test("every text and offer copes with unknown sales", function()
         for _, tab in ipairs({ "buy", "sell" }) do
             AtTheHouse({ bags = BAG, live = { { price, 5 } }, items = { { id = 100, price = price, usual = 1000 } }, recorded = { salesHours = 5 },
                 vendor = { [100] = 300 }, tsm = { [100] = { DBMinBuyout = price, DBMarket = 1000 } } }, tab)
+            GameTooltip = CreateFrame()
             HoverEveryRow()
-            assert(not Shows("About 0") and not Shows("slowly"))
+            local text = table.concat(GameTooltip.lines, "\n")
+            assert(not text:find("About 0", 1, true) and not text:find("slowly", 1, true), text)
+            if tab == "sell" then assert(text:find("How many sell isn't known yet", 1, true), text) end
         end
     end
 end)
