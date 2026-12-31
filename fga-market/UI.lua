@@ -1,5 +1,5 @@
-local ADDON_NAME, AMT = ...
-local Data, Advice, Flip = AMT.Data, AMT.Advice, AMT.Flip
+local ADDON_NAME, FGA = ...
+local Data, Advice, Flip = FGA.Data, FGA.Advice, FGA.Flip
 
 local VISIBLE = 14
 local ROW_HEIGHT = 24
@@ -23,7 +23,7 @@ local function Money(copper)
 end
 
 -- Every copper of it, for what is about to be paid or asked; Money leaves the small coins of big sums out.
-function AMT.ExactMoney(copper)
+function FGA.ExactMoney(copper)
     copper = math.floor(copper or 0)
     local g, s, c = math.floor(copper / 10000), math.floor(copper / 100) % 100, copper % 100
     local parts = {}
@@ -108,21 +108,21 @@ function Flip.OnBought(id, count, total)
     db.flipSpent[Data.house or "?"] = Spent() + total
     local note = Bought()[id]
     if note then total, count = total + note.price * note.count, count + note.count end
-    Bought()[id] = { price = math.ceil(total / count), count = count, at = AMT.Now() }
+    Bought()[id] = { price = math.ceil(total / count), count = count, at = FGA.Now() }
 end
 
 function Flip.OnListed(id, count, price)
     local note = Bought()[id]
     local before = note and note.listed
     if before and before.price == price then count = count + before.count end
-    if note then note.listed = { count = count, price = price, at = AMT.Now() } end
+    if note then note.listed = { count = count, price = price, at = FGA.Now() } end
 end
 
 -- How many more of a row to buy, after those you noted lately, and what is left to spend on it.
 local function StillToBuy(row)
     local note, budget = Bought()[row.id], (GetMoney() or 0) * db.share / 100
     local want = row.vendor and math.floor(budget / row.price) or row.count -- a vendor takes any number
-    if note and not row.vendor and AMT.Now() - note.at < Advice.HOLD_DAYS * 86400 then
+    if note and not row.vendor and FGA.Now() - note.at < Advice.HOLD_DAYS * 86400 then
         want, budget = want - note.count, budget - note.price * note.count
     end
     return want, budget
@@ -154,7 +154,7 @@ local CONFIDENCE = { high = "|cff44ff44high|r", medium = "|cffffff66medium|r", l
 
 -- What TSM would list an item at, with how far Better Price Tracker backs that, for the column.
 local function TSMPrice(id)
-    local price, how = AMT.Second.ListPrice(id)
+    local price, how = FGA.Second.ListPrice(id)
     if not price then return how == "minimum" and "|cff888888won't list|r" or "|cff888888-|r" end
     return Money(price) .. " " .. (CONFIDENCE[Advice.Confidence(id, price)] or "|cff888888?|r")
 end
@@ -232,7 +232,7 @@ local function Render()
     end
     if tab == "buy" and tooDear > 0 then parts[#parts + 1] = string.format("%d cost more than your limit per item", tooDear) end
     if tab == "buy" and (db.flipLimit or Spent() > 0) then
-        parts[#parts + 1] = "Flip spent " .. AMT.ExactMoney(Spent()) .. (db.flipLimit and " of " .. AMT.ExactMoney(db.flipLimit) or "")
+        parts[#parts + 1] = "Flip spent " .. FGA.ExactMoney(Spent()) .. (db.flipLimit and " of " .. FGA.ExactMoney(db.flipLimit) or "")
     end
     if tab == "sell" and unknown > 0 then parts[#parts + 1] = string.format("%d items without price data left out", unknown) end
     footer:SetText(table.concat(parts, ".  "))
@@ -267,7 +267,7 @@ local function RefreshSell()
     Render()
 end
 
-function AMT.Refresh()
+function FGA.Refresh()
     if not (frame and frame:IsShown()) then return end
     local ready, why = Data.Ready()
     if not ready then
@@ -305,7 +305,7 @@ local function RefreshSoon()
     waiting = true
     C_Timer.After(0.5, function()
         waiting = false
-        AMT.Refresh()
+        FGA.Refresh()
     end)
 end
 
@@ -335,7 +335,7 @@ end
 
 -- For an item you have: what TSM would list it at, and how far Better Price Tracker backs that.
 local function AddConfidence(tooltip, id)
-    local price, how = AMT.Second.ListPrice(id)
+    local price, how = FGA.Second.ListPrice(id)
     if not price then
         if how == "minimum" then Line(tooltip, "TSM would list at:", "nothing, it's under your TSM minimum", GREY) end
         return
@@ -376,9 +376,9 @@ local function Tooltip(self)
     local row = self.row
     if not row then return end
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    AMT.quiet = true -- the lines below say more than the ones for every item tooltip
+    FGA.quiet = true -- the lines below say more than the ones for every item tooltip
     if self.link then GameTooltip:SetHyperlink(self.link) else GameTooltip:SetText("item " .. row.id) end
-    AMT.quiet = false
+    FGA.quiet = false
     GameTooltip:AddLine(" ")
     local plan = row.plan
     if tab == "buy" then
@@ -395,11 +395,11 @@ local function Tooltip(self)
     else
         GameTooltip:AddLine(row.why, 1, 0.82, 0, true)
         if row.bought then
-            GameTooltip:AddLine(string.format("Bought %s for about %s each; you break even at %s.", Ago(AMT.Now() - row.bought.at),
+            GameTooltip:AddLine(string.format("Bought %s for about %s each; you break even at %s.", Ago(FGA.Now() - row.bought.at),
                 Money(row.bought.price), Money(math.ceil(row.bought.price / (row.action == "vendor" and 1 or 1 - Advice.CUT)))), 1, 1, 1, true)
         end
         local listed = row.bought and row.bought.listed
-        if listed then GameTooltip:AddLine(string.format("You listed %d at %s each, %s.", listed.count, Money(listed.price), Ago(AMT.Now() - listed.at)), 1, 1, 1, true) end
+        if listed then GameTooltip:AddLine(string.format("You listed %d at %s each, %s.", listed.count, Money(listed.price), Ago(FGA.Now() - listed.at)), 1, 1, 1, true) end
         if row.away then GameTooltip:AddLine("Not in your bags: check your mail, bank and auctions.", 1, 1, 1, true) end
         if row.slow then GameTooltip:AddLine("It sells slowly, so list only a few at a time.", 1, 0.6, 0.2, true) end
     end
@@ -445,11 +445,11 @@ local function CreateRow(i)
         local row = f.row
         if not row then return end
         if tab == "buy" then
-            Bought()[row.id] = { price = row.price, count = row.count, at = AMT.Now() }
+            Bought()[row.id] = { price = row.price, count = row.count, at = FGA.Now() }
             Render()
         else
             Bought()[row.id] = nil
-            AMT.Refresh()
+            FGA.Refresh()
         end
     end)
     f.flip = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
@@ -500,7 +500,7 @@ local function CreateWindow()
         Render()
     end)
     frame:Hide()
-    frame:SetScript("OnShow", AMT.Refresh)
+    frame:SetScript("OnShow", FGA.Refresh)
     table.insert(UISpecialFrames, "FGAMarketFrame") -- Escape closes it
     if frame.TitleText then frame.TitleText:SetText("FGA Market") end
 
@@ -512,7 +512,7 @@ local function CreateWindow()
         button:SetText(info[2])
         button:SetScript("OnClick", function()
             tab, rows, offset = info[1], {}, 0
-            AMT.Refresh()
+            FGA.Refresh()
         end)
         tabs[info[1]] = button
     end
@@ -524,7 +524,7 @@ local function CreateWindow()
         local at = 1
         for i, share in ipairs(SHARES) do if share == db.share then at = i end end
         db.share = SHARES[at % #SHARES + 1]
-        AMT.Refresh()
+        FGA.Refresh()
     end)
     budgetButton:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
@@ -644,23 +644,23 @@ local function CreateWindow()
     label:SetText("Open at the auction house")
 end
 
-function AMT.Open(which)
+function FGA.Open(which)
     if not db then return end
     if not frame then CreateWindow() end
     if which and which ~= tab then tab, rows, offset = which, {}, 0 end
-    if frame:IsShown() then AMT.Refresh() else frame:Show() end
+    if frame:IsShown() then FGA.Refresh() else frame:Show() end
 end
 
 -- Global for the game's addon menu (AddonCompartmentFunc in the .toc).
 function FGAMarket_Toggle()
-    if frame and frame:IsShown() then frame:Hide() else AMT.Open() end
+    if frame and frame:IsShown() then frame:Hide() else FGA.Open() end
 end
 
 -- Item tooltips -------------------------------------------------------------------------------
 
 local shown = {}
 local function AddItemLines(tooltip, id)
-    if shown[tooltip] or AMT.quiet or not id or not Data.Ready() then return end
+    if shown[tooltip] or FGA.quiet or not id or not Data.Ready() then return end
     local plan, price, listed = Advice.Plan(id), Data.Current(id)
     if not (plan or price) then return end
     shown[tooltip] = true
@@ -732,11 +732,11 @@ events:SetScript("OnEvent", function(_, event, name, success)
         HookTooltips()
     elseif event == "PLAYER_ENTERING_WORLD" then
         -- After the loading screen, so the first look and the tooltips don't have to wait.
-        C_Timer.After(5, AMT.Refresh)
+        C_Timer.After(5, FGA.Refresh)
     elseif event == "AUCTION_HOUSE_SHOW" then
         if db and db.auto and not (frame and frame:IsShown()) then
             openedHere = true
-            AMT.Open()
+            FGA.Open()
         end
     elseif event == "AUCTION_HOUSE_CLOSED" then
         if openedHere and frame then frame:Hide() end
@@ -755,7 +755,7 @@ SlashCmdList["FGAMARKET"] = function(text)
     if command == "" then
         FGAMarket_Toggle()
     elseif command == "buy" or command == "sell" then
-        AMT.Open(command)
+        FGA.Open(command)
     else
         print(PREFIX .. "/fga opens the window; /fga buy: what to buy; /fga sell: when to sell what you have.")
     end

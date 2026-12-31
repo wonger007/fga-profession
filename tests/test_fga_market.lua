@@ -185,6 +185,12 @@ Test("a price without a vendor value is a sale", function()
     assert(row and row.action == "sell" and row.price == 900)
 end)
 
+Test("an unknown price or usual price is called that, not rare or long unseen", function()
+    local addon = Login({ items = { { id = 100, price = 1000, usual = 1000 }, { id = 200, price = 1000, usual = 1000, days = 5 } } })
+    assert(addon.Advice.Sell(100, 1, nil, false).why:find("None listed at the last look", 1, true))
+    assert(addon.Advice.Sell(200, 1).why:find("Too few days of prices", 1, true))
+end)
+
 Test("reselling is advised over a vendor that pays less", function()
     local row = Login({ vendor = { [100] = 650 } }).Advice.Buy(100, 1e7)
     assert(row and not row.vendor and row.sellAt == 900)

@@ -1,4 +1,4 @@
-local _, AMT = ...
+local _, FGA = ...
 
 -- Prices from Better Price Tracker's recorder, which writes them into the addon
 -- Darnast_BPTData, whose global is only read here, never changed:
@@ -9,8 +9,8 @@ local _, AMT = ...
 --   salesItem    item -> { "hour:sold:surely sold:listed,", ... }, more exact, for a few items; the first text holds
 --                the last 30 days, the others what is older
 -- An item is in text number item % 64 + 1. Hours and days count from 1970, in UTC.
-AMT.Data = {}
-local Data = AMT.Data
+FGA.Data = {}
+local Data = FGA.Data
 
 local SCHEMA = 1
 local HOUR, DAY = 3600, 86400
@@ -34,9 +34,9 @@ local HOUSES = {
 }
 
 local function Now()
-    return AMT.clock and AMT.clock() or time()
+    return FGA.clock and FGA.clock() or time()
 end
-AMT.Now = Now
+FGA.Now = Now
 
 function Data.HouseId()
     local ruleSet = C_GameRules and C_GameRules.GetCurrentGameModeRecordID and C_GameRules.GetCurrentGameModeRecordID()

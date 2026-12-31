@@ -1,9 +1,9 @@
-local _, AMT = ...
+local _, FGA = ...
 
 -- TradeSkillMaster (TSM), the second and less accurate opinion: only shown beside Better Price Tracker's prices,
 -- never acted on. Its desktop app and the addons TradeSkillMaster and TradeSkillMaster_AppHelper fill it.
-AMT.Second = {}
-local Second = AMT.Second
+FGA.Second = {}
+local Second = FGA.Second
 
 local function Value(source, id)
     local api = type(TSM_API) == "table" and TSM_API.GetCustomPriceValue

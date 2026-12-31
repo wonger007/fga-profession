@@ -1,10 +1,10 @@
-local _, AMT = ...
+local _, FGA = ...
 
 -- What to buy, the most to pay, and when to sell. The numbers were chosen by replaying the rules
--- on the 18 days of prices AuctionMaster's data held on 2026-12-23.
-AMT.Advice = {}
-local Advice = AMT.Advice
-local Data = AMT.Data
+-- on 18 days of prices, up to 2026-12-23, from the addon's earlier price source (AuctionMaster).
+FGA.Advice = {}
+local Advice = FGA.Advice
+local Data = FGA.Data
 
 Advice.CUT = 0.05          -- the auction house's share of a sale
 Advice.SELL_SHARE = 0.9    -- sell a little under the usual price: it is reached sooner and more often
@@ -111,7 +111,7 @@ Advice.SAME_PRICE = 0.15 -- prices this close count as agreeing: the two sources
 -- that part is the same for both. With row, a row of When to sell, it is about selling and goes by what the row says to
 -- do. Nil without TSM or its price.
 function Advice.Opinion(id, row)
-    local other, usual = AMT.Second.Prices(id)
+    local other, usual = FGA.Second.Prices(id)
     if not other then return nil end
     local price, plan, vendor = Data.Current(id), Advice.Plan(id), Advice.VendorPrice(id)
     local theirs
@@ -213,19 +213,19 @@ function Advice.Sell(id, count, bought, live)
         if vendor and vendor >= price * (1 - Advice.CUT) then
             row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
         else
-            row.action, row.price, row.why = "sell", price, "Rarely sold, so its usual price is unknown. This matches the price now."
+            row.action, row.price, row.why = "sell", price, "Too few days of prices to know its usual price. This matches the price now."
         end
     elseif vendor and vendor >= math.max(price or 0, plan.sellAt) * (1 - Advice.CUT) then
         row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
     elseif not price then
-        row.action, row.price, row.why = "sell", math.floor(plan.usual), "None seen listed in the last two days: ask the usual price."
+        row.action, row.price, row.why = "sell", math.floor(plan.usual), "None listed at the last look: ask the usual price."
     elseif price >= plan.usual * Advice.HIGH then
         row.action, row.price = "now", price
         row.why = string.format("%.0f%% over its usual price. Prices this high mostly fell within a week.", (price / plan.usual - 1) * 100)
     elseif price >= plan.sellAt then
         row.action, row.price, row.why = "sell", price, "At about its usual price: a fair time to sell."
     else
-        local held = bought and math.floor((AMT.Now() - bought.at) / 86400) or 0
+        local held = bought and math.floor((FGA.Now() - bought.at) / 86400) or 0
         row.held = held >= Advice.HOLD_DAYS or nil
         if held >= Advice.HOLD_DAYS and vendor and vendor >= price * (1 - Advice.CUT) then
             row.action, row.price = "vendor", vendor

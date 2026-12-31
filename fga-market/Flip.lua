@@ -1,11 +1,11 @@
-local _, AMT = ...
+local _, FGA = ...
 
 -- Flip: buys an item at a good price and lists it at the advised one, at the auction house. Each click of
 -- the player does one thing: look at the live listings, buy exactly what is shown, or list exactly what is
 -- shown. Nothing is bought or listed without a click; the game wants it that way, and so do its rules.
-AMT.Flip = {}
-local Flip = AMT.Flip
-local Data, Advice = AMT.Data, AMT.Advice
+FGA.Flip = {}
+local Flip = FGA.Flip
+local Data, Advice = FGA.Data, FGA.Advice
 
 local RETRY = 0.3          -- seconds between tries while the auction house is busy
 local TRIES = 40           -- of them, then give up
@@ -27,7 +27,7 @@ function Flip.OnBought() end          -- (id, count, total): a purchase went thr
 function Flip.OnListed() end          -- (id, count, price each): a listing went through
 function Flip.Left() end              -- set by the window: what your limit for Flip leaves to spend, nil without one
 
-local function Money(copper) return AMT.ExactMoney(copper) end -- what is paid, to the copper
+local function Money(copper) return FGA.ExactMoney(copper) end -- what is paid, to the copper
 
 -- Show a step: "search", "ready" (there is an offer to click), "sent" (clicked, no answer yet), "lost" (clicked,
 -- and the answer never came or was a failure) or "over".
@@ -469,7 +469,7 @@ function handlers.AUCTION_HOUSE_CLOSED()
 end
 
 function handlers.COMMODITY_SEARCH_RESULTS_UPDATED(id)
-    if job and id == job.id then 
+    if job and id == job.id then
         OnListings(ReadCommodity(id), true, C_AuctionHouse.HasFullCommoditySearchResults(id), function()
             if C_AuctionHouse.RequestMoreCommoditySearchResults then C_AuctionHouse.RequestMoreCommoditySearchResults(id) end
         end)
