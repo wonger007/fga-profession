@@ -1001,8 +1001,8 @@ step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Along the way in Shadowfang Keep|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    *The Horn of Xelthos has more parts after this
-    +Done here
+    .complete -78261,1
+    .complete -78261,2
 step
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
@@ -1044,7 +1044,6 @@ step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    *The Horn of Xelthos also needs Veenix
     .complete -78261,1
     .complete -78261,2
 step
@@ -4506,9 +4505,11 @@ step
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks, 8 times (Vyletongue Corruption)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Shard of Pure Light|r. Loot |cRXP_LOOT_An'she's Radiance|r (An'she's Radiance)
-    *Rot and Regret has more parts after this
-    *Vyletongue Corruption has more parts after this
+    .complete -93404,1
+    .complete -93404,2
     .complete -7028,1
+    .complete -7029,1
+    .complete -7029,2
     .complete -7067,1
     .complete -96776,1
     .use 17693
@@ -4571,8 +4572,6 @@ step
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks, 8 times (Vyletongue Corruption)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Shard of Pure Light|r. Loot |cRXP_LOOT_An'she's Radiance|r (An'she's Radiance)
-    *Rot and Regret also needs Woodwyrd
-    *Vyletongue Corruption also needs Maraudon Orange Crystal Pool
     .complete -93404,1
     .complete -93404,2
     .complete -7028,1

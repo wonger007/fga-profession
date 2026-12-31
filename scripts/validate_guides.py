@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import sys
 
+from audience import people
+
 sys.dont_write_bytecode = True
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -158,8 +160,8 @@ def check_capitals(path, lines: list[str]) -> list[str]:
 
 def check_audience(path, lines: list[str]) -> list[str]:
     """Steps for everybody have something for everybody, and nobody is told to enter a dungeon they are in."""
-    errors, entered = [], None
-    own: dict[str, str] = {}  # the same for each tag
+    errors = []
+    within: dict[tuple[str, str], str] = {}  # race and class -> the dungeon they are in
     steps = "\n".join(line.strip() for line in lines).split("\nstep")[1:]
     for idx, step in enumerate(steps, 1):
         head, *body = step.split("\n")
@@ -173,18 +175,15 @@ def check_audience(path, lines: list[str]) -> list[str]:
         enter = next((m[1] for line in body if (m := re.match(r">>\|cRXP_WARN_Enter (.+) with a group\|r", line))), None)
         if enter and "zones" in pathlib.Path(path).parts:
             errors.append(f"{path}: step {idx}: a zone guide enters {enter}")
-        tags = head.partition("<<")[2].strip().split("/") if not shared else []
-        if enter and (enter == entered or tags and all(own.get(tag) == enter for tag in tags)):
+        who = people(() if shared else head.partition("<<")[2].strip().split("/"))
+        if enter and all(within.get(one) == enter for one in who):
             errors.append(f"{path}: step {idx}: says to enter {enter} right after a step inside")
         still = any(line.startswith(">>|cRXP_WARN_Still inside ") for line in body)
         conditional = any(line.startswith((".isOnQuest", ".isQuestTurnedIn")) for line in body)
         if enter and not conditional:
-            own |= dict.fromkeys(tags or CLASSES, enter)
-            entered = enter if shared else entered
+            within |= dict.fromkeys(who, enter)
         elif not enter and not still and not any(line.startswith((">>|cRXP_WARN_Along the way", ">>|cRXP_WARN_On the way", ">>|cRXP_WARN_Before you leave")) for line in body):
-            own = {} if shared else {tag: name for tag, name in own.items() if tag not in tags}
-        if not enter and not still and shared:
-            entered = None
+            within = {one: name for one, name in within.items() if one not in who}
     return errors
 
 

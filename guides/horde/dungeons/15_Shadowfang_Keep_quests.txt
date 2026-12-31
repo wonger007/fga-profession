@@ -149,8 +149,8 @@ step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Along the way in Shadowfang Keep|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    *The Horn of Xelthos has more parts after this
-    +Done here
+    .complete -78261,1
+    .complete -78261,2
 step
     #completewith inside1
     .goto Silverpine Forest,44.80,67.80
@@ -192,7 +192,6 @@ step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
-    *The Horn of Xelthos also needs Veenix
     .complete -78261,1
     .complete -78261,2
 step

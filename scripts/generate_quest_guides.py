@@ -29,6 +29,7 @@ from dungeon_items import DO, ERRANDS, FROM, HOW, KEYS, MEET, OPENS, USED, WAY_O
 from kill_order import IN_THEIR_TURN, RANK, rank  # noqa: E402
 import quest_givers  # noqa: E402
 import quest_places  # noqa: E402
+from audience import CLASSES, people  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
@@ -147,7 +148,6 @@ ELSEWHERE = {78150, 79536, 82208, 84394, 4293, 4294}
 # Quests that other quest lists put after another one: done in that order where both are in a guide.
 BETTER_AFTER = {5041: 871, 7816: 7815, 3903: 33}
 SKILL_TO_REACH = re.compile(r" Skill to \d+$")  # of a profession
-CLASSES = {"Druid", "Hunter", "Mage", "Paladin", "Priest", "Rogue", "Shaman", "Warlock", "Warrior"}
 USABLE = 64  # the flag of items with a use
 READABLE = re.compile(r"\b(Notes?|Parchment|Letter|Journal|List|Instructions)\b")
 # Given with a quest but not needed for its objectives, and objectives that need nothing.
@@ -1957,8 +1957,7 @@ class Writer:
         self.along: dict[Node, int] = {}  # what is done on the way past the bosses -> the visit it belongs to
         self.kill_order(order)
         self.before_portal = {guide.nodes[i]: both for i, both in guide.before_portal.items()}
-        self.inside = 0  # the dungeon the last step was in
-        self.within: dict[str, int] = {}  # the same for those with a tag
+        self.within: dict[tuple[str, str], int] = {}  # race and class -> the dungeon their last step was in
         self.above = 0  # the level of the quests above the guide's own
         self.asked = guide.starts_at()  # the level the player has at least
         # In a zone's guide: quests left out once gray -> the last level they are for, and with them all the player may not have
@@ -2111,9 +2110,8 @@ class Writer:
     @staticmethod
     def overlap(one: str, other: str) -> bool:
         """Whether the heads of two steps let some of the same players see both."""
-        tags = [set(head.partition(" << ")[2].split("/")) - {""} for head in (one, other)]
-        words = [[set(tag.split()) for tag in group] for group in tags]
-        return not all(tags) or any(a <= b or b <= a for a in words[0] for b in words[1])
+        first, second = (people(head.split(" << ")[1].split("/") if " << " in head else ()) for head in (one, other))
+        return bool(first & second)
 
     def write(self) -> list[list[str]]:
         i = visit = 0
@@ -2483,21 +2481,16 @@ class Writer:
 
     def outside(self, quests: list[int]) -> None:
         """A step outside: who has it is in no dungeon any more. A step some players skip counts for nobody."""
-        tags = [self.tags(q) for q in quests if q not in self.g.outside]
-        if tags and not all(tags):
-            self.inside, self.within = 0, {}
-        for tag in {t for ts in tags for t in ts}:
-            self.within.pop(tag, None)
+        for who in self.who([q for q in quests if q not in self.g.outside]):
+            self.within.pop(who, None)
+
+    def who(self, quests: list[int]) -> set[tuple[str, str]]:
+        return {who for q in quests for who in people(self.tags(q))}
 
     def dungeon_line(self, area: int, quests: list[int]) -> str:
         """Say when to go in, and that a step is still inside after that. A step some players skip counts for nobody."""
-        each = [self.tags(q) for q in quests]
-        tags = sorted({t for ts in each for t in ts}) if all(each) else []
-        entering = area != self.inside and not (tags and all(area in (self.within.get(t), self.within.get(t.split()[-1])) for t in tags))
-        if quests[0] not in self.g.outside:
-            self.within |= dict.fromkeys(tags, area)
-            if not tags or all(self.within.get(c) == area for c in CLASSES):
-                self.inside = area
+        entering = any(self.within.get(who) != area for who in self.who(quests))
+        self.within |= dict.fromkeys(self.who([q for q in quests if q not in self.g.outside]), area)
         name = DUNGEONS[area][0]
         return f">>|cRXP_WARN_{'Enter ' + name + ' with a group' if entering else 'Still inside ' + name}|r"
 
@@ -2739,7 +2732,8 @@ class Writer:
             elif not goal["mixed"]:
                 done.append((q, goal["index"]))
             elif self.last_part_of(q) is n:  # log order isn't certain across kinds of objective: tick them off together
-                bosses = [m for m in self.nodes if m.kind == "D" and m.quest == q and m not in group] if n in self.along else []
+                later = self.nodes[self.nodes.index(n) + 1:] if n in self.along else []  # not what was done before going in
+                bosses = [m for m in later if m.kind == "D" and m.quest == q and m not in group]
                 if bosses and not note.startswith("Before you leave"):
                     extra.append(f"*{title} has more parts after this")
                     continue
@@ -2748,7 +2742,7 @@ class Writer:
                 done += [(q, g["index"]) for g in self.w.goals(q)]
             elif self.last_part_of(q) not in group:
                 # a box where nothing else in the step waits for it: RestedXP skips the step for who lacks the other quests
-                box = len(group) == 1 or (first.dungeon and not note and self.last_part_of(q) in self.along)
+                box = len(group) == 1 or (first.dungeon and not note)
                 extra.append(f"+{title}: part {goal['index']} done" if box else f"*{title} has more parts after this")
         each = lambda text, titles: ", for each" if len(titles) > 1 and re.search(r"\b\d+ \|cRXP_LOOT", text) else ""  # noqa: E731
         at_place = lambda text: f"{where[text][0].upper()}{where[text][1:]}: " if text in where else ""  # noqa: E731
@@ -2821,7 +2815,7 @@ class Writer:
                 i += 1
             return i
         parts = [i for i, n in enumerate(self.nodes) if n.kind == "D" and n.quest == q]
-        return self.nodes[max(parts, key=lambda i: (end(i), i))]
+        return self.nodes[max(parts, key=lambda i: (end(i), self.nodes[i] in self.along, i))]
 
     def elite(self, names: list[str]) -> str:
         return " (elite, bring help)" if any(self.w.elite.get(n) for n in names) else ""

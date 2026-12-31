@@ -903,6 +903,7 @@ class Dungeons(unittest.TestCase):
         for one, other, both in (
             ("step", "step << Rogue", True), ("step << Paladin", "step << Dwarf Paladin/Human Paladin", True),
             ("step << Rogue/Mage", "step << Mage", True), ("step << Rogue", "step << Mage", False),
+            ("step << Human", "step << Paladin", True), ("step << Human", "step << Dwarf Paladin", False),
         ):
             self.assertEqual(both, gen.Writer.overlap(one, other), (one, other))
 
@@ -1007,6 +1008,33 @@ class Dungeons(unittest.TestCase):
         for step in out.split("\nstep"):
             if "Second Boss" in step:
                 self.assertIn("Enter The Deadmines", step, out)
+
+    def test_a_class_that_went_out_enters_again(self):
+        """Everybody goes in, only paladins leave, and they come back."""
+        w = world({10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Paladin Hunt", 1, kill=[6], requiredClasses=2)})
+        writer = gen.Writer(*gen.dungeon_guide(w, DEADMINES, {10, 11}))
+        self.assertIn("Enter", writer.dungeon_line(DEADMINES, [10]))
+        self.assertIn("Still inside", writer.dungeon_line(DEADMINES, [11]))
+        writer.outside([11])
+        self.assertIn("Enter", writer.dungeon_line(DEADMINES, [11]))
+        self.assertIn("Still inside", writer.dungeon_line(DEADMINES, [10]))
+
+    def test_trash_and_the_last_boss_are_ticked_off_before_leaving(self):
+        """Also when no other step in there comes after that boss."""
+        for n in range(60, 80):
+            NPCS[n] = npc("Trash", DEADMINES, (-1, -1))
+        NPCS[80] = npc("Edwin VanCleef", DEADMINES, (-1, -1))
+        ITEMS[50] = {"name": "Sample", "class": 12, "npcDrops": table(*range(60, 80))}
+        try:
+            out = dungeon({10: quest("Mixed", 1, objectives={1: table(table(80)), 3: table(table(50))}, zoneOrSort=DEADMINES)})
+        finally:
+            del ITEMS[50]
+            for n in range(60, 81):
+                del NPCS[n]
+        steps = [s for s in out.split("\nstep") if ".complete -10," in s]
+        self.assertEqual(1, len(steps), out)
+        self.assertIn("Before you leave", steps[0])
+        self.assertIn("*Mixed also needs Edwin VanCleef", steps[0])
 
     def test_steps_towards_a_class_quest_are_for_that_class(self):
         out = dungeon({
@@ -1116,6 +1144,19 @@ class Checks(unittest.TestCase):
         leaving = inside.replace("Enter Cave with a group", "Before you leave Cave: get what is still missing")
         self.assertEqual(val.check_trips(self.PATH, self.steps(inside, leaving, inside)), [])
         self.assertEqual(len(val.check_trips(self.PATH, self.steps(inside, town, leaving))), 1)
+
+    def test_nobody_is_told_to_enter_twice(self):
+        enter = ">>|cRXP_WARN_Enter Cave with a group|r"
+        guide = lambda *steps: "\n".join(f"step{tag}\n{line}" for tag, line in (("", "+Start"), *steps)).split("\n")
+        town, way = ".goto Durotar,1,1\n+Go", ">>|cRXP_WARN_On the way in Cave|r"
+        for wrong, steps in (
+            (0, (("", enter), (" << Paladin", town), (" << Paladin", enter))),
+            (1, (("", enter), (" << Mage", town), (" << Paladin", enter))),
+            (1, ((" << Paladin", enter), (" << Dwarf Paladin/Human Paladin", enter))),
+            (1, (("", enter), ("", way), ("", enter))),
+            (0, (("", enter), ("", town), ("", enter))),
+        ):
+            self.assertEqual(wrong, len(val.check_audience(self.PATH, guide(*steps))), steps)
 
     def test_a_tool_goes_with_its_objective(self):
         need = " You need |cRXP_LOOT_Empty Vial|r for this, which the quest gives you (Fragments)\n.use 3"
@@ -1333,6 +1374,16 @@ class DungeonItems(unittest.TestCase):
         self.assertIn("Before you leave", steps[ticks[0]])
         self.assertIn("*Warlord's Command also needs Highlord Omokk, War Master Voone, Overlord Wyrmthalak", steps[ticks[0]])
         self.assertLess(ticks[0], next(n for n, s in enumerate(steps) if "going there now" in s))  # against the clock from there
+
+    def test_what_was_done_before_going_in_is_not_asked_for_inside(self):
+        for faction, name, titles in (
+            ("horde", "Maraudon", ("Vyletongue Corruption", "Rot and Regret")), ("alliance", "Maraudon", ("Vyletongue Corruption", "Rot and Regret")),
+            ("horde", "Shadowfang_Keep", ("The Horn of Xelthos",)), ("alliance", "Shadowfang_Keep", ("The Horn of Xelthos",)),
+        ):
+            text = self.quests_guide(faction, name)
+            for title in titles:
+                self.assertNotIn(f"*{title} also needs", text)
+                self.assertNotIn(f"*{title} has more parts after this", text)
 
     def test_the_stratholme_guide_starts_where_its_first_quest_is(self):
         for faction in ("horde", "alliance"):
