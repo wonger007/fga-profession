@@ -2,18 +2,23 @@
 
 Two World of Warcraft: Forever addons that work on their own or together (FGA is short for Forever Guide Assistance):
 
-- **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from the AuctionMaster addon's prices. Open it with `/fga`.
+- **FGA AuctionMaster** (`fga-auctionmaster/`): what to buy at the auction house, the most to pay, and when to sell it, from Better Price Tracker's prices, with TSM as a second opinion. Open it with `/fga`.
 - **FGA Guides** (`fga-guides/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
 
 ## FGA AuctionMaster
 
 ### Install
 
-1. Install and enable **AuctionMaster**, **AuctionMaster: Data** and the data addon for your region (for example **AuctionMaster: Data (US)**).
-2. Copy the `fga-auctionmaster/` folder into your WoW `Interface/AddOns/` directory.
-3. Restart WoW, or `/reload` if the folder was already there, and type `/fga`.
+1. Install and enable **Better Price Tracker** and its Windows recorder. In the recorder, choose your own auction house (region, realm type and faction), start recording, and enable the addon it makes, **Better Price Tracker - Local Data**.
+2. Optional, for a second opinion: **TradeSkillMaster** (TSM) and **TradeSkillMaster_AppHelper**, kept up to date by the TSM desktop app.
+3. Copy the `fga-auctionmaster/` folder into your WoW `Interface/AddOns/` directory.
+4. Restart WoW and type `/fga`.
 
-Prices come from AuctionMaster's data addon and from your own AuctionMaster scans, whichever is newer. Keep the data addon up to date: a cheapest listing older than two days is ignored, and data older than two weeks isn't used at all.
+**Better Price Tracker decides.** Its recorder gets new prices about every hour while it runs; the game reads them at login and after `/reload`. The price now is the average of the cheapest 15% of the units listed, and the usual price comes from its daily prices.
+
+How many sell in a day comes from the recorder too. Nothing is called a good seller before the recorder has 6 hours of sales, so leave it running for the first 6 hours. An item with more listed than sells in 3 days isn't one either.
+
+**TSM is a second, less accurate opinion.** It only shows in tooltips and never changes the advice.
 
 ### Use it
 
@@ -25,7 +30,7 @@ The window opens by itself at the auction house (untick **Open at the auction ho
 - **List** (on When to sell): looks up the live price and shows the price to list at and the deposit. A second click lists it, for as long as you last chose in the game's own sell window (24 hours if you never did). When the price is low it says to wait instead. Take what you bought from your mail first.
 - **Flip limit:** the most Flip may spend in all. Type `5` for 5 gold or `2g 50s` and press Enter; empty is no limit. The bottom line shows what it spent so far, **Reset** starts from zero. Deposits aren't counted, and sales don't raise it.
 - **Spend up to 25% per item:** how much of your gold to put into one item. Click it to change it.
-- **Item tooltips** add "FGA: pay up to ..., sell at ...", or say so when a vendor pays more. That price is for reselling at a profit. For materials you will use yourself, go by AuctionMaster's own "Vs. usual price" line instead.
+- **Item tooltips** show the usual price, the price now, how many sell, the most to pay, what to sell at and the advice (buy, sell now, sell, wait or vendor). The last line says whether TSM agrees with the advice and with the price; prices within 15% of each other count as agreeing. The most to pay is for reselling at a profit. For materials you will use yourself, go by **Vs. usual price** instead.
 
 Flip never buys or lists by itself: the game and its rules want a click for each. The profit is an estimate from past prices, and the deposit of what doesn't sell is lost.
 
@@ -48,7 +53,7 @@ The crafting guides give this advice at their first trainer step:
 | Enchanting (dust, essences) | No reliable day |
 | Cooking (fish, meat) | No reliable day |
 
-The price itself matters more than the day. With AuctionMaster installed, hover over a material: **Vs. usual price** says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+The price itself matters more than the day. Hover over a material: **Vs. usual price** says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
 
 **Where this comes from:** the daily prices of common materials in AuctionMaster's US and EU data, 16 auction houses, 5 to 23 December 2026, each day compared with the week around it. That covers only two weekends, so treat it as a hint and check it again once there is more data. A day there runs from 22:00 to 22:00 UTC, so "Saturday" starts on Friday evening.
 

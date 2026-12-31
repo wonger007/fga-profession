@@ -639,9 +639,9 @@ def main() -> int:
         fga_toc_lines = FGA_TOC.read_text(encoding="utf-8").splitlines()
         if not any(re.match(r"^## Interface:\s*\d+", line) for line in fga_toc_lines):
             all_errors.append(f"{FGA_TOC}: missing valid '## Interface:' line")
-        if "## Dependencies: AuctionMaster" not in fga_toc_lines:
-            all_errors.append(f"{FGA_TOC}: missing '## Dependencies: AuctionMaster'")
-        for lua_name in ("Data.lua", "Advice.lua", "Flip.lua", "UI.lua"):
+        if "## OptionalDeps: Darnast_BPTData, TradeSkillMaster" not in fga_toc_lines:
+            all_errors.append(f"{FGA_TOC}: missing '## OptionalDeps: Darnast_BPTData, TradeSkillMaster'")
+        for lua_name in ("Data.lua", "Second.lua", "Advice.lua", "Flip.lua", "UI.lua"):
             if lua_name not in fga_toc_lines:
                 all_errors.append(f"{FGA_TOC}: does not list {lua_name}")
                 continue
@@ -652,8 +652,8 @@ def main() -> int:
                 all_errors.extend(luac_syntax_errors(luac_bin, fga_lua))
 
         listed = [line for line in fga_toc_lines if line.endswith(".lua")]
-        if listed != ["Data.lua", "Advice.lua", "Flip.lua", "UI.lua"]:
-            all_errors.append(f"{FGA_TOC}: must load Data.lua, Advice.lua, Flip.lua, UI.lua in that order, got {listed}")
+        if listed != ["Data.lua", "Second.lua", "Advice.lua", "Flip.lua", "UI.lua"]:
+            all_errors.append(f"{FGA_TOC}: must load Data.lua, Second.lua, Advice.lua, Flip.lua, UI.lua in that order, got {listed}")
 
     if all_errors:
         for err in all_errors:

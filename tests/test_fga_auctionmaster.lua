@@ -36,6 +36,7 @@ function Methods:HasFocus() return self.focus end
 function Methods:ClearFocus() self.focus = false if self.scripts.OnEditFocusLost then self.scripts.OnEditFocusLost(self) end end
 function Methods:SetEnabled(enabled) self.enabled = enabled end
 function Methods:AddLine(text) self.lines[#self.lines + 1] = text end
+function Methods:AddDoubleLine(left, right) self.lines[#self.lines + 1] = left .. " " .. right end
 function Methods:IsShown() return self.shown end
 function Methods:Hide() self.shown = false end
 function Methods:Show()
@@ -81,35 +82,33 @@ C_Container = {
     GetContainerItemInfo = function(_, slot) return bags[slot] end,
 }
 
--- AuctionMaster's data format: base 64 numbers, each line's item id as the difference to the one before.
-local DIGITS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz+/"
-local function Encode(number)
-    if number == 0 then return "0" end
-    local text = ""
-    while number > 0 do
-        local digit = number % 64
-        text = DIGITS:sub(digit + 1, digit + 1) .. text
-        number = math.floor(number / 64)
+-- The table Better Price Tracker's recorder writes. items: { id, price, units, usual, days, sold (per hour) }.
+local function Recorded(items, more)
+    local hour, day = math.floor(now / 3600), math.floor(now / 86400) - 1
+    more = more or {}
+    local function Texts(field)
+        local texts = {}
+        for i = 1, 64 do texts[i] = "," end
+        for _, item in ipairs(items) do
+            local value = field(item)
+            if value then texts[item.id % 64 + 1] = texts[item.id % 64 + 1] .. item.id .. ":" .. value .. "," end
+        end
+        return texts
     end
-    return text
-end
-
--- items: { id, price, median, days, sold (per day) }, ascending ids; every day's price is the median.
-local function MarketData(items, age)
-    local data, history, last = {}, {}, 0
+    local daily, sales = {}, {}
     for _, item in ipairs(items) do
-        data[#data + 1] = table.concat({ Encode(item.id - last), item.price and Encode(item.price) or "",
-            Encode(item.price and 50 or 0), Encode(item.median), Encode((item.sold or 50) * 100), Encode(80), Encode(5000) }, ",")
-        local line = { Encode(item.id - last) }
-        for _ = 1, item.days or 18 do line[#line + 1] = "0" end
-        history[#history + 1] = table.concat(line, ",")
-        last = item.id
+        daily[item.id] = (","):rep(5) .. ((item.usual or 1000) .. ","):rep(item.days or 30)
     end
-    return { version = 2, region = "us", houses = { [114] = { time = now - (age or 3600),
-        data = table.concat(data, "\n"), history = table.concat(history, "\n") } } }
+    for h = hour - (more.salesHours or 30) + 1, hour do sales[h] = Texts(function(item) return item.sold or 10 end) end
+    return { schema = more.schema or 1, region = more.region or "us", house = more.house or 114,
+        prices = {
+            [hour - (more.age or 0)] = { full = 1, rows = Texts(function(item) return item.price and item.price .. ":" .. (item.units or 80) end) },
+            [hour + 1] = { full = 0, rows = Texts(function(item) return "1:1" end) }, -- a part of an hour isn't used
+        },
+        salesMarket = sales, salesItem = more.salesItem or {}, salesAsOf = hour, daily = { last = more.last or day, items = daily } }
 end
 
-local HERB = { { id = 100, price = 600, median = 1000 } } -- sells at 900, worth buying up to 743
+local HERB = { { id = 100, price = 600, usual = 1000 } } -- sells at 900, worth buying up to 743
 
 local function Fire(event, ...)
     for _, frame in ipairs(frames) do
@@ -117,19 +116,22 @@ local function Fire(event, ...)
     end
 end
 
--- Log in with the addon. options: items, age (of the data), vendor, bags, bought, gold.
+-- Log in with the addon. options: items, recorded (see Recorded), data (instead of those two), tsm, vendor, bags, bought, gold.
 local function Login(options)
     options = options or {}
     timers, frames, asked, highestBag = {}, {}, {}, 0
     vendor, bags, gold = options.vendor or {}, options.bags or {}, options.gold or 10000000
     FGAAuctionMasterDB = { bought = { us114 = options.bought } }
     local addon = {}
-    for _, name in ipairs({ "Data", "Advice", "Flip", "UI" }) do
+    for _, name in ipairs({ "Data", "Second", "Advice", "Flip", "UI" }) do
         assert(loadfile(root .. "/" .. name .. ".lua"))("fga-auctionmaster", addon)
     end
-    AuctionMasterData = MarketData(options.items or HERB, options.age)
-    Fire("ADDON_LOADED", "AuctionMasterData_US")
-    AuctionMasterData = nil
+    Darnast_BPTData = options.data
+    if options.data == nil then Darnast_BPTData = Recorded(options.items or HERB, options.recorded) end
+    TSM_API = options.tsm and { GetCustomPriceValue = function(source, item)
+        local values = assert(options.tsm[tonumber(item:match("^i:(%d+)$"))], "unknown item") -- it raises errors too
+        return values[source]
+    end } or nil
     Fire("ADDON_LOADED", "fga-auctionmaster")
     Fire("PLAYER_ENTERING_WORLD")
     pump()
@@ -163,9 +165,9 @@ end
 
 local LONG_AGO = now - 8 * 86400
 
-Test("data over two weeks old says so instead of failing", function()
-    Open(Login({ age = 15 * 86400 }))
-    assert(Shows("over two weeks old"))
+Test("data over two days old says so instead of failing", function()
+    Open(Login({ recorded = { age = 49 } }))
+    assert(Shows("over two days old"))
 end)
 
 Test("a cheap item is listed to buy", function()
@@ -178,7 +180,7 @@ Test("without a price there is no advice to vendor", function()
 end)
 
 Test("a price without a vendor value is a sale", function()
-    local row = Login({ items = { { id = 8, price = 900, median = 900, days = 3 } } }).Advice.Sell(8, 1)
+    local row = Login({ items = { { id = 8, price = 900, usual = 900, days = 3 } } }).Advice.Sell(8, 1)
     assert(row and row.action == "sell" and row.price == 900)
 end)
 
@@ -203,7 +205,7 @@ Test("held too long: otherwise the going price", function()
 end)
 
 Test("a slow seller is called slow, but not when it goes to a vendor", function()
-    local slow = { { id = 100, price = 1000, median = 1000, sold = 1 } }
+    local slow = { { id = 100, price = 1000, usual = 1000, sold = 0 } }
     local row = Login({ items = slow }).Advice.Sell(100, 1)
     assert(row.action == "sell" and row.slow)
     row = Login({ items = slow, vendor = { [100] = 990 } }).Advice.Sell(100, 1)
@@ -240,16 +242,139 @@ Test("with all your gold as the limit, the message does not say to raise it", fu
     assert(Shows("costs less than the gold you have") and not Shows("Raise the limit"))
 end)
 
+local function ItemTooltip(options)
+    GameTooltip = CreateFrame()
+    local addon = Login(options)
+    GameTooltip.GetItem = function() return "item100", "item:100" end
+    GameTooltip.scripts.OnTooltipSetItem(GameTooltip)
+    -- without colour codes, and what a coin letter colours stays
+    return (table.concat(GameTooltip.lines, "\n"):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")), addon
+end
+
 Test("the item tooltip names the vendor when it pays more than reselling", function()
-    local function Lines(vendorPrice)
-        GameTooltip = CreateFrame()
-        Login({ vendor = { [100] = vendorPrice } })
-        GameTooltip.GetItem = function() return "item100", "item:100" end
-        GameTooltip.scripts.OnTooltipSetItem(GameTooltip)
-        return table.concat(GameTooltip.lines, " ")
-    end
-    assert(Lines(900):find("vendor", 1, true) and not Lines(900):find("sell at", 1, true))
+    local function Lines(vendorPrice) return (ItemTooltip({ vendor = { [100] = vendorPrice } })) end
+    assert(Lines(900):find("vendor pays more", 1, true) and not Lines(900):find("sell at", 1, true))
     assert(Lines(10):find("sell at", 1, true))
+end)
+
+-- Better Price Tracker's recorder, and TSM as a second opinion. ------------------------------------------------
+
+Test("the newest full hour and the daily prices decide", function()
+    local addon = Login({ items = { { id = 100, price = 1400, usual = 2000, units = 1234, sold = 60 } } })
+    local row = addon.Advice.Buy(100, 1e7)
+    assert(row and row.price == 1400 and row.sellAt == 1800 and row.listed == 1234 and row.age == now % 3600)
+    assert(row.plan.sold == 1440 and addon.Data.house == "us114")
+    assert(Login({ items = { { id = 100, usual = 2000 } } }).Data.Current(100) == nil) -- not listed
+end)
+
+Test("without the right recording it says what to do", function()
+    for text, options in pairs({
+        ["follows another auction house"] = { recorded = { house = 111 } }, ["new format"] = { recorded = { schema = 2 } },
+        ["Start Better Price Tracker's recorder"] = { data = false }, ["has no prices yet"] = { data = { schema = 1, region = "us", house = 114, prices = {} } },
+    }) do
+        local addon = Login(options)
+        if options.data == false then
+            Darnast_BPTData = nil
+            addon = Login({ data = false })
+        end
+        Open(addon)
+        assert(Shows(text) or options.data == false and Shows("new format"), text)
+        Open(addon, "sell")
+        HoverEveryRow()
+    end
+    GetCurrentRegion = function() return 1 end
+    Open(Login({ recorded = { region = "eu" } }))
+    GetCurrentRegion = nil
+    assert(Shows("another auction house"))
+end)
+
+Test("odd recordings raise no error", function()
+    for _, data in ipairs({ 5, {}, { schema = 1, region = "us", house = 114, prices = { [math.floor(now / 3600)] = { full = 1, rows = { ",100:5:1,", 7 } } } } }) do
+        local addon = Login({ data = data, bags = { { itemID = 100 } } })
+        Open(addon)
+        Open(addon, "sell")
+        HoverEveryRow()
+    end
+end)
+
+Test("days are counted back from today, also when the last ones are missing", function()
+    local list, last = Login().Data.Days(100)
+    assert(list[1] == 1000 and list[30] == 1000 and list[31] == nil and last == 30, last)
+    list, last = Login({ recorded = { last = math.floor(now / 86400) - 3 } }).Data.Days(100)
+    assert(list[1] == nil and list[2] == nil and list[3] == 1000 and last == 32, last)
+end)
+
+Test("nothing is called a good seller before there are enough hours of sales, and the window says so", function()
+    local function Sold(more) return Login({ recorded = more }).Data.SoldPerDay(100) end
+    assert(Sold({ salesHours = 6 }) == 240 and Sold({ salesHours = 5 }) == nil)
+    local addon = Login({ recorded = { salesHours = 5 } })
+    assert(addon.Advice.Buy(100, 1e7) == nil)
+    Open(addon)
+    assert(Shows("has 5 of the 6 hours of sales"))
+    -- the detailed ones replace the others, and a gap there is a gap
+    local hour, detail = math.floor(now / 3600), {}
+    for h = hour - 29, hour do detail[#detail + 1] = h .. ":" .. (h == hour and "" or 20) .. ":5:9," end
+    assert(Sold({ salesItem = { [100] = { table.concat(detail), "" } } }) == 480)
+end)
+
+Test("an item with more listed than sells in three days is no good seller", function()
+    for units, sells in pairs({ [720] = true, [721] = false }) do
+        local addon = Login({ items = { { id = 100, price = 600, usual = 1000, units = units } } })
+        assert(addon.Advice.Plan(100).sells == sells and (addon.Advice.Buy(100, 1e7) ~= nil) == sells)
+    end
+end)
+
+Test("the tooltip shows the market data and whether TSM agrees", function()
+    local function Lines(price, usual, tsm)
+        return (ItemTooltip({ items = { { id = 100, price = price, usual = usual, units = 1234, sold = 60 } }, tsm = tsm }))
+    end
+    local function Has(lines, part) assert(lines:find(part, 1, true), part .. " not in:\n" .. lines) end
+    local cheap = { [100] = { DBMinBuyout = 600, DBMarket = 1000 } }
+    local text = Lines(1400, 2000, cheap)
+    for _, part in ipairs({ "FGA market data 1,234 in AH", "Usual price, each: 20s 00c", "Price now, each: 14s 00c",
+            "Sells: about 1,440 a day", "Vs. usual price: 30% lower", "Pay up to, sell at: 14s 86c, 18s 00c", "Advice: Buy",
+            "TSM: agrees on the advice, disagrees on the price (6s 00c)" }) do
+        Has(text, part)
+    end
+    Has(Lines(620, 1000, cheap), "TSM: agrees on advice and price (6s 00c)")
+    Has(Lines(620, 650, cheap), "TSM: disagrees, says buy, agrees on the price (6s 00c)")
+    Has(Lines(2000, 2000, cheap), "TSM: disagrees, says buy, disagrees on the price (6s 00c)")
+    Has(Lines(620, 1000, { [100] = { DBMinBuyout = 600 } }), "TSM: agrees on the price (6s 00c)")
+    Has(Lines(620, 1000, { [7] = { DBMinBuyout = 600 } }), "TSM: no opinion")
+    Has(Lines(620, 1000), "TSM: no opinion")
+    Has(Lines(nil, 2000), "None in AH")
+end)
+
+Test("the tooltip calls nothing risky because its sales aren't known yet", function()
+    local items = { { id = 100, price = 600, usual = 1000, sold = 0 } }
+    local known = ItemTooltip({ items = items })
+    local unknown = ItemTooltip({ items = items, recorded = { salesHours = 5 } })
+    assert(known:find("Sell at (risky to resell): 9s 00c", 1, true), known)
+    assert(unknown:find("Sells: not known yet", 1, true) and unknown:find("Sell at: 9s 00c", 1, true), unknown)
+end)
+
+Test("TSM never changes the advice", function()
+    for _, tsm in ipairs({ { DBMinBuyout = 1, DBMarket = 1 }, { DBMinBuyout = 1e9, DBMarket = 1e9 }, {} }) do
+        local with, without = Login({ tsm = { [100] = tsm } }), Login()
+        local a, b = with.Advice.Buy(100, 1e7), without.Advice.Buy(100, 1e7)
+        assert(a.price == b.price and a.buyMax == b.buyMax and a.sellAt == b.sellAt and a.count == b.count)
+        assert(with.Advice.Sell(100, 1).action == without.Advice.Sell(100, 1).action)
+    end
+end)
+
+Test("the advice in the tooltip is that of the two lists", function()
+    local seed = 7
+    local function Random(n) seed = (seed * 16807) % 2147483647 return seed % n + 1 end
+    local seen = {}
+    for _ = 1, 400 do
+        local pays = Random(3) == 1 and Random(1500) or nil
+        local addon = Login({ items = { { id = 100, price = Random(2000), usual = Random(2000), sold = Random(3) - 1 } }, vendor = { [100] = pays } })
+        local verdict = addon.Advice.Verdict(100)
+        local buy, sell = addon.Advice.Buy(100, 1e9), addon.Advice.Sell(100, 1)
+        seen[verdict or "none"] = true
+        if verdict == "buy" then assert(buy or pays) else assert(not buy, verdict) assert(sell.action == verdict, sell.action .. " " .. tostring(verdict)) end
+    end
+    assert(seen.buy and seen.vendor and seen.now and seen.sell and seen.wait)
 end)
 
 Test("only equipped bags are read", function()

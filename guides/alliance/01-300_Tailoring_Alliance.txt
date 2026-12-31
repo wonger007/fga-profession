@@ -13,7 +13,7 @@ step
     .goto Darnassus,61.2,21.4,-1
     >>Talk to |cRXP_FRIENDLY_Lawrence Schneider|r (Stormwind City), |cRXP_FRIENDLY_Uthrar Threx|r (Ironforge), or |cRXP_FRIENDLY_Trianna|r (Darnassus)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
-    *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 60 Linen Cloth, 111 Wool Cloth, 220 Silk Cloth, 30 Heavy Leather, 115 Mageweave Cloth, 28 Coarse Thread, 82 Fine Thread, 10 Blue Dye
     .maxskill tailoring,75 >>Learn Apprentice Tailoring
     .target Lawrence Schneider

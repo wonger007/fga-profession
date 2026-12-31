@@ -13,7 +13,7 @@ step
     .goto Thunder Bluff,44.6,45.2,-1
     >>Talk to |cRXP_FRIENDLY_Snang|r (Orgrimmar), |cRXP_FRIENDLY_Victor Ward|r (Undercity), or |cRXP_FRIENDLY_Vhan|r (Thunder Bluff)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
-    *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 60 Linen Cloth, 111 Wool Cloth, 220 Silk Cloth, 30 Heavy Leather, 115 Mageweave Cloth, 28 Coarse Thread, 82 Fine Thread, 10 Blue Dye
     .maxskill tailoring,75 >>Learn Apprentice Tailoring
     .target Snang

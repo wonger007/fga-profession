@@ -12,7 +12,7 @@ step
     .goto Stormwind City,61.6,32.2,-1
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r (Ironforge, recommended — Expert trainer is here too) or |cRXP_FRIENDLY_Sprite Jumpsprocket|r (Stormwind City)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
-    *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Buy a Blacksmith Hammer (5956) from the nearby Engineering/Blacksmithing Supply vendor
     *Shopping list (1-150): 56 Rough Stone, 62 Copper Bar, 45 Linen Cloth, 51 Coarse Stone, 5 Silver Bar (or 30 Light Leather + 10 Tigerseye), 80 Bronze Bar, 25 Weak Flux, 10 Moss Agate, 40 Heavy Stone, 15 Wool Cloth
     .buy 5956,1 >>Buy a Blacksmith Hammer

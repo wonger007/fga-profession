@@ -13,7 +13,7 @@ step
     .goto Darnassus,51.8,12.6,-1
     >>Talk to |cRXP_FRIENDLY_Shaina Fuller|r (Stormwind City), |cRXP_FRIENDLY_Nissa Firestone|r (Ironforge), or |cRXP_FRIENDLY_Dannelor|r (Darnassus)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
-    *Good price right now? With the AuctionMaster addon, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-225): 180 Linen Cloth (or 86 Peacebloom + 32 Linen), 163 Wool Cloth (or 12 Wool + 54 Spider Ichor + 31 Bruiseweed), 141 Silk Cloth, 19 Mageweave Cloth
     *Shopping list (225-300): 89 Mageweave Cloth, 71 Runecloth
     .maxskill firstaid,75 >>Learn Apprentice First Aid

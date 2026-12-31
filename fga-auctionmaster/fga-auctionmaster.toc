@@ -1,14 +1,15 @@
 ## Interface: 16001
 ## Title: FGA AuctionMaster
-## Notes: What to buy, the most to pay, and when to sell it, with one-click Flip, from AuctionMaster's prices (/fga)
+## Notes: What to buy, the most to pay, and when to sell it, with one-click Flip, from Better Price Tracker's prices, with TSM as a second opinion (/fga)
 ## Author: wonger007
-## Version: 1.1.3
+## Version: 1.2.0
 ## Category: Auctions
-## Dependencies: AuctionMaster
+## OptionalDeps: Darnast_BPTData, TradeSkillMaster
 ## SavedVariables: FGAAuctionMasterDB
 ## AddonCompartmentFunc: FGAAuctionMaster_Toggle
 
 Data.lua
+Second.lua
 Advice.lua
 Flip.lua
 UI.lua

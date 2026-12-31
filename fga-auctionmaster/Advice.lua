@@ -1,7 +1,7 @@
 local _, AMT = ...
 
 -- What to buy, the most to pay, and when to sell. The numbers were chosen by replaying the rules
--- on the 18 days of prices the data held on 2026-12-23.
+-- on the 18 days of prices AuctionMaster's data held on 2026-12-23.
 AMT.Advice = {}
 local Advice = AMT.Advice
 local Data = AMT.Data
@@ -12,7 +12,7 @@ Advice.MIN_PROFIT = 0.15   -- the least profit after the cut, as a share of what
 Advice.TOO_CHEAP = 0.5     -- cheaper than this share of the sell price: more often a falling price than a bargain
 Advice.HIGH = 1.1          -- this far over usual, prices mostly fell within the week
 Advice.MIN_SOLD = 3        -- sales per day
-Advice.MIN_RATE = 30       -- percent of ended listings that sold
+Advice.SUPPLY_DAYS = 3     -- days in which all that is listed sells, or yours waits too long among them
 Advice.MIN_DAYS = 10       -- days of prices
 Advice.DAY_SHARE = 0.25    -- buy at most this share of a day's sales, so you can sell it all again
 Advice.HOLD_DAYS = 7       -- how long to wait for the sell price
@@ -26,19 +26,25 @@ local function Median(values)
     return (values[math.floor((n + 1) / 2)] + values[math.ceil((n + 1) / 2)]) / 2
 end
 
+-- What to list something for that usually costs so much, and the most to pay for it.
+local function Bounds(usual)
+    local sellAt = math.floor(usual * Advice.SELL_SHARE)
+    return sellAt, math.floor(sellAt * (1 - Advice.CUT) / (1 + Advice.MIN_PROFIT))
+end
+
 local plans = {}
-function Advice.Clear() plans = {} end
 
 -- One item's prices to act on, nil without enough days:
 --   usual     the lower of the last week's and the whole period's median, so a fading price counts as it is now
 --   sellAt    what to list it for; buyMax the most to pay for it
---   reached   days of known on which the cheapest listing was at sellAt or more
+--   reached   days of known on which the price was at sellAt or more
 --   safe      sells often enough, and its price doesn't jump around
 function Advice.Plan(id)
     if plans[id] ~= nil then return plans[id] or nil end
     plans[id] = false
-    local item = Data.Get(id)
     local days, last = Data.Days(id)
+    local sold = Data.SoldPerDay(id)
+    local _, listed = Data.Current(id)
     local all, week = {}, {}
     for day = 1, last do
         if days[day] then
@@ -50,7 +56,7 @@ function Advice.Plan(id)
     table.sort(all)
     table.sort(week)
     local usual = math.min(Median(all), Median(week))
-    local sellAt = math.floor(usual * Advice.SELL_SHARE)
+    local sellAt, buyMax = Bounds(usual)
     if sellAt < 1 then return nil end
     local reached = 0
     for _, price in ipairs(all) do
@@ -58,9 +64,9 @@ function Advice.Plan(id)
     end
     local plan = {
         id = id, usual = usual, sellAt = sellAt,
-        buyMax = math.floor(sellAt * (1 - Advice.CUT) / (1 + Advice.MIN_PROFIT)),
-        reached = reached, known = #all, sold = item.sold,
-        sells = item.sold >= Advice.MIN_SOLD and item.rate >= Advice.MIN_RATE,
+        buyMax = buyMax,
+        reached = reached, known = #all, sold = sold or 0,
+        sells = sold ~= nil and sold >= Advice.MIN_SOLD and (listed or 0) <= sold * Advice.SUPPLY_DAYS,
         steady = Quantile(all, 0.25) >= 0.6 * sellAt and Quantile(all, 0.75) <= 1.6 * sellAt,
     }
     plan.safe = plan.sells and plan.steady
@@ -76,6 +82,52 @@ function Advice.VendorPrice(id)
     return price and price > 0 and price or nil
 end
 
+-- Whether a price is low enough to buy at and sell on, at the auction house or to a vendor.
+local function Resells(plan, price, vendor)
+    -- A vendor only when it pays more than selling on, as Advice.Sell says later.
+    return plan and plan.safe and price <= plan.buyMax and price >= plan.sellAt * Advice.TOO_CHEAP
+        and plan.sellAt * (1 - Advice.CUT) > (vendor or 0) or false
+end
+
+local function Judge(plan, price, vendor)
+    if Resells(plan, price, vendor) or (vendor and price < vendor) then return "buy" end
+    if vendor and vendor >= math.max(price, plan and plan.sellAt or 0) * (1 - Advice.CUT) then return "vendor" end
+    if not plan then return nil end
+    if price >= plan.usual * Advice.HIGH then return "now" end
+    return price >= plan.sellAt and "sell" or "wait"
+end
+
+-- What to do with an item at its price now, as What to buy and When to sell have it: "buy", "vendor" (sell it to
+-- one), "now", "sell" or "wait". Nil when it isn't known.
+function Advice.Verdict(id)
+    local price = Data.Current(id)
+    return price and Judge(Advice.Plan(id), price, Advice.VendorPrice(id))
+end
+
+Advice.SAME_PRICE = 0.15 -- prices this close count as agreeing: the two sources measure them differently
+
+-- What TSM, the less accurate one, makes of an item: its verdict and price, and whether each agrees (nil where one of
+-- the two has none). Only to be shown, never to act on. How well it sells is only known from Better Price Tracker, so
+-- that part is the same for both. Nil without TSM or its price.
+function Advice.Opinion(id)
+    local other, usual = AMT.Second.Prices(id)
+    if not other then return nil end
+    local price, plan, vendor = Data.Current(id), Advice.Plan(id), Advice.VendorPrice(id)
+    local theirs
+    if usual then
+        local sellAt, buyMax = Bounds(usual)
+        theirs = sellAt >= 1 and { usual = usual, sellAt = sellAt, buyMax = buyMax, safe = plan and plan.safe } or nil
+    end
+    local mine = price and Judge(plan, price, vendor)
+    local opinion = { verdict = Judge(theirs, other, vendor), price = other }
+    if mine and opinion.verdict then
+        local function Side(verdict) return verdict == "now" and "sell" or verdict end -- both say to sell
+        opinion.sameVerdict = Side(mine) == Side(opinion.verdict)
+    end
+    if price then opinion.samePrice = math.abs(other / price - 1) <= Advice.SAME_PRICE end
+    return opinion
+end
+
 -- A row of What to buy, or nil. budget is the most to spend on one item, in copper. The second
 -- value is true when only the budget rules it out.
 function Advice.Buy(id, budget)
@@ -84,9 +136,7 @@ function Advice.Buy(id, budget)
     local plan = Advice.Plan(id)
     local vendor = Advice.VendorPrice(id)
     local row = { id = id, price = price, listed = listed, age = age }
-    -- A vendor only when it pays more than selling on, as Advice.Sell says later.
-    if plan and plan.safe and price <= plan.buyMax and price >= plan.sellAt * Advice.TOO_CHEAP
-            and plan.sellAt * (1 - Advice.CUT) > (vendor or 0) then
+    if Resells(plan, price, vendor) then
         row.sellAt, row.buyMax, row.back = plan.sellAt, plan.buyMax, plan.sellAt * (1 - Advice.CUT)
         row.count = math.min(listed or 1, math.max(1, math.floor(plan.sold * Advice.DAY_SHARE)))
         row.plan = plan
@@ -119,7 +169,7 @@ function Advice.Sell(id, count, bought, live)
         if vendor and vendor >= price * (1 - Advice.CUT) then
             row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
         else
-            row.action, row.price, row.why = "sell", price, "Rarely sold, so its usual price is unknown. This matches the cheapest listing."
+            row.action, row.price, row.why = "sell", price, "Rarely sold, so its usual price is unknown. This matches the price now."
         end
     elseif vendor and vendor >= math.max(price or 0, plan.sellAt) * (1 - Advice.CUT) then
         row.action, row.price, row.why = "vendor", vendor, "A vendor pays more than the auction house would."
@@ -140,7 +190,7 @@ function Advice.Sell(id, count, bought, live)
             row.why = string.format("Held for %d days without reaching the sell price: take the going price and use the gold elsewhere.", held)
         else
             row.action, row.price = "wait", plan.sellAt
-            row.why = string.format("%.0f%% under its usual price. Wait until the cheapest listing is at the price shown.", (1 - price / plan.usual) * 100)
+            row.why = string.format("%.0f%% under its usual price. Wait until the price now is at the price shown.", (1 - price / plan.usual) * 100)
         end
     end
     row.slow = row.action ~= "vendor" and plan ~= nil and not plan.sells

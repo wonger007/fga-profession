@@ -33,6 +33,12 @@ function AMT.ExactMoney(copper)
     return table.concat(parts, " ")
 end
 
+-- 21530 as 21,530
+local function Thousands(number)
+    local text = tostring(math.floor((number or 0) + 0.5))
+    return (text:reverse():gsub("(%d%d%d)", "%1,"):reverse():gsub("^,", ""))
+end
+
 local function Ago(seconds)
     if not seconds then return "?" end
     if seconds < 3600 then return string.format("%d min ago", math.floor(seconds / 60)) end
@@ -139,8 +145,8 @@ end
 
 -- Window --------------------------------------------------------------------------------------
 
-local BUY_COLUMNS = { { "Cheapest", 96 }, { "Pay up to", 96 }, { "Buy", 56 }, { "Sell at", 96 }, { "Profit", 96 } }
-local SELL_COLUMNS = { { "Cheapest", 96 }, { "List at", 96 }, { "Have", 56 }, { "Worth", 96 }, { "Do this", 96 } }
+local BUY_COLUMNS = { { "Price now", 96 }, { "Pay up to", 96 }, { "Buy", 56 }, { "Sell at", 96 }, { "Profit", 96 } }
+local SELL_COLUMNS = { { "Price now", 96 }, { "List at", 96 }, { "Have", 56 }, { "Worth", 96 }, { "Do this", 96 } }
 
 local function RenderFlip()
     if not frame then return end
@@ -154,6 +160,13 @@ local function RenderFlip()
         panel.button:Hide()
     end
     if stoppable then panel.stop:Show() else panel.stop:Hide() end
+end
+
+local function StatusText()
+    local age = Data.Age()
+    if not age then return "|cffff5555No market data|r" end
+    local text = "Better Price Tracker: " .. Ago(age)
+    return age > Data.LATE and "|cffff5555" .. text .. "|r" or text
 end
 
 local function Render()
@@ -197,8 +210,7 @@ local function Render()
     end
     if #rows == 0 then empty:SetText(message or "") empty:Show() else empty:Hide() end
 
-    local age = Data.Age()
-    status:SetText(age and ("Market data: " .. Ago(age)) or "|cffff5555No market data|r")
+    status:SetText(StatusText())
     local parts = {}
     if #rows > 0 then
         parts[1] = string.format("%d-%d of %d", offset + 1, math.min(#rows, offset + VISIBLE), #rows)
@@ -247,7 +259,6 @@ function AMT.Refresh()
     if not ready then
         rows, message, tooDear, unknown = {}, why, 0, 0
         Render()
-        if Data.NeedsRead() then Data.Read(AMT.Refresh) end
         return
     end
     if tab == "sell" then
@@ -263,8 +274,11 @@ function AMT.Refresh()
             message = "Nothing worth buying costs less than the gold you have."
         elseif dear > 0 then
             message = "Nothing worth buying costs less than your limit per item.\nRaise the limit with the Spend up to button."
+        elseif Data.SalesHours() < Data.MIN_SALES_HOURS then
+            message = string.format("Better Price Tracker's recorder has %d of the %d hours of sales needed to say what sells well.\nLeave it running, then /reload.",
+                Data.SalesHours(), Data.MIN_SALES_HOURS)
         else
-            message = "Nothing is cheap enough to resell safely right now.\nScan the auction house with AuctionMaster and this list updates."
+            message = "Nothing is cheap enough to resell safely right now.\nPrices are new every hour while Better Price Tracker's recorder runs: /reload to read them."
         end
         Render()
     end)
@@ -297,6 +311,34 @@ local function TakeLimit()
     if limitBox and limitBox:HasFocus() then limitBox:ClearFocus() end
 end
 
+local VERDICTS = { buy = "buy", vendor = "sell it to a vendor", now = "sell now", sell = "sell", wait = "wait" }
+local GREEN, RED, GREY, WHITE, YELLOW = { 0.1, 1, 0.1 }, { 1, 0.13, 0.13 }, { 0.6, 0.6, 0.6 }, { 1, 1, 1 }, { 1, 0.82, 0 }
+
+local function Line(tooltip, left, right, color, leftColor)
+    local l, r = leftColor or WHITE, color or WHITE
+    tooltip:AddDoubleLine(left, right, l[1], l[2], l[3], r[1], r[2], r[3])
+end
+
+-- Whether TSM agrees with the advice and with the price, on one line.
+local function AddOpinion(tooltip, id)
+    local other = Advice.Opinion(id)
+    if not other then
+        Line(tooltip, "TSM:", "no opinion", GREY)
+        return
+    end
+    local parts, differs = {}, other.sameVerdict == false or other.samePrice == false
+    if other.sameVerdict ~= nil then
+        parts[1] = other.sameVerdict and "agrees on the advice" or "disagrees, says " .. VERDICTS[other.verdict]
+    end
+    if other.samePrice ~= nil then
+        parts[#parts + 1] = (other.samePrice and "agrees on the price" or "disagrees on the price") .. " (" .. Money(other.price) .. ")"
+    else
+        parts[#parts + 1] = "price " .. Money(other.price)
+    end
+    if other.sameVerdict and other.samePrice then parts = { "agrees on advice and price (" .. Money(other.price) .. ")" } end
+    Line(tooltip, "TSM:", table.concat(parts, ", "), differs and RED or GREEN)
+end
+
 local function Tooltip(self)
     local row = self.row
     if not row then return end
@@ -312,10 +354,10 @@ local function Tooltip(self)
             GameTooltip:AddLine(string.format("2. Sell them to any vendor for %s each.", Money(row.sellAt)), 1, 0.82, 0, true)
         else
             GameTooltip:AddLine(string.format("1. Buy up to %d, paying at most %s each.", row.count, Money(row.buyMax)), 1, 0.82, 0, true)
-            GameTooltip:AddLine(string.format("2. List them at about %s each, or more if the cheapest listing is higher.", Money(row.sellAt)), 1, 0.82, 0, true)
+            GameTooltip:AddLine(string.format("2. List them at about %s each, or more if the price now is higher.", Money(row.sellAt)), 1, 0.82, 0, true)
             GameTooltip:AddLine(string.format("3. Not sold after %d days? Take the going price.", Advice.HOLD_DAYS), 1, 0.82, 0, true)
         end
-        GameTooltip:AddLine(string.format("The cheapest was %s, seen %s; %s listed in all. Not every one is at that price.", Money(row.price), Ago(row.age), row.listed or "?"), 1, 1, 1, true)
+        GameTooltip:AddLine(string.format("The cheapest 15%% cost %s each on average, seen %s; %s listed in all.", Money(row.price), Ago(row.age), row.listed or "?"), 1, 1, 1, true)
         GameTooltip:AddLine("At the auction house, Flip looks up the live price, then buys with one more click. Bought it yourself? Click Bought, and When to sell keeps track of it.", 0.6, 0.6, 0.6, true)
     else
         GameTooltip:AddLine(row.why, 1, 0.82, 0, true)
@@ -329,9 +371,10 @@ local function Tooltip(self)
         if row.slow then GameTooltip:AddLine("It sells slowly, so list only a few at a time.", 1, 0.6, 0.2, true) end
     end
     if plan then
-        GameTooltip:AddLine(string.format("The cheapest listing was at %s or more on %d of the last %d days. About %.0f sell per day.",
+        GameTooltip:AddLine(string.format("Its price was at %s or more on %d of the %d days known. About %.0f sell per day.",
             Money(plan.sellAt), plan.reached, plan.known, plan.sold), 1, 1, 1, true)
     end
+    AddOpinion(GameTooltip, row.id)
     GameTooltip:AddLine("Shift-click links the item.", 0.6, 0.6, 0.6)
     GameTooltip:Show()
 end
@@ -500,7 +543,8 @@ local function CreateWindow()
     limitParts = { limitLabel, limitBox, reset }
 
     status = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-    status:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -16, -38)
+    status:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -16, -32)
+    status:SetJustifyH("RIGHT")
 
     headers = {}
     local itemHeader = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
@@ -577,18 +621,37 @@ end
 local shown = {}
 local function AddItemLines(tooltip, id)
     if shown[tooltip] or AMT.quiet or not id or not Data.Ready() then return end
-    local plan = Advice.Plan(id)
-    if not plan then return end
+    local plan, price, listed = Advice.Plan(id), Data.Current(id)
+    if not (plan or price) then return end
     shown[tooltip] = true
-    local vendor = Advice.VendorPrice(id)
-    if vendor and vendor >= plan.sellAt * (1 - Advice.CUT) then
-        tooltip:AddLine(string.format("FGA: a vendor pays %s, more than reselling would", Money(vendor)), 1, 0.82, 0)
-    elseif plan.safe then
-        tooltip:AddLine(string.format("FGA: pay up to %s, sell at %s", Money(plan.buyMax), Money(plan.sellAt)), 1, 0.82, 0)
-    else
-        tooltip:AddLine(string.format("FGA: sell at %s. Risky to resell: %s", Money(plan.sellAt),
-            plan.sells and "its price jumps around" or "it sells slowly"), 1, 0.82, 0)
+    local verdict, vendor = Advice.Verdict(id), Advice.VendorPrice(id)
+    Line(tooltip, "FGA market data",
+        price and string.format("%s in AH", Thousands(listed)) or "None in AH", WHITE, YELLOW)
+    if plan then Line(tooltip, "Usual price, each:", Money(plan.usual)) end
+    if price then Line(tooltip, "Price now, each:", Money(price)) end
+    if plan then
+        local slow = not plan.sells
+        if Data.SoldPerDay(id) then
+            Line(tooltip, "Sells:", string.format("about %s a day%s", Thousands(plan.sold), slow and ", slowly" or ""), slow and RED or GREEN)
+        else
+            Line(tooltip, "Sells:", "not known yet", GREY)
+        end
+        if price then
+            local percent = math.floor((price / plan.usual - 1) * 100 + 0.5)
+            Line(tooltip, "Vs. usual price:", percent == 0 and "the same" or string.format("%d%% %s", math.abs(percent), percent > 0 and "higher" or "lower"))
+        end
+        if vendor and vendor >= plan.sellAt * (1 - Advice.CUT) then
+            Line(tooltip, "A vendor pays more:", Money(vendor), YELLOW)
+        elseif plan.safe then
+            Line(tooltip, "Pay up to, sell at:", Money(plan.buyMax) .. ", " .. Money(plan.sellAt), YELLOW)
+        else
+            Line(tooltip, Data.SoldPerDay(id) and "Sell at (risky to resell):" or "Sell at:", Money(plan.sellAt), YELLOW)
+        end
     end
+    if verdict then
+        Line(tooltip, "Advice:", (VERDICTS[verdict]:gsub("^%l", string.upper)), verdict == "wait" and YELLOW or GREEN)
+    end
+    AddOpinion(tooltip, id)
     tooltip:Show()
 end
 
@@ -626,11 +689,9 @@ events:SetScript("OnEvent", function(_, event, name, success)
         db.flipLimit = tonumber(db.flipLimit)
         db.flipSpent = type(db.flipSpent) == "table" and db.flipSpent or {}
         HookTooltips()
-        local api = AuctionMaster and AuctionMaster.API
-        if api and api.AddDataChangeListener then api.AddDataChangeListener(RefreshSoon) end
     elseif event == "PLAYER_ENTERING_WORLD" then
         -- After the loading screen, so the first look and the tooltips don't have to wait.
-        C_Timer.After(5, function() Data.Read(AMT.Refresh) end)
+        C_Timer.After(5, AMT.Refresh)
     elseif event == "AUCTION_HOUSE_SHOW" then
         if db and db.auto and not (frame and frame:IsShown()) then
             openedHere = true
