@@ -89,8 +89,8 @@ local function Resells(plan, price, vendor)
         and plan.sellAt * (1 - Advice.CUT) > (vendor or 0) or false
 end
 
-local function Judge(plan, price, vendor)
-    if Resells(plan, price, vendor) or (vendor and price < vendor) then return "buy" end
+local function Judge(plan, price, vendor, selling)
+    if not selling and (Resells(plan, price, vendor) or (vendor and price < vendor)) then return "buy" end
     if vendor and vendor >= math.max(price, plan and plan.sellAt or 0) * (1 - Advice.CUT) then return "vendor" end
     if not plan then return nil end
     if price >= plan.usual * Advice.HIGH then return "now" end
@@ -108,8 +108,9 @@ Advice.SAME_PRICE = 0.15 -- prices this close count as agreeing: the two sources
 
 -- What TSM, the less accurate one, makes of an item: its verdict and price, and whether each agrees (nil where one of
 -- the two has none). Only to be shown, never to act on. How well it sells is only known from Better Price Tracker, so
--- that part is the same for both. Nil without TSM or its price.
-function Advice.Opinion(id)
+-- that part is the same for both. With row, a row of When to sell, it is about selling and goes by what the row says to
+-- do. Nil without TSM or its price.
+function Advice.Opinion(id, row)
     local other, usual = AMT.Second.Prices(id)
     if not other then return nil end
     local price, plan, vendor = Data.Current(id), Advice.Plan(id), Advice.VendorPrice(id)
@@ -119,7 +120,8 @@ function Advice.Opinion(id)
         theirs = sellAt >= 1 and { usual = usual, sellAt = sellAt, buyMax = buyMax, safe = plan and plan.safe } or nil
     end
     local mine = price and Judge(plan, price, vendor)
-    local opinion = { verdict = Judge(theirs, other, vendor), price = other }
+    if row then mine = price and not row.held and row.action or nil end -- TSM doesn't know how long you held it
+    local opinion = { verdict = Judge(theirs, other, vendor, row ~= nil), price = other }
     if mine and opinion.verdict then
         local function Side(verdict) return verdict == "now" and "sell" or verdict end -- both say to sell
         opinion.sameVerdict = Side(mine) == Side(opinion.verdict)
@@ -129,19 +131,22 @@ function Advice.Opinion(id)
 end
 
 Advice.CONFIDENCE_DAYS = 30
--- How often a price was reached within a week, in percent, by the share of the last 30 days it was at that or more
--- (rows, in fifths) and by how far it is over the price now (columns: not at all, up to 15%, up to 30%, more). From
--- the recorder's daily prices of 5,980 items at one auction house, 2026-12-30.
+-- How often a price was reached within a week, in percent, by the share of the 30 days before that it was at that or
+-- more (rows: never, then in fifths) and by how far it is over the price now (columns: not at all, up to 15%, up to
+-- 30%, more). From the recorder's daily prices of 5,980 items at one auction house, 2026-12-30.
 local REACHED = {
-    { 73, 58, 45, 29 },
-    { 88, 77, 68, 57 },
-    { 93, 84, 77, 67 },
-    { 94, 87, 81, 72 },
-    { 97, 87, 83, 77 },
+    { 43, 36, 27, 15 },
+    { 69, 58, 50, 37 },
+    { 85, 73, 65, 53 },
+    { 94, 80, 74, 63 },
+    { 93, 83, 76, 68 },
+    { 97, 84, 79, 71 },
 }
+local HIGH, MEDIUM = 84, 64
 
 -- How far Better Price Tracker backs a price to sell at: "high", "medium" or "low"; on how many of how many days it was
--- at that or more; and what lowered it: "cheap" (you would give it away) or "slow" (it sells slowly). Nil when it
+-- at that or more; and what lowered it: "vendor" (one pays more), "cheap" (it is
+-- worth more, also when the price is down for the moment) or "slow" (it sells slowly). Nil when it
 -- doesn't know the item well enough.
 function Advice.Confidence(id, price)
     local plan = Advice.Plan(id)
@@ -156,12 +161,15 @@ function Advice.Confidence(id, price)
         end
     end
     if known < Advice.MIN_DAYS then return nil end
-    if price < math.min(now, plan.usual) * (1 - Advice.SAME_PRICE) then return "low", reached, known, "cheap" end
-    local over = price / now
-    local chance = REACHED[math.min(5, math.floor(reached / known * 5) + 1)][over <= 1 and 1 or over <= 1.15 and 2 or over <= 1.3 and 3 or 4]
+    local vendor = Advice.VendorPrice(id)
+    if vendor and vendor >= price * (1 - Advice.CUT) then return "low", reached, known, "vendor" end
+    if price < plan.usual * (1 - Advice.SAME_PRICE) then return "low", reached, known, "cheap" end
+    local over, share = price / now, reached / known
+    local chance = REACHED[reached == 0 and 1 or math.min(6, math.floor(share * 5) + 2)][over <= 1 and 1 or over <= 1.15 and 2 or over <= 1.3 and 3 or 4]
     local slow = Data.SoldPerDay(id) ~= nil and not plan.sells
+    if share < 0.4 then chance = math.min(chance, HIGH - 1) end -- the price now may be a short spike
     if slow then chance = chance - 20 end -- one level lower
-    return chance >= 84 and "high" or chance >= 64 and "medium" or "low", reached, known, slow and "slow" or nil
+    return chance >= HIGH and "high" or chance >= MEDIUM and "medium" or "low", reached, known, slow and "slow" or nil
 end
 
 -- A row of What to buy, or nil. budget is the most to spend on one item, in copper. The second
@@ -218,6 +226,7 @@ function Advice.Sell(id, count, bought, live)
         row.action, row.price, row.why = "sell", price, "At about its usual price: a fair time to sell."
     else
         local held = bought and math.floor((AMT.Now() - bought.at) / 86400) or 0
+        row.held = held >= Advice.HOLD_DAYS or nil
         if held >= Advice.HOLD_DAYS and vendor and vendor >= price * (1 - Advice.CUT) then
             row.action, row.price = "vendor", vendor
             row.why = string.format("Held for %d days without reaching the sell price, and a vendor now pays more than the going price.", held)
@@ -229,7 +238,7 @@ function Advice.Sell(id, count, bought, live)
             row.why = string.format("%.0f%% under its usual price. Wait until the price now is at the price shown.", (1 - price / plan.usual) * 100)
         end
     end
-    row.slow = row.action ~= "vendor" and plan ~= nil and not plan.sells
+    row.slow = row.action ~= "vendor" and plan ~= nil and not plan.sells and Data.SoldPerDay(id) ~= nil
     row.worth = math.floor(row.price * count * (row.action == "vendor" and 1 or 1 - Advice.CUT))
     row.order = ORDER[row.action]
     return row
@@ -250,6 +259,7 @@ function Advice.SortSell(rows)
 end
 
 local PER_FRAME = 400
+local FRAME_MS = 8 -- and no longer than this, or the game stutters
 local run = 0
 
 -- Go through the whole auction house a piece at a time; done(rows, tooDear) gets the buys, best
@@ -259,11 +269,14 @@ function Advice.FindBuys(budget, done)
     local mine, ids, at, rows, tooDear = run, Data.Ids(), 1, {}, 0
     local function tick()
         if mine ~= run then return end
-        for i = at, math.min(#ids, at + PER_FRAME - 1) do
-            local row, dear = Advice.Buy(ids[i], budget)
+        local started = debugprofilestop and debugprofilestop() or 0 -- in ms
+        for _ = 1, PER_FRAME do
+            if at > #ids then break end
+            local row, dear = Advice.Buy(ids[at], budget)
             if row then rows[#rows + 1] = row elseif dear then tooDear = tooDear + 1 end
+            at = at + 1
+            if at % 10 == 0 and debugprofilestop and debugprofilestop() - started > FRAME_MS then break end
         end
-        at = at + PER_FRAME
         if at <= #ids then
             if C_Timer and C_Timer.After then C_Timer.After(0, tick) else tick() end
             return

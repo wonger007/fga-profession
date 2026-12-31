@@ -5,7 +5,9 @@ local _, AMT = ...
 --   prices       hour -> 64 texts of ",item:price:units,"; the price is the average of the cheapest 15% of units
 --   daily        item -> its price of each day up to the day "last", with a comma after each, empty if unknown
 --   salesMarket  hour -> 64 texts of ",item:sold," (estimated)
---   salesItem    item -> { "hour:sold:surely sold:listed,", ... }, more exact, for a few items
+--                (0 when none sold; an item missing in an hour wasn't followed, so its sales are unknown)
+--   salesItem    item -> { "hour:sold:surely sold:listed,", ... }, more exact, for a few items; the first text holds
+--                the last 30 days, the others what is older
 -- An item is in text number item % 64 + 1. Hours and days count from 1970, in UTC.
 AMT.Data = {}
 local Data = AMT.Data
@@ -20,6 +22,7 @@ local REGIONS = { "us", nil, "eu" }
 local data, newest       -- the recorder's table for your auction house, and its newest full hour
 local prices = {}        -- [itemId] = { price, units } at that hour
 local days = {}          -- [itemId] = { its days, how many of them are known }
+local soldPerDay = {}    -- [itemId] = how many sell in a day, false if unknown
 local looked = false
 
 -- The auction house by rule set and faction, as the recorder numbers them.
@@ -51,7 +54,7 @@ local function Look()
     looked = true
     local found = Darnast_BPTData
     if found == nil then return end
-    if type(found) ~= "table" or found.schema ~= SCHEMA or type(found.prices) ~= "table" then
+    if type(found) ~= "table" or found.schema ~= SCHEMA or type(found.region) ~= "string" or type(found.prices) ~= "table" then
         Data.problem = "Better Price Tracker's data has a new format. FGA Market needs an update to read it."
         return
     end
@@ -145,9 +148,7 @@ function Data.SalesHours()
     return math.min(hours, Data.MIN_SALES_HOURS)
 end
 
--- How many sell in a day, from the last week's hours; nil while too few are known.
-function Data.SoldPerDay(id)
-    if not Data.Ready() then return nil end
+local function CountSales(id)
     local from, sold = newest - 7 * 24, {}
     for hour, texts in pairs(type(data.salesMarket) == "table" and data.salesMarket or {}) do
         local text = IsCount(hour) and hour > from and type(texts) == "table" and texts[id % 64 + 1]
@@ -162,6 +163,12 @@ function Data.SoldPerDay(id)
     end
     local total, hours = 0, 0
     for _, count in pairs(sold) do total, hours = total + count, hours + 1 end
-    if hours < Data.MIN_SALES_HOURS then return nil end
-    return total / hours * 24
+    return hours >= Data.MIN_SALES_HOURS and total / hours * 24 or nil
+end
+
+-- How many sell in a day, from the last week's hours; nil while too few are known.
+function Data.SoldPerDay(id)
+    if not Data.Ready() then return nil end
+    if soldPerDay[id] == nil then soldPerDay[id] = CountSales(id) or false end
+    return soldPerDay[id] or nil
 end

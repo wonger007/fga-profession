@@ -346,14 +346,14 @@ local function AddConfidence(tooltip, id)
         Line(tooltip, "Confidence:", "not known, too few days of prices", GREY)
         return
     end
-    local reason = why == "cheap" and "Better Price Tracker says it's worth more"
+    local reason = why == "cheap" and "Better Price Tracker says it's worth more" or why == "vendor" and "a vendor pays more"
         or string.format("that price or more on %d of %d days%s", reached, known, why == "slow" and ", but it sells slowly" or "")
     Line(tooltip, "Confidence:", CONFIDENCE[level]:gsub("|r", "") .. ": " .. reason .. "|r")
 end
 
 -- Whether TSM agrees with the advice and with the price, on one line.
-local function AddOpinion(tooltip, id)
-    local other = Advice.Opinion(id)
+local function AddOpinion(tooltip, id, row)
+    local other = Advice.Opinion(id, row)
     if not other then
         Line(tooltip, "TSM:", "no opinion", GREY)
         return
@@ -368,7 +368,8 @@ local function AddOpinion(tooltip, id)
         parts[#parts + 1] = "price " .. Money(other.price)
     end
     if other.sameVerdict and other.samePrice then parts = { "agrees on advice and price (" .. Money(other.price) .. ")" } end
-    Line(tooltip, "TSM:", table.concat(parts, ", "), differs and RED or GREEN)
+    Line(tooltip, "TSM:", table.concat(parts, ", "),
+        differs and RED or (other.sameVerdict or other.samePrice) and GREEN or GREY)
 end
 
 local function Tooltip(self)
@@ -403,11 +404,11 @@ local function Tooltip(self)
         if row.slow then GameTooltip:AddLine("It sells slowly, so list only a few at a time.", 1, 0.6, 0.2, true) end
     end
     if plan then
-        GameTooltip:AddLine(string.format("Its price was at %s or more on %d of the %d days known. About %.0f sell per day.",
-            Money(plan.sellAt), plan.reached, plan.known, plan.sold), 1, 1, 1, true)
+        GameTooltip:AddLine(string.format("Its price was at %s or more on %d of the %d days known. %s", Money(plan.sellAt), plan.reached, plan.known,
+            Data.SoldPerDay(row.id) and string.format("About %.0f sell per day.", plan.sold) or "How many sell isn't known yet."), 1, 1, 1, true)
     end
     if tab == "sell" then AddConfidence(GameTooltip, row.id) end
-    AddOpinion(GameTooltip, row.id)
+    AddOpinion(GameTooltip, row.id, tab == "sell" and row or nil)
     GameTooltip:AddLine("Shift-click links the item.", 0.6, 0.6, 0.6)
     GameTooltip:Show()
 end

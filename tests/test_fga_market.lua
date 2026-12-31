@@ -127,6 +127,7 @@ local function Login(options)
         assert(loadfile(root .. "/" .. name .. ".lua"))("fga-market", addon)
     end
     Darnast_BPTData = options.data
+    if options.data == "none" then Darnast_BPTData = nil end
     if options.data == nil then Darnast_BPTData = Recorded(options.items or HERB, options.recorded) end
     TSM_API = options.tsm and { GetCustomPriceValue = function(source, item)
         local values = assert(options.tsm[tonumber(item:match("^i:(%d+)$"))], "unknown item") -- it raises errors too
@@ -270,15 +271,11 @@ end)
 Test("without the right recording it says what to do", function()
     for text, options in pairs({
         ["follows another auction house"] = { recorded = { house = 111 } }, ["new format"] = { recorded = { schema = 2 } },
-        ["Start Better Price Tracker's recorder"] = { data = false }, ["has no prices yet"] = { data = { schema = 1, region = "us", house = 114, prices = {} } },
+        ["Start Better Price Tracker's recorder"] = { data = "none" }, ["has no prices yet"] = { data = { schema = 1, region = "us", house = 114, prices = {} } },
     }) do
         local addon = Login(options)
-        if options.data == false then
-            Darnast_BPTData = nil
-            addon = Login({ data = false })
-        end
         Open(addon)
-        assert(Shows(text) or options.data == false and Shows("new format"), text)
+        assert(Shows(text), text)
         Open(addon, "sell")
         HoverEveryRow()
     end
@@ -289,7 +286,9 @@ Test("without the right recording it says what to do", function()
 end)
 
 Test("odd recordings raise no error", function()
-    for _, data in ipairs({ 5, {}, { schema = 1, region = "us", house = 114, prices = { [math.floor(now / 3600)] = { full = 1, rows = { ",100:5:1,", 7 } } } } }) do
+    local full = { full = 1, rows = { [100 % 64 + 1] = ",100:5:1," } }
+    for _, data in ipairs({ 5, {}, { schema = 1, house = 114, prices = { [math.floor(now / 3600)] = full } },
+            { schema = 1, region = "us", house = 114, prices = { [math.floor(now / 3600)] = full }, salesMarket = { [math.floor(now / 3600)] = 7, x = {} }, salesItem = 3 }, { schema = 1, region = "us", house = 114, prices = { [math.floor(now / 3600)] = { full = 1, rows = { ",100:5:1,", 7 } } } } }) do
         local addon = Login({ data = data, bags = { { itemID = 100 } } })
         Open(addon)
         Open(addon, "sell")
@@ -376,6 +375,14 @@ Test("confidence in a price comes from Better Price Tracker", function()
     addon = Login({ items = { { id = 100, price = 850, usual = 1000 } } })
     assert(Level(1000) == "medium" or Level(1000) == "high")
     assert(Level(2000) == "low")
+    local function Priced(now, price, vendor)
+        return Login({ items = { { id = 100, price = now, usual = 1000 } }, vendor = { [100] = vendor } }).Advice.Confidence(100, price)
+    end
+    assert(select(4, Priced(100, 100)) == "cheap") -- the price is down for the moment: don't give it away
+    level, reached = Priced(2000, 2000)
+    assert(level == "low" and reached == 0) -- a spike it never had before
+    level, reached, known, why = Priced(1000, 1000, 960)
+    assert(level == "low" and why == "vendor")
     -- slow sellers are one level lower, and unknown items have none
     addon = Login({ items = { { id = 100, price = 1000, usual = 1000, sold = 0 } } })
     level, reached, known, why = addon.Advice.Confidence(100, 1000)
@@ -410,6 +417,47 @@ Test("When to sell has TSM's price and its confidence, What to buy doesn't", fun
     assert(Shows("TSM price") and Shows("low|r"))
     Open(addon, "buy")
     assert(not Shows("TSM price") and not Shows("low|r"))
+end)
+
+Test("on When to sell, TSM's opinion is about selling, and compared with what the row says", function()
+    local function Line(options)
+        local addon = Login(options)
+        Open(addon, "sell")
+        GameTooltip = CreateFrame()
+        HoverEveryRow()
+        for _, line in ipairs(GameTooltip.lines) do
+            line = line:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+            if line:find("^TSM: ") then return line end
+        end
+    end
+    local function At(price, tsm, bought) return Line({ items = { { id = 100, price = price, usual = 1000 } }, tsm = { [100] = tsm }, bags = { { itemID = 100 } }, bought = bought }) end
+    assert(At(600, { DBMinBuyout = 690, DBMarket = 900 }) == "TSM: agrees on advice and price (6s 90c)", At(600, { DBMinBuyout = 690, DBMarket = 900 }))
+    local held = At(600, { DBMinBuyout = 600, DBMarket = 1000 }, { [100] = { price = 500, count = 1, at = LONG_AGO } })
+    assert(held == "TSM: agrees on the price (6s 00c)", held) -- sold for the time held, which TSM doesn't know
+end)
+
+Test("nothing is called a slow seller before its sales are known", function()
+    local bags = { { itemID = 100 } }
+    assert(Login({ recorded = { salesHours = 5 }, bags = bags }).Advice.Sell(100, 1).slow == false)
+    assert(Login({ items = { { id = 100, price = 600, usual = 1000, sold = 0 } }, bags = bags }).Advice.Sell(100, 1).slow == true)
+end)
+
+Test("a long search for bargains is spread over frames and finds the same", function()
+    local items = {}
+    for id = 100, 200 do items[#items + 1] = { id = id, price = id % 7 == 0 and 600 or 1000, usual = 1000 } end
+    local function Found()
+        local found
+        Login({ items = items }).Advice.FindBuys(1e9, function(rows) found = #rows end)
+        local frames = 1
+        while not found do frames = frames + 1 pump(1) end
+        return found, frames
+    end
+    local all, quick = Found()
+    local clock = 0
+    debugprofilestop = function() clock = clock + 5 return clock end
+    local again, slow = Found()
+    debugprofilestop = nil
+    assert(all == 14 and again == all and quick == 1 and slow > 1, all .. " " .. again .. " " .. quick .. " " .. slow)
 end)
 
 Test("TSM never changes the advice", function()
