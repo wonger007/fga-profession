@@ -27,13 +27,6 @@ ESCAPES = {"n": "\n", "t": "\t", "r": "\r"}
 class LuaTable(dict):
     """A Lua table: positional values under 1, 2, 3, ..."""
 
-    def seq(self) -> list:
-        out, i = [], 1
-        while i in self:
-            out.append(self[i])
-            i += 1
-        return out
-
 
 def _unquote(raw: str) -> str:
     return re.sub(r"\\(.)", lambda m: ESCAPES.get(m.group(1), m.group(1)), raw[1:-1], flags=re.DOTALL)

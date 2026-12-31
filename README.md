@@ -3,7 +3,7 @@
 Two World of Warcraft: Forever addons that work on their own or together (FGA is short for Forever Guide Assistance):
 
 - **FGA Market** (`fga-market/`): what to buy at the auction house, the most to pay, and when to sell it, from Better Price Tracker's prices, with TSM as a second opinion. Open it with `/fga`.
-- **FGA Guides** (`fga-guides/`): RestedXP guides for quest leveling in every zone and for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
+- **FGA Guides** (`fga-guides/`): RestedXP guides for quest leveling by zone, for every dungeon's quests, and for every profession, Lockpicking, Camping and Library Books (the last four based on [wow-professions.com/forever](https://www.wow-professions.com/forever/)). Crafting guides also say when to buy materials.
 
 ## FGA Market
 
@@ -12,7 +12,6 @@ Two World of Warcraft: Forever addons that work on their own or together (FGA is
 1. Install and enable **Better Price Tracker** and its Windows recorder. In the recorder, choose your own auction house (region, realm type and faction), start recording, and enable the addon it makes, **Better Price Tracker - Local Data**.
 2. Optional, for a second opinion: **TradeSkillMaster** (TSM) and **TradeSkillMaster_AppHelper**, kept up to date by the TSM desktop app.
 3. Copy the `fga-market/` folder into your WoW `Interface/AddOns/` directory.
-   Before version 1.4.0 the folder was called `fga-auctionmaster/`: delete that one, or both use `/fga`.
 4. Restart WoW and type `/fga`.
 
 **Better Price Tracker decides.** Its recorder gets new prices about every hour while it runs; the game reads them at login and after `/reload`. The price now is the average of the cheapest 15% of the units listed, and the usual price comes from its daily prices.
@@ -57,11 +56,11 @@ The crafting guides give this advice at their first trainer step:
 
 The price itself matters more than the day. Hover over a material: **Vs. usual price** says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
 
-**Where this comes from:** the daily prices of common materials in AuctionMaster's US and EU data, 16 auction houses, 5 to 23 December 2026, each day compared with the week around it. That covers only two weekends, so treat it as a hint and check it again once there is more data. A day there runs from 22:00 to 22:00 UTC, so "Saturday" starts on Friday evening.
+**Where this comes from:** the daily prices of common materials at 16 US and EU auction houses, from FGA Market's earlier price source (AuctionMaster), 5 to 23 December 2026, each day compared with the week around it. That covers only two weekends, so treat it as a hint and check it again once there is more data. A day there runs from 22:00 to 22:00 UTC, so "Saturday" starts on Friday evening.
 
 ## FGA Guides
 
-### Installation
+### Install
 
 1. Make sure [RestedXP Guides (`RXPGuides`)](https://github.com/RestedXP/RXPGuides) is installed in `Interface/AddOns/RXPGuides/`.
 2. Copy (or symlink) the `fga-guides/` folder into your WoW `Interface/AddOns/` directory:
@@ -75,7 +74,6 @@ The price itself matters more than the day. Hover over a material: **Vs. usual p
      Dungeons_Horde.lua
      Dungeons_Alliance.lua
    ```
-   Before version 1.14.6 the folder was called `RXPGuides_ForeverProfessions/`: delete that one, or both load the same guides.
 3. Restart WoW (or run `/reload` if the folder already existed), ensure **FGA Guides** is enabled in AddOns, and open **FGA Zone Leveling**, **FGA Dungeon Quests** or **FGA Professions** in the RestedXP guide menu (under **Available Guides**).
 
 ### Zone leveling and dungeon quests
@@ -97,7 +95,7 @@ Steps say how many of something you need ("Bring 10 Rough Dynamite"), as far as 
 
 Where a quest's own text names a cave, mine, building or landmark, the step starts with it ("In the Jangolode Mine: Kill 4 Kobold Digger"), as the arrow can't show that a spot is inside something. A step without one is not always in the open: the quest's text may simply not say. Quest givers get the same: the town, and the inn, tower or cellar where that is known ("Talk to Alba Fairmoon in Sentinel Hill, in the inn"). "In or next to the inn" means the spot is close to the innkeeper, but not known to be inside. Floors come from quests, public guides and, for the people of Classic, their height in the CMaNGOS database. For people new in WoW: Forever nobody has published heights, so without a floor in the text they may still be up or down.
 
-RestedXP shows no arrow to a place on the other continent, or while you are inside a dungeon. Where the next step may be across the sea, a travel step points to the nearest boat or zeppelin instead. It stays for all the steps over there, so also when you open a guide again halfway, and goes away once you are there. The first step of every guide names its zone ("Start in: Westfall"), and so does each step that goes on in another zone ("Next stop: Duskwood"). `scripts/travel.py` adds all this to every guide when the plugin is built, so it isn't in the `.txt` files. Where a step names the next zone, it also names the nearest flight point, with its zone (`Camp Mojache, Feralas`). That is the nearest in a straight line within the zone, or in a neighboring zone with a road in; the guides don't know which flight points your character has. For Zephras Isle, the Darkspear Islands and Shen'dralas none is known yet.
+RestedXP shows no arrow to a place on the other continent, or while you are inside a dungeon. Where the next step may be across the sea, a travel step points to the nearest boat or zeppelin instead. It stays for all the steps over there, so also when you open a guide again halfway, and goes away once you are there. The first step of every guide names its zone ("Start in: Westfall"), and so does each step that goes on in another zone ("Next stop: Duskwood"). `scripts/travel.py` adds all this to every guide when the addon is built, so it isn't in the `.txt` files. Where a step names the next zone, it also names the nearest flight point, with its zone (`Camp Mojache, Feralas`). That is the nearest in a straight line within the zone, or in a neighboring zone with a road in; the guides don't know which flight points your character has. For Zephras Isle, the Darkspear Islands and Shen'dralas none is known yet.
 
 The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
 
@@ -117,7 +115,7 @@ Their plain-text source files live directly under `guides/horde/` and `guides/al
   - Lockpicking (1–300, `<< Horde Rogue` / `<< Alliance Rogue`).
   - Camping & Campfire Kits (Basic/Journeyman/Expert Campfire Kits + Tier 1–3 camp items & crafting station blueprints).
   - Cozy Sleeping Bag (from level 14: the six-quest chain in order, with the way between the zones).
-  - Library Book Locator (all 40 unique deduplicated books across Kalimdor & Eastern Kingdoms, omitting redundant duplicate spawns such as the Loch Modan copy of *Rumi of Gnomeregan*, routed geographically to Owen Thadd in Undercity or Garion Wendell in Stormwind City).
+  - Library Book Locator (all 40 books across Kalimdor & Eastern Kingdoms, leaving out second copies such as the Loch Modan copy of *Rumi of Gnomeregan*, routed geographically to Owen Thadd in Undercity or Garion Wendell in Stormwind City).
 
 ### Updating When Game or Addon Versions Change
 
@@ -133,12 +131,12 @@ If WoW flags the addon as **Out of Date** after a client update:
    ## Interface: 11509, 16001
    ## Interface-Classic: 11509
    ```
-   Replace or append the new 5-digit interface number, and bump `## Version:` (e.g., `1.5.1`).
+   Replace or append the new 5-digit interface number, and bump `## Version:`.
 3. Do the same in `fga-market/fga-market.toc`, which has only an `## Interface:` line.
 4. Re-copy both addon folders into `Interface/AddOns/` (not needed if symlinked) and restart WoW.
 
 #### 2. When `RXPGuides` updates
-Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RXPGuides` will **not** overwrite it. If a major `RXPGuides` update renames a guide tag or directive:
+Because FGA Guides is an addon of its own (`## Dependencies: RXPGuides`), updating `RXPGuides` will **not** overwrite it. If a major `RXPGuides` update renames a guide tag or directive:
 1. Check `GuideLoader.lua` and `functions.lua` in `RestedXP/RXPGuides`.
 2. Update the affected `.txt` files in `guides/`.
 3. Rebuild and validate (see below).
@@ -146,7 +144,7 @@ Because this is a standalone plugin (`## Dependencies: RXPGuides`), updating `RX
 #### 3. When editing guide steps or routes
 1. Edit the source `.txt` files under `guides/horde/` or `guides/alliance/` (never edit the generated `.lua` files directly).
 2. Increment `#version <N>` in any modified guide header so `RXPGuides` prefers the updated version over any cached guide data.
-3. Rebuild the plugin Lua files and run the validator:
+3. Rebuild the addon's Lua files and run the validator:
    ```bash
    python3 scripts/build_plugin.py
    python3 scripts/validate_guides.py
@@ -172,7 +170,7 @@ Validates every `.txt` guide file (headers, the order of accepting, doing and tu
 python3 scripts/validate_guides.py
 ```
 
-Tests of FGA Market's advice and window, outside the game with stand-ins for WoW's functions (any Lua from 5.1 on):
+Tests of FGA Market's advice, Flip and window, outside the game with stand-ins for WoW's functions (any Lua from 5.1 on):
 
 ```bash
 lua tests/test_fga_market.lua

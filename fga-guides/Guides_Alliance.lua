@@ -485,7 +485,7 @@ step
 -- Source: guides/alliance/01-300_Blacksmithing_Alliance.txt
 RXPGuides.RegisterGuide([[
 #forever
-#version 4
+#version 5
 #group FGA Professions
 #subgroup Blacksmithing
 #guideKind profession
@@ -560,7 +560,7 @@ step
     *140-175: 40x Green Iron Bracers (240 Iron Bar, 40 Green Dye)
     *175-180: 8x Solid Grinding Stone (32 Solid Stone) — keep (if you have Plans: Mithril Spurs, craft 129 total to 185 and skip next)
     *180-185: 28x Solid Sharpening Stone (28 Solid Stone)
-    *185-195: 15x Golden Scale Bracers (75 Steel Bar, 30 Heavy Grinding Stone) — Alliance: keep 6 if choosing Armorsmithing
+    *185-195: 15x Golden Scale Bracers (75 Steel Bar, 30 Heavy Grinding Stone) — keep 6 if choosing Armorsmithing
     *195-210: 17x Mithril Plate Pants (204 Mithril Bar)
     .skill blacksmithing,210 >>Level Blacksmithing to 210
 step

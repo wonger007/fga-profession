@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate plain-text RestedXP (#forever) guide files, the fga-guides plugin and the fga-market addon."""
+"""Validate plain-text RestedXP (#forever) guide files and the fga-guides and fga-market addons."""
 
 from __future__ import annotations
 
@@ -17,8 +17,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
 ADDON_DIR = ROOT / "fga-guides"
 TOC_FILE = ADDON_DIR / "fga-guides.toc"
-FGA_DIR = ROOT / "fga-market"
-FGA_TOC = FGA_DIR / "fga-market.toc"
+MARKET_DIR = ROOT / "fga-market"
+MARKET_TOC = MARKET_DIR / "fga-market.toc"
 
 VALID_ZONES = {
     "Mulgore",
@@ -636,7 +636,7 @@ def main() -> int:
     for faction, folder, lua_name in TARGETS:
         lua_path = ADDON_DIR / lua_name
         if not lua_path.is_file():
-            all_errors.append(f"missing generated plugin file: {lua_path}")
+            all_errors.append(f"missing generated addon file: {lua_path}")
         else:
             expected = render_faction_lua(faction, folder)
             actual = lua_path.read_text(encoding="utf-8")
@@ -647,27 +647,27 @@ def main() -> int:
             if luac_bin:
                 all_errors.extend(luac_syntax_errors(luac_bin, lua_path))
 
-    if not FGA_TOC.is_file():
-        all_errors.append(f"missing fga-market TOC: {FGA_TOC}")
+    if not MARKET_TOC.is_file():
+        all_errors.append(f"missing fga-market TOC: {MARKET_TOC}")
     else:
-        fga_toc_lines = FGA_TOC.read_text(encoding="utf-8").splitlines()
-        if not any(re.match(r"^## Interface:\s*\d+", line) for line in fga_toc_lines):
-            all_errors.append(f"{FGA_TOC}: missing valid '## Interface:' line")
-        if "## OptionalDeps: Darnast_BPTData, TradeSkillMaster" not in fga_toc_lines:
-            all_errors.append(f"{FGA_TOC}: missing '## OptionalDeps: Darnast_BPTData, TradeSkillMaster'")
+        market_toc_lines = MARKET_TOC.read_text(encoding="utf-8").splitlines()
+        if not any(re.match(r"^## Interface:\s*\d+", line) for line in market_toc_lines):
+            all_errors.append(f"{MARKET_TOC}: missing valid '## Interface:' line")
+        if "## OptionalDeps: Darnast_BPTData, TradeSkillMaster" not in market_toc_lines:
+            all_errors.append(f"{MARKET_TOC}: missing '## OptionalDeps: Darnast_BPTData, TradeSkillMaster'")
         for lua_name in ("Data.lua", "Second.lua", "Advice.lua", "Flip.lua", "UI.lua"):
-            if lua_name not in fga_toc_lines:
-                all_errors.append(f"{FGA_TOC}: does not list {lua_name}")
+            if lua_name not in market_toc_lines:
+                all_errors.append(f"{MARKET_TOC}: does not list {lua_name}")
                 continue
-            fga_lua = FGA_DIR / lua_name
-            if not fga_lua.is_file():
-                all_errors.append(f"missing fga-market Lua file: {fga_lua}")
+            market_lua = MARKET_DIR / lua_name
+            if not market_lua.is_file():
+                all_errors.append(f"missing fga-market Lua file: {market_lua}")
             elif luac_bin:
-                all_errors.extend(luac_syntax_errors(luac_bin, fga_lua))
+                all_errors.extend(luac_syntax_errors(luac_bin, market_lua))
 
-        listed = [line for line in fga_toc_lines if line.endswith(".lua")]
+        listed = [line for line in market_toc_lines if line.endswith(".lua")]
         if listed != ["Data.lua", "Second.lua", "Advice.lua", "Flip.lua", "UI.lua"]:
-            all_errors.append(f"{FGA_TOC}: must load Data.lua, Second.lua, Advice.lua, Flip.lua, UI.lua in that order, got {listed}")
+            all_errors.append(f"{MARKET_TOC}: must load Data.lua, Second.lua, Advice.lua, Flip.lua, UI.lua in that order, got {listed}")
 
     if all_errors:
         for err in all_errors:
