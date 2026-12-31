@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate plain-text RestedXP (#forever) guide files, the fga-guides plugin and the fga-auctionmaster addon."""
+"""Validate plain-text RestedXP (#forever) guide files, the fga-guides plugin and the fga-auction addon."""
 
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES_DIR = ROOT / "guides"
 ADDON_DIR = ROOT / "fga-guides"
 TOC_FILE = ADDON_DIR / "fga-guides.toc"
-FGA_DIR = ROOT / "fga-auctionmaster"
-FGA_TOC = FGA_DIR / "fga-auctionmaster.toc"
+FGA_DIR = ROOT / "fga-auction"
+FGA_TOC = FGA_DIR / "fga-auction.toc"
 
 VALID_ZONES = {
     "Mulgore",
@@ -634,7 +634,7 @@ def main() -> int:
                 all_errors.extend(luac_syntax_errors(luac_bin, lua_path))
 
     if not FGA_TOC.is_file():
-        all_errors.append(f"missing fga-auctionmaster TOC: {FGA_TOC}")
+        all_errors.append(f"missing fga-auction TOC: {FGA_TOC}")
     else:
         fga_toc_lines = FGA_TOC.read_text(encoding="utf-8").splitlines()
         if not any(re.match(r"^## Interface:\s*\d+", line) for line in fga_toc_lines):
@@ -647,7 +647,7 @@ def main() -> int:
                 continue
             fga_lua = FGA_DIR / lua_name
             if not fga_lua.is_file():
-                all_errors.append(f"missing fga-auctionmaster Lua file: {fga_lua}")
+                all_errors.append(f"missing fga-auction Lua file: {fga_lua}")
             elif luac_bin:
                 all_errors.extend(luac_syntax_errors(luac_bin, fga_lua))
 
@@ -671,7 +671,7 @@ def main() -> int:
     print(
         f"OK: validated {len(files)} guides (Horde: {len(guides_by_faction['Horde'])}, "
         f"Alliance: {len(guides_by_faction['Alliance'])}), fga-guides and "
-        f"fga-auctionmaster. {lua_note}."
+        f"fga-auction. {lua_note}."
     )
     return 0
 

@@ -13,7 +13,7 @@ step
     .goto Darnassus,49.8,36.6,-1
     >>Talk to |cRXP_FRIENDLY_Stephen Ryback|r (Stormwind City), |cRXP_FRIENDLY_Daryl Riknussun|r (Ironforge), or |cRXP_FRIENDLY_Alegorn|r (Darnassus)
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-225): 55 Raw Brilliant Smallfish (or Slitherskin Mackerel), 55 Raw Rainbow Fin Albacore (or Longjaw Mud Snapper), 53 Raw Bristle Whisker Catfish, 28 Tangy Clam Meat, 55 Raptor Flesh (or Raw Mithril Head Trout), 83 Hot Spices
     *Shopping list (225-300): 12 Giant Egg, 10 Zesty Clam Meat, 20 Alterac Swiss (Ben Trias in Stormwind), 72 Raw Spotted Yellowtail (or Raw Redgill), 18 Raw Nightfin Snapper, 18 Refreshing Spring Water
     .maxskill cooking,75 >>Learn Apprentice Cooking

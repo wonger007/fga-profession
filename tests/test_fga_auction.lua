@@ -1,7 +1,7 @@
--- Tests of the fga-auctionmaster addon outside the game: loads it with stand-ins for WoW's frames and item
+-- Tests of the fga-auction addon outside the game: loads it with stand-ins for WoW's frames and item
 -- functions and small made-up price data, then checks the advice and the window.
--- Run from the repository's top folder: lua tests/test_fga_auctionmaster.lua
-local root = arg[1] or "fga-auctionmaster"
+-- Run from the repository's top folder: lua tests/test_fga_auction.lua
+local root = arg[1] or "fga-auction"
 unpack = unpack or table.unpack
 
 local now = 1000000000
@@ -121,10 +121,10 @@ local function Login(options)
     options = options or {}
     timers, frames, asked, highestBag = {}, {}, {}, 0
     vendor, bags, gold = options.vendor or {}, options.bags or {}, options.gold or 10000000
-    FGAAuctionMasterDB = { bought = { us114 = options.bought } }
+    FGAAuctionDB = { bought = { us114 = options.bought } }
     local addon = {}
     for _, name in ipairs({ "Data", "Second", "Advice", "Flip", "UI" }) do
-        assert(loadfile(root .. "/" .. name .. ".lua"))("fga-auctionmaster", addon)
+        assert(loadfile(root .. "/" .. name .. ".lua"))("fga-auction", addon)
     end
     Darnast_BPTData = options.data
     if options.data == nil then Darnast_BPTData = Recorded(options.items or HERB, options.recorded) end
@@ -132,7 +132,7 @@ local function Login(options)
         local values = assert(options.tsm[tonumber(item:match("^i:(%d+)$"))], "unknown item") -- it raises errors too
         return values[source]
     end } or nil
-    Fire("ADDON_LOADED", "fga-auctionmaster")
+    Fire("ADDON_LOADED", "fga-auction")
     Fire("PLAYER_ENTERING_WORLD")
     pump()
     return addon
@@ -237,7 +237,7 @@ end)
 
 Test("with all your gold as the limit, the message does not say to raise it", function()
     local addon = Login({ gold = 100 })
-    FGAAuctionMasterDB.share = 100
+    FGAAuctionDB.share = 100
     Open(addon)
     assert(Shows("costs less than the gold you have") and not Shows("Raise the limit"))
 end)
@@ -455,10 +455,10 @@ Test("/fga with anything unknown prints the commands", function()
     Login()
     local printed, original = nil, print
     print = function(text) printed = text end
-    local ok, problem = pcall(SlashCmdList.FGAAUCTIONMASTER, "?")
+    local ok, problem = pcall(SlashCmdList.FGAAUCTION, "?")
     print = original
     assert(ok, problem)
-    assert(SLASH_FGAAUCTIONMASTER1 == "/fga" and printed and printed:find("/fga buy", 1, true))
+    assert(SLASH_FGAAUCTION1 == "/fga" and printed and printed:find("/fga buy", 1, true))
 end)
 
 -- Flip: a made-up auction house that notes what it is asked to do and answers only when a test says so. ----------
@@ -517,7 +517,7 @@ local function AtTheHouse(options, tab)
     live = options.live or { { 600, 5 }, { 700, 3 }, { 2000, 9 } }
     local addon = Login(options)
     addonFlip = addon.Flip
-    FGAAuctionMasterDB.flipLimit = options.limit
+    FGAAuctionDB.flipLimit = options.limit
     Fire("AUCTION_HOUSE_SHOW")
     pump()
     addon.Open(tab or "buy")
@@ -525,7 +525,7 @@ local function AtTheHouse(options, tab)
     timers = {}
     return addon
 end
-local function Note() return FGAAuctionMasterDB.bought.us114 and FGAAuctionMasterDB.bought.us114[100] end
+local function Note() return FGAAuctionDB.bought.us114 and FGAAuctionDB.bought.us114[100] end
 
 Test("Flip buys only after a second click, and only up to the price to pay", function()
     AtTheHouse({})
@@ -594,7 +594,7 @@ Test("the limit holds back what Flip buys, and counts what it spent", function()
     Press("Flip") Answer() Press("Buy 2")
     Fire("COMMODITY_PRICE_UPDATED", 600, 1200)
     Fire("COMMODITY_PURCHASE_SUCCEEDED")
-    assert(FGAAuctionMasterDB.flipSpent.us114 == 1200 and Shows("Flip spent"))
+    assert(FGAAuctionDB.flipSpent.us114 == 1200 and Shows("Flip spent"))
     Answer()
     assert(Shows("Your Flip limit has") and not Button("Buy "))
     Press("Reset")
@@ -605,7 +605,7 @@ end)
 Test("a limit lowered while an offer is shown stops the purchase", function()
     AtTheHouse({})
     Press("Flip") Answer()
-    FGAAuctionMasterDB.flipLimit = 100
+    FGAAuctionDB.flipLimit = 100
     Press("Buy 8")
     assert(Count("start") == 0 and Shows("over your Flip limit"))
 end)
@@ -618,7 +618,7 @@ Test("the limit is read as gold, or as gold, silver and copper; nonsense keeps t
             { "lots", 4000, "40s" }, { "5,000", 4000, "40s" }, { "0", 0, "0" }, { "", nil, "none" } }) do
         box.text = case[1]
         box.scripts.OnEnterPressed(box)
-        assert(FGAAuctionMasterDB.flipLimit == case[2] and box.text == case[3], case[1])
+        assert(FGAAuctionDB.flipLimit == case[2] and box.text == case[3], case[1])
     end
 end)
 
@@ -660,7 +660,7 @@ Test("what you buy elsewhere after an unanswered purchase isn't counted for Flip
         Unanswered()
         between()
         Fire("COMMODITY_PURCHASE_SUCCEEDED")
-        assert(not Note() and not FGAAuctionMasterDB.flipSpent.us114)
+        assert(not Note() and not FGAAuctionDB.flipSpent.us114)
     end
 end)
 
@@ -682,7 +682,7 @@ Test("a limit typed but not entered counts when you click", function()
         if frame.scripts.OnEnterPressed then frame.text, frame.focus = "1s", true end
     end
     Press("Buy 8")
-    assert(FGAAuctionMasterDB.flipLimit == 100 and Count("start") == 0)
+    assert(FGAAuctionDB.flipLimit == 100 and Count("start") == 0)
 end)
 
 Test("listings that are still coming in are waited for", function()
@@ -889,10 +889,10 @@ Test("in any order of events, Flip buys only what was clicked, keeps the limit a
                 if Count("confirm") > confirms then assert(quote <= shown, "paid more than shown") paid = quote end
             elseif did == 9 then
                 -- The game reports a purchase only when one was made: ours, if it was confirmed.
-                local spent = FGAAuctionMasterDB.flipSpent.us114 or 0
+                local spent = FGAAuctionDB.flipSpent.us114 or 0
                 if paid > 0 then
                     Fire("COMMODITY_PURCHASE_SUCCEEDED")
-                    local more = (FGAAuctionMasterDB.flipSpent.us114 or 0) - spent
+                    local more = (FGAAuctionDB.flipSpent.us114 or 0) - spent
                     assert(more == 0 or more == paid, "counted what it didn't pay")
                     if more > 0 then bought = bought + 1 end
                     paid = 0
@@ -912,7 +912,7 @@ Test("in any order of events, Flip buys only what was clicked, keeps the limit a
                 if offered then assert(now == offered, "an offer changed by itself") waited = waited + 1 end
             elseif random(4) == 1 then Fire("AUCTION_HOUSE_CLOSED") Fire("AUCTION_HOUSE_SHOW") end
             assert(did == 6 or did == 7 or Orders() == before, "ordered without a click")
-            local spent = FGAAuctionMasterDB.flipSpent.us114 or 0
+            local spent = FGAAuctionDB.flipSpent.us114 or 0
             assert(not limit or spent <= limit, "over the limit")
             assert(addon.Flip.State() ~= "", "nothing said")
         end

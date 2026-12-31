@@ -52,7 +52,7 @@ local function Look()
     local found = Darnast_BPTData
     if found == nil then return end
     if type(found) ~= "table" or found.schema ~= SCHEMA or type(found.prices) ~= "table" then
-        Data.problem = "Better Price Tracker's data has a new format. FGA AuctionMaster needs an update to read it."
+        Data.problem = "Better Price Tracker's data has a new format. FGA Auction needs an update to read it."
         return
     end
     local region = REGIONS[GetCurrentRegion and GetCurrentRegion() or 0]

@@ -348,7 +348,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Tel'Athir|r (Stormwind City), |cRXP_FRIENDLY_Vosur Brakthel|r (Ironforge), or |cRXP_FRIENDLY_Milla Fairancora|r (Darnassus)
     *When to buy materials: herbs are usually cheapest at the weekend, Saturday most (10-20% under the week's average), and dearest around Thursday. Stock up on Saturday, or on Friday evening in the US.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 82 Peacebloom, 55 Silverleaf, 50 Mageroyal, 54 Earthroot, 60 Briarthorn, 10 Stranglekelp, 40 Firefin Snapper, 155 Empty Vial
     .maxskill alchemy,75 >>Learn Apprentice Alchemy
     .target Tel'Athir
@@ -507,7 +507,7 @@ step
     >>Start in: |cRXP_PICK_Ironforge|r or |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Groum Stonebeard|r (Ironforge) or |cRXP_FRIENDLY_Dane Lindgren|r (Stormwind City)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Buy a Blacksmith Hammer (5956) from the nearby Blacksmithing Supply vendor (Thurgrum Deepforge / Kaita Deepforge)
     *Shopping list (1-140): 198 Rough Stone, 14 Silver Bar, 120 Coarse Stone, 258 Bronze Bar, 90 Heavy Stone
     .buy 5956,1 >>Buy a Blacksmith Hammer
@@ -631,7 +631,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Stephen Ryback|r (Stormwind City), |cRXP_FRIENDLY_Daryl Riknussun|r (Ironforge), or |cRXP_FRIENDLY_Alegorn|r (Darnassus)
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-225): 55 Raw Brilliant Smallfish (or Slitherskin Mackerel), 55 Raw Rainbow Fin Albacore (or Longjaw Mud Snapper), 53 Raw Bristle Whisker Catfish, 28 Tangy Clam Meat, 55 Raptor Flesh (or Raw Mithril Head Trout), 83 Hot Spices
     *Shopping list (225-300): 12 Giant Egg, 10 Zesty Clam Meat, 20 Alterac Swiss (Ben Trias in Stormwind), 72 Raw Spotted Yellowtail (or Raw Redgill), 18 Raw Nightfin Snapper, 18 Refreshing Spring Water
     .maxskill cooking,75 >>Learn Apprentice Cooking
@@ -764,7 +764,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Betty Quin|r (Stormwind City), |cRXP_FRIENDLY_Thonys Pillarstone|r (Ironforge), or |cRXP_FRIENDLY_Lalina Summermoon|r (Darnassus)
     *When to buy materials: no day of the week is reliably cheaper for dust and essences, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Buy 1 Copper Rod (6217) and 20 Mote of Magic (247786) from the nearby Enchanting Supply vendor
     *Shopping list (1-150): 256 Strange Dust (or 292 Lesser Magic Essence + 23 Simple Wood), 1 Silver Rod, 1 Shadowgem, 4 Lesser Magic Essence, 3 Strange Dust
     .buy 6217,1 >>Buy Copper Rod
@@ -929,7 +929,7 @@ step
     >>Start in: |cRXP_PICK_Ironforge|r or |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r (Ironforge, recommended — Expert trainer is here too) or |cRXP_FRIENDLY_Sprite Jumpsprocket|r (Stormwind City)
     *When to buy materials: stone and bars are usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Buy a Blacksmith Hammer (5956) from the nearby Engineering/Blacksmithing Supply vendor
     *Shopping list (1-150): 56 Rough Stone, 62 Copper Bar, 45 Linen Cloth, 51 Coarse Stone, 5 Silver Bar (or 30 Light Leather + 10 Tigerseye), 80 Bronze Bar, 25 Weak Flux, 10 Moss Agate, 40 Heavy Stone, 15 Wool Cloth
     .buy 5956,1 >>Buy a Blacksmith Hammer
@@ -1055,7 +1055,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Shaina Fuller|r (Stormwind City), |cRXP_FRIENDLY_Nissa Firestone|r (Ironforge), or |cRXP_FRIENDLY_Dannelor|r (Darnassus)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-225): 180 Linen Cloth (or 86 Peacebloom + 32 Linen), 163 Wool Cloth (or 12 Wool + 54 Spider Ichor + 31 Bruiseweed), 141 Silk Cloth, 19 Mageweave Cloth
     *Shopping list (225-300): 89 Mageweave Cloth, 71 Runecloth
     .maxskill firstaid,75 >>Learn Apprentice First Aid
@@ -1458,7 +1458,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Randal Worth|r (Stormwind City), |cRXP_FRIENDLY_Gretta Finespindle|r (Ironforge), or |cRXP_FRIENDLY_Darianna|r (Darnassus)
     *When to buy materials: leather is usually a little cheaper on Saturday (about 4%). Nice to have, but not worth waiting days for.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 105 Ruined Leather Scraps, 247 Light Leather, 10 Light Hide, 152 Medium Leather, 20 Medium Hide, 25 Heavy Hide, 105 Salt, 124 Coarse Thread, 72 Fine Thread, 20 Gray Dye
     .maxskill leatherworking,75 >>Learn Apprentice Leatherworking
     .target Randal Worth
@@ -1910,7 +1910,7 @@ step
     >>Start in: |cRXP_PICK_Stormwind City|r or |cRXP_PICK_Ironforge|r or |cRXP_PICK_Darnassus|r
     >>Talk to |cRXP_FRIENDLY_Lawrence Schneider|r (Stormwind City), |cRXP_FRIENDLY_Uthrar Threx|r (Ironforge), or |cRXP_FRIENDLY_Trianna|r (Darnassus)
     *When to buy materials: cloth costs about the same every day of the week, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Shopping list (1-150): 60 Linen Cloth, 111 Wool Cloth, 220 Silk Cloth, 30 Heavy Leather, 115 Mageweave Cloth, 28 Coarse Thread, 82 Fine Thread, 10 Blue Dye
     .maxskill tailoring,75 >>Learn Apprentice Tailoring
     .target Lawrence Schneider
@@ -2429,7 +2429,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Stephen Ryback|r in the Pig and Whistle Tavern (Old Town)
     .maxskill cooking,75 >>Learn Apprentice Cooking from Stephen Ryback
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     .target Stephen Ryback
     .skill cooking,50,1
 step

@@ -41,7 +41,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Aska Mistrunner|r (Thunder Bluff), |cRXP_FRIENDLY_Eunice Burch|r (Undercity), or |cRXP_FRIENDLY_Zamja|r (Orgrimmar)
     .maxskill cooking,75 >>Learn Apprentice Cooking
     *When to buy materials: no day of the week is reliably cheaper for fish and meat, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     .target Aska Mistrunner
     .target Eunice Burch
     .target Zamja

@@ -13,7 +13,7 @@ step
     .goto Darnassus,58.6,15.6,-1
     >>Talk to |cRXP_FRIENDLY_Betty Quin|r (Stormwind City), |cRXP_FRIENDLY_Thonys Pillarstone|r (Ironforge), or |cRXP_FRIENDLY_Lalina Summermoon|r (Darnassus)
     *When to buy materials: no day of the week is reliably cheaper for dust and essences, so go by the price, not the day.
-    *Good price right now? With FGA AuctionMaster, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
+    *Good price right now? With FGA Auction, hover over the material: "Vs. usual price" says how far under or over its usual price it is. Lower: buy. Higher: wait if you can.
     *Buy 1 Copper Rod (6217) and 20 Mote of Magic (247786) from the nearby Enchanting Supply vendor
     *Shopping list (1-150): 256 Strange Dust (or 292 Lesser Magic Essence + 23 Simple Wood), 1 Silver Rod, 1 Shadowgem, 4 Lesser Magic Essence, 3 Strange Dust
     .buy 6217,1 >>Buy Copper Rod
