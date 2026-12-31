@@ -17,27 +17,11 @@ step
     .accept 99079 >>Accept Longwalker Malah
     .target Brave Wildrunner
 step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .accept 764 >>Accept The Venture Co.
-    .target Morin Cloudstalker
-    *Only if you have done The Ravaged Caravan (751, in the 1-5 guide)
-    .isQuestTurnedIn 751
-    .maxlevel 15
-step
     .goto Mulgore,57.62,63.18
     >>Talk to |cRXP_FRIENDLY_Malah Longwind|r
     .turnin 99079 >>Turn in Longwalker Malah
     .accept 99081 >>Accept Grim Tidings
     .target Malah Longwind
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 759 >>Accept Wildmane Totem << Tauren
-    .target Mull Thunderhorn
-    *Only if you have done Thunderhorn Cleansing (758, in the 1-5 guide)
-    .isQuestTurnedIn 758
-    .maxlevel 15
 step
     .goto Mulgore,46.68,63.83
     >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r in Bloodhoof Village
@@ -56,61 +40,75 @@ step
     .turnin 99101 >>Turn in Our Ancient Enemy
     .target Baine Bloodhoof
 step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .accept 99080 >>Accept Drive Them Out
-    .target Baine Bloodhoof
-    .maxlevel 16
-step
     .goto Mulgore,33.10,54.80
     >>Open |cRXP_PICK_Forge|r. Loot 5 |cRXP_LOOT_Broken Tools|r (Dwarven Digging)
     .complete -746,1
     .isOnQuest 746
     .maxlevel 13
 step
-    .goto Mulgore,34.31,43.29
-    >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
-    .accept 773 >>Accept Rite of Wisdom
-    .target Seer Wiserunner
-    *Only if you have done Rite of Vision (772, in the 1-5 guide)
-    .isQuestTurnedIn 772
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .turnin -746,1 >>Turn in Dwarven Digging
+    .target Baine Bloodhoof
 step
-    .goto Mulgore,56.98,34.55
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Raintotem|r
-    .accept 833 >>Accept A Sacred Burial (level 7)
-    .target Lorekeeper Raintotem
+    .goto Mulgore,46.67,63.38
+    >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
+    .xp 7
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .accept 99080 >>Accept Drive Them Out
+    .target Baine Bloodhoof
+    .maxlevel 16
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .accept 759 >>Accept Wildmane Totem << Tauren
+    .target Mull Thunderhorn
+    *Only if you have done Thunderhorn Cleansing (758, in the 1-5 guide)
+    .isQuestTurnedIn 758
     .maxlevel 15
 step
-    .goto Mulgore,58.31,30.70
-    >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
-    .turnin 773 >>Turn in Rite of Wisdom
-    .target Ancestral Spirit
-    .isOnQuest 773
-step
-    .goto Mulgore,58.31,30.70
-    >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
-    .accept 775 >>Accept Journey into Thunder Bluff
-    .target Ancestral Spirit
-    .isQuestTurnedIn 773
-step
-    .goto Mulgore,57.96,30.92
-    >>At Red Rocks: Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
-    .complete -833,1
-    .mob Bristleback Interloper
-    .isOnQuest 833
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .accept 764 >>Accept The Venture Co.
+    .target Morin Cloudstalker
+    *Only if you have done The Ravaged Caravan (751, in the 1-5 guide)
+    .isQuestTurnedIn 751
     .maxlevel 15
 step
-    .goto Mulgore,56.98,34.55
-    >>Talk to |cRXP_FRIENDLY_Lorekeeper Raintotem|r
-    .turnin -833,1 >>Turn in A Sacred Burial
-    .target Lorekeeper Raintotem
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .accept 765 >>Accept Supervisor Fizsprocket
+    .target Morin Cloudstalker
+    *Only if you have done The Ravaged Caravan (751, in the 1-5 guide)
+    .isQuestTurnedIn 751
+    .maxlevel 17
 step
-    .goto Mulgore,60.63,48.47
-    >>Kill 14 |cRXP_ENEMY_Venture Co. Worker|r (The Venture Co.)
-    .complete -764,1
-    .mob Venture Co. Worker
-    .isOnQuest 764
+    .goto Mulgore,60.33,60.49
+    >>Kill |cRXP_ENEMY_Herak the Pillager|r. Loot |cRXP_LOOT_Herak's Head|r (Drive Them Out)
+    +Drive Them Out: part 3 done
+    .mob Herak the Pillager
+    .isOnQuest 99080
+    .maxlevel 16
+step << Tauren
+    .goto Mulgore,60.88,62.45
+    >>Kill |cRXP_ENEMY_Prairie Wolf Alpha|r. Loot 8 |cRXP_LOOT_Prairie Alpha Tooth|r (Wildmane Totem)
+    .complete -759,1
+    .mob Prairie Wolf Alpha
+    .isOnQuest 759
     .maxlevel 15
+step
+    .goto Mulgore,62.92,60.80
+    >>Kill 4 |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
+    >>Kill 6 |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
+    .complete -99080,1
+    .complete -99080,2
+    .complete -99080,3
+    .mob Galak Outrunner
+    .mob Galak Centaur
+    .isOnQuest 99080
+    .maxlevel 16
 step
     .goto Mulgore,61.19,49.32
     >>Kill |cRXP_ENEMY_Supervisor Fizsprocket|r until you get |cRXP_LOOT_Mulgore Expansion Plans|r, then use it to start the quest
@@ -120,10 +118,24 @@ step
     .accept 98424 >>Accept Fizsprocket's Notes
     .maxlevel 15
 step
+    .goto Mulgore,61.19,49.32
+    >>Kill |cRXP_ENEMY_Supervisor Fizsprocket|r. Loot |cRXP_LOOT_Fizsprocket's Clipboard|r (Supervisor Fizsprocket)
+    .complete -765,1
+    .mob Supervisor Fizsprocket
+    .isOnQuest 765
+    .maxlevel 17
+step
     .goto Mulgore,61.67,47.31
     >>Inside The Venture Co. Mine: Open |cRXP_PICK_Barrens Operations Best Practices|r. Loot |cRXP_LOOT_Barrens Operations Best Practices|r (Fizsprocket's Notes)
     .complete -98424,2
     .isOnQuest 98424
+    .maxlevel 15
+step
+    .goto Mulgore,60.63,48.47
+    >>Kill 14 |cRXP_ENEMY_Venture Co. Worker|r (The Venture Co.)
+    .complete -764,1
+    .mob Venture Co. Worker
+    .isOnQuest 764
     .maxlevel 15
 step
     .goto Mulgore,59.31,47.14
@@ -141,31 +153,17 @@ step
     .isOnQuest 98424
     .maxlevel 15
 step
-    .goto Mulgore,62.92,60.80
-    >>Kill 4 |cRXP_ENEMY_Galak Outrunner|r (Drive Them Out)
-    >>Kill 6 |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
-    *Drive Them Out has more parts after this
-    +Done here
-    .mob Galak Outrunner
-    .mob Galak Centaur
-    .isOnQuest 99080
-    .maxlevel 16
-step << Tauren
-    .goto Mulgore,60.88,62.45
-    >>Kill |cRXP_ENEMY_Prairie Wolf Alpha|r. Loot 8 |cRXP_LOOT_Prairie Alpha Tooth|r (Wildmane Totem)
-    .complete -759,1
-    .mob Prairie Wolf Alpha
-    .isOnQuest 759
-    .maxlevel 15
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin -98424,1 >>Turn in Fizsprocket's Notes
+    .target Morin Cloudstalker
 step
-    .goto Mulgore,60.33,60.49
-    >>Kill |cRXP_ENEMY_Herak the Pillager|r. Loot |cRXP_LOOT_Herak's Head|r (Drive Them Out)
-    .complete -99080,1
-    .complete -99080,2
-    .complete -99080,3
-    .mob Herak the Pillager
-    .isOnQuest 99080
-    .maxlevel 16
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .accept 98427 >>Accept Ceasing Operations
+    .target Morin Cloudstalker
+    .isQuestTurnedIn 98424
+    .maxlevel 17
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
@@ -175,8 +173,9 @@ step
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin -98424,1 >>Turn in Fizsprocket's Notes
+    .turnin -765,1 >>Turn in Supervisor Fizsprocket
     .target Morin Cloudstalker
+    .isOnQuest 765
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
@@ -190,101 +189,13 @@ step << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 759
     .maxlevel 15
-step << Tauren
-    .goto Mulgore,42.70,24.98
-    >>Cleanse the Wildmane Well (Wildmane Cleansing)
-    .complete -760,1
-    .use 5416
-    .isOnQuest 760
-    .maxlevel 15
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .turnin -760,1 >>Turn in Wildmane Cleansing << Tauren
-    .target Mull Thunderhorn
-    .isOnQuest 760
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 98435 >>Accept Thunderhorn's Report << Tauren
-    .target Mull Thunderhorn
-    .isQuestTurnedIn 760
 step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .turnin -746,1 >>Turn in Dwarven Digging
-    .turnin -99080,1 >>Turn in Drive Them Out
-    .target Baine Bloodhoof
-step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .accept 99082 >>Accept The High Chieftain
-    .target Baine Bloodhoof
-    .isQuestTurnedIn 99080
-step
-    .goto Mulgore,46.03,63.44
-    >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
-    .xp 9
-step
-    .goto Mulgore,46.03,63.44
-    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
-    .accept 861 >>Accept The Hunter's Way (level 10)
-    .target Skorn Whitecloud
-    .maxlevel 15
-step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .accept 765 >>Accept Supervisor Fizsprocket
-    .target Morin Cloudstalker
-    *Only if you have done The Ravaged Caravan (751, in the 1-5 guide)
-    .isQuestTurnedIn 751
-    .maxlevel 17
-step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .accept 98427 >>Accept Ceasing Operations
-    .target Morin Cloudstalker
-    .isQuestTurnedIn 98424
-    .maxlevel 17
-step
-    .goto Mulgore,61.19,49.32
-    >>Kill |cRXP_ENEMY_Supervisor Fizsprocket|r. Loot |cRXP_LOOT_Fizsprocket's Clipboard|r (Supervisor Fizsprocket)
-    .complete -765,1
-    .mob Supervisor Fizsprocket
-    .isOnQuest 765
-    .maxlevel 17
-step
-    .goto Mulgore,56.76,42.75
-    >>Kill |cRXP_ENEMY_Venture Co. Clearclutter|r (elite, bring help). Loot |cRXP_LOOT_Clearcutter Key|r (Ceasing Operations)
-    .complete -98427,1
-    .mob Venture Co. Clearclutter
-    .isOnQuest 98427
-    .maxlevel 17
-step
-    .goto Mulgore,51.08,33.13
-    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
-    .complete -861,1
-    .mob Flatland Prowler
-    .isOnQuest 861
-    .maxlevel 15
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin 775 >>Turn in Journey into Thunder Bluff
-    .target Cairne Bloodhoof
-    .isOnQuest 775
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .accept 776 >>Accept Rites of the Earthmother
-    .target Cairne Bloodhoof
-    .isQuestTurnedIn 775
-    .maxlevel 20
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin -99082 >>Turn in The High Chieftain
-    .target Cairne Bloodhoof
+    .goto Mulgore,34.31,43.29
+    >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
+    .accept 773 >>Accept Rite of Wisdom
+    .target Seer Wiserunner
+    *Only if you have done Rite of Vision (772, in the 1-5 guide)
+    .isQuestTurnedIn 772
 step
     .goto Thunder Bluff,37.75,59.57
     >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
@@ -309,24 +220,110 @@ step
     .mob Windfury Sorceress
     .isOnQuest 744
     .maxlevel 16
+step << Tauren
+    .goto Mulgore,42.70,24.98
+    >>Cleanse the Wildmane Well (Wildmane Cleansing)
+    .complete -760,1
+    .use 5416
+    .isOnQuest 760
+    .maxlevel 15
 step
-    .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
-    .turnin -95349,1 >>Turn in The Earthen Ring if you have it
-    .target Alaana Stormwalker
-    .isOnQuest 95349
-step << Skyborne
-    .goto Mulgore,33.35,22.54
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
-    .accept 95350 >>Accept Welcome to Azeroth << Skyborne
-    .target Alaana Stormwalker
-    *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar
+    .goto Mulgore,56.98,34.55
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Raintotem|r
+    .accept 833 >>Accept A Sacred Burial
+    .target Lorekeeper Raintotem
+    .maxlevel 15
 step
-    .goto Mulgore,51.25,24.82
-    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
-    .complete -776,1
-    .mob Arra'chea
-    .isOnQuest 776
+    .goto Mulgore,57.96,30.92
+    >>At Red Rocks: Kill 8 |cRXP_ENEMY_Bristleback Interloper|r (A Sacred Burial)
+    .complete -833,1
+    .mob Bristleback Interloper
+    .isOnQuest 833
+    .maxlevel 15
+step
+    .goto Mulgore,58.31,30.70
+    >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
+    .turnin 773 >>Turn in Rite of Wisdom
+    .target Ancestral Spirit
+    .isOnQuest 773
+step
+    .goto Mulgore,58.31,30.70
+    >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
+    .accept 775 >>Accept Journey into Thunder Bluff
+    .target Ancestral Spirit
+    .isQuestTurnedIn 773
+step
+    .goto Mulgore,56.98,34.55
+    >>Talk to |cRXP_FRIENDLY_Lorekeeper Raintotem|r
+    .turnin -833,1 >>Turn in A Sacred Burial
+    .target Lorekeeper Raintotem
+step
+    .goto Mulgore,56.76,42.75
+    >>Kill |cRXP_ENEMY_Venture Co. Clearclutter|r (elite, bring help). Loot |cRXP_LOOT_Clearcutter Key|r (Ceasing Operations)
+    .complete -98427,1
+    .mob Venture Co. Clearclutter
+    .isOnQuest 98427
+    .maxlevel 17
+step
+    .goto Mulgore,54.76,64.27
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin -98427,1 >>Turn in Ceasing Operations
+    .target Morin Cloudstalker
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .turnin -760,1 >>Turn in Wildmane Cleansing << Tauren
+    .target Mull Thunderhorn
+    .isOnQuest 760
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .accept 98435 >>Accept Thunderhorn's Report << Tauren
+    .target Mull Thunderhorn
+    .isQuestTurnedIn 760
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .turnin -99080,1 >>Turn in Drive Them Out
+    .target Baine Bloodhoof
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .accept 99082 >>Accept The High Chieftain
+    .target Baine Bloodhoof
+    .isQuestTurnedIn 99080
+step
+    .goto Mulgore,46.03,63.44
+    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
+    .turnin -770 >>Turn in The Demon Scarred Cloak
+    .target Skorn Whitecloud
+step
+    .goto Mulgore,46.03,63.44
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step
+    .goto Mulgore,46.03,63.44
+    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
+    .accept 861 >>Accept The Hunter's Way
+    .target Skorn Whitecloud
+    .maxlevel 15
+step
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin -99082 >>Turn in The High Chieftain
+    .target Cairne Bloodhoof
+step
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin 775 >>Turn in Journey into Thunder Bluff
+    .target Cairne Bloodhoof
+    .isOnQuest 775
+step
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .accept 776 >>Accept Rites of the Earthmother
+    .target Cairne Bloodhoof
+    .isQuestTurnedIn 775
     .maxlevel 20
 step
     .goto Thunder Bluff,78.62,28.56
@@ -341,34 +338,44 @@ step << Tauren
     .target Arch Druid Hamuul Runetotem
     .isOnQuest 98435
 step
+    .goto Mulgore,51.25,24.82
+    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
+    .complete -776,1
+    .mob Arra'chea
+    .isOnQuest 776
+    .maxlevel 20
+step
+    .goto Mulgore,51.08,33.13
+    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
+    .complete -861,1
+    .mob Flatland Prowler
+    .isOnQuest 861
+    .maxlevel 15
+step
     .goto Thunder Bluff,60.30,51.68
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
     .turnin -776,1 >>Turn in Rites of the Earthmother
     .target Cairne Bloodhoof
     .isOnQuest 776
 step
-    .goto Thunder Bluff,37.75,59.57
-    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
-    .turnin -744,1 >>Turn in Preparation for Ceremony
-    .target Eyahn Eagletalon
-step
     .goto Thunder Bluff,61.54,80.92
     >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
     .turnin -861,1 >>Turn in The Hunter's Way
     .target Melor Stonehoof
 step
-    .goto Mulgore,46.03,63.44
-    >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
-    .turnin -770 >>Turn in The Demon Scarred Cloak
-    .target Skorn Whitecloud
+    .goto Thunder Bluff,37.75,59.57
+    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
+    .turnin -744,1 >>Turn in Preparation for Ceremony
+    .target Eyahn Eagletalon
 step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin -765,1 >>Turn in Supervisor Fizsprocket
-    .target Morin Cloudstalker
-    .isOnQuest 765
-step
-    .goto Mulgore,54.76,64.27
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin -98427,1 >>Turn in Ceasing Operations
-    .target Morin Cloudstalker
+    .goto Mulgore,33.35,22.54
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
+    .turnin -95349,1 >>Turn in The Earthen Ring if you have it
+    .target Alaana Stormwalker
+    .isOnQuest 95349
+step << Skyborne
+    .goto Mulgore,33.35,22.54
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
+    .accept 95350 >>Accept Welcome to Azeroth << Skyborne
+    .target Alaana Stormwalker
+    *Welcome to Azeroth: keep it, you turn it in when you go to Thrall in Orgrimmar

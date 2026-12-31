@@ -94,12 +94,31 @@ step
     .target Seer Graytongue
     .isQuestTurnedIn 755
 step
-    .goto Mulgore,44.41,89.56
+    .goto Mulgore,49.72,89.28
     >>Kill |cRXP_ENEMY_Mountain Cougar|r. Loot 10 |cRXP_LOOT_Mountain Cougar Pelt|r (The Hunt Continues)
     .complete -750,1
     .mob Mountain Cougar
     .isOnQuest 750
     .maxlevel 7
+step
+    .goto Mulgore,56.61,88.70
+    >>Click |cRXP_PICK_Ritual Fire|r
+    .turnin -95805 >>Turn in Grace of An'she and Mu'sha
+step
+    .goto Mulgore,59.80,82.20
+    >>Open |cRXP_PICK_Dirt-stained Map|r until you get |cRXP_LOOT_Dirt-stained Map|r, then use it to start the quest
+    .collect 4851,1,781
+    .use 4851
+    .accept 781 >>Accept Attack on Camp Narache
+    .maxlevel 8
+step
+    .goto Mulgore,58.40,80.88
+    >>In Brambleblade Ravine: Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot 12 |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
+    .complete -757,1
+    .mob Bristleback Quilboar
+    .mob Bristleback Shaman
+    .isOnQuest 757
+    .maxlevel 8
 step
     .goto Mulgore,44.47,77.50
     >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
@@ -112,39 +131,6 @@ step
     .target Grull Hawkwind
     .isQuestTurnedIn 750
     .maxlevel 8
-step
-    .goto Mulgore,51.49,79.36
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot 8 |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
-    >>Kill |cRXP_ENEMY_Battleboar|r. Loot 8 |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
-    .complete -780,1
-    .complete -780,2
-    .mob Battleboar
-    .isOnQuest 780
-    .maxlevel 8
-step
-    .goto Mulgore,58.40,80.88
-    >>In Brambleblade Ravine: Kill |cRXP_ENEMY_Bristleback Quilboar|r or |cRXP_ENEMY_Bristleback Shaman|r. Loot 12 |cRXP_LOOT_Bristleback Belt|r (Rite of Strength)
-    .complete -757,1
-    .mob Bristleback Quilboar
-    .mob Bristleback Shaman
-    .isOnQuest 757
-    .maxlevel 8
-step
-    .goto Mulgore,59.80,82.20
-    >>Open |cRXP_PICK_Dirt-stained Map|r until you get |cRXP_LOOT_Dirt-stained Map|r, then use it to start the quest
-    .collect 4851,1,781
-    .use 4851
-    .accept 781 >>Accept Attack on Camp Narache
-    .maxlevel 8
-step
-    .goto Mulgore,56.61,88.70
-    >>Click |cRXP_PICK_Ritual Fire|r
-    .turnin -95805 >>Turn in Grace of An'she and Mu'sha
-step
-    .goto Mulgore,44.47,77.50
-    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
-    .turnin -780,1 >>Turn in The Battleboars
-    .target Grull Hawkwind
 step
     .goto Mulgore,43.89,76.66
     >>Talk to |cRXP_FRIENDLY_Chief Hawkwind|r at Camp Narache
@@ -168,84 +154,28 @@ step
     .turnin -763 >>Turn in Rites of the Earthmother
     .target Baine Bloodhoof
 step
-    .goto Mulgore,46.67,63.38
+    .goto Mulgore,51.49,79.36
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot 8 |cRXP_LOOT_Battleboar Snout|r (The Battleboars)
+    >>Kill |cRXP_ENEMY_Battleboar|r. Loot 8 |cRXP_LOOT_Battleboar Flank|r (The Battleboars)
+    .complete -780,1
+    .complete -780,2
+    .mob Battleboar
+    .isOnQuest 780
+    .maxlevel 8
+step
+    .goto Mulgore,44.47,77.50
+    >>Talk to |cRXP_FRIENDLY_Grull Hawkwind|r at Camp Narache
+    .turnin -780,1 >>Turn in The Battleboars
+    .target Grull Hawkwind
+step
+    .goto Mulgore,44.18,77.03
     >>|cRXP_WARN_The next quests are for level 3 and up. If you're lower, do another zone of your level first|r
     .xp 3
-step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .accept 767 >>Accept Rite of Vision
-    .target Baine Bloodhoof
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 748 >>Accept Poison Water (level 4) << Tauren
-    .target Mull Thunderhorn
-    .maxlevel 10
-step
-    .goto Mulgore,47.67,62.68
-    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r in Bloodhoof Village
-    .accept 761 >>Accept Swoop Hunting (level 4)
-    .target Harken Windtotem
-    .maxlevel 11
-step
-    .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
-    .turnin 767 >>Turn in Rite of Vision
-    .target Zarlman Two-Moons
-step
-    .goto Mulgore,46.88,61.19
-    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
-    .accept 771 >>Accept Rite of Vision
-    .target Zarlman Two-Moons
-    .maxlevel 12
-step
-    .goto Mulgore,46.93,59.65
-    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r in Bloodhoof Village
-    .accept 96130 >>Accept Chakuyak (level 4)
-    .target Yaw Sharpmane
-    .isQuestTurnedIn 757
-    .maxlevel 10
-step
-    .goto Mulgore,43.81,50.80
-    >>Open |cRXP_PICK_Well Stone|r. Loot 2 |cRXP_LOOT_Well Stone|r (Rite of Vision)
-    .complete -771,1
-    .isOnQuest 771
-    .maxlevel 12
-step
-    .goto Mulgore,38.69,68.60
-    >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot 8 |cRXP_LOOT_Trophy Swoop Quill|r (Swoop Hunting)
-    .complete -761,1
-    .mob Wiry Swoop
-    .isOnQuest 761
-    .maxlevel 11
-step << Tauren
-    .goto Mulgore,39.99,69.50
-    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot 6 |cRXP_LOOT_Prairie Wolf Paw|r (Poison Water)
-    .complete -748,1
-    .mob Prairie Wolf
-    .mob Chakuyak
-    .isOnQuest 748
-    .maxlevel 10
-step
-    .goto Mulgore,39.99,69.50
-    >>Kill |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Chakuyak's Pelt|r (Chakuyak)
-    .complete -96130,1
-    .mob Chakuyak
-    .isOnQuest 96130
-    .maxlevel 10
 step
     .goto Mulgore,44.18,77.03
     >>Talk to |cRXP_FRIENDLY_Brave Windfeather|r on Red Cloud Mesa
     .accept 3376 >>Accept Break Sharptusk!
     .target Brave Windfeather
-    .maxlevel 10
-step << Tauren
-    .goto Mulgore,48.42,81.40
-    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot 4 |cRXP_LOOT_Plainstrider Talon|r (Poison Water)
-    .complete -748,2
-    .mob Plainstrider
-    .isOnQuest 748
     .maxlevel 10
 step
     .goto Mulgore,61.02,78.00
@@ -260,35 +190,49 @@ step
     .turnin -3376,1 >>Turn in Break Sharptusk!
     .target Brave Windfeather
 step
-    .goto Mulgore,48.74,68.60
-    >>Open |cRXP_PICK_Ambercorn|r. Loot 2 |cRXP_LOOT_Ambercorn|r (Rite of Vision)
-    .complete -771,2
-    .isOnQuest 771
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .accept 767 >>Accept Rite of Vision
+    .target Baine Bloodhoof
+step
+    .goto Mulgore,46.88,61.19
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
+    .turnin 767 >>Turn in Rite of Vision
+    .target Zarlman Two-Moons
+step
+    .goto Mulgore,46.88,61.19
+    >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
+    .xp 4
+step
+    .goto Mulgore,46.88,61.19
+    >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
+    .accept 771 >>Accept Rite of Vision
+    .target Zarlman Two-Moons
     .maxlevel 12
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .turnin -748,1 >>Turn in Poison Water << Tauren
-    .target Mull Thunderhorn
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 754 >>Accept Winterhoof Cleansing (level 4) << Tauren
-    .target Mull Thunderhorn
-    .isQuestTurnedIn 748
+step
+    .goto Mulgore,46.93,59.65
+    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r in Bloodhoof Village
+    .accept 96130 >>Accept Chakuyak
+    .target Yaw Sharpmane
+    .isQuestTurnedIn 757
+    .maxlevel 10
+step
+    .goto Mulgore,47.67,62.68
+    >>Talk to |cRXP_FRIENDLY_Harken Windtotem|r in Bloodhoof Village
+    .accept 761 >>Accept Swoop Hunting
+    .target Harken Windtotem
     .maxlevel 11
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .accept 748 >>Accept Poison Water << Tauren
+    .target Mull Thunderhorn
+    .maxlevel 10
 step
     .goto Mulgore,48.35,63.74
     >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r in Bloodhoof Village
-    .accept 99108 >>Accept Sparring Match (level 4)
+    .accept 99108 >>Accept Sparring Match
     .target Krang Stonehoof
-    .maxlevel 11
-step << Tauren
-    .goto Mulgore,51.76,68.43
-    >>Cleanse the Winterhoof Water Well (Winterhoof Cleansing)
-    .complete -754,1
-    .use 5411
-    .isOnQuest 754
     .maxlevel 11
 step
     .goto Mulgore,48.78,63.43
@@ -302,6 +246,71 @@ step
     >>Talk to |cRXP_FRIENDLY_Krang Stonehoof|r in Bloodhoof Village
     .turnin -99108,1 >>Turn in Sparring Match
     .target Krang Stonehoof
+step
+    .goto Mulgore,48.74,68.60
+    >>Open |cRXP_PICK_Ambercorn|r. Loot 2 |cRXP_LOOT_Ambercorn|r (Rite of Vision)
+    .complete -771,2
+    .isOnQuest 771
+    .maxlevel 12
+step << Tauren
+    .goto Mulgore,48.42,81.40
+    >>Kill |cRXP_ENEMY_Plainstrider|r. Loot 4 |cRXP_LOOT_Plainstrider Talon|r (Poison Water)
+    .complete -748,2
+    .mob Plainstrider
+    .isOnQuest 748
+    .maxlevel 10
+step
+    .goto Mulgore,39.99,69.50
+    >>Kill |cRXP_ENEMY_Chakuyak|r. Loot |cRXP_LOOT_Chakuyak's Pelt|r (Chakuyak)
+    .complete -96130,1
+    .mob Chakuyak
+    .isOnQuest 96130
+    .maxlevel 10
+step << Tauren
+    .goto Mulgore,39.99,69.50
+    >>Kill |cRXP_ENEMY_Prairie Wolf|r or |cRXP_ENEMY_Chakuyak|r. Loot 6 |cRXP_LOOT_Prairie Wolf Paw|r (Poison Water)
+    .complete -748,1
+    .mob Prairie Wolf
+    .mob Chakuyak
+    .isOnQuest 748
+    .maxlevel 10
+step
+    .goto Mulgore,38.69,68.60
+    >>Kill |cRXP_ENEMY_Wiry Swoop|r. Loot 8 |cRXP_LOOT_Trophy Swoop Quill|r (Swoop Hunting)
+    .complete -761,1
+    .mob Wiry Swoop
+    .isOnQuest 761
+    .maxlevel 11
+step
+    .goto Mulgore,43.81,50.80
+    >>Open |cRXP_PICK_Well Stone|r. Loot 2 |cRXP_LOOT_Well Stone|r (Rite of Vision)
+    .complete -771,1
+    .isOnQuest 771
+    .maxlevel 12
+step
+    .goto Mulgore,46.93,59.65
+    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r in Bloodhoof Village
+    .turnin -96130,1 >>Turn in Chakuyak
+    .target Yaw Sharpmane
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .turnin -748,1 >>Turn in Poison Water << Tauren
+    .target Mull Thunderhorn
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .accept 754 >>Accept Winterhoof Cleansing << Tauren
+    .target Mull Thunderhorn
+    .isQuestTurnedIn 748
+    .maxlevel 11
+step << Tauren
+    .goto Mulgore,51.76,68.43
+    >>Cleanse the Winterhoof Water Well (Winterhoof Cleansing)
+    .complete -754,1
+    .use 5411
+    .isOnQuest 754
+    .maxlevel 11
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
@@ -310,7 +319,7 @@ step << Tauren
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 756 >>Accept Thunderhorn Totem (level 4) << Tauren
+    .accept 756 >>Accept Thunderhorn Totem << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 754
     .maxlevel 12
@@ -330,11 +339,6 @@ step
     .accept 772 >>Accept Rite of Vision
     .target Zarlman Two-Moons
     .isQuestTurnedIn 771
-step
-    .goto Mulgore,46.93,59.65
-    >>Talk to |cRXP_FRIENDLY_Yaw Sharpmane|r in Bloodhoof Village
-    .turnin -96130,1 >>Turn in Chakuyak
-    .target Yaw Sharpmane
 step
     .goto Mulgore,34.31,43.29
     >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r

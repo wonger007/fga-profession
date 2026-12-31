@@ -8,46 +8,14 @@
 #next 46-50 Tanaris (A)
 
 step
-    .goto Tanaris,50.21,27.48
+    .goto Tanaris,52.46,28.51
     >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
     .xp 41
 step
-    .goto Tanaris,50.21,27.48
+    .goto Tanaris,52.46,28.51
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Stoley's Debt: from "Sea Wolf" MacKinley in Stranglethorn Vale
     +On my way
-step
-    .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
-    .accept 992 >>Accept Gadgetzan Water Survey
-    .target Senior Surveyor Fizzledowser
-    .maxlevel 57
-step
-    .goto Tanaris,39.00,29.00
-    >>Near the pool of water by Sandsorrow Watch: Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r. You need |cRXP_LOOT_Untapped Dowsing Widget|r for this, which the quest gives you (Gadgetzan Water Survey)
-    .complete -992,1
-    .use 8584
-    .isOnQuest 992
-    .maxlevel 57
-step
-    .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
-    .turnin -992,1 >>Turn in Gadgetzan Water Survey
-    .target Senior Surveyor Fizzledowser
-step
-    .goto Tanaris,50.21,27.48
-    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
-    .accept 82 >>Accept Noxious Lair Investigation
-    .target Senior Surveyor Fizzledowser
-    .isQuestTurnedIn 992
-    .maxlevel 58
-step
-    .goto Tanaris,51.41,28.75
-    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
-    .accept 3042 >>Accept Troll Temper
-    .target Trenton Lighthammer
-    *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
-    .maxlevel 56
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
@@ -57,18 +25,40 @@ step
     .isQuestTurnedIn 1690
     .maxlevel 55
 step
-    .goto Tanaris,52.46,28.51
-    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .accept 2768 >>Accept Divino-matic Rod
-    .target Chief Engineer Bilgewhizzle
-    *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
-    .maxlevel 58
-step
     .goto Tanaris,52.49,28.45
     >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r in Gadgetzan, in or next to the inn
     .accept 1707 >>Accept Water Pouch Bounty
     .target Spigot Operator Luglunket
     .maxlevel 55
+step
+    .goto Tanaris,66.56,22.27
+    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
+    .accept 8365 >>Accept Pirate Hats Ahoy!
+    .target Haughty Modiste
+    .maxlevel 56
+step
+    .goto Tanaris,66.82,22.29
+    >>Click |cRXP_PICK_Wanted Poster|r
+    .accept 2875 >>Accept WANTED: Andre Firebeard
+    .maxlevel 56
+step
+    .goto Tanaris,66.82,22.29
+    >>Click |cRXP_PICK_Wanted Poster|r
+    .accept 2781 >>Accept WANTED: Caliph Scorpidsting
+    .maxlevel 57
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+    *Screecher Spirits: needed for quests in Blackrock Spire, The Temple of Atal'Hakkar, Zul'Farrak
+    .maxlevel 55
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
+    .accept 8366 >>Accept Southsea Shakedown
+    .target Security Chief Bilgewhizzle
+    .maxlevel 56
 step
     .goto Tanaris,67.11,23.98
     >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
@@ -81,100 +71,6 @@ step
     .accept 2873 >>Accept Stoley's Shipment
     .target Stoley
     .maxlevel 56
-step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
-    .accept 8366 >>Accept Southsea Shakedown
-    .target Security Chief Bilgewhizzle
-    .maxlevel 56
-step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
-    .accept 97530 >>Accept Dunemaul Dues
-    .target Security Chief Bilgewhizzle
-    .maxlevel 58
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .accept 3520 >>Accept Screecher Spirits
-    .target Yeh'kinya
-    *Screecher Spirits: needed for quests in Blackrock Spire, The Temple of Atal'Hakkar, Zul'Farrak
-    .maxlevel 55
-step
-    .goto Tanaris,66.82,22.29
-    >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 2875 >>Accept WANTED: Andre Firebeard
-    .maxlevel 56
-step
-    .goto Tanaris,66.82,22.29
-    >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 2781 >>Accept WANTED: Caliph Scorpidsting
-    .maxlevel 57
-step
-    .goto Tanaris,66.56,22.27
-    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
-    .accept 8365 >>Accept Pirate Hats Ahoy!
-    .target Haughty Modiste
-    .maxlevel 56
-step
-    .goto Feralas,58.19,57.76
-    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
-    .complete -3520,1
-    .use 10699
-    .target Screecher Spirit
-    .isOnQuest 3520
-    .maxlevel 55
-step
-    .goto Tanaris,34.79,43.70
-    >>In the Noxious Lair: Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot 5 |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
-    .complete -82,1
-    .mob Centipaar Stinger
-    .mob Centipaar Wasp
-    .mob Centipaar Swarmer
-    .isOnQuest 82
-    .maxlevel 58
-step
-    .goto Tanaris,41.21,55.16
-    >>Kill |cRXP_ENEMY_Dunemaul Brute|r, |cRXP_ENEMY_Dunemaul Enforcer|r or |cRXP_ENEMY_Dunemaul Warlock|r. Loot |cRXP_LOOT_Brilliantly Polished Bangle|r (Dunemaul Dues)
-    .complete -97530,1
-    .mob Dunemaul Brute
-    .mob Dunemaul Enforcer
-    .mob Dunemaul Warlock
-    .isOnQuest 97530
-    .maxlevel 58
-step
-    .goto Tanaris,58.53,37.45
-    >>Kill 6 |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
-    >>Kill 10 |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
-    .complete -1691,2
-    .complete -1691,3
-    .mob Wastewander Assassin
-    .mob Wastewander Shadow Mage
-    .isOnQuest 1691
-    .maxlevel 55
-step
-    .goto Tanaris,61.77,38.17
-    >>Kill |cRXP_ENEMY_Caliph Scorpidsting|r. Loot |cRXP_LOOT_Caliph Scorpidsting's Head|r (WANTED: Caliph Scorpidsting)
-    .complete -2781,1
-    .mob Caliph Scorpidsting
-    .isOnQuest 2781
-    .maxlevel 57
-step
-    .goto Tanaris,63.71,38.62
-    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
-    .complete -1707,1
-    .mob Wastewander Rogue
-    .mob Wastewander Thief
-    .mob Wastewander Shadow Mage
-    .isOnQuest 1707
-    .maxlevel 55
-step
-    .goto Tanaris,63.71,38.62
-    >>Kill 8 |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
-    .complete -1691,1
-    .mob Wastewander Rogue
-    .isOnQuest 1691
-    .maxlevel 55
 step
     .goto Tanaris,72.17,46.76
     >>Open |cRXP_PICK_Stolen Cargo|r. Loot |cRXP_LOOT_Stoley's Shipment|r (Stoley's Shipment)
@@ -198,59 +94,55 @@ step
     .maxlevel 56
 step
     .goto Tanaris,74.31,46.49
-    >>Kill 10 |cRXP_ENEMY_Southsea Freebooter|r (Southsea Shakedown)
     >>Kill |cRXP_ENEMY_Southsea Swashbuckler|r, |cRXP_ENEMY_Southsea Dock Worker|r or |cRXP_ENEMY_Southsea Freebooter|r. Loot 20 |cRXP_LOOT_Southsea Pirate Hat|r (Pirate Hats Ahoy!)
     >>Kill 10 |cRXP_ENEMY_Southsea Pirate|r (Southsea Shakedown)
+    >>Kill 10 |cRXP_ENEMY_Southsea Freebooter|r (Southsea Shakedown)
     >>Kill 10 |cRXP_ENEMY_Southsea Dock Worker|r (Southsea Shakedown)
     >>Kill 10 |cRXP_ENEMY_Southsea Swashbuckler|r (Southsea Shakedown)
-    .complete -8366,2
     .complete -8365,1
     .complete -8366,1
+    .complete -8366,2
     .complete -8366,3
     .complete -8366,4
-    .mob Southsea Freebooter
     .mob Southsea Swashbuckler
     .mob Southsea Dock Worker
+    .mob Southsea Freebooter
     .mob Southsea Pirate
-    .isOnQuest 8366,8365
+    .isOnQuest 8365,8366
     .maxlevel 56
 step
-    .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
-    .turnin -2873,1 >>Turn in Stoley's Shipment
-    .target Stoley
+    .goto Tanaris,63.71,38.62
+    >>Kill |cRXP_ENEMY_Wastewander Rogue|r, |cRXP_ENEMY_Wastewander Thief|r or |cRXP_ENEMY_Wastewander Shadow Mage|r. Loot 5 |cRXP_LOOT_Wastewander Water Pouch|r (Water Pouch Bounty)
+    .complete -1707,1
+    .mob Wastewander Rogue
+    .mob Wastewander Thief
+    .mob Wastewander Shadow Mage
+    .isOnQuest 1707
+    .maxlevel 55
 step
-    .goto Tanaris,67.11,23.98
-    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
-    .accept 2874 >>Accept Deliver to MacKinley
-    .target Stoley
-    *Deliver to MacKinley: keep it, you turn it in when you go to "Sea Wolf" MacKinley in Stranglethorn Vale
-    .isQuestTurnedIn 2873
+    .goto Tanaris,63.71,38.62
+    >>Kill 8 |cRXP_ENEMY_Wastewander Rogue|r (More Wastewander Justice)
+    .complete -1691,1
+    .mob Wastewander Rogue
+    .isOnQuest 1691
+    .maxlevel 55
 step
-    .goto Tanaris,67.06,23.89
-    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
-    .turnin -8366,1 >>Turn in Southsea Shakedown
-    .turnin -2875,1 >>Turn in WANTED: Andre Firebeard
-    .turnin -97530,1 >>Turn in Dunemaul Dues
-    .target Security Chief Bilgewhizzle
+    .goto Tanaris,61.77,38.17
+    >>Kill |cRXP_ENEMY_Caliph Scorpidsting|r. Loot |cRXP_LOOT_Caliph Scorpidsting's Head|r (WANTED: Caliph Scorpidsting)
+    .complete -2781,1
+    .mob Caliph Scorpidsting
+    .isOnQuest 2781
+    .maxlevel 57
 step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin -3520,1 >>Turn in Screecher Spirits
-    .target Yeh'kinya
-step
-    .goto Tanaris,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .accept 3527 >>Accept The Prophecy of Mosh'aru
-    .target Yeh'kinya
-    *The Prophecy of Mosh'aru: done inside Zul'Farrak. Pick it up now, finish it with a group
-    .isQuestTurnedIn 3520
-    .maxlevel 58
-step
-    .goto Tanaris,66.56,22.27
-    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
-    .turnin -8365,1 >>Turn in Pirate Hats Ahoy!
-    .target Haughty Modiste
+    .goto Tanaris,59.01,37.08
+    >>Kill 10 |cRXP_ENEMY_Wastewander Shadow Mage|r (More Wastewander Justice)
+    >>Kill 6 |cRXP_ENEMY_Wastewander Assassin|r (More Wastewander Justice)
+    .complete -1691,3
+    .complete -1691,2
+    .mob Wastewander Shadow Mage
+    .mob Wastewander Assassin
+    .isOnQuest 1691
+    .maxlevel 55
 step
     .goto Tanaris,52.49,28.45
     >>Talk to |cRXP_FRIENDLY_Spigot Operator Luglunket|r in Gadgetzan, in or next to the inn
@@ -268,10 +160,38 @@ step
     .turnin -2781,1 >>Turn in WANTED: Caliph Scorpidsting
     .target Chief Engineer Bilgewhizzle
 step
-    .goto Tanaris,50.89,26.96
-    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
-    .turnin -82,1 >>Turn in Noxious Lair Investigation
-    .target Alchemist Pestlezugg
+    .goto Tanaris,51.41,28.75
+    >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
+    .accept 3042 >>Accept Troll Temper
+    .target Trenton Lighthammer
+    *Troll Temper: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 56
+step
+    .goto Tanaris,50.21,27.48
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
+    .accept 992 >>Accept Gadgetzan Water Survey
+    .target Senior Surveyor Fizzledowser
+    .maxlevel 57
+step
+    .goto Tanaris,39.00,29.00
+    >>Near the pool of water by Sandsorrow Watch: Open |cRXP_PICK_Sandsorrow Watch Water Hole|r. Loot |cRXP_LOOT_Tapped Dowsing Widget|r. You need |cRXP_LOOT_Untapped Dowsing Widget|r for this, which the quest gives you (Gadgetzan Water Survey)
+    .complete -992,1
+    .use 8584
+    .isOnQuest 992
+    .maxlevel 57
+step
+    .goto Feralas,58.19,57.76
+    >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
+    .complete -3520,1
+    .use 10699
+    .target Screecher Spirit
+    .isOnQuest 3520
+    .maxlevel 55
+step
+    .goto Tanaris,50.21,27.48
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
+    .turnin -992,1 >>Turn in Gadgetzan Water Survey
+    .target Senior Surveyor Fizzledowser
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
@@ -292,27 +212,94 @@ step
     .turnin 97536 >>Turn in Gnomish Garbage
     .target Jhordy Lapforge
 step
-    .goto Tanaris,52.36,26.91
-    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r in Gadgetzan
-    .accept 3022 >>Accept Handle With Care (level 42)
-    .target Curgle Cranklehop
-    *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
+    .goto Tanaris,67.11,23.98
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
+    .turnin -2873,1 >>Turn in Stoley's Shipment
+    .target Stoley
 step
-    .goto Tanaris,52.36,26.91
-    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
-    .xp 45
+    .goto Tanaris,67.11,23.98
+    >>Talk to |cRXP_FRIENDLY_Stoley|r in Steamwheedle Port
+    .accept 2874 >>Accept Deliver to MacKinley
+    .target Stoley
+    *Deliver to MacKinley: keep it, you turn it in when you go to "Sea Wolf" MacKinley in Stranglethorn Vale
+    .isQuestTurnedIn 2873
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
+    .turnin -8366,1 >>Turn in Southsea Shakedown
+    .turnin -2875,1 >>Turn in WANTED: Andre Firebeard
+    .target Security Chief Bilgewhizzle
+step
+    .goto Tanaris,66.56,22.27
+    >>Talk to |cRXP_FRIENDLY_Haughty Modiste|r in Steamwheedle Port
+    .turnin -8365,1 >>Turn in Pirate Hats Ahoy!
+    .target Haughty Modiste
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
+    .turnin -3520,1 >>Turn in Screecher Spirits
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>|cRXP_WARN_The next quests are for level 44 and up. If you're lower, do another zone of your level first|r
+    .xp 44
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
+    .accept 3527 >>Accept The Prophecy of Mosh'aru
+    .target Yeh'kinya
+    *The Prophecy of Mosh'aru: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .isQuestTurnedIn 3520
+    .maxlevel 58
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
+    .accept 97530 >>Accept Dunemaul Dues
+    .target Security Chief Bilgewhizzle
+    .maxlevel 58
 step
     .goto Tanaris,52.36,26.91
     >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r in Gadgetzan
     .turnin -2941,1 >>Turn in The Borrower if you have it
+    .accept 3022 >>Accept Handle With Care
     .target Curgle Cranklehop
-    .isOnQuest 2941
+    *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
+step
+    .goto Tanaris,50.21,27.48
+    >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
+    .accept 82 >>Accept Noxious Lair Investigation
+    .target Senior Surveyor Fizzledowser
+    .isQuestTurnedIn 992
+    .maxlevel 58
+step
+    .goto Tanaris,34.79,43.70
+    >>In the Noxious Lair: Kill |cRXP_ENEMY_Centipaar Stinger|r, |cRXP_ENEMY_Centipaar Wasp|r or |cRXP_ENEMY_Centipaar Swarmer|r. Loot 5 |cRXP_LOOT_Centipaar Insect Parts|r (Noxious Lair Investigation)
+    .complete -82,1
+    .mob Centipaar Stinger
+    .mob Centipaar Wasp
+    .mob Centipaar Swarmer
+    .isOnQuest 82
+    .maxlevel 58
+step
+    .goto Tanaris,50.89,26.96
+    >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
+    .turnin -82,1 >>Turn in Noxious Lair Investigation
+    .target Alchemist Pestlezugg
 step
     .goto Tanaris,50.21,27.48
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan
     .accept 10 >>Accept The Scrimshank Redemption
     .target Senior Surveyor Fizzledowser
     .isQuestTurnedIn 82
+step
+    .goto Tanaris,49.85,36.99
+    >>Kill |cRXP_ENEMY_Scorpid Tail Lasher|r, |cRXP_ENEMY_Glasshide Basilisk|r or |cRXP_ENEMY_Roc|r until you get |cRXP_LOOT_OOX-17/TN Distress Beacon|r, then use it to start the quest
+    .mob Scorpid Tail Lasher
+    .mob Glasshide Basilisk
+    .mob Roc
+    .collect 8623,1,351
+    .use 8623
+    .accept 351 >>Accept Find OOX-17/TN!
 step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
@@ -321,21 +308,23 @@ step
 step
     .goto Tanaris,46.50,64.20
     >>Open |cRXP_PICK_Gahz'ridian|r. Loot 30 |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
+    >>Kill |cRXP_ENEMY_Dunemaul Warlock|r, |cRXP_ENEMY_Dunemaul Enforcer|r or |cRXP_ENEMY_Dunemaul Ogre Mage|r. Loot |cRXP_LOOT_Brilliantly Polished Bangle|r (Dunemaul Dues)
     .complete 3161,1
+    .complete -97530,1
+    .mob Dunemaul Warlock
+    .mob Dunemaul Enforcer
+    .mob Dunemaul Ogre Mage
+    .maxlevel 58
+step
+    .goto Tanaris,46.50,64.20
+    >>Open |cRXP_PICK_Gahz'ridian|r. Loot 30 |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
+    .complete 3161,1
+    .xp <59,1
 step
     .goto Tanaris,55.96,71.17
     >>Open |cRXP_PICK_Scrimshank's Surveying Gear|r. Loot |cRXP_LOOT_Scrimshank's Surveying Gear|r (The Scrimshank Redemption)
     .complete -10,1
     .isOnQuest 10
-step
-    .goto Tanaris,57.87,70.57
-    >>Kill |cRXP_ENEMY_Hazzali Worker|r, |cRXP_ENEMY_Hazzali Wasp|r or |cRXP_ENEMY_Hazzali Sandreaver|r until you get |cRXP_LOOT_OOX-17/TN Distress Beacon|r, then use it to start the quest
-    .mob Hazzali Worker
-    .mob Hazzali Wasp
-    .mob Hazzali Sandreaver
-    .collect 8623,1,351
-    .use 8623
-    .accept 351 >>Accept Find OOX-17/TN!
 step
     .goto Tanaris,60.23,64.72
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-17/TN|r
@@ -351,6 +340,18 @@ step
     >>Escort OOX-17/TN to Steamwheedle Port (Rescue OOX-17/TN!)
     *Rescue OOX-17/TN!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
     .complete 648,1
+step
+    .goto Tanaris,67.06,23.89
+    >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
+    .turnin -97530,1 >>Turn in Dunemaul Dues
+    .target Security Chief Bilgewhizzle
+step
+    .goto Tanaris,52.46,28.51
+    >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
+    .accept 2768 >>Accept Divino-matic Rod
+    .target Chief Engineer Bilgewhizzle
+    *Divino-matic Rod: done inside Zul'Farrak. Pick it up now, finish it with a group
+    .maxlevel 58
 step
     .goto Tanaris,50.21,27.48
     >>Talk to |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r in Gadgetzan

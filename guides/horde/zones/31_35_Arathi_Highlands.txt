@@ -23,29 +23,6 @@ step
     .accept 655 >>Accept Hammerfall
     .target Gor'mul
 step
-    .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
-    .turnin -638,1 >>Turn in Trollbane if you have it
-    .target Zengu
-    .isOnQuest 638
-step
-    .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
-    .accept 639 >>Accept Sigil of Strom (level 32)
-    .target Zengu
-    .maxlevel 46
-step
-    .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
-    .turnin 655 >>Turn in Hammerfall
-    .target Tor'gan
-step
-    .goto Arathi Highlands,74.72,36.29
-    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
-    .accept 672 >>Accept Raising Spirits
-    .target Tor'gan
-    .maxlevel 42
-step
     .goto Arathi Highlands,73.41,36.89
     >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
     .accept 97539 >>Accept Silky Sutures
@@ -58,59 +35,6 @@ step
     .mob Plains Creeper
     .isOnQuest 97539
     .maxlevel 45
-step
-    .goto Arathi Highlands,61.22,57.40
-    >>Kill |cRXP_ENEMY_Hammerfall Peon|r or |cRXP_ENEMY_Hammerfall Grunt|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
-    .mob Hammerfall Peon
-    .mob Hammerfall Grunt
-    .collect 4614,1,635
-    .use 4614
-    .accept 635 >>Accept Crystal in the Mountains
-    .maxlevel 43
-step
-    .goto Arathi Highlands,28.33,63.36
-    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Sigil of Strom|r (Sigil of Strom)
-    .complete -639,1
-    .mob Syndicate Prowler
-    .mob Syndicate Conjuror
-    .mob Syndicate Magus
-    .isOnQuest 639
-    .maxlevel 46
-step
-    .goto Arathi Highlands,41.03,44.80
-    >>Kill |cRXP_ENEMY_Highland Strider|r or |cRXP_ENEMY_Highland Thrasher|r. Loot 10 |cRXP_LOOT_Highland Raptor Eye|r (Raising Spirits)
-    .complete -672,1
-    .mob Highland Strider
-    .mob Highland Thrasher
-    .isOnQuest 672
-    .maxlevel 42
-step
-    .goto Arathi Highlands,54.18,38.09
-    >>Kill |cRXP_ENEMY_Marcel Dabyrie|r. Loot |cRXP_LOOT_Marcel's Head|r (To Steal From Thieves)
-    >>Kill |cRXP_ENEMY_Fardel Dabyrie|r. Loot |cRXP_LOOT_Fardel's Head|r (To Steal From Thieves)
-    .complete -1164,2
-    .complete -1164,3
-    .mob Marcel Dabyrie
-    .mob Fardel Dabyrie
-    .isOnQuest 1164
-    .maxlevel 45
-step
-    .goto Arathi Highlands,56.38,36.09
-    >>Kill |cRXP_ENEMY_Kenata Dabyrie|r. Loot |cRXP_LOOT_Kenata's Head|r (To Steal From Thieves)
-    *To Steal From Thieves: keep it, you turn it in when you go to Genavie Callow in Undercity
-    .complete -1164,1
-    .mob Kenata Dabyrie
-    .isOnQuest 1164
-    .maxlevel 45
-step
-    .goto Arathi Highlands,62.50,33.73
-    >>Click |cRXP_PICK_Shards of Myzrael|r
-    .accept 642 >>Accept The Princess Trapped
-    .maxlevel 46
-step
-    .goto Arathi Highlands,62.50,33.73
-    >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin -635 >>Turn in Crystal in the Mountains
 step
     .goto Arathi Highlands,73.41,36.89
     >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
@@ -126,6 +50,74 @@ step
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
+    .turnin 655 >>Turn in Hammerfall
+    .target Tor'gan
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
+    .accept 672 >>Accept Raising Spirits
+    .target Tor'gan
+    .maxlevel 42
+step
+    .goto Arathi Highlands,73.60,65.20
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 79949 >>Accept A Web of Lies: Debunking Myths and Legends
+    .maxlevel 43
+step
+    .goto Arathi Highlands,73.60,65.20
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
+    *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -79949,1
+    .isOnQuest 79949
+    .maxlevel 43
+step
+    .goto Arathi Highlands,60.22,58.93
+    >>In Jorell's lab in Go'shek Farm: Open |cRXP_PICK_Packaged Tonics|r. Loot |cRXP_LOOT_Packaged Tonics|r (Ward Restocking)
+    .complete -92519,1
+    .isOnQuest 92519
+    .maxlevel 45
+step
+    .goto Arathi Highlands,61.22,57.40
+    >>Kill |cRXP_ENEMY_Hammerfall Peon|r or |cRXP_ENEMY_Hammerfall Grunt|r until you get |cRXP_LOOT_Pendant of Myzrael|r, then use it to start the quest
+    .mob Hammerfall Peon
+    .mob Hammerfall Grunt
+    .collect 4614,1,635
+    .use 4614
+    .accept 635 >>Accept Crystal in the Mountains
+    .maxlevel 43
+step
+    .goto Arathi Highlands,61.59,42.25
+    >>Kill |cRXP_ENEMY_Highland Strider|r. Loot 10 |cRXP_LOOT_Highland Raptor Eye|r (Raising Spirits)
+    .complete -672,1
+    .mob Highland Strider
+    .isOnQuest 672
+    .maxlevel 42
+step
+    .goto Arathi Highlands,56.55,38.70
+    >>Kill |cRXP_ENEMY_Fardel Dabyrie|r. Loot |cRXP_LOOT_Fardel's Head|r (To Steal From Thieves)
+    >>Kill |cRXP_ENEMY_Marcel Dabyrie|r. Loot |cRXP_LOOT_Marcel's Head|r (To Steal From Thieves)
+    >>Kill |cRXP_ENEMY_Kenata Dabyrie|r. Loot |cRXP_LOOT_Kenata's Head|r (To Steal From Thieves)
+    *To Steal From Thieves: keep it, you turn it in when you go to Genavie Callow in Undercity
+    .complete -1164,3
+    .complete -1164,2
+    .complete -1164,1
+    .mob Fardel Dabyrie
+    .mob Marcel Dabyrie
+    .mob Kenata Dabyrie
+    .isOnQuest 1164
+    .maxlevel 45
+step
+    .goto Arathi Highlands,62.50,33.73
+    >>Click |cRXP_PICK_Shards of Myzrael|r
+    .turnin -635 >>Turn in Crystal in the Mountains
+step
+    .goto Arathi Highlands,73.41,36.89
+    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
+    .turnin -92519,1 >>Turn in Ward Restocking
+    .target Doctor Gregory Victor
+step
+    .goto Arathi Highlands,74.72,36.29
+    >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .turnin -672,1 >>Turn in Raising Spirits
     .target Tor'gan
 step
@@ -134,11 +126,6 @@ step
     .accept 674 >>Accept Raising Spirits
     .target Tor'gan
     .isQuestTurnedIn 672
-step
-    .goto Arathi Highlands,73.80,33.96
-    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
-    .turnin -639,1 >>Turn in Sigil of Strom
-    .target Zengu
 step
     .goto Arathi Highlands,72.64,33.93
     >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall
@@ -157,23 +144,27 @@ step
     .target Tor'gan
 step
     .goto Arathi Highlands,74.72,36.29
+    >>|cRXP_WARN_The next quests are for level 34 and up. If you're lower, do another zone of your level first|r
+    .xp 34
+step
+    .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 701 >>Accept Guile of the Raptor
     .target Tor'gan
     .isQuestTurnedIn 675
     .maxlevel 46
 step
-    .goto Arathi Highlands,73.60,65.20
-    >>Click |cRXP_PICK_Scrolls|r
-    .accept 79949 >>Accept A Web of Lies: Debunking Myths and Legends
-    .maxlevel 43
+    .goto Arathi Highlands,73.80,33.96
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
+    .turnin -638,1 >>Turn in Trollbane if you have it
+    .target Zengu
+    .isOnQuest 638
 step
-    .goto Arathi Highlands,73.60,65.20
-    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_A Web of Lies: Debunking Myths and Legends|r (A Web of Lies: Debunking Myths and Legends)
-    *A Web of Lies: Debunking Myths and Legends: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -79949,1
-    .isOnQuest 79949
-    .maxlevel 43
+    .goto Arathi Highlands,73.80,33.96
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
+    .accept 639 >>Accept Sigil of Strom
+    .target Zengu
+    .maxlevel 46
 step
     .goto Arathi Highlands,50.38,67.50
     >>Kill |cRXP_ENEMY_Highland Fleshstalker|r. Loot 12 |cRXP_LOOT_Raptor Heart|r (Guile of the Raptor)
@@ -182,16 +173,19 @@ step
     .isOnQuest 701
     .maxlevel 46
 step
-    .goto Arathi Highlands,60.22,58.93
-    >>In Jorell's lab in Go'shek Farm: Open |cRXP_PICK_Packaged Tonics|r. Loot |cRXP_LOOT_Packaged Tonics|r (Ward Restocking)
-    .complete -92519,1
-    .isOnQuest 92519
-    .maxlevel 45
+    .goto Arathi Highlands,28.33,63.36
+    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Sigil of Strom|r (Sigil of Strom)
+    .complete -639,1
+    .mob Syndicate Prowler
+    .mob Syndicate Conjuror
+    .mob Syndicate Magus
+    .isOnQuest 639
+    .maxlevel 46
 step
-    .goto Arathi Highlands,73.41,36.89
-    >>Talk to |cRXP_FRIENDLY_Doctor Gregory Victor|r in Hammerfall
-    .turnin -92519,1 >>Turn in Ward Restocking
-    .target Doctor Gregory Victor
+    .goto Arathi Highlands,62.50,33.73
+    >>Click |cRXP_PICK_Shards of Myzrael|r
+    .accept 642 >>Accept The Princess Trapped
+    .maxlevel 46
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
@@ -203,6 +197,11 @@ step
     .accept 702 >>Accept Guile of the Raptor
     .target Tor'gan
     .isQuestTurnedIn 701
+step
+    .goto Arathi Highlands,73.80,33.96
+    >>Talk to |cRXP_FRIENDLY_Zengu|r in Hammerfall
+    .turnin -639,1 >>Turn in Sigil of Strom
+    .target Zengu
 step
     .goto Arathi Highlands,72.64,33.93
     >>Talk to |cRXP_FRIENDLY_Gor'mul|r in Hammerfall

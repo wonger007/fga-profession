@@ -73,12 +73,12 @@ step
     .maxlevel 43
 step
     .goto Arathi Highlands,68.29,80.06
-    >>Kill |cRXP_ENEMY_Witherbark Shadow Hunter|r. Loot |cRXP_LOOT_Shadow Hunter Knife|r (Worth Its Weight in Gold)
     >>Kill |cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Shadow Hunter|r or |cRXP_ENEMY_Zalas Witherbark|r. Loot 10 |cRXP_LOOT_Witherbark Tusk|r (Worth Its Weight in Gold)
-    .complete -691,3
+    >>Kill |cRXP_ENEMY_Witherbark Shadow Hunter|r. Loot |cRXP_LOOT_Shadow Hunter Knife|r (Worth Its Weight in Gold)
     .complete -691,1
-    .mob Witherbark Shadow Hunter
+    .complete -691,3
     .mob Witherbark Headhunter
+    .mob Witherbark Shadow Hunter
     .mob Zalas Witherbark
     .isOnQuest 691
     .maxlevel 45
@@ -185,30 +185,26 @@ step
     .accept 642 >>Accept The Princess Trapped
     .maxlevel 46
 step
-    .goto Arathi Highlands,81.82,35.85
-    >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot 12 |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
-    .complete -642,1
-    .mob Drywhisker Kobold
-    .mob Drywhisker Digger
-    .mob Drywhisker Surveyor
-    .isOnQuest 642
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
+    .accept 682 >>Accept Stromgarde Badges
+    .target Captain Nials
+    .isQuestTurnedIn 681
     .maxlevel 46
 step
-    .goto Arathi Highlands,84.31,30.95
-    >>Click |cRXP_PICK_Iridescent Shards|r
-    .turnin -642,1 >>Turn in The Princess Trapped
+    .goto Arathi Highlands,28.33,63.36
+    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Stromgarde Badge|r (Stromgarde Badges)
+    .complete -682,1
+    .mob Syndicate Prowler
+    .mob Syndicate Conjuror
+    .mob Syndicate Magus
+    .isOnQuest 682
+    .maxlevel 46
 step
-    .goto Arathi Highlands,84.31,30.95
-    >>Click |cRXP_PICK_Iridescent Shards|r
-    .accept 651 >>Accept Stones of Binding
-    .isQuestTurnedIn 642
-    .maxlevel 47
-step
-    .goto Arathi Highlands,66.70,29.72
-    >>Open |cRXP_PICK_Stone of East Binding|r. Loot |cRXP_LOOT_Cresting Key|r (Stones of Binding)
-    .complete -651,2
-    .isOnQuest 651
-    .maxlevel 47
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
+    .turnin -682,1 >>Turn in Stromgarde Badges
+    .target Captain Nials
 step
     .goto Arathi Highlands,60.24,53.92
     >>Talk to |cRXP_FRIENDLY_Kinelory|r
@@ -236,18 +232,40 @@ step
     *Hints of a New Plague?: keep it, you turn it in when you go to Phin Odelic in Hillsbrad Foothills
     .isQuestTurnedIn 660
 step
+    .goto Arathi Highlands,81.82,35.85
+    >>Kill |cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r or |cRXP_ENEMY_Drywhisker Surveyor|r. Loot 12 |cRXP_LOOT_Mote of Myzrael|r (The Princess Trapped)
+    .complete -642,1
+    .mob Drywhisker Kobold
+    .mob Drywhisker Digger
+    .mob Drywhisker Surveyor
+    .isOnQuest 642
+    .maxlevel 46
+step
+    .goto Arathi Highlands,84.31,30.95
+    >>Click |cRXP_PICK_Iridescent Shards|r
+    .turnin -642,1 >>Turn in The Princess Trapped
+step
+    .goto Arathi Highlands,84.31,30.95
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
+step
+    .goto Arathi Highlands,84.31,30.95
+    >>Click |cRXP_PICK_Iridescent Shards|r
+    .accept 651 >>Accept Stones of Binding
+    .isQuestTurnedIn 642
+    .maxlevel 47
+step
+    .goto Arathi Highlands,66.70,29.72
+    >>Open |cRXP_PICK_Stone of East Binding|r. Loot |cRXP_LOOT_Cresting Key|r (Stones of Binding)
+    .complete -651,2
+    .isOnQuest 651
+    .maxlevel 47
+step
     .goto Arathi Highlands,52.04,50.73
     >>Open |cRXP_PICK_Stone of Outer Binding|r. Loot |cRXP_LOOT_Thundering Key|r (Stones of Binding)
     .complete -651,3
     .isOnQuest 651
     .maxlevel 47
-step
-    .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
-    .accept 682 >>Accept Stromgarde Badges
-    .target Captain Nials
-    .isQuestTurnedIn 681
-    .maxlevel 46
 step
     .goto Arathi Highlands,25.46,30.11
     >>Open |cRXP_PICK_Stone of West Binding|r. Loot |cRXP_LOOT_Burning Key|r (Stones of Binding)
@@ -255,30 +273,15 @@ step
     .isOnQuest 651
     .maxlevel 47
 step
+    .goto Arathi Highlands,36.23,57.38
+    >>Click |cRXP_PICK_Stone of Inner Binding|r
+    .turnin -651,1 >>Turn in Stones of Binding
+step
     .goto Arathi Highlands,28.98,59.68
     >>Talk to |cRXP_FRIENDLY_Caretaker Alaric|r in Stromgarde Keep, in the crypt
     .accept 92872 >>Accept Dutiful Steps
     .target Caretaker Alaric
     .maxlevel 47
-step
-    .goto Arathi Highlands,28.33,63.36
-    >>Kill |cRXP_ENEMY_Syndicate Prowler|r, |cRXP_ENEMY_Syndicate Conjuror|r or |cRXP_ENEMY_Syndicate Magus|r (elite, bring help). Loot |cRXP_LOOT_Stromgarde Badge|r (Stromgarde Badges)
-    .complete -682,1
-    .mob Syndicate Prowler
-    .mob Syndicate Conjuror
-    .mob Syndicate Magus
-    .isOnQuest 682
-    .maxlevel 46
-step
-    .goto Arathi Highlands,31.78,82.68
-    >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
-    .accept 663 >>Accept Land Ho! (level 35)
-    .target Lolo the Lookout
-step
-    .goto Arathi Highlands,32.28,81.38
-    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 663 >>Turn in Land Ho!
-    .target Shakes O'Breen
 step
     .goto Arathi Highlands,14.97,67.70
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde (Dutiful Steps)
@@ -292,11 +295,12 @@ step
     .turnin -92872,1 >>Turn in Dutiful Steps
     .target Caretaker Alaric
 step
-    .goto Arathi Highlands,36.23,57.38
-    >>Click |cRXP_PICK_Stone of Inner Binding|r
-    .turnin -651,1 >>Turn in Stones of Binding
+    .goto Arathi Highlands,31.78,82.68
+    >>Talk to |cRXP_FRIENDLY_Lolo the Lookout|r
+    .accept 663 >>Accept Land Ho!
+    .target Lolo the Lookout
 step
-    .goto Arathi Highlands,45.83,47.56
-    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
-    .turnin -682,1 >>Turn in Stromgarde Badges
-    .target Captain Nials
+    .goto Arathi Highlands,32.28,81.38
+    >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
+    .turnin 663 >>Turn in Land Ho!
+    .target Shakes O'Breen

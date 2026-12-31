@@ -23,33 +23,12 @@ step
     .target Dar
     .maxlevel 50
 step
-    .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
-    .accept 1424 >>Accept Pool of Tears (level 38)
-    .target Fel'zerul
-    *Pool of Tears: needed for quests in The Temple of Atal'Hakkar
-    .maxlevel 53
-step
     .goto Swamp of Sorrows,53.50,42.39
     >>Kill |cRXP_ENEMY_Sawtooth Crocolisk|r. Loot 8 |cRXP_LOOT_Unprepared Sawtooth Flank|r (Lack of Surplus)
     .complete -698,1
     .mob Sawtooth Crocolisk
     .isOnQuest 698
     .maxlevel 50
-step
-    .goto Swamp of Sorrows,54.90,34.10
-    >>Kill |cRXP_ENEMY_Noboru the Cudgel|r until you get |cRXP_LOOT_Noboru's Cudgel|r, then use it to start the quest
-    .mob Noboru the Cudgel
-    .collect 6196,1,1392
-    .use 6196
-    .accept 1392 >>Accept Noboru the Cudgel
-    .maxlevel 48
-step
-    .goto Swamp of Sorrows,68.04,52.84
-    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot 10 |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
-    .complete -1424,1
-    .isOnQuest 1424
-    .maxlevel 53
 step
     .goto Swamp of Sorrows,81.32,80.97
     >>Talk to |cRXP_FRIENDLY_Tok'Kar|r
@@ -75,10 +54,23 @@ step
     .turnin -699,1 >>Turn in Lack of Surplus
     .target Tok'Kar
 step
-    .goto Swamp of Sorrows,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
-    .turnin -1424,1 >>Turn in Pool of Tears
-    .target Fel'zerul
+    .goto Swamp of Sorrows,54.90,34.10
+    >>Kill |cRXP_ENEMY_Noboru the Cudgel|r until you get |cRXP_LOOT_Noboru's Cudgel|r, then use it to start the quest
+    .mob Noboru the Cudgel
+    .collect 6196,1,1392
+    .use 6196
+    .accept 1392 >>Accept Noboru the Cudgel
+    .maxlevel 48
+step
+    .goto Swamp of Sorrows,25.98,31.40
+    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
+    .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
+    .turnin -1392 >>Turn in Noboru the Cudgel
+    .target Magtoor
+step
+    .goto Swamp of Sorrows,22.87,48.19
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
 step
     .goto Swamp of Sorrows,22.87,48.19
     >>Click |cRXP_PICK_A Soggy Scroll|r
@@ -92,8 +84,20 @@ step
     *Only if you have done Cortello's Riddle (624, starts in Stranglethorn Vale)
     .isQuestTurnedIn 624
 step
-    .goto Swamp of Sorrows,25.98,31.40
-    >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
-    .turnin -93678,1 >>Turn in Abridged Notes on Draenethyst if you have it
-    .turnin -1392 >>Turn in Noboru the Cudgel
-    .target Magtoor
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
+    .accept 1424 >>Accept Pool of Tears
+    .target Fel'zerul
+    *Pool of Tears: needed for quests in The Temple of Atal'Hakkar
+    .maxlevel 53
+step
+    .goto Swamp of Sorrows,68.04,52.84
+    >>Open |cRXP_PICK_Atal'ai Artifact|r. Loot 10 |cRXP_LOOT_Atal'ai Artifact|r (Pool of Tears)
+    .complete -1424,1
+    .isOnQuest 1424
+    .maxlevel 53
+step
+    .goto Swamp of Sorrows,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
+    .turnin -1424,1 >>Turn in Pool of Tears
+    .target Fel'zerul

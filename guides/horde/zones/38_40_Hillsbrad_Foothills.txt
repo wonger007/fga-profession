@@ -54,22 +54,6 @@ step
     .target Melisara
     .maxlevel 48
 step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
-    .turnin -2933,1 >>Turn in Venom Bottles if you have it
-    .turnin -2934,1 >>Turn in Undamaged Venom Sac if you have it
-    .target Apothecary Lydon
-    .isOnQuest 2933,2934
-step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
-    .accept 2935 >>Accept Consult Master Gadrin (level 40)
-    .target Apothecary Lydon
-    *Consult Master Gadrin: keep it, you turn it in when you go to Master Gadrin in Durotar
-    *Consult Master Gadrin: needed for quests in Zul'Farrak
-    *Only if you have done Undamaged Venom Sac (2934, done in The Hinterlands)
-    .isQuestTurnedIn 2934
-step
     .goto Alterac Mountains,43.11,46.89
     >>Kill 14 |cRXP_ENEMY_Crushridge Mauler|r (elite, bring help) (The Crown of Will)
     .complete -518,1
@@ -155,3 +139,30 @@ step
     .target Melisara
     *The Crown of Will: keep it, you turn it in when you go to Sharlindra in Undercity
     .isQuestTurnedIn 520
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
+    .turnin -2933,1 >>Turn in Venom Bottles if you have it
+    .target Apothecary Lydon
+    .isOnQuest 2933
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>|cRXP_WARN_The rest of this guide is for level 42 and up. It's skipped if you're lower: come back for it then|r
+    +Go on
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
+    .turnin -2934,1 >>Turn in Undamaged Venom Sac if you have it
+    .target Apothecary Lydon
+    .isOnQuest 2934
+    .xp <42,1
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
+    .accept 2935 >>Accept Consult Master Gadrin
+    .target Apothecary Lydon
+    *Consult Master Gadrin: keep it, you turn it in when you go to Master Gadrin in Durotar
+    *Consult Master Gadrin: needed for quests in Zul'Farrak
+    *Only if you have done Undamaged Venom Sac (2934, done in The Hinterlands)
+    .isQuestTurnedIn 2934
+    .xp <42,1

@@ -8,22 +8,9 @@
 #next 49-50 Un'Goro Crater (A)
 
 step
-    .goto Desolace,68.50,8.88
+    .goto Desolace,62.20,39.63
     >>|cRXP_WARN_The quests in this guide are for level 44 and up. If you're lower, do another zone of your level first|r
     .xp 44
-step
-    .goto Desolace,68.50,8.88
-    >>Talk to |cRXP_FRIENDLY_Talendria|r at Nijel's Point
-    .accept 7041 >>Accept Vyletongue Corruption
-    .target Talendria
-    *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group
-    .maxlevel 58
-step
-    .goto Desolace,63.83,10.67
-    >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r at Nijel's Point
-    .accept 7065 >>Accept Corruption of Earth and Seed (level 45)
-    .target Keeper Marandis
-    *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group
 step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r
@@ -58,3 +45,20 @@ step
     >>Talk to |cRXP_FRIENDLY_Willow|r
     .turnin -7028,1 >>Turn in Twisted Evils
     .target Willow
+step
+    .goto Desolace,68.50,8.88
+    >>Talk to |cRXP_FRIENDLY_Talendria|r at Nijel's Point
+    .accept 7041 >>Accept Vyletongue Corruption
+    .target Talendria
+    *Vyletongue Corruption: done inside Maraudon. Pick it up now, finish it with a group
+    .maxlevel 58
+step
+    .goto Desolace,63.83,10.67
+    >>|cRXP_WARN_The next quests are for level 48 and up. If you're lower, do another zone of your level first|r
+    .xp 48
+step
+    .goto Desolace,63.83,10.67
+    >>Talk to |cRXP_FRIENDLY_Keeper Marandis|r at Nijel's Point
+    .accept 7065 >>Accept Corruption of Earth and Seed
+    .target Keeper Marandis
+    *Corruption of Earth and Seed: done inside Maraudon. Pick it up now, finish it with a group

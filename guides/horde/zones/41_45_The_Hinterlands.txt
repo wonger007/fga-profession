@@ -41,41 +41,6 @@ step
     *Undamaged Venom Sac: needed for quests in Zul'Farrak
     .maxlevel 56
 step
-    .goto The Hinterlands,28.56,46.05
-    >>Go to |cRXP_PICK_Highvale Report|r and do what the quest asks (Lines of Communication)
-    >>Go to |cRXP_PICK_Highvale Notes|r and do what the quest asks (Lines of Communication)
-    .complete -2995,3
-    .complete -2995,2
-    .isOnQuest 2995
-    .maxlevel 58
-step
-    .goto The Hinterlands,31.99,46.82
-    >>Go to |cRXP_PICK_Highvale Records|r and do what the quest asks (Lines of Communication)
-    *Lines of Communication: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete -2995,1
-    .isOnQuest 2995
-    .maxlevel 58
-step
-    .goto The Hinterlands,30.73,46.90
-    >>Talk to |cRXP_FRIENDLY_Rin'ji|r
-    .accept 2742 >>Accept Rin'ji is Trapped! (level 42)
-    .target Rin'ji
-    .maxlevel 58
-step
-    .goto The Hinterlands,34.58,56.33
-    >>Escort Rin'ji to safety (Rin'ji is Trapped!)
-    .complete -2742,1
-    .isOnQuest 2742
-    .maxlevel 58
-step
-    .goto The Hinterlands,34.76,68.27
-    >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
-    *Undamaged Venom Sac: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
-    .complete -2934,1
-    .mob Witherbark Broodguard
-    .isOnQuest 2934
-    .maxlevel 56
-step
     .goto The Hinterlands,33.75,75.21
     >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
     .turnin -1429,1 >>Turn in The Atal'ai Exile if you have it
@@ -103,19 +68,60 @@ step
     .isOnQuest 81954
     .maxlevel 56
 step
-    .goto The Hinterlands,86.30,59.01
-    >>Click |cRXP_PICK_Rin'ji's Secret|r
-    .turnin -2742,1 >>Turn in Rin'ji is Trapped!
+    .goto The Hinterlands,34.76,68.27
+    >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
+    *Undamaged Venom Sac: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
+    .complete -2934,1
+    .mob Witherbark Broodguard
+    .isOnQuest 2934
+    .maxlevel 56
 step
-    .goto The Hinterlands,86.30,59.01
-    >>Click |cRXP_PICK_Rin'ji's Secret|r
-    .accept 2782 >>Accept Rin'ji's Secret (level 42)
-    *Rin'ji's Secret: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .isQuestTurnedIn 2742
+    .goto The Hinterlands,26.71,48.59
+    >>|cRXP_WARN_The next quests are for level 44 and up. If you're lower, do another zone of your level first|r
+    .xp 44
 step
-    .goto The Hinterlands,78.80,78.25
-    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
-    .xp 45
+    .goto The Hinterlands,26.71,48.59
+    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
+    .turnin -650,1 >>Turn in Ripple Recovery if you have it
+    .target Gilveradin Sunchaser
+    .isOnQuest 650
+step
+    .goto The Hinterlands,26.71,48.59
+    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
+    .accept 77 >>Accept A Sticky Situation
+    .target Gilveradin Sunchaser
+    *Only if you have done Ripple Recovery (650, starts in Orgrimmar)
+    .isQuestTurnedIn 650
+step
+    .goto The Hinterlands,31.99,46.82
+    >>Go to |cRXP_PICK_Highvale Records|r and do what the quest asks (Lines of Communication)
+    .complete -2995,1
+    .isOnQuest 2995
+    .maxlevel 58
+step
+    .goto The Hinterlands,52.21,49.11
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r, |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Green Sludge|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
+    .mob Razorbeak Skylord
+    .mob Savage Owlbeast
+    .mob Green Sludge
+    .collect 8704,1,485
+    .use 8704
+    .accept 485 >>Accept Find OOX-09/HL!
+step
+    .goto The Hinterlands,49.35,37.66
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
+    .turnin 485 >>Turn in Find OOX-09/HL!
+    .target Homing Robot OOX-09/HL
+step
+    .goto The Hinterlands,49.35,37.66
+    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
+    .accept 836 >>Accept Rescue OOX-09/HL!
+    .target Homing Robot OOX-09/HL
+step
+    .goto The Hinterlands,79.14,61.36
+    >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
+    *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
+    .complete 836,1
 step
     .goto The Hinterlands,78.80,78.25
     >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
@@ -129,8 +135,8 @@ step
 step
     .goto The Hinterlands,79.16,79.53
     >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
-    .accept 7829 >>Accept Hunt the Savages
     .accept 7828 >>Accept Stalking the Stalkers
+    .accept 7829 >>Accept Hunt the Savages
     .accept 7830 >>Accept Avenging the Fallen
     .target Huntsman Markhor
 step
@@ -149,69 +155,51 @@ step
     .complete 7844,1
     .mob Vilebranch Scalper
 step
+    .goto The Hinterlands,60.60,52.20
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
+    .complete 7830,1
+    .mob Razorbeak Skylord
+step
     .goto The Hinterlands,57.40,42.60
     >>Open |cRXP_PICK_Slagtree's Lost Tools|r. Loot |cRXP_LOOT_Slagtree's Lost Tools|r (Vilebranch Hooligans)
     .complete 7839,1
+step
+    .goto The Hinterlands,57.27,41.09
+    >>Around the abandoned Horde base in Skulk Rock: Open |cRXP_PICK_Horde Supply Crate|r. Loot 10 |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
+    .complete 77,1
+    .isOnQuest 77
 step
     .goto The Hinterlands,53.60,49.20
     >>Kill 20 |cRXP_ENEMY_Savage Owlbeast|r (Hunt the Savages)
     .complete 7829,1
     .mob Savage Owlbeast
 step
-    .goto The Hinterlands,52.21,49.11
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r, |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Green Sludge|r until you get |cRXP_LOOT_OOX-09/HL Distress Beacon|r, then use it to start the quest
-    .mob Razorbeak Skylord
-    .mob Savage Owlbeast
-    .mob Green Sludge
-    .collect 8704,1,485
-    .use 8704
-    .accept 485 >>Accept Find OOX-09/HL!
-step
-    .goto The Hinterlands,47.56,66.49
-    >>Kill 15 |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
-    .complete 7844,2
-    .mob Vilebranch Soothsayer
-step
     .goto The Hinterlands,39.86,50.59
     >>Kill 15 |cRXP_ENEMY_Silvermane Howler|r (Stalking the Stalkers)
     .complete 7828,2
     .mob Silvermane Howler
 step
-    .goto The Hinterlands,31.83,48.34
-    >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
-    .complete 7841,1
-    .mob Highvale Scout
-step
-    .goto The Hinterlands,26.71,48.59
-    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
-    .turnin -650,1 >>Turn in Ripple Recovery if you have it
-    .target Gilveradin Sunchaser
-    .isOnQuest 650
-step
-    .goto The Hinterlands,26.71,48.59
-    >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
-    .accept 77 >>Accept A Sticky Situation
-    .target Gilveradin Sunchaser
-    *Only if you have done Ripple Recovery (650, starts in Orgrimmar)
-    .isQuestTurnedIn 650
-step
-    .goto The Hinterlands,31.08,47.87
-    >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
+    .goto The Hinterlands,33.33,47.34
     >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Outrunner|r (Message to the Wildhammer)
-    .complete 7841,4
+    >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
+    >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
     .complete 7841,2
-    .mob Highvale Marksman
+    .complete 7841,1
+    .complete 7841,4
     .mob Highvale Outrunner
-step
-    .goto The Hinterlands,47.17,40.35
-    >>Around the abandoned Horde base in Skulk Rock: Open |cRXP_PICK_Horde Supply Crate|r. Loot 10 |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
-    .complete 77,1
-    .isOnQuest 77
+    .mob Highvale Scout
+    .mob Highvale Marksman
 step
     .goto The Hinterlands,30.80,47.61
     >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Ranger|r (Message to the Wildhammer)
     .complete 7841,3
     .mob Highvale Ranger
+step
+    .goto The Hinterlands,29.63,48.66
+    >>Go to |cRXP_PICK_Highvale Notes|r and do what the quest asks (Lines of Communication)
+    .complete -2995,2
+    .isOnQuest 2995
+    .maxlevel 58
 step
     .goto The Hinterlands,26.71,48.59
     >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
@@ -226,38 +214,29 @@ step
     *Ripple Delivery: keep it, you turn it in when you go to Dran Droffers in Orgrimmar
     .isQuestTurnedIn 77
 step
-    .goto The Hinterlands,49.35,37.66
-    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
-    .turnin 485 >>Turn in Find OOX-09/HL!
-    .target Homing Robot OOX-09/HL
+    .goto The Hinterlands,28.56,46.05
+    >>Go to |cRXP_PICK_Highvale Report|r and do what the quest asks (Lines of Communication)
+    *Lines of Communication: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete -2995,3
+    .isOnQuest 2995
+    .maxlevel 58
 step
-    .goto The Hinterlands,49.35,37.66
-    >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
-    .accept 836 >>Accept Rescue OOX-09/HL!
-    .target Homing Robot OOX-09/HL
+    .goto The Hinterlands,30.73,46.90
+    >>Talk to |cRXP_FRIENDLY_Rin'ji|r
+    .accept 2742 >>Accept Rin'ji is Trapped!
+    .target Rin'ji
+    .maxlevel 58
 step
-    .goto The Hinterlands,79.14,61.36
-    >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
-    *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 836,1
+    .goto The Hinterlands,34.58,56.33
+    >>Escort Rin'ji to safety (Rin'ji is Trapped!)
+    .complete -2742,1
+    .isOnQuest 2742
+    .maxlevel 58
 step
-    .goto The Hinterlands,79.38,79.08
-    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
-    .turnin 7841 >>Turn in Message to the Wildhammer
-    .accept 7842 >>Accept Another Message to the Wildhammer
-    .target Otho Moji'ko
-step
-    .goto The Hinterlands,78.80,78.25
-    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
-    .turnin 7844 >>Turn in Cannibalistic Cousins
-    .target Mystic Yayo'jin
-step
-    .goto The Hinterlands,60.60,52.20
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
-    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot 10 |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
-    .complete 7830,1
-    .complete 7842,1
-    .mob Razorbeak Skylord
+    .goto The Hinterlands,47.56,66.49
+    >>Kill 15 |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
+    .complete 7844,2
+    .mob Vilebranch Soothsayer
 step
     .goto The Hinterlands,77.23,80.13
     >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r in Revantusk Village
@@ -266,12 +245,38 @@ step
 step
     .goto The Hinterlands,79.16,79.53
     >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
-    .turnin 7829 >>Turn in Hunt the Savages
     .turnin 7828 >>Turn in Stalking the Stalkers
+    .turnin 7829 >>Turn in Hunt the Savages
     .turnin 7830 >>Turn in Avenging the Fallen
     .target Huntsman Markhor
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
+    .turnin 7841 >>Turn in Message to the Wildhammer
+    .accept 7842 >>Accept Another Message to the Wildhammer
+    .target Otho Moji'ko
+step
+    .goto The Hinterlands,60.60,52.20
+    >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot 10 |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
+    .complete 7842,1
+    .mob Razorbeak Skylord
+step
+    .goto The Hinterlands,78.80,78.25
+    >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
+    .turnin 7844 >>Turn in Cannibalistic Cousins
+    .target Mystic Yayo'jin
+step
+    .goto The Hinterlands,79.38,79.08
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .turnin 7842 >>Turn in Another Message to the Wildhammer
     .target Otho Moji'ko
+step
+    .goto The Hinterlands,86.30,59.01
+    >>Click |cRXP_PICK_Rin'ji's Secret|r
+    .turnin -2742,1 >>Turn in Rin'ji is Trapped!
+step
+    .goto The Hinterlands,86.30,59.01
+    >>Click |cRXP_PICK_Rin'ji's Secret|r
+    .accept 2782 >>Accept Rin'ji's Secret
+    *Rin'ji's Secret: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .isQuestTurnedIn 2742

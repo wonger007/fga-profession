@@ -8,76 +8,14 @@
 #next 21-25 The Barrens (H)
 
 step
-    .goto The Barrens,45.34,28.41
+    .goto The Barrens,44.86,59.14
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto The Barrens,45.34,28.41
+    .goto The Barrens,44.86,59.14
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Kadrak: from Darn Talongrip in Stonetalon Mountains
     +On my way
-step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .accept 852 >>Accept Hezrul Bloodmark
-    .target Regthar Deathgate
-    *Only if you have done Verog the Dervish (851, in the 11-15 guide)
-    .isQuestTurnedIn 851
-    .maxlevel 25
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
-    .accept 6541 >>Accept Report to Kadrak (level 17)
-    .target Thork
-step
-    .goto The Barrens,51.62,30.90
-    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
-    .accept 876 >>Accept Serena Bloodfeather
-    .target Darsok Swiftdagger
-    *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
-    .isQuestTurnedIn 875
-    .maxlevel 26
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
-    .accept 899 >>Accept Consumed by Hatred
-    .target Mankrik
-    .maxlevel 26
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
-    .accept 4921 >>Accept Lost in Battle
-    .target Mankrik
-step
-    .goto The Barrens,49.30,33.04
-    >>Click |cRXP_PICK_Scrolls|r
-    .accept 78143 >>Accept Secrets of the Dreamers
-    .maxlevel 26
-step
-    .goto The Barrens,49.30,33.04
-    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Secrets of the Dreamers|r (Secrets of the Dreamers)
-    *Secrets of the Dreamers: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -78143,1
-    .isOnQuest 78143
-    .maxlevel 26
-step
-    .goto The Barrens,46.04,41.14
-    >>Kill |cRXP_ENEMY_Hezrul Bloodmark|r. Loot |cRXP_LOOT_Hezrul's Head|r (Hezrul Bloodmark)
-    .complete -852,1
-    .mob Hezrul Bloodmark
-    .isOnQuest 852
-    .maxlevel 25
-step
-    .goto The Barrens,49.33,50.32
-    >>Talk to |cRXP_FRIENDLY_Beaten Corpse|r or do what the quest asks there (Lost in Battle)
-    .complete 4921,1
-    .target Beaten Corpse
-step
-    .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
-    .accept 878 >>Accept Tribes at War
-    .target Mangletooth
-    .maxlevel 27
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
@@ -87,23 +25,90 @@ step
     .isQuestTurnedIn 3261
     .maxlevel 25
 step
-    .goto The Barrens,51.33,55.16
-    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot 60 |cRXP_LOOT_Bristleback Quilboar Tusk|r (Consumed by Hatred)
-    >>Kill 12 |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
-    .complete -899,1
-    .complete -878,2
-    .mob Bristleback Thornweaver
-    .mob Bristleback Hunter
-    .mob Bristleback Geomancer
-    .isOnQuest 899,878
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .accept 852 >>Accept Hezrul Bloodmark
+    .target Regthar Deathgate
+    *Only if you have done Verog the Dervish (851, in the 11-15 guide)
+    .isQuestTurnedIn 851
+    .maxlevel 25
+step
+    .goto The Barrens,46.04,41.14
+    >>Kill |cRXP_ENEMY_Hezrul Bloodmark|r. Loot |cRXP_LOOT_Hezrul's Head|r (Hezrul Bloodmark)
+    .complete -852,1
+    .mob Hezrul Bloodmark
+    .isOnQuest 852
+    .maxlevel 25
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .turnin -852,1 >>Turn in Hezrul Bloodmark
+    .target Regthar Deathgate
+    .isOnQuest 852
+step
+    .goto The Barrens,59.80,30.60
+    >>Kill |cRXP_ENEMY_Ishamuhale|r. Loot |cRXP_LOOT_Ishamuhale's Fang|r (Ishamuhale)
+    .complete -882,1
+    .mob Ishamuhale
+    .isOnQuest 882
+    .maxlevel 25
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
+    .turnin -882,1 >>Turn in Ishamuhale
+    .target Jorn Skyseer
+    .isOnQuest 882
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
+    .accept 907 >>Accept Enraged Thunder Lizards
+    .target Jorn Skyseer
+    .isQuestTurnedIn 882
+    .maxlevel 24
+step
+    .goto The Barrens,48.95,59.71
+    >>Kill |cRXP_ENEMY_Thunderhead|r or |cRXP_ENEMY_Stormsnout|r. Loot 3 |cRXP_LOOT_Thunder Lizard Blood|r (Enraged Thunder Lizards)
+    .complete -907,1
+    .mob Thunderhead
+    .mob Stormsnout
+    .isOnQuest 907
+    .maxlevel 24
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
+    .turnin -907,1 >>Turn in Enraged Thunder Lizards
+    .target Jorn Skyseer
+    .isOnQuest 907
+step
+    .goto The Barrens,44.86,59.14
+    >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
+    .xp 17
+step
+    .goto The Barrens,44.86,59.14
+    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
+    .accept 913 >>Accept Cry of the Thunderhawk
+    .target Jorn Skyseer
+    .isQuestTurnedIn 907
     .maxlevel 26
+step
+    .goto The Barrens,44.55,59.26
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
+    .accept 878 >>Accept Tribes at War
+    .target Mangletooth
+    .maxlevel 27
+step
+    .goto The Barrens,45.51,53.76
+    >>Kill 6 |cRXP_ENEMY_Bristleback Water Seeker|r (Tribes at War)
+    .complete -878,1
+    .mob Bristleback Water Seeker
+    .isOnQuest 878
+    .maxlevel 27
 step
     .goto The Barrens,51.33,55.16
     >>Kill 12 |cRXP_ENEMY_Bristleback Thornweaver|r (Tribes at War)
     .complete -878,2
     .mob Bristleback Thornweaver
     .isOnQuest 878
-    .xp <27,1
     .maxlevel 27
 step
     .goto The Barrens,53.32,53.19
@@ -161,42 +166,49 @@ step
     .turnin -92706,1 >>Turn in WANTED: Bruuz
     .target Gazlowe
 step
-    .goto The Barrens,59.80,30.60
-    >>Kill |cRXP_ENEMY_Ishamuhale|r. Loot |cRXP_LOOT_Ishamuhale's Fang|r (Ishamuhale)
-    .complete -882,1
-    .mob Ishamuhale
-    .isOnQuest 882
-    .maxlevel 25
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
-    .turnin -899,1 >>Turn in Consumed by Hatred
-    .turnin 4921 >>Turn in Lost in Battle
-    .target Mankrik
-step
-    .goto The Barrens,51.95,31.58
-    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
-    .accept 95774 >>Accept Her Name Is Olgra
-    .target Mankrik
-    .maxlevel 26
-step
     .goto The Barrens,52.65,29.06
     >>Talk to |cRXP_FRIENDLY_Gur'ak|r at the Crossroads
     .accept 97003 >>Accept Chol'aruk the Ravener
     .target Gur'ak
     .maxlevel 27
 step
-    .goto The Barrens,56.30,8.80
-    >>Click |cRXP_PICK_Manual|r
-    .accept 78145 >>Accept Arcanic Systems Manual
+    .goto The Barrens,51.62,30.90
+    >>Talk to |cRXP_FRIENDLY_Darsok Swiftdagger|r at the Crossroads, at the top of the tower
+    .accept 876 >>Accept Serena Bloodfeather
+    .target Darsok Swiftdagger
+    *Only if you have done Harpy Lieutenants (875, in the 11-15 guide)
+    .isQuestTurnedIn 875
     .maxlevel 26
 step
-    .goto The Barrens,56.30,8.80
-    >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Arcanic Systems Manual|r (Arcanic Systems Manual)
-    *Arcanic Systems Manual: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -78145,1
-    .isOnQuest 78145
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
+    .accept 6541 >>Accept Report to Kadrak
+    .target Thork
+step
+    .goto The Barrens,51.07,29.63
+    >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
+    .accept 868 >>Accept Egg Hunt
+    .target Korran
+    .maxlevel 28
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .accept 4021 >>Accept Counterattack!
+    .target Regthar Deathgate
+    .isQuestTurnedIn 852
     .maxlevel 26
+step
+    .goto The Barrens,44.53,28.15
+    >>Open |cRXP_PICK_Krom'zar's Banner|r. Loot |cRXP_LOOT_Piece of Krom'zar's Banner|r (Counterattack!)
+    .complete -4021,1
+    .isOnQuest 4021
+    .maxlevel 26
+step
+    .goto The Barrens,45.34,28.41
+    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
+    .turnin -4021,1 >>Turn in Counterattack!
+    .target Regthar Deathgate
+    .isOnQuest 4021
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
@@ -206,7 +218,7 @@ step
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
-    .accept 6543 >>Accept The Warsong Reports (level 17)
+    .accept 6543 >>Accept The Warsong Reports
     .target Kadrak
     .maxlevel 25
 step
@@ -249,57 +261,72 @@ step
     .turnin -6543,1 >>Turn in The Warsong Reports
     .target Kadrak
 step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .turnin -852,1 >>Turn in Hezrul Bloodmark
-    .target Regthar Deathgate
-    .isOnQuest 852
-step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .accept 4021 >>Accept Counterattack!
-    .target Regthar Deathgate
-    .isQuestTurnedIn 852
+    .goto The Barrens,56.30,8.80
+    >>Click |cRXP_PICK_Manual|r
+    .accept 78145 >>Accept Arcanic Systems Manual
     .maxlevel 26
 step
-    .goto The Barrens,44.53,28.15
-    >>Open |cRXP_PICK_Krom'zar's Banner|r. Loot |cRXP_LOOT_Piece of Krom'zar's Banner|r (Counterattack!)
-    .complete -4021,1
-    .isOnQuest 4021
+    .goto The Barrens,56.30,8.80
+    >>Open |cRXP_PICK_Manual|r. Loot |cRXP_LOOT_Arcanic Systems Manual|r (Arcanic Systems Manual)
+    *Arcanic Systems Manual: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -78145,1
+    .isOnQuest 78145
     .maxlevel 26
 step
-    .goto The Barrens,45.34,28.41
-    >>Talk to |cRXP_FRIENDLY_Regthar Deathgate|r
-    .turnin -4021,1 >>Turn in Counterattack!
-    .target Regthar Deathgate
-    .isOnQuest 4021
-step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
-    .accept 1487 >>Accept Deviate Eradication
-    .target Ebru
-    *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
+    .goto The Barrens,57.53,27.06
+    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
+    .complete -97003,1
+    .mob Chol'aruk
+    .isOnQuest 97003
     .maxlevel 27
 step
-    .goto The Barrens,45.51,53.76
-    >>Kill 6 |cRXP_ENEMY_Bristleback Water Seeker|r (Tribes at War)
-    .complete -878,1
-    .mob Bristleback Water Seeker
-    .isOnQuest 878
-    .maxlevel 27
+    .goto The Barrens,52.65,29.06
+    >>Talk to |cRXP_FRIENDLY_Gur'ak|r at the Crossroads
+    .turnin -97003,1 >>Turn in Chol'aruk the Ravener
+    .target Gur'ak
 step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
-    .turnin -882,1 >>Turn in Ishamuhale
-    .target Jorn Skyseer
-    .isOnQuest 882
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
+    .accept 899 >>Accept Consumed by Hatred
+    .target Mankrik
+    .maxlevel 26
 step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
-    .accept 907 >>Accept Enraged Thunder Lizards
-    .target Jorn Skyseer
-    .isQuestTurnedIn 882
-    .maxlevel 24
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
+    .accept 4921 >>Accept Lost in Battle
+    .target Mankrik
+step
+    .goto The Barrens,49.33,50.32
+    >>Talk to |cRXP_FRIENDLY_Beaten Corpse|r or do what the quest asks there (Lost in Battle)
+    .complete 4921,1
+    .target Beaten Corpse
+step
+    .goto The Barrens,50.09,53.20
+    >>Kill |cRXP_ENEMY_Lakota'mani|r until you get |cRXP_LOOT_Hoof of Lakota'mani|r, then use it to start the quest
+    .mob Lakota'mani
+    .collect 5099,1,883
+    .use 5099
+    .accept 883 >>Accept Lakota'mani
+    .maxlevel 28
+step
+    .goto The Barrens,47.87,70.86
+    >>Open |cRXP_PICK_Silithid Mound|r. Loot 12 |cRXP_LOOT_Silithid Egg|r. You need |cRXP_LOOT_Digging Claw|r for this, which the quest gives you (Egg Hunt)
+    .complete -868,1
+    .use 5059
+    .isOnQuest 868
+    .maxlevel 28
+step
+    .goto The Barrens,47.11,74.40
+    >>Kill |cRXP_ENEMY_Greater Thunderhawk|r. Loot |cRXP_LOOT_Thunderhawk Wings|r (Cry of the Thunderhawk)
+    .complete -913,1
+    .mob Greater Thunderhawk
+    .isOnQuest 913
+    .maxlevel 26
+step
+    .goto The Barrens,46.36,73.90
+    >>Click |cRXP_PICK_Burned-Out Remains|r
+    .accept 79007 >>Accept ... and that note you found
+    *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in Westfall
 step
     .goto The Barrens,44.55,59.26
     >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
@@ -313,47 +340,10 @@ step
     .isQuestTurnedIn 878
     .maxlevel 27
 step
-    .goto The Barrens,45.51,53.76
-    >>Kill |cRXP_ENEMY_Bristleback Hunter|r, |cRXP_ENEMY_Bristleback Thornweaver|r or |cRXP_ENEMY_Bristleback Water Seeker|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
-    .complete -5052,1
-    .mob Bristleback Hunter
-    .mob Bristleback Thornweaver
-    .mob Bristleback Water Seeker
-    .isOnQuest 5052
-    .maxlevel 27
-step
-    .goto The Barrens,48.95,59.71
-    >>Kill |cRXP_ENEMY_Thunderhead|r or |cRXP_ENEMY_Stormsnout|r. Loot 3 |cRXP_LOOT_Thunder Lizard Blood|r (Enraged Thunder Lizards)
-    .complete -907,1
-    .mob Thunderhead
-    .mob Stormsnout
-    .isOnQuest 907
-    .maxlevel 24
-step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
-    .turnin -907,1 >>Turn in Enraged Thunder Lizards
+    .turnin -883 >>Turn in Lakota'mani
     .target Jorn Skyseer
-    .isOnQuest 907
-step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
-    .accept 913 >>Accept Cry of the Thunderhawk
-    .target Jorn Skyseer
-    .isQuestTurnedIn 907
-    .maxlevel 26
-step
-    .goto The Barrens,44.55,59.26
-    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
-    .turnin -5052,1 >>Turn in Blood Shards of Agamaggan
-    .target Mangletooth
-step
-    .goto The Barrens,46.76,50.95
-    >>Kill |cRXP_ENEMY_Thunderhawk Hatchling|r. Loot |cRXP_LOOT_Thunderhawk Wings|r (Cry of the Thunderhawk)
-    .complete -913,1
-    .mob Thunderhawk Hatchling
-    .isOnQuest 913
-    .maxlevel 26
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
@@ -361,12 +351,26 @@ step
     .target Jorn Skyseer
     .isOnQuest 913
 step
-    .goto The Barrens,48.75,51.77
-    >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot 4 |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
-    .complete -95774,1
-    .mob Razormane Raider
-    .isOnQuest 95774
+    .goto The Barrens,51.33,55.16
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot 60 |cRXP_LOOT_Bristleback Quilboar Tusk|r (Consumed by Hatred)
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
+    .complete -899,1
+    .complete -5052,1
+    .mob Bristleback Thornweaver
+    .mob Bristleback Hunter
+    .mob Bristleback Geomancer
+    .isOnQuest 899,5052
     .maxlevel 26
+step
+    .goto The Barrens,51.33,55.16
+    >>Kill |cRXP_ENEMY_Bristleback Thornweaver|r, |cRXP_ENEMY_Bristleback Hunter|r or |cRXP_ENEMY_Bristleback Geomancer|r. Loot |cRXP_LOOT_Blood Shard|r (Blood Shards of Agamaggan)
+    .complete -5052,1
+    .mob Bristleback Thornweaver
+    .mob Bristleback Hunter
+    .mob Bristleback Geomancer
+    .isOnQuest 5052
+    .xp <27,1
+    .maxlevel 27
 step
     .goto The Barrens,60.43,54.77
     >>Kill |cRXP_ENEMY_Cannoneer Whessan|r (The Guns of Northwatch)
@@ -376,13 +380,13 @@ step
     .maxlevel 26
 step
     .goto The Barrens,61.85,54.65
-    >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot 10 |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
     >>Kill |cRXP_ENEMY_Captain Fairmount|r (The Guns of Northwatch)
+    >>Kill |cRXP_ENEMY_Theramore Marine|r, |cRXP_ENEMY_Theramore Preserver|r or |cRXP_ENEMY_Captain Fairmount|r. Loot 10 |cRXP_LOOT_Theramore Medal|r (The Guns of Northwatch)
     *The Guns of Northwatch has more parts after this
     +Done here
+    .mob Captain Fairmount
     .mob Theramore Marine
     .mob Theramore Preserver
-    .mob Captain Fairmount
     .isOnQuest 891
     .maxlevel 26
 step
@@ -410,8 +414,8 @@ step
 step
     .goto The Barrens,62.29,39.03
     >>Talk to |cRXP_FRIENDLY_Captain Thalo'thas Brightsun|r in Ratchet
-    .turnin -898,1 >>Turn in Free From the Hold
     .turnin -891,1 >>Turn in The Guns of Northwatch
+    .turnin -898,1 >>Turn in Free From the Hold
     .target Captain Thalo'thas Brightsun
 step
     .goto The Barrens,62.37,37.62
@@ -419,17 +423,24 @@ step
     .turnin -1069,1 >>Turn in Deepmoss Spider Eggs
     .target Mebok Mizzyrix
 step
-    .goto The Barrens,57.53,27.06
-    >>Kill |cRXP_ENEMY_Chol'aruk|r (elite, bring help). Loot |cRXP_LOOT_Chol'aruk's Head|r (Chol'aruk the Ravener)
-    .complete -97003,1
-    .mob Chol'aruk
-    .isOnQuest 97003
-    .maxlevel 27
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
+    .turnin 4921 >>Turn in Lost in Battle
+    .turnin -899,1 >>Turn in Consumed by Hatred
+    .target Mankrik
 step
-    .goto The Barrens,52.65,29.06
-    >>Talk to |cRXP_FRIENDLY_Gur'ak|r at the Crossroads
-    .turnin -97003,1 >>Turn in Chol'aruk the Ravener
-    .target Gur'ak
+    .goto The Barrens,51.95,31.58
+    >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
+    .accept 95774 >>Accept Her Name Is Olgra
+    .target Mankrik
+    .maxlevel 26
+step
+    .goto The Barrens,50.92,49.65
+    >>Kill |cRXP_ENEMY_Razormane Raider|r. Loot 4 |cRXP_LOOT_Olgra's Adornments|r (Her Name Is Olgra)
+    .complete -95774,1
+    .mob Razormane Raider
+    .isOnQuest 95774
+    .maxlevel 26
 step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
@@ -450,22 +461,37 @@ step
     .isQuestTurnedIn 876
 step
     .goto The Barrens,51.07,29.63
-    >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
-    .xp 19
-step
-    .goto The Barrens,51.07,29.63
     >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
-    .accept 868 >>Accept Egg Hunt
+    .turnin -868,1 >>Turn in Egg Hunt
     .target Korran
-    .maxlevel 28
 step
-    .goto The Barrens,46.13,49.28
-    >>Kill |cRXP_ENEMY_Lakota'mani|r until you get |cRXP_LOOT_Hoof of Lakota'mani|r, then use it to start the quest
-    .mob Lakota'mani
-    .collect 5099,1,883
-    .use 5099
-    .accept 883 >>Accept Lakota'mani
-    .maxlevel 28
+    .goto The Barrens,49.30,33.04
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 78143 >>Accept Secrets of the Dreamers
+    .maxlevel 26
+step
+    .goto The Barrens,49.30,33.04
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Secrets of the Dreamers|r (Secrets of the Dreamers)
+    *Secrets of the Dreamers: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -78143,1
+    .isOnQuest 78143
+    .maxlevel 26
+step
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
+    .accept 1487 >>Accept Deviate Eradication
+    .target Ebru
+    *Deviate Eradication: done inside Wailing Caverns. Pick it up now, finish it with a group
+    .maxlevel 27
+step
+    .goto The Barrens,44.55,59.26
+    >>Talk to |cRXP_FRIENDLY_Mangletooth|r at Camp Taurajo
+    .turnin -5052,1 >>Turn in Blood Shards of Agamaggan
+    .target Mangletooth
+step
+    .goto The Barrens,44.62,59.27
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
 step
     .goto The Barrens,44.62,59.27
     >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r at Camp Taurajo
@@ -473,26 +499,19 @@ step
     .target Grunt Logmar
     .maxlevel 30
 step
-    .goto The Barrens,47.87,70.86
-    >>Open |cRXP_PICK_Silithid Mound|r. Loot 12 |cRXP_LOOT_Silithid Egg|r. You need |cRXP_LOOT_Digging Claw|r for this, which the quest gives you (Egg Hunt)
-    .complete -868,1
-    .use 5059
-    .isOnQuest 868
-    .maxlevel 28
-step
     .goto The Barrens,47.93,77.62
     >>Talk to |cRXP_FRIENDLY_Sulhasa|r
     .accept 98093 >>Accept Field to Clear
     .target Sulhasa
     .maxlevel 30
 step
-    .goto The Barrens,49.15,76.99
-    >>Kill |cRXP_ENEMY_Encroaching Soldier|r (Wrongly Blamed, Justly Corrected)
+    .goto The Barrens,49.11,76.97
     >>Kill |cRXP_ENEMY_Outraged Pillager|r (elite, bring help) (Wrongly Blamed, Justly Corrected)
-    .complete -97250,1
+    >>Kill |cRXP_ENEMY_Encroaching Soldier|r (Wrongly Blamed, Justly Corrected)
     .complete -97250,2
-    .mob Encroaching Soldier
+    .complete -97250,1
     .mob Outraged Pillager
+    .mob Encroaching Soldier
     .isOnQuest 97250
     .maxlevel 30
 step
@@ -516,34 +535,29 @@ step
     .target Gann Stonespire
     .maxlevel 30
 step
+    .goto The Barrens,47.51,85.38
+    >>Kill 5 |cRXP_ENEMY_Bael'dun Foreman|r (Gann's Reclamation)
+    >>Kill 15 |cRXP_ENEMY_Bael'dun Excavator|r (Gann's Reclamation)
+    >>Kill |cRXP_ENEMY_Prospector Khazgorm|r. Loot |cRXP_LOOT_Khazgorm's Journal|r (Gann's Reclamation)
+    *Gann's Reclamation: Prospector Khazgorm is level 26. Bring help, or come back at level 24
+    .complete -843,1
+    .complete -843,2
+    .complete -843,3
+    .mob Bael'dun Foreman
+    .mob Bael'dun Excavator
+    .mob Prospector Khazgorm
+    .isOnQuest 843
+    .maxlevel 30
+step
     .goto The Barrens,47.93,77.62
     >>Talk to |cRXP_FRIENDLY_Sulhasa|r
     .turnin -98093,1 >>Turn in Field to Clear
     .target Sulhasa
 step
-    .goto The Barrens,47.94,85.68
-    >>Kill |cRXP_ENEMY_Prospector Khazgorm|r. Loot |cRXP_LOOT_Khazgorm's Journal|r (Gann's Reclamation)
-    >>Kill 15 |cRXP_ENEMY_Bael'dun Excavator|r (Gann's Reclamation)
-    >>Kill 5 |cRXP_ENEMY_Bael'dun Foreman|r (Gann's Reclamation)
-    *Gann's Reclamation: Prospector Khazgorm is level 26. Bring help, or come back at level 24
-    .complete -843,1
-    .complete -843,2
-    .complete -843,3
-    .mob Prospector Khazgorm
-    .mob Bael'dun Excavator
-    .mob Bael'dun Foreman
-    .isOnQuest 843
-    .maxlevel 30
-step
     .goto The Barrens,45.89,77.00
     >>Talk to |cRXP_FRIENDLY_Gann Stonespire|r
     .turnin -843,1 >>Turn in Gann's Reclamation
     .target Gann Stonespire
-step
-    .goto The Barrens,46.36,73.90
-    >>Click |cRXP_PICK_Burned-Out Remains|r
-    .accept 79007 >>Accept ... and that note you found
-    *... and that note you found: keep it, you turn it in when you go to Burned-Out Remains in Westfall
 step
     .goto The Barrens,44.62,59.27
     >>Talk to |cRXP_FRIENDLY_Grunt Logmar|r at Camp Taurajo
@@ -552,17 +566,7 @@ step
 step
     .goto The Barrens,44.86,59.14
     >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
-    .turnin -883 >>Turn in Lakota'mani
-    .target Jorn Skyseer
-step
-    .goto The Barrens,44.86,59.14
-    >>Talk to |cRXP_FRIENDLY_Jorn Skyseer|r at Camp Taurajo
-    .accept 6382 >>Accept The Ashenvale Hunt (level 20)
+    .accept 6382 >>Accept The Ashenvale Hunt
     .target Jorn Skyseer
     *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
     .isQuestTurnedIn 882
-step
-    .goto The Barrens,51.07,29.63
-    >>Talk to |cRXP_FRIENDLY_Korran|r at the Crossroads
-    .turnin -868,1 >>Turn in Egg Hunt
-    .target Korran

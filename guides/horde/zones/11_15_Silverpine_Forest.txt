@@ -17,21 +17,6 @@ step
     *Thule Ravenclaw: from Bethor Iceshard in Undercity
     +On my way
 step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -447,1 >>Turn in A Recipe For Death if you have it
-    .target Master Apothecary Faranell
-    .isOnQuest 447
-step
-    .goto Undercity,48.82,69.28
-    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .accept 450 >>Accept A Recipe For Death
-    .target Master Apothecary Faranell
-    *A Recipe For Death: needed for quests in Ruins of Lordaeron
-    *Only if you have done A Recipe For Death (447, in the 9-10 guide)
-    .isQuestTurnedIn 447
-    .maxlevel 21
-step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .accept 423 >>Accept Arugal's Folly
@@ -40,32 +25,27 @@ step
     .isQuestTurnedIn 422
     .maxlevel 20
 step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
+    .accept 477 >>Accept Border Crossings
+    .target Shadow Priest Allister
+step
+    .goto Silverpine Forest,49.89,60.33
+    >>Click |cRXP_PICK_Dalaran Crate|r
+    .turnin 477 >>Turn in Border Crossings
+    .accept 478 >>Accept Maps and Runes
+step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
+    .turnin 478 >>Turn in Maps and Runes
+    .accept 481 >>Accept Dalar's Analysis
+    .target Shadow Priest Allister
+step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .accept 437 >>Accept The Dead Fields
     .target High Executor Hadrec
     .maxlevel 20
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .turnin -446,1 >>Turn in Thule Ravenclaw if you have it
-    .target Apothecary Renferrel
-    .isOnQuest 446
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 448 >>Accept Report to Hadrec
-    .target Apothecary Renferrel
-    *Only if you have done Thule Ravenclaw (446, starts in Undercity)
-    .isQuestTurnedIn 446
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 1359 >>Accept Zinge's Delivery
-    .target Apothecary Renferrel
-    *Zinge's Delivery: keep it, you turn it in when you go to Apothecary Zinge in Undercity
-    *Only if you have done Speak with Renferrel (3221, in the 9-10 guide)
-    .isQuestTurnedIn 3221
 step
     .goto Silverpine Forest,38.32,27.13
     >>Kill |cRXP_ENEMY_Moonrage Darksoul|r. Loot 3 |cRXP_LOOT_Darksoul Shackle|r (Arugal's Folly)
@@ -88,9 +68,41 @@ step
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
+    .turnin 481 >>Turn in Dalar's Analysis
+    .accept 482 >>Accept Dalaran's Intentions
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .turnin -423,1 >>Turn in Arugal's Folly
     .target Dalar Dawnweaver
     .isOnQuest 423
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
+    .turnin -437,1 >>Turn in The Dead Fields
+    .target High Executor Hadrec
+step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
+    .turnin 482 >>Turn in Dalaran's Intentions
+    .target Shadow Priest Allister
+step
+    .goto Silverpine Forest,43.98,40.93
+    >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
+    .accept 479 >>Accept Ambermill Investigations
+    .target Shadow Priest Allister
+    .maxlevel 22
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
+    .accept 438 >>Accept The Decrepit Ferry
+    .target High Executor Hadrec
+    .isQuestTurnedIn 437
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
@@ -106,6 +118,40 @@ step
     .isOnQuest 424
     .maxlevel 21
 step
+    .goto Silverpine Forest,58.44,34.90
+    >>Click |cRXP_PICK_Corpse Laden Boat|r
+    .turnin -438 >>Turn in The Decrepit Ferry
+step
+    .goto Silverpine Forest,58.44,34.90
+    >>Click |cRXP_PICK_Corpse Laden Boat|r
+    .accept 439 >>Accept Rot Hide Clues
+    .isQuestTurnedIn 438
+step
+    .goto Silverpine Forest,65.71,24.03
+    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Plague Weaver|r until you get |cRXP_LOOT_A Talking Head|r, then use it to start the quest
+    .mob Raging Rot Hide
+    .mob Rot Hide Savage
+    .mob Rot Hide Plague Weaver
+    .collect 3317,1,460
+    .use 3317
+    .accept 460 >>Accept Resting in Pieces
+    .maxlevel 23
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -447,1 >>Turn in A Recipe For Death if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 447
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .accept 450 >>Accept A Recipe For Death
+    .target Master Apothecary Faranell
+    *A Recipe For Death: needed for quests in Ruins of Lordaeron
+    *Only if you have done A Recipe For Death (447, in the 9-10 guide)
+    .isQuestTurnedIn 447
+    .maxlevel 21
+step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .turnin -424,1 >>Turn in Arugal's Folly
@@ -119,19 +165,18 @@ step
     .isQuestTurnedIn 424
     .maxlevel 21
 step
-    .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .accept 477 >>Accept Border Crossings
-    .target Shadow Priest Allister
-step
-    .goto Silverpine Forest,49.89,60.33
-    >>Click |cRXP_PICK_Dalaran Crate|r
-    .turnin 477 >>Turn in Border Crossings
-    .accept 478 >>Accept Maps and Runes
+    .goto Silverpine Forest,60.18,65.25
+    >>Kill |cRXP_ENEMY_Dalaran Protector|r, |cRXP_ENEMY_Dalaran Mage|r or |cRXP_ENEMY_Dalaran Conjuror|r. Loot 8 |cRXP_LOOT_Dalaran Pendant|r (Ambermill Investigations)
+    .complete -479,1
+    .mob Dalaran Protector
+    .mob Dalaran Mage
+    .mob Dalaran Conjuror
+    .isOnQuest 479
+    .maxlevel 22
 step
     .goto Silverpine Forest,46.50,74.39
     >>Talk to |cRXP_FRIENDLY_Deathstalker Faerleia|r
-    .accept 452 >>Accept Pyrewood Ambush (level 12)
+    .accept 452 >>Accept Pyrewood Ambush
     .target Deathstalker Faerleia
     .maxlevel 21
 step
@@ -164,6 +209,41 @@ step
     .isOnQuest 450
     .maxlevel 21
 step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .turnin -450,1 >>Turn in A Recipe For Death
+    .target Apothecary Renferrel
+    .isOnQuest 450
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .accept 451 >>Accept A Recipe For Death
+    .target Apothecary Renferrel
+    *A Recipe For Death: needed for quests in Ruins of Lordaeron
+    .isQuestTurnedIn 450
+    .maxlevel 24
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .accept 1359 >>Accept Zinge's Delivery
+    .target Apothecary Renferrel
+    *Zinge's Delivery: keep it, you turn it in when you go to Apothecary Zinge in Undercity
+    *Only if you have done Speak with Renferrel (3221, in the 9-10 guide)
+    .isQuestTurnedIn 3221
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .turnin -446,1 >>Turn in Thule Ravenclaw if you have it
+    .target Apothecary Renferrel
+    .isOnQuest 446
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .accept 448 >>Accept Report to Hadrec
+    .target Apothecary Renferrel
+    *Only if you have done Thule Ravenclaw (446, starts in Undercity)
+    .isQuestTurnedIn 446
+step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
     .turnin 448 >>Turn in Report to Hadrec
@@ -172,19 +252,26 @@ step
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .turnin -437,1 >>Turn in The Dead Fields
+    .turnin -439 >>Turn in Rot Hide Clues
     .target High Executor Hadrec
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .accept 438 >>Accept The Decrepit Ferry
+    .accept 443 >>Accept Rot Hide Ichor
     .target High Executor Hadrec
-    .isQuestTurnedIn 437
+    .isQuestTurnedIn 439
+    .maxlevel 23
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
+    .accept 440 >>Accept The Engraved Ring
+    .target High Executor Hadrec
+    *The Engraved Ring: keep it, you turn it in when you go to Magistrate Sevren in Tirisfal Glades
+    .isQuestTurnedIn 439
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .turnin 478 >>Turn in Maps and Runes
-    .accept 481 >>Accept Dalar's Analysis
+    .turnin -479,1 >>Turn in Ambermill Investigations
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,44.20,39.81
@@ -200,32 +287,6 @@ step
     .isQuestTurnedIn 99
     .maxlevel 22
 step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .turnin 481 >>Turn in Dalar's Analysis
-    .accept 482 >>Accept Dalaran's Intentions
-    .target Dalar Dawnweaver
-step
-    .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .turnin 482 >>Turn in Dalaran's Intentions
-    .target Shadow Priest Allister
-step
-    .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .accept 479 >>Accept Ambermill Investigations
-    .target Shadow Priest Allister
-    .maxlevel 22
-step
-    .goto Silverpine Forest,60.18,65.25
-    >>Kill |cRXP_ENEMY_Dalaran Protector|r, |cRXP_ENEMY_Dalaran Mage|r or |cRXP_ENEMY_Dalaran Conjuror|r. Loot 8 |cRXP_LOOT_Dalaran Pendant|r (Ambermill Investigations)
-    .complete -479,1
-    .mob Dalaran Protector
-    .mob Dalaran Mage
-    .mob Dalaran Conjuror
-    .isOnQuest 479
-    .maxlevel 22
-step
     .goto Silverpine Forest,59.58,40.99
     >>Kill |cRXP_ENEMY_Moonrage Bloodhowler|r. Loot 6 |cRXP_LOOT_Worgen Bits|r (Arugal's Folly)
     .complete -98298,1
@@ -233,106 +294,11 @@ step
     .isOnQuest 98298
     .maxlevel 22
 step
-    .goto Silverpine Forest,58.44,34.90
-    >>Click |cRXP_PICK_Corpse Laden Boat|r
-    .turnin -438 >>Turn in The Decrepit Ferry
-step
-    .goto Silverpine Forest,58.44,34.90
-    >>Click |cRXP_PICK_Corpse Laden Boat|r
-    .accept 439 >>Accept Rot Hide Clues
-    .isQuestTurnedIn 438
-step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .turnin -98298,1 >>Turn in Arugal's Folly
-    .target Dalar Dawnweaver
-    .isOnQuest 98298
-step
-    .goto Silverpine Forest,43.98,40.93
-    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .turnin -479,1 >>Turn in Ambermill Investigations
-    .target Shadow Priest Allister
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .turnin -439 >>Turn in Rot Hide Clues
-    .target High Executor Hadrec
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .accept 440 >>Accept The Engraved Ring
-    .target High Executor Hadrec
-    *The Engraved Ring: keep it, you turn it in when you go to Magistrate Sevren in Tirisfal Glades
-    .isQuestTurnedIn 439
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .turnin -450,1 >>Turn in A Recipe For Death
-    .target Apothecary Renferrel
-    .isOnQuest 450
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
-    .xp 14
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 451 >>Accept A Recipe For Death
-    .target Apothecary Renferrel
-    *A Recipe For Death: needed for quests in Ruins of Lordaeron
-    .isQuestTurnedIn 450
-    .maxlevel 24
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .accept 443 >>Accept Rot Hide Ichor
-    .target High Executor Hadrec
-    .isQuestTurnedIn 439
-    .maxlevel 23
-step
-    .goto Silverpine Forest,65.71,24.03
-    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Plague Weaver|r until you get |cRXP_LOOT_A Talking Head|r, then use it to start the quest
-    .mob Raging Rot Hide
-    .mob Rot Hide Savage
-    .mob Rot Hide Plague Weaver
-    .collect 3317,1,460
-    .use 3317
-    .accept 460 >>Accept Resting in Pieces
-    .maxlevel 23
-step
-    .goto Silverpine Forest,65.71,24.03
-    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Plague Weaver|r. Loot 8 |cRXP_LOOT_Rot Hide Ichor|r (Rot Hide Ichor)
-    .complete -443,1
-    .mob Raging Rot Hide
-    .mob Rot Hide Savage
-    .mob Rot Hide Plague Weaver
-    .isOnQuest 443
-    .maxlevel 23
-step
-    .goto Silverpine Forest,67.87,24.85
-    >>Click |cRXP_PICK_Shallow Grave|r
-    .turnin -460 >>Turn in Resting in Pieces
-step
-    .goto Silverpine Forest,67.87,24.85
-    >>Click |cRXP_PICK_Shallow Grave|r
-    .accept 461 >>Accept The Hidden Niche
-    .isQuestTurnedIn 460
-step
-    .goto Silverpine Forest,65.36,24.81
-    >>Click |cRXP_PICK_Dusty Shelf|r
-    .turnin -461 >>Turn in The Hidden Niche
-step
-    .goto Silverpine Forest,65.36,24.81
-    >>Click |cRXP_PICK_Dusty Shelf|r
-    .accept 491 >>Accept Wand to Bethor
-    *Wand to Bethor: keep it, you turn it in when you go to Bethor Iceshard in Undercity
-    .isQuestTurnedIn 461
-step
-    .goto Silverpine Forest,76.96,24.73
-    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot 6 |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
-    .complete -451,2
-    .mob Lake Creeper
-    .mob Elder Lake Creeper
+    .goto Silverpine Forest,72.00,36.80
+    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot 6 |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
+    .complete -451,1
+    .mob Lake Skulker
+    .mob Elder Lake Skulker
     .isOnQuest 451
     .maxlevel 24
 step
@@ -344,14 +310,48 @@ step
     .isOnQuest 451
     .maxlevel 24
 step
-    .goto Silverpine Forest,72.00,36.80
-    >>Kill |cRXP_ENEMY_Lake Skulker|r or |cRXP_ENEMY_Elder Lake Skulker|r. Loot 6 |cRXP_LOOT_Lake Skulker Moss|r (A Recipe For Death)
+    .goto Silverpine Forest,76.96,24.73
+    >>Kill |cRXP_ENEMY_Lake Creeper|r or |cRXP_ENEMY_Elder Lake Creeper|r. Loot 6 |cRXP_LOOT_Lake Creeper Moss|r (A Recipe For Death)
     *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
-    .complete -451,1
-    .mob Lake Skulker
-    .mob Elder Lake Skulker
+    .complete -451,2
+    .mob Lake Creeper
+    .mob Elder Lake Creeper
     .isOnQuest 451
     .maxlevel 24
+step
+    .goto Silverpine Forest,67.87,24.85
+    >>Click |cRXP_PICK_Shallow Grave|r
+    .turnin -460 >>Turn in Resting in Pieces
+step
+    .goto Silverpine Forest,67.87,24.85
+    >>Click |cRXP_PICK_Shallow Grave|r
+    .accept 461 >>Accept The Hidden Niche
+    .isQuestTurnedIn 460
+step
+    .goto Silverpine Forest,65.71,24.03
+    >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Plague Weaver|r. Loot 8 |cRXP_LOOT_Rot Hide Ichor|r (Rot Hide Ichor)
+    .complete -443,1
+    .mob Raging Rot Hide
+    .mob Rot Hide Savage
+    .mob Rot Hide Plague Weaver
+    .isOnQuest 443
+    .maxlevel 23
+step
+    .goto Silverpine Forest,65.36,24.81
+    >>Click |cRXP_PICK_Dusty Shelf|r
+    .turnin -461 >>Turn in The Hidden Niche
+step
+    .goto Silverpine Forest,65.36,24.81
+    >>Click |cRXP_PICK_Dusty Shelf|r
+    .accept 491 >>Accept Wand to Bethor
+    *Wand to Bethor: keep it, you turn it in when you go to Bethor Iceshard in Undercity
+    .isQuestTurnedIn 461
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
+    .turnin -98298,1 >>Turn in Arugal's Folly
+    .target Dalar Dawnweaver
+    .isOnQuest 98298
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn

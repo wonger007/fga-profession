@@ -64,29 +64,6 @@ step
     *Only if you have done A Strange Request (3121, starts in Feralas)
     .isQuestTurnedIn 3121
 step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin -81,1 >>Turn in Ripple Delivery if you have it
-    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
-    .accept 649 >>Accept Ripple Recovery (level 42)
-    .target Dran Droffers
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2341 >>Accept Necklace Recovery, Take 3
-    .target Dran Droffers
-    *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
-    *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
-    *Only if you have done Deliver the Gems (2340, starts in Badlands)
-    .isQuestTurnedIn 2340
-step
-    .goto Orgrimmar,59.65,36.94
-    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
-    .turnin 649 >>Turn in Ripple Recovery
-    .accept 650 >>Accept Ripple Recovery (level 42)
-    .target Malton Droffers
-    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
-step
     .goto Orgrimmar,75.23,34.24
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
     .turnin -2976,1 >>Turn in A Grim Discovery if you have it
@@ -108,3 +85,35 @@ step << Orc
     >>Talk to |cRXP_FRIENDLY_Ogunaro Wolfrunner|r
     .turnin 97194 >>Turn in Learning to Ride << Orc
     .target Ogunaro Wolfrunner
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
+    .target Dran Droffers
+    .isOnQuest 2340
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .accept 2341 >>Accept Necklace Recovery, Take 3
+    .target Dran Droffers
+    *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
+    *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
+    *Only if you have done Deliver the Gems (2340, starts in Badlands)
+    .isQuestTurnedIn 2340
+step
+    .goto Orgrimmar,59.49,36.57
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -81,1 >>Turn in Ripple Delivery if you have it
+    .accept 649 >>Accept Ripple Recovery
+    .target Dran Droffers
+step
+    .goto Orgrimmar,59.65,36.94
+    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
+    .turnin 649 >>Turn in Ripple Recovery
+    .accept 650 >>Accept Ripple Recovery
+    .target Malton Droffers
+    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands

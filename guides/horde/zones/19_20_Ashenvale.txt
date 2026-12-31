@@ -8,17 +8,11 @@
 #next 21-30 Ashenvale (H)
 
 step
-    .goto Ashenvale,12.06,34.63
+    .goto Ashenvale,11.69,34.91
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Ashenvale Hunt: from Warcaller Gorlach in Orgrimmar
     *The Ashenvale Hunt: from Bluff Runner Windstrider in Thunder Bluff
     +On my way
-step
-    .goto Ashenvale,12.06,34.63
-    >>Talk to |cRXP_FRIENDLY_Muglash|r at Zoram'gar Outpost
-    .accept 6641 >>Accept Vorsha the Lasher (level 20)
-    .target Muglash
-    .maxlevel 30
 step
     .goto Ashenvale,11.69,34.91
     >>Talk to |cRXP_FRIENDLY_Marukai|r at Zoram'gar Outpost
@@ -63,13 +57,6 @@ step
     .isOnQuest 6563
     .maxlevel 28
 step
-    .goto Ashenvale,9.57,27.56
-    >>Kill |cRXP_ENEMY_Vorsha the Lasher|r (Vorsha the Lasher)
-    .complete -6641,1
-    .mob Vorsha the Lasher
-    .isOnQuest 6641
-    .maxlevel 30
-step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .turnin -6563,1 >>Turn in The Essence of Aku'Mai
@@ -80,6 +67,23 @@ step
     >>Talk to |cRXP_FRIENDLY_Marukai|r at Zoram'gar Outpost
     .turnin -6442,1 >>Turn in Naga at the Zoram Strand
     .target Marukai
+step
+    .goto Ashenvale,12.06,34.63
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Ashenvale,12.06,34.63
+    >>Talk to |cRXP_FRIENDLY_Muglash|r at Zoram'gar Outpost
+    .accept 6641 >>Accept Vorsha the Lasher
+    .target Muglash
+    .maxlevel 30
+step
+    .goto Ashenvale,9.57,27.56
+    >>Kill |cRXP_ENEMY_Vorsha the Lasher|r (Vorsha the Lasher)
+    .complete -6641,1
+    .mob Vorsha the Lasher
+    .isOnQuest 6641
+    .maxlevel 30
 step
     .goto Ashenvale,12.22,34.22
     >>Talk to |cRXP_FRIENDLY_Warsong Runner|r at Zoram'gar Outpost
@@ -130,6 +134,6 @@ step
     .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
-    .accept 6383 >>Accept The Ashenvale Hunt (level 20)
+    .accept 6383 >>Accept The Ashenvale Hunt
     .turnin 6383 >>Turn in The Ashenvale Hunt
     .target Senani Thunderheart

@@ -70,43 +70,6 @@ step
     .target Raene Wolfrunner
     .maxlevel 32
 step
-    .goto Ashenvale,39.61,36.31
-    >>Kill |cRXP_ENEMY_Dal Bloodclaw|r. Loot |cRXP_LOOT_Dal Bloodclaw's Skull|r (Culling the Threat)
-    .complete -1054,1
-    .mob Dal Bloodclaw
-    .isOnQuest 1054
-    .maxlevel 32
-step
-    .goto Ashenvale,53.54,46.22
-    >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
-    .accept 1026 >>Accept Raene's Cleansing
-    .target Shael'dryn
-    *Only if you have done Raene's Cleansing (1024, in the 18-20 guide)
-    .isQuestTurnedIn 1024
-    .maxlevel 34
-step
-    .goto Ashenvale,54.42,35.40
-    >>Open |cRXP_PICK_Worn Chest|r. Loot |cRXP_LOOT_Iron Shaft|r (Raene's Cleansing)
-    .complete -1026,1
-    .isOnQuest 1026
-    .maxlevel 34
-step
-    .goto Ashenvale,53.54,46.22
-    >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
-    .turnin -1026,1 >>Turn in Raene's Cleansing
-    .target Shael'dryn
-    .isOnQuest 1026
-step
-    .goto Ashenvale,50.24,60.07
-    >>Kill 2 |cRXP_ENEMY_Foulweald Ursa|r (An Aggressive Defense)
-    >>Kill |cRXP_ENEMY_Foulweald Den Watcher|r (An Aggressive Defense)
-    .complete -1025,2
-    .complete -1025,1
-    .mob Foulweald Ursa
-    .mob Foulweald Den Watcher
-    .isOnQuest 1025
-    .maxlevel 31
-step
     .goto Ashenvale,49.80,67.21
     >>Talk to |cRXP_FRIENDLY_Sentinel Velene Starstrike|r at Silverwind Refuge
     .accept 1016 >>Accept Elemental Bracers
@@ -134,20 +97,6 @@ step
     .isQuestTurnedIn 1016
     .maxlevel 32
 step
-    .goto Ashenvale,53.98,64.19
-    >>Kill 10 |cRXP_ENEMY_Foulweald Totemic|r (An Aggressive Defense)
-    >>Kill 12 |cRXP_ENEMY_Foulweald Warrior|r (An Aggressive Defense)
-    .complete -1025,3
-    .complete -1025,4
-    .mob Foulweald Totemic
-    .mob Foulweald Warrior
-    .isOnQuest 1025
-    .maxlevel 31
-step
-    .goto Ashenvale,62.99,71.56
-    >>Click |cRXP_PICK_Gleaming Crescent Pendant|r
-    .accept 98027 >>Accept Gleaming Crescent Necklace (level 22)
-step
     .goto The Barrens,48.22,19.15
     >>Kill |cRXP_ENEMY_Sarilus Foulborne|r. Loot |cRXP_LOOT_Sarilus Foulborne's Head|r (Mage Summoner)
     .complete -1017,1
@@ -160,10 +109,32 @@ step
     .turnin -1017,1 >>Turn in Mage Summoner
     .target Sentinel Velene Starstrike
 step
-    .goto Ashenvale,36.62,49.98
-    >>Talk to |cRXP_FRIENDLY_Maliynn|r in Astranaar
-    .turnin 98027 >>Turn in Gleaming Crescent Necklace
-    .target Maliynn
+    .goto Ashenvale,53.98,64.19
+    >>Kill 10 |cRXP_ENEMY_Foulweald Totemic|r (An Aggressive Defense)
+    >>Kill 12 |cRXP_ENEMY_Foulweald Warrior|r (An Aggressive Defense)
+    .complete -1025,3
+    .complete -1025,4
+    .mob Foulweald Totemic
+    .mob Foulweald Warrior
+    .isOnQuest 1025
+    .maxlevel 31
+step
+    .goto Ashenvale,50.21,60.40
+    >>Kill |cRXP_ENEMY_Foulweald Den Watcher|r (An Aggressive Defense)
+    >>Kill 2 |cRXP_ENEMY_Foulweald Ursa|r (An Aggressive Defense)
+    .complete -1025,1
+    .complete -1025,2
+    .mob Foulweald Den Watcher
+    .mob Foulweald Ursa
+    .isOnQuest 1025
+    .maxlevel 31
+step
+    .goto Ashenvale,39.61,36.31
+    >>Kill |cRXP_ENEMY_Dal Bloodclaw|r. Loot |cRXP_LOOT_Dal Bloodclaw's Skull|r (Culling the Threat)
+    .complete -1054,1
+    .mob Dal Bloodclaw
+    .isOnQuest 1054
+    .maxlevel 32
 step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
@@ -209,8 +180,8 @@ step
     .isOnQuest 976
 step
     .goto Ashenvale,26.20,38.70
-    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
-    .xp 25
+    >>|cRXP_WARN_The next quests are for level 23 and up. If you're lower, do another zone of your level first|r
+    .xp 23
 step
     .goto Ashenvale,26.20,38.70
     >>Talk to |cRXP_FRIENDLY_Delgren the Purifier|r at Maestra's Post
@@ -227,16 +198,34 @@ step
 step
     .goto Ashenvale,53.54,46.22
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
+    .accept 1026 >>Accept Raene's Cleansing
+    .target Shael'dryn
+    *Only if you have done Raene's Cleansing (1024, in the 18-20 guide)
+    .isQuestTurnedIn 1024
+    .maxlevel 34
+step
+    .goto Ashenvale,54.42,35.40
+    >>Open |cRXP_PICK_Worn Chest|r. Loot |cRXP_LOOT_Iron Shaft|r (Raene's Cleansing)
+    .complete -1026,1
+    .isOnQuest 1026
+    .maxlevel 34
+step
+    .goto Ashenvale,53.54,46.22
+    >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
+    .turnin -1026,1 >>Turn in Raene's Cleansing
+    .target Shael'dryn
+    .isOnQuest 1026
+step
+    .goto Ashenvale,53.54,46.22
+    >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
     .accept 1027 >>Accept Raene's Cleansing
     .target Shael'dryn
     .isQuestTurnedIn 1026
     .maxlevel 35
 step
-    .goto Ashenvale,66.62,57.00
-    >>In Night Run: Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
-    .complete -1140,1
-    .isOnQuest 1140
-    .maxlevel 35
+    .goto Ashenvale,62.99,71.56
+    >>Click |cRXP_PICK_Gleaming Crescent Pendant|r
+    .accept 98027 >>Accept Gleaming Crescent Necklace
 step
     .goto Ashenvale,76.62,70.67
     >>Open |cRXP_PICK_Rusty Chest|r. Loot |cRXP_LOOT_Iron Pommel|r (Raene's Cleansing)
@@ -250,12 +239,6 @@ step
     .target Maseara Autumnmoon
     .maxlevel 35
 step
-    .goto Ashenvale,81.60,48.57
-    >>In Satyrnaar: Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
-    .complete -1140,2
-    .isOnQuest 1140
-    .maxlevel 35
-step
     .goto Ashenvale,81.13,49.08
     >>West of Forest Song: Open |cRXP_PICK_Kurothel's Knapsack|r. Loot |cRXP_LOOT_Vine-Wrapped Scroll|r (Vengeful Trail)
     .complete -98417,1
@@ -266,6 +249,18 @@ step
     >>Talk to |cRXP_FRIENDLY_Maseara Autumnmoon|r at Forest Song
     .turnin -98417,1 >>Turn in Vengeful Trail
     .target Maseara Autumnmoon
+step
+    .goto Ashenvale,81.60,48.57
+    >>In Satyrnaar: Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
+    .complete -1140,2
+    .isOnQuest 1140
+    .maxlevel 35
+step
+    .goto Ashenvale,66.62,57.00
+    >>In Night Run: Go to |cRXP_PICK_Circle of Imprisonment|r and do what the quest asks (The Tower of Althalaxx)
+    .complete -1140,1
+    .isOnQuest 1140
+    .maxlevel 35
 step
     .goto Ashenvale,53.54,46.22
     >>Talk to |cRXP_FRIENDLY_Shael'dryn|r
@@ -339,6 +334,11 @@ step
     .accept 1030 >>Accept Raene's Cleansing
     .target Raene Wolfrunner
     .isQuestTurnedIn 1029
+step
+    .goto Ashenvale,36.62,49.98
+    >>Talk to |cRXP_FRIENDLY_Maliynn|r in Astranaar
+    .turnin 98027 >>Turn in Gleaming Crescent Necklace
+    .target Maliynn
 step
     .goto Ashenvale,50.84,75.08
     >>Talk to |cRXP_FRIENDLY_Krolg|r

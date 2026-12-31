@@ -8,33 +8,27 @@
 #next 31-35 Ironforge (A)
 
 step
-    .goto Ironforge,72.73,94.01
+    .goto Ironforge,67.92,46.10
     >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
-    .goto Ironforge,72.73,94.01
+    .goto Ironforge,67.92,46.10
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Sully Balloo's Letter: from Waterlogged Letter in Arathi Highlands
     +On my way
 step
-    .goto Ironforge,72.73,94.01
-    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
-    .accept 1179 >>Accept The Brassbolts Brothers (level 28)
-    .target Pilot Longbeard
-    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
+    .target Klockmort Spannerspan
+    .isOnQuest 2925
 step
-    .goto Ironforge,63.50,67.30
-    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
-    .turnin -637,1 >>Turn in Sully Balloo's Letter if you have it
-    .target Sara Balloo
-    .isOnQuest 637
-step
-    .goto Ironforge,63.50,67.30
-    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
-    .accept 683 >>Accept Sara Balloo's Plea
-    .target Sara Balloo
-    *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
-    .isQuestTurnedIn 637
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .accept 2924 >>Accept Essential Artificials
+    .target Klockmort Spannerspan
+    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 37
 step
     .goto Ironforge,69.83,48.10
     >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
@@ -49,18 +43,18 @@ step
     *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
     .maxlevel 37
 step
-    .goto Ironforge,67.92,46.10
-    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
-    .target Klockmort Spannerspan
-    .isOnQuest 2925
+    .goto Ironforge,63.50,67.30
+    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
+    .turnin -637,1 >>Turn in Sully Balloo's Letter if you have it
+    .target Sara Balloo
+    .isOnQuest 637
 step
-    .goto Ironforge,67.92,46.10
-    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .accept 2924 >>Accept Essential Artificials
-    .target Klockmort Spannerspan
-    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
-    .maxlevel 37
+    .goto Ironforge,63.50,67.30
+    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
+    .accept 683 >>Accept Sara Balloo's Plea
+    .target Sara Balloo
+    *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
+    .isQuestTurnedIn 637
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
@@ -87,6 +81,10 @@ step
     .isOnQuest 686
 step
     .goto Ironforge,39.04,88.05
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
+    .goto Ironforge,39.04,88.05
     >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
     .turnin -689,1 >>Turn in A King's Tribute if you have it
     .target Grand Mason Marblesten
@@ -98,6 +96,12 @@ step
     .target Grand Mason Marblesten
     *Only if you have done A King's Tribute (689, done in Hillsbrad Foothills)
     .isQuestTurnedIn 689
+step
+    .goto Ironforge,72.73,94.01
+    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
+    .accept 1179 >>Accept The Brassbolts Brothers
+    .target Pilot Longbeard
+    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r

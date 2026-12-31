@@ -8,192 +8,15 @@
 #next 09-10 Westfall (A)
 
 step
-    .goto Elwynn Forest,24.57,78.23
+    .goto Elwynn Forest,79.46,68.79
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
-step
-    .goto Elwynn Forest,24.57,78.23
-    >>Click |cRXP_PICK_Wanted Poster|r
-    .accept 176 >>Accept WANTED: "Hogger"
-    .maxlevel 16
-step
-    .goto Elwynn Forest,26.50,86.84
-    >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r, |cRXP_ENEMY_Riverpaw Runt|r or |cRXP_ENEMY_Gruff Swiftbite|r (elite, bring help) until you get |cRXP_LOOT_Gold Pickup Schedule|r, then use it to start the quest
-    .mob Riverpaw Outrunner
-    .mob Riverpaw Runt
-    .mob Gruff Swiftbite
-    .collect 1307,1,123
-    .use 1307
-    .accept 123 >>Accept The Collector (level 7)
-    .maxlevel 15
-step
-    .goto Elwynn Forest,25.02,92.90
-    >>Kill |cRXP_ENEMY_Hogger|r (elite, bring help). Loot |cRXP_LOOT_Huge Gnoll Claw|r (WANTED: "Hogger")
-    .complete -176,1
-    .mob Hogger
-    .isOnQuest 176
-    .maxlevel 16
-step
-    .goto Elwynn Forest,34.66,84.48
-    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r at the Stonefield Farm
-    .accept 88 >>Accept Princess Must Die!
-    .target Ma Stonefield
-    .maxlevel 14
-step
-    .goto Elwynn Forest,42.14,67.26
-    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r in Goldshire
-    .accept 40 >>Accept A Fishy Peril (level 7)
-    .target Remy "Two Times"
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 76 >>Accept The Jasperlode Mine
-    .target Marshal Dughan
-    *Only if you have done The Fargodeep Mine (62, in the 1-5 guide)
-    .isQuestTurnedIn 62
-    .maxlevel 15
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .turnin 40 >>Turn in A Fishy Peril
-    .turnin -176,1 >>Turn in WANTED: "Hogger"
-    .turnin -123 >>Turn in The Collector
-    .accept 35 >>Accept Further Concerns (level 7)
-    .target Marshal Dughan
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 147 >>Accept Manhunt (level 7)
-    .target Marshal Dughan
-    .isQuestTurnedIn 123
-    .maxlevel 15
-step
-    .goto Elwynn Forest,63.20,72.60
-    >>Talk to |cRXP_FRIENDLY_Blixie Fitzwink|r
-    .accept 91725 >>Accept Stolen Enchanting Supplies (level 7)
-    .target Blixie Fitzwink
-    .maxlevel 15
-step
-    .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
-    .accept 91723 >>Accept Delicate Instruments
-    .target Hamish Bergwort
-    .maxlevel 13
-step
-    .goto Elwynn Forest,62.20,55.74
-    >>In Jasperlode Mine: Kill 8 |cRXP_ENEMY_Kobold Geomancer|r (Delicate Instruments)
-    .complete -91723,1
-    .mob Kobold Geomancer
-    .isOnQuest 91723
-    .maxlevel 13
-step
-    .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
-    .turnin -91723,1 >>Turn in Delicate Instruments
-    .target Hamish Bergwort
-step
-    .goto Elwynn Forest,65.10,69.84
-    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
-    .accept 91724 >>Accept Delicate Instruments (level 7)
-    .target Hamish Bergwort
-    .isQuestTurnedIn 91723
-    .maxlevel 15
-step
-    .goto Elwynn Forest,69.66,79.25
-    >>Kill |cRXP_ENEMY_Princess|r. Loot |cRXP_LOOT_Brass Collar|r (Princess Must Die!)
-    >>Kill |cRXP_ENEMY_Morgan the Collector|r. Loot |cRXP_LOOT_The Collector's Ring|r (Manhunt)
-    .complete -88,1
-    .complete -147,1
-    .mob Princess
-    .mob Morgan the Collector
-    .isOnQuest 88,147
-    .maxlevel 14
-step
-    .goto Elwynn Forest,70.67,78.95
-    >>Kill |cRXP_ENEMY_Morgan the Collector|r. Loot |cRXP_LOOT_The Collector's Ring|r (Manhunt)
-    .complete -147,1
-    .mob Morgan the Collector
-    .isOnQuest 147
-    .xp <15,1
-    .maxlevel 15
-step
-    .goto Elwynn Forest,73.97,72.18
-    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .accept 52 >>Accept Protect the Frontier (level 7)
-    .target Guard Thomas
-    .maxlevel 15
-step
-    .goto Elwynn Forest,73.97,72.18
-    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .turnin 35 >>Turn in Further Concerns
-    .accept 37 >>Accept Find the Lost Guards (level 7)
-    .target Guard Thomas
-step
-    .goto Elwynn Forest,72.66,60.34
-    >>Click |cRXP_PICK_A half-eaten body|r
-    .turnin 37 >>Turn in Find the Lost Guards
-    .accept 45 >>Accept Discover Rolf's Fate (level 7)
-step
-    .goto Elwynn Forest,79.80,55.50
-    >>Click |cRXP_PICK_Rolf's corpse|r
-    .turnin 45 >>Turn in Discover Rolf's Fate
-    .accept 71 >>Accept Report to Thomas (level 7)
 step
     .goto Elwynn Forest,79.46,68.79
     >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
     .accept 83 >>Accept Red Linen Goods
     .target Sara Timberlain
     .maxlevel 14
-step
-    .goto Elwynn Forest,76.54,71.92
-    >>Talk to |cRXP_FRIENDLY_Ormin Pelford|r
-    .accept 91733 >>Accept Downstream (level 7)
-    .target Ormin Pelford
-    .maxlevel 15
-step
-    .goto Elwynn Forest,73.97,72.18
-    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .turnin 71 >>Turn in Report to Thomas
-    .accept 39 >>Accept Deliver Thomas' Report (level 7)
-    .target Guard Thomas
-step
-    .goto Elwynn Forest,74.25,76.34
-    >>Open |cRXP_PICK_Waterlogged Saw|r. Loot |cRXP_LOOT_Waterlogged Saw|r (Downstream)
-    .complete -91733,2
-    .isOnQuest 91733
-    .maxlevel 15
-step
-    .goto Elwynn Forest,76.71,82.42
-    >>Open |cRXP_PICK_Waterlogged Axe|r. Loot |cRXP_LOOT_Waterlogged Axe|r (Downstream)
-    .complete -91733,1
-    .isOnQuest 91733
-    .maxlevel 15
-step
-    .goto Elwynn Forest,76.41,84.80
-    >>Kill |cRXP_ENEMY_Croaky|r (elite, bring help) until you get |cRXP_LOOT_Croaky's Head|r, then use it to start the quest
-    .mob Croaky
-    .collect 247826,1,91740
-    .use 247826
-    .accept 91740 >>Accept Croaky's Head (level 7)
-    .maxlevel 16
-step
-    .goto Elwynn Forest,77.29,86.77
-    >>Open |cRXP_PICK_Waterlogged Toolbox|r. Loot |cRXP_LOOT_Waterlogged Toolbox|r (Downstream)
-    .complete -91733,3
-    .isOnQuest 91733
-    .maxlevel 15
-step
-    .goto Elwynn Forest,82.06,83.82
-    >>Kill 8 |cRXP_ENEMY_Prowler|r (Protect the Frontier)
-    .complete -52,1
-    .mob Prowler
-    .isOnQuest 52
-    .maxlevel 15
-step
-    .goto Elwynn Forest,84.75,79.30
-    >>Talk to |cRXP_FRIENDLY_Merell Ross|r at Ridgepoint Tower
-    .turnin -91740 >>Turn in Croaky's Head
-    .target Merell Ross
 step
     .goto Elwynn Forest,81.38,66.11
     >>Talk to |cRXP_FRIENDLY_Supervisor Raelen|r
@@ -213,6 +36,192 @@ step
     .isOnQuest 5545
     .maxlevel 14
 step
+    .goto Elwynn Forest,65.10,69.84
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
+    .accept 91723 >>Accept Delicate Instruments
+    .target Hamish Bergwort
+    .maxlevel 13
+step
+    .goto Elwynn Forest,62.20,55.74
+    >>In Jasperlode Mine: Kill 8 |cRXP_ENEMY_Kobold Geomancer|r (Delicate Instruments)
+    .complete -91723,1
+    .mob Kobold Geomancer
+    .isOnQuest 91723
+    .maxlevel 13
+step
+    .goto Elwynn Forest,61.46,51.43
+    >>In Jasperlode Mine: Open |cRXP_PICK_Mining Tools|r. Loot 4 |cRXP_LOOT_Mining Tools|r (Good Steel)
+    .complete -91732,1
+    .isOnQuest 91732
+    .maxlevel 12
+step
+    .goto Elwynn Forest,34.66,84.48
+    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r at the Stonefield Farm
+    .accept 88 >>Accept Princess Must Die!
+    .target Ma Stonefield
+    .maxlevel 14
+step
+    .goto Elwynn Forest,48.73,83.26
+    >>Kill |cRXP_ENEMY_Defias Bandit|r, |cRXP_ENEMY_Defias Dockworker|r or |cRXP_ENEMY_Defias Rogue Wizard|r. Loot 6 |cRXP_LOOT_Red Linen Bandana|r (Red Linen Goods)
+    .complete -83,1
+    .mob Defias Bandit
+    .mob Defias Dockworker
+    .mob Defias Rogue Wizard
+    .isOnQuest 83
+    .maxlevel 14
+step
+    .goto Elwynn Forest,65.10,69.84
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
+    .turnin -91723,1 >>Turn in Delicate Instruments
+    .target Hamish Bergwort
+step
+    .goto Elwynn Forest,82.47,63.83
+    >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r at the Eastvale Logging Camp
+    .turnin -91732,1 >>Turn in Good Steel
+    .target Hagar Lowe
+step
+    .goto Elwynn Forest,81.38,66.11
+    >>Talk to |cRXP_FRIENDLY_Supervisor Raelen|r
+    .turnin -5545,1 >>Turn in A Bundle of Trouble
+    .target Supervisor Raelen
+step
+    .goto Elwynn Forest,79.46,68.79
+    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
+    .turnin -83,1 >>Turn in Red Linen Goods
+    .target Sara Timberlain
+step
+    .goto Elwynn Forest,69.66,79.25
+    >>Kill |cRXP_ENEMY_Princess|r. Loot |cRXP_LOOT_Brass Collar|r (Princess Must Die!)
+    .complete -88,1
+    .mob Princess
+    .isOnQuest 88
+    .maxlevel 14
+step
+    .goto Elwynn Forest,34.66,84.48
+    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r at the Stonefield Farm
+    .turnin -88,1 >>Turn in Princess Must Die!
+    .target Ma Stonefield
+step
+    .goto Elwynn Forest,26.50,86.84
+    >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
+    .xp 7
+step
+    .goto Elwynn Forest,26.50,86.84
+    >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r, |cRXP_ENEMY_Riverpaw Runt|r or |cRXP_ENEMY_Gruff Swiftbite|r (elite, bring help) until you get |cRXP_LOOT_Gold Pickup Schedule|r, then use it to start the quest
+    .mob Riverpaw Outrunner
+    .mob Riverpaw Runt
+    .mob Gruff Swiftbite
+    .collect 1307,1,123
+    .use 1307
+    .accept 123 >>Accept The Collector
+    .maxlevel 15
+step
+    .goto Elwynn Forest,42.14,67.26
+    >>Talk to |cRXP_FRIENDLY_Remy "Two Times"|r in Goldshire
+    .accept 40 >>Accept A Fishy Peril
+    .target Remy "Two Times"
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 76 >>Accept The Jasperlode Mine
+    .target Marshal Dughan
+    *Only if you have done The Fargodeep Mine (62, in the 1-5 guide)
+    .isQuestTurnedIn 62
+    .maxlevel 15
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .turnin 40 >>Turn in A Fishy Peril
+    .turnin -123 >>Turn in The Collector
+    .accept 35 >>Accept Further Concerns
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 147 >>Accept Manhunt
+    .target Marshal Dughan
+    .isQuestTurnedIn 123
+    .maxlevel 15
+step
+    .goto Elwynn Forest,63.20,72.60
+    >>Talk to |cRXP_FRIENDLY_Blixie Fitzwink|r
+    .accept 91725 >>Accept Stolen Enchanting Supplies
+    .target Blixie Fitzwink
+    .maxlevel 15
+step
+    .goto Elwynn Forest,65.10,69.84
+    >>Talk to |cRXP_FRIENDLY_Hamish Bergwort|r in the Tower of Azora
+    .accept 91724 >>Accept Delicate Instruments
+    .target Hamish Bergwort
+    .isQuestTurnedIn 91723
+    .maxlevel 15
+step
+    .goto Elwynn Forest,70.67,78.95
+    >>Kill |cRXP_ENEMY_Morgan the Collector|r. Loot |cRXP_LOOT_The Collector's Ring|r (Manhunt)
+    .complete -147,1
+    .mob Morgan the Collector
+    .isOnQuest 147
+    .maxlevel 15
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
+    .accept 52 >>Accept Protect the Frontier
+    .target Guard Thomas
+    .maxlevel 15
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
+    .turnin 35 >>Turn in Further Concerns
+    .accept 37 >>Accept Find the Lost Guards
+    .target Guard Thomas
+step
+    .goto Elwynn Forest,72.66,60.34
+    >>Click |cRXP_PICK_A half-eaten body|r
+    .turnin 37 >>Turn in Find the Lost Guards
+    .accept 45 >>Accept Discover Rolf's Fate
+step
+    .goto Elwynn Forest,79.80,55.50
+    >>Click |cRXP_PICK_Rolf's corpse|r
+    .turnin 45 >>Turn in Discover Rolf's Fate
+    .accept 71 >>Accept Report to Thomas
+step
+    .goto Elwynn Forest,76.54,71.92
+    >>Talk to |cRXP_FRIENDLY_Ormin Pelford|r
+    .accept 91733 >>Accept Downstream
+    .target Ormin Pelford
+    .maxlevel 15
+step
+    .goto Elwynn Forest,82.06,83.82
+    >>Kill 8 |cRXP_ENEMY_Prowler|r (Protect the Frontier)
+    .complete -52,1
+    .mob Prowler
+    .isOnQuest 52
+    .maxlevel 15
+step
+    .goto Elwynn Forest,77.29,86.77
+    >>Open |cRXP_PICK_Waterlogged Toolbox|r. Loot |cRXP_LOOT_Waterlogged Toolbox|r (Downstream)
+    .complete -91733,3
+    .isOnQuest 91733
+    .maxlevel 15
+step
+    .goto Elwynn Forest,76.71,82.42
+    >>Open |cRXP_PICK_Waterlogged Axe|r. Loot |cRXP_LOOT_Waterlogged Axe|r (Downstream)
+    .complete -91733,1
+    .isOnQuest 91733
+    .maxlevel 15
+step
+    .goto Elwynn Forest,74.25,76.34
+    >>Open |cRXP_PICK_Waterlogged Saw|r. Loot |cRXP_LOOT_Waterlogged Saw|r (Downstream)
+    .complete -91733,2
+    .isOnQuest 91733
+    .maxlevel 15
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
+    .turnin 71 >>Turn in Report to Thomas
+    .accept 39 >>Accept Deliver Thomas' Report
+    .target Guard Thomas
+step
     .goto Elwynn Forest,74.16,50.94
     >>At Stone Cairn Lake: Kill 8 |cRXP_ENEMY_Defias Rogue Wizard|r (Delicate Instruments)
     .complete -91724,1
@@ -226,12 +235,6 @@ step
     .isOnQuest 91725
     .maxlevel 15
 step
-    .goto Elwynn Forest,61.46,51.43
-    >>In Jasperlode Mine: Open |cRXP_PICK_Mining Tools|r. Loot 4 |cRXP_LOOT_Mining Tools|r (Good Steel)
-    .complete -91732,1
-    .isOnQuest 91732
-    .maxlevel 12
-step
     .goto Elwynn Forest,61.93,53.16
     >>Scout through the Jasperlode Mine (The Jasperlode Mine)
     .complete -76,1
@@ -242,7 +245,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -147,1 >>Turn in Manhunt
     .turnin 39 >>Turn in Deliver Thomas' Report
-    .accept 59 >>Accept Cloth and Leather Armor (level 7)
+    .accept 59 >>Accept Cloth and Leather Armor
     .target Marshal Dughan
 step
     .goto Elwynn Forest,42.11,65.93
@@ -257,27 +260,9 @@ step
     .target Marshal Dughan
     .isQuestTurnedIn 76
 step
-    .goto Elwynn Forest,26.22,58.72
-    >>Kill |cRXP_ENEMY_Defias Bandit|r or |cRXP_ENEMY_Defias Rogue Wizard|r until you get |cRXP_LOOT_Westfall Deed|r, then use it to start the quest
-    .mob Defias Bandit
-    .mob Defias Rogue Wizard
-    .collect 1972,1,184
-    .use 1972
-    .accept 184 >>Accept Furlbrow's Deed (level 8)
-    *Furlbrow's Deed: keep it, you turn it in when you go to Farmer Furlbrow in Westfall
-    .maxlevel 14
-step
-    .goto Elwynn Forest,26.22,58.72
-    >>Kill |cRXP_ENEMY_Defias Bandit|r or |cRXP_ENEMY_Defias Rogue Wizard|r. Loot 6 |cRXP_LOOT_Red Linen Bandana|r (Red Linen Goods)
-    .complete -83,1
-    .mob Defias Bandit
-    .mob Defias Rogue Wizard
-    .isOnQuest 83
-    .maxlevel 14
-step
     .goto Elwynn Forest,24.08,73.20
     >>Talk to |cRXP_FRIENDLY_Sergeant De Vries|r
-    .accept 91738 >>Accept An Apple Treat (level 7)
+    .accept 91738 >>Accept An Apple Treat
     .target Sergeant De Vries
     .maxlevel 15
 step
@@ -306,6 +291,13 @@ step
     .isQuestTurnedIn 76
     .maxlevel 15
 step
+    .goto Elwynn Forest,25.80,85.20
+    >>Kill 5 |cRXP_ENEMY_Young Forest Bear|r (Protect the Frontier)
+    .complete -52,2
+    .mob Young Forest Bear
+    .isOnQuest 52
+    .maxlevel 15
+step
     .goto Elwynn Forest,26.50,86.84
     >>Kill |cRXP_ENEMY_Riverpaw Outrunner|r or |cRXP_ENEMY_Riverpaw Runt|r. Loot 8 |cRXP_LOOT_Painted Gnoll Armband|r (Riverpaw Gnoll Bounty)
     .complete -11,1
@@ -314,23 +306,11 @@ step
     .isOnQuest 11
     .maxlevel 15
 step
-    .goto Elwynn Forest,25.80,85.20
-    >>Kill 5 |cRXP_ENEMY_Young Forest Bear|r (Protect the Frontier)
-    .complete -52,2
-    .mob Young Forest Bear
-    .isOnQuest 52
-    .maxlevel 15
-step
     .goto Elwynn Forest,24.23,74.45
     >>Talk to |cRXP_FRIENDLY_Deputy Rainer|r at the barracks
     .turnin -11,1 >>Turn in Riverpaw Gnoll Bounty
     .target Deputy Rainer
     .isOnQuest 11
-step
-    .goto Elwynn Forest,34.66,84.48
-    >>Talk to |cRXP_FRIENDLY_Ma Stonefield|r at the Stonefield Farm
-    .turnin -88,1 >>Turn in Princess Must Die!
-    .target Ma Stonefield
 step
     .goto Elwynn Forest,63.20,72.60
     >>Talk to |cRXP_FRIENDLY_Blixie Fitzwink|r
@@ -344,7 +324,7 @@ step
 step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .accept 46 >>Accept Bounty on Murlocs (level 7)
+    .accept 46 >>Accept Bounty on Murlocs
     .target Guard Thomas
     .maxlevel 15
 step
@@ -352,6 +332,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .turnin -52,1 >>Turn in Protect the Frontier
     .target Guard Thomas
+step
+    .goto Elwynn Forest,76.54,71.92
+    >>Talk to |cRXP_FRIENDLY_Ormin Pelford|r
+    .turnin -91733,1 >>Turn in Downstream
+    .target Ormin Pelford
+step
+    .goto Elwynn Forest,79.46,68.79
+    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
+    .turnin 59 >>Turn in Cloth and Leather Armor
+    .target Sara Timberlain
 step
     .goto Elwynn Forest,79.08,55.79
     >>Kill |cRXP_ENEMY_Elder Finseer|r, |cRXP_ENEMY_Murloc Lurker|r or |cRXP_ENEMY_Murloc Forager|r. Loot 8 |cRXP_LOOT_Torn Murloc Fin|r (Bounty on Murlocs)
@@ -362,37 +352,67 @@ step
     .isOnQuest 46
     .maxlevel 15
 step
-    .goto Elwynn Forest,82.47,63.83
-    >>Talk to |cRXP_FRIENDLY_Hagar Lowe|r at the Eastvale Logging Camp
-    .turnin -91732,1 >>Turn in Good Steel
-    .target Hagar Lowe
-step
-    .goto Elwynn Forest,81.38,66.11
-    >>Talk to |cRXP_FRIENDLY_Supervisor Raelen|r
-    .turnin -5545,1 >>Turn in A Bundle of Trouble
-    .target Supervisor Raelen
-step
-    .goto Elwynn Forest,79.46,68.79
-    >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
-    .turnin -83,1 >>Turn in Red Linen Goods
-    .turnin 59 >>Turn in Cloth and Leather Armor
-    .target Sara Timberlain
-step
-    .goto Elwynn Forest,76.54,71.92
-    >>Talk to |cRXP_FRIENDLY_Ormin Pelford|r
-    .turnin -91733,1 >>Turn in Downstream
-    .target Ormin Pelford
-step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .turnin -46,1 >>Turn in Bounty on Murlocs
     .target Guard Thomas
 step
-    .goto Elwynn Forest,83.38,84.46
+    .goto Elwynn Forest,76.41,84.80
+    >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
+    .xp 8
+step
+    .goto Elwynn Forest,76.41,84.80
+    >>Kill |cRXP_ENEMY_Croaky|r (elite, bring help) until you get |cRXP_LOOT_Croaky's Head|r, then use it to start the quest
+    .mob Croaky
+    .collect 247826,1,91740
+    .use 247826
+    .accept 91740 >>Accept Croaky's Head
+    .maxlevel 16
+step
+    .goto Elwynn Forest,84.75,79.30
+    >>Talk to |cRXP_FRIENDLY_Merell Ross|r at Ridgepoint Tower
+    .turnin -91740 >>Turn in Croaky's Head
+    .target Merell Ross
+step
+    .goto Elwynn Forest,70.67,78.95
+    >>Kill |cRXP_ENEMY_Defias Bandit|r, |cRXP_ENEMY_Erlan Drudgemoor|r or |cRXP_ENEMY_Surena Caledon|r until you get |cRXP_LOOT_Westfall Deed|r, then use it to start the quest
+    .mob Defias Bandit
+    .mob Erlan Drudgemoor
+    .mob Surena Caledon
+    .collect 1972,1,184
+    .use 1972
+    .accept 184 >>Accept Furlbrow's Deed
+    *Furlbrow's Deed: keep it, you turn it in when you go to Farmer Furlbrow in Westfall
+    .maxlevel 14
+step
+    .goto Elwynn Forest,24.57,78.23
+    >>Click |cRXP_PICK_Wanted Poster|r
+    .accept 176 >>Accept WANTED: "Hogger"
+    .maxlevel 16
+step
+    .goto Elwynn Forest,25.02,92.90
+    >>Kill |cRXP_ENEMY_Hogger|r (elite, bring help). Loot |cRXP_LOOT_Huge Gnoll Claw|r (WANTED: "Hogger")
+    .complete -176,1
+    .mob Hogger
+    .isOnQuest 176
+    .maxlevel 16
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .turnin -176,1 >>Turn in WANTED: "Hogger"
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,42.11,65.93
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
-    .goto Elwynn Forest,83.38,84.46
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 109 >>Accept Report to Gryan Stoutmantle
+    .target Marshal Dughan
+    *Report to Gryan Stoutmantle: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+step
+    .goto Elwynn Forest,73.55,39.90
     >>Kill |cRXP_ENEMY_Elmpaw|r (elite, bring help) until you get |cRXP_LOOT_Elmpaw's Head|r, then use it to start the quest
     .mob Elmpaw
     .collect 247862,1,91746
@@ -404,9 +424,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Helene Peltskinner|r in Goldshire
     .turnin -91746 >>Turn in Elmpaw's Head
     .target Helene Peltskinner
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 109 >>Accept Report to Gryan Stoutmantle
-    .target Marshal Dughan
-    *Report to Gryan Stoutmantle: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall

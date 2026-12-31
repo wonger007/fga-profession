@@ -8,15 +8,9 @@
 #next 44-45 Searing Gorge (A)
 
 step
-    .goto Stormwind City,48.71,87.62
+    .goto Stormwind City,51.80,74.24
     >>|cRXP_WARN_The quests in this guide are for level 38 and up. If you're lower, do another zone of your level first|r
     .xp 38
-step
-    .goto Stormwind City,48.71,87.62
-    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
-    .accept 1477 >>Accept Vital Supplies (level 40)
-    .target High Sorcerer Andromath
-    *Vital Supplies: keep it, you turn it in when you go to Watchmaster Sorigal in Duskwood
 step
     .goto Stormwind City,51.80,74.24
     >>Talk to |cRXP_FRIENDLY_Mazen Mac'Nadir|r
@@ -28,12 +22,11 @@ step
     .turnin 1363 >>Turn in Mazen's Behest
     .target Acolyte Dellis
 step
-    .goto Stormwind City,50.31,45.47
-    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
-    .accept 3636 >>Accept Bring the Light (level 39)
-    .target Archbishop Benedictus
-    *Bring the Light: done inside Razorfen Downs. Pick it up now, finish it with a group
-    .maxlevel 52
+    .goto Stormwind City,52.62,43.18
+    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r in the crypt under the Cathedral of Light
+    .accept 6141 >>Accept Brother Anton
+    .target Brother Crowley
+    *Brother Anton: keep it, you turn it in when you go to Brother Anton in Desolace
 step
     .goto Stormwind City,50.31,45.47
     >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
@@ -41,11 +34,16 @@ step
     .target Archbishop Benedictus
     .isOnQuest 293
 step
-    .goto Stormwind City,52.62,43.18
-    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r in the crypt under the Cathedral of Light
-    .accept 6141 >>Accept Brother Anton
-    .target Brother Crowley
-    *Brother Anton: keep it, you turn it in when you go to Brother Anton in Desolace
+    .goto Stormwind City,50.31,45.47
+    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
+step
+    .goto Stormwind City,50.31,45.47
+    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
+    .accept 3636 >>Accept Bring the Light
+    .target Archbishop Benedictus
+    *Bring the Light: done inside Razorfen Downs. Pick it up now, finish it with a group
+    .maxlevel 52
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
@@ -64,7 +62,17 @@ step
     .isQuestTurnedIn 1448
 step
     .goto Stormwind City,80.21,38.35
+    >>|cRXP_WARN_The next quests are for level 42 and up. If you're lower, do another zone of your level first|r
+    .xp 42
+step
+    .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .turnin -94894,1 >>Turn in The Twilight Threat if you have it
     .target Highlord Bolvar Fordragon
     .isOnQuest 94894
+step
+    .goto Stormwind City,48.71,87.62
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
+    .accept 1477 >>Accept Vital Supplies
+    .target High Sorcerer Andromath
+    *Vital Supplies: keep it, you turn it in when you go to Watchmaster Sorigal in Duskwood

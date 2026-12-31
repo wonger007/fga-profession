@@ -8,256 +8,20 @@
 #next 36-40 Stranglethorn Vale (H)
 
 step
-    .goto Stranglethorn Vale,35.62,10.62
+    .goto Stranglethorn Vale,27.00,77.13
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Stranglethorn Vale,35.62,10.62
+    .goto Stranglethorn Vale,27.00,77.13
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Goblin Sponsorship: from Gazlowe in The Barrens
     +On my way
-step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .accept 187 >>Accept Tiger Mastery
-    .target Ajeck Rouack
-    *Only if you have done Tiger Mastery (186, in the 28-30 guide)
-    .isQuestTurnedIn 186
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .accept 194 >>Accept Raptor Mastery
-    .target Hemet Nesingwary
-    *Only if you have done Welcome to the Jungle (583, in the 28-30 guide)
-    .isQuestTurnedIn 583
-    .maxlevel 42
-step
-    .goto Stranglethorn Vale,31.47,12.88
-    >>Click |cRXP_PICK_Thoroughly Scavenged Supplies|r
-    .accept 97328 >>Accept Anything of Value
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,33.53,18.31
-    >>Kill 10 |cRXP_ENEMY_Elder Stranglethorn Tiger|r (Tiger Mastery)
-    .complete -187,1
-    .mob Elder Stranglethorn Tiger
-    .isOnQuest 187
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .accept 596 >>Accept Bloody Bone Necklaces
-    .accept 629 >>Accept The Vile Reef
-    .target Kin'weelay
-    *The Vile Reef: needed for quests in The Drowned City
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .turnin -1240,1 >>Turn in The Troll Witchdoctor if you have it
-    .target Kin'weelay
-    .isOnQuest 1240
-step
-    .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
-    .accept 581 >>Accept Hunt for Yenniku
-    .target Nimboya
-    .maxlevel 42
-step
-    .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
-    .accept 568 >>Accept The Defense of Grom'gol (level 33)
-    .target Commander Aggro'gosh
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,24.82,23.03
-    >>Open |cRXP_PICK_Gri'lek the Wanderer|r. Loot |cRXP_LOOT_Tablet Shard|r (The Vile Reef)
-    .complete -629,1
-    .isOnQuest 629
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,24.76,16.07
-    >>Kill 10 |cRXP_ENEMY_Stranglethorn Raptor|r (Raptor Mastery)
-    .complete -194,1
-    .mob Stranglethorn Raptor
-    .isOnQuest 194
-    .maxlevel 42
-step
-    .goto Stranglethorn Vale,23.46,12.79
-    >>Talk to |cRXP_FRIENDLY_Zimmix Sputterspark|r
-    .accept 97329 >>Accept Where's the Key?
-    .target Zimmix Sputterspark
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 9 |cRXP_LOOT_Bloodscalp Tusk|r (Hunt for Yenniku)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 25 |cRXP_LOOT_Bloody Bone Necklace|r (Bloody Bone Necklaces)
-    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
-    .complete -97329,1
-    .complete -581,1
-    .complete -596,1
-    .complete -97328,1
-    .mob Bloodscalp Mystic
-    .mob Bloodscalp Scout
-    .mob Bloodscalp Hunter
-    .isOnQuest 97329,581,596,97328
-    .maxlevel 42
-step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 25 |cRXP_LOOT_Bloody Bone Necklace|r (Bloody Bone Necklaces)
-    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
-    .complete -97329,1
-    .complete -596,1
-    .complete -97328,1
-    .mob Bloodscalp Mystic
-    .mob Bloodscalp Scout
-    .mob Bloodscalp Hunter
-    .isOnQuest 97329,596,97328
-    .xp <43,1
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 25 |cRXP_LOOT_Bloody Bone Necklace|r (Bloody Bone Necklaces)
-    .complete -596,1
-    .mob Bloodscalp Mystic
-    .mob Bloodscalp Scout
-    .mob Bloodscalp Hunter
-    .isOnQuest 596
-    .xp <44,1
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,23.46,12.79
-    >>Talk to |cRXP_FRIENDLY_Zimmix Sputterspark|r
-    .turnin -97329,1 >>Turn in Where's the Key?
-    .target Zimmix Sputterspark
-step
-    .goto Stranglethorn Vale,23.46,12.79
-    >>Talk to |cRXP_FRIENDLY_Zimmix Sputterspark|r
-    .accept 97331 >>Accept Zimmix's Great Escape
-    .target Zimmix Sputterspark
-    .isQuestTurnedIn 97329
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,26.85,11.42
-    >>Escort Zimmix Sputterspark to safety (Zimmix's Great Escape)
-    .complete -97331,1
-    .isOnQuest 97331
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .turnin -187,1 >>Turn in Tiger Mastery
-    .target Ajeck Rouack
-    .isOnQuest 187
-step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .accept 188 >>Accept Tiger Mastery
-    .target Ajeck Rouack
-    .isQuestTurnedIn 187
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -194,1 >>Turn in Raptor Mastery
-    .target Hemet Nesingwary
-    .isOnQuest 194
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .accept 195 >>Accept Raptor Mastery
-    .target Hemet Nesingwary
-    .isQuestTurnedIn 194
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,31.47,15.50
-    >>Kill |cRXP_ENEMY_Sin'Dall|r. Loot |cRXP_LOOT_Paw of Sin'Dall|r (Tiger Mastery)
-    .complete -188,1
-    .mob Sin'Dall
-    .isOnQuest 188
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,32.06,23.79
-    >>Kill 15 |cRXP_ENEMY_Lashtail Raptor|r (The Defense of Grom'gol)
-    .complete -568,1
-    .mob Lashtail Raptor
-    .isOnQuest 568
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,32.06,23.79
-    >>Kill 10 |cRXP_ENEMY_Lashtail Raptor|r (Raptor Mastery)
-    .complete -195,1
-    .mob Lashtail Raptor
-    .isOnQuest 195
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
-    .turnin -581,1 >>Turn in Hunt for Yenniku
-    .accept 638 >>Accept Trollbane (level 32)
-    .target Nimboya
-    *Trollbane: keep it, you turn it in when you go to Zengu in Arathi Highlands
-step
-    .goto Stranglethorn Vale,32.16,27.72
-    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
-    .accept 582 >>Accept Headhunting
-    .target Nimboya
-    .isQuestTurnedIn 581
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
-    .turnin -568,1 >>Turn in The Defense of Grom'gol
-    .target Commander Aggro'gosh
-step
-    .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
-    .accept 569 >>Accept The Defense of Grom'gol (level 33)
-    .target Commander Aggro'gosh
-    .isQuestTurnedIn 568
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
-    .turnin -97331,1 >>Turn in Zimmix's Great Escape
-    .turnin -97328,1 >>Turn in Anything of Value
-    .turnin -1180,1 >>Turn in Goblin Sponsorship if you have it
-    .target Wharfmaster Lozgil
-step
-    .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
-    .accept 1181 >>Accept Goblin Sponsorship
-    .target Wharfmaster Lozgil
-    *Only if you have done Goblin Sponsorship (1180, starts in The Barrens)
-    .isQuestTurnedIn 1180
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin 1181 >>Turn in Goblin Sponsorship
-    .target Baron Revilgaz
-    .isOnQuest 1181
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .accept 1182 >>Accept Goblin Sponsorship
-    .target Baron Revilgaz
-    .isQuestTurnedIn 1181
-    .maxlevel 46
 step
     .goto Stranglethorn Vale,27.00,77.13
     >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .accept 189 >>Accept Bloodscalp Ears
     .target Kebok
     .maxlevel 43
-step
-    .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
-    .accept 213 >>Accept Hostile Takeover
-    .target Kebok
-    .maxlevel 45
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
@@ -267,10 +31,10 @@ step
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
-    .turnin -2904,1 >>Turn in A Fine Mess if you have it
     .turnin -2842,1 >>Turn in Chief Engineer Scooty if you have it
+    .turnin -2904,1 >>Turn in A Fine Mess if you have it
     .target Scooty
-    .isOnQuest 2904,2842
+    .isOnQuest 2842,2904
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
@@ -292,14 +56,6 @@ step
     .target Scooty
     .isOnQuest 2843
 step
-    .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .accept 577 >>Accept Some Assembly Required
-    .target Drizzlik
-    *Only if you have done Supply and Demand (575, in the 28-30 guide)
-    .isQuestTurnedIn 575
-    .maxlevel 45
-step
     .goto Stranglethorn Vale,41.50,50.86
     >>Click |cRXP_PICK_Research Notes|r
     .accept 79535 >>Accept Basilisks: Should Petrification be Feared?
@@ -320,102 +76,148 @@ step
     .isOnQuest 605
     .maxlevel 43
 step
-    .goto Stranglethorn Vale,37.17,30.81
-    >>Kill 5 |cRXP_ENEMY_Mosh'Ogg Witch Doctor|r (The Defense of Grom'gol)
-    >>Kill 10 |cRXP_ENEMY_Mosh'Ogg Brute|r (The Defense of Grom'gol)
-    .complete -569,2
-    .complete -569,1
-    .mob Mosh'Ogg Witch Doctor
-    .mob Mosh'Ogg Brute
-    .isOnQuest 569
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,44.23,20.09
-    >>Kill |cRXP_ENEMY_Venture Co. Geologist|r. Loot 8 |cRXP_LOOT_Tumbled Crystal|r (Hostile Takeover)
-    .complete -213,1
-    .mob Venture Co. Geologist
-    .isOnQuest 213
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,43.33,20.33
-    >>Open |cRXP_PICK_Cozzle's Footlocker|r. Loot |cRXP_LOOT_Fuel Regulator Blueprints|r (Goblin Sponsorship)
-    .complete -1182,1
-    .isOnQuest 1182
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,41.35,19.11
-    >>Kill |cRXP_ENEMY_Snapjaw Crocolisk|r. Loot 5 |cRXP_LOOT_Snapjaw Crocolisk Skin|r (Some Assembly Required)
-    .complete -577,1
-    .mob Snapjaw Crocolisk
-    .isOnQuest 577
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -195,1 >>Turn in Raptor Mastery
-    .target Hemet Nesingwary
-    .isOnQuest 195
-step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .turnin -188,1 >>Turn in Tiger Mastery
-    .target Ajeck Rouack
-    .isOnQuest 188
-step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Headhunter|r. Loot 20 |cRXP_LOOT_Shrunken Head|r (Headhunting)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 15 |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
-    .complete -582,1
-    .complete -189,1
-    .mob Bloodscalp Headhunter
-    .mob Bloodscalp Mystic
-    .mob Bloodscalp Scout
-    .mob Bloodscalp Hunter
-    .isOnQuest 582,189
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Headhunter|r. Loot 20 |cRXP_LOOT_Shrunken Head|r (Headhunting)
-    .complete -582,1
-    .mob Bloodscalp Headhunter
-    .isOnQuest 582
-    .xp <44,1
-    .maxlevel 46
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
+    .turnin -1240,1 >>Turn in The Troll Witchdoctor if you have it
+    .target Kin'weelay
+    .isOnQuest 1240
 step
     .goto Stranglethorn Vale,32.16,27.72
     >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
-    .turnin -582,1 >>Turn in Headhunting
+    .accept 581 >>Accept Hunt for Yenniku
+    .target Nimboya
+    .maxlevel 42
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .accept 194 >>Accept Raptor Mastery
+    .target Hemet Nesingwary
+    *Only if you have done Welcome to the Jungle (583, in the 28-30 guide)
+    .isQuestTurnedIn 583
+    .maxlevel 42
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .accept 187 >>Accept Tiger Mastery
+    .target Ajeck Rouack
+    *Only if you have done Tiger Mastery (186, in the 28-30 guide)
+    .isQuestTurnedIn 186
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,31.47,12.88
+    >>Click |cRXP_PICK_Thoroughly Scavenged Supplies|r
+    .accept 97328 >>Accept Anything of Value
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,24.76,16.07
+    >>Kill 10 |cRXP_ENEMY_Stranglethorn Raptor|r (Raptor Mastery)
+    .complete -194,1
+    .mob Stranglethorn Raptor
+    .isOnQuest 194
+    .maxlevel 42
+step
+    .goto Stranglethorn Vale,23.46,12.79
+    >>Talk to |cRXP_FRIENDLY_Zimmix Sputterspark|r
+    .accept 97329 >>Accept Where's the Key?
+    .target Zimmix Sputterspark
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,24.81,10.73
+    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 15 |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 9 |cRXP_LOOT_Bloodscalp Tusk|r (Hunt for Yenniku)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
+    .complete -97328,1
+    .complete -189,1
+    .complete -581,1
+    .complete -97329,1
+    .mob Bloodscalp Mystic
+    .mob Bloodscalp Scout
+    .mob Bloodscalp Hunter
+    .isOnQuest 97328,189,581,97329
+    .maxlevel 42
+step
+    .goto Stranglethorn Vale,24.81,10.73
+    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 15 |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
+    .complete -97328,1
+    .complete -189,1
+    .complete -97329,1
+    .mob Bloodscalp Mystic
+    .mob Bloodscalp Scout
+    .mob Bloodscalp Hunter
+    .isOnQuest 97328,189,97329
+    .xp <43,1
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,23.46,12.79
+    >>Talk to |cRXP_FRIENDLY_Zimmix Sputterspark|r
+    .turnin -97329,1 >>Turn in Where's the Key?
+    .target Zimmix Sputterspark
+step
+    .goto Stranglethorn Vale,23.46,12.79
+    >>Talk to |cRXP_FRIENDLY_Zimmix Sputterspark|r
+    .accept 97331 >>Accept Zimmix's Great Escape
+    .target Zimmix Sputterspark
+    .isQuestTurnedIn 97329
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,26.85,11.42
+    >>Escort Zimmix Sputterspark to safety (Zimmix's Great Escape)
+    .complete -97331,1
+    .isOnQuest 97331
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,33.53,18.31
+    >>Kill 10 |cRXP_ENEMY_Elder Stranglethorn Tiger|r (Tiger Mastery)
+    .complete -187,1
+    .mob Elder Stranglethorn Tiger
+    .isOnQuest 187
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .turnin -194,1 >>Turn in Raptor Mastery
+    .target Hemet Nesingwary
+    .isOnQuest 194
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .turnin -187,1 >>Turn in Tiger Mastery
+    .target Ajeck Rouack
+    .isOnQuest 187
+step
+    .goto Stranglethorn Vale,32.16,27.72
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
+    .turnin -581,1 >>Turn in Hunt for Yenniku
     .target Nimboya
 step
-    .goto Stranglethorn Vale,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .turnin -596,1 >>Turn in Bloody Bone Necklaces
-    .turnin -629,1 >>Turn in The Vile Reef
-    .target Kin'weelay
+    .goto Stranglethorn Vale,26.35,73.56
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
+    .turnin -97331,1 >>Turn in Zimmix's Great Escape
+    .turnin -97328,1 >>Turn in Anything of Value
+    .target Wharfmaster Lozgil
 step
-    .goto Stranglethorn Vale,32.17,28.90
-    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
-    .turnin -569,1 >>Turn in The Defense of Grom'gol
-    .target Commander Aggro'gosh
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin -1182,1 >>Turn in Goblin Sponsorship
-    .target Baron Revilgaz
-    .isOnQuest 1182
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .accept 1183 >>Accept Goblin Sponsorship
-    .target Baron Revilgaz
-    *Goblin Sponsorship: keep it, you turn it in when you go to Pozzik in Thousand Needles
-    .isQuestTurnedIn 1182
+    .goto Stranglethorn Vale,27.12,77.21
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
+    .turnin -605,1 >>Turn in Singing Blue Shards
+    .target Crank Fizzlebub
 step
     .goto Stranglethorn Vale,27.00,77.13
     >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
     .turnin -189,1 >>Turn in Bloodscalp Ears
-    .turnin -213,1 >>Turn in Hostile Takeover
     .target Kebok
+step
+    .goto Stranglethorn Vale,27.00,77.13
+    >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
+    .xp 33
+step
+    .goto Stranglethorn Vale,27.00,77.13
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
+    .accept 213 >>Accept Hostile Takeover
+    .target Kebok
+    .maxlevel 45
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
@@ -432,26 +234,125 @@ step
     *Only if you have done Dream Dust in the Swamp (1116, done in Swamp of Sorrows)
     .isQuestTurnedIn 1116
 step
-    .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
-    .turnin -605,1 >>Turn in Singing Blue Shards
-    .target Crank Fizzlebub
+    .goto Stranglethorn Vale,26.35,73.56
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
+    .turnin -1180,1 >>Turn in Goblin Sponsorship if you have it
+    .target Wharfmaster Lozgil
+    .isOnQuest 1180
+step
+    .goto Stranglethorn Vale,26.35,73.56
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
+    .accept 1181 >>Accept Goblin Sponsorship
+    .target Wharfmaster Lozgil
+    *Only if you have done Goblin Sponsorship (1180, starts in The Barrens)
+    .isQuestTurnedIn 1180
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .turnin 1181 >>Turn in Goblin Sponsorship
+    .target Baron Revilgaz
+    .isOnQuest 1181
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .accept 1182 >>Accept Goblin Sponsorship
+    .target Baron Revilgaz
+    .isQuestTurnedIn 1181
+    .maxlevel 46
 step
     .goto Stranglethorn Vale,28.29,77.59
     >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .turnin -577,1 >>Turn in Some Assembly Required
+    .accept 577 >>Accept Some Assembly Required
     .target Drizzlik
-    .isOnQuest 577
+    *Only if you have done Supply and Demand (575, in the 28-30 guide)
+    .isQuestTurnedIn 575
+    .maxlevel 45
 step
-    .goto Stranglethorn Vale,28.29,77.59
-    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
-    .xp 35
+    .goto Stranglethorn Vale,32.12,29.24
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
+    .accept 570 >>Accept Mok'thardin's Enchantment
+    .target Far Seer Mok'thardin
+    .maxlevel 47
 step
-    .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .accept 628 >>Accept Excelsior
-    .target Drizzlik
-    .isQuestTurnedIn 577
+    .goto Stranglethorn Vale,32.17,28.90
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
+    .accept 568 >>Accept The Defense of Grom'gol
+    .target Commander Aggro'gosh
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
+    .accept 596 >>Accept Bloody Bone Necklaces
+    .accept 629 >>Accept The Vile Reef
+    .target Kin'weelay
+    *The Vile Reef: needed for quests in The Drowned City
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,32.06,23.79
+    >>Kill 15 |cRXP_ENEMY_Lashtail Raptor|r (The Defense of Grom'gol)
+    .complete -568,1
+    .mob Lashtail Raptor
+    .isOnQuest 568
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,32.16,27.72
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
+    .accept 582 >>Accept Headhunting
+    .target Nimboya
+    .isQuestTurnedIn 581
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,32.16,27.72
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
+    .accept 638 >>Accept Trollbane
+    .target Nimboya
+    *Trollbane: keep it, you turn it in when you go to Zengu in Arathi Highlands
+step
+    .goto Stranglethorn Vale,32.17,28.90
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
+    .turnin -568,1 >>Turn in The Defense of Grom'gol
+    .target Commander Aggro'gosh
+step
+    .goto Stranglethorn Vale,32.17,28.90
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
+    .accept 569 >>Accept The Defense of Grom'gol
+    .target Commander Aggro'gosh
+    .isQuestTurnedIn 568
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,32.77,28.45
+    >>Talk to |cRXP_FRIENDLY_Gemmil|r at Grom'gol Base Camp
+    .accept 97453 >>Accept Weed Whacked
+    .target Gemmil
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,33.82,28.54
+    >>Kill 6 |cRXP_ENEMY_Carnivorous Weed|r (Weed Whacked)
+    .complete -97453,1
+    .mob Carnivorous Weed
+    .isOnQuest 97453
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .accept 195 >>Accept Raptor Mastery
+    .target Hemet Nesingwary
+    .isQuestTurnedIn 194
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .accept 188 >>Accept Tiger Mastery
+    .target Ajeck Rouack
+    .isQuestTurnedIn 187
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,35.55,10.55
+    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
+    .accept 192 >>Accept Panther Mastery
+    .target Sir S. J. Erlgadin
+    *Only if you have done Panther Mastery (191, in the 28-30 guide)
+    .isQuestTurnedIn 191
     .maxlevel 47
 step
     .goto Stranglethorn Vale,44.27,7.90
@@ -485,32 +386,35 @@ step
     .target Wendel Mathers
     .isQuestTurnedIn 97047
 step
-    .goto Stranglethorn Vale,35.55,10.55
-    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .accept 192 >>Accept Panther Mastery
-    .target Sir S. J. Erlgadin
-    *Only if you have done Panther Mastery (191, in the 28-30 guide)
-    .isQuestTurnedIn 191
-    .maxlevel 47
+    .goto Stranglethorn Vale,44.23,20.09
+    >>Kill |cRXP_ENEMY_Venture Co. Geologist|r. Loot 8 |cRXP_LOOT_Tumbled Crystal|r (Hostile Takeover)
+    .complete -213,1
+    .mob Venture Co. Geologist
+    .isOnQuest 213
+    .maxlevel 45
 step
-    .goto Stranglethorn Vale,32.77,28.45
-    >>Talk to |cRXP_FRIENDLY_Gemmil|r at Grom'gol Base Camp
-    .accept 97453 >>Accept Weed Whacked
-    .target Gemmil
-    .maxlevel 47
+    .goto Stranglethorn Vale,43.33,20.33
+    >>Open |cRXP_PICK_Cozzle's Footlocker|r. Loot |cRXP_LOOT_Fuel Regulator Blueprints|r (Goblin Sponsorship)
+    .complete -1182,1
+    .isOnQuest 1182
+    .maxlevel 46
 step
-    .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
-    .accept 570 >>Accept Mok'thardin's Enchantment
-    .target Far Seer Mok'thardin
-    .maxlevel 47
+    .goto Stranglethorn Vale,39.45,28.72
+    >>Kill |cRXP_ENEMY_Snapjaw Crocolisk|r. Loot 5 |cRXP_LOOT_Snapjaw Crocolisk Skin|r (Some Assembly Required)
+    .complete -577,1
+    .mob Snapjaw Crocolisk
+    .isOnQuest 577
+    .maxlevel 45
 step
-    .goto Stranglethorn Vale,38.67,38.61
-    >>Kill |cRXP_ENEMY_Shadowmaw Panther|r. Loot 8 |cRXP_LOOT_Shadowmaw Claw|r (Mok'thardin's Enchantment)
-    .complete -570,1
-    .mob Shadowmaw Panther
-    .isOnQuest 570
-    .maxlevel 47
+    .goto Stranglethorn Vale,37.17,30.63
+    >>Kill 10 |cRXP_ENEMY_Mosh'Ogg Brute|r (The Defense of Grom'gol)
+    >>Kill 5 |cRXP_ENEMY_Mosh'Ogg Witch Doctor|r (The Defense of Grom'gol)
+    .complete -569,1
+    .complete -569,2
+    .mob Mosh'Ogg Brute
+    .mob Mosh'Ogg Witch Doctor
+    .isOnQuest 569
+    .maxlevel 46
 step
     .goto Stranglethorn Vale,38.67,38.61
     >>Kill 10 |cRXP_ENEMY_Shadowmaw Panther|r (Panther Mastery)
@@ -520,17 +424,33 @@ step
     .maxlevel 47
 step
     .goto Stranglethorn Vale,38.67,38.61
+    >>Kill |cRXP_ENEMY_Shadowmaw Panther|r. Loot 8 |cRXP_LOOT_Shadowmaw Claw|r (Mok'thardin's Enchantment)
     >>Kill |cRXP_ENEMY_Stranglethorn Tigress|r. Loot |cRXP_LOOT_Pristine Tigress Fang|r (Mok'thardin's Enchantment)
+    .complete -570,1
     .complete -570,2
+    .mob Shadowmaw Panther
     .mob Stranglethorn Tigress
     .isOnQuest 570
     .maxlevel 47
 step
-    .goto Stranglethorn Vale,33.82,28.54
-    >>Kill 6 |cRXP_ENEMY_Carnivorous Weed|r (Weed Whacked)
-    .complete -97453,1
-    .mob Carnivorous Weed
-    .isOnQuest 97453
+    .goto Stranglethorn Vale,28.29,77.59
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
+    .turnin -577,1 >>Turn in Some Assembly Required
+    .target Drizzlik
+    .isOnQuest 577
+step
+    .goto Stranglethorn Vale,28.29,77.59
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
+    .accept 628 >>Accept Excelsior
+    .target Drizzlik
+    .isQuestTurnedIn 577
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,33.43,32.53
+    >>Kill |cRXP_ENEMY_Elder Saltwater Crocolisk|r (elite, bring help). Loot |cRXP_LOOT_Elder Crocolisk Skin|r (Excelsior)
+    .complete -628,1
+    .mob Elder Saltwater Crocolisk
+    .isOnQuest 628
     .maxlevel 47
 step
     .goto Stranglethorn Vale,32.70,29.23
@@ -538,23 +458,94 @@ step
     .turnin -97453,1 >>Turn in Weed Whacked
     .target Nerrist
 step
-    .goto Stranglethorn Vale,32.12,29.24
-    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
-    .turnin -570,1 >>Turn in Mok'thardin's Enchantment
-    .target Far Seer Mok'thardin
+    .goto Stranglethorn Vale,32.06,23.79
+    >>Kill 10 |cRXP_ENEMY_Lashtail Raptor|r (Raptor Mastery)
+    .complete -195,1
+    .mob Lashtail Raptor
+    .isOnQuest 195
+    .maxlevel 45
 step
-    .goto Stranglethorn Vale,29.83,25.48
-    >>Kill |cRXP_ENEMY_Elder Saltwater Crocolisk|r (elite, bring help). Loot |cRXP_LOOT_Elder Crocolisk Skin|r (Excelsior)
-    .complete -628,1
-    .mob Elder Saltwater Crocolisk
-    .isOnQuest 628
-    .maxlevel 47
+    .goto Stranglethorn Vale,31.47,15.50
+    >>Kill |cRXP_ENEMY_Sin'Dall|r. Loot |cRXP_LOOT_Paw of Sin'Dall|r (Tiger Mastery)
+    .complete -188,1
+    .mob Sin'Dall
+    .isOnQuest 188
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .turnin -195,1 >>Turn in Raptor Mastery
+    .target Hemet Nesingwary
+    .isOnQuest 195
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .turnin -188,1 >>Turn in Tiger Mastery
+    .target Ajeck Rouack
+    .isOnQuest 188
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
     .turnin -192,1 >>Turn in Panther Mastery
     .target Sir S. J. Erlgadin
     .isOnQuest 192
+step
+    .goto Stranglethorn Vale,24.79,10.98
+    >>Kill |cRXP_ENEMY_Bloodscalp Headhunter|r. Loot 20 |cRXP_LOOT_Shrunken Head|r (Headhunting)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 25 |cRXP_LOOT_Bloody Bone Necklace|r (Bloody Bone Necklaces)
+    .complete -582,1
+    .complete -596,1
+    .mob Bloodscalp Headhunter
+    .mob Bloodscalp Mystic
+    .mob Bloodscalp Scout
+    .mob Bloodscalp Hunter
+    .isOnQuest 582,596
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,24.82,23.03
+    >>Open |cRXP_PICK_Gri'lek the Wanderer|r. Loot |cRXP_LOOT_Tablet Shard|r (The Vile Reef)
+    .complete -629,1
+    .isOnQuest 629
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,32.16,27.72
+    >>Talk to |cRXP_FRIENDLY_Nimboya|r at Grom'gol Base Camp
+    .turnin -582,1 >>Turn in Headhunting
+    .target Nimboya
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
+    .turnin -629,1 >>Turn in The Vile Reef
+    .turnin -596,1 >>Turn in Bloody Bone Necklaces
+    .target Kin'weelay
+step
+    .goto Stranglethorn Vale,32.17,28.90
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
+    .turnin -569,1 >>Turn in The Defense of Grom'gol
+    .target Commander Aggro'gosh
+step
+    .goto Stranglethorn Vale,32.12,29.24
+    >>Talk to |cRXP_FRIENDLY_Far Seer Mok'thardin|r at Grom'gol Base Camp
+    .turnin -570,1 >>Turn in Mok'thardin's Enchantment
+    .target Far Seer Mok'thardin
+step
+    .goto Stranglethorn Vale,27.00,77.13
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
+    .turnin -213,1 >>Turn in Hostile Takeover
+    .target Kebok
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .turnin -1182,1 >>Turn in Goblin Sponsorship
+    .target Baron Revilgaz
+    .isOnQuest 1182
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .accept 1183 >>Accept Goblin Sponsorship
+    .target Baron Revilgaz
+    *Goblin Sponsorship: keep it, you turn it in when you go to Pozzik in Thousand Needles
+    .isQuestTurnedIn 1182
 step
     .goto Stranglethorn Vale,27.69,76.66
     >>Talk to |cRXP_FRIENDLY_Captain Aransas|r in Booty Bay

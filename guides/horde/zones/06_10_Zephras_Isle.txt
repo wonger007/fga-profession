@@ -64,18 +64,6 @@ step
     .complete 92679,2
     .target Alvarion Windfield
 step
-    .goto 2521,63.99,75.08
-    >>Talk to |cRXP_FRIENDLY_Lotheluum Starbreeze|r
-    .accept 94484 >>Accept Unnerving Silence (level 8)
-    .target Lotheluum Starbreeze
-step
-    .goto 2521,65.96,74.31
-    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
-    .accept 94896 >>Accept Aid For The Refugees (level 8)
-    .accept 94897 >>Accept The Fate of a Loved One (level 8)
-    .target Ealaane Nimbuswalker
-    .maxlevel 16
-step
     .goto 2521,66.17,76.51
     >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
     .turnin 93948 >>Turn in Deliver the Signet
@@ -100,6 +88,13 @@ step
     .accept 92700 >>Accept The Grand Skyseer
     .target Valennia Stormfist
     .isQuestTurnedIn 92579
+step
+    .goto 2521,61.98,75.82
+    >>Go to |cRXP_PICK_Skyhopper|r and do what the quest asks, 8 times (Bugged)
+    .complete -93949,1
+    .target Skyhopper
+    .isOnQuest 93949
+    .maxlevel 13
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
@@ -137,6 +132,42 @@ step
     >>Talk to |cRXP_FRIENDLY_Riaani Nightwind|r again (The Broken Construct)
     +The Broken Construct: part 1 done
     .target Riaani Nightwind
+    .isOnQuest 93737
+    .maxlevel 14
+step
+    .goto 2521,57.95,32.19
+    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Wind Hollow|r. Loot 10 |cRXP_LOOT_Wind Hollow Essence|r (Unwelcome Spirits)
+    *Unwelcome Spirits: Wind Hollow is level 10. Bring help, or come back at level 8
+    .complete -93736,1
+    .mob Wind Hollow
+    .isOnQuest 93736
+    .maxlevel 14
+step
+    .goto 2521,51.60,46.60
+    >>Open |cRXP_PICK_Construct Parts|r. Loot |cRXP_LOOT_Enchanted Gyrozephyr|r (The Broken Construct)
+    +The Broken Construct: part 3 done
+    .isOnQuest 93737
+    .maxlevel 14
+step
+    .goto 2521,51.99,58.21
+    >>Kill |cRXP_ENEMY_Windsong Crawler|r. Loot 6 |cRXP_LOOT_Windsong Crawler Meat|r (Crab Season)
+    .complete -93317,1
+    .mob Windsong Crawler
+    .isOnQuest 93317
+    .maxlevel 14
+step
+    .goto 2521,51.90,67.10
+    >>Open |cRXP_PICK_Construct Parts|r. Loot |cRXP_LOOT_Crystallized Lightning|r (The Broken Construct)
+    +The Broken Construct: part 2 done
+    .isOnQuest 93737
+    .maxlevel 14
+step
+    .goto 2521,43.90,75.40
+    >>Open |cRXP_PICK_Construct Parts|r. Loot |cRXP_LOOT_Air Construct Core|r (The Broken Construct)
+    .complete -93737,1
+    .complete -93737,2
+    .complete -93737,3
+    .complete -93737,4
     .isOnQuest 93737
     .maxlevel 14
 step
@@ -188,10 +219,10 @@ step
 step
     .goto 2521,46.70,81.95
     >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .turnin 92698 >>Turn in What Is My Purpose?
-    .turnin -92682,1 >>Turn in Make Yourself Useful
     .turnin -92684,1 >>Turn in Ornery Ornery Galestriders
     .turnin -92683,1 >>Turn in Flutterfly Dust
+    .turnin 92698 >>Turn in What Is My Purpose?
+    .turnin -92682,1 >>Turn in Make Yourself Useful
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
@@ -247,89 +278,6 @@ step
     .target Aamelia Windfield
     .isQuestTurnedIn 92693
 step
-    .goto 2521,43.90,75.40
-    >>Open |cRXP_PICK_Construct Parts|r. Loot |cRXP_LOOT_Air Construct Core|r (The Broken Construct)
-    +The Broken Construct: part 4 done
-    .isOnQuest 93737
-    .maxlevel 14
-step
-    .goto 2521,51.90,67.10
-    >>Open |cRXP_PICK_Construct Parts|r. Loot |cRXP_LOOT_Crystallized Lightning|r (The Broken Construct)
-    +The Broken Construct: part 2 done
-    .isOnQuest 93737
-    .maxlevel 14
-step
-    .goto 2521,51.99,58.21
-    >>Kill |cRXP_ENEMY_Windsong Crawler|r. Loot 6 |cRXP_LOOT_Windsong Crawler Meat|r (Crab Season)
-    .complete -93317,1
-    .mob Windsong Crawler
-    .isOnQuest 93317
-    .maxlevel 14
-step
-    .goto 2521,51.60,46.60
-    >>Open |cRXP_PICK_Construct Parts|r. Loot |cRXP_LOOT_Enchanted Gyrozephyr|r (The Broken Construct)
-    .complete -93737,1
-    .complete -93737,2
-    .complete -93737,3
-    .complete -93737,4
-    .isOnQuest 93737
-    .maxlevel 14
-step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
-    .turnin 94484 >>Turn in Unnerving Silence
-    .target Elegael Thornpaw
-step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .accept 94486 >>Accept Feathers for Binding (level 8)
-    .accept 94487 >>Accept Unwanted and Unworthy (level 8)
-    .target Elegael Thornpaw
-    .maxlevel 16
-step
-    .goto 2521,63.00,37.30
-    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
-    .complete -94487,1
-    .mob Al'Aketh Stormchaser
-    .mob Al'Aketh Footsoldier
-    .isOnQuest 94487
-    .maxlevel 16
-step
-    .goto 2521,58.36,32.70
-    >>In the ruins of Ban'aethal: Open |cRXP_PICK_Abandoned Belongings|r. Loot 8 |cRXP_LOOT_Abandoned Belongings|r (Aid For The Refugees)
-    .complete -94896,1
-    .isOnQuest 94896
-    .maxlevel 16
-step
-    .goto 2521,57.95,32.19
-    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Wind Hollow|r. Loot 10 |cRXP_LOOT_Wind Hollow Essence|r (Unwelcome Spirits)
-    *Unwelcome Spirits: Wind Hollow is level 10. Bring help, or come back at level 8
-    .complete -93736,1
-    .mob Wind Hollow
-    .isOnQuest 93736
-    .maxlevel 14
-step
-    .goto 2521,57.05,29.35
-    >>In the Ruins of Ban'aethal: Kill |cRXP_ENEMY_Resaan Nimbuswalker|r. Loot |cRXP_LOOT_Resaan's Heirloom|r (The Fate of a Loved One)
-    .complete -94897,1
-    .mob Resaan Nimbuswalker
-    .isOnQuest 94897
-    .maxlevel 16
-step
-    .goto 2521,57.08,39.59
-    >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
-    .complete -94486,1
-    .mob Shadowgale Shriekling
-    .isOnQuest 94486
-    .maxlevel 16
-step
-    .goto 2521,61.76,39.13
-    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .turnin -94487,1 >>Turn in Unwanted and Unworthy
-    .turnin -94486,1 >>Turn in Feathers for Binding
-    .target Elegael Thornpaw
-step
     .goto 2521,59.06,72.98
     >>Talk to |cRXP_FRIENDLY_Riaani Nightwind|r in Valanaar
     .turnin -93737,1 >>Turn in The Broken Construct
@@ -361,10 +309,16 @@ step
     .isQuestTurnedIn 93738
     .maxlevel 14
 step
-    .goto 2521,60.64,72.66
-    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r in Valanaar
-    .turnin -93317,1 >>Turn in Crab Season
-    .target Nyalah Brightfire
+    .goto 2521,66.14,76.67
+    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
+    .turnin -93949,1 >>Turn in Bugged
+    .target Valennia Stormfist
+    .isOnQuest 93949
+step
+    .goto 2521,62.10,73.34
+    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r in Valanaar
+    .turnin -92703 >>Turn in Deliver the News
+    .target Alvarion Windfield
 step
     .goto 2521,59.94,56.93
     >>Kill |cRXP_ENEMY_Belathaan Brightwish|r (A Firm Response)
@@ -374,23 +328,20 @@ step
     .isOnQuest 93746
     .maxlevel 14
 step
-    .goto 2521,62.10,73.34
-    >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r in Valanaar
-    .turnin -92703 >>Turn in Deliver the News
-    .target Alvarion Windfield
-step
-    .goto 2521,61.98,75.82
-    >>Go to |cRXP_PICK_Skyhopper|r and do what the quest asks, 8 times (Bugged)
-    .complete -93949,1
-    .target Skyhopper
-    .isOnQuest 93949
-    .maxlevel 13
+    .goto 2521,60.64,72.66
+    >>Talk to |cRXP_FRIENDLY_Nyalah Brightfire|r in Valanaar
+    .turnin -93317,1 >>Turn in Crab Season
+    .target Nyalah Brightfire
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
     .turnin -93746,1 >>Turn in A Firm Response
     .target Ayessa Dawnsinger
     .isOnQuest 93746
+step
+    .goto 2521,59.15,79.78
+    >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
+    .xp 8
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
@@ -405,11 +356,10 @@ step
     .target Ayessa Dawnsinger
     .isQuestTurnedIn 93746
 step
-    .goto 2521,66.14,76.67
-    >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
-    .turnin -93949,1 >>Turn in Bugged
-    .target Valennia Stormfist
-    .isOnQuest 93949
+    .goto 2521,63.99,75.08
+    >>Talk to |cRXP_FRIENDLY_Lotheluum Starbreeze|r
+    .accept 94484 >>Accept Unnerving Silence
+    .target Lotheluum Starbreeze
 step
     .goto 2521,66.14,76.67
     >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
@@ -444,15 +394,6 @@ step
     .maxlevel 16
 step
     .goto 2521,65.49,67.52
-    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Pillager|r, |cRXP_ENEMY_Al'Aketh Preacher|r or |cRXP_ENEMY_Al'Aketh Brawler|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
-    .complete -93740,1
-    .mob Al'Aketh Pillager
-    .mob Al'Aketh Preacher
-    .mob Al'Aketh Brawler
-    .isOnQuest 93740
-    .maxlevel 16
-step
-    .goto 2521,65.49,67.52
     >>In the Gustberry Lowlands: Kill 8 |cRXP_ENEMY_Al'Aketh Brawler|r (Disrupting Logistics)
     >>In the Gustberry Lowlands: Kill 4 |cRXP_ENEMY_Al'Aketh Healer|r (Disrupting Logistics)
     .complete -92642,2
@@ -473,15 +414,15 @@ step
 step
     .goto 2521,69.65,67.07
     >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
-    .turnin -92645,1 >>Turn in Breaking the Breaker
-    .target Yorana Windyreed
-    .isOnQuest 92645
-step
-    .goto 2521,69.65,67.07
-    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
     .turnin -92642,1 >>Turn in Disrupting Logistics
     .target Yorana Windyreed
     .isOnQuest 92642
+step
+    .goto 2521,69.65,67.07
+    >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
+    .turnin -92645,1 >>Turn in Breaking the Breaker
+    .target Yorana Windyreed
+    .isOnQuest 92645
 step
     .goto 2521,69.65,67.07
     >>Talk to |cRXP_FRIENDLY_Yorana Windyreed|r at the eastern watchtower
@@ -515,6 +456,13 @@ step
     .isQuestTurnedIn 92881
     .maxlevel 16
 step
+    .goto 2521,65.96,74.31
+    >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
+    .accept 94897 >>Accept The Fate of a Loved One
+    .accept 94896 >>Accept Aid For The Refugees
+    .target Ealaane Nimbuswalker
+    .maxlevel 16
+step
     .goto 2521,56.81,61.11
     >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
     .accept 98512 >>Accept Al'Aketh Assassins
@@ -533,6 +481,11 @@ step
     .mob Al'Aketh Assassin
     .isOnQuest 98512
     .maxlevel 16
+step
+    .goto 2521,56.81,61.11
+    >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
+    .turnin -98512,1 >>Turn in Al'Aketh Assassins
+    .target Fendaal Windstone
 step
     .goto 2521,56.29,59.20
     >>At the house just inside the highlands northwest of Valanaar: Talk to |cRXP_FRIENDLY_Dead Cultist|r or do what the quest asks there (The Turncoat)
@@ -553,15 +506,66 @@ step
     .target Dead Cultist
     .isQuestTurnedIn 92643
 step
-    .goto 2521,56.81,61.11
-    >>Talk to |cRXP_FRIENDLY_Fendaal Windstone|r
-    .turnin -98512,1 >>Turn in Al'Aketh Assassins
-    .target Fendaal Windstone
+    .goto 2521,61.76,39.13
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
+    .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
+    .turnin 94484 >>Turn in Unnerving Silence
+    .target Elegael Thornpaw
+step
+    .goto 2521,61.76,39.13
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
+    .accept 94486 >>Accept Feathers for Binding
+    .accept 94487 >>Accept Unwanted and Unworthy
+    .target Elegael Thornpaw
+    .maxlevel 16
+step
+    .goto 2521,57.08,39.59
+    >>In Shadowgale Forest: Kill |cRXP_ENEMY_Shadowgale Shriekling|r. Loot 20 |cRXP_LOOT_Pristine Shriekling Feather|r (Feathers for Binding)
+    .complete -94486,1
+    .mob Shadowgale Shriekling
+    .isOnQuest 94486
+    .maxlevel 16
+step
+    .goto 2521,57.05,29.35
+    >>In the Ruins of Ban'aethal: Kill |cRXP_ENEMY_Resaan Nimbuswalker|r. Loot |cRXP_LOOT_Resaan's Heirloom|r (The Fate of a Loved One)
+    .complete -94897,1
+    .mob Resaan Nimbuswalker
+    .isOnQuest 94897
+    .maxlevel 16
+step
+    .goto 2521,58.36,32.70
+    >>In the ruins of Ban'aethal: Open |cRXP_PICK_Abandoned Belongings|r. Loot 8 |cRXP_LOOT_Abandoned Belongings|r (Aid For The Refugees)
+    .complete -94896,1
+    .isOnQuest 94896
+    .maxlevel 16
+step
+    .goto 2521,63.00,37.30
+    >>In the Shadowgale Forest: Kill |cRXP_ENEMY_Al'Aketh Stormchaser|r or |cRXP_ENEMY_Al'Aketh Footsoldier|r. Loot 10 |cRXP_LOOT_Bloody Heirloom|r (Unwanted and Unworthy)
+    .complete -94487,1
+    .mob Al'Aketh Stormchaser
+    .mob Al'Aketh Footsoldier
+    .isOnQuest 94487
+    .maxlevel 16
+step
+    .goto 2521,61.76,39.13
+    >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
+    .turnin -94487,1 >>Turn in Unwanted and Unworthy
+    .turnin -94486,1 >>Turn in Feathers for Binding
+    .target Elegael Thornpaw
+step
+    .goto 2521,61.85,49.58
+    >>In the Gustberry Lowlands: Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 10 |cRXP_LOOT_Al'Aketh Windstone Charm|r (Blood for Blood)
+    .complete -93740,1
+    .mob Al'Aketh Guardian
+    .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Blademaster
+    .isOnQuest 93740
+    .maxlevel 16
 step
     .goto 2521,65.96,74.31
     >>Talk to |cRXP_FRIENDLY_Ealaane Nimbuswalker|r in Valanaar
-    .turnin -94896,1 >>Turn in Aid For The Refugees
     .turnin -94897,1 >>Turn in The Fate of a Loved One
+    .turnin -94896,1 >>Turn in Aid For The Refugees
     .target Ealaane Nimbuswalker
 step
     .goto 2521,66.17,76.51
@@ -726,6 +730,24 @@ step
     .isQuestTurnedIn 94487
     .maxlevel 17
 step
+    .goto 2521,63.81,36.01
+    >>Talk to |cRXP_FRIENDLY_Vayn Moongaze|r
+    .accept 93165 >>Accept Mercy Falls on Deaf Ears
+    .target Vayn Moongaze
+    .maxlevel 18
+step
+    .goto 2521,64.48,34.74
+    >>Go to |cRXP_PICK_Jorel Windsinger|r and do what the quest asks (The Wounds of Betrayal)
+    >>In the Nightfang Den: Kill 7 |cRXP_ENEMY_Naaleos Leafwhisper|r, |cRXP_ENEMY_Telenos Leafwhisper|r or |cRXP_ENEMY_Nayeela Snarlfang|r (The Wounds of Betrayal)
+    .complete -94489,1
+    .complete -94489,2
+    .mob Naaleos Leafwhisper
+    .mob Telenos Leafwhisper
+    .mob Nayeela Snarlfang
+    .target Jorel Windsinger
+    .isOnQuest 94489
+    .maxlevel 17
+step
     .goto 2521,65.53,36.32
     >>Kill |cRXP_ENEMY_Commander Haalien|r until you get |cRXP_LOOT_Ripped Missive|r, then use it to start the quest
     .mob Commander Haalien
@@ -744,22 +766,13 @@ step
     .isOnQuest 94488
     .maxlevel 16
 step
-    .goto 2521,64.96,34.95
-    >>In the Nightfang Den: Kill 7 |cRXP_ENEMY_Naaleos Leafwhisper|r, |cRXP_ENEMY_Telenos Leafwhisper|r or |cRXP_ENEMY_Nayeela Snarlfang|r (The Wounds of Betrayal)
-    >>Go to |cRXP_PICK_Jorel Windsinger|r and do what the quest asks (The Wounds of Betrayal)
-    .complete -94489,1
-    .complete -94489,2
-    .mob Naaleos Leafwhisper
-    .mob Telenos Leafwhisper
-    .mob Nayeela Snarlfang
-    .target Jorel Windsinger
-    .isOnQuest 94489
-    .maxlevel 17
-step
-    .goto 2521,63.81,36.01
-    >>Talk to |cRXP_FRIENDLY_Vayn Moongaze|r
-    .accept 93165 >>Accept Mercy Falls on Deaf Ears
-    .target Vayn Moongaze
+    .goto 2521,61.85,49.58
+    >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 5 |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
+    .complete -93165,1
+    .mob Al'Aketh Guardian
+    .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Blademaster
+    .isOnQuest 93165
     .maxlevel 18
 step
     .goto 2521,53.96,38.90
@@ -803,20 +816,11 @@ step
     .turnin -93172,1 >>Turn in Free the Hollows
     .target Strange Hermit
 step
-    .goto 2521,61.85,49.58
-    >>Kill |cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r or |cRXP_ENEMY_Al'Aketh Blademaster|r. Loot 5 |cRXP_LOOT_Al'Aketh Cultist's Ear|r (Mercy Falls on Deaf Ears)
-    .complete -93165,1
-    .mob Al'Aketh Guardian
-    .mob Al'Aketh Spiritcaller
-    .mob Al'Aketh Blademaster
-    .isOnQuest 93165
-    .maxlevel 18
-step
     .goto 2521,61.76,39.13
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
-    .turnin -94489,1 >>Turn in The Wounds of Betrayal
     .turnin -94488,1 >>Turn in The Ties That Bind
     .turnin -94490 >>Turn in Ripped Missive
+    .turnin -94489,1 >>Turn in The Wounds of Betrayal
     .target Elegael Thornpaw
 step
     .goto 2521,61.76,39.13

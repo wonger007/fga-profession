@@ -8,73 +8,10 @@
 #next 41-45 Feralas (A)
 
 step
-    .goto Feralas,30.28,46.17
+    .goto Feralas,89.64,46.57
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Lonebrow's Journal: from Henrig Lonebrow's Journal in Thousand Needles
     +On my way
-step
-    .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
-    .accept 2866 >>Accept The Ruins of Solarsal (level 40)
-    .target Shandris Feathermoon
-step
-    .goto Feralas,26.31,52.34
-    >>Click |cRXP_PICK_Solarsal Gazebo|r
-    .turnin 2866 >>Turn in The Ruins of Solarsal
-    .accept 2867 >>Accept Return to Feathermoon Stronghold (level 40)
-step
-    .goto Feralas,30.28,46.17
-    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
-    .turnin 2867 >>Turn in Return to Feathermoon Stronghold
-    .accept 3130 >>Accept Against the Hatecrest (level 40)
-    .target Shandris Feathermoon
-step
-    .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
-    .turnin 3130 >>Turn in Against the Hatecrest
-    .accept 4124 >>Accept The Missing Courier (level 40)
-    .target Latronicus Moonspear
-step
-    .goto Feralas,30.38,46.17
-    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
-    .accept 2869 >>Accept Against the Hatecrest (level 40)
-    .target Latronicus Moonspear
-    .maxlevel 53
-step
-    .goto Feralas,31.08,43.85
-    >>Click |cRXP_PICK_WANTED!|r
-    .accept 92858 >>Accept WANTED: Ohk'zi
-    .maxlevel 53
-step
-    .goto Feralas,31.86,45.13
-    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
-    .turnin 4124 >>Turn in The Missing Courier
-    .accept 4125 >>Accept The Missing Courier (level 40)
-    .target Ginro Hearthkindle
-step
-    .goto Feralas,28.62,54.40
-    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot 10 |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
-    .complete -2869,1
-    .mob Hatecrest Screamer
-    .mob Hatecrest Warrior
-    .mob Hatecrest Wave Rider
-    .isOnQuest 2869
-    .maxlevel 53
-step
-    .goto Feralas,45.44,64.96
-    >>Click |cRXP_PICK_Wrecked Row Boat|r
-    .turnin 4125 >>Turn in The Missing Courier
-step
-    .goto Feralas,76.61,47.97
-    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
-    .collect 221497,1,95599
-    .use 221497
-    .accept 95599 >>Accept The Old Key
-    .maxlevel 52
-step
-    .goto Feralas,79.21,49.41
-    >>Click |cRXP_PICK_Old Chest|r
-    .turnin -95599 >>Turn in The Old Key
 step
     .goto Feralas,89.64,46.57
     >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
@@ -105,6 +42,73 @@ step
     *Packaged Pristine Pelts: keep it, you turn it in when you go to Kimberly Grant in Stormwind City
     *Only if you have done Pristine Pesterhide Pelts (98155, done in Thousand Needles)
     .isQuestTurnedIn 98155
+step
+    .goto Feralas,76.61,47.97
+    >>Open |cRXP_PICK_Old Crate|r until you get |cRXP_LOOT_Old Key|r, then use it to start the quest
+    .collect 221497,1,95599
+    .use 221497
+    .accept 95599 >>Accept The Old Key
+    .maxlevel 52
+step
+    .goto Feralas,79.21,49.41
+    >>Click |cRXP_PICK_Old Chest|r
+    .turnin -95599 >>Turn in The Old Key
+step
+    .goto Feralas,30.28,46.17
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
+    .accept 2866 >>Accept The Ruins of Solarsal
+    .target Shandris Feathermoon
+step
+    .goto Feralas,26.31,52.34
+    >>Click |cRXP_PICK_Solarsal Gazebo|r
+    .turnin 2866 >>Turn in The Ruins of Solarsal
+    .accept 2867 >>Accept Return to Feathermoon Stronghold
+step
+    .goto Feralas,30.28,46.17
+    >>Talk to |cRXP_FRIENDLY_Shandris Feathermoon|r in Feathermoon Stronghold
+    .turnin 2867 >>Turn in Return to Feathermoon Stronghold
+    .accept 3130 >>Accept Against the Hatecrest
+    .target Shandris Feathermoon
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
+    .turnin 3130 >>Turn in Against the Hatecrest
+    .accept 4124 >>Accept The Missing Courier
+    .target Latronicus Moonspear
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
+    .accept 2869 >>Accept Against the Hatecrest
+    .target Latronicus Moonspear
+    .maxlevel 53
+step
+    .goto Feralas,31.08,43.85
+    >>Click |cRXP_PICK_WANTED!|r
+    .accept 92858 >>Accept WANTED: Ohk'zi
+    .maxlevel 53
+step
+    .goto Feralas,31.86,45.13
+    >>Talk to |cRXP_FRIENDLY_Ginro Hearthkindle|r in Feathermoon Stronghold, upstairs
+    .turnin 4124 >>Turn in The Missing Courier
+    .accept 4125 >>Accept The Missing Courier
+    .target Ginro Hearthkindle
+step
+    .goto Feralas,28.62,54.40
+    >>Kill |cRXP_ENEMY_Hatecrest Screamer|r, |cRXP_ENEMY_Hatecrest Warrior|r or |cRXP_ENEMY_Hatecrest Wave Rider|r. Loot 10 |cRXP_LOOT_Hatecrest Naga Scale|r (Against the Hatecrest)
+    .complete -2869,1
+    .mob Hatecrest Screamer
+    .mob Hatecrest Warrior
+    .mob Hatecrest Wave Rider
+    .isOnQuest 2869
+    .maxlevel 53
+step
+    .goto Feralas,45.44,64.96
+    >>Click |cRXP_PICK_Wrecked Row Boat|r
+    .turnin 4125 >>Turn in The Missing Courier
 step
     .goto Feralas,74.86,25.73
     >>Kill |cRXP_ENEMY_Ohk'zi|r (elite, bring help). Loot |cRXP_LOOT_Staff of Ohk'zi|r (WANTED: Ohk'zi)

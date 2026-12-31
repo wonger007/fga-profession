@@ -45,6 +45,12 @@ step
     .isOnQuest 6548
     .maxlevel 24
 step
+    .goto The Barrens,35.26,27.88
+    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
+    .turnin -1062,1 >>Turn in Goblin Invaders
+    .target Seereth Stonebreak
+    .isOnQuest 1062
+step
     .goto The Barrens,35.19,27.76
     >>Talk to |cRXP_FRIENDLY_Makaba Flathoof|r
     .turnin -6548,1 >>Turn in Avenge My Village
@@ -64,18 +70,6 @@ step
     .mob Grimtotem Brute
     .isOnQuest 6629
     .maxlevel 24
-step
-    .goto Stonetalon Mountains,74.40,85.70
-    >>Click |cRXP_PICK_Scrolls|r
-    .accept 78149 >>Accept Fury of the Land
-    .maxlevel 26
-step
-    .goto Stonetalon Mountains,74.40,85.70
-    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Fury of the Land|r (Fury of the Land)
-    *Fury of the Land: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -78149,1
-    .isOnQuest 78149
-    .maxlevel 26
 step
     .goto Stonetalon Mountains,73.65,86.12
     >>Kill |cRXP_ENEMY_Grundig Darkcloud|r (Kill Grundig Darkcloud)
@@ -122,26 +116,6 @@ step
     .turnin -6421,1 >>Turn in Boulderslide Ravine
     .target Mor'rogal
 step
-    .goto Stonetalon Mountains,47.22,64.04
-    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
-    .accept 6481 >>Accept Earthen Arise
-    .target Mor'rogal
-    .isQuestTurnedIn 6421
-    .maxlevel 26
-step
-    .goto Stonetalon Mountains,57.40,89.40
-    >>Kill |cRXP_ENEMY_Goggeroc|r (elite, bring help). You need |cRXP_LOOT_Enchanted Resonite Crystal|r for this, which the quest gives you (Earthen Arise)
-    .complete -6481,1
-    .use 16603
-    .mob Goggeroc
-    .isOnQuest 6481
-    .maxlevel 26
-step
-    .goto Stonetalon Mountains,47.22,64.04
-    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
-    .turnin -6481,1 >>Turn in Earthen Arise
-    .target Mor'rogal
-step
     .goto Stonetalon Mountains,53.70,74.14
     >>Kill 7 |cRXP_ENEMY_Deepmoss Venomspitter|r (Blood Feeders)
     >>Kill 10 |cRXP_ENEMY_Deepmoss Creeper|r (Blood Feeders)
@@ -158,20 +132,14 @@ step
     .target Xen'Zilla
 step
     .goto Stonetalon Mountains,73.25,94.89
+    >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
+    .xp 17
+step
+    .goto Stonetalon Mountains,73.25,94.89
     >>Talk to |cRXP_FRIENDLY_Darn Talongrip|r at Malaka'jin
-    .accept 6542 >>Accept Report to Kadrak (level 17)
+    .accept 6542 >>Accept Report to Kadrak
     .target Darn Talongrip
     *Report to Kadrak: keep it, you turn it in when you go to Kadrak in The Barrens
-step
-    .goto The Barrens,35.26,27.88
-    >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
-    .turnin -1062,1 >>Turn in Goblin Invaders
-    .target Seereth Stonebreak
-    .isOnQuest 1062
-step
-    .goto The Barrens,35.26,27.88
-    >>|cRXP_WARN_The next quests are for level 18 and up. If you're lower, do another zone of your level first|r
-    .xp 18
 step
     .goto The Barrens,35.26,27.88
     >>Talk to |cRXP_FRIENDLY_Seereth Stonebreak|r
@@ -179,6 +147,18 @@ step
     .target Seereth Stonebreak
     .isQuestTurnedIn 1062
     .maxlevel 30
+step
+    .goto Stonetalon Mountains,74.40,85.70
+    >>Click |cRXP_PICK_Scrolls|r
+    .accept 78149 >>Accept Fury of the Land
+    .maxlevel 26
+step
+    .goto Stonetalon Mountains,74.40,85.70
+    >>Open |cRXP_PICK_Scrolls|r. Loot |cRXP_LOOT_Fury of the Land|r (Fury of the Land)
+    *Fury of the Land: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -78149,1
+    .isOnQuest 78149
+    .maxlevel 26
 step
     .goto Stonetalon Mountains,59.06,75.71
     >>Click |cRXP_PICK_Wanted Poster: Besseleth|r
@@ -199,6 +179,13 @@ step
     *Trouble in the Deeps: keep it, you turn it in when you go to Je'neu Sancrea in Ashenvale
     *Trouble in the Deeps: a quest of Blackfathom Deeps, done there or close by
 step
+    .goto Stonetalon Mountains,47.22,64.04
+    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
+    .accept 6481 >>Accept Earthen Arise
+    .target Mor'rogal
+    .isQuestTurnedIn 6421
+    .maxlevel 26
+step
     .goto Stonetalon Mountains,47.20,61.16
     >>Talk to |cRXP_FRIENDLY_Maggran Earthbinder|r at Sun Rock Retreat
     .turnin -6284,1 >>Turn in Arachnophobia
@@ -216,11 +203,6 @@ step
     .isOnQuest 6301
     .maxlevel 30
 step
-    .goto Stonetalon Mountains,47.46,58.38
-    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r at Sun Rock Retreat
-    .turnin -6301,1 >>Turn in Cycle of Rebirth
-    .target Tammra Windfield
-step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
@@ -232,6 +214,36 @@ step
     .accept 1093 >>Accept Super Reaper 6000
     .target Ziz Fizziks
     .maxlevel 27
+step
+    .goto Stonetalon Mountains,64.09,56.62
+    >>Kill |cRXP_ENEMY_XT:9|r (Shredding Machines)
+    .complete -1068,2
+    .mob XT:9
+    .isOnQuest 1068
+    .maxlevel 30
+step
+    .goto Stonetalon Mountains,65.58,51.65
+    >>Kill |cRXP_ENEMY_Venture Co. Operator|r. Loot |cRXP_LOOT_Super Reaper 6000 Blueprints|r (Super Reaper 6000)
+    .complete -1093,1
+    .mob Venture Co. Operator
+    .isOnQuest 1093
+    .maxlevel 27
+step
+    .goto Stonetalon Mountains,66.51,45.48
+    >>Go to |cRXP_PICK_Venture Co. Copter Pad|r and do what the quest asks (The Flying Machine Airport)
+    *The Flying Machine Airport: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
+    .complete -1086,1
+    .use 5638
+    .isOnQuest 1086
+    .maxlevel 30
+step
+    .goto Stonetalon Mountains,67.20,46.69
+    >>Kill |cRXP_ENEMY_XT:4|r (Shredding Machines)
+    *Shredding Machines: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
+    .complete -1068,1
+    .mob XT:4
+    .isOnQuest 1068
+    .maxlevel 30
 step
     .goto Stonetalon Mountains,71.87,60.00
     >>Talk to |cRXP_FRIENDLY_Piznik|r
@@ -249,40 +261,10 @@ step
     .accept 1092 >>Accept Gerenzo's Orders
     .target Piznik
 step
-    .goto Stonetalon Mountains,67.20,46.69
-    >>Kill |cRXP_ENEMY_XT:4|r (Shredding Machines)
-    .complete -1068,1
-    .mob XT:4
-    .isOnQuest 1068
-    .maxlevel 30
-step
-    .goto Stonetalon Mountains,66.51,45.48
-    >>Go to |cRXP_PICK_Venture Co. Copter Pad|r and do what the quest asks (The Flying Machine Airport)
-    *The Flying Machine Airport: keep it, you turn it in when you go to Apothecary Zamah in Thunder Bluff
-    .complete -1086,1
-    .use 5638
-    .isOnQuest 1086
-    .maxlevel 30
-step
-    .goto Stonetalon Mountains,65.58,51.65
-    >>Kill |cRXP_ENEMY_Venture Co. Operator|r. Loot |cRXP_LOOT_Super Reaper 6000 Blueprints|r (Super Reaper 6000)
-    .complete -1093,1
-    .mob Venture Co. Operator
-    .isOnQuest 1093
-    .maxlevel 27
-step
-    .goto Stonetalon Mountains,64.09,56.62
-    >>Kill |cRXP_ENEMY_XT:9|r (Shredding Machines)
-    *Shredding Machines: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
-    .complete -1068,2
-    .mob XT:9
-    .isOnQuest 1068
-    .maxlevel 30
-step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
-    .turnin -1093,1 >>Turn in Super Reaper 6000
     .turnin 1092 >>Turn in Gerenzo's Orders
+    .turnin -1093,1 >>Turn in Super Reaper 6000
     .target Ziz Fizziks
 step
     .goto Stonetalon Mountains,58.99,62.60
@@ -291,3 +273,21 @@ step
     .target Ziz Fizziks
     *Further Instructions: keep it, you turn it in when you go to Sputtervalve in The Barrens
     .isQuestTurnedIn 1093
+step
+    .goto Stonetalon Mountains,57.40,89.40
+    >>Kill |cRXP_ENEMY_Goggeroc|r (elite, bring help). You need |cRXP_LOOT_Enchanted Resonite Crystal|r for this, which the quest gives you (Earthen Arise)
+    .complete -6481,1
+    .use 16603
+    .mob Goggeroc
+    .isOnQuest 6481
+    .maxlevel 26
+step
+    .goto Stonetalon Mountains,47.22,64.04
+    >>Talk to |cRXP_FRIENDLY_Mor'rogal|r at Sun Rock Retreat
+    .turnin -6481,1 >>Turn in Earthen Arise
+    .target Mor'rogal
+step
+    .goto Stonetalon Mountains,47.46,58.38
+    >>Talk to |cRXP_FRIENDLY_Tammra Windfield|r at Sun Rock Retreat
+    .turnin -6301,1 >>Turn in Cycle of Rebirth
+    .target Tammra Windfield

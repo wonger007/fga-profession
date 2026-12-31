@@ -8,53 +8,10 @@
 #next 26-30 Thousand Needles (H)
 
 step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
-    .accept 4821 >>Accept Alien Egg (level 24)
-    .target Hagar Lightninghoof
-    .maxlevel 33
-step
-    .goto Thousand Needles,37.63,56.13
-    >>Open |cRXP_PICK_Alien Egg|r. Loot |cRXP_LOOT_Alien Egg|r (Alien Egg)
-    .complete -4821,1
-    .isOnQuest 4821
-    .maxlevel 33
-step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
-    .turnin -4821,1 >>Turn in Alien Egg
-    .target Hagar Lightninghoof
-step
-    .goto Thousand Needles,44.64,50.29
-    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
-    .accept 4865 >>Accept Serpent Wild (level 24)
-    .target Hagar Lightninghoof
-    .isQuestTurnedIn 4821
-step
-    .goto Thousand Needles,39.43,33.10
-    >>Kill |cRXP_ENEMY_Galak Messenger|r until you get |cRXP_LOOT_Assassination Note|r, then use it to start the quest
-    .mob Galak Messenger
-    .collect 12564,1,4881
-    .use 12564
-    .accept 4881 >>Accept Assassination Plot
-    .maxlevel 35
-step
     .goto Thousand Needles,32.24,22.17
     >>Talk to |cRXP_FRIENDLY_Brave Moonhorn|r
     .accept 4542 >>Accept Message to Freewind Post
     .target Brave Moonhorn
-step
-    .goto Thousand Needles,21.54,32.35
-    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
-    .turnin -4865 >>Turn in Serpent Wild
-    .target Motega Firemane
-step
-    .goto Thousand Needles,21.54,32.35
-    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
-    .accept 5062 >>Accept Sacred Fire (level 24)
-    .target Motega Firemane
-    .isQuestTurnedIn 4865
-    .maxlevel 34
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
@@ -85,24 +42,44 @@ step
     .turnin -4841,1 >>Turn in Pacify the Centaur
     .target Cliffwatcher Longhorn
 step
-    .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
-    .accept 5064 >>Accept Grimtotem Spying (level 24)
-    .target Cliffwatcher Longhorn
-    .isQuestTurnedIn 4841
-    .maxlevel 35
+    .goto Thousand Needles,44.64,50.29
+    >>|cRXP_WARN_The next quests are for level 24 and up. If you're lower, do another zone of your level first|r
+    .xp 24
 step
-    .goto Thousand Needles,33.76,39.99
-    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
-    .complete -5064,2
-    .isOnQuest 5064
-    .maxlevel 35
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
+    .accept 4821 >>Accept Alien Egg
+    .target Hagar Lightninghoof
+    .maxlevel 33
 step
-    .goto Thousand Needles,31.79,32.58
-    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #1|r (Grimtotem Spying)
-    .complete -5064,1
-    .isOnQuest 5064
-    .maxlevel 35
+    .goto Thousand Needles,37.63,56.13
+    >>Open |cRXP_PICK_Alien Egg|r. Loot |cRXP_LOOT_Alien Egg|r (Alien Egg)
+    .complete -4821,1
+    .isOnQuest 4821
+    .maxlevel 33
+step
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
+    .turnin -4821,1 >>Turn in Alien Egg
+    .target Hagar Lightninghoof
+step
+    .goto Thousand Needles,44.64,50.29
+    >>Talk to |cRXP_FRIENDLY_Hagar Lightninghoof|r at Freewind Post
+    .accept 4865 >>Accept Serpent Wild
+    .target Hagar Lightninghoof
+    .isQuestTurnedIn 4821
+step
+    .goto Thousand Needles,21.54,32.35
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
+    .turnin -4865 >>Turn in Serpent Wild
+    .target Motega Firemane
+step
+    .goto Thousand Needles,21.54,32.35
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
+    .accept 5062 >>Accept Sacred Fire
+    .target Motega Firemane
+    .isQuestTurnedIn 4865
+    .maxlevel 34
 step
     .goto Thousand Needles,35.62,36.20
     >>Open |cRXP_PICK_Incendia Agave|r. Loot 10 |cRXP_LOOT_Incendia Agave|r (Sacred Fire)
@@ -110,23 +87,9 @@ step
     .isOnQuest 5062
     .maxlevel 34
 step
-    .goto Thousand Needles,39.34,41.53
-    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
-    .complete -5064,3
-    .isOnQuest 5064
-    .maxlevel 35
-step
-    .goto Thousand Needles,45.67,50.74
-    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
-    .turnin -5064,1 >>Turn in Grimtotem Spying
-    .target Cliffwatcher Longhorn
-step
-    .goto Thousand Needles,53.95,41.49
-    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
-    .accept 1149 >>Accept Test of Faith (level 25)
-    .turnin 1149 >>Turn in Test of Faith
-    .target Dorn Plainstalker
-    *Test of Faith: needed for quests in Scarlet Monastery
+    .goto Thunder Bluff,69.85,30.91
+    >>|cRXP_WARN_The next quests are for level 25 and up. If you're lower, do another zone of your level first|r
+    .xp 25
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
@@ -135,9 +98,31 @@ step
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .accept 5088 >>Accept Arikara (level 24)
+    .accept 5088 >>Accept Arikara
     .target Magatha Grimtotem
     .isQuestTurnedIn 5062
+    .maxlevel 35
+step
+    .goto Thousand Needles,53.95,41.49
+    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
+    .accept 1149 >>Accept Test of Faith
+    .turnin 1149 >>Turn in Test of Faith
+    .target Dorn Plainstalker
+    *Test of Faith: needed for quests in Scarlet Monastery
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
+    .accept 5064 >>Accept Grimtotem Spying
+    .target Cliffwatcher Longhorn
+    .isQuestTurnedIn 4841
+    .maxlevel 35
+step
+    .goto Thousand Needles,39.43,33.10
+    >>Kill |cRXP_ENEMY_Galak Messenger|r until you get |cRXP_LOOT_Assassination Note|r, then use it to start the quest
+    .mob Galak Messenger
+    .collect 12564,1,4881
+    .use 12564
+    .accept 4881 >>Accept Assassination Plot
     .maxlevel 35
 step
     .goto Thousand Needles,38.09,35.38
@@ -150,10 +135,11 @@ step
     .isOnQuest 5088
     .maxlevel 35
 step
-    .goto Thousand Needles,21.54,32.35
-    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
-    .turnin -5088,1 >>Turn in Arikara
-    .target Motega Firemane
+    .goto Thousand Needles,31.79,32.58
+    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #1|r (Grimtotem Spying)
+    .complete -5064,1
+    .isOnQuest 5064
+    .maxlevel 35
 step
     .goto Thousand Needles,21.25,32.06
     >>Talk to |cRXP_FRIENDLY_Kanati Greycloud|r
@@ -178,3 +164,25 @@ step
     >>Talk to |cRXP_FRIENDLY_Kanati Greycloud|r
     .turnin -4966,1 >>Turn in Protect Kanati Greycloud
     .target Kanati Greycloud
+step
+    .goto Thousand Needles,21.54,32.35
+    >>Talk to |cRXP_FRIENDLY_Motega Firemane|r at Whitereach Post
+    .turnin -5088,1 >>Turn in Arikara
+    .target Motega Firemane
+step
+    .goto Thousand Needles,33.76,39.99
+    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #2|r (Grimtotem Spying)
+    .complete -5064,2
+    .isOnQuest 5064
+    .maxlevel 35
+step
+    .goto Thousand Needles,39.34,41.53
+    >>In Darkcloud Pinnacle: Open |cRXP_PICK_Document Chest|r. Loot |cRXP_LOOT_Secret Note #3|r (Grimtotem Spying)
+    .complete -5064,3
+    .isOnQuest 5064
+    .maxlevel 35
+step
+    .goto Thousand Needles,45.67,50.74
+    >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
+    .turnin -5064,1 >>Turn in Grimtotem Spying
+    .target Cliffwatcher Longhorn

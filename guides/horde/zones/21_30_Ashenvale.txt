@@ -8,138 +8,15 @@
 #next 30 Desolace (H)
 
 step
-    .goto Ashenvale,71.11,68.12
+    .goto Ashenvale,11.65,34.85
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Ashenvale,71.11,68.12
+    .goto Ashenvale,11.65,34.85
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Sacred Flame: level 22, from Zangen Stonehoof in Thunder Bluff
     *Test of Lore: level 27, from Braug Dimspirit in Stonetalon Mountains
     +On my way
-step
-    .goto Ashenvale,71.11,68.12
-    >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
-    .accept 6503 >>Accept Ashenvale Outrunners
-    .target Kuray'bin
-    .maxlevel 31
-step
-    .goto Ashenvale,71.40,67.63
-    >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
-    .accept 6571 >>Accept Warsong Supplies (level 22)
-    .target Locke Okarr
-    .maxlevel 34
-step
-    .goto Ashenvale,73.06,61.48
-    >>Talk to |cRXP_FRIENDLY_Pixel|r at Splintertree Post
-    .accept 6441 >>Accept Satyr Horns
-    .target Pixel
-    .maxlevel 33
-step
-    .goto Ashenvale,73.06,61.48
-    >>Get |cRXP_LOOT_Warsong Saw Blades|r from |cRXP_FRIENDLY_Pixel|r. In return, bring |cRXP_LOOT_Deadly Blunderbuss|r: from the auction house, a vendor or a profession (Warsong Supplies)
-    .complete -6571,1
-    .target Pixel
-    .isOnQuest 6571
-    .maxlevel 34
-step
-    .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
-    .accept 25 >>Accept Stonetalon Standstill (level 23)
-    .target Mastok Wrilehiss
-    .maxlevel 32
-step
-    .goto Ashenvale,74.98,70.06
-    >>Kill |cRXP_ENEMY_Sharptalon|r until you get |cRXP_LOOT_Sharptalon's Claw|r, then use it to start the quest
-    .mob Sharptalon
-    .collect 16305,1,2
-    .use 16305
-    .accept 2 >>Accept Sharptalon's Claw
-    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
-    .isQuestTurnedIn 6383
-    .maxlevel 37
-step
-    .goto Ashenvale,75.57,74.37
-    >>Open |cRXP_PICK_The Legacy of the Aspects|r. Loot |cRXP_LOOT_Legacy of the Aspects|r (Test of Lore)
-    *Test of Lore: keep it, you turn it in when you go to Braug Dimspirit in Stonetalon Mountains
-    .complete -1154,1
-    .isOnQuest 1154
-    .maxlevel 37
-step
-    .goto Ashenvale,73.64,70.79
-    >>Kill 9 |cRXP_ENEMY_Ashenvale Outrunner|r (Ashenvale Outrunners)
-    .complete -6503,1
-    .mob Ashenvale Outrunner
-    .isOnQuest 6503
-    .maxlevel 31
-step
-    .goto Ashenvale,70.01,71.16
-    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
-    .accept 6504 >>Accept The Lost Pages (level 23)
-    .target Gurda Ragescar
-    .maxlevel 37
-step
-    .goto Ashenvale,70.01,71.16
-    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 3|r. Check the quest log for where (The Lost Pages)
-    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 2|r. Check the quest log for where (The Lost Pages)
-    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 1|r. Check the quest log for where (The Lost Pages)
-    *The arrow points to your next stop
-    .complete -6504,3
-    .complete -6504,2
-    .complete -6504,1
-    .isOnQuest 6504
-    .maxlevel 37
-step
-    .goto Ashenvale,70.01,71.16
-    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
-    .turnin -6504,1 >>Turn in The Lost Pages
-    .target Gurda Ragescar
-step
-    .goto Ashenvale,68.34,75.30
-    >>Talk to |cRXP_FRIENDLY_Torek|r
-    .accept 6544 >>Accept Torek's Assault
-    .target Torek
-    .maxlevel 31
-step
-    .goto Ashenvale,64.65,75.35
-    >>Take Silverwing Outpost. (Torek's Assault)
-    .complete -6544,1
-    .isOnQuest 6544
-    .maxlevel 31
-step
-    .goto Ashenvale,60.20,72.91
-    >>Open |cRXP_PICK_Ashenvale Moonwell|r. Loot |cRXP_LOOT_Filled Etched Phial|r (The Sacred Flame)
-    *The Sacred Flame: keep it, you turn it in when you go to Zangen Stonehoof in Thunder Bluff
-    .complete -1195,1
-    .isOnQuest 1195
-    .maxlevel 32
-step
-    .goto Ashenvale,49.80,71.10
-    >>At Mystral Lake: Kill 12 |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
-    >>Scout the gazebo on Mystral Lake that overlooks the nearby Alliance outpost. (Stonetalon Standstill)
-    .complete -25,1
-    .complete -25,2
-    .mob Befouled Water Elemental
-    .isOnQuest 25
-    .maxlevel 32
-step
-    .goto Ashenvale,46.00,70.00
-    >>Kill |cRXP_ENEMY_Tideress|r until you get |cRXP_LOOT_Befouled Water Globe|r, then use it to start the quest
-    .mob Tideress
-    .collect 16408,1,1918
-    .use 16408
-    .accept 1918 >>Accept The Befouled Element (level 23)
-    .maxlevel 34
-step
-    .goto Ashenvale,39.76,65.21
-    >>Kill |cRXP_ENEMY_Ursangous|r until you get |cRXP_LOOT_Ursangous's Paw|r, then use it to start the quest
-    .mob Ursangous
-    .collect 16303,1,23
-    .use 16303
-    .accept 23 >>Accept Ursangous's Paw
-    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
-    .isQuestTurnedIn 6383
-    .maxlevel 31
 step
     .goto Ashenvale,11.65,34.85
     >>Talk to |cRXP_FRIENDLY_Mitsuwa|r at Zoram'gar Outpost
@@ -155,27 +32,13 @@ step
 step
     .goto Ashenvale,37.42,34.27
     >>In Thistlefur Village: Kill 12 |cRXP_ENEMY_Thistlefur Avenger|r (Between a Rock and a Thistlefur)
-    >>Kill |cRXP_ENEMY_Thistlefur Totemic|r, |cRXP_ENEMY_Thistlefur Ursa|r or |cRXP_ENEMY_Thistlefur Shaman|r. Loot |cRXP_LOOT_Logging Rope|r (Warsong Supplies)
     >>In Thistlefur Village: Kill 12 |cRXP_ENEMY_Thistlefur Shaman|r (Between a Rock and a Thistlefur)
     .complete -216,1
-    .complete -6571,4
     .complete -216,2
     .mob Thistlefur Avenger
-    .mob Thistlefur Totemic
-    .mob Thistlefur Ursa
     .mob Thistlefur Shaman
-    .isOnQuest 216,6571
+    .isOnQuest 216
     .maxlevel 31
-step
-    .goto Ashenvale,37.89,35.44
-    >>Kill |cRXP_ENEMY_Thistlefur Totemic|r, |cRXP_ENEMY_Thistlefur Ursa|r or |cRXP_ENEMY_Thistlefur Shaman|r. Loot |cRXP_LOOT_Logging Rope|r (Warsong Supplies)
-    .complete -6571,4
-    .mob Thistlefur Totemic
-    .mob Thistlefur Ursa
-    .mob Thistlefur Shaman
-    .isOnQuest 6571
-    .xp <32,1
-    .maxlevel 34
 step
     .goto Ashenvale,40.86,33.64
     >>Open |cRXP_PICK_Troll Chest|r. Loot 8 |cRXP_LOOT_Troll Charm|r (Troll Charm)
@@ -200,44 +63,100 @@ step
     .turnin -216,1 >>Turn in Between a Rock and a Thistlefur
     .target Karang Amakkar
 step
-    .goto Ashenvale,11.90,34.54
-    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost
-    .accept 6621 >>Accept King of the Foulweald
-    .target Karang Amakkar
-    .isQuestTurnedIn 216
-    .maxlevel 33
-step
     .goto Ashenvale,11.65,34.85
     >>Talk to |cRXP_FRIENDLY_Mitsuwa|r at Zoram'gar Outpost
     .turnin -6462,1 >>Turn in Troll Charm
     .target Mitsuwa
 step
-    .goto Stranglethorn Vale,26.43,73.30
-    >>Open |cRXP_PICK_Warsong Axe Shipment|r. Loot |cRXP_LOOT_Warsong Axe Shipment|r (Warsong Supplies)
-    .complete -6571,2
-    .isOnQuest 6571
-    .maxlevel 34
-step
-    .goto Ashenvale,56.50,63.50
-    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r. You need |cRXP_LOOT_Karang's Banner|r for this, which the quest gives you (King of the Foulweald)
-    .complete -6621,1
-    .use 16972
-    .isOnQuest 6621
-    .maxlevel 33
-step
-    .goto Ashenvale,57.50,56.05
-    >>Kill |cRXP_ENEMY_Shadumbra|r until you get |cRXP_LOOT_Shadumbra's Head|r, then use it to start the quest
-    .mob Shadumbra
-    .collect 16304,1,24
-    .use 16304
-    .accept 24 >>Accept Shadumbra's Head
+    .goto Ashenvale,39.76,65.21
+    >>Kill |cRXP_ENEMY_Ursangous|r until you get |cRXP_LOOT_Ursangous's Paw|r, then use it to start the quest
+    .mob Ursangous
+    .collect 16303,1,23
+    .use 16303
+    .accept 23 >>Accept Ursangous's Paw
     *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
     .isQuestTurnedIn 6383
+    .maxlevel 31
+step
+    .goto Ashenvale,60.20,72.91
+    >>Open |cRXP_PICK_Ashenvale Moonwell|r. Loot |cRXP_LOOT_Filled Etched Phial|r (The Sacred Flame)
+    *The Sacred Flame: keep it, you turn it in when you go to Zangen Stonehoof in Thunder Bluff
+    .complete -1195,1
+    .isOnQuest 1195
+    .maxlevel 32
+step
+    .goto Ashenvale,68.34,75.30
+    >>Talk to |cRXP_FRIENDLY_Torek|r
+    .accept 6544 >>Accept Torek's Assault
+    .target Torek
+    .maxlevel 31
+step
+    .goto Ashenvale,64.65,75.35
+    >>Take Silverwing Outpost. (Torek's Assault)
+    .complete -6544,1
+    .isOnQuest 6544
+    .maxlevel 31
+step
+    .goto Ashenvale,71.11,68.12
+    >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
+    .accept 6503 >>Accept Ashenvale Outrunners
+    .target Kuray'bin
+    .maxlevel 31
+step
+    .goto Ashenvale,73.64,70.79
+    >>Kill 9 |cRXP_ENEMY_Ashenvale Outrunner|r (Ashenvale Outrunners)
+    .complete -6503,1
+    .mob Ashenvale Outrunner
+    .isOnQuest 6503
+    .maxlevel 31
+step
+    .goto Ashenvale,71.11,68.12
+    >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
+    .turnin -6503,1 >>Turn in Ashenvale Outrunners
+    .target Kuray'bin
+step
+    .goto Ashenvale,73.03,62.47
+    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r at Splintertree Post
+    .turnin -6544,1 >>Turn in Torek's Assault
+    .target Ertog Ragetusk
+step
+    .goto Ashenvale,73.78,61.46
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
+    .turnin -23 >>Turn in Ursangous's Paw
+    .target Senani Thunderheart
+    .isOnQuest 23
+step
+    .goto Ashenvale,74.11,60.92
+    >>Talk to |cRXP_FRIENDLY_Yama Snowhoof|r at Splintertree Post, in or next to the inn
+    .turnin -6482,1 >>Turn in Freedom to Ruul
+    .target Yama Snowhoof
+step
+    .goto Ashenvale,73.67,60.00
+    >>|cRXP_WARN_The next quests are for level 23 and up. If you're lower, do another zone of your level first|r
+    .xp 23
+step
+    .goto Ashenvale,73.67,60.00
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
+    .accept 25 >>Accept Stonetalon Standstill
+    .target Mastok Wrilehiss
+    .maxlevel 32
+step
+    .goto Ashenvale,71.40,67.63
+    >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
+    .accept 6571 >>Accept Warsong Supplies
+    .target Locke Okarr
     .maxlevel 34
 step
-    .goto Ashenvale,66.85,57.14
-    >>Open |cRXP_PICK_Warsong Oil|r. Loot |cRXP_LOOT_Warsong Oil|r (Warsong Supplies)
-    .complete -6571,3
+    .goto Ashenvale,73.06,61.48
+    >>Talk to |cRXP_FRIENDLY_Pixel|r at Splintertree Post
+    .accept 6441 >>Accept Satyr Horns
+    .target Pixel
+    .maxlevel 33
+step
+    .goto Ashenvale,73.06,61.48
+    >>Get |cRXP_LOOT_Warsong Saw Blades|r from |cRXP_FRIENDLY_Pixel|r. In return, bring |cRXP_LOOT_Deadly Blunderbuss|r: from the auction house, a vendor or a profession (Warsong Supplies)
+    .complete -6571,1
+    .target Pixel
     .isOnQuest 6571
     .maxlevel 34
 step
@@ -250,22 +169,77 @@ step
     .isOnQuest 6441
     .maxlevel 33
 step
-    .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
-    .turnin -25,1 >>Turn in Stonetalon Standstill
-    .turnin -1918 >>Turn in The Befouled Element
-    .target Mastok Wrilehiss
+    .goto Ashenvale,66.85,57.14
+    >>Open |cRXP_PICK_Warsong Oil|r. Loot |cRXP_LOOT_Warsong Oil|r (Warsong Supplies)
+    .complete -6571,3
+    .isOnQuest 6571
+    .maxlevel 34
 step
-    .goto Ashenvale,73.67,60.00
-    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
-    .accept 824 >>Accept Je'neu of the Earthen Ring (level 23)
-    .target Mastok Wrilehiss
-    .isQuestTurnedIn 1918
+    .goto Ashenvale,57.50,56.05
+    >>Kill |cRXP_ENEMY_Shadumbra|r until you get |cRXP_LOOT_Shadumbra's Head|r, then use it to start the quest
+    .mob Shadumbra
+    .collect 16304,1,24
+    .use 16304
+    .accept 24 >>Accept Shadumbra's Head
+    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
+    .isQuestTurnedIn 6383
+    .maxlevel 34
 step
-    .goto Ashenvale,74.11,60.92
-    >>Talk to |cRXP_FRIENDLY_Yama Snowhoof|r at Splintertree Post, in or next to the inn
-    .turnin -6482,1 >>Turn in Freedom to Ruul
-    .target Yama Snowhoof
+    .goto Ashenvale,53.79,62.04
+    >>Kill |cRXP_ENEMY_Foulweald Warrior|r, |cRXP_ENEMY_Foulweald Totemic|r or |cRXP_ENEMY_Foulweald Pathfinder|r. Loot |cRXP_LOOT_Logging Rope|r (Warsong Supplies)
+    .complete -6571,4
+    .mob Foulweald Warrior
+    .mob Foulweald Totemic
+    .mob Foulweald Pathfinder
+    .isOnQuest 6571
+    .maxlevel 34
+step
+    .goto Ashenvale,49.80,71.10
+    >>At Mystral Lake: Kill 12 |cRXP_ENEMY_Befouled Water Elemental|r (Stonetalon Standstill)
+    >>Scout the gazebo on Mystral Lake that overlooks the nearby Alliance outpost. (Stonetalon Standstill)
+    .complete -25,1
+    .complete -25,2
+    .mob Befouled Water Elemental
+    .isOnQuest 25
+    .maxlevel 32
+step
+    .goto Ashenvale,46.00,70.00
+    >>Kill |cRXP_ENEMY_Tideress|r until you get |cRXP_LOOT_Befouled Water Globe|r, then use it to start the quest
+    .mob Tideress
+    .collect 16408,1,1918
+    .use 16408
+    .accept 1918 >>Accept The Befouled Element
+    .maxlevel 34
+step
+    .goto Ashenvale,11.90,34.54
+    >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost
+    .accept 6621 >>Accept King of the Foulweald
+    .target Karang Amakkar
+    .isQuestTurnedIn 216
+    .maxlevel 33
+step
+    .goto Stranglethorn Vale,26.43,73.30
+    >>Open |cRXP_PICK_Warsong Axe Shipment|r. Loot |cRXP_LOOT_Warsong Axe Shipment|r (Warsong Supplies)
+    .complete -6571,2
+    .isOnQuest 6571
+    .maxlevel 34
+step
+    .goto Ashenvale,75.57,74.37
+    >>Open |cRXP_PICK_The Legacy of the Aspects|r. Loot |cRXP_LOOT_Legacy of the Aspects|r (Test of Lore)
+    *Test of Lore: keep it, you turn it in when you go to Braug Dimspirit in Stonetalon Mountains
+    .complete -1154,1
+    .isOnQuest 1154
+    .maxlevel 37
+step
+    .goto Ashenvale,74.98,70.06
+    >>Kill |cRXP_ENEMY_Sharptalon|r until you get |cRXP_LOOT_Sharptalon's Claw|r, then use it to start the quest
+    .mob Sharptalon
+    .collect 16305,1,2
+    .use 16305
+    .accept 2 >>Accept Sharptalon's Claw
+    *Only if you have done The Ashenvale Hunt (6383, in the 19-20 guide)
+    .isQuestTurnedIn 6383
+    .maxlevel 37
 step
     .goto Ashenvale,73.78,61.46
     >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
@@ -281,12 +255,6 @@ step
 step
     .goto Ashenvale,73.78,61.46
     >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
-    .turnin -23 >>Turn in Ursangous's Paw
-    .target Senani Thunderheart
-    .isOnQuest 23
-step
-    .goto Ashenvale,73.78,61.46
-    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .accept 247 >>Accept The Hunt Completed
     .target Senani Thunderheart
     .isQuestTurnedIn 2
@@ -299,25 +267,56 @@ step
     .target Senani Thunderheart
     .isOnQuest 247
 step
+    .goto Ashenvale,73.67,60.00
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
+    .turnin -1918 >>Turn in The Befouled Element
+    .turnin -25,1 >>Turn in Stonetalon Standstill
+    .target Mastok Wrilehiss
+step
+    .goto Ashenvale,73.67,60.00
+    >>Talk to |cRXP_FRIENDLY_Mastok Wrilehiss|r at Splintertree Post
+    .accept 824 >>Accept Je'neu of the Earthen Ring
+    .target Mastok Wrilehiss
+    .isQuestTurnedIn 1918
+step
     .goto Ashenvale,73.06,61.48
     >>Talk to |cRXP_FRIENDLY_Pixel|r at Splintertree Post
     .turnin -6441,1 >>Turn in Satyr Horns
     .target Pixel
-step
-    .goto Ashenvale,73.03,62.47
-    >>Talk to |cRXP_FRIENDLY_Ertog Ragetusk|r at Splintertree Post
-    .turnin -6544,1 >>Turn in Torek's Assault
-    .target Ertog Ragetusk
 step
     .goto Ashenvale,71.40,67.63
     >>Talk to |cRXP_FRIENDLY_Locke Okarr|r
     .turnin -6571,1 >>Turn in Warsong Supplies
     .target Locke Okarr
 step
-    .goto Ashenvale,71.11,68.12
-    >>Talk to |cRXP_FRIENDLY_Kuray'bin|r
-    .turnin -6503,1 >>Turn in Ashenvale Outrunners
-    .target Kuray'bin
+    .goto Ashenvale,70.01,71.16
+    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
+    .accept 6504 >>Accept The Lost Pages
+    .target Gurda Ragescar
+    .maxlevel 37
+step
+    .goto Ashenvale,70.01,71.16
+    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 3|r. Check the quest log for where (The Lost Pages)
+    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 2|r. Check the quest log for where (The Lost Pages)
+    >>Get |cRXP_LOOT_Shredder Operating Manual - Chapter 1|r. Check the quest log for where (The Lost Pages)
+    *The arrow points to your next stop
+    .complete -6504,3
+    .complete -6504,2
+    .complete -6504,1
+    .isOnQuest 6504
+    .maxlevel 37
+step
+    .goto Ashenvale,70.01,71.16
+    >>Talk to |cRXP_FRIENDLY_Gurda Ragescar|r
+    .turnin -6504,1 >>Turn in The Lost Pages
+    .target Gurda Ragescar
+step
+    .goto Ashenvale,56.50,63.50
+    >>Open |cRXP_PICK_Murgut's Totem Basket|r. Loot |cRXP_LOOT_Murgut's Totem|r. You need |cRXP_LOOT_Karang's Banner|r for this, which the quest gives you (King of the Foulweald)
+    .complete -6621,1
+    .use 16972
+    .isOnQuest 6621
+    .maxlevel 33
 step
     .goto Ashenvale,11.90,34.54
     >>Talk to |cRXP_FRIENDLY_Karang Amakkar|r at Zoram'gar Outpost

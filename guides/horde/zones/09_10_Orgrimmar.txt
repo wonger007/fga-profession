@@ -23,57 +23,21 @@ step
     .isQuestTurnedIn 5726
 step
     .goto Orgrimmar,49.47,50.59
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .turnin -829,1 >>Turn in Neeru Fireblade if you have it
-    .target Neeru Fireblade
-    .isOnQuest 829
-step
-    .goto Orgrimmar,49.47,50.59
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .accept 809 >>Accept Ak'Zeloth
-    .target Neeru Fireblade
-    *Ak'Zeloth: keep it, you turn it in when you go to Ak'Zeloth in The Barrens
-    *Only if you have done Neeru Fireblade (829, starts in Durotar)
-    .isQuestTurnedIn 829
-step
-    .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
     .complete 5727,1
     .use 14544
     .target Neeru Fireblade
     .isOnQuest 5727
-step << Orc/Troll
-    .goto Orgrimmar,54.10,68.41
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .turnin -6384,1 >>Turn in Ride to Orgrimmar if you have it << Orc/Troll
-    .target Innkeeper Gryshka
-    .isOnQuest 6384
-step << Orc/Troll
-    .goto Orgrimmar,54.10,68.41
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .accept 6385 >>Accept Doras the Wind Rider Master (level 10) << Orc/Troll
-    .target Innkeeper Gryshka
-    *Only if you have done Ride to Orgrimmar (6384, starts in The Barrens)
-    .isQuestTurnedIn 6384
-step << Orc/Troll
-    .goto Orgrimmar,45.12,63.89
-    >>Talk to |cRXP_FRIENDLY_Doras|r
-    .turnin 6385 >>Turn in Doras the Wind Rider Master << Orc/Troll
-    .target Doras
-    .isOnQuest 6385
-step << Orc/Troll
-    .goto Orgrimmar,45.12,63.89
-    >>Talk to |cRXP_FRIENDLY_Doras|r
-    .accept 6386 >>Accept Return to the Crossroads (level 10) << Orc/Troll
-    .target Doras
-    *Return to the Crossroads: keep it, you turn it in when you go to Zargh in The Barrens
-    .isQuestTurnedIn 6385
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin 5727 >>Turn in Hidden Enemies
     .target Thrall
     .isOnQuest 5727
+step
+    .goto Orgrimmar,31.73,37.82
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
 step << Skyborne
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
@@ -104,6 +68,46 @@ step << Skyborne
     .target Nazgrel
     .target Vol'jin
     .isOnQuest 93739
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin -829,1 >>Turn in Neeru Fireblade if you have it
+    .target Neeru Fireblade
+    .isOnQuest 829
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 809 >>Accept Ak'Zeloth
+    .target Neeru Fireblade
+    *Ak'Zeloth: keep it, you turn it in when you go to Ak'Zeloth in The Barrens
+    *Only if you have done Neeru Fireblade (829, starts in Durotar)
+    .isQuestTurnedIn 829
+step << Orc/Troll
+    .goto Orgrimmar,54.10,68.41
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .turnin -6384,1 >>Turn in Ride to Orgrimmar if you have it << Orc/Troll
+    .target Innkeeper Gryshka
+    .isOnQuest 6384
+step << Orc/Troll
+    .goto Orgrimmar,54.10,68.41
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .accept 6385 >>Accept Doras the Wind Rider Master << Orc/Troll
+    .target Innkeeper Gryshka
+    *Only if you have done Ride to Orgrimmar (6384, starts in The Barrens)
+    .isQuestTurnedIn 6384
+step << Orc/Troll
+    .goto Orgrimmar,45.12,63.89
+    >>Talk to |cRXP_FRIENDLY_Doras|r
+    .turnin 6385 >>Turn in Doras the Wind Rider Master << Orc/Troll
+    .target Doras
+    .isOnQuest 6385
+step << Orc/Troll
+    .goto Orgrimmar,45.12,63.89
+    >>Talk to |cRXP_FRIENDLY_Doras|r
+    .accept 6386 >>Accept Return to the Crossroads << Orc/Troll
+    .target Doras
+    *Return to the Crossroads: keep it, you turn it in when you go to Zargh in The Barrens
+    .isQuestTurnedIn 6385
 step << Skyborne
     .goto Undercity,58.05,91.79
     >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r or do what the quest asks there (Exploring the Horde)

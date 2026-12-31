@@ -7,185 +7,15 @@
 #displayname 56-60 Mount Hyjal
 
 step
-    .goto 2482,54.31,63.95
+    .goto 2482,43.91,37.81
     >>|cRXP_WARN_The quests in this guide are for level 56 and up. If you're lower, do another zone of your level first|r
     .xp 56
 step
-    .goto 2482,54.31,63.95
-    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r at the Shrine of Aviana
-    .accept 91883 >>Accept Spear of the Skylord
-    .target Skylord Omnuron
-step
-    .goto 2482,60.10,61.18
-    >>Talk to |cRXP_FRIENDLY_Kaylaena Springwhisper|r
-    .accept 92329 >>Accept Drum Up Trouble
-    .target Kaylaena Springwhisper
-    *Only if you have done Siegecraft (92328, in the 54-55 guide)
-    .isQuestTurnedIn 92328
-step
-    .goto 2482,60.29,62.11
-    >>Kill |cRXP_ENEMY_Ghansurok|r (Drum Up Trouble)
-    *Drum Up Trouble: Ghansurok is level 61. Bring help, or come back at level 59
-    .complete 92329,1
-    .mob Ghansurok
-    .isOnQuest 92329
-step
-    .goto 2482,60.10,61.18
-    >>Talk to |cRXP_FRIENDLY_Kaylaena Springwhisper|r
-    .turnin 92329 >>Turn in Drum Up Trouble
-    .target Kaylaena Springwhisper
-    .isOnQuest 92329
-step
-    .goto 2482,70.66,51.25
-    >>Talk to |cRXP_FRIENDLY_Rhylin Stonethorn|r
-    .accept 93422 >>Accept Blackthorne Blackout
-    .target Rhylin Stonethorn
-step
-    .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
-    .turnin -92020,1 >>Turn in Hol'anyee's Big Book of Big Lizards if you have it
-    .accept 93407 >>Accept A Thorn in the Paw (level 57)
-    .target Tiala Whitemane
-step
-    .goto 2482,68.99,49.99
-    >>Talk to |cRXP_FRIENDLY_Thisalee Crow|r
-    .accept 93584 >>Accept Cult Closure
-    .target Thisalee Crow
-step
-    .goto 2482,68.90,47.31
-    >>Talk to |cRXP_FRIENDLY_Toron Rockhoof|r
-    .accept 92533 >>Accept Twisted Tools
-    .target Toron Rockhoof
-step
-    .goto 2482,68.30,46.71
-    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .accept 92017 >>Accept Cleansing Winds
-    .target Marn Euhorn
-step
-    .goto 2482,73.62,40.48
-    >>Open |cRXP_PICK_Thorn Bush|r. Loot |cRXP_LOOT_Thorn Seed|r (A Thorn in the Paw)
-    >>Kill 10 |cRXP_ENEMY_Blackthorne Adept|r (Cult Closure)
-    .complete 93407,1
-    .complete 93584,2
-    .mob Blackthorne Adept
-step
-    .goto 2482,79.08,31.83
-    >>Kill 10 |cRXP_ENEMY_Blackthorne Cultist|r (Cult Closure)
-    >>Kill |cRXP_ENEMY_Wildbreath Chimaerok|r. Loot 3 |cRXP_LOOT_Oily Chimaera Hair|r (Cleansing Winds)
-    .complete 93584,1
-    .complete 92017,2
-    .mob Blackthorne Cultist
-    .mob Wildbreath Chimaerok
-step
-    .goto 2482,75.54,31.46
-    >>Kill |cRXP_ENEMY_Blackthorne Courier|r (elite, bring help) (Blackthorne Blackout)
-    >>Kill |cRXP_ENEMY_Blackthorne Courier|r (elite, bring help). Loot |cRXP_LOOT_Blackthorne Intelligence|r (Blackthorne Blackout)
-    .complete 93422,1
-    .complete 93422,2
-    .mob Blackthorne Courier
-step
-    .goto 2482,72.58,30.11
-    >>Kill |cRXP_ENEMY_Blackthorne Cultist|r or |cRXP_ENEMY_Blackthorne Outrunner|r (elite, bring help). Loot |cRXP_LOOT_Wicked Ritualist's Kris|r (Twisted Tools)
-    .complete 92533,1
-    .mob Blackthorne Cultist
-    .mob Blackthorne Outrunner
-step
-    .goto 2482,73.02,25.43
-    >>Kill |cRXP_ENEMY_Mountain Squallclimber|r. Loot 5 |cRXP_LOOT_Grand Hippogryph Feather|r (Cleansing Winds)
-    .complete 92017,1
-    .mob Mountain Squallclimber
-step
-    .goto 2482,70.54,27.75
-    >>Kill |cRXP_ENEMY_Blackthorne Adept|r or |cRXP_ENEMY_Blackthorne Priest|r (elite, bring help). Loot |cRXP_LOOT_Recoiling Gnarlybark Staff|r (Twisted Tools)
-    .complete 92533,2
-    .mob Blackthorne Adept
-    .mob Blackthorne Priest
-step
-    .goto 2482,68.30,46.71
-    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .turnin 92017 >>Turn in Cleansing Winds
-    .accept 92016 >>Accept Rootwork
-    .accept 96302 >>Accept Arch Absolution
-    .target Marn Euhorn
-step
-    .goto 2482,68.85,50.60
-    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
-    .turnin 93407 >>Turn in A Thorn in the Paw
-    .accept 93127 >>Accept Summit Sentries
-    .turnin 93127 >>Turn in Summit Sentries
-    .accept 93547 >>Accept A Thorny Solution (level 57)
-    .turnin 93547 >>Turn in A Thorny Solution
-    .target Tiala Whitemane
-step
-    .goto 2482,68.99,49.99
-    >>Talk to |cRXP_FRIENDLY_Thisalee Crow|r
-    .turnin 93584 >>Turn in Cult Closure
-    .accept 96303 >>Accept Memory Mist
-    .target Thisalee Crow
-step
-    .goto 2482,68.90,47.31
-    >>Talk to |cRXP_FRIENDLY_Toron Rockhoof|r
-    .turnin 92533 >>Turn in Twisted Tools
-    .target Toron Rockhoof
-step
-    .goto 2482,68.60,44.08
-    >>Talk to |cRXP_FRIENDLY_Fayran Elthas|r
-    .accept 93444 >>Accept Bait the Beast
-    .target Fayran Elthas
-    .isQuestTurnedIn 92329
-step
-    .goto 2482,70.63,40.39
-    >>Warding Ritual performed (Arch Absolution)
-    .complete 96302,1
-step
-    .goto 2482,72.80,29.48
-    >>Go to |cRXP_PICK_Nightsaber Guardian|r and do what the quest asks, 5 times (Memory Mist)
-    .complete 96303,1
-    .use 273857
-    .target Nightsaber Guardian
-step
-    .goto 2482,69.24,22.90
-    >>Kill |cRXP_ENEMY_Ghansurok|r. Loot |cRXP_LOOT_Venom-dripping Heart|r (Bait the Beast)
-    >>Kill |cRXP_ENEMY_Ghansurok|r (Bait the Beast)
-    *Bait the Beast: Ghansurok is level 61. Bring help, or come back at level 59
-    .complete 93444,1
-    .complete 93444,2
-    .mob Ghansurok
-    .isOnQuest 93444
-step
-    .goto 2482,63.32,25.82
-    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
-    .turnin -91877,1 >>Turn in Demon Hunter's Hunter if you have it
-    .accept 97009 >>Accept Maerion's Misery
-    .target Maerion Thaelemaches
-step
-    .goto 2482,59.85,30.53
-    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot 12 |cRXP_LOOT_Felhound Spike|r (Maerion's Misery)
-    .complete 97009,1
-    .mob Defiling Hound
-step
-    .goto 2482,63.32,25.82
-    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
-    .turnin 97009 >>Turn in Maerion's Misery
-    .accept 97010 >>Accept Blind Vengeance
-    .target Maerion Thaelemaches
-step
-    .goto 2482,49.33,32.63
-    >>Talk to |cRXP_FRIENDLY_Yashiro|r
-    .accept 96959 >>Accept Blademaster's Bonfires
-    .turnin 96959 >>Turn in Blademaster's Bonfires
-    .accept 96983 >>Accept Yashiro's Windwalk
-    .target Yashiro
-step
-    .goto 2482,43.74,31.94
-    >>Talk to |cRXP_FRIENDLY_Witherbeard|r
-    .accept 95793 >>Accept Stemming the Demon Tide
-    .target Witherbeard
-step
-    .goto 2482,43.77,32.24
-    >>Talk to |cRXP_FRIENDLY_Elaena Moonwhisper|r
-    .accept 92960 >>Accept Siphoned Ephemeral Essence
-    .target Elaena Moonwhisper
+    .goto 2482,43.91,37.81
+    >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
+    .turnin -96676,1 >>Turn in Unsealing Blackthorne Pact if you have it
+    .target Johun "Punchy" Dillas
+    .isOnQuest 96676
 step
     .goto 2482,43.91,37.81
     >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
@@ -193,12 +23,6 @@ step
     .target Johun "Punchy" Dillas
     *Only if you have done Resupply (96992, in the 54-55 guide)
     .isQuestTurnedIn 96992
-step
-    .goto 2482,43.91,37.81
-    >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
-    .turnin -96676,1 >>Turn in Unsealing Blackthorne Pact if you have it
-    .target Johun "Punchy" Dillas
-    .isOnQuest 96676
 step
     .goto 2482,41.15,45.16
     >>Talk to |cRXP_FRIENDLY_Jereman|r in the Cradle of Tranquility
@@ -232,39 +56,6 @@ step
     .target Veteran of the Third War
     .isOnQuest 93567
 step
-    .goto 2482,27.50,50.90
-    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
-    .accept 96558 >>Accept Soldier's Solace
-    .target Veteran of the Third War
-    .isQuestTurnedIn 93567
-step
-    .goto 2482,28.82,52.41
-    >>Spirits put to rest (Soldier's Solace)
-    .complete 96558,1
-    .isOnQuest 96558
-step
-    .goto 2482,29.00,52.80
-    >>Click |cRXP_PICK_Battle Cache|r
-    .turnin 96558 >>Turn in Soldier's Solace
-    .isOnQuest 96558
-step
-    .goto 2482,29.00,52.80
-    >>Use |cRXP_LOOT_Fishing Trip|r from the quest before to start the next one
-    .use 274800
-    .accept 96561 >>Accept Last Wishes
-    .isQuestTurnedIn 96558
-step
-    .goto 2482,15.67,54.66
-    >>You already carry |cRXP_LOOT_Fishing Trip|r (Last Wishes)
-    *The arrow points to your next stop
-    .complete 96561,1
-    .isOnQuest 96561
-step
-    .goto 2482,15.67,54.66
-    >>Talk to |cRXP_FRIENDLY_Sefira Everbright|r
-    .accept 92591 >>Accept Final Death (level 57)
-    .target Sefira Everbright
-step
     .goto 2482,20.16,77.99
     >>Talk to |cRXP_FRIENDLY_Fennar Mossmane|r
     .accept 95273 >>Accept Water of Hyjal
@@ -278,29 +69,16 @@ step
     .use 274373
     .isOnQuest 95273
 step
-    .goto 2482,25.80,56.63
-    >>Kill |cRXP_ENEMY_Scourge Reanimator|r. Loot |cRXP_LOOT_Reanimator's Amulet|r. You need |cRXP_LOOT_Survivor's Torch|r for this, which the quest gives you (Final Death)
-    .complete 92591,1
-    .use 274411
-    .mob Scourge Reanimator
-step
-    .goto 2482,15.67,54.66
-    >>Talk to |cRXP_FRIENDLY_Sefira Everbright|r
-    .turnin 92591 >>Turn in Final Death
-    .target Sefira Everbright
-step
-    .goto 2482,15.67,54.66
-    >>Talk to |cRXP_FRIENDLY_Sefira Everbright|r
-    .accept 91688 >>Accept To the Summit of Eternity
-    .target Sefira Everbright
-    *Only if you have done Blight No More (92449, in the 54-55 guide)
-    .isQuestTurnedIn 92449
-step
     .goto 2482,20.16,77.99
     >>Talk to |cRXP_FRIENDLY_Fennar Mossmane|r
     .turnin 95273 >>Turn in Water of Hyjal
     .target Fennar Mossmane
     .isOnQuest 95273
+step
+    .goto 2482,54.31,63.95
+    >>Talk to |cRXP_FRIENDLY_Skylord Omnuron|r at the Shrine of Aviana
+    .accept 91883 >>Accept Spear of the Skylord
+    .target Skylord Omnuron
 step
     .goto 2482,50.27,57.96
     >>Kill |cRXP_ENEMY_Zarrat Wormwing|r. Loot |cRXP_LOOT_Omnuron's Spear|r (Spear of the Skylord)
@@ -330,13 +108,27 @@ step
     .target Renalard
     .isQuestTurnedIn 96964
 step
-    .goto 2482,53.27,39.09
-    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot 6 |cRXP_LOOT_Ephemeral Essence|r (Siphoned Ephemeral Essence)
-    >>In Dae'gun: Kill 12 |cRXP_ENEMY_Felguard Sentinel|r (Stemming the Demon Tide)
-    .complete 92960,1
-    .complete 95793,1
+    .goto 2482,68.30,46.71
+    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
+    .accept 92017 >>Accept Cleansing Winds
+    .target Marn Euhorn
+step
+    .goto 2482,63.32,25.82
+    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
+    .turnin -91877,1 >>Turn in Demon Hunter's Hunter if you have it
+    .accept 97009 >>Accept Maerion's Misery
+    .target Maerion Thaelemaches
+step
+    .goto 2482,59.85,30.53
+    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot 12 |cRXP_LOOT_Felhound Spike|r (Maerion's Misery)
+    .complete 97009,1
     .mob Defiling Hound
-    .mob Felguard Sentinel
+step
+    .goto 2482,63.32,25.82
+    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
+    .turnin 97009 >>Turn in Maerion's Misery
+    .accept 97010 >>Accept Blind Vengeance
+    .target Maerion Thaelemaches
 step
     .goto 2482,53.66,33.48
     >>Dae'gun Horde Tower scouted (Avalanche of Corruption)
@@ -348,20 +140,25 @@ step
     .complete 97010,1
     .use 276145
 step
-    .goto 2482,50.54,36.69
-    >>Open |cRXP_PICK_Abandoned Supplies|r. Loot 8 |cRXP_LOOT_Abandoned Supplies|r (To Outfox a Demon)
-    .complete 96971,1
-    .isOnQuest 96971
+    .goto 2482,49.33,32.63
+    >>Talk to |cRXP_FRIENDLY_Yashiro|r
+    .accept 96959 >>Accept Blademaster's Bonfires
+    .turnin 96959 >>Turn in Blademaster's Bonfires
+    .target Yashiro
 step
     .goto 2482,49.20,34.23
     >>In the ruins of Dae'gun: Open |cRXP_PICK_Azgalor's Remains|r. Loot |cRXP_LOOT_Azgalor's Ashes|r (Ashes of the Legion Ascent)
     .complete 92335,1
     .isOnQuest 92335
 step
+    .goto 2482,43.74,31.94
+    >>Talk to |cRXP_FRIENDLY_Witherbeard|r
+    .accept 95793 >>Accept Stemming the Demon Tide
+    .target Witherbeard
+step
     .goto 2482,43.77,32.24
     >>Talk to |cRXP_FRIENDLY_Elaena Moonwhisper|r
-    .turnin 92960 >>Turn in Siphoned Ephemeral Essence
-    .accept 96003 >>Accept Drawing Down the Malevolent
+    .accept 92960 >>Accept Siphoned Ephemeral Essence
     .target Elaena Moonwhisper
 step
     .goto 2482,43.91,37.81
@@ -376,46 +173,35 @@ step
     .target Johun "Punchy" Dillas
     .isQuestTurnedIn 92593
 step
-    .goto 2482,50.14,39.29
-    >>Go to |cRXP_PICK_Mazzogore|r and do what the quest asks (Drawing Down the Malevolent)
-    .complete 96003,2
-    .use 271879
-    .target Mazzogore
+    .goto 2482,50.54,36.69
+    >>Open |cRXP_PICK_Abandoned Supplies|r. Loot 8 |cRXP_LOOT_Abandoned Supplies|r (To Outfox a Demon)
+    .complete 96971,1
+    .isOnQuest 96971
 step
-    .goto 2482,68.60,44.08
-    >>Talk to |cRXP_FRIENDLY_Fayran Elthas|r
-    .turnin 93444 >>Turn in Bait the Beast
-    .target Fayran Elthas
-    .isOnQuest 93444
+    .goto 2482,53.70,36.68
+    >>In Dae'gun: Kill 12 |cRXP_ENEMY_Felguard Sentinel|r (Stemming the Demon Tide)
+    .complete 95793,1
+    .mob Felguard Sentinel
 step
-    .goto 2482,68.30,46.71
-    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .turnin 96302 >>Turn in Arch Absolution
-    .target Marn Euhorn
+    .goto 2482,63.32,25.82
+    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
+    .turnin 97010 >>Turn in Blind Vengeance
+    .target Maerion Thaelemaches
 step
-    .goto 2482,68.30,46.71
-    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .accept 96301 >>Accept Power Wash
-    .target Marn Euhorn
-    .isQuestTurnedIn 93444
+    .goto 2482,73.02,25.43
+    >>Kill |cRXP_ENEMY_Mountain Squallclimber|r. Loot 5 |cRXP_LOOT_Grand Hippogryph Feather|r (Cleansing Winds)
+    .complete 92017,1
+    .mob Mountain Squallclimber
 step
-    .goto 2482,70.66,51.25
-    >>Get |cRXP_LOOT_Vacant Heart|r. Check the quest log for where (Power Wash)
-    *The arrow points to your next stop
-    +Power Wash: part 1 done
-    .isOnQuest 96301
+    .goto 2482,77.31,30.21
+    >>Kill |cRXP_ENEMY_Wildbreath Chimaerok|r. Loot 3 |cRXP_LOOT_Oily Chimaera Hair|r (Cleansing Winds)
+    .complete 92017,2
+    .mob Wildbreath Chimaerok
 step
-    .goto 2482,70.66,51.25
-    >>Talk to |cRXP_FRIENDLY_Rhylin Stonethorn|r
-    .turnin 93422 >>Turn in Blackthorne Blackout
-    .target Rhylin Stonethorn
-step
-    .goto 2482,70.87,51.55
-    >>Talk to |cRXP_FRIENDLY_Sebelia|r
-    .turnin -93269,1 >>Turn in Top of the Post if you have it
-    .accept 93197 >>Accept Mending Communications
-    .target Sebelia
-    *Mending Communications: keep it, you turn it in when you go to Innkeeper Vizzie in Winterspring
+    .goto 2482,84.00,33.55
+    >>Find the entrance to Hyjal Summit (Gathering Storm)
+    .complete 96494,1
+    .isOnQuest 96494
 step
     .goto 2482,73.34,81.88
     >>Talk to |cRXP_FRIENDLY_Ketharas|r
@@ -430,6 +216,19 @@ step
     *Only if you have done Stolen Life (92317, in the 54-55 guide); A Bit of the Sky (92500, in the 54-55 guide)
     .isQuestTurnedIn 92317
     .isQuestTurnedIn 92500
+step
+    .goto 2482,70.87,51.55
+    >>Talk to |cRXP_FRIENDLY_Sebelia|r
+    .turnin -93269,1 >>Turn in Top of the Post if you have it
+    .accept 93197 >>Accept Mending Communications
+    .target Sebelia
+    *Mending Communications: keep it, you turn it in when you go to Innkeeper Vizzie in Winterspring
+step
+    .goto 2482,68.85,50.60
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
+    .turnin -92020,1 >>Turn in Hol'anyee's Big Book of Big Lizards if you have it
+    .target Tiala Whitemane
+    .isOnQuest 92020
 step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
@@ -455,20 +254,137 @@ step
     .target Tiala Whitemane
     .isOnQuest 92169
 step
+    .goto 2482,68.30,46.71
+    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
+    .turnin 96991 >>Turn in Trail Assist
+    .target Marn Euhorn
+    .isOnQuest 96991
+step
+    .goto 2482,68.30,46.71
+    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
+    .turnin 92017 >>Turn in Cleansing Winds
+    .target Marn Euhorn
+step
+    .goto 2482,60.04,49.35
+    >>Talk to |cRXP_FRIENDLY_Renalard|r
+    .turnin 96971 >>Turn in To Outfox a Demon
+    .target Renalard
+    .isOnQuest 96971
+step
+    .goto 2482,53.27,39.09
+    >>Kill |cRXP_ENEMY_Defiling Hound|r. Loot 6 |cRXP_LOOT_Ephemeral Essence|r (Siphoned Ephemeral Essence)
+    .complete 92960,1
+    .mob Defiling Hound
+step
+    .goto 2482,43.91,37.81
+    >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
+    .turnin 96494 >>Turn in Gathering Storm
+    .target Johun "Punchy" Dillas
+    .isOnQuest 96494
+step
+    .goto 2482,43.91,37.81
+    >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
+    .accept 96529 >>Accept A Shaw Deal
+    .target Johun "Punchy" Dillas
+    *A Shaw Deal: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
+    .isQuestTurnedIn 96494
+step
+    .goto 2482,43.74,31.94
+    >>Talk to |cRXP_FRIENDLY_Witherbeard|r
+    .turnin 95793 >>Turn in Stemming the Demon Tide
+    .target Witherbeard
+step
+    .goto 2482,43.77,32.24
+    >>Talk to |cRXP_FRIENDLY_Elaena Moonwhisper|r
+    .turnin 92960 >>Turn in Siphoned Ephemeral Essence
+    .target Elaena Moonwhisper
+step
+    .goto 2482,43.77,32.24
+    >>|cRXP_WARN_The next quests are for level 57 and up. If you're lower, do another zone of your level first|r
+    .xp 57
+step
+    .goto 2482,43.77,32.24
+    >>Talk to |cRXP_FRIENDLY_Elaena Moonwhisper|r
+    .accept 96003 >>Accept Drawing Down the Malevolent
+    .target Elaena Moonwhisper
+step
+    .goto 2482,49.33,32.63
+    >>Talk to |cRXP_FRIENDLY_Yashiro|r
+    .accept 96983 >>Accept Yashiro's Windwalk
+    .target Yashiro
+step
+    .goto 2482,50.14,39.29
+    >>Go to |cRXP_PICK_Mazzogore|r and do what the quest asks (Drawing Down the Malevolent)
+    .complete 96003,2
+    .use 271879
+    .target Mazzogore
+step
+    .goto 2482,60.10,61.18
+    >>Talk to |cRXP_FRIENDLY_Kaylaena Springwhisper|r
+    .accept 92329 >>Accept Drum Up Trouble
+    .target Kaylaena Springwhisper
+    *Only if you have done Siegecraft (92328, in the 54-55 guide)
+    .isQuestTurnedIn 92328
+step
+    .goto 2482,60.29,62.11
+    >>Kill |cRXP_ENEMY_Ghansurok|r (Drum Up Trouble)
+    *Drum Up Trouble: Ghansurok is level 61. Bring help, or come back at level 59
+    .complete 92329,1
+    .mob Ghansurok
+    .isOnQuest 92329
+step
+    .goto 2482,60.10,61.18
+    >>Talk to |cRXP_FRIENDLY_Kaylaena Springwhisper|r
+    .turnin 92329 >>Turn in Drum Up Trouble
+    .target Kaylaena Springwhisper
+    .isOnQuest 92329
+step
+    .goto 2482,68.30,46.71
+    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
+    .accept 96302 >>Accept Arch Absolution
+    .accept 92016 >>Accept Rootwork
+    .target Marn Euhorn
+step
+    .goto 2482,68.90,47.31
+    >>Talk to |cRXP_FRIENDLY_Toron Rockhoof|r
+    .accept 92533 >>Accept Twisted Tools
+    .target Toron Rockhoof
+step
+    .goto 2482,68.99,49.99
+    >>Talk to |cRXP_FRIENDLY_Thisalee Crow|r
+    .accept 93584 >>Accept Cult Closure
+    .target Thisalee Crow
+step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
     .accept 92833 >>Accept Ve'han's Fall
     .target Tiala Whitemane
     .isQuestTurnedIn 92169
 step
-    .goto 2482,84.00,33.55
-    >>Find the entrance to Hyjal Summit (Gathering Storm)
-    .complete 96494,1
-    .isOnQuest 96494
+    .goto 2482,68.85,50.60
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
+    .accept 93407 >>Accept A Thorn in the Paw
+    .target Tiala Whitemane
+step
+    .goto 2482,70.66,51.25
+    >>Talk to |cRXP_FRIENDLY_Rhylin Stonethorn|r
+    .accept 93422 >>Accept Blackthorne Blackout
+    .target Rhylin Stonethorn
+step
+    .goto 2482,74.65,41.65
+    >>Kill 10 |cRXP_ENEMY_Blackthorne Adept|r (Cult Closure)
+    >>Open |cRXP_PICK_Thorn Bush|r. Loot |cRXP_LOOT_Thorn Seed|r (A Thorn in the Paw)
+    .complete 93584,2
+    .complete 93407,1
+    .mob Blackthorne Adept
+step
+    .goto 2482,74.13,36.27
+    >>Nordrassil's deep roots examined (Rootwork)
+    .complete 92016,1
 step
     .goto 2482,76.92,35.40
     >>Click |cRXP_PICK_Bookshelf|r
-    .accept 93521 >>Accept Challenger of the Gods (level 57)
+    .accept 93521 >>Accept Challenger of the Gods
     .isQuestTurnedIn 92169
 step
     .goto 2482,76.02,34.05
@@ -477,15 +393,49 @@ step
     .mob Ve'han Talongrasp
     .isOnQuest 92833
 step
-    .goto 2482,74.13,36.27
-    >>Nordrassil's deep roots examined (Rootwork)
-    .complete 92016,1
+    .goto 2482,75.54,31.46
+    >>Kill |cRXP_ENEMY_Blackthorne Courier|r (elite, bring help). Loot |cRXP_LOOT_Blackthorne Intelligence|r (Blackthorne Blackout)
+    >>Kill |cRXP_ENEMY_Blackthorne Courier|r (elite, bring help) (Blackthorne Blackout)
+    .complete 93422,1
+    .complete 93422,2
+    .mob Blackthorne Courier
 step
-    .goto 2482,74.18,39.03
-    >>Well of Eternity entered with the chimaera heart (Power Wash)
-    .complete 96301,1
-    .complete 96301,2
-    .isOnQuest 96301
+    .goto 2482,72.58,30.11
+    >>Kill 10 |cRXP_ENEMY_Blackthorne Cultist|r (Cult Closure)
+    >>Kill |cRXP_ENEMY_Blackthorne Cultist|r or |cRXP_ENEMY_Blackthorne Outrunner|r (elite, bring help). Loot |cRXP_LOOT_Wicked Ritualist's Kris|r (Twisted Tools)
+    .complete 93584,1
+    .complete 92533,1
+    .mob Blackthorne Cultist
+    .mob Blackthorne Outrunner
+step
+    .goto 2482,70.54,27.75
+    >>Kill |cRXP_ENEMY_Blackthorne Adept|r or |cRXP_ENEMY_Blackthorne Priest|r (elite, bring help). Loot |cRXP_LOOT_Recoiling Gnarlybark Staff|r (Twisted Tools)
+    .complete 92533,2
+    .mob Blackthorne Adept
+    .mob Blackthorne Priest
+step
+    .goto 2482,70.63,40.39
+    >>Warding Ritual performed (Arch Absolution)
+    .complete 96302,1
+step
+    .goto 2482,68.99,49.99
+    >>Talk to |cRXP_FRIENDLY_Thisalee Crow|r
+    .turnin 93584 >>Turn in Cult Closure
+    .accept 96303 >>Accept Memory Mist
+    .target Thisalee Crow
+step
+    .goto 2482,68.85,50.60
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
+    .turnin 92833 >>Turn in Ve'han's Fall
+    .target Tiala Whitemane
+    .isOnQuest 92833
+step
+    .goto 2482,68.85,50.60
+    >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
+    .turnin 93407 >>Turn in A Thorn in the Paw
+    .accept 93127 >>Accept Summit Sentries
+    .turnin 93127 >>Turn in Summit Sentries
+    .target Tiala Whitemane
 step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
@@ -495,9 +445,9 @@ step
 step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
-    .turnin 92833 >>Turn in Ve'han's Fall
+    .accept 93547 >>Accept A Thorny Solution
+    .turnin 93547 >>Turn in A Thorny Solution
     .target Tiala Whitemane
-    .isOnQuest 92833
 step
     .goto 2482,68.85,50.60
     >>Talk to |cRXP_FRIENDLY_Tiala Whitemane|r at the Summit of Eternity
@@ -511,27 +461,61 @@ step
     .target Tiala Whitemane
     .isQuestTurnedIn 92833
 step
+    .goto 2482,68.90,47.31
+    >>Talk to |cRXP_FRIENDLY_Toron Rockhoof|r
+    .turnin 92533 >>Turn in Twisted Tools
+    .target Toron Rockhoof
+step
+    .goto 2482,68.60,44.08
+    >>Talk to |cRXP_FRIENDLY_Fayran Elthas|r
+    .accept 93444 >>Accept Bait the Beast
+    .target Fayran Elthas
+    .isQuestTurnedIn 92329
+step
+    .goto 2482,69.24,22.90
+    >>Kill |cRXP_ENEMY_Ghansurok|r (Bait the Beast)
+    >>Kill |cRXP_ENEMY_Ghansurok|r. Loot |cRXP_LOOT_Venom-dripping Heart|r (Bait the Beast)
+    *Bait the Beast: Ghansurok is level 61. Bring help, or come back at level 59
+    .complete 93444,1
+    .complete 93444,2
+    .mob Ghansurok
+    .isOnQuest 93444
+step
+    .goto 2482,68.60,44.08
+    >>Talk to |cRXP_FRIENDLY_Fayran Elthas|r
+    .turnin 93444 >>Turn in Bait the Beast
+    .target Fayran Elthas
+    .isOnQuest 93444
+step
     .goto 2482,68.30,46.71
     >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
+    .turnin 96302 >>Turn in Arch Absolution
     .turnin 92016 >>Turn in Rootwork
     .target Marn Euhorn
 step
     .goto 2482,68.30,46.71
     >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .turnin 96301 >>Turn in Power Wash
+    .accept 96301 >>Accept Power Wash
     .target Marn Euhorn
+    .isQuestTurnedIn 93444
+step
+    .goto 2482,72.65,40.88
+    >>Get |cRXP_LOOT_Vacant Heart|r. Check the quest log for where (Power Wash)
+    *The arrow points to your next stop
+    +Power Wash: part 1 done
     .isOnQuest 96301
 step
-    .goto 2482,68.30,46.71
-    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
-    .turnin 96991 >>Turn in Trail Assist
-    .target Marn Euhorn
-    .isOnQuest 96991
+    .goto 2482,72.65,40.88
+    >>Go to |cRXP_PICK_Nightsaber Guardian|r and do what the quest asks, 5 times (Memory Mist)
+    .complete 96303,1
+    .use 273857
+    .target Nightsaber Guardian
 step
-    .goto 2482,63.32,25.82
-    >>Talk to |cRXP_FRIENDLY_Maerion Thaelemaches|r in Dae'gun
-    .turnin 97010 >>Turn in Blind Vengeance
-    .target Maerion Thaelemaches
+    .goto 2482,74.18,39.03
+    >>Well of Eternity entered with the chimaera heart (Power Wash)
+    .complete 96301,1
+    .complete 96301,2
+    .isOnQuest 96301
 step
     .goto 2482,61.26,31.08
     >>Kill |cRXP_ENEMY_Doomguard Xarkul|r (elite, bring help) (Yashiro's Windwalk)
@@ -550,29 +534,62 @@ step
     .turnin 96983 >>Turn in Yashiro's Windwalk
     .target Yashiro
 step
-    .goto 2482,43.74,31.94
-    >>Talk to |cRXP_FRIENDLY_Witherbeard|r
-    .turnin 95793 >>Turn in Stemming the Demon Tide
-    .target Witherbeard
-step
     .goto 2482,43.77,32.24
     >>Talk to |cRXP_FRIENDLY_Elaena Moonwhisper|r
     .turnin 96003 >>Turn in Drawing Down the Malevolent
     .accept 96025 >>Accept As the Crow Flies
     .target Elaena Moonwhisper
 step
-    .goto 2482,43.91,37.81
-    >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
-    .turnin 96494 >>Turn in Gathering Storm
-    .target Johun "Punchy" Dillas
-    .isOnQuest 96494
+    .goto 2482,15.67,54.66
+    >>Talk to |cRXP_FRIENDLY_Sefira Everbright|r
+    .accept 92591 >>Accept Final Death
+    .target Sefira Everbright
 step
-    .goto 2482,43.91,37.81
-    >>Talk to |cRXP_FRIENDLY_Johun "Punchy" Dillas|r
-    .accept 96529 >>Accept A Shaw Deal
-    .target Johun "Punchy" Dillas
-    *A Shaw Deal: keep it, you turn it in when you go to Master Mathias Shaw in Stormwind City
-    .isQuestTurnedIn 96494
+    .goto 2482,25.80,56.63
+    >>Kill |cRXP_ENEMY_Scourge Reanimator|r. Loot |cRXP_LOOT_Reanimator's Amulet|r. You need |cRXP_LOOT_Survivor's Torch|r for this, which the quest gives you (Final Death)
+    .complete 92591,1
+    .use 274411
+    .mob Scourge Reanimator
+step
+    .goto 2482,15.67,54.66
+    >>Talk to |cRXP_FRIENDLY_Sefira Everbright|r
+    .turnin 92591 >>Turn in Final Death
+    .target Sefira Everbright
+step
+    .goto 2482,15.67,54.66
+    >>Talk to |cRXP_FRIENDLY_Sefira Everbright|r
+    .accept 91688 >>Accept To the Summit of Eternity
+    .target Sefira Everbright
+    *Only if you have done Blight No More (92449, in the 54-55 guide)
+    .isQuestTurnedIn 92449
+step
+    .goto 2482,27.50,50.90
+    >>Talk to |cRXP_FRIENDLY_Veteran of the Third War|r
+    .accept 96558 >>Accept Soldier's Solace
+    .target Veteran of the Third War
+    .isQuestTurnedIn 93567
+step
+    .goto 2482,28.82,52.41
+    >>Spirits put to rest (Soldier's Solace)
+    .complete 96558,1
+    .isOnQuest 96558
+step
+    .goto 2482,29.00,52.80
+    >>Click |cRXP_PICK_Battle Cache|r
+    .turnin 96558 >>Turn in Soldier's Solace
+    .isOnQuest 96558
+step
+    .goto 2482,29.00,52.80
+    >>Use |cRXP_LOOT_Fishing Trip|r from the quest before to start the next one
+    .use 274800
+    .accept 96561 >>Accept Last Wishes
+    .isQuestTurnedIn 96558
+step
+    .goto 2482,35.74,45.16
+    >>You already carry |cRXP_LOOT_Fishing Trip|r (Last Wishes)
+    *The arrow points to your next stop
+    .complete 96561,1
+    .isOnQuest 96561
 step
     .goto 2482,35.74,45.16
     >>Click |cRXP_PICK_Broken Fishing Basket|r
@@ -585,11 +602,11 @@ step
     .target Jereman
     .isOnQuest 99670
 step
-    .goto 2482,60.04,49.35
-    >>Talk to |cRXP_FRIENDLY_Renalard|r
-    .turnin 96971 >>Turn in To Outfox a Demon
-    .target Renalard
-    .isOnQuest 96971
+    .goto 2482,68.30,46.71
+    >>Talk to |cRXP_FRIENDLY_Marn Euhorn|r
+    .turnin 96301 >>Turn in Power Wash
+    .target Marn Euhorn
+    .isOnQuest 96301
 step
     .goto 2482,68.99,49.99
     >>Talk to |cRXP_FRIENDLY_Thisalee Crow|r
@@ -602,6 +619,11 @@ step
     .turnin 91688 >>Turn in To the Summit of Eternity
     .target Thisalee Crow
     .isOnQuest 91688
+step
+    .goto 2482,70.66,51.25
+    >>Talk to |cRXP_FRIENDLY_Rhylin Stonethorn|r
+    .turnin 93422 >>Turn in Blackthorne Blackout
+    .target Rhylin Stonethorn
 step
     .goto 2482,73.34,81.88
     >>Talk to |cRXP_FRIENDLY_Ketharas|r

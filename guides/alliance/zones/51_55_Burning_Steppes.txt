@@ -8,19 +8,129 @@
 #next 56-60 Burning Steppes (A)
 
 step
-    .goto Burning Steppes,95.09,31.56
+    .goto Burning Steppes,85.82,68.95
     >>|cRXP_WARN_The quests in this guide are for level 51 and up. If you're lower, do another zone of your level first|r
     .xp 51
 step
-    .goto Burning Steppes,95.09,31.56
+    .goto Burning Steppes,85.82,68.95
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Smoldering Ruins of Thaurissan: level 51, from Royal Historian Archesonus in Ironforge
     *The True Masters: from Magistrate Solomon in Redridge Mountains
     +On my way
 step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .accept 4182 >>Accept Dragonkin Menace
+    .target Helendis Riverhorn
+    *Dragonkin Menace: needed for quests in Blackrock Depths, Blackrock Spire
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin -4223,1 >>Turn in The True Masters if you have it
+    .target Marshal Maxwell
+    .isOnQuest 4223
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .accept 4224 >>Accept The True Masters
+    .target Marshal Maxwell
+    *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
+    *Only if you have done The True Masters (4223, starts in Redridge Mountains)
+    .isQuestTurnedIn 4223
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin -4242,1 >>Turn in Abandoned Hope if you have it
+    .target Marshal Maxwell
+    .isOnQuest 4242
+step
+    .goto Burning Steppes,77.32,61.90
+    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,3
+    .mob Black Wyrmkin
+step
+    .goto Burning Steppes,69.88,38.12
+    >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
+    *The Smoldering Ruins of Thaurissan: keep it, you turn it in when you go to Royal Historian Archesonus in Ironforge
+    .complete 3701,1
+    .isOnQuest 3701
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
+    .turnin -4810,1 >>Turn in Return to Tinkee if you have it
+    .target Tinkee Steamboil
+    .isOnQuest 4810
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
+    .accept 4808 >>Accept Felnok Steelspring
+    .target Tinkee Steamboil
+    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
+    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
+    *Only if you have done Broodling Essence (4726, in the 49-50 guide)
+    .isQuestTurnedIn 4726
+step
+    .goto Burning Steppes,65.01,23.76
+    >>In a cave: Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
+    .complete 4224,1
+    .target Ragged John
+    .isOnQuest 4224
+step
+    .goto Burning Steppes,84.90,28.47
+    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
+    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
+    .complete 4182,4
+    .complete 4182,2
+    .mob Black Drake
+    .mob Black Dragonspawn
+step
+    .goto Burning Steppes,91.86,38.48
+    >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
+    .complete 4182,1
+    .mob Black Broodling
+step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
+    .turnin 4182 >>Turn in Dragonkin Menace
+    .accept 4183 >>Accept The True Masters
+    .target Helendis Riverhorn
+    *The True Masters: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
+    *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin 4224 >>Turn in The True Masters
+    .target Marshal Maxwell
+    .isOnQuest 4224
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .accept 4241 >>Accept Marshal Windsor
+    .target Marshal Maxwell
+    *Marshal Windsor: keep it, you turn it in when you go to Marshal Windsor in Blackrock Depths
+    *Marshal Windsor: done inside Blackrock Depths. Pick it up now, finish it with a group
+    .isQuestTurnedIn 4224
+step
+    .goto Burning Steppes,84.74,69.02
+    >>|cRXP_WARN_The next quests are for level 52 and up. If you're lower, do another zone of your level first|r
+    .xp 52
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
+    .turnin -4322,1 >>Turn in Jail Break! if you have it
+    .target Marshal Maxwell
+    .isOnQuest 4322
+step
+    .goto Burning Steppes,84.56,68.68
+    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
+    .accept 4286 >>Accept The Good Stuff
+    .accept 4283 >>Accept FIFTY! YEP!
+    .target Oralius
+    *The Good Stuff: a quest of Blackrock Depths, done there or close by
+step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4022 >>Accept A Taste of Flame (level 52)
+    .accept 4022 >>Accept A Taste of Flame
     .target Cyrus Therepentous
     *A Taste of Flame: needed for quests in Blackrock Depths
     *Only if you have done Trinkets... (3481, starts in Searing Gorge)
@@ -49,92 +159,16 @@ step
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .accept 4024 >>Accept A Taste of Flame (level 52)
+    .accept 4024 >>Accept A Taste of Flame
     .target Cyrus Therepentous
     *A Taste of Flame: done inside Blackrock Depths. Pick it up now, finish it with a group
     .isQuestTurnedIn 4022,4023
-step
-    .goto Burning Steppes,85.82,68.95
-    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .accept 4182 >>Accept Dragonkin Menace
-    .target Helendis Riverhorn
-    *Dragonkin Menace: needed for quests in Blackrock Depths, Blackrock Spire
-step
-    .goto Burning Steppes,85.41,70.06
-    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .accept 4263 >>Accept Incendius!
-    .target Jalinda Sprig
-    *Incendius!: done inside Blackrock Depths. Pick it up now, finish it with a group
-    *Only if you have done Overmaster Pyron (4262, in the 49-50 guide)
-    .isQuestTurnedIn 4262
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -4223,1 >>Turn in The True Masters if you have it
-    .target Marshal Maxwell
-    .isOnQuest 4223
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 4224 >>Accept The True Masters
-    .target Marshal Maxwell
-    *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
-    *Only if you have done The True Masters (4223, starts in Redridge Mountains)
-    .isQuestTurnedIn 4223
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -4242,1 >>Turn in Abandoned Hope if you have it
-    .turnin -4322,1 >>Turn in Jail Break! if you have it
-    .target Marshal Maxwell
-    .isOnQuest 4242,4322
-step
-    .goto Burning Steppes,84.56,68.68
-    >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
-    .accept 4283 >>Accept FIFTY! YEP!
-    .accept 4286 >>Accept The Good Stuff
-    .target Oralius
-    *The Good Stuff: a quest of Blackrock Depths, done there or close by
-step
-    .goto Burning Steppes,91.86,38.48
-    >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    .complete 4182,1
-    .mob Black Broodling
-step
-    .goto Burning Steppes,85.41,27.20
-    >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
-    >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,2
-    .complete 4182,4
-    .mob Black Dragonspawn
-    .mob Black Drake
-step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .accept 4808 >>Accept Felnok Steelspring
-    .target Tinkee Steamboil
-    *Felnok Steelspring: keep it, you turn it in when you go to Felnok Steelspring in Winterspring
-    *Felnok Steelspring: needed for quests in Blackrock Spire, Scholomance
-    *Only if you have done Broodling Essence (4726, in the 49-50 guide)
-    .isQuestTurnedIn 4726
-step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .turnin -4810,1 >>Turn in Return to Tinkee if you have it
-    .target Tinkee Steamboil
-    .isOnQuest 4810
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
     .accept 4123 >>Accept The Heart of the Mountain
     .target Maxwort Uberglint
     *The Heart of the Mountain: done inside Blackrock Depths. Pick it up now, finish it with a group
-step
-    .goto Burning Steppes,65.01,23.76
-    >>In a cave: Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
-    .complete 4224,1
-    .target Ragged John
-    .isOnQuest 4224
 step
     .goto Burning Steppes,36.00,22.20
     >>Kill |cRXP_ENEMY_Ragged Traveler|r (elite, bring help). Loot 20 |cRXP_LOOT_Dark Iron Fanny Pack|r (The Good Stuff)
@@ -148,41 +182,16 @@ step
     .mob Blackrock Slayer
     .mob Blackrock Battlemaster
 step
-    .goto Burning Steppes,59.64,37.69
-    >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
-    *The Smoldering Ruins of Thaurissan: keep it, you turn it in when you go to Royal Historian Archesonus in Ironforge
-    .complete 3701,1
-    .isOnQuest 3701
-step
-    .goto Burning Steppes,77.32,61.90
-    >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,3
-    .mob Black Wyrmkin
-step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
-    .turnin 4283 >>Turn in FIFTY! YEP!
     .turnin 4286 >>Turn in The Good Stuff
+    .turnin 4283 >>Turn in FIFTY! YEP!
     .target Oralius
 step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4224 >>Turn in The True Masters
-    .target Marshal Maxwell
-    .isOnQuest 4224
-step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .accept 4241 >>Accept Marshal Windsor
-    .target Marshal Maxwell
-    *Marshal Windsor: keep it, you turn it in when you go to Marshal Windsor in Blackrock Depths
-    *Marshal Windsor: done inside Blackrock Depths. Pick it up now, finish it with a group
-    .isQuestTurnedIn 4224
-step
-    .goto Burning Steppes,85.82,68.95
-    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .turnin 4182 >>Turn in Dragonkin Menace
-    .accept 4183 >>Accept The True Masters
-    .target Helendis Riverhorn
-    *The True Masters: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
-    *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
+    .goto Burning Steppes,85.41,70.06
+    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
+    .accept 4263 >>Accept Incendius!
+    .target Jalinda Sprig
+    *Incendius!: done inside Blackrock Depths. Pick it up now, finish it with a group
+    *Only if you have done Overmaster Pyron (4262, in the 49-50 guide)
+    .isQuestTurnedIn 4262

@@ -67,20 +67,6 @@ step
     .target Oglethorpe Obnoticus
     .isOnQuest 3721
 step
-    .goto Stranglethorn Vale,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
-    .accept 96379 >>Accept State Secrets (level 48)
-    .target Rix Xizzix
-    *State Secrets: a quest of Alcaz Prison, done there or close by
-    *Only if you have done More Valuable Than Gold (96337)
-    .isQuestTurnedIn 96337
-step
-    .goto Stranglethorn Vale,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
-    .turnin 96379 >>Turn in State Secrets
-    .target Rix Xizzix
-    .isOnQuest 96379
-step
     .goto Stranglethorn Vale,32.45,81.57
     >>Kill |cRXP_ENEMY_Negolash|r (elite, bring help). Loot |cRXP_LOOT_Smotts' Cutlass|r (Facing Negolash)
     *Facing Negolash: Negolash is level 52. Bring help, or come back at level 50
@@ -110,6 +96,34 @@ step
     >>Open |cRXP_PICK_Pupellyverbos Port|r. Loot |cRXP_LOOT_Pupellyverbos Port|r (Whiskey Slim's Lost Grog)
     .complete 580,1
 step
+    .goto Stranglethorn Vale,26.69,73.61
+    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
+    .turnin 8554 >>Turn in Facing Negolash
+    .target Captain Hecklebury Smotts
+step
+    .goto Stranglethorn Vale,27.14,77.45
+    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r in Booty Bay, in the inn
+    .turnin 580 >>Turn in Whiskey Slim's Lost Grog
+    .target Whiskey Slim
+step
+    .goto Stranglethorn Vale,28.51,75.77
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Stranglethorn Vale,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
+    .accept 96379 >>Accept State Secrets
+    .target Rix Xizzix
+    *State Secrets: a quest of Alcaz Prison, done there or close by
+    *Only if you have done More Valuable Than Gold (96337)
+    .isQuestTurnedIn 96337
+step
+    .goto Stranglethorn Vale,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
+    .turnin 96379 >>Turn in State Secrets
+    .target Rix Xizzix
+    .isOnQuest 96379
+step
     .goto Stranglethorn Vale,30.52,47.87
     >>Open |cRXP_PICK_Arena Treasure Chest|r until you get |cRXP_LOOT_Arena Master|r, then use it to start the quest
     .collect 18706,1,7810
@@ -120,13 +134,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Short John Mithril|r
     .turnin 7810 >>Turn in Arena Master
     .target Short John Mithril
-step
-    .goto Stranglethorn Vale,26.69,73.61
-    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
-    .turnin 8554 >>Turn in Facing Negolash
-    .target Captain Hecklebury Smotts
-step
-    .goto Stranglethorn Vale,27.14,77.45
-    >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r in Booty Bay, in the inn
-    .turnin 580 >>Turn in Whiskey Slim's Lost Grog
-    .target Whiskey Slim

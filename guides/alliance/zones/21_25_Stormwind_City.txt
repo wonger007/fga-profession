@@ -8,55 +8,26 @@
 #next 26-35 Stormwind City (A)
 
 step
-    .goto Stormwind City,36.24,67.61
+    .goto Stormwind City,55.04,54.16
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Stormwind City,36.24,67.61
+    .goto Stormwind City,55.04,54.16
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Friend of the Family: from Captain Stoutfist in Wetlands
     +On my way
-step
-    .goto Stormwind City,36.24,67.61
-    >>Talk to |cRXP_FRIENDLY_Argos Nightwhisper|r
-    .accept 3765 >>Accept The Corruption Abroad
-    .target Argos Nightwhisper
-    *The Corruption Abroad: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
-step
-    .goto Stormwind City,42.53,72.36
-    >>Talk to |cRXP_FRIENDLY_Caretaker Folsom|r
-    .turnin -70,1 >>Turn in The Legend of Stalvan if you have it
-    .target Caretaker Folsom
-    .isOnQuest 70
-step
-    .goto Stormwind City,42.53,72.36
-    >>Talk to |cRXP_FRIENDLY_Caretaker Folsom|r
-    .accept 72 >>Accept The Legend of Stalvan (level 22)
-    .target Caretaker Folsom
-    *Only if you have done The Legend of Stalvan (70, starts in Elwynn Forest)
-    .isQuestTurnedIn 70
-step
-    .goto Stormwind City,42.47,72.05
-    >>Click |cRXP_PICK_Sealed Crate|r
-    .turnin 72 >>Turn in The Legend of Stalvan
-    .isOnQuest 72
-step
-    .goto Stormwind City,42.47,72.05
-    >>Click |cRXP_PICK_Sealed Crate|r
-    .accept 74 >>Accept The Legend of Stalvan (level 22)
-    .isQuestTurnedIn 72
-step
-    .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
-    .accept 387 >>Accept Quell the Uprising (level 22)
-    .target Warden Thelwater
-    *Quell the Uprising: done inside The Stockade. Pick it up now, finish it with a group
-    .maxlevel 33
 step
     .goto Stormwind City,55.04,54.16
     >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r in Cathedral Square
     .accept 343 >>Accept Speaking of Fortitude
     .target Brother Kristoff
+step
+    .goto Stormwind City,77.07,30.21
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
+    .turnin 343 >>Turn in Speaking of Fortitude
+    .turnin -337,1 >>Turn in An Old History Book if you have it
+    .accept 344 >>Accept Brother Paxton
+    .target Milton Sheaf
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
@@ -71,12 +42,57 @@ step
     *Only if you have done A Friend of the Family (98190, starts in Wetlands)
     .isQuestTurnedIn 98190
 step
-    .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
-    .turnin 343 >>Turn in Speaking of Fortitude
-    .turnin -337,1 >>Turn in An Old History Book if you have it
-    .accept 344 >>Accept Brother Paxton
-    .target Milton Sheaf
+    .goto Elwynn Forest,49.61,40.41
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
+    .turnin 344 >>Turn in Brother Paxton
+    .turnin -347,1 >>Turn in Rethban Ore if you have it
+    .target Brother Paxton
+step
+    .goto Stormwind City,48.43,50.22
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
+    .turnin 98191 >>Turn in A Friend of the Family
+    .target Lord Grayson Shadowbreaker
+    .isOnQuest 98191
+step
+    .goto Stormwind City,36.24,67.61
+    >>Talk to |cRXP_FRIENDLY_Argos Nightwhisper|r
+    .accept 3765 >>Accept The Corruption Abroad
+    .target Argos Nightwhisper
+    *The Corruption Abroad: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
+step
+    .goto Stormwind City,42.53,72.36
+    >>|cRXP_WARN_The next quests are for level 23 and up. If you're lower, do another zone of your level first|r
+    .xp 23
+step
+    .goto Stormwind City,42.53,72.36
+    >>Talk to |cRXP_FRIENDLY_Caretaker Folsom|r
+    .turnin -70,1 >>Turn in The Legend of Stalvan if you have it
+    .target Caretaker Folsom
+    .isOnQuest 70
+step
+    .goto Stormwind City,42.53,72.36
+    >>Talk to |cRXP_FRIENDLY_Caretaker Folsom|r
+    .accept 72 >>Accept The Legend of Stalvan
+    .target Caretaker Folsom
+    *Only if you have done The Legend of Stalvan (70, starts in Elwynn Forest)
+    .isQuestTurnedIn 70
+step
+    .goto Stormwind City,42.47,72.05
+    >>Click |cRXP_PICK_Sealed Crate|r
+    .turnin 72 >>Turn in The Legend of Stalvan
+    .isOnQuest 72
+step
+    .goto Stormwind City,42.47,72.05
+    >>Click |cRXP_PICK_Sealed Crate|r
+    .accept 74 >>Accept The Legend of Stalvan
+    .isQuestTurnedIn 72
+step
+    .goto Stormwind City,51.49,69.38
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
+    .accept 387 >>Accept Quell the Uprising
+    .target Warden Thelwater
+    *Quell the Uprising: done inside The Stockade. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto Stormwind City,51.05,48.39
     >>Talk to |cRXP_FRIENDLY_Brother Sarno|r
@@ -85,24 +101,12 @@ step
     *Tinkmaster Overspark: keep it, you turn it in when you go to Tinkmaster Overspark in Ironforge
     *Tinkmaster Overspark: a quest of Gnomeregan, done there or close by
 step
-    .goto Stormwind City,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 98191 >>Turn in A Friend of the Family
-    .target Lord Grayson Shadowbreaker
-    .isOnQuest 98191
-step
     .goto Stormwind City,76.42,63.67
     >>Talk to |cRXP_FRIENDLY_Nikova Raskol|r
-    .accept 388 >>Accept The Color of Blood (level 22)
+    .accept 388 >>Accept The Color of Blood
     .target Nikova Raskol
     *The Color of Blood: done inside The Stockade. Pick it up now, finish it with a group
     .maxlevel 33
-step
-    .goto Elwynn Forest,49.61,40.41
-    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
-    .turnin 344 >>Turn in Brother Paxton
-    .turnin -347,1 >>Turn in Rethban Ore if you have it
-    .target Brother Paxton
 step
     .goto Elwynn Forest,84.61,69.38
     >>Talk to |cRXP_FRIENDLY_Marshal Haggard|r

@@ -8,20 +8,14 @@
 #next 27-30 Stranglethorn Vale (A)
 
 step
-    .goto Redridge Mountains,26.45,57.85
+    .goto Redridge Mountains,27.05,48.64
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Redridge Mountains,26.45,57.85
+    .goto Redridge Mountains,27.05,48.64
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Ink Supplies: from Brother Paxton in Elwynn Forest
     +On my way
-step
-    .goto Redridge Mountains,26.45,57.85
-    >>Talk to |cRXP_FRIENDLY_Guard Howe|r in Lakeshire
-    .accept 128 >>Accept Blackrock Bounty
-    .target Guard Howe
-    .maxlevel 32
 step
     .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
@@ -37,35 +31,13 @@ step
     .isQuestTurnedIn 345
     .maxlevel 31
 step
-    .goto Redridge Mountains,25.88,47.27
-    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
-    .accept 126 >>Accept Howling in the Hills
-    .target Verner Osgood
-    *Only if you have done A Baying of Gnolls (124, in the 17-20 guide)
-    .isQuestTurnedIn 124
-    .maxlevel 32
-step
-    .goto Redridge Mountains,24.53,46.16
-    >>Click |cRXP_PICK_Wanted: Gath'Ilzogg|r
-    .accept 169 >>Accept WANTED: Gath'Ilzogg
-    .maxlevel 33
-step
-    .goto Redridge Mountains,24.29,46.18
-    >>Click |cRXP_PICK_Wanted: Incinerator Gar'im|r
-    .accept 95999 >>Accept WANTED: Incinerator Gar'im
-    .maxlevel 32
-step
-    .goto Redridge Mountains,21.66,46.44
-    >>Click |cRXP_PICK_Wanted: Lieutenant Fangore|r
-    .accept 180 >>Accept WANTED: Lieutenant Fangore
-    .maxlevel 33
-step
-    .goto Redridge Mountains,21.17,46.58
-    >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
-    .accept 386 >>Accept What Comes Around... (level 22)
-    .target Guard Berton
-    *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
-    .maxlevel 32
+    .goto Redridge Mountains,15.20,21.05
+    >>Kill |cRXP_ENEMY_Redridge Drudger|r. Loot 5 |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
+    *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
+    .complete -347,1
+    .mob Redridge Drudger
+    .isOnQuest 347
+    .maxlevel 31
 step
     .goto Redridge Mountains,16.77,46.33
     >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
@@ -85,13 +57,45 @@ step
     .turnin -34,1 >>Turn in An Unwelcome Guest
     .target Martie Jainrose
 step
-    .goto Redridge Mountains,15.20,21.05
-    >>Kill |cRXP_ENEMY_Redridge Drudger|r. Loot 5 |cRXP_LOOT_Rethban Ore|r (Rethban Ore)
-    *Rethban Ore: keep it, you turn it in when you go to Brother Paxton in Elwynn Forest
-    .complete -347,1
-    .mob Redridge Drudger
-    .isOnQuest 347
-    .maxlevel 31
+    .goto Redridge Mountains,21.17,46.58
+    >>|cRXP_WARN_The next quests are for level 22 and up. If you're lower, do another zone of your level first|r
+    .xp 22
+step
+    .goto Redridge Mountains,21.17,46.58
+    >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
+    .accept 386 >>Accept What Comes Around...
+    .target Guard Berton
+    *What Comes Around...: done inside The Stockade. Pick it up now, finish it with a group
+    .maxlevel 32
+step
+    .goto Redridge Mountains,21.66,46.44
+    >>Click |cRXP_PICK_Wanted: Lieutenant Fangore|r
+    .accept 180 >>Accept WANTED: Lieutenant Fangore
+    .maxlevel 33
+step
+    .goto Redridge Mountains,26.45,57.85
+    >>Talk to |cRXP_FRIENDLY_Guard Howe|r in Lakeshire
+    .accept 128 >>Accept Blackrock Bounty
+    .target Guard Howe
+    .maxlevel 32
+step
+    .goto Redridge Mountains,25.88,47.27
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
+    .accept 126 >>Accept Howling in the Hills
+    .target Verner Osgood
+    *Only if you have done A Baying of Gnolls (124, in the 17-20 guide)
+    .isQuestTurnedIn 124
+    .maxlevel 32
+step
+    .goto Redridge Mountains,24.53,46.16
+    >>Click |cRXP_PICK_Wanted: Gath'Ilzogg|r
+    .accept 169 >>Accept WANTED: Gath'Ilzogg
+    .maxlevel 33
+step
+    .goto Redridge Mountains,24.29,46.18
+    >>Click |cRXP_PICK_Wanted: Incinerator Gar'im|r
+    .accept 95999 >>Accept WANTED: Incinerator Gar'im
+    .maxlevel 32
 step
     .goto Redridge Mountains,22.56,21.38
     >>Kill |cRXP_ENEMY_Yowler|r. Loot |cRXP_LOOT_Yowler's Paw|r (Howling in the Hills)

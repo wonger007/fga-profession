@@ -8,25 +8,20 @@
 #next 51-55 Azshara (H)
 
 step
-    .goto Azshara,22.26,51.48
+    .goto Azshara,22.56,51.42
     >>|cRXP_WARN_The quests in this guide are for level 48 and up. If you're lower, do another zone of your level first|r
     .xp 48
 step
-    .goto Azshara,22.26,51.48
+    .goto Azshara,22.56,51.42
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Seeping Corruption: level 49, from Chemist Cuely in Undercity
     +On my way
 step
-    .goto Azshara,22.26,51.48
-    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r in Valormok
-    .accept 3505 >>Accept Betrayed
-    .target Ag'tor Bloodfist
-step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
-    .turnin -3564,1 >>Turn in Andron's Payment to Jediga if you have it
     .turnin -3562,1 >>Turn in Magatha's Payment to Jediga if you have it
     .turnin -3563,1 >>Turn in Jes'rimon's Payment to Jediga if you have it
+    .turnin -3564,1 >>Turn in Andron's Payment to Jediga if you have it
     .turnin -91734,1 >>Turn in Remote Contact if you have it
     .turnin -91735,1 >>Turn in Remote Contact if you have it
     .turnin -91737,1 >>Turn in Remote Contact if you have it
@@ -36,7 +31,6 @@ step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
     .accept 91568 >>Accept Long Walks on the Beach
-    .accept 91569 >>Accept Blue Gold
     .target Izvi Gildfizz
 step
     .goto Azshara,35.19,58.02
@@ -50,20 +44,6 @@ step
     >>Open |cRXP_PICK_Tablet of Jin'yael|r. Loot |cRXP_LOOT_Tablet of Jin'yael|r (Stealing Knowledge)
     .complete 3517,4
     .complete 3517,2
-step
-    .goto Azshara,47.26,73.78
-    >>Kill |cRXP_ENEMY_Cliff Breaker|r, |cRXP_ENEMY_Cliff Thunderer|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help) until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
-    .mob Cliff Breaker
-    .mob Cliff Thunderer
-    .mob Cliff Walker
-    .collect 246888,1,91607
-    .use 246888
-    .accept 91607 >>Accept Pay Dirt! (level 50)
-step
-    .goto Azshara,47.98,61.03
-    >>You already carry |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
-    *The arrow points to your next stop
-    .complete 91607,1
 step
     .goto Azshara,47.98,61.03
     >>Open |cRXP_PICK_the First Tide Pool|r. Loot |cRXP_LOOT_Filled Vial Labeled #1|r (Seeping Corruption)
@@ -89,6 +69,48 @@ step
     *Seeping Corruption: keep it, you turn it in when you go to Chemist Cuely in Undercity
     .complete 3568,4
     .isOnQuest 3568
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
+    .turnin 3517 >>Turn in Stealing Knowledge
+    .accept 3518 >>Accept Delivery to Magatha Grimtotem
+    .accept 3541 >>Accept Delivery to Jes'rimon
+    .accept 3542 >>Accept Delivery to Andron Gant
+    .accept 3561 >>Accept Delivery to Archmage Xylem
+    .target Jediga
+    *Delivery to Magatha Grimtotem: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
+    *Delivery to Jes'rimon: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
+    *Delivery to Andron Gant: keep it, you turn it in when you go to Andron Gant in Undercity
+step
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
+    .turnin 3561 >>Turn in Delivery to Archmage Xylem
+    .accept 3565 >>Accept Xylem's Payment to Jediga
+    .target Archmage Xylem
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
+    .turnin 3565 >>Turn in Xylem's Payment to Jediga
+    .target Jediga
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
+    .turnin 91568 >>Turn in Long Walks on the Beach
+    .target Izvi Gildfizz
+step
+    .goto Azshara,22.46,51.89
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
+    .accept 91569 >>Accept Blue Gold
+    .target Izvi Gildfizz
+step
+    .goto Azshara,22.26,51.48
+    >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r in Valormok
+    .accept 3505 >>Accept Betrayed
+    .target Ag'tor Bloodfist
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
@@ -173,22 +195,17 @@ step
     .target Sin'dorei Tome of Summoning
 step
     .goto Azshara,57.90,29.10
-    >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Scope|r (Kim'jael Indeed!)
     >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Compass|r (Kim'jael Indeed!)
+    >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Scope|r (Kim'jael Indeed!)
     >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (Kim'jael Indeed!)
     >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (Kim'jael Indeed!)
     >>Kill |cRXP_ENEMY_Magister Hawkhelm|r. Loot |cRXP_LOOT_Seal of the Warrior|r (Seals of the Sin'dorei)
-    .complete 3601,2
     .complete 3601,1
+    .complete 3601,2
     .complete 3601,3
     .complete 3601,4
     .complete 91497,2
     .mob Magister Hawkhelm
-step
-    .goto Azshara,57.70,21.02
-    >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
-    .accept 86927 >>Accept Running Firewater
 step
     .goto Azshara,53.45,21.82
     >>Talk to |cRXP_FRIENDLY_Kim'jael|r
@@ -196,11 +213,54 @@ step
     .accept 5534 >>Accept Kim'jael's "Missing" Equipment
     .target Kim'jael
 step
-    .goto Azshara,47.67,47.21
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
+    .accept 86927 >>Accept Running Firewater
+step
+    .goto Azshara,66.85,28.94
+    >>Kill |cRXP_ENEMY_Lieutenant Suncrest|r. Loot |cRXP_LOOT_Seal of the Warden|r (Seals of the Sin'dorei)
+    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r. Loot |cRXP_LOOT_Mana-Siphoning Wand|r (Blue Gold)
+    .complete 91497,1
+    .complete 91569,1
+    .mob Lieutenant Suncrest
+    .mob Blood Elf Arcanist
+step
+    .goto Azshara,69.85,30.27
+    >>Kill |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Seal of the Ranger|r (Seals of the Sin'dorei)
+    .complete 91497,3
+    .mob Ranger Lydrea
+step
+    .goto Azshara,59.52,31.31
+    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
+    .turnin 91497 >>Turn in Seals of the Sin'dorei
+    .target Sin'dorei Tome of Summoning
+step
+    .goto Azshara,48.04,55.79
     >>In the Ruins of Eldarath: Kill |cRXP_ENEMY_Spitelash Myrmidon|r or |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Some Rune|r (Kim'jael's "Missing" Equipment)
     .complete 5534,1
     .mob Spitelash Myrmidon
     .mob Spitelash Siren
+step
+    .goto Azshara,47.26,73.78
+    >>Kill |cRXP_ENEMY_Cliff Breaker|r, |cRXP_ENEMY_Cliff Thunderer|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help) until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
+    .mob Cliff Breaker
+    .mob Cliff Thunderer
+    .mob Cliff Walker
+    .collect 246888,1,91607
+    .use 246888
+    .accept 91607 >>Accept Pay Dirt!
+step
+    .goto Azshara,22.46,51.89
+    >>You already carry |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
+    *The arrow points to your next stop
+    .complete 91607,1
+step
+    .goto Azshara,22.46,51.89
+    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
+    .turnin 91569 >>Turn in Blue Gold
+    .turnin 91607 >>Turn in Pay Dirt!
+    .target Izvi Gildfizz
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
@@ -222,10 +282,12 @@ step
     .target Gatekeeper Rageroar
     *Missing Blackmaw Scouts: needed for quests in Blackmaw Hold
 step
-    .goto Azshara,53.45,21.82
-    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .turnin 5534 >>Turn in Kim'jael's "Missing" Equipment
-    .target Kim'jael
+    .goto Azshara,57.12,19.33
+    >>Kill 3 |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
+    .complete 86812,1
+    .use 235509
+    .mob Thunderhead Skystormer
+    .mob Mosshoof Courser
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
@@ -244,30 +306,10 @@ step
     .turnin 86777 >>Turn in Master Feardred
     .target Korsa
 step
-    .goto Azshara,66.85,28.94
-    >>Kill |cRXP_ENEMY_Lieutenant Suncrest|r. Loot |cRXP_LOOT_Seal of the Warden|r (Seals of the Sin'dorei)
-    >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r. Loot |cRXP_LOOT_Mana-Siphoning Wand|r (Blue Gold)
-    .complete 91497,1
-    .complete 91569,1
-    .mob Lieutenant Suncrest
-    .mob Blood Elf Arcanist
-step
-    .goto Azshara,69.85,30.27
-    >>Kill |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Seal of the Ranger|r (Seals of the Sin'dorei)
-    .complete 91497,3
-    .mob Ranger Lydrea
-step
-    .goto Azshara,59.52,31.31
-    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
-    .turnin 91497 >>Turn in Seals of the Sin'dorei
-    .target Sin'dorei Tome of Summoning
-step
-    .goto Azshara,51.23,26.37
-    >>Kill 3 |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
-    .complete 86812,1
-    .use 235509
-    .mob Thunderhead Skystormer
-    .mob Mosshoof Courser
+    .goto Azshara,53.45,21.82
+    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
+    .turnin 5534 >>Turn in Kim'jael's "Missing" Equipment
+    .target Kim'jael
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
@@ -285,33 +327,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .turnin 86813 >>Turn in Potential Panacea
     .target Elder Bramblesnap
-step
-    .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
-    .turnin 3517 >>Turn in Stealing Knowledge
-    .accept 3518 >>Accept Delivery to Magatha Grimtotem
-    .accept 3541 >>Accept Delivery to Jes'rimon
-    .accept 3542 >>Accept Delivery to Andron Gant
-    .accept 3561 >>Accept Delivery to Archmage Xylem
-    .target Jediga
-    *Delivery to Magatha Grimtotem: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
-    *Delivery to Jes'rimon: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
-    *Delivery to Andron Gant: keep it, you turn it in when you go to Andron Gant in Undercity
-step
-    .goto Azshara,29.25,40.21
-    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 3561 >>Turn in Delivery to Archmage Xylem
-    .accept 3565 >>Accept Xylem's Payment to Jediga
-    .target Archmage Xylem
-step
-    .goto Azshara,22.56,51.42
-    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
-    .turnin 3565 >>Turn in Xylem's Payment to Jediga
-    .target Jediga
-step
-    .goto Azshara,22.46,51.89
-    >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
-    .turnin 91569 >>Turn in Blue Gold
-    .turnin 91568 >>Turn in Long Walks on the Beach
-    .turnin 91607 >>Turn in Pay Dirt!
-    .target Izvi Gildfizz

@@ -26,6 +26,10 @@ step
     *En-Ay-Es-Tee-Why: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
     .goto Burning Steppes,65.24,24.00
+    >>|cRXP_WARN_The next quests are for level 57 and up. If you're lower, do another zone of your level first|r
+    .xp 57
+step
+    .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .turnin -4810,1 >>Turn in Return to Tinkee if you have it
     .turnin -4907,1 >>Turn in Tinkee Steamboil if you have it
@@ -34,7 +38,7 @@ step
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .accept 4734 >>Accept Egg Freezing (level 57)
+    .accept 4734 >>Accept Egg Freezing
     .target Tinkee Steamboil
     *Egg Freezing: done inside Blackrock Spire. Pick it up now, finish it with a group
     *Only if you have done Return to Tinkee (4810, starts in Winterspring)
@@ -42,14 +46,14 @@ step
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .accept 4735 >>Accept Egg Collection (level 57)
+    .accept 4735 >>Accept Egg Collection
     .target Tinkee Steamboil
     *Egg Collection: done inside Blackrock Spire. Pick it up now, finish it with a group
     .isQuestTurnedIn 4734
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .accept 5522 >>Accept Leonid Barthalomew (level 57)
+    .accept 5522 >>Accept Leonid Barthalomew
     .target Tinkee Steamboil
     *Leonid Barthalomew: keep it, you turn it in when you go to Leonid Barthalomew the Revered in Eastern Plaguelands
     *Leonid Barthalomew: needed for quests in Scholomance
@@ -61,6 +65,19 @@ step
     .target Ragged John
     *Mother's Milk: done inside Blackrock Spire. Pick it up now, finish it with a group
 step
+    .goto Burning Steppes,26.40,24.45
+    >>Click |cRXP_PICK_Book|r
+    .accept 84396 >>Accept Magma or Lava?
+step
+    .goto Burning Steppes,26.40,24.45
+    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
+    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
+    .complete 84396,1
+step
+    .goto Burning Steppes,53.00,24.40
+    >>|cRXP_WARN_The next quests are for level 58 and up. If you're lower, do another zone of your level first|r
+    .xp 58
+step
     .goto Burning Steppes,53.00,24.40
     >>Talk to |cRXP_FRIENDLY_Red Bag|r
     .turnin -84146,1 >>Turn in Red Bag Blues if you have it
@@ -69,7 +86,7 @@ step
 step
     .goto Burning Steppes,53.00,24.40
     >>Talk to |cRXP_FRIENDLY_Red Bag|r
-    .accept 84211 >>Accept Poacher's Den (level 58)
+    .accept 84211 >>Accept Poacher's Den
     .target Red Bag
     *Only if you have done Red Bag Blues (84146, starts in Winterspring)
     .isQuestTurnedIn 84146
@@ -79,12 +96,3 @@ step
     *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
     .complete 84211,2
     .isOnQuest 84211
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Click |cRXP_PICK_Book|r
-    .accept 84396 >>Accept Magma or Lava?
-step
-    .goto Burning Steppes,26.40,24.45
-    >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
-    *Magma or Lava?: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84396,1

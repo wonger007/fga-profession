@@ -8,6 +8,7 @@ import pathlib
 import re
 import sys
 import tempfile
+import types
 import unittest
 import unittest.mock
 
@@ -407,6 +408,33 @@ class Zones(unittest.TestCase):
             low = int(re.search(r"(?m)^#displayname (\d+)", body)[1])
             later = re.findall(r"The next quests are for level (\d+)", body)  # not the first step, which asks for the start level
             self.assertEqual([], [n for n in later if int(n) <= low], path)
+
+    def test_quests_come_after_the_check_for_their_level(self):
+        for levels in ((20, 21, 22), (20, 20, 21, 21, 22, 22), (3, 4, 5), (50, 51, 52, 53)):
+            quests = self.of_levels(*levels)
+            out = text(*gen.zone_guide(world(quests), WESTFALL, set(quests), [gen.Part(set(quests), levels[0], levels[-1])]))
+            asked = levels[0]
+            for check, quest_id in re.findall(r"(?m)^\.xp (\d+)$|^\.accept (\d+)", out):
+                asked = max(asked, int(check or 0))
+                self.assertLessEqual(quests[int(quest_id)]["requiredLevel"] if quest_id else 0, asked, out)
+
+    def test_no_zone_guide_offers_a_quest_above_the_level_it_asked_for(self):
+        for path in gen.GUIDES_DIR.glob("*/zones/*.txt"):
+            body = path.read_text(encoding="utf-8")
+            asked = int(re.search(r"(?m)^#displayname (\d+)", body)[1])
+            for check, name, level in re.findall(r"(?m)^\s*\.xp (\d+)$|>>Accept (.+) \(level (\d+)\)", body):
+                asked = max(asked, int(check or 0))
+                self.assertLessEqual(int(level or 0), asked, f"{path}: {name}")
+
+    def test_a_turn_in_not_everybody_has_is_apart_from_one_for_some(self):
+        writer = gen.Writer.__new__(gen.Writer)
+        writer.unsure, writer.g = {10}, types.SimpleNamespace(outside=set())
+        writer.tags = lambda q: {12: "Tauren"}.get(q, "")
+        at = ("Westfall", 1.0, 1.0, ("npc", ("Gryan",)))
+        gray, sure, some = (gen.Node("T", q) for q in (10, 11, 12))
+        gray.at = sure.at = some.at = at
+        self.assertTrue(writer.same_npc(gray, sure) and writer.same_npc(sure, some))
+        self.assertFalse(writer.same_npc(gray, some) or writer.same_npc(some, gray))
 
     def test_mobs_far_above_the_quest_are_named_with_their_level(self):
         quests = {10: quest("Wolves", 1, kill=[3], requiredLevel=10, questLevel=10)}

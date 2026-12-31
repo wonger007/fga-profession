@@ -8,7 +8,7 @@
 #next 37-45 Dustwallow Marsh (A)
 
 step
-    .goto Dustwallow Marsh,66.46,45.15
+    .goto Dustwallow Marsh,66.15,46.07
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Fiora Longears: from Red Jack Flint in Wetlands
     *The Missing Diplomat: from Mikhail in Wetlands
@@ -16,46 +16,10 @@ step
     *Morgan Stern: from Angus Stern in Stormwind City
     +On my way
 step
-    .goto Dustwallow Marsh,66.46,45.15
-    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
-    .accept 1135 >>Accept Highperch Venom
-    .target Fiora Longears
-    .maxlevel 37
-step
-    .goto Dustwallow Marsh,66.46,45.15
-    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
-    .turnin -1132,1 >>Turn in Fiora Longears if you have it
-    .accept 1133 >>Accept Journey to Astranaar
-    .target Fiora Longears
-    *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
-step
-    .goto Dustwallow Marsh,66.34,45.47
-    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
-    .turnin -1260,1 >>Turn in Morgan Stern if you have it
-    .target Morgan Stern
-    .isOnQuest 1260
-step
-    .goto Dustwallow Marsh,66.34,45.47
-    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
-    .accept 1204 >>Accept Mudrock Soup and Bugs (level 33)
-    .target Morgan Stern
-    .maxlevel 47
-step
     .goto Dustwallow Marsh,66.15,46.07
     >>Talk to |cRXP_FRIENDLY_Guard Byron|r in Theramore
     .accept 1282 >>Accept They Call Him Smiling Jim
     .target Guard Byron
-step
-    .goto Dustwallow Marsh,67.88,48.24
-    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r in Theramore, upstairs in the keep
-    .turnin -1302,1 >>Turn in James Hyal if you have it
-    .target Clerk Lendry
-    .isOnQuest 1302
-step
-    .goto Dustwallow Marsh,68.21,48.62
-    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
-    .turnin 1282 >>Turn in They Call Him Smiling Jim
-    .target Captain Garran Vimes
 step
     .goto Dustwallow Marsh,68.02,48.71
     >>Talk to |cRXP_FRIENDLY_Commander Samaul|r in Theramore, upstairs in the keep
@@ -71,23 +35,35 @@ step
     .isQuestTurnedIn 1264
     .maxlevel 43
 step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
+    .turnin 1282 >>Turn in They Call Him Smiling Jim
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,67.88,48.24
+    >>Talk to |cRXP_FRIENDLY_Clerk Lendry|r in Theramore, upstairs in the keep
+    .turnin -1302,1 >>Turn in James Hyal if you have it
+    .target Clerk Lendry
+    .isOnQuest 1302
+step
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
+    .accept 1135 >>Accept Highperch Venom
+    .target Fiora Longears
+    .maxlevel 37
+step
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
+    .turnin -1132,1 >>Turn in Fiora Longears if you have it
+    .accept 1133 >>Accept Journey to Astranaar
+    .target Fiora Longears
+    *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
+step
     .goto Dustwallow Marsh,59.92,40.90
     >>Sentry Point explored (The Missing Diplomat)
     .complete -1265,1
     .isOnQuest 1265
     .maxlevel 43
-step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
-    .turnin -1265,1 >>Turn in The Missing Diplomat
-    .target Archmage Tervosh
-    .isOnQuest 1265
-step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
-    .accept 1266 >>Accept The Missing Diplomat
-    .target Archmage Tervosh
-    .isQuestTurnedIn 1265
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
@@ -98,38 +74,6 @@ step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
     .accept 1219 >>Accept The Orc Report
-step
-    .goto Dustwallow Marsh,46.88,17.52
-    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
-    .accept 1222 >>Accept Stinky's Escape
-    .target "Stinky" Ignatz
-    .maxlevel 46
-step
-    .goto Dustwallow Marsh,48.87,24.58
-    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
-    .complete -1222,1
-    .isOnQuest 1222
-    .maxlevel 46
-step
-    .goto Dustwallow Marsh,45.24,24.65
-    >>Talk to |cRXP_FRIENDLY_Private Hendel|r
-    .turnin -1266 >>Turn in The Missing Diplomat
-    .target Private Hendel
-    .isOnQuest 1266
-step
-    .goto Dustwallow Marsh,45.24,24.65
-    >>Talk to |cRXP_FRIENDLY_Private Hendel|r
-    .accept 1324 >>Accept The Missing Diplomat
-    .target Private Hendel
-    .isQuestTurnedIn 1266
-    .maxlevel 47
-step
-    .goto Dustwallow Marsh,45.24,24.65
-    >>Talk to |cRXP_FRIENDLY_Private Hendel|r again (The Missing Diplomat)
-    .complete -1324,1
-    .target Private Hendel
-    .isOnQuest 1324
-    .maxlevel 47
 step
     .goto Dustwallow Marsh,35.15,38.26
     >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
@@ -154,15 +98,6 @@ step
     .isOnQuest 1135
     .maxlevel 37
 step
-    .goto Dustwallow Marsh,59.40,53.20
-    >>Kill |cRXP_ENEMY_Mudrock Snapjaw|r, |cRXP_ENEMY_Mudrock Borer|r or |cRXP_ENEMY_Mudrock Burrower|r. Loot 8 |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
-    .complete -1204,1
-    .mob Mudrock Snapjaw
-    .mob Mudrock Borer
-    .mob Mudrock Burrower
-    .isOnQuest 1204
-    .maxlevel 47
-step
     .goto Dustwallow Marsh,65.00,47.00
     >>Talk to |cRXP_FRIENDLY_Theramore Lieutenant|r
     .turnin 1219 >>Turn in The Orc Report
@@ -177,30 +112,6 @@ step
     .accept 1319 >>Accept The Black Shield
     .target Captain Garran Vimes
 step
-    .goto Dustwallow Marsh,66.42,49.26
-    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
-    .turnin -1324,1 >>Turn in The Missing Diplomat
-    .target Archmage Tervosh
-    .isOnQuest 1324
-step
-    .goto Dustwallow Marsh,66.27,49.04
-    >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r in Theramore, at the top of the tower
-    .accept 1267 >>Accept The Missing Diplomat
-    .target Lady Jaina Proudmoore
-    .isQuestTurnedIn 1324
-step
-    .goto Dustwallow Marsh,66.27,49.04
-    >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r in Theramore, at the top of the tower
-    .turnin -1267 >>Turn in The Missing Diplomat
-    .target Lady Jaina Proudmoore
-    .isOnQuest 1267
-step
-    .goto Dustwallow Marsh,64.75,50.43
-    >>Talk to |cRXP_FRIENDLY_Caz Twosprocket|r in Theramore
-    .turnin 1319 >>Turn in The Black Shield
-    .accept 1320 >>Accept The Black Shield
-    .target Caz Twosprocket
-step
     .goto Dustwallow Marsh,66.44,51.46
     >>Buy 3 |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Helenia Olden|r (Soothing Spices)
     .complete -1218,1
@@ -208,21 +119,54 @@ step
     .isOnQuest 1218
     .maxlevel 43
 step
+    .goto Dustwallow Marsh,64.75,50.43
+    >>Talk to |cRXP_FRIENDLY_Caz Twosprocket|r in Theramore
+    .turnin 1319 >>Turn in The Black Shield
+    .accept 1320 >>Accept The Black Shield
+    .target Caz Twosprocket
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
+    .turnin -1265,1 >>Turn in The Missing Diplomat
+    .target Archmage Tervosh
+    .isOnQuest 1265
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
+    .accept 1266 >>Accept The Missing Diplomat
+    .target Archmage Tervosh
+    .isQuestTurnedIn 1265
+step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .turnin 1320 >>Turn in The Black Shield
     .target Captain Garran Vimes
 step
-    .goto Dustwallow Marsh,66.34,45.47
-    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
-    .turnin -1204,1 >>Turn in Mudrock Soup and Bugs
-    .turnin -1222,1 >>Turn in Stinky's Escape
-    .target Morgan Stern
-step
     .goto Dustwallow Marsh,66.46,45.15
     >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
     .turnin -1135,1 >>Turn in Highperch Venom
     .target Fiora Longears
+step
+    .goto Dustwallow Marsh,57.40,20.20
+    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot 12 |cRXP_LOOT_Mirefin Head|r (Hungry!)
+    .complete -1177,1
+    .mob Mirefin Murloc
+    .mob Mirefin Puddlejumper
+    .mob Mirefin Coastrunner
+    .isOnQuest 1177
+    .maxlevel 45
+step
+    .goto Dustwallow Marsh,57.20,20.80
+    >>Click |cRXP_PICK_Waterlogged Book|r
+    .accept 79952 >>Accept RwlRwlRwlRwl!
+    .maxlevel 43
+step
+    .goto Dustwallow Marsh,57.20,20.80
+    >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
+    *RwlRwlRwlRwl!: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete -79952,1
+    .isOnQuest 79952
+    .maxlevel 43
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
@@ -236,32 +180,16 @@ step
     .isQuestTurnedIn 1218
     .maxlevel 43
 step
-    .goto Dustwallow Marsh,57.20,20.80
-    >>Click |cRXP_PICK_Waterlogged Book|r
-    .accept 79952 >>Accept RwlRwlRwlRwl!
-    .maxlevel 43
+    .goto Dustwallow Marsh,45.24,24.65
+    >>Talk to |cRXP_FRIENDLY_Private Hendel|r
+    .turnin -1266 >>Turn in The Missing Diplomat
+    .target Private Hendel
+    .isOnQuest 1266
 step
-    .goto Dustwallow Marsh,57.20,20.80
-    >>Open |cRXP_PICK_Waterlogged Book|r. Loot |cRXP_LOOT_RwlRwlRwlRwl!|r (RwlRwlRwlRwl!)
-    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot 12 |cRXP_LOOT_Mirefin Head|r (Hungry!)
-    *RwlRwlRwlRwl!: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete -79952,1
-    .complete -1177,1
-    .mob Mirefin Murloc
-    .mob Mirefin Puddlejumper
-    .mob Mirefin Coastrunner
-    .isOnQuest 79952,1177
-    .maxlevel 43
-step
-    .goto Dustwallow Marsh,57.40,20.20
-    >>Kill |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Puddlejumper|r or |cRXP_ENEMY_Mirefin Coastrunner|r. Loot 12 |cRXP_LOOT_Mirefin Head|r (Hungry!)
-    .complete -1177,1
-    .mob Mirefin Murloc
-    .mob Mirefin Puddlejumper
-    .mob Mirefin Coastrunner
-    .isOnQuest 1177
-    .xp <44,1
-    .maxlevel 45
+    .goto Dustwallow Marsh,35.15,38.26
+    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
+    .turnin -1177,1 >>Turn in Hungry!
+    .target Mudcrush Durtfeet
 step
     .goto Dustwallow Marsh,32.32,22.29
     >>Kill |cRXP_ENEMY_Darkmist Silkspinner|r, |cRXP_ENEMY_Darkmist Spider|r or |cRXP_ENEMY_Darkmist Lurker|r. Loot 40 |cRXP_LOOT_Unpopped Darkmist Eye|r (Jarl Needs Eyes)
@@ -272,10 +200,17 @@ step
     .isOnQuest 1206
     .maxlevel 43
 step
-    .goto Dustwallow Marsh,35.15,38.26
-    >>Talk to |cRXP_FRIENDLY_Mudcrush Durtfeet|r
-    .turnin -1177,1 >>Turn in Hungry!
-    .target Mudcrush Durtfeet
+    .goto Dustwallow Marsh,46.88,17.52
+    >>Talk to |cRXP_FRIENDLY_"Stinky" Ignatz|r
+    .accept 1222 >>Accept Stinky's Escape
+    .target "Stinky" Ignatz
+    .maxlevel 46
+step
+    .goto Dustwallow Marsh,48.87,24.58
+    >>Help Stinky find Bogbean Leaves (Stinky's Escape)
+    .complete -1222,1
+    .isOnQuest 1222
+    .maxlevel 46
 step
     .goto Dustwallow Marsh,55.44,26.27
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
@@ -300,3 +235,69 @@ step
     >>Talk to |cRXP_FRIENDLY_"Swamp Eye" Jarl|r
     .turnin -1203,1 >>Turn in Jarl Needs a Blade
     .target "Swamp Eye" Jarl
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
+    .turnin -1222,1 >>Turn in Stinky's Escape
+    .target Morgan Stern
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
+    .turnin -1260,1 >>Turn in Morgan Stern if you have it
+    .target Morgan Stern
+    .isOnQuest 1260
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
+    .accept 1204 >>Accept Mudrock Soup and Bugs
+    .target Morgan Stern
+    .maxlevel 47
+step
+    .goto Dustwallow Marsh,53.00,43.60
+    >>Kill |cRXP_ENEMY_Mudrock Burrower|r or |cRXP_ENEMY_Mudrock Snapjaw|r. Loot 8 |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
+    .complete -1204,1
+    .mob Mudrock Burrower
+    .mob Mudrock Snapjaw
+    .isOnQuest 1204
+    .maxlevel 47
+step
+    .goto Dustwallow Marsh,45.24,24.65
+    >>Talk to |cRXP_FRIENDLY_Private Hendel|r
+    .accept 1324 >>Accept The Missing Diplomat
+    .target Private Hendel
+    .isQuestTurnedIn 1266
+    .maxlevel 47
+step
+    .goto Dustwallow Marsh,45.24,24.65
+    >>Talk to |cRXP_FRIENDLY_Private Hendel|r again (The Missing Diplomat)
+    .complete -1324,1
+    .target Private Hendel
+    .isOnQuest 1324
+    .maxlevel 47
+step
+    .goto Dustwallow Marsh,66.34,45.47
+    >>Talk to |cRXP_FRIENDLY_Morgan Stern|r in Theramore, in or next to the inn
+    .turnin -1204,1 >>Turn in Mudrock Soup and Bugs
+    .target Morgan Stern
+step
+    .goto Dustwallow Marsh,66.42,49.26
+    >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
+    .turnin -1324,1 >>Turn in The Missing Diplomat
+    .target Archmage Tervosh
+    .isOnQuest 1324
+step
+    .goto Dustwallow Marsh,66.27,49.04
+    >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r in Theramore, at the top of the tower
+    .accept 1267 >>Accept The Missing Diplomat
+    .target Lady Jaina Proudmoore
+    .isQuestTurnedIn 1324
+step
+    .goto Dustwallow Marsh,66.27,49.04
+    >>Talk to |cRXP_FRIENDLY_Lady Jaina Proudmoore|r in Theramore, at the top of the tower
+    .turnin -1267 >>Turn in The Missing Diplomat
+    .target Lady Jaina Proudmoore
+    .isOnQuest 1267

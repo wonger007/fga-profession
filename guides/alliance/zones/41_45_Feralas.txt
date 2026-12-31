@@ -82,58 +82,21 @@ step
     .isOnQuest 2870
     .maxlevel 56
 step
-    .goto Feralas,65.94,45.65
-    >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
-    .accept 2969 >>Accept Freedom for All Creatures
-    .target Kindal Moonweaver
-    .maxlevel 58
+    .goto Feralas,52.69,57.24
+    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot 10 |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
+    .complete -2821,1
+    .mob Feral Scar Yeti
+    .mob Enraged Feral Scar
+    .mob Hulking Feral Scar
+    .isOnQuest 2821
+    .maxlevel 57
 step
-    .goto Feralas,67.27,46.67
-    >>Save at least 6 Sprite Darters from capture (Freedom for All Creatures)
-    .complete -2969,1
-    .use 12301
-    .isOnQuest 2969
-    .maxlevel 58
-step
-    .goto Feralas,65.94,45.65
-    >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
-    .turnin -2969,1 >>Turn in Freedom for All Creatures
-    .target Kindal Moonweaver
-step
-    .goto Feralas,65.95,45.61
-    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
-    .accept 2970 >>Accept Doling Justice
-    .target Jer'kai Moonweaver
-    .isQuestTurnedIn 2969
-    .maxlevel 58
-step
-    .goto Feralas,67.40,46.47
-    >>Kill 10 |cRXP_ENEMY_Grimtotem Raider|r (Doling Justice)
-    >>Kill 6 |cRXP_ENEMY_Grimtotem Shaman|r (Doling Justice)
-    .complete -2970,2
-    .complete -2970,3
-    .mob Grimtotem Raider
-    .mob Grimtotem Shaman
-    .isOnQuest 2970
-    .maxlevel 58
-step
-    .goto Feralas,67.31,39.36
-    >>Kill 12 |cRXP_ENEMY_Grimtotem Naturalist|r (Doling Justice)
-    .complete -2970,1
-    .mob Grimtotem Naturalist
-    .isOnQuest 2970
-    .maxlevel 58
-step
-    .goto Feralas,65.95,45.61
-    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
-    .turnin -2970,1 >>Turn in Doling Justice
-    .target Jer'kai Moonweaver
-step
-    .goto Feralas,65.95,45.61
-    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
-    .accept 2972 >>Accept Doling Justice
-    .target Jer'kai Moonweaver
-    .isQuestTurnedIn 2970
+    .goto Feralas,60.38,57.09
+    >>Kill 8 |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
+    .complete -2982,3
+    .mob Gordunni Brute
+    .isOnQuest 2982
+    .maxlevel 55
 step
     .goto Feralas,73.32,56.31
     >>Click |cRXP_PICK_Large Leather Backpacks|r
@@ -153,6 +116,12 @@ step
     .isQuestTurnedIn 4131
     .maxlevel 55
 step
+    .goto Feralas,89.64,46.57
+    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
+    .turnin -4281 >>Turn in Thalanaar Delivery
+    .target Falfindel Waywarder
+    .isOnQuest 4281
+step
     .goto Feralas,72.07,63.72
     >>Click |cRXP_PICK_Zukk'ash Pod|r
     .turnin 4135 >>Turn in The Writhing Deep
@@ -169,31 +138,6 @@ step
     .complete -4265,1
     .isOnQuest 4265
     .maxlevel 57
-step
-    .goto Feralas,89.64,46.57
-    >>Talk to |cRXP_FRIENDLY_Falfindel Waywarder|r in Thalanaar
-    .turnin -4281 >>Turn in Thalanaar Delivery
-    .target Falfindel Waywarder
-    .isOnQuest 4281
-step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
-    .turnin -2972 >>Turn in Doling Justice
-    .target Tyrande Whisperwind
-step
-    .goto Feralas,65.94,45.65
-    >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
-    .accept 3841 >>Accept An Orphan Looking For a Home
-    .target Kindal Moonweaver
-    *An Orphan Looking For a Home: keep it, you turn it in when you go to Quentin in Thousand Needles
-    .isQuestTurnedIn 2972
-step
-    .goto Feralas,60.38,57.09
-    >>Kill 8 |cRXP_ENEMY_Gordunni Brute|r (The High Wilderness)
-    .complete -2982,3
-    .mob Gordunni Brute
-    .isOnQuest 2982
-    .maxlevel 55
 step
     .goto Feralas,60.03,66.38
     >>Kill |cRXP_ENEMY_Gordunni Shaman|r, |cRXP_ENEMY_Gordunni Brute|r or |cRXP_ENEMY_Gordunni Mage-Lord|r until you get |cRXP_LOOT_OOX-22/FE Distress Beacon|r, then use it to start the quest
@@ -218,15 +162,6 @@ step
     .mob Gordunni Warlock
     .isOnQuest 2982
     .maxlevel 55
-step
-    .goto Feralas,52.69,57.24
-    >>Kill |cRXP_ENEMY_Feral Scar Yeti|r, |cRXP_ENEMY_Enraged Feral Scar|r or |cRXP_ENEMY_Hulking Feral Scar|r. Loot 10 |cRXP_LOOT_Thick Yeti Hide|r (The Mark of Quality)
-    .complete -2821,1
-    .mob Feral Scar Yeti
-    .mob Enraged Feral Scar
-    .mob Hulking Feral Scar
-    .isOnQuest 2821
-    .maxlevel 57
 step
     .goto Feralas,53.35,55.70
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-22/FE|r
@@ -301,31 +236,88 @@ step
     .target Angelas Moonbreeze
 step
     .goto Feralas,31.78,45.50
+    >>|cRXP_WARN_The next quests are for level 44 and up. If you're lower, do another zone of your level first|r
+    .xp 44
+step
+    .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
-    .accept 2939 >>Accept In Search of Knowledge (level 42)
+    .accept 2939 >>Accept In Search of Knowledge
     .target Troyas Moonbreeze
     *In Search of Knowledge: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
 step
-    .goto Feralas,31.78,45.50
+    .goto Feralas,65.94,45.65
+    >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
+    .accept 2969 >>Accept Freedom for All Creatures
+    .target Kindal Moonweaver
+    .maxlevel 58
+step
+    .goto Feralas,67.27,46.67
+    >>Save at least 6 Sprite Darters from capture (Freedom for All Creatures)
+    .complete -2969,1
+    .use 12301
+    .isOnQuest 2969
+    .maxlevel 58
+step
+    .goto Feralas,65.94,45.65
+    >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
+    .turnin -2969,1 >>Turn in Freedom for All Creatures
+    .target Kindal Moonweaver
+step
+    .goto Feralas,65.95,45.61
+    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
+    .accept 2970 >>Accept Doling Justice
+    .target Jer'kai Moonweaver
+    .isQuestTurnedIn 2969
+    .maxlevel 58
+step
+    .goto Feralas,67.40,46.47
+    >>Kill 10 |cRXP_ENEMY_Grimtotem Raider|r (Doling Justice)
+    >>Kill 6 |cRXP_ENEMY_Grimtotem Shaman|r (Doling Justice)
+    .complete -2970,2
+    .complete -2970,3
+    .mob Grimtotem Raider
+    .mob Grimtotem Shaman
+    .isOnQuest 2970
+    .maxlevel 58
+step
+    .goto Feralas,67.31,39.36
+    >>Kill 12 |cRXP_ENEMY_Grimtotem Naturalist|r (Doling Justice)
+    .complete -2970,1
+    .mob Grimtotem Naturalist
+    .isOnQuest 2970
+    .maxlevel 58
+step
+    .goto Feralas,65.95,45.61
+    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
+    .turnin -2970,1 >>Turn in Doling Justice
+    .target Jer'kai Moonweaver
+step
+    .goto Feralas,65.95,45.61
+    >>Talk to |cRXP_FRIENDLY_Jer'kai Moonweaver|r
+    .accept 2972 >>Accept Doling Justice
+    .target Jer'kai Moonweaver
+    .isQuestTurnedIn 2970
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
+    .turnin -2972 >>Turn in Doling Justice
+    .target Tyrande Whisperwind
+step
+    .goto Feralas,65.94,45.65
+    >>Talk to |cRXP_FRIENDLY_Kindal Moonweaver|r
+    .accept 3841 >>Accept An Orphan Looking For a Home
+    .target Kindal Moonweaver
+    *An Orphan Looking For a Home: keep it, you turn it in when you go to Quentin in Thousand Needles
+    .isQuestTurnedIn 2972
+step
+    .goto Feralas,44.81,43.42
     >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
     .xp 45
 step
-    .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
-    .turnin -2943,1 >>Turn in Return to Troyas if you have it
-    .target Troyas Moonbreeze
-    .isOnQuest 2943
-step
-    .goto Feralas,30.63,42.71
-    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold
-    .accept 7733 >>Accept Improved Quality
-    .target Pratt McGrubben
-    .isQuestTurnedIn 2821
-step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .accept 7721 >>Accept Fuel for the Zapping
     .accept 7003 >>Accept Zapped Giants
+    .accept 7721 >>Accept Fuel for the Zapping
     .target Zorbin Fandazzle
 step
     .goto Feralas,42.10,38.61
@@ -333,6 +325,12 @@ step
     .complete 7721,1
     .mob Sea Elemental
     .mob Sea Spray
+step
+    .goto Feralas,30.63,42.71
+    >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold
+    .accept 7733 >>Accept Improved Quality
+    .target Pratt McGrubben
+    .isQuestTurnedIn 2821
 step
     .goto Feralas,39.62,22.23
     >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot 15 |cRXP_LOOT_Miniaturization Residue|r. You need |cRXP_LOOT_Zorbin's Ultra-Shrinker|r for this, which the quest gives you (Zapped Giants)
@@ -355,6 +353,12 @@ step
     .turnin 7721 >>Turn in Fuel for the Zapping
     .turnin 7003 >>Turn in Zapped Giants
     .target Zorbin Fandazzle
+step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
+    .turnin -2943,1 >>Turn in Return to Troyas if you have it
+    .target Troyas Moonbreeze
+    .isOnQuest 2943
 step
     .goto Feralas,30.63,42.71
     >>Talk to |cRXP_FRIENDLY_Pratt McGrubben|r in Feathermoon Stronghold

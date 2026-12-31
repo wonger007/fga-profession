@@ -8,20 +8,14 @@
 #next 36-40 Desolace (H)
 
 step
-    .goto Desolace,60.86,61.86
+    .goto Desolace,56.19,59.57
     >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
     .xp 31
 step
-    .goto Desolace,60.86,61.86
+    .goto Desolace,56.19,59.57
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Kolkar of Desolace: from Regthar Deathgate in The Barrens
     +On my way
-step
-    .goto Desolace,60.86,61.86
-    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
-    .accept 5561 >>Accept Kodo Roundup
-    .target Smeed Scrabblescrew
-    .maxlevel 42
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
@@ -35,33 +29,43 @@ step
     .target Felgur Twocuts
     .maxlevel 43
 step
-    .goto Desolace,51.47,59.16
-    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks, 5 times (Kodo Roundup)
-    .complete -5561,1
-    .use 13892
-    .target Aged Kodo
-    .target Dying Kodo
-    .target Ancient Kodo
-    .isOnQuest 5561
-    .maxlevel 42
+    .goto Desolace,52.25,53.44
+    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
+    .accept 1482 >>Accept The Corrupter
+    .target Maurin Bonesplitter
+    *Only if you have done The Corrupter (1481, in the 30 guide)
+    .isQuestTurnedIn 1481
+    .maxlevel 43
 step
-    .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
-    .accept 5386 >>Accept Catch of the Day (level 32)
-    .target Nataka Longhorn
-    .maxlevel 46
+    .goto Desolace,22.64,71.97
+    >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r in Shadowprey Village
+    .accept 6142 >>Accept Clam Bait
+    .target Mai'Lahii
+    .maxlevel 43
 step
-    .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
-    .turnin -5361,1 >>Turn in Family Tree if you have it
-    .target Nataka Longhorn
-    .isOnQuest 5361
+    .goto Desolace,30.60,31.90
+    >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot 10 |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
+    .complete -6142,1
+    .isOnQuest 6142
+    .maxlevel 43
 step
-    .goto Desolace,72.94,46.68
-    >>Kill |cRXP_ENEMY_Khan Dez'hepah|r. Loot |cRXP_LOOT_Khan Dez'hepah's Head|r (Khan Dez'hepah)
-    .complete -1365,1
-    .mob Khan Dez'hepah
-    .isOnQuest 1365
+    .goto Desolace,31.57,15.60
+    >>Kill |cRXP_ENEMY_Slitherblade Oracle|r. Loot |cRXP_LOOT_Oracle Crystal|r (The Corrupter)
+    .complete -1482,1
+    .mob Slitherblade Oracle
+    .isOnQuest 1482
+    .maxlevel 43
+step
+    .goto Desolace,55.00,26.20
+    >>Click |cRXP_PICK_Mysterious Book|r
+    .accept 79950 >>Accept Demons and You
+    .maxlevel 43
+step
+    .goto Desolace,55.00,26.20
+    >>Open |cRXP_PICK_Mysterious Book|r. Loot |cRXP_LOOT_Demons and You|r (Demons and You)
+    *Demons and You: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -79950,1
+    .isOnQuest 79950
     .maxlevel 43
 step
     .goto Desolace,66.54,37.51
@@ -76,11 +80,28 @@ step
     .isOnQuest 5821
     .maxlevel 43
 step
+    .goto Desolace,72.94,46.68
+    >>Kill |cRXP_ENEMY_Khan Dez'hepah|r. Loot |cRXP_LOOT_Khan Dez'hepah's Head|r (Khan Dez'hepah)
+    .complete -1365,1
+    .mob Khan Dez'hepah
+    .isOnQuest 1365
+    .maxlevel 43
+step
     .goto Desolace,60.86,61.86
     >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
-    .turnin -5561,1 >>Turn in Kodo Roundup
-    .turnin -5821,1 >>Turn in Bodyguard for Hire
+    .accept 5561 >>Accept Kodo Roundup
     .target Smeed Scrabblescrew
+    .maxlevel 42
+step
+    .goto Desolace,51.47,59.16
+    >>Go to |cRXP_PICK_Aged Kodo|r, |cRXP_PICK_Dying Kodo|r or |cRXP_PICK_Ancient Kodo|r and do what the quest asks, 5 times (Kodo Roundup)
+    .complete -5561,1
+    .use 13892
+    .target Aged Kodo
+    .target Dying Kodo
+    .target Ancient Kodo
+    .isOnQuest 5561
+    .maxlevel 42
 step
     .goto Desolace,56.19,59.57
     >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
@@ -94,104 +115,31 @@ step
     .isQuestTurnedIn 1365
     .maxlevel 38
 step
-    .goto Desolace,52.25,53.44
-    >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
-    .accept 1482 >>Accept The Corrupter
-    .target Maurin Bonesplitter
-    *Only if you have done The Corrupter (1481, in the 30 guide)
-    .isQuestTurnedIn 1481
-    .maxlevel 43
+    .goto Desolace,60.86,61.86
+    >>Talk to |cRXP_FRIENDLY_Smeed Scrabblescrew|r at Scrabblescrew's Camp
+    .turnin -5561,1 >>Turn in Kodo Roundup
+    .turnin -5821,1 >>Turn in Bodyguard for Hire
+    .target Smeed Scrabblescrew
 step
-    .goto Desolace,36.07,30.41
-    >>Click |cRXP_PICK_Rackmore's Log|r
-    .accept 6161 >>Accept Claim Rackmore's Treasure!
-    .maxlevel 45
-step
-    .goto Desolace,30.76,55.71
-    >>Kill |cRXP_ENEMY_Maraudine Mauler|r, |cRXP_ENEMY_Maraudine Windchaser|r or |cRXP_ENEMY_Maraudine Scout|r. Loot 15 |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
+    .goto Desolace,69.28,76.40
+    >>Kill |cRXP_ENEMY_Magram Guardian|r, |cRXP_ENEMY_Magram Stormer|r or |cRXP_ENEMY_Magram Wrangler|r. Loot 15 |cRXP_LOOT_Centaur Ear|r (Centaur Bounty)
     .complete -1366,1
-    .mob Maraudine Mauler
-    .mob Maraudine Windchaser
-    .mob Maraudine Scout
+    .mob Magram Guardian
+    .mob Magram Stormer
+    .mob Magram Wrangler
     .isOnQuest 1366
     .maxlevel 38
 step
-    .goto Desolace,23.32,72.87
-    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r in Shadowprey Village
-    .accept 6143 >>Accept Other Fish to Fry (level 32)
-    .target Drulzegar Skraghook
-    .maxlevel 45
+    .goto Desolace,56.19,59.57
+    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
+    .turnin -1366,1 >>Turn in Centaur Bounty
+    .target Felgur Twocuts
 step
-    .goto Desolace,21.89,78.97
-    >>Kill |cRXP_ENEMY_Drysnap Crawler|r or |cRXP_ENEMY_Drysnap Pincer|r. Loot |cRXP_LOOT_Rackmore's Silver Key|r (Claim Rackmore's Treasure!)
-    .complete -6161,1
-    .mob Drysnap Crawler
-    .mob Drysnap Pincer
-    .isOnQuest 6161
-    .maxlevel 45
-step
-    .goto Desolace,22.45,73.12
-    >>Get 2 |cRXP_LOOT_Bloodbelly Fish|r from |cRXP_FRIENDLY_Jinar'Zillen|r. You may have to buy it or do something for it (Catch of the Day)
-    .complete -5386,1
-    .target Jinar'Zillen
-    .isOnQuest 5386
-    .maxlevel 46
-step
-    .goto Desolace,22.64,71.97
-    >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r in Shadowprey Village
-    .accept 6142 >>Accept Clam Bait
-    .target Mai'Lahii
-    .maxlevel 43
-step
-    .goto Desolace,30.60,31.90
-    >>Open |cRXP_PICK_Giant Softshell Clam|r. Loot 10 |cRXP_LOOT_Soft-shelled Clam Meat|r (Clam Bait)
-    .complete -6142,1
-    .isOnQuest 6142
-    .maxlevel 43
-step
-    .goto Desolace,31.97,18.97
-    >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
-    >>Kill 7 |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
-    .complete -6161,2
-    .complete -6143,1
-    .mob Slitherblade Naga
-    .mob Slitherblade Warrior
-    .mob Slitherblade Myrmidon
-    .isOnQuest 6161,6143
-    .maxlevel 45
-step
-    .goto Desolace,31.57,15.60
-    >>Kill |cRXP_ENEMY_Slitherblade Oracle|r. Loot |cRXP_LOOT_Oracle Crystal|r (The Corrupter)
-    .complete -1482,1
-    .mob Slitherblade Oracle
-    .isOnQuest 1482
-    .maxlevel 43
-step
-    .goto Desolace,30.00,8.71
-    >>Click |cRXP_PICK_Rackmore's Chest|r
-    .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!
-step
-    .goto Desolace,36.25,23.14
-    >>Kill 7 |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
-    >>Kill 5 |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
-    .complete -6143,2
-    .complete -6143,3
-    .mob Slitherblade Naga
-    .mob Slitherblade Sorceress
-    .isOnQuest 6143
-    .maxlevel 45
-step
-    .goto Desolace,55.00,26.20
-    >>Click |cRXP_PICK_Mysterious Book|r
-    .accept 79950 >>Accept Demons and You
-    .maxlevel 43
-step
-    .goto Desolace,55.00,26.20
-    >>Open |cRXP_PICK_Mysterious Book|r. Loot |cRXP_LOOT_Demons and You|r (Demons and You)
-    *Demons and You: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -79950,1
-    .isOnQuest 79950
-    .maxlevel 43
+    .goto Desolace,55.41,55.81
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
+    .turnin -5361,1 >>Turn in Family Tree if you have it
+    .target Nataka Longhorn
+    .isOnQuest 5361
 step
     .goto Desolace,52.25,53.44
     >>Talk to |cRXP_FRIENDLY_Maurin Bonesplitter|r
@@ -211,29 +159,20 @@ step
     .target Takata Steelblade
     .isOnQuest 1484
 step
-    .goto Desolace,55.41,55.81
-    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
-    .turnin -5386,1 >>Turn in Catch of the Day
-    .target Nataka Longhorn
-step
-    .goto Desolace,56.19,59.57
-    >>Talk to |cRXP_FRIENDLY_Felgur Twocuts|r at Ghost Walker Post
-    .turnin -1366,1 >>Turn in Centaur Bounty
-    .target Felgur Twocuts
-step
-    .goto Desolace,23.32,72.87
-    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r in Shadowprey Village
-    .turnin -6143,1 >>Turn in Other Fish to Fry
-    .target Drulzegar Skraghook
-step
     .goto Desolace,22.64,71.97
     >>Talk to |cRXP_FRIENDLY_Mai'Lahii|r in Shadowprey Village
     .turnin -6142,1 >>Turn in Clam Bait
     .target Mai'Lahii
 step
-    .goto Desolace,25.82,68.21
-    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
-    .xp 35
+    .goto Desolace,23.32,72.87
+    >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
+    .xp 33
+step
+    .goto Desolace,23.32,72.87
+    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r in Shadowprey Village
+    .accept 6143 >>Accept Other Fish to Fry
+    .target Drulzegar Skraghook
+    .maxlevel 45
 step
     .goto Desolace,25.82,68.21
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
@@ -258,6 +197,12 @@ step
     .turnin -5943,1 >>Turn in Gizelton Caravan
     .target Smeed Scrabblescrew
 step
+    .goto Desolace,55.41,55.81
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
+    .accept 5386 >>Accept Catch of the Day
+    .target Nataka Longhorn
+    .maxlevel 46
+step
     .goto Desolace,55.00,26.60
     >>In Thunder Axe Fortress: Kill |cRXP_ENEMY_Demon Spirit|r. Loot |cRXP_LOOT_Demon Box|r. You need |cRXP_LOOT_Demon Pick|r for this, which the quest gives you (Hand of Iruxos)
     .complete -5381,1
@@ -280,6 +225,22 @@ step
     .target Azore Aldamort
     .isOnQuest 93464
 step
+    .goto Desolace,36.07,30.41
+    >>Click |cRXP_PICK_Rackmore's Log|r
+    .accept 6161 >>Accept Claim Rackmore's Treasure!
+    .maxlevel 45
+step
+    .goto Desolace,31.97,18.97
+    >>Kill 7 |cRXP_ENEMY_Slitherblade Myrmidon|r (Other Fish to Fry)
+    >>Kill |cRXP_ENEMY_Slitherblade Naga|r, |cRXP_ENEMY_Slitherblade Warrior|r or |cRXP_ENEMY_Slitherblade Myrmidon|r. Loot |cRXP_LOOT_Rackmore's Golden Key|r (Claim Rackmore's Treasure!)
+    .complete -6143,1
+    .complete -6161,2
+    .mob Slitherblade Myrmidon
+    .mob Slitherblade Naga
+    .mob Slitherblade Warrior
+    .isOnQuest 6143,6161
+    .maxlevel 45
+step
     .goto Desolace,28.24,6.67
     >>Kill |cRXP_ENEMY_Lord Kragaru|r. Loot |cRXP_LOOT_Book of the Ancients|r. You need |cRXP_LOOT_Gem of the Serpent|r for this, which the quest gives you (Book of the Ancients)
     .complete -6027,1
@@ -287,6 +248,16 @@ step
     .mob Lord Kragaru
     .isOnQuest 6027
     .maxlevel 47
+step
+    .goto Desolace,36.25,23.14
+    >>Kill 7 |cRXP_ENEMY_Slitherblade Naga|r (Other Fish to Fry)
+    >>Kill 5 |cRXP_ENEMY_Slitherblade Sorceress|r (Other Fish to Fry)
+    .complete -6143,2
+    .complete -6143,3
+    .mob Slitherblade Naga
+    .mob Slitherblade Sorceress
+    .isOnQuest 6143
+    .maxlevel 45
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
@@ -306,6 +277,26 @@ step
     .isQuestTurnedIn 5381
     .maxlevel 47
 step
+    .goto Desolace,23.32,72.87
+    >>Talk to |cRXP_FRIENDLY_Drulzegar Skraghook|r in Shadowprey Village
+    .turnin -6143,1 >>Turn in Other Fish to Fry
+    .target Drulzegar Skraghook
+step
+    .goto Desolace,22.45,73.12
+    >>Get 2 |cRXP_LOOT_Bloodbelly Fish|r from |cRXP_FRIENDLY_Jinar'Zillen|r. You may have to buy it or do something for it (Catch of the Day)
+    .complete -5386,1
+    .target Jinar'Zillen
+    .isOnQuest 5386
+    .maxlevel 46
+step
+    .goto Desolace,21.89,78.97
+    >>Kill |cRXP_ENEMY_Drysnap Crawler|r or |cRXP_ENEMY_Drysnap Pincer|r. Loot |cRXP_LOOT_Rackmore's Silver Key|r (Claim Rackmore's Treasure!)
+    .complete -6161,1
+    .mob Drysnap Crawler
+    .mob Drysnap Pincer
+    .isOnQuest 6161
+    .maxlevel 45
+step
     .goto Desolace,51.40,71.60
     >>At Mannoroc Coven: Go to |cRXP_PICK_Demon Portal Guardian|r and do what the quest asks, 6 times (Portals of the Legion)
     .complete -5581,1
@@ -314,7 +305,16 @@ step
     .isOnQuest 5581
     .maxlevel 47
 step
+    .goto Desolace,55.41,55.81
+    >>Talk to |cRXP_FRIENDLY_Nataka Longhorn|r at Ghost Walker Post
+    .turnin -5386,1 >>Turn in Catch of the Day
+    .target Nataka Longhorn
+step
     .goto Desolace,25.82,68.21
     >>Talk to |cRXP_FRIENDLY_Taiga Wisemane|r in Shadowprey Village
     .turnin -5581,1 >>Turn in Portals of the Legion
     .target Taiga Wisemane
+step
+    .goto Desolace,30.00,8.71
+    >>Click |cRXP_PICK_Rackmore's Chest|r
+    .turnin -6161,1 >>Turn in Claim Rackmore's Treasure!

@@ -8,14 +8,41 @@
 #next 21-25 The Barrens (H)
 
 step
-    .goto Thunder Bluff,78.62,28.56
+    .goto Thunder Bluff,22.81,20.89
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Thunder Bluff,78.62,28.56
+    .goto Thunder Bluff,22.81,20.89
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Elder Crone: from Seereth Stonebreak in The Barrens
     +On my way
+step
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
+    .target Apothecary Zamah
+    .isOnQuest 853
+step
+    .goto Thunder Bluff,27.20,24.40
+    >>Talk to |cRXP_FRIENDLY_Clarice Foster|r
+    .accept 264 >>Accept Until Death Do Us Part
+    .target Clarice Foster
+    *Until Death Do Us Part: keep it, you turn it in when you go to Yuriv's Tombstone in Silverpine Forest
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .accept 5723 >>Accept Testing an Enemy's Strength
+    .target Rahauro
+    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
+    .maxlevel 21
+step
+    .goto Thunder Bluff,70.14,29.52
+    >>Talk to |cRXP_FRIENDLY_Rahauro|r
+    .turnin -5724,1 >>Turn in Returning the Lost Satchel if you have it
+    .accept 5722 >>Accept Searching for the Lost Satchel
+    .target Rahauro
+    *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
+    *Searching for the Lost Satchel: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Thunder Bluff,78.62,28.56
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
@@ -38,27 +65,16 @@ step
     .isOnQuest 1490
 step
     .goto Thunder Bluff,75.65,31.61
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
+step
+    .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
     .accept 914 >>Accept Leaders of the Fang
     .target Nara Wildmane
     *Leaders of the Fang: done inside Wailing Caverns. Pick it up now, finish it with a group
     .isQuestTurnedIn 1490
     .maxlevel 28
-step
-    .goto Thunder Bluff,70.14,29.52
-    >>Talk to |cRXP_FRIENDLY_Rahauro|r
-    .accept 5723 >>Accept Testing an Enemy's Strength
-    .target Rahauro
-    *Testing an Enemy's Strength: done inside Ragefire Chasm. Pick it up now, finish it with a group
-    .maxlevel 21
-step
-    .goto Thunder Bluff,70.14,29.52
-    >>Talk to |cRXP_FRIENDLY_Rahauro|r
-    .turnin -5724,1 >>Turn in Returning the Lost Satchel if you have it
-    .accept 5722 >>Accept Searching for the Lost Satchel
-    .target Rahauro
-    *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
-    *Searching for the Lost Satchel: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
@@ -68,16 +84,10 @@ step
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
-    .accept 1064 >>Accept Forsaken Aid (level 13)
+    .accept 1064 >>Accept Forsaken Aid
     .target Magatha Grimtotem
     *Only if you have done The Elder Crone (1063, starts in The Barrens)
     .isQuestTurnedIn 1063
-step
-    .goto Thunder Bluff,27.20,24.40
-    >>Talk to |cRXP_FRIENDLY_Clarice Foster|r
-    .accept 264 >>Accept Until Death Do Us Part
-    .target Clarice Foster
-    *Until Death Do Us Part: keep it, you turn it in when you go to Yuriv's Tombstone in Silverpine Forest
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
@@ -87,13 +97,7 @@ step
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
-    .target Apothecary Zamah
-    .isOnQuest 853
-step
-    .goto Thunder Bluff,22.81,20.89
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .accept 1065 >>Accept Journey to Tarren Mill (level 13)
+    .accept 1065 >>Accept Journey to Tarren Mill
     .target Apothecary Zamah
     *Journey to Tarren Mill: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
     .isQuestTurnedIn 1064

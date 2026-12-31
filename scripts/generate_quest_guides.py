@@ -1830,17 +1830,17 @@ class Guide:
         counted = sorted(level[i] for i, n in enumerate(self.nodes) if n.kind == "A")
         if not counted:
             return
-        lowest = counted[0]
+        lowest = max(counted[0], self.low)  # the player has the level the guide starts with
         asked = collections.defaultdict(int)  # level of a stop -> the most a quest accepted there asks for
         for i, n in enumerate(self.nodes):
             if n.kind == "A":
                 asked[level[i]] = max(asked[level[i]], self.w.quests[n.quest].get("requiredLevel") or 1)
-        bounds, start, size = [], max(counted[0], self.low), 0  # the player has the level the guide starts with
+        bounds, start, size = [], lowest, 0
         for value in sorted(set(counted)):
             width = 3 if start < 20 else 4 if start < 50 else 5
             here = counted.count(value)
             worth_it = value >= start + width and size >= 5 and len([c for c in counted if c >= value]) >= 4
-            if worth_it or asked[value] > start + (start > 1) + (start > 5):  # nobody could accept it
+            if worth_it or asked[value] > start:  # a player of the level asked for last couldn't accept it
                 bounds.append(value)
                 start, size = value, 0
             size += here
@@ -2384,6 +2384,8 @@ class Writer:
             if self.tags(a.quest) != self.tags(b.quest):
                 return False  # a step with "if you have it" for all would show to those who can do neither
             return a.kind == b.kind or (a if b.kind == "O" else b).quest not in self.g.outside
+        if any(x.kind == "T" and x.quest in self.unsure and not self.tags(x.quest) and self.tags(y.quest) for x, y in ((a, b), (b, a))):
+            return False  # nor one that not everybody has with one for some
         return a.quest not in self.g.outside and b.quest not in self.g.outside
 
     def next_spot(self, i: int):

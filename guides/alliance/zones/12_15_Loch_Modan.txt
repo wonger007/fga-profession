@@ -8,153 +8,15 @@
 #next 16-20 Loch Modan (A)
 
 step
-    .goto Loch Modan,23.54,76.40
+    .goto Loch Modan,83.47,65.46
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Loch Modan,23.54,76.40
+    .goto Loch Modan,83.47,65.46
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Powder to Ironband: from Prospector Stormpike in Ironforge
     *Find Bingles: from Gnoarn in Ironforge
     +On my way
-step
-    .goto Loch Modan,23.54,76.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
-    .accept 237 >>Accept In Defense of the King's Lands
-    .target Mountaineer Gravelgaw
-    *Only if you have done In Defense of the King's Lands (224, in the 10 guide)
-    .isQuestTurnedIn 224
-    .maxlevel 21
-step
-    .goto Loch Modan,34.63,84.87
-    >>Kill 10 |cRXP_ENEMY_Stonesplinter Seer|r (In Defense of the King's Lands)
-    >>Kill 10 |cRXP_ENEMY_Stonesplinter Skullthumper|r (In Defense of the King's Lands)
-    .complete -237,2
-    .complete -237,1
-    .mob Stonesplinter Seer
-    .mob Stonesplinter Skullthumper
-    .isOnQuest 237
-    .maxlevel 21
-step
-    .goto Loch Modan,23.54,76.40
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
-    .turnin -237,1 >>Turn in In Defense of the King's Lands
-    .target Mountaineer Gravelgaw
-    .isOnQuest 237
-step
-    .goto Loch Modan,23.47,74.51
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower, on the ground floor
-    .accept 263 >>Accept In Defense of the King's Lands
-    .target Mountaineer Wallbang
-    .isQuestTurnedIn 237
-    .maxlevel 21
-step
-    .goto Loch Modan,31.77,86.26
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Ylva|r
-    .accept 86585 >>Accept Banner of the Fallen
-    .target Mountaineer Ylva
-    .maxlevel 23
-step
-    .goto Loch Modan,31.81,86.48
-    >>Go to |cRXP_PICK_Headsplitter|r and do what the quest asks (Banner of the Fallen)
-    .complete -86585,1
-    .use 253247
-    .target Headsplitter
-    .isOnQuest 86585
-    .maxlevel 23
-step
-    .goto Loch Modan,36.10,92.53
-    >>Kill 10 |cRXP_ENEMY_Stonesplinter Shaman|r (In Defense of the King's Lands)
-    >>Kill 10 |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
-    .complete -263,1
-    .complete -263,2
-    .mob Stonesplinter Shaman
-    .mob Stonesplinter Bonesnapper
-    .isOnQuest 263
-    .maxlevel 21
-step
-    .goto Loch Modan,23.47,74.51
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower, on the ground floor
-    .turnin -263,1 >>Turn in In Defense of the King's Lands
-    .target Mountaineer Wallbang
-    .isOnQuest 263
-step
-    .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
-    .accept 217 >>Accept In Defense of the King's Lands
-    .target Captain Rugelfuss
-    *Only if you have done The Trogg Threat (267, in the 10 guide)
-    .isQuestTurnedIn 267
-    .isQuestTurnedIn 263
-    .maxlevel 23
-step
-    .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
-    .turnin -86585,1 >>Turn in Banner of the Fallen
-    .target Captain Rugelfuss
-step
-    .goto Loch Modan,34.64,90.55
-    >>Kill |cRXP_ENEMY_Brawler|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Gnasher|r (In Defense of the King's Lands)
-    >>Kill |cRXP_ENEMY_Grawmug|r (In Defense of the King's Lands)
-    .complete -217,3
-    .complete -217,2
-    .complete -217,1
-    .mob Brawler
-    .mob Gnasher
-    .mob Grawmug
-    .isOnQuest 217
-    .maxlevel 23
-step
-    .goto Loch Modan,23.23,73.68
-    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
-    .turnin -217,1 >>Turn in In Defense of the King's Lands
-    .target Captain Rugelfuss
-    .isOnQuest 217
-step
-    .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
-    .accept 1339 >>Accept Mountaineer Stormpike's Task
-    .target Mountaineer Kadrell
-step
-    .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
-    .turnin -302,1 >>Turn in Powder to Ironband if you have it
-    .accept 436 >>Accept Ironband's Excavation (level 13)
-    .target Jern Hornhelm
-step
-    .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
-    .accept 273 >>Accept Resupplying the Excavation
-    .target Jern Hornhelm
-    *Only if you have done Powder to Ironband (302, starts in Ironforge)
-    .isQuestTurnedIn 302
-    .maxlevel 21
-step
-    .goto Loch Modan,64.90,66.66
-    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
-    .turnin 436 >>Turn in Ironband's Excavation
-    .target Magmar Fellhew
-step
-    .goto Loch Modan,64.90,66.66
-    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
-    .accept 297 >>Accept Gathering Idols (level 13)
-    .target Magmar Fellhew
-    .maxlevel 24
-step
-    .goto Loch Modan,68.69,62.43
-    >>Open |cRXP_PICK_Excavation Tools|r until you get |cRXP_LOOT_Excavation Tools|r, then use it to start the quest
-    .collect 278049,1,86613
-    .use 278049
-    .accept 86613 >>Accept Excavation Tools (level 13)
-    .maxlevel 24
-step
-    .goto Loch Modan,83.47,65.46
-    >>You already carry |cRXP_LOOT_Excavation Tools|r (Excavation Tools)
-    *The arrow points to your next stop
-    .complete -86613,1
-    .isOnQuest 86613
-    .maxlevel 24
 step
     .goto Loch Modan,83.47,65.46
     >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
@@ -205,6 +67,27 @@ step
     .target Bingles Blastenheimer
     .maxlevel 21
 step
+    .goto Loch Modan,61.93,44.39
+    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 6 |cRXP_LOOT_Crocolisk Skin|r (Crocolisk Hunting)
+    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 5 |cRXP_LOOT_Crocolisk Meat|r (Crocolisk Hunting)
+    >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
+    .complete -385,2
+    .complete -385,1
+    .complete -86758,1
+    .mob Daggerfang
+    .mob Loch Crocolisk
+    .mob Large Loch Crocolisk
+    .isOnQuest 385,86758
+    .maxlevel 21
+step
+    .goto Loch Modan,61.93,44.39
+    >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
+    .complete -86758,1
+    .mob Daggerfang
+    .isOnQuest 86758
+    .xp <22,1
+    .maxlevel 22
+step
     .goto Loch Modan,64.94,38.83
     >>Kill 5 |cRXP_ENEMY_Elder Mountain Boar|r (A Hunter's Challenge)
     .complete -258,1
@@ -232,56 +115,24 @@ step
     .isOnQuest 2038
     .maxlevel 21
 step
-    .goto Loch Modan,61.93,44.39
-    >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
-    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 5 |cRXP_LOOT_Crocolisk Meat|r (Crocolisk Hunting)
-    >>Kill |cRXP_ENEMY_Daggerfang|r, |cRXP_ENEMY_Loch Crocolisk|r or |cRXP_ENEMY_Large Loch Crocolisk|r. Loot 6 |cRXP_LOOT_Crocolisk Skin|r (Crocolisk Hunting)
-    .complete -86758,1
-    .complete -385,1
-    .complete -385,2
-    .mob Daggerfang
-    .mob Loch Crocolisk
-    .mob Large Loch Crocolisk
-    .isOnQuest 86758,385
+    .goto Loch Modan,37.24,47.38
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
+    .turnin -302,1 >>Turn in Powder to Ironband if you have it
+    .target Jern Hornhelm
+    .isOnQuest 302
+step
+    .goto Loch Modan,37.24,47.38
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
+    .accept 273 >>Accept Resupplying the Excavation
+    .target Jern Hornhelm
+    *Only if you have done Powder to Ironband (302, starts in Ironforge)
+    .isQuestTurnedIn 302
     .maxlevel 21
 step
-    .goto Loch Modan,61.93,44.39
-    >>Kill |cRXP_ENEMY_Daggerfang|r. Loot |cRXP_LOOT_Marek's Croc-Hunting Knife|r (Twisting the Knife)
-    .complete -86758,1
-    .mob Daggerfang
-    .isOnQuest 86758
-    .xp <22,1
-    .maxlevel 22
-step
-    .goto Loch Modan,63.56,47.92
-    >>Talk to |cRXP_FRIENDLY_Bingles Blastenheimer|r
-    .turnin -2038,1 >>Turn in Bingles' Missing Supplies
-    .target Bingles Blastenheimer
-step
-    .goto Loch Modan,81.76,61.66
-    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r at the Farstrider Lodge
-    .turnin -385,1 >>Turn in Crocolisk Hunting
-    .turnin -86758,1 >>Turn in Twisting the Knife
-    .target Marek Ironheart
-step
-    .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
-    .turnin -258,1 >>Turn in A Hunter's Challenge
-    .target Daryl the Youngling
-step
-    .goto Loch Modan,70.63,64.78
-    >>Kill |cRXP_ENEMY_Stonesplinter Digger|r, |cRXP_ENEMY_Stonesplinter Geomancer|r or |cRXP_ENEMY_Berserk Trogg|r. Loot 8 |cRXP_LOOT_Carved Stone Idol|r (Gathering Idols)
-    .complete -297,1
-    .mob Stonesplinter Digger
-    .mob Stonesplinter Geomancer
-    .mob Berserk Trogg
-    .isOnQuest 297
-    .maxlevel 24
-step
-    .goto Loch Modan,64.90,66.66
-    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
-    .turnin -297,1 >>Turn in Gathering Idols
-    .target Magmar Fellhew
+    .goto Loch Modan,32.63,49.74
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
+    .accept 1339 >>Accept Mountaineer Stormpike's Task
+    .target Mountaineer Kadrell
 step
     .goto Loch Modan,52.19,69.32
     >>Go to |cRXP_PICK_Miran|r or |cRXP_PICK_Huldar|r and do what the quest asks (Resupplying the Excavation)
@@ -324,7 +175,6 @@ step
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
-    .turnin -86613 >>Turn in Excavation Tools
     .accept 298 >>Accept Excavation Progress Report
     .target Prospector Ironband
 step
@@ -334,12 +184,21 @@ step
     .target Prospector Ironband
     .isOnQuest 309
 step
-    .goto Loch Modan,37.24,47.38
-    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
-    .turnin 298 >>Turn in Excavation Progress Report
-    .accept 301 >>Accept Report to Ironforge
-    .target Jern Hornhelm
-    *Report to Ironforge: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+    .goto Loch Modan,83.47,65.46
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
+    .turnin -258,1 >>Turn in A Hunter's Challenge
+    .target Daryl the Youngling
+step
+    .goto Loch Modan,81.76,61.66
+    >>Talk to |cRXP_FRIENDLY_Marek Ironheart|r at the Farstrider Lodge
+    .turnin -385,1 >>Turn in Crocolisk Hunting
+    .turnin -86758,1 >>Turn in Twisting the Knife
+    .target Marek Ironheart
+step
+    .goto Loch Modan,63.56,47.92
+    >>Talk to |cRXP_FRIENDLY_Bingles Blastenheimer|r
+    .turnin -2038,1 >>Turn in Bingles' Missing Supplies
+    .target Bingles Blastenheimer
 step
     .goto Loch Modan,24.76,18.40
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
@@ -365,3 +224,157 @@ step
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
     .turnin -307,1 >>Turn in Filthy Paws
     .target Mountaineer Stormpike
+step
+    .goto Loch Modan,23.54,76.40
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
+    .accept 237 >>Accept In Defense of the King's Lands
+    .target Mountaineer Gravelgaw
+    *Only if you have done In Defense of the King's Lands (224, in the 10 guide)
+    .isQuestTurnedIn 224
+    .maxlevel 21
+step
+    .goto Loch Modan,34.63,84.87
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Seer|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Skullthumper|r (In Defense of the King's Lands)
+    .complete -237,2
+    .complete -237,1
+    .mob Stonesplinter Seer
+    .mob Stonesplinter Skullthumper
+    .isOnQuest 237
+    .maxlevel 21
+step
+    .goto Loch Modan,23.54,76.40
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Gravelgaw|r at the southern guard tower
+    .turnin -237,1 >>Turn in In Defense of the King's Lands
+    .target Mountaineer Gravelgaw
+    .isOnQuest 237
+step
+    .goto Loch Modan,23.47,74.51
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower, on the ground floor
+    .accept 263 >>Accept In Defense of the King's Lands
+    .target Mountaineer Wallbang
+    .isQuestTurnedIn 237
+    .maxlevel 21
+step
+    .goto Loch Modan,31.77,86.26
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Ylva|r
+    .accept 86585 >>Accept Banner of the Fallen
+    .target Mountaineer Ylva
+    .maxlevel 23
+step
+    .goto Loch Modan,36.10,92.53
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Shaman|r (In Defense of the King's Lands)
+    >>Kill 10 |cRXP_ENEMY_Stonesplinter Bonesnapper|r (In Defense of the King's Lands)
+    .complete -263,1
+    .complete -263,2
+    .mob Stonesplinter Shaman
+    .mob Stonesplinter Bonesnapper
+    .isOnQuest 263
+    .maxlevel 21
+step
+    .goto Loch Modan,31.81,86.48
+    >>Go to |cRXP_PICK_Headsplitter|r and do what the quest asks (Banner of the Fallen)
+    .complete -86585,1
+    .use 253247
+    .target Headsplitter
+    .isOnQuest 86585
+    .maxlevel 23
+step
+    .goto Loch Modan,23.47,74.51
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Wallbang|r at the southern guard tower, on the ground floor
+    .turnin -263,1 >>Turn in In Defense of the King's Lands
+    .target Mountaineer Wallbang
+    .isOnQuest 263
+step
+    .goto Loch Modan,23.23,73.68
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
+    .accept 217 >>Accept In Defense of the King's Lands
+    .target Captain Rugelfuss
+    *Only if you have done The Trogg Threat (267, in the 10 guide)
+    .isQuestTurnedIn 267
+    .isQuestTurnedIn 263
+    .maxlevel 23
+step
+    .goto Loch Modan,23.23,73.68
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
+    .turnin -86585,1 >>Turn in Banner of the Fallen
+    .target Captain Rugelfuss
+step
+    .goto Loch Modan,34.64,90.55
+    >>Kill |cRXP_ENEMY_Brawler|r (In Defense of the King's Lands)
+    >>Kill |cRXP_ENEMY_Gnasher|r (In Defense of the King's Lands)
+    >>Kill |cRXP_ENEMY_Grawmug|r (In Defense of the King's Lands)
+    .complete -217,3
+    .complete -217,2
+    .complete -217,1
+    .mob Brawler
+    .mob Gnasher
+    .mob Grawmug
+    .isOnQuest 217
+    .maxlevel 23
+step
+    .goto Loch Modan,23.23,73.68
+    >>Talk to |cRXP_FRIENDLY_Captain Rugelfuss|r upstairs in the southern guard tower
+    .turnin -217,1 >>Turn in In Defense of the King's Lands
+    .target Captain Rugelfuss
+    .isOnQuest 217
+step
+    .goto Loch Modan,37.24,47.38
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
+    .turnin 298 >>Turn in Excavation Progress Report
+    .accept 301 >>Accept Report to Ironforge
+    .target Jern Hornhelm
+    *Report to Ironforge: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+step
+    .goto Loch Modan,37.24,47.38
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
+step
+    .goto Loch Modan,37.24,47.38
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
+    .accept 436 >>Accept Ironband's Excavation
+    .target Jern Hornhelm
+step
+    .goto Loch Modan,64.90,66.66
+    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
+    .turnin 436 >>Turn in Ironband's Excavation
+    .target Magmar Fellhew
+step
+    .goto Loch Modan,64.90,66.66
+    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
+    .accept 297 >>Accept Gathering Idols
+    .target Magmar Fellhew
+    .maxlevel 24
+step
+    .goto Loch Modan,70.63,64.78
+    >>Kill |cRXP_ENEMY_Stonesplinter Digger|r, |cRXP_ENEMY_Stonesplinter Geomancer|r or |cRXP_ENEMY_Berserk Trogg|r. Loot 8 |cRXP_LOOT_Carved Stone Idol|r (Gathering Idols)
+    .complete -297,1
+    .mob Stonesplinter Digger
+    .mob Stonesplinter Geomancer
+    .mob Berserk Trogg
+    .isOnQuest 297
+    .maxlevel 24
+step
+    .goto Loch Modan,68.69,62.43
+    >>Open |cRXP_PICK_Excavation Tools|r until you get |cRXP_LOOT_Excavation Tools|r, then use it to start the quest
+    .collect 278049,1,86613
+    .use 278049
+    .accept 86613 >>Accept Excavation Tools
+    .maxlevel 24
+step
+    .goto Loch Modan,65.93,65.62
+    >>You already carry |cRXP_LOOT_Excavation Tools|r (Excavation Tools)
+    *The arrow points to your next stop
+    .complete -86613,1
+    .isOnQuest 86613
+    .maxlevel 24
+step
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
+    .turnin -86613 >>Turn in Excavation Tools
+    .target Prospector Ironband
+step
+    .goto Loch Modan,64.90,66.66
+    >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
+    .turnin -297,1 >>Turn in Gathering Idols
+    .target Magmar Fellhew

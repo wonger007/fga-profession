@@ -8,15 +8,23 @@
 #next 18-20 Wetlands (A)
 
 step
-    .goto Loch Modan,46.05,13.61
+    .goto Loch Modan,81.73,64.14
     >>|cRXP_WARN_The quests in this guide are for level 16 and up. If you're lower, do another zone of your level first|r
     .xp 16
 step
-    .goto Loch Modan,46.05,13.61
+    .goto Loch Modan,81.73,64.14
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Dark Threat Looms: from Ashlan Stonesmirk in Wetlands
     *Wet Job: from Mound of Dirt in Stonetalon Mountains
     +On my way
+step
+    .goto Loch Modan,81.73,64.14
+    >>Talk to |cRXP_FRIENDLY_Vyrin Swiftwind|r at the Farstrider Lodge
+    .accept 271 >>Accept Vyrin's Revenge
+    .target Vyrin Swiftwind
+    *Only if you have done A Hunter's Challenge (258, in the 12-15 guide)
+    .isQuestTurnedIn 258
+    .maxlevel 26
 step
     .goto Loch Modan,46.05,13.61
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Hinderweir VII|r
@@ -32,20 +40,27 @@ step
     .isQuestTurnedIn 274
     .maxlevel 24
 step
-    .goto Loch Modan,32.81,30.61
-    >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Lurker Venom|r (A Dark Threat Looms)
-    .complete -278,1
-    .mob Forest Lurker
-    .isOnQuest 278
-    .maxlevel 24
-step
     .goto Loch Modan,34.60,44.47
     >>Talk to |cRXP_FRIENDLY_Magistrate Bluntnose|r
     .accept 255 >>Accept Mercenaries
     .target Magistrate Bluntnose
     .maxlevel 25
 step
-    .goto Loch Modan,45.68,43.29
+    .goto Loch Modan,29.58,46.82
+    >>Kill |cRXP_ENEMY_Forest Lurker|r. Loot |cRXP_LOOT_Lurker Venom|r (A Dark Threat Looms)
+    .complete -278,1
+    .mob Forest Lurker
+    .isOnQuest 278
+    .maxlevel 24
+step
+    .goto Loch Modan,37.92,63.38
+    >>Kill |cRXP_ENEMY_Ol' Sooty|r (elite, bring help). Loot |cRXP_LOOT_Ol' Sooty's Head|r (Vyrin's Revenge)
+    .complete -271,1
+    .mob Ol' Sooty
+    .isOnQuest 271
+    .maxlevel 26
+step
+    .goto Loch Modan,50.50,53.50
     >>Click |cRXP_PICK_Discarded Fishing Toolbox|r
     .accept 86614 >>Accept Silver of the Waves
 step
@@ -58,13 +73,23 @@ step
     .isOnQuest 278
     .maxlevel 24
 step
+    .goto Loch Modan,83.47,65.46
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
+    .turnin -271,1 >>Turn in Vyrin's Revenge
+    .target Daryl the Youngling
+    .isOnQuest 271
+step
+    .goto Loch Modan,83.47,65.46
+    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
+    .accept 531 >>Accept Vyrin's Revenge
+    .target Daryl the Youngling
+    .isQuestTurnedIn 271
+step
     .goto Loch Modan,81.73,64.14
     >>Talk to |cRXP_FRIENDLY_Vyrin Swiftwind|r at the Farstrider Lodge
-    .accept 271 >>Accept Vyrin's Revenge
+    .turnin -531 >>Turn in Vyrin's Revenge
     .target Vyrin Swiftwind
-    *Only if you have done A Hunter's Challenge (258, in the 12-15 guide)
-    .isQuestTurnedIn 258
-    .maxlevel 26
+    .isOnQuest 531
 step
     .goto Loch Modan,69.67,25.54
     >>Kill 4 |cRXP_ENEMY_Mo'grosh Ogre|r (elite, bring help) (Mercenaries)
@@ -158,45 +183,24 @@ step
     .turnin -255,1 >>Turn in Mercenaries
     .target Magistrate Bluntnose
 step
-    .goto Loch Modan,37.92,63.38
-    >>Kill |cRXP_ENEMY_Ol' Sooty|r (elite, bring help). Loot |cRXP_LOOT_Ol' Sooty's Head|r (Vyrin's Revenge)
-    .complete -271,1
-    .mob Ol' Sooty
-    .isOnQuest 271
-    .maxlevel 26
-step
-    .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
-    .turnin -271,1 >>Turn in Vyrin's Revenge
-    .target Daryl the Youngling
-    .isOnQuest 271
-step
-    .goto Loch Modan,83.47,65.46
-    >>Talk to |cRXP_FRIENDLY_Daryl the Youngling|r at the Farstrider Lodge
-    .accept 531 >>Accept Vyrin's Revenge
-    .target Daryl the Youngling
-    .isQuestTurnedIn 271
-step
-    .goto Loch Modan,81.73,64.14
-    >>Talk to |cRXP_FRIENDLY_Vyrin Swiftwind|r at the Farstrider Lodge
-    .turnin -531 >>Turn in Vyrin's Revenge
-    .target Vyrin Swiftwind
-    .isOnQuest 531
-step
-    .goto Loch Modan,65.93,65.62
+    .goto Loch Modan,37.30,46.52
     >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
     .xp 19
-step
-    .goto Loch Modan,65.93,65.62
-    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
-    .turnin -707,1 >>Turn in Ironband Wants You! if you have it
-    .target Prospector Ironband
-    .isOnQuest 707
 step
     .goto Loch Modan,37.30,46.52
     >>Click |cRXP_PICK_WANTED|r
     .accept 256 >>Accept WANTED: Chok'sul
     .maxlevel 28
+step
+    .goto Loch Modan,32.63,49.74
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
+    .accept 468 >>Accept Report to Mountaineer Rockgar
+    .target Mountaineer Kadrell
+step
+    .goto Loch Modan,25.44,10.38
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Rockgar|r
+    .turnin 468 >>Turn in Report to Mountaineer Rockgar
+    .target Mountaineer Rockgar
 step
     .goto Loch Modan,79.59,14.70
     >>Kill |cRXP_ENEMY_Chok'sul|r (elite, bring help). Loot |cRXP_LOOT_Chok'sul's Head|r (WANTED: Chok'sul)
@@ -204,6 +208,21 @@ step
     .mob Chok'sul
     .isOnQuest 256
     .maxlevel 28
+step
+    .goto Loch Modan,34.60,44.47
+    >>Talk to |cRXP_FRIENDLY_Magistrate Bluntnose|r
+    .turnin -256,1 >>Turn in WANTED: Chok'sul
+    .target Magistrate Bluntnose
+step
+    .goto Loch Modan,32.63,49.74
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Loch Modan,32.63,49.74
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
+    .accept 467 >>Accept Stonegear's Search
+    .target Mountaineer Kadrell
+    *Stonegear's Search: keep it, you turn it in when you go to Pilot Stonegear in Dun Morogh
 step
     .goto Loch Modan,49.45,12.86
     >>Click |cRXP_PICK_Carved Figurine|r
@@ -217,19 +236,8 @@ step
     *Only if you have done Wet Job (79974, starts in Stonetalon Mountains)
     .isQuestTurnedIn 79974
 step
-    .goto Loch Modan,34.60,44.47
-    >>Talk to |cRXP_FRIENDLY_Magistrate Bluntnose|r
-    .turnin -256,1 >>Turn in WANTED: Chok'sul
-    .target Magistrate Bluntnose
-step
-    .goto Loch Modan,32.63,49.74
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar
-    .accept 467 >>Accept Stonegear's Search (level 20)
-    .accept 468 >>Accept Report to Mountaineer Rockgar
-    .target Mountaineer Kadrell
-    *Stonegear's Search: keep it, you turn it in when you go to Pilot Stonegear in Dun Morogh
-step
-    .goto Loch Modan,25.44,10.38
-    >>Talk to |cRXP_FRIENDLY_Mountaineer Rockgar|r
-    .turnin 468 >>Turn in Report to Mountaineer Rockgar
-    .target Mountaineer Rockgar
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
+    .turnin -707,1 >>Turn in Ironband Wants You! if you have it
+    .target Prospector Ironband
+    .isOnQuest 707

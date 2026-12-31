@@ -8,11 +8,11 @@
 #next 32-35 Dustwallow Marsh (A)
 
 step
-    .goto The Barrens,62.98,37.22
+    .goto The Barrens,46.39,73.82
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto The Barrens,62.98,37.22
+    .goto The Barrens,46.39,73.82
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Further Instructions: from Ziz Fizziks in Stonetalon Mountains
     *... and that note you found: from Burned-Out Remains in Westfall
@@ -20,26 +20,17 @@ step
     *Wharfmaster Dizzywig: from Kravel Koalbeard in Thousand Needles
     +On my way
 step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
-    .turnin -1094,1 >>Turn in Further Instructions if you have it
-    .target Sputtervalve
-    .isOnQuest 1094
+    .goto The Barrens,46.39,73.82
+    >>Click |cRXP_PICK_Nailed Plank|r
+    .turnin -79008,1 >>Turn in ... and that note you found if you have it
+    .isOnQuest 79008
 step
-    .goto The Barrens,62.98,37.22
-    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
-    .accept 1095 >>Accept Further Instructions
-    .target Sputtervalve
-    *Further Instructions: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
-    *Only if you have done Further Instructions (1094, starts in Stonetalon Mountains)
-    .isQuestTurnedIn 1094
-step
-    .goto The Barrens,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
-    .accept 1221 >>Accept Blueleaf Tubers
-    .target Mebok Mizzyrix
-    *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
-    .maxlevel 33
+    .goto The Barrens,46.39,73.82
+    >>Click |cRXP_PICK_Nailed Plank|r
+    .accept 79192 >>Accept Stepping Stones
+    *Stepping Stones: keep it, you turn it in when you go to Pocket Litter in Stonetalon Mountains
+    *Only if you have done ... and that note you found (79008, starts in Westfall)
+    .isQuestTurnedIn 79008
 step
     .goto The Barrens,48.18,32.78
     >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
@@ -55,25 +46,72 @@ step
     *Only if you have done The Glowing Shard (6981)
     .isQuestTurnedIn 6981
 step
-    .goto The Barrens,46.39,73.82
-    >>Click |cRXP_PICK_Nailed Plank|r
-    .turnin -79008,1 >>Turn in ... and that note you found if you have it
-    .isOnQuest 79008
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
+    .accept 1221 >>Accept Blueleaf Tubers
+    .target Mebok Mizzyrix
+    *Blueleaf Tubers: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .maxlevel 33
 step
-    .goto The Barrens,46.39,73.82
-    >>Click |cRXP_PICK_Nailed Plank|r
-    .accept 79192 >>Accept Stepping Stones
-    *Stepping Stones: keep it, you turn it in when you go to Pocket Litter in Stonetalon Mountains
-    *Only if you have done ... and that note you found (79008, starts in Westfall)
-    .isQuestTurnedIn 79008
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
+    .turnin -1094,1 >>Turn in Further Instructions if you have it
+    .target Sputtervalve
+    .isOnQuest 1094
 step
-    .goto The Barrens,49.01,94.94
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
+    .accept 1095 >>Accept Further Instructions
+    .target Sputtervalve
+    *Further Instructions: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+    *Only if you have done Further Instructions (1094, starts in Stonetalon Mountains)
+    .isQuestTurnedIn 1094
+step
+    .goto The Barrens,63.35,38.45
     >>|cRXP_WARN_The next quests are for level 27 and up. If you're lower, do another zone of your level first|r
     .xp 27
 step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
+    .turnin -1039,1 >>Turn in The Barrens Port if you have it
+    .target Wharfmaster Dizzywig
+    .isOnQuest 1039
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
+    .accept 1040 >>Accept Passage to Booty Bay
+    .target Wharfmaster Dizzywig
+    *Passage to Booty Bay: keep it, you turn it in when you go to Caravaneer Ruzzgot in Stranglethorn Vale
+    *Only if you have done The Barrens Port (1039, starts in Darnassus)
+    .isQuestTurnedIn 1039
+step
+    .goto The Barrens,63.35,38.45
+    >>|cRXP_WARN_The next quests are for level 32 and up. If you're lower, do another zone of your level first|r
+    .xp 32
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
+    .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
+    .target Wharfmaster Dizzywig
+    .isOnQuest 1111
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
+    .accept 1112 >>Accept Parts for Kravel
+    .target Wharfmaster Dizzywig
+    *Parts for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
+    *Only if you have done Wharfmaster Dizzywig (1111, starts in Thousand Needles)
+    .isQuestTurnedIn 1111
+step
+    .goto The Barrens,62.68,36.23
+    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
+    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
+    .target Gazlowe
+    .isOnQuest 1178
+step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .accept 6626 >>Accept A Host of Evil (level 28)
+    .accept 6626 >>Accept A Host of Evil
     .target Myriam Moonsinger
     *A Host of Evil: a quest of Razorfen Downs, done there or close by
     .maxlevel 43
@@ -99,41 +137,3 @@ step
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
     .turnin -6626,1 >>Turn in A Host of Evil
     .target Myriam Moonsinger
-step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
-    .turnin -1039,1 >>Turn in The Barrens Port if you have it
-    .target Wharfmaster Dizzywig
-    .isOnQuest 1039
-step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
-    .accept 1040 >>Accept Passage to Booty Bay
-    .target Wharfmaster Dizzywig
-    *Passage to Booty Bay: keep it, you turn it in when you go to Caravaneer Ruzzgot in Stranglethorn Vale
-    *Only if you have done The Barrens Port (1039, starts in Darnassus)
-    .isQuestTurnedIn 1039
-step
-    .goto The Barrens,63.35,38.45
-    >>|cRXP_WARN_The next quests are for level 33 and up. If you're lower, do another zone of your level first|r
-    .xp 33
-step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
-    .turnin -1111,1 >>Turn in Wharfmaster Dizzywig if you have it
-    .target Wharfmaster Dizzywig
-    .isOnQuest 1111
-step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
-    .accept 1112 >>Accept Parts for Kravel
-    .target Wharfmaster Dizzywig
-    *Parts for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
-    *Only if you have done Wharfmaster Dizzywig (1111, starts in Thousand Needles)
-    .isQuestTurnedIn 1111
-step
-    .goto The Barrens,62.68,36.23
-    >>Talk to |cRXP_FRIENDLY_Gazlowe|r in Ratchet, upstairs
-    .turnin -1178,1 >>Turn in Goblin Sponsorship if you have it
-    .target Gazlowe
-    .isOnQuest 1178

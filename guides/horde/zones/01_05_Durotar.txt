@@ -36,13 +36,13 @@ step
     .target Gornek
     .maxlevel 6
 step
-    .goto Durotar,43.81,65.13
-    >>Open |cRXP_PICK_Abandoned Training Weapon|r. Loot 6 |cRXP_LOOT_Abandoned Training Weapon|r (Wayward Weapons)
+    .goto Durotar,45.20,65.16
     >>Kill 10 |cRXP_ENEMY_Mottled Boar|r (Cutting Teeth)
-    .complete -97279,1
+    >>Open |cRXP_PICK_Abandoned Training Weapon|r. Loot 6 |cRXP_LOOT_Abandoned Training Weapon|r (Wayward Weapons)
     .complete -788,1
+    .complete -97279,1
     .mob Mottled Boar
-    .isOnQuest 97279,788
+    .isOnQuest 788,97279
     .maxlevel 6
 step
     .goto Durotar,42.06,68.33
@@ -64,10 +64,16 @@ step
     .isQuestTurnedIn 788
     .maxlevel 7
 step
-    .goto Durotar,42.04,63.43
-    >>Open |cRXP_PICK_Cactus Apple|r. Loot 10 |cRXP_LOOT_Cactus Apple|r (Galgar's Cactus Apple Surprise)
-    .complete -4402,1
-    .isOnQuest 4402
+    .goto Durotar,40.47,68.00
+    >>Talk to |cRXP_FRIENDLY_Kzan Thornslash|r in the Den
+    .turnin -97279,1 >>Turn in Wayward Weapons
+    .target Kzan Thornslash
+step
+    .goto Durotar,40.82,62.94
+    >>Kill |cRXP_ENEMY_Scorpid Worker|r. Loot 10 |cRXP_LOOT_Scorpid Worker Tail|r (Sting of the Scorpid)
+    .complete -789,1
+    .mob Scorpid Worker
+    .isOnQuest 789
     .maxlevel 7
 step << Warlock
     .goto Durotar,44.24,55.26
@@ -77,27 +83,21 @@ step << Warlock
     .isOnQuest 1485
     .maxlevel 8
 step
-    .goto Durotar,40.82,62.94
-    >>Kill |cRXP_ENEMY_Scorpid Worker|r. Loot 10 |cRXP_LOOT_Scorpid Worker Tail|r (Sting of the Scorpid)
-    .complete -789,1
-    .mob Scorpid Worker
-    .isOnQuest 789
+    .goto Durotar,42.04,63.43
+    >>Open |cRXP_PICK_Cactus Apple|r. Loot 10 |cRXP_LOOT_Cactus Apple|r (Galgar's Cactus Apple Surprise)
+    .complete -4402,1
+    .isOnQuest 4402
     .maxlevel 7
-step
-    .goto Durotar,40.47,68.00
-    >>Talk to |cRXP_FRIENDLY_Kzan Thornslash|r in the Den
-    .turnin -97279,1 >>Turn in Wayward Weapons
-    .target Kzan Thornslash
-step
-    .goto Durotar,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
-    .turnin -789,1 >>Turn in Sting of the Scorpid
-    .target Gornek
 step
     .goto Durotar,42.73,67.23
     >>Talk to |cRXP_FRIENDLY_Galgar|r in the Valley of Trials
     .turnin -4402,1 >>Turn in Galgar's Cactus Apple Surprise
     .target Galgar
+step
+    .goto Durotar,42.06,68.33
+    >>Talk to |cRXP_FRIENDLY_Gornek|r in the Den
+    .turnin -789,1 >>Turn in Sting of the Scorpid
+    .target Gornek
 step << Warlock
     .goto Durotar,42.59,69.00
     >>Talk to |cRXP_FRIENDLY_Ruzan|r in the Valley of Trials
@@ -124,26 +124,12 @@ step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warrior
     .accept 792 >>Accept Vile Familiars << Warrior/Paladin/Hunter/Rogue/Priest/Shaman/Mage/Druid
     .target Zureetha Fargaze
     .maxlevel 8
-step
-    .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
-    .accept 5441 >>Accept Lazy Peons (level 3)
-    .target Foreman Thazz'ril
-    .maxlevel 8
 step << Druid/Hunter/Mage/Paladin/Priest/Rogue/Shaman/Warrior
     .goto Durotar,44.24,55.26
     >>Kill 12 |cRXP_ENEMY_Vile Familiar|r (Vile Familiars)
     .complete -792,1
     .mob Vile Familiar
     .isOnQuest 792
-    .maxlevel 8
-step
-    .goto Durotar,41.27,58.94
-    >>Go to |cRXP_PICK_Lazy Peon|r and do what the quest asks, 5 times (Lazy Peons)
-    .complete -5441,1
-    .use 16114
-    .target Lazy Peon
-    .isOnQuest 5441
     .maxlevel 8
 step
     .goto Durotar,40.60,62.58
@@ -171,33 +157,11 @@ step
     .isQuestTurnedIn 792,1499
     .maxlevel 10
 step
-    .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
-    .turnin -5441,1 >>Turn in Lazy Peons
-    .target Foreman Thazz'ril
-step
-    .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
-    .accept 6394 >>Accept Thazz'ril's Pick (level 3)
-    .target Foreman Thazz'ril
-    .isQuestTurnedIn 5441
-    .maxlevel 8
-step
-    .goto Durotar,43.73,53.79
-    >>Open |cRXP_PICK_Thazz'ril's Pick|r. Loot |cRXP_LOOT_Thazz'ril's Pick|r (Thazz'ril's Pick)
-    >>Kill |cRXP_ENEMY_Yarrog Baneshadow|r. Loot |cRXP_LOOT_Burning Blade Medallion|r (Burning Blade Medallion)
-    .complete -6394,1
-    .complete -794,1
-    .mob Yarrog Baneshadow
-    .isOnQuest 6394,794
-    .maxlevel 8
-step
     .goto Durotar,42.71,52.95
     >>Kill |cRXP_ENEMY_Yarrog Baneshadow|r. Loot |cRXP_LOOT_Burning Blade Medallion|r (Burning Blade Medallion)
     .complete -794,1
     .mob Yarrog Baneshadow
     .isOnQuest 794
-    .xp <9,1
     .maxlevel 10
 step
     .goto Durotar,40.60,62.58
@@ -227,26 +191,79 @@ step
     .target Zureetha Fargaze
     .isQuestTurnedIn 794
 step
-    .goto Durotar,44.63,68.65
-    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
-    .turnin -6394,1 >>Turn in Thazz'ril's Pick
-    .target Foreman Thazz'ril
-step
     .goto Durotar,55.95,74.72
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .turnin -805 >>Turn in Report to Sen'jin Village
     .target Master Gadrin
+step
+    .goto Durotar,52.06,68.31
+    >>Talk to |cRXP_FRIENDLY_Ukor|r
+    .accept 2161 >>Accept A Peon's Burden
+    .target Ukor
+step
+    .goto Durotar,51.51,41.64
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Grosk|r in Razor Hill
+    .turnin 2161 >>Turn in A Peon's Burden
+    .target Innkeeper Grosk
+step
+    .goto Durotar,51.11,42.45
+    >>|cRXP_WARN_The next quests are for level 3 and up. If you're lower, do another zone of your level first|r
+    .xp 3
+step
+    .goto Durotar,51.11,42.45
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
+    .accept 96825 >>Accept This Fruit Could Bite Back
+    .target Cook Torka
+    .maxlevel 11
+step
+    .goto Durotar,46.92,49.58
+    >>In the Razormane Grounds: Open |cRXP_PICK_Prickly Pear Fruit|r. Loot 8 |cRXP_LOOT_Prickly Pear Fruit|r (This Fruit Could Bite Back)
+    .complete -96825,1
+    .isOnQuest 96825
+    .maxlevel 11
+step
+    .goto Durotar,44.63,68.65
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
+    .accept 5441 >>Accept Lazy Peons
+    .target Foreman Thazz'ril
+    .maxlevel 8
+step
+    .goto Durotar,45.65,65.70
+    >>Go to |cRXP_PICK_Lazy Peon|r and do what the quest asks, 5 times (Lazy Peons)
+    .complete -5441,1
+    .use 16114
+    .target Lazy Peon
+    .isOnQuest 5441
+    .maxlevel 8
+step
+    .goto Durotar,44.63,68.65
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
+    .turnin -5441,1 >>Turn in Lazy Peons
+    .target Foreman Thazz'ril
+step
+    .goto Durotar,44.63,68.65
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
+    .accept 6394 >>Accept Thazz'ril's Pick
+    .target Foreman Thazz'ril
+    .isQuestTurnedIn 5441
+    .maxlevel 8
+step
+    .goto Durotar,43.73,53.79
+    >>Open |cRXP_PICK_Thazz'ril's Pick|r. Loot |cRXP_LOOT_Thazz'ril's Pick|r (Thazz'ril's Pick)
+    .complete -6394,1
+    .isOnQuest 6394
+    .maxlevel 8
+step
+    .goto Durotar,44.63,68.65
+    >>Talk to |cRXP_FRIENDLY_Foreman Thazz'ril|r in the Valley of Trials
+    .turnin -6394,1 >>Turn in Thazz'ril's Pick
+    .target Foreman Thazz'ril
 step
     .goto Durotar,55.96,73.93
     >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r in Sen'jin Village
     .accept 96821 >>Accept Legging It
     .target Vel'rin Fang
     .maxlevel 11
-step
-    .goto Durotar,52.06,68.31
-    >>Talk to |cRXP_FRIENDLY_Ukor|r
-    .accept 2161 >>Accept A Peon's Burden
-    .target Ukor
 step
     .goto Durotar,52.08,59.63
     >>Kill 6 |cRXP_ENEMY_Ridgeshade Lurker|r (Legging It)
@@ -260,25 +277,8 @@ step
 step
     .goto Durotar,51.11,42.45
     >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
-    .accept 96825 >>Accept This Fruit Could Bite Back (level 3)
-    .target Cook Torka
-    .maxlevel 11
-step
-    .goto Durotar,46.92,49.58
-    >>In the Razormane Grounds: Open |cRXP_PICK_Prickly Pear Fruit|r. Loot 8 |cRXP_LOOT_Prickly Pear Fruit|r (This Fruit Could Bite Back)
-    .complete -96825,1
-    .isOnQuest 96825
-    .maxlevel 11
-step
-    .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
     .turnin -96825,1 >>Turn in This Fruit Could Bite Back
     .target Cook Torka
-step
-    .goto Durotar,51.51,41.64
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Grosk|r in Razor Hill
-    .turnin 2161 >>Turn in A Peon's Burden
-    .target Innkeeper Grosk
 step
     .goto Durotar,51.95,43.50
     >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
@@ -307,43 +307,31 @@ step
     .target Turroc
     .maxlevel 12
 step
-    .goto Durotar,51.05,56.33
-    >>Kill |cRXP_ENEMY_Ukorsbane|r (elite, bring help) until you get |cRXP_LOOT_Ukor's Lost Pack|r, then use it to start the quest
-    .mob Ukorsbane
-    .collect 275722,1,96876
-    .use 275722
-    .accept 96876 >>Accept Ukor's Lost Pack (level 5)
-    .maxlevel 13
-step
-    .goto Durotar,52.06,68.31
-    >>Talk to |cRXP_FRIENDLY_Ukor|r
-    .turnin -96876 >>Turn in Ukor's Lost Pack
-    .target Ukor
-step
-    .goto Durotar,54.44,74.35
-    >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r in Sen'jin Village
-    .accept 786 >>Accept Thwarting Kolkar Aggression (level 5)
-    .target Lar Prowltusk
-    .maxlevel 13
-step
-    .goto Durotar,55.94,74.39
-    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
-    .accept 818 >>Accept A Solvent Spirit (level 5)
-    .target Master Vornal
+    .goto Durotar,56.54,53.00
+    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Shield|r. Loot |cRXP_LOOT_Raider's Shield|r (For Honor)
+    >>Kill |cRXP_ENEMY_Kul Tiras Sailor|r or |cRXP_ENEMY_Kul Tiras Marine|r. Loot 8 |cRXP_LOOT_Canvas Scraps|r (Carry Your Weight)
+    >>Kill 10 |cRXP_ENEMY_Kul Tiras Sailor|r (Vanquish the Betrayers)
+    .complete -96822,3
+    .complete -791,1
+    .complete -784,1
+    .mob Kul Tiras Sailor
+    .mob Kul Tiras Marine
+    .isOnQuest 96822,791,784
     .maxlevel 12
 step
-    .goto Durotar,55.96,73.93
-    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r in Sen'jin Village
-    .accept 817 >>Accept Practical Prey (level 5)
-    .target Vel'rin Fang
-    .maxlevel 13
+    .goto Durotar,57.37,56.43
+    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Battleaxe|r. Loot |cRXP_LOOT_Raider's Battleaxe|r (For Honor)
+    .complete -96822,2
+    .isOnQuest 96822
+    .maxlevel 12
 step
-    .goto Durotar,59.72,58.27
-    >>Kill |cRXP_ENEMY_Lieutenant Benedict|r (Vanquish the Betrayers)
-    *Vanquish the Betrayers: Lieutenant Benedict is level 8. Bring help, or come back at level 6
-    .complete -784,3
-    .mob Lieutenant Benedict
-    .isOnQuest 784
+    .goto Durotar,59.39,56.41
+    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Bow|r. Loot |cRXP_LOOT_Raider's Bow|r (For Honor)
+    >>Kill 8 |cRXP_ENEMY_Kul Tiras Marine|r (Vanquish the Betrayers)
+    .complete -96822,1
+    .complete -784,2
+    .mob Kul Tiras Marine
+    .isOnQuest 96822,784
     .maxlevel 12
 step
     .goto Durotar,59.26,57.65
@@ -353,14 +341,98 @@ step
     .accept 830 >>Accept The Admiral's Orders
     .maxlevel 12
 step
-    .goto Durotar,59.20,56.74
-    >>Kill 8 |cRXP_ENEMY_Kul Tiras Marine|r (Vanquish the Betrayers)
-    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Bow|r. Loot |cRXP_LOOT_Raider's Bow|r (For Honor)
-    .complete -784,2
-    .complete -96822,1
-    .mob Kul Tiras Marine
-    .isOnQuest 784,96822
+    .goto Durotar,59.72,58.27
+    >>Kill |cRXP_ENEMY_Lieutenant Benedict|r (Vanquish the Betrayers)
+    *Vanquish the Betrayers: Lieutenant Benedict is level 8. Bring help, or come back at level 6
+    .complete -784,3
+    .mob Lieutenant Benedict
+    .isOnQuest 784
     .maxlevel 12
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .accept 823 >>Accept Report to Orgnil
+    .target Master Gadrin
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
+    .turnin -784,1 >>Turn in Vanquish the Betrayers
+    .turnin -830 >>Turn in The Admiral's Orders
+    .target Gar'Thok
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
+    .accept 831 >>Accept The Admiral's Orders
+    .target Gar'Thok
+    .isQuestTurnedIn 830
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .turnin 823 >>Turn in Report to Orgnil
+    .target Orgnil Soulscar
+step
+    .goto Durotar,53.95,42.59
+    >>Talk to |cRXP_FRIENDLY_Turroc|r in Razor Hill
+    .turnin -96822,1 >>Turn in For Honor
+    .target Turroc
+step
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .turnin -831 >>Turn in The Admiral's Orders
+    .target Nazgrel
+step
+    .goto Durotar,49.88,40.39
+    >>Talk to |cRXP_FRIENDLY_Furl Scornbrow|r at the top of the watchtower on the hill northwest of Razor Hill
+    .turnin -791,1 >>Turn in Carry Your Weight
+    .target Furl Scornbrow
+step
+    .goto Durotar,51.95,43.50
+    >>|cRXP_WARN_The next quests are for level 5 and up. If you're lower, do another zone of your level first|r
+    .xp 5
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
+    .accept 825 >>Accept From The Wreckage....
+    .target Gar'Thok
+    .isQuestTurnedIn 784
+    .maxlevel 13
+step
+    .goto Durotar,51.05,56.33
+    >>Kill |cRXP_ENEMY_Ukorsbane|r (elite, bring help) until you get |cRXP_LOOT_Ukor's Lost Pack|r, then use it to start the quest
+    .mob Ukorsbane
+    .collect 275722,1,96876
+    .use 275722
+    .accept 96876 >>Accept Ukor's Lost Pack
+    .maxlevel 13
+step
+    .goto Durotar,52.06,68.31
+    >>Talk to |cRXP_FRIENDLY_Ukor|r
+    .turnin -96876 >>Turn in Ukor's Lost Pack
+    .target Ukor
+step
+    .goto Durotar,54.44,74.35
+    >>Talk to |cRXP_FRIENDLY_Lar Prowltusk|r in Sen'jin Village
+    .accept 786 >>Accept Thwarting Kolkar Aggression
+    .target Lar Prowltusk
+    .maxlevel 13
+step
+    .goto Durotar,55.94,74.39
+    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
+    .accept 818 >>Accept A Solvent Spirit
+    .target Master Vornal
+    .maxlevel 12
+step
+    .goto Durotar,55.96,73.93
+    >>Talk to |cRXP_FRIENDLY_Vel'rin Fang|r in Sen'jin Village
+    .accept 817 >>Accept Practical Prey
+    .target Vel'rin Fang
+    .maxlevel 13
+step
+    .goto Durotar,63.25,58.09
+    >>At the wreckage off the coast: Open |cRXP_PICK_Gnomish Toolbox|r. Loot 3 |cRXP_LOOT_Gnomish Tools|r (From The Wreckage....)
+    .complete -825,1
+    .isOnQuest 825
+    .maxlevel 13
 step
     .goto Durotar,64.01,55.43
     >>Kill |cRXP_ENEMY_Makrura Clacker|r or |cRXP_ENEMY_Makrura Shellhide|r. Loot 4 |cRXP_LOOT_Intact Makrura Eye|r (A Solvent Spirit)
@@ -420,11 +492,6 @@ step
     .turnin -786,1 >>Turn in Thwarting Kolkar Aggression
     .target Lar Prowltusk
 step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .accept 823 >>Accept Report to Orgnil
-    .target Master Gadrin
-step
     .goto Durotar,55.94,74.39
     >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
     .turnin -99123,1 >>Turn in Lost in the Shadows
@@ -436,70 +503,7 @@ step
     .turnin -817,1 >>Turn in Practical Prey
     .target Vel'rin Fang
 step
-    .goto Durotar,57.37,56.43
-    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Battleaxe|r. Loot |cRXP_LOOT_Raider's Battleaxe|r (For Honor)
-    >>Kill 10 |cRXP_ENEMY_Kul Tiras Sailor|r (Vanquish the Betrayers)
-    >>Kill |cRXP_ENEMY_Kul Tiras Sailor|r or |cRXP_ENEMY_Kul Tiras Marine|r. Loot 8 |cRXP_LOOT_Canvas Scraps|r (Carry Your Weight)
-    .complete -96822,2
-    .complete -784,1
-    .complete -791,1
-    .mob Kul Tiras Sailor
-    .mob Kul Tiras Marine
-    .isOnQuest 96822,784,791
-    .maxlevel 12
-step
-    .goto Durotar,56.54,53.00
-    >>In the Tiragarde Keep outskirts: Open |cRXP_PICK_Raider's Shield|r. Loot |cRXP_LOOT_Raider's Shield|r (For Honor)
-    .complete -96822,3
-    .isOnQuest 96822
-    .maxlevel 12
-step
-    .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
-    .turnin -830 >>Turn in The Admiral's Orders
-    .turnin -784,1 >>Turn in Vanquish the Betrayers
-    .target Gar'Thok
-step
-    .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
-    .accept 825 >>Accept From The Wreckage....
-    .target Gar'Thok
-    .isQuestTurnedIn 784
-    .maxlevel 13
-step
-    .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
-    .accept 831 >>Accept The Admiral's Orders
-    .target Gar'Thok
-    .isQuestTurnedIn 830
-step
-    .goto Durotar,62.17,42.54
-    >>At the wreckage off the coast: Open |cRXP_PICK_Gnomish Toolbox|r. Loot 3 |cRXP_LOOT_Gnomish Tools|r (From The Wreckage....)
-    .complete -825,1
-    .isOnQuest 825
-    .maxlevel 13
-step
-    .goto Durotar,53.95,42.59
-    >>Talk to |cRXP_FRIENDLY_Turroc|r in Razor Hill
-    .turnin -96822,1 >>Turn in For Honor
-    .target Turroc
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .turnin 823 >>Turn in Report to Orgnil
-    .target Orgnil Soulscar
-step
     .goto Durotar,51.95,43.50
     >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
     .turnin -825,1 >>Turn in From The Wreckage....
     .target Gar'Thok
-step
-    .goto Durotar,49.88,40.39
-    >>Talk to |cRXP_FRIENDLY_Furl Scornbrow|r at the top of the watchtower on the hill northwest of Razor Hill
-    .turnin -791,1 >>Turn in Carry Your Weight
-    .target Furl Scornbrow
-step
-    .goto Orgrimmar,32.30,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .turnin -831 >>Turn in The Admiral's Orders
-    .target Nazgrel

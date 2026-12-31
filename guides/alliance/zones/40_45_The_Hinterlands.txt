@@ -69,42 +69,10 @@ step
     .isQuestTurnedIn 1451
     .maxlevel 53
 step
-    .goto The Hinterlands,23.28,58.81
-    >>At the two Witherbark villages: Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    >>At the two Witherbark villages: Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete -2988,1
-    .complete -2988,2
+    .goto The Hinterlands,31.99,57.31
+    >>At the two Witherbark villages: Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete -2988,3
     .isOnQuest 2988
-    .maxlevel 56
-step
-    .goto Feralas,57.79,57.94
-    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot 3 |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete -1452,3
-    .mob Groddoc Ape
-    .isOnQuest 1452
-    .maxlevel 53
-step
-    .goto Feralas,69.78,60.97
-    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete -1452,2
-    .mob Grizzled Ironfur Bear
-    .isOnQuest 1452
-    .maxlevel 53
-step
-    .goto Tanaris,44.38,40.05
-    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot 3 |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
-    .complete -1452,1
-    .mob Fire Roc
-    .isOnQuest 1452
-    .maxlevel 53
-step
-    .goto The Hinterlands,46.28,66.93
-    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot 5 |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
-    .complete -2880,1
-    .mob Vilebranch Soothsayer
-    .mob Vilebranch Axe Thrower
-    .mob Vilebranch Scalper
-    .isOnQuest 2880
     .maxlevel 56
 step
     .goto The Hinterlands,36.00,72.80
@@ -119,9 +87,41 @@ step
     .isOnQuest 81954
     .maxlevel 56
 step
-    .goto The Hinterlands,31.99,57.31
-    >>At the two Witherbark villages: Go to |cRXP_PICK_Third Witherbark Cage|r and do what the quest asks (Witherbark Cages)
-    .complete -2988,3
+    .goto The Hinterlands,46.28,66.93
+    >>Kill |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Vilebranch Axe Thrower|r or |cRXP_ENEMY_Vilebranch Scalper|r. Loot 5 |cRXP_LOOT_Troll Tribal Necklace|r (Troll Necklace Bounty)
+    .complete -2880,1
+    .mob Vilebranch Soothsayer
+    .mob Vilebranch Axe Thrower
+    .mob Vilebranch Scalper
+    .isOnQuest 2880
+    .maxlevel 56
+step
+    .goto Tanaris,44.38,40.05
+    >>Kill |cRXP_ENEMY_Fire Roc|r. Loot 3 |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
+    .complete -1452,1
+    .mob Fire Roc
+    .isOnQuest 1452
+    .maxlevel 53
+step
+    .goto Feralas,69.78,60.97
+    >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete -1452,2
+    .mob Grizzled Ironfur Bear
+    .isOnQuest 1452
+    .maxlevel 53
+step
+    .goto Feralas,57.79,57.94
+    >>Kill |cRXP_ENEMY_Groddoc Ape|r. Loot 3 |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
+    .complete -1452,3
+    .mob Groddoc Ape
+    .isOnQuest 1452
+    .maxlevel 53
+step
+    .goto The Hinterlands,23.13,58.82
+    >>At the two Witherbark villages: Go to |cRXP_PICK_Second Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    >>At the two Witherbark villages: Go to |cRXP_PICK_First Witherbark Cage|r and do what the quest asks (Witherbark Cages)
+    .complete -2988,2
+    .complete -2988,1
     .isOnQuest 2988
     .maxlevel 56
 step
@@ -159,18 +159,6 @@ step
     .target Gryphon Master Talonaxe
     .isOnQuest 2993
 step
-    .goto The Hinterlands,9.75,44.47
-    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .accept 2989 >>Accept The Altar of Zul
-    .target Gryphon Master Talonaxe
-    *The Altar of Zul: needed for quests in Zul'Farrak
-    .isQuestTurnedIn 2988
-step
-    .goto The Hinterlands,14.40,42.60
-    >>Talk to |cRXP_FRIENDLY_Farseer Maret Firetend|r in Aerie Peak
-    .accept 86616 >>Accept Repurposed Totems (level 45)
-    .target Farseer Maret Firetend
-step
     .goto The Hinterlands,14.16,43.62
     >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
     .turnin -3843,1 >>Turn in The Newest Member of the Family if you have it
@@ -184,6 +172,47 @@ step
     *Only if you have done The Newest Member of the Family (3843, starts in Thousand Needles)
     .isQuestTurnedIn 3843
     .maxlevel 58
+step
+    .goto The Hinterlands,59.64,50.77
+    >>Kill |cRXP_ENEMY_Silvermane Stalker|r. Loot 5 |cRXP_LOOT_Silvermane Stalker Flank|r (Food for Baby)
+    .complete -4297,1
+    .mob Silvermane Stalker
+    .isOnQuest 4297
+    .maxlevel 58
+step
+    .goto The Hinterlands,14.16,43.62
+    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
+    .turnin -4297,1 >>Turn in Food for Baby
+    .target Agnar Beastamer
+    .isOnQuest 4297
+step
+    .goto The Hinterlands,14.16,43.62
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
+    .goto The Hinterlands,14.16,43.62
+    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
+    .accept 4298 >>Accept Becoming a Parent
+    .target Agnar Beastamer
+    .isQuestTurnedIn 4297
+step
+    .goto The Hinterlands,14.16,43.62
+    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
+    .turnin -4298 >>Turn in Becoming a Parent
+    .target Agnar Beastamer
+    .isOnQuest 4298
+step
+    .goto The Hinterlands,14.40,42.60
+    >>Talk to |cRXP_FRIENDLY_Farseer Maret Firetend|r in Aerie Peak
+    .accept 86616 >>Accept Repurposed Totems
+    .target Farseer Maret Firetend
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .accept 2989 >>Accept The Altar of Zul
+    .target Gryphon Master Talonaxe
+    *The Altar of Zul: needed for quests in Zul'Farrak
+    .isQuestTurnedIn 2988
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r in Aerie Peak
@@ -230,13 +259,6 @@ step
     .target Gammerita
     .isOnQuest 2944
 step
-    .goto The Hinterlands,69.22,53.89
-    >>Kill |cRXP_ENEMY_Silvermane Stalker|r. Loot 5 |cRXP_LOOT_Silvermane Stalker Flank|r (Food for Baby)
-    .complete -4297,1
-    .mob Silvermane Stalker
-    .isOnQuest 4297
-    .maxlevel 58
-step
     .goto The Hinterlands,48.98,68.66
     >>Search the Altar of Zul (The Altar of Zul)
     .complete -2989,1
@@ -250,24 +272,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r in Aerie Peak
     .turnin 2877 >>Turn in Skulk Rock Clean-up
     .target Fraggar Thundermantle
-step
-    .goto The Hinterlands,14.16,43.62
-    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
-    .turnin -4297,1 >>Turn in Food for Baby
-    .target Agnar Beastamer
-    .isOnQuest 4297
-step
-    .goto The Hinterlands,14.16,43.62
-    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
-    .accept 4298 >>Accept Becoming a Parent
-    .target Agnar Beastamer
-    .isQuestTurnedIn 4297
-step
-    .goto The Hinterlands,14.16,43.62
-    >>Talk to |cRXP_FRIENDLY_Agnar Beastamer|r in Aerie Peak
-    .turnin -4298 >>Turn in Becoming a Parent
-    .target Agnar Beastamer
-    .isOnQuest 4298
 step
     .goto The Hinterlands,14.40,42.60
     >>Talk to |cRXP_FRIENDLY_Farseer Maret Firetend|r in Aerie Peak

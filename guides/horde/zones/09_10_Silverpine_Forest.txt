@@ -7,17 +7,19 @@
 #displayname 9-10 Silverpine Forest
 #next 11-15 Silverpine Forest (H)
 
-step << Undead
-    .goto Silverpine Forest,43.42,41.68
-    >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r at the Sepulcher, in or next to the inn
-    .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
-    .accept 6321 >>Accept Supplying the Sepulcher (level 10) << Undead
-    .target Deathguard Podrig
 step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .accept 428 >>Accept Lost Deathstalkers (level 10)
-    .target High Executor Hadrec
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .accept 447 >>Accept A Recipe For Death
+    .target Apothecary Renferrel
+    *A Recipe For Death: needed for quests in Ruins of Lordaeron
+    .maxlevel 17
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .turnin -445,1 >>Turn in Delivery to Silverpine Forest if you have it
+    .target Apothecary Renferrel
+    .isOnQuest 445
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
@@ -32,6 +34,62 @@ step
     .isOnQuest 421
     .maxlevel 15
 step
+    .goto Silverpine Forest,50.41,18.50
+    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot 6 |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
+    .complete -447,1
+    .mob Ferocious Grizzled Bear
+    .mob Giant Grizzled Bear
+    .isOnQuest 447
+    .maxlevel 17
+step
+    .goto Silverpine Forest,35.34,10.38
+    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot 6 |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
+    *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
+    .complete -447,2
+    .mob Mist Creeper
+    .mob Moss Stalker
+    .mob Krethis Shadowspinner
+    .isOnQuest 447
+    .maxlevel 17
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
+    .turnin -421,1 >>Turn in Prove Your Worth
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
+    .accept 422 >>Accept Arugal's Folly
+    .target Dalar Dawnweaver
+    .isQuestTurnedIn 421
+    .maxlevel 16
+step
+    .goto Silverpine Forest,52.83,28.58
+    >>Open |cRXP_PICK_Dusty Spellbooks|r. Loot |cRXP_LOOT_Remedy of Arugal|r (Arugal's Folly)
+    .complete -422,1
+    .isOnQuest 422
+    .maxlevel 16
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
+    .turnin -422,1 >>Turn in Arugal's Folly
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,43.42,41.68
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step << Undead
+    .goto Silverpine Forest,43.42,41.68
+    >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r at the Sepulcher, in or next to the inn
+    .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
+    .accept 6321 >>Accept Supplying the Sepulcher << Undead
+    .target Deathguard Podrig
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
+    .accept 428 >>Accept Lost Deathstalkers
+    .target High Executor Hadrec
+step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r at the Ivar Patch
     .turnin 428 >>Turn in Lost Deathstalkers
@@ -39,7 +97,7 @@ step
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r at the Ivar Patch
-    .accept 429 >>Accept Wild Hearts (level 10)
+    .accept 429 >>Accept Wild Hearts
     .target Rane Yorick
     .maxlevel 16
 step
@@ -54,7 +112,7 @@ step
 step
     .goto Silverpine Forest,56.18,9.18
     >>Talk to |cRXP_FRIENDLY_Deathstalker Erland|r
-    .accept 435 >>Accept Escorting Erland (level 10)
+    .accept 435 >>Accept Escorting Erland
     .target Deathstalker Erland
     .maxlevel 16
 step
@@ -64,6 +122,17 @@ step
     .isOnQuest 435
     .maxlevel 16
 step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .turnin -429,1 >>Turn in Wild Hearts
+    .target Apothecary Renferrel
+step
+    .goto Silverpine Forest,42.80,40.86
+    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .accept 430 >>Accept Return to Quinn
+    .target Apothecary Renferrel
+    .isQuestTurnedIn 429
+step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r at the Ivar Patch
     .turnin -435,1 >>Turn in Escorting Erland
@@ -71,60 +140,9 @@ step
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r at the Ivar Patch
-    .accept 449 >>Accept The Deathstalkers' Report (level 10)
+    .accept 449 >>Accept The Deathstalkers' Report
     .target Rane Yorick
     .isQuestTurnedIn 435
-step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .turnin -421,1 >>Turn in Prove Your Worth
-    .target Dalar Dawnweaver
-step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .accept 422 >>Accept Arugal's Folly
-    .target Dalar Dawnweaver
-    .isQuestTurnedIn 421
-    .maxlevel 16
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .turnin -449 >>Turn in The Deathstalkers' Report
-    .target High Executor Hadrec
-step
-    .goto Silverpine Forest,43.42,40.86
-    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .accept 3221 >>Accept Speak with Renferrel (level 10)
-    .target High Executor Hadrec
-    .isQuestTurnedIn 449
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 447 >>Accept A Recipe For Death
-    .target Apothecary Renferrel
-    *A Recipe For Death: needed for quests in Ruins of Lordaeron
-    .maxlevel 17
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .turnin -445,1 >>Turn in Delivery to Silverpine Forest if you have it
-    .turnin -429,1 >>Turn in Wild Hearts
-    .turnin -3221 >>Turn in Speak with Renferrel
-    .target Apothecary Renferrel
-step
-    .goto Silverpine Forest,42.80,40.86
-    >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 430 >>Accept Return to Quinn (level 10)
-    .target Apothecary Renferrel
-    .isQuestTurnedIn 429
-step
-    .goto Silverpine Forest,50.41,18.50
-    >>Kill |cRXP_ENEMY_Ferocious Grizzled Bear|r or |cRXP_ENEMY_Giant Grizzled Bear|r. Loot 6 |cRXP_LOOT_Grizzled Bear Heart|r (A Recipe For Death)
-    .complete -447,1
-    .mob Ferocious Grizzled Bear
-    .mob Giant Grizzled Bear
-    .isOnQuest 447
-    .maxlevel 17
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r at the Ivar Patch
@@ -133,7 +151,7 @@ step
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r at the Ivar Patch
-    .accept 91920 >>Accept Wild Eyes (level 10)
+    .accept 91920 >>Accept Wild Eyes
     .target Quinn Yorick
     .isQuestTurnedIn 430
     .maxlevel 16
@@ -144,45 +162,36 @@ step
     .mob Vile Fin Shredder
     .isOnQuest 91920
     .maxlevel 16
-step
-    .goto Silverpine Forest,52.83,28.58
-    >>Open |cRXP_PICK_Dusty Spellbooks|r. Loot |cRXP_LOOT_Remedy of Arugal|r (Arugal's Folly)
-    .complete -422,1
-    .isOnQuest 422
-    .maxlevel 16
 step << Undead
     .goto Silverpine Forest,45.62,42.60
     >>Talk to |cRXP_FRIENDLY_Karos Razok|r at the Sepulcher
     .turnin 6321 >>Turn in Supplying the Sepulcher << Undead
-    .accept 6323 >>Accept Ride to the Undercity (level 10) << Undead
+    .accept 6323 >>Accept Ride to the Undercity << Undead
     .target Karos Razok
     *Ride to the Undercity: keep it, you turn it in when you go to Gordon Wendham in Undercity
 step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .turnin -422,1 >>Turn in Arugal's Folly
-    .target Dalar Dawnweaver
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
+    .turnin -449 >>Turn in The Deathstalkers' Report
+    .target High Executor Hadrec
+step
+    .goto Silverpine Forest,43.42,40.86
+    >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
+    .accept 3221 >>Accept Speak with Renferrel
+    .target High Executor Hadrec
+    .isQuestTurnedIn 449
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
+    .turnin -3221 >>Turn in Speak with Renferrel
     .turnin -91920,1 >>Turn in Wild Eyes
     .target Apothecary Renferrel
 step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 91921 >>Accept Return to Quinn (Again) (level 10)
+    .accept 91921 >>Accept Return to Quinn (Again)
     .target Apothecary Renferrel
     .isQuestTurnedIn 91920
-step
-    .goto Silverpine Forest,35.34,10.38
-    >>Kill |cRXP_ENEMY_Mist Creeper|r, |cRXP_ENEMY_Moss Stalker|r or |cRXP_ENEMY_Krethis Shadowspinner|r. Loot 6 |cRXP_LOOT_Skittering Blood|r (A Recipe For Death)
-    *A Recipe For Death: keep it, you turn it in when you go to Master Apothecary Faranell in Undercity
-    .complete -447,2
-    .mob Mist Creeper
-    .mob Moss Stalker
-    .mob Krethis Shadowspinner
-    .isOnQuest 447
-    .maxlevel 17
 step
     .goto Silverpine Forest,53.43,12.59
     >>Talk to |cRXP_FRIENDLY_Quinn Yorick|r at the Ivar Patch
@@ -191,7 +200,7 @@ step
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r at the Ivar Patch
-    .accept 425 >>Accept Ivar the Foul (level 10)
+    .accept 425 >>Accept Ivar the Foul
     .target Rane Yorick
     .isQuestTurnedIn 91921
     .maxlevel 17

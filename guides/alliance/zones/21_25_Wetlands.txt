@@ -8,62 +8,15 @@
 #next 26-35 Wetlands (A)
 
 step
-    .goto Wetlands,56.37,40.40
+    .goto Wetlands,10.84,60.43
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Wetlands,56.37,40.40
+    .goto Wetlands,10.84,60.43
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Absent Minded Prospector: from Chief Archaeologist Greywhisker in Darnassus
     *Unrequited Love: from Archaeologist Hollee in Darkshore
     +On my way
-step
-    .goto Wetlands,56.37,40.40
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
-    .accept 275 >>Accept Blisters on the Land
-    .target Rethiel the Greenwarden
-    *Blisters on the Land: needed for quests in Excavation Site: Wetlands
-    *Only if you have done Fire Taboo (277, in the 18-20 guide)
-    .isQuestTurnedIn 277
-    .maxlevel 33
-step
-    .goto Wetlands,38.81,52.39
-    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
-    .accept 299 >>Accept Uncovering the Past (level 22)
-    .target Prospector Whelgar
-    .maxlevel 34
-step
-    .goto Wetlands,38.18,50.89
-    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
-    .accept 294 >>Accept Ormer's Revenge (level 22)
-    .target Ormer Ironbraid
-    .maxlevel 31
-step
-    .goto Wetlands,24.16,48.27
-    >>Kill 10 |cRXP_ENEMY_Mottled Raptor|r (Ormer's Revenge)
-    .complete -294,1
-    .mob Mottled Raptor
-    .isOnQuest 294
-    .maxlevel 31
-step
-    .goto Wetlands,24.22,52.53
-    >>Kill 10 |cRXP_ENEMY_Mottled Screecher|r (Ormer's Revenge)
-    .complete -294,2
-    .mob Mottled Screecher
-    .isOnQuest 294
-    .maxlevel 31
-step
-    .goto Wetlands,11.80,57.99
-    >>Talk to |cRXP_FRIENDLY_Sida|r in Menethil Harbor
-    .accept 470 >>Accept Digging Through the Ooze
-    .target Sida
-    .maxlevel 31
-step
-    .goto Wetlands,10.90,59.64
-    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
-    .accept 288 >>Accept The Third Fleet (level 22)
-    .target First Mate Fitzsimmons
-    .maxlevel 34
 step
     .goto Wetlands,10.84,60.43
     >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, upstairs in the inn
@@ -78,6 +31,74 @@ step
     *Only if you have done The Absent Minded Prospector (942, starts in Darnassus)
     .isQuestTurnedIn 942
     .maxlevel 31
+step
+    .goto Wetlands,11.80,57.99
+    >>Talk to |cRXP_FRIENDLY_Sida|r in Menethil Harbor
+    .accept 470 >>Accept Digging Through the Ooze
+    .target Sida
+    .maxlevel 31
+step
+    .goto Wetlands,11.50,52.17
+    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
+    .turnin -98461,1 >>Turn in Unrequited Love if you have it
+    .accept 305 >>Accept In Search of the Excavation Team
+    .target Tarrel Rockweaver
+step
+    .goto Wetlands,38.91,52.34
+    >>Talk to |cRXP_FRIENDLY_Merrin Rockweaver|r
+    .turnin 305 >>Turn in In Search of the Excavation Team
+    .accept 306 >>Accept In Search of the Excavation Team
+    .target Merrin Rockweaver
+step
+    .goto Wetlands,38.86,52.21
+    >>Open |cRXP_PICK_Flagongut's Fossil|r. Loot |cRXP_LOOT_Flagongut's Fossil|r (The Absent Minded Prospector)
+    .complete -943,2
+    .isOnQuest 943
+    .maxlevel 31
+step
+    .goto Wetlands,44.73,25.38
+    >>At Ironbeard's Tomb: Kill |cRXP_ENEMY_Black Ooze|r, |cRXP_ENEMY_Crimson Ooze|r or |cRXP_ENEMY_Monstrous Ooze|r. Loot |cRXP_LOOT_Sida's Bag|r (Digging Through the Ooze)
+    .complete -470,1
+    .mob Black Ooze
+    .mob Crimson Ooze
+    .mob Monstrous Ooze
+    .isOnQuest 470
+    .maxlevel 31
+step
+    .goto Wetlands,28.85,42.41
+    >>Kill |cRXP_ENEMY_Mottled Scytheclaw|r, |cRXP_ENEMY_Mottled Razormaw|r or |cRXP_ENEMY_Mottled Raptor|r. Loot |cRXP_LOOT_Stone of Relu|r (The Absent Minded Prospector)
+    .complete -943,1
+    .mob Mottled Scytheclaw
+    .mob Mottled Razormaw
+    .mob Mottled Raptor
+    .isOnQuest 943
+    .maxlevel 31
+step
+    .goto Wetlands,11.50,52.17
+    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
+    .turnin 306 >>Turn in In Search of the Excavation Team
+    .target Tarrel Rockweaver
+step
+    .goto Wetlands,11.80,57.99
+    >>Talk to |cRXP_FRIENDLY_Sida|r in Menethil Harbor
+    .turnin -470,1 >>Turn in Digging Through the Ooze
+    .target Sida
+step
+    .goto Wetlands,10.84,60.43
+    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, upstairs in the inn
+    .turnin -943,1 >>Turn in The Absent Minded Prospector
+    .target Archaeologist Flagongut
+    .isOnQuest 943
+step
+    .goto Wetlands,10.90,59.64
+    >>|cRXP_WARN_The next quests are for level 22 and up. If you're lower, do another zone of your level first|r
+    .xp 22
+step
+    .goto Wetlands,10.90,59.64
+    >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
+    .accept 288 >>Accept The Third Fleet
+    .target First Mate Fitzsimmons
+    .maxlevel 34
 step
     .goto Wetlands,10.70,60.95
     >>Buy |cRXP_LOOT_Flagon of Dwarven Honeymead|r from |cRXP_FRIENDLY_Innkeeper Helbrek|r (The Third Fleet)
@@ -100,12 +121,6 @@ step
     *Only if you have done Young Crocolisk Skins (484, in the 18-20 guide)
     .isQuestTurnedIn 484
     .maxlevel 33
-step
-    .goto Wetlands,11.50,52.17
-    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
-    .turnin -98461,1 >>Turn in Unrequited Love if you have it
-    .accept 305 >>Accept In Search of the Excavation Team
-    .target Tarrel Rockweaver
 step
     .goto Wetlands,13.52,41.38
     >>Click |cRXP_PICK_Damaged Crate|r
@@ -137,90 +152,17 @@ step
     .accept 286 >>Accept Return the Statuette
     .isQuestTurnedIn 285
 step
-    .goto Wetlands,19.03,24.79
+    .goto Wetlands,17.67,60.69
     >>Kill |cRXP_ENEMY_Giant Wetlands Crocolisk|r. Loot 6 |cRXP_LOOT_Giant Crocolisk Skin|r (Apprentice's Duties)
     .complete -471,1
     .mob Giant Wetlands Crocolisk
     .isOnQuest 471
     .maxlevel 33
 step
-    .goto Wetlands,23.58,32.00
-    >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
-    .complete -275,1
-    .mob Fen Creeper
-    .isOnQuest 275
-    .maxlevel 33
-step
-    .goto Wetlands,28.85,42.41
-    >>Kill |cRXP_ENEMY_Mottled Scytheclaw|r, |cRXP_ENEMY_Mottled Razormaw|r or |cRXP_ENEMY_Mottled Raptor|r. Loot |cRXP_LOOT_Stone of Relu|r (The Absent Minded Prospector)
-    .complete -943,1
-    .mob Mottled Scytheclaw
-    .mob Mottled Razormaw
-    .mob Mottled Raptor
-    .isOnQuest 943
-    .maxlevel 31
-step
-    .goto Wetlands,34.20,47.60
-    >>In the excavation site: Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Golm Fragment|r (Uncovering the Past)
-    >>In the excavation site: Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Ados Fragment|r (Uncovering the Past)
-    >>In the excavation site: Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Modr Fragment|r (Uncovering the Past)
-    >>In the excavation site: Open |cRXP_PICK_Loose Soil|r. Loot |cRXP_LOOT_Neru Fragment|r (Uncovering the Past)
-    .complete -299,3
-    .complete -299,1
-    .complete -299,2
-    .complete -299,4
-    .isOnQuest 299
-    .maxlevel 34
-step
-    .goto Wetlands,38.18,50.89
-    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
-    .turnin -294,1 >>Turn in Ormer's Revenge
-    .target Ormer Ironbraid
-step
-    .goto Wetlands,38.18,50.89
-    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
-    .accept 295 >>Accept Ormer's Revenge (level 22)
-    .target Ormer Ironbraid
-    .isQuestTurnedIn 294
-    .maxlevel 34
-step
-    .goto Wetlands,38.81,52.39
-    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
-    .turnin -299,1 >>Turn in Uncovering the Past
-    .target Prospector Whelgar
-step
-    .goto Wetlands,38.91,52.34
-    >>Talk to |cRXP_FRIENDLY_Merrin Rockweaver|r
-    .turnin 305 >>Turn in In Search of the Excavation Team
-    .accept 306 >>Accept In Search of the Excavation Team
-    .target Merrin Rockweaver
-step
-    .goto Wetlands,38.86,52.21
-    >>Open |cRXP_PICK_Flagongut's Fossil|r. Loot |cRXP_LOOT_Flagongut's Fossil|r (The Absent Minded Prospector)
-    .complete -943,2
-    .isOnQuest 943
-    .maxlevel 31
-step
-    .goto Wetlands,35.30,49.49
-    >>Kill 10 |cRXP_ENEMY_Mottled Scytheclaw|r (Ormer's Revenge)
-    >>Kill 10 |cRXP_ENEMY_Mottled Razormaw|r (Ormer's Revenge)
-    .complete -295,1
-    .complete -295,2
-    .mob Mottled Scytheclaw
-    .mob Mottled Razormaw
-    .isOnQuest 295
-    .maxlevel 34
-step
     .goto Wetlands,10.90,59.64
     >>Talk to |cRXP_FRIENDLY_First Mate Fitzsimmons|r in Menethil Harbor
     .turnin -288,1 >>Turn in The Third Fleet
     .target First Mate Fitzsimmons
-step
-    .goto Wetlands,10.84,60.43
-    >>Talk to |cRXP_FRIENDLY_Archaeologist Flagongut|r in Menethil Harbor, upstairs in the inn
-    .turnin -943,1 >>Turn in The Absent Minded Prospector
-    .target Archaeologist Flagongut
-    .isOnQuest 943
 step
     .goto Wetlands,8.32,58.57
     >>Talk to |cRXP_FRIENDLY_Karl Boran|r in Menethil Harbor
@@ -247,19 +189,77 @@ step
     .isQuestTurnedIn 471
     .maxlevel 34
 step
-    .goto Wetlands,11.50,52.17
-    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
-    .turnin 306 >>Turn in In Search of the Excavation Team
-    .target Tarrel Rockweaver
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
+    .turnin 98189 >>Turn in Return the Statuette
+    .target Captain Stoutfist
+    .isOnQuest 98189
 step
-    .goto Wetlands,44.73,25.38
-    >>At Ironbeard's Tomb: Kill |cRXP_ENEMY_Black Ooze|r, |cRXP_ENEMY_Crimson Ooze|r or |cRXP_ENEMY_Monstrous Ooze|r. Loot |cRXP_LOOT_Sida's Bag|r (Digging Through the Ooze)
-    .complete -470,1
-    .mob Black Ooze
-    .mob Crimson Ooze
-    .mob Monstrous Ooze
-    .isOnQuest 470
+    .goto Wetlands,9.86,57.49
+    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
+    .accept 98190 >>Accept A Friend of the Family
+    .target Captain Stoutfist
+    *A Friend of the Family: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
+    .isQuestTurnedIn 98189
+step
+    .goto Wetlands,38.81,52.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
+    .accept 299 >>Accept Uncovering the Past
+    .target Prospector Whelgar
+    .maxlevel 34
+step
+    .goto Wetlands,38.18,50.89
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
+    .accept 294 >>Accept Ormer's Revenge
+    .target Ormer Ironbraid
     .maxlevel 31
+step
+    .goto Wetlands,34.20,47.60
+    >>In the excavation site: Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Ados Fragment|r (Uncovering the Past)
+    >>In the excavation site: Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Modr Fragment|r (Uncovering the Past)
+    >>In the excavation site: Open |cRXP_PICK_Ancient Relic|r. Loot |cRXP_LOOT_Golm Fragment|r (Uncovering the Past)
+    >>In the excavation site: Open |cRXP_PICK_Loose Soil|r. Loot |cRXP_LOOT_Neru Fragment|r (Uncovering the Past)
+    .complete -299,1
+    .complete -299,2
+    .complete -299,3
+    .complete -299,4
+    .isOnQuest 299
+    .maxlevel 34
+step
+    .goto Wetlands,24.16,48.27
+    >>Kill 10 |cRXP_ENEMY_Mottled Raptor|r (Ormer's Revenge)
+    .complete -294,1
+    .mob Mottled Raptor
+    .isOnQuest 294
+    .maxlevel 31
+step
+    .goto Wetlands,24.22,52.53
+    >>Kill 10 |cRXP_ENEMY_Mottled Screecher|r (Ormer's Revenge)
+    .complete -294,2
+    .mob Mottled Screecher
+    .isOnQuest 294
+    .maxlevel 31
+step
+    .goto Wetlands,38.81,52.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
+    .turnin -299,1 >>Turn in Uncovering the Past
+    .target Prospector Whelgar
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
+    .accept 275 >>Accept Blisters on the Land
+    .target Rethiel the Greenwarden
+    *Blisters on the Land: needed for quests in Excavation Site: Wetlands
+    *Only if you have done Fire Taboo (277, in the 18-20 guide)
+    .isQuestTurnedIn 277
+    .maxlevel 33
+step
+    .goto Wetlands,54.98,37.16
+    >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
+    .complete -275,1
+    .mob Fen Creeper
+    .isOnQuest 275
+    .maxlevel 33
 step
     .goto Wetlands,61.79,40.10
     >>Kill |cRXP_ENEMY_Lost Whelp|r, |cRXP_ENEMY_Red Whelp|r or |cRXP_ENEMY_Crimson Whelp|r. Loot 8 |cRXP_LOOT_Pristine Crimson Scale|r (Crocs of the Sky)
@@ -278,26 +278,30 @@ step
 step
     .goto Wetlands,38.18,50.89
     >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
-    .turnin -295,1 >>Turn in Ormer's Revenge
+    .turnin -294,1 >>Turn in Ormer's Revenge
     .target Ormer Ironbraid
 step
-    .goto Wetlands,11.80,57.99
-    >>Talk to |cRXP_FRIENDLY_Sida|r in Menethil Harbor
-    .turnin -470,1 >>Turn in Digging Through the Ooze
-    .target Sida
+    .goto Wetlands,38.18,50.89
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
+    .accept 295 >>Accept Ormer's Revenge
+    .target Ormer Ironbraid
+    .isQuestTurnedIn 294
+    .maxlevel 34
 step
-    .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
-    .turnin 98189 >>Turn in Return the Statuette
-    .target Captain Stoutfist
-    .isOnQuest 98189
+    .goto Wetlands,35.30,49.49
+    >>Kill 10 |cRXP_ENEMY_Mottled Scytheclaw|r (Ormer's Revenge)
+    >>Kill 10 |cRXP_ENEMY_Mottled Razormaw|r (Ormer's Revenge)
+    .complete -295,1
+    .complete -295,2
+    .mob Mottled Scytheclaw
+    .mob Mottled Razormaw
+    .isOnQuest 295
+    .maxlevel 34
 step
-    .goto Wetlands,9.86,57.49
-    >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
-    .accept 98190 >>Accept A Friend of the Family
-    .target Captain Stoutfist
-    *A Friend of the Family: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
-    .isQuestTurnedIn 98189
+    .goto Wetlands,38.18,50.89
+    >>Talk to |cRXP_FRIENDLY_Ormer Ironbraid|r at the Whelgar Excavation Site
+    .turnin -295,1 >>Turn in Ormer's Revenge
+    .target Ormer Ironbraid
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor

@@ -37,13 +37,17 @@ step
     .maxlevel 56
 step
     .goto Burning Steppes,65.15,23.91
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
-    .accept 4296 >>Accept Tablet of the Seven (level 50)
+    .accept 4296 >>Accept Tablet of the Seven
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .accept 4726 >>Accept Broodling Essence (level 50)
+    .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
     *Broodling Essence: needed for quests in Blackrock Spire, Scholomance
 step

@@ -41,21 +41,6 @@ step
     .isQuestTurnedIn 119
     .maxlevel 26
 step
-    .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
-    .turnin -144,1 >>Turn in Messenger to Westfall if you have it
-    .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
-    .target Magistrate Solomon
-    .isOnQuest 144,146
-step
-    .goto Redridge Mountains,24.90,44.45
-    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
-    .accept 145 >>Accept Messenger to Darkshire (level 18)
-    .target Magistrate Solomon
-    *Messenger to Darkshire: keep it, you turn it in when you go to Lord Ello Ebonlocke in Duskwood
-    *Only if you have done Messenger to Westfall (144, starts in Westfall)
-    .isQuestTurnedIn 144
-step
     .goto Redridge Mountains,23.38,27.93
     >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot 5 |cRXP_LOOT_Iron Pike|r (The Everstill Bridge)
     >>Kill |cRXP_ENEMY_Redridge Basher|r, |cRXP_ENEMY_Redridge Mystic|r or |cRXP_ENEMY_Redridge Brute|r. Loot 5 |cRXP_LOOT_Iron Rivet|r (The Everstill Bridge)
@@ -77,12 +62,6 @@ step
     .isOnQuest 124
     .maxlevel 26
 step
-    .goto Redridge Mountains,22.63,47.38
-    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r in Lakeshire
-    .accept 127 >>Accept Selling Fish
-    .target Dockmaster Baren
-    .maxlevel 27
-step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
     .turnin -124,1 >>Turn in A Baying of Gnolls
@@ -96,16 +75,41 @@ step
     .isOnQuest 89
 step
     .goto Redridge Mountains,27.05,48.64
+    >>|cRXP_WARN_The next quests are for level 18 and up. If you're lower, do another zone of your level first|r
+    .xp 18
+step
+    .goto Redridge Mountains,27.05,48.64
     >>Talk to |cRXP_FRIENDLY_Foreman Oslow|r in Lakeshire
     .accept 98386 >>Accept Alther's Mill
     .target Foreman Oslow
     .isQuestTurnedIn 89
     .maxlevel 27
 step
+    .goto Redridge Mountains,22.63,47.38
+    >>Talk to |cRXP_FRIENDLY_Dockmaster Baren|r in Lakeshire
+    .accept 127 >>Accept Selling Fish
+    .target Dockmaster Baren
+    .maxlevel 27
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
+    .turnin -144,1 >>Turn in Messenger to Westfall if you have it
+    .turnin -146,1 >>Turn in Messenger to Darkshire if you have it
+    .target Magistrate Solomon
+    .isOnQuest 144,146
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
+    .accept 145 >>Accept Messenger to Darkshire
+    .target Magistrate Solomon
+    *Messenger to Darkshire: keep it, you turn it in when you go to Lord Ello Ebonlocke in Duskwood
+    *Only if you have done Messenger to Westfall (144, starts in Westfall)
+    .isQuestTurnedIn 144
+step
     .goto Redridge Mountains,28.41,48.97
     >>Talk to |cRXP_FRIENDLY_Marshal Marris|r in Lakeshire
-    .accept 20 >>Accept Blackrock Menace (level 18)
-    .accept 98387 >>Accept Blackrock Blockade (level 18)
+    .accept 20 >>Accept Blackrock Menace
+    .accept 98387 >>Accept Blackrock Blockade
     .target Marshal Marris
     .maxlevel 27
 step

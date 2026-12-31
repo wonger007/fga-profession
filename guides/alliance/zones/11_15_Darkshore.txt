@@ -8,21 +8,14 @@
 #next 16-20 Darkshore (A)
 
 step
-    .goto Darkshore,41.96,28.62
+    .goto Darkshore,39.37,43.48
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto Darkshore,41.96,28.62
+    .goto Darkshore,39.37,43.48
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Business in Auberdine: from Borgus Steelhand in Stormwind City
     +On my way
-step
-    .goto Darkshore,41.96,28.62
-    >>Click |cRXP_PICK_Buzzbox 411|r
-    .accept 1002 >>Accept Buzzbox 323
-    *Only if you have done Buzzbox 411 (1001, in the 9-10 guide)
-    .isQuestTurnedIn 1001
-    .maxlevel 20
 step
     .goto Darkshore,39.37,43.48
     >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
@@ -36,16 +29,16 @@ step
     .target Tharnariun Treetender
     .maxlevel 20
 step
-    .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
-    .accept 4811 >>Accept The Red Crystal (level 12)
-    .target Sentinel Glynda Nal'Shea
-    .maxlevel 20
-step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .accept 3524 >>Accept Washed Ashore
     .target Gwennyth Bly'Leggonde
+    .maxlevel 18
+step
+    .goto Darkshore,36.37,50.92
+    >>Just south of Auberdine: Open |cRXP_PICK_Beached Sea Creature|r. Loot |cRXP_LOOT_Sea Creature Bones|r (Washed Ashore)
+    .complete -3524,1
+    .isOnQuest 3524
     .maxlevel 18
 step
     .goto Darkshore,39.86,53.89
@@ -53,63 +46,6 @@ step
     .complete -984,1
     .isOnQuest 984
     .maxlevel 20
-step
-    .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
-    .turnin -984,1 >>Turn in How Big a Threat?
-    .target Terenthis
-step
-    .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
-    .accept 985 >>Accept How Big a Threat?
-    .target Terenthis
-    .isQuestTurnedIn 984
-    .maxlevel 20
-step
-    .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
-    .accept 4761 >>Accept Thundris Windweaver
-    .target Terenthis
-    .isQuestTurnedIn 984
-step
-    .goto Darkshore,47.24,48.68
-    >>Locate the large, red crystal on Darkshore's eastern mountain range (The Red Crystal)
-    >>Along Darkshore's eastern mountain range: Go to |cRXP_PICK_Mysterious Red Crystal|r and do what the quest asks (The Red Crystal)
-    .complete -4811,1
-    .complete -4811,2
-    .isOnQuest 4811
-    .maxlevel 20
-step
-    .goto Darkshore,44.59,55.68
-    >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot 6 |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
-    .complete -1002,1
-    .mob Moonstalker Runt
-    .isOnQuest 1002
-    .maxlevel 20
-step
-    .goto Darkshore,39.21,59.71
-    >>Go to |cRXP_PICK_Rabid Thistle Bear|r and do what the quest asks (Plagued Lands)
-    .complete -2118,1
-    .use 7586
-    .target Rabid Thistle Bear
-    .isOnQuest 2118
-    .maxlevel 20
-step
-    .goto Darkshore,39.94,54.61
-    >>Kill 5 |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
-    >>Kill 8 |cRXP_ENEMY_Blackwood Pathfinder|r (How Big a Threat?)
-    .complete -985,2
-    .complete -985,1
-    .mob Blackwood Windtalker
-    .mob Blackwood Pathfinder
-    .isOnQuest 985
-    .maxlevel 20
-step
-    .goto Darkshore,36.37,50.92
-    >>Just south of Auberdine: Open |cRXP_PICK_Beached Sea Creature|r. Loot |cRXP_LOOT_Sea Creature Bones|r (Washed Ashore)
-    .complete -3524,1
-    .isOnQuest 3524
-    .maxlevel 18
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
@@ -129,41 +65,147 @@ step
     .target Gubber Blump
     .maxlevel 20
 step
-    .goto Darkshore,35.71,44.68
-    >>Bring 6 |cRXP_LOOT_Darkshore Grouper|r: from the auction house, a vendor or a profession (The Family and the Fishing Pole)
-    .complete -1141,1
-    .isOnQuest 1141
-    .maxlevel 20
-step
     .goto Darkshore,31.82,46.31
     >>In the waters west of Auberdine: Open |cRXP_PICK_Skeletal Sea Turtle|r. Loot |cRXP_LOOT_Sea Turtle Remains|r (Washed Ashore)
     .complete -4681,1
     .isOnQuest 4681
     .maxlevel 20
 step
+    .goto Darkshore,35.71,44.68
+    >>Bring 6 |cRXP_LOOT_Darkshore Grouper|r: from the auction house, a vendor or a profession (The Family and the Fishing Pole)
+    .complete -1141,1
+    .isOnQuest 1141
+    .maxlevel 20
+step
+    .goto Darkshore,36.10,44.93
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
+    .turnin -1141,1 >>Turn in The Family and the Fishing Pole
+    .target Gubber Blump
+step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin -4681,1 >>Turn in Washed Ashore
     .target Gwennyth Bly'Leggonde
 step
-    .goto Darkshore,37.70,43.41
-    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
-    .turnin -4811,1 >>Turn in The Red Crystal
-    .target Sentinel Glynda Nal'Shea
+    .goto Darkshore,39.37,43.48
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
+    .turnin -984,1 >>Turn in How Big a Threat?
+    .target Terenthis
+step
+    .goto Darkshore,39.37,43.48
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
+    .accept 985 >>Accept How Big a Threat?
+    .target Terenthis
+    .isQuestTurnedIn 984
+    .maxlevel 20
+step
+    .goto Darkshore,41.96,28.62
+    >>Click |cRXP_PICK_Buzzbox 411|r
+    .accept 1002 >>Accept Buzzbox 323
+    *Only if you have done Buzzbox 411 (1001, in the 9-10 guide)
+    .isQuestTurnedIn 1001
+    .maxlevel 20
+step
+    .goto Darkshore,41.93,31.53
+    >>Click |cRXP_PICK_Beached Sea Creature|r
+    .accept 4723 >>Accept Beached Sea Creature
+    .isQuestTurnedIn 4681
+step
+    .goto Darkshore,44.59,55.68
+    >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot 6 |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
+    .complete -1002,1
+    .mob Moonstalker Runt
+    .isOnQuest 1002
+    .maxlevel 20
+step
+    .goto Darkshore,39.21,59.71
+    >>Go to |cRXP_PICK_Rabid Thistle Bear|r and do what the quest asks (Plagued Lands)
+    .complete -2118,1
+    .use 7586
+    .target Rabid Thistle Bear
+    .isOnQuest 2118
+    .maxlevel 20
+step
+    .goto Darkshore,37.09,62.18
+    >>Click |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4722 >>Accept Beached Sea Turtle
+    .isQuestTurnedIn 4681
+step
+    .goto Darkshore,39.94,54.61
+    >>Kill 5 |cRXP_ENEMY_Blackwood Windtalker|r (How Big a Threat?)
+    >>Kill 8 |cRXP_ENEMY_Blackwood Pathfinder|r (How Big a Threat?)
+    .complete -985,2
+    .complete -985,1
+    .mob Blackwood Windtalker
+    .mob Blackwood Pathfinder
+    .isOnQuest 985
+    .maxlevel 20
+step
+    .goto Darkshore,36.62,45.59
+    >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
+    .turnin -4722 >>Turn in Beached Sea Turtle
+    .turnin -4723 >>Turn in Beached Sea Creature
+    .target Gwennyth Bly'Leggonde
+step
+    .goto Darkshore,38.84,43.42
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
+    .turnin -2118,1 >>Turn in Plagued Lands
+    .target Tharnariun Treetender
+step
+    .goto Darkshore,39.37,43.48
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
+    .turnin -985,1 >>Turn in How Big a Threat?
+    .target Terenthis
+step
+    .goto Darkshore,51.29,24.57
+    >>Click |cRXP_PICK_Buzzbox 323|r
+    .turnin -1002,1 >>Turn in Buzzbox 323
+    .isOnQuest 1002
+step
+    .goto Darkshore,51.29,24.57
+    >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Darkshore,51.29,24.57
+    >>Click |cRXP_PICK_Buzzbox 323|r
+    .accept 1003 >>Accept Buzzbox 525
+    .isQuestTurnedIn 1002
+    .maxlevel 22
+step
+    .goto Darkshore,53.11,18.08
+    >>Click |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4727 >>Accept Beached Sea Turtle
+    .isQuestTurnedIn 4681
+step
+    .goto Darkshore,44.19,20.60
+    >>Click |cRXP_PICK_Beached Sea Turtle|r
+    .accept 4725 >>Accept Beached Sea Turtle
+    .isQuestTurnedIn 4681
+step
+    .goto Darkshore,39.37,43.48
+    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
+    .accept 4761 >>Accept Thundris Windweaver
+    .target Terenthis
+    .isQuestTurnedIn 984
+step
+    .goto Darkshore,38.84,43.42
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
+    .accept 2138 >>Accept Cleansing of the Infected
+    .target Tharnariun Treetender
+    .isQuestTurnedIn 2118
+    .maxlevel 22
 step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
-    .accept 4812 >>Accept As Water Cascades (level 12)
+    .accept 4811 >>Accept The Red Crystal
     .target Sentinel Glynda Nal'Shea
-    .isQuestTurnedIn 4811
     .maxlevel 20
 step
-    .goto Darkshore,37.78,44.03
-    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r. You need |cRXP_LOOT_Empty Water Tube|r for this, which the quest gives you (As Water Cascades)
-    .complete -4812,1
-    .use 14338
-    .isOnQuest 4812
-    .maxlevel 20
+    .goto Darkshore,35.74,43.71
+    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r in Auberdine
+    .accept 963 >>Accept For Love Eternal
+    .target Cerellean Whiteclaw
+    .maxlevel 22
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
@@ -177,32 +219,6 @@ step
     .isQuestTurnedIn 4761
     .maxlevel 21
 step
-    .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
-    .turnin -2118,1 >>Turn in Plagued Lands
-    .target Tharnariun Treetender
-step
-    .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
-    .accept 2138 >>Accept Cleansing of the Infected
-    .target Tharnariun Treetender
-    .isQuestTurnedIn 2118
-    .maxlevel 22
-step
-    .goto Darkshore,39.37,43.48
-    >>Talk to |cRXP_FRIENDLY_Terenthis|r in Auberdine
-    .turnin -985,1 >>Turn in How Big a Threat?
-    .target Terenthis
-step
-    .goto Darkshore,47.32,48.68
-    >>Click |cRXP_PICK_Mysterious Red Crystal|r
-    .turnin -4812,1 >>Turn in As Water Cascades
-step
-    .goto Darkshore,47.32,48.68
-    >>Click |cRXP_PICK_Mysterious Red Crystal|r
-    .accept 4813 >>Accept The Fragments Within (level 12)
-    .isQuestTurnedIn 4812
-step
     .goto Darkshore,50.84,25.63
     >>At the first waterfall along the Cliffspring River: Open |cRXP_PICK_Cliffspring River Waterfall|r. Loot |cRXP_LOOT_Cliffspring River Sample|r. You need |cRXP_LOOT_Empty Sampling Tube|r for this, which the quest gives you (The Cliffspring River)
     .complete -4762,1
@@ -210,62 +226,27 @@ step
     .isOnQuest 4762
     .maxlevel 21
 step
-    .goto Darkshore,51.29,24.57
-    >>Click |cRXP_PICK_Buzzbox 323|r
-    .turnin -1002,1 >>Turn in Buzzbox 323
-    .isOnQuest 1002
+    .goto Darkshore,47.32,48.68
+    >>Along Darkshore's eastern mountain range: Go to |cRXP_PICK_Mysterious Red Crystal|r and do what the quest asks (The Red Crystal)
+    >>Locate the large, red crystal on Darkshore's eastern mountain range (The Red Crystal)
+    .complete -4811,1
+    .complete -4811,2
+    .isOnQuest 4811
+    .maxlevel 20
 step
-    .goto Darkshore,51.29,24.57
-    >>Click |cRXP_PICK_Buzzbox 323|r
-    .accept 1003 >>Accept Buzzbox 525
-    .isQuestTurnedIn 1002
+    .goto Darkshore,41.81,60.73
+    >>Kill |cRXP_ENEMY_Anaya Dawnrunner|r. Loot |cRXP_LOOT_Anaya's Pendant|r (For Love Eternal)
+    .complete -963,1
+    .mob Anaya Dawnrunner
+    .isOnQuest 963
     .maxlevel 22
 step
-    .goto Darkshore,53.11,18.08
-    >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4727 >>Accept Beached Sea Turtle (level 12)
-    .isQuestTurnedIn 4681
-step
-    .goto Darkshore,44.19,20.60
-    >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4725 >>Accept Beached Sea Turtle (level 12)
-    .isQuestTurnedIn 4681
-step
-    .goto Darkshore,41.93,31.53
-    >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4723 >>Accept Beached Sea Creature
-    .isQuestTurnedIn 4681
-step
-    .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin -4762,1 >>Turn in The Cliffspring River
-    .target Thundris Windweaver
-step
-    .goto Darkshore,35.74,43.71
-    >>Talk to |cRXP_FRIENDLY_Cerellean Whiteclaw|r in Auberdine
-    .accept 963 >>Accept For Love Eternal
-    .target Cerellean Whiteclaw
+    .goto Darkshore,38.66,72.84
+    >>Kill 20 |cRXP_ENEMY_Rabid Thistle Bear|r (Cleansing of the Infected)
+    .complete -2138,1
+    .mob Rabid Thistle Bear
+    .isOnQuest 2138
     .maxlevel 22
-step
-    .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
-    .turnin -1141,1 >>Turn in The Family and the Fishing Pole
-    .target Gubber Blump
-step
-    .goto Darkshore,37.09,62.18
-    >>Click |cRXP_PICK_Beached Sea Turtle|r
-    .accept 4722 >>Accept Beached Sea Turtle
-    .isQuestTurnedIn 4681
-step
-    .goto Darkshore,36.01,70.88
-    >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4728 >>Accept Beached Sea Creature (level 12)
-    .isQuestTurnedIn 4681
-step
-    .goto Darkshore,32.69,80.79
-    >>Click |cRXP_PICK_Beached Sea Creature|r
-    .accept 4730 >>Accept Beached Sea Creature (level 12)
-    .isQuestTurnedIn 4681
 step
     .goto Darkshore,39.30,81.36
     >>Kill |cRXP_ENEMY_Grizzled Thistle Bear|r. Loot 4 |cRXP_LOOT_Grizzled Scalp|r (Buzzbox 525)
@@ -273,6 +254,11 @@ step
     .mob Grizzled Thistle Bear
     .isOnQuest 1003
     .maxlevel 22
+step
+    .goto Darkshore,41.39,80.56
+    >>Click |cRXP_PICK_Buzzbox 525|r
+    .turnin -1003,1 >>Turn in Buzzbox 525
+    .isOnQuest 1003
 step
     .goto Darkshore,45.94,90.29
     >>Talk to |cRXP_FRIENDLY_Sentinel Aynasha|r
@@ -287,33 +273,22 @@ step
     .isOnQuest 5713
     .maxlevel 21
 step
-    .goto Darkshore,41.39,80.56
-    >>Click |cRXP_PICK_Buzzbox 525|r
-    .turnin -1003,1 >>Turn in Buzzbox 525
-    .isOnQuest 1003
+    .goto Darkshore,32.69,80.79
+    >>Click |cRXP_PICK_Beached Sea Creature|r
+    .accept 4730 >>Accept Beached Sea Creature
+    .isQuestTurnedIn 4681
 step
-    .goto Darkshore,38.66,72.84
-    >>Kill 20 |cRXP_ENEMY_Rabid Thistle Bear|r (Cleansing of the Infected)
-    .complete -2138,1
-    .mob Rabid Thistle Bear
-    .isOnQuest 2138
-    .maxlevel 22
-step
-    .goto Darkshore,41.81,60.73
-    >>Kill |cRXP_ENEMY_Anaya Dawnrunner|r. Loot |cRXP_LOOT_Anaya's Pendant|r (For Love Eternal)
-    .complete -963,1
-    .mob Anaya Dawnrunner
-    .isOnQuest 963
-    .maxlevel 22
+    .goto Darkshore,36.01,70.88
+    >>Click |cRXP_PICK_Beached Sea Creature|r
+    .accept 4728 >>Accept Beached Sea Creature
+    .isQuestTurnedIn 4681
 step
     .goto Darkshore,36.62,45.59
     >>Talk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r in Auberdine
     .turnin -4725 >>Turn in Beached Sea Turtle
-    .turnin -4723 >>Turn in Beached Sea Creature
     .turnin -4727 >>Turn in Beached Sea Turtle
-    .turnin -4728 >>Turn in Beached Sea Creature
-    .turnin -4722 >>Turn in Beached Sea Turtle
     .turnin -4730 >>Turn in Beached Sea Creature
+    .turnin -4728 >>Turn in Beached Sea Creature
     .target Gwennyth Bly'Leggonde
 step
     .goto Darkshore,35.74,43.71
@@ -323,48 +298,50 @@ step
 step
     .goto Darkshore,37.70,43.41
     >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
-    .turnin -4813 >>Turn in The Fragments Within
+    .turnin -4811,1 >>Turn in The Red Crystal
     .target Sentinel Glynda Nal'Shea
+step
+    .goto Darkshore,37.70,43.41
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
+    .accept 4812 >>Accept As Water Cascades
+    .target Sentinel Glynda Nal'Shea
+    .isQuestTurnedIn 4811
+    .maxlevel 20
+step
+    .goto Darkshore,37.78,44.03
+    >>Open |cRXP_PICK_Auberdine Moonwell|r. Loot |cRXP_LOOT_Moonwell Water Tube|r. You need |cRXP_LOOT_Empty Water Tube|r for this, which the quest gives you (As Water Cascades)
+    .complete -4812,1
+    .use 14338
+    .isOnQuest 4812
+    .maxlevel 20
+step
+    .goto Darkshore,47.32,48.68
+    >>Click |cRXP_PICK_Mysterious Red Crystal|r
+    .turnin -4812,1 >>Turn in As Water Cascades
+step
+    .goto Darkshore,47.32,48.68
+    >>Click |cRXP_PICK_Mysterious Red Crystal|r
+    .accept 4813 >>Accept The Fragments Within
+    .isQuestTurnedIn 4812
 step
     .goto Darkshore,38.84,43.42
     >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
     .turnin -2138,1 >>Turn in Cleansing of the Infected
     .target Tharnariun Treetender
 step
-    .goto Darkshore,38.84,43.42
-    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
-    .xp 14
-step
-    .goto Darkshore,38.84,43.42
-    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
-    .accept 2139 >>Accept Tharnariun's Hope
-    .target Tharnariun Treetender
-    .isQuestTurnedIn 2138
-    .maxlevel 24
-step
-    .goto Darkshore,39.05,43.55
-    >>Talk to |cRXP_FRIENDLY_Sentinel Elissa Starbreeze|r in Auberdine, upstairs
-    .accept 965 >>Accept The Tower of Althalaxx
-    .target Sentinel Elissa Starbreeze
-step
-    .goto Darkshore,37.32,43.64
-    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
-    .accept 947 >>Accept Cave Mushrooms
-    .target Barithras Moonshade
-    .maxlevel 23
-step
-    .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
-    .accept 1138 >>Accept Fruit of the Sea (level 15)
-    .target Gubber Blump
-    .maxlevel 23
+    .goto Darkshore,37.70,43.41
+    >>Talk to |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r in Auberdine
+    .turnin -4813 >>Turn in The Fragments Within
+    .target Sentinel Glynda Nal'Shea
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .accept 4763 >>Accept The Blackwood Corrupted (level 15)
+    .turnin -4762,1 >>Turn in The Cliffspring River
     .target Thundris Windweaver
-    .isQuestTurnedIn 4762
-    .maxlevel 24
+step
+    .goto Darkshore,37.40,40.13
+    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
@@ -385,6 +362,175 @@ step
     .target Gorbold Steelhand
     .maxlevel 23
 step
+    .goto Darkshore,37.32,43.64
+    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
+    .accept 947 >>Accept Cave Mushrooms
+    .target Barithras Moonshade
+    .maxlevel 23
+step
+    .goto Darkshore,55.58,36.05
+    >>Open |cRXP_PICK_Death Cap|r. Loot |cRXP_LOOT_Death Cap|r (Cave Mushrooms)
+    >>Open |cRXP_PICK_Scaber Stalk|r. Loot 5 |cRXP_LOOT_Scaber Stalk|r (Cave Mushrooms)
+    .complete -947,2
+    .complete -947,1
+    .isOnQuest 947
+    .maxlevel 23
+step
+    .goto Darkshore,39.63,27.46
+    >>Aboard the wreckage of the ships: Open |cRXP_PICK_Mist Veil's Lockbox|r. Loot |cRXP_LOOT_Mist Veil's Lockbox|r (Deep Ocean, Vast Sea)
+    .complete -982,2
+    .isOnQuest 982
+    .maxlevel 23
+step
+    .goto Darkshore,38.24,28.80
+    >>Aboard the wreckage of the ships: Open |cRXP_PICK_Silver Dawning's Lockbox|r. Loot |cRXP_LOOT_Silver Dawning's Lockbox|r (Deep Ocean, Vast Sea)
+    .complete -982,1
+    .isOnQuest 982
+    .maxlevel 23
+step
+    .goto Darkshore,38.11,41.17
+    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r in Auberdine
+    .turnin -982,1 >>Turn in Deep Ocean, Vast Sea
+    .target Gorbold Steelhand
+step
+    .goto Darkshore,37.32,43.64
+    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
+    .turnin -947,1 >>Turn in Cave Mushrooms
+    .target Barithras Moonshade
+step
+    .goto Darkshore,37.32,43.64
+    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
+    .accept 948 >>Accept Onu
+    .target Barithras Moonshade
+    .isQuestTurnedIn 947
+step
+    .goto Darkshore,43.55,76.29
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
+    .turnin -948 >>Turn in Onu
+    .turnin -952,1 >>Turn in Grove of the Ancients if you have it
+    .target Onu
+step
+    .goto Darkshore,43.55,76.29
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
+    .accept 944 >>Accept The Master's Glaive
+    .target Onu
+    .isQuestTurnedIn 948
+    .maxlevel 23
+step
+    .goto Darkshore,38.48,86.45
+    >>Enter the Master's Glaive (The Master's Glaive)
+    .complete -944,1
+    .use 5251
+    .isOnQuest 944
+    .maxlevel 23
+step
+    .goto Darkshore,38.60,86.20
+    >>Click |cRXP_PICK_Scrying Bowl|r
+    .turnin -944,1 >>Turn in The Master's Glaive
+step
+    .goto Darkshore,38.60,86.20
+    >>Click |cRXP_PICK_Scrying Bowl|r
+    .accept 949 >>Accept The Twilight Camp
+    .isQuestTurnedIn 944
+step
+    .goto Darkshore,38.54,86.05
+    >>Click |cRXP_PICK_Twilight Tome|r
+    .turnin -949 >>Turn in The Twilight Camp
+step
+    .goto Darkshore,38.54,86.05
+    >>Click |cRXP_PICK_Twilight Tome|r
+    .accept 98042 >>Accept It's All Fun and Games Until...
+    .isQuestTurnedIn 949
+    .maxlevel 23
+step
+    .goto Darkshore,38.54,86.05
+    >>Click |cRXP_PICK_Twilight Tome|r
+    .accept 950 >>Accept Return to Onu
+    .isQuestTurnedIn 949
+step
+    .goto Darkshore,38.55,86.28
+    >>At the Master's Glaive: Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r. Loot |cRXP_LOOT_Peerless Eye|r (It's All Fun and Games Until...)
+    .complete -98042,1
+    .mob Twilight Thug
+    .mob Twilight Disciple
+    .isOnQuest 98042
+    .maxlevel 23
+step
+    .goto Darkshore,43.55,76.29
+    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
+    .turnin -950 >>Turn in Return to Onu
+    .target Onu
+step
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin -98042,1 >>Turn in It's All Fun and Games Until...
+    .target Thundris Windweaver
+step
+    .goto Darkshore,37.40,40.13
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
+step
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .accept 4763 >>Accept The Blackwood Corrupted
+    .target Thundris Windweaver
+    .isQuestTurnedIn 4762
+    .maxlevel 24
+step
+    .goto Darkshore,38.84,43.42
+    >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
+    .accept 2139 >>Accept Tharnariun's Hope
+    .target Tharnariun Treetender
+    .isQuestTurnedIn 2138
+    .maxlevel 24
+step
+    .goto Darkshore,39.05,43.55
+    >>Talk to |cRXP_FRIENDLY_Sentinel Elissa Starbreeze|r in Auberdine, upstairs
+    .accept 965 >>Accept The Tower of Althalaxx
+    .target Sentinel Elissa Starbreeze
+step
+    .goto Darkshore,37.22,44.22
+    >>Click |cRXP_PICK_WANTED: Murkdeep!|r
+    .accept 4740 >>Accept WANTED: Murkdeep!
+    .maxlevel 24
+step
+    .goto Darkshore,36.10,44.93
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
+    .accept 1138 >>Accept Fruit of the Sea
+    .target Gubber Blump
+    .maxlevel 23
+step
+    .goto Darkshore,36.44,76.51
+    >>At the murloc huts south of Auberdine along the water: Kill |cRXP_ENEMY_Murkdeep|r (WANTED: Murkdeep!)
+    *WANTED: Murkdeep!: Murkdeep is level 19. Bring help, or come back at level 17
+    .complete -4740,1
+    .mob Murkdeep
+    .isOnQuest 4740
+    .maxlevel 24
+step
+    .goto Darkshore,38.55,86.28
+    >>Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r until you get |cRXP_LOOT_Book: The Powers Below|r, then use it to start the quest
+    .mob Twilight Thug
+    .mob Twilight Disciple
+    .collect 5352,1,968
+    .use 5352
+    .accept 968 >>Accept The Powers Below
+    *The Powers Below: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
+    .maxlevel 24
+step
+    .goto Darkshore,38.64,87.33
+    >>Talk to |cRXP_FRIENDLY_Therylune|r
+    .accept 945 >>Accept Therylune's Escape
+    .target Therylune
+    .maxlevel 24
+step
+    .goto Darkshore,40.51,87.08
+    >>Escort Therylune away from the Master's Glaive (Therylune's Escape)
+    *Therylune's Escape: keep it, you turn it in when you go to Therysil in Ashenvale
+    .complete -945,1
+    .isOnQuest 945
+    .maxlevel 24
+step
     .goto Darkshore,51.48,38.26
     >>Kill |cRXP_ENEMY_Den Mother|r (Tharnariun's Hope)
     .complete -2139,1
@@ -398,14 +544,6 @@ step
     .use 12346
     .isOnQuest 4763
     .maxlevel 24
-step
-    .goto Darkshore,55.58,36.05
-    >>Open |cRXP_PICK_Death Cap|r. Loot |cRXP_LOOT_Death Cap|r (Cave Mushrooms)
-    >>Open |cRXP_PICK_Scaber Stalk|r. Loot 5 |cRXP_LOOT_Scaber Stalk|r (Cave Mushrooms)
-    .complete -947,2
-    .complete -947,1
-    .isOnQuest 947
-    .maxlevel 23
 step
     .goto Darkshore,54.97,24.89
     >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
@@ -445,131 +583,10 @@ step
     .isOnQuest 1138
     .maxlevel 23
 step
-    .goto Darkshore,39.63,27.46
-    >>Aboard the wreckage of the ships: Open |cRXP_PICK_Mist Veil's Lockbox|r. Loot |cRXP_LOOT_Mist Veil's Lockbox|r (Deep Ocean, Vast Sea)
-    .complete -982,2
-    .isOnQuest 982
-    .maxlevel 23
-step
-    .goto Darkshore,38.24,28.80
-    >>Aboard the wreckage of the ships: Open |cRXP_PICK_Silver Dawning's Lockbox|r. Loot |cRXP_LOOT_Silver Dawning's Lockbox|r (Deep Ocean, Vast Sea)
-    .complete -982,1
-    .isOnQuest 982
-    .maxlevel 23
-step
-    .goto Darkshore,38.11,41.17
-    >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r in Auberdine
-    .turnin -982,1 >>Turn in Deep Ocean, Vast Sea
-    .target Gorbold Steelhand
-step
-    .goto Darkshore,37.32,43.64
-    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
-    .turnin -947,1 >>Turn in Cave Mushrooms
-    .target Barithras Moonshade
-step
-    .goto Darkshore,37.32,43.64
-    >>Talk to |cRXP_FRIENDLY_Barithras Moonshade|r in Auberdine
-    .accept 948 >>Accept Onu
-    .target Barithras Moonshade
-    .isQuestTurnedIn 947
-step
-    .goto Darkshore,37.22,44.22
-    >>Click |cRXP_PICK_WANTED: Murkdeep!|r
-    .accept 4740 >>Accept WANTED: Murkdeep! (level 15)
-    .maxlevel 24
-step
-    .goto Darkshore,36.10,44.93
-    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
-    .turnin -1138,1 >>Turn in Fruit of the Sea
-    .target Gubber Blump
-step
-    .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
-    .turnin -952,1 >>Turn in Grove of the Ancients if you have it
-    .turnin -948 >>Turn in Onu
-    .target Onu
-step
-    .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
-    .accept 944 >>Accept The Master's Glaive
-    .target Onu
-    .isQuestTurnedIn 948
-    .maxlevel 23
-step
-    .goto Darkshore,36.44,76.51
-    >>At the murloc huts south of Auberdine along the water: Kill |cRXP_ENEMY_Murkdeep|r (WANTED: Murkdeep!)
-    *WANTED: Murkdeep!: Murkdeep is level 19. Bring help, or come back at level 17
-    .complete -4740,1
-    .mob Murkdeep
-    .isOnQuest 4740
-    .maxlevel 24
-step
-    .goto Darkshore,38.48,86.45
-    >>Enter the Master's Glaive (The Master's Glaive)
-    .complete -944,1
-    .use 5251
-    .isOnQuest 944
-    .maxlevel 23
-step
-    .goto Darkshore,38.60,86.20
-    >>Click |cRXP_PICK_Scrying Bowl|r
-    .turnin -944,1 >>Turn in The Master's Glaive
-step
-    .goto Darkshore,38.60,86.20
-    >>Click |cRXP_PICK_Scrying Bowl|r
-    .accept 949 >>Accept The Twilight Camp
-    .isQuestTurnedIn 944
-step
-    .goto Darkshore,38.54,86.05
-    >>Click |cRXP_PICK_Twilight Tome|r
-    .turnin -949 >>Turn in The Twilight Camp
-step
-    .goto Darkshore,38.54,86.05
-    >>Click |cRXP_PICK_Twilight Tome|r
-    .accept 98042 >>Accept It's All Fun and Games Until...
-    .isQuestTurnedIn 949
-    .maxlevel 23
-step
-    .goto Darkshore,38.54,86.05
-    >>Click |cRXP_PICK_Twilight Tome|r
-    .accept 950 >>Accept Return to Onu
-    .isQuestTurnedIn 949
-step
-    .goto Darkshore,38.55,86.28
-    >>Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r until you get |cRXP_LOOT_Book: The Powers Below|r, then use it to start the quest
-    .mob Twilight Thug
-    .mob Twilight Disciple
-    .collect 5352,1,968
-    .use 5352
-    .accept 968 >>Accept The Powers Below
-    *The Powers Below: keep it, you turn it in when you go to Gerrig Bonegrip in Ironforge
-    .maxlevel 24
-step
-    .goto Darkshore,38.55,86.28
-    >>At the Master's Glaive: Kill |cRXP_ENEMY_Twilight Thug|r or |cRXP_ENEMY_Twilight Disciple|r. Loot |cRXP_LOOT_Peerless Eye|r (It's All Fun and Games Until...)
-    .complete -98042,1
-    .mob Twilight Thug
-    .mob Twilight Disciple
-    .isOnQuest 98042
-    .maxlevel 23
-step
-    .goto Darkshore,38.64,87.33
-    >>Talk to |cRXP_FRIENDLY_Therylune|r
-    .accept 945 >>Accept Therylune's Escape
-    .target Therylune
-    .maxlevel 24
-step
-    .goto Darkshore,40.51,87.08
-    >>Escort Therylune away from the Master's Glaive (Therylune's Escape)
-    *Therylune's Escape: keep it, you turn it in when you go to Therysil in Ashenvale
-    .complete -945,1
-    .isOnQuest 945
-    .maxlevel 24
-step
-    .goto Darkshore,43.55,76.29
-    >>Talk to |cRXP_FRIENDLY_Onu|r at the Grove of the Ancients
-    .turnin -950 >>Turn in Return to Onu
-    .target Onu
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin -4763,1 >>Turn in The Blackwood Corrupted
+    .target Thundris Windweaver
 step
     .goto Darkshore,38.84,43.42
     >>Talk to |cRXP_FRIENDLY_Tharnariun Treetender|r in Auberdine
@@ -581,8 +598,7 @@ step
     .turnin -4740,1 >>Turn in WANTED: Murkdeep!
     .target Sentinel Glynda Nal'Shea
 step
-    .goto Darkshore,37.40,40.13
-    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin -4763,1 >>Turn in The Blackwood Corrupted
-    .turnin -98042,1 >>Turn in It's All Fun and Games Until...
-    .target Thundris Windweaver
+    .goto Darkshore,36.10,44.93
+    >>Talk to |cRXP_FRIENDLY_Gubber Blump|r in Auberdine
+    .turnin -1138,1 >>Turn in Fruit of the Sea
+    .target Gubber Blump

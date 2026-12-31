@@ -31,17 +31,12 @@ step
     *Bad Medicine: needed for quests in The Drowned City
     .maxlevel 42
 step
-    .goto Stranglethorn Vale,37.74,3.30
+    .goto Stranglethorn Vale,35.62,10.62
     >>Bring 7 |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
     *The arrow points to your next stop
     .complete -204,1
     .isOnQuest 204
     .maxlevel 42
-step
-    .goto Stranglethorn Vale,37.74,3.30
-    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r at the Rebel Camp
-    .accept 210 >>Accept Krazek's Cookery (level 32)
-    .target Corporal Kaleb
 step
     .goto Stranglethorn Vale,35.62,10.62
     >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
@@ -49,13 +44,6 @@ step
     .target Ajeck Rouack
     *Only if you have done Tiger Mastery (186, in the 27-30 guide)
     .isQuestTurnedIn 186
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,33.53,18.31
-    >>Kill 10 |cRXP_ENEMY_Elder Stranglethorn Tiger|r (Tiger Mastery)
-    .complete -187,1
-    .mob Elder Stranglethorn Tiger
-    .isOnQuest 187
     .maxlevel 43
 step
     .goto Stranglethorn Vale,35.66,10.81
@@ -66,30 +54,10 @@ step
     .isQuestTurnedIn 583
     .maxlevel 42
 step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .turnin -187,1 >>Turn in Tiger Mastery
-    .target Ajeck Rouack
-    .isOnQuest 187
-step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .accept 188 >>Accept Tiger Mastery
-    .target Ajeck Rouack
-    .isQuestTurnedIn 187
-    .maxlevel 46
-step
     .goto Stranglethorn Vale,31.47,12.88
     >>Click |cRXP_PICK_Thoroughly Scavenged Supplies|r
     .accept 97328 >>Accept Anything of Value
     .maxlevel 43
-step
-    .goto Stranglethorn Vale,31.47,15.50
-    >>Kill |cRXP_ENEMY_Sin'Dall|r. Loot |cRXP_LOOT_Paw of Sin'Dall|r (Tiger Mastery)
-    .complete -188,1
-    .mob Sin'Dall
-    .isOnQuest 188
-    .maxlevel 46
 step
     .goto Stranglethorn Vale,24.76,16.07
     >>Kill 10 |cRXP_ENEMY_Stranglethorn Raptor|r (Raptor Mastery)
@@ -104,15 +72,15 @@ step
     .target Zimmix Sputterspark
     .maxlevel 43
 step
-    .goto Stranglethorn Vale,24.81,10.73
-    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
+    .goto Stranglethorn Vale,24.79,10.98
     >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Primitive Key|r (Where's the Key?)
-    .complete -97328,1
+    >>In the Ruins of Zul'Kunda: Open |cRXP_PICK_Stolen Shipment|r. Loot 8 |cRXP_LOOT_Stolen Shipment|r (Anything of Value)
     .complete -97329,1
+    .complete -97328,1
     .mob Bloodscalp Mystic
     .mob Bloodscalp Scout
     .mob Bloodscalp Hunter
-    .isOnQuest 97328,97329
+    .isOnQuest 97329,97328
     .maxlevel 43
 step
     .goto Stranglethorn Vale,23.46,12.79
@@ -133,12 +101,6 @@ step
     .isOnQuest 97331
     .maxlevel 43
 step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .turnin -188,1 >>Turn in Tiger Mastery
-    .target Ajeck Rouack
-    .isOnQuest 188
-step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
     .turnin -194,1 >>Turn in Raptor Mastery
@@ -152,6 +114,13 @@ step
     .isQuestTurnedIn 194
     .maxlevel 45
 step
+    .goto Stranglethorn Vale,33.53,18.31
+    >>Kill 10 |cRXP_ENEMY_Elder Stranglethorn Tiger|r (Tiger Mastery)
+    .complete -187,1
+    .mob Elder Stranglethorn Tiger
+    .isOnQuest 187
+    .maxlevel 43
+step
     .goto Stranglethorn Vale,32.06,23.79
     >>Kill 10 |cRXP_ENEMY_Lashtail Raptor|r (Raptor Mastery)
     .complete -195,1
@@ -161,39 +130,9 @@ step
 step
     .goto Stranglethorn Vale,26.35,73.56
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
-    .turnin -97331,1 >>Turn in Zimmix's Great Escape
     .turnin -97328,1 >>Turn in Anything of Value
-    .turnin -1180,1 >>Turn in Goblin Sponsorship if you have it
+    .turnin -97331,1 >>Turn in Zimmix's Great Escape
     .target Wharfmaster Lozgil
-step
-    .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
-    .accept 1181 >>Accept Goblin Sponsorship
-    .target Wharfmaster Lozgil
-    *Only if you have done Goblin Sponsorship (1180, starts in The Barrens)
-    .isQuestTurnedIn 1180
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .turnin 210 >>Turn in Krazek's Cookery
-    .turnin -1115,1 >>Turn in The Rumormonger if you have it
-    .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
-    .accept 616 >>Accept The Haunted Isle (level 32)
-    .target Krazek
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .accept 627 >>Accept Favor for Krazek (level 32)
-    .target Krazek
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .accept 1117 >>Accept Rumors for Kravel
-    .target Krazek
-    *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
-    *Only if you have done Dream Dust in the Swamp (1116, done in Swamp of Sorrows)
-    .isQuestTurnedIn 1116
 step
     .goto Stranglethorn Vale,27.00,77.13
     >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
@@ -213,6 +152,156 @@ step
     .target Crank Fizzlebub
     .maxlevel 43
 step
+    .goto Stranglethorn Vale,28.29,77.59
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
+    .accept 577 >>Accept Some Assembly Required
+    .target Drizzlik
+    *Only if you have done Supply and Demand (575, in the 27-30 guide)
+    .isQuestTurnedIn 575
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,50.98,35.21
+    >>Talk to |cRXP_FRIENDLY_Gnaz Blunderflame|r
+    .accept 97420 >>Accept Reduce, Reuse, Reconcile
+    .target Gnaz Blunderflame
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,44.10,9.54
+    >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
+    .complete -204,2
+    .isOnQuest 204
+    .maxlevel 42
+step
+    .goto Stranglethorn Vale,43.67,9.37
+    >>Click |cRXP_PICK_Bookie Herod's Records|r
+    .turnin 200 >>Turn in Bookie Herod
+    .isOnQuest 200
+step
+    .goto Stranglethorn Vale,38.02,3.33
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
+    .turnin -204,1 >>Turn in Bad Medicine
+    .target Sergeant Yohwa
+step
+    .goto Stranglethorn Vale,24.79,10.98
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 15 |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
+    .complete -189,1
+    .mob Bloodscalp Mystic
+    .mob Bloodscalp Scout
+    .mob Bloodscalp Hunter
+    .isOnQuest 189
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .turnin -187,1 >>Turn in Tiger Mastery
+    .target Ajeck Rouack
+    .isOnQuest 187
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .turnin -195,1 >>Turn in Raptor Mastery
+    .target Hemet Nesingwary
+    .isOnQuest 195
+step
+    .goto Stranglethorn Vale,41.35,19.11
+    >>Kill |cRXP_ENEMY_Snapjaw Crocolisk|r. Loot 5 |cRXP_LOOT_Snapjaw Crocolisk Skin|r (Some Assembly Required)
+    .complete -577,1
+    .mob Snapjaw Crocolisk
+    .isOnQuest 577
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,42.16,18.66
+    >>At Lake Nazferiti: Open |cRXP_PICK_Drum of Crude Oil|r. Loot 4 |cRXP_LOOT_Drum of Crude Oil|r (Reduce, Reuse, Reconcile)
+    .complete -97420,1
+    .isOnQuest 97420
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,44.23,20.09
+    >>Kill |cRXP_ENEMY_Venture Co. Geologist|r. Loot 8 |cRXP_LOOT_Tumbled Crystal|r (Hostile Takeover)
+    .complete -213,1
+    .mob Venture Co. Geologist
+    .isOnQuest 213
+    .maxlevel 45
+step
+    .goto Stranglethorn Vale,50.98,35.21
+    >>Talk to |cRXP_FRIENDLY_Gnaz Blunderflame|r
+    .turnin -97420,1 >>Turn in Reduce, Reuse, Reconcile
+    .target Gnaz Blunderflame
+step
+    .goto Stranglethorn Vale,42.67,47.82
+    >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot 10 |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
+    .complete -605,1
+    .mob Ironjaw Basilisk
+    .mob Thrashtail Basilisk
+    .isOnQuest 605
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,41.50,50.86
+    >>Click |cRXP_PICK_Research Notes|r
+    .accept 79535 >>Accept Basilisks: Should Petrification be Feared?
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,41.50,50.86
+    >>Open |cRXP_PICK_Research Notes|r. Loot |cRXP_LOOT_Basilisks: Should Petrification be Feared?|r (Basilisks: Should Petrification be Feared?)
+    *Basilisks: Should Petrification be Feared?: keep it, you turn it in when you go to Garion Wendell in Stormwind City
+    .complete -79535,1
+    .isOnQuest 79535
+    .maxlevel 43
+step
+    .goto Stranglethorn Vale,28.29,77.59
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
+    .turnin -577,1 >>Turn in Some Assembly Required
+    .target Drizzlik
+    .isOnQuest 577
+step
+    .goto Stranglethorn Vale,27.12,77.21
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
+    .turnin -605,1 >>Turn in Singing Blue Shards
+    .target Crank Fizzlebub
+step
+    .goto Stranglethorn Vale,27.00,77.13
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
+    .turnin -213,1 >>Turn in Hostile Takeover
+    .turnin -189,1 >>Turn in Bloodscalp Ears
+    .target Kebok
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .turnin -1115,1 >>Turn in The Rumormonger if you have it
+    .turnin -1116,1 >>Turn in Dream Dust in the Swamp if you have it
+    .target Krazek
+    .isOnQuest 1115,1116
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .accept 1117 >>Accept Rumors for Kravel
+    .target Krazek
+    *Rumors for Kravel: keep it, you turn it in when you go to Kravel Koalbeard in Thousand Needles
+    *Only if you have done Dream Dust in the Swamp (1116, done in Swamp of Sorrows)
+    .isQuestTurnedIn 1116
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>|cRXP_WARN_The next quests are for level 34 and up. If you're lower, do another zone of your level first|r
+    .xp 34
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .accept 616 >>Accept The Haunted Isle
+    .target Krazek
+step
+    .goto Stranglethorn Vale,26.35,73.56
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
+    .turnin -1180,1 >>Turn in Goblin Sponsorship if you have it
+    .target Wharfmaster Lozgil
+    .isOnQuest 1180
+step
+    .goto Stranglethorn Vale,26.35,73.56
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
+    .accept 1181 >>Accept Goblin Sponsorship
+    .target Wharfmaster Lozgil
+    *Only if you have done Goblin Sponsorship (1180, starts in The Barrens)
+    .isQuestTurnedIn 1180
+step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .turnin 616 >>Turn in The Haunted Isle
@@ -220,7 +309,7 @@ step
 step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .accept 578 >>Accept The Stone of the Tides (level 32)
+    .accept 578 >>Accept The Stone of the Tides
     .target Baron Revilgaz
     .maxlevel 46
 step
@@ -239,44 +328,10 @@ step
 step
     .goto Stranglethorn Vale,28.29,77.59
     >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .accept 577 >>Accept Some Assembly Required
+    .accept 628 >>Accept Excelsior
     .target Drizzlik
-    *Only if you have done Supply and Demand (575, in the 27-30 guide)
-    .isQuestTurnedIn 575
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,41.50,50.86
-    >>Click |cRXP_PICK_Research Notes|r
-    .accept 79535 >>Accept Basilisks: Should Petrification be Feared?
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,41.50,50.86
-    >>Open |cRXP_PICK_Research Notes|r. Loot |cRXP_LOOT_Basilisks: Should Petrification be Feared?|r (Basilisks: Should Petrification be Feared?)
-    *Basilisks: Should Petrification be Feared?: keep it, you turn it in when you go to Garion Wendell in Stormwind City
-    .complete -79535,1
-    .isOnQuest 79535
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,42.67,47.82
-    >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot 10 |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
-    .complete -605,1
-    .mob Ironjaw Basilisk
-    .mob Thrashtail Basilisk
-    .isOnQuest 605
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,50.98,35.21
-    >>Talk to |cRXP_FRIENDLY_Gnaz Blunderflame|r
-    .accept 97420 >>Accept Reduce, Reuse, Reconcile
-    .target Gnaz Blunderflame
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,44.23,20.09
-    >>Kill |cRXP_ENEMY_Venture Co. Geologist|r. Loot 8 |cRXP_LOOT_Tumbled Crystal|r (Hostile Takeover)
-    .complete -213,1
-    .mob Venture Co. Geologist
-    .isOnQuest 213
-    .maxlevel 45
+    .isQuestTurnedIn 577
+    .maxlevel 47
 step
     .goto Stranglethorn Vale,43.33,20.33
     >>Open |cRXP_PICK_Cozzle's Footlocker|r. Loot |cRXP_LOOT_Fuel Regulator Blueprints|r (Goblin Sponsorship)
@@ -284,139 +339,38 @@ step
     .isOnQuest 1182
     .maxlevel 46
 step
-    .goto Stranglethorn Vale,42.16,18.66
-    >>At Lake Nazferiti: Open |cRXP_PICK_Drum of Crude Oil|r. Loot 4 |cRXP_LOOT_Drum of Crude Oil|r (Reduce, Reuse, Reconcile)
-    .complete -97420,1
-    .isOnQuest 97420
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,41.35,19.11
-    >>Kill |cRXP_ENEMY_Snapjaw Crocolisk|r. Loot 5 |cRXP_LOOT_Snapjaw Crocolisk Skin|r (Some Assembly Required)
-    .complete -577,1
-    .mob Snapjaw Crocolisk
-    .isOnQuest 577
-    .maxlevel 45
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -195,1 >>Turn in Raptor Mastery
-    .target Hemet Nesingwary
-    .isOnQuest 195
-step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot 15 |cRXP_LOOT_Bloodscalp Ear|r (Bloodscalp Ears)
-    .complete -189,1
-    .mob Bloodscalp Mystic
-    .mob Bloodscalp Scout
-    .mob Bloodscalp Hunter
-    .isOnQuest 189
-    .maxlevel 43
-step
-    .goto Stranglethorn Vale,20.79,23.15
-    >>Locate the haunted island (The Stone of the Tides)
-    .complete -578,1
-    .use 3898
-    .isOnQuest 578
-    .maxlevel 46
-step
-    .goto Arathi Highlands,84.59,31.28
-    >>Open |cRXP_PICK_Lesser Bloodstone Deposit|r. Loot 4 |cRXP_LOOT_Lesser Bloodstone Ore|r (Favor for Krazek)
-    .complete -627,1
-    .isOnQuest 627
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin -578,1 >>Turn in The Stone of the Tides
-    .target Baron Revilgaz
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .accept 601 >>Accept Water Elementals (level 32)
-    .target Baron Revilgaz
-    .isQuestTurnedIn 578
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,21.01,23.32
-    >>Kill |cRXP_ENEMY_Lesser Water Elemental|r. Loot 6 |cRXP_LOOT_Water Elemental Bracers|r (Water Elementals)
-    .complete -601,1
-    .mob Lesser Water Elemental
-    .isOnQuest 601
-    .maxlevel 46
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin -601,1 >>Turn in Water Elementals
-    .target Baron Revilgaz
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .accept 602 >>Accept Magical Analysis (level 32)
-    .target Baron Revilgaz
-    *Magical Analysis: keep it, you turn it in when you go to Archmage Ansirem Runeweaver in Alterac Mountains
-    .isQuestTurnedIn 601
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin -1182,1 >>Turn in Goblin Sponsorship
-    .target Baron Revilgaz
-    .isOnQuest 1182
-step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .accept 1183 >>Accept Goblin Sponsorship
-    .target Baron Revilgaz
-    *Goblin Sponsorship: keep it, you turn it in when you go to Pozzik in Thousand Needles
-    .isQuestTurnedIn 1182
-step
-    .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
-    .turnin -189,1 >>Turn in Bloodscalp Ears
-    .turnin -213,1 >>Turn in Hostile Takeover
-    .target Kebok
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .turnin -627,1 >>Turn in Favor for Krazek
-    .target Krazek
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .accept 622 >>Accept Return to Corporal Kaleb (level 32)
-    .target Krazek
-    .isQuestTurnedIn 627
-step
-    .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
-    .turnin -605,1 >>Turn in Singing Blue Shards
-    .target Crank Fizzlebub
-step
-    .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .turnin -577,1 >>Turn in Some Assembly Required
-    .target Drizzlik
-    .isOnQuest 577
-step
-    .goto Stranglethorn Vale,50.98,35.21
-    >>Talk to |cRXP_FRIENDLY_Gnaz Blunderflame|r
-    .turnin -97420,1 >>Turn in Reduce, Reuse, Reconcile
-    .target Gnaz Blunderflame
-step
-    .goto Stranglethorn Vale,43.67,9.37
-    >>Click |cRXP_PICK_Bookie Herod's Records|r
-    .turnin 200 >>Turn in Bookie Herod
-    .isOnQuest 200
+    .goto Stranglethorn Vale,38.02,3.33
+    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
+    .accept 574 >>Accept Special Forces
+    .target Sergeant Yohwa
+    *Only if you have done The Second Rebellion (203, in the 27-30 guide)
+    .isQuestTurnedIn 203
+    .isQuestTurnedIn 204
+    .maxlevel 47
 step
     .goto Stranglethorn Vale,43.67,9.37
     >>Click |cRXP_PICK_Bookie Herod's Records|r
     .accept 328 >>Accept The Hidden Key
     .isQuestTurnedIn 200
 step
-    .goto Stranglethorn Vale,44.10,9.54
-    >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
-    .complete -204,2
-    .isOnQuest 204
-    .maxlevel 42
+    .goto Stranglethorn Vale,44.27,7.90
+    >>Talk to |cRXP_FRIENDLY_Wendel Mathers|r
+    .accept 97047 >>Accept The Cook in the Cage
+    .target Wendel Mathers
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,45.73,8.10
+    >>Kill 10 |cRXP_ENEMY_Kurzen Commando|r (Special Forces)
+    .complete -574,1
+    .mob Kurzen Commando
+    .isOnQuest 574
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,49.58,7.77
+    >>Open |cRXP_PICK_Kurzen Supply Crate|r. Loot |cRXP_LOOT_Kurzen Fighter's Uniform|r (The Cook in the Cage)
+    .complete -97047,2
+    .isOnQuest 97047
+    .maxlevel 47
 step
     .goto Stranglethorn Vale,49.62,7.56
     >>Click |cRXP_PICK_Bookie Herod's Strongbox|r
@@ -428,128 +382,6 @@ step
     .accept 329 >>Accept The Spy Revealed!
     .isQuestTurnedIn 328
 step
-    .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .turnin 329 >>Turn in The Spy Revealed!
-    .target Lieutenant Doren
-    .isOnQuest 329
-step
-    .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .accept 330 >>Accept Patrol Schedules
-    .target Lieutenant Doren
-    .isQuestTurnedIn 329
-step
-    .goto Stranglethorn Vale,37.66,3.39
-    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
-    .turnin 330 >>Turn in Patrol Schedules
-    .target Corporal Sethman
-    .isOnQuest 330
-step
-    .goto Stranglethorn Vale,37.66,3.39
-    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
-    .accept 331 >>Accept Report to Doren
-    .target Corporal Sethman
-    .isQuestTurnedIn 330
-step
-    .goto Stranglethorn Vale,37.74,3.30
-    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r at the Rebel Camp
-    .turnin -622 >>Turn in Return to Corporal Kaleb
-    .target Corporal Kaleb
-step
-    .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .turnin 331 >>Turn in Report to Doren
-    .target Lieutenant Doren
-    .isOnQuest 331
-step
-    .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
-    .turnin -204,1 >>Turn in Bad Medicine
-    .target Sergeant Yohwa
-step
-    .goto Stranglethorn Vale,38.02,3.33
-    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
-    .xp 35
-step
-    .goto Stranglethorn Vale,38.02,3.33
-    >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
-    .accept 574 >>Accept Special Forces
-    .target Sergeant Yohwa
-    *Only if you have done The Second Rebellion (203, in the 27-30 guide)
-    .isQuestTurnedIn 203
-    .isQuestTurnedIn 204
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .accept 207 >>Accept Kurzen's Mystery
-    .target Brother Nimetz
-    *Kurzen's Mystery: needed for quests in The Drowned City
-    *Only if you have done The Second Rebellion (203, in the 27-30 guide)
-    .isQuestTurnedIn 203
-    .isQuestTurnedIn 204
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,35.55,10.55
-    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .accept 192 >>Accept Panther Mastery
-    .target Sir S. J. Erlgadin
-    *Only if you have done Panther Mastery (191, in the 27-30 guide)
-    .isQuestTurnedIn 191
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,29.48,19.14
-    >>Open |cRXP_PICK_Moon Over the Vale|r. Loot |cRXP_LOOT_The First Troll Legend|r (Kurzen's Mystery)
-    .complete -207,1
-    .isOnQuest 207
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,24.70,8.93
-    >>Open |cRXP_PICK_The Emperor's Tomb|r. Loot |cRXP_LOOT_The Fourth Troll Legend|r (Kurzen's Mystery)
-    .complete -207,4
-    .isOnQuest 207
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,22.95,12.02
-    >>Open |cRXP_PICK_Fall of Gurubashi|r. Loot |cRXP_LOOT_The Third Troll Legend|r (Kurzen's Mystery)
-    .complete -207,3
-    .isOnQuest 207
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,24.82,23.03
-    >>Open |cRXP_PICK_Gri'lek the Wanderer|r. Loot |cRXP_LOOT_The Second Troll Legend|r (Kurzen's Mystery)
-    .complete -207,2
-    .isOnQuest 207
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .accept 628 >>Accept Excelsior
-    .target Drizzlik
-    .isQuestTurnedIn 577
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,38.67,38.61
-    >>Kill 10 |cRXP_ENEMY_Shadowmaw Panther|r (Panther Mastery)
-    .complete -192,1
-    .mob Shadowmaw Panther
-    .isOnQuest 192
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,44.27,7.90
-    >>Talk to |cRXP_FRIENDLY_Wendel Mathers|r
-    .accept 97047 >>Accept The Cook in the Cage
-    .target Wendel Mathers
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,46.94,7.29
-    >>Kill 6 |cRXP_ENEMY_Kurzen Headshrinker|r (Special Forces)
-    .complete -574,2
-    .mob Kurzen Headshrinker
-    .isOnQuest 574
-    .maxlevel 47
-step
     .goto Stranglethorn Vale,48.72,5.81
     >>Kill |cRXP_ENEMY_Kurzen Elite|r or |cRXP_ENEMY_Kurzen Subchief|r. Loot |cRXP_LOOT_Compound Cage Key|r (The Cook in the Cage)
     .complete -97047,1
@@ -558,16 +390,10 @@ step
     .isOnQuest 97047
     .maxlevel 47
 step
-    .goto Stranglethorn Vale,49.58,7.77
-    >>Open |cRXP_PICK_Kurzen Supply Crate|r. Loot |cRXP_LOOT_Kurzen Fighter's Uniform|r (The Cook in the Cage)
-    .complete -97047,2
-    .isOnQuest 97047
-    .maxlevel 47
-step
-    .goto Stranglethorn Vale,45.73,8.10
-    >>Kill 10 |cRXP_ENEMY_Kurzen Commando|r (Special Forces)
-    .complete -574,1
-    .mob Kurzen Commando
+    .goto Stranglethorn Vale,46.94,7.29
+    >>Kill 6 |cRXP_ENEMY_Kurzen Headshrinker|r (Special Forces)
+    .complete -574,2
+    .mob Kurzen Headshrinker
     .isOnQuest 574
     .maxlevel 47
 step
@@ -584,28 +410,180 @@ step
 step
     .goto Stranglethorn Vale,38.04,3.01
     >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
+    .turnin 329 >>Turn in The Spy Revealed!
+    .target Lieutenant Doren
+    .isOnQuest 329
+step
+    .goto Stranglethorn Vale,38.04,3.01
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
+    .accept 330 >>Accept Patrol Schedules
+    .target Lieutenant Doren
+    .isQuestTurnedIn 329
+step
+    .goto Stranglethorn Vale,38.04,3.01
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
     .turnin -574,1 >>Turn in Special Forces
     .target Lieutenant Doren
     .isOnQuest 574
 step
+    .goto Stranglethorn Vale,37.74,3.30
+    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r at the Rebel Camp
+    .accept 210 >>Accept Krazek's Cookery
+    .target Corporal Kaleb
+step
+    .goto Stranglethorn Vale,37.66,3.39
+    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
+    .turnin 330 >>Turn in Patrol Schedules
+    .target Corporal Sethman
+    .isOnQuest 330
+step
+    .goto Stranglethorn Vale,37.66,3.39
+    >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
+    .accept 331 >>Accept Report to Doren
+    .target Corporal Sethman
+    .isQuestTurnedIn 330
+step
     .goto Stranglethorn Vale,37.83,3.56
     >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .turnin -207,1 >>Turn in Kurzen's Mystery
+    .accept 207 >>Accept Kurzen's Mystery
     .target Brother Nimetz
-    .isOnQuest 207
+    *Kurzen's Mystery: needed for quests in The Drowned City
+    *Only if you have done The Second Rebellion (203, in the 27-30 guide)
+    .isQuestTurnedIn 203
+    .isQuestTurnedIn 204
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .accept 188 >>Accept Tiger Mastery
+    .target Ajeck Rouack
+    .isQuestTurnedIn 187
+    .maxlevel 46
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .turnin -192,1 >>Turn in Panther Mastery
+    .accept 192 >>Accept Panther Mastery
     .target Sir S. J. Erlgadin
-    .isOnQuest 192
+    *Only if you have done Panther Mastery (191, in the 27-30 guide)
+    .isQuestTurnedIn 191
+    .maxlevel 47
 step
-    .goto Stranglethorn Vale,29.83,25.48
+    .goto Stranglethorn Vale,31.47,15.50
+    >>Kill |cRXP_ENEMY_Sin'Dall|r. Loot |cRXP_LOOT_Paw of Sin'Dall|r (Tiger Mastery)
+    .complete -188,1
+    .mob Sin'Dall
+    .isOnQuest 188
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,29.48,19.14
+    >>Open |cRXP_PICK_Moon Over the Vale|r. Loot |cRXP_LOOT_The First Troll Legend|r (Kurzen's Mystery)
+    .complete -207,1
+    .isOnQuest 207
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,25.35,19.22
     >>Kill |cRXP_ENEMY_Elder Saltwater Crocolisk|r (elite, bring help). Loot |cRXP_LOOT_Elder Crocolisk Skin|r (Excelsior)
     .complete -628,1
     .mob Elder Saltwater Crocolisk
     .isOnQuest 628
     .maxlevel 47
+step
+    .goto Stranglethorn Vale,24.82,23.03
+    >>Open |cRXP_PICK_Gri'lek the Wanderer|r. Loot |cRXP_LOOT_The Second Troll Legend|r (Kurzen's Mystery)
+    .complete -207,2
+    .isOnQuest 207
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,20.79,23.15
+    >>Locate the haunted island (The Stone of the Tides)
+    .complete -578,1
+    .use 3898
+    .isOnQuest 578
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .turnin -578,1 >>Turn in The Stone of the Tides
+    .target Baron Revilgaz
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .accept 601 >>Accept Water Elementals
+    .target Baron Revilgaz
+    .isQuestTurnedIn 578
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .turnin -1182,1 >>Turn in Goblin Sponsorship
+    .target Baron Revilgaz
+    .isOnQuest 1182
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .accept 1183 >>Accept Goblin Sponsorship
+    .target Baron Revilgaz
+    *Goblin Sponsorship: keep it, you turn it in when you go to Pozzik in Thousand Needles
+    .isQuestTurnedIn 1182
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .turnin 210 >>Turn in Krazek's Cookery
+    .target Krazek
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .accept 627 >>Accept Favor for Krazek
+    .target Krazek
+    .maxlevel 46
+step
+    .goto Arathi Highlands,84.59,31.28
+    >>Open |cRXP_PICK_Lesser Bloodstone Deposit|r. Loot 4 |cRXP_LOOT_Lesser Bloodstone Ore|r (Favor for Krazek)
+    .complete -627,1
+    .isOnQuest 627
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,24.70,8.93
+    >>Open |cRXP_PICK_The Emperor's Tomb|r. Loot |cRXP_LOOT_The Fourth Troll Legend|r (Kurzen's Mystery)
+    .complete -207,4
+    .isOnQuest 207
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,22.95,12.02
+    >>Open |cRXP_PICK_Fall of Gurubashi|r. Loot |cRXP_LOOT_The Third Troll Legend|r (Kurzen's Mystery)
+    .complete -207,3
+    .isOnQuest 207
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,21.01,23.32
+    >>Kill |cRXP_ENEMY_Lesser Water Elemental|r. Loot 6 |cRXP_LOOT_Water Elemental Bracers|r (Water Elementals)
+    .complete -601,1
+    .mob Lesser Water Elemental
+    .isOnQuest 601
+    .maxlevel 46
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .turnin -627,1 >>Turn in Favor for Krazek
+    .target Krazek
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .accept 622 >>Accept Return to Corporal Kaleb
+    .target Krazek
+    .isQuestTurnedIn 627
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .turnin -601,1 >>Turn in Water Elementals
+    .target Baron Revilgaz
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .accept 602 >>Accept Magical Analysis
+    .target Baron Revilgaz
+    *Magical Analysis: keep it, you turn it in when you go to Archmage Ansirem Runeweaver in Alterac Mountains
+    .isQuestTurnedIn 601
 step
     .goto Stranglethorn Vale,27.69,76.66
     >>Talk to |cRXP_FRIENDLY_Captain Aransas|r in Booty Bay
@@ -617,3 +595,39 @@ step
     .turnin -628,1 >>Turn in Excelsior
     .target Drizzlik
     .isOnQuest 628
+step
+    .goto Stranglethorn Vale,38.67,38.61
+    >>Kill 10 |cRXP_ENEMY_Shadowmaw Panther|r (Panther Mastery)
+    .complete -192,1
+    .mob Shadowmaw Panther
+    .isOnQuest 192
+    .maxlevel 47
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .turnin -188,1 >>Turn in Tiger Mastery
+    .target Ajeck Rouack
+    .isOnQuest 188
+step
+    .goto Stranglethorn Vale,35.55,10.55
+    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
+    .turnin -192,1 >>Turn in Panther Mastery
+    .target Sir S. J. Erlgadin
+    .isOnQuest 192
+step
+    .goto Stranglethorn Vale,37.83,3.56
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
+    .turnin -207,1 >>Turn in Kurzen's Mystery
+    .target Brother Nimetz
+    .isOnQuest 207
+step
+    .goto Stranglethorn Vale,37.74,3.30
+    >>Talk to |cRXP_FRIENDLY_Corporal Kaleb|r at the Rebel Camp
+    .turnin -622 >>Turn in Return to Corporal Kaleb
+    .target Corporal Kaleb
+step
+    .goto Stranglethorn Vale,38.04,3.01
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
+    .turnin 331 >>Turn in Report to Doren
+    .target Lieutenant Doren
+    .isOnQuest 331

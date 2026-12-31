@@ -39,12 +39,36 @@ step
     .target Shadow Priest Allister
     .maxlevel 27
 step
-    .goto Silverpine Forest,44.52,43.02
-    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r at the Sepulcher
-    .accept 92401 >>Accept A Frightened Request
-    .target Tabitha Heartweaver
-    *A Frightened Request: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
-    .maxlevel 28
+    .goto Silverpine Forest,43.40,41.20
+    >>Click |cRXP_PICK_Arcane Secrets|r
+    .accept 79096 >>Accept Ataeric: On Arcane Curiosities
+    .maxlevel 26
+step
+    .goto Silverpine Forest,43.40,41.20
+    >>Open |cRXP_PICK_Arcane Secrets|r. Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (Ataeric: On Arcane Curiosities)
+    *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -79096,1
+    .isOnQuest 79096
+    .maxlevel 26
+step
+    .goto Silverpine Forest,45.05,84.86
+    >>Kill |cRXP_ENEMY_Valdred Moray|r. Loot |cRXP_LOOT_Valdred's Hands|r (A Husband's Revenge)
+    *A Husband's Revenge: Valdred Moray is level 21. Bring help, or come back at level 19
+    *A Husband's Revenge: keep it, you turn it in when you go to Raleigh Andrean in Undercity
+    .complete -530,1
+    .mob Valdred Moray
+    .isOnQuest 530
+    .maxlevel 26
+step
+    .goto Silverpine Forest,45.96,85.77
+    >>Kill 5 |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
+    >>Kill 5 |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
+    .complete -98299,2
+    .complete -98299,1
+    .mob Sickly Refugee
+    .mob Haggard Refugee
+    .isOnQuest 98299
+    .maxlevel 26
 step
     .goto Silverpine Forest,58.66,71.29
     >>In Beren's Peril: Kill 6 |cRXP_ENEMY_Ravenclaw Guardian|r (Beren's Peril)
@@ -56,13 +80,6 @@ step
     .isOnQuest 516
     .maxlevel 27
 step
-    .goto Silverpine Forest,64.56,75.45
-    >>Kill 8 |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
-    .complete -95981,2
-    .mob Dalaran Wizard
-    .isOnQuest 95981
-    .maxlevel 26
-step
     .goto Silverpine Forest,61.92,77.05
     >>Kill 8 |cRXP_ENEMY_Dalaran Watcher|r (Watching the Roads)
     .complete -95981,1
@@ -70,24 +87,30 @@ step
     .isOnQuest 95981
     .maxlevel 26
 step
-    .goto Silverpine Forest,46.08,85.63
-    >>Kill 5 |cRXP_ENEMY_Haggard Refugee|r (Stop the Spread)
-    >>Kill 5 |cRXP_ENEMY_Sickly Refugee|r (Stop the Spread)
-    .complete -98299,1
-    .complete -98299,2
-    .mob Haggard Refugee
-    .mob Sickly Refugee
-    .isOnQuest 98299
+    .goto Silverpine Forest,64.56,75.45
+    >>Kill 8 |cRXP_ENEMY_Dalaran Wizard|r (Watching the Roads)
+    .complete -95981,2
+    .mob Dalaran Wizard
+    .isOnQuest 95981
     .maxlevel 26
 step
-    .goto Silverpine Forest,45.05,84.86
-    >>Kill |cRXP_ENEMY_Valdred Moray|r. Loot |cRXP_LOOT_Valdred's Hands|r (A Husband's Revenge)
-    *A Husband's Revenge: Valdred Moray is level 21. Bring help, or come back at level 19
-    *A Husband's Revenge: keep it, you turn it in when you go to Raleigh Andrean in Undercity
-    .complete -530,1
-    .mob Valdred Moray
-    .isOnQuest 530
+    .goto Silverpine Forest,63.50,63.20
+    >>Click |cRXP_PICK_Dalaran Digest|r
+    .accept 78127 >>Accept The Dalaran Digest
     .maxlevel 26
+step
+    .goto Silverpine Forest,63.50,63.20
+    >>Open |cRXP_PICK_Dalaran Digest|r. Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (The Dalaran Digest)
+    *The Dalaran Digest: keep it, you turn it in when you go to Owen Thadd in Undercity
+    .complete -78127,1
+    .isOnQuest 78127
+    .maxlevel 26
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
+    .turnin -98299,1 >>Turn in Stop the Spread
+    .target Dalar Dawnweaver
+    .isOnQuest 98299
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
@@ -101,6 +124,10 @@ step
     .isOnQuest 95981
 step
     .goto Silverpine Forest,43.98,40.93
+    >>|cRXP_WARN_The next quests are for level 19 and up. If you're lower, do another zone of your level first|r
+    .xp 19
+step
+    .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .accept 480 >>Accept The Weaver
     .target Shadow Priest Allister
@@ -109,23 +136,12 @@ step
     .isQuestTurnedIn 95981
     .maxlevel 28
 step
-    .goto Silverpine Forest,44.20,39.81
-    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .turnin -98299,1 >>Turn in Stop the Spread
-    .target Dalar Dawnweaver
-    .isOnQuest 98299
-step
-    .goto Silverpine Forest,63.50,63.20
-    >>Click |cRXP_PICK_Dalaran Digest|r
-    .accept 78127 >>Accept The Dalaran Digest
-    .maxlevel 26
-step
-    .goto Silverpine Forest,63.50,63.20
-    >>Open |cRXP_PICK_Dalaran Digest|r. Loot |cRXP_LOOT_The Dalaran Digest, Vol. 23|r (The Dalaran Digest)
-    *The Dalaran Digest: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -78127,1
-    .isOnQuest 78127
-    .maxlevel 26
+    .goto Silverpine Forest,44.52,43.02
+    >>Talk to |cRXP_FRIENDLY_Tabitha Heartweaver|r at the Sepulcher
+    .accept 92401 >>Accept A Frightened Request
+    .target Tabitha Heartweaver
+    *A Frightened Request: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    .maxlevel 28
 step
     .goto Silverpine Forest,63.40,64.27
     >>Kill |cRXP_ENEMY_Archmage Ataeric|r. Loot |cRXP_LOOT_Ataeric's Staff|r (The Weaver)
@@ -140,21 +156,9 @@ step
     .target Shadow Priest Allister
     .isOnQuest 480
 step
-    .goto Silverpine Forest,43.40,41.20
-    >>Click |cRXP_PICK_Arcane Secrets|r
-    .accept 79096 >>Accept Ataeric: On Arcane Curiosities
-    .maxlevel 26
-step
-    .goto Silverpine Forest,43.40,41.20
-    >>Open |cRXP_PICK_Arcane Secrets|r. Loot |cRXP_LOOT_Ataeric: On Arcane Curiosities|r (Ataeric: On Arcane Curiosities)
-    *Ataeric: On Arcane Curiosities: keep it, you turn it in when you go to Owen Thadd in Undercity
-    .complete -79096,1
-    .isOnQuest 79096
-    .maxlevel 26
-step
     .goto Silverpine Forest,42.80,40.86
     >>Talk to |cRXP_FRIENDLY_Apothecary Renferrel|r at the Sepulcher, in or next to the inn
-    .accept 493 >>Accept Journey to Hillsbrad Foothills (level 19)
+    .accept 493 >>Accept Journey to Hillsbrad Foothills
     .target Apothecary Renferrel
     *Journey to Hillsbrad Foothills: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
 step
@@ -177,19 +181,19 @@ step
     *Deathstalkers in Shadowfang: keep it, you turn it in when you go to Deathstalker Vincent in Shadowfang Keep
     *Deathstalkers in Shadowfang: done inside Shadowfang Keep. Pick it up now, finish it with a group
 step
-    .goto Silverpine Forest,65.71,23.67
-    >>Kill |cRXP_ENEMY_Thule Ravenclaw|r (elite, bring help). Loot |cRXP_LOOT_Thule's Head|r (Assault on Fenris Isle)
-    .complete -442,1
-    .mob Thule Ravenclaw
-    .isOnQuest 442
-    .maxlevel 31
-step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .accept 1014 >>Accept Arugal Must Die
     .target Dalar Dawnweaver
     *Arugal Must Die: done inside Shadowfang Keep. Pick it up now, finish it with a group
     .maxlevel 34
+step
+    .goto Silverpine Forest,65.71,23.67
+    >>Kill |cRXP_ENEMY_Thule Ravenclaw|r (elite, bring help). Loot |cRXP_LOOT_Thule's Head|r (Assault on Fenris Isle)
+    .complete -442,1
+    .mob Thule Ravenclaw
+    .isOnQuest 442
+    .maxlevel 31
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt

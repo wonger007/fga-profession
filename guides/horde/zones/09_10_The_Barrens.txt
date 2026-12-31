@@ -8,7 +8,7 @@
 #next 11-15 The Barrens (H)
 
 step
-    .goto The Barrens,52.26,31.93
+    .goto The Barrens,51.50,30.87
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Conscript of the Horde: from Takrin Pathseeker in Durotar
     *Sergra Darkthorn: from Melor Stonehoof in Thunder Bluff
@@ -20,6 +20,55 @@ step << Tauren
     .accept 854 >>Accept Journey to the Crossroads << Tauren
     .target Kirge Sternhorn
 step
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
+    .accept 871 >>Accept Disrupt the Attacks
+    .target Thork
+    .maxlevel 17
+step
+    .goto The Barrens,51.44,30.15
+    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r at the Crossroads
+    .accept 1492 >>Accept Wharfmaster Dizzywig
+    .target Apothecary Helbrim
+step
+    .goto The Barrens,54.38,25.90
+    >>Kill 8 |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
+    >>Kill 8 |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
+    >>Kill 3 |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
+    .complete -871,1
+    .complete -871,2
+    .complete -871,3
+    .mob Razormane Water Seeker
+    .mob Razormane Thornweaver
+    .mob Razormane Hunter
+    .isOnQuest 871
+    .maxlevel 17
+step
+    .goto The Barrens,63.35,38.45
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
+    .turnin 1492 >>Turn in Wharfmaster Dizzywig
+    .target Wharfmaster Dizzywig
+step
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
+    .turnin -871,1 >>Turn in Disrupt the Attacks
+    .target Thork
+step << Tauren
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
+    .turnin 854 >>Turn in Journey to the Crossroads << Tauren
+    .target Thork
+step
+    .goto The Barrens,51.50,30.87
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step << Skyborne
+    .goto The Barrens,51.50,30.87
+    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
+    .turnin -98024,1 >>Turn in Journey to the Crossroads if you have it << Skyborne
+    .target Thork
+    .isOnQuest 98024
+step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
     .turnin -886,1 >>Turn in The Barrens Oases if you have it
@@ -28,15 +77,10 @@ step
 step
     .goto The Barrens,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
-    .accept 870 >>Accept The Forgotten Pools (level 10)
+    .accept 870 >>Accept The Forgotten Pools
     .target Tonga Runetotem
     *The Forgotten Pools: needed for quests in Wailing Caverns
     .maxlevel 18
-step << Tauren
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
-    .turnin 854 >>Turn in Journey to the Crossroads << Tauren
-    .target Thork
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
@@ -46,14 +90,14 @@ step
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
-    .accept 844 >>Accept Plainstrider Menace (level 10)
+    .accept 844 >>Accept Plainstrider Menace
     .target Sergra Darkthorn
     .maxlevel 17
 step << Orc/Troll
     .goto The Barrens,52.62,29.84
     >>Talk to |cRXP_FRIENDLY_Zargh|r at the Crossroads
     .turnin -6386,1 >>Turn in Return to the Crossroads if you have it << Orc/Troll
-    .accept 6365 >>Accept Meats to Orgrimmar (level 10) << Orc/Troll
+    .accept 6365 >>Accept Meats to Orgrimmar << Orc/Troll
     .target Zargh
 step
     .goto The Barrens,52.76,28.20
@@ -76,46 +120,10 @@ step
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
-    .accept 845 >>Accept The Zhevra (level 10)
+    .accept 845 >>Accept The Zhevra
     .target Sergra Darkthorn
     .isQuestTurnedIn 844
     .maxlevel 18
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
-    .accept 871 >>Accept Disrupt the Attacks
-    .target Thork
-    .maxlevel 17
-step
-    .goto The Barrens,51.44,30.15
-    >>Talk to |cRXP_FRIENDLY_Apothecary Helbrim|r at the Crossroads
-    .accept 1492 >>Accept Wharfmaster Dizzywig
-    .target Apothecary Helbrim
-step << Tauren
-    .goto The Barrens,51.21,29.05
-    >>Talk to |cRXP_FRIENDLY_Jahan Hawkwing|r at the Crossroads
-    .turnin -6364,1 >>Turn in Return to Jahan if you have it << Tauren
-    .accept 6361 >>Accept A Bundle of Hides (level 10) << Tauren
-    .target Jahan Hawkwing
-step
-    .goto The Barrens,45.06,22.53
-    >>Explore the waters of the Forgotten Pools (The Forgotten Pools)
-    .complete -870,1
-    .isOnQuest 870
-    .maxlevel 18
-step
-    .goto The Barrens,54.38,25.90
-    >>Kill 8 |cRXP_ENEMY_Razormane Water Seeker|r (Disrupt the Attacks)
-    >>Kill 8 |cRXP_ENEMY_Razormane Thornweaver|r (Disrupt the Attacks)
-    >>Kill 3 |cRXP_ENEMY_Razormane Hunter|r (Disrupt the Attacks)
-    .complete -871,1
-    .complete -871,2
-    .complete -871,3
-    .mob Razormane Water Seeker
-    .mob Razormane Thornweaver
-    .mob Razormane Hunter
-    .isOnQuest 871
-    .maxlevel 17
 step
     .goto The Barrens,62.26,19.38
     >>Talk to |cRXP_FRIENDLY_Kargal Battlescar|r
@@ -125,34 +133,51 @@ step
 step
     .goto The Barrens,62.26,19.38
     >>Talk to |cRXP_FRIENDLY_Kargal Battlescar|r
-    .accept 842 >>Accept Crossroads Conscription (level 10)
+    .accept 842 >>Accept Crossroads Conscription
     .target Kargal Battlescar
     *Only if you have done Conscript of the Horde (840, starts in Durotar)
     .isQuestTurnedIn 840
 step
-    .goto The Barrens,63.35,38.45
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
-    .turnin 1492 >>Turn in Wharfmaster Dizzywig
-    .target Wharfmaster Dizzywig
-step
-    .goto The Barrens,59.27,44.30
+    .goto The Barrens,58.25,13.32
     >>Kill |cRXP_ENEMY_Sunscale Screecher|r. Loot 12 |cRXP_LOOT_Raptor Head|r (Raptor Thieves)
     .complete -869,1
     .mob Sunscale Screecher
     .isOnQuest 869
     .maxlevel 18
 step
-    .goto The Barrens,53.35,36.78
+    .goto The Barrens,52.38,16.26
     >>Kill |cRXP_ENEMY_Zhevra Runner|r. Loot 4 |cRXP_LOOT_Zhevra Hooves|r (The Zhevra)
     .complete -845,1
     .mob Zhevra Runner
     .isOnQuest 845
     .maxlevel 18
 step
-    .goto The Barrens,52.26,31.93
-    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
-    .turnin -870,1 >>Turn in The Forgotten Pools
-    .target Tonga Runetotem
+    .goto The Barrens,45.06,22.53
+    >>Explore the waters of the Forgotten Pools (The Forgotten Pools)
+    .complete -870,1
+    .isOnQuest 870
+    .maxlevel 18
+step << Tauren
+    .goto The Barrens,51.21,29.05
+    >>Talk to |cRXP_FRIENDLY_Jahan Hawkwing|r at the Crossroads
+    .turnin -6364,1 >>Turn in Return to Jahan if you have it << Tauren
+    .accept 6361 >>Accept A Bundle of Hides << Tauren
+    .target Jahan Hawkwing
+step << Orc/Tauren/Troll
+    .goto The Barrens,51.50,30.34
+    >>Talk to |cRXP_FRIENDLY_Devrak|r at the Crossroads
+    .turnin 6361 >>Turn in A Bundle of Hides << Tauren
+    .turnin 6365 >>Turn in Meats to Orgrimmar << Orc/Troll
+    .accept 6362 >>Accept Ride to Thunder Bluff << Tauren
+    .accept 6384 >>Accept Ride to Orgrimmar << Orc/Troll
+    .target Devrak
+    *Ride to Thunder Bluff: keep it, you turn it in when you go to Ahanu in Thunder Bluff
+    *Ride to Orgrimmar: keep it, you turn it in when you go to Innkeeper Gryshka in Orgrimmar
+step
+    .goto The Barrens,51.93,30.32
+    >>Talk to |cRXP_FRIENDLY_Gazrog|r at the Crossroads
+    .turnin -869,1 >>Turn in Raptor Thieves
+    .target Gazrog
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
@@ -165,28 +190,7 @@ step
     .target Sergra Darkthorn
     .isOnQuest 842
 step
-    .goto The Barrens,51.93,30.32
-    >>Talk to |cRXP_FRIENDLY_Gazrog|r at the Crossroads
-    .turnin -869,1 >>Turn in Raptor Thieves
-    .target Gazrog
-step << Orc/Tauren/Troll
-    .goto The Barrens,51.50,30.34
-    >>Talk to |cRXP_FRIENDLY_Devrak|r at the Crossroads
-    .turnin 6361 >>Turn in A Bundle of Hides << Tauren
-    .turnin 6365 >>Turn in Meats to Orgrimmar << Orc/Troll
-    .accept 6362 >>Accept Ride to Thunder Bluff (level 10) << Tauren
-    .accept 6384 >>Accept Ride to Orgrimmar (level 10) << Orc/Troll
-    .target Devrak
-    *Ride to Thunder Bluff: keep it, you turn it in when you go to Ahanu in Thunder Bluff
-    *Ride to Orgrimmar: keep it, you turn it in when you go to Innkeeper Gryshka in Orgrimmar
-step
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
-    .turnin -871,1 >>Turn in Disrupt the Attacks
-    .target Thork
-step << Skyborne
-    .goto The Barrens,51.50,30.87
-    >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
-    .turnin -98024,1 >>Turn in Journey to the Crossroads if you have it << Skyborne
-    .target Thork
-    .isOnQuest 98024
+    .goto The Barrens,52.26,31.93
+    >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r at the Crossroads
+    .turnin -870,1 >>Turn in The Forgotten Pools
+    .target Tonga Runetotem

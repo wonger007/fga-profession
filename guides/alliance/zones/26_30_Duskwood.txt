@@ -8,25 +8,17 @@
 #next 31-35 Swamp of Sorrows (A)
 
 step
-    .goto Duskwood,28.11,31.46
+    .goto Duskwood,78.35,35.95
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
-    .goto Duskwood,28.11,31.46
+    .goto Duskwood,78.35,35.95
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Noble Brew: level 27, from Zardeth of the Black Claw in Stormwind City
     *Armed and Ready: from Grimand Elmore in Stormwind City
     *The Caravan Road: from Caravaneer Ruzzgot in Stranglethorn Vale
     *The Missing Diplomat: from Elling Trias in Stormwind City
     +On my way
-step
-    .goto Duskwood,28.11,31.46
-    >>Talk to |cRXP_FRIENDLY_Abercrombie|r in his shack north of the Raven Hill Cemetery
-    .accept 134 >>Accept Ogre Thieves
-    .target Abercrombie
-    *Only if you have done Ghoulish Effigy (133, in the 21-25 guide)
-    .isQuestTurnedIn 133
-    .maxlevel 37
 step
     .goto Duskwood,78.35,35.95
     >>Open |cRXP_PICK_Tear of Tilloa|r. Loot |cRXP_LOOT_Tear of Tilloa|r (A Noble Brew)
@@ -51,26 +43,13 @@ step
     .isQuestTurnedIn 173
     .maxlevel 36
 step
-    .goto Duskwood,74.83,44.22
-    >>Talk to |cRXP_FRIENDLY_Watcher Backus|r in Darkshire, in or next to the inn
-    .turnin -1243,1 >>Turn in The Missing Diplomat if you have it
-    .target Watcher Backus
-    .isOnQuest 1243
-step
-    .goto Duskwood,74.83,44.22
-    >>Talk to |cRXP_FRIENDLY_Watcher Backus|r in Darkshire, in or next to the inn
-    .accept 1244 >>Accept The Missing Diplomat (level 28)
-    .target Watcher Backus
-    *Only if you have done The Missing Diplomat (1243, starts in Stormwind City)
-    .isQuestTurnedIn 1243
+    .goto Duskwood,73.54,46.82
+    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
+    .accept 58 >>Accept The Night Watch
+    .target Commander Althea Ebonlocke
+    *Only if you have done The Night Watch (57, in the 21-25 guide)
+    .isQuestTurnedIn 57
     .maxlevel 37
-step
-    .goto Duskwood,63.98,49.83
-    >>Kill 12 |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
-    .complete -221,1
-    .mob Nightbane Dark Runner
-    .isOnQuest 221
-    .maxlevel 36
 step
     .goto Duskwood,72.54,46.87
     >>Talk to |cRXP_FRIENDLY_Clerk Daltry|r in Darkshire, in the town hall
@@ -85,27 +64,6 @@ step
     *Only if you have done The Caravan Road (1041, starts in Stranglethorn Vale)
     .isQuestTurnedIn 1041
 step
-    .goto Duskwood,73.54,46.82
-    >>Talk to |cRXP_FRIENDLY_Commander Althea Ebonlocke|r in Darkshire
-    .accept 58 >>Accept The Night Watch
-    .target Commander Althea Ebonlocke
-    *Only if you have done The Night Watch (57, in the 21-25 guide)
-    .isQuestTurnedIn 57
-    .maxlevel 37
-step
-    .goto Duskwood,75.75,47.57
-    >>Talk to |cRXP_FRIENDLY_Calor|r in Darkshire
-    .turnin -221,1 >>Turn in Worgen in the Woods
-    .target Calor
-    .isOnQuest 221
-step
-    .goto Duskwood,75.75,47.57
-    >>Talk to |cRXP_FRIENDLY_Calor|r in Darkshire
-    .accept 222 >>Accept Worgen in the Woods
-    .target Calor
-    .isQuestTurnedIn 221
-    .maxlevel 38
-step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
     .turnin 1042 >>Turn in The Carevin Family
@@ -119,25 +77,18 @@ step
     .isQuestTurnedIn 1042
     .maxlevel 37
 step
-    .goto Duskwood,72.32,70.19
-    >>Kill 8 |cRXP_ENEMY_Nightbane Vile Fang|r (Worgen in the Woods)
-    .complete -222,1
-    .mob Nightbane Vile Fang
-    .isOnQuest 222
-    .maxlevel 38
-step
     .goto Duskwood,73.53,79.14
     >>Go to |cRXP_PICK_Mound of Dirt|r and do what the quest asks (The Scythe of Elune)
     .complete -1043,1
     .isOnQuest 1043
     .maxlevel 37
 step
-    .goto Duskwood,62.33,82.20
-    >>Kill 8 |cRXP_ENEMY_Nightbane Tainted One|r (Worgen in the Woods)
-    .complete -222,2
-    .mob Nightbane Tainted One
-    .isOnQuest 222
-    .maxlevel 38
+    .goto Duskwood,64.39,73.12
+    >>Kill 12 |cRXP_ENEMY_Nightbane Dark Runner|r (Worgen in the Woods)
+    .complete -221,1
+    .mob Nightbane Dark Runner
+    .isOnQuest 221
+    .maxlevel 36
 step
     .goto Duskwood,41.61,68.88
     >>Kill |cRXP_ENEMY_Lost Watcher|r until you get |cRXP_LOOT_Merrick's Bow|r, then use it to start the quest
@@ -147,10 +98,39 @@ step
     .accept 96138 >>Accept Merrick's Bow
     .maxlevel 37
 step
-    .goto Duskwood,36.57,72.44
-    >>Kill 4 |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
-    .complete -96138,2
-    .mob Splinter Fist Taskmaster
+    .goto Duskwood,28.11,31.46
+    >>Talk to |cRXP_FRIENDLY_Abercrombie|r in his shack north of the Raven Hill Cemetery
+    .accept 134 >>Accept Ogre Thieves
+    .target Abercrombie
+    *Only if you have done Ghoulish Effigy (133, in the 21-25 guide)
+    .isQuestTurnedIn 133
+    .maxlevel 37
+step
+    .goto Duskwood,23.71,34.07
+    >>In the eastern Raven Hill mausoleum: Kill 20 |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
+    .complete -58,1
+    .mob Plague Spreader
+    .isOnQuest 58
+    .maxlevel 37
+step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .accept 269 >>Accept Seeking Wisdom
+    .target Sven Yorgen
+    *Seeking Wisdom: keep it, you turn it in when you go to Bishop Farthing in Stormwind City
+    *Only if you have done Proving Your Worth (323, in the 21-25 guide)
+    .isQuestTurnedIn 323
+step
+    .goto Duskwood,33.42,76.35
+    >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
+    .complete -134,1
+    .isOnQuest 134
+    .maxlevel 37
+step
+    .goto Duskwood,34.68,75.65
+    >>Kill 8 |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
+    .complete -96138,1
+    .mob Splinter Fist Warrior
     .isOnQuest 96138
     .maxlevel 37
 step
@@ -161,66 +141,11 @@ step
     .isOnQuest 181
     .maxlevel 37
 step
-    .goto Duskwood,34.68,75.65
-    >>Kill 8 |cRXP_ENEMY_Splinter Fist Warrior|r (Merrick's Bow)
-    .complete -96138,1
-    .mob Splinter Fist Warrior
+    .goto Duskwood,36.57,72.44
+    >>Kill 4 |cRXP_ENEMY_Splinter Fist Taskmaster|r (Merrick's Bow)
+    .complete -96138,2
+    .mob Splinter Fist Taskmaster
     .isOnQuest 96138
-    .maxlevel 37
-step
-    .goto Duskwood,33.42,76.35
-    >>Open |cRXP_PICK_Abercrombie's Crate|r. Loot |cRXP_LOOT_Abercrombie's Crate|r (Ogre Thieves)
-    .complete -134,1
-    .isOnQuest 134
-    .maxlevel 37
-step
-    .goto Duskwood,23.92,72.07
-    >>Open |cRXP_PICK_Defias Strongbox|r. Loot |cRXP_LOOT_Defias Docket|r (The Missing Diplomat)
-    .complete -1244,1
-    .isOnQuest 1244
-    .maxlevel 37
-step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin -325,1 >>Turn in Armed and Ready if you have it
-    .target Sven Yorgen
-    .isOnQuest 325
-step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .accept 55 >>Accept Morbent Fel
-    .target Sven Yorgen
-    *Only if you have done Armed and Ready (325, starts in Stormwind City)
-    .isQuestTurnedIn 325
-    .maxlevel 40
-step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .accept 269 >>Accept Seeking Wisdom
-    .target Sven Yorgen
-    *Seeking Wisdom: keep it, you turn it in when you go to Bishop Farthing in Stormwind City
-    *Only if you have done Proving Your Worth (323, in the 21-25 guide)
-    .isQuestTurnedIn 323
-step
-    .goto Duskwood,16.90,33.40
-    >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). You need |cRXP_LOOT_Morbent's Bane|r for this, which the quest gives you (Morbent Fel)
-    .complete -55,1
-    .use 7297
-    .mob Morbent Fel
-    .isOnQuest 55
-    .maxlevel 40
-step
-    .goto Duskwood,7.78,34.07
-    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin -55,1 >>Turn in Morbent Fel
-    .target Sven Yorgen
-    .isOnQuest 55
-step
-    .goto Duskwood,23.71,34.07
-    >>In the eastern Raven Hill mausoleum: Kill 20 |cRXP_ENEMY_Plague Spreader|r (The Night Watch)
-    .complete -58,1
-    .mob Plague Spreader
-    .isOnQuest 58
     .maxlevel 37
 step
     .goto Duskwood,28.11,31.46
@@ -309,6 +234,104 @@ step
     .target Commander Althea Ebonlocke
     .isOnQuest 58
 step
+    .goto Duskwood,75.32,49.02
+    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
+    .turnin -1043,1 >>Turn in The Scythe of Elune
+    .target Jonathan Carevin
+    .isOnQuest 1043
+step
+    .goto Duskwood,75.32,49.02
+    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
+    .accept 1044 >>Accept Answered Questions
+    .target Jonathan Carevin
+    *Answered Questions: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
+    .isQuestTurnedIn 1043
+step
+    .goto Duskwood,75.75,47.57
+    >>Talk to |cRXP_FRIENDLY_Calor|r in Darkshire
+    .turnin -221,1 >>Turn in Worgen in the Woods
+    .target Calor
+    .isOnQuest 221
+step
+    .goto Duskwood,79.80,48.02
+    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
+    .turnin -181,1 >>Turn in Look to the Stars
+    .target Viktori Prism'Antras
+    .isOnQuest 181
+step
+    .goto Duskwood,74.83,44.22
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
+    .goto Duskwood,74.83,44.22
+    >>Talk to |cRXP_FRIENDLY_Watcher Backus|r in Darkshire, in or next to the inn
+    .turnin -1243,1 >>Turn in The Missing Diplomat if you have it
+    .target Watcher Backus
+    .isOnQuest 1243
+step
+    .goto Duskwood,74.83,44.22
+    >>Talk to |cRXP_FRIENDLY_Watcher Backus|r in Darkshire, in or next to the inn
+    .accept 1244 >>Accept The Missing Diplomat
+    .target Watcher Backus
+    *Only if you have done The Missing Diplomat (1243, starts in Stormwind City)
+    .isQuestTurnedIn 1243
+    .maxlevel 37
+step
+    .goto Duskwood,75.75,47.57
+    >>Talk to |cRXP_FRIENDLY_Calor|r in Darkshire
+    .accept 222 >>Accept Worgen in the Woods
+    .target Calor
+    .isQuestTurnedIn 221
+    .maxlevel 38
+step
+    .goto Duskwood,72.32,70.19
+    >>Kill 8 |cRXP_ENEMY_Nightbane Vile Fang|r (Worgen in the Woods)
+    .complete -222,1
+    .mob Nightbane Vile Fang
+    .isOnQuest 222
+    .maxlevel 38
+step
+    .goto Duskwood,62.33,82.20
+    >>Kill 8 |cRXP_ENEMY_Nightbane Tainted One|r (Worgen in the Woods)
+    .complete -222,2
+    .mob Nightbane Tainted One
+    .isOnQuest 222
+    .maxlevel 38
+step
+    .goto Duskwood,23.92,72.07
+    >>Open |cRXP_PICK_Defias Strongbox|r. Loot |cRXP_LOOT_Defias Docket|r (The Missing Diplomat)
+    .complete -1244,1
+    .isOnQuest 1244
+    .maxlevel 37
+step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .turnin -325,1 >>Turn in Armed and Ready if you have it
+    .target Sven Yorgen
+    .isOnQuest 325
+step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .accept 55 >>Accept Morbent Fel
+    .target Sven Yorgen
+    *Only if you have done Armed and Ready (325, starts in Stormwind City)
+    .isQuestTurnedIn 325
+    .maxlevel 40
+step
+    .goto Duskwood,16.90,33.40
+    >>Kill |cRXP_ENEMY_Morbent Fel|r (elite, bring help). You need |cRXP_LOOT_Morbent's Bane|r for this, which the quest gives you (Morbent Fel)
+    .complete -55,1
+    .use 7297
+    .mob Morbent Fel
+    .isOnQuest 55
+    .maxlevel 40
+step
+    .goto Duskwood,7.78,34.07
+    >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
+    .turnin -55,1 >>Turn in Morbent Fel
+    .target Sven Yorgen
+    .isOnQuest 55
+step
     .goto Duskwood,74.83,44.22
     >>Talk to |cRXP_FRIENDLY_Watcher Backus|r in Darkshire, in or next to the inn
     .turnin -1244,1 >>Turn in The Missing Diplomat
@@ -317,7 +340,7 @@ step
 step
     .goto Duskwood,74.83,44.22
     >>Talk to |cRXP_FRIENDLY_Watcher Backus|r in Darkshire, in or next to the inn
-    .accept 1245 >>Accept The Missing Diplomat (level 28)
+    .accept 1245 >>Accept The Missing Diplomat
     .target Watcher Backus
     *The Missing Diplomat: keep it, you turn it in when you go to Elling Trias in Stormwind City
     .isQuestTurnedIn 1244
@@ -336,25 +359,6 @@ step
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
-    .turnin -1043,1 >>Turn in The Scythe of Elune
-    .target Jonathan Carevin
-    .isOnQuest 1043
-step
-    .goto Duskwood,75.32,49.02
-    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
-    .accept 1044 >>Accept Answered Questions
-    .target Jonathan Carevin
-    *Answered Questions: keep it, you turn it in when you go to Thyn'tel Bladeweaver in Darnassus
-    .isQuestTurnedIn 1043
-step
-    .goto Duskwood,75.32,49.02
-    >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
     .turnin -223 >>Turn in Worgen in the Woods
     .target Jonathan Carevin
     .isOnQuest 223
-step
-    .goto Duskwood,79.80,48.02
-    >>Talk to |cRXP_FRIENDLY_Viktori Prism'Antras|r
-    .turnin -181,1 >>Turn in Look to the Stars
-    .target Viktori Prism'Antras
-    .isOnQuest 181

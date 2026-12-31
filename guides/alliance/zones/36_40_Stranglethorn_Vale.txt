@@ -8,11 +8,11 @@
 #next 41-45 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,38.04,3.01
+    .goto Stranglethorn Vale,35.66,10.81
     >>|cRXP_WARN_The quests in this guide are for level 36 and up. If you're lower, do another zone of your level first|r
     .xp 36
 step
-    .goto Stranglethorn Vale,38.04,3.01
+    .goto Stranglethorn Vale,35.66,10.81
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Meal Served Cold: level 37, from Angus Stern in Stormwind City
     *Ansirem's Key: from Archmage Ansirem Runeweaver in Alterac Mountains
@@ -21,26 +21,18 @@ step
     *I Know a Guy: from Friz Frazzlespark in Riverglades
     +On my way
 step
-    .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .accept 202 >>Accept Colonel Kurzen
-    .target Lieutenant Doren
-    *Only if you have done Special Forces (574, in the 31-35 guide)
-    .isQuestTurnedIn 574
-    .maxlevel 50
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .turnin -78823,1 >>Turn in Terror of the Desert Skies if you have it
+    .target Hemet Nesingwary
+    .isOnQuest 78823
 step
-    .goto Stranglethorn Vale,38.00,3.01
-    >>Click |cRXP_PICK_Lost Shipping Crate|r
-    .accept 93443 >>Accept Lost Shipping Crate
-    *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
-step
-    .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .accept 205 >>Accept Troll Witchery
-    .target Brother Nimetz
-    *Troll Witchery: needed for quests in The Drowned City
-    *Only if you have done Kurzen's Mystery (207, in the 31-35 guide)
-    .isQuestTurnedIn 207
+    .goto Stranglethorn Vale,35.55,10.55
+    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
+    .accept 193 >>Accept Panther Mastery
+    .target Sir S. J. Erlgadin
+    *Only if you have done Panther Mastery (192, in the 31-35 guide)
+    .isQuestTurnedIn 192
     .maxlevel 50
 step
     .goto Stranglethorn Vale,35.66,10.53
@@ -61,56 +53,56 @@ step
     .isOnQuest 338
     .maxlevel 50
 step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .accept 196 >>Accept Raptor Mastery
-    .target Hemet Nesingwary
-    *Only if you have done Raptor Mastery (195, in the 31-35 guide)
-    .isQuestTurnedIn 195
-    .maxlevel 51
-step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -78823,1 >>Turn in Terror of the Desert Skies if you have it
-    .target Hemet Nesingwary
-    .isOnQuest 78823
-step
-    .goto Stranglethorn Vale,35.55,10.55
-    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .accept 193 >>Accept Panther Mastery
-    .target Sir S. J. Erlgadin
-    *Only if you have done Panther Mastery (192, in the 31-35 guide)
-    .isQuestTurnedIn 192
+    .goto Stranglethorn Vale,37.83,3.56
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
+    .accept 205 >>Accept Troll Witchery
+    .target Brother Nimetz
+    *Troll Witchery: needed for quests in The Drowned City
+    *Only if you have done Kurzen's Mystery (207, in the 31-35 guide)
+    .isQuestTurnedIn 207
     .maxlevel 50
 step
-    .goto Stranglethorn Vale,24.79,10.98
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 1|r (Chapter I)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 8|r (Chapter I)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 20|r (Chapter III)
-    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 27|r (Chapter IV)
-    .complete -339,1
-    .complete -339,4
-    .complete -341,2
-    .complete -342,3
-    .mob Bloodscalp Mystic
-    .mob Bloodscalp Scout
-    .mob Bloodscalp Hunter
-    .isOnQuest 339,341,342
+    .goto Stranglethorn Vale,38.00,3.01
+    >>Click |cRXP_PICK_Lost Shipping Crate|r
+    .accept 93443 >>Accept Lost Shipping Crate
+    *Lost Shipping Crate: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
+step
+    .goto Stranglethorn Vale,38.04,3.01
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
+    .accept 202 >>Accept Colonel Kurzen
+    .target Lieutenant Doren
+    *Only if you have done Special Forces (574, in the 31-35 guide)
+    .isQuestTurnedIn 574
     .maxlevel 50
 step
-    .goto Stranglethorn Vale,33.43,37.21
-    >>Kill 10 |cRXP_ENEMY_Jungle Stalker|r (Raptor Mastery)
-    .complete -196,1
-    .mob Jungle Stalker
-    .isOnQuest 196
-    .maxlevel 51
+    .goto Stranglethorn Vale,47.88,6.86
+    >>Kill 6 |cRXP_ENEMY_Kurzen Elite|r (Colonel Kurzen)
+    +Colonel Kurzen: part 1 done
+    .mob Kurzen Elite
+    .isOnQuest 202
+    .maxlevel 50
 step
-    .goto Stranglethorn Vale,36.46,41.15
-    >>Kill |cRXP_ENEMY_Cold Eye Basilisk|r. Loot |cRXP_LOOT_Chilled Basilisk Haunch|r (A Meal Served Cold)
-    *A Meal Served Cold: keep it, you turn it in when you go to Angus Stern in Stormwind City
-    .complete -212,1
-    .mob Cold Eye Basilisk
-    .isOnQuest 212
+    .goto Stranglethorn Vale,49.13,5.73
+    >>Kill 4 |cRXP_ENEMY_Kurzen Subchief|r (Colonel Kurzen)
+    +Colonel Kurzen: part 2 done
+    .mob Kurzen Subchief
+    .isOnQuest 202
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,49.94,3.95
+    >>Kill |cRXP_ENEMY_Colonel Kurzen|r (elite, bring help). Loot |cRXP_LOOT_Kurzen's Head|r (Colonel Kurzen)
+    .complete -202,1
+    .complete -202,2
+    .complete -202,3
+    .mob Colonel Kurzen
+    .isOnQuest 202
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,49.60,24.00
+    >>Kill |cRXP_ENEMY_Bhag'thera|r (elite, bring help). Loot |cRXP_LOOT_Fang of Bhag'thera|r (Panther Mastery)
+    .complete -193,1
+    .mob Bhag'thera
+    .isOnQuest 193
     .maxlevel 50
 step
     .goto Stranglethorn Vale,46.48,39.09
@@ -171,69 +163,169 @@ step
     .isOnQuest 342
     .maxlevel 50
 step
-    .goto Stranglethorn Vale,49.60,24.00
+    .goto Stranglethorn Vale,28.38,76.25
     >>You already carry |cRXP_LOOT_Partial Mystical Notes|r (Partial Mystical Notes)
     *The arrow points to your next stop
     .complete -95384,1
     .isOnQuest 95384
     .maxlevel 50
 step
-    .goto Stranglethorn Vale,49.60,24.00
-    >>Kill |cRXP_ENEMY_Bhag'thera|r (elite, bring help). Loot |cRXP_LOOT_Fang of Bhag'thera|r (Panther Mastery)
-    .complete -193,1
-    .mob Bhag'thera
+    .goto Stranglethorn Vale,28.38,76.25
+    >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r in Booty Bay
+    .turnin -95384 >>Turn in Partial Mystical Notes
+    .target Dudd Fizzlescroll
+step
+    .goto Stranglethorn Vale,27.28,77.53
+    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
+    .turnin -603,1 >>Turn in Ansirem's Key if you have it
+    .target Catelyn the Blade
+    .isOnQuest 603
+step
+    .goto Stranglethorn Vale,27.28,77.53
+    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
+    .accept 610 >>Accept "Pretty Boy" Duncan
+    .target Catelyn the Blade
+    *Only if you have done Ansirem's Key (603, starts in Alterac Mountains)
+    .isQuestTurnedIn 603
+    .maxlevel 48
+step
+    .goto Stranglethorn Vale,27.37,74.08
+    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
+    .turnin -95295,1 >>Turn in I Know a Guy if you have it
+    .target Caravaneer Ruzzgot
+    .isOnQuest 95295
+step
+    .goto Stranglethorn Vale,27.37,74.08
+    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
+    .accept 95322 >>Accept Get the Goods
+    .target Caravaneer Ruzzgot
+    *Only if you have done I Know a Guy (95295, starts in Riverglades)
+    .isQuestTurnedIn 95295
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,29.85,71.00
+    >>Outside of Booty Bay: Go to |cRXP_PICK_Bloodsail Trunk|r and do what the quest asks (Get the Goods)
+    .complete -95322,1
+    .isOnQuest 95322
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,27.39,69.42
+    >>Kill |cRXP_ENEMY_"Pretty Boy" Duncan|r. Loot |cRXP_LOOT_Catelyn's Blade|r ("Pretty Boy" Duncan)
+    .complete -610,1
+    .mob "Pretty Boy" Duncan
+    .isOnQuest 610
+    .maxlevel 48
+step
+    .goto Stranglethorn Vale,27.37,74.08
+    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
+    .turnin -95322,1 >>Turn in Get the Goods
+    .target Caravaneer Ruzzgot
+    .isOnQuest 95322
+step
+    .goto Stranglethorn Vale,27.37,74.08
+    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
+    .accept 95325 >>Accept We've Been Robbed!
+    .target Caravaneer Ruzzgot
+    .isQuestTurnedIn 95322
+step
+    .goto Stranglethorn Vale,27.17,77.01
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
+    .turnin -669,1 >>Turn in Sunken Treasure if you have it
+    .target Fleet Master Seahorn
+    .isOnQuest 669
+step
+    .goto Stranglethorn Vale,27.17,77.01
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
+    .accept 670 >>Accept Sunken Treasure
+    .target Fleet Master Seahorn
+    *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
+    *Only if you have done Sunken Treasure (669, starts in Arathi Highlands)
+    .isQuestTurnedIn 669
+step
+    .goto Stranglethorn Vale,27.28,77.53
+    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
+    .turnin -610,1 >>Turn in "Pretty Boy" Duncan
+    .target Catelyn the Blade
+    .isOnQuest 610
+step
+    .goto Stranglethorn Vale,27.28,77.53
+    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
+    .accept 611 >>Accept The Curse of the Tides
+    .target Catelyn the Blade
+    .isQuestTurnedIn 610
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,26.98,77.29
+    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
+    .turnin -79235,1 >>Turn in On the Lam if you have it
+    .target Tokal
+    .isOnQuest 79235
+step
+    .goto Stranglethorn Vale,26.98,77.29
+    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
+    .accept 79236 >>Accept Cherry for Your Thoughts?
+    .target Tokal
+    *Only if you have done On the Lam (79235, starts in Desolace)
+    .isQuestTurnedIn 79235
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,27.04,77.17
+    >>Buy |cRXP_LOOT_Cherry Grog|r from |cRXP_FRIENDLY_Nixxrax Fillamug|r (Cherry for Your Thoughts?)
+    .complete -79236,1
+    .target Nixxrax Fillamug
+    .isOnQuest 79236
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,26.98,77.29
+    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
+    .turnin -79236,1 >>Turn in Cherry for Your Thoughts?
+    .target Tokal
+    .isOnQuest 79236
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .accept 95791 >>Accept The Saltseer Captain
+    .accept 95789 >>Accept Shady Saltseers
+    .target Krazek
+    *The Saltseer Captain: done inside The Drowned City. Pick it up now, finish it with a group
+    *Shady Saltseers: done inside The Drowned City. Pick it up now, finish it with a group
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,24.97,23.58
+    >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r. You need |cRXP_LOOT_Catelyn's Blade|r for this, which the quest gives you (The Curse of the Tides)
+    .complete -611,1
+    .use 4027
+    .mob Gazban
+    .isOnQuest 611
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,24.79,10.98
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 8|r (Chapter I)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 1|r (Chapter I)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 20|r (Chapter III)
+    >>Kill |cRXP_ENEMY_Bloodscalp Mystic|r, |cRXP_ENEMY_Bloodscalp Scout|r or |cRXP_ENEMY_Bloodscalp Hunter|r. Loot |cRXP_LOOT_Green Hills of Stranglethorn - Page 27|r (Chapter IV)
+    .complete -339,4
+    .complete -339,1
+    .complete -341,2
+    .complete -342,3
+    .mob Bloodscalp Mystic
+    .mob Bloodscalp Scout
+    .mob Bloodscalp Hunter
+    .isOnQuest 339,341,342
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,35.55,10.55
+    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
+    .turnin -193,1 >>Turn in Panther Mastery
+    .target Sir S. J. Erlgadin
     .isOnQuest 193
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,47.88,6.86
-    >>Kill 6 |cRXP_ENEMY_Kurzen Elite|r (Colonel Kurzen)
-    +Colonel Kurzen: part 1 done
-    .mob Kurzen Elite
-    .isOnQuest 202
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,49.13,5.73
-    >>Kill 4 |cRXP_ENEMY_Kurzen Subchief|r (Colonel Kurzen)
-    +Colonel Kurzen: part 2 done
-    .mob Kurzen Subchief
-    .isOnQuest 202
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,49.94,3.95
-    >>Kill |cRXP_ENEMY_Colonel Kurzen|r (elite, bring help). Loot |cRXP_LOOT_Kurzen's Head|r (Colonel Kurzen)
-    .complete -202,1
-    .complete -202,2
-    .complete -202,3
-    .mob Colonel Kurzen
-    .isOnQuest 202
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,38.04,3.01
-    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .turnin -202,1 >>Turn in Colonel Kurzen
-    .target Lieutenant Doren
-    .isOnQuest 202
-step
-    .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .turnin -205,1 >>Turn in Troll Witchery
-    .target Brother Nimetz
-    .isOnQuest 205
-step
-    .goto Stranglethorn Vale,37.83,3.56
-    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .accept 95786 >>Accept An Acquaintance in Southshore
-    .target Brother Nimetz
-    *An Acquaintance in Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
-    *An Acquaintance in Southshore: needed for quests in The Drowned City
-    .isQuestTurnedIn 205
 step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
+    .turnin -342,1 >>Turn in Chapter IV
     .turnin -339,1 >>Turn in Chapter I
     .turnin -340,1 >>Turn in Chapter II
     .turnin -341,1 >>Turn in Chapter III
-    .turnin -342,1 >>Turn in Chapter IV
     .target Barnil Stonepot
 step
     .goto Stranglethorn Vale,35.66,10.53
@@ -255,22 +347,74 @@ step
     .target Barnil Stonepot
     .isOnQuest 338
 step
-    .goto Stranglethorn Vale,35.55,10.55
-    >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .turnin -193,1 >>Turn in Panther Mastery
-    .target Sir S. J. Erlgadin
-    .isOnQuest 193
+    .goto Stranglethorn Vale,37.83,3.56
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
+    .turnin -205,1 >>Turn in Troll Witchery
+    .target Brother Nimetz
+    .isOnQuest 205
 step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -196,1 >>Turn in Raptor Mastery
-    .target Hemet Nesingwary
-    .isOnQuest 196
+    .goto Stranglethorn Vale,37.83,3.56
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
+    .accept 95786 >>Accept An Acquaintance in Southshore
+    .target Brother Nimetz
+    *An Acquaintance in Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
+    *An Acquaintance in Southshore: needed for quests in The Drowned City
+    .isQuestTurnedIn 205
 step
-    .goto Stranglethorn Vale,28.10,76.22
-    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
-    .accept 595 >>Accept The Bloodsail Buccaneers (level 37)
-    .target First Mate Crazz
+    .goto Stranglethorn Vale,38.04,3.01
+    >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
+    .turnin -202,1 >>Turn in Colonel Kurzen
+    .target Lieutenant Doren
+    .isOnQuest 202
+step
+    .goto Stranglethorn Vale,42.77,18.54
+    >>Click |cRXP_PICK_Venture Co. Ledger|r
+    .turnin -95325 >>Turn in We've Been Robbed!
+    .isOnQuest 95325
+step
+    .goto Stranglethorn Vale,42.77,18.54
+    >>Click |cRXP_PICK_Venture Co. Ledger|r
+    .accept 95326 >>Accept The Big Payback
+    .isQuestTurnedIn 95325
+    .maxlevel 48
+step
+    .goto Stranglethorn Vale,43.36,20.43
+    >>Kill |cRXP_ENEMY_Venture Co. Agent|r. Loot |cRXP_LOOT_Ruzzgot's Shipment|r (The Big Payback)
+    .complete -95326,1
+    .mob Venture Co. Agent
+    .isOnQuest 95326
+    .maxlevel 48
+step
+    .goto Stranglethorn Vale,36.46,41.15
+    >>Kill |cRXP_ENEMY_Cold Eye Basilisk|r. Loot |cRXP_LOOT_Chilled Basilisk Haunch|r (A Meal Served Cold)
+    *A Meal Served Cold: keep it, you turn it in when you go to Angus Stern in Stormwind City
+    .complete -212,1
+    .mob Cold Eye Basilisk
+    .isOnQuest 212
+    .maxlevel 50
+step
+    .goto Stranglethorn Vale,27.37,74.08
+    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
+    .turnin -95326,1 >>Turn in The Big Payback
+    .target Caravaneer Ruzzgot
+    .isOnQuest 95326
+step
+    .goto Stranglethorn Vale,27.37,74.08
+    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
+    .accept 95327 >>Accept All's Well That Ends Well
+    .target Caravaneer Ruzzgot
+    *All's Well That Ends Well: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
+    .isQuestTurnedIn 95326
+step
+    .goto Stranglethorn Vale,27.23,76.87
+    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
+    .turnin -611,1 >>Turn in The Curse of the Tides
+    .target Baron Revilgaz
+    .isOnQuest 611
+step
+    .goto Stranglethorn Vale,27.78,77.07
+    >>|cRXP_WARN_The next quests are for level 38 and up. If you're lower, do another zone of your level first|r
+    .xp 38
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r in Booty Bay
@@ -278,19 +422,45 @@ step
     .target "Sea Wolf" MacKinley
     .maxlevel 51
 step
-    .goto Stranglethorn Vale,27.28,77.53
-    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
-    .turnin -603,1 >>Turn in Ansirem's Key if you have it
-    .target Catelyn the Blade
-    .isOnQuest 603
+    .goto Stranglethorn Vale,28.10,76.22
+    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
+    .accept 595 >>Accept The Bloodsail Buccaneers
+    .target First Mate Crazz
 step
-    .goto Stranglethorn Vale,27.28,77.53
-    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
-    .accept 610 >>Accept "Pretty Boy" Duncan
-    .target Catelyn the Blade
-    *Only if you have done Ansirem's Key (603, starts in Alterac Mountains)
-    .isQuestTurnedIn 603
-    .maxlevel 48
+    .goto Stranglethorn Vale,32.57,66.64
+    >>Kill |cRXP_ENEMY_Elder Mistvale Gorilla|r. Loot 5 |cRXP_LOOT_Mistvale Giblets|r (Scaring Shaky)
+    .complete -606,1
+    .mob Elder Mistvale Gorilla
+    .isOnQuest 606
+    .maxlevel 51
+step
+    .goto Stranglethorn Vale,27.28,69.52
+    >>Click |cRXP_PICK_Bloodsail Correspondence|r
+    .turnin 595 >>Turn in The Bloodsail Buccaneers
+    .accept 597 >>Accept The Bloodsail Buccaneers
+step
+    .goto Stranglethorn Vale,28.10,76.22
+    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
+    .turnin 597 >>Turn in The Bloodsail Buccaneers
+    .accept 599 >>Accept The Bloodsail Buccaneers
+    .target First Mate Crazz
+step
+    .goto Stranglethorn Vale,28.59,75.90
+    >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r in Booty Bay
+    .accept 576 >>Accept Keep An Eye Out
+    .target Dizzy One-Eye
+    .maxlevel 52
+step
+    .goto Stranglethorn Vale,27.17,77.01
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
+    .turnin 599 >>Turn in The Bloodsail Buccaneers
+    .target Fleet Master Seahorn
+step
+    .goto Stranglethorn Vale,27.17,77.01
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
+    .accept 604 >>Accept The Bloodsail Buccaneers
+    .target Fleet Master Seahorn
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
@@ -300,125 +470,25 @@ step
     .isQuestTurnedIn 605
     .maxlevel 51
 step
-    .goto Stranglethorn Vale,27.37,74.08
-    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .turnin -95295,1 >>Turn in I Know a Guy if you have it
-    .target Caravaneer Ruzzgot
-    .isOnQuest 95295
-step
-    .goto Stranglethorn Vale,27.37,74.08
-    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .accept 95322 >>Accept Get the Goods
-    .target Caravaneer Ruzzgot
-    *Only if you have done I Know a Guy (95295, starts in Riverglades)
-    .isQuestTurnedIn 95295
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,27.28,69.52
-    >>Click |cRXP_PICK_Bloodsail Correspondence|r
-    .turnin 595 >>Turn in The Bloodsail Buccaneers
-    .accept 597 >>Accept The Bloodsail Buccaneers (level 37)
-step
-    .goto Stranglethorn Vale,27.39,69.42
-    >>Kill |cRXP_ENEMY_"Pretty Boy" Duncan|r. Loot |cRXP_LOOT_Catelyn's Blade|r ("Pretty Boy" Duncan)
-    .complete -610,1
-    .mob "Pretty Boy" Duncan
-    .isOnQuest 610
-    .maxlevel 48
-step
-    .goto Stranglethorn Vale,29.85,71.00
-    >>Outside of Booty Bay: Go to |cRXP_PICK_Bloodsail Trunk|r and do what the quest asks (Get the Goods)
-    .complete -95322,1
-    .isOnQuest 95322
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,27.37,74.08
-    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .turnin -95322,1 >>Turn in Get the Goods
-    .target Caravaneer Ruzzgot
-    .isOnQuest 95322
-step
-    .goto Stranglethorn Vale,27.37,74.08
-    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .accept 95325 >>Accept We've Been Robbed!
-    .target Caravaneer Ruzzgot
-    .isQuestTurnedIn 95322
-step
-    .goto Stranglethorn Vale,28.10,76.22
-    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
-    .turnin 597 >>Turn in The Bloodsail Buccaneers
-    .accept 599 >>Accept The Bloodsail Buccaneers (level 37)
-    .target First Mate Crazz
-step
-    .goto Stranglethorn Vale,28.59,75.90
-    >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r in Booty Bay
-    .accept 576 >>Accept Keep An Eye Out (level 37)
-    .target Dizzy One-Eye
-    .maxlevel 52
-step
-    .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
-    .turnin -669,1 >>Turn in Sunken Treasure if you have it
-    .turnin 599 >>Turn in The Bloodsail Buccaneers
-    .target Fleet Master Seahorn
-step
-    .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
-    .accept 670 >>Accept Sunken Treasure
-    .target Fleet Master Seahorn
-    *Sunken Treasure: keep it, you turn it in when you go to Shakes O'Breen in Arathi Highlands
-    *Only if you have done Sunken Treasure (669, starts in Arathi Highlands)
-    .isQuestTurnedIn 669
-step
-    .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
-    .accept 209 >>Accept Skullsplitter Tusks (level 37)
-    .target Kebok
-    *Only if you have done Bloodscalp Ears (189, in the 31-35 guide)
-    .isQuestTurnedIn 189
-    .maxlevel 52
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .accept 95789 >>Accept Shady Saltseers
-    .accept 95791 >>Accept The Saltseer Captain
-    .target Krazek
-    *Shady Saltseers: done inside The Drowned City. Pick it up now, finish it with a group
-    *The Saltseer Captain: done inside The Drowned City. Pick it up now, finish it with a group
-    .maxlevel 50
+    .goto Stranglethorn Vale,27.12,77.21
+    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
+    .turnin -1118,1 >>Turn in Back to Booty Bay if you have it
+    .target Crank Fizzlebub
+    .isOnQuest 1118
 step
     .goto Stranglethorn Vale,26.92,77.35
     >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
-    .accept 587 >>Accept Up to Snuff (level 37)
+    .accept 587 >>Accept Up to Snuff
     .target Deeg
     .maxlevel 51
 step
-    .goto Stranglethorn Vale,26.98,77.29
-    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
-    .turnin -79235,1 >>Turn in On the Lam if you have it
-    .target Tokal
-    .isOnQuest 79235
-step
-    .goto Stranglethorn Vale,26.98,77.29
-    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
-    .accept 79236 >>Accept Cherry for Your Thoughts?
-    .target Tokal
-    *Only if you have done On the Lam (79235, starts in Desolace)
-    .isQuestTurnedIn 79235
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,27.28,77.53
-    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
-    .turnin -610,1 >>Turn in "Pretty Boy" Duncan
-    .target Catelyn the Blade
-    .isOnQuest 610
-step
-    .goto Stranglethorn Vale,27.28,77.53
-    >>Talk to |cRXP_FRIENDLY_Catelyn the Blade|r in Booty Bay, in or next to the inn
-    .accept 611 >>Accept The Curse of the Tides
-    .target Catelyn the Blade
-    .isQuestTurnedIn 610
-    .maxlevel 50
+    .goto Stranglethorn Vale,27.15,82.68
+    >>Open |cRXP_PICK_Bloodsail Charts|r. Loot |cRXP_LOOT_Bloodsail Charts|r (The Bloodsail Buccaneers)
+    >>Open |cRXP_PICK_Bloodsail Orders|r. Loot |cRXP_LOOT_Bloodsail Orders|r (The Bloodsail Buccaneers)
+    *The Bloodsail Buccaneers has more parts after this
+    +Done here
+    .isOnQuest 604
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
@@ -441,65 +511,41 @@ step
     .xp <52,1
     .maxlevel 52
 step
-    .goto Stranglethorn Vale,32.57,66.64
-    >>Kill |cRXP_ENEMY_Elder Mistvale Gorilla|r. Loot 5 |cRXP_LOOT_Mistvale Giblets|r (Scaring Shaky)
-    .complete -606,1
-    .mob Elder Mistvale Gorilla
-    .isOnQuest 606
-    .maxlevel 51
+    .goto Stranglethorn Vale,30.64,90.17
+    >>Open |cRXP_PICK_Cortello's Riddle|r until you get |cRXP_LOOT_Cortello's Riddle|r, then use it to start the quest
+    .collect 4056,1,624
+    .use 4056
+    .accept 624 >>Accept Cortello's Riddle
+    *Cortello's Riddle: keep it, you turn it in when you go to A Soggy Scroll in Swamp of Sorrows
+    .maxlevel 53
 step
-    .goto Stranglethorn Vale,41.67,43.91
-    >>Kill |cRXP_ENEMY_Venture Co. Strip Miner|r, |cRXP_ENEMY_Venture Co. Tinkerer|r or |cRXP_ENEMY_Venture Co. Surveyor|r. Loot 10 |cRXP_LOOT_Singing Blue Crystal|r (Venture Company Mining)
-    .complete -600,1
-    .mob Venture Co. Strip Miner
-    .mob Venture Co. Tinkerer
-    .mob Venture Co. Surveyor
-    .isOnQuest 600
-    .maxlevel 51
+    .goto Stranglethorn Vale,28.23,82.40
+    >>Kill 10 |cRXP_ENEMY_Bloodsail Swashbuckler|r (The Bloodsail Buccaneers)
+    .complete -604,1
+    .complete -604,2
+    .complete -604,3
+    .mob Bloodsail Swashbuckler
+    .isOnQuest 604
+    .maxlevel 53
 step
-    .goto Stranglethorn Vale,46.48,39.09
-    >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot 18 |cRXP_LOOT_Skullsplitter Tusk|r (Skullsplitter Tusks)
-    .complete -209,1
-    .mob Skullsplitter Warrior
-    .mob Skullsplitter Axe Thrower
-    .mob Skullsplitter Mystic
-    .isOnQuest 209
+    .goto Stranglethorn Vale,26.92,77.35
+    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
+    .turnin -587,1 >>Turn in Up to Snuff
+    .target Deeg
+step
+    .goto Stranglethorn Vale,27.00,77.13
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
+    .accept 209 >>Accept Skullsplitter Tusks
+    .target Kebok
+    *Only if you have done Bloodscalp Ears (189, in the 31-35 guide)
+    .isQuestTurnedIn 189
     .maxlevel 52
 step
-    .goto Stranglethorn Vale,42.77,18.54
-    >>Click |cRXP_PICK_Venture Co. Ledger|r
-    .turnin -95325 >>Turn in We've Been Robbed!
-    .isOnQuest 95325
-step
-    .goto Stranglethorn Vale,42.77,18.54
-    >>Click |cRXP_PICK_Venture Co. Ledger|r
-    .accept 95326 >>Accept The Big Payback
-    .isQuestTurnedIn 95325
-    .maxlevel 48
-step
-    .goto Stranglethorn Vale,43.36,20.43
-    >>Kill |cRXP_ENEMY_Venture Co. Agent|r. Loot |cRXP_LOOT_Ruzzgot's Shipment|r (The Big Payback)
-    .complete -95326,1
-    .mob Venture Co. Agent
-    .isOnQuest 95326
-    .maxlevel 48
-step
-    .goto Stranglethorn Vale,24.97,23.58
-    >>Kill |cRXP_ENEMY_Gazban|r. Loot |cRXP_LOOT_Stone of the Tides|r. You need |cRXP_LOOT_Catelyn's Blade|r for this, which the quest gives you (The Curse of the Tides)
-    .complete -611,1
-    .use 4027
-    .mob Gazban
-    .isOnQuest 611
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,26.35,73.56
-    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
-    .accept 97332 >>Accept Twice Misplaced Trust
-    .target Wharfmaster Lozgil
-    *Twice Misplaced Trust: keep it, you turn it in when you go to Wharfmaster Whizzbuzz in Riverglades
-    *Only if you have done Anything of Value (97328, in the 31-35 guide); Zimmix's Great Escape (97331, in the 31-35 guide)
-    .isQuestTurnedIn 97328
-    .isQuestTurnedIn 97331
+    .goto Stranglethorn Vale,26.76,76.38
+    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
+    .accept 617 >>Accept Akiris by the Bundle
+    .target Privateer Bloads
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,26.90,73.59
     >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r in Booty Bay
@@ -512,18 +558,66 @@ step
     .target "Shaky" Phillipe
     .isQuestTurnedIn 606
 step
-    .goto Stranglethorn Vale,27.37,74.08
-    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .turnin -95326,1 >>Turn in The Big Payback
-    .target Caravaneer Ruzzgot
-    .isOnQuest 95326
+    .goto Stranglethorn Vale,27.05,62.46
+    >>Kill |cRXP_ENEMY_Naga Explorer|r. Loot 10 |cRXP_LOOT_Akiris Reed|r (Akiris by the Bundle)
+    .complete -617,1
+    .mob Naga Explorer
+    .isOnQuest 617
+    .maxlevel 53
 step
-    .goto Stranglethorn Vale,27.37,74.08
-    >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
-    .accept 95327 >>Accept All's Well That Ends Well
-    .target Caravaneer Ruzzgot
-    *All's Well That Ends Well: keep it, you turn it in when you go to Friz Frazzlespark in Riverglades
-    .isQuestTurnedIn 95326
+    .goto Stranglethorn Vale,41.67,43.91
+    >>Kill |cRXP_ENEMY_Venture Co. Strip Miner|r, |cRXP_ENEMY_Venture Co. Tinkerer|r or |cRXP_ENEMY_Venture Co. Surveyor|r. Loot 10 |cRXP_LOOT_Singing Blue Crystal|r (Venture Company Mining)
+    .complete -600,1
+    .mob Venture Co. Strip Miner
+    .mob Venture Co. Tinkerer
+    .mob Venture Co. Surveyor
+    .isOnQuest 600
+    .maxlevel 51
+step
+    .goto Stranglethorn Vale,46.48,39.09
+    >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r until you get |cRXP_LOOT_Torn Mystical Scroll|r, then use it to start the quest
+    .mob Skullsplitter Mystic
+    .collect 217161,1,95385
+    .use 217161
+    .accept 95385 >>Accept Torn Mystical Scroll
+    .maxlevel 53
+step
+    .goto Stranglethorn Vale,46.48,39.09
+    >>Kill |cRXP_ENEMY_Skullsplitter Warrior|r, |cRXP_ENEMY_Skullsplitter Axe Thrower|r or |cRXP_ENEMY_Skullsplitter Mystic|r. Loot 18 |cRXP_LOOT_Skullsplitter Tusk|r (Skullsplitter Tusks)
+    .complete -209,1
+    .mob Skullsplitter Warrior
+    .mob Skullsplitter Axe Thrower
+    .mob Skullsplitter Mystic
+    .isOnQuest 209
+    .maxlevel 52
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .accept 196 >>Accept Raptor Mastery
+    .target Hemet Nesingwary
+    *Only if you have done Raptor Mastery (195, in the 31-35 guide)
+    .isQuestTurnedIn 195
+    .maxlevel 51
+step
+    .goto Stranglethorn Vale,33.43,37.21
+    >>Kill 10 |cRXP_ENEMY_Jungle Stalker|r (Raptor Mastery)
+    .complete -196,1
+    .mob Jungle Stalker
+    .isOnQuest 196
+    .maxlevel 51
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .turnin -196,1 >>Turn in Raptor Mastery
+    .target Hemet Nesingwary
+    .isOnQuest 196
+step
+    .goto Stranglethorn Vale,35.66,10.81
+    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
+    .accept 197 >>Accept Raptor Mastery
+    .target Hemet Nesingwary
+    .isQuestTurnedIn 196
+    .maxlevel 53
 step
     .goto Stranglethorn Vale,28.59,75.90
     >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r in Booty Bay
@@ -532,7 +626,7 @@ step
 step
     .goto Stranglethorn Vale,28.38,76.25
     >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r in Booty Bay
-    .turnin -95384 >>Turn in Partial Mystical Notes
+    .turnin -95385 >>Turn in Torn Mystical Scroll
     .target Dudd Fizzlescroll
 step
     .goto Stranglethorn Vale,27.78,77.07
@@ -540,35 +634,10 @@ step
     .turnin -607 >>Turn in Return to MacKinley
     .target "Sea Wolf" MacKinley
 step
-    .goto Stranglethorn Vale,27.23,76.87
-    >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin -611,1 >>Turn in The Curse of the Tides
-    .target Baron Revilgaz
-    .isOnQuest 611
-step
-    .goto Stranglethorn Vale,27.04,77.17
-    >>Buy |cRXP_LOOT_Cherry Grog|r from |cRXP_FRIENDLY_Nixxrax Fillamug|r (Cherry for Your Thoughts?)
-    .complete -79236,1
-    .target Nixxrax Fillamug
-    .isOnQuest 79236
-    .maxlevel 50
-step
-    .goto Stranglethorn Vale,27.00,77.13
-    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
-    .turnin -209,1 >>Turn in Skullsplitter Tusks
-    .target Kebok
-    .isOnQuest 209
-step
-    .goto Stranglethorn Vale,26.92,77.35
-    >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
-    .turnin -587,1 >>Turn in Up to Snuff
-    .target Deeg
-step
-    .goto Stranglethorn Vale,26.98,77.29
-    >>Talk to |cRXP_FRIENDLY_Tokal|r in Booty Bay, in the inn
-    .turnin -79236,1 >>Turn in Cherry for Your Thoughts?
-    .target Tokal
-    .isOnQuest 79236
+    .goto Stranglethorn Vale,27.17,77.01
+    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
+    .turnin -604,1 >>Turn in The Bloodsail Buccaneers
+    .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.12,77.21
     >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
@@ -576,41 +645,32 @@ step
     .target Crank Fizzlebub
     .isOnQuest 600
 step
-    .goto Stranglethorn Vale,27.12,77.21
-    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
-    .xp 40
-step
-    .goto Stranglethorn Vale,27.12,77.21
-    >>Talk to |cRXP_FRIENDLY_Crank Fizzlebub|r in Booty Bay, in the inn
-    .turnin -1118,1 >>Turn in Back to Booty Bay if you have it
-    .target Crank Fizzlebub
-    .isOnQuest 1118
-step
-    .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
-    .accept 604 >>Accept The Bloodsail Buccaneers
-    .target Fleet Master Seahorn
-    .maxlevel 53
+    .goto Stranglethorn Vale,27.00,77.13
+    >>Talk to |cRXP_FRIENDLY_Kebok|r in Booty Bay, upstairs in the inn
+    .turnin -209,1 >>Turn in Skullsplitter Tusks
+    .target Kebok
+    .isOnQuest 209
 step
     .goto Stranglethorn Vale,26.76,76.38
     >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
-    .accept 617 >>Accept Akiris by the Bundle
+    .turnin -617,1 >>Turn in Akiris by the Bundle
     .target Privateer Bloads
-    .maxlevel 53
 step
-    .goto Stranglethorn Vale,27.05,62.46
-    >>Kill |cRXP_ENEMY_Naga Explorer|r. Loot 10 |cRXP_LOOT_Akiris Reed|r (Akiris by the Bundle)
-    .complete -617,1
-    .mob Naga Explorer
-    .isOnQuest 617
-    .maxlevel 53
+    .goto Stranglethorn Vale,26.76,76.38
+    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
+    .accept 623 >>Accept Akiris by the Bundle
+    .target Privateer Bloads
+    *Akiris by the Bundle: keep it, you turn it in when you go to Privateer Groy in Dustwallow Marsh
+    .isQuestTurnedIn 617
 step
-    .goto Stranglethorn Vale,35.66,10.81
-    >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .accept 197 >>Accept Raptor Mastery
-    .target Hemet Nesingwary
-    .isQuestTurnedIn 196
-    .maxlevel 53
+    .goto Stranglethorn Vale,26.35,73.56
+    >>Talk to |cRXP_FRIENDLY_Wharfmaster Lozgil|r in Booty Bay
+    .accept 97332 >>Accept Twice Misplaced Trust
+    .target Wharfmaster Lozgil
+    *Twice Misplaced Trust: keep it, you turn it in when you go to Wharfmaster Whizzbuzz in Riverglades
+    *Only if you have done Anything of Value (97328, in the 31-35 guide); Zimmix's Great Escape (97331, in the 31-35 guide)
+    .isQuestTurnedIn 97328
+    .isQuestTurnedIn 97331
 step
     .goto Stranglethorn Vale,31.50,41.20
     >>Kill |cRXP_ENEMY_Tethis|r (elite, bring help). Loot |cRXP_LOOT_Talon of Tethis|r (Raptor Mastery)
@@ -635,14 +695,6 @@ step
     .isQuestTurnedIn 197
     .maxlevel 53
 step
-    .goto Stranglethorn Vale,45.06,34.07
-    >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r until you get |cRXP_LOOT_Torn Mystical Scroll|r, then use it to start the quest
-    .mob Skullsplitter Mystic
-    .collect 217161,1,95385
-    .use 217161
-    .accept 95385 >>Accept Torn Mystical Scroll
-    .maxlevel 53
-step
     .goto Stranglethorn Vale,38.21,35.58
     >>Kill |cRXP_ENEMY_King Bangalash|r (elite, bring help). Loot |cRXP_LOOT_Head of Bangalash|r (Big Game Hunter)
     .complete -208,1
@@ -655,44 +707,3 @@ step
     .turnin -208,1 >>Turn in Big Game Hunter
     .target Hemet Nesingwary
     .isOnQuest 208
-step
-    .goto Stranglethorn Vale,30.64,90.17
-    >>Open |cRXP_PICK_Cortello's Riddle|r until you get |cRXP_LOOT_Cortello's Riddle|r, then use it to start the quest
-    .collect 4056,1,624
-    .use 4056
-    .accept 624 >>Accept Cortello's Riddle
-    *Cortello's Riddle: keep it, you turn it in when you go to A Soggy Scroll in Swamp of Sorrows
-    .maxlevel 53
-step
-    .goto Stranglethorn Vale,28.23,82.40
-    >>Kill 10 |cRXP_ENEMY_Bloodsail Swashbuckler|r (The Bloodsail Buccaneers)
-    >>Open |cRXP_PICK_Bloodsail Orders|r. Loot |cRXP_LOOT_Bloodsail Orders|r (The Bloodsail Buccaneers)
-    >>Open |cRXP_PICK_Bloodsail Charts|r. Loot |cRXP_LOOT_Bloodsail Charts|r (The Bloodsail Buccaneers)
-    .complete -604,1
-    .complete -604,2
-    .complete -604,3
-    .mob Bloodsail Swashbuckler
-    .isOnQuest 604
-    .maxlevel 53
-step
-    .goto Stranglethorn Vale,27.17,77.01
-    >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
-    .turnin -604,1 >>Turn in The Bloodsail Buccaneers
-    .target Fleet Master Seahorn
-step
-    .goto Stranglethorn Vale,26.76,76.38
-    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
-    .turnin -617,1 >>Turn in Akiris by the Bundle
-    .target Privateer Bloads
-step
-    .goto Stranglethorn Vale,26.76,76.38
-    >>Talk to |cRXP_FRIENDLY_Privateer Bloads|r in Booty Bay
-    .accept 623 >>Accept Akiris by the Bundle
-    .target Privateer Bloads
-    *Akiris by the Bundle: keep it, you turn it in when you go to Privateer Groy in Dustwallow Marsh
-    .isQuestTurnedIn 617
-step
-    .goto Stranglethorn Vale,28.38,76.25
-    >>Talk to |cRXP_FRIENDLY_Dudd Fizzlescroll|r in Booty Bay
-    .turnin -95385 >>Turn in Torn Mystical Scroll
-    .target Dudd Fizzlescroll

@@ -8,11 +8,11 @@
 #next 49-50 Un'Goro Crater (A)
 
 step
-    .goto Feralas,31.78,45.50
+    .goto Feralas,42.39,22.00
     >>|cRXP_WARN_The quests in this guide are for level 46 and up. If you're lower, do another zone of your level first|r
     .xp 46
 step
-    .goto Feralas,31.78,45.50
+    .goto Feralas,42.39,22.00
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Videre Elixir: level 49, from Donova Snowden in Winterspring
     *Return to Troyas: from Daryn Lightwind in Teldrassil
@@ -20,52 +20,10 @@ step
     *A Visit to Gregan: from Muigin in Un'Goro Crater
     +On my way
 step
-    .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
-    .turnin -2943,1 >>Turn in Return to Troyas if you have it
-    .target Troyas Moonbreeze
-    .isOnQuest 2943
-step
-    .goto Feralas,31.78,45.50
-    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
-    .accept 2879 >>Accept The Stave of Equinex
-    .target Troyas Moonbreeze
-    *Only if you have done Return to Troyas (2943, starts in Teldrassil)
-    .isQuestTurnedIn 2943
-step
-    .goto Feralas,30.97,43.49
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r in Feathermoon Stronghold
-    .accept 3788 >>Accept Jonespyre's Request (level 47)
-    .target Innkeeper Shyria
-    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
-    .isQuestTurnedIn 3781
-step
     .goto Feralas,42.39,22.00
     >>Talk to |cRXP_FRIENDLY_Rockbiter|r
     .accept 2844 >>Accept The Giant Guardian
     .target Rockbiter
-step
-    .goto Feralas,38.83,13.17
-    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r. You need |cRXP_LOOT_Troyas' Stave|r for this, which the quest gives you (The Stave of Equinex)
-    .complete 2879,1
-    .use 9263
-    .isOnQuest 2879
-step
-    .goto Feralas,38.83,13.17
-    >>Click |cRXP_PICK_Equinex Monolith|r
-    .turnin 2879 >>Turn in The Stave of Equinex
-    .isOnQuest 2879
-step
-    .goto Feralas,38.83,13.17
-    >>Click |cRXP_PICK_Equinex Monolith|r
-    .accept 2942 >>Accept The Morrow Stone
-    .isQuestTurnedIn 2879
-step
-    .goto Feralas,38.22,10.30
-    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
-    *The arrow points to your next stop
-    .complete 2942,1
-    .isOnQuest 2942
 step
     .goto Feralas,38.22,10.30
     >>Talk to |cRXP_FRIENDLY_Shay Leafrunner|r
@@ -88,6 +46,10 @@ step
     .target Rockbiter
 step
     .goto Feralas,45.12,25.57
+    >>|cRXP_WARN_The next quests are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Feralas,45.12,25.57
     >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
     .turnin -4142,1 >>Turn in A Visit to Gregan if you have it
     .target Gregan Brewspewer
@@ -95,7 +57,7 @@ step
 step
     .goto Feralas,45.12,25.57
     >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
-    .accept 4143 >>Accept Haze of Evil (level 47)
+    .accept 4143 >>Accept Haze of Evil
     .target Gregan Brewspewer
     *Haze of Evil: keep it, you turn it in when you go to Muigin in Un'Goro Crater
     *Haze of Evil: done inside The Temple of Atal'Hakkar. Pick it up now, finish it with a group
@@ -108,6 +70,26 @@ step
     .complete 3909,1
     .target Gregan Brewspewer
     .isOnQuest 3909
+step
+    .goto Feralas,30.97,43.49
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Shyria|r in Feathermoon Stronghold
+    .accept 3788 >>Accept Jonespyre's Request
+    .target Innkeeper Shyria
+    *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
+    .isQuestTurnedIn 3781
+step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
+    .turnin -2943,1 >>Turn in Return to Troyas if you have it
+    .target Troyas Moonbreeze
+    .isOnQuest 2943
+step
+    .goto Feralas,31.78,45.50
+    >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
+    .accept 2879 >>Accept The Stave of Equinex
+    .target Troyas Moonbreeze
+    *Only if you have done Return to Troyas (2943, starts in Teldrassil)
+    .isQuestTurnedIn 2943
 step
     .goto Feralas,32.45,43.79
     >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
@@ -123,7 +105,7 @@ step
 step
     .goto Feralas,32.45,43.79
     >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
-    .accept 3791 >>Accept The Mystery of Morrowgrain (level 47)
+    .accept 3791 >>Accept The Mystery of Morrowgrain
     .target Quintis Jonespyre
     *Only if you have done Morrowgrain Research (3781, starts in Darnassus)
     .isQuestTurnedIn 3781
@@ -140,6 +122,28 @@ step
     .turnin 3791 >>Turn in The Mystery of Morrowgrain
     .target Quintis Jonespyre
     .isOnQuest 3791
+step
+    .goto Feralas,38.83,13.17
+    >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r. You need |cRXP_LOOT_Troyas' Stave|r for this, which the quest gives you (The Stave of Equinex)
+    .complete 2879,1
+    .use 9263
+    .isOnQuest 2879
+step
+    .goto Feralas,38.83,13.17
+    >>Click |cRXP_PICK_Equinex Monolith|r
+    .turnin 2879 >>Turn in The Stave of Equinex
+    .isOnQuest 2879
+step
+    .goto Feralas,38.83,13.17
+    >>Click |cRXP_PICK_Equinex Monolith|r
+    .accept 2942 >>Accept The Morrow Stone
+    .isQuestTurnedIn 2879
+step
+    .goto Feralas,31.78,45.50
+    >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
+    *The arrow points to your next stop
+    .complete 2942,1
+    .isOnQuest 2942
 step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold

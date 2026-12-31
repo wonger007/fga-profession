@@ -8,22 +8,10 @@
 #next 31-35 Stranglethorn Vale (A)
 
 step
-    .goto Stranglethorn Vale,28.29,77.59
+    .goto Stranglethorn Vale,27.37,74.08
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Passage to Booty Bay: from Wharfmaster Dizzywig in The Barrens
     +On my way
-step
-    .goto Stranglethorn Vale,28.29,77.59
-    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
-    .accept 575 >>Accept Supply and Demand
-    .target Drizzlik
-    .maxlevel 38
-step
-    .goto Stranglethorn Vale,26.95,77.21
-    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .accept 201 >>Accept Investigate the Camp (level 28)
-    .target Krazek
-    .maxlevel 40
 step
     .goto Stranglethorn Vale,27.37,74.08
     >>Talk to |cRXP_FRIENDLY_Caravaneer Ruzzgot|r
@@ -39,27 +27,43 @@ step
     *Only if you have done Passage to Booty Bay (1040, starts in The Barrens)
     .isQuestTurnedIn 1040
 step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
+    .goto Stranglethorn Vale,26.95,77.21
+    >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
+    .accept 201 >>Accept Investigate the Camp
+    .target Krazek
+    .maxlevel 40
+step
+    .goto Stranglethorn Vale,28.29,77.59
+    >>Talk to |cRXP_FRIENDLY_Drizzlik|r in Booty Bay
+    .accept 575 >>Accept Supply and Demand
+    .target Drizzlik
+    .maxlevel 38
+step
     .goto Stranglethorn Vale,35.66,10.53
     >>Talk to |cRXP_FRIENDLY_Barnil Stonepot|r
-    .accept 583 >>Accept Welcome to the Jungle (level 28)
+    .accept 583 >>Accept Welcome to the Jungle
     .target Barnil Stonepot
 step
     .goto Stranglethorn Vale,35.66,10.81
     >>Talk to |cRXP_FRIENDLY_Hemet Nesingwary|r
-    .turnin -5762,1 >>Turn in Hemet Nesingwary if you have it
     .turnin 583 >>Turn in Welcome to the Jungle
+    .turnin -5762,1 >>Turn in Hemet Nesingwary if you have it
     .target Hemet Nesingwary
-step
-    .goto Stranglethorn Vale,35.62,10.62
-    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
-    .accept 185 >>Accept Tiger Mastery (level 28)
-    .target Ajeck Rouack
-    .maxlevel 38
 step
     .goto Stranglethorn Vale,35.55,10.55
     >>Talk to |cRXP_FRIENDLY_Sir S. J. Erlgadin|r
-    .accept 190 >>Accept Panther Mastery (level 28)
+    .accept 190 >>Accept Panther Mastery
     .target Sir S. J. Erlgadin
+    .maxlevel 38
+step
+    .goto Stranglethorn Vale,35.62,10.62
+    >>Talk to |cRXP_FRIENDLY_Ajeck Rouack|r
+    .accept 185 >>Accept Tiger Mastery
+    .target Ajeck Rouack
     .maxlevel 38
 step
     .goto Stranglethorn Vale,37.60,13.20
