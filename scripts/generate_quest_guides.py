@@ -1404,8 +1404,9 @@ class Guide:
                         self.undone.setdefault(q, []).append(goal)
                     continue
                 if outdoor:
-                    own = [p for p in outdoor if p[1] in self.near]
-                    places = [(a, x, y, names) for a, x, y, names in clusters(own or w.near(q, outdoor))]
+                    # the zone and its capital apart: many vendors in one don't rule out the only one in the other
+                    own = [spot for area in sorted(self.near) for spot in clusters([p for p in outdoor if p[1] == area])]
+                    places = own or clusters(w.near(q, outdoor))
                     index["D", q].append(new(Node("D", q, goal, places, level)))
                     if self.dungeon and w.dungeon_of[q] == self.dungeon and goal["verb"] in ("kill", "loot", "open") and self._by_the_door([("", *p[:3]) for p in places]):
                         self.before_portal[index["D", q][-1]] = both

@@ -41,6 +41,12 @@ step
     .isQuestTurnedIn 2541
     .maxlevel 15
 step
+    .goto Teldrassil,45.65,57.44
+    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
+    .complete -483,1
+    .isOnQuest 483
+    .maxlevel 14
+step
     .goto Teldrassil,45.53,58.58
     >>Kill |cRXP_ENEMY_Rageclaw|r. You need |cRXP_LOOT_Voodoo Charm|r for this, which the quest gives you (Druid of the Claw)
     .complete -2561,1
@@ -48,12 +54,6 @@ step
     .mob Rageclaw
     .isOnQuest 2561
     .maxlevel 15
-step
-    .goto Teldrassil,45.65,57.44
-    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
-    .complete -483,1
-    .isOnQuest 483
-    .maxlevel 14
 step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
@@ -118,24 +118,39 @@ step
     .isQuestTurnedIn 922
     .maxlevel 14
 step
-    .goto Darnassus,39.65,89.54
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
-    .accept 98067 >>Accept Eyes of the Sentinels
-    .target Sentinel Dalia Sunblade
-    .maxlevel 16
-step
-    .goto Teldrassil,42.61,76.19
-    >>Click |cRXP_PICK_Strange Fruited Plant|r
-    .accept 930 >>Accept The Glowing Fruit
-    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
-    .isQuestTurnedIn 918
-step
     .goto Teldrassil,42.41,67.07
     >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r. You need |cRXP_LOOT_Tourmaline Phial|r for this, which the quest gives you (Crown of the Earth)
     .complete -933,1
     .use 5621
     .isOnQuest 933
     .maxlevel 14
+step
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
+    .turnin 99047 >>Turn in Not Dead Yet
+    .target Byancie
+step
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
+    .accept 99050 >>Accept The Great Tree Provides
+    .target Byancie
+    .maxlevel 15
+step
+    .goto Teldrassil,55.56,56.75
+    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
+    .accept 98391 >>Accept The Sisterhood of Elune
+    .target Laurna Morninglight
+step
+    .goto Teldrassil,55.96,57.27
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
+    .turnin -483,1 >>Turn in The Relics of Wakening
+    .target Athridas Bearmantle
+    .isOnQuest 483
+step
+    .goto Teldrassil,56.00,59.52
+    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
+    .turnin -99053,1 >>Turn in Escaping Ban'ethil
+    .target Sentinel Kyra Starsong
 step
     .goto Teldrassil,56.14,61.71
     >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
@@ -150,16 +165,36 @@ step
     .isQuestTurnedIn 933
     .maxlevel 16
 step
+    .goto Teldrassil,54.90,68.89
+    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
+    .complete -99050,1
+    .mob Lasher Sproutling
+    .mob Wrathvine
+    .isOnQuest 99050
+    .maxlevel 15
+step
+    .goto Teldrassil,55.38,57.20
+    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Aldia|r, |cRXP_FRIENDLY_Danlyia|r or |cRXP_FRIENDLY_Innkeeper Keldamyr|r (The Great Tree Provides)
+    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Narret Shadowgrove|r (The Great Tree Provides)
+    .complete -99050,3
+    .complete -99050,2
+    .target Aldia
+    .target Danlyia
+    .target Innkeeper Keldamyr
+    .target Narret Shadowgrove
+    .isOnQuest 99050
+    .maxlevel 15
+step
     .goto Teldrassil,55.29,56.82
     >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .turnin 99047 >>Turn in Not Dead Yet
+    .turnin -99050,1 >>Turn in The Great Tree Provides
     .target Byancie
 step
     .goto Teldrassil,55.29,56.82
     >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .accept 99050 >>Accept The Great Tree Provides
+    .accept 99073 >>Accept Easing Suffering
     .target Byancie
-    .maxlevel 15
+    .isQuestTurnedIn 99050
 step
     .goto Teldrassil,42.48,38.68
     >>Kill |cRXP_ENEMY_Timberling Trampler|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
@@ -181,20 +216,10 @@ step
     .turnin -937,1 >>Turn in The Enchanted Glade
     .target Sentinel Arynia Cloudsbreak
 step
-    .goto Darnassus,66.46,15.35
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,3
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Darnassus,55.84,24.47
-    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Ulthir|r or |cRXP_FRIENDLY_Mythrin'dir|r (The Great Tree Provides)
-    .complete -99050,2
-    .target Ulthir
-    .target Mythrin'dir
-    .isOnQuest 99050
-    .maxlevel 15
+    .goto Teldrassil,37.54,36.81
+    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
+    .turnin -99073 >>Turn in Easing Suffering
+    .target Sentinel Eralya Leafshadow
 step
     .goto Darnassus,38.18,21.64
     >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
@@ -208,36 +233,35 @@ step
     .target Rellian Greenspyre
     .isQuestTurnedIn 923
 step
-    .goto Darnassus,41.04,43.55
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,2
-    .use 279378
-    .isOnQuest 98067
+    .goto Darnassus,28.94,45.80
+    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
+    .turnin 98391 >>Turn in The Sisterhood of Elune
+    .accept 2519 >>Accept The Temple of the Moon
+    .target Sister Aquinne
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .accept 98067 >>Accept Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
     .maxlevel 16
 step
-    .goto Darnassus,64.73,52.97
-    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Jaeana|r, |cRXP_FRIENDLY_Ellandrieth|r or |cRXP_FRIENDLY_Fyrenna|r (The Great Tree Provides)
-    .complete -99050,3
-    .target Jaeana
-    .target Ellandrieth
-    .target Fyrenna
-    .isOnQuest 99050
-    .maxlevel 15
+    .goto Teldrassil,42.61,76.19
+    >>Click |cRXP_PICK_Strange Fruited Plant|r
+    .accept 930 >>Accept The Glowing Fruit
+    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
+    .isQuestTurnedIn 918
 step
-    .goto Darnassus,89.14,34.76
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,4
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin 931 >>Turn in The Shimmering Frond
+    .target Denalan
+    .isOnQuest 931
 step
-    .goto Teldrassil,54.90,68.89
-    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
-    .complete -99050,1
-    .mob Lasher Sproutling
-    .mob Wrathvine
-    .isOnQuest 99050
-    .maxlevel 15
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin 930 >>Turn in The Glowing Fruit
+    .target Denalan
+    .isOnQuest 930
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
@@ -251,18 +275,6 @@ step
     .target Denalan
     .isQuestTurnedIn 2498
     .maxlevel 14
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 930 >>Turn in The Glowing Fruit
-    .target Denalan
-    .isOnQuest 930
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 931 >>Turn in The Shimmering Frond
-    .target Denalan
-    .isOnQuest 931
 step
     .goto Teldrassil,60.75,68.56
     >>Click |cRXP_PICK_Sprouted Frond|r
@@ -299,37 +311,19 @@ step
     .target Corithras Moonrage
     .isQuestTurnedIn 7383
 step
-    .goto Teldrassil,56.00,59.52
-    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
-    .turnin -99053,1 >>Turn in Escaping Ban'ethil
-    .target Sentinel Kyra Starsong
+    .goto Darnassus,89.14,34.76
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,4
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
-    .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
-    .turnin -483,1 >>Turn in The Relics of Wakening
-    .target Athridas Bearmantle
-    .isOnQuest 483
-step
-    .goto Teldrassil,55.56,56.75
-    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
-    .accept 98391 >>Accept The Sisterhood of Elune
-    .target Laurna Morninglight
-step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .turnin -99050,1 >>Turn in The Great Tree Provides
-    .target Byancie
-step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .accept 99073 >>Accept Easing Suffering
-    .target Byancie
-    .isQuestTurnedIn 99050
-step
-    .goto Teldrassil,37.54,36.81
-    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
-    .turnin -99073 >>Turn in Easing Suffering
-    .target Sentinel Eralya Leafshadow
+    .goto Darnassus,66.46,15.35
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,3
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
@@ -350,16 +344,12 @@ step
     .isOnQuest 98067
     .maxlevel 16
 step
-    .goto Darnassus,28.94,45.80
-    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
-    .turnin 98391 >>Turn in The Sisterhood of Elune
-    .accept 2519 >>Accept The Temple of the Moon
-    .target Sister Aquinne
-step
-    .goto Darnassus,39.65,89.54
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
-    .turnin -98067,1 >>Turn in Eyes of the Sentinels
-    .target Sentinel Dalia Sunblade
+    .goto Darnassus,41.04,43.55
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,2
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,40.35,88.68
     >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
@@ -372,6 +362,11 @@ step
     .accept 98065 >>Accept Crown of the Earth
     .target Lariia
     .isQuestTurnedIn 98046
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .turnin -98067,1 >>Turn in Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
 step
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
@@ -394,19 +389,19 @@ step
     .target Priestess A'moora
     .maxlevel 17
 step
-    .goto Teldrassil,55.96,57.27
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
-    .accept 486 >>Accept Ursal the Mauler
-    .target Athridas Bearmantle
-    .isQuestTurnedIn 483
-    .maxlevel 17
-step
     .goto Teldrassil,55.57,56.95
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .accept 98403 >>Accept Twisted Hatred
     .target Tallonkai Swiftroot
     *Only if you have done Twisted Hatred (932, in the 1-5 guide)
     .isQuestTurnedIn 932
+    .maxlevel 17
+step
+    .goto Teldrassil,55.96,57.27
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
+    .accept 486 >>Accept Ursal the Mauler
+    .target Athridas Bearmantle
+    .isQuestTurnedIn 483
     .maxlevel 17
 step
     .goto Teldrassil,51.18,43.14
@@ -476,8 +471,8 @@ step
 step
     .goto Teldrassil,38.32,34.36
     >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
-    .turnin -938,1 >>Turn in Mist
     .turnin -98392,1 >>Turn in Darkness in the Glade
+    .turnin -938,1 >>Turn in Mist
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,38.32,34.36

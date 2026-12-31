@@ -639,6 +639,18 @@ class Zones(unittest.TestCase):
         quests[200]["preQuestSingle"] = table(300)
         self.assertIn("Wolves Far Off (300, done in Westfall)", text(*gen.zone_guide(w, 12, set(quests))))
 
+    def test_buys_from_the_vendor_on_the_way_not_from_the_many_in_the_capital(self):
+        NPCS[62] = npc("Village Vendor", 12, (50, 51), side="A")
+        NPCS[63] = npc("City Vendor", 1519, (50, 50), (50, 51), (51, 50), (51, 51), side="A")
+        ITEMS[52] = {"name": "Thread", "class": 7, "vendors": table(62, 63)}
+        try:
+            w, _ = self.capital([], {300: quest("Mending", 60, zoneOrSort=12, **wants(52))})
+            out = text(*gen.zone_guide(w, 12, {300}))
+        finally:
+            del NPCS[62], NPCS[63], ITEMS[52]
+        self.assertIn("Village Vendor", out)
+        self.assertNotIn("Stormwind", out)
+
     def test_nobody_goes_to_the_capital_and_back_at_level_one(self):
         w, quests = self.capital([1], {n: quest(f"Farm {n}", 60, zoneOrSort=12, requiredLevel=n - 299, questLevel=n - 299) for n in range(300, 305)})
         group = {200, *range(300, 305)}

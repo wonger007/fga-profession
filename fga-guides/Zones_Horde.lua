@@ -3302,13 +3302,6 @@ step
     .target Skorn Whitecloud
     .maxlevel 15
 step
-    .goto Mulgore,51.08,33.13
-    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
-    .complete -861,1
-    .mob Flatland Prowler
-    .isOnQuest 861
-    .maxlevel 15
-step
     .goto Thunder Bluff,78.62,28.56
     >>Next stop: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
@@ -3316,6 +3309,13 @@ step
     .accept 886 >>Accept The Barrens Oases
     .target Arch Druid Hamuul Runetotem
     *The Barrens Oases: keep it, you turn it in when you go to Tonga Runetotem in The Barrens
+step
+    .goto Thunder Bluff,70.92,45.50
+    >>Kill |cRXP_ENEMY_Flatland Prowler|r. Loot 4 |cRXP_LOOT_Flatland Prowler Claw|r (The Hunter's Way)
+    .complete -861,1
+    .mob Flatland Prowler
+    .isOnQuest 861
+    .maxlevel 15
 step
     .goto Thunder Bluff,61.54,80.92
     >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
@@ -3401,36 +3401,25 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Tirisfal Glades,59.45,52.40
+    .goto Tirisfal Glades,58.20,51.45
     >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
+step
+    .goto Tirisfal Glades,58.20,51.45
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
+    .accept 426 >>Accept The Mills Overrun
+    .target Deathguard Dillinger
+    *Only if you have done A Putrid Task (404, in the 1-5 guide)
+    .isQuestTurnedIn 404
+    .maxlevel 13
 step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 367 >>Accept A New Plague
     .target Apothecary Johaan
     .maxlevel 11
-step
-    .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
-    .accept 359 >>Accept Forsaken Duties
-    .target Magistrate Sevren
-    *Only if you have done Graverobbers (358, in the 1-5 guide)
-    .isQuestTurnedIn 358
-step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin 359 >>Turn in Forsaken Duties
-    .target Deathguard Linnea
-    .isOnQuest 359
-step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .accept 360 >>Accept Return to the Magistrate
-    .target Deathguard Linnea
-    .isQuestTurnedIn 359
 step
     .goto Tirisfal Glades,63.70,43.46
     >>Kill |cRXP_ENEMY_Decrepit Darkhound|r. Loot 5 |cRXP_LOOT_Darkhound Blood|r (A New Plague)
@@ -3441,9 +3430,10 @@ step
 step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
-    .turnin 360 >>Turn in Return to the Magistrate
+    .accept 359 >>Accept Forsaken Duties
     .target Magistrate Sevren
-    .isOnQuest 360
+    *Only if you have done Graverobbers (358, in the 1-5 guide)
+    .isQuestTurnedIn 358
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
@@ -3465,13 +3455,17 @@ step
     .isQuestTurnedIn 367
     .maxlevel 14
 step
-    .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
-    .accept 426 >>Accept The Mills Overrun
-    .target Deathguard Dillinger
-    *Only if you have done A Putrid Task (404, in the 1-5 guide)
-    .isQuestTurnedIn 404
-    .maxlevel 13
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin 359 >>Turn in Forsaken Duties
+    .target Deathguard Linnea
+    .isOnQuest 359
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .accept 360 >>Accept Return to the Magistrate
+    .target Deathguard Linnea
+    .isQuestTurnedIn 359
 step
     .goto Tirisfal Glades,51.52,67.59
     >>Kill 3 |cRXP_ENEMY_Scarlet Zealot|r (At War With The Scarlet Crusade)
@@ -3514,6 +3508,12 @@ step
     .turnin -426,1 >>Turn in The Mills Overrun
     .target Deathguard Dillinger
     .isOnQuest 426
+step
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
+    .turnin 360 >>Turn in Return to the Magistrate
+    .target Magistrate Sevren
+    .isOnQuest 360
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
@@ -3686,6 +3686,13 @@ step
     .isOnQuest 95314
     .maxlevel 15
 step
+    .goto Tirisfal Glades,32.60,65.81
+    >>Buy |cRXP_LOOT_Coarse Thread|r from |cRXP_FRIENDLY_Margaret Weaver|r (The Chill of Death)
+    .complete -375,2
+    .target Margaret Weaver
+    .isOnQuest 375
+    .maxlevel 13
+step
     .goto Tirisfal Glades,46.67,60.16
     >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 5 |cRXP_LOOT_Duskbat Pelt|r (The Chill of Death)
     >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 8 |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
@@ -3705,56 +3712,18 @@ step
     .xp <14,1
     .maxlevel 16
 step
-    .goto Undercity,64.13,50.56
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Buy |cRXP_LOOT_Coarse Thread|r from |cRXP_FRIENDLY_Daniel Bartlett|r, |cRXP_FRIENDLY_Millie Gregorian|r or |cRXP_FRIENDLY_Joseph Moore|r (The Chill of Death)
-    .complete -375,2
-    .target Daniel Bartlett
-    .target Millie Gregorian
-    .target Joseph Moore
-    .isOnQuest 375
-    .maxlevel 13
+    .goto Tirisfal Glades,57.44,48.85
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
+    .turnin -99142,1 >>Turn in Tomb Weed
+    .target Junior Apothecary Holland
+    .isOnQuest 99142
 step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin -356,1 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea
-step
-    .goto Tirisfal Glades,65.43,60.12
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Shelene Rhobart|r
-    .turnin -97558,1 >>Turn in Hides for the Forsaken
-    .target Shelene Rhobart
-step
-    .goto Tirisfal Glades,61.89,52.73
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
-    .turnin -375,1 >>Turn in The Chill of Death
-    .target Gretchen Dedmar
-step
-    .goto Tirisfal Glades,61.72,52.29
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
-    .turnin -362,1 >>Turn in The Haunted Mills
-    .turnin -354,1 >>Turn in Deaths in the Family
-    .target Coleman Farthing
-step
-    .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
-    .accept 355 >>Accept Speak with Sevren
-    .target Coleman Farthing
-    .isQuestTurnedIn 354
-    .isQuestTurnedIn 362
+    .goto Tirisfal Glades,59.43,52.19
+    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r in Brill
+    .turnin -95314,1 >>Turn in That Shadowvale Green Elixir
+    .target Carolai Anise
 step
     .goto Tirisfal Glades,59.45,52.40
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .turnin -369,1 >>Turn in A New Plague
     .target Apothecary Johaan
@@ -3765,20 +3734,33 @@ step
     .target Apothecary Johaan
     .isQuestTurnedIn 369
 step
-    .goto Tirisfal Glades,60.59,51.76
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
-    .turnin -371,1 >>Turn in At War With The Scarlet Crusade
-    .target Executor Zygand
-    .isOnQuest 371
+    .goto Tirisfal Glades,65.43,60.12
+    >>Talk to |cRXP_FRIENDLY_Shelene Rhobart|r
+    .turnin -97558,1 >>Turn in Hides for the Forsaken
+    .target Shelene Rhobart
 step
-    .goto Tirisfal Glades,60.59,51.76
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
-    .turnin -398,1 >>Turn in WANTED: Maggot Eye
-    .target Executor Zygand
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin -356,1 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea
+step
+    .goto Tirisfal Glades,61.89,52.73
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
+    .turnin -375,1 >>Turn in The Chill of Death
+    .target Gretchen Dedmar
+step
+    .goto Tirisfal Glades,61.72,52.29
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
+    .turnin -354,1 >>Turn in Deaths in the Family
+    .turnin -362,1 >>Turn in The Haunted Mills
+    .target Coleman Farthing
+step
+    .goto Tirisfal Glades,61.72,52.29
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
+    .accept 355 >>Accept Speak with Sevren
+    .target Coleman Farthing
+    .isQuestTurnedIn 354
+    .isQuestTurnedIn 362
 step
     .goto Tirisfal Glades,61.94,51.40
     >>Talk to |cRXP_FRIENDLY_Captured Mountaineer|r in Brill, in the cellar of the tavern
@@ -3790,34 +3772,20 @@ step
     .turnin -355 >>Turn in Speak with Sevren
     .target Magistrate Sevren
 step
-    .goto Tirisfal Glades,57.44,48.85
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
-    .turnin -99142,1 >>Turn in Tomb Weed
-    .target Junior Apothecary Holland
-    .isOnQuest 99142
+    .goto Tirisfal Glades,60.59,51.76
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
+    .turnin -371,1 >>Turn in At War With The Scarlet Crusade
+    .target Executor Zygand
+    .isOnQuest 371
 step
-    .goto Tirisfal Glades,59.43,52.19
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r in Brill
-    .turnin -95314,1 >>Turn in That Shadowvale Green Elixir
-    .target Carolai Anise
+    .goto Tirisfal Glades,60.59,51.76
+    >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
+    .turnin -398,1 >>Turn in WANTED: Maggot Eye
+    .target Executor Zygand
 step
-    .goto Tirisfal Glades,59.45,52.40
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    .goto Tirisfal Glades,60.59,51.76
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
-step
-    .goto Tirisfal Glades,59.45,52.40
-    >>Start in: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
-    .accept 445 >>Accept Delivery to Silverpine Forest
-    .target Apothecary Johaan
-    *Delivery to Silverpine Forest: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
@@ -3871,23 +3839,25 @@ step
     .target Bethor Iceshard
     .isOnQuest 411
 step
-    .goto Tirisfal Glades,60.59,51.76
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    .goto Tirisfal Glades,59.45,52.40
+    >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
+    .accept 445 >>Accept Delivery to Silverpine Forest
+    .target Apothecary Johaan
+    *Delivery to Silverpine Forest: keep it, you turn it in when you go to Apothecary Renferrel in Silverpine Forest
+step
+    .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -372,1 >>Turn in At War With The Scarlet Crusade
     .target Executor Zygand
     .isOnQuest 372
 step
     .goto Tirisfal Glades,61.50,53.50
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step
     .goto Tirisfal Glades,61.50,53.50
-    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Deathguard Terrence|r in Brill
     .accept 96895 >>Accept The Argent Emissary
     .target Deathguard Terrence

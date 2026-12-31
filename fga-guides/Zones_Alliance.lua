@@ -2408,6 +2408,12 @@ step
     .target Gretta Ganter
     .maxlevel 14
 step
+    .goto Dun Morogh,41.40,44.22
+    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
+    .complete -315,1
+    .isOnQuest 315
+    .maxlevel 14
+step
     .goto Dun Morogh,39.33,48.79
     >>Kill |cRXP_ENEMY_Frosthowl|r. Loot |cRXP_LOOT_Sack of Fish|r (Frosthowl)
     .complete -98326,1
@@ -2415,21 +2421,15 @@ step
     .isOnQuest 98326
     .maxlevel 14
 step
-    .goto Dun Morogh,41.40,44.22
-    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
-    .complete -315,1
-    .isOnQuest 315
-    .maxlevel 14
+    .goto Dun Morogh,30.19,45.73
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
+    .turnin -315,1 >>Turn in The Perfect Stout
+    .target Rejold Barleybrew
 step
     .goto Dun Morogh,31.53,44.65
     >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r in Brewnall Village
     .turnin -98326,1 >>Turn in Frosthowl
     .target Gretta Ganter
-step
-    .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
-    .turnin -315,1 >>Turn in The Perfect Stout
-    .target Rejold Barleybrew
 step
     .goto Dun Morogh,69.08,56.33
     >>Talk to |cRXP_FRIENDLY_Foreman Stonebrow|r
@@ -2449,15 +2449,9 @@ step
     .turnin -432,1 >>Turn in Those Blasted Troggs!
     .target Foreman Stonebrow
 step
-    .goto Dun Morogh,63.08,49.85
+    .goto Dun Morogh,71.14,53.90
     >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
     .xp 7
-step
-    .goto Dun Morogh,63.08,49.85
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 95212 >>Accept Never Saddle on Quality
-    .target Rudra Amberstill
-    .maxlevel 15
 step
     .goto Dun Morogh,71.14,53.90
     >>Kill |cRXP_ENEMY_Rockjaw Skullthumper|r, |cRXP_ENEMY_Rockjaw Bonesnapper|r or |cRXP_ENEMY_Rockjaw Ambusher|r until you get |cRXP_LOOT_Empty Powder Keg|r, then use it to start the quest
@@ -2488,29 +2482,11 @@ step
     .isQuestTurnedIn 95213
     .maxlevel 15
 step
-    .goto Dun Morogh,72.58,53.85
-    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
-    .complete -95214,1
-    .mob Rockjaw Ambusher
-    .isOnQuest 95214
-    .maxlevel 15
-step
-    .goto Dun Morogh,74.87,56.74
-    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
-    .complete -95212,1
-    .mob Elder Snow Leopard
-    .isOnQuest 95212
-    .maxlevel 15
-step
-    .goto Dun Morogh,69.16,54.80
-    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
-    .turnin -95214,1 >>Turn in Stolen Blasting Powder
-    .target Quarrymaster Thesten
-step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .turnin -95212,1 >>Turn in Never Saddle on Quality
+    .accept 95212 >>Accept Never Saddle on Quality
     .target Rudra Amberstill
+    .maxlevel 15
 step
     .goto Ironforge,67.66,44.21
     >>Next stop: |cRXP_PICK_Ironforge|r
@@ -2520,6 +2496,14 @@ step
     .target Jemma Quikswitch
     .maxlevel 15
 step
+    .goto Dun Morogh,46.73,53.83
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
+    .accept 287 >>Accept Frostmane Hold
+    .target Senir Whitebeard
+    .maxlevel 14
+step
     .goto Dun Morogh,45.85,49.37
     >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
@@ -2528,37 +2512,31 @@ step
     .target Razzle Sprysprocket
     .maxlevel 15
 step
-    .goto Dun Morogh,46.73,53.83
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
-    .accept 287 >>Accept Frostmane Hold
-    .target Senir Whitebeard
-    .maxlevel 14
-step
-    .goto Dun Morogh,21.20,54.00
-    >>Fully explore Frostmane Hold (Frostmane Hold)
-    +Frostmane Hold: part 2 done
-    .isOnQuest 287
-    .maxlevel 14
+    .goto Dun Morogh,26.35,41.21
+    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
+    .complete -95041,1
+    .complete -412,2
+    .complete -412,1
+    .mob Leper Gnome
+    .mob Gibblewilt
+    .isOnQuest 95041,412
+    .maxlevel 15
 step
     .goto Dun Morogh,23.42,51.40
     >>In Frostmane Hold: Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
-    .complete -287,1
-    .complete -287,2
+    +Frostmane Hold: part 1 done
     .mob Frostmane Headhunter
     .isOnQuest 287
     .maxlevel 14
 step
-    .goto Dun Morogh,25.69,42.98
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
-    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
-    .complete -412,2
-    .complete -412,1
-    .complete -95041,1
-    .mob Leper Gnome
-    .mob Gibblewilt
-    .isOnQuest 412,95041
-    .maxlevel 15
+    .goto Dun Morogh,21.20,54.00
+    >>Fully explore Frostmane Hold (Frostmane Hold)
+    .complete -287,1
+    .complete -287,2
+    .isOnQuest 287
+    .maxlevel 14
 step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
@@ -2593,19 +2571,57 @@ step
     .turnin -95041,1 >>Turn in Data Hoarders
     .target Jemma Quikswitch
 step
-    .goto Ironforge,38.14,73.70
-    >>Next stop: |cRXP_PICK_Ironforge|r
+    .goto Dun Morogh,72.58,53.85
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
+    .complete -95214,1
+    .mob Rockjaw Ambusher
+    .isOnQuest 95214
+    .maxlevel 15
+step
+    .goto Dun Morogh,74.87,56.74
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
+    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
+    .complete -95212,1
+    .mob Elder Snow Leopard
+    .isOnQuest 95212
+    .maxlevel 15
+step
+    .goto Dun Morogh,69.16,54.80
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
+    .turnin -95214,1 >>Turn in Stolen Blasting Powder
+    .target Quarrymaster Thesten
+step
+    .goto Dun Morogh,63.08,49.85
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .turnin -95212,1 >>Turn in Never Saddle on Quality
+    .target Rudra Amberstill
+step
+    .goto Dun Morogh,63.08,49.85
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
     .xp 8
 step
-    .goto Ironforge,38.14,73.70
-    >>Next stop: |cRXP_PICK_Ironforge|r
+    .goto Dun Morogh,63.08,49.85
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Fillius Fizzlespinner|r (Fishin' Time)
-    .complete -95065,2
-    .target Fillius Fizzlespinner
-    .isOnQuest 95065
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .accept 314 >>Accept Protecting the Herd
+    .target Rudra Amberstill
+    .maxlevel 17
+step
+    .goto Dun Morogh,62.62,46.05
+    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
+    .complete -314,1
+    .mob Vagash
+    .isOnQuest 314
     .maxlevel 17
 step
     .goto Dun Morogh,49.43,48.41
@@ -2617,10 +2633,10 @@ step
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,31.53,44.65
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     >>Buy |cRXP_LOOT_Shiny Bauble|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     *Fishin' Time: keep it, you turn it in when you go to Gilbert Gray in Stormwind City
+    .complete -95065,2
     .complete -95065,1
     .target Gretta Ganter
     .isOnQuest 95065
@@ -2638,8 +2654,6 @@ step
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,34.57,51.65
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
     .accept 312 >>Accept Tundra MacGrann's Stolen Stash
     .target Tundra MacGrann
@@ -2713,19 +2727,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Senator Mehr Stonehallow|r
     .turnin -433,1 >>Turn in The Public Servant
     .target Senator Mehr Stonehallow
-step
-    .goto Dun Morogh,63.08,49.85
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 314 >>Accept Protecting the Herd
-    .target Rudra Amberstill
-    .maxlevel 17
-step
-    .goto Dun Morogh,62.62,46.05
-    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
-    .complete -314,1
-    .mob Vagash
-    .isOnQuest 314
-    .maxlevel 17
 step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
@@ -3459,6 +3460,12 @@ step
     .isQuestTurnedIn 2541
     .maxlevel 15
 step
+    .goto Teldrassil,45.65,57.44
+    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
+    .complete -483,1
+    .isOnQuest 483
+    .maxlevel 14
+step
     .goto Teldrassil,45.53,58.58
     >>Kill |cRXP_ENEMY_Rageclaw|r. You need |cRXP_LOOT_Voodoo Charm|r for this, which the quest gives you (Druid of the Claw)
     .complete -2561,1
@@ -3466,12 +3473,6 @@ step
     .mob Rageclaw
     .isOnQuest 2561
     .maxlevel 15
-step
-    .goto Teldrassil,45.65,57.44
-    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
-    .complete -483,1
-    .isOnQuest 483
-    .maxlevel 14
 step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
@@ -3538,22 +3539,6 @@ step
     .isQuestTurnedIn 922
     .maxlevel 14
 step
-    .goto Darnassus,39.65,89.54
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
-    .accept 98067 >>Accept Eyes of the Sentinels
-    .target Sentinel Dalia Sunblade
-    .maxlevel 16
-step
-    .goto Teldrassil,42.61,76.19
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Click |cRXP_PICK_Strange Fruited Plant|r
-    .accept 930 >>Accept The Glowing Fruit
-    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
-    .isQuestTurnedIn 918
-step
     .goto Teldrassil,42.41,67.07
     >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
@@ -3562,21 +3547,6 @@ step
     .use 5621
     .isOnQuest 933
     .maxlevel 14
-step
-    .goto Teldrassil,56.14,61.71
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
-    .turnin -933,1 >>Turn in Crown of the Earth
-    .target Corithras Moonrage
-    .isOnQuest 933
-step
-    .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
-    .accept 7383 >>Accept Crown of the Earth
-    .target Corithras Moonrage
-    .isQuestTurnedIn 933
-    .maxlevel 16
 step
     .goto Teldrassil,55.29,56.82
     >>Next stop: |cRXP_PICK_Teldrassil|r
@@ -3590,6 +3560,66 @@ step
     .accept 99050 >>Accept The Great Tree Provides
     .target Byancie
     .maxlevel 15
+step
+    .goto Teldrassil,55.56,56.75
+    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
+    .accept 98391 >>Accept The Sisterhood of Elune
+    .target Laurna Morninglight
+step
+    .goto Teldrassil,55.96,57.27
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
+    .turnin -483,1 >>Turn in The Relics of Wakening
+    .target Athridas Bearmantle
+    .isOnQuest 483
+step
+    .goto Teldrassil,56.00,59.52
+    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
+    .turnin -99053,1 >>Turn in Escaping Ban'ethil
+    .target Sentinel Kyra Starsong
+step
+    .goto Teldrassil,56.14,61.71
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
+    .turnin -933,1 >>Turn in Crown of the Earth
+    .target Corithras Moonrage
+    .isOnQuest 933
+step
+    .goto Teldrassil,56.14,61.71
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
+    .accept 7383 >>Accept Crown of the Earth
+    .target Corithras Moonrage
+    .isQuestTurnedIn 933
+    .maxlevel 16
+step
+    .goto Teldrassil,54.90,68.89
+    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
+    .complete -99050,1
+    .mob Lasher Sproutling
+    .mob Wrathvine
+    .isOnQuest 99050
+    .maxlevel 15
+step
+    .goto Teldrassil,55.38,57.20
+    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Aldia|r, |cRXP_FRIENDLY_Danlyia|r or |cRXP_FRIENDLY_Innkeeper Keldamyr|r (The Great Tree Provides)
+    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Narret Shadowgrove|r (The Great Tree Provides)
+    .complete -99050,3
+    .complete -99050,2
+    .target Aldia
+    .target Danlyia
+    .target Innkeeper Keldamyr
+    .target Narret Shadowgrove
+    .isOnQuest 99050
+    .maxlevel 15
+step
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
+    .turnin -99050,1 >>Turn in The Great Tree Provides
+    .target Byancie
+step
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
+    .accept 99073 >>Accept Easing Suffering
+    .target Byancie
+    .isQuestTurnedIn 99050
 step
     .goto Teldrassil,42.48,38.68
     >>Kill |cRXP_ENEMY_Timberling Trampler|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
@@ -3611,24 +3641,10 @@ step
     .turnin -937,1 >>Turn in The Enchanted Glade
     .target Sentinel Arynia Cloudsbreak
 step
-    .goto Darnassus,66.46,15.35
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,3
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Darnassus,55.84,24.47
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Ulthir|r or |cRXP_FRIENDLY_Mythrin'dir|r (The Great Tree Provides)
-    .complete -99050,2
-    .target Ulthir
-    .target Mythrin'dir
-    .isOnQuest 99050
-    .maxlevel 15
+    .goto Teldrassil,37.54,36.81
+    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
+    .turnin -99073 >>Turn in Easing Suffering
+    .target Sentinel Eralya Leafshadow
 step
     .goto Darnassus,38.18,21.64
     >>Next stop: |cRXP_PICK_Darnassus|r
@@ -3644,38 +3660,41 @@ step
     .target Rellian Greenspyre
     .isQuestTurnedIn 923
 step
-    .goto Darnassus,41.04,43.55
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,2
-    .use 279378
-    .isOnQuest 98067
+    .goto Darnassus,28.94,45.80
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
+    .turnin 98391 >>Turn in The Sisterhood of Elune
+    .accept 2519 >>Accept The Temple of the Moon
+    .target Sister Aquinne
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .accept 98067 >>Accept Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
     .maxlevel 16
 step
-    .goto Darnassus,64.73,52.97
-    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Jaeana|r, |cRXP_FRIENDLY_Ellandrieth|r or |cRXP_FRIENDLY_Fyrenna|r (The Great Tree Provides)
-    .complete -99050,3
-    .target Jaeana
-    .target Ellandrieth
-    .target Fyrenna
-    .isOnQuest 99050
-    .maxlevel 15
-step
-    .goto Darnassus,89.14,34.76
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,4
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Teldrassil,54.90,68.89
+    .goto Teldrassil,42.61,76.19
     >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
-    .complete -99050,1
-    .mob Lasher Sproutling
-    .mob Wrathvine
-    .isOnQuest 99050
-    .maxlevel 15
+    >>Click |cRXP_PICK_Strange Fruited Plant|r
+    .accept 930 >>Accept The Glowing Fruit
+    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
+    .isQuestTurnedIn 918
+step
+    .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin 931 >>Turn in The Shimmering Frond
+    .target Denalan
+    .isOnQuest 931
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin 930 >>Turn in The Glowing Fruit
+    .target Denalan
+    .isOnQuest 930
 step
     .goto Teldrassil,60.90,68.49
     >>Next stop: |cRXP_PICK_Teldrassil|r
@@ -3691,22 +3710,6 @@ step
     .target Denalan
     .isQuestTurnedIn 2498
     .maxlevel 14
-step
-    .goto Teldrassil,60.90,68.49
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 930 >>Turn in The Glowing Fruit
-    .target Denalan
-    .isOnQuest 930
-step
-    .goto Teldrassil,60.90,68.49
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 931 >>Turn in The Shimmering Frond
-    .target Denalan
-    .isOnQuest 931
 step
     .goto Teldrassil,60.75,68.56
     >>Click |cRXP_PICK_Sprouted Frond|r
@@ -3745,43 +3748,21 @@ step
     .target Corithras Moonrage
     .isQuestTurnedIn 7383
 step
-    .goto Teldrassil,56.00,59.52
-    >>Next stop: |cRXP_PICK_Teldrassil|r
+    .goto Darnassus,89.14,34.76
+    >>Next stop: |cRXP_PICK_Darnassus|r
     >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
-    .turnin -99053,1 >>Turn in Escaping Ban'ethil
-    .target Sentinel Kyra Starsong
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,4
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
-    .goto Teldrassil,55.96,57.27
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
-    .turnin -483,1 >>Turn in The Relics of Wakening
-    .target Athridas Bearmantle
-    .isOnQuest 483
-step
-    .goto Teldrassil,55.56,56.75
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
-    .accept 98391 >>Accept The Sisterhood of Elune
-    .target Laurna Morninglight
-step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .turnin -99050,1 >>Turn in The Great Tree Provides
-    .target Byancie
-step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .accept 99073 >>Accept Easing Suffering
-    .target Byancie
-    .isQuestTurnedIn 99050
-step
-    .goto Teldrassil,37.54,36.81
-    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
-    .turnin -99073 >>Turn in Easing Suffering
-    .target Sentinel Eralya Leafshadow
+    .goto Darnassus,66.46,15.35
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,3
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,34.81,9.26
     >>Next stop: |cRXP_PICK_Darnassus|r
@@ -3798,26 +3779,18 @@ step
     .isQuestTurnedIn 935
 step
     .goto Darnassus,33.39,16.77
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Do what the quest log asks here (Eyes of the Sentinels)
     .complete -98067,1
     .use 279378
     .isOnQuest 98067
     .maxlevel 16
 step
-    .goto Darnassus,28.94,45.80
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
-    .turnin 98391 >>Turn in The Sisterhood of Elune
-    .accept 2519 >>Accept The Temple of the Moon
-    .target Sister Aquinne
-step
-    .goto Darnassus,39.65,89.54
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
-    .turnin -98067,1 >>Turn in Eyes of the Sentinels
-    .target Sentinel Dalia Sunblade
+    .goto Darnassus,41.04,43.55
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,2
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
 step
     .goto Darnassus,40.35,88.68
     >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
@@ -3831,6 +3804,13 @@ step
     .target Lariia
     .isQuestTurnedIn 98046
 step
+    .goto Darnassus,39.65,89.54
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .turnin -98067,1 >>Turn in Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+step
     .goto Darnassus,39.10,81.59
     >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
     .turnin -98065 >>Turn in Crown of the Earth
@@ -3838,6 +3818,8 @@ step
     .isOnQuest 98065
 step
     .goto Darnassus,36.65,85.93
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin 2519 >>Turn in The Temple of the Moon
     .target Priestess A'moora
@@ -3852,15 +3834,6 @@ step
     .target Priestess A'moora
     .maxlevel 17
 step
-    .goto Teldrassil,55.96,57.27
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
-    .accept 486 >>Accept Ursal the Mauler
-    .target Athridas Bearmantle
-    .isQuestTurnedIn 483
-    .maxlevel 17
-step
     .goto Teldrassil,55.57,56.95
     >>Next stop: |cRXP_PICK_Teldrassil|r
     >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
@@ -3869,6 +3842,15 @@ step
     .target Tallonkai Swiftroot
     *Only if you have done Twisted Hatred (932, in the 1-5 guide)
     .isQuestTurnedIn 932
+    .maxlevel 17
+step
+    .goto Teldrassil,55.96,57.27
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
+    .accept 486 >>Accept Ursal the Mauler
+    .target Athridas Bearmantle
+    .isQuestTurnedIn 483
     .maxlevel 17
 step
     .goto Teldrassil,51.18,43.14
@@ -3940,8 +3922,8 @@ step
 step
     .goto Teldrassil,38.32,34.36
     >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
-    .turnin -938,1 >>Turn in Mist
     .turnin -98392,1 >>Turn in Darkness in the Glade
+    .turnin -938,1 >>Turn in Mist
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,38.32,34.36
