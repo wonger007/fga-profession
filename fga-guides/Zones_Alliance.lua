@@ -58,23 +58,32 @@ step
     .isQuestTurnedIn 179
     .maxlevel 6
 step
-    .goto Dun Morogh,25.37,73.10
+    .goto Dun Morogh,30.68,75.71
+    >>Kill 6 |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
     >>Kill 6 |cRXP_ENEMY_Burly Rockjaw Trogg|r (A New Threat)
+    .complete -170,1
     .complete -170,2
+    .mob Rockjaw Trogg
     .mob Burly Rockjaw Trogg
     .isOnQuest 170
     .maxlevel 6
+step
+    .goto Dun Morogh,29.71,71.25
+    >>Talk to |cRXP_FRIENDLY_Balir Frosthammer|r
+    .turnin -170,1 >>Turn in A New Threat
+    .target Balir Frosthammer
+step
+    .goto Dun Morogh,25.08,75.71
+    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
+    .accept 182 >>Accept The Troll Cave
+    .target Grelin Whitebeard
+    .maxlevel 8
 step
     .goto Dun Morogh,22.60,71.43
     >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
     .accept 183 >>Accept The Boar Hunter
     .target Talin Keeneye
     .maxlevel 7
-step
-    .goto Dun Morogh,22.60,71.43
-    >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
-    .turnin -233 >>Turn in Coldridge Valley Mail Delivery
-    .target Talin Keeneye
 step
     .goto Dun Morogh,21.92,70.12
     >>Kill 12 |cRXP_ENEMY_Small Crag Boar|r (The Boar Hunter)
@@ -86,6 +95,7 @@ step
     .goto Dun Morogh,22.60,71.43
     >>Talk to |cRXP_FRIENDLY_Talin Keeneye|r
     .turnin -183,1 >>Turn in The Boar Hunter
+    .turnin -233 >>Turn in Coldridge Valley Mail Delivery
     .target Talin Keeneye
 step
     .goto Dun Morogh,22.60,71.43
@@ -93,17 +103,6 @@ step
     .accept 234 >>Accept Coldridge Valley Mail Delivery
     .target Talin Keeneye
     .isQuestTurnedIn 233
-step
-    .goto Dun Morogh,25.08,75.71
-    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .accept 182 >>Accept The Troll Cave
-    .target Grelin Whitebeard
-    .maxlevel 8
-step
-    .goto Dun Morogh,25.08,75.71
-    >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
-    .turnin -234 >>Turn in Coldridge Valley Mail Delivery
-    .target Grelin Whitebeard
 step
     .goto Dun Morogh,21.39,77.96
     >>Kill 14 |cRXP_ENEMY_Frostmane Troll Whelp|r (The Troll Cave)
@@ -115,43 +114,12 @@ step
     .goto Dun Morogh,25.08,75.71
     >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
     .turnin -182,1 >>Turn in The Troll Cave
+    .turnin -234 >>Turn in Coldridge Valley Mail Delivery
     .target Grelin Whitebeard
 step
-    .goto Dun Morogh,30.68,75.71
-    >>Kill 6 |cRXP_ENEMY_Rockjaw Trogg|r (A New Threat)
-    .complete -170,1
-    .mob Rockjaw Trogg
-    .isOnQuest 170
-    .maxlevel 6
-step
-    .goto Dun Morogh,29.71,71.25
-    >>Talk to |cRXP_FRIENDLY_Balir Frosthammer|r
-    .turnin -170,1 >>Turn in A New Threat
-    .target Balir Frosthammer
-step
-    .goto Ironforge,72.30,48.53
-    >>Start in: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Click |cRXP_PICK_Misplaced Packages|r
-    .accept 97263 >>Accept Your Package Has Arrived
-step
-    .goto Ironforge,47.10,13.79
-    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
-    .turnin 97263 >>Turn in Your Package Has Arrived
-    .target Eldrun Stormbreaker
-step
-    .goto Dun Morogh,46.02,51.68
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    .goto Dun Morogh,25.08,75.71
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
-step
-    .goto Dun Morogh,46.02,51.68
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r in Kharanos
-    .accept 400 >>Accept Tools for Steelgrill
-    .target Tharek Blackstone
 step
     .goto Dun Morogh,25.08,75.71
     >>Talk to |cRXP_FRIENDLY_Grelin Whitebeard|r
@@ -190,6 +158,8 @@ step
     .isQuestTurnedIn 282
 step
     .goto Dun Morogh,33.85,72.24
+    >>Start in: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Hands Springsprocket|r
     .accept 2160 >>Accept Supplies to Tannok
     .target Hands Springsprocket
@@ -198,6 +168,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
     .turnin -420 >>Turn in Senir's Observations
     .target Senir Whitebeard
+step
+    .goto Dun Morogh,46.02,51.68
+    >>Talk to |cRXP_FRIENDLY_Tharek Blackstone|r in Kharanos
+    .accept 400 >>Accept Tools for Steelgrill
+    .target Tharek Blackstone
 step
     .goto Dun Morogh,47.22,52.19
     >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r in Kharanos, in or next to the inn
@@ -219,20 +194,10 @@ step
     .target Pilot Bellowfiz
     .maxlevel 11
 step
-    .goto Dun Morogh,47.38,61.23
-    >>Kill |cRXP_ENEMY_Crag Boar|r or |cRXP_ENEMY_Large Crag Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Stocking Jetsteam)
-    .complete -317,1
-    .mob Crag Boar
-    .mob Large Crag Boar
-    .isOnQuest 317
-    .maxlevel 11
-step
-    .goto Dun Morogh,40.47,60.81
-    >>Kill |cRXP_ENEMY_Young Black Bear|r. Loot 2 |cRXP_LOOT_Thick Bear Fur|r (Stocking Jetsteam)
-    .complete -317,2
-    .mob Young Black Bear
-    .isOnQuest 317
-    .maxlevel 11
+    .goto Dun Morogh,30.19,45.53
+    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r in Brewnall Village
+    .accept 310 >>Accept Bitter Rivals
+    .target Marleth Barleybrew
 step
     .goto Dun Morogh,28.55,67.64
     >>Talk to |cRXP_FRIENDLY_Felix Whindlebolt|r in Anvilmar
@@ -240,9 +205,9 @@ step
     .target Felix Whindlebolt
     .maxlevel 7
 step
-    .goto Dun Morogh,26.33,79.28
-    >>Open |cRXP_PICK_Felix's Bucket of Bolts|r. Loot |cRXP_LOOT_Felix's Bucket of Bolts|r (A Refugee's Quandary)
-    .complete -3361,3
+    .goto Dun Morogh,20.88,76.07
+    >>Open |cRXP_PICK_Felix's Box|r. Loot |cRXP_LOOT_Felix's Box|r (A Refugee's Quandary)
+    .complete -3361,1
     .isOnQuest 3361
     .maxlevel 7
 step
@@ -252,9 +217,9 @@ step
     .isOnQuest 3361
     .maxlevel 7
 step
-    .goto Dun Morogh,20.88,76.07
-    >>Open |cRXP_PICK_Felix's Box|r. Loot |cRXP_LOOT_Felix's Box|r (A Refugee's Quandary)
-    .complete -3361,1
+    .goto Dun Morogh,26.33,79.28
+    >>Open |cRXP_PICK_Felix's Bucket of Bolts|r. Loot |cRXP_LOOT_Felix's Bucket of Bolts|r (A Refugee's Quandary)
+    .complete -3361,3
     .isOnQuest 3361
     .maxlevel 7
 step
@@ -263,29 +228,37 @@ step
     .turnin -3361,1 >>Turn in A Refugee's Quandary
     .target Felix Whindlebolt
 step
-    .goto Dun Morogh,30.19,45.53
-    >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r in Brewnall Village
-    .accept 310 >>Accept Bitter Rivals
-    .target Marleth Barleybrew
+    .goto Dun Morogh,40.47,60.81
+    >>Kill |cRXP_ENEMY_Young Black Bear|r. Loot 2 |cRXP_LOOT_Thick Bear Fur|r (Stocking Jetsteam)
+    .complete -317,2
+    .mob Young Black Bear
+    .isOnQuest 317
+    .maxlevel 11
 step
-    .goto Dun Morogh,47.72,52.70
-    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
-    .turnin 310 >>Turn in Bitter Rivals
+    .goto Dun Morogh,47.38,61.23
+    >>Kill |cRXP_ENEMY_Crag Boar|r or |cRXP_ENEMY_Large Crag Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Stocking Jetsteam)
+    .complete -317,1
+    .mob Crag Boar
+    .mob Large Crag Boar
+    .isOnQuest 317
+    .maxlevel 11
 step
     .goto Dun Morogh,49.43,48.41
     >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
     .turnin -317,1 >>Turn in Stocking Jetsteam
     .target Pilot Bellowfiz
 step
-    .goto Dun Morogh,49.43,48.41
+    .goto Dun Morogh,47.72,52.70
+    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
+    .turnin 310 >>Turn in Bitter Rivals
+step
+    .goto Dun Morogh,47.72,52.70
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
     .xp 4
 step
-    .goto Dun Morogh,49.43,48.41
-    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
-    .accept 318 >>Accept Evershine
-    .target Pilot Bellowfiz
-    .isQuestTurnedIn 317
+    .goto Dun Morogh,47.72,52.70
+    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
+    .accept 311 >>Accept Return to Marleth
 step
     .goto Dun Morogh,49.62,48.61
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
@@ -310,14 +283,16 @@ step
     .isOnQuest 98321,313
     .maxlevel 12
 step
+    .goto Dun Morogh,49.43,48.41
+    >>Talk to |cRXP_FRIENDLY_Pilot Bellowfiz|r at Steelgrill's Depot
+    .accept 318 >>Accept Evershine
+    .target Pilot Bellowfiz
+    .isQuestTurnedIn 317
+step
     .goto Dun Morogh,49.62,48.61
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
     .turnin -313,1 >>Turn in The Grizzled Den
     .target Pilot Stonegear
-step
-    .goto Dun Morogh,47.72,52.70
-    >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
-    .accept 311 >>Accept Return to Marleth
 step
     .goto Dun Morogh,45.34,51.94
     >>Talk to |cRXP_FRIENDLY_Tognus Flintfire|r in Kharanos
@@ -379,6 +354,13 @@ step
     .accept 319 >>Accept A Favor for Evershine
     .target Rejold Barleybrew
     .isQuestTurnedIn 318
+    .maxlevel 13
+step
+    .goto Dun Morogh,38.12,42.91
+    >>Kill 6 |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
+    .complete -319,1
+    .mob Ice Claw Bear
+    .isOnQuest 319
     .maxlevel 13
 step
     .goto Dun Morogh,46.73,53.83
@@ -464,26 +446,6 @@ step
     .target Mountaineer Gretchen
     .maxlevel 13
 step
-    .goto Dun Morogh,44.13,56.95
-    >>Open |cRXP_PICK_Ammo Crate|r. Loot |cRXP_LOOT_Rumbleshot's Ammo|r (Ammo for Rumbleshot)
-    .complete -5541,1
-    .isOnQuest 5541
-    .maxlevel 11
-step
-    .goto Dun Morogh,43.03,49.62
-    >>In the Grizzled Den: Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
-    .complete -98319,1
-    .target Mountaineer Cornelius
-    .isOnQuest 98319
-    .maxlevel 13
-step
-    .goto Dun Morogh,38.12,42.91
-    >>Kill 6 |cRXP_ENEMY_Ice Claw Bear|r (A Favor for Evershine)
-    .complete -319,1
-    .mob Ice Claw Bear
-    .isOnQuest 319
-    .maxlevel 13
-step
     .goto Dun Morogh,30.19,45.73
     >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
     .turnin -319,1 >>Turn in A Favor for Evershine
@@ -495,10 +457,18 @@ step
     .target Rejold Barleybrew
     .isQuestTurnedIn 319
 step
-    .goto Dun Morogh,40.68,65.13
-    >>Talk to |cRXP_FRIENDLY_Hegnar Rumbleshot|r
-    .turnin -5541,1 >>Turn in Ammo for Rumbleshot
-    .target Hegnar Rumbleshot
+    .goto Dun Morogh,43.03,49.62
+    >>In the Grizzled Den: Go to |cRXP_PICK_Mountaineer Cornelius|r and do what the quest asks (Secure the Mountain)
+    .complete -98319,1
+    .target Mountaineer Cornelius
+    .isOnQuest 98319
+    .maxlevel 13
+step
+    .goto Dun Morogh,44.13,56.95
+    >>Open |cRXP_PICK_Ammo Crate|r. Loot |cRXP_LOOT_Rumbleshot's Ammo|r (Ammo for Rumbleshot)
+    .complete -5541,1
+    .isOnQuest 5541
+    .maxlevel 11
 step
     .goto Dun Morogh,44.10,57.07
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r
@@ -510,6 +480,11 @@ step
     .accept 98323 >>Accept Secure the Mountain
     .target Mountaineer Gretchen
     .isQuestTurnedIn 98319
+step
+    .goto Dun Morogh,40.68,65.13
+    >>Talk to |cRXP_FRIENDLY_Hegnar Rumbleshot|r
+    .turnin -5541,1 >>Turn in Ammo for Rumbleshot
+    .target Hegnar Rumbleshot
 step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
@@ -553,12 +528,23 @@ step
     .isOnQuest 99161
     .maxlevel 13
 step
-    #label travel1
     .goto Dun Morogh,57.73,44.88
     >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
     .turnin -99161,1 >>Turn in Rime's Wrath
     .turnin -99162,1 >>Turn in Treacherous Cold
     .target Father Gavin
+step
+    .goto Ironforge,72.30,48.53
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Click |cRXP_PICK_Misplaced Packages|r
+    .accept 97263 >>Accept Your Package Has Arrived
+step
+    #label travel1
+    .goto Ironforge,47.10,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .turnin 97263 >>Turn in Your Package Has Arrived
+    .target Eldrun Stormbreaker
 ]])
 
 -- Source: guides/alliance/zones/01_05_Elwynn_Forest.txt
@@ -757,43 +743,23 @@ step
     .turnin -91772,1 >>Turn in Shhh! We're Hunting Kobolds
     .target Marshal Dughan
 step
-    .goto Stormwind City,63.76,73.59
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Renato Gallina|r
-    .accept 332 >>Accept Wine Shop Advert
-    .target Renato Gallina
-step
-    .goto Stormwind City,62.32,67.95
-    >>Talk to |cRXP_FRIENDLY_Harlan Bagley|r
-    .accept 333 >>Accept Harlan Needs a Resupply
-    .target Harlan Bagley
-step
-    .goto Stormwind City,58.09,67.49
-    >>Talk to |cRXP_FRIENDLY_Rema Schneider|r
-    .turnin 333 >>Turn in Harlan Needs a Resupply
-    .accept 334 >>Accept Package for Thurman
-    .target Rema Schneider
-step
-    .goto Stormwind City,52.59,83.40
-    >>Talk to |cRXP_FRIENDLY_Thurman Schneider|r
-    .turnin 334 >>Turn in Package for Thurman
-    .target Thurman Schneider
-step
-    .goto Stormwind City,60.28,76.75
-    >>Talk to |cRXP_FRIENDLY_Suzetta Gallina|r in or next to the inn
-    .turnin 332 >>Turn in Wine Shop Advert
-    .target Suzetta Gallina
-step
-    .goto Elwynn Forest,48.17,42.94
-    >>Next stop: |cRXP_PICK_Elwynn Forest|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    .goto Elwynn Forest,42.11,65.93
     >>|cRXP_WARN_The next quests are for level 2 and up. If you're lower, do another zone of your level first|r
     .xp 2
 step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 91775 >>Accept Book Return
+    .target Marshal Dughan
+    .isQuestTurnedIn 91772
+    .maxlevel 11
+step
+    .goto Elwynn Forest,45.56,47.74
+    >>Talk to |cRXP_FRIENDLY_Falkhaan Isenstrider|r
+    .accept 2158 >>Accept Rest and Relaxation
+    .target Falkhaan Isenstrider
+step
     .goto Elwynn Forest,48.17,42.94
-    >>Next stop: |cRXP_PICK_Elwynn Forest|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Deputy Willem|r at Northshire Abbey
     .accept 18 >>Accept Brotherhood of Thieves
     .target Deputy Willem
@@ -825,8 +791,6 @@ step
     .isQuestTurnedIn 18
 step
     .goto Elwynn Forest,48.92,41.61
-    >>Next stop: |cRXP_PICK_Elwynn Forest|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Marshal McBride|r at Northshire Abbey, just inside
     .accept 21 >>Accept Skirmish at Echo Ridge
     .target Marshal McBride
@@ -897,43 +861,25 @@ step
     .turnin -6,1 >>Turn in Bounty on Garrick Padfoot
     .target Deputy Willem
 step
-    .goto Elwynn Forest,45.56,47.74
-    >>Next stop: |cRXP_PICK_Elwynn Forest|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Falkhaan Isenstrider|r
-    .accept 2158 >>Accept Rest and Relaxation
-    .target Falkhaan Isenstrider
-step
     .goto Elwynn Forest,43.77,65.80
     >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r in Goldshire
     .turnin 2158 >>Turn in Rest and Relaxation
     .target Innkeeper Farley
 step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 91775 >>Accept Book Return
-    .target Marshal Dughan
-    .isQuestTurnedIn 91772
-    .maxlevel 11
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .turnin -54 >>Turn in Report to Goldshire
-    .target Marshal Dughan
-step
     .goto Elwynn Forest,39.85,81.06
-    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot 6 |cRXP_LOOT_Lost Book|r (Book Return)
     >>Kill |cRXP_ENEMY_Nimsy|r (elite, bring help). Loot |cRXP_LOOT_Picture Book: Fun with Elementals|r (Book Return)
-    .complete -91775,2
+    >>Kill |cRXP_ENEMY_Kobold Tunneler|r or |cRXP_ENEMY_Kobold Miner|r. Loot 6 |cRXP_LOOT_Lost Book|r (Book Return)
     .complete -91775,1
+    .complete -91775,2
+    .mob Nimsy
     .mob Kobold Tunneler
     .mob Kobold Miner
-    .mob Nimsy
     .isOnQuest 91775
     .maxlevel 11
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .turnin -54 >>Turn in Report to Goldshire
     .turnin -91775,1 >>Turn in Book Return
     .target Marshal Dughan
 step
@@ -945,6 +891,13 @@ step
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 62 >>Accept The Fargodeep Mine
     .target Marshal Dughan
+    .maxlevel 12
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 91777 >>Accept Rare Books
+    .target Marshal Dughan
+    .isQuestTurnedIn 91775
     .maxlevel 12
 step
     .goto Elwynn Forest,47.46,62.18
@@ -978,14 +931,14 @@ step
     .maxlevel 12
 step
     .goto Elwynn Forest,53.97,66.36
-    >>At Crystal Lake: Kill 4 |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
     >>At Crystal Lake: Kill 7 |cRXP_ENEMY_Murloc|r (Slimy Menace)
+    >>At Crystal Lake: Kill 4 |cRXP_ENEMY_Murloc Streamrunner|r (Slimy Menace)
     >>In the nearby Murloc camp: Open |cRXP_PICK_Junk Pile|r. Loot 6 |cRXP_LOOT_Shiny Junk|r (Bottles and Baubles)
-    .complete -99128,2
     .complete -99128,1
+    .complete -99128,2
     .complete -99143,1
-    .mob Murloc Streamrunner
     .mob Murloc
+    .mob Murloc Streamrunner
     .isOnQuest 99128,99143
     .maxlevel 12
 step
@@ -1070,13 +1023,6 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .accept 91777 >>Accept Rare Books
-    .target Marshal Dughan
-    .isQuestTurnedIn 91775
-    .maxlevel 12
-step
-    .goto Elwynn Forest,42.11,65.93
-    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -62,1 >>Turn in The Fargodeep Mine
     .target Marshal Dughan
 step
@@ -1122,11 +1068,39 @@ step
     .turnin -61 >>Turn in Shipment to Stormwind
     .target Morgan Pestle
 step
-    .goto Elwynn Forest,34.49,84.25
-    >>Next stop: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,63.76,73.59
+    >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The next quests are for level 5 and up. If you're lower, do another zone of your level first|r
     .xp 5
+step
+    .goto Stormwind City,63.76,73.59
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>Talk to |cRXP_FRIENDLY_Renato Gallina|r
+    .accept 332 >>Accept Wine Shop Advert
+    .target Renato Gallina
+step
+    .goto Stormwind City,62.32,67.95
+    >>Talk to |cRXP_FRIENDLY_Harlan Bagley|r
+    .accept 333 >>Accept Harlan Needs a Resupply
+    .target Harlan Bagley
+step
+    .goto Stormwind City,58.09,67.49
+    >>Talk to |cRXP_FRIENDLY_Rema Schneider|r
+    .turnin 333 >>Turn in Harlan Needs a Resupply
+    .accept 334 >>Accept Package for Thurman
+    .target Rema Schneider
+step
+    .goto Stormwind City,60.28,76.75
+    >>Talk to |cRXP_FRIENDLY_Suzetta Gallina|r in or next to the inn
+    .turnin 332 >>Turn in Wine Shop Advert
+    .target Suzetta Gallina
+step
+    .goto Stormwind City,52.59,83.40
+    >>Talk to |cRXP_FRIENDLY_Thurman Schneider|r
+    .turnin 334 >>Turn in Package for Thurman
+    .target Thurman Schneider
 step
     .goto Elwynn Forest,34.49,84.25
     >>Next stop: |cRXP_PICK_Elwynn Forest|r
@@ -1146,14 +1120,6 @@ step
     .target Billy Maclure
     .maxlevel 11
 step
-    .goto Elwynn Forest,44.50,83.76
-    >>Kill |cRXP_ENEMY_Rockhide Boar|r or |cRXP_ENEMY_Stonetusk Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
-    .complete -86,1
-    .mob Rockhide Boar
-    .mob Stonetusk Boar
-    .isOnQuest 86
-    .maxlevel 11
-step
     .goto Elwynn Forest,43.15,89.62
     >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
     .accept 106 >>Accept Young Lovers
@@ -1164,17 +1130,6 @@ step
     .turnin 106 >>Turn in Young Lovers
     .accept 111 >>Accept Speak with Gramma
     .target Tommy Joe Stonefield
-step
-    .goto Elwynn Forest,34.49,84.25
-    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
-    .turnin -86,1 >>Turn in Pie for Billy
-    .target "Auntie" Bernice Stonefield
-step
-    .goto Elwynn Forest,34.49,84.25
-    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
-    .accept 84 >>Accept Back to Billy
-    .target "Auntie" Bernice Stonefield
-    .isQuestTurnedIn 86
 step
     .goto Elwynn Forest,34.94,83.86
     >>Talk to |cRXP_FRIENDLY_Gramma Stonefield|r
@@ -1201,6 +1156,13 @@ step
     .isOnQuest 112
     .maxlevel 12
 step
+    .goto Elwynn Forest,57.17,76.38
+    >>Kill |cRXP_ENEMY_Rockhide Boar|r. Loot 4 |cRXP_LOOT_Chunk of Boar Meat|r (Pie for Billy)
+    .complete -86,1
+    .mob Rockhide Boar
+    .isOnQuest 86
+    .maxlevel 11
+step
     .goto Elwynn Forest,43.32,65.70
     >>Talk to |cRXP_FRIENDLY_William Pestle|r in Goldshire, in or next to the inn
     .turnin -112,1 >>Turn in Collecting Kelp
@@ -1211,6 +1173,22 @@ step
     .accept 114 >>Accept The Escape
     .target William Pestle
     .isQuestTurnedIn 112
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
+    .turnin -86,1 >>Turn in Pie for Billy
+    .target "Auntie" Bernice Stonefield
+step
+    .goto Elwynn Forest,34.49,84.25
+    >>Talk to |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r at the Stonefield Farm
+    .accept 84 >>Accept Back to Billy
+    .target "Auntie" Bernice Stonefield
+    .isQuestTurnedIn 86
+step
+    .goto Elwynn Forest,43.15,89.62
+    >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
+    .turnin -114 >>Turn in The Escape
+    .target Maybell Maclure
 step
     .goto Elwynn Forest,43.13,85.72
     >>Talk to |cRXP_FRIENDLY_Billy Maclure|r at the Maclure Vineyards
@@ -1223,11 +1201,6 @@ step
     .target Billy Maclure
     .isQuestTurnedIn 84
     .maxlevel 13
-step
-    .goto Elwynn Forest,43.15,89.62
-    >>Talk to |cRXP_FRIENDLY_Maybell Maclure|r
-    .turnin -114 >>Turn in The Escape
-    .target Maybell Maclure
 step
     .goto Elwynn Forest,39.85,81.06
     >>Kill |cRXP_ENEMY_Goldtooth|r. Loot |cRXP_LOOT_Bernice's Necklace|r (Goldtooth)
@@ -2435,12 +2408,6 @@ step
     .target Gretta Ganter
     .maxlevel 14
 step
-    .goto Dun Morogh,41.40,44.22
-    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
-    .complete -315,1
-    .isOnQuest 315
-    .maxlevel 14
-step
     .goto Dun Morogh,39.33,48.79
     >>Kill |cRXP_ENEMY_Frosthowl|r. Loot |cRXP_LOOT_Sack of Fish|r (Frosthowl)
     .complete -98326,1
@@ -2448,15 +2415,21 @@ step
     .isOnQuest 98326
     .maxlevel 14
 step
-    .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
-    .turnin -315,1 >>Turn in The Perfect Stout
-    .target Rejold Barleybrew
+    .goto Dun Morogh,41.40,44.22
+    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
+    .complete -315,1
+    .isOnQuest 315
+    .maxlevel 14
 step
     .goto Dun Morogh,31.53,44.65
     >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r in Brewnall Village
     .turnin -98326,1 >>Turn in Frosthowl
     .target Gretta Ganter
+step
+    .goto Dun Morogh,30.19,45.73
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
+    .turnin -315,1 >>Turn in The Perfect Stout
+    .target Rejold Barleybrew
 step
     .goto Dun Morogh,69.08,56.33
     >>Talk to |cRXP_FRIENDLY_Foreman Stonebrow|r
@@ -2476,9 +2449,15 @@ step
     .turnin -432,1 >>Turn in Those Blasted Troggs!
     .target Foreman Stonebrow
 step
-    .goto Dun Morogh,71.14,53.90
+    .goto Dun Morogh,63.08,49.85
     >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
     .xp 7
+step
+    .goto Dun Morogh,63.08,49.85
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .accept 95212 >>Accept Never Saddle on Quality
+    .target Rudra Amberstill
+    .maxlevel 15
 step
     .goto Dun Morogh,71.14,53.90
     >>Kill |cRXP_ENEMY_Rockjaw Skullthumper|r, |cRXP_ENEMY_Rockjaw Bonesnapper|r or |cRXP_ENEMY_Rockjaw Ambusher|r until you get |cRXP_LOOT_Empty Powder Keg|r, then use it to start the quest
@@ -2509,11 +2488,29 @@ step
     .isQuestTurnedIn 95213
     .maxlevel 15
 step
+    .goto Dun Morogh,72.58,53.85
+    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
+    .complete -95214,1
+    .mob Rockjaw Ambusher
+    .isOnQuest 95214
+    .maxlevel 15
+step
+    .goto Dun Morogh,74.87,56.74
+    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
+    .complete -95212,1
+    .mob Elder Snow Leopard
+    .isOnQuest 95212
+    .maxlevel 15
+step
+    .goto Dun Morogh,69.16,54.80
+    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
+    .turnin -95214,1 >>Turn in Stolen Blasting Powder
+    .target Quarrymaster Thesten
+step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 95212 >>Accept Never Saddle on Quality
+    .turnin -95212,1 >>Turn in Never Saddle on Quality
     .target Rudra Amberstill
-    .maxlevel 15
 step
     .goto Ironforge,67.66,44.21
     >>Next stop: |cRXP_PICK_Ironforge|r
@@ -2523,14 +2520,6 @@ step
     .target Jemma Quikswitch
     .maxlevel 15
 step
-    .goto Dun Morogh,46.73,53.83
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
-    .accept 287 >>Accept Frostmane Hold
-    .target Senir Whitebeard
-    .maxlevel 14
-step
     .goto Dun Morogh,45.85,49.37
     >>Next stop: |cRXP_PICK_Dun Morogh|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
@@ -2539,31 +2528,37 @@ step
     .target Razzle Sprysprocket
     .maxlevel 15
 step
-    .goto Dun Morogh,26.35,41.21
-    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
-    .complete -95041,1
-    .complete -412,2
-    .complete -412,1
-    .mob Leper Gnome
-    .mob Gibblewilt
-    .isOnQuest 95041,412
-    .maxlevel 15
-step
-    .goto Dun Morogh,23.42,51.40
-    >>In Frostmane Hold: Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
-    +Frostmane Hold: part 1 done
-    .mob Frostmane Headhunter
-    .isOnQuest 287
+    .goto Dun Morogh,46.73,53.83
+    >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
+    .accept 287 >>Accept Frostmane Hold
+    .target Senir Whitebeard
     .maxlevel 14
 step
     .goto Dun Morogh,21.20,54.00
     >>Fully explore Frostmane Hold (Frostmane Hold)
-    .complete -287,1
-    .complete -287,2
+    +Frostmane Hold: part 2 done
     .isOnQuest 287
     .maxlevel 14
+step
+    .goto Dun Morogh,23.42,51.40
+    >>In Frostmane Hold: Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
+    .complete -287,1
+    .complete -287,2
+    .mob Frostmane Headhunter
+    .isOnQuest 287
+    .maxlevel 14
+step
+    .goto Dun Morogh,25.69,42.98
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
+    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
+    .complete -412,2
+    .complete -412,1
+    .complete -95041,1
+    .mob Leper Gnome
+    .mob Gibblewilt
+    .isOnQuest 412,95041
+    .maxlevel 15
 step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
@@ -2598,57 +2593,19 @@ step
     .turnin -95041,1 >>Turn in Data Hoarders
     .target Jemma Quikswitch
 step
-    .goto Dun Morogh,72.58,53.85
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
-    .complete -95214,1
-    .mob Rockjaw Ambusher
-    .isOnQuest 95214
-    .maxlevel 15
-step
-    .goto Dun Morogh,74.87,56.74
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Thelsamar, Loch Modan|r
-    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
-    .complete -95212,1
-    .mob Elder Snow Leopard
-    .isOnQuest 95212
-    .maxlevel 15
-step
-    .goto Dun Morogh,69.16,54.80
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
-    .turnin -95214,1 >>Turn in Stolen Blasting Powder
-    .target Quarrymaster Thesten
-step
-    .goto Dun Morogh,63.08,49.85
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .turnin -95212,1 >>Turn in Never Saddle on Quality
-    .target Rudra Amberstill
-step
-    .goto Dun Morogh,63.08,49.85
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    .goto Ironforge,38.14,73.70
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
     .xp 8
 step
-    .goto Dun Morogh,63.08,49.85
-    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    .goto Ironforge,38.14,73.70
+    >>Next stop: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 314 >>Accept Protecting the Herd
-    .target Rudra Amberstill
-    .maxlevel 17
-step
-    .goto Dun Morogh,62.62,46.05
-    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
-    .complete -314,1
-    .mob Vagash
-    .isOnQuest 314
+    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Fillius Fizzlespinner|r (Fishin' Time)
+    .complete -95065,2
+    .target Fillius Fizzlespinner
+    .isOnQuest 95065
     .maxlevel 17
 step
     .goto Dun Morogh,49.43,48.41
@@ -2660,10 +2617,10 @@ step
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,31.53,44.65
-    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Buy |cRXP_LOOT_Shiny Bauble|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     *Fishin' Time: keep it, you turn it in when you go to Gilbert Gray in Stormwind City
-    .complete -95065,2
     .complete -95065,1
     .target Gretta Ganter
     .isOnQuest 95065
@@ -2681,6 +2638,8 @@ step
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,34.57,51.65
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Tundra MacGrann|r
     .accept 312 >>Accept Tundra MacGrann's Stolen Stash
     .target Tundra MacGrann
@@ -2754,6 +2713,19 @@ step
     >>Talk to |cRXP_FRIENDLY_Senator Mehr Stonehallow|r
     .turnin -433,1 >>Turn in The Public Servant
     .target Senator Mehr Stonehallow
+step
+    .goto Dun Morogh,63.08,49.85
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .accept 314 >>Accept Protecting the Herd
+    .target Rudra Amberstill
+    .maxlevel 17
+step
+    .goto Dun Morogh,62.62,46.05
+    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
+    .complete -314,1
+    .mob Vagash
+    .isOnQuest 314
+    .maxlevel 17
 step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
@@ -3479,25 +3451,6 @@ step
     .isQuestTurnedIn 929
     .maxlevel 14
 step
-    .goto Teldrassil,42.61,76.19
-    >>Click |cRXP_PICK_Strange Fruited Plant|r
-    .accept 930 >>Accept The Glowing Fruit
-    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
-    .isQuestTurnedIn 918
-step
-    .goto Teldrassil,42.41,67.07
-    >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r. You need |cRXP_LOOT_Tourmaline Phial|r for this, which the quest gives you (Crown of the Earth)
-    .complete -933,1
-    .use 5621
-    .isOnQuest 933
-    .maxlevel 14
-step
-    .goto Teldrassil,44.70,62.44
-    >>Open |cRXP_PICK_Chest of the Sky|r. Loot |cRXP_LOOT_Sapphire of Sky|r (The Relics of Wakening)
-    .complete -483,3
-    .isOnQuest 483
-    .maxlevel 14
-step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
     .accept 2561 >>Accept Druid of the Claw
@@ -3505,12 +3458,6 @@ step
     *Only if you have done The Sleeping Druid (2541, in the 1-5 guide)
     .isQuestTurnedIn 2541
     .maxlevel 15
-step
-    .goto Teldrassil,45.65,57.44
-    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
-    .complete -483,1
-    .isOnQuest 483
-    .maxlevel 14
 step
     .goto Teldrassil,45.53,58.58
     >>Kill |cRXP_ENEMY_Rageclaw|r. You need |cRXP_LOOT_Voodoo Charm|r for this, which the quest gives you (Druid of the Claw)
@@ -3520,15 +3467,23 @@ step
     .isOnQuest 2561
     .maxlevel 15
 step
+    .goto Teldrassil,45.65,57.44
+    >>Open |cRXP_PICK_Chest of the Raven Claw|r. Loot |cRXP_LOOT_Raven Claw Talisman|r (The Relics of Wakening)
+    .complete -483,1
+    .isOnQuest 483
+    .maxlevel 14
+step
     .goto Teldrassil,44.94,61.59
     >>Talk to |cRXP_FRIENDLY_Oben Rageclaw|r in the Ban'ethil Barrow Den
     .turnin -2561,1 >>Turn in Druid of the Claw
     .target Oben Rageclaw
     .isOnQuest 2561
 step
-    .goto Teldrassil,43.70,61.22
+    .goto Teldrassil,44.70,62.44
+    >>Open |cRXP_PICK_Chest of the Sky|r. Loot |cRXP_LOOT_Sapphire of Sky|r (The Relics of Wakening)
     >>Open |cRXP_PICK_Chest of the Black Feather|r. Loot |cRXP_LOOT_Black Feather Quill|r (The Relics of Wakening)
     >>Open |cRXP_PICK_Chest of Nesting|r. Loot |cRXP_LOOT_Rune of Nesting|r (The Relics of Wakening)
+    .complete -483,3
     .complete -483,2
     .complete -483,4
     .isOnQuest 483
@@ -3558,6 +3513,12 @@ step
     .target Sentinel Arynia Cloudsbreak
     .maxlevel 16
 step
+    .goto Teldrassil,34.61,28.76
+    >>Click |cRXP_PICK_Strange Fronded Plant|r
+    .accept 931 >>Accept The Shimmering Frond
+    *Only if you have done Timberling Seeds (918, in the 1-5 guide)
+    .isQuestTurnedIn 918
+step
     .goto Teldrassil,34.33,34.08
     >>Kill |cRXP_ENEMY_Bloodfeather Rogue|r, |cRXP_ENEMY_Bloodfeather Matriarch|r or |cRXP_ENEMY_Bloodfeather Wind Witch|r. Loot 6 |cRXP_LOOT_Bloodfeather Belt|r (The Enchanted Glade)
     .complete -937,1
@@ -3567,18 +3528,59 @@ step
     .isOnQuest 937
     .maxlevel 16
 step
-    .goto Teldrassil,34.61,28.76
-    >>Click |cRXP_PICK_Strange Fronded Plant|r
-    .accept 931 >>Accept The Shimmering Frond
+    .goto Darnassus,38.18,21.64
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .accept 923 >>Accept Tumors
+    .target Rellian Greenspyre
+    *Only if you have done Rellian Greenspyre (922, in the 1-5 guide)
+    .isQuestTurnedIn 922
+    .maxlevel 14
+step
+    .goto Darnassus,39.65,89.54
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .accept 98067 >>Accept Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+    .maxlevel 16
+step
+    .goto Teldrassil,42.61,76.19
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Click |cRXP_PICK_Strange Fruited Plant|r
+    .accept 930 >>Accept The Glowing Fruit
     *Only if you have done Timberling Seeds (918, in the 1-5 guide)
     .isQuestTurnedIn 918
 step
-    .goto Teldrassil,38.32,34.36
-    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
-    .turnin -937,1 >>Turn in The Enchanted Glade
-    .target Sentinel Arynia Cloudsbreak
+    .goto Teldrassil,42.41,67.07
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Open |cRXP_PICK_Pools of Arlithrien Moonwell|r. Loot |cRXP_LOOT_Filled Tourmaline Phial|r. You need |cRXP_LOOT_Tourmaline Phial|r for this, which the quest gives you (Crown of the Earth)
+    .complete -933,1
+    .use 5621
+    .isOnQuest 933
+    .maxlevel 14
+step
+    .goto Teldrassil,56.14,61.71
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
+    .turnin -933,1 >>Turn in Crown of the Earth
+    .target Corithras Moonrage
+    .isOnQuest 933
+step
+    .goto Teldrassil,56.14,61.71
+    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
+    .accept 7383 >>Accept Crown of the Earth
+    .target Corithras Moonrage
+    .isQuestTurnedIn 933
+    .maxlevel 16
 step
     .goto Teldrassil,55.29,56.82
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
     .turnin 99047 >>Turn in Not Dead Yet
     .target Byancie
@@ -3589,18 +3591,118 @@ step
     .target Byancie
     .maxlevel 15
 step
-    .goto Teldrassil,55.56,56.75
-    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
-    .accept 98391 >>Accept The Sisterhood of Elune
-    .target Laurna Morninglight
+    .goto Teldrassil,42.48,38.68
+    >>Kill |cRXP_ENEMY_Timberling Trampler|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
+    .complete -923,1
+    .mob Timberling Trampler
+    .mob Timberling Mire Beast
+    .isOnQuest 923
+    .maxlevel 14
+step
+    .goto Teldrassil,38.44,34.06
+    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r. You need |cRXP_LOOT_Amethyst Phial|r for this, which the quest gives you (Crown of the Earth)
+    .complete -7383,1
+    .use 18152
+    .isOnQuest 7383
+    .maxlevel 16
+step
+    .goto Teldrassil,38.32,34.36
+    >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
+    .turnin -937,1 >>Turn in The Enchanted Glade
+    .target Sentinel Arynia Cloudsbreak
+step
+    .goto Darnassus,66.46,15.35
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,3
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Darnassus,55.84,24.47
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Ulthir|r or |cRXP_FRIENDLY_Mythrin'dir|r (The Great Tree Provides)
+    .complete -99050,2
+    .target Ulthir
+    .target Mythrin'dir
+    .isOnQuest 99050
+    .maxlevel 15
+step
+    .goto Darnassus,38.18,21.64
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .turnin -923,1 >>Turn in Tumors
+    .target Rellian Greenspyre
+    .isOnQuest 923
+step
+    .goto Darnassus,38.18,21.64
+    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
+    .accept 2498 >>Accept Return to Denalan
+    .target Rellian Greenspyre
+    .isQuestTurnedIn 923
+step
+    .goto Darnassus,41.04,43.55
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,2
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Darnassus,64.73,52.97
+    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Jaeana|r, |cRXP_FRIENDLY_Ellandrieth|r or |cRXP_FRIENDLY_Fyrenna|r (The Great Tree Provides)
+    .complete -99050,3
+    .target Jaeana
+    .target Ellandrieth
+    .target Fyrenna
+    .isOnQuest 99050
+    .maxlevel 15
+step
+    .goto Darnassus,89.14,34.76
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,4
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Teldrassil,54.90,68.89
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
+    .complete -99050,1
+    .mob Lasher Sproutling
+    .mob Wrathvine
+    .isOnQuest 99050
+    .maxlevel 15
 step
     .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin -2498 >>Turn in Return to Denalan
+    .target Denalan
+    .isOnQuest 2498
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .accept 2499 >>Accept Oakenscowl
+    .target Denalan
+    .isQuestTurnedIn 2498
+    .maxlevel 14
+step
+    .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 930 >>Turn in The Glowing Fruit
     .target Denalan
     .isOnQuest 930
 step
     .goto Teldrassil,60.90,68.49
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
     .turnin 931 >>Turn in The Shimmering Frond
     .target Denalan
@@ -3616,63 +3718,22 @@ step
     .turnin 2399 >>Turn in The Sprouted Fronds
     .isOnQuest 2399
 step
-    .goto Teldrassil,59.92,69.66
-    >>Kill |cRXP_ENEMY_Lasher Sproutling|r or |cRXP_ENEMY_Wrathvine|r. Loot 6 |cRXP_LOOT_Dewy Lasher Frond|r (The Great Tree Provides)
-    .complete -99050,1
-    .mob Lasher Sproutling
-    .mob Wrathvine
-    .isOnQuest 99050
-    .maxlevel 15
+    .goto Teldrassil,53.76,75.12
+    >>Kill |cRXP_ENEMY_Oakenscowl|r (elite, bring help). Loot |cRXP_LOOT_Gargantuan Tumor|r (Oakenscowl)
+    .complete -2499,1
+    .mob Oakenscowl
+    .isOnQuest 2499
+    .maxlevel 14
+step
+    .goto Teldrassil,60.90,68.49
+    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
+    .turnin -2499,1 >>Turn in Oakenscowl
+    .target Denalan
+    .isOnQuest 2499
 step
     .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
-    .turnin -933,1 >>Turn in Crown of the Earth
-    .target Corithras Moonrage
-    .isOnQuest 933
-step
-    .goto Teldrassil,56.14,61.71
-    >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
-    .accept 7383 >>Accept Crown of the Earth
-    .target Corithras Moonrage
-    .isQuestTurnedIn 933
-    .maxlevel 16
-step
-    .goto Teldrassil,55.38,57.20
-    >>Buy |cRXP_LOOT_Refreshing Spring Water|r from |cRXP_FRIENDLY_Aldia|r, |cRXP_FRIENDLY_Danlyia|r or |cRXP_FRIENDLY_Innkeeper Keldamyr|r (The Great Tree Provides)
-    >>Buy |cRXP_LOOT_Empty Vial|r from |cRXP_FRIENDLY_Narret Shadowgrove|r (The Great Tree Provides)
-    .complete -99050,3
-    .complete -99050,2
-    .target Aldia
-    .target Danlyia
-    .target Innkeeper Keldamyr
-    .target Narret Shadowgrove
-    .isOnQuest 99050
-    .maxlevel 15
-step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .turnin -99050,1 >>Turn in The Great Tree Provides
-    .target Byancie
-step
-    .goto Teldrassil,55.29,56.82
-    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .accept 99073 >>Accept Easing Suffering
-    .target Byancie
-    .isQuestTurnedIn 99050
-step
-    .goto Teldrassil,38.44,34.06
-    >>Open |cRXP_PICK_Oracle Glade Moonwell|r. Loot |cRXP_LOOT_Filled Amethyst Phial|r. You need |cRXP_LOOT_Amethyst Phial|r for this, which the quest gives you (Crown of the Earth)
-    .complete -7383,1
-    .use 18152
-    .isOnQuest 7383
-    .maxlevel 16
-step
-    .goto Teldrassil,37.54,36.81
-    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
-    .turnin -99073 >>Turn in Easing Suffering
-    .target Sentinel Eralya Leafshadow
-step
-    .goto Teldrassil,56.14,61.71
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Corithras Moonrage|r in Dolanaar
     .turnin -7383,1 >>Turn in Crown of the Earth
     .target Corithras Moonrage
@@ -3685,21 +3746,115 @@ step
     .isQuestTurnedIn 7383
 step
     .goto Teldrassil,56.00,59.52
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Sentinel Kyra Starsong|r in Dolanaar, in or next to the inn
     .turnin -99053,1 >>Turn in Escaping Ban'ethil
     .target Sentinel Kyra Starsong
 step
     .goto Teldrassil,55.96,57.27
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .turnin -483,1 >>Turn in The Relics of Wakening
     .target Athridas Bearmantle
     .isOnQuest 483
 step
-    .goto Teldrassil,55.96,57.27
+    .goto Teldrassil,55.56,56.75
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Laurna Morninglight|r in Dolanaar
+    .accept 98391 >>Accept The Sisterhood of Elune
+    .target Laurna Morninglight
+step
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
+    .turnin -99050,1 >>Turn in The Great Tree Provides
+    .target Byancie
+step
+    .goto Teldrassil,55.29,56.82
+    >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
+    .accept 99073 >>Accept Easing Suffering
+    .target Byancie
+    .isQuestTurnedIn 99050
+step
+    .goto Teldrassil,37.54,36.81
+    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
+    .turnin -99073 >>Turn in Easing Suffering
+    .target Sentinel Eralya Leafshadow
+step
+    .goto Darnassus,34.81,9.26
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
+    .turnin -935 >>Turn in Crown of the Earth
+    .target Arch Druid Fandral Staghelm
+    .isOnQuest 935
+step
+    .goto Darnassus,34.81,9.26
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
+    .accept 98046 >>Accept Crown of the Earth
+    .target Arch Druid Fandral Staghelm
+    .isQuestTurnedIn 935
+step
+    .goto Darnassus,33.39,16.77
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Do what the quest log asks here (Eyes of the Sentinels)
+    .complete -98067,1
+    .use 279378
+    .isOnQuest 98067
+    .maxlevel 16
+step
+    .goto Darnassus,28.94,45.80
+    >>Next stop: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
+    .turnin 98391 >>Turn in The Sisterhood of Elune
+    .accept 2519 >>Accept The Temple of the Moon
+    .target Sister Aquinne
+step
+    .goto Darnassus,39.65,89.54
+    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
+    .turnin -98067,1 >>Turn in Eyes of the Sentinels
+    .target Sentinel Dalia Sunblade
+step
+    .goto Darnassus,40.35,88.68
+    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
+    .turnin -98046 >>Turn in Crown of the Earth
+    .target Lariia
+    .isOnQuest 98046
+step
+    .goto Darnassus,40.35,88.68
+    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
+    .accept 98065 >>Accept Crown of the Earth
+    .target Lariia
+    .isQuestTurnedIn 98046
+step
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
+    .turnin -98065 >>Turn in Crown of the Earth
+    .target Tyrande Whisperwind
+    .isOnQuest 98065
+step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
+    .turnin 2519 >>Turn in The Temple of the Moon
+    .target Priestess A'moora
+step
+    .goto Darnassus,36.65,85.93
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
+    .goto Darnassus,36.65,85.93
+    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
+    .accept 2518 >>Accept Tears of the Moon
+    .target Priestess A'moora
+    .maxlevel 17
+step
     .goto Teldrassil,55.96,57.27
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
     .accept 486 >>Accept Ursal the Mauler
     .target Athridas Bearmantle
@@ -3707,6 +3862,8 @@ step
     .maxlevel 17
 step
     .goto Teldrassil,55.57,56.95
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Tallonkai Swiftroot|r in Dolanaar, on the top floor, above Aldia
     .accept 98403 >>Accept Twisted Hatred
     .target Tallonkai Swiftroot
@@ -3722,6 +3879,23 @@ step
     .mob Xethorr the Wicked
     .mob Befouled Webwood
     .isOnQuest 98403
+    .maxlevel 17
+step
+    .goto Teldrassil,42.81,28.39
+    >>Next stop: |cRXP_PICK_Teldrassil|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>Kill |cRXP_ENEMY_Blackmoss the Fetid|r until you get |cRXP_LOOT_Moss-twined Heart|r, then use it to start the quest
+    .mob Blackmoss the Fetid
+    .collect 5179,1,927
+    .use 5179
+    .accept 927 >>Accept The Moss-twined Heart
+    .maxlevel 17
+step
+    .goto Teldrassil,41.00,25.60
+    >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
+    .complete -2518,1
+    .mob Lady Sathrah
+    .isOnQuest 2518
     .maxlevel 17
 step
     .goto Teldrassil,38.32,34.36
@@ -3766,8 +3940,8 @@ step
 step
     .goto Teldrassil,38.32,34.36
     >>Talk to |cRXP_FRIENDLY_Sentinel Arynia Cloudsbreak|r in the Oracle Glade
-    .turnin -98392,1 >>Turn in Darkness in the Glade
     .turnin -938,1 >>Turn in Mist
+    .turnin -98392,1 >>Turn in Darkness in the Glade
     .target Sentinel Arynia Cloudsbreak
 step
     .goto Teldrassil,38.32,34.36
@@ -3791,146 +3965,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
     .turnin -940 >>Turn in Teldrassil
     .target Arch Druid Fandral Staghelm
-step
-    .goto Darnassus,34.81,9.26
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
-    .turnin -935 >>Turn in Crown of the Earth
-    .target Arch Druid Fandral Staghelm
-    .isOnQuest 935
-step
-    .goto Darnassus,34.81,9.26
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
-    .accept 98046 >>Accept Crown of the Earth
-    .target Arch Druid Fandral Staghelm
-    .isQuestTurnedIn 935
-step
-    .goto Darnassus,38.18,21.64
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
-    .accept 923 >>Accept Tumors
-    .target Rellian Greenspyre
-    *Only if you have done Rellian Greenspyre (922, in the 1-5 guide)
-    .isQuestTurnedIn 922
-    .maxlevel 14
-step
-    .goto Darnassus,28.94,45.80
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
-    .turnin 98391 >>Turn in The Sisterhood of Elune
-    .accept 2519 >>Accept The Temple of the Moon
-    .target Sister Aquinne
-step
-    .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
-    .turnin 2519 >>Turn in The Temple of the Moon
-    .target Priestess A'moora
-step
-    .goto Darnassus,36.65,85.93
-    >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
-    .accept 2518 >>Accept Tears of the Moon
-    .target Priestess A'moora
-    .maxlevel 17
-step
-    .goto Darnassus,39.65,89.54
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
-    .accept 98067 >>Accept Eyes of the Sentinels
-    .target Sentinel Dalia Sunblade
-    .maxlevel 16
-step
-    .goto Darnassus,40.35,88.68
-    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
-    .turnin -98046 >>Turn in Crown of the Earth
-    .target Lariia
-    .isOnQuest 98046
-step
-    .goto Darnassus,40.35,88.68
-    >>Talk to |cRXP_FRIENDLY_Lariia|r in the Temple of the Moon
-    .accept 98065 >>Accept Crown of the Earth
-    .target Lariia
-    .isQuestTurnedIn 98046
-step
-    .goto Darnassus,89.14,34.76
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,4
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Teldrassil,43.19,30.12
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Kill |cRXP_ENEMY_Elder Timberling|r or |cRXP_ENEMY_Timberling Mire Beast|r. Loot 5 |cRXP_LOOT_Mossy Tumor|r (Tumors)
-    .complete -923,1
-    .mob Elder Timberling
-    .mob Timberling Mire Beast
-    .isOnQuest 923
-    .maxlevel 14
-step
-    .goto Teldrassil,42.81,28.39
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Kill |cRXP_ENEMY_Blackmoss the Fetid|r until you get |cRXP_LOOT_Moss-twined Heart|r, then use it to start the quest
-    .mob Blackmoss the Fetid
-    .collect 5179,1,927
-    .use 5179
-    .accept 927 >>Accept The Moss-twined Heart
-    .maxlevel 17
-step
-    .goto Teldrassil,41.00,25.60
-    >>Kill |cRXP_ENEMY_Lady Sathrah|r. Loot |cRXP_LOOT_Silvery Spinnerets|r (Tears of the Moon)
-    .complete -2518,1
-    .mob Lady Sathrah
-    .isOnQuest 2518
-    .maxlevel 17
-step
-    .goto Darnassus,66.46,15.35
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,3
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Darnassus,33.39,16.77
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,1
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Darnassus,38.18,21.64
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
-    .turnin -923,1 >>Turn in Tumors
-    .target Rellian Greenspyre
-    .isOnQuest 923
-step
-    .goto Darnassus,38.18,21.64
-    >>Talk to |cRXP_FRIENDLY_Rellian Greenspyre|r
-    .accept 2498 >>Accept Return to Denalan
-    .target Rellian Greenspyre
-    .isQuestTurnedIn 923
-step
-    .goto Darnassus,41.04,43.55
-    >>Do what the quest log asks here (Eyes of the Sentinels)
-    .complete -98067,2
-    .use 279378
-    .isOnQuest 98067
-    .maxlevel 16
-step
-    .goto Darnassus,39.10,81.59
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
-    .turnin -98065 >>Turn in Crown of the Earth
-    .target Tyrande Whisperwind
-    .isOnQuest 98065
 step
     .goto Darnassus,36.65,85.93
     >>Next stop: |cRXP_PICK_Darnassus|r
@@ -3957,13 +3991,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
     .turnin -2520,1 >>Turn in Sathrah's Sacrifice
     .target Priestess A'moora
-step
-    .goto Darnassus,39.65,89.54
-    >>Next stop: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Sentinel Dalia Sunblade|r in the Temple of the Moon
-    .turnin -98067,1 >>Turn in Eyes of the Sentinels
-    .target Sentinel Dalia Sunblade
 step
     .goto Teldrassil,38.83,79.81
     >>Next stop: |cRXP_PICK_Teldrassil|r
@@ -4003,38 +4030,10 @@ step
     .target Denalan
     .isQuestTurnedIn 927
 step
-    .goto Teldrassil,60.90,68.49
-    >>Next stop: |cRXP_PICK_Teldrassil|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin -2498 >>Turn in Return to Denalan
-    .target Denalan
-    .isOnQuest 2498
-step
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .accept 2499 >>Accept Oakenscowl
-    .target Denalan
-    .isQuestTurnedIn 2498
-    .maxlevel 14
-step
+    #label travel1
     .goto Teldrassil,60.77,68.63
     >>Click |cRXP_PICK_Denalan's Planter|r
     .turnin -941 >>Turn in Planting the Heart
-step
-    .goto Teldrassil,53.76,75.12
-    >>Kill |cRXP_ENEMY_Oakenscowl|r (elite, bring help). Loot |cRXP_LOOT_Gargantuan Tumor|r (Oakenscowl)
-    .complete -2499,1
-    .mob Oakenscowl
-    .isOnQuest 2499
-    .maxlevel 14
-step
-    #label travel1
-    .goto Teldrassil,60.90,68.49
-    >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin -2499,1 >>Turn in Oakenscowl
-    .target Denalan
-    .isOnQuest 2499
 step << NightElf
     #completewith travel2
     .goto Wetlands,4.24,57.21,-1
@@ -7015,23 +7014,25 @@ step
     .isQuestTurnedIn 96391
     .maxlevel 22
 step
-    .goto Ironforge,69.18,50.55
+    .goto Ironforge,33.01,48.23
     >>Next stop: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
-    .xp 15
+    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
+    .accept 96394 >>Accept The Restless Dead
+    .target Afadra Dunwall
+    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
+    .maxlevel 21
 step
-    .goto Ironforge,69.18,50.55
-    >>Next stop: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2039 >>Accept Find Bingles
-    .accept 2041 >>Accept Speak with Shoni
-    .target Gnoarn
-    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
-    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .accept 96403 >>Accept Important Heirlooms
+    .target Thom Filch
+    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
+    .maxlevel 21
 step
     .goto Ironforge,74.64,11.74
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin -301,1 >>Turn in Report to Ironforge if you have it
     .target Prospector Stormpike
@@ -7045,20 +7046,24 @@ step
     *Only if you have done Report to Ironforge (301, starts in Loch Modan)
     .isQuestTurnedIn 301
 step
-    .goto Ironforge,32.18,44.50
-    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
-    .accept 96403 >>Accept Important Heirlooms
-    .target Thom Filch
-    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
-    .maxlevel 21
+    .goto Ironforge,69.18,50.55
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2039 >>Accept Find Bingles
+    .target Gnoarn
+    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
+step
+    .goto Ironforge,69.18,50.55
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
 step
     #label travel1
-    .goto Ironforge,33.01,48.23
-    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
-    .accept 96394 >>Accept The Restless Dead
-    .target Afadra Dunwall
-    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
-    .maxlevel 21
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2041 >>Accept Speak with Shoni
+    .target Gnoarn
+    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
 ]])
 
 -- Source: guides/alliance/zones/12_15_Elwynn_Forest.txt
@@ -7081,14 +7086,14 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Elwynn Forest,41.71,65.54
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,30.49,28.75
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Elwynn Forest,41.71,65.54
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,30.49,28.75
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Explosive Consultation: from Alba Fairmoon in Westfall
@@ -7099,36 +7104,9 @@ step
     +On my way
 step
     .goto Stormwind City,30.49,28.75
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
-    .xp 14
-step
-    .goto Stormwind City,30.49,28.75
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Manifest Clerk Philmor|r
     .accept 97220 >>Accept Philmor's Favor
     .target Manifest Clerk Philmor
-step
-    .goto Stormwind City,38.84,62.35
-    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
-    .accept 97234 >>Accept Reading Room
-    .target Roy Lewells
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin -97914,1 >>Turn in Expanding Horizons if you have it
-    .target Baros Alexston
-    .isOnQuest 97914
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 97926 >>Accept Making Do
-    .target Baros Alexston
-    *Making Do: keep it, you turn it in when you go to Thundris Windweaver in Darkshore
-    *Only if you have done Expanding Horizons (97914, starts in Darkshore)
-    .isQuestTurnedIn 97914
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
@@ -7166,89 +7144,6 @@ step
     *Only if you have done Explosive Consultation (92748, starts in Westfall)
     .isQuestTurnedIn 92748
 step
-    .goto Stormwind City,75.05,30.12
-    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
-    .turnin 97234 >>Turn in Reading Room
-    .target Donyal Tovald
-step
-    .goto Stormwind City,75.05,30.12
-    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
-    .accept 97237 >>Accept Shelf Picked
-    .target Donyal Tovald
-    .maxlevel 24
-step
-    .goto Stormwind City,75.62,30.49
-    >>Open |cRXP_PICK_Trollbane Conquests|r. Loot |cRXP_LOOT_Trollbane Conquests|r (Shelf Picked)
-    >>Open |cRXP_PICK_Cycles of Morality|r. Loot |cRXP_LOOT_Cycles of Morality|r (Shelf Picked)
-    >>Open |cRXP_PICK_The Forsaken Ally|r. Loot |cRXP_LOOT_The Forsaken Ally|r (Shelf Picked)
-    >>Open |cRXP_PICK_Field Accounts of Horde Razings|r. Loot |cRXP_LOOT_Field Accounts of Horde Razings|r (Shelf Picked)
-    .complete -97237,2
-    .complete -97237,4
-    .complete -97237,3
-    .complete -97237,1
-    .isOnQuest 97237
-    .maxlevel 24
-step
-    .goto Stormwind City,80.28,70.07
-    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
-    .turnin 92750 >>Turn in Detonation at a Distance
-    .target Jasper Fel
-    .isOnQuest 92750
-step
-    .goto Stormwind City,80.28,70.07
-    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
-    .accept 92751 >>Accept Detonation at a Distance
-    .target Jasper Fel
-    *Detonation at a Distance: needed for quests in The Deadmines
-    .isQuestTurnedIn 92750
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .turnin -135,1 >>Turn in The Defias Brotherhood if you have it
-    .target Master Mathias Shaw
-    .isOnQuest 135
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .accept 141 >>Accept The Defias Brotherhood
-    .target Master Mathias Shaw
-    *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
-    *The Defias Brotherhood: needed for quests in The Deadmines
-    *Only if you have done The Defias Brotherhood (135, starts in Westfall)
-    .isQuestTurnedIn 135
-step
-    .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .turnin 92751 >>Turn in Detonation at a Distance
-    .target Sprite Jumpsprocket
-    .isOnQuest 92751
-step
-    .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .accept 92752 >>Accept Explosive Consultation
-    .target Sprite Jumpsprocket
-    *Explosive Consultation: keep it, you turn it in when you go to Alba Fairmoon in Westfall
-    *Explosive Consultation: needed for quests in The Deadmines
-    .isQuestTurnedIn 92749
-step
-    .goto Stormwind City,59.73,33.78
-    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
-    .turnin -1097,1 >>Turn in Elmore's Task if you have it
-    .accept 353 >>Accept Stormpike's Delivery
-    .target Grimand Elmore
-    *Stormpike's Delivery: keep it, you turn it in when you go to Mountaineer Stormpike in Loch Modan
-step
-    .goto Stormwind City,59.40,34.26
-    >>Talk to |cRXP_FRIENDLY_Borgus Steelhand|r
-    .accept 97894 >>Accept Business in Auberdine
-    .target Borgus Steelhand
-    *Business in Auberdine: keep it, you turn it in when you go to Gorbold Steelhand in Darkshore
-step
-    .goto Stormwind City,38.84,62.35
-    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
-    .turnin -97237,1 >>Turn in Shelf Picked
-    .target Roy Lewells
-step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
     .turnin 97220 >>Turn in Philmor's Favor
@@ -7272,6 +7167,97 @@ step
     .turnin -97222,1 >>Turn in Gatehouse Goods
     .target Elaine Trias
 step
+    .goto Stormwind City,80.28,70.07
+    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
+    .turnin 92750 >>Turn in Detonation at a Distance
+    .target Jasper Fel
+    .isOnQuest 92750
+step
+    .goto Stormwind City,80.28,70.07
+    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
+    .accept 92751 >>Accept Detonation at a Distance
+    .target Jasper Fel
+    *Detonation at a Distance: needed for quests in The Deadmines
+    .isQuestTurnedIn 92750
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
+    .turnin 92751 >>Turn in Detonation at a Distance
+    .target Sprite Jumpsprocket
+    .isOnQuest 92751
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
+    .accept 92752 >>Accept Explosive Consultation
+    .target Sprite Jumpsprocket
+    *Explosive Consultation: keep it, you turn it in when you go to Alba Fairmoon in Westfall
+    *Explosive Consultation: needed for quests in The Deadmines
+    .isQuestTurnedIn 92749
+step
+    .goto Stormwind City,59.73,33.78
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
+    .turnin -1097,1 >>Turn in Elmore's Task if you have it
+    .accept 353 >>Accept Stormpike's Delivery
+    .target Grimand Elmore
+    *Stormpike's Delivery: keep it, you turn it in when you go to Mountaineer Stormpike in Loch Modan
+step
+    .goto Stormwind City,59.40,34.26
+    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto Stormwind City,59.40,34.26
+    >>Talk to |cRXP_FRIENDLY_Borgus Steelhand|r
+    .accept 97894 >>Accept Business in Auberdine
+    .target Borgus Steelhand
+    *Business in Auberdine: keep it, you turn it in when you go to Gorbold Steelhand in Darkshore
+step
+    .goto Stormwind City,38.84,62.35
+    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
+    .accept 97234 >>Accept Reading Room
+    .target Roy Lewells
+step
+    .goto Stormwind City,75.05,30.12
+    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
+    .turnin 97234 >>Turn in Reading Room
+    .target Donyal Tovald
+step
+    .goto Stormwind City,75.05,30.12
+    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
+    .accept 97237 >>Accept Shelf Picked
+    .target Donyal Tovald
+    .maxlevel 24
+step
+    .goto Stormwind City,75.62,30.49
+    >>Open |cRXP_PICK_Trollbane Conquests|r. Loot |cRXP_LOOT_Trollbane Conquests|r (Shelf Picked)
+    >>Open |cRXP_PICK_Cycles of Morality|r. Loot |cRXP_LOOT_Cycles of Morality|r (Shelf Picked)
+    >>Open |cRXP_PICK_The Forsaken Ally|r. Loot |cRXP_LOOT_The Forsaken Ally|r (Shelf Picked)
+    >>Open |cRXP_PICK_Field Accounts of Horde Razings|r. Loot |cRXP_LOOT_Field Accounts of Horde Razings|r (Shelf Picked)
+    .complete -97237,2
+    .complete -97237,4
+    .complete -97237,3
+    .complete -97237,1
+    .isOnQuest 97237
+    .maxlevel 24
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -97914,1 >>Turn in Expanding Horizons if you have it
+    .target Baros Alexston
+    .isOnQuest 97914
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 97926 >>Accept Making Do
+    .target Baros Alexston
+    *Making Do: keep it, you turn it in when you go to Thundris Windweaver in Darkshore
+    *Only if you have done Expanding Horizons (97914, starts in Darkshore)
+    .isQuestTurnedIn 97914
+step
+    .goto Stormwind City,38.84,62.35
+    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
+    .turnin -97237,1 >>Turn in Shelf Picked
+    .target Roy Lewells
+step
     .goto Stormwind City,69.17,82.72
     >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
     .turnin -120,1 >>Turn in Messenger to Stormwind if you have it
@@ -7286,6 +7272,21 @@ step
     *Messenger to Stormwind: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
     *Only if you have done Messenger to Stormwind (120, starts in Redridge Mountains)
     .isQuestTurnedIn 120
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -135,1 >>Turn in The Defias Brotherhood if you have it
+    .target Master Mathias Shaw
+    .isOnQuest 135
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 141 >>Accept The Defias Brotherhood
+    .target Master Mathias Shaw
+    *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+    *The Defias Brotherhood: needed for quests in The Deadmines
+    *Only if you have done The Defias Brotherhood (135, starts in Westfall)
+    .isQuestTurnedIn 135
 step
     .goto Elwynn Forest,41.71,65.54
     >>Next stop: |cRXP_PICK_Elwynn Forest|r
@@ -7998,13 +7999,18 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    .goto Darnassus,31.24,84.51
+    .goto Darnassus,34.81,9.26
     >>Start in: |cRXP_PICK_Darnassus|r
     >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
-    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
-    .accept 730 >>Accept Trouble In Darkshore?
-    .target Chief Archaeologist Greywhisker
-    *Trouble In Darkshore?: keep it, you turn it in when you go to Archaeologist Hollee in Darkshore
+    >>|cRXP_WARN_The quests in this guide are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto Darnassus,34.81,9.26
+    >>Start in: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Absent Minded Prospector: from Archaeologist Hollee in Darkshore
+    +On my way
 step
     .goto Darnassus,34.81,9.26
     >>Talk to |cRXP_FRIENDLY_Arch Druid Fandral Staghelm|r at the top of the tree in the Cenarion Enclave
@@ -8014,20 +8020,39 @@ step
     *Only if you have done Teldrassil (940, in the 6-10 guide)
     .isQuestTurnedIn 940
 step
-    .goto Darnassus,55.24,23.99
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .accept 730 >>Accept Trouble In Darkshore?
+    .target Chief Archaeologist Greywhisker
+    *Trouble In Darkshore?: keep it, you turn it in when you go to Archaeologist Hollee in Darkshore
+step
+    .goto Darnassus,31.24,84.51
     >>|cRXP_WARN_The next quests are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Darnassus,55.24,23.99
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .turnin -741,1 >>Turn in The Absent Minded Prospector if you have it
+    .target Chief Archaeologist Greywhisker
+    .isOnQuest 741
+step
+    .goto Darnassus,31.24,84.51
+    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
+    .accept 942 >>Accept The Absent Minded Prospector
+    .target Chief Archaeologist Greywhisker
+    *The Absent Minded Prospector: keep it, you turn it in when you go to Archaeologist Flagongut in Wetlands
+    *Only if you have done The Absent Minded Prospector (741, starts in Darkshore)
+    .isQuestTurnedIn 741
+step
+    .goto Darnassus,39.10,81.59
     >>|cRXP_WARN_The next quests are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Darnassus,55.24,23.99
-    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
-    .accept 1199 >>Accept Twilight Falls
-    .target Argent Guard Manados
-    *Twilight Falls: done inside Blackfathom Deeps. Pick it up now, finish it with a group
-    .maxlevel 32
+    .goto Darnassus,39.10,81.59
+    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
+    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
+    .target Tyrande Whisperwind
+    .isOnQuest 1081
 step
     .goto Darnassus,55.36,25.03
     >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r upstairs
@@ -8036,26 +8061,13 @@ step
     *In Search of Thaelrid: keep it, you turn it in when you go to Argent Guard Thaelrid in Blackfathom Deeps
     *In Search of Thaelrid: done inside Blackfathom Deeps. Pick it up now, finish it with a group
 step
-    .goto Darnassus,39.10,81.59
-    >>Talk to |cRXP_FRIENDLY_Tyrande Whisperwind|r on the upper level of the Temple of the Moon
-    .turnin -1081,1 >>Turn in Reception from Tyrande if you have it
-    .target Tyrande Whisperwind
-    .isOnQuest 1081
-step
-    .goto Darnassus,31.24,84.51
-    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
-    .turnin -741,1 >>Turn in The Absent Minded Prospector if you have it
-    .target Chief Archaeologist Greywhisker
-    .isOnQuest 741
-step
     #label travel1
-    .goto Darnassus,31.24,84.51
-    >>Talk to |cRXP_FRIENDLY_Chief Archaeologist Greywhisker|r
-    .accept 942 >>Accept The Absent Minded Prospector
-    .target Chief Archaeologist Greywhisker
-    *The Absent Minded Prospector: keep it, you turn it in when you go to Archaeologist Flagongut in Wetlands
-    *Only if you have done The Absent Minded Prospector (741, starts in Darkshore)
-    .isQuestTurnedIn 741
+    .goto Darnassus,55.24,23.99
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
+    .accept 1199 >>Accept Twilight Falls
+    .target Argent Guard Manados
+    *Twilight Falls: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+    .maxlevel 32
 ]])
 
 -- Source: guides/alliance/zones/16_20_Darkshore.txt
@@ -9075,29 +9087,98 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Elwynn Forest,65.40,70.10
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,48.94,86.54
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Elwynn Forest,65.40,70.10
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,48.94,86.54
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Speak with Shoni: from Gnoarn in Ironforge
     +On my way
 step
-    .goto Elwynn Forest,65.40,70.10
-    >>Click |cRXP_PICK_Library Book|r
+    .goto Stormwind City,48.94,86.54
+    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
+    .accept 79091 >>Accept Archmage Antonidas: The Unabridged Autobiography
     .accept 79092 >>Accept Archmage Theocritus' Research Journal
+    .target Garion Wendell
+    .maxlevel 26
+step
+    .goto Stormwind City,56.31,53.99
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
+    .turnin -92415,1 >>Turn in Remember That I Love You if you have it
+    .target Orphan Matron Nightingale
+    .isOnQuest 92415
+step
+    .goto Stormwind City,56.31,53.99
+    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
+    .accept 95161 >>Accept Remember That I Love You
+    .target Orphan Matron Nightingale
+    *Remember That I Love You: keep it, you turn it in when you go to Avette Fellwood in Duskwood
+    *Only if you have done Remember That I Love You (92415)
+    .isQuestTurnedIn 92415
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -373,1 >>Turn in The Unsent Letter if you have it
+    .target Baros Alexston
+    .isOnQuest 373
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 389 >>Accept Bazil Thredd
+    .target Baros Alexston
+    *Bazil Thredd: needed for quests in The Stockade
+    *Only if you have done The Unsent Letter (373)
+    .isQuestTurnedIn 373
+step
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
+    .turnin -2041,1 >>Turn in Speak with Shoni if you have it
+    .target Shoni the Shilent
+    .isOnQuest 2041
+step
+    .goto Stormwind City,62.63,34.11
+    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
+    .accept 2040 >>Accept Underground Assault
+    .target Shoni the Shilent
+    *Underground Assault: done inside The Deadmines. Pick it up now, finish it with a group
+    .maxlevel 26
+step
+    .goto Ironforge,76.00,10.40
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Archmage Antonidas: The Unabridged Autobiography)
+    .complete -79091,1
+    .isOnQuest 79091
     .maxlevel 26
 step
     .goto Elwynn Forest,65.40,70.10
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Theocritus' Research Journal|r (Archmage Theocritus' Research Journal)
     .complete -79092,1
     .isOnQuest 79092
     .maxlevel 26
+step
+    .goto Stormwind City,51.49,69.38
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
+    .turnin 389 >>Turn in Bazil Thredd
+    .target Warden Thelwater
+    .isOnQuest 389
+step
+    .goto Stormwind City,48.94,86.54
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
+    .turnin -79092,1 >>Turn in Archmage Theocritus' Research Journal
+    .turnin -79091,1 >>Turn in Archmage Antonidas: The Unabridged Autobiography
+    .target Garion Wendell
 step
     .goto Stormwind City,53.02,86.64
     >>Next stop: |cRXP_PICK_Stormwind City|r
@@ -9113,93 +9194,8 @@ step
     .accept 1077 >>Accept Special Delivery for Gaxim
     .target Collin Mauren
     *Special Delivery for Gaxim: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
-    *Only if you have done Devils in Westfall (1076, starts in Stormwind City)
+    *Only if you have done Devils in Westfall (1076, done in Westfall)
     .isQuestTurnedIn 1076
-step
-    .goto Stormwind City,48.94,86.54
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
-    .accept 79091 >>Accept Archmage Antonidas: The Unabridged Autobiography
-    .target Garion Wendell
-    .maxlevel 26
-step
-    .goto Stormwind City,48.94,86.54
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
-    .turnin -79092,1 >>Turn in Archmage Theocritus' Research Journal
-    .target Garion Wendell
-step
-    .goto Ironforge,76.00,10.40
-    >>Next stop: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Open |cRXP_PICK_Library Book|r. Loot |cRXP_LOOT_Archmage Antonidas: The Unabridged Autobiography|r (Archmage Antonidas: The Unabridged Autobiography)
-    .complete -79091,1
-    .isOnQuest 79091
-    .maxlevel 26
-step
-    .goto Stormwind City,62.63,34.11
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
-    .turnin -2041,1 >>Turn in Speak with Shoni if you have it
-    .target Shoni the Shilent
-    .isOnQuest 2041
-step
-    .goto Stormwind City,62.63,34.11
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
-    .accept 2040 >>Accept Underground Assault
-    .target Shoni the Shilent
-    *Underground Assault: done inside The Deadmines. Pick it up now, finish it with a group
-    .maxlevel 26
-step
-    .goto Stormwind City,57.74,47.86
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin -373,1 >>Turn in The Unsent Letter if you have it
-    .target Baros Alexston
-    .isOnQuest 373
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 389 >>Accept Bazil Thredd
-    .target Baros Alexston
-    *Bazil Thredd: needed for quests in The Stockade
-    *Only if you have done The Unsent Letter (373)
-    .isQuestTurnedIn 373
-step
-    .goto Stormwind City,56.31,53.99
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
-    .turnin -92415,1 >>Turn in Remember That I Love You if you have it
-    .target Orphan Matron Nightingale
-    .isOnQuest 92415
-step
-    .goto Stormwind City,56.31,53.99
-    >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
-    .accept 95161 >>Accept Remember That I Love You
-    .target Orphan Matron Nightingale
-    *Remember That I Love You: keep it, you turn it in when you go to Avette Fellwood in Duskwood
-    *Only if you have done Remember That I Love You (92415)
-    .isQuestTurnedIn 92415
-step
-    .goto Stormwind City,51.49,69.38
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
-    .turnin 389 >>Turn in Bazil Thredd
-    .target Warden Thelwater
-    .isOnQuest 389
-step
-    .goto Stormwind City,48.94,86.54
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Garion Wendell|r
-    .turnin -79091,1 >>Turn in Archmage Antonidas: The Unabridged Autobiography
-    .target Garion Wendell
 step
     .goto Elwynn Forest,65.22,69.71
     >>Next stop: |cRXP_PICK_Elwynn Forest|r
@@ -10468,67 +10464,24 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Dun Morogh,49.62,48.61
-    >>Start in: |cRXP_PICK_Dun Morogh|r
+    .goto Ironforge,50.83,5.62
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_The quests in this guide are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
 step
-    .goto Dun Morogh,49.62,48.61
-    >>Start in: |cRXP_PICK_Dun Morogh|r
+    .goto Ironforge,50.83,5.62
+    >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old Colleague: from Gaxim Rustfizzle in Stonetalon Mountains
     +On my way
 step
-    .goto Dun Morogh,49.62,48.61
-    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
-    .xp 20
-step
-    .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
-    .turnin -467,1 >>Turn in Stonegear's Search if you have it
-    .target Pilot Stonegear
-    .isOnQuest 467
-step
-    .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
-    .accept 466 >>Accept Search for Incendicite
-    .target Pilot Stonegear
-    .maxlevel 28
-step
-    .goto Wetlands,48.40,62.15
-    >>Next stop: |cRXP_PICK_Wetlands|r
-    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
-    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot 6 |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
-    .complete -466,1
-    .isOnQuest 466
-    .maxlevel 28
-step
     .goto Ironforge,50.83,5.62
-    >>Next stop: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
-    .accept 971 >>Accept Knowledge in the Deeps
-    .target Gerrig Bonegrip
-    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
-    .maxlevel 30
-step
-    .goto Ironforge,50.83,5.62
-    >>Next stop: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .turnin -968,1 >>Turn in The Powers Below if you have it
     .target Gerrig Bonegrip
     .isOnQuest 968
-step
-    .goto Ironforge,69.18,50.55
-    >>Next stop: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2927 >>Accept The Day After
-    .target Gnoarn
-    *The Day After: a quest of Gnomeregan, done there or close by
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
@@ -10565,6 +10518,49 @@ step
     .target Lomac Gearstrip
     *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
     .isQuestTurnedIn 1073
+step
+    .goto Ironforge,69.18,50.55
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After
+    .target Gnoarn
+    *The Day After: a quest of Gnomeregan, done there or close by
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
+    .turnin -467,1 >>Turn in Stonegear's Search if you have it
+    .target Pilot Stonegear
+    .isOnQuest 467
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Next stop: |cRXP_PICK_Dun Morogh|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
+    .accept 466 >>Accept Search for Incendicite
+    .target Pilot Stonegear
+    .maxlevel 28
+step
+    .goto Ironforge,50.83,5.62
+    >>Next stop: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
+    .accept 971 >>Accept Knowledge in the Deeps
+    .target Gerrig Bonegrip
+    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+    .maxlevel 30
+step
+    .goto Wetlands,48.40,62.15
+    >>Next stop: |cRXP_PICK_Wetlands|r
+    >>Nearest flight point: |cRXP_PICK_Menethil Harbor, Wetlands|r
+    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot 6 |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
+    .complete -466,1
+    .isOnQuest 466
+    .maxlevel 28
 step
     .goto Dun Morogh,49.62,48.61
     >>Next stop: |cRXP_PICK_Dun Morogh|r
@@ -11185,6 +11181,7 @@ step
 step
     .goto Duskwood,23.22,32.79
     >>Kill |cRXP_ENEMY_Plague Spreader|r, |cRXP_ENEMY_Brain Eater|r or |cRXP_ENEMY_Bone Chewer|r. Loot 10 |cRXP_LOOT_Ghoul Fang|r (The Totem of Infliction)
+    *The Totem of Infliction: the enemies are level 26 and up. Bring help, or come back at level 24
     .complete -101,1
     .mob Plague Spreader
     .mob Brain Eater
@@ -11208,6 +11205,7 @@ step
     .goto Duskwood,22.39,43.04
     >>Kill |cRXP_ENEMY_Skeletal Warder|r, |cRXP_ENEMY_Skeletal Raider|r or |cRXP_ENEMY_Skeletal Healer|r. Loot 10 |cRXP_LOOT_Skeleton Finger|r (The Totem of Infliction)
     >>In Raven Hill Cemetery: Kill |cRXP_ENEMY_Skeletal Horror|r, |cRXP_ENEMY_Skeletal Fiend|r or |cRXP_ENEMY_Skeletal Healer|r. Loot |cRXP_LOOT_Grant's Mace|r (Grant's Shield)
+    *The Totem of Infliction: the enemies are level 26 and up. Bring help, or come back at level 24
     .complete -101,3
     .complete -79362,1
     .mob Skeletal Warder
@@ -11560,23 +11558,27 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Elwynn Forest,49.61,40.41
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,36.24,67.61
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The quests in this guide are for level 21 and up. If you're lower, do another zone of your level first|r
     .xp 21
 step
-    .goto Elwynn Forest,49.61,40.41
-    >>Start in: |cRXP_PICK_Elwynn Forest|r
+    .goto Stormwind City,36.24,67.61
+    >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Rethban Ore: from Foreman Oslow in Redridge Mountains
     *A Friend of the Family: from Captain Stoutfist in Wetlands
     +On my way
 step
+    .goto Stormwind City,36.24,67.61
+    >>Talk to |cRXP_FRIENDLY_Argos Nightwhisper|r
+    .accept 3765 >>Accept The Corruption Abroad
+    .target Argos Nightwhisper
+    *The Corruption Abroad: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
+step
     .goto Stormwind City,55.04,54.16
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r in Cathedral Square
     .accept 343 >>Accept Speaking of Fortitude
     .target Brother Kristoff
@@ -11605,8 +11607,8 @@ step
     >>Next stop: |cRXP_PICK_Elwynn Forest|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
-    .turnin -347,1 >>Turn in Rethban Ore if you have it
     .turnin 344 >>Turn in Brother Paxton
+    .turnin -347,1 >>Turn in Rethban Ore if you have it
     .accept 345 >>Accept Ink Supplies
     .target Brother Paxton
     *Ink Supplies: keep it, you turn it in when you go to Foreman Oslow in Redridge Mountains
@@ -11618,24 +11620,44 @@ step
     *Only if you have done Rethban Ore (347, starts in Redridge Mountains)
     .isQuestTurnedIn 347
 step
-    .goto Elwynn Forest,43.77,65.80
+    .goto Stormwind City,55.04,54.16
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r in Cathedral Square
+    .turnin 346 >>Turn in Return to Kristoff
+    .target Brother Kristoff
+    .isOnQuest 346
+step
+    .goto Stormwind City,48.43,50.22
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
+    .turnin 98191 >>Turn in A Friend of the Family
+    .target Lord Grayson Shadowbreaker
+    .isOnQuest 98191
+step
+    .goto Stormwind City,51.05,48.39
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>|cRXP_WARN_The next quests are for level 23 and up. If you're lower, do another zone of your level first|r
     .xp 23
 step
+    .goto Stormwind City,51.05,48.39
+    >>Next stop: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>Talk to |cRXP_FRIENDLY_Brother Sarno|r
+    .accept 2923 >>Accept Tinkmaster Overspark
+    .target Brother Sarno
+    *Tinkmaster Overspark: keep it, you turn it in when you go to Tinkmaster Overspark in Ironforge
+    *Tinkmaster Overspark: a quest of Gnomeregan, done there or close by
+step
     .goto Elwynn Forest,43.77,65.80
+    >>Next stop: |cRXP_PICK_Elwynn Forest|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
     >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r in Goldshire
     .turnin -69,1 >>Turn in The Legend of Stalvan if you have it
     .target Innkeeper Farley
     .isOnQuest 69
-step
-    .goto Stormwind City,51.49,69.38
-    >>Next stop: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
-    .accept 387 >>Accept Quell the Uprising
-    .target Warden Thelwater
-    *Quell the Uprising: done inside The Stockade. Pick it up now, finish it with a group
-    .maxlevel 33
 step
     .goto Stormwind City,42.53,72.36
     >>Next stop: |cRXP_PICK_Stormwind City|r
@@ -11662,32 +11684,14 @@ step
     .accept 74 >>Accept The Legend of Stalvan
     .isQuestTurnedIn 72
 step
-    .goto Stormwind City,36.24,67.61
+    .goto Stormwind City,51.49,69.38
     >>Next stop: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Argos Nightwhisper|r
-    .accept 3765 >>Accept The Corruption Abroad
-    .target Argos Nightwhisper
-    *The Corruption Abroad: keep it, you turn it in when you go to Gershala Nightwhisper in Darkshore
-step
-    .goto Stormwind City,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 98191 >>Turn in A Friend of the Family
-    .target Lord Grayson Shadowbreaker
-    .isOnQuest 98191
-step
-    .goto Stormwind City,51.05,48.39
-    >>Talk to |cRXP_FRIENDLY_Brother Sarno|r
-    .accept 2923 >>Accept Tinkmaster Overspark
-    .target Brother Sarno
-    *Tinkmaster Overspark: keep it, you turn it in when you go to Tinkmaster Overspark in Ironforge
-    *Tinkmaster Overspark: a quest of Gnomeregan, done there or close by
-step
-    .goto Stormwind City,55.04,54.16
-    >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r in Cathedral Square
-    .turnin 346 >>Turn in Return to Kristoff
-    .target Brother Kristoff
-    .isOnQuest 346
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
+    .accept 387 >>Accept Quell the Uprising
+    .target Warden Thelwater
+    *Quell the Uprising: done inside The Stockade. Pick it up now, finish it with a group
+    .maxlevel 33
 step
     .goto Stormwind City,76.42,63.67
     >>Talk to |cRXP_FRIENDLY_Nikova Raskol|r
@@ -13402,8 +13406,18 @@ step
     .goto Stormwind City,40.14,85.31
     >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
-    .xp 28
+    >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
+    .xp 26
+step
+    .goto Stormwind City,40.14,85.31
+    >>Start in: |cRXP_PICK_Stormwind City|r
+    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *An Old History Book: from Flesh Eater in Duskwood
+    *Seeking Wisdom: from Sven Yorgen in Duskwood
+    *Blessed Arm: from Glorin Steelbrow in Wetlands
+    *The Missing Diplomat: from Watcher Backus in Duskwood
+    +On my way
 step
     .goto Stormwind City,40.14,85.31
     >>Talk to |cRXP_FRIENDLY_Zardeth of the Black Claw|r
@@ -13415,7 +13429,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Zardeth of the Black Claw|r
     .accept 336 >>Accept A Noble Brew
     .target Zardeth of the Black Claw
-    *Only if you have done A Noble Brew (335, starts in Stormwind City)
+    *Only if you have done A Noble Brew (335, done in Duskwood)
     .isQuestTurnedIn 335
 step
     .goto Stormwind City,51.49,69.38
@@ -13455,25 +13469,6 @@ step
     *Only if you have done Seeking Wisdom (269, starts in Duskwood)
     .isQuestTurnedIn 269
 step
-    .goto Stormwind City,49.64,44.48
-    >>Start in: |cRXP_PICK_Stormwind City|r
-    >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>Talk to |cRXP_FRIENDLY_Thomas|r
-    .accept 1274 >>Accept The Missing Diplomat
-    .target Thomas
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin -392 >>Turn in The Curious Visitor
-    .target Baros Alexston
-    .isOnQuest 392
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 393 >>Accept Shadow of the Past
-    .target Baros Alexston
-    .isQuestTurnedIn 392
-step
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin -322,1 >>Turn in Blessed Arm if you have it
@@ -13488,6 +13483,34 @@ step
     *Only if you have done Blessed Arm (322, starts in Wetlands)
     .isQuestTurnedIn 322
 step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -392 >>Turn in The Curious Visitor
+    .target Baros Alexston
+    .isOnQuest 392
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 393 >>Accept Shadow of the Past
+    .target Baros Alexston
+    .isQuestTurnedIn 392
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -393 >>Turn in Shadow of the Past
+    .target Master Mathias Shaw
+    .isOnQuest 393
+step
+    .goto Stormwind City,77.88,48.95
+    >>Talk to |cRXP_FRIENDLY_Lord Baurles K. Wishock|r
+    .turnin 336 >>Turn in A Noble Brew
+    .target Lord Baurles K. Wishock
+    .isOnQuest 336
+step
+    .goto Stormwind City,73.23,35.58
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
     .goto Stormwind City,73.23,35.58
     >>Talk to |cRXP_FRIENDLY_Tyrion|r
     .turnin -2746,1 >>Turn in Items of Some Consequence if you have it
@@ -13498,39 +13521,21 @@ step
     >>Talk to |cRXP_FRIENDLY_Tyrion|r
     .accept 434 >>Accept The Attack!
     .target Tyrion
-    *Only if you have done Items of Some Consequence (2746, starts in Stormwind City)
+    *Only if you have done Items of Some Consequence (2746)
     .isQuestTurnedIn 2746
     .maxlevel 38
 step
     .goto Stormwind City,72.80,35.61
     >>Overhear Lescovar and Marzon's Conversation (The Attack!)
-    >>Go to |cRXP_PICK_Marzon the Silent Blade|r and do what the quest asks (The Attack!)
     >>Go to |cRXP_PICK_Lord Gregor Lescovar|r and do what the quest asks (The Attack!)
+    >>Go to |cRXP_PICK_Marzon the Silent Blade|r and do what the quest asks (The Attack!)
     .complete -434,1
     .complete -434,2
     .complete -434,3
-    .target Marzon the Silent Blade
     .target Lord Gregor Lescovar
+    .target Marzon the Silent Blade
     .isOnQuest 434
     .maxlevel 38
-step
-    .goto Stormwind City,80.24,44.07
-    >>Talk to |cRXP_FRIENDLY_Bishop DeLavey|r in Stormwind Keep
-    .turnin 1274 >>Turn in The Missing Diplomat
-    .accept 1241 >>Accept The Missing Diplomat
-    .target Bishop DeLavey
-step
-    .goto Stormwind City,77.88,48.95
-    >>Talk to |cRXP_FRIENDLY_Lord Baurles K. Wishock|r
-    .turnin 336 >>Turn in A Noble Brew
-    .target Lord Baurles K. Wishock
-    .isOnQuest 336
-step
-    .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
-    .turnin -1245,1 >>Turn in The Missing Diplomat if you have it
-    .target Elling Trias
-    .isOnQuest 1245
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
@@ -13546,10 +13551,34 @@ step
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -1245,1 >>Turn in The Missing Diplomat if you have it
+    .target Elling Trias
+    .isOnQuest 1245
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .accept 1246 >>Accept The Missing Diplomat
     .target Elling Trias
     *Only if you have done The Missing Diplomat (1245, starts in Duskwood)
     .isQuestTurnedIn 1245
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 350 >>Accept Look to an Old Friend
+    .target Master Mathias Shaw
+    .isQuestTurnedIn 393
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -394 >>Turn in The Head of the Beast
+    .target Master Mathias Shaw
+    .isOnQuest 394
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 395 >>Accept Brotherhood's End
+    .target Master Mathias Shaw
+    .isQuestTurnedIn 394
 step
     .goto Stormwind City,74.26,59.17
     >>Talk to |cRXP_FRIENDLY_Dashel Stonefist|r
@@ -13583,35 +13612,11 @@ step
     .target Dashel Stonefist
     .isQuestTurnedIn 1447
 step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .turnin -393 >>Turn in Shadow of the Past
-    .target Master Mathias Shaw
-    .isOnQuest 393
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .accept 350 >>Accept Look to an Old Friend
-    .target Master Mathias Shaw
-    .isQuestTurnedIn 393
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .turnin -394 >>Turn in The Head of the Beast
-    .target Master Mathias Shaw
-    .isOnQuest 394
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .accept 395 >>Accept Brotherhood's End
-    .target Master Mathias Shaw
-    .isQuestTurnedIn 394
-step
-    .goto Stormwind City,76.29,85.12
-    >>Talk to |cRXP_FRIENDLY_Jorgen|r
-    .turnin 1241 >>Turn in The Missing Diplomat
-    .accept 1242 >>Accept The Missing Diplomat
-    .target Jorgen
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin -1247 >>Turn in The Missing Diplomat
+    .target Elling Trias
+    .isOnQuest 1247
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
@@ -13621,22 +13626,14 @@ step
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
-    .turnin -1247 >>Turn in The Missing Diplomat
-    .target Elling Trias
-    .isOnQuest 1247
-step
-    .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
     .accept 2745 >>Accept Infiltrating the Castle
     .target Elling Trias
     .isQuestTurnedIn 350
 step
-    .goto Stormwind City,66.03,74.10
-    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
-    .turnin 1242 >>Turn in The Missing Diplomat
-    .accept 1243 >>Accept The Missing Diplomat
-    .target Elling Trias
-    *The Missing Diplomat: keep it, you turn it in when you go to Watcher Backus in Duskwood
+    .goto Stormwind City,49.64,44.48
+    >>Talk to |cRXP_FRIENDLY_Thomas|r
+    .accept 1274 >>Accept The Missing Diplomat
+    .target Thomas
 step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
@@ -13662,28 +13659,28 @@ step
     .target Lady Katrana Prestor
     .isOnQuest 396
 step
-    .goto Stormwind City,77.07,30.21
+    .goto Stormwind City,80.24,44.07
+    >>Talk to |cRXP_FRIENDLY_Bishop DeLavey|r in Stormwind Keep
+    .turnin 1274 >>Turn in The Missing Diplomat
+    .accept 1241 >>Accept The Missing Diplomat
+    .target Bishop DeLavey
+step
+    .goto Stormwind City,76.29,85.12
+    >>Talk to |cRXP_FRIENDLY_Jorgen|r
+    .turnin 1241 >>Turn in The Missing Diplomat
+    .accept 1242 >>Accept The Missing Diplomat
+    .target Jorgen
+step
+    .goto Stormwind City,66.03,74.10
+    >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
+    .turnin 1242 >>Turn in The Missing Diplomat
+    .accept 1243 >>Accept The Missing Diplomat
+    .target Elling Trias
+    *The Missing Diplomat: keep it, you turn it in when you go to Watcher Backus in Duskwood
+step
+    .goto Stormwind City,66.03,74.10
     >>|cRXP_WARN_The next quests are for level 30 and up. If you're lower, do another zone of your level first|r
     .xp 30
-step
-    .goto Stormwind City,77.07,30.21
-    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
-    .xp 35
-step
-    .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
-    .turnin -337,1 >>Turn in An Old History Book if you have it
-    .turnin -542,1 >>Turn in Return to Milton if you have it
-    .target Milton Sheaf
-    .isOnQuest 337,542
-step
-    .goto Stormwind City,77.07,30.21
-    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
-    .accept 538 >>Accept Southshore
-    .target Milton Sheaf
-    *Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
-    *Only if you have done An Old History Book (337, starts in Duskwood)
-    .isQuestTurnedIn 337
 step
     .goto Stormwind City,66.03,74.10
     >>Talk to |cRXP_FRIENDLY_Elling Trias|r upstairs in the cheese shop
@@ -13691,6 +13688,32 @@ step
     .target Elling Trias
     *The Missing Diplomat: keep it, you turn it in when you go to Mikhail in Wetlands
     .isQuestTurnedIn 1247
+step
+    .goto Stormwind City,31.50,62.61
+    >>Talk to |cRXP_FRIENDLY_Shylamiir|r
+    .accept 92456 >>Accept A Green Sample
+    .target Shylamiir
+    *A Green Sample: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
+step
+    .goto Stormwind City,48.71,87.62
+    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
+    .accept 92489 >>Accept Power Overwhelming
+    .target High Sorcerer Andromath
+    *Power Overwhelming: done inside City of Dalaran. Pick it up now, finish it with a group
+    .maxlevel 41
+step
+    .goto Stormwind City,50.50,87.47
+    >>Talk to |cRXP_FRIENDLY_Archmage Malin|r in the Mage Quarter
+    .accept 690 >>Accept Malin's Request
+    .target Archmage Malin
+    *Malin's Request: keep it, you turn it in when you go to Skuerto in Arathi Highlands
+step
+    .goto Stormwind City,51.12,95.52
+    >>Talk to |cRXP_FRIENDLY_Connor Rivers|r
+    .accept 1301 >>Accept James Hyal
+    .target Connor Rivers
+    *James Hyal: keep it, you turn it in when you go to Vincent Hyal in Wetlands
 step
     .goto Stormwind City,51.79,93.64
     >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
@@ -13701,43 +13724,41 @@ step
 step
     .goto Stormwind City,51.79,93.64
     >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
-    .accept 1260 >>Accept Morgan Stern
-    .target Angus Stern
-    *Morgan Stern: keep it, you turn it in when you go to Morgan Stern in Dustwallow Marsh
-step
-    .goto Stormwind City,51.79,93.64
-    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
     .turnin 1271 >>Turn in Feast at the Blue Recluse
     .target Angus Stern
     .isOnQuest 1271
 step
-    .goto Stormwind City,51.12,95.52
-    >>Talk to |cRXP_FRIENDLY_Connor Rivers|r
-    .accept 1301 >>Accept James Hyal
-    .target Connor Rivers
-    *James Hyal: keep it, you turn it in when you go to Vincent Hyal in Wetlands
+    .goto Stormwind City,51.79,93.64
+    >>|cRXP_WARN_The next quests are for level 35 and up. If you're lower, do another zone of your level first|r
+    .xp 35
+step
+    .goto Stormwind City,51.79,93.64
+    >>Talk to |cRXP_FRIENDLY_Angus Stern|r in the Blue Recluse
+    .accept 1260 >>Accept Morgan Stern
+    .target Angus Stern
+    *Morgan Stern: keep it, you turn it in when you go to Morgan Stern in Dustwallow Marsh
 step
     .goto Stormwind City,50.50,87.47
     >>Talk to |cRXP_FRIENDLY_Archmage Malin|r in the Mage Quarter
     .turnin -697,1 >>Turn in Malin's Request if you have it
-    .accept 690 >>Accept Malin's Request
     .target Archmage Malin
-    *Malin's Request: keep it, you turn it in when you go to Skuerto in Arathi Highlands
+    .isOnQuest 697
 step
-    .goto Stormwind City,48.71,87.62
-    >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
-    .accept 92489 >>Accept Power Overwhelming
-    .target High Sorcerer Andromath
-    *Power Overwhelming: done inside City of Dalaran. Pick it up now, finish it with a group
-    .maxlevel 41
+    .goto Stormwind City,77.07,30.21
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
+    .turnin -542,1 >>Turn in Return to Milton if you have it
+    .turnin -337,1 >>Turn in An Old History Book if you have it
+    .target Milton Sheaf
+    .isOnQuest 542,337
 step
     #label travel1
-    .goto Stormwind City,31.50,62.61
-    >>Talk to |cRXP_FRIENDLY_Shylamiir|r
-    .accept 92456 >>Accept A Green Sample
-    .target Shylamiir
-    *A Green Sample: done inside City of Dalaran. Pick it up now, finish it with a group
-    .maxlevel 41
+    .goto Stormwind City,77.07,30.21
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
+    .accept 538 >>Accept Southshore
+    .target Milton Sheaf
+    *Southshore: keep it, you turn it in when you go to Loremaster Dibbs in Hillsbrad Foothills
+    *Only if you have done An Old History Book (337, starts in Duskwood)
+    .isQuestTurnedIn 337
 ]])
 
 -- Source: guides/alliance/zones/26_35_Wetlands.txt
@@ -14505,32 +14526,31 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Ironforge,72.73,94.01
+    .goto Ironforge,67.92,46.10
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
-    .xp 28
+    >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
+    .xp 27
 step
-    .goto Ironforge,72.73,94.01
+    .goto Ironforge,67.92,46.10
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
-    .accept 1179 >>Accept The Brassbolts Brothers
-    .target Pilot Longbeard
-    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Sully Balloo's Letter: from Waterlogged Letter in Arathi Highlands
+    +On my way
 step
-    .goto Ironforge,63.50,67.30
-    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
-    .turnin -637,1 >>Turn in Sully Balloo's Letter if you have it
-    .target Sara Balloo
-    .isOnQuest 637
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
+    .target Klockmort Spannerspan
+    .isOnQuest 2925
 step
-    .goto Ironforge,63.50,67.30
-    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
-    .accept 683 >>Accept Sara Balloo's Plea
-    .target Sara Balloo
-    *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
-    .isQuestTurnedIn 637
+    .goto Ironforge,67.92,46.10
+    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
+    .accept 2924 >>Accept Essential Artificials
+    .target Klockmort Spannerspan
+    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
+    .maxlevel 37
 step
     .goto Ironforge,69.83,48.10
     >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
@@ -14545,18 +14565,18 @@ step
     *Data Rescue: done inside Gnomeregan. Pick it up now, finish it with a group
     .maxlevel 37
 step
-    .goto Ironforge,67.92,46.10
-    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .turnin -2925,1 >>Turn in Klockmort's Essentials if you have it
-    .target Klockmort Spannerspan
-    .isOnQuest 2925
+    .goto Ironforge,63.50,67.30
+    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
+    .turnin -637,1 >>Turn in Sully Balloo's Letter if you have it
+    .target Sara Balloo
+    .isOnQuest 637
 step
-    .goto Ironforge,67.92,46.10
-    >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .accept 2924 >>Accept Essential Artificials
-    .target Klockmort Spannerspan
-    *Essential Artificials: done inside Gnomeregan. Pick it up now, finish it with a group
-    .maxlevel 37
+    .goto Ironforge,63.50,67.30
+    >>Talk to |cRXP_FRIENDLY_Sara Balloo|r
+    .accept 683 >>Accept Sara Balloo's Plea
+    .target Sara Balloo
+    *Only if you have done Sully Balloo's Letter (637, starts in Arathi Highlands)
+    .isQuestTurnedIn 637
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
@@ -14583,6 +14603,10 @@ step
     .isOnQuest 686
 step
     .goto Ironforge,39.04,88.05
+    >>|cRXP_WARN_The next quests are for level 28 and up. If you're lower, do another zone of your level first|r
+    .xp 28
+step
+    .goto Ironforge,39.04,88.05
     >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
     .turnin -689,1 >>Turn in A King's Tribute if you have it
     .target Grand Mason Marblesten
@@ -14592,8 +14616,14 @@ step
     >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
     .accept 700 >>Accept A King's Tribute
     .target Grand Mason Marblesten
-    *Only if you have done A King's Tribute (689, starts in Ironforge)
+    *Only if you have done A King's Tribute (689, done in Hillsbrad Foothills)
     .isQuestTurnedIn 689
+step
+    .goto Ironforge,72.73,94.01
+    >>Talk to |cRXP_FRIENDLY_Pilot Longbeard|r
+    .accept 1179 >>Accept The Brassbolts Brothers
+    .target Pilot Longbeard
+    *The Brassbolts Brothers: keep it, you turn it in when you go to Wizzle Brassbolts in Thousand Needles
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
@@ -14848,6 +14878,17 @@ step
     .goto Darnassus,61.77,39.18
     >>Start in: |cRXP_PICK_Darnassus|r
     >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>|cRXP_WARN_The quests in this guide are for level 27 and up. If you're lower, do another zone of your level first|r
+    .xp 27
+step
+    .goto Darnassus,61.77,39.18
+    >>Start in: |cRXP_PICK_Darnassus|r
+    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Velinde Starsong: from Sentinel Melyria Frostshadow in Ashenvale
+    +On my way
+step
+    .goto Darnassus,61.77,39.18
     >>Talk to |cRXP_FRIENDLY_Thyn'tel Bladeweaver|r
     .turnin -1037,1 >>Turn in Velinde Starsong if you have it
     .turnin -1044,1 >>Turn in Answered Questions if you have it
@@ -14882,8 +14923,6 @@ step
     .isQuestTurnedIn 1038
 step
     .goto Darnassus,59.51,45.38
-    >>Start in: |cRXP_PICK_Darnassus|r
-    >>Nearest flight point: |cRXP_PICK_Rut'theran Village, Teldrassil|r
     >>Talk to |cRXP_FRIENDLY_Mathiel|r
     .accept 2925 >>Accept Klockmort's Essentials
     .target Mathiel
@@ -16196,6 +16235,17 @@ step
     .goto Ironforge,68.75,48.97
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Ironforge,68.75,48.97
+    >>Start in: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Letter to Stormpike: from Loremaster Dibbs in Hillsbrad Foothills
+    +On my way
+step
+    .goto Ironforge,68.75,48.97
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
     .accept 2929 >>Accept The Grand Betrayal
     .target High Tinker Mekkatorque
@@ -16210,8 +16260,6 @@ step
     .maxlevel 47
 step
     .goto Ironforge,74.64,11.74
-    >>Start in: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin -514,1 >>Turn in Letter to Stormpike if you have it
     .accept 707 >>Accept Ironband Wants You!
@@ -21279,6 +21327,8 @@ step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot 15 |cRXP_LOOT_Snuff|r (Up to Snuff)
+    *Keep An Eye Out: the enemies are level 43 and up. Bring help, or come back at level 41
+    *Up to Snuff: the enemies are level 43 and up. Bring help, or come back at level 41
     .complete -576,1
     .complete -587,1
     .mob Bloodsail Sea Dog
@@ -21289,6 +21339,7 @@ step
 step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
+    *Keep An Eye Out: the enemies are level 43 and up. Bring help, or come back at level 41
     .complete -576,1
     .mob Bloodsail Sea Dog
     .mob Bloodsail Deckhand
@@ -21769,6 +21820,18 @@ step
     .goto Ironforge,77.54,11.82
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
+    .xp 37
+step
+    .goto Ironforge,77.54,11.82
+    >>Start in: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Myzrael's Allies: from Keystone in Arathi Highlands
+    *Prospect of Faith: from Prospector Ryedol in Badlands
+    +On my way
+step
+    .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
     .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
@@ -21804,8 +21867,6 @@ step
     .isOnQuest 726
 step
     .goto Ironforge,74.64,11.74
-    >>Start in: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
     .turnin -554,1 >>Turn in Stormpike's Deciphering if you have it
     .turnin -2240,1 >>Turn in The Hidden Chamber if you have it
@@ -21842,7 +21903,7 @@ step
     .accept 737 >>Accept Forbidden Knowledge
     .target Gerrig Bonegrip
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
-    *Only if you have done The Star, the Hand and the Heart (735, starts in Ironforge)
+    *Only if you have done The Star, the Hand and the Heart (735, done in Alterac Mountains)
     .isQuestTurnedIn 735
 step
     .goto Ironforge,36.38,3.61
@@ -22361,8 +22422,8 @@ step
     .goto Stormwind City,51.80,74.24
     >>Start in: |cRXP_PICK_Stormwind City|r
     >>Nearest flight point: |cRXP_PICK_Stormwind City|r
-    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
-    .xp 39
+    >>|cRXP_WARN_The quests in this guide are for level 38 and up. If you're lower, do another zone of your level first|r
+    .xp 38
 step
     .goto Stormwind City,51.80,74.24
     >>Start in: |cRXP_PICK_Stormwind City|r
@@ -22376,12 +22437,11 @@ step
     .turnin 1363 >>Turn in Mazen's Behest
     .target Acolyte Dellis
 step
-    .goto Stormwind City,50.31,45.47
-    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
-    .accept 3636 >>Accept Bring the Light
-    .target Archbishop Benedictus
-    *Bring the Light: done inside Razorfen Downs. Pick it up now, finish it with a group
-    .maxlevel 52
+    .goto Stormwind City,52.62,43.18
+    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r in the crypt under the Cathedral of Light
+    .accept 6141 >>Accept Brother Anton
+    .target Brother Crowley
+    *Brother Anton: keep it, you turn it in when you go to Brother Anton in Desolace
 step
     .goto Stormwind City,50.31,45.47
     >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
@@ -22389,15 +22449,16 @@ step
     .target Archbishop Benedictus
     .isOnQuest 293
 step
-    .goto Stormwind City,52.62,43.18
-    >>Talk to |cRXP_FRIENDLY_Brother Crowley|r in the crypt under the Cathedral of Light
-    .accept 6141 >>Accept Brother Anton
-    .target Brother Crowley
-    *Brother Anton: keep it, you turn it in when you go to Brother Anton in Desolace
+    .goto Stormwind City,50.31,45.47
+    >>|cRXP_WARN_The next quests are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
 step
-    .goto Stormwind City,69.45,40.40
-    >>|cRXP_WARN_The next quests are for level 42 and up. If you're lower, do another zone of your level first|r
-    .xp 42
+    .goto Stormwind City,50.31,45.47
+    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
+    .accept 3636 >>Accept Bring the Light
+    .target Archbishop Benedictus
+    *Bring the Light: done inside Razorfen Downs. Pick it up now, finish it with a group
+    .maxlevel 52
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
@@ -22412,8 +22473,12 @@ step
     .target Brohann Caskbelly
     *To The Hinterlands: keep it, you turn it in when you go to Falstad Wildhammer in The Hinterlands
     *To The Hinterlands: needed for quests in The Temple of Atal'Hakkar
-    *Only if you have done In Search of The Temple (1448, starts in Stormwind City)
+    *Only if you have done In Search of The Temple (1448, done in Swamp of Sorrows)
     .isQuestTurnedIn 1448
+step
+    .goto Stormwind City,80.21,38.35
+    >>|cRXP_WARN_The next quests are for level 42 and up. If you're lower, do another zone of your level first|r
+    .xp 42
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
@@ -23497,6 +23562,17 @@ step
     .goto Ironforge,77.34,9.71
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Ironforge,77.34,9.71
+    >>Start in: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Proof of Deed: from Mountaineer Pebblebitty in Loch Modan
+    +On my way
+step
+    .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
     .turnin -762,1 >>Turn in An Ambassador of Evil if you have it
     .target Advisor Belgrum
@@ -23507,7 +23583,7 @@ step
     .accept 1139 >>Accept The Lost Tablets of Will
     .target Advisor Belgrum
     *The Lost Tablets of Will: done inside Uldaman. Pick it up now, finish it with a group
-    *Only if you have done An Ambassador of Evil (762, starts in Ironforge)
+    *Only if you have done An Ambassador of Evil (762, done in Badlands)
     .isQuestTurnedIn 762
     .maxlevel 56
 step
@@ -23541,8 +23617,6 @@ step
     .isQuestTurnedIn 2279
 step
     .goto Ironforge,67.92,46.10
-    >>Start in: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
     .accept 2769 >>Accept The Brassbolts Brothers
     .target Klockmort Spannerspan
@@ -27031,8 +27105,16 @@ step
     .goto Ironforge,69.93,18.55
     >>Start in: |cRXP_PICK_Ironforge|r
     >>Nearest flight point: |cRXP_PICK_Ironforge|r
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Ironforge,69.93,18.55
+    >>Start in: |cRXP_PICK_Ironforge|r
+    >>Nearest flight point: |cRXP_PICK_Ironforge|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Suntara Stones: from Singed Letter in Searing Gorge
+    *Return to Ironforge: from Uldum Pedestal in Tanaris
+    +On my way
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
@@ -27043,24 +27125,9 @@ step
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -3368,1 >>Turn in Suntara Stones if you have it
-    .target Curator Thorius
-    .isOnQuest 3368
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .accept 3371 >>Accept Dwarven Justice
-    .target Curator Thorius
-    *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
-    *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
-    .isQuestTurnedIn 3368
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .turnin -3566,1 >>Turn in Rise, Obsidion! if you have it
-    .turnin -95790,1 >>Turn in Digestible Research if you have it
     .target Curator Thorius
-    .isOnQuest 3566,95790
+    .isOnQuest 3566
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
@@ -27076,8 +27143,6 @@ step
     .isQuestTurnedIn 2963
 step
     .goto Ironforge,77.54,11.82
-    >>Start in: |cRXP_PICK_Ironforge|r
-    >>Nearest flight point: |cRXP_PICK_Ironforge|r
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin -2977,1 >>Turn in Return to Ironforge if you have it
     .accept 3448 >>Accept Passing the Burden
@@ -27109,6 +27174,30 @@ step
     .target Innkeeper Firebrew
     *Assisting Arch Druid Staghelm: keep it, you turn it in when you go to Arch Druid Fandral Staghelm in Darnassus
 step
+    .goto Ironforge,70.87,94.56
+    >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
+    .turnin 3450 >>Turn in An Easy Pickup
+    .accept 3451 >>Accept Signal for Pickup
+    .turnin 3451 >>Turn in Signal for Pickup
+    .target Xiggs Fuselighter
+step
+    .goto Ironforge,55.92,81.39
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Ironforge,55.92,81.39
+    >>Talk to |cRXP_FRIENDLY_Courier Hammerfall|r
+    .accept 5090 >>Accept A Call to Arms: The Plaguelands!
+    .target Courier Hammerfall
+    *A Call to Arms: The Plaguelands!: keep it, you turn it in when you go to Commander Ashlam Valorfist in Western Plaguelands
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
+    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 4361,4363
+step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
     .accept 3702 >>Accept The Smoldering Ruins of Thaurissan
@@ -27125,26 +27214,26 @@ step
     .turnin 3702 >>Turn in The Smoldering Ruins of Thaurissan
     .target Royal Historian Archesonus
 step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
-    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
-    .target King Magni Bronzebeard
-    .isOnQuest 4361,4363
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -3368,1 >>Turn in Suntara Stones if you have it
+    .target Curator Thorius
+    .isOnQuest 3368
 step
-    .goto Ironforge,55.92,81.39
-    >>Talk to |cRXP_FRIENDLY_Courier Hammerfall|r
-    .accept 5090 >>Accept A Call to Arms: The Plaguelands!
-    .target Courier Hammerfall
-    *A Call to Arms: The Plaguelands!: keep it, you turn it in when you go to Commander Ashlam Valorfist in Western Plaguelands
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .accept 3371 >>Accept Dwarven Justice
+    .target Curator Thorius
+    *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
+    *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
+    .isQuestTurnedIn 3368
 step
     #label travel1
-    .goto Ironforge,70.87,94.56
-    >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
-    .turnin 3450 >>Turn in An Easy Pickup
-    .accept 3451 >>Accept Signal for Pickup
-    .turnin 3451 >>Turn in Signal for Pickup
-    .target Xiggs Fuselighter
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -95790,1 >>Turn in Digestible Research if you have it
+    .target Curator Thorius
+    .isOnQuest 95790
 ]])
 
 -- Source: guides/alliance/zones/48_50_Azshara.txt

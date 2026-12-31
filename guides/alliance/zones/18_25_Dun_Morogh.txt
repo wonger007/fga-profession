@@ -8,55 +8,20 @@
 #next 27-30 Dun Morogh (A)
 
 step
-    .goto Dun Morogh,49.62,48.61
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_The quests in this guide are for level 18 and up. If you're lower, do another zone of your level first|r
     .xp 18
 step
-    .goto Dun Morogh,49.62,48.61
+    .goto Ironforge,50.83,5.62
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *An Old Colleague: from Gaxim Rustfizzle in Stonetalon Mountains
     +On my way
-step
-    .goto Dun Morogh,49.62,48.61
-    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
-    .xp 20
-step
-    .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
-    .turnin -467,1 >>Turn in Stonegear's Search if you have it
-    .target Pilot Stonegear
-    .isOnQuest 467
-step
-    .goto Dun Morogh,49.62,48.61
-    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
-    .accept 466 >>Accept Search for Incendicite
-    .target Pilot Stonegear
-    .maxlevel 28
-step
-    .goto Wetlands,48.40,62.15
-    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot 6 |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
-    .complete -466,1
-    .isOnQuest 466
-    .maxlevel 28
-step
-    .goto Ironforge,50.83,5.62
-    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
-    .accept 971 >>Accept Knowledge in the Deeps
-    .target Gerrig Bonegrip
-    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
-    .maxlevel 30
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
     .turnin -968,1 >>Turn in The Powers Below if you have it
     .target Gerrig Bonegrip
     .isOnQuest 968
-step
-    .goto Ironforge,69.18,50.55
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2927 >>Accept The Day After
-    .target Gnoarn
-    *The Day After: a quest of Gnomeregan, done there or close by
 step
     .goto Ironforge,72.08,51.88
     >>Talk to |cRXP_FRIENDLY_Lomac Gearstrip|r
@@ -93,6 +58,41 @@ step
     .target Lomac Gearstrip
     *Ineptitude + Chemicals = Fun: keep it, you turn it in when you go to Gaxim Rustfizzle in Stonetalon Mountains
     .isQuestTurnedIn 1073
+step
+    .goto Ironforge,69.18,50.55
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After
+    .target Gnoarn
+    *The Day After: a quest of Gnomeregan, done there or close by
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
+    .turnin -467,1 >>Turn in Stonegear's Search if you have it
+    .target Pilot Stonegear
+    .isOnQuest 467
+step
+    .goto Dun Morogh,49.62,48.61
+    >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
+    .accept 466 >>Accept Search for Incendicite
+    .target Pilot Stonegear
+    .maxlevel 28
+step
+    .goto Ironforge,50.83,5.62
+    >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
+    .accept 971 >>Accept Knowledge in the Deeps
+    .target Gerrig Bonegrip
+    *Knowledge in the Deeps: done inside Blackfathom Deeps. Pick it up now, finish it with a group
+    .maxlevel 30
+step
+    .goto Wetlands,48.40,62.15
+    >>Open |cRXP_PICK_Incendicite Mineral Vein|r. Loot 6 |cRXP_LOOT_Incendicite Ore|r (Search for Incendicite)
+    .complete -466,1
+    .isOnQuest 466
+    .maxlevel 28
 step
     .goto Dun Morogh,49.62,48.61
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot

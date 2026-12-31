@@ -8,11 +8,11 @@
 #next 17-20 Elwynn Forest (A)
 
 step
-    .goto Elwynn Forest,41.71,65.54
+    .goto Stormwind City,30.49,28.75
     >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
 step
-    .goto Elwynn Forest,41.71,65.54
+    .goto Stormwind City,30.49,28.75
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Explosive Consultation: from Alba Fairmoon in Westfall
     *Messenger to Stormwind: from Magistrate Solomon in Redridge Mountains
@@ -22,32 +22,9 @@ step
     +On my way
 step
     .goto Stormwind City,30.49,28.75
-    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
-    .xp 14
-step
-    .goto Stormwind City,30.49,28.75
     >>Talk to |cRXP_FRIENDLY_Manifest Clerk Philmor|r
     .accept 97220 >>Accept Philmor's Favor
     .target Manifest Clerk Philmor
-step
-    .goto Stormwind City,38.84,62.35
-    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
-    .accept 97234 >>Accept Reading Room
-    .target Roy Lewells
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin -97914,1 >>Turn in Expanding Horizons if you have it
-    .target Baros Alexston
-    .isOnQuest 97914
-step
-    .goto Stormwind City,57.74,47.86
-    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .accept 97926 >>Accept Making Do
-    .target Baros Alexston
-    *Making Do: keep it, you turn it in when you go to Thundris Windweaver in Darkshore
-    *Only if you have done Expanding Horizons (97914, starts in Darkshore)
-    .isQuestTurnedIn 97914
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
@@ -85,89 +62,6 @@ step
     *Only if you have done Explosive Consultation (92748, starts in Westfall)
     .isQuestTurnedIn 92748
 step
-    .goto Stormwind City,75.05,30.12
-    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
-    .turnin 97234 >>Turn in Reading Room
-    .target Donyal Tovald
-step
-    .goto Stormwind City,75.05,30.12
-    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
-    .accept 97237 >>Accept Shelf Picked
-    .target Donyal Tovald
-    .maxlevel 24
-step
-    .goto Stormwind City,75.62,30.49
-    >>Open |cRXP_PICK_Trollbane Conquests|r. Loot |cRXP_LOOT_Trollbane Conquests|r (Shelf Picked)
-    >>Open |cRXP_PICK_Cycles of Morality|r. Loot |cRXP_LOOT_Cycles of Morality|r (Shelf Picked)
-    >>Open |cRXP_PICK_The Forsaken Ally|r. Loot |cRXP_LOOT_The Forsaken Ally|r (Shelf Picked)
-    >>Open |cRXP_PICK_Field Accounts of Horde Razings|r. Loot |cRXP_LOOT_Field Accounts of Horde Razings|r (Shelf Picked)
-    .complete -97237,2
-    .complete -97237,4
-    .complete -97237,3
-    .complete -97237,1
-    .isOnQuest 97237
-    .maxlevel 24
-step
-    .goto Stormwind City,80.28,70.07
-    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
-    .turnin 92750 >>Turn in Detonation at a Distance
-    .target Jasper Fel
-    .isOnQuest 92750
-step
-    .goto Stormwind City,80.28,70.07
-    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
-    .accept 92751 >>Accept Detonation at a Distance
-    .target Jasper Fel
-    *Detonation at a Distance: needed for quests in The Deadmines
-    .isQuestTurnedIn 92750
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .turnin -135,1 >>Turn in The Defias Brotherhood if you have it
-    .target Master Mathias Shaw
-    .isOnQuest 135
-step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .accept 141 >>Accept The Defias Brotherhood
-    .target Master Mathias Shaw
-    *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
-    *The Defias Brotherhood: needed for quests in The Deadmines
-    *Only if you have done The Defias Brotherhood (135, starts in Westfall)
-    .isQuestTurnedIn 135
-step
-    .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .turnin 92751 >>Turn in Detonation at a Distance
-    .target Sprite Jumpsprocket
-    .isOnQuest 92751
-step
-    .goto Stormwind City,61.88,30.56
-    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .accept 92752 >>Accept Explosive Consultation
-    .target Sprite Jumpsprocket
-    *Explosive Consultation: keep it, you turn it in when you go to Alba Fairmoon in Westfall
-    *Explosive Consultation: needed for quests in The Deadmines
-    .isQuestTurnedIn 92749
-step
-    .goto Stormwind City,59.73,33.78
-    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
-    .turnin -1097,1 >>Turn in Elmore's Task if you have it
-    .accept 353 >>Accept Stormpike's Delivery
-    .target Grimand Elmore
-    *Stormpike's Delivery: keep it, you turn it in when you go to Mountaineer Stormpike in Loch Modan
-step
-    .goto Stormwind City,59.40,34.26
-    >>Talk to |cRXP_FRIENDLY_Borgus Steelhand|r
-    .accept 97894 >>Accept Business in Auberdine
-    .target Borgus Steelhand
-    *Business in Auberdine: keep it, you turn it in when you go to Gorbold Steelhand in Darkshore
-step
-    .goto Stormwind City,38.84,62.35
-    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
-    .turnin -97237,1 >>Turn in Shelf Picked
-    .target Roy Lewells
-step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
     .turnin 97220 >>Turn in Philmor's Favor
@@ -191,6 +85,97 @@ step
     .turnin -97222,1 >>Turn in Gatehouse Goods
     .target Elaine Trias
 step
+    .goto Stormwind City,80.28,70.07
+    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
+    .turnin 92750 >>Turn in Detonation at a Distance
+    .target Jasper Fel
+    .isOnQuest 92750
+step
+    .goto Stormwind City,80.28,70.07
+    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
+    .accept 92751 >>Accept Detonation at a Distance
+    .target Jasper Fel
+    *Detonation at a Distance: needed for quests in The Deadmines
+    .isQuestTurnedIn 92750
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
+    .turnin 92751 >>Turn in Detonation at a Distance
+    .target Sprite Jumpsprocket
+    .isOnQuest 92751
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
+    .accept 92752 >>Accept Explosive Consultation
+    .target Sprite Jumpsprocket
+    *Explosive Consultation: keep it, you turn it in when you go to Alba Fairmoon in Westfall
+    *Explosive Consultation: needed for quests in The Deadmines
+    .isQuestTurnedIn 92749
+step
+    .goto Stormwind City,59.73,33.78
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
+    .turnin -1097,1 >>Turn in Elmore's Task if you have it
+    .accept 353 >>Accept Stormpike's Delivery
+    .target Grimand Elmore
+    *Stormpike's Delivery: keep it, you turn it in when you go to Mountaineer Stormpike in Loch Modan
+step
+    .goto Stormwind City,59.40,34.26
+    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto Stormwind City,59.40,34.26
+    >>Talk to |cRXP_FRIENDLY_Borgus Steelhand|r
+    .accept 97894 >>Accept Business in Auberdine
+    .target Borgus Steelhand
+    *Business in Auberdine: keep it, you turn it in when you go to Gorbold Steelhand in Darkshore
+step
+    .goto Stormwind City,38.84,62.35
+    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
+    .accept 97234 >>Accept Reading Room
+    .target Roy Lewells
+step
+    .goto Stormwind City,75.05,30.12
+    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
+    .turnin 97234 >>Turn in Reading Room
+    .target Donyal Tovald
+step
+    .goto Stormwind City,75.05,30.12
+    >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
+    .accept 97237 >>Accept Shelf Picked
+    .target Donyal Tovald
+    .maxlevel 24
+step
+    .goto Stormwind City,75.62,30.49
+    >>Open |cRXP_PICK_Trollbane Conquests|r. Loot |cRXP_LOOT_Trollbane Conquests|r (Shelf Picked)
+    >>Open |cRXP_PICK_Cycles of Morality|r. Loot |cRXP_LOOT_Cycles of Morality|r (Shelf Picked)
+    >>Open |cRXP_PICK_The Forsaken Ally|r. Loot |cRXP_LOOT_The Forsaken Ally|r (Shelf Picked)
+    >>Open |cRXP_PICK_Field Accounts of Horde Razings|r. Loot |cRXP_LOOT_Field Accounts of Horde Razings|r (Shelf Picked)
+    .complete -97237,2
+    .complete -97237,4
+    .complete -97237,3
+    .complete -97237,1
+    .isOnQuest 97237
+    .maxlevel 24
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .turnin -97914,1 >>Turn in Expanding Horizons if you have it
+    .target Baros Alexston
+    .isOnQuest 97914
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
+    .accept 97926 >>Accept Making Do
+    .target Baros Alexston
+    *Making Do: keep it, you turn it in when you go to Thundris Windweaver in Darkshore
+    *Only if you have done Expanding Horizons (97914, starts in Darkshore)
+    .isQuestTurnedIn 97914
+step
+    .goto Stormwind City,38.84,62.35
+    >>Talk to |cRXP_FRIENDLY_Roy Lewells|r in the Park
+    .turnin -97237,1 >>Turn in Shelf Picked
+    .target Roy Lewells
+step
     .goto Stormwind City,69.17,82.72
     >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
     .turnin -120,1 >>Turn in Messenger to Stormwind if you have it
@@ -205,6 +190,21 @@ step
     *Messenger to Stormwind: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
     *Only if you have done Messenger to Stormwind (120, starts in Redridge Mountains)
     .isQuestTurnedIn 120
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -135,1 >>Turn in The Defias Brotherhood if you have it
+    .target Master Mathias Shaw
+    .isOnQuest 135
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 141 >>Accept The Defias Brotherhood
+    .target Master Mathias Shaw
+    *The Defias Brotherhood: keep it, you turn it in when you go to Gryan Stoutmantle in Westfall
+    *The Defias Brotherhood: needed for quests in The Deadmines
+    *Only if you have done The Defias Brotherhood (135, starts in Westfall)
+    .isQuestTurnedIn 135
 step
     .goto Elwynn Forest,41.71,65.54
     >>Talk to |cRXP_FRIENDLY_Smith Argus|r in Goldshire

@@ -29,12 +29,6 @@ step
     .target Gretta Ganter
     .maxlevel 14
 step
-    .goto Dun Morogh,41.40,44.22
-    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
-    .complete -315,1
-    .isOnQuest 315
-    .maxlevel 14
-step
     .goto Dun Morogh,39.33,48.79
     >>Kill |cRXP_ENEMY_Frosthowl|r. Loot |cRXP_LOOT_Sack of Fish|r (Frosthowl)
     .complete -98326,1
@@ -42,15 +36,21 @@ step
     .isOnQuest 98326
     .maxlevel 14
 step
-    .goto Dun Morogh,30.19,45.73
-    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
-    .turnin -315,1 >>Turn in The Perfect Stout
-    .target Rejold Barleybrew
+    .goto Dun Morogh,41.40,44.22
+    >>Open |cRXP_PICK_Shimmerweed Basket|r. Loot 6 |cRXP_LOOT_Shimmerweed|r (The Perfect Stout)
+    .complete -315,1
+    .isOnQuest 315
+    .maxlevel 14
 step
     .goto Dun Morogh,31.53,44.65
     >>Talk to |cRXP_FRIENDLY_Gretta Ganter|r in Brewnall Village
     .turnin -98326,1 >>Turn in Frosthowl
     .target Gretta Ganter
+step
+    .goto Dun Morogh,30.19,45.73
+    >>Talk to |cRXP_FRIENDLY_Rejold Barleybrew|r in Brewnall Village
+    .turnin -315,1 >>Turn in The Perfect Stout
+    .target Rejold Barleybrew
 step
     .goto Dun Morogh,69.08,56.33
     >>Talk to |cRXP_FRIENDLY_Foreman Stonebrow|r
@@ -70,9 +70,15 @@ step
     .turnin -432,1 >>Turn in Those Blasted Troggs!
     .target Foreman Stonebrow
 step
-    .goto Dun Morogh,71.14,53.90
+    .goto Dun Morogh,63.08,49.85
     >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
     .xp 7
+step
+    .goto Dun Morogh,63.08,49.85
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .accept 95212 >>Accept Never Saddle on Quality
+    .target Rudra Amberstill
+    .maxlevel 15
 step
     .goto Dun Morogh,71.14,53.90
     >>Kill |cRXP_ENEMY_Rockjaw Skullthumper|r, |cRXP_ENEMY_Rockjaw Bonesnapper|r or |cRXP_ENEMY_Rockjaw Ambusher|r until you get |cRXP_LOOT_Empty Powder Keg|r, then use it to start the quest
@@ -103,16 +109,40 @@ step
     .isQuestTurnedIn 95213
     .maxlevel 15
 step
+    .goto Dun Morogh,72.58,53.85
+    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
+    .complete -95214,1
+    .mob Rockjaw Ambusher
+    .isOnQuest 95214
+    .maxlevel 15
+step
+    .goto Dun Morogh,74.87,56.74
+    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
+    .complete -95212,1
+    .mob Elder Snow Leopard
+    .isOnQuest 95212
+    .maxlevel 15
+step
+    .goto Dun Morogh,69.16,54.80
+    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
+    .turnin -95214,1 >>Turn in Stolen Blasting Powder
+    .target Quarrymaster Thesten
+step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 95212 >>Accept Never Saddle on Quality
+    .turnin -95212,1 >>Turn in Never Saddle on Quality
     .target Rudra Amberstill
-    .maxlevel 15
 step
     .goto Ironforge,67.66,44.21
     >>Talk to |cRXP_FRIENDLY_Jemma Quikswitch|r
     .accept 95041 >>Accept Data Hoarders
     .target Jemma Quikswitch
+    .maxlevel 15
+step
+    .goto Dun Morogh,45.85,49.37
+    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r in Kharanos
+    .accept 412 >>Accept Operation Recombobulation
+    .target Razzle Sprysprocket
     .maxlevel 15
 step
     .goto Dun Morogh,46.73,53.83
@@ -121,37 +151,31 @@ step
     .target Senir Whitebeard
     .maxlevel 14
 step
-    .goto Dun Morogh,45.85,49.37
-    >>Talk to |cRXP_FRIENDLY_Razzle Sprysprocket|r in Kharanos
-    .accept 412 >>Accept Operation Recombobulation
-    .target Razzle Sprysprocket
-    .maxlevel 15
-step
-    .goto Dun Morogh,26.35,41.21
-    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
-    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
-    .complete -95041,1
-    .complete -412,2
-    .complete -412,1
-    .mob Leper Gnome
-    .mob Gibblewilt
-    .isOnQuest 95041,412
-    .maxlevel 15
+    .goto Dun Morogh,21.20,54.00
+    >>Fully explore Frostmane Hold (Frostmane Hold)
+    +Frostmane Hold: part 2 done
+    .isOnQuest 287
+    .maxlevel 14
 step
     .goto Dun Morogh,23.42,51.40
     >>In Frostmane Hold: Kill 5 |cRXP_ENEMY_Frostmane Headhunter|r (Frostmane Hold)
-    +Frostmane Hold: part 1 done
+    .complete -287,1
+    .complete -287,2
     .mob Frostmane Headhunter
     .isOnQuest 287
     .maxlevel 14
 step
-    .goto Dun Morogh,21.20,54.00
-    >>Fully explore Frostmane Hold (Frostmane Hold)
-    .complete -287,1
-    .complete -287,2
-    .isOnQuest 287
-    .maxlevel 14
+    .goto Dun Morogh,25.69,42.98
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Gyromechanic Gear|r (Operation Recombobulation)
+    >>Kill |cRXP_ENEMY_Leper Gnome|r or |cRXP_ENEMY_Gibblewilt|r. Loot 8 |cRXP_LOOT_Restabilization Cog|r (Operation Recombobulation)
+    >>Open |cRXP_PICK_Snowdrift|r. Loot 7 |cRXP_LOOT_Gnomeregan Archival Data|r (Data Hoarders)
+    .complete -412,2
+    .complete -412,1
+    .complete -95041,1
+    .mob Leper Gnome
+    .mob Gibblewilt
+    .isOnQuest 412,95041
+    .maxlevel 15
 step
     .goto Dun Morogh,46.73,53.83
     >>Talk to |cRXP_FRIENDLY_Senir Whitebeard|r in Kharanos
@@ -182,45 +206,15 @@ step
     .turnin -95041,1 >>Turn in Data Hoarders
     .target Jemma Quikswitch
 step
-    .goto Dun Morogh,72.58,53.85
-    >>East of Gol'Bolar Quarry: Kill |cRXP_ENEMY_Rockjaw Ambusher|r. Loot 16 |cRXP_LOOT_Stolen Blasting Powder|r (Stolen Blasting Powder)
-    .complete -95214,1
-    .mob Rockjaw Ambusher
-    .isOnQuest 95214
-    .maxlevel 15
-step
-    .goto Dun Morogh,74.87,56.74
-    >>Kill |cRXP_ENEMY_Elder Snow Leopard|r. Loot 6 |cRXP_LOOT_Pristine Leopard Pelt|r (Never Saddle on Quality)
-    .complete -95212,1
-    .mob Elder Snow Leopard
-    .isOnQuest 95212
-    .maxlevel 15
-step
-    .goto Dun Morogh,69.16,54.80
-    >>Talk to |cRXP_FRIENDLY_Quarrymaster Thesten|r at Gol'Bolar Quarry
-    .turnin -95214,1 >>Turn in Stolen Blasting Powder
-    .target Quarrymaster Thesten
-step
-    .goto Dun Morogh,63.08,49.85
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .turnin -95212,1 >>Turn in Never Saddle on Quality
-    .target Rudra Amberstill
-step
-    .goto Dun Morogh,63.08,49.85
+    .goto Ironforge,38.14,73.70
     >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
     .xp 8
 step
-    .goto Dun Morogh,63.08,49.85
-    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
-    .accept 314 >>Accept Protecting the Herd
-    .target Rudra Amberstill
-    .maxlevel 17
-step
-    .goto Dun Morogh,62.62,46.05
-    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
-    .complete -314,1
-    .mob Vagash
-    .isOnQuest 314
+    .goto Ironforge,38.14,73.70
+    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Fillius Fizzlespinner|r (Fishin' Time)
+    .complete -95065,2
+    .target Fillius Fizzlespinner
+    .isOnQuest 95065
     .maxlevel 17
 step
     .goto Dun Morogh,49.43,48.41
@@ -230,10 +224,8 @@ step
     .isQuestTurnedIn 315
 step
     .goto Dun Morogh,31.53,44.65
-    >>Buy 3 |cRXP_LOOT_Nightcrawlers|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     >>Buy |cRXP_LOOT_Shiny Bauble|r from |cRXP_FRIENDLY_Gretta Ganter|r (Fishin' Time)
     *Fishin' Time: keep it, you turn it in when you go to Gilbert Gray in Stormwind City
-    .complete -95065,2
     .complete -95065,1
     .target Gretta Ganter
     .isOnQuest 95065
@@ -322,6 +314,19 @@ step
     >>Talk to |cRXP_FRIENDLY_Senator Mehr Stonehallow|r
     .turnin -433,1 >>Turn in The Public Servant
     .target Senator Mehr Stonehallow
+step
+    .goto Dun Morogh,63.08,49.85
+    >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r
+    .accept 314 >>Accept Protecting the Herd
+    .target Rudra Amberstill
+    .maxlevel 17
+step
+    .goto Dun Morogh,62.62,46.05
+    >>Kill |cRXP_ENEMY_Vagash|r (elite, bring help). Loot |cRXP_LOOT_Fang of Vagash|r (Protecting the Herd)
+    .complete -314,1
+    .mob Vagash
+    .isOnQuest 314
+    .maxlevel 17
 step
     .goto Dun Morogh,63.08,49.85
     >>Talk to |cRXP_FRIENDLY_Rudra Amberstill|r

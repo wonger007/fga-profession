@@ -414,7 +414,7 @@ class World:
         0 if it takes none, or unknown."""
         if goal["verb"] not in ("kill", "loot") or (goal["points"] and all(p[1] not in ZONES for p in goal["points"])):
             return 0
-        return min((self.mob_level[n] for n in names or goal["names"] if self.mob_level.get(n)), default=0)
+        return min((self.mob_level[n] for n in names or map(clean, goal["names"]) if self.mob_level.get(n)), default=0)
 
     def prereqs(self, q: int) -> list[list[int]]:
         """Each inner list is a set of alternatives: one of them must be turned in."""
@@ -1319,7 +1319,7 @@ class Guide:
                 outdoor = []
                 within = [r for r in within if r[2] == self.dungeon] or within
                 drops = [r for r in within if r[2] == within[0][2]]
-            own = [p for p in outdoor if p[1] == self.home]
+            own = [p for p in outdoor if p[1] in self.near]
             for area, x, y, names in clusters(own or self.w.near(q, outdoor)):
                 info = next(r for r in drops if r[1] == names[0])
                 out.append((area, x, y, (info[0], names, info[5])))
@@ -1333,7 +1333,7 @@ class Guide:
                 else:
                     out.append((area, x, y, (kind, [name], None)))
         out = [o for o in out if o]
-        own = [o for o in out if o[0] == self.home]
+        own = [o for o in out if o[0] in self.near]
         return (own or out)[:12]
 
     def _by_the_door(self, spots: list[tuple]) -> bool:
@@ -1404,7 +1404,7 @@ class Guide:
                         self.undone.setdefault(q, []).append(goal)
                     continue
                 if outdoor:
-                    own = [p for p in outdoor if p[1] == self.home]
+                    own = [p for p in outdoor if p[1] in self.near]
                     places = [(a, x, y, names) for a, x, y, names in clusters(own or w.near(q, outdoor))]
                     index["D", q].append(new(Node("D", q, goal, places, level)))
                     if self.dungeon and w.dungeon_of[q] == self.dungeon and goal["verb"] in ("kill", "loot", "open") and self._by_the_door([("", *p[:3]) for p in places]):
@@ -1526,7 +1526,7 @@ class Guide:
             for i in order[at[c] + 1:]:
                 node = self.nodes[i]
                 there = next((self.nodes[p].at[0] for p in reversed(order[:at[c]]) if self.nodes[p].at), None)
-                near = node.at and (node.at[0] == self.home or (node.kind == "T" and node.at[0] == there))
+                near = node.at and (node.at[0] in self.near or (node.kind == "T" and node.at[0] == there))
                 if node.kind not in "DT" or not near or accepted.get(node.quest, at[c]) >= at[c]:
                     continue
                 if all(at[p] < at[c] for p in before[i]) and not _reaches(self.after, c, i):
@@ -1822,7 +1822,11 @@ class Guide:
         the zone, and what hangs on it, may be put off to the next band if that goes there too, only a few levels later."""
         order = self._topological()
         level = [n.level for n in self.nodes]
-        trips = [{n.at[0]} - {self.home} if n.at else set() for n in self.nodes]  # the other zones a stop, or one before it, is in
+        if self.low == 1:  # nobody walks from where they start to the capital and back: its quests come last
+            city = [home_zone(self.w, n.quest) in CITIES for n in self.nodes]
+            last = max((n.level for n, there in zip(self.nodes, city) if n.kind == "A" and not there), default=1)
+            level = [max(value, last) if there else value for value, there in zip(level, city)]
+        trips = [{n.at[0]} - self.near if n.at else set() for n in self.nodes]  # the other zones a stop, or one before it, is in
         there = collections.defaultdict(set)  # stage -> the other zones it goes to anyway
         for i in order:
             for j in self.after[i]:
@@ -1853,7 +1857,7 @@ class Guide:
         for i, node in enumerate(self.nodes):
             node.stage = stage[i]
             some = node.kind == "O" or self.tags(node.quest) or node.quest in self.outside  # not everybody makes this trip
-            if node.at and node.at[0] != self.home and not some:
+            if node.at and node.at[0] not in self.near and not some:
                 there[stage[i]].add(node.at[0])
         checks = []
         for k, bound in enumerate(bounds, 1):
@@ -2010,9 +2014,9 @@ class Writer:
                 continue
             places = self.w.givers(p, "startedBy") if p in self.w.quests else []
             zone = ZONES.get(places[0][2], ("",))[0] if places else ""
-            if places and places[0][2] == self.g.home and not self.g.dungeon and p not in self.g.earlier:
+            if places and places[0][2] in self.g.near and not self.g.dungeon and p not in self.g.earlier:
                 done = self.w.dungeon_of.get(p) or home_zone(self.w, p)
-                names.append(f"{self.name(p)} ({p}{', done in ' + self.place_name(done) if done != self.g.home else ''})")
+                names.append(f"{self.name(p)} ({p}{', done in ' + self.place_name(done) if done not in self.g.near else ''})")
                 continue
             where = f", in the {self.g.earlier[p]} guide" if p in self.g.earlier else f", starts in {zone}" if zone else ""
             names.append(f"{self.name(p)} ({p}{where})")
@@ -2729,9 +2733,9 @@ class Writer:
                 more = ". There is more of it inside" if also_inside else ""
                 extra.append(f"*{', '.join(titles)}: outside the instance, before you go in{more}")
         for n in group if not self.g.dungeon and not first.dungeon else ():
-            foe = self.w.foes(n.goal, n.at[3] if n.at else ())
-            if foe - max(self.asked, self.w.level(n.quest)) >= HARD:
-                who = listing(n.at[3] if n.at else n.goal["names"])
+            who = listing(n.at[3] if n.at else n.goal["names"])
+            foe = self.w.foes(n.goal, who)
+            if who and foe - max(self.asked, self.w.level(n.quest)) >= HARD:
                 extra.append(f"*{self.name(n.quest)}: {who[0] + ' is' if len(who) == 1 else 'the enemies are'} level {foe}{'' if len(who) == 1 else ' and up'}. Bring help, or come back at level {min(MAX_LEVEL, foe - BEARABLE)}")
         for q in dict.fromkeys(n.quest for n in group):
             if q in self.g.carry and self.last_part_of(q) in group:
@@ -2881,7 +2885,8 @@ def split_levels(w: World, zone: int, quests: set[int]) -> list[Part]:
     for group in groups:
         low, high = span(group)
         # a quarter of the quests can be done at the level it starts with, mobs included; one level less is close enough
-        ready = sorted(max([level[q], *(w.foes(goal) - BEARABLE for goal in w.goals(q))]) for q in group)
+        for_all = [q for q in group if not w.tags(q)] or group  # what only some races can take doesn't count
+        ready = sorted(max([level[q], *(w.foes(goal) - BEARABLE for goal in w.goals(q))]) for q in for_all)
         start = min(ready[(len(ready) + 3) // 4 - 1], high)
         parts.append(Part(group, start if low > 1 and start - low >= 2 else low, high))
     return parts
@@ -3161,8 +3166,8 @@ def unlock_step(w: World, guide: Guide, order: list[int]) -> list[str] | None:
 
 
 def first_spot(guide: Guide, order: list[int]):
-    """The first stop in the zone, one for every race and class if there is any."""
-    spots = [n for n in (guide.nodes[i] for i in order) if n.at and n.at[0] == guide.home]
+    """The first stop in the zone or the capital beside it, one for every race and class if there is any."""
+    spots = [n for n in (guide.nodes[i] for i in order) if n.at and n.at[0] in guide.near]
     return next((n.at for n in [n for n in spots if not guide.tags(n.quest)] + spots), None)
 
 

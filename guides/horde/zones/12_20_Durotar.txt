@@ -9,15 +9,20 @@
 
 step
     .goto Orgrimmar,31.73,37.82
-    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
-    .xp 14
+    >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Orgrimmar,31.73,37.82
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rilli Greasygob: from Wenikee Boltbucket in The Barrens
+    +On my way
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 5728 >>Accept Hidden Enemies
     .target Thrall
     *Hidden Enemies: done inside Ragefire Chasm. Pick it up now, finish it with a group
-    *Only if you have done Hidden Enemies (5727, in the 8-10 guide)
+    *Only if you have done Hidden Enemies (5727, in the 6-10 guide)
     .isQuestTurnedIn 5727
     .maxlevel 22
 step
@@ -26,12 +31,6 @@ step
     .accept 5729 >>Accept Hidden Enemies
     .target Thrall
     .isQuestTurnedIn 5728
-step
-    .goto Orgrimmar,38.93,38.40
-    >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
-    .accept 1061 >>Accept The Spirits of Stonetalon
-    .target Zor Lonetree
-    *The Spirits of Stonetalon: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
 step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
@@ -69,38 +68,11 @@ step
     .target Kor'geld
     .maxlevel 21
 step
-    .goto Orgrimmar,76.52,24.41
-    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
-    .turnin -3923,1 >>Turn in Rilli Greasygob if you have it
-    .target Rilli Greasygob
-    .isOnQuest 3923
-step
-    .goto Orgrimmar,76.52,24.41
-    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
-    .accept 3924 >>Accept Samophlange Manual
-    .target Rilli Greasygob
-    *Only if you have done Rilli Greasygob (3923, starts in The Barrens)
-    .isQuestTurnedIn 3923
-    .maxlevel 25
-step
-    .goto Orgrimmar,76.52,24.41
-    >>Get |cRXP_LOOT_Samophlange Manual|r. Check the quest log for where (Samophlange Manual)
-    *The arrow points to your next stop
-    .complete -3924,1
-    .isOnQuest 3924
-    .maxlevel 25
-step
-    .goto Orgrimmar,76.52,24.41
-    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
-    .turnin -3924,1 >>Turn in Samophlange Manual
-    .target Rilli Greasygob
-    .isOnQuest 3924
-step
-    .goto Orgrimmar,70.44,29.91
-    >>Open |cRXP_PICK_Speargrass|r. Loot |cRXP_LOOT_Speargrass Cuttings|r (Yelmak's Medley)
+    .goto Orgrimmar,69.65,31.10
     >>Open |cRXP_PICK_Cattail|r. Loot |cRXP_LOOT_Handful of Cattails|r (Yelmak's Medley)
-    .complete -97242,2
+    >>Open |cRXP_PICK_Speargrass|r. Loot |cRXP_LOOT_Speargrass Cuttings|r (Yelmak's Medley)
     .complete -97242,1
+    .complete -97242,2
     .isOnQuest 97242
     .maxlevel 21
 step
@@ -147,6 +119,43 @@ step
     .turnin -5730 >>Turn in Hidden Enemies
     .target Thrall
     .isOnQuest 5730
+step
+    .goto Orgrimmar,38.93,38.40
+    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto Orgrimmar,38.93,38.40
+    >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
+    .accept 1061 >>Accept The Spirits of Stonetalon
+    .target Zor Lonetree
+    *The Spirits of Stonetalon: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
+    .turnin -3923,1 >>Turn in Rilli Greasygob if you have it
+    .target Rilli Greasygob
+    .isOnQuest 3923
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
+    .accept 3924 >>Accept Samophlange Manual
+    .target Rilli Greasygob
+    *Only if you have done Rilli Greasygob (3923, starts in The Barrens)
+    .isQuestTurnedIn 3923
+    .maxlevel 25
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Get |cRXP_LOOT_Samophlange Manual|r. Check the quest log for where (Samophlange Manual)
+    *The arrow points to your next stop
+    .complete -3924,1
+    .isOnQuest 3924
+    .maxlevel 25
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
+    .turnin -3924,1 >>Turn in Samophlange Manual
+    .target Rilli Greasygob
+    .isOnQuest 3924
 step
     .goto Orgrimmar,37.68,75.16
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r

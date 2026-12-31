@@ -9,6 +9,16 @@
 
 step
     .goto Ironforge,77.54,11.82
+    >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
+    .xp 37
+step
+    .goto Ironforge,77.54,11.82
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Myzrael's Allies: from Keystone in Arathi Highlands
+    *Prospect of Faith: from Prospector Ryedol in Badlands
+    +On my way
+step
+    .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
     .turnin -724,1 >>Turn in Prospect of Faith if you have it
     .turnin -95799,1 >>Turn in Findings for the Explorer's League if you have it
@@ -80,7 +90,7 @@ step
     .accept 737 >>Accept Forbidden Knowledge
     .target Gerrig Bonegrip
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
-    *Only if you have done The Star, the Hand and the Heart (735, starts in Ironforge)
+    *Only if you have done The Star, the Hand and the Heart (735, done in Alterac Mountains)
     .isQuestTurnedIn 735
 step
     .goto Ironforge,36.38,3.61

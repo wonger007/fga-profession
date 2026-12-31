@@ -8,51 +8,14 @@
 #next 19-20 Hillsbrad Foothills (H)
 
 step
-    .goto Tirisfal Glades,59.41,52.30
+    .goto Undercity,58.08,89.51
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Tirisfal Glades,59.41,52.30
+    .goto Undercity,58.08,89.51
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Recipe For Death: from Apothecary Renferrel in Silverpine Forest
     +On my way
-step
-    .goto Tirisfal Glades,59.41,52.30
-    >>Click |cRXP_PICK_Apothecary Society Primer|r
-    .accept 79095 >>Accept The Apothecary's Metaphysical Primer
-    .maxlevel 26
-step
-    .goto Tirisfal Glades,59.41,52.30
-    >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
-    .complete -79095,1
-    .isOnQuest 79095
-    .maxlevel 26
-step
-    .goto Tirisfal Glades,65.25,60.20
-    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
-    .accept 92422 >>Accept The Wrath of Rath'mael
-    .target Deathguard Kristof
-    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
-    *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
-    .isQuestTurnedIn 99156
-    .maxlevel 28
-step
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 79094 >>Accept The Lessons of Ta'zo
-    .target Owen Thadd
-    .maxlevel 26
-step
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin -79095,1 >>Turn in The Apothecary's Metaphysical Primer
-    .target Owen Thadd
-step
-    .goto Orgrimmar,38.70,78.40
-    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
-    .complete -79094,1
-    .isOnQuest 79094
-    .maxlevel 26
 step
     .goto Undercity,58.08,89.51
     >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
@@ -66,7 +29,7 @@ step
     .accept 97292 >>Accept Unending Torment
     .target Master Apothecary Faranell
     *Unending Torment: a quest of Ruins of Lordaeron, done there or close by
-    *Only if you have done Unending Torment (97291, starts in Undercity)
+    *Only if you have done Unending Torment (97291, done in Ruins of Lordaeron)
     .isQuestTurnedIn 97291
     .maxlevel 27
 step
@@ -136,5 +99,34 @@ step
 step
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 79094 >>Accept The Lessons of Ta'zo
+    .accept 79095 >>Accept The Apothecary's Metaphysical Primer
+    .target Owen Thadd
+    .maxlevel 26
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .accept 92422 >>Accept The Wrath of Rath'mael
+    .target Deathguard Kristof
+    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
+    .isQuestTurnedIn 99156
+    .maxlevel 28
+step
+    .goto Tirisfal Glades,59.41,52.30
+    >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
+    .complete -79095,1
+    .isOnQuest 79095
+    .maxlevel 26
+step
+    .goto Orgrimmar,38.70,78.40
+    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
+    .complete -79094,1
+    .isOnQuest 79094
+    .maxlevel 26
+step
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin -79095,1 >>Turn in The Apothecary's Metaphysical Primer
     .turnin -79094,1 >>Turn in The Lessons of Ta'zo
     .target Owen Thadd

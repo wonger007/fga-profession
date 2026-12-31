@@ -9,6 +9,15 @@
 
 step
     .goto Orgrimmar,75.99,25.41
+    >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
+step
+    .goto Orgrimmar,75.99,25.41
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Swarm Grows: from Korran in The Barrens
+    +On my way
+step
+    .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
     .accept 2841 >>Accept Rig Wars
     .target Nogg

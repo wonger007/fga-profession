@@ -9,6 +9,10 @@
 
 step
     .goto Undercity,63.90,44.08
+    >>|cRXP_WARN_The quests in this guide are for level 54 and up. If you're lower, do another zone of your level first|r
+    .xp 54
+step
+    .goto Undercity,63.90,44.08
     >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
     .accept 1004 >>Accept The New Frontier
     .accept 7492 >>Accept Camp Mojache

@@ -9,6 +9,15 @@
 
 step
     .goto Thunder Bluff,34.40,46.87
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Return to Thunder Bluff: from Uldum Pedestal in Tanaris
+    +On my way
+step
+    .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .turnin -2280,1 >>Turn in The Platinum Discs if you have it
     .target Sage Truthseeker
@@ -62,7 +71,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .accept 3782 >>Accept Morrowgrain Research
     .target Arch Druid Hamuul Runetotem
-    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
+    *Only if you have done Un'Goro Soil (3761, done in Un'Goro Crater)
     .isQuestTurnedIn 3761
 step
     .goto Thunder Bluff,75.65,31.61

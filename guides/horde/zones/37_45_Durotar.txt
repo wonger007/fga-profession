@@ -8,31 +8,15 @@
 #next 45 Azshara (H)
 
 step
-    .goto Durotar,55.95,74.72
+    .goto Orgrimmar,38.93,38.40
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Durotar,55.95,74.72
+    .goto Orgrimmar,38.93,38.40
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Zor: from Nazeer Bloodpike in Dustwallow Marsh
     *A Strange Request: from Witch Doctor Uzer'i in Feralas
     +On my way
-step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin -96078,1 >>Turn in A Tale Spun Around the Fire if you have it
-    .target Master Gadrin
-    .isOnQuest 96078
-step
-    .goto Durotar,55.95,74.72
-    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
-    .xp 40
-step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin -2935,1 >>Turn in Consult Master Gadrin if you have it
-    .target Master Gadrin
-    .isOnQuest 2935
 step
     .goto Orgrimmar,38.93,38.40
     >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
@@ -53,6 +37,31 @@ step
     .target Zor Lonetree
     .isOnQuest 7541
 step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .accept 2284 >>Accept Necklace Recovery, Take 2
+    .target Dran Droffers
+    *Necklace Recovery, Take 2: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
+    *Necklace Recovery, Take 2: done inside Uldaman. Pick it up now, finish it with a group
+    *Only if you have done Necklace Recovery (2283, done in Uldaman)
+    .isQuestTurnedIn 2283
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin -96078,1 >>Turn in A Tale Spun Around the Fire if you have it
+    .target Master Gadrin
+    .isOnQuest 96078
+step
+    .goto Durotar,55.95,74.72
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin -2935,1 >>Turn in Consult Master Gadrin if you have it
+    .target Master Gadrin
+    .isOnQuest 2935
+step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
     .turnin -3121,1 >>Turn in A Strange Request if you have it
@@ -66,42 +75,6 @@ step
     *Return to Witch Doctor Uzer'i: keep it, you turn it in when you go to Witch Doctor Uzer'i in Feralas
     *Only if you have done A Strange Request (3121, starts in Feralas)
     .isQuestTurnedIn 3121
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2284 >>Accept Necklace Recovery, Take 2
-    .target Dran Droffers
-    *Necklace Recovery, Take 2: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
-    *Necklace Recovery, Take 2: done inside Uldaman. Pick it up now, finish it with a group
-    *Only if you have done Necklace Recovery (2283, starts in Orgrimmar)
-    .isQuestTurnedIn 2283
-step
-    .goto Orgrimmar,59.49,36.57
-    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
-    .xp 45
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin -81,1 >>Turn in Ripple Delivery if you have it
-    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
-    .accept 649 >>Accept Ripple Recovery
-    .target Dran Droffers
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2341 >>Accept Necklace Recovery, Take 3
-    .target Dran Droffers
-    *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
-    *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
-    *Only if you have done Deliver the Gems (2340, starts in Badlands)
-    .isQuestTurnedIn 2340
-step
-    .goto Orgrimmar,59.65,36.94
-    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
-    .turnin 649 >>Turn in Ripple Recovery
-    .accept 650 >>Accept Ripple Recovery
-    .target Malton Droffers
-    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
 step
     .goto Orgrimmar,75.23,34.24
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
@@ -124,3 +97,35 @@ step << Orc
     >>Talk to |cRXP_FRIENDLY_Ogunaro Wolfrunner|r
     .turnin 97194 >>Turn in Learning to Ride << Orc
     .target Ogunaro Wolfrunner
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
+    .target Dran Droffers
+    .isOnQuest 2340
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .accept 2341 >>Accept Necklace Recovery, Take 3
+    .target Dran Droffers
+    *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
+    *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
+    *Only if you have done Deliver the Gems (2340, starts in Badlands)
+    .isQuestTurnedIn 2340
+step
+    .goto Orgrimmar,59.49,36.57
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -81,1 >>Turn in Ripple Delivery if you have it
+    .accept 649 >>Accept Ripple Recovery
+    .target Dran Droffers
+step
+    .goto Orgrimmar,59.65,36.94
+    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
+    .turnin 649 >>Turn in Ripple Recovery
+    .accept 650 >>Accept Ripple Recovery
+    .target Malton Droffers
+    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands

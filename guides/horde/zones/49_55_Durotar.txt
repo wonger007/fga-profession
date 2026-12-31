@@ -8,15 +8,23 @@
 #next 51-55 Winterspring (H)
 
 step
-    .goto Orgrimmar,75.23,34.24
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
+    .goto Orgrimmar,54.10,68.41
+    >>|cRXP_WARN_The quests in this guide are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
 step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -91531,1 >>Turn in Revenge Exacted if you have it
-    .target Belgrom Rockmaul
-    .isOnQuest 91531
+    .goto Orgrimmar,54.10,68.41
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rise of the Silithid: from Senior Surveyor Fizzledowser in Tanaris
+    *Zukk'ash Report: from Hadoken Swiftstrider in Feralas
+    *Delivery to Jes'rimon: from Jediga in Azshara
+    *Calm Before the Storm: from Alchemist Pestlezugg in Tanaris
+    +On my way
+step
+    .goto Orgrimmar,54.10,68.41
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .accept 936 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Gryshka
+    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
 step
     .goto Orgrimmar,55.52,34.08
     >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
@@ -32,6 +40,16 @@ step
     *Jes'rimon's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
     *Only if you have done Delivery to Jes'rimon (3541, starts in Azshara)
     .isQuestTurnedIn 3541
+step
+    .goto Orgrimmar,75.23,34.24
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .turnin -91531,1 >>Turn in Revenge Exacted if you have it
+    .target Belgrom Rockmaul
+    .isOnQuest 91531
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
@@ -60,12 +78,6 @@ step
     *March of the Silithid: keep it, you turn it in when you go to Alchemist Pestlezugg in Tanaris
     *Only if you have done Rise of the Silithid (32, starts in Tanaris)
     .isQuestTurnedIn 32,7732
-step
-    .goto Orgrimmar,54.10,68.41
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .accept 936 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Gryshka
-    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
 step
     .goto Orgrimmar,49.58,69.12
     >>Talk to |cRXP_FRIENDLY_Karus|r in the bank

@@ -40,17 +40,19 @@ step
     .isQuestTurnedIn 96391
     .maxlevel 22
 step
-    .goto Ironforge,69.18,50.55
-    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
-    .xp 15
+    .goto Ironforge,33.01,48.23
+    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
+    .accept 96394 >>Accept The Restless Dead
+    .target Afadra Dunwall
+    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
+    .maxlevel 21
 step
-    .goto Ironforge,69.18,50.55
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2039 >>Accept Find Bingles
-    .accept 2041 >>Accept Speak with Shoni
-    .target Gnoarn
-    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
-    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City
+    .goto Ironforge,32.18,44.50
+    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
+    .accept 96403 >>Accept Important Heirlooms
+    .target Thom Filch
+    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
+    .maxlevel 21
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
@@ -66,16 +68,18 @@ step
     *Only if you have done Report to Ironforge (301, starts in Loch Modan)
     .isQuestTurnedIn 301
 step
-    .goto Ironforge,32.18,44.50
-    >>Talk to |cRXP_FRIENDLY_Thom Filch|r
-    .accept 96403 >>Accept Important Heirlooms
-    .target Thom Filch
-    *Important Heirlooms: done inside The Hall of Thanes. Pick it up now, finish it with a group
-    .maxlevel 21
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2039 >>Accept Find Bingles
+    .target Gnoarn
+    *Find Bingles: keep it, you turn it in when you go to Bingles Blastenheimer in Loch Modan
 step
-    .goto Ironforge,33.01,48.23
-    >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
-    .accept 96394 >>Accept The Restless Dead
-    .target Afadra Dunwall
-    *The Restless Dead: done inside The Hall of Thanes. Pick it up now, finish it with a group
-    .maxlevel 21
+    .goto Ironforge,69.18,50.55
+    >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
+    .xp 15
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2041 >>Accept Speak with Shoni
+    .target Gnoarn
+    *Speak with Shoni: keep it, you turn it in when you go to Shoni the Shilent in Stormwind City

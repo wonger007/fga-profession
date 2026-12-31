@@ -493,6 +493,8 @@ step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot 15 |cRXP_LOOT_Snuff|r (Up to Snuff)
+    *Keep An Eye Out: the enemies are level 43 and up. Bring help, or come back at level 41
+    *Up to Snuff: the enemies are level 43 and up. Bring help, or come back at level 41
     .complete -576,1
     .complete -587,1
     .mob Bloodsail Sea Dog
@@ -503,6 +505,7 @@ step
 step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
+    *Keep An Eye Out: the enemies are level 43 and up. Bring help, or come back at level 41
     .complete -576,1
     .mob Bloodsail Sea Dog
     .mob Bloodsail Deckhand

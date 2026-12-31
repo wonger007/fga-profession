@@ -613,6 +613,60 @@ class Zones(unittest.TestCase):
         finally:
             del NPCS[60], NPCS[61]
 
+    def capital(self, levels, more=()):
+        """The guide of Elwynn Forest with quests from Stormwind City only, one for each level."""
+        NPCS[60], NPCS[61] = npc("Farmer", 12, (50, 50), side="A"), npc("Citizen", 1519, (50, 50), side="A")
+        self.addCleanup(lambda: [NPCS.pop(k) for k in (60, 61)])
+        quests = {200 + n: quest(f"City {n}", 61, zoneOrSort=1519, requiredLevel=lvl, questLevel=lvl + 2) for n, lvl in enumerate(levels)}
+        return world(quests | dict(more)), quests
+
+    def test_a_stop_in_the_capital_is_no_trip_out_of_the_zone(self):
+        """What a lower level can do there comes before the level check, not after it."""
+        w, quests = self.capital([26] * 5 + [30] * 5)
+        out = text(*gen.zone_guide(w, 12, set(quests), [gen.Part(set(quests), 26, 30)]))
+        self.assertLess(out.index(".accept 200 "), out.index(".xp 30"), out)
+        self.assertLess(out.index(".xp 30"), out.index(".accept 205 "), out)
+
+    def test_a_guide_that_starts_in_the_capital_says_its_level_there(self):
+        w, quests = self.capital([26] * 5, {300: quest("Farm", 60, zoneOrSort=12, requiredLevel=26, questLevel=28, preQuestSingle=table(200))})
+        for group in (set(quests), {*quests, 300}):
+            guide, order = gen.zone_guide(w, 12, group, [gen.Part(group, 26, 30)])
+            self.assertIn(".goto Stormwind City,50.00,50.00", gen.level_step(guide, order))
+            self.assertIn(".xp 26", gen.level_step(guide, order))
+
+    def test_says_where_a_quest_from_the_capital_is_done(self):
+        w, quests = self.capital([26] * 5, {300: quest("Wolves Far Off", 61, kill=[3], zoneOrSort=WESTFALL)})
+        quests[200]["preQuestSingle"] = table(300)
+        self.assertIn("Wolves Far Off (300, done in Westfall)", text(*gen.zone_guide(w, 12, set(quests))))
+
+    def test_nobody_goes_to_the_capital_and_back_at_level_one(self):
+        w, quests = self.capital([1], {n: quest(f"Farm {n}", 60, zoneOrSort=12, requiredLevel=n - 299, questLevel=n - 299) for n in range(300, 305)})
+        group = {200, *range(300, 305)}
+        out = text(*gen.zone_guide(w, 12, group, [gen.Part(group, 1, 5)]))
+        self.assertLess(out.index(".xp 5"), out.index(".accept 200 "), out)
+
+    def test_quests_for_some_races_do_not_make_a_guide_start_later(self):
+        quests = {n: quest(f"Quest {n}", 1, requiredLevel=6, questLevel=6) for n in range(10, 12)}
+        quests |= {n: quest(f"Quest {n}", 1, requiredLevel=10, questLevel=10) for n in range(12, 16)}
+        quests |= {n: quest(f"Quest {n}", 1, requiredLevel=10, questLevel=10, requiredRaces=1) for n in range(16, 22)}
+        self.assertEqual([(6, 10)], [part[1:] for part in gen.split_levels(world(quests), WESTFALL, set(quests))])
+
+    def test_no_guide_asks_for_a_level_with_nothing_to_do_before_it(self):
+        """A later part of a zone starts with its own level, and a higher one is asked for only after some quests."""
+        for faction in ("horde", "alliance"):
+            seen = set()
+            for path in sorted((gen.GUIDES_DIR / faction / "zones").glob("*.txt")):
+                body = path.read_text(encoding="utf-8")
+                low, zone = re.search(r"^#displayname (\d+)[-\d]* (.+)$", body, re.MULTILINE).groups()
+                steps = re.split(r"(?m)^step\b.*$", body)[1:]
+                asks = [int(m[1]) if (m := re.search(r"(?m)^\s*\.xp (\d+)$", step)) else 0 for step in steps]
+                if zone in seen:
+                    self.assertEqual(int(low), asks[0], path)
+                seen.add(zone)
+                self.assertFalse([k for k, pair in enumerate(zip(asks, asks[1:])) if all(pair)], f"{path}: two level checks in a row")
+                first = next((k for k, step in enumerate(steps) if re.search(r"(?m)^\s*\.(accept|turnin|complete) ", step)), 0)
+                self.assertFalse([level for level in asks[:first] if level > int(low)], f"{path}: asks for more than its level first")
+
     def test_starting_zones_begin_at_the_lowest_quest(self):
         out = zone({
             10: quest("Later", 2, requiredLevel=1, questLevel=6), 11: quest("First", 1, requiredLevel=1, questLevel=1),
@@ -760,6 +814,18 @@ class Dungeons(unittest.TestCase):
         w.mob_level = {"Wolf": 10, "Old Wolf": 20}
         goal = {"verb": "kill", "names": ["Wolf", "Old Wolf"], "points": []}
         self.assertEqual((10, 20), (w.foes(goal), w.foes(goal, ["Old Wolf"])))
+        names = ["Wolf", "Wolf A", "Wolf B", "Wolf C"]
+        for n, name in enumerate(names):  # the step names three at most
+            NPCS[70 + n] = npc(name, WESTFALL, *((52, 50) for _ in range(4 - n)))
+        try:
+            w = world({10: quest("Wolves", 1, kill=[], requiredLevel=10, questLevel=10) | {"objectives": {5: table(table(table(70, 71, 72, 73), 70, "Wolves"))}}})
+            w.mob_level = dict.fromkeys(names[:3], 20) | {"Wolf C": 5}
+            out = text(*gen.zone_guide(w, WESTFALL, {10}))
+        finally:
+            for n in range(4):
+                del NPCS[70 + n]
+        self.assertNotIn("Wolf C", out)
+        self.assertIn("the enemies are level 20 and up", out)
 
     def test_the_step_with_all_quests_asks_for_each_one_in_the_log(self):
         """Those handed in before going inside too, and those only some players have by name."""
@@ -955,7 +1021,12 @@ class Checks(unittest.TestCase):
             "*Next, outside the instance: Boars, Big and Small, Wolves\n+I have all the quests for Cave\nstep\n.complete 8,1\n"
             "step\n.accept 8,1 >>Boars, Big and Small\n+Ready to enter Cave\nstep\n>>|cRXP_WARN_Enter Cave with a group|r\n.complete -8,2\n"
         )
-        for line, wrong in ((".accept 9,1 >>Wolves\n", 0), ("*Also Wolves, if you could take it\n", 0), ("", 1)):
+        text = text.replace(">>Accept Wolves\n", ">>Accept Wolves\nstep\n.accept 7 >>Accept Wolves of the West\n")
+        for line, wrong in (
+            (".accept 9,1 >>Wolves\n", 0), (".accept 9,1 >>Wolves << Paladin\n", 0), ("*Also Wolves, if you could take it\n", 0),
+            ("*Also Wolves (Dwarf Paladin only), if you have done Dogs (6, starts in Westfall)\n", 0), ("", 1),
+            (".accept 7,1 >>Wolves of the West\n", 1),
+        ):
             self.assertEqual(len(val.check_ready(self.PATH, text.format(line))), wrong, line)
 
     def test_the_step_with_all_quests_sends_nobody_to_a_stop_of_one_class(self):

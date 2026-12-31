@@ -9,8 +9,14 @@
 
 step
     .goto Ironforge,69.93,18.55
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Ironforge,69.93,18.55
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Suntara Stones: from Singed Letter in Searing Gorge
+    *Return to Ironforge: from Uldum Pedestal in Tanaris
+    +On my way
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
@@ -21,24 +27,9 @@ step
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -3368,1 >>Turn in Suntara Stones if you have it
-    .target Curator Thorius
-    .isOnQuest 3368
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .accept 3371 >>Accept Dwarven Justice
-    .target Curator Thorius
-    *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
-    *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
-    .isQuestTurnedIn 3368
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .turnin -3566,1 >>Turn in Rise, Obsidion! if you have it
-    .turnin -95790,1 >>Turn in Digestible Research if you have it
     .target Curator Thorius
-    .isOnQuest 3566,95790
+    .isOnQuest 3566
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
@@ -85,6 +76,30 @@ step
     .target Innkeeper Firebrew
     *Assisting Arch Druid Staghelm: keep it, you turn it in when you go to Arch Druid Fandral Staghelm in Darnassus
 step
+    .goto Ironforge,70.87,94.56
+    >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
+    .turnin 3450 >>Turn in An Easy Pickup
+    .accept 3451 >>Accept Signal for Pickup
+    .turnin 3451 >>Turn in Signal for Pickup
+    .target Xiggs Fuselighter
+step
+    .goto Ironforge,55.92,81.39
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Ironforge,55.92,81.39
+    >>Talk to |cRXP_FRIENDLY_Courier Hammerfall|r
+    .accept 5090 >>Accept A Call to Arms: The Plaguelands!
+    .target Courier Hammerfall
+    *A Call to Arms: The Plaguelands!: keep it, you turn it in when you go to Commander Ashlam Valorfist in Western Plaguelands
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
+    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
+    .target King Magni Bronzebeard
+    .isOnQuest 4361,4363
+step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
     .accept 3702 >>Accept The Smoldering Ruins of Thaurissan
@@ -101,22 +116,22 @@ step
     .turnin 3702 >>Turn in The Smoldering Ruins of Thaurissan
     .target Royal Historian Archesonus
 step
-    .goto Ironforge,39.09,56.20
-    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin -4361,1 >>Turn in The Bearer of Bad News if you have it
-    .turnin -4363,1 >>Turn in The Princess's Surprise if you have it
-    .target King Magni Bronzebeard
-    .isOnQuest 4361,4363
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -3368,1 >>Turn in Suntara Stones if you have it
+    .target Curator Thorius
+    .isOnQuest 3368
 step
-    .goto Ironforge,55.92,81.39
-    >>Talk to |cRXP_FRIENDLY_Courier Hammerfall|r
-    .accept 5090 >>Accept A Call to Arms: The Plaguelands!
-    .target Courier Hammerfall
-    *A Call to Arms: The Plaguelands!: keep it, you turn it in when you go to Commander Ashlam Valorfist in Western Plaguelands
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .accept 3371 >>Accept Dwarven Justice
+    .target Curator Thorius
+    *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
+    *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
+    .isQuestTurnedIn 3368
 step
-    .goto Ironforge,70.87,94.56
-    >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
-    .turnin 3450 >>Turn in An Easy Pickup
-    .accept 3451 >>Accept Signal for Pickup
-    .turnin 3451 >>Turn in Signal for Pickup
-    .target Xiggs Fuselighter
+    .goto Ironforge,71.50,15.74
+    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
+    .turnin -95790,1 >>Turn in Digestible Research if you have it
+    .target Curator Thorius
+    .isOnQuest 95790

@@ -9,6 +9,15 @@
 
 step
     .goto Ironforge,77.34,9.71
+    >>|cRXP_WARN_The quests in this guide are for level 41 and up. If you're lower, do another zone of your level first|r
+    .xp 41
+step
+    .goto Ironforge,77.34,9.71
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Proof of Deed: from Mountaineer Pebblebitty in Loch Modan
+    +On my way
+step
+    .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
     .turnin -762,1 >>Turn in An Ambassador of Evil if you have it
     .target Advisor Belgrum
@@ -19,7 +28,7 @@ step
     .accept 1139 >>Accept The Lost Tablets of Will
     .target Advisor Belgrum
     *The Lost Tablets of Will: done inside Uldaman. Pick it up now, finish it with a group
-    *Only if you have done An Ambassador of Evil (762, starts in Ironforge)
+    *Only if you have done An Ambassador of Evil (762, done in Badlands)
     .isQuestTurnedIn 762
     .maxlevel 56
 step

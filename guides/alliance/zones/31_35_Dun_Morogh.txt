@@ -9,6 +9,15 @@
 
 step
     .goto Ironforge,68.75,48.97
+    >>|cRXP_WARN_The quests in this guide are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step
+    .goto Ironforge,68.75,48.97
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Letter to Stormpike: from Loremaster Dibbs in Hillsbrad Foothills
+    +On my way
+step
+    .goto Ironforge,68.75,48.97
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
     .accept 2929 >>Accept The Grand Betrayal
     .target High Tinker Mekkatorque

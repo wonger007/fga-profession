@@ -8,6 +8,15 @@
 
 step
     .goto Undercity,56.25,92.20
+    >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
+    .xp 57
+step
+    .goto Undercity,56.25,92.20
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Sawyer's Legacy: from Old Wardrobe in Mount Hyjal
+    +On my way
+step
+    .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin -6144,1 >>Turn in The Call to Command if you have it
     .target Varimathras

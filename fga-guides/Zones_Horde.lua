@@ -13,7 +13,7 @@ RXPGuides.RegisterGuide([[
 << Horde
 #name 01-05 Durotar (H)
 #displayname 1-5 Durotar
-#next 08-10 Durotar (H)
+#next 06-10 Durotar (H)
 
 step
     #completewith travel1
@@ -2259,6 +2259,644 @@ step
     .target Danarii Bellowveil
 ]])
 
+-- Source: guides/horde/zones/06_10_Durotar.txt
+RXPGuides.RegisterGuide([[
+#forever
+#version 1
+#group FGA Zone Leveling
+#subgroup Level 06-10
+<< Horde
+#name 06-10 Durotar (H)
+#displayname 6-10 Durotar
+#next 09-10 The Barrens (H)
+
+step
+    #completewith travel1
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
+    +I'm in Kalimdor
+step
+    .goto Durotar,51.11,42.45
+    >>Start in: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
+    .xp 6
+step
+    .goto Durotar,51.11,42.45
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
+    .accept 815 >>Accept Break a Few Eggs
+    .target Cook Torka
+    .maxlevel 13
+step
+    .goto Durotar,55.94,74.39
+    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
+    .accept 97225 >>Accept Forgotten Loa Idols
+    .target Master Vornal
+    .maxlevel 14
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .accept 808 >>Accept Minshina's Skull
+    .target Master Gadrin
+    .maxlevel 14
+step
+    .goto Durotar,55.28,75.49
+    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r in Sen'jin Village
+    .accept 97223 >>Accept Bloodtalon Matriarch
+    .target Xar'Ti
+    .maxlevel 14
+step
+    .goto Durotar,65.56,84.74
+    >>In the Echo Isles: Open |cRXP_PICK_Forgotten Loa Idol|r. Loot 8 |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
+    .complete -97225,1
+    .isOnQuest 97225
+    .maxlevel 14
+step
+    .goto Durotar,67.44,87.82
+    >>In the circle of power on the Echo Isles: Open |cRXP_PICK_Imprisoned Darkspear|r. Loot |cRXP_LOOT_Minshina's Skull|r (Minshina's Skull)
+    .complete -808,1
+    .isOnQuest 808
+    .maxlevel 14
+step
+    .goto Durotar,68.81,71.78
+    >>Kill |cRXP_ENEMY_Bloodtalon Matriarch|r. Loot |cRXP_LOOT_Bloodtalon Matriarch Eggs|r (Bloodtalon Matriarch)
+    >>Open |cRXP_PICK_Taillasher Eggs|r. Loot 3 |cRXP_LOOT_Taillasher Egg|r (Break a Few Eggs)
+    .complete -97223,1
+    .complete -815,1
+    .mob Bloodtalon Matriarch
+    .isOnQuest 97223,815
+    .maxlevel 13
+step
+    .goto Durotar,68.81,71.78
+    >>Kill |cRXP_ENEMY_Bloodtalon Matriarch|r. Loot |cRXP_LOOT_Bloodtalon Matriarch Eggs|r (Bloodtalon Matriarch)
+    .complete -97223,1
+    .mob Bloodtalon Matriarch
+    .isOnQuest 97223
+    .xp <14,1
+    .maxlevel 14
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin -97225,1 >>Turn in Forgotten Loa Idols
+    .turnin -808,1 >>Turn in Minshina's Skull
+    .target Master Gadrin
+step
+    .goto Durotar,55.28,75.49
+    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r in Sen'jin Village
+    .turnin -97223,1 >>Turn in Bloodtalon Matriarch
+    .target Xar'Ti
+step
+    .goto Durotar,51.11,42.45
+    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
+    .turnin -815,1 >>Turn in Break a Few Eggs
+    .target Cook Torka
+step
+    .goto Durotar,51.95,43.50
+    >>|cRXP_WARN_The next quests are for level 7 and up. If you're lower, do another zone of your level first|r
+    .xp 7
+step
+    .goto Durotar,51.95,43.50
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
+    .accept 837 >>Accept Encroachment
+    .target Gar'Thok
+    .maxlevel 15
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .accept 834 >>Accept Winds in the Desert
+    .target Rezlak
+    .maxlevel 14
+step
+    .goto Durotar,50.09,25.75
+    >>Open |cRXP_PICK_Stolen Supply Sack|r. Loot 5 |cRXP_LOOT_Sack of Supplies|r (Winds in the Desert)
+    .complete -834,1
+    .isOnQuest 834
+    .maxlevel 14
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .turnin -834,1 >>Turn in Winds in the Desert
+    .target Rezlak
+step
+    .goto Durotar,41.54,18.60
+    >>Talk to |cRXP_FRIENDLY_Rhinag|r
+    .accept 812 >>Accept Need for a Cure
+    .target Rhinag
+    .maxlevel 14
+step
+    .goto Orgrimmar,47.24,53.58
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Get |cRXP_LOOT_Venomtail Antidote|r from |cRXP_FRIENDLY_Kor'ghan|r. You may have to buy it or do something for it (Need for a Cure)
+    .complete -812,1
+    .target Kor'ghan
+    .isOnQuest 812
+    .maxlevel 14
+step
+    .goto Durotar,41.54,18.60
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Rhinag|r
+    .turnin -812,1 >>Turn in Need for a Cure
+    .target Rhinag
+step
+    .goto Durotar,43.00,39.40
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Kill 4 |cRXP_ENEMY_Razormane Dustrunner|r (Encroachment)
+    >>Kill 4 |cRXP_ENEMY_Razormane Battleguard|r (Encroachment)
+    .complete -837,3
+    .complete -837,4
+    .mob Razormane Dustrunner
+    .mob Razormane Battleguard
+    .isOnQuest 837
+    .maxlevel 15
+step
+    .goto Durotar,46.40,48.80
+    >>Kill 4 |cRXP_ENEMY_Razormane Quilboar|r (Encroachment)
+    >>Kill 4 |cRXP_ENEMY_Razormane Scout|r (Encroachment)
+    .complete -837,1
+    .complete -837,2
+    .mob Razormane Quilboar
+    .mob Razormane Scout
+    .isOnQuest 837
+    .maxlevel 15
+step
+    .goto Durotar,55.95,74.72
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .accept 826 >>Accept Zalazane
+    .target Master Gadrin
+    .maxlevel 15
+step
+    .goto Durotar,67.55,87.81
+    >>Kill |cRXP_ENEMY_Zalazane|r. Loot |cRXP_LOOT_Zalazane's Head|r (Zalazane)
+    >>Kill 8 |cRXP_ENEMY_Voodoo Troll|r (Zalazane)
+    *Zalazane has more parts after this
+    +Done here
+    .mob Zalazane
+    .mob Voodoo Troll
+    .isOnQuest 826
+    .maxlevel 15
+step
+    .goto Durotar,67.14,84.99
+    >>Kill 8 |cRXP_ENEMY_Hexed Troll|r (Zalazane)
+    .complete -826,1
+    .complete -826,2
+    .complete -826,3
+    .mob Hexed Troll
+    .isOnQuest 826
+    .maxlevel 15
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin -826,1 >>Turn in Zalazane
+    .target Master Gadrin
+step
+    .goto Durotar,51.95,43.50
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
+    .turnin -837,1 >>Turn in Encroachment
+    .target Gar'Thok
+step
+    .goto Durotar,52.24,43.15
+    >>|cRXP_WARN_The next quests are for level 8 and up. If you're lower, do another zone of your level first|r
+    .xp 8
+step
+    .goto Durotar,52.24,43.15
+    >>Start in: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .accept 99048 >>Accept A Missing Hand
+    .target Orgnil Soulscar
+step
+    .goto Durotar,58.60,45.60
+    >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
+    .turnin 99048 >>Turn in A Missing Hand
+    .target Heglan Shadeeye
+step
+    .goto Durotar,58.60,45.60
+    >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
+    .accept 99049 >>Accept Threat from Below
+    .target Heglan Shadeeye
+    .maxlevel 14
+step
+    .goto Durotar,60.11,44.80
+    >>Open |cRXP_PICK_Weapon Piece|r. Loot |cRXP_LOOT_Broken Bone Trident|r (Threat from Below)
+    >>Open |cRXP_PICK_Strange Debris|r. Loot |cRXP_LOOT_Banner Scrap|r (Threat from Below)
+    >>Open |cRXP_PICK_Abandoned Dagger|r. Loot |cRXP_LOOT_Orcish Dagger|r (Threat from Below)
+    .complete -99049,3
+    .complete -99049,2
+    .complete -99049,1
+    .isOnQuest 99049
+    .maxlevel 14
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .turnin -99049,1 >>Turn in Threat from Below
+    .target Orgnil Soulscar
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .accept 99051 >>Accept Threat from Below
+    .target Orgnil Soulscar
+    .isQuestTurnedIn 99049
+    .maxlevel 16
+step
+    .goto Durotar,58.38,26.21
+    >>Kill |cRXP_ENEMY_Spitelash Scout|r or |cRXP_ENEMY_Spitelash Attendant|r. Loot 9 |cRXP_LOOT_Naga Spinefin|r (Threat from Below)
+    .complete -99051,1
+    .mob Spitelash Scout
+    .mob Spitelash Attendant
+    .isOnQuest 99051
+    .maxlevel 16
+step
+    .goto Durotar,52.24,21.77
+    >>Kill |cRXP_ENEMY_Dustwind Storm Witch|r or |cRXP_ENEMY_Dustwind Eggtender|r until you get |cRXP_LOOT_Dull Storm Orb|r, then use it to start the quest
+    .mob Dustwind Storm Witch
+    .mob Dustwind Eggtender
+    .collect 277661,1,97281
+    .use 277661
+    .accept 97281 >>Accept A Simmering Storm
+    .maxlevel 16
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .accept 835 >>Accept Securing the Lines
+    .target Rezlak
+    .isQuestTurnedIn 834
+    .maxlevel 16
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .turnin -97281 >>Turn in A Simmering Storm
+    .target Rezlak
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .accept 97282 >>Accept Stormy Potential
+    .target Rezlak
+    .isQuestTurnedIn 97281
+    .maxlevel 15
+step
+    .goto Durotar,43.10,30.24
+    >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
+    .accept 816 >>Accept Lost But Not Forgotten
+    .target Misha Tor'kren
+    .maxlevel 16
+step
+    .goto Durotar,39.63,28.11
+    >>Kill |cRXP_ENEMY_Thunder Lizard|r, |cRXP_ENEMY_Lightning Hide|r or |cRXP_ENEMY_Halikor|r (elite, bring help). Loot 5 |cRXP_LOOT_Charged Thunder Lizard Organ|r (Stormy Potential)
+    .complete -97282,1
+    .mob Thunder Lizard
+    .mob Lightning Hide
+    .mob Halikor
+    .isOnQuest 97282
+    .maxlevel 15
+step
+    .goto Durotar,34.98,26.13
+    >>Kill |cRXP_ENEMY_Dreadmaw Crocolisk|r. Loot |cRXP_LOOT_Kron's Amulet|r (Lost But Not Forgotten)
+    .complete -816,1
+    .mob Dreadmaw Crocolisk
+    .isOnQuest 816
+    .maxlevel 16
+step
+    .goto Durotar,43.10,30.24
+    >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
+    .turnin -816,1 >>Turn in Lost But Not Forgotten
+    .target Misha Tor'kren
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .turnin -99051,1 >>Turn in Threat from Below
+    .target Orgnil Soulscar
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .accept 99052 >>Accept Threat from Below
+    .target Orgnil Soulscar
+    .isQuestTurnedIn 99051
+    .maxlevel 16
+step
+    .goto Durotar,52.81,24.29
+    >>Kill 12 |cRXP_ENEMY_Dustwind Savage|r (Securing the Lines)
+    .complete -835,1
+    .mob Dustwind Savage
+    .isOnQuest 835
+    .maxlevel 16
+step
+    .goto Durotar,59.22,17.60
+    >>Along Durotar's north coast: Kill |cRXP_ENEMY_Aggor the Young|r (elite, bring help). Loot |cRXP_LOOT_Aggor's Belt|r (Threat from Below)
+    .complete -99052,1
+    .mob Aggor the Young
+    .isOnQuest 99052
+    .maxlevel 16
+step
+    .goto Durotar,52.01,21.41
+    >>Kill 8 |cRXP_ENEMY_Dustwind Storm Witch|r (Securing the Lines)
+    .complete -835,2
+    .mob Dustwind Storm Witch
+    .isOnQuest 835
+    .maxlevel 16
+step
+    .goto Durotar,46.37,22.94
+    >>Talk to |cRXP_FRIENDLY_Rezlak|r
+    .turnin -97282,1 >>Turn in Stormy Potential
+    .turnin -835,1 >>Turn in Securing the Lines
+    .target Rezlak
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .turnin -99052,1 >>Turn in Threat from Below
+    .target Orgnil Soulscar
+step
+    .goto Durotar,52.24,43.15
+    >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
+    .xp 9
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .accept 806 >>Accept Dark Storms
+    .target Orgnil Soulscar
+    *Only if you have done Report to Orgnil (823, in the 1-5 guide)
+    .isQuestTurnedIn 823
+    .maxlevel 17
+step
+    .goto Durotar,40.68,30.13
+    >>Kill |cRXP_ENEMY_Halikor|r (elite, bring help) until you get |cRXP_LOOT_Halikor's Hoof|r, then use it to start the quest
+    .mob Halikor
+    .collect 275723,1,96877
+    .use 275723
+    .accept 96877 >>Accept Halikor's Hoof
+    .maxlevel 17
+step
+    .goto Durotar,42.12,26.66
+    >>Kill |cRXP_ENEMY_Fizzle Darkstorm|r. Loot |cRXP_LOOT_Fizzle's Claw|r (Dark Storms)
+    .complete -806,1
+    .mob Fizzle Darkstorm
+    .isOnQuest 806
+    .maxlevel 17
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .turnin -806,1 >>Turn in Dark Storms
+    .target Orgnil Soulscar
+    .isOnQuest 806
+step
+    .goto Durotar,52.24,43.15
+    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
+    .accept 828 >>Accept Margoz
+    .target Orgnil Soulscar
+    .isQuestTurnedIn 806
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .turnin -828 >>Turn in Margoz
+    .target Margoz
+    .isOnQuest 828
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .accept 827 >>Accept Skull Rock
+    .target Margoz
+    .isQuestTurnedIn 828
+    .maxlevel 17
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 5726 >>Accept Hidden Enemies
+    .target Thrall
+    *Hidden Enemies: needed for quests in Ragefire Chasm
+    .maxlevel 17
+step
+    .goto Orgrimmar,63.28,44.75
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Kamari|r
+    .turnin -96877 >>Turn in Halikor's Hoof
+    .target Kamari
+step
+    .goto Durotar,52.61,8.82
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Kill |cRXP_ENEMY_Gazz'uz|r until you get |cRXP_LOOT_Eye of Burning Shadow|r, then use it to start the quest
+    .mob Gazz'uz
+    .collect 4903,1,832
+    .use 4903
+    .accept 832 >>Accept Burning Shadows
+    .maxlevel 17
+step
+    .goto Durotar,53.08,9.40
+    >>Kill |cRXP_ENEMY_Burning Blade Fanatic|r or |cRXP_ENEMY_Burning Blade Apprentice|r. Loot |cRXP_LOOT_Lieutenant's Insignia|r (Hidden Enemies)
+    .complete -5726,1
+    .mob Burning Blade Fanatic
+    .mob Burning Blade Apprentice
+    .isOnQuest 5726
+    .maxlevel 17
+step
+    .goto Durotar,53.08,9.40
+    >>In Skull Rock: Kill |cRXP_ENEMY_Burning Blade Fanatic|r or |cRXP_ENEMY_Burning Blade Apprentice|r. Loot |cRXP_LOOT_Searing Collar|r (Skull Rock)
+    .complete -827,1
+    .mob Burning Blade Fanatic
+    .mob Burning Blade Apprentice
+    .isOnQuest 827
+    .maxlevel 17
+step
+    .goto Durotar,56.41,20.04
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .turnin -827,1 >>Turn in Skull Rock
+    .target Margoz
+    .isOnQuest 827
+step
+    .goto Durotar,56.41,20.04
+    >>Talk to |cRXP_FRIENDLY_Margoz|r
+    .accept 829 >>Accept Neeru Fireblade
+    .target Margoz
+    .isQuestTurnedIn 827
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -5726,1 >>Turn in Hidden Enemies
+    .target Thrall
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 5727 >>Accept Hidden Enemies
+    .target Thrall
+    *Hidden Enemies: needed for quests in Ragefire Chasm
+    .isQuestTurnedIn 5726
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin -829 >>Turn in Neeru Fireblade
+    .target Neeru Fireblade
+    .isOnQuest 829
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .turnin -832 >>Turn in Burning Shadows
+    .target Neeru Fireblade
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
+    .complete -5727,1
+    .use 14544
+    .target Neeru Fireblade
+    .isOnQuest 5727
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -5727 >>Turn in Hidden Enemies
+    .target Thrall
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
+    .xp 10
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
+    .target Thrall
+    .isOnQuest 95350
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 98024 >>Accept Journey to the Crossroads << Skyborne
+    .target Thrall
+    *Journey to the Crossroads: keep it, you turn it in when you go to Thork in The Barrens
+    *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
+    .isQuestTurnedIn 95350
+step << Skyborne
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .accept 93739 >>Accept Exploring the Horde << Skyborne
+    .target Thrall
+    *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
+    .isQuestTurnedIn 95350
+step << Skyborne
+    .goto Orgrimmar,32.30,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r or do what the quest asks there (Exploring the Horde)
+    >>Talk to |cRXP_FRIENDLY_Vol'jin|r or do what the quest asks there (Exploring the Horde)
+    .complete 93739,1
+    .complete 93739,2
+    .target Nazgrel
+    .target Vol'jin
+    .isOnQuest 93739
+step
+    .goto Orgrimmar,49.47,50.59
+    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
+    .accept 809 >>Accept Ak'Zeloth
+    .target Neeru Fireblade
+    *Ak'Zeloth: keep it, you turn it in when you go to Ak'Zeloth in The Barrens
+    .isQuestTurnedIn 829
+step << Orc/Troll
+    .goto Orgrimmar,54.10,68.41
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .turnin -6384,1 >>Turn in Ride to Orgrimmar if you have it << Orc/Troll
+    .target Innkeeper Gryshka
+    .isOnQuest 6384
+step << Orc/Troll
+    .goto Orgrimmar,54.10,68.41
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .accept 6385 >>Accept Doras the Wind Rider Master << Orc/Troll
+    .target Innkeeper Gryshka
+    *Only if you have done Ride to Orgrimmar (6384, starts in The Barrens)
+    .isQuestTurnedIn 6384
+step << Orc/Troll
+    .goto Orgrimmar,45.12,63.89
+    >>Talk to |cRXP_FRIENDLY_Doras|r
+    .turnin 6385 >>Turn in Doras the Wind Rider Master << Orc/Troll
+    .target Doras
+    .isOnQuest 6385
+step << Orc/Troll
+    .goto Orgrimmar,45.12,63.89
+    >>Talk to |cRXP_FRIENDLY_Doras|r
+    .accept 6386 >>Accept Return to the Crossroads << Orc/Troll
+    .target Doras
+    *Return to the Crossroads: keep it, you turn it in when you go to Zargh in The Barrens
+    .isQuestTurnedIn 6385
+step
+    #label travel1
+    .goto Durotar,50.84,43.59
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Takrin Pathseeker|r in Razor Hill
+    .accept 840 >>Accept Conscript of the Horde
+    .target Takrin Pathseeker
+    *Conscript of the Horde: keep it, you turn it in when you go to Kargal Battlescar in The Barrens
+step << Skyborne
+    #completewith travel2
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
+    +I'm in Kalimdor
+step << Skyborne
+    #label travel2
+    .goto Thunder Bluff,60.30,51.68
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r or do what the quest asks there (Exploring the Horde)
+    .complete 93739,3
+    .target Cairne Bloodhoof
+    .isOnQuest 93739
+step << Skyborne
+    #completewith travel3
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
+    +I'm in the Eastern Kingdoms
+step << Skyborne
+    #label travel3
+    .goto Undercity,58.05,91.79
+    >>Next stop: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r or do what the quest asks there (Exploring the Horde)
+    .complete 93739,4
+    .target Lady Sylvanas Windrunner
+    .isOnQuest 93739
+step << Skyborne
+    #completewith travel4
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
+    +I'm in Kalimdor
+step << Skyborne
+    #label travel4
+    .goto Orgrimmar,31.73,37.82
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin 93739 >>Turn in Exploring the Horde << Skyborne
+    .target Thrall
+    .isOnQuest 93739
+]])
+
 -- Source: guides/horde/zones/06_10_Mulgore.txt
 RXPGuides.RegisterGuide([[
 #forever
@@ -2335,14 +2973,6 @@ step
     .accept 99080 >>Accept Drive Them Out
     .target Baine Bloodhoof
     .maxlevel 16
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 759 >>Accept Wildmane Totem << Tauren
-    .target Mull Thunderhorn
-    *Only if you have done Thunderhorn Cleansing (758, in the 1-5 guide)
-    .isQuestTurnedIn 758
-    .maxlevel 15
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
@@ -2366,13 +2996,6 @@ step
     .mob Herak the Pillager
     .isOnQuest 99080
     .maxlevel 16
-step << Tauren
-    .goto Mulgore,60.88,62.45
-    >>Kill |cRXP_ENEMY_Prairie Wolf Alpha|r. Loot 8 |cRXP_LOOT_Prairie Alpha Tooth|r (Wildmane Totem)
-    .complete -759,1
-    .mob Prairie Wolf Alpha
-    .isOnQuest 759
-    .maxlevel 15
 step
     .goto Mulgore,62.92,60.80
     >>Kill 6 |cRXP_ENEMY_Galak Centaur|r (Drive Them Out)
@@ -2454,16 +3077,22 @@ step
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .turnin -759,1 >>Turn in Wildmane Totem << Tauren
+    .accept 759 >>Accept Wildmane Totem << Tauren
     .target Mull Thunderhorn
-    .isOnQuest 759
-step << Tauren
-    .goto Mulgore,47.52,63.58
-    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
-    .accept 760 >>Accept Wildmane Cleansing << Tauren
-    .target Mull Thunderhorn
-    .isQuestTurnedIn 759
+    *Only if you have done Thunderhorn Cleansing (758, in the 1-5 guide)
+    .isQuestTurnedIn 758
     .maxlevel 15
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .turnin -99080,1 >>Turn in Drive Them Out
+    .target Baine Bloodhoof
+step
+    .goto Mulgore,46.67,63.38
+    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
+    .accept 99082 >>Accept The High Chieftain
+    .target Baine Bloodhoof
+    .isQuestTurnedIn 99080
 step
     .goto Mulgore,34.31,43.29
     >>Talk to |cRXP_FRIENDLY_Seer Wiserunner|r
@@ -2515,11 +3144,11 @@ step
     .isOnQuest 744
     .maxlevel 16
 step << Tauren
-    .goto Mulgore,42.70,24.98
-    >>Cleanse the Wildmane Well (Wildmane Cleansing)
-    .complete -760,1
-    .use 5416
-    .isOnQuest 760
+    .goto Mulgore,45.85,37.21
+    >>Kill |cRXP_ENEMY_Prairie Wolf Alpha|r. Loot 8 |cRXP_LOOT_Prairie Alpha Tooth|r (Wildmane Totem)
+    .complete -759,1
+    .mob Prairie Wolf Alpha
+    .isOnQuest 759
     .maxlevel 15
 step
     .goto Mulgore,56.98,34.55
@@ -2560,13 +3189,68 @@ step
     .mob Venture Co. Clearclutter
     .isOnQuest 98427
     .maxlevel 17
-step
-    .goto Mulgore,54.76,64.27
+step << Tauren
+    .goto Mulgore,47.52,63.58
     >>Next stop: |cRXP_PICK_Mulgore|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin -98427,1 >>Turn in Ceasing Operations
-    .target Morin Cloudstalker
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .turnin -759,1 >>Turn in Wildmane Totem << Tauren
+    .target Mull Thunderhorn
+    .isOnQuest 759
+step << Tauren
+    .goto Mulgore,47.52,63.58
+    >>Talk to |cRXP_FRIENDLY_Mull Thunderhorn|r in Bloodhoof Village
+    .accept 760 >>Accept Wildmane Cleansing << Tauren
+    .target Mull Thunderhorn
+    .isQuestTurnedIn 759
+    .maxlevel 15
+step
+    .goto Thunder Bluff,53.02,87.84
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Go to |cRXP_PICK_Incense Burner|r and do what the quest asks (Traditions of the Bluff)
+    .complete -97485,1
+    .complete -97485,2
+    .isOnQuest 97485
+    .maxlevel 15
+step
+    .goto Thunder Bluff,37.75,59.57
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
+    .turnin -744,1 >>Turn in Preparation for Ceremony
+    .target Eyahn Eagletalon
+step
+    .goto Thunder Bluff,38.00,55.90
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Eylah Sunhorn|r
+    .turnin -97485,1 >>Turn in Traditions of the Bluff
+    .target Eylah Sunhorn
+step
+    .goto Thunder Bluff,60.30,51.68
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin -99082 >>Turn in The High Chieftain
+    .target Cairne Bloodhoof
+step
+    .goto Thunder Bluff,60.30,51.68
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin 775 >>Turn in Journey into Thunder Bluff
+    .target Cairne Bloodhoof
+    .isOnQuest 775
+step << Tauren
+    .goto Mulgore,42.70,24.98
+    >>Next stop: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Cleanse the Wildmane Well (Wildmane Cleansing)
+    .complete -760,1
+    .use 5416
+    .isOnQuest 760
+    .maxlevel 15
 step << Tauren
     .goto Mulgore,47.52,63.58
     >>Next stop: |cRXP_PICK_Mulgore|r
@@ -2582,29 +3266,37 @@ step << Tauren
     .target Mull Thunderhorn
     .isQuestTurnedIn 760
 step
-    .goto Mulgore,46.67,63.38
+    .goto Mulgore,54.76,64.27
     >>Next stop: |cRXP_PICK_Mulgore|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .turnin -99080,1 >>Turn in Drive Them Out
-    .target Baine Bloodhoof
-step
-    .goto Mulgore,46.67,63.38
-    >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .accept 99082 >>Accept The High Chieftain
-    .target Baine Bloodhoof
-    .isQuestTurnedIn 99080
+    >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
+    .turnin -98427,1 >>Turn in Ceasing Operations
+    .target Morin Cloudstalker
+step << Tauren
+    .goto Thunder Bluff,78.62,28.56
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
+    .turnin -98435 >>Turn in Thunderhorn's Report << Tauren
+    .target Arch Druid Hamuul Runetotem
+    .isOnQuest 98435
 step
     .goto Mulgore,46.03,63.44
+    >>Next stop: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
     .turnin -770 >>Turn in The Demon Scarred Cloak
     .target Skorn Whitecloud
 step
     .goto Mulgore,46.03,63.44
+    >>Next stop: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step
     .goto Mulgore,46.03,63.44
+    >>Next stop: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Skorn Whitecloud|r in Bloodhoof Village
     .accept 861 >>Accept The Hunter's Way
     .target Skorn Whitecloud
@@ -2624,23 +3316,6 @@ step
     .accept 886 >>Accept The Barrens Oases
     .target Arch Druid Hamuul Runetotem
     *The Barrens Oases: keep it, you turn it in when you go to Tonga Runetotem in The Barrens
-step << Tauren
-    .goto Thunder Bluff,78.62,28.56
-    >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
-    .turnin -98435 >>Turn in Thunderhorn's Report << Tauren
-    .target Arch Druid Hamuul Runetotem
-    .isOnQuest 98435
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin -99082 >>Turn in The High Chieftain
-    .target Cairne Bloodhoof
-step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin 775 >>Turn in Journey into Thunder Bluff
-    .target Cairne Bloodhoof
-    .isOnQuest 775
 step
     .goto Thunder Bluff,61.54,80.92
     >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
@@ -2653,23 +3328,6 @@ step
     .target Melor Stonehoof
     *Sergra Darkthorn: keep it, you turn it in when you go to Sergra Darkthorn in The Barrens
     .isQuestTurnedIn 861
-step
-    .goto Thunder Bluff,53.02,87.84
-    >>Go to |cRXP_PICK_Incense Burner|r and do what the quest asks (Traditions of the Bluff)
-    .complete -97485,1
-    .complete -97485,2
-    .isOnQuest 97485
-    .maxlevel 15
-step
-    .goto Thunder Bluff,37.75,59.57
-    >>Talk to |cRXP_FRIENDLY_Eyahn Eagletalon|r
-    .turnin -744,1 >>Turn in Preparation for Ceremony
-    .target Eyahn Eagletalon
-step
-    .goto Thunder Bluff,38.00,55.90
-    >>Talk to |cRXP_FRIENDLY_Eylah Sunhorn|r
-    .turnin -97485,1 >>Turn in Traditions of the Bluff
-    .target Eylah Sunhorn
 step << Tauren
     .goto Thunder Bluff,45.77,55.84
     >>Talk to |cRXP_FRIENDLY_Ahanu|r
@@ -2743,25 +3401,36 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Tirisfal Glades,58.20,51.45
+    .goto Tirisfal Glades,59.45,52.40
     >>Start in: |cRXP_PICK_Tirisfal Glades|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The quests in this guide are for level 6 and up. If you're lower, do another zone of your level first|r
     .xp 6
-step
-    .goto Tirisfal Glades,58.20,51.45
-    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
-    .accept 426 >>Accept The Mills Overrun
-    .target Deathguard Dillinger
-    *Only if you have done A Putrid Task (404, in the 1-5 guide)
-    .isQuestTurnedIn 404
-    .maxlevel 13
 step
     .goto Tirisfal Glades,59.45,52.40
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .accept 367 >>Accept A New Plague
     .target Apothecary Johaan
     .maxlevel 11
+step
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
+    .accept 359 >>Accept Forsaken Duties
+    .target Magistrate Sevren
+    *Only if you have done Graverobbers (358, in the 1-5 guide)
+    .isQuestTurnedIn 358
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin 359 >>Turn in Forsaken Duties
+    .target Deathguard Linnea
+    .isOnQuest 359
+step
+    .goto Tirisfal Glades,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .accept 360 >>Accept Return to the Magistrate
+    .target Deathguard Linnea
+    .isQuestTurnedIn 359
 step
     .goto Tirisfal Glades,63.70,43.46
     >>Kill |cRXP_ENEMY_Decrepit Darkhound|r. Loot 5 |cRXP_LOOT_Darkhound Blood|r (A New Plague)
@@ -2772,10 +3441,9 @@ step
 step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
-    .accept 359 >>Accept Forsaken Duties
+    .turnin 360 >>Turn in Return to the Magistrate
     .target Magistrate Sevren
-    *Only if you have done Graverobbers (358, in the 1-5 guide)
-    .isQuestTurnedIn 358
+    .isOnQuest 360
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
@@ -2797,17 +3465,13 @@ step
     .isQuestTurnedIn 367
     .maxlevel 14
 step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin 359 >>Turn in Forsaken Duties
-    .target Deathguard Linnea
-    .isOnQuest 359
-step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .accept 360 >>Accept Return to the Magistrate
-    .target Deathguard Linnea
-    .isQuestTurnedIn 359
+    .goto Tirisfal Glades,58.20,51.45
+    >>Talk to |cRXP_FRIENDLY_Deathguard Dillinger|r in Brill
+    .accept 426 >>Accept The Mills Overrun
+    .target Deathguard Dillinger
+    *Only if you have done A Putrid Task (404, in the 1-5 guide)
+    .isQuestTurnedIn 404
+    .maxlevel 13
 step
     .goto Tirisfal Glades,51.52,67.59
     >>Kill 3 |cRXP_ENEMY_Scarlet Zealot|r (At War With The Scarlet Crusade)
@@ -2850,12 +3514,6 @@ step
     .turnin -426,1 >>Turn in The Mills Overrun
     .target Deathguard Dillinger
     .isOnQuest 426
-step
-    .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
-    .turnin 360 >>Turn in Return to the Magistrate
-    .target Magistrate Sevren
-    .isOnQuest 360
 step
     .goto Tirisfal Glades,60.59,51.76
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
@@ -3028,13 +3686,6 @@ step
     .isOnQuest 95314
     .maxlevel 15
 step
-    .goto Tirisfal Glades,32.60,65.81
-    >>Buy |cRXP_LOOT_Coarse Thread|r from |cRXP_FRIENDLY_Margaret Weaver|r (The Chill of Death)
-    .complete -375,2
-    .target Margaret Weaver
-    .isOnQuest 375
-    .maxlevel 13
-step
     .goto Tirisfal Glades,46.67,60.16
     >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 5 |cRXP_LOOT_Duskbat Pelt|r (The Chill of Death)
     >>Kill |cRXP_ENEMY_Vampiric Duskbat|r or |cRXP_ENEMY_Greater Duskbat|r. Loot 8 |cRXP_LOOT_Duskbat Wing Membrane|r (Hides for the Forsaken)
@@ -3054,18 +3705,56 @@ step
     .xp <14,1
     .maxlevel 16
 step
-    .goto Tirisfal Glades,57.44,48.85
-    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
-    .turnin -99142,1 >>Turn in Tomb Weed
-    .target Junior Apothecary Holland
-    .isOnQuest 99142
+    .goto Undercity,64.13,50.56
+    >>Next stop: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Buy |cRXP_LOOT_Coarse Thread|r from |cRXP_FRIENDLY_Daniel Bartlett|r, |cRXP_FRIENDLY_Millie Gregorian|r or |cRXP_FRIENDLY_Joseph Moore|r (The Chill of Death)
+    .complete -375,2
+    .target Daniel Bartlett
+    .target Millie Gregorian
+    .target Joseph Moore
+    .isOnQuest 375
+    .maxlevel 13
 step
-    .goto Tirisfal Glades,59.43,52.19
-    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r in Brill
-    .turnin -95314,1 >>Turn in That Shadowvale Green Elixir
-    .target Carolai Anise
+    .goto Tirisfal Glades,65.49,60.25
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin -356,1 >>Turn in Rear Guard Patrol
+    .target Deathguard Linnea
+step
+    .goto Tirisfal Glades,65.43,60.12
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Shelene Rhobart|r
+    .turnin -97558,1 >>Turn in Hides for the Forsaken
+    .target Shelene Rhobart
+step
+    .goto Tirisfal Glades,61.89,52.73
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
+    .turnin -375,1 >>Turn in The Chill of Death
+    .target Gretchen Dedmar
+step
+    .goto Tirisfal Glades,61.72,52.29
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
+    .turnin -362,1 >>Turn in The Haunted Mills
+    .turnin -354,1 >>Turn in Deaths in the Family
+    .target Coleman Farthing
+step
+    .goto Tirisfal Glades,61.72,52.29
+    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
+    .accept 355 >>Accept Speak with Sevren
+    .target Coleman Farthing
+    .isQuestTurnedIn 354
+    .isQuestTurnedIn 362
 step
     .goto Tirisfal Glades,59.45,52.40
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Apothecary Johaan|r in Brill
     .turnin -369,1 >>Turn in A New Plague
     .target Apothecary Johaan
@@ -3077,55 +3766,48 @@ step
     .isQuestTurnedIn 369
 step
     .goto Tirisfal Glades,60.59,51.76
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -371,1 >>Turn in At War With The Scarlet Crusade
     .target Executor Zygand
     .isOnQuest 371
 step
     .goto Tirisfal Glades,60.59,51.76
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -398,1 >>Turn in WANTED: Maggot Eye
     .target Executor Zygand
-step
-    .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
-    .turnin -354,1 >>Turn in Deaths in the Family
-    .turnin -362,1 >>Turn in The Haunted Mills
-    .target Coleman Farthing
-step
-    .goto Tirisfal Glades,61.72,52.29
-    >>Talk to |cRXP_FRIENDLY_Coleman Farthing|r in Brill, in the inn
-    .accept 355 >>Accept Speak with Sevren
-    .target Coleman Farthing
-    .isQuestTurnedIn 354
-    .isQuestTurnedIn 362
-step
-    .goto Tirisfal Glades,61.26,50.84
-    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
-    .turnin -355 >>Turn in Speak with Sevren
-    .target Magistrate Sevren
 step
     .goto Tirisfal Glades,61.94,51.40
     >>Talk to |cRXP_FRIENDLY_Captured Mountaineer|r in Brill, in the cellar of the tavern
     .turnin -492 >>Turn in A New Plague
     .target Captured Mountaineer
 step
-    .goto Tirisfal Glades,61.89,52.73
-    >>Talk to |cRXP_FRIENDLY_Gretchen Dedmar|r in Brill, upstairs in the inn
-    .turnin -375,1 >>Turn in The Chill of Death
-    .target Gretchen Dedmar
+    .goto Tirisfal Glades,61.26,50.84
+    >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
+    .turnin -355 >>Turn in Speak with Sevren
+    .target Magistrate Sevren
 step
-    .goto Tirisfal Glades,65.43,60.12
-    >>Talk to |cRXP_FRIENDLY_Shelene Rhobart|r
-    .turnin -97558,1 >>Turn in Hides for the Forsaken
-    .target Shelene Rhobart
+    .goto Tirisfal Glades,57.44,48.85
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Junior Apothecary Holland|r in Brill
+    .turnin -99142,1 >>Turn in Tomb Weed
+    .target Junior Apothecary Holland
+    .isOnQuest 99142
 step
-    .goto Tirisfal Glades,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin -356,1 >>Turn in Rear Guard Patrol
-    .target Deathguard Linnea
+    .goto Tirisfal Glades,59.43,52.19
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Carolai Anise|r in Brill
+    .turnin -95314,1 >>Turn in That Shadowvale Green Elixir
+    .target Carolai Anise
 step
     .goto Tirisfal Glades,59.45,52.40
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
     .xp 9
 step
@@ -3181,17 +3863,31 @@ step
     .isOnQuest 372
     .maxlevel 17
 step
+    .goto Undercity,84.07,17.45
+    >>Next stop: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
+    .turnin -411 >>Turn in The Prodigal Lich Returns
+    .target Bethor Iceshard
+    .isOnQuest 411
+step
     .goto Tirisfal Glades,60.59,51.76
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Executor Zygand|r in Brill
     .turnin -372,1 >>Turn in At War With The Scarlet Crusade
     .target Executor Zygand
     .isOnQuest 372
 step
     .goto Tirisfal Glades,61.50,53.50
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
     .xp 10
 step
     .goto Tirisfal Glades,61.50,53.50
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Deathguard Terrence|r in Brill
     .accept 96895 >>Accept The Argent Emissary
     .target Deathguard Terrence
@@ -3388,21 +4084,13 @@ step << Undead
     *Return to Podrig: keep it, you turn it in when you go to Deathguard Podrig in Silverpine Forest
     .isQuestTurnedIn 6322
 step
+    #label travel1
     .goto Undercity,70.03,47.31
     >>Next stop: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Glix Xizzix|r
     .turnin -98545 >>Turn in Leonid's Letter
     .target Glix Xizzix
-step
-    #label travel1
-    .goto Undercity,84.07,17.45
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Bethor Iceshard|r in the Magic Quarter
-    .turnin -411 >>Turn in The Prodigal Lich Returns
-    .target Bethor Iceshard
-    .isOnQuest 411
 ]])
 
 -- Source: guides/horde/zones/06_10_Zephras_Isle.txt
@@ -4316,629 +5004,6 @@ step
     .target Ayessa Dawnsinger
     *The Earthen Ring: keep it, you turn it in when you go to Alaana Stormwalker in Mulgore
     .isQuestTurnedIn 93090
-]])
-
--- Source: guides/horde/zones/08_10_Durotar.txt
-RXPGuides.RegisterGuide([[
-#forever
-#version 1
-#group FGA Zone Leveling
-#subgroup Level 06-10
-<< Horde
-#name 08-10 Durotar (H)
-#displayname 8-10 Durotar
-#next 09-10 The Barrens (H)
-
-step
-    #completewith travel1
-    .goto Tirisfal Glades,61.78,59.18,-1
-    .goto Stranglethorn Vale,31.43,29.91,-1
-    .goto Stranglethorn Vale,25.90,73.10,-1
-    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
-    +I'm in Kalimdor
-step
-    .goto Durotar,55.28,75.49
-    >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>|cRXP_WARN_The quests in this guide are for level 8 and up. If you're lower, do another zone of your level first|r
-    .xp 8
-step
-    .goto Durotar,55.28,75.49
-    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r in Sen'jin Village
-    .accept 97223 >>Accept Bloodtalon Matriarch
-    .target Xar'Ti
-    .maxlevel 14
-step
-    .goto Durotar,55.94,74.39
-    >>Talk to |cRXP_FRIENDLY_Master Vornal|r in Sen'jin Village
-    .accept 97225 >>Accept Forgotten Loa Idols
-    .target Master Vornal
-    .maxlevel 14
-step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .accept 808 >>Accept Minshina's Skull
-    .target Master Gadrin
-    .maxlevel 14
-step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .accept 826 >>Accept Zalazane
-    .target Master Gadrin
-    .maxlevel 15
-step
-    .goto Durotar,65.56,84.74
-    >>In the Echo Isles: Open |cRXP_PICK_Forgotten Loa Idol|r. Loot 8 |cRXP_LOOT_Forgotten Loa Idol|r (Forgotten Loa Idols)
-    .complete -97225,1
-    .isOnQuest 97225
-    .maxlevel 14
-step
-    .goto Durotar,67.44,87.82
-    >>In the circle of power on the Echo Isles: Open |cRXP_PICK_Imprisoned Darkspear|r. Loot |cRXP_LOOT_Minshina's Skull|r (Minshina's Skull)
-    .complete -808,1
-    .isOnQuest 808
-    .maxlevel 14
-step
-    .goto Durotar,67.55,87.81
-    >>Kill |cRXP_ENEMY_Zalazane|r. Loot |cRXP_LOOT_Zalazane's Head|r (Zalazane)
-    >>Kill 8 |cRXP_ENEMY_Voodoo Troll|r (Zalazane)
-    *Zalazane has more parts after this
-    +Done here
-    .mob Zalazane
-    .mob Voodoo Troll
-    .isOnQuest 826
-    .maxlevel 15
-step
-    .goto Durotar,67.14,84.99
-    >>Kill 8 |cRXP_ENEMY_Hexed Troll|r (Zalazane)
-    .complete -826,1
-    .complete -826,2
-    .complete -826,3
-    .mob Hexed Troll
-    .isOnQuest 826
-    .maxlevel 15
-step
-    .goto Durotar,52.24,43.15
-    >>Start in: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .accept 99048 >>Accept A Missing Hand
-    .target Orgnil Soulscar
-step
-    .goto Durotar,58.60,45.60
-    >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
-    .turnin 99048 >>Turn in A Missing Hand
-    .target Heglan Shadeeye
-step
-    .goto Durotar,58.60,45.60
-    >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
-    .accept 99049 >>Accept Threat from Below
-    .target Heglan Shadeeye
-    .maxlevel 14
-step
-    .goto Durotar,60.11,44.80
-    >>Open |cRXP_PICK_Weapon Piece|r. Loot |cRXP_LOOT_Broken Bone Trident|r (Threat from Below)
-    >>Open |cRXP_PICK_Strange Debris|r. Loot |cRXP_LOOT_Banner Scrap|r (Threat from Below)
-    >>Open |cRXP_PICK_Abandoned Dagger|r. Loot |cRXP_LOOT_Orcish Dagger|r (Threat from Below)
-    .complete -99049,3
-    .complete -99049,2
-    .complete -99049,1
-    .isOnQuest 99049
-    .maxlevel 14
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .turnin -99049,1 >>Turn in Threat from Below
-    .target Orgnil Soulscar
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .accept 99051 >>Accept Threat from Below
-    .target Orgnil Soulscar
-    .isQuestTurnedIn 99049
-    .maxlevel 16
-step
-    .goto Durotar,58.38,26.21
-    >>Kill |cRXP_ENEMY_Spitelash Scout|r or |cRXP_ENEMY_Spitelash Attendant|r. Loot 9 |cRXP_LOOT_Naga Spinefin|r (Threat from Below)
-    .complete -99051,1
-    .mob Spitelash Scout
-    .mob Spitelash Attendant
-    .isOnQuest 99051
-    .maxlevel 16
-step
-    .goto Durotar,52.24,21.77
-    >>Kill |cRXP_ENEMY_Dustwind Storm Witch|r or |cRXP_ENEMY_Dustwind Eggtender|r until you get |cRXP_LOOT_Dull Storm Orb|r, then use it to start the quest
-    .mob Dustwind Storm Witch
-    .mob Dustwind Eggtender
-    .collect 277661,1,97281
-    .use 277661
-    .accept 97281 >>Accept A Simmering Storm
-    .maxlevel 16
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .accept 834 >>Accept Winds in the Desert
-    .target Rezlak
-    .maxlevel 14
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .turnin -97281 >>Turn in A Simmering Storm
-    .target Rezlak
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .accept 97282 >>Accept Stormy Potential
-    .target Rezlak
-    .isQuestTurnedIn 97281
-    .maxlevel 15
-step
-    .goto Durotar,41.54,18.60
-    >>Talk to |cRXP_FRIENDLY_Rhinag|r
-    .accept 812 >>Accept Need for a Cure
-    .target Rhinag
-    .maxlevel 14
-step
-    .goto Durotar,39.63,28.11
-    >>Kill |cRXP_ENEMY_Thunder Lizard|r, |cRXP_ENEMY_Lightning Hide|r or |cRXP_ENEMY_Halikor|r (elite, bring help). Loot 5 |cRXP_LOOT_Charged Thunder Lizard Organ|r (Stormy Potential)
-    .complete -97282,1
-    .mob Thunder Lizard
-    .mob Lightning Hide
-    .mob Halikor
-    .isOnQuest 97282
-    .maxlevel 15
-step
-    .goto Durotar,43.10,30.24
-    >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
-    .accept 816 >>Accept Lost But Not Forgotten
-    .target Misha Tor'kren
-    .maxlevel 16
-step
-    .goto Durotar,48.14,32.03
-    >>Open |cRXP_PICK_Stolen Supply Sack|r. Loot 5 |cRXP_LOOT_Sack of Supplies|r (Winds in the Desert)
-    .complete -834,1
-    .isOnQuest 834
-    .maxlevel 14
-step
-    .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
-    .accept 815 >>Accept Break a Few Eggs
-    .target Cook Torka
-    .maxlevel 13
-step
-    .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
-    .accept 837 >>Accept Encroachment
-    .target Gar'Thok
-    .maxlevel 15
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .turnin -99051,1 >>Turn in Threat from Below
-    .target Orgnil Soulscar
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .accept 99052 >>Accept Threat from Below
-    .target Orgnil Soulscar
-    .isQuestTurnedIn 99051
-    .maxlevel 16
-step
-    .goto Durotar,68.81,71.78
-    >>Kill |cRXP_ENEMY_Bloodtalon Matriarch|r. Loot |cRXP_LOOT_Bloodtalon Matriarch Eggs|r (Bloodtalon Matriarch)
-    >>Open |cRXP_PICK_Taillasher Eggs|r. Loot 3 |cRXP_LOOT_Taillasher Egg|r (Break a Few Eggs)
-    .complete -97223,1
-    .complete -815,1
-    .mob Bloodtalon Matriarch
-    .isOnQuest 97223,815
-    .maxlevel 13
-step
-    .goto Durotar,68.81,71.78
-    >>Kill |cRXP_ENEMY_Bloodtalon Matriarch|r. Loot |cRXP_LOOT_Bloodtalon Matriarch Eggs|r (Bloodtalon Matriarch)
-    .complete -97223,1
-    .mob Bloodtalon Matriarch
-    .isOnQuest 97223
-    .xp <14,1
-    .maxlevel 14
-step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin -808,1 >>Turn in Minshina's Skull
-    .turnin -826,1 >>Turn in Zalazane
-    .turnin -97225,1 >>Turn in Forgotten Loa Idols
-    .target Master Gadrin
-step
-    .goto Durotar,55.28,75.49
-    >>Talk to |cRXP_FRIENDLY_Xar'Ti|r in Sen'jin Village
-    .turnin -97223,1 >>Turn in Bloodtalon Matriarch
-    .target Xar'Ti
-step
-    .goto Durotar,46.40,49.00
-    >>Kill 4 |cRXP_ENEMY_Razormane Scout|r (Encroachment)
-    >>Kill 4 |cRXP_ENEMY_Razormane Quilboar|r (Encroachment)
-    .complete -837,2
-    .complete -837,1
-    .mob Razormane Scout
-    .mob Razormane Quilboar
-    .isOnQuest 837
-    .maxlevel 15
-step
-    .goto Durotar,34.14,46.04
-    >>Kill |cRXP_ENEMY_Dreadmaw Crocolisk|r. Loot |cRXP_LOOT_Kron's Amulet|r (Lost But Not Forgotten)
-    .complete -816,1
-    .mob Dreadmaw Crocolisk
-    .isOnQuest 816
-    .maxlevel 16
-step
-    .goto Durotar,43.00,39.40
-    >>Kill 4 |cRXP_ENEMY_Razormane Dustrunner|r (Encroachment)
-    >>Kill 4 |cRXP_ENEMY_Razormane Battleguard|r (Encroachment)
-    .complete -837,3
-    .complete -837,4
-    .mob Razormane Dustrunner
-    .mob Razormane Battleguard
-    .isOnQuest 837
-    .maxlevel 15
-step
-    .goto Durotar,43.10,30.24
-    >>Talk to |cRXP_FRIENDLY_Misha Tor'kren|r
-    .turnin -816,1 >>Turn in Lost But Not Forgotten
-    .target Misha Tor'kren
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .turnin -97282,1 >>Turn in Stormy Potential
-    .turnin -834,1 >>Turn in Winds in the Desert
-    .target Rezlak
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .accept 835 >>Accept Securing the Lines
-    .target Rezlak
-    .isQuestTurnedIn 834
-    .maxlevel 16
-step
-    .goto Durotar,52.81,24.29
-    >>Kill 12 |cRXP_ENEMY_Dustwind Savage|r (Securing the Lines)
-    .complete -835,1
-    .mob Dustwind Savage
-    .isOnQuest 835
-    .maxlevel 16
-step
-    .goto Durotar,59.22,17.60
-    >>Along Durotar's north coast: Kill |cRXP_ENEMY_Aggor the Young|r (elite, bring help). Loot |cRXP_LOOT_Aggor's Belt|r (Threat from Below)
-    .complete -99052,1
-    .mob Aggor the Young
-    .isOnQuest 99052
-    .maxlevel 16
-step
-    .goto Durotar,52.01,21.41
-    >>Kill 8 |cRXP_ENEMY_Dustwind Storm Witch|r (Securing the Lines)
-    .complete -835,2
-    .mob Dustwind Storm Witch
-    .isOnQuest 835
-    .maxlevel 16
-step
-    .goto Durotar,46.37,22.94
-    >>Talk to |cRXP_FRIENDLY_Rezlak|r
-    .turnin -835,1 >>Turn in Securing the Lines
-    .target Rezlak
-step
-    .goto Durotar,51.11,42.45
-    >>Talk to |cRXP_FRIENDLY_Cook Torka|r in Razor Hill
-    .turnin -815,1 >>Turn in Break a Few Eggs
-    .target Cook Torka
-step
-    .goto Durotar,51.95,43.50
-    >>Talk to |cRXP_FRIENDLY_Gar'Thok|r in Razor Hill, upstairs
-    .turnin -837,1 >>Turn in Encroachment
-    .target Gar'Thok
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .turnin -99052,1 >>Turn in Threat from Below
-    .target Orgnil Soulscar
-step
-    .goto Durotar,52.24,43.15
-    >>|cRXP_WARN_The next quests are for level 9 and up. If you're lower, do another zone of your level first|r
-    .xp 9
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .accept 806 >>Accept Dark Storms
-    .target Orgnil Soulscar
-    *Only if you have done Report to Orgnil (823, in the 1-5 guide)
-    .isQuestTurnedIn 823
-    .maxlevel 17
-step
-    .goto Orgrimmar,47.24,53.58
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Get |cRXP_LOOT_Venomtail Antidote|r from |cRXP_FRIENDLY_Kor'ghan|r. You may have to buy it or do something for it (Need for a Cure)
-    .complete -812,1
-    .target Kor'ghan
-    .isOnQuest 812
-    .maxlevel 14
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .accept 5726 >>Accept Hidden Enemies
-    .target Thrall
-    *Hidden Enemies: needed for quests in Ragefire Chasm
-    .maxlevel 17
-step
-    .goto Durotar,41.54,18.60
-    >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Rhinag|r
-    .turnin -812,1 >>Turn in Need for a Cure
-    .target Rhinag
-step
-    .goto Durotar,42.12,26.66
-    >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Kill |cRXP_ENEMY_Fizzle Darkstorm|r. Loot |cRXP_LOOT_Fizzle's Claw|r (Dark Storms)
-    .complete -806,1
-    .mob Fizzle Darkstorm
-    .isOnQuest 806
-    .maxlevel 17
-step
-    .goto Durotar,40.68,30.13
-    >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Kill |cRXP_ENEMY_Halikor|r (elite, bring help) until you get |cRXP_LOOT_Halikor's Hoof|r, then use it to start the quest
-    .mob Halikor
-    .collect 275723,1,96877
-    .use 275723
-    .accept 96877 >>Accept Halikor's Hoof
-    .maxlevel 17
-step
-    .goto Durotar,52.24,43.15
-    >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .turnin -806,1 >>Turn in Dark Storms
-    .target Orgnil Soulscar
-    .isOnQuest 806
-step
-    .goto Durotar,52.24,43.15
-    >>Talk to |cRXP_FRIENDLY_Orgnil Soulscar|r in Razor Hill
-    .accept 828 >>Accept Margoz
-    .target Orgnil Soulscar
-    .isQuestTurnedIn 806
-step
-    .goto Durotar,56.41,20.04
-    >>Talk to |cRXP_FRIENDLY_Margoz|r
-    .turnin -828 >>Turn in Margoz
-    .target Margoz
-    .isOnQuest 828
-step
-    .goto Durotar,56.41,20.04
-    >>Talk to |cRXP_FRIENDLY_Margoz|r
-    .accept 827 >>Accept Skull Rock
-    .target Margoz
-    .isQuestTurnedIn 828
-    .maxlevel 17
-step
-    .goto Durotar,52.41,26.80
-    >>In Skull Rock: Kill |cRXP_ENEMY_Burning Blade Thug|r, |cRXP_ENEMY_Burning Blade Neophyte|r or |cRXP_ENEMY_Burning Blade Cultist|r. Loot |cRXP_LOOT_Searing Collar|r (Skull Rock)
-    .complete -827,1
-    .mob Burning Blade Thug
-    .mob Burning Blade Neophyte
-    .mob Burning Blade Cultist
-    .isOnQuest 827
-    .maxlevel 17
-step
-    .goto Durotar,56.41,20.04
-    >>Talk to |cRXP_FRIENDLY_Margoz|r
-    .turnin -827,1 >>Turn in Skull Rock
-    .target Margoz
-    .isOnQuest 827
-step
-    .goto Durotar,56.41,20.04
-    >>Talk to |cRXP_FRIENDLY_Margoz|r
-    .accept 829 >>Accept Neeru Fireblade
-    .target Margoz
-    .isQuestTurnedIn 827
-step
-    .goto Durotar,53.08,9.40
-    >>Kill |cRXP_ENEMY_Burning Blade Fanatic|r or |cRXP_ENEMY_Burning Blade Apprentice|r. Loot |cRXP_LOOT_Lieutenant's Insignia|r (Hidden Enemies)
-    .complete -5726,1
-    .mob Burning Blade Fanatic
-    .mob Burning Blade Apprentice
-    .isOnQuest 5726
-    .maxlevel 17
-step
-    .goto Durotar,52.61,8.82
-    >>Kill |cRXP_ENEMY_Gazz'uz|r until you get |cRXP_LOOT_Eye of Burning Shadow|r, then use it to start the quest
-    .mob Gazz'uz
-    .collect 4903,1,832
-    .use 4903
-    .accept 832 >>Accept Burning Shadows
-    .maxlevel 17
-step
-    .goto Orgrimmar,63.28,44.75
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Kamari|r
-    .turnin -96877 >>Turn in Halikor's Hoof
-    .target Kamari
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin -5726,1 >>Turn in Hidden Enemies
-    .target Thrall
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .accept 5727 >>Accept Hidden Enemies
-    .target Thrall
-    *Hidden Enemies: needed for quests in Ragefire Chasm
-    .isQuestTurnedIn 5726
-step
-    .goto Orgrimmar,49.47,50.59
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .turnin -832 >>Turn in Burning Shadows
-    .target Neeru Fireblade
-step
-    .goto Orgrimmar,49.47,50.59
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .turnin -829 >>Turn in Neeru Fireblade
-    .target Neeru Fireblade
-    .isOnQuest 829
-step
-    .goto Orgrimmar,49.47,50.59
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r or do what the quest asks there (Hidden Enemies)
-    .complete -5727,1
-    .use 14544
-    .target Neeru Fireblade
-    .isOnQuest 5727
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin -5727 >>Turn in Hidden Enemies
-    .target Thrall
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>|cRXP_WARN_The next quests are for level 10 and up. If you're lower, do another zone of your level first|r
-    .xp 10
-step << Skyborne
-    .goto Orgrimmar,31.73,37.82
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin -95350,1 >>Turn in Welcome to Azeroth if you have it << Skyborne
-    .target Thrall
-    .isOnQuest 95350
-step << Skyborne
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .accept 98024 >>Accept Journey to the Crossroads << Skyborne
-    .target Thrall
-    *Journey to the Crossroads: keep it, you turn it in when you go to Thork in The Barrens
-    *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
-    .isQuestTurnedIn 95350
-step << Skyborne
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .accept 93739 >>Accept Exploring the Horde << Skyborne
-    .target Thrall
-    *Only if you have done Welcome to Azeroth (95350, starts in Mulgore)
-    .isQuestTurnedIn 95350
-step << Skyborne
-    .goto Orgrimmar,32.30,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r or do what the quest asks there (Exploring the Horde)
-    >>Talk to |cRXP_FRIENDLY_Vol'jin|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,1
-    .complete 93739,2
-    .target Nazgrel
-    .target Vol'jin
-    .isOnQuest 93739
-step
-    .goto Orgrimmar,49.47,50.59
-    >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
-    .accept 809 >>Accept Ak'Zeloth
-    .target Neeru Fireblade
-    *Ak'Zeloth: keep it, you turn it in when you go to Ak'Zeloth in The Barrens
-    .isQuestTurnedIn 829
-step << Orc/Troll
-    .goto Orgrimmar,54.10,68.41
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .turnin -6384,1 >>Turn in Ride to Orgrimmar if you have it << Orc/Troll
-    .target Innkeeper Gryshka
-    .isOnQuest 6384
-step << Orc/Troll
-    .goto Orgrimmar,54.10,68.41
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .accept 6385 >>Accept Doras the Wind Rider Master << Orc/Troll
-    .target Innkeeper Gryshka
-    *Only if you have done Ride to Orgrimmar (6384, starts in The Barrens)
-    .isQuestTurnedIn 6384
-step << Orc/Troll
-    .goto Orgrimmar,45.12,63.89
-    >>Talk to |cRXP_FRIENDLY_Doras|r
-    .turnin 6385 >>Turn in Doras the Wind Rider Master << Orc/Troll
-    .target Doras
-    .isOnQuest 6385
-step << Orc/Troll
-    .goto Orgrimmar,45.12,63.89
-    >>Talk to |cRXP_FRIENDLY_Doras|r
-    .accept 6386 >>Accept Return to the Crossroads << Orc/Troll
-    .target Doras
-    *Return to the Crossroads: keep it, you turn it in when you go to Zargh in The Barrens
-    .isQuestTurnedIn 6385
-step
-    #label travel1
-    .goto Durotar,50.84,43.59
-    >>Next stop: |cRXP_PICK_Durotar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Takrin Pathseeker|r in Razor Hill
-    .accept 840 >>Accept Conscript of the Horde
-    .target Takrin Pathseeker
-    *Conscript of the Horde: keep it, you turn it in when you go to Kargal Battlescar in The Barrens
-step << Skyborne
-    #completewith travel2
-    .goto Tirisfal Glades,61.78,59.18,-1
-    .goto Stranglethorn Vale,31.43,29.91,-1
-    .goto Stranglethorn Vale,25.90,73.10,-1
-    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
-    +I'm in Kalimdor
-step << Skyborne
-    #label travel2
-    .goto Thunder Bluff,60.30,51.68
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,3
-    .target Cairne Bloodhoof
-    .isOnQuest 93739
-step << Skyborne
-    #completewith travel3
-    .goto Durotar,50.80,13.79,-1
-    .goto The Barrens,63.70,38.60,-1
-    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
-    +I'm in the Eastern Kingdoms
-step << Skyborne
-    #label travel3
-    .goto Undercity,58.05,91.79
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,4
-    .target Lady Sylvanas Windrunner
-    .isOnQuest 93739
-step << Skyborne
-    #completewith travel4
-    .goto Tirisfal Glades,61.78,59.18,-1
-    .goto Stranglethorn Vale,31.43,29.91,-1
-    .goto Stranglethorn Vale,25.90,73.10,-1
-    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
-    +I'm in Kalimdor
-step << Skyborne
-    #label travel4
-    .goto Orgrimmar,31.73,37.82
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 93739 >>Turn in Exploring the Horde << Skyborne
-    .target Thrall
-    .isOnQuest 93739
 ]])
 
 -- Source: guides/horde/zones/09_10_Silverpine_Forest.txt
@@ -6691,32 +6756,49 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    .goto Mulgore,51.25,24.82
-    >>Start in: |cRXP_PICK_Mulgore|r
+    .goto Thunder Bluff,60.30,51.68
+    >>Start in: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>|cRXP_WARN_The quests in this guide are for level 11 and up. If you're lower, do another zone of your level first|r
     .xp 11
 step
-    .goto Mulgore,51.25,24.82
-    >>Start in: |cRXP_PICK_Mulgore|r
+    .goto Thunder Bluff,60.30,51.68
+    >>Start in: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *The Elder Crone: from Seereth Stonebreak in The Barrens
     +On my way
 step
-    .goto Thunder Bluff,22.81,20.89
+    .goto Thunder Bluff,60.30,51.68
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .accept 776 >>Accept Rites of the Earthmother
+    .target Cairne Bloodhoof
+    *Only if you have done Journey into Thunder Bluff (775, in the 6-10 guide)
+    .isQuestTurnedIn 775
+    .maxlevel 20
+step
+    .goto Mulgore,51.25,24.82
+    >>Next stop: |cRXP_PICK_Mulgore|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
+    .complete -776,1
+    .mob Arra'chea
+    .isOnQuest 776
+    .maxlevel 20
+step
+    .goto Thunder Bluff,60.30,51.68
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
+    .turnin -776,1 >>Turn in Rites of the Earthmother
+    .target Cairne Bloodhoof
+    .isOnQuest 776
+step
+    .goto Thunder Bluff,27.20,24.40
     >>Next stop: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>|cRXP_WARN_The next quests are for level 12 and up. If you're lower, do another zone of your level first|r
     .xp 12
-step
-    .goto Thunder Bluff,22.81,20.89
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
-    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
-    .target Apothecary Zamah
-    .isOnQuest 853
 step
     .goto Thunder Bluff,27.20,24.40
     >>Next stop: |cRXP_PICK_Thunder Bluff|r
@@ -6726,13 +6808,11 @@ step
     .target Clarice Foster
     *Until Death Do Us Part: keep it, you turn it in when you go to Yuriv's Tombstone in Silverpine Forest
 step
-    .goto Thunder Bluff,60.30,51.68
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .accept 776 >>Accept Rites of the Earthmother
-    .target Cairne Bloodhoof
-    *Only if you have done Journey into Thunder Bluff (775, in the 6-10 guide)
-    .isQuestTurnedIn 775
-    .maxlevel 20
+    .goto Thunder Bluff,22.81,20.89
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
+    .turnin -853,1 >>Turn in Apothecary Zamah if you have it
+    .target Apothecary Zamah
+    .isOnQuest 853
 step
     .goto Thunder Bluff,70.14,29.52
     >>Talk to |cRXP_FRIENDLY_Rahauro|r
@@ -6749,18 +6829,7 @@ step
     *Searching for the Lost Satchel: keep it, you turn it in when you go to Maur Grimtotem in Ragefire Chasm
     *Searching for the Lost Satchel: done inside Ragefire Chasm. Pick it up now, finish it with a group
 step
-    .goto Mulgore,51.25,24.82
-    >>Next stop: |cRXP_PICK_Mulgore|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Kill |cRXP_ENEMY_Arra'chea|r. Loot |cRXP_LOOT_Horn of Arra'chea|r (Rites of the Earthmother)
-    .complete -776,1
-    .mob Arra'chea
-    .isOnQuest 776
-    .maxlevel 20
-step
     .goto Thunder Bluff,78.62,28.56
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .turnin -1489,1 >>Turn in Hamuul Runetotem if you have it
     .target Arch Druid Hamuul Runetotem
@@ -6774,14 +6843,6 @@ step
     *Only if you have done Hamuul Runetotem (1489, starts in The Barrens)
     .isQuestTurnedIn 1489
 step
-    .goto Thunder Bluff,60.30,51.68
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin -776,1 >>Turn in Rites of the Earthmother
-    .target Cairne Bloodhoof
-    .isOnQuest 776
-step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
     .turnin 1490 >>Turn in Nara Wildmane
@@ -6789,16 +6850,8 @@ step
     .isOnQuest 1490
 step
     .goto Thunder Bluff,75.65,31.61
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
     .xp 15
-step
-    .goto Thunder Bluff,75.65,31.61
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
-    .xp 20
 step
     .goto Thunder Bluff,75.65,31.61
     >>Talk to |cRXP_FRIENDLY_Nara Wildmane|r
@@ -6809,13 +6862,10 @@ step
     .maxlevel 28
 step
     .goto Thunder Bluff,69.85,30.91
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
     .turnin -1063,1 >>Turn in The Elder Crone if you have it
-    .turnin -5062,1 >>Turn in Sacred Fire if you have it
     .target Magatha Grimtotem
-    .isOnQuest 1063,5062
+    .isOnQuest 1063
 step
     .goto Thunder Bluff,69.85,30.91
     >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
@@ -6823,14 +6873,6 @@ step
     .target Magatha Grimtotem
     *Only if you have done The Elder Crone (1063, starts in The Barrens)
     .isQuestTurnedIn 1063
-step
-    .goto Thunder Bluff,44.33,58.76
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Bluff Runner Windstrider|r
-    .accept 742 >>Accept The Ashenvale Hunt
-    .target Bluff Runner Windstrider
-    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
 step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
@@ -6845,12 +6887,28 @@ step
     *Journey to Tarren Mill: keep it, you turn it in when you go to Apothecary Lydon in Hillsbrad Foothills
     .isQuestTurnedIn 1064
 step
-    #label travel1
+    .goto Thunder Bluff,22.81,20.89
+    >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
+    .xp 20
+step
     .goto Thunder Bluff,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
     .turnin -1067,1 >>Turn in Return to Thunder Bluff if you have it
     .target Apothecary Zamah
     .isOnQuest 1067
+step
+    .goto Thunder Bluff,44.33,58.76
+    >>Talk to |cRXP_FRIENDLY_Bluff Runner Windstrider|r
+    .accept 742 >>Accept The Ashenvale Hunt
+    .target Bluff Runner Windstrider
+    *The Ashenvale Hunt: keep it, you turn it in when you go to Senani Thunderheart in Ashenvale
+step
+    #label travel1
+    .goto Thunder Bluff,69.85,30.91
+    >>Talk to |cRXP_FRIENDLY_Magatha Grimtotem|r
+    .turnin -5062,1 >>Turn in Sacred Fire if you have it
+    .target Magatha Grimtotem
+    .isOnQuest 5062
 ]])
 
 -- Source: guides/horde/zones/12_15_Tirisfal_Glades.txt
@@ -6989,15 +7047,22 @@ step
     .goto Orgrimmar,31.73,37.82
     >>Start in: |cRXP_PICK_Orgrimmar|r
     >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
-    .xp 14
+    >>|cRXP_WARN_The quests in this guide are for level 12 and up. If you're lower, do another zone of your level first|r
+    .xp 12
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Start in: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rilli Greasygob: from Wenikee Boltbucket in The Barrens
+    +On my way
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 5728 >>Accept Hidden Enemies
     .target Thrall
     *Hidden Enemies: done inside Ragefire Chasm. Pick it up now, finish it with a group
-    *Only if you have done Hidden Enemies (5727, in the 8-10 guide)
+    *Only if you have done Hidden Enemies (5727, in the 6-10 guide)
     .isQuestTurnedIn 5727
     .maxlevel 22
 step
@@ -7006,14 +7071,6 @@ step
     .accept 5729 >>Accept Hidden Enemies
     .target Thrall
     .isQuestTurnedIn 5728
-step
-    .goto Orgrimmar,38.93,38.40
-    >>Start in: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
-    .accept 1061 >>Accept The Spirits of Stonetalon
-    .target Zor Lonetree
-    *The Spirits of Stonetalon: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
 step
     .goto Orgrimmar,49.47,50.59
     >>Talk to |cRXP_FRIENDLY_Neeru Fireblade|r
@@ -7051,38 +7108,11 @@ step
     .target Kor'geld
     .maxlevel 21
 step
-    .goto Orgrimmar,76.52,24.41
-    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
-    .turnin -3923,1 >>Turn in Rilli Greasygob if you have it
-    .target Rilli Greasygob
-    .isOnQuest 3923
-step
-    .goto Orgrimmar,76.52,24.41
-    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
-    .accept 3924 >>Accept Samophlange Manual
-    .target Rilli Greasygob
-    *Only if you have done Rilli Greasygob (3923, starts in The Barrens)
-    .isQuestTurnedIn 3923
-    .maxlevel 25
-step
-    .goto Orgrimmar,76.52,24.41
-    >>Get |cRXP_LOOT_Samophlange Manual|r. Check the quest log for where (Samophlange Manual)
-    *The arrow points to your next stop
-    .complete -3924,1
-    .isOnQuest 3924
-    .maxlevel 25
-step
-    .goto Orgrimmar,76.52,24.41
-    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
-    .turnin -3924,1 >>Turn in Samophlange Manual
-    .target Rilli Greasygob
-    .isOnQuest 3924
-step
-    .goto Orgrimmar,70.44,29.91
-    >>Open |cRXP_PICK_Speargrass|r. Loot |cRXP_LOOT_Speargrass Cuttings|r (Yelmak's Medley)
+    .goto Orgrimmar,69.65,31.10
     >>Open |cRXP_PICK_Cattail|r. Loot |cRXP_LOOT_Handful of Cattails|r (Yelmak's Medley)
-    .complete -97242,2
+    >>Open |cRXP_PICK_Speargrass|r. Loot |cRXP_LOOT_Speargrass Cuttings|r (Yelmak's Medley)
     .complete -97242,1
+    .complete -97242,2
     .isOnQuest 97242
     .maxlevel 21
 step
@@ -7129,6 +7159,43 @@ step
     .turnin -5730 >>Turn in Hidden Enemies
     .target Thrall
     .isOnQuest 5730
+step
+    .goto Orgrimmar,38.93,38.40
+    >>|cRXP_WARN_The next quests are for level 14 and up. If you're lower, do another zone of your level first|r
+    .xp 14
+step
+    .goto Orgrimmar,38.93,38.40
+    >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
+    .accept 1061 >>Accept The Spirits of Stonetalon
+    .target Zor Lonetree
+    *The Spirits of Stonetalon: keep it, you turn it in when you go to Seereth Stonebreak in The Barrens
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
+    .turnin -3923,1 >>Turn in Rilli Greasygob if you have it
+    .target Rilli Greasygob
+    .isOnQuest 3923
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
+    .accept 3924 >>Accept Samophlange Manual
+    .target Rilli Greasygob
+    *Only if you have done Rilli Greasygob (3923, starts in The Barrens)
+    .isQuestTurnedIn 3923
+    .maxlevel 25
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Get |cRXP_LOOT_Samophlange Manual|r. Check the quest log for where (Samophlange Manual)
+    *The arrow points to your next stop
+    .complete -3924,1
+    .isOnQuest 3924
+    .maxlevel 25
+step
+    .goto Orgrimmar,76.52,24.41
+    >>Talk to |cRXP_FRIENDLY_Rilli Greasygob|r
+    .turnin -3924,1 >>Turn in Samophlange Manual
+    .target Rilli Greasygob
+    .isOnQuest 3924
 step
     .goto Orgrimmar,37.68,75.16
     >>|cRXP_WARN_The next quests are for level 20 and up. If you're lower, do another zone of your level first|r
@@ -8300,82 +8367,20 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Tirisfal Glades,59.41,52.30
-    >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    .goto Undercity,58.08,89.51
+    >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The quests in this guide are for level 17 and up. If you're lower, do another zone of your level first|r
     .xp 17
 step
-    .goto Tirisfal Glades,59.41,52.30
-    >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    .goto Undercity,58.08,89.51
+    >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *A Recipe For Death: from Apothecary Renferrel in Silverpine Forest
     +On my way
 step
-    .goto Tirisfal Glades,59.41,52.30
-    >>Click |cRXP_PICK_Apothecary Society Primer|r
-    .accept 79095 >>Accept The Apothecary's Metaphysical Primer
-    .maxlevel 26
-step
-    .goto Tirisfal Glades,59.41,52.30
-    >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
-    .complete -79095,1
-    .isOnQuest 79095
-    .maxlevel 26
-step
-    .goto Tirisfal Glades,65.25,60.20
-    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
-    .accept 92422 >>Accept The Wrath of Rath'mael
-    .target Deathguard Kristof
-    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
-    *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
-    .isQuestTurnedIn 99156
-    .maxlevel 28
-step
-    .goto Undercity,73.40,33.00
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 79094 >>Accept The Lessons of Ta'zo
-    .target Owen Thadd
-    .maxlevel 26
-step
-    #label travel1
-    .goto Undercity,73.40,33.00
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin -79095,1 >>Turn in The Apothecary's Metaphysical Primer
-    .target Owen Thadd
-step
-    #completewith travel2
-    .goto Tirisfal Glades,61.78,59.18,-1
-    .goto Stranglethorn Vale,31.43,29.91,-1
-    .goto Stranglethorn Vale,25.90,73.10,-1
-    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
-    +I'm in Kalimdor
-step
-    #label travel2
-    .goto Orgrimmar,38.70,78.40
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
-    .complete -79094,1
-    .isOnQuest 79094
-    .maxlevel 26
-step
-    #completewith travel3
-    .goto Durotar,50.80,13.79,-1
-    .goto The Barrens,63.70,38.60,-1
-    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
-    +I'm in the Eastern Kingdoms
-step
     .goto Undercity,58.08,89.51
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Morbin Lightbane|r
     .accept 92421 >>Accept Light's Justice
     .target Morbin Lightbane
@@ -8387,13 +8392,11 @@ step
     .accept 97292 >>Accept Unending Torment
     .target Master Apothecary Faranell
     *Unending Torment: a quest of Ruins of Lordaeron, done there or close by
-    *Only if you have done Unending Torment (97291, starts in Undercity)
+    *Only if you have done Unending Torment (97291, done in Ruins of Lordaeron)
     .isQuestTurnedIn 97291
     .maxlevel 27
 step
     .goto Undercity,48.82,69.28
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .turnin -447,1 >>Turn in A Recipe For Death if you have it
     .turnin -451,1 >>Turn in A Recipe For Death if you have it
@@ -8451,19 +8454,69 @@ step
     .isOnQuest 97292
 step
     .goto Undercity,53.74,54.46
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Keeper Bel'dugur|r in the Apothecarium
     .accept 1013 >>Accept The Book of Ur
     .target Keeper Bel'dugur
     *The Book of Ur: done inside Shadowfang Keep. Pick it up now, finish it with a group
     .maxlevel 33
 step
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 79094 >>Accept The Lessons of Ta'zo
+    .accept 79095 >>Accept The Apothecary's Metaphysical Primer
+    .target Owen Thadd
+    .maxlevel 26
+step
+    .goto Tirisfal Glades,65.25,60.20
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Talk to |cRXP_FRIENDLY_Deathguard Kristof|r
+    .accept 92422 >>Accept The Wrath of Rath'mael
+    .target Deathguard Kristof
+    *The Wrath of Rath'mael: done inside Ruins of Lordaeron. Pick it up now, finish it with a group
+    *Only if you have done Rear Guard Patrol (99156, in the 6-10 guide)
+    .isQuestTurnedIn 99156
+    .maxlevel 28
+step
+    #label travel1
+    .goto Tirisfal Glades,59.41,52.30
+    >>Next stop: |cRXP_PICK_Tirisfal Glades|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>Open |cRXP_PICK_Apothecary Society Primer|r. Loot |cRXP_LOOT_The Apothecary's Metaphysical Primer|r (The Apothecary's Metaphysical Primer)
+    .complete -79095,1
+    .isOnQuest 79095
+    .maxlevel 26
+step
+    #completewith travel2
+    .goto Tirisfal Glades,61.78,59.18,-1
+    .goto Stranglethorn Vale,31.43,29.91,-1
+    .goto Stranglethorn Vale,25.90,73.10,-1
+    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
+    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
+    +I'm in Kalimdor
+step
+    #label travel2
+    .goto Orgrimmar,38.70,78.40
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Open |cRXP_PICK_Mural of Ta'zo|r. Loot |cRXP_LOOT_The Lessons of Ta'zo|r (The Lessons of Ta'zo)
+    .complete -79094,1
+    .isOnQuest 79094
+    .maxlevel 26
+step
+    #completewith travel3
+    .goto Durotar,50.80,13.79,-1
+    .goto The Barrens,63.70,38.60,-1
+    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a zeppelin from the tower outside Orgrimmar (Durotar), or the boat from Ratchet (The Barrens), or any faster way you have|r
+    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
+    +I'm in the Eastern Kingdoms
+step
     #label travel3
     .goto Undercity,73.40,33.00
     >>Next stop: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .turnin -79095,1 >>Turn in The Apothecary's Metaphysical Primer
     .turnin -79094,1 >>Turn in The Lessons of Ta'zo
     .target Owen Thadd
 ]])
@@ -11049,47 +11102,19 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    .goto Mulgore,33.40,22.58
-    >>Start in: |cRXP_PICK_Mulgore|r
+    .goto Thunder Bluff,61.54,80.92
+    >>Start in: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>|cRXP_WARN_The quests in this guide are for level 26 and up. If you're lower, do another zone of your level first|r
     .xp 26
 step
     .goto Thunder Bluff,61.54,80.92
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
-    .xp 31
-step
-    .goto Thunder Bluff,61.54,80.92
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Melor Stonehoof|r
     .turnin -1130,1 >>Turn in Melor Sends Word if you have it
     .target Melor Stonehoof
     .isOnQuest 1130
 step
-    .goto Thunder Bluff,35.97,59.92
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
-    .accept 1102 >>Accept A Vengeful Fate
-    .target Auld Stonespire
-    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
-    .maxlevel 42
-step << Orc/Skyborne/Tauren/Troll
-    .goto Thunder Bluff,34.40,46.87
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
-    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
-    .target Sage Truthseeker
-    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
-    .maxlevel 47
-step
     .goto Thunder Bluff,54.97,51.41
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Zangen Stonehoof|r
     .turnin -1195,1 >>Turn in The Sacred Flame if you have it
     .target Zangen Stonehoof
@@ -11100,12 +11125,10 @@ step
     .accept 1196 >>Accept The Sacred Flame
     .target Zangen Stonehoof
     *The Sacred Flame: keep it, you turn it in when you go to Rau Cliffrunner in Thousand Needles
-    *Only if you have done The Sacred Flame (1195, starts in Thunder Bluff)
+    *Only if you have done The Sacred Flame (1195, done in Ashenvale)
     .isQuestTurnedIn 1195
 step
     .goto Thunder Bluff,71.06,34.19
-    >>Next stop: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
     .turnin -6561,1 >>Turn in Blackfathom Villainy if you have it
     .turnin -95664,1 >>Turn in Elder Knowledge if you have it
@@ -11120,7 +11143,6 @@ step
     *Only if you have done Elder Knowledge (95664)
     .isQuestTurnedIn 95664
 step
-    #label travel1
     .goto Mulgore,33.40,22.58
     >>Next stop: |cRXP_PICK_Mulgore|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
@@ -11128,6 +11150,31 @@ step
     .turnin 98823 >>Turn in Earthen Echo
     .target Muln Earthfury
     .isOnQuest 98823
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>|cRXP_WARN_The next quests are for level 31 and up. If you're lower, do another zone of your level first|r
+    .xp 31
+step << Orc/Skyborne/Tauren/Troll
+    .goto Thunder Bluff,34.40,46.87
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
+    .accept 1049 >>Accept Compendium of the Fallen << Orc/Tauren/Troll/Skyborne
+    .target Sage Truthseeker
+    *Compendium of the Fallen: done inside Scarlet Monastery. Pick it up now, finish it with a group
+    .maxlevel 47
+step
+    #label travel1
+    .goto Thunder Bluff,35.97,59.92
+    >>Next stop: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>Talk to |cRXP_FRIENDLY_Auld Stonespire|r
+    .accept 1102 >>Accept A Vengeful Fate
+    .target Auld Stonespire
+    *A Vengeful Fate: done inside Razorfen Kraul. Pick it up now, finish it with a group
+    .maxlevel 42
 ]])
 
 -- Source: guides/horde/zones/26_35_The_Barrens.txt
@@ -12018,6 +12065,17 @@ step
     .goto Orgrimmar,75.99,25.41
     >>Start in: |cRXP_PICK_Orgrimmar|r
     >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Start in: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *The Swarm Grows: from Korran in The Barrens
+    +On my way
+step
+    .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
     .accept 2841 >>Accept Rig Wars
     .target Nogg
@@ -12055,8 +12113,6 @@ step
     .isOnQuest 2950
 step
     .goto Orgrimmar,75.49,25.36
-    >>Start in: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Sovik|r
     .accept 2842 >>Accept Chief Engineer Scooty
     .target Sovik
@@ -12122,6 +12178,17 @@ step
     .goto Undercity,46.61,74.09
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_The quests in this guide are for level 30 and up. If you're lower, do another zone of your level first|r
+    .xp 30
+step
+    .goto Undercity,46.61,74.09
+    >>Start in: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Test of Lore: from Braug Dimspirit in Stonetalon Mountains
+    +On my way
+step
+    .goto Undercity,46.61,74.09
     >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
     .accept 96988 >>Accept Source of Power
     .target Doctor Martin Felben
@@ -17049,6 +17116,8 @@ step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot 15 |cRXP_LOOT_Snuff|r (Up to Snuff)
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
+    *Up to Snuff: the enemies are level 43 and up. Bring help, or come back at level 41
+    *Keep An Eye Out: the enemies are level 43 and up. Bring help, or come back at level 41
     .complete -587,1
     .complete -576,1
     .mob Bloodsail Sea Dog
@@ -17059,6 +17128,7 @@ step
 step
     .goto Stranglethorn Vale,29.45,89.46
     >>Kill |cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Deckhand|r or |cRXP_ENEMY_Bloodsail Elder Magus|r. Loot |cRXP_LOOT_Dizzy's Eye|r (Keep An Eye Out)
+    *Keep An Eye Out: the enemies are level 43 and up. Bring help, or come back at level 41
     .complete -576,1
     .mob Bloodsail Sea Dog
     .mob Bloodsail Deckhand
@@ -18368,39 +18438,21 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    .goto Durotar,55.95,74.72
-    >>Start in: |cRXP_PICK_Durotar|r
+    .goto Orgrimmar,38.93,38.40
+    >>Start in: |cRXP_PICK_Orgrimmar|r
     >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>|cRXP_WARN_The quests in this guide are for level 37 and up. If you're lower, do another zone of your level first|r
     .xp 37
 step
-    .goto Durotar,55.95,74.72
-    >>Start in: |cRXP_PICK_Durotar|r
+    .goto Orgrimmar,38.93,38.40
+    >>Start in: |cRXP_PICK_Orgrimmar|r
     >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Report to Zor: from Nazeer Bloodpike in Dustwallow Marsh
     *A Strange Request: from Witch Doctor Uzer'i in Feralas
     +On my way
 step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin -96078,1 >>Turn in A Tale Spun Around the Fire if you have it
-    .target Master Gadrin
-    .isOnQuest 96078
-step
-    .goto Durotar,55.95,74.72
-    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
-    .xp 40
-step
-    .goto Durotar,55.95,74.72
-    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin -2935,1 >>Turn in Consult Master Gadrin if you have it
-    .target Master Gadrin
-    .isOnQuest 2935
-step
     .goto Orgrimmar,38.93,38.40
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
     .turnin -1262,1 >>Turn in Report to Zor if you have it
     .target Zor Lonetree
@@ -18419,6 +18471,37 @@ step
     .target Zor Lonetree
     .isOnQuest 7541
 step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .accept 2284 >>Accept Necklace Recovery, Take 2
+    .target Dran Droffers
+    *Necklace Recovery, Take 2: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
+    *Necklace Recovery, Take 2: done inside Uldaman. Pick it up now, finish it with a group
+    *Only if you have done Necklace Recovery (2283, done in Uldaman)
+    .isQuestTurnedIn 2283
+step
+    .goto Durotar,55.95,74.72
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin -96078,1 >>Turn in A Tale Spun Around the Fire if you have it
+    .target Master Gadrin
+    .isOnQuest 96078
+step
+    .goto Durotar,55.95,74.72
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_The next quests are for level 40 and up. If you're lower, do another zone of your level first|r
+    .xp 40
+step
+    .goto Durotar,55.95,74.72
+    >>Next stop: |cRXP_PICK_Durotar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
+    .turnin -2935,1 >>Turn in Consult Master Gadrin if you have it
+    .target Master Gadrin
+    .isOnQuest 2935
+step
     .goto Orgrimmar,49.47,50.59
     >>Next stop: |cRXP_PICK_Orgrimmar|r
     >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
@@ -18435,63 +18518,14 @@ step
     *Only if you have done A Strange Request (3121, starts in Feralas)
     .isQuestTurnedIn 3121
 step
-    .goto Orgrimmar,59.49,36.57
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2284 >>Accept Necklace Recovery, Take 2
-    .target Dran Droffers
-    *Necklace Recovery, Take 2: keep it, you turn it in when you go to Remains of a Paladin in Uldaman
-    *Necklace Recovery, Take 2: done inside Uldaman. Pick it up now, finish it with a group
-    *Only if you have done Necklace Recovery (2283, starts in Orgrimmar)
-    .isQuestTurnedIn 2283
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
-    .xp 45
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Next stop: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin -81,1 >>Turn in Ripple Delivery if you have it
-    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
-    .accept 649 >>Accept Ripple Recovery
-    .target Dran Droffers
-step
-    .goto Orgrimmar,59.49,36.57
-    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .accept 2341 >>Accept Necklace Recovery, Take 3
-    .target Dran Droffers
-    *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
-    *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
-    *Only if you have done Deliver the Gems (2340, starts in Badlands)
-    .isQuestTurnedIn 2340
-step
-    .goto Orgrimmar,59.65,36.94
-    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
-    .turnin 649 >>Turn in Ripple Recovery
-    .accept 650 >>Accept Ripple Recovery
-    .target Malton Droffers
-    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
-step
-    #label travel1
     .goto Orgrimmar,75.23,34.24
+    >>Next stop: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
     .turnin -2976,1 >>Turn in A Grim Discovery if you have it
     .accept 2981 >>Accept A Threat in Feralas
     .target Belgrom Rockmaul
     *A Threat in Feralas: keep it, you turn it in when you go to Rok Orhan in Feralas
-step << Orc
-    #completewith travel2
-    .goto Tirisfal Glades,61.78,59.18,-1
-    .goto Stranglethorn Vale,31.43,29.91,-1
-    .goto Stranglethorn Vale,25.90,73.10,-1
-    >>|cRXP_WARN_The next steps are in Kalimdor: take a zeppelin from Tirisfal Glades or Grom'gol (Stranglethorn Vale), or the boat from Booty Bay, or any faster way you have|r
-    .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
-    +I'm in Kalimdor
 step << Orc
     .goto Orgrimmar,69.41,13.10
     >>Talk to |cRXP_FRIENDLY_Kildar|r
@@ -18503,11 +18537,43 @@ step << Orc
     .complete 97194,1
     .target Kildar
 step << Orc
-    #label travel2
     .goto Orgrimmar,69.38,12.24
     >>Talk to |cRXP_FRIENDLY_Ogunaro Wolfrunner|r
     .turnin 97194 >>Turn in Learning to Ride << Orc
     .target Ogunaro Wolfrunner
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -2340,1 >>Turn in Deliver the Gems if you have it
+    .target Dran Droffers
+    .isOnQuest 2340
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .accept 2341 >>Accept Necklace Recovery, Take 3
+    .target Dran Droffers
+    *Necklace Recovery, Take 3: keep it, you turn it in when you go to Jarkal Mossmeld in Badlands
+    *Necklace Recovery, Take 3: a quest of Uldaman, done there or close by
+    *Only if you have done Deliver the Gems (2340, starts in Badlands)
+    .isQuestTurnedIn 2340
+step
+    .goto Orgrimmar,59.49,36.57
+    >>|cRXP_WARN_The next quests are for level 45 and up. If you're lower, do another zone of your level first|r
+    .xp 45
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -81,1 >>Turn in Ripple Delivery if you have it
+    .accept 649 >>Accept Ripple Recovery
+    .target Dran Droffers
+step
+    #label travel1
+    .goto Orgrimmar,59.65,36.94
+    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
+    .turnin 649 >>Turn in Ripple Recovery
+    .accept 650 >>Accept Ripple Recovery
+    .target Malton Droffers
+    *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
 ]])
 
 -- Source: guides/horde/zones/38_40_Hillsbrad_Foothills.txt
@@ -19184,14 +19250,18 @@ step
     .goto Undercity,50.14,67.97
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
-    .xp 43
+    >>|cRXP_WARN_The quests in this guide are for level 39 and up. If you're lower, do another zone of your level first|r
+    .xp 39
 step
     .goto Undercity,50.14,67.97
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rin'ji's Secret: from Rin'ji's Secret in The Hinterlands
+    +On my way
+step
+    .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
-    .turnin -864,1 >>Turn in Return to Apothecary Zinge if you have it
     .accept 232 >>Accept Errand for Apothecary Zinge
     .target Apothecary Zinge
 step
@@ -19207,7 +19277,7 @@ step
     .accept 737 >>Accept Forbidden Knowledge
     .target Keeper Bel'dugur
     *Forbidden Knowledge: keep it, you turn it in when you go to Theldurin the Lost in Badlands
-    *Only if you have done The Star, the Hand and the Heart (736, starts in Undercity)
+    *Only if you have done The Star, the Hand and the Heart (736, done in Alterac Mountains)
     .isQuestTurnedIn 736
 step
     .goto Undercity,58.61,54.68
@@ -19219,9 +19289,7 @@ step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
     .turnin 238 >>Turn in Errand for Apothecary Zinge
-    .accept 243 >>Accept Into the Field
     .target Apothecary Zinge
-    *Into the Field: keep it, you turn it in when you go to Chief Engineer Bilgewhizzle in Tanaris
 step
     .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
@@ -19244,12 +19312,28 @@ step
     .target Sharlindra
     *The Crown of Will: keep it, you turn it in when you go to Melisara in Hillsbrad Foothills
 step
+    .goto Undercity,74.05,33.31
+    >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
+    .accept 3341 >>Accept Bring the End
+    .target Andrew Brownell
+    *Bring the End: done inside Razorfen Downs. Pick it up now, finish it with a group
+    .maxlevel 52
+step
+    .goto Undercity,73.06,32.85
+    >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
+    .turnin -95204,1 >>Turn in Crest of Lordaeron if you have it
+    .target Oran Snakewrithe
+    .isOnQuest 95204
+step
+    .goto Undercity,73.06,32.85
+    >>|cRXP_WARN_The next quests are for level 43 and up. If you're lower, do another zone of your level first|r
+    .xp 43
+step
     .goto Undercity,73.06,32.85
     >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
     .turnin -2782,1 >>Turn in Rin'ji's Secret if you have it
-    .turnin -95204,1 >>Turn in Crest of Lordaeron if you have it
     .target Oran Snakewrithe
-    .isOnQuest 2782,95204
+    .isOnQuest 2782
 step
     .goto Undercity,73.06,32.85
     >>Talk to |cRXP_FRIENDLY_Oran Snakewrithe|r
@@ -19264,20 +19348,20 @@ step
     .target Oran Snakewrithe
     .isOnQuest 8273
 step
-    .goto Undercity,74.05,33.31
-    >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
-    .accept 3341 >>Accept Bring the End
-    .target Andrew Brownell
-    *Bring the End: done inside Razorfen Downs. Pick it up now, finish it with a group
-    .maxlevel 52
-step
-    #label travel1
     .goto Undercity,85.14,10.03
     >>Talk to |cRXP_FRIENDLY_Anastasia Hartwell|r
     .accept 2861 >>Accept Tabetha's Task
     .target Anastasia Hartwell
     *Tabetha's Task: keep it, you turn it in when you go to Tabetha in Dustwallow Marsh
     *Tabetha's Task: a quest of Zul'Farrak, done there or close by
+step
+    #label travel1
+    .goto Undercity,50.14,67.97
+    >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
+    .turnin -864,1 >>Turn in Return to Apothecary Zinge if you have it
+    .accept 243 >>Accept Into the Field
+    .target Apothecary Zinge
+    *Into the Field: keep it, you turn it in when you go to Chief Engineer Bilgewhizzle in Tanaris
 ]])
 
 -- Source: guides/horde/zones/40_45_Shendralas.txt
@@ -23464,6 +23548,17 @@ step
     .goto Thunder Bluff,34.40,46.87
     >>Start in: |cRXP_PICK_Thunder Bluff|r
     >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>|cRXP_WARN_The quests in this guide are for level 47 and up. If you're lower, do another zone of your level first|r
+    .xp 47
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Start in: |cRXP_PICK_Thunder Bluff|r
+    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Return to Thunder Bluff: from Uldum Pedestal in Tanaris
+    +On my way
+step
+    .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .turnin -2280,1 >>Turn in The Platinum Discs if you have it
     .target Sage Truthseeker
@@ -23489,8 +23584,6 @@ step
     .isQuestTurnedIn 2440
 step
     .goto Thunder Bluff,45.81,64.71
-    >>Start in: |cRXP_PICK_Thunder Bluff|r
-    >>Nearest flight point: |cRXP_PICK_Thunder Bluff|r
     >>Talk to |cRXP_FRIENDLY_Innkeeper Pala|r
     .accept 3762 >>Accept Assisting Arch Druid Runetotem
     .target Innkeeper Pala
@@ -23519,7 +23612,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .accept 3782 >>Accept Morrowgrain Research
     .target Arch Druid Hamuul Runetotem
-    *Only if you have done Un'Goro Soil (3761, starts in Thunder Bluff)
+    *Only if you have done Un'Goro Soil (3761, done in Un'Goro Crater)
     .isQuestTurnedIn 3761
 step
     .goto Thunder Bluff,75.65,31.61
@@ -24322,14 +24415,14 @@ step
     .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
     +I'm in the Eastern Kingdoms
 step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    .goto Undercity,48.71,71.39
+    >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_The quests in this guide are for level 49 and up. If you're lower, do another zone of your level first|r
     .xp 49
 step
-    .goto Tirisfal Glades,83.13,68.94
-    >>Start in: |cRXP_PICK_Tirisfal Glades|r
+    .goto Undercity,48.71,71.39
+    >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
     *Delivery to Andron Gant: from Jediga in Azshara
@@ -24337,14 +24430,6 @@ step
     +On my way
 step
     .goto Undercity,48.71,71.39
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
-step
-    .goto Undercity,48.71,71.39
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
     .turnin -3568,1 >>Turn in Seeping Corruption if you have it
     .target Chemist Cuely
@@ -24354,7 +24439,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
     .accept 3569 >>Accept Seeping Corruption
     .target Chemist Cuely
-    *Only if you have done Seeping Corruption (3568, starts in Undercity)
+    *Only if you have done Seeping Corruption (3568, done in Azshara)
     .isQuestTurnedIn 3568
 step
     .goto Undercity,49.04,70.80
@@ -24376,12 +24461,11 @@ step
     .isOnQuest 3570
 step
     .goto Undercity,54.81,76.33
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
     .turnin -3542,1 >>Turn in Delivery to Andron Gant if you have it
+    .accept 91734 >>Accept Remote Contact
     .target Andron Gant
-    .isOnQuest 3542
+    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
 step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
@@ -24391,18 +24475,15 @@ step
     *Only if you have done Delivery to Andron Gant (3542, starts in Azshara)
     .isQuestTurnedIn 3542
 step
-    .goto Undercity,54.81,76.33
-    >>Next stop: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
-    >>Talk to |cRXP_FRIENDLY_Andron Gant|r
-    .accept 91734 >>Accept Remote Contact
-    .target Andron Gant
-    *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
+    .goto Undercity,67.74,37.89
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Norman|r
+    .accept 3784 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Norman
+    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
 step
-    .goto Undercity,63.90,44.08
-    >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
-    .accept 5094 >>Accept A Call to Arms: The Plaguelands!
-    .target Harbinger Balthazad
+    .goto Undercity,69.79,43.16
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
 step
     .goto Undercity,69.79,43.16
     >>Talk to |cRXP_FRIENDLY_Royal Overseer Bauhaus|r
@@ -24417,6 +24498,11 @@ step
     *Only if you have done Better Late Than Never (5023, starts in Western Plaguelands)
     .isQuestTurnedIn 5023
 step
+    .goto Undercity,63.90,44.08
+    >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
+    .accept 5094 >>Accept A Call to Arms: The Plaguelands!
+    .target Harbinger Balthazad
+step
     .goto Undercity,67.60,44.16
     >>Talk to |cRXP_FRIENDLY_Jeremiah Payson|r
     .turnin 5049 >>Turn in The Jeremiah Blues
@@ -24430,20 +24516,14 @@ step
     *Good Luck Charm: keep it, you turn it in when you go to Janice Felstone in Western Plaguelands
     .isQuestTurnedIn 5049
 step
-    .goto Undercity,67.74,37.89
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Norman|r
-    .accept 3784 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Norman
-    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
-step
     #label travel1
     .goto Tirisfal Glades,83.13,68.94
     >>Next stop: |cRXP_PICK_Tirisfal Glades|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
-    .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
     .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
+    .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .target High Executor Derrington
 ]])
 
@@ -24942,21 +25022,29 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    .goto Orgrimmar,75.23,34.24
+    .goto Orgrimmar,54.10,68.41
     >>Start in: |cRXP_PICK_Orgrimmar|r
     >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
-    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
-    .xp 50
+    >>|cRXP_WARN_The quests in this guide are for level 49 and up. If you're lower, do another zone of your level first|r
+    .xp 49
 step
-    .goto Orgrimmar,75.23,34.24
-    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -91531,1 >>Turn in Revenge Exacted if you have it
-    .target Belgrom Rockmaul
-    .isOnQuest 91531
+    .goto Orgrimmar,54.10,68.41
+    >>Start in: |cRXP_PICK_Orgrimmar|r
+    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Rise of the Silithid: from Senior Surveyor Fizzledowser in Tanaris
+    *Zukk'ash Report: from Hadoken Swiftstrider in Feralas
+    *Delivery to Jes'rimon: from Jediga in Azshara
+    *Calm Before the Storm: from Alchemist Pestlezugg in Tanaris
+    +On my way
+step
+    .goto Orgrimmar,54.10,68.41
+    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
+    .accept 936 >>Accept Assisting Arch Druid Runetotem
+    .target Innkeeper Gryshka
+    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
 step
     .goto Orgrimmar,55.52,34.08
-    >>Start in: |cRXP_PICK_Orgrimmar|r
-    >>Nearest flight point: |cRXP_PICK_Orgrimmar|r
     >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
     .turnin -3541,1 >>Turn in Delivery to Jes'rimon if you have it
     .accept 91735 >>Accept Remote Contact
@@ -24970,6 +25058,16 @@ step
     *Jes'rimon's Payment to Jediga: keep it, you turn it in when you go to Jediga in Azshara
     *Only if you have done Delivery to Jes'rimon (3541, starts in Azshara)
     .isQuestTurnedIn 3541
+step
+    .goto Orgrimmar,75.23,34.24
+    >>|cRXP_WARN_The next quests are for level 50 and up. If you're lower, do another zone of your level first|r
+    .xp 50
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .turnin -91531,1 >>Turn in Revenge Exacted if you have it
+    .target Belgrom Rockmaul
+    .isOnQuest 91531
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
@@ -24998,12 +25096,6 @@ step
     *March of the Silithid: keep it, you turn it in when you go to Alchemist Pestlezugg in Tanaris
     *Only if you have done Rise of the Silithid (32, starts in Tanaris)
     .isQuestTurnedIn 32,7732
-step
-    .goto Orgrimmar,54.10,68.41
-    >>Talk to |cRXP_FRIENDLY_Innkeeper Gryshka|r
-    .accept 936 >>Accept Assisting Arch Druid Runetotem
-    .target Innkeeper Gryshka
-    *Assisting Arch Druid Runetotem: keep it, you turn it in when you go to Arch Druid Hamuul Runetotem in Thunder Bluff
 step
     .goto Orgrimmar,49.58,69.12
     >>Talk to |cRXP_FRIENDLY_Karus|r in the bank
@@ -29041,6 +29133,12 @@ step
     .goto Undercity,63.90,44.08
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_The quests in this guide are for level 54 and up. If you're lower, do another zone of your level first|r
+    .xp 54
+step
+    .goto Undercity,63.90,44.08
+    >>Start in: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Harbinger Balthazad|r
     .accept 1004 >>Accept The New Frontier
     .accept 7492 >>Accept Camp Mojache
@@ -31464,14 +31562,23 @@ step
     .goto Undercity,56.25,92.20
     >>Start in: |cRXP_PICK_Undercity|r
     >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_The quests in this guide are for level 57 and up. If you're lower, do another zone of your level first|r
+    .xp 57
+step
+    .goto Undercity,56.25,92.20
+    >>Start in: |cRXP_PICK_Undercity|r
+    >>Nearest flight point: |cRXP_PICK_Undercity|r
+    >>|cRXP_WARN_Quests from elsewhere that are done or end here. Pick up any that are on your way:|r
+    *Sawyer's Legacy: from Old Wardrobe in Mount Hyjal
+    +On my way
+step
+    .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
     .turnin -6144,1 >>Turn in The Call to Command if you have it
     .target Varimathras
     .isOnQuest 6144
 step
     .goto Undercity,47.45,73.35
-    >>Start in: |cRXP_PICK_Undercity|r
-    >>Nearest flight point: |cRXP_PICK_Undercity|r
     >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
     .accept 97049 >>Accept Essence of Seeping Slimes
     .target Chemist Fuely
