@@ -229,11 +229,9 @@ step
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks, 8 times (Vyletongue Corruption)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Shard of Pure Light|r. Loot |cRXP_LOOT_An'she's Radiance|r (An'she's Radiance)
-    .complete -93404,1
-    .complete -93404,2
+    *Rot and Regret has more parts after this
+    *Vyletongue Corruption has more parts after this
     .complete -7028,1
-    .complete -7029,1
-    .complete -7029,2
     .complete -7067,1
     .complete -96776,1
     .use 17693
@@ -296,6 +294,8 @@ step
     >>Go to |cRXP_PICK_Noxxious Scion|r and do what the quest asks, 8 times (Vyletongue Corruption)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Shard of Pure Light|r. Loot |cRXP_LOOT_An'she's Radiance|r (An'she's Radiance)
+    *Rot and Regret also needs Woodwyrd
+    *Vyletongue Corruption also needs Maraudon Orange Crystal Pool
     .complete -93404,1
     .complete -93404,2
     .complete -7028,1

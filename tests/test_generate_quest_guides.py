@@ -899,6 +899,13 @@ class Dungeons(unittest.TestCase):
         text = "".join(p.read_text(encoding="utf-8") for p in gen.GUIDES_DIR.glob("*/zones/*.txt"))
         self.assertNotRegex(text, r"Skill to \d")
 
+    def test_who_sees_two_steps(self):
+        for one, other, both in (
+            ("step", "step << Rogue", True), ("step << Paladin", "step << Dwarf Paladin/Human Paladin", True),
+            ("step << Rogue/Mage", "step << Mage", True), ("step << Rogue", "step << Mage", False),
+        ):
+            self.assertEqual(both, gen.Writer.overlap(one, other), (one, other))
+
     def test_a_step_for_all_classes_has_no_tag(self):
         for path in gen.GUIDES_DIR.glob("*/*/*.txt"):
             for head in re.findall(r"(?m)^step << (.*)", path.read_text(encoding="utf-8")):
@@ -1106,6 +1113,9 @@ class Checks(unittest.TestCase):
         self.assertEqual(val.check_trips(self.PATH, self.steps(near, door, near, inside, town)), [])
         self.assertEqual(len(val.check_trips(self.PATH, self.steps(near, town, near, inside))), 1)
         self.assertEqual(len(val.check_trips(self.PATH, self.steps(inside, town, inside))), 1)
+        leaving = inside.replace("Enter Cave with a group", "Before you leave Cave: get what is still missing")
+        self.assertEqual(val.check_trips(self.PATH, self.steps(inside, leaving, inside)), [])
+        self.assertEqual(len(val.check_trips(self.PATH, self.steps(inside, town, leaving))), 1)
 
     def test_a_tool_goes_with_its_objective(self):
         need = " You need |cRXP_LOOT_Empty Vial|r for this, which the quest gives you (Fragments)\n.use 3"
@@ -1288,8 +1298,13 @@ class DungeonItems(unittest.TestCase):
             label = re.search(r"#completewith (\w+)", steps[along])[1]
             last = next(n for n, s in enumerate(steps) if f"#label {label}\n" in s)
             self.assertGreater(last, boss)
-            kills = [m[1] for s in steps if "#completewith" not in s and (m := re.search(r"Kill \|cRXP_ENEMY_(Direhorn Matriarch|Nanaya)\|", s))]
-            self.assertEqual(kills, sorted(kills))
+            stops = [s for s in steps if "#completewith" not in s and "Before you leave" not in s]
+            kills = [m[1] for s in stops if (m := re.search(r"Kill \|cRXP_ENEMY_(Direhorn Matriarch|Nanaya)\|", s))]
+            self.assertEqual(["Direhorn Matriarch"] * 3 + ["Nanaya"] * 3, kills)
+            for step in stops:
+                if "Nanaya|r" in step:
+                    self.assertIn("Cinder, Vitrix, Snowtalon and Bolt", step)
+                    self.assertIn("Still inside The Shaper's Terrace", step)
 
     def test_no_boat_inside_the_shapers_terrace(self):
         for path in (gen.ROOT / "fga-guides").glob("Dungeons_*.lua"):
@@ -1306,6 +1321,23 @@ class DungeonItems(unittest.TestCase):
             for step in re.split(r"(?m)^(?=step\b)", text):
                 if f".complete -{q},1" in step:
                     self.assertRegex(step, "Along the way|Before you leave")
+
+    def test_the_bosses_of_warlords_command_wait_for_a_click(self):
+        """Its documents are found along the way, so it is ticked off before leaving, where the bosses are named again."""
+        steps = re.split(r"(?m)^(?=step\b)", self.quests_guide("horde", "Blackrock_Spire"))
+        for boss in ("Highlord Omokk", "War Master Voone", "Overlord Wyrmthalak"):
+            step = next(s for s in steps if f"Kill |cRXP_ENEMY_{boss}|r (Warlord's Command)" in s)
+            self.assertRegex(step, r"\+Warlord's Command: part \d done")
+        ticks = [n for n, s in enumerate(steps) if ".complete -4903," in s]
+        self.assertEqual(1, len(ticks))
+        self.assertIn("Before you leave", steps[ticks[0]])
+        self.assertIn("*Warlord's Command also needs Highlord Omokk, War Master Voone, Overlord Wyrmthalak", steps[ticks[0]])
+        self.assertLess(ticks[0], next(n for n, s in enumerate(steps) if "going there now" in s))  # against the clock from there
+
+    def test_the_stratholme_guide_starts_where_its_first_quest_is(self):
+        for faction in ("horde", "alliance"):
+            spots = re.findall(r"(?m)^    \.goto (.*)", self.quests_guide(faction, "Stratholme"))
+            self.assertEqual(spots[0], spots[1])
 
     def test_the_gordok_keys_show_in_the_north_wing(self):
         for faction in ("horde", "alliance"):

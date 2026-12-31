@@ -69,9 +69,8 @@ step
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
     >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
-    .complete -96381,1
-    .complete -96381,2
-    .complete -96381,3
+    *A Bit of Wet Work has more parts after this
+    +Done here
     .mob Strashaz Soldier
     .mob Strashaz Enchantress
 step
@@ -140,6 +139,7 @@ step
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
     >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
     >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
+    *A Bit of Wet Work also needs Tidemistress Ca'zass
     .complete -96381,1
     .complete -96381,2
     .complete -96381,3

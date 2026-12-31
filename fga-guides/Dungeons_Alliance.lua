@@ -1099,6 +1099,7 @@ step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
+    *The Horn of Xelthos also needs Veenix
     .complete -78261,1
     .complete -78261,2
 step << Rogue
@@ -4649,12 +4650,10 @@ step
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot 25 |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
-    .complete -7041,1
-    .complete -7041,2
+    *Vyletongue Corruption has more parts after this
+    *Rot and Regret has more parts after this
     .complete -7028,1
     .complete -7067,1
-    .complete -93404,1
-    .complete -93404,2
     .use 17693
     .use 17757
     .mob Cursed Centaur
@@ -4725,6 +4724,8 @@ step
     >>Kill |cRXP_ENEMY_Cursed Centaur|r, |cRXP_ENEMY_Putridus Satyr|r or |cRXP_ENEMY_Putridus Trickster|r. Loot 25 |cRXP_LOOT_Theradric Crystal Carving|r (Twisted Evils)
     >>Use the |cRXP_LOOT_Amulet of Spirits|r on |cRXP_ENEMY_Spirit of Maraudos|r and |cRXP_ENEMY_Spirit of Veng|r in here and kill them too. Combine the five gems with it to get the |cRXP_LOOT_Amulet of Union|r (The Pariah's Instructions)
     >>Open |cRXP_PICK_Earth Song Splash|r. Loot |cRXP_LOOT_Vial of Earth Song Water|r (Rot and Regret)
+    *Vyletongue Corruption also needs Maraudon Orange Crystal Pool
+    *Rot and Regret also needs Woodwyrd
     .complete -7041,1
     .complete -7041,2
     .complete -7028,1
@@ -6253,9 +6254,8 @@ step
     >>|cRXP_WARN_Along the way in Alcaz Prison|r
     >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
     >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
-    .complete -96381,1
-    .complete -96381,2
-    .complete -96381,3
+    *A Bit of Wet Work has more parts after this
+    +Done here
     .mob Strashaz Soldier
     .mob Strashaz Enchantress
 step
@@ -6324,6 +6324,7 @@ step
     >>|cRXP_WARN_Before you leave Alcaz Prison: get what is still missing|r
     >>Kill 15 |cRXP_ENEMY_Strashaz Soldier|r (A Bit of Wet Work)
     >>Kill 8 |cRXP_ENEMY_Strashaz Enchantress|r (A Bit of Wet Work)
+    *A Bit of Wet Work also needs Tidemistress Ca'zass
     .complete -96381,1
     .complete -96381,2
     .complete -96381,3
@@ -7854,19 +7855,19 @@ step
     .use 12286
     .target Bloodaxe Worg Pup
 step << Shaman/Warlock/Warrior
-    #completewith inside6
+    #completewith inside7
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98969,1
 step << Druid/Hunter/Mage
-    #completewith inside6
+    #completewith inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98970,3
 step << Paladin/Priest/Rogue
-    #completewith inside6
+    #completewith inside9
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
@@ -8038,35 +8039,33 @@ step
     .accept 5047 >>Accept Pip Quickwit, At Your Service! (level 55)
     .target Pip Quickwit
 step
+    #label inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Blood of the Black Dragon Champion|r (Drakefire Amulet)
     .complete -6502,1
     .mob General Drakkisath
 step << Shaman/Warlock/Warrior
+    #label inside7
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98969,3
     .mob General Drakkisath
 step << Druid/Hunter/Mage
+    #label inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98970,2
     .mob General Drakkisath
 step << Paladin/Priest/Rogue
+    #label inside9
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98974,3
     .mob General Drakkisath
-step
-    #label inside6
-    .goto Searing Gorge,34.80,85.30
-    >>|cRXP_WARN_Still inside Blackrock Spire|r
-    >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
-    +Done, going there now
 step << Shaman/Warlock/Warrior
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
@@ -8094,6 +8093,11 @@ step
     .use 12262
     .use 12286
     .target Bloodaxe Worg Pup
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
+    +Done, going there now
 step
     .goto Burning Steppes,65.01,23.76
     >>Next stop: |cRXP_PICK_Burning Steppes|r
@@ -8226,7 +8230,7 @@ step
     .accept 5167,1 >>Legplates of the Chromatic Defier
     +Ready to enter Blackrock Spire
 step
-    #completewith inside8
+    #completewith inside11
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Open |cRXP_PICK_Rookery Egg|r. Loot 8 |cRXP_LOOT_Collected Dragon Egg|r. You need |cRXP_LOOT_Collectronic Module|r for this, which the quest gives you (Egg Collection)
@@ -8258,7 +8262,7 @@ step
     .complete -5081,1
     .mob War Master Voone
 step
-    #completewith inside7
+    #completewith inside10
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_On the way in Blackrock Spire|r
     >>The door to the upper part opens with a |cRXP_LOOT_Seal of Ascension|r, from the quests of the same name. One in the group is enough
@@ -8271,7 +8275,7 @@ step
     .complete -5081,3
     .mob Overlord Wyrmthalak
 step
-    #label inside7
+    #label inside10
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Gyth|r. Loot |cRXP_LOOT_Chromatic Carapace|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier)
@@ -8279,7 +8283,7 @@ step
     .complete -5167,1
     .mob Gyth
 step
-    #label inside8
+    #label inside11
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_General Drakkisath|r (General Drakkisath's Demise)
@@ -9345,21 +9349,6 @@ RXPGuides.RegisterGuide([[
 
 step
     #completewith travel1
-    .goto Darkshore,32.43,43.75,-1
-    .goto Dustwallow Marsh,71.60,56.30,-1
-    .goto The Barrens,63.70,38.60,-1
-    >>|cRXP_WARN_The next steps are in the Eastern Kingdoms: take a boat from Auberdine (Darkshore), Theramore (Dustwallow Marsh) or Ratchet (The Barrens), or any faster way you have|r
-    .zoneskip Alterac Mountains/Arathi Highlands/Badlands/Blasted Lands/Burning Steppes/Deadwind Pass/Dun Morogh/Duskwood/Eastern Plaguelands/Elwynn Forest/Hillsbrad Foothills/Ironforge/Loch Modan/Redridge Mountains/Searing Gorge/Silverpine Forest/Stormwind City/Stranglethorn Vale/Swamp of Sorrows/The Hinterlands/Tirisfal Glades/Undercity/Western Plaguelands/Westfall/Wetlands/2548/1415
-    +I'm in the Eastern Kingdoms
-step
-    #label travel1
-    .goto Stranglethorn Vale,28.52,75.86
-    >>Start in: |cRXP_PICK_Stranglethorn Vale|r
-    >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
-    >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
-    +Start collecting the quests
-step
-    #completewith travel2
     .goto Wetlands,4.24,57.21,-1
     .goto Stormwind City,22.61,56.08,-1
     .goto Stranglethorn Vale,25.90,73.10,-1
@@ -9367,17 +9356,21 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    #label travel2
     .goto 2482,68.50,47.75
-    >>Next stop: |cRXP_PICK_Mount Hyjal|r
+    >>Start in: |cRXP_PICK_Mount Hyjal|r
     >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r
+    >>|cRXP_WARN_The quests for Stratholme, and those before them, open between level 52 and 60. This guide picks them all up before you go in, so at level 60 one trip does the most|r
+    +Start collecting the quests
+step
+    #label travel1
+    .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
     .accept 98979 >>Accept The Weight of the World (level 60) << Paladin/Rogue/Priest
     .accept 98981 >>Accept The Weight of the World (level 60) << Warrior/Shaman/Warlock
     .accept 99004 >>Accept The Weight of the World (level 60) << Hunter/Mage/Druid
     .target Loren Ravenlock
 step
-    #completewith travel3
+    #completewith travel2
     .goto Darkshore,32.43,43.75,-1
     .goto Dustwallow Marsh,71.60,56.30,-1
     .goto The Barrens,63.70,38.60,-1
@@ -10024,7 +10017,7 @@ step << Dwarf Paladin/Human Paladin
     .turnin 7642 >>Turn in Collection of Goods << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
 step
-    #label travel3
+    #label travel2
     .goto Stranglethorn Vale,28.52,75.86
     >>Next stop: |cRXP_PICK_Stranglethorn Vale|r
     >>Nearest flight point: |cRXP_PICK_Booty Bay, Stranglethorn Vale|r
@@ -10032,7 +10025,7 @@ step
     .turnin 83934 >>Turn in Show Me the Money!
     .target Pix Xizzix
 step
-    #completewith travel4
+    #completewith travel3
     .goto Wetlands,4.24,57.21,-1
     .goto Stormwind City,22.61,56.08,-1
     .goto Stranglethorn Vale,25.90,73.10,-1
@@ -10040,7 +10033,7 @@ step
     .zoneskip Ashenvale/Azshara/Darkshore/Darnassus/Desolace/Durotar/Dustwallow Marsh/Felwood/Feralas/Moonglade/Mulgore/Orgrimmar/Silithus/Stonetalon Mountains/Tanaris/Teldrassil/The Barrens/Thousand Needles/Thunder Bluff/Un'Goro Crater/Winterspring/2482/2652/1414
     +I'm in Kalimdor
 step
-    #label travel4
+    #label travel3
     .goto 2482,68.50,47.75
     >>Next stop: |cRXP_PICK_Mount Hyjal|r
     >>Nearest flight point: |cRXP_PICK_Mount Hyjal|r

@@ -159,6 +159,7 @@ def check_capitals(path, lines: list[str]) -> list[str]:
 def check_audience(path, lines: list[str]) -> list[str]:
     """Steps for everybody have something for everybody, and nobody is told to enter a dungeon they are in."""
     errors, entered = [], None
+    own: dict[str, str] = {}  # the same for each tag
     steps = "\n".join(line.strip() for line in lines).split("\nstep")[1:]
     for idx, step in enumerate(steps, 1):
         head, *body = step.split("\n")
@@ -172,13 +173,17 @@ def check_audience(path, lines: list[str]) -> list[str]:
         enter = next((m[1] for line in body if (m := re.match(r">>\|cRXP_WARN_Enter (.+) with a group\|r", line))), None)
         if enter and "zones" in pathlib.Path(path).parts:
             errors.append(f"{path}: step {idx}: a zone guide enters {enter}")
-        if enter and enter == entered:
+        tags = head.partition("<<")[2].strip().split("/") if not shared else []
+        if enter and (enter == entered or tags and all(own.get(tag) == enter for tag in tags)):
             errors.append(f"{path}: step {idx}: says to enter {enter} right after a step inside")
         still = any(line.startswith(">>|cRXP_WARN_Still inside ") for line in body)
         conditional = any(line.startswith((".isOnQuest", ".isQuestTurnedIn")) for line in body)
-        if enter and shared and not conditional:
-            entered = enter
-        elif not enter and not still and shared:
+        if enter and not conditional:
+            own |= dict.fromkeys(tags or CLASSES, enter)
+            entered = enter if shared else entered
+        elif not enter and not still and not any(line.startswith((">>|cRXP_WARN_Along the way", ">>|cRXP_WARN_On the way", ">>|cRXP_WARN_Before you leave")) for line in body):
+            own = {} if shared else {tag: name for tag, name in own.items() if tag not in tags}
+        if not enter and not still and shared:
             entered = None
     return errors
 
@@ -278,7 +283,7 @@ def check_trips(path, lines: list[str]) -> list[str]:
         close = at and any(at[0] == c[0] and max(abs(float(at[i]) - float(c[i])) for i in (1, 2)) < 5 for c in caves if c)
         return None if close else False  # by the door: neither a visit nor the end of one
 
-    inside = lambda body: None if any(line.startswith("#completewith") for line in body) else any(line.startswith((f">>|cRXP_WARN_Enter {title} with", f">>|cRXP_WARN_Still inside {title}|r")) for line in body)
+    inside = lambda body: None if any(line.startswith("#completewith") for line in body) else any(line.startswith((f">>|cRXP_WARN_Enter {title} with", f">>|cRXP_WARN_Still inside {title}|r", f">>|cRXP_WARN_Before you leave {title}:")) for line in body)
     for what, there, limits in ((title, inside, RUNS), (f"the caves before {title}", in_caves, CAVES)):
         count, limit = trips(steps, there), limits.get(key, 1)
         if count > limit:

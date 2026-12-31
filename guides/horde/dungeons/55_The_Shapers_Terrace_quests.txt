@@ -98,7 +98,7 @@ step << Paladin/Priest/Rogue
 step << Shaman/Warlock/Warrior
     #label inside2
     .goto Un'Goro Crater,48.00,6.03
-    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
     >>The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater
     >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99019,3
@@ -106,7 +106,7 @@ step << Shaman/Warlock/Warrior
 step << Druid/Hunter/Mage
     #label inside3
     .goto Un'Goro Crater,48.00,6.03
-    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
     >>The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater
     >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99020,3
@@ -114,7 +114,7 @@ step << Druid/Hunter/Mage
 step << Paladin/Priest/Rogue
     #label inside4
     .goto Un'Goro Crater,48.00,6.03
-    >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
+    >>|cRXP_WARN_Still inside The Shaper's Terrace|r
     >>The last boss. First summon and kill Cinder, Vitrix, Snowtalon and Bolt: each takes 15 Power Crystals of one color, found in here and in Un'Goro Crater
     >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99025,3
