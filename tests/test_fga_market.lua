@@ -105,7 +105,7 @@ local function Recorded(items, more)
             [hour - (more.age or 0)] = { full = 1, rows = Texts(function(item) return item.price and item.price .. ":" .. (item.units or 80) end) },
             [hour + 1] = { full = 0, rows = Texts(function(item) return "1:1" end) }, -- a part of an hour isn't used
         },
-        salesMarket = sales, salesItem = more.salesItem or {}, salesAsOf = hour, daily = { last = more.last or day, items = daily } }
+        salesMarket = more.salesMarket or sales, salesItem = more.salesItem or {}, salesAsOf = hour, daily = { last = more.last or day, items = daily } }
 end
 
 local HERB = { { id = 100, price = 600, usual = 1000 } } -- sells at 900, worth buying up to 743
@@ -800,6 +800,32 @@ Test("List puts it up at the live price after a second click", function()
     assert(not Note().listed)
     Fire("AUCTION_HOUSE_AUCTION_CREATED")
     assert(Note().listed.count == 20 and Shows("Listed 20"))
+end)
+
+Test("List offers all of a stack while its sales aren't known, and what sells in a day once they are", function()
+    local function Listed(items, recorded)
+        AtTheHouse({ bags = BAG, live = { { 950, 5 } }, items = items, recorded = recorded }, "sell")
+        Press("List") Answer()
+        return (Button("List 20 at") and 20) or (Button("List 1 at") and 1) or (Button("List 7 at") and 7)
+    end
+    assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesHours = 5 }) == 20)
+    -- an item the recorder doesn't follow, while it has the sales of others
+    assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesMarket = {} }) == 20)
+    local hour, sales = math.floor(now / 3600), {}
+    for h = hour - 23, hour do sales[h] = { [100 % 64 + 1] = h > hour - 7 and ",100:1," or ",100:0," } end
+    assert(Listed({ { id = 100, price = 950, usual = 1000 } }, { salesMarket = sales }) == 7)
+    assert(Listed({ { id = 100, price = 950, usual = 1000, sold = 0 } }) == 1)
+end)
+
+Test("every text and offer copes with unknown sales", function()
+    for _, price in ipairs({ 100, 600, 950, 1400 }) do
+        for _, tab in ipairs({ "buy", "sell" }) do
+            AtTheHouse({ bags = BAG, live = { { price, 5 } }, items = { { id = 100, price = price, usual = 1000 } }, recorded = { salesHours = 5 },
+                vendor = { [100] = 300 }, tsm = { [100] = { DBMinBuyout = price, DBMarket = 1000 } } }, tab)
+            HoverEveryRow()
+            assert(not Shows("About 0") and not Shows("slowly"))
+        end
+    end
 end)
 
 Test("List waits when the live price is low, and warns of a loss", function()

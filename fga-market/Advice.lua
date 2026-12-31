@@ -65,7 +65,7 @@ function Advice.Plan(id)
     local plan = {
         id = id, usual = usual, sellAt = sellAt,
         buyMax = buyMax,
-        reached = reached, known = #all, sold = sold or 0,
+        reached = reached, known = #all, sold = sold, -- nil while it isn't known, never 0 for that
         sells = sold ~= nil and sold >= Advice.MIN_SOLD and (listed or 0) <= sold * Advice.SUPPLY_DAYS,
         steady = Quantile(all, 0.25) >= 0.6 * sellAt and Quantile(all, 0.75) <= 1.6 * sellAt,
     }
@@ -166,7 +166,7 @@ function Advice.Confidence(id, price)
     if price < plan.usual * (1 - Advice.SAME_PRICE) then return "low", reached, known, "cheap" end
     local over, share = price / now, reached / known
     local chance = REACHED[reached == 0 and 1 or math.min(6, math.floor(share * 5) + 2)][over <= 1 and 1 or over <= 1.15 and 2 or over <= 1.3 and 3 or 4]
-    local slow = Data.SoldPerDay(id) ~= nil and not plan.sells
+    local slow = plan.sold ~= nil and not plan.sells
     if share < 0.4 then chance = math.min(chance, HIGH - 1) end -- the price now may be a short spike
     if slow then chance = chance - 20 end -- one level lower
     return chance >= HIGH and "high" or chance >= MEDIUM and "medium" or "low", reached, known, slow and "slow" or nil
@@ -238,7 +238,7 @@ function Advice.Sell(id, count, bought, live)
             row.why = string.format("%.0f%% under its usual price. Wait until the price now is at the price shown.", (1 - price / plan.usual) * 100)
         end
     end
-    row.slow = row.action ~= "vendor" and plan ~= nil and not plan.sells and Data.SoldPerDay(id) ~= nil
+    row.slow = row.action ~= "vendor" and plan ~= nil and plan.sold ~= nil and not plan.sells
     row.worth = math.floor(row.price * count * (row.action == "vendor" and 1 or 1 - Advice.CUT))
     row.order = ORDER[row.action]
     return row

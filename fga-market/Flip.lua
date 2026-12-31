@@ -217,7 +217,8 @@ local function SellOffer(found, commodity, complete)
     if commodity then
         local ok, available = pcall(C_AuctionHouse.GetAvailablePostCount, location)
         count = ok and available or job.count
-        if row.plan then count = math.min(count, math.max(1, math.ceil(row.plan.sold))) end -- what sells in a day
+        local sold = row.plan and row.plan.sold
+        if sold then count = math.min(count, math.max(1, math.ceil(sold))) end -- what sells in a day
     end
     if count < 1 then return nil, "It can't be listed right now." end
     local step = C_AuctionHouse.SupportsCopperValues and not C_AuctionHouse.SupportsCopperValues() and 100 or 1

@@ -405,7 +405,7 @@ local function Tooltip(self)
     end
     if plan then
         GameTooltip:AddLine(string.format("Its price was at %s or more on %d of the %d days known. %s", Money(plan.sellAt), plan.reached, plan.known,
-            Data.SoldPerDay(row.id) and string.format("About %.0f sell per day.", plan.sold) or "How many sell isn't known yet."), 1, 1, 1, true)
+            plan.sold and string.format("About %.0f sell per day.", plan.sold) or "How many sell isn't known yet."), 1, 1, 1, true)
     end
     if tab == "sell" then AddConfidence(GameTooltip, row.id) end
     AddOpinion(GameTooltip, row.id, tab == "sell" and row or nil)
@@ -671,7 +671,7 @@ local function AddItemLines(tooltip, id)
     if price then Line(tooltip, "Price now, each:", Money(price)) end
     if plan then
         local slow = not plan.sells
-        if Data.SoldPerDay(id) then
+        if plan.sold then
             Line(tooltip, "Sells:", string.format("about %s a day%s", Thousands(plan.sold), slow and ", slowly" or ""), slow and RED or GREEN)
         else
             Line(tooltip, "Sells:", "not known yet", GREY)
@@ -685,7 +685,7 @@ local function AddItemLines(tooltip, id)
         elseif plan.safe then
             Line(tooltip, "Pay up to, sell at:", Money(plan.buyMax) .. ", " .. Money(plan.sellAt), YELLOW)
         else
-            Line(tooltip, Data.SoldPerDay(id) and "Sell at (risky to resell):" or "Sell at:", Money(plan.sellAt), YELLOW)
+            Line(tooltip, plan.sold and "Sell at (risky to resell):" or "Sell at:", Money(plan.sellAt), YELLOW)
         end
     end
     if verdict then

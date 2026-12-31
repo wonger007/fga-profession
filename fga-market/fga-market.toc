@@ -2,7 +2,7 @@
 ## Title: FGA Market
 ## Notes: What to buy, the most to pay, and when to sell it, with one-click Flip, from Better Price Tracker's prices, with TSM as a second opinion (/fga)
 ## Author: wonger007
-## Version: 1.4.3
+## Version: 1.4.4
 ## Category: Auctions
 ## OptionalDeps: Darnast_BPTData, TradeSkillMaster
 ## SavedVariables: FGAMarketDB
