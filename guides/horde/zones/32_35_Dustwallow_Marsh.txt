@@ -169,6 +169,7 @@ step
 step
     .goto Dustwallow Marsh,45.97,41.29
     >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot 6 |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
+    *The Black Shield: Darkfang Creeper is level 38. Bring help, or come back at level 36
     .complete -1322,1
     .mob Darkfang Creeper
     .isOnQuest 1322

@@ -70,6 +70,7 @@ step
 step
     .goto Stranglethorn Vale,42.67,47.82
     >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot 10 |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
+    *Singing Blue Shards: the enemies are level 41 and up. Bring help, or come back at level 39
     .complete -605,1
     .mob Ironjaw Basilisk
     .mob Thrashtail Basilisk

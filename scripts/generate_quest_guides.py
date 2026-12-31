@@ -409,11 +409,12 @@ class World:
         quest_level = x.get("questLevel") or 0
         return min(MAX_LEVEL, max(1, x.get("requiredLevel") or 1, quest_level - 3))
 
-    def foes(self, goal: dict) -> int:
-        """The level of the easiest mob an objective outside dungeons can be done with; 0 if it takes none, or unknown."""
+    def foes(self, goal: dict, names: Sequence[str] = ()) -> int:
+        """The level of the easiest mob an objective outside dungeons can be done with, or of the named ones among them;
+        0 if it takes none, or unknown."""
         if goal["verb"] not in ("kill", "loot") or (goal["points"] and all(p[1] not in ZONES for p in goal["points"])):
             return 0
-        return min((self.mob_level[n] for n in goal["names"] if self.mob_level.get(n)), default=0)
+        return min((self.mob_level[n] for n in names or goal["names"] if self.mob_level.get(n)), default=0)
 
     def prereqs(self, q: int) -> list[list[int]]:
         """Each inner list is a set of alternatives: one of them must be turned in."""
@@ -2728,7 +2729,7 @@ class Writer:
                 more = ". There is more of it inside" if also_inside else ""
                 extra.append(f"*{', '.join(titles)}: outside the instance, before you go in{more}")
         for n in group if not self.g.dungeon and not first.dungeon else ():
-            foe = self.w.foes(n.goal)
+            foe = self.w.foes(n.goal, n.at[3] if n.at else ())
             if foe - max(self.asked, self.w.level(n.quest)) >= HARD:
                 who = listing(n.at[3] if n.at else n.goal["names"])
                 extra.append(f"*{self.name(n.quest)}: {who[0] + ' is' if len(who) == 1 else 'the enemies are'} level {foe}{'' if len(who) == 1 else ' and up'}. Bring help, or come back at level {min(MAX_LEVEL, foe - BEARABLE)}")

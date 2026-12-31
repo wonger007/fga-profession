@@ -105,6 +105,7 @@ step
 step
     .goto Feralas,69.78,60.97
     >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    *Rhapsody's Kalimdor Kocktail: Grizzled Ironfur Bear is level 44. Bring help, or come back at level 42
     .complete -1452,2
     .mob Grizzled Ironfur Bear
     .isOnQuest 1452

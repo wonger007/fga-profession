@@ -113,6 +113,7 @@ step
 step
     .goto Darkshore,44.59,55.68
     >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot 6 |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
+    *Buzzbox 323: Moonstalker Runt is level 16. Bring help, or come back at level 14
     .complete -1002,1
     .mob Moonstalker Runt
     .isOnQuest 1002

@@ -727,6 +727,13 @@ class Dungeons(unittest.TestCase):
         finally:
             del NPCS[60]
 
+    def test_the_level_of_a_mob_is_that_of_the_one_named(self):
+        """Not that of an easier one the objective could be done with somewhere else."""
+        w = world({})
+        w.mob_level = {"Wolf": 10, "Old Wolf": 20}
+        goal = {"verb": "kill", "names": ["Wolf", "Old Wolf"], "points": []}
+        self.assertEqual((10, 20), (w.foes(goal), w.foes(goal, ["Old Wolf"])))
+
     def test_the_step_with_all_quests_asks_for_each_one_in_the_log(self):
         """Those handed in before going inside too, and those only some players have by name."""
         NPCS[60], NPCS[62] = npc("Wolf over there", 12, (56, 50)), npc("Taker over there", 12, (57, 50), side="A")

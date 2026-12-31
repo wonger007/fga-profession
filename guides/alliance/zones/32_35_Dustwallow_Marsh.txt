@@ -259,6 +259,7 @@ step
 step
     .goto Dustwallow Marsh,53.00,43.60
     >>Kill |cRXP_ENEMY_Mudrock Burrower|r or |cRXP_ENEMY_Mudrock Snapjaw|r. Loot 8 |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
+    *Mudrock Soup and Bugs: the enemies are level 39 and up. Bring help, or come back at level 37
     .complete -1204,1
     .mob Mudrock Burrower
     .mob Mudrock Snapjaw

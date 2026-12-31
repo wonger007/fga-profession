@@ -8082,6 +8082,7 @@ step
 step
     .goto The Barrens,47.11,74.40
     >>Kill |cRXP_ENEMY_Greater Thunderhawk|r. Loot |cRXP_LOOT_Thunderhawk Wings|r (Cry of the Thunderhawk)
+    *Cry of the Thunderhawk: Greater Thunderhawk is level 23. Bring help, or come back at level 21
     .complete -913,1
     .mob Greater Thunderhawk
     .isOnQuest 913
@@ -9132,6 +9133,7 @@ step
 step
     .goto Hillsbrad Foothills,65.01,51.83
     >>Kill |cRXP_ENEMY_Giant Moss Creeper|r or |cRXP_ENEMY_Elder Moss Creeper|r. Loot |cRXP_LOOT_Creeper Ichor|r (Elixir of Suffering)
+    *Elixir of Suffering: the enemies are level 24 and up. Bring help, or come back at level 22
     .complete -496,2
     .mob Giant Moss Creeper
     .mob Elder Moss Creeper
@@ -9608,6 +9610,7 @@ step
 step
     .goto Stonetalon Mountains,32.64,73.51
     >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot 10 |cRXP_LOOT_Incendrites|r (Elemental War)
+    *Elemental War: Burning Destroyer is level 26. Bring help, or come back at level 24
     .complete -6393,1
     .mob Burning Destroyer
     .isOnQuest 6393
@@ -13460,6 +13463,7 @@ step
 step
     .goto Stranglethorn Vale,42.67,47.82
     >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot 10 |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
+    *Singing Blue Shards: the enemies are level 41 and up. Bring help, or come back at level 39
     .complete -605,1
     .mob Ironjaw Basilisk
     .mob Thrashtail Basilisk
@@ -14287,6 +14291,7 @@ step
 step
     .goto Dustwallow Marsh,45.97,41.29
     >>Kill |cRXP_ENEMY_Darkfang Creeper|r. Loot 6 |cRXP_LOOT_Acidic Venom Sac|r (The Black Shield)
+    *The Black Shield: Darkfang Creeper is level 38. Bring help, or come back at level 36
     .complete -1322,1
     .mob Darkfang Creeper
     .isOnQuest 1322
@@ -23335,6 +23340,9 @@ step
     >>Kill |cRXP_ENEMY_Helboar|r. Loot 2 |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot 3 |cRXP_LOOT_Blasted Boar Lung|r (A Boar's Vitality)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (The Decisive Striker)
+    *Snickerfang Jowls: Helboar is level 52. Bring help, or come back at level 50
+    *A Boar's Vitality: Helboar is level 52. Bring help, or come back at level 50
+    *The Decisive Striker: Helboar is level 52. Bring help, or come back at level 50
     .complete 2581,1
     .complete 2603,2
     .complete 2581,2
@@ -25933,6 +25941,7 @@ step
 step
     .goto Winterspring,66.52,51.22
     >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    *Chillwind Horns: Chillwind Chimaera is level 55. Bring help, or come back at level 53
     .complete 4809,1
     .mob Chillwind Chimaera
     .isOnQuest 4809

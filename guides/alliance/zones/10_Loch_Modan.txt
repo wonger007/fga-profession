@@ -97,6 +97,7 @@ step
 step
     .goto Loch Modan,62.98,39.95
     >>Kill |cRXP_ENEMY_Elder Mountain Boar|r or |cRXP_ENEMY_Mangy Mountain Boar|r. Loot 3 |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
+    *Thelsamar Blood Sausages: the enemies are level 14 and up. Bring help, or come back at level 12
     .complete -418,1
     .mob Elder Mountain Boar
     .mob Mangy Mountain Boar

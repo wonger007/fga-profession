@@ -5615,6 +5615,7 @@ step
 step
     .goto Loch Modan,62.98,39.95
     >>Kill |cRXP_ENEMY_Elder Mountain Boar|r or |cRXP_ENEMY_Mangy Mountain Boar|r. Loot 3 |cRXP_LOOT_Boar Intestines|r (Thelsamar Blood Sausages)
+    *Thelsamar Blood Sausages: the enemies are level 14 and up. Bring help, or come back at level 12
     .complete -418,1
     .mob Elder Mountain Boar
     .mob Mangy Mountain Boar
@@ -5783,6 +5784,7 @@ step
 step
     .goto Darkshore,44.59,55.68
     >>Kill |cRXP_ENEMY_Moonstalker Runt|r. Loot 6 |cRXP_LOOT_Moonstalker Fang|r (Buzzbox 323)
+    *Buzzbox 323: Moonstalker Runt is level 16. Bring help, or come back at level 14
     .complete -1002,1
     .mob Moonstalker Runt
     .isOnQuest 1002
@@ -12775,6 +12777,7 @@ step
 step
     .goto Stonetalon Mountains,34.64,72.55
     >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot 8 |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
+    *Retrieval for Mauren: Scorched Basilisk is level 27. Bring help, or come back at level 25
     *Retrieval for Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
     .complete -1078,1
     .mob Scorched Basilisk
@@ -16007,7 +16010,7 @@ step
 step
     .goto Desolace,53.01,29.08
     >>Kill |cRXP_ENEMY_Tyranis Malem|r. Loot |cRXP_LOOT_Tyranis' Pendant|r (Search for Tyranis)
-    *Search for Tyranis: Tyranis Malem is level 35. Bring help, or come back at level 33
+    *Search for Tyranis: Tyranis Malem is level 36. Bring help, or come back at level 34
     .complete -1439,1
     .mob Tyranis Malem
     .isOnQuest 1439
@@ -16863,6 +16866,7 @@ step
 step
     .goto Stranglethorn Vale,42.67,47.82
     >>Kill |cRXP_ENEMY_Ironjaw Basilisk|r or |cRXP_ENEMY_Thrashtail Basilisk|r. Loot 10 |cRXP_LOOT_Singing Crystal Shard|r (Singing Blue Shards)
+    *Singing Blue Shards: the enemies are level 41 and up. Bring help, or come back at level 39
     .complete -605,1
     .mob Ironjaw Basilisk
     .mob Thrashtail Basilisk
@@ -18106,6 +18110,7 @@ step
 step
     .goto Dustwallow Marsh,53.00,43.60
     >>Kill |cRXP_ENEMY_Mudrock Burrower|r or |cRXP_ENEMY_Mudrock Snapjaw|r. Loot 8 |cRXP_LOOT_Forked Mudrock Tongue|r (Mudrock Soup and Bugs)
+    *Mudrock Soup and Bugs: the enemies are level 39 and up. Bring help, or come back at level 37
     .complete -1204,1
     .mob Mudrock Burrower
     .mob Mudrock Snapjaw
@@ -23487,6 +23492,7 @@ step
     >>Next stop: |cRXP_PICK_Feralas|r
     >>Nearest flight point: |cRXP_PICK_Thalanaar, Feralas|r
     >>Kill |cRXP_ENEMY_Grizzled Ironfur Bear|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
+    *Rhapsody's Kalimdor Kocktail: Grizzled Ironfur Bear is level 44. Bring help, or come back at level 42
     .complete -1452,2
     .mob Grizzled Ironfur Bear
     .isOnQuest 1452
@@ -25951,6 +25957,9 @@ step
     >>Kill |cRXP_ENEMY_Helboar|r. Loot 2 |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot 3 |cRXP_LOOT_Blasted Boar Lung|r (A Boar's Vitality)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (The Decisive Striker)
+    *Snickerfang Jowls: Helboar is level 52. Bring help, or come back at level 50
+    *A Boar's Vitality: Helboar is level 52. Bring help, or come back at level 50
+    *The Decisive Striker: Helboar is level 52. Bring help, or come back at level 50
     .complete 2581,1
     .complete 2603,2
     .complete 2581,2

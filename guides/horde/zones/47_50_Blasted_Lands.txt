@@ -50,6 +50,9 @@ step
     >>Kill |cRXP_ENEMY_Helboar|r. Loot 2 |cRXP_LOOT_Blasted Boar Lung|r (Snickerfang Jowls)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot 3 |cRXP_LOOT_Blasted Boar Lung|r (A Boar's Vitality)
     >>Kill |cRXP_ENEMY_Helboar|r. Loot |cRXP_LOOT_Blasted Boar Lung|r (The Decisive Striker)
+    *Snickerfang Jowls: Helboar is level 52. Bring help, or come back at level 50
+    *A Boar's Vitality: Helboar is level 52. Bring help, or come back at level 50
+    *The Decisive Striker: Helboar is level 52. Bring help, or come back at level 50
     .complete 2581,1
     .complete 2603,2
     .complete 2581,2

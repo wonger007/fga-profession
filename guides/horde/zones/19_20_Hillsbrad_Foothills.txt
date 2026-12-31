@@ -81,6 +81,7 @@ step
 step
     .goto Hillsbrad Foothills,65.01,51.83
     >>Kill |cRXP_ENEMY_Giant Moss Creeper|r or |cRXP_ENEMY_Elder Moss Creeper|r. Loot |cRXP_LOOT_Creeper Ichor|r (Elixir of Suffering)
+    *Elixir of Suffering: the enemies are level 24 and up. Bring help, or come back at level 22
     .complete -496,2
     .mob Giant Moss Creeper
     .mob Elder Moss Creeper

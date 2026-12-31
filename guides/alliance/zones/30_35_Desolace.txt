@@ -196,7 +196,7 @@ step
 step
     .goto Desolace,53.01,29.08
     >>Kill |cRXP_ENEMY_Tyranis Malem|r. Loot |cRXP_LOOT_Tyranis' Pendant|r (Search for Tyranis)
-    *Search for Tyranis: Tyranis Malem is level 35. Bring help, or come back at level 33
+    *Search for Tyranis: Tyranis Malem is level 36. Bring help, or come back at level 34
     .complete -1439,1
     .mob Tyranis Malem
     .isOnQuest 1439

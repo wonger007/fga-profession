@@ -97,6 +97,7 @@ step
 step
     .goto Stonetalon Mountains,34.64,72.55
     >>Kill |cRXP_ENEMY_Scorched Basilisk|r. Loot 8 |cRXP_LOOT_Crystalized Scales|r (Retrieval for Mauren)
+    *Retrieval for Mauren: Scorched Basilisk is level 27. Bring help, or come back at level 25
     *Retrieval for Mauren: keep it, you turn it in when you go to Collin Mauren in Stormwind City
     .complete -1078,1
     .mob Scorched Basilisk

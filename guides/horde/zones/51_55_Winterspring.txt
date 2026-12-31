@@ -31,6 +31,7 @@ step
 step
     .goto Winterspring,66.52,51.22
     >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
+    *Chillwind Horns: Chillwind Chimaera is level 55. Bring help, or come back at level 53
     .complete 4809,1
     .mob Chillwind Chimaera
     .isOnQuest 4809

@@ -82,6 +82,7 @@ step
 step
     .goto Stonetalon Mountains,32.64,73.51
     >>Kill |cRXP_ENEMY_Burning Destroyer|r. Loot 10 |cRXP_LOOT_Incendrites|r (Elemental War)
+    *Elemental War: Burning Destroyer is level 26. Bring help, or come back at level 24
     .complete -6393,1
     .mob Burning Destroyer
     .isOnQuest 6393

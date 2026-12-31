@@ -318,6 +318,7 @@ step
 step
     .goto The Barrens,47.11,74.40
     >>Kill |cRXP_ENEMY_Greater Thunderhawk|r. Loot |cRXP_LOOT_Thunderhawk Wings|r (Cry of the Thunderhawk)
+    *Cry of the Thunderhawk: Greater Thunderhawk is level 23. Bring help, or come back at level 21
     .complete -913,1
     .mob Greater Thunderhawk
     .isOnQuest 913
