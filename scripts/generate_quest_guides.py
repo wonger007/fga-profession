@@ -2093,12 +2093,12 @@ class Writer:
         self.keys, self.waiting, self.asked_for = [], [], set()
         banner = self.last_pick_up() if self.g.dungeon else math.inf
         while i < len(self.nodes):
-            if i > banner:
-                self.all_picked_up(i)
-                banner = math.inf
             node, done, above = self.nodes[i], len(self.steps), self.above
             if self.beside and self.area_of(node) != self.area_of(self.nodes[i - 1]):
                 self.leave(visit)
+            if i > banner:
+                self.all_picked_up(i)
+                banner = math.inf
             if self.area_of(node) and (not i or self.area_of(self.nodes[i - 1]) != self.area_of(node)):
                 self.plan_keys(i)
                 if self.g.dungeon:
@@ -2160,10 +2160,12 @@ class Writer:
         return last if any(k > last and n.kind == "D" for k, n in enumerate(self.nodes[:door])) else math.inf
 
     def all_picked_up(self, i: int) -> None:
-        """Between the last pick-up and what the quests ask for outside: a step that says all quests are in the log."""
+        """Between the last pick-up and what the quests ask for outside: a step that says all quests are in the log, those
+        that are handed in before going inside too."""
         door = next(k for k, n in enumerate(self.nodes) if self.area_of(n) == self.g.dungeon)
         name = DUNGEONS[self.g.dungeon][0]
-        sure, maybe, inside = self.quests_for(door)
+        inside = self.quests_for(door)[2]
+        sure, maybe = self.by_certainty(self.in_the_log(i))
         left = dict.fromkeys(n.quest for n in self.nodes[i:door] if n.kind == "D")
         # no arrow if the next stop is for one class only: it would send everybody else there
         lines = [] if self.tags(self.nodes[i].quest) else [f".goto {coords(self.nodes[i].at or self.next_spot(i))}"]
@@ -2186,14 +2188,22 @@ class Writer:
         area = self.area_of(self.nodes[i])
         end = next((k for k in range(i, len(self.nodes)) if self.area_of(self.nodes[k]) != area), len(self.nodes))
         again = any(self.area_of(n) == area for n in self.nodes[:i])
-        taken = {n.quest for n in self.nodes[:i] if n.kind == "A"} - {n.quest for n in self.nodes[:i] if n.kind in "TO"}
+        taken = self.in_the_log(i)
         here = {n.quest for n in self.nodes[i:end] if n.quest}
         needed = {q for q in taken if q in here or (not again and self.w.dungeon_of.get(q) == area == self.g.dungeon)}
-        order = lambda q: (bool(self.tags(q)), self.w.level(q), q)  # noqa: E731
-        sure = sorted((q for q in needed if q not in self.g.outside), key=order)
-        maybe = sorted(needed - set(sure), key=order)  # only for who did something in another guide
-        inside = sorted({n.quest for n in self.nodes[i:end] if n.kind == "A"}, key=order)
-        return sure, maybe, inside
+        inside = sorted({n.quest for n in self.nodes[i:end] if n.kind == "A"}, key=self.by_level)
+        return *self.by_certainty(needed), inside
+
+    def in_the_log(self, i: int) -> set[int]:
+        """The quests accepted and not yet handed in when a stop is reached."""
+        return {n.quest for n in self.nodes[:i] if n.kind == "A"} - {n.quest for n in self.nodes[:i] if n.kind in "TO"}
+
+    def by_level(self, q: int) -> tuple:
+        return bool(self.tags(q)), self.w.level(q), q
+
+    def by_certainty(self, quests: set[int]) -> tuple[list[int], list[int]]:
+        """Those everybody has, and those only for who did something in another guide."""
+        return tuple(sorted((q for q in quests if (q in self.g.outside) == other), key=self.by_level) for other in (False, True))
 
     def ready_to_enter(self, i: int) -> None:
         """Right before a visit to a dungeon: a step that waits until all its quests are in the log. RestedXP ticks each

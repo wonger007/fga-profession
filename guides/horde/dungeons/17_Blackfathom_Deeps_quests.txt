@@ -133,6 +133,7 @@ step
     .accept 6565,1 >>Allegiance to the Old Gods
     .accept 6921,1 >>Amongst the Ruins
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
     *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
     +I have all the quests for Blackfathom Deeps
 step << Undead Paladin

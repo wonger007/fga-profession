@@ -34,6 +34,7 @@ step
     .goto Stranglethorn Vale,27.60,77.48
     >>|cRXP_WARN_You now have every quest for Gnomeregan that starts outside. If one isn't ticked, go back and get it|r
     .accept 2841,1 >>Rig Wars
+    .accept 2843,1 >>Gnomer-gooooone!
     *Next, outside the instance: Gnomer-gooooone!
     +I have all the quests for Gnomeregan
 step

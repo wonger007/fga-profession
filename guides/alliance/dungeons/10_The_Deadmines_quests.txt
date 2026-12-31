@@ -248,6 +248,7 @@ step
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
     *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
+    *Also Bailor's Ore Shipment (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
     *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for The Deadmines

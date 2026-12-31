@@ -727,6 +727,36 @@ class Dungeons(unittest.TestCase):
         finally:
             del NPCS[60]
 
+    def test_the_step_with_all_quests_asks_for_each_one_in_the_log(self):
+        """Those handed in before going inside too, and those only some players have by name."""
+        NPCS[60], NPCS[62] = npc("Wolf over there", 12, (56, 50)), npc("Taker over there", 12, (57, 50), side="A")
+        try:
+            w = world({
+                10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Wolves", 1, taker=62, kill=[60]), 14: quest("In Another Guide", 1),
+                12: quest("More Wolves", 1, kill=[60], preQuestSingle=table(14)),
+            })
+            w.dungeon_of |= {11: DEADMINES, 12: DEADMINES}
+            out = text(*gen.dungeon_guide(w, DEADMINES, {10, 11, 12}))
+        finally:
+            del NPCS[60], NPCS[62]
+        before, _, after = out.partition("+I have all the quests for The Deadmines")
+        banner = before.split("\nstep")[-1]
+        self.assertEqual({"10", "11"}, set(re.findall(r"\.accept (\d+),1 ", banner)), out)
+        self.assertIn("*Also More Wolves, if ", banner)
+        self.assertLess(after.index(".turnin 11"), after.index("+Ready to enter"), out)
+
+    def test_a_visit_is_over_before_the_step_with_all_quests(self):
+        NPCS[61] = npc("Rhahk'Zor", DEADMINES, (-1, -1))
+        try:
+            w = world({10: quest("Boss Hunt", 1, kill=[61]), 11: quest("Bandanas", 1, kill=[6])})
+            writer = gen.Writer(*gen.dungeon_guide(w, DEADMINES, {10, 11}))
+        finally:
+            del NPCS[61]
+        writer.last_pick_up = lambda: max(k for k, n in enumerate(writer.nodes) if writer.area_of(n))
+        writer.all_picked_up = lambda i: writer.steps.append(["step", "+All quests"])
+        out = "\n".join("\n".join(step) for step in writer.write())
+        self.assertLess(out.index("Before you leave The Deadmines"), out.index("+All quests"), out)
+
     def test_a_quest_that_drops_inside_belongs_to_the_dungeon(self):
         ITEMS[50] = {"name": "Letter", "class": 12, "npcDrops": table(5)}
         try:
@@ -884,6 +914,15 @@ class Checks(unittest.TestCase):
             self.assertEqual(len(check(take + near + door + inside)), 1)
             self.assertEqual(len(check(take[:take.index("step", 4)] + have.replace(".accept 9,1 >>Wolves\n", "") + near + take[take.index("step", 4):] + near + door + inside)), 2)
             self.assertEqual(len(check(take + have.replace(".accept 9,1 >>Wolves\n", "") + near + door + inside)), 1)
+
+    def test_what_is_next_outside_is_asked_for(self):
+        text = (
+            "step\n.accept 8 >>Accept Boars, Big and Small\nstep\n.accept 9 >>Accept Wolves\nstep\n.accept 8,1 >>Boars, Big and Small\n{}"
+            "*Next, outside the instance: Boars, Big and Small, Wolves\n+I have all the quests for Cave\nstep\n.complete 8,1\n"
+            "step\n.accept 8,1 >>Boars, Big and Small\n+Ready to enter Cave\nstep\n>>|cRXP_WARN_Enter Cave with a group|r\n.complete -8,2\n"
+        )
+        for line, wrong in ((".accept 9,1 >>Wolves\n", 0), ("*Also Wolves, if you could take it\n", 0), ("", 1)):
+            self.assertEqual(len(val.check_ready(self.PATH, text.format(line))), wrong, line)
 
     def test_the_step_with_all_quests_sends_nobody_to_a_stop_of_one_class(self):
         for tags in ({}, {"requiredClasses": 2}):

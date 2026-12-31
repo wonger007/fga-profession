@@ -1410,6 +1410,7 @@ step
     .accept 6565,1 >>Allegiance to the Old Gods
     .accept 6921,1 >>Amongst the Ruins
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
     *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
     +I have all the quests for Blackfathom Deeps
 step << Undead Paladin
@@ -2446,6 +2447,7 @@ step
     .goto Stranglethorn Vale,27.60,77.48
     >>|cRXP_WARN_You now have every quest for Gnomeregan that starts outside. If one isn't ticked, go back and get it|r
     .accept 2841,1 >>Rig Wars
+    .accept 2843,1 >>Gnomer-gooooone!
     *Next, outside the instance: Gnomer-gooooone!
     +I have all the quests for Gnomeregan
 step
@@ -3284,9 +3286,11 @@ step
 step
     .goto The Barrens,47.05,91.74
     >>|cRXP_WARN_You now have every quest for Razorfen Downs that starts outside. If one isn't ticked, go back and get it|r
+    .accept 6626,1 >>A Host of Evil
     .accept 6521,1 >>An Unholy Alliance
     .accept 97196,1 >>The Coldbringer's Eye
     .accept 3341,1 >>Bring the End
+    *Also Agamaggan's Blood, if you have done Passing the Blame (93601, starts in Shen'dralas)
     *Next, outside the instance: A Host of Evil, Agamaggan's Blood, An Unholy Alliance
     +I have all the quests for Razorfen Downs
 step

@@ -38,6 +38,7 @@ step
     .accept 6626,1 >>A Host of Evil
     .accept 96773,1 >>The Coldbringer's Eye
     .accept 3636,1 >>Bring the Light
+    *Also Agamaggan's Blood, if you have done Passing the Blame (93601, starts in Shen'dralas)
     *Next, outside the instance: Agamaggan's Blood, A Host of Evil
     +I have all the quests for Razorfen Downs
 step

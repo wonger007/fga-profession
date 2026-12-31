@@ -412,6 +412,7 @@ step
     .accept 2040,1 >>Underground Assault
     .accept 166,1 >>The Defias Brotherhood
     *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
+    *Also Bailor's Ore Shipment (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
     *Next, outside the instance: Bailor's Ore Shipment, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for The Deadmines
@@ -1423,6 +1424,8 @@ step
     .accept 1275,1 >>Researching the Corruption
     .accept 1199,1 >>Twilight Falls
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Also Seeking the Kor Gem (Dwarf Paladin/Human Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Researching the Corruption
     *Next, outside the instance: Seeking the Kor Gem, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for Blackfathom Deeps
@@ -2687,6 +2690,7 @@ step
     .goto Wetlands,49.20,60.54
     >>|cRXP_WARN_You now have every quest for Excavation Site: Wetlands that starts outside. If one isn't ticked, go back and get it|r
     .accept 98815,1 >>Highland Hides
+    .accept 95646,1 >>Horrors in the Highland
     .accept 95647,1 >>Lost in the Thicket Things
     .accept 95772,1 >>Songblade Search
     *Next, outside the instance: Horrors in the Highland
@@ -3385,6 +3389,7 @@ step
     .accept 6626,1 >>A Host of Evil
     .accept 96773,1 >>The Coldbringer's Eye
     .accept 3636,1 >>Bring the Light
+    *Also Agamaggan's Blood, if you have done Passing the Blame (93601, starts in Shen'dralas)
     *Next, outside the instance: Agamaggan's Blood, A Host of Evil
     +I have all the quests for Razorfen Downs
 step

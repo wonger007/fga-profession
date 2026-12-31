@@ -366,6 +366,15 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
             if "dungeons" not in pathlib.Path(path).parts:
                 errors.append(f"{where}: says you have all the quests in a guide that isn't for a dungeon")
             banner, banner_asks = idx, checks
+            known = re.findall(r"^\s*(?:\.accept \d+,1 >>|\*Also )(.+)$", step, re.MULTILINE)
+            for line in re.findall(r"^\s*\*Next, outside the instance: (.+?)(?: <<.*)?$", step, re.MULTILINE):
+                names = sorted(quest_names(text.split("\n")), key=len, reverse=True)
+                while name := next((name for name in names if line == name or line.startswith(name + ", ")), ""):
+                    if not any(row.startswith(name) for row in known):
+                        errors.append(f"{where}: {name} is next outside, but the step doesn't ask for it")
+                    line = line[len(name) + 2 :]
+                if line:
+                    errors.append(f"{where}: next outside names {line!r}, which the guide never accepts")
             errors += [f"{where}: asks for quest {q}, which can't be in the log here" for q in sorted(checks - accepted | checks & turned_in)]
             continue
         door = re.search(r"^\s*\+Ready to enter (.+)$", step, re.MULTILINE)

@@ -109,6 +109,8 @@ step
     .accept 1275,1 >>Researching the Corruption
     .accept 1199,1 >>Twilight Falls
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    *Also Seeking the Kor Gem (Dwarf Paladin/Human Paladin only), if you could take it
+    *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Researching the Corruption
     *Next, outside the instance: Seeking the Kor Gem, The Test of Righteousness << Dwarf Paladin/Human Paladin
     +I have all the quests for Blackfathom Deeps

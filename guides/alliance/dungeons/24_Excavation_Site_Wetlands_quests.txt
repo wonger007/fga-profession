@@ -81,6 +81,7 @@ step
     .goto Wetlands,49.20,60.54
     >>|cRXP_WARN_You now have every quest for Excavation Site: Wetlands that starts outside. If one isn't ticked, go back and get it|r
     .accept 98815,1 >>Highland Hides
+    .accept 95646,1 >>Horrors in the Highland
     .accept 95647,1 >>Lost in the Thicket Things
     .accept 95772,1 >>Songblade Search
     *Next, outside the instance: Horrors in the Highland
