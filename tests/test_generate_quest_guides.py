@@ -101,9 +101,9 @@ def zone(quests, gray=False):
     return text(*gen.zone_guide(world(quests), WESTFALL, set(quests)), gray)
 
 
-def dungeon(quests, to_the_door=False):
+def dungeon(quests):
     w = world(quests)
-    return text(*gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES), to_the_door))
+    return text(*gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES)))
 
 
 class Parser(unittest.TestCase):
@@ -968,29 +968,6 @@ class Dungeons(unittest.TestCase):
         finally:
             del NPCS[60], NPCS[61]
         self.assertLess(max(out.index(".accept 10 "), out.index(".accept 11 ")), min(out.index(".complete 10,1"), out.index(".complete 11,1")), out)
-
-    def test_prerequisites_stop_at_the_door(self):
-        out = dungeon({
-            10: quest("First Step", 1, kill=[3]), 11: quest("Boss Hunt", 1, kill=[5], preQuestSingle=table(10)),
-            12: quest("Rescue", 7, taker=1, kill=[6]), 13: quest("Again", 1, kill=[6], preQuestSingle=table(11)),
-        }, to_the_door=True)
-        self.assertNotIn("Enter The Deadmines", out)
-        self.assertLess(out.index(".turnin 10"), out.index(".accept 11"), out)
-        for number in (".turnin 11", ".complete 11,1", ".accept 12", ".accept 13"):
-            self.assertNotIn(number, out)
-        door = out[out.index("You're at The Deadmines"):]
-        self.assertIn("*Boss Hunt\n*You get these inside: Rescue\n*These open after a visit: Again\n+Ready", door)
-
-    def test_a_quest_after_a_visit_is_not_listed_as_open_inside(self):
-        out = dungeon({
-            10: quest("Boss Hunt", 1, kill=[5]), 11: quest("Prisoner's Plea", 7, kill=[6], preQuestSingle=table(10)),
-            12: quest("Prisoner's Wish", 7, kill=[6]),
-        }, True)
-        self.assertRegex(out, r"You get these inside: Prisoner's Wish\n.*open after a visit: Prisoner's Plea")
-
-    def test_no_prerequisites_guide_when_all_quests_start_inside(self):
-        w = world({12: quest("Rescue", 7, kill=[6])})
-        self.assertFalse(gen.dungeon_guide(w, DEADMINES, gen.dungeon_quests(w, DEADMINES), True)[0].ready)
 
     def test_leaves_out_quests_that_never_go_there(self):
         elsewhere = quest("Elves", 1, kill=[27], zoneOrSort=DEADMINES)
