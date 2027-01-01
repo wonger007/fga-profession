@@ -97,6 +97,8 @@ Where a quest's own text names a cave, mine, building or landmark, the step star
 
 RestedXP shows no arrow to a place on the other continent, or while you are inside a dungeon. Where the next step may be across the sea, a travel step points to the nearest boat or zeppelin instead. It stays for all the steps over there, so also when you open a guide again halfway, and goes away once you are there. The first step of every guide names its zone ("Start in: Westfall"), and so does each step that goes on in another zone ("Next stop: Duskwood"). `scripts/travel.py` adds all this to every guide when the addon is built, so it isn't in the `.txt` files. Where a step names the next zone, it also names the nearest flight point, with its zone (`Camp Mojache, Feralas`). That is the nearest in a straight line within the zone, or in a neighboring zone with a road in; the guides don't know which flight points your character has. For Zephras Isle, the Darkspear Islands and Shen'dralas none is known yet.
 
+**Known issue:** inside Shadowfang Keep, some classes still see a travel step telling them to take a boat or zeppelin to the Eastern Kingdoms, where they already are. Ignore it, or tick "I'm in the Eastern Kingdoms" to clear it. It shows for paladins, rogues and warlocks in the Alliance's Shadowfang Keep guide, and for Undead paladins and warlocks in the Horde's Blackfathom Deeps guide, which also goes there.
+
 The routes are calculated, not played through. A spot or an objective can be off, most likely in the new zones.
 
 ### Included profession guides (42 total: 21 Horde, 21 Alliance)
