@@ -163,6 +163,7 @@ def check_audience(path, lines: list[str]) -> list[str]:
     errors = []
     within: dict[tuple[str, str], str] = {}  # race and class -> the dungeon they are in
     steps = "\n".join(line.strip() for line in lines).split("\nstep")[1:]
+    taken: set[int] = set()  # the quests accepted so far that need nothing from another guide
     for idx, step in enumerate(steps, 1):
         head, *body = step.split("\n")
         shared = "<<" not in head
@@ -179,7 +180,11 @@ def check_audience(path, lines: list[str]) -> list[str]:
         if enter and all(within.get(one) == enter for one in who):
             errors.append(f"{path}: step {idx}: says to enter {enter} right after a step inside")
         still = any(line.startswith(">>|cRXP_WARN_Still inside ") for line in body)
-        conditional = any(line.startswith((".isOnQuest", ".isQuestTurnedIn")) for line in body)
+        # every step checks the log for what the player skipped; one for who did something in another guide counts for nobody
+        needs = [{int(q) for q in re.findall(r"\d+", line)} for line in body if line.startswith((".isOnQuest", ".isQuestTurnedIn"))]
+        conditional = any(line.startswith("*Only if you have done") for line in body) or any(not quests & taken for quests in needs)
+        if not conditional:
+            taken |= {int(m[1]) for line in body if (m := re.match(r"\.accept (\d+) ", line))}
         if enter and not conditional:
             within |= dict.fromkeys(who, enter)
         elif not enter and not still and not any(line.startswith((">>|cRXP_WARN_Along the way", ">>|cRXP_WARN_On the way", ">>|cRXP_WARN_Before you leave")) for line in body):
@@ -343,12 +348,16 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
                 accepted.add(quest)
                 continue
             if quest not in accepted and (quest in here or (quest not in brought and not (command == "turnin" and maybe))):
-                errors.append(f"{where} has .{command} before .accept, and no .isOnQuest")
+                errors.append(f"{where} has .{command} before .accept" + ("" if quest in here else ", and no .isOnQuest"))
             if quest in turned_in:
                 errors.append(f"{where} has .{command} after it was turned in")
             if command == "turnin":
                 turned_in.add(quest)
     return errors
+
+
+# a quest only some have, in the steps that list what to have
+ALSO = r"^\s*\*Also (.+?)(?: \([^()]* only\))?, if (?:you could take it|you have done .*)$"
 
 
 def check_ready(path: pathlib.Path, text: str) -> list[str]:
@@ -357,6 +366,7 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
     accepted: set[int] = set()
     turned_in: set[int] = set()
     asked: set[int] = set()
+    titles = {int(q): name for q, name in re.findall(r"^\s*\.accept (\d+) >>Accept (.+?)(?: \(level \d+\))?(?: <<.*)?$", text, re.MULTILINE)}
     ready = here = ""
     about = re.search(r"^#displayname (.+?)(?: \(from level \d+\))?$", text, re.MULTILINE)  # the guide's own dungeon
     entered: set[str] = set()
@@ -372,7 +382,7 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
                 errors.append(f"{where}: says you have all the quests in a guide that isn't for a dungeon")
             banner, banner_asks = idx, checks
             known = set(re.findall(r"^\s*\.accept \d+,1 >>(.+?)(?: <<.*)?$", step, re.MULTILINE))
-            known |= set(re.findall(r"^\s*\*Also (.+?)(?: \([^()]* only\))?, if (?:you could take it|you have done .*)$", step, re.MULTILINE))
+            known |= set(re.findall(ALSO, step, re.MULTILINE))
             for line in re.findall(r"^\s*\*Next, outside the instance: (.+?)(?: <<.*)?$", step, re.MULTILINE):
                 names = sorted(quest_names(text.split("\n")), key=len, reverse=True)
                 while name := next((name for name in names if line == name or line.startswith(name + ", ")), ""):
@@ -387,7 +397,8 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
         if door:
             if "dungeons" not in pathlib.Path(path).parts:
                 errors.append(f"{where}: says ready to enter in a guide that isn't for a dungeon")
-            ready, here, asked = door[1], "", checks
+            also = set(re.findall(ALSO, step, re.MULTILINE))
+            ready, here, asked = door[1], "", checks | {q for q, name in titles.items() if name in also}
             first = ready not in entered and (not about or about[1] == ready)
             if first and checks and banner < last and any(k > last for k in done):
                 errors.append(f"{where}: no step after the last pick-up (step {last}) says that you have all the quests")
@@ -403,9 +414,8 @@ def check_ready(path: pathlib.Path, text: str) -> list[str]:
                 errors.append(f"{where}: goes into {inside[1]} without a step before it that says ready to enter")
             here, ready = inside[1], ""
             entered.add(here)
-            if ".isOnQuest" not in step:
-                for q in sorted({int(q) for q in re.findall(r"^\s*\.(?:complete|turnin) -?(\d+)", step, re.MULTILINE)} & accepted - asked):
-                    errors.append(f"{where}: needs quest {q}, which the step before going in doesn't ask for")
+            for q in sorted({int(q) for q in re.findall(r"^\s*\.(?:complete|turnin) -?(\d+)", step, re.MULTILINE)} & accepted - asked):
+                errors.append(f"{where}: needs quest {q}, which the step before going in doesn't ask for")
         else:
             ready = ""
             if "<<" not in step.split("\n")[0]:

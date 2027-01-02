@@ -2379,9 +2379,7 @@ class Writer:
             return False
         if (first.quest in self.g.outside) != (node.quest in self.g.outside):
             return False
-        if not first.dungeon and first.quest != node.quest and any(
-            n.quest in self.unsure and (n.goal["mixed"] or n.goal["verb"] in ("log", "note")) for n in (*group, node)
-        ):
+        if first.quest != node.quest and any(n.quest in self.unsure and self.has_box(n, [*group, node]) for n in (*group, node)):
             return False  # it has a box to tick, which nobody without that quest should have to
         if first.quest in self.g.outside and first.quest != node.quest:
             return False
@@ -2390,6 +2388,13 @@ class Writer:
         if first.place is None or node.place is None:
             return first.place is node.place and first.quest == node.quest
         return first.place[0] == node.place[0] and distance(first.place, node.place) <= SAME_STEP
+
+    def has_box(self, n: Node, group: list[Node]) -> bool:
+        """Whether an objective gets a box to tick by hand in a step with these. Inside a dungeon, what is done along the way
+        doesn't, and a part is ticked off by RestedXP with the last one."""
+        if n.goal["verb"] in ("log", "note") or not n.goal["mixed"]:
+            return n.goal["verb"] in ("log", "note")
+        return not n.dungeon or (n not in self.along and self.last_part_of(n.quest) not in group)
 
     def same_npc(self, a: Node, b: Node) -> bool:
         if b.kind not in "ATO" or a.at is None or b.at is None:

@@ -313,11 +313,16 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Highlord Omokk|r. Loot |cRXP_LOOT_Gemstone of Spirestone|r (Seal of Ascension)
-    >>Kill |cRXP_ENEMY_Highlord Omokk|r (Warlord's Command)
-    +Warlord's Command: part 2 done
     .complete -4742,1
     .mob Highlord Omokk
-    .isOnQuest 4742,4903
+    .isOnQuest 4742
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Highlord Omokk|r (Warlord's Command)
+    +Warlord's Command: part 2 done
+    .mob Highlord Omokk
+    .isOnQuest 4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -341,11 +346,16 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_War Master Voone|r. Loot |cRXP_LOOT_Gemstone of Smolderthorn|r (Seal of Ascension)
-    >>Kill |cRXP_ENEMY_War Master Voone|r (Warlord's Command)
-    +Warlord's Command: part 3 done
     .complete -4742,2
     .mob War Master Voone
-    .isOnQuest 4742,4903
+    .isOnQuest 4742
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_War Master Voone|r (Warlord's Command)
+    +Warlord's Command: part 3 done
+    .mob War Master Voone
+    .isOnQuest 4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -404,11 +414,16 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r. Loot |cRXP_LOOT_Gemstone of Bloodaxe|r (Seal of Ascension)
-    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (Warlord's Command)
-    +Warlord's Command: part 1 done
     .complete -4742,3
     .mob Overlord Wyrmthalak
-    .isOnQuest 4742,4903
+    .isOnQuest 4742
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Kill |cRXP_ENEMY_Overlord Wyrmthalak|r (Warlord's Command)
+    +Warlord's Command: part 1 done
+    .mob Overlord Wyrmthalak
+    .isOnQuest 4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r

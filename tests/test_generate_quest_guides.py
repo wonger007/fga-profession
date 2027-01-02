@@ -1058,6 +1058,11 @@ class Checks(unittest.TestCase):
         self.assertEqual(len(check(take.replace(".accept 9 >>", ".turnin 9 >>") + door + inside)), 1)
         self.assertEqual(len(check(take + door + inside + "step\n.turnin 8 >>Turn in Boars\n" + inside)), 1)  # the second visit needs a step of its own
         self.assertEqual(len(check(take + "step\n.accept 8,1 >>Boars\n")), 1)
+        guarded = inside.replace("-8,1\n", "-8,1\n.isOnQuest 8\n").replace("-9,1\n", "-9,1\n.isOnQuest 9\n")  # as the guides have it
+        self.assertEqual(check(take + door + guarded), [])
+        self.assertEqual(len(check(take + door.replace(".accept 9,1 >>Wolves\n", "") + guarded)), 1)
+        some = door.replace(".accept 9,1 >>Wolves\n", "*Also Wolves, if you have done Dogs (6, starts in Westfall)\n")
+        self.assertEqual(check(take + some + guarded), [])
         for head in ("step", "step << Paladin"):  # nothing comes between it and going in
             self.assertEqual(len(check(take + door + head + "\n>>Kill |cRXP_ENEMY_X|r (Boars)\n" + inside)), 1, head)
 
@@ -1122,6 +1127,22 @@ class Checks(unittest.TestCase):
         leaving = inside.replace("Enter Cave with a group", "Before you leave Cave: get what is still missing")
         self.assertEqual(val.check_trips(self.PATH, self.steps(inside, leaving, inside)), [])
         self.assertEqual(len(val.check_trips(self.PATH, self.steps(inside, town, leaving))), 1)
+
+    def test_quests_are_accepted_before_they_are_done(self):
+        take, kill, end = "step\n.accept 10 >>Accept Wolves\n", "step\n.complete -10,1\n.isOnQuest 10\n", "step\n.turnin -10 >>Turn in Wolves\n"
+        check = lambda text: val.check_quest_order(self.PATH, text)  # noqa: E731
+        self.assertEqual(check(take + kill + end), [])
+        self.assertEqual(check(kill + end), [])  # brought from elsewhere
+        self.assertEqual([e.partition(" has ")[2] for e in check(kill + take + end)], [".complete before .accept"])
+        self.assertIn(".turnin before .accept", "".join(check(end + take)))
+
+    def test_entering_twice_is_seen_in_steps_that_check_the_log(self):
+        take = "+Start\nstep\n.accept 8 >>Accept Boars\nstep\n.accept 9 >>Accept Wolves\n{}step\n"
+        enter = ">>|cRXP_WARN_Enter Cave with a group|r\n.complete -{0},1\n.isOnQuest {0}"
+        for only, wrong in (("", 1), ("*Only if you have done Dogs (6)\n", 0)):  # the first one shows only to who did something elsewhere
+            text = "step\n" + take.format("") + enter.format(9) + "\nstep\n" + enter.format(8)
+            text = text.replace("Accept Wolves\n", "Accept Wolves\n" + only)
+            self.assertEqual(len(val.check_audience(self.PATH, text.split("\n"))), wrong, text)
 
     def test_nobody_is_told_to_enter_twice(self):
         enter = ">>|cRXP_WARN_Enter Cave with a group|r"
@@ -1553,8 +1574,17 @@ class SkippedQuests(unittest.TestCase):
             self.assertEqual([], re.findall(r"(?m)^\s*\.(?:complete|turnin) \d.*", body), path)
             taken = set(re.findall(r"(?m)^\s*\.accept (\d+) ", body))
             for step in re.split(r"(?m)^(?=step\b)", body)[1:]:
-                if re.search(r"(?m)^\s*\+.*: (?:part \d+ )?done$", step) and taken:  # a box only for who has the quest
-                    self.assertIn(".isOnQuest ", step, path)
+                if re.search(r"(?m)^\s*\+(?:.*: (?:part \d+ )?done|Done, going there now|Done here)$", step) and taken:
+                    self.assertRegex(step, r"(?m)^\s*\.isOnQuest \d+$", path)  # a box only for who has that very quest
+
+    def test_a_box_for_one_quest_is_not_in_a_boss_step_of_another(self):
+        out = next(gen.GUIDES_DIR.glob("horde/dungeons/*Blackrock_Spire*")).read_text(encoding="utf-8")
+        steps = re.split(r"(?m)^(?=step\b)", out)
+        for boss, part in (("Highlord Omokk", 2), ("War Master Voone", 3), ("Overlord Wyrmthalak", 1)):
+            box = next(s for s in steps if f"+Warlord's Command: part {part} done" in s)
+            self.assertIn(boss, box)
+            self.assertIn(".isOnQuest 4903\n", box)
+            self.assertNotIn(".complete -4742", box)
 
 
 class LowestLevelFirst(unittest.TestCase):
@@ -1562,7 +1592,9 @@ class LowestLevelFirst(unittest.TestCase):
 
     def accepts(self, quests):
         w = world(quests)
-        return re.findall(r"\.accept (\d+) ", text(*gen.dungeon_guide(w, DEADMINES, set(quests))))
+        orders = [re.findall(r"\.accept (\d+) ", text(*gen.dungeon_guide(w, DEADMINES, set(quests)), gray=real)) for real in (False, True)]
+        self.assertEqual(*orders)  # also with the steps as the guides have them
+        return orders[0]
 
     def test_with_one_person(self):
         self.assertEqual(["11", "12", "10"], self.accepts({
@@ -1589,7 +1621,8 @@ class LowestLevelFirst(unittest.TestCase):
         for path in gen.GUIDES_DIR.glob("*/dungeons/*.txt"):
             body = path.read_text(encoding="utf-8")
             for step in re.split(r"(?m)^(?=step\b)", body)[1:]:
-                asked = [int(m[1]) for q in re.findall(r"\.accept (\d+),1 ", step) if (m := re.search(rf"\.accept {q} .*\(level (\d+)\)", body))]
+                levels = [re.search(rf"\.accept {q} .*\(level (\d+)\)", body) for q in re.findall(r"\.accept (\d+),1 ", step)]
+                asked = [int(m[1]) if m else 0 for m in levels]  # no level: everybody here has it
                 self.assertEqual(sorted(asked), asked, path)
 
 
