@@ -2265,9 +2265,9 @@ step
 -- Source: guides/alliance/14_Cozy_Sleeping_Bag_Alliance.txt
 RXPGuides.RegisterGuide([[
 #forever
-#version 1
+#version 2
 #group FGA Professions
-#subgroup Camping
+#subgroup Cozy Sleeping Bag
 #guideKind profession
 << Alliance
 #name 14 Cozy Sleeping Bag (A)

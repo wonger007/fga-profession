@@ -2236,9 +2236,9 @@ step
 -- Source: guides/horde/14_Cozy_Sleeping_Bag_Horde.txt
 RXPGuides.RegisterGuide([[
 #forever
-#version 1
+#version 2
 #group FGA Professions
-#subgroup Camping
+#subgroup Cozy Sleeping Bag
 #guideKind profession
 << Horde
 #name 14 Cozy Sleeping Bag (H)

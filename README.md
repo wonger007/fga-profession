@@ -118,7 +118,7 @@ Their plain-text source files live directly under `guides/horde/` and `guides/al
 - **Class & Forever Extras (Horde & Alliance):**
   - Lockpicking (1–300, `<< Horde Rogue` / `<< Alliance Rogue`).
   - Camping & Campfire Kits (Basic/Journeyman/Expert Campfire Kits + Tier 1–3 camp items & crafting station blueprints).
-  - Cozy Sleeping Bag (from level 14: the six-quest chain in order, with the way between the zones).
+  - Cozy Sleeping Bag, with its own entry under **FGA Professions** (from level 14: the six-quest chain in order, with the way between the zones).
   - Library Book Locator (all 40 books across Kalimdor & Eastern Kingdoms, leaving out second copies such as the Loch Modan copy of *Rumi of Gnomeregan*, routed geographically to Owen Thadd in Undercity or Garion Wendell in Stormwind City).
 
 ### Updating When Game or Addon Versions Change
