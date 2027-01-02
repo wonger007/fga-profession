@@ -111,6 +111,11 @@ step
     .goto Burning Steppes,84.84,69.12
     >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
     .turnin -4766,1 >>Turn in Mayara Brightwing if you have it
+    .target Mayara Brightwing
+    .isOnQuest 4766
+step
+    .goto Burning Steppes,84.84,69.12
+    >>Talk to |cRXP_FRIENDLY_Mayara Brightwing|r
     .accept 4764 >>Accept Doomrigger's Clasp
     .target Mayara Brightwing
     *Doomrigger's Clasp: done inside Blackrock Spire. Pick it up now, finish it with a group
@@ -130,7 +135,8 @@ step
     .goto Burning Steppes,26.40,24.45
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Magma or Lava?|r (Magma or Lava?)
     *Magma or Lava?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84396,1
+    .complete -84396,1
+    .isOnQuest 84396
 step
     .goto Burning Steppes,53.00,24.40
     >>|cRXP_WARN_The next quests are for level 58 and up. If you're lower, do another zone of your level first|r
@@ -152,5 +158,5 @@ step
     .goto Burning Steppes,52.82,24.78
     >>Open |cRXP_PICK_Brass-fitted Flam-Tamp Flange|r. Loot |cRXP_LOOT_Brass-fitted Flam-Tamp Flange|r (Poacher's Den)
     *Poacher's Den: keep it, you turn it in when you go to Nami in Winterspring
-    .complete 84211,2
+    .complete -84211,2
     .isOnQuest 84211

@@ -18,7 +18,8 @@ step
 step
     .goto Swamp of Sorrows,66.60,48.10
     >>Search for the Temple of Atal'Hakkar (In Search of The Temple)
-    .complete 1448,1
+    .complete -1448,1
+    .isOnQuest 1448
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -27,9 +28,14 @@ step << Warrior
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .turnin 1448 >>Turn in In Search of The Temple
+    .turnin -1448 >>Turn in In Search of The Temple
+    .target Brohann Caskbelly
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
     .accept 1449 >>Accept To The Hinterlands
     .target Brohann Caskbelly
+    .isQuestTurnedIn 1448
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
@@ -38,22 +44,33 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,44.60,68.54
     >>Kill |cRXP_ENEMY_Searing Ghoul|r, |cRXP_ENEMY_Skeletal Acolyte|r or |cRXP_ENEMY_Skeletal Executioner|r. Loot 20 |cRXP_LOOT_Minion's Scourgestone|r (Dispelling Evil)
-    .complete 8414,1
+    .complete -8414,1
     .mob Searing Ghoul
     .mob Skeletal Acolyte
     .mob Skeletal Executioner
+    .isOnQuest 8414
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,52.05,83.27
     >>Talk to |cRXP_FRIENDLY_High Priest Thel'danis|r
-    .turnin 8414 >>Turn in Dispelling Evil << Dwarf Paladin/Human Paladin
+    .turnin -8414 >>Turn in Dispelling Evil << Dwarf Paladin/Human Paladin
+    .target High Priest Thel'danis
+step << Dwarf Paladin/Human Paladin
+    .goto Western Plaguelands,52.05,83.27
+    >>Talk to |cRXP_FRIENDLY_High Priest Thel'danis|r
     .accept 8416 >>Accept Inert Scourgestones (level 50) << Dwarf Paladin/Human Paladin
     .target High Priest Thel'danis
+    .isQuestTurnedIn 8414
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
-    .turnin 8416 >>Turn in Inert Scourgestones << Dwarf Paladin/Human Paladin
+    .turnin -8416 >>Turn in Inert Scourgestones << Dwarf Paladin/Human Paladin
+    .target Commander Ashlam Valorfist
+step << Dwarf Paladin/Human Paladin
+    .goto Western Plaguelands,42.70,84.03
+    >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
     .accept 8418 >>Accept Forging the Mightstone (level 50) << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
+    .isQuestTurnedIn 8416
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
     >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor, upstairs
@@ -62,21 +79,36 @@ step << Rogue
 step
     .goto The Hinterlands,11.81,46.76
     >>Talk to |cRXP_FRIENDLY_Falstad Wildhammer|r in Aerie Peak
-    .turnin 1449 >>Turn in To The Hinterlands
+    .turnin -1449 >>Turn in To The Hinterlands
+    .target Falstad Wildhammer
+step
+    .goto The Hinterlands,11.81,46.76
+    >>Talk to |cRXP_FRIENDLY_Falstad Wildhammer|r in Aerie Peak
     .accept 1450 >>Accept Gryphon Master Talonaxe
     .target Falstad Wildhammer
+    .isQuestTurnedIn 1449
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 1450 >>Turn in Gryphon Master Talonaxe
+    .turnin -1450 >>Turn in Gryphon Master Talonaxe
+    .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
     .accept 1451 >>Accept Rhapsody Shindigger
     .target Gryphon Master Talonaxe
+    .isQuestTurnedIn 1450
 step
     .goto The Hinterlands,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1451 >>Turn in Rhapsody Shindigger
+    .turnin -1451 >>Turn in Rhapsody Shindigger
+    .target Rhapsody Shindigger
+step
+    .goto The Hinterlands,26.94,48.59
+    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
     .accept 1452 >>Accept Rhapsody's Kalimdor Kocktail
     .target Rhapsody Shindigger
+    .isQuestTurnedIn 1451
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
@@ -90,9 +122,10 @@ step << Druid
 step << Druid
     .goto Un'Goro Crater,48.33,81.52
     >>Kill |cRXP_ENEMY_Gorishi Wasp|r or |cRXP_ENEMY_Gorishi Stinger|r. Loot 8 |cRXP_LOOT_Gorishi Sting|r (Bloodpetal Poison)
-    .complete 9052,1
+    .complete -9052,1
     .mob Gorishi Wasp
     .mob Gorishi Stinger
+    .isOnQuest 9052
 step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
@@ -101,31 +134,44 @@ step
 step << Druid
     .goto Un'Goro Crater,61.93,23.73
     >>Open |cRXP_PICK_Bloodpetal Sprout|r. Loot 8 |cRXP_LOOT_Bloodcap|r (Bloodpetal Poison)
-    .complete 9052,2
+    .complete -9052,2
+    .isOnQuest 9052
 step
     .goto Un'Goro Crater,65.54,27.82
     >>Kill |cRXP_ENEMY_Bloodpetal Lasher|r or |cRXP_ENEMY_Bloodpetal Thresher|r. Loot 15 |cRXP_LOOT_Bloodpetal|r (Muigin and Larion)
-    .complete 4141,1
+    .complete -4141,1
     .mob Bloodpetal Lasher
     .mob Bloodpetal Thresher
+    .isOnQuest 4141
 step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 9052 >>Turn in Bloodpetal Poison << Druid
+    .turnin -9052 >>Turn in Bloodpetal Poison << Druid
+    .target Torwa Pathfinder
+step << Druid
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .accept 9051 >>Accept Toxic Test (level 50) << Druid
     .target Torwa Pathfinder
+    .isQuestTurnedIn 9052
 step << Druid
     .goto Un'Goro Crater,57.26,23.68
     >>Go to |cRXP_PICK_Devilsaur|r and do what the quest asks (Toxic Test)
-    .complete 9051,1
+    .complete -9051,1
     .use 22432
     .target Devilsaur
+    .isOnQuest 9051
 step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
-    .turnin 4141 >>Turn in Muigin and Larion
+    .turnin -4141 >>Turn in Muigin and Larion
+    .target Muigin
+step
+    .goto Un'Goro Crater,42.94,9.64
+    >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
     .accept 4142 >>Accept A Visit to Gregan (level 47)
     .target Muigin
+    .isQuestTurnedIn 4141
 step
     .goto Feralas,31.83,45.61
     >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r in Feathermoon Stronghold
@@ -134,46 +180,69 @@ step
 step
     .goto Feralas,43.97,36.36
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
-    .complete 3520,1
+    .complete -3520,1
     .use 10699
     .target Screecher Spirit
+    .isOnQuest 3520
 step
     .goto Feralas,45.12,25.57
     >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
-    .turnin 4142 >>Turn in A Visit to Gregan
+    .turnin -4142 >>Turn in A Visit to Gregan
+    .target Gregan Brewspewer
+step
+    .goto Feralas,45.12,25.57
+    >>Talk to |cRXP_FRIENDLY_Gregan Brewspewer|r
     .accept 4143 >>Accept Haze of Evil (level 47)
     .target Gregan Brewspewer
+    .isQuestTurnedIn 4142
 step
     .goto Feralas,49.49,31.33
     >>Kill |cRXP_ENEMY_Ironfur Patriarch|r. Loot 3 |cRXP_LOOT_Ironfur Liver|r (Rhapsody's Kalimdor Kocktail)
     >>Kill |cRXP_ENEMY_Groddoc Thunderer|r. Loot 3 |cRXP_LOOT_Groddoc Liver|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,2
-    .complete 1452,3
+    .complete -1452,2
+    .complete -1452,3
     .mob Ironfur Patriarch
     .mob Groddoc Thunderer
+    .isOnQuest 1452
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3520 >>Turn in Screecher Spirits
+    .turnin -3520 >>Turn in Screecher Spirits
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
+    .isQuestTurnedIn 3520
 step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3445 >>Turn in The Sunken Temple
+    .turnin -3445 >>Turn in The Sunken Temple
+    .target Marvon Rivetseeker
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .accept 3444 >>Accept The Stone Circle (level 46)
     .target Marvon Rivetseeker
+    .isQuestTurnedIn 3445
 step
     .goto Tanaris,44.38,40.05
     >>Kill |cRXP_ENEMY_Fire Roc|r. Loot 3 |cRXP_LOOT_Roc Gizzard|r (Rhapsody's Kalimdor Kocktail)
-    .complete 1452,1
+    .complete -1452,1
     .mob Fire Roc
+    .isOnQuest 1452
 step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 9051 >>Turn in Toxic Test << Druid
+    .turnin -9051 >>Turn in Toxic Test << Druid
+    .target Torwa Pathfinder
+step << Druid
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .accept 9053 >>Accept A Better Ingredient (level 50) << Druid
     .target Torwa Pathfinder
+    .isQuestTurnedIn 9051
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -186,33 +255,47 @@ step
     .complete -3527,1
     .mob Theka the Martyr
     .mob Theka the Martyr Shapeshift
+    .isOnQuest 3527
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
     >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,2
     .mob Hydromancer Velratha
+    .isOnQuest 3527
 step
     .goto The Barrens,62.50,38.54
     >>In Marvon Rivetseeker's workshop in Ratchet: Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
-    .complete 3444,1
+    .complete -3444,1
+    .isOnQuest 3444
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .turnin -3527 >>Turn in The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 4787 >>Accept The Ancient Egg
     .target Yeh'kinya
+    .isQuestTurnedIn 3527
 step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3444 >>Turn in The Stone Circle
+    .turnin -3444 >>Turn in The Stone Circle
+    .target Marvon Rivetseeker
+step
+    .goto Tanaris,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .accept 3446 >>Accept Into the Depths (level 46)
     .accept 3447 >>Accept Secret of the Circle (level 46)
     .target Marvon Rivetseeker
+    .isQuestTurnedIn 3444
 step
     .goto The Hinterlands,57.58,86.79
     >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
-    .complete 4787,1
+    .complete -4787,1
+    .isOnQuest 4787
 step
     .goto The Hinterlands,33.75,75.21
     >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
@@ -221,15 +304,25 @@ step
 step
     .goto The Hinterlands,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1452 >>Turn in Rhapsody's Kalimdor Kocktail
+    .turnin -1452 >>Turn in Rhapsody's Kalimdor Kocktail
+    .target Rhapsody Shindigger
+step
+    .goto The Hinterlands,26.94,48.59
+    >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
     .accept 1469 >>Accept Rhapsody's Tale
     .target Rhapsody Shindigger
+    .isQuestTurnedIn 1452
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 4787 >>Turn in The Ancient Egg
+    .turnin -4787 >>Turn in The Ancient Egg
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
+    .isQuestTurnedIn 4787
 step << Hunter
     .goto Darnassus,42.21,7.27
     >>Talk to |cRXP_FRIENDLY_Dorion|r
@@ -240,166 +333,253 @@ step << Mage
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .accept 8251 >>Accept Magic Dust (level 50) << Mage
     .target Archmage Xylem
-step << Hunter/Priest
+step << Hunter
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8151 >>Turn in The Hunter's Charm << Hunter
+    .turnin -8151 >>Turn in The Hunter's Charm << Hunter
+    .target Ogtinc
+step << Hunter
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 8153 >>Accept Courser Antlers (level 50) << Hunter
+    .target Ogtinc
+    .isQuestTurnedIn 8151
+step << Priest
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 8255 >>Accept Of Coursers We Know (level 50) << Priest
     .target Ogtinc
 step << Rogue
     .goto Azshara,47.58,30.33
     >>Kill |cRXP_ENEMY_Blackmaw Shaman|r or |cRXP_ENEMY_Timbermaw Shaman|r. Loot |cRXP_LOOT_Sealed Azure Bag|r (Sealed Azure Bag)
-    .complete 8234,1
+    .complete -8234,1
     .mob Blackmaw Shaman
     .mob Timbermaw Shaman
+    .isOnQuest 8234
 step << Mage
     .goto Azshara,58.02,28.18
     >>Kill |cRXP_ENEMY_Blood Elf Reclaimer|r or |cRXP_ENEMY_Blood Elf Surveyor|r. Loot 10 |cRXP_LOOT_Glittering Dust|r (Magic Dust)
-    .complete 8251,1
+    .complete -8251,1
     .mob Blood Elf Reclaimer
     .mob Blood Elf Surveyor
+    .isOnQuest 8251
 step << Hunter
     .goto Azshara,48.04,82.53
     >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot |cRXP_LOOT_Perfect Courser Antler|r (Courser Antlers)
-    .complete 8153,1
+    .complete -8153,1
     .mob Mosshoof Courser
+    .isOnQuest 8153
 step << Priest
     .goto Azshara,48.04,82.53
     >>Kill |cRXP_ENEMY_Mosshoof Courser|r. Loot 4 |cRXP_LOOT_Healthy Courser Gland|r (Of Coursers We Know)
-    .complete 8255,1
+    .complete -8255,1
     .mob Mosshoof Courser
+    .isOnQuest 8255
 step << Hunter/Priest
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8153 >>Turn in Courser Antlers << Hunter
-    .turnin 8255 >>Turn in Of Coursers We Know << Priest
+    .turnin -8153 >>Turn in Courser Antlers << Hunter
+    .turnin -8255 >>Turn in Of Coursers We Know << Priest
+    .target Ogtinc
+step << Hunter
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 8231 >>Accept Wavethrashing (level 50) << Hunter
+    .target Ogtinc
+    .isQuestTurnedIn 8153
+step << Priest
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 8256 >>Accept The Ichor of Undeath (level 50) << Priest
     .target Ogtinc
+    .isQuestTurnedIn 8255
 step << Mage/Rogue
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8234 >>Turn in Sealed Azure Bag << Rogue
-    .turnin 8251 >>Turn in Magic Dust << Mage
+    .turnin -8234 >>Turn in Sealed Azure Bag << Rogue
+    .turnin -8251 >>Turn in Magic Dust << Mage
+    .target Archmage Xylem
+step << Rogue
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .accept 8235 >>Accept Encoded Fragments (level 50) << Rogue
+    .target Archmage Xylem
+    .isQuestTurnedIn 8234
+step << Mage
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .accept 8252 >>Accept The Siren's Coral (level 50) << Mage
     .target Archmage Xylem
+    .isQuestTurnedIn 8251
 step << Priest
     .goto Azshara,16.57,69.40
     >>Kill |cRXP_ENEMY_Highborne Apparition|r or |cRXP_ENEMY_Highborne Lichling|r. Loot |cRXP_LOOT_Ichor of Undeath|r (The Ichor of Undeath)
-    .complete 8256,1
+    .complete -8256,1
     .mob Highborne Apparition
     .mob Highborne Lichling
+    .isOnQuest 8256
 step << Hunter
     .goto Azshara,85.54,11.69
     >>Kill |cRXP_ENEMY_Young Wavethrasher|r. Loot 6 |cRXP_LOOT_Wavethrasher Scales|r (Wavethrashing)
-    .complete 8231,1
+    .complete -8231,1
     .mob Young Wavethrasher
+    .isOnQuest 8231
 step << Rogue
     .goto Azshara,69.16,27.22
     >>Kill |cRXP_ENEMY_Forest Ooze|r. Loot 10 |cRXP_LOOT_Encoded Fragment|r (Encoded Fragments)
-    .complete 8235,1
+    .complete -8235,1
     .mob Forest Ooze
+    .isOnQuest 8235
 step << Hunter/Priest
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8231 >>Turn in Wavethrashing << Hunter
-    .turnin 8256 >>Turn in The Ichor of Undeath << Priest
+    .turnin -8231 >>Turn in Wavethrashing << Hunter
+    .turnin -8256 >>Turn in The Ichor of Undeath << Priest
+    .target Ogtinc
+step << Hunter
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 8232 >>Accept The Green Drake (level 50) << Hunter
+    .target Ogtinc
+    .isQuestTurnedIn 8231
+step << Priest
+    .goto Azshara,42.40,42.62
+    >>Talk to |cRXP_FRIENDLY_Ogtinc|r
     .accept 8257 >>Accept Blood of Morphaz (level 50) << Priest
     .target Ogtinc
+    .isQuestTurnedIn 8256
 step << Mage
     .goto Azshara,38.12,53.04
     >>Kill |cRXP_ENEMY_Spitelash Siren|r. Loot 6 |cRXP_LOOT_Enchanted Coral|r (The Siren's Coral)
-    .complete 8252,1
+    .complete -8252,1
     .mob Spitelash Siren
+    .isOnQuest 8252
 step << Mage/Rogue
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8235 >>Turn in Encoded Fragments << Rogue
-    .turnin 8252 >>Turn in The Siren's Coral << Mage
+    .turnin -8235 >>Turn in Encoded Fragments << Rogue
+    .turnin -8252 >>Turn in The Siren's Coral << Mage
+    .target Archmage Xylem
+step << Rogue
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .accept 8236 >>Accept The Azure Key (level 50) << Rogue
+    .target Archmage Xylem
+    .isQuestTurnedIn 8235
+step << Mage
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .accept 8253 >>Accept Destroy Morphaz (level 50) << Mage
     .target Archmage Xylem
+    .isQuestTurnedIn 8252
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .turnin -1469 >>Turn in Rhapsody's Tale
+    .target Brohann Caskbelly
+step
+    .goto Stormwind City,69.45,40.40
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .accept 1475 >>Accept Into The Temple of Atal'Hakkar
+    .target Brohann Caskbelly
+    .isQuestTurnedIn 1469
 step << Warlock
     .goto Stormwind City,39.24,84.96
     >>Talk to |cRXP_FRIENDLY_Demisette Cloyce|r
     .accept 8419 >>Accept An Imp's Request (level 50) << Warlock
     .target Demisette Cloyce
-step
-    .goto Stormwind City,69.45,40.40
-    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .turnin 1469 >>Turn in Rhapsody's Tale
-    .accept 1475 >>Accept Into The Temple of Atal'Hakkar
-    .target Brohann Caskbelly
 step << Warlock
     .goto Felwood,36.90,66.85
     >>Kill |cRXP_ENEMY_Jadefire Felsworn|r, |cRXP_ENEMY_Jadefire Shadowstalker|r or |cRXP_ENEMY_Jadefire Rogue|r. Loot |cRXP_LOOT_Felcloth|r (An Imp's Request)
-    .complete 8419,1
+    .complete -8419,1
     .mob Jadefire Felsworn
     .mob Jadefire Shadowstalker
     .mob Jadefire Rogue
+    .isOnQuest 8419
 step << Warlock
     .goto Felwood,41.36,45.02
     >>Talk to |cRXP_FRIENDLY_Impsy|r
-    .turnin 8419 >>Turn in An Imp's Request << Warlock
+    .turnin -8419 >>Turn in An Imp's Request << Warlock
+    .target Impsy
+step << Warlock
+    .goto Felwood,41.36,45.02
+    >>Talk to |cRXP_FRIENDLY_Impsy|r
     .accept 8421 >>Accept The Wrong Stuff (level 50) << Warlock
     .target Impsy
+    .isQuestTurnedIn 8419,8420
 step << Warlock
     .goto Felwood,41.74,48.88
     >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot 4 |cRXP_LOOT_Bloodvenom Essence|r (The Wrong Stuff)
-    .complete 8421,2
+    .complete -8421,2
     .mob Tainted Ooze
+    .isOnQuest 8421
 step << Warlock
     .goto Felwood,47.84,26.45
     >>Kill |cRXP_ENEMY_Irontree Stomper|r or |cRXP_ENEMY_Irontree Wanderer|r. Loot 10 |cRXP_LOOT_Rotting Wood|r (The Wrong Stuff)
-    .complete 8421,1
+    .complete -8421,1
     .mob Irontree Stomper
     .mob Irontree Wanderer
+    .isOnQuest 8421
 step << Warlock
     .goto Felwood,41.36,45.02
     >>Talk to |cRXP_FRIENDLY_Impsy|r
-    .turnin 8421 >>Turn in The Wrong Stuff << Warlock
+    .turnin -8421 >>Turn in The Wrong Stuff << Warlock
+    .target Impsy
+step << Warlock
+    .goto Felwood,41.36,45.02
+    >>Talk to |cRXP_FRIENDLY_Impsy|r
     .accept 8422 >>Accept Trolls of a Feather (level 50) << Warlock
     .target Impsy
+    .isQuestTurnedIn 8421
 step << Warrior
     .goto Blasted Lands,51.40,38.60
     >>Kill 7 |cRXP_ENEMY_Helboar|r (Warrior Kinship)
-    .complete 8423,1
+    .complete -8423,1
     .mob Helboar
+    .isOnQuest 8423
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 8423 >>Turn in Warrior Kinship << Warrior
+    .turnin -8423 >>Turn in Warrior Kinship << Warrior
+    .target Fallen Hero of the Horde
+step << Warrior
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 8424 >>Accept War on the Shadowsworn (level 50) << Warrior
     .target Fallen Hero of the Horde
+    .isQuestTurnedIn 8423
 step << Warrior
     .goto Blasted Lands,66.72,31.69
     >>Kill |cRXP_ENEMY_Shadowsworn Adept|r (War on the Shadowsworn)
     >>Kill |cRXP_ENEMY_Shadowsworn Thug|r (War on the Shadowsworn)
     >>Kill |cRXP_ENEMY_Shadowsworn Cultist|r (War on the Shadowsworn)
-    .complete 8424,1
-    .complete 8424,3
-    .complete 8424,2
+    .complete -8424,1
+    .complete -8424,3
+    .complete -8424,2
     .mob Shadowsworn Adept
     .mob Shadowsworn Thug
     .mob Shadowsworn Cultist
+    .isOnQuest 8424
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 8424 >>Turn in War on the Shadowsworn << Warrior
+    .turnin -8424 >>Turn in War on the Shadowsworn << Warrior
+    .target Fallen Hero of the Horde
+step << Warrior
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 8425 >>Accept Voodoo Feathers (level 50) << Warrior
     .target Fallen Hero of the Horde
+    .isQuestTurnedIn 8424
 step
     .goto Swamp of Sorrows,74.77,46.71
     >>|cRXP_WARN_You now have every quest for The Temple of Atal'Hakkar that starts outside. If one isn't ticked, go back and get it|r
+    .accept 1446,1 >>Jammal'an the Prophet
+    .accept 3528,1 >>The God Hakkar
     .accept 1475,1 >>Into The Temple of Atal'Hakkar
     .accept 3446,1 >>Into the Depths
     .accept 3447,1 >>Secret of the Circle
     .accept 4143,1 >>Haze of Evil
-    .accept 1446,1 >>Jammal'an the Prophet
-    .accept 3528,1 >>The God Hakkar
     .accept 8232,1 >>The Green Drake << Hunter
     .accept 8236,1 >>The Azure Key << Rogue
     .accept 8253,1 >>Destroy Morphaz << Mage
@@ -414,16 +594,17 @@ step
     .goto Swamp of Sorrows,74.77,46.71
     >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot 10 |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
     *Into The Temple of Atal'Hakkar: outside the instance, before you go in. There is more of it inside
-    .complete 1475,1
+    .complete -1475,1
+    .isOnQuest 1475
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 1446,1 >>Jammal'an the Prophet
+    .accept 3528,1 >>The God Hakkar
     .accept 1475,1 >>Into The Temple of Atal'Hakkar
     .accept 3446,1 >>Into the Depths
     .accept 3447,1 >>Secret of the Circle
     .accept 4143,1 >>Haze of Evil
-    .accept 1446,1 >>Jammal'an the Prophet
-    .accept 3528,1 >>The God Hakkar
     .accept 8232,1 >>The Green Drake << Hunter
     .accept 8236,1 >>The Azure Key << Rogue
     .accept 8253,1 >>Destroy Morphaz << Mage
@@ -443,11 +624,12 @@ step
     .mob Murk Worm
     .mob Saturated Ooze
     .mob Deep Lurker
+    .isOnQuest 4143
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Enter The Temple of Atal'Hakkar with a group|r
     >>Click |cRXP_PICK_Altar of Hakkar|r
-    .turnin 3446 >>Turn in Into the Depths
+    .turnin -3446 >>Turn in Into the Depths
 step << Druid
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
@@ -455,12 +637,13 @@ step << Druid
     >>Kill |cRXP_ENEMY_Atal'alarion|r. Loot |cRXP_LOOT_Putrid Vine|r (A Better Ingredient)
     .complete -9053,1
     .mob Atal'alarion
+    .isOnQuest 9053
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Click the statues around the circle in this order: south, north, southwest, southeast, northwest, northeast. Atal'alarion shows up, and so does the Idol of Hakkar
     >>Click |cRXP_PICK_Idol of Hakkar|r
-    .turnin 3447 >>Turn in Secret of the Circle
+    .turnin -3447 >>Turn in Secret of the Circle
 step << Dwarf Paladin/Human Paladin
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
@@ -476,6 +659,7 @@ step << Dwarf Paladin/Human Paladin
     .mob Mijan
     .mob Zolo
     .mob Loro
+    .isOnQuest 8418
 step << Warlock
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
@@ -491,6 +675,7 @@ step << Warlock
     .mob Mijan
     .mob Zolo
     .mob Loro
+    .isOnQuest 8422
 step << Warrior
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
@@ -506,12 +691,14 @@ step << Warrior
     .mob Mijan
     .mob Zolo
     .mob Loro
+    .isOnQuest 8425
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Use the |cRXP_LOOT_Egg of Hakkar|r in the Sanctum of the Fallen God. Kill the |cRXP_ENEMY_Hakkari Bloodkeepers|r and put out the four Eternal Flames with their |cRXP_LOOT_Hakkari Blood|r. Then kill the |cRXP_ENEMY_Avatar of Hakkar|r and use his |cRXP_LOOT_Essence of Hakkar|r on the egg (The God Hakkar)
     .complete -3528,1
     .use 10465
+    .isOnQuest 3528
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
@@ -519,30 +706,35 @@ step
     >>Kill |cRXP_ENEMY_Jammal'an the Prophet|r. Loot |cRXP_LOOT_Head of Jammal'an|r (Jammal'an the Prophet)
     .complete -1446,1
     .mob Jammal'an the Prophet
+    .isOnQuest 1446
 step << Hunter
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Tooth of Morphaz|r (The Green Drake)
     .complete -8232,1
     .mob Morphaz
+    .isOnQuest 8232
 step << Rogue
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Azure Key|r (The Azure Key)
     .complete -8236,1
     .mob Morphaz
+    .isOnQuest 8236
 step << Mage
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Arcane Shard|r (Destroy Morphaz)
     .complete -8253,1
     .mob Morphaz
+    .isOnQuest 8253
 step << Priest
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Kill |cRXP_ENEMY_Morphaz|r. Loot |cRXP_LOOT_Blood of Morphaz|r (Blood of Morphaz)
     .complete -8257,1
     .mob Morphaz
+    .isOnQuest 8257
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
@@ -556,7 +748,7 @@ step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Still inside The Temple of Atal'Hakkar|r
     >>Click |cRXP_PICK_Essence Font|r
-    .turnin 3373 >>Turn in The Essence of Eranikus
+    .turnin -3373 >>Turn in The Essence of Eranikus
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Before you leave The Temple of Atal'Hakkar: get what is still missing|r
@@ -565,63 +757,64 @@ step
     .mob Murk Worm
     .mob Saturated Ooze
     .mob Deep Lurker
+    .isOnQuest 4143
 step << Warrior
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 8425 >>Turn in Voodoo Feathers << Warrior
+    .turnin -8425 >>Turn in Voodoo Feathers << Warrior
     .target Fallen Hero of the Horde
 step
     .goto Stormwind City,69.45,40.40
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .turnin 1475 >>Turn in Into The Temple of Atal'Hakkar
+    .turnin -1475 >>Turn in Into The Temple of Atal'Hakkar
     .target Brohann Caskbelly
 step
     .goto The Hinterlands,33.75,75.21
     >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
-    .turnin 1446 >>Turn in Jammal'an the Prophet
+    .turnin -1446 >>Turn in Jammal'an the Prophet
     .target Atal'ai Exile
 step << Rogue
     .goto Alterac Mountains,86.02,78.88
     >>Talk to |cRXP_FRIENDLY_Lord Jorach Ravenholdt|r at Ravenholdt Manor, upstairs
-    .turnin 8236 >>Turn in The Azure Key << Rogue
+    .turnin -8236 >>Turn in The Azure Key << Rogue
     .target Lord Jorach Ravenholdt
 step << Dwarf Paladin/Human Paladin
     .goto Western Plaguelands,42.70,84.03
     >>Talk to |cRXP_FRIENDLY_Commander Ashlam Valorfist|r at Chillwind Camp
-    .turnin 8418 >>Turn in Forging the Mightstone << Dwarf Paladin/Human Paladin
+    .turnin -8418 >>Turn in Forging the Mightstone << Dwarf Paladin/Human Paladin
     .target Commander Ashlam Valorfist
 step << Warlock
     .goto Felwood,41.36,45.02
     >>Talk to |cRXP_FRIENDLY_Impsy|r
-    .turnin 8422 >>Turn in Trolls of a Feather << Warlock
+    .turnin -8422 >>Turn in Trolls of a Feather << Warlock
     .target Impsy
 step << Priest
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
-    .turnin 8257 >>Turn in Blood of Morphaz << Priest
+    .turnin -8257 >>Turn in Blood of Morphaz << Priest
     .target Greta Mosshoof
 step << Mage
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 8253 >>Turn in Destroy Morphaz << Mage
+    .turnin -8253 >>Turn in Destroy Morphaz << Mage
     .target Archmage Xylem
 step << Hunter
     .goto Azshara,42.40,42.62
     >>Talk to |cRXP_FRIENDLY_Ogtinc|r
-    .turnin 8232 >>Turn in The Green Drake << Hunter
+    .turnin -8232 >>Turn in The Green Drake << Hunter
     .target Ogtinc
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3528 >>Turn in The God Hakkar
+    .turnin -3528 >>Turn in The God Hakkar
     .target Yeh'kinya
 step << Druid
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 9053 >>Turn in A Better Ingredient << Druid
+    .turnin -9053 >>Turn in A Better Ingredient << Druid
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,42.94,9.64
     >>Talk to |cRXP_FRIENDLY_Muigin|r at Marshal's Refuge
-    .turnin 4143 >>Turn in Haze of Evil
+    .turnin -4143 >>Turn in Haze of Evil
     .target Muigin

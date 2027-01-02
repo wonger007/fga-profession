@@ -58,7 +58,7 @@ step
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 683 >>Turn in Sara Balloo's Plea
+    .turnin -683 >>Turn in Sara Balloo's Plea
     .target King Magni Bronzebeard
     .isOnQuest 683
 step
@@ -76,7 +76,7 @@ step
 step
     .goto Ironforge,39.04,88.05
     >>Talk to |cRXP_FRIENDLY_Grand Mason Marblesten|r
-    .turnin 686 >>Turn in A King's Tribute
+    .turnin -686 >>Turn in A King's Tribute
     .target Grand Mason Marblesten
     .isOnQuest 686
 step
@@ -105,7 +105,7 @@ step
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 700 >>Turn in A King's Tribute
+    .turnin -700 >>Turn in A King's Tribute
     .target King Magni Bronzebeard
     .isOnQuest 700
 step

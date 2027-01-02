@@ -99,13 +99,14 @@ step
 step
     .goto Ashenvale,78.33,44.82
     >>Talk to |cRXP_FRIENDLY_Anilia|r at Xavian
-    .turnin 1021 >>Turn in Vile Satyr! Dryads in Danger!
+    .turnin -1021 >>Turn in Vile Satyr! Dryads in Danger!
     .target Anilia
 step
     .goto Ashenvale,78.33,44.82
     >>Talk to |cRXP_FRIENDLY_Anilia|r at Xavian
     .accept 1031 >>Accept The Branch of Cenarius
     .target Anilia
+    .isQuestTurnedIn 1021
     .maxlevel 40
 step
     .goto Ashenvale,77.99,42.42
@@ -153,7 +154,7 @@ step
 step
     .goto Ashenvale,85.24,44.71
     >>Talk to |cRXP_FRIENDLY_Kayneth Stillwind|r at Forest Song
-    .turnin 4581 >>Turn in Kayneth Stillwind
+    .turnin -4581 >>Turn in Kayneth Stillwind
     .turnin -1011,1 >>Turn in Forsaken Diseases
     .target Kayneth Stillwind
 step

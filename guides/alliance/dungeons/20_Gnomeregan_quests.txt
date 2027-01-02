@@ -25,6 +25,21 @@ step
     .accept 2928 >>Accept Gyrodrillmatic Excavationators
     .target Shoni the Shilent
 step
+    .goto Ironforge,69.55,50.33
+    >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r
+    .turnin -2923 >>Turn in Tinkmaster Overspark
+    .target Tinkmaster Overspark
+step
+    .goto Ironforge,69.55,50.33
+    >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r
+    .accept 2922 >>Accept Save Techbot's Brain!
+    .target Tinkmaster Overspark
+step
+    .goto Ironforge,69.18,50.55
+    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
+    .accept 2927 >>Accept The Day After
+    .target Gnoarn
+step
     .goto Ironforge,67.92,46.10
     >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
     .accept 2924 >>Accept Essential Artificials (level 24)
@@ -40,43 +55,42 @@ step
     .accept 2929 >>Accept The Grand Betrayal (level 25)
     .target High Tinker Mekkatorque
 step
-    .goto Ironforge,69.55,50.33
-    >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r
-    .turnin 2923 >>Turn in Tinkmaster Overspark
-    .accept 2922 >>Accept Save Techbot's Brain!
-    .target Tinkmaster Overspark
-step
-    .goto Ironforge,69.18,50.55
-    >>Talk to |cRXP_FRIENDLY_Gnoarn|r
-    .accept 2927 >>Accept The Day After
-    .target Gnoarn
+    .goto Dun Morogh,45.89,49.39
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
+    .turnin -2927 >>Turn in The Day After
+    .target Ozzie Togglevolt
 step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
-    .turnin 2927 >>Turn in The Day After
     .accept 2926 >>Accept Gnogaine
     .target Ozzie Togglevolt
 step
     .goto Dun Morogh,20.90,36.02
     >>Use |cRXP_LOOT_Empty Leaden Collection Phial|r on |cRXP_ENEMY_Irradiated Invader|r (elite, bring help) to get |cRXP_LOOT_Full Leaden Collection Phial|r (Gnogaine)
     *Gnogaine: outside the instance, before you go in. There is more of it inside
-    .complete 2926,1
+    .complete -2926,1
     .use 9283
     .target Irradiated Invader
+    .isOnQuest 2926
 step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
-    .turnin 2926 >>Turn in Gnogaine
+    .turnin -2926 >>Turn in Gnogaine
+    .target Ozzie Togglevolt
+step
+    .goto Dun Morogh,45.89,49.39
+    >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
     .accept 2962 >>Accept The Only Cure is More Green Glow
     .target Ozzie Togglevolt
+    .isQuestTurnedIn 2926
 step
     .goto Dun Morogh,19.78,31.93
     >>|cRXP_WARN_You now have every quest for Gnomeregan that starts outside. If one isn't ticked, go back and get it|r
     .accept 2922,1 >>Save Techbot's Brain!
-    .accept 2924,1 >>Essential Artificials
     .accept 2928,1 >>Gyrodrillmatic Excavationators
-    .accept 2930,1 >>Data Rescue
     .accept 2962,1 >>The Only Cure is More Green Glow
+    .accept 2924,1 >>Essential Artificials
+    .accept 2930,1 >>Data Rescue
     .accept 2929,1 >>The Grand Betrayal
     *Next, outside the instance: Save Techbot's Brain!
     +I have all the quests for Gnomeregan
@@ -84,8 +98,9 @@ step
     .goto Dun Morogh,19.78,31.93
     >>Kill |cRXP_ENEMY_Techbot|r. Loot |cRXP_LOOT_Techbot's Memory Core|r (Save Techbot's Brain!)
     *Save Techbot's Brain!: outside the instance, before you go in
-    .complete 2922,1
+    .complete -2922,1
     .mob Techbot
+    .isOnQuest 2922
 step
     .goto Dun Morogh,24.30,39.80
     >>Outside the instance, kill |cRXP_ENEMY_Caverndeep Pillagers|r, |cRXP_ENEMY_Caverndeep Invaders|r, |cRXP_ENEMY_Irradiated Invaders|r and |cRXP_ENEMY_Addled Lepers|r until one drops a |cRXP_LOOT_White Punch Card|r (Data Rescue)
@@ -101,10 +116,10 @@ step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Before you enter Gnomeregan: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 2922,1 >>Save Techbot's Brain!
-    .accept 2924,1 >>Essential Artificials
     .accept 2928,1 >>Gyrodrillmatic Excavationators
-    .accept 2930,1 >>Data Rescue
     .accept 2962,1 >>The Only Cure is More Green Glow
+    .accept 2924,1 >>Essential Artificials
+    .accept 2930,1 >>Data Rescue
     .accept 2929,1 >>The Grand Betrayal
     *You get these inside: A Fine Mess, The Sparklematic 5200!, Grime-Encrusted Ring, Return of the Ring
     +Ready to enter Gnomeregan
@@ -125,6 +140,7 @@ step
     .mob Irradiated Slime
     .mob Corrosive Lurker
     .mob Irradiated Horror
+    .isOnQuest 2924,2928,2962
 step
     #completewith inside1
     .goto Dun Morogh,24.30,39.80
@@ -150,8 +166,13 @@ step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
-    .turnin 2945 >>Turn in Grime-Encrusted Ring
+    .turnin -2945 >>Turn in Grime-Encrusted Ring
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2947 >>Accept Return of the Ring (level 28)
+    .isQuestTurnedIn 2945
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -160,13 +181,23 @@ step
     .mob Caverndeep Burrower
     .mob Caverndeep Ambusher
     .mob Caverndeep Invader
+    .isOnQuest 2951
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
-    .turnin 2951 >>Turn in The Sparklematic 5200!
+    .turnin -2951 >>Turn in The Sparklematic 5200!
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2952 >>Accept The Sparklematic 5200! (level 25)
-    .turnin 2952 >>Turn in The Sparklematic 5200!
+    .isQuestTurnedIn 2951,4601,4602
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
+    .turnin -2952 >>Turn in The Sparklematic 5200!
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -178,6 +209,7 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Kernobee Rescue (A Fine Mess)
     .complete -2904,1
+    .isOnQuest 2904
 step
     #completewith inside1
     .goto Dun Morogh,24.30,39.80
@@ -198,6 +230,7 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Open |cRXP_PICK_Matrix Punchograph 3005-D|r. Loot |cRXP_LOOT_Prismatic Punch Card|r (Data Rescue)
     .complete -2930,1
+    .isOnQuest 2930
 step
     #label inside2
     .goto Dun Morogh,24.30,39.80
@@ -205,6 +238,7 @@ step
     >>Kill |cRXP_ENEMY_Mekgineer Thermaplugg|r (The Grand Betrayal)
     .complete -2929,1
     .mob Mekgineer Thermaplugg
+    .isOnQuest 2929
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Before you leave Gnomeregan: get what is still missing|r
@@ -221,57 +255,64 @@ step
     .mob Irradiated Slime
     .mob Corrosive Lurker
     .mob Irradiated Horror
+    .isOnQuest 2924,2928,2962
 step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
-    .turnin 2962 >>Turn in The Only Cure is More Green Glow
+    .turnin -2962 >>Turn in The Only Cure is More Green Glow
     .target Ozzie Togglevolt
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2947 >>Turn in Return of the Ring
+    .turnin -2947 >>Turn in Return of the Ring
+    .target Talvash del Kissel
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .accept 2948 >>Accept Gnome Improvement (level 28)
     .target Talvash del Kissel
     *Gnome Improvement: you also need 30 silver
+    .isQuestTurnedIn 2947
 step
     .goto Ironforge,36.38,3.61
     >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Gnome Improvement)
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Gnome Improvement)
     *The arrow points to your next stop
-    .complete 2948,2
-    .complete 2948,1
+    .complete -2948,2
+    .complete -2948,1
+    .isOnQuest 2948
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2948 >>Turn in Gnome Improvement
+    .turnin -2948 >>Turn in Gnome Improvement
     .target Talvash del Kissel
 step
     .goto Ironforge,67.92,46.10
     >>Talk to |cRXP_FRIENDLY_Klockmort Spannerspan|r
-    .turnin 2924 >>Turn in Essential Artificials
+    .turnin -2924 >>Turn in Essential Artificials
     .target Klockmort Spannerspan
 step
     .goto Ironforge,68.75,48.97
     >>Talk to |cRXP_FRIENDLY_High Tinker Mekkatorque|r
-    .turnin 2929 >>Turn in The Grand Betrayal
+    .turnin -2929 >>Turn in The Grand Betrayal
     .target High Tinker Mekkatorque
 step
     .goto Ironforge,69.83,48.10
     >>Talk to |cRXP_FRIENDLY_Master Mechanic Castpipe|r
-    .turnin 2930 >>Turn in Data Rescue
+    .turnin -2930 >>Turn in Data Rescue
     .target Master Mechanic Castpipe
 step
     .goto Ironforge,69.55,50.33
     >>Talk to |cRXP_FRIENDLY_Tinkmaster Overspark|r
-    .turnin 2922 >>Turn in Save Techbot's Brain!
+    .turnin -2922 >>Turn in Save Techbot's Brain!
     .target Tinkmaster Overspark
 step
     .goto Stormwind City,62.63,34.11
     >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
-    .turnin 2928 >>Turn in Gyrodrillmatic Excavationators
+    .turnin -2928 >>Turn in Gyrodrillmatic Excavationators
     .target Shoni the Shilent
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
-    .turnin 2904 >>Turn in A Fine Mess
+    .turnin -2904 >>Turn in A Fine Mess
     .target Scooty

@@ -32,14 +32,23 @@ step
 step
     .goto Silverpine Forest,49.89,60.33
     >>Click |cRXP_PICK_Dalaran Crate|r
-    .turnin 477 >>Turn in Border Crossings
+    .turnin -477 >>Turn in Border Crossings
+step
+    .goto Silverpine Forest,49.89,60.33
+    >>Click |cRXP_PICK_Dalaran Crate|r
     .accept 478 >>Accept Maps and Runes
+    .isQuestTurnedIn 477
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .turnin 478 >>Turn in Maps and Runes
+    .turnin -478 >>Turn in Maps and Runes
+    .target Shadow Priest Allister
+step
+    .goto Silverpine Forest,43.98,40.93
+    >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .accept 481 >>Accept Dalar's Analysis
     .target Shadow Priest Allister
+    .isQuestTurnedIn 478
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
@@ -68,9 +77,14 @@ step
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
-    .turnin 481 >>Turn in Dalar's Analysis
+    .turnin -481 >>Turn in Dalar's Analysis
+    .target Dalar Dawnweaver
+step
+    .goto Silverpine Forest,44.20,39.81
+    >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
     .accept 482 >>Accept Dalaran's Intentions
     .target Dalar Dawnweaver
+    .isQuestTurnedIn 481
 step
     .goto Silverpine Forest,44.20,39.81
     >>Talk to |cRXP_FRIENDLY_Dalar Dawnweaver|r at the Sepulcher
@@ -85,7 +99,7 @@ step
 step
     .goto Silverpine Forest,43.98,40.93
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
-    .turnin 482 >>Turn in Dalaran's Intentions
+    .turnin -482 >>Turn in Dalaran's Intentions
     .target Shadow Priest Allister
 step
     .goto Silverpine Forest,43.98,40.93
@@ -96,6 +110,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Allister|r at the Sepulcher
     .accept 479 >>Accept Ambermill Investigations
     .target Shadow Priest Allister
+    .isQuestTurnedIn 482
     .maxlevel 22
 step
     .goto Silverpine Forest,43.42,40.86
@@ -246,7 +261,7 @@ step
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
-    .turnin 448 >>Turn in Report to Hadrec
+    .turnin -448 >>Turn in Report to Hadrec
     .target High Executor Hadrec
     .isOnQuest 448
 step

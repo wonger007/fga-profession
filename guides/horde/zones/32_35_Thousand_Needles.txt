@@ -35,11 +35,16 @@ step
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
-    .turnin -1112,1 >>Turn in Parts for Kravel if you have it
-    .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
     .accept 1111 >>Accept Wharfmaster Dizzywig
     .target Kravel Koalbeard
     *Wharfmaster Dizzywig: keep it, you turn it in when you go to Wharfmaster Dizzywig in The Barrens
+step
+    .goto Thousand Needles,77.79,77.27
+    >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
+    .turnin -1112,1 >>Turn in Parts for Kravel if you have it
+    .turnin -1117,1 >>Turn in Rumors for Kravel if you have it
+    .target Kravel Koalbeard
+    .isOnQuest 1112,1117
 step
     .goto Thousand Needles,77.79,77.27
     >>Talk to |cRXP_FRIENDLY_Kravel Koalbeard|r in the Shimmering Flats
@@ -65,7 +70,7 @@ step
 step
     .goto Thousand Needles,78.06,77.13
     >>Talk to |cRXP_FRIENDLY_Fizzle Brassbolts|r in the Shimmering Flats
-    .turnin 1114 >>Turn in Delivery to the Gnomes
+    .turnin -1114 >>Turn in Delivery to the Gnomes
     .target Fizzle Brassbolts
     .isOnQuest 1114
 step
@@ -101,7 +106,7 @@ step
 step
     .goto Thousand Needles,80.33,76.09
     >>Talk to |cRXP_FRIENDLY_Razzeric|r in the Shimmering Flats
-    .turnin 1186 >>Turn in The Eighteenth Pilot
+    .turnin -1186 >>Turn in The Eighteenth Pilot
     .target Razzeric
     .isOnQuest 1186
 step

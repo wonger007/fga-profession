@@ -21,7 +21,7 @@ step
 step
     .goto Mulgore,48.77,80.92
     >>Talk to |cRXP_FRIENDLY_Greatmother Hawkwind|r
-    .turnin 752 >>Turn in A Humble Task
+    .turnin -752 >>Turn in A Humble Task
     .target Greatmother Hawkwind
 step
     .goto Mulgore,48.77,80.92
@@ -146,7 +146,7 @@ step
 step
     .goto Mulgore,45.93,64.16
     >>Talk to |cRXP_FRIENDLY_Innkeeper Kauth|r in Bloodhoof Village
-    .turnin 1656 >>Turn in A Task Unfinished
+    .turnin -1656 >>Turn in A Task Unfinished
     .target Innkeeper Kauth
 step
     .goto Mulgore,46.67,63.38
@@ -197,7 +197,7 @@ step
 step
     .goto Mulgore,46.88,61.19
     >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
-    .turnin 767 >>Turn in Rite of Vision
+    .turnin -767 >>Turn in Rite of Vision
     .target Zarlman Two-Moons
 step
     .goto Mulgore,46.88,61.19
@@ -208,6 +208,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Zarlman Two-Moons|r in Bloodhoof Village
     .accept 771 >>Accept Rite of Vision
     .target Zarlman Two-Moons
+    .isQuestTurnedIn 767
     .maxlevel 12
 step
     .goto Mulgore,46.93,59.65
@@ -413,8 +414,12 @@ step
 step
     .goto Mulgore,51.87,53.37
     >>Click |cRXP_PICK_Sealed Supply Crate|r
-    .turnin 749 >>Turn in The Ravaged Caravan
+    .turnin -749 >>Turn in The Ravaged Caravan
+step
+    .goto Mulgore,51.87,53.37
+    >>Click |cRXP_PICK_Sealed Supply Crate|r
     .accept 751 >>Accept The Ravaged Caravan
+    .isQuestTurnedIn 749
 step
     .goto Mulgore,51.06,44.92
     >>Kill |cRXP_ENEMY_Flatland Cougar|r. Loot |cRXP_LOOT_Flatland Cougar Femur|r (Mazzranache)
@@ -432,7 +437,7 @@ step << Tauren
 step
     .goto Mulgore,54.76,64.27
     >>Talk to |cRXP_FRIENDLY_Morin Cloudstalker|r
-    .turnin 751 >>Turn in The Ravaged Caravan
+    .turnin -751 >>Turn in The Ravaged Caravan
     .target Morin Cloudstalker
 step
     .goto Mulgore,61.73,71.98

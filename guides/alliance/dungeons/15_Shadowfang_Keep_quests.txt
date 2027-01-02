@@ -16,7 +16,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isOnQuest 1650
 step << Dwarf Paladin/Human Paladin
@@ -28,12 +28,12 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.15,88.44
     >>Protect Daphne Stilwell (The Tome of Valor)
-    .complete 1651,1
+    .complete -1651,1
     .isOnQuest 1651
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isOnQuest 1651
 step << Dwarf Paladin/Human Paladin
@@ -45,7 +45,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Duthorian Rall
     .isOnQuest 1652
 step << Dwarf Paladin/Human Paladin
@@ -57,7 +57,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1653
 step << Dwarf Paladin/Human Paladin
@@ -87,6 +87,7 @@ step << Rogue
     >>Talk to |cRXP_FRIENDLY_Veenix|r or do what the quest asks there (The Horn of Xelthos)
     +The Horn of Xelthos: part 1 done
     .target Veenix
+    .isOnQuest 78261
 step << Dwarf Paladin/Human Paladin/Rogue/Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -113,18 +114,27 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,2
     .mob Shadowfang Darksoul
+    .isOnQuest 1740
 step << Rogue
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Open |cRXP_PICK_Ornamented Chest|r. Loot |cRXP_LOOT_Horn of Xelthos|r (The Horn of Xelthos)
     .complete -78261,1
     .complete -78261,2
+    .isOnQuest 78261
 step << Rogue
     .goto Silverpine Forest,47.12,70.99
     >>Click |cRXP_PICK_Dead Drop|r
-    .turnin 78261 >>Turn in The Horn of Xelthos << Rogue
+    .turnin -78261 >>Turn in The Horn of Xelthos << Rogue
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
     .accept 78307 >>Accept The Horn of Xelthos << Rogue
-    .turnin 78307 >>Turn in The Horn of Xelthos << Rogue
+    .isQuestTurnedIn 78261
+step << Rogue
+    .goto Silverpine Forest,47.12,70.99
+    >>Click |cRXP_PICK_Dead Drop|r
+    .turnin -78307 >>Turn in The Horn of Xelthos << Rogue
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
@@ -134,7 +144,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,31.72,92.14
     >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
-    .complete 1442,1
+    .complete -1442,1
     .mob Blackfathom Oracle
     .isOnQuest 1442
 step << Warlock
@@ -148,22 +158,23 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
+    .isOnQuest 1740
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
+    .turnin -1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
     .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto The Barrens,49.31,57.21
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
     *The arrow points to your next stop
-    .complete 1654,4
+    .complete -1654,4
     .isOnQuest 1654
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
-    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .turnin -1740 >>Turn in The Orb of Soran'ruk << Warlock
     .target Doan Karhan
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
@@ -187,24 +198,24 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
-    .complete 1655,1
+    .complete -1655,1
     .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
+    .turnin -1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
     .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
     *The arrow points to your next stop
-    .complete 1654,2
+    .complete -1654,2
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
@@ -216,6 +227,6 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806

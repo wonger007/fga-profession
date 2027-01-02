@@ -28,10 +28,15 @@ step
 step
     .goto Orgrimmar,55.52,34.08
     >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
-    .turnin -3541,1 >>Turn in Delivery to Jes'rimon if you have it
     .accept 91735 >>Accept Remote Contact
     .target Jes'rimon
     *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
+step
+    .goto Orgrimmar,55.52,34.08
+    >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
+    .turnin -3541,1 >>Turn in Delivery to Jes'rimon if you have it
+    .target Jes'rimon
+    .isOnQuest 3541
 step
     .goto Orgrimmar,55.52,34.08
     >>Talk to |cRXP_FRIENDLY_Jes'rimon|r
@@ -55,8 +60,9 @@ step
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
     .turnin -32,1 >>Turn in Rise of the Silithid if you have it
     .turnin -4509,1 >>Turn in Calm Before the Storm if you have it
+    .turnin -7732,1 >>Turn in Zukk'ash Report if you have it
     .target Zilzibin Drumlore
-    .isOnQuest 32,4509
+    .isOnQuest 32,4509,7732
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
@@ -64,12 +70,6 @@ step
     .target Zilzibin Drumlore
     *Only if you have done Calm Before the Storm (4509, starts in Tanaris)
     .isQuestTurnedIn 4509
-step
-    .goto Orgrimmar,56.26,46.68
-    >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
-    .turnin -7732,1 >>Turn in Zukk'ash Report if you have it
-    .target Zilzibin Drumlore
-    .isOnQuest 7732
 step
     .goto Orgrimmar,56.26,46.68
     >>Talk to |cRXP_FRIENDLY_Zilzibin Drumlore|r
@@ -81,7 +81,7 @@ step
 step
     .goto Orgrimmar,49.58,69.12
     >>Talk to |cRXP_FRIENDLY_Karus|r in the bank
-    .turnin 4511 >>Turn in Calm Before the Storm
+    .turnin -4511 >>Turn in Calm Before the Storm
     .target Karus
     .isOnQuest 4511
 step
@@ -93,16 +93,22 @@ step
 step
     .goto Orgrimmar,34.28,39.35
     >>Talk to |cRXP_FRIENDLY_Eitrigg|r
-    .turnin -96334,1 >>Turn in Blood Red Bandanas if you have it
     .accept 95283 >>Accept The Missing Kor'kron
     .target Eitrigg
     *The Missing Kor'kron: keep it, you turn it in when you go to Nazeer Bloodpike in Dustwallow Marsh
 step
+    .goto Orgrimmar,34.28,39.35
+    >>Talk to |cRXP_FRIENDLY_Eitrigg|r
+    .turnin -96334,1 >>Turn in Blood Red Bandanas if you have it
+    .target Eitrigg
+    .isOnQuest 96334
+step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .turnin -4001,1 >>Turn in What Is Going On? if you have it
+    .turnin -95483,1 >>Turn in Thrall Needs to Know if you have it
     .target Thrall
-    .isOnQuest 4001
+    .isOnQuest 4001,95483
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
@@ -114,15 +120,9 @@ step
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 4002 >>Turn in The Eastern Kingdoms
+    .turnin -4002 >>Turn in The Eastern Kingdoms
     .target Thrall
     .isOnQuest 4002
-step
-    .goto Orgrimmar,31.73,37.82
-    >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin -95483,1 >>Turn in Thrall Needs to Know if you have it
-    .target Thrall
-    .isOnQuest 95483
 step
     .goto Orgrimmar,32.30,35.75
     >>Talk to |cRXP_FRIENDLY_Nazgrel|r
@@ -135,11 +135,11 @@ step
     .goto Orgrimmar,32.30,35.75
     >>You already carry |cRXP_LOOT_Document Box|r (State Secrets)
     *The arrow points to your next stop
-    .complete 96376,1
+    .complete -96376,1
     .isOnQuest 96376
 step
     .goto Orgrimmar,32.30,35.75
     >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .turnin 96376 >>Turn in State Secrets
+    .turnin -96376 >>Turn in State Secrets
     .target Nazgrel
     .isOnQuest 96376

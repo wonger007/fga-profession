@@ -49,7 +49,7 @@ step
 step
     .goto Undercity,62.01,42.75
     >>Talk to |cRXP_FRIENDLY_Raleigh Andrean|r
-    .turnin 441 >>Turn in Raleigh and the Undercity
+    .turnin -441 >>Turn in Raleigh and the Undercity
     .target Raleigh Andrean
     .isOnQuest 441
 step
@@ -74,13 +74,14 @@ step
 step
     .goto Undercity,46.61,74.09
     >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r or do what the quest asks there (Prompt Potion Runner)
-    .complete 97891,1
+    .complete -97891,1
     .use 279020
     .target Doctor Martin Felben
+    .isOnQuest 97891
 step
     .goto Undercity,46.61,74.09
     >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
-    .turnin 97891 >>Turn in Prompt Potion Runner
+    .turnin -97891 >>Turn in Prompt Potion Runner
     .target Doctor Martin Felben
 step
     .goto Undercity,56.25,92.20

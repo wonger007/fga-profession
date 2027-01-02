@@ -19,7 +19,7 @@ step
 step
     .goto Stormwind City,51.40,73.81
     >>Talk to |cRXP_FRIENDLY_Acolyte Dellis|r upstairs
-    .turnin 1363 >>Turn in Mazen's Behest
+    .turnin -1363 >>Turn in Mazen's Behest
     .target Acolyte Dellis
 step
     .goto Stormwind City,52.62,43.18

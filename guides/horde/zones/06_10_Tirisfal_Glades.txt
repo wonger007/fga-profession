@@ -62,7 +62,7 @@ step
 step
     .goto Tirisfal Glades,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin 359 >>Turn in Forsaken Duties
+    .turnin -359 >>Turn in Forsaken Duties
     .target Deathguard Linnea
     .isOnQuest 359
 step
@@ -116,7 +116,7 @@ step
 step
     .goto Tirisfal Glades,61.26,50.84
     >>Talk to |cRXP_FRIENDLY_Magistrate Sevren|r in Brill
-    .turnin 360 >>Turn in Return to the Magistrate
+    .turnin -360 >>Turn in Return to the Magistrate
     .target Magistrate Sevren
     .isOnQuest 360
 step
@@ -473,7 +473,7 @@ step
 step
     .goto Tirisfal Glades,65.93,61.13
     >>Talk to |cRXP_FRIENDLY_Hadric Harlson|r
-    .turnin 96895 >>Turn in The Argent Emissary
+    .turnin -96895 >>Turn in The Argent Emissary
     .target Hadric Harlson
 step
     .goto Tirisfal Glades,65.93,61.13
@@ -481,6 +481,7 @@ step
     .accept 96897 >>Accept The Cult of the Damned
     .accept 96898 >>Accept Remnants of War
     .target Hadric Harlson
+    .isQuestTurnedIn 96895
     .maxlevel 17
 step
     .goto Tirisfal Glades,67.60,64.00
@@ -640,7 +641,7 @@ step << Undead
 step << Undead
     .goto Undercity,63.25,48.56
     >>Talk to |cRXP_FRIENDLY_Michael Garrett|r
-    .turnin 6322 >>Turn in Michael Garrett << Undead
+    .turnin -6322 >>Turn in Michael Garrett << Undead
     .target Michael Garrett
     .isOnQuest 6322
 step << Undead

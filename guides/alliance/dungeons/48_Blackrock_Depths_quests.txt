@@ -19,14 +19,20 @@ step
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r again (The Smoldering Ruins of Thaurissan)
-    .complete 3702,1
+    .complete -3702,1
+    .target Royal Historian Archesonus
+    .isOnQuest 3702
+step
+    .goto Ironforge,38.37,55.31
+    >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
+    .turnin -3702 >>Turn in The Smoldering Ruins of Thaurissan
     .target Royal Historian Archesonus
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
-    .turnin 3702 >>Turn in The Smoldering Ruins of Thaurissan
     .accept 3701 >>Accept The Smoldering Ruins of Thaurissan (level 50)
     .target Royal Historian Archesonus
+    .isQuestTurnedIn 3702
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
@@ -35,111 +41,155 @@ step
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r again (Divine Retribution)
-    .complete 3441,1
+    .complete -3441,1
+    .target Velarok Windblade
+    .isOnQuest 3441
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
+    .turnin -3441 >>Turn in Divine Retribution
     .target Velarok Windblade
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3441 >>Turn in Divine Retribution
     .accept 3442 >>Accept The Flawless Flame
     .target Velarok Windblade
+    .isQuestTurnedIn 3441
 step
     .goto Searing Gorge,52.24,50.37
     >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot 4 |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
     >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot 4 |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
-    .complete 3442,1
-    .complete 3442,2
+    .complete -3442,1
+    .complete -3442,2
     .mob Magma Elemental
     .mob Blazing Elemental
     .mob Heavy War Golem
+    .isOnQuest 3442
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3442 >>Turn in The Flawless Flame
+    .turnin -3442 >>Turn in The Flawless Flame
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3443 >>Accept Forging the Shaft
     .target Velarok Windblade
+    .isQuestTurnedIn 3442
 step
     .goto Searing Gorge,40.01,48.33
     >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot 8 |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
-    .complete 3443,1
+    .complete -3443,1
     .mob Slave Worker
     .mob Dark Iron Slaver
     .mob Dark Iron Taskmaster
+    .isOnQuest 3443
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3443 >>Turn in Forging the Shaft
+    .turnin -3443 >>Turn in Forging the Shaft
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3452 >>Accept The Flame's Casing
     .target Velarok Windblade
+    .isQuestTurnedIn 3443
 step
     .goto Searing Gorge,26.08,26.13
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
-    .complete 3452,1
+    .complete -3452,1
     .mob Twilight Fire Guard
     .mob Twilight Geomancer
     .mob Twilight Dark Shaman
+    .isOnQuest 3452
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3452 >>Turn in The Flame's Casing
+    .turnin -3452 >>Turn in The Flame's Casing
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3453 >>Accept The Torch of Retribution
     .target Velarok Windblade
+    .isQuestTurnedIn 3452
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r again (The Torch of Retribution)
-    .complete 3453,1
+    .complete -3453,1
+    .target Velarok Windblade
+    .isOnQuest 3453
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
+    .turnin -3453 >>Turn in The Torch of Retribution
     .target Velarok Windblade
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3453 >>Turn in The Torch of Retribution
     .accept 3454 >>Accept The Torch of Retribution
     .target Velarok Windblade
+    .isQuestTurnedIn 3453
 step
     .goto Searing Gorge,39.06,39.07
     >>Click |cRXP_PICK_Torch of Retribution|r
-    .turnin 3454 >>Turn in The Torch of Retribution
+    .turnin -3454 >>Turn in The Torch of Retribution
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3462 >>Accept Squire Maltrake
     .target Velarok Windblade
+    .isQuestTurnedIn 3454
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
-    .turnin 3462 >>Turn in Squire Maltrake
+    .turnin -3462 >>Turn in Squire Maltrake
+    .target Squire Maltrake
+step
+    .goto Searing Gorge,39.17,39.00
+    >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
     .accept 3463 >>Accept Set Them Ablaze!
     .target Squire Maltrake
+    .isQuestTurnedIn 3462
 step
     .goto Searing Gorge,33.30,54.48
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,4
+    .complete -3463,4
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,35.67,60.68
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,1
+    .complete -3463,1
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,44.03,60.91
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,2
+    .complete -3463,2
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,50.07,54.74
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,3
+    .complete -3463,3
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
-    .turnin 3463 >>Turn in Set Them Ablaze!
+    .turnin -3463 >>Turn in Set Them Ablaze!
     .target Squire Maltrake
 step
     .goto Searing Gorge,38.85,38.99
     >>Click |cRXP_PICK_Hoard of the Black Dragonflight|r
     .accept 3481 >>Accept Trinkets...
-    .turnin 3481 >>Turn in Trinkets...
+    .isQuestTurnedIn 3463
+step
+    .goto Searing Gorge,38.85,38.99
+    >>Click |cRXP_PICK_Hoard of the Black Dragonflight|r
+    .turnin -3481 >>Turn in Trinkets...
 step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
@@ -153,46 +203,61 @@ step
 step
     .goto Burning Steppes,88.93,37.64
     >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,3
+    .complete -4182,3
     .mob Black Wyrmkin
+    .isOnQuest 4182
 step
     .goto Burning Steppes,84.90,28.47
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
     >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,4
-    .complete 4182,2
+    .complete -4182,4
+    .complete -4182,2
     .mob Black Drake
     .mob Black Dragonspawn
+    .isOnQuest 4182
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
+    .isQuestTurnedIn 3481
 step
     .goto Burning Steppes,95.09,31.56
     >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
-    .complete 4022,1
-    .complete 4022,2
+    .complete -4022,1
+    .complete -4022,2
     .mob Frenzied Black Drake
+    .target Cyrus Therepentous
+    .isOnQuest 4022
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin -4022 >>Turn in A Taste of Flame
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4022 >>Turn in A Taste of Flame
     .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
+    .isQuestTurnedIn 4022,4023
 step
     .goto Burning Steppes,91.86,38.48
     >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    .complete 4182,1
+    .complete -4182,1
     .mob Black Broodling
+    .isOnQuest 4182
 step
     .goto Burning Steppes,85.82,68.95
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .turnin 4182 >>Turn in Dragonkin Menace
+    .turnin -4182 >>Turn in Dragonkin Menace
+    .target Helendis Riverhorn
+step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
     .accept 4183 >>Accept The True Masters
     .target Helendis Riverhorn
+    .isQuestTurnedIn 4182
 step
     .goto Burning Steppes,85.41,70.06
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
@@ -201,57 +266,100 @@ step
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
-    .turnin 4183 >>Turn in The True Masters
+    .turnin -4183 >>Turn in The True Masters
+    .target Magistrate Solomon
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .accept 4184 >>Accept The True Masters
     .target Magistrate Solomon
+    .isQuestTurnedIn 4183
 step
     .goto Burning Steppes,28.96,28.93
     >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3801 >>Accept Dark Iron Legacy
-    .turnin 3801 >>Turn in Dark Iron Legacy
+    .target Franclorn Forgewright
+step
+    .goto Burning Steppes,28.96,28.93
+    >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
+    >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
+    .turnin -3801 >>Turn in Dark Iron Legacy
+    .target Franclorn Forgewright
+step
+    .goto Burning Steppes,28.96,28.93
+    >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
+    >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3802 >>Accept Dark Iron Legacy
     .target Franclorn Forgewright
+    .isQuestTurnedIn 3801
 step
     .goto Searing Gorge,34.80,85.30
     >>At the quarry: Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Overmaster Pyron)
-    .complete 4262,1
+    .complete -4262,1
     .mob Overmaster Pyron
+    .isOnQuest 4262
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
-    .turnin 4184 >>Turn in The True Masters
+    .turnin -4184 >>Turn in The True Masters
+    .target Highlord Bolvar Fordragon
+step
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .accept 4185 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
+    .isQuestTurnedIn 4184
 step
     .goto Stormwind City,80.10,38.17
     >>Talk to |cRXP_FRIENDLY_Lady Katrana Prestor|r or do what the quest asks there (The True Masters)
-    .complete 4185,1
+    .complete -4185,1
     .target Lady Katrana Prestor
+    .isOnQuest 4185
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
-    .turnin 4185 >>Turn in The True Masters
+    .turnin -4185 >>Turn in The True Masters
+    .target Highlord Bolvar Fordragon
+step
+    .goto Stormwind City,80.21,38.35
+    >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
     .accept 4186 >>Accept The True Masters
     .target Highlord Bolvar Fordragon
+    .isQuestTurnedIn 4185
 step
     .goto Redridge Mountains,24.90,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
-    .turnin 4186 >>Turn in The True Masters
+    .turnin -4186 >>Turn in The True Masters
+    .target Magistrate Solomon
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .accept 4223 >>Accept The True Masters
     .target Magistrate Solomon
+    .isQuestTurnedIn 4186
 step
     .goto Burning Steppes,85.41,70.06
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .turnin 4262 >>Turn in Overmaster Pyron
+    .turnin -4262 >>Turn in Overmaster Pyron
+    .target Jalinda Sprig
+step
+    .goto Burning Steppes,85.41,70.06
+    >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
     .accept 4263 >>Accept Incendius!
     .target Jalinda Sprig
+    .isQuestTurnedIn 4262
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4223 >>Turn in The True Masters
+    .turnin -4223 >>Turn in The True Masters
+    .target Marshal Maxwell
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
     .accept 4224 >>Accept The True Masters
     .target Marshal Maxwell
+    .isQuestTurnedIn 4223
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
@@ -265,28 +373,36 @@ step
 step
     .goto Burning Steppes,65.01,23.76
     >>In a cave: Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
-    .complete 4224,1
+    .complete -4224,1
     .target Ragged John
+    .isOnQuest 4224
 step
     .goto Burning Steppes,69.88,38.12
     >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
-    .complete 3701,1
+    .complete -3701,1
+    .isOnQuest 3701
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4224 >>Turn in The True Masters
+    .turnin -4224 >>Turn in The True Masters
+    .target Marshal Maxwell
+step
+    .goto Burning Steppes,84.74,69.02
+    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
     .accept 4241 >>Accept Marshal Windsor
     .target Marshal Maxwell
+    .isQuestTurnedIn 4224
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
-    .turnin 3701 >>Turn in The Smoldering Ruins of Thaurissan
+    .turnin -3701 >>Turn in The Smoldering Ruins of Thaurissan
     .target Royal Historian Archesonus
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
     .accept 4341 >>Accept Kharan Mighthammer (level 50)
     .target King Magni Bronzebeard
+    .isQuestTurnedIn 3701
 step
     .goto Dun Morogh,46.83,52.36
     >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r in Kharanos
@@ -298,13 +414,13 @@ step
     .accept 3802,1 >>Dark Iron Legacy
     .accept 4136,1 >>Ribbly Screwspigot
     .accept 4241,1 >>Marshal Windsor
+    .accept 4263,1 >>Incendius!
     .accept 4123,1 >>The Heart of the Mountain
     .accept 4126,1 >>Hurley Blackbreath
-    .accept 4263,1 >>Incendius!
     .accept 4286,1 >>The Good Stuff
-    .accept 4024,1 >>A Taste of Flame
     .accept 4341,1 >>Kharan Mighthammer
-    *You get these inside: The Love Potion, Abandoned Hope, Ever After, Kharan's Tale, The Bearer of Bad News
+    .accept 4024,1 >>A Taste of Flame
+    *You get these inside: Abandoned Hope, Ever After, The Love Potion, Kharan's Tale, The Bearer of Bad News
     +Ready to enter Blackrock Depths
 step
     #completewith inside4
@@ -315,6 +431,7 @@ step
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
+    .isOnQuest 4286
 step
     #completewith inside1
     .goto Searing Gorge,34.80,85.30
@@ -330,57 +447,79 @@ step
     .itemcount 11078,<12
     .collect 11078,12
 step
-    #label inside1
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
-    .turnin 4341 >>Turn in Kharan Mighthammer
+    .turnin -4341 >>Turn in Kharan Mighthammer
+    .target Kharan Mighthammer
+step
+    #label inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
     .accept 4342 >>Accept Kharan's Tale (level 50)
     .target Kharan Mighthammer
+    .isQuestTurnedIn 4341
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r again (Kharan's Tale)
     .complete -4342,1
     .target Kharan Mighthammer
+    .isOnQuest 4342
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
-    .turnin 4342 >>Turn in Kharan's Tale
-    .accept 4361 >>Accept The Bearer of Bad News (level 50)
+    .turnin -4342 >>Turn in Kharan's Tale
     .target Kharan Mighthammer
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r
+    .accept 4361 >>Accept The Bearer of Bad News (level 50)
+    .target Kharan Mighthammer
+    .isQuestTurnedIn 4342
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
-    .turnin 4241 >>Turn in Marshal Windsor
+    .turnin -4241 >>Turn in Marshal Windsor
+    .target Marshal Windsor
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
     .accept 4242 >>Accept Abandoned Hope
     .target Marshal Windsor
+    .isQuestTurnedIn 4241
 step
     #label inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
     .complete -4123,1
+    .isOnQuest 4123
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Fineous Darkvire|r. Loot |cRXP_LOOT_Ironfel|r (Dark Iron Legacy)
     .complete -3802,1
     .mob Fineous Darkvire
+    .isOnQuest 3802
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Click |cRXP_PICK_Monument of Franclorn Forgewright|r
     *The Shadowforge Key opens shortcuts in Blackrock Depths
-    .turnin 3802 >>Turn in Dark Iron Legacy
+    .turnin -3802 >>Turn in Dark Iron Legacy
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Lord Incendius|r (Incendius!)
     .complete -4263,1
     .mob Lord Incendius
+    .isOnQuest 4263
 step
     #completewith inside3
     .goto Searing Gorge,34.80,85.30
@@ -395,6 +534,7 @@ step
     .complete -4024,1
     .use 11231
     .mob Bael'Gar
+    .isOnQuest 4024
 step
     #label inside3
     .goto Searing Gorge,34.80,85.30
@@ -403,6 +543,7 @@ step
     .complete -4126,1
     .mob Hurley Blackbreath
     .mob Blackbreath Crony
+    .isOnQuest 4126
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -415,13 +556,19 @@ step
     >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
     .complete -4136,1
     .mob Ribbly Screwspigot
+    .isOnQuest 4136
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
+    .accept 82062 >>Accept Ever After
+    .target Rugged Traveler
 step
     #label inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
-    .accept 82062 >>Accept Ever After
-    .turnin 82062 >>Turn in Ever After
+    .turnin -82062 >>Turn in Ever After
     .target Rugged Traveler
 step
     .goto Searing Gorge,34.80,85.30
@@ -431,58 +578,67 @@ step
     .mob Anvilrage Overseer
     .mob Anvilrage Warden
     .mob Anvilrage Guardsman
+    .isOnQuest 4286
 step
     .goto Burning Steppes,65.15,23.91
     >>Bring 4 |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
     *The arrow points to your next stop
-    .complete 4201,1
+    .complete -4201,1
+    .isOnQuest 4201
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
-    .turnin 4123 >>Turn in The Heart of the Mountain
+    .turnin -4123 >>Turn in The Heart of the Mountain
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .turnin 4136 >>Turn in Ribbly Screwspigot
+    .turnin -4136 >>Turn in Ribbly Screwspigot
     .target Yuka Screwspigot
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4024 >>Turn in A Taste of Flame
+    .turnin -4024 >>Turn in A Taste of Flame
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4242 >>Turn in Abandoned Hope
+    .turnin -4242 >>Turn in Abandoned Hope
     .target Marshal Maxwell
 step
     .goto Burning Steppes,85.41,70.06
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
-    .turnin 4263 >>Turn in Incendius!
+    .turnin -4263 >>Turn in Incendius!
     .target Jalinda Sprig
 step
     .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot 10 |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
-    .complete 4201,2
+    .complete -4201,2
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
+    .isOnQuest 4201
 step
     .goto Un'Goro Crater,31.96,49.63
     >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
-    .complete 4201,3
+    .complete -4201,3
     .use 11412
+    .isOnQuest 4201
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 4361 >>Turn in The Bearer of Bad News
+    .turnin -4361 >>Turn in The Bearer of Bad News
+    .target King Magni Bronzebeard
+step
+    .goto Ironforge,39.09,56.20
+    >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
     .accept 4362 >>Accept The Fate of the Kingdom (level 50)
     .target King Magni Bronzebeard
+    .isQuestTurnedIn 4361
 step
     .goto Dun Morogh,46.83,52.36
     >>Talk to |cRXP_FRIENDLY_Ragnar Thunderbrew|r in Kharanos
-    .turnin 4126 >>Turn in Hurley Blackbreath
+    .turnin -4126 >>Turn in Hurley Blackbreath
     .target Ragnar Thunderbrew
 step
     .goto Searing Gorge,34.80,85.30
@@ -508,14 +664,21 @@ step
     .collect 11446,1,4264
     .use 11446
     .accept 4264 >>Accept A Crumpled Up Note (level 50)
+    .isQuestTurnedIn 4242
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
+    .turnin -4264 >>Turn in A Crumpled Up Note
+    .target Marshal Windsor
 step
     #label inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
-    .turnin 4264 >>Turn in A Crumpled Up Note
     .accept 4282 >>Accept A Shred of Hope (level 50)
     .target Marshal Windsor
+    .isQuestTurnedIn 4264
 step
     #completewith inside6
     .goto Searing Gorge,34.80,85.30
@@ -530,29 +693,38 @@ step
     >>Kill |cRXP_ENEMY_General Angerforge|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
     .complete -4282,1
     .mob General Angerforge
+    .isOnQuest 4282
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Marshal Windsor's Lost Information|r (A Shred of Hope)
     .complete -4282,2
     .mob Golem Lord Argelmach
+    .isOnQuest 4282
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
-    .turnin 4282 >>Turn in A Shred of Hope
+    .turnin -4282 >>Turn in A Shred of Hope
+    .target Marshal Windsor
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Marshal Windsor|r
     .accept 4322 >>Accept Jail Break! (level 50)
     .target Marshal Windsor
+    .isQuestTurnedIn 4282
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Jail Break! (Jail Break!)
     .complete -4322,1
+    .isOnQuest 4322
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
-    .turnin 4201 >>Turn in The Love Potion
+    .turnin -4201 >>Turn in The Love Potion
     .target Mistress Nagmara
 step
     #completewith inside7
@@ -574,25 +746,32 @@ step
     >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Fate of the Kingdom)
     .complete -4362,1
     .mob Emperor Dagran Thaurissan
+    .isOnQuest 4362
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
-    .turnin 4362 >>Turn in The Fate of the Kingdom
+    .turnin -4362 >>Turn in The Fate of the Kingdom
+    .target Princess Moira Bronzebeard
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
     .accept 4363 >>Accept The Princess's Surprise (level 50)
     .target Princess Moira Bronzebeard
+    .isQuestTurnedIn 4362
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
-    .turnin 4286 >>Turn in The Good Stuff
+    .turnin -4286 >>Turn in The Good Stuff
     .target Oralius
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4322 >>Turn in Jail Break!
+    .turnin -4322 >>Turn in Jail Break!
     .target Marshal Maxwell
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 4363 >>Turn in The Princess's Surprise
+    .turnin -4363 >>Turn in The Princess's Surprise
     .target King Magni Bronzebeard

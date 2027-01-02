@@ -28,22 +28,22 @@ step
     .goto Azshara,64.28,17.73
     >>Kill 6 |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
     >>Kill 4 |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
-    .complete 86792,1
-    .complete 86792,2
+    .complete -86792,1
+    .complete -86792,2
     .mob Legashi Hellraiser
     .mob Legashi Soulstealer
     .isOnQuest 86792
 step
     .goto Azshara,66.75,18.80
     >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
-    .complete 86814,1
+    .complete -86814,1
     .use 235518
     .target Prince Halanox
     .isOnQuest 86814
 step
     .goto Azshara,65.90,16.83
     >>Kill 2 |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
-    .complete 86792,3
+    .complete -86792,3
     .mob Legashi Blackguard
     .isOnQuest 86792
 step
@@ -54,17 +54,18 @@ step
 step
     .goto Azshara,62.67,17.89
     >>Help Graal break out of Legashi Stronghold (Later, Satyr)
-    .complete 86796,1
+    .complete -86796,1
+    .isOnQuest 86796
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86792 >>Turn in Thinning Their Forces
+    .turnin -86792 >>Turn in Thinning Their Forces
     .target Korsa
     .isOnQuest 86792
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86796 >>Turn in Later, Satyr
+    .turnin -86796 >>Turn in Later, Satyr
     .target Korsa
 step
     .goto Azshara,63.01,21.43
@@ -74,6 +75,7 @@ step
     *Return to Rageroar: needed for quests in Blackmaw Hold
     *Only if you have done Master Feardred (86777, in the 48-50 guide)
     .isQuestTurnedIn 86777
+    .isQuestTurnedIn 86792
 step
     .goto Azshara,59.52,31.31
     >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
@@ -89,7 +91,7 @@ step
 step
     .goto Azshara,59.51,31.37
     >>Kill |cRXP_ENEMY_Magus Rimtori|r. Loot |cRXP_LOOT_Head of Magus Rimtori|r (An Explosive Gambit)
-    .complete 91500,1
+    .complete -91500,1
     .mob Magus Rimtori
     .isOnQuest 91500
 step
@@ -105,7 +107,8 @@ step
     .goto Azshara,41.31,20.10
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
     *The arrow points to your next stop
-    .complete 92070,1
+    .complete -92070,1
+    .isOnQuest 92070
 step
     .goto Azshara,41.31,20.10
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
@@ -115,12 +118,12 @@ step
 step
     .goto Azshara,43.17,18.09
     >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
+    .turnin -92070 >>Turn in A Lost Memento
     .target Unele
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
-    .turnin 86797 >>Turn in Return to Rageroar
+    .turnin -86797 >>Turn in Return to Rageroar
     .target Gatekeeper Rageroar
     .isOnQuest 86797
 step
@@ -134,23 +137,32 @@ step
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
-    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
+    .turnin -86814 >>Turn in Blackmaw Counter-Offensive
     .target Gatekeeper Rageroar
     .isOnQuest 86814
 step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
-    .turnin 91538 >>Turn in Sin'dorei Tome of Summoning
+    .turnin -91538 >>Turn in Sin'dorei Tome of Summoning
+    .target Jediga
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .accept 91547 >>Accept Sin'dorei Tome of Summoning
-    .accept 92346 >>Accept Beneath Nordrassil
     .target Jediga
     *Sin'dorei Tome of Summoning: keep it, you turn it in when you go to Zevrost in Orgrimmar
+    .isQuestTurnedIn 91538
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
+    .accept 92346 >>Accept Beneath Nordrassil
+    .target Jediga
     *Beneath Nordrassil: keep it, you turn it in when you go to Nara Wildmane in Thunder Bluff
     *Beneath Nordrassil: needed for quests in Blackmaw Hold
 step
     .goto Azshara,22.26,51.48
     >>Talk to |cRXP_FRIENDLY_Ag'tor Bloodfist|r in Valormok
-    .turnin 91500 >>Turn in An Explosive Gambit
+    .turnin -91500 >>Turn in An Explosive Gambit
     .target Ag'tor Bloodfist
     .isOnQuest 91500
 step
@@ -170,14 +182,14 @@ step
 step
     .goto Azshara,40.54,79.87
     >>In Lake Mennar: Kill |cRXP_ENEMY_Celegosa|r (elite, bring help). Loot |cRXP_LOOT_Tear of Mennar|r. You need |cRXP_LOOT_Mana-Siphoning Wand|r for this, which the quest gives you (Ley of the Land)
-    .complete 91685,1
+    .complete -91685,1
     .use 247238
     .mob Celegosa
     .isOnQuest 91685
 step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
-    .turnin 91685 >>Turn in Ley of the Land
+    .turnin -91685 >>Turn in Ley of the Land
     .target Izvi Gildfizz
     .isOnQuest 91685
 step

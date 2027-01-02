@@ -28,11 +28,16 @@ step
 step
     .goto Dustwallow Marsh,36.42,31.88
     >>Talk to |cRXP_FRIENDLY_Krog|r in Brackenwall Village
-    .turnin 1251 >>Turn in The Black Shield
-    .turnin 1268 >>Turn in Suspicious Hoofprints
-    .turnin 1269 >>Turn in Lieutenant Paval Reethe
+    .turnin -1251 >>Turn in The Black Shield
+    .turnin -1268 >>Turn in Suspicious Hoofprints
+    .turnin -1269 >>Turn in Lieutenant Paval Reethe
+    .target Krog
+step
+    .goto Dustwallow Marsh,36.42,31.88
+    >>Talk to |cRXP_FRIENDLY_Krog|r in Brackenwall Village
     .accept 1321 >>Accept The Black Shield
     .target Krog
+    .isQuestTurnedIn 1251
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
@@ -42,13 +47,14 @@ step
 step
     .goto Dustwallow Marsh,36.53,30.79
     >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
-    .turnin 1321 >>Turn in The Black Shield
+    .turnin -1321 >>Turn in The Black Shield
     .target Do'gol
 step
     .goto Dustwallow Marsh,36.53,30.79
     >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
     .accept 1322 >>Accept The Black Shield
     .target Do'gol
+    .isQuestTurnedIn 1321
     .maxlevel 46
 step
     .goto Dustwallow Marsh,40.94,25.52
@@ -139,7 +145,7 @@ step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .turnin -1201,1 >>Turn in Theramore Spies
-    .turnin 1238 >>Turn in The Lost Report
+    .turnin -1238 >>Turn in The Lost Report
     .target Nazeer Bloodpike
 step
     .goto Dustwallow Marsh,35.21,30.66
@@ -158,6 +164,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Ogron|r
     .accept 1273 >>Accept Questioning Reethe
     .target Ogron
+    .isQuestTurnedIn 1269
     .maxlevel 46
 step
     .goto Dustwallow Marsh,42.65,38.07
@@ -208,6 +215,7 @@ step
     .goto Dustwallow Marsh,55.44,25.92
     >>Click |cRXP_PICK_Loose Dirt|r
     .accept 1239 >>Accept The Severed Head
+    .isQuestTurnedIn 1238
 step
     .goto Dustwallow Marsh,36.53,30.79
     >>Talk to |cRXP_FRIENDLY_Do'gol|r in Brackenwall Village
@@ -236,8 +244,13 @@ step
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
-    .turnin 1239 >>Turn in The Severed Head
+    .turnin -1239 >>Turn in The Severed Head
     .turnin -1202,1 >>Turn in The Theramore Docks
+    .target Nazeer Bloodpike
+step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
     .accept 1240 >>Accept The Troll Witchdoctor
     .target Nazeer Bloodpike
     *The Troll Witchdoctor: keep it, you turn it in when you go to Kin'weelay in Stranglethorn Vale
+    .isQuestTurnedIn 1239

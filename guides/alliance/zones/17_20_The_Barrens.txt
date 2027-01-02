@@ -38,10 +38,15 @@ step
 step
     .goto The Barrens,62.98,37.22
     >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
-    .turnin -1094,1 >>Turn in Further Instructions if you have it
     .accept 1483 >>Accept Ziz Fizziks
     .target Sputtervalve
     *Ziz Fizziks: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
+    .turnin -1094,1 >>Turn in Further Instructions if you have it
+    .target Sputtervalve
+    .isOnQuest 1094
 step
     .goto The Barrens,62.70,36.30
     >>Click |cRXP_PICK_Goblin Tome|r

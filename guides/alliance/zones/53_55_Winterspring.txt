@@ -34,12 +34,13 @@ step
     .goto Winterspring,51.97,30.39
     >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
     .turnin -5250,1 >>Turn in Starfall if you have it
+    .turnin -5249,1 >>Turn in To Winterspring! if you have it
     .target Wynd Nightchaser
-    .isOnQuest 5250
+    .isOnQuest 5250,5249
 step
     .goto Winterspring,51.97,30.39
     >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
-    .turnin 5252 >>Turn in Remorseful Highborne
+    .turnin -5252 >>Turn in Remorseful Highborne
     .target Wynd Nightchaser
     .isOnQuest 5252
 step
@@ -52,15 +53,19 @@ step
 step
     .goto Winterspring,51.97,30.39
     >>Talk to |cRXP_FRIENDLY_Wynd Nightchaser|r in Starfall Village
-    .turnin -5249,1 >>Turn in To Winterspring! if you have it
     .accept 5244 >>Accept The Ruins of Kel'Theril
     .target Wynd Nightchaser
 step
     .goto Winterspring,52.14,30.43
     >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r in Starfall Village
-    .turnin 5244 >>Turn in The Ruins of Kel'Theril
+    .turnin -5244 >>Turn in The Ruins of Kel'Theril
+    .target Jaron Stoneshaper
+step
+    .goto Winterspring,52.14,30.43
+    >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r in Starfall Village
     .accept 5245 >>Accept Troubled Spirits of Kel'Theril
     .target Jaron Stoneshaper
+    .isQuestTurnedIn 5244
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
@@ -83,8 +88,9 @@ step
 step
     .goto Winterspring,67.08,43.39
     >>Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot 10 |cRXP_LOOT_Thick Yeti Fur|r (Are We There, Yeti?)
-    .complete 3783,1
+    .complete -3783,1
     .mob Ice Thistle Yeti
+    .isOnQuest 3783
 step
     .goto Winterspring,61.35,38.97
     >>Talk to |cRXP_FRIENDLY_Gregor Greystone|r in Everlook, in the inn
@@ -102,9 +108,14 @@ step
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
-    .turnin 3783 >>Turn in Are We There, Yeti?
+    .turnin -3783 >>Turn in Are We There, Yeti?
+    .target Umi Rumplesnicker
+step
+    .goto Winterspring,60.88,37.62
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
     .accept 977 >>Accept Are We There, Yeti?
     .target Umi Rumplesnicker
+    .isQuestTurnedIn 3783
 step
     .goto Winterspring,67.13,36.24
     >>Kill |cRXP_ENEMY_Winterfall Ursa|r, |cRXP_ENEMY_Winterfall Den Watcher|r or |cRXP_ENEMY_Winterfall Shaman|r until you get |cRXP_LOOT_Empty Firewater Flask|r, then use it to start the quest
@@ -117,15 +128,21 @@ step
 step
     .goto Winterspring,69.96,39.77
     >>Kill |cRXP_ENEMY_Ice Thistle Matriarch|r or |cRXP_ENEMY_Ice Thistle Patriarch|r. Loot 2 |cRXP_LOOT_Pristine Yeti Horn|r (Are We There, Yeti?)
-    .complete 977,1
+    .complete -977,1
     .mob Ice Thistle Matriarch
     .mob Ice Thistle Patriarch
+    .isOnQuest 977
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
-    .turnin 977 >>Turn in Are We There, Yeti?
+    .turnin -977 >>Turn in Are We There, Yeti?
+    .target Umi Rumplesnicker
+step
+    .goto Winterspring,60.88,37.62
+    >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
     .accept 5163 >>Accept Are We There, Yeti?
     .target Umi Rumplesnicker
+    .isQuestTurnedIn 977
 step
     .goto Winterspring,60.66,38.17
     >>Talk to |cRXP_FRIENDLY_Meggi Peppinrocker|r in Everlook
@@ -134,19 +151,24 @@ step
 step
     .goto Winterspring,55.14,42.98
     >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_First Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
-    .complete 5245,1
+    .complete -5245,1
     .use 12891
+    .isOnQuest 5245
 step
     .goto Winterspring,53.31,43.44
     >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Third Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
-    .complete 5245,3
+    .complete -5245,3
     .use 12891
+    .isOnQuest 5245
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
     .turnin -980,1 >>Turn in The New Springs if you have it
+    .turnin -5083 >>Turn in Winterfall Firewater
+    .turnin -6603 >>Turn in Trouble in Winterspring!
+    .turnin -3908,1 >>Turn in It's a Secret to Everybody if you have it
+    .turnin -5085,1 >>Turn in Mystery Goo if you have it
     .target Donova Snowden
-    .isOnQuest 980
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
@@ -157,14 +179,15 @@ step
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5083 >>Turn in Winterfall Firewater
-    .turnin 6603 >>Turn in Trouble in Winterspring!
-    .turnin -3908,1 >>Turn in It's a Secret to Everybody if you have it
-    .turnin -5085,1 >>Turn in Mystery Goo if you have it
     .accept 5084 >>Accept Falling to Corruption
-    .accept 5082 >>Accept Threat of the Winterfall
     .target Donova Snowden
     *Falling to Corruption: keep it, you turn it in when you go to Deadwood Cauldron in Felwood
+    .isQuestTurnedIn 5083
+step
+    .goto Winterspring,31.27,45.16
+    >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
+    .accept 5082 >>Accept Threat of the Winterfall
+    .target Donova Snowden
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
@@ -182,57 +205,67 @@ step
     .goto Winterspring,27.73,34.50
     >>Talk to |cRXP_FRIENDLY_Salfa|r
     .turnin -8465,1 >>Turn in Speak to Salfa if you have it
+    .target Salfa
+    .isOnQuest 8465
+step
+    .goto Winterspring,27.73,34.50
+    >>Talk to |cRXP_FRIENDLY_Salfa|r
     .accept 8464 >>Accept Winterfall Activity
     .target Salfa
 step
     .goto Felwood,48.91,24.66
     >>Kill |cRXP_ENEMY_Toxic Horror|r. Loot 3 |cRXP_LOOT_Toxic Horror Droplet|r (Toxic Horrors)
-    .complete 5086,1
+    .complete -5086,1
     .mob Toxic Horror
     .isOnQuest 5086
 step
     .goto Un'Goro Crater,43.66,9.37
     >>Go to |cRXP_PICK_Quixxil|r and do what the quest asks (Are We There, Yeti?)
-    .complete 5163,3
+    .complete -5163,3
     .use 12928
     .target Quixxil
+    .isOnQuest 5163
 step
     .goto Tanaris,51.06,26.87
     >>Talk to |cRXP_FRIENDLY_Sprinkle|r or do what the quest asks there (Are We There, Yeti?)
-    .complete 5163,2
+    .complete -5163,2
     .use 12928
     .target Sprinkle
+    .isOnQuest 5163
 step
     .goto Winterspring,59.82,74.25
     >>Discover Darkwhisper Gorge (Strange Sources)
-    .complete 4842,1
+    .complete -4842,1
     .isOnQuest 4842
 step
     .goto Winterspring,66.52,51.22
     >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
-    .complete 4809,1
+    .complete -4809,1
     .mob Chillwind Chimaera
     .isOnQuest 4809
 step
     .goto Winterspring,66.64,38.86
     >>Kill 8 |cRXP_ENEMY_Winterfall Ursa|r (Winterfall Activity)
-    .complete 8464,3
+    .complete -8464,3
     .mob Winterfall Ursa
+    .isOnQuest 8464
 step
     .goto Winterspring,68.23,36.92
     >>Kill 8 |cRXP_ENEMY_Winterfall Shaman|r (Winterfall Activity)
-    .complete 8464,1
+    .complete -8464,1
     .mob Winterfall Shaman
+    .isOnQuest 8464
 step
     .goto Winterspring,66.97,34.49
     >>Kill 8 |cRXP_ENEMY_Winterfall Den Watcher|r (Winterfall Activity, Threat of the Winterfall)
-    .complete 8464,2
-    .complete 5082,2
+    .complete -8464,2
+    .complete -5082,2
     .mob Winterfall Den Watcher
+    .isOnQuest 8464,5082
 step
     .goto Winterspring,61.63,38.61
     >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
-    .turnin 4809 >>Turn in Chillwind Horns
+    .turnin -4809 >>Turn in Chillwind Horns
     .target Felnok Steelspring
     .isOnQuest 4809
 step
@@ -246,48 +279,52 @@ step
 step
     .goto Winterspring,61.54,38.61
     >>Go to |cRXP_PICK_Legacki|r and do what the quest asks (Are We There, Yeti?)
-    .complete 5163,1
+    .complete -5163,1
     .use 12928
     .target Legacki
+    .isOnQuest 5163
 step
     .goto Winterspring,60.88,37.62
     >>Talk to |cRXP_FRIENDLY_Umi Rumplesnicker|r in Everlook
-    .turnin 5163 >>Turn in Are We There, Yeti?
+    .turnin -5163 >>Turn in Are We There, Yeti?
     .target Umi Rumplesnicker
 step
     .goto Winterspring,52.42,41.50
     >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Fourth Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
-    .complete 5245,4
+    .complete -5245,4
     .use 12891
+    .isOnQuest 5245
 step
     .goto Winterspring,50.88,41.71
     >>Open |cRXP_PICK_Highborne Relic Fragment|r. Loot |cRXP_LOOT_Second Relic Fragment|r. You need |cRXP_LOOT_Jaron's Pick|r for this, which the quest gives you (Troubled Spirits of Kel'Theril)
     *Troubled Spirits of Kel'Theril: keep it, you turn it in when you go to Aurora Skycaller in Eastern Plaguelands
-    .complete 5245,2
+    .complete -5245,2
     .use 12891
+    .isOnQuest 5245
 step
     .goto Winterspring,41.32,43.28
     >>Kill 8 |cRXP_ENEMY_Winterfall Pathfinder|r (Threat of the Winterfall)
     >>Kill 8 |cRXP_ENEMY_Winterfall Totemic|r (Threat of the Winterfall)
-    .complete 5082,1
-    .complete 5082,3
+    .complete -5082,1
+    .complete -5082,3
     .mob Winterfall Pathfinder
     .mob Winterfall Totemic
+    .isOnQuest 5082
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5082 >>Turn in Threat of the Winterfall
+    .turnin -5082 >>Turn in Threat of the Winterfall
     .target Donova Snowden
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 4842 >>Turn in Strange Sources
+    .turnin -4842 >>Turn in Strange Sources
     .target Donova Snowden
     .isOnQuest 4842
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5086 >>Turn in Toxic Horrors
+    .turnin -5086 >>Turn in Toxic Horrors
     .target Donova Snowden
     .isOnQuest 5086
 step
@@ -299,17 +336,17 @@ step
 step
     .goto Winterspring,27.73,34.50
     >>Talk to |cRXP_FRIENDLY_Salfa|r
-    .turnin 8464 >>Turn in Winterfall Activity
+    .turnin -8464 >>Turn in Winterfall Activity
     .target Salfa
 step
     .goto Winterspring,27.96,34.52
     >>Kill |cRXP_ENEMY_Winterfall Runner|r. Loot |cRXP_LOOT_Winterfall Crate|r (Winterfall Runners)
-    .complete 5087,1
+    .complete -5087,1
     .mob Winterfall Runner
     .isOnQuest 5087
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5087 >>Turn in Winterfall Runners
+    .turnin -5087 >>Turn in Winterfall Runners
     .target Donova Snowden
     .isOnQuest 5087

@@ -20,9 +20,13 @@ step
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
     .accept 5503 >>Accept Argent Dawn Commission
-    .turnin 5503 >>Turn in Argent Dawn Commission
+    .target Duke Nicholas Zverenhoff
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
+    .turnin -5503 >>Turn in Argent Dawn Commission
+    .turnin -6030,1 >>Turn in Duke Nicholas Zverenhoff if you have it
     .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,69.93,53.72
@@ -34,27 +38,34 @@ step
     >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
     .turnin -5142,1 >>Turn in Little Pamela if you have it
     .turnin -5601,1 >>Turn in Sister Pamela if you have it
+    .target Pamela Redpath
+    .isOnQuest 5142,5601
+step
+    .goto Eastern Plaguelands,31.15,77.98
+    >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
     .accept 5149 >>Accept Pamela's Doll
     .target Pamela Redpath
 step
     .goto Eastern Plaguelands,31.15,77.98
     >>Get |cRXP_LOOT_Pamela's Doll|r. Check the quest log for where (Pamela's Doll)
     *The arrow points to your next stop
-    .complete 5149,1
+    .complete -5149,1
+    .isOnQuest 5149
 step
     .goto Eastern Plaguelands,31.15,77.98
     >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
-    .turnin 5149 >>Turn in Pamela's Doll
+    .turnin -5149 >>Turn in Pamela's Doll
     .target Pamela Redpath
 step
     .goto Eastern Plaguelands,23.07,72.63
     >>Kill |cRXP_ENEMY_Zaeldarr the Outcast|r. Loot |cRXP_LOOT_Zaeldarr's Head|r (Zaeldarr the Outcast)
-    .complete 6021,1
+    .complete -6021,1
     .mob Zaeldarr the Outcast
+    .isOnQuest 6021
 step
     .goto Eastern Plaguelands,69.93,53.72
     >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r at Light's Hope Chapel
-    .turnin 6021 >>Turn in Zaeldarr the Outcast
+    .turnin -6021 >>Turn in Zaeldarr the Outcast
     .target Caretaker Alen
 step
     .goto Eastern Plaguelands,11.36,26.37
@@ -64,11 +75,12 @@ step
 step
     .goto Eastern Plaguelands,14.04,24.22
     >>Open |cRXP_PICK_Augustus' Receipt Book|r. Loot |cRXP_LOOT_Augustus' Receipt Book|r (Augustus' Receipt Book)
-    .complete 6164,1
+    .complete -6164,1
+    .isOnQuest 6164
 step
     .goto Eastern Plaguelands,11.36,26.37
     >>Talk to |cRXP_FRIENDLY_Augustus the Touched|r in Terrordale
-    .turnin 6164 >>Turn in Augustus' Receipt Book
+    .turnin -6164 >>Turn in Augustus' Receipt Book
     .target Augustus the Touched
 step
     .goto Eastern Plaguelands,4.04,32.99
@@ -98,8 +110,9 @@ step
 step
     .goto Eastern Plaguelands,17.81,56.01
     >>Kill 20 |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
-    .complete 5542,1
+    .complete -5542,1
     .mob Plaguehound Runt
+    .isOnQuest 5542
 step
     .goto Eastern Plaguelands,31.15,77.98
     >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
@@ -107,17 +120,19 @@ step
     .accept 5241 >>Accept Uncle Carlin
     .target Pamela Redpath
     *Auntie Marlene: keep it, you turn it in when you go to Marlene Redpath in Western Plaguelands
+    .isQuestTurnedIn 5149
 step
     .goto Eastern Plaguelands,47.07,65.34
     >>Kill 30 |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
-    .complete 5543,1
+    .complete -5543,1
     .mob Plaguebat
+    .isOnQuest 5543
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
     .turnin -5210,1 >>Turn in Brother Carlin if you have it
+    .turnin -5241 >>Turn in Uncle Carlin
     .target Carlin Redpath
-    .isOnQuest 5210
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
@@ -135,13 +150,12 @@ step
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
-    .turnin 5241 >>Turn in Uncle Carlin
     .accept 5211 >>Accept Defenders of Darrowshire
     .target Carlin Redpath
 step
     .goto Eastern Plaguelands,70.88,48.21
     >>Talk to |cRXP_FRIENDLY_Argent Medic|r at Light's Hope Chapel
-    .turnin 8152 >>Turn in Rapid Escape
+    .turnin -8152 >>Turn in Rapid Escape
     .target Argent Medic
     .isOnQuest 8152
 step
@@ -153,22 +167,23 @@ step
 step
     .goto Eastern Plaguelands,59.53,53.87
     >>Kill 5 |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
-    .complete 5542,2
+    .complete -5542,2
     .mob Plaguehound
+    .isOnQuest 5542
 step
     .goto Eastern Plaguelands,46.86,55.43
     >>Open |cRXP_PICK_Shattered Sword of Marduk|r. Loot |cRXP_LOOT_Shattered Sword of Marduk|r (Villains of Darrowshire)
-    .complete 5181,2
+    .complete -5181,2
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,44.34,41.18
     >>Open |cRXP_PICK_Horgus' Skull|r. Loot |cRXP_LOOT_Skull of Horgus|r (Villains of Darrowshire)
-    .complete 5181,1
+    .complete -5181,1
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,40.52,35.35
     >>Talk to |cRXP_FRIENDLY_Argent Medic|r
-    .turnin 97986 >>Turn in Argent Arbiter
+    .turnin -97986 >>Turn in Argent Arbiter
     .target Argent Medic
     .isOnQuest 97986
 step
@@ -181,22 +196,25 @@ step
     .goto Eastern Plaguelands,44.45,28.28
     >>Kill 5 |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
     *Demon Dogs: Frenzied Plaguehound is level 57. Bring help, or come back at level 55
-    .complete 5542,3
+    .complete -5542,3
     .mob Frenzied Plaguehound
+    .isOnQuest 5542
 step
     .goto Eastern Plaguelands,57.32,32.01
     >>Go to |cRXP_PICK_Darrowshire Spirit|r and do what the quest asks, 15 times (Defenders of Darrowshire)
-    .complete 5211,1
+    .complete -5211,1
     .target Darrowshire Spirit
+    .isOnQuest 5211
 step
     .goto Eastern Plaguelands,58.57,24.59
     >>Kill |cRXP_ENEMY_Carrion Devourer|r. Loot 15 |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
-    .complete 5544,1
+    .complete -5544,1
     .mob Carrion Devourer
+    .isOnQuest 5544
 step
     .goto Eastern Plaguelands,50.92,11.48
     >>Talk to |cRXP_FRIENDLY_Adon|r
-    .turnin 98109 >>Turn in Bleeding Edge
+    .turnin -98109 >>Turn in Bleeding Edge
     .target Adon
     .isOnQuest 98109
 step
@@ -222,70 +240,84 @@ step
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5542 >>Turn in Demon Dogs
-    .turnin 5543 >>Turn in Blood Tinged Skies
-    .turnin 5544 >>Turn in Carrion Grubbage
-    .accept 5742 >>Accept Redemption
-    .target Tirion Fordring
-    *Redemption: needed for quests in Stratholme
-step
-    .goto Eastern Plaguelands,5.16,35.57
-    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r again (Redemption)
-    .complete 5742,1
+    .turnin -5542 >>Turn in Demon Dogs
+    .turnin -5543 >>Turn in Blood Tinged Skies
+    .turnin -5544 >>Turn in Carrion Grubbage
     .target Tirion Fordring
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5742 >>Turn in Redemption
+    .accept 5742 >>Accept Redemption
+    .target Tirion Fordring
+    *Redemption: needed for quests in Stratholme
+    .isQuestTurnedIn 5542
+    .isQuestTurnedIn 5543
+    .isQuestTurnedIn 5544
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r again (Redemption)
+    .complete -5742,1
+    .target Tirion Fordring
+    .isOnQuest 5742
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin -5742 >>Turn in Redemption
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5781 >>Accept Of Forgotten Memories
     .target Tirion Fordring
     *Of Forgotten Memories: needed for quests in Stratholme
+    .isQuestTurnedIn 5742
 step
     .goto Western Plaguelands,63.79,57.19
     >>Open |cRXP_PICK_Redpath's Shield|r. Loot |cRXP_LOOT_Redpath's Shield|r (Heroes of Darrowshire)
-    .complete 5168,2
+    .complete -5168,2
     .isOnQuest 5168
 step
     .goto Eastern Plaguelands,23.85,74.22
     >>At the Undercroft: Kill |cRXP_ENEMY_Mercutio Filthgorger|r. Loot |cRXP_LOOT_Taelan's Hammer|r (Of Forgotten Memories)
-    .complete 5781,1
+    .complete -5781,1
     .mob Mercutio Filthgorger
+    .isOnQuest 5781
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5781 >>Turn in Of Forgotten Memories
+    .turnin -5781 >>Turn in Of Forgotten Memories
     .target Tirion Fordring
 step
     .goto Western Plaguelands,42.52,18.99
     >>Open |cRXP_PICK_Davil's Libram|r. Loot |cRXP_LOOT_Davil's Libram|r (Heroes of Darrowshire)
-    .complete 5168,1
+    .complete -5168,1
     .isOnQuest 5168
 step
     .goto Azshara,41.51,52.54
     >>In the Temple of Zin-Malor: Open |cRXP_PICK_Sacred Highborne Writings|r. Loot |cRXP_LOOT_Sacred Highborne Writings|r (Fragments of the Past)
-    .complete 5246,1
+    .complete -5246,1
     .isOnQuest 5246
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
-    .turnin 5181 >>Turn in Villains of Darrowshire
+    .turnin -5181 >>Turn in Villains of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5181
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
-    .turnin 5211 >>Turn in Defenders of Darrowshire
+    .turnin -5211 >>Turn in Defenders of Darrowshire
     .target Carlin Redpath
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
-    .turnin 5168 >>Turn in Heroes of Darrowshire
+    .turnin -5168 >>Turn in Heroes of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5168
 step
     .goto Eastern Plaguelands,46.49,16.03
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
-    .turnin 5246 >>Turn in Fragments of the Past
+    .turnin -5246 >>Turn in Fragments of the Past
     .target Aurora Skycaller
     .isOnQuest 5246
 step
@@ -299,19 +331,19 @@ step
     >>Get 5 |cRXP_LOOT_Crystal Restore|r. Check the quest log for where (Fragments of the Past)
     >>Bring |cRXP_LOOT_Enchanted Thorium Bar|r: from the auction house, a vendor or a profession (Fragments of the Past)
     *The arrow points to your next stop
-    .complete 5247,2
-    .complete 5247,1
+    .complete -5247,2
+    .complete -5247,1
     .isOnQuest 5247
 step
     .goto Feralas,58.94,35.97
     >>Open |cRXP_PICK_Dire Pool|r. Loot |cRXP_LOOT_Vial of Dire Water|r. You need |cRXP_LOOT_Empty Water Vial|r for this, which the quest gives you (Fragments of the Past)
-    .complete 5247,3
+    .complete -5247,3
     .use 16974
     .isOnQuest 5247
 step
     .goto Eastern Plaguelands,46.49,16.03
     >>Talk to |cRXP_FRIENDLY_Aurora Skycaller|r near the Northpass Tower
-    .turnin 5247 >>Turn in Fragments of the Past
+    .turnin -5247 >>Turn in Fragments of the Past
     .target Aurora Skycaller
     .isOnQuest 5247
 step
@@ -330,8 +362,8 @@ step
     >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     *The Lost Tablets of Mosh'aru: keep it, you turn it in when you go to Prospector Ironboot in Tanaris
-    .complete 5065,1
-    .complete 5065,2
+    .complete -5065,1
+    .complete -5065,2
     .isOnQuest 5065
 step
     .goto Eastern Plaguelands,70.88,48.43
@@ -345,28 +377,36 @@ step
     >>Bring |cRXP_LOOT_Golden Rod|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     >>Bring 2 |cRXP_LOOT_Thorium Bar|r: from the auction house, a vendor or a profession (That's Asking A Lot)
     *The arrow points to your next stop
-    .complete 6026,4
-    .complete 6026,3
-    .complete 6026,2
-    .complete 6026,1
+    .complete -6026,4
+    .complete -6026,3
+    .complete -6026,2
+    .complete -6026,1
+    .isOnQuest 6026
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
-    .turnin 6026 >>Turn in That's Asking A Lot
+    .turnin -6026 >>Turn in That's Asking A Lot
+    .target Smokey LaRue
+step
+    .goto Eastern Plaguelands,70.88,48.43
+    >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
     .accept 6041 >>Accept When Smokey Sings, I Get Violent
     .target Smokey LaRue
+    .isQuestTurnedIn 6026
 step
     .goto Eastern Plaguelands,22.69,29.17
     >>Go to |cRXP_PICK_Scourge Structure|r and do what the quest asks, 8 times (When Smokey Sings, I Get Violent)
-    .complete 6041,1
+    .complete -6041,1
     .use 15736
     .target Scourge Structure
+    .isOnQuest 6041
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5845 >>Accept Of Lost Honor
     .target Tirion Fordring
     *Of Lost Honor: needed for quests in Stratholme
+    .isQuestTurnedIn 5781
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
@@ -376,17 +416,23 @@ step
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
-    .turnin 6041 >>Turn in When Smokey Sings, I Get Violent
+    .turnin -6041 >>Turn in When Smokey Sings, I Get Violent
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,62.53,26.81
     >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
-    .complete 5845,1
+    .complete -5845,1
+    .isOnQuest 5845
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5845 >>Turn in Of Lost Honor
+    .turnin -5845 >>Turn in Of Lost Honor
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5846 >>Accept Of Love and Family
     .target Tirion Fordring
     *Of Love and Family: keep it, you turn it in when you go to Artist Renfray in Western Plaguelands
     *Of Love and Family: needed for quests in Stratholme
+    .isQuestTurnedIn 5845

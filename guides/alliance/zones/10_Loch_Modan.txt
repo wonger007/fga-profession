@@ -114,9 +114,14 @@ step
 step << Dwarf/Gnome
     .goto Loch Modan,37.02,47.81
     >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r in Thelsamar, downstairs in the house
-    .turnin -6392,1 >>Turn in Return to Brock if you have it << Dwarf/Gnome
     .accept 6387 >>Accept Honor Students << Dwarf/Gnome
     .target Brock Stoneseeker
+step << Dwarf/Gnome
+    .goto Loch Modan,37.02,47.81
+    >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r in Thelsamar, downstairs in the house
+    .turnin -6392,1 >>Turn in Return to Brock if you have it << Dwarf/Gnome
+    .target Brock Stoneseeker
+    .isOnQuest 6392
 step
     .goto Loch Modan,34.83,49.28
     >>Talk to |cRXP_FRIENDLY_Vidra Hearthstove|r in Thelsamar, in or next to the inn
@@ -125,10 +130,15 @@ step
 step << Dwarf/Gnome
     .goto Loch Modan,33.94,50.95
     >>Talk to |cRXP_FRIENDLY_Thorgrum Borrelson|r in Thelsamar
-    .turnin 6387 >>Turn in Honor Students << Dwarf/Gnome
+    .turnin -6387 >>Turn in Honor Students << Dwarf/Gnome
+    .target Thorgrum Borrelson
+step << Dwarf/Gnome
+    .goto Loch Modan,33.94,50.95
+    >>Talk to |cRXP_FRIENDLY_Thorgrum Borrelson|r in Thelsamar
     .accept 6391 >>Accept Ride to Ironforge << Dwarf/Gnome
     .target Thorgrum Borrelson
     *Ride to Ironforge: keep it, you turn it in when you go to Golnir Bouldertoe in Ironforge
+    .isQuestTurnedIn 6387
 step
     .goto Loch Modan,32.63,49.74
     >>Talk to |cRXP_FRIENDLY_Mountaineer Kadrell|r in Thelsamar

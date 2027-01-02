@@ -90,8 +90,13 @@ step
 step
     .goto Orgrimmar,22.56,52.63
     >>Talk to |cRXP_FRIENDLY_Keldran|r
-    .turnin 1431 >>Turn in Alliance Relations
+    .turnin -1431 >>Turn in Alliance Relations
     .turnin -1436,1 >>Turn in Alliance Relations if you have it
+    .target Keldran
+step
+    .goto Orgrimmar,22.56,52.63
+    >>Talk to |cRXP_FRIENDLY_Keldran|r
     .accept 1432 >>Accept Alliance Relations
     .target Keldran
     *Alliance Relations: keep it, you turn it in when you go to Takata Steelblade in Desolace
+    .isQuestTurnedIn 1431

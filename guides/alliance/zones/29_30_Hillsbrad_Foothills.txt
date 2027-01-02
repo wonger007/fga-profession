@@ -164,10 +164,15 @@ step
 step
     .goto Hillsbrad Foothills,50.35,59.05
     >>Talk to |cRXP_FRIENDLY_Phin Odelic|r in Southshore, in or next to the inn
-    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
     .accept 659 >>Accept Hints of a New Plague?
     .target Phin Odelic
     *Hints of a New Plague?: keep it, you turn it in when you go to Quae in Arathi Highlands
+step
+    .goto Hillsbrad Foothills,50.35,59.05
+    >>Talk to |cRXP_FRIENDLY_Phin Odelic|r in Southshore, in or next to the inn
+    .turnin -661,1 >>Turn in Hints of a New Plague? if you have it
+    .target Phin Odelic
+    .isOnQuest 661
 step
     .goto Hillsbrad Foothills,48.33,60.03
     >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r in Southshore

@@ -115,7 +115,7 @@ step
 step
     .goto Westfall,56.42,30.52
     >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
-    .turnin 36 >>Turn in Westfall Stew
+    .turnin -36 >>Turn in Westfall Stew
     .turnin -22,1 >>Turn in Goretusk Liver Pie
     .target Salma Saldean
 step
@@ -127,6 +127,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Salma Saldean|r
     .accept 38 >>Accept Westfall Stew
     .target Salma Saldean
+    .isQuestTurnedIn 36
     .maxlevel 18
 step
     .goto Westfall,55.22,43.72
@@ -139,9 +140,14 @@ step
 step << Human
     .goto Westfall,57.00,47.17
     >>Talk to |cRXP_FRIENDLY_Quartermaster Lewis|r in Sentinel Hill
-    .turnin -6285,1 >>Turn in Return to Lewis if you have it << Human
     .accept 6181 >>Accept A Swift Message << Human
     .target Quartermaster Lewis
+step << Human
+    .goto Westfall,57.00,47.17
+    >>Talk to |cRXP_FRIENDLY_Quartermaster Lewis|r in Sentinel Hill
+    .turnin -6285,1 >>Turn in Return to Lewis if you have it << Human
+    .target Quartermaster Lewis
+    .isOnQuest 6285
 step << Skyborne
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
@@ -151,10 +157,15 @@ step << Skyborne
 step << Human
     .goto Westfall,56.55,52.64
     >>Talk to |cRXP_FRIENDLY_Thor|r in Sentinel Hill
-    .turnin 6181 >>Turn in A Swift Message << Human
+    .turnin -6181 >>Turn in A Swift Message << Human
+    .target Thor
+step << Human
+    .goto Westfall,56.55,52.64
+    >>Talk to |cRXP_FRIENDLY_Thor|r in Sentinel Hill
     .accept 6281 >>Accept Continue to Stormwind << Human
     .target Thor
     *Continue to Stormwind: keep it, you turn it in when you go to Osric Strang in Stormwind City
+    .isQuestTurnedIn 6181
 step
     .goto Westfall,45.88,45.42
     >>Kill |cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Vultros|r or |cRXP_ENEMY_Young Fleshripper|r. Loot 3 |cRXP_LOOT_Stringy Vulture Meat|r (Westfall Stew)

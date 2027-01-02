@@ -58,6 +58,11 @@ step
     .goto Badlands,6.49,47.20
     >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r in Kargath
     .turnin -1418,1 >>Turn in Neeka Bloodscar if you have it
+    .target Neeka Bloodscar
+    .isOnQuest 1418
+step
+    .goto Badlands,6.49,47.20
+    >>Talk to |cRXP_FRIENDLY_Neeka Bloodscar|r in Kargath
     .accept 1420 >>Accept Report to Helgrum
     .target Neeka Bloodscar
     *Report to Helgrum: keep it, you turn it in when you go to Helgrum the Swift in Swamp of Sorrows
@@ -344,7 +349,7 @@ step
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
-    .turnin 2338 >>Turn in Translating the Journal
+    .turnin -2338 >>Turn in Translating the Journal
     .target Jarkal Mossmeld
     .isOnQuest 2338
 step

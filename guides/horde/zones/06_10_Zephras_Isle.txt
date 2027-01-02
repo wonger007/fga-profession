@@ -61,12 +61,13 @@ step
 step
     .goto 2521,62.10,73.34
     >>Talk to |cRXP_FRIENDLY_Alvarion Windfield|r again (Blood Tithe)
-    .complete 92679,2
+    .complete -92679,2
     .target Alvarion Windfield
+    .isOnQuest 92679
 step
     .goto 2521,66.17,76.51
     >>Talk to |cRXP_FRIENDLY_Talaanis Shadowsong|r in Valanaar
-    .turnin 93948 >>Turn in Deliver the Signet
+    .turnin -93948 >>Turn in Deliver the Signet
     .target Talaanis Shadowsong
     .isOnQuest 93948
 step
@@ -79,7 +80,7 @@ step
 step
     .goto 2521,66.14,76.67
     >>Talk to |cRXP_FRIENDLY_Valennia Stormfist|r in Valanaar, in the top room of the tower
-    .turnin 92579 >>Turn in To Valanaar
+    .turnin -92579 >>Turn in To Valanaar
     .target Valennia Stormfist
     .isOnQuest 92579
 step
@@ -98,7 +99,7 @@ step
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
-    .turnin 92700 >>Turn in The Grand Skyseer
+    .turnin -92700 >>Turn in The Grand Skyseer
     .target Ayessa Dawnsinger
     .isOnQuest 92700
 step
@@ -117,7 +118,7 @@ step
 step
     .goto 2521,59.06,72.98
     >>Talk to |cRXP_FRIENDLY_Riaani Nightwind|r in Valanaar
-    .turnin 93735 >>Turn in The Broken Construct
+    .turnin -93735 >>Turn in The Broken Construct
     .target Riaani Nightwind
     .isOnQuest 93735
 step
@@ -173,12 +174,13 @@ step
 step
     .goto 2521,46.70,81.95
     >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r or do what the quest asks there (Blood Tithe)
-    .complete 92679,1
+    .complete -92679,1
     .target Aamelia Windfield
+    .isOnQuest 92679
 step
     .goto 2521,46.70,81.95
     >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
-    .turnin 92679 >>Turn in Blood Tithe
+    .turnin -92679 >>Turn in Blood Tithe
     .target Aamelia Windfield
 step
     .goto 2521,46.70,81.95
@@ -187,6 +189,7 @@ step
     .accept 92683 >>Accept Flutterfly Dust
     .accept 92684 >>Accept Ornery Ornery Galestriders
     .target Aamelia Windfield
+    .isQuestTurnedIn 92679
     .maxlevel 14
 step
     .goto 2521,47.14,81.05
@@ -209,6 +212,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Malfunctioning Cyclone Construct|r
     .accept 92698 >>Accept What Is My Purpose?
     .target Malfunctioning Cyclone Construct
+    .isQuestTurnedIn 92679
 step
     .goto 2521,46.60,80.70
     >>At the Windfield Orchard: Open |cRXP_PICK_Ripe Stormapple|r. Loot 10 |cRXP_LOOT_Ripe Stormapple|r (Make Yourself Useful)
@@ -221,7 +225,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Aamelia Windfield|r at the Windfield Orchard
     .turnin -92684,1 >>Turn in Ornery Ornery Galestriders
     .turnin -92683,1 >>Turn in Flutterfly Dust
-    .turnin 92698 >>Turn in What Is My Purpose?
+    .turnin -92698 >>Turn in What Is My Purpose?
     .turnin -92682,1 >>Turn in Make Yourself Useful
     .target Aamelia Windfield
 step
@@ -507,7 +511,7 @@ step
     .goto 2521,61.76,39.13
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .turnin -94493,1 >>Turn in A Sacrifice in Vain if you have it
-    .turnin 94484 >>Turn in Unnerving Silence
+    .turnin -94484 >>Turn in Unnerving Silence
     .target Elegael Thornpaw
 step
     .goto 2521,61.76,39.13
@@ -515,6 +519,7 @@ step
     .accept 94486 >>Accept Feathers for Binding
     .accept 94487 >>Accept Unwanted and Unworthy
     .target Elegael Thornpaw
+    .isQuestTurnedIn 94484,94493
     .maxlevel 16
 step
     .goto 2521,57.10,39.77
@@ -697,6 +702,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Elegael Thornpaw|r in Shadowgale Forest
     .accept 94485 >>Accept Tears of the Lady
     .target Elegael Thornpaw
+    .isQuestTurnedIn 94484,94493
     .maxlevel 17
 step
     .goto 2521,60.72,38.73
@@ -732,6 +738,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Vayn Moongaze|r
     .accept 93165 >>Accept Mercy Falls on Deaf Ears
     .target Vayn Moongaze
+    .isQuestTurnedIn 94484,94493
     .maxlevel 18
 step
     .goto 2521,64.48,34.74
@@ -780,12 +787,13 @@ step
 step
     .goto 2521,53.96,38.90
     >>In the Shadowgale Forest: Talk to |cRXP_FRIENDLY_Strange Hermit|r again (The Strange Hermit)
-    .complete 93159,1
+    .complete -93159,1
     .target Strange Hermit
+    .isOnQuest 93159
 step
     .goto 2521,53.96,38.90
     >>Talk to |cRXP_FRIENDLY_Strange Hermit|r in Shadowgale Forest
-    .turnin 93159 >>Turn in The Strange Hermit
+    .turnin -93159 >>Turn in The Strange Hermit
     .target Strange Hermit
 step
     .goto 2521,53.96,38.90
@@ -793,6 +801,7 @@ step
     .accept 93160 >>Accept The Forest's Bounty
     .accept 93172 >>Accept Free the Hollows
     .target Strange Hermit
+    .isQuestTurnedIn 93159
     .maxlevel 18
 step
     .goto 2521,58.85,38.67
@@ -851,13 +860,13 @@ step
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r again (A Grand Adventure)
-    .complete 92708,1
+    .complete -92708,1
     .target Ayessa Dawnsinger
     .isOnQuest 92708
 step
     .goto 2521,59.15,79.78
     >>Talk to |cRXP_FRIENDLY_Ayessa Dawnsinger|r
-    .turnin 92708 >>Turn in A Grand Adventure
+    .turnin -92708 >>Turn in A Grand Adventure
     .target Ayessa Dawnsinger
     .isOnQuest 92708
 step

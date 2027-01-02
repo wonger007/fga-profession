@@ -23,9 +23,10 @@ step
     >>Kill |cRXP_ENEMY_Faldrim Anvilmar|r (An Ancient Grudge)
     .complete -96395,1
     .mob Faldrim Anvilmar
+    .isOnQuest 96395
 step
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Still inside The Hall of Thanes|r
     >>Talk to |cRXP_FRIENDLY_Ghostly Attendant|r
-    .turnin 96395 >>Turn in An Ancient Grudge
+    .turnin -96395 >>Turn in An Ancient Grudge
     .target Ghostly Attendant

@@ -346,10 +346,15 @@ step
 step
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin -97926,1 >>Turn in Making Do if you have it
     .accept 97914 >>Accept Expanding Horizons
     .target Thundris Windweaver
     *Expanding Horizons: keep it, you turn it in when you go to Baros Alexston in Stormwind City
+step
+    .goto Darkshore,37.40,40.13
+    >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
+    .turnin -97926,1 >>Turn in Making Do if you have it
+    .target Thundris Windweaver
+    .isOnQuest 97926
 step
     .goto Darkshore,38.11,41.17
     >>Talk to |cRXP_FRIENDLY_Gorbold Steelhand|r in Auberdine
@@ -548,13 +553,14 @@ step
 step
     .goto Darkshore,54.97,24.89
     >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
-    .turnin 965 >>Turn in The Tower of Althalaxx
+    .turnin -965 >>Turn in The Tower of Althalaxx
     .target Balthule Shadowstrike
 step
     .goto Darkshore,54.97,24.89
     >>Talk to |cRXP_FRIENDLY_Balthule Shadowstrike|r near the Tower of Althalaxx
     .accept 966 >>Accept The Tower of Althalaxx
     .target Balthule Shadowstrike
+    .isQuestTurnedIn 965
     .maxlevel 24
 step
     .goto Darkshore,56.52,26.87

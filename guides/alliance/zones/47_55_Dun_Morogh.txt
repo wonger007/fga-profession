@@ -33,7 +33,7 @@ step
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
-    .turnin 2963 >>Turn in Portents of Uldum
+    .turnin -2963 >>Turn in Portents of Uldum
     .target Historian Karnik
     .isOnQuest 2963
 step
@@ -46,9 +46,14 @@ step
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
-    .turnin -2977,1 >>Turn in Return to Ironforge if you have it
     .accept 3448 >>Accept Passing the Burden
     .target Historian Karnik
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
+    .turnin -2977,1 >>Turn in Return to Ironforge if you have it
+    .target Historian Karnik
+    .isOnQuest 2977
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
@@ -59,14 +64,18 @@ step
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
-    .turnin 2964 >>Turn in A Future Task
+    .turnin -2964 >>Turn in A Future Task
     .target High Explorer Magellas
     .isOnQuest 2964
 step
     .goto Ironforge,30.96,4.83
     >>Talk to |cRXP_FRIENDLY_Tymor|r
-    .turnin 3448 >>Turn in Passing the Burden
+    .turnin -3448 >>Turn in Passing the Burden
     .turnin -3461,1 >>Turn in Return to Tymor if you have it
+    .target Tymor
+step
+    .goto Ironforge,30.96,4.83
+    >>Talk to |cRXP_FRIENDLY_Tymor|r
     .accept 3450 >>Accept An Easy Pickup
     .target Tymor
 step
@@ -78,9 +87,18 @@ step
 step
     .goto Ironforge,70.87,94.56
     >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
-    .turnin 3450 >>Turn in An Easy Pickup
+    .turnin -3450 >>Turn in An Easy Pickup
+    .target Xiggs Fuselighter
+step
+    .goto Ironforge,70.87,94.56
+    >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
     .accept 3451 >>Accept Signal for Pickup
-    .turnin 3451 >>Turn in Signal for Pickup
+    .target Xiggs Fuselighter
+    .isQuestTurnedIn 3450
+step
+    .goto Ironforge,70.87,94.56
+    >>Talk to |cRXP_FRIENDLY_Xiggs Fuselighter|r
+    .turnin -3451 >>Turn in Signal for Pickup
     .target Xiggs Fuselighter
 step
     .goto Ironforge,55.92,81.39
@@ -108,19 +126,21 @@ step
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r again (The Smoldering Ruins of Thaurissan)
-    .complete 3702,1
+    .complete -3702,1
     .target Royal Historian Archesonus
+    .isOnQuest 3702
 step
     .goto Ironforge,38.37,55.31
     >>Talk to |cRXP_FRIENDLY_Royal Historian Archesonus|r
-    .turnin 3702 >>Turn in The Smoldering Ruins of Thaurissan
+    .turnin -3702 >>Turn in The Smoldering Ruins of Thaurissan
     .target Royal Historian Archesonus
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
     .turnin -3368,1 >>Turn in Suntara Stones if you have it
+    .turnin -95790,1 >>Turn in Digestible Research if you have it
     .target Curator Thorius
-    .isOnQuest 3368
+    .isOnQuest 3368,95790
 step
     .goto Ironforge,71.50,15.74
     >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
@@ -129,9 +149,3 @@ step
     *Dwarven Justice: keep it, you turn it in when you go to Dying Archaeologist in Searing Gorge
     *Only if you have done Suntara Stones (3368, starts in Searing Gorge)
     .isQuestTurnedIn 3368
-step
-    .goto Ironforge,71.50,15.74
-    >>Talk to |cRXP_FRIENDLY_Curator Thorius|r
-    .turnin -95790,1 >>Turn in Digestible Research if you have it
-    .target Curator Thorius
-    .isOnQuest 95790

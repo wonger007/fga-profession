@@ -24,48 +24,68 @@ step
 step
     .goto Wetlands,62.55,69.85
     >>Kill 15 |cRXP_ENEMY_Mosshide Gnoll|r (Tramping Paws)
-    .complete 276,1
+    .complete -276,1
     .mob Mosshide Gnoll
+    .isOnQuest 276
 step
     .goto Wetlands,63.79,63.21
     >>Kill 10 |cRXP_ENEMY_Mosshide Mongrel|r (Tramping Paws)
-    .complete 276,2
+    .complete -276,2
     .mob Mosshide Mongrel
+    .isOnQuest 276
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
-    .turnin 276 >>Turn in Tramping Paws
+    .turnin -276 >>Turn in Tramping Paws
+    .target Rethiel the Greenwarden
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 277 >>Accept Fire Taboo
     .target Rethiel the Greenwarden
+    .isQuestTurnedIn 276
 step
     .goto Wetlands,43.06,32.88
     >>Kill |cRXP_ENEMY_Mosshide Fenrunner|r, |cRXP_ENEMY_Mosshide Trapper|r or |cRXP_ENEMY_Mosshide Brute|r. Loot 9 |cRXP_LOOT_Crude Flint|r (Fire Taboo)
-    .complete 277,1
+    .complete -277,1
     .mob Mosshide Fenrunner
     .mob Mosshide Trapper
     .mob Mosshide Brute
+    .isOnQuest 277
 step
     .goto Wetlands,52.20,36.23
     >>Kill |cRXP_ENEMY_Young Wetlands Crocolisk|r. Loot 6 |cRXP_LOOT_Young Crocolisk Skin|r (Young Crocolisk Skins)
-    .complete 484,1
+    .complete -484,1
     .mob Young Wetlands Crocolisk
+    .isOnQuest 484
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
-    .turnin 277 >>Turn in Fire Taboo
+    .turnin -277 >>Turn in Fire Taboo
+    .target Rethiel the Greenwarden
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 275 >>Accept Blisters on the Land
     .target Rethiel the Greenwarden
+    .isQuestTurnedIn 277
 step
     .goto Wetlands,37.41,33.39
     >>Kill 12 |cRXP_ENEMY_Fen Creeper|r (Blisters on the Land)
-    .complete 275,1
+    .complete -275,1
     .mob Fen Creeper
+    .isOnQuest 275
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
-    .turnin 484 >>Turn in Young Crocolisk Skins
+    .turnin -484 >>Turn in Young Crocolisk Skins
+    .target James Halloran
+step
+    .goto Wetlands,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
     .accept 98815 >>Accept Highland Hides
     .target James Halloran
+    .isQuestTurnedIn 484
 step
     .goto Wetlands,11.88,58.82
     >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
@@ -74,9 +94,14 @@ step
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
-    .turnin 275 >>Turn in Blisters on the Land
+    .turnin -275 >>Turn in Blisters on the Land
+    .target Rethiel the Greenwarden
+step
+    .goto Wetlands,56.37,40.40
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
     .accept 95646 >>Accept Horrors in the Highland
     .target Rethiel the Greenwarden
+    .isQuestTurnedIn 275
 step
     .goto Wetlands,49.20,60.54
     >>|cRXP_WARN_You now have every quest for Excavation Site: Wetlands that starts outside. If one isn't ticked, go back and get it|r
@@ -90,12 +115,13 @@ step
     .goto Wetlands,49.20,60.54
     >>Kill |cRXP_ENEMY_Highland Horror|r (elite, bring help). Loot |cRXP_LOOT_Horrible Rootcore|r (Horrors in the Highland)
     *Horrors in the Highland: outside the instance, before you go in. There is more of it inside
-    .complete 95646,1
+    .complete -95646,1
     .mob Highland Horror
+    .isOnQuest 95646
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
-    .turnin 95646 >>Turn in Horrors in the Highland
+    .turnin -95646 >>Turn in Horrors in the Highland
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,47.79,56.16
@@ -114,6 +140,7 @@ step
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter
+    .isOnQuest 98815
 step
     #completewith inside2
     .goto Wetlands,47.79,56.16
@@ -121,6 +148,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r or do what the quest asks there (Lost in the Thicket Things)
     .complete -95647,1
     .target Ardin Grassman
+    .isOnQuest 95647
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Enter Excavation Site: Wetlands with a group|r
@@ -130,27 +158,40 @@ step
     .use 270865
     .accept 95810 >>Accept Lost Relic Carry
 step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
+    >>Talk to |cRXP_FRIENDLY_Daewyn Songblade|r
+    .turnin -95772 >>Turn in Songblade Search
+    .target Daewyn Songblade
+step
     #label inside2
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Daewyn Songblade|r
-    .turnin 95772 >>Turn in Songblade Search
     .accept 95795 >>Accept Fallen in the Fen
     .target Daewyn Songblade
+    .isQuestTurnedIn 95772
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r or do what the quest asks there (Lost in the Thicket Things)
     .complete -95647,1
     .target Ardin Grassman
+    .isOnQuest 95647
+step
+    .goto Wetlands,47.79,56.16
+    >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
+    >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r
+    .turnin -95647 >>Turn in Lost in the Thicket Things
+    .target Ardin Grassman
 step
     #label inside1
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Still inside Excavation Site: Wetlands|r
     >>Talk to |cRXP_FRIENDLY_Ardin Grassman|r
-    .turnin 95647 >>Turn in Lost in the Thicket Things
     .accept 95809 >>Accept Heartwoven
     .target Ardin Grassman
+    .isQuestTurnedIn 95647
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Before you leave Excavation Site: Wetlands: get what is still missing|r
@@ -159,39 +200,47 @@ step
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter
+    .isOnQuest 98815
 step
     .goto Wetlands,38.81,52.39
     >>You already carry |cRXP_LOOT_Titan Relic|r (Lost Relic Carry)
     *The arrow points to your next stop
-    .complete 95810,1
+    .complete -95810,1
+    .isOnQuest 95810
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
-    .turnin 95810 >>Turn in Lost Relic Carry
+    .turnin -95810 >>Turn in Lost Relic Carry
+    .target Prospector Whelgar
+step
+    .goto Wetlands,38.81,52.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
     .accept 98824 >>Accept Prehistoric Prism
     .target Prospector Whelgar
+    .isQuestTurnedIn 95810
 step
     .goto Wetlands,8.55,55.74
     >>You already carry |cRXP_LOOT_Titan Relic|r (Prehistoric Prism)
     *The arrow points to your next stop
-    .complete 98824,1
+    .complete -98824,1
+    .isOnQuest 98824
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
-    .turnin 98815 >>Turn in Highland Hides
+    .turnin -98815 >>Turn in Highland Hides
     .target James Halloran
 step
     .goto Wetlands,11.88,58.82
     >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
-    .turnin 95809 >>Turn in Heartwoven
+    .turnin -95809 >>Turn in Heartwoven
     .target Caitlin Grassman
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
-    .turnin 98824 >>Turn in Prehistoric Prism
+    .turnin -98824 >>Turn in Prehistoric Prism
     .target High Explorer Magellas
 step
     .goto Redridge Mountains,25.79,46.44
     >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r in Lakeshire
-    .turnin 95795 >>Turn in Fallen in the Fen
+    .turnin -95795 >>Turn in Fallen in the Fen
     .target Dorin Songblade

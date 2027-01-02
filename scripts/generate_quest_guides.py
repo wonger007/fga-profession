@@ -1503,7 +1503,46 @@ class Guide:
             if not self._clear_the_area(escorts, order) | self._finish_first(order):
                 break
             order = solve(self.nodes, self.after, narrow, escorts, start)
-        return self._portal_last(order, lambda: solve(self.nodes, self.after, narrow, escorts, start))
+        order = self._portal_last(order, lambda: solve(self.nodes, self.after, narrow, escorts, start))
+        return self._lowest_first(order, {i for pair in escorts for i in pair}) if self.dungeon else order
+
+    def _asks(self, i: int) -> int:
+        """The level a quest can be accepted at."""
+        return self.w.quests[self.nodes[i].quest].get("requiredLevel") or 1
+
+    def _lowest_first(self, order: list[int], stay: set[int]) -> list[int]:
+        """Pick-ups by the level they ask for, lowest first, where neither another quest nor the way decides the order:
+        with one person, and between stops next to each other in the route where that is no detour."""
+        limit = length(order, self.nodes) + SAME_STEP
+        seen = set()
+        while tuple(order) not in seen:
+            seen.add(tuple(order))
+            stops: list[list[int]] = []  # what is done in one place
+            for i in order:
+                if stops and self.nodes[i].place in (None, self.nodes[stops[-1][0]].place):
+                    stops[-1].append(i)
+                else:
+                    stops.append([i])
+            runs = [(stop, [[i] for i in stop]) for stop in stops] + [(order, stops)]
+            for whole, parts in runs:
+                found = self._swap(order, whole, parts, stay, limit)
+                if found:
+                    order = found
+                    break
+        return order
+
+    def _swap(self, order: list[int], whole: list[int], parts: list[list[int]], stay: set[int], limit: float) -> list[int] | None:
+        """The route with the first two neighbors swapped of which the later one has the lower level."""
+        at = order.index(whole[0])
+        for one, two in zip(parts, parts[1:]):
+            high, low = ([self._asks(i) for i in part if self.nodes[i].kind == "A"] for part in (one, two))
+            free = high and low and min(low) < min(high) and stay.isdisjoint(one + two)
+            if free and not any(self.after[i] & set(two) for i in one):
+                swapped = [*order[:at], *two, *one, *order[at + len(one) + len(two):]]
+                if length(swapped, self.nodes) <= limit:
+                    return swapped
+            at += len(one)
+        return None
 
     def _kill_once(self) -> None:
         """Whoever drops an item that starts a quest may be wanted by another quest: that one is accepted first."""
@@ -1887,6 +1926,11 @@ def coloured(names: list[str], colour: str, joiner: str = " or ") -> str:
     return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + joiner + parts[-1]
 
 
+def may_skip(guide: Guide) -> set[int]:
+    """The quests a player may not have taken: any of them. What belongs to a skipped quest is skipped with it."""
+    return set(guide.quests)
+
+
 class Writer:
     def __init__(self, guide: Guide, order: list[int]):
         self.warned: set[int] = set()  # the items said to be optional
@@ -1902,11 +1946,9 @@ class Writer:
         self.within: dict[tuple[str, str], int] = {}  # race and class -> the dungeon their last step was in
         self.above = 0  # the level of the quests above the guide's own
         self.asked = guide.starts_at()  # the level the player has at least
-        # In a zone's guide: quests left out once gray -> the last level they are for, and with them all the player may not have
+        # In a zone's guide: quests left out once gray -> the last level they are for
         self.until = {q: last for q in guide.quests if (last := self.last_level(q))} if not guide.dungeon else {}
-        self.unsure = set(self.until)
-        while more := {q for q in guide.quests - self.unsure if self.after_unsure(q) or self.w.quests[q].get("parentQuest") in self.unsure}:
-            self.unsure |= more
+        self.unsure = may_skip(guide)
 
     def last_level(self, q: int) -> int | None:
         """The last level to do a quest at. None: always, as it is only talking, or is never gray."""
@@ -1921,7 +1963,7 @@ class Writer:
         return q in ESCORTS or bool(FIGHT.search(self.w.text(q)))
 
     def after_unsure(self, q: int) -> list[list[int]]:
-        """What must be done before a quest, but may have been left out because it was gray."""
+        """What must be done before a quest, but may have been left out: gray, or skipped by the player."""
         out = []
         for alternatives in self.w.prereqs(q):
             here = [p for p in alternatives if p in self.g.quests]
@@ -2165,7 +2207,7 @@ class Writer:
         return {n.quest for n in self.nodes[:i] if n.kind == "A"} - {n.quest for n in self.nodes[:i] if n.kind in "TO"}
 
     def by_level(self, q: int) -> tuple:
-        return bool(self.tags(q)), self.w.level(q), q
+        return self.w.quests[q].get("requiredLevel") or 1, self.w.level(q), q
 
     def by_certainty(self, quests: set[int]) -> tuple[list[int], list[int]]:
         """Those everybody has, and those only for who did something in another guide."""
@@ -2337,7 +2379,7 @@ class Writer:
             return False
         if (first.quest in self.g.outside) != (node.quest in self.g.outside):
             return False
-        if first.quest != node.quest and any(
+        if not first.dungeon and first.quest != node.quest and any(
             n.quest in self.unsure and (n.goal["mixed"] or n.goal["verb"] in ("log", "note")) for n in (*group, node)
         ):
             return False  # it has a box to tick, which nobody without that quest should have to

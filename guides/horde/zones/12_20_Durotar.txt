@@ -58,9 +58,14 @@ step
 step
     .goto Orgrimmar,57.20,53.32
     >>Talk to |cRXP_FRIENDLY_Borstan|r
-    .turnin 97246 >>Turn in Meal Appeal
+    .turnin -97246 >>Turn in Meal Appeal
+    .target Borstan
+step
+    .goto Orgrimmar,57.20,53.32
+    >>Talk to |cRXP_FRIENDLY_Borstan|r
     .accept 97249 >>Accept Favorite Food
     .target Borstan
+    .isQuestTurnedIn 97246
 step
     .goto Orgrimmar,56.05,34.12
     >>Talk to |cRXP_FRIENDLY_Kor'geld|r
@@ -94,13 +99,14 @@ step
 step
     .goto Orgrimmar,36.54,29.09
     >>Talk to |cRXP_FRIENDLY_Migi|r
-    .turnin 97249 >>Turn in Favorite Food
+    .turnin -97249 >>Turn in Favorite Food
     .target Migi
 step
     .goto Orgrimmar,36.54,28.49
     >>Talk to |cRXP_FRIENDLY_Thra|r
     .accept 97326 >>Accept Rocks to Rests
     .target Thra
+    .isQuestTurnedIn 97249
     .maxlevel 21
 step
     .goto Orgrimmar,43.57,32.11

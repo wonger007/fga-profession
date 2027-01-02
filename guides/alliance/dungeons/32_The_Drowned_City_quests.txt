@@ -27,65 +27,89 @@ step
     .goto Stranglethorn Vale,44.10,9.54
     >>Bring 7 |cRXP_LOOT_Jungle Remedy|r: from the auction house, a vendor or a profession (Bad Medicine)
     *The arrow points to your next stop
-    .complete 204,1
+    .complete -204,1
+    .isOnQuest 204
 step
     .goto Stranglethorn Vale,44.10,9.54
     >>Open |cRXP_PICK_Kurzen Supplies|r. Loot |cRXP_LOOT_Venom Fern Extract|r (Bad Medicine)
     >>Kill 15 |cRXP_ENEMY_Kurzen Jungle Fighter|r (The Second Rebellion)
-    .complete 204,2
-    .complete 203,1
+    .complete -204,2
+    .complete -203,1
     .mob Kurzen Jungle Fighter
+    .isOnQuest 204,203
 step
     .goto Stranglethorn Vale,38.02,3.33
     >>Talk to |cRXP_FRIENDLY_Sergeant Yohwa|r at the Rebel Camp
-    .turnin 203 >>Turn in The Second Rebellion
-    .turnin 204 >>Turn in Bad Medicine
+    .turnin -203 >>Turn in The Second Rebellion
+    .turnin -204 >>Turn in Bad Medicine
     .target Sergeant Yohwa
 step
     .goto Stranglethorn Vale,37.83,3.56
     >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .accept 207 >>Accept Kurzen's Mystery
     .target Brother Nimetz
+    .isQuestTurnedIn 204
+    .isQuestTurnedIn 203
 step
     .goto Stranglethorn Vale,29.48,19.14
     >>Open |cRXP_PICK_Moon Over the Vale|r. Loot |cRXP_LOOT_The First Troll Legend|r (Kurzen's Mystery)
-    .complete 207,1
+    .complete -207,1
+    .isOnQuest 207
 step
     .goto Stranglethorn Vale,24.82,23.03
     >>Open |cRXP_PICK_Gri'lek the Wanderer|r. Loot |cRXP_LOOT_The Second Troll Legend|r (Kurzen's Mystery)
-    .complete 207,2
+    .complete -207,2
+    .isOnQuest 207
 step
     .goto Stranglethorn Vale,22.95,12.02
     >>Open |cRXP_PICK_Fall of Gurubashi|r. Loot |cRXP_LOOT_The Third Troll Legend|r (Kurzen's Mystery)
-    .complete 207,3
+    .complete -207,3
+    .isOnQuest 207
 step
     .goto Stranglethorn Vale,24.70,8.93
     >>Open |cRXP_PICK_The Emperor's Tomb|r. Loot |cRXP_LOOT_The Fourth Troll Legend|r (Kurzen's Mystery)
-    .complete 207,4
+    .complete -207,4
+    .isOnQuest 207
 step
     .goto Stranglethorn Vale,37.83,3.56
     >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .turnin 207 >>Turn in Kurzen's Mystery
+    .turnin -207 >>Turn in Kurzen's Mystery
+    .target Brother Nimetz
+step
+    .goto Stranglethorn Vale,37.83,3.56
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .accept 205 >>Accept Troll Witchery
     .target Brother Nimetz
+    .isQuestTurnedIn 207
 step
     .goto Stranglethorn Vale,46.48,39.09
     >>Kill |cRXP_ENEMY_Skullsplitter Mystic|r. Loot 4 |cRXP_LOOT_Skullsplitter Fetish|r (Troll Witchery)
-    .complete 205,1
+    .complete -205,1
     .mob Skullsplitter Mystic
+    .isOnQuest 205
 step
     .goto Stranglethorn Vale,37.83,3.56
     >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
-    .turnin 205 >>Turn in Troll Witchery
+    .turnin -205 >>Turn in Troll Witchery
+    .target Brother Nimetz
+step
+    .goto Stranglethorn Vale,37.83,3.56
+    >>Talk to |cRXP_FRIENDLY_Brother Nimetz|r at the Rebel Camp
     .accept 95786 >>Accept An Acquaintance in Southshore
     .target Brother Nimetz
+    .isQuestTurnedIn 205
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
-    .turnin 95786 >>Turn in An Acquaintance in Southshore
+    .turnin -95786 >>Turn in An Acquaintance in Southshore
+    .target Loremaster Dibbs
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95787 >>Accept Take Two With Water
     .accept 95788 >>Accept Magics of the Drowned City
     .target Loremaster Dibbs
+    .isQuestTurnedIn 95786
 step
     .goto Alterac Mountains,15.37,74.09
     >>Talk to |cRXP_FRIENDLY_Archmage Timear|r in the City of Dalaran
@@ -125,12 +149,14 @@ step
     .mob Saltseer Murderer
     .mob Saltseer Cultist
     .mob Saltseer Coroner
+    .isOnQuest 95787,95788,95789,95791
 step
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Enter The Drowned City with a group|r
     >>Kill |cRXP_ENEMY_Captain Dreadrise|r (The Saltseer Captain)
     .complete -95791,1
     .mob Captain Dreadrise
+    .isOnQuest 95791
 step
     #label inside1
     .goto Stranglethorn Vale,21.24,27.81
@@ -138,6 +164,7 @@ step
     >>Kill |cRXP_ENEMY_Deathless Marrow|r. Loot |cRXP_LOOT_Ancient Gurubashi Idol|r (Ancient Gurubashi Secrets)
     .complete -97130,1
     .mob Deathless Marrow
+    .isOnQuest 97130
 step
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Before you leave The Drowned City: get what is still missing|r
@@ -162,32 +189,43 @@ step
     .mob Saltseer Murderer
     .mob Saltseer Cultist
     .mob Saltseer Coroner
+    .isOnQuest 95787,95788,95789,95791
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .turnin 95789 >>Turn in Shady Saltseers
-    .turnin 95791 >>Turn in The Saltseer Captain
+    .turnin -95789 >>Turn in Shady Saltseers
+    .turnin -95791 >>Turn in The Saltseer Captain
     .target Krazek
 step
     .goto Hillsbrad Foothills,50.57,57.09
     >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
-    .turnin 95787 >>Turn in Take Two With Water
-    .turnin 95788 >>Turn in Magics of the Drowned City
+    .turnin -95787 >>Turn in Take Two With Water
+    .turnin -95788 >>Turn in Magics of the Drowned City
+    .target Loremaster Dibbs
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95798 >>Accept The Web of Magic
+    .target Loremaster Dibbs
+    .isQuestTurnedIn 95788
+step
+    .goto Hillsbrad Foothills,50.57,57.09
+    >>Talk to |cRXP_FRIENDLY_Loremaster Dibbs|r in Southshore
     .accept 95799 >>Accept Findings for the Explorer's League
     .target Loremaster Dibbs
+    .isQuestTurnedIn 95787
 step
     .goto Alterac Mountains,15.37,74.09
     >>Talk to |cRXP_FRIENDLY_Archmage Timear|r in the City of Dalaran
-    .turnin 97130 >>Turn in Ancient Gurubashi Secrets
+    .turnin -97130 >>Turn in Ancient Gurubashi Secrets
     .target Archmage Timear
 step
     .goto Alterac Mountains,12.01,70.45
     >>Talk to |cRXP_FRIENDLY_Abra Cadabra|r in the City of Dalaran
-    .turnin 95798 >>Turn in The Web of Magic
+    .turnin -95798 >>Turn in The Web of Magic
     .target Abra Cadabra
 step
     .goto Ironforge,77.54,11.82
     >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
-    .turnin 95799 >>Turn in Findings for the Explorer's League
+    .turnin -95799 >>Turn in Findings for the Explorer's League
     .target Historian Karnik

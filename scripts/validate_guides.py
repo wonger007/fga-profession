@@ -320,6 +320,7 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
     errors: list[str] = []
     accepted: set[int] = set()
     turned_in: set[int] = set()
+    here = {int(q) for q in re.findall(r"^\s*\.accept (\d+) ", text, re.MULTILINE)}  # a check for a skipped quest is no excuse for these
     for idx, step in enumerate(re.split(r"^step\b.*$", text, flags=re.MULTILINE)[1:], 1):
         lines = [line.strip() for line in step.splitlines()]
         brought = {int(q) for line in lines if line.startswith(".isOnQuest ") for q in re.findall(r"\d+", line)}
@@ -341,7 +342,7 @@ def check_quest_order(path: pathlib.Path, text: str) -> list[str]:
                     errors.append(f"{where} is accepted after its turn-in")
                 accepted.add(quest)
                 continue
-            if quest not in accepted and quest not in brought and not (command == "turnin" and maybe):
+            if quest not in accepted and (quest in here or (quest not in brought and not (command == "turnin" and maybe))):
                 errors.append(f"{where} has .{command} before .accept, and no .isOnQuest")
             if quest in turned_in:
                 errors.append(f"{where} has .{command} after it was turned in")

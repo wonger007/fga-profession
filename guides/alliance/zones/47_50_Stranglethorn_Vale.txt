@@ -28,16 +28,26 @@ step
 step
     .goto Stranglethorn Vale,26.69,73.61
     >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
-    .turnin 8552 >>Turn in The Monogrammed Sash
+    .turnin -8552 >>Turn in The Monogrammed Sash
+    .target Captain Hecklebury Smotts
+step
+    .goto Stranglethorn Vale,26.69,73.61
+    >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
     .accept 8553 >>Accept The Captain's Cutlass
     .target Captain Hecklebury Smotts
+    .isQuestTurnedIn 8552
 step
     .goto Stranglethorn Vale,26.66,73.64
     >>Talk to |cRXP_FRIENDLY_Sprogger|r in Booty Bay
-    .turnin 8553 >>Turn in The Captain's Cutlass
+    .turnin -8553 >>Turn in The Captain's Cutlass
+    .target Sprogger
+step
+    .goto Stranglethorn Vale,26.66,73.64
+    >>Talk to |cRXP_FRIENDLY_Sprogger|r in Booty Bay
     .accept 8554 >>Accept Facing Negolash
     .target Sprogger
     *Facing Negolash: you also need 10 Barbecued Buzzard Wing and 5 Junglevine Wine
+    .isQuestTurnedIn 615,8553
 step
     .goto Stranglethorn Vale,27.14,77.45
     >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r in Booty Bay, in the inn
@@ -63,15 +73,16 @@ step
 step
     .goto Stranglethorn Vale,28.36,76.35
     >>Talk to |cRXP_FRIENDLY_Oglethorpe Obnoticus|r in Booty Bay
-    .turnin 3721 >>Turn in An OOX of Your Own
+    .turnin -3721 >>Turn in An OOX of Your Own
     .target Oglethorpe Obnoticus
     .isOnQuest 3721
 step
     .goto Stranglethorn Vale,32.45,81.57
     >>Kill |cRXP_ENEMY_Negolash|r (elite, bring help). Loot |cRXP_LOOT_Smotts' Cutlass|r (Facing Negolash)
     *Facing Negolash: Negolash is level 52. Bring help, or come back at level 50
-    .complete 8554,1
+    .complete -8554,1
     .mob Negolash
+    .isOnQuest 8554
 step
     .goto Stranglethorn Vale,38.53,80.58
     >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
@@ -82,28 +93,29 @@ step
 step
     .goto Stranglethorn Vale,40.95,83.90
     >>Kill |cRXP_ENEMY_King Mukla|r (elite, bring help). Loot |cRXP_LOOT_Shackle Key|r (Message in a Bottle)
-    .complete 630,1
+    .complete -630,1
     .mob King Mukla
     .isOnQuest 630
 step
     .goto Stranglethorn Vale,38.53,80.58
     >>Talk to |cRXP_FRIENDLY_Princess Poobah|r
-    .turnin 630 >>Turn in Message in a Bottle
+    .turnin -630 >>Turn in Message in a Bottle
     .target Princess Poobah
     .isOnQuest 630
 step
     .goto The Hinterlands,77.35,83.27
     >>Open |cRXP_PICK_Pupellyverbos Port|r. Loot |cRXP_LOOT_Pupellyverbos Port|r (Whiskey Slim's Lost Grog)
-    .complete 580,1
+    .complete -580,1
+    .isOnQuest 580
 step
     .goto Stranglethorn Vale,26.69,73.61
     >>Talk to |cRXP_FRIENDLY_Captain Hecklebury Smotts|r in Booty Bay
-    .turnin 8554 >>Turn in Facing Negolash
+    .turnin -8554 >>Turn in Facing Negolash
     .target Captain Hecklebury Smotts
 step
     .goto Stranglethorn Vale,27.14,77.45
     >>Talk to |cRXP_FRIENDLY_Whiskey Slim|r in Booty Bay, in the inn
-    .turnin 580 >>Turn in Whiskey Slim's Lost Grog
+    .turnin -580 >>Turn in Whiskey Slim's Lost Grog
     .target Whiskey Slim
 step
     .goto Stranglethorn Vale,28.51,75.77
@@ -120,7 +132,7 @@ step
 step
     .goto Stranglethorn Vale,28.51,75.77
     >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r in Booty Bay
-    .turnin 96379 >>Turn in State Secrets
+    .turnin -96379 >>Turn in State Secrets
     .target Rix Xizzix
     .isOnQuest 96379
 step
@@ -132,5 +144,5 @@ step
 step
     .goto Stranglethorn Vale,29.59,47.38
     >>Talk to |cRXP_FRIENDLY_Short John Mithril|r
-    .turnin 7810 >>Turn in Arena Master
+    .turnin -7810 >>Turn in Arena Master
     .target Short John Mithril

@@ -21,9 +21,14 @@ step
 step
     .goto Dun Morogh,64.87,58.47
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
-    .turnin 96391 >>Turn in Underground Map
+    .turnin -96391 >>Turn in Underground Map
+    .target Earthseer Farsen
+step
+    .goto Dun Morogh,64.87,58.47
+    >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
     .accept 96393 >>Accept Old Ironforge Incursion
     .target Earthseer Farsen
+    .isQuestTurnedIn 96391
 step
     .goto Ironforge,33.01,48.23
     >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
@@ -37,10 +42,10 @@ step
 step
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Before you enter The Hall of Thanes: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 96393,1 >>Old Ironforge Incursion
     .accept 96394,1 >>The Restless Dead
     .accept 96403,1 >>Important Heirlooms
-    .accept 96393,1 >>Old Ironforge Incursion
-    *You get these inside: An Ancient Grudge, The Treaty of Understanding
+    *You get these inside: The Treaty of Understanding, An Ancient Grudge
     +Ready to enter The Hall of Thanes
 step
     #completewith inside1
@@ -54,6 +59,7 @@ step
     .complete -96403,1
     .mob Enraged Apparition
     .mob Tormented Soul
+    .isOnQuest 96394,96403
 step
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Enter The Hall of Thanes with a group|r
@@ -66,11 +72,12 @@ step
     >>Kill |cRXP_ENEMY_Faldrim Anvilmar|r (An Ancient Grudge)
     .complete -96395,1
     .mob Faldrim Anvilmar
+    .isOnQuest 96395
 step
     .goto Ironforge,27.63,47.83
     >>|cRXP_WARN_Still inside The Hall of Thanes|r
     >>Talk to |cRXP_FRIENDLY_Ghostly Attendant|r
-    .turnin 96395 >>Turn in An Ancient Grudge
+    .turnin -96395 >>Turn in An Ancient Grudge
     .target Ghostly Attendant
 step
     .goto Ironforge,27.63,47.83
@@ -78,6 +85,7 @@ step
     >>Kill |cRXP_ENEMY_Durgen Dirgehammer|r. Loot |cRXP_LOOT_Durgen Dirgehammer's Head|r (Old Ironforge Incursion)
     .complete -96393,1
     .mob Durgen Dirgehammer
+    .isOnQuest 96393
 step
     #label inside1
     .goto Ironforge,27.63,47.83
@@ -97,19 +105,20 @@ step
     .complete -96403,1
     .mob Enraged Apparition
     .mob Tormented Soul
+    .isOnQuest 96394,96403
 step
     .goto Ironforge,32.18,44.50
     >>Talk to |cRXP_FRIENDLY_Thom Filch|r
-    .turnin 96403 >>Turn in Important Heirlooms
+    .turnin -96403 >>Turn in Important Heirlooms
     .target Thom Filch
 step
     .goto Ironforge,33.01,48.23
     >>Talk to |cRXP_FRIENDLY_Afadra Dunwall|r
-    .turnin 96394 >>Turn in The Restless Dead
+    .turnin -96394 >>Turn in The Restless Dead
     .target Afadra Dunwall
 step
     .goto Ironforge,39.09,56.20
     >>Talk to |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 96393 >>Turn in Old Ironforge Incursion
-    .turnin 98423 >>Turn in The Treaty of Understanding
+    .turnin -96393 >>Turn in Old Ironforge Incursion
+    .turnin -98423 >>Turn in The Treaty of Understanding
     .target King Magni Bronzebeard

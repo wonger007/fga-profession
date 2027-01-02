@@ -35,6 +35,11 @@ step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .turnin -2769,1 >>Turn in The Brassbolts Brothers if you have it
+    .target Wizzle Brassbolts
+    .isOnQuest 2769
+step
+    .goto Thousand Needles,78.14,77.12
+    >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
     .accept 2770 >>Accept Gahz'rilla
     .target Wizzle Brassbolts
     *Gahz'rilla: done inside Zul'Farrak. Pick it up now, finish it with a group
@@ -81,7 +86,7 @@ step
 step
     .goto Thousand Needles,77.56,76.94
     >>Talk to |cRXP_FRIENDLY_Gnome Pit Boss|r in the Shimmering Flats
-    .turnin 1120 >>Turn in Get the Gnomes Drunk
+    .turnin -1120 >>Turn in Get the Gnomes Drunk
     .target Gnome Pit Boss
     .isOnQuest 1120
 step

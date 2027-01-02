@@ -20,6 +20,11 @@ step
     .goto Feralas,30.38,46.17
     >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .turnin -7494,1 >>Turn in Feathermoon Stronghold if you have it
+    .target Latronicus Moonspear
+    .isOnQuest 7494
+step
+    .goto Feralas,30.38,46.17
+    >>Talk to |cRXP_FRIENDLY_Latronicus Moonspear|r in Feathermoon Stronghold
     .accept 7488 >>Accept Lethtendris's Web
     .target Latronicus Moonspear
     *Lethtendris's Web: done inside Dire Maul. Pick it up now, finish it with a group
@@ -57,26 +62,33 @@ step
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 97270 >>Turn in Brawl at the Maul
-    .turnin 99233 >>Turn in Brawl at the Maul
-    .turnin 99234 >>Turn in Brawl at the Maul
+    .turnin -97270 >>Turn in Brawl at the Maul
+    .turnin -99233 >>Turn in Brawl at the Maul
+    .turnin -99234 >>Turn in Brawl at the Maul
+    .target Griniblix the Spectator
+step
+    .goto Feralas,61.96,30.13
+    >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
     .accept 97271 >>Accept Maul or Nothing!
     .target Griniblix the Spectator
+    .isQuestTurnedIn 97270,99233,99234
 step
     .goto Feralas,62.99,30.93
     >>Kill |cRXP_ENEMY_Mushgog|r (elite, bring help). Loot |cRXP_LOOT_Mushgog's Crown of Thorns|r (Maul or Nothing!)
     >>Kill |cRXP_ENEMY_The Razza|r (elite, bring help). Loot |cRXP_LOOT_Razza's Heart|r (Maul or Nothing!)
-    .complete 97271,1
-    .complete 97271,2
+    .complete -97271,1
+    .complete -97271,2
     .mob Mushgog
     .mob The Razza
+    .isOnQuest 97271
 step
     .goto Feralas,62.80,28.58
     >>Kill |cRXP_ENEMY_Skarr the Unbreakable|r (elite, bring help). Loot |cRXP_LOOT_Skarr's Broken Gauntlet|r (Maul or Nothing!)
-    .complete 97271,3
+    .complete -97271,3
     .mob Skarr the Unbreakable
+    .isOnQuest 97271
 step
     .goto Feralas,61.96,30.13
     >>Talk to |cRXP_FRIENDLY_Griniblix the Spectator|r
-    .turnin 97271 >>Turn in Maul or Nothing!
+    .turnin -97271 >>Turn in Maul or Nothing!
     .target Griniblix the Spectator

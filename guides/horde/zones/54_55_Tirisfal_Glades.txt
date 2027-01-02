@@ -23,10 +23,15 @@ step
 step
     .goto Undercity,54.70,38.76
     >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
-    .turnin -97001,1 >>Turn in Sawyer's Legacy if you have it
     .accept 97000 >>Accept Grain of Memory
     .target Abigail Sawyer
     *Grain of Memory: keep it, you turn it in when you go to Old Wardrobe in Mount Hyjal
+step
+    .goto Undercity,54.70,38.76
+    >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
+    .turnin -97001,1 >>Turn in Sawyer's Legacy if you have it
+    .target Abigail Sawyer
+    .isOnQuest 97001
 step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium

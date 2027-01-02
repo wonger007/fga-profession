@@ -144,10 +144,15 @@ step
 step
     .goto The Barrens,62.98,37.22
     >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
-    .turnin -1094,1 >>Turn in Further Instructions if you have it
     .accept 1483 >>Accept Ziz Fizziks
     .target Sputtervalve
     *Ziz Fizziks: keep it, you turn it in when you go to Ziz Fizziks in Stonetalon Mountains
+step
+    .goto The Barrens,62.98,37.22
+    >>Talk to |cRXP_FRIENDLY_Sputtervalve|r in Ratchet
+    .turnin -1094,1 >>Turn in Further Instructions if you have it
+    .target Sputtervalve
+    .isOnQuest 1094
 step
     .goto The Barrens,62.70,36.30
     >>Click |cRXP_PICK_Goblin Tome|r
@@ -212,7 +217,7 @@ step
 step
     .goto The Barrens,48.12,5.42
     >>Talk to |cRXP_FRIENDLY_Kadrak|r up in the northern watch tower
-    .turnin 6541 >>Turn in Report to Kadrak
+    .turnin -6541 >>Turn in Report to Kadrak
     .turnin -6542,1 >>Turn in Report to Kadrak if you have it
     .target Kadrak
 step
@@ -298,8 +303,9 @@ step
 step
     .goto The Barrens,49.33,50.32
     >>Talk to |cRXP_FRIENDLY_Beaten Corpse|r or do what the quest asks there (Lost in Battle)
-    .complete 4921,1
+    .complete -4921,1
     .target Beaten Corpse
+    .isOnQuest 4921
 step
     .goto The Barrens,50.09,53.20
     >>Kill |cRXP_ENEMY_Lakota'mani|r until you get |cRXP_LOOT_Hoof of Lakota'mani|r, then use it to start the quest
@@ -426,7 +432,7 @@ step
 step
     .goto The Barrens,51.95,31.58
     >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
-    .turnin 4921 >>Turn in Lost in Battle
+    .turnin -4921 >>Turn in Lost in Battle
     .turnin -899,1 >>Turn in Consumed by Hatred
     .target Mankrik
 step
@@ -434,6 +440,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Mankrik|r at the Crossroads
     .accept 95774 >>Accept Her Name Is Olgra
     .target Mankrik
+    .isQuestTurnedIn 4921
     .maxlevel 26
 step
     .goto The Barrens,50.93,49.53

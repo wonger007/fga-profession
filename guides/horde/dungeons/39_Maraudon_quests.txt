@@ -18,22 +18,30 @@ step
     .goto 2652,43.68,34.74
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 1 done
+    .isOnQuest 92914
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Strange Pylons)
     +Strange Pylons: part 2 done
+    .isOnQuest 92914
 step
     .goto 2652,47.38,77.31
     >>Temple pylon found (Strange Pylons)
-    .complete 92914,1
-    .complete 92914,2
-    .complete 92914,3
+    .complete -92914,1
+    .complete -92914,2
+    .complete -92914,3
+    .isOnQuest 92914
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 92914 >>Turn in Strange Pylons
+    .turnin -92914 >>Turn in Strange Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96010 >>Accept Fragments of the Pylons
     .target Mordent Evenshade
+    .isQuestTurnedIn 92914
 step
     .goto Orgrimmar,39.16,86.27
     >>Talk to |cRXP_FRIENDLY_Uthel'nay|r in the Darkbriar Lodge
@@ -52,7 +60,8 @@ step
 step
     .goto Desolace,68.07,79.04
     >>At the Magram and Gelkis villages: Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Fragment|r (Fragments of the Pylons)
-    .complete 96010,1
+    .complete -96010,1
+    .isOnQuest 96010
 step
     .goto Desolace,50.42,86.65
     >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
@@ -61,7 +70,8 @@ step
 step
     .goto Desolace,36.38,85.69
     >>At the Magram and Gelkis villages: Open |cRXP_PICK_Pylon Shard|r. Loot |cRXP_LOOT_Pylon Shard|r (Fragments of the Pylons)
-    .complete 96010,2
+    .complete -96010,2
+    .isOnQuest 96010
 step
     .goto Desolace,26.87,77.67
     >>Talk to |cRXP_FRIENDLY_Selendra|r
@@ -80,79 +90,110 @@ step
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 96010 >>Turn in Fragments of the Pylons
+    .turnin -96010 >>Turn in Fragments of the Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96018 >>Accept Powering the Pylons
     .target Mordent Evenshade
+    .isQuestTurnedIn 96010
 step
     .goto 2652,43.68,34.74
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 2 done
     .use 271882
+    .isOnQuest 96018
 step
     .goto 2652,73.62,23.07
     >>Go to |cRXP_PICK_Shen'dralar Pylon|r and do what the quest asks (Powering the Pylons)
     +Powering the Pylons: part 3 done
     .use 271882
+    .isOnQuest 96018
 step
     .goto 2652,46.03,78.06
     >>In the temple in Shen'dralas: Open |cRXP_PICK_Mana Sieve|r. Loot |cRXP_LOOT_Mana Sieve|r (Powering the Pylons)
-    .complete 96018,1
-    .complete 96018,2
-    .complete 96018,3
+    .complete -96018,1
+    .complete -96018,2
+    .complete -96018,3
+    .isOnQuest 96018
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 96018 >>Turn in Powering the Pylons
+    .turnin -96018 >>Turn in Powering the Pylons
+    .target Mordent Evenshade
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 93016 >>Accept A Brief History Lesson
     .target Mordent Evenshade
+    .isQuestTurnedIn 96018
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r again (A Brief History Lesson)
-    .complete 93016,1
+    .complete -93016,1
+    .target Mordent Evenshade
+    .isOnQuest 93016
+step
+    .goto 2652,35.17,46.61
+    >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
+    .turnin -93016 >>Turn in A Brief History Lesson
     .target Mordent Evenshade
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
-    .turnin 93016 >>Turn in A Brief History Lesson
     .accept 93394 >>Accept Meeting the Magister
     .target Mordent Evenshade
+    .isQuestTurnedIn 93016
 step
     .goto 2652,47.37,76.46
     >>Talk to |cRXP_FRIENDLY_Magister Kirandis|r in the temple
-    .turnin 93394 >>Turn in Meeting the Magister
+    .turnin -93394 >>Turn in Meeting the Magister
     .target Magister Kirandis
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .accept 93341 >>Accept Forlorn Gardens
     .target Mithera
+    .isQuestTurnedIn 93394
 step
     .goto 2652,70.30,79.71
     >>Pedestal examined (Forlorn Gardens)
-    .complete 93341,1
+    .complete -93341,1
+    .isOnQuest 93341
 step
     .goto 2652,53.32,76.02
     >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
-    .turnin 93341 >>Turn in Forlorn Gardens
+    .turnin -93341 >>Turn in Forlorn Gardens
+    .target Mithera
+step
+    .goto 2652,53.32,76.02
+    >>Talk to |cRXP_FRIENDLY_Mithera|r at the temple
     .accept 93594 >>Accept Word of the Woods
     .target Mithera
+    .isQuestTurnedIn 93341
 step
     .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
-    .turnin 93594 >>Turn in Word of the Woods
-    .accept 93404 >>Accept Rot and Regret
+    .turnin -93594 >>Turn in Word of the Woods
     .target Woodwyrd
 step
     .goto 2652,69.66,71.78
+    >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
+    .accept 93404 >>Accept Rot and Regret
+    .target Woodwyrd
+    .isQuestTurnedIn 93594
+step
+    .goto 2652,69.66,71.78
     >>|cRXP_WARN_You now have every quest for Maraudon that starts outside. If one isn't ticked, go back and get it|r
+    .accept 93404,1 >>Rot and Regret
     .accept 7068,1 >>Shadowshard Fragments
+    .accept 7067,1 >>The Pariah's Instructions
     .accept 7028,1 >>Twisted Evils
     .accept 7029,1 >>Vyletongue Corruption
-    .accept 7067,1 >>The Pariah's Instructions
     .accept 7044,1 >>Legends of Maraudon
-    .accept 93404,1 >>Rot and Regret
-    .accept 7064,1 >>Corruption of Earth and Seed
     .accept 96776,1 >>An'she's Radiance
+    .accept 7064,1 >>Corruption of Earth and Seed
     *Next, outside the instance: Rot and Regret, Vyletongue Corruption, Shadowshard Fragments
     +I have all the quests for Maraudon
 step
@@ -160,19 +201,22 @@ step
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r again (Rot and Regret)
     +Rot and Regret: part 2 done
     .target Woodwyrd
+    .isOnQuest 93404
 step
     .goto Desolace,33.22,65.67
     >>Open |cRXP_PICK_Maraudon Orange Crystal Pool|r. Loot |cRXP_LOOT_Filled Cerulean Vial|r. You need |cRXP_LOOT_Coated Cerulean Vial|r for this, which the quest gives you (Vyletongue Corruption)
     +Vyletongue Corruption: part 2 done
     *Vyletongue Corruption: outside the instance, before you go in
     .use 17693
+    .isOnQuest 7029
 step
     .goto Desolace,28.13,55.59
     >>Kill |cRXP_ENEMY_Shadowshard Smasher|r or |cRXP_ENEMY_Shadowshard Rumbler|r (elite, bring help). Loot 10 |cRXP_LOOT_Shadowshard Fragment|r (Shadowshard Fragments)
     *Shadowshard Fragments: outside the instance, before you go in
-    .complete 7068,1
+    .complete -7068,1
     .mob Shadowshard Smasher
     .mob Shadowshard Rumbler
+    .isOnQuest 7068
 step
     .goto Desolace,28.15,62.39
     >>Kill |cRXP_ENEMY_The Nameless Prophet|r in the cave before the portals of Maraudon. Loot the |cRXP_LOOT_Amulet of Spirits|r (The Pariah's Instructions)
@@ -210,14 +254,14 @@ step
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Before you enter Maraudon: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 93404,1 >>Rot and Regret
     .accept 7068,1 >>Shadowshard Fragments
+    .accept 7067,1 >>The Pariah's Instructions
     .accept 7028,1 >>Twisted Evils
     .accept 7029,1 >>Vyletongue Corruption
-    .accept 7067,1 >>The Pariah's Instructions
     .accept 7044,1 >>Legends of Maraudon
-    .accept 93404,1 >>Rot and Regret
-    .accept 7064,1 >>Corruption of Earth and Seed
     .accept 96776,1 >>An'she's Radiance
+    .accept 7064,1 >>Corruption of Earth and Seed
     *You get these inside: The Scepter of Celebras, Seed of Life
     +Ready to enter Maraudon
 step
@@ -242,6 +286,7 @@ step
     .mob Putridus Satyr
     .mob Putridus Trickster
     .target Noxxious Scion
+    .isOnQuest 93404,7028,7029,7067,96776
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Enter Maraudon with a group|r
@@ -249,31 +294,40 @@ step
     .complete -7044,2
     .mob Noxxion
     .mob Noxxion's Spawn
+    .isOnQuest 7044
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Lord Vyletongue|r. Loot |cRXP_LOOT_Celebrian Diamond|r (Legends of Maraudon)
     .complete -7044,1
     .mob Lord Vyletongue
+    .isOnQuest 7044
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Kill |cRXP_ENEMY_Celebras the Cursed|r first: he turns into Celebras the Redeemed
     >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
-    .turnin 7044 >>Turn in Legends of Maraudon
+    .turnin -7044 >>Turn in Legends of Maraudon
+    .target Celebras the Redeemed
+step
+    .goto Desolace,29.10,62.50
+    >>|cRXP_WARN_Still inside Maraudon|r
+    >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
     .accept 7046 >>Accept The Scepter of Celebras (level 41)
     .target Celebras the Redeemed
+    .isQuestTurnedIn 7044
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Go to |cRXP_PICK_Incantation of Celebras|r and do what the quest asks (The Scepter of Celebras)
     .complete -7046,1
+    .isOnQuest 7046
 step
     .goto Desolace,29.10,62.50
     >>|cRXP_WARN_Still inside Maraudon|r
     >>Talk to |cRXP_FRIENDLY_Celebras the Redeemed|r
     *The Scepter of Celebras opens a portal near the entrance on later runs, straight to the inner part of Maraudon
-    .turnin 7046 >>Turn in The Scepter of Celebras
+    .turnin -7046 >>Turn in The Scepter of Celebras
     .target Celebras the Redeemed
 step
     .goto Desolace,29.10,62.50
@@ -281,6 +335,7 @@ step
     >>Kill |cRXP_ENEMY_Princess Theradras|r (Corruption of Earth and Seed)
     .complete -7064,1
     .mob Princess Theradras
+    .isOnQuest 7064
 step
     #label inside1
     .goto Desolace,29.10,62.50
@@ -309,43 +364,44 @@ step
     .mob Putridus Satyr
     .mob Putridus Trickster
     .target Noxxious Scion
+    .isOnQuest 93404,7028,7029,7067,96776
 step
     .goto Desolace,23.22,70.33
     >>Talk to |cRXP_FRIENDLY_Vark Battlescar|r in Shadowprey Village
-    .turnin 7029 >>Turn in Vyletongue Corruption
+    .turnin -7029 >>Turn in Vyletongue Corruption
     .target Vark Battlescar
 step
     .goto Desolace,26.87,77.67
     >>Talk to |cRXP_FRIENDLY_Selendra|r
-    .turnin 7064 >>Turn in Corruption of Earth and Seed
+    .turnin -7064 >>Turn in Corruption of Earth and Seed
     .target Selendra
 step
     .goto Desolace,50.42,86.65
     >>Talk to |cRXP_FRIENDLY_Centaur Pariah|r
-    .turnin 7067 >>Turn in The Pariah's Instructions
+    .turnin -7067 >>Turn in The Pariah's Instructions
     .target Centaur Pariah
 step
     .goto Desolace,62.20,39.63
     >>Talk to |cRXP_FRIENDLY_Willow|r
-    .turnin 7028 >>Turn in Twisted Evils
+    .turnin -7028 >>Turn in Twisted Evils
     .target Willow
 step
     .goto Mulgore,32.63,24.20
     >>Talk to |cRXP_FRIENDLY_Olana Brighthoof|r
-    .turnin 96776 >>Turn in An'she's Radiance
+    .turnin -96776 >>Turn in An'she's Radiance
     .target Olana Brighthoof
 step
     .goto Orgrimmar,39.16,86.27
     >>Talk to |cRXP_FRIENDLY_Uthel'nay|r in the Darkbriar Lodge
-    .turnin 7068 >>Turn in Shadowshard Fragments
+    .turnin -7068 >>Turn in Shadowshard Fragments
     .target Uthel'nay
 step
     .goto Moonglade,36.18,41.79
     >>Talk to |cRXP_FRIENDLY_Keeper Remulos|r
-    .turnin 7066 >>Turn in Seed of Life
+    .turnin -7066 >>Turn in Seed of Life
     .target Keeper Remulos
 step
     .goto 2652,69.66,71.78
     >>Talk to |cRXP_FRIENDLY_Woodwyrd|r in the Forlorn Gardens
-    .turnin 93404 >>Turn in Rot and Regret
+    .turnin -93404 >>Turn in Rot and Regret
     .target Woodwyrd

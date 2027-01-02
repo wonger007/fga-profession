@@ -33,7 +33,7 @@ step
 step
     .goto Orgrimmar,38.93,38.40
     >>Talk to |cRXP_FRIENDLY_Zor Lonetree|r
-    .turnin 7541 >>Turn in Service to the Horde
+    .turnin -7541 >>Turn in Service to the Horde
     .target Zor Lonetree
     .isOnQuest 7541
 step
@@ -78,10 +78,15 @@ step
 step
     .goto Orgrimmar,75.23,34.24
     >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .turnin -2976,1 >>Turn in A Grim Discovery if you have it
     .accept 2981 >>Accept A Threat in Feralas
     .target Belgrom Rockmaul
     *A Threat in Feralas: keep it, you turn it in when you go to Rok Orhan in Feralas
+step
+    .goto Orgrimmar,75.23,34.24
+    >>Talk to |cRXP_FRIENDLY_Belgrom Rockmaul|r
+    .turnin -2976,1 >>Turn in A Grim Discovery if you have it
+    .target Belgrom Rockmaul
+    .isOnQuest 2976
 step << Orc
     .goto Orgrimmar,69.41,13.10
     >>Talk to |cRXP_FRIENDLY_Kildar|r
@@ -90,12 +95,13 @@ step << Orc
 step << Orc
     .goto Orgrimmar,69.41,13.10
     >>Talk to |cRXP_FRIENDLY_Kildar|r again (Learning to Ride)
-    .complete 97194,1
+    .complete -97194,1
     .target Kildar
+    .isOnQuest 97194
 step << Orc
     .goto Orgrimmar,69.38,12.24
     >>Talk to |cRXP_FRIENDLY_Ogunaro Wolfrunner|r
-    .turnin 97194 >>Turn in Learning to Ride << Orc
+    .turnin -97194 >>Turn in Learning to Ride << Orc
     .target Ogunaro Wolfrunner
 step
     .goto Orgrimmar,59.49,36.57
@@ -119,13 +125,23 @@ step
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin -81,1 >>Turn in Ripple Delivery if you have it
     .accept 649 >>Accept Ripple Recovery
     .target Dran Droffers
 step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
+    .turnin -81,1 >>Turn in Ripple Delivery if you have it
+    .target Dran Droffers
+    .isOnQuest 81
+step
     .goto Orgrimmar,59.65,36.94
     >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
-    .turnin 649 >>Turn in Ripple Recovery
+    .turnin -649 >>Turn in Ripple Recovery
+    .target Malton Droffers
+step
+    .goto Orgrimmar,59.65,36.94
+    >>Talk to |cRXP_FRIENDLY_Malton Droffers|r
     .accept 650 >>Accept Ripple Recovery
     .target Malton Droffers
     *Ripple Recovery: keep it, you turn it in when you go to Gilveradin Sunchaser in The Hinterlands
+    .isQuestTurnedIn 649

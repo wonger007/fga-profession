@@ -21,20 +21,26 @@ step
     >>Kill 5 |cRXP_ENEMY_Dark Iron Saboteur|r (elite, bring help) (The Dark Iron War)
     >>Kill 5 |cRXP_ENEMY_Dark Iron Tunneler|r (elite, bring help) (The Dark Iron War)
     >>Kill 5 |cRXP_ENEMY_Dark Iron Demolitionist|r (elite, bring help) (The Dark Iron War)
-    .complete 303,1
-    .complete 303,3
-    .complete 303,2
-    .complete 303,4
+    .complete -303,1
+    .complete -303,3
+    .complete -303,2
+    .complete -303,4
     .mob Dark Iron Dwarf
     .mob Dark Iron Saboteur
     .mob Dark Iron Tunneler
     .mob Dark Iron Demolitionist
+    .isOnQuest 303
 step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
-    .turnin 303 >>Turn in The Dark Iron War
+    .turnin -303 >>Turn in The Dark Iron War
+    .target Motley Garmason
+step
+    .goto Wetlands,49.67,18.23
+    >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
     .accept 378 >>Accept The Fury Runs Deep (level 22)
     .target Motley Garmason
+    .isQuestTurnedIn 303
 step
     .goto Redridge Mountains,21.17,46.58
     >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
@@ -74,25 +80,39 @@ step
 step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin 373 >>Turn in The Unsent Letter
+    .turnin -373 >>Turn in The Unsent Letter
+    .target Baros Alexston
+step
+    .goto Stormwind City,57.74,47.86
+    >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
     .accept 389 >>Accept Bazil Thredd
     .target Baros Alexston
+    .isQuestTurnedIn 373
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
-    .turnin 389 >>Turn in Bazil Thredd
     .accept 387 >>Accept Quell the Uprising (level 22)
+    .target Warden Thelwater
+step
+    .goto Stormwind City,51.49,69.38
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
+    .turnin -389 >>Turn in Bazil Thredd
+    .target Warden Thelwater
+step
+    .goto Stormwind City,51.49,69.38
+    >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
     .accept 391 >>Accept The Stockade Riots
     .target Warden Thelwater
+    .isQuestTurnedIn 389
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Before you enter The Stockade: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 391,1 >>The Stockade Riots
     .accept 386,1 >>What Comes Around...
     .accept 377,1 >>Crime and Punishment
     .accept 387,1 >>Quell the Uprising
     .accept 388,1 >>The Color of Blood
     .accept 378,1 >>The Fury Runs Deep
-    .accept 391,1 >>The Stockade Riots
     +Ready to enter The Stockade
 step
     #completewith inside2
@@ -111,24 +131,28 @@ step
     .mob Defias Insurgent
     .mob Dextren Ward
     .mob Defias Captive
+    .isOnQuest 387,388
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Enter The Stockade with a group|r
     >>Kill |cRXP_ENEMY_Targorr the Dread|r. Loot |cRXP_LOOT_Head of Targorr|r (What Comes Around...)
     .complete -386,1
     .mob Targorr the Dread
+    .isOnQuest 386
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Still inside The Stockade|r
     >>Kill |cRXP_ENEMY_Kam Deepfury|r. Loot |cRXP_LOOT_Head of Deepfury|r (The Fury Runs Deep)
     .complete -378,1
     .mob Kam Deepfury
+    .isOnQuest 378
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Still inside The Stockade|r
     >>Kill |cRXP_ENEMY_Bazil Thredd|r. Loot |cRXP_LOOT_Head of Bazil Thredd|r (The Stockade Riots)
     .complete -391,1
     .mob Bazil Thredd
+    .isOnQuest 391
 step
     #label inside2
     .goto Stormwind City,52.41,70.01
@@ -136,6 +160,7 @@ step
     >>Kill |cRXP_ENEMY_Dextren Ward|r. Loot |cRXP_LOOT_Hand of Dextren Ward|r (Crime and Punishment)
     .complete -377,1
     .mob Dextren Ward
+    .isOnQuest 377
 step
     .goto Stormwind City,52.41,70.01
     >>|cRXP_WARN_Before you leave The Stockade: get what is still missing|r
@@ -152,29 +177,30 @@ step
     .mob Defias Insurgent
     .mob Dextren Ward
     .mob Defias Captive
+    .isOnQuest 387,388
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
-    .turnin 387 >>Turn in Quell the Uprising
-    .turnin 391 >>Turn in The Stockade Riots
+    .turnin -387 >>Turn in Quell the Uprising
+    .turnin -391 >>Turn in The Stockade Riots
     .target Warden Thelwater
 step
     .goto Stormwind City,76.42,63.67
     >>Talk to |cRXP_FRIENDLY_Nikova Raskol|r
-    .turnin 388 >>Turn in The Color of Blood
+    .turnin -388 >>Turn in The Color of Blood
     .target Nikova Raskol
 step
     .goto Duskwood,71.92,47.79
     >>Talk to |cRXP_FRIENDLY_Councilman Millstipe|r in Darkshire
-    .turnin 377 >>Turn in Crime and Punishment
+    .turnin -377 >>Turn in Crime and Punishment
     .target Councilman Millstipe
 step
     .goto Redridge Mountains,21.17,46.58
     >>Talk to |cRXP_FRIENDLY_Guard Berton|r in Lakeshire
-    .turnin 386 >>Turn in What Comes Around...
+    .turnin -386 >>Turn in What Comes Around...
     .target Guard Berton
 step
     .goto Wetlands,49.67,18.23
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r at Dun Modr
-    .turnin 378 >>Turn in The Fury Runs Deep
+    .turnin -378 >>Turn in The Fury Runs Deep
     .target Motley Garmason

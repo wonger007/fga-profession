@@ -61,7 +61,7 @@ step
 step
     .goto Thousand Needles,77.21,77.39
     >>Click |cRXP_PICK_Rizzle's Unguarded Plans|r
-    .turnin 1190 >>Turn in Keeping Pace
+    .turnin -1190 >>Turn in Keeping Pace
     .isOnQuest 1190
 step
     .goto Thousand Needles,77.21,77.39
@@ -77,7 +77,7 @@ step
 step
     .goto Thousand Needles,80.18,75.88
     >>Talk to |cRXP_FRIENDLY_Pozzik|r in the Shimmering Flats
-    .turnin 1194 >>Turn in Rizzle's Schematics
+    .turnin -1194 >>Turn in Rizzle's Schematics
     .target Pozzik
     .isOnQuest 1194
 step

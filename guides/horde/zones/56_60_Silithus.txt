@@ -17,8 +17,9 @@ step
 step
     .goto Silithus,45.07,92.31
     >>Kill |cRXP_ENEMY_Deathclasp|r (elite, bring help). Loot |cRXP_LOOT_Deathclasp's Pincer|r (WANTED: Deathclasp, Terror of the Sands)
-    .complete 8283,1
+    .complete -8283,1
     .mob Deathclasp
+    .isOnQuest 8283
 step
     .goto Silithus,49.67,37.46
     >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
@@ -29,12 +30,12 @@ step
 step
     .goto Silithus,50.75,33.65
     >>Talk to |cRXP_FRIENDLY_Vish Kozus|r at Cenarion Hold, at the very top
-    .turnin 8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
+    .turnin -8283 >>Turn in WANTED: Deathclasp, Terror of the Sands
     .target Vish Kozus
 step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
-    .turnin 8285 >>Turn in The Deserter
+    .turnin -8285 >>Turn in The Deserter
     .target Hermit Ortell
     .isOnQuest 8285
 step
@@ -55,32 +56,33 @@ step
 step
     .goto Silithus,40.86,42.22
     >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot 10 |cRXP_LOOT_Encrypted Twilight Text|r (Secret Communication)
-    .complete 8318,1
+    .complete -8318,1
     .mob Twilight Avenger
     .mob Twilight Geolord
     .mob Twilight Stonecaller
+    .isOnQuest 8318
 step
     .goto Silithus,40.86,42.22
     >>Kill |cRXP_ENEMY_Twilight Keeper Havunth|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 3|r (The Twilight Lexicon)
-    .complete 8279,3
+    .complete -8279,3
     .mob Twilight Keeper Havunth
     .isOnQuest 8279
 step
     .goto Silithus,26.35,36.62
     >>Kill |cRXP_ENEMY_Twilight Keeper Mayna|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 1|r (The Twilight Lexicon)
-    .complete 8279,1
+    .complete -8279,1
     .mob Twilight Keeper Mayna
     .isOnQuest 8279
 step
     .goto Silithus,16.09,86.37
     >>Kill |cRXP_ENEMY_Twilight Keeper Exeter|r. Loot |cRXP_LOOT_Twilight Lexicon - Chapter 2|r (The Twilight Lexicon)
-    .complete 8279,2
+    .complete -8279,2
     .mob Twilight Keeper Exeter
     .isOnQuest 8279
 step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
-    .turnin 8279 >>Turn in The Twilight Lexicon
+    .turnin -8279 >>Turn in The Twilight Lexicon
     .target Hermit Ortell
     .isOnQuest 8279
 step
@@ -98,7 +100,7 @@ step
 step
     .goto Silithus,40.86,42.22
     >>Kill |cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r or |cRXP_ENEMY_Twilight Stonecaller|r. Loot 10 |cRXP_LOOT_Encrypted Twilight Text|r (True Believers)
-    .complete 8323,1
+    .complete -8323,1
     .mob Twilight Avenger
     .mob Twilight Geolord
     .mob Twilight Stonecaller
@@ -106,18 +108,18 @@ step
 step
     .goto Silithus,67.19,69.76
     >>Talk to |cRXP_FRIENDLY_Hermit Ortell|r
-    .turnin 8323 >>Turn in True Believers
+    .turnin -8323 >>Turn in True Believers
     .target Hermit Ortell
     .isOnQuest 8323
 step
     .goto Silithus,48.57,37.78
     >>Talk to |cRXP_FRIENDLY_Bor Wildmane|r at Cenarion Hold
-    .turnin 8318 >>Turn in Secret Communication
+    .turnin -8318 >>Turn in Secret Communication
     .target Bor Wildmane
 step
     .goto Silithus,49.20,34.18
     >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
-    .turnin 8287 >>Turn in A Terrible Purpose
+    .turnin -8287 >>Turn in A Terrible Purpose
     .target Commander Mar'alith
     .isOnQuest 8287
 step
@@ -141,110 +143,138 @@ step
 step
     .goto Silithus,40.81,88.86
     >>In Bronzebeard's Encampment, south of Cenarion Hold: Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r or do what the quest asks there (Dearest Natalia)
-    .complete 8304,1
+    .complete -8304,1
     .target Frankal Stonebridge
+    .isOnQuest 8304
 step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r in Bronzebeard's Encampment
-    .turnin 8308 >>Turn in Brann Bronzebeard's Lost Letter
+    .turnin -8308 >>Turn in Brann Bronzebeard's Lost Letter
     .target Rutgar Glyphshaper
 step
     .goto Silithus,41.28,88.45
     >>In Bronzebeard's Encampment, south of Cenarion Hold: Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r or do what the quest asks there (Dearest Natalia)
-    .complete 8304,2
+    .complete -8304,2
     .target Rutgar Glyphshaper
+    .isOnQuest 8304
 step
     .goto Silithus,49.20,34.18
     >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
-    .turnin 8304 >>Turn in Dearest Natalia
+    .turnin -8304 >>Turn in Dearest Natalia
+    .target Commander Mar'alith
+step
+    .goto Silithus,49.20,34.18
+    >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
     .accept 8306 >>Accept Into The Maw of Madness
     .target Commander Mar'alith
+    .isQuestTurnedIn 8304
 step
     .goto Silithus,49.20,34.18
     >>Go to |cRXP_PICK_Mistress Natalia Mar'alith|r and do what the quest asks (Into The Maw of Madness)
     *The arrow points to your next stop
-    .complete 8306,1
+    .complete -8306,1
     .target Mistress Natalia Mar'alith
+    .isOnQuest 8306
 step
     .goto Silithus,49.20,34.18
     >>Talk to |cRXP_FRIENDLY_Commander Mar'alith|r at Cenarion Hold
-    .turnin 8306 >>Turn in Into The Maw of Madness
+    .turnin -8306 >>Turn in Into The Maw of Madness
     .target Commander Mar'alith
 step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r in Bronzebeard's Encampment
     .accept 8309 >>Accept Glyph Chasing
     .target Rutgar Glyphshaper
+    .isQuestTurnedIn 8304
 step
     .goto Silithus,40.81,88.86
     >>Get |cRXP_LOOT_Hive'Regal Rubbing|r. Check the quest log for where. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
     *The arrow points to your next stop
-    .complete 8309,3
+    .complete -8309,3
     .use 20453
+    .isOnQuest 8309
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r in Bronzebeard's Encampment
     .accept 8310 >>Accept Breaking the Code
     .target Frankal Stonebridge
+    .isQuestTurnedIn 8304
 step
     .goto Silithus,34.31,63.72
     >>Kill |cRXP_ENEMY_Hive'Zora Wasp|r, |cRXP_ENEMY_Hive'Zora Reaver|r or |cRXP_ENEMY_Hive'Zora Hive Sister|r (elite, bring help). Loot |cRXP_LOOT_Hive'Zora Silithid Brain|r (Breaking the Code)
-    .complete 8310,2
+    .complete -8310,2
     .mob Hive'Zora Wasp
     .mob Hive'Zora Reaver
     .mob Hive'Zora Hive Sister
+    .isOnQuest 8310
 step
     .goto Silithus,37.27,62.50
     >>Open |cRXP_PICK_Hive'Zora Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Zora Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
-    .complete 8309,2
+    .complete -8309,2
     .use 20453
+    .isOnQuest 8309
 step
     .goto Silithus,46.44,22.98
     >>Kill |cRXP_ENEMY_Hive'Ashi Swarmer|r, |cRXP_ENEMY_Hive'Ashi Defender|r or |cRXP_ENEMY_Hive'Ashi Stinger|r (elite, bring help). Loot |cRXP_LOOT_Hive'Ashi Silithid Brain|r (Breaking the Code)
-    .complete 8310,1
+    .complete -8310,1
     .mob Hive'Ashi Swarmer
     .mob Hive'Ashi Defender
     .mob Hive'Ashi Stinger
+    .isOnQuest 8310
 step
     .goto Silithus,50.87,26.76
     >>Open |cRXP_PICK_Hive'Ashi Glyphed Crystal|r. Loot |cRXP_LOOT_Hive'Ashi Rubbing|r. You need |cRXP_LOOT_Geologist's Transcription Kit|r for this, which the quest gives you (Glyph Chasing)
-    .complete 8309,1
+    .complete -8309,1
     .use 20453
+    .isOnQuest 8309
 step
     .goto Silithus,52.34,78.47
     >>Kill |cRXP_ENEMY_Hive'Regal Spitfire|r, |cRXP_ENEMY_Hive'Regal Slavemaker|r or |cRXP_ENEMY_Hive'Regal Hive Lord|r (elite, bring help). Loot |cRXP_LOOT_Hive'Regal Silithid Brain|r (Breaking the Code)
-    .complete 8310,3
+    .complete -8310,3
     .mob Hive'Regal Spitfire
     .mob Hive'Regal Slavemaker
     .mob Hive'Regal Hive Lord
+    .isOnQuest 8310
 step
     .goto Silithus,40.81,88.86
     >>Talk to |cRXP_FRIENDLY_Frankal Stonebridge|r in Bronzebeard's Encampment
-    .turnin 8310 >>Turn in Breaking the Code
+    .turnin -8310 >>Turn in Breaking the Code
     .target Frankal Stonebridge
 step
     .goto Silithus,41.28,88.45
     >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r in Bronzebeard's Encampment
-    .turnin 8309 >>Turn in Glyph Chasing
+    .turnin -8309 >>Turn in Glyph Chasing
+    .target Rutgar Glyphshaper
+step
+    .goto Silithus,41.28,88.45
+    >>Talk to |cRXP_FRIENDLY_Rutgar Glyphshaper|r in Bronzebeard's Encampment
     .accept 8314 >>Accept Unraveling the Mystery
     .target Rutgar Glyphshaper
+    .isQuestTurnedIn 8309
+    .isQuestTurnedIn 8310
 step
     .goto Silithus,49.67,37.46
     >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
-    .turnin 8314 >>Turn in Unraveling the Mystery
+    .turnin -8314 >>Turn in Unraveling the Mystery
+    .target Geologist Larksbane
+step
+    .goto Silithus,49.67,37.46
+    >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
     .accept 8315 >>Accept The Calling
     .target Geologist Larksbane
+    .isQuestTurnedIn 8314
 step
     .goto Silithus,48.77,58.14
     >>At the Bones of Grakkarond, south of Cenarion Hold: Kill |cRXP_ENEMY_Emissary Roman'khan|r (elite, bring help). Loot |cRXP_LOOT_Crystal Unlocking Mechanism|r. You need |cRXP_LOOT_Glyphs of Calling|r for this, which the quest gives you (The Calling)
     *The Calling: Emissary Roman'khan is level 63. Bring help, or come back at level 60
-    .complete 8315,1
+    .complete -8315,1
     .use 20464
     .mob Emissary Roman'khan
+    .isOnQuest 8315
 step
     .goto Silithus,49.67,37.46
     >>Talk to |cRXP_FRIENDLY_Geologist Larksbane|r at Cenarion Hold
-    .turnin 8315 >>Turn in The Calling
+    .turnin -8315 >>Turn in The Calling
     .target Geologist Larksbane
 step
     .goto Silithus,48.62,37.87
@@ -258,21 +288,28 @@ step
 step
     .goto Silithus,39.55,42.86
     >>Kill 10 |cRXP_ENEMY_Twilight Geolord|r (Twilight Geolords)
-    .complete 8320,1
+    .complete -8320,1
     .mob Twilight Geolord
+    .isOnQuest 8320
 step
     .goto Silithus,48.62,37.87
     >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r at Cenarion Hold
-    .turnin 8320 >>Turn in Twilight Geolords
+    .turnin -8320 >>Turn in Twilight Geolords
+    .target Huum Wildmane
+step
+    .goto Silithus,48.62,37.87
+    >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r at Cenarion Hold
     .accept 8321 >>Accept Vyral the Vile
     .target Huum Wildmane
+    .isQuestTurnedIn 8320
 step
     .goto Silithus,72.39,15.58
     >>Kill |cRXP_ENEMY_Vyral the Vile|r. Loot |cRXP_LOOT_Vyral's Signet Ring|r (Vyral the Vile)
-    .complete 8321,1
+    .complete -8321,1
     .mob Vyral the Vile
+    .isOnQuest 8321
 step
     .goto Silithus,48.62,37.87
     >>Talk to |cRXP_FRIENDLY_Huum Wildmane|r at Cenarion Hold
-    .turnin 8321 >>Turn in Vyral the Vile
+    .turnin -8321 >>Turn in Vyral the Vile
     .target Huum Wildmane

@@ -29,7 +29,7 @@ step
 step
     .goto Tanaris,67.35,23.98
     >>Talk to |cRXP_FRIENDLY_Tazzik|r in Steamwheedle Port
-    .turnin 95383 >>Turn in Shipping and Handling
+    .turnin -95383 >>Turn in Shipping and Handling
     .target Tazzik
     .isOnQuest 95383
 step
@@ -47,7 +47,7 @@ step
 step
     .goto Tanaris,51.66,27.83
     >>Talk to |cRXP_FRIENDLY_Fizbuz Mithril|r in Gadgetzan
-    .turnin 95312 >>Turn in Coming to Collect
+    .turnin -95312 >>Turn in Coming to Collect
     .target Fizbuz Mithril
     .isOnQuest 95312
 step
@@ -73,13 +73,13 @@ step
 step
     .goto Tanaris,67.35,23.98
     >>Talk to |cRXP_FRIENDLY_Tazzik|r or do what the quest asks there (Tazzik's Dues)
-    .complete 95321,1
+    .complete -95321,1
     .target Tazzik
     .isOnQuest 95321
 step
     .goto Tanaris,67.35,23.98
     >>Talk to |cRXP_FRIENDLY_Tazzik|r in Steamwheedle Port
-    .turnin 95321 >>Turn in Tazzik's Dues
+    .turnin -95321 >>Turn in Tazzik's Dues
     .target Tazzik
     .isOnQuest 95321
 step

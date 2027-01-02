@@ -192,13 +192,14 @@ step
 step
     .goto Durotar,58.60,45.60
     >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
-    .turnin 99048 >>Turn in A Missing Hand
+    .turnin -99048 >>Turn in A Missing Hand
     .target Heglan Shadeeye
 step
     .goto Durotar,58.60,45.60
     >>Talk to |cRXP_FRIENDLY_Heglan Shadeeye|r
     .accept 99049 >>Accept Threat from Below
     .target Heglan Shadeeye
+    .isQuestTurnedIn 99048
     .maxlevel 14
 step
     .goto Durotar,60.11,44.80
@@ -493,8 +494,8 @@ step << Skyborne
     .goto Orgrimmar,32.30,35.75
     >>Talk to |cRXP_FRIENDLY_Nazgrel|r or do what the quest asks there (Exploring the Horde)
     >>Talk to |cRXP_FRIENDLY_Vol'jin|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,1
-    .complete 93739,2
+    .complete -93739,1
+    .complete -93739,2
     .target Nazgrel
     .target Vol'jin
     .isOnQuest 93739
@@ -521,7 +522,7 @@ step << Orc/Troll
 step << Orc/Troll
     .goto Orgrimmar,45.12,63.89
     >>Talk to |cRXP_FRIENDLY_Doras|r
-    .turnin 6385 >>Turn in Doras the Wind Rider Master << Orc/Troll
+    .turnin -6385 >>Turn in Doras the Wind Rider Master << Orc/Troll
     .target Doras
     .isOnQuest 6385
 step << Orc/Troll
@@ -540,18 +541,18 @@ step
 step << Skyborne
     .goto Thunder Bluff,60.30,51.68
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,3
+    .complete -93739,3
     .target Cairne Bloodhoof
     .isOnQuest 93739
 step << Skyborne
     .goto Undercity,58.05,91.79
     >>Talk to |cRXP_FRIENDLY_Lady Sylvanas Windrunner|r or do what the quest asks there (Exploring the Horde)
-    .complete 93739,4
+    .complete -93739,4
     .target Lady Sylvanas Windrunner
     .isOnQuest 93739
 step << Skyborne
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 93739 >>Turn in Exploring the Horde << Skyborne
+    .turnin -93739 >>Turn in Exploring the Horde << Skyborne
     .target Thrall
     .isOnQuest 93739

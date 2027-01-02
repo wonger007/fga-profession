@@ -34,177 +34,256 @@ step
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r again (Divine Retribution)
-    .complete 3441,1
+    .complete -3441,1
+    .target Velarok Windblade
+    .isOnQuest 3441
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
+    .turnin -3441 >>Turn in Divine Retribution
     .target Velarok Windblade
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3441 >>Turn in Divine Retribution
     .accept 3442 >>Accept The Flawless Flame
     .target Velarok Windblade
+    .isQuestTurnedIn 3441
 step
     .goto Searing Gorge,52.24,50.37
     >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot 4 |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
     >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot 4 |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
-    .complete 3442,1
-    .complete 3442,2
+    .complete -3442,1
+    .complete -3442,2
     .mob Magma Elemental
     .mob Blazing Elemental
     .mob Heavy War Golem
+    .isOnQuest 3442
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3442 >>Turn in The Flawless Flame
+    .turnin -3442 >>Turn in The Flawless Flame
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3443 >>Accept Forging the Shaft
     .target Velarok Windblade
+    .isQuestTurnedIn 3442
 step
     .goto Searing Gorge,40.01,48.33
     >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot 8 |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
-    .complete 3443,1
+    .complete -3443,1
     .mob Slave Worker
     .mob Dark Iron Slaver
     .mob Dark Iron Taskmaster
+    .isOnQuest 3443
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3443 >>Turn in Forging the Shaft
+    .turnin -3443 >>Turn in Forging the Shaft
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3452 >>Accept The Flame's Casing
     .target Velarok Windblade
+    .isQuestTurnedIn 3443
 step
     .goto Searing Gorge,26.08,26.13
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
-    .complete 3452,1
+    .complete -3452,1
     .mob Twilight Fire Guard
     .mob Twilight Geomancer
     .mob Twilight Dark Shaman
+    .isOnQuest 3452
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3452 >>Turn in The Flame's Casing
+    .turnin -3452 >>Turn in The Flame's Casing
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3453 >>Accept The Torch of Retribution
     .target Velarok Windblade
+    .isQuestTurnedIn 3452
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r again (The Torch of Retribution)
-    .complete 3453,1
+    .complete -3453,1
+    .target Velarok Windblade
+    .isOnQuest 3453
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
+    .turnin -3453 >>Turn in The Torch of Retribution
     .target Velarok Windblade
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3453 >>Turn in The Torch of Retribution
     .accept 3454 >>Accept The Torch of Retribution
     .target Velarok Windblade
+    .isQuestTurnedIn 3453
 step
     .goto Searing Gorge,39.06,39.07
     >>Click |cRXP_PICK_Torch of Retribution|r
-    .turnin 3454 >>Turn in The Torch of Retribution
+    .turnin -3454 >>Turn in The Torch of Retribution
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3462 >>Accept Squire Maltrake
     .target Velarok Windblade
+    .isQuestTurnedIn 3454
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
-    .turnin 3462 >>Turn in Squire Maltrake
+    .turnin -3462 >>Turn in Squire Maltrake
+    .target Squire Maltrake
+step
+    .goto Searing Gorge,39.17,39.00
+    >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
     .accept 3463 >>Accept Set Them Ablaze!
     .target Squire Maltrake
+    .isQuestTurnedIn 3462
 step
     .goto Searing Gorge,33.30,54.48
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,4
+    .complete -3463,4
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,35.67,60.68
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,1
+    .complete -3463,1
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,44.03,60.91
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,2
+    .complete -3463,2
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,50.07,54.74
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,3
+    .complete -3463,3
     .use 10515
+    .isOnQuest 3463
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
-    .turnin 3463 >>Turn in Set Them Ablaze!
+    .turnin -3463 >>Turn in Set Them Ablaze!
     .target Squire Maltrake
 step
     .goto Searing Gorge,38.85,38.99
     >>Click |cRXP_PICK_Hoard of the Black Dragonflight|r
     .accept 3481 >>Accept Trinkets...
-    .turnin 3481 >>Turn in Trinkets...
+    .isQuestTurnedIn 3463
+step
+    .goto Searing Gorge,38.85,38.99
+    >>Click |cRXP_PICK_Hoard of the Black Dragonflight|r
+    .turnin -3481 >>Turn in Trinkets...
 step
     .goto Searing Gorge,34.80,85.30
     >>At the quarry in Blackrock Mountain: Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
-    .complete 3906,1
+    .complete -3906,1
     .mob Overmaster Pyron
+    .isOnQuest 3906
 step
     .goto Burning Steppes,28.96,28.93
     >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
     >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3801 >>Accept Dark Iron Legacy (level 48)
-    .turnin 3801 >>Turn in Dark Iron Legacy
+    .target Franclorn Forgewright
+step
+    .goto Burning Steppes,28.96,28.93
+    >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
+    >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
+    .turnin -3801 >>Turn in Dark Iron Legacy
+    .target Franclorn Forgewright
+step
+    .goto Burning Steppes,28.96,28.93
+    >>He is a ghost: you only see him while you are dead. Die close by and talk to him before you go back to your body
+    >>Talk to |cRXP_FRIENDLY_Franclorn Forgewright|r
     .accept 3802 >>Accept Dark Iron Legacy (level 48)
     .target Franclorn Forgewright
+    .isQuestTurnedIn 3801
 step
     .goto Burning Steppes,62.77,34.99
     >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot 10 |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
-    .complete 4061,1
+    .complete -4061,1
     .mob War Reaver
     .mob Greater Obsidian Elemental
-step
-    .goto Burning Steppes,65.15,23.91
-    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
-    .accept 4123 >>Accept The Heart of the Mountain (level 50)
-    .target Maxwort Uberglint
+    .isOnQuest 4061
 step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
     .accept 4136 >>Accept Ribbly Screwspigot (level 48)
     .target Yuka Screwspigot
 step
+    .goto Burning Steppes,65.15,23.91
+    >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
+    .accept 4123 >>Accept The Heart of the Mountain (level 50)
+    .target Maxwort Uberglint
+step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
     .accept 4022 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
+    .isQuestTurnedIn 3481
 step
     .goto Burning Steppes,95.09,31.56
     >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
-    .complete 4022,1
-    .complete 4022,2
+    .complete -4022,1
+    .complete -4022,2
     .mob Frenzied Black Drake
+    .target Cyrus Therepentous
+    .isOnQuest 4022
+step
+    .goto Burning Steppes,95.09,31.56
+    >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
+    .turnin -4022 >>Turn in A Taste of Flame
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4022 >>Turn in A Taste of Flame
     .accept 4024 >>Accept A Taste of Flame (level 52)
     .target Cyrus Therepentous
+    .isQuestTurnedIn 4022,4023
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
-    .turnin 3906 >>Turn in Disharmony of Flame
+    .turnin -3906 >>Turn in Disharmony of Flame
+    .target Thunderheart
+step
+    .goto Badlands,3.33,48.26
+    >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
     .accept 3907 >>Accept Disharmony of Fire (level 48)
     .target Thunderheart
+    .isQuestTurnedIn 3906
+step
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
+    .accept 7201 >>Accept The Last Element (level 48)
+    .target Shadowmage Vivian Lagrave
+    .isQuestTurnedIn 3906
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .accept 4134 >>Accept Lost Thunderbrew Recipe (level 50)
-    .accept 7201 >>Accept The Last Element (level 48)
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,3.02,47.81
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
-    .turnin 4061 >>Turn in The Rise of the Machines
+    .turnin -4061 >>Turn in The Rise of the Machines
+    .target Hierophant Theodora Mulvadania
+step
+    .goto Badlands,3.02,47.81
+    >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r in Kargath
     .accept 4062 >>Accept The Rise of the Machines (level 52)
     .target Hierophant Theodora Mulvadania
+    .isQuestTurnedIn 4061
 step
     .goto Badlands,3.74,47.43
     >>Click |cRXP_PICK_WANTED|r
@@ -214,27 +293,33 @@ step
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath, at the top of the tower
     .accept 3981 >>Accept Commander Gor'shak (level 48)
     .target Galamav the Marksman
+    .isQuestTurnedIn 3906
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 4062 >>Turn in The Rise of the Machines
+    .turnin -4062 >>Turn in The Rise of the Machines
+    .target Lotwil Veriatus
+step
+    .goto Badlands,25.95,44.87
+    >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
     .accept 4063 >>Accept The Rise of the Machines (level 52)
     .target Lotwil Veriatus
+    .isQuestTurnedIn 4062
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 97197,1 >>Fragment of the Firelands
     .accept 3802,1 >>Dark Iron Legacy
     .accept 3981,1 >>Commander Gor'shak
     .accept 4081,1 >>KILL ON SIGHT: Dark Iron Dwarves
     .accept 4136,1 >>Ribbly Screwspigot
     .accept 7201,1 >>The Last Element
+    .accept 3907,1 >>Disharmony of Fire
     .accept 4123,1 >>The Heart of the Mountain
     .accept 4134,1 >>Lost Thunderbrew Recipe
-    .accept 97197,1 >>Fragment of the Firelands
-    .accept 3907,1 >>Disharmony of Fire
     .accept 4024,1 >>A Taste of Flame
     .accept 4063,1 >>The Rise of the Machines
-    *You get these inside: What Is Going On?, The Love Potion, Ever After
+    *You get these inside: What Is Going On?, Ever After, The Love Potion
     +Ready to enter Blackrock Depths
 step
     #completewith inside5
@@ -257,6 +342,7 @@ step
     .mob Anvilrage Warden
     .mob Anvilrage Footman
     .mob Molten War Golem
+    .isOnQuest 4063,4081,7201
 step
     #completewith inside1
     .goto Searing Gorge,34.80,85.30
@@ -272,50 +358,66 @@ step
     .itemcount 11078,<12
     .collect 11078,12
 step
-    #label inside1
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r
-    .turnin 3981 >>Turn in Commander Gor'shak
+    .turnin -3981 >>Turn in Commander Gor'shak
+    .target Commander Gor'shak
+step
+    #label inside1
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r
     .accept 3982 >>Accept What Is Going On? (level 48)
     .target Commander Gor'shak
+    .isQuestTurnedIn 3981
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r again (What Is Going On?)
     .complete -3982,1
     .target Commander Gor'shak
+    .isOnQuest 3982
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r
-    .turnin 3982 >>Turn in What Is Going On?
+    .turnin -3982 >>Turn in What Is Going On?
+    .target Commander Gor'shak
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Commander Gor'shak|r
     .accept 4001 >>Accept What Is Going On? (level 48)
     .target Commander Gor'shak
+    .isQuestTurnedIn 3982
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Kharan Mighthammer|r or do what the quest asks there (What Is Going On?)
     .complete -4001,1
     .target Kharan Mighthammer
+    .isOnQuest 4001
 step
     #label inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Open |cRXP_PICK_Heart of the Mountain|r. Loot |cRXP_LOOT_The Heart of the Mountain|r (The Heart of the Mountain)
     .complete -4123,1
+    .isOnQuest 4123
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Kill |cRXP_ENEMY_Fineous Darkvire|r. Loot |cRXP_LOOT_Ironfel|r (Dark Iron Legacy)
     .complete -3802,1
     .mob Fineous Darkvire
+    .isOnQuest 3802
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Click |cRXP_PICK_Monument of Franclorn Forgewright|r
     *The Shadowforge Key opens shortcuts in Blackrock Depths
-    .turnin 3802 >>Turn in Dark Iron Legacy
+    .turnin -3802 >>Turn in Dark Iron Legacy
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -324,6 +426,7 @@ step
     .complete -3907,1
     .complete -3907,2
     .mob Lord Incendius
+    .isOnQuest 3907
 step
     #completewith inside3
     .goto Searing Gorge,34.80,85.30
@@ -338,6 +441,7 @@ step
     .complete -4024,1
     .use 11231
     .mob Bael'Gar
+    .isOnQuest 4024
 step
     #label inside3
     .goto Searing Gorge,34.80,85.30
@@ -345,6 +449,7 @@ step
     >>Kill |cRXP_ENEMY_Golem Lord Argelmach|r. Loot |cRXP_LOOT_Head of Argelmach|r (The Rise of the Machines)
     .complete -4063,1
     .mob Golem Lord Argelmach
+    .isOnQuest 4063
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -352,6 +457,7 @@ step
     .complete -4134,1
     .mob Hurley Blackbreath
     .mob Blackbreath Crony
+    .isOnQuest 4134
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
@@ -370,6 +476,7 @@ step
     >>Kill |cRXP_ENEMY_Ribbly Screwspigot|r. Loot |cRXP_LOOT_Ribbly's Head|r (Ribbly Screwspigot)
     .complete -4136,1
     .mob Ribbly Screwspigot
+    .isOnQuest 4136
 step
     #completewith inside4
     .goto Searing Gorge,34.80,85.30
@@ -384,13 +491,19 @@ step
     >>Kill |cRXP_ENEMY_Magmus|r. Loot |cRXP_LOOT_Fragment of the Firelands|r (Fragment of the Firelands)
     .complete -97197,1
     .mob Magmus
+    .isOnQuest 97197
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
+    .accept 82062 >>Accept Ever After (level 48)
+    .target Rugged Traveler
 step
     #label inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Rugged Traveler|r
-    .accept 82062 >>Accept Ever After (level 48)
-    .turnin 82062 >>Turn in Ever After
+    .turnin -82062 >>Turn in Ever After
     .target Rugged Traveler
 step
     .goto Searing Gorge,34.80,85.30
@@ -412,57 +525,76 @@ step
     .mob Anvilrage Warden
     .mob Anvilrage Footman
     .mob Molten War Golem
+    .isOnQuest 4063,4081,7201
 step
     .goto Badlands,2.90,47.76
     >>Bring 4 |cRXP_LOOT_Gromsblood|r: from the auction house, a vendor or a profession (The Love Potion)
     *The arrow points to your next stop
-    .complete 4201,1
+    .complete -4201,1
+    .isOnQuest 4201
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
-    .turnin 7201 >>Turn in The Last Element
-    .turnin 4134 >>Turn in Lost Thunderbrew Recipe
+    .turnin -7201 >>Turn in The Last Element
+    .turnin -4134 >>Turn in Lost Thunderbrew Recipe
     .target Shadowmage Vivian Lagrave
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
-    .turnin 4081 >>Turn in KILL ON SIGHT: Dark Iron Dwarves
+    .turnin -4081 >>Turn in KILL ON SIGHT: Dark Iron Dwarves
     .target Warlord Goretooth
 step
     .goto Badlands,3.94,46.73
     >>Click |cRXP_PICK_KILL ON SIGHT|r
     .accept 4082 >>Accept KILL ON SIGHT: High Ranking Dark Iron Officials (level 50)
+    .isQuestTurnedIn 4081
 step
     .goto Azshara,50.04,81.70
     >>Kill |cRXP_ENEMY_Cliff Thunderer|r, |cRXP_ENEMY_Cliff Breaker|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help). Loot 10 |cRXP_LOOT_Giant Silver Vein|r (The Love Potion)
-    .complete 4201,2
+    .complete -4201,2
     .mob Cliff Thunderer
     .mob Cliff Breaker
     .mob Cliff Walker
+    .isOnQuest 4201
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 4001 >>Turn in What Is Going On?
+    .turnin -4001 >>Turn in What Is Going On?
+    .target Thrall
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 4002 >>Accept The Eastern Kingdoms (level 48)
-    .turnin 4002 >>Turn in The Eastern Kingdoms
+    .target Thrall
+    .isQuestTurnedIn 4001
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -4002 >>Turn in The Eastern Kingdoms
+    .target Thrall
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 4003 >>Accept The Royal Rescue (level 48)
     .target Thrall
+    .isQuestTurnedIn 4002
 step
     .goto Mulgore,33.35,22.54
     >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r on Skywatcher Plateau
-    .turnin 97197 >>Turn in Fragment of the Firelands
+    .turnin -97197 >>Turn in Fragment of the Firelands
     .target Alaana Stormwalker
 step
     .goto Un'Goro Crater,31.96,49.63
     >>Open |cRXP_PICK_Golakka Crater|r. Loot |cRXP_LOOT_Nagmara's Filled Vial|r. You need |cRXP_LOOT_Nagmara's Vial|r for this, which the quest gives you (The Love Potion)
-    .complete 4201,3
+    .complete -4201,3
     .use 11412
+    .isOnQuest 4201
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4003,1 >>The Royal Rescue
     .accept 4082,1 >>KILL ON SIGHT: High Ranking Dark Iron Officials
     .accept 4201,1 >>The Love Potion
-    .accept 4003,1 >>The Royal Rescue
     *You get these inside: The Princess Saved?
     +Ready to enter Blackrock Depths
 step
@@ -478,6 +610,7 @@ step
     .mob Anvilrage Medic
     .mob Anvilrage Soldier
     .mob Anvilrage Officer
+    .isOnQuest 4082
 step
     #completewith inside6
     .goto Searing Gorge,34.80,85.30
@@ -490,7 +623,7 @@ step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Depths with a group|r
     >>Talk to |cRXP_FRIENDLY_Mistress Nagmara|r
-    .turnin 4201 >>Turn in The Love Potion
+    .turnin -4201 >>Turn in The Love Potion
     .target Mistress Nagmara
 step
     #completewith inside7
@@ -512,14 +645,21 @@ step
     >>Kill |cRXP_ENEMY_Emperor Dagran Thaurissan|r (The Royal Rescue)
     .complete -4003,1
     .mob Emperor Dagran Thaurissan
+    .isOnQuest 4003
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Depths|r
+    >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
+    .turnin -4003 >>Turn in The Royal Rescue
+    .target Princess Moira Bronzebeard
 step
     #label inside8
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Depths|r
     >>Talk to |cRXP_FRIENDLY_Princess Moira Bronzebeard|r
-    .turnin 4003 >>Turn in The Royal Rescue
     .accept 4004 >>Accept The Princess Saved? (level 48)
     .target Princess Moira Bronzebeard
+    .isQuestTurnedIn 4003
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Depths: get what is still missing|r
@@ -532,62 +672,71 @@ step
     .mob Anvilrage Medic
     .mob Anvilrage Soldier
     .mob Anvilrage Officer
+    .isOnQuest 4082
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
-    .turnin 3907 >>Turn in Disharmony of Fire
+    .turnin -3907 >>Turn in Disharmony of Fire
     .target Thunderheart
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
-    .turnin 4082 >>Turn in KILL ON SIGHT: High Ranking Dark Iron Officials
+    .turnin -4082 >>Turn in KILL ON SIGHT: High Ranking Dark Iron Officials
     .target Warlord Goretooth
 step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
     .accept 4122 >>Accept Grark Lorkrub (level 52)
     .target Lexlort
+    .isQuestTurnedIn 4082
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 4063 >>Turn in The Rise of the Machines
+    .turnin -4063 >>Turn in The Rise of the Machines
     .target Lotwil Veriatus
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4024 >>Turn in A Taste of Flame
+    .turnin -4024 >>Turn in A Taste of Flame
     .target Cyrus Therepentous
 step
     .goto Burning Steppes,66.06,21.95
     >>Talk to |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .turnin 4136 >>Turn in Ribbly Screwspigot
+    .turnin -4136 >>Turn in Ribbly Screwspigot
     .target Yuka Screwspigot
 step
     .goto Burning Steppes,65.15,23.91
     >>Talk to |cRXP_FRIENDLY_Maxwort Uberglint|r at Flame Crest
-    .turnin 4123 >>Turn in The Heart of the Mountain
+    .turnin -4123 >>Turn in The Heart of the Mountain
     .target Maxwort Uberglint
 step
     .goto Burning Steppes,40.20,34.24
     >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
-    .turnin 4122 >>Turn in Grark Lorkrub
+    .turnin -4122 >>Turn in Grark Lorkrub
+    .target Grark Lorkrub
+step
+    .goto Burning Steppes,40.20,34.24
+    >>Talk to |cRXP_FRIENDLY_Grark Lorkrub|r
     .accept 4121 >>Accept Precarious Predicament (level 52)
     .target Grark Lorkrub
+    .isQuestTurnedIn 4122
 step
     .goto Burning Steppes,25.73,27.10
     >>Prisoner Transport (Precarious Predicament)
-    .complete 4121,1
-    .complete 4121,2
+    .complete -4121,1
+    .complete -4121,2
+    .isOnQuest 4121
 step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
-    .turnin 4121 >>Turn in Precarious Predicament
+    .turnin -4121 >>Turn in Precarious Predicament
     .target Lexlort
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .accept 4132 >>Accept Operation: Death to Angerforge (level 52)
     .target Warlord Goretooth
+    .isQuestTurnedIn 4121
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Depths: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -607,13 +756,14 @@ step
     >>Kill |cRXP_ENEMY_General Angerforge|r (Operation: Death to Angerforge)
     .complete -4132,1
     .mob General Angerforge
+    .isOnQuest 4132
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
-    .turnin 4132 >>Turn in Operation: Death to Angerforge
+    .turnin -4132 >>Turn in Operation: Death to Angerforge
     .target Warlord Goretooth
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 4004 >>Turn in The Princess Saved?
+    .turnin -4004 >>Turn in The Princess Saved?
     .target Thrall

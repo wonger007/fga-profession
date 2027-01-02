@@ -25,112 +25,171 @@ step
 step
     .goto Redridge Mountains,21.39,45.35
     >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, upstairs in the inn
-    .turnin 65 >>Turn in The Defias Brotherhood
+    .turnin -65 >>Turn in The Defias Brotherhood
+    .target Wiley the Black
+step
+    .goto Redridge Mountains,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r in Lakeshire, upstairs in the inn
     .accept 132 >>Accept The Defias Brotherhood (level 14)
     .target Wiley the Black
+    .isQuestTurnedIn 65
 step
     .goto Westfall,56.62,18.69
     >>Open |cRXP_PICK_Jansen Stead Water Well|r. Loot |cRXP_LOOT_Jansen Stead Water Sample|r. You need |cRXP_LOOT_Well Water Sample Kit|r for this, which the quest gives you (Testing the Wells)
-    .complete 92742,1
+    .complete -92742,1
     .use 254545
+    .isOnQuest 92742
 step
     .goto Westfall,34.67,18.42
     >>Along the shoreline of Westfall: Kill |cRXP_ENEMY_Murloc Netter|r, |cRXP_ENEMY_Murloc Minor Oracle|r or |cRXP_ENEMY_Murloc Warrior|r. Loot 7 |cRXP_LOOT_Longshore Murloc Gill|r (Murloc Gills)
     >>|cRXP_WARN_Optional|r: |cRXP_LOOT_Captain Sander's Treasure Map|r may drop here. Its quest, Captain Sander's Hidden Treasure, is not needed for The Deadmines
-    .complete 92744,1
+    .complete -92744,1
     .mob Murloc Netter
     .mob Murloc Minor Oracle
     .mob Murloc Warrior
+    .isOnQuest 92744
 step
     .goto Westfall,46.08,38.14
     >>Open |cRXP_PICK_Molsen Farm Water Well|r. Loot |cRXP_LOOT_Molsen Farm Water Sample|r. You need |cRXP_LOOT_Well Water Sample Kit|r for this, which the quest gives you (Testing the Wells)
-    .complete 92742,2
+    .complete -92742,2
     .use 254545
+    .isOnQuest 92742
 step
     .goto Westfall,52.48,52.97
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
-    .turnin 92742 >>Turn in Testing the Wells
-    .turnin 92744 >>Turn in Murloc Gills
+    .turnin -92742 >>Turn in Testing the Wells
+    .turnin -92744 >>Turn in Murloc Gills
+    .target Alba Fairmoon
+step
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92745 >>Accept The State of the Mines
     .target Alba Fairmoon
+    .isQuestTurnedIn 92742
+    .isQuestTurnedIn 92744
 step
     .goto Westfall,30.26,47.55
     >>In the Gold Coast Quarry: Kill 6 |cRXP_ENEMY_Riverpaw Miner|r (The State of the Mines)
-    .complete 92745,2
+    .complete -92745,2
     .mob Riverpaw Miner
+    .isOnQuest 92745
 step
     .goto Westfall,45.32,20.46
     >>In the Jangolode Mine: Kill 4 |cRXP_ENEMY_Kobold Digger|r (The State of the Mines)
-    .complete 92745,1
+    .complete -92745,1
     .mob Kobold Digger
+    .isOnQuest 92745
 step
     .goto Westfall,52.48,52.97
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
-    .turnin 92745 >>Turn in The State of the Mines
+    .turnin -92745 >>Turn in The State of the Mines
+    .target Alba Fairmoon
+step
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92747 >>Accept Moonbrook Espionage
     .target Alba Fairmoon
+    .isQuestTurnedIn 92745
 step
     .goto Westfall,43.42,68.19
     >>In Moonbrook: Open |cRXP_PICK_Suspicious Crate|r. Loot 8 |cRXP_LOOT_Suspicious Industrial Supplies|r (Moonbrook Espionage)
-    .complete 92747,1
+    .complete -92747,1
+    .isOnQuest 92747
 step
     .goto Westfall,52.48,52.97
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
-    .turnin 92747 >>Turn in Moonbrook Espionage
+    .turnin -92747 >>Turn in Moonbrook Espionage
+    .target Alba Fairmoon
+step
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
     .accept 92748 >>Accept Explosive Consultation
     .target Alba Fairmoon
+    .isQuestTurnedIn 92747
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
-    .turnin 132 >>Turn in The Defias Brotherhood
+    .turnin -132 >>Turn in The Defias Brotherhood
+    .target Gryan Stoutmantle
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 135 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
+    .isQuestTurnedIn 132
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .turnin 92748 >>Turn in Explosive Consultation
+    .turnin -92748 >>Turn in Explosive Consultation
+    .target Sprite Jumpsprocket
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .accept 92749 >>Accept A Dynamite Plan
     .target Sprite Jumpsprocket
+    .isQuestTurnedIn 92748
 step
     .goto Stormwind City,61.88,30.56
     >>Bring 10 |cRXP_LOOT_Rough Dynamite|r: from the auction house, a vendor or a profession (A Dynamite Plan)
     *The arrow points to your next stop
-    .complete 92749,1
+    .complete -92749,1
+    .isOnQuest 92749
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .turnin 92749 >>Turn in A Dynamite Plan
+    .turnin -92749 >>Turn in A Dynamite Plan
+    .target Sprite Jumpsprocket
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .accept 92750 >>Accept Detonation at a Distance
     .target Sprite Jumpsprocket
+    .isQuestTurnedIn 92748
 step
     .goto Stormwind City,62.63,34.11
     >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
     .accept 2040 >>Accept Underground Assault (level 15)
     .target Shoni the Shilent
 step
-    .goto Stormwind City,78.31,70.74
-    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
-    .turnin 135 >>Turn in The Defias Brotherhood
-    .accept 141 >>Accept The Defias Brotherhood (level 14)
-    .target Master Mathias Shaw
+    .goto Stormwind City,80.28,70.07
+    >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
+    .turnin -92750 >>Turn in Detonation at a Distance
+    .target Jasper Fel
 step
     .goto Stormwind City,80.28,70.07
     >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
-    .turnin 92750 >>Turn in Detonation at a Distance
     .accept 92751 >>Accept Detonation at a Distance
     .target Jasper Fel
+    .isQuestTurnedIn 92750
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .turnin -135 >>Turn in The Defias Brotherhood
+    .target Master Mathias Shaw
+step
+    .goto Stormwind City,78.31,70.74
+    >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r upstairs at the barracks
+    .accept 141 >>Accept The Defias Brotherhood (level 14)
+    .target Master Mathias Shaw
+    .isQuestTurnedIn 135
 step
     .goto Stormwind City,70.31,40.82
     >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
-    .accept 167 >>Accept Oh Brother... (level 15)
     .accept 168 >>Accept Collecting Memories (level 14)
+    .accept 167 >>Accept Oh Brother... (level 15)
     .target Wilder Thistlenettle
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .turnin 92751 >>Turn in Detonation at a Distance
+    .turnin -92751 >>Turn in Detonation at a Distance
+    .target Sprite Jumpsprocket
+step
+    .goto Stormwind City,61.88,30.56
+    >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
     .accept 92752 >>Accept Explosive Consultation
     .target Sprite Jumpsprocket
+    .isQuestTurnedIn 92749
+    .isQuestTurnedIn 92751
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
@@ -141,38 +200,51 @@ step << Dwarf Paladin/Human Paladin
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
-    .turnin 141 >>Turn in The Defias Brotherhood
-    .accept 142 >>Accept The Defias Brotherhood (level 14)
+    .turnin -141 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
-step
-    .goto Westfall,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
-    .turnin 92752 >>Turn in Explosive Consultation
-    .accept 92753 >>Accept Destruction in Deadmines
-    .target Alba Fairmoon
-step
-    .goto Westfall,45.10,69.33
-    >>Kill |cRXP_ENEMY_Defias Messenger|r. Loot |cRXP_LOOT_A Mysterious Message|r (The Defias Brotherhood)
-    .complete 142,1
-    .mob Defias Messenger
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
-    .turnin 142 >>Turn in The Defias Brotherhood
+    .accept 142 >>Accept The Defias Brotherhood (level 14)
+    .target Gryan Stoutmantle
+    .isQuestTurnedIn 141
+step
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
+    .turnin -92752 >>Turn in Explosive Consultation
+    .target Alba Fairmoon
+step
+    .goto Westfall,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r in Sentinel Hill, in the inn
+    .accept 92753 >>Accept Destruction in Deadmines
+    .target Alba Fairmoon
+    .isQuestTurnedIn 92752
+step
+    .goto Westfall,45.10,69.33
+    >>Kill |cRXP_ENEMY_Defias Messenger|r. Loot |cRXP_LOOT_A Mysterious Message|r (The Defias Brotherhood)
+    .complete -142,1
+    .mob Defias Messenger
+    .isOnQuest 142
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
+    .turnin -142 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
 step
     .goto Westfall,55.68,47.50
     >>Talk to |cRXP_FRIENDLY_The Defias Traitor|r in Sentinel Hill
     .accept 155 >>Accept The Defias Brotherhood (level 14)
     .target The Defias Traitor
+    .isQuestTurnedIn 142
 step
     .goto Westfall,42.55,71.53
     >>Escort The Defias Traitor to discover where VanCleef is hiding (The Defias Brotherhood)
-    .complete 155,1
+    .complete -155,1
+    .isOnQuest 155
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isOnQuest 1650
 step << Dwarf Paladin/Human Paladin
@@ -184,12 +256,12 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.15,88.44
     >>Protect Daphne Stilwell (The Tome of Valor)
-    .complete 1651,1
+    .complete -1651,1
     .isOnQuest 1651
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isOnQuest 1651
 step << Dwarf Paladin/Human Paladin
@@ -201,18 +273,24 @@ step << Dwarf Paladin/Human Paladin
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
-    .turnin 155 >>Turn in The Defias Brotherhood
+    .turnin -155 >>Turn in The Defias Brotherhood
+    .target Gryan Stoutmantle
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
     .accept 166 >>Accept The Defias Brotherhood (level 14)
     .target Gryan Stoutmantle
+    .isQuestTurnedIn 155
 step
     .goto Westfall,56.67,47.35
     >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the top of the tower
     .accept 214 >>Accept Red Silk Bandanas (level 14)
     .target Scout Riell
+    .isQuestTurnedIn 155
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Duthorian Rall
     .isOnQuest 1652
 step << Dwarf Paladin/Human Paladin
@@ -224,7 +302,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1653
 step << Dwarf Paladin/Human Paladin
@@ -241,12 +319,12 @@ step << Dwarf Paladin/Human Paladin
     .isOnQuest 1654
 step
     >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
+    .accept 92753,1 >>Destruction in Deadmines
     .accept 214,1 >>Red Silk Bandanas
     .accept 168,1 >>Collecting Memories
-    .accept 92753,1 >>Destruction in Deadmines
+    .accept 166,1 >>The Defias Brotherhood
     .accept 167,1 >>Oh Brother...
     .accept 2040,1 >>Underground Assault
-    .accept 166,1 >>The Defias Brotherhood
     *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *Also Bailor's Ore Shipment (Dwarf Paladin/Human Paladin only), if you could take it
     *Next, outside the instance: Red Silk Bandanas, Oh Brother..., Collecting Memories
@@ -255,48 +333,50 @@ step
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
-    .complete 1655,1
+    .complete -1655,1
     .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
+    .turnin -1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
     .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.19,76.83
     >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
     *The arrow points to your next stop
-    .complete 1654,2
+    .complete -1654,2
     .isOnQuest 1654
 step
     .goto Westfall,42.19,76.83
     >>Kill |cRXP_ENEMY_Defias Digger|r, |cRXP_ENEMY_Defias Worker|r or |cRXP_ENEMY_Defias Watchman|r (elite, bring help). Loot 10 |cRXP_LOOT_Red Silk Bandana|r (Red Silk Bandanas)
     *Red Silk Bandanas: outside the instance, before you go in. There is more of it inside
-    .complete 214,1
+    .complete -214,1
     .mob Defias Digger
     .mob Defias Worker
     .mob Defias Watchman
+    .isOnQuest 214
 step
     .goto Westfall,42.22,82.61
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r (elite, bring help). Loot |cRXP_LOOT_Thistlenettle's Badge|r (Oh Brother...)
     >>Kill |cRXP_ENEMY_Skeletal Miner|r, |cRXP_ENEMY_Undead Dynamiter|r or |cRXP_ENEMY_Undead Excavator|r (elite, bring help). Loot 4 |cRXP_LOOT_Miners' Union Card|r (Collecting Memories)
     *Oh Brother..., Collecting Memories: outside the instance, before you go in
-    .complete 167,1
-    .complete 168,1
+    .complete -167,1
+    .complete -168,1
     .mob Foreman Thistlenettle
     .mob Skeletal Miner
     .mob Undead Dynamiter
     .mob Undead Excavator
+    .isOnQuest 167,168
 step
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Before you enter The Deadmines: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 92753,1 >>Destruction in Deadmines
     .accept 214,1 >>Red Silk Bandanas
     .accept 168,1 >>Collecting Memories
-    .accept 92753,1 >>Destruction in Deadmines
+    .accept 166,1 >>The Defias Brotherhood
     .accept 167,1 >>Oh Brother...
     .accept 2040,1 >>Underground Assault
-    .accept 166,1 >>The Defias Brotherhood
     *Also The Test of Righteousness (Dwarf Paladin/Human Paladin only), if you could take it
     *You get these inside: The Unsent Letter
     +Ready to enter The Deadmines
@@ -313,6 +393,7 @@ step
     >>Kill |cRXP_ENEMY_Sneed's Shredder|r. Loot |cRXP_LOOT_Gnoam Sprecklesprocket|r (Underground Assault)
     .complete -2040,1
     .mob Sneed's Shredder
+    .isOnQuest 2040
 step
     #completewith inside1
     .goto Westfall,42.50,71.70
@@ -326,6 +407,7 @@ step
     >>Plant the |cRXP_LOOT_Extra-Destructive Explosives|r by the forge in the Goblin Foundry, the room of |cRXP_ENEMY_Gilnid|r. The quest gives you the explosives (Destruction in Deadmines)
     .complete -92753,1
     .use 254553
+    .isOnQuest 92753
 step
     #label inside1
     .goto Westfall,42.50,71.70
@@ -341,37 +423,38 @@ step
     >>Kill |cRXP_ENEMY_Edwin VanCleef|r. Loot |cRXP_LOOT_Head of VanCleef|r (The Defias Brotherhood)
     .complete -166,1
     .mob Edwin VanCleef
+    .isOnQuest 166
 step
     .goto Westfall,38.68,83.70
     >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
     *She waits outside, by the exit at the back of The Deadmines, past Edwin VanCleef. Walk out there: don't use your hearthstone first
-    .turnin 92753 >>Turn in Destruction in Deadmines
+    .turnin -92753 >>Turn in Destruction in Deadmines
     .target Alba Fairmoon
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
-    .turnin 166 >>Turn in The Defias Brotherhood
+    .turnin -166 >>Turn in The Defias Brotherhood
     .target Gryan Stoutmantle
 step
     .goto Westfall,56.67,47.35
     >>Talk to |cRXP_FRIENDLY_Scout Riell|r in Sentinel Hill, at the top of the tower
-    .turnin 214 >>Turn in Red Silk Bandanas
+    .turnin -214 >>Turn in Red Silk Bandanas
     .target Scout Riell
 step
     .goto Stormwind City,57.74,47.86
     >>Talk to |cRXP_FRIENDLY_Baros Alexston|r
-    .turnin 373 >>Turn in The Unsent Letter
+    .turnin -373 >>Turn in The Unsent Letter
     .target Baros Alexston
 step
     .goto Stormwind City,62.63,34.11
     >>Talk to |cRXP_FRIENDLY_Shoni the Shilent|r
-    .turnin 2040 >>Turn in Underground Assault
+    .turnin -2040 >>Turn in Underground Assault
     .target Shoni the Shilent
 step
     .goto Stormwind City,70.31,40.82
     >>Talk to |cRXP_FRIENDLY_Wilder Thistlenettle|r
-    .turnin 167 >>Turn in Oh Brother...
-    .turnin 168 >>Turn in Collecting Memories
+    .turnin -167 >>Turn in Oh Brother...
+    .turnin -168 >>Turn in Collecting Memories
     .target Wilder Thistlenettle
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
@@ -382,20 +465,20 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,31.72,92.14
     >>Kill |cRXP_ENEMY_Blackfathom Oracle|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
-    .complete 1442,1
+    .complete -1442,1
     .mob Blackfathom Oracle
     .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
+    .turnin -1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
     .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
     *The arrow points to your next stop
-    .complete 1654,4
+    .complete -1654,4
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
     .goto Silverpine Forest,44.80,67.80
@@ -419,7 +502,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
@@ -431,6 +514,6 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806

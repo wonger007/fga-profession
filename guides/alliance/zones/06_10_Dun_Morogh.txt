@@ -292,11 +292,12 @@ step
 step
     .goto Dun Morogh,79.67,36.17
     >>Click |cRXP_PICK_A Dwarven Corpse|r
-    .turnin 419 >>Turn in The Lost Pilot
+    .turnin -419 >>Turn in The Lost Pilot
 step
     .goto Dun Morogh,79.67,36.17
     >>Click |cRXP_PICK_A Dwarven Corpse|r
     .accept 417 >>Accept A Pilot's Revenge
+    .isQuestTurnedIn 419
     .maxlevel 16
 step
     .goto Dun Morogh,78.31,37.76
@@ -339,24 +340,30 @@ step
 step
     .goto Dun Morogh,64.87,58.47
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
-    .turnin 96408 >>Turn in A Visitor to Dun Morogh
+    .turnin -96408 >>Turn in A Visitor to Dun Morogh
+    .target Earthseer Farsen
+step
+    .goto Dun Morogh,64.87,58.47
+    >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
     .accept 96392 >>Accept Farsen's Watch
     .target Earthseer Farsen
 step
     .goto Dun Morogh,64.87,58.47
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r again (Farsen's Watch)
-    .complete 96392,1
+    .complete -96392,1
     .target Earthseer Farsen
+    .isOnQuest 96392
 step
     .goto Dun Morogh,64.87,58.47
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
-    .turnin 96392 >>Turn in Farsen's Watch
+    .turnin -96392 >>Turn in Farsen's Watch
     .target Earthseer Farsen
 step
     .goto Dun Morogh,64.87,58.47
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
     .accept 96390 >>Accept Nip 'Em in the Bud
     .target Earthseer Farsen
+    .isQuestTurnedIn 96392
     .maxlevel 18
 step
     .goto Dun Morogh,77.36,61.31
@@ -386,7 +393,7 @@ step << Dwarf/Gnome
 step << Dwarf/Gnome
     .goto Ironforge,55.50,47.74
     >>Talk to |cRXP_FRIENDLY_Gryth Thurden|r
-    .turnin 6388 >>Turn in Gryth Thurden << Dwarf/Gnome
+    .turnin -6388 >>Turn in Gryth Thurden << Dwarf/Gnome
     .target Gryth Thurden
     .isOnQuest 6388
 step << Dwarf/Gnome

@@ -15,9 +15,14 @@ step
 step
     .goto Ashenvale,36.62,49.58
     >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
-    .turnin -990,1 >>Turn in Trek to Ashenvale if you have it
     .accept 991 >>Accept Raene's Cleansing
     .target Raene Wolfrunner
+step
+    .goto Ashenvale,36.62,49.58
+    >>Talk to |cRXP_FRIENDLY_Raene Wolfrunner|r in Astranaar, in or next to the inn
+    .turnin -990,1 >>Turn in Trek to Ashenvale if you have it
+    .target Raene Wolfrunner
+    .isOnQuest 990
 step
     .goto Ashenvale,34.67,48.84
     >>Talk to |cRXP_FRIENDLY_Shindrell Swiftfire|r in Astranaar
@@ -65,13 +70,14 @@ step
 step
     .goto Ashenvale,20.31,42.33
     >>Talk to |cRXP_FRIENDLY_Teronis' Corpse|r
-    .turnin 991 >>Turn in Raene's Cleansing
+    .turnin -991 >>Turn in Raene's Cleansing
     .target Teronis' Corpse
 step
     .goto Ashenvale,20.31,42.33
     >>Talk to |cRXP_FRIENDLY_Teronis' Corpse|r
     .accept 1023 >>Accept Raene's Cleansing
     .target Teronis' Corpse
+    .isQuestTurnedIn 991
     .maxlevel 27
 step
     .goto Ashenvale,20.48,43.25

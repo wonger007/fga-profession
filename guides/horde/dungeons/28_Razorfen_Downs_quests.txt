@@ -29,16 +29,21 @@ step
     .accept 97196 >>Accept The Coldbringer's Eye (level 34)
     .target Sutara Plainstalker
 step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
+    .turnin -6522 >>Turn in An Unholy Alliance
+    .target Varimathras
+step
+    .goto Undercity,56.25,92.20
+    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
+    .accept 6521 >>Accept An Unholy Alliance
+    .target Varimathras
+    .isQuestTurnedIn 6522
+step
     .goto Undercity,74.05,33.31
     >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
     .accept 3341 >>Accept Bring the End (level 37)
     .target Andrew Brownell
-step
-    .goto Undercity,56.25,92.20
-    >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
-    .turnin 6522 >>Turn in An Unholy Alliance
-    .accept 6521 >>Accept An Unholy Alliance
-    .target Varimathras
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
@@ -65,34 +70,37 @@ step
     .goto The Barrens,47.05,91.74
     >>Kill 8 |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
-    .complete 6626,2
+    .complete -6626,2
     .mob Razorfen Thornweaver
+    .isOnQuest 6626
 step
     .goto The Barrens,47.30,89.89
     >>Kill 8 |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
     >>Kill 8 |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
-    .complete 6626,1
-    .complete 6626,3
+    .complete -6626,1
+    .complete -6626,3
     .mob Razorfen Battleguard
     .mob Death's Head Cultist
+    .isOnQuest 6626
 step
     .goto The Barrens,49.12,93.47
     >>Kill |cRXP_ENEMY_Virulent Blood of Agamaggan|r (elite, bring help). Loot |cRXP_LOOT_Virulent Blood of Agamaggan|r (Agamaggan's Blood)
-    .complete 93604,1
+    .complete -93604,1
     .mob Virulent Blood of Agamaggan
     .isOnQuest 93604
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .turnin 6626 >>Turn in A Host of Evil
+    .turnin -6626 >>Turn in A Host of Evil
     .target Myriam Moonsinger
 step
     .goto The Barrens,48.40,95.40
     >>Kill |cRXP_ENEMY_Ambassador Malcin|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Malcin's Head|r (An Unholy Alliance)
     *An Unholy Alliance: outside the instance, before you go in
-    .complete 6521,1
+    .complete -6521,1
     .mob Ambassador Malcin
+    .isOnQuest 6521
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Before you enter Razorfen Downs: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -107,24 +115,37 @@ step
     >>|cRXP_WARN_Along the way in Razorfen Downs|r
     >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
     .complete -97196,1
+    .isOnQuest 97196
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Enter Razorfen Downs with a group|r
     >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
     .accept 3523 >>Accept Scourge of the Downs (level 32)
-    .turnin 3523 >>Turn in Scourge of the Downs
+    .target Belnistrasz
+step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Still inside Razorfen Downs|r
+    >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
+    .turnin -3523 >>Turn in Scourge of the Downs
+    .target Belnistrasz
+step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Still inside Razorfen Downs|r
+    >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
     .accept 3525 >>Accept Extinguishing the Idol (level 32)
     .target Belnistrasz
+    .isQuestTurnedIn 3523
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Protect Belnistrasz while he performs the ritual to shut down the idol (Extinguishing the Idol)
     .complete -3525,1
+    .isOnQuest 3525
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Click |cRXP_PICK_Belnistrasz's Brazier|r
-    .turnin 3525 >>Turn in Extinguishing the Idol
+    .turnin -3525 >>Turn in Extinguishing the Idol
 step
     #label inside1
     .goto The Barrens,49.00,93.90
@@ -132,29 +153,31 @@ step
     >>Kill |cRXP_ENEMY_Amnennar the Coldbringer|r. Loot |cRXP_LOOT_Skull of the Coldbringer|r (Bring the End)
     .complete -3341,1
     .mob Amnennar the Coldbringer
+    .isOnQuest 3341
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Before you leave Razorfen Downs: get what is still missing|r
     >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
     .complete -97196,1
+    .isOnQuest 97196
 step
     .goto Mulgore,34.56,23.00
     >>Talk to |cRXP_FRIENDLY_Sutara Plainstalker|r
-    .turnin 97196 >>Turn in The Coldbringer's Eye
+    .turnin -97196 >>Turn in The Coldbringer's Eye
     .target Sutara Plainstalker
 step
     .goto Undercity,74.05,33.31
     >>Talk to |cRXP_FRIENDLY_Andrew Brownell|r
-    .turnin 3341 >>Turn in Bring the End
+    .turnin -3341 >>Turn in Bring the End
     .target Andrew Brownell
 step
     .goto Undercity,56.25,92.20
     >>Talk to |cRXP_FRIENDLY_Varimathras|r in the Hall of the Dark Lady
-    .turnin 6521 >>Turn in An Unholy Alliance
+    .turnin -6521 >>Turn in An Unholy Alliance
     .target Varimathras
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
-    .turnin 93604 >>Turn in Agamaggan's Blood
+    .turnin -93604 >>Turn in Agamaggan's Blood
     .target Kog'thug the Brave
     .isOnQuest 93604

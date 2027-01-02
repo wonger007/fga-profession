@@ -162,7 +162,7 @@ step
 step
     .goto Stonetalon Mountains,39.62,49.82
     >>Click |cRXP_PICK_Mound of Dirt|r
-    .turnin 79980 >>Turn in Scramble
+    .turnin -79980 >>Turn in Scramble
     .isOnQuest 79980
 step
     .goto Stonetalon Mountains,39.62,49.82

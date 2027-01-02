@@ -210,9 +210,15 @@ step
 step
     .goto Redridge Mountains,25.79,46.44
     >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r in Lakeshire
-    .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
     .accept 95772 >>Accept Songblade Search
     .target Dorin Songblade
     *Songblade Search: keep it, you turn it in when you go to Daewyn Songblade in Excavation Site: Wetlands
     *Songblade Search: done inside Excavation Site: Wetlands. Pick it up now, finish it with a group
+    .xp <28,1
+step
+    .goto Redridge Mountains,25.79,46.44
+    >>Talk to |cRXP_FRIENDLY_Dorin Songblade|r in Lakeshire
+    .turnin -95795,1 >>Turn in Fallen in the Fen if you have it
+    .target Dorin Songblade
+    .isOnQuest 95795
     .xp <28,1

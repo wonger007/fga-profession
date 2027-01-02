@@ -46,7 +46,7 @@ step
 step
     .goto The Barrens,63.35,38.45
     >>Talk to |cRXP_FRIENDLY_Wharfmaster Dizzywig|r in Ratchet
-    .turnin 1492 >>Turn in Wharfmaster Dizzywig
+    .turnin -1492 >>Turn in Wharfmaster Dizzywig
     .target Wharfmaster Dizzywig
 step
     .goto The Barrens,51.50,30.87
@@ -56,7 +56,7 @@ step
 step << Tauren
     .goto The Barrens,51.50,30.87
     >>Talk to |cRXP_FRIENDLY_Thork|r at the Crossroads
-    .turnin 854 >>Turn in Journey to the Crossroads << Tauren
+    .turnin -854 >>Turn in Journey to the Crossroads << Tauren
     .target Thork
 step
     .goto The Barrens,51.50,30.87
@@ -96,9 +96,14 @@ step
 step << Orc/Troll
     .goto The Barrens,52.62,29.84
     >>Talk to |cRXP_FRIENDLY_Zargh|r at the Crossroads
-    .turnin -6386,1 >>Turn in Return to the Crossroads if you have it << Orc/Troll
     .accept 6365 >>Accept Meats to Orgrimmar << Orc/Troll
     .target Zargh
+step << Orc/Troll
+    .goto The Barrens,52.62,29.84
+    >>Talk to |cRXP_FRIENDLY_Zargh|r at the Crossroads
+    .turnin -6386,1 >>Turn in Return to the Crossroads if you have it << Orc/Troll
+    .target Zargh
+    .isOnQuest 6386
 step
     .goto The Barrens,52.76,28.20
     >>Kill |cRXP_ENEMY_Greater Plainstrider|r. Loot 7 |cRXP_LOOT_Plainstrider Beak|r (Plainstrider Menace)
@@ -160,19 +165,34 @@ step
 step << Tauren
     .goto The Barrens,51.21,29.05
     >>Talk to |cRXP_FRIENDLY_Jahan Hawkwing|r at the Crossroads
-    .turnin -6364,1 >>Turn in Return to Jahan if you have it << Tauren
     .accept 6361 >>Accept A Bundle of Hides << Tauren
     .target Jahan Hawkwing
+step << Tauren
+    .goto The Barrens,51.21,29.05
+    >>Talk to |cRXP_FRIENDLY_Jahan Hawkwing|r at the Crossroads
+    .turnin -6364,1 >>Turn in Return to Jahan if you have it << Tauren
+    .target Jahan Hawkwing
+    .isOnQuest 6364
 step << Orc/Tauren/Troll
     .goto The Barrens,51.50,30.34
     >>Talk to |cRXP_FRIENDLY_Devrak|r at the Crossroads
-    .turnin 6361 >>Turn in A Bundle of Hides << Tauren
-    .turnin 6365 >>Turn in Meats to Orgrimmar << Orc/Troll
+    .turnin -6361 >>Turn in A Bundle of Hides << Tauren
+    .turnin -6365 >>Turn in Meats to Orgrimmar << Orc/Troll
+    .target Devrak
+step << Tauren
+    .goto The Barrens,51.50,30.34
+    >>Talk to |cRXP_FRIENDLY_Devrak|r at the Crossroads
     .accept 6362 >>Accept Ride to Thunder Bluff << Tauren
-    .accept 6384 >>Accept Ride to Orgrimmar << Orc/Troll
     .target Devrak
     *Ride to Thunder Bluff: keep it, you turn it in when you go to Ahanu in Thunder Bluff
+    .isQuestTurnedIn 6361
+step << Orc/Troll
+    .goto The Barrens,51.50,30.34
+    >>Talk to |cRXP_FRIENDLY_Devrak|r at the Crossroads
+    .accept 6384 >>Accept Ride to Orgrimmar << Orc/Troll
+    .target Devrak
     *Ride to Orgrimmar: keep it, you turn it in when you go to Innkeeper Gryshka in Orgrimmar
+    .isQuestTurnedIn 6365
 step
     .goto The Barrens,51.93,30.32
     >>Talk to |cRXP_FRIENDLY_Gazrog|r at the Crossroads
@@ -186,7 +206,7 @@ step
 step
     .goto The Barrens,52.23,31.01
     >>Talk to |cRXP_FRIENDLY_Sergra Darkthorn|r at the Crossroads
-    .turnin 842 >>Turn in Crossroads Conscription
+    .turnin -842 >>Turn in Crossroads Conscription
     .target Sergra Darkthorn
     .isOnQuest 842
 step

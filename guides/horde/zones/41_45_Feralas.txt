@@ -25,11 +25,16 @@ step
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
-    .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
-    .turnin -95033,1 >>Turn in On the Other Side if you have it
     .accept 3121 >>Accept A Strange Request
     .target Witch Doctor Uzer'i
     *A Strange Request: keep it, you turn it in when you go to Neeru Fireblade in Orgrimmar
+step
+    .goto Feralas,74.42,43.36
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
+    .turnin -3122,1 >>Turn in Return to Witch Doctor Uzer'i if you have it
+    .turnin -95033,1 >>Turn in On the Other Side if you have it
+    .target Witch Doctor Uzer'i
+    .isOnQuest 3122,95033
 step
     .goto Feralas,74.42,43.36
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Uzer'i|r at Camp Mojache
@@ -317,22 +322,24 @@ step
 step
     .goto Feralas,42.10,38.61
     >>Along the Forgotten Coast: Kill |cRXP_ENEMY_Sea Elemental|r or |cRXP_ENEMY_Sea Spray|r. Loot 10 |cRXP_LOOT_Water Elemental Core|r (Fuel for the Zapping)
-    .complete 7721,1
+    .complete -7721,1
     .mob Sea Elemental
     .mob Sea Spray
+    .isOnQuest 7721
 step
     .goto Feralas,39.62,22.23
     >>Kill |cRXP_ENEMY_Land Walker|r, |cRXP_ENEMY_Cliff Giant|r or |cRXP_ENEMY_Zapped Cliff Giant|r (elite, bring help). Loot 15 |cRXP_LOOT_Miniaturization Residue|r. You need |cRXP_LOOT_Zorbin's Ultra-Shrinker|r for this, which the quest gives you (Zapped Giants)
-    .complete 7003,1
+    .complete -7003,1
     .use 18904
     .mob Land Walker
     .mob Cliff Giant
     .mob Zapped Cliff Giant
+    .isOnQuest 7003
 step
     .goto Feralas,44.81,43.42
     >>Talk to |cRXP_FRIENDLY_Zorbin Fandazzle|r
-    .turnin 7721 >>Turn in Fuel for the Zapping
-    .turnin 7003 >>Turn in Zapped Giants
+    .turnin -7721 >>Turn in Fuel for the Zapping
+    .turnin -7003 >>Turn in Zapped Giants
     .target Zorbin Fandazzle
 step
     .goto Feralas,74.43,42.91

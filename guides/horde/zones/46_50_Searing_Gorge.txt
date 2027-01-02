@@ -32,7 +32,7 @@ step
 step
     .goto Searing Gorge,26.08,26.13
     >>Kill |cRXP_ENEMY_Twilight Fire Guard|r, |cRXP_ENEMY_Twilight Geomancer|r or |cRXP_ENEMY_Twilight Dark Shaman|r (elite, bring help). Loot |cRXP_LOOT_Symbol of Ragnaros|r (The Flame's Casing)
-    .complete 3452,1
+    .complete -3452,1
     .mob Twilight Fire Guard
     .mob Twilight Geomancer
     .mob Twilight Dark Shaman
@@ -56,19 +56,21 @@ step
 step
     .goto Searing Gorge,48.46,26.48
     >>At the lava pools inside the Slag Pit: Kill 20 |cRXP_ENEMY_Incendosaur|r (Incendosaurs? Whateverosaur is More Like It)
-    .complete 7727,1
+    .complete -7727,1
     .mob Incendosaur
+    .isOnQuest 7727
 step
     .goto Searing Gorge,40.77,35.89
     >>Deep in the Slag Pit of the Cauldron: Kill |cRXP_ENEMY_Overseer Maltorius|r (elite, bring help). Loot |cRXP_LOOT_Head of Overseer Maltorius|r (WANTED: Overseer Maltorius)
     >>In the Slag Pit of the Cauldron: Open |cRXP_PICK_Secret Plans: Fiery Flux|r. Loot |cRXP_LOOT_Secret Plans: Fiery Flux|r (What the Flux?)
-    .complete 7701,1
-    .complete 7722,1
+    .complete -7701,1
+    .complete -7722,1
     .mob Overseer Maltorius
+    .isOnQuest 7701,7722
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3452 >>Turn in The Flame's Casing
+    .turnin -3452 >>Turn in The Flame's Casing
     .target Velarok Windblade
     .isOnQuest 3452
 step
@@ -81,13 +83,13 @@ step
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r again (The Torch of Retribution)
-    .complete 3453,1
+    .complete -3453,1
     .target Velarok Windblade
     .isOnQuest 3453
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3453 >>Turn in The Torch of Retribution
+    .turnin -3453 >>Turn in The Torch of Retribution
     .target Velarok Windblade
     .isOnQuest 3453
 step
@@ -100,7 +102,7 @@ step
 step
     .goto Searing Gorge,39.06,39.07
     >>Click |cRXP_PICK_Torch of Retribution|r
-    .turnin 3454 >>Turn in The Torch of Retribution
+    .turnin -3454 >>Turn in The Torch of Retribution
     .isOnQuest 3454
 step
     .goto Searing Gorge,39.06,38.99
@@ -112,7 +114,7 @@ step
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
-    .turnin 3462 >>Turn in Squire Maltrake
+    .turnin -3462 >>Turn in Squire Maltrake
     .target Squire Maltrake
     .isOnQuest 3462
 step
@@ -125,48 +127,50 @@ step
 step
     .goto Searing Gorge,33.30,54.48
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,4
+    .complete -3463,4
     .use 10515
     .isOnQuest 3463
 step
     .goto Searing Gorge,35.67,60.68
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,1
+    .complete -3463,1
     .use 10515
     .isOnQuest 3463
 step
     .goto Searing Gorge,27.91,66.88
     >>In the plateaus and lava pools: Kill 20 |cRXP_ENEMY_Searing Lava Spider|r (Fiery Menace!)
-    .complete 7724,1
+    .complete -7724,1
     .mob Searing Lava Spider
+    .isOnQuest 7724
 step
     .goto Searing Gorge,34.80,85.30
     >>At the quarry in Blackrock Mountain: Kill |cRXP_ENEMY_Overmaster Pyron|r (elite, bring help) (Disharmony of Flame)
     *Disharmony of Flame: keep it, you turn it in when you go to Thunderheart in Badlands
-    .complete 3906,1
+    .complete -3906,1
     .mob Overmaster Pyron
     .isOnQuest 3906
 step
     .goto Searing Gorge,44.03,60.91
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,2
+    .complete -3463,2
     .use 10515
     .isOnQuest 3463
 step
     .goto Searing Gorge,50.07,54.74
     >>Go to |cRXP_PICK_Sentry Brazier|r and do what the quest asks (Set Them Ablaze!)
-    .complete 3463,3
+    .complete -3463,3
     .use 10515
     .isOnQuest 3463
 step
     .goto Searing Gorge,43.26,44.02
     >>In the areas surrounding the Cauldron: Kill 20 |cRXP_ENEMY_Heavy War Golem|r (Curse These Fat Fingers)
-    .complete 7723,1
+    .complete -7723,1
     .mob Heavy War Golem
+    .isOnQuest 7723
 step
     .goto Searing Gorge,39.17,39.00
     >>Talk to |cRXP_FRIENDLY_Squire Maltrake|r
-    .turnin 3463 >>Turn in Set Them Ablaze!
+    .turnin -3463 >>Turn in Set Them Ablaze!
     .target Squire Maltrake
     .isOnQuest 3463
 step
@@ -178,22 +182,22 @@ step
 step
     .goto Searing Gorge,38.85,38.99
     >>Click |cRXP_PICK_Hoard of the Black Dragonflight|r
-    .turnin 3481 >>Turn in Trinkets...
+    .turnin -3481 >>Turn in Trinkets...
     .isOnQuest 3481
 step
     .goto Searing Gorge,38.80,28.51
     >>Talk to |cRXP_FRIENDLY_Master Smith Burninate|r
-    .turnin 7722 >>Turn in What the Flux?
+    .turnin -7722 >>Turn in What the Flux?
     .target Master Smith Burninate
 step
     .goto Searing Gorge,38.58,27.81
     >>Talk to |cRXP_FRIENDLY_Hansel Heavyhands|r
-    .turnin 7727 >>Turn in Incendosaurs? Whateverosaur is More Like It
-    .turnin 7723 >>Turn in Curse These Fat Fingers
-    .turnin 7724 >>Turn in Fiery Menace!
+    .turnin -7727 >>Turn in Incendosaurs? Whateverosaur is More Like It
+    .turnin -7723 >>Turn in Curse These Fat Fingers
+    .turnin -7724 >>Turn in Fiery Menace!
     .target Hansel Heavyhands
 step
     .goto Searing Gorge,37.74,26.56
     >>Talk to |cRXP_FRIENDLY_Lookout Captain Lolo Longstriker|r
-    .turnin 7701 >>Turn in WANTED: Overseer Maltorius
+    .turnin -7701 >>Turn in WANTED: Overseer Maltorius
     .target Lookout Captain Lolo Longstriker

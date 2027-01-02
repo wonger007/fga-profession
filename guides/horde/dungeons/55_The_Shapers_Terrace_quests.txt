@@ -59,42 +59,49 @@ step
     .complete -95928,4
     .complete -97049,1
     .mob Seeping Slime
+    .isOnQuest 95926,95928,97049
 step << Shaman/Warlock/Warrior
     #completewith inside2
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
     .complete -99019,1
+    .isOnQuest 99019
 step << Druid/Hunter/Mage
     #completewith inside3
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
     .complete -99020,1
+    .isOnQuest 99020
 step << Paladin/Priest/Rogue
     #completewith inside4
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Along the way in The Shaper's Terrace|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
     .complete -99025,1
+    .isOnQuest 99025
 step << Shaman/Warlock/Warrior
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
     .complete -99019,2
     .mob Direhorn Matriarch
+    .isOnQuest 99019
 step << Druid/Hunter/Mage
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
     .complete -99020,2
     .mob Direhorn Matriarch
+    .isOnQuest 99020
 step << Paladin/Priest/Rogue
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Enter The Shaper's Terrace with a group|r
     >>Kill |cRXP_ENEMY_Direhorn Matriarch|r. Loot |cRXP_LOOT_Direhorn Matriarch's Heart|r (Heart of Flesh, Heart of Stone)
     .complete -99025,2
     .mob Direhorn Matriarch
+    .isOnQuest 99025
 step << Shaman/Warlock/Warrior
     #label inside2
     .goto Un'Goro Crater,48.00,6.03
@@ -103,6 +110,7 @@ step << Shaman/Warlock/Warrior
     >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99019,3
     .mob Nanaya
+    .isOnQuest 99019
 step << Druid/Hunter/Mage
     #label inside3
     .goto Un'Goro Crater,48.00,6.03
@@ -111,6 +119,7 @@ step << Druid/Hunter/Mage
     >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99020,3
     .mob Nanaya
+    .isOnQuest 99020
 step << Paladin/Priest/Rogue
     #label inside4
     .goto Un'Goro Crater,48.00,6.03
@@ -119,21 +128,25 @@ step << Paladin/Priest/Rogue
     >>Kill |cRXP_ENEMY_Nanaya|r. Loot |cRXP_LOOT_Stone Heart of the Watcher|r (Heart of Flesh, Heart of Stone)
     .complete -99025,3
     .mob Nanaya
+    .isOnQuest 99025
 step << Shaman/Warlock/Warrior
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Harbinger|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
     .complete -99019,1
+    .isOnQuest 99019
 step << Druid/Hunter/Mage
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Warden|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
     .complete -99020,1
+    .isOnQuest 99020
 step << Paladin/Priest/Rogue
     .goto Un'Goro Crater,48.00,6.03
     >>|cRXP_WARN_Before you leave The Shaper's Terrace: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Chestguard of the Sentinel|r. Check the quest log for where (Heart of Flesh, Heart of Stone)
     .complete -99025,1
+    .isOnQuest 99025
 step
     #label inside1
     .goto Un'Goro Crater,48.00,6.03
@@ -151,25 +164,26 @@ step
     .complete -95928,4
     .complete -97049,1
     .mob Seeping Slime
+    .isOnQuest 95926,95928,97049
 step
     .goto Mulgore,34.97,22.08
     >>Talk to |cRXP_FRIENDLY_Mayena Earthseeker|r
-    .turnin 95928 >>Turn in Crystalline Elements
+    .turnin -95928 >>Turn in Crystalline Elements
     .target Mayena Earthseeker
 step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 99019 >>Turn in Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
-    .turnin 99020 >>Turn in Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
-    .turnin 99025 >>Turn in Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
+    .turnin -99019 >>Turn in Heart of Flesh, Heart of Stone << Warrior/Shaman/Warlock
+    .turnin -99020 >>Turn in Heart of Flesh, Heart of Stone << Hunter/Mage/Druid
+    .turnin -99025 >>Turn in Heart of Flesh, Heart of Stone << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin 95926 >>Turn in The Dark Crystal
+    .turnin -95926 >>Turn in The Dark Crystal
     .target Master Apothecary Faranell
 step
     .goto Undercity,47.45,73.35
     >>Talk to |cRXP_FRIENDLY_Chemist Fuely|r
-    .turnin 97049 >>Turn in Essence of Seeping Slimes
+    .turnin -97049 >>Turn in Essence of Seeping Slimes
     .target Chemist Fuely

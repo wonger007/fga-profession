@@ -25,7 +25,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1650 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isOnQuest 1650
 step << Dwarf Paladin/Human Paladin
@@ -37,12 +37,12 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.15,88.44
     >>Protect Daphne Stilwell (The Tome of Valor)
-    .complete 1651,1
+    .complete -1651,1
     .isOnQuest 1651
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,41.69,89.24
     >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1651 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Daphne Stilwell
     .isOnQuest 1651
 step << Dwarf Paladin/Human Paladin
@@ -54,7 +54,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
+    .turnin -1652 >>Turn in The Tome of Valor << Dwarf Paladin/Human Paladin
     .target Duthorian Rall
     .isOnQuest 1652
 step << Dwarf Paladin/Human Paladin
@@ -66,7 +66,7 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1653 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1653
 step << Dwarf Paladin/Human Paladin
@@ -81,15 +81,15 @@ step << Warlock
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
 step
-    .goto Darnassus,55.24,23.99
-    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
-    .accept 1199 >>Accept Twilight Falls (level 20)
-    .target Argent Guard Manados
-step
     .goto Darnassus,55.36,25.03
     >>Talk to |cRXP_FRIENDLY_Dawnwatcher Shaedlass|r upstairs
     .accept 1198 >>Accept In Search of Thaelrid
     .target Dawnwatcher Shaedlass
+step
+    .goto Darnassus,55.24,23.99
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
+    .accept 1199 >>Accept Twilight Falls (level 20)
+    .target Argent Guard Manados
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
@@ -118,27 +118,28 @@ step
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Fallenroot Satyr|r or |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot 8 |cRXP_LOOT_Corrupted Brain Stem|r (Researching the Corruption)
     *Researching the Corruption: outside the instance, before you go in. There is more of it inside
-    .complete 1275,1
+    .complete -1275,1
     .mob Fallenroot Satyr
     .mob Blackfathom Tide Priestess
+    .isOnQuest 1275
 step << Dwarf Paladin/Human Paladin
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     *Seeking the Kor Gem: outside the instance, before you go in. There is more of it inside
-    .complete 1442,1
+    .complete -1442,1
     .mob Blackfathom Tide Priestess
     .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Darkshore,37.40,40.13
     >>Talk to |cRXP_FRIENDLY_Thundris Windweaver|r in Auberdine
-    .turnin 1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
+    .turnin -1442 >>Turn in Seeking the Kor Gem << Dwarf Paladin/Human Paladin
     .target Thundris Windweaver
     .isOnQuest 1442
 step << Dwarf Paladin/Human Paladin
     .goto Ashenvale,14.50,14.20
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (The Test of Righteousness)
     *The arrow points to your next stop
-    .complete 1654,4
+    .complete -1654,4
     .isOnQuest 1654
 step
     .goto Ashenvale,14.50,14.20
@@ -159,6 +160,7 @@ step
     .mob Twilight Acolyte
     .mob Twilight Reaver
     .mob Twilight Aquamancer
+    .isOnQuest 1199
 step << Warlock
     #completewith inside1
     .goto Ashenvale,14.50,14.20
@@ -166,16 +168,23 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
+    .isOnQuest 1740
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
     >>Open |cRXP_PICK_Pitted Iron Chest|r. Loot |cRXP_LOOT_Lorgalis Manuscript|r (Knowledge in the Deeps)
     .complete -971,1
+    .isOnQuest 971
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
     >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
-    .turnin 1198 >>Turn in In Search of Thaelrid
+    .turnin -1198 >>Turn in In Search of Thaelrid
+    .target Argent Guard Thaelrid
+step
+    .goto Ashenvale,14.50,14.20
+    >>|cRXP_WARN_Still inside Blackfathom Deeps|r
+    >>Talk to |cRXP_FRIENDLY_Argent Guard Thaelrid|r
     .accept 1200 >>Accept Blackfathom Villainy
     .target Argent Guard Thaelrid
 step
@@ -185,12 +194,14 @@ step
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
     .complete -1200,1
     .mob Twilight Lord Kelris
+    .isOnQuest 1200
 step << Warlock
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
+    .isOnQuest 1740
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
@@ -199,20 +210,21 @@ step
     .mob Twilight Acolyte
     .mob Twilight Reaver
     .mob Twilight Aquamancer
+    .isOnQuest 1199
 step
     .goto Darkshore,38.33,43.04
     >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r in Auberdine
-    .turnin 1275 >>Turn in Researching the Corruption
+    .turnin -1275 >>Turn in Researching the Corruption
     .target Gershala Nightwhisper
 step
     .goto Darnassus,56.16,24.39
     >>Talk to |cRXP_FRIENDLY_Dawnwatcher Selgorm|r upstairs
-    .turnin 1200 >>Turn in Blackfathom Villainy
+    .turnin -1200 >>Turn in Blackfathom Villainy
     .target Dawnwatcher Selgorm
 step
     .goto Darnassus,55.24,23.99
     >>Talk to |cRXP_FRIENDLY_Argent Guard Manados|r upstairs
-    .turnin 1199 >>Turn in Twilight Falls
+    .turnin -1199 >>Turn in Twilight Falls
     .target Argent Guard Manados
 step << Dwarf Paladin/Human Paladin
     .goto Westfall,42.50,71.70
@@ -252,6 +264,7 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,2
     .mob Shadowfang Darksoul
+    .isOnQuest 1740
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
@@ -261,29 +274,29 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,71.60,21.61
     >>Open |cRXP_PICK_Bailor's Ore|r. Loot |cRXP_LOOT_Jordan's Ore Shipment|r (Bailor's Ore Shipment)
-    .complete 1655,1
+    .complete -1655,1
     .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Loch Modan,35.95,44.91
     >>Talk to |cRXP_FRIENDLY_Bailor Stonehand|r in Thelsamar
-    .turnin 1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
+    .turnin -1655 >>Turn in Bailor's Ore Shipment << Dwarf Paladin/Human Paladin
     .target Bailor Stonehand
     .isOnQuest 1655
 step << Dwarf Paladin/Human Paladin
     .goto Ironforge,50.83,5.62
     >>You got |cRXP_LOOT_Jordan's Refined Ore Shipment|r for turning in Bailor's Ore Shipment (The Test of Righteousness)
     *The arrow points to your next stop
-    .complete 1654,2
+    .complete -1654,2
     .isOnQuest 1654
 step
     .goto Ironforge,50.83,5.62
     >>Talk to |cRXP_FRIENDLY_Gerrig Bonegrip|r in the Forlorn Cavern
-    .turnin 971 >>Turn in Knowledge in the Deeps
+    .turnin -971 >>Turn in Knowledge in the Deeps
     .target Gerrig Bonegrip
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1654 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1654
 step << Dwarf Paladin/Human Paladin
@@ -295,11 +308,11 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Dun Morogh,52.49,36.92
     >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
+    .turnin -1806 >>Turn in The Test of Righteousness << Dwarf Paladin/Human Paladin
     .target Jordan Stilwell
     .isOnQuest 1806
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
-    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .turnin -1740 >>Turn in The Orb of Soran'ruk << Warlock
     .target Doan Karhan

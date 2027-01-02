@@ -38,7 +38,7 @@ step
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 1450 >>Turn in Gryphon Master Talonaxe
+    .turnin -1450 >>Turn in Gryphon Master Talonaxe
     .target Gryphon Master Talonaxe
     .isOnQuest 1450
 step
@@ -57,7 +57,7 @@ step
 step
     .goto The Hinterlands,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
-    .turnin 1451 >>Turn in Rhapsody Shindigger
+    .turnin -1451 >>Turn in Rhapsody Shindigger
     .target Rhapsody Shindigger
     .isOnQuest 1451
 step
@@ -232,30 +232,33 @@ step
     .goto The Hinterlands,57.83,42.72
     >>Kill 10 |cRXP_ENEMY_Jade Ooze|r (Skulk Rock Clean-up)
     >>Kill 10 |cRXP_ENEMY_Green Sludge|r (Skulk Rock Clean-up)
-    .complete 2877,2
-    .complete 2877,1
+    .complete -2877,2
+    .complete -2877,1
     .mob Jade Ooze
     .mob Green Sludge
+    .isOnQuest 2877
 step
     .goto The Hinterlands,49.35,37.66
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
-    .turnin 485 >>Turn in Find OOX-09/HL!
+    .turnin -485 >>Turn in Find OOX-09/HL!
     .target Homing Robot OOX-09/HL
 step
     .goto The Hinterlands,49.35,37.66
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
     .accept 836 >>Accept Rescue OOX-09/HL!
     .target Homing Robot OOX-09/HL
+    .isQuestTurnedIn 485
 step
     .goto The Hinterlands,79.14,61.36
     >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
     *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 836,1
+    .complete -836,1
+    .isOnQuest 836
 step
     .goto The Hinterlands,80.40,58.23
     >>Use |cRXP_LOOT_Super Snapper FX|r on |cRXP_ENEMY_Gammerita|r (elite, bring help) to get |cRXP_LOOT_Snapshot of Gammerita|r (The Super Snapper FX)
     *The Super Snapper FX: keep it, you turn it in when you go to Daryn Lightwind in Teldrassil
-    .complete 2944,1
+    .complete -2944,1
     .use 9328
     .target Gammerita
     .isOnQuest 2944
@@ -267,16 +270,17 @@ step
 step
     .goto The Hinterlands,47.58,65.41
     >>Open |cRXP_PICK_Vilebranch Totem|r. Loot 12 |cRXP_LOOT_Vilebranch Totem|r (Repurposed Totems)
-    .complete 86616,1
+    .complete -86616,1
+    .isOnQuest 86616
 step
     .goto The Hinterlands,14.83,44.57
     >>Talk to |cRXP_FRIENDLY_Fraggar Thundermantle|r in Aerie Peak
-    .turnin 2877 >>Turn in Skulk Rock Clean-up
+    .turnin -2877 >>Turn in Skulk Rock Clean-up
     .target Fraggar Thundermantle
 step
     .goto The Hinterlands,14.40,42.60
     >>Talk to |cRXP_FRIENDLY_Farseer Maret Firetend|r in Aerie Peak
-    .turnin 86616 >>Turn in Repurposed Totems
+    .turnin -86616 >>Turn in Repurposed Totems
     .target Farseer Maret Firetend
 step
     .goto The Hinterlands,9.75,44.47

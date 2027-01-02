@@ -33,8 +33,8 @@ step
     .goto Badlands,81.88,49.46
     >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
     >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Tremors of the Earth)
-    .complete 717,1
-    .complete 717,2
+    .complete -717,1
+    .complete -717,2
     .use 4640
     .mob Blacklash
     .mob Hematus
@@ -50,7 +50,7 @@ step
 step
     .goto Badlands,61.94,54.26
     >>Talk to |cRXP_FRIENDLY_Garek|r
-    .turnin 717 >>Turn in Tremors of the Earth
+    .turnin -717 >>Turn in Tremors of the Earth
     .target Garek
     .isOnQuest 717
 step

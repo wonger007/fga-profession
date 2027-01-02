@@ -70,13 +70,14 @@ step << NightElf
 step << NightElf
     .goto Darnassus,38.69,15.84
     >>Talk to |cRXP_FRIENDLY_Jartsam|r again (Learning to Ride)
-    .complete 97074,1
+    .complete -97074,1
     .target Jartsam
+    .isOnQuest 97074
     .xp <40,1
 step << NightElf
     .goto Darnassus,38.28,15.36
     >>Talk to |cRXP_FRIENDLY_Lelanai|r
-    .turnin 97074 >>Turn in Learning to Ride << NightElf
+    .turnin -97074 >>Turn in Learning to Ride << NightElf
     .target Lelanai
     .xp <40,1
 step

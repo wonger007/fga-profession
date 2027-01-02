@@ -22,10 +22,15 @@ step
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
-    .turnin -94929,1 >>Turn in Deliver the Second Shipment if you have it
-    .turnin -95315,1 >>Turn in The Riverglades Report if you have it
     .accept 94613 >>Accept My Kingdom for a Horse
     .target Demar Brant
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
+    .turnin -94929,1 >>Turn in Deliver the Second Shipment if you have it
+    .turnin -95315,1 >>Turn in The Riverglades Report if you have it
+    .target Demar Brant
+    .isOnQuest 94929,95315
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
@@ -66,13 +71,14 @@ step
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
-    .turnin 94613 >>Turn in My Kingdom for a Horse
+    .turnin -94613 >>Turn in My Kingdom for a Horse
     .target Benjy Wheeler
 step
     .goto 2548,54.89,73.00
     >>Talk to |cRXP_FRIENDLY_Benjy Wheeler|r
     .accept 94615 >>Accept Foal Play
     .target Benjy Wheeler
+    .isQuestTurnedIn 94613
     .maxlevel 47
 step
     .goto 2548,54.72,75.29
@@ -122,13 +128,14 @@ step
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r at Terral's Watch
-    .turnin 95983 >>Turn in A Feast for Buzzards
+    .turnin -95983 >>Turn in A Feast for Buzzards
     .target Watcher Cornelius
 step
     .goto 2548,59.53,63.97
     >>Talk to |cRXP_FRIENDLY_Watcher Cornelius|r at Terral's Watch
     .accept 95984 >>Accept Song of the Strider
     .target Watcher Cornelius
+    .isQuestTurnedIn 95983
     .maxlevel 48
 step
     .goto 2548,56.20,55.22
@@ -272,7 +279,7 @@ step
 step
     .goto 2548,41.18,62.92
     >>Talk to |cRXP_FRIENDLY_Halligan Turner|r at Turner's Logging Camp
-    .turnin 95330 >>Turn in Love Thy Neighbor
+    .turnin -95330 >>Turn in Love Thy Neighbor
     .target Halligan Turner
 step
     .goto 2548,46.10,71.02
@@ -511,6 +518,10 @@ step
     .turnin -94841,1 >>Turn in Lost Shipping Crate if you have it
     .turnin -95144,1 >>Turn in Overseas Delivery if you have it
     .turnin -95327,1 >>Turn in All's Well That Ends Well if you have it
+    .target Friz Frazzlespark
+step
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .accept 95059 >>Accept Frazzlespark's Crate
     .target Friz Frazzlespark
 step
@@ -693,7 +704,7 @@ step
 step
     .goto 2548,36.38,75.75
     >>Talk to |cRXP_FRIENDLY_Watcher Fredericks|r at Southern Watch
-    .turnin 94999 >>Turn in Eyes for the Watchman
+    .turnin -94999 >>Turn in Eyes for the Watchman
     .target Watcher Fredericks
 step
     .goto 2548,43.33,82.68
@@ -703,36 +714,48 @@ step
 step
     .goto 2548,39.57,74.67
     >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r at Southern Watch
-    .turnin 95147 >>Turn in The Lost Scout
+    .turnin -95147 >>Turn in The Lost Scout
     .turnin -94678,1 >>Turn in Gnoll Infestation
     .turnin -94679,1 >>Turn in Snargl's Snout
+    .target Cedric Dalton
+step
+    .goto 2548,39.57,74.67
+    >>Talk to |cRXP_FRIENDLY_Cedric Dalton|r at Southern Watch
     .accept 95148 >>Accept Southern Watch Gnoll Report
     .target Cedric Dalton
+    .isQuestTurnedIn 95147
 step
     .goto 2548,41.41,64.46
     >>Talk to |cRXP_FRIENDLY_Hurley|r
-    .turnin 94857 >>Turn in If a Tree Falls, and No One Hears...
+    .turnin -94857 >>Turn in If a Tree Falls, and No One Hears...
+    .target Hurley
+step
+    .goto 2548,41.41,64.46
+    >>Talk to |cRXP_FRIENDLY_Hurley|r
     .accept 94861 >>Accept Helping Hands
     .target Hurley
+    .isQuestTurnedIn 94857
 step
     .goto 2548,46.10,71.02
     >>Talk to |cRXP_FRIENDLY_Curly|r or do what the quest asks there (Helping Hands)
     >>Kill |cRXP_ENEMY_Jumbo Crawfish|r. Loot 4 |cRXP_LOOT_Jumbo Crawfish Shell|r (Unsavory Plant Food)
-    .complete 94861,1
+    .complete -94861,1
     .complete -94842,1
     .mob Jumbo Crawfish
     .target Curly
+    .isOnQuest 94861,94842
     .maxlevel 47
 step
     .goto 2548,46.10,71.02
     >>Talk to |cRXP_FRIENDLY_Curly|r or do what the quest asks there (Helping Hands)
-    .complete 94861,1
+    .complete -94861,1
     .target Curly
+    .isOnQuest 94861
     .xp <48,1
 step
     .goto 2548,41.18,62.92
     >>Talk to |cRXP_FRIENDLY_Halligan Turner|r at Turner's Logging Camp
-    .turnin 94861 >>Turn in Helping Hands
+    .turnin -94861 >>Turn in Helping Hands
     .turnin -94842,1 >>Turn in Unsavory Plant Food
     .target Halligan Turner
 step
@@ -829,9 +852,9 @@ step
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
-    .turnin 95148 >>Turn in Southern Watch Gnoll Report
+    .turnin -95148 >>Turn in Southern Watch Gnoll Report
     .turnin -95066 >>Turn in The Rog'mar Situation
-    .turnin 95059 >>Turn in Frazzlespark's Crate
+    .turnin -95059 >>Turn in Frazzlespark's Crate
     .target Demar Brant
 step
     .goto 2548,66.75,81.10
@@ -944,13 +967,14 @@ step
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
-    .turnin 95260 >>Turn in Terrors From the Deep
+    .turnin -95260 >>Turn in Terrors From the Deep
     .target Argo Brinewhistle
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .accept 95261 >>Accept It Takes Guts
     .target Argo Brinewhistle
+    .isQuestTurnedIn 95260
     .maxlevel 52
 step
     .goto 2548,65.38,53.66

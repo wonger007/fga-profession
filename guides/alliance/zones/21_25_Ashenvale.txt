@@ -337,7 +337,7 @@ step
 step
     .goto Ashenvale,36.62,49.98
     >>Talk to |cRXP_FRIENDLY_Maliynn|r in Astranaar
-    .turnin 98027 >>Turn in Gleaming Crescent Necklace
+    .turnin -98027 >>Turn in Gleaming Crescent Necklace
     .target Maliynn
 step
     .goto Ashenvale,50.84,75.08

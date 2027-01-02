@@ -324,14 +324,14 @@ step
 step
     .goto Arathi Highlands,62.62,34.06
     >>Kill |cRXP_ENEMY_Myzrael|r (elite, bring help). Loot |cRXP_LOOT_Eldritch Shackles|r. You need |cRXP_LOOT_Scroll of Myzrael|r for this, which the quest gives you (Summoning the Princess)
-    .complete 656,1
+    .complete -656,1
     .use 4472
     .mob Myzrael
     .isOnQuest 656
 step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin 656 >>Turn in Summoning the Princess
+    .turnin -656 >>Turn in Summoning the Princess
     .isOnQuest 656
 step
     .goto Arathi Highlands,33.47,52.08

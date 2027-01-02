@@ -23,27 +23,39 @@ step << Mage
 step << Mage
     .goto Desolace,80.47,77.84
     >>Kill |cRXP_ENEMY_Burning Blade Summoner|r. Loot |cRXP_LOOT_Infernal Orb|r (The Infernal Orb)
-    .complete 1954,1
+    .complete -1954,1
     .mob Burning Blade Summoner
+    .isOnQuest 1954
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1954 >>Turn in The Infernal Orb << Mage
+    .turnin -1954 >>Turn in The Infernal Orb << Mage
+    .target Tabetha
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 1955 >>Accept The Exorcism (level 35) << Mage
     .target Tabetha
+    .isQuestTurnedIn 1954
 step << Mage
     .goto Dustwallow Marsh,45.79,56.97
     >>Kill |cRXP_ENEMY_Demon of the Orb|r (elite, bring help) (The Exorcism)
     >>Kill the Demon of the Orb (The Exorcism)
-    .complete 1955,1
-    .complete 1955,2
+    .complete -1955,1
+    .complete -1955,2
     .mob Demon of the Orb
+    .isOnQuest 1955
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1955 >>Turn in The Exorcism << Mage
+    .turnin -1955 >>Turn in The Exorcism << Mage
+    .target Tabetha
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 1956 >>Accept Power in Uldaman (level 35) << Mage
     .target Tabetha
+    .isQuestTurnedIn 1955
 step
     .goto Undercity,62.32,48.61
     >>Talk to |cRXP_FRIENDLY_Patrick Garrett|r
@@ -57,13 +69,15 @@ step
 step
     .goto Badlands,15.04,61.82
     >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot 5 |cRXP_LOOT_Buzzard Gizzard|r (Badlands Reagent Run)
-    .complete 2258,1
+    .complete -2258,1
     .mob Giant Buzzard
+    .isOnQuest 2258
 step
     .goto Badlands,42.92,82.01
     >>Kill |cRXP_ENEMY_Rock Elemental|r. Loot 5 |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
-    .complete 2258,3
+    .complete -2258,3
     .mob Rock Elemental
+    .isOnQuest 2258
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
@@ -72,8 +86,9 @@ step
 step
     .goto Badlands,56.66,60.97
     >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot 10 |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
-    .complete 2258,2
+    .complete -2258,2
     .mob Feral Crag Coyote
+    .isOnQuest 2258
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
@@ -82,76 +97,96 @@ step
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
-    .turnin 2258 >>Turn in Badlands Reagent Run
+    .turnin -2258 >>Turn in Badlands Reagent Run
+    .target Jarkal Mossmeld
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2202 >>Accept Uldaman Reagent Run (level 36)
     .target Jarkal Mossmeld
+    .isQuestTurnedIn 2258
 step
     .goto Badlands,34.19,18.63
     >>Open |cRXP_PICK_Garrett Family Chest|r. Loot |cRXP_LOOT_Garrett Family Treasure|r (Reclaimed Treasures)
     *Reclaimed Treasures: outside the instance, before you go in
-    .complete 2342,1
+    .complete -2342,1
+    .isOnQuest 2342
 step
     .goto Badlands,37.57,15.26
     >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot 12 |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
     *Solution to Doom: outside the instance, before you go in
     *Uldaman Reagent Run: outside the instance, before you go in. There is more of it inside
-    .complete 2202,1
-    .complete 709,1
+    .complete -2202,1
+    .complete -709,1
+    .isOnQuest 2202,709
 step
     .goto Badlands,47.40,10.80
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot |cRXP_LOOT_Shattered Necklace|r (Necklace Recovery)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     *Necklace Recovery, Power Stones: outside the instance, before you go in. There is more of it inside
-    .complete 2283,1
-    .complete 2418,1
-    .complete 2418,2
+    .complete -2283,1
+    .complete -2418,1
+    .complete -2418,2
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
+    .isOnQuest 2283,2418
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 2418 >>Turn in Power Stones
+    .turnin -2418 >>Turn in Power Stones
     .target Rigglefuzz
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin 709 >>Turn in Solution to Doom
+    .turnin -709 >>Turn in Solution to Doom
     .target Theldurin the Lost
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin 2283 >>Turn in Necklace Recovery
+    .turnin -2283 >>Turn in Necklace Recovery
+    .target Dran Droffers
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
     .accept 2284 >>Accept Necklace Recovery, Take 2 (level 37)
     .target Dran Droffers
+    .isQuestTurnedIn 2283
 step
     .goto Undercity,62.32,48.61
     >>Talk to |cRXP_FRIENDLY_Patrick Garrett|r
-    .turnin 2342 >>Turn in Reclaimed Treasures
+    .turnin -2342 >>Turn in Reclaimed Treasures
     .target Patrick Garrett
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
-    .accept 2284,1 >>Necklace Recovery, Take 2
-    .accept 2202,1 >>Uldaman Reagent Run
     .accept 1956,1 >>Power in Uldaman << Mage
+    .accept 2202,1 >>Uldaman Reagent Run
+    .accept 2284,1 >>Necklace Recovery, Take 2
     *You get these inside: Translating the Journal, The Platinum Discs
     +Ready to enter Uldaman
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
-    .turnin 2284 >>Turn in Necklace Recovery, Take 2
+    .turnin -2284 >>Turn in Necklace Recovery, Take 2
+    .target Remains of a Paladin
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
     .accept 2318 >>Accept Translating the Journal (level 37)
     .target Remains of a Paladin
+    .isQuestTurnedIn 2284
 step << Mage
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
     .complete -1956,1
     .mob Obsidian Sentinel
+    .isOnQuest 1956
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
@@ -163,21 +198,41 @@ step
     >>Go to |cRXP_PICK_Lore Keeper of Norgannon|r and do what the quest asks (The Platinum Discs)
     .complete -2278,1
     .target Lore Keeper of Norgannon
+    .isOnQuest 2278
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
-    .turnin 2278 >>Turn in The Platinum Discs
+    .turnin -2278 >>Turn in The Platinum Discs
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Click |cRXP_PICK_The Discs of Norgannon|r
     .accept 2280 >>Accept The Platinum Discs (level 40)
+    .isQuestTurnedIn 2278
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
-    .turnin 2202 >>Turn in Uldaman Reagent Run
-    .turnin 2318 >>Turn in Translating the Journal
+    .turnin -2202 >>Turn in Uldaman Reagent Run
+    .turnin -2318 >>Turn in Translating the Journal
+    .target Jarkal Mossmeld
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2338 >>Accept Translating the Journal (level 37)
-    .turnin 2338 >>Turn in Translating the Journal
+    .target Jarkal Mossmeld
+    .isQuestTurnedIn 2318
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
+    .turnin -2338 >>Turn in Translating the Journal
+    .target Jarkal Mossmeld
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2339 >>Accept Find the Gems and Power Source (level 37)
     .target Jarkal Mossmeld
+    .isQuestTurnedIn 2338
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -188,53 +243,72 @@ step
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems and Power Source)
     .complete -2339,3
+    .isOnQuest 2339
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems and Power Source)
     .complete -2339,1
+    .isOnQuest 2339
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems and Power Source)
     .complete -2339,2
     .mob Grimlok
+    .isOnQuest 2339
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Find the Gems and Power Source)
     .complete -2339,4
     .mob Archaedas
+    .isOnQuest 2339
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
-    .turnin 2339 >>Turn in Find the Gems and Power Source
+    .turnin -2339 >>Turn in Find the Gems and Power Source
+    .target Jarkal Mossmeld
+step
+    .goto Badlands,2.42,46.06
+    >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
     .accept 2340 >>Accept Deliver the Gems (level 37)
     .target Jarkal Mossmeld
+    .isQuestTurnedIn 2339
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1956 >>Turn in Power in Uldaman << Mage
+    .turnin -1956 >>Turn in Power in Uldaman << Mage
     .target Tabetha
 step
     .goto Thunder Bluff,34.40,46.87
     >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
-    .turnin 2280 >>Turn in The Platinum Discs
+    .turnin -2280 >>Turn in The Platinum Discs
+    .target Sage Truthseeker
+step
+    .goto Thunder Bluff,34.40,46.87
+    >>Talk to |cRXP_FRIENDLY_Sage Truthseeker|r
     .accept 2440 >>Accept The Platinum Discs (level 40)
     .target Sage Truthseeker
+    .isQuestTurnedIn 2280
 step
     .goto Thunder Bluff,46.62,33.17
     >>Talk to |cRXP_FRIENDLY_Bena Winterhoof|r
-    .turnin 2440 >>Turn in The Platinum Discs
+    .turnin -2440 >>Turn in The Platinum Discs
     .target Bena Winterhoof
 step
     .goto Orgrimmar,59.49,36.57
     >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
-    .turnin 2340 >>Turn in Deliver the Gems
+    .turnin -2340 >>Turn in Deliver the Gems
+    .target Dran Droffers
+step
+    .goto Orgrimmar,59.49,36.57
+    >>Talk to |cRXP_FRIENDLY_Dran Droffers|r
     .accept 2341 >>Accept Necklace Recovery, Take 3 (level 40)
     .target Dran Droffers
+    .isQuestTurnedIn 2340
 step
     .goto Badlands,2.42,46.06
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r in Kargath, upstairs in the inn
-    .turnin 2341 >>Turn in Necklace Recovery, Take 3
+    .turnin -2341 >>Turn in Necklace Recovery, Take 3
     .target Jarkal Mossmeld

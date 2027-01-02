@@ -81,9 +81,14 @@ step
 step << Undead
     .goto Silverpine Forest,43.42,41.68
     >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r at the Sepulcher, in or next to the inn
-    .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
     .accept 6321 >>Accept Supplying the Sepulcher << Undead
     .target Deathguard Podrig
+step << Undead
+    .goto Silverpine Forest,43.42,41.68
+    >>Talk to |cRXP_FRIENDLY_Deathguard Podrig|r at the Sepulcher, in or next to the inn
+    .turnin -6324,1 >>Turn in Return to Podrig if you have it << Undead
+    .target Deathguard Podrig
+    .isOnQuest 6324
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt
@@ -92,7 +97,7 @@ step
 step
     .goto Silverpine Forest,53.46,13.43
     >>Talk to |cRXP_FRIENDLY_Rane Yorick|r at the Ivar Patch
-    .turnin 428 >>Turn in Lost Deathstalkers
+    .turnin -428 >>Turn in Lost Deathstalkers
     .target Rane Yorick
 step
     .goto Silverpine Forest,53.46,13.43
@@ -165,10 +170,15 @@ step
 step << Undead
     .goto Silverpine Forest,45.62,42.60
     >>Talk to |cRXP_FRIENDLY_Karos Razok|r at the Sepulcher
-    .turnin 6321 >>Turn in Supplying the Sepulcher << Undead
+    .turnin -6321 >>Turn in Supplying the Sepulcher << Undead
+    .target Karos Razok
+step << Undead
+    .goto Silverpine Forest,45.62,42.60
+    >>Talk to |cRXP_FRIENDLY_Karos Razok|r at the Sepulcher
     .accept 6323 >>Accept Ride to the Undercity << Undead
     .target Karos Razok
     *Ride to the Undercity: keep it, you turn it in when you go to Gordon Wendham in Undercity
+    .isQuestTurnedIn 6321
 step
     .goto Silverpine Forest,43.42,40.86
     >>Talk to |cRXP_FRIENDLY_High Executor Hadrec|r at the Sepulcher, down in the crypt

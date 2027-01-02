@@ -14,70 +14,109 @@ step << Undead Paladin
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 91858 >>Turn in Diplomatic Incident << Undead Paladin
+    .turnin -91858 >>Turn in Diplomatic Incident << Undead Paladin
+    .target Trevan Rol
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .accept 91859 >>Accept A Curious Pair << Undead Paladin
     .target Trevan Rol
+    .isQuestTurnedIn 91858
 step << Undead Paladin
     .goto Silverpine Forest,45.81,41.88
     >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r at the Sepulcher
-    .turnin 91859 >>Turn in A Curious Pair << Undead Paladin
+    .turnin -91859 >>Turn in A Curious Pair << Undead Paladin
+    .target Deathguard Baldren
+step << Undead Paladin
+    .goto Silverpine Forest,45.81,41.88
+    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r at the Sepulcher
     .accept 91860 >>Accept A Grim Fate << Undead Paladin
     .target Deathguard Baldren
+    .isQuestTurnedIn 91859
 step << Undead Paladin
     .goto Silverpine Forest,65.02,34.10
     >>Go to |cRXP_PICK_Charred Remains|r and do what the quest asks (A Grim Fate)
-    .complete 91860,1
+    .complete -91860,1
+    .isOnQuest 91860
 step << Undead Paladin
     .goto Silverpine Forest,65.02,34.10
     >>Click |cRXP_PICK_Charred Remains|r
-    .turnin 91860 >>Turn in A Grim Fate << Undead Paladin
+    .turnin -91860 >>Turn in A Grim Fate << Undead Paladin
+step << Undead Paladin
+    .goto Silverpine Forest,65.02,34.10
+    >>Click |cRXP_PICK_Charred Remains|r
     .accept 91861 >>Accept Into Fenris Keep << Undead Paladin
+    .isQuestTurnedIn 91860
 step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
-    .turnin 91861 >>Turn in Into Fenris Keep << Undead Paladin
+    .turnin -91861 >>Turn in Into Fenris Keep << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
     .accept 91862 >>Accept Lumina Windsinger << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 91861
 step << Undead Paladin
     .goto Silverpine Forest,65.71,24.03
     >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Bruiser|r. Loot |cRXP_LOOT_Fenris Isle Key|r (Lumina Windsinger)
-    .complete 91862,1
+    .complete -91862,1
     .mob Raging Rot Hide
     .mob Rot Hide Savage
     .mob Rot Hide Bruiser
+    .isOnQuest 91862
 step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
-    .turnin 91862 >>Turn in Lumina Windsinger << Undead Paladin
+    .turnin -91862 >>Turn in Lumina Windsinger << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
     .accept 96204 >>Accept The Windshaper's Wrath << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 91862
 step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Windshaper's Wrath)
     +The Windshaper's Wrath: part 1 done
     .target Lumina Windsinger
+    .isOnQuest 96204
 step << Undead Paladin
     .goto Silverpine Forest,65.70,29.70
     >>Escort Lumina Windsinger to safety (The Windshaper's Wrath)
-    .complete 96204,1
-    .complete 96204,2
+    .complete -96204,1
+    .complete -96204,2
+    .isOnQuest 96204
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 96204 >>Turn in The Windshaper's Wrath << Undead Paladin
+    .turnin -96204 >>Turn in The Windshaper's Wrath << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
     .accept 95034 >>Accept The Debt << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 96204
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Debt)
-    .complete 95034,1
+    .complete -95034,1
+    .target Lumina Windsinger
+    .isOnQuest 95034
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
+    .turnin -95034 >>Turn in The Debt << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 95034 >>Turn in The Debt << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 95034
 step << Undead Paladin
     >>|cRXP_WARN_You now have every quest for The Deadmines that starts outside. If one isn't ticked, go back and get it|r
     .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
@@ -87,7 +126,8 @@ step << Undead Paladin
     .goto Westfall,42.50,71.70
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
     *The arrow points to your next stop
-    .complete 95036,1
+    .complete -95036,1
+    .isOnQuest 95036
 step << Undead Paladin
     .goto Westfall,42.50,71.70
     >>|cRXP_WARN_Before you enter The Deadmines: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -99,26 +139,30 @@ step << Undead Paladin
     >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (A Moon-Kissed Blade)
     .complete -95036,2
     .mob Goblin Woodcarver
+    .isOnQuest 95036
 step << Undead Paladin
     .goto Ashenvale,11.84,34.47
     >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
     .accept 95042 >>Accept Seeking the Kor Gem << Undead Paladin
     .target Ulric Frostveil
+    .isOnQuest 95036
 step << Undead Paladin
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
-    .complete 95042,1
+    .complete -95042,1
     .mob Blackfathom Tide Priestess
+    .isOnQuest 95042
 step << Undead Paladin
     .goto Ashenvale,11.84,34.47
     >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .turnin 95042 >>Turn in Seeking the Kor Gem << Undead Paladin
+    .turnin -95042 >>Turn in Seeking the Kor Gem << Undead Paladin
     .target Ulric Frostveil
 step << Undead Paladin
     .goto Silverpine Forest,44.80,67.80
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (A Moon-Kissed Blade)
     *The arrow points to your next stop
-    .complete 95036,4
+    .complete -95036,4
+    .isOnQuest 95036
 step << Undead Paladin
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -136,47 +180,66 @@ step << Undead Paladin
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
     .complete -95036,3
+    .isOnQuest 95036
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
+    .turnin -95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
+    .target Trevan Rol
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .accept 95111 >>Accept An Underrated Talent << Undead Paladin
     .target Trevan Rol
+    .isQuestTurnedIn 95036
 step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95111 >>Turn in An Underrated Talent << Undead Paladin
+    .turnin -95111 >>Turn in An Underrated Talent << Undead Paladin
+    .target Ott
+step << Undead Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
     .accept 95125 >>Accept Ott's Masterwork << Undead Paladin
     .target Ott
+    .isQuestTurnedIn 95111
 step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r again (Ott's Masterwork)
-    .complete 95125,1
+    .complete -95125,1
+    .target Ott
+    .isOnQuest 95125
+step << Undead Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin -95125 >>Turn in Ott's Masterwork << Undead Paladin
     .target Ott
 step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95125 >>Turn in Ott's Masterwork << Undead Paladin
     .accept 95126 >>Accept The Moonsilver Blade << Undead Paladin
     .target Ott
+    .isQuestTurnedIn 95125
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 95126 >>Turn in The Moonsilver Blade << Undead Paladin
+    .turnin -95126 >>Turn in The Moonsilver Blade << Undead Paladin
     .target Trevan Rol
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
     .accept 95140 >>Accept Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 95126
 step << Undead Paladin
     .goto Silverpine Forest,49.22,86.54
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
-    .complete 95140,1
-    .complete 95140,2
+    .complete -95140,1
+    .complete -95140,2
     .mob Old Fire-Eye
+    .isOnQuest 95140
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 95140 >>Turn in Old Fire-Eye << Undead Paladin
+    .turnin -95140 >>Turn in Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger

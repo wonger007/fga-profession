@@ -25,43 +25,58 @@ step
     .goto Alterac Mountains,20.34,86.40
     >>Kill |cRXP_ENEMY_Alina|r. Loot |cRXP_LOOT_Bloodstone Shard|r (Prison Break In)
     >>Kill |cRXP_ENEMY_Dermot|r. Loot |cRXP_LOOT_Bloodstone Wedge|r (Prison Break In)
-    .complete 544,3
-    .complete 544,1
+    .complete -544,3
+    .complete -544,1
     .mob Alina
     .mob Dermot
+    .isOnQuest 544
 step
     .goto Alterac Mountains,16.58,89.03
     >>Kill |cRXP_ENEMY_Kegan Darkmar|r. Loot |cRXP_LOOT_Bloodstone Oval|r (Prison Break In)
     >>Open |cRXP_PICK_Warden's Footlocker|r. Loot |cRXP_LOOT_Grimy Key|r (Key to the City)
-    .complete 544,4
-    .complete 93680,1
+    .complete -544,4
+    .complete -93680,1
     .mob Kegan Darkmar
+    .isOnQuest 544,93680
 step
     .goto Alterac Mountains,20.16,84.28
     >>Kill |cRXP_ENEMY_Ricter|r. Loot |cRXP_LOOT_Bloodstone Marble|r (Prison Break In)
-    .complete 544,2
+    .complete -544,2
     .mob Ricter
+    .isOnQuest 544
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
-    .turnin 544 >>Turn in Prison Break In
-    .turnin 93680 >>Turn in Key to the City
+    .turnin -544 >>Turn in Prison Break In
+    .turnin -93680 >>Turn in Key to the City
+    .target Magus Wordeen Voidglare
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .accept 545 >>Accept Dalaran Patrols (level 30)
     .target Magus Wordeen Voidglare
+    .isQuestTurnedIn 544
+    .isQuestTurnedIn 93680
 step
     .goto Alterac Mountains,25.10,57.50
     >>Kill 6 |cRXP_ENEMY_Dalaran Summoner|r (Dalaran Patrols)
     >>Kill 8 |cRXP_ENEMY_Elemental Slave|r (Dalaran Patrols)
-    .complete 545,1
-    .complete 545,2
+    .complete -545,1
+    .complete -545,2
     .mob Dalaran Summoner
     .mob Elemental Slave
+    .isOnQuest 545
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
-    .turnin 545 >>Turn in Dalaran Patrols
+    .turnin -545 >>Turn in Dalaran Patrols
+    .target Magus Wordeen Voidglare
+step
+    .goto Hillsbrad Foothills,61.60,20.85
+    >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
     .accept 92434 >>Accept Blood in the Streets (level 30)
     .target Magus Wordeen Voidglare
+    .isQuestTurnedIn 545
 step
     .goto Undercity,46.61,74.09
     >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
@@ -70,15 +85,21 @@ step
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r or do what the quest asks there (Blood in the Streets)
-    .complete 92434,1
+    .complete -92434,1
     .use 279469
+    .target Image of Archmage Modera
+    .isOnQuest 92434
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
+    .turnin -92434 >>Turn in Blood in the Streets
     .target Image of Archmage Modera
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
-    .turnin 92434 >>Turn in Blood in the Streets
     .accept 96984 >>Accept Heart of Disruption
     .target Image of Archmage Modera
+    .isQuestTurnedIn 92434
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Before you enter City of Dalaran: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -93,18 +114,21 @@ step
     >>|cRXP_WARN_Along the way in City of Dalaran|r
     >>Open |cRXP_PICK_Fragmented Sentry|r. Loot 6 |cRXP_LOOT_Cracked Sentry Core|r (Source of Power)
     .complete -96988,1
+    .isOnQuest 96988
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Enter City of Dalaran with a group|r
     >>Kill |cRXP_ENEMY_Atrexis the Grave Knight|r (The Grave Knight)
     .complete -96986,1
     .mob Atrexis the Grave Knight
+    .isOnQuest 96986
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Still inside City of Dalaran|r
     >>Kill |cRXP_ENEMY_Shade of the Archmage|r. Loot |cRXP_LOOT_Arcane Mote|r (Heart of Disruption)
     .complete -96984,1
     .mob Shade of the Archmage
+    .isOnQuest 96984
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Still inside City of Dalaran|r
@@ -116,30 +140,32 @@ step
     >>|cRXP_WARN_Still inside City of Dalaran|r
     >>Open |cRXP_PICK_Dalaran Tome|r. Loot |cRXP_LOOT_The Founding of Dalaran|r (Opportunistic Education)
     .complete -96987,1
+    .isOnQuest 96987
 step
     #label inside1
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Still inside City of Dalaran|r
     >>Talk to |cRXP_FRIENDLY_Rexxie Copperclutch|r
-    .turnin 96987 >>Turn in Opportunistic Education
+    .turnin -96987 >>Turn in Opportunistic Education
     .target Rexxie Copperclutch
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Before you leave City of Dalaran: get what is still missing|r
     >>Open |cRXP_PICK_Fragmented Sentry|r. Loot 6 |cRXP_LOOT_Cracked Sentry Core|r (Source of Power)
     .complete -96988,1
+    .isOnQuest 96988
 step
     .goto Undercity,46.61,74.09
     >>Talk to |cRXP_FRIENDLY_Doctor Martin Felben|r in the Apothecarium
-    .turnin 96988 >>Turn in Source of Power
+    .turnin -96988 >>Turn in Source of Power
     .target Doctor Martin Felben
 step
     .goto Hillsbrad Foothills,61.60,20.85
     >>Talk to |cRXP_FRIENDLY_Magus Wordeen Voidglare|r in Tarren Mill
-    .turnin 96984 >>Turn in Heart of Disruption
+    .turnin -96984 >>Turn in Heart of Disruption
     .target Magus Wordeen Voidglare
 step
     .goto Hillsbrad Foothills,62.63,20.65
     >>Talk to |cRXP_FRIENDLY_Melisara|r in Tarren Mill
-    .turnin 96986 >>Turn in The Grave Knight
+    .turnin -96986 >>Turn in The Grave Knight
     .target Melisara

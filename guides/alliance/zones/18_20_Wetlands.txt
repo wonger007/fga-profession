@@ -70,7 +70,7 @@ step
 step
     .goto Wetlands,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r in Menethil Harbor
-    .turnin 469 >>Turn in Daily Delivery
+    .turnin -469 >>Turn in Daily Delivery
     .target James Halloran
 step
     .goto Wetlands,8.55,55.74
@@ -146,7 +146,7 @@ step
 step
     .goto Wetlands,56.37,40.40
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r in the Green Belt
-    .turnin 463 >>Turn in The Greenwarden
+    .turnin -463 >>Turn in The Greenwarden
     .target Rethiel the Greenwarden
 step
     .goto Wetlands,56.37,40.40

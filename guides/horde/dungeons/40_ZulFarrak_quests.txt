@@ -14,24 +14,39 @@ step
     .goto The Hinterlands,23.00,57.71
     >>Click |cRXP_PICK_Venom Bottle|r
     .accept 2933 >>Accept Venom Bottles
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
+    .turnin -2933 >>Turn in Venom Bottles
+    .target Apothecary Lydon
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
+    .accept 2934 >>Accept Undamaged Venom Sac
+    .target Apothecary Lydon
+    .isQuestTurnedIn 2933
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
     >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor, upstairs
     .accept 80526 >>Accept Fool Me Twice (level 45) << Rogue
-    .turnin 80526 >>Turn in Fool Me Twice << Rogue
+    .target Fahrad
+step << Rogue
+    .goto Alterac Mountains,84.45,80.32
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor, upstairs
+    .turnin -80526 >>Turn in Fool Me Twice << Rogue
+    .target Fahrad
+step << Rogue
+    .goto Alterac Mountains,84.45,80.32
+    >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor, upstairs
     .accept 80411 >>Accept The Talisman of Kazdor (level 45) << Rogue
     .target Fahrad
-step
-    .goto Hillsbrad Foothills,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
-    .turnin 2933 >>Turn in Venom Bottles
-    .accept 2934 >>Accept Undamaged Venom Sac
-    .target Apothecary Lydon
+    .isQuestTurnedIn 80526
 step
     .goto The Hinterlands,34.76,68.27
     >>Kill |cRXP_ENEMY_Witherbark Broodguard|r. Loot |cRXP_LOOT_Undamaged Venom Sac|r (Undamaged Venom Sac)
-    .complete 2934,1
+    .complete -2934,1
     .mob Witherbark Broodguard
+    .isOnQuest 2934
 step
     .goto The Hinterlands,48.64,68.24
     >>|cRXP_WARN_Needed inside Zul'Farrak, to summon Gahz'rilla. One in the group is enough, and it works on every later run|r
@@ -48,19 +63,24 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
-    .turnin 2934 >>Turn in Undamaged Venom Sac
+    .turnin -2934 >>Turn in Undamaged Venom Sac
+    .target Apothecary Lydon
+step
+    .goto Hillsbrad Foothills,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
     .accept 2935 >>Accept Consult Master Gadrin
     .target Apothecary Lydon
-step << Mage
-    .goto Undercity,73.40,33.00
-    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .accept 82084 >>Accept A Lesson in Literacy (level 42) << Mage
-    .target Owen Thadd
+    .isQuestTurnedIn 2934
 step
     .goto Undercity,85.14,10.03
     >>Talk to |cRXP_FRIENDLY_Anastasia Hartwell|r
     .accept 2861 >>Accept Tabetha's Task
     .target Anastasia Hartwell
+step << Mage
+    .goto Undercity,73.40,33.00
+    >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
+    .accept 82084 >>Accept A Lesson in Literacy (level 42) << Mage
+    .target Owen Thadd
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
@@ -69,9 +89,10 @@ step
 step
     .goto Feralas,58.19,57.76
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
-    .complete 3520,1
+    .complete -3520,1
     .use 10699
     .target Screecher Spirit
+    .isOnQuest 3520
 step
     .goto Mulgore,32.50,20.66
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
@@ -80,13 +101,22 @@ step
 step
     .goto Durotar,55.95,74.72
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin 2935 >>Turn in Consult Master Gadrin
+    .turnin -2935 >>Turn in Consult Master Gadrin
+    .target Master Gadrin
+step
+    .goto Durotar,55.95,74.72
+    >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
     .accept 2936 >>Accept The Spider God
     .target Master Gadrin
+    .isQuestTurnedIn 2935
 step
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 2861 >>Turn in Tabetha's Task
+    .turnin -2861 >>Turn in Tabetha's Task
+    .target Tabetha
+step
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 2846 >>Accept Tiara of the Deep
     .target Tabetha
 step
@@ -97,9 +127,14 @@ step
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3520 >>Turn in Screecher Spirits
+    .turnin -3520 >>Turn in Screecher Spirits
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
+    .isQuestTurnedIn 3520
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
@@ -121,27 +156,29 @@ step
     .accept 2936,1 >>The Spider God
     .accept 3042,1 >>Troll Temper
     .accept 2846,1 >>Tiara of the Deep
-    .accept 96775,1 >>Zum'rah's Head
     .accept 2768,1 >>Divino-matic Rod
     .accept 3527,1 >>The Prophecy of Mosh'aru
     .accept 2770,1 >>Gahz'rilla
     .accept 82084,1 >>A Lesson in Literacy << Mage
+    .accept 96775,1 >>Zum'rah's Head
     .accept 80411,1 >>The Talisman of Kazdor << Rogue
     *Next, outside the instance: A Lesson in Literacy << Mage
     +I have all the quests for Zul'Farrak
 step << Mage
     .goto The Hinterlands,53.60,49.20
     >>Kill |cRXP_ENEMY_Savage Owlbeast|r or |cRXP_ENEMY_Primitive Owlbeast|r. Loot |cRXP_LOOT_Pristine Owlbeast Quill|r (A Lesson in Literacy)
-    .complete 82084,1
+    .complete -82084,1
     .mob Savage Owlbeast
     .mob Primitive Owlbeast
+    .isOnQuest 82084
 step << Mage
     .goto Feralas,75.90,61.59
     >>Kill |cRXP_ENEMY_Zukk'ash Worker|r, |cRXP_ENEMY_Zukk'ash Tunneler|r or |cRXP_ENEMY_Zukk'ash Wasp|r. Loot |cRXP_LOOT_Zukk'ash Resin|r (A Lesson in Literacy)
-    .complete 82084,2
+    .complete -82084,2
     .mob Zukk'ash Worker
     .mob Zukk'ash Tunneler
     .mob Zukk'ash Wasp
+    .isOnQuest 82084
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -149,11 +186,11 @@ step
     .accept 2936,1 >>The Spider God
     .accept 3042,1 >>Troll Temper
     .accept 2846,1 >>Tiara of the Deep
-    .accept 96775,1 >>Zum'rah's Head
     .accept 2768,1 >>Divino-matic Rod
     .accept 3527,1 >>The Prophecy of Mosh'aru
     .accept 2770,1 >>Gahz'rilla
     .accept 82084,1 >>A Lesson in Literacy << Mage
+    .accept 96775,1 >>Zum'rah's Head
     .accept 80411,1 >>The Talisman of Kazdor << Rogue
     +Ready to enter Zul'Farrak
 step
@@ -168,12 +205,14 @@ step
     .mob Sandfury Shadowcaster
     .mob Sandfury Blood Drinker
     .mob Sandfury Witch Doctor
+    .isOnQuest 2865,3042
 step << Rogue
     #completewith inside1
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Along the way in Zul'Farrak|r
     >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
     .complete -80411,1
+    .isOnQuest 80411
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Enter Zul'Farrak with a group|r
@@ -183,23 +222,27 @@ step
     .complete -3527,1
     .mob Theka the Martyr
     .mob Theka the Martyr Shapeshift
+    .isOnQuest 2936,3527
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
     >>Kill |cRXP_ENEMY_Witch Doctor Zum'rah|r. Loot |cRXP_LOOT_Zum'rah's Head|r (Zum'rah's Head)
     .complete -96775,1
     .mob Witch Doctor Zum'rah
+    .isOnQuest 96775
 step << Mage
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
     >>Open |cRXP_PICK_Shallow Grave|r. Loot |cRXP_LOOT_Farraki Papyrus|r (A Lesson in Literacy)
     .complete -82084,3
+    .isOnQuest 82084
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
     >>Kill |cRXP_ENEMY_Sergeant Bly|r. Loot |cRXP_LOOT_Divino-matic Rod|r (Divino-matic Rod)
     .complete -2768,1
     .mob Sergeant Bly
+    .isOnQuest 2768
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
@@ -207,6 +250,7 @@ step
     .complete -2846,1
     .complete -3527,2
     .mob Hydromancer Velratha
+    .isOnQuest 2846,3527
 step
     #label inside1
     .goto Tanaris,38.70,20.10
@@ -216,11 +260,13 @@ step
     .complete -2770,1
     .use 9240
     .mob Gahz'rilla
+    .isOnQuest 2770
 step << Rogue
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
     >>Open |cRXP_PICK_Spellbound War Chest|r. Loot |cRXP_LOOT_Talisman of Kazdor|r (The Talisman of Kazdor)
     .complete -80411,1
+    .isOnQuest 80411
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you leave Zul'Farrak: get what is still missing|r
@@ -232,53 +278,54 @@ step
     .mob Sandfury Shadowcaster
     .mob Sandfury Blood Drinker
     .mob Sandfury Witch Doctor
+    .isOnQuest 2865,3042
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
-    .turnin 2865 >>Turn in Scarab Shells
+    .turnin -2865 >>Turn in Scarab Shells
     .target Tran'rek
 step
     .goto Tanaris,51.41,28.75
     >>Talk to |cRXP_FRIENDLY_Trenton Lighthammer|r in Gadgetzan
-    .turnin 3042 >>Turn in Troll Temper
+    .turnin -3042 >>Turn in Troll Temper
     .target Trenton Lighthammer
 step
     .goto Tanaris,52.46,28.51
     >>Talk to |cRXP_FRIENDLY_Chief Engineer Bilgewhizzle|r in Gadgetzan
-    .turnin 2768 >>Turn in Divino-matic Rod
+    .turnin -2768 >>Turn in Divino-matic Rod
     .target Chief Engineer Bilgewhizzle
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .turnin -3527 >>Turn in The Prophecy of Mosh'aru
     .target Yeh'kinya
 step
     .goto Thousand Needles,78.14,77.12
     >>Talk to |cRXP_FRIENDLY_Wizzle Brassbolts|r in the Shimmering Flats
-    .turnin 2770 >>Turn in Gahz'rilla
+    .turnin -2770 >>Turn in Gahz'rilla
     .target Wizzle Brassbolts
 step
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 2846 >>Turn in Tiara of the Deep
+    .turnin -2846 >>Turn in Tiara of the Deep
     .target Tabetha
 step
     .goto Durotar,55.95,74.72
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin 2936 >>Turn in The Spider God
+    .turnin -2936 >>Turn in The Spider God
     .target Master Gadrin
 step
     .goto Mulgore,32.50,20.66
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
-    .turnin 96775 >>Turn in Zum'rah's Head
+    .turnin -96775 >>Turn in Zum'rah's Head
     .target Mazu'kon
 step << Rogue
     .goto Alterac Mountains,84.45,80.32
     >>Talk to |cRXP_FRIENDLY_Fahrad|r at Ravenholdt Manor, upstairs
-    .turnin 80411 >>Turn in The Talisman of Kazdor << Rogue
+    .turnin -80411 >>Turn in The Talisman of Kazdor << Rogue
     .target Fahrad
 step << Mage
     .goto Undercity,73.40,33.00
     >>Talk to |cRXP_FRIENDLY_Owen Thadd|r
-    .turnin 82084 >>Turn in A Lesson in Literacy << Mage
+    .turnin -82084 >>Turn in A Lesson in Literacy << Mage
     .target Owen Thadd

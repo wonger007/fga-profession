@@ -31,10 +31,15 @@ step
 step
     .goto Stormwind City,77.07,30.21
     >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
-    .turnin 343 >>Turn in Speaking of Fortitude
+    .turnin -343 >>Turn in Speaking of Fortitude
     .turnin -337,1 >>Turn in An Old History Book if you have it
+    .target Milton Sheaf
+step
+    .goto Stormwind City,77.07,30.21
+    >>Talk to |cRXP_FRIENDLY_Milton Sheaf|r in the Royal Library in Stormwind Keep
     .accept 344 >>Accept Brother Paxton
     .target Milton Sheaf
+    .isQuestTurnedIn 343
 step
     .goto Stormwind City,80.21,38.35
     >>Talk to |cRXP_FRIENDLY_Highlord Bolvar Fordragon|r in Stormwind Keep
@@ -51,11 +56,16 @@ step
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
-    .turnin 344 >>Turn in Brother Paxton
+    .turnin -344 >>Turn in Brother Paxton
     .turnin -347,1 >>Turn in Rethban Ore if you have it
+    .target Brother Paxton
+step
+    .goto Elwynn Forest,49.61,40.41
+    >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
     .accept 345 >>Accept Ink Supplies
     .target Brother Paxton
     *Ink Supplies: keep it, you turn it in when you go to Foreman Oslow in Redridge Mountains
+    .isQuestTurnedIn 344
 step
     .goto Elwynn Forest,49.61,40.41
     >>Talk to |cRXP_FRIENDLY_Brother Paxton|r at Northshire Abbey, in the library
@@ -66,13 +76,13 @@ step
 step
     .goto Stormwind City,55.04,54.16
     >>Talk to |cRXP_FRIENDLY_Brother Kristoff|r in Cathedral Square
-    .turnin 346 >>Turn in Return to Kristoff
+    .turnin -346 >>Turn in Return to Kristoff
     .target Brother Kristoff
     .isOnQuest 346
 step
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 98191 >>Turn in A Friend of the Family
+    .turnin -98191 >>Turn in A Friend of the Family
     .target Lord Grayson Shadowbreaker
     .isOnQuest 98191
 step
@@ -108,7 +118,7 @@ step
 step
     .goto Stormwind City,42.47,72.05
     >>Click |cRXP_PICK_Sealed Crate|r
-    .turnin 72 >>Turn in The Legend of Stalvan
+    .turnin -72 >>Turn in The Legend of Stalvan
     .isOnQuest 72
 step
     .goto Stormwind City,42.47,72.05
@@ -132,6 +142,6 @@ step
 step
     .goto Elwynn Forest,84.61,69.38
     >>Talk to |cRXP_FRIENDLY_Marshal Haggard|r
-    .turnin 74 >>Turn in The Legend of Stalvan
+    .turnin -74 >>Turn in The Legend of Stalvan
     .target Marshal Haggard
     .isOnQuest 74

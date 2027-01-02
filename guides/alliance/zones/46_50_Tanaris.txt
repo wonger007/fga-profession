@@ -51,18 +51,21 @@ step
 step
     .goto Tanaris,41.09,52.19
     >>Kill 10 |cRXP_ENEMY_Dunemaul Brute|r (The Dunemaul Compound)
-    .complete 5863,1
+    .complete -5863,1
     .mob Dunemaul Brute
+    .isOnQuest 5863
 step
     .goto Tanaris,38.53,54.74
     >>Kill 10 |cRXP_ENEMY_Dunemaul Enforcer|r (The Dunemaul Compound)
-    .complete 5863,2
+    .complete -5863,2
     .mob Dunemaul Enforcer
+    .isOnQuest 5863
 step
     .goto Tanaris,41.50,57.81
     >>Kill |cRXP_ENEMY_Gor'marok the Ravager|r (The Dunemaul Compound)
-    .complete 5863,3
+    .complete -5863,3
     .mob Gor'marok the Ravager
+    .isOnQuest 5863
 step
     .goto Tanaris,37.63,81.40
     >>Click |cRXP_PICK_Uldum Pedestal|r
@@ -78,13 +81,13 @@ step
 step
     .goto Tanaris,37.60,81.40
     >>Talk to |cRXP_FRIENDLY_Stone Watcher of Norgannon|r again (The Stone Watcher)
-    .complete 2954,1
+    .complete -2954,1
     .target Stone Watcher of Norgannon
     .isOnQuest 2954
 step
     .goto Tanaris,37.63,81.40
     >>Click |cRXP_PICK_Uldum Pedestal|r
-    .turnin 2954 >>Turn in The Stone Watcher
+    .turnin -2954 >>Turn in The Stone Watcher
     .isOnQuest 2954
 step
     .goto Tanaris,37.63,81.40
@@ -96,62 +99,84 @@ step
     .goto Tanaris,28.97,67.51
     >>Kill |cRXP_ENEMY_Thistleshrub Dew Collector|r. Loot |cRXP_LOOT_Laden Dew Gland|r (The Thirsty Goblin)
     >>Kill 8 |cRXP_ENEMY_Gnarled Thistleshrub|r (Thistleshrub Valley)
-    .complete 2605,1
-    .complete 3362,1
+    .complete -2605,1
+    .complete -3362,1
     .mob Thistleshrub Dew Collector
     .mob Gnarled Thistleshrub
+    .isOnQuest 2605,3362
 step
     .goto Tanaris,29.40,64.58
     >>Kill 8 |cRXP_ENEMY_Thistleshrub Rootshaper|r (Thistleshrub Valley)
-    .complete 3362,2
+    .complete -3362,2
     .mob Thistleshrub Rootshaper
+    .isOnQuest 3362
 step
     .goto Tanaris,29.48,60.51
     >>Talk to |cRXP_FRIENDLY_Tooga|r
     .accept 97540 >>Accept Oasis
-    .turnin 97540 >>Turn in Oasis
+    .target Tooga
+step
+    .goto Tanaris,29.48,60.51
+    >>Talk to |cRXP_FRIENDLY_Tooga|r
+    .turnin -97540 >>Turn in Oasis
+    .target Tooga
+step
+    .goto Tanaris,29.48,60.51
+    >>Talk to |cRXP_FRIENDLY_Tooga|r
     .accept 1560 >>Accept Tooga's Quest
     .target Tooga
 step
     .goto Tanaris,66.58,25.67
     >>Talk to |cRXP_FRIENDLY_Torta|r or do what the quest asks there (Tooga's Quest)
-    .complete 1560,1
+    .complete -1560,1
     .target Torta
+    .isOnQuest 1560
 step
     .goto Tanaris,66.58,25.67
     >>Talk to |cRXP_FRIENDLY_Torta|r
-    .turnin 1560 >>Turn in Tooga's Quest
+    .turnin -1560 >>Turn in Tooga's Quest
     .target Torta
 step
     .goto Tanaris,52.82,27.40
     >>Talk to |cRXP_FRIENDLY_Andi Lynn|r in Gadgetzan
-    .turnin 5863 >>Turn in The Dunemaul Compound
+    .turnin -5863 >>Turn in The Dunemaul Compound
     .target Andi Lynn
 step
     .goto Tanaris,51.81,28.66
     >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
-    .turnin 2605 >>Turn in The Thirsty Goblin
+    .turnin -2605 >>Turn in The Thirsty Goblin
+    .target Marin Noggenfogger
+step
+    .goto Tanaris,51.81,28.66
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
     .accept 2606 >>Accept In Good Taste
     .target Marin Noggenfogger
+    .isQuestTurnedIn 2605
 step
     .goto Tanaris,51.06,26.87
     >>Talk to |cRXP_FRIENDLY_Sprinkle|r in Gadgetzan
-    .turnin 2606 >>Turn in In Good Taste
+    .turnin -2606 >>Turn in In Good Taste
+    .target Sprinkle
+step
+    .goto Tanaris,51.06,26.87
+    >>Talk to |cRXP_FRIENDLY_Sprinkle|r in Gadgetzan
     .accept 2641 >>Accept Sprinkle's Secret Ingredient
     .target Sprinkle
+    .isQuestTurnedIn 2606
 step
     .goto The Barrens,62.50,38.54
     >>In Marvon Rivetseeker's workshop in Ratchet: Open |cRXP_PICK_Marvon's Chest|r. Loot |cRXP_LOOT_Stone Circle|r (The Stone Circle)
-    .complete 3444,1
+    .complete -3444,1
     .isOnQuest 3444
 step
     .goto The Hinterlands,41.01,59.79
     >>Open |cRXP_PICK_Violet Tragan|r. Loot |cRXP_LOOT_Violet Tragan|r (Sprinkle's Secret Ingredient)
-    .complete 2641,1
+    .complete -2641,1
+    .isOnQuest 2641
 step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3444 >>Turn in The Stone Circle
+    .turnin -3444 >>Turn in The Stone Circle
     .target Marvon Rivetseeker
     .isOnQuest 3444
 step
@@ -181,20 +206,34 @@ step
 step
     .goto Tanaris,51.06,26.87
     >>Talk to |cRXP_FRIENDLY_Sprinkle|r in Gadgetzan
-    .turnin 2641 >>Turn in Sprinkle's Secret Ingredient
+    .turnin -2641 >>Turn in Sprinkle's Secret Ingredient
+    .target Sprinkle
+step
+    .goto Tanaris,51.06,26.87
+    >>Talk to |cRXP_FRIENDLY_Sprinkle|r in Gadgetzan
     .accept 2661 >>Accept Delivery for Marin
     .target Sprinkle
+    .isQuestTurnedIn 2641
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
-    .turnin 3362 >>Turn in Thistleshrub Valley
+    .turnin -3362 >>Turn in Thistleshrub Valley
     .target Tran'rek
 step
     .goto Tanaris,51.81,28.66
     >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
-    .turnin 2661 >>Turn in Delivery for Marin
+    .turnin -2661 >>Turn in Delivery for Marin
+    .target Marin Noggenfogger
+step
+    .goto Tanaris,51.81,28.66
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
     .accept 2662 >>Accept Noggenfogger Elixir
-    .turnin 2662 >>Turn in Noggenfogger Elixir
+    .target Marin Noggenfogger
+    .isQuestTurnedIn 2661
+step
+    .goto Tanaris,51.81,28.66
+    >>Talk to |cRXP_FRIENDLY_Marin Noggenfogger|r in Gadgetzan
+    .turnin -2662 >>Turn in Noggenfogger Elixir
     .target Marin Noggenfogger
 step
     .goto Tanaris,53.82,29.07
@@ -203,13 +242,13 @@ step
 step
     .goto Tanaris,53.82,29.07
     >>Videre Elixir Used at Gravestone (Meet at the Grave)
-    .complete 3912,1
+    .complete -3912,1
     .use 11136
     .isOnQuest 3912
 step
     .goto Tanaris,53.92,23.33
     >>Talk to |cRXP_FRIENDLY_Gaeriyan|r
-    .turnin 3912 >>Turn in Meet at the Grave
+    .turnin -3912 >>Turn in Meet at the Grave
     .target Gaeriyan
     .isOnQuest 3912
 step
@@ -221,7 +260,7 @@ step
 step
     .goto Tanaris,53.81,29.06
     >>Click |cRXP_PICK_A Conspicuous Gravestone|r
-    .turnin 3913 >>Turn in A Grave Situation
+    .turnin -3913 >>Turn in A Grave Situation
     .isOnQuest 3913
 step
     .goto Tanaris,53.81,29.06
@@ -249,7 +288,7 @@ step
 step
     .goto Un'Goro Crater,48.39,82.02
     >>Kill |cRXP_ENEMY_Gorishi Worker|r, |cRXP_ENEMY_Gorishi Reaver|r or |cRXP_ENEMY_Gorishi Tunneler|r. Loot |cRXP_LOOT_Gorishi Scent Gland|r (Bungle in the Jungle)
-    .complete 4496,1
+    .complete -4496,1
     .mob Gorishi Worker
     .mob Gorishi Reaver
     .mob Gorishi Tunneler
@@ -257,12 +296,12 @@ step
 step
     .goto Un'Goro Crater,52.83,55.91
     >>Open |cRXP_PICK_Un'Goro Dirt Pile|r. Loot 5 |cRXP_LOOT_Un'Goro Soil|r (Bungle in the Jungle)
-    .complete 4496,2
+    .complete -4496,2
     .isOnQuest 4496
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
-    .turnin 4496 >>Turn in Bungle in the Jungle
+    .turnin -4496 >>Turn in Bungle in the Jungle
     .target Alchemist Pestlezugg
     .isOnQuest 4496
 step

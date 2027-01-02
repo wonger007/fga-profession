@@ -101,5 +101,5 @@ step
 step
     .goto Dun Morogh,45.89,49.39
     >>Talk to |cRXP_FRIENDLY_Ozzie Togglevolt|r in Kharanos
-    .turnin 2927 >>Turn in The Day After
+    .turnin -2927 >>Turn in The Day After
     .target Ozzie Togglevolt

@@ -21,10 +21,15 @@ step
 step
     .goto Badlands,3.36,48.06
     >>Talk to |cRXP_FRIENDLY_Thal'trak Proudtusk|r in Kargath
-    .turnin -3822,1 >>Turn in Krom'Grul if you have it
     .accept 3821 >>Accept Dreadmaul Rock
     .target Thal'trak Proudtusk
     *Dreadmaul Rock: keep it, you turn it in when you go to Sha'ni Proudtusk in Burning Steppes
+step
+    .goto Badlands,3.36,48.06
+    >>Talk to |cRXP_FRIENDLY_Thal'trak Proudtusk|r in Kargath
+    .turnin -3822,1 >>Turn in Krom'Grul if you have it
+    .target Thal'trak Proudtusk
+    .isOnQuest 3822
 step
     .goto Badlands,3.33,48.26
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r in Kargath
@@ -49,8 +54,8 @@ step
     .goto Badlands,81.88,49.46
     >>Kill |cRXP_ENEMY_Blacklash|r (elite, bring help). Loot |cRXP_LOOT_Blacklash's Bindings|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Broken Alliances)
     >>Kill |cRXP_ENEMY_Hematus|r (elite, bring help). Loot |cRXP_LOOT_Chains of Hematus|r. You need |cRXP_LOOT_Sign of the Earth|r for this, which the quest gives you (Broken Alliances)
-    .complete 793,1
-    .complete 793,2
+    .complete -793,1
+    .complete -793,2
     .use 4640
     .mob Blacklash
     .mob Hematus
@@ -58,7 +63,7 @@ step
 step
     .goto Badlands,2.91,45.60
     >>Talk to |cRXP_FRIENDLY_Gorn|r in Kargath, in the inn
-    .turnin 793 >>Turn in Broken Alliances
+    .turnin -793 >>Turn in Broken Alliances
     .target Gorn
     .isOnQuest 793
 step
@@ -88,6 +93,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .turnin -4133,1 >>Turn in Vivian Lagrave if you have it
     .turnin -4769,1 >>Turn in Vivian Lagrave and the Darkstone Tablet if you have it
+    .target Shadowmage Vivian Lagrave
+    .isOnQuest 4133,4769
+step
+    .goto Badlands,2.90,47.76
+    >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
     .accept 4134 >>Accept Lost Thunderbrew Recipe
     .target Shadowmage Vivian Lagrave
     *Lost Thunderbrew Recipe: done inside Blackrock Depths. Pick it up now, finish it with a group
@@ -139,7 +149,7 @@ step
 step
     .goto Badlands,25.95,44.87
     >>Talk to |cRXP_FRIENDLY_Lotwil Veriatus|r
-    .turnin 4062 >>Turn in The Rise of the Machines
+    .turnin -4062 >>Turn in The Rise of the Machines
     .target Lotwil Veriatus
     .isOnQuest 4062
 step

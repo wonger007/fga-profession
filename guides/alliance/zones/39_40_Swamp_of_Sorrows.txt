@@ -50,7 +50,7 @@ step
     .goto Swamp of Sorrows,74.77,46.71
     >>Open |cRXP_PICK_Atal'ai Tablet|r. Loot 10 |cRXP_LOOT_Atal'ai Tablet|r (Into The Temple of Atal'Hakkar)
     *Into The Temple of Atal'Hakkar: keep it, you turn it in when you go to Brohann Caskbelly in Stormwind City
-    .complete 1475,1
+    .complete -1475,1
     .isOnQuest 1475
 step
     .goto Swamp of Sorrows,93.25,36.51

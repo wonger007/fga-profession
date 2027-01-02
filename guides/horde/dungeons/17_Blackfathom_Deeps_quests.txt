@@ -18,86 +18,126 @@ step << Undead Paladin
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 91858 >>Turn in Diplomatic Incident << Undead Paladin
+    .turnin -91858 >>Turn in Diplomatic Incident << Undead Paladin
+    .target Trevan Rol
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .accept 91859 >>Accept A Curious Pair (level 18) << Undead Paladin
     .target Trevan Rol
+    .isQuestTurnedIn 91858
 step << Undead Paladin
     .goto Silverpine Forest,45.81,41.88
     >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r at the Sepulcher
-    .turnin 91859 >>Turn in A Curious Pair << Undead Paladin
+    .turnin -91859 >>Turn in A Curious Pair << Undead Paladin
+    .target Deathguard Baldren
+step << Undead Paladin
+    .goto Silverpine Forest,45.81,41.88
+    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r at the Sepulcher
     .accept 91860 >>Accept A Grim Fate (level 18) << Undead Paladin
     .target Deathguard Baldren
+    .isQuestTurnedIn 91859
 step << Undead Paladin
     .goto Silverpine Forest,65.02,34.10
     >>Go to |cRXP_PICK_Charred Remains|r and do what the quest asks (A Grim Fate)
-    .complete 91860,1
+    .complete -91860,1
+    .isOnQuest 91860
 step << Undead Paladin
     .goto Silverpine Forest,65.02,34.10
     >>Click |cRXP_PICK_Charred Remains|r
-    .turnin 91860 >>Turn in A Grim Fate << Undead Paladin
+    .turnin -91860 >>Turn in A Grim Fate << Undead Paladin
+step << Undead Paladin
+    .goto Silverpine Forest,65.02,34.10
+    >>Click |cRXP_PICK_Charred Remains|r
     .accept 91861 >>Accept Into Fenris Keep (level 18) << Undead Paladin
+    .isQuestTurnedIn 91860
 step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
-    .turnin 91861 >>Turn in Into Fenris Keep << Undead Paladin
+    .turnin -91861 >>Turn in Into Fenris Keep << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
     .accept 91862 >>Accept Lumina Windsinger (level 18) << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 91861
 step << Undead Paladin
     .goto Silverpine Forest,65.71,24.03
     >>Kill |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Savage|r or |cRXP_ENEMY_Rot Hide Bruiser|r. Loot |cRXP_LOOT_Fenris Isle Key|r (Lumina Windsinger)
-    .complete 91862,1
+    .complete -91862,1
     .mob Raging Rot Hide
     .mob Rot Hide Savage
     .mob Rot Hide Bruiser
+    .isOnQuest 91862
 step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
-    .turnin 91862 >>Turn in Lumina Windsinger << Undead Paladin
+    .turnin -91862 >>Turn in Lumina Windsinger << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,65.55,23.27
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
     .accept 96204 >>Accept The Windshaper's Wrath (level 18) << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 91862
 step << Undead Paladin
     .goto Silverpine Forest,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Windshaper's Wrath)
     +The Windshaper's Wrath: part 1 done
     .target Lumina Windsinger
+    .isOnQuest 96204
 step << Undead Paladin
     .goto Silverpine Forest,65.70,29.70
     >>Escort Lumina Windsinger to safety (The Windshaper's Wrath)
-    .complete 96204,1
-    .complete 96204,2
+    .complete -96204,1
+    .complete -96204,2
+    .isOnQuest 96204
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 96204 >>Turn in The Windshaper's Wrath << Undead Paladin
+    .turnin -96204 >>Turn in The Windshaper's Wrath << Undead Paladin
+    .target Lumina Windsinger
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
     .accept 95034 >>Accept The Debt (level 18) << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 96204
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r again (The Debt)
-    .complete 95034,1
+    .complete -95034,1
+    .target Lumina Windsinger
+    .isOnQuest 95034
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,40.99
+    >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
+    .turnin -95034 >>Turn in The Debt << Undead Paladin
     .target Lumina Windsinger
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 95034 >>Turn in The Debt << Undead Paladin
     .accept 95036 >>Accept A Moon-Kissed Blade (level 20) << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 95034
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
     .accept 1740 >>Accept The Orb of Soran'ruk (level 20) << Warlock
     .target Doan Karhan
-step << Undead Paladin
-    .goto Ashenvale,11.84,34.47
-    >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .accept 95042 >>Accept Seeking the Kor Gem (level 20) << Undead Paladin
-    .target Ulric Frostveil
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .accept 6563 >>Accept The Essence of Aku'Mai
     .accept 6921 >>Accept Amongst the Ruins (level 21)
     .target Je'neu Sancrea
+step << Undead Paladin
+    .goto Ashenvale,11.84,34.47
+    >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
+    .accept 95042 >>Accept Seeking the Kor Gem (level 20) << Undead Paladin
+    .target Ulric Frostveil
+    .isOnQuest 95036
 step
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help) until you get |cRXP_LOOT_Damp Note|r, then use it to start the quest
@@ -109,31 +149,38 @@ step << Undead Paladin
     .goto Ashenvale,13.55,12.06
     >>Kill |cRXP_ENEMY_Blackfathom Tide Priestess|r (elite, bring help). Loot |cRXP_LOOT_Corrupted Kor Gem|r (Seeking the Kor Gem)
     *Seeking the Kor Gem: outside the instance, before you go in. There is more of it inside
-    .complete 95042,1
+    .complete -95042,1
     .mob Blackfathom Tide Priestess
+    .isOnQuest 95042
 step
     .goto Ashenvale,13.45,12.56
     >>Open |cRXP_PICK_Sapphire of Aku'Mai|r. Loot 20 |cRXP_LOOT_Sapphire of Aku'Mai|r (The Essence of Aku'Mai)
     *The Essence of Aku'Mai: outside the instance, before you go in
-    .complete 6563,1
+    .complete -6563,1
+    .isOnQuest 6563
 step << Undead Paladin
     .goto Ashenvale,11.84,34.47
     >>Talk to |cRXP_FRIENDLY_Ulric Frostveil|r at Zoram'gar Outpost
-    .turnin 95042 >>Turn in Seeking the Kor Gem << Undead Paladin
+    .turnin -95042 >>Turn in Seeking the Kor Gem << Undead Paladin
     .target Ulric Frostveil
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
-    .turnin 6563 >>Turn in The Essence of Aku'Mai
-    .turnin 6564 >>Turn in Allegiance to the Old Gods
+    .turnin -6563 >>Turn in The Essence of Aku'Mai
+    .turnin -6564 >>Turn in Allegiance to the Old Gods
+    .target Je'neu Sancrea
+step
+    .goto Ashenvale,11.56,34.29
+    >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
     .accept 6565 >>Accept Allegiance to the Old Gods
     .target Je'neu Sancrea
+    .isQuestTurnedIn 6564
 step
     >>|cRXP_WARN_You now have every quest for Blackfathom Deeps that starts outside. If one isn't ticked, go back and get it|r
     .accept 6565,1 >>Allegiance to the Old Gods
-    .accept 6921,1 >>Amongst the Ruins
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
     .accept 95036,1 >>A Moon-Kissed Blade << Undead Paladin
+    .accept 6921,1 >>Amongst the Ruins
     *Next, outside the instance: A Moon-Kissed Blade << Undead Paladin
     +I have all the quests for Blackfathom Deeps
 step << Undead Paladin
@@ -141,14 +188,15 @@ step << Undead Paladin
     >>You got |cRXP_LOOT_Purified Kor Gem|r for turning in Seeking the Kor Gem (A Moon-Kissed Blade)
     >>Get |cRXP_LOOT_Trevan's Weapon Notes|r. Check the quest log for where (A Moon-Kissed Blade)
     *The arrow points to your next stop
-    .complete 95036,4
-    .complete 95036,1
+    .complete -95036,4
+    .complete -95036,1
+    .isOnQuest 95036
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you enter Blackfathom Deeps: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 6565,1 >>Allegiance to the Old Gods
-    .accept 6921,1 >>Amongst the Ruins
     .accept 1740,1 >>The Orb of Soran'ruk << Warlock
+    .accept 6921,1 >>Amongst the Ruins
     *You get these inside: Blackfathom Villainy, Baron Aquanis
     +Ready to enter Blackfathom Deeps
 step << Warlock
@@ -158,6 +206,7 @@ step << Warlock
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
+    .isOnQuest 1740
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Enter Blackfathom Deeps with a group|r
@@ -170,11 +219,13 @@ step
     >>Kill |cRXP_ENEMY_Lorgus Jett|r (Allegiance to the Old Gods)
     .complete -6565,1
     .mob Lorgus Jett
+    .isOnQuest 6565
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
     >>Open |cRXP_PICK_Fathom Stone|r. Loot |cRXP_LOOT_Fathom Core|r (Amongst the Ruins)
     .complete -6921,1
+    .isOnQuest 6921
 step
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Still inside Blackfathom Deeps|r
@@ -191,23 +242,25 @@ step
     >>Kill |cRXP_ENEMY_Twilight Lord Kelris|r. Loot |cRXP_LOOT_Head of Kelris|r (Blackfathom Villainy)
     .complete -6561,1
     .mob Twilight Lord Kelris
+    .isOnQuest 6561
 step << Warlock
     .goto Ashenvale,14.50,14.20
     >>|cRXP_WARN_Before you leave Blackfathom Deeps: get what is still missing|r
     >>Kill |cRXP_ENEMY_Twilight Acolyte|r. Loot 3 |cRXP_LOOT_Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,1
     .mob Twilight Acolyte
+    .isOnQuest 1740
 step
     .goto Ashenvale,11.56,34.29
     >>Talk to |cRXP_FRIENDLY_Je'neu Sancrea|r at Zoram'gar Outpost
-    .turnin 6565 >>Turn in Allegiance to the Old Gods
-    .turnin 6921 >>Turn in Amongst the Ruins
-    .turnin 6922 >>Turn in Baron Aquanis
+    .turnin -6565 >>Turn in Allegiance to the Old Gods
+    .turnin -6921 >>Turn in Amongst the Ruins
+    .turnin -6922 >>Turn in Baron Aquanis
     .target Je'neu Sancrea
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .turnin 6561 >>Turn in Blackfathom Villainy
+    .turnin -6561 >>Turn in Blackfathom Villainy
     .target Bashana Runetotem
 step << Undead Paladin
     .goto Westfall,42.50,71.70
@@ -220,6 +273,7 @@ step << Undead Paladin
     >>Kill |cRXP_ENEMY_Goblin Woodcarver|r. Loot |cRXP_LOOT_Whitestone Oak Lumber|r (A Moon-Kissed Blade)
     .complete -95036,2
     .mob Goblin Woodcarver
+    .isOnQuest 95036
 step << Undead Paladin/Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you enter Shadowfang Keep: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -238,58 +292,78 @@ step << Undead Paladin
     >>|cRXP_WARN_Enter Shadowfang Keep with a group|r
     >>Open |cRXP_PICK_Enchanted Silver Ingot|r. Loot |cRXP_LOOT_Enchanted Silver Ingot|r (A Moon-Kissed Blade)
     .complete -95036,3
+    .isOnQuest 95036
 step << Warlock
     .goto Silverpine Forest,44.80,67.80
     >>|cRXP_WARN_Before you leave Shadowfang Keep: get what is still missing|r
     >>Kill |cRXP_ENEMY_Shadowfang Darksoul|r. Loot |cRXP_LOOT_Large Soran'ruk Fragment|r (The Orb of Soran'ruk)
     .complete -1740,2
     .mob Shadowfang Darksoul
+    .isOnQuest 1740
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
+    .turnin -95036 >>Turn in A Moon-Kissed Blade << Undead Paladin
+    .target Trevan Rol
+step << Undead Paladin
+    .goto Silverpine Forest,43.40,41.10
+    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
     .accept 95111 >>Accept An Underrated Talent (level 20) << Undead Paladin
     .target Trevan Rol
+    .isQuestTurnedIn 95036
 step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95111 >>Turn in An Underrated Talent << Undead Paladin
+    .turnin -95111 >>Turn in An Underrated Talent << Undead Paladin
+    .target Ott
+step << Undead Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
     .accept 95125 >>Accept Ott's Masterwork (level 20) << Undead Paladin
     .target Ott
+    .isQuestTurnedIn 95111
 step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r again (Ott's Masterwork)
-    .complete 95125,1
+    .complete -95125,1
+    .target Ott
+    .isOnQuest 95125
+step << Undead Paladin
+    .goto Hillsbrad Foothills,60.43,26.18
+    >>Talk to |cRXP_FRIENDLY_Ott|r
+    .turnin -95125 >>Turn in Ott's Masterwork << Undead Paladin
     .target Ott
 step << Undead Paladin
     .goto Hillsbrad Foothills,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95125 >>Turn in Ott's Masterwork << Undead Paladin
     .accept 95126 >>Accept The Moonsilver Blade (level 20) << Undead Paladin
     .target Ott
+    .isQuestTurnedIn 95125
 step << Undead Paladin
     .goto Silverpine Forest,43.40,41.10
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r at the Sepulcher, in the inn
-    .turnin 95126 >>Turn in The Moonsilver Blade << Undead Paladin
+    .turnin -95126 >>Turn in The Moonsilver Blade << Undead Paladin
     .target Trevan Rol
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
     .accept 95140 >>Accept Old Fire-Eye (level 20) << Undead Paladin
     .target Lumina Windsinger
+    .isQuestTurnedIn 95126
 step << Undead Paladin
     .goto Silverpine Forest,49.22,86.54
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r (elite, bring help) (Old Fire-Eye)
-    .complete 95140,1
-    .complete 95140,2
+    .complete -95140,1
+    .complete -95140,2
     .mob Old Fire-Eye
+    .isOnQuest 95140
 step << Undead Paladin
     .goto Silverpine Forest,43.40,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r at the Sepulcher, in or next to the inn
-    .turnin 95140 >>Turn in Old Fire-Eye << Undead Paladin
+    .turnin -95140 >>Turn in Old Fire-Eye << Undead Paladin
     .target Lumina Windsinger
 step << Warlock
     .goto The Barrens,49.31,57.21
     >>Talk to |cRXP_FRIENDLY_Doan Karhan|r
-    .turnin 1740 >>Turn in The Orb of Soran'ruk << Warlock
+    .turnin -1740 >>Turn in The Orb of Soran'ruk << Warlock
     .target Doan Karhan

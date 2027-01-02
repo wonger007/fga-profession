@@ -79,7 +79,7 @@ step
 step
     .goto Stormwind City,51.49,69.38
     >>Talk to |cRXP_FRIENDLY_Warden Thelwater|r at the Stockade
-    .turnin 389 >>Turn in Bazil Thredd
+    .turnin -389 >>Turn in Bazil Thredd
     .target Warden Thelwater
     .isOnQuest 389
 step
@@ -110,7 +110,12 @@ step
 step
     .goto Elwynn Forest,65.22,69.71
     >>Talk to |cRXP_FRIENDLY_Theocritus|r in the Tower of Azora, on the top floor
-    .turnin -178,1 >>Turn in Theocritus' Retrieval if you have it
     .accept 94 >>Accept A Watchful Eye
     .target Theocritus
     *A Watchful Eye: keep it, you turn it in when you go to Old Lion Statue in Redridge Mountains
+step
+    .goto Elwynn Forest,65.22,69.71
+    >>Talk to |cRXP_FRIENDLY_Theocritus|r in the Tower of Azora, on the top floor
+    .turnin -178,1 >>Turn in Theocritus' Retrieval if you have it
+    .target Theocritus
+    .isOnQuest 178

@@ -33,7 +33,7 @@ step
 step
     .goto Undercity,49.04,70.80
     >>Talk to |cRXP_FRIENDLY_Thersa Windsong|r
-    .turnin 3569 >>Turn in Seeping Corruption
+    .turnin -3569 >>Turn in Seeping Corruption
     .target Thersa Windsong
     .isOnQuest 3569
 step
@@ -45,16 +45,21 @@ step
 step
     .goto Undercity,48.71,71.39
     >>Talk to |cRXP_FRIENDLY_Chemist Cuely|r
-    .turnin 3570 >>Turn in Seeping Corruption
+    .turnin -3570 >>Turn in Seeping Corruption
     .target Chemist Cuely
     .isOnQuest 3570
 step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
-    .turnin -3542,1 >>Turn in Delivery to Andron Gant if you have it
     .accept 91734 >>Accept Remote Contact
     .target Andron Gant
     *Remote Contact: keep it, you turn it in when you go to Jediga in Azshara
+step
+    .goto Undercity,54.81,76.33
+    >>Talk to |cRXP_FRIENDLY_Andron Gant|r
+    .turnin -3542,1 >>Turn in Delivery to Andron Gant if you have it
+    .target Andron Gant
+    .isOnQuest 3542
 step
     .goto Undercity,54.81,76.33
     >>Talk to |cRXP_FRIENDLY_Andron Gant|r
@@ -94,7 +99,7 @@ step
 step
     .goto Undercity,67.60,44.16
     >>Talk to |cRXP_FRIENDLY_Jeremiah Payson|r
-    .turnin 5049 >>Turn in The Jeremiah Blues
+    .turnin -5049 >>Turn in The Jeremiah Blues
     .target Jeremiah Payson
     .isOnQuest 5049
 step
@@ -107,7 +112,7 @@ step
 step
     .goto Tirisfal Glades,83.13,68.94
     >>Talk to |cRXP_FRIENDLY_High Executor Derrington|r at the Bulwark
-    .turnin 5094 >>Turn in A Call to Arms: The Plaguelands!
+    .turnin -5094 >>Turn in A Call to Arms: The Plaguelands!
     .turnin -5093,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .turnin -5095,1 >>Turn in A Call to Arms: The Plaguelands! if you have it
     .target High Executor Derrington

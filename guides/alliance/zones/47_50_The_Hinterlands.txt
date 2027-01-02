@@ -20,9 +20,14 @@ step
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
     .accept 86620 >>Accept Fledgling Rescue
     .target Gryphon Master Talonaxe
+step
+    .goto The Hinterlands,9.75,44.47
+    >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin -2993,1 >>Turn in Return to the Hinterlands if you have it
+    .target Gryphon Master Talonaxe
+    .isOnQuest 2993
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
@@ -38,17 +43,18 @@ step
 step
     .goto The Hinterlands,13.52,42.60
     >>In Wildhammer Keep: Open |cRXP_PICK_Diplomatic Satchel|r. Loot |cRXP_LOOT_Diplomatic Satchel|r (Treaty Obligations)
-    .complete 86615,1
+    .complete -86615,1
+    .isOnQuest 86615
 step
     .goto The Hinterlands,53.38,67.11
     >>Go to |cRXP_PICK_Sharpbeak's Cage|r and do what the quest asks (Saving Sharpbeak)
-    .complete 2994,1
+    .complete -2994,1
     .isOnQuest 2994
 step
     .goto The Hinterlands,57.58,86.79
     >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
     *The Ancient Egg: keep it, you turn it in when you go to Yeh'kinya in Tanaris
-    .complete 4787,1
+    .complete -4787,1
     .isOnQuest 4787
 step
     .goto The Hinterlands,33.75,75.21
@@ -59,20 +65,21 @@ step
 step
     .goto The Hinterlands,16.96,51.23
     >>Open |cRXP_PICK_Lost Gryphon Egg|r. Loot 6 |cRXP_LOOT_Lost Gryphon Egg|r (Fledgling Rescue)
-    .complete 86620,1
+    .complete -86620,1
+    .isOnQuest 86620
 step
     .goto The Hinterlands,11.84,46.70
     >>Talk to |cRXP_FRIENDLY_Tove Redstone|r in Aerie Peak
-    .turnin 86615 >>Turn in Treaty Obligations
+    .turnin -86615 >>Turn in Treaty Obligations
     .target Tove Redstone
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 86620 >>Turn in Fledgling Rescue
+    .turnin -86620 >>Turn in Fledgling Rescue
     .target Gryphon Master Talonaxe
 step
     .goto The Hinterlands,9.75,44.47
     >>Talk to |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 2994 >>Turn in Saving Sharpbeak
+    .turnin -2994 >>Turn in Saving Sharpbeak
     .target Gryphon Master Talonaxe
     .isOnQuest 2994

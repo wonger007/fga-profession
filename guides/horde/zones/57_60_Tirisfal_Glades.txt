@@ -30,10 +30,15 @@ step
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin -2938,1 >>Turn in Venom to the Undercity if you have it
     .accept 95926 >>Accept The Dark Crystal
     .target Master Apothecary Faranell
     *The Dark Crystal: done inside The Shaper's Terrace. Pick it up now, finish it with a group
+step
+    .goto Undercity,48.82,69.28
+    >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
+    .turnin -2938,1 >>Turn in Venom to the Undercity if you have it
+    .target Master Apothecary Faranell
+    .isOnQuest 2938
 step
     .goto Undercity,50.14,67.97
     >>Talk to |cRXP_FRIENDLY_Apothecary Zinge|r in the Apothecarium
@@ -57,7 +62,7 @@ step
 step
     .goto Undercity,69.79,43.16
     >>Talk to |cRXP_FRIENDLY_Royal Overseer Bauhaus|r
-    .turnin 97006 >>Turn in Notarized Claim
+    .turnin -97006 >>Turn in Notarized Claim
     .target Royal Overseer Bauhaus
     .isOnQuest 97006
 step
@@ -69,6 +74,6 @@ step
 step
     .goto Undercity,54.70,38.76
     >>Talk to |cRXP_FRIENDLY_Abigail Sawyer|r
-    .turnin 97007 >>Turn in Wood Remains
+    .turnin -97007 >>Turn in Wood Remains
     .target Abigail Sawyer
     .isOnQuest 97007

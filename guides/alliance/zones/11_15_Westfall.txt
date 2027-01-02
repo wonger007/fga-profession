@@ -304,10 +304,8 @@ step
     .turnin -132,1 >>Turn in The Defias Brotherhood if you have it
     .turnin -141,1 >>Turn in The Defias Brotherhood if you have it
     .turnin -143,1 >>Turn in Messenger to Westfall if you have it
-    .accept 65 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
-    *The Defias Brotherhood: keep it, you turn it in when you go to Wiley the Black in Redridge Mountains
-    *The Defias Brotherhood: needed for quests in The Deadmines
+    .isOnQuest 132,141,143
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
@@ -317,6 +315,13 @@ step
     *Only if you have done The Defias Brotherhood (141, starts in Stormwind City)
     .isQuestTurnedIn 141
     .maxlevel 24
+step
+    .goto Westfall,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor
+    .accept 65 >>Accept The Defias Brotherhood
+    .target Gryan Stoutmantle
+    *The Defias Brotherhood: keep it, you turn it in when you go to Wiley the Black in Redridge Mountains
+    *The Defias Brotherhood: needed for quests in The Deadmines
 step
     .goto Westfall,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r in Sentinel Hill, at the stone tower, on the ground floor

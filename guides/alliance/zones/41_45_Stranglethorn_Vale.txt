@@ -27,10 +27,15 @@ step
 step
     .goto Stranglethorn Vale,27.78,77.07
     >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r in Booty Bay
-    .turnin -2874,1 >>Turn in Deliver to MacKinley if you have it
     .accept 2872 >>Accept Stoley's Debt
     .target "Sea Wolf" MacKinley
     *Stoley's Debt: keep it, you turn it in when you go to Stoley in Tanaris
+step
+    .goto Stranglethorn Vale,27.78,77.07
+    >>Talk to |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r in Booty Bay
+    .turnin -2874,1 >>Turn in Deliver to MacKinley if you have it
+    .target "Sea Wolf" MacKinley
+    .isOnQuest 2874
 step
     .goto Stranglethorn Vale,27.61,76.74
     >>Talk to |cRXP_FRIENDLY_Fin Fizracket|r in Booty Bay

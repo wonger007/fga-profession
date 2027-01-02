@@ -32,7 +32,7 @@ step
 step
     .goto Swamp of Sorrows,83.76,80.41
     >>Talk to |cRXP_FRIENDLY_Katar|r
-    .turnin 1422 >>Turn in Threat From the Sea
+    .turnin -1422 >>Turn in Threat From the Sea
     .target Katar
     .isOnQuest 1422
 step
@@ -148,14 +148,20 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (Fall From Grace)
-    .complete 2784,1
+    .complete -2784,1
+    .target Fallen Hero of the Horde
+    .isOnQuest 2784
+step
+    .goto Swamp of Sorrows,34.29,66.14
+    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
+    .turnin -2784 >>Turn in Fall From Grace
     .target Fallen Hero of the Horde
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 2784 >>Turn in Fall From Grace
     .accept 2621 >>Accept The Disgraced One
     .target Fallen Hero of the Horde
+    .isQuestTurnedIn 2784
 step
     .goto Swamp of Sorrows,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r in Stonard, upstairs
@@ -174,11 +180,16 @@ step
     .goto Swamp of Sorrows,47.79,54.94
     >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard, upstairs
     .turnin -87451,1 >>Turn in Memories of Rockard if you have it
-    .turnin 2621 >>Turn in The Disgraced One
+    .turnin -2621 >>Turn in The Disgraced One
+    .target Dispatch Commander Ruag
+step
+    .goto Swamp of Sorrows,47.79,54.94
+    >>Talk to |cRXP_FRIENDLY_Dispatch Commander Ruag|r in Stonard, upstairs
     .accept 2622 >>Accept The Missing Orders
     .target Dispatch Commander Ruag
+    .isQuestTurnedIn 2621
 step
     .goto Swamp of Sorrows,44.97,57.37
     >>Talk to |cRXP_FRIENDLY_Bengor|r in Stonard, in the inn
-    .turnin 2622 >>Turn in The Missing Orders
+    .turnin -2622 >>Turn in The Missing Orders
     .target Bengor

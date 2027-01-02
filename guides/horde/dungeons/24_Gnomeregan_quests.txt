@@ -7,7 +7,7 @@
 #displayname Gnomeregan (from level 24)
 
 step
-    .goto Orgrimmar,75.99,25.41
+    .goto Orgrimmar,75.49,25.36
     >>|cRXP_WARN_The quests for Gnomeregan, and those before them, open between level 24 and 28. This guide picks them all up before you go in, so at level 28 one trip does the most|r
     *Bring Silver Bar for Nogg's Ring Redo
     *Bring Moss Agate for Nogg's Ring Redo
@@ -15,37 +15,43 @@ step
     *Bring 3 silver for The Sparklematic 5200!
     +Start collecting the quests
 step
-    .goto Orgrimmar,75.99,25.41
-    >>Talk to |cRXP_FRIENDLY_Nogg|r
-    .accept 2841 >>Accept Rig Wars (level 25)
-    .target Nogg
-step
     .goto Orgrimmar,75.49,25.36
     >>Talk to |cRXP_FRIENDLY_Sovik|r
     .accept 2842 >>Accept Chief Engineer Scooty
     .target Sovik
 step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
+    .accept 2841 >>Accept Rig Wars (level 25)
+    .target Nogg
+step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
-    .turnin 2842 >>Turn in Chief Engineer Scooty
-    .accept 2843 >>Accept Gnomer-gooooone!
+    .turnin -2842 >>Turn in Chief Engineer Scooty
     .target Scooty
 step
     .goto Stranglethorn Vale,27.60,77.48
+    >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
+    .accept 2843 >>Accept Gnomer-gooooone!
+    .target Scooty
+    .isQuestTurnedIn 2842
+step
+    .goto Stranglethorn Vale,27.60,77.48
     >>|cRXP_WARN_You now have every quest for Gnomeregan that starts outside. If one isn't ticked, go back and get it|r
-    .accept 2841,1 >>Rig Wars
     .accept 2843,1 >>Gnomer-gooooone!
+    .accept 2841,1 >>Rig Wars
     *Next, outside the instance: Gnomer-gooooone!
     +I have all the quests for Gnomeregan
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r again (Gnomer-gooooone!)
-    .complete 2843,1
+    .complete -2843,1
     .target Scooty
+    .isOnQuest 2843
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
-    .turnin 2843 >>Turn in Gnomer-gooooone!
+    .turnin -2843 >>Turn in Gnomer-gooooone!
     .target Scooty
 step
     .goto Dun Morogh,24.30,39.80
@@ -71,8 +77,13 @@ step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
-    .turnin 2945 >>Turn in Grime-Encrusted Ring
+    .turnin -2945 >>Turn in Grime-Encrusted Ring
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2949 >>Accept Return of the Ring (level 28)
+    .isQuestTurnedIn 2945
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -81,13 +92,23 @@ step
     .mob Caverndeep Burrower
     .mob Caverndeep Ambusher
     .mob Caverndeep Invader
+    .isOnQuest 2951
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Click |cRXP_PICK_The Sparklematic 5200|r
-    .turnin 2951 >>Turn in The Sparklematic 5200!
+    .turnin -2951 >>Turn in The Sparklematic 5200!
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
     .accept 2952 >>Accept The Sparklematic 5200! (level 25)
-    .turnin 2952 >>Turn in The Sparklematic 5200!
+    .isQuestTurnedIn 2951,4601,4602
+step
+    .goto Dun Morogh,24.30,39.80
+    >>|cRXP_WARN_Still inside Gnomeregan|r
+    >>Click |cRXP_PICK_The Sparklematic 5200|r
+    .turnin -2952 >>Turn in The Sparklematic 5200!
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
@@ -99,6 +120,7 @@ step
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Kernobee Rescue (A Fine Mess)
     .complete -2904,1
+    .isOnQuest 2904
 step
     #completewith next
     .goto Dun Morogh,24.30,39.80
@@ -112,33 +134,41 @@ step
     >>Kill |cRXP_ENEMY_Mekgineer Thermaplugg|r. Loot |cRXP_LOOT_Thermaplugg's Safe Combination|r (Rig Wars)
     .complete -2841,2
     .mob Mekgineer Thermaplugg
+    .isOnQuest 2841
 step
     .goto Dun Morogh,24.30,39.80
     >>|cRXP_WARN_Still inside Gnomeregan|r
     >>Open |cRXP_PICK_Thermaplugg's Safe|r. Loot |cRXP_LOOT_Rig Blueprints|r (Rig Wars)
     .complete -2841,1
+    .isOnQuest 2841
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
-    .turnin 2904 >>Turn in A Fine Mess
+    .turnin -2904 >>Turn in A Fine Mess
     .target Scooty
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
-    .turnin 2841 >>Turn in Rig Wars
-    .turnin 2949 >>Turn in Return of the Ring
+    .turnin -2841 >>Turn in Rig Wars
+    .turnin -2949 >>Turn in Return of the Ring
+    .target Nogg
+step
+    .goto Orgrimmar,75.99,25.41
+    >>Talk to |cRXP_FRIENDLY_Nogg|r
     .accept 2950 >>Accept Nogg's Ring Redo (level 28)
     .target Nogg
     *Nogg's Ring Redo: you also need 30 silver
+    .isQuestTurnedIn 2949
 step
     .goto Orgrimmar,75.99,25.41
     >>Bring |cRXP_LOOT_Moss Agate|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
     >>Bring |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Nogg's Ring Redo)
     *The arrow points to your next stop
-    .complete 2950,2
-    .complete 2950,1
+    .complete -2950,2
+    .complete -2950,1
+    .isOnQuest 2950
 step
     .goto Orgrimmar,75.99,25.41
     >>Talk to |cRXP_FRIENDLY_Nogg|r
-    .turnin 2950 >>Turn in Nogg's Ring Redo
+    .turnin -2950 >>Turn in Nogg's Ring Redo
     .target Nogg

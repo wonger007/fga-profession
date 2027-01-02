@@ -23,6 +23,7 @@ step
     >>Kill |cRXP_ENEMY_The Baron|r. Loot |cRXP_LOOT_Head of the Baron|r (Abominable Creatures)
     .complete -95250,1
     .mob The Baron
+    .isOnQuest 95250
 step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
@@ -51,25 +52,26 @@ step
     .goto Undercity,72.41,11.37
     >>|cRXP_WARN_Still inside Ruins of Lordaeron|r
     >>Talk to |cRXP_FRIENDLY_Captain Truman|r
-    .turnin 95250 >>Turn in Abominable Creatures
+    .turnin -95250 >>Turn in Abominable Creatures
     .target Captain Truman
 step
     .goto Stormwind City,68.00,28.90
     >>You already carry |cRXP_LOOT_Bloodied Insignia|r (Bloodied Insignia)
     *The arrow points to your next stop
-    .complete 95195,1
+    .complete -95195,1
+    .isOnQuest 95195
 step
     .goto Stormwind City,68.00,28.90
     >>Talk to |cRXP_FRIENDLY_Lady Dena Kennedy|r
-    .turnin 95189 >>Turn in Crest of Lordaeron
+    .turnin -95189 >>Turn in Crest of Lordaeron
     .target Lady Dena Kennedy
 step
     .goto Stormwind City,56.31,53.99
     >>Talk to |cRXP_FRIENDLY_Orphan Matron Nightingale|r in the Cathedral District
-    .turnin 92415 >>Turn in Remember That I Love You
+    .turnin -92415 >>Turn in Remember That I Love You
     .target Orphan Matron Nightingale
 step
     .goto Stormwind City,69.17,82.72
     >>Talk to |cRXP_FRIENDLY_General Marcus Jonathan|r
-    .turnin 95195 >>Turn in Bloodied Insignia
+    .turnin -95195 >>Turn in Bloodied Insignia
     .target General Marcus Jonathan

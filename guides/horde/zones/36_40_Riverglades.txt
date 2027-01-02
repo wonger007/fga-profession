@@ -34,13 +34,14 @@ step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .turnin -96107,1 >>Turn in Feathers for Fletching
-    .turnin 96103 >>Turn in A Feast for Buzzards
+    .turnin -96103 >>Turn in A Feast for Buzzards
     .target Neza Bloodsnout
 step
     .goto 2548,60.46,47.86
     >>Talk to |cRXP_FRIENDLY_Neza Bloodsnout|r in Rog'mar
     .accept 96104 >>Accept Song of the Strider
     .target Neza Bloodsnout
+    .isQuestTurnedIn 96103
     .maxlevel 48
 step
     .goto 2548,60.46,47.86
@@ -88,6 +89,11 @@ step
     .turnin -95144,1 >>Turn in Overseas Delivery if you have it
     .turnin -95327,1 >>Turn in All's Well That Ends Well if you have it
     .turnin -95472,1 >>Turn in Consolation Prize if you have it
+    .target Friz Frazzlespark
+    .isOnQuest 94895,94930,95144,95327,95472
+step
+    .goto 2548,77.10,52.90
+    >>Talk to |cRXP_FRIENDLY_Friz Frazzlespark|r in Powderfuse Port
     .accept 95062 >>Accept Frazzlespark's Crate
     .target Friz Frazzlespark
 step
@@ -323,7 +329,7 @@ step
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin 95062 >>Turn in Frazzlespark's Crate
+    .turnin -95062 >>Turn in Frazzlespark's Crate
     .turnin -93786,1 >>Turn in A Message in Blood
     .turnin -93787,1 >>Turn in Food for the Taking
     .target Krom'rosh
@@ -468,13 +474,14 @@ step
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
-    .turnin 95260 >>Turn in Terrors From the Deep
+    .turnin -95260 >>Turn in Terrors From the Deep
     .target Argo Brinewhistle
 step
     .goto 2548,79.95,52.49
     >>Talk to |cRXP_FRIENDLY_Argo Brinewhistle|r in Powderfuse Port
     .accept 95261 >>Accept It Takes Guts
     .target Argo Brinewhistle
+    .isQuestTurnedIn 95260
     .maxlevel 52
 step
     .goto 2548,60.46,47.86

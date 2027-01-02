@@ -30,20 +30,21 @@ step
 step
     .goto Un'Goro Crater,59.91,30.32
     >>Kill |cRXP_ENEMY_Tar Creeper|r or |cRXP_ENEMY_Tar Beast|r. Loot 12 |cRXP_LOOT_Super Sticky Tar|r (Super Sticky)
-    .complete 4504,1
+    .complete -4504,1
     .mob Tar Creeper
     .mob Tar Beast
+    .isOnQuest 4504
 step
     .goto Un'Goro Crater,43.85,81.39
     >>Kill |cRXP_ENEMY_Gorishi Hive Queen|r. Loot |cRXP_LOOT_Gorishi Queen Brain|r. You need |cRXP_LOOT_Gorishi Queen Lure|r for this, which the quest gives you (Pawn Captures Queen)
-    .complete 4507,1
+    .complete -4507,1
     .use 11833
     .mob Gorishi Hive Queen
     .isOnQuest 4507
 step
     .goto Tanaris,50.89,26.96
     >>Talk to |cRXP_FRIENDLY_Alchemist Pestlezugg|r in Gadgetzan
-    .turnin 4507 >>Turn in Pawn Captures Queen
+    .turnin -4507 >>Turn in Pawn Captures Queen
     .target Alchemist Pestlezugg
     .isOnQuest 4507
 step
@@ -56,7 +57,7 @@ step
 step
     .goto Tanaris,51.57,26.76
     >>Talk to |cRXP_FRIENDLY_Tran'rek|r in Gadgetzan
-    .turnin 4504 >>Turn in Super Sticky
+    .turnin -4504 >>Turn in Super Sticky
     .target Tran'rek
 step
     .goto Tanaris,51.46,28.81
@@ -92,11 +93,12 @@ step
 step
     .goto Feralas,57.31,77.35
     >>Open |cRXP_PICK_Hippogryph Egg|r. Loot |cRXP_LOOT_Hippogryph Egg|r (The Super Egg-O-Matic)
-    .complete 2741,1
+    .complete -2741,1
+    .isOnQuest 2741
 step
     .goto Tanaris,52.39,26.97
     >>Click |cRXP_PICK_Egg-O-Matic|r
-    .turnin 2741 >>Turn in The Super Egg-O-Matic
+    .turnin -2741 >>Turn in The Super Egg-O-Matic
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
@@ -120,7 +122,7 @@ step
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 8181 >>Turn in Confront Yeh'kinya
+    .turnin -8181 >>Turn in Confront Yeh'kinya
     .target Yeh'kinya
     .isOnQuest 8181
 step
@@ -137,4 +139,4 @@ step
 step
     .goto Tanaris,59.26,91.57
     >>Click |cRXP_PICK_Access Hatch|r
-    .turnin 84135 >>Turn in Beach Bot
+    .turnin -84135 >>Turn in Beach Bot

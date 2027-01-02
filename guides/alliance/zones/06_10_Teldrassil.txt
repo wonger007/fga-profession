@@ -85,7 +85,11 @@ step
 step
     .goto Teldrassil,37.54,36.81
     >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
-    .turnin 99046 >>Turn in The Lost Runner
+    .turnin -99046 >>Turn in The Lost Runner
+    .target Sentinel Eralya Leafshadow
+step
+    .goto Teldrassil,37.54,36.81
+    >>Talk to |cRXP_FRIENDLY_Sentinel Eralya Leafshadow|r
     .accept 99047 >>Accept Not Dead Yet
     .target Sentinel Eralya Leafshadow
 step
@@ -127,13 +131,14 @@ step
 step
     .goto Teldrassil,55.29,56.82
     >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
-    .turnin 99047 >>Turn in Not Dead Yet
+    .turnin -99047 >>Turn in Not Dead Yet
     .target Byancie
 step
     .goto Teldrassil,55.29,56.82
     >>Talk to |cRXP_FRIENDLY_Byancie|r in Dolanaar
     .accept 99050 >>Accept The Great Tree Provides
     .target Byancie
+    .isQuestTurnedIn 99047
     .maxlevel 15
 step
     .goto Teldrassil,55.56,56.75
@@ -235,7 +240,11 @@ step
 step
     .goto Darnassus,28.94,45.80
     >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
-    .turnin 98391 >>Turn in The Sisterhood of Elune
+    .turnin -98391 >>Turn in The Sisterhood of Elune
+    .target Sister Aquinne
+step
+    .goto Darnassus,28.94,45.80
+    >>Talk to |cRXP_FRIENDLY_Sister Aquinne|r
     .accept 2519 >>Accept The Temple of the Moon
     .target Sister Aquinne
 step
@@ -253,13 +262,13 @@ step
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 931 >>Turn in The Shimmering Frond
+    .turnin -931 >>Turn in The Shimmering Frond
     .target Denalan
     .isOnQuest 931
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 930 >>Turn in The Glowing Fruit
+    .turnin -930 >>Turn in The Glowing Fruit
     .target Denalan
     .isOnQuest 930
 step
@@ -283,7 +292,7 @@ step
 step
     .goto Teldrassil,60.75,68.56
     >>Click |cRXP_PICK_Sprouted Frond|r
-    .turnin 2399 >>Turn in The Sprouted Fronds
+    .turnin -2399 >>Turn in The Sprouted Fronds
     .isOnQuest 2399
 step
     .goto Teldrassil,53.76,75.12
@@ -376,7 +385,7 @@ step
 step
     .goto Darnassus,36.65,85.93
     >>Talk to |cRXP_FRIENDLY_Priestess A'moora|r in the Temple of the Moon
-    .turnin 2519 >>Turn in The Temple of the Moon
+    .turnin -2519 >>Turn in The Temple of the Moon
     .target Priestess A'moora
 step
     .goto Darnassus,36.65,85.93
@@ -564,14 +573,23 @@ step << NightElf
 step << NightElf
     .goto Teldrassil,56.26,92.44
     >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r in Rut'theran Village
-    .turnin 6344 >>Turn in Nessa Shadowsong << NightElf
+    .turnin -6344 >>Turn in Nessa Shadowsong << NightElf
     .turnin -6343,1 >>Turn in Return to Nessa if you have it << NightElf
+    .target Nessa Shadowsong
+step << NightElf
+    .goto Teldrassil,56.26,92.44
+    >>Talk to |cRXP_FRIENDLY_Nessa Shadowsong|r in Rut'theran Village
     .accept 6341 >>Accept The Bounty of Teldrassil << NightElf
     .target Nessa Shadowsong
 step << NightElf
     .goto Teldrassil,58.40,94.02
     >>Talk to |cRXP_FRIENDLY_Vesprystus|r in Rut'theran Village
-    .turnin 6341 >>Turn in The Bounty of Teldrassil << NightElf
+    .turnin -6341 >>Turn in The Bounty of Teldrassil << NightElf
+    .target Vesprystus
+step << NightElf
+    .goto Teldrassil,58.40,94.02
+    >>Talk to |cRXP_FRIENDLY_Vesprystus|r in Rut'theran Village
     .accept 6342 >>Accept Flight to Auberdine << NightElf
     .target Vesprystus
     *Flight to Auberdine: keep it, you turn it in when you go to Laird in Darkshore
+    .isQuestTurnedIn 6341

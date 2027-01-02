@@ -253,11 +253,15 @@ step
 step
     .goto Arathi Highlands,45.83,47.56
     >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
-    .turnin -684,1 >>Turn in WANTED: Marez Cowl
-    .turnin -685,1 >>Turn in WANTED: Otto and Falconcrest
     .accept 95315 >>Accept The Riverglades Report
     .target Captain Nials
     *The Riverglades Report: keep it, you turn it in when you go to Demar Brant in Riverglades
+step
+    .goto Arathi Highlands,45.83,47.56
+    >>Talk to |cRXP_FRIENDLY_Captain Nials|r at Refuge Pointe
+    .turnin -684,1 >>Turn in WANTED: Marez Cowl
+    .turnin -685,1 >>Turn in WANTED: Otto and Falconcrest
+    .target Captain Nials
 step
     .goto Arathi Highlands,46.65,47.01
     >>Talk to |cRXP_FRIENDLY_Skuerto|r at Refuge Pointe
@@ -274,14 +278,14 @@ step
 step
     .goto Arathi Highlands,62.62,34.06
     >>Kill |cRXP_ENEMY_Myzrael|r (elite, bring help). Loot |cRXP_LOOT_Eldritch Shackles|r. You need |cRXP_LOOT_Scroll of Myzrael|r for this, which the quest gives you (Summoning the Princess)
-    .complete 656,1
+    .complete -656,1
     .use 4472
     .mob Myzrael
     .isOnQuest 656
 step
     .goto Arathi Highlands,62.50,33.73
     >>Click |cRXP_PICK_Shards of Myzrael|r
-    .turnin 656 >>Turn in Summoning the Princess
+    .turnin -656 >>Turn in Summoning the Princess
     .isOnQuest 656
 step
     .goto Arathi Highlands,63.90,30.00

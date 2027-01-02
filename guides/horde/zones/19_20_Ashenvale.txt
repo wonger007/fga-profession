@@ -134,6 +134,15 @@ step
     .turnin -235,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -742,1 >>Turn in The Ashenvale Hunt if you have it
     .turnin -6382,1 >>Turn in The Ashenvale Hunt if you have it
+    .target Senani Thunderheart
+    .isOnQuest 235,742,6382
+step
+    .goto Ashenvale,73.78,61.46
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
     .accept 6383 >>Accept The Ashenvale Hunt
-    .turnin 6383 >>Turn in The Ashenvale Hunt
+    .target Senani Thunderheart
+step
+    .goto Ashenvale,73.78,61.46
+    >>Talk to |cRXP_FRIENDLY_Senani Thunderheart|r at Splintertree Post
+    .turnin -6383 >>Turn in The Ashenvale Hunt
     .target Senani Thunderheart

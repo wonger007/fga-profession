@@ -18,15 +18,21 @@ step
 step
     .goto Feralas,58.19,57.76
     >>Go to |cRXP_PICK_Screecher Spirit|r and do what the quest asks, 3 times (Screecher Spirits)
-    .complete 3520,1
+    .complete -3520,1
     .use 10699
     .target Screecher Spirit
+    .isOnQuest 3520
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3520 >>Turn in Screecher Spirits
+    .turnin -3520 >>Turn in Screecher Spirits
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3527 >>Accept The Prophecy of Mosh'aru
     .target Yeh'kinya
+    .isQuestTurnedIn 3520
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Before you enter Zul'Farrak: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -39,28 +45,41 @@ step
     .complete -3527,1
     .mob Theka the Martyr
     .mob Theka the Martyr Shapeshift
+    .isOnQuest 3527
 step
     .goto Tanaris,38.70,20.10
     >>|cRXP_WARN_Still inside Zul'Farrak|r
     >>Kill |cRXP_ENEMY_Hydromancer Velratha|r. Loot |cRXP_LOOT_Second Mosh'aru Tablet|r (The Prophecy of Mosh'aru)
     .complete -3527,2
     .mob Hydromancer Velratha
+    .isOnQuest 3527
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3527 >>Turn in The Prophecy of Mosh'aru
+    .turnin -3527 >>Turn in The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 4787 >>Accept The Ancient Egg
     .target Yeh'kinya
+    .isQuestTurnedIn 3527
 step
     .goto The Hinterlands,57.58,86.79
     >>Open |cRXP_PICK_Ancient Egg|r. Loot |cRXP_LOOT_Ancient Egg|r (The Ancient Egg)
-    .complete 4787,1
+    .complete -4787,1
+    .isOnQuest 4787
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 4787 >>Turn in The Ancient Egg
+    .turnin -4787 >>Turn in The Ancient Egg
+    .target Yeh'kinya
+step
+    .goto Tanaris,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
     .accept 3528 >>Accept The God Hakkar
     .target Yeh'kinya
+    .isQuestTurnedIn 4787
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
@@ -69,14 +88,20 @@ step
 step
     .goto Burning Steppes,59.19,32.29
     >>Open |cRXP_PICK_Broodling Essence|r. Loot 8 |cRXP_LOOT_Broodling Essence|r. You need |cRXP_LOOT_Draco-Incarcinatrix 900|r for this, which the quest gives you (Broodling Essence)
-    .complete 4726,1
+    .complete -4726,1
     .use 12284
+    .isOnQuest 4726
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .turnin 4726 >>Turn in Broodling Essence
+    .turnin -4726 >>Turn in Broodling Essence
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .accept 4808 >>Accept Felnok Steelspring
     .target Tinkee Steamboil
+    .isQuestTurnedIn 4726
 step
     .goto Swamp of Sorrows,69.90,53.50
     >>|cRXP_WARN_Before you enter The Temple of Atal'Hakkar: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -88,23 +113,35 @@ step
     >>Use the |cRXP_LOOT_Egg of Hakkar|r in the Sanctum of the Fallen God. Kill the |cRXP_ENEMY_Hakkari Bloodkeepers|r and put out the four Eternal Flames with their |cRXP_LOOT_Hakkari Blood|r. Then kill the |cRXP_ENEMY_Avatar of Hakkar|r and use his |cRXP_LOOT_Essence of Hakkar|r on the egg (The God Hakkar)
     .complete -3528,1
     .use 10465
+    .isOnQuest 3528
 step
     .goto Winterspring,61.63,38.61
     >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
-    .turnin 4808 >>Turn in Felnok Steelspring
+    .turnin -4808 >>Turn in Felnok Steelspring
+    .target Felnok Steelspring
+step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .accept 4809 >>Accept Chillwind Horns
     .target Felnok Steelspring
+    .isQuestTurnedIn 4808
 step
     .goto Winterspring,66.52,51.22
     >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 8 |cRXP_LOOT_Uncracked Chillwind Horn|r (Chillwind Horns)
-    .complete 4809,1
+    .complete -4809,1
     .mob Chillwind Chimaera
+    .isOnQuest 4809
 step
     .goto Winterspring,61.63,38.61
     >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
-    .turnin 4809 >>Turn in Chillwind Horns
+    .turnin -4809 >>Turn in Chillwind Horns
+    .target Felnok Steelspring
+step
+    .goto Winterspring,61.63,38.61
+    >>Talk to |cRXP_FRIENDLY_Felnok Steelspring|r in Everlook, in or next to the inn
     .accept 4810 >>Accept Return to Tinkee
     .target Felnok Steelspring
+    .isQuestTurnedIn 4809
 step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
@@ -115,25 +152,32 @@ step
 step
     .goto Tanaris,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r in Steamwheedle Port
-    .turnin 3528 >>Turn in The God Hakkar
+    .turnin -3528 >>Turn in The God Hakkar
     .target Yeh'kinya
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .accept 5065 >>Accept The Lost Tablets of Mosh'aru
     .target Prospector Ironboot
+    .isQuestTurnedIn 3528
 step
     .goto Eastern Plaguelands,63.43,7.84
     >>Open |cRXP_PICK_Third Mosh'aru Tablet|r. Loot |cRXP_LOOT_Third Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
     >>Open |cRXP_PICK_Fourth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fourth Mosh'aru Tablet|r (The Lost Tablets of Mosh'aru)
-    .complete 5065,1
-    .complete 5065,2
+    .complete -5065,1
+    .complete -5065,2
+    .isOnQuest 5065
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
-    .turnin 5065 >>Turn in The Lost Tablets of Mosh'aru
+    .turnin -5065 >>Turn in The Lost Tablets of Mosh'aru
+    .target Prospector Ironboot
+step
+    .goto Tanaris,66.89,24.03
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
     .accept 4788 >>Accept The Final Tablets
     .target Prospector Ironboot
+    .isQuestTurnedIn 5065
 step
     .goto Badlands,5.96,47.73
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath, at the top of the tower
@@ -161,16 +205,21 @@ step
     .accept 4729 >>Accept Kibler's Exotic Pets (level 55)
     .target Kibler
 step
-    .goto Burning Steppes,65.24,24.00
-    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .turnin 4810 >>Turn in Return to Tinkee
-    .accept 4734 >>Accept Egg Freezing (level 57)
-    .target Tinkee Steamboil
-step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r at Flame Crest
     .accept 4866 >>Accept Mother's Milk (level 55)
     .target Ragged John
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
+    .turnin -4810 >>Turn in Return to Tinkee
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
+    .accept 4734 >>Accept Egg Freezing (level 57)
+    .target Tinkee Steamboil
+    .isQuestTurnedIn 4810
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -179,14 +228,14 @@ step
     .accept 4729,1 >>Kibler's Exotic Pets
     .accept 4862,1 >>En-Ay-Es-Tee-Why
     .accept 4981,1 >>Operative Bijou
-    .accept 4734,1 >>Egg Freezing
-    .accept 4768,1 >>The Darkstone Tablet
     .accept 4866,1 >>Mother's Milk
     .accept 4903,1 >>Warlord's Command
+    .accept 4734,1 >>Egg Freezing
+    .accept 4768,1 >>The Darkstone Tablet
     .accept 98969,1 >>The Eyes of the Spire << Warrior/Shaman/Warlock
     .accept 98970,1 >>The Eyes of the Spire << Hunter/Mage/Druid
     .accept 98974,1 >>The Eyes of the Spire << Paladin/Rogue/Priest
-    *You get these inside: Bijou's Belongings, Bijou's Reconnaissance Report, Seal of Ascension, Urok Doomhowl, Pip Quickwit, At Your Service!, The Matron Protectorate
+    *You get these inside: Bijou's Belongings, Bijou's Reconnaissance Report, Urok Doomhowl, Pip Quickwit, At Your Service!, Seal of Ascension, The Matron Protectorate
     +Ready to enter Blackrock Spire
 step
     #completewith inside3
@@ -203,24 +252,28 @@ step
     .use 12286
     .use 12262
     .target Bloodaxe Worg Pup
+    .isOnQuest 4734,4729,4862,4903
 step << Shaman/Warlock/Warrior
     #completewith inside4
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98969,1
+    .isOnQuest 98969
 step << Druid/Hunter/Mage
     #completewith inside5
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98970,3
+    .isOnQuest 98970
 step << Paladin/Priest/Rogue
     #completewith inside6
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Along the way in Blackrock Spire|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98974,1
+    .isOnQuest 98974
 step
     #completewith inside1
     .goto Searing Gorge,34.80,85.30
@@ -242,6 +295,7 @@ step
     .mob Scarshield Grunt
     .mob Scarshield Sentry
     .mob Scarshield Acolyte
+    .isOnQuest 4742
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -263,18 +317,26 @@ step
     +Warlord's Command: part 2 done
     .complete -4742,1
     .mob Highlord Omokk
+    .isOnQuest 4742,4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Open |cRXP_PICK_Fifth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Fifth Mosh'aru Tablet|r (The Final Tablets)
     .complete -4788,1
+    .isOnQuest 4788
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Bijou|r
-    .turnin 4981 >>Turn in Operative Bijou
+    .turnin -4981 >>Turn in Operative Bijou
+    .target Bijou
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Bijou|r
     .accept 4982 >>Accept Bijou's Belongings (level 55)
     .target Bijou
+    .isQuestTurnedIn 4981
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -283,23 +345,32 @@ step
     +Warlord's Command: part 3 done
     .complete -4742,2
     .mob War Master Voone
+    .isOnQuest 4742,4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Open |cRXP_PICK_Sixth Mosh'aru Tablet|r. Loot |cRXP_LOOT_Sixth Mosh'aru Tablet|r (The Final Tablets)
     .complete -4788,2
+    .isOnQuest 4788
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Open |cRXP_PICK_Bijou's Belongings|r. Loot |cRXP_LOOT_Bijou's Belongings|r (Bijou's Belongings)
     .complete -4982,1
+    .isOnQuest 4982
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Bijou|r
-    .turnin 4982 >>Turn in Bijou's Belongings
+    .turnin -4982 >>Turn in Bijou's Belongings
+    .target Bijou
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Bijou|r
     .accept 4983 >>Accept Bijou's Reconnaissance Report (level 55)
     .target Bijou
+    .isQuestTurnedIn 4982
 step
     #label inside1
     .goto Searing Gorge,34.80,85.30
@@ -308,11 +379,12 @@ step
     >>Kill |cRXP_ENEMY_Urok Doomhowl|r. Loot |cRXP_LOOT_Warosh's Mojo|r (Urok Doomhowl)
     .complete -4867,1
     .mob Urok Doomhowl
+    .isOnQuest 4867
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Warosh|r
-    .turnin 4867 >>Turn in Urok Doomhowl
+    .turnin -4867 >>Turn in Urok Doomhowl
     .target Warosh
 step
     .goto Searing Gorge,34.80,85.30
@@ -320,6 +392,7 @@ step
     >>Kill |cRXP_ENEMY_Halycon|r (The Pack Mistress)
     .complete -4724,1
     .mob Halycon
+    .isOnQuest 4724
 step
     #completewith inside2
     .goto Searing Gorge,34.80,85.30
@@ -335,37 +408,48 @@ step
     +Warlord's Command: part 1 done
     .complete -4742,3
     .mob Overlord Wyrmthalak
+    .isOnQuest 4742,4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
-    .turnin 4742 >>Turn in Seal of Ascension
+    .turnin -4742 >>Turn in Seal of Ascension
+    .target Scarshield Infiltrator
+step
+    .goto Searing Gorge,34.80,85.30
+    >>|cRXP_WARN_Still inside Blackrock Spire|r
+    >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .accept 4743 >>Accept Seal of Ascension (level 57)
     .target Scarshield Infiltrator
+    .isQuestTurnedIn 4742
 step
     #label inside2
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Open |cRXP_PICK_Darkstone Tablet|r. Loot |cRXP_LOOT_Darkstone Tablet|r (The Darkstone Tablet)
     .complete -4768,1
+    .isOnQuest 4768
 step << Shaman/Warlock/Warrior
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
     .complete -98969,2
     .mob Warchief Rend Blackhand
+    .isOnQuest 98969
 step << Druid/Hunter/Mage
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
     .complete -98970,1
     .mob Warchief Rend Blackhand
+    .isOnQuest 98970
 step << Paladin/Priest/Rogue
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Eye of Blackhand|r (The Eyes of the Spire)
     .complete -98974,2
     .mob Warchief Rend Blackhand
+    .isOnQuest 98974
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
@@ -386,6 +470,7 @@ step << Shaman/Warlock/Warrior
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98969,3
     .mob General Drakkisath
+    .isOnQuest 98969
 step << Druid/Hunter/Mage
     #label inside5
     .goto Searing Gorge,34.80,85.30
@@ -393,6 +478,7 @@ step << Druid/Hunter/Mage
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98970,2
     .mob General Drakkisath
+    .isOnQuest 98970
 step << Paladin/Priest/Rogue
     #label inside6
     .goto Searing Gorge,34.80,85.30
@@ -400,21 +486,25 @@ step << Paladin/Priest/Rogue
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Eye of Drakkisath|r (The Eyes of the Spire)
     .complete -98974,3
     .mob General Drakkisath
+    .isOnQuest 98974
 step << Shaman/Warlock/Warrior
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Harbinger|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98969,1
+    .isOnQuest 98969
 step << Druid/Hunter/Mage
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Warden|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98970,3
+    .isOnQuest 98970
 step << Paladin/Priest/Rogue
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Helm of the Sentinel|r. Check the quest log for where (The Eyes of the Spire)
     .complete -98974,1
+    .isOnQuest 98974
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
@@ -433,100 +523,143 @@ step
     .use 12286
     .use 12262
     .target Bloodaxe Worg Pup
+    .isOnQuest 4734,4729,4862,4903
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Still inside Blackrock Spire|r
     >>Let Mother Smolderweb poison you, then go straight to Ragged John while the poison lasts (Mother's Milk)
     +Done, going there now
+    .isOnQuest 4866
 step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r again (Mother's Milk)
-    .complete 4866,1
+    .complete -4866,1
     .target Ragged John
+    .isOnQuest 4866
 step
     .goto Burning Steppes,65.01,23.76
     >>Talk to |cRXP_FRIENDLY_Ragged John|r at Flame Crest
-    .turnin 4866 >>Turn in Mother's Milk
+    .turnin -4866 >>Turn in Mother's Milk
     .target Ragged John
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .turnin 4734 >>Turn in Egg Freezing
+    .turnin -4734 >>Turn in Egg Freezing
+    .target Tinkee Steamboil
+step
+    .goto Burning Steppes,65.24,24.00
+    >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
     .accept 4735 >>Accept Egg Collection (level 57)
     .target Tinkee Steamboil
+    .isQuestTurnedIn 4734
 step
     .goto Burning Steppes,65.89,21.92
     >>Talk to |cRXP_FRIENDLY_Kibler|r
-    .turnin 4862 >>Turn in En-Ay-Es-Tee-Why
-    .turnin 4729 >>Turn in Kibler's Exotic Pets
+    .turnin -4862 >>Turn in En-Ay-Es-Tee-Why
+    .turnin -4729 >>Turn in Kibler's Exotic Pets
     .target Kibler
 step
     .goto Badlands,5.96,47.73
     >>Talk to |cRXP_FRIENDLY_Galamav the Marksman|r in Kargath, at the top of the tower
-    .turnin 4724 >>Turn in The Pack Mistress
+    .turnin -4724 >>Turn in The Pack Mistress
     .target Galamav the Marksman
 step
     .goto Badlands,5.88,47.63
     >>Talk to |cRXP_FRIENDLY_Lexlort|r in Kargath, at the top of the tower
-    .turnin 4983 >>Turn in Bijou's Reconnaissance Report
+    .turnin -4983 >>Turn in Bijou's Reconnaissance Report
     .target Lexlort
 step
     .goto Badlands,5.81,47.52
     >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
-    .turnin 4903 >>Turn in Warlord's Command
+    .turnin -4903 >>Turn in Warlord's Command
+    .target Warlord Goretooth
+step
+    .goto Badlands,5.81,47.52
+    >>Talk to |cRXP_FRIENDLY_Warlord Goretooth|r in Kargath, at the top of the tower
     .accept 4941 >>Accept Eitrigg's Wisdom (level 55)
     .target Warlord Goretooth
+    .isQuestTurnedIn 4903
 step
     .goto Badlands,2.90,47.76
     >>Talk to |cRXP_FRIENDLY_Shadowmage Vivian Lagrave|r in Kargath
-    .turnin 4768 >>Turn in The Darkstone Tablet
+    .turnin -4768 >>Turn in The Darkstone Tablet
     .target Shadowmage Vivian Lagrave
 step
     .goto Dustwallow Marsh,56.37,87.83
     >>Open |cRXP_PICK_Forged Seal of Ascension|r. Loot |cRXP_LOOT_Forged Seal of Ascension|r (Seal of Ascension)
-    .complete 4743,1
+    .complete -4743,1
+    .isOnQuest 4743
 step
     .goto Orgrimmar,34.28,39.35
     >>Talk to |cRXP_FRIENDLY_Eitrigg|r or do what the quest asks there (Eitrigg's Wisdom)
-    .complete 4941,1
+    .complete -4941,1
     .target Eitrigg
+    .isOnQuest 4941
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 4941 >>Turn in Eitrigg's Wisdom
+    .turnin -4941 >>Turn in Eitrigg's Wisdom
+    .target Thrall
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 4974 >>Accept For The Horde! (level 55)
     .target Thrall
+    .isQuestTurnedIn 4941
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
-    .turnin 5160 >>Turn in The Matron Protectorate
+    .turnin -5160 >>Turn in The Matron Protectorate
+    .target Haleh
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 5161 >>Accept Wrath of the Blue Flight (level 57)
-    .turnin 5161 >>Turn in Wrath of the Blue Flight
+    .target Haleh
+    .isQuestTurnedIn 5160
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
+    .turnin -5161 >>Turn in Wrath of the Blue Flight
+    .target Haleh
+step
+    .goto Winterspring,54.55,51.20
+    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 5162 >>Accept Wrath of the Blue Flight (level 57)
     .target Haleh
+    .isQuestTurnedIn 5161
 step
     .goto Winterspring,60.99,38.78
     >>Talk to |cRXP_FRIENDLY_Malyfous Darkhammer|r in Everlook, in or next to the inn
-    .turnin 5047 >>Turn in Pip Quickwit, At Your Service!
+    .turnin -5047 >>Turn in Pip Quickwit, At Your Service!
     .target Malyfous Darkhammer
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
-    .turnin 5162 >>Turn in Wrath of the Blue Flight
+    .turnin -5162 >>Turn in Wrath of the Blue Flight
+    .target Jeziba
+step
+    .goto Western Plaguelands,39.37,66.78
+    >>Talk to |cRXP_FRIENDLY_Jeziba|r
     .accept 5164 >>Accept Catalogue of the Wayward (level 57)
     .target Jeziba
+    .isQuestTurnedIn 5162
 step
     .goto Western Plaguelands,39.35,66.60
     >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .turnin 5164 >>Turn in Catalogue of the Wayward
+    .turnin -5164 >>Turn in Catalogue of the Wayward
+step
+    .goto Western Plaguelands,39.35,66.60
+    >>Click |cRXP_PICK_Catalogue of the Wayward|r
     .accept 5166 >>Accept Breastplate of the Chromatic Flight (level 57)
     .accept 5167 >>Accept Legplates of the Chromatic Defier (level 57)
+    .isQuestTurnedIn 5164
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 4974,1 >>For The Horde!
     .accept 4735,1 >>Egg Collection
     .accept 4743,1 >>Seal of Ascension
-    .accept 4974,1 >>For The Horde!
     .accept 5166,1 >>Breastplate of the Chromatic Flight
     .accept 5167,1 >>Legplates of the Chromatic Defier
     +Ready to enter Blackrock Spire
@@ -543,12 +676,13 @@ step
     .mob Chromatic Whelp
     .mob Chromatic Dragonspawn
     .mob Chromatic Elite Guard
+    .isOnQuest 4735,5166,5167
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Enter Blackrock Spire with a group|r
     >>Talk to |cRXP_FRIENDLY_Scarshield Infiltrator|r
     *The Seal of Ascension opens the door to the upper part of Blackrock Spire
-    .turnin 4743 >>Turn in Seal of Ascension
+    .turnin -4743 >>Turn in Seal of Ascension
     .target Scarshield Infiltrator
 step
     #completewith inside7
@@ -565,6 +699,7 @@ step
     .complete -5166,1
     .complete -5167,1
     .mob Gyth
+    .isOnQuest 5166,5167
 step
     #label inside8
     .goto Searing Gorge,34.80,85.30
@@ -572,6 +707,7 @@ step
     >>Kill |cRXP_ENEMY_Warchief Rend Blackhand|r. Loot |cRXP_LOOT_Head of Rend Blackhand|r (For The Horde!)
     .complete -4974,1
     .mob Warchief Rend Blackhand
+    .isOnQuest 4974
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you leave Blackrock Spire: get what is still missing|r
@@ -584,35 +720,57 @@ step
     .mob Chromatic Whelp
     .mob Chromatic Dragonspawn
     .mob Chromatic Elite Guard
+    .isOnQuest 4735,5166,5167
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 4974 >>Turn in For The Horde!
+    .turnin -4974 >>Turn in For The Horde!
+    .target Thrall
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 6566 >>Accept What the Wind Carries (level 55)
     .target Thrall
+    .isQuestTurnedIn 4974
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r again (What the Wind Carries)
-    .complete 6566,1
+    .complete -6566,1
+    .target Thrall
+    .isOnQuest 6566
+step
+    .goto Orgrimmar,31.73,37.82
+    >>Talk to |cRXP_FRIENDLY_Thrall|r
+    .turnin -6566 >>Turn in What the Wind Carries
     .target Thrall
 step
     .goto Orgrimmar,31.73,37.82
     >>Talk to |cRXP_FRIENDLY_Thrall|r
-    .turnin 6566 >>Turn in What the Wind Carries
     .accept 6567 >>Accept The Champion of the Horde (level 55)
     .target Thrall
+    .isQuestTurnedIn 6566
 step
     .goto Desolace,55.31,68.51
     >>Talk to |cRXP_FRIENDLY_Rexxar|r
-    .turnin 6567 >>Turn in The Champion of the Horde
+    .turnin -6567 >>Turn in The Champion of the Horde
+    .target Rexxar
+step
+    .goto Desolace,55.31,68.51
+    >>Talk to |cRXP_FRIENDLY_Rexxar|r
     .accept 6568 >>Accept The Testament of Rexxar (level 55)
     .target Rexxar
+    .isQuestTurnedIn 6567
 step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
-    .turnin 6568 >>Turn in The Testament of Rexxar
+    .turnin -6568 >>Turn in The Testament of Rexxar
+    .target Myranda the Hag
+step
+    .goto Western Plaguelands,50.79,77.85
+    >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .accept 6569 >>Accept Oculus Illusions (level 55)
     .target Myranda the Hag
+    .isQuestTurnedIn 6568
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -626,72 +784,104 @@ step
     .mob Rage Talon Dragonspawn
     .mob Overlord Wyrmthalak
     .mob Rage Talon Flamescale
+    .isOnQuest 6569
 step
     .goto Western Plaguelands,50.79,77.85
     >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
-    .turnin 6569 >>Turn in Oculus Illusions
+    .turnin -6569 >>Turn in Oculus Illusions
+    .target Myranda the Hag
+step
+    .goto Western Plaguelands,50.79,77.85
+    >>Talk to |cRXP_FRIENDLY_Myranda the Hag|r
     .accept 6570 >>Accept Emberstrife (level 55)
     .target Myranda the Hag
+    .isQuestTurnedIn 6569
 step
     .goto Dustwallow Marsh,56.66,87.72
     >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6570 >>Turn in Emberstrife
+    .turnin -6570 >>Turn in Emberstrife
+    .target Emberstrife
+step
+    .goto Dustwallow Marsh,56.66,87.72
+    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
     .accept 6582 >>Accept The Test of Skulls, Scryer (level 55)
     .accept 6583 >>Accept The Test of Skulls, Somnus (level 55)
     .accept 6584 >>Accept The Test of Skulls, Chronalis (level 55)
     .target Emberstrife
+    .isQuestTurnedIn 6570
 step
     .goto Tanaris,66.89,24.03
     >>Talk to |cRXP_FRIENDLY_Prospector Ironboot|r in Steamwheedle Port
-    .turnin 4788 >>Turn in The Final Tablets
+    .turnin -4788 >>Turn in The Final Tablets
     .target Prospector Ironboot
 step
     .goto Tanaris,64.16,48.49
     >>Kill |cRXP_ENEMY_Chronalis|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Chronalis|r (The Test of Skulls, Chronalis)
-    .complete 6584,1
+    .complete -6584,1
     .mob Chronalis
+    .isOnQuest 6584
 step
     .goto Swamp of Sorrows,76.00,66.60
     >>Kill |cRXP_ENEMY_Somnus|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Somnus|r (The Test of Skulls, Somnus)
-    .complete 6583,1
+    .complete -6583,1
     .mob Somnus
+    .isOnQuest 6583
 step
     .goto Winterspring,52.71,55.89
     >>Kill |cRXP_ENEMY_Scryer|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Scryer|r (The Test of Skulls, Scryer)
-    .complete 6582,1
+    .complete -6582,1
     .mob Scryer
+    .isOnQuest 6582
 step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
-    .turnin 98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
-    .turnin 98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
+    .turnin -98969 >>Turn in The Eyes of the Spire << Warrior/Shaman/Warlock
+    .turnin -98970 >>Turn in The Eyes of the Spire << Hunter/Mage/Druid
+    .turnin -98974 >>Turn in The Eyes of the Spire << Paladin/Rogue/Priest
     .target Loren Ravenlock
 step
     .goto Dustwallow Marsh,56.66,87.72
     >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6584 >>Turn in The Test of Skulls, Chronalis
-    .turnin 6582 >>Turn in The Test of Skulls, Scryer
-    .turnin 6583 >>Turn in The Test of Skulls, Somnus
-    .accept 6585 >>Accept The Test of Skulls, Axtroz (level 55)
+    .turnin -6584 >>Turn in The Test of Skulls, Chronalis
+    .turnin -6582 >>Turn in The Test of Skulls, Scryer
+    .turnin -6583 >>Turn in The Test of Skulls, Somnus
     .target Emberstrife
-step
-    .goto Wetlands,81.82,48.24
-    >>Kill |cRXP_ENEMY_Axtroz|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Axtroz|r (The Test of Skulls, Axtroz)
-    .complete 6585,1
-    .mob Axtroz
 step
     .goto Dustwallow Marsh,56.66,87.72
     >>Talk to |cRXP_FRIENDLY_Emberstrife|r
-    .turnin 6585 >>Turn in The Test of Skulls, Axtroz
+    .accept 6585 >>Accept The Test of Skulls, Axtroz (level 55)
+    .target Emberstrife
+    .isQuestTurnedIn 6582
+    .isQuestTurnedIn 6583
+    .isQuestTurnedIn 6584
+step
+    .goto Wetlands,81.82,48.24
+    >>Kill |cRXP_ENEMY_Axtroz|r (elite, bring help). Loot |cRXP_LOOT_The Skull of Axtroz|r (The Test of Skulls, Axtroz)
+    .complete -6585,1
+    .mob Axtroz
+    .isOnQuest 6585
+step
+    .goto Dustwallow Marsh,56.66,87.72
+    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
+    .turnin -6585 >>Turn in The Test of Skulls, Axtroz
+    .target Emberstrife
+step
+    .goto Dustwallow Marsh,56.66,87.72
+    >>Talk to |cRXP_FRIENDLY_Emberstrife|r
     .accept 6601 >>Accept Ascension... (level 55)
     .target Emberstrife
+    .isQuestTurnedIn 6585
 step
     .goto Desolace,55.31,68.51
     >>Talk to |cRXP_FRIENDLY_Rexxar|r
-    .turnin 6601 >>Turn in Ascension...
+    .turnin -6601 >>Turn in Ascension...
+    .target Rexxar
+step
+    .goto Desolace,55.31,68.51
+    >>Talk to |cRXP_FRIENDLY_Rexxar|r
     .accept 6602 >>Accept Blood of the Black Dragon Champion (level 55)
     .target Rexxar
+    .isQuestTurnedIn 6601
 step
     .goto Searing Gorge,34.80,85.30
     >>|cRXP_WARN_Before you enter Blackrock Spire: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -711,10 +901,11 @@ step
     >>Kill |cRXP_ENEMY_General Drakkisath|r. Loot |cRXP_LOOT_Blood of the Black Dragon Champion|r (Blood of the Black Dragon Champion)
     .complete -6602,1
     .mob General Drakkisath
+    .isOnQuest 6602
 step
     .goto Burning Steppes,65.24,24.00
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r at Flame Crest
-    .turnin 4735 >>Turn in Egg Collection
+    .turnin -4735 >>Turn in Egg Collection
     .target Tinkee Steamboil
 step
     .goto Eastern Plaguelands,26.52,10.36
@@ -729,6 +920,7 @@ step
     .mob Patchwork Horror
     .mob Bile Spewer
     .mob Venom Belcher
+    .isOnQuest 5166
 step
     .goto Western Plaguelands,69.70,73.20
     >>The gate of Scholomance is locked. Somebody in the group needs the |cRXP_LOOT_Skeleton Key|r (The Key to Scholomance), or Lockpicking 280
@@ -744,19 +936,21 @@ step
     >>|cRXP_WARN_Enter Scholomance with a group|r
     >>Open |cRXP_PICK_Skin of Shadow|r. Loot 5 |cRXP_LOOT_Skin of Shadow|r (Legplates of the Chromatic Defier)
     .complete -5167,4
+    .isOnQuest 5167
 step
     .goto Western Plaguelands,43.60,70.40
     >>Open |cRXP_PICK_Blood of Heroes|r. Loot 10 |cRXP_LOOT_Blood of Heroes|r (Breastplate of the Chromatic Flight, Legplates of the Chromatic Defier, for each)
-    .complete 5166,3
-    .complete 5167,3
+    .complete -5166,3
+    .complete -5167,3
+    .isOnQuest 5166,5167
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
-    .turnin 5167 >>Turn in Legplates of the Chromatic Defier
-    .turnin 5166 >>Turn in Breastplate of the Chromatic Flight
+    .turnin -5167 >>Turn in Legplates of the Chromatic Defier
+    .turnin -5166 >>Turn in Breastplate of the Chromatic Flight
     .target Jeziba
 step
     .goto Desolace,55.31,68.51
     >>Talk to |cRXP_FRIENDLY_Rexxar|r
-    .turnin 6602 >>Turn in Blood of the Black Dragon Champion
+    .turnin -6602 >>Turn in Blood of the Black Dragon Champion
     .target Rexxar

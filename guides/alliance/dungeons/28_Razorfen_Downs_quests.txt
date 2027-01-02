@@ -7,19 +7,19 @@
 #displayname Razorfen Downs (from level 28)
 
 step
-    .goto Stormwind City,50.31,45.47
+    .goto Alterac Mountains,15.30,73.93
     >>|cRXP_WARN_The quests for Razorfen Downs, and those before them, open between level 28 and 39. This guide picks them all up before you go in, so at level 39 one trip does the most|r
     +Start collecting the quests
-step
-    .goto Stormwind City,50.31,45.47
-    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
-    .accept 3636 >>Accept Bring the Light (level 39)
-    .target Archbishop Benedictus
 step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
     .accept 96773 >>Accept The Coldbringer's Eye (level 34)
     .target Archmage Lan'dalock
+step
+    .goto Stormwind City,50.31,45.47
+    >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
+    .accept 3636 >>Accept Bring the Light (level 39)
+    .target Archbishop Benedictus
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
@@ -44,7 +44,7 @@ step
 step
     .goto The Barrens,49.12,93.47
     >>Kill |cRXP_ENEMY_Virulent Blood of Agamaggan|r (elite, bring help). Loot |cRXP_LOOT_Virulent Blood of Agamaggan|r (Agamaggan's Blood)
-    .complete 93604,1
+    .complete -93604,1
     .mob Virulent Blood of Agamaggan
     .isOnQuest 93604
 step
@@ -52,16 +52,18 @@ step
     >>Kill 8 |cRXP_ENEMY_Death's Head Cultist|r (A Host of Evil)
     >>Kill 8 |cRXP_ENEMY_Razorfen Battleguard|r (elite, bring help) (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
-    .complete 6626,3
-    .complete 6626,1
+    .complete -6626,3
+    .complete -6626,1
     .mob Death's Head Cultist
     .mob Razorfen Battleguard
+    .isOnQuest 6626
 step
     .goto The Barrens,47.05,91.74
     >>Kill 8 |cRXP_ENEMY_Razorfen Thornweaver|r (elite, bring help) (A Host of Evil)
     *A Host of Evil: outside the instance, before you go in
-    .complete 6626,2
+    .complete -6626,2
     .mob Razorfen Thornweaver
+    .isOnQuest 6626
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Before you enter Razorfen Downs: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -76,24 +78,37 @@ step
     >>|cRXP_WARN_Along the way in Razorfen Downs|r
     >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
     .complete -96773,1
+    .isOnQuest 96773
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Enter Razorfen Downs with a group|r
     >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
     .accept 3523 >>Accept Scourge of the Downs (level 32)
-    .turnin 3523 >>Turn in Scourge of the Downs
+    .target Belnistrasz
+step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Still inside Razorfen Downs|r
+    >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
+    .turnin -3523 >>Turn in Scourge of the Downs
+    .target Belnistrasz
+step
+    .goto The Barrens,49.00,93.90
+    >>|cRXP_WARN_Still inside Razorfen Downs|r
+    >>Talk to |cRXP_FRIENDLY_Belnistrasz|r
     .accept 3525 >>Accept Extinguishing the Idol (level 32)
     .target Belnistrasz
+    .isQuestTurnedIn 3523
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Protect Belnistrasz while he performs the ritual to shut down the idol (Extinguishing the Idol)
     .complete -3525,1
+    .isOnQuest 3525
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Still inside Razorfen Downs|r
     >>Click |cRXP_PICK_Belnistrasz's Brazier|r
-    .turnin 3525 >>Turn in Extinguishing the Idol
+    .turnin -3525 >>Turn in Extinguishing the Idol
 step
     #label inside1
     .goto The Barrens,49.00,93.90
@@ -101,29 +116,31 @@ step
     >>Kill |cRXP_ENEMY_Amnennar the Coldbringer|r (Bring the Light)
     .complete -3636,1
     .mob Amnennar the Coldbringer
+    .isOnQuest 3636
 step
     .goto The Barrens,49.00,93.90
     >>|cRXP_WARN_Before you leave Razorfen Downs: get what is still missing|r
     >>Open |cRXP_PICK_The Coldbringer's Eye|r. Loot |cRXP_LOOT_The Coldbringer's Eye|r (The Coldbringer's Eye)
     .complete -96773,1
+    .isOnQuest 96773
 step
     .goto The Barrens,49.01,94.94
     >>Talk to |cRXP_FRIENDLY_Myriam Moonsinger|r
-    .turnin 6626 >>Turn in A Host of Evil
+    .turnin -6626 >>Turn in A Host of Evil
     .target Myriam Moonsinger
 step
     .goto 2652,72.73,31.17
     >>Talk to |cRXP_FRIENDLY_Kog'thug the Brave|r at Bristleback Retreat
-    .turnin 93604 >>Turn in Agamaggan's Blood
+    .turnin -93604 >>Turn in Agamaggan's Blood
     .target Kog'thug the Brave
     .isOnQuest 93604
 step
     .goto Stormwind City,50.31,45.47
     >>Talk to |cRXP_FRIENDLY_Archbishop Benedictus|r
-    .turnin 3636 >>Turn in Bring the Light
+    .turnin -3636 >>Turn in Bring the Light
     .target Archbishop Benedictus
 step
     .goto Alterac Mountains,15.30,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r in the City of Dalaran
-    .turnin 96773 >>Turn in The Coldbringer's Eye
+    .turnin -96773 >>Turn in The Coldbringer's Eye
     .target Archmage Lan'dalock

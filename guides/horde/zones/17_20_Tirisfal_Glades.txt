@@ -60,7 +60,7 @@ step
 step
     .goto Undercity,45.88,61.70
     >>Talk to |cRXP_FRIENDLY_Unfinished Abomination|r
-    .turnin 97289 >>Turn in Unending Torment
+    .turnin -97289 >>Turn in Unending Torment
     .target Unfinished Abomination
     .isOnQuest 97289
 step
@@ -80,7 +80,7 @@ step
 step
     .goto Undercity,48.82,69.28
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
-    .turnin 97290 >>Turn in Unending Torment
+    .turnin -97290 >>Turn in Unending Torment
     .target Master Apothecary Faranell
     .isOnQuest 97290
 step

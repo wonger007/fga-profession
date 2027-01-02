@@ -64,10 +64,15 @@ step
 step
     .goto Desolace,62.33,38.99
     >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
-    .turnin 79229 >>Turn in Highway Robbery
+    .turnin -79229 >>Turn in Highway Robbery
+    .target Bibbly F'utzbuckle
+step
+    .goto Desolace,62.33,38.99
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .accept 79235 >>Accept On the Lam
     .target Bibbly F'utzbuckle
     *On the Lam: keep it, you turn it in when you go to Tokal in Stranglethorn Vale
+    .isQuestTurnedIn 79229
 step
     .goto Desolace,80.87,76.54
     >>Kill |cRXP_ENEMY_Gimashi|r. Loot |cRXP_LOOT_Gimashi's Findings|r (Notes on Draenethyst)

@@ -15,7 +15,7 @@ step
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post
-    .turnin 4542 >>Turn in Message to Freewind Post
+    .turnin -4542 >>Turn in Message to Freewind Post
     .target Cliffwatcher Longhorn
 step
     .goto Thousand Needles,45.67,50.74
@@ -106,9 +106,13 @@ step
     .goto Thousand Needles,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
     .accept 1149 >>Accept Test of Faith
-    .turnin 1149 >>Turn in Test of Faith
     .target Dorn Plainstalker
     *Test of Faith: needed for quests in Scarlet Monastery
+step
+    .goto Thousand Needles,53.95,41.49
+    >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
+    .turnin -1149 >>Turn in Test of Faith
+    .target Dorn Plainstalker
 step
     .goto Thousand Needles,45.67,50.74
     >>Talk to |cRXP_FRIENDLY_Cliffwatcher Longhorn|r at Freewind Post

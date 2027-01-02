@@ -30,22 +30,37 @@ step << Dwarf Paladin/Human Paladin
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
-    .accept 7637 >>Accept Emphasis on Sacrifice (level 60) << Dwarf Paladin/Human Paladin
+    .turnin -7638 >>Turn in Lord Grayson Shadowbreaker << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
-    *Emphasis on Sacrifice: you also need 150 gold
-step << Dwarf Paladin/Human Paladin
-    .goto Ironforge,24.73,8.16
-    >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
-    .turnin 7637 >>Turn in Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
-    .accept 7639 >>Accept To Show Due Judgment (level 60) << Dwarf Paladin/Human Paladin
-    .target High Priest Rohan
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 7639 >>Turn in To Show Due Judgment << Dwarf Paladin/Human Paladin
+    .accept 7637 >>Accept Emphasis on Sacrifice (level 60) << Dwarf Paladin/Human Paladin
+    .target Lord Grayson Shadowbreaker
+    *Emphasis on Sacrifice: you also need 150 gold
+    .isQuestTurnedIn 7638
+step << Dwarf Paladin/Human Paladin
+    .goto Ironforge,24.73,8.16
+    >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
+    .turnin -7637 >>Turn in Emphasis on Sacrifice << Dwarf Paladin/Human Paladin
+    .target High Priest Rohan
+step << Dwarf Paladin/Human Paladin
+    .goto Ironforge,24.73,8.16
+    >>Talk to |cRXP_FRIENDLY_High Priest Rohan|r
+    .accept 7639 >>Accept To Show Due Judgment (level 60) << Dwarf Paladin/Human Paladin
+    .target High Priest Rohan
+    .isQuestTurnedIn 7637
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,48.43,50.22
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
+    .turnin -7639 >>Turn in To Show Due Judgment << Dwarf Paladin/Human Paladin
+    .target Lord Grayson Shadowbreaker
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,48.43,50.22
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .accept 7640 >>Accept Exorcising Terrordale (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
+    .isQuestTurnedIn 7639
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
@@ -56,13 +71,15 @@ step
 step
     .goto Eastern Plaguelands,38.04,59.29
     >>Kill 20 |cRXP_ENEMY_Plaguehound Runt|r (Demon Dogs)
-    .complete 5542,1
+    .complete -5542,1
     .mob Plaguehound Runt
+    .isOnQuest 5542
 step
     .goto Eastern Plaguelands,47.07,65.34
     >>Kill 30 |cRXP_ENEMY_Plaguebat|r (Blood Tinged Skies)
-    .complete 5543,1
+    .complete -5543,1
     .mob Plaguebat
+    .isOnQuest 5543
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
@@ -71,47 +88,69 @@ step << Paladin
 step << Paladin
     .goto Eastern Plaguelands,53.47,58.58
     >>Open |cRXP_PICK_Orthas's Hammer|r. Loot |cRXP_LOOT_Ornate Warhammer|r (Oi!)
-    .complete 84318,1
+    .complete -84318,1
+    .isOnQuest 84318
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
-    .turnin 84318 >>Turn in Oi! << Paladin
+    .turnin -84318 >>Turn in Oi! << Paladin
+    .target Orthas
+step << Paladin
+    .goto Eastern Plaguelands,53.44,58.54
+    >>Talk to |cRXP_FRIENDLY_Orthas|r
     .accept 84319 >>Accept Oh No Ye Don't! (level 54) << Paladin
     .target Orthas
+    .isQuestTurnedIn 84318
 step
     .goto Eastern Plaguelands,48.06,49.08
     >>Kill 5 |cRXP_ENEMY_Plaguehound|r (Demon Dogs)
-    .complete 5542,2
+    .complete -5542,2
     .mob Plaguehound
+    .isOnQuest 5542
 step
     .goto Eastern Plaguelands,50.97,45.73
     >>Kill |cRXP_ENEMY_Carrion Grub|r. Loot 15 |cRXP_LOOT_Slab of Carrion Worm Meat|r (Carrion Grubbage)
-    .complete 5544,1
+    .complete -5544,1
     .mob Carrion Grub
+    .isOnQuest 5544
 step
     .goto Eastern Plaguelands,27.40,32.90
     >>Kill 5 |cRXP_ENEMY_Frenzied Plaguehound|r (Demon Dogs)
-    .complete 5542,3
+    .complete -5542,3
     .mob Frenzied Plaguehound
+    .isOnQuest 5542
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5543 >>Turn in Blood Tinged Skies
-    .turnin 5542 >>Turn in Demon Dogs
-    .turnin 5544 >>Turn in Carrion Grubbage
+    .turnin -5543 >>Turn in Blood Tinged Skies
+    .turnin -5542 >>Turn in Demon Dogs
+    .turnin -5544 >>Turn in Carrion Grubbage
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5742 >>Accept Redemption
     .target Tirion Fordring
+    .isQuestTurnedIn 5542
+    .isQuestTurnedIn 5543
+    .isQuestTurnedIn 5544
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r again (Redemption)
-    .complete 5742,1
+    .complete -5742,1
+    .target Tirion Fordring
+    .isOnQuest 5742
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin -5742 >>Turn in Redemption
     .target Tirion Fordring
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5742 >>Turn in Redemption
     .accept 5781 >>Accept Of Forgotten Memories
     .target Tirion Fordring
+    .isQuestTurnedIn 5742
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -133,6 +172,7 @@ step
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r (Doctor Theolen Krastinov, the Butcher)
     +Doctor Theolen Krastinov, the Butcher: part 1 done
     .mob Doctor Theolen Krastinov
+    .isOnQuest 5382
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Still inside Scholomance|r
@@ -141,12 +181,18 @@ step
     .complete -5382,1
     .complete -5382,2
     .complete -5382,3
+    .isOnQuest 5382
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
-    .turnin 5382 >>Turn in Doctor Theolen Krastinov, the Butcher
+    .turnin -5382 >>Turn in Doctor Theolen Krastinov, the Butcher
+    .target Eva Sarkhoff
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5515 >>Accept Krastinov's Bag of Horrors (level 55)
     .target Eva Sarkhoff
+    .isQuestTurnedIn 5382
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -158,12 +204,18 @@ step
     >>Kill |cRXP_ENEMY_Jandice Barov|r. Loot |cRXP_LOOT_Krastinov's Bag of Horrors|r (Krastinov's Bag of Horrors)
     .complete -5515,1
     .mob Jandice Barov
+    .isOnQuest 5515
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
-    .turnin 5515 >>Turn in Krastinov's Bag of Horrors
+    .turnin -5515 >>Turn in Krastinov's Bag of Horrors
+    .target Eva Sarkhoff
+step
+    .goto Western Plaguelands,70.22,73.71
+    >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5384 >>Accept Kirtonos the Herald (level 55)
     .target Eva Sarkhoff
+    .isQuestTurnedIn 5515
 step
     .goto Western Plaguelands,69.70,73.20
     >>|cRXP_WARN_Before you enter Scholomance: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -177,37 +229,51 @@ step
     .complete -5384,1
     .use 13523
     .mob Kirtonos the Herald
+    .isOnQuest 5384
 step
     .goto Western Plaguelands,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
-    .turnin 5384 >>Turn in Kirtonos the Herald
+    .turnin -5384 >>Turn in Kirtonos the Herald
     .target Eva Sarkhoff
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .accept 5461 >>Accept The Human, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
+    .isQuestTurnedIn 5384
 step
     .goto Arathi Highlands,29.30,64.90
     >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
-    .complete 5461,1
+    .complete -5461,1
+    .isOnQuest 5461
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
-    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
+    .turnin -5461 >>Turn in The Human, Ras Frostwhisper
+    .target Magistrate Marduke
+step
+    .goto Western Plaguelands,70.57,74.11
+    >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
     .accept 5462 >>Accept The Dying, Ras Frostwhisper (level 57)
     .target Magistrate Marduke
+    .isQuestTurnedIn 5461
 step
     .goto Eastern Plaguelands,23.85,74.22
     >>At the Undercroft: Kill |cRXP_ENEMY_Mercutio Filthgorger|r. Loot |cRXP_LOOT_Taelan's Hammer|r (Of Forgotten Memories)
-    .complete 5781,1
+    .complete -5781,1
     .mob Mercutio Filthgorger
+    .isOnQuest 5781
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5781 >>Turn in Of Forgotten Memories
+    .turnin -5781 >>Turn in Of Forgotten Memories
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5845 >>Accept Of Lost Honor
     .target Tirion Fordring
+    .isQuestTurnedIn 5781
 step
     .goto Eastern Plaguelands,69.93,53.72
     >>Talk to |cRXP_FRIENDLY_Caretaker Alen|r at Light's Hope Chapel
@@ -226,10 +292,19 @@ step
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin 5462 >>Turn in The Dying, Ras Frostwhisper
     .accept 5243 >>Accept Houses of the Holy (level 55)
+    .target Leonid Barthalomew the Revered
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
+    .turnin -5462 >>Turn in The Dying, Ras Frostwhisper
+    .target Leonid Barthalomew the Revered
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .accept 5463 >>Accept Menethil's Gift (level 57)
     .target Leonid Barthalomew the Revered
+    .isQuestTurnedIn 5462
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
@@ -238,66 +313,99 @@ step
 step
     .goto Eastern Plaguelands,62.53,26.81
     >>Open |cRXP_PICK_Symbol of Lost Honor|r. Loot |cRXP_LOOT_Symbol of Lost Honor|r (Of Lost Honor)
-    .complete 5845,1
+    .complete -5845,1
+    .isOnQuest 5845
 step << Paladin
     .goto Eastern Plaguelands,27.47,23.15
     >>In Plaguewood: Kill |cRXP_ENEMY_Stitched Horror|r. Loot |cRXP_LOOT_Partially-Digested Plate Armor|r (Oh No Ye Don't!)
-    .complete 84319,1
+    .complete -84319,1
     .mob Stitched Horror
+    .isOnQuest 84319
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,11.23,21.10
     >>Kill 25 |cRXP_ENEMY_Terrordale Spirit|r. You need |cRXP_LOOT_Exorcism Censer|r for this, which the quest gives you (Exorcising Terrordale)
-    .complete 7640,1
+    .complete -7640,1
     .use 18752
     .mob Terrordale Spirit
+    .isOnQuest 7640
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5845 >>Turn in Of Lost Honor
+    .turnin -5845 >>Turn in Of Lost Honor
+    .target Tirion Fordring
+step
+    .goto Eastern Plaguelands,5.16,35.57
+    >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5846 >>Accept Of Love and Family
     .target Tirion Fordring
+    .isQuestTurnedIn 5845
 step
     .goto Western Plaguelands,65.77,75.37
     >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
-    .turnin 5846 >>Turn in Of Love and Family
+    .turnin -5846 >>Turn in Of Love and Family
+    .target Artist Renfray
+step
+    .goto Western Plaguelands,65.77,75.37
+    >>Talk to |cRXP_FRIENDLY_Artist Renfray|r
     .accept 5848 >>Accept Of Love and Family
     .target Artist Renfray
+    .isQuestTurnedIn 5846
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,48.43,50.22
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
-    .turnin 7640 >>Turn in Exorcising Terrordale << Dwarf Paladin/Human Paladin
+    .turnin -7640 >>Turn in Exorcising Terrordale << Dwarf Paladin/Human Paladin
+    .target Lord Grayson Shadowbreaker
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,48.43,50.22
+    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r in the Cathedral of Light
     .accept 7641 >>Accept The Work of Grimand Elmore (level 60) << Dwarf Paladin/Human Paladin
     .target Lord Grayson Shadowbreaker
+    .isQuestTurnedIn 7640
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
-    .turnin 7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
+    .turnin -7641 >>Turn in The Work of Grimand Elmore << Dwarf Paladin/Human Paladin
+    .target Grimand Elmore
+step << Dwarf Paladin/Human Paladin
+    .goto Stormwind City,59.73,33.78
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .accept 7642 >>Accept Collection of Goods (level 60) << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
     *Collection of Goods: you also need 150 gold
+    .isQuestTurnedIn 7641
 step << Paladin
     .goto Eastern Plaguelands,53.44,58.54
     >>Talk to |cRXP_FRIENDLY_Orthas|r
-    .turnin 84319 >>Turn in Oh No Ye Don't! << Paladin
+    .turnin -84319 >>Turn in Oh No Ye Don't! << Paladin
+    .target Orthas
+step << Paladin
+    .goto Eastern Plaguelands,53.44,58.54
+    >>Talk to |cRXP_FRIENDLY_Orthas|r
     .accept 84330 >>Accept A Wee Bit O' Necromancy (level 54) << Paladin
     .target Orthas
+    .isQuestTurnedIn 84319
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
-    .turnin 5281 >>Turn in The Restless Souls
-    .accept 5282 >>Accept The Restless Souls (level 55)
+    .turnin -5281 >>Turn in The Restless Souls
     .target Egan
 step
+    .goto Eastern Plaguelands,11.36,26.60
+    >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
+    .accept 5282 >>Accept The Restless Souls (level 55)
+    .target Egan
+    .isQuestTurnedIn 5281
+step
     >>|cRXP_WARN_You now have every quest for Stratholme that starts outside. If one isn't ticked, go back and get it|r
+    .accept 5848,1 >>Of Love and Family
+    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
     .accept 5212,1 >>The Flesh Does Not Lie
     .accept 5214,1 >>The Great Ezra Grimm
     .accept 5243,1 >>Houses of the Holy
     .accept 5251,1 >>The Archivist
     .accept 5282,1 >>The Restless Souls
-    .accept 5463,1 >>Menethil's Gift
-    .accept 5848,1 >>Of Love and Family
     .accept 83934,1 >>Show Me the Money!
-    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
+    .accept 5463,1 >>Menethil's Gift
     .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
@@ -310,9 +418,10 @@ step << Dwarf Paladin/Human Paladin
     >>Bring 40 |cRXP_LOOT_Runecloth|r: from the auction house, a vendor or a profession (Collection of Goods)
     >>Bring 10 |cRXP_LOOT_Arthas' Tears|r: from the auction house, a vendor or a profession (Collection of Goods)
     *The arrow points to your next stop
-    .complete 7642,4
-    .complete 7642,3
-    .complete 7642,2
+    .complete -7642,4
+    .complete -7642,3
+    .complete -7642,2
+    .isOnQuest 7642
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>The Scarlet Bastion in Stratholme is locked. Somebody in the group needs |cRXP_LOOT_The Scarlet Key|r, from |cRXP_PICK_Doan's Strongbox|r in the Library of the Scarlet Monastery, or a high Lockpicking skill
@@ -321,15 +430,15 @@ step
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you enter Stratholme: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 5848,1 >>Of Love and Family
+    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
     .accept 5212,1 >>The Flesh Does Not Lie
     .accept 5214,1 >>The Great Ezra Grimm
     .accept 5243,1 >>Houses of the Holy
     .accept 5251,1 >>The Archivist
     .accept 5282,1 >>The Restless Souls
-    .accept 5463,1 >>Menethil's Gift
-    .accept 5848,1 >>Of Love and Family
     .accept 83934,1 >>Show Me the Money!
-    .accept 84330,1 >>A Wee Bit O' Necromancy << Paladin
+    .accept 5463,1 >>Menethil's Gift
     .accept 7642,1 >>Collection of Goods << Dwarf Paladin/Human Paladin
     .accept 98979,1 >>The Weight of the World << Paladin/Rogue/Priest
     .accept 98981,1 >>The Weight of the World << Warrior/Shaman/Warlock
@@ -355,36 +464,42 @@ step
     .mob Mangled Cadaver
     .mob Plague Ghoul
     .target Restless Soul
+    .isOnQuest 5848,5212,5243,5282,83934
 step << Dwarf Paladin/Human Paladin
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
     .complete -7642,1
+    .isOnQuest 7642
 step << Paladin/Priest/Rogue
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
     .complete -98979,1
+    .isOnQuest 98979
 step << Shaman/Warlock/Warrior
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
     .complete -98981,1
+    .isOnQuest 98981
 step << Druid/Hunter/Mage
     #completewith inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Along the way in Stratholme|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
     .complete -99004,1
+    .isOnQuest 99004
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Enter Stratholme with a group|r
     >>Kill |cRXP_ENEMY_Ezra Grimm|r. Loot |cRXP_LOOT_Grimm's Premium Tobacco|r (The Great Ezra Grimm)
     .complete -5214,1
     .mob Ezra Grimm
+    .isOnQuest 5214
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -396,18 +511,21 @@ step
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Open |cRXP_PICK_Malor's Strongbox|r. Loot |cRXP_LOOT_Medallion of Faith|r (The Medallion of Faith)
     .complete -5122,1
+    .isOnQuest 5122
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Archivist Galford|r (The Archivist)
     +The Archivist: part 1 done
     .mob Archivist Galford
+    .isOnQuest 5251
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Go to |cRXP_PICK_Scarlet Archive|r and do what the quest asks (The Archivist)
     .complete -5251,1
     .complete -5251,2
+    .isOnQuest 5251
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -415,6 +533,7 @@ step << Paladin/Priest/Rogue
     .complete -98979,2
     .mob Grand Crusader Dathrohan
     .mob Balnazzar
+    .isOnQuest 98979
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -422,6 +541,7 @@ step << Shaman/Warlock/Warrior
     .complete -98981,2
     .mob Grand Crusader Dathrohan
     .mob Balnazzar
+    .isOnQuest 98981
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
@@ -429,6 +549,7 @@ step << Druid/Hunter/Mage
     .complete -99004,2
     .mob Grand Crusader Dathrohan
     .mob Balnazzar
+    .isOnQuest 99004
 step
     #completewith next
     .goto Eastern Plaguelands,26.52,10.36
@@ -440,73 +561,94 @@ step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Talk to |cRXP_FRIENDLY_Aurius|r
-    .turnin 5122 >>Turn in The Medallion of Faith
+    .turnin -5122 >>Turn in The Medallion of Faith
+    .target Aurius
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>Talk to |cRXP_FRIENDLY_Aurius|r
     .accept 5125 >>Accept Aurius' Reckoning (level 55)
     .target Aurius
+    .isQuestTurnedIn 5122
 step << Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Maleki the Pallid|r. Loot |cRXP_LOOT_Necrotic Runestone|r (A Wee Bit O' Necromancy)
     .complete -84330,1
     .mob Maleki the Pallid
+    .isOnQuest 84330
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>The gate to Ramstein and the Baron opens once Baroness Anastari, Nerub'enkan, Maleki the Pallid and the acolytes in their ziggurats are dead
     >>Kill |cRXP_ENEMY_Baron Rivendare|r: Aurius helps you, and gives you his reward after the battle (Aurius' Reckoning)
     +Done
+    .isOnQuest 5125
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -98979,3
     .mob Baron Rivendare
+    .isOnQuest 98979
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -98981,3
     .mob Baron Rivendare
+    .isOnQuest 98981
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Shattered Pauldron of Rivendare|r (The Weight of the World)
     .complete -99004,3
     .mob Baron Rivendare
+    .isOnQuest 99004
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>Talk to |cRXP_FRIENDLY_Aurius|r
-    .turnin 5125 >>Turn in Aurius' Reckoning
+    .turnin -5125 >>Turn in Aurius' Reckoning
     .target Aurius
+step
+    .goto Eastern Plaguelands,26.52,10.36
+    >>|cRXP_WARN_Still inside Stratholme|r
+    >>It is the glowing rune on the floor of Baron Rivendare's room
+    >>Click |cRXP_PICK_Menethil's Gift|r
+    .turnin -5463 >>Turn in Menethil's Gift
 step
     #label inside1
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Still inside Stratholme|r
     >>It is the glowing rune on the floor of Baron Rivendare's room
     >>Click |cRXP_PICK_Menethil's Gift|r
-    .turnin 5463 >>Turn in Menethil's Gift
     .accept 5464 >>Accept Menethil's Gift (level 57)
+    .isQuestTurnedIn 5463
 step << Dwarf Paladin/Human Paladin
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Open |cRXP_PICK_Supply Crate|r or |cRXP_PICK_Stratholme Supply Crate|r. Loot 5 |cRXP_LOOT_Stratholme Holy Water|r (Collection of Goods)
     .complete -7642,1
+    .isOnQuest 7642
 step << Paladin/Priest/Rogue
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Sentinel|r. Check the quest log for where (The Weight of the World)
     .complete -98979,1
+    .isOnQuest 98979
 step << Shaman/Warlock/Warrior
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Harbinger|r. Check the quest log for where (The Weight of the World)
     .complete -98981,1
+    .isOnQuest 98981
 step << Druid/Hunter/Mage
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Get |cRXP_LOOT_Corrupted Pauldrons of the Warden|r. Check the quest log for where (The Weight of the World)
     .complete -99004,1
+    .isOnQuest 99004
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
@@ -525,27 +667,33 @@ step
     .mob Mangled Cadaver
     .mob Plague Ghoul
     .target Restless Soul
+    .isOnQuest 5848,5212,5243,5282,83934
 step
     .goto Eastern Plaguelands,70.88,48.43
     >>Talk to |cRXP_FRIENDLY_Smokey LaRue|r at Light's Hope Chapel
-    .turnin 5214 >>Turn in The Great Ezra Grimm
+    .turnin -5214 >>Turn in The Great Ezra Grimm
     .target Smokey LaRue
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin 5243 >>Turn in Houses of the Holy
-    .turnin 5464 >>Turn in Menethil's Gift
+    .turnin -5243 >>Turn in Houses of the Holy
+    .turnin -5464 >>Turn in Menethil's Gift
     .target Leonid Barthalomew the Revered
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5212 >>Turn in The Flesh Does Not Lie
+    .turnin -5212 >>Turn in The Flesh Does Not Lie
+    .target Betina Bigglezink
+step
+    .goto Eastern Plaguelands,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
     .accept 5213 >>Accept The Active Agent (level 55)
     .target Betina Bigglezink
+    .isQuestTurnedIn 5212
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .turnin 5251 >>Turn in The Archivist
+    .turnin -5251 >>Turn in The Archivist
     .target Duke Nicholas Zverenhoff
 step
     .goto Eastern Plaguelands,26.52,10.36
@@ -559,6 +707,7 @@ step
     >>|cRXP_WARN_Along the way in Stratholme|r
     >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
     .complete -5213,1
+    .isOnQuest 5213
 step
     #label inside2
     .goto Eastern Plaguelands,26.52,10.36
@@ -568,36 +717,43 @@ step
     .collect 13250,1,5262
     .use 13250
     .accept 5262 >>Accept The Truth Comes Crashing Down (level 55)
+    .isQuestTurnedIn 5251
 step
     .goto Eastern Plaguelands,26.52,10.36
     >>|cRXP_WARN_Before you leave Stratholme: get what is still missing|r
     >>Open |cRXP_PICK_Scourge Data|r. Loot |cRXP_LOOT_Scourge Data|r (The Active Agent)
     .complete -5213,1
+    .isOnQuest 5213
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
-    .turnin 5282 >>Turn in The Restless Souls
+    .turnin -5282 >>Turn in The Restless Souls
     .target Egan
 step
     .goto Eastern Plaguelands,5.16,35.57
     >>Talk to |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5848 >>Turn in Of Love and Family
+    .turnin -5848 >>Turn in Of Love and Family
     .target Tirion Fordring
 step << Paladin
     .goto Eastern Plaguelands,23.05,73.52
     >>Talk to |cRXP_FRIENDLY_Rotting Dwarf Corpse|r
-    .turnin 84330 >>Turn in A Wee Bit O' Necromancy << Paladin
+    .turnin -84330 >>Turn in A Wee Bit O' Necromancy << Paladin
     .target Rotting Dwarf Corpse
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .turnin 5262 >>Turn in The Truth Comes Crashing Down
+    .turnin -5262 >>Turn in The Truth Comes Crashing Down
+    .target Duke Nicholas Zverenhoff
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
     .accept 5263 >>Accept Above and Beyond (level 55)
     .target Duke Nicholas Zverenhoff
+    .isQuestTurnedIn 5262
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5213 >>Turn in The Active Agent
+    .turnin -5213 >>Turn in The Active Agent
     .target Betina Bigglezink
 step
     .goto Eastern Plaguelands,26.52,10.36
@@ -618,25 +774,26 @@ step
     >>Kill |cRXP_ENEMY_Baron Rivendare|r. Loot |cRXP_LOOT_Head of Baron Rivendare|r (Above and Beyond)
     .complete -5263,1
     .mob Baron Rivendare
+    .isOnQuest 5263
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .turnin 5263 >>Turn in Above and Beyond
+    .turnin -5263 >>Turn in Above and Beyond
     .target Duke Nicholas Zverenhoff
 step << Dwarf Paladin/Human Paladin
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
-    .turnin 7642 >>Turn in Collection of Goods << Dwarf Paladin/Human Paladin
+    .turnin -7642 >>Turn in Collection of Goods << Dwarf Paladin/Human Paladin
     .target Grimand Elmore
 step
     .goto Stranglethorn Vale,28.52,75.86
     >>Talk to |cRXP_FRIENDLY_Pix Xizzix|r in Booty Bay
-    .turnin 83934 >>Turn in Show Me the Money!
+    .turnin -83934 >>Turn in Show Me the Money!
     .target Pix Xizzix
 step
     .goto 2482,68.50,47.75
     >>Talk to |cRXP_FRIENDLY_Loren Ravenlock|r
-    .turnin 98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest
-    .turnin 98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
-    .turnin 99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
+    .turnin -98979 >>Turn in The Weight of the World << Paladin/Rogue/Priest
+    .turnin -98981 >>Turn in The Weight of the World << Warrior/Shaman/Warlock
+    .turnin -99004 >>Turn in The Weight of the World << Hunter/Mage/Druid
     .target Loren Ravenlock

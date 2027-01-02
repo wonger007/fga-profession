@@ -59,15 +59,15 @@ step
     .goto Burning Steppes,95.09,31.56
     >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
-    .complete 4022,1
-    .complete 4022,2
+    .complete -4022,1
+    .complete -4022,2
     .mob Frenzied Black Drake
     .target Cyrus Therepentous
     .isOnQuest 4022
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4022 >>Turn in A Taste of Flame
+    .turnin -4022 >>Turn in A Taste of Flame
     .target Cyrus Therepentous
     .isOnQuest 4022
 step
@@ -81,7 +81,7 @@ step
     .goto Burning Steppes,62.77,34.99
     >>Kill |cRXP_ENEMY_War Reaver|r or |cRXP_ENEMY_Greater Obsidian Elemental|r. Loot 10 |cRXP_LOOT_Fractured Elemental Shard|r (The Rise of the Machines)
     *The Rise of the Machines: keep it, you turn it in when you go to Hierophant Theodora Mulvadania in Badlands
-    .complete 4061,1
+    .complete -4061,1
     .mob War Reaver
     .mob Greater Obsidian Elemental
     .isOnQuest 4061
@@ -103,6 +103,6 @@ step
     .goto Burning Steppes,25.73,27.10
     >>Prisoner Transport (Precarious Predicament)
     *Precarious Predicament: keep it, you turn it in when you go to Lexlort in Badlands
-    .complete 4121,1
-    .complete 4121,2
+    .complete -4121,1
+    .complete -4121,2
     .isOnQuest 4121

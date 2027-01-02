@@ -92,8 +92,9 @@ def world(quests, faction="Alliance"):
 
 
 def text(guide, order, gray=False):
-    """The steps. Without what makes gray quests skip themselves, unless asked for: the route is the same."""
-    with unittest.mock.patch.object(gen, "last_green", gen.last_green if gray else lambda level: None):
+    """The steps. Without what makes gray and skipped quests skip themselves, unless asked for: the route is the same."""
+    as_is = {"last_green": gen.last_green, "may_skip": gen.may_skip}
+    with unittest.mock.patch.multiple(gen, **as_is if gray else {"last_green": lambda level: None, "may_skip": lambda guide: set()}):
         return "\n".join("\n".join(step) for step in gen.Writer(guide, order).write())
 
 
@@ -778,7 +779,7 @@ class Dungeons(unittest.TestCase):
         for part in ("The Deadmines|r", "by the forge", "Gilnid", ".use 254553", ".complete -92753,1"):
             self.assertIn(part, steps[0])
         self.assertLess(text.index("+Ready to enter The Deadmines"), text.index(steps[0]))
-        self.assertIn("the exit at the back", next(s for s in text.split("\nstep") if ".turnin 92753" in s))
+        self.assertIn("the exit at the back", next(s for s in text.split("\nstep") if ".turnin -92753" in s))
 
     def test_plenty_outside_the_instance_is_done_on_the_way_in(self):
         miner = npc("Miner", WESTFALL, *((42.5 + i / 100, 71.5) for i in range(12)))
@@ -1273,9 +1274,9 @@ class DungeonItems(unittest.TestCase):
     def test_blackrock_spire_is_in_kill_order_although_the_poison_comes_last(self):
         for faction in ("horde", "alliance"):
             out = self.quests_guide(faction, "Blackrock_Spire")
-            self.in_order(out, ".accept 4742 ", ".complete -4742,1", ".complete -4742,2", ".complete -4867,1", ".complete -4742,3", ".turnin 4742 ",
+            self.in_order(out, ".accept 4742 ", ".complete -4742,1", ".complete -4742,2", ".complete -4867,1", ".complete -4742,3", ".turnin -4742 ",
                           ".accept 5160 ", "Let Mother Smolderweb poison you")
-            self.in_order(out[out.index("Let Mother Smolderweb"):], ".turnin 4743 ", ">>Kill |cRXP_ENEMY_Gyth|r")
+            self.in_order(out[out.index("Let Mother Smolderweb"):], ".turnin -4743 ", ">>Kill |cRXP_ENEMY_Gyth|r")
 
     def test_a_boss_is_killed_in_one_go(self):
         for path, dungeon, steps in KillOrder.visits():
@@ -1370,34 +1371,34 @@ class DungeonItems(unittest.TestCase):
     def test_the_gordok_keys_show_in_the_north_wing(self):
         for faction in ("horde", "alliance"):
             out = self.quests_guide(faction, "Dire_Maul")
-            self.in_order(out, "Prince Tortheldrin|r (", ".itemcount 18266,<1", ".accept 5518 ", ".turnin 5518 ", ".accept 7703 ")
+            self.in_order(out, "Prince Tortheldrin|r (", ".itemcount 18266,<1", ".accept 5518 ", ".turnin -5518 ", ".accept 7703 ")
 
     def test_a_shortcut_shows_where_its_key_drops(self):
         for faction in ("horde", "alliance"):
-            self.in_order(self.quests_guide(faction, "Stratholme"), ".accept 5122 ", ".complete -5122,1", ".itemcount 12382,<1", ".turnin 5122 ",
-                          "Aurius helps you", ".turnin 5125 ")
+            self.in_order(self.quests_guide(faction, "Stratholme"), ".accept 5122 ", ".complete -5122,1", ".itemcount 12382,<1", ".turnin -5122 ",
+                          "Aurius helps you", ".turnin -5125 ")
 
     def test_the_gate_to_the_baron_is_told_once_to_who_has_seen_it(self):
         for faction in ("horde", "alliance"):
             step = lambda name, mark: next(s for s in re.split(r"(?m)^(?=step\b)", self.quests_guide(faction, name)) if mark in s)
-            gift = step("Scholomance", ".turnin 5463 ")
+            gift = step("Scholomance", ".turnin -5463 ")
             self.assertIn(dungeon_items.GATE, gift)
             self.assertIn("floor of Baron Rivendare's room", gift)
             aurius = step("Stratholme", "Aurius helps you")
             self.assertIn(dungeon_items.GATE, aurius)
             self.assertRegex(aurius, r"(?m)^    \+Done$")
             out = self.quests_guide(faction, "Stratholme")
-            self.assertNotIn(dungeon_items.GATE, out[out.index("Aurius helps you"):out.index(".turnin 5463 ")])
+            self.assertNotIn(dungeon_items.GATE, out[out.index("Aurius helps you"):out.index(".turnin -5463 ")])
 
     def test_what_a_ritual_or_a_machine_takes_is_told(self):
         for faction in ("horde", "alliance"):
-            self.in_order(self.quests_guide(faction, "Dire_Maul"), ".accept 7631 ", ".collect 18663,1", ".complete -7631,1", ".turnin 7631 ", ".accept 5518 ")
-            for name, hint, mark in (("The_Temple_of_AtalHakkar", dungeon_items.STATUES, ".turnin 3447 "), ("Maraudon", "he turns into Celebras", ".turnin 7044 ")):
+            self.in_order(self.quests_guide(faction, "Dire_Maul"), ".accept 7631 ", ".collect 18663,1", ".complete -7631,1", ".turnin -7631 ", ".accept 5518 ")
+            for name, hint, mark in (("The_Temple_of_AtalHakkar", dungeon_items.STATUES, ".turnin -3447 "), ("Maraudon", "he turns into Celebras", ".turnin -7044 ")):
                 step = next(s for s in re.split(r"(?m)^(?=step\b)", self.quests_guide(faction, name)) if mark in s)
                 self.assertIn(hint, step)
         self.in_order(self.quests_guide("alliance", "Gnomeregan"), ".accept 2930 ", ".collect 9279,1", ".collect 9280,1", ".collect 9282,1", "Enter Gnomeregan",
                       ".collect 9281,1", ".complete -2930,1")
-        self.in_order(self.quests_guide("alliance", "Scholomance"), ".collect 13873,1", ".use 18746", ".turnin 7647 ", "Darkmaster Gandling|r. Loot")
+        self.in_order(self.quests_guide("alliance", "Scholomance"), ".collect 13873,1", ".use 18746", ".turnin -7647 ", "Darkmaster Gandling|r. Loot")
 
     def test_names_only_stops_that_the_kill_order_knows(self):
         for dungeon, keys in dungeon_items.KEYS.items():
@@ -1430,7 +1431,7 @@ class GrayQuests(unittest.TestCase):
     def test_a_quest_that_is_only_talking_is_never_skipped(self):
         out = zone({10: quest("A Letter", 1, 2)}, gray=True)
         self.assertNotIn(".maxlevel", out)
-        self.assertIn(".turnin 10 ", out)
+        self.assertIn(".turnin -10 ", out)  # without ",1": only skipped by who didn't take it
 
     def test_collecting_is_not_only_talking(self):
         self.assertIn(".maxlevel 17", zone({10: quest("Hearts", 1, **wants(2))}, gray=True))
@@ -1519,6 +1520,77 @@ class GrayQuests(unittest.TestCase):
                     unsure |= set(re.findall(r"\.accept (\d+)", step))
                 for q in re.findall(r"\.(?:complete|turnin) (\d+)", step):
                     self.assertFalse(q in unsure and not skipped, (path, q))
+
+
+class SkippedQuests(unittest.TestCase):
+    """What belongs to a quest the player skipped is skipped with it."""
+
+    def check(self, out):
+        steps = re.split(r"(?m)^(?=step\b)", out)
+        kill = next(s for s in steps if ".complete -10,1" in s)
+        self.assertIn(".isOnQuest 10", kill)
+        self.assertNotIn(".isOnQuest", next(s for s in steps if ".accept 10 " in s))
+        self.assertIn(".turnin -10 ", out)
+        then = next(s for s in steps if ".accept 11 " in s)
+        self.assertIn(".isQuestTurnedIn 10", then)
+        self.assertNotIn(".turnin", then)  # it would be passed over with the rest of the step
+
+    def test_in_a_zone_guide_also_when_it_never_turns_gray(self):
+        quests = {10: quest("Wolves", 1, kill=[3]), 11: quest("More Wolves", 1, kill=[3], preQuestSingle=table(10))}
+        with unittest.mock.patch.object(gen, "last_green", lambda level: None):
+            self.check(zone(quests, gray=True))
+
+    def test_in_a_dungeon_guide(self):
+        w = world({10: quest("Wolves", 1, kill=[3]), 11: quest("Bandanas", 1, kill=[6], preQuestSingle=table(10))})
+        out = text(*gen.dungeon_guide(w, DEADMINES, {10, 11}), gray=True)
+        self.check(out)
+        inside = next(s for s in re.split(r"(?m)^(?=step\b)", out) if ".complete -11,1" in s)
+        self.assertIn(".isOnQuest 11", inside)
+
+    def test_no_guide_waits_for_a_quest_that_may_be_skipped(self):
+        for path in gen.GUIDES_DIR.glob("*/*/*.txt"):
+            body = path.read_text(encoding="utf-8")
+            self.assertEqual([], re.findall(r"(?m)^\s*\.(?:complete|turnin) \d.*", body), path)
+            taken = set(re.findall(r"(?m)^\s*\.accept (\d+) ", body))
+            for step in re.split(r"(?m)^(?=step\b)", body)[1:]:
+                if re.search(r"(?m)^\s*\+.*: (?:part \d+ )?done$", step) and taken:  # a box only for who has the quest
+                    self.assertIn(".isOnQuest ", step, path)
+
+
+class LowestLevelFirst(unittest.TestCase):
+    """Dungeon guides pick quests up by the level they ask for, where nothing else decides the order."""
+
+    def accepts(self, quests):
+        w = world(quests)
+        return re.findall(r"\.accept (\d+) ", text(*gen.dungeon_guide(w, DEADMINES, set(quests))))
+
+    def test_with_one_person(self):
+        self.assertEqual(["11", "12", "10"], self.accepts({
+            10: quest("One", 1, kill=[6], requiredLevel=15), 11: quest("Two", 1, kill=[6], requiredLevel=10),
+            12: quest("Three", 1, kill=[6], requiredLevel=12),
+        }))
+
+    def test_a_chain_goes_before_the_level(self):
+        self.assertEqual(["10", "11"], self.accepts({
+            10: quest("One", 1, kill=[6], requiredLevel=15), 11: quest("Two", 1, kill=[6], requiredLevel=10, preQuestSingle=table(10)),
+        }))
+
+    def test_no_detour_for_it(self):
+        nodes = [gen.Node("A", q, places=[(WESTFALL, x, 1.0, ("npc", ("Giver",)))]) for q, x in ((10, 1.0), (11, 2.0), (12, 3.0))]
+        guide = gen.Guide.__new__(gen.Guide)
+        guide.nodes, guide.after = nodes, [set(), set(), set()]
+        levels = {10: 15, 11: 10, 12: 12}
+        guide.w = types.SimpleNamespace(quests={q: {"requiredLevel": level} for q, level in levels.items()})
+        for reach, expected in ((0, [0, 1, 2]), (100000, [1, 2, 0])):
+            with unittest.mock.patch.multiple(gen, SAME_STEP=reach, length=lambda order, nodes: 1000 * (order != [0, 1, 2])):
+                self.assertEqual(expected, guide._lowest_first([0, 1, 2], set()))
+
+    def test_the_lists_of_quests_to_have_are_by_level(self):
+        for path in gen.GUIDES_DIR.glob("*/dungeons/*.txt"):
+            body = path.read_text(encoding="utf-8")
+            for step in re.split(r"(?m)^(?=step\b)", body)[1:]:
+                asked = [int(m[1]) for q in re.findall(r"\.accept (\d+),1 ", step) if (m := re.search(rf"\.accept {q} .*\(level (\d+)\)", body))]
+                self.assertEqual(sorted(asked), asked, path)
 
 
 class Places(unittest.TestCase):
@@ -1733,7 +1805,7 @@ class OptionalDrops(unittest.TestCase):
         steps = [s for s in re.split(r"(?m)^(?=step\b)", text) if "Captain Sander's Treasure Map" in s]
         self.assertEqual(1, len(steps))
         self.assertIn("Optional|r: ", steps[0])
-        self.assertIn(".complete 92744,1", steps[0])  # Murloc Gills, which the dungeon does need
+        self.assertIn(".complete -92744,1", steps[0])  # Murloc Gills, which the dungeon does need
 
 
 class Travel(unittest.TestCase):

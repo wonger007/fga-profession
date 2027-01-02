@@ -22,28 +22,36 @@ step
     .goto 2548,46.26,81.77
     >>At the Alliance farm in Meadowsbrook: Open |cRXP_PICK_Feed Satchel|r. Loot 6 |cRXP_LOOT_Feed Satchel|r (Food for the Taking)
     >>Kill 12 |cRXP_ENEMY_Meadowsbrook Farmhand|r (A Message in Blood)
-    .complete 93787,1
-    .complete 93786,1
+    .complete -93787,1
+    .complete -93786,1
     .mob Meadowsbrook Farmhand
+    .isOnQuest 93787,93786
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin 93786 >>Turn in A Message in Blood
-    .turnin 93787 >>Turn in Food for the Taking
+    .turnin -93786 >>Turn in A Message in Blood
+    .turnin -93787 >>Turn in Food for the Taking
+    .target Krom'rosh
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94483 >>Accept Show Them How It's Done
     .target Krom'rosh
+    .isQuestTurnedIn 93786
+    .isQuestTurnedIn 93787
 step
     .goto 2548,47.84,66.53
     >>South of the river: Kill 8 |cRXP_ENEMY_Farholde Priest|r (Show Them How It's Done)
     >>South of the river: Kill 12 |cRXP_ENEMY_Farholde Scout|r (Show Them How It's Done)
-    .complete 94483,1
-    .complete 94483,2
+    .complete -94483,1
+    .complete -94483,2
     .mob Farholde Priest
     .mob Farholde Scout
+    .isOnQuest 94483
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin 94483 >>Turn in Show Them How It's Done
+    .turnin -94483 >>Turn in Show Them How It's Done
     .target Krom'rosh
 step
     .goto 2548,59.51,43.96
@@ -51,163 +59,241 @@ step
     .accept 94672 >>Accept Encroaching Twilight
     .accept 94680 >>Accept Twilight Missives
     .target Tran'gul
+    .isQuestTurnedIn 94483
 step
     .goto 2548,47.77,47.62
     >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Neophyte|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r (Encroaching Twilight)
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 3 |cRXP_LOOT_Twilight Missive|r (Twilight Missives)
     >>In Sunnyglade: Kill 8 |cRXP_ENEMY_Twilight Raider|r (Encroaching Twilight)
-    .complete 94672,3
-    .complete 94672,2
-    .complete 94680,1
-    .complete 94672,1
+    .complete -94672,3
+    .complete -94672,2
+    .complete -94680,1
+    .complete -94672,1
     .mob Twilight Neophyte
     .mob Twilight Shadowmancer
     .mob Twilight Raider
+    .isOnQuest 94672,94680
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
-    .turnin 94672 >>Turn in Encroaching Twilight
-    .turnin 94680 >>Turn in Twilight Missives
+    .turnin -94672 >>Turn in Encroaching Twilight
+    .turnin -94680 >>Turn in Twilight Missives
+    .target Tran'gul
+step
+    .goto 2548,59.51,43.96
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 94727 >>Accept Digging for Answers
     .target Tran'gul
+    .isQuestTurnedIn 94672
+    .isQuestTurnedIn 94680
 step
     .goto 2548,49.95,46.99
     >>In Sunnyglade: Talk to |cRXP_FRIENDLY_Clubtoe|r or do what the quest asks there (Digging for Answers)
-    .complete 94727,1
+    .complete -94727,1
+    .target Clubtoe
+    .isOnQuest 94727
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
+    .turnin -94727 >>Turn in Digging for Answers
     .target Clubtoe
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
-    .turnin 94727 >>Turn in Digging for Answers
     .accept 95417 >>Accept The Purple Ones
     .accept 95602 >>Accept Sickening Lights
     .target Clubtoe
+    .isQuestTurnedIn 94727
 step
     .goto 2548,47.95,48.02
     >>Talk to |cRXP_FRIENDLY_Twilight Brute|r
-    .turnin 95417 >>Turn in The Purple Ones
+    .turnin -95417 >>Turn in The Purple Ones
+    .target Twilight Brute
+step
+    .goto 2548,47.95,48.02
+    >>Talk to |cRXP_FRIENDLY_Twilight Brute|r
     .accept 95601 >>Accept The Purple Ones
     .target Twilight Brute
+    .isQuestTurnedIn 95417
 step
     .goto 2548,47.19,49.20
     >>In the caves underneath Sunnyglade: Kill 5 |cRXP_ENEMY_Twilight Ritual Circle|r (Sickening Lights)
     >>Kill 5 |cRXP_ENEMY_Empowered Brute|r (The Purple Ones)
     >>Kill 10 |cRXP_ENEMY_Twilight Ritualist|r (The Purple Ones)
-    .complete 95602,1
-    .complete 95601,1
-    .complete 95601,2
+    .complete -95602,1
+    .complete -95601,1
+    .complete -95601,2
     .mob Twilight Ritual Circle
     .mob Empowered Brute
     .mob Twilight Ritualist
+    .isOnQuest 95602,95601
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
-    .turnin 95602 >>Turn in Sickening Lights
-    .turnin 95601 >>Turn in The Purple Ones
+    .turnin -95602 >>Turn in Sickening Lights
+    .turnin -95601 >>Turn in The Purple Ones
+    .target Clubtoe
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .accept 95427 >>Accept Twilight No More!
     .target Clubtoe
+    .isQuestTurnedIn 95601
+    .isQuestTurnedIn 95602
 step
     .goto 2548,44.85,51.20
     >>In the Sunnyglade cave: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Chogg's Head|r (Twilight No More!)
     >>In the Sunnyglade cave: Kill |cRXP_ENEMY_Chogg'Zac|r (elite, bring help). Loot |cRXP_LOOT_Zac's Head|r (Twilight No More!)
-    .complete 95427,1
-    .complete 95427,2
+    .complete -95427,1
+    .complete -95427,2
     .mob Chogg'Zac
+    .isOnQuest 95427
 step
     .goto 2548,49.95,46.99
     >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
-    .turnin 95427 >>Turn in Twilight No More!
+    .turnin -95427 >>Turn in Twilight No More!
+    .target Clubtoe
+step
+    .goto 2548,49.95,46.99
+    >>Talk to |cRXP_FRIENDLY_Clubtoe|r in Sunnyglade
     .accept 95418 >>Accept Spread the Word
     .target Clubtoe
+    .isQuestTurnedIn 95427
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
-    .turnin 95418 >>Turn in Spread the Word
+    .turnin -95418 >>Turn in Spread the Word
+    .target Tran'gul
+step
+    .goto 2548,59.51,43.96
+    >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 95420 >>Accept Land of Giants
     .target Tran'gul
+    .isQuestTurnedIn 95418
 step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
-    .turnin 95420 >>Turn in Land of Giants
+    .turnin -95420 >>Turn in Land of Giants
+    .target Clugfist
+step
+    .goto 2548,64.50,14.69
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .accept 95424 >>Accept Might Makes Right
     .accept 95425 >>Accept Unworthy Champion
     .target Clugfist
+    .isQuestTurnedIn 95420
 step
     .goto 2548,75.38,27.41
     >>Kill 7 |cRXP_ENEMY_Twilight Firecaller|r (Might Makes Right)
     >>Kill 7 |cRXP_ENEMY_Twilight Mauler|r (Might Makes Right)
     >>Kill |cRXP_ENEMY_Klunk|r. Loot |cRXP_LOOT_Skullbasher|r (Unworthy Champion)
-    .complete 95424,2
-    .complete 95424,1
-    .complete 95425,1
+    .complete -95424,2
+    .complete -95424,1
+    .complete -95425,1
     .mob Twilight Firecaller
     .mob Twilight Mauler
     .mob Klunk
+    .isOnQuest 95424,95425
 step
     .goto 2548,64.50,14.69
     >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
-    .turnin 95424 >>Turn in Might Makes Right
-    .turnin 95425 >>Turn in Unworthy Champion
+    .turnin -95424 >>Turn in Might Makes Right
+    .turnin -95425 >>Turn in Unworthy Champion
+    .target Clugfist
+step
+    .goto 2548,64.50,14.69
+    >>Talk to |cRXP_FRIENDLY_Clugfist|r in Bolder'ok
     .accept 95428 >>Accept Clugfist's Decree
     .target Clugfist
+    .isQuestTurnedIn 95424
+    .isQuestTurnedIn 95425
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin 95428 >>Turn in Clugfist's Decree
+    .turnin -95428 >>Turn in Clugfist's Decree
+    .target Krom'rosh
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94744 >>Accept The Wayward Warrior
     .target Krom'rosh
+    .isQuestTurnedIn 95428
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94744 >>Turn in The Wayward Warrior
+    .turnin -94744 >>Turn in The Wayward Warrior
+    .target Da'grosh
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
     .accept 94745 >>Accept Carving a Path
     .accept 94748 >>Accept Break Their Chains
     .target Da'grosh
+    .isQuestTurnedIn 94744
 step
     .goto 2548,28.05,43.30
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
     >>In the Twilight's Shroud: Go to |cRXP_PICK_Rog'mar Scout|r and do what the quest asks, 5 times (Break Their Chains)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
-    .complete 94745,3
-    .complete 94748,1
-    .complete 94745,2
-    .complete 94745,1
+    .complete -94745,3
+    .complete -94748,1
+    .complete -94745,2
+    .complete -94745,1
     .mob Twilight Champion
     .mob Twilight Corrupter
     .mob Twilight Fanatic
     .target Rog'mar Scout
+    .isOnQuest 94745,94748
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94745 >>Turn in Carving a Path
-    .turnin 94748 >>Turn in Break Their Chains
+    .turnin -94745 >>Turn in Carving a Path
+    .turnin -94748 >>Turn in Break Their Chains
+    .target Da'grosh
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
     .accept 94768 >>Accept Bring Me His Head
     .target Da'grosh
+    .isQuestTurnedIn 94745
+    .isQuestTurnedIn 94748
 step
     .goto 2548,25.95,44.24
     >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
-    .complete 94768,1
+    .complete -94768,1
     .mob Overlord Kilgar
+    .isOnQuest 94768
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94768 >>Turn in Bring Me His Head
+    .turnin -94768 >>Turn in Bring Me His Head
+    .target Da'grosh
+step
+    .goto 2548,33.47,37.93
+    >>Talk to |cRXP_FRIENDLY_Da'grosh|r
     .accept 94975 >>Accept A Token of Vengeance
     .accept 95278 >>Accept It Is Time, Brother...
     .target Da'grosh
+    .isQuestTurnedIn 94768
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin 95278 >>Turn in It Is Time, Brother...
+    .turnin -95278 >>Turn in It Is Time, Brother...
+    .target Krom'rosh
+step
+    .goto 2548,59.39,45.63
+    >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
     .accept 94968 >>Accept Eye of Mugg (level 40)
     .target Krom'rosh
+    .isQuestTurnedIn 95278
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
     .accept 94972 >>Accept Tome of Twilight (level 39)
     .target Tran'gul
+    .isQuestTurnedIn 95278
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Before you enter Krol'dok Stronghold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -225,18 +311,21 @@ step
     .mob Twilight Grunt
     .mob Twilight Warlock
     .mob Twilight Outrider
+    .isOnQuest 94975
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Enter Krol'dok Stronghold with a group|r
     >>Kill |cRXP_ENEMY_Nar'gurk|r. Loot |cRXP_LOOT_Tome of Twilight|r (Tome of Twilight)
     .complete -94972,1
     .mob Nar'gurk
+    .isOnQuest 94972
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
     >>Kill |cRXP_ENEMY_Overlord Mugg|r. Loot |cRXP_LOOT_Eye of Mugg|r (Eye of Mugg)
     .complete -94968,1
     .mob Overlord Mugg
+    .isOnQuest 94968
 step
     #label inside1
     .goto 2548,37.45,37.30
@@ -254,36 +343,43 @@ step
     .mob Twilight Grunt
     .mob Twilight Warlock
     .mob Twilight Outrider
+    .isOnQuest 94975
 step
     .goto 2548,33.47,37.93
     >>Talk to |cRXP_FRIENDLY_Da'grosh|r
-    .turnin 94975 >>Turn in A Token of Vengeance
+    .turnin -94975 >>Turn in A Token of Vengeance
     .target Da'grosh
 step
     .goto 2548,59.51,43.96
     >>Talk to |cRXP_FRIENDLY_Tran'gul|r in Rog'mar
-    .turnin 94972 >>Turn in Tome of Twilight
+    .turnin -94972 >>Turn in Tome of Twilight
     .target Tran'gul
 step
     .goto 2548,59.39,45.63
     >>Talk to |cRXP_FRIENDLY_Krom'rosh|r in Rog'mar
-    .turnin 94968 >>Turn in Eye of Mugg
+    .turnin -94968 >>Turn in Eye of Mugg
     .target Krom'rosh
 step
     .goto 2548,59.92,45.97
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
-    .turnin 94973 >>Turn in Krol'dok Moulding
+    .turnin -94973 >>Turn in Krol'dok Moulding
+    .target Kreza Darkthorn
+step
+    .goto 2548,59.92,45.97
+    >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
     .accept 94974 >>Accept Key Ingredients
     .target Kreza Darkthorn
+    .isQuestTurnedIn 94973
 step
     .goto 2548,59.92,45.97
     >>Bring 12 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring 4 |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
-    .complete 94974,2
-    .complete 94974,1
+    .complete -94974,2
+    .complete -94974,1
+    .isOnQuest 94974
 step
     .goto 2548,59.92,45.97
     >>Talk to |cRXP_FRIENDLY_Kreza Darkthorn|r in Rog'mar
-    .turnin 94974 >>Turn in Key Ingredients
+    .turnin -94974 >>Turn in Key Ingredients
     .target Kreza Darkthorn

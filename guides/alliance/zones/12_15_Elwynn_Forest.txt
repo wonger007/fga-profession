@@ -64,13 +64,14 @@ step
 step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
-    .turnin 97220 >>Turn in Philmor's Favor
+    .turnin -97220 >>Turn in Philmor's Favor
     .target Elaine Trias
 step
     .goto Stormwind City,66.56,73.37
     >>Talk to |cRXP_FRIENDLY_Elaine Trias|r
     .accept 97222 >>Accept Gatehouse Goods
     .target Elaine Trias
+    .isQuestTurnedIn 97220
     .maxlevel 21
 step
     .goto Stormwind City,66.48,74.80
@@ -87,7 +88,7 @@ step
 step
     .goto Stormwind City,80.28,70.07
     >>Talk to |cRXP_FRIENDLY_Jasper Fel|r
-    .turnin 92750 >>Turn in Detonation at a Distance
+    .turnin -92750 >>Turn in Detonation at a Distance
     .target Jasper Fel
     .isOnQuest 92750
 step
@@ -100,7 +101,7 @@ step
 step
     .goto Stormwind City,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r in the Dwarven District
-    .turnin 92751 >>Turn in Detonation at a Distance
+    .turnin -92751 >>Turn in Detonation at a Distance
     .target Sprite Jumpsprocket
     .isOnQuest 92751
 step
@@ -111,10 +112,16 @@ step
     *Explosive Consultation: keep it, you turn it in when you go to Alba Fairmoon in Westfall
     *Explosive Consultation: needed for quests in The Deadmines
     .isQuestTurnedIn 92749
+    .isQuestTurnedIn 92751
 step
     .goto Stormwind City,59.73,33.78
     >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .turnin -1097,1 >>Turn in Elmore's Task if you have it
+    .target Grimand Elmore
+    .isOnQuest 1097
+step
+    .goto Stormwind City,59.73,33.78
+    >>Talk to |cRXP_FRIENDLY_Grimand Elmore|r in the Dwarven District
     .accept 353 >>Accept Stormpike's Delivery
     .target Grimand Elmore
     *Stormpike's Delivery: keep it, you turn it in when you go to Mountaineer Stormpike in Loch Modan
@@ -136,13 +143,14 @@ step
 step
     .goto Stormwind City,75.05,30.12
     >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
-    .turnin 97234 >>Turn in Reading Room
+    .turnin -97234 >>Turn in Reading Room
     .target Donyal Tovald
 step
     .goto Stormwind City,75.05,30.12
     >>Talk to |cRXP_FRIENDLY_Donyal Tovald|r
     .accept 97237 >>Accept Shelf Picked
     .target Donyal Tovald
+    .isQuestTurnedIn 97234
     .maxlevel 24
 step
     .goto Stormwind City,75.62,30.49

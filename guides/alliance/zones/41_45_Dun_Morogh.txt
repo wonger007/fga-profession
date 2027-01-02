@@ -69,7 +69,7 @@ step
 step
     .goto Ironforge,33.88,59.15
     >>Talk to |cRXP_FRIENDLY_Dinita Stonemantle|r
-    .turnin 2439 >>Turn in The Platinum Discs
+    .turnin -2439 >>Turn in The Platinum Discs
     .target Dinita Stonemantle
     .isOnQuest 2439
 step
@@ -96,6 +96,6 @@ step
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2361 >>Turn in Restoring the Necklace
+    .turnin -2361 >>Turn in Restoring the Necklace
     .target Talvash del Kissel
     .isOnQuest 2361

@@ -209,7 +209,11 @@ step
     .goto Tanaris,52.30,26.89
     >>Talk to |cRXP_FRIENDLY_Jhordy Lapforge|r in Gadgetzan
     .accept 97536 >>Accept Gnomish Garbage
-    .turnin 97536 >>Turn in Gnomish Garbage
+    .target Jhordy Lapforge
+step
+    .goto Tanaris,52.30,26.89
+    >>Talk to |cRXP_FRIENDLY_Jhordy Lapforge|r in Gadgetzan
+    .turnin -97536 >>Turn in Gnomish Garbage
     .target Jhordy Lapforge
 step
     .goto Tanaris,67.11,23.98
@@ -261,6 +265,11 @@ step
     .goto Tanaris,52.36,26.91
     >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r in Gadgetzan
     .turnin -2941,1 >>Turn in The Borrower if you have it
+    .target Curgle Cranklehop
+    .isOnQuest 2941
+step
+    .goto Tanaris,52.36,26.91
+    >>Talk to |cRXP_FRIENDLY_Curgle Cranklehop|r in Gadgetzan
     .accept 3022 >>Accept Handle With Care
     .target Curgle Cranklehop
     *Handle With Care: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
@@ -309,16 +318,18 @@ step
     .goto Tanaris,46.50,64.20
     >>Open |cRXP_PICK_Gahz'ridian|r. Loot 30 |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
     >>Kill |cRXP_ENEMY_Dunemaul Warlock|r, |cRXP_ENEMY_Dunemaul Enforcer|r or |cRXP_ENEMY_Dunemaul Ogre Mage|r. Loot |cRXP_LOOT_Brilliantly Polished Bangle|r (Dunemaul Dues)
-    .complete 3161,1
+    .complete -3161,1
     .complete -97530,1
     .mob Dunemaul Warlock
     .mob Dunemaul Enforcer
     .mob Dunemaul Ogre Mage
+    .isOnQuest 3161,97530
     .maxlevel 58
 step
     .goto Tanaris,46.50,64.20
     >>Open |cRXP_PICK_Gahz'ridian|r. Loot 30 |cRXP_LOOT_Gahz'ridian Ornament|r (Gahz'ridian)
-    .complete 3161,1
+    .complete -3161,1
+    .isOnQuest 3161
     .xp <59,1
 step
     .goto Tanaris,55.96,71.17
@@ -328,18 +339,20 @@ step
 step
     .goto Tanaris,60.23,64.72
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-17/TN|r
-    .turnin 351 >>Turn in Find OOX-17/TN!
+    .turnin -351 >>Turn in Find OOX-17/TN!
     .target Homing Robot OOX-17/TN
 step
     .goto Tanaris,60.23,64.72
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-17/TN|r
     .accept 648 >>Accept Rescue OOX-17/TN!
     .target Homing Robot OOX-17/TN
+    .isQuestTurnedIn 351
 step
     .goto Tanaris,67.06,23.16
     >>Escort OOX-17/TN to Steamwheedle Port (Rescue OOX-17/TN!)
     *Rescue OOX-17/TN!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 648,1
+    .complete -648,1
+    .isOnQuest 648
 step
     .goto Tanaris,67.06,23.89
     >>Talk to |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r in Steamwheedle Port
@@ -382,5 +395,5 @@ step
 step
     .goto Tanaris,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin 3161 >>Turn in Gahz'ridian
+    .turnin -3161 >>Turn in Gahz'ridian
     .target Marvon Rivetseeker

@@ -21,7 +21,7 @@ step
 step
     .goto Teldrassil,57.83,45.21
     >>Talk to |cRXP_FRIENDLY_Tarindrella|r
-    .turnin 458 >>Turn in The Woodland Protector
+    .turnin -458 >>Turn in The Woodland Protector
     .target Tarindrella
 step
     .goto Teldrassil,57.83,45.21
@@ -29,6 +29,7 @@ step
     .accept 459 >>Accept The Woodland Protector
     .accept 97977 >>Accept Nature's Call
     .target Tarindrella
+    .isQuestTurnedIn 458
     .maxlevel 7
 step
     .goto Teldrassil,56.68,44.25
@@ -103,19 +104,25 @@ step
 step
     .goto Teldrassil,54.59,32.99
     >>Talk to |cRXP_FRIENDLY_Iverron|r
-    .turnin 4495 >>Turn in A Good Friend
+    .turnin -4495 >>Turn in A Good Friend
+    .target Iverron
+step
+    .goto Teldrassil,54.59,32.99
+    >>Talk to |cRXP_FRIENDLY_Iverron|r
     .accept 3519 >>Accept A Friend in Need
     .target Iverron
+    .isQuestTurnedIn 4495
 step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
-    .turnin 3519 >>Turn in A Friend in Need
+    .turnin -3519 >>Turn in A Friend in Need
     .target Dirania Silvershine
 step
     .goto Teldrassil,60.90,41.96
     >>Talk to |cRXP_FRIENDLY_Dirania Silvershine|r in Shadowglen
     .accept 3521 >>Accept Iverron's Antidote
     .target Dirania Silvershine
+    .isQuestTurnedIn 3519
     .maxlevel 8
 step
     .goto Teldrassil,57.73,37.53
@@ -163,7 +170,7 @@ step
 step
     .goto Teldrassil,55.62,59.79
     >>Talk to |cRXP_FRIENDLY_Innkeeper Keldamyr|r in Dolanaar
-    .turnin 2159 >>Turn in Dolanaar Delivery
+    .turnin -2159 >>Turn in Dolanaar Delivery
     .target Innkeeper Keldamyr
 step
     .goto Teldrassil,54.59,32.99
@@ -321,9 +328,14 @@ step
 step
     .goto Teldrassil,66.26,58.52
     >>Talk to |cRXP_FRIENDLY_Gaerolas Talvethren|r in Starbreeze Village
-    .turnin 475 >>Turn in A Troubling Breeze
+    .turnin -475 >>Turn in A Troubling Breeze
+    .target Gaerolas Talvethren
+step
+    .goto Teldrassil,66.26,58.52
+    >>Talk to |cRXP_FRIENDLY_Gaerolas Talvethren|r in Starbreeze Village
     .accept 476 >>Accept Gnarlpine Corruption
     .target Gaerolas Talvethren
+    .isQuestTurnedIn 475
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
@@ -334,7 +346,7 @@ step
 step
     .goto Teldrassil,60.90,68.49
     >>Talk to |cRXP_FRIENDLY_Denalan|r at Lake Al'Ameth
-    .turnin 997 >>Turn in Denalan's Earth
+    .turnin -997 >>Turn in Denalan's Earth
     .target Denalan
 step
     .goto Teldrassil,60.06,69.73
@@ -412,7 +424,7 @@ step
 step
     .goto Teldrassil,55.96,57.27
     >>Talk to |cRXP_FRIENDLY_Athridas Bearmantle|r in Dolanaar
-    .turnin 476 >>Turn in Gnarlpine Corruption
+    .turnin -476 >>Turn in Gnarlpine Corruption
     .target Athridas Bearmantle
 step
     .goto Teldrassil,55.51,57.15

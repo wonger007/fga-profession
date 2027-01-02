@@ -28,10 +28,15 @@ step
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
-    .turnin 92432 >>Turn in An Alarming Request
+    .turnin -92432 >>Turn in An Alarming Request
+    .target Image of Archmage Modera
+step
+    .goto Silverpine Forest,68.62,45.13
+    >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
     .accept 92457 >>Accept Starving Arcane
     .accept 92458 >>Accept Heart of Disruption
     .target Image of Archmage Modera
+    .isQuestTurnedIn 92432
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Before you enter City of Dalaran: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -55,12 +60,14 @@ step
     .mob Seeking Remnant
     .mob Saturated Remnant
     .mob Mana Echo
+    .isOnQuest 92456,92457
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Enter City of Dalaran with a group|r
     >>Kill |cRXP_ENEMY_Arcanic Enigma|r (Power Overwhelming)
     .complete -92489,1
     .mob Arcanic Enigma
+    .isOnQuest 92489
 step
     #label inside1
     .goto Alterac Mountains,8.46,59.21
@@ -68,6 +75,7 @@ step
     >>Kill |cRXP_ENEMY_Shade of the Archmage|r. Loot |cRXP_LOOT_Arcane Mote|r (Heart of Disruption)
     .complete -92458,1
     .mob Shade of the Archmage
+    .isOnQuest 92458
 step
     .goto Alterac Mountains,8.46,59.21
     >>|cRXP_WARN_Before you leave City of Dalaran: get what is still missing|r
@@ -82,19 +90,20 @@ step
     .mob Seeking Remnant
     .mob Saturated Remnant
     .mob Mana Echo
+    .isOnQuest 92456,92457
 step
     .goto Silverpine Forest,68.62,45.13
     >>Talk to |cRXP_FRIENDLY_Image of Archmage Modera|r
-    .turnin 92457 >>Turn in Starving Arcane
-    .turnin 92458 >>Turn in Heart of Disruption
+    .turnin -92457 >>Turn in Starving Arcane
+    .turnin -92458 >>Turn in Heart of Disruption
     .target Image of Archmage Modera
 step
     .goto Stormwind City,31.50,62.61
     >>Talk to |cRXP_FRIENDLY_Shylamiir|r
-    .turnin 92456 >>Turn in A Green Sample
+    .turnin -92456 >>Turn in A Green Sample
     .target Shylamiir
 step
     .goto Stormwind City,48.71,87.62
     >>Talk to |cRXP_FRIENDLY_High Sorcerer Andromath|r at the top of the mages' tower
-    .turnin 92489 >>Turn in Power Overwhelming
+    .turnin -92489 >>Turn in Power Overwhelming
     .target High Sorcerer Andromath

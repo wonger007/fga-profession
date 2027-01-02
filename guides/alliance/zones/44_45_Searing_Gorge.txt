@@ -96,13 +96,18 @@ step
 step
     .goto Searing Gorge,74.47,19.44
     >>Dorius Escort (Suntara Stones)
-    .complete 3367,1
+    .complete -3367,1
+    .isOnQuest 3367
 step
     .goto Searing Gorge,74.45,19.29
     >>Click |cRXP_PICK_Singed Letter|r
-    .turnin 3367 >>Turn in Suntara Stones
+    .turnin -3367 >>Turn in Suntara Stones
+step
+    .goto Searing Gorge,74.45,19.29
+    >>Click |cRXP_PICK_Singed Letter|r
     .accept 3368 >>Accept Suntara Stones
     *Suntara Stones: keep it, you turn it in when you go to Curator Thorius in Ironforge
+    .isQuestTurnedIn 3367
 step
     .goto Searing Gorge,37.65,26.47
     >>Click |cRXP_PICK_Wanted/Missing/Lost & Found|r
@@ -117,58 +122,72 @@ step
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r again (Divine Retribution)
-    .complete 3441,1
+    .complete -3441,1
+    .target Velarok Windblade
+    .isOnQuest 3441
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
+    .turnin -3441 >>Turn in Divine Retribution
     .target Velarok Windblade
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3441 >>Turn in Divine Retribution
     .accept 3442 >>Accept The Flawless Flame
     .target Velarok Windblade
     *The Flawless Flame: needed for quests in Blackrock Depths
+    .isQuestTurnedIn 3441
 step
     .goto Searing Gorge,52.24,50.37
     >>Kill |cRXP_ENEMY_Magma Elemental|r or |cRXP_ENEMY_Blazing Elemental|r. Loot 4 |cRXP_LOOT_Heart of Flame|r (The Flawless Flame)
     >>Kill |cRXP_ENEMY_Heavy War Golem|r or |cRXP_ENEMY_Magma Elemental|r. Loot 4 |cRXP_LOOT_Golem Oil|r (The Flawless Flame)
-    .complete 3442,1
-    .complete 3442,2
+    .complete -3442,1
+    .complete -3442,2
     .mob Magma Elemental
     .mob Blazing Elemental
     .mob Heavy War Golem
+    .isOnQuest 3442
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3442 >>Turn in The Flawless Flame
+    .turnin -3442 >>Turn in The Flawless Flame
+    .target Velarok Windblade
+step
+    .goto Searing Gorge,39.06,38.99
+    >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
     .accept 3443 >>Accept Forging the Shaft
     .target Velarok Windblade
     *Forging the Shaft: needed for quests in Blackrock Depths
+    .isQuestTurnedIn 3442
 step
     .goto Searing Gorge,32.63,55.52
     >>Kill |cRXP_ENEMY_Dark Iron Lookout|r. Loot |cRXP_LOOT_Lookout's Spyglass|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
-    .complete 7728,2
+    .complete -7728,2
     .mob Dark Iron Lookout
+    .isOnQuest 7728
 step
     .goto Searing Gorge,40.01,48.33
     >>Kill |cRXP_ENEMY_Dark Iron Steamsmith|r. Loot |cRXP_LOOT_Smithing Tuyere|r (STOLEN: Smithing Tuyere and Lookout's Spyglass)
     >>Kill 15 |cRXP_ENEMY_Dark Iron Taskmaster|r (JOB OPPORTUNITY: Culling the Competition)
     >>Kill 15 |cRXP_ENEMY_Dark Iron Slaver|r (JOB OPPORTUNITY: Culling the Competition)
     >>Kill |cRXP_ENEMY_Slave Worker|r, |cRXP_ENEMY_Dark Iron Slaver|r or |cRXP_ENEMY_Dark Iron Taskmaster|r. Loot 8 |cRXP_LOOT_Thorium Plated Dagger|r (Forging the Shaft)
-    .complete 7728,1
-    .complete 7729,1
-    .complete 7729,2
-    .complete 3443,1
+    .complete -7728,1
+    .complete -7729,1
+    .complete -7729,2
+    .complete -3443,1
     .mob Dark Iron Steamsmith
     .mob Dark Iron Taskmaster
     .mob Dark Iron Slaver
     .mob Slave Worker
+    .isOnQuest 7728,7729,3443
 step
     .goto Searing Gorge,39.06,38.99
     >>Talk to |cRXP_FRIENDLY_Velarok Windblade|r
-    .turnin 3443 >>Turn in Forging the Shaft
+    .turnin -3443 >>Turn in Forging the Shaft
     .target Velarok Windblade
 step
     .goto Searing Gorge,38.97,27.51
     >>Talk to |cRXP_FRIENDLY_Taskmaster Scrange|r
-    .turnin 7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
-    .turnin 7728 >>Turn in STOLEN: Smithing Tuyere and Lookout's Spyglass
+    .turnin -7729 >>Turn in JOB OPPORTUNITY: Culling the Competition
+    .turnin -7728 >>Turn in STOLEN: Smithing Tuyere and Lookout's Spyglass
     .target Taskmaster Scrange

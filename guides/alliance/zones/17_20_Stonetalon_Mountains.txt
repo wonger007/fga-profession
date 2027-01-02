@@ -35,14 +35,20 @@ step
 step
     .goto Stonetalon Mountains,71.87,60.00
     >>Talk to |cRXP_FRIENDLY_Piznik|r again (Gerenzo's Orders)
-    .complete 1090,1
+    .complete -1090,1
+    .target Piznik
+    .isOnQuest 1090
+step
+    .goto Stonetalon Mountains,71.87,60.00
+    >>Talk to |cRXP_FRIENDLY_Piznik|r
+    .turnin -1090 >>Turn in Gerenzo's Orders
     .target Piznik
 step
     .goto Stonetalon Mountains,71.87,60.00
     >>Talk to |cRXP_FRIENDLY_Piznik|r
-    .turnin 1090 >>Turn in Gerenzo's Orders
     .accept 1092 >>Accept Gerenzo's Orders
     .target Piznik
+    .isQuestTurnedIn 1090
 step
     .goto Stonetalon Mountains,59.90,66.85
     >>Talk to |cRXP_FRIENDLY_Kaela Shadowspear|r
@@ -59,7 +65,7 @@ step
 step
     .goto Stonetalon Mountains,59.52,67.15
     >>Talk to |cRXP_FRIENDLY_Gaxim Rustfizzle|r
-    .turnin 1085 >>Turn in On Guard in Stonetalon
+    .turnin -1085 >>Turn in On Guard in Stonetalon
     .target Gaxim Rustfizzle
     .isOnQuest 1085
 step
@@ -97,7 +103,7 @@ step
 step
     .goto Stonetalon Mountains,58.99,62.60
     >>Talk to |cRXP_FRIENDLY_Ziz Fizziks|r in Windshear Crag
-    .turnin 1092 >>Turn in Gerenzo's Orders
+    .turnin -1092 >>Turn in Gerenzo's Orders
     .turnin -1483,1 >>Turn in Ziz Fizziks if you have it
     .target Ziz Fizziks
 step

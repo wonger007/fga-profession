@@ -32,7 +32,7 @@ step
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
-    .turnin 88812 >>Turn in Reclaiming Ravencrest
+    .turnin -88812 >>Turn in Reclaiming Ravencrest
     .target Commander Truesong
     .isOnQuest 88812
 step
@@ -42,6 +42,7 @@ step
     .target Commander Truesong
     *Only if you have done Preserving Eldarath (88809, in the 50 guide)
     .isQuestTurnedIn 88809
+    .isQuestTurnedIn 88812
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
@@ -52,7 +53,7 @@ step
 step
     .goto Azshara,41.02,53.05
     >>Kill |cRXP_ENEMY_Warlord Krellian|r. Loot |cRXP_LOOT_Krellian's Head|r (The Head of the Serpent)
-    .complete 88813,1
+    .complete -88813,1
     .mob Warlord Krellian
     .isOnQuest 88813
 step
@@ -65,7 +66,7 @@ step
 step
     .goto Azshara,71.20,89.47
     >>In the ruins of the Ravencrest Monument: Open |cRXP_PICK_Mark of the Queen|r. Loot |cRXP_LOOT_Mark of the Queen|r (A Monumental Task)
-    .complete 89038,1
+    .complete -89038,1
     .isOnQuest 89038
 step
     .goto Azshara,63.01,21.43
@@ -79,22 +80,22 @@ step
     .goto Azshara,64.28,17.73
     >>Kill 6 |cRXP_ENEMY_Legashi Hellraiser|r (Thinning Their Forces)
     >>Kill 4 |cRXP_ENEMY_Legashi Soulstealer|r (Thinning Their Forces)
-    .complete 86792,1
-    .complete 86792,2
+    .complete -86792,1
+    .complete -86792,2
     .mob Legashi Hellraiser
     .mob Legashi Soulstealer
     .isOnQuest 86792
 step
     .goto Azshara,66.75,18.80
     >>Go to |cRXP_PICK_Prince Halanox|r and do what the quest asks (Blackmaw Counter-Offensive)
-    .complete 86814,1
+    .complete -86814,1
     .use 235518
     .target Prince Halanox
     .isOnQuest 86814
 step
     .goto Azshara,65.90,16.83
     >>Kill 2 |cRXP_ENEMY_Legashi Blackguard|r (Thinning Their Forces)
-    .complete 86792,3
+    .complete -86792,3
     .mob Legashi Blackguard
     .isOnQuest 86792
 step
@@ -105,17 +106,18 @@ step
 step
     .goto Azshara,62.67,17.89
     >>Help Graal break out of Legashi Stronghold (Later, Satyr)
-    .complete 86796,1
+    .complete -86796,1
+    .isOnQuest 86796
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86792 >>Turn in Thinning Their Forces
+    .turnin -86792 >>Turn in Thinning Their Forces
     .target Korsa
     .isOnQuest 86792
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86796 >>Turn in Later, Satyr
+    .turnin -86796 >>Turn in Later, Satyr
     .target Korsa
 step
     .goto Azshara,63.01,21.43
@@ -125,6 +127,7 @@ step
     *Return to Rageroar: needed for quests in Blackmaw Hold
     *Only if you have done Master Feardred (86777, in the 50 guide)
     .isQuestTurnedIn 86777
+    .isQuestTurnedIn 86792
 step
     .goto Azshara,35.80,26.40
     >>Kill |cRXP_ENEMY_Legashi Slayer|r or |cRXP_ENEMY_Legashi Satyr|r until you get |cRXP_LOOT_Feathered Charm Necklace|r, then use it to start the quest
@@ -138,7 +141,8 @@ step
     .goto Azshara,41.31,20.10
     >>You already carry |cRXP_LOOT_Feathered Charm Necklace|r (A Lost Memento)
     *The arrow points to your next stop
-    .complete 92070,1
+    .complete -92070,1
+    .isOnQuest 92070
 step
     .goto Azshara,41.31,20.10
     >>Talk to |cRXP_FRIENDLY_Lorekeeper Nok|r at Ursolan
@@ -148,7 +152,7 @@ step
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
-    .turnin 86797 >>Turn in Return to Rageroar
+    .turnin -86797 >>Turn in Return to Rageroar
     .target Gatekeeper Rageroar
     .isOnQuest 86797
 step
@@ -162,18 +166,18 @@ step
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
-    .turnin 86814 >>Turn in Blackmaw Counter-Offensive
+    .turnin -86814 >>Turn in Blackmaw Counter-Offensive
     .target Gatekeeper Rageroar
     .isOnQuest 86814
 step
     .goto Azshara,43.17,18.09
     >>Talk to |cRXP_FRIENDLY_Unele|r
-    .turnin 92070 >>Turn in A Lost Memento
+    .turnin -92070 >>Turn in A Lost Memento
     .target Unele
 step
     .goto Azshara,50.56,42.70
     >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r
-    .turnin 89038 >>Turn in A Monumental Task
+    .turnin -89038 >>Turn in A Monumental Task
     .target Saria Fairmoon
     .isOnQuest 89038
 step
@@ -185,13 +189,13 @@ step
 step
     .goto Azshara,50.56,42.70
     >>Talk to |cRXP_FRIENDLY_Saria Fairmoon|r again (Your Final Reward)
-    .complete 89053,1
+    .complete -89053,1
     .target Saria Fairmoon
     .isOnQuest 89053
 step
     .goto Azshara,49.42,41.81
     >>Click |cRXP_PICK_Saria's Knapsack|r
-    .turnin 89053 >>Turn in Your Final Reward
+    .turnin -89053 >>Turn in Your Final Reward
     .isOnQuest 89053
 step
     .goto Azshara,49.42,41.81
@@ -201,13 +205,13 @@ step
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
-    .turnin 88813 >>Turn in The Head of the Serpent
+    .turnin -88813 >>Turn in The Head of the Serpent
     .target Commander Truesong
     .isOnQuest 88813
 step
     .goto Azshara,11.81,78.36
     >>Talk to |cRXP_FRIENDLY_Commander Truesong|r at Talrendis Point
-    .turnin 89470 >>Turn in Ill Tidings
+    .turnin -89470 >>Turn in Ill Tidings
     .target Commander Truesong
     .isOnQuest 89470
 step

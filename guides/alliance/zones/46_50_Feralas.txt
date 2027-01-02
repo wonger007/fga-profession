@@ -27,22 +27,29 @@ step
 step
     .goto Feralas,38.22,10.30
     >>Talk to |cRXP_FRIENDLY_Shay Leafrunner|r
-    .turnin 2844 >>Turn in The Giant Guardian
+    .turnin -2844 >>Turn in The Giant Guardian
+    .target Shay Leafrunner
+step
+    .goto Feralas,38.22,10.30
+    >>Talk to |cRXP_FRIENDLY_Shay Leafrunner|r
     .accept 2845 >>Accept Wandering Shay
     .target Shay Leafrunner
+    .isQuestTurnedIn 2844
 step
     .goto Feralas,38.25,10.29
     >>Open |cRXP_PICK_Shay's Chest|r. Loot |cRXP_LOOT_Shay's Bell|r (Wandering Shay)
     +Wandering Shay: part 1 done
+    .isOnQuest 2845
 step
     .goto Feralas,42.33,21.85
     >>Take Shay Leafrunner to Rockbiter's camp (Wandering Shay)
-    .complete 2845,1
-    .complete 2845,2
+    .complete -2845,1
+    .complete -2845,2
+    .isOnQuest 2845
 step
     .goto Feralas,42.39,22.00
     >>Talk to |cRXP_FRIENDLY_Rockbiter|r
-    .turnin 2845 >>Turn in Wandering Shay
+    .turnin -2845 >>Turn in Wandering Shay
     .target Rockbiter
 step
     .goto Feralas,45.12,25.57
@@ -67,7 +74,7 @@ step
     .goto Feralas,45.12,25.57
     >>Get |cRXP_LOOT_Videre Elixir|r from |cRXP_FRIENDLY_Gregan Brewspewer|r. You may have to buy it or do something for it (The Videre Elixir)
     *The Videre Elixir: keep it, you turn it in when you go to Donova Snowden in Winterspring
-    .complete 3909,1
+    .complete -3909,1
     .target Gregan Brewspewer
     .isOnQuest 3909
 step
@@ -99,7 +106,7 @@ step
 step
     .goto Feralas,32.45,43.79
     >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
-    .turnin 3788 >>Turn in Jonespyre's Request
+    .turnin -3788 >>Turn in Jonespyre's Request
     .target Quintis Jonespyre
     .isOnQuest 3788
 step
@@ -113,25 +120,25 @@ step
     .goto Feralas,32.45,43.79
     >>Get 10 |cRXP_LOOT_Morrowgrain|r. Check the quest log for where. You need |cRXP_LOOT_Evergreen Pouch|r for this, which the quest gives you (The Mystery of Morrowgrain)
     *The arrow points to your next stop
-    .complete 3791,1
+    .complete -3791,1
     .use 11020
     .isOnQuest 3791
 step
     .goto Feralas,32.45,43.79
     >>Talk to |cRXP_FRIENDLY_Quintis Jonespyre|r in Feathermoon Stronghold, at the very top
-    .turnin 3791 >>Turn in The Mystery of Morrowgrain
+    .turnin -3791 >>Turn in The Mystery of Morrowgrain
     .target Quintis Jonespyre
     .isOnQuest 3791
 step
     .goto Feralas,38.83,13.17
     >>Open |cRXP_PICK_Equinex Monolith|r. Loot |cRXP_LOOT_Stave of Equinex|r. You need |cRXP_LOOT_Troyas' Stave|r for this, which the quest gives you (The Stave of Equinex)
-    .complete 2879,1
+    .complete -2879,1
     .use 9263
     .isOnQuest 2879
 step
     .goto Feralas,38.83,13.17
     >>Click |cRXP_PICK_Equinex Monolith|r
-    .turnin 2879 >>Turn in The Stave of Equinex
+    .turnin -2879 >>Turn in The Stave of Equinex
     .isOnQuest 2879
 step
     .goto Feralas,38.83,13.17
@@ -142,12 +149,12 @@ step
     .goto Feralas,31.78,45.50
     >>You already carry |cRXP_LOOT_A Sparkling Stone|r (The Morrow Stone)
     *The arrow points to your next stop
-    .complete 2942,1
+    .complete -2942,1
     .isOnQuest 2942
 step
     .goto Feralas,31.78,45.50
     >>Talk to |cRXP_FRIENDLY_Troyas Moonbreeze|r in Feathermoon Stronghold
-    .turnin 2942 >>Turn in The Morrow Stone
+    .turnin -2942 >>Turn in The Morrow Stone
     .target Troyas Moonbreeze
     .isOnQuest 2942
 step

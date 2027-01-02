@@ -7,47 +7,53 @@
 #displayname Wailing Caverns (from level 13)
 
 step
-    .goto The Barrens,63.09,37.61
+    .goto The Barrens,62.37,37.62
     >>|cRXP_WARN_The quests for Wailing Caverns, and those before them, open between level 13 and 18. This guide picks them all up before you go in, so at level 18 one trip does the most|r
     +Start collecting the quests
-step
-    .goto The Barrens,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
-    .accept 959 >>Accept Trouble at the Docks (level 14)
-    .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
     .accept 865 >>Accept Raptor Horns
     .target Mebok Mizzyrix
 step
+    .goto The Barrens,63.09,37.61
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
+    .accept 959 >>Accept Trouble at the Docks (level 14)
+    .target Crane Operator Bigglefuzz
+step
     .goto The Barrens,60.25,32.21
     >>Kill |cRXP_ENEMY_Sunscale Scytheclaw|r or |cRXP_ENEMY_Ishamuhale|r. Loot 5 |cRXP_LOOT_Intact Raptor Horn|r (Raptor Horns)
-    .complete 865,1
+    .complete -865,1
     .mob Sunscale Scytheclaw
     .mob Ishamuhale
+    .isOnQuest 865
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
-    .turnin 865 >>Turn in Raptor Horns
-    .accept 1491 >>Accept Smart Drinks
+    .turnin -865 >>Turn in Raptor Horns
     .target Mebok Mizzyrix
 step
-    .goto The Barrens,46.01,35.74
-    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
-    .accept 1487 >>Accept Deviate Eradication (level 15)
-    .target Ebru
+    .goto The Barrens,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
+    .accept 1491 >>Accept Smart Drinks
+    .target Mebok Mizzyrix
+    .isQuestTurnedIn 865
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
     .accept 1486 >>Accept Deviate Hides
     .target Nalpak
 step
+    .goto The Barrens,46.01,35.74
+    >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
+    .accept 1487 >>Accept Deviate Eradication (level 15)
+    .target Ebru
+step
     .goto The Barrens,46.83,34.66
     >>|cRXP_WARN_You now have every quest for Wailing Caverns that starts outside. If one isn't ticked, go back and get it|r
     .accept 1486,1 >>Deviate Hides
-    .accept 959,1 >>Trouble at the Docks
     .accept 1491,1 >>Smart Drinks
+    .accept 959,1 >>Trouble at the Docks
     .accept 1487,1 >>Deviate Eradication
     *Next, outside the instance: Trouble at the Docks, Deviate Hides, Smart Drinks
     +I have all the quests for Wailing Caverns
@@ -55,28 +61,31 @@ step
     .goto The Barrens,46.83,34.66
     >>Kill |cRXP_ENEMY_Mad Magglish|r (elite, bring help). Loot |cRXP_LOOT_99-Year-Old Port|r (Trouble at the Docks)
     *Trouble at the Docks: outside the instance, before you go in
-    .complete 959,1
+    .complete -959,1
     .mob Mad Magglish
+    .isOnQuest 959
 step
     .goto The Barrens,47.41,33.39
     >>Kill |cRXP_ENEMY_Deviate Creeper|r, |cRXP_ENEMY_Deviate Slayer|r or |cRXP_ENEMY_Deviate Lurker|r (elite, bring help). Loot 20 |cRXP_LOOT_Deviate Hide|r (Deviate Hides)
     *Deviate Hides: outside the instance, before you go in. There is more of it inside
-    .complete 1486,1
+    .complete -1486,1
     .mob Deviate Creeper
     .mob Deviate Slayer
     .mob Deviate Lurker
+    .isOnQuest 1486
 step
     .goto The Barrens,48.25,32.24
     >>Kill |cRXP_ENEMY_Devouring Ectoplasm|r (elite, bring help). Loot 6 |cRXP_LOOT_Wailing Essence|r (Smart Drinks)
     *Smart Drinks: outside the instance, before you go in. There is more of it inside
-    .complete 1491,1
+    .complete -1491,1
     .mob Devouring Ectoplasm
+    .isOnQuest 1491
 step
     .goto The Barrens,46.00,36.50
     >>|cRXP_WARN_Before you enter Wailing Caverns: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 1486,1 >>Deviate Hides
-    .accept 959,1 >>Trouble at the Docks
     .accept 1491,1 >>Smart Drinks
+    .accept 959,1 >>Trouble at the Docks
     .accept 1487,1 >>Deviate Eradication
     *You get these inside: The Glowing Shard
     +Ready to enter Wailing Caverns
@@ -96,6 +105,7 @@ step
     .mob Deviate Viper
     .mob Deviate Shambler
     .mob Deviate Dreadfang
+    .isOnQuest 1487
 step
     #label inside1
     .goto The Barrens,46.00,36.50
@@ -121,34 +131,36 @@ step
     .mob Deviate Viper
     .mob Deviate Shambler
     .mob Deviate Dreadfang
+    .isOnQuest 1487
 step
     .goto The Barrens,45.99,35.66
     >>Talk to |cRXP_FRIENDLY_Nalpak|r in the cave above the entrance
-    .turnin 1486 >>Turn in Deviate Hides
+    .turnin -1486 >>Turn in Deviate Hides
     .target Nalpak
 step
     .goto The Barrens,46.01,35.74
     >>Talk to |cRXP_FRIENDLY_Ebru|r in the cave above the entrance
-    .turnin 1487 >>Turn in Deviate Eradication
+    .turnin -1487 >>Turn in Deviate Eradication
     .target Ebru
 step
     .goto The Barrens,62.37,37.62
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r in Ratchet
-    .turnin 1491 >>Turn in Smart Drinks
+    .turnin -1491 >>Turn in Smart Drinks
     .target Mebok Mizzyrix
 step
     .goto The Barrens,63.09,37.61
     >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r in Ratchet
-    .turnin 959 >>Turn in Trouble at the Docks
+    .turnin -959 >>Turn in Trouble at the Docks
     .target Crane Operator Bigglefuzz
 step
     .goto The Barrens,62.98,37.22
     >>Talk to |cRXP_FRIENDLY_Sputtervalve|r or do what the quest asks there (The Glowing Shard)
-    .complete 6981,1
+    .complete -6981,1
     .use 10441
     .target Sputtervalve
+    .isOnQuest 6981
 step
     .goto The Barrens,48.18,32.78
     >>Talk to |cRXP_FRIENDLY_Falla Sagewind|r on top of the mountain
-    .turnin 6981 >>Turn in The Glowing Shard
+    .turnin -6981 >>Turn in The Glowing Shard
     .target Falla Sagewind

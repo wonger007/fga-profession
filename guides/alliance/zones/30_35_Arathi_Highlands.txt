@@ -120,7 +120,7 @@ step
 step
     .goto Arathi Highlands,22.48,24.15
     >>Click |cRXP_PICK_Hastily Rolled-Up Satchel|r
-    .turnin 79976 >>Turn in This Must Be The Place
+    .turnin -79976 >>Turn in This Must Be The Place
     .isOnQuest 79976
 step
     .goto Arathi Highlands,30.97,29.79
@@ -302,5 +302,5 @@ step
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 663 >>Turn in Land Ho!
+    .turnin -663 >>Turn in Land Ho!
     .target Shakes O'Breen

@@ -31,26 +31,41 @@ step
 step
     .goto Dustwallow Marsh,35.21,30.66
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
-    .turnin -95283,1 >>Turn in The Missing Kor'kron if you have it
     .accept 95284 >>Accept The Elite of the Elite
     .target Nazeer Bloodpike
     *The Elite of the Elite: needed for quests in Alcaz Prison
 step
+    .goto Dustwallow Marsh,35.21,30.66
+    >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r in Brackenwall Village
+    .turnin -95283,1 >>Turn in The Missing Kor'kron if you have it
+    .target Nazeer Bloodpike
+    .isOnQuest 95283
+step
     .goto Dustwallow Marsh,70.30,18.85
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
-    .turnin 95284 >>Turn in The Elite of the Elite
+    .turnin -95284 >>Turn in The Elite of the Elite
+    .target Sergeant Ulka
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
     .accept 95285 >>Accept Right Place, Wrong Time
     .target Sergeant Ulka
     *Right Place, Wrong Time: needed for quests in Alcaz Prison
+    .isQuestTurnedIn 95284
 step
     .goto Dustwallow Marsh,70.30,18.85
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r again (Right Place, Wrong Time)
-    .complete 95285,1
+    .complete -95285,1
+    .target Sergeant Ulka
+    .isOnQuest 95285
+step
+    .goto Dustwallow Marsh,70.30,18.85
+    >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
+    .turnin -95285 >>Turn in Right Place, Wrong Time
     .target Sergeant Ulka
 step
     .goto Dustwallow Marsh,70.30,18.85
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
-    .turnin 95285 >>Turn in Right Place, Wrong Time
     .accept 95309 >>Accept No Orc Left Behind
     .accept 96332 >>Accept A Little Payback
     .accept 96334 >>Accept Blood Red Bandanas
@@ -60,6 +75,7 @@ step
     *No Orc Left Behind: done inside Alcaz Prison. Pick it up now, finish it with a group
     *A Little Payback: done inside Alcaz Prison. Pick it up now, finish it with a group
     *Blood Red Bandanas: done inside Alcaz Prison. Pick it up now, finish it with a group
+    .isQuestTurnedIn 95285
 step
     .goto Dustwallow Marsh,70.43,19.08
     >>Talk to |cRXP_FRIENDLY_Dead Orc|r

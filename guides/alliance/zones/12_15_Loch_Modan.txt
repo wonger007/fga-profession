@@ -208,8 +208,12 @@ step
 step
     .goto Loch Modan,24.76,18.40
     >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
-    .turnin 1339 >>Turn in Mountaineer Stormpike's Task
+    .turnin -1339 >>Turn in Mountaineer Stormpike's Task
     .turnin -353,1 >>Turn in Stormpike's Delivery if you have it
+    .target Mountaineer Stormpike
+step
+    .goto Loch Modan,24.76,18.40
+    >>Talk to |cRXP_FRIENDLY_Mountaineer Stormpike|r upstairs in the northern guard tower
     .accept 1338 >>Accept Stormpike's Order
     .target Mountaineer Stormpike
     *Stormpike's Order: keep it, you turn it in when you go to Furen Longbeard in Stormwind City
@@ -321,10 +325,15 @@ step
 step
     .goto Loch Modan,37.24,47.38
     >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
-    .turnin 298 >>Turn in Excavation Progress Report
+    .turnin -298 >>Turn in Excavation Progress Report
+    .target Jern Hornhelm
+step
+    .goto Loch Modan,37.24,47.38
+    >>Talk to |cRXP_FRIENDLY_Jern Hornhelm|r in Thelsamar, downstairs in the house
     .accept 301 >>Accept Report to Ironforge
     .target Jern Hornhelm
     *Report to Ironforge: keep it, you turn it in when you go to Prospector Stormpike in Ironforge
+    .isQuestTurnedIn 298
 step
     .goto Loch Modan,37.24,47.38
     >>|cRXP_WARN_The next quests are for level 15 and up. If you're lower, do another zone of your level first|r
@@ -337,7 +346,7 @@ step
 step
     .goto Loch Modan,64.90,66.66
     >>Talk to |cRXP_FRIENDLY_Magmar Fellhew|r
-    .turnin 436 >>Turn in Ironband's Excavation
+    .turnin -436 >>Turn in Ironband's Excavation
     .target Magmar Fellhew
 step
     .goto Loch Modan,64.90,66.66

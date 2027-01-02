@@ -30,12 +30,12 @@ step
     .goto Swamp of Sorrows,13.67,71.72
     >>You already carry |cRXP_LOOT_Chained Essence of Eranikus|r (The Essence of Eranikus)
     *The arrow points to your next stop
-    .complete 3374,1
+    .complete -3374,1
     .isOnQuest 3374
 step
     .goto Swamp of Sorrows,13.67,71.72
     >>Talk to |cRXP_FRIENDLY_Itharius|r
-    .turnin 3374 >>Turn in The Essence of Eranikus
+    .turnin -3374 >>Turn in The Essence of Eranikus
     .target Itharius
     .isOnQuest 3374
 step
@@ -49,8 +49,11 @@ step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .turnin -2681,1 >>Turn in The Stones That Bind Us if you have it
+    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
+    .turnin -2783,1 >>Turn in Petty Squabbles if you have it
+    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
     .target Fallen Hero of the Horde
-    .isOnQuest 2681
+    .isOnQuest 2681,2743,2783,3626
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
@@ -61,27 +64,14 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin -2743,1 >>Turn in The Cover of Darkness if you have it
-    .turnin -2783,1 >>Turn in Petty Squabbles if you have it
-    .target Fallen Hero of the Horde
-    .isOnQuest 2743,2783
-step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
     .accept 2801 >>Accept A Tale of Sorrow
     .target Fallen Hero of the Horde
     *Only if you have done Petty Squabbles (2783, starts in Blasted Lands)
     .isQuestTurnedIn 2783
 step
-    .goto Swamp of Sorrows,34.29,66.14
-    >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin -3626,1 >>Turn in Return to the Blasted Lands if you have it
-    .target Fallen Hero of the Horde
-    .isOnQuest 3626
-step
     .goto Swamp of Sorrows,33.49,65.99
     >>Talk to |cRXP_FRIENDLY_Corporal Thund Splithoof|r
-    .turnin 2702 >>Turn in Heroes of Old
+    .turnin -2702 >>Turn in Heroes of Old
     .target Corporal Thund Splithoof
     .isOnQuest 2702
 step
@@ -93,7 +83,7 @@ step
 step
     .goto Swamp of Sorrows,33.26,66.22
     >>Click |cRXP_PICK_Spectral Lockbox|r
-    .turnin 2701 >>Turn in Heroes of Old
+    .turnin -2701 >>Turn in Heroes of Old
     .isOnQuest 2701
 step
     .goto Swamp of Sorrows,34.29,66.14
@@ -105,13 +95,13 @@ step
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r again (A Tale of Sorrow)
-    .complete 2801,1
+    .complete -2801,1
     .target Fallen Hero of the Horde
     .isOnQuest 2801
 step
     .goto Swamp of Sorrows,34.29,66.14
     >>Talk to |cRXP_FRIENDLY_Fallen Hero of the Horde|r
-    .turnin 2801 >>Turn in A Tale of Sorrow
+    .turnin -2801 >>Turn in A Tale of Sorrow
     .target Fallen Hero of the Horde
     .isOnQuest 2801
 step
@@ -130,12 +120,12 @@ step
 step
     .goto Swamp of Sorrows,24.69,31.48
     >>Watch Onku's vision with Magtoor (Visions of Another)
-    .complete 93679,1
+    .complete -93679,1
     .isOnQuest 93679
 step
     .goto Swamp of Sorrows,25.98,31.40
     >>Talk to |cRXP_FRIENDLY_Magtoor|r at the Harborage
-    .turnin 93679 >>Turn in Visions of Another
+    .turnin -93679 >>Turn in Visions of Another
     .target Magtoor
     .isOnQuest 93679
 step

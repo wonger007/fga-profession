@@ -37,7 +37,7 @@ step
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
-    .turnin 1282 >>Turn in They Call Him Smiling Jim
+    .turnin -1282 >>Turn in They Call Him Smiling Jim
     .target Captain Garran Vimes
 step
     .goto Dustwallow Marsh,67.88,48.24
@@ -55,6 +55,11 @@ step
     .goto Dustwallow Marsh,66.46,45.15
     >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
     .turnin -1132,1 >>Turn in Fiora Longears if you have it
+    .target Fiora Longears
+    .isOnQuest 1132
+step
+    .goto Dustwallow Marsh,66.46,45.15
+    >>Talk to |cRXP_FRIENDLY_Fiora Longears|r in Theramore, in the inn
     .accept 1133 >>Accept Journey to Astranaar
     .target Fiora Longears
     *Journey to Astranaar: keep it, you turn it in when you go to Shindrell Swiftfire in Ashenvale
@@ -84,10 +89,12 @@ step
     .goto Dustwallow Marsh,29.70,47.64
     >>Click |cRXP_PICK_Hoofprints|r
     .accept 1284 >>Accept Suspicious Hoofprints
+    .isQuestTurnedIn 1282,1302
 step
     .goto Dustwallow Marsh,29.63,48.62
     >>Click |cRXP_PICK_Black Shield|r
     .accept 1253 >>Accept The Black Shield
+    .isQuestTurnedIn 1302,1282
 step
     .goto Thousand Needles,16.21,41.61
     >>Kill |cRXP_ENEMY_Highperch Wyvern|r, |cRXP_ENEMY_Highperch Consort|r or |cRXP_ENEMY_Heartrazor|r (elite, bring help). Loot 10 |cRXP_LOOT_Highperch Venom Sac|r (Highperch Venom)
@@ -100,17 +107,27 @@ step
 step
     .goto Dustwallow Marsh,65.00,47.00
     >>Talk to |cRXP_FRIENDLY_Theramore Lieutenant|r
-    .turnin 1219 >>Turn in The Orc Report
+    .turnin -1219 >>Turn in The Orc Report
+    .target Theramore Lieutenant
+step
+    .goto Dustwallow Marsh,65.00,47.00
+    >>Talk to |cRXP_FRIENDLY_Theramore Lieutenant|r
     .accept 1220 >>Accept Captain Vimes
     .target Theramore Lieutenant
+    .isQuestTurnedIn 1219
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
-    .turnin 1220 >>Turn in Captain Vimes
-    .turnin 1253 >>Turn in The Black Shield
-    .turnin 1284 >>Turn in Suspicious Hoofprints
+    .turnin -1220 >>Turn in Captain Vimes
+    .turnin -1253 >>Turn in The Black Shield
+    .turnin -1284 >>Turn in Suspicious Hoofprints
+    .target Captain Garran Vimes
+step
+    .goto Dustwallow Marsh,68.21,48.62
+    >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
     .accept 1319 >>Accept The Black Shield
     .target Captain Garran Vimes
+    .isQuestTurnedIn 1253
 step
     .goto Dustwallow Marsh,66.44,51.46
     >>Buy 3 |cRXP_LOOT_Soothing Spices|r from |cRXP_FRIENDLY_Helenia Olden|r (Soothing Spices)
@@ -121,9 +138,14 @@ step
 step
     .goto Dustwallow Marsh,64.75,50.43
     >>Talk to |cRXP_FRIENDLY_Caz Twosprocket|r in Theramore
-    .turnin 1319 >>Turn in The Black Shield
+    .turnin -1319 >>Turn in The Black Shield
+    .target Caz Twosprocket
+step
+    .goto Dustwallow Marsh,64.75,50.43
+    >>Talk to |cRXP_FRIENDLY_Caz Twosprocket|r in Theramore
     .accept 1320 >>Accept The Black Shield
     .target Caz Twosprocket
+    .isQuestTurnedIn 1319
 step
     .goto Dustwallow Marsh,66.42,49.26
     >>Talk to |cRXP_FRIENDLY_Archmage Tervosh|r in Theramore, at the top of the tower
@@ -139,7 +161,7 @@ step
 step
     .goto Dustwallow Marsh,68.21,48.62
     >>Talk to |cRXP_FRIENDLY_Captain Garran Vimes|r in Theramore, upstairs in the keep
-    .turnin 1320 >>Turn in The Black Shield
+    .turnin -1320 >>Turn in The Black Shield
     .target Captain Garran Vimes
 step
     .goto Dustwallow Marsh,66.46,45.15

@@ -31,7 +31,7 @@ step
 step
     .goto Hillsbrad Foothills,61.44,19.06
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r in Tarren Mill
-    .turnin 2933 >>Turn in Venom Bottles
+    .turnin -2933 >>Turn in Venom Bottles
     .target Apothecary Lydon
 step
     .goto Hillsbrad Foothills,61.44,19.06
@@ -39,6 +39,7 @@ step
     .accept 2934 >>Accept Undamaged Venom Sac
     .target Apothecary Lydon
     *Undamaged Venom Sac: needed for quests in Zul'Farrak
+    .isQuestTurnedIn 2933
     .maxlevel 56
 step
     .goto The Hinterlands,33.75,75.21
@@ -110,18 +111,20 @@ step
 step
     .goto The Hinterlands,49.35,37.66
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
-    .turnin 485 >>Turn in Find OOX-09/HL!
+    .turnin -485 >>Turn in Find OOX-09/HL!
     .target Homing Robot OOX-09/HL
 step
     .goto The Hinterlands,49.35,37.66
     >>Talk to |cRXP_FRIENDLY_Homing Robot OOX-09/HL|r
     .accept 836 >>Accept Rescue OOX-09/HL!
     .target Homing Robot OOX-09/HL
+    .isQuestTurnedIn 485
 step
     .goto The Hinterlands,79.14,61.36
     >>Escort OOX-09/HL to the shoreline beyond Overlook Cliff (Rescue OOX-09/HL!)
     *Rescue OOX-09/HL!: keep it, you turn it in when you go to Oglethorpe Obnoticus in Stranglethorn Vale
-    .complete 836,1
+    .complete -836,1
+    .isOnQuest 836
 step
     .goto The Hinterlands,78.80,78.25
     >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
@@ -147,53 +150,61 @@ step
 step
     .goto The Hinterlands,69.22,53.89
     >>Kill 15 |cRXP_ENEMY_Silvermane Stalker|r (Stalking the Stalkers)
-    .complete 7828,1
+    .complete -7828,1
     .mob Silvermane Stalker
+    .isOnQuest 7828
 step
     .goto The Hinterlands,70.45,47.49
     >>Near the Shaol'watha and Agol'watha temples: Kill 30 |cRXP_ENEMY_Vilebranch Scalper|r (Cannibalistic Cousins)
-    .complete 7844,1
+    .complete -7844,1
     .mob Vilebranch Scalper
+    .isOnQuest 7844
 step
     .goto The Hinterlands,60.60,52.20
     >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot |cRXP_LOOT_Skylord Plume|r (Avenging the Fallen)
-    .complete 7830,1
+    .complete -7830,1
     .mob Razorbeak Skylord
+    .isOnQuest 7830
 step
     .goto The Hinterlands,57.40,42.60
     >>Open |cRXP_PICK_Slagtree's Lost Tools|r. Loot |cRXP_LOOT_Slagtree's Lost Tools|r (Vilebranch Hooligans)
-    .complete 7839,1
+    .complete -7839,1
+    .isOnQuest 7839
 step
     .goto The Hinterlands,57.27,41.09
     >>Around the abandoned Horde base in Skulk Rock: Open |cRXP_PICK_Horde Supply Crate|r. Loot 10 |cRXP_LOOT_Hinterlands Honey Ripple|r (A Sticky Situation)
-    .complete 77,1
+    .complete -77,1
     .isOnQuest 77
 step
     .goto The Hinterlands,53.60,49.20
     >>Kill 20 |cRXP_ENEMY_Savage Owlbeast|r (Hunt the Savages)
-    .complete 7829,1
+    .complete -7829,1
     .mob Savage Owlbeast
+    .isOnQuest 7829
 step
     .goto The Hinterlands,39.86,50.59
     >>Kill 15 |cRXP_ENEMY_Silvermane Howler|r (Stalking the Stalkers)
-    .complete 7828,2
+    .complete -7828,2
     .mob Silvermane Howler
+    .isOnQuest 7828
 step
     .goto The Hinterlands,33.33,47.34
     >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Outrunner|r (Message to the Wildhammer)
     >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Scout|r (Message to the Wildhammer)
     >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Marksman|r (Message to the Wildhammer)
-    .complete 7841,2
-    .complete 7841,1
-    .complete 7841,4
+    .complete -7841,2
+    .complete -7841,1
+    .complete -7841,4
     .mob Highvale Outrunner
     .mob Highvale Scout
     .mob Highvale Marksman
+    .isOnQuest 7841
 step
     .goto The Hinterlands,30.80,47.61
     >>At the Quel'Danil Lodge: Kill 15 |cRXP_ENEMY_Highvale Ranger|r (Message to the Wildhammer)
-    .complete 7841,3
+    .complete -7841,3
     .mob Highvale Ranger
+    .isOnQuest 7841
 step
     .goto The Hinterlands,29.63,48.66
     >>Go to |cRXP_PICK_Highvale Notes|r and do what the quest asks (Lines of Communication)
@@ -203,7 +214,7 @@ step
 step
     .goto The Hinterlands,26.71,48.59
     >>Talk to |cRXP_FRIENDLY_Gilveradin Sunchaser|r
-    .turnin 77 >>Turn in A Sticky Situation
+    .turnin -77 >>Turn in A Sticky Situation
     .target Gilveradin Sunchaser
     .isOnQuest 77
 step
@@ -235,40 +246,47 @@ step
 step
     .goto The Hinterlands,47.56,66.49
     >>Kill 15 |cRXP_ENEMY_Vilebranch Soothsayer|r (Cannibalistic Cousins)
-    .complete 7844,2
+    .complete -7844,2
     .mob Vilebranch Soothsayer
+    .isOnQuest 7844
 step
     .goto The Hinterlands,77.23,80.13
     >>Talk to |cRXP_FRIENDLY_Smith Slagtree|r in Revantusk Village
-    .turnin 7839 >>Turn in Vilebranch Hooligans
+    .turnin -7839 >>Turn in Vilebranch Hooligans
     .target Smith Slagtree
 step
     .goto The Hinterlands,79.16,79.53
     >>Talk to |cRXP_FRIENDLY_Huntsman Markhor|r in Revantusk Village
-    .turnin 7828 >>Turn in Stalking the Stalkers
-    .turnin 7829 >>Turn in Hunt the Savages
-    .turnin 7830 >>Turn in Avenging the Fallen
+    .turnin -7828 >>Turn in Stalking the Stalkers
+    .turnin -7829 >>Turn in Hunt the Savages
+    .turnin -7830 >>Turn in Avenging the Fallen
     .target Huntsman Markhor
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
-    .turnin 7841 >>Turn in Message to the Wildhammer
+    .turnin -7841 >>Turn in Message to the Wildhammer
+    .target Otho Moji'ko
+step
+    .goto The Hinterlands,79.38,79.08
+    >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
     .accept 7842 >>Accept Another Message to the Wildhammer
     .target Otho Moji'ko
+    .isQuestTurnedIn 7841
 step
     .goto The Hinterlands,60.60,52.20
     >>Kill |cRXP_ENEMY_Razorbeak Skylord|r. Loot 10 |cRXP_LOOT_Long Elegant Feather|r (Another Message to the Wildhammer)
-    .complete 7842,1
+    .complete -7842,1
     .mob Razorbeak Skylord
+    .isOnQuest 7842
 step
     .goto The Hinterlands,78.80,78.25
     >>Talk to |cRXP_FRIENDLY_Mystic Yayo'jin|r in Revantusk Village
-    .turnin 7844 >>Turn in Cannibalistic Cousins
+    .turnin -7844 >>Turn in Cannibalistic Cousins
     .target Mystic Yayo'jin
 step
     .goto The Hinterlands,79.38,79.08
     >>Talk to |cRXP_FRIENDLY_Otho Moji'ko|r in Revantusk Village
-    .turnin 7842 >>Turn in Another Message to the Wildhammer
+    .turnin -7842 >>Turn in Another Message to the Wildhammer
     .target Otho Moji'ko
 step
     .goto The Hinterlands,86.30,59.01

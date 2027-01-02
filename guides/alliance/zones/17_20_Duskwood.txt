@@ -20,7 +20,11 @@ step
 step
     .goto Duskwood,18.38,56.37
     >>Talk to |cRXP_FRIENDLY_Jitters|r
-    .turnin 163 >>Turn in Raven Hill
+    .turnin -163 >>Turn in Raven Hill
+    .target Jitters
+step
+    .goto Duskwood,18.38,56.37
+    >>Talk to |cRXP_FRIENDLY_Jitters|r
     .accept 5 >>Accept Jitters' Growling Gut
     .target Jitters
 step
@@ -38,13 +42,14 @@ step
 step
     .goto Duskwood,73.75,43.48
     >>Talk to |cRXP_FRIENDLY_Chef Grual|r in Darkshire, in or next to the inn
-    .turnin 5 >>Turn in Jitters' Growling Gut
+    .turnin -5 >>Turn in Jitters' Growling Gut
     .target Chef Grual
 step
     .goto Duskwood,73.75,43.48
     >>Talk to |cRXP_FRIENDLY_Chef Grual|r in Darkshire, in or next to the inn
     .accept 93 >>Accept Dusky Crab Cakes
     .target Chef Grual
+    .isQuestTurnedIn 5
     .maxlevel 26
 step
     .goto Duskwood,66.70,20.77
@@ -131,7 +136,7 @@ step
 step
     .goto Duskwood,7.78,34.07
     >>Talk to |cRXP_FRIENDLY_Sven Yorgen|r
-    .turnin 164 >>Turn in Deliveries to Sven
+    .turnin -164 >>Turn in Deliveries to Sven
     .target Sven Yorgen
 step
     .goto Duskwood,7.71,33.20

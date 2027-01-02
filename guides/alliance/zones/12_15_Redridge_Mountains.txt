@@ -28,10 +28,19 @@ step
 step
     .goto Redridge Mountains,10.37,71.26
     >>Talk to |cRXP_FRIENDLY_Guard Parker|r
-    .turnin 129 >>Turn in A Free Lunch
     .accept 244 >>Accept Encroaching Gnolls
+    .target Guard Parker
+step
+    .goto Redridge Mountains,10.37,71.26
+    >>Talk to |cRXP_FRIENDLY_Guard Parker|r
+    .turnin -129 >>Turn in A Free Lunch
+    .target Guard Parker
+step
+    .goto Redridge Mountains,10.37,71.26
+    >>Talk to |cRXP_FRIENDLY_Guard Parker|r
     .accept 130 >>Accept Visit the Herbalist
     .target Guard Parker
+    .isQuestTurnedIn 129
 step
     .goto Duskwood,73.66,44.05
     >>Get |cRXP_LOOT_Bottle of Moonshine|r from |cRXP_FRIENDLY_Barkeep Hann|r. You may have to buy it or do something for it (Dry Times)
@@ -63,9 +72,14 @@ step
 step
     .goto Redridge Mountains,16.77,46.33
     >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
-    .turnin 130 >>Turn in Visit the Herbalist
+    .turnin -130 >>Turn in Visit the Herbalist
+    .target Martie Jainrose
+step
+    .goto Redridge Mountains,16.77,46.33
+    >>Talk to |cRXP_FRIENDLY_Martie Jainrose|r
     .accept 131 >>Accept Delivering Daffodils
     .target Martie Jainrose
+    .isQuestTurnedIn 130
 step
     .goto Redridge Mountains,21.39,43.96
     >>Talk to |cRXP_FRIENDLY_Barkeep Daniels|r in Lakeshire, in or next to the inn
@@ -74,7 +88,7 @@ step
 step
     .goto Redridge Mountains,21.53,44.30
     >>Talk to |cRXP_FRIENDLY_Darcy|r in Lakeshire, in the inn
-    .turnin 131 >>Turn in Delivering Daffodils
+    .turnin -131 >>Turn in Delivering Daffodils
     .target Darcy
 step
     .goto Redridge Mountains,24.23,53.64
@@ -91,7 +105,7 @@ step
 step
     .goto Redridge Mountains,25.64,60.00
     >>Talk to |cRXP_FRIENDLY_Deputy Feldon|r in Lakeshire
-    .turnin 244 >>Turn in Encroaching Gnolls
+    .turnin -244 >>Turn in Encroaching Gnolls
     .target Deputy Feldon
 step
     .goto Redridge Mountains,24.15,53.63
@@ -113,6 +127,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .turnin -121,1 >>Turn in Messenger to Stormwind if you have it
     .turnin -144,1 >>Turn in Messenger to Westfall if you have it
+    .target Magistrate Solomon
+    .isOnQuest 121,144
+step
+    .goto Redridge Mountains,24.90,44.45
+    >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r in Lakeshire
     .accept 120 >>Accept Messenger to Stormwind
     .target Magistrate Solomon
     *Messenger to Stormwind: keep it, you turn it in when you go to General Marcus Jonathan in Stormwind City
@@ -130,6 +149,7 @@ step
     .accept 98407 >>Accept Show of Force
     .accept 246 >>Accept Assessing the Threat
     .target Deputy Feldon
+    .isQuestTurnedIn 244
     .maxlevel 23
 step
     .goto Redridge Mountains,10.21,63.92
@@ -167,10 +187,15 @@ step
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
-    .turnin -119,1 >>Turn in Return to Verner if you have it
     .accept 118 >>Accept The Price of Shoes
     .target Verner Osgood
     *The Price of Shoes: keep it, you turn it in when you go to Smith Argus in Elwynn Forest
+step
+    .goto Redridge Mountains,25.88,47.27
+    >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire
+    .turnin -119,1 >>Turn in Return to Verner if you have it
+    .target Verner Osgood
+    .isOnQuest 119
 step
     .goto Redridge Mountains,25.88,47.27
     >>Talk to |cRXP_FRIENDLY_Verner Osgood|r in Lakeshire

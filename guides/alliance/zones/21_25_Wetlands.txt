@@ -41,14 +41,24 @@ step
     .goto Wetlands,11.50,52.17
     >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
     .turnin -98461,1 >>Turn in Unrequited Love if you have it
+    .target Tarrel Rockweaver
+    .isOnQuest 98461
+step
+    .goto Wetlands,11.50,52.17
+    >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
     .accept 305 >>Accept In Search of the Excavation Team
     .target Tarrel Rockweaver
 step
     .goto Wetlands,38.91,52.34
     >>Talk to |cRXP_FRIENDLY_Merrin Rockweaver|r
-    .turnin 305 >>Turn in In Search of the Excavation Team
+    .turnin -305 >>Turn in In Search of the Excavation Team
+    .target Merrin Rockweaver
+step
+    .goto Wetlands,38.91,52.34
+    >>Talk to |cRXP_FRIENDLY_Merrin Rockweaver|r
     .accept 306 >>Accept In Search of the Excavation Team
     .target Merrin Rockweaver
+    .isQuestTurnedIn 305
 step
     .goto Wetlands,38.86,52.21
     >>Open |cRXP_PICK_Flagongut's Fossil|r. Loot |cRXP_LOOT_Flagongut's Fossil|r (The Absent Minded Prospector)
@@ -76,7 +86,7 @@ step
 step
     .goto Wetlands,11.50,52.17
     >>Talk to |cRXP_FRIENDLY_Tarrel Rockweaver|r
-    .turnin 306 >>Turn in In Search of the Excavation Team
+    .turnin -306 >>Turn in In Search of the Excavation Team
     .target Tarrel Rockweaver
 step
     .goto Wetlands,11.80,57.99
@@ -124,7 +134,7 @@ step
 step
     .goto Wetlands,13.52,41.38
     >>Click |cRXP_PICK_Damaged Crate|r
-    .turnin 281 >>Turn in Reclaiming Goods
+    .turnin -281 >>Turn in Reclaiming Goods
     .isOnQuest 281
 step
     .goto Wetlands,13.52,41.38
@@ -134,7 +144,7 @@ step
 step
     .goto Wetlands,13.60,38.22
     >>Click |cRXP_PICK_Sealed Barrel|r
-    .turnin 284 >>Turn in The Search Continues
+    .turnin -284 >>Turn in The Search Continues
     .isOnQuest 284
 step
     .goto Wetlands,13.60,38.22
@@ -144,7 +154,7 @@ step
 step
     .goto Wetlands,13.94,34.81
     >>Click |cRXP_PICK_Half-buried Barrel|r
-    .turnin 285 >>Turn in Search More Hovels
+    .turnin -285 >>Turn in Search More Hovels
     .isOnQuest 285
 step
     .goto Wetlands,13.94,34.81
@@ -166,7 +176,7 @@ step
 step
     .goto Wetlands,8.32,58.57
     >>Talk to |cRXP_FRIENDLY_Karl Boran|r in Menethil Harbor
-    .turnin 286 >>Turn in Return the Statuette
+    .turnin -286 >>Turn in Return the Statuette
     .target Karl Boran
     .isOnQuest 286
 step
@@ -191,7 +201,7 @@ step
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
-    .turnin 98189 >>Turn in Return the Statuette
+    .turnin -98189 >>Turn in Return the Statuette
     .target Captain Stoutfist
     .isOnQuest 98189
 step
@@ -337,7 +347,7 @@ step
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
-    .turnin 473 >>Turn in Report to Captain Stoutfist
+    .turnin -473 >>Turn in Report to Captain Stoutfist
     .target Captain Stoutfist
     .isOnQuest 473
 step

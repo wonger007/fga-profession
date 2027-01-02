@@ -131,9 +131,8 @@ step
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
-    .turnin 40 >>Turn in A Fishy Peril
+    .turnin -40 >>Turn in A Fishy Peril
     .turnin -123 >>Turn in The Collector
-    .accept 35 >>Accept Further Concerns
     .target Marshal Dughan
 step
     .goto Elwynn Forest,42.11,65.93
@@ -142,6 +141,12 @@ step
     .target Marshal Dughan
     .isQuestTurnedIn 123
     .maxlevel 15
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
+    .accept 35 >>Accept Further Concerns
+    .target Marshal Dughan
+    .isQuestTurnedIn 40
 step
     .goto Elwynn Forest,63.20,72.60
     >>Talk to |cRXP_FRIENDLY_Blixie Fitzwink|r
@@ -171,19 +176,32 @@ step
 step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .turnin 35 >>Turn in Further Concerns
+    .turnin -35 >>Turn in Further Concerns
+    .target Guard Thomas
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .accept 37 >>Accept Find the Lost Guards
     .target Guard Thomas
+    .isQuestTurnedIn 35
 step
     .goto Elwynn Forest,72.66,60.34
     >>Click |cRXP_PICK_A half-eaten body|r
-    .turnin 37 >>Turn in Find the Lost Guards
+    .turnin -37 >>Turn in Find the Lost Guards
+step
+    .goto Elwynn Forest,72.66,60.34
+    >>Click |cRXP_PICK_A half-eaten body|r
     .accept 45 >>Accept Discover Rolf's Fate
+    .isQuestTurnedIn 37
 step
     .goto Elwynn Forest,79.80,55.50
     >>Click |cRXP_PICK_Rolf's corpse|r
-    .turnin 45 >>Turn in Discover Rolf's Fate
+    .turnin -45 >>Turn in Discover Rolf's Fate
+step
+    .goto Elwynn Forest,79.80,55.50
+    >>Click |cRXP_PICK_Rolf's corpse|r
     .accept 71 >>Accept Report to Thomas
+    .isQuestTurnedIn 45
 step
     .goto Elwynn Forest,76.54,71.92
     >>Talk to |cRXP_FRIENDLY_Ormin Pelford|r
@@ -218,9 +236,14 @@ step
 step
     .goto Elwynn Forest,73.97,72.18
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
-    .turnin 71 >>Turn in Report to Thomas
+    .turnin -71 >>Turn in Report to Thomas
+    .target Guard Thomas
+step
+    .goto Elwynn Forest,73.97,72.18
+    >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .accept 39 >>Accept Deliver Thomas' Report
     .target Guard Thomas
+    .isQuestTurnedIn 71
 step
     .goto Elwynn Forest,74.16,50.94
     >>At Stone Cairn Lake: Kill 8 |cRXP_ENEMY_Defias Rogue Wizard|r (Delicate Instruments)
@@ -244,9 +267,14 @@ step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .turnin -147,1 >>Turn in Manhunt
-    .turnin 39 >>Turn in Deliver Thomas' Report
+    .turnin -39 >>Turn in Deliver Thomas' Report
+    .target Marshal Dughan
+step
+    .goto Elwynn Forest,42.11,65.93
+    >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
     .accept 59 >>Accept Cloth and Leather Armor
     .target Marshal Dughan
+    .isQuestTurnedIn 39
 step
     .goto Elwynn Forest,42.11,65.93
     >>Talk to |cRXP_FRIENDLY_Marshal Dughan|r in Goldshire
@@ -326,6 +354,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Guard Thomas|r
     .accept 46 >>Accept Bounty on Murlocs
     .target Guard Thomas
+    .isQuestTurnedIn 39
     .maxlevel 15
 step
     .goto Elwynn Forest,73.97,72.18
@@ -340,7 +369,7 @@ step
 step
     .goto Elwynn Forest,79.46,68.79
     >>Talk to |cRXP_FRIENDLY_Sara Timberlain|r at the Eastvale Logging Camp
-    .turnin 59 >>Turn in Cloth and Leather Armor
+    .turnin -59 >>Turn in Cloth and Leather Armor
     .target Sara Timberlain
 step
     .goto Elwynn Forest,79.07,55.85
@@ -444,7 +473,7 @@ step << Human
 step << Human
     .goto Stormwind City,71.29,72.23
     >>Talk to |cRXP_FRIENDLY_Dungar Longdrink|r
-    .turnin 6261 >>Turn in Dungar Longdrink << Human
+    .turnin -6261 >>Turn in Dungar Longdrink << Human
     .target Dungar Longdrink
     .isOnQuest 6261
 step << Human

@@ -20,13 +20,13 @@ step
 step
     .goto Dustwallow Marsh,66.21,45.08
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r or do what the quest asks there (Our Man in Theramore)
-    .complete 95194,1
+    .complete -95194,1
     .target Sully McCleary
     .isOnQuest 95194
 step
     .goto Dustwallow Marsh,66.21,45.08
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r in Theramore, in or next to the inn
-    .turnin 95194 >>Turn in Our Man in Theramore
+    .turnin -95194 >>Turn in Our Man in Theramore
     .target Sully McCleary
     .isOnQuest 95194
 step
@@ -53,13 +53,13 @@ step
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r again (Watch Yer Back)
-    .complete 95196,1
+    .complete -95196,1
     .target Sully McCleary
     .isOnQuest 95196
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
-    .turnin 95196 >>Turn in Watch Yer Back
+    .turnin -95196 >>Turn in Watch Yer Back
     .target Sully McCleary
     .isOnQuest 95196
 step
@@ -72,14 +72,14 @@ step
 step
     .goto Dustwallow Marsh,66.34,49.44
     >>Go to |cRXP_PICK_Theramore Guard|r and do what the quest asks (The Return of the King?)
-    .complete 95198,1
+    .complete -95198,1
     .use 269000
     .target Theramore Guard
     .isOnQuest 95198
 step
     .goto Dustwallow Marsh,63.45,42.33
     >>Talk to |cRXP_FRIENDLY_Sully McCleary|r
-    .turnin 95198 >>Turn in The Return of the King?
+    .turnin -95198 >>Turn in The Return of the King?
     .target Sully McCleary
     .isOnQuest 95198
 step

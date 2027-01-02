@@ -98,15 +98,20 @@ step
 step
     .goto Badlands,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .turnin 720 >>Turn in A Sign of Hope
+    .turnin -720 >>Turn in A Sign of Hope
     .turnin -719,1 >>Turn in A Dwarf and His Tools
+    .target Prospector Ryedol
+step
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
     .accept 721 >>Accept A Sign of Hope
     .target Prospector Ryedol
     *A Sign of Hope: needed for quests in Uldaman
+    .isQuestTurnedIn 720
 step
     .goto Badlands,37.90,10.59
     >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
-    .turnin 721 >>Turn in A Sign of Hope
+    .turnin -721 >>Turn in A Sign of Hope
     .target Hammertoe Grez
 step
     .goto Badlands,25.95,44.87

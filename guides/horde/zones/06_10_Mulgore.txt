@@ -19,15 +19,25 @@ step
 step
     .goto Mulgore,57.62,63.18
     >>Talk to |cRXP_FRIENDLY_Malah Longwind|r
-    .turnin 99079 >>Turn in Longwalker Malah
+    .turnin -99079 >>Turn in Longwalker Malah
+    .target Malah Longwind
+step
+    .goto Mulgore,57.62,63.18
+    >>Talk to |cRXP_FRIENDLY_Malah Longwind|r
     .accept 99081 >>Accept Grim Tidings
     .target Malah Longwind
+    .isQuestTurnedIn 99079
 step
     .goto Mulgore,46.68,63.83
     >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r in Bloodhoof Village
-    .turnin 99081 >>Turn in Grim Tidings
+    .turnin -99081 >>Turn in Grim Tidings
+    .target Brave Wildrunner
+step
+    .goto Mulgore,46.68,63.83
+    >>Talk to |cRXP_FRIENDLY_Brave Wildrunner|r in Bloodhoof Village
     .accept 99101 >>Accept Our Ancient Enemy
     .target Brave Wildrunner
+    .isQuestTurnedIn 99081
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
@@ -37,7 +47,7 @@ step
 step
     .goto Mulgore,46.67,63.38
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
-    .turnin 99101 >>Turn in Our Ancient Enemy
+    .turnin -99101 >>Turn in Our Ancient Enemy
     .target Baine Bloodhoof
 step
     .goto Mulgore,33.10,54.80
@@ -59,6 +69,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Baine Bloodhoof|r in Bloodhoof Village
     .accept 99080 >>Accept Drive Them Out
     .target Baine Bloodhoof
+    .isQuestTurnedIn 99101
     .maxlevel 16
 step
     .goto Mulgore,54.76,64.27
@@ -240,7 +251,7 @@ step
 step
     .goto Mulgore,58.31,30.70
     >>Talk to |cRXP_FRIENDLY_Ancestral Spirit|r
-    .turnin 773 >>Turn in Rite of Wisdom
+    .turnin -773 >>Turn in Rite of Wisdom
     .target Ancestral Spirit
     .isOnQuest 773
 step
@@ -306,7 +317,7 @@ step
 step
     .goto Thunder Bluff,60.30,51.68
     >>Talk to |cRXP_FRIENDLY_Cairne Bloodhoof|r
-    .turnin 775 >>Turn in Journey into Thunder Bluff
+    .turnin -775 >>Turn in Journey into Thunder Bluff
     .target Cairne Bloodhoof
     .isOnQuest 775
 step << Tauren
@@ -395,7 +406,7 @@ step << Tauren
 step << Tauren
     .goto Thunder Bluff,47.00,49.83
     >>Talk to |cRXP_FRIENDLY_Tal|r
-    .turnin 6363 >>Turn in Tal the Wind Rider Master << Tauren
+    .turnin -6363 >>Turn in Tal the Wind Rider Master << Tauren
     .target Tal
     .isOnQuest 6363
 step << Tauren

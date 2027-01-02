@@ -398,8 +398,12 @@ step
 step
     .goto Stranglethorn Vale,27.28,69.52
     >>Click |cRXP_PICK_Bloodsail Correspondence|r
-    .turnin 595 >>Turn in The Bloodsail Buccaneers
+    .turnin -595 >>Turn in The Bloodsail Buccaneers
+step
+    .goto Stranglethorn Vale,27.28,69.52
+    >>Click |cRXP_PICK_Bloodsail Correspondence|r
     .accept 597 >>Accept The Bloodsail Buccaneers
+    .isQuestTurnedIn 595
 step
     .goto Stranglethorn Vale,26.90,73.59
     >>Talk to |cRXP_FRIENDLY_"Shaky" Phillipe|r in Booty Bay
@@ -414,25 +418,32 @@ step
 step
     .goto Stranglethorn Vale,28.10,76.22
     >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
-    .turnin 597 >>Turn in The Bloodsail Buccaneers
+    .turnin -597 >>Turn in The Bloodsail Buccaneers
+    .target First Mate Crazz
+step
+    .goto Stranglethorn Vale,28.10,76.22
+    >>Talk to |cRXP_FRIENDLY_First Mate Crazz|r in Booty Bay
     .accept 599 >>Accept The Bloodsail Buccaneers
     .target First Mate Crazz
+    .isQuestTurnedIn 597
 step
     .goto Stranglethorn Vale,28.59,75.90
     >>Talk to |cRXP_FRIENDLY_Dizzy One-Eye|r in Booty Bay
     .accept 576 >>Accept Keep An Eye Out
     .target Dizzy One-Eye
+    .isQuestTurnedIn 597
     .maxlevel 52
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
-    .turnin 599 >>Turn in The Bloodsail Buccaneers
+    .turnin -599 >>Turn in The Bloodsail Buccaneers
     .target Fleet Master Seahorn
 step
     .goto Stranglethorn Vale,27.17,77.01
     >>Talk to |cRXP_FRIENDLY_Fleet Master Seahorn|r in Booty Bay, on the top floor of the tavern
     .accept 604 >>Accept The Bloodsail Buccaneers
     .target Fleet Master Seahorn
+    .isQuestTurnedIn 599
     .maxlevel 53
 step
     .goto Stranglethorn Vale,27.12,77.21
@@ -453,6 +464,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Deeg|r in Booty Bay, upstairs in the inn
     .accept 587 >>Accept Up to Snuff
     .target Deeg
+    .isQuestTurnedIn 597
     .maxlevel 51
 step
     .goto Stranglethorn Vale,27.15,82.68

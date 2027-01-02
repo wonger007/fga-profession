@@ -19,27 +19,39 @@ step << Mage
 step << Mage
     .goto Desolace,80.47,77.84
     >>Kill |cRXP_ENEMY_Burning Blade Summoner|r. Loot |cRXP_LOOT_Infernal Orb|r (The Infernal Orb)
-    .complete 1954,1
+    .complete -1954,1
     .mob Burning Blade Summoner
+    .isOnQuest 1954
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1954 >>Turn in The Infernal Orb << Mage
+    .turnin -1954 >>Turn in The Infernal Orb << Mage
+    .target Tabetha
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 1955 >>Accept The Exorcism (level 35) << Mage
     .target Tabetha
+    .isQuestTurnedIn 1954
 step << Mage
     .goto Dustwallow Marsh,45.79,56.97
     >>Kill |cRXP_ENEMY_Demon of the Orb|r (elite, bring help) (The Exorcism)
     >>Kill the Demon of the Orb (The Exorcism)
-    .complete 1955,1
-    .complete 1955,2
+    .complete -1955,1
+    .complete -1955,2
     .mob Demon of the Orb
+    .isOnQuest 1955
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1955 >>Turn in The Exorcism << Mage
+    .turnin -1955 >>Turn in The Exorcism << Mage
+    .target Tabetha
+step << Mage
+    .goto Dustwallow Marsh,46.06,57.09
+    >>Talk to |cRXP_FRIENDLY_Tabetha|r
     .accept 1956 >>Accept Power in Uldaman (level 35) << Mage
     .target Tabetha
+    .isQuestTurnedIn 1955
 step
     .goto Loch Modan,37.07,49.38
     >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
@@ -57,27 +69,43 @@ step
 step
     .goto Badlands,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .turnin 720 >>Turn in A Sign of Hope
+    .turnin -720 >>Turn in A Sign of Hope
+    .target Prospector Ryedol
+step
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
     .accept 721 >>Accept A Sign of Hope (level 35)
     .target Prospector Ryedol
+    .isQuestTurnedIn 720
 step
     .goto Badlands,37.90,10.59
     >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
-    .turnin 721 >>Turn in A Sign of Hope
+    .turnin -721 >>Turn in A Sign of Hope
+    .target Hammertoe Grez
+step
+    .goto Badlands,37.90,10.59
+    >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
     .accept 722 >>Accept Amulet of Secrets (level 35)
     .target Hammertoe Grez
+    .isQuestTurnedIn 721
 step
     .goto Badlands,38.99,19.73
     >>Kill |cRXP_ENEMY_Magregan Deepshadow|r (elite, bring help). Loot |cRXP_LOOT_Hammertoe's Amulet|r (Amulet of Secrets)
     *Amulet of Secrets: outside the instance, before you go in
-    .complete 722,1
+    .complete -722,1
     .mob Magregan Deepshadow
+    .isOnQuest 722
 step
     .goto Badlands,37.90,10.59
     >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
-    .turnin 722 >>Turn in Amulet of Secrets
+    .turnin -722 >>Turn in Amulet of Secrets
+    .target Hammertoe Grez
+step
+    .goto Badlands,37.90,10.59
+    >>Talk to |cRXP_FRIENDLY_Hammertoe Grez|r
     .accept 723 >>Accept Prospect of Faith (level 35)
     .target Hammertoe Grez
+    .isQuestTurnedIn 722
 step
     .goto Badlands,47.40,10.80
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help) until you get |cRXP_LOOT_Shattered Necklace|r, then use it to start the quest
@@ -90,24 +118,35 @@ step
 step
     .goto Badlands,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
-    .turnin 723 >>Turn in Prospect of Faith
+    .turnin -723 >>Turn in Prospect of Faith
+    .target Prospector Ryedol
+step
+    .goto Badlands,53.42,43.39
+    >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
     .accept 724 >>Accept Prospect of Faith (level 35)
     .target Prospector Ryedol
+    .isQuestTurnedIn 723
 step
     .goto Badlands,56.66,60.97
     >>Kill |cRXP_ENEMY_Feral Crag Coyote|r. Loot |cRXP_LOOT_Crag Coyote Fang|r (Badlands Reagent Run)
-    .complete 2500,2
+    .complete -2500,2
     .mob Feral Crag Coyote
+    .isOnQuest 2500
 step
     .goto Badlands,50.89,62.40
     >>Click |cRXP_PICK_Battered Dwarven Skeleton|r
-    .turnin 738 >>Turn in Find Agmond
+    .turnin -738 >>Turn in Find Agmond
+step
+    .goto Badlands,50.89,62.40
+    >>Click |cRXP_PICK_Battered Dwarven Skeleton|r
     .accept 739 >>Accept Murdaloc
+    .isQuestTurnedIn 738
 step
     .goto Badlands,50.93,67.70
     >>Kill 12 |cRXP_ENEMY_Stonevault Bonesnapper|r (Murdaloc)
-    .complete 739,2
+    .complete -739,2
     .mob Stonevault Bonesnapper
+    .isOnQuest 739
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
@@ -116,8 +155,9 @@ step
 step
     .goto Badlands,49.63,66.31
     >>Kill |cRXP_ENEMY_Murdaloc|r (Murdaloc)
-    .complete 739,1
+    .complete -739,1
     .mob Murdaloc
+    .isOnQuest 739
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
@@ -126,94 +166,138 @@ step
 step
     .goto Badlands,15.04,61.82
     >>Kill |cRXP_ENEMY_Giant Buzzard|r. Loot |cRXP_LOOT_Buzzard Gizzard|r (Badlands Reagent Run)
-    .complete 2500,1
+    .complete -2500,1
     .mob Giant Buzzard
+    .isOnQuest 2500
 step
     .goto Badlands,15.07,37.57
     >>Kill |cRXP_ENEMY_Lesser Rock Elemental|r or |cRXP_ENEMY_Rock Elemental|r. Loot |cRXP_LOOT_Rock Elemental Shard|r (Badlands Reagent Run)
-    .complete 2500,3
+    .complete -2500,3
     .mob Lesser Rock Elemental
     .mob Rock Elemental
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
-    .turnin 724 >>Turn in Prospect of Faith
-    .accept 725 >>Accept Passing Word of a Threat (level 35)
-    .target Historian Karnik
-step
-    .goto Ironforge,77.34,9.71
-    >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
-    .turnin 725 >>Turn in Passing Word of a Threat
-    .accept 726 >>Accept Passing Word of a Threat (level 35)
-    .target Advisor Belgrum
-step
-    .goto Ironforge,77.54,11.82
-    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
-    .turnin 726 >>Turn in Passing Word of a Threat
-    .accept 762 >>Accept An Ambassador of Evil (level 35)
-    .target Historian Karnik
-step
-    .goto Ironforge,74.64,11.74
-    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .accept 2398 >>Accept The Lost Dwarves (level 35)
-    .target Prospector Stormpike
+    .isOnQuest 2500
 step
     .goto Ironforge,74.19,9.39
     >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
     .accept 1360 >>Accept Reclaimed Treasures (level 33)
     .target Krom Stoutarm
 step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
+    .turnin -724 >>Turn in Prospect of Faith
+    .target Historian Karnik
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
+    .accept 725 >>Accept Passing Word of a Threat (level 35)
+    .target Historian Karnik
+    .isQuestTurnedIn 724
+step
+    .goto Ironforge,77.34,9.71
+    >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
+    .turnin -725 >>Turn in Passing Word of a Threat
+    .target Advisor Belgrum
+step
+    .goto Ironforge,77.34,9.71
+    >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
+    .accept 726 >>Accept Passing Word of a Threat (level 35)
+    .target Advisor Belgrum
+    .isQuestTurnedIn 725
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
+    .turnin -726 >>Turn in Passing Word of a Threat
+    .target Historian Karnik
+step
+    .goto Ironforge,77.54,11.82
+    >>Talk to |cRXP_FRIENDLY_Historian Karnik|r in the Hall of Explorers
+    .accept 762 >>Accept An Ambassador of Evil (level 35)
+    .target Historian Karnik
+    .isQuestTurnedIn 726
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .accept 2398 >>Accept The Lost Dwarves (level 35)
+    .target Prospector Stormpike
+step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2198 >>Turn in The Shattered Necklace
+    .turnin -2198 >>Turn in The Shattered Necklace
+    .target Talvash del Kissel
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .accept 2199 >>Accept Lore for a Price (level 37)
     .target Talvash del Kissel
+    .isQuestTurnedIn 2198
 step
     .goto Ironforge,36.38,3.61
     >>Bring 5 |cRXP_LOOT_Silver Bar|r: from the auction house, a vendor or a profession (Lore for a Price)
     *The arrow points to your next stop
-    .complete 2199,1
+    .complete -2199,1
+    .isOnQuest 2199
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2199 >>Turn in Lore for a Price
+    .turnin -2199 >>Turn in Lore for a Price
+    .target Talvash del Kissel
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .accept 2200 >>Accept Back to Uldaman (level 37)
     .target Talvash del Kissel
+    .isQuestTurnedIn 2199
 step
     .goto Badlands,42.10,28.88
     >>In Angor Fortress: Kill |cRXP_ENEMY_Ambassador Infernus|r (elite, bring help). Loot |cRXP_LOOT_Ambassador Infernus' Bracer|r (An Ambassador of Evil)
-    .complete 762,1
+    .complete -762,1
     .mob Ambassador Infernus
+    .isOnQuest 762
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
-    .turnin 739 >>Turn in Murdaloc
+    .turnin -739 >>Turn in Murdaloc
+    .target Prospector Ironband
+step
+    .goto Loch Modan,65.93,65.62
+    >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
     .accept 704 >>Accept Agmond's Fate
     .target Prospector Ironband
+    .isQuestTurnedIn 739
 step
     .goto Loch Modan,37.07,49.38
     >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
-    .turnin 2500 >>Turn in Badlands Reagent Run
+    .turnin -2500 >>Turn in Badlands Reagent Run
+    .target Ghak Healtouch
+step
+    .goto Loch Modan,37.07,49.38
+    >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
     .accept 17 >>Accept Uldaman Reagent Run (level 38)
     .target Ghak Healtouch
+    .isQuestTurnedIn 2500
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
-    .turnin 762 >>Turn in An Ambassador of Evil
+    .turnin -762 >>Turn in An Ambassador of Evil
+    .target Advisor Belgrum
+step
+    .goto Ironforge,77.34,9.71
+    >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
     .accept 1139 >>Accept The Lost Tablets of Will (level 35)
     .target Advisor Belgrum
+    .isQuestTurnedIn 762
 step
     .goto Badlands,47.40,10.80
     >>|cRXP_WARN_You now have every quest for Uldaman that starts outside. If one isn't ticked, go back and get it|r
     .accept 2418,1 >>Power Stones
     .accept 704,1 >>Agmond's Fate
     .accept 709,1 >>Solution to Doom
-    .accept 2398,1 >>The Lost Dwarves
-    .accept 17,1 >>Uldaman Reagent Run
-    .accept 2200,1 >>Back to Uldaman
     .accept 1360,1 >>Reclaimed Treasures
-    .accept 1139,1 >>The Lost Tablets of Will
     .accept 1956,1 >>Power in Uldaman << Mage
+    .accept 2398,1 >>The Lost Dwarves
+    .accept 1139,1 >>The Lost Tablets of Will
+    .accept 2200,1 >>Back to Uldaman
+    .accept 17,1 >>Uldaman Reagent Run
     *Next, outside the instance: Power Stones, Solution to Doom, Uldaman Reagent Run, Agmond's Fate, Reclaimed Treasures
     +I have all the quests for Uldaman
 step
@@ -221,41 +305,45 @@ step
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_Dentrium Power Stone|r (Power Stones)
     >>Kill |cRXP_ENEMY_Shadowforge Digger|r, |cRXP_ENEMY_Shadowforge Surveyor|r or |cRXP_ENEMY_Shadowforge Ruffian|r (elite, bring help). Loot 8 |cRXP_LOOT_An'Alleum Power Stone|r (Power Stones)
     *Power Stones: outside the instance, before you go in. There is more of it inside
-    .complete 2418,1
-    .complete 2418,2
+    .complete -2418,1
+    .complete -2418,2
     .mob Shadowforge Digger
     .mob Shadowforge Surveyor
     .mob Shadowforge Ruffian
+    .isOnQuest 2418
 step
     .goto Badlands,39.34,18.82
     >>Open |cRXP_PICK_Ancient Chest|r. Loot |cRXP_LOOT_Tablet of Ryun'eh|r (Solution to Doom)
     >>Open |cRXP_PICK_Magenta Cap Clusters|r. Loot 12 |cRXP_LOOT_Magenta Fungus Cap|r (Uldaman Reagent Run)
     *Solution to Doom: outside the instance, before you go in
     *Uldaman Reagent Run: outside the instance, before you go in. There is more of it inside
-    .complete 709,1
-    .complete 17,1
+    .complete -709,1
+    .complete -17,1
+    .isOnQuest 709,17
 step
     .goto Badlands,35.52,16.36
     >>Open |cRXP_PICK_Carved Stone Urn|r. Loot 4 |cRXP_LOOT_Carved Stone Urn|r (Agmond's Fate)
     *Agmond's Fate: outside the instance, before you go in
-    .complete 704,1
+    .complete -704,1
+    .isOnQuest 704
 step
     .goto Badlands,35.56,23.51
     >>Open |cRXP_PICK_Krom Stoutarm's Chest|r. Loot |cRXP_LOOT_Krom Stoutarm's Treasure|r (Reclaimed Treasures)
     *Reclaimed Treasures: outside the instance, before you go in
-    .complete 1360,1
+    .complete -1360,1
+    .isOnQuest 1360
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Before you enter Uldaman: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 2418,1 >>Power Stones
     .accept 704,1 >>Agmond's Fate
     .accept 709,1 >>Solution to Doom
-    .accept 2398,1 >>The Lost Dwarves
-    .accept 17,1 >>Uldaman Reagent Run
-    .accept 2200,1 >>Back to Uldaman
     .accept 1360,1 >>Reclaimed Treasures
-    .accept 1139,1 >>The Lost Tablets of Will
     .accept 1956,1 >>Power in Uldaman << Mage
+    .accept 2398,1 >>The Lost Dwarves
+    .accept 1139,1 >>The Lost Tablets of Will
+    .accept 2200,1 >>Back to Uldaman
+    .accept 17,1 >>Uldaman Reagent Run
     *You get these inside: The Hidden Chamber, Find the Gems, Restoring the Necklace, The Platinum Discs
     +Ready to enter Uldaman
 step
@@ -271,33 +359,47 @@ step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Enter Uldaman with a group|r
     >>Talk to |cRXP_FRIENDLY_Baelog|r
-    .turnin 2398 >>Turn in The Lost Dwarves
+    .turnin -2398 >>Turn in The Lost Dwarves
+    .target Baelog
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Talk to |cRXP_FRIENDLY_Baelog|r
     .accept 2240 >>Accept The Hidden Chamber (level 35)
     .target Baelog
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
-    .turnin 2200 >>Turn in Back to Uldaman
+    .turnin -2200 >>Turn in Back to Uldaman
+    .target Remains of a Paladin
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Talk to |cRXP_FRIENDLY_Remains of a Paladin|r
     .accept 2201 >>Accept Find the Gems (level 37)
     .target Remains of a Paladin
+    .isQuestTurnedIn 2200
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Open |cRXP_PICK_Conspicuous Urn|r. Loot |cRXP_LOOT_Shattered Necklace Topaz|r (Find the Gems)
     .complete -2201,3
+    .isOnQuest 2201
 step
     #label inside1
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Explore the Hidden Chamber (The Hidden Chamber)
     .complete -2240,1
+    .isOnQuest 2240
 step << Mage
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Obsidian Sentinel|r. Loot |cRXP_LOOT_Obsidian Power Source|r (Power in Uldaman)
     .complete -1956,1
     .mob Obsidian Sentinel
+    .isOnQuest 1956
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
@@ -305,24 +407,32 @@ step
     >>Open |cRXP_PICK_Shadowforge Cache|r. Loot |cRXP_LOOT_Shattered Necklace Ruby|r (Find the Gems)
     .complete -1139,1
     .complete -2201,1
+    .isOnQuest 1139,2201
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Grimlok|r. Loot |cRXP_LOOT_Shattered Necklace Sapphire|r (Find the Gems)
     .complete -2201,2
     .mob Grimlok
+    .isOnQuest 2201
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_Talvash's Scrying Bowl|r
-    .turnin 2201 >>Turn in Find the Gems
+    .turnin -2201 >>Turn in Find the Gems
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Click |cRXP_PICK_Talvash's Scrying Bowl|r
     .accept 2204 >>Accept Restoring the Necklace (level 37)
+    .isQuestTurnedIn 2201
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Kill |cRXP_ENEMY_Archaedas|r. Loot |cRXP_LOOT_Shattered Necklace Power Source|r (Restoring the Necklace)
     .complete -2204,1
     .mob Archaedas
+    .isOnQuest 2204
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
@@ -334,67 +444,87 @@ step
     >>Go to |cRXP_PICK_Lore Keeper of Norgannon|r and do what the quest asks (The Platinum Discs)
     .complete -2278,1
     .target Lore Keeper of Norgannon
+    .isOnQuest 2278
 step
     .goto Badlands,44.60,12.10
     >>|cRXP_WARN_Still inside Uldaman|r
     >>Click |cRXP_PICK_The Discs of Norgannon|r
-    .turnin 2278 >>Turn in The Platinum Discs
+    .turnin -2278 >>Turn in The Platinum Discs
+step
+    .goto Badlands,44.60,12.10
+    >>|cRXP_WARN_Still inside Uldaman|r
+    >>Click |cRXP_PICK_The Discs of Norgannon|r
     .accept 2279 >>Accept The Platinum Discs (level 40)
+    .isQuestTurnedIn 2278
 step
     .goto Badlands,42.39,52.93
     >>Talk to |cRXP_FRIENDLY_Rigglefuzz|r
-    .turnin 2418 >>Turn in Power Stones
+    .turnin -2418 >>Turn in Power Stones
     .target Rigglefuzz
 step
     .goto Badlands,51.22,76.78
     >>Talk to |cRXP_FRIENDLY_Theldurin the Lost|r
-    .turnin 709 >>Turn in Solution to Doom
+    .turnin -709 >>Turn in Solution to Doom
     .target Theldurin the Lost
 step
     .goto Loch Modan,65.93,65.62
     >>Talk to |cRXP_FRIENDLY_Prospector Ironband|r at Ironband's Excavation Site
-    .turnin 704 >>Turn in Agmond's Fate
+    .turnin -704 >>Turn in Agmond's Fate
     .target Prospector Ironband
 step
     .goto Loch Modan,37.07,49.38
     >>Talk to |cRXP_FRIENDLY_Ghak Healtouch|r in Thelsamar
-    .turnin 17 >>Turn in Uldaman Reagent Run
+    .turnin -17 >>Turn in Uldaman Reagent Run
     .target Ghak Healtouch
 step
     .goto Ironforge,77.34,9.71
     >>Talk to |cRXP_FRIENDLY_Advisor Belgrum|r
-    .turnin 1139 >>Turn in The Lost Tablets of Will
+    .turnin -1139 >>Turn in The Lost Tablets of Will
     .target Advisor Belgrum
 step
     .goto Ironforge,74.19,9.39
     >>Talk to |cRXP_FRIENDLY_Krom Stoutarm|r
-    .turnin 1360 >>Turn in Reclaimed Treasures
+    .turnin -1360 >>Turn in Reclaimed Treasures
     .target Krom Stoutarm
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .turnin 2240 >>Turn in The Hidden Chamber
+    .turnin -2240 >>Turn in The Hidden Chamber
     .target Prospector Stormpike
 step
     .goto Ironforge,69.93,18.55
     >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
-    .turnin 2279 >>Turn in The Platinum Discs
+    .turnin -2279 >>Turn in The Platinum Discs
+    .target High Explorer Magellas
+step
+    .goto Ironforge,69.93,18.55
+    >>Talk to |cRXP_FRIENDLY_High Explorer Magellas|r in the Hall of Explorers
     .accept 2439 >>Accept The Platinum Discs (level 40)
     .target High Explorer Magellas
+    .isQuestTurnedIn 2279
 step
     .goto Ironforge,36.38,3.61
     >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
-    .turnin 2204 >>Turn in Restoring the Necklace
+    .turnin -2204 >>Turn in Restoring the Necklace
+    .target Talvash del Kissel
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
     .accept 2361 >>Accept Restoring the Necklace (level 37)
-    .turnin 2361 >>Turn in Restoring the Necklace
+    .target Talvash del Kissel
+    .isQuestTurnedIn 2204
+step
+    .goto Ironforge,36.38,3.61
+    >>Talk to |cRXP_FRIENDLY_Talvash del Kissel|r
+    .turnin -2361 >>Turn in Restoring the Necklace
     .target Talvash del Kissel
 step
     .goto Ironforge,33.88,59.15
     >>Talk to |cRXP_FRIENDLY_Dinita Stonemantle|r
-    .turnin 2439 >>Turn in The Platinum Discs
+    .turnin -2439 >>Turn in The Platinum Discs
     .target Dinita Stonemantle
 step << Mage
     .goto Dustwallow Marsh,46.06,57.09
     >>Talk to |cRXP_FRIENDLY_Tabetha|r
-    .turnin 1956 >>Turn in Power in Uldaman << Mage
+    .turnin -1956 >>Turn in Power in Uldaman << Mage
     .target Tabetha

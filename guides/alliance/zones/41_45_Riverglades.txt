@@ -203,7 +203,7 @@ step
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin 94886 >>Turn in The Western Front
+    .turnin -94886 >>Turn in The Western Front
     .target Sergeant Riftan
     .isOnQuest 94886
 step
@@ -292,14 +292,14 @@ step
 step
     .goto 2548,26.15,40.80
     >>In the Twilight's Shroud: Talk to |cRXP_FRIENDLY_Marshal Ryan|r or do what the quest asks there (Saving Marshal Ryan)
-    .complete 94887,1
+    .complete -94887,1
     .use 267256
     .target Marshal Ryan
     .isOnQuest 94887
 step
     .goto 2548,26.15,40.80
     >>Talk to |cRXP_FRIENDLY_Marshal Ryan|r
-    .turnin 94887 >>Turn in Saving Marshal Ryan
+    .turnin -94887 >>Turn in Saving Marshal Ryan
     .target Marshal Ryan
     .isOnQuest 94887
 step
@@ -395,7 +395,7 @@ step
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
-    .turnin 94892 >>Turn in Dying Wish
+    .turnin -94892 >>Turn in Dying Wish
     .target Demar Brant
     .isOnQuest 94892
 step

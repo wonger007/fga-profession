@@ -174,7 +174,7 @@ step
 step
     .goto Stranglethorn Vale,43.67,9.37
     >>Click |cRXP_PICK_Bookie Herod's Records|r
-    .turnin 200 >>Turn in Bookie Herod
+    .turnin -200 >>Turn in Bookie Herod
     .isOnQuest 200
 step
     .goto Stranglethorn Vale,38.02,3.33
@@ -305,18 +305,19 @@ step
 step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin 616 >>Turn in The Haunted Isle
+    .turnin -616 >>Turn in The Haunted Isle
     .target Baron Revilgaz
 step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
     .accept 578 >>Accept The Stone of the Tides
     .target Baron Revilgaz
+    .isQuestTurnedIn 616
     .maxlevel 46
 step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin 1181 >>Turn in Goblin Sponsorship
+    .turnin -1181 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
     .isOnQuest 1181
 step
@@ -375,7 +376,7 @@ step
 step
     .goto Stranglethorn Vale,49.62,7.56
     >>Click |cRXP_PICK_Bookie Herod's Strongbox|r
-    .turnin 328 >>Turn in The Hidden Key
+    .turnin -328 >>Turn in The Hidden Key
     .isOnQuest 328
 step
     .goto Stranglethorn Vale,49.62,7.56
@@ -411,7 +412,7 @@ step
 step
     .goto Stranglethorn Vale,38.04,3.01
     >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .turnin 329 >>Turn in The Spy Revealed!
+    .turnin -329 >>Turn in The Spy Revealed!
     .target Lieutenant Doren
     .isOnQuest 329
 step
@@ -434,7 +435,7 @@ step
 step
     .goto Stranglethorn Vale,37.66,3.39
     >>Talk to |cRXP_FRIENDLY_Corporal Sethman|r at the Rebel Camp
-    .turnin 330 >>Turn in Patrol Schedules
+    .turnin -330 >>Turn in Patrol Schedules
     .target Corporal Sethman
     .isOnQuest 330
 step
@@ -529,13 +530,14 @@ step
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .turnin 210 >>Turn in Krazek's Cookery
+    .turnin -210 >>Turn in Krazek's Cookery
     .target Krazek
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
     .accept 627 >>Accept Favor for Krazek
     .target Krazek
+    .isQuestTurnedIn 210
     .maxlevel 46
 step
     .goto Arathi Highlands,84.59,31.28
@@ -629,6 +631,6 @@ step
 step
     .goto Stranglethorn Vale,38.04,3.01
     >>Talk to |cRXP_FRIENDLY_Lieutenant Doren|r at the Rebel Camp
-    .turnin 331 >>Turn in Report to Doren
+    .turnin -331 >>Turn in Report to Doren
     .target Lieutenant Doren
     .isOnQuest 331

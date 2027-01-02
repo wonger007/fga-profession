@@ -27,8 +27,9 @@ step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
     .turnin -4223,1 >>Turn in The True Masters if you have it
+    .turnin -4242,1 >>Turn in Abandoned Hope if you have it
     .target Marshal Maxwell
-    .isOnQuest 4223
+    .isOnQuest 4223,4242
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
@@ -38,21 +39,16 @@ step
     *Only if you have done The True Masters (4223, starts in Redridge Mountains)
     .isQuestTurnedIn 4223
 step
-    .goto Burning Steppes,84.74,69.02
-    >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin -4242,1 >>Turn in Abandoned Hope if you have it
-    .target Marshal Maxwell
-    .isOnQuest 4242
-step
     .goto Burning Steppes,77.32,61.90
     >>Kill 4 |cRXP_ENEMY_Black Wyrmkin|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,3
+    .complete -4182,3
     .mob Black Wyrmkin
+    .isOnQuest 4182
 step
     .goto Burning Steppes,69.88,38.12
     >>Go to |cRXP_PICK_Thaurissan Relic|r and do what the quest asks (The Smoldering Ruins of Thaurissan)
     *The Smoldering Ruins of Thaurissan: keep it, you turn it in when you go to Royal Historian Archesonus in Ironforge
-    .complete 3701,1
+    .complete -3701,1
     .isOnQuest 3701
 step
     .goto Burning Steppes,65.24,24.00
@@ -72,34 +68,41 @@ step
 step
     .goto Burning Steppes,65.01,23.76
     >>In a cave: Talk to |cRXP_FRIENDLY_Ragged John|r or do what the quest asks there (The True Masters)
-    .complete 4224,1
+    .complete -4224,1
     .target Ragged John
     .isOnQuest 4224
 step
     .goto Burning Steppes,84.90,28.47
     >>Kill |cRXP_ENEMY_Black Drake|r (elite, bring help) (Dragonkin Menace)
     >>Kill 10 |cRXP_ENEMY_Black Dragonspawn|r (elite, bring help) (Dragonkin Menace)
-    .complete 4182,4
-    .complete 4182,2
+    .complete -4182,4
+    .complete -4182,2
     .mob Black Drake
     .mob Black Dragonspawn
+    .isOnQuest 4182
 step
     .goto Burning Steppes,91.86,38.48
     >>Kill 15 |cRXP_ENEMY_Black Broodling|r (Dragonkin Menace)
-    .complete 4182,1
+    .complete -4182,1
     .mob Black Broodling
+    .isOnQuest 4182
 step
     .goto Burning Steppes,85.82,68.95
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
-    .turnin 4182 >>Turn in Dragonkin Menace
+    .turnin -4182 >>Turn in Dragonkin Menace
+    .target Helendis Riverhorn
+step
+    .goto Burning Steppes,85.82,68.95
+    >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
     .accept 4183 >>Accept The True Masters
     .target Helendis Riverhorn
     *The True Masters: keep it, you turn it in when you go to Magistrate Solomon in Redridge Mountains
     *The True Masters: needed for quests in Blackrock Depths, Blackrock Spire
+    .isQuestTurnedIn 4182
 step
     .goto Burning Steppes,84.74,69.02
     >>Talk to |cRXP_FRIENDLY_Marshal Maxwell|r
-    .turnin 4224 >>Turn in The True Masters
+    .turnin -4224 >>Turn in The True Masters
     .target Marshal Maxwell
     .isOnQuest 4224
 step
@@ -145,15 +148,15 @@ step
     .goto Burning Steppes,95.09,31.56
     >>Go to |cRXP_PICK_Cyrus Therepentous|r and do what the quest asks (A Taste of Flame)
     >>Kill |cRXP_ENEMY_Frenzied Black Drake|r (elite, bring help). Loot |cRXP_LOOT_Black Dragonflight Molt|r (A Taste of Flame)
-    .complete 4022,1
-    .complete 4022,2
+    .complete -4022,1
+    .complete -4022,2
     .mob Frenzied Black Drake
     .target Cyrus Therepentous
     .isOnQuest 4022
 step
     .goto Burning Steppes,95.09,31.56
     >>Talk to |cRXP_FRIENDLY_Cyrus Therepentous|r
-    .turnin 4022 >>Turn in A Taste of Flame
+    .turnin -4022 >>Turn in A Taste of Flame
     .target Cyrus Therepentous
     .isOnQuest 4022
 step
@@ -172,14 +175,15 @@ step
 step
     .goto Burning Steppes,53.55,52.78
     >>Kill |cRXP_ENEMY_Blackrock Slayer|r, |cRXP_ENEMY_Blackrock Sorcerer|r or |cRXP_ENEMY_Blackrock Soldier|r. Loot 50 |cRXP_LOOT_Blackrock Medallion|r (FIFTY! YEP!)
-    .complete 4283,1
+    .complete -4283,1
     .mob Blackrock Slayer
     .mob Blackrock Sorcerer
     .mob Blackrock Soldier
+    .isOnQuest 4283
 step
     .goto Burning Steppes,84.56,68.68
     >>Talk to |cRXP_FRIENDLY_Oralius|r at Morgan's Vigil
-    .turnin 4283 >>Turn in FIFTY! YEP!
+    .turnin -4283 >>Turn in FIFTY! YEP!
     .target Oralius
 step
     .goto Burning Steppes,85.41,70.06

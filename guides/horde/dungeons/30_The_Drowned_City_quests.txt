@@ -29,57 +29,83 @@ step
 step
     .goto Stranglethorn Vale,24.82,23.03
     >>Open |cRXP_PICK_Gri'lek the Wanderer|r. Loot |cRXP_LOOT_Tablet Shard|r (The Vile Reef)
-    .complete 629,1
+    .complete -629,1
+    .isOnQuest 629
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .turnin 629 >>Turn in The Vile Reef
+    .turnin -629 >>Turn in The Vile Reef
+    .target Kin'weelay
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 95748 >>Accept The Gurubashi Legends of Old
     .target Kin'weelay
+    .isQuestTurnedIn 629
 step
     .goto Stranglethorn Vale,22.95,12.02
     >>Open |cRXP_PICK_Fall of Gurubashi|r. Loot |cRXP_LOOT_The Third Troll Legend|r (The Gurubashi Legends of Old)
-    .complete 95748,1
+    .complete -95748,1
+    .isOnQuest 95748
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .turnin 95748 >>Turn in The Gurubashi Legends of Old
+    .turnin -95748 >>Turn in The Gurubashi Legends of Old
+    .target Kin'weelay
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 95770 >>Accept Locating the Lost City
     .target Kin'weelay
+    .isQuestTurnedIn 95748
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 95773 >>Accept Enemies in the Water
     .target Commander Aggro'gosh
+    .isQuestTurnedIn 95748
 step
     .goto Stranglethorn Vale,22.07,27.47
     >>Find the Drowned City Entrance (Locating the Lost City)
-    .complete 95770,1
+    .complete -95770,1
+    .isOnQuest 95770
 step
     .goto Stranglethorn Vale,23.09,25.97
     >>Kill |cRXP_ENEMY_Brinescale Skirmisher|r. Loot 10 |cRXP_LOOT_Brinescale Trident|r (Enemies in the Water)
-    .complete 95773,1
+    .complete -95773,1
     .mob Brinescale Skirmisher
+    .isOnQuest 95773
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .turnin 95770 >>Turn in Locating the Lost City
+    .turnin -95770 >>Turn in Locating the Lost City
+    .target Kin'weelay
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 95775 >>Accept The Drowned City
     .target Kin'weelay
+    .isQuestTurnedIn 95770
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
-    .turnin 95773 >>Turn in Enemies in the Water
+    .turnin -95773 >>Turn in Enemies in the Water
+    .target Commander Aggro'gosh
+step
+    .goto Stranglethorn Vale,32.17,28.90
+    >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
     .accept 95776 >>Accept The Only Good Brinescale...
     .target Commander Aggro'gosh
+    .isQuestTurnedIn 95770
+    .isQuestTurnedIn 95773
 step
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Before you enter The Drowned City: you need all of these quests in your log. If one isn't ticked, go back and get it|r
     .accept 95776,1 >>The Only Good Brinescale...
     .accept 95775,1 >>The Drowned City
+    .accept 96774,1 >>Ancient Gurubashi Idol
     .accept 95789,1 >>Shady Saltseers
     .accept 95791,1 >>The Saltseer Captain
-    .accept 96774,1 >>Ancient Gurubashi Idol
     +Ready to enter The Drowned City
 step
     #completewith inside1
@@ -101,18 +127,21 @@ step
     .mob Saltseer Murderer
     .mob Saltseer Cultist
     .mob Saltseer Coroner
+    .isOnQuest 95775,95789,95791
 step
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Enter The Drowned City with a group|r
     >>Kill |cRXP_ENEMY_Var'Taka|r (The Only Good Brinescale...)
     .complete -95776,1
     .mob Var'Taka
+    .isOnQuest 95776
 step
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Still inside The Drowned City|r
     >>Kill |cRXP_ENEMY_Captain Dreadrise|r (The Saltseer Captain)
     .complete -95791,1
     .mob Captain Dreadrise
+    .isOnQuest 95791
 step
     #label inside1
     .goto Stranglethorn Vale,21.24,27.81
@@ -120,6 +149,7 @@ step
     >>Kill |cRXP_ENEMY_Deathless Marrow|r. Loot |cRXP_LOOT_Ancient Gurubashi Idol|r (Ancient Gurubashi Idol)
     .complete -96774,1
     .mob Deathless Marrow
+    .isOnQuest 96774
 step
     .goto Stranglethorn Vale,21.24,27.81
     >>|cRXP_WARN_Before you leave The Drowned City: get what is still missing|r
@@ -139,30 +169,36 @@ step
     .mob Saltseer Murderer
     .mob Saltseer Cultist
     .mob Saltseer Coroner
+    .isOnQuest 95775,95789,95791
 step
     .goto Stranglethorn Vale,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
-    .turnin 95775 >>Turn in The Drowned City
+    .turnin -95775 >>Turn in The Drowned City
+    .target Kin'weelay
+step
+    .goto Stranglethorn Vale,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r at Grom'gol Base Camp
     .accept 96078 >>Accept A Tale Spun Around the Fire
     .target Kin'weelay
+    .isQuestTurnedIn 95775
 step
     .goto Stranglethorn Vale,32.17,28.90
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r at Grom'gol Base Camp
-    .turnin 95776 >>Turn in The Only Good Brinescale...
+    .turnin -95776 >>Turn in The Only Good Brinescale...
     .target Commander Aggro'gosh
 step
     .goto Stranglethorn Vale,26.95,77.21
     >>Talk to |cRXP_FRIENDLY_Krazek|r in Booty Bay, upstairs in the inn
-    .turnin 95789 >>Turn in Shady Saltseers
-    .turnin 95791 >>Turn in The Saltseer Captain
+    .turnin -95789 >>Turn in Shady Saltseers
+    .turnin -95791 >>Turn in The Saltseer Captain
     .target Krazek
 step
     .goto Durotar,55.95,74.72
     >>Talk to |cRXP_FRIENDLY_Master Gadrin|r in Sen'jin Village
-    .turnin 96078 >>Turn in A Tale Spun Around the Fire
+    .turnin -96078 >>Turn in A Tale Spun Around the Fire
     .target Master Gadrin
 step
     .goto Mulgore,32.50,20.66
     >>Talk to |cRXP_FRIENDLY_Mazu'kon|r
-    .turnin 96774 >>Turn in Ancient Gurubashi Idol
+    .turnin -96774 >>Turn in Ancient Gurubashi Idol
     .target Mazu'kon

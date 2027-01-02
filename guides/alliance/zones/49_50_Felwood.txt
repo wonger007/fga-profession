@@ -27,63 +27,78 @@ step
     >>Kill 4 |cRXP_ENEMY_Jaedenar Guardian|r (Forces of Jaedenar)
     >>Kill 6 |cRXP_ENEMY_Jaedenar Adept|r (Forces of Jaedenar)
     >>Kill 6 |cRXP_ENEMY_Jaedenar Cultist|r (Forces of Jaedenar)
-    .complete 5155,2
-    .complete 5155,3
-    .complete 5155,4
+    .complete -5155,2
+    .complete -5155,3
+    .complete -5155,4
     .mob Jaedenar Guardian
     .mob Jaedenar Adept
     .mob Jaedenar Cultist
+    .isOnQuest 5155
 step
     .goto Felwood,36.46,61.85
     >>Kill 4 |cRXP_ENEMY_Jaedenar Hound|r (Forces of Jaedenar)
-    .complete 5155,1
+    .complete -5155,1
     .mob Jaedenar Hound
+    .isOnQuest 5155
 step
     .goto Felwood,40.63,70.60
     >>Kill |cRXP_ENEMY_Cursed Ooze|r. Loot 6 |cRXP_LOOT_Filled Cursed Ooze Jar|r (A Little Slime Goes a Long Way)
-    .complete 4512,1
+    .complete -4512,1
     .mob Cursed Ooze
     .isOnQuest 4512
 step
     .goto Felwood,47.68,88.76
     >>Kill 6 |cRXP_ENEMY_Deadwood Gardener|r (Timbermaw Ally)
     >>Kill 6 |cRXP_ENEMY_Deadwood Pathfinder|r (Timbermaw Ally)
-    .complete 8460,3
-    .complete 8460,2
+    .complete -8460,3
+    .complete -8460,2
     .mob Deadwood Gardener
     .mob Deadwood Pathfinder
+    .isOnQuest 8460
 step
     .goto Felwood,48.39,91.40
     >>Kill 6 |cRXP_ENEMY_Deadwood Warrior|r (Timbermaw Ally)
-    .complete 8460,1
+    .complete -8460,1
     .mob Deadwood Warrior
+    .isOnQuest 8460
 step
     .goto Felwood,50.93,85.01
     >>Talk to |cRXP_FRIENDLY_Grazle|r
-    .turnin 8460 >>Turn in Timbermaw Ally
+    .turnin -8460 >>Turn in Timbermaw Ally
     .target Grazle
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
-    .turnin 5155 >>Turn in Forces of Jaedenar
+    .turnin -5155 >>Turn in Forces of Jaedenar
+    .target Greta Mosshoof
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .accept 5157 >>Accept Collection of the Corrupt Water
     .target Greta Mosshoof
+    .isQuestTurnedIn 5155
 step
     .goto Felwood,35.17,59.79
     >>Open |cRXP_PICK_Corrupt Jaedenar Moonwell|r. Loot |cRXP_LOOT_Corrupt Moonwell Water|r. You need |cRXP_LOOT_Empty Canteen|r for this, which the quest gives you (Collection of the Corrupt Water)
-    .complete 5157,1
+    .complete -5157,1
     .use 12922
+    .isOnQuest 5157
 step
     .goto Felwood,39.99,56.04
     >>Kill |cRXP_ENEMY_Tainted Ooze|r. Loot 6 |cRXP_LOOT_Filled Tainted Ooze Jar|r (A Little Slime Goes a Long Way)
     *A Little Slime Goes a Long Way: keep it, you turn it in when you go to Laris Geardawdle in Ironforge
-    .complete 4512,2
+    .complete -4512,2
     .mob Tainted Ooze
     .isOnQuest 4512
 step
     .goto Felwood,51.21,82.11
     >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
-    .turnin 5157 >>Turn in Collection of the Corrupt Water
+    .turnin -5157 >>Turn in Collection of the Corrupt Water
+    .target Greta Mosshoof
+step
+    .goto Felwood,51.21,82.11
+    >>Talk to |cRXP_FRIENDLY_Greta Mosshoof|r in the Emerald Sanctuary
     .accept 5158 >>Accept Seeking Spiritual Aid
     .target Greta Mosshoof
     *Seeking Spiritual Aid: keep it, you turn it in when you go to Islen Waterseer in The Barrens
+    .isQuestTurnedIn 5157

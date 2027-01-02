@@ -156,12 +156,12 @@ step
 step
     .goto Dun Morogh,47.22,52.19
     >>Talk to |cRXP_FRIENDLY_Tannok Frosthammer|r in Kharanos, in or next to the inn
-    .turnin 2160 >>Turn in Supplies to Tannok
+    .turnin -2160 >>Turn in Supplies to Tannok
     .target Tannok Frosthammer
 step
     .goto Dun Morogh,50.44,49.09
     >>Talk to |cRXP_FRIENDLY_Beldin Steelgrill|r at Steelgrill's Depot
-    .turnin 400 >>Turn in Tools for Steelgrill
+    .turnin -400 >>Turn in Tools for Steelgrill
     .target Beldin Steelgrill
 step
     .goto Dun Morogh,49.43,48.41
@@ -230,7 +230,7 @@ step
 step
     .goto Dun Morogh,47.72,52.70
     >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
-    .turnin 310 >>Turn in Bitter Rivals
+    .turnin -310 >>Turn in Bitter Rivals
 step
     .goto Dun Morogh,47.72,52.70
     >>|cRXP_WARN_The next quests are for level 4 and up. If you're lower, do another zone of your level first|r
@@ -239,6 +239,7 @@ step
     .goto Dun Morogh,47.72,52.70
     >>Click |cRXP_PICK_Unguarded Thunder Ale Barrel|r
     .accept 311 >>Accept Return to Marleth
+    .isQuestTurnedIn 310
 step
     .goto Dun Morogh,49.62,48.61
     >>Talk to |cRXP_FRIENDLY_Pilot Stonegear|r at Steelgrill's Depot
@@ -306,18 +307,23 @@ step
 step
     .goto Dun Morogh,28.77,66.37
     >>Talk to |cRXP_FRIENDLY_Durnan Furcutter|r in Anvilmar
-    .turnin 3364 >>Turn in Scalding Mornbrew Delivery
+    .turnin -3364 >>Turn in Scalding Mornbrew Delivery
+    .target Durnan Furcutter
+step
+    .goto Dun Morogh,28.77,66.37
+    >>Talk to |cRXP_FRIENDLY_Durnan Furcutter|r in Anvilmar
     .accept 3365 >>Accept Bring Back the Mug
     .target Durnan Furcutter
+    .isQuestTurnedIn 3364
 step
     .goto Dun Morogh,24.98,75.96
     >>Talk to |cRXP_FRIENDLY_Nori Pridedrift|r
-    .turnin 3365 >>Turn in Bring Back the Mug
+    .turnin -3365 >>Turn in Bring Back the Mug
     .target Nori Pridedrift
 step
     .goto Dun Morogh,30.19,45.53
     >>Talk to |cRXP_FRIENDLY_Marleth Barleybrew|r in Brewnall Village
-    .turnin 311 >>Turn in Return to Marleth
+    .turnin -311 >>Turn in Return to Marleth
     .target Marleth Barleybrew
 step
     .goto Dun Morogh,30.19,45.73
@@ -361,7 +367,7 @@ step
 step
     .goto Dun Morogh,57.73,44.88
     >>Talk to |cRXP_FRIENDLY_Father Gavin|r at the Misty Pine Refuge
-    .turnin 99158 >>Turn in Dawn in the Mountains
+    .turnin -99158 >>Turn in Dawn in the Mountains
     .target Father Gavin
 step
     .goto Dun Morogh,57.73,44.88
@@ -417,13 +423,14 @@ step
 step
     .goto Dun Morogh,44.10,57.07
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r
-    .turnin 98322 >>Turn in Secure the Mountain
+    .turnin -98322 >>Turn in Secure the Mountain
     .target Mountaineer Gretchen
 step
     .goto Dun Morogh,44.10,57.07
     >>Talk to |cRXP_FRIENDLY_Mountaineer Gretchen|r
     .accept 98319 >>Accept Secure the Mountain
     .target Mountaineer Gretchen
+    .isQuestTurnedIn 98322
     .maxlevel 13
 step
     .goto Dun Morogh,30.19,45.73
@@ -520,5 +527,5 @@ step
 step
     .goto Ironforge,47.10,13.79
     >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
-    .turnin 97263 >>Turn in Your Package Has Arrived
+    .turnin -97263 >>Turn in Your Package Has Arrived
     .target Eldrun Stormbreaker

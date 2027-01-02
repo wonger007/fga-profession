@@ -107,11 +107,12 @@ step
 step
     .goto The Barrens,52.40,11.65
     >>Click |cRXP_PICK_Control Console|r
-    .turnin 894 >>Turn in Samophlange
+    .turnin -894 >>Turn in Samophlange
 step
     .goto The Barrens,52.40,11.65
     >>Click |cRXP_PICK_Control Console|r
     .accept 900 >>Accept Samophlange
+    .isQuestTurnedIn 894
     .maxlevel 20
 step
     .goto The Barrens,52.33,11.56

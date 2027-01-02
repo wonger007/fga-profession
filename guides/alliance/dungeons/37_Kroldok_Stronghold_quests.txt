@@ -27,85 +27,117 @@ step
     .goto 2548,46.27,48.49
     >>In Sunnyglade: Kill |cRXP_ENEMY_Twilight Neophyte|r or |cRXP_ENEMY_Twilight Shadowmancer|r. Loot 25 |cRXP_LOOT_Twilight Charm|r (Curious Trinkets)
     >>In Sunnyglade: Open |cRXP_PICK_Twilight Page|r. Loot 5 |cRXP_LOOT_Twilight Page|r (Scraps of Knowledge)
-    .complete 94881,1
-    .complete 94879,1
+    .complete -94881,1
+    .complete -94879,1
     .mob Twilight Neophyte
     .mob Twilight Shadowmancer
+    .isOnQuest 94881,94879
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
-    .turnin 94879 >>Turn in Scraps of Knowledge
-    .turnin 94881 >>Turn in Curious Trinkets
+    .turnin -94879 >>Turn in Scraps of Knowledge
+    .turnin -94881 >>Turn in Curious Trinkets
+    .target Ashe Amberhall
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .accept 94907 >>Accept A Small Favor
     .target Ashe Amberhall
+    .isQuestTurnedIn 94881
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94886 >>Accept The Western Front (level 38)
     .target Demar Brant
+    .isQuestTurnedIn 94879
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin 94886 >>Turn in The Western Front
+    .turnin -94886 >>Turn in The Western Front
+    .target Sergeant Riftan
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94888 >>Accept No Soldier Left Behind (level 38)
     .accept 94889 >>Accept Carving a Path (level 38)
     .target Sergeant Riftan
+    .isQuestTurnedIn 94886
 step
     .goto 2548,29.53,43.40
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Fanatic|r (Carving a Path)
     >>In the Twilight's Shroud: Go to |cRXP_PICK_Farholde Scout|r and do what the quest asks, 5 times (No Soldier Left Behind)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Champion|r (Carving a Path)
     >>In the Twilight's Shroud: Kill 8 |cRXP_ENEMY_Twilight Corrupter|r (Carving a Path)
-    .complete 94889,1
-    .complete 94888,1
-    .complete 94889,3
-    .complete 94889,2
+    .complete -94889,1
+    .complete -94888,1
+    .complete -94889,3
+    .complete -94889,2
     .mob Twilight Fanatic
     .mob Twilight Champion
     .mob Twilight Corrupter
     .target Farholde Scout
+    .isOnQuest 94889,94888
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin 94888 >>Turn in No Soldier Left Behind
-    .turnin 94889 >>Turn in Carving a Path
+    .turnin -94888 >>Turn in No Soldier Left Behind
+    .turnin -94889 >>Turn in Carving a Path
+    .target Sergeant Riftan
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94890 >>Accept Bring Me His Head (level 38)
     .target Sergeant Riftan
+    .isQuestTurnedIn 94888
+    .isQuestTurnedIn 94889
 step
     .goto 2548,26.61,47.77
     >>Go to |cRXP_PICK_Twilight Thrall|r and do what the quest asks (A Small Favor)
-    .complete 94907,1
+    .complete -94907,1
     .use 268646
     .target Twilight Thrall
+    .isOnQuest 94907
 step
     .goto 2548,25.95,44.24
     >>In the Twilight's Shroud: Kill |cRXP_ENEMY_Overlord Kilgar|r (elite, bring help). Loot |cRXP_LOOT_Kilgar's Head|r (Bring Me His Head)
-    .complete 94890,1
+    .complete -94890,1
     .mob Overlord Kilgar
+    .isOnQuest 94890
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin 94890 >>Turn in Bring Me His Head
+    .turnin -94890 >>Turn in Bring Me His Head
+    .target Sergeant Riftan
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94983 >>Accept Twilight Mementos (level 38)
     .target Sergeant Riftan
+    .isQuestTurnedIn 94890
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
+    .turnin -94907 >>Turn in A Small Favor
+    .target Ashe Amberhall
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
+    .accept 94984 >>Accept Tome of Twilight (level 39)
+    .target Ashe Amberhall
+    .isQuestTurnedIn 94907
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
     .accept 94982 >>Accept Eye of Mugg (level 40)
     .target Demar Brant
-step
-    .goto 2548,66.75,81.10
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
-    .turnin 94907 >>Turn in A Small Favor
-    .accept 94984 >>Accept Tome of Twilight (level 39)
-    .target Ashe Amberhall
+    .isQuestTurnedIn 94890
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Before you enter Krol'dok Stronghold: you need all of these quests in your log. If one isn't ticked, go back and get it|r
+    .accept 96771,1 >>Vengeance of the Highborne
     .accept 94983,1 >>Twilight Mementos
     .accept 94984,1 >>Tome of Twilight
     .accept 94982,1 >>Eye of Mugg
-    .accept 96771,1 >>Vengeance of the Highborne
     *You get these inside: Krol'dok Moulding
     +Ready to enter Krol'dok Stronghold
 step
@@ -120,18 +152,21 @@ step
     .mob Twilight Warlock
     .mob Twilight Outrider
     .mob Zalfan Moonshadow
+    .isOnQuest 94983,96771
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Enter Krol'dok Stronghold with a group|r
     >>Kill |cRXP_ENEMY_Nar'gurk|r. Loot |cRXP_LOOT_Tome of Twilight|r (Tome of Twilight)
     .complete -94984,1
     .mob Nar'gurk
+    .isOnQuest 94984
 step
     .goto 2548,37.45,37.30
     >>|cRXP_WARN_Still inside Krol'dok Stronghold|r
     >>Kill |cRXP_ENEMY_Overlord Mugg|r. Loot |cRXP_LOOT_Eye of Mugg|r (Eye of Mugg)
     .complete -94982,1
     .mob Overlord Mugg
+    .isOnQuest 94982
 step
     #label inside1
     .goto 2548,37.45,37.30
@@ -152,49 +187,66 @@ step
     .mob Twilight Warlock
     .mob Twilight Outrider
     .mob Zalfan Moonshadow
+    .isOnQuest 94983,96771
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin 94983 >>Turn in Twilight Mementos
+    .turnin -94983 >>Turn in Twilight Mementos
+    .target Sergeant Riftan
+step
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94997 >>Accept Lingering Essence (level 38)
     .target Sergeant Riftan
+    .isQuestTurnedIn 94983
 step
     .goto 2548,64.46,82.03
     >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r in Farholde Keep
-    .turnin 94980 >>Turn in Krol'dok Moulding
+    .turnin -94980 >>Turn in Krol'dok Moulding
+    .target Alphonse Dumas
+step
+    .goto 2548,64.46,82.03
+    >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r in Farholde Keep
     .accept 94981 >>Accept Key Ingredients (level 38)
     .target Alphonse Dumas
+    .isQuestTurnedIn 94980
 step
     .goto 2548,64.46,82.03
     >>Bring 12 |cRXP_LOOT_Iron Bar|r: from the auction house, a vendor or a profession (Key Ingredients)
     >>Bring 4 |cRXP_LOOT_Thick Leather|r: from the auction house, a vendor or a profession (Key Ingredients)
     *The arrow points to your next stop
-    .complete 94981,2
-    .complete 94981,1
+    .complete -94981,2
+    .complete -94981,1
+    .isOnQuest 94981
 step
     .goto 2548,64.46,82.03
     >>Talk to |cRXP_FRIENDLY_Alphonse Dumas|r in Farholde Keep
-    .turnin 94981 >>Turn in Key Ingredients
+    .turnin -94981 >>Turn in Key Ingredients
     .target Alphonse Dumas
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r in Farholde Keep
-    .turnin 94982 >>Turn in Eye of Mugg
+    .turnin -94982 >>Turn in Eye of Mugg
     .target Demar Brant
 step
     .goto 2548,66.75,81.10
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
-    .turnin 94984 >>Turn in Tome of Twilight
-    .turnin 94997 >>Turn in Lingering Essence
+    .turnin -94984 >>Turn in Tome of Twilight
+    .turnin -94997 >>Turn in Lingering Essence
+    .target Ashe Amberhall
+step
+    .goto 2548,66.75,81.10
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r in Farholde Keep
     .accept 94998 >>Accept Curios of Curiosity (level 38)
     .target Ashe Amberhall
+    .isQuestTurnedIn 94997
 step
     .goto 2548,66.21,83.36
     >>Talk to |cRXP_FRIENDLY_Melanie Sable|r
-    .turnin 94998 >>Turn in Curios of Curiosity
+    .turnin -94998 >>Turn in Curios of Curiosity
     .target Melanie Sable
 step
     .goto Alterac Mountains,17.80,65.95
     >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r in the City of Dalaran
-    .turnin 96771 >>Turn in Vengeance of the Highborne
+    .turnin -96771 >>Turn in Vengeance of the Highborne
     .target Ranath Nightstride

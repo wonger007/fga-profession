@@ -227,7 +227,7 @@ step
 step
     .goto The Barrens,65.84,43.86
     >>Talk to |cRXP_FRIENDLY_Mahren Skyseer|r
-    .turnin 874 >>Turn in Mahren Skyseer
+    .turnin -874 >>Turn in Mahren Skyseer
     .target Mahren Skyseer
     .isOnQuest 874
 step

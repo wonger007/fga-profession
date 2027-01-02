@@ -61,7 +61,7 @@ step
 step
     .goto Wetlands,12.11,64.19
     >>Click |cRXP_PICK_Waterlogged Chest|r
-    .turnin 321 >>Turn in Lightforge Iron
+    .turnin -321 >>Turn in Lightforge Iron
     .isOnQuest 321
 step
     .goto Wetlands,12.11,64.19
@@ -159,7 +159,7 @@ step
 step
     .goto Wetlands,49.36,42.13
     >>Talk to |cRXP_FRIENDLY_Howin Kindfeather|r
-    .turnin 98240 >>Turn in Crimson Crate Delivery
+    .turnin -98240 >>Turn in Crimson Crate Delivery
     .target Howin Kindfeather
     .isOnQuest 98240
 step
@@ -201,7 +201,7 @@ step
 step
     .goto Wetlands,49.80,18.26
     >>Talk to |cRXP_FRIENDLY_Longbraid the Grim|r at Dun Modr
-    .turnin 472 >>Turn in Fall of Dun Modr
+    .turnin -472 >>Turn in Fall of Dun Modr
     .target Longbraid the Grim
 step
     .goto Wetlands,49.67,18.23
@@ -375,6 +375,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .turnin -95809,1 >>Turn in Heartwoven if you have it
     .turnin -95737,1 >>Turn in Seeking Caitlin if you have it
+    .target Caitlin Grassman
+    .isOnQuest 95809,95737
+step
+    .goto Wetlands,11.88,58.82
+    >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r in Menethil Harbor
     .accept 95647 >>Accept Lost in the Thicket Things
     .target Caitlin Grassman
     *Lost in the Thicket Things: keep it, you turn it in when you go to Ardin Grassman in Excavation Site: Wetlands
@@ -494,18 +499,23 @@ step
 step
     .goto Wetlands,51.28,7.95
     >>Click |cRXP_PICK_Ebenezer Rustlocke's Corpse|r
-    .turnin 631 >>Turn in The Thandol Span
+    .turnin -631 >>Turn in The Thandol Span
+step
+    .goto Wetlands,51.28,7.95
+    >>Click |cRXP_PICK_Ebenezer Rustlocke's Corpse|r
     .accept 632 >>Accept The Thandol Span
+    .isQuestTurnedIn 631
 step
     .goto Wetlands,49.90,18.24
     >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
-    .turnin 632 >>Turn in The Thandol Span
+    .turnin -632 >>Turn in The Thandol Span
     .target Rhag Garmason
 step
     .goto Wetlands,49.90,18.24
     >>Talk to |cRXP_FRIENDLY_Rhag Garmason|r at Dun Modr
     .accept 633 >>Accept The Thandol Span
     .target Rhag Garmason
+    .isQuestTurnedIn 632
     .maxlevel 38
 step
     .goto Wetlands,50.05,18.17
@@ -561,7 +571,7 @@ step
 step
     .goto Wetlands,9.86,57.49
     >>Talk to |cRXP_FRIENDLY_Captain Stoutfist|r in Menethil Harbor, upstairs in the keep
-    .turnin 98223 >>Turn in Old Habits
+    .turnin -98223 >>Turn in Old Habits
     .target Captain Stoutfist
     .isOnQuest 98223
 step
@@ -576,6 +586,7 @@ step
     .accept 98230 >>Accept This Land Was Their Land
     .target Captain Stoutfist
     .isQuestTurnedIn 474
+    .isQuestTurnedIn 98223
 step
     .goto Wetlands,38.81,52.39
     >>Talk to |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -647,6 +658,11 @@ step
     .goto Wetlands,10.80,60.40
     >>Talk to |cRXP_FRIENDLY_Vincent Hyal|r in Menethil Harbor, in or next to the inn
     .turnin -1301,1 >>Turn in James Hyal if you have it
+    .target Vincent Hyal
+    .isOnQuest 1301
+step
+    .goto Wetlands,10.80,60.40
+    >>Talk to |cRXP_FRIENDLY_Vincent Hyal|r in Menethil Harbor, in or next to the inn
     .accept 1302 >>Accept James Hyal
     .target Vincent Hyal
     *James Hyal: keep it, you turn it in when you go to Clerk Lendry in Dustwallow Marsh

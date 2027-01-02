@@ -19,9 +19,14 @@ step
 step
     .goto Wetlands,51.48,59.30
     >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
-    .turnin 95663 >>Turn in Dragonmaw Rumors
+    .turnin -95663 >>Turn in Dragonmaw Rumors
+    .target Deathstalker Agent
+step
+    .goto Wetlands,51.48,59.30
+    >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
     .accept 95682 >>Accept Open the Maw
     .target Deathstalker Agent
+    .isQuestTurnedIn 95663
 step
     .goto Wetlands,47.79,56.16
     >>|cRXP_WARN_Before you enter Excavation Site: Wetlands: you need all of these quests in your log. If one isn't ticked, go back and get it|r
@@ -47,6 +52,7 @@ step
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter
+    .isOnQuest 95682,95697
 step
     #label inside1
     .goto Wetlands,47.79,56.16
@@ -73,29 +79,36 @@ step
     .mob Shadetooth
     .mob Thicket Lurker
     .mob Thicket Hunter
+    .isOnQuest 95682,95697
 step
     .goto Wetlands,51.48,59.30
     >>You already carry |cRXP_LOOT_Titan Relic|r (Elder Knowledge)
     *The arrow points to your next stop
-    .complete 95664,1
+    .complete -95664,1
+    .isOnQuest 95664
 step
     .goto Wetlands,51.48,59.30
     >>Talk to |cRXP_FRIENDLY_Deathstalker Agent|r
-    .turnin 95682 >>Turn in Open the Maw
+    .turnin -95682 >>Turn in Open the Maw
     .target Deathstalker Agent
 step
     .goto Orgrimmar,57.20,53.32
     >>Talk to |cRXP_FRIENDLY_Borstan|r
-    .turnin 95697 >>Turn in Changing Tastes
+    .turnin -95697 >>Turn in Changing Tastes
     .target Borstan
 step
     .goto Thunder Bluff,71.06,34.19
     >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
-    .turnin 95664 >>Turn in Elder Knowledge
+    .turnin -95664 >>Turn in Elder Knowledge
+    .target Bashana Runetotem
+step
+    .goto Thunder Bluff,71.06,34.19
+    >>Talk to |cRXP_FRIENDLY_Bashana Runetotem|r
     .accept 98823 >>Accept Earthen Echo
     .target Bashana Runetotem
+    .isQuestTurnedIn 95664
 step
     .goto Mulgore,33.40,22.58
     >>Talk to |cRXP_FRIENDLY_Muln Earthfury|r on Skywatcher Plateau
-    .turnin 98823 >>Turn in Earthen Echo
+    .turnin -98823 >>Turn in Earthen Echo
     .target Muln Earthfury

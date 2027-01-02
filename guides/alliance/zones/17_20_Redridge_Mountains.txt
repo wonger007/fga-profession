@@ -238,7 +238,7 @@ step
 step
     .goto Redridge Mountains,58.16,49.84
     >>Click |cRXP_PICK_An Empty Jar|r
-    .turnin 248 >>Turn in Looking Further
+    .turnin -248 >>Turn in Looking Further
     .isOnQuest 248
 step
     .goto Redridge Mountains,28.41,48.97

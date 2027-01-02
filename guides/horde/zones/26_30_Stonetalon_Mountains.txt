@@ -37,13 +37,13 @@ step
 step
     .goto Stonetalon Mountains,78.80,45.69
     >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r again (Test of Lore)
-    .complete 6627,1
+    .complete -6627,1
     .target Braug Dimspirit
     .isOnQuest 6627
 step
     .goto Stonetalon Mountains,78.80,45.69
     >>Talk to |cRXP_FRIENDLY_Braug Dimspirit|r
-    .turnin 6627 >>Turn in Test of Lore
+    .turnin -6627 >>Turn in Test of Lore
     .target Braug Dimspirit
     .isOnQuest 6627
 step

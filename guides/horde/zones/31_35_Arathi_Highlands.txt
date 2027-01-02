@@ -50,13 +50,14 @@ step
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
-    .turnin 655 >>Turn in Hammerfall
+    .turnin -655 >>Turn in Hammerfall
     .target Tor'gan
 step
     .goto Arathi Highlands,74.72,36.29
     >>Talk to |cRXP_FRIENDLY_Tor'gan|r in Hammerfall
     .accept 672 >>Accept Raising Spirits
     .target Tor'gan
+    .isQuestTurnedIn 655
     .maxlevel 42
 step
     .goto Arathi Highlands,73.60,65.20
@@ -279,7 +280,7 @@ step
 step
     .goto Arathi Highlands,32.28,81.38
     >>Talk to |cRXP_FRIENDLY_Shakes O'Breen|r
-    .turnin 663 >>Turn in Land Ho!
+    .turnin -663 >>Turn in Land Ho!
     .target Shakes O'Breen
 step
     .goto Arathi Highlands,25.46,30.11

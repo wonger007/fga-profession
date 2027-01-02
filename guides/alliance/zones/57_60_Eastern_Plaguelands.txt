@@ -21,10 +21,15 @@ step
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
-    .turnin -5262,1 >>Turn in The Truth Comes Crashing Down if you have it
     .accept 5251 >>Accept The Archivist
     .target Duke Nicholas Zverenhoff
     *The Archivist: done inside Stratholme. Pick it up now, finish it with a group
+step
+    .goto Eastern Plaguelands,71.63,50.09
+    >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
+    .turnin -5262,1 >>Turn in The Truth Comes Crashing Down if you have it
+    .target Duke Nicholas Zverenhoff
+    .isOnQuest 5262
 step
     .goto Eastern Plaguelands,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r at Light's Hope Chapel
@@ -53,11 +58,19 @@ step
     .goto Eastern Plaguelands,71.86,48.27
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_A Study of the Light|r (A Study of the Light)
     *A Study of the Light: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84398,1
+    .complete -84398,1
+    .isOnQuest 84398
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .turnin -5522,1 >>Turn in Leonid Barthalomew if you have it
+    .turnin -5462,1 >>Turn in The Dying, Ras Frostwhisper if you have it
+    .turnin -5464,1 >>Turn in Menethil's Gift if you have it
+    .target Leonid Barthalomew the Revered
+    .isOnQuest 5522,5462,5464
+step
+    .goto Eastern Plaguelands,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .accept 5243 >>Accept Houses of the Holy
     .target Leonid Barthalomew the Revered
     *Houses of the Holy: done inside Stratholme. Pick it up now, finish it with a group
@@ -71,24 +84,12 @@ step
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin -5462,1 >>Turn in The Dying, Ras Frostwhisper if you have it
-    .target Leonid Barthalomew the Revered
-    .isOnQuest 5462
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
     .accept 5463 >>Accept Menethil's Gift
     .target Leonid Barthalomew the Revered
     *Menethil's Gift: keep it, you turn it in when you go to Menethil's Gift in Stratholme
     *Menethil's Gift: done inside Stratholme. Pick it up now, finish it with a group
     *Only if you have done The Dying, Ras Frostwhisper (5462, starts in Western Plaguelands)
     .isQuestTurnedIn 5462
-step
-    .goto Eastern Plaguelands,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
-    .turnin -5464,1 >>Turn in Menethil's Gift if you have it
-    .target Leonid Barthalomew the Revered
-    .isOnQuest 5464
 step
     .goto Eastern Plaguelands,71.89,48.29
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r at Light's Hope Chapel
@@ -101,7 +102,7 @@ step
 step
     .goto Eastern Plaguelands,71.90,48.41
     >>Talk to |cRXP_FRIENDLY_Lord Maxwell Tyrosus|r at Light's Hope Chapel
-    .turnin 5264 >>Turn in Lord Maxwell Tyrosus
+    .turnin -5264 >>Turn in Lord Maxwell Tyrosus
     .target Lord Maxwell Tyrosus
     .isOnQuest 5264
 step
@@ -113,7 +114,7 @@ step
 step
     .goto Eastern Plaguelands,71.96,48.41
     >>Click |cRXP_PICK_The Argent Hold|r
-    .turnin 5265 >>Turn in The Argent Hold
+    .turnin -5265 >>Turn in The Argent Hold
     .isOnQuest 5265
 step
     .goto Eastern Plaguelands,71.66,49.94
@@ -139,7 +140,7 @@ step
 step
     .goto Eastern Plaguelands,71.66,49.94
     >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r at Light's Hope Chapel
-    .turnin 5531 >>Turn in Betina Bigglezink
+    .turnin -5531 >>Turn in Betina Bigglezink
     .target Betina Bigglezink
     .isOnQuest 5531
 step
@@ -154,13 +155,13 @@ step
     .goto Eastern Plaguelands,71.70,50.04
     >>Get 5 |cRXP_LOOT_Resonating Skull|r. Check the quest log for where. You need |cRXP_LOOT_Mystic Crystal|r for this, which the quest gives you (Marauders of Darrowshire)
     *The arrow points to your next stop
-    .complete 5206,1
+    .complete -5206,1
     .use 13156
     .isOnQuest 5206
 step
     .goto Eastern Plaguelands,71.70,50.04
     >>Talk to |cRXP_FRIENDLY_Carlin Redpath|r at Light's Hope Chapel
-    .turnin 5206 >>Turn in Marauders of Darrowshire
+    .turnin -5206 >>Turn in Marauders of Darrowshire
     .target Carlin Redpath
     .isOnQuest 5206
 step
@@ -191,18 +192,18 @@ step
     >>Kill |cRXP_ENEMY_Nathanos Blightcaller|r (elite, bring help) (Order Must Be Restored)
     *Order Must Be Restored: Nathanos Blightcaller is level 62. Bring help, or come back at level 60
     *Order Must Be Restored: keep it, you turn it in when you go to Highlord Bolvar Fordragon in Stormwind City
-    .complete 6187,1
+    .complete -6187,1
     .mob Nathanos Blightcaller
     .isOnQuest 6187
 step
     .goto Eastern Plaguelands,24.28,68.11
     >>Open |cRXP_PICK_Mangled Human Remains|r. Loot |cRXP_LOOT_SI:7 Insignia (Rutger)|r (The Eastern Plagues)
     *The Eastern Plagues: keep it, you turn it in when you go to Flint Shadowmore in Western Plaguelands
-    .complete 6185,1
-    .complete 6185,2
-    .complete 6185,3
-    .complete 6185,4
-    .complete 6185,5
+    .complete -6185,1
+    .complete -6185,2
+    .complete -6185,3
+    .complete -6185,4
+    .complete -6185,5
     .isOnQuest 6185
 step
     .goto Eastern Plaguelands,22.90,72.96
@@ -211,7 +212,7 @@ step
 step
     .goto Western Plaguelands,39.46,66.76
     >>Talk to |cRXP_FRIENDLY_Chromie|r upstairs in the Andorhal Inn
-    .turnin 5941 >>Turn in Return to Chromie
+    .turnin -5941 >>Turn in Return to Chromie
     .target Chromie
     .isOnQuest 5941
 step
@@ -237,10 +238,15 @@ step
 step
     .goto Eastern Plaguelands,11.36,26.60
     >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
-    .turnin 5281 >>Turn in The Restless Souls
+    .turnin -5281 >>Turn in The Restless Souls
+    .target Egan
+step
+    .goto Eastern Plaguelands,11.36,26.60
+    >>Talk to |cRXP_FRIENDLY_Egan|r in Terrordale
     .accept 5282 >>Accept The Restless Souls
     .target Egan
     *The Restless Souls: done inside Stratholme. Pick it up now, finish it with a group
+    .isQuestTurnedIn 5281
 step
     .goto Eastern Plaguelands,26.43,15.13
     >>Click |cRXP_PICK_Book|r
@@ -249,12 +255,14 @@ step
     .goto Eastern Plaguelands,26.43,15.13
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Scourge: Undead Menace or Misunderstood?|r (Scourge: Undead Menace or Misunderstood?)
     *Scourge: Undead Menace or Misunderstood?: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84401,1
+    .complete -84401,1
+    .isOnQuest 84401
 step
     .goto Eastern Plaguelands,61.96,11.11
     >>Kill |cRXP_ENEMY_Infiltrator Hameya|r. Loot |cRXP_LOOT_Hameya's Key|r (Hameya's Plea)
-    .complete 6024,1
+    .complete -6024,1
     .mob Infiltrator Hameya
+    .isOnQuest 6024
 step
     .goto Eastern Plaguelands,47.30,42.23
     >>Click |cRXP_PICK_Book|r
@@ -263,18 +271,19 @@ step
     .goto Eastern Plaguelands,47.30,42.23
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_The Knight and the Lady|r (The Knight and the Lady)
     *The Knight and the Lady: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84400,1
+    .complete -84400,1
+    .isOnQuest 84400
 step
     .goto Eastern Plaguelands,33.62,78.46
     >>At the Darrowshire town square: Go to |cRXP_PICK_Joseph Redpath|r and do what the quest asks (The Battle of Darrowshire)
-    .complete 5721,1
+    .complete -5721,1
     .use 15209
     .target Joseph Redpath
     .isOnQuest 5721
 step
     .goto Eastern Plaguelands,31.15,77.98
     >>Talk to |cRXP_FRIENDLY_Pamela Redpath|r in Darrowshire
-    .turnin 5721 >>Turn in The Battle of Darrowshire
+    .turnin -5721 >>Turn in The Battle of Darrowshire
     .target Pamela Redpath
     .isOnQuest 5721
 step
@@ -286,9 +295,9 @@ step
 step
     .goto Eastern Plaguelands,30.92,77.78
     >>Click |cRXP_PICK_Joseph's Chest|r
-    .turnin 5942 >>Turn in Hidden Treasures
+    .turnin -5942 >>Turn in Hidden Treasures
     .isOnQuest 5942
 step
     .goto Eastern Plaguelands,23.58,73.79
     >>Click |cRXP_PICK_Mound of Dirt|r
-    .turnin 6024 >>Turn in Hameya's Plea
+    .turnin -6024 >>Turn in Hameya's Plea

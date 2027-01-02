@@ -45,8 +45,12 @@ step
 step
     .goto Desolace,56.52,17.84
     >>Click |cRXP_PICK_Malem Chest|r
-    .turnin 1437 >>Turn in Vahlarriel's Search
+    .turnin -1437 >>Turn in Vahlarriel's Search
+step
+    .goto Desolace,56.52,17.84
+    >>Click |cRXP_PICK_Malem Chest|r
     .accept 1465 >>Accept Vahlarriel's Search
+    .isQuestTurnedIn 1437
 step
     .goto Desolace,38.88,27.16
     >>Talk to |cRXP_FRIENDLY_Azore Aldamort|r by the sealed tower in Ethel Rethor
@@ -101,15 +105,21 @@ step
 step
     .goto Desolace,66.44,11.82
     >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
-    .turnin 1465 >>Turn in Vahlarriel's Search
-    .accept 1438 >>Accept Vahlarriel's Search
+    .turnin -1465 >>Turn in Vahlarriel's Search
     .target Vahlarriel Demonslayer
 step
     .goto Desolace,66.44,11.82
     >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
     .accept 97284 >>Accept Vahlarriel's Vengeance
     .target Vahlarriel Demonslayer
+    .isQuestTurnedIn 1465
     .maxlevel 41
+step
+    .goto Desolace,66.44,11.82
+    >>Talk to |cRXP_FRIENDLY_Vahlarriel Demonslayer|r at Nijel's Point
+    .accept 1438 >>Accept Vahlarriel's Search
+    .target Vahlarriel Demonslayer
+    .isQuestTurnedIn 1465
 step
     .goto Desolace,56.09,29.16
     >>At Thunder Axe Fortress: Kill |cRXP_ENEMY_Burning Blade Reaver|r (Vahlarriel's Vengeance)
@@ -138,13 +148,14 @@ step
 step
     .goto Desolace,54.86,26.13
     >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
-    .turnin 1438 >>Turn in Vahlarriel's Search
+    .turnin -1438 >>Turn in Vahlarriel's Search
     .target Dalinda Malem
 step
     .goto Desolace,54.86,26.13
     >>Talk to |cRXP_FRIENDLY_Dalinda Malem|r
     .accept 1439 >>Accept Search for Tyranis
     .target Dalinda Malem
+    .isQuestTurnedIn 1438
     .maxlevel 41
 step
     .goto Desolace,53.17,27.35

@@ -82,7 +82,7 @@ step
 step
     .goto Desolace,36.11,30.45
     >>Click |cRXP_PICK_Karnitol's Chest|r
-    .turnin 1454 >>Turn in The Karnitol Shipwreck
+    .turnin -1454 >>Turn in The Karnitol Shipwreck
     .isOnQuest 1454
 step
     .goto Desolace,36.11,30.45
@@ -199,11 +199,16 @@ step
 step
     .goto Desolace,62.33,38.99
     >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
-    .turnin 79229 >>Turn in Highway Robbery
+    .turnin -79229 >>Turn in Highway Robbery
     .turnin -5501,1 >>Turn in Bone Collector
+    .target Bibbly F'utzbuckle
+step
+    .goto Desolace,62.33,38.99
+    >>Talk to |cRXP_FRIENDLY_Bibbly F'utzbuckle|r at Kormek's Hut
     .accept 79235 >>Accept On the Lam
     .target Bibbly F'utzbuckle
     *On the Lam: keep it, you turn it in when you go to Tokal in Stranglethorn Vale
+    .isQuestTurnedIn 79229
 step
     .goto Desolace,66.66,10.93
     >>Talk to |cRXP_FRIENDLY_Captain Pentigast|r at Nijel's Point
@@ -212,7 +217,7 @@ step
 step
     .goto Desolace,66.20,9.63
     >>Talk to |cRXP_FRIENDLY_Kreldig Ungor|r at Nijel's Point
-    .turnin 1455 >>Turn in The Karnitol Shipwreck
+    .turnin -1455 >>Turn in The Karnitol Shipwreck
     .target Kreldig Ungor
     .isOnQuest 1455
 step

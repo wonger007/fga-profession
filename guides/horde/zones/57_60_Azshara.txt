@@ -32,25 +32,26 @@ step
 step
     .goto Azshara,35.80,26.50
     >>In Blackmaw Hold: Kill |cRXP_ENEMY_Legashi Slayer|r, |cRXP_ENEMY_Blackmaw Headhunter|r or |cRXP_ENEMY_Legashi Satyr|r (elite, bring help). Loot 5 |cRXP_LOOT_Blackmaw Pouch|r (Blackmaw Pouches)
-    .complete 97327,1
+    .complete -97327,1
     .mob Legashi Slayer
     .mob Blackmaw Headhunter
     .mob Legashi Satyr
+    .isOnQuest 97327
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
-    .turnin 97327 >>Turn in Blackmaw Pouches
+    .turnin -97327 >>Turn in Blackmaw Pouches
     .target Ekkal
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r or do what the quest asks there (The Demon Hunter)
-    .complete 2744,1
+    .complete -2744,1
     .target Loramus Thalipedes
     .isOnQuest 2744
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .turnin 2744 >>Turn in The Demon Hunter
+    .turnin -2744 >>Turn in The Demon Hunter
     .target Loramus Thalipedes
     .isOnQuest 2744
 step
@@ -62,13 +63,13 @@ step
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r again (Loramus)
-    .complete 3141,1
+    .complete -3141,1
     .target Loramus Thalipedes
     .isOnQuest 3141
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .turnin 3141 >>Turn in Loramus
+    .turnin -3141 >>Turn in Loramus
     .target Loramus Thalipedes
     .isOnQuest 3141
 step
@@ -80,7 +81,7 @@ step
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .turnin 3508 >>Turn in Breaking the Ward
+    .turnin -3508 >>Turn in Breaking the Ward
     .target Loramus Thalipedes
     .isOnQuest 3508
 step
@@ -92,7 +93,7 @@ step
 step
     .goto Azshara,77.13,42.79
     >>Talk to |cRXP_FRIENDLY_Lord Arkkoroc|r
-    .turnin 3509 >>Turn in The Name of the Beast
+    .turnin -3509 >>Turn in The Name of the Beast
     .target Lord Arkkoroc
     .isOnQuest 3509
 step
@@ -106,15 +107,15 @@ step
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Beaten Head|r (The Name of the Beast)
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bloodied Head|r (The Name of the Beast)
     >>Kill |cRXP_ENEMY_Hetaera|r (elite, bring help). Loot |cRXP_LOOT_Hetaera's Bruised Head|r (The Name of the Beast)
-    .complete 3510,1
-    .complete 3510,2
-    .complete 3510,3
+    .complete -3510,1
+    .complete -3510,2
+    .complete -3510,3
     .mob Hetaera
     .isOnQuest 3510
 step
     .goto Azshara,77.13,42.79
     >>Talk to |cRXP_FRIENDLY_Lord Arkkoroc|r
-    .turnin 3510 >>Turn in The Name of the Beast
+    .turnin -3510 >>Turn in The Name of the Beast
     .target Lord Arkkoroc
     .isOnQuest 3510
 step
@@ -126,7 +127,7 @@ step
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .turnin 3511 >>Turn in The Name of the Beast
+    .turnin -3511 >>Turn in The Name of the Beast
     .target Loramus Thalipedes
     .isOnQuest 3511
 step
@@ -138,12 +139,12 @@ step
 step
     .goto Azshara,56.09,78.76
     >>Open |cRXP_PICK_Azsharite Formation|r. Loot 20 |cRXP_LOOT_Crystallized Azsharite|r (Azsharite)
-    .complete 3602,1
+    .complete -3602,1
     .isOnQuest 3602
 step
     .goto Azshara,60.82,66.35
     >>Talk to |cRXP_FRIENDLY_Loramus Thalipedes|r
-    .turnin 3602 >>Turn in Azsharite
+    .turnin -3602 >>Turn in Azsharite
     .target Loramus Thalipedes
     .isOnQuest 3602
 step

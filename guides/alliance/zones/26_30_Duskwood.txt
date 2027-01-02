@@ -66,7 +66,7 @@ step
 step
     .goto Duskwood,75.32,49.02
     >>Talk to |cRXP_FRIENDLY_Jonathan Carevin|r in Darkshire
-    .turnin 1042 >>Turn in The Carevin Family
+    .turnin -1042 >>Turn in The Carevin Family
     .target Jonathan Carevin
     .isOnQuest 1042
 step

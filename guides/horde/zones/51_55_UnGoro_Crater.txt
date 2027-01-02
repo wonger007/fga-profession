@@ -35,16 +35,19 @@ step
     .goto Un'Goro Crater,49.69,45.64
     >>You already carry |cRXP_LOOT_Crystal Infused Scale|r (Microcrystal Contamination)
     *The arrow points to your next stop
-    .complete 87494,1
+    .complete -87494,1
+    .isOnQuest 87494
 step
     .goto Un'Goro Crater,49.69,45.64
     >>Go to |cRXP_PICK_Fire Plume Ridge Hot Spot|r and do what the quest asks (Finding the Source)
-    .complete 974,1
+    .complete -974,1
     .use 12472
+    .isOnQuest 974
 step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .accept 4289 >>Accept The Apes of Un'Goro
+    .accept 87492 >>Accept Uncanny Crystal
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,71.64,75.96
@@ -56,20 +59,20 @@ step
 step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 87494 >>Turn in Microcrystal Contamination
-    .accept 87492 >>Accept Uncanny Crystal
+    .turnin -87494 >>Turn in Microcrystal Contamination
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,67.05,15.27
     >>Kill |cRXP_ENEMY_Un'Goro Stomper|r. Loot 2 |cRXP_LOOT_Un'Goro Stomper Pelt|r (The Apes of Un'Goro)
     >>Kill |cRXP_ENEMY_Un'Goro Gorilla|r. Loot 2 |cRXP_LOOT_Un'Goro Gorilla Pelt|r (The Apes of Un'Goro)
     >>Kill |cRXP_ENEMY_Un'Goro Thunderer|r. Loot 2 |cRXP_LOOT_Un'Goro Thunderer Pelt|r (The Apes of Un'Goro)
-    .complete 4289,2
-    .complete 4289,1
-    .complete 4289,3
+    .complete -4289,2
+    .complete -4289,1
+    .complete -4289,3
     .mob Un'Goro Stomper
     .mob Un'Goro Gorilla
     .mob Un'Goro Thunderer
+    .isOnQuest 4289
 step
     .goto Un'Goro Crater,41.92,2.70
     >>Talk to |cRXP_FRIENDLY_J.D. Collie|r in the cave at Marshal's Refuge
@@ -93,7 +96,7 @@ step
 step
     .goto Un'Goro Crater,44.66,8.10
     >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
-    .turnin 3961 >>Turn in Linken's Adventure
+    .turnin -3961 >>Turn in Linken's Adventure
     .target Linken
     .isOnQuest 3961
 step
@@ -114,20 +117,26 @@ step
 step
     .goto Un'Goro Crater,30.93,50.44
     >>Talk to |cRXP_FRIENDLY_Krakle|r
-    .turnin 974 >>Turn in Finding the Source
+    .turnin -974 >>Turn in Finding the Source
+    .target Krakle
+step
+    .goto Un'Goro Crater,30.93,50.44
+    >>Talk to |cRXP_FRIENDLY_Krakle|r
     .accept 980 >>Accept The New Springs
     .target Krakle
     *The New Springs: keep it, you turn it in when you go to Donova Snowden in Winterspring
+    .isQuestTurnedIn 974
 step
     .goto Un'Goro Crater,38.00,45.60
     >>Kill 15 |cRXP_ENEMY_Frenzied Pterrordax|r (Beware of Pterrordax)
-    .complete 4501,2
+    .complete -4501,2
     .mob Frenzied Pterrordax
+    .isOnQuest 4501
 step
     .goto Un'Goro Crater,49.41,49.33
     >>Kill |cRXP_ENEMY_Living Blaze|r, |cRXP_ENEMY_Scorching Elemental|r or |cRXP_ENEMY_Blazerunner|r (elite, bring help). Loot 9 |cRXP_LOOT_Un'Goro Ash|r (Volcanic Activity)
     *Volcanic Activity: keep it, you turn it in when you go to Liv Rizzlefix in The Barrens
-    .complete 4502,1
+    .complete -4502,1
     .mob Living Blaze
     .mob Scorching Elemental
     .mob Blazerunner
@@ -136,8 +145,8 @@ step
     .goto Un'Goro Crater,49.41,49.33
     >>At Fire Plume Ridge: Kill |cRXP_ENEMY_Blazerunner|r (elite, bring help). You need |cRXP_LOOT_Silver Totem of Aquementas|r for this, which the quest gives you (It's Dangerous to Go Alone)
     >>In the cave: Open |cRXP_PICK_Ornate Chest|r. Loot |cRXP_LOOT_Golden Flame|r (It's Dangerous to Go Alone)
-    .complete 3962,1
-    .complete 3962,2
+    .complete -3962,1
+    .complete -3962,2
     .use 11522
     .mob Blazerunner
     .isOnQuest 3962
@@ -145,7 +154,7 @@ step
     .goto Un'Goro Crater,54.30,62.88
     >>Kill |cRXP_ENEMY_Primal Ooze|r or |cRXP_ENEMY_Gargantuan Ooze|r. Loot |cRXP_LOOT_Merged Ooze Sample|r. You need |cRXP_LOOT_Encased Corrupt Ooze|r for this, which the quest gives you (Melding of Influences)
     *Melding of Influences: keep it, you turn it in when you go to Chemist Fuely in Undercity
-    .complete 4642,1
+    .complete -4642,1
     .use 12288
     .mob Primal Ooze
     .mob Gargantuan Ooze
@@ -153,67 +162,77 @@ step
 step
     .goto Un'Goro Crater,66.26,75.16
     >>Open |cRXP_PICK_Damaged Blue Crystal|r. Loot |cRXP_LOOT_Damaged Blue Crystal|r (Uncanny Crystal)
-    .complete 87492,1
+    .complete -87492,1
+    .isOnQuest 87492
 step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 4289 >>Turn in The Apes of Un'Goro
+    .turnin -4289 >>Turn in The Apes of Un'Goro
+    .target Torwa Pathfinder
+step
+    .goto Un'Goro Crater,71.64,75.96
+    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
     .accept 4301 >>Accept The Mighty U'cha
     .target Torwa Pathfinder
+    .isQuestTurnedIn 4289
 step
     .goto Un'Goro Crater,79.65,49.83
     >>Kill |cRXP_ENEMY_Lar'korwi|r. Loot |cRXP_LOOT_Lar'korwi's Head|r. You need |cRXP_LOOT_Torwa's Pouch|r for this, which the quest gives you (The Bait for Lar'korwi)
-    .complete 4292,1
+    .complete -4292,1
     .use 11568
     .mob Lar'korwi
     .isOnQuest 4292
 step
     .goto Un'Goro Crater,68.34,12.24
     >>Kill |cRXP_ENEMY_U'cha|r. Loot |cRXP_LOOT_U'cha's Pelt|r (The Mighty U'cha)
-    .complete 4301,1
+    .complete -4301,1
     .mob U'cha
+    .isOnQuest 4301
 step
     .goto Un'Goro Crater,57.20,10.20
     >>Kill 10 |cRXP_ENEMY_Pterrordax|r (Beware of Pterrordax)
-    .complete 4501,1
+    .complete -4501,1
     .mob Pterrordax
+    .isOnQuest 4501
 step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 87492 >>Turn in Uncanny Crystal
+    .turnin -87492 >>Turn in Uncanny Crystal
+    .turnin -4301 >>Turn in The Mighty U'cha
     .target Torwa Pathfinder
 step
     .goto Un'Goro Crater,71.64,75.96
     >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 4292 >>Turn in The Bait for Lar'korwi
+    .turnin -4292 >>Turn in The Bait for Lar'korwi
     .target Torwa Pathfinder
     .isOnQuest 4292
 step
-    .goto Un'Goro Crater,71.64,75.96
-    >>Talk to |cRXP_FRIENDLY_Torwa Pathfinder|r
-    .turnin 4301 >>Turn in The Mighty U'cha
-    .target Torwa Pathfinder
+    .goto Un'Goro Crater,51.90,49.85
+    >>Talk to |cRXP_FRIENDLY_Ringo|r at Fire Plume Ridge
+    .turnin -4492 >>Turn in Lost!
+    .target Ringo
 step
     .goto Un'Goro Crater,51.90,49.85
     >>Talk to |cRXP_FRIENDLY_Ringo|r at Fire Plume Ridge
-    .turnin 4492 >>Turn in Lost!
     .accept 4491 >>Accept A Little Help From My Friends
     .target Ringo
+    .isQuestTurnedIn 4492
 step
     .goto Un'Goro Crater,43.71,8.29
     >>Escort Ringo to Spraggle Frock at Marshal's Refuge (A Little Help From My Friends)
-    .complete 4491,1
+    .complete -4491,1
     .use 11804
+    .isOnQuest 4491
 step
     .goto Un'Goro Crater,43.62,8.50
     >>Talk to |cRXP_FRIENDLY_Spraggle Frock|r at Marshal's Refuge
-    .turnin 4501 >>Turn in Beware of Pterrordax
-    .turnin 4491 >>Turn in A Little Help From My Friends
+    .turnin -4501 >>Turn in Beware of Pterrordax
+    .turnin -4491 >>Turn in A Little Help From My Friends
     .target Spraggle Frock
 step
     .goto Un'Goro Crater,44.66,8.10
     >>Talk to |cRXP_FRIENDLY_Linken|r at Marshal's Refuge
-    .turnin 3962 >>Turn in It's Dangerous to Go Alone
+    .turnin -3962 >>Turn in It's Dangerous to Go Alone
     .target Linken
     .isOnQuest 3962
 step

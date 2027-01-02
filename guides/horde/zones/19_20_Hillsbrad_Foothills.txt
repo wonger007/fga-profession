@@ -103,7 +103,7 @@ step
 step
     .goto Hillsbrad Foothills,62.33,20.45
     >>Talk to |cRXP_FRIENDLY_High Executor Darthalia|r in Tarren Mill
-    .turnin 494 >>Turn in Time To Strike
+    .turnin -494 >>Turn in Time To Strike
     .turnin -549,1 >>Turn in WANTED: Syndicate Personnel
     .target High Executor Darthalia
 step

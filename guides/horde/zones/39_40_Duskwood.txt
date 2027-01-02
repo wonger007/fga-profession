@@ -15,13 +15,14 @@ step
 step
     .goto Duskwood,87.45,35.25
     >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt
-    .turnin 1372 >>Turn in Nothing But The Truth
+    .turnin -1372 >>Turn in Nothing But The Truth
     .target Apothecary Faustin
 step
     .goto Duskwood,87.45,35.25
     >>Talk to |cRXP_FRIENDLY_Apothecary Faustin|r at the Beggar's Haunt
     .accept 1383 >>Accept Nothing But The Truth
     .target Apothecary Faustin
+    .isQuestTurnedIn 1372
     .maxlevel 52
 step
     .goto Swamp of Sorrows,5.50,31.38

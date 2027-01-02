@@ -68,13 +68,14 @@ step
 step
     .goto Hillsbrad Foothills,48.14,59.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r in Southshore
-    .turnin 510 >>Turn in Foreboding Plans
+    .turnin -510 >>Turn in Foreboding Plans
     .target Magistrate Henry Maleb
 step
     .goto Hillsbrad Foothills,48.14,59.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Henry Maleb|r in Southshore
     .accept 512 >>Accept Noble Deaths
     .target Magistrate Henry Maleb
+    .isQuestTurnedIn 510
     .maxlevel 45
 step << Skyborne
     .goto Alterac Mountains,12.30,56.30

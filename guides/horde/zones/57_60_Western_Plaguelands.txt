@@ -93,13 +93,13 @@ step
     .goto Western Plaguelands,43.45,83.73
     >>Kill |cRXP_ENEMY_Weldon Barov|r (elite, bring help). Loot |cRXP_LOOT_Head of Weldon Barov|r (The Last Barov)
     *The Last Barov: keep it, you turn it in when you go to Alexi Barov in Tirisfal Glades
-    .complete 5342,1
+    .complete -5342,1
     .mob Weldon Barov
     .isOnQuest 5342
 step
     .goto Arathi Highlands,18.50,66.20
     >>Open |cRXP_PICK_Keepsake of Remembrance|r. Loot |cRXP_LOOT_Keepsake of Remembrance|r (The Human, Ras Frostwhisper)
-    .complete 5461,1
+    .complete -5461,1
     .isOnQuest 5461
 step
     .goto Tirisfal Glades,83.13,68.94
@@ -117,7 +117,7 @@ step
 step
     .goto Western Plaguelands,42.02,14.79
     >>Talk to |cRXP_FRIENDLY_Highlord Taelan Fordring|r upstairs in the keep of Hearthglen
-    .turnin 5862 >>Turn in Scarlet Subterfuge
+    .turnin -5862 >>Turn in Scarlet Subterfuge
     .target Highlord Taelan Fordring
     .isOnQuest 5862
 step
@@ -129,12 +129,12 @@ step
 step
     .goto Western Plaguelands,53.86,24.32
     >>Redemption? (In Dreams)
-    .complete 5944,1
+    .complete -5944,1
     .isOnQuest 5944
 step
     .goto Western Plaguelands,53.95,24.45
     >>Talk to |cRXP_FRIENDLY_Lord Tirion Fordring|r
-    .turnin 5944 >>Turn in In Dreams
+    .turnin -5944 >>Turn in In Dreams
     .target Lord Tirion Fordring
     .isOnQuest 5944
 step
@@ -145,7 +145,8 @@ step
     .goto Western Plaguelands,38.20,54.60
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Undead Potatoes|r (Undead Potatoes)
     *Undead Potatoes: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84395,1
+    .complete -84395,1
+    .isOnQuest 84395
 step
     .goto Western Plaguelands,39.37,66.78
     >>Talk to |cRXP_FRIENDLY_Jeziba|r
@@ -163,7 +164,7 @@ step
 step
     .goto Western Plaguelands,39.35,66.60
     >>Click |cRXP_PICK_Catalogue of the Wayward|r
-    .turnin 5164 >>Turn in Catalogue of the Wayward
+    .turnin -5164 >>Turn in Catalogue of the Wayward
     .isOnQuest 5164
 step
     .goto Western Plaguelands,39.35,66.60
@@ -181,13 +182,13 @@ step
     .goto Western Plaguelands,45.27,69.21
     >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Scarab|r (Araj's Scarab)
     *Araj's Scarab: keep it, you turn it in when you go to Apothecary Dithers in Tirisfal Glades
-    .complete 5804,1
+    .complete -5804,1
     .isOnQuest 5804
 step
     .goto Western Plaguelands,45.27,69.21
     >>Open |cRXP_PICK_Araj's Phylactery|r. Loot |cRXP_LOOT_Araj's Phylactery Shard|r (Alas, Andorhal)
     *Alas, Andorhal: keep it, you turn it in when you go to High Executor Derrington in Tirisfal Glades
-    .complete 105,1
+    .complete -105,1
     .isOnQuest 105
 step
     .goto Western Plaguelands,69.41,72.84
@@ -197,11 +198,12 @@ step
     .goto Western Plaguelands,69.41,72.84
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Necromancy 101|r (Necromancy 101)
     *Necromancy 101: keep it, you turn it in when you go to Oran Snakewrithe in Undercity
-    .complete 84402,1
+    .complete -84402,1
+    .isOnQuest 84402
 step
     .goto Western Plaguelands,70.57,74.11
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r in Caer Darrow
-    .turnin 5461 >>Turn in The Human, Ras Frostwhisper
+    .turnin -5461 >>Turn in The Human, Ras Frostwhisper
     .target Magistrate Marduke
     .isOnQuest 5461
 step

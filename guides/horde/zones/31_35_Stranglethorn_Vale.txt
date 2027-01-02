@@ -46,13 +46,13 @@ step
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r again (Gnomer-gooooone!)
-    .complete 2843,1
+    .complete -2843,1
     .target Scooty
     .isOnQuest 2843
 step
     .goto Stranglethorn Vale,27.60,77.48
     >>Talk to |cRXP_FRIENDLY_Scooty|r in Booty Bay
-    .turnin 2843 >>Turn in Gnomer-gooooone!
+    .turnin -2843 >>Turn in Gnomer-gooooone!
     .target Scooty
     .isOnQuest 2843
 step
@@ -250,7 +250,7 @@ step
 step
     .goto Stranglethorn Vale,27.23,76.87
     >>Talk to |cRXP_FRIENDLY_Baron Revilgaz|r in Booty Bay, on the top floor of the tavern
-    .turnin 1181 >>Turn in Goblin Sponsorship
+    .turnin -1181 >>Turn in Goblin Sponsorship
     .target Baron Revilgaz
     .isOnQuest 1181
 step

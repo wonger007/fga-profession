@@ -49,19 +49,19 @@ step
 step
     .goto Winterspring,69.56,38.31
     >>Kill |cRXP_ENEMY_High Chief Winterfall|r (elite, bring help) (High Chief Winterfall)
-    .complete 5121,1
+    .complete -5121,1
     .mob High Chief Winterfall
     .isOnQuest 5121
 step
     .goto Winterspring,67.08,43.39
     >>In the hills north of Everlook: Kill |cRXP_ENEMY_Ice Thistle Yeti|r. Loot 4 |cRXP_LOOT_Missing Mail|r (Unfrozen Deliveries)
-    .complete 93406,1
+    .complete -93406,1
     .mob Ice Thistle Yeti
     .isOnQuest 93406
 step
     .goto Winterspring,61.36,38.83
     >>Talk to |cRXP_FRIENDLY_Innkeeper Vizzie|r in Everlook
-    .turnin 93406 >>Turn in Unfrozen Deliveries
+    .turnin -93406 >>Turn in Unfrozen Deliveries
     .target Innkeeper Vizzie
     .isOnQuest 93406
 step
@@ -79,19 +79,23 @@ step
 step
     .goto Winterspring,52.14,30.43
     >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r in Starfall Village
-    .turnin 6604 >>Turn in Enraged Wildkin
+    .turnin -6604 >>Turn in Enraged Wildkin
+    .target Jaron Stoneshaper
+step
+    .goto Winterspring,52.14,30.43
+    >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r in Starfall Village
     .accept 4861 >>Accept Enraged Wildkin
     .target Jaron Stoneshaper
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5123 >>Turn in The Final Piece
+    .turnin -5123 >>Turn in The Final Piece
     .target Donova Snowden
     .isOnQuest 5123
 step
     .goto Winterspring,31.27,45.16
     >>Talk to |cRXP_FRIENDLY_Donova Snowden|r
-    .turnin 5121 >>Turn in High Chief Winterfall
+    .turnin -5121 >>Turn in High Chief Winterfall
     .target Donova Snowden
     .isOnQuest 5121
 step
@@ -104,17 +108,26 @@ step
 step
     .goto Winterspring,58.99,59.79
     >>Click |cRXP_PICK_Damaged Crate|r
-    .turnin 4861 >>Turn in Enraged Wildkin
+    .turnin -4861 >>Turn in Enraged Wildkin
+step
+    .goto Winterspring,58.99,59.79
+    >>Click |cRXP_PICK_Damaged Crate|r
     .accept 4863 >>Accept Enraged Wildkin
+    .isQuestTurnedIn 4861
 step
     .goto Winterspring,61.44,60.68
     >>Click |cRXP_PICK_Jaron's Wagon|r
-    .turnin 4863 >>Turn in Enraged Wildkin
+    .turnin -4863 >>Turn in Enraged Wildkin
+step
+    .goto Winterspring,61.44,60.68
+    >>Click |cRXP_PICK_Jaron's Wagon|r
     .accept 4864 >>Accept Enraged Wildkin
+    .isQuestTurnedIn 4863
 step
     .goto Winterspring,61.41,60.73
     >>Open |cRXP_PICK_Jaron's Supplies|r. Loot |cRXP_LOOT_Jaron's Supplies|r (Enraged Wildkin)
-    .complete 4864,1
+    .complete -4864,1
+    .isOnQuest 4864
 step
     .goto Winterspring,63.07,59.48
     >>Talk to |cRXP_FRIENDLY_Ranshalla|r
@@ -132,19 +145,20 @@ step
     .goto Winterspring,64.85,63.73
     >>Discover the secret of the Altar of Elune (Guardians of the Altar)
     *Guardians of the Altar: keep it, you turn it in when you go to Erelas Ambersky in Teldrassil
-    .complete 4901,1
+    .complete -4901,1
     .isOnQuest 4901
 step
     .goto Winterspring,64.99,61.09
     >>Kill |cRXP_ENEMY_Moontouched Owlbeast|r, |cRXP_ENEMY_Crazed Owlbeast|r or |cRXP_ENEMY_Berserk Owlbeast|r. Loot |cRXP_LOOT_Blue-feathered Amulet|r (Enraged Wildkin)
-    .complete 4864,2
+    .complete -4864,2
     .mob Moontouched Owlbeast
     .mob Crazed Owlbeast
     .mob Berserk Owlbeast
+    .isOnQuest 4864
 step
     .goto Winterspring,52.14,30.43
     >>Talk to |cRXP_FRIENDLY_Jaron Stoneshaper|r in Starfall Village
-    .turnin 4864 >>Turn in Enraged Wildkin
+    .turnin -4864 >>Turn in Enraged Wildkin
     .target Jaron Stoneshaper
 step
     .goto Winterspring,61.32,36.90
@@ -199,8 +213,9 @@ step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .turnin -5160,1 >>Turn in The Matron Protectorate if you have it
+    .turnin -6501,1 >>Turn in The Dragon's Eye if you have it
     .target Haleh
-    .isOnQuest 5160
+    .isOnQuest 5160,6501
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
@@ -212,7 +227,7 @@ step
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
-    .turnin 5161 >>Turn in Wrath of the Blue Flight
+    .turnin -5161 >>Turn in Wrath of the Blue Flight
     .target Haleh
     .isOnQuest 5161
 step
@@ -226,12 +241,6 @@ step
 step
     .goto Winterspring,54.55,51.20
     >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
-    .turnin -6501,1 >>Turn in The Dragon's Eye if you have it
-    .target Haleh
-    .isOnQuest 6501
-step
-    .goto Winterspring,54.55,51.20
-    >>Talk to |cRXP_FRIENDLY_Haleh|r at the top of the mountain of Mazthoril
     .accept 6502 >>Accept Drakefire Amulet
     .target Haleh
     *Drakefire Amulet: done inside Blackrock Spire. Pick it up now, finish it with a group
@@ -240,38 +249,51 @@ step
 step
     .goto Winterspring,60.28,58.80
     >>Kill |cRXP_ENEMY_Winterspring Screecher|r. Loot 5 |cRXP_LOOT_Winterspring Owl Feather|r (Shroud of the Winter Wilds)
-    .complete 92859,2
+    .complete -92859,2
     .mob Winterspring Screecher
+    .isOnQuest 92859
 step
     .goto Winterspring,62.78,68.28
     >>Open |cRXP_PICK_Frostmaul Shards|r. Loot 10 |cRXP_LOOT_Frostmaul Shards|r (Luck Be With You)
-    .complete 969,1
+    .complete -969,1
+    .isOnQuest 969
 step
     .goto Winterspring,68.34,58.53
     >>Kill |cRXP_ENEMY_Hailspite|r (elite, bring help). Loot |cRXP_LOOT_Hailspite Frostmoss|r (Halt the Hail)
-    .complete 97490,1
+    .complete -97490,1
     .mob Hailspite
+    .isOnQuest 97490
 step
     .goto Winterspring,66.52,51.22
     >>Kill |cRXP_ENEMY_Chillwind Chimaera|r. Loot 5 |cRXP_LOOT_Chillwind Chimaera Fur|r (Shroud of the Winter Wilds)
-    .complete 92859,1
+    .complete -92859,1
     .mob Chillwind Chimaera
+    .isOnQuest 92859
 step
     .goto Winterspring,61.92,38.30
     >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r in Everlook
-    .turnin 969 >>Turn in Luck Be With You
+    .turnin -969 >>Turn in Luck Be With You
+    .target Witch Doctor Mau'ari
+step
+    .goto Winterspring,61.92,38.30
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r in Everlook
     .accept 975 >>Accept Cache of Mau'ari
-    .turnin 975 >>Turn in Cache of Mau'ari
+    .target Witch Doctor Mau'ari
+    .isQuestTurnedIn 969
+step
+    .goto Winterspring,61.92,38.30
+    >>Talk to |cRXP_FRIENDLY_Witch Doctor Mau'ari|r in Everlook
+    .turnin -975 >>Turn in Cache of Mau'ari
     .target Witch Doctor Mau'ari
 step
     .goto Winterspring,61.86,38.23
     >>Talk to |cRXP_FRIENDLY_Umaron Stragarelm|r in Everlook
-    .turnin 97490 >>Turn in Halt the Hail
+    .turnin -97490 >>Turn in Halt the Hail
     .target Umaron Stragarelm
 step
     .goto Winterspring,60.75,37.78
     >>Talk to |cRXP_FRIENDLY_Evie Whirlbrew|r in Everlook
-    .turnin 92859 >>Turn in Shroud of the Winter Wilds
+    .turnin -92859 >>Turn in Shroud of the Winter Wilds
     .target Evie Whirlbrew
 step
     .goto Winterspring,60.70,37.70
@@ -281,7 +303,8 @@ step
     .goto Winterspring,60.70,37.70
     >>Open |cRXP_PICK_Book|r. Loot |cRXP_LOOT_Ka-Boom!|r (Ka-Boom!)
     *Ka-Boom!: keep it, you turn it in when you go to Jennea Cannon in Stormwind City
-    .complete 84399,1
+    .complete -84399,1
+    .isOnQuest 84399
 step
     .goto Winterspring,52.96,40.42
     >>|cRXP_WARN_The next quests are for level 60 and up. If you're lower, do another zone of your level first|r
@@ -299,14 +322,14 @@ step
     >>Bring |cRXP_LOOT_Greater Eternal Essence|r: from the auction house, a vendor or a profession (Secret of the Barrow Deeps)
     >>Bring 2 |cRXP_LOOT_Arcanite Bar|r: from the auction house, a vendor or a profession (Secret of the Barrow Deeps)
     *The arrow points to your next stop
-    .complete 96266,3
-    .complete 96266,2
-    .complete 96266,1
+    .complete -96266,3
+    .complete -96266,2
+    .complete -96266,1
     .isOnQuest 96266
 step
     .goto Winterspring,52.96,40.42
     >>Talk to |cRXP_FRIENDLY_Thera Duskwhisper|r
-    .turnin 96266 >>Turn in Secret of the Barrow Deeps
+    .turnin -96266 >>Turn in Secret of the Barrow Deeps
     .target Thera Duskwhisper
     .isOnQuest 96266
 step
@@ -318,6 +341,6 @@ step
 step
     .goto Winterspring,52.96,40.42
     >>Talk to |cRXP_FRIENDLY_Thera Duskwhisper|r
-    .turnin 97252 >>Turn in Secret of the Barrow Deeps
+    .turnin -97252 >>Turn in Secret of the Barrow Deeps
     .target Thera Duskwhisper
     .isOnQuest 97252

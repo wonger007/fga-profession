@@ -19,14 +19,19 @@ step
 step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
+    .accept 3517 >>Accept Stealing Knowledge
+    .target Jediga
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .turnin -3562,1 >>Turn in Magatha's Payment to Jediga if you have it
     .turnin -3563,1 >>Turn in Jes'rimon's Payment to Jediga if you have it
     .turnin -3564,1 >>Turn in Andron's Payment to Jediga if you have it
     .turnin -91734,1 >>Turn in Remote Contact if you have it
     .turnin -91735,1 >>Turn in Remote Contact if you have it
     .turnin -91737,1 >>Turn in Remote Contact if you have it
-    .accept 3517 >>Accept Stealing Knowledge
     .target Jediga
+    .isOnQuest 3562,3563,3564,91734,91735,91737
 step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
@@ -36,43 +41,50 @@ step
     .goto Azshara,35.19,58.02
     >>Open |cRXP_PICK_Tablet of Beth'Amara|r. Loot |cRXP_LOOT_Tablet of Beth'Amara|r (Stealing Knowledge)
     >>Open |cRXP_PICK_Tablet of Markri|r. Loot |cRXP_LOOT_Tablet of Markri|r (Stealing Knowledge)
-    .complete 3517,1
-    .complete 3517,3
+    .complete -3517,1
+    .complete -3517,3
+    .isOnQuest 3517
 step
     .goto Azshara,37.00,54.50
     >>Open |cRXP_PICK_Tablet of Sael'hai|r. Loot |cRXP_LOOT_Tablet of Sael'hai|r (Stealing Knowledge)
     >>Open |cRXP_PICK_Tablet of Jin'yael|r. Loot |cRXP_LOOT_Tablet of Jin'yael|r (Stealing Knowledge)
-    .complete 3517,4
-    .complete 3517,2
+    .complete -3517,4
+    .complete -3517,2
+    .isOnQuest 3517
 step
     .goto Azshara,47.98,61.03
     >>Open |cRXP_PICK_the First Tide Pool|r. Loot |cRXP_LOOT_Filled Vial Labeled #1|r (Seeping Corruption)
-    .complete 3568,1
+    .complete -3568,1
     .isOnQuest 3568
 step
     .goto Azshara,46.61,56.78
     >>Open |cRXP_PICK_Loose Sand|r. Loot 10 |cRXP_LOOT_Highborne Treasure Fragment|r (Long Walks on the Beach)
-    .complete 91568,1
+    .complete -91568,1
+    .isOnQuest 91568
 step
     .goto Azshara,47.84,51.39
     >>Open |cRXP_PICK_the Second Tide Pool|r. Loot |cRXP_LOOT_Filled Vial Labeled #2|r (Seeping Corruption)
-    .complete 3568,2
+    .complete -3568,2
     .isOnQuest 3568
 step
     .goto Azshara,48.65,48.50
     >>Open |cRXP_PICK_the Third Tide Pool|r. Loot |cRXP_LOOT_Filled Vial Labeled #3|r (Seeping Corruption)
-    .complete 3568,3
+    .complete -3568,3
     .isOnQuest 3568
 step
     .goto Azshara,47.39,46.20
     >>Open |cRXP_PICK_the Fourth Tide Pool|r. Loot |cRXP_LOOT_Filled Vial Labeled #4|r (Seeping Corruption)
     *Seeping Corruption: keep it, you turn it in when you go to Chemist Cuely in Undercity
-    .complete 3568,4
+    .complete -3568,4
     .isOnQuest 3568
 step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
-    .turnin 3517 >>Turn in Stealing Knowledge
+    .turnin -3517 >>Turn in Stealing Knowledge
+    .target Jediga
+step
+    .goto Azshara,22.56,51.42
+    >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
     .accept 3518 >>Accept Delivery to Magatha Grimtotem
     .accept 3541 >>Accept Delivery to Jes'rimon
     .accept 3542 >>Accept Delivery to Andron Gant
@@ -81,21 +93,27 @@ step
     *Delivery to Magatha Grimtotem: keep it, you turn it in when you go to Magatha Grimtotem in Thunder Bluff
     *Delivery to Jes'rimon: keep it, you turn it in when you go to Jes'rimon in Orgrimmar
     *Delivery to Andron Gant: keep it, you turn it in when you go to Andron Gant in Undercity
+    .isQuestTurnedIn 3517
 step
     .goto Azshara,29.25,40.21
     >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
-    .turnin 3561 >>Turn in Delivery to Archmage Xylem
+    .turnin -3561 >>Turn in Delivery to Archmage Xylem
+    .target Archmage Xylem
+step
+    .goto Azshara,29.25,40.21
+    >>Talk to |cRXP_FRIENDLY_Archmage Xylem|r
     .accept 3565 >>Accept Xylem's Payment to Jediga
     .target Archmage Xylem
+    .isQuestTurnedIn 3561
 step
     .goto Azshara,22.56,51.42
     >>Talk to |cRXP_FRIENDLY_Jediga|r in Valormok
-    .turnin 3565 >>Turn in Xylem's Payment to Jediga
+    .turnin -3565 >>Turn in Xylem's Payment to Jediga
     .target Jediga
 step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
-    .turnin 91568 >>Turn in Long Walks on the Beach
+    .turnin -91568 >>Turn in Long Walks on the Beach
     .target Izvi Gildfizz
 step
     .goto Azshara,22.46,51.89
@@ -125,9 +143,14 @@ step
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
-    .turnin 86799 >>Turn in Encroaching Corruption
+    .turnin -86799 >>Turn in Encroaching Corruption
+    .target Elder Bramblesnap
+step
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .accept 86804 >>Accept An Unlikely Source
     .target Elder Bramblesnap
+    .isQuestTurnedIn 86799
 step
     .goto Azshara,53.45,21.82
     >>Talk to |cRXP_FRIENDLY_Kim'jael|r
@@ -136,43 +159,57 @@ step
 step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86804 >>Turn in An Unlikely Source
-    .accept 86925 >>Accept Toil and Trouble
-step
-    .goto Azshara,58.46,20.90
-    >>Kill 5 |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
-    .complete 86746,1
-    .mob Legashi Satyr
-step
-    .goto Azshara,64.43,17.67
-    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
-    .complete 86925,1
-    .mob Legashi Hellraiser
-    .mob Legashi Soulstealer
-    .mob Legashi Blackguard
-step
-    .goto Azshara,58.35,20.75
-    >>Kill 5 |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
-    .complete 86746,3
-    .mob Legashi Hellcaller
+    .turnin -86804 >>Turn in An Unlikely Source
 step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86925 >>Turn in Toil and Trouble
+    .accept 86925 >>Accept Toil and Trouble
+    .isQuestTurnedIn 86804
+step
+    .goto Azshara,58.46,20.90
+    >>Kill 5 |cRXP_ENEMY_Legashi Satyr|r (The Legashi Threat)
+    .complete -86746,1
+    .mob Legashi Satyr
+    .isOnQuest 86746
+step
+    .goto Azshara,64.43,17.67
+    >>Kill |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r or |cRXP_ENEMY_Legashi Blackguard|r. Loot |cRXP_LOOT_Legashi Firewater Recipe|r (Toil and Trouble)
+    .complete -86925,1
+    .mob Legashi Hellraiser
+    .mob Legashi Soulstealer
+    .mob Legashi Blackguard
+    .isOnQuest 86925
+step
+    .goto Azshara,58.35,20.75
+    >>Kill 5 |cRXP_ENEMY_Legashi Hellcaller|r (The Legashi Threat)
+    .complete -86746,3
+    .mob Legashi Hellcaller
+    .isOnQuest 86746
+step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
+    .turnin -86925 >>Turn in Toil and Trouble
+step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
     .accept 86926 >>Accept Felfire Burn, Cauldron Bubble
+    .isQuestTurnedIn 86925
 step
     .goto Azshara,57.79,21.17
     >>Kill 5 |cRXP_ENEMY_Legashi Rogue|r (The Legashi Threat)
-    .complete 86746,2
+    .complete -86746,2
     .mob Legashi Rogue
+    .isOnQuest 86746
 step
     .goto Azshara,59.62,22.74
     >>Open |cRXP_PICK_Satyrweed Bramble|r. Loot 5 |cRXP_LOOT_Satyrweed|r (Felfire Burn, Cauldron Bubble)
-    .complete 86926,1
+    .complete -86926,1
+    .isOnQuest 86926
 step
     .goto Azshara,61.45,25.10
     >>Open |cRXP_PICK_Fel Mote|r. Loot |cRXP_LOOT_Fel Mote|r (Felfire Burn, Cauldron Bubble)
-    .complete 86926,2
+    .complete -86926,2
+    .isOnQuest 86926
 step
     .goto Azshara,58.02,28.18
     >>Kill 6 |cRXP_ENEMY_Blood Elf Surveyor|r (Betrayed)
@@ -181,18 +218,25 @@ step
     +Done here
     .mob Blood Elf Surveyor
     .mob Blood Elf Reclaimer
+    .isOnQuest 3505
 step
     .goto Azshara,59.53,31.47
     >>Find Magus Rimtori's camp (Betrayed)
-    .complete 3505,1
-    .complete 3505,2
-    .complete 3505,3
+    .complete -3505,1
+    .complete -3505,2
+    .complete -3505,3
+    .isOnQuest 3505
 step
     .goto Azshara,59.52,31.31
     >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
-    .turnin 3505 >>Turn in Betrayed
+    .turnin -3505 >>Turn in Betrayed
+    .target Sin'dorei Tome of Summoning
+step
+    .goto Azshara,59.52,31.31
+    >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
     .accept 91497 >>Accept Seals of the Sin'dorei
     .target Sin'dorei Tome of Summoning
+    .isQuestTurnedIn 3505
 step
     .goto Azshara,57.90,29.10
     >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Compass|r (Kim'jael Indeed!)
@@ -200,47 +244,60 @@ step
     >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (Kim'jael Indeed!)
     >>In the Thalassian Base Camp: Open |cRXP_PICK_Kim'jael's Equipment|r. Loot |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (Kim'jael Indeed!)
     >>Kill |cRXP_ENEMY_Magister Hawkhelm|r. Loot |cRXP_LOOT_Seal of the Warrior|r (Seals of the Sin'dorei)
-    .complete 3601,1
-    .complete 3601,2
-    .complete 3601,3
-    .complete 3601,4
-    .complete 91497,2
+    .complete -3601,1
+    .complete -3601,2
+    .complete -3601,3
+    .complete -3601,4
+    .complete -91497,2
     .mob Magister Hawkhelm
+    .isOnQuest 3601,91497
 step
     .goto Azshara,53.45,21.82
     >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .turnin 3601 >>Turn in Kim'jael Indeed!
+    .turnin -3601 >>Turn in Kim'jael Indeed!
+    .target Kim'jael
+step
+    .goto Azshara,53.45,21.82
+    >>Talk to |cRXP_FRIENDLY_Kim'jael|r
     .accept 5534 >>Accept Kim'jael's "Missing" Equipment
     .target Kim'jael
+    .isQuestTurnedIn 3601
 step
     .goto Azshara,57.70,21.02
     >>Click |cRXP_PICK_Legashi Cauldron|r
-    .turnin 86926 >>Turn in Felfire Burn, Cauldron Bubble
+    .turnin -86926 >>Turn in Felfire Burn, Cauldron Bubble
+step
+    .goto Azshara,57.70,21.02
+    >>Click |cRXP_PICK_Legashi Cauldron|r
     .accept 86927 >>Accept Running Firewater
+    .isQuestTurnedIn 86926
 step
     .goto Azshara,66.85,28.94
     >>Kill |cRXP_ENEMY_Lieutenant Suncrest|r. Loot |cRXP_LOOT_Seal of the Warden|r (Seals of the Sin'dorei)
     >>Kill |cRXP_ENEMY_Blood Elf Arcanist|r. Loot |cRXP_LOOT_Mana-Siphoning Wand|r (Blue Gold)
-    .complete 91497,1
-    .complete 91569,1
+    .complete -91497,1
+    .complete -91569,1
     .mob Lieutenant Suncrest
     .mob Blood Elf Arcanist
+    .isOnQuest 91497,91569
 step
     .goto Azshara,69.85,30.27
     >>Kill |cRXP_ENEMY_Ranger Lydrea|r. Loot |cRXP_LOOT_Seal of the Ranger|r (Seals of the Sin'dorei)
-    .complete 91497,3
+    .complete -91497,3
     .mob Ranger Lydrea
+    .isOnQuest 91497
 step
     .goto Azshara,59.52,31.31
     >>Talk to |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
-    .turnin 91497 >>Turn in Seals of the Sin'dorei
+    .turnin -91497 >>Turn in Seals of the Sin'dorei
     .target Sin'dorei Tome of Summoning
 step
     .goto Azshara,48.04,55.79
     >>In the Ruins of Eldarath: Kill |cRXP_ENEMY_Spitelash Myrmidon|r or |cRXP_ENEMY_Spitelash Siren|r. Loot |cRXP_LOOT_Some Rune|r (Kim'jael's "Missing" Equipment)
-    .complete 5534,1
+    .complete -5534,1
     .mob Spitelash Myrmidon
     .mob Spitelash Siren
+    .isOnQuest 5534
 step
     .goto Azshara,47.26,73.78
     >>Kill |cRXP_ENEMY_Cliff Breaker|r, |cRXP_ENEMY_Cliff Thunderer|r or |cRXP_ENEMY_Cliff Walker|r (elite, bring help) until you get |cRXP_LOOT_Humongous Crystal|r, then use it to start the quest
@@ -254,76 +311,105 @@ step
     .goto Azshara,22.46,51.89
     >>You already carry |cRXP_LOOT_Humongous Crystal|r (Pay Dirt!)
     *The arrow points to your next stop
-    .complete 91607,1
+    .complete -91607,1
+    .isOnQuest 91607
 step
     .goto Azshara,22.46,51.89
     >>Talk to |cRXP_FRIENDLY_Izvi Gildfizz|r in Valormok
-    .turnin 91569 >>Turn in Blue Gold
-    .turnin 91607 >>Turn in Pay Dirt!
+    .turnin -91569 >>Turn in Blue Gold
+    .turnin -91607 >>Turn in Pay Dirt!
     .target Izvi Gildfizz
 step
     .goto Azshara,42.00,38.88
     >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
-    .turnin 86746 >>Turn in The Legashi Threat
+    .turnin -86746 >>Turn in The Legashi Threat
+    .target Ekkal
+step
+    .goto Azshara,42.00,38.88
+    >>Talk to |cRXP_FRIENDLY_Ekkal|r at the Ruins of Eldarath
     .accept 86752 >>Accept Report to Rageroar
     .target Ekkal
     *Report to Rageroar: needed for quests in Blackmaw Hold
+    .isQuestTurnedIn 86746
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
-    .turnin 86927 >>Turn in Running Firewater
+    .turnin -86927 >>Turn in Running Firewater
+    .target Elder Bramblesnap
+step
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
     .accept 86812 >>Accept Transmuted Tincture
     .target Elder Bramblesnap
+    .isQuestTurnedIn 86927
 step
     .goto Azshara,42.28,20.13
     >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
-    .turnin 86752 >>Turn in Report to Rageroar
+    .turnin -86752 >>Turn in Report to Rageroar
+    .target Gatekeeper Rageroar
+step
+    .goto Azshara,42.28,20.13
+    >>Talk to |cRXP_FRIENDLY_Gatekeeper Rageroar|r at Ursolan
     .accept 86791 >>Accept Missing Blackmaw Scouts
     .target Gatekeeper Rageroar
     *Missing Blackmaw Scouts: needed for quests in Blackmaw Hold
+    .isQuestTurnedIn 86752
 step
     .goto Azshara,57.12,19.33
     >>Kill 3 |cRXP_ENEMY_Thunderhead Skystormer|r or |cRXP_ENEMY_Mosshoof Courser|r. You need |cRXP_LOOT_Satyrweed Tincture|r for this, which the quest gives you (Transmuted Tincture)
-    .complete 86812,1
+    .complete -86812,1
     .use 235509
     .mob Thunderhead Skystormer
     .mob Mosshoof Courser
+    .isOnQuest 86812
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86791 >>Turn in Missing Blackmaw Scouts
+    .turnin -86791 >>Turn in Missing Blackmaw Scouts
+    .target Korsa
+step
+    .goto Azshara,63.01,21.43
+    >>Talk to |cRXP_FRIENDLY_Korsa|r
     .accept 86777 >>Accept Master Feardred
     .target Korsa
     *Master Feardred: needed for quests in Blackmaw Hold
+    .isQuestTurnedIn 86791
 step
     .goto Azshara,61.72,25.42
     >>Kill |cRXP_ENEMY_Master Feardred|r. Loot |cRXP_LOOT_Feardred's Amulet|r (Master Feardred)
-    .complete 86777,1
+    .complete -86777,1
     .mob Master Feardred
+    .isOnQuest 86777
 step
     .goto Azshara,63.01,21.43
     >>Talk to |cRXP_FRIENDLY_Korsa|r
-    .turnin 86777 >>Turn in Master Feardred
+    .turnin -86777 >>Turn in Master Feardred
     .target Korsa
 step
     .goto Azshara,53.45,21.82
     >>Talk to |cRXP_FRIENDLY_Kim'jael|r
-    .turnin 5534 >>Turn in Kim'jael's "Missing" Equipment
+    .turnin -5534 >>Turn in Kim'jael's "Missing" Equipment
     .target Kim'jael
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
-    .turnin 86812 >>Turn in Transmuted Tincture
-    .accept 86813 >>Accept Potential Panacea
+    .turnin -86812 >>Turn in Transmuted Tincture
     .target Elder Bramblesnap
-step
-    .goto Azshara,45.27,22.34
-    >>Talk to |cRXP_FRIENDLY_Furze|r or do what the quest asks there (Potential Panacea)
-    .complete 86813,1
-    .use 235510
-    .target Furze
 step
     .goto Azshara,41.67,19.54
     >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
-    .turnin 86813 >>Turn in Potential Panacea
+    .accept 86813 >>Accept Potential Panacea
+    .target Elder Bramblesnap
+    .isQuestTurnedIn 86812
+step
+    .goto Azshara,45.27,22.34
+    >>Talk to |cRXP_FRIENDLY_Furze|r or do what the quest asks there (Potential Panacea)
+    .complete -86813,1
+    .use 235510
+    .target Furze
+    .isOnQuest 86813
+step
+    .goto Azshara,41.67,19.54
+    >>Talk to |cRXP_FRIENDLY_Elder Bramblesnap|r at Ursolan
+    .turnin -86813 >>Turn in Potential Panacea
     .target Elder Bramblesnap

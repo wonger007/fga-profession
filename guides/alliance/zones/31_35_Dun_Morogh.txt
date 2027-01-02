@@ -33,10 +33,15 @@ step
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
-    .turnin -514,1 >>Turn in Letter to Stormpike if you have it
     .accept 707 >>Accept Ironband Wants You!
     .target Prospector Stormpike
     *Ironband Wants You!: keep it, you turn it in when you go to Prospector Ironband in Loch Modan
+step
+    .goto Ironforge,74.64,11.74
+    >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r
+    .turnin -514,1 >>Turn in Letter to Stormpike if you have it
+    .target Prospector Stormpike
+    .isOnQuest 514
 step
     .goto Ironforge,74.64,11.74
     >>Talk to |cRXP_FRIENDLY_Prospector Stormpike|r

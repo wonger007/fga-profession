@@ -15,19 +15,21 @@ step
 step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
-    .turnin 92460 >>Turn in Coming of Age
+    .turnin -92460 >>Turn in Coming of Age
     .target Rorian the Dayseeker
 step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
+    .isQuestTurnedIn 92460
     .maxlevel 5
 step
     .goto 2521,43.44,24.79
     >>Talk to |cRXP_FRIENDLY_Elatrell Featherlight|r in Thendal Grove
     .accept 92462 >>Accept Infestation Investigation
     .target Elatrell Featherlight
+    .isQuestTurnedIn 92460
     .maxlevel 6
 step
     .goto 2521,44.58,25.55
@@ -96,12 +98,13 @@ step
 step
     .goto 2521,43.76,24.06
     >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r again (The Anchors of Zephras)
-    .complete 94414,1
+    .complete -94414,1
     .target Halaan Hawk-Eye
+    .isOnQuest 94414
 step
     .goto 2521,43.76,24.06
     >>Talk to |cRXP_FRIENDLY_Halaan Hawk-Eye|r in Thendal Grove
-    .turnin 94414 >>Turn in The Anchors of Zephras
+    .turnin -94414 >>Turn in The Anchors of Zephras
     .target Halaan Hawk-Eye
 step
     .goto 2521,46.61,24.60
@@ -143,8 +146,12 @@ step
 step
     .goto 2521,42.05,23.49
     >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
-    .turnin -92474,1 >>Turn in Falling With Style << Skyborne
     .accept 92464 >>Accept Elemental Unrest
+    .target Rorian the Dayseeker
+step << Skyborne
+    .goto 2521,42.05,23.49
+    >>Talk to |cRXP_FRIENDLY_Rorian the Dayseeker|r in Thendal Grove, up the ramp, on the platform of the great tree
+    .turnin -92474,1 >>Turn in Falling With Style << Skyborne
     .target Rorian the Dayseeker
 step << Skyborne
     .goto 2521,42.61,24.38
@@ -171,7 +178,7 @@ step
 step
     .goto 2521,47.25,21.98
     >>Talk to |cRXP_FRIENDLY_Yala Windwatcher|r in Thendal Grove
-    .turnin 92464 >>Turn in Elemental Unrest
+    .turnin -92464 >>Turn in Elemental Unrest
     .target Yala Windwatcher
 step << Skyborne
     .goto 2521,48.28,20.62
@@ -226,19 +233,21 @@ step
 step
     .goto 2521,42.76,23.66
     >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r in Thendal Grove
-    .turnin 92471 >>Turn in Aetheen of the Gales
+    .turnin -92471 >>Turn in Aetheen of the Gales
     .target Aetheen of the Gales
 step
     .goto 2521,42.76,23.66
     >>Talk to |cRXP_FRIENDLY_Aetheen of the Gales|r in Thendal Grove
     .accept 92470 >>Accept Foul Matriarch
     .target Aetheen of the Gales
+    .isQuestTurnedIn 92471
     .maxlevel 10
 step
     .goto 2521,42.41,25.17
     >>Talk to |cRXP_FRIENDLY_Valreaa Valewind|r in Thendal Grove
     .accept 92473 >>Accept Aggressive Encroachment
     .target Valreaa Valewind
+    .isQuestTurnedIn 92471
     .maxlevel 8
 step
     .goto 2521,39.84,27.76
@@ -292,18 +301,20 @@ step
 step
     .goto 2521,43.51,44.77
     >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r again (The Windshapers)
-    .complete 92595,1
+    .complete -92595,1
     .target Illaya Amberwind
+    .isOnQuest 92595
 step
     .goto 2521,43.51,44.77
     >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r in Shen'dar Village
-    .turnin 92595 >>Turn in The Windshapers
+    .turnin -92595 >>Turn in The Windshapers
     .target Illaya Amberwind
 step
     .goto 2521,43.51,44.77
     >>Talk to |cRXP_FRIENDLY_Illaya Amberwind|r in Shen'dar Village
     .accept 94411 >>Accept Meddlesome Mages
     .target Illaya Amberwind
+    .isQuestTurnedIn 92595
     .maxlevel 11
 step
     .goto 2521,43.51,44.77

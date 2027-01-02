@@ -15,7 +15,7 @@ step << Undead
 step << Undead
     .goto Tirisfal Glades,30.84,66.20
     >>Talk to |cRXP_FRIENDLY_Shadow Priest Sarvis|r in Deathknell
-    .turnin 363 >>Turn in Rude Awakening << Undead
+    .turnin -363 >>Turn in Rude Awakening << Undead
     .target Shadow Priest Sarvis
 step
     .goto Tirisfal Glades,30.84,66.20
@@ -188,7 +188,7 @@ step
 step
     .goto Tirisfal Glades,61.72,52.05
     >>Talk to |cRXP_FRIENDLY_Innkeeper Renee|r in Brill
-    .turnin 8 >>Turn in A Rogue's Deal
+    .turnin -8 >>Turn in A Rogue's Deal
     .target Innkeeper Renee
 step
     .goto Tirisfal Glades,60.59,51.76
@@ -200,6 +200,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Calvin Montague|r
     .accept 590 >>Accept A Rogue's Deal
     .target Calvin Montague
+    .isQuestTurnedIn 8
     .maxlevel 10
 step
     .goto Tirisfal Glades,38.23,56.79
